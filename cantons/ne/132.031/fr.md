@@ -1,108 +1,134 @@
 ---
 jurisdiction: "NE"
 number: "132.031"
-title: "Arrêté instituant le prix \"Salut l'étranger !\""
+title: "Arrêté instituant le prix interculturel neuchâtelois « Salut l'étranger »"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60741/fr"
+version: "2018-08-22"
+source: "https://www.lexfind.ch/tolv/60742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11495"
 format: "pdf"
 ---
 
 132.031
-20
-mars
-1995
+22
+août
+2018
 
 Arrêté
-instituant le prix "Salut l'étranger !"
+instituant le prix interculturel neuchâtelois « Salut
+l’étranger »
 
-Etat au
-er
-1 août 2013
+État au
+22 août 2018
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19831);
-vu l'arrêté instituant une Communauté neuchâteloise de travail pour
-l'intégration sociale des étrangers, du 17 avril 19912);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur l’organisation du Conseil d’État et de l’administration cantonale
+(LCE), du 22 mars 19831) ;
+vu la loi sur l’intégration et la cohésion multiculturelle, du 26 août 19962) ;
+vu le règlement sur l’intégration et la cohésion multiculturelle, du 14 novembre
+20173) ;
+sur la proposition du conseiller d'État, chef du Département de l’économie et
+de l’action sociale,
+arrête :
 
 Création du prix
 
-Article premier Le prix "Salut l'étranger!" du canton de Neuchâtel est institué.
+Article premier Le prix interculturel neuchâtelois « Salut l’étranger » est
+institué.
 
 But
 
-Art. 2 Le prix "Salut l'étranger!" est destiné à récompenser une personne ou
-un groupe de personnes de tous âges et de toutes nationalités, domiciliées
-dans le canton, qui par une œuvre, un spectacle, un acte, voire une parole ou
-une attitude, aura permis:
-– une prise de conscience de la nécessité du dialogue inter-ethnique et interreligieux afin de favoriser le respect de l'autre et la diversité des cultures;
-– la promotion de la tolérance;
-– le rejet de toute exclusion basée sur l'appartenance à une ethnie, une
-religion ou une nationalité.
+Art. 2 Le prix interculturel neuchâtelois « Salut l’étranger » est destiné à
+récompenser, reconnaître et faire connaître une personne ou un groupe de
+personnes, de tous âges et de toutes nationalités, qui par une œuvre, un
+projet, un parcours de vie, un acte, voire une parole ou une attitude, aura
+favorisé sur le territoire cantonal :
+a) le dialogue interculturel et interconvictionnel ;
+b) le respect de l’autre, le vivre ensemble et les interactions entre personnes
+de différentes appartenances culturelles ;
+c) la reconnaissance pour chacune et chacun, sans discriminations, de sa
+place dans la société neuchâteloise.
 
 Dotation et
-lauréats
+lauréat-e-s
 
-Art. 3 1Le prix est de 5000 francs. Il peut être d'un montant inférieur ou
-fractionné entre plusieurs lauréats.
+Art. 3 1Le prix est de 7'000 francs. Il peut être d’un montant inférieur ou
+fractionné entre plusieurs lauréat-e-s.
 2
 
-En plus du prix, le ou les lauréats reçoivent un diplôme.
+En plus du prix, la ou les personnes lauréates reçoivent un diplôme.
 
 Concours
 
-Art. 4 1Le prix fait l'objet d'un concours annuel, ouvert à chacun. Il reçoit la
-publicité nécessaire.
+Art. 4 1Le prix fait l’objet d’un concours annuel, ouvert à chacun et chacune. Il
+reçoit la publicité nécessaire.
 2
 
-Les propositions sont adressées à la Communauté neuchâteloise de travail
-pour l'intégration sociale des étrangers, ci-après désignée la communauté, ou
-au bureau du délégué aux étrangers qui les transmet au jury.
-Jury
-
-Art. 53) Le jury est nommé pour quatre ans et formé de cinq personnes
-désignées par le Conseil d'Etat.
+Les propositions sont adressées à la Communauté pour l’intégration et la
+cohésion multiculturelle (CICM), ci-après désignée la communauté, ou au
+service de la cohésion multiculturelle (COSM), qui les transmet au jury.
 
 o
 
-FO 2010 N
+FO 2018 N 34
 1)
 RSN 152.100
 2)
-RLN XV 407; actuellement R du 5 février 1997 (RSN 132.030)
+RSN 132.04
 3)
-Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
+RSN 132.041
 
 1
 
 132.031
-Art. 6 Le président de la communauté et le délégué aux étrangers font partie
-du jury.
-Attribution du prix
+Jury
 
-Art. 7 Le jury statue en décembre de chaque année. Il est libre de sa décision
-et peut même renoncer à l'attribution du prix dont le montant augmentera alors
-le prix de l'année suivante.
-
-Entrée en vigueur
-
-Art. 84) 1Le Département de l'économie et de l'action sociale est chargé de
-l'application du présent règlement.
+Art. 5 1Le jury est nommé pour quatre ans et formé de cinq personnes
+désignées par le Conseil d’État.
 2
 
-Le présent arrêté entre en vigueur le 1er mai 1995. Il sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+La présidente ou le président de la communauté, ainsi que la déléguée ou le
+délégué aux étrangères et aux étrangers, font partie du jury.
+Attribution du prix
+
+Art. 6
+
+1
+
+Le jury statue en fin d’année.
+
+2
+
+Il est libre de sa décision et peut même renoncer à l’attribution du prix.
+
+Exécution
+
+Art. 7 Le Département de l’économie et de l’action sociale est chargé de
+l’exécution du présent arrêté.
+
+Abrogation
+
+Art. 8 L’arrêté instituant le prix « Salut l’étranger ! », du 20 mars 19954), est
+abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 9
+
+1
+
+Le présent arrêté entre en vigueur immédiatement.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 4)
 
 2
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+o
+
+FO 1995 N 28
