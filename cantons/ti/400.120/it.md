@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.120"
 title: "Regolamento sull’entità e le modalità di assegnazione del monte ore"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/104928/it"
+version: "2018-08-24"
+source: "https://www.lexfind.ch/tolv/104932/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20088"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ Definizione, scopo e destinazione (art. 24, cpv. 3 Lsc)
 Art. 1
 ricerca, di innovazione e di sperimentazione.
 2Esso è destinato in particolare ad attività di ricerca riferite a problemi di ordine pedagogico e
-didattico, nonché a innovazioni e sperimentazioni riguardanti l’organizzazione della scuola, i piani di
-studio, i metodi e le tecniche dell’insegnamento.2
+didattico, nonché a innovazioni e sperimentazioni riguardanti l’organizzazione della scuola, i piani
+di studio, i metodi e le tecniche dell’insegnamento.2
 3L’impiego del monte ore per altre attività è possibile solo eccezionalmente, con il consenso del
 Dipartimento dell’educazione, della cultura e dello sport (in seguito Dipartimento).3
 4Tutte le attività di ricerca, di innovazione e di sperimentazione promosse dall’istituto devono far
@@ -57,7 +57,7 @@ consuntivo sulle attività finanziate con il monte ore annuale; per gli istituti
 inviata all’ispettorato scolastico.
 3Il consuntivo viene pure inserito nella relazione annuale sull’andamento dell’istituto redatta dal
 consiglio di direzione.
-
+Coordinamento
 Titolo modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
 3 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 373; precedente modifica: BU
@@ -71,7 +71,6 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
 1
 
 400.120
-Coordinamento
 Art. 6
 La Divisione della scuola e la Divisione della formazione professionale svolgono opera
 di coordinamento e di informazione nei confronti degli istituti che realizzano progetti mediante il
@@ -80,13 +79,13 @@ tenuto conto dei progetti già previsti o in corso di realizzazione.
 Onere individuale del docente (art. 24. cpv. 4 Lsc)
 1Per ogni ora-lezione utilizzata nell’ambito del monte ore è richiesto un impegno in ore
 Art. 76
-effettive calcolato in base ai disposti dell’art. 22 cpv. 2 del regolamento della legge della scuola del
-19 maggio 1992.
+effettive calcolato in base ai disposti dell’art. 22 del regolamento della legge della scuola del 19
+maggio 1992.7
 2Le sezioni dell’insegnamento e della formazione e le direzioni di istituto vigilano sul corretto
 impiego del monte ore da parte dei docenti che ne usufruiscono.
 Art. 8
 
-…7
+…8
 
 Disposizione finale
 1Questo regolamento abroga il Regolamento concernente l’entità e le modalità di
@@ -97,10 +96,10 @@ luglio 2002.
 
 Pubblicato nel BU 2002, 16.
 
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
+Cpv. modificato dal R 22.8.2018; in vigore dal 24.8.2018 - BU 2018, 330.
+8 Art. abrogato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
 6
 7
 
 2
-
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
-Art. abrogato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 461.
