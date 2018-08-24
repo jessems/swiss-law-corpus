@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180804/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180804-de-pdf-a.pdf"
+version: "2018-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 4. August 2018)
+vom 18. November 2015 (Stand am 25. August 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -236,8 +236,8 @@ Entscheidung
 Entscheidung 92/260/EWG der Kommission vom 10. April 1992 über
 die tierseuchenrechtlichen Bedingungen und die Beurkundung für die
 zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992,
-S. 67; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/218,
-ABl. L 42 vom 15.2.2018, S. 54.
+S. 67; zuletzt geändert durch Durchführungsbeschluss (EU)
+2018/1143, ABl. L 207 vom 16.8.2018, S. 58.
 
 5.
 
@@ -262,10 +262,9 @@ vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2
 vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom
 8. Aug. 2017 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017
 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
-vom 8. Febr. 2018 (AS 2018 557), vom 20. Febr. 2018 (AS 2018 861), vom
-22. Febr. 2018 (AS 2018 867), vom 7. März 2018 (AS 2018 997), vom 24. April 2018
-(AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018 (AS 2018 2793)
-und vom 2. Aug. 2018, in Kraft seit 4. Aug. 2018 (AS 2018 2841).
+vom 7. März 2018 (AS 2018 997), vom 24. April 2018 (AS 2018 1659), vom
+16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018 (AS 2018 2793), vom 2. Aug. 2018
+(AS 2018 2841) und vom 23. Aug. 2018, in Kraft seit 25. Aug. 2018 (AS 2018 3043).
 
 4
 
@@ -322,7 +321,7 @@ Entscheidung
 
 Entscheidung 93/197/EWG der Kommission vom 5. Februar 1993
 über die tierseuchenrechtlichen Bedingungen und die Beurkundung
-für die Einfuhr von registrierten Equiden sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1899, ABl. L 293 vom 28.10.2016, S. 42.
+für die Einfuhr von registrierten Equiden sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/1143, ABl. L 207 vom 16.8.2018, S. 58.
 
 10. Richtlinie
 96/22/EG
@@ -825,7 +824,7 @@ der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
 (EU)2017/731, ABl. L 108 vom 26.4.2017, S. 7.
 
-60. Verordnung (EG)
+60. Verordnung (EU)
 Nr. 605/2010
 
 Verordnung (EU) Nr. 605/2010 der Kommission vom 2. Juli 2010 zur
@@ -833,7 +832,7 @@ Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
 für das Verbringen von Milcherzeugnissen und Rohmilch zum
 menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
 10.7.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 2018/83, ABl. L 16 vom 20.1.2018, S. 6.
+(EU) 2018/1120, ABl. L 204 vom 13.8.2018, S. 31.
 
 61. Beschluss
 2010/381/EU
