@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.40"
 title: "Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "2017-11-11"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.40/versions/1448/show_as_json"
+version: "2018-08-25"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.40/versions/1534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ostschweizer Spitalvereinbarung
 
-vom 17.08.2011 (Stand 11.11.2017)
+vom 17.08.2011 (Stand 25.08.2018)
 
 von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK–Ost (AI, AR, GL, GR, SG, SH, TG und ZH) beschlossen[^1]
 
@@ -128,4 +128,4 @@ von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK�
 
 [^1]: Beitritt des Kantons Thurgau mit RRB vom 13. September 2011.
 [^2]: SR 832.1
-[^3]: Mit RRB vom 7. November 2017 wurde die Geltungsdauer der Artikel 4 und 6 bis am 31. Dezember 2017 verlängert.
+[^3]: Mit RRB vom 14. August 2018 wurde die Geltungsdauer der Artikel 4 und 6 bis am 31. Dezember 2018 verlängert.
