@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180804-it-pdf-a.pdf"
+version: "2018-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 4 agosto 2018)
+del 18 novembre 2015 (Stato 25 agosto 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -235,7 +235,7 @@ Decisione
 Decisione 92/260/CEE della Commissione, del 10 aprile 1992, relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria
 cui è subordinata l’ammissione temporanea di cavalli registrati,
 GU L 130 del 15.5.1992, pag. 67; modificata da ultimo dalla decisione
-di esecuzione (UE) 2018/218, GU L 42 del 15.2.2018, pag. 54.
+di esecuzione (UE) 2018/1143, GU L 207 del 16.8.2018, pag. 58.
 
 5.
 
@@ -259,10 +259,10 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
 (RU 2017 1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del
 16 ago. 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU
-2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8 feb. 2018 (RU 2018 557), del 20 feb.
-2018 (RU 2018 861), del 22 feb. 2018 (RU 2018 867), del 7 mar. 2018 (RU 2018 997),
-del 24 apr. 2018 (RU 2018 1659), del 16 mag. 2018 (RU 2018 1863), del 25 lug. 2018
-(RU 2018 2793) e del 2 ago. 2018, in vigore dal 4 ago. 2018 (RU 2018 2841).
+2017 6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr.
+2018 (RU 2018 1659), del 16 mag. 2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018
+2793), del 2 ago. 2018 (RU 2018 2841) e del 23 ago. 2018, in vigore dal 25 ago. 2018
+(RU 2018 3043).
 
 4
 
@@ -311,15 +311,13 @@ relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria 
 GU L 86 del 6.4.1993, pag. 7; modificata da ultimo dalla decisione di
 esecuzione (UE) 2015/1009, GU L 161 del 26.6.2015, pag. 22.
 
-9.
-
-Decisione
+9. Decisione
 93/197/CEE
 
 Decisione 93/197/CEE della Commissione, del 5 febbraio 1993,
 relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria cui sono subordinate le importazioni di equidi registrati e di
-equidi da riproduzione e produzione, GU L 86 del 6.4.1993; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1899, GU L 293
-del 28.10.2016, pag. 42.
+equidi da riproduzione e produzione, GU L 86 del 6.4.1993; modificata da ultimo dalla decisione di esecuzione (UE) 2018/1143, GU L 207
+del 16.8.2018, pag. 58.
 
 10. Direttiva
 96/22/CE
@@ -771,11 +769,11 @@ e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
 regolamento di esecuzione (UE) 2017/731, GU L 108 del 26.4.2017,
 pag. 7.
-60. Regolamento (CE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
+60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
 crudo e prodotti a base di latte destinati al consumo umano, GU L 175
-del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) n. 2018/83, GU L 16 del 20.1.2018, pag. 6.
+del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2018/1120, GU L 204 del 13.8.2018, pag. 31.
 61. Decisione
 2010/381/UE
 
