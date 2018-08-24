@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180804-fr-pdf-a.pdf"
+version: "2018-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 4 août 2018)
+du 18 novembre 2015 (Etat le 25 août 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -243,7 +243,7 @@ Décision 92/260/CEE de la Commission du 10 avril 1992 relative
 aux conditions sanitaires et à la certification sanitaire requises pour
 l’admission temporaire de chevaux enregistrés, JO L 130 du
 15.5.1992, p. 67; modifiée en dernier lieu par la décision d’exécution
-(UE) 2018/218, JO L 42 du 15.2.2018, p. 54.
+(UE) 2018/1143, JO L 207 du 16.8.2018, p. 58.
 
 5.
 
@@ -261,17 +261,16 @@ l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 5
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
-du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
-(RO 2016 1661), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
-du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
-(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
-du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017
-(RO 2017 3969), du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511),
-du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 8 févr. 2018
-(RO 2018 557), du 20 fév. 2018 (RO 2018 861), du 22 fév. 2018 (RO 2018 867),
-du 7 mars 2018 (RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018
-(RO 2018 1863), du 25 juil. 2018 (RO 2018 2793) et du 2 août 2018, en vigueur depuis le
-4 août 2018 (RO 2018 2841).
+du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016 (RO
+2016 1661), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441), du 3 nov.
+2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017 (RO 2017 107),
+du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO
+2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16
+août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017
+6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018
+(RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793) et du
+2 août 2018 (RO 2018 2841) et du 23 août 2018, en vigueur depuis le 25 août 2018 (RO
+2018 3043).
 
 4
 
@@ -326,11 +325,11 @@ JO L 161 du 26.6.2015, p. 22
 Décision
 93/197/CEE
 
-Décision 93/197/CEE de la Commission du 5 février 1993 relative aux
-conditions sanitaires et à la certification sanitaire requises pour les
-importations d’équidés enregistrés ainsi que d’équidés d’élevage et
+Décision 93/197/CEE de la Commission du 5 février 1993 relative
+aux conditions sanitaires et à la certification sanitaire requises pour
+les importations d’équidés enregistrés ainsi que d’équidés d’élevage et
 de rente, JO L 86 du 6.4.1993, p. 16; modifiée en dernier lieu par la
-décision d’exécution (UE) 2016/1899, JO L 293 du 28.10.2016, p. 42.
+décision d’exécution (UE) 2018/1143, JO L 207 du 16.8.2018, p. 58.
 
 10. Directive 96/22/CE Directive 96/22/CE du Conseil, du 29 avril 1996, concernant
 l’interdiction d’utilisation de certaines substances à effet hormonal ou
@@ -816,16 +815,16 @@ définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
 le règlement d’exécution (UE) 2017/731, JO L 108 du 26.4.2017, p. 7.
 
-60. Règlement (CE)
+60. Règlement (UE)
 no 605/2010
 
 Règlement (UE) no 605/2010 de la Commission du 2 juillet 2010
 arrêtant les conditions sanitaires et de police sanitaire ainsi que les
 exigences en matière de certification vétérinaire pour l’introduction
-dans l’Union européenne de lait cru et de produits laitiers destinés à la
-consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié en
-dernier lieu par le règlement d’exécution (UE) no 2018/83, JO L 16 du
-20.1.2018, p. 6.
+dans l’Union européenne de lait cru et de produits laitiers destinés à
+la consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié en
+dernier lieu par le règlement d’exécution (UE) 2018/1120, JO L 204
+du 13.8.2018, p. 31.
 
 61. Décision
 2010/381/UE
@@ -1286,23 +1285,23 @@ Tous
 Lait et produits de la laiterie
 Boyaux, vessies et estomacs d’animaux,
 sauf de poissons
+Tous
 Graisses de porc (y compris le saindoux) et
-Tous
 graisses de volailles
-Tous
 Graisses des animaux des espèces bovine,
+Tous
 ovine ou caprine
 Stéarine solaire, huile de saindoux, oléo-stéarine, Tous
 oléo-margarine et huile de suif
 Autres graisses et huiles animales et
 Tous
 leurs fractions
-Saucisses, saucissons et produits similaires,
 Tous
+Saucisses, saucissons et produits similaires,
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
-Tous
 Autres préparations et conserves de viande,
+Tous
 d’abats ou de sang
 Lactose et sirop de lactose
 Tous
@@ -1334,10 +1333,10 @@ ou des produits laitiers
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 9 mai 2017, en vigueur depuis le
 1er juin 2017 (RO 2017 3215).
 
+916.443.106
+
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
-
-916.443.106
 
 Position tarifaire
 
@@ -1414,16 +1413,20 @@ produits similaires,
 5. olives farcies de poisson,
 6. capsules de gélatine vides;
 
+d.
+
+autres denrées alimentaires composées, à condition qu’elles:
+
 19
 
 916.443.106
-d.
+–
+–
 
 Production agricole
 
-autres denrées alimentaires composées, à condition qu’elles:
-– ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
-– comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
+ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
+comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
 
 III. Les produits animaux suivants ne peuvent être importés en Suisse ou transiter
 par celle-ci que dans les quantités mentionnées ci-après:
