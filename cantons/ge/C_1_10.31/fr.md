@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2018-04-07"
-source: "https://www.lexfind.ch/tolv/180411/fr"
+version: "2018-08-27"
+source: "https://www.lexfind.ch/tolv/180413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ vu les articles 2 et 8 de l’accord intercantonal sur la reconnaissance des dip
 vu la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique),
 arrête :
 
-Titre I Généralités, orientation, suivi de l'élève et effectifs des classes, direction, corps enseignant, élèves
-et parents
+Titre I(4) Généralités, formation obligatoire, orientation, suivi de l'élève et effectifs des classes, direction,
+corps enseignant, élèves et parents
 Chapitre I Dispositions générales
 Art. 1 Champ d'application
 Ce règlement est applicable aux élèves et apprentis inscrits :
@@ -42,7 +42,31 @@ Art. 2 Terminologie
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
 3 Est considérée comme une filière une formation soumise à un plan d'études et sanctionnée par un titre spécifique.
 
-Chapitre II Orientation, suivi de l'élève et effectifs des classes
+Chapitre II(4) Formation obligatoire, orientation, suivi de l'élève et effectifs des classes
+Art. 2A (4) Formation obligatoire – Principes
+1 La formation obligatoire jusqu'à 18 ans s'inscrit dans l'objectif de certification du plus grand nombre, en luttant notamment contre les ruptures de formation. Elle vise à permettre aux
+jeunes de s'insérer dans le monde du travail dans les meilleures conditions possibles.
+2 L’élève a une obligation de se former jusqu’au jour où il a atteint l’âge de 18 ans.
+3 Est dispensé de cette obligation l’élève qui a obtenu pendant sa minorité un titre du degré secondaire II.
+4 Le choix de la formation dépend, en particulier, des capacités de l'élève et de l'offre de formation du canton.
+Art. 2B (4) Formation obligatoire – Rôle du département
+1 Le département de l’instruction publique, de la formation et de la jeunesse (ci-après : département), en particulier les directions d'établissement, les enseignants et les membres du
+personnel administratif et technique chargés du suivi des élèves, veille au repérage précoce des élèves en risque de rupture de formation.
+2 Les représentants de l'autorité scolaire veillent également à soutenir les élèves en vue de leur maintien en formation.
+3 Lorsqu'une mesure de réorientation s'impose, la direction de l’établissement s’assure, en collaboration avec les services compétents, que l’élève est inscrit dans une formation
+répondant aux critères de l’article 2C.
+4 A ces fins, les représentants de l'autorité scolaire collaborent étroitement et régulièrement avec l'élève et ses parents.
+Art. 2C (4) Formation obligatoire – Définitions
+1 Une formation est qualifiante si elle débouche sur la délivrance d'un certificat de formation générale ou professionnelle reconnu par la Confédération ou le canton.
+2 Une formation est pré-qualifiante si elle constitue un prologue à une formation qualifiante au sens où elle permet à l’élève :
+a) d’expérimenter savoir-être et savoir-faire professionnels;
+b) de renforcer le savoir dans les disciplines principales;
+c) de construire un projet de formation solide et de développer la confiance en soi afin de suivre l’enseignement de l’année suivante avec succès (en voie de formation
+professionnelle ou générale).
+Art. 2D (4) Infraction aux dispositions sur la formation obligatoire
+En cas d'infraction aux dispositions sur la formation obligatoire, un rapport d'infraction est adressé à la direction générale de l'enseignement secondaire II par la direction de l'école ou
+par une autre subdivision sur délégation de la direction générale de l’enseignement secondaire II, laquelle est compétente pour prononcer les amendes selon l'article 39 de la loi sur
+l'instruction publique.
 Art. 3 Orientation de l'élève
 1 Les directions d'établissement poursuivent, avec les élèves et leurs parents, le travail de construction d'un parcours de formation, initié au degré secondaire I, qui tient compte des
 aspirations, des capacités et des résultats scolaires des élèves.
@@ -69,6 +93,7 @@ Art. 6 Effectifs des classes
 2 La constitution des classes et des cours tient compte des réorientations possibles en cours d’année et de l’insertion dans les classes et cours ordinaires des élèves issus des classes
 d’accueil et de transition, avec une attention toute particulière portée à la 12e année.
 3 En cours d'année, les effectifs moyens des classes d'un établissement ne doivent, en principe, pas dépasser les maxima suivants :
+
 a) classes du service de l'accueil du postobligatoire et du centre de la transition professionnelle : 11 élèves;
 b) centres de formation professionnelle, sauf centre de formation professionnelle commerce :
 1° attestation fédérale de formation professionnelle : 12 élèves,
@@ -98,13 +123,12 @@ de formation.
 l'enseignement secondaire II.
 
 Chapitre III Direction générale de l’enseignement secondaire II
-
 Art. 8 Directeur général de l'enseignement secondaire II
 1 Le directeur général de l'enseignement secondaire II détermine, met en place et contrôle les mesures nécessaires à l'enseignement et à la formation, aux procédures de qualification,
 à la délivrance des titres du secondaire II et du tertiaire B, à l'orientation, aux transferts, à l'assistance, à l'accompagnement et au soutien des élèves.
 2 Il veille à la cohérence globale de la formation entre les filières et les conférences des directeurs.
-3 Il conduit sa mission en lien avec les autres directions générales et services du département de l’instruction publique, de la culture et du sport (ci-après : département) pour assurer le
-développement harmonieux de tous les projets qui favorisent l'évolution de l'enseignement secondaire II et tertiaire B.
+3 Il conduit sa mission en lien avec les autres directions générales et services du département pour assurer le développement harmonieux de tous les projets qui favorisent l'évolution
+de l'enseignement secondaire II et tertiaire B.(4)
 4 Selon les besoins, il associe les représentants du corps enseignant – notamment ceux des associations professionnelles – et les milieux professionnels concernés.
 Art. 9 Directeur général de l'office pour l'orientation, la formation professionnelle et continue
 Le directeur général de l'office pour l'orientation, la formation professionnelle et continue coordonne, d'entente avec la direction générale de l'enseignement secondaire II et avec les
@@ -167,6 +191,7 @@ b) en collaboration avec les spécialistes attachés à l’établissement scola
 4 Le maître de classe ou de groupe est toujours informé des décisions relatives à ses élèves. Il est consulté préalablement lorsqu’il s’agit de décisions importantes.
 
 Chapitre V Participation des élèves et des parents
+
 Art. 15 Elèves
 Les domaines et les modalités de participation des élèves à la vie de l'établissement sont définis dans les dispositions internes propres à chaque établissement. La participation peut
 s’exercer au sein de la classe, du degré, de la section ou de l’école.
@@ -194,7 +219,6 @@ Art. 17 Elèves majeurs
 le commissaire d'apprentissage ou d'autres personnes prévues par la loi.
 
 Titre II Parcours scolaire de l'élève – Dispositions générales communes aux degrés secondaire II et
-
 tertiaire B
 Chapitre I Admission
 Art. 18 Mobilité des élèves
@@ -222,6 +246,8 @@ Exception
 de l'alinéa 1, et ce pour autant qu’ils s’acquittent préalablement du coût de leur formation.
 3 Les élèves qui en cours de formation, ne remplissent plus les conditions de domicile de l'alinéa 1 sont autorisés, sur demande de leurs parents ou sur leur demande s'ils sont majeurs,
 à achever leur formation dans le canton où ils l'ont entamée pour autant qu'ils soient arrivés à 2 ans au moins de l'obtention du titre.
+Art. 19A(4) Formation obligatoire
+Seuls les élèves visés à l'article 19, alinéa 1, lettre a, peuvent bénéficier des mesures relatives à la formation obligatoire jusqu'à 18 ans.
 Art. 20 Formation hors canton
 1 Les conditions de prise en charge par le département des frais d'une formation effectuée en dehors du canton de Genève sont réglées exclusivement par les conventions
 intercantonales.
@@ -255,6 +281,7 @@ Art. 22A(2) Inscriptions
 1 Les élèves non issus d'une école publique suissedoivent se présenter à la session d'inscription organisée chaque année par la direction générale de l'enseignement secondaire II et
 dont les modalités font l'objet d'une publication.
 2 Les élèves dont l'admission est conditionnée par des examens doivent construire un second projet de formation en cas d'échec aux examens de la filière visée.
+
 Art. 22B(2) Inscription hors délai
 1 Les élèves ne s'étant pas présentés à la séance d'inscription visée à l'article 22A peuvent envoyer leur dossier à la conférence des directeurs de la filière visée jusqu'au 7 juillet.
 2 Les élèves arrivant dans le canton au-delà du 7 juillet ne peuvent prétendre à la mise en place d'une session de rattrapage.
@@ -282,7 +309,6 @@ l'enseignement secondaire II pour les 13e et 14e années, qui déterminent l'ann
 est conditionnée par les résultats obtenus aux examens déjà effectués.
 4 Les élèves absents sans juste motif ne peuvent pas prétendre à l'évaluation.
 Art. 22F(2) Echec aux examens de 12 e année
-
 1 Les élèves en échec pour une entrée en 12 e année peuvent prétendre à l'admission dans la même année de scolarité et dans une filière pour laquelle ils ont atteints le seuil requis au
 sens de l'article 22D.
 2 L'intégration d'un élève échouant aux examens d'admission en maturité professionnelle dans un apprentissage, voie plein temps, hors apprentissage d'employé de commerce, est
@@ -336,6 +362,7 @@ au titre.(2)
 Chapitre III Conditions de promotion
 Art. 29 Principes
 1 Sous réserve des principes énoncés ci-après, les conditions de promotion sont déterminées par les règlements ad hoc propres à chaque filière.
+
 2 L'orientation des élèves constitue une part importante de la mission de l'école; dans cette optique, lors de l'analyse de l'octroi d'une promotion par dérogation ou d'un redoublement ou
 lors d'une réorientation, il doit être tenu compte des aptitudes de l'élève à mener à bien son projet de formation.
 3 Sont également prises en considération les circonstances ayant entraîné l'échec, les progrès accomplis, la fréquentation régulière des cours et le comportement de l'élève.
@@ -350,15 +377,16 @@ Voies de formation générale
 Voies de formation professionnelle
 
 4 Un élève ne peut bénéficier de cette mesure 2 années consécutives.
-Art. 31 Répétition d’une année
+Art. 31 Redoublement d’une année (4)
 1 L'octroi d'un redoublement n'est pas un droit.
 2 La direction d’un établissement, sur proposition de la conférence des maîtres de la classe ou du groupe ou, dans des cas exceptionnels, de sa propre initiative, peut autoriser un
-élève non promu à répéter l’année.
+élève non promu à redoubler l’année.(4)
 3 Dans les voies de formation générale, cette mesure ne peut être accordée qu'une seule fois par filière.
 4 Un élève ayant bénéficié d’un redoublement ne peut prétendre ni à un triplement de l’année ni à un redoublement de l’année immédiatement supérieure.
-5 L'année de classe préparatoire ne peut être répétée.
-6 Dans les voies de formation professionnelle duale, la répétition d'une année est conditionnée à la prolongation du contrat d'apprentissage par l'employeur.
-7 Est réservée l’application de l’article 37, alinéa 1.
+5 L'année de classe préparatoire ne peut être redoublée. (4)
+6 Dans les voies de formation professionnelle duale, le redoublement d'une année est conditionné à la prolongation du contrat d'apprentissage par l'employeur. (4)
+7 La direction générale de l'enseignement secondaire II peut accorder un redoublement supplémentaire pour de justes motifs, tels que des problèmes de santé ou un accident. (4)
+8 Est réservée l’application de l’article 37, alinéa 1. (4)
 
 Chapitre IV Essai, transfert ou interruption de l'année scolaire
 Art. 32 Essai
@@ -366,7 +394,6 @@ Aux conditions fixées dans les règlements ad hoc propres à chaque filière, u
 par dérogation à l’année supérieure ou lors d'un redoublement.
 Art. 33 Transfert
 1 Sous réserve des places disponibles, un transfert d’une filière à l’autre est possible.
-
 2 Les conditions de transfert, basées sur la prise en compte des acquis de formation, sont réglées par des dispositions internes publiées chaque année par la direction générale de
 l’enseignement secondaire II.
 3 Un transfert peut entraîner des examens et/ou un rattrapage spécifique à la charge de l'élève.
@@ -377,8 +404,9 @@ Art. 34 Elèves quittant l’école
 1 L’établissement offre aide et conseil à l’élève qui interrompt ses études et quitte l’école dans sa recherche d’une nouvelle intégration scolaire ou professionnelle en collaboration avec
 les services compétents.
 2 L'année scolaire de l'élève qui a quitté l'école avant le 30 septembre n'est pas prise en considération dans l'application de l'article 31. (1)
-3 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 qu'une seule fois durant la scolarité aux degrés secondaire II ou tertiaire B.
-4 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 en classe préparatoire.
+3 L'élève mineur ne peut être désinscrit conformément à l'alinéa 2 que pour autant qu'il prouve être inscrit dans une formation répondant aux critères de l’article 2C. (4)
+4 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 qu'une seule fois durant la scolarité aux degrés secondaire II ou tertiaire B. (4)
+5 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 en classe préparatoire. (4)
 
 Chapitre V Obtention du certificat ou diplôme final
 Art. 35 Candidat aux examens finaux
@@ -415,8 +443,9 @@ Formations professionnelles
 
 Chapitre VI Voies de droit
 Art. 39 Recours hiérarchique
-1 Les décisions d'une direction d'un établissement des degrés secondaire II ou tertiaire B (ci-après : établissement) peuvent faire l'objet d'un recours en première instance à la direction
-générale de l'enseignement secondaire II. Le recours lui est adressé par écrit dans un délai de 30 jours dès la communication de la décision.
+1 Les décisions d'une direction d'un établissement des degrés secondaire II ou tertiaire B (ci-après : établissement), ou d’une autre subdivision du département dispensant une formation
+au sens de l’article 2C, peuvent faire l'objet d'un recours en première instance auprès de la direction générale de l'enseignement secondaire II. Le recours lui est adressé par écrit dans
+un délai de 30 jours dès la communication de la décision.(4)
 2 Demeurent réservées les voies de droit relatives aux décisions de l’office pour l’orientation, la formation professionnelle et continue, prévues aux articles 48, 82, alinéa 6, et 83 de la
 loi sur la formation professionnelle, du 15 juin 2007.
 3 Les notes scolaires ainsi que l'évaluation, chiffrée ou non, d'un travail ou d'un stage ne peuvent être revues par l'autorité de recours. Elles ne peuvent pas faire l'objet d'un recours,
@@ -424,6 +453,7 @@ sauf pour motif d'illégalité ou d'arbitraire dans les cas suivants :
 a) non-promotion;
 b) attribution d'une note ou appréciation insuffisante, annuelle ou de promotion, reprise ultérieurement comme note ou appréciation de diplôme ou de certificat final. Le délai de
 recours court dès la communication de la note ou de l'appréciation.
+
 4 Lorsque le recours porte sur le résultat de travaux écrits, les requérants peuvent consulter les travaux qui font l'objet du recours.
 5 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 40 Recours à la chambre administrative de la Cour de justice
@@ -456,7 +486,6 @@ c) à partir de la troisième absence à une évaluation annoncée.
 7 L’élève est tenu de faire tout ce qui est en son pouvoir pour récupérer le retard scolaire lié à une absence.
 Art. 43 Absences non excusées
 1 Toute absence pour laquelle aucune demande d'excuse n'a été remise dans le délai prescrit par la direction de l'établissement ou dont le motif n'a pas été reconnu valable est
-
 considérée comme une absence non excusée.
 2 Sont également considérées comme non excusées les absences d'un élève coïncidant avec la période pour laquelle une demande de congé a été refusée par la direction de
 l'établissement.
@@ -511,8 +540,11 @@ a) l'exclusion d'un établissement, d'une école ou d'un centre de formation pro
 b) l'exclusion, pour 1 année au plus, de toute filière à plein temps d'une école ou d'un centre de formation professionnelle;
 c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
 5 L'exclusion d'un élève peut être au besoin assortie d'une mesure d'accompagnement éducatif ou de soutien psychologique, après consultation des parents ou des représentants
+
 légaux des élèves mineurs. Les services de l’office de l'enfance et de la jeunesse, l'office médico-pédagogique, ou d'autres institutions peuvent être sollicités à cet effet.
-6 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
+6 Une exclusion d'un élève mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2 semaines scolaires d'affilée pour la voie duale doit obligatoirement être assortie
+d'une mesure visée à l'alinéa 5.(4)
+7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève. (4)
 Art. 50 Conseil de discipline
 1 Le conseil de discipline est saisi par le secrétaire général du département ou par son représentant, au plus tard 10 jours scolaires après la commission des faits ou la prise de
 connaissance de ceux-ci par la direction de l'établissement ou du centre de formation professionnelle.
@@ -543,9 +575,8 @@ recours est de 30 jours pour les décisions finales et de 10 jours pour les déc
 
 Titre IV Taxes, assurance-accidents, fournitures scolaires, fonds spéciaux, prix et concours
 Art. 53 Taxe de formation
-1 Une taxe de formation de 500 F par semestre est perçue par le département.
+1 Une taxe de formation de 500 francs par semestre est perçue par le département.
 2 Sont exonérés du paiement de la taxe de formation les élèves remplissant les conditions posées aux articles 54 à 56.
-
 Art. 54 Elèves de l’enseignement secondaire II – Formation générale
 Sont exonérés du paiement de la taxe de formation les élèves suivants de l’enseignement secondaire II poursuivant une formation générale :
 a) l'élève genevois, quel que soit le lieu de son domicile ou celui de ses parents;
@@ -593,15 +624,16 @@ Art. 59 Fournitures et matériel scolaire
 1 Les dispositions communes aux établissements d'une même filière listent les fournitures et le matériel prêtés aux élèves.
 2 Un dépôt de garantie peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaires mis à disposition des élèves.
 Art. 60 Attestations et duplicatas
-1 Le département est autorisé à percevoir un émolument de 30 F pour toute demande de duplicatas relatifs aux documents suivants :
+1 Le département est autorisé à percevoir un émolument de 30 francs pour toute demande de duplicatas relatifs aux documents suivants :
 a) un titre (certificat, diplôme ou attestation) délivré;
 b) un bulletin de notes;
 c) un procès-verbal du titre.
-2 Il est également autorisé à percevoir un émolument de 10 F pour l'établissement des documents suivants :
+2 Il est également autorisé à percevoir un émolument de 10 francs pour l'établissement des documents suivants :
 a) une attestation de scolarité;
 b) une carte d'élève.
-3 Lorsque la requête implique des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 10 F par demi-heure supplémentaire.
+3 Lorsque la requête implique des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 10 francs par demi-heure supplémentaire.
 Art. 61 Prix et concours
+
 Aucun prix de concours ne peut être institué dans les établissements scolaires des degrés secondaire II et tertiaire B sans l’autorisation du département.
 Art. 62 Conditions de l’autorisation
 L’autorisation de créer un prix de concours pour les élèves est soumise aux conditions suivantes :
@@ -637,7 +669,6 @@ cantonal;
 e) les écoles supérieures;
 f) les formations complémentaires à un titre du degré secondaire II. (2)
 2 Le service de l'accueil du degré secondaire II et le centre de la transition professionnelle font également l'objet d'un règlement ad hoc du Conseil d'Etat.
-
 Art. 67 Dispositions communes aux établissements d’une même filière
 1 Des dispositions communes aux établissements dispensant l’enseignement d’une même filière, approuvées par la direction générale de l’enseignement secondaire II, complètent le
 règlement de formation ou d’études.
@@ -682,8 +713,10 @@ Entrée en vigueur
 28.08.2017
 
 28.03.2018
+06.06.2018
 
 07.04.2018
+27.08.2018
 
 Modifications :
 1. n.t. : 34/2
@@ -691,3 +724,5 @@ Modifications :
 n.t. : 1/g, 22, 28/4, 66/1f;
 a. : 23
 3. n.t. : 58/3, 58/5
+4. n. : 2A, 2B, 2C, 2D, 19A, ( d. : 31/7 >> 31/8) 31/7, ( d. : 34/3-4 >> 34/4-5) 34/3, ( d. : 49/6 >> 49/7) 49/6;
+n.t. : titre I, chap. II du titre I, 8/3, 31 (note), 31/2, 31/5, 31/6, 39/1
