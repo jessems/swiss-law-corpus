@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.58"
 title: "Règlement du centre de formation professionnelle commerce"
 lang: "fr"
-version: "2017-08-28"
-source: "https://www.lexfind.ch/tolv/180477/fr"
+version: "2018-08-27"
+source: "https://www.lexfind.ch/tolv/180479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32033"
 format: "pdf"
 ---
@@ -195,35 +195,25 @@ Informatique de gestion
 capacité d'employé de commerce, d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
 
 Chapitre II Stages et pratique professionnelle à l'Espace Entreprise
-Art. 25 Pratique professionnelle intégrée
+Art. 25 Pratique professionnelle (1)
 1 L'apprenti employé de commerce ou assistant de bureau effectue sa pratique professionnelle dans un lieu prévu à cet effet.
 2 Dans ce cadre, il peut être placé en stage dans une administration externe sous la responsabilité d'un formateur du lieu de pratique professionnelle concerné.
 Art. 26 Stage en entreprise
 Les personnes formées au centre à plein temps peuvent être tenues, durant la formation, d'effectuer un ou des stages en entreprise organisés par le centre conformément au plan
 d'études.
-Art. 27 Evaluation du travail en pratique professionnelle intégrée
-Pour les apprentis employés de commerce
-
-1 Chaque stage à l'Espace Entreprise donne lieu à des évaluations :
+Art. 27(1) Evaluation du travail en pratique professionnelle intégrée pour les apprentis assistants de bureau
+1 Les apprentis effectuent leur pratique professionnelle dans le lieu de pratique professionnelle durant les 2 ans de leur formation (2 jours en 1 re année et 3 jours en 2 e année).
+2 Les formateurs en pratique professionnelle effectuent une évaluation continue en remplissant un diagramme de compétences et en faisant des bilans réguliers avec l'apprenti.
+3 Au terme des 2 ans les apprentis obtiennent un nombre de points qui sont comptabilisés pour l'établissement de la note de la partie « entreprise » de l'attestation fédérale de
+formation professionnelle.
+Art. 27A(1) Evaluation du travail en pratique professionnelle pour les apprentis employés de commerce
+1 Les apprentis employés de commerce effectuent un semestre de pratique professionnelle en 2 e année et un mois en 3 e année.
+2 La pratique se découpe en plusieurs stages.
+3 Chaque stage donne lieu à des évaluations :
 a) sur les prestations que le stagiaire a fournies. Le stagiaire est informé de l'objet de chaque évaluation, des objectifs évalués et du moment de l'évaluation. Ces évaluations
 comptent pour l'établissement de la note de la partie « entreprise » du certificat fédéral de capacité;
 b) basées sur l'observation de l'attitude du stagiaire. Ces évaluations sont notifiées en temps réel au stagiaire.
-2 En cas d’insuffisance, le stage n’est pas validé et la note de 1,0 est attribuée. Sous réserve de l’acceptation par la direction, le stagiaire peut effectuer un stage supplémentaire pour
-débloquer la validation de son stage.
-Pour les apprentis assistants de bureau
-
-3 Les apprentis effectuent leur pratique professionnelle dans le lieu de pratique professionnelle durant les 2 ans de leur formation (2 jours en 1 re année et 3 jours en 2 e année).
-4 Les formateurs en pratique professionnelle effectuent une évaluation continue en remplissant un diagramme de compétences et en faisant des bilans réguliers avec l'apprenti.
-5 Au terme des 2 ans les apprentis obtiennent un nombre de points qui sont comptabilisés pour l'établissement de la note de la partie « entreprise » de l'attestation fédérale de
-formation professionnelle.
-Art. 28 Non-validation du stage pour les employés de commerce
-1 Le stagiaire ayant un stage non validé (note 1,0) peut postuler pour effectuer un stage de remédiation de 2 semaines qui a lieu à la fin du mois de juin.
-2 La demande d’inscription est une démarche qui doit être effectuée par le stagiaire. Elle se fait au moyen d'une lettre de motivation dactylographiée qui doit être envoyée dans le délai
-fixé par l'Espace Entreprise.
-3 La direction statue sur l'acceptation de l'inscription au stage de remédiation.
-4 Si la demande de remédiation est adressée hors délai ou si la lettre n'est pas conforme aux règles d'usage, l'inscription n’est pas prise en compte et la note de 1,0 est maintenue pour
-le stage concerné.
-5 Dans le cas où 2 stages sont non validés durant la même année scolaire, le stagiaire n'est pas accepté en stage de remédiation.
+Art. 28(1)
 
 Chapitre III Conditions de promotion
 Art. 29 Coefficients
@@ -269,8 +259,14 @@ Art. 37 Conditions de promotion en formation professionnelle initiale d'employé
 Est promu l’élève qui obtient les résultats suivants :
 a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
 b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 1,5 point.
-Art. 38 Conditions de promotion en formation professionnelle initiale d'employé de commerce profil E, voie plein temps
-Est promu l’élève qui satisfait cumulativement aux conditions suivantes :
+Art. 38(1) Conditions de promotion en formation professionnelle initiale d'employé de commerce profil E, voie plein temps
+1 Est promu au terme des 1 er et 2 e semestres scolaires l’élève qui satisfait cumulativement aux conditions suivantes :
+a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
+b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 2,0 points;
+c) au maximum 2 branches inférieures à 4,0;
+d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suivantes : français, anglais, économie et société (E&S) et information, communication et
+administration (ICA).
+2 Est promu au terme de la 2 e année l’élève qui satisfait cumulativement aux conditions suivantes :
 Pour la partie scolaire
 
 a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
@@ -278,38 +274,46 @@ b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale 
 c) au maximum 2 branches inférieures à 4,0;
 d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suivantes : français, anglais, économie et société (E&S) et information, communication et
 
-administration (ICA).
+administration (ICA);
 Pour la partie pratique professionnelle
 
 e) une moyenne égale ou supérieure à 4,0.
-Art. 39 Conditions de promotion en formation professionnelle initiale d'employé de commerce profil B, voie plein temps
-Est promu l’élève qui satisfait cumulativement aux conditions suivantes :
+Art. 39(1) Conditions de promotion en formation professionnelle initiale d'employé de commerce profil B, voie plein temps
+1 Est promu au terme des 1 er et 2 e semestres scolaires l’élève qui satisfait cumulativement aux conditions suivantes :
+a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
+b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 2,0 points;
+c) au maximum 2 branches inférieures à 4,0 dans les disciplines spécifiques à la voie plein temps;
+d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suivantes : français, anglais, économie et société (E&S) et information, communication et
+administration (ICA).
+2 Est promu au terme de la 2 e année l’élève qui satisfait cumulativement aux conditions suivantes :
 Pour la partie scolaire
 
 a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
 b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 2,0 points;
 c) au maximum 2 branches inférieures à 4,0 dans les disciplines spécifiques à la voie plein temps;
 d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suivantes : français, anglais, économie et société (E&S) et information, communication et
-administration (ICA).
+administration (ICA);
 Pour la partie pratique professionnelle
 
 e) une moyenne de pratique professionnelle égale ou supérieure à 4,0.
-Art. 40 Non-promotion à l'issue d'un semestre de formation professionnelle initiale d'employé de commerce, voie plein temps
-1 Un élève qui ne remplit pas les conditions de promotion à l'issue du 1 er, 2 e ou 3 e semestre peut être promu provisoirement au semestre suivant.
+Art. 40(1) Non-promotion à l'issue d'un semestre de formation professionnelle initiale d'employé de commerce, voie plein temps
+1 Un élève qui ne remplit pas les conditions de promotion à l'issue du 1 er, 2 e ou 3 e semestre scolaire peut être promu provisoirement.
 2 L'élève ne peut obtenir qu'une seule promotion provisoire sur l'ensemble du cursus.
-3 L'élève en profil E qui échoue une seconde fois au terme des 2 e , 3 e et 4 e semestres peut être transféré en profil B. L'élève peut être autorisé à redoubler; il ne peut toutefois répéter
-qu'une année scolaire complète.
-4 L'élève en profil B qui échoue une seconde fois au terme des 2 e , 3 e ou 4 e semestres ne peut redoubler qu'une année scolaire complète ou voir son contrat d'apprentissage résilié.
-5 Un élève en échec au terme du 5 e semestre est autorisé à effectuer le 6 e semestre.
+3 L'élève en profil E qui échoue une seconde fois au terme du 2 e ou 3 e semestre scolaire peut être transféré en profil B. L'élève peut être autorisé à redoubler; il ne peut toutefois
+répéter qu'une année scolaire complète.
+4 L'élève en profil B qui échoue une seconde fois au terme du 2 e ou 3 e semestre scolaire ne peut redoubler qu'une année scolaire complète ou voir son contrat d'apprentissage résilié.
 Art. 41 Résiliation du contrat d'apprentissage pour la formation d'employé de commerce et d'assistant de bureau
 1 Lorsque la personne en formation plein temps ne fait pas preuve des aptitudes indispensables à l'exercice de la profession, la direction du centre peut résilier le contrat en avertissant
 immédiatement l'office pour l'orientation, la formation professionnelle et continue.
 2 Toute résiliation pour inaptitude doit reposer sur une évaluation régulière des notes et/ou des rapports circonstanciés du centre. Cette résiliation entraîne l'exclusion de la formation
 considérée.
-Art. 42 Obtention du certificat semestriel en formation professionnelle initiale d'employé de commerce
-Un certificat est décerné, pour chacun des semestres 1 à 4, à l’élève, promu sans dérogation, qui obtient une moyenne générale semestrielle supérieure ou égale à 5,0.
+Art. 42(1) Obtention du certificat semestriel en formation professionnelle initiale d'employé de commerce
+Un certificat est décerné, pour chacun des semestres scolaires 1 à 3, à l’élève, promu sans dérogation, qui obtient une moyenne générale semestrielle supérieure ou égale à 5,0.
 Art. 43 Conditions de promotion en maturité professionnelle
 Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 29 juin 2016.
+Art. 43A(1) Changement de profil en formation professionnelle initiale d'employé de commerce, voie plein temps
+Les conditions de changement entre le profil E et le profil B de la filière maturité professionnelle sont réglées par des dispositions internes publiées chaque année par la direction
+générale de l’enseignement secondaire II.
 
 Chapitre IV Procédure de qualification, conditions de réussite, échec au titre
 Art. 44 Certificat fédéral de capacité et attestation fédérale de formation professionnelle
@@ -338,7 +342,7 @@ c) aucune moyenne ne doit être inférieure à 2,5;
 d) la note du projet final est égale ou supérieure à 4,0.
 Formation complémentaire menant à la filière bachelor of science HES-SO en économie d'entreprise
 
-2 La formation complémentaire menant à la filière bachelor of science HES-SO en économie d'entreprise est réussie aux conditions suivantes :
+2 La formation complémentaire menant à la filière bachelor of science HES‑SO en économie d'entreprise est réussie aux conditions suivantes :
 a) la moyenne générale est égale ou supérieure à 4,0;
 b) la somme des écarts négatifs pondérés par rapport à la note 4,0 ne comporte pas plus de 2,0 points;
 c) aucune moyenne ne doit être inférieure à 2,5.
@@ -358,7 +362,8 @@ L'école publie chaque année les modalités d'inscription à la procédure d'ad
 Art. 52 Conditions d’admission
 1 Sont admissibles les candidats en possession d'un titre du degré secondaire II défini par les plans d'études cadre fédéraux, dont la liste est publiée chaque année par l'école.
 2 Les personnes qui préparent un titre du degré secondaire II peuvent être admises « sous réserve de l'obtention du titre ».
-3 Dans le cas où le nombre de candidats admissibles dépassent le nombre de places disponibles, la sélection se fait sur dossier, en tenant compte notamment des résultats obtenus au
+
+3 Dans le cas où le nombre de candidats admissibles dépasse le nombre de places disponibles, la sélection se fait sur dossier, en tenant compte notamment des résultats obtenus au
 certificat fédéral de capacité.
 
 Chapitre III Contenu de la formation, évaluation et conditions de promotion
@@ -366,7 +371,6 @@ Art. 53 Contenu de la formation
 1 Un module se compose d'une ou de plusieurs unités de cours décrites dans le plan de formation et le plan d'études cantonal.
 2 Une unité de cours est une séquence pédagogique théorique ou pratique dont la note est pondérée en fonction de son importance dans la formation.
 3 Le projet informatique en équipe porte sur la modélisation et la réalisation d'une application informatique. En principe, il est réalisé en groupe de 3 étudiants.
-
 Art. 54 Principes généraux
 Les prestations des étudiants et leur progression dans la formation scolaire font l'objet d'évaluations périodiques.
 Art. 55 Notes
@@ -378,7 +382,7 @@ Art. 57 Conditions de promotion de 1 re en 2 e année
 Est promu de 1 re en 2 e année l'étudiant qui a validé tous les modules de 1 re année conformément à l'article 56.
 Art. 58 Répétition d'un ou de plusieurs modules de la formation
 1 Le ou les modules non acquis peuvent être répétés une fois.
-2 Sur préavis du conseil de classe, la direction peut autoriser, l'étudiant à répéter une deuxième fois un module, pour de justes motifs.
+2 Sur préavis du conseil de classe, la direction peut autoriser l'étudiant à répéter une deuxième fois un module, pour de justes motifs.
 Art. 59 Dispense
 1 En cas de non-validation d'un module, une dispense peut être accordée à un étudiant qui a obtenu une moyenne égale ou supérieure à 5,0 dans une unité de cours.
 2 Aucune dispense n'est accordée dans le cadre de modules interdisciplinaires.
@@ -436,10 +440,19 @@ C 1 10.58
 
 R du centre de formation professionnelle commerce
 
-Modification : néant
-
 Date d'adoption
-28.06.2017
 
 Entrée en vigueur
+
+28.06.2017
+
 28.08.2017
+
+27.06.2018
+
+27.08.2018
+
+Modifications :
+1. n. : 27A, 43A;
+n.t. : 25 (note), 27, 38, 39, 40, 42;
+a. : 28
