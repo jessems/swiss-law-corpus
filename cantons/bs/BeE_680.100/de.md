@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 680.100"
 title: "Benützungs- und Gebührenreglement Baslerhofscheune Bettingen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/22952/de"
+version: "2018-08-27"
+source: "https://www.lexfind.ch/tolv/22954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5222"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ BeE 680.100
 Benützungs- und Gebührenreglement Baslerhofscheune
 Bettingen (Benützungs- und Gebührenreglement
 Baslerhofscheune)
-Vom 14. Dezember 2015 (Stand 1. Januar 2016)
+Vom 14. Dezember 2015 (Stand 27. August 2018)
 Der Gemeinderat Bettingen,
-gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 1),
-erlässt folgende Reglement:
+gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1), 2)
+beschliesst:
 
 § 1
 
@@ -61,12 +61,15 @@ dem Eingangsdatum der Anmeldung.
 2
 Die Räumlichkeiten der Baslerhofscheune können nur von volljährigen Personen gemietet werden.
 3
-Das Mietrecht kann nicht auf eine andere Person oder Gruppe / Verein übertragen werden.
+Das Mietrecht kann nicht auf eine andere Person oder Gruppe /
+Verein übertragen werden.
 1
 
 1)
+2)
 
 BeE 111.100
+Fassung vom 23. Juli 2018, in Kraft seit 27. August 2018 (KB 22.08.2018)
 
 1
 
@@ -75,15 +78,16 @@ BeE 680.100
 Bettingen: Einwohnergemeinde
 
 Bei Benutzung der Räumlichkeiten durch Minderjährige muss das
-Benutzungsgesuch von einer volljährigen Person gestellt werden. Diese Person hat die Aufsicht und Verantwortung für den Anlass zu übernehmen.
+Benutzungsgesuch von einer volljährigen Person gestellt werden. Diese Person hat die Aufsicht und Verantwortung für den Anlass zu
+übernehmen.
 4
 
 § 4
 
 Benützungsbewilligung
 
-Zuständig für die Benützung und Vermietung der Räumlichkeiten ist
-die Einwohnergemeinde Bettingen. Der Gemeinderat entscheidet
+Zuständig für die Benützung und Vermietung der Räumlichkeiten
+ist die Einwohnergemeinde Bettingen. Der Gemeinderat entscheidet
 über längerfristige und regelmässige Vermietungen.
 2
 Die Benützungsbewilligung wird auf entsprechendes Gesuch hin
@@ -143,9 +147,8 @@ Die Benutzerinnen und Benutzer sind verpflichtet, zu den Räumlichkeiten und der
 weder etwas aufgehängt noch befestigt werden. Befestigungen am
 Mobiliar dürfen nur mit problemlos entfernbaren Klebstreifen erfolgen.
 4
-Die Benutzerinnen und Benutzer haften für Schäden. Die Gemeindeverwaltung ist nach eigenem Ermessen berechtigt, bei Veranstaltungen mit grösserem Schadenpotential vorgängig eine Sicherheitsleistung zu verlangen, welche in Korrelation mit der Anzahl Benutzerinnen oder Benutzer, der Veranstaltungsart und Benützungsdauer steht.
-Vor Hinterlegung der Sicherheitsleistung auf dem dafür bezeichneten
-Konto der Gemeindeverwaltung oder in bar wird die Benützungsbewilligung nicht erteilt.
+Die Benutzerinnen und Benutzer haften für Schäden. Die Gemeindeverwaltung ist nach eigenem Ermessen berechtigt, bei Veranstaltungen mit grösserem Schadenpotential vorgängig eine Sicherheitsleistung zu verlangen, welche in Korrelation mit der Anzahl Benutzerinnen oder Benutzer, der Veranstaltungsart und Benützungsdauer
+steht. Vor Hinterlegung der Sicherheitsleistung auf dem dafür bezeichneten Konto der Gemeindeverwaltung oder in bar wird die Benützungsbewilligung nicht erteilt.
 5
 Die Kosten für fehlende oder beschädigte Gegenstände werden in
 Rechnung gestellt.
@@ -157,7 +160,7 @@ insbesondere Fackeln, Finnenkerzen und dergleichen ist verboten.
 8
 In sämtlichen Räumen und im Innenhof ist Pyrotechnik verboten.
 9
-Es ist verboten, Hunde oder andere Tiere in die Innenräume mitzunehmen (ausgenommen sind Assistenzhunde). Im Innenhof ist ein genereller Leinenzwang für Hunde 2).
+Es ist verboten, Hunde oder andere Tiere in die Innenräume mitzunehmen (ausgenommen sind Assistenzhunde). Im Innenhof ist ein genereller Leinenzwang für Hunde 3).
 10
 Die Benutzerinnen und Benutzer haben die polizeilichen Vorschriften für die Sicherheit (Brandschutz, Notfallwege etc.) einzuhalten.
 3
@@ -193,7 +196,7 @@ Die Gäste müssen darauf hingewiesen werden, dass beim Verlassen
 des Gebäudes sämtliche Lärmemissionen zu vermeiden sind (angrenzende Wohnhäuser).
 1
 
-2)
+3)
 
 SG 365.110 § 5 Abs. 2
 
@@ -218,7 +221,8 @@ erfolgen.
 
 Verantwortlichkeiten
 
-Die passende Bestuhlung wird durch die bzw. den Hausverantwortlichen bereitgestellt; die Hebebühne darf nur durch geschultes Gemeindepersonal bedient werden.
+Die passende Bestuhlung wird durch die bzw. den Hausverantwortlichen bereitgestellt; die Hebebühne darf nur durch geschultes
+Gemeindepersonal bedient werden.
 2
 Hinweise der bzw. des Hausverantwortlichen sind zu beachten.
 3
@@ -239,8 +243,7 @@ Handwerkerinnen und Handwerker oder Lieferantinnen und Lieferanten erhalten den 
 Einwohnergemeinde oder von der Hausverantwortlichen bzw. dem
 Hausverantwortlichen.
 3
-Geht ein Schlüssel des Schliessplans verloren, so haftet die Besitzerin
-bzw. der Besitzer zum Zeitpunkt des Verlustes für die Folgen. Die
+Geht ein Schlüssel des Schliessplans verloren, so haftet die Besitzerin bzw. der Besitzer zum Zeitpunkt des Verlustes für die Folgen. Die
 Einwohnergemeinde entscheidet, ob der Schliessplan geändert und
 die Schlösser gewechselt werden müssen. Allfällige Kosten gehen zu
 Lasten der verursachenden Schlüsselinhaberin bzw. des verursachenden Schlüsselinhabers.
@@ -254,14 +257,14 @@ Wer bei Festen und anderen vorübergehenden Veranstaltungen
 wirten möchte, d.h. gegen Entgelt Getränke und/oder Esswaren zum
 Konsum an Ort und Stelle anbieten will, benötigt hierfür eine Gelegenheits- und Festwirtschaftsbewilligung.
 2
-Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 3).
+Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 4).
 3
-Bei gemeindeeigenen Veranstaltungen wird in Anwendung des Gastgewerbegesetzes keine Bewilligung benötigt, auch dann nicht, wenn
-die Gemeinde Bettingen selber Getränke / Speisen zum Konsum an
-Ort und Stelle gegen Entgelt abgibt.
+Bei gemeindeeigenen Veranstaltungen wird in Anwendung des
+Gastgewerbegesetzes keine Bewilligung benötigt, auch dann nicht,
+wenn die Gemeinde Bettingen selber Getränke / Speisen zum Konsum an Ort und Stelle gegen Entgelt abgibt.
 1
 
-3)
+4)
 
 4
 
