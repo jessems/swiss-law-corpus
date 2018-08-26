@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2017-01-18"
-source: "https://www.lexfind.ch/tolv/175483/fr"
+version: "2018-08-27"
+source: "https://www.lexfind.ch/tolv/175484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -172,11 +172,24 @@ Enseignement à domicile
 a) la personne ou les personnes chargées de l’enseignement;
 b) les mesures prises pour assurer un enseignement correspondant au plan d'études romand.
 4 Cet avis doit être renouvelé chaque année et lors de chaque changement de résidence habituelle de l’enfant.
+Art. 16(9) Formation obligatoire – Principes
+1 L’élève a une obligation de se former jusqu’au jour où il a atteint l’âge de 18 ans.
+2 Est dispensé de cette obligation l’élève qui a obtenu pendant sa minorité un titre du degré secondaire II.
+Art. 17(9) Formation obligatoire – Définitions
+1 Une formation est qualifiante si elle débouche sur la délivrance d'un certificat de formation générale ou professionnelle reconnu par la Confédération ou le canton.
+2 Une formation est pré-qualifiante si elle constitue un prologue à une formation qualifiante au sens où elle permet à l’élève :
+a) d’expérimenter savoir-être et savoir-faire professionnels;
+b) de renforcer le savoir dans les disciplines principales;
+c) de construire un projet de formation solide et de développer la confiance en soi afin de suivre l’enseignement de l’année suivante avec succès (en voie de formation
+professionnelle ou générale).
+
+Art. 18(9) Infraction aux dispositions sur l’instruction obligatoire
+En cas d'infraction aux dispositions sur l'instruction obligatoire, le service est compétent pour prononcer l'amende, conformément à l'article 45 de la loi.
 
 Titre III Dispositions finales et transitoires
-Art. 16 Clause abrogatoire
+Art. 19(9) Clause abrogatoire
 Le règlement relatif à l’enseignement privé, du 28 juillet 1971, est abrogé.
-Art. 17 Entrée en vigueur
+Art. 20(9) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2008.
 
 RSG
@@ -217,6 +230,10 @@ R relatif à l’enseignement privé
 27.01.2016
 18.01.2017
 
+06.06.2018
+
+27.08.2018
+
 Modifications :
 1. n. : 13/3
 2. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
@@ -229,3 +246,4 @@ l'enfance et de la jeunesse » : 1/5, 6
 8. n. : 5/3, 11/f, 12/1h;
 n.t. : 1, 2, 3/3, 5/2, 6, 7/1a, 7/1e, 7/1f, 7/1h, 7/1i, 8, 9/1, 11/d, 11/e 1°, chap. IV du titre I, 12/1 phr. 1, 12/1d, 12/1e, 12/1f, 12/1g, 14/1, 15;
 a. : 7/2, chap. III du titre I ( d. : chap. IV-V du titre I >> chap. III-IV du titre I), 10, 12/2
+9. n. : (d. : 16-17 >> 19-20) 16, 17, 18
