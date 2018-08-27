@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2016"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2017"
 lang: "fr"
-version: "2017-09-05"
-source: "https://www.lexfind.ch/tolv/21534/fr"
+version: "2018-08-28"
+source: "https://www.lexfind.ch/tolv/21536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
 Ordonnance
-du 5 septembre 2017
+du 28 août 2018
 
-indiquant les effectifs au 31 décembre 2016 de la population
+indiquant les effectifs au 31 décembre 2017 de la population
 dite légale des communes du canton de Fribourg
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 6 al. 1 de la loi du 7 février 2006 sur la statistique cantonale ;
@@ -22,7 +22,7 @@ Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
 Art. 1
-Les effectifs au 31 décembre 2016 de la population dite légale des
+Les effectifs au 31 décembre 2017 de la population dite légale des
 communes du canton de Fribourg sont publiés en annexe à la présente
 ordonnance.
 Art. 2
@@ -30,153 +30,156 @@ Cette ordonnance entre en vigueur immédiatement.
 
 1
 
-Effectifs de la population au 31 décembre 2016 – O
+Effectifs de la population au 31 décembre 2017 – O
 
 111.13
 
-Population dite légale au 31 décembre 2016
+Population dite légale au 31 décembre 2017
 Communes
 
-Population
-dite légale
+Population dite légale
 
-DISTRICT DE LA SARINE – 31 communes
+DISTRICT DE LA SARINE – 30 communes
 Arconciel
 Autigny
 Avry
 Belfaux
 La Brillaz
 
-913
-792
-1 864
-3 348
-1 983
+916
+793
+1 880
+3 338
+2 028
 
 Chénens
-Chésopelloz
 Corminbœuf
 Corserey
 Cottens
-
-844
-130
-2 324
-409
-1 473
-
 Ependes
+
+858
+2 563
+422
+1 497
+1 111
+
 Ferpicloz
 Fribourg/Freiburg
 Gibloux
 Givisiez
-
-1 117
-277
-38 829
-7 236
-3 178
-
 Granges-Paccot
+
+283
+38 422
+7 306
+3 199
+3 686
+
 Grolley
-Hauterive (FR)
+Hauterive
 Marly
 Matran
-
-3 606
-1 945
-2 431
-8 185
-1 533
-
 Le Mouret
+
+1 899
+2 496
+8 201
+1 523
+3 134
+
 Neyruz
 Noréaz
 Pierrafortscha
 Ponthaux
-
-3 156
-2 587
-652
-148
-723
-
 Prez-vers-Noréaz
+
+2 593
+695
+154
+727
+1 109
+
+2
+
+Effectifs de la population au 31 décembre 2017 – O
+
+Communes
+
+111.13
+Population dite légale
+
 Senèdes
 La Sonnaz
 Treyvaux
 Villars-sur-Glâne
-
-1 043
-157
-1 092
-1 449
-12 128
-2
-
-Effectifs de la population au 31 décembre 2016 – O
-
-Communes
 Villarsel-sur-Marly
+
+158
+1 129
+1 448
+12 114
+85
+
 TOTAL
 
-111.13
-Population
-dite légale
+105 767
 
-79
-105 631
-
-DISTRICT DE LA SINGINE – 19 communes
+DISTRICT DE LA SINGINE – 17 communes
 Alterswil
 Bösingen
 Brünisried
 Düdingen
 Giffers
 
-2 037
-3 412
-648
-7 825
-1 561
+2 029
+3 414
+658
+7 823
+1 606
 
 Heitenried
-Oberschrot
 Plaffeien
 Plasselb
 Rechthalten
-
-1 365
-1 184
-1 997
-1 040
-1 068
-
 St. Antoni
+
+1 366
+3 601
+1 048
+1 083
+2 039
+
 St. Silvester
 St. Ursen
 Schmitten
 Tafers
-
-2 044
-986
-1 319
-4 072
-3 330
-
 Tentlingen
+
+973
+1 332
+4 078
+3 354
+1 342
+
 Ueberstorf
 Wünnewil-Flamatt
-Zumholz
 
-1 323
-2 343
-5 470
-385
+2 371
+5 558
 
 TOTAL
 
-43 409
+43 675
+
+3
+
+Effectifs de la population au 31 décembre 2017 – O
+
+Communes
+
+111.13
+Population dite légale
 
 DISTRICT DE LA GRUYÈRE – 25 communes
 Bas-Intyamon
@@ -185,22 +188,11 @@ Broc
 Bulle
 Châtel-sur-Montsalvens
 
-1 324
-569
-2 632
-22 523
-276
-
-3
-
-Effectifs de la population au 31 décembre 2016 – O
-
-111.13
-
-Communes
-
-Population
-dite légale
+1 387
+568
+2 641
+22 709
+285
 
 Corbières
 Crésuz
@@ -208,11 +200,11 @@ Echarlens
 Grandvillard
 Gruyères
 
-857
-333
-802
-812
-2 194
+877
+342
+804
+830
+2 203
 
 Hauteville
 Haut-Intyamon
@@ -220,11 +212,11 @@ Jaun
 Marsens
 Morlon
 
-663
-1 541
-671
-1 871
-587
+652
+1 542
+659
+1 913
+595
 
 Le Pâquier
 Pont-en-Ogoz
@@ -232,11 +224,11 @@ Pont-la-Ville
 Riaz
 La Roche
 
-1 168
-1 801
-584
-2 496
-1 644
+1 309
+1 807
+599
+2 627
+1 707
 
 Sâles
 Sorens
@@ -244,78 +236,71 @@ Val-de-Charmey
 Vaulruz
 Vuadens
 
-1 446
-1 082
-2 435
-1 045
-2 296
+1 423
+1 087
+2 477
+1 060
+2 317
 
 TOTAL
 
-53 652
-
-DISTRICT DU LAC – 20 communes
-Barberêche
-Courgevaux
-Courtepin
-Cressier
-Fräschels
-
-544
-1 408
-3 751
-942
-461
-
-Galmiz
-Gempenach
-Greng
-Gurmels
-Kerzers
-
-672
-297
-175
-4 181
-4 911
+54 420
 
 4
 
-Effectifs de la population au 31 décembre 2016 – O
+Effectifs de la population au 31 décembre 2017 – O
 
 Communes
 
 111.13
-Population
-dite légale
+Population dite légale
 
+DISTRICT DU LAC – 17 communes
+Courgevaux
+Courtepin
+Cressier
+Fräschels
+Galmiz
+
+1 424
+5 416
+957
+467
+672
+
+Gempenach
+Greng
+Gurmels
+Kerzers
 Kleinbösingen
+
+291
+175
+4 287
+5 020
+654
+
 Meyriez
 Misery-Courtion
 Mont-Vully
 Muntelier
-
-641
-580
-1 909
-3 556
-953
-
 Murten/Morat
+
+575
+1 958
+3 601
+972
+8 222
+
 Ried bei Kerzers
 Ulmiz
-Villarepos
-Wallenried
 
-8 168
-1 159
-424
-648
-455
+1 185
+438
 
 TOTAL
 
-35 835
+36 314
 
 DISTRICT DE LA GLÂNE – 19 communes
 Auboranges
@@ -324,11 +309,21 @@ Chapelle
 Le Châtelard
 Châtonnaye
 
-282
-729
-277
-385
-823
+285
+757
+278
+378
+825
+
+5
+
+Effectifs de la population au 31 décembre 2017 – O
+
+111.13
+
+Communes
+
+Population dite légale
 
 Ecublens
 La Folliaz
@@ -336,11 +331,11 @@ Grangettes
 Massonnens
 Mézières
 
-332
-971
-185
-510
-998
+344
+982
+199
+527
+1 076
 
 Montet
 Romont
@@ -348,115 +343,86 @@ Rue
 Siviriez
 Torny
 
-389
-5 204
-1 500
-2 214
-896
+391
+5 304
+1 505
+2 199
+933
 
 Ursy
 Villaz-Saint-Pierre
 Villorsonnens
 Vuisternens-devant-Romont
 
-3 030
-1 285
-1 347
-2 271
+3 079
+1 330
+1 384
+2 287
 
 TOTAL
 
-23 628
-5
+24 063
 
-Effectifs de la population au 31 décembre 2016 – O
-
-Communes
-
-111.13
-Population
-dite légale
-
-DISTRICT DE LA BROYE – 27 communes
+DISTRICT DE LA BROYE – 19 communes
 Belmont-Broye
-Bussy
-Châbles
 Châtillon
 Cheiry
-
-5 402
-496
-788
-459
-388
-
-Cheyres
+Cheyres-Châbles
 Cugy
+
+5 425
+462
+412
+2 278
+1 729
+
 Delley-Portalban
-Estavayer-le-Lac
+Estavayer
 Fétigny
-
-1 434
-1 690
-1 086
-6 291
-978
-
 Gletterens
 Lully
+
+1 107
+9 457
+1 044
+1 051
+1 161
+
 Ménières
 Montagny
 Les Montets
-
-1 033
-1 163
-410
-2 404
-1 423
-
-Morens
-Murist
 Nuvilly
 Prévondavaux
-Rueyres-les-Prés
 
-178
-631
-407
-69
-474
+415
+2 536
+1 439
+424
+70
+
+6
+
+Effectifs de la population au 31 décembre 2017 – O
+
+111.13
+
+Communes
+
+Population dite légale
 
 Saint-Aubin
 Sévaz
 Surpierre
 Vallon
-Vernay
 
-1 706
-278
-328
-412
-1 110
-
-Villeneuve
-Vuissens
-
-384
-254
+1 755
+293
+715
+436
 
 TOTAL
 
-31 676
-
-6
-
-Effectifs de la population au 31 décembre 2016 – O
-
-Communes
-
-111.13
-Population
-dite légale
+32 209
 
 DISTRICT DE LA VEVEYSE – 9 communes
 Attalens
@@ -465,28 +431,28 @@ Châtel-Saint-Denis
 Le Flon
 Granges
 
-3 353
-1 475
-6 528
-1 186
-847
+3 427
+1 483
+6 723
+1 211
+867
 
 Remaufens
 Saint-Martin
 Semsales
 La Verrerie
 
-1 086
-1 015
-1 435
-1 158
+1 072
+1 007
+1 431
+1 177
 
 TOTAL
 
-18 083
+18 398
 
 RÉCAPITULATION GÉNÉRALE
-DISTRICTS – 150 communes
+DISTRICTS – 136 communes
 District de la Sarine
 District de la Singine
 District de la Gruyère
@@ -495,16 +461,16 @@ District de la Glâne
 District de la Broye
 District de la Veveyse
 
-105 631
-43 409
-53 652
-35 835
-23 628
-31 676
-18 083
+105 767
+43 675
+54 420
+36 314
+24 063
+32 209
+18 398
 
 Canton de Fribourg
 
-311 914
+314 846
 
 7
