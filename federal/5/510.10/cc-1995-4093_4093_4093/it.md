@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Legge federale del 3 febbraio 1995 sull'esercito e sull'amministrazione militare (Legge militare, LM)"
 short: "LM"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20180101-it-pdf-a.pdf"
+version: "2018-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20180828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20180828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’esercito e sull’amministrazione militare
 510.10
 
 (Legge militare, LM)
-del 3 febbraio 1995 (Stato 1° gennaio 2018)
+del 3 febbraio 1995 (Stato 28 agosto 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 40 capoverso 2, 54 capoverso 1, 58 capoverso 2 e 60 capoverso 1
@@ -319,10 +319,9 @@ Obbligo di partecipare al reclutamento
 1 Le persone soggette all’obbligo di leva devono partecipare al reclutamento. Il
 
 Consiglio federale può prevedere eccezioni per i casi di manifesta inidoneità al servizio.
-2 Il reclutamento è assolto al più presto dall’inizio dell’anno in cui è compiuto il
+2 Il reclutamento è assolto al più presto dall’inizio del 19° anno di età e al più tardi
 
-19° anno di età e al più tardi entro la fine dell’anno in cui è compiuto il 24° anno di
-età.18
+entro la fine dell’anno in cui è compiuto il 24° anno di età.18
 3 Il Consiglio federale può prevedere che il reclutamento possa essere assolto anche
 
 dopo suddetto termine, sempre che il totale obbligatorio di giorni di servizio
@@ -361,6 +360,7 @@ servizio d’istruzione (art. 42).
 
 17
 18
+
 19
 20
 21
@@ -368,8 +368,9 @@ servizio d’istruzione (art. 42).
 
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6015; FF 2009 5137).
-Nuovo testo giusta il n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018
-(RU 2016 4277, 2017 2297; FF 2014 5939).
+Nuovo testo giusta il n. I della LF 18 mar. 2016 (RU 2016 4277, 2017 2297;
+FF 2014 5939). Correzione della Commissione di redazione dell’AF del 16 ago. 2018,
+pubblicata il 28 ago. 2018 (RU 2018 3079).
 Nuovo testo giusta il n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018
 (RU 2016 4277, 2017 2297; FF 2014 5939).
 Introdotto dal n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017
