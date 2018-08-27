@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM)"
 short: "LAAM"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20180101-fr-pdf-a.pdf"
+version: "2018-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20180828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20180828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’armée et l’administration militaire
 510.10
 
 (Loi sur l’armée, LAAM)1
-du 3 février 1995 (Etat le 1er janvier 2018)
+du 3 février 1995 (Etat le 28 août 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 40, al. 2, 54, al. 1, 58, al. 2, et 60, al. 1, de la Constitution2,
@@ -368,10 +368,9 @@ cantonales le nom, les prénoms, l’adresse et le numéro d’assuré AVS des f
 conscrits qui figurent dans leur registre des habitants.21
 
 2 Les tâches suivantes incombent aux cantons:
-
-a.22 inscrire les futurs conscrits aux rôles militaires;
 15
 16
+
 17
 18
 19
@@ -381,7 +380,9 @@ a.22 inscrire les futurs conscrits aux rôles militaires;
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
-1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693). Erratum de la CdR de l’Ass.
+féd. du 16 août 2018 publié le 28 août 2018, ne concerne que le texte italien
+(RO 2018 3079).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le
 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018
@@ -399,18 +400,15 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 
 Organisation et administration militaires
 
+a.22 inscrire les futurs conscrits aux rôles militaires;
 b.23 organiser la séance d’information;
 c.24 délivrer aux conscrits lors de la séance d’information le document dans lequel l’accomplissement de leurs obligations militaires sera attesté;
 d.
 
 ils apportent leur concours lors du recrutement;
 
-e.25
-
-ils invitent les femmes à la séance d’information.
-
+e.25 ils invitent les femmes à la séance d’information.
 2bis Le Conseil fédéral fixe les objectifs de la séance d’information, les informations
-
 à transmettre et les données à recueillir. Le Département fédéral de la défense, de la
 protection de la population et des sports (DDPS) règle les modalités.26
 3 La Confédération organise le recrutement. Elle assiste les cantons pour ce qui est
