@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26.05"
 title: "Règlement sur le statut des membres du conseil de direction de la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/180256/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/180257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31954"
 format: "pdf"
 ---
@@ -63,8 +63,8 @@ congé sans traitement de ces mêmes fonctions.
 Art. 8 Durée du mandat
 Les membres du conseil de direction sont nommés, respectivement engagés, pour un mandat de 4 ans, renouvelable.
 Art. 9 Traitement
-1 Le Conseil d'Etat fixe par arrêté, et pour l'ensemble de la durée de leur mandat, le traitement de la directrice générale ou du directeur général, ainsi que celui des directrices et
-directeurs d'écoles.
+1 Le Conseil d’Etat fixe par voie réglementaire, et pour l’ensemble de la durée de leur mandat, le traitement de la directrice générale ou du directeur général, ainsi que celui des
+directrices et directeurs d’écoles.(1)
 2 Ce traitement est adapté chaque année à l'évolution du coût de la vie sur la base des mêmes critères que ceux arrêtés par le Conseil d'Etat pour les membres du personnel de
 l'administration cantonale.
 Art. 10 Limite d'âge
@@ -128,4 +128,9 @@ occidentale – Genève
 
 01.04.2014
 
-Modification : néant
+22.08.2018
+
+29.08.2018
+
+Modification :
+1. n.t. : 9/1
