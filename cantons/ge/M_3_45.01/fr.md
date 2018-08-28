@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2018-05-14"
-source: "https://www.lexfind.ch/tolv/169731/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/169732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -28,18 +28,17 @@ Art. 1 Autorités compétentes
 1 Le service de la consommation et des affaires vétérinaires (ci-après : service) est compétent pour l'application de la loi et du présent règlement.
 2 Il collabore avec les autres départements intéressés, les communes, la direction générale de l'agriculture et de la nature, la police cantonale et les agents de la police municipale. (3)
 Art. 2 Commission consultative en matière de gestion des chiens
-1 La commission consultative en matière de gestion des chiens, prévue à l'article 3, alinéa 2, de la loi (ci-après : la commission), est composée de 12 membres et comprend :
-a) 1 collaborateur du service;
-b) 1 représentant de la direction générale de l'agriculture et de la nature; (3)
-c) 1 représentant de la brigade des chiens de la police;
-d) 1 représentant de l'Association des communes genevoises;
-e) 1 représentant de la Ville de Genève;
-f) 1 représentant des milieux agricoles;
-g) 1 représentant de la société genevoise des vétérinaires;
+1 La commission consultative en matière de gestion des chiens, prévue à l'article 3, alinéa 2, de la loi (ci-après : la commission), est composée de 10 membres et comprend :
+a) 1 représentant du service;
+b) 1 représentant de la direction générale de l'agriculture et de la nature;
+c) 1 représentant de la police de proximité;
+d) 1 représentant des agents de la police municipale;
+e) 1 représentant de l'Association des communes genevoises;
+f) 1 représentant de la Ville de Genève;
+g) 1 représentant des milieux agricoles;
 h) 1 représentant des milieux de protection des animaux;
-i) 1 représentant des éleveurs de chiens;
-j) 2 représentants des éducateurs canins, dont la formation est reconnue par le service;
-k) 1 représentant des écoles canines.
+i) 1 représentant des éducateurs canins, dont la formation est reconnue par le service;
+j) 1 représentant des détenteurs de chiens. (6)
 2 La commission désigne en son sein son président, son vice-président, organise son bureau et assume son secrétariat.
 3 Elle se réunit aussi souvent que nécessaire, mais au minimum une fois par an, sur convocation de son président.
 
@@ -95,8 +94,8 @@ Art. 10 Conditions de l'autorisation pour promeneurs de chiens
 2 L'autorisation délivrée par le service est personnelle, intransmissible et est octroyée si les conditions cumulatives suivantes sont réalisées :
 a) disposer de connaissances suffisantes en matière de besoins comportementaux des chiens;
 b) être majeur et n'avoir fait l'objet d'aucune sanction ou mesure administrative relative aux animaux sur le territoire suisse;
-
 c) disposer d'un véhicule agréé par le service;
+
 d) ne pas conduire plus de 5 chiens sous sa responsabilité lors de la promenade, y compris ses propres canidés;
 e) faire des trajets, entre le départ et le retour des chiens, les plus courts possibles;
 f) avoir suivi avec succès la formation théorique prévue par la loi ainsi qu'une formation complémentaire dispensée par le service;
@@ -153,7 +152,8 @@ Art. 16 Test de maîtrise et de comportement
 1 Le service peut décider en tout temps de dispenser un test de maîtrise et de comportement à la place d'un éducateur canin.
 2 Le test de maîtrise et de comportement est obligatoirement dispensé par le service s'agissant de tous les chiens listés à l'article 17 ainsi que de tous les chiens nouvellement listés.
 Art. 17 Chiens listés
-1 Le service tient le registre des chiens visés à l'article 23, alinéa 1, de la loi, qui est accessible aux agents de la force publique, aux agents de la police municipale ainsi qu'aux gardesfaune.
+1 Le service tient le registre des chiens visés à l'article 23, alinéa 1, de la loi, qui est accessible aux agents de la force publique, aux agents de la police municipale ainsi qu'aux gardes
+de l’environnement.(6)
 2 En font partie les chiens suivants :
 a) Am'staff;
 b) Boerbull;
@@ -185,6 +185,7 @@ de la police en collaboration avec le service.
 4 Dès qu'il est mis fin aux rapports de travail entre l'entreprise de sécurité et le moniteur canin, ce dernier perd automatiquement son agrément.
 
 Chapitre VI Chiens errants
+
 Art. 20 Dommages causés par les chiens errants
 1 L'étendue de la couverture à titre subsidiaire par l'Etat des dommages causés par les chiens errants est de 50 000 F par sinistre, sans dépasser 20 000 F par victime et 8 000 F pour
 les dégâts matériels.
@@ -199,8 +200,8 @@ Art. 23 Délai d'inscription
 Toute personne domiciliée sur le territoire du canton doit faire identifier et enregistrer son chien auprès d'ANIS dans les 10 jours dès son acquisition, et ce au plus tard 3 mois après la
 naissance du chiot mais dans tous les cas avant de le céder.
 Art. 24 Accès et utilisation des données
-1 Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de la police municipale, la police cantonale et les gardes-faune
-ont accès aux données contenues dans ANIS.
+1 Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de la police municipale, la police cantonale et les gardes de
+l’environnement ont accès aux données contenues dans ANIS.(6)
 2 En vue de la perception des impôts cantonal et communal sur les chiens et conformément aux articles 34, alinéa 2, et 35, alinéa 2, de la loi, les autorités chargées de la taxation ainsi
 que le département utilisent des numéros d'identification personnels communs délivrés par l'office cantonal de la population et des migrations. (2)
 Art. 25 Données et contenu de la banque de données
@@ -258,12 +259,14 @@ Entrée en vigueur
 25.11.2015
 28.06.2017
 14.05.2018
+22.08.2018
 
 05.12.2012
 25.12.2013
 17.05.2016
 05.07.2017
 14.05.2018
+29.08.2018
 
 Modifications :
 1. n. : (d. : 13/3 >> 13/4) 13/3; n.t. : 13/1g
@@ -271,3 +274,4 @@ Modifications :
 3. n.t. : 1/2, 2/1b, 13/1l, 13/4, 14/e, 14/f, 15/2
 4. n.t. : 14/g
 5. n.t. : rectification selon 7C/1, B 2 05 (7/2)
+6. n.t. : 2/1, 17/1, 24/1
