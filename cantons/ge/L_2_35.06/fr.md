@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35.06"
 title: "Règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les conseillers municipaux du canton, à l’exception de ceux de la Ville de Genève"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/171135/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/171136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31011"
 format: "pdf"
 ---
@@ -59,10 +59,12 @@ Art. 11(4) Procès-verbal
 Il est dressé un procès-verbal des opérations de dépouillement mentionnant le nom des membres du bureau, le nombre des électeurs inscrits, celui des bulletins envoyés par le service,
 celui des bulletins qui lui ont été retournés, celui des bulletins nuls et des bulletins valables, ainsi que le nom des candidats élus. Ce procès-verbal est signé par les membres présents
 du bureau avant d’être envoyé au Conseil d’Etat.
-Art. 12 Recours
-Les recours concernant l’élection doivent être adressés à la chambre administrative de la Cour de justice (5).
+Art. 12(7) Recours
+Les recours concernant l’élection doivent être adressés à la chambre constitutionnelle de la Cour de justice.
 Art. 13 Validation
 Le Conseil d’Etat valide l’élection à l’expiration du délai de recours.
+Art. 13A(7) Réglementation subsidiaire
+La loi sur l’exercice des droits politiques, du 15 octobre 1982, s’applique pour les points non réglés par le présent règlement.
 Art. 14 Clause abrogatoire
 Le règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les conseillers municipaux du canton, à l’exception de ceux de la
 Ville de Genève, du 13 octobre 1950, est abrogé.
@@ -94,6 +96,7 @@ vigueur
 14.10.1998
 01.01.2011
 16.05.2018
+22.08.2018
 
 01.02.1988
 30.12.1989
@@ -101,6 +104,7 @@ vigueur
 22.10.1998
 01.01.2011
 01.06.2018
+29.08.2018
 
 Modifications :
 1. n.t. : 2
@@ -109,3 +113,4 @@ Modifications :
 4. n.t. : 1-4, 6-7, 11; a. : 8/a
 5. n.t. : rectification selon 7C/1, B 2 05 (12)
 6. n.t. : 1°cons., 2
+7. n. : 13A; n.t. :12
