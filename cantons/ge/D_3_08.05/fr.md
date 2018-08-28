@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/179641/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/179642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -40,7 +40,8 @@ Le montant minimal de la dépense prévu à l'article 14, alinéa 3, lettre a, L
 Art. 5 Revenus exonérés (art. 27 LIPP)
 Le montant maximal de l'exonération de la solde des sapeurs-pompiers de milice prévu à l'article 27, lettre m, LIPP s'élève à 8 905 F.
 Art. 6 Déductions liées à l'exercice d'une activité lucrative dépendante (art. 29 LIPP)
-1 Le montant maximal de la déduction pour les frais de déplacement prévu à l'article 29, alinéa 1, lettre a, LIPP s'élève à 498 F.
+1 Le montant maximal de la déduction pour les frais de déplacement prévu à l'article 29, alinéa 1, lettre a, LIPP est fixé dans le règlement fixant le montant maximal de la déduction
+pour les frais de déplacement, du 22 août 2018.(2)
 2 Le montant de la déduction forfaitaire pour les frais professionnels prévu à l'article 29, alinéa 2, LIPP s'élève à 599 F au minimum et à 1 697 F au maximum.
 Art. 7 Déductions de prévoyance (art. 31 LIPP)
 Le montant maximal de la déduction des primes d'assurances sur la vie et des intérêts échus des capitaux d'épargne prévu à l'article 31, lettre d, LIPP s'élève à :
@@ -134,7 +135,6 @@ F
 Déduction selon l'article 40, alinéa 2, LIPP
 
 3 Les contribuables visés à l'article 40, alinéa 2, LIPP peuvent faire valoir la même déduction, d'un montant maximal de 9 981 F, telle que prévue à l'alinéa 1 du présent article.
-
 Déduction selon l'article 40, alinéa 3, LIPP
 
 4 Pour les autres contribuables, au sens de l'article 40, alinéa 3, LIPP, le montant maximal de la déduction s'élève à 9 981 F. La déduction est octroyée pour autant que le revenu
@@ -506,8 +506,6 @@ F
 
 0,8500
 
-0,5016
-
 1 667 499 à 3 334 996
 
 1 875,95
@@ -518,11 +516,13 @@ F
 
 0,8133
 
-plus de 3 334 996
-
 1,3500
 
 tendant vers 1,3500 (1)
+
+plus de 3 334 996
+
+0,5016
 
 Chapitre IV Dispositions finales et transitoires
 Art. 18 Clause abrogatoire
@@ -547,8 +547,11 @@ Entrée en vigueur
 01.01.2017
 
 18.10.2017
+22.08.2018
 
 01.01.2018
+29.08.2018
 
 Modifications :
 1. n.t. : 1, chap. III, 16 (tableau), 17/1 (tableau), 17/2 (tableau)
+2. n.t. : 6/1
