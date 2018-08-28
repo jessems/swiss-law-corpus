@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.03"
 title: "Règlement du conseil d’administration du fonds de compensation de l’assurance-maternité"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173488/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/173489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31242"
 format: "pdf"
 ---
@@ -55,8 +55,7 @@ d) de publier les comptes, le bilan et le rapport annuel du fonds de compensatio
 e) d'informer sans délai le président du fonds de tout déséquilibre financier;
 f) d'assurer la liaison entre les caisses de compensation;
 g) de comptabiliser les recettes et avances du fonds de compensation.
-Art. 6 Indemnité
-Les membres du conseil d’administration reçoivent une indemnité fixée par le Conseil d’Etat.
+Art. 6 (6)
 Art. 7 Renvoi aux règles d’administration du fonds de compensation de l’assurance-vieillesse et survivants
 L’ordonnance concernant l’administration du fonds de compensation de l’assurance-vieillesse et survivants, du 2 décembre 1996, est applicable par analogie aux situations non
 expressément prévues par le présent règlement.
@@ -86,12 +85,14 @@ Entrée en vigueur
 28.02.2006
 23.05.2007
 01.12.2008
+22.08.2018
 
 01.10.2004
 01.07.2005
 28.02.2006
 01.05.2007
 01.01.2009
+29.08.2018
 
 Modifications :
 1. n. : (d. : 8 >> 9) 8
@@ -99,3 +100,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (5)
 4. n. : 5A; n.t. : 5
 5. n. : (d. : 1/a-g >> 1/b-h) 1/a; a. : 1/h
+6. a. : 6
