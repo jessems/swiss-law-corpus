@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.10"
 title: "Règlement sur le rectorat de l'Université de Genève"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/179443/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/179444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31815"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ mandat.
 de cas en cas, par la nature et la durée du ou des mandats assumés et par le nombre d’années qui se sont écoulées depuis l’octroi d’un éventuel congé antérieur. Cette disposition
 dérogatoire ne s’applique qu’aux congés prenant effet au cours des 2 ans qui suivent la cessation de l’activité de direction.
 Art. 12 Traitement
-1 Le Conseil d’Etat fixe par arrêté, et pour l’ensemble de la durée de leur mandat, le traitement de la retrice ou du recteur, ainsi que celui des vice-rectrices et vice-recteurs.
+1 Le Conseil d’Etat fixe par voie réglementaire, et pour l’ensemble de la durée de leur mandat, le traitement de la rectrice ou du recteur, ainsi que celui des vice-rectrices et vicerecteurs. Le montant de la rémunération des membres du rectorat est public.(5)
 2 Ce traitement est adapté chaque année à l’évolution du coût de la vie sur la base des mêmes critères que ceux arrêtés par le Conseil d’Etat pour les membres du personnel de
 l’administration cantonale.
 Art. 13 Révocation
@@ -90,8 +90,8 @@ d) la disparition durable d’un motif de nomination.
 mesures provisoires et suspendre le membre du rectorat de l’exercice de ses fonctions avec effet immédiat.
 Art. 14 Procédure
 1 Les décisions prises en application du présent règlement peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (2).
-2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour le surplus.
 
+2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour le surplus.
 Art. 15 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur l’université, du 10 mars 1986;
@@ -123,14 +123,17 @@ Entrée en vigueur
 01.01.2011
 28.11.2012
 20.01.2016
+22.08.2018
 
 30.07.2009
 01.01.2011
 05.12.2012
 27.01.2016
+29.08.2018
 
 Modifications :
 1. n.t. : 17
 2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
 3. n.t. : 7
 4. n.t. : 3/2
+5. n.t. : 12/1
