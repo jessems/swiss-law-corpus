@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/180528/fr"
+version: "2018-08-29"
+source: "https://www.lexfind.ch/tolv/180529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -526,14 +526,19 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 A 2 24.01
 
 R sur l’organisation des institutions de droit public
 
-Modification : néant
-
-Date d'adoption
 16.05.2018
 
-Entrée en vigueur
 01.06.2018
+
+22.08.2018
+
+29.08.2018
+
+Modifications :
+1. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 34/c, 36
