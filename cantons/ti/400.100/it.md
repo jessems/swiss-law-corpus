@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.100"
 title: "Legge della scuola"
 lang: "it"
-version: "2017-10-13"
-source: "https://www.lexfind.ch/tolv/118928/it"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/118933/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21547"
 format: "pdf"
 ---
@@ -69,6 +69,7 @@ Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
 
 dell’obbligo. Il primo anno di scuola dell’infanzia è facoltativo.2
 3Le scuole postobbligatorie comprendono i seguenti ordini:
+
 a) le scuole medie superiori;
 b) …;3
 c) le scuole professionali.4
@@ -1099,8 +1100,8 @@ Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 2
 
 400.100
 2Per il riconoscimento del contributo annuale - interamente a carico del Cantone - fa stato il domicilio
-
 dell’allievo in Ticino al 1° novembre.121
+
 Insegnamento nelle famiglie
 Art. 90122 Per ragioni particolari d’ordine psichico o fisico il Dipartimento può eccezionalmente
 autorizzare l’insegnamento obbligatorio impartito presso le famiglie, accertando e vigilando che esso
@@ -1112,125 +1113,119 @@ impartire od impartisce l’insegnamento privato, è punito dal Consiglio di Sta
 1’000.– a fr. 10’000.–, secondo la legge di procedura per le contravvenzioni del 20 aprile 2010. Resta
 riservata l’azione penale.
 TITOLO X124
-Banche dati scolastiche
-Sistemi d’informazione per la gestione amministrativa
-delle scuole e degli allievi e degli istituti
-Art. 91a125 1Il Dipartimento competente, tramite le unità amministrative definite dal regolamento,
-gestisce le seguenti banche dati:
-a) «Gestione amministrativa scuole cantonali» (GAS cantonale), per la gestione amministrativa dei
-docenti delle scuole cantonali, in particolare per quanto riguarda la gestione dei concorsi, della
-carriera professionale, delle procedure interne, delle assenze e degli orari;
-b) «Gestione amministrativa scuole comunali» (GAS comunale), per la gestione amministrativa dei
-docenti delle scuole comunali, in particolare per quanto riguarda la gestione della carriera
-professionale, delle procedure interne, delle assenze e degli orari;
-c) «Gestione allievi gestione istituti» (GAGI), per la gestione amministrativa e del curricolo formativo
-degli allievi, nonché per la gestione amministrativa degli istituti scolastici e dei relativi servizi
-centrali.
-2Le banche dati GAS cantonale, GAS comunale e GAGI contengono i dati personali necessari
-all’adempimento dei compiti legali degli organi interessati, inclusi dati meritevoli di particolare
-protezione, segnatamente relativi allo stato di salute, alle sanzioni penali limitatamente all’iscrizione
-a casellario giudiziale e amministrative, ai provvedimenti disciplinari, nonché alla sfera famigliare se
-strettamente necessari per la gestione ordinaria della scuola.
-3Le banche dati GAS e GAGI possono servire all’allestimento di statistiche.
+Banca dati125
+Sistema d’informazione per la gestione degli allievi e degli istituti126
+Art. 91a127 1Il Dipartimento competente, tramite le unità amministrative definite dal regolamento,
+gestisce la banca dati «Gestione allievi gestione istituti» (GAGI), per la gestione amministrativa e del
+curricolo formativo degli allievi, nonché per la gestione amministrativa degli istituti scolastici e dei
+relativi servizi centrali.
+2La banca dati GAGI contiene i dati personali necessari all’adempimento dei compiti legali degli organi
+interessati, inclusi dati meritevoli di particolare protezione, segnatamente relativi allo stato di salute,
+alle sanzioni penali limitatamente all’iscrizione a casellario giudiziale e amministrative, ai
+provvedimenti disciplinari, nonché alla sfera famigliare se strettamente necessari per la gestione
+ordinaria della scuola.
+3La banca dati GAGI può servire all’allestimento di statistiche.
 Procedura di richiamo
-Art. 91b126 Mediante procedura di richiamo, gli organi responsabili possono rendere accessibili i
+Art. 91b128 Mediante procedura di richiamo, gli organi responsabili possono rendere accessibili i
 seguenti dati personali alle seguenti categorie di persone:
-a. quelli necessari all’adempimento dei compiti di gestione dei docenti e degli allievi ai membri di
-organi scolastici e di conduzione degli istituti nonché al loro personale amministrativo;
-b. quelli necessari all’adempimento dei compiti di gestione degli allievi ai docenti e ai supplenti;
-c. quelli necessari all’adempimento dei compiti di gestione dei docenti e degli allievi ai singoli
-servizi dipartimentali;
-
+a) quelli necessari all’adempimento dei compiti di gestione degli allievi ai membri di organi scolastici
+e di conduzione degli istituti nonché al loro personale amministrativo;129
+b) quelli necessari all’adempimento dei compiti di gestione degli allievi ai docenti e ai supplenti;
+c) quelli necessari all’adempimento dei compiti di gestione degli allievi ai singoli servizi
+dipartimentali;130
+d) quelli necessari all’adempimento dei compiti di ricerca o di manutenzione del sistema ai
+servizi interni ed esterni incaricati di queste incombenze.
+Trasmissione di dati a organi pubblici e a privati
 Cpv. modificato dalla L 22.2.2011; in vigore dal 1.9.2011 - BU 2011, 238.
 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
 123 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239; precedente modifica: BU 2010,
 260.
 124 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
 2015, 523.
-125 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
-126 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+125 Titolo modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
+126 Nota marginale modificata dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
+127 Art. modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336; precedente modifica: BU 2015,
+523.
+128 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+129 Lett. modificata dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
+130 Lett. modificata dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
 121
 122
 
 19
 
 400.100
-d.
-
-quelli necessari all’adempimento dei compiti di ricerca o di manutenzione del sistema ai
-servizi interni ed esterni incaricati di queste incombenze.
-
-Trasmissione di dati a organi pubblici e a privati
-Art. 91c127 1I dati personali inerenti ad allievi e docenti possono essere trasmessi a organi pubblici
-solo se l’autorità competente è autorizzata dalla legge e se i dati nel caso specifico sono indispensabili
+Art. 91c131 1I dati personali inerenti ad allievi possono essere trasmessi a organi pubblici solo se
+l’autorità competente è autorizzata dalla legge e se i dati nel caso specifico sono indispensabili
 all’organo richiedente per l’adempimento dei suoi compiti legali oppure se la persona interessata o il
-suo rappresentante legale, nel singolo caso, hanno dato il loro consenso libero e informato.
-2La trasmissione a privati di dati personali di allievi, liste di classe comprese, o di docenti è possibile
-solo se l’autorità competente è autorizzata dalla legge, oppure se la persona interessata o il suo
-rappresentante legale hanno dato il loro consenso libero e informato.
+suo rappresentante legale, nel singolo caso, hanno dato il loro consenso libero e informato.132
+2La trasmissione a privati di dati personali di allievi, liste di classe comprese, è possibile solo se
+l’autorità competente è autorizzata dalla legge, oppure se la persona interessata o il suo
+rappresentante legale hanno dato il loro consenso libero e informato.133
 3I dati possono essere trasmessi in forma anonimizzata a terzi a scopo di statistica e di ricerca sulla
 base di convenzioni specifiche.
 Conservazione e sicurezza dei dati
-Art. 91d128 1I dati degli allievi possono essere conservati al massimo fino a 4 anni a partire dalla fine
+Art. 91d134 1I dati degli allievi possono essere conservati al massimo fino a 4 anni a partire dalla fine
 della carriera scolastica e in seguito solo in forma anonimizzata ai fini della statistica e della ricerca
 educativa; quelli meritevoli di particolare protezione possono essere conservati al massimo fino a 4
 anni dalla conclusione del rispettivo ciclo scolastico e in seguito solo in forma anonimizzata ai fini della
 statistica e della ricerca educativa; quelli di carattere penale possono essere conservati al massimo
 fino alla cancellazione dal casellario giudiziale.
-2I dati riguardanti il personale scolastico possono essere conservati al massimo fino 10 anni dalla fine
-del rapporto d’impiego e in seguito solo in forma anonimizzata ai fini della statistica e della ricerca
-educativa; quelli di carattere penale possono essere conservati al massimo fino alla cancellazione dal
-casellario giudiziale.
+2…135
 3Il dipartimento adotta i provvedimenti tecnici e organizzativi necessari per proteggere i sistemi
 informativi contro la perdita, il furto, l’elaborazione e la consultazione illecite dei dati.
 Diritto suppletivo e norme esecutive
-Art. 91e129 1Per la protezione e la sicurezza dei dati sono applicabili, oltre alle disposizioni del diritto
+Art. 91e136 1Per la protezione e la sicurezza dei dati sono applicabili, oltre alle disposizioni del diritto
 federale e della presente legge, le norme della legge sulla protezione dei dati del 9 marzo 1987.
 2Il Consiglio di Stato definisce tramite regolamento le norme di dettaglio concernenti segnatamente le
 categorie di dati personali elaborati, i diritti di accesso, la procedura di richiamo, la trasmissione di dati
 a terzi e le misure di sicurezza.
-TITOLO XI130
+TITOLO XI137
 Contenzioso
 Ricorso contro le decisioni
 degli organi scolastici cantonali e degli
 organi preposti alla conduzione degli istituti
-Art. 92131 1Contro le decisioni degli organi scolastici cantonali e degli organi preposti alla conduzione
+Art. 92138 1Contro le decisioni degli organi scolastici cantonali e degli organi preposti alla conduzione
 degli istituti è dato ricorso al Consiglio di Stato.
-2Il ricorso non ha effetto sospensivo.132
+2Il ricorso non ha effetto sospensivo.139
 Ricorso contro le decisioni del Dipartimento
-Art. 93133 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
+Art. 93140 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 2Il ricorso non ha effetto sospensivo.
+Ricorso contro le decisioni dei municipi e
+delle delegazioni scolastiche consortili
+
 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
-Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
-129 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
-130 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
+Cpv. modficato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
+133 Cpv. modficato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
+134 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+135 Cpv. abrogato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 336.
+136 Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+137 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
 2015, 523.
-131 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-132 Cpv. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
-133 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-127
-128
+138 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+139 Cpv. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
+140 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+131
+132
 
 20
 
 400.100
-
-Ricorso contro le decisioni dei municipi e
-delle delegazioni scolastiche consortili
 1Contro le decisioni dei municipi e delle delegazioni scolastiche consortili è dato ricorso al
 Art. 94
 Consiglio di Stato.
-2Il ricorso non ha effetto sospensivo.134
+2Il ricorso non ha effetto sospensivo.141
+
 Ricorso contro le decisioni del Consiglio di Stato
-Art. 95135 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
+Art. 95142 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
 amministrativo.
 2Il ricorso non ha effetto sospensivo.
 Ricorso in materia di assicurazione scolastica
-Art. 95a136 Contro le decisioni delle autorità cantonali inerenti alle prestazioni ed ai premi
+Art. 95a143 Contro le decisioni delle autorità cantonali inerenti alle prestazioni ed ai premi
 dell’assicurazione scolastica è dato ricorso al Tribunale cantonale delle assicurazioni entro il termine
 di 30 giorni dall’intimazione di tali decisioni.
 Ricorso contro le valutazioni scolastiche
-Art. 96137 1In materia di valutazioni il ricorso è proponibile soltanto contro quelle finali o d’esame.
+Art. 96144 1In materia di valutazioni il ricorso è proponibile soltanto contro quelle finali o d’esame.
 2Nelle scuole dell’infanzia e nelle scuole elementari è dato ricorso all’ispettorato scolastico; in tutte le
 altre scuole è dato ricorso alla direzione dell’istituto scolastico.
 3Contro le decisioni dell’ispettorato scolastico e della direzione dell’istituto scolastico è dato ricorso al
@@ -1239,41 +1234,42 @@ Consiglio di Stato, la cui decisione è impugnabile davanti al Tribunale cantona
 scolastico e professionale e sulla formazione professionale e continua del 4 febbraio 1998.
 5Nelle procedure contro le valutazioni scolastiche non vi sono ferie. Il ricorso non ha effetto
 sospensivo.
-Norme applicabili138
-Art. 97139 Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013; il
+Norme applicabili145
+Art. 97146 Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013; il
 termine di ricorso è di quindici giorni.
 Procedura di reclamo
-Art. 97a140 1Le leggi speciali o i regolamenti scolastici possono prevedere una procedura di reclamo,
+Art. 97a147 1Le leggi speciali o i regolamenti scolastici possono prevedere una procedura di reclamo,
 che è gratuita.
 2Il reclamo contro una decisione è presentato per iscritto entro 15 giorni dalla sua ricezione all’autorità
 che l’ha emanata; la decisione su reclamo deve essere motivata.
-TITOLO XII141
+TITOLO XII148
 Disposizioni transitorie
 Valutazione dell’insegnamento della civica
-
+Art. 98149 A due anni dall’entrata in vigore delle modifiche di cui all’art. 23a della presente legge e alla
+scadenza di un ulteriore periodo di due anni, il Consiglio di Stato esegue una valutazione
+dell’insegnamento della civica e ne trasmette l’esito al Gran Consiglio.
 Cpv. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-136 Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
-137 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239; precedente modifica: BU 2009,
+143 Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
+144 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239; precedente modifica: BU 2009,
 26.
-138 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239; precedente modifica:
+145 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239; precedente modifica:
 BU 2009, 26.
-139 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016; precedente modifica: BU 2009, 26;
+146 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016; precedente modifica: BU 2009, 26;
 BU 2013, 474; BU 2015, 194.
-140 Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
-141 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
+147 Art. introdotto dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 239.
+148 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
 2015, 523.
-134
-135
+149 Art. reintrodotto dalla L 24.9.2017; in vigore dal 13.10.2017 - BU 2017, 339; precedente modifica: BU
+2016, 239.
+141
+142
 
 21
 
 400.100
-Art. 98142 A due anni dall’entrata in vigore delle modifiche di cui all’art. 23a della presente legge e alla
-scadenza di un ulteriore periodo di due anni, il Consiglio di Stato esegue una valutazione
-dell’insegnamento della civica e ne trasmette l’esito al Gran Consiglio.
 
-TITOLO XIII143
+TITOLO XIII150
 Disposizione abrogative e finali
 Modifica di leggi esistenti
 Art. 99
@@ -1290,42 +1286,41 @@ della Scuola cantonale di segretariato d’albergo di Bellinzona, del 5 novembre
 legislativo concernente l’istituzione del Corso di formazione per programmatore-analista in informatica
 di gestione presso la Scuola cantonale di commercio di Bellinzona, del 23 giugno 1986, sono
 modificati come segue:
-A. Legge della scuola, del 29 maggio 1958144
-B. Legge sulla scuola media145
-C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore146
+A. Legge della scuola, del 29 maggio 1958151
+B. Legge sulla scuola media152
+C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore153
 D. Decreto legislativo concernente l’istituzione, con sede a Bellinzona, di una scuola tecnica
-media per la formazione dei tecnici elettromeccanici147
-E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa148
+media per la formazione dei tecnici elettromeccanici154
+E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa155
 F. Decreto legislativo concernente l’istituzione di una scuola cantonale preparatoria alle
-carriere dell’aviazione civile149
+carriere dell’aviazione civile156
 G. Decreto legislativo concernente l’istituzione della scuola cantonale propedeutica per le
-professioni sanitarie e sociali di Lugano150
-H. Decreto legislativo sulla scuola cantonale dei tecnici dell’abbigliamento di Lugano151
+professioni sanitarie e sociali di Lugano157
+H. Decreto legislativo sulla scuola cantonale dei tecnici dell’abbigliamento di Lugano158
+I. Decreto legislativo concernente l’istituzione della scuola cantonale di segretariato d’albergo
+di Bellinzona159
 
-Art. reintrodotto dalla L 24.9.2017; in vigore dal 13.10.2017 - BU 2017, 339; precedente modifica: BU
-2016, 239.
-143 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
+150 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
 2015, 523.
-144 Le modifiche sono inserite nella L menzionata.
-145 Le modifiche sono inserite nella L menzionata.
-146 Le modifiche sono inserite nella L menzionata.
-147 Le modifiche sono inserite nella L menzionata.
-148 Le modifiche sono inserite nella L menzionata.
-149 Le modifiche sono inserite nella L menzionata.
-150 Le modifiche sono inserite nella L menzionata.
 151 Le modifiche sono inserite nella L menzionata.
-142
+152 Le modifiche sono inserite nella L menzionata.
+153 Le modifiche sono inserite nella L menzionata.
+154 Le modifiche sono inserite nella L menzionata.
+155 Le modifiche sono inserite nella L menzionata.
+156 Le modifiche sono inserite nella L menzionata.
+157 Le modifiche sono inserite nella L menzionata.
+158 Le modifiche sono inserite nella L menzionata.
+159 Le modifiche sono inserite nella L menzionata.
 
 22
 
 400.100
-I. Decreto legislativo concernente l’istituzione della scuola cantonale di segretariato d’albergo
-di Bellinzona152
-L. Decreto legislativo concernente l’istituzione del Corso di formazione per programmatoreanalista in informatica di gestione presso la Scuola cantonale di commercio di Bellinzona153
+L. Decreto legislativo concernente l’istituzione del Corso di formazione per programmatoreanalista in informatica di gestione presso la Scuola cantonale di commercio di Bellinzona160
+
 Entrata in vigore
 Art. 100 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato fissa la data dell’entrata in vigore.154
+Il Consiglio di Stato fissa la data dell’entrata in vigore.161
 
 Norma transitoria:
 BU 2011, 238 (22 febbraio 2011)
@@ -1340,10 +1335,9 @@ l’art. 27 cpv. 3 lett. d) e l’art. 33.
 
 Pubblicata nel BU 1991, 287.
 
-Le modifiche sono inserite nella L menzionata.
-Le modifiche sono inserite nella L menzionata.
-154 Entrata in vigore: 2 settembre 1991 - BU 1991, 287.
-152
-153
+160
+161
 
+Le modifiche sono inserite nella L menzionata.
+Entrata in vigore: 2 settembre 1991 - BU 1991, 287.
 23
