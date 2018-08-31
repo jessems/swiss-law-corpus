@@ -4,8 +4,8 @@ sr: "814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 lang: "en"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-en-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ on the Rotterdam Convention on the Prior Informed
 Consent Procedure for Certain Chemicals in
 International Trade
 (PIC Ordinance, ChemPICO)
-of 10 November 2004 (Status as of 27 February 2018)
+of 10 November 2004 (Status as of 1 September 2018)
 
 The Swiss Federal Council,
 based on Article 19 paragraph 2 letters a and d and Art. 38 of the Chemicals Act of
@@ -42,16 +42,9 @@ Aim
 
 and export of certain substances and preparations, the use of which is banned or
 subject to severe restrictions owing to their effects on human health or on the environment.
-
 2 It enables Switzerland to participate in the international notification procedure and
-
 the international prior informed consent procedure (PIC procedure) for certain
 hazardous chemicals and preparations in accordance with the PIC Convention.
-Art. 2
-
-Scope
-
-1 This Ordinance applies to:
 
 AS 2004 4787
 1
@@ -66,6 +59,12 @@ SR 0.916.21
 814.82
 
 Protection of the Ecological Balance
+
+Scope
+
+Art. 2
+
+1 This Ordinance applies to:
 
 a.
 
@@ -112,12 +111,9 @@ g.
 
 substances and preparations used as food additives;
 
-h.6
-
-substances and preparations exported for analysis and research purposes or
+h.6 substances and preparations exported for analysis and research purposes or
 by an individual for his own personal use in quantities that do not exceed
 10 kg per consignment.
-
 Art. 2a7
 
 Definitions
@@ -207,7 +203,10 @@ i.
 
 the likely export date;
 
-j. 11 the safety data sheet in accordance with Article 20 ChemO 12.
+j. 11
+
+the safety data sheet in accordance with Article 20 ChemO 12.
+
 2 …13
 
 Art. 4
@@ -254,10 +253,9 @@ c.
 
 the exporter has received express consent for the import of the chemical
 from the importing PIC Party.15
+Accompanying information and customs declaration16
 
 Art. 5
-
-Accompanying information and customs declaration16
 
 1 Any person exporting a hazardous substance or preparation in terms of Article 3
 
@@ -280,12 +278,9 @@ information.18
 
 least one official language of the importing country if this can be achieved at reasonable expense. In other cases, the most widely used foreign language in the importing country must be chosen.
 4 Any person who exports a chemical under Annex 1 or 2 or imports a chemical
-
 under Annex 2 must state in the customs declaration that the chemical falls within
 the scope of this Ordinance.20
-
 5 Any person who exports a chemical under Annex 1 or 2 must also indicate in the
-
 customs declaration the identification number allocated by the FOEN in accordance
 with Article 8a.21
 6 Any person who exports or imports a chemical under Annex 2 must indicate in the
@@ -319,9 +314,9 @@ Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2
 PIC Ordinance
 
 Art. 623
-Art. 7
-
 Import restrictions
+
+Art. 7
 
 The importers must comply with the import decisions from Switzerland in accordance with Article 14.
 
@@ -350,9 +345,8 @@ b.
 for each chemical under Annex 2, provided the export restrictions are likely
 to be met.
 
-2 The FOEN shall inform the Federal Customs Administration of the export notifica-
+2 The FOEN shall inform the Federal Customs Administration of the export notifications under Article 3 and of the identification numbers issued under paragraph 1.
 
-tions under Article 3 and of the identification numbers issued under paragraph 1.
 Art. 9
 
 Cooperation between authorities
@@ -380,12 +374,13 @@ The name of this administrative unit has been modified pursuant to Art. 16 para.
 Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment has been
 made throughout the text.
 Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
-Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
-since 1 May 2007 (AS 2007 1469).
+Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since
+1 May 2007 (AS 2007 1469).
 
 5
 
 814.82
+
 Art. 10
 
 Protection of the Ecological Balance
@@ -402,11 +397,9 @@ Notification of regulatory actions
 1 The FOEN shall notify the PIC Secretariat in writing of any Swiss regulatory
 
 action that bans certain substances or puts them under severe restrictions (Annex 1).27
-
-2 This notification shall be submitted no later than 90 days after the relevant regula-
-
-tory action has come into force. It shall also contain, if available, the information
+2 This notification shall be submitted no later than 90 days after the relevant regulatory action has come into force. It shall also contain, if available, the information
 required by Annex I of the PIC Convention.
+
 Art. 12
 
 Export notification
@@ -415,15 +408,13 @@ Export notification
 
 notify the authority designated by this Party of the export. The export notification
 must contain the information set out in Annex V of the PIC Convention.28
-
 2 The export notification for a chemical under Annex 1 must be submitted no later
 
 than 15 days before the first export in each calendar year.29
-
 3 If no acknowledgement is received from the designated authority of the importing
-
 PIC Party within 30 days of dispatch of the export notification, the FOEN shall
 repeat the notification.
+
 Art. 13
 
 Acknowledgement of receipt
@@ -459,9 +450,9 @@ Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 25
 
 PIC Ordinance
 
-Art. 15
-
 Publications and amending of lists
+
+Art. 15
 
 1 The FOEN shall publish the following on its website31:
 
@@ -474,9 +465,7 @@ b.
 every six months, the responses of the PIC Parties sent to the PIC Secretariat.32
 
 2 It shall maintain the list of the PIC Parties33 and make them available upon request.
-3 It shall amend Annex 2 according to the changes to Annex III of the PIC Conven-
-
-tion and add appropriate notes to Annex 1.
+3 It shall amend Annex 2 according to the changes to Annex III of the PIC Convention and add appropriate notes to Annex 1.
 
 Section 4
 
@@ -498,7 +487,6 @@ Enforcement by the customs offices and calling-in of the FOEN
 
 shall monitor whether the obligations under Articles 3, 4, 5 and 7 are being met in
 respect of the import and export of substances and preparations.
-
 2 If there is any suspicion of a violation, they have the right to detain the goods. In
 this case, they shall call in the FOEN. The FOEN shall carry out further investigations and take the necessary action.
 
@@ -512,6 +500,7 @@ FOEN in accordance with this Ordinance is governed by the Chemicals Fees Ordinan
 31
 32
 33
+
 34
 35
 36
@@ -519,9 +508,10 @@ FOEN in accordance with this Ordinance is governed by the Chemicals Fees Ordinan
 www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
 Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
 The list can be obtained against payment from the FOEN, 3003 Bern, or accessed free of
-charge on the Internet at www.umwelt-schweiz.ch.
-Amended by Annex 4 No 46 of the Customs Ordinance of 1 November 2006, in force
-since 1 May 2007 (AS 2007 1469).
+charge on the Internet at
+www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
+Amended by Annex 4 No 46 of the Customs Ordinance of 1 Nov. 2006, in force since 1
+May 2007 (AS 2007 1469).
 SR 813.153.1
 Amended by No II 7 of the O of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act, in force since
 1 August 2005 (AS 2005 2695).
@@ -529,6 +519,7 @@ Amended by No II 7 of the O of 18 May 2005 on the Repeal and Amendment of Ordina
 7
 
 814.82
+
 Art. 19
 
 Protection of the Ecological Balance
@@ -563,6 +554,9 @@ Category
 Industrial chemical
 
 1,2-dibromoethane # (Ethylene dibromide)# 106-93-4
+
+Pesticide
+
 1,2-dichloroethane (Ethylene dichloride) #
 
 107-06-2
@@ -571,7 +565,6 @@ Industrial chemical
 
 542-75-6
 
-Pesticide
 Pesticide
 
 2-naphthylamine and its salts
@@ -642,11 +635,17 @@ Aldrin #
 
 Pesticide
 
-Alkane C10-C13, Chlor
+Alkane C10-C13, Chlor #
 
 85535-84-8
 
 Industrial chemical
+
+Allethrin
+
+584-79-2
+
+Pesticide
 
 2,4,5-trichlorophenoxy acetyl compounds
 2-(2,4,5-trichlorophenoxy) propionic acid
@@ -656,9 +655,8 @@ compounds
 
 37
 
-Amended by No II para. 1 of the O of 22 March 2017, in force since 1 May 2017
-(AS 2017 2593). The correction of 27 Feb. 2018 relates to the Italian text only
-(AS 2018 941).
+Amended by No I of the FOEN O of 6 July 2018, in force since 1 Sept. 2018
+(AS 2018 2975).
 
 9
 
@@ -672,12 +670,6 @@ Relevant
 CAS number(s)
 
 Category
-
-Allethrin
-
-584-79-2
-
-Pesticide
 
 Ametryn
 
@@ -703,6 +695,7 @@ Arsenic and its compounds
 and others
 
 Pesticide
+Industrial chemical
 
 Asbestos:
 - Actinolite #
@@ -722,9 +715,6 @@ Atrazine
 
 1912-24-9
 
-Industrial chemical
-
-12001-29-5
 Pesticide
 
 Azinphos-methyl #
@@ -830,9 +820,17 @@ others
 
 Industrial chemical
 
+Cadusafos
+
+95465-99-9
+
+Pesticide
+
 38
 
 10
+
+12001-29-5
 
 Exceptions are benzines whose benzene content is not more than 1 %, for use as fuels in
 vehicles and aircrafts.
@@ -848,19 +846,13 @@ CAS number(s)
 
 Category
 
-Cadusafos
-
-95465-99-9
-
-Pesticide
-
 Carbaryl
 
 63-25-2
 
 Pesticide
 
-Carbofuran
+Carbofuran #
 
 1563-66-2
 
@@ -985,10 +977,6 @@ DDT #
 
 Pesticide
 
-Cinidon-ethyl
-
-Pesticide
-
 Decabromodiphenyl ether
 
 1163-19-5
@@ -1006,6 +994,17 @@ Diazinon
 333-41-5
 
 Pesticide
+
+Dichlobenil
+
+1194-65-6
+
+Pesticide
+
+Cinidon-ethyl
+
+Pesticide
+
 11
 
 814.82
@@ -1018,12 +1017,6 @@ Relevant
 CAS number(s)
 
 Category
-
-Dichlobenil
-
-1194-65-6
-
-Pesticide
 
 Dichlorvos
 
@@ -1090,7 +1083,7 @@ Dinocap
 
 Pesticide
 
-Di-μ-oxo-di-n-butyl-stannylhydroxoborane
+Di-µ-oxo-di-n-butyl-stannylhydroxoborane
 (DBB)
 
 75113-37-0
@@ -1199,6 +1192,12 @@ Furathiocarb
 
 Pesticide
 
+Guazatine
+
+108173-90-6
+
+Pesticide
+
 12
 
 814.82
@@ -1210,13 +1209,7 @@ Substance/preparation
 Relevant
 CAS number(s)
 
-Guazatine
-
-108173-90-6
-
 Category
-
-Pesticide
 
 Halogenated naphthalenes (C10HnX8-n where
 X = halogen and 0 ≤ n ≤ 7)
@@ -1355,18 +1348,6 @@ Lindane #
 58-89-9
 
 Pesticide
-13
-
-814.82
-
-Protection of the Ecological Balance
-
-Substance/preparation
-
-Relevant
-CAS number(s)
-
-Category
 
 Malathion
 
@@ -1374,9 +1355,22 @@ Malathion
 
 Pesticide
 
+13
+
+814.82
+
+Substance/preparation
+
+Protection of the Ecological Balance
+
+Relevant
+CAS number(s)
+
 Mercury compounds, including inorganic
 mercury compounds, alkyl mercury compounds and alkyloxyalkyl and aryl mercury
 compounds #
+
+Category
 
 Pesticide
 
@@ -1508,6 +1502,12 @@ Paraquat
 
 Pesticide
 
+Parathion #
+
+56-38-2
+
+Pesticide
+
 14
 
 814.82
@@ -1520,12 +1520,6 @@ Relevant
 CAS number(s)
 
 Category
-
-Parathion #
-
-56-38-2
-
-Pesticide
 
 Pebulate
 
@@ -1676,6 +1670,13 @@ Resmethrin
 10453-86-8
 
 Pesticide
+
+Rotenone
+
+83-79-4
+
+Pesticide
+
 15
 
 814.82
@@ -1688,12 +1689,6 @@ Relevant
 CAS number(s)
 
 Category
-
-Rotenone
-
-83-79-4
-
-Pesticide
 
 Siduron
 
@@ -1768,9 +1763,6 @@ Tetramethrin
 
 Pesticide
 
-Tetrachlorophenol and its salts as well as
-tetrachlorophenoxy compounds
-
 Thiocyclam hydrogen oxalate
 
 31895-22-4
@@ -1807,7 +1799,7 @@ Triadimefon
 
 Pesticide
 
-Trichlorfon
+Trichlorfon #
 
 52-68-6
 
@@ -1867,6 +1859,9 @@ Zineb
 
 Pesticide
 
+Tetrachlorophenol and its salts as well as
+tetrachlorophenoxy compounds
+
 16
 
 814.82
@@ -1922,6 +1917,12 @@ Captafol
 
 Pesticide
 
+Carbofuran
+
+1563-66-2
+
+Pesticide
+
 Chlordane
 
 57-74-9
@@ -1963,9 +1964,9 @@ Pesticide
 
 Dinoseb and its salts and esters
 
-Pesticide
-
 88-85-7*
+
+Pesticide
 
 1,2-dibromoethane (EDB)
 
@@ -2015,29 +2016,27 @@ Hexachlorobenzene
 
 Pesticide
 
-Lindane
-
-58-89-9
-
-Pesticide
-
 39
 
-Amended by No I of the FOEN Ordinance of 11 April 2016 (AS 2016 1405). Revised by
-No II para. 2 of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2593).
+Amended by No I of the FOEN O of 6 July 2018, in force since 1 Sept. 2018
+(AS 2018 2975).
 
 17
 
 814.82
 
-Substance/severely hazardous pesticide formulation
-
 Protection of the Ecological Balance
+
+Substance/severely hazardous pesticide formulation
 
 Relevant
 CAS number(s)
 
 Category
+
+Lindane
+
+58-89-9
 
 Pesticide
 
@@ -2045,6 +2044,9 @@ Mercury compounds, including inorganic
 mercury compounds, alkyl mercury
 compounds and alkyloxyalkyl and aryl
 mercury compounds
+
+Pesticide
+
 Methamidophos
 
 10265-92-6
@@ -2092,8 +2094,20 @@ All Tributyltin compounds including:
 24124-25-2
 85409-17-2
 
+Trichlorfon
+
+52-68-6
+
+Pesticide
+
 Dustable powder formulations (DP)
 containing a combination of:
+
+Pesticide
+Severely hazardous
+pesticide
+formulation
+
 – Benomyl at or above 7 per cent,
 – Carbofuran at or above 10 per cent, and
 – Thiram at or above 15 per cent
@@ -2115,12 +2129,6 @@ isomers)
 297-99-4
 ([E]-isomer)
 
-Pesticide
-
-Severely hazardous
-pesticide
-formulation
-
 Severely hazardous
 pesticide
 formulation
@@ -2137,8 +2145,6 @@ Asbestos:
 – Actinolite
 – Anthophyllite
 – Amosite
-– Crocidolite
-– Tremolite
 
 Industrial
 
@@ -2147,14 +2153,21 @@ Industrial
 77536-66-4
 77536-67-5
 12172-73-5
-12001-28-4
-77536-68-6
 
 814.82
 
 PIC Ordinance
 
 Substance/severely hazardous pesticide formulation
+
+Relevant
+CAS number(s)
+
+– Crocidolite
+– Tremolite
+
+12001-28-4
+77536-68-6
 
 Commercial Octabromodiphenyl ether
 including:
@@ -2164,27 +2177,6 @@ Commercial Pentabromodiphenyl ether
 including:
 – Tetrabromodiphenyl ether
 – Pentabromodiphenyl ether
-Perfluorooctane sulfonic acid,
-Perfluorooctane sulfonate, Perfluorooctane
-sulfonamide and Perfluorooctane sulfonyl,
-including:
-– Perfluorooctane sulfonic acid
-– Potassium perfluorooctane sulfonate
-– Lithium perfluorooctane sulfonate
-– Ammonium perfluorooctane sulfonate
-– Diethanolammonium Perfluorooctane
-sulfonate
-– Tetraethylammonium
-Didecyldimethylammonium
-perfluorooctane sulfonate
-– N-ethyl-perfluorooctane sulfonamide
-– N-methyl-perfluorooctane sulfonamide
-– N-ethyl-N-(2-hydroxyethyl)perfluorooctane sulfonamide
-– N-(2-hydroxyethyl)-N-methylperfluorooctane sulfonamide
-– Perfluorooctane sulfonyl fluoride
-
-Relevant
-CAS number(s)
 
 Category
 
@@ -2194,21 +2186,30 @@ Industrial
 Industrial
 40088-47-9
 32534-81-9
+
+Perfluorooctane sulfonic acid,
+Perfluorooctane sulfonate, Perfluorooctane
+sulfonamide and Perfluorooctane sulfonyl,
+including:
+– Perfluorooctane sulfonic acid
+– Potassium perfluorooctane sulfonate
+– Lithium perfluorooctane sulfonate
+– Ammonium perfluorooctane sulfonate
+– Diethanolammonium perfluorooctane
+sulfonate
+– Tetraethylammonium perfluoroctane
+sulfonate
+– Didecyldimethylammonium
+perfluorooctane sulfonate
+– N-ethyl-perfluorooctane sulfonamide
+– N-methyl-perfluorooctane sulfonamide
+– N-ethyl-N-(2-hydroxyethyl)perfluorooctane sulfonamide
+– N-(2-hydroxyethyl)-N-methylperfluorooctane sulfonamide
+– Perfluorooctane sulfonyl fluoride
+
 1763-23-1
 
 Industrial
-
-2795-39-3
-29457-72-5
-29081-56-9
-70225-14-8
-56773-42-3
-251099-16-8
-4151-50-2
-31506-32-8
-1691-99-2
-24448-09-7
-307-35-7
 
 Polybrominated biphenyls
 
@@ -2233,19 +2234,38 @@ Polychlorinated terphenyls (PCT)
 
 Industrial
 
+Short chain chlorinated paraffins
+
+85535-84-8
+
+Industrial
+
 Tetraethyl lead
 
 78-00-2
 
 Industrial
 
+2795-39-3
+29457-72-5
+29081-56-9
+70225-14-8
+56773-42-3
+56773-42-3
+251099-16-8
+4151-50-2
+31506-32-8
+1691-99-2
+24448-09-7
+307-35-7
+
 19
 
 814.82
 
-Substance/severely hazardous pesticide formulation
-
 Protection of the Ecological Balance
+
+Substance/severely hazardous pesticide formulation
 
 Relevant
 CAS number(s)
@@ -2258,9 +2278,28 @@ Tetramethyl lead
 
 Industrial
 
+All Tributyltin compounds including:
+– Tributyltin oxide
+– Tributyltin fluoride
+– Tributyltin methacrylate
+– Tributyltin benzoate
+– Tributyltin chloride
+– Tributyltin linoleate
+– Tributyltin naphthenate
+
+56-35-9
+1983-10-4
+2155-70-6
+4342-36-3
+1461-22-9
+24124-25-2
+85409-17-2
+
 Tris(2,3-dibromopropyl) phosphate
 
 126-72-7
+
+Industrial
 
 Industrial
 
