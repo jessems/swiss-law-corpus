@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180801-de-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. August 2018)
+vom 26. Oktober 2011 (Stand am 1. September 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -1129,11 +1129,6 @@ Art. 54b46
 
 Gesuche um Zuteilung von Kontingentsanteilen, die während der ganzen Kontingentsperiode 2018 ausgenützt werden können und die nach der Reihenfolge des
 Eingangs der Gesuche beim BLW zugeteilt werden, können erst ab dem 1. Dezember 2017 eingereicht werden.
-Art. 55
-
-Inkrafttreten und Befristung
-
-1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 44
 
@@ -1155,8 +1150,13 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Dez. 2017
 
 Agrareinfuhrverordnung
 
+Art. 55
+
 916.01
 
+Inkrafttreten und Befristung
+
+1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 2 Artikel 36 gilt bis zum 31. Dezember 2018.47
 
 47
@@ -1233,8 +1233,8 @@ Anhang 3 Ziff. 11 der V vom 10. Juni 2016 über die Änderung des Zolltarifs
 (AS 2016 2445), Ziff. I der V des WBF vom 16. Sept. 2016 (AS 2016 3319), Ziff. II der
 V vom 26. Okt. 2016 (AS 2016 4083), Ziff. I der V des BLW vom 19. Mai 2017
 (AS 2017 3235), Ziff. I der V des WBF vom 9. Juni 2017 (AS 2017 3499), Ziff. II der V
-vom 18. Okt. 2017 (AS 2017 6107) und Ziff. I der V vom 18. Dez. 2017, in Kraft seit
-1. Jan. 2018 (AS 2017 7671).
+vom 18. Okt. 2017 (AS 2017 6107) und Ziff. I der V des BLW vom 20. Aug. 2018, in
+Kraft seit 1. Sept. 2018 (AS 2018 3045).
 
 916.01
 
@@ -7685,15 +7685,15 @@ Zollansatz je 100 kg brutto
 18.70
 18.70
 0.00
-1.10
-1.50
-3.20
-5.40
-3.20
+0.50
+0.60
+1.30
+5.20
+1.30
 0.00
 0.00
 0.00
-1.50
+0.60
 18.70
 18.70
 0.00
@@ -7728,8 +7728,7 @@ keine GEB-Pflicht
 19. Marktordnung Wein, Traubensaft und -most
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Einfuhren
 aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
-Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) unterstehen
-keiner GEB-Pflicht. Weitere Ausnahmen sind in der 3. Spalte vermerkt.
+Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.9
 
 57
 
@@ -7737,6 +7736,7 @@ keiner GEB-Pflicht. Weitere Ausnahmen sind in der 3. Spalte vermerkt.
 
 Landwirtschaftliche Produktion
 
+53) unterstehen keiner GEB-Pflicht. Weitere Ausnahmen sind in der 3. Spalte vermerkt.
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 Marktordnungsspezifische Vorschriften sind in der Weinverordnung vom 14. November 2007 (SR 916.140) festgelegt.
 [1]
@@ -7781,6 +7781,8 @@ Tarifnummer
 2204.2943
 2204.2944
 2204.3000
+
+58
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
 Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
@@ -7841,38 +7843,35 @@ Zollkontingente
 keine GEB-Pflicht
 
 22
+22
+22
+22
+
+22
+22
+23-25
+23-25
+23-25
+23-25
+23-25
+23-25
+23-25
+
+23-25
+23-25
+23-25
+23-25
 
 Ergänzungen
-
-22
-22
-22
-
-22
-22
-23-25
-23-25
-23-25
-23-25
-23-25
-23-25
-23-25
-
-23-25
-23-25
-23-25
-23-25
-
-20. Weitere der Generaleinfuhrbewilligungspflicht unterstellte
-landwirtschaftliche Erzeugnisse
-Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Ausnahmen
-sind in der 2. und 3. Spalte vermerkt.
-58
 
 916.01
 
 Agrareinfuhrverordnung
 
+20. Weitere der Generaleinfuhrbewilligungspflicht unterstellte
+landwirtschaftliche Erzeugnisse
+Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Ausnahmen
+sind in der 2. und 3. Spalte vermerkt.
 Tarifnummer
 
 Anzahl kg brutto
@@ -8098,56 +8097,56 @@ brutto
 
 4.70
 3.70
-10.00
-1.00
-11.00
-11.00
-1.00
-11.00
-11.00
-1.10
-10.00
+8.00 *
+0.80 *
+9.00 *
+9.00 *
+0.80 *
+9.00 *
+9.00 *
+0.90 *
+8.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
+0.70 *
+0.70 *
 1.30
-2.55
+1.85 *
 42.00
 0.00
-9.00 *
-15.00
-15.00
+8.00 *
+13.00 *
+13.00 *
 0.20
-15.00
+13.00 *
 3.00
-0.35
+0.20 *
 57.00
-15.00
-22.00 *
+13.00 *
+18.00 *
 19.00
-21.00 *
+17.00 *
 22.00
-19.00 *
-18.00
-23.65
-9.00
+15.00 *
+16.00 *
+22.65 *
+6.00 *
 
 4.70
-11.00
-1.00
-10.00
-11.00
-1.10
-10.00
-11.00
-1.10
-11.00
-11.00
+9.00 *
+0.80 *
+8.00 *
+9.00 *
+0.90 *
+8.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
 0.00
 0.00
 0.00
@@ -8157,111 +8156,111 @@ brutto
 40.00
 55.00
 51.50
-15.00
+13.00 *
 0.00
 43.00
+0.80 *
+0.00
+0.00
+13.00 *
+0.00
+0.10
+13.00 *
+13.00 *
+7.00 *
+22.85 *
+17.00
+15.00 *
+15.00 *
+14.00 *
+20.00
+15.00 *
+25.55 *
+
+0.00
+8.00 *
+8.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+8.00 *
 0.90 *
 0.00
 0.00
-15.00
-0.00
-0.10
-15.00
-15.00
-11.00 *
-23.20 *
-17.00
-19.00 *
-17.00
-18.00 *
-20.00
-19.00 *
-26.25 *
-
-0.00
-9.00 *
-10.00
-11.00
-1.10
-11.00
-11.00
-1.10
-11.00
-10.00
-1.10
 0.00
 0.00
 0.00
-0.00
-0.00
-15.00
-15.00
-15.00
-5.50
-11.00
-15.00
-2.25 *
-15.00
-15.00
-15.00
+13.00 *
+13.00 *
+13.00 *
+4.00 *
+8.00 *
+13.00 *
+2.00 *
+13.00 *
+13.00 *
+13.00 *
 3.00
 0.00
-15.00
-11.00 *
-15.00
-0.35
-15.00 *
+13.00 *
+7.00 *
+10.00 *
+0.20 *
+14.00 *
 1.70
-16.00 *
+15.00 *
 20.00
 19.00
-19.00 *
+15.00 *
 20.00
-19.00 *
+15.00 *
 
 3.70
+8.00 *
+8.00 *
+0.90 *
 9.00 *
-10.00
-1.10
-11.00
-10.00
-1.10
-11.00
-11.00
-1.00
-11.00
+8.00 *
+0.90 *
+9.00 *
+9.00 *
+0.80 *
+9.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
+7.00 *
+7.00 *
 13.00
-0.35
-1.65
+0.25 *
+1.20 *
 0.00
-15.00
+13.00 *
 0.00
 0.00
 7.00
 0.10
-15.00
-11.00 *
-0.35
-1.50
+13.00 *
+7.00 *
+0.20 *
+1.00 *
+14.00 *
+21.00 *
 18.00 *
-26.00
-22.00 *
-24.50 *
+24.00 *
 0.00
-18.00 *
-20.00
-17.00
+14.00 *
+17.00 *
+15.00 *
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 23. Juli 2018, in Kraft seit 1. Aug. 2018
-(AS 2018 2811).
+Fassung gemäss Ziff. I der V des BLW vom 20. Aug. 2018, in Kraft seit 1. Sept. 2018
+(AS 2018 3047).
 
 916.01
 
@@ -8511,9 +8510,9 @@ brutto
 1513.2991
 1514.9910
 
-23.65
+22.65 *
 2.70
-13.00
+11.00 *
 1.70
 0.00
 3.70
@@ -8566,7 +8565,7 @@ brutto
 0.00
 0.00
 
-19.00
+16.00 *
 0.00
 0.00
 1.70
@@ -8579,10 +8578,10 @@ brutto
 6.70
 0.10
 50.05
-5.00
+4.00 *
 0.10
 60.00
-5.00
+4.00 *
 0.10
 60.00
 0.00
@@ -8607,7 +8606,7 @@ brutto
 0.65
 2.70
 9.70
-2.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8621,7 +8620,7 @@ brutto
 0.00
 0.00
 
-17.00 *
+13.00 *
 8.70
 19.70
 1.70
@@ -8662,7 +8661,7 @@ brutto
 13.70
 5.70
 0.00
-3.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8690,10 +8689,10 @@ brutto
 0.00
 0.10
 52.90
-5.00
+4.00 *
 0.10
 52.90
-5.00
+4.00 *
 0.10
 58.30
 1.70
@@ -8717,7 +8716,7 @@ brutto
 1.35
 0.00
 0.00
-2.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8844,7 +8843,7 @@ brutto
 0.00
 0.00
 0.00
-15.00
+12.00 *
 0.00
 0.00
 0.00
@@ -8864,12 +8863,12 @@ brutto
 8.70
 15.00
 0.00
-6.00
+2.00 *
 0.00
 0.00
 0.00
-5.00
-161.30 *
+1.00 *
+161.10 *
 11.70
 0.00
 
@@ -8881,14 +8880,14 @@ brutto
 0.00
 0.00
 0.00
-14.00
+11.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-6.85
+4.80 *
 17.70
 
 0.00
@@ -8899,14 +8898,14 @@ brutto
 9.00
 0.00
 0.00
-15.00
-3.00
+12.00 *
+1.00 *
 0.00
 0.00
 0.00
 0.00
-6.85
-6.85
+4.80 *
+4.80 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
