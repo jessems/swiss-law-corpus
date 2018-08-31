@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.414"
 title: "Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2014-07-01"
-source: "https://zh.odat.ch/cc/414.414-085.html"
+version: "2018-09-01"
+source: "https://zh.odat.ch/cc/414.414-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23266"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,9 +36,10 @@ beschliesst:
 - b. Richtlinie zu den Prüfungsmodalitäten,
 - c. Richtlinie zur Bachelor- und Masterarbeit,
 - d. Richtlinie zur Anrechnung von Vorleistungen,
-- e. Richtlinie zur Eignungsbeurteilung,
-- f. Prüfungsanforderungen,
-- g. Studienpläne.
+- e. [^5] Richtlinie zur Präsenzregelung,
+- f. Richtlinie zur Eignungsbeurteilung,
+- g. Prüfungsanforderungen,
+- h. Studienpläne.
 
 <sup>2</sup> Die Erlasse der Prorektoratsleitung Ausbildung werden in geeigneter Form veröffentlicht.
 
@@ -58,17 +59,20 @@ beschliesst:
 
 <sup>4</sup> Die Richtlinie zur Eignungsbeurteilung regelt die Einzelheiten.
 
-###### § 3 Leistungsnachweise und Kreditpunkte
+###### § 3[^6] Leistungsnachweise und ECTS-Punkte
 
-<sup>1</sup> Ein Leistungsnachweis ist ein im Studium erbrachter Nachweis der erfolgreichen Teilnahme an einer oder mehreren Lehrveranstaltungen. Ein bestandener Leistungsnachweis wird mit Kreditpunkten nach dem Europäischen Kreditpunktetransfer- und Akkumulierungssystem (European Credit Transfer and Accumulation System, ECTS) ausgewiesen.
+<sup>1</sup> Ein Leistungsnachweis ist ein im Studium erbrachter Nachweis der erfolgreichen Teilnahme an einer oder mehreren Lehrveranstaltungen. Ein bestandener Leistungsnachweis wird mit ECTS-Punkten nach dem Europäischen Kreditpunktetransfer- und Akkumulierungssystem (European Credit Transfer and Accumulation System, ECTS) ausgewiesen.
 
-<sup>2</sup> Einzelne oder mehrere Leistungsnachweise können als Teilnoten für eine Diplomnote oder für eine Teilprüfungsnote Geltung haben.
+<sup>2</sup> Einzelne oder mehrere Leistungsnachweise können als Teilnoten für eine Diplomprüfungsnote oder für eine Teilprüfungsnote Geltung haben.
 
 <sup>3</sup> Die Richtlinie zu den Leistungsnachweisen regelt die Einzelheiten.
 
-###### § 4 Studienplan
+###### § 4[^6] Studienplan
 
-Der Studienplan beruht auf den Studienprofilen gemäss Anhang und legt die für die einzelnen Studiengänge erforderlichen Module mit den zugehörigen Kreditpunkten sowie die weiteren zu erbringenden Leistungen fest.
+Der Studienplan beruht auf den Studienfächern gemäss Anhang und legt die für die Studiengänge erforderlichen Module mit den zugehörigen ECTS-Punkten sowie die weiteren zu erbringenden Leistungen fest. Er kann insbesondere festlegen:
+
+- a. welche Leistungen zum Basisstudium des Bachelorstudiengangs und welche Leistungen zum Bachelorstudiengang der Sekundarstufe I gehören und für den Bachelortitel erforderlich sind,
+- b. welche Leistungen erbracht sein müssen, um für weitere Module, Prüfungen oder Praktika zugelassen werden.
 
 ###### § 5[^4] Anrechenbare Vorleistungen
 
@@ -90,11 +94,9 @@ Wer in einer Prüfung unerlaubte Hilfen einsetzt, hat die betreffende Zwischenpr
 
 # II. Zwischenprüfungen
 
-###### § 8 Abschluss des Basisstudiums
+###### § 8[^6] Abschluss des Basisstudiums
 
-<sup>1</sup> Die Zwischenprüfungen schliessen das Basisstudium, welches zwei Semester dauert, ab.
-
-<sup>2</sup> Für Studierende eines Teilzeitstudiengangs wird die Dauer des Basisstudiums in der Richtlinie zu den Prüfungsmodalitäten festgelegt.[^4]
+Die Zwischenprüfungen schliessen das Basisstudium des Bachelorstudiengangs ab.
 
 ###### § 9 Inhalt
 
@@ -109,43 +111,43 @@ Die Zwischenprüfungen werden mit «bestanden» oder «nicht bestanden» bewerte
 
 ###### § 11[^4] Wiederholung und Nichtbestehen
 
-Eine nicht bestandene Zwischenprüfung kann einmal wiederholt werden. Wer die Prüfung auch bei der Wiederholung nicht besteht, muss das Studium für ein Jahr unterbrechen. Anschliessend ist eine weitere Wiederholung möglich. Die Fristen werden in der Richtlinie zu den Prüfungsmodalitäten geregelt. Wer auch die zweite Wiederholungsprüfung nicht besteht oder in der vorgeschriebenen Frist nicht zur Prüfung antritt, wird definitiv vom Studium an der PHZH abgewiesen.
+<sup>1</sup> Eine nicht bestandene Zwischenprüfung kann einmal wiederholt werden. Wer die Prüfung auch bei der Wiederholung nicht besteht, muss das Studium für ein Jahr unterbrechen. Anschliessend ist eine weitere Wiederholung möglich. Die Fristen werden in der Richtlinie zu den Prüfungsmodalitäten geregelt. Wer auch die zweite Wiederholungsprüfung nicht besteht oder in der vorgeschriebenen Frist nicht zur Prüfung antritt, wird definitiv vom Studium an der PHZH abgewiesen.
 
-###### § 12 Termine
+<sup>2</sup> Für Studiengänge für Quereinsteigende kann die Prorektoratsleitung Ausbildung abweichende Regelungen hinsichtlich Studienunterbruch treffen.[^5]
 
-<sup>1</sup> Die Zwischenprüfungen finden während des ersten Studienjahrs statt. Die Richtlinie zu den Prüfungsmodalitäten regelt das Anmeldeverfahren und die Termine.
+###### § 12[^6] Termine
 
-<sup>2</sup> Eine Verschiebung einer Zwischenprüfung auf das dritte Semester ist in begründeten Fällen auf schriftliches Gesuch hin möglich. Sie bedarf der Genehmigung der Prorektoratsleitung Ausbildung.
+Die Richtlinie zu den Prüfungsmodalitäten regelt Anmeldeverfahren, Fristen und Termine.
 
-<sup>3</sup> Für Studierende eines Teilzeitstudiengangs können andere Termine gelten. Die Richtlinie zu den Prüfungsmodalitäten regelt die Einzelheiten.
+###### § 13[^6] Übertritt ins Diplomstudium
 
-###### § 13[^4] Übertritt ins Diplomstudium
-
-<sup>1</sup> Für den Übertritt ins Diplomstudium (drittes Semester) müssen folgende Bedingungen erfüllt sein:
+<sup>1</sup> Für den Übertritt vom Basisstudium ins Diplomstudium müssen folgende Bedingungen erfüllt sein:
 
 - a. bestandene Zwischenprüfungen,
 - b. erfolgreich abgeschlossene Eignungsbeurteilung des Basisstudiums,
-- c. Leistungsnachweise der erforderlichen Studienleistungen des Basisstudiums.
+- c. Nachweise der für das Basisstudium geforderten Leistungen.
 
-<sup>2</sup> Sind die Bedingungen nicht erfüllt, ist ein provisorischer Übertritt ins Diplomstudium möglich. In diesem Fall müssen sämtliche Bedingungen bis spätestens Ende des dritten Semesters erfüllt sein. Andernfalls muss das Studium nach dem dritten Semester unterbrochen werden.
+<sup>2</sup> Sind die Bedingungen nicht erfüllt, ist ein provisorischer Übertritt ins Diplomstudium möglich. In diesem Fall müssen sämtliche Bedingungen bis spätestens Ende des laufenden Semesters erfüllt sein. Andernfalls muss das Studium unterbrochen werden.
 
-<sup>3</sup> Kreditpunkte für Module des dritten Semesters werden nur gutgeschrieben, wenn die Zwischenprüfungen in der Folge bestanden und die Eignungsbeurteilung des Basisstudiums erfolgreich abgeschlossen werden.
+<sup>3</sup> ...[^7]
 
-<sup>4</sup> Für Studierende eines Teilzeitstudiengangs können andere Termine gelten. Die Richtlinie zu den Prüfungsmodalitäten regelt die Einzelheiten.
+<sup>4</sup> Für Quereinsteigende setzt ein provisorischer Übertritt ins Diplomstudium eine erfolgreich abgeschlossene Eignungsbeurteilung voraus.
 
 # III. Studienabschluss
 
-###### § 14 Akademischer Titel und Lehrdiplom
+###### § 14[^6] Akademischer Titel und Lehrdiplom
 
-<sup>1</sup> Die Ausbildungen zur Lehrperson für Kindergarten, Kindergarten/Unterstufe und Primarstufe werden mit einem Bachelortitel und einem Lehrdiplom abgeschlossen, die Ausbildung zur Lehrperson für die Sekundarstufe I mit einem Mastertitel und einem Lehrdiplom.
+Die Ausbildungen schliessen mit einem akademischen Titel und einem Lehrdiplom wie folgt ab:
 
-<sup>2</sup> Zu dem im Studiengang Sekundarstufe I in der Regel nach sechs Semestern erworbenen Bachelortitel wird kein Lehrdiplom abgegeben.
+- a. Bachelor of Arts PH Zürich in Pre-Primary Education und Lehrdiplom für die Kindergartenstufe (Lehrdiplom für die Vorschulstufe),
+- b. Bachelor of Arts PH Zürich in Pre-Primary Education und Primary Education und Lehrdiplom für die Kindergarten- und Unterstufe (Lehrdiplom für die Vorschulstufe und die Primarstufe),
+- c. Bachelor of Arts PH Zürich in Primary Education und Lehrdiplom für die Primarstufe,
+- d. Bachelor of Arts PH Zürich in Secondary Education (ohne Lehrdiplom),
+- e. Master of Arts PH Zürich in Secondary Education und Lehrdiplom für die Sekundarstufe I.
 
-<sup>3</sup> Der Studienplan für die Sekundarstufe I legt fest, welche Studienleistungen für den Bachelortitel erforderlich sind.
+###### § 15[^6] Diplomarbeit
 
-###### § 15 Diplomarbeit
-
-Mit der Bachelor- oder Masterarbeit weisen die Studierenden nach, dass sie eine berufsrelevante Fragestellung aus wissenschaftlicher und didaktischer Sicht bearbeiten können. Die Richtlinie zur Bachelor- und Masterarbeit regelt die Einzelheiten.
+Mit der Bachelor- oder Masterarbeit weisen die Studierenden nach, dass sie eine berufsrelevante Fragestellung aus wissenschaftlicher Sicht bearbeiten können. Die Richtlinie zur Bachelor- und Masterarbeit regelt die Einzelheiten.
 
 ###### § 16[^4] Verbesserung und Wiederholung
 
@@ -159,13 +161,13 @@ Ungenügende Diplomarbeiten werden mit Auflagen zur einmaligen Verbesserung oder
 - b. fachlich-fachwissenschaftliche und fachdidaktische Ausbildung,
 - c. berufspraktische Ausbildung.
 
-<sup>2</sup> In der fachlich-fachwissenschaftlichen und fachdidaktischen Ausbildung ist für jedes Fach, für das die Unterrichtsberechtigung erteilt wird, eine Diplomprüfung abzulegen.
+<sup>2</sup> In der fachlich-fachwissenschaftlichen und fachdidaktischen Ausbildung ist für jedes Studienfach, für das die Lehrbefähigung erteilt wird, eine Diplomprüfung abzulegen.[^6]
 
-<sup>3</sup> Die Diplomprüfungen bestehen aus theoretischen und praktischen Teilprüfungen.
+<sup>3</sup> Die Diplomprüfungen können aus mehreren Teilprüfungen bestehen.[^6]
 
 ###### § 18 Prüfungsformen
 
-Prüfungsformen sind:
+<sup>1</sup> Prüfungsformen sind:
 
 - a. benotete Leistungsnachweise,
 - b. Kolloquium aufgrund einer dokumentierten Leistung,
@@ -173,6 +175,8 @@ Prüfungsformen sind:
 - d. schriftliche Prüfung,
 - e. selbstständige schriftliche Arbeit,
 - f. Prüfung mit theoretischem und praktischem Anteil.
+
+<sup>2</sup> Prüfungen können computerbasiert durchgeführt werden.[^5]
 
 ###### § 19 Bewertung und Bestehen
 
@@ -194,17 +198,17 @@ Prüfungsformen sind:
 
 <sup>1</sup> Wer eine Diplomprüfung in einem obligatorischen Fach oder Bereich endgültig nicht besteht, wird vom entsprechenden Studiengang definitiv abgewiesen.
 
-<sup>2</sup> Wer eine Diplomprüfung in einem wählbaren Fach endgültig nicht besteht, muss ein anderes Fach wählen. Die oder der Studierende muss in diesem Fach die nötigen Module absolvieren und die entsprechenden Prüfungen ablegen. Wer die Diplomprüfung im neuen Fach endgültig nicht besteht, wird vom entsprechenden Studiengang definitiv abgewiesen.[^4]
+<sup>2</sup> Wer eine Diplomprüfung in einem wählbaren Fach endgültig nicht besteht, muss ein anderes Fach wählen.[^6]
 
-###### § 22 Titel- und Diplomurkunde
+###### § 22[^6] Titel- und Diplomurkunde
 
 <sup>1</sup> Das Lehrdiplom und die Bachelor- bzw. Masterurkunde werden ausgestellt, wenn die folgenden Bedingungen erfüllt sind:
 
 - a. angenommene Bachelor- bzw. Masterarbeit,
 - b. bestandene Diplomprüfungen,
-- c. Nachweis der erforderlichen Studienleistungen und Kreditpunkte gemäss Studienplan.
+- c. Nachweis der erforderlichen Studienleistungen und ECTS-Punkte gemäss Studienplan.
 
-<sup>2</sup> Zudem muss der Nachweis über ein anerkanntes ausserschulisches Praktikum von drei Monaten sowie über die weiteren für den Studienabschluss erforderlichen Leistungen, die im Studienplan festgelegt sind, erbracht werden.
+<sup>2</sup> Zudem muss der Nachweis über ein anerkanntes ausserschulisches Praktikum von drei Monaten sowie über die weiteren für den Studienabschluss gemäss Studienplan erforderlichen Leistungen erbracht werden.
 
 ###### § 23[^4] Notenausweis
 
@@ -218,99 +222,155 @@ Prüfungsformen sind:
 
 Im «Diploma supplement» werden die erreichten Noten oder Leistungen sowie die an anderen Hochschulen erbrachten Leistungen näher dokumentiert.
 
-###### § 25 Anrechnungsdauer für Kreditpunkte
+###### § 25[^6] Gültigkeit von ECTS-Punkten
 
-Die an der PHZH erworbenen Kreditpunkte können während sechs Jahren für das Bachelordiplom und während neun Jahren für das Masterdiplom angerechnet werden. In begründeten Fällen, insbesondere nach einem Studienunterbruch, kann diese Frist durch die Prorektorin oder den Prorektor Ausbildung verlängert werden.
+Die an der PHZH in einem Bachelor- oder Masterstudiengang erworbenen ECTS-Punkte sind bis sechs Jahre nach Erwerb für das Bachelordiplom oder das Masterdiplom anrechenbar. In begründeten Fällen, insbesondere nach einem Studienunterbruch, kann diese Frist durch die Prorektorin oder den Prorektor Ausbildung verlängert werden.
 
 # IV. Rechtspflege und Schlussbestimmungen
 
 ###### § 26 Rekurs
 
-Rekurse sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^5] innert 30 Tagen an die Rekurskommission der Zürcher Hochschulen (Walcheplatz 2, 8090 Zürich) zu richten.
+Rekurse sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^8] innert 30 Tagen an die Rekurskommission der Zürcher Hochschulen (Walcheplatz 2, 8090 Zürich) zu richten.
 
-###### § 27 Inkrafttreten, Übergangsbestimmungen
+###### § 27[^7]
 
-<sup>1</sup> Dieses Reglement ersetzt das Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich vom 15. April 2005 und tritt rückwirkend auf den 14. September 2009 in Kraft.
+# Übergangsbestimmung zur Änderung vom 10. Juli 2018
 
-<sup>2</sup> Für Studierende, die das Studium vor dem Herbstsemester 2009/10 aufgenommen haben, finden die §§ 7–13 des Reglements über die Prüfungen an der Pädagogischen Hochschule Zürich vom 15. April 2005 weiterhin Anwendung.
+(OS 73, 374)
 
-<sup>3</sup> Für Studierende, die vor dem Monat September 2005 ein Studium aufgenommen haben, gelten das Reglement über die Eignungsabklärung und die Prüfungen an der Pädagogischen Hochschule Zürich vom 16. September 2002 und die Prüfungsordnung vom 18. September 2003.
+###### § 28
 
-# Anhang[^4]
+<sup>1</sup> Studierende, die das Studium vor dem Herbstsemester 2017 aufgenommen haben, erwerben die Lehrbefähigungen gestützt auf die Fächer und Fächerprofile gemäss bisherigem Recht.
 
-# Studienprofile und Fächerwahl
+<sup>2</sup> Studierende, die das Studium im Herbstsemester 2017 aufgenommen haben, erwerben die Lehrbefähigungen gestützt auf die Fächer und Fächerkombinationen gemäss neuem Recht, wobei die Erbringung von Zusatzleistungen erforderlich sein kann. Die Prorektoratsleitung Ausbildung legt diese fest.
 
-# \
+# Anhang[^6]
+
+# Studienfächer und Fächerkombinationen \
 
 ## 1. Studiengang Kindergarten
 
 (Bachelor of Arts PH Zürich in Pre-Primary Education)
 
-Das Lehrdiplom Kindergarten umfasst folgende Fächer:
+Das «Lehrdiplom für die Kindergartenstufe» (Lehrdiplom für die Vorschulstufe) umfasst folgende Studienfächer:
 
 - Deutsch
 - Mathematik
-- Mensch und Umwelt
+- Natur, Mensch, Gesellschaft
 - Bewegung und Sport
 - Musik und Performance
 - Bildnerisches Gestalten
-- Werken
+- Design und Technik (Textiles und Technisches Gestalten)
 
 ## 2. Studiengang Kindergarten-Unterstufe
 
-(Bachelor of Arts PH Zürich in Pre-Primary and Primary Education)
+(Bachelor of Arts PH Zürich in Pre-Primary und Primary Education)
 
-Das Lehrdiplom Kindergarten-Unterstufe («Lehrdiplom für die Vorschulstufe und die Primarstufe») umfasst folgende Fächer:
+Das «Lehrdiplom für die Kindergarten- und Unterstufe» (Lehrdiplom für die Vorschulstufe und die Primarstufe) umfasst folgende Studienfächer:
 
 - Deutsch
 - Mathematik
-- Mensch und Umwelt
+- Natur, Mensch, Gesellschaft
+- Religionen, Kulturen, Ethik
 - Bewegung und Sport
 - Musik und Performance
 - Bildnerisches Gestalten
-- Werken Religion und Kultur kann als zusätzliches Fach gewählt werden.
-
-## \
-
-Die Fächer für die Studiengänge Kindergarten, Kindergarten-Unterstufe und Primarstufe sowie die Fächerkombinationen (Profile) für den Studiengang Sekundarstufe I wurden durch den Bildungsrat festgelegt.
+- Design und Technik (Textiles und Technisches Gestalten) \*Die Fächer für die Studiengänge Kindergarten, Kindergarten-Unterstufe und Primarstufe sowie die Fächerkombinationen für den Studiengang Sekundarstufe I wurden durch den Bildungsrat festgelegt.
 
 ## 3. Studiengang Primarstufe
 
 (Bachelor of Arts PH Zürich in Primary Education)
 
-Das Lehrdiplom Primarstufe umfasst sieben oder acht Fächer.
-
-Vier obligatorische Fächer:
+Das «Lehrdiplom für die Primarstufe» umfasst sieben Studienfächer. Vier obligatorische Fächer:
 
 - Deutsch
 - Mathematik
-- Mensch und Umwelt
-- Eine Fremdsprache (Französisch oder Englisch) Wahl von drei weiteren Fächern:
+- Natur, Mensch, Gesellschaft
+- Eine Fremdsprache (Französisch oder Englisch) Drei weitere Fächer nach Wahl:
+- Religionen, Kulturen, Ethik
 - Bewegung und Sport
 - Musik
 - Bildnerisches Gestalten
-- Werken
-- Werken Textil
-- Zweite Fremdsprache (Französisch oder Englisch) Religion und Kultur kann als zusätzliches Fach gewählt werden.
+- Design und Technik (Textiles und Technisches Gestalten)
+- Zweite Fremdsprache (Französisch oder Englisch) Im Lehrdiplom wird zudem die Lehrbefähigung für «Medien und Informatik» ausgewiesen, die für alle Studierenden im Studiengang Primarstufe obligatorisch ist.
 
 ## 4. Studiengang Sekundarstufe I
 
 (Master of Arts PH Zürich in Secondary Education)
 
-Das Lehrdiplom Sekundarstufe I umfasst vier Unterrichtsfächer.
+## Integrierter Bachelor- und Masterstudiengang
 
-Die Wahl der Fächer erfolgt nach den folgenden Profilen und Schritten:
+Das «Lehrdiplom für die Sekundarstufe I» umfasst im integrierten Bachelor- und Masterstudiengang vier Studienfächer. Sie können wie folgt kombiniert werden:
 
-| Schritt | Profil 1 | Profil 2 | Profil 3 | Profil 4 |
-|---|---|---|---|---|
-| A: 2 Fächer | – Natur und Technik – Deutsch oder Mathematik | – Englisch oder Französisch oder Italienisch – Deutsch oder Mathematik | – Englisch oder Französisch oder Italienisch – Englisch oder Französisch oder Italienisch | – Bildnerisches Gestalten – Werken |
-| B: 1 Fach oder 2 Fächer (1 Fach bei Profil 4) | – Geografie – Geschichte – Hauswirtschaft – Religion und Kultur |  |  | – Werken Textil |
-| C: 1 Fach, falls bei Schritt B nur 1 Fach gewählt (1 Fach bei Profil 4) | – Bewegung und Sport – Bildnerisches Gestalten – Musik – Werken – Werken Textil |  |  | – Deutsch – Englisch – Französisch – Italienisch – Mathematik – Natur und Technik – Geografie – Geschichte – Hauswirtschaft – Religion und Kultur – Bewegung und Sport – Musik |
+| B: 1 Fach | Englisch Französisch Natur und Technik |
+|---|---|
+| A: 1 Fach | Deutsch Mathematik |
+| C: 2 Fächer | Musik Bildnerisches Gestalten Wirtschaft, Arbeit, Haushalt Bewegung und Sport Religionen, Kulturen, Ethik |
 
-Das Profil 4 steht nur Absolventinnen und Absolventen des Bachelorstudiengangs «Vermittlung von Kunst und Design» zur Verfügung.
+Geschichte, Geografie, Politische Bildung (Räume, Zeiten, Gesellschaften)
+
+Design und Technik (Textiles und Technisches Gestalten)
+
+Die Lehrbefähigung für «Medien und Informatik» kann zusätzlich erworben werden und wird im Lehrdiplom ausgewiesen.
+
+## Konsekutive Masterstudiengänge
+
+Das «Lehrdiplom für die Sekundarstufe I» umfasst im konsekutiven Masterstudiengang mit Vorbildung
+
+## Fachbachelor
+
+zwei Studienfächer. Sie können nach Massgabe des Zulassungsentscheids wie folgt kombiniert werden:
+
+A: max. 1 Fach
+
+Deutsch
+
+Mathematik
+
+B/C: 1–2 Fächer Englisch
+
+Französisch
+
+Natur und Technik
+
+Musik
+
+Bildnerisches Gestalten
+
+Wirtschaft, Arbeit, Haushalt
+
+Bewegung und Sport
+
+Religionen, Kulturen, Ethik
+
+Geschichte, Geografie, Politische Bildung (Räume,
+
+Zeiten, Gesellschaften)
+
+Design und Technik (Textiles und Technisches Gestalten)
+
+Das «Lehrdiplom für die Sekundarstufe I» umfasst im konsekutiven Masterstudiengang mit
+
+## Vorbildung Bachelor Primarstufe
+
+drei Studienfächer. Sie können wie folgt kombiniert werden:
+
+| A: 1 Fach | Deutsch Mathematik |
+|---|---|
+| B: 1 Fach | Englisch Französisch Natur und Technik |
+| C: 1 Fach | Musik Bildnerisches Gestalten Wirtschaft, Arbeit, Haushalt Bewegung und Sport Religionen, Kulturen, Ethik |
+
+Geschichte, Geografie, Politische Bildung (Räume,
+
+Zeiten, Gesellschaften)
+
+Design und Technik (Textiles und Technisches Gestalten)
 
 [^1]: OS 64, 638.
 [^2]: LS 414.10.
 [^3]: Eingefügt durch B vom 11. März 2014 (OS 69, 255; ABl 2014-03-21). In Kraft seit 1. Juli 2014.
 [^4]: Fassung gemäss B vom 11. März 2014 (OS 69, 255; ABl 2014-03-21). In Kraft seit 1. Juli 2014.
-[^5]: LS 175.2.
+[^5]: Eingefügt durch B vom 10. Juli 2018 (OS 73, 374; ABl 2018-07-27). In Kraft seit 1. September 2018.
+[^6]: Fassung gemäss B vom 10. Juli 2018 (OS 73, 374; ABl 2018-07-27). In Kraft seit 1. September 2018.
+[^7]: Aufgehoben durch B vom 10. Juli 2018 (OS 73, 374; ABl 2018-07-27). In Kraft seit 1. September 2018.
+[^8]: LS 175.2.
