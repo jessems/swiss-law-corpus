@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/2150/show_as_json"
+version: "2018-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/2412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 01.08.2016)
+vom 16.08.2007 (Stand 01.09.2018)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -66,7 +66,8 @@ als Statut:[^2]
 - b)\* Ausbildung Sekundarstufe I und II;
 - c)\* …
 - d)\* …
-- e)\* Forschung und Weiterbildung.
+- e)\* Forschung und Entwicklung;
+- f)\* Weiterbildung und Dienstleistungen.
 
 ###### Art. 5 Studienbereiche
 
@@ -76,21 +77,21 @@ als Statut:[^2]
 
 <sup>3</sup> Die Einrichtung und Benennung der Studienbereiche werden vom Rektorat vorgenommen und dem Hochschulrat zur Kenntnis gebracht.
 
-###### Art. 6 Institute a) allgemein
+###### Art. 6 Institute\*
 
 <sup>1</sup> Der Hochschule können Institute ohne eigene Rechtspersönlichkeit angegliedert sein.
 
-<sup>2</sup> Die Institute sind dem Prorektorat Forschung und Weiterbildung unterstellt.\*
+<sup>2</sup> Die Institute sind dem Prorektorat Forschung und Entwicklung oder dem Prorektorat Weiterbildung und Dienstleistungen unterstellt.\*
 
 <sup>3</sup> Eine vom Hochschulrat erlassene Satzung regelt Zweck, Aufgaben und Organisation der Institute.
 
-###### Art. 7 b) Beirat Forschung, Entwicklung und Beratung
+###### Art. 7 Wissenschaftlicher Beirat\*
 
-<sup>1</sup> Der Hochschulrat wählt auf Vorschlag der Rektorin oder des Rektors einen Beirat «Forschung, Entwicklung und Beratung» aus wenigstens fünf sachverständigen Persönlichkeiten aus Wissenschaft, Wirtschaft oder pädagogischer Praxis.
+<sup>1</sup> Der Hochschulrat wählt auf Vorschlag der Rektorin oder des Rektors einen wissenschaftlichen Beirat aus wenigstens vier sachverständigen Persönlichkeiten.\*
 
 <sup>2</sup> Die Rektorin oder der Rektor präsidiert den Beirat.
 
-<sup>3</sup> Der Beirat berät und unterstützt den Bereich «Forschung, Entwicklung und Beratung» in der Erfüllung seiner Aufgaben.
+<sup>3</sup> Der Beirat berät die Hochschule aus wissenschaftlicher Perspektive in Fragen der Ausbildung, der Forschung und Entwicklung, der Weiterbildung und der Dienstleistungen sowie bei der strategischen Planung.\*
 
 ###### Art. 8\* …
 
@@ -363,7 +364,7 @@ als Statut:[^2]
 
 ###### Art. 41 Wahl
 
-<sup>1</sup> Die Rektorin oder der Rektor wird durch den Hochschulrat gewählt. Der Konvent kann Vorschläge einreichen.
+<sup>1</sup> Die Rektorin oder der Rektor wird durch den Hochschulrat gewählt. Die Wiederwahl ist möglich.\*
 
 ###### Art. 42 Aufgaben
 
@@ -398,7 +399,7 @@ als Statut:[^2]
 
 ###### Art. 44 Wahl
 
-<sup>1</sup> Die Wahl der Prorektorinnen oder Prorektoren erfolgt durch den Hochschulrat. Der Konvent kann Vorschläge einreichen. Die Wiederwahl ist möglich.
+<sup>1</sup> Die Wahl der Prorektorinnen oder Prorektoren erfolgt durch den Hochschulrat. Die Wiederwahl ist möglich.\*
 
 ###### Art. 45 Aufgaben Prorektorate Ausbildung
 
@@ -422,22 +423,40 @@ als Statut:[^2]
 
 ###### Art. 47\* …
 
-###### Art. 47a\* Aufgaben Prorektorat Forschung und Weiterbildung
+###### Art. 47a\* Aufgaben Prorektorat Forschung und Entwicklung\*
 
 <sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 
-- a) Ausarbeitung und Umsetzung der Forschungs- und Weiterbildungsstrategie gemäss Leitbild und Entwicklungsplan;
-- b) Leitung der Konferenz der Leiterinnen und Leiter der Institute;
-- c) Vorbereitung neuer Weiterbildungsangebote zuhanden des Rektorats;
-- d) Organisation der internen Weiterbildung des Personals der Hochschule;
-- e) Leitung der Regionalen Didaktischen Zentren (RDZ);
+- a)\* Ausarbeitung und Umsetzung der Strategie im Bereich Forschung und Entwicklung gemäss Leitbild und Entwicklungsplan;
+- b)\* Leitung der Konferenz der Leiterinnen und Leiter der dem Prorektorat unterstellten Institute;
+- c)\* …
+- d)\* …
+- e)\* …
 - f) projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studienbereichsleitungen;
 - g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
 - h) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
 - i) Rekrutierung, Förderung und Weiterqualifikation der wissenschaftlichen Mitarbeitenden und Assistierenden;
 - j) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
-- k) Vertretung des Prorektorats Forschung und Weiterbildung gegen aussen;
-- l) Mitarbeit in Forschungsorganisationen und in interkantonalen und internationalen Organisationen der Weiterbildung und des Wissenstransfers.
+- k)\* Vertretung des Prorektorats gegen aussen;
+- l)\* Mitarbeit in Forschungsorganisationen und in Organisationen des Wissenstransfers.
+
+<sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
+
+###### Art. 47b\* Aufgaben Prorektorat Weiterbildung und Dienstleistungen
+
+<sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
+
+- a) Ausarbeitung und Umsetzung der Strategie im Bereich Weiterbildung und Dienstleistungen gemäss Leitbild und Entwicklungsplan;
+- b) Leitung der Konferenz der Leiterinnen und Leiter der dem Prorektorat unterstellten Institute;
+- c) Vorbereitung neuer Weiterbildungsangebote zuhanden des Rektorats;
+- d) Weiterentwicklung der akademischen Personalentwicklung;
+- e) Leitung der Regionalen Didaktischen Zentren (RDZ);
+- f) projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studienbereichsleitungen;
+- g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
+- h) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
+- i) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
+- j) Vertretung des Prorektorats gegen aussen;
+- k) Mitarbeit in Organisationen der Weiterbildung und des Wissenstransfers.
 
 <sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
 
@@ -455,12 +474,12 @@ als Statut:[^2]
 
 - a) Organisation und Leitung der Studienbereichskonferenz;
 - b) wissenschaftliche und didaktische Weiterentwicklung der Fachbereiche;
-- c) Entwicklung von Angeboten und Projekten in den Leistungsbereichen «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Beratung» in Kooperation mit den Prorektorinnen oder Prorektoren;
+- c)\* Entwicklung von Angeboten und Projekten in den Leistungsbereichen Lehre, Weiterbildung, Forschung, Entwicklung und Dienstleistungen in Kooperation mit den Prorektorinnen oder Prorektoren;
 - d) Sicherstellung des Qualitätsmanagements im Studienbereich;
 - e) Mitwirkung bei der Personalauswahl und -entwicklung;
 - f) Kooperation mit den Prorektoraten;
 - g) Kooperation mit den Verantwortlichen der Berufspraktischen Ausbildung;
-- h)\* Angebot von Dienstleistungen für das Prorektorat Forschung und Weiterbildung;
+- h)\* …
 - i) Organisation von Foren, Tagungen und Kongressen.
 
 <sup>3</sup> Die Studienbereiche organisieren sich selbst.
@@ -496,7 +515,8 @@ als Statut:[^2]
 
 - a) Stellungnahme zu Erlassentwürfen;
 - b) Bestellung von Kommissionen;
-- c) Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl der Rektorin oder des Rektors, der Prorektorinnen oder Prorektoren sowie der Vertretung der Dozierenden in der Rekurs- und der Disziplinarkommission;
+- c)\* Möglichkeit der Beteiligung der Konventsvertretung an der Vorbereitung der Wahl der Rektorin oder des Rektors sowie der Prorektorinnen oder Prorektoren;
+- c<sup>bis</sup>)\* Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl der Vertretung der Dozierenden in der Rekurs- und der Disziplinarkommission;
 - d) Mitsprache bei der Erarbeitung des Leitbilds und der Umsetzungsmassnahmen;
 - e) Stellungnahme zu Studienordnung und Studienplänen;
 - f) Wahl einer Vertretung des Konvents im Rektorat auf die Amtsdauer von zwei Jahren mit der Möglichkeit der Wiederwahl.
@@ -570,7 +590,7 @@ als Statut:[^2]
 <sup>1</sup> Dem Mittelbau gehören an:
 
 - a)\* wissenschaftliche Mitarbeitende und Assistierende der Hochschule, die nicht immatrikuliert sind;
-- b) weitere Mitarbeitende in Leistungsbereichen der Hochschule.[^11]
+- b)\* weitere Mitarbeitende in Leistungsbereichen der Hochschule.
 
 ###### Art. 59 Mitwirkung
 
@@ -667,17 +687,17 @@ als Statut:[^2]
 
 ###### Art. 71 Ergänzende Vorschriften
 
-<sup>1</sup> Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes[^12].
+<sup>1</sup> Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes[^11].
 
 # (6.) VI. Schlussbestimmungen
 
 ###### Art. 72 Rekursverfahren
 
-<sup>1</sup> Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^13].\*
+<sup>1</sup> Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^12].\*
 
 ###### Art. 73 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^14] wird aufgehoben.
+<sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^13] wird aufgehoben.
 
 ###### Art. 74 Vollzug
 
@@ -699,7 +719,14 @@ nGS 42–112
 | Art. 4, Abs. 1, c) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, d) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, e) | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, e) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 4, Abs. 1, f) | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 6 | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 6, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 6, Abs. 2 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 7 | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 7, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 7, Abs. 3 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 8 | aufgehoben | 2016-088 | 01.07.2016 | 01.08.2016 |
 | Art. 10, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, a) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
@@ -722,13 +749,29 @@ nGS 42–112
 | Art. 39, Abs. 1, d) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 39, Abs. 3 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 39, Abs. 4 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 41, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 44, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 46 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47a | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 47a | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, a) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, b) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, c) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, d) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, e) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, k) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, l) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47b | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 49, Abs. 2, c) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 49, Abs. 2, h) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 49, Abs. 2, h) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 51, Abs. 1, c) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 51, Abs. 1, c<sup>bis</sup>) | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 56a | eingefügt | 47–40 | 08.12.2011 | *keine Angabe* |
 | Art. 56a | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 58, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 58, Abs. 1, b) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 72, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -776,6 +819,29 @@ nGS 42–112
 | 18.06.2014 | 01.09.2014 | Art. 30, Abs. 2 | geändert | 2014-065 |
 | 01.07.2016 | 01.08.2016 | Art. 8 | aufgehoben | 2016-088 |
 | 01.07.2016 | 01.08.2016 | Art. 23a | eingefügt | 2016-089 |
+| 22.09.2017 | 01.09.2018 | Art. 4, Abs. 1, e) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 4, Abs. 1, f) | eingefügt | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 6 | Artikeltitel geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 6, Abs. 2 | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 7 | Artikeltitel geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 7, Abs. 1 | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 7, Abs. 3 | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 41, Abs. 1 | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 44, Abs. 1 | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a | Artikeltitel geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, a) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, b) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, c) | aufgehoben | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, d) | aufgehoben | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, e) | aufgehoben | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, k) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47a, Abs. 1, l) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 47b | eingefügt | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 49, Abs. 2, c) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 49, Abs. 2, h) | aufgehoben | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 51, Abs. 1, c) | geändert | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 51, Abs. 1, c<sup>bis</sup>) | eingefügt | 2018-045 |
+| 22.09.2017 | 01.09.2018 | Art. 58, Abs. 1, b) | geändert | 2018-045 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab 1. September 2007.
@@ -787,7 +853,6 @@ nGS 42–112
 [^8]: GPHSG, sGS 216.0.
 [^9]: Art. 27 GPHSG, sGS 216.0.
 [^10]: sGS 951.1
-[^11]: Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Dienstleistungen».
-[^12]: sGS 161.3.
-[^13]: sGS 216.0.
-[^14]: nGS 39–56 (sGS 216.15).
+[^11]: sGS 161.3.
+[^12]: sGS 216.0.
+[^13]: nGS 39–56 (sGS 216.15).
