@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.118"
 title: "Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.118/versions/1851/show_as_json"
+version: "2018-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.118/versions/3608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1563"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau
 
 (Geschäftsreglement BVSA)
 
-Vom 21.11.2011 (Stand 01.08.2013)
+Vom 21.11.2011 (Stand 01.09.2018)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 
@@ -29,21 +29,21 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>1</sup> Die Aufgaben, Befugnisse und die Zusammensetzung des Verwaltungsrats der BVSA, einer selbständigen Anstalt des öffentlichen Rechts, sind in § 4 G-BVSA geregelt. \*
 
-<sup>2</sup> Der Verwaltungsrat ist das oberste Organ der BVSA (§ 4 Abs. 1 G-BVSA). Zu den Organen zählen neben dem Verwaltungsrat die Geschäftsleitung und die Revisionsstelle (§ 3 G-BVSA). \*
+<sup>2</sup> … \*
 
 ###### § 2 Ausstand
 
-<sup>1</sup> Alle Organe der Gesellschaft sind verpflichtet, in den Ausstand zu treten, wenn Geschäfte behandelt werden, die ihre eigenen Interessen oder die Interessen von ihnen nahe stehenden natürlichen oder juristischen Personen berühren. Demzufolge können einzelne Mitglieder der Organe auch nicht gleichzeitig für sich selbst und die BVSA Verträge schliessen.
+<sup>1</sup> Alle Organe der Anstalt sind verpflichtet, in den Ausstand zu treten, wenn Geschäfte behandelt werden, die ihre eigenen Interessen oder die Interessen von ihnen nahe stehenden natürlichen oder juristischen Personen berühren. Demzufolge können einzelne Mitglieder der Organe auch nicht gleichzeitig für sich selbst und die BVSA Verträge schliessen. \*
 
 # 2. Aufgaben und Organisation
 
 ## 2.1. Verwaltungsrat
 
-###### § 3 Wahl und Konstituierung
+###### § 3 Konstituierung \*
 
-<sup>1</sup> Der Verwaltungsrat besteht aus drei Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Verwaltungsrats für eine Amtsdauer von zwei Jahren. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
+<sup>2</sup> Der Verwaltungsrat konstituiert sich im Rahmen des G-BVSA selbst. \*
 
 <sup>3</sup> Der Verwaltungsrat bezeichnet eine Sekretärin oder einen Sekretär. Diese oder dieser muss nicht Mitglied des Verwaltungsrats sein.
 
@@ -57,7 +57,7 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>2</sup> Die oder der Vorsitzende kann weitere Personen (Fachexpertinnen oder Fachexperten) zu den Sitzungen des Verwaltungsrats einladen. Diese können fachliche Stellungnahmen abgeben und Fragen des Verwaltungsrats beantworten, haben jedoch kein Stimmrecht.
 
-<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter nimmt in der Regel an der Sitzung mit beratender Stimme teil (§ 5 Abs. 1 lit. b G-BVSA). \*
+<sup>3</sup> … \*
 
 ###### § 6 Sitzungsrhythmus, Einberufung und Traktandierung
 
@@ -69,13 +69,13 @@ erlässt folgendes Geschäftsreglement:
 
 ###### § 7 Anwesenheit und Beschlussfassung
 
-<sup>1</sup> Der Verwaltungsrat ist beschlussfähig, wenn sämtliche Mitglieder anwesend sind, eine Stellvertretung ist ausgeschlossen.
+<sup>1</sup> Der Verwaltungsrat ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind, eine Stellvertretung ist ausgeschlossen. \*
 
 <sup>2</sup> Die Abstimmungen erfolgen offen. Beschlüsse erfordern für ihre Gültigkeit mindestens zwei Stimmen. Stimmenthaltung ist zulässig. Bei Stimmengleichheit gilt ein Antrag als abgelehnt.
 
 ###### § 8 Beschlussarten
 
-<sup>1</sup> Die Präsidentin oder der Präsident, bei ihrer oder seiner Verhinderung ein anderes Mitglied des Verwaltungsrats, kann bei dringendem Handlungsbedarf einen Präsidialentscheid treffen. Dieser ist an der nächsten Sitzung vom Verwaltungsrat zur Kenntnis zu nehmen.
+<sup>1</sup> Bei dringendem Handlungsbedarf kann die Präsidentin oder der Präsident, bei ihrer oder seiner Verhinderung ein anderes Mitglied des Verwaltungsrats, je mit Zustimmung eines weiteren Mitglieds einen Präsidialentscheid treffen. Dieser ist an der nächsten Sitzung vom Verwaltungsrat zur Kenntnis zu nehmen. \*
 
 <sup>2</sup> Die oder der Vorsitzende kann in begründeten Fällen die telefonische Teilnahme an einer Verwaltungsratssitzung (Konferenzgespräch) oder mittels eines ähnlichen Kommunikationsmittels erlauben. Eine solche Teilnahme via Telekommunikation ist der physischen Anwesenheit des betreffenden Mitglieds an der Sitzung gleichgestellt.
 
@@ -99,15 +99,15 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>2</sup> Die Mitglieder haben ihre Beziehungen zu Stiftungen im klassischen Bereich und Stiftungen oder anderen Einrichtungen im BVG-Vorsorgebereich sowie zu Unternehmungen, welche diese Stiftungen oder Einrichtungen beraten oder ihnen gegenüber andere Dienstleistungen erbringen, dem Verwaltungsrat offenzulegen. Im Zweifelsfall entscheidet der Verwaltungsrat über die Vereinbarkeit einer Tätigkeit eines Mitglieds mit den Aufgaben der BVSA.
 
-<sup>3</sup> Mitglieder des Verwaltungsrats dürfen insbesondere folgende Funktionen oder Tätigkeiten bei BVG-Einrichtungen oder klassischen Stiftungen, die unter der Aufsicht des Kantons Aargau stehen, nicht wahrnehmen:
+<sup>3</sup> Mitglieder des Verwaltungsrats dürfen insbesondere folgende Funktionen oder Tätigkeiten bei BVG-Einrichtungen oder klassischen Stiftungen, die unter der Aufsicht der BVSA stehen, nicht wahrnehmen: \*
 
 - a) Vorstandsfunktion oder Beratungstätigkeit bei BVG-Einrichtungen,
 - b) Revisions- oder Beratungstätigkeit bei BVG-Einrichtungen,
 - c) Revisions- oder Beratungstätigkeit bei klassischen Stiftungen.
 
-<sup>4</sup> Für die Präsidentin oder den Präsidenten ist die Funktion als Mitglied oder Präsidentin oder Präsident eines Stiftungsrates von klassischen Stiftungen ausgeschlossen.
+<sup>4</sup> Für die Präsidentin oder den Präsidenten ist die Funktion als Mitglied oder Präsidentin oder Präsident eines Stiftungsrats von klassischen Stiftungen, die unter der Aufsicht der BVSA stehen, ausgeschlossen. \*
 
-<sup>5</sup> Für Mitglieder ist die Funktion als Mitglied oder als Präsidentin oder Präsident eines Stiftungsrats von klassischen Stiftungen für maximal eine Stiftung zulässig.
+<sup>5</sup> Für Mitglieder ist die Funktion als Mitglied oder als Präsidentin oder Präsident eines Stiftungsrats von klassischen Stiftungen für maximal eine Stiftung, die unter der Aufsicht der BVSA steht, zulässig. \*
 
 <sup>6</sup> Die Mitglieder haben allfällige Interessenskonflikte der Präsidentin oder dem Präsidenten mitzuteilen. Der Verwaltungsrat entscheidet, ob ein Ausstandsgrund vorliegt.
 
@@ -127,22 +127,22 @@ erlässt folgendes Geschäftsreglement:
 
 ###### § 14 Aufgaben
 
-<sup>1</sup> Der Verwaltungsrat hat gemäss § 4 Abs. 3 G-BVSA und in sinngemässer Anwendung von Art. 716a des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^2] folgende unübertragbare und unentziehbare Aufgaben: \*
+<sup>1</sup> Der Verwaltungsrat hat neben den in § 4 Abs. 3 G-BVSA genannten und in sinngemässer Anwendung von Art. 716a des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^2] folgende unübertragbare und unentziehbare Aufgaben: \*
 
-- a) Strategische Führung der Anstalt,
-- b) die grundsätzliche Überwachung der Geschäftsführung und die Erteilung der nötigen Weisungen,
+- a) \* …
+- b) \* …
 - c) die Festlegung der Organisation,
 - d) die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung,
-- e) \* Beschluss des Budgets und des Finanzplans sowie Genehmigung der Jahresrechnung und des Jahresberichts,
-- f) Zustellung der Jahresrechnung und des Jahresberichts sowie eine Beurteilung des finanziellen Risikos zusammen mit dem Bericht der Revisionsstelle an den Regierungsrat,
-- g) die Ernennung und Abberufung der Geschäftsleiterin oder des Geschäftsleiters,
-- h) \* Wahl der Revisionsstelle, wobei die Zustimmung durch den Regierungsrat vorbehalten bleibt (§ 4 Abs. 4 G-BVSA),
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
 - i) die Aufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente und Weisungen,
-- j) \* Erlass des Personalreglements, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
-- k) \* Erlass einer Gebührenordnung, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
-- l) \* Erlass des vorliegenden Geschäftsreglements, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
-- m) \* Erlass der Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
-- n) \* Erlass eines Reglements über die Entschädigung der Mitglieder des Verwaltungsrats, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA).
+- j) \* …
+- k) \* …
+- l) \* …
+- m) \* …
+- n) \* …
 
 <sup>2</sup> Im Weiteren ist der Verwaltungsrat namentlich für folgende Aufgaben zuständig:
 
@@ -168,11 +168,7 @@ erlässt folgendes Geschäftsreglement:
 
 ## 2.2. Geschäftsleitung
 
-###### § 17 Aufgaben und Kompetenzen der Geschäftsleitung
-
-<sup>1</sup> Der Geschäftsleitung obliegen alle mit der Geschäftsführung zusammenhängenden Geschäfte, welche nicht einem andern Organ zugewiesen sind. Die Geschäftsleiterin oder der Geschäftsleiter unterstützt den Verwaltungsrat bei den diesem zugewiesenen Geschäften.
-
-<sup>2</sup> Der Verwaltungsrat regelt die Aufgaben und Kompetenzen der Geschäftsleitung in einem Pflichtenheft.
+###### § 17 \* …
 
 ###### § 18 Entschädigung und Anpassungen \*
 
@@ -190,7 +186,7 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>2</sup> Die Geschäftsleiterin oder der Geschäftsleiter legt dem Verwaltungsrat jeweils bis spätestens Ende Februar jeden Jahres den Geschäftsbericht inkl. Jahresrechnung über das abgelaufene Geschäftsjahr vor.
 
-<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter legt dem Verwaltungsrat jeweils bis spätestens 30. September jeden Jahres das Budget für das kommende Geschäftsjahr und eine Finanzplanung vor.
+<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter legt dem Verwaltungsrat jeweils bis spätestens Ende Jahr das Budget für das kommende Geschäftsjahr und eine Finanzplanung vor. \*
 
 ## 2.3 Übriges Personal \*
 
@@ -255,6 +251,31 @@ Giger
 | 22.04.2013 | 01.08.2013 | Titel 2.3 | eingefügt | 2013/4-02 |
 | 22.04.2013 | 01.08.2013 | § 19a | eingefügt | 2013/4-02 |
 | 22.04.2013 | 01.08.2013 | § 20 Abs. 1 | geändert | 2013/4-02 |
+| 20.04.2018 | 01.09.2018 | § 1 Abs. 2 | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 2 Abs. 1 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 3 | Titel geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1 | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 2 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 5 Abs. 3 | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 7 Abs. 1 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 8 Abs. 1 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 10 Abs. 3 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 10 Abs. 4 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 10 Abs. 5 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1 | geändert | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. a) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. b) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. e) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. f) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. g) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. h) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. j) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. k) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. l) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. m) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 14 Abs. 1, lit. n) | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 17 | aufgehoben | 2018/5-03 |
+| 20.04.2018 | 01.09.2018 | § 19 Abs. 3 | geändert | 2018/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -264,24 +285,49 @@ Giger
 | Ingress | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
 | § 1 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
 | § 1 Abs. 2 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 1 Abs. 2 | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 2 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
+| § 3 | 20.04.2018 | 01.09.2018 | Titel geändert | 2018/5-03 |
 | § 3 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 3 Abs. 1 | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 3 Abs. 2 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
 | § 5 Abs. 3 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 5 Abs. 3 | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 7 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
+| § 8 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
 | § 8 Abs. 3 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
 | § 8 Abs. 4 | 22.04.2013 | 01.08.2013 | aufgehoben | 2013/4-02 |
+| § 10 Abs. 3 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
+| § 10 Abs. 4 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
+| § 10 Abs. 5 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
 | § 13 | 22.04.2013 | 01.08.2013 | aufgehoben | 2013/4-02 |
 | § 14 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
+| § 14 Abs. 1, lit. a) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 14 Abs. 1, lit. b) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. e) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. e) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 14 Abs. 1, lit. f) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 14 Abs. 1, lit. g) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. h) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. h) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. j) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. j) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. k) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. k) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. l) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. l) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. m) | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 14 Abs. 1, lit. m) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 14 Abs. 1, lit. n) | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 14 Abs. 1, lit. n) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
+| § 17 | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-03 |
 | § 18 | 22.04.2013 | 01.08.2013 | Titel geändert | 2013/4-02 |
 | § 18 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
 | § 18 Abs. 2 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
 | § 18 Abs. 3 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
 | § 18 Abs. 4 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 19 Abs. 3 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-03 |
 | Titel 2.3 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
 | § 19a | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
 | § 20 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
