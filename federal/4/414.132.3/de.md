@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20170901-de-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20180901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne
 414.132.3
 
 (Ausbildungsverordnung ETHL)
-vom 14. Juni 2004 (Stand am 1. September 2017)
+vom 14. Juni 2004 (Stand am 1. September 2018)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -357,26 +357,37 @@ Bachelor und Master
 
 Sektionen/Lehrgebiete
 
-Den Master begleitende
-Berufsbezeichnung
-
 Bachelor of Science BSc
+
+Architektur
+Architecture
+
 Master of Science MSc
 
 Architektur
 Architecture
 
-Architekt/in
-(Dipl. Arch. ETH)
-
 Bachelor of Science BSc
+
+Bauingenieurwesen
+Civil Engineering
+
 Master of Science MSc
 
 Bauingenieurwesen
 Civil Engineering
 
-Bauingenieur/in
-(Dipl. Bau-Ing. ETH)
+Bachelor of Science BSc
+
+Umweltingenieurwesen
+Environmental Sciences
+and Engineering
+
+Master of Science MSc
+
+Umweltingenieurwesen
+Environmental Sciences
+and Engineering
 
 Bachelor of Science BSc
 
@@ -409,7 +420,7 @@ Bachelor of Science BSc
 Mathematik
 Mathematics
 
-Master* of Science MSc
+Master of Science MSc*
 
 Mathematik
 Mathematics
@@ -425,35 +436,24 @@ Applied Mathematics
 Mathematikingenieur/in
 (Dipl. Math.-Ing. ETH)
 
-Master of Science MSc
-EPF Lausanne –
-HEP Vaud**
-
-Mathematikdidaktik
-Mathematikdidaktiker/in
-Mathematics for education (Dipl. Math.-Did. ETH-PH)
-
-Master of Science MSc
-
-Rechnergestützte Wissenschaften
-Computational Science
-and Engineering
-
-Bachelor of Science BSc
-
-Physik
-Physics
-
 21
 
 6
 
-Ingenieur/in in rechnergestützten Wissenschaften
-(Dipl. Rechnerwiss.-Ing.
-ETH)
+Den Master begleitende
+Berufsbezeichnung
 
-Fassung gemäss Ziff. II der V der ETHL-Schulleitung vom 22. Mai 2017, in Kraft seit
-1. Sept. 2017 (AS 2017 3975).
+Architekt/in
+(Dipl. Arch. ETH)
+
+Bauingenieur/in
+(Dipl. Bau-Ing. ETH)
+
+Umweltingenieur/in
+(Dipl. Umwelt-Ing. ETH)
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 21. Juni 2018, in Kraft seit
+1. Sept. 2018 (AS 2018 2961).
 
 414.132.3
 
@@ -465,6 +465,26 @@ Sektionen/Lehrgebiete
 
 Den Master begleitende
 Berufsbezeichnung
+
+Master of Science MSc
+EPF Lausanne –
+HEP Vaud**
+
+Mathematikdidaktik
+Mathematikdidaktiker/in
+Mathematics for education (Dipl. Math.-Did. ETH-PH)
+
+Master of Science MSc
+
+Rechnergestützte
+Wissenschaften
+Computational Science
+and Engineering
+
+Bachelor of Science BSc
+
+Physik
+Physics
 
 Master of Science MSc
 
@@ -484,7 +504,7 @@ Physikingenieur/in
 
 Master of Science MSc
 EPF Lausanne –
-ETH Zürich***
+ETH Zürich
 
 Kerntechnik
 Nuclear Engineering
@@ -493,10 +513,16 @@ Kerntechnikingenieur/in
 (Dipl. Kerntech.-Ing. ETH)
 
 Bachelor of Science BSc
-Master**** of Science
-MSc
 
 Elektrotechnik
+Electrical and Electronic
+Engineering
+
+Ingenieur/in in rechnergestützten Wissenschaften
+(Dipl. Rechnerwiss.-Ing.
+ETH)
+
+Master of Science MSc*** Elektrotechnik
 Electrical and Electronic
 Engineering
 
@@ -516,16 +542,10 @@ Nachhaltigkeit
 (Dipl. Ener.-Manag.Nachh.-Ing. ETH)
 
 Bachelor of Science BSc
-Master of Science MSc
 
-Umweltingenieurwesen
-Environmental Sciences
-and Engineering
+Maschineningenieurwesen
+Mechanical Engineering
 
-Umweltingenieur/in
-(Dipl. Umwelt-Ing. ETH)
-
-Bachelor of Science BSc
 Master of Science MSc
 
 Maschineningenieurwesen Maschineningenieur/in
@@ -533,6 +553,10 @@ Mechanical Engineering
 (Dipl. Masch.-Ing. ETH)
 
 Bachelor of Science BSc
+
+Mikrotechnik
+Microengineering
+
 Master of Science MSc
 
 Mikrotechnik
@@ -541,58 +565,14 @@ Microengineering
 Mikrotechnikingenieur/in
 (Dipl. Mikrotech.-Ing. ETH)
 
-Bachelor of Science BSc
 Master of Science MSc
 
-Werkstoffe
-Materials Science and
-Engineering
+Robotik
+Robotics
 
-Werkstoffingenieur/in
-(Dipl. Werkstoff-Ing. ETH)
+Robotikingenieur/in
+(Dipl. Robotik-Ing. ETH)
 
-Bachelor of Science BSc
-Master* of Science MSc
-
-Informatik
-Computer Science
-
-Informatikingenieur/in
-(Dipl. Informatik-Ing. ETH)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Kommunikationssysteme
-Communication Systems
-
-Kommunikationssystemingenieur/in (Dipl. Kom.Syst.-Ing. ETH)
-
-Master of Science MSc
-
-Data Science
-
-Datascienceingenieur/in
-(Dipl. Datasc-Ing. ETH)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Lebenswissenschaften
-und Technologie
-Life Sciences and
-Technology
-
-Ingenieur/in in Lebenswissenschaften und Technologie
-(Dipl. Lebenswiss. & Technol.-Ing. ETH)
-
-Master of Science MSc
-
-Bioingenieurwesen
-Bioengineering
-
-Ingenieur/in Bioingenieurwesen
-(Dipl. Bio.-Ing. ETH)
 7
 
 414.132.3
@@ -606,6 +586,80 @@ Sektionen/Lehrgebiete
 Den Master begleitende
 Berufsbezeichnung
 
+Bachelor of Science BSc
+
+Werkstoffe
+Materials Science and
+Engineering
+
+Master of Science MSc
+
+Werkstoffe
+Materials Science and
+Engineering
+
+Bachelor of Science BSc
+
+Informatik
+Computer Science
+
+Master of Science MSc
+
+Informatik
+Computer Science
+
+Bachelor of Science BSc
+
+Kommunikationssysteme
+Communication Systems
+
+Master of Science MSc
+
+Kommunikationssysteme
+Communication Systems
+
+Kommunikationssystemingenieur/in
+(Dipl. Kom.-Syst.-Ing. ETH)
+
+Master of Science MSc
+
+Data Science
+
+Datascienceingenieur/in
+(Dipl. Datasc-Ing. ETH)
+
+Bachelor of Science BSc
+
+Lebenswissenschafteningenieurwesen
+Life Sciences Engineering
+
+Master of Science MSc
+
+Ingenieur/in in LebensLebenswissenschaftenwissenschaften
+ingenieurwesen
+Life Sciences Engineering (Dipl. Lebenswiss.-Ing.
+ETH)
+
+Werkstoffingenieur/in
+(Dipl. Werkstoff-Ing. ETH)
+
+Informatikingenieur/in
+(Dipl. Informatik-Ing. ETH)
+
+Master of Science MSc** Lebenswissenschaften
+und Technologie
+Life Sciences and
+Technology
+
+Ingenieur/in in Lebenswissenschaften und Technologie
+(Dipl. Lebenswiss. & Technol.-Ing. ETH)
+
+Master of Science MSc** Bioingenieurwesen
+Bioengineering
+
+Ingenieur/in Bioingenieurwesen
+(Dipl. Bio.-Ing. ETH)
+
 Master of Science MSc
 
 Finanzingenieurwesen
@@ -617,16 +671,25 @@ Finanzen
 
 Master of Science MSc
 
-Management, Technologie
-und Unternehmensführung
-Management, Technology
-and Entrepreneurship
-
-Ingenieur/in im Bereich
-Management, Technologie
-und Unternehmensführung
+Management, Technologie Ingenieur/in im Bereich
+und Unternehmensführung Management, Technologie
+Management, Technology und Unternehmensführung
 (Dipl. Manag. Techn.-Ing.
+and Entrepreneurship
 ETH)
+
+8
+
+414.132.3
+
+Ausbildungsverordnung ETHL
+
+Bachelor und Master
+
+Sektionen/Lehrgebiete
+
+Den Master begleitende
+Berufsbezeichnung
 
 Master of Science MSc
 
@@ -641,18 +704,17 @@ ETH)
 *
 
 Master zu 90 ECTS-Kreditpunkten (Masterstufe im Umfang von 60 Kreditpunkten);
-die anderen Master sind zu 120 Kreditpunkten.
-** Dieser Master wird gemeinsam mit der Pädagogischen Hochschule Waadt verliehen.
-*** Dieser Master wird gemeinsam mit der ETHZ verliehen.
-**** Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in
-integrierten Systemen» beinhaltet; der Studiengang führt zum Master of Science in
-Elektrotechnik und wird gemeinsam mit zwei anderen universitären Institutionen vergeben.
+die anderen Master sind zu 120 Kreditpunkten (Masterstufe im Umfang von 90 Kreditpunkten).
+** Dieser Master endet spätestens am 31. August 2020 und nimmt keine neuen Kandidaten/innen mehr auf.
+*** Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in
+integrierten Systemen» beinhaltet; der Studiengang führt zum Master of Science in Elektrotechnik und wird gemeinsam mit dem Politecnico di Torino und dem Institut polytechnique de Grenoble vergeben.
 
-8
-
-Ausbildungsverordnung ETHL
+9
 
 414.132.3
+
+Hochschule
+
 Anhang II
 (Art. 14)
 
@@ -662,12 +724,6 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 22
 
-Die Änderungen können unter AS 2004 4335 konsultiert werden.
-
-9
-
-414.132.3
-
 10
 
-Hochschule
+Die Änderungen können unter AS 2004 4335 konsultiert werden.
