@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.11"
 title: "Organisationsreglement des Obergerichts"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/123900/de"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/201978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22276"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 162.11
 
 Organisationsreglement des Obergerichts (OrR OG)
-vom 23.12.2010 (Stand 01.06.2013)
+vom 23.12.2010 (Stand 01.09.2018)
 
 Das Obergericht des Kantons Bern,
 in Ausführung von Artikel 12 und Artikel 38 Absatz 2 Buchstabe b des Gesetzes
@@ -30,7 +30,7 @@ verpflichtet.
 
 Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und
 Befugnisse der Justizleitung verwaltet es sich und die unter seiner Aufsicht stehenden Gerichtsbehörden selbst. Dabei beachten seine Leitungsorgane sinngemäss die Grundsätze der Führungs-, Leistungs- und Kostenorientierung gemäss Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom 26. März 2002 über die
-Steuerung von Finanzen und Leistungen (FLG) 2).
+Steuerung von Finanzen und Leistungen (FLG)2).
 3
 
 Die Leitungsorgane des Obergerichts sprechen sich bei Bedarf mit denjenigen des Verwaltungsgerichts und der Generalstaatsanwaltschaft ab.
@@ -75,7 +75,7 @@ Sie oder er kann von den Präsidentinnen und Präsidenten der Abteilungen
 Berichte einfordern und ihnen in administrativen Belangen Weisungen erteilen.
 3
 
-Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätigkeit.
+Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätig keit.
 4
 
 Sie oder er wird im Umfange seiner oder ihrer Leitungsfunktionen von den
@@ -369,15 +369,7 @@ Art. 14 *
 …
 
 2.6 … *
-Art. 15 *
-
-…
-
-Art. 16 *
-
-…
-
-Art. 17 *
+Art. 15–17 *
 
 …
 
@@ -400,6 +392,7 @@ Protokolle
 1
 Über die Sitzungen des Plenums, der Geschäftsleitung und der Erweiterten
 Geschäftsleitung wird ein Protokoll geführt.
+
 1)
 
 bisherige Absatz 4
@@ -564,34 +557,53 @@ b
 die Beschwerdekammer in Strafsachen,
 die erste und die zweite Strafkammer.
 
-Art. 28
-Zuständigkeiten in der Zivilabteilung
+Art. 27a * Fallzuteilung, Spruchkörperzusammensetzung
 1
-Die erste und die zweite Zivilkammer behandeln
+Eingehende Fälle werden schematisch auf die zuständigen Gerichtseinheiten
+verteilt. In gleicher Weise wird der jeweilige Spruchkörper gebildet. Diese Regelung gilt sinngemäss für den Einsatz der Ersatzmitglieder.
+2
+
+Das Präsidium der Abteilung oder die Verfahrensleitung kann abweichend davon den Spruchkörper gestützt auf gesetzliche Bestimmungen sowie weitere
+sachliche Kriterien und Umstände bilden.
+3
+
+Bei der Bestimmung des Spruchkörpers sind namentlich folgende Kriterien
+und Umstände zu berücksichtigen:
 a
-b
 
-1)
-2)
-
-die mit Berufung (Art. 308 bis 318 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 [ZPO] 1) oder Beschwerde (Art. 319 bis 327
-ZPO) weitergezogenen Streitigkeiten,
-die Streitigkeiten nach Artikel 6 Absatz 2 und 3 des Einführungsgesetzes
-zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2),
-
-SR 272; BBl 2009 21
-BSG 271.1
+Ausgewogene Belastung der Richterinnen und Richter; dabei ist funktionsbedingten Zusatzbelastungen Rechnung zu tragen,
 
 11
 
 162.11
 
-c
+b
 
+Muttersprache der Referentin oder des Referenten je nach Verfahrenssprache,
+c
+Mitwirkung von Mitgliedern beiderlei Geschlechts je nach Natur der Streitsache,
+d
+spezifische Fachkenntnisse in einem bestimmten Fachbereich,
+e
+Abwesenheiten wie Krankheit, Ferien, etc.
+4
+Konnexe Fälle werden in der Regel vom gleichen Spruchkörper beurteilt.
+Art. 28
+Zuständigkeiten in der Zivilabteilung
+1
+Die erste und die zweite Zivilkammer behandeln
+a
+
+die mit Berufung (Art. 308 bis 318 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 [ZPO] 1) oder Beschwerde (Art. 319 bis 327
+ZPO) weitergezogenen Streitigkeiten,
+b
+die Streitigkeiten nach Artikel 6 Absatz 2 und 3 des Einführungsgesetzes
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2),
+c
 die Angelegenheiten, die gemäss Artikel 10 Absatz 2, 17 Absatz 4, 20a
 Absatz 3, 23a Absatz 1, 26c Absatz 3, 26e Absatz 1, 36 Absatz 1, 40b Absatz 3, 51 Absatz 2, 74a, 124 Absatz 2 des Gesetzes vom 28. Mai 1911
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
-ZBG)1) an das Obergericht weiter gezogen werden können,
+ZBG)3) an das Obergericht weiter gezogen werden können,
 d
 Ablehnungsbegehren eines Regionalgerichts in seiner Gesamtheit (Art.
 18 Abs. 2 EG ZSJ),
@@ -602,50 +614,45 @@ f
 Zivilverfahren, für welche die eidgenössische oder kantonale Gesetzgebung eine einzige kantonale Instanz vorsieht und die keinem anderen Gericht zugewiesen sind.
 2
 Das Handelsgericht behandelt die Streitigkeiten, für die Artikel 7 EG ZSJ seine Zuständigkeit vorsieht.
+
+1)
+2)
+3)
+
+SR 272; BBl 2009 21
+BSG 271.1
+BSG 211.1
+
+162.11
+
+12
+
 3
 
 Die Aufsichtsbehörde in Betreibungs- und Konkurssachen behandelt als einzige kantonale Aufsichtsbehörde gemäss Artikel 13 des Bundesgesetzes vom 11.
-April 1889 über Schuldbetreibung und Konkurs (SchKG) 2) (Art. 10 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung
-und Konkurs [EG SchKG]3) in der Fassung vom 11.6.2009) sämtliche ihr in diesem Gesetz und weiteren eidgenössischen und kantonalen Erlassen übertragenen Aufgaben.
+April 1889 über Schuldbetreibung und Konkurs (SchKG) 1) (Art. 10 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung
+und Konkurs [EG SchKG]2) in der Fassung vom 11.6.2009) sämtliche ihr in diesem Gesetz und weiteren eidgenössischen und kantonalen Erlassen übertragenen Aufgaben.
 4
 
 Das Kindes- und Erwachsenenschutzgericht behandelt die Beschwerden, für
 deren Beurteilung es gemäss dem Gesetz vom 28. Mai 1911 betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB)4) und dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG) 5)
+Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) 3) und dem Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG) 4)
 zuständig ist. *
 Art. 29
 Zuständigkeiten in der Strafabteilung
 1
 Die erste und die zweite Strafkammer behandeln:
 a
+
+die mit Berufung gemäss Artikel 398 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)5) weitergezogenen Urteile der Regionalgerichte und des Wirtschaftsstrafgerichts,
 b
-1)
-2)
-3)
-4)
-5)
-6)
-
-die mit Berufung gemäss Artikel 398 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)6) weitergezogenen Urteile der Regionalgerichte und des Wirtschaftsstrafgerichts,
 Revisionsgesuche gemäss Artikel 410 ff. StPO,
-BSG 211.1
-SR 281.1
-BSG 281.1
-BSG 211.1
-BSG 213.316
-SR 312.0; BBl 2007 6977
-
-162.11
-
-12
-
 c
-
 Beschwerden gemäss Artikel 81a des Gesetzes vom 25. Juni 2003 über
-den Straf- und Massnahmenvollzug (SMVG) 1) und Artikel 69 Absatz 4 EG
+den Straf- und Massnahmenvollzug (SMVG) 6) und Artikel 69 Absatz 4 EG
 ZSJ,
 d
-Berufungen gemäss Artikel 40 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) 2).
+Berufungen gemäss Artikel 40 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) 7).
 2
 Die Beschwerdekammer in Strafsachen ist Beschwerdeinstanz gemäss StPO
 und JStPO. *
@@ -658,6 +665,26 @@ Richterin oder einen französischsprachigen Richter instruiert und verhandelt.
 
 In die Spruchbehörde nimmt in der Regel eine weitere französischsprachige
 Richterin oder ein weiterer französischsprachiger Richter Einsitz.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+SR 281.1
+BSG 281.1
+BSG 211.1
+BSG 213.316
+SR 312.0; BBl 2007 6977
+BSG 341.1
+SR 312.1; BBl 2009 1993
+
+13
+
+162.11
+
 Art. 31
 Abteilungssekretariat
 1
@@ -685,19 +712,9 @@ a
 b
 c*
 
-1)
-2)
-
 die an das Obergericht gewählten ordentlichen Richterinnen und Richter,
 die an das Obergericht gewählten Ersatzrichterinnen und Ersatzrichter,
 die an das Handelsgericht und das Kindes- und Erwachsenenschutzgericht gewählten Fachrichterinnen und Fachrichter.
-
-BSG 341.1
-SR 312.1; BBl 2009 1993
-
-13
-
-162.11
 
 Art. 33
 Aufgaben
@@ -720,6 +737,10 @@ ist bei der Geschäftsleitung zuhanden des Plenums einzureichen.
 
 Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
 
+162.11
+
+14
+
 Art. 35
 Nebenbeschäftigungen und öffentliche Ämter
 1
@@ -737,29 +758,23 @@ Aufgaben und Stellung
 1
 Die Gerichtsschreiberinnen und Gerichtsschreiber
 a
-b
-c
-d
-e
-f
-g
-h
 
 erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder eines Richters,
+b
 führen das Protokoll an Verhandlungen und Beratungen,
+c
 redigieren die schriftlichen Entscheide,
+d
 teilen das Urteilsdispositiv schriftlich mit,
+e
 stellen auf Verlangen die Rechtskraftbescheinigung aus,
+f
 wirken nach Bedarf bei der Instruktion der Fälle mit,
+g
 vertreten sich gegenseitig und helfen einander aus,
+h
 erfüllen weitere Aufgaben für die Abteilungen.
-
-162.11
-
-14
-
 2
-
 Die Instruktionsrichterin oder der Instruktionsrichter kann eine Gerichtsschreiberin oder einen Gerichtsschreiber ermächtigen, eine Instruktionsverfügung in
 ihrem oder seinem Namen zu unterzeichnen.
 3
@@ -775,6 +790,10 @@ Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber unterstütz
 
 Ihre oder seine Amtsdauer endet spätestens mit derjenigen der Präsidentin
 oder des Präsidenten der Abteilung.
+
+15
+
+162.11
 
 6 Personalangelegenheiten
 Art. 38
@@ -796,11 +815,6 @@ zu veranlassen sowie Personen aus dem Gebäude zu weisen.
 2
 
 Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweiligen Vorsitzenden der Spruchbehörden angeordnet werden, soweit möglich in Absprache mit dem Generalsekretariat.
-
-15
-
-162.11
-
 3
 
 Die Geschäftsleitung sorgt für die Umsetzung der Vorschriften der Datenschutzgesetzgebung soweit diese anwendbar ist (Art. 4 Abs. 2 Bst. c des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 1) Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsberechtigungen zu erteilen und Weisungen zu erlassen.
@@ -817,6 +831,15 @@ bezüglich Tatsachen, von denen sie bei der Ausübung ihrer dienstlichen Tätigk
 
 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und
 Dolmetscher sowie weitere Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und die strafrechtlichen Folgen bei deren Verletzung aufmerksam zu machen.
+
+1)
+
+BSG 152.04
+
+162.11
+
+16
+
 3
 
 Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis für
@@ -845,14 +868,6 @@ Führen diese Gespräche nicht zu einer Einigung, wird die Angelegenheit der
 Präsidentin oder dem Präsidenten des Obergerichts unterbreitet. Sie oder er
 zieht bei Bedarf die Geschäftsleitung bei. Diese trifft geeignete Massnahmen.
 Sie kann die Justizleitung einbeziehen.
-1)
-
-BSG 152.04
-
-162.11
-
-16
-
 4
 
 Scheitern sämtliche internen Versuche zur Beilegung des Konflikts und handelt es sich um eine wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die Geschäftsleitung die Justizleitung zuhanden der Justizkommission.
@@ -871,15 +886,17 @@ Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 
 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
 
+17
 Bern, 23. Dezember 2010
 
+162.11
 Im Namen des Obergerichts
 Der Präsident: Trenkel
 Der Generalsekretär: Kohler
 
-17
-
 162.11
+
+18
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -899,6 +916,7 @@ Beschluss
 12.04.2013
 12.04.2013
 12.04.2013
+02.07.2018
 
 Inkrafttreten
 01.01.2011
@@ -917,6 +935,7 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.09.2018
 
 Element
 Erlass
@@ -935,6 +954,7 @@ Art. 15
 Art. 16
 Art. 17
 Art. 29 Abs. 2
+Art. 27a
 
 Änderung
 Erstfassung
@@ -953,6 +973,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 
 BAG-Fundstelle
 11-70
@@ -971,10 +992,11 @@ BAG-Fundstelle
 13-38
 13-38
 13-38
+18-056
+
+19
 
 162.11
-
-18
 
 Änderungstabelle - nach Artikel
 Element
@@ -991,6 +1013,7 @@ Art. 16
 Art. 17
 Art. 23 Abs. 2
 Art. 26 Abs. 1, d
+Art. 27a
 Art. 28 Abs. 4
 Art. 29 Abs. 2
 Art. 32 Abs. 1, c
@@ -1009,6 +1032,7 @@ Beschluss
 12.04.2013
 14.12.2012
 14.12.2012
+02.07.2018
 14.12.2012
 12.04.2013
 14.12.2012
@@ -1027,6 +1051,7 @@ Inkrafttreten
 01.06.2013
 01.01.2013
 01.01.2013
+01.09.2018
 01.01.2013
 01.06.2013
 01.01.2013
@@ -1046,6 +1071,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 
@@ -1063,6 +1089,7 @@ BAG-Fundstelle
 13-38
 13-8
 13-8
+18-056
 13-8
 13-38
 13-8
