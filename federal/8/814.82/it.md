@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-it-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 27 febbraio 2018)
+del 10 novembre 2004 (Stato 1° settembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -410,8 +410,7 @@ Notifica di norme giuridiche
 
 1 L’UFAM notifica per scritto al Segretariato PIC le norme giuridiche della Svizzera
 
-che vietano determinate sostanze o che le sottopongono a rigorose restrizioni
-(appendice 1).26
+che vietano determinate sostanze o che le sottopongono a rigorose restrizioni (appendice 1).26
 2 La notifica avviene al più tardi 90 giorni dopo l’entrata in vigore della pertinente
 
 norma giuridica. Nella notifica figurano altresì, per quanto disponibili, le informazioni necessarie secondo l’allegato I della Convenzione PIC.
@@ -427,10 +426,9 @@ nell’allegato V della Convenzione PIC.27
 2 La notifica d’esportazione di un prodotto chimico di cui all’appendice 1 avviene
 
 durante ogni anno civile al più tardi 15 giorni prima della prima esportazione.28
-3 Se
+3 Se entro 30 giorni dall’invio della notifica d’esportazione non perviene una con-
 
-entro 30 giorni dall’invio della notifica d’esportazione non perviene una
-conferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAM ritrasmette la notifica.
+ferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAM ritrasmette la notifica.
 Art. 13
 
 Conferma di ricezione
@@ -666,8 +664,8 @@ Pesticida
 
 35
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
-(RU 2017 2593 2018 941).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 6 lug. 2018, in vigore dal 1° set. 2018
+(RU 2018 2975).
 
 9
 
@@ -680,13 +678,15 @@ Sostanza
 Numero/i CAS
 rilevante/i
 
+Categoria
+
 Aldrina #
 
 309-00-2
 
 Pesticida
 
-Alcani C10-C13, cloro-
+Alcani C10-C13, cloro- #
 
 85535-84-8
 
@@ -725,32 +725,22 @@ e altri
 Pesticida
 
 Amianto:
-–
-–
-–
-–
-–
-–
+– actinolite #
+– antofillite #
+– amosite #
+– crocidolite #
+– tremolite #
+– crisotile
 
-actinolite #
-antofillite #
-amosite #
-crocidolite #
-tremolite #
-crisotile
-
-Atrazina
-
-Categoria
-
-Prodotto chimico
-industriale
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 12001-29-5
+
+Atrazina
+
 1912-24-9
 
 Pesticida
@@ -830,9 +820,20 @@ Cromato di piombo
 Prodotto chimico
 industriale
 
+Piombo cromato molibdato solfato rosso
+(colorante CI Pigment Red 104)
+
+12656-85-8
+
+Prodotto chimico
+industriale
+
 36
 
 10
+
+Prodotto chimico
+industriale
 
 Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento del
 volume utilizzate come carburanti in veicoli e aeromobili.
@@ -847,14 +848,6 @@ Numero/i CAS
 rilevante/i
 
 Categoria
-
-Piombo cromato molibdato solfato rosso
-(colorante CI Pigment Red 104)
-
-12656-85-8
-
-Prodotto chimico
-industriale
 
 Giallo di piombo solfo-cromato
 (colorante CI Pigment Yellow 34)
@@ -915,7 +908,7 @@ Carbaril
 
 Pesticida
 
-Carbofuran
+Carbofuran #
 
 1563-66-2
 
@@ -1014,26 +1007,11 @@ DDE
 
 72-55-9
 
-Pesticida
-
 DDT #
 
 50-29-3
 
 Pesticida
-
-11
-
-814.82
-
-Protezione dell’equilibrio ecologico
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
 
 Decabromodifeniletere
 
@@ -1047,6 +1025,21 @@ Diafentiuron
 80060-09-9
 
 Pesticida
+
+Pesticida
+
+11
+
+814.82
+
+Sostanza
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Diazinone
 
@@ -1178,12 +1171,10 @@ Ossido di etilene #
 Pesticida
 
 CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C
+Fenarimol
 
 Prodotto chimico
 industriale
-
-Fenarimol
-
 60168-88-9
 
 Pesticida
@@ -1206,19 +1197,6 @@ Fenpropatrin
 
 Pesticida
 
-12
-
-814.82
-
-O PIC
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
 Fention
 
 55-38-9
@@ -1236,6 +1214,19 @@ Fentin acetato
 900-95-8
 
 Pesticida
+
+12
+
+814.82
+
+O PIC
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Fenvalerate
 
@@ -1267,9 +1258,7 @@ C10HnX8-n in cui X=alogeno e 0 ≤ n ≤ 7)
 Prodotto chimico
 industriale
 
-Aloni: tutti i fluorocarburi bromati
-completamente alogenati con fino a 3 atomi
-di C
+Aloni: tutti i fluorocarburi bromati completamente alogenati con fino a 3 atomi di C
 
 Prodotto chimico
 industriale
@@ -1357,28 +1346,21 @@ Esaconazolo
 
 Pesticida
 
-HBFC: tutti i fluorocarburi bromati
-parzialmente alogenati con fino a 3 atomi
-di C
-Idrametilnon
+HBFC: tutti i fluorocarburi bromati parzialmente alogenati con fino a 3 atomi di C
 
 Prodotto chimico
 industriale
+
+HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C
+
+Prodotto chimico
+industriale
+
+Idrametilnon
+
 67485-29-4
 
 Pesticida
-13
-
-814.82
-
-Protezione dell’equilibrio ecologico
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
 
 Isodrina
 
@@ -1397,6 +1379,18 @@ Lindano #
 58-89-9
 
 Pesticida
+13
+
+814.82
+
+Sostanza
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Malation
 
@@ -1461,12 +1455,10 @@ Prodotto chimico
 industriale
 
 Monometildiclordifenilmetano
+Monometiltetraclorodifenilmetano
 
 Prodotto chimico
 industriale
-
-Monometiltetraclorodifenilmetano
-
 76253-60-6
 
 Prodotto chimico
@@ -1536,19 +1528,6 @@ Ossidemeton-metile
 
 Pesticida
 
-14
-
-814.82
-
-O PIC
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
 Paraquat
 
 4685-14-7
@@ -1566,6 +1545,19 @@ Pebulato
 1114-71-2
 
 Pesticida
+
+14
+
+814.82
+
+O PIC
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Pentabromodifeniletere
 C12H5Br5O #
@@ -1699,30 +1691,32 @@ Profam
 
 Pesticida
 
-15
-
-814.82
-
-Protezione dell’equilibrio ecologico
-
-Sostanza
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
 Propoxur
 
 114-26-1
 
 Pesticida
-Pesticida, prodotto
-chimico industriale
+
+15
+
+814.82
+
+Sostanza
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
 
 Composti del mercurio, compresi
 i composti inorganici di mercurio,
 i composti alchilmercurici e i composti alchilossialchilici e arilmercurici #
+
+Categoria
+
+Pesticida, prodotto
+chimico industriale
+
 Quintocene
 
 82-68-8
@@ -1763,7 +1757,7 @@ Oli di catrame
 
 8001-58-9,
 61789-28-4,
-4650-04-4,
+84650-04-4,
 90640-84-9,
 65996-91-0,
 90640-80-5,
@@ -1819,6 +1813,8 @@ Tetracloruro di carbonio
 Prodotto chimico
 industriale
 
+Tetraclorofenolo e i suoi sali nonché
+i composti di tetraclorofenossici
 Tetraclorvinfos
 
 22248-79-9
@@ -1837,9 +1833,6 @@ Tetrametrina
 
 Pesticida
 
-Tetraclorofenolo e i suoi sali nonché
-i composti di tetraclorofenossici
-
 Tiociclam idrogenossalato
 
 31895-22-4
@@ -1849,6 +1842,12 @@ Pesticida
 Tiodicarb
 
 59669-26-0
+
+Pesticida
+
+Tiometon
+
+640-15-3
 
 Pesticida
 
@@ -1864,12 +1863,6 @@ Numero/i CAS
 rilevante/i
 
 Categoria
-
-Tiometon
-
-640-15-3
-
-Pesticida
 
 Tolilfluanide
 
@@ -1889,7 +1882,7 @@ Triadimefon
 
 Pesticida
 
-Triclorfone
+Triclorfone #
 
 52-68-6
 
@@ -1907,7 +1900,7 @@ Trifluralin
 
 Pesticida
 
-Fosfato di tri (2,3-dibromopropile) #
+Fosfato di tris (2,3-dibromopropile) #
 
 126-72-7
 
@@ -1946,8 +1939,7 @@ Zineb
 
 Pesticida
 
-Composti triorganostannici, compresi
-tutti i composti di tributil-stagno #
+Composti triorganostannici, compresi tutti i composti di tributil-stagno #
 
 56-35-9
 e altri
@@ -2015,6 +2007,12 @@ Captafol
 
 Pesticida
 
+Carbofuran
+
+1563-66-2
+
+Pesticida
+
 Clordano
 
 57-74-9
@@ -2046,10 +2044,12 @@ Dieldrina
 Pesticida
 
 Dinitro-orto-cresolo (DNOC) e i suoi sali
+(come il sale d’ammonio, il sale di potassio
+e il sale di sodio)
+
 534-52-1
-(come il sale d’ammonio, il sale di potassio e 2980-64-5
+2980-64-5
 5787-96-2
-il sale di sodio)
 2312-76-7
 
 Pesticida
@@ -2102,17 +2102,12 @@ Eptacloro
 
 Pesticida
 
-Esaclorobenzene
-
-118-74-1
-
-Pesticida
-
 37
 
 18
 
-Nuovo testo giusta il n. I dell’O dell’UFAM dell’11 apr. 2016 (RU 2016 1405). Aggiornato dal n. II cpv. 2 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 6 lug. 2018, in vigore dal 1° set. 2018
+(RU 2018 2975).
 
 814.82
 
@@ -2125,17 +2120,22 @@ rilevante/i
 
 Categoria
 
+Esaclorobenzene
+
+118-74-1
+
+Pesticida
+
 Lindano
 
 58-89-9
 
 Pesticida
+
+Composti del mercurio, compresi i composti inorganici di mercurio, i composti alchilmercurici e i composti alchilossialchilici e arilmercurici
+
 Pesticida
 
-Composti del mercurio, compresi i composti
-inorganici di mercurio, i composti
-alchilmercurici e i composti alchilossialchilici
-e arilmercurici
 Methamidophos
 
 10265-92-6
@@ -2166,44 +2166,48 @@ Toxafene
 
 Pesticida
 
-Tutti i composti dello stagno tributile,
-compresi:
-– ossido di stagno tributile
-– fluoruro di stagno tributile
-– methacrylato di stagno tributile
-– benzoato di stagno tributile
-– cloruro di stagno tributile
-– linoleato di stagno tributile
-– naftenato di stagno tributile
-
+Tutti i composti del tributilstagno, compresi:
+– ossido di tributilstagno
 56-35-9
+– fluoruro di tributilstagno
 1983-10-4
+– methacrylato di tributilstagno
 2155-70-6
+– benzoato di tributilstagno
 4342-36-3
+– cloruro di tributilstagno
 1461-22-9
+– linoleato di tributilstagno
 24124-25-2
+– naftenato di tributilstagno
 85409-17-2
 
-Formulati di polveri nebulizzabili che
-contengono una miscela:
-– di benomile a una concentrazione uguale o
-17804-35-2
+Pesticida
+
+Formulati di polveri nebulizzabili che contengono una miscela:
+– di benomile a una concentrazione uguale o 17804-35-2
 superiore al 7 %
 – di carbofurano a una concentrazione
 1563-66-2
 uguale o superiore al 10 %
-– di tirame a una concentrazione uguale o
-137-26-8
+– di tirame a una concentrazione uguale o 137-26-8
 superiore al 15 %
 
 Formulato pesticida
 altamente pericoloso
 
+Triclorfone
+
+52-68-6
+
+Pesticida
+
 Phosphamidon
+(formulati liquidi solubili della sostanza
+con oltre 1000 g/l di ingrediente attivo)
+
 13171-21-6
-(formulati liquidi solubili della sostanza con (miscela, [E]
-oltre 1000 g/l di ingrediente attivo)
-e
+(miscela, [E] e
 [Z]-isomeri)
 23783-98-4
 ([Z]-isomero)
@@ -2214,10 +2218,11 @@ Formulato pesticida
 altamente pericoloso
 
 Methylparathion
+(alcuni formulati di concentrati emulsionabili (EC) con il 19,5 % o più di ingrediente
+attivo e polveri contenenti l’1,5 % o più di
+ingrediente attivo)
+
 298-00-0
-(alcuni formulati di concentrati emulsionabili
-(EC) con il 19,5 % o più di ingrediente attivo
-e polveri contenenti l’1,5 % o più di ingrediente attivo)
 
 Formulato pesticida
 altamente pericoloso
@@ -2261,8 +2266,7 @@ le seguenti sostanze:
 Prodotto chimico
 industriale
 
-Pentabromodifeniletere commerciale, incluse
-le seguenti sostanze:
+Pentabromodifeniletere commerciale, incluse le seguenti sostanze:
 – tetrabromodifeniletere
 40088-47-9
 – pentabromodifeniletere
@@ -2275,35 +2279,34 @@ Acido perfluorottano solfonico, perfluorottani
 sulfonati, perfluorottani sulfonamidi e
 perfluorottani sulfonili, incluse le seguenti
 sostanze:
-1763-23-1
 – acido perfluorottano solfonico
-2795-39-3
+1763-23-1
 – perfluorottano sulfonato di potassio
-29457-72-5
+2795-39-3
 – perfluorottano sulfonato di litio
-29081-56-9
+29457-72-5
 – perfluorottano sulfonato di ammonio
-– perfluorottano sulfonato di
+29081-56-9
+– perfluorottano sulfonato
 70225-14-8
-dietanolammonio
-– perfluorottano sulfonato di
+di dietanolammonio
+– perfluorottano sulfonato
 56773-42-3
-tetraetilammonio
-– perfluorottano sulfonato di
+di tetraetilammonio
+– perfluorottano sulfonato
 251099-16-8
-didecildimetilammonio
-4151-50-2
+di didecildimetilammonio
 – N-etil perfluorottano sulfonamide
-31506-32-8
+4151-50-2
 – N-metil perfluorottano sulfonamide
+31506-32-8
 – N-etil-N-(2-idrossietil) perfluorottano
 1691-99-2
 sulfonamide
-– N-(2- idrossietil)-N- metilperfluorottano
-24448-09-7
+– N-(2- idrossietil)-N- metilperfluorottano 24448-09-7
 sulfonamide
-307-35-7
 – fluoruro di perfluorottano sulfonile
+307-35-7
 
 Prodotto chimico
 industriale
@@ -2347,6 +2350,13 @@ Trifenili policlorurati (PCT)
 Prodotto chimico
 industriale
 
+Paraffine clorurate a catena corta
+
+85535-84-8
+
+Prodotto chimico
+industriale
+
 Piombo tetraetile
 
 78-00-2
@@ -2361,16 +2371,35 @@ Piombo tetrametile
 Prodotto chimico
 industriale
 
-Fosfato Tris (2,3-dibromopropil)
+Tutti i composti del tributilstagno, compresi:
+– ossido di tributilstagno
+– fluoruro di tributilstagno
+– methacrylato di tributilstagno
+– benzoato di tributilstagno
+– cloruro di tributilstagno
+– linoleato di tributilstagno
+– naftenato di tributilstagno
+
+56-35-9
+1983-10-4
+2155-70-6
+4342-36-3
+1461-22-9
+24124-25-2
+85409-17-2
+
+Fosfato di tris (2,3-dibromopropile)
 
 126-72-7
 
 Prodotto chimico
 industriale
 
+Prodotto chimico
+industriale
+
 * Sono indicati solo i numeri CAS dei composti d’origine. Per ottenere un elenco degli altri
-numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione
-pertinente (Decision Guidance Document, DGD)38.
+numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione pertinente (Decision Guidance Document, DGD)38.
 
 38
 

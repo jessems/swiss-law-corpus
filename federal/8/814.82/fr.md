@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-fr-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la Convention de Rotterdam sur la procédure de
 consentement préalable en connaissance de cause applicable à certains
 produits chimiques qui font l’objet d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 27 février 2018)
+du 10 novembre 2004 (Etat le 1er septembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -214,7 +214,7 @@ j.11
 
 la fiche de données de sécurité visée à l’art. 20 OChim12.
 
-2 …13
+2 ...13
 
 Art. 4
 
@@ -286,7 +286,7 @@ b.
 
 fournir à tout destinataire une fiche de données de sécurité sur laquelle figurent les informations les plus récentes qui soient à disposition.18
 
-2 …19
+2 ...19
 3 L’étiquetage au sens de l’al. 1 et la fiche de données de sécurité doivent être libel-
 
 lés dans au moins une des langues officielles de la Partie importatrice, dans la
@@ -455,7 +455,7 @@ dans les 30 jours auprès de l’autorité désignée par cette Partie.
 
 6
 
-Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2593).
@@ -553,7 +553,7 @@ les mesures nécessaires.35
 
 Art. 1836
 
-Emoluments
+Émoluments
 
 Le régime et le calcul des émoluments pour les actes administratifs accomplis par
 l’OFEV en vertu de la présente ordonnance sont régis par l’ordonnance du
@@ -571,7 +571,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 8
 
-Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2593).
@@ -592,8 +592,7 @@ composants de préparations pesticides extrêmement dangereuses soumises à la
 procédure PIC (annexe 2).
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -688,9 +687,8 @@ Composés de 2-(2,4,5-trichlorophénoxy)propionyle
 
 38
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 22 mars 2017, en vigueur depuis le
-1er mai 2017 (RO 2017 2593). Erratum du 27 fév. 2018, ne concerne que le texte italien
-(RO 2018 941).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 6 juil. 2018, en vigueur depuis le
+1er sept. 2018 (RO 2018 2975).
 
 9
 
@@ -700,8 +698,7 @@ Protection de l’équilibre écologique
 
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -717,7 +714,7 @@ Aldrine #
 
 Pesticide
 
-Alcanes en C10-C13, chloro-
+Alcanes en C10-C13, chloro- #
 
 85535-84-8
 
@@ -756,28 +753,22 @@ et autres
 Pesticide
 
 Amiante:
-–
-–
-–
-–
-–
-–
+– actinolite #
+– anthophyllite #
+– amosite #
+– crocidolite #
+– trémolite #
+– chrysotile
 
-actinolite #
-anthophyllite #
-amosite #
-crocidolite #
-trémolite #
-chrysotile
-
-Produit à usage
-industriel
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 12001-29-5
+
+Produit à usage
+industriel
 
 Atrazine
 
@@ -873,8 +864,7 @@ O PIC
 
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -946,7 +936,7 @@ Carbaryl
 
 Pesticide
 
-Carbofuran
+Carbofuran #
 
 1563-66-2
 
@@ -1060,8 +1050,7 @@ Protection de l’équilibre écologique
 
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -1156,7 +1145,7 @@ Dinocap
 
 Pesticide
 
-Di--oxo-di-n-butylstannio-hydroxyborane
+Di-µ-oxo-di-n-butylstannio-hydroxyborane
 (DBB)
 
 75113-37-0
@@ -1243,8 +1232,7 @@ O PIC
 
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -1400,8 +1388,7 @@ Substance
 
 Protection de l’équilibre écologique
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Tous les chlorofluorocarbures partiellement halogénés avec au plus 3 atomes
 de carbone (HCFC)
@@ -1558,8 +1545,7 @@ O PIC
 
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Octylphénol éthoxylate
 
@@ -1721,8 +1707,7 @@ Substance
 
 Protection de l’équilibre écologique
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -1803,7 +1788,7 @@ Créosotes
 
 8001-58-9,
 61789-28-4,
-4650-04-4,
+84650-04-4,
 90640-84-9,
 65996-91-0,
 90640-80-5,
@@ -1881,8 +1866,7 @@ O PIC
 
 Substance
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -1928,7 +1912,7 @@ Triadiméfone
 
 Pesticide
 
-Trichlorfon
+Trichlorfon #
 
 52-68-6
 
@@ -2007,8 +1991,7 @@ soumises à la procédure PIC
 (Annexe identique à l’annexe III de la Convention PIC)
 Substance/Préparation pesticide extrêmement dangereuse
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -2054,6 +2037,12 @@ Captafol
 
 Pesticide
 
+Carbofuran
+
+1563-66-2
+
+Pesticide
+
 Chlordane
 
 57-74-9
@@ -2085,8 +2074,8 @@ Dieldrine
 Pesticide
 
 Dinitro-ortho-crésol (DNOC) et ses sels
-(tels que le sel d’ammonium, le sel de
-potassium et le sel de sodium)
+(tels que le sel d’ammonium, le sel
+de potassium et le sel de sodium)
 
 534-52-1
 2980-64-5
@@ -2147,9 +2136,8 @@ Pesticide
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 11 avr. 2016 (RO 2016 1405). Mise à
-jour selon le ch. II al. 2 de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 6 juil. 2018, en vigueur depuis le
+1er sept. 2018 (RO 2018 2975).
 
 814.82
 
@@ -2157,8 +2145,7 @@ O PIC
 
 Substance/Préparation pesticide extrêmement dangereuse
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 Catégorie
 
@@ -2228,6 +2215,10 @@ Pesticide
 24124-25-2
 85409-17-2
 
+Trichlorfon
+
+52-68-6
+
 Formulations de poudres pour poudrage
 contenant un mélange:
 – de bénomyle à une concentration égale
@@ -2235,25 +2226,22 @@ contenant un mélange:
 ou supérieure à 7 %
 – de carbofurane à une concentration égale 1563-66-2
 ou supérieure à 10 %
-– de thiram à une concentration égale ou
+– de thiram à une concentration égale
 137-26-8
-supérieure à 15 %
+ou supérieure à 15 %
 
+Pesticide
 Préparation pesticide
-extrêmement
-dangereuse
+extrêmement dangereuse
 
-Phosphamidon
-(formulations liquides solubles de la
-substance qui contiennent plus de 1000 g de
-principe actif par litre)
+Phosphamidon (formulations liquides solubles de la substance
+qui contiennent plus de 1000 g de principe
+actif par litre)
 
 Préparation pesticide
 13171-21-6
-extrêmement
-(mélange,
-isomères [E] & dangereuse
-[Z]) 23783-98-4
+(mélange, iso- extrêmement dangemères [E] & [Z]) reuse
+23783-98-4
 (isomère [Z])
 297-99-4
 (isomère [E])
@@ -2266,8 +2254,7 @@ contenant 1,5 % ou plus de principe actif)
 298-00-0
 
 Préparation pesticide
-extrêmement
-dangereuse
+extrêmement dangereuse
 
 19
 
@@ -2281,15 +2268,38 @@ Amiante:
 – amosite
 – crocidolite
 – trémolite
-Octabromodiphényléther commercial, y
-compris les substances suivantes:
+Octabromodiphényléther commercial,
+y compris les substances suivantes:
 – hexabromodiphényléther
 – heptabromodiphényléther
+Pentabromodiphényléther commercial,
+y compris les substances suivantes:
+– tétrabromodiphényléther
+– pentabromodiphényléther
+Acide perfluorooctane sulfonique,
+perfluorooctane sulfonates, perfluorooctane
+sulfonamides et perfluorooctane sulfonyles,
+y compris les substances suivantes:
+– acide perfluorooctane sulfonique
+– perfluorooctane sulfonate de potassium
+– perfluorooctane sulfonate de lithium
+– perfluorooctane sulfonate d’ammonium
+– perfluorooctane sulfonate de
+diéthanolammonium
+– perfluorooctane sulfonate de
+tétraéthylammonium
+– perfluorooctane sulfonate de
+didécyldiméthylammonium
+– N-éthylperfluorooctane sulfonamide
+– N-méthylperfluorooctane sulfonamide
+– N-éthyl-N-(2-hydroxyéthyl)
+perfluorooctane sulfonamide
+– N-(2-hydroxyéthyl)-Nméthylperfluorooctane sulfonamide
+– fluorure de perfluorooctane sulfonyle
 
 Protection de l’équilibre écologique
 
-N° CAS
-correspondant(s)
+N° CAS correspondant(s)
 
 77536-66-4
 77536-67-5
@@ -2306,58 +2316,26 @@ Produit à usage
 industriel
 36483-60-0
 68928-80-3
-
-Pentabromodiphényléther commercial, y
-compris les substances suivantes:
-
 Produit à usage
 industriel
-
-– tétrabromodiphényléther
-
 40088-47-9
-
-– pentabromodiphényléther
-
 32534-81-9
-
-Acide perfluorooctane sulfonique,
-perfluorooctane sulfonates, perfluorooctane
-sulfonamides et perfluorooctane sulfonyles,
-y compris les substances suivantes:
-– acide perfluorooctane sulfonique
+Produit à usage
+industriel
 1763-23-1
-– perfluorooctane sulfonate de potassium
 2795-39-3
-– perfluorooctane sulfonate de lithium
 29457-72-5
-– perfluorooctane sulfonate d’ammonium 29081-56-9
-– perfluorooctane sulfonate de diéthano70225-14-8
-lammonium
-– perfluorooctane sulfonate de tétraéthy56773-42-3
-lammonium
-– perfluorooctane sulfonate de didécyldimé- 251099-16-8
-thylammonium
-– N-éthylperfluorooctane sulfonamide
+29081-56-9
+70225-14-8
+56773-42-3
+251099-16-8
 4151-50-2
-– N-méthylperfluorooctane sulfonamide
 31506-32-8
-– N-éthyl-N-(2-hydroxyéthyl) perfluorooc- 1691-99-2
-tane sulfonamide
-– N-(2-hydroxyéthyl)-N24448-09-7
-méthylperfluorooctane sulfonamide
-– fluorure de perfluorooctane sulfonyle
+1691-99-2
+24448-09-7
 307-35-7
 
-Produit à usage
-industriel
-
 Biphényles polybromés (PBB)
-
-Produit à usage
-industriel
-
-20
 
 36355-01-8
 (hexa-)
@@ -2366,16 +2344,8 @@ industriel
 13654-09-6
 (deca-)
 
-814.82
-
-O PIC
-
-Substance/Préparation pesticide extrêmement dangereuse
-
-N° CAS
-correspondant(s)
-
-Catégorie
+Produit à usage
+industriel
 
 Biphényles polychlorés (PCB)
 
@@ -2384,9 +2354,28 @@ Biphényles polychlorés (PCB)
 Produit à usage
 industriel
 
+20
+
+814.82
+
+O PIC
+
+Substance/Préparation pesticide extrêmement dangereuse
+
+N° CAS correspondant(s)
+
+Catégorie
+
 Terphényles polychlorés (PCT)
 
 61788-33-8
+
+Produit à usage
+industriel
+
+Paraffines chlorées à chaînes courtes
+
+85535-84-8
 
 Produit à usage
 industriel
@@ -2405,6 +2394,26 @@ Plomb tétraméthyle
 Produit à usage
 industriel
 
+Tous les composés du tributylétain,
+en particulier:
+– l’oxyde de tributylétain
+– le fluorure de tributylétain
+– le méthacrylate de tributylétain
+– le benzoate de tributylétain
+– le chlorure de tributylétain
+– le linoléate de tributylétain
+– le naphténate de tributylétain
+
+Produit à usage
+industriel
+56-35-9
+1983-10-4
+2155-70-6
+4342-36-3
+1461-22-9
+24124-25-2
+85409-17-2
+
 Phosphate de tri-2,3-dibromopropyle
 
 126-72-7
@@ -2414,8 +2423,7 @@ industriel
 
 * Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
-analytiques de chimie, on pourra se référer au document d’orientation de décision
-pertinent41.
+analytiques de chimie, on pourra se référer au document d’orientation de décision pertinent41.
 
 41
 

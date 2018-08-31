@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180227-de-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 27. Februar 2018)
+vom 10. November 2004 (Stand am 1. September 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -206,7 +206,7 @@ j.11
 
 das Sicherheitsdatenblatt nach Artikel 20 ChemV12.
 
-2 …13
+2 ...13
 
 Art. 4
 
@@ -275,7 +275,7 @@ b.
 
 jedem Empfänger ein Sicherheitsdatenblatt, das die neusten verfügbaren Informationen enthält, zur Verfügung stellen.18
 
-2 …19
+2 ...19
 3 Die Kennzeichnung nach Absatz 1 und das Sicherheitsdatenblatt müssen in min-
 
 destens einer Amtssprache des Einfuhrlandes verfasst sein, soweit dies mit zumutbarem Aufwand zu erreichen ist. In den übrigen Fällen ist die im Einfuhrland am
@@ -566,7 +566,10 @@ unterliegende Stoffe
 Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 Stoffe oder Bestandteile von sehr gefährlichen Pestizidformulierungen, die dem
 PIC-Verfahren unterliegen (Anhang 2).
-Relevante CASNummer(n)
+Stoff
+
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -576,13 +579,11 @@ Kategorie
 
 Industriechemikalie
 
-1,2-Dibromethan (Ethylendibromid)#
+1,2-Dibromethan (Ethylendibromid) #
 
 106-93-4
 
 Pestizid
-
-Stoff
 
 1,2-Dichlorethan (Ethylendichlorid) #
 
@@ -665,7 +666,7 @@ Aldrin #
 
 Pestizid
 
-Alkane C10-C13, Chlor
+Alkane C10-C13, Chlor #
 
 85535-84-8
 
@@ -679,9 +680,8 @@ Pestizid
 
 37
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 22. März 2017, in Kraft seit 1. Mai 2017
-(AS 2017 2593). Die Berichtigung vom 27. Febr. 2018 betrifft nur den italienischen Text
-(AS 2018 941).
+Fassung gemäss Ziff. I der V des BAFU vom 6. Juli 2018, in Kraft seit 1. Sept. 2018
+(AS 2018 2975).
 
 9
 
@@ -691,7 +691,8 @@ Stoff
 
 Schutz des ökologischen Gleichgewichts
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -866,7 +867,8 @@ PIC-Verordnung
 
 Stoff
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -895,7 +897,7 @@ Carbaryl
 
 Pestizid
 
-Carbofuran
+Carbofuran #
 
 1563-66-2
 
@@ -1067,7 +1069,8 @@ Schutz des ökologischen Gleichgewichts
 
 Stoff
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -1235,7 +1238,8 @@ PIC-Verordnung
 
 Stoff
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -1403,7 +1407,8 @@ Schutz des ökologischen Gleichgewichts
 
 Stoff
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -1555,7 +1560,8 @@ PIC-Verordnung
 
 Stoff
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
@@ -1649,7 +1655,9 @@ Propoxur
 Pestizid
 Pestizid, Industriechemikalie
 
-Quecksilberverbindungen, einschliesslich anorganischer Quecksilberverbindungen, AlkylQuecksilberverbindungen und Alkyloxyalkylund Arylquecksilberverbindungen #
+Quecksilberverbindungen, einschliesslich
+anorganischer Quecksilberverbindungen,
+Alkyl-Quecksilberverbindungen und Alkyloxyalkyl- und Arylquecksilberverbindungen #
 Quintozen
 
 82-68-8
@@ -1690,12 +1698,11 @@ Teeröle
 
 8001-58-9,
 61789-28-4,
-4650-04-4,
+84650-04-4,
 90640-84-9,
 65996-91-0,
 90640-80-5,
 65996-85-2,
-8021-39-4,
 
 Industriechemikalie
 
@@ -1707,10 +1714,12 @@ Stoff
 
 Schutz des ökologischen Gleichgewichts
 
-Relevante CASNummer(n)
+Relevante
+CAS-Nummer(n)
 
 Kategorie
 
+8021-39-4,
 122384-78-5
 Telodrin
 
@@ -1755,6 +1764,8 @@ Tetrachlorkohlenstoff
 
 Industriechemikalie
 
+Tetrachlorphenol und seine Salze sowie
+Tetrachlorphenoxyverbindungen
 Tetrachlorvinphos
 
 22248-79-9
@@ -1772,9 +1783,6 @@ Tetramethrin
 7696-12-0
 
 Pestizid
-
-Tetrachlorphenol und seine Salze sowie
-Tetrachlorphenoxyverbindungen
 
 Thiocyclamhydrogenoxalat
 
@@ -1812,7 +1820,7 @@ Triadimefon
 
 Pestizid
 
-Trichlorfon
+Trichlorfon #
 
 52-68-6
 
@@ -1932,6 +1940,12 @@ Captafol
 
 Pestizid
 
+Carbofuran
+
+1563-66-2
+
+Pestizid
+
 Chlordan
 
 57-74-9
@@ -1962,10 +1976,12 @@ Dieldrin
 
 Pestizid
 
-534-52-1
 Dinitro-ortho-cresol (DNOC) und seine
-Salze (wie Ammoniumsalz, Kaliumsalz und 2980-64-5
-Natriumsalz)
+Salze (wie Ammoniumsalz, Kaliumsalz
+und Natriumsalz)
+
+534-52-1
+2980-64-5
 5787-96-2
 2312-76-7
 
@@ -2021,9 +2037,8 @@ Pestizid
 
 39
 
-Fassung gemäss Ziff. I der V des BAFU vom 11. April 2016 (AS 2016 1405). Bereinigt
-gemäss Ziff. II Abs. 2 der V vom 22. März 2017, in Kraft seit 1. Mai 2017
-(AS 2017 2593).
+Fassung gemäss Ziff. I der V des BAFU vom 6. Juli 2018, in Kraft seit 1. Sept. 2018
+(AS 2018 2975).
 
 17
 
@@ -2049,13 +2064,13 @@ Lindan
 58-89-9
 
 Pestizid
-Pestizid
 
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
-Alkyl-Quecksilberverbindungen und
-Alkyloxyalkyl- und
-Arylquecksilberverbindungen
+Alkyl-Quecksilberverbindungen und Alkyloxyalkyl- und Arylquecksilberverbindungen
+
+Pestizid
+
 Methamidophos
 
 10265-92-6
@@ -2086,62 +2101,61 @@ Toxaphen
 
 Pestizid
 
-Alle Tributylzinn-Verbindungen,
-einschliesslich:
+Alle Tributylzinn-Verbindungen, einschliesslich:
 – Tributylzinnoxid
+56-35-9
 – Tributylzinn-fluorid
+1983-10-4
 – Tributylzinn-methacrylat
+2155-70-6
 – Tributylzinn-benzoat
+4342-36-3
 – Tributylzinn-chlorid
+1461-22-9
 – Tributylzinn-linoleat
+24124-25-2
 – Tributylzinn-naphthenat
-Staubformulierungen (DP), die eine
-Kombination enthalten von:
+85409-17-2
+
+Pestizid
+
+Trichlorfon
+
+Pestizid
+
+Staubformulierungen (DP), die eine Kombination enthalten von:
 – Benomyl 7 % oder mehr
 – Carbofuran 10 % oder mehr
 – Thiram 15 % oder mehr
+Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt
+1000 g/l übersteigt)
 
-Pestizid
-56-35-9
-1983-10-4
-2155-70-6
-4342-36-3
-1461-22-9
-24124-25-2
-85409-17-2
+52-68-6
+
 sehr gefährliche
 Pestizidformulierung
 17804-35-2
 1563-66-2
 137-26-8
-
-Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt
-1000 g/l übersteigt)
-
+sehr gefährliche
 13171-21-6
-(Gemisch, [E]
-&
+(Gemisch, [E] & Pestizidformulierung
 [Z]-Isomere)
 23783-98-4
 ([Z]-Isomer)
 297-99-4
 ([E]-Isomer)
 
-sehr gefährliche
-Pestizidformulierung
-
 Methylparathion
-(Emulsionskonzentrate (EC) mit einem
-Wirkstoffgehalt von 19,5 % oder mehr und
-Stäube mit einem Wirkstoffgehalt von
-1,5 % oder mehr)
-
 298-00-0
-
-sehr gefährliche
-Pestizidformulierung
+(Emulsionskonzentrate (EC) mit einem Wirkstoffgehalt von 19,5 % oder mehr und Stäube
+mit einem Wirkstoffgehalt von 1,5 % oder
+mehr)
 
 18
+
+sehr gefährliche
+Pestizidformulierung
 
 814.82
 
@@ -2236,14 +2250,20 @@ Industriechemikalie
 
 814.82
 
-Stoff/sehr gefährliche Pestizidformulierung
-
 Schutz des ökologischen Gleichgewichts
+
+Stoff/sehr gefährliche Pestizidformulierung
 
 Relevante
 CAS-Nummer(n)
 
 Kategorie
+
+Kurzkettige Chlorparaffine
+
+85535-84-8
+
+Industriechemikalie
 
 Tetraethylblei
 
@@ -2257,11 +2277,29 @@ Tetramethylblei
 
 Industriechemikalie
 
-Tris(2,3-dibrompropyl)phosphat
-
-126-72-7
+Alle Tributylzinn-Verbindungen, einschliesslich:
+– Tributylzinnoxid
+56-35-9
+– Tributylzinn-fluorid
+1983-10-4
+– Tributylzinn-methacrylat
+2155-70-6
+– Tributylzinn-benzoat
+4342-36-3
+– Tributylzinn-chlorid
+1461-22-9
+– Tributylzinn-linoleat
+24124-25-2
+– Tributylzinn-naphthenat
+85409-17-2
 
 Industriechemikalie
+
+Tris(2,3-dibrompropyl)phosphat
+
+Industriechemikalie
+
+126-72-7
 
 * Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
 entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige Dokument
@@ -2271,6 +2309,5 @@ zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document, DGD)4
 
 20
 
-Die Texte dieser Dokumente können beim BAFU, 3003 Bern,
-gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
-www.pic.int > The Convention > Chemicals abgerufen werden.
+Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.pic.int > The Convention >
+Chemicals abgerufen werden.
