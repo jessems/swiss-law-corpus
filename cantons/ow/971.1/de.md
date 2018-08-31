@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.1"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/971.1/versions/1247/show_as_json"
+version: "2018-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.1/versions/1683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12882"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gastgewerbegesetz
 
-vom 08.06.1997 (Stand 01.01.2007)
+(GGG)
+
+vom 08.06.1997 (Stand 01.09.2018)
 
 Das Volk des Kantons Obwalden,
 
@@ -33,7 +35,7 @@ beschliesst:
 
 ###### Art. 3 b. Regierungsrat
 
-<sup>1</sup> Dem Regierungsrat obliegt die Allgemeinverbindlicherklärung der Richtlinien der Fachorganisationen über die Anforderungen an die Räumlichkeiten.
+<sup>1</sup> Dem Regierungsrat obliegt die Allgemeinverbindlicherklärung von Richtlinien der Fachorganisationen über die Anforderungen an die Räumlichkeiten. \*
 
 ###### Art. 4 c. Zuständiges Departement
 
@@ -51,7 +53,7 @@ beschliesst:
 - b. die Erteilung und den Entzug von Bewilligungen;
 - c. die Anordnung von Massnahmen und betrieblichen Auflagen.
 
-<sup>2</sup> Der Einwohnergemeinderat kann seine Befugnisse ganz oder teilweise einer Kommission oder einem Mitglied übertragen; deren Verfügungen sind an den Einwohnergemeinderat weiterziehbar.
+<sup>2</sup> Die Gemeindegesetzgebung kann die Befugnisse nach Buchstabe b und c ganz oder teilweise einer Kommission, einem Einwohnergemeinderatsmitglied oder einer Verwaltungseinheit übertragen; deren Verfügungen sind an den Einwohnergemeinderat weiterziehbar. \*
 
 # 2. Gastgewerbe
 
@@ -63,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Einer Bewilligung bedarf:
 
-- a. wer gegen Entgelt an allgemein zugänglichen Örtlichkeiten Speisen oder Getränke zum Genuss an Ort und Stelle verabreicht;
+- a. \* wer gegen Entgelt vor Ort zubereitete oder angelieferte Speisen oder Getränke zum Genuss an Ort und Stelle anbietet;
 - b. wer den Kleinhandel mit gebrannten Wassern betreibt.
 
 <sup>2</sup> Die Erteilung der Bewilligung kann mit Bedingungen und Auflagen verbunden und befristet werden.
@@ -88,7 +90,7 @@ beschliesst:
 
 ###### Art. 10 b. Betriebliche Voraussetzungen
 
-<sup>1</sup> Die Räume, Flächen und Einrichtungen müssen für die Bedürfnisse der Gäste und Angestellten zweckmässig und in Bezug auf die Auswirkungen auf die Nachbarschaft zumutbar angeordnet und erstellt werden. Insbesondere müssen sie hygienisch einwandfrei, betriebssicher und leicht kontrollierbar sein sowie den feuer- und lebensmittelpolizeilichen Vorschriften entsprechen.
+<sup>1</sup> Die Räume, Flächen und Einrichtungen müssen für die Bedürfnisse der Gäste und Angestellten zweckmässig und in Bezug auf die Auswirkungen auf die Nachbarschaft zumutbar angeordnet und erstellt werden. Insbesondere müssen sie hygienisch einwandfrei und betriebssicher sein sowie den feuer- und lebensmittelpolizeilichen Vorschriften entsprechen. \*
 
 <sup>2</sup> Der Kantonsrat regelt die betrieblichen Voraussetzungen, denen Räume und Einrichtungen von Gastwirtschaftsbetrieben entsprechen müssen, im Einzelnen durch Verordnung.
 
@@ -108,7 +110,7 @@ beschliesst:
 
 ###### Art. 13 Örtliche Geltung
 
-<sup>1</sup> Die Bewilligung wird für einen bestimmten Betrieb ausgestellt. Sie gilt nur für die genehmigten Räumlichkeiten und Flächen.
+<sup>1</sup> Die Bewilligung wird für einen bestimmten Betrieb ausgestellt. Einem Betrieb können auch mehrere Nebenbetriebe in derselben Einwohnergemeinde unterstellt sein, wenn sie der gleichen Gesamtleitung unterstehen. \*
 
 ## 2.2. Betriebsführung
 
@@ -130,15 +132,11 @@ beschliesst:
 
 <sup>1</sup> Alkoholführende Gastwirtschaften haben eine Auswahl alkoholfreier Getränke preisgünstiger anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge.
 
-###### Art. 17 Bewirtung von Jugendlichen und Kindern
+###### Art. 17 \* …
 
-<sup>1</sup> Jugendliche unter 16 Jahren, die nicht von Eltern oder deren Vertretern begleitet sind, dürfen sich nach 22.00 Uhr nicht mehr in den Gastwirtschaften aufhalten.
+###### Art. 18 Alkohol- und Tabakabgabeverbot \*
 
-<sup>2</sup> Kinder unter zwölf Jahren dürfen sich nur in Begleitung von Erwachsenen oder mit Bewilligung der Eltern in Gastwirtschaften aufhalten.
-
-###### Art. 18 Alkoholabgabeverbot
-
-<sup>1</sup> Die Abgabe von nicht gebrannten alkoholhaltigen Getränken an Jugendliche unter 16 Jahren ist verboten[^2].
+<sup>1</sup> Der Verkauf und die Abgabe von alkoholischen Getränken, Tabakprodukten und Spirituosen an Kinder und Jugendliche richtet sich nach dem Gesundheitsgesetz[^2]. \*
 
 <sup>2</sup> Die Abgabe von gebrannten Wassern an Kinder und Jugendliche richtet sich nach dem Bundesrecht[^3].
 
@@ -186,7 +184,7 @@ beschliesst:
 
 - a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern ohne Bewilligung ausübt;
 - b. wer als verantwortliche Person die mit der Bewilligung verbundenen Pflichten oder die gesetzlichen Anforderungen an die Betriebsführung verletzt;
-- c. wer als Gast den Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet.
+- c. \* …
 
 <sup>2</sup> Verwaltungsmassnahmen können unabhängig vom Ausgang eines Strafverfahrens angeordnet werden.
 
@@ -195,6 +193,10 @@ beschliesst:
 ###### Art. 26 Anpassung bisheriger Patente und Bewilligungen
 
 <sup>1</sup> Bisherige Patente und Bewilligungen werden durch Bewilligungen nach neuem Recht ersetzt.
+
+###### Art. 26a \* Übergangsbestimmung zum Nachtrag vom 29. Juni 2018
+
+<sup>1</sup> Bisherige Bewilligungen behalten ihre Gültigkeit.
 
 ###### Art. 27 Anwendbares Recht
 
@@ -216,9 +218,14 @@ beschliesst:
 
 Ursprüngliche Fundstelle: OGS 1997, 84
 
-geändert durch
+geändert durch:
 
-- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61, OGS 2006, 91)
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61, OGS 2006, 91),
+- Nachtrag vom 29. Juni 2018 (OGS 2018, 25), Botschaft und Vorlage des Regierungsrats vom 13. März 2018, Kantonsratssitzungen vom 25. Mai und 29. Juni 2018 (22.18.03), in Kraft seit 1. September 2018 (OGS 2018, 27)
+
+Aufgehobene Erlasse:
+
+Regierungsratsbeschluss über bauliche Richtlinien für Gastwirtschaftsbetriebe vom 23. Dezember 1980 (OGS 1980, 68, OGS 2018, 25)
 
 OGS 1997, 84
 
@@ -228,16 +235,36 @@ OGS 1997, 84
 |---|---|---|---|---|
 | 08.06.1997 | 01.11.1997 | Erlass | Erstfassung | OGS 1997, 84 |
 | 14.10.2005 | 01.01.2007 | Art. 25 Abs. 1 | geändert | OGS 2005, 61 |
+| 29.06.2018 | 01.09.2018 | Art. 3 Abs. 1 | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 6 Abs. 2 | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 7 Abs. 1, a. | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 10 Abs. 1 | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 13 Abs. 1 | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 17 | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 18 | Titel geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 18 Abs. 1 | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 25 Abs. 1, c. | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 26a | eingefügt | OGS 2018, 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.06.1997 | 01.11.1997 | Erstfassung | OGS 1997, 84 |
+| Art. 3 Abs. 1 | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 6 Abs. 2 | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 7 Abs. 1, a. | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 10 Abs. 1 | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 13 Abs. 1 | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 17 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 18 | 29.06.2018 | 01.09.2018 | Titel geändert | OGS 2018, 25 |
+| Art. 18 Abs. 1 | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
 | Art. 25 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 25 Abs. 1, c. | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 26a | 29.06.2018 | 01.09.2018 | eingefügt | OGS 2018, 25 |
 
 [^1]: GDB 101.0
-[^2]: Art. 68 Abs. 3 Gesundheitsgesetz (GDB 810.1)
+[^2]: Art. 68 Gesundheitsgesetz (GDB 810.1)
 [^3]: Art. 41 Abs. 1 Bst. i des Bundesgesetzes über die gebrannten Wasser (SR 680)
 [^4]: Art. 41a des Bundesgesetzes über die gebrannten Wasser (SR 680)
 [^5]: OGS 1973, 16, OGS 1976, 39, und OGS 1986, 119
