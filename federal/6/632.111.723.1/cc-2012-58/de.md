@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180701-de-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Juli 2018)
+vom 9. Januar 2012 (Stand am 1. September 2018)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -131,8 +131,11 @@ Preisunterschied
 Schweiz – EU
 Fr./100 kg
 
-Kürzungs- Preisunterschied
-faktor in % nach Kürzung
+Kürzungsfaktor
+in %
+
+Preisunterschied
+nach Kürzung
 
 Maximaler PreisMassgebender Preisunterunterschied gemäss schied Schweiz – EU
 Prot. Nr. 26
@@ -142,27 +145,27 @@ MMP
 VMP
 BUT
 
-240.75
-283.00
-364.15
+223.15
+273.95
+378.55
 
-20
-20
-20
+60
+60
+60
+
+89.26
+109.58
+151.42
 
 198.80
 226.55
 368.20
 
-192.60
-226.40
-291.35
-
  
 
-192.60
-226.40
-291.35
+89.25
+109.60
+151.40
 
 2.2 Ausfuhren in andere Länder
 Kurzbezeichnung
@@ -172,6 +175,7 @@ VMP
 BUT
 
 4
+
 5
 6
 
@@ -185,13 +189,13 @@ Fr./100 kg
 Kürzungs- Preisunterschied
 faktor in % nach Kürzung
 
-232.50
-285.60
-503.15
+225.70
+294.00
+519.15
 
-20
-20
-20
+60
+60
+60
 
 Massgebender Preisunterschied Schweiz –
 andere Länder
@@ -200,15 +204,16 @@ andere Länder
 
 Fr./100 kg cWelt
 
-186.00
-228.50
-402.55
+90.28
+117.60
+207.66
 
-186.00
-228.50
-402.55
+90.30
+117.60
+207.65
 
-Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 17. Juli 2018, in Kraft seit 1. Juli 2018 (AS 2018 2969).
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 24. Sept. 2018, in Kraft seit 1. Sept. 2018
+(AS 2018 3371).
 SR 632.10 Anhang
 Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
 vom 22. Juli 1972 (SR 0.632.401.2).
@@ -246,11 +251,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-332.50
+172.30
 
 =
 
-559.80
+259.20
 
 3.2 Ausfuhren in andere Länder, unter Vorbehalt von Artikel 2 Absatz 2
 Ansatz in
@@ -279,11 +284,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-359.40
+200.40
 
 =
 
-540.20
+262.00
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -314,11 +319,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-348.70
+181.60
 
 =
 
-543.00
+249.50
 
 3
 
@@ -331,6 +336,7 @@ Ansatz in
 Fr. je 100 kg
 
 Ansatz Milchfett Welt =
+
 Ansatz Milchprotein Welt =
 
 BUT
@@ -350,11 +356,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-485.90
+250.70
 
 =
 
-408.60
+209.70
 
 5. Abweichend von den Ziffern 3 und 4 gelten für die nachstehend genannten
 Milchgrundstoffe folgende Ansatz-Kürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist:
@@ -381,10 +387,10 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-39 %
+34 %
 15 %
 
-33 %
+40 %
 15 %
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -424,24 +430,24 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-45.65a
-45.65a
-45.65a
-45.65a
-45.65a
-45.65a
-45.65a
-45.65a
+44.10a
+44.10a
+44.10a
+44.10a
+44.10a
+44.10a
+44.10a
+44.10a
 25.90c
 
-43.00b
-43.00b
-43.00b
-43.00b
-43.00b
-43.00b
-43.00b
-43.00b
+43.60b
+43.60b
+43.60b
+43.60b
+43.60b
+43.60b
+43.60b
+43.60b
 25.90c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
