@@ -4,199 +4,110 @@ sr: "416.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/104"
 title: "Verordnung vom 30. Januar 2013 über Stipendien für ausländische Studierende und Kunstschaffende in der Schweiz"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-104-20130301-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20180901/de/xml/fedlex-data-admin-ch-eli-cc-2013-104-20180901-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über Stipendien für ausländische Studierende
-und Kunstschaffende in der Schweiz
-
 416.21
 
-vom 30. Januar 2013 (Stand am 1. März 2013)
+Verordnung<br>über Stipendien für ausländische Studierende <br>und Kunstschaffende in der Schweiz
+
+vom 30. Januar 2013 (Stand am 1. September 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 10 des Bundesgesetzes vom 19. Juni 19871 über Stipendien
-an ausländische Studierende und Kunstschaffende in der Schweiz,
+
+gestützt auf Artikel 10 des Bundesgesetzes vom 19. Juni 1987[^1] über Stipendien <br>an ausländische Studierende und Kunstschaffende in der Schweiz,
+
 verordnet:
-Art. 1
 
-Höchstzahl der Stipendien
+###### Art. 1 Höchstzahl der Stipendien
 
-Die Eidgenössische Stipendienkommission für ausländische Studierende (Kommission) beantragt dem Eidgenössischen Departement für Wirtschaft, Bildung und
-Forschung (WBF) jedes Jahr, wie viele Stipendien maximal verlängert und wie viele
-maximal neu zugesprochen werden können; sie berücksichtigt dabei die verfügbaren
-Kredite.
-Art. 2
+Die Eidgenössische Stipendienkommission für ausländische Studierende (Kommission) beantragt dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) jedes Jahr, wie viele Stipendien maximal verlängert und wie viele maximal neu zugesprochen werden können; sie berücksichtigt dabei die verfügbaren Kredite.
 
-Stipendienangebot
+###### Art. 2 Stipendienangebot
 
-1 Das
+<sup>1</sup> Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI) beantragt nach Anhörung der zuständigen Dienststellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) dem WBF jährlich, welchen Ländern welches Stipendienangebot unterbreitet werden soll.
 
-Staatssekretariat für Bildung, Forschung und Innovation (SBFI) beantragt
-nach Anhörung der zuständigen Dienststellen des Eidgenössischen Departements für
-auswärtige Angelegenheiten (EDA) dem WBF jährlich, welchen Ländern welches
-Stipendienangebot unterbreitet werden soll.
+<sup>2</sup> Das WBF entscheidet nach Anhörung der Kommission über das jährliche Stipendienangebot an die einzelnen Länder.
 
-2 Das WBF entscheidet nach Anhörung der Kommission über das jährliche Stipen-
+<sup>3</sup> Die Länderliste unterscheidet zwischen Industrie- und Entwicklungsländern und enthält die Zahl der Stipendien, die pro Land oder Ländergruppe zur Verfügung stehen. Das Kontingent der Kunststipendien ist dabei separat aufzuführen.
 
-dienangebot an die einzelnen Länder.
-3 Die Länderliste unterscheidet zwischen Industrie- und Entwicklungsländern und
+<sup>4</sup> Das EDA informiert die berücksichtigten Länder über das Stipendienangebot.
 
-enthält die Zahl der Stipendien, die pro Land oder Ländergruppe zur Verfügung
-stehen. Das Kontingent der Kunststipendien ist dabei separat aufzuführen.
-4 Das EDA informiert die berücksichtigten Länder über das Stipendienangebot.
+###### Art. 3 Stipendienarten
 
-Art. 3
+<sup>1</sup> Die Stipendien werden als universitäre Forschungsstipendien oder als Kunststipendien ausgerichtet.
 
-Stipendienarten
+<sup>2</sup>
 
-1 Die Stipendien werden als universitäre Forschungsstipendien oder als Kunststipen-
+Universitäre Forschungsstipendien werden ausgerichtet:
 
-dien ausgerichtet.
+- a.
+  für die Vorbereitung eines Doktorats an:
+  - 1. Doktorandinnen und Doktoranden in der Schweiz,
+  - 2. Doktorandinnen und Doktoranden im Ausland, die für ihr Doktorat einen Forschungsaufenthalt in der Schweiz absolvieren; oder
+- b. für postdoktorale Forschungsarbeiten.
 
-AS 2013 549
-1
-SR 416.2
+<sup>3</sup> Die Kunststipendien werden ausgerichtet für Kunststudien an einer Fachhochschule.
 
-1
+###### Art. 4 Neue Stipendien
 
-416.21
+Die neuen universitären Forschungsstipendien sind so zu verteilen, dass ungefähr gleich viele für Industrie- wie für Entwicklungsländer zur Verfügung stehen.
 
-Ausbildungsbeihilfen
+###### Art. 5 Stipendienverlängerungen
 
-2 Universitäre Forschungsstipendien werden ausgerichtet:
+<sup>1</sup>
 
-a.
+Einmal zugesprochene Stipendien können verlängert werden. Die Verlängerung beträgt:
 
-für die Vorbereitung eines Doktorats an:
-1. Doktorandinnen und Doktoranden in der Schweiz,
-2. Doktorandinnen und Doktoranden im Ausland, die für ihr Doktorat
-einen Forschungsaufenthalt in der Schweiz absolvieren; oder
+- a. für universitäre Forschungsstipendien für Doktorandinnen und Doktoranden in der Schweiz: höchstens drei Jahre;
+- b. für universitäre Forschungsstipendien für Postdoktorandinnen und Postdoktoranden: höchstens sechs Monate;
+- c. für Kunststipendien: höchstens neun Monate.
 
-b.
+<sup>2</sup> Verlängerung und Dauer der Verlängerung werden aufgrund der akademischen Leistungen der Stipendiatin oder des Stipendiaten und der Meinung der verantwortlichen Professorin oder des verantwortlichen Professors beschlossen.
 
-für postdoktorale Forschungsarbeiten.
+###### Art. 6 Prüfung der Gesuche
 
-3 Die
+<sup>1</sup> Die Kommission prüft Gesuche um Gewährung oder Verlängerung von Stipendien und von Zulagen nach Artikel 8. Gesuche um Gewährung oder Verlängerung von Kunststipendien prüft sie nach Anhörung des Bundesamts für Kultur.
 
-Kunststipendien werden ausgerichtet für Kunststudien an einer Fachhochschule.
-Art. 4
+<sup>2</sup> Sie unterbreitet ihre Anträge dem WBF.
 
-Neue Stipendien
-
-Die neuen universitären Forschungsstipendien sind so zu verteilen, dass ungefähr
-gleich viele für Industrie- wie für Entwicklungsländer zur Verfügung stehen.
-Art. 5
-
-Stipendienverlängerungen
-
-1 Einmal zugesprochene Stipendien können verlängert werden. Die Verlängerung
-
-beträgt:
-a.
-
-für universitäre Forschungsstipendien für Doktorandinnen und Doktoranden
-in der Schweiz: höchstens drei Jahre;
-
-b.
-
-für universitäre Forschungsstipendien für Postdoktorandinnen und Postdoktoranden: höchstens sechs Monate;
-
-c.
-
-für Kunststipendien: höchstens neun Monate.
-
-2 Verlängerung und Dauer der Verlängerung werden aufgrund der akademischen
-
-Leistungen der Stipendiatin oder des Stipendiaten und der Meinung der verantwortlichen Professorin oder des verantwortlichen Professors beschlossen.
-Art. 6
-
-Prüfung der Gesuche
-
-1 Die Kommission prüft Gesuche um Gewährung oder Verlängerung von Stipendien
-
-und von Zulagen nach Artikel 8. Gesuche um Gewährung oder Verlängerung von
-Kunststipendien prüft sie nach Anhörung des Bundesamts für Kultur.
-2 Sie unterbreitet ihre Anträge dem WBF.
-
-Art. 7
-
-Höhe der Stipendien
+###### Art. 7 Höhe der Stipendien
 
 Die monatlichen Grundbeträge der Stipendien belaufen sich auf:
 
-2
+- a. 1920 Franken für Personen, die ein Doktorat in der Schweiz vorbereiten (Art. 3 Abs. 2 Bst. a Ziff. 1) oder ein Forschungspraktikum in der Schweiz absolvieren (Art. 3 Abs. 2 Bst. a Ziff. 2);
+- b. 3500 Franken für Personen, die über ein Doktorat verfügen (Art. 3 Abs. 2 Bst. b);
+- c. 1920 Franken für Kunstschaffende (Art. 3 Abs. 3).
 
-a.
+###### Art. 8 Art und Höhe der Zulagen
 
-1920 Franken für Personen, die ein Doktorat in der Schweiz vorbereiten
-(Art. 3 Abs. 2 Bst. a Ziff. 1) oder ein Forschungspraktikum in der Schweiz
-absolvieren (Art. 3 Abs. 2 Bst. a Ziff. 2);
+<sup>1</sup>
 
-b.
+Das WBF gewährt den Stipendiatinnen und Stipendiaten folgende Zulagen:
 
-3500 Franken für Personen, die über ein Doktorat verfügen (Art. 3 Abs. 2
-Bst. b);
+- a. einen einmaligen Beitrag von 300 Franken an die Wohnkosten;
+- b. die Prämien für die Kranken- und die Unfallversicherung für Stipendiatinnen und Stipendiaten aus Ländern ausserhalb der EU und der EFTA.
 
-c.
+<sup>2</sup> Es kann auf begründetes Gesuch hin weitere Zulagen für ausserordentliche Kosten gewähren, namentlich Kosten für den endgültigen Rückflug von Stipendiatinnen und Stipendiaten in ihr Herkunftsland. Für Forschungsreisen der Stipendiatinnen und Stipendiaten werden keine Zulagen gewährt.[^2]
 
-1920 Franken für Kunstschaffende (Art. 3 Abs. 3).
+<sup>3</sup> Die Zulagen nach Absatz 2 werden in Abhängigkeit von der wirtschaftlichen Lage der Stipendiatin oder des Stipendiaten gewährt.
 
-Stipendien für ausländische Studierende und Kunstschaffende in der Schweiz.
+<sup>4</sup> Das WBF regelt die Einzelheiten der Bemessung der Zulagen in einer Verordnung.
 
-Art. 8
+###### Art. 9 Beiträge an die Betreuungsstellen der Hochschulen
 
-416.21
+Das WBF unterstützt die Stellen der Hochschulen, die Stipendiatinnen und Stipendiaten betreuen, mit einem Beitrag von 650 Franken pro Stipendiatin oder Stipendiat und akademisches Jahr.
 
-Art und Höhe der Zulagen
+###### Art. 10 Aufhebung bisherigen Rechts
 
-1 Das WBF gewährt den Stipendiatinnen und Stipendiaten folgende Zulagen:
+Die Verordnung vom 14. Dezember 1987[^3] über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz wird aufgehoben.
 
-a.
-
-einen einmaligen Beitrag von 300 Franken an die Wohnkosten;
-
-b.
-
-die Prämien für die Kranken- und die Unfallversicherung für Stipendiatinnen
-und Stipendiaten aus Ländern ausserhalb der EU und der EFTA.
-
-2 Es kann auf begründetes Gesuch hin weitere Zulagen für ausserordentliche Kosten
-
-gewähren, namentlich Kosten für Forschungsreisen von Stipendiatinnen und Stipendiaten, die ein Doktorat in der Schweiz vorbereiten.
-3 Die Zulagen nach Absatz 2 werden in Abhängigkeit von der wirtschaftlichen Lage
-
-der Stipendiatin oder des Stipendiaten gewährt.
-4 Das WBF regelt die Einzelheiten der Bemessung der Zulagen in einer Verordnung.
-
-Art. 9
-
-Beiträge an die Betreuungsstellen der Hochschulen
-
-Das WBF unterstützt die Stellen der Hochschulen, die Stipendiatinnen und Stipendiaten betreuen, mit einem Beitrag von 650 Franken pro Stipendiatin oder Stipendiat
-und akademisches Jahr.
-Art. 10
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 14. Dezember 19872 über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz wird aufgehoben.
-Art. 11
-
-Inkrafttreten
+###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2013 in Kraft.
 
-2
-
-[AS 1988 165, 2007 2413]
-
-3
-
-416.21
-
-4
-
-Ausbildungsbeihilfen
+[^1]: SR 416.2
+[^2]: Fassung gemäss Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Sept. 2018 (AS 2018 2543).
+[^3]: [AS 1988 165, 2007 2413]
