@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordinanza del 3 dicembre 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza FINMA sull'infrastruttura finanziaria, OInFi-FINMA)"
 short: "OInFi-FINMA"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-it-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20180901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20180901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dell’Autorità federale di vigilanza sui mercati finanziari sulle
 infrastrutture del mercato finanziario e il comportamento sul mercato
 nel commercio di valori mobiliari e derivati
 (Ordinanza FINMA sull’infrastruttura finanziaria, OInFi-FINMA)
-del 3 dicembre 2015 (Stato 1° marzo 2017)
+del 3 dicembre 2015 (Stato 1° settembre 2018)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visto l’articolo 15 capoverso 3 della legge federale del 24 marzo 19951 sulle borse
@@ -1416,21 +1416,224 @@ Introdotto dal n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar
 
 Infrastrutture finanziarie
 
-Allegato 1
+Allegato 117
 (art. 6 cpv. 1)
 
 Categorie di derivati soggetti a compensazione per il tramite
-di una controparte centrale17
+di una controparte centrale
+I. Derivati OTC su tassi d’interesse
+Tipo
+
+Tasso d’interesse di
+riferimento
+
+1. Base Swap
+
+EURIBOR EUR
+
+28D-50Y Valuta unica No
+
+2. Base Swap
+
+LIBOR
+
+GBP
+
+28D-50Y Valuta unica No
+
+3. Base Swap
+
+LIBOR
+
+JPY
+
+28D-30Y Valuta unica No
+
+4. Base Swap
+
+LIBOR
+
+USD
+
+28D-50Y Valuta unica No
+
+5. Fixed-to-Float
+
+EURIBOR EUR
+
+28D-50Y Valuta unica No
+
+6. Fixed-to-Float
+
+LIBOR
+
+GBP
+
+28D-50Y Valuta unica No
+
+7. Fixed-to-Float
+
+LIBOR
+
+JPY
+
+28D-30Y Valuta unica No
+
+8. Fixed-to-Float
+
+LIBOR
+
+USD
+
+28D-50Y Valuta unica No
+
+9. Forward Rate
+Agreement
+10. Forward Rate
+Agreement
+11. Forward Rate
+Agreement
+12. Overnight Index
+Swap
+13. Overnight Index
+Swap
+14. Overnight Index
+Swap
+
+EURIBOR EUR
+
+3D-3Y
+
+Valuta unica No
+
+LIBOR
+
+GBP
+
+3D-3Y
+
+Valuta unica No
+
+LIBOR
+
+USD
+
+3D-3Y
+
+Valuta unica No
+
+EONIA
+
+EUR
+
+7D-3Y
+
+Valuta unica No
+
+FedFunds
+
+USD
+
+7D-3Y
+
+Valuta unica No
+
+SONIA
+
+GBP
+
+7D-3Y
+
+Valuta unica No
 
 17
 
 22
 
-Attualmente non è ancora stata stabilita alcuna categoria di derivati soggetti a compensazione per il tramite di una controparte centrale.
+Valuta di
+regolamento
+
+Scadenza
+
+Tipo di valuta
+di regolamento
+
+Opzione Tipo di valore
+nominale
+
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+Costante o
+variabile
+
+Nuovo testo giusta il n. I dell’O della FINMA del 3 mag. 2018, in vigore dal 1° set. 2018
+(RU 2018 2387).
+
+958.111
 
 O FINMA sull’infrastruttura finanziaria
 
+II. Derivati OTC su crediti
+Tipo
+
+Sottotipo
+
+Zona
+Indice di riferimento
+geografica
+
+1. CDS su indici Indice senza Europa
+tranche
+2. CDS su indici Indice senza Europa
+tranche
+
+Valuta di
+Serie
+regolamento
+
+iTraxx Europe Main EUR
+iTraxx Europe
+Crossover
+
+EUR
+
+Scadenza
+
+A partire 5Y
+da 17
+A partire 5Y
+da 17
+
+23
+
 958.111
+
+Infrastrutture finanziarie
+
 Allegato 2
 (art. 49)
 
@@ -1444,13 +1647,7 @@ I seguenti atti normativi sono modificati come segue:
 18
 19
 
-[RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
-Le mod. possono essere consultate alla RU 2015 5509.
-
-23
-
-958.111
-
 24
 
-Infrastrutture finanziarie
+[RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
+Le mod. possono essere consultate alla RU 2015 5509.

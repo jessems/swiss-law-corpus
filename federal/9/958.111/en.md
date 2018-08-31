@@ -4,8 +4,8 @@ sr: "958.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Verordnung vom 3. Dezember 2015 der Eidgenössischen Finanzmarktaufsicht über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)"
 lang: "en"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-en-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20180901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20180901-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ of the Swiss Financial Market Supervisory Authority
 on Financial Market Infrastructures and Market Conduct
 in Securities and Derivatives Trading
 (FINMA Financial Market Infrastructure Ordinance, FMIO-FINMA)
-of 3 December 2015 (Status as of 1 March 2017)
+of 3 December 2015 (Status as of 1 September 2018)
 
 The Swiss Financial Market Supervisory Authority (FINMA),
 based on Article 15 paragraph 3 of the Stock Exchange Act of 24 March 19951
@@ -214,7 +214,6 @@ paragraph 2 FMIO must be reported at the trading venue where the underlying is
 admitted for trading. If the derivative has a number of securities as underlyings, the
 report may be provided to the trading venue where one of the underlyings is admitted for trading.
 4 Trading venues have a dedicated office (disclosure office) in their organisation for
-
 receiving and processing reports.
 5 The disclosure office has regulations. It may request adequate compensation for
 
@@ -289,6 +288,7 @@ consideration the criteria under Article 6 paragraph 2 and international standar
 when determining its clearing duty.
 
 2 If the central counterparty clears additional derivatives categories subsequently to
+
 obtaining a licence or recognition, it shall inform FINMA accordingly.
 3 It must deliver all information to FINMA required to determine the derivatives
 
@@ -306,9 +306,8 @@ Correspondence
 
 shareholdings and takeovers are admitted through correspondence outside the scope
 of administrative proceedings and recognised for the purpose of adhering to deadlines.
-2 Recommendations
 
-by the disclosure offices are normally made to the parties,
+2 Recommendations by the disclosure offices are normally made to the parties,
 applicants and FINMA by fax or e-mail.
 
 4
@@ -317,10 +316,11 @@ FINMA Financial Market Infrastructures Ordinance
 
 958.111
 
-3 The ordinance of 18 June 20107 governing electronic transmission within the
+3 The
+
+ordinance of 18 June 20107 governing electronic transmission within the
 administrative process applies to electronic submissions as part of the administrative
 process. Submissions to the Takeover Board may also be made by fax.
-
 Art. 9
 
 Determination of deadlines
@@ -329,6 +329,7 @@ Determination of deadlines
 1 Any time frame calculated by trading days starts on the first trading day following
 
 the trigger event.
+
 2 Any time frame calculated by weeks ends in the last week on the same day as the
 
 day on which the trigger event took place. If this day is not a trading day, the deadline is on the next trading day.
@@ -337,6 +338,7 @@ day on which the trigger event took place. If this day is not a trading day, the
 the date on which the trigger event took place. If this date does not fall during that
 month, the deadline ends on the last day of the last month; if the day is not a trading
 day, the deadline ends on the next trading day.
+
 4 Trading days are those days on which the relevant stock exchange in Switzerland
 
 is open for trading according to its trading calendar.
@@ -416,6 +418,7 @@ Trading in concert or as an organised group
 1 Any party whose conduct regarding the acquisition or sale of shareholdings or
 
 exercising of voting rights with third parties by contract or other organised procedure or by law, is acting in concert or as an organised group.
+
 2 Purchasing and selling between persons who are connected with each other and
 
 have reported their full shareholding, are exempt from the notification duty.
@@ -431,11 +434,13 @@ Emergence of the notification duty
 
 tion of the claim to acquire or sell equity securities (binding transaction), irrespective of whether this claim is conditional. The indication of an intended purchase or
 sale does not entail any notification requirement, provided there are no legal obligations involved.
+
 2 The occurrence of a reporting obligation at the time of the binding transaction
 
 under paragraph 1 and the associated loss of beneficial owner status and voting
 entitlement, do not entail a separate reporting obligation under Article 120 paragraph
 3 FMIA either for the buyer or seller.
+
 3 There is a reporting obligation incumbent on companies with a registered office in
 
 Switzerland including a notice in the Swiss Official Gazette of Commerce on reaching, exceeding or falling short of a threshold following an increase, decrease or
@@ -522,8 +527,8 @@ Other facts requiring notification
 (Art. 120 paras. 1 and 4, 123 para. 1 FMIA)
 
 1 A reporting requirement applies in particular when one of the thresholds under
-
 Article 120 paragraph 1 FMIA is achieved, exceeded or undershot:
+
 a.
 
 due to an increase, decrease or restructuring of share capital;
@@ -559,6 +564,7 @@ Securities lending and similar transactions
 1 Lending transactions and similar transactions, particularly the sale of repo transac-
 
 tions or security transfers including transfer of ownership must be reported.
+
 2 The reporting obligation is only incumbent on the contracting party acquiring
 
 temporary ownership of the securities through such transactions:
@@ -578,6 +584,7 @@ for security transfers: the acquirer of the security.
 
 again subject to a notification duty on reaching or falling below a threshold under
 Article 120 paragraph 1 FMIA.
+
 4 Lending and repo transactions do not need to be reported if they are processed in
 
 standard format via trading platforms for liquidity management.
@@ -627,7 +634,6 @@ Each sub-fund of an open-ended collective capital investment with subfunds quali
 meaning of paragraph 1.
 
 3 For foreign collective capital investment schemes not approved for sale which do
-
 not depend on a group, the reporting requirements in Article 120 paragraph 1 FMIA
 are to be met by the fund management company or company. Paragraph 2 applies to
 fulfilling the reporting requirement.
@@ -635,6 +641,7 @@ fulfilling the reporting requirement.
 
 depend on a group, the reporting requirements in Article 120 paragraph 1 FMIA are
 met by the group.
+
 5 The independence of the fund management company or company is contingent on
 
 the following:
@@ -682,8 +689,11 @@ an explanation as to how the independence requirements in paragraphs 3 and
 5 are fulfilled and maintained.
 
 7 The group must provide the relevant disclosure office with details of every change
+
 to the list under paragraph 6 letter a.
+
 8 For those cases under paragraph 3, the relevant disclosure office may request
+
 further documentation supporting the fulfilment and maintenance of the independence conditions at any time.
 9 Details of the investor's identity are not required.
 
@@ -754,14 +764,14 @@ FINMA Financial Market Infrastructures Ordinance
 
 c.
 
-Persons under Article 134 paragraph 1 FMIA holding at least 3% of voting
+persons under Article 134 paragraph 1 FMIA holding at least 3% of voting
 rights directly, indirectly or in concert with third parties, whether exercisable
 or not, in the target company or, if applicable, in another company whose
 equity securities are being offered in exchange;
 
 d.
 
-Persons named by the Takeover Board in accordance with Article 134 paragraph 3 FMIA.
+persons named by the Takeover Board in accordance with Article 134 paragraph 3 FMIA.
 
 2 Cases requiring notification which occurred during the takeover process must be
 
@@ -770,6 +780,7 @@ this Ordinance.
 3 Paragraphs 1 and 2 are not relevant to the repurchase of proprietary equity securi-
 
 ties.
+
 Art. 21
 
 Preliminary ruling
@@ -780,7 +791,6 @@ Preliminary ruling
 reporting requirement must be submitted to the relevant disclosure office prior to
 performance of the transaction.
 2 The disclosure office may intervene in requests for concluded transactions as an
-
 exception.
 
 Section 2
@@ -796,7 +806,7 @@ Contents of the notification
 
 a.
 
-The share of voting rights, type and number of all equity securities held by
+the share of voting rights, type and number of all equity securities held by
 the persons involved or equity derivatives under Article 15 and the associated voting rights. If the share falls below the 3% threshold, the notification to
 that effect may be given without specifying the actual voting share;
 
@@ -836,6 +846,7 @@ last name, first name and place of residence or company and registered office of
 2 The information in paragraph 1 is to be given with the details below in the follow-
 
 ing instances:
+
 a.15 in the cases outlined in Article 120 paragraph 3 FMIA:
 1. the proportion of voting rights vested in the notification regarding the
 person with full discretionary powers over the exercise of the voting
@@ -913,6 +924,7 @@ disclosure office shall supply the requisite forms.
 2 In the event of acquisition through inheritance, the period under paragraph 1 is
 
 twenty trading days.
+
 3 The company must disclose the notification within two trading days of receiving it.
 4 For transactions in proprietary securities, the company must provide notification to
 
@@ -959,6 +971,7 @@ Financial market infrastructures
 2 Requests to this effect must be made to the relevant disclosure office prior to the
 
 transaction in question.
+
 3 Requests for completed transactions shall only be granted by the relevant disclo-
 
 sure office as an exception and in extraordinary circumstances.
@@ -976,6 +989,7 @@ Disclosure office
 
 of notification and disclosure. The disclosure office also processes requests for a
 preliminary ruling (Art. 21) and for exceptions and easing provisions (Art. 26).
+
 2 If the establishment of such an office proves excessive, this role may be transferred
 
 to another stock exchange; the regulations governing the cooperation must be submitted to FINMA for approval.
@@ -983,6 +997,7 @@ to another stock exchange; the regulations governing the cooperation must be sub
 
 announcements and regulations and publish information required to fulfil their
 business purpose in an appropriate format. As a rule, recommendations are published in anonymous form.
+
 4 The disclosure offices may request adequate compensation for any duties commis-
 
 sioned by FINMA and for processing requests. The prices must be provided to
@@ -997,12 +1012,15 @@ Procedure
 (Art. 26) must contain a statement of the facts, an application and justification. The
 statement of the facts must be accompanied by the appropriate documentation and
 include all the details outlined under Article 22.
+
 2 The disclosure office issues recommendations for applicants; these must be justi-
 
 fied and communicated to FINMA.
+
 3 The disclosure office may issue its recommendations to the company. Fundamental
 
 interests of the applicant, i.e. business secrets are reserved.
+
 4 FINMA issues a decision, when:
 
 a.
@@ -1030,6 +1048,7 @@ FINMA Financial Market Infrastructures Ordinance
 6 A rejected recommendation must be justified by the applicant in a submission to
 
 FINMA within five trading days. FINMA may extend this deadline on request.
+
 7 For those cases under paragraph 4, FINMA shall immediately initiate proceedings
 
 and inform the disclosure office and parties to that effect. It shall also instruct the
@@ -1087,6 +1106,7 @@ Calculation of the threshold
 1 The threshold is based on the total number of voting rights in accordance with the
 
 entry in the commercial register.
+
 15
 
 958.111
@@ -1109,6 +1129,7 @@ Definition of the duty to make an offer
 1 The duty to make an offer must be extended to all types of listed equity securities
 
 of the target company.
+
 2 It must also include new equity securities created through equity derivatives, if the
 
 associated rights are exercised prior to expiry of the extension under Article 130
@@ -1139,6 +1160,7 @@ Duty to make an offer and conditions
 1 The duty to make an offer cannot be attached to conditions unless there is good
 
 cause for doing so.
+
 2 Good cause applies in particular if:
 
 16
@@ -1251,10 +1273,10 @@ Stock exchange price
 
 equity security in the target company.
 2 The stock exchange price under Article 135 paragraph 2 letter a FMIA corresponds
-
 to the volume-weighted average price of the on-order-book trades of the last 60
 trading days prior to publication of the offer or the preliminary notification.
 3 It must be adjusted to negate the effects of significant price influences triggered by
+
 special events, such as dividend distribution or capital transactions, which it is
 subject to during this period. An audit firm as outlined under Article 128 paragraph
 1 FMIA must confirm the adequacy of the adjustment and show the calculation basis
@@ -1271,7 +1293,6 @@ Price of the previous acquisition
 (Art. 135 paras. 2-4 FMIA)
 
 1 The price of the previous acquisition under Article 135 paragraph 2 letter b FMIA
-
 corresponds to the highest price paid by the buyer for equity securities in the target
 company over the past 12 months prior to publication of the offer or prior notification.
 2 It must be defined separately for each type of equity security. The price of the most
@@ -1314,8 +1335,8 @@ Settlement of the offer price
 
 1 The offer price may be paid in cash or exchanged against securities.
 2 Settlement against securities is permitted provided full payment in cash is offered
-as an alternative.
 
+as an alternative.
 Art. 46
 
 Evaluation of securities
@@ -1338,7 +1359,6 @@ Stock Exchanges
 Art. 48
 (Arts. 122, 123 para. 1 FMIA; Art. 39 para. 1 FINMASA)
 1 FINMA, the Takeover Board and the stock exchange registration, disclosure and
-
 monitoring offices shall provide each other, either voluntarily or on request, with all
 information and relevant documentation required by these authorities and offices for
 performing their respective duties. In particular, they shall inform each other if they
@@ -1373,15 +1393,18 @@ Transitional provision on the disclosure of shareholdings
 
 which arose prior to the FMIA coming into force and which need to be disclosed
 due to that Act and this Ordinance must be reported by 31 March 2016.
+
 2 Situations requiring notification which arise after this Ordinance comes into force
 
 may initially be reported and published under the current law, including a notice to
 that effect, up to 31 March 2016. The notification under the new legal regime must
 be submitted to the relevant disclosure office and the company by 31 March 2016.
+
 3 If a disclosure office does not have an electronic publishing platform when this
 
 Ordinance enters into force, it has until 1 January 2017 to have such a platform
 available and in full operation.
+
 4 During the period until a functional electronic publishing platform becomes avail-
 
 able in accordance with paragraph 3, the company publishes its disclosure notifications in the Swiss Official Gazette of Commerce and in at least one of the prominent
@@ -1409,18 +1432,219 @@ This Ordinance comes into force on 1 January 2016.
 Inserted by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017
 (AS 2017 547).
 
+958.111
+
 FINMA Financial Market Infrastructures Ordinance
 
-958.111
-Annex 1
+Annex 117
 (Art. 6 para. 1)
 
-Settlement of Derivative Categories via a Central Counterparty17
+Clearing of Derivative Categories via a Central Counterparty
+I. OTC interest rate derivatives
+Type
+
+Reference
+interest rate
+
+1. Basis-Swap
+
+Term
+
+Form of
+settlement
+currency
+
+Option
+
+Form of nominal
+value
+
+EURIBOR EUR
+
+28T–50J
+
+no
+
+2. Basis-Swap
+
+LIBOR
+
+GBP
+
+28T–50J
+
+3. Basis-Swap
+
+LIBOR
+
+JPY
+
+28T–30J
+
+4. Basis-Swap
+
+LIBOR
+
+USD
+
+28T–50J
+
+5. Fixed-to-Float
+
+EURIBOR EUR
+
+28T–50J
+
+6. Fixed-to-Float
+
+LIBOR
+
+GBP
+
+28T–50J
+
+7. Fixed-to-Float
+
+LIBOR
+
+JPY
+
+28T–30J
+
+8. Fixed-to-Float
+
+LIBOR
+
+USD
+
+28T–50J
+
+9. Forward Rate
+Agreement
+10. Forward Rate
+Agreement
+11. Forward Rate
+Agreement
+12. Overnight Index
+Swap
+13. Overnight Index
+Swap
+14. Overnight Index
+Swap
+
+EURIBOR EUR
+
+3T–3J
+
+LIBOR
+
+GBP
+
+3T–3J
+
+LIBOR
+
+USD
+
+3T–3J
+
+EONIA
+
+EUR
+
+7T–3J
+
+FedFunds
+
+USD
+
+7T–3J
+
+SONIA
+
+GBP
+
+7T–3J
+
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+same
+currency
+
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
+constant or
+variable
 
 17
 
-No derivative categories that have to be settled via a central counterparty have been
-defined to date.
+Settlement
+currency
+
+no
+no
+no
+no
+no
+no
+no
+no
+no
+no
+no
+no
+no
+
+Amended by No 1 of the FINMA Ordinance of 3 May 2018, in force since 1 Sept. 2018
+(AS 2018 2387).
 
 21
 
@@ -1428,6 +1652,51 @@ defined to date.
 
 Financial market infrastructures
 
+II. OTC credit derivatives
+Type
+
+Subtype
+
+Region
+
+Reference index
+
+1. Index CDS
+
+Index, not
+tranched
+Index, not
+tranched
+
+Europe
+
+iTraxx Europe Main EUR
+
+From 17 5J
+
+Europe
+
+iTraxx Europe
+Crossover
+
+From 17 5J
+
+2. Index CDS
+
+22
+
+Settlement
+currency
+
+EUR
+
+Series
+
+Term
+
+FINMA Financial Market Infrastructures Ordinance
+
+958.111
 Annex 2
 (Art. 49)
 
@@ -1441,7 +1710,7 @@ The following legislative instruments are amended as follows:
 18
 19
 
-22
-
 [AS 2008 6521, 2011 6285, 2013 1117]
-The amendments can be viewed under AS 2015 5509.
+The amendments may be consulted under AS 2015 5509.
+
+23
