@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2017-08-14"
-source: "https://www.lexfind.ch/tolv/56839/fr"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/56841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ mars
 Règlement
 concernant les traitements de la fonction publique (RTFP)
 
-Etat en
-août 2017
+Etat au
+er
+1 septembre 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -238,6 +239,16 @@ D7
 ............................................
 ............................................
 
+Minimum
+Fr.
+154'944.–
+142'623.–
+133'831.–
+126'787.–
+123'258.–
+119'730.–
+116'196.–
+
 Maximum
 Fr.
 179'566.–
@@ -252,19 +263,6 @@ Art. 8a6) L'échelle des traitements des membres de direction des
 établissements d'enseignement public de la scolarité obligatoire créés par une
 ou plusieurs commune-s est fixée comme suit (base 2012):
 Classes de traitement
-
-b) changement de
-fonction
-
-Minimum
-Fr.
-154'944.–
-142'623.–
-133'831.–
-126'787.–
-123'258.–
-119'730.–
-116'196.–
 
 Minimum
 
@@ -286,27 +284,12 @@ P
 
 151'187.-
 
-Art. 9 1Le Conseil d'Etat prend, après consultation de l'autorité scolaire
-compétente, les mesures nécessaires pour atténuer la différence de traitement
-inhérente à la décision d'un membre de la direction d'un établissement
-d'enseignement public de reprendre, dans le canton, un poste d'enseignement
-après une période d'au moins douze années de service comme directeur-trice,
-directeur-trice adjoint-e ou sous-directeur-trice.
-2
-
-En règle générale le titulaire demeure au bénéfice de la moitié de la différence
-de traitement entre ses deux fonctions successives, proportionnellement à son
-taux d'activité.
-3
-
-L'autorité scolaire compétente peut également accorder à l'intéressé-e un
-allégement temporaire de sa charge pour favoriser sa reconversion
-professionnelle.
+Art. 97)
 Personnel
 enseignant
 a) échelle
 
-Art. 107) 1L’échelle des traitements des membres du personnel enseignant
+Art. 108) 1L’échelle des traitements des membres du personnel enseignant
 est fixée comme suit (base 2013):
 Classe de traitement
 M
@@ -319,8 +302,9 @@ G
 F
 E
 D
-6)
-7)
+C
+B
+A
 
 Minimum
 CHF
@@ -334,6 +318,9 @@ CHF
 84'787.30
 82'826.90
 80'866.50
+78'906.75
+76'946.35
+66'173.90
 
 Maximum
 CHF
@@ -347,23 +334,6 @@ CHF
 119'549.95
 116'786.15
 114'021.70
-er
-
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-
-3
-
-152.511.10
-C
-B
-A
-
-78'906.75
-76'946.35
-66'173.90
-
 111'257.90
 108'494.10
 93'304.90
@@ -373,6 +343,22 @@ A
 Pour chaque classe de traitement, la rémunération prévue est divisée en 26
 échelons dont la valeur est définie conformément à l’article 7 du présent
 règlement.
+
+6)
+7)
+8)
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+er
+Abrogé par A du 25 avril 2017 (FO 2017 N° 17) avec effet au 1 septembre 2018
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+
+3
+
+152.511.10
 b) enseignement à
 titre accessoire
 dans les
@@ -381,7 +367,7 @@ professionnelles
 et les branches
 pratiques
 
-Art. 118) 1Sont considérées comme enseignant à titre accessoire les
+Art. 119) 1Sont considérées comme enseignant à titre accessoire les
 personnes exerçant une activité principale externe et intervenant pour donner
 un cours de moins de 156 périodes annuelles, dans le domaine correspondant
 à leur activité principale.
@@ -451,7 +437,7 @@ dispensé sur une année scolaire complète.
 c) contrat de droit
 privé
 
-Art. 129) 1La rémunération du personnel engagé par contrat de droit privé
+Art. 1210) 1La rémunération du personnel engagé par contrat de droit privé
 correspond en règle générale à celle du personnel nommé.
 2
 
@@ -481,23 +467,6 @@ Fr.
 Le Conseil d'Etat peut, dans l'intérêt de l'enseignement, accorder un
 supplément extraordinaire de traitement jusqu'à concurrence du montant fixé
 par le tableau annexé à la LSt.
-
-8)
-
-9)
-
-4
-
-er
-
-Teneur selon A du 30 septembre 2013 (FO 2013 N° 40) avec effet au 1 octobre 2013 et A
-er
-du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91) et A du 5 décembre 2016 (FO 2016
-er
-N° 50) avec effet au 1 janvier 2017
-
-152.511.10
 b) chargé-es de
 cours,
 chargé-es
@@ -510,9 +479,24 @@ cours et des chargé-es d'enseignement.
 
 Le Conseil d'Etat détermine aussi l'échelle des traitements des collaborateurstrices de l'Université en matière d'enseignement et de recherche.
 
+9)
+
+er
+
+Teneur selon A du 30 septembre 2013 (FO 2013 N° 40) avec effet au 1 octobre 2013 et A
+er
+du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+10)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91) et A du 5 décembre 2016 (FO 2016
+er
+N° 50) avec effet au 1 janvier 2017
+
+4
+
+152.511.10
 CHAPITRE 3
 Fixation et évolution du traitement
-Compétences pour Art. 1510) 1Le traitement initial des fonctionnaires est fixé par le SRHE sur la
+Compétences pour Art. 1511) 1Le traitement initial des fonctionnaires est fixé par le SRHE sur la
 la fixation du
 base du dossier de candidature et des renseignements obtenus lors de
 traitement initial
@@ -524,37 +508,37 @@ Le traitement initial des membres du personnel enseignant est fixé
 par l’autorité de nomination.
 3
 
-Il peut être défini dans le deuxième, voire le troisième quart si les
-circonstances permettent de considérer de la manière la plus sûre que
-l'intéressé-e possède d'ores et déjà les compétences correspondant aux
-exigences de sa fonction, et est en mesure d'en assumer pleinement les
-responsabilités et le rôle attendu.
+Abrogé.
+
 4
 
-Sauf exception, le traitement initial ne doit pas être fixé dans le dernier quart
-de la rémunération prévue.
+Abrogé.
+
 Fonctionnaires
 1. Critère de
 fixation du
 traitement
 
-Art. 1611) 1Le traitement initial tient compte de la formation, de l’expérience et
+Art. 1612) 1Le traitement initial tient compte de la formation, de l’expérience et
 des qualités particulières de l’intéressé-e, en relation avec le rôle attendu et les
 responsabilités de la fonction considérée.
 2
 
-Sauf exception, le traitement initial ne doit pas être fixé au-delà de l’échelon
-16.
+Le traitement initial ne doit pas être fixé au-delà de l’échelon 16 à moins que
+les circonstances permettent de considérer de la manière la plus sûre que
+l'intéressé-e possède d'ores et déjà les compétences correspondant aux
+exigences de sa fonction, et qu’il-elle est en mesure d'en assumer pleinement
+les responsabilités et le rôle attendu.
 3
 
 En cas d’expérience inférieure aux exigences de la fonction en lien
 notamment à l’âge et au titre détenu, l’intéressé-e peut être engagé-e à un
 salaire inférieur au minimum de la classe de traitement.
-Art. 17 et 1812)
+Art. 17 et 1813)
 2. Augmentation
 annuelle
 
-Art. 1913) 1Le traitement des fonctionnaires est augmenté d’un échelon par
+Art. 1914) 1Le traitement des fonctionnaires est augmenté d’un échelon par
 année jusqu’au maximum de la rémunération prévue par la classe de
 traitement.
 2
@@ -572,24 +556,6 @@ les jours résultant de l'octroi de congés de courte durée, de maternité et
 d'adoption, les jours destinés à l'accomplissement d'un service militaire ou de
 protection civile obligatoire, ainsi que les jours consacrés à l'exercice d'une
 charge publique dans les limites fixées à l'article 31 LSt.
-10)
-
-er
-
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-12)
-er
-Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-13)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-11)
-
-5
-
-152.511.10
 5
 
 Lorsque l'insuffisance des prestations fournies le justifie, le Conseil d'Etat
@@ -600,12 +566,32 @@ annuelle du traitement d'un ou d'une fonctionnaire.
 En cas d’avertissement au sens de l’article 46 LSt ou de blâme au sens de
 l’article 48 LSt, l’augmentation annuelle du traitement n’est en principe pas
 accordée.
+11)
+
+er
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017 et A du
+17 août 2018 (FO 2018 N° 34) avec effet au 20 août 2018
+12)
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017 et A du
+17 août 2018 (FO 2018 N° 34) avec effet au 20 août 2018
+13)
+er
+Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+14)
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+
+5
+
+152.511.10
 7
 
 Pour les fonctionnaires engagés selon les modalités de l’article 16, alinéa 3, la
 décision d’engagement définit la progression jusqu’à l’échelon initial de la
 classe de traitement.
-Art. 20 à 2214)
+Art. 20 à 2215)
 Changement de
 fonction
 
@@ -620,7 +606,7 @@ l'intéressé-e recevait dans sa fonction précédente.
 En cas de suppression de poste avec transfert dans une fonction équivalente,
 le traitement est maintenu.
 Membres de
-Art. 23a15) 1Le traitement initial des membres de direction de la scolarité
+Art. 23a16) 1Le traitement initial des membres de direction de la scolarité
 direction de la
 obligatoire est fixé par le Département de l'éducation et de la famille (ci-après:
 scolarité
@@ -651,10 +637,13 @@ neuchâtelois.
 e) La fixation d'un traitement initial d'un montant supérieur à l'échelon dix de la
 classe de la fonction est soumise à l'autorisation de l'autorité d'engagement
 et du ou de la chef-fe du DEF.
-14)
-15)
+2. Échelons
 
-6
+Art. 23b17) 1La différence entre le minimum et le maximum d'une classe
+s'acquiert en quinze échelons égaux à partir du 1er janvier de l'année qui suit
+l'expiration d'un délai d'attente d'une année complète de service.
+
+15)
 
 er
 
@@ -665,13 +654,14 @@ tout le texte, la désignation du département a été adaptée en application d
 fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
 er
 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+17)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+16)
+
+6
 
 152.511.10
-2. Échelons
-
-Art. 23b16) 1La différence entre le minimum et le maximum d'une classe
-s'acquiert en quinze échelons égaux à partir du 1er janvier de l'année qui suit
-l'expiration d'un délai d'attente d'une année complète de service.
 2
 
 Lorsque l'absence d'un membre de direction n'excède pas une année,
@@ -681,7 +671,7 @@ l'augmentation ordinaire de l'échelon intervient.
 Lorsque l'absence dépasse une année, le nombre d'échelons est bloqué dès
 le début de la deuxième année et jusqu'à l'année au cours de laquelle les
 fonctions ont été reprises.
-Traitement initial et Art. 23c17) 1L’autorité de nomination définit l’échelon initial en tenant compte
+Traitement initial et Art. 23c18) 1L’autorité de nomination définit l’échelon initial en tenant compte
 échelons de
 de l’âge, de l’expérience et des années d’activité antérieures dans
 progression pour
@@ -710,7 +700,7 @@ enseignant
 1. classification et
 indice horaire
 
-Art. 2418) 1Les membres du personnel enseignant sont classifiés selon les
+Art. 2419) 1Les membres du personnel enseignant sont classifiés selon les
 fonctions et les titres obtenus.
 2
 
@@ -734,7 +724,7 @@ requis
 2.1. traitement
 initial
 
-Art. 2519) 1Le traitement à l’engagement des membres du personnel
+Art. 2520) 1Le traitement à l’engagement des membres du personnel
 enseignant est fixé en principe à l’échelon initial de la classe de traitement
 sous réserve de leur âge et de l’expérience d’enseignement.
 2
@@ -743,36 +733,34 @@ Pour l'attribution des échelons au personnel enseignant ayant 30 ans révolus
 ou plus au moment de leur entrée en fonction, le barème est le suivant:
 -
 
-16)
-
 2 échelons à 30 ans révolus au 1er janvier;
 5 échelons à 35 ans révolus au 1er janvier;
 8 échelons à 40 ans révolus au 1er janvier;
 11 échelons à 45 ans révolus au 1er janvier;
 14 échelons à 50 ans révolus au 1er janvier et plus.
 
-er
-
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-er
-Introduit par A du 8 février 2017 (FO 2017 N° 6) avec effet rétroactif au 1 janvier 2017
-18)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-19)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-17)
-
-7
-
-152.511.10
 3
 
 Pour l'attribution des échelons aux personnes ayant déjà enseigné ailleurs
 que dans les établissements d’enseignement public neuchâtelois, il est
 reconnu un échelon par année civile complète d’enseignement effectuée dans
 une école publique ou privée reconnue.
+
+18)
+
+er
+
+Introduit par A du 8 février 2017 (FO 2017 N° 6) avec effet rétroactif au 1 janvier 2017
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+20)
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+19)
+
+7
+
+152.511.10
 4
 
 Les remplacements d’une durée inférieure à une année scolaire entière ainsi
@@ -788,10 +776,9 @@ leur est appliqué.
 En formation professionnelle, jusqu’à quatre échelons supplémentaires à ceux
 définis aux alinéas 1 à 4 ci-dessus peuvent être exceptionnellement octroyés
 pour l’enseignement des branches professionnelles et des branches pratiques.
-
 2.2. augmentation
 
-Art. 2620) 1Le traitement des membres du personnel enseignant est augmenté
+Art. 2621) 1Le traitement des membres du personnel enseignant est augmenté
 d’un échelon par année jusqu’au maximum de la rémunération prévue par la
 classe de traitement.
 2
@@ -835,14 +822,24 @@ légaux requis
 3.1. traitement
 initial
 
-Art. 26a21) 1Pour l'attribution des échelons au personnel enseignant ne
+Art. 26a22) 1Pour l'attribution des échelons au personnel enseignant ne
 disposant pas des titres légaux requis pour la fonction occupée, le barème est
 le suivant:
-- 2 échelons à 30 ans révolus au 1er janvier;
-- 5 échelons à 35 ans révolus au 1er janvier;
-- 8 échelons à 40 ans révolus au 1er janvier;
-20)
+-
+
+2 échelons à 30 ans révolus au 1er janvier;
+5 échelons à 35 ans révolus au 1er janvier;
+8 échelons à 40 ans révolus au 1er janvier;
+11 échelons à 45 ans révolus au 1er janvier;
+14 échelons à 50 ans révolus au 1er janvier et plus.
+
+2
+
+Lorsque les membres du personnel enseignant prennent une nouvelle
+fonction d’enseignement pour laquelle ils ne sont pas en possession des titres
+
 21)
+22)
 
 8
 
@@ -854,12 +851,6 @@ er
 2016 N° 50) avec effet au 1 janvier 2017
 
 152.511.10
-- 11 échelons à 45 ans révolus au 1er janvier;
-- 14 échelons à 50 ans révolus au 1er janvier et plus.
-2
-
-Lorsque les membres du personnel enseignant prennent une nouvelle
-fonction d’enseignement pour laquelle ils ne sont pas en possession des titres
 légaux requis, le nombre d’échelons pour l’activité concernée est attribué sur la
 base du barème de l’alinéa 1.
 3
@@ -878,14 +869,14 @@ définis aux alinéas 1 à 4 ci-dessus peuvent être exceptionnellement octroyé
 pour l’enseignement des branches professionnelles et des branches pratiques.
 3.2. augmentation
 
-Art. 26b22) Les membres du personnel enseignant ne disposant pas des titres
+Art. 26b23) Les membres du personnel enseignant ne disposant pas des titres
 légaux requis ne bénéficient pas d’une progression annuelle mais progressent,
 au 1er janvier, en fonction de leur âge conformément au barème de l’article
 26a, alinéa 1.
-Art. 26c à 26e23)
+Art. 26c à 26e24)
 
 Changement de
-Art. 2724) 1Lorsqu’un membre du personnel enseignant change de fonction
+Art. 2725) 1Lorsqu’un membre du personnel enseignant change de fonction
 fonction au sein de pour une nouvelle activité d’enseignement pour laquelle il est porteur des titres
 l’enseignement
 public obligatoire légaux, le nouveau traitement est défini comme suit:
@@ -913,21 +904,6 @@ Lorsque le changement de fonction d’enseignement se fait sans interruption,
 l’augmentation intervient dès le 1er janvier qui suit l’entrée dans la nouvelle
 activité.
 
-22)
-
-Introduit par A du 27 août 2008 (FO 2008 N° 41) et modifié par A du 5 décembre 2016 (FO
-er
-2016 N° 50) avec effet au 1 janvier 2017
-23)
-er
-Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-24)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-
-9
-
-152.511.10
 CHAPITRE 4
 Jouissance du traitement en cas d'empêchement de travailler
 En cas de service
@@ -944,6 +920,21 @@ ouvrables d'absence.
 
 Du 46e au 90e jour, le traitement subit une réduction de 25%.
 
+23)
+
+Introduit par A du 27 août 2008 (FO 2008 N° 41) et modifié par A du 5 décembre 2016 (FO
+er
+2016 N° 50) avec effet au 1 janvier 2017
+24)
+er
+Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+25)
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+
+9
+
+152.511.10
 3
 
 Dès le 91e jour, les titulaires de fonctions publiques ont droit au traitement
@@ -966,7 +957,7 @@ publiques.
 En cas de maladie
 ou d'accident
 
-Art. 2925) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
+Art. 2926) 1En cas d’absence liée à la maladie et/ou aux suites d’accidents, les
 titulaires de fonctions publiques bénéficient de tout ou partie de leur traitement
 pendant:
 a) 180 jours durant l’engagement provisoire;
@@ -981,7 +972,7 @@ absences du/de la titulaire est servi à 80%.
 3
 
 Lorsque la maladie ou l'accident sont d'origine professionnelle au sens de la
-loi fédérale sur l'assurance-accidents (LAA), du 20 mars 198126), le traitement
+loi fédérale sur l'assurance-accidents (LAA), du 20 mars 198127), le traitement
 est servi à 100% durant 720 jours par période de 900 jours.
 4
 
@@ -995,26 +986,12 @@ des rapports de service.
 Remplacement
 d’enseignant-e-s
 
-Art. 3027) Pour le personnel auxiliaire appelé en remplacement, la durée de
+Art. 3028) Pour le personnel auxiliaire appelé en remplacement, la durée de
 versement du traitement en cas de maladie ou d’accident ne peut être
-25)
-
-Teneur selon A du 2 mai 2007 (FO 2007 N° 33) et A du 26 juin 2017 (FO 2017 N° 26) avec
-er
-effet au 1 août 2017
-26)
-RS 832.20
-27)
-Teneur selon A du 21 novembre 2007 (FO 2007 N° 89) et A du 26 juin 2017 (FO 2017 N° 26)
-er
-avec effet au 1 août 2017
-
-10
-
-152.511.10
 supérieure au temps écoulé depuis son entrée en fonction jusqu’à son
 incapacité de travail; cette durée est cependant de 12 jours au moins, sauf
 terme plus proche des rapports de travail (art. 29, al. 5).
+
 En cas de décès
 
 Art. 31 1En cas de décès survenu pendant les rapports de service, le
@@ -1024,6 +1001,21 @@ au cours duquel le décès est intervenu.
 
 Une indemnité équivalant à quatre mois de traitement est en outre versée:
 
+26)
+
+Teneur selon A du 2 mai 2007 (FO 2007 N° 33) et A du 26 juin 2017 (FO 2017 N° 26) avec
+er
+effet au 1 août 2017
+27)
+RS 832.20
+28)
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89) et A du 26 juin 2017 (FO 2017 N° 26)
+er
+avec effet au 1 août 2017
+
+10
+
+152.511.10
 a) au ou à la conjoint-e ou au partenaire enregistré;
 b) à défaut aux enfants pour lesquels le ou la titulaire de fonction publique
 décédé-e assumait une obligation légale d'entretien;
@@ -1085,10 +1077,6 @@ contre le tiers en question.
 
 A défaut, l'Etat réduit ou supprime les prestations auxquelles il est tenu en
 vertu des articles 29 à 31.
-
-11
-
-152.511.10
 b) étendue
 
 Art. 36
@@ -1108,6 +1096,10 @@ retenue
 
 Art. 37 1Dans la mesure où le traitement et les allocations sont saisissables
 en vertu de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril
+
+11
+
+152.511.10
 1889, ils peuvent être compensés avec toute somme due par leur bénéficiaire
 à son employeur.
 2
@@ -1146,27 +1138,15 @@ spéciaux sont indemnisés, conformément à l'article 60, lettre a LSt.
 Rétribution
 spéciale
 
-Art. 4028) Le Conseil d’Etat peut accorder une rétribution spéciale individuelle
+Art. 4029) Le Conseil d’Etat peut accorder une rétribution spéciale individuelle
 ou collective, sous forme de prime d’équipe, aux fonctionnaires qui rendent à
 leur employeur des services remarquables.
 
 Service de piquet
 
-Art. 40a29) Le service de piquet est traité dans un arrêté séparé.
+Art. 40a30) Le service de piquet est traité dans un arrêté séparé.
 
-28)
-29)
-
-12
-
-er
-
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-er
-Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 janvier 2010
-
-152.511.10
-CHAPITRE 5A30)
+CHAPITRE 5A31)
 Dispositions concernant les directions d’école et certaines
 fonctions particulières
 Classification des
@@ -1176,7 +1156,7 @@ direction
 l’enseignement
 postobligatoire
 
-Art. 40b31) La classification des fonctions de l’enseignement postobligatoire
+Art. 40b32) La classification des fonctions de l’enseignement postobligatoire
 est la suivante:
 Classes D2 – D1
 directrices et directeurs des lycées cantonaux
@@ -1184,6 +1164,28 @@ directrice ou directeur général-e du Centre professionnel du littoral
 neuchâtelois, Neuchâtel
 directrice ou directeur général-e du Centre interrégional de formation des
 Montagnes neuchâteloises, La Chaux-de-Fonds
+29)
+
+er
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+er
+Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 janvier 2010
+31)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
+er
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+32)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
+er
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+30)
+
+12
+
+152.511.10
 directrice ou directeur du Centre professionnel des métiers du bâtiment,
 Colombier
 Classes D3 – D2
@@ -1199,11 +1201,10 @@ directrice ou directeur adjoint-e des écoles du Centre interrégional de
 formation des Montagnes neuchâteloises, La Chaux-de-Fonds
 directrice ou directeur adjoint-e du Centre professionnel des métiers du
 bâtiment, Colombier.
-
 2. de la scolarité
 obligatoire
 
-Art. 40c32) 1Les membres de direction de la scolarité obligatoire sont répartis
+Art. 40c33) 1Les membres de direction de la scolarité obligatoire sont répartis
 dans deux fonctions:
 a) directrice ou directeur de centre;
 b) directrice ou directeur adjoint-e de centre.
@@ -1212,7 +1213,7 @@ b) directrice ou directeur adjoint-e de centre.
 La collocation des membres de direction de la scolarité obligatoire est définie
 comme suit:
 
-30)
+Cas spéciaux
 
 - directrice ou directeur de centre
 
@@ -1223,28 +1224,7 @@ de centre
 
 Classe P
 
-er
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
-er
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-31)
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
-er
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-32)
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
-er
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-
-13
-
-152.511.10
-Cas spéciaux
-
-Art. 40d33) 1Le Conseil d'Etat détermine le traitement et les obligations
+Art. 40d34) 1Le Conseil d'Etat détermine le traitement et les obligations
 horaires des membres du personnel enseignant qui, en raison de la nature
 spéciale de leur fonction, ne figurent pas dans le présent règlement.
 2
@@ -1256,12 +1236,32 @@ que celles des maîtres de pratique.
 Cas particulier de
 collocation
 
-Art. 40e34) 1Lorsqu'un membre du personnel enseignant, titulaire des titres
+Art. 40e35) 1Lorsqu'un membre du personnel enseignant, titulaire des titres
 d'enseignement requis dans les différentes disciplines concernées, dispense
 des disciplines générales et qu'il est chargé, jusqu'à concurrence d'un
 cinquième de poste, de leçons de discipline/s spéciale/s, il est rétribué, pour la
 totalité de son enseignement, selon le barème de la classe supérieure de
 traitement, à l'indice correspondant à chaque discipline.
+
+33)
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
+er
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+34)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
+er
+modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+35)
+er
+Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+
+13
+
+152.511.10
 2
 
 Par disciplines spéciales, on entend l'éducation physique dans l'enseignement
@@ -1269,9 +1269,9 @@ postobligatoire, la musique, les arts visuels, les activités créatrices et
 manuelles, l'éducation physique et l'économie familiale dans l'enseignement
 obligatoire.
 
-CHAPITRE 635)
+CHAPITRE 636)
 Dispositions transitoires
-Art. 4136) 1Lors du passage dans la nouvelle échelle, les postes des
+Art. 4137) 1Lors du passage dans la nouvelle échelle, les postes des
 fonctionnaires demeurent dans la même classe de traitement.
 2
 
@@ -1283,7 +1283,7 @@ classes de traitement et les nouvelles.
 Les fonctionnaires et membres du personnel enseignant dont la décision
 d’engagement mentionne un traitement forfaitaire voient leur traitement
 inchangé.
-Art. 41a37) 1Le traitement de base à 100%, sans allocations, sans rétribution
+Art. 41a38) 1Le traitement de base à 100%, sans allocations, sans rétribution
 complémentaire et sans réduction pour absence de titre sera pris comme
 référence dans la nouvelle grille et ajusté à l’échelon correspondant à un
 traitement égal ou directement supérieur.
@@ -1304,29 +1304,6 @@ d'échelon au 1er janvier 2017.
 Le personnel enseignant qui n’était pas au maximum de sa classe de
 traitement antérieure progresse encore, après transposition, d’un échelon
 supplémentaire. L’alinéa 6 est réservé.
-33)
-
-er
-
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
-er
-modifié par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-34)
-er
-Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-35)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-36)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-37)
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-
-14
-
-152.511.10
 4
 
 En dérogation à l’alinéa 3 ci-dessus, le dernier traitement de l’année 2016 des
@@ -1344,7 +1321,7 @@ bis
 (selon art. 41a, al. 1 et 1 )
 A
 
-B
+36)
 
 jusqu’à 4’715 francs
 
@@ -1369,6 +1346,21 @@ de 5’166.05 à 5’317 francs
 de 5’317.05 à 5’467 francs
 
 05
+er
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+38)
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+37)
+
+14
+
+152.511.10
+
+B
 
 dès 5’467.05 francs
 
@@ -1421,7 +1413,7 @@ Master en
 physique et
 sportive
 
-Art. 41b38) 1Dès la rentrée scolaire 2017-2018, pour l’enseignement de
+Art. 41b39) 1Dès la rentrée scolaire 2017-2018, pour l’enseignement de
 l’éducation physique et sportive, les enseignant-e-s titulaires d’un Master
 universitaire reconnu pour l’enseignement en éducation physique et sportive
 passent dans la classe de traitement K ou M conformément aux tableaux
@@ -1434,13 +1426,6 @@ dans une école publique ou privée reconnue. Pour les personnes concernées,
 sous réserve d’un changement de fonction ou de taux d’activité, le montant du
 traitement du mois de juillet 2017 pour l’enseignement de l’EPH en classe F ou
 H est garanti dans la nouvelle classe.
-38)
-
-Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-
-15
-
-152.511.10
 3
 
 Lorsqu’elle est à la fois concernée par les articles 25, alinéa 2 et 41b, alinéa 2,
@@ -1451,22 +1436,38 @@ Pour l’attribution des échelons à une personne ne disposant pas du titre lé
 requis, le nombre d’échelons est attribué conformément au barème de l’article
 26a, alinéa 1.
 
-CHAPITRE 6A39)
+CHAPITRE 6A40)
 Dispositions finales
 Abrogation
 
-Art. 4240) Sont abrogés:
+Art. 4241) Sont abrogés:
 a) le règlement d'application pour le personnel des établissements
 d'enseignement public, de la loi concernant le statut général du personnel
-relevant du budget de l'Etat, du 14 juillet 198241);
+relevant du budget de l'Etat, du 14 juillet 198242);
+39)
+
+Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
+er
+Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+41)
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+40)
+
+15
+
+152.511.10
 b) l’arrêté fixant la classification de fonction des maîtres d’éducation physique
 et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
-200442).
+200443).
 Annexe
 (ad art. 24)
 Classes de traitement et indices horaires du personnel enseignant
 
-39)
+42)
+43)
+
+16
 
 Scolarité obligatoire
 
@@ -1481,18 +1482,8 @@ Formation professionnelle
 
 Tableau 7
 
-er
-
-Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-er
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-41)
 RLN VIII 373
-42)
 FO 2004 N° 49
-40)
-
-16
 
 152.511.10
 
@@ -1980,7 +1971,7 @@ Années de scolarité
 
 152.511.10
 
-443)
+444)
 
 Master
 universitaire ou
@@ -2067,7 +2058,7 @@ Classe B
 *en lien avec la/les discipline/s enseignée/s. **Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe K, indice 30, selon
 les modalités définies à l’article 41b
 
-43)
+44)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
@@ -2200,7 +2191,7 @@ Classe E
 
 152.511.10
 
-Lycées et fonctions couvrant l'ensemble du post-obligatoire44)
+Lycées et fonctions couvrant l'ensemble du post-obligatoire45)
 Bureautique – ICA : information-communication et administration / CEP : Certificat d'Education Physique / corres. : correspondance / ECTS : European Credit Transfer and Accumulation System / EFSM : Ecole
 Fédéral de Sport de Macolin / ens. : enseignement / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée / mat. : maturité / péd. : pédagogique / prof. : professionnel / uni. : universitaire
 
@@ -2424,7 +2415,7 @@ Classe H
 * en lien avec la/les branche/s enseignée/s / ** L’indice 23 s’applique aux enseignants-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en
 2019, à l’échelon 03 ou inférieur en 2020, et ainsi de suite. ***Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe M, indice
 30, selon les modalités définies à l’article 41b.
-44)
+45)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
