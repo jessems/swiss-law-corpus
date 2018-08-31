@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.110"
 title: "Verordnung betreffend Beiträge an die unentgeltliche Pflege und Betreuung von dauernd pflegebedürftigen Personen zu Hause"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/329.110/versions/2392/show_as_json"
+version: "2018-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/329.110/versions/4485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3958"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Beiträge an die unentgeltliche Pflege und Betreuung von d
 
 (Pflegebeitragsverordnung)
 
-Vom 4. Dezember 2012 (Stand 1. Januar 2013)
+Vom 4. Dezember 2012 (Stand 1. September 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> An den tatsächlich erbrachten Aufwand der Pflege und Betreuung von dauernd pflegebedürftigen Personen zu Hause durch Angehörige oder Dritte werden gemäss § 10 GesG und den Bestimmungen dieser Verordnung Beiträge ausgerichtet.
+<sup>1</sup> An den tatsächlich erbrachten und notwendigen Aufwand der Pflege und Betreuung von dauernd pflegebedürftigen Personen zu Hause durch Angehörige oder Dritte werden gemäss § 10 GesG und den Bestimmungen dieser Verordnung Beiträge ausgerichtet. \*
 
 ###### § 2 Beitragsvoraussetzungen
 
@@ -76,6 +76,8 @@ beschliesst:
 ###### § 6 Abklärung der Pflegebedürftigkeit von Minderjährigen
 
 <sup>1</sup> Die kantonale IV-Stelle klärt im Auftrag des Erziehungsdepartements bzw. der zuständigen Gemeindeverwaltung die Pflegebedürftigkeit von Minderjährigen und den Umfang der Pflegeleistung ab.
+
+<sup>2</sup> Der anrechenbare Umfang der Pflegeleistung bemisst sich dabei nach den für die Hilflosenenentschädigung der Invalidenversicherung geltenden Grundlagen. \*
 
 ###### § 7 Beitragshöhe
 
@@ -130,11 +132,15 @@ KB 08.12.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | KB 08.12.2012 |
+| 28.08.2018 | 01.09.2018 | § 1 Abs. 1 | geändert | KB 01.09.2018 |
+| 28.08.2018 | 01.09.2018 | § 6 Abs. 2 | eingefügt | KB 01.09.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | KB 08.12.2012 |
+| § 1 Abs. 1 | 28.08.2018 | 01.09.2018 | geändert | KB 01.09.2018 |
+| § 6 Abs. 2 | 28.08.2018 | 01.09.2018 | eingefügt | KB 01.09.2018 |
 
 [^1]: SG 310.100.
