@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/48590/fr"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/48592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -64,43 +64,45 @@ b) le Ministère public.
 1. La police judiciaire
 Composition
 
-Art. 6 La police judiciaire comprend :
+Art. 623) La police judiciaire comprend :
 1. les agents de police judiciaire;
-2. les officiers de police judiciaire;
-3. les fonctionnaires et agents auxquels sont attribuées par la loi certaines
-fonctions de police judiciaire.
+2. les employés et agents auxquels sont attribuées par la loi certaines
+compétences de police judiciaire.
 
 Agents de police
 judiciaire
 
-Art. 7 Sont agents de police judiciaire :
-1. les gendarmes et les sous-officiers de la gendarmerie;
-2. les inspecteurs de la police judiciaire;
-3. les agents et gradés de la police municipale, dans les limites de leurs
-attributions fixées par la législation communale et la loi sur la police
-cantonale4);
-4. les fonctionnaires et employés compétents en vertu d'attributions que leur
-confèrent des lois spéciales;
-5. les gardes dans le domaine de la chasse, de la pêche et de la protection
+Art. 723) Sont agents de police judiciaire :
+1. les agents de la police cantonale;
+2. les aspirants de la police cantonale dès leur assermentation;
+3. les agents des polices communales ou intercommunales dans les limites
+de leurs attributions fixées par la législation cantonale;
+4. les collaborateurs d'autres forces sécuritaires dans les limites de leurs
+attributions fixées par voie de convention;
+5. les employés compétents en vertu d'attributions que leur confèrent des lois
+spéciales;
+6. les gardes dans le domaine de la chasse, de la pêche et de la protection
 de l'environnement agissant dans le cadre de leurs attributions légales.
 
 Officiers de
 police judiciaire
 
-Art. 8 Ont qualité d'officiers de police judiciaire :
-1. les officiers de la police cantonale;
-2. les inspecteurs principaux et les inspecteurs principaux adjoints de la
-police judiciaire;
-3. les sous-officiers supérieurs de la gendarmerie.
+Art. 823) 1 Ont qualité d'officiers de police judiciaire les agents de police
+judiciaire de la police cantonale désignés nommément comme tels par le
+Ministère public.
+2 Les agents de police judiciaire de la police cantonale occupant une fonction
+
+de chef de service, d'officier II, d'officier I, de sous-officier supérieur ou de
+sous-officier II peuvent être nommément désignés.
+3 Le Ministère public détermine les exigences de désignation.
 
 Attributions
 particulières des
 officiers de police
 judiciaire
 
-Art. 9 Seuls les officiers de police judiciaire au sens de l'article 8 ci-dessus
-désignés nommément par le Ministère public sont habilités à ordonner ou à
-exécuter les mesures de contrainte ci-après :
+Art. 9 Seuls les officiers de police judiciaire sont habilités à ordonner ou à
+exécuter les mesures de contrainte ci-après23) :
 1. ordonner, lorsqu'il y a péril en la demeure, une visite domiciliaire (art. 213,
 al. 2, CPP);
 2. ordonner l'arrestation provisoire (art. 217 CPP);
@@ -109,46 +111,48 @@ al. 2, CPP);
 cavités du corps (art. 241, al. 3, CPP);
 5. ordonner, lorsqu'il y a péril en la demeure, une perquisition (art. 241, al. 3,
 CPP);
-6. ordonner un prélèvement non invasif d'échantillons de matières opéré sur
-le corps humain, notamment d'ADN, ainsi que l'établissement d'un profil
-ADN à partir de matériel biologique ayant un rapport avec l'infraction;
 
 2
 
 321.1
-7. ordonner la saisie des données signalétiques (art. 260 CPP);
-8. ordonner une observation jusqu'à un mois (art. 282 CPP);
-9. prononcer l'expulsion immédiate du logement commun en cas de crise
-conformément aux articles 28b, alinéa 4, du Code civil suisse5) et 20a de
-la loi d'introduction du Code civil suisse6).
+6.
+
+ordonner un prélèvement non invasif d'échantillons de matières opéré
+sur le corps humain, notamment d'ADN, ainsi que l'établissement d'un
+profil ADN à partir de matériel biologique ayant un rapport avec
+l'infraction;
+7.
+ordonner la saisie des données signalétiques (art. 260 CPP);
+8.
+ordonner une observation jusqu'à un mois (art. 282 CPP);
+9.
+prononcer l'expulsion immédiate du logement commun en cas de crise
+conformément aux articles 28b, alinéa 4, du Code civil suisse 5) et 20a
+de la loi d'introduction du Code civil suisse6);
+24)
+10.
+ordonner des recherches préliminaires secrètes jusqu'à un mois,
+durant l'investigation policière (art. 298b CPP).
 Audition de
 témoins
 
-Art. 10 Les inspecteurs de la police judiciaire (art. 7, ch. 2) et les officiers de
-la police judiciaire (art. 8) sont seuls habilités à auditionner les témoins sur
-mandat du Ministère public (art. 142, al. 2, 2ème phrase, CPP).
+Art. 1023) Sont seuls habilités à auditionner les témoins sur mandat du
+Ministère public (art. 142, al. 2, 2ème phrase, CPP) :
+1. Les agents de police judiciaire de la police cantonale occupant une
+fonction de chef de service, d'officier II, d'officier I, de sous-officier
+supérieur, de sous-officier II ou de sous-officier I;
+2. Les agents de police judiciaire des polices communales ou
+intercommunales occupant une fonction équivalente.
 
 Surveillance
-et pouvoir
-disciplinaire
 
-Art. 11 1 Les personnes désignées à l'article 6 ci-dessus sont, en leur qualité
-d'organes de la police judiciaire, soumises à l'autorité de la Chambre pénale
-des recours.
-2
-
-Le Ministère public signale à la Chambre pénale des recours les
-manquements qu'il constate chez les organes de la police judiciaire et lui
-transmet les dénonciations qui lui sont adressées.
-3 Les fonctionnaires de la police judiciaire sont soumis au pouvoir disciplinaire
-
-du Gouvernement, conformément aux dispositions de la législation sur le
-statut du personnel de l'Etat.
-4
-
-La Chambre pénale des recours peut signaler au Gouvernement les
-manquements susceptibles d'entraîner une sanction disciplinaire.
+Art. 1123) Les personnes désignées aux articles 6 à 8 ci-dessus sont, en leur
+qualité d'organes de la police judiciaire, soumises à la surveillance et aux
+instructions du Ministère public ou du tribunal saisi de l'affaire, conformément
+au Code de procédure pénale suisse1). Ceux-ci signalent au Gouvernement
+les manquements qu'ils constatent au sein des organes de la police judiciaire.
 2. Le Ministère public
+
 Compétences
 générales
 
@@ -624,5 +628,8 @@ en vigueur depuis le 1er mai 2014 (RSJU 342.1)
 1er janvier 2018
 21) Introduit par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1er janvier 2018
 22) RSJU 342.1
+23) Nouvelle teneur selon le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1er septembre
+2018
+24) Introduit par le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1er septembre 2018
 
 12
