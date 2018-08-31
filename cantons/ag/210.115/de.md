@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.115"
 title: "Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.115/versions/1855/show_as_json"
+version: "2018-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.115/versions/2638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1648"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht Aargau
 
 (Ausführungsbestimmungen BVSA)
 
-Vom 22.04.2013 (Stand 01.08.2013)
+Vom 22.04.2013 (Stand 01.09.2018)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 
@@ -23,43 +23,48 @@ gestützt auf § 4 Abs. 3 lit. e des Gesetzes über die BVG- und Stiftungsaufsic
 
 erlässt folgende Ausführungsbestimmungen:
 
-# 1. Berufliche Vorsorgeeinrichtungen
+# 1. Einrichtungen für berufliche Vorsorge \*
 
-###### § 1 Rechnungsprüfung
+###### § 1 Einsichtnahme in die jährlichen Berichterstattungen \*
 
-<sup>1</sup> Die Vorsorgeeinrichtungen haben der BVG- und Stiftungsaufsicht Aargau (BVSA) spätestens sechs Monate nach Abschluss des Geschäftsjahrs unaufgefordert den jährlichen Bericht mit den notwendigen Unterlagen zur Kontrolle einzureichen.
+<sup>1</sup> Die Einrichtungen für berufliche Vorsorge haben der BVG- und Stiftungsaufsicht Aargau (BVSA) spätestens sechs Monate nach Abschluss des Geschäftsjahrs unaufgefordert den jährlichen Bericht rechtsgültig unterzeichnet mit den notwendigen Unterlagen zur Kontrolle einzureichen. \*
 
-<sup>2</sup> Besteht bei einer Vorsorgeeinrichtung eine Unterdeckung gemäss Art. 44 der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV2) vom 18. April 1984[^2], ist der jährliche Bericht der BVSA spätestens vier Monate nach Abschluss des Geschäftsjahrs einzureichen.
+<sup>2</sup> Besteht bei einer Einrichtung für berufliche Vorsorge eine Unterdeckung gemäss Art. 44 der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV2) vom 18. April 1984[^2], ist der jährliche Bericht der BVSA spätestens vier Monate nach Abschluss des Geschäftsjahrs einzureichen. \*
 
 <sup>3</sup> Die BVSA kann für die Berichterstattung die Verwendung bestimmter Formulare vorschreiben.
+
+<sup>4</sup> Die BVSA nimmt Einsicht in die jährlichen Berichterstattungsunterlagen der Einrichtungen für berufliche Vorsorge. Sie nimmt die Aufgaben gemäss Art. 62 des Bundesgesetzes über die berufliche Alter-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^3] wahr. \*
 
 # 2. Stiftungen, die nicht auf dem Gebiet der Personalvorsorge tätig sind (klassische Stiftungen)
 
 ###### § 2 Prüfung der Reglemente
 
-<sup>1</sup> Nach Errichtung der Stiftung erlassene Reglemente und deren Änderungen sind der BVSA unter Beilage der entsprechenden Protokolle in dreifacher Ausfertigung zur Prüfung einzureichen.
+<sup>1</sup> Nach Errichtung der Stiftung erlassene Reglemente und deren Änderungen sind der BVSA unter Beilage der unterzeichneten Protokolle einzureichen. \*
 
 <sup>2</sup> Die BVSA prüft, ob die Reglemente und deren Änderungen rechtmässig zustande gekommen sind und mit Gesetz und Stiftungsurkunde übereinstimmen.
 
-###### § 3 Rechnungsprüfung
+###### § 3 Einsichtnahme in die jährlichen Berichterstattungen \*
 
-<sup>1</sup> Der BVSA sind alljährlich innert 6 Monaten seit Ablauf des Rechnungsjahrs unaufgefordert im Doppel einzureichen:
+<sup>1</sup> Der BVSA sind alljährlich innert 6 Monaten seit Ablauf des Rechnungsjahrs unaufgefordert und rechtsgültig unterzeichnet einzureichen: \*
 
-- a) namentliches Verzeichnis der Organe,
-- b) Jahresrechnung und Bilanz,
-- c) Verzeichnis der Vermögensanlagen,
-- d) Bericht der Revisionsstelle, falls eine solche gesetzlich vorgeschrieben oder in der Stiftungsurkunde oder im Reglement vorgesehen ist.
+- a) \* …
+- b) \* vom Stiftungsrat genehmigte, rechtsgültig unterzeichnete Jahresrechnung, bestehend aus Bilanz und Betriebsrechnung mit den Vorjahreszahlen und dem Anhang,
+- c) \* Protokoll betreffend Genehmigung der Jahresrechnung,
+- d) \* Bericht der Revisionsstelle, falls eine solche gesetzlich vorgeschrieben oder in der Stiftungsurkunde oder im Reglement vorgesehen ist,
+- e) \* allfälliger Lagebericht gemäss Art. 961c des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^4],
+- f) \* bei mehrheitlich durch die Stiftung beherrschten Gesellschaften auch die Jahresrechnung und der Bericht der Revisionsstelle der beherrschten Gesellschaft und gegebenenfalls die Konzernrechnung,
+- g) \* allfällige weitere von der BVSA einverlangte Unterlagen, insbesondere der umfassende Bericht bei Vorliegen einer ordentlichen Revision.
 
 <sup>2</sup> Die BVSA kann von den Stiftungen alle sachdienlichen Aufschlüsse verlangen, insbesondere in sämtliche Unterlagen, wie Bücher, Belege, Korrespondenzen, Protokolle, Einsicht nehmen und nötigenfalls auf Kosten der Stiftung das Gutachten einer Fachperson einholen.
 
-<sup>3</sup> Sie kann für die Berichterstattung die Verwendung bestimmter Formulare vorschreiben.
+<sup>3</sup> Sie kann für die Berichterstattung die Verwendung bestimmter Formulare sowie spezifische Angaben im Anhang zur Jahresrechnung vorschreiben. \*
 
 ###### § 4 Änderung von Stiftungsurkunden und Aufhebungen
 
-<sup>1</sup> Mit dem Gesuch um Änderung der Stiftungsurkunde oder Aufhebung ohne Liquidation sind der BVSA einzureichen:
+<sup>1</sup> Mit dem Gesuch um Änderung der Stiftungsurkunde oder der organisatorischen Aufhebung ohne Liquidation sind der BVSA einzureichen: \*
 
-- a) die gültige Fassung der Stiftungsurkunde,
-- b) der Beschluss des zuständigen Stiftungsorgans oder einen Antrag des Stifters sowie die entsprechenden Protokolle.
+- a) \* auf ausdrückliches Verlangen der BVSA die gültige Fassung der Stiftungsurkunde,
+- b) \* der Beschluss des zuständigen Stiftungsorgans mit dem Wortlaut der Änderungen oder ein Antrag des Stifters sowie die entsprechenden Protokolle.
 
 <sup>2</sup> Nach erfolgter Änderung hat die Stiftung der BVSA eine beglaubigte Abschrift der vollständig neu gefassten Stiftungsurkunde in dreifacher Ausfertigung einzureichen.
 
@@ -70,6 +75,26 @@ erlässt folgende Ausführungsbestimmungen:
 <sup>1</sup> Mit dem Gesuch um Feststellung der Aufhebung und Ermächtigung zur Liquidation ist der BVSA eine Aufstellung über die beabsichtigte Verwendung des Stiftungsvermögens samt den entsprechenden Protokollen einzureichen.
 
 <sup>2</sup> Nach Gutheissung des Gesuchs überwacht die BVSA den Vollzug der Liquidation, genehmigt die Schlussabrechnung und ermächtigt das Handelsregisteramt zur Löschung der Stiftung.
+
+###### § 5a \* Befreiung von der Bezeichnung einer Revisionsstelle
+
+<sup>1</sup> Die Aufsichtsbehörde kann eine Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen, wenn die Voraussetzungen nach Art. 83b Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^5] sowie der Verordnung über die Revisionsstelle von Stiftungen vom 24. August 2005[^6] erfüllt sind und einfache finanzielle Verhältnisse vorliegen. Die Verfügung ist dem Handelsregisteramt zur Kenntnis zu bringen. Die Befreiung kann jederzeit widerrufen werden.
+
+<sup>2</sup> Ist die Stiftung von der Pflicht, eine Revisionsstelle zu bezeichnen, befreit, so muss sie jährlich bestätigen, dass:
+
+- a) die Jahresrechnung vollständig ist und alle relevanten Geschäftsfälle und Sachverhalte gesetzeskonform abgebildet sind (Vollständigkeitserklärung),
+- b) das Vermögen dem Zweck entsprechend verwendet worden ist und
+- c) die Voraussetzungen für die Befreiung weiterhin gegeben sind.
+
+<sup>3</sup> Bezeichnet die Stiftung freiwillig eine Revisionsstelle, ist deren Bericht den Berichterstattungsunterlagen beizulegen.
+
+###### § 5b \* Aufsichtstätigkeit und Aufsichtsmittel
+
+<sup>1</sup> Die BVSA nimmt sinngemäss die Aufgaben gemäss Art. 62 BVG wahr. Es stehen ihr dazu die Aufsichtsmittel nach Art. 62a BVG sinngemäss zur Verfügung.
+
+###### § 5c \* Verzeichnis
+
+<sup>1</sup> Die BVSA führt ein Verzeichnis über alle beaufsichtigten klassischen Stiftungen nach Kapitel 2. Das Verzeichnis enthält Name, Sitz und Zweck der Stiftungen sowie das Datum der Errichtung der Stiftung und der Aufsichtsübernahme.
 
 # 3. Schlussbestimmung
 
@@ -94,12 +119,60 @@ Giger
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 22.04.2013 | 01.08.2013 | Erlass | Erstfassung | 2013/4-06 |
+| 20.04.2018 | 01.09.2018 | Titel 1. | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 1 | Titel geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 1 Abs. 1 | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 1 Abs. 2 | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 1 Abs. 4 | eingefügt | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 2 Abs. 1 | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 | Titel geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1 | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. a) | aufgehoben | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. b) | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. c) | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. d) | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. e) | eingefügt | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. f) | eingefügt | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 1, lit. g) | eingefügt | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 3 Abs. 3 | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 4 Abs. 1 | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 4 Abs. 1, lit. a) | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 4 Abs. 1, lit. b) | geändert | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 5a | eingefügt | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 5b | eingefügt | 2018/5-02 |
+| 20.04.2018 | 01.09.2018 | § 5c | eingefügt | 2018/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.04.2013 | 01.08.2013 | Erstfassung | 2013/4-06 |
+| Titel 1. | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 1 | 20.04.2018 | 01.09.2018 | Titel geändert | 2018/5-02 |
+| § 1 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 1 Abs. 2 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 1 Abs. 4 | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
+| § 2 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 3 | 20.04.2018 | 01.09.2018 | Titel geändert | 2018/5-02 |
+| § 3 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 3 Abs. 1, lit. a) | 20.04.2018 | 01.09.2018 | aufgehoben | 2018/5-02 |
+| § 3 Abs. 1, lit. b) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 3 Abs. 1, lit. c) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 3 Abs. 1, lit. d) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 3 Abs. 1, lit. e) | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
+| § 3 Abs. 1, lit. f) | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
+| § 3 Abs. 1, lit. g) | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
+| § 3 Abs. 3 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 4 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 4 Abs. 1, lit. a) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 4 Abs. 1, lit. b) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 5a | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
+| § 5b | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
+| § 5c | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
 
 [^1]: SAR 210.700
 [^2]: SR 831.441.1
+[^3]: SR 831.40
+[^4]: SR 220
+[^5]: SR 210
+[^6]: SR 211.121.3
