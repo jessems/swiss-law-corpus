@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/65020/de"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/65021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12572"
 format: "pdf"
 ---
 
 410.1
 Bildungsgesetz
-vom 16. März 2006 (Stand 1. Juli 2016)
+vom 16. März 2006 (Stand 1. September 2018)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 26 bis 29 sowie 60 der Kantonsverfassung vom 19.
 Mai 19681),
@@ -261,7 +261,8 @@ den Kindergarten,
 b.
 die Primarschule und die Orientierungsschule,
 c.
-die Sonderschule, die Musikschule, ein sonderpädagogisches Angebot oder ein weiteres schulisches Angebot besuchen.
+die Sonderschule, die Musikschule, ein sonderpädagogisches
+Angebot oder ein weiteres schulisches Angebot besuchen.
 2
 
 Studierende sind Jugendliche und Erwachsene, die:
@@ -303,7 +304,8 @@ Disziplinarische Massnahmen
 1
 
 Die Lehrpersonen sorgen für einen geordneten Betrieb in Unterricht und
-Schule. Verstösse ahnden sie selbstständig durch die Anordnung pädagogisch sinnvoller Massnahmen.
+Schule. Verstösse ahnden sie selbstständig durch die Anordnung
+pädagogisch sinnvoller Massnahmen.
 2
 
 Für die Beratung und Unterstützung bei disziplinarischen Schwierigkeiten können die entsprechenden Schuldienste beigezogen werden.
@@ -318,8 +320,7 @@ In Ausnahmefällen, insbesondere bei Gewalttätigkeit, Drohung, Erpressung, Mobb
 ganz von der Schule ausgeschlossen werden.
 5
 
-Der Kantonsrat regelt die einzelnen Disziplinarmassnahmen und die
-Zuständigkeiten durch Verordnung. Der Regierungsrat kann in den Ausführungsbestimmungen zur Berufsbildung abweichende Vorschriften erlassen. *
+Der Kantonsrat regelt die einzelnen Disziplinarmassnahmen und die Zuständigkeiten durch Verordnung. Der Regierungsrat kann in den Ausführungsbestimmungen zur Berufsbildung abweichende Vorschriften erlassen. *
 2.3. Erziehungsberechtigte
 Art. 21
 1
@@ -417,7 +418,8 @@ Anforderungen und Lehrbewilligung
 
 1
 
-Zur Erfüllung des Bildungs- und Erziehungsauftrags verfügen die Lehrpersonen über die dafür notwendigen fachlichen, methodischen und sozialen Kompetenzen.
+Zur Erfüllung des Bildungs- und Erziehungsauftrags verfügen die Lehrpersonen über die dafür notwendigen fachlichen, methodischen und
+sozialen Kompetenzen.
 2
 
 Sie besitzen einen Ausbildungsabschluss, der gestützt auf die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen 3)
@@ -437,10 +439,9 @@ Art. 28
 Beruflicher Auftrag
 
 Die Lehrpersonen leiten die Schülerinnen und Schüler sowie Studierenden zu verantwortungsbewusstem und selbstständigem, nach ethischen
-Grundsätzen ausgerichtetem Verhalten gegenüber der sozialen und
-natürlichen Umwelt an. Sie tragen im Rahmen des Auftrags der Schule
-die Verantwortung für die ihnen anvertrauten Schülerinnen und Schüler
-sowie Studierenden und ergänzen die elterliche Erziehung.
+Grundsätzen ausgerichtetem Verhalten gegenüber der sozialen und natürlichen Umwelt an. Sie tragen im Rahmen des Auftrags der Schule die
+Verantwortung für die ihnen anvertrauten Schülerinnen und Schüler sowie
+Studierenden und ergänzen die elterliche Erziehung.
 
 3)
 
@@ -733,7 +734,8 @@ Kostentragung durch den Kanton
 
 Der Kanton trägt, soweit nicht Dritte Beiträge entrichten, die Kosten:
 a.
-der öffentlichen Schulen der Sekundarstufe II (eingeschlossen Brückenangebote);
+der öffentlichen Schulen der Sekundarstufe II (eingeschlossen
+Brückenangebote);
 b.
 des schulpsychologischen Dienstes;
 c.
@@ -814,8 +816,7 @@ Auftrag
 
 Die Schulen der Volksschulstufe:
 a.
-fördern die Bildung der geistigen, körperlichen und emotionalen
-Fähigkeiten sowie das Sozialverhalten der Schülerinnen und Schüler;
+fördern die Bildung der geistigen, körperlichen und emotionalen Fähigkeiten sowie das Sozialverhalten der Schülerinnen und Schüler;
 b.
 vermitteln grundlegende Kenntnisse und Fertigkeiten und führen hin
 zum Erkennen von Zusammenhängen;
@@ -897,8 +898,7 @@ Schule als pädagogische Organisation
 
 1
 
-Die Schule ist eine pädagogische Organisation. Sie wird als betrieblich-organisatorische Einheit geleitet. Sie umfasst die Schulleitung, die
-Lehrpersonen, die Schülerinnen und Schüler sowie das Betriebspersonal.
+Die Schule ist eine pädagogische Organisation. Sie wird als betrieblichorganisatorische Einheit geleitet. Sie umfasst die Schulleitung, die Lehrpersonen, die Schülerinnen und Schüler sowie das Betriebspersonal.
 2
 
 Die Schule wird aus einem oder mehreren Schulhäusern einer Gemeinde unter Einbezug der Kindergärten gebildet.
@@ -929,8 +929,7 @@ Der Lehrplan enthält die Unterrichtsziele und -inhalte.
 
 2
 
-Die Stundentafel bestimmt die Aufteilung der Unterrichtszeit auf die
-Fächer bzw. Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem Unterricht die Schulen bereitzustellen haben.
+Die Stundentafel bestimmt die Aufteilung der Unterrichtszeit auf die Fächer bzw. Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem Unterricht die Schulen bereitzustellen haben.
 3
 
 Der Lehrplan und die Stundentafel werden vom Kanton erlassen.
@@ -1408,7 +1407,8 @@ eidgenössisch anerkannten beruflichen Abschluss zu erlangen. Sie bereitet auf A
 2
 
 Der Kanton kann ein bedarfsgerechtes Angebot an Brückenangeboten
-führen um Studierende am Ende der obligatorischen Schulzeit auf die Berufsbildung vorzubereiten.
+führen um Studierende am Ende der obligatorischen Schulzeit auf die
+Berufsbildung vorzubereiten.
 
 25
 
@@ -1536,7 +1536,8 @@ d.
 für den Bau und Unterhalt des Berufs- und Weiterbildungszentrums.
 2
 
-Der Regierungsrat legt in den Ausführungsbestimmungen die Beitragssätze des Kantons fest, sofern dieser nicht die vollen Kosten für ein Angebot übernimmt. Er kann die Beiträge Dritter festlegen.
+Der Regierungsrat legt in den Ausführungsbestimmungen die Beitragssätze des Kantons fest, sofern dieser nicht die vollen Kosten für ein
+Angebot übernimmt. Er kann die Beiträge Dritter festlegen.
 3
 
 Der Kanton kann Investitions- und Betriebsbeiträge an von ihm anerkannte Institutionen gewähren.
@@ -1581,7 +1582,8 @@ Vereinbarungen
 
 1
 
-Der Kanton kann den Besuch von Ausbildungseinrichtungen und -angeboten auf der Tertiärstufe durch Vereinbarungen und Beiträge ermöglichen.
+Der Kanton kann den Besuch von Ausbildungseinrichtungen und
+-angeboten auf der Tertiärstufe durch Vereinbarungen und Beiträge ermöglichen.
 Art. 112
 
 Kostentragung
@@ -1729,8 +1731,7 @@ b.
 den Erlass eines Leitbilds, eines Organisationsstatuts und eines
 Schulprogramms gemäss Art. 85 Abs. 2 dieses Gesetzes;
 c.
-den Erlass von Bestimmungen über Beurteilung und Promotion
-gemäss Art. 88 Abs. 2 dieses Gesetzes;
+den Erlass von Bestimmungen über Beurteilung und Promotion gemäss Art. 88 Abs. 2 dieses Gesetzes;
 d.
 Vertragsabschlüsse zur Zusammenarbeit zwischen der Kantonsschule und dem Kloster Muri-Gries gemäss Art. 92 dieses Gesetzes
 unter dem abschliessenden Genehmigungsvorbehalt des Kantonsrats;
@@ -1742,8 +1743,7 @@ des Kantons gemäss Art. 93 und 94 dieses Gesetzes, unter Vorbehalt der Genehmig
 410.1
 5
 
-Der Regierungsrat ist in Belangen der Berufsbildung insbesondere
-zuständig für:
+Der Regierungsrat ist in Belangen der Berufsbildung insbesondere zuständig für:
 a.
 den Erlass eines Leitbilds, eines Organisationsstatuts und eines
 Schulprogramms gemäss Art. 101 Abs. 2 dieses Gesetzes;
@@ -1790,8 +1790,7 @@ einer andern Behörde oder Instanz zugewiesen ist.
 
 Das zuständige Departement ist in stufenübergreifenden Belangen insbesondere zuständig für:
 a.
-die Beaufsichtigung der Schulen des Kantons und der Einwohnergemeinde gemäss Art. 7 dieses Gesetzes sowie der Privatschulen
-gemäss Art. 38 Abs. 1 dieses Gesetzes;
+die Beaufsichtigung der Schulen des Kantons und der Einwohnergemeinde gemäss Art. 7 dieses Gesetzes sowie der Privatschulen gemäss Art. 38 Abs. 1 dieses Gesetzes;
 32
 
 410.1
@@ -1820,17 +1819,10 @@ c. * …
 
 Das zuständige Departement zieht Betroffene bei der Planung von
 Projekten frühzeitig mit ein, insbesondere bei Projekten auf der Volksschulstufe.
-Art. 123
+Art. 123 *
 
-Bildungskommission
+…
 
-1
-
-Die Bildungskommission berät und unterstützt das zuständige Departement in Grundsatzfragen des gesamten Bildungsbereichs.
-2
-
-Zusammensetzung, Aufgaben und weitere Einzelheiten regelt der
-Kantonsrat durch Verordnung.
 7.2. Einwohnergemeinde
 Art. 124
 
@@ -1851,6 +1843,7 @@ Genehmigung der finanziellen Mittel, über welche die Schule verfügen kann;
 c.
 den Erlass eines Reglements über die Musikschulen gemäss Art. 44
 dieses Gesetzes.
+
 33
 
 410.1
@@ -1891,8 +1884,7 @@ g.
 der Entscheid über die Entlassung aus der Schulpflicht gemäss
 Art. 56 Abs. 4 dieses Gesetzes;
 h.
-die Bewilligung des Schulbesuchs in einer andern Gemeinde
-gemäss Art. 58 dieses Gesetzes;
+die Bewilligung des Schulbesuchs in einer andern Gemeinde gemäss Art. 58 dieses Gesetzes;
 i. * …
 4
 
@@ -1977,11 +1969,7 @@ Beschwerden gegen Verfügungen in Disziplinarfällen und betreffend die
 Zuteilung der Schülerinnen und Schüler sowie Studierenden in die Klassen werden vom zuständigen Departement entschieden. *
 3
 
-Die von einer Verfügung betroffenen Studierenden haben neben den Erziehungsberechtigten,
-ungeachtet
-ihrer Handlungsfähigkeit,
-ein
-selbstständiges Beschwerderecht.
+Die von einer Verfügung betroffenen Studierenden haben neben den Erziehungsberechtigten, ungeachtet ihrer Handlungsfähigkeit, ein selbstständiges Beschwerderecht.
 4
 
 Im Übrigen gelten die Bestimmungen des Staatsverwaltungsgesetzes 6)
@@ -2003,7 +1991,9 @@ verstossen oder das Kind zu einer Widerhandlung veranlasst haben.
 Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung8).
 4
 
-Von jedem rechtskräftigen Strafurteil gestützt auf Art. 62 oder 63 des Berufsbildungsgesetzes9) ist dem zuständigen Departement eine Kopie zuzustellen.
+Von jedem rechtskräftigen Strafurteil gestützt auf Art. 62 oder 63 des
+Berufsbildungsgesetzes9) ist dem zuständigen Departement eine Kopie
+zuzustellen.
 9. Übergangs- und Schlussbestimmungen
 Art. 130
 1
@@ -2054,12 +2044,13 @@ Das 10. Schuljahr (schulisches Brückenangebot) bleibt bis und mit
 Schuljahr 2006/2007 Aufgabe der Einwohnergemeinde.
 3
 
-Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch Ausführungsbestimmungen gemäss diesem Gesetz abgelöst und ausser
-Kraft gesetzt werden:
+Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch Ausführungsbestimmungen gemäss diesem Gesetz abgelöst und ausser Kraft
+gesetzt werden:
 a.
 die Verordnung über die Kantonsschule vom 11. Oktober 198412);
 b.
-die Vollziehungsverordnung zur Bundesgesetzgebung über die Berufsbildung vom 8. September 199513);
+die Vollziehungsverordnung zur Bundesgesetzgebung über die
+Berufsbildung vom 8. September 199513);
 c.
 die Verordnung über den kantonalen Sprachheildienst vom 21. Juli
 197214);
@@ -2136,7 +2127,11 @@ Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 
 - Kulturgesetz vom 10. März 2016 (OGS 2016, 17), Botschaft und Vorlage
 des Regierungsrats vom 23. Juni 2015, Kantonsratssitzungen vom 28.
 Januar und 10. März 2016 (22.15.04), in Kraft seit 1. Juli 2016 (OGS
-2016, 23)
+2016, 23),
+- Nachtrag vom 29. Juni 2018 (OGS 2018, 26), Botschaft und Vorlage des
+Regierungsrats vom 27. März 2018, Kantonsratssitzungen vom 25. Mai
+und 29. Juni 2018 (22.18.04), in Kraft seit 1. September 2018, 1. August
+2019 und 1. Januar 2020 (OGS 2018, 28)
 
 38
 
@@ -2348,6 +2343,30 @@ OGS 2016, 17
 
 410.1
 
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+29.06.2018
+
+01.09.2018
+
+Art. 123
+
+aufgehoben
+
+OGS 2018, 26
+
+40
+
+410.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2392,11 +2411,11 @@ Art. 122 Abs. 3,
 c.
 Art. 122 Abs. 3,
 c.
+Art. 123
 Art. 125 Abs. 3,
 i.
 Art. 128 Abs. 2
 Art. 128 Abs. 2
-Art. 129 Abs. 1
 
 16.03.2006
 03.05.2012
@@ -2530,35 +2549,54 @@ aufgehoben
 
 OGS 2010, 63
 
+29.06.2018
 28.10.2010
 
+01.09.2018
 01.01.2011
 
 aufgehoben
+aufgehoben
 
+OGS 2018, 26
 OGS 2010, 63
 
 25.11.2008
 21.05.2010
-15.03.2007
 
 01.01.2009
 01.01.2011
-01.08.2007
 
-geändert
 geändert
 geändert
 
 OGS 2008, 98
 OGS 2010, 33
-OGS 2007, 13
-
-40
+41
 
 410.1
 
-41
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 129 Abs. 1
+
+15.03.2007
+
+01.08.2007
+
+geändert
+
+OGS 2007, 13
+
+42
 
 410.1
 Anhang: Die Gliederung des Bildungswesens
