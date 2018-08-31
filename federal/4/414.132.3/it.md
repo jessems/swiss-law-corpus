@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20170901-it-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20180901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20180901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2017)
+del 14 giugno 2004 (Stato 1° settembre 2018)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -347,34 +347,39 @@ Bachelor e master
 
 Sezione/Campo
 
-Designazione professionale del titolare
-del master
-
 Bachelor of Science BSc
+
+Architettura
+Architecture
+
 Master of Science MSc
 
 Architettura
 Architecture
 
-Architetto
-(arch. dipl. PF)
-
 Bachelor of Science BSc
+
+Ingegneria civile
+Civil Engineering
+
 Master of Science MSc
 
 Ingegneria civile
 Civil Engineering
 
-Ingegnere civile
-(ing. civ. dipl. PF)
-
 Bachelor of Science BSc
-Master of Science MSc
 
 Scienze e ingegneria
-Ingegnere ambientale
 ambientali
+Environmental Sciences and
+Engineering
+
+Master of Science MSc
+
+Ingegnere ambientale
+Scienze e ingegneria
 (ing. amb. dipl. PF)
+ambientali
 Environmental Sciences and
 Engineering
 
@@ -392,66 +397,47 @@ biologica
 Molecular and Biological
 Chemistry
 
+Chimico
+(chim. dipl. PF)
+
 Master of Science MSc
 
 Ingegneria chimica e
-Ingegnere chimico
 biotecnologie
+Chemical Engineering
+and Biotechnology
+
+Ingegnere chimico
 (ing. chim. dipl. PF)
-Chemical Engineering and
-Biotechnology
 
 Bachelor of Science BSc
 
 Matematica
 Mathematics
 
-Master* of Science MSc
+Master of Science MSc*
 
 Matematica
 Mathematics
-
-Matematico
-(mat. dipl. PF)
-
-Master of Science MSc
-
-Ingegneria matematica
-Applied Mathematics
-
-Ingegnere matematico
-(ing. mat. dipl. PF)
-
-Master of Science MSc
-PF Losanna –
-HEP Vaud **
-
-Matematica per
-Matematico per
-l’insegnamento
-l’insegnamento
-Mathematics for education (mat. ins. dipl. PF-HEP)
-
-Master of Science MSc
-
-Scienze e ingegneria
-computazionali
-Computational Science
-and Engineering
 
 21
 
 6
 
-Chimico
-(chim. dipl. PF)
+Designazione professionale del titolare
+del master
 
-Ingegnere in scienze
-computazionali
-(ing. sc. comput. dipl. PF)
+Architetto
+(arch. dipl. PF)
 
-Nuovo testo giusta il n. II dell’O della Direzione del PFL del 22 mag. 2017, in vigore dal
-1° set. 2017 (RU 2017 3975).
+Ingegnere civile
+(ing. civ. dipl. PF)
+
+Matematico
+(mat. dipl. PF)
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 21 giu. 2018, in vigore dal
+1° set. 2018 (RU 2018 2961).
 
 414.132.3
 
@@ -464,6 +450,26 @@ Sezione/Campo
 Designazione professionale del titolare
 del master
 
+Master of Science MSc
+
+Ingegneria matematica
+Applied Mathematics
+
+Ingegnere matematico
+(ing. mat. dipl. PF)
+
+Master of Science MSc** Matematica per
+Matematico per
+PF Losanna – HEP Vaud l’insegnamento
+l’insegnamento
+Mathematics for education (mat. ins. dipl. PF-HEP)
+Master of Science MSc
+
+Scienze e ingegneria
+computazionali
+Computational Science
+and Engineering
+
 Bachelor of Science BSc
 
 Fisica
@@ -474,7 +480,8 @@ Master of Science MSc
 Fisica
 Physics
 
-Fisico (fis. dipl. PF)
+Fisico
+(fis. dipl. PF)
 
 Master of Science MSc
 
@@ -484,21 +491,23 @@ Applied Physics
 Ingegnere fisico
 (ing. fis. dipl. PF)
 
-Master of Science MSc
-PF Losanna –
-PF Zurigo***
-
-Ingegneria nucleare
+Master of Science MSc PF Ingegneria nucleare
 Nuclear Engineering
+Losanna – PF Zurigo
+Bachelor of Science BSc
+
+Ingegnere in scienze computazionali
+(ing. sc. comput. dipl. PF)
 
 Ingegnere nucleare
 (ing. nucl. dipl. PF)
 
-Bachelor of Science BSc
-Master**** of Science
-MSc
-
 Ingegneria elettrica e
+elettronica
+Electrical and Electronic
+Engineering
+
+Master of Science MSc*** Ingegneria elettrica e
 elettronica
 Electrical and Electronic
 Engineering
@@ -508,10 +517,10 @@ Ingegnere elettronico
 
 Master of Science MSc
 
-Gestione dell’energia e
-sostenibilità
-Energy management and
-Sustainability
+Gestione dell’energia
+e sostenibilità
+Energy management
+and Sustainability
 
 Ingegnere in gestione
 dell’energia e sostenibilità
@@ -519,15 +528,20 @@ dell’energia e sostenibilità
 PF)
 
 Bachelor of Science BSc
+
+Ingegneria meccanica
+Mechanical Engineering
+
 Master of Science MSc
 
 Ingegneria meccanica
 Mechanical Engineering
 
-Ingegnere meccanico
-(ing. mecc. dipl. PF)
-
 Bachelor of Science BSc
+
+Microtecnica
+Microengineering
+
 Master of Science MSc
 
 Microtecnica
@@ -536,67 +550,16 @@ Microengineering
 Ingegnere in microtecnica
 (ing. microtecn. dipl. PF)
 
-Bachelor of Science BSc
 Master of Science MSc
 
-Scienza e ingegneria dei
-materiali
-Materials Science and
-Engineering
+Robotica
+Robotics
 
-Ingegnere in scienza dei
-materiali
-(ing. sc. mat. dipl. PF)
+Ingegnere robotico
+(ing. robot. dipl. PF)
 
-Bachelor of Science BSc
-
-Informatica
-
-Ingegnere informatico
-
-Master* of Science MSc
-
-Computer Science
-
-(ing. inf. dipl. PF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Sistemi di comunicazione
-Communication Systems
-
-Ingegnere in sistemi di
-comunicazione
-(ing. sist. com. dipl. PF)
-
-Master of Science MSc
-
-Data Science
-
-Ingegnere in data science
-(ing. data sc. dipl. PF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Scienze e tecnologie della
-vita
-Life Sciences and
-Technology
-
-Ingegnere in scienze e
-tecnologie della vita
-(ing. sc. e tecn. della vita
-dipl. PF)
-
-Master of Science MSc
-
-Bioingegneria
-Bioengineering
-
-Ingegnere in bioingegneria
-(ing. bioing. dipl. PF)
+Ingegnere meccanico
+(ing. mecc. dipl. PF)
 
 7
 
@@ -610,6 +573,88 @@ Sezione/Campo
 
 Designazione professionale del titolare
 del master
+
+Bachelor of Science BSc
+
+Scienza e ingegneria
+dei materiali
+Materials Science
+and Engineering
+
+Master of Science MSc
+
+Scienza e ingegneria
+dei materiali
+Materials Science
+and Engineering
+
+Bachelor of Science BSc
+
+Informatica
+Computer Science
+
+Master of Science MSc
+
+Informatica
+Computer Science
+
+Bachelor of Science BSc
+
+Sistemi di comunicazione
+Communication Systems
+
+Master of Science MSc
+
+Sistemi di comunicazione
+Communication Systems
+
+Ingegnere in sistemi
+di comunicazione
+(ing. sist. com. dipl. PF)
+
+Master of Science MSc
+
+Data Science
+
+Ingegnere in data science
+(ing. data sc. dipl. PF)
+
+Bachelor of Science BSc
+
+Ingegneria delle scienze
+della vita
+Life Sciences Engineering
+
+Master of Science MSc
+
+Ingegnere in scienze della
+Ingegneria delle scienze
+della vita
+vita
+Life Sciences Engineering (ing. sc. della vita dipl. PF)
+
+Ingegnere in scienza dei
+materiali
+(ing. sc. mat. dipl. PF)
+
+Ingegnere informatico
+(ing. inf. dipl. PF)
+
+Master of Science MSc** Scienze e tecnologie
+della vita
+Life Sciences and
+Technology
+
+Ingegnere in scienze e
+tecnologie della vita
+(ing. sc. e tecn. della vita
+dipl. PF)
+
+Master of Science MSc** Bioingegneria
+Bioengineering
+
+Ingegnere in bioingegneria
+(ing. bioing. dipl. PF)
 
 Master of Science MSc
 
@@ -631,30 +676,44 @@ tecnologia e imprenditoria
 (ing. gest. tecn. imp. dipl.
 PF)
 
+8
+
+414.132.3
+
+O sulla formazione al PFL
+
+Bachelor e master
+
+Sezione/Campo
+
+Designazione professionale del titolare
+del master
+
 Master of Science MSc
 
 Informatica umanistica
 Digital Humanities
 
 Ingegnere in informatica
-umanistica (ing. inf. uman.
-dipl. PF)
+umanistica
+(ing. inf. uman. dipl. PF)
 
 *
 
 per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120
-crediti
-** master conferito in comune con la Haute école pédagogique du canton de Vaud
-*** master conferito in comune con il PF di Zurigo
-**** master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
+crediti (per il ciclo master 90 crediti)
+** master che termina al più tardi il 31 agosto 2020 e che non accetta più nuovi candidati
+*** master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
 per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e
-elettronica conferito in comune con altre due istituzioni universitarie
+elettronica conferito in comune con il Politecnico di Torino et l’Institut polytechnique de
+Grenoble
 
-8
-
-O sulla formazione al PFL
+9
 
 414.132.3
+
+Scuola universitaria
+
 Allegato II
 (art. 14)
 
@@ -664,12 +723,6 @@ Le seguenti ordinanze sono modificate come segue:
 
 22
 
-Le mod. possono essere consultate alla RU 2004 4335.
-
-9
-
-414.132.3
-
 10
 
-Scuola universitaria
+Le mod. possono essere consultate alla RU 2004 4335.

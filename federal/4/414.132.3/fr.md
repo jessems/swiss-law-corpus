@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20170901-fr-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20180901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er septembre 2017)
+du 14 juin 2004 (Etat le 1er septembre 2018)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -367,37 +367,39 @@ Bachelor et master
 
 Sections / Domaines
 
-Désignation professionnelle
-accompagnant le master
-
 Bachelor of Science BSc
+
+Architecture
+Architecture
+
 Master of Science MSc
 
 Architecture
 Architecture
 
-Architecte
-(arch. dipl. EPF)
-
 Bachelor of Science BSc
+
+Génie civil
+Civil Engineering
+
 Master of Science MSc
 
 Génie civil
 Civil Engineering
 
-Ingénieur civil
-(ing. civ. dipl. EPF)
-
 Bachelor of Science BSc
-Master of Science MSc
 
 Sciences et ingénierie
 de l’environnement
 Environmental Sciences
 and Engineering
 
-Ingénieur en environnement
-(ing. env. dipl. EPF)
+Master of Science MSc
+
+Sciences et ingénierie
+de l’environnement
+Environmental Sciences
+and Engineering
 
 Bachelor of Science BSc
 
@@ -414,19 +416,18 @@ Chemistry
 
 Master of Science MSc
 
-Ingénieur chimiste
-Génie chimique et
+Génie chimique et biotech- Ingénieur chimiste
+nologie
 (ing. chim. dipl. EPF)
-biotechnologie
-Chemical Engineering and
-Biotechnology
+Chemical Engineering
+and Biotechnology
 
 Bachelor of Science BSc
 
 Mathématiques
 Mathematics
 
-Master* of Science MSc
+Master of Science MSc*
 
 Mathématiques
 Mathematics
@@ -442,36 +443,26 @@ Applied Mathematics
 Ingénieur mathématicien
 (ing. math. dipl. EPF)
 
-Master of Science MSc
-EPF Lausanne –
-HEP Vaud**
-
-Mathématicien pour
-Mathématiques pour
-l’enseignement
-l’enseignement
-Mathematics for education (math. ens. dipl. EPF-HEP)
-
-Master of Science MSc
-
-Science et ingénierie
-computationnelles
-Computational Science
-and Engineering
-
 21
 
 6
 
+Désignation professionnelle accompagnant le master
+
+Architecte
+(arch. dipl. EPF)
+
+Ingénieur civil
+(ing. civ. dipl. EPF)
+
+Ingénieur en environnement
+(ing. env. dipl. EPF)
+
 Chimiste
 (chim. dipl. EPF)
 
-Ingénieur en sciences
-computationnelles
-(ing. sc. comput. dipl. EPF)
-
-Nouvelle teneur selon le ch. II de l’O de la Direction de l’EPFL du 22 mai 2017, en
-vigueur depuis le 1er sept. 2017 (RO 2017 3975).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 21 juin 2018, en
+vigueur depuis le 1er sept. 2018 (RO 2018 2961).
 
 414.132.3
 
@@ -481,8 +472,25 @@ Bachelor et master
 
 Sections / Domaines
 
-Désignation professionnelle
-accompagnant le master
+Désignation professionnelle accompagnant le master
+
+Master of Science MSc
+EPF Lausanne –
+HEP Vaud**
+
+Mathématiques pour
+Mathématicien pour
+l’enseignement
+l’enseignement
+Mathematics for education (math. ens. dipl. EPF-HEP)
+
+Master of Science MSc
+
+Science et ingénierie com- Ingénieur en sciences computationnelles
+putationnelles
+Computational Science
+(ing. sc. comput. dipl. EPF)
+and Engineering
 
 Bachelor of Science BSc
 
@@ -494,7 +502,8 @@ Master of Science MSc
 Physique
 Physics
 
-Physicien (phys. dipl. EPF)
+Physicien
+(phys. dipl. EPF)
 
 Master of Science MSc
 
@@ -506,25 +515,29 @@ Ingénieur physicien
 
 Master of Science MSc
 EPF Lausanne –
-ETH Zürich***
+ETH Zürich
 
 Génie nucléaire
 Nuclear Engineering
 
 Ingénieur en génie nucléaire
-(ing. nucl. dipl. EPF)
+(ing. nucl. dipl. EPF-ETH)
 
 Bachelor of Science BSc
-Master**** of Science
-MSc
 
-Génie électrique et
-électronique
+Génie électrique et électronique
 Electrical and Electronic
 Engineering
 
-Ingénieur électricien
+Master of Science MSc*** Génie électrique et électro- Ingénieur électricien
+nique
 (ing. él. dipl. EPF)
+Electrical and Electronic
+Engineering
+Ingénieur en gestion de
+l’énergie et durabilité
+(ing. ener. manag. sust. dipl.
+EPF)
 
 Master of Science MSc
 
@@ -533,21 +546,21 @@ durabilité
 Energy management and
 Sustainability
 
-Ingénieur en gestion de
-l’énergie et durabilité
-(ing. ener. manag. sust. dipl.
-EPF)
-
 Bachelor of Science BSc
+
+Génie mécanique
+Mechanical Engineering
+
 Master of Science MSc
 
 Génie mécanique
 Mechanical Engineering
 
-Ingénieur mécanicien
-(ing. méc. dipl. EPF)
-
 Bachelor of Science BSc
+
+Microtechnique
+Microengineering
+
 Master of Science MSc
 
 Microtechnique
@@ -556,65 +569,16 @@ Microengineering
 Ingénieur en microtechnique
 (ing. microtechn. dipl. EPF)
 
-Bachelor of Science BSc
 Master of Science MSc
 
-Science et génie des
-matériaux
-Materials Science and
-Engineering
+Robotique
+Robotics
 
-Ingénieur en science des
-matériaux
-(ing. sc. mat. dipl. EPF)
+Ingénieur en robotique
+(ing. robot. dipl. EPF)
 
-Bachelor of Science BSc
-Master* of Science MSc
-
-Informatique
-Computer Science
-
-Ingénieur informaticien
-(ing. info. dipl. EPF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Systèmes de
-communication
-Communication Systems
-
-Ingénieur en systèmes de
-communication
-(ing. sys. com. dipl. EPF)
-
-Master of Science MSc
-
-Data Science
-
-Ingénieur en Data Science
-(ing. data sc. dipl. EPF)
-
-Bachelor of Science BSc
-Master of Science MSc
-
-Sciences et technologies
-du vivant
-Life Sciences and
-Technology
-
-Ingénieur en sciences et
-technologies du vivant
-(ing. sc. technol. viv. dipl.
-EPF)
-
-Master of Science MSc
-
-Bioingénierie
-Bioengineering
-
-Ingénieur en bioingénierie
-(ing. bioing. dipl. EPF)
+Ingénieur mécanicien
+(ing. méc. dipl. EPF)
 
 7
 
@@ -626,16 +590,88 @@ Bachelor et master
 
 Sections / Domaines
 
-Désignation professionnelle
-accompagnant le master
+Désignation professionnelle accompagnant le master
+
+Bachelor of Science BSc
+
+Science et génie des matériaux
+Materials Science and
+Engineering
+
+Master of Science MSc
+
+Science et génie des matéri- Ingénieur en science des
+matériaux
+aux
+(ing. sc. mat. dipl. EPF)
+Materials Science and
+Engineering
+
+Bachelor of Science BSc
+
+Informatique
+Computer Science
+
+Master of Science MSc
+
+Informatique
+Computer Science
+
+Bachelor of Science BSc
+
+Systèmes de communication
+Communication Systems
+
+Master of Science MSc
+
+Systèmes de communicati- Ingénieur en systèmes
+on
+de communication
+Communication Systems (ing. sys. com. dipl. EPF)
+
+Master of Science MSc
+
+Data Science
+
+Bachelor of Science BSc
+
+Ingénierie des sciences
+du vivant
+Life Sciences Engineering
+
+Master of Science MSc
+
+Ingénierie des sciences
+Ingénieur en sciences
+du vivant
+du vivant
+Life Sciences Engineering (ing. sc. viv. dipl. EPF)
+
+Ingénieur informaticien
+(ing. info. dipl. EPF)
+
+Ingénieur en Data Science
+(ing. data sc. dipl. EPF)
+
+Ingénieur en sciences et
+Master of Science MSc** Sciences et technologies
+technologies du vivant
+du vivant
+Life Sciences and Techno- (ing. sc. technol. viv. dipl.
+EPF)
+logy
+Master of Science MSc** Bioingénierie
+Bioengineering
+
+Ingénieur en bioingénierie
+(ing. bioing. dipl. EPF)
 
 Master of Science MSc
 
 Ingénierie financière
 Financial Engineering
 
-Ingénieur en sciences
-financières
+Ingénieur en sciences financières
 (ing. fin. dipl. EPF)
 
 Master of Science MSc
@@ -646,10 +682,21 @@ Management, Technology
 and Entrepreneurship
 
 Ingénieur en management,
-technologie et
-entrepreneuriat
+technologie et entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
+
+8
+
+414.132.3
+
+O sur la formation à l’EPFL
+
+Bachelor et master
+
+Sections / Domaines
+
+Désignation professionnelle accompagnant le master
 
 Master of Science MSc
 
@@ -661,17 +708,20 @@ digitales
 (ing. hum. digit. dipl. EPF)
 
 *
-masters à 90 crédits ECTS (cycle master à 60 crédits), les autres étant à 120 crédits
-** master décerné en commun avec la Haute école pédagogique du canton de Vaud
-*** master décerné en commun avec l’EPFZ
-**** master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie électrique et
-électronique décerné en commun avec deux autres institutions universitaires
 
-8
+master comportant 90 crédits ECTS (cycle master à 60 crédits), les autres comportant 120
+crédits (cycle master à 90 crédits)
+** master se terminant au plus tard le 31 août 2020 et n’admettant plus de nouveaux candidats
+*** master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie électrique et
+électronique décerné en commun avec le Politecnico di Torino et l’Institut polytechnique
+de Grenoble
 
-O sur la formation à l’EPFL
+9
 
 414.132.3
+
+Haute école
+
 Annexe II
 (art. 14)
 
@@ -681,12 +731,6 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 22
 
-Les mod. peuvent être consultées au RO 2004 4335.
-
-9
-
-414.132.3
-
 10
 
-Haute école
+Les mod. peuvent être consultées au RO 2004 4335.
