@@ -1,20 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "805.210"
-title: "Decreto esecutivo concernente le tasse per decisioni amministrative, controlli, visite e ispezioni previste dalla legislazione sanitaria federale e cantonale"
+title: "Regolamento concernente le tasse previste dalla legge sulla promozione della salute e il coordinamento sanitario"
 lang: "it"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/102850/it"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/102852/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19883"
 format: "pdf"
 ---
 
 805.210
 
-Decreto esecutivo
-concernente le tasse per decisioni amministrative,
-controlli, visite e ispezioni previste dalla legislazione sanitaria
-federale e cantonale
+Regolamento
+concernente le tasse previste dalla legge sulla promozione della
+salute e il coordinamento sanitario1
 (del 16 dicembre 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -28,12 +27,12 @@ le disposizioni della Legge federale del 15 dicembre 2000 sui medicamenti e i di
 decreta:
 Principio
 1Per l’istruzione delle pratiche di concessione e revoca di autorizzazioni, per quelle
-Art. 11
+Art. 12
 relative a provvedimenti disciplinari e amministrativi e per controlli, visite, ispezioni e consulenze
 relativi al settore sanitario vengono prelevate le tasse di cui ai seguenti articoli.
 2Le tasse dovute per l’istruzione delle pratiche di concessione di un’autorizzazione vanno
 anticipate dall’istante; l’esame della pratica da parte delle autorità prende avvio con la ricezione
-del giustificativo del pagamento.2
+del giustificativo del pagamento.3
 Operatori sanitari
 Art. 2
 a) autorizzazione per l’applicazione di metodi di
@@ -55,7 +54,7 @@ sanitaria quale prestatore di servizi
 a fr. 1500.–
 transfrontalieri per un periodo non superiore ai per le professioni
 universitarie;
-90 giorni (art. 35 LPMed; LDPS)3
+90 giorni (art. 35 LPMed; LDPS)4
 da fr. 250.– a
 600.–
 per le professioni
@@ -74,9 +73,11 @@ autorizzazione
 h) esame e valutazione dei protocolli di ricerca e
 fino a fr. 7000.–
 dei relativi emendamenti da parte del Comitato
+
+Titolo modificato dal DE 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 283.
 Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-Cpv. modificato dal DE 1.4.2015; in vigore dal 3.4.2015 - BU 2015, 99.
-3 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+3 Cpv. modificato dal DE 1.4.2015; in vigore dal 3.4.2015 - BU 2015, 99.
+4 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 1
 2
 
@@ -88,7 +89,7 @@ i)
 
 l)
 
-etico4
+etico5
 sanzioni disciplinari (richiamo, ammonimento,
 revoca); (art. 59 Lsan, 43 LPMed)
 revoca di un’autorizzazione per motivi
@@ -124,7 +125,7 @@ ispezioni
 d) autorizzazione d’esercizio per servizi di
 fr. 1300.–
 assistenza e cura a domicilio, centri terapeutici + le spese per
-somatici diurni e notturni5
+somatici diurni e notturni6
 collaudi e
 ispezioni
 e) rinnovi e modifiche di autorizzazioni per
@@ -174,8 +175,8 @@ delle sue ordinanze
 a fr. 5000.–
 b) controlli, visite e ispezioni
 le spese effettive
-4
 5
+6
 
 2
 
@@ -185,7 +186,7 @@ Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 805.210
 
 Polizia mortuaria
-Art. 5a6
+Art. 5a7
 a) autorizzazione d’esercizio per aziende di pompe fr. 600.–
 funebri
 b) rinnovi e modifiche di autorizzazioni per
@@ -207,9 +208,9 @@ fino a fr. 500.– +
 spese per
 eventuali perizie
 e) autorizzazione per l’esumazione di una salma
-fr. 200.-nei 20 anni successivi alla sepoltura7
+fr. 200.-nei 20 anni successivi alla sepoltura8
 f)
-autorizzazione per il trasporto di salme8
+autorizzazione per il trasporto di salme9
 fr. 50.– per
 l’autorizzazione
 comunale;
@@ -245,12 +246,13 @@ Entrata in vigore
 Art. 8
 Il presente Decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° gennaio 2009.
+
 Pubblicato nel BU 2008, 720.
 
 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
-8 Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
-6
+9 Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
 7
+8
 
 3
