@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.112"
 title: "Verordnung GSD über Impfungen durch Apothekerinnen und Apotheker"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/5527/show_as_json"
+version: "2018-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/5768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6574"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DSAS concernant les vaccinations par les pharmaciens et pharmaciennes
 
-du 26.06.2015 (version entrée en vigueur le 01.07.2015)
+du 26.06.2015 (version entrée en vigueur le 01.09.2018)
 
 La Direction de la santé et des affaires sociales
 
@@ -23,7 +23,12 @@ Adopte ce qui suit:
 
 ###### Art. 1 Vaccinations
 
-<sup>1</sup> Les pharmaciens et pharmaciennes peuvent administrer les vaccins contre la grippe aux personnes d'au moins 16 ans qui ne présentent pas de risque particulier.
+<sup>1</sup> Les pharmaciens et pharmaciennes peuvent administrer les vaccins suivants aux personnes d'au moins 16 ans qui ne présentent pas de risque particulier:
+
+- a) les vaccins contre la grippe;
+- b) les vaccins trivalents contre la rougeole, les oreillons et la rubéole (ROR);
+- c) les vaccins contre le tétanos;
+- d) les vaccins contre la méningoencéphalite verno-estivale (FSME).
 
 ###### Art. 2 Conditions
 
@@ -53,9 +58,19 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 26.06.2015 | Acte | acte de base | 01.07.2015 | 2015_060 |
+| 22.08.2018 | Art. 1 al. 1 | modifié | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 al. 1, a) | introduit | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 al. 1, b) | introduit | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 al. 1, c) | introduit | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 al. 1, d) | introduit | 01.09.2018 | 2018_056 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 26.06.2015 | 01.07.2015 | 2015_060 |
+| Art. 1 al. 1 | modifié | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 al. 1, a) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 al. 1, b) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 al. 1, c) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 al. 1, d) | introduit | 22.08.2018 | 01.09.2018 | 2018_056 |

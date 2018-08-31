@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.112"
 title: "Verordnung GSD über Impfungen durch Apothekerinnen und Apotheker"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/5527/show_as_json"
+version: "2018-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/5768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6574"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung GSD über Impfungen durch Apothekerinnen und Apotheker
 
-vom 26.06.2015 (Fassung in Kraft getreten am 01.07.2015)
+vom 26.06.2015 (Fassung in Kraft getreten am 01.09.2018)
 
 Die Direktion für Gesundheit und Soziales
 
@@ -23,7 +23,12 @@ beschliesst:
 
 ###### Art. 1 Impfungen
 
-<sup>1</sup> Apothekerinnen und Apotheker dürfen Personen, die mindestens sechzehn Jahre alt sind und kein besonderes Gesundheitsrisiko aufweisen, gegen Grippe impfen.
+<sup>1</sup> Apothekerinnen und Apotheker dürfen Personen, die mindestens sechzehn Jahre alt sind und kein besonderes Gesundheitsrisiko aufweisen, folgende Impfstoffe verabreichen:
+
+- a) Impfstoffe gegen die Grippe;
+- b) Impfstoffe gegen Masern, Mumps und Röteln (MMR);
+- c) Impfstoffe gegen Tetanus;
+- d) Impfstoffe gegen Zeckenenzephalitis (FSME).
 
 ###### Art. 2 Voraussetzungen
 
@@ -53,9 +58,19 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 26.06.2015 | Erlass | Grunderlass | 01.07.2015 | 2015_060 |
+| 22.08.2018 | Art. 1 Abs. 1 | geändert | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 Abs. 1, a) | eingefügt | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 Abs. 1, b) | eingefügt | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 Abs. 1, c) | eingefügt | 01.09.2018 | 2018_056 |
+| 22.08.2018 | Art. 1 Abs. 1, d) | eingefügt | 01.09.2018 | 2018_056 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.06.2015 | 01.07.2015 | 2015_060 |
+| Art. 1 Abs. 1 | geändert | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 Abs. 1, a) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 Abs. 1, b) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 Abs. 1, c) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 Abs. 1, d) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
