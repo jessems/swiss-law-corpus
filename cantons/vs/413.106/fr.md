@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.106"
 title: "Reglement der Handelsmittelschulen"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/93686/fr"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/93689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18620"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 de l'école des métiers du commerce
-du 19.08.2015 (état 01.08.2015)
+du 19.08.2015 (état 01.09.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la formation professionnelle du 13 décembre 2002
@@ -110,7 +110,7 @@ Art. 4
 Ouverture d'une filière d'enseignement
 
 Le département en charge de la formation (ci-après: le département) décide l'ouverture d'une filière d'enseignement conduisant à la maturité professionnelle Economie et services, type économie, d'une filière bilingue ou
-d'une filière réservée aux sportifs et artistes (SAF).
+d'une filière réservée aux sportifs et artistes (SAF). *
 1
 
 Art. 5
@@ -126,7 +126,7 @@ langue II enseignée.
 
 3
 
-Demeurent réservées les dispositions concernant les classes bilingues.
+Demeure réservée la situation des classes bilingues. *
 
 2 Organisation de la formation
 Art. 6
@@ -181,20 +181,17 @@ sous trois formes:
 2
 
 a)
-b)
-c)
-
 dans les parties pratiques intégrées (PPI);
+b)
 dans l'enseignement orienté vers les problèmes (EOP);
-dans les cours interentreprises (CIE).
-
+c) * dans les cours de pratique commerciale (CPC).
 La formation à la pratique professionnelle est mise sur pied en partenariat
 avec les associations professionnelles concernées.
 3
 
 Art. 10
 
-Cours interentreprises
+Cours interentreprises et cours de pratique commerciale *
 
 Des cours interentreprises (CIE) sont organisés par les associations professionnelles des branches de formation accréditées.
 1
@@ -205,7 +202,7 @@ formation à l'examen de pratique professionnelle.
 2
 
 Pendant la formation en école, deux jours en deuxième année et deux
-jours en troisième année sont consacrés à des CIE.
+jours en troisième année sont consacrés à des CPC. *
 3
 
 4
@@ -317,8 +314,8 @@ promu provisoirement. S'il ne remplit pas une seconde fois, durant le cursus "é
 école des métiers du commerce, sous réserve de l'alinéa 3 du présent ar ticle.
 2
 
-En cas de double échec en fin de première année, l'apprenti peut répéter
-l'année à la condition qu'il n'ait pas plus de trois branches de maturité infé rieures à 4.0.
+En cas de double échec semestriel en fin de première année, l'apprenti doit répéter l'année, s'il souhaite poursuivre la formation, à la condition
+qu'il n'ait pas plus de trois branches de maturité inférieures à 4.0. *
 3
 
 L'apprenti qui répète la première année dans les conditions prévues à l'alinéa 3 est considéré en promotion provisoire. Un nouvel échec semestriel
@@ -350,9 +347,11 @@ c)
 la somme des écarts entre les notes de branche insuffisantes et la
 note 4.0 est inférieure ou égale à 2.0.
 
-En cas d'échec en fin de deuxième année, l'apprenti peut répéter l'année
-à la condition qu'il n'ait pas plus de trois branches de maturité inférieures à
-4.0.
+En cas d'échec en fin de première année, l'apprenti doit répéter l'année,
+s'il souhaite poursuivre la formation, à la condition qu'il n'ait pas plus de
+trois branches de maturité inférieures à 4.0. Si l'apprenti a plus de trois
+branches de maturité inférieures à 4.0, il est exclu de la formation en école
+des métiers du commerce. *
 2
 
 L'apprenti qui répète l'année dans les conditions prévues à l'alinéa 2 est
@@ -426,26 +425,22 @@ Seuls peuvent demander leur admission aux examens finaux les apprentis qui ont s
 programme de la dernière année.
 1
 
-Seuls peuvent entrer en stage pratique les apprentis qui ont terminé et
-réussi, pour le CFC ainsi que pour la MP, la "partie école" de la formation.
 2
 
+Seuls peuvent entrer en stage pratique les apprentis qui: *
+
+a) * ont terminé et réussi, pour le CFC, la "partie école" de la Formation,
+et
+b) * sont en situation de réussite de la procédure de qualification de la
+partie MP, sans tenir compte, à ce stade, du travail interdisciplinaire
+centré sur un projet (TIP).
 En cas de double échec à la partie MP, mais de réussite à la partie CFC,
 l'apprenti a la possibilité d'effectuer un stage pour obtenir le CFC.
 3
 
-Art. 22
+Art. 22 *
 
-Inscription à l'examen
-
-Au terme des trois ans de formation de la partie "école", les candidats
-doivent déposer auprès de la direction de leur école un formulaire d'inscription officiel.
-1
-
-Pour les sportifs et artistes (SAF), au terme des quatre ans de formation
-de la partie "école", les candidats doivent déposer auprès de la direction de
-leur école un formulaire d'inscription officiel.
-2
+…
 
 Art. 23
 
@@ -475,8 +470,8 @@ de commerce et à la maturité professionnelle.
 1
 
 L'organisation des examens "partie école" incombe à la direction de
-chaque école sous le contrôle du département, selon la loi d'application de
-la loi fédérale sur la formation professionnelle du 13 juin 2008 (LALFPr).
+chaque école sous le contrôle du Service, selon la loi d'application de la loi
+fédérale sur la formation professionnelle (LALFPr). *
 2
 
 Les branches prises en compte pour la procédure de qualification MP
@@ -541,22 +536,21 @@ informatique de gestion;
 9
 
 413.106
-d)
+d) *
 e)
-f)
+f) *
 g)
 h)
 
-économie régionale;
+…
 histoire économique;
-géographie économique;
+…
 technique de travail;
 sciences des sports de compétition.
 
 Au terme de sa formation, l'apprenti reçoit une attestation complémentaire
 avec l'indication des branches FIEc+, à savoir celles mentionnées aux
-lettres c à h de l'alinéa précédent, ayant obtenu une note supérieure ou
-égale à 4.0 ainsi que la mention du titre du projet développé dans les parties pratiques intégrées (PPI).
+lettres c à h de l'alinéa précédent, ainsi que la mention du titre du projet dé veloppé dans les parties pratiques intégrées (PPI). *
 6
 
 Les parties pratiques intégrées (PPI) ne sont prises en compte que pour
@@ -574,26 +568,23 @@ la direction de l'école, organiser une session extraordinaire.
 
 Art. 25
 
-Conditions de réussite permettant l'admission au stage en entreprise
+Conditions de réussite de la partie scolaire de la formation *
 
-La réussite de la partie MP est fixée par l'article 24 de l'ordonnance fédérale sur la maturité professionnelle du 24 juin 2009.
+Le calcul des notes finales des branches MP est fixé par l'article 24 de
+l'ordonnance fédérale sur la maturité professionnelle. *
 1
 
 La procédure de qualification de la partie MP est réussie lorsque les
-conditions cumulatives sont réunies par les notes finales suivantes:
+conditions cumulatives suivantes sont réunies par les notes finales: *
 2
 
-a)
-
+a) * la note globale, moyenne prenant en compte les notes finales des
+branches des trois domaines (fondamental, spécifique et complémentaire) prévus à l'article 19 du présent règlement ainsi que la note finale du travail interdisciplinaire, est égale ou supérieure à 4.0;
 b)
-c)
-
-la note globale, moyenne prenant en compte les notes finales des
-branches des trois domaines (fondamental, spécifique et complémentaire) prévus à l'article 19 du présent règlement ainsi que la note finale du travail interdisciplinaire par projet (TIP), est égale ou supérieure à 4.0;
 deux notes finales au maximum sont inférieures à 4.0;
+c)
 la somme des écarts entre les notes finales de branches insuffisantes
 et la note de 4.0 est inférieure ou égale à 2.
-
 La réussite de la "partie école" du CFC est fixée par l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat de capacité (CFC) du 26 septembre
 2011.
 3
@@ -602,8 +593,7 @@ La réussite de la "partie école" du CFC est fixée par l'ordonnance du SEFRI s
 
 413.106
 La procédure de qualification de la "partie école" du CFC est réussie
-lorsque toutes les conditions suivantes sont réunies par les notes finales
-suivantes:
+lorsque les conditions cumulatives suivantes sont réunies par les notes finales: *
 4
 
 a)
@@ -660,10 +650,8 @@ Art. 29
 
 Communication des résultats
 
-La réussite des parties école de la MP et du CFC étant une condition pour
-commencer l'année de stage en entreprise, les directions des écoles des
-métiers du commerce sont autorisées à communiquer les résultats des
-examens finaux des parties école de la MP et du CFC aux apprentis.
+En raison des conditions énoncées à l'article 21 alinéa 2 les directions des
+écoles des métiers du commerce sont autorisées à communiquer les résultats des examens finaux des parties école de la MP et du CFC aux apprentis. *
 1
 
 En cas d'échec aux examens finaux (partie école de la MP, du CFC, ou
@@ -839,13 +827,6 @@ Le présent règlement entre en vigueur le 1er août 2015.
 
 Tableau des modifications par date de décision
 Décision
-19.08.2015
-
-16
-
-Entrée en
-vigueur
-01.08.2015
 
 Elément
 
@@ -853,12 +834,129 @@ Modification
 
 Source publication
 
+19.08.2015
+
+Entrée en
+vigueur
+01.08.2015
+
 Acte législatif
+
+BO/Abl. 35/2015
+
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+
+Art. 4 al. 1
+Art. 5 al. 3
+Art. 9 al. 2, c)
+Art. 10
+Art. 10 al. 3
+Art. 17 al. 3
+Art. 18 al. 2
+Art. 21 al. 2
+Art. 21 al. 2, a)
+Art. 21 al. 2, b)
+Art. 22
+Art. 24 al. 2
+Art. 24 al. 5, d)
+Art. 24 al. 5, f)
+Art. 24 al. 6
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 2, a)
+Art. 25 al. 4
+Art. 29 al. 1
 
 première
 version
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-BO/Abl. 35/2015
+16
+
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
 
 413.106
 
@@ -875,13 +973,121 @@ Entrée en
 vigueur
 01.08.2015
 
+Art. 4 al. 1
+Art. 5 al. 3
+Art. 9 al. 2, c)
+Art. 10
+Art. 10 al. 3
+Art. 17 al. 3
+Art. 18 al. 2
+Art. 21 al. 2
+Art. 21 al. 2, a)
+Art. 21 al. 2, b)
+Art. 22
+Art. 24 al. 2
+Art. 24 al. 5, d)
+Art. 24 al. 5, f)
+Art. 24 al. 6
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 2, a)
+Art. 25 al. 4
+Art. 29 al. 1
+
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+
 Modification
 
 Source publication
 
 première
 version
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 BO/Abl. 35/2015
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
+RO/AGS 2018-059
 
 17
