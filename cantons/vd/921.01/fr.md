@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee4c473c-82ac-4cdc-a9c9-417a061323a4/html"
+version: "2018-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/41724b23-f719-4d72-8eb5-c321faaa27b0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "portal-html"
 ---
@@ -206,6 +206,8 @@ décrète
 <sup>3</sup> Lorsque les terrains défrichés sont affectés à un projet d'intérêt public, le service peut renoncer à tout ou partie de la contribution.
 
 <sup>4</sup> Les sommes perçues sont versées au Fonds cantonal de conservation des forêts.
+
+<sup>5</sup> La taxe sur la plus-value n'est pas due lorsque l'autorisation de défrichement octroyée est liée à une mesure d'aménagement du territoire au sens de l'article 5 LAT.
 
 ###### Art. 22 Fonds cantonal de conservation des forêts[^7]
 
