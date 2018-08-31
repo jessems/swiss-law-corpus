@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.11"
 title: "Bildungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.11/versions/118/show_as_json"
+version: "2018-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.11/versions/1713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13608"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Bildungsverordnung
 
-vom 16.03.2006 (Stand 01.01.2013)
+(BiV)
+
+vom 16.03.2006 (Stand 01.09.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -220,34 +222,9 @@ beschliesst:
 
 <sup>7</sup> Disziplinarmassnahmen gemäss Absatz 2, 3 und 4 können beim zuständigen Departement angefochten werden. \*
 
-# 5. Bildungskommission
+# 5. … \*
 
-###### Art. 22 Aufgaben
-
-<sup>1</sup> Die Bildungskommission ist zur grundlegenden Ausrichtung des Bildungswesens sowie zu den wesentlichen inhaltlichen und strukturellen Fragen anzuhören. Sie berät und unterstützt das zuständige Departement insbesondere bei:
-
-- a. stufenübergreifenden Fragestellungen;
-- b. stufenspezifischen Fragen von allgemeiner Bedeutung;
-- c. Fragen der regionalen und nationalen Koordination;
-- d. der Weiterentwicklung aller Bildungsstufen und -bereiche;
-- e. der Umsetzung von umfassenden Schulreformen;
-- f. Fragen an den Nahtstellen von Gesellschafts- und Bildungspolitik.
-
-<sup>2</sup> Die Bildungskommission kann dem zuständigen Departement Anträge unterbreiten.
-
-<sup>3</sup> Das zuständige Departement kann der Kommission Aufträge erteilen.
-
-###### Art. 23 Wahl und Zusammensetzung
-
-<sup>1</sup> Die Bildungskommission besteht aus höchstens elf Mitgliedern. Sie wird vom Regierungsrat gewählt.
-
-<sup>2</sup> Die Erziehungswissenschaft, die Unterrichtspraxis, die Erziehungsberechtigten, die politischen Behörden sowie die Wirtschaft und die Kultur sind in der Kommission vertreten.
-
-<sup>3</sup> Die Kommission arbeitet eng mit dem zuständigen Departement zusammen. Der Departementsvorsteher bzw. die Departementsvorsteherin und/oder der Departementssekretär bzw. die Departementssekretärin nehmen in der Regel an den Sitzungen der Kommission mit beratender Stimme teil.
-
-<sup>4</sup> Der Regierungsrat bezeichnet das Präsidium der Kommission; im Übrigen konstituiert sich die Kommission selbst.
-
-<sup>5</sup> Das Departementssekretariat besorgt die administrativen und organisatorischen Aufgaben.
+###### Art. 22–23 \* …
 
 # 6. Musikschule
 
@@ -286,7 +263,8 @@ geändert durch
 
 - die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 16. und OGS 2010, 41),
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- Nachtrag zum Bildungsgesetz vom 29. Juni 2018 (OGS 2018, 26), Botschaft und Vorlage des Regierungsrats vom 27. März 2018, Kantonsratssitzungen vom 25. Mai und 29. Juni 2018 (22.18.04), in Kraft seit 1. September 2018 (OGS 2018, 28)
 
 OGS 2006, 95
 
@@ -298,6 +276,9 @@ OGS 2006, 95
 | 25.11.2008 | 01.01.2009 | Art. 21 Abs. 7 | geändert | OGS 2008, 98 |
 | 21.05.2010 | 01.01.2011 | Art. 21 Abs. 7 | geändert | OGS 2010, 33 |
 | 03.05.2012 | 01.01.2013 | Art. 21 Abs. 6 | geändert | OGS 2012, 29 |
+| 29.06.2018 | 01.09.2018 | Titel 5. | aufgehoben | OGS 2018, 26 |
+| 29.06.2018 | 01.09.2018 | Art. 22 | aufgehoben | OGS 2018, 26 |
+| 29.06.2018 | 01.09.2018 | Art. 23 | aufgehoben | OGS 2018, 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -307,6 +288,9 @@ OGS 2006, 95
 | Art. 21 Abs. 6 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
 | Art. 21 Abs. 7 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 21 Abs. 7 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Titel 5. | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 26 |
+| Art. 22 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 26 |
+| Art. 23 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 26 |
 
 [^1]: GDB 410.1
 [^2]: SR 431.01
