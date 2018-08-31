@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20180401-fr-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20180901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 1er avril 2018)
+du 10 septembre 2014 (Etat le 1er septembre 2018)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’État à l’économie et la Commission fédérale
@@ -84,8 +84,8 @@ les produits de construction. O de l’OFCL
 Annexe 29
 (art. 1)
 
-Actes d’exécution et actes délégués de l’Union européenne
-fondés sur le règlement (UE) no 305/2011
+Actes d’exécution et actes délégués de l’Union européenne fondés
+sur le règlement (UE) no 305/2011
 Les actes suivants constituent des dispositions d’exécution au sens de l’art. 35, al. 3,
 LPCo10.
 Catégorie
@@ -162,8 +162,8 @@ du 8.7.2017, p. 4.
 9
 10
 
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 28 fév. 2018,
-en vigueur depuis le 1er avr. 2018 (RO 2018 1113).
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 17 juil. 2018,
+en vigueur depuis le 1er sept. 2018 (RO 2018 2991).
 RS 933.0
 
 3
@@ -245,23 +245,28 @@ famille de produits de construction ou à une caractéristique
 essentielle
 (art. 4, al. 2, OPCo)
 
-Décision déléguée (UE) 2015/1959 de la Commission du
-1er juillet 2015 relative aux systèmes applicables pour
-l’évaluation et la vérification de la constance des performances des produits d’assainissement en vertu du règlement (UE) no 305/2011 du Parlement européen et du
-Conseil, JO L 284 du 30.10.2015, p. 184.
+Décision déléguée (UE) 2018/779 de la Commission du
+19 février 2018 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des panneaux sandwich à parements métalliques
+destinés à un usage structurel en vertu du règlement (UE)
+no 305/2011 du Parlement européen et du Conseil,
+JO L 131 du 29.5.2018, p. 23.
 
-Systèmes d’évaluation et
-de vérification de la constance
-des performances applicables
-à un produit de construction,
-à une famille de produits
-de construction ou à une caractéristique essentielle
+Systèmes d’évaluation et de
+vérification de la constance des
+performances applicables à un
+produit de construction, à une
+famille de produits de construction ou à une caractéristique
+essentielle
 (art. 4, al. 2, OPCo)
 
-Décision déléguée (UE) 2015/1958 de la Commission du
-1er juillet 2015 relative aux systèmes applicables pour
-l’évaluation et la vérification de la constance des performances des géosynthétiques et des produits connexes en
-vertu du règlement (UE) no 305/2011 du Parlement européen et du Conseil, JO L 284 du 30.10.2015, p. 181.
+Décision déléguée (UE) 2018/771 de la Commission du
+25 janvier 2018 relative au système applicable pour
+l’évaluation et la vérification de la constance des performances des dispositifs d’ancrage utilisés pour les ouvrages
+de construction et destinés à prévenir ou arrêter les chutes
+de hauteur de personnes, conformément au règlement (UE)
+no 305/2011 du Parlement européen et du Conseil,
+JO L 129 du 25.5.2018, p. 82.
 
 4
 
@@ -273,6 +278,32 @@ les produits de construction. O de l’OFCL
 Catégorie
 
 Acte de l’Union européenne
+
+Systèmes d’évaluation et de
+vérification de la constance des
+performances applicables à un
+produit de construction, à une
+famille de produits de construction ou à une caractéristique
+essentielle
+(art. 4, al. 2, OPCo)
+
+Décision déléguée (UE) 2015/1959 de la Commission du
+1er juillet 2015 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des produits d’assainissement en vertu du règlement (UE) no 305/2011 du Parlement européen et du
+Conseil, JO L 284 du 30.10.2015, p. 184.
+
+Systèmes d’évaluation et
+de vérification de la constance
+des performances applicables
+à un produit de construction,
+à une famille de produits de
+construction ou à une caractéristique essentielle
+(art. 4, al. 2, OPCo)
+
+Décision déléguée (UE) 2015/1958 de la Commission du
+1er juillet 2015 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des géosynthétiques et des produits connexes en
+vertu du règlement (UE) no 305/2011 du Parlement européen et du Conseil, JO L 284 du 30.10.2015, p. 181.
 
 Systèmes d’évaluation et
 de vérification de la constance
