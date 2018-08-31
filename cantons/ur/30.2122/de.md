@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2122"
 title: "Reglement über die amtlichen Medizinalpersonen"
 lang: "de"
-version: "2009-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/30.2122/versions/864/show_as_json"
+version: "2018-09-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/30.2122/versions/1154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17572"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die amtlichen Medizinalpersonen
 
-Vom 23.06.2009 (Stand 01.01.2009)
+Vom 23.06.2009 (Stand 01.09.2018)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -37,7 +37,7 @@ beschliesst:
 - b) bei der gesundheitspolizeilichen Aufsicht und den entsprechenden Inspektionen mitzuwirken
 - c) die Schulärztinnen und Schulärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion zu koordinieren
 - d) im Koordinierten Sanitätsdienst (KSD) mitzuwirken und fachtechnische Aufgaben im Bereich des Rettungs- und Notfalldienstes wahrzunehmen
-- e) für Strafuntersuchungs- und Gerichtsbehörden Fachbegutachtungen vorzunehmen
+- e) \* …
 
 ###### Artikel 4 Kantonszahnärztin oder Kantonszahnarzt
 
@@ -79,9 +79,11 @@ AB 03.07.2009
 | Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | 23.06.2009 | 01.01.2009 | Erlass | Erstfassung | AB 03.07.2009 |
+| 03.04.2018 | 01.09.2018 | Artikel 3 Abs. 1, e) | aufgehoben | -⁠ |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.06.2009 | 01.01.2009 | Erstfassung | AB 03.07.2009 |
+| Artikel 3 Abs. 1, e) | 03.04.2018 | 01.09.2018 | aufgehoben | -⁠ |
