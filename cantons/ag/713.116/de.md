@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.116"
 title: "Verordnung über die Mehrwertabgabe"
 lang: "de"
-version: "2017-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/2391/show_as_json"
+version: "2018-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/2640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1789"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Mehrwertabgabe
 
 (Mehrwertabgabeverordnung, MWAV)
 
-Vom 15.03.2017 (Stand 01.05.2017)
+Vom 15.03.2017 (Stand 01.09.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,9 @@ beschliesst:
 
 ###### § 1 Bagatellfälle
 
-<sup>1</sup> Der Gemeinderat sieht von der Verfügung einer Mehrwertabgabe ab, wenn sie weniger beträgt als Fr. 5'000.–.
+<sup>1</sup> Der Gemeinderat sieht von der Verfügung einer Mehrwertabgabe ab, wenn die neu zonierte Grundstücksfläche nicht grösser ist als 80 m² oder die Mehrwertabgabe weniger als Fr. 5'000.– beträgt. \*
+
+<sup>2</sup> Erfolgen Aus- und Einzonungen auf demselben Grundstück und im Rahmen derselben Änderung der Nutzungsplanung, wird eine Mehrwertabgabe nur erhoben, soweit sich die der Bauzone zugewiesene Grundstücksfläche gesamthaft vergrössert hat. \*
 
 ###### § 2 Landwirtschaftliche Ersatzbauten
 
@@ -43,7 +45,7 @@ beschliesst:
 
 ###### § 4 Stundung
 
-<sup>1</sup> Der Gemeinderat kann den Aufschub des Bezugs der Abgabe bewilligen, wenn die Erteilung einer Baubewilligung die Abgabe fällig macht, die neu bewilligte Nutzfläche aber nicht grösser ist als 100 m².
+<sup>1</sup> Der Gemeinderat kann den Aufschub des Bezugs der Abgabe bewilligen, wenn die Erteilung einer Baubewilligung die Abgabe fällig macht, das Grundstück bereits weitgehend dem Zonenzweck entsprechend überbaut und die neu bewilligte Nutzfläche nicht grösser ist als 100 m². \*
 
 <sup>2</sup> Die Stundung des Kantonsanteils erfolgt zinsfrei.
 
@@ -105,6 +107,10 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
+###### § 11 \* Übergangsbestimmung zur Änderung vom 27. Juni 2018
+
+<sup>1</sup> Die geänderten Bestimmungen von § 1 gelten, wenn die Mehrwertabgabe im Zeitpunkt des Inkrafttretens dieser Änderung noch nicht rechtskräftig verfügt worden ist.
+
 Aarau, 15. März 2017
 
 Regierungsrat Aargau
@@ -124,11 +130,19 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 15.03.2017 | 01.05.2017 | Erlass | Erstfassung | 2017/4-09 |
+| 27.06.2018 | 01.09.2018 | § 1 Abs. 1 | geändert | 2018/5-04 |
+| 27.06.2018 | 01.09.2018 | § 1 Abs. 2 | eingefügt | 2018/5-04 |
+| 27.06.2018 | 01.09.2018 | § 4 Abs. 1 | geändert | 2018/5-04 |
+| 27.06.2018 | 01.09.2018 | § 11 | eingefügt | 2018/5-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.03.2017 | 01.05.2017 | Erstfassung | 2017/4-09 |
+| § 1 Abs. 1 | 27.06.2018 | 01.09.2018 | geändert | 2018/5-04 |
+| § 1 Abs. 2 | 27.06.2018 | 01.09.2018 | eingefügt | 2018/5-04 |
+| § 4 Abs. 1 | 27.06.2018 | 01.09.2018 | geändert | 2018/5-04 |
+| § 11 | 27.06.2018 | 01.09.2018 | eingefügt | 2018/5-04 |
 
 [^1]: SAR 713.100
