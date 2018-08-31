@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "813.620"
 title: "Regolamento concernente l’esercizio della professione di psicologo attivo in ambito sanitario e di psicoterapeuta"
 lang: "it"
-version: "2015-10-23"
-source: "https://www.lexfind.ch/tolv/105808/it"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/105811/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20175"
 format: "pdf"
 ---
@@ -247,13 +247,14 @@ Commissione consultiva
 1Il Dipartimento istituisce una Commissione consultiva di 10 membri, incaricata di:
 Art. 18
 a) dare il proprio avviso su tutte le domande di autorizzazione di esercizio della professione di
-psicologo attivo in ambito sanitario e sulle domande di autorizzazione di psicologo in
-formazione se il posto di pratica non è riconosciuto, in particolare valutando sia dal punto di
-vista qualitativo sia da quello quantitativo la formazione degli operatori. Per l’autorizzazione
-all’attività dipendente e il nulla osta per i prestatori di servizi per un massimo 90 giorni/anno
-civile è sufficiente il preavviso di due membri della Commissione, a meno che questi chiedano
-che l’istanza venga sottoposta al plenum, mentre le altre autorizzazioni vengono rilasciate
-direttamente dall’Ufficio di sanità;3
+psicologo attivo in ambito sanitario se il posto di pratica non è riconosciuto e sulle domande di
+autorizzazione di psicologo in formazione se il posto di pratica non è riconosciuto, in
+particolare valutando sia dal punto di vista qualitativo sia da quello quantitativo la formazione
+degli operatori. Per l’autorizzazione di esercizio della professione di psicologo attivo in ambito
+sanitario, se il posto di pratica è riconosciuto, l’autorizzazione all’attività dipendente e il nulla
+osta per i prestatori di servizi per un massimo 90 giorni/anno civile è sufficiente il preavviso di
+due membri della Commissione, a meno che questi chiedano che l’istanza venga sottoposta
+al plenum, mentre le altre autorizzazioni vengono rilasciate direttamente dall’Ufficio di sanità;3
 b) pronunciarsi circa il riconoscimento dei posti di pratica e relativi diplomi, attestati e certificati,
 presentati da psicologi in conformità all’art. 5 di questo regolamento;
 c) proporre delimitazioni e modifiche del campo di attività degli psicologi attivi in ambito sanitario
@@ -264,19 +265,18 @@ e) verificare annualmente i dati relativi alle assunzioni di psicologi e psicote
 formazione, con particolare riferimento alle proporzioni di assegnazione degli stage in base ai
 percorsi formativi di provenienza.4
 2Fanno parte della Commissione:
+Lett. modificata dal R 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 294; precedente modifica: BU 2015,
+484.
+4 Lett. introdotta dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
+3
+
+4
+
+813.620
 –
 il Capo Ufficio di sanità
 –
 il Medico cantonale
-3
-4
-
-4
-
-Lett. modificata dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
-Lett. introdotta dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
-
-813.620
 –
 due psicologi e tre psicoterapeuti proposti dalle Associazioni professionali
 –
@@ -294,9 +294,8 @@ Disposizioni transitorie e finali
 Disposizioni transitorie
 1Agli psicoterapeuti si applicano le disposizioni transitorie di cui all’art 49 LPPsi.
 Art. 19
-2Agli psicologi e psicoterapeuti in formazione che hanno iniziato il loro periodo di pratica prima
-dell’entrata in vigore del presente regolamento si applicano le regole del regolamento del 1979 a
-meno che le disposizioni del presente regolamento siano più favorevoli.
+5
+2…
 3Le autorizzazioni all’esercizio della professione di psicologo così come quelle di psicoterapeuta
 attivo nel settore pubblico o non sotto la propria responsabilità rilasciate prima dell’entrata in
 vigore del presente regolamento mantengono la loro validità.
@@ -324,6 +323,9 @@ Art. 21
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° aprile 2013.
 
-Pubblicato nel BU 2013, 140
+Pubblicato nel BU 2013, 140.
 
+5
+
+Cpv. abrogato dal R 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 294.
 5
