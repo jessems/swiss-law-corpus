@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordonnance du 3 décembre 2015 de l'Autorité fédérale de surveillance des marchés financiers sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance de la FINMA sur l'infrastructure des marchés financiers, OIMF-FINMA)"
 short: "OIMF-FINMA"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-fr-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20180901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ infrastructures des marchés financiers et le comportement sur le
 marché en matière de négociation de valeurs mobilières et de dérivés
 (Ordonnance de la FINMA sur l’infrastructure des marchés financiers,
 OIMF-FINMA)
-du 3 décembre 2015 (Etat le 1er mars 2017)
+du 3 décembre 2015 (Etat le 1er septembre 2018)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu l’art. 15, al. 3, de la loi du 24 mars 1995 sur les bourses (LBVM)1,
@@ -213,10 +213,9 @@ auprès de laquelle l’un des sous-jacents est admis au négoce.
 plates-formes de négociation prévoient dans leur organisation un service
 particulier chargé de recevoir et de traiter les déclarations (instance pour les déclarations).
 
-5 L’instance
+5 L’instance pour les déclarations édicte un règlement. Elle peut demander un dé-
 
-pour les déclarations édicte un règlement. Elle peut demander un
-dédommagement équitable pour l’exécution des tâches qui lui sont confiées par la
+dommagement équitable pour l’exécution des tâches qui lui sont confiées par la
 FINMA. Les tarifs sont soumis à l’approbation de la FINMA.
 
 Chapitre 3
@@ -253,8 +252,7 @@ gérés selon un calendrier convenu entre les contreparties;
 
 c.
 
-si les exigences de marge ou les exigences financières de la contrepartie centrale sont proportionnées au risque que l’obligation de compenser vise à
-atténuer;
+si les exigences de marge ou les exigences financières de la contrepartie centrale sont proportionnées au risque que l’obligation de compenser vise à atténuer;
 
 d.
 
@@ -501,8 +499,7 @@ valeur de titres de sociétés selon l’art. 120, al. 1, LIMF.
 
 a.
 
-l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier les options d’achat) ainsi que de droits d’aliénation (en particulier les
-options de vente) qui prévoient ou permettent une exécution en nature;
+l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier les options d’achat) ainsi que de droits d’aliénation (en particulier les options de vente) qui prévoient ou permettent une exécution en nature;
 
 b.
 
@@ -517,9 +514,8 @@ c.
 
 Infrastructures des marchés financiers
 
-les dérivés de participation qui prévoient ou permettent une exécution en
-espèces ainsi que les autres contrats à terme avec règlement en espèce tels
-que les Contracts for Difference, Financial Futures.
+les dérivés de participation qui prévoient ou permettent une exécution en espèces ainsi que les autres contrats à terme avec règlement en espèce tels que
+les Contracts for Difference, Financial Futures.
 
 3 Les dérivés de participations déclarés en application de l’al. 2 doivent être déclarés
 
@@ -705,7 +701,7 @@ Banques et négociants en valeurs mobilières
 
 1 Les banques et négociants en valeurs mobilières selon la LBVM peuvent de toute
 
-façon, lors du calcul des positions d’acquisition (art. 14, al. 1, let. a) et des position
+façon, lors du calcul des positions d’acquisition (art. 14, al. 1, let. a) et des positions
 d’aliénation (art. 14, al. 1, let. b), ne pas prendre en compte les titres de participation
 ou les dérivés de participation:
 a.
@@ -864,9 +860,8 @@ consolidée), l’indication que l’annonce n’est pas faite par cette derniè
 
 b.
 
-s’agissant des actions de concert avec des tiers ou les groupes organisés
-selon l’art. 12: les indications supplémentaires prévues à l’art. 121 LIMF
-ainsi qu’à l’art. 12, al. 3 de la présente ordonnance;
+s’agissant des actions de concert avec des tiers ou les groupes organisés selon l’art. 12: les indications supplémentaires prévues à l’art. 121 LIMF ainsi
+qu’à l’art. 12, al. 3 de la présente ordonnance;
 
 c.
 
@@ -1096,8 +1091,7 @@ Art. 31
 Principes
 (art. 135, al. 1 et 4, LIMF)
 
-Quiconque acquiert directement ou indirectement des titres de participation et
-dépasse ainsi le seuil légal ou statutaire au sens de l’art. 135, al. 1, LIMF (seuil) est
+Quiconque acquiert directement ou indirectement des titres de participation et dépasse ainsi le seuil légal ou statutaire au sens de l’art. 135, al. 1, LIMF (seuil) est
 tenu de présenter une offre.
 Art. 32
 
@@ -1252,13 +1246,11 @@ al. 1, LIMF:
 a.
 
 l’acquéreur ne peut contrôler la société visée, en particulier parce qu’une
-autre personne ou un groupe dispose d’un pourcentage de droits de vote
-supérieur;
+autre personne ou un groupe dispose d’un pourcentage de droits de vote supérieur;
 
 b.
 
-un membre d’un groupe organisé au sens de l’art. 136, al. 1, let. a, LIMF
-dépasse également le seuil à titre individuel;
+un membre d’un groupe organisé au sens de l’art. 136, al. 1, let. a, LIMF dépasse également le seuil à titre individuel;
 
 c.
 
@@ -1460,22 +1452,248 @@ Introduit par le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis 
 
 Infrastructures des marchés financiers
 
-Annexe 1
+Annexe 113
 (art. 6, al. 1)
 
-Catégories de dérivés à compenser par une contrepartie
-centrale13
+Catégories de dérivés à compenser par le biais
+d’une contrepartie centrale
+I. Dérivés de gré à gré sur taux d’intérêt
+Type
+
+Indice
+de référence
+
+1. Swap de base
+
+Durée
+résiduelle
+
+Type de devise Optio- Type
+de règlement
+nalité de notionnel
+
+EURIBOR EUR
+
+28J-50A
+
+2. Swap de base
+
+LIBOR
+
+GBP
+
+28J-50A
+
+3. Swap de base
+
+LIBOR
+
+JPY
+
+28J-30A
+
+4. Swap de base
+
+LIBOR
+
+USD
+
+28J-50A
+
+EUR
+
+28J-50A
+
+GBP
+
+28J-50A
+
+JPY
+
+28J-30A
+
+USD
+
+28J-50A
+
+EUR
+
+3J-3A
+
+GBP
+
+3J-3A
+
+USD
+
+3J-3A
+
+EUR
+
+7J-3A
+
+USD
+
+7J-3A
+
+GBP
+
+7J-3A
+
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+Devise
+unique
+
+5. Swap fixe contre EURIBOR
+variable
+6. Swap fixe contre LIBOR
+variable
+7. Swap fixe contre LIBOR
+variable
+8. Swap fixe contre LIBOR
+variable
+EURIBOR
+9. Forward Rate
+Agreement
+LIBOR
+10. Forward Rate
+Agreement
+LIBOR
+11. Forward Rate
+Agreement
+12. Swap indexé sur EONIA
+le taux à un jour
+13. Swap indexé sur FedFunds
+le taux à un jour
+14. Swap indexé sur SONIA
+le taux à un jour
 
 13
 
 22
 
-A l’heure actuelle aucune catégorie de dérivés à compenser par une contrepartie centrale
-n’a encore été déterminée.
+Devise
+de règlement
+
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+Non
+
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+Constant ou
+variable
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 3 mai 2018, en vigueur depuis le
+1er sept. 2018 (RO 2018 2387).
+
+958.111
 
 O de la FINMA sur l’infrastructure des marchés financiers
 
+II. Dérivés sur défaut de crédit de gré à gré
+Type
+
+Sous-type
+
+1. CDS indiciel Indice sans
+tranches
+2. CDS indiciel Indice sans
+tranches
+
+Zone géographique
+
+Indice de référence
+
+Devise de
+règlement
+
+Europe
+
+iTraxx Europe Main EUR
+
+Europe
+
+iTraxx Europe
+Crossover
+
+EUR
+
+Séries
+
+Échéance
+
+À partir 5 ans
+de 17
+À partir 5 ans
+de 17
+
+23
+
 958.111
+
+Infrastructures des marchés financiers
+
 Annexe 2
 (art. 49)
 
@@ -1489,13 +1707,7 @@ Les actes suivants sont modifiés comme suit:
 14
 15
 
-[RO 2008 6521, 2011 6285, 2013 1117, 2014 4563]
-Les mod. peuvent être consultées au RO 2015 5509.
-
-23
-
-958.111
-
 24
 
-Infrastructures des marchés financiers
+[RO 2008 6521, 2011 6285, 2013 1117, 2014 4563]
+Les mod. peuvent être consultées au RO 2015 5509.
