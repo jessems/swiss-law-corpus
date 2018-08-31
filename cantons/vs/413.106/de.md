@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.106"
 title: "Reglement der Handelsmittelschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.106/versions/1740/show_as_json"
+version: "2018-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.106/versions/2468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18620"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Handelsmittelschulen
 
-vom 19.08.2015 (Stand 01.08.2015)
+vom 19.08.2015 (Stand 01.09.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -67,7 +67,7 @@ beschliesst:[^1]
 
 ###### Art. 4 Eröffnung eines Ausbildungsganges
 
-<sup>1</sup> Das Departement, welches für die Bildung zuständig ist (nachfolgend: das Departement) entscheidet über die Eröffnung eines Berufsmaturitätslehrganges Wirtschaft und Dienstleistungen, Typ Wirtschaft, eines zweisprachigen Bildungsganges und eines Bildungsganges für Sportler und Künstler (S-K-A).
+<sup>1</sup> Das für die Bildung zuständige Departement (nachfolgend: das Departement) entscheidet über die Eröffnung eines Berufsmaturitätslehrganges Wirtschaft und Dienstleistungen, Typ Wirtschaft, eines zweisprachigen Bildungsganges und eines Bildungsganges für Sportler und Künstler (S-K-A). \*
 
 ###### Art. 5 Unterrichtssprache
 
@@ -75,7 +75,7 @@ beschliesst:[^1]
 
 <sup>2</sup> Die andere Amtssprache, also Französisch oder Deutsch, ist zwingend die zweite Unterrichtssprache.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen zu zweisprachigen Klassen.
+<sup>3</sup> Vorbehalten bleibt die Umsetzung in den zweisprachigen Klassen. \*
 
 # 2 Organisation der Ausbildung
 
@@ -105,17 +105,17 @@ beschliesst:[^1]
 
 - a) in integrierten Praxisteilen (IPT);
 - b) im problemorientierten Unterricht (POU);
-- c) in den überbetrieblichen Kursen (üK).
+- c) \* in den kaufmännischen Praxiskursen (KPK).
 
 <sup>3</sup> Die Bildung in beruflicher Praxis wird zusammen mit den betroffenen Berufsverbänden umgesetzt.
 
-###### Art. 10 Überbetriebliche Kurse
+###### Art. 10 Überbetriebliche Kurse und kaufmännische Praxiskurse \*
 
 <sup>1</sup> Die überbetrieblichen Kurse (üK) werden von den Berufsverbänden der anerkannten Ausbildungs- und Prüfungsbranchen organisiert.
 
 <sup>2</sup> In den Kursen werden berufspraktische Inhalte vermittelt, Prozesseinheiten (PE) bearbeitet sowie die Lernenden auf die betriebliche Prüfung vorbereitet.
 
-<sup>3</sup> Während der schulischen Ausbildung werden im zweiten und dritten Ausbildungsjahr je zwei Tage überbetrieblicher Kurse organisiert.
+<sup>3</sup> Während der schulischen Ausbildung werden im zweiten und dritten Ausbildungsjahr je zwei Tage KPK organisiert. \*
 
 <sup>4</sup> Während des Praktikumsjahrs sind für die ÜK vier Tage vorgesehen.
 
@@ -170,7 +170,7 @@ beschliesst:[^1]
 
 <sup>2</sup> Erfüllt ein Lernender die Bedingungen für die Semesterpromotion nicht, wird er provisorisch promoviert. Erfüllt er die Bedingungen während seines schulischen Teils ein zweites Mal nicht, wird er von der Ausbildung an der Handelsmittelschule ausgeschlossen. Vorbehalten bleibt die unter Absatz 3 des vorliegenden Artikels aufgeführte Bestimmung.
 
-<sup>3</sup> Besteht ein Lernender das erste Jahr zweimal nicht, kann er das Jahr wiederholen, wenn er in nicht mehr als drei Maturitätsfächern eine Note unter 4.0 hat.
+<sup>3</sup> Besteht ein Lernender die ersten beiden Semester nicht, muss er das Jahr wiederholen, wenn er die Fortsetzung der Ausbildung wünscht und sofern er nicht in mehr als drei Maturitätsfächern eine Note unter 4.0 hat. \*
 
 <sup>4</sup> Der Lernende, der das erste Jahr unter den im dritten Absatz erwähnten Voraussetzungen wiederholt, gilt als provisorisch promoviert. Wird das Semester erneut nicht bestanden, führt dies zum Ausschluss aus der Ausbildung.
 
@@ -184,7 +184,7 @@ beschliesst:[^1]
 - b) es sind höchstens zwei Fachnoten ungenügend;
 - c) die Differenz der ungenügenden Fachnoten zur Note 4.0 übersteigt gesamthaft den Wert 2.0 nicht.
 
-<sup>2</sup> Besteht ein Lernender das zweite Jahr zweimal nicht, kann er das Jahr wiederholen, wenn er in nicht mehr als drei Maturitätsfächern eine Note unter 4.0 hat.
+<sup>2</sup> Besteht ein Lernender das erste Jahr nicht, muss er das Jahr wiederholen, wenn er die Fortsetzung der Ausbildung wünscht und sofern er nicht in mehr als drei Maturitätsfächern eine Note unter 4.0 hat. Wenn er in mehr als drei Maturitätsfächern eine Note unter 4.0 hat, wird er von der Ausbildung an der Handelsmittelschule ausgeschlossen. \*
 
 <sup>3</sup> Der Lernende, der das Jahr unter den im zweiten Absatz erwähnten Voraussetzungen wiederholt, gilt als provisorisch promoviert. Wird das Jahr erneut nicht bestanden, führt dies zum Ausschluss aus der Ausbildung.
 
@@ -220,15 +220,14 @@ beschliesst:[^1]
 
 <sup>1</sup> Zu den Abschlussprüfungen werden nur jene Lernenden zugelassen, die an ihrer Handelsmittelschule alle Kurse des letzten Schuljahres besucht haben.
 
-<sup>2</sup> Das Berufspraktikum absolvieren können nur jene Lernenden, die sowohl für das EFZ wie auch für die BM den schulischen Teil der Ausbildung abgeschlossen und bestanden haben.
+<sup>2</sup> Das Berufspraktikum absolvieren können nur jene Lernende: \*
+
+- a) \* welche die schulischen Teile der Grundbildung EFZ abgeschlossen und bestanden haben,
+- b) \* wie auch das Qualifikationsverfahren der BM bestanden haben, ohne jedoch zu diesem Zeitpunkt die interdisziplinäre Projektarbeit (IDPA) zu berücksichtigen.
 
 <sup>3</sup> Wird der BM-Teil zweimal nicht, der EFZ-Teil jedoch bestanden, hat der Lernende die Möglichkeit, das Praktikum zu absolvieren, um so das EFZ zu erwerben.
 
-###### Art. 22 Prüfungsanmeldung
-
-<sup>1</sup> Zum Ende des dreijährigen schulischen Teils ihrer Ausbildung müssen die Kandidaten bei ihrer Schuldirektion ein offizielles Formular zur Prüfungsanmeldung einreichen.
-
-<sup>2</sup> Zum Ende des vierjährigen schulischen Teils ihrer Ausbildung müssen die Absolventen einer S-K-A-Struktur bei ihrer Schuldirektion ein offizielles Formular zur Prüfungsanmeldung einreichen.
+###### Art. 22 \* …
 
 ###### Art. 23 Prüfungsaufsicht
 
@@ -242,7 +241,7 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Prüfungen laufen gemäss den in den eidgenössischen Regelungen über die erweiterte berufliche Grundbildung Kauffrau/Kaufmann und die Berufsmaturität festgehaltenen Modalitäten ab.
 
-<sup>2</sup> Die Organisation der Prüfungen des schulischen Teils ist Aufgabe der einzelnen Schuldirektionen, wobei das Departement gemäss Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG) die Prüfungsaufsicht ausübt.
+<sup>2</sup> Die Organisation der Prüfungen des schulischen Teils ist Aufgabe der einzelnen Schuldirektionen, wobei die Dienststelle gemäss Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EGBBG) die Prüfungsaufsicht ausübt. \*
 
 <sup>3</sup> Beim Qualifikationsverfahren für die BM, Wirtschaft und Dienstleistungen, Typ Wirtschaft werden folgende Fächer berücksichtigt:
 
@@ -272,13 +271,13 @@ beschliesst:[^1]
 - a) Sport;
 - b) Überfachliche Kompetenzen (ÜfK);
 - c) Wirtschaftsinformatik;
-- d) Regionalwirtschaft;
+- d) \* …
 - e) Wirtschaftsgeschichte;
-- f) Wirtschaftsgeografie;
+- f) \* …
 - g) Arbeitstechnik;
 - h) Leistungssportkunde.
 
-<sup>6</sup> Nach Abschluss seiner Ausbildung erhält der Lernende eine zusätzliche Bestätigung, auf der die zusätzlichen, allgemeinbildenden Fächer SOG+ aufgeführt sind (namentlich die unter den Buchstaben c bis h des obigen Absatzes aufgelisteten Fächer) und in denen er eine Note von 4.0 oder höher erzielt hat. Ebenfalls aufgeführt ist der Titel des in den integrierten Praxisteilen (IPT) erarbeiteten Projekts.
+<sup>6</sup> Nach Abschluss seiner Ausbildung erhält der Lernende eine zusätzliche Bestätigung, auf der die zusätzlichen, allgemeinbildenden Fächer SOG+ aufgeführt sind, namentlich die unter den Buchstaben c bis h des vorstehenden Absatzes aufgelisteten Fächer sowie den Titel des in den integrierten Praxisteilen (IPT) erarbeiteten Projekts. \*
 
 <sup>7</sup> Die integrierten Praxisteile (IPT) werden nur für das Qualifikationsverfahren des betrieblichen Teils berücksichtigt.
 
@@ -286,19 +285,19 @@ beschliesst:[^1]
 
 <sup>9</sup> Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag der Schuldirektion ausserordentliche Prüfungen durchführen.
 
-###### Art. 25 Voraussetzungen für die Zulassung zum Betriebspraktikum
+###### Art. 25 Voraussetzungen für das Bestehen des schulischen Teils der Ausbildung \*
 
-<sup>1</sup> Das Bestehen des BM-Teils wird in Artikel 24 der Bundesverordnung über die eidgenössische Berufsmaturität vom 24. Juni 2009 geregelt.
+<sup>1</sup> Die Berechnung der Abschlussnoten in den BM-Fächern wird in Artikel 24 der Bundesverordnung über die eidgenössische Berufsmaturität geregelt. \*
 
-<sup>2</sup> Das Qualifikationsverfahren des BM-Teils ist bestanden, wenn folgende Bedingungen in den Endnoten erfüllt sind:
+<sup>2</sup> Das Qualifikationsverfahren des BM-Teils ist bestanden, wenn folgende Bedingungen in den Endnoten kummulativ erfüllt sind: \*
 
-- a) die Gesamtnote, d.h. der Durchschnitt der Endnoten der Fächer der Grundlagen-, Schwerpunkt- und Ergänzungsbereiche wie in Artikel 19 dieses Reglements aufgeführt sowie der Endnote der interdisziplinären Projektarbeit (IDPA), beträgt 4.0 oder mehr;
+- a) \* die Gesamtnote, d.h. der Durchschnitt der Endnoten der Fächer der Grundlagen-, Schwerpunkt- und Ergänzungsbereiche wie in Artikel 19 dieses Reglements aufgeführt sowie der Endnote der interdisziplinären Arbeit, beträgt 4.0 oder mehr;
 - b) höchstens zwei Endnoten liegen unter 4.0;
 - c) die Differenz der Endnoten der ungenügenden Fächer zur Note 4.0 beträgt maximal 2.
 
 <sup>3</sup> Das Bestehen des schulischen Teils des EFZ wird in der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011 geregelt.
 
-<sup>4</sup> Das Qualifikationsverfahren des schulischen Teils des EFZ ist bestanden, wenn folgende Bedingungen in den Endnoten erfüllt sind:
+<sup>4</sup> Das Qualifikationsverfahren des schulischen Teils des EFZ ist bestanden, wenn folgende Bedingungen in den Endnoten kummulativ erfüllt sind: \*
 
 - a) die Gesamtnote beträgt 4.0 oder mehr;
 - b) höchstens zwei Endnoten liegen unter 4.0;
@@ -323,7 +322,7 @@ beschliesst:[^1]
 
 ###### Art. 29 Eröffnung der Ergebnisse
 
-<sup>1</sup> Da das Bestehen der schulischen Teile der BM und des EFZ Voraussetzung für das Antreten des betrieblichen Praktikums ist, sind die Direktionen der Handelsmittelschulen dazu befugt, den Lernenden die Ergebnisse der schulischen Teile BM und EFZ der Abschlussprüfungen zu kommunizieren.
+<sup>1</sup> Auf Basis der Vorgaben des Artikels 21 Absatz 2 sind die Direktionen der Handelsmittelschulen dazu befugt, den Lernenden die Ergebnisse der schulischen Teile BM und EFZ der Abschlussprüfungen zu kommunizieren. \*
 
 <sup>2</sup> Werden die Abschlussprüfungen (schulischer Teil der BM, des EFZ oder beide Teile) nicht bestanden, teilt die Schuldirektion dem Kandidaten mit, unter welchen Bedingungen die Prüfungen wiederholt werden können.
 
@@ -403,11 +402,53 @@ CSW BO/Abl. 35/2015
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 19.08.2015 | 01.08.2015 | Erlass | Erstfassung | BO/Abl. 35/2015 |
+| 24.10.2018 | 01.09.2018 | Art. 4 Abs. 1 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 5 Abs. 3 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 9 Abs. 2, c) | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 10 | Titel geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 10 Abs. 3 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 17 Abs. 3 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 18 Abs. 2 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 21 Abs. 2 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 21 Abs. 2, a) | eingefügt | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 21 Abs. 2, b) | eingefügt | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 22 | aufgehoben | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 24 Abs. 2 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 24 Abs. 5, d) | aufgehoben | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 24 Abs. 5, f) | aufgehoben | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 24 Abs. 6 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 25 | Titel geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 25 Abs. 1 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 25 Abs. 2 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 25 Abs. 2, a) | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 25 Abs. 4 | geändert | RO/AGS 2018-059 |
+| 24.10.2018 | 01.09.2018 | Art. 29 Abs. 1 | geändert | RO/AGS 2018-059 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 19.08.2015 | 01.08.2015 | Erstfassung | BO/Abl. 35/2015 |
+| Art. 4 Abs. 1 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 5 Abs. 3 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 9 Abs. 2, c) | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 10 | 24.10.2018 | 01.09.2018 | Titel geändert | RO/AGS 2018-059 |
+| Art. 10 Abs. 3 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 17 Abs. 3 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 18 Abs. 2 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 21 Abs. 2 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 21 Abs. 2, a) | 24.10.2018 | 01.09.2018 | eingefügt | RO/AGS 2018-059 |
+| Art. 21 Abs. 2, b) | 24.10.2018 | 01.09.2018 | eingefügt | RO/AGS 2018-059 |
+| Art. 22 | 24.10.2018 | 01.09.2018 | aufgehoben | RO/AGS 2018-059 |
+| Art. 24 Abs. 2 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 24 Abs. 5, d) | 24.10.2018 | 01.09.2018 | aufgehoben | RO/AGS 2018-059 |
+| Art. 24 Abs. 5, f) | 24.10.2018 | 01.09.2018 | aufgehoben | RO/AGS 2018-059 |
+| Art. 24 Abs. 6 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 25 | 24.10.2018 | 01.09.2018 | Titel geändert | RO/AGS 2018-059 |
+| Art. 25 Abs. 1 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 25 Abs. 2 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 25 Abs. 2, a) | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 25 Abs. 4 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
+| Art. 29 Abs. 1 | 24.10.2018 | 01.09.2018 | geändert | RO/AGS 2018-059 |
 
 [^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann und Frau.
