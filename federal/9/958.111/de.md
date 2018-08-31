@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Verordnung vom 3. Dezember 2015 der Eidgenössischen Finanzmarktaufsicht über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)"
 short: "FinfraV-FINMA"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-de-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20180901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Eidgenössischen Finanzmarktaufsicht
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)
-vom 3. Dezember 2015 (Stand am 1. März 2017)
+vom 3. Dezember 2015 (Stand am 1. September 2018)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf Artikel 15 Absatz 3 des Börsengesetzes vom 24. März 19951 (BEHG),
@@ -31,9 +31,7 @@ verordnet:
 (Art. 38 FinfraG; Art. 15 BEHG)
 
 Art. 1
-1 Die Effektenhändler5
-
-nach BEHG und die an einem Handelsplatz zugelassenen
+1 Die Effektenhändler5 nach BEHG und die an einem Handelsplatz zugelassenen
 Teilnehmer6 zeichnen die Aufträge und Abschlüsse, die nach Artikel 30 der BEHV
 und Artikel 36 FinfraV aufgezeichnet werden müssen, in einem Journal beziehungsweise in Teiljournalen (Journal) auf, unabhängig davon, ob die Effekten oder
 Derivate an einem Handelsplatz gehandelt werden oder nicht.
@@ -364,9 +362,28 @@ Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. Mär
 5
 
 958.111
-Art. 11
 
 Finanzmarktinfrastrukturen
+
+3 Keine Meldepflicht entsteht, wenn:
+
+a.
+
+das Erreichen eines Grenzwerts gemeldet worden ist und dieser überschritten
+wird, ohne dass der nächsthöhere Grenzwert erreicht oder überschritten
+wird;
+
+b.
+
+das Erreichen oder Überschreiten eines Grenzwerts gemeldet worden ist und
+dieser von oben wieder erreicht wird, ohne dass der nächsthöhere Grenzwert
+erreicht oder überschritten worden ist;
+
+c.
+
+ein Grenzwert innerhalb eines Börsentages vorübergehend erreicht, überoder unterschritten wird.
+
+Art. 11
 
 Indirekter Erwerb und indirekte Veräusserung
 (Art. 120 Abs. 5, 123 Abs. 1 FinfraG)
@@ -411,6 +428,12 @@ Entstehen der Meldepflicht
 
 dung des Anspruchs auf Erwerb oder Veräusserung von Beteiligungspapieren (Verpflichtungsgeschäft), unabhängig davon, ob dieser Anspruch einer Bedingung unterliegt. Der Hinweis auf eine Erwerbs- oder eine Veräusserungsabsicht löst, sofern
 damit keine Rechtspflichten verbunden sind, keine Meldepflicht aus.
+6
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
 2 Die Entstehung der Meldepflicht im Zeitpunkt des Verpflichtungsgeschäfts gemäss
 
 Absatz 1 und ein damit verbundenes Auseinanderfallen von wirtschaftlicher Berechtigung und Stimmrechtsausübung lösen weder für den Erwerber noch für den Veräusserer eine separate Meldepflicht gemäss Artikel 120 Absatz 3 FinfraG aus.
@@ -421,13 +444,7 @@ Meldepflicht für Gesellschaften mit Sitz in der Schweiz mit der entsprechenden
 Veröffentlichung im Schweizerischen Handelsamtsblatt. Für Gesellschaften mit Sitz
 im Ausland, deren Beteiligungspapiere ganz oder teilweise in der Schweiz hauptkotiert sind, entsteht die Meldepflicht im Zeitpunkt der Veröffentlichung gemäss
 Artikel 115 Absatz 3 FinfraV .
-6
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
 Art. 14
-
-958.111
 
 Berechnung der zu meldenden Positionen
 (Art. 120 Abs. 1 und 3, 123 Abs. 1 FinfraG)
@@ -463,12 +480,18 @@ massgebend.
 Art. 15
 
 Beteiligungsderivate
-(Art. 120 Abs. 1 , 4 und 5, 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1, 4 und 5, 123 Abs. 1 FinfraG)
 
 1 Beteiligungsderivate im Sinne dieser Verordnung sind Instrumente, deren Wert
 
 sich zumindest teilweise vom Wert oder der Wertentwicklung von Beteiligungspapieren von Gesellschaften gemäss Artikel 120 Absatz 1 FinfraG ableitet.
 2 Zu melden sind:
+
+7
+
+958.111
+
+Finanzmarktinfrastrukturen
 
 a.
 
@@ -489,13 +512,7 @@ weitere Differenzgeschäfte wie Contracts for Difference, Financial Futures.
 
 gungsderivaten ist erneut zu melden, wenn dadurch einer der Grenzwerte nach
 Artikel 120 Absatz 1 FinfraG erreicht, über- oder unterschritten wird.
-
-7
-
-958.111
 Art. 16
-
-Finanzmarktinfrastrukturen
 
 Weitere zu meldende Tatbestände
 (Art. 120 Abs. 1 und 4, 123 Abs. 1 FinfraG)
@@ -540,6 +557,16 @@ von Effekten mit Rückkaufsverpflichtung (Repo-Geschäfte) oder Sicherungsübere
 2 Meldepflichtig ist nur die Vertragspartei, welche im Rahmen solcher Geschäfte die
 
 Effekten vorübergehend übernimmt:
+9
+
+8
+
+SR 951.31
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
 a.
 
 bei Leihgeschäften: der Borger oder die Borgerin;
@@ -561,18 +588,7 @@ Absatz 1 FinfraG erneut eine Meldepflicht.
 4 Leihgeschäfte und Geschäfte mit Rückkaufsverpflichtungen sind nicht zu melden,
 
 sofern sie standardisiert über Handelsplattformen zum Zweck der Liquiditätsbewirtschaftung abgewickelt werden.
-
-9
-
-8
-
-SR 951.31
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
 Art. 18
-
-958.111
 
 Kollektive Kapitalanlagen
 (Art. 120 Abs. 1, 121, 123 Abs. 1 FinfraG)
@@ -617,6 +633,16 @@ gendes voraus:
 10
 11
 
+SR 951.31
+Weil es sich bei den Bewilligungsträgern überwiegend um Gesellschaften handelt, wird
+hier auf die Paarform verzichtet.
+
+9
+
+958.111
+
+Finanzmarktinfrastrukturen
+
 a.
 
 Personelle Unabhängigkeit: Die die Ausübung des Stimmrechts kontrollierenden Personen der Fondsleitung oder der Gesellschaft handeln unabhängig
@@ -631,16 +657,6 @@ auf die Stimmrechtsausübung der Fondsleitung oder der Gesellschaft
 einwirken; und
 2. zwischen der Fondsleitung oder der Gesellschaft und der Konzernobergesellschaft oder anderen Gesellschaften, die von ihr beherrscht werden, keine Informationen ausgetauscht oder verbreitet werden, die sich
 auf die Stimmrechtsausübung auswirken können.
-
-SR 951.31
-Weil es sich bei den Bewilligungsträgern überwiegend um Gesellschaften handelt, wird
-hier auf die Paarform verzichtet.
-
-9
-
-958.111
-
-Finanzmarktinfrastrukturen
 
 6 In den Fällen nach Absatz 3 muss der Konzern der zuständigen Offenlegungsstelle
 
@@ -686,7 +702,15 @@ Abrechnung oder Abwicklung von Geschäften halten.
 
 2 Die Berechnung nach Absatz 1 ist nur zulässig, sofern für diese Anteile keine
 
-Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsführung des Emittenten12 Einfluss zu nehmen, und der Stimmrechtsanteil insgesamt
+Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsfüh-
+
+10
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
+rung des Emittenten12 Einfluss zu nehmen, und der Stimmrechtsanteil insgesamt
 10 Prozent der Stimmrechte nicht übersteigt.
 3 Beteiligungspapiere für interne Sondervermögen nach Artikel 4 KAG13 sind den
 
@@ -702,20 +726,6 @@ der Veröffentlichung der Voranmeldung des Übernahmeangebots oder des
 Prospekts zu diesem Angebot (Angebotsprospekt) bis zum Ende der Nachfrist gelten
 für folgende Personen ausschliesslich die von der Übernahmekommission gestützt
 auf Artikel 134 Absatz 5 FinfraG erlassenen Meldepflichten:
-
-12
-13
-
-10
-
-Weil es sich bei den Emittenten überwiegend um juristische Personen handelt, wird hier
-auf die Paarform verzichtet.
-SR 951.31
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
-
 a.
 
 den Anbieter14;
@@ -756,6 +766,22 @@ pflicht sind rechtzeitig vor dem beabsichtigten Geschäft an die zuständige Off
 
 legungsstelle ausnahmsweise eintreten.
 
+12
+13
+14
+
+Weil es sich bei den Emittenten überwiegend um juristische Personen handelt, wird hier
+auf die Paarform verzichtet.
+SR 951.31
+Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier
+auf die Paarform verzichtet.
+
+11
+
+958.111
+
+Finanzmarktinfrastrukturen
+
 2. Abschnitt: Meldung und Veröffentlichung
 Art. 22
 
@@ -763,8 +789,6 @@ Inhalt der Meldung
 (Art. 123 Abs. 1 FinfraG)
 
 1 Die Meldung enthält folgende Angaben:
-
-14
 
 a.
 
@@ -778,19 +802,7 @@ b.
 Meldepflicht auslösender Sachverhalt wie:
 1. Erwerb,
 2. Veräusserung,
-
-Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier
-auf die Paarform verzichtet.
-
-11
-
-958.111
-
-Finanzmarktinfrastrukturen
-
-3.
-
-Übertragung der Stimmrechte zur Ausübung nach freiem Ermessen
+3. Übertragung der Stimmrechte zur Ausübung nach freiem Ermessen
 (Artikel 120 Absatz 3 FinfraG),
 4. Ausübung oder Nicht-Ausübung von Beteiligungsderivaten nach Artikel 15,
 5. Effektenleihe und vergleichbare Geschäfte nach Artikel 17,
@@ -799,6 +811,7 @@ Finanzmarktinfrastrukturen
 8. Begründung einer gemeinsamen Absprache,
 9. Änderung in der Zusammensetzung einer Gruppe, oder
 10. Änderung gemeldeter Angaben;
+
 c.
 
 Datum der Entstehung der Meldepflicht;
@@ -826,11 +839,17 @@ indirekt beherrscht (konsolidierte Meldung);
 
 12
 
+Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017
+(AS 2017 547).
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
 b.
 
 beim Handeln in gemeinsamer Absprache oder als organisierte Gruppe nach
-Artikel 12: die Angaben gemäss Artikel 121 FinfraG und Artikel 12 Absatz
-3 dieser Verordnung;
+Artikel 12: die Angaben gemäss Artikel 121 FinfraG und Artikel 12 Absatz 3 dieser Verordnung;
 
 c.
 
@@ -846,13 +865,6 @@ sind: die Angabe der wesentlichen Bedingungen wie:
 4. den Ausübungspreis,
 5. die Ausübungsfrist,
 6. die Ausübungsart;
-
-Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017
-(AS 2017 547).
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
 
 e.
 
@@ -892,6 +904,12 @@ Börsentage.
 3 Die Gesellschaft hat die Meldung innert zwei Börsentagen nach Eintreffen der
 
 Meldung zu veröffentlichen.
+13
+
+958.111
+
+Finanzmarktinfrastrukturen
+
 4 Bei Transaktionen in eigenen Effekten hat die Gesellschaft innert vier Börsentagen
 
 nach Entstehen der Meldepflicht sowohl die Meldung an die zuständige Offenlegungsstelle als auch die Veröffentlichung vorzunehmen.
@@ -907,13 +925,6 @@ zuständigen Offenlegungsstelle betriebene elektronische Veröffentlichungsplatt
 
 fehlerhaft beziehungsweise unvollständig vor, so können die Offenlegungsstellen
 umgehend die vorgeschriebenen Informationen publizieren und der Gesellschaft die
-
-13
-
-958.111
-
-Finanzmarktinfrastrukturen
-
 durch die Ersatzmassnahme anfallenden Kosten auferlegen. Die Offenlegungsstellen
 können die Gründe für die Ersatzmassnahme veröffentlichen. Die Gesellschaft ist
 vorgängig zu informieren.
@@ -961,6 +972,13 @@ Erleichterungen (Art. 26).
 
 einer anderen Börse übertragen werden; die Regelung der Zusammenarbeit ist der
 FINMA zur Genehmigung zu unterbreiten.
+
+14
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
 3 Die Offenlegungsstellen informieren die Öffentlichkeit laufend über ihre Praxis.
 
 Sie können Mitteilungen und Reglemente erlassen und Informationen, die zur Erfüllung des Gesetzeszwecks notwendig sind, in geeigneter Weise publizieren. Die
@@ -978,13 +996,6 @@ Verfahren
 1 Gesuche um Vorabentscheid (Art. 21) sowie um Ausnahmen und Erleichterungen
 
 (Art. 26) haben eine Sachverhaltsdarstellung, einen Antrag und eine Begründung zu
-
-14
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
-
 enthalten. Die Sachverhaltsdarstellung ist mit geeigneten Unterlagen zu dokumentieren und hat sämtliche Angaben nach Artikel 22 zu enthalten.
 2 Die Offenlegungsstelle erlässt gegenüber Gesuchstellern und Gesuchstellerinnen
 
@@ -1026,6 +1037,12 @@ Untersuchungen
 
 Die FINMA kann die Offenlegungsstellen anweisen, Untersuchungen durchzuführen.
 
+15
+
+958.111
+
+Finanzmarktinfrastrukturen
+
 6. Kapitel: Pflicht zur Unterbreitung eines Angebots
 1. Abschnitt: Angebotspflicht
 Art. 30
@@ -1037,13 +1054,7 @@ Neben Artikel 135 FinfraG und den nachfolgenden Bestimmungen sind auf das
 Pflichtangebot die Artikel 125–134, 136–141, 152 sowie 163 FinfraG sowie die
 Ausführungsbestimmungen des Bundesrates und der Übernahmekommission über die
 öffentlichen Kaufangebote anwendbar.
-
-15
-
-958.111
 Art. 31
-
-Finanzmarktinfrastrukturen
 
 Grundsatz
 (Art. 135 Abs. 1 und 4 FinfraG)
@@ -1083,7 +1094,14 @@ sind oder nicht.
 
 der Berechnung ausgenommen sind Stimmrechte, deren Ausübung ausschliesslich auf einer Vollmacht zur Vertretung an einer Generalversammlung
 beruht.
+
+16
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
 Art. 35
+
+958.111
 
 Gegenstand des Pflichtangebots
 (Art. 135 Abs. 1 und 4 FinfraG)
@@ -1103,12 +1121,6 @@ Art. 36
 Unterlag die Person, die bisher an den Beteiligungspapieren berechtigt war, nach der
 Übergangsregelung von Artikel 163 FinfraG der Pflicht, beim Überschreiten der
 Grenze von 50 Prozent der Stimmrechte ein Angebot für alle Beteiligungspapiere zu
-16
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
-
 unterbreiten, so geht diese Pflicht auf die Person über, die eine Beteiligung zwischen
 33⅓ und 50 Prozent der Stimmrechte erwirbt, wenn sie nach Artikel 136 Absatz 2
 FinfraG von der Angebotspflicht befreit ist.
@@ -1156,6 +1168,12 @@ Grenzwertes unterbreitet werden.
 
 gewähren.
 
+17
+
+958.111
+
+Finanzmarktinfrastrukturen
+
 2. Abschnitt: Ausnahmen von der Angebotspflicht
 Art. 40
 
@@ -1172,13 +1190,8 @@ eines Verlusts durchgeführten Kapitalherabsetzung und umgehenden Kapitalerhöhu
 b.
 
 Banken oder Effektenhändler nach BEHG allein oder als Syndikat im Rahmen einer Emission Beteiligungspapiere fest übernehmen und sich verpflichten, die den Grenzwert übersteigende Anzahl von Beteiligungspapieren innerhalb von drei Monaten ab Überschreitung des Grenzwertes wieder
-17
-
-958.111
-
-Finanzmarktinfrastrukturen
-
 zu veräussern und die Veräusserung innert dieser Frist auch tatsächlich erfolgt.
+
 2 Die Beanspruchung einer Ausnahme nach Absatz 1 oder nach Artikel 136 Absatz 2
 
 FinfraG ist der Übernahmekommission zu melden. Diese eröffnet innert fünf Börsentagen ein Verwaltungsverfahren, wenn sie Grund zur Annahme hat, dass die
@@ -1220,6 +1233,11 @@ besondere können der erwerbenden Person Verpflichtungen für die Zukunft auferl
 
 Beteiligung von über 33⅓ Prozent erwirbt, auch wenn dieser nach Artikel 136
 Absatz 2 FinfraG von der Angebotspflicht befreit ist.
+18
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
 
 3. Abschnitt: Ermittlung des Angebotspreises
 Art. 42
@@ -1234,13 +1252,6 @@ gesellschaft mindestens dem Börsenkurs entsprechen.
 
 volumengewichteten Durchschnittskurs der börslichen Abschlüsse der letzten 60
 Börsentage vor Veröffentlichung des Angebots beziehungsweise der Voranmeldung.
-
-18
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
-
 3 Er ist von den erheblichen Kurseinflüssen durch besondere Ereignisse, wie Divi-
 
 dendenausschüttung oder Kapitaltransaktionen, denen er innerhalb dieses Zeitraums
@@ -1277,22 +1288,23 @@ neben den Hauptleistungen andere wesentliche Leistungen erbracht, hat sie insbes
 
 gungspapiere nach Absatz 3 zu prüfen sowie die Angemessenheit der Erhöhung oder
 der Minderung nach Absatz 4 zu bestätigen und ihre Berechnungen aufzuzeigen.
-Art. 44
-
-Indirekter vorausgegangener Erwerb
-(Art. 135 Abs. 2–4 FinfraG)
-
-1 Erfolgte der vorausgegangene Erwerb indirekt im Sinne von Artikel 32 in Verbin-
-
-dung mit Artikel 11 Buchstabe c, so hat der Anbieter den auf die Beteiligungspapiere der Zielgesellschaft entfallenden Anteil des bezahlten Preises im Angebotsprospekt offenzulegen.
-2 Die Bewertung dieses Anteils ist durch eine Prüfstelle zu überprüfen.
 
 19
 
 958.111
-Art. 45
+Art. 44
 
 Finanzmarktinfrastrukturen
+
+Indirekter vorausgegangener Erwerb
+(Art. 135 Abs. 2–4 FinfraG)
+
+1 Erfolgte der vorausgegangene Erwerb indirekt im Sinne von Artikel 32 in Ver-
+
+bindung mit Artikel 11 Buchstabe c, so hat der Anbieter den auf die Beteiligungspapiere der Zielgesellschaft entfallenden Anteil des bezahlten Preises im Angebotsprospekt offenzulegen.
+2 Die Bewertung dieses Anteils ist durch eine Prüfstelle zu überprüfen.
+
+Art. 45
 
 Abgeltung des Angebotspreises
 (Art. 135 Abs. 2–4 FinfraG)
@@ -1334,20 +1346,19 @@ untersuchen ist.
 involvierten Behörden und Stellen wahren dabei das Amts-, Berufs- und
 Geschäftsgeheimnis und verwenden die erhaltenen Informationen und sachbezogenen Unterlagen ausschliesslich zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben.
 
+20
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
 8. Kapitel: Schlussbestimmungen
 Art. 49
 
 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
-
-20
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
 Art. 50
-
-958.111
 
 Übergangsbestimmung zur Offenlegung von Beteiligungen
 
@@ -1394,22 +1405,260 @@ Eingefügt durch Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. Mä
 
 Finanzmarktinfrastrukturen
 
-Anhang 1
+Anhang 117
 (Art. 6 Abs. 1)
 
 Über eine zentrale Gegenpartei abzurechnende
-Derivatekategorien17
+Derivatekategorien
+I. OTC-Zinsderivate
+Art
+
+Referenzzins- Abwicklungs- Laufzeit
+satz
+währung
+
+Art der
+Option
+Abwicklungswährung
+
+Art des
+Nominalwerts
+
+1. Basis-Swap
+
+EURIBOR EUR
+
+28T–50J
+
+2. Basis-Swap
+
+LIBOR
+
+GBP
+
+28T–50J
+
+3. Basis-Swap
+
+LIBOR
+
+JPY
+
+28T–30J
+
+4. Basis-Swap
+
+LIBOR
+
+USD
+
+28T–50J
+
+5. Fixed-to-Float
+
+EURIBOR EUR
+
+28T–50J
+
+6. Fixed-to-Float
+
+LIBOR
+
+GBP
+
+28T–50J
+
+7. Fixed-to-Float
+
+LIBOR
+
+JPY
+
+28T–30J
+
+8. Fixed-to-Float
+
+LIBOR
+
+USD
+
+28T–50J
+
+9. Forward Rate
+Agreement
+10. Forward Rate
+Agreement
+11. Forward Rate
+Agreement
+12. Overnight Index
+Swap
+13. Overnight Index
+Swap
+14. Overnight Index
+Swap
+
+EURIBOR EUR
+
+3T–3J
+
+LIBOR
+
+GBP
+
+3T–3J
+
+LIBOR
+
+USD
+
+3T–3J
+
+EONIA
+
+EUR
+
+7T–3J
+
+FedFunds
+
+USD
+
+7T–3J
+
+SONIA
+
+GBP
+
+7T–3J
+
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+dieselbe
+Währung
+
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
+konstant oder
+variabel
 
 17
 
 22
 
-Zurzeit sind noch keine Derivatekategorien bestimmt, die über eine zentrale Gegenpartei
-abzurechnen sind.
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+nein
+
+Fassung gemäss Ziff. 1 der V der FINMA vom 3. Mai 2018, in Kraft seit 1. Sept. 2018
+(AS 2018 2387).
+
+958.111
 
 Finanzmarktinfrastrukturverordnung-FINMA
 
+II. OTC-Kreditderivate
+Art
+
+Unterart
+
+1. Index-CDs
+
+Index, nicht Europa
+tranchiert
+Index, nicht Europa
+tranchiert
+
+2. Index-CDs
+
+Region
+
+Referenzindex
+
+Abrechnungs- Serie
+währung
+
+Laufzeit
+
+iTraxx Europe Main EUR
+
+Ab 17
+
+5J
+
+iTraxx Europe
+Crossover
+
+Ab 17
+
+5J
+
+EUR
+
+23
+
 958.111
+
+Finanzmarktinfrastrukturen
+
 Anhang 2
 (Art. 49)
 
@@ -1418,18 +1667,12 @@ I
 Die Börsenverordnung-FINMA vom 25. Oktober 200818 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-...19
+…19
 
 18
 19
 
-[AS 2008 6521, 2011 6285, 2013 1117]
-Die Änderungen können unter AS 2015 5509 konsultiert werden.
-
-23
-
-958.111
-
 24
 
-Finanzmarktinfrastrukturen
+[AS 2008 6521, 2011 6285, 2013 1117]
+Die Änderungen können unter AS 2015 5509 konsultiert werden.
