@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/4433/show_as_json"
+version: "2018-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/4477/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 1. Mai 2018)
+Vom 6. Dezember 2011 (Stand 1. September 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -337,7 +337,7 @@ beschliesst:
 
 <sup>1</sup> Stellvertreterinnen und Stellvertreter erfüllen die gleichen Voraussetzungen wie die zu vertretende Fachperson; das Stellvertretungsverhältnis ist der zuständigen Behörde unter Beilage der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden, sofern § 29 nichts anderes bestimmt.
 
-<sup>2</sup> Für die Stellvertretung in Apotheken kann auf die Anforderungen an die praktische Weiterbildung gemäss § 35 Abs. 1 verzichtet werden. \*
+<sup>2</sup> … \*
 
 ###### § 29 Stellvertretung in den Gebieten der universitären Medizinalberufe, Psychotherapie und Drogerie \*
 
@@ -350,6 +350,21 @@ beschliesst:
 <sup>4</sup> Die Bewilligung wird unbefristet erteilt.
 
 <sup>5</sup> Die Stellvertretungstätigkeit in Spitälern ist von der Bewilligungs- und Meldepflicht befreit.
+
+###### § 29a \* Eingeschränkte Stellvertretung in Apotheken
+
+<sup>1</sup> Für die Stellvertretung in Apotheken kann auf die Anforderungen an die praktische Weiterbildung gemäss § 35 Abs. 1 verzichtet werden, sofern folgende Nachweise alternativ erbracht werden:
+
+- a) Nachweis der Tätigkeit in einer öffentlichen Apotheke von mindestens sechs Monaten in einem Pensum von 100 Stellenprozenten;
+- b) Nachweis der Tätigkeit in der Apotheke, für welche die Bewilligung erteilt wird, von mindestens drei Monaten in einem Pensum von 100 Stellenprozenten.
+
+<sup>2</sup> Die Bewilligung berechtigt zu Vertretungen während maximal zwanzig Stunden pro Woche sowie während maximal vier Wochen pro Jahr.
+
+<sup>3</sup> Pro Apotheke wird in der Regel eine Vertretung bewilligt.
+
+<sup>4</sup> Während der Vertretung muss die fachliche Rücksprache mit der Inhaberin oder dem Inhaber der Berufsausübungsbewilligung gemäss § 30 GesG gewährleistet sein.
+
+<sup>5</sup> Die Bewilligung wird für drei Jahre befristet erteilt. Sie kann verlängert werden.
 
 ## VII.3. Assistenz
 
@@ -664,10 +679,8 @@ KB 10.12.2011
 | 07.07.2015 | 16.07.2015 | § 9 Abs. 4 | geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 13 Abs. 1 | geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 13 Abs. 1, lit. a) | geändert | KB 15.07.2015 |
-| 07.07.2015 | 16.07.2015 | § 28 Abs. 2 | eingefügt | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 29 | Titel geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 29 Abs. 1 | geändert | KB 15.07.2015 |
-| 07.07.2015 | 16.07.2015 | § 29 Abs. 3 | geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 30 Abs. 2 | geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 31 Abs. 1 | aufgehoben | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 31 Abs. 3 | geändert | KB 15.07.2015 |
@@ -720,7 +733,6 @@ KB 10.12.2011
 | 24.04.2018 | 01.05.2018 | § 20 Abs. 2, lit. c) | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | Titel VII. | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 27 Abs. 1 | geändert | KB 28.04.2018 |
-| 24.04.2018 | 01.05.2018 | § 28 Abs. 2 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 29 Abs. 2 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 29 Abs. 3 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 31 Abs. 2 | aufgehoben | KB 28.04.2018 |
@@ -734,6 +746,8 @@ KB 10.12.2011
 | 24.04.2018 | 01.05.2018 | § 46 Abs. 1 | geändert | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | Titel X.9. | aufgehoben | KB 28.04.2018 |
 | 24.04.2018 | 01.05.2018 | § 53a | aufgehoben | KB 28.04.2018 |
+| 14.08.2018 | 01.09.2018 | § 28 Abs. 2 | aufgehoben | KB 18.08.2018 |
+| 14.08.2018 | 01.09.2018 | § 29a | eingefügt | KB 18.08.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -776,13 +790,12 @@ KB 10.12.2011
 | § 20 Abs. 2, lit. c) | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | Titel VII. | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 27 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
-| § 28 Abs. 2 | 07.07.2015 | 16.07.2015 | eingefügt | KB 15.07.2015 |
-| § 28 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 28 Abs. 2 | 14.08.2018 | 01.09.2018 | aufgehoben | KB 18.08.2018 |
 | § 29 | 07.07.2015 | 16.07.2015 | Titel geändert | KB 15.07.2015 |
 | § 29 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 29 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
-| § 29 Abs. 3 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 29 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
+| § 29a | 14.08.2018 | 01.09.2018 | eingefügt | KB 18.08.2018 |
 | § 30 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 31 Abs. 1 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 31 Abs. 2 | 24.04.2018 | 01.05.2018 | aufgehoben | KB 28.04.2018 |
