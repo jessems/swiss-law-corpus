@@ -3,213 +3,87 @@ jurisdiction: "UR"
 number: "30.2122"
 title: "Reglement über die amtlichen Medizinalpersonen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/256755/de"
+version: "2018-09-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/30.2122/versions/1154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17572"
-format: "pdf"
+format: "lexwork"
 ---
 
 30.2122
 
-Kanton Uri
+Reglement<br>über die amtlichen Medizinalpersonen
 
-Reglement
-über die amtlichen Medizinalpersonen
-Vom 23. Juni 2009 (Stand 1. Januar 2009)
+Vom 23.06.2009 (Stand 01.09.2018)
+
 Der Regierungsrat des Kantons Uri,
-gestützt auf
-RB 30.2111),
 
-Artikel 12
-
-Absatz 2
-
-des
-
-Gesundheitsgesetzes
-
-(GG,
+gestützt auf Artikel 12 Absatz 2 des Gesundheitsgesetzes (GG, RB 30.2111),
 
 beschliesst:
-Artikel 1
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement bestimmt die Aufgaben und die Anstellungsbedingungen der amtlichen Medizinalpersonen. Dazu zählen die Kantonsärztin oder
-der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die
-Kantonsapothekerin oder der Kantonsapotheker.
-1
+<sup>1</sup> Dieses Reglement bestimmt die Aufgaben und die Anstellungsbedingungen der amtlichen Medizinalpersonen. Dazu zählen die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker.
 
-Artikel 2
+###### Artikel 2 Gemeinsame Aufgaben
 
-Gemeinsame Aufgaben
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker beraten und unterstützen den Regierungsrat und die Direktionen in allen Fragen des Gesundheitswesens. Sie erfüllen die durch die eidgenössische oder kantonale Gesetzgebung übertragenen Aufgaben und vertreten den Kanton in den entsprechenden Fachgremien. Zudem erstatten sie der Gesundheits-, Sozial- und Umweltdirektion jährlich Bericht über ihre Tätigkeiten.
 
-Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der
-Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker
-beraten und unterstützen den Regierungsrat und die Direktionen in allen
-Fragen des Gesundheitswesens. Sie erfüllen die durch die eidgenössische
-oder kantonale Gesetzgebung übertragenen Aufgaben und vertreten den
-Kanton in den entsprechenden Fachgremien. Zudem erstatten sie der Gesundheits-, Sozial- und Umweltdirektion jährlich Bericht über ihre Tätigkeiten.
-1
+###### Artikel 3 Kantonsärztin oder Kantonsarzt
 
-Artikel 3
+<sup>1</sup> Neben den Aufgaben in Artikel 2 hat die Kantonsärztin oder der Kantonsarzt namentlich:
 
-Kantonsärztin oder Kantonsarzt
+- a) Aufgaben im Bereich der übertragbaren Krankheiten, des Betäubungsmittelswesens und der ausserkantonalen Hospitalisationen wahrzunehmen
+- b) bei der gesundheitspolizeilichen Aufsicht und den entsprechenden Inspektionen mitzuwirken
+- c) die Schulärztinnen und Schulärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion zu koordinieren
+- d) im Koordinierten Sanitätsdienst (KSD) mitzuwirken und fachtechnische Aufgaben im Bereich des Rettungs- und Notfalldienstes wahrzunehmen
+- e) \* …
 
-Neben den Aufgaben in Artikel 2 hat die Kantonsärztin oder der Kantonsarzt namentlich:
-1
+###### Artikel 4 Kantonszahnärztin oder Kantonszahnarzt
 
-a)
-b)
+<sup>1</sup> Neben den Aufgaben in Artikel 2 hat die Kantonszahnärztin oder der Kantonszahnarzt namentlich:
 
-Aufgaben im Bereich der übertragbaren Krankheiten, des Betäubungsmittelswesens und der ausserkantonalen Hospitalisationen
-wahrzunehmen
-bei der gesundheitspolizeilichen Aufsicht und den entsprechenden Inspektionen mitzuwirken
-1
+- a) die fachliche Beurteilung von zahnärztlichen Behandlungsvorschlägen im Sozialbereich und im Asylwesen vorzunehmen
+- b) die Schulzahnärztinnen und Schulzahnärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion zu koordinieren
 
-* Änderungstabellen am Schluss des Erlasses
+###### Artikel 5 Kantonsapothekerin oder Kantonsapotheker
 
-30.2122
-c)
-d)
-e)
+<sup>1</sup> Neben den Aufgaben in Artikel 2 hat die Kantonsapothekerin oder der Kantonsapotheker namentlich:
 
-Kanton Uri
+- a) die Kontrolle aller Betriebe, die Heilmittel herstellen, lagern, vertreiben oder abgeben, soweit der Kanton dafür zuständig ist, durchzuführen
+- b) die Überwachung der im Heilmittelbereich tätigen Personen und des gesamten Heilmittelverkehrs (Werbung, Anzeigen, Publikationen etc.) auf dem Kantonsgebiet in Zusammenarbeit mit dem Schweizerischen Heilmittelinstitut (Swissmedic) und weiteren Behörden auszuüben
+- c) die Kontrolle über den Betäubungsmittelverkehr durchzuführen
 
-die Schulärztinnen und Schulärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion zu koordinieren
-im Koordinierten Sanitätsdienst (KSD) mitzuwirken und fachtechnische Aufgaben im Bereich des Rettungs- und Notfalldienstes wahrzunehmen
-für Strafuntersuchungs- und Gerichtsbehörden Fachbegutachtungen
-vorzunehmen
+###### Artikel 6 Stellvertretung
 
-Artikel 4
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker weisen ihrer Stellvertretung die Aufgaben mit dem Einverständnis der Gesundheits-, Sozial und Umweltdirektion zu.
 
-Kantonszahnärztin oder Kantonszahnarzt
+###### Artikel 7 Anstellungsbedingungen
 
-Neben den Aufgaben in Artikel 2 hat die Kantonszahnärztin oder der
-Kantonszahnarzt namentlich:
-1
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker sowie deren allfällige Stellvertretung sind nebenamtlich beauftragt.
 
-a)
-b)
+<sup>2</sup> Die Entschädigung richtet sich nach der Nebenamtsverordnung (RB 2.2251). Abweichende Vereinbarungen im Rahmen der Zusammenarbeit mit anderen Kantonen oder Dritten sind vorbehalten.
 
-die fachliche Beurteilung von zahnärztlichen Behandlungsvorschlägen im Sozialbereich und im Asylwesen vorzunehmen
-die Schulzahnärztinnen und Schulzahnärzte zu beaufsichtigen und
-ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion
-zu koordinieren
+###### Artikel 8 Aufhebung bisherigen Rechts
 
-Artikel 5
+<sup>1</sup> Das Reglement vom 3. Juli 1989 für den Kantonsarzt wird aufgehoben.
 
-Kantonsapothekerin oder Kantonsapotheker
+###### Artikel 9 Inkrafttreten
 
-Neben den Aufgaben in Artikel 2 hat die Kantonsapothekerin oder der
-Kantonsapotheker namentlich:
-1
-
-a)
-b)
-
-c)
-
-die Kontrolle aller Betriebe, die Heilmittel herstellen, lagern, vertreiben oder abgeben, soweit der Kanton dafür zuständig ist, durchzuführen
-die Überwachung der im Heilmittelbereich tätigen Personen und des
-gesamten Heilmittelverkehrs (Werbung, Anzeigen, Publikationen etc.)
-auf dem Kantonsgebiet in Zusammenarbeit mit dem Schweizerischen
-Heilmittelinstitut (Swissmedic) und weiteren Behörden auszuüben
-die Kontrolle über den Betäubungsmittelverkehr durchzuführen
-
-Artikel 6
-
-Stellvertretung
-
-Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der
-Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker
-weisen ihrer Stellvertretung die Aufgaben mit dem Einverständnis der Gesundheits-, Sozial und Umweltdirektion zu.
-1
-
-2
-
-30.2122
-
-Kanton Uri
-Artikel 7
-
-Anstellungsbedingungen
-
-Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der
-Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker
-sowie deren allfällige Stellvertretung sind nebenamtlich beauftragt.
-1
-
-Die Entschädigung richtet sich nach der Nebenamtsverordnung
-(RB 2.2251). Abweichende Vereinbarungen im Rahmen der Zusammenarbeit mit anderen Kantonen oder Dritten sind vorbehalten.
-2
-
-Artikel 8
-1
-
-Das Reglement vom 3. Juli 1989 für den Kantonsarzt wird aufgehoben.
-
-Artikel 9
-1
-
-Aufhebung bisherigen Rechts
-
-Inkrafttreten
-
-Dieses Reglement tritt rückwirkend auf den 1. Januar 2009 in Kraft.
-
-3
-
-30.2122
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-23.06.2009
-
-01.01.2009
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 
 AB 03.07.2009
 
-4
+# Änderungstabelle - Nach Beschluss
 
-30.2122
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 23.06.2009 | 01.01.2009 | Erlass | Erstfassung | AB 03.07.2009 |
+| 03.04.2018 | 01.09.2018 | Artikel 3 Abs. 1, e) | aufgehoben | -⁠ |
 
-Kanton Uri
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-23.06.2009
-
-01.01.2009
-
-Erstfassung
-
-AB 03.07.2009
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.06.2009 | 01.01.2009 | Erstfassung | AB 03.07.2009 |
+| Artikel 3 Abs. 1, e) | 03.04.2018 | 01.09.2018 | aufgehoben | -⁠ |
