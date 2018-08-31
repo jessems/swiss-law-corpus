@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/91390/de"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/184618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 177.22
 
 Verordnung des Grossen Rates über die Besoldung des
-Staatspersonals (Besoldungsverordnung)
-vom 18. November 1998 (Stand 1. Januar 2016)
+Staatspersonals (Besoldungsverordnung; BesVO)
+vom 18. November 1998 (Stand 1. September 2018)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -46,13 +46,16 @@ Entschädigungen im Zusammenhang mit der Wohnsitzpflicht für Polizeibeamtinnen 
 1
 
 177.22
-
-Besoldungsverordnung (BesVO)
-
 § 3
+
+BesVO
+
 Vereinbarungen des Regierungsrates
-1 Der Regierungsrat trifft Vereinbarungen mit anderen Kantonen oder mit Institutionen über die Besoldung der von diesen gestellten Mitarbeiterinnen und Mitarbeiter.
+
+Der Regierungsrat trifft Vereinbarungen mit anderen Kantonen oder mit Institutionen über die Besoldung der von diesen gestellten Mitarbeiterinnen und Mitarbeiter.
 2 … *
+1
+
 § 4
 Begriffe
 1 Magistratspersonen sind:
@@ -95,15 +98,19 @@ oder Belastungen vorübergehender Natur.
 
 Jetzt Familienzulagen; SR 836.2.
 
-Besoldungsverordnung (BesVO)
-
 177.22
 
+BesVO
+
 § 7
+
 Einreihungsplan
-1 Der Einreihungsplan enthält nach Funktionsbereichen und Besoldungsklassen geordnete Richtpositionen. Er ist Bestandteil dieser Verordnung (Anhang 1).
+
+Der Einreihungsplan enthält nach Funktionsbereichen und Besoldungsklassen geordnete Richtpositionen. Er ist Bestandteil dieser Verordnung (Anhang 1).
 2 Der Regierungsrat umschreibt die einzelnen Richtpositionen.
 3 Er passt diese Umschreibungen veränderten Verhältnissen an, insbesondere bei Änderungen der Berufs- oder Funktionsbilder. Er achtet auf die Gleichstellung der Geschlechter.
+1
+
 § 8
 Zuordnung der Stellen
 1 Die Zuordnung der Stellen zu Besoldungsklassen erfolgt nach den Grundsätzen der
@@ -133,7 +140,7 @@ der Kaufkraft.
 
 177.22
 
-Besoldungsverordnung (BesVO)
+BesVO
 
 Die Festlegung erfolgt im Rahmen des Voranschlages. Massgebend sind insbesondere folgende Kriterien:
 1.
@@ -158,7 +165,8 @@ allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und der Privatwirts
 Wettbewerbsfähigkeit des Kantons auf dem Arbeitsmarkt;
 3.
 Finanzlage des Kantons.
-2 Für individuelle Besoldungsanpassungen steht jährlich mindestens 1 % der Gesamtlohnsumme zur Verfügung. Der Grosse Rat beschliesst im Rahmen des Voranschlages vor Ende November über einen allfällig höheren Prozentsatz.
+2 Für individuelle Besoldungsanpassungen stehen dem Regierungsrat jährlich bis
+zu 1 % der Gesamtlohnsumme zur Verfügung. Der Grosse Rat beschliesst im Rahmen des Voranschlages vor Ende November über einen allfällig höheren Prozentsatz. *
 3 Der Regierungsrat erlässt jährlich Richtlinien, welche die Bandbreiten für die individuellen, leistungsbezogenen Besoldungsanpassungen innerhalb der finanziellen
 Vorgabe umschreiben.
 4 Er hört vor seinen Entscheiden den Dachverband der Personalverbände und die
@@ -174,15 +182,19 @@ Zudem sind die bisherige Lohnentwicklung und das Lohnniveau zu berücksichtigen.
 
 4
 
-Besoldungsverordnung (BesVO)
-
 177.22
 
+BesVO
+
 § 13
+
 Streitigkeiten
-1 Der Regierungsrat setzt für Streitigkeiten um die Besoldungsanpassung eine paritätisch aus Personal- und Arbeitgebervertretungen zusammengesetzte Begutachtungskommission ein.
+
+Der Regierungsrat setzt für Streitigkeiten um die Besoldungsanpassung eine paritätisch aus Personal- und Arbeitgebervertretungen zusammengesetzte Begutachtungskommission ein.
 2 Diese überprüft nach einem internen Anhörungsverfahren auf Gesuch die Entscheidgrundlagen und unterbreitet dem vorgesetzten Departement eine Empfehlung.
 3 Das Departement entscheidet abschliessend.
+1
+
 § 14
 Leistungsprämien
 1 Ausserordentliche Leistungen von Teams oder Einzelpersonen können mit Leistungsprämien honoriert werden. Diese werden nicht in die Grundbesoldung eingebaut.
@@ -208,12 +220,15 @@ Diensttreue zur Auswahl anbieten.
 5
 
 177.22
-
-Besoldungsverordnung (BesVO)
-
 § 18
+
+BesVO
+
 Kinder- und Ausbildungszulagen
-1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Kinder- und Ausbildungszulagen. Diese richten sich nach dem Gesetz über die Kinder- und Ausbildungszulagen1).
+
+Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Kinder- und Ausbildungszulagen. Diese richten sich nach dem Gesetz über die Kinder- und Ausbildungszulagen1).
+1
+
 § 19 *
 Familienzulage
 1 Mitarbeiterinnen und Mitarbeiter mit Anspruch auf eine Kinder- oder Ausbildungszulage erhalten eine Familienzulage von Fr. 225.– pro Monat.
@@ -253,7 +268,7 @@ Anrechnung und Abtretung von Leistungen anderer Leistungserbringer,
 
 Jetzt Gesetz über die Familienzulagen; 836.1.
 
-Besoldungsverordnung (BesVO)
+BesVO
 
 177.22
 
@@ -265,9 +280,9 @@ Kanton kann verlangen, dass ihm diese direkt ausbezahlt werden.
 § 22 *
 Schwangerschaft und Mutterschaft
 1 Mitarbeiterinnen, welche die Voraussetzungen für die Mutterschaftsentschädigung
-gemäss dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss
+gemäss dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz 1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss
 dem Beschäftigungsgrad vor der Niederkunft. *
-2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin.
+2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Nie derkunftstermin.
 3 … *
 4 Der Regierungsrat regelt insbesondere:
 1.
@@ -294,18 +309,23 @@ SR 834.1
 7
 
 177.22
-
-Besoldungsverordnung (BesVO)
-
 § 24
+
+BesVO
+
 Nichtwiederwahl durch das Volk oder den Grossen Rat
-1 Eine vom Volk oder vom Grossen Rat gewählte Amtsperson, die aus Gründen, für
+
+Eine vom Volk oder vom Grossen Rat gewählte Amtsperson, die aus Gründen, für
 die sie nicht einzustehen hat, nicht wiedergewählt wird, erhält die bisherige Besoldung während längstens drei Monaten nach Ablauf der Amtsdauer, sofern das Rentenalter gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung noch
 nicht erreicht ist.
 2 Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an die Besoldung angerechnet.
+1
+
 § 25
 Besoldungsnachgenuss
-1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen, deren Versorgung der verstorbenen Person oblag, die Besoldung bis zum Ende des dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt.
+1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen,
+deren Versorgung der verstorbenen Person oblag, die Besoldung bis zum Ende des
+dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt.
 § 26
 Personalhilfsfonds
 1 Der Kanton führt einen Personalhilfsfonds.
@@ -326,15 +346,18 @@ Verrechnung
 
 8
 
-Besoldungsverordnung (BesVO)
-
 177.22
 
+BesVO
+
 § 29
+
 Ablieferung an den Kanton
-1 Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge
+
+Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge
 vom Bund oder von Dritten fallen in die Staatskasse. Der Regierungsrat regelt die
 Ausnahmen.
+1
 
 1.5. Mitwirkung weiterer Stellen
 § 30
@@ -349,8 +372,9 @@ Mitwirkung
 1 Das Personalamt sorgt nach den Weisungen des Regierungsrates für den Vollzug
 dieser Verordnung nach einheitlichen Grundsätzen.
 2 Der Regierungsrat wählt eine Personalkommission. Er legt ihre Aufgaben und Befugnisse fest.
-3 Der Dachverband der Personalverbände ist das Bindeglied zwischen den Personalverbänden und dem Regierungsrat und als solcher ständiger Verhandlungspartner. Er
-wird in grundlegenden Personalfragen und vor Änderungen personalrechtlicher Bestimmungen frühzeitig informiert und zur Vernehmlassung eingeladen. *
+3 Der Dachverband der Personalverbände ist das Bindeglied zwischen den Personalverbänden und dem Regierungsrat und als solcher ständiger Verhandlungspartner.
+Er wird in grundlegenden Personalfragen und vor Änderungen personalrechtlicher
+Bestimmungen frühzeitig informiert und zur Vernehmlassung eingeladen. *
 4 Dem Dachverband nicht angeschlossene Personalverbände, die eine eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des betroffenen Personals
 vertreten, werden vor Änderungen der personalrechtlichen Bestimmungen, die ihre
 Mitglieder in wesentlichen Bereichen betreffen, zur Vernehmlassung eingeladen. *
@@ -368,7 +392,7 @@ die Mitglieder des Regierungsrates
 
 177.22
 
-Besoldungsverordnung (BesVO)
+BesVO
 
 2.
 die Staatsschreiberin oder der Staatsschreiber
@@ -397,8 +421,7 @@ die Präsidentin oder der Präsident des Verwaltungsgerichtes
 6.
 die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichtes
 110 %
-7. * die übrigen Mitglieder des Verwaltungsgerichtes (Anstellungsgrad 35 % bis
-60 %)
+7. * die übrigen Mitglieder des Verwaltungsgerichtes (Anstellungsgrad 35 % bis 60 %)
 100 %
 
 2.2. Zentrale Justizinstanzen, Rekurskommissionen, Bezirksgerichte,
@@ -414,13 +437,15 @@ das Verwaltungsgericht.
 
 10
 
-Besoldungsverordnung (BesVO)
-
 177.22
 
+BesVO
+
 § 35
+
 Besoldungshöhe
-1 Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
+
+Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
 Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
 2 Die Besoldungsanpassung findet erfahrungsbezogen statt. Das Ausmass wird unter
 Berücksichtigung der jährlichen Richtlinien des Regierungsrates für das übrige
@@ -428,6 +453,8 @@ Staatspersonal festgelegt.
 3 Funktionen mit erfahrungsbezogener Besoldungsanpassung dürfen 145 % des
 massgebenden Klassenminimums nicht überschreiten.
 4 … *
+1
+
 § 36
 Weiteres Personal
 1 Der Regierungsrat regelt unter Berücksichtigung der Geschäftslast den Anspruch
@@ -453,13 +480,16 @@ Verfahren
 11
 
 177.22
-
-Besoldungsverordnung (BesVO)
-
 § 39 *
+
+BesVO
+
 Aufhebung bisherigen Rechtes
-1 Die Verordnung des Grossen Rates über den Teuerungsausgleich für das Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom 4. Juni 1993 wird
+
+Die Verordnung des Grossen Rates über den Teuerungsausgleich für das Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom 4. Juni 1993 wird
 aufgehoben.
+1
+
 § 39a *
 
 ...1)
@@ -497,7 +527,7 @@ In Kraft gesetzt auf den 1. Januar 2000.
 
 177.22
 
-Besoldungsverordnung (BesVO)
+BesVO
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -509,6 +539,7 @@ Erlass
 § 4 Abs. 2
 § 6 Abs. 1, 1.
 § 10a
+§ 11 Abs. 2
 § 11 Abs. 4
 § 12
 § 19
@@ -553,6 +584,7 @@ Beschluss
 22.10.2003
 22.10.2003
 22.10.2003
+28.03.2018
 22.10.2003
 18.11.1998
 13.09.2006
@@ -597,6 +629,7 @@ Inkrafttreten
 01.06.2004
 01.01.2004
 01.01.2004
+01.09.2018
 01.06.2004
 01.01.1999
 01.01.2007
@@ -649,6 +682,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -685,6 +719,7 @@ ABl. 49/1998
 43/2003
 43/2003
 43/2003
+33/2018
 43/2003
 47/1998
 38/2006
@@ -728,7 +763,7 @@ Anhang 1
 
 14
 
-Besoldungsverordnung (BesVO)
+BesVO
 
 Beschluss
 12.06.2013
@@ -976,7 +1011,7 @@ Polizei-Beamter oder Polizei-Beamtin
 13
 
 177.22
-Anhang 2: Lohntabelle
+Anhang 2: Lohntabelle gemäss § 9 Absatz 2 1)
 Lohnklasse
 27
 26
@@ -1006,7 +1041,7 @@ Lohnklasse
 02
 01
 
-Jahresgrundbesoldung inklusive 13.Monatslohn 1)
+Jahresgrundbesoldung inklusive 13. Monatslohn
 Minimum
 Maximum
 128 297
@@ -1064,8 +1099,7 @@ Maximum
 33 774
 49 985
 
-1) Diese Beträge basieren auf dem Indexstand von 101,8 Punkten (Basis 1993) und
+1) Es handelt sich um die vom Grossen Rat am 18. November 1998 festgelegten
 
-sind, teilbar durch 13, auf ganze Fr. gerundet. Link: Aktueller Stand Lohntabelle
-
-1
+Beträge. Sie basieren auf einem Indexstand (LIK) von 101,8 Punkten (Basis 1993)
+und sind, teilbar durch 13, auf ganze Fr. gerundet. Die aktuellen Beträge sind höher (generelle Besoldunganpassungen gemäss § 10a und § 6 BesVO). Sie sind publiziert auf https://personalamt.tg.ch/lohntabelle.
