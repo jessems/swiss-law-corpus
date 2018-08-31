@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180801-de-pdf-a.pdf"
+version: "2018-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. August 2018)
+vom 4. April 2007 (Stand am 1. September 2018)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -272,24 +272,22 @@ Zollbefreite Waren
 
 a.7 Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 20118, wenn sie zu
 den Zollansätzen der Tariflinien «zu Futterzwecken» veranlagt worden sind;
-b.9 Anhang 2 Ziffer 1 zur Verordnung des WBF10 vom 7. Dezember 199811
-über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie
+
 7
 8
-9
 
 4
 
 Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
 Kraft seit 1. Jan. 2012 (AS 2011 5325).
 SR 916.01
-Fassung gemäss Ziff. I der V des EFD vom 4. Aug. 2010, in Kraft seit 1. Sept. 2010
-(AS 2010 3503).
 
 Zollerleichterungsverordnung
 
 631.012
 
+b.9 Anhang 2 Ziffer 1 zur Verordnung des WBF10 vom 7. Dezember 199811
+über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie
 zu den Zollansätzen der Tariflinien «zur menschlichen Ernährung», «zu
 technischen Zwecken» oder «zur Herstellung von Nahrungsmitteln» veranlagt worden sind.
 2 Sie sind zollfrei, wenn sie an folgende Tiere verfüttert werden:
@@ -351,16 +349,13 @@ eine Zusammenstellung der hergestellten oder verkauften Menge je Futterart.
 3 Genügt das Gesuch den Anforderungen nicht, so räumt die OZD der gesuchstel-
 
 lenden Person eine kurze Frist zur Nachbesserung ein.
-Art. 16
-
-Berechnung der rückerstattungsberechtigten Menge
-
-1 Die rückerstattungsberechtigte Menge wird berechnet:
-
+9
 10
 
 11
 
+Fassung gemäss Ziff. I der V des EFD vom 4. Aug. 2010, in Kraft seit 1. Sept. 2010
+(AS 2010 3503).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 SR 916.112.231
@@ -368,8 +363,13 @@ SR 916.112.231
 5
 
 631.012
+Art. 16
 
 Zollordnung im Allgemeinen
+
+Berechnung der rückerstattungsberechtigten Menge
+
+1 Die rückerstattungsberechtigte Menge wird berechnet:
 
 a.
 
@@ -431,6 +431,11 @@ Fabrikationskontrolle und Verkaufsstatistik
 1 Die Fabrikationskontrolle muss mindestens folgende Angaben zum hergestellten
 
 Produkt enthalten:
+
+12
+
+6
+
 a.
 
 die Rezeptur;
@@ -442,19 +447,16 @@ die hergestellte Menge;
 c.
 
 das Produktionsdatum.
-
-2 Die Verkaufsstatistik muss mindestens folgende Angaben zum hergestellten Pro-
-
-dukt enthalten:
-12
-
-6
-
 Fassung gemäss Ziff. I der V des EFD vom 17. Juli 2009, in Kraft seit 1. Juli 2009
 (AS 2009 3731).
 
 Zollerleichterungsverordnung
 
+631.012
+
+2 Die Verkaufsstatistik muss mindestens folgende Angaben zum hergestellten Pro-
+
+dukt enthalten:
 a.
 
 die Rezeptur;
@@ -470,8 +472,6 @@ das Rechnungsdatum;
 d.
 
 eine Kundenliste.
-
-631.012
 
 3. Abschnitt:
 Rückerstattung für Waren, die aus Qualitätsgründen nicht
@@ -768,11 +768,9 @@ brutto
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereinigt
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 2016
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
-(AS 2016 4035), vom 21. Juni 2017 (AS 2017 3573), des EFD vom 11. Aug. 2017
-(AS 2017 4889), vom 1. Nov. 2017 (AS 2017 6665), der OZD vom 21. Dez. 2017
-(AS 2017 7659), vom 26. Jan. 2018 (AS 2018 273), vom 24. März 2018 (AS 2018 1229),
-vom 18. April 2018 (AS 2018 1673), vom 23. Mai 2018 (AS 2018 2161) und vom
-30. Juli 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2967).
+(AS 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017
+(AS 2017 6665) und der OZD vom 23. Aug. 2018, in Kraft seit 1. Sept. 2018
+(AS 2018 3139 3141).
 
 631.012
 
@@ -1239,10 +1237,10 @@ brutto
 
 frei
 1.50
-5.50
-5.50
-7.50
-5.50
+3.50
+3.50
+5.––
+3.50
 20.—
 20.—
 20.—
@@ -1330,7 +1328,7 @@ zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
 zur Herstellung von
-Nahrungsmitteln mit
+Nahrungsmitteln ohne
 Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
@@ -1412,8 +1410,8 @@ brutto
 10.—
 10.—
 10.—
-10.20
-8.80
+10.—
+9.—
 —.60
 
 10.—
@@ -1422,7 +1420,7 @@ brutto
 40.—
 —.35
 10.—
-10.80
+9.60
 
 15
 
@@ -2644,7 +2642,7 @@ frei
 
 frei
 
-––.60
+––.20
 
 25
 
@@ -2666,46 +2664,6 @@ als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer Produkte
 zur Herstellung von
 Cornflakes und dergleichen
-
-—.10
-
-Cornichons, in Behältnissen von
-mehr als 10 kg
-Silberzwiebeln, in Behältnissen von
-mehr als 50 kg
-Peperoncini (capsicum annuum L.),
-in Behältnissen von mehr als 50 kg
-Hülsenfrüchte, ausgelöst, vorgekocht
-oder gedämpft, getrocknet,
-in Behältnissen von mehr als 5 kg
-
-zur industriellen Weiterverarbeitung
-zur industriellen Weiterverarbeitung
-zur industriellen Weiterverarbeitung
-zur Herstellung von kochoder tafelfertigen Suppen
-und Saucen
-
-3.––
-
-Pulpen
-
-zur industriellen Weiterverarbeitung
-
-—.10
-
-Pulpen
-
-zur Herstellung von
-Produkten der Tarifnummer 2007
-
-—.10
-
-Aloe Vera
-
-zur Herstellung von
-Grundstoffen zur Weiterverarbeitung
-
-10.—
 
 1904.
 
@@ -2760,15 +2718,54 @@ Zollansatz für Waren aus der Europäischen Union (EU) und der Europäischen Fre
 (Freihandelsverordnung 1 vom 18. Juni 200816) und aus anderen Freihandelspartnern (Freihandelsverordnung 2
 vom 27. Juni 199517): Fr. 4.80.
 
-SR 632.421.0
-SR 632.319
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
+frei
+
 6.––
 
+Cornichons, in Behältnissen von
+mehr als 10 kg
+Silberzwiebeln, in Behältnissen von
+mehr als 50 kg
+Peperoncini (capsicum annuum L.),
+in Behältnissen von mehr als 50 kg
+Hülsenfrüchte, ausgelöst, vorgekocht
+oder gedämpft, getrocknet,
+in Behältnissen von mehr als 5 kg
+
+zur industriellen Weiterverarbeitung
+zur industriellen Weiterverarbeitung
+zur industriellen Weiterverarbeitung
+zur Herstellung von kochoder tafelfertigen Suppen
+und Saucen
+
+Pulpen
+
+zur industriellen Weiterverarbeitung
+
+—.10
+
+Pulpen
+
+zur Herstellung von
+Produkten der Tarifnummer 2007
+
+—.10
+
+Aloe Vera
+
+zur Herstellung von
+Grundstoffen zur Weiterverarbeitung
+
+10.—
+
+SR 632.421.0
+SR 632.319
+
+3.––
 3.—
 3.—
 4.50
