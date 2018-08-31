@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.11"
 title: "Gastgewerbeverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/971.11/versions/660/show_as_json"
+version: "2018-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.11/versions/1682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13377"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gastgewerbeverordnung
 
-vom 03.07.1997 (Stand 01.08.2007)
+(GGV)
+
+vom 03.07.1997 (Stand 01.09.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -29,13 +31,12 @@ beschliesst:
 
 <sup>1</sup> Von der Bewilligungspflicht sind ausgenommen:
 
-- a. alkoholfreie Jugendherbergen und Jugendhäuser;
+- a. \* …
 - b. gemeinnützige sowie auf gemeinnütziger Basis betriebene alkoholfreie Verpflegungsstätten;
-- c. Landwirtschafts- und Alpbetriebe, wenn die gastgewerbliche Tätigkeit der Direktvermarktung der Landwirtschafts- und Alpprodukte dient und als Nebenerwerb gilt;
-- d. Kioske für alkoholfreie Getränke und Speisen;
-- e. die Abgabe von Speisen und alkoholfreien Getränken über die Gasse und im Zustelldienst;
+- c.–d. \* …
+- e. \* die Abgabe von Speisen und Getränken über die Gasse und im Zustelldienst;
 - f. Automaten für Speisen und alkoholfreie Getränke;
-- g. Berghütten, die nur einzelne Getränke und Speisen abgeben.
+- g. \* Alp- und Berghütten, die nur einzelne Getränke und einzelne Speisen abgeben und nur saisonal in Betrieb sind.
 
 ###### Art. 2 Festlegen der Voraussetzungen
 
@@ -47,31 +48,13 @@ beschliesst:
 
 ## 1.2. Bewilligungsvoraussetzungen
 
-###### Art. 4 Betriebliche Voraussetzungen a. Höhe und Fläche
+###### Art. 4 Betriebliche Voraussetzungen \*
 
-<sup>1</sup> Die Räume, die für die Bewirtung von Gästen bestimmt sind, müssen eine Mindesthöhe von 2,50 Metern im Licht aufweisen, sofern die Gesamtfläche 50 Quadratmeter nicht übersteigt. Bei grösseren Gesamtflächen sind entsprechende Mehrhöhen zu beachten.
+<sup>1</sup> Alle Räume und Einrichtungen, die für die Bewirtung von Gästen bestimmt sind oder Räume, in denen öffentliche Veranstaltungen durchgeführt werden, müssen den Vorschriften der Gesundheits- und Lebensmittelgesetzgebung sowie den Brandschutzvorschriften[^2] entsprechen. \*
 
-<sup>2</sup> Der Hauptwirtschaftsraum muss eine Grundfläche von mindestens 40 Quadratmetern aufweisen.
+<sup>2</sup> … \*
 
-###### Art. 5 b. Zugänge und Ausgänge
-
-<sup>1</sup> Alle Räume, die für die Bewirtung von Gästen bestimmt sind, müssen über hinreichend grosse ungehinderte Zugänge von aussen verfügen.
-
-<sup>2</sup> Räumlichkeiten, in denen öffentliche Veranstaltungen durchgeführt werden, haben mindestens einen zweiten Ausgang ins Freie aufzuweisen, der während jeder Veranstaltung von innen ohne weiteres geöffnet werden kann und gut sichtbar als Notausgang bezeichnet ist. Die verantwortliche Person und das Personal sind dafür verantwortlich, dass diese Voraussetzung stets erfüllt ist.
-
-###### Art. 6 c. weitere Anforderungen
-
-<sup>1</sup> Für die weitere Ausgestaltung der Räumlichkeiten, insbesondere die Beleuchtung, Belüftung, Heizung, Kücheneinrichtung, Buffetanlagen, Nebenräume und Aborte, sind im Rahmen der vorliegenden Bestimmungen die Vorschriften der Lebensmittelgesetzgebung[^2] sowie die Richtlinien der zuständigen Fachorganisationen, soweit sie vom Regierungsrat allgemeinverbindlich erklärt wurden, massgebend.
-
-<sup>2</sup> In feuerpolizeilicher Hinsicht gilt das Gleiche für die Richtlinien der Vereinigung kantonaler Feuerversicherungsanstalten.
-
-<sup>3</sup> Die verantwortliche Person sorgt dafür, dass Laser- und Lichteffekte, Nebelanlagen und dergleichen nach dem jeweiligen Stand der Technik eingerichtet und betrieben werden, so dass die Gesundheit nicht gefährdet wird. Der Einwohnergemeinderat kann solche Anlagen vorläufig verbieten, bis ihre Unschädlichkeit durch einen Bericht einer von ihm bezeichneten sachverständigen Stelle auf Kosten des Inhabers oder der Inhaberin der Bewilligung nachgewiesen ist.
-
-###### Art. 7 d. Räume für Tanzanlässe
-
-<sup>1</sup> Für Räumlichkeiten, die als Dancing, Diskothek und dergleichen für regelmässige Tanzanlässe bestimmt sind, können die in der vorliegenden Verordnung und in den allgemeinverbindlich erklärten Richtlinien festgelegten Mindestanforderungen angemessen erhöht werden. Sie müssen ferner eine Tanzfläche aufweisen, die von den für die Bewirtung der Gäste bestimmten Flächen wenigstens optisch abgetrennt sind.
-
-<sup>2</sup> Ermöglichen die Zu- und Ausgänge in Notfällen keine Leerung der Räumlichkeiten innert nützlicher Frist, so können die zulässigen Steh- und Sitzplätze beschränkt werden.
+###### Art. 5–7 \* …
 
 ###### Art. 8 e. Gelegenheitswirtschaften
 
@@ -82,13 +65,13 @@ beschliesst:
 <sup>1</sup> Die Voraussetzungen für eine einwandfreie Führung der Gastwirtschaft erfüllt insbesondere, wer:
 
 - a. über hinreichende Fachkenntnisse zur Führung einer Gastwirtschaft verfügt;
-- b. in den letzten zwei Jahren nicht wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits-, der Lebensmittel-, der Fremden-, der Wirtschaftspolizei, des Arbeitsrechts oder der Betäubungsmittelgesetzgebung[^3] verletzt hat.
+- b. \* in den letzten fünf Jahren vor Gesuchseinreichung nicht wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits-, der Lebensmittel-, der Betäubungsmittel-[^3], der Ausländergesetzgebung oder des Arbeitsrechts verletzt hat und mittels aktuellem Betreibungsregisterauszug der Wohnsitzgemeinde belegt, dass den Zahlungsverpflichtungen in den letzten fünf Jahren vor Gesuchseinreichung nachgekommen wurde.
 
 <sup>2</sup> Hinreichende Fachkenntnisse können namentlich nachgewiesen werden durch:
 
-- a. einen eidgenössischen Fähigkeitsausweis oder einen gleichwertigen Fachausweis in den Bereichen Gastwirtschaft, Hauswirtschaft, Nahrung oder Getränke;
+- a. \* ein eidgenössisches Fähigkeitszeugnis oder einen gleichwertigen Fachausweis in den Bereichen Gastwirtschaft, Hauswirtschaft, Nahrung oder Getränke;
 - b. wenigstens drei Jahre Berufserfahrung auf dem Gebiet der Lebensmittelhygiene;
-- c. ein Diplom einer vom zuständigen Departement anerkannten gastgewerblichen Fachschule;
+- c. \* ein Diplom oder Zertifikat einer vom zuständigen Departement anerkannten gastgewerblichen Fachschule mit Ausbildungsschwerpunkten in Hygiene, Lebensmittelverarbeitung, gastgewerblichem Recht und Betriebsführung;
 - d. einen andern vom zuständigen Departement anerkannten Fachausweis der Kantone.
 
 <sup>3</sup> Bei Gelegenheitswirtschaften hat eine geeignete Person die Verantwortung für die Überwachung und Ordnung des Wirtschaftsbetriebes zu übernehmen.
@@ -154,7 +137,8 @@ Ursprüngliche Fundstelle: OGS 1997, 85
 
 geändert durch
 
-- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13)
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- Nachtrag zum Gastgewerbegesetz vom 29. Juni 2018 (OGS 2018, 25), Botschaft und Vorlage des Regierungsrats vom 13. März 2018, Kantonsratssitzungen vom 25. Mai und 29. Juni 2018 (22.18.03), in Kraft seit 1. September 2018 (OGs 2018, 27)
 
 OGS 1997, 85
 
@@ -164,16 +148,44 @@ OGS 1997, 85
 |---|---|---|---|---|
 | 03.07.1997 | 01.11.1997 | Erlass | Erstfassung | OGS 1997, 85 |
 | 15.03.2007 | 01.08.2007 | Art. 13 Abs. 1 | aufgehoben | OGS 2007, 13 |
+| 29.06.2018 | 01.09.2018 | Art. 1 Abs. 1, a. | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 1 Abs. 1, c. | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 1 Abs. 1, d. | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 1 Abs. 1, e. | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 1 Abs. 1, g. | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 4 | Titel geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 4 Abs. 1 | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 4 Abs. 2 | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 5 | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 6 | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 7 | aufgehoben | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 9 Abs. 1, b. | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 9 Abs. 2, a. | geändert | OGS 2018, 25 |
+| 29.06.2018 | 01.09.2018 | Art. 9 Abs. 2, c. | geändert | OGS 2018, 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.07.1997 | 01.11.1997 | Erstfassung | OGS 1997, 85 |
+| Art. 1 Abs. 1, a. | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 1 Abs. 1, c. | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 1 Abs. 1, d. | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 1 Abs. 1, e. | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 1 Abs. 1, g. | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 4 | 29.06.2018 | 01.09.2018 | Titel geändert | OGS 2018, 25 |
+| Art. 4 Abs. 1 | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 4 Abs. 2 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 5 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 6 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 7 | 29.06.2018 | 01.09.2018 | aufgehoben | OGS 2018, 25 |
+| Art. 9 Abs. 1, b. | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 9 Abs. 2, a. | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
+| Art. 9 Abs. 2, c. | 29.06.2018 | 01.09.2018 | geändert | OGS 2018, 25 |
 | Art. 13 Abs. 1 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
 
 [^1]: GDB 971.1
-[^2]: SR 817
+[^2]: Art. 3 Feuerwehrgesetz (GDB 546.1)
 [^3]: SR 812.2
 [^4]: OGS 1973, 17, OGS 1976, 40, OGS 1986, 120
 [^5]: Art. 16a bis 16f aufgehoben durch Art. 8 der Tourismusverordnung vom 3. Juli 1997 (OGS 1997, 87)
