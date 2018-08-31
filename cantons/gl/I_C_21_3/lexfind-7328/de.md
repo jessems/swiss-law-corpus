@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/36876/de"
+version: "2018-09-01"
+source: "https://www.lexfind.ch/tolv/36877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. Oktober 2015)
+Vom 12. August 2014 (Stand 1. September 2018)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 14
@@ -146,6 +146,16 @@ Inhalt geändert
 
 SBE 2015 40
 
+14.08.2018
+
+01.09.2018
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2018 31
+
 3
 
 I C/21/3
@@ -170,6 +180,16 @@ Anhang Anhang 1
 Inhalt geändert
 
 SBE 2015 40
+
+Anhang Anhang 1
+
+14.08.2018
+
+01.09.2018
+
+Inhalt geändert
+
+SBE 2018 31
 
 4
 
@@ -246,8 +266,6 @@ Bundesgesetz über die politischen Rechte der Auslandschweizer (SR 161.5)
 Gesetz über die Wahlen und Abstimmungen an der Urne (GS I D/22/2)
 
 3
-
-x
 
 x
 
@@ -350,6 +368,8 @@ Geoinformation
 Volkswirtschaft und Inneres
 Departementssekretariat
 Volkswirtschaft und Inneres
+Handelsregister
+Volkswirtschaft und Inneres
 Amtsstelle Arbeit
 Volkswirtschaft und Inneres
 Abteilung Arbeitsvermittlung
@@ -361,14 +381,12 @@ Abteilung Kindes- und
 Erwachsenenschutz
 Volkswirtschaft und Inneres
 Abteilung Soziale Dienste
-Volkswirtschaft und Inneres
-Abteilung Landwirtschaft
 
 Personendaten 1
 
 2. Zugriffsberechtigte Verwaltungsstellen, Zugriffsberechtigungen
 
-3
+x3
 
 x
 
@@ -469,6 +487,7 @@ x
 x
 
 x
+x
 
 x
 
@@ -511,111 +530,115 @@ x
 x
 
 x
+
 x
 
 x
 
+x
 x
 
 x
 
 Exportberechtigung gilt nur für die Daten des Auslandschweizer-Stimmregisters
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 Automatisiert
+
+Historie
+
+Einfach-Abfrage
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
 Export
 
 x
-
-Historie
-
-Einfach-Abfrage
 
 AuslandschweizerStimmregister
 
@@ -636,6 +659,8 @@ Personendaten 2
 Personendaten 1
 
 Verwaltungsstellen
+Volkswirtschaft und Inneres
+Abteilung Landwirtschaft
 Sicherheit und Justiz
 Justizvollzug
 Sicherheit und Justiz
