@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.411.9"
 title: "Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2012-12-01"
-source: "https://zh.odat.ch/cc/414.411.9-079.html"
+version: "2018-09-01"
+source: "https://zh.odat.ch/cc/414.411.9-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22124"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,33 +54,33 @@ Die Verwaltungsdirektion verweigert die externe Nutzung von Räumen und Anlagen,
 
 <sup>2</sup> Die Schulküche, die Medien- und die Werkräume (einschliesslich Ateliers) werden nur mit einer Zusatzvereinbarung und nach vorheriger Einführung vermietet.
 
-###### § 5 Nutzungsdauer
+###### § 5[^5] Nutzungsdauer
 
-<sup>1</sup> Die Nutzungsdauer richtet sich in der Regel nach den ordentlichen Öffnungszeiten. Verlängerungen sind im Vertrag festzulegen.
+<sup>1</sup> Die Nutzungszeiten gestalten sich in der Regel wie folgt. Verlängerungen sind im Vertrag festzulegen.
 
-<sup>2</sup> Die Öffnungszeiten der PHZH sind vorbehältlich Abs. 3:
+<sup>2</sup> Die Nutzungszeiten der PHZH sind vorbehältlich Abs. 3:
 
-- a. Montag bis Freitag von 7.00 bis 22.00 Uhr,
-- b. Samstag von 7.00 bis 17.00 Uhr, mit Verlängerung bis 23.00 Uhr (die Zeiten des Samstagsbetriebs kommen auch bei Werktagen vor allgemeinen Feiertagen zur Anwendung).
+- a. Montag bis Freitag von 7.00 bis 21.30 Uhr,
+- b. Samstag von 7.00 bis 16.30 Uhr (die Zeiten des Samstagsbetriebs kommen auch bei Werktagen vor allgemeinen Feiertagen zur Anwendung).
 
-<sup>3</sup> Das Tagungszentrum Schloss Au ist geöffnet von:
+<sup>3</sup> Die Nutzungszeiten des Tagungszentrums Schloss Au sind:
 
-- a. Montag bis Freitag von 7.00 bis 18.00 Uhr, mit Verlängerung bis 23.00 Uhr,
+- a. Montag bis Freitag von 7.00 bis 23.00 Uhr,
 - b. Samstag und Sonntag von 7.00 bis 23.00 Uhr, mit Verlängerung bis 1.00 Uhr.
 
-<sup>4</sup> An allgemeinen Feiertagen bleibt die PHZH in der Regel geschlossen. Die Leiterin oder der Leiter Eventmanagement entscheidet über Ausnahmen.
+<sup>4</sup> An allgemeinen Feiertagen bleibt die PHZH in der Regel geschlossen. Die Leiterin oder der Leiter Facility Management bzw. die Verwaltungsdirektorin oder der Verwaltungsdirektor entscheidet über Ausnahmen.
 
-<sup>5</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor kann aus betrieblichen Gründen weitere Beschränkungen der Öffnungszeiten anordnen.
+<sup>5</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor kann die Nutzungszeiten aus betrieblichen Gründen beschränken.
 
 ###### § 6 Verpflegung
 
-<sup>1</sup> Das Anbieten von Speisen und Getränken ist der PHZH und den von dieser zugelassenen Cateringunternehmen vorbehalten. Über Ausnahmen entscheidet die Leiterin oder der Leiter Eventmanagement.
+<sup>1</sup> Das Anbieten von Speisen und Getränken ist der PHZH und den von ihr zugelassenen Cateringunternehmen vorbehalten. Über Ausnahmen entscheidet das Eventmanagement bzw. das Tagungszentrum Schloss Au.[^5]
 
 <sup>2</sup> Verpflegung darf nur an den dafür vorgesehenen Orten stattfinden.
 
-###### § 7 Einhaltung der geltenden Bestimmungen
+###### § 7[^5] Einhaltung der geltenden Bestimmungen
 
-Die Veranstaltenden sind dafür verantwortlich, dass geltende Bestimmungen, Auflagen sowie Anweisungen des Hausdienstes auch von den weiteren Beteiligten (Veranstaltungsteilnehmenden, Konzertbesucherinnen und -besuchern, Gästen, Mitarbeitenden usw.) befolgt werden.
+Die Veranstaltenden sind dafür verantwortlich, dass geltende Bestimmungen, Auflagen sowie Anweisungen des Hausdienstes auch von den weiteren Beteiligten (Veranstaltungsteilnehmenden, Gästen, Mitarbeitenden usw.) befolgt werden.
 
 ###### § 8 Haftung und Schäden
 
@@ -94,29 +94,29 @@ Die Veranstaltenden sind dafür verantwortlich, dass geltende Bestimmungen, Aufl
 
 # C. Nutzungsgesuch und Vertrag
 
-###### § 9 Nutzungsgesuche
+###### § 9[^5] Nutzungsgesuche
 
-Interessentinnen und Interessenten richten ihre Anfrage an das Eventmanagement. Sie haben den Zweck der Nutzung und die hinter der Veranstaltung stehende Person oder Organisation offenzulegen.
+Interessentinnen und Interessenten richten ihre Anfrage an das Eventmanagement bzw. das Tagungszentrum Schloss Au. Sie haben den Zweck der Nutzung und die hinter der Veranstaltung stehende Person oder Organisation offenzulegen.
 
-###### § 10 Beurteilung der Nutzungsgesuche
+###### § 10[^5] Beurteilung der Nutzungsgesuche
 
-<sup>1</sup> Das Eventmanagement entscheidet über die Nutzungsgesuche gemäss dem Raumreservationskonzept der PHZH. Es prüft, ob Gründe für einen Nutzungsausschluss gemäss § 3 vorliegen, und kann für die Nutzung Auflagen erlassen.
+<sup>1</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au entscheidet über die Nutzungsgesuche gemäss dem Raumreservationskonzept der PHZH. Es wird geprüft, ob Gründe für einen Nutzungsausschluss gemäss § 3 vorliegen. Die Nutzung kann mit Auflagen verbunden werden.
 
-<sup>2</sup> Interessentinnen und Interessenten können ablehnende Entscheide des Eventmanagements innert zehn Tagen seit Ablehnung von der Verwaltungsdirektorin oder vom Verwaltungsdirektor überprüfen lassen.
+<sup>2</sup> Interessentinnen und Interessenten können ablehnende Entscheide des Eventmanagements bzw. des Tagungszentrums Schloss Au innert zehn Tagen seit Ablehnung von der Verwaltungsdirektorin oder vom Verwaltungsdirektor überprüfen lassen.
 
 <sup>3</sup> Es besteht kein Anspruch auf die Nutzung von Räumlichkeiten und Anlagen.
 
-###### § 11 Vertrag
+###### § 11[^5] Vertrag
 
-<sup>1</sup> Das Eventmanagement schliesst mit der Veranstalterin oder dem Veranstalter einen schriftlichen Vertrag über die externe Nutzung von Räumlichkeiten oder Anlagen.[^5]
+<sup>1</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au schliesst mit der Veranstalterin oder dem Veranstalter einen schriftlichen Vertrag über die externe Nutzung von Räumlichkeiten oder Anlagen.
 
-<sup>2</sup> Eine Rückvergütung oder der Erlass der Gebühr bei nicht in Anspruch genommenen Leistungen oder infolge einer vorzeitigen Beendigung einer Veranstaltung ist – vorbehältlich einer rechtzeitigen Annullierung gemäss § 12 – nicht möglich.
+<sup>2</sup> Eine Rückvergütung oder der Erlass der Gebühr bei nicht beanspruchten Leistungen oder infolge einer vorzeitigen Beendigung einer Veranstaltung ist – vorbehältlich einer rechtzeitigen Annullierung gemäss § 12 – nicht möglich.
 
-<sup>3</sup> Das Eventmanagement kann der Veranstalterin oder dem Veranstalter kurzfristig andere als die bestellten Räume oder Anlagen zuweisen, soweit dies zumutbar ist. § 13 bleibt vorbehalten.
+<sup>3</sup> Das Eventmanagement bzw. das Tagungszentrum Schloss Au kann der Veranstalterin oder dem Veranstalter kurzfristig andere als die bestellten Räume oder Anlagen zuweisen, soweit dies zumutbar ist. § 13 bleibt vorbehalten.
 
 ###### § 12 Annullierungen
 
-<sup>1</sup> Annullierungen sind dem Eventmanagement schriftlich mitzuteilen. Es werden die in Abs. 2 geregelten Annullierungskosten in Rechnung gestellt.
+<sup>1</sup> Annullierungen sind dem Eventmanagement bzw. dem Tagungszentrum Schloss Au schriftlich mitzuteilen. Es werden die in Abs. 2 geregelten Annullierungskosten in Rechnung gestellt.[^5]
 
 <sup>2</sup> Bei Annullierungen
 
@@ -133,11 +133,11 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist jederzeit berechtigt,
 
 # D. Tarife
 
-###### § 14 Tarifordnung
+###### § 14[^5] Tarifordnung
 
-<sup>1</sup> Die Tarife für die externe Nutzung von Räumen und Anlagen richten sich nach der Tarifordnung im Anhang dieser Weisung.
+<sup>1</sup> Die Gebühren für die externe Nutzung von Räumen und Anlagen richten sich nach der Tarifordnung im Anhang dieser Weisung.
 
-<sup>2</sup> Die Preise für das Verpflegungsangebot werden von der Leiterin oder dem Leiter Eventmanagement festgesetzt und publiziert.
+<sup>2</sup> Die Preise für das Verpflegungsangebot werden im Campus von den Cateringpartnern und im Tagungszentrum Schloss Au von der Betriebsleitung bzw. den Cateringpartnern festgesetzt.
 
 <sup>3</sup> Eine allfällige Mehrwertsteuer ist in den Tarifen und Preisen inbegriffen.[^6]
 
@@ -147,11 +147,11 @@ Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist jederzeit berechtigt,
 
 <sup>2</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor entscheidet über Folgegesuche um Ermässigung des Tarifs oder Gebührenerlass bei der erneuten Durchführung einer solchen Veranstaltung. Gegen ablehnende Entscheide kann innert zehn Tagen Einsprache bei der Hochschulleitung erhoben werden.
 
-<sup>3</sup> Besprechungsräume sowie kleinere und mittlere Seminarräume im Campus PH Zürich werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^5]
+<sup>3</sup> Gruppen- und Seminarräume (bis 57 Personen) im Campus werden der Bildungsdirektion des Kantons Zürich, den Zürcher Lehrerinnen- und Lehrerorganisationen, den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter sowie der kantonalen Elternmitwirkungsorganisation für Sitzungen unentgeltlich zur Verfügung gestellt.[^5]
 
 ###### § 16 Zusätzliche Gerätenutzungen und Aufwendungen
 
-<sup>1</sup> Das Eventmanagement stellt den Veranstaltenden die Nutzung von Geräten, die nicht zur Grundausstattung eines Raums oder einer Anlage gehören, ausserordentliche Dienstleistungen und die Behebung von Schäden nach Aufwand und gemäss Tarifordnung zusätzlich in Rechnung.
+<sup>1</sup> Die Nutzung von Geräten, die nicht zur Grundausstattung eines Raums oder einer Anlage gehören, ausserordentliche Dienstleistungen und die Kosten für die Behebung von Schäden werden nach Aufwand zusätzlich in Rechnung gestellt.[^5]
 
 <sup>2</sup> Allfällige Drittkosten (Blumenschmuck, Sicherheitsdienst usw.) werden weiterverrechnet.
 
@@ -165,23 +165,21 @@ Tarifänderungen bleiben vorbehalten, wenn der Zeitraum zwischen Vertragsabschlu
 
 Diese Weisung ersetzt die Weisung zur Vermietung von Räumen der Pädagogischen Hochschule Zürich vom 26. November 2007 sowie die Weisung zum Tagungszentrum Schloss Au der Pädagogischen Hochschule Zürich vom 19. März 2007.
 
-###### § 19 Übergangsbestimmung
-
-Bis zum 31. August 2012 behalten für die externe Nutzung bisheriger Standorte der PHZH (Standorte ausserhalb des Campus PH Zürich an der Lagerstrasse 2, Zürich) die Weisung zur Vermietung von Räumen der Pädagogischen Hochschule Zürich vom 26. November 2007 sowie die Weisung zum Tagungszentrum Schloss Au der Pädagogischen Hochschule Zürich vom 19. März 2007 Gültigkeit.
+###### § 19[^7]
 
 # Anhang Tarife für die externe Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich
 
-## 1. Allgemeine Bestimmungen 1.1 Inbegriffene Leistungen
+## 1. Allgemeine Bestimmungen 1.1 Inbegriffene Leistungen[^5]
 
-Mit den Nutzungstarifen gemäss Ziff. 2 und 3 dieses Anhangs werden folgende Leistungen abgegolten:
+Mit den Nutzungsgebühren gemäss Ziff. 2 und 3 dieses Anhangs werden folgende Leistungen abgegolten:
 
 - a. Gebrauch der Räumlichkeiten zum angegebenen Zweck,
-- b. Nutzung der im jeweiligen Raum vorhandenen technischen Standardausstattung (in der Regel: Beamer, Visualizer, WLAN, Flipcharts),
+- b. Nutzung der im jeweiligen Raum vorhandenen technischen Standardausstattung (in der Regel: Beamer, Visualizer, WLAN, Flipcharts, Whiteboard, Pinnwand),
 - c. Endreinigung.
 
-## 1.2 Nicht inbegriffene Leistungen[^5]
+## 1.2 Nicht inbegriffene Leistungen[^8]
 
-Das Eventmanagement stellt über Ziff. 1.1 hinausgehende Gerätenutzungen und Leistungen bei ihrer Inanspruchnahme zusätzlich in Rechnung, namentlich:
+Zusätzliche Gerätenutzungen und Leistungen werden in Rechnung gestellt, namentlich[^5]:
 
 - a. Reinigungsaufwand bei aussergewöhnlicher Verschmutzung der genutzten Räume und Anlagen,
 - b. Betreuung der Veranstaltenden und der Cateringunternehmen durch Mitarbeitende der PHZH (Pflege der Toilettenanlagen, Garderobe, Abendkasse, technischer Support usw.),
@@ -191,40 +189,56 @@ Das Eventmanagement stellt über Ziff. 1.1 hinausgehende Gerätenutzungen und Le
 
 ## 1.3 Tarifarten[^5]
 
-Es gelten folgende Arten von Tarifen:
+<sup>1</sup> Für den Campus gelten folgende Tarife:
 
 - a. Tagestarif (Abgeltung der Nutzung pro Tag) für eintägige und mehrtägige Veranstaltungen,
-- b. Semestertarif (Abgeltung der regelmässigen Nutzung über 10 Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif wird nur bei Sitzungs- und Unterrichtsräumen, Sporthallen und Musik/Performance-Räumen im Campus PH Zürich angeboten.
+- b. Semestertarif (Abgeltung der regelmässigen Nutzung über 10 Wochen bis längstens für ein Semester, an maximal einem Tag pro Woche). Der Semestertarif gilt für Gruppen- und Unterrichtsräume, Sporthallen und Musik-/Performance-Räume im Campus.
 
-## 1.4 Rechnungsstellung[^5]
+<sup>2</sup> Für das Tagungszentrum Schloss Au gelten folgende Tarife:
 
-Das Eventmanagement stellt nach der Veranstaltung Rechnung. Die Rechnungsstellung bei Semesternutzung erfolgt halbjährlich. Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung verlangen.
+- a. Tagestarif (7.00–18.00 Uhr),
+- b. Abendtarif (18.00–23.00 Uhr),
+- c. Für Verlängerungen (23.00–1.00 Uhr) wird pro Stunde <sup>1</sup>⁄<sub>10</sub> des Abendtarifs zusätzlich verrechnet.
+
+<sup>3</sup> Nutzen Veranstaltende die Räume und Anlagen über die vereinbarten Nutzungszeiten hinaus, wird pro angefangene Stunde <sup>1</sup>⁄<sub>10</sub> des Tages- bzw. Abendtarifs verrechnet.
+
+<sup>4</sup> Für eine Nutzung von bis zu 4 Stunden (inklusive Vor- und Nachbereitung) wird für alle Räume und Anlagen <sup>1</sup>⁄<sub>2</sub> des Tagestarifs verrechnet. Eine Reduktion des Abendtarifs ist ausgeschlossen.
+
+<sup>5</sup> Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt. Für Semestertarife entfällt der Rabatt.
+
+## 1.4 Rechnungstellung[^5]
+
+<sup>1</sup> Die Veranstaltungen werden nach der Durchführung in Rechnung gestellt. Die Rechnungsstellung bei Semesternutzung erfolgt nach Vertragsende.
+
+<sup>2</sup> Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung verlangt werden.
 
 ## 2. Tarife Raum- und Anlagennutzung im Allgemeinen[^5]
 
 Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehörigen der PHZH, wenn sie die Räume oder Anlagen ausserhalb ihrer Auftragserledigung, ihres Studiums oder ihrer Weiterbildung an der PHZH nutzen. Vorbehalten sind die Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au (vgl. Ziff. 3).
 
-## PH Zürich, Zürich Besprechungsräume
+## Campus[^5] Gruppenräume[^5]
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
 |---|---|---|---|---|---|
-| Besprechungsraum | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 | 1 800 |
+| Gruppenraum | bis 50 m<sup>2</sup> | 16 | beweglich möbliert | 300 | 1 800 |
 
-## Seminarräume
+## Seminarräume[^5]
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
 |---|---|---|---|---|---|
-| Seminarraum, klein | bis 80 m<sup>2</sup> | 24 | Reihenbestuhlung | 400 | 2 400 |
-| Seminarraum, mittel | bis 120 m<sup>2</sup> | 48 | Reihenbestuhlung | 600 | 3 600 |
-| Hörsaal, klein | bis 100 m<sup>2</sup> | 76 | fest möbliert | 800 | 4 000 |
+| Seminarraum, klein | bis 80 m<sup>2</sup> | 30 | Reihenbestuhlung | 400 | 2 400 |
+| Seminarraum, mittel | bis 120 m<sup>2</sup> | 57 | Reihenbestuhlung | 600 | 3 600 |
+| Hörsaal, klein | bis 100 m<sup>2</sup> | 80 | fest möbliert | 800 | 4 000 |
 | Hörsaal, mittel | bis 200 m<sup>2</sup> | 150 | ansteigend, fest möbliert | 1 500 | 7 500 |
-| Hörsaal, gross | bis 500 m<sup>2</sup> | 440 | ansteigend, fest möbliert | 2 500 | 15 000 |
+| Hörsaal, mittel | bis 200 m<sup>2</sup> | 180 | ansteigend, fest möbliert | 1 500 | 7 500 |
+| Hörsaal, gross | bis 500 m<sup>2</sup> | 400 | ansteigend, fest möbliert | 2 500 | 15 000 |
 
-## Spezialräume und Anlagen
+## Spezialräume und Anlagen[^5]
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag | Tarif in Fr. pro Semester |
 |---|---|---|---|---|---|
-| Mensa klein | 81 m<sup>2</sup> | 42 | beweglich möbliert | 400 |  |
+| Foyer Sihlhof (nur in Kombination mit Raumnutzung im gleichen Gebäude) | 100 m<sup>2</sup> | 80 |  | 400 |  |
+| Mensa, klein | 81 m<sup>2</sup> | 42 | beweglich möbliert | 400 |  |
 | Mensa | 451 m<sup>2</sup> | 330 | beweglich möbliert | 900 |  |
 | Patio | 237 m<sup>2</sup> | 100 | beweglich möbliert | 500 |  |
 | Sporthalle 4 | 390 m<sup>2</sup> | 387 | Einfachhalle | 1 000 | 6 000 |
@@ -235,15 +249,15 @@ Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehöri
 | Atelier Kunst und Design | 68 m<sup>2</sup> | 16 | Holz- oder Metallwerkstatt | 600 |  |
 | Medien-/ Informatikraum | bis 80 m<sup>2</sup> | 18 | Mac- und Windows-Arbeitsplätze | 1 000 |  |
 
-## PH Zürich Tagungszentrum Schloss Au, Au
+## Tagungszentrum Schloss Au[^5]
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag |
+| Raumtyp | Grösse | Max. Plätze | Ausstattung | Tarif in Fr. pro Tag bzw. Abend |
 |---|---|---|---|---|
-| Seminarraum, klein | bis 50 m<sup>2</sup> | 20 |  | 250 |
-| Seminarraum, mittel | bis 80 m<sup>2</sup> | 35 |  | 350 |
-| Seminarraum, gross (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 120 |  | 600 |
-| Besprechungsraum, klein | bis 30 m<sup>2</sup> | 8 |  | 150 |
-| Besprechungsraum, gross | bis 40 m<sup>2</sup> | 18 |  | 250 |
+| Seminarraum, klein | bis 50 m<sup>2</sup> | 18 | beweglich möbliert | 250 |
+| Seminarraum, mittel | bis 80 m<sup>2</sup> | 24 | beweglich möbliert | 350 |
+| Seminarraum, gross (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 60–120 | beweglich möbliert | 600 |
+| Gruppenraum, klein | bis 30 m<sup>2</sup> | 10 | beweglich möbliert | 150 |
+| Gruppenraum, gross | bis 40 m<sup>2</sup> | 14 | beweglich möbliert | 250 |
 | Schlosshalle | 180 m<sup>2</sup> | 120 | für kulturelle Nutzung | 600 |
 | Gartensalon | 65 m<sup>2</sup> | 48 | für Gastronomie | 300 |
 | Salon Vert | 54 m<sup>2</sup> | 24 | für Gastronomie | 250 |
@@ -252,21 +266,17 @@ Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von Angehöri
 | Erdgeschoss | 433 m<sup>2</sup> |  |  | 800 |
 | Ganzes Schloss |  |  |  | 1 200 |
 
-Für eine Nutzung von bis zu 4 Stunden wird <sup>1</sup>⁄<sub>2</sub> des Tarifs verrechnet. Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt (gilt nicht für Semestertarife).
-
-Für Verlängerungen wird pro Stunde <sup>1</sup>⁄<sub>10</sub> des Tarifs zusätzlich verrechnet.
-
 ## 3. Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au[^5]
 
-Die folgenden Tarife gelten für Veranstaltungen im Tagungszentrum Schloss Au von Privatpersonen, Unternehmungen und anderen privaten Organisationen zu privaten Zwecken. Für öffentliche Veranstaltungen, deren Durchführung nicht wirtschaftlichen Zwecken dient (bildungspolitische und kulturelle Anlässe sowie weitere Veranstaltungen im öffentlichen Interesse), richten sich die Tarife auch bei privater Organisation nach Ziff. 2.
+Die folgenden Tarife gelten für Veranstaltungen im Tagungszentrum Schloss Au von Privatpersonen, Unternehmungen und anderen privaten Organisationen zu privaten Zwecken. Für öffentliche Veranstaltungen, deren Durchführung nicht wirtschaftlichen Zwecken dient (bildungspolitische und kulturelle Anlässe sowie weitere Veranstaltungen im öffentlichen Interesse), richten sich die Tarife auch bei privater Organisation nach Ziff. 2, wobei am Wochenende ein Zuschlag von Fr. 500 pauschal anfällt.
 
-| Raumtyp | Grösse | Max. Plätze | Bemerkung Infrastruktur | Tarif in Fr. pro Tag |
+| Raumtyp | Grösse | Max. Plätze | Austattung | Tarif in Fr. pro Tag bzw. Abend |
 |---|---|---|---|---|
-| Seminarraum, klein | bis 50 m<sup>2</sup> | 20 |  | 400 |
-| Seminarraum, mittel | bis 80 m<sup>2</sup> | 35 |  | 600 |
-| Seminarraum, gross (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 60–120 |  | 1 000 |
-| Besprechungsraum, klein | bis 30 m<sup>2</sup> | 8 |  | 200 |
-| Besprechungsraum, gross | bis 40 m<sup>2</sup> | 18 |  | 400 |
+| Seminarraum, klein | bis 50 m<sup>2</sup> | 18 | beweglich möbliert | 400 |
+| Seminarraum, mittel | bis 80 m<sup>2</sup> | 24 | beweglich möbliert | 600 |
+| Seminarraum, gross (Trotte 1 und 2) | bis 160 m<sup>2</sup> | 60–120 | beweglich möbliert | 1 000 |
+| Gruppenraum, klein | bis 30 m<sup>2</sup> | 10 | beweglich möbliert | 200 |
+| Gruppenraum, gross | bis 40 m<sup>2</sup> | 14 | beweglich möbliert | 400 |
 | Schlosshalle | 180 m<sup>2</sup> | 120 | für kulturelle Nutzung | 2 000 |
 | Gartensalon | 65 m<sup>2</sup> | 48 | für Gastronomie | 600 |
 | Salon Vert | 54 m<sup>2</sup> | 24 | für Gastronomie | 500 |
@@ -275,22 +285,21 @@ Die folgenden Tarife gelten für Veranstaltungen im Tagungszentrum Schloss Au vo
 | Erdgeschoss | 433 m<sup>2</sup> |  |  | 4 000 |
 | Ganzes Schloss |  |  |  | 6 500 |
 
-Für eine Nutzung von bis zu 4 Stunden wird <sup>1</sup>⁄<sub>2</sub> des Tarifs verrechnet. Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25% gewährt.
+Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von Fr. 500 pauschal.
 
-Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von Fr. 500.
+## 4. Tarife Gerätenutzung[^5]
 
-Für Verlängerungen wird pro Stunde <sup>1</sup>⁄<sub>10</sub> des Tarifs zusätzlich verrechnet.
-
-## 4. Tarife Gerätenutzung
-
-| Geräte | Tarif in Fr. |
+| Gerät | Tarif in Fr. |
 |---|---|
-| Kopierer | schwarz/weiss: 0.10 pro Seite A4 0.20 pro Seite A3 |
+| Kopierer | schwarz-weiss: |
+| 0.10 pro Seite A4 |  |
+| 0.20 pro Seite A3 |  |
 | farbig: |  |
-|  | 0.20 pro Seite A4 0.80 pro Seite A3 |
+|  | 0.20 pro Seite A4 |
+| 0.80 pro Seite A3 |  |
 | Mikrofonanlage (Headset) | 100 pro Veranstaltung |
 | Konzertflügel | 200 pro Veranstaltung |
-| Andere Geräte, soweit verfügbar (z.B. VHS, Diaprojektor usw.) | 100 pro Veranstaltung |
+| Andere Geräte, soweit verfügbar | 100 pro Veranstaltung |
 
 ## 5. Dienstleistungstarife
 
@@ -306,5 +315,7 @@ Für Verlängerungen wird pro Stunde <sup>1</sup>⁄<sub>10</sub> des Tarifs zus
 [^2]: Inkrafttreten: 1. April 2012.
 [^3]: LS 414.10.
 [^4]: LS 414.410.
-[^5]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^5]: Fassung gemäss B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
 [^6]: Eingefügt durch B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
+[^7]: Aufgehoben durch B vom 30. Mai 2018 (OS 73, 329; ABl 2018-06-08). In Kraft seit 1. September 2018.
+[^8]: Fassung gemäss B vom 29. August 2012 (OS 67, 549; ABl 2012-09-14). In Kraft seit 1. Dezember 2012.
