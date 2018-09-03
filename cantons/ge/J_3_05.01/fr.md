@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2018-01-27"
-source: "https://www.lexfind.ch/tolv/176778/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -25,11 +25,10 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Département compétent
-1 Le département de l’emploi, des affaires sociales et de la santé (25) (ci-après : département), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de
-l’exécution de la loi.
-2 Le département, soit pour lui la direction générale de la santé, est compétent pour l'admission des fournisseurs de prestations et la définition de leurs mandats de prestations. (30)
-3 Le département (25), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extra-cantonaux au sens de
-l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994. (20)
+1 Le département de la cohésion sociale (38), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de l’exécution de la loi.
+2 Le département de l'emploi et de la santé (38), soit pour lui la direction générale de la santé, est compétent pour l'admission des fournisseurs de prestations et la définition de leurs
+mandats de prestations.(30)
+3 Le département de l'emploi et de la santé (38), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extracantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994.(20)
 4 Sont réservées les compétences attribuées au Conseil d’Etat en vertu de l’article 3 de la loi. (20)
 Art. 2 Champ d’application
 Le présent règlement détermine :
@@ -87,18 +86,18 @@ Art. 9 (37) Unité économique de référence pour le calcul du revenu détermin
 En application de l'article 21, alinéas 3 et 4, de la loi, les revenus déterminants des conjoints, respectivement des partenaires enregistrés, ainsi que ceux des concubins faisant ménage
 commun avec un ou plusieurs enfants issus de leur union, sont cumulés.
 Art. 9A (31) Revenu déterminant dont le montant est négatif
-1 Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à zéro.
 
+1 Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à zéro.
 2 Il en va de même pour les couples dont le revenu déterminant, calculé en application de l'article 9, aboutit à un résultat négatif.
 Art. 10(16) Assurés présumés ne pas être de condition économique modeste
 Assurés disposant d'une fortune brute ou d'un revenu annuel brut importants
 
-1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
-de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. L'abattement de la valeur fiscale d'immeubles de 4% par année d'occupation continue par le même
+1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi la fortune brute qui excède 250 000 francs, telle que retenue par l'administration fiscale cantonale sur la
+base de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. L'abattement de la valeur fiscale d'immeubles de 4% par année d'occupation continue par le même
 propriétaire ou usufruitier – jusqu'à concurrence de 40% – au sens de l'article 50, lettre e, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, n'est pas pris en
 compte. (18)
-2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
-de la loi sur l'imposition des personnes physiques, du 27 septembre 2009.(18)
+2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi le revenu annuel brut qui dépasse 150 000 francs, tel que retenu par l'administration fiscale cantonale sur la
+base de la loi sur l'imposition des personnes physiques, du 27 septembre 2009.(18)
 3 Les personnes visées par l'article 20, alinéa 2, de la loi peuvent, en application de l'article 23, alinéa 5, de la loi, obtenir un subside lorsque leur revenu brut fiscal, réalisé 2 ans avant
 l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15 e de la fortune brute, ne dépasse pas les montants figurant à l'article 21 de la loi. Pour le
 calcul de la fortune brute, l'abattement mentionné à l'alinéa 1 n'est pas pris en compte. (37)
@@ -106,12 +105,12 @@ Assurés dont le revenu déterminant est inférieur à la limite fixée
 
 4 Sont visés par l'article 20, alinéa 3, lettre a, de la loi les assurés qui ne sont pas au bénéfice de prestations d'aide sociale et dont le revenu déterminant est inférieur aux montants
 suivants :
-Assuré seul, sans charge légale 15 000 F
+Assuré seul, sans charge légale 15 000 francs
 Couple, sans charge légale
 
-20 000 F
+20 000 francs
 
-5 Ces montants sont majorés de 3 000 F par charge légale.
+5 Ces montants sont majorés de 3 000 francs par charge légale.
 6 Les assurés dont le revenu déterminant est inférieur aux limites visées aux alinéas 4 et 5 du présent article peuvent obtenir un subside en application de l'article 23, alinéa 5, de la loi.
 Leur revenu déterminant unifié est établi sur la base de leur situation économique et personnelle 2 ans avant l’année d’ouverture du droit à la prestation. Ils doivent démontrer leurs
 moyens d’existence et prouver que leur situation justifie l’octroi de subsides. Les limites de revenus fixées à l'article 21 de la loi s'appliquent.(37)
@@ -124,8 +123,8 @@ a) lorsque l'assuré a un domicile commun avec ses parents :
 application de l'alinéa 3,
 3° les limites de revenu fixées à l'article 21 de la loi s'appliquent, l'assuré étant considéré comme une charge légale supplémentaire. L'alinéa 9 du présent article est
 réservé;(37)
-b) lorsque l'assuré n'a pas de domicile commun avec ses parents et que son revenu déterminant est inférieur à 15 000 F, son droit aux subsides est calculé conformément à la
-lettre a;(31)
+b) lorsque l'assuré n'a pas de domicile commun avec ses parents et que son revenu déterminant est inférieur à 15 000 francs, son droit aux subsides est calculé conformément à
+la lettre a;(31)
 c) lorsque les parents de l'assuré visé par la lettre b sont domiciliés à l'étranger et n'exercent pas d'activité lucrative en Suisse ou sont décédés, son droit au subside est
 déterminé conformément à l'alinéa 6 du présent article;
 d) lorsque les parents de l'assuré visé par la lettre b sont domiciliés à l'étranger et exercent une activité lucrative en Suisse, son droit au subside est calculé conformément à la
@@ -139,13 +138,13 @@ matière sur des demandes présentées hors délai.
 Art. 11A(32) Assurés bénéficiaires de prestations complémentaires à l'AVS/AI
 1 En application de l'article 22, alinéa 6, de la loi, les bénéficiaires de prestations complémentaires à l'AVS/AI dont l'excédent de ressources est inférieur à la prime moyenne cantonale
 ont droit à un subside correspondant à la différence entre la prime moyenne cantonale et l'excédent de ressources, mais, sous réserve des alinéas 2 et 3, au moins égal :
-a) à 30 F par mois par personne adulte;
+a) à 30 francs par mois par personne adulte;
 b) à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, par jeune assuré majeur au sens de l'article 20, alinéa 3,
 lettre b, de la loi;
 c) au montant de la prime mensuelle, mais au maximum au montant de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur,
 par enfant mineur à charge de l'ayant droit.
 2 Lorsqu'un solde est disponible après application de l'alinéa 1, il est attribué sous forme de subside aux différents bénéficiaires selon les principes suivants :
-a) le solde est attribué par tranches successives de 20 F à concurrence du montant disponible;
+a) le solde est attribué par tranches successives de 20 francs à concurrence du montant disponible;
 b) la dernière tranche est arrondie à la vingtaine de francs supérieure;
 c) le solde est attribué jusqu'à son épuisement, successivement à chaque bénéficiaire du plus jeune au plus ancien;
 d) pour chacun des bénéficiaires, le solde est attribué jusqu'à concurrence de la prime moyenne cantonale.
@@ -178,13 +177,13 @@ b) les enfants pris en charge par le service de protection des mineurs dont les 
 terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.
 Art. 11D(32) Attribution des subsides
 1 Est considérée comme dernière taxation au sens de l'article 23, alinéa 1, de la loi, la taxation définie à l'article 9 de la loi sur le revenu déterminant unifié, du 19 mai 2005. Les
-situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
 
+situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
 2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 9, alinéa 2, de la loi sur le revenu
 déterminant unifié, du 19 mai 2005, et de l'article 4 de son règlement d'exécution, du 27 août 2014, sur demande adressée au service avant le 31 décembre de cette même année. La
 demande est accompagnée des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.(36)
-3 En cas d'établissement d'un duplicata de l'attestation de subside envoyée, un émolument de 20 F est perçu par attestation. Le montant total de l'émolument ne peut dépasser 50 F
-par unité économique de référence et par année.(34)
+3 En cas d'établissement d'un duplicata de l'attestation de subside envoyée, un émolument de 20 francs est perçu par attestation. Le montant total de l'émolument ne peut dépasser
+50 francs par unité économique de référence et par année.(34)
 Art. 12(15) Assurés imposés à la source domiciliés en Suisse : revenu déterminant et attribution des subsides (26)
 1 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai. (34)
@@ -256,12 +255,12 @@ manière à avoir une incidence sur l'attribution des subsides.(31)
 2 Le service détermine, en application de l'article 13B, alinéa 4, respectivement de l'article 13D, alinéa 2, si le subside est maintenu.
 3 Lorsqu’il s'avère que le revenu déterminant de l’année d'octroi des subsides, calculé en application de la loi sur le revenu déterminant unifié, du 19 mai 2005, respectivement selon les
 dispositions relatives aux assurés disposant d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi, dépasse les limites de revenus fixées
-par l'article 21 de la loi et qu'il est supérieur d’au moins 10 000 F au revenu calculé selon l'article 13B, alinéa 4, respectivement selon l'article 13D, alinéa 2, du présent règlement, les
-subsides sont considérés comme indûment touchés. Le service en demande la restitution conformément à l’article 33 de la loi.(37)
+par l'article 21 de la loi et qu'il est supérieur d’au moins 10 000 francs au revenu calculé selon l'article 13B, alinéa 4, respectivement selon l'article 13D, alinéa 2, du présent règlement,
+les subsides sont considérés comme indûment touchés. Le service en demande la restitution conformément à l’article 33 de la loi.(37)
 Art. 14(6) Versement des subsides aux assureurs
 1 Les subsides sont versés par le service directement aux assureurs pour être intégralement déduits des primes des ayants droit. (22)
-2 Les subsides sont versés aux assureurs en 3 tranches durant l’année en cours, la dernière en septembre. (22)
 
+2 Les subsides sont versés aux assureurs en 3 tranches durant l’année en cours, la dernière en septembre. (22)
 3 Le total de ces 3 tranches équivaut en principe aux 100% des subsides estimés à fin septembre. Le service revoit ce taux selon les résultats des exercices précédents. (22)
 4 L'assureur présente, le 31 mars de l'année suivante au plus tard, le décompte annuel des subsides qui ont été accordés durant l'année précédente. (34)
 5 Le versement du solde des subsides aux assureurs n'est effectué que si les conditions cumulatives suivantes sont réalisées :
@@ -438,6 +437,10 @@ Entrée en vigueur
 01.01.2018
 27.01.2018
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
@@ -489,3 +492,4 @@ n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
 36. n.t. : 11D/2, 12/2, 13/2, 13A/2
 37. n.t. : 9, 10/3, 10/6, 10/7a 3°, 11B/1, 11C/1, 13/3, 13/4, 13A/3, 13B/1, 13B/4, 13C/2, 13E/3;
 a. : 10B, 11
+38. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3)
