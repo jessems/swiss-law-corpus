@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 17.01"
 title: "Règlement d’application de la loi concernant la facturation des frais de sécurité lors de manifestations"
 lang: "fr"
-version: "2018-05-30"
-source: "https://www.lexfind.ch/tolv/180447/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32024"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ les concerts, expositions et foires susceptibles d'accueillir plusieurs milliers
 c) manifestations à caractère non lucratif (art. 2, lettre c, de la loi), notamment les manifestations sportives ou populaires utilisant le domaine public, telles que le Triathlon
 international de Genève, la Course de l'Escalade, la Fête de la musique ou les Fêtes de Genève;
 d) manifestations à caractère politique (art. 2, lettre d, de la loi), les réunions, rassemblements et cortèges qui bénéficient des libertés de réunion et d'opinion, et qui sont soumis à
-une autorisation du département de la sécurité et de l'économie (ci-après : département), en application de la loi sur les manifestations sur le domaine public, du 26 juin 2008;
+une autorisation du département de la sécurité(2) (ci-après : département), en application de la loi sur les manifestations sur le domaine public, du 26 juin 2008;
 e) manifestations internationales (art. 2, lettre e, de la loi), notamment les sommets, réunions et forums ayant pour cadre la Genève internationale;
 f) manifestations patriotiques (art. 2, lettre f, de la loi), notamment les cérémonies du 1 er juin, du 1 er Août, de l'Escalade et de la Restauration de la République.
 Art. 3 Concept et budget de sécurité
@@ -79,8 +79,11 @@ Entrée en vigueur
 01.03.2017
 
 23.05.2018
+04.09.2018
 
 30.05.2018
+04.09.2018
 
 Modifications :
 1. n.t. : 2/1, 3/2, 4/2
+2. n.t. : rectification selon 7C/1, B 2 05 (2/2d)
