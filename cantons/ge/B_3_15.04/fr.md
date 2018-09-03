@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 15.04"
 title: "Règlement relatif à la légalisation des signatures"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/175451/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31425"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ du 20 novembre 1953
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (13) Autorité compétente
-Le département de la sécurité et de l’économie, soit pour lui le service état civil et légalisations de l’office cantonal de la population et des migrations (ci-après : service), est désigné
-comme autorité compétente pour légaliser les signatures des documents qui lui sont présentés.
+Le département de la sécurité (14), soit pour lui le service état civil et légalisations de l’office cantonal de la population et des migrations (ci-après : service), est désigné comme autorité
+compétente pour légaliser les signatures des documents qui lui sont présentés.
 Art. 2 (13) Conditions
 1 Toute personne qui désire faire légaliser sa signature est tenue de se présenter auprès du service, munie d'une pièce d'identité officielle.
 2 Ne peut être légalisée que la signature apposée personnellement par l'intéressé auprès du service. Cette signature doit être accompagnée de la date à laquelle elle a été donnée.
@@ -32,7 +32,8 @@ Art. 4 Dépôt des signatures
 1 La signature doit être déposée auprès du service. (13)
 2 Un nouveau dépôt n’est pas nécessaire tant que la signature ne subit pas de modification.
 Art. 5 (8) Taxes
-La taxe de légalisation, non compris le droit de timbre, est de 30 F. Il est perçu, en outre, un émolument de 8 F pour toute signature supplémentaire apposée sur le même document.
+La taxe de légalisation, non compris le droit de timbre, est de 30 francs. Il est perçu, en outre, un émolument de 8 francs pour toute signature supplémentaire apposée sur le même
+document.
 Art. 6 (13) Dérogations
 Le service est autorisé à déroger aux dispositions des articles 2, 4 et 5 si les circonstances l'exigent ou lui permettent d'attester l'authenticité de la signature.
 Art. 7 Légalisations refusées
@@ -75,6 +76,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 25.06.2014
+04.09.2018
 
 01.01.1968
 01.07.1975
@@ -88,6 +90,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 02.07.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 7/b
@@ -104,3 +107,4 @@ Création du rs/GE
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
 13. n.t. : 1, 2, 4/1, 6
+14. n.t. : rectification selon 7C/1, B 2 05 (1)
