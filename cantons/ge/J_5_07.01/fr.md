@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/178267/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Les prestations sont accordées dès le jour où le père ou la mère qui adopte
 
 Chapitre III Montant de l'allocation minimale
 Art. 6 (3) Allocation minimale
-L'allocation minimale est de 62 F par jour.
+L'allocation minimale est de 62 francs par jour.
 
 Chapitre IV Financement
 Art. 7 Frais d'administration
@@ -99,7 +99,7 @@ Art. 12 Paiement des prestations
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
 Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de l’emploi, des affaires sociales et de la santé(9).
+dénoncer les infractions dont ils ont connaissance au département de la cohésion sociale(12).
 
 Chapitre VI Voies de droit
 Art. 14 Procédure d'opposition
@@ -165,6 +165,7 @@ Entrée en vigueur
 15.02.2014
 25.11.2015
 22.11.2017
+04.09.2018
 
 01.01.2006
 28.02.2006
@@ -177,6 +178,7 @@ Entrée en vigueur
 15.02.2014
 01.01.2016
 01.01.2018
+04.09.2018
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -190,3 +192,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (13)
 10. n.t. : 7/3
 11. n.t. : 2/2
+12. n.t. : rectification selon 7C/1, B 2 05 (13)
