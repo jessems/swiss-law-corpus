@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 20.04"
 title: "Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180073/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/199823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31907"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ J 4 20.04
 
 Tableau historique
 du 15 décembre 2010
-(Entrée en vigueur : 1 er janvier 2011)
+(Entrée en vigueur : 1er janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI, du 6 octobre 2006 (ci-après : la loi fédérale sur les prestations complémentaires);
@@ -36,10 +36,10 @@ Art. 1 Champ d’application et principes
 1 Le présent règlement s’applique au remboursement des frais de maladie et d’invalidité, dûment établis, énumérés à l’article 14, alinéa 1, de la loi fédérale sur les prestations
 complémentaires, aux bénéficiaires de prestations fédérales et cantonales complémentaires à l’AVS et à l’AI.
 2 Le service des prestations complémentaires (ci-après : service) peut faire examiner le caractère économique et adéquat des prestations.
-3 Le département de l’emploi, des affaires sociales et de la santé (ci-après : département) édicte les directives d’application. (2)
+3 Le département de la cohésion sociale (4) (ci-après : département) édicte les directives d’application. (2)
 Art. 2 Autres prestations remboursées
 Sont en outre considérés comme frais de maladie et d’invalidité :
-a) les frais de lunettes médicales, une fois par année, à concurrence de 150 F pour la monture et du coût effectif des verres simples et adéquats;
+a) les frais de lunettes médicales, une fois par année, à concurrence de 150 francs pour la monture et du coût effectif des verres simples et adéquats;
 b) les frais de pédicure sur prescription médicale, une fois par mois au maximum, au tarif convenu entre le service et l’association cantonale genevoise des pédicures-podologues.
 Art. 3 Période déterminante pour le remboursement
 1 Les frais de maladie, d’invalidité et de moyens auxiliaires, dûment établis, sont pris en compte pour l’année civile au cours de laquelle le traitement ou l’achat a eu lieu.
@@ -80,21 +80,21 @@ l’article 24 de cette loi;
 b) le coût des soins répercutés sur le bénéficiaire en application de l’article 25a, alinéa 5, de la loi fédérale sur l’assurance-maladie.
 Art. 9 Assurance avec franchise à option
 Si une personne opte pour une assurance avec une franchise plus élevée au sens de l’article 93 de l’ordonnance sur l’assurance-maladie, la participation aux coûts remboursée s’élève
-à 1 000 F par année au maximum.
+à 1 000 francs par année au maximum.
 Art. 10(3) Frais de traitement dentaire
 1 Les frais de traitement dentaire sont remboursés par le service dans la mesure où il s’agit d’un traitement simple, économique et adéquat. Les alinéas 2 à 6 sont réservés.
 2 Les honoraires des prestations dentaires et des travaux de technique dentaire sont remboursés par le service sur la base du catalogue de prestations reconnu par les assurances
 AA/AM/AI et à une valeur fixe du point arrêtée à 85 centimes, soit 85% du tarif dentaire AA/AM/AI. Les frais de traitement dentaire qui ne sont pas pris en charge par le service ne
 peuvent être répercutés sur le bénéficiaire des prestations complémentaires à l’AVS et à l’AI.
-3 Si le coût d’un traitement dentaire (frais de laboratoire de technique dentaire inclus) dépasse 1 500 F, un devis doit être adressé au service avant le début du traitement.
-4 Si le coût d’un traitement dentaire s’est élevé à plus de 1 500 F sans approbation préalable du devis, le montant maximal du remboursement se limite en principe à ce montant. Il peut
-exceptionnellement dépasser ce montant si le bénéficiaire démontre a posteriori que le remboursement sollicité correspond à un traitement simple, économique et adéquat.
+3 Si le coût d’un traitement dentaire (frais de laboratoire de technique dentaire inclus) dépasse 1 500 francs, un devis doit être adressé au service avant le début du traitement.
+4 Si le coût d’un traitement dentaire s’est élevé à plus de 1 500 francs sans approbation préalable du devis, le montant maximal du remboursement se limite en principe à ce montant. Il
+peut exceptionnellement dépasser ce montant si le bénéficiaire démontre a posteriori que le remboursement sollicité correspond à un traitement simple, économique et adéquat.
 5 Les devis et factures à présenter doivent être conformes aux prescriptions de l’alinéa 2.
 6 Les frais inhérents à l’établissement du devis sont imputés au montant destiné au remboursement des frais de maladie et d’invalidité.
+
 Art. 11 Frais pour produits diététiques
 Les frais supplémentaires dûment établis, occasionnés par un régime alimentaire prescrit par un médecin et indispensable à la survie de la personne concernée, sont considérés
-comme frais de maladie si la personne concernée ne vit ni dans un home, ni dans un hôpital. Un montant annuel forfaitaire de 2 100 F au maximum est remboursé.
-
+comme frais de maladie si la personne concernée ne vit ni dans un home, ni dans un hôpital. Un montant annuel forfaitaire de 2 100 francs au maximum est remboursé.
 Art. 12 Frais se rapportant à un séjour passager, de convalescence ou dans une station thermale
 1 Les frais afférents à des cures balnéaires ou à des séjours de convalescence sont remboursés, après déduction d’un montant approprié pour les frais d’entretien, si les conditions
 suivantes sont remplies :
@@ -113,7 +113,7 @@ encourus dans un établissement public ou reconnu d’utilité publique.
 Art. 14 Aide à l’intégration
 1 Les frais dûment établis, inhérents à l'aide nécessaire, aux tâches d'assistance apportées dans la tenue du ménage, fournis par une organisation reconnue au sens de l’article 51 de
 l’ordonnance sur l’assurance-maladie, sont remboursés.
-2 Sont remboursés à concurrence de 4 800 F par année :
+2 Sont remboursés à concurrence de 4 800 francs par année :
 a) les frais au sens de l'alinéa 1, s'ils sont dispensés par une organisation non reconnue au sens de l'article 51 de l’ordonnance sur l’assurance-maladie ou par une personne
 privée ne vivant pas dans le même ménage que le bénéficiaire;
 b) les frais d'accompagnement socio-éducatif et de soutien administratif à domicile;
@@ -171,13 +171,13 @@ médecin, d’un service social de l’aide aux invalides ou d’un service d’
 Art. 21 Remise et reprise d’appareils disponibles dans un dépôt de l’AI ou auprès d’un fournisseur conventionné
 1 Si le moyen auxiliaire ou l’appareil auxiliaire à remettre à titre de prêt est disponible dans un dépôt de l’AI ou auprès d'un fournisseur conventionné, le bénéficiaire ne peut prétendre à
 l’obtention d’un appareil neuf.
+
 2 La reprise, l’entreposage et la réutilisation des moyens et appareils auxiliaires remis en prêt sont régis par les prescriptions de l’assurance-invalidité ou par les conventions conclues
 entre le service et le fournisseur.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 22 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2011.
-
 Art. 23(3) Dispositions transitoires
 Modification du 13 décembre 2017
 
@@ -207,14 +207,17 @@ vigueur
 01.11.2012
 25.06.2014
 13.12.2017
+04.09.2018
 
 01.11.2012
 01.11.2012
 02.07.2014
 01.01.2018
+04.09.2018
 
 Modifications et commentaire :
 1. n.t. : 5°cons.
 a. changement de la référence du règlement (anc. J 7 10.05)
 2. n.t. : 1/3, 17/2
 3. n. : 23; n.t. : 10
+4. n.t. : rectification selon 7C/1, B 2 05 (1/3)
