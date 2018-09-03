@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 12.09"
 title: "Règlement de l'établissement de détention administrative de Favra"
 lang: "fr"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/180482/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32035"
 format: "pdf"
 ---
@@ -87,8 +87,8 @@ Art. 11 Dénonciation et pétition
 En général
 
 1 En tout temps, la personne détenue peut adresser, sous pli fermé, une dénonciation ou une pétition au directeur de l'établissement, à l'autorité de placement, au directeur général de
-l'office cantonal de la détention, au chef du département de la sécurité et de l’économie ou encore à la Conférence. L'autorité saisie est compétente pour connaître de la dénonciation
-ou de la pétition, sous réserve des alinéas 2 et 4.
+l'office cantonal de la détention, au chef du département de la sécurité (1) ou encore à la Conférence. L'autorité saisie est compétente pour connaître de la dénonciation ou de la
+pétition, sous réserve des alinéas 2 et 4.
 Contre le directeur de l'établissement
 
 2 Le directeur général de l'office cantonal de la détention est compétent pour connaître d'une dénonciation ou d'une pétition à l'encontre du directeur de l'établissement.
@@ -386,10 +386,17 @@ F 2 12.09
 
 R de l'établissement de détention administrative de Favra
 
-Modification : néant
-
 Date d'adoption
-01.11.2017
 
 Entrée en vigueur
+
+01.11.2017
+
 08.11.2017
+
+04.09.2018
+
+04.09.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (11/1)
