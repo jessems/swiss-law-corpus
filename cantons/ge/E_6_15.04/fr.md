@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2017-07-05"
-source: "https://www.lexfind.ch/tolv/175385/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Chapitre I Nomination
 Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
 Art. 1A (13) Compétence
-Le département de la sécurité et de l’économie (15) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité (17) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 2 (8) Vacance
 En cas de vacance, une inscription est ouverte pendant 15 jours au moins, au département; elle est annoncée par la voie de la Feuille d’avis officielle.
 Art. 3 Inscription
@@ -76,11 +76,11 @@ le dispenser de tout ou partie de l’examen.(5)
 4 La commission peut se subdiviser en sous-commissions de 2 membres pour apprécier les épreuves orales et de 3 membres pour apprécier les épreuves écrites. Les souscommissions pour l'épreuve écrite mentionnée à l'article 6, lettre a, et l'épreuve orale mentionnée à l'article 7, lettre e, doivent comporter au moins un huissier judiciaire.(16)
 5 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (16)
 Art. 11(8) Emolument
-Un émolument de 250 F doit être versé au département préalablement à tout examen.
+Un émolument de 250 francs doit être versé au département préalablement à tout examen.
 Art. 11A(8) Délivrance du brevet d'huissier judiciaire
 1 Un brevet d'huissier judiciaire est délivré par le département aux candidats qui ont réussi l'examen et qui lui paraissent parmi les plus aptes à assumer les fonctions d'huissier
 judiciaire.
-2 Le département perçoit un émolument de 350 F.
+2 Le département perçoit un émolument de 350 francs.
 
 Chapitre III Obligations des huissiers judiciaires et service auprès des tribunaux
 Art. 12 Devoirs du ministère
@@ -173,10 +173,12 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 28.06.2017
+04.09.2018
 
 03.09.2012
 15.05.2014
 05.07.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 1
@@ -198,3 +200,4 @@ a. : 9A
 14. n.t. : rectification selon 7C/1, B 2 05 (1A)
 15. n.t. : rectification selon 7C/1, B 2 05 (1A)
 16. n. : (d. : 10/4 >> 10/5) 10/4; n.t. : 3/2, 3/3
+17. n.t. : rectification selon 7C/1, B 2 05 (1A)
