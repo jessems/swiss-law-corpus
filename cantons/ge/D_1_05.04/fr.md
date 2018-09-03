@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2018-06-27"
-source: "https://www.lexfind.ch/tolv/180283/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -51,7 +51,8 @@ Art. 6 Processus de planification financière
 a) le processus d’élaboration du plan financier quadriennal;
 b) le processus d’élaboration du projet de budget.
 2 Le calendrier administratif des processus, les rôles des intervenants ainsi que les principales étapes sont précisés par voie de directives transversales édictées par le département
-des finances. Le cas échéant, les processus peuvent être différenciés selon qu’il s’agit de l’administration cantonale ou des autres entités mentionnées à l’article 3.
+des finances et des ressources humaines (6). Le cas échéant, les processus peuvent être différenciés selon qu’il s’agit de l’administration cantonale ou des autres entités mentionnées à
+l’article 3.
 Art. 7 Plan financier quadriennal de l’Etat
 1 Le plan financier quadriennal de l’Etat est un outil d’aide à la décision du Conseil d’Etat et du Grand Conseil en vue d’atteindre l’objectif de l’équilibre des comptes à moyen terme et la
 reconstitution de la réserve conjoncturelle si elle vient à être épuisée.
@@ -92,8 +93,8 @@ prestation de serment et n’est pas modifiée jusqu’à la prochaine législat
 2 La liste et la définition des prestations, à l’intérieur d’un programme, peuvent être modifiées par le Conseil d’Etat lors de la préparation du budget de l’exercice suivant. Le Conseil
 d’Etat consulte la commission de gestion du pouvoir judiciaire pour les modifications au sein du programme J01 « Pouvoir judiciaire ». (5)
 Art. 13 Performance de l’action publique
-La performance de l’action publique mesure la capacité de l’Etat à atteindre ses objectifs en termes d’efficacité, d’efficience et de qualité de service :
 
+La performance de l’action publique mesure la capacité de l’Etat à atteindre ses objectifs en termes d’efficacité, d’efficience et de qualité de service :
 a) l’efficacité énonce le bénéfice attendu de l’action de l’Etat pour le citoyen en termes de modification de la réalité économique, sociale, environnementale, culturelle et sanitaire
 dans laquelle il vit;
 b) l’efficience correspond à l’optimisation du rapport entre les moyens engagés et les résultats fournis;
@@ -171,7 +172,7 @@ crédit supplémentaire, à savoir :
 a) le Conseil d’Etat, pour :
 1° les types de charges mentionnées à l’article 33, alinéa 3, de la loi, quel que soit leur montant,
 2° les autres charges, lorsqu’elles sont inférieures au seuil de matérialité fixé par l’article 34, alinéa 2, de la loi;
-b) le département des finances, pour les charges inférieures à 20 000 F. En cas de désaccord, le Conseil d'Etat tranche; (4)
+b) le département des finances et des ressources humaines (6), pour les charges inférieures à 20 000 francs. En cas de désaccord, le Conseil d'Etat tranche; (4)
 c) la commission des finances, pour tous les autres crédits supplémentaires relatifs au budget de fonctionnement. (4)
 3 Les demandes de crédits supplémentaires doivent être présentées par programme et par nature à 2 positions, à l’exception des demandes concernant des subventions, qui sont
 présentées selon la liste publiée dans les annexes au budget.
@@ -231,9 +232,9 @@ Art. 26 Exécution budgétaire sous le régime des douzièmes provisoires
 compensés pendant la période d’application des douzièmes provisoires. La demande doit être soumise au Conseil d’Etat ou à la commission des finances par le département concerné
 dès qu’il a connaissance d’un dépassement de crédit au terme de la période d’application des douzièmes provisoires.
 3 Le Conseil d’Etat autorise les dépassements de crédits :
-a) d’un montant inférieur ou égal à 100 000 F au terme de la période d’application des douzièmes provisoires; ou
-b) d’un montant se situant entre 100 000 F et 500 000 F au terme de la période d’application des douzièmes provisoires, mais n’excédant pas 0,5% du crédit attribué selon le
-principe des douzièmes provisoires.
+a) d’un montant inférieur ou égal à 100 000 francs au terme de la période d’application des douzièmes provisoires; ou
+b) d’un montant se situant entre 100 000 francs et 500 000 francs au terme de la période d’application des douzièmes provisoires, mais n’excédant pas 0,5% du crédit attribué
+selon le principe des douzièmes provisoires.
 4 Les autres dépassements sont autorisés par la commission des finances.
 Art. 27 Vote du budget
 1 Le vote du budget par le Grand Conseil rend caduc le budget temporaire construit sur le principe des douzièmes provisoires.
@@ -264,8 +265,8 @@ b) informer le Conseil d’Etat de la prise en compte ou non des conséquences f
 vue de valider ou non le préavis financier. La procédure de validation a également pour fin d’assurer une présentation et un contenu harmonisés des projets de loi contenant des
 dispositions financières.
 Art. 31 Tableaux financiers
-1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
 
+1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
 conformément aux modèles édictés par la direction générale des finances de l’Etat.
 2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
 figurant dans ces tableaux.
@@ -312,10 +313,10 @@ dépassements de crédits qui relèvent de sa compétence.
 2 Demeurent réservées les autres compétences qui lui sont octroyées par la loi ou par d’autres règlements.
 Art. 37 Directions générales disposant de compétences à caractère transversal
 1 Les directions générales suivantes exercent des compétences à caractère transversal dans le cadre de l’application de la loi ainsi que du présent règlement :
-a) la direction générale des finances de l’Etat, dépendant du département des finances;
-b) la direction générale de l’office du personnel de l’Etat, dépendant du département des finances;
-c) la direction générale de l’office des bâtiments, dépendant du département des finances;
-d) la direction générale des systèmes d’information, dépendant du département de la sécurité et de l’économie.
+a) la direction générale des finances de l’Etat, dépendant du département des finances et des ressources humaines (6);
+b) la direction générale de l’office du personnel de l’Etat, dépendant du département des finances et des ressources humaines (6);
+c) la direction générale de l’office des bâtiments, dépendant du département des infrastructures (6);
+d) la direction générale des systèmes d’information et du numérique (6), dépendant du département des infrastructures (6).
 2 Les directions générales mentionnées à l’alinéa 1 doivent communiquer aux départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
 Art. 38 Direction générale des finances de l’Etat
 La direction générale des finances de l’Etat est notamment responsable :
@@ -352,19 +353,19 @@ f) du calcul du coût moyen des locaux dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
 2 La direction générale de l’office des bâtiments n’est pas compétente en matière de terrains acquis et de dotations octroyées dans le cadre de la loi pour la construction de logements
 d’utilité publique, du 24 mai 2007.
-Art. 41 Direction générale des systèmes d’information
-1 La direction générale des systèmes d’information est notamment responsable :
+Art. 41 Direction générale des systèmes d’information et du numérique (6)
+1 La direction générale des systèmes d’information et du numérique (6) est notamment responsable :
 a) du contrôle de gestion transversal en matière de systèmes d’information;
 b) du système de contrôle interne transversal en matière de systèmes d’information;
 c) de l’évaluation financière relative aux actifs corporels et incorporels des systèmes d’information et de communication pour les comptes et la planification financière;
+
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés des opérations liées aux actifs corporels et incorporels des systèmes
 d’information et de communication susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 e) de l’inventaire des actifs corporels et incorporels des systèmes d’information et de communication;
-
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
-2 Pour le surplus, la direction générale des systèmes d’information exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes
-d’information et de communication, du 26 juin 2013.
+2 Pour le surplus, la direction générale des systèmes d’information et du numérique (6) exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la
+gouvernance des systèmes d’information et de communication, du 26 juin 2013.
 Art. 42 Départements et autres entités
 1 Les départements et autres entités, soit pour eux, en fonction de l’organisation choisie, leur secrétariat général ou leur direction financière, sont notamment responsables :
 a) de l’organisation et de la coordination du processus de planification financière du département ou de l’entité;
@@ -388,13 +389,13 @@ Communication aux entités tierces
 a) par le plan financier quadriennal de l’Etat;
 b) par le projet de budget et le budget.
 Art. 43 Autres compétences
-Département de l’aménagement, du logement et de l’énergie
+Département du territoire (6)
 
-1 Le département de l’aménagement, du logement et de l’énergie, soit pour lui l’office de l’urbanisme, est notamment responsable :
+1 Le département du territoire (6), soit pour lui l’office de l’urbanisme, est notamment responsable :
 – de la communication à la direction générale des finances de l’Etat, à la direction générale de l’office des bâtiments et aux autres départements concernés des opérations en
 matière de modifications de limites de zones et des étapes ultérieures d’aménagement et de développement susceptibles d’avoir des conséquences financières pour les comptes
 et la planification financière.
-2 Le département de l’aménagement, du logement et de l’énergie, soit pour lui l’office cantonal du logement et de la planification foncière, est notamment responsable :
+2 Le département du territoire (6), soit pour lui l’office cantonal du logement et de la planification foncière, est notamment responsable :
 a) de l’évaluation financière des terrains acquis et des dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007, pour les
 comptes et la planification financière; dans ce cadre, il peut recourir à des experts externes;
 b) de la communication à la direction générale des finances de l’Etat, à la direction générale de l’office des bâtiments et aux autres départements concernés des opérations liées
@@ -402,9 +403,8 @@ aux terrains acquis et des dotations octroyées dans le cadre de la loi pour la 
 financières sur les comptes et la planification financière;
 c) de l’inventaire des terrains acquis et des dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007;
 d) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre b.
-Département de l’environnement, des transports et de l’agriculture
-
-3 Le département de l’environnement, des transports et de l’agriculture, soit pour lui la direction générale du génie civil, est notamment responsable :
+Département des infrastructures(6)
+3 Le département des infrastructures (6), soit pour lui la direction générale du génie civil, est notamment responsable :
 a) de l’évaluation financière des ouvrages et infrastructures de génie civil pour les comptes et la planification financière. Dans ce cadre, il peut recourir à des experts externes;
 b) de la communication à la direction générale des finances de l’Etat, à la direction générale de l’office des bâtiments et aux autres départements concernés des opérations liées
 aux ouvrages et infrastructures de génie civil susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
@@ -454,10 +454,10 @@ F03 Enseignement spécialisé et prestations médico-psychologiques
 F04 Enfance, jeunesse et soutien à la parentalité
 F05 Hautes écoles
 F06 Prestations transversales liées à la formation
+
 G Aménagement et logement
 G01 Logement et planification foncière
 G02 Aménagement du territoire et conformité des constructions et des chantiers
-
 G03 Information du territoire et garantie des droits réels
 G04 Protection du patrimoine bâti et des sites
 H Sécurité et population
@@ -488,13 +488,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 D 1 05.04
 
 R sur la planification financière et le contrôle budgétaire
-
-Date d'adoption
-
-Entrée en vigueur
 
 20.08.2014
 
@@ -505,12 +503,14 @@ Entrée en vigueur
 31.05.2017
 17.01.2018
 20.06.2018
+04.09.2018
 
 27.05.2015
 01.01.2016
 07.06.2017
 24.01.2018
 27.06.2018
+04.09.2018
 
 Modifications :
 1. n.t. : 22/1
@@ -518,3 +518,4 @@ Modifications :
 3. n.t. : 22/3
 4. n. : (d. : 21/2b >> 21/2c) 21/2b
 5. n.t. : 12/2, 18/1, 22/3, 22/5, 24/2, annexe
+6. n.t. : rectification selon 7C/1, B 2 05 (6/2, 21/2b, 37/1a, 37/1b, 37/1c, 37/1d, 41 (note), 41/1, 41/2, 43/1 (sous-note), 43/1, 43/2, 43/3 (sous-note), 43/3)
