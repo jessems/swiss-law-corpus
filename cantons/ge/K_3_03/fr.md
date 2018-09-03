@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/178708/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 But
 a) au respect des prescriptions légales régissant les professions de la santé et les institutions de santé visées par la loi sur la santé, du 7 avril 2006;
 b) au respect du droit des patients. (6)
 Art. 2 Rattachement
-1 La commission de surveillance est rattachée administrativement au département de l’emploi, des affaires sociales et de la santé (8) (ci-après : département).
+1 La commission de surveillance est rattachée administrativement au département de l’emploi et de la santé (10) (ci-après : département).
 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
 
 Titre II Organisation et compétences
@@ -163,7 +163,7 @@ Art. 20 Décision
 1 En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292
 du code pénal ou une décision constatatoire.
 2 En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, la commission de surveillance est également compétente pour prononcer un avertissement, un blâme et/ou
-une amende jusqu'à 20 000 F.(6)
+une amende jusqu'à 20 000 francs. (6)
 3 Si aucune violation n’est constatée, elle procède au classement de la procédure.
 Art. 21 Notification de la décision
 1 Les parties reçoivent notification de la décision.
@@ -231,10 +231,12 @@ Entrée en vigueur
 14.03.2014
 15.05.2014
 15.10.2015
+04.09.2018
 
 10.05.2014
 15.05.2014
 19.12.2015
+04.09.2018
 
 Modifications :
 1. n.t. : 7/1b, 19
@@ -249,3 +251,4 @@ a. : 1/3, 7/1c, 7/1d, 7/1e, 7/1f ( d. : 7/1g >> 7/1c), 10/2d, 18/2d, chap. V du 
 7. n.t. : 10/1, 10/3
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 9. a. : 4/1 (d. : 4/2-4 >> 4/1-3)
+10. n.t. : rectification selon 7C/1, B 2 05 (2/1)
