@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2016-11-09"
-source: "https://www.lexfind.ch/tolv/178039/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
-1 Le département chargé de l'énergie (ci-après : département) est l'autorité compétente chargée de l'application de la loi. (19)
+1 Le département du territoire (31) (ci-après : département) est l'autorité compétente chargée de l'application de la loi. (19)
 2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, l’office cantonal de l’énergie (26) (ci‑après : l’office cantonal (26)) peut exercer
 les attributions du département pour celui-ci.
 Art. 2 Collaboration
@@ -610,17 +610,17 @@ méthode préavisée par la commission du standard énergétique, qui tient comp
 commission du standard énergétique examine si la demande est fondée et, si tel est le cas, fixe le montant de la baisse prévisible des charges énergétiques à appliquer dans le cas
 d'espèce.
 4 Le prix moyen du kilojoule par agent énergétique est fixé chaque année par le Conseil d'Etat selon une méthode préavisée par la commission du standard énergétique dans un arrêté
-publié au Recueil systématique de la législation genevoise.
+publié au recueil systématique de la législation genevoise.
 Art. 13L(19) Bonus conjoncturel à l'énergie
 1 Une demande de subvention peut être déposée tant dans le cadre d'une démolition que d'une transformation ou d'une rénovation au sens de la loi sur les démolitions, transformations
 et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi), du 25 janvier 1996 (ci-après : la loi sur les démolitions, transformations et
 rénovations de maisons d’habitation).
-2 La demande de subvention est adressée au département de l’aménagement, du logement et de l’énergie (28) simultanément au dépôt de la requête en autorisation de construire.
+2 La demande de subvention est adressée au département (31) simultanément au dépôt de la requête en autorisation de construire.
 3 Le montant de la subvention équivaut en règle générale au montant capitalisé en fonction de la durée d'amortissement des travaux correspondant à la différence entre le montant
 que le requérant pourrait répercuter sur les loyers en raison des travaux d'amélioration énergétique selon l'article 15, alinéa 11, de la loi et celui qu'il peut effectivement répercuter en
 raison de la limitation prévue à l'article 15, alinéas 12 et 13, de la loi et aux articles 6, alinéa 3, et 9, alinéa 6, de la loi sur les démolitions, transformations et rénovations de maisons
 d’habitation.
-4 Le département de l’aménagement, du logement et de l’énergie (28) statue sur préavis de la commission d’attribution.
+4 Le département (31) statue sur préavis de la commission d’attribution.
 5 Aucune subvention ne peut être octroyée si le requérant n'a pas auparavant fait toutes les demandes de subvention à sa disposition, tant sur le plan fédéral que cantonal.
 6 Le montant de la subvention est payé après exécution des travaux énergétiques et pour autant qu'ils aient été réalisés conformément à l'autorisation de construire.
 
@@ -791,7 +791,7 @@ Art. 18(19) Dégrèvement fiscal
 La législation fiscale détermine les conditions auxquelles un dégrèvement fiscal peut être accordé au sens de l'article 20 de la loi.
 Art. 19 Autorités compétentes en matière d’aides financières de l’Etat (2)
 1 Le département est compétent pour accorder une subvention ou un prêt. (2)
-2 Le département des finances (4) est compétent pour accorder un dégrèvement fiscal.
+2 Le département des finances et des ressources humaines (31) est compétent pour accorder un dégrèvement fiscal.
 3 La réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres débours pour frais administratifs est accordée par le département compétent
 pour leur perception.
 Art. 20 Montant de l’aide financière
@@ -877,23 +877,23 @@ Le tarif des émoluments est le suivant :
 1. Autorisations, dérogations et préavis
 a) Chauffage électrique
 
-100 F / kW puissance permanente maximale de chauffage
+100 fr. / kW puissance permanente maximale de chauffage
 
 b) Installation de production d’électricité à partir d’énergie fossile
 
-10 F/ kVA
+10 fr./ kVA
 
 c) Chauffage d’endroit ouvert
 
-200 F
+200 fr.
 
 d) Climatisation
 
-10 F /kW frigorifique
+10 fr. /kW frigorifique
 
 e) Concept énergétique, y compris contrôle après réalisation
 
-0,20 F / m² de surface de référence énergétique
+0,20 fr. / m² de surface de référence énergétique
 
 2. Autres prestations
 a) Prêt de matériel, pénalités de retard et en cas de perte ou de
@@ -906,21 +906,21 @@ sur 5 ans)
 
 b) Expertise et autres prestations équivalentes
 
-100 F / heure(25)
+100 fr. / heure(25)
 
 c) Prestations de peu d’importance
 
 Renvoi d'un dossier incomplet ou manifestement mal présenté
 
-100 F
+100 fr.
 
 Octroi d'une prolongation de délai
 
-100 F
+100 fr.
 
 Notification d'une décision d'exécution
 
-100 F (30)
+100 fr.(30)
 
 Art. 30(29) Disposition transitoire
 Modifications du 22 juillet 2015
@@ -931,7 +931,7 @@ limiter leurs émissions de gaz à effet de serre au sens de la loi fédérale s
 
 ANNEXE(19)
 I. Isolation
-1. Isolation des chauffe-eau
+Isolation des chauffe-eau
 L'épaisseur minimale de l'isolation thermique des chauffe-eau et des accumulateurs d'eau chaude sanitaire ou de chaleur, au sens de l'article 12E, alinéa 2, est la suivante :
 Capacité
 en litres
@@ -957,7 +957,6 @@ Jusqu'à 400
 160 mm
 
 120 mm
-
 λ : conductivité thermique du matériau isolant en W/mK
 
 2. Isolation des canaux d'aération, des tuyaux ainsi que des appareils de ventilation et de climatisation
@@ -968,17 +967,18 @@ Différence de température en degré Kelvin (°K) 5 10 15 ou plus
 à la température de dimensionnement
 Epaisseur d'isolation en mm pour λ tel que
 0,03 W/mK < λ ≤ 0,05 W/mK
+3. Isolation thermique des conduites
 
 30 60
 
 100
 
-3. Isolation thermique des conduites
 Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
 Diamètre
-nominal [DN]
 
 Pouces
+
+nominal [DN]
 
 si
 
@@ -988,33 +988,25 @@ si
 
 10 - 15
 
-3/8" - 1/2"
-
-40 mm
+3/8" - 1/2" 40 mm
 
 30 mm
 
 20 - 32
 
-3/4" - 11/4"
-
-50 mm
+3/4" - 11/4" 50 mm
 
 40 mm
 
 40 - 50
 
-11/2" - 2"
-
-60 mm
+11/2" - 2" 60 mm
 
 50 mm
 
 65 - 80
 
-21/2" - 3"
-
-80 mm
+21/2" - 3" 80 mm
 
 60 mm
 
@@ -1175,6 +1167,7 @@ n.t. : 12O/3, 12O/9b, 12O/12a, 12O/15
 30. n. : 29B/2°c;
 n.t. : 13D, 29A/1, 29A/2;
 a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
+31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 13L/2, 13L/4, 19/2)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1208,3 +1201,5 @@ a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 15.05.2014 15.05.2014
 22.07.2015 29.07.2015
 02.11.2016 09.11.2016
+
+04.09.2018 04.09.2018
