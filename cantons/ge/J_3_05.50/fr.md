@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.50"
 title: "Règlement d'application de l'ordonnance fédérale sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2014-04-23"
-source: "https://www.lexfind.ch/tolv/179686/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179687/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31847"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ Art. 1 Objet
 Le présent règlement a pour objet de mettre en œuvre la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance obligatoire des soins au sens de
 l'article 55a de la loi fédérale et de l'ordonnance fédérale y relative.
 Art. 2 Autorité compétente
-1 Sur délégation du département de l'emploi, des affaires sociales et de la santé (ci-après : département), la direction générale de la santé (ci-après : la direction générale) est chargée
-de l'exécution de l'ordonnance fédérale, sous réserve des compétences que la législation fédérale et cantonale attribue à une autre instance.
+1 Sur délégation du département de l'emploi et de la santé (1) (ci-après : département), la direction générale de la santé (ci-après : la direction générale) est chargée de l'exécution de
+l'ordonnance fédérale, sous réserve des compétences que la législation fédérale et cantonale attribue à une autre instance.
 2 Une commission quadripartite consultative assiste le département en émettant des préavis non contraignants à son intention dans le cadre de la limitation de l'admission à pratiquer à
 la charge de l'assurance obligatoire des soins.
 
@@ -151,12 +151,19 @@ J 3 05.50
 R d'application de l'ordonnance fédérale sur la limitation de l'admission des fournisseurs de prestations à
 pratiquer à la charge de l'assurance-maladie obligatoire
 
-Modification : néant
-
 Date
 d'adoption
-16.04.2014
 
 Entrée en
 vigueur
+
+16.04.2014
+
 23.04.2014
+
+04.09.2018
+
+04.09.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
