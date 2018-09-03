@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement sur l’organisation de la police"
 lang: "fr"
-version: "2016-12-28"
-source: "https://www.lexfind.ch/tolv/179331/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ d'une mission spécifique ou sur ordre.
 4 Celui qui aura porté abusivement l’uniforme ou un accessoire de l'équipement, aura refusé de le porter malgré l’ordre reçu ou l’aura porté de façon non conforme aux prescriptions ou
 aux ordres reçus s'expose à une sanction disciplinaire au sens des articles 36 et suivants de la loi, sans préjudice d'une éventuelle sanction pénale.
 Art. 7 Organisation territoriale
-L’emplacement et le secteur des postes de police sont fixés par le Conseil d’Etat, sur proposition du département de la sécurité et de l'économie (ci‑après : département).
+L’emplacement et le secteur des postes de police sont fixés par le Conseil d’Etat, sur proposition du département de la sécurité (3) (ci-après : département).
 
 Chapitre II Obligations particulières
 Art. 8 Activités hors service
@@ -181,12 +181,6 @@ moins.(2)
 
 RSG
 
-Intitulé
-
-F 1 05.01
-
-R sur l’organisation de la police
-
 Date d'adoption
 
 Entrée en vigueur
@@ -195,12 +189,28 @@ Entrée en vigueur
 
 01.05.2016
 
+1. a. : 9 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/14/2016)
+
 17.11.2016
+
+17.11.2016
+
+2. n. : (d. : 23/2-3 >> 23/3-4) 23/2
+
 21.12.2016
 
-17.11.2016
 28.12.2016
 
+3. n.t. : rectification selon 7C/1, B 2 05 (7)
+
+04.09.2018
+
+04.09.2018
+
+F 1 05.01
+
+Intitulé
+
+R sur l​organisation de la police
+
 Modifications :
-1. a. : 9 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/14/2016)
-2. n. : (d. : 23/2-3 >> 23/3-4) 23/2
