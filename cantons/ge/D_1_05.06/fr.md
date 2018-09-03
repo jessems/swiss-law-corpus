@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.06"
 title: "Règlement sur la planification et la gestion financière des investissements"
 lang: "fr"
-version: "2014-07-30"
-source: "https://www.lexfind.ch/tolv/178841/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31742"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ Les charges et les revenus découlant de la mise en exploitation d'un investisse
 Art. 11 Investisseurs transversaux
 1 Sont désignées par le terme d'investisseurs transversaux les unités administratives suivantes :
 a) la direction générale de l'office des bâtiments, pour les terrains, bâtiments, locaux et équipements encastrés dans les locaux;
-b) la direction générale des systèmes d'information, pour les systèmes d'information, équipements et infrastructures informatiques et de télécommunication;
+b) la direction générale des systèmes d'information et du numérique (1), pour les systèmes d'information, équipements et infrastructures informatiques et de télécommunication;
 c) la direction générale du génie civil, pour les routes, ouvrages d'art et infrastructures de mobilité.
 2 Les investisseurs transversaux disposent de certaines compétences à caractère transversal en matière de gestion des investissements. Leurs compétences et responsabilités sont
 précisées au chapitre V.
@@ -152,10 +152,10 @@ Critères de délimitation
 
 2 Selon le type d'actif concerné, les crédits de renouvellement ne peuvent dépasser un certain montant. L'intégralité de la dépense doit faire l'objet d'un crédit d'ouvrage ou d'acquisition
 et d'un crédit d'étude préalable si la dépense prévue dépasse les critères définis ci-après :
-a) lorsqu'ils portent sur des actifs relevant de la direction générale de l'office des bâtiments, les crédits de renouvellement ne peuvent dépasser le montant de 10 000 000 F par
-bâtiment, à l'exception des bâtiments scolaires, pour lesquels un montant de 12 000 000 F est admis;
-b) lorsqu’ils portent sur des actifs relevant de la direction générale des systèmes d'information, les crédits de renouvellement ne peuvent dépasser le montant de 10 000 000 F
-par système d'information et de communication;
+a) lorsqu'ils portent sur des actifs relevant de la direction générale de l'office des bâtiments, les crédits de renouvellement ne peuvent dépasser le montant de 10 000 000 de
+francs par bâtiment, à l'exception des bâtiments scolaires, pour lesquels un montant de 12 000 000 de francs est admis;
+b) lorsqu’ils portent sur des actifs relevant de la direction générale des systèmes d'information et du numérique (1), les crédits de renouvellement ne peuvent dépasser le montant
+de 10 000 000 de francs par système d'information et de communication;
 c) lorsqu’ils portent sur des actifs relevant de la direction générale du génie civil, les critères sont définis par cette direction par directives soumises à l’approbation du Conseil
 d’Etat.
 3 Les crédits de renouvellement peuvent intégrer des dépenses relatives à des transformations ou extensions à concurrence d'un tiers de la valeur brute de l'actif concerné.
@@ -169,7 +169,7 @@ b) par l'investisseur transversal pour les crédits de renouvellement transversa
 Art. 23 Crédits de renouvellement transversaux
 Les crédits de renouvellement transversaux comprennent :
 a) le crédit de renouvellement transversal géré par la direction générale de l'office des bâtiments;
-b) le crédit de renouvellement transversal géré par la direction générale des systèmes d'information;
+b) le crédit de renouvellement transversal géré par la direction générale des systèmes d'information et du numérique (1);
 c) le crédit de renouvellement transversal géré par la direction générale du génie civil.
 Art. 24 Structure des crédits de renouvellement transversaux
 1 Chaque crédit de renouvellement transversal comprend au minimum 3 enveloppes selon les critères suivants :
@@ -183,9 +183,9 @@ enveloppe.
 Art. 25 Crédits de renouvellement départementaux
 Les crédits de renouvellement départementaux portent sur le renouvellement des actifs affectés à un département et qui sont nécessaires à l'exécution de ses prestations.
 Art. 26 Subventions d'investissement en vue du renouvellement d'actifs appartenant à des tiers
+
 1 Sauf disposition contraire prévue par la loi autorisant la subvention, le montant mentionné dans le crédit est un montant toutes taxes comprises, renchérissement et imprévus inclus.
 L'Etat ne participe pas aux éventuels dépassements.
-
 2 Le versement de la subvention se fait selon l'avancement justifié des travaux et des dépenses.
 Art. 27 Présentation par politiques publiques
 Crédits de renouvellement transversaux
@@ -194,12 +194,12 @@ Crédits de renouvellement transversaux
 2 Les crédits de renouvellement transversaux sont imputés de la manière suivante :
 a) pour la direction générale de l'office des bâtiments :
 1° sur la politique publique de destination lorsque les dépenses ont été planifiées lors de l'élaboration du projet de loi d'investissement,
-2° sur la politique publique P « Etats-majors et prestations de moyens » lorsque les dépenses ont un caractère imprévu lors de l'élaboration du projet de loi d'investissement
-et sur la politique publique de destination au moment de l'imputation comptable;
-b) pour la direction générale des systèmes d'information :
-1° sur la politique publique P « Etats-majors et prestations de moyens » lors de l’élaboration du projet de loi d'investissement,
+2° sur la politique publique B « Etats-majors et prestations transversales (1) » lorsque les dépenses ont un caractère imprévu lors de l'élaboration du projet de loi
+d'investissement et sur la politique publique de destination au moment de l'imputation comptable;
+b) pour la direction générale des systèmes d'information et du numérique (1) :
+1° sur la politique publique B « Etats-majors et prestations transversales (1) » lors de l’élaboration du projet de loi d'investissement,
 2° sur la politique publique de destination au moment de l’imputation comptable et dans le cadre de la planification budgétaire annuelle;
-c) pour la direction générale du génie civil : sur la politique publique J « Mobilité ».
+c) pour la direction générale du génie civil : sur la politique publique M « Mobilité (1) ».
 Crédits de renouvellement départementaux
 
 3 Les crédits de renouvellement départementaux sont imputés sur la politique publique de destination.
@@ -258,7 +258,7 @@ d) fournir un cadre méthodologique et un soutien aux directions financières de
 2 En matière de planification financière, les investisseurs transversaux désignés à l'article 11 contribuent également au contrôle de gestion transversal dans leur domaine respectif.
 Art. 32 Gestion informatique des crédits d'investissement
 Les lois d'investissement et leur décomposition en projets font l'objet d'un contrôle trimestriel obligatoire dans l'application informatique GE-Invest. Cette application fait partie du contrôle
-de gestion transversal et est régie par une directive transversale du département des finances.
+de gestion transversal et est régie par une directive transversale du département des finances et des ressources humaines(1).
 Art. 33 Respect du montant du crédit voté
 1 Le montant autorisé par un crédit d'investissement est une valeur toutes taxes comprises, renchérissement et imprévus inclus, sauf spécification supplémentaire ou contraire dans la
 loi d'investissement elle-même.
@@ -279,7 +279,6 @@ Art. 36 Bouclement des crédits d'investissement
 
 Chapitre V Compétences
 Section 1 Principes généraux
-
 Art. 37 Conseil d'Etat
 1 Le Conseil d'Etat exerce notamment les compétences suivantes :
 a) il est responsable de la planification des investissements;
@@ -288,8 +287,8 @@ c) il édicte les règles de fonctionnement et de gouvernance des commissions de
 d) il se prononce sur les demandes de modification des cahiers des charges présentées par un utilisateur et tranche les éventuels différends y relatifs;
 e) il se prononce sur la réallocation des enveloppes au sens de l'article 24, alinéa 3.
 2 Demeurent réservées les autres compétences en la matière découlant de la loi ou d'autres règlements.
-Art. 38 Département des finances
-1 Le département des finances, soit pour lui la direction générale des finances de l'Etat, exerce notamment les compétences suivantes :
+Art. 38 Département des finances et des ressources humaines (1)
+1 Le département des finances et des ressources humaines (1), soit pour lui la direction générale des finances de l'Etat, exerce notamment les compétences suivantes :
 a) il prépare et coordonne pour le Conseil d'Etat le processus de planification financière des investissements. A cet effet, il recueille des départements les éléments nécessaires;
 b) il valide les préavis financiers et les tableaux financiers;
 c) il est responsable du contrôle de gestion transversal;
@@ -302,19 +301,20 @@ a) de mettre en place un contrôle de gestion départemental des investissements
 l'exécution budgétaire des projets et l'actualisation de la planification des investissements;
 b) de valider les données financières d'un projet de loi d'investissement et d'établir les tableaux financiers y relatifs;
 c) d'établir un préavis financier attestant que le crédit d'investissement demandé est conforme aux procédures et au cadre légal en vigueur en matière financière;
-d) de requérir l'avis du département des finances lorsque leur département envisage la conclusion d'un contrat susceptible de générer des conséquences juridiques ou
-financières sur les actifs de l'Etat, telles qu'une convention de prêt (à l'exclusion des prêts ordinaires) ou une prise de participation dans une entité tierce.
+d) de requérir l'avis du département des finances et des ressources humaines (1) lorsque leur département envisage la conclusion d'un contrat susceptible de générer des
+conséquences juridiques ou financières sur les actifs de l'Etat, telles qu'une convention de prêt (à l'exclusion des prêts ordinaires) ou une prise de participation dans une entité
+tierce.
 Art. 40 Commissions de présélection
 En matière de crédits d'ouvrage transversaux et de crédits de renouvellement transversaux, les commissions de présélection exercent les compétences suivantes :
 a) elles émettent des préavis à l'intention du Conseil d'Etat relatifs à la prise en compte et à l'ordre de priorité des demandes d'investissement émanant des départements;
-b) elles communiquent lesdits préavis au département des finances.
+b) elles communiquent lesdits préavis au département des finances et des ressources humaines (1).
 
 Section 2 Compétences en matière de crédits d'ouvrage transversaux
 Art. 41 Investisseurs transversaux
 1 Les départements dont dépendent les investisseurs transversaux exercent les compétences décrites dans les articles suivants. Ils sont notamment chargés de coordonner l'activité de
 la commission de présélection compétente dans son domaine d'activité.
 2 Les investisseurs transversaux contribuent dans leur domaine respectif au contrôle de gestion transversal.
-3 Les investisseurs transversaux sont également chargés, durant toute la durée de vie d'un actif, d'informer le département des finances :
+3 Les investisseurs transversaux sont également chargés, durant toute la durée de vie d'un actif, d'informer le département des finances et des ressources humaines (1) :
 a) de tout élément pouvant affecter la durée de vie normale, la valeur comptable ou l'utilisation d'un actif (acquisition, échange, cession, déclassement, obsolescence, destruction,
 démolition, etc.);
 b) du montant d'une éventuelle perte de valeur d'un actif;
@@ -354,7 +354,8 @@ c) de fournir à l'utilisateur les éléments nécessaires afin qu'il obtienne l
 d) de la gestion des charges et revenus liés;
 e) de la maîtrise des risques inhérents au projet;
 f) d'informer régulièrement et de manière adéquate l'utilisateur au sujet de l'avancement du projet;
-g) d'informer régulièrement et de manière adéquate le département des finances au sujet de tout élément susceptible de modifier le coût final ou le délai de réalisation du projet;
+g) d'informer régulièrement et de manière adéquate le département des finances et des ressources humaines (1) au sujet de tout élément susceptible de modifier le coût final ou
+le délai de réalisation du projet;
 h) du contrôle budgétaire et de gestion relatifs au projet.
 2 L'utilisateur a la responsabilité :
 a) d'accompagner la réalisation du projet, d'effectuer les contrôles et vérifications nécessaires à la mise en service de l'actif;
@@ -362,23 +363,22 @@ b) d'effectuer le cas échéant les démarches nécessaires pour l'obtention de 
 Phase de mise en service de l'actif et de bouclement des projets de loi
 
 3 Lorsque l'actif est mis en service, l'investisseur transversal est chargé :
-a) de communiquer au département des finances la date de mise en service de l'actif;
+a) de communiquer au département des finances et des ressources humaines (1) la date de mise en service de l'actif;
 b) d'élaborer et de présenter le projet de loi de bouclement des crédits accordés. A cette fin, il se coordonne, s'il y a lieu, avec un ou plusieurs autres départements investisseurs
 secondaires;
 c) de suivre les travaux de la commission parlementaire compétente pour le bouclement des crédits en qualité de département rapporteur.
-4 L'utilisateur a la responsabilité d'informer la direction financière de son département ainsi que le département des finances de défauts ou malfaçons constatés, des soupçons de
-dépréciation d'un actif, des modifications envisagées ou des transferts d'usage concernant un actif.
+4 L'utilisateur a la responsabilité d'informer la direction financière de son département ainsi que le département des finances et des ressources humaines (1) de défauts ou malfaçons
+constatés, des soupçons de dépréciation d'un actif, des modifications envisagées ou des transferts d'usage concernant un actif.
 
 Section 3 Compétences en matière de crédits d'ouvrage départementaux
 Art. 46 Investisseurs départementaux
 1 Lorsque la réalisation d'un projet d'investissement ne relève pas de la compétence d'un investisseur transversal, l'utilisateur a qualité d'investisseur départemental.
 2 L'investisseur départemental est chargé de réaliser les projets dont il bénéficie et d'effectuer les vérifications nécessaires à la mise en service de l'actif. Il est également chargé des
 tâches énumérées aux articles suivants.
-
 Art. 47 Phase d'identification des besoins
 Durant la phase d'évaluation de la demande d'investissement, les investisseurs départementaux sont responsables :
 a) de la présentation de leurs demandes d'investissement au Conseil d'Etat dans le cadre du processus annuel de planification financière;
-b) de la transmission desdites demandes au département des finances.
+b) de la transmission desdites demandes au département des finances et des ressources humaines (1).
 Art. 48 Phase d'élaboration et d'adoption des projets de loi
 Durant la phase d'élaboration des projets de loi autorisant un crédit d'étude ou un crédit d'ouvrage, les investisseurs départementaux sont responsables :
 a) de l'élaboration et de la validation du cahier des charges détaillé de l'actif;
@@ -392,11 +392,13 @@ a) de veiller au respect des délais et de la conformité des actifs réalisés;
 b) de la gestion financière des dépenses et des recettes;
 c) de la gestion des charges et revenus liés;
 d) de la maîtrise des risques inhérents au projet;
-e) d'informer régulièrement et de manière adéquate le département des finances au sujet de tout élément susceptible de modifier le coût final ou le délai de réalisation du projet;
+e) d'informer régulièrement et de manière adéquate le département des finances et des ressources humaines (1) au sujet de tout élément susceptible de modifier le coût final ou
+le délai de réalisation du projet;
 f) du contrôle budgétaire et de gestion relatif au projet.
 Phase de mise en service de l'actif
 
-2 Lorsque l'actif est mis en service, les investisseurs départementaux ont la responsabilité d'informer leur direction financière ainsi que le département des finances :
+2 Lorsque l'actif est mis en service, les investisseurs départementaux ont la responsabilité d'informer leur direction financière ainsi que le département des finances et des ressources
+humaines(1) :
 a) de la date de mise en service de l'actif; ils ont également la responsabilité d’établir le projet de loi de bouclement du crédit;
 b) de défauts ou malfaçons constatés, des soupçons de dépréciation d'un actif, des modifications envisagées ou transfert d'usage concernant un actif;
 c) du suivi des travaux de la commission parlementaire compétente pour le bouclement du crédit en qualité de département rapporteur.
@@ -419,7 +421,7 @@ a) de vérifier l'aspect technique des cahiers des charges établis par les util
 b) de contrôler que les besoins définis entrent dans les critères de délimitation définis dans l'article 22;
 c) de rédiger le projet de loi d'investissement;
 d) de signer les contrats portant sur la réalisation des actifs;
-e) de transmettre au département des finances le projet de loi dûment préavisé par la direction financière de leur département;
+e) de transmettre au département des finances et des ressources humaines (1) le projet de loi dûment préavisé par la direction financière de leur département;
 f) de suivre les travaux de la commission parlementaire dans le cadre du projet de loi en qualité de département rapporteur.
 2 Les utilisateurs ont la responsabilité :
 a) d'exprimer leurs besoins et d'établir, conjointement avec l’investisseur transversal, les cahiers des charges détaillés des projets;
@@ -436,7 +438,8 @@ d) de la gestion des charges et revenus liés;
 e) de la maîtrise des risques inhérents au projet;
 f) d'informer régulièrement et de manière adéquate l'utilisateur au sujet de l'avancement du projet;
 g) de requérir du Conseil d'Etat les décisions nécessaires en matière de modification des enveloppes au sens de l’article 24, alinéa 3;
-h) d'informer régulièrement et de manière adéquate le département des finances au sujet de tout élément susceptible de modifier le coût final ou le délai de réalisation du projet;
+h) d'informer régulièrement et de manière adéquate le département des finances et des ressources humaines (1) au sujet de tout élément susceptible de modifier le coût final ou
+le délai de réalisation du projet;
 i) du contrôle budgétaire et de gestion relatif au projet.
 2 L'utilisateur a la responsabilité :
 a) d'accompagner la réalisation du projet qui le concerne et d'effectuer les contrôles et vérifications nécessaires;
@@ -446,8 +449,8 @@ Phase de mise en service de l'actif et de bouclement de la loi d'investissement
 
 3 Les actifs sont mis en service annuellement.
 4 L'investisseur transversal est chargé d'élaborer et de présenter le projet de loi de bouclement des crédits accordés en qualité de département rapporteur.
-5 L'utilisateur a la responsabilité d'informer la direction financière de son département ainsi que le département des finances de défauts ou malfaçons constatés, des soupçons de
-dépréciation d'un actif, des modifications envisagées ou des transferts d'usage concernant un actif.
+5 L'utilisateur a la responsabilité d'informer la direction financière de son département ainsi que le département des finances et des ressources humaines (1) de défauts ou malfaçons
+constatés, des soupçons de dépréciation d'un actif, des modifications envisagées ou des transferts d'usage concernant un actif.
 
 Section 5 Crédits de renouvellement départementaux et des établissements publics autonomes
 Art. 53 Investisseurs départementaux
@@ -458,10 +461,11 @@ Art. 54 Phase d'identification des besoins
 Durant la phase d'évaluation de la demande d'investissement, les investisseurs départementaux ont la responsabilité :
 a) de présenter au Conseil d'Etat leurs demandes d'investissement, y compris les demandes des entités tierces, dans le cadre du processus annuel de planification financière;
 b) de proposer un ordre de priorité de leurs demandes d'investissement;
-c) de transmettre leurs demandes d'investissement au département des finances.
+c) de transmettre leurs demandes d'investissement au département des finances et des ressources humaines (1).
 Art. 55 Phase d'élaboration et d'adoption du projet de loi
 Durant la phase d'élaboration du projet de loi autorisant le crédit de renouvellement, l'investisseur départemental est responsable :
 a) de l'élaboration et de la validation du cahier des charges détaillé de l'actif;
+
 b) de la rédaction du projet de loi;
 c) du suivi des travaux de la commission parlementaire compétente pour l'octroi du crédit en qualité de rapporteur.
 Art. 56 Phase d'exécution et de bouclement du projet de loi
@@ -472,22 +476,22 @@ a) de veiller au respect des délais et de la conformité des actifs réalisés;
 b) de la gestion financière des dépenses et des recettes;
 c) de la gestion des charges et revenus liés;
 d) de la maîtrise des risques inhérents au projet;
-e) d'effectuer les vérifications nécessaires et d'informer régulièrement et de manière adéquate le département des finances au sujet de tout élément susceptible de modifier le
-coût final ou le délai de réalisation du projet;
-
+e) d'effectuer les vérifications nécessaires et d'informer régulièrement et de manière adéquate le département des finances et des ressources humaines (1) au sujet de tout
+élément susceptible de modifier le coût final ou le délai de réalisation du projet;
 f) du contrôle budgétaire et de gestion relatif au projet.
 Phase de mise en service de l'actif
 
 2 L'actif est mis en service annuellement.
 3 L'investisseur départemental a la responsabilité :
 a) d'établir le projet de loi de bouclement du crédit en qualité de département rapporteur;
-b) d'informer sa direction financière ainsi que le département des finances de défauts ou malfaçons constatés, des soupçons de dépréciation d'un actif, des modifications
-envisagées ou transfert d'usage concernant un actif. Cette obligation est également applicable, le cas échéant, aux entités tierces en leur qualité d'utilisateurs.
+b) d'informer sa direction financière ainsi que le département des finances et des ressources humaines (1) de défauts ou malfaçons constatés, des soupçons de dépréciation d'un
+actif, des modifications envisagées ou transfert d'usage concernant un actif. Cette obligation est également applicable, le cas échéant, aux entités tierces en leur qualité
+d'utilisateurs.
 
 Chapitre VI Directives d'exécution
 Art. 57 Directives transversales
-En application de l'article 61, alinéa 2, lettre d, de la loi sur la gestion financière de l'Etat, du 4 octobre 2013, le département des finances est chargé d'édicter les directives
-transversales nécessaires à l'exécution du présent règlement, dont font notamment partie :
+En application de l'article 61, alinéa 2, lettre d, de la loi sur la gestion financière de l'Etat, du 4 octobre 2013, le département des finances et des ressources humaines (1) est chargé
+d'édicter les directives transversales nécessaires à l'exécution du présent règlement, dont font notamment partie :
 a) le Manuel de comptabilité de l'Etat de Genève, qui a valeur de directive transversale;
 b) les directives en matière de contrôle interne transversal et de contrôle de gestion transversal.
 
@@ -503,14 +507,20 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 D 1 05.06
 
 R sur la planification et la gestion financière des investissements
 
-Modification : néant
+23.07.2014 30.07.2014
 
-Date d'adoption
-23.07.2014
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (11/1b, 22/2b, 23/b, 27/2a 2°, 27/2b phr. 1, 27/2b 1°, 27/2c, 32, 38 (note), 38/1 phr. 1, 39/d, 40/b, 41/3 phr. 1, 45/1g, , 45/3a, 45/4,
+47/b, 49/1e, 49/2 phr. 1, 51/1e, 52/1h, 52/5, 54/c, 56/1e, 56/3b, 57 phr. 1)
 
-Entrée en vigueur
-30.07.2014
+04.09.2018 04.09.2018
