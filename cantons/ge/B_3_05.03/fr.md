@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2017-06-28"
-source: "https://www.lexfind.ch/tolv/176373/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -64,44 +64,37 @@ Art. 11(3) Tarifs
 1. Passeport
 a) adultes, dès 18 ans révolus
 
-140 F
+140 francs
 
 b) enfants jusqu'à 18 ans
 
-60 F
+60 francs
 
-c) déclaration de vol, perte ou destruction
+c) déclaration de vol, perte ou destruction 40 francs(10)
 d) passeport provisoire
 
-40 F(10)
-150 F
+150 francs
 
 2. Carte d’identité
 a) adultes, dès 18 ans révolus
 
-65 F
+65 francs
 
 b) enfants jusqu'à 18 ans
 
-30 F
+30 francs
 
-c) déclaration de vol, perte ou destruction
-
-40 F(10)
-
+c) déclaration de vol, perte ou destruction 40 francs(10)
 3. Passeport et carte d’identité (combiné)
-a) adultes, dès 18 ans révolus
-
-148 F
-
+a) adultes, dès 18 ans révolus 148 francs
 b) enfants jusqu'à 18 ans
 
-68 F
+68 francs
 
 2 La moitié de la part des émoluments attribués au canton est acquise à la commune de domicile, lorsque la demande de carte d'identité est déposée auprès d'elle.
 Art. 12 Exonération
 1 Les personnes indigentes sont exonérées du paiement des taxes, moyennant la présentation d’une justification.
-2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité et de l’économie (7).
+2 Les cas non prévus par le présent règlement sont tranchés par le département de la sécurité (11).
 Art. 13 Recours
 Toute décision prise en application du présent règlement peut faire l’objet d’un recours à la chambre administrative de la Cour de justice (5) dans les 30 jours dès son prononcé.
 
@@ -146,9 +139,11 @@ Entrée en vigueur
 
 15.06.2016
 21.06.2017
+04.09.2018
 
 01.07.2016
 28.06.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12)
@@ -162,3 +157,4 @@ Modifications :
 n.t. : 2/2, 4, 6/1, 9, 10, 11/1 ch. 1/c, 11/1 ch. 2/c
 9. n.t. : 2/4
 10. n.t. : 11/1 ch. 1/c, 11/1 ch. 2/c
+11. n.t. : rectification selon 7C/1, B 2 05 (12/2)
