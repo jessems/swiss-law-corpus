@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179827/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179828/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Tarif
 Art. 1 Objet
-1 Le département des finances, soit pour lui l'administration fiscale cantonale et les services qui lui sont rattachés, perçoit les émoluments, les frais et le prix des documents selon le
-tarif prévu à l'article 2.
+1 Le département des finances et des ressources humaines (4), soit pour lui l'administration fiscale cantonale et les services qui lui sont rattachés, perçoit les émoluments, les frais et le
+prix des documents selon le tarif prévu à l'article 2.
 2 Sont réservés les émoluments fixés par des dispositions réglementaires particulières.
 Art. 2 Tarif
 1. Emoluments et frais
@@ -75,14 +75,11 @@ e) photocopie certifiée conforme :
 
 5 F(3)
 
-1° de type fiscal
-
-10 F
-
 f) attestation :
-
+1° de type fiscal
 2° relative à des dossiers antérieurs à la dernière année fiscale
 
+10 F
 15 F(3)
 
 g) relevés de comptes détaillés relatifs aux périodes fiscales 2000 et antérieures :
@@ -123,14 +120,17 @@ Entrée en vigueur
 27.03.2013
 24.09.2014
 16.12.2015
+04.09.2018
 
 31.08.2010
 01.01.2013
 01.01.2015
 01.01.2016
+04.09.2018
 
 Modifications et commentaire :
 a. changement de la référence du règlement (anc. D 3 05.05)
 1. n.t. : 2/a 1°
 2. n.t. : 2/a 1°, 2/a 2°
 3. n. : (d. : 2/b-g >> 2/c-h) 2/b
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
