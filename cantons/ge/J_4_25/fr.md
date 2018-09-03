@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25"
 title: "Loi sur les prestations complémentaires cantonales"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/180080/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31908"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ a) elle est domiciliée dans le canton de Genève; et
 b) à défaut de pouvoir toucher des prestations complémentaires, elle doit faire appel à l'aide sociale.
 2 Les prestations des personnes vivant dans un home, accordées en vertu de l'alinéa 1, sont calculées selon les règles prévues pour les prestations complémentaires fédérales.
 Art. 3 Bénéficiaires vivant à domicile (43)
-1 Pour les personnes vivant à domicile, le revenu minimum cantonal d’aide sociale garanti s’élève, au 1 er janvier 1998, à 21 727 F par année s’il s’agit d’une personne célibataire,
+1 Pour les personnes vivant à domicile, le revenu minimum cantonal d’aide sociale garanti s’élève, au 1 er janvier 1998, à 21 727 francs par année s’il s’agit d’une personne célibataire,
 veuve, divorcée, dont le partenariat enregistré a été dissous ou qui vit séparée de son conjoint ou de son partenaire enregistré.(44)
 2 Le revenu minimum cantonal d’aide sociale est fixé :
 a) à 150% de ce montant s’il s’agit d’un couple dont l’un des conjoints ou partenaires enregistrés a atteint l’âge de la retraite; (44)
@@ -158,8 +158,8 @@ Art. 19 Modification des prestations
 La prestation est modifiée selon les règles prévues en matière de prestations complémentaires fédérales à l’assurance-vieillesse, survivants et invalidité.
 Art. 20 Modalités de calcul; prestations minimales
 1 A chaque stade des calculs prévus par la présente loi, les fractions de franc sont arrondies au franc supérieur pour la fixation des prestations.
-2 Les prestations mensuelles minimales s’élèvent à 50 F.
-3 Lorsque leur montant est inférieur à 50 F, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font
+2 Les prestations mensuelles minimales s’élèvent à 50 francs.
+3 Lorsque leur montant est inférieur à 50 francs, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font
 l’objet d’un versement annuel unique.
 Art. 21 Incessibilité et insaisissabilité
 Les prestations sont incessibles et insaisissables.
@@ -282,7 +282,7 @@ b) les frais de soutien scolaire des enfants âgés de moins de 16 ans, dans la 
 2 Les frais de garde d'enfants et de soutien scolaire sont des prestations en nature au sens de la LPGA.
 3 Les personnes qui, en raison de revenus excédentaires, n'ont pas droit à des prestations complémentaires familiales, ont droit au remboursement des frais de garde des enfants et de
 soutien scolaire qui dépassent la part des revenus excédentaires.
-4 Le remboursement s'élève, pour chaque enfant, à 6 300 F par année au maximum.
+4 Le remboursement s'élève, pour chaque enfant, à 6 300 francs par année au maximum.
 5 Le Conseil d'Etat précise par règlement les frais qui peuvent être remboursés en vertu de l'alinéa 1, définit les tarifs pris en compte ainsi que le délai de présentation des factures.
 Art. 36H(48) Demande, début et fin, insaisissabilité des prestations
 1 Les articles 10, 18, alinéa 1, et 21 sont applicables aux prestations complémentaires familiales.
@@ -319,9 +319,9 @@ Art. 39A(40) Collaboration lors de la mise en œuvre
 fournir des renseignements, pour autant que ceux-ci soient nécessaires pour établir le droit aux prestations. Ces personnes et institutions sont tenues de donner les renseignements
 requis.
 Art. 39B(48) Contrôle périodique des dossiers
-Le département des finances est autorisé à communiquer au personnel du service chargé du contrôle périodique des dossiers les renseignements nécessaires pour effectuer ce
-contrôle, soit en particulier les éléments composant le revenu soumis à l'impôt et la fortune imposable, selon la législation genevoise sur l'imposition des personnes physiques. Il peut
-être procédé par échange informatique de données.
+Le département des finances et des ressources humaines (50) est autorisé à communiquer au personnel du service chargé du contrôle périodique des dossiers les renseignements
+nécessaires pour effectuer ce contrôle, soit en particulier les éléments composant le revenu soumis à l'impôt et la fortune imposable, selon la législation genevoise sur l'imposition des
+personnes physiques. Il peut être procédé par échange informatique de données.
 Art. 40 Secret
 Les fonctionnaires, les employés et les auxiliaires chargés de l’application de la présente loi sont assermentés par le Conseil d’Etat. Ils sont tenus de garder le secret à l’égard des tiers
 sur leurs constatations et observations.
@@ -526,6 +526,8 @@ b. changement de la référence de la loi (anc. J 7 15)
 01.11.2012
 49. n. : 37/4
 05.06.2014
+50. n.t. : rectification selon 7C/1, B 2 05 (39B)
+04.09.2018
 
 01.01.1970
 01.03.1969
@@ -587,3 +589,4 @@ b. changement de la référence de la loi (anc. J 7 15)
 
 01.11.2012
 06.09.2014
+04.09.2018
