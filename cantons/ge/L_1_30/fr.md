@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2017-07-29"
-source: "https://www.lexfind.ch/tolv/172445/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -36,8 +36,7 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’aménagement, du logement et de l’énergie (66) (ci-après : département) est chargé de
-l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département du territoire (73) (ci-après : département) est chargé de l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -103,8 +102,8 @@ cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
 pour approbation à l’office fédéral compétent.
-
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
+
 Art. 7 (48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
 2 La procédure des articles 3 à 5 doit être suivie.
@@ -203,6 +202,7 @@ c) les zones protégées.
 Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent.
+
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
@@ -291,8 +291,8 @@ les zones de développement, du 29 juin 1957, est applicable par analogie.(57)
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du
 Grand Conseil est exprimée sous la forme d’une motion traitée conformément à l’alinéa 5 ci-après.(30)
-
 2 L’avant-projet est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme avant qu’il ne soit soumis, sur décision du Conseil d’Etat, à la
+
 procédure prévue à l’article 16.
 Proposition des communes
 
@@ -399,6 +399,7 @@ d’activités mixtes, du 13 décembre 1984, fixe les modalités d’aménagemen
 Zone affectée à de l’équipement public
 
 8 Les zones affectées à de l’équipement public sont destinées à des constructions, autres que du logement, nécessaires à la satisfaction des besoins d’équipement de l’Etat, des
+
 communes, d’établissements ou de fondations de droit public. Sauf disposition contraire de la loi de modification des limites de zones concernée, les constructions édifiées dans les
 zones affectées à de l’équipement public sont soumises aux dispositions applicables à la 3e zone. Les biens-fonds compris dans ces zones sont grevés d’un droit de préemption au
 profit de l’Etat ou des communes intéressées, lequel est mentionné au registre foncier et s’exerce conformément aux modalités prévues par les articles 30A, alinéa 2, et 30B de la
@@ -486,8 +487,8 @@ a) parcs, jardins et squares situés dans les zones bâties;
 b) surfaces en bordure des cours d’eau et du lac;
 c) liaisons entre les zones d’habitat;
 d) surfaces séparant les zones d’habitat des zones industrielles;
-
 e) surfaces destinées au délassement, situées à l’extérieur de l’agglomération urbaine.
+
 3 Le Conseil d’Etat se fonde, dans l’exécution de sa tâche, sur les critères suivants :
 a) aspect naturel du site;
 b) situation par rapport à l’habitat;
@@ -571,8 +572,8 @@ d’exercice du droit de préemption.
 3 Lorsque le propriétaire d’un bien-fonds inclus dans une zone de développement affectée à de l’équipement public en fait la demande, le bénéficiaire du droit de préemption est tenu
 d’exercer ce droit dans un délai de 2 ans et selon les modalités de l’article 30B. A défaut, et sous réserve de l’application d’autres lois, le propriétaire reprend la libre disposition de son
 bien-fonds selon les normes de la zone de fond. Le délai de 2 ans est toutefois suspendu en cas de recours contre la décision d’exercice du droit de préemption.
-
 4 Le Grand Conseil peut en outre déclarer d’utilité publique, au sens de l’article 3 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition de tout ou partie
+
 des biens-fonds compris dans une zone de développement affectée à l’équipement public.
 Art. 30B(11) Procédure
 Avis
@@ -629,7 +630,7 @@ bénéfices et gains immobiliers.(65)
 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
 Art. 30E (51) Avantage
 1 L'augmentation de valeur d'un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant
-total égal ou supérieur à 100 000 F.
+total égal ou supérieur à 100 000 francs.
 2 Par mesure d’aménagement, on entend la création d’une zone à bâtir ou d’une zone de développement en lieu et place d’une zone inconstructible.
 Art. 30F(51) Indemnisation
 1 Une indemnité ne peut être versée que lorsque les inconvénients provoqués par une mesure d’aménagement sont équivalents à une expropriation matérielle.
@@ -647,7 +648,7 @@ base des éléments déterminants existant au moment où la mesure d’aménagem
 3 Après le déclassement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de
 développement, elle tient compte des normes généralement appliquées dans les plans financiers, au titre des conditions particulières applicables aux projets de construction au sens
 de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de développement, du 29 juin 1957.
-4 Dans le calcul final de la plus-value, une somme de 30 F par m 2 est forfaitairement portée en déduction.
+4 Dans le calcul final de la plus-value, une somme de 30 francs par m 2 est forfaitairement portée en déduction.
 5 Il est tenu compte, cas échéant, des mesures de compensation simultanées consenties par le débiteur de la taxe sur la plus-value.
 Art. 30I(51) Taux de la taxe
 1 Le taux de la taxe sur la plus-value est de 20%. (64)
@@ -663,8 +664,8 @@ une modification de nature à influencer sensiblement les possibilités de mise 
 d’office ou à la demande de ce propriétaire, jusqu'à la perception de la créance au plus tard, procéder à une reconsidération de la taxation.
 Art. 30M(51) Hypothèque légale
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
-
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
+
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
 Art. 30N(51) Recouvrement
@@ -996,3 +997,9 @@ n.t. : 16/4, 16/5, 16/7
 29.07.2017
 
 Modifications et commentaire :
+
+73. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+
+04.09.2018
+
+04.09.2018
