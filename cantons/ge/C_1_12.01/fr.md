@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/180029/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (8) Département
-Le département de l'instruction publique, de la culture et du sport (ci-après : département) est chargé de l'application du présent règlement.
+Le département de l'instruction publique, de la formation et de la jeunesse (9) (ci-après : département) est chargé de l'application du présent règlement.
 Art. 2 Autorité scolaire de l'enseignement ordinaire
 L'autorité scolaire de l'enseignement ordinaire est responsable du suivi de la scolarité des élèves totalement intégrés dans l'enseignement public ordinaire.
 Art. 3 Office médico-pédagogique
@@ -81,7 +81,7 @@ Art. 7 En institution de la petite enfance ordinaire
 l'office de l’enfance et de la jeunesse (2) offrent sur demande aux institutions ordinaires de la petite enfance le soutien et les conseils spécifiques nécessaires en vue de favoriser
 l'intégration de l'enfant.
 Art. 8 En enseignement ordinaire
-1 Les enfants ou jeunes à besoins éducatifs particuliers ou handicapés, en âge de scolarité obligatoire ou postobligatoire, sont inscrits dans l'école publique ordinaire qui correspond à
+1 Les enfants ou jeunes à besoins éducatifs particuliers ou handicapés, en âge de scolarité ou de formation obligatoires (9), sont inscrits dans l'école publique ordinaire qui correspond à
 leur secteur de recrutement.
 2 L'accord des représentants légaux est nécessaire pour qu'un élève inscrit dans l'enseignement spécialisé ou dans une institution subventionnée soit également inscrit dans l'école
 ordinaire correspondant à son secteur de recrutement.
@@ -306,164 +306,164 @@ Logopédie
 2 Les tarifs applicables aux prestations de logopédie sont les suivants :
 a) Evaluation initiale comprenant 3 séances individuelles
 
-400 F
+400 fr.
 
 b) Réévaluation
 
-100 F
+100 fr.
 
 c) Séances individuelles selon la durée
 60 minutes
 
-130 F
+130 fr.
 
 45 minutes
 
-97,50 F
+97,50 fr.
 
 30 minutes
 
-65 F
+65 fr.
 
 séance exceptionnelle de 75 minutes
 
-162,50 F
+162,50 fr.
 
 d) Séances de groupe
 60 minutes animées par un seul logopédiste
 groupe de 2 enfants, par enfant
 
-65 F
+65 fr.
 
 groupe de 3 enfants, par enfant
 
-45 F
+45 fr.
 
 groupe de 4 enfants, par enfant
 
-35 F
+35 fr.
 
 60 minutes animées par deux logopédistes
 groupe de 4 enfants, par enfant et par logopédiste
 
-65 F
+65 fr.
 
 groupe de 5 enfants, par enfant et par logopédiste
 
-45 F
+45 fr.
 
 Thérapie en psychomotricité
 
 3 Les tarifs applicables aux thérapies en psychomotricité sont les suivants :
 a) Evaluation initiale comprenant 3 séances individuelles
 
-400 F
+400 fr.
 
 b) Réévaluation
 
-100 F
+100 fr.
 
 c) Séances individuelles selon la durée
 60 minutes
 
-130 F
+130 fr.
 
 45 minutes
 
-97,50 F
+97,50 fr.
 
 30 minutes
 
-65 F
+65 fr.
 
 séance exceptionnelle de 75 minutes
 
-162,50 F
+162,50 fr.
 
 d) Séances de groupe animées par un thérapeute en psychomotricité
 groupe de 2 enfants
 séance de 45 minutes, par enfant
 
-48,75 F
+48,75 fr.
 
 séance de 60 minutes, par enfant
 
-65 F
+65 fr.
 
 séance exceptionnelle de 75 minutes, par enfant
 
-81,25 F
+81,25 fr.
 
 groupe de 3 enfants
 séance de 45 minutes, par enfant
 
-33,75 F
+33,75 fr.
 
 séance de 60 minutes, par enfant
 
-45 F
+45 fr.
 
 séance exceptionnelle de 75 minutes, par enfant
 
-56,25 F
+56,25 fr.
 
 groupe de 4 enfants
 séance de 45 minutes, par enfant
 
-26,25 F
+26,25 fr.
 
 séance de 60 minutes, par enfant
 
-35 F
+35 fr.
 
 séance exceptionnelle de 75 minutes, par enfant
 
-43,75 F
+43,75 fr.
 
 e) Séances de groupe animées par deux thérapeutes en psychomotricité
 groupe de 4 enfants
 séance de 45 minutes, par enfant et par thérapeute
 
-48,75 F
+48,75 fr.
 
 séance de 60 minutes, par enfant et par thérapeute
 
-65 F
+65 fr.
 
 séance exceptionnelle de 75 minutes,
 par enfant et par thérapeute
 
-81,25 F
+81,25 fr.
 
 groupe de 5 ou 6 enfants
 séance de 45 minutes, par enfant et par thérapeute
 
-33,75 F
+33,75 fr.
 
 séance de 60 minutes, par enfant et par thérapeute
 
-45 F
+45 fr.
 
 séance exceptionnelle de 75 minutes,
 par enfant et par thérapeute
 
-56,25 F
+56,25 fr.
 
 Education précoce spécialisée
 
 4 Les tarifs applicables aux prestations d'éducation précoce spécialisée sont les suivants :
-– par enfant, 110 F pour 60 minutes ou 27,50 F par quart d'heure entier ou entamé.
+– par enfant, 110 francs pour 60 minutes ou 27,50 francs par quart d'heure entier ou entamé.
 Art. 36 Tarifs des prestations de transport prises en charge par le secrétariat à la pédagogie spécialisée
 1 Le mode et les conditions de transport des enfants sont déterminés selon leurs besoins.
 Education précoce spécialisée
 
-2 Lorsque le traitement ne peut être effectué au lieu de travail du praticien, le secrétariat à la pédagogie spécialisée rembourse 0,50 F par km entre le domicile de l'enfant et le lieu de
-traitement.
+2 Lorsque le traitement ne peut être effectué au lieu de travail du praticien, le secrétariat à la pédagogie spécialisée rembourse 0,50 franc par km entre le domicile de l'enfant et le lieu
+de traitement.
 Enseignement spécialisé
 
 3 Lorsque la prise en charge du transport des enfants ou des jeunes est assurée par la structure d'enseignement spécialisé, le secrétariat à la pédagogie spécialisée rembourse à cette
-dernière, selon les prestations à fournir à l'enfant ou au jeune, entre 1,75 F et 3,65 F par kilomètre entre son domicile et l'institution. Lorsque les conditions fixées à l'article 10, alinéa
-10, sont réunies, le secrétariat à la pédagogie spécialisée rembourse également et aux mêmes tarifs le transport vers le lieu de thérapie.
+dernière, selon les prestations à fournir à l'enfant ou au jeune, entre 1,75 franc et 3,65 francs par kilomètre entre son domicile et l'institution. Lorsque les conditions fixées à l'article 10,
+alinéa 10, sont réunies, le secrétariat à la pédagogie spécialisée rembourse également et aux mêmes tarifs le transport vers le lieu de thérapie.
 4 Lorsque l'utilisation des transports publics par l'enfant ou le jeune n'est pas exclue en raison de ses difficultés, le secrétariat à la pédagogie spécialisée prend en charge le prix de ce
 mode de transport.
 
@@ -1095,7 +1095,7 @@ C 71
 
 →
 OIC
-384 : Médulloblastome, épendymome, gliome
+384 :
 
 F 06 à F 09
 
@@ -1109,14 +1109,13 @@ F 84
 OIC
 401 : Psychose primaire et autisme infantile
 
-G 10 / G 11 / G 12 / G 13 /
-G 90.1 /
-F 84.2
+Médulloblastome, épendymome, gliome
 
-→
+G 10 / G 11 / G 12 →
+/ G 13 / G 90.1 /
 OIC
+F 84.2
 383 : Affections hérédo-dégénératives du SNC
-
 G 80 à G 83
 
 →
@@ -1126,14 +1125,18 @@ OIC
 OIC
 397 : Paralysies et parésies congénitales
 
-G 93.0 / Q 01 / Q 05 / Q 06 →
+G 93.0 / Q 01 /
+Q 05 / Q 06
 (2/4/9)
+
+→
 OIC
 381 :
 Malformation du système nerveux et de ses enveloppes
 →
 OIC
 386 : Hydrocéphalie congénitale
+
 Commentaire :
 Afin de faciliter la transition de la codification OIC à la codification obligatoire CIM, les codes OIC peuvent être utilisés conjointement aux codes CIM jusqu'au 30.12.2013.
 
@@ -1162,6 +1165,7 @@ et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 6. n.t. : 10/2, 10/4, 37
 7. a. : chap. VIII, 40
 8. n.t. : 3°cons., 1, 3/4, 6/1 phr. 1; a. : 1°cons.
+9. n.t. : rectification selon 7C/1, B 2 05 (1, 8/1)
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
@@ -1174,6 +1178,7 @@ Modifications :
 25.03.2015
 16.12.2015
 20.01.2016
+04.09.2018
 
 15.05.2014
 30.07.2014
@@ -1181,3 +1186,4 @@ Modifications :
 01.04.2015
 19.12.2015
 27.01.2016
+04.09.2018
