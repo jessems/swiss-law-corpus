@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2017-12-06"
-source: "https://www.lexfind.ch/tolv/179893/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Référentiels comptables subsidiaires
 a) les recommandations relatives à la présentation des comptes Swiss GAAP RPC (ci-après : recommandations Swiss GAAP RPC);
 b) le code des obligations;
 c) les normes internationales d'information financières (IFRS) publiées par l’« International Accounting Standards Board » (IASB) (ci-après : normes IFRS).
-3 Le département des finances édicte les directives nécessaires afin de préciser l'application des référentiels comptables subsidiaires.
+3 Le département des finances et des ressources humaines (7) édicte les directives nécessaires afin de préciser l'application des référentiels comptables subsidiaires.
 Art. 4 (6) Application des référentiels comptables
 Référentiel comptable principal
 
@@ -65,10 +65,10 @@ Référentiels comptables subsidiaires
 2 En dérogation à l'alinéa 1, lettre b, l'annexe III définit quelles sont les entités consolidées autorisées à appliquer les normes IFRS.
 3 Les entités non consolidées au bénéfice d'une aide ou d'une indemnité financière de nature monétaire (ci-après : subvention monétaire) soumise à la loi sur les indemnités et les
 aides financières, du 15 décembre 2005, appliquent les référentiels comptables ci-après :
-a) si la subvention monétaire annuelle est supérieure à 200 000 F : les recommandations Swiss GAAP RPC;
-b) si la subvention monétaire annuelle est inférieure ou égale à 200 000 F : le code des obligations.
-4 Les entités qui reçoivent une subvention monétaire annuelle inférieure ou égale à 200 000 F peuvent toutefois être tenues, sur décision du département compétent pour l'octroi de la
-subvention, de présenter leurs comptes en conformité avec les recommandations Swiss GAAP RPC.
+a) si la subvention monétaire annuelle est supérieure à 200 000 francs : les recommandations Swiss GAAP RPC;
+b) si la subvention monétaire annuelle est inférieure ou égale à 200 000 francs : le code des obligations.
+4 Les entités qui reçoivent une subvention monétaire annuelle inférieure ou égale à 200 000 francs peuvent toutefois être tenues, sur décision du département compétent pour l'octroi de
+la subvention, de présenter leurs comptes en conformité avec les recommandations Swiss GAAP RPC.
 5 Les institutions cantonales de droit public non consolidées qui ne reçoivent pas de subvention monétaire annuelle soumise à la loi sur les indemnités et les aides financières, du 15
 décembre 2005, appliquent les recommandations Swiss GAAP RPC.
 6 Les autres entités sous le contrôle exclusif de l'Etat appliquent les recommandations Swiss GAAP RPC.
@@ -144,7 +144,8 @@ Section 3(3) Ressources affectées
 Art. 13C(3) Financements spéciaux et fonds affectés
 1 Les fonds affectés et financements spéciaux énumérés à l'annexe IV, faisant partie intégrante du présent règlement, sont gérés au bilan sans passage par les comptes de résultat ou
 d'investissement de l'Etat (approche dite « bilan/bilan »). Ils font l'objet d'une comptabilité distincte.
-2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée selon les règles édictées par le département des finances.
+2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée selon les règles édictées par le département des finances et des
+ressources humaines(7).
 3 Lorsqu'un fonds ou un financement spécial est dissous en raison de l'abrogation de la loi qui l'instituait, son produit éventuel est liquidé. (6)
 Art. 13D(3) Libéralités de tiers affectées
 1 On entend par libéralités de tiers au sens du présent article les dispositions à titre gratuit effectuées par des tiers auxquelles sont attachées des charges quant à leur affectation et qui
@@ -177,29 +178,29 @@ sur les indemnités et les aides financières, du 15 décembre 2005, est équiva
 des obligations, applicables par analogie à titre de droit cantonal supplétif.
 2 Une disposition cantonale ou fédérale, de même qu'une demande expresse du département de tutelle, peuvent régler la durée du mandat de l’organe de révision.
 Art. 17 Plan financier des entités consolidées
-Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances, au plus tard le 31 juillet, leur plan financier à moyen terme, approuvé
-par leurs organes compétents.
+Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances et des ressources humaines (7), au plus tard le 31 juillet, leur plan
+financier à moyen terme, approuvé par leurs organes compétents.
 
 Chapitre V(3) Organisation et compétences
 Art. 18 Bouclement des comptes
 1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31 décembre.
-2 Le département des finances édicte chaque année un calendrier de bouclement se déroulant sur plusieurs mois et visant à renforcer la fiabilité des informations utilisées pour le
 
-pilotage des finances de l'Etat en cours d'année.(3)
+2 Le département des finances et des ressources humaines (7) édicte chaque année un calendrier de bouclement se déroulant sur plusieurs mois et visant à renforcer la fiabilité des
+informations utilisées pour le pilotage des finances de l'Etat en cours d'année.(3)
 Art. 19 Système de contrôle interne des états financiers
 1 Les états financiers individuels et consolidés de l’Etat sont dotés d’un système de contrôle interne visant à s’assurer qu’ils sont exempts de toutes erreurs ou anomalies significatives.
 2 Les entités faisant partie du périmètre de consolidation attestent de l’existence d’un système de contrôle interne de leurs états financiers lorsqu’elles soumettent à l'Etat les données
 nécessaires à la consolidation.
 Art. 20 Approbation et publication des états financiers
-1 Le département des finances prépare les projets de loi approuvant les états financiers individuels et consolidés de l'Etat, de manière à ce qu'ils soient approuvés par le Conseil d'Etat
-avant le 31 mars. Les états financiers et le rapport de l’organe de révision sont annexés au projet de loi approuvant les états financiers.
+1 Le département des finances et des ressources humaines (7) prépare les projets de loi approuvant les états financiers individuels et consolidés de l'Etat, de manière à ce qu'ils soient
+approuvés par le Conseil d'Etat avant le 31 mars. Les états financiers et le rapport de l’organe de révision sont annexés au projet de loi approuvant les états financiers.
 2 Les départements chargés de la surveillance des entités visées par l'article 58, lettre h, de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, préparent les
 projets de loi approuvant les états financiers de l'entité de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant le 30 avril.(3) Les états financiers dûment approuvés par
 l’organe d'administration et le rapport de l'organe de révision sont annexés au projet de loi approuvant les états financiers.
 3 La publication des états financiers individuels et consolidés de l’Etat intervient le jour de leur présentation par le Conseil d’Etat à la commission des finances du Grand Conseil.
 Art. 21(3) Autres compétences
 1 Le Conseil d'Etat approuve les reclassements de biens immobiliers au bilan entre les patrimoines administratif et financier.
-2 Le département des finances édicte les directives transversales nécessaires à l'exécution du présent règlement, soit notamment :
+2 Le département des finances et des ressources humaines (7) édicte les directives transversales nécessaires à l'exécution du présent règlement, soit notamment :
 a) le Manuel de comptabilité de l'Etat de Genève;
 b) les directives en matière de contrôle interne transversal et de contrôle de gestion transversal;
 c) le calendrier de bouclement mentionné à l'article 18, alinéa 2.
@@ -219,74 +220,43 @@ Méthode de consolidation
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 Intégration globale
-
 2 Hôpitaux universitaires de Genève (HUG)
-
 Intégration globale
-
 3 Aéroport international de Genève (AIG)
-
 Intégration globale
-
 4 Transports publics genevois (TPG)
-
 Intégration globale
-
 5 Université de Genève (UNIGE)
-
 Intégration globale
-
 6 Hospice général (HG)
-
 Intégration globale
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 Intégration globale
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 Intégration globale
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 Intégration globale
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) Intégration globale
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+Intégration globale
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 Intégration globale
-
 12 Fondation HBM Emma Kammacher
-
 Intégration globale
-
 13 Fondation HBM Jean Dutoit
-
 Intégration globale
-
 14 Fondation HBM Emile Dupont
-
 Intégration globale
-
 15 Fondation René et Kate Block
-
 Intégration globale
-
 Fondation de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
-
 Mise en équivalence
-
 Sociétés anonymes(3)
 17 Palexpo SA
-
 Intégration globale
-
 18 Ports Francs et Entrepôts de Genève SA
 
 Intégration globale(3)
@@ -295,118 +265,72 @@ B. Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
 La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 14, al.
 1, lettre b).
 Annexe II Tableau des normes IPSAS applicables (sous réserve des dérogations édictées par voie légale et par le présent règlement) (6)
-N° Libellé
+N°
+
+Libellé
 
 Statut au 01.01.2017 (6)
 
 1 Présentation des états financiers
-
 Publiée, en vigueur
-
 2 Tableau des flux de trésorerie
-
 Publiée, en vigueur
 
 3 Méthodes comptables, changements d'estimations comptables et erreurs
-
 Publiée, en vigueur
-
 4 Effets des variations des cours des monnaies étrangères
-
 Publiée, en vigueur
-
 5 Coûts d'emprunts
-
 Publiée, en vigueur
-
 6 (6)
 7 (6)
 8 (6)
 9 Produit des opérations avec contrepartie directe
-
 Publiée, en vigueur
-
 10 Information financière dans les économies hyperinflationnistes
-
 Publiée, en vigueur
-
 11 Contrats de construction
-
 Publiée, en vigueur
-
 12 Stocks
-
 Publiée, en vigueur
-
 13 Contrats de location
-
 Publiée, en vigueur
-
 14 Evénements postérieurs à la date de reporting
-
 Publiée, en vigueur
-
 15 –
-
 –
-
 16 Immeubles de placement
-
 Publiée, en vigueur
-
 17 Immobilisations corporelles
-
 Publiée, en vigueur
-
 18 Information sectorielle
 Publiée, en vigueur
 19 Provisions, passifs éventuels et actifs éventuels
-
 Publiée, en vigueur
-
 20 Information relative aux parties liées
-
 Publiée, en vigueur
-
 21 Dépréciation d'actifs non générateurs de trésorerie
-
 Publiée, en vigueur
-
-22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
+22 Présentation d'informations financières sur le secteur des administrations publiques
+Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
-
 Publiée, en vigueur
-
 24 Présentation de l'information budgétaire dans les états financiers
-
 Publiée, en vigueur
-
 25 Avantages au personnel
-
 Publiée, en vigueur
-
 26 Dépréciation d'actifs générateurs de trésorerie
-
 Publiée, en vigueur
-
 27 Agriculture
-
 Publiée, en vigueur
-
 28 Instruments financiers : présentation
-
 Publiée, en vigueur
-
 29 Instruments financiers : comptabilisation et évaluation
 Publiée, en vigueur
 30 Instruments financiers : information à fournir
-
 Publiée, en vigueur
-
 31 Immobilisations incorporelles
-
 Publiée, en vigueur
-
 32 Accords de concession de services : concédant
 Publiée, en vigueur
 33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
@@ -414,27 +338,21 @@ Publiée, en vigueur
 Publiée, en vigueur (6)
 
 34 Etats financiers individuels
-
 Publiée, en vigueur (6)
-
 35 Etats financiers consolidés
 
 Publiée, en vigueur (6)
 
 36 Participations dans les sociétés associées et les entreprises conjointes
-
-Publiée, en vigueur (6)
-
 37 Accords conjoints
 
 Publiée, en vigueur (6)
-
-38 Informations à fournir sur les participations dans d'autres entités
-
 Publiée, en vigueur (6)
 
+38 Informations à fournir sur les participations dans d'autres entités
 39 Avantages du personnel
 
+Publiée, en vigueur (6)
 Publiée, non en vigueur (non applicable par anticipation) (3)
 
 40 Regroupements d'entreprises dans le secteur public
@@ -442,70 +360,46 @@ Publiée, non en vigueur (non applicable par anticipation) (3)
 Publiée, non en vigueur (non applicable par anticipation) (6)
 
 Annexe III Référentiels comptables applicables aux entités
-N° Entités
+N°
+
+Entités
 
 Référentiel comptable
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 IFRS
-
 2 Hôpitaux universitaires de Genève (HUG)
-
 IPSAS*
-
 3 Aéroport international de Genève (AIG)
-
 IFRS
-
 4 Transports publics genevois (TPG)
-
 IPSAS*
-
 5 Université de Genève (UNIGE)
-
 IPSAS*
 
 6 Hospice général (HG)
-
 IPSAS*
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 IPSAS*
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 IPSAS*
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 IFRS
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+IPSAS*
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 IPSAS*
-
 12 Fondation HBM Emma Kammacher
-
 IPSAS*
-
 13 Fondation HBM Jean Dutoit
-
 IPSAS*
-
 14 Fondation HBM Emile Dupont
-
 IPSAS*
-
 15 Fondation René et Kate Block
-
 IPSAS*
-
 Fondations de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
 
@@ -513,16 +407,16 @@ IPSAS*(6)
 
 Sociétés anonymes(2)
 17 Palexpo SA
-
 IPSAS*
-
 18 Ports Francs et Entrepôts de Genève SA
 
 IFRS pour les PME (2)
 
 IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement (6)
 Annexe IV(3) Fonds affectés et financements spéciaux gérés au bilan dans une comptabilité distincte
-N° Dénomination
+N°
+
+Dénomination
 
 Référence légale
 
@@ -614,20 +508,9 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 
 02.03.2016
 
-a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
-3. n. : section 3 du chap. III, 13C, 13D, annexe I (tableau A, ch. 18), annexe II (ch. 39), annexe IV;
-n.t. : 2/2, 6/1, 6/2, chap. V, 18/2, 20/2 phr. 1, 21, annexe I (tableau A, 5 e sous-titre), annexe II (barre de titre);
-
 11.01.2017
 
 18.01.2017
-
-a. : 18/3
-4. n. : annexe IV (ch. 8, 9)
-5. n. : annexe IV (ch. 10)
-6. n. : 2°cons., 13C/3, 13D/5, 13D/6, annexe II (ch. 40);
-n.t. : 1, 2, 3, 4, 6/1, 6/2, 9, 11, 13, 14/1a, annexe II (intitulé, barre de titre, ch. 33, 34, 35, 36, 37, 38), annexe III (ch. 16, légende);
-a. : 7/1d (d. : 7/1e-f >> 7/1d-e), 7/2, 7A/b ( d. : 7A/c-d >> 7A/b-c), 12, 13B phr. 2, annexe II (ch. 6, 7, 8)
 
 01.03.2017
 21.06.2017
@@ -637,4 +520,19 @@ a. : 7/1d (d. : 7/1e-f >> 7/1d-e), 7/2, 7A/b ( d. : 7A/c-d >> 7A/b-c), 12, 13B p
 01.07.2017
 06.12.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
+
+a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
+3. n. : section 3 du chap. III, 13C, 13D, annexe I (tableau A, ch. 18), annexe II (ch. 39), annexe IV;
+n.t. : 2/2, 6/1, 6/2, chap. V, 18/2, 20/2 phr. 1, 21, annexe I (tableau A, 5 e sous-titre), annexe II (barre de titre);
+a. : 18/3
+4. n. : annexe IV (ch. 8, 9)
+5. n. : annexe IV (ch. 10)
+6. n. : 2°cons., 13C/3, 13D/5, 13D/6, annexe II (ch. 40);
+n.t. : 1, 2, 3, 4, 6/1, 6/2, 9, 11, 13, 14/1a, annexe II (intitulé, barre de titre, ch. 33, 34, 35, 36, 37, 38), annexe III (ch. 16, légende);
+a. : 7/1d (d. : 7/1e-f >> 7/1d-e), 7/2, 7A/b ( d. : 7A/c-d >> 7A/b-c), 12, 13B phr. 2, annexe II (ch. 6, 7, 8)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/3, 13C/2, 17, 18/2, 20/1, 21/2 phr. 1)
