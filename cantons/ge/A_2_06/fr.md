@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 06"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)"
 lang: "fr"
-version: "2018-04-21"
-source: "https://www.lexfind.ch/tolv/180438/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32020"
 format: "pdf"
 ---
@@ -44,8 +44,8 @@ Art. 3 Compétences exclusives du canton
 a) l'aide à la diffusion et au rayonnement aux plans intercantonal et international, sous réserve des soutiens prévus à l'article 4, alinéa 1, de la présente loi;
 b) le soutien au domaine du livre, à savoir l'aide ponctuelle ainsi que l'aide aux institutions du livre et de l'édition, à l'exception des prix et des bourses visés à l'article 4, alinéa 2,
 de la présente loi;
-c) l'approbation des mesures d'accès à la culture proposées aux élèves du département de l'instruction publique, de la culture et du sport au sens de l'article 10 de la loi sur
-l'instruction publique, du 17 septembre 2015;
+c) l'approbation des mesures d'accès à la culture proposées aux élèves du département de l’instruction publique, de la formation et de la jeunesse (2) au sens de l'article 10 de la
+loi sur l'instruction publique, du 17 septembre 2015;
 d) le maintien et le développement des formations artistiques de base et professionnelles au sens de l'article 106 de la loi sur l'instruction publique, du 17 septembre 2015, de la
 loi sur l'université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013.
 2 Le canton est exclusivement compétent pour le subventionnement des institutions et manifestations suivantes :
@@ -110,8 +110,11 @@ Entrée en vigueur
 01.01.2017
 
 23.02.2018
+04.09.2018
 
 21.04.2018
+04.09.2018
 
-Modification :
+Modifications :
 1. n. : 4/5
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1c)
