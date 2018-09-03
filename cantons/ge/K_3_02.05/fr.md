@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.05"
 title: "Règlement sur les techniciens-dentistes"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/179073/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31763"
 format: "pdf"
 ---
@@ -22,13 +22,13 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la santé, du 7 avril 2006,
 arrête :
 Art. 1 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département de l’emploi, des affaires sociales et de la santé (3), soit pour lui le médecin cantonal.
+L'autorité compétente pour l'exécution du présent règlement est le département de l’emploi et de la santé (5), soit pour lui le médecin cantonal.
 Art. 2 Titre
 L’exercice de la profession de technicien-dentiste est réservé aux titulaires d’un certificat fédéral de capacité de technicien-dentiste, délivré par une école suisse, ou d'un titre étranger
 reconnu par l’autorité fédérale compétente.
 Art. 3 Inscription au registre de la profession
 1 Les techniciens-dentistes qui veulent exercer leur profession dans le canton de Genève doivent s'annoncer par écrit au médecin cantonal en produisant le titre visé à l'article 2. Celuici leur délivre une attestation d'inscription dans le registre de la profession, contre émolument.
-2 Le département de l’emploi, des affaires sociales et de la santé (3) peut déléguer à un tiers, notamment sous forme de mandat de prestations, la tenue du registre.
+2 Le département de l’emploi et de la santé (5) peut déléguer à un tiers, notamment sous forme de mandat de prestations, la tenue du registre.
 Art. 4 Droits
 1 Les techniciens-dentistes inscrits ont le droit de confectionner des pièces prothétiques et orthodontiques sur commande et instructions des médecins-dentistes et des médecins.
 2 Les techniciens-dentistes inscrits n'ont pas le droit de faire des traitements, d'effectuer des interventions, des soins ou des examens sur les patients.
@@ -67,14 +67,17 @@ Entrée en vigueur
 12.10.2011
 15.05.2014
 30.05.2018
+04.09.2018
 
 18.05.2010
 20.10.2011
 15.05.2014
 06.06.2018
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 3/2)
 2. n. : (d. : 8-9 >> 9-10) 8
 3. n.t. : rectification selon 7C/1, B 2 05 (1, 3/2)
 4. n.t. : 7
+5. n.t. : rectification selon 7C/1, B 2 05 (1, 3/2)
