@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/169562/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/169563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
@@ -23,9 +23,9 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 (12) Département de l’environnement, des transports et de l’agriculture (11)
-Le département de l’environnement, des transports et de l’agriculture, soit pour lui la direction générale de l’agriculture et de la nature (ci-après : la direction générale), est désigné en
-qualité d’autorité cantonale de surveillance, pour l’application de la législation sur le droit foncier rural.
+Art. 1 (12) Département du territoire (13)
+Le département du territoire (13), soit pour lui la direction générale de l’agriculture et de la nature (ci-après : la direction générale), est désigné en qualité d’autorité cantonale de
+surveillance, pour l’application de la législation sur le droit foncier rural.
 Art. 2 Commission foncière agricole
 Composition
 
@@ -118,7 +118,7 @@ Le notaire doit apporter au registre foncier la preuve que la décision délivr�
 
 Chapitre III Dispositions finales et transitoires
 Art. 12 Frais et émoluments
-1 La commission fixe un émolument de 200 F au minimum à 10 000 F au maximum.
+1 La commission fixe un émolument de 200 francs au minimum à 10 000 francs au maximum.
 2 L’émolument est fixé en tenant compte de l’importance de l’affaire traitée et du temps consacré à son examen.
 3 Les frais d’expertise sont ajoutés aux émoluments.
 Art. 13 Clause abrogatoire
@@ -156,6 +156,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 25.11.2015
+04.09.2018
 
 24.03.1994
 17.10.1995
@@ -169,6 +170,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 17.05.2016
+04.09.2018
 
 Modifications :
 1. n.t. : 2/2
@@ -183,3 +185,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1, 3/4, 5/4)
 11. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
 12. n.t. : 1
+13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
