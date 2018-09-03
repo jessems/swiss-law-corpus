@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/175010/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -24,8 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Sauf disposition contraire, le département de l’environnement, des transports et de l’agriculture (7) (ci-après : département) est chargé de l'application des législations fédérales et
-cantonales sur les eaux. (6)
+1 Sauf disposition contraire, le département du territoire (10) (ci-après : département) est chargé de l'application des législations fédérales et cantonales sur les eaux. (6)
 2 Lorsque l'exécution des travaux pour des réseaux publics implique une occupation du domaine public au sens de l'article 56 de la loi sur les routes, du 28 avril 1967, la compétence
 des autorités cantonales et communales sur leur domaine public respectif est réservée.(6)
 Art. 2 (6) Tâches
@@ -102,8 +101,8 @@ remplir les fonctions de transport d’eau, de charriage, de paysage et de loisi
 communautés doivent également être garanties.
 2 Le département édicte une directive définissant la méthodologie et les critères pris en compte pour fixer l'espace minimal pour tous les cours d'eau du canton quel que soit leur statut
 foncier.(6)
-
 3 La perte de terrain peut être indemnisée par le département sur demande écrite du propriétaire concerné :
+
 a) lorsque des travaux de stabilisation ou de protection sont refusés pour maintenir les fonctions écologiques du cours d'eau;
 b) en cas d'enlèvement d'ouvrages de protection dans le cadre de la renaturation d'un cours d'eau. (6)
 
@@ -183,8 +182,8 @@ Art. 20 Réseaux publics
 1 Les réseaux publics sont constitués, d’une part, du réseau primaire, et, d’autre part, des réseaux secondaires.
 2 Les réseaux publics sont établis conformément aux plans régionaux et généraux d'évacuation des eaux.
 3 Les communes qui évacuent des eaux dans les ouvrages d'une autre commune sont tenues de participer aux frais occasionnés selon une clé de répartition approuvée par le
-
 département.(6)
+
 Art. 21 Conditions de raccordement au réseau public
 1 Sur le territoire de la Ville de Genève, les raccordements au réseau public sont exécutés par les soins de cette dernière.
 2 En dehors de la Ville de Genève, les raccordements des canalisations privées au réseau public sont exécutés conformément aux instructions du département par des entreprises
@@ -231,7 +230,7 @@ Art. 27 Installations collectives privées d'intérêt local
 commune concernée, le département décide du statut d'installation collective privée d'intérêt local. (6)
 2 Les études relatives à la réalisation d'installations collectives privées d’intérêt local sont totalement prises en charge par la commune concernée.
 3 Lorsque les installations collectives privées, situées en zone 5 de construction au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987,
-présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 25 000 F, le département, avec l’accord de la commune
+présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 25 000 francs, le département, avec l’accord de la commune
 concernée, arrête, par voie de décision, la prise en charge des frais de réalisation excédentaires par la commune concernée.(6)
 4 Lorsque les installations collectives privées, situées en zone de développement au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987,
 présentent un intérêt local, le département, avec l’accord de la commune concernée, fixe la prise en charge des frais de réalisation à charge de l'ensemble des propriétaires concernés
@@ -261,8 +260,8 @@ Art. 33(6) Installations de traitement des purins
 Les projets d'installations de traitement des purins doivent être soumis à l'approbation du département et être réalisés selon les règles de la technique.
 Art. 34 Silos à fourrage
 1 Les silos de fourrage doivent être construits de manière à permettre l'écoulement gravitaire du jus dans la fosse à purin ou dans une pré-fosse étanche, construite à cet effet.
-
 2 Le volume utile de la pré-fosse doit être suffisant pour recueillir la totalité du jus issu du produit ensilé.
+
 Art. 35 Cuisines d'élevages industriels
 Les eaux polluées doivent être traitées par un séparateur à graisse avant leur rejet dans un collecteur d'assainissement des eaux, une installation privée de traitement ou une fosse à
 purin.
@@ -414,6 +413,8 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 28.01.2015
 9. n. : 46/g; n.t. : 46/f
 25.11.2015
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+04.09.2018
 
 01.10.2007
 06.05.2010
@@ -426,3 +427,4 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 15.05.2014
 04.02.2015
 17.05.2016
+04.09.2018
