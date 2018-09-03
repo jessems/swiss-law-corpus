@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/170647/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -110,14 +110,14 @@ Art. 7A (13) L'allocation de formation professionnelle
 L'allocation de formation professionnelle est une prestation mensuelle; elle est octroyée à partir du mois qui suit celui au cours duquel l'enfant atteint l'âge de 16 ans jusqu'à la fin de sa
 formation, mais au plus tard jusqu'à la fin du mois au cours duquel il atteint l'âge de 25 ans.
 Art. 8 (18) Montants des allocations
-1 L'allocation de naissance ou d'accueil est de 2 000 F.
+1 L'allocation de naissance ou d'accueil est de 2 000 francs.
 2 L'allocation pour enfant est de :
-a) 300 F par mois pour l'enfant jusqu'à 16 ans;
-b) 400 F par mois pour l'enfant de 16 à 20 ans.
-3 L'allocation de formation professionnelle est de 400 F par mois.
+a) 300 francs par mois pour l'enfant jusqu'à 16 ans;
+b) 400 francs par mois pour l'enfant de 16 à 20 ans.
+3 L'allocation de formation professionnelle est de 400 francs par mois.
 4 Pour le troisième enfant donnant droit aux allocations et chacun des enfants suivants :
-a) le montant figurant à l'alinéa 1 est augmenté de 1 000 F;
-b) les montants figurant aux alinéas 2 et 3 sont augmentés de 100 F.
+a) le montant figurant à l'alinéa 1 est augmenté de 1 000 francs;
+b) les montants figurant aux alinéas 2 et 3 sont augmentés de 100 francs.
 5 Le Conseil d'Etat précise par règlement la prise en considération des enfants donnant droit aux augmentations prévues à l'alinéa 4.
 6 Les montants des alinéas 1, 2 et 3 sont indexés chaque année en fonction de l’indice genevois des prix à la consommation.
 Art. 9 (13)
@@ -145,11 +145,11 @@ Art. 12B(6) Conditions d’octroi
 1 Toute personne, domiciliée dans le canton, dont les revenus ne dépassent pas les limites prévues à l’alinéa 2 et qui a un ou plusieurs enfants à charge, également domiciliés dans le
 canton, peut prétendre aux prestations conformément aux dispositions ci-après si cet enfant ne donne aucun droit à des allocations familiales ou à des prestations similaires.
 2 Le droit aux prestations est ouvert si les revenus bruts de l’ayant droit ne dépassent pas une fois et demie le montant fixé à l’article 3, alinéa 1, de la loi sur les prestations cantonales
-complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968, et s’il ne dispose pas d’une fortune nette supérieure à 25 000 F.
+complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968, et s’il ne dispose pas d’une fortune nette supérieure à 25 000 francs.
 3 Ces montants sont majorés de :
 a) 50% si l’ayant droit fait ménage commun avec un adulte dont il assume la charge d’une manière prépondérante et durable;
-b) 25% pour chaque enfant mineur dont le revenu brut propre est inférieur à 30 000 F par année;
-c) 25% pour chaque enfant majeur de moins de 25 ans vivant en communauté domestique avec l’ayant droit et dont le revenu brut propre est inférieur à 30 000 F par année.
+b) 25% pour chaque enfant mineur dont le revenu brut propre est inférieur à 30 000 francs par année;
+c) 25% pour chaque enfant majeur de moins de 25 ans vivant en communauté domestique avec l’ayant droit et dont le revenu brut propre est inférieur à 30 000 francs par année.
 4 L’ordre dans lequel les personnes visées à l’alinéa 1 peuvent faire valoir le droit aux prestations est le suivant :
 a) la mère;
 b) le père;
@@ -186,9 +186,8 @@ d’employeurs et de salariés.
 2 Sont également autorisées à appliquer la présente loi les caisses privées qui sont gérées par une caisse de compensation AVS et qui se sont préalablement annoncées au fonds
 cantonal de compensation des allocations familiales prévu par l'article 31. (13)
 Art. 15(15) Procédure d’autorisation
-1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de l'emploi, des
-affaires sociales et de la santé(21) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont
-réalisées.
+1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de la cohésion
+sociale(23) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées.
 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice (17).
 Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation
 1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de
@@ -472,6 +471,7 @@ L sur les allocations familiales
 13.03.2014
 15.05.2014
 22.09.2017
+04.09.2018
 
 01.01.2011
 31.08.2010
@@ -482,6 +482,7 @@ L sur les allocations familiales
 01.06.2014
 15.05.2014
 01.05.2018
+04.09.2018
 
 Modifications et commentaire :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -511,3 +512,4 @@ a. : 9, 31/7, 42
 20. a. : 31/6
 21. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c)
 22. n. : 31/6
+23. n.t. : rectification selon 7C/1, B 2 05 (15/1)
