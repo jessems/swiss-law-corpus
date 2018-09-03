@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 10.01"
 title: "Règlement d'exécution de la loi d'application de la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179947/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31884"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'emploi, des affaires sociales et de la santé (1) (ci-après : département) est chargé de coordonner la mise en œuvre de l'aide aux victimes d'infractions.
+1 Le département de la cohésion sociale (2) (ci-après : département) est chargé de coordonner la mise en œuvre de l'aide aux victimes d'infractions.
 2 Il veille à l'établissement des statistiques nécessaires ainsi qu'à la représentation du canton dans les relations intercantonales.
 3 Le département, soit pour lui la direction générale de l'action sociale, est compétent pour faire valoir les prétentions du canton découlant de l'article 7 de la loi fédérale sur l'aide aux
 victimes d'infractions, du 23 mars 2007 (ci‑après : la loi fédérale).
@@ -116,8 +116,11 @@ Entrée en vigueur
 01.05.2011
 
 15.05.2014
+04.09.2018
 
 15.05.2014
+04.09.2018
 
 Modification :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
