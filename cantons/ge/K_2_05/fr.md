@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2018-07-28"
-source: "https://www.lexfind.ch/tolv/177410/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ K 2 05
 
 Tableau historique
 du 19 septembre 1980
-(Entrée en vigueur : 1 er janvier 1981)
+(Entrée en vigueur : 1er janvier 1981)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -88,12 +88,12 @@ j) il décide, dans les limites de ses compétences, de tous les appels de fonds
 Art. 9 (25) Secret de fonction
 1 Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus,
 au secret professionnel institué par l’article 321 du code pénal.(41)
+
 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux
 documents et la protection des données personnelles(35), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les
 limites nécessaires à l’administration des soins et à leur facturation.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
-
 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance
 dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction générale, l’autorisation écrite de témoigner. Ils ne
 peuvent témoigner que dans le cadre de l’autorisation reçue.(41)
@@ -130,7 +130,8 @@ Art. 11B(22) Répartition des honoraires
 recherche, ainsi qu’à la rétribution d’activités cliniques particulières. Ils peuvent constituer à cette fin des fonds gérés de façon décentralisée dans leurs départements ou leurs
 services.(41)
 3 L’affectation d’une partie des recettes de la pratique privée aux activités visées à l’alinéa 2 s’effectue pour chaque période annuelle selon un taux progressif calculé par tranche
-d’honoraires encaissés. Ce taux, qui s’élève au départ à 10%, peut atteindre, par tranche de 100 000 F, 80% au maximum pour la tranche d’honoraires supérieure à 700 000 F.
+d’honoraires encaissés. Ce taux, qui s’élève au départ à 10%, peut atteindre, par tranche de 100 000 francs, 80% au maximum pour la tranche d’honoraires supérieure à
+700 000 francs.
 
 Chapitre IV(8) Patrimoine et ressources des établissements
 Art. 12(8) Patrimoine
@@ -141,7 +142,7 @@ Ressources
 
 2 Les ressources des établissements se composent :
 a) du produit de la facturation des frais relatifs aux services dispensés;
-b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
+b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la formation et de la jeunesse (44);
 c) des sommes versées pour la mise en œuvre de programmes de santé publique par le département chargé de la santé; (42)
 d) des revenus du patrimoine; (42)
 e) d’une indemnité de fonctionnement déterminée par les contrats de prestations et octroyée par le Grand Conseil dans le cadre du vote du budget annuel; (43)
@@ -162,6 +163,7 @@ Art. 16 Certificat d’admission
 1 Les malades ne sont hospitalisés dans les établissements que s’ils présentent un certificat d’admission. S’il y a lieu, ce certificat indique l’urgence de l’admission.
 2 Les médecins autorisés à pratiquer dans le canton sont seuls habilités à délivrer le certificat d’admission.
 Art. 17(41) Privation de liberté à des fins d’assistance
+
 Les dispositions du code civil suisse, du 10 décembre 1907, et de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, sont réservées.
 
 Chapitre VIII(30)
@@ -169,9 +171,8 @@ Chapitre VIII(30)
 
 Titre II Dispositions spéciales
 Chapitre I(41)
-
 Art. 18(19) But
-Les établissements reçoivent : (41)
+Les établissements reçoivent :(41)
 a) les personnes malades;
 b) les personnes victimes d’accidents;
 c) les personnes enceintes;
@@ -235,6 +236,7 @@ Chapitre V(41)
 [Art. 33, 34, 35, 35A] (41)
 
 Titre III(19)
+
 [Art. 36, 37] (19)
 
 Titre IV(9) Dispositions finales et transitoires
@@ -246,7 +248,6 @@ Gestion des biens des cliniques de Joli-Mont et de Montana, établissement disso
 
 1 La gestion des biens propres mobiliers et immobiliers des cliniques de Joli‑Mont et de Montana, établissement dissout sans liquidation par reprise des biens par les Hôpitaux
 universitaires de Genève, est confiée auxdits Hôpitaux universitaires de Genève, dès le 1er juillet 2016.
-
 2 Les Hôpitaux universitaires de Genève reprennent les actifs et les passifs, ainsi que les charges et les revenus des cliniques à la valeur pour lesquels ils figurent dans les états
 financiers audités arrêtés à la date de reprise. Ce transfert de patrimoine porte également sur l’ensemble des droits et obligations contractés par les cliniques de Joli-Mont et de
 Montana.
@@ -294,56 +295,6 @@ n.t. : 20/4, 24/4, 28/4, 31/4, 34/4
 9. n. : (d. : 35B-36 >> 39-40) 36, 37,
 (d. : titre III >> titre IV) titre III, 38;
 n.t. : titre IV
-10. n.t. : 9/6
-11. n.t. : 5/2 phr. 2
-12. a. : 10/2-3
-13. n.t. : 1/d, chap. IV du titre II, 30, 31/5;
-a. : 33/2
-14. n.t. : 20, 24, 28, 31, 34
-15. n.t. : 20/1d
-16. n.t. : 13/1; a. : 13/2
-17. n.t. : 17A/1, 20/1, 24/1, 28/1, 31/1, 34/1
-18. n.t. : dénomination du département (17B)
-19. n. : 7A, 10A, 17C/6, 20A, 21A-21B;
-n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap. I du titre II, 18-19, 20/1-2, 21, chap. V du titre II, 34/1a, 35/2;
-a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du titre II (30-32), titre III (36-37), 38-39
-20. n.t. : 17A/5
-21. n.t. : 17C/6
-22. n. : 11B; n.t. : 11/A (note)
-23. n. : 2/2e
-24. n. : 17E/2;
-n.t. : 10A, 17A/1c, 17C/1, 17C/6;
-a. : 11A/4
-25. n.t. : 9
-26. n. : 21A bis; a. : 21A/2
-27. n.t. : 6/4
-28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
-n.t. : 20/1a
-29. n.t. : rectification selon 7C/1, B 2 05 (17B)
-30. n. : 9A;
-n.t. : 9/1, 9/9, 10A, 17;
-a. : chap. VIII, 17A-17E
-31. n.t. : 11/2, 21A bis/3
-32. n.t. : 9/7
-33. n. : (d. : 11/2 >> 11/3) 11/2
-34. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
-35. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5)
-36. n.t. : 21B (nouvelle numérotation de
-21A bis, 21B >> 21C)
-37. n. : 2A; n.t. : 12/2d
-38. n.t. : 7/2f 2°, 7/2f 3°
-39. a. : 20/1f, 34/1e
-40. n.t. : rectification selon 7C/1, B 2 05 (34/2)
-41. n. : 18/g, 41;
-n.t. : 1, 2A/1, 2A/2, 2A/4, 5/1, 6 (note), 6/1, 6/2, 6/4, 6/5, 7/1, 7/2 phr. 1, 7/2a, 7/2e, 7/2h, 7/2l, 7/2m, 7/2n, 7A/1, 8, 9/1, 9/5, 9/9, 10, 10A, 11/2, 11A/1, 11A/2, 11B/1, 11B/2,
-12/1 phr. 1, 17, 18 phr. 1, 19/2, 20/1 phr. 1, 20/1a, 20/1d, 20/2, 20A/1, 21B;
-a. : 2A/5, 15, chap. I du titre II, chap. V du titre II, 33, 34, 35, 35A
-42. n. : (d. : 12/2c-d >> 12/2d-e) 12/2c;
-n.t. : 5/2, 6, 7, 19/1;
-a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 20/2, 20/3, 20/4, 20/5, 20/6, 20/7
-43. n. : 12/2f;
-n.t. : 2A/2, 12/2e;
-a. : 2A/3 ( d. : 2A/4 >> 2A/3)
 
 17.12.1981 01.02.1983
 21.01.1982 13.03.1982
@@ -358,42 +309,122 @@ a. : 2A/3 ( d. : 2A/4 >> 2A/3)
 31.12.1989
 15.09.1988 12.11.1988
 
+10. n.t. : 9/6
+
 16.09.1988 12.11.1988
+
+11. n.t. : 5/2 phr. 2
+12. a. : 10/2-3
+13. n.t. : 1/d, chap. IV du titre II, 30, 31/5;
+a. : 33/2
+
 24.02.1989 22.04.1989
 22.06.1989 19.08.1989
 10.11.1989 13.01.1990
+
+14. n.t. : 20, 24, 28, 31, 34
+15. n.t. : 20/1d
+
 26.04.1990 23.06.1990
 14.02.1992 11.04.1992
+
+16. n.t. : 13/1; a. : 13/2
+17. n.t. : 17A/1, 20/1, 24/1, 28/1, 31/1, 34/1
+
 07.05.1992 01.01.1992
 15.10.1992 01.01.1994
+
+18. n.t. : dénomination du département (17B)
+19. n. : 7A, 10A, 17C/6, 20A, 21A-21B;
+n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap. I du titre II, 18-19, 20/1-2, 21, chap. V du titre II, 34/1a, 35/2;
+a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du titre II (30-32), titre III (36-37), 38-39
+20. n.t. : 17A/5
+
 28.04.1994 25.06.1994
 18.11.1994 05.01.1995
 
-23.03.1995 13.05.1995
+21. n.t. : 17C/6
+22. n. : 11B; n.t. : 11/A (note)
+
 14.09.1995 11.11.1995
 21.02.1997 12.04.1997
+
+23. n. : 2/2e
+24. n. : 17E/2;
+n.t. : 10A, 17A/1c, 17C/1, 17C/6;
+a. : 11A/4
+25. n.t. : 9
+
 21.01.2000 18.03.2000
 11.05.2001 01.09.2001
 
-05.10.2001 01.03.2002
+26. n. : 21A bis; a. : 21A/2
+27. n.t. : 6/4
+
 25.10.2002 01.01.2003
 18.03.2005 14.05.2005
+
+28. n. : (d. : 20/2-6 >> 20/3-7) 20/2;
+n.t. : 20/1a
+29. n.t. : rectification selon 7C/1, B 2 05 (17B)
+
 15.12.2005 14.02.2006
-28.02.2006 28.02.2006
+
+30. n. : 9A;
+n.t. : 9/1, 9/9, 10A, 17;
+a. : chap. VIII, 17A-17E
+31. n.t. : 11/2, 21A bis/3
+32. n.t. : 9/7
+
 07.04.2006 01.09.2006
 
-13.06.2008 17.03.2009
-27.08.2009 01.01.2011
+33. n. : (d. : 11/2 >> 11/3) 11/2
+34. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
+35. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5)
+36. n.t. : 21B (nouvelle numérotation de
+21A bis, 21B >> 21C)
+37. n. : 2A; n.t. : 12/2d
+38. n.t. : 7/2f 2°, 7/2f 3°
+39. a. : 20/1f, 34/1e
+40. n.t. : rectification selon 7C/1, B 2 05 (34/2)
+
 07.05.2010 06.07.2010
 18.05.2010 18.05.2010
 31.08.2010 31.08.2010
 23.06.2011 30.08.2011
+
+41. n. : 18/g, 41;
+n.t. : 1, 2A/1, 2A/2, 2A/4, 5/1, 6 (note), 6/1, 6/2, 6/4, 6/5, 7/1, 7/2 phr. 1, 7/2a, 7/2e, 7/2h, 7/2l, 7/2m, 7/2n, 7A/1, 8, 9/1, 9/5, 9/9, 10, 10A, 11/2, 11A/1, 11A/2, 11B/1, 11B/2,
+12/1 phr. 1, 17, 18 phr. 1, 19/2, 20/1 phr. 1, 20/1a, 20/1d, 20/2, 20A/1, 21B;
+a. : 2A/5, 15, chap. I du titre II, chap. V du titre II, 33, 34, 35, 35A
+42. n. : (d. : 12/2c-d >> 12/2d-e) 12/2c;
+n.t. : 5/2, 6, 7, 19/1;
+a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 20/2, 20/3, 20/4, 20/5, 20/6, 20/7
+
+21.04.2016 01.07.2016
+
+43. n. : 12/2f;
+n.t. : 2A/2, 12/2e;
+a. : 2A/3 ( d. : 2A/4 >> 2A/3)
+
+23.03.2018 28.07.2018
+
+44. n.t. : rectification selon 7C/1, B 2 05 (12/2b)
+
+04.09.2018 04.09.2018
+
+23.03.1995 13.05.1995
+
+05.10.2001 01.03.2002
+
+28.02.2006 28.02.2006
+
+13.06.2008 17.03.2009
+27.08.2009 01.01.2011
+
 23.09.2011 01.01.2012
 04.10.2013 01.01.2014
 28.08.2014 01.11.2014
 15.11.2014 15.11.2014
-21.04.2016 01.07.2016
 
 22.09.2017 01.05.2018
-
-23.03.2018 28.07.2018
