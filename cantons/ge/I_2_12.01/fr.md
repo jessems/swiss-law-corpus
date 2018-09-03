@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/175281/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : la loi), (7)
 arrête :
 Art. 1 (16) Autorité compétente
-Le département de la sécurité et de l’économie (20) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité (22) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 2 (12) Demande d'autorisation
 1 Celui qui désire exercer l'une des professions définies par la loi doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -42,8 +42,8 @@ Art. 5 Délai(12)
 1 Le département statue sur toute demande dans le délai d'un mois à partir du jour où tous les renseignements lui sont parvenus. (12)
 2 Tout refus est motivé.
 Art. 6 (12) Emoluments
-1 Le département perçoit pour toute autorisation délivrée un émolument de 500 F.
-2 L'émolument est réduit à 20 F s'il s'agit d'un changement d'adresse ou de qualités.
+1 Le département perçoit pour toute autorisation délivrée un émolument de 500 francs.
+2 L'émolument est réduit à 20 francs s'il s'agit d'un changement d'adresse ou de qualités.
 Art. 7 Agents d’affaires
 1 Les agents d'affaires dûment autorisés qui désirent user de la faculté que leur donne l'article 9 de la loi doivent en informer préalablement et par écrit le département. (12)
 2 Ils figurent sur le tableau officiel des agents en fonds de commerce dressé par le département et sont soumis, en tant qu'agents intermédiaires, à toutes les prescriptions applicables à
@@ -82,7 +82,7 @@ Art. 16 Carte de légitimation des agents de renseignements
 s’adressent dans l’exercice de leur profession.
 2 Cette carte, qui est munie d’une photographie du type passeport, indique la profession du titulaire (agent de renseignements commerciaux, détective privé ou employé). Elle ne doit
 contenir aucune expression qui puisse laisser supposer qu’il appartient à la police. Les termes de « police » ou de « policier » sont interdits.
-3 La carte de légitimation est délivrée par le département contre un émolument de 100 F (60 F pour un duplicata). (12)
+3 La carte de légitimation est délivrée par le département contre un émolument de 100 francs (60 francs pour un duplicata). (12)
 4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au département. (12)
 Art. 17 Personnel de l’agent de renseignements (16)
 Les agents de renseignements ont l’obligation de communiquer au département (11) l’état civil complet des personnes qu’ils emploient, ainsi que tout changement survenu dans leur
@@ -171,12 +171,14 @@ Entrée en vigueur
 11.11.2013
 15.05.2014
 16.12.2015
+04.09.2018
 
 01.01.2011
 03.09.2012
 11.11.2013
 15.05.2014
 19.12.2015
+04.09.2018
 
 Modifications :
 1. d.t. : 26 devenu sans objet
@@ -203,3 +205,4 @@ n.t. : 1
 19. n.t. : rectification selon 7C/1, B 2 05 (2/1d)
 20. n.t. : rectification selon 7C/1, B 2 05 (1)
 21. n.t. : 19
+22. n.t. : rectification selon 7C/1, B 2 05 (1)
