@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53"
 title: "Loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170692/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30973"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Les aides instituées par la présente loi sont cumulables avec les aides prévu
 encourageant la construction et l’accession à la propriété de logements, du 4 octobre 1974, ainsi qu’avec toute aide que l’Etat ou la Confédération octroie dans le but de favoriser
 l’accès à la propriété.
 Art. 4 Autorité compétente
-L’autorité compétente pour l’application de la présente loi est le département de l’aménagement, du logement et de l’énergie (3) (ci-après : département).
+L’autorité compétente pour l’application de la présente loi est le département du territoire (4) (ci-après : département).
 
 Chapitre II Conditions relatives aux logements
 Art. 5 Conditions
@@ -87,7 +87,7 @@ Les créances de l’Etat découlant de la présente loi sont au bénéfice de g
 énumérés à l’article 7.
 Art. 12 Engagements de l’Etat
 Lorsque les conditions de l’octroi de l’aide de l’Etat fondée sur la présente loi sont remplies, le requérant est en droit de l’obtenir, à concurrence d’un montant total annuel de montants
-cautionnés de 40 000 000 F et d’avances de 3 000 000 F.
+cautionnés de 40 000 000 de francs et d’avances de 3 000 000 de francs.
 Art. 13 Règlement d’application
 Le Conseil d’Etat édicte le règlement d’application de la présente loi.
 Art. 14 Entrée en vigueur
@@ -112,12 +112,15 @@ Entrée en vigueur
 28.02.2006
 03.09.2012
 15.05.2014
+04.09.2018
 
 28.02.2006
 03.09.2012
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : rectification selon 7C/1, B 2 05 (4)
 3. n.t. : rectification selon 7C/1, B 2 05 (4)
+4. n.t. : rectification selon 7C/1, B 2 05 (4)
