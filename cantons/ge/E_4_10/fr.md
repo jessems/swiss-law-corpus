@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/170229/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -170,14 +170,14 @@ impose à l’autorité désignée d’obtenir l’approbation de l’entité ad
 Art. 5A (10) Devoir d’information
 Coopération
 
-1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité et de l’économie et la direction de l’établissement d’exécution de la
-peine ou de la mesure, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives.
+1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité (13) et la direction de l’établissement d’exécution de la peine ou de
+la mesure, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives.
 Etat de nécessité
 
-2 Les médecins, les psychologues et tout autre intervenant thérapeutique informent sans délai le département de la sécurité et de l’économie ou la direction de l’établissement
-d’exécution de la peine ou de la mesure de tout fait dont ils ont connaissance et qui serait de nature à faire craindre pour la sécurité de la personne détenue, celle de l’établissement, du
-personnel, des intervenants et des codétenus ou celle de la collectivité, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts
-sauvegardés par une telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP).
+2 Les médecins, les psychologues et tout autre intervenant thérapeutique informent sans délai le département de la sécurité (13) ou la direction de l’établissement d’exécution de la
+peine ou de la mesure de tout fait dont ils ont connaissance et qui serait de nature à faire craindre pour la sécurité de la personne détenue, celle de l’établissement, du personnel, des
+intervenants et des codétenus ou celle de la collectivité, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts sauvegardés par une
+telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP).
 Evaluation de la dangerosité
 
 3 Les médecins, les psychologues et tout autre intervenant thérapeutique peuvent communiquer aux autorités compétentes, au sens des articles 3 et 5 de la présente loi ou à tout
@@ -753,7 +753,9 @@ n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g,
 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
 a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2;
 a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
+
 12. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3)
+13. n.t. : rectification selon 7C/1, B 2 05 (5A/1, 5A/2)
 
 27.05.2011 27.09.2011
 
@@ -770,3 +772,4 @@ a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 
 01.01.2018
 15.04.2017 15.04.2017
+04.09.2018 04.09.2018
