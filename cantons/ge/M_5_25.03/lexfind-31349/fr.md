@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 25.03"
 title: "Règlement sur l'organisation des directions générales chargées de l'agriculture, de la nature et de l'eau"
 lang: "fr"
-version: "2016-05-15"
-source: "https://www.lexfind.ch/tolv/174643/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31349"
 format: "pdf"
 ---
@@ -36,8 +36,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Compétences
-1 Les directions générales chargées de l'agriculture et de la nature, ainsi que de l'eau, sont rattachées au département de l'environnement, des transports et de l'agriculture (ci-après :
-département).
+1 Les directions générales chargées de l'agriculture et de la nature, ainsi que de l'eau, sont rattachées au département du territoire (1) (ci-après : département).
 Direction générale de l’agriculture et de la nature
 
 2 La direction générale de l'agriculture et de la nature constitue l'autorité compétente pour l'exécution, sur le territoire du canton de Genève, de la législation fédérale et des dispositions
@@ -104,7 +103,6 @@ g) à l'ordonnance fédérale sur les réserves d’oiseaux d’eau et de migrat
 h) à la loi fédérale sur la pêche, du 21 juin 1991, et à son ordonnance, du 24 novembre 1993;
 i) au concordat sur la pêche dans le lac Léman, du 7 octobre 1999;
 j) à l'accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le lac Léman, du 20 novembre 1980,
-
 qui parviennent à leur connaissance dans l'exercice de leurs compétences matérielles.
 
 Section 2 Agents techniques chargés de fonctions de police
@@ -189,8 +187,11 @@ Entrée en vigueur
 01.05.2018
 
 25.04.2018
+04.09.2018
 
 15.05.2016
+04.09.2018
 
 Modification et commentaire :
 a. ad 14/3, 14/4 : (autre date d’entrée en vigueur)
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
