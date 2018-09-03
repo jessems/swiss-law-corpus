@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/173261/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -61,16 +61,16 @@ Chapitre II Organisation administrative
 Art. 5 (5) Missions
 Missions générales
 
-1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l’ensemble des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur
-et à l’extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur le plan économique et touristique, pour ce
-dernier point, en concertation avec la fondation Genève Tourisme & Congrès. Il tient compte des impératifs liés au développement durable.(9)
+1 Le Conseil d’Etat confie au département présidentiel (12) la mise en œuvre de l’ensemble des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à
+l’extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur le plan économique et touristique, pour ce dernier
+point, en concertation avec la fondation Genève Tourisme & Congrès. Il tient compte des impératifs liés au développement durable. (9)
 2 Ces missions générales sont notamment :
 de favoriser la création de nouvelles entreprises dans le canton;
 de faciliter le développement des entreprises qui y sont installées;
 d’inciter les entreprises extérieures à s'y implanter.
 Missions particulières
 
-3 Le département chargé de l’économie a notamment pour missions particulières :
+3 Le département présidentiel (12) a notamment pour missions particulières :
 a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
 b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
 c) d'informer les entreprises sur les aides existantes, de procéder à une première analyse de leur dossier, de les diriger vers les organismes d'aide compétents, d’y favoriser le
@@ -93,14 +93,14 @@ Composition
 2 Le conseil se compose de 15 membres désignés par le Conseil d’Etat. (8)Il compte :
 a) 4 représentants des partenaires sociaux dont un de l’Union des associations patronales genevoises (UAPG), un de la Chambre de commerce et d’industrie de Genève et deux
 de la Communauté genevoise d’action syndicale (CGAS);
-b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
+b) 4 représentants issus de l’Université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
 3 Le directeur de la direction générale du développement économique, de la recherche et de l’innovation (11) et les représentants des divers départements intéressés assistent aux
 séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde.(8)
 Périodicité
 
-4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de la sécurité et de l’économie (10) ou du
-suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.(8)
+4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département présidentiel (12) ou du suppléant qu’il désigne. 5
+membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.(8)
 Art. 7 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l’évolution globale de l’économie du canton;
@@ -145,7 +145,7 @@ Art. 17 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 18(5) Dispositions transitoires
 La participation financière à l'Office genevois de cautionnement mutuel pour commerçants et artisans (OGCM) est remplacée par une participation financière de montant identique, soit
-1 500 000 F, à la Coopérative romande de cautionnement – PME (CRC-PME).
+1 500 000 francs, à la Coopérative romande de cautionnement – PME (CRC-PME).
 
 RSG
 
@@ -186,10 +186,12 @@ Entrée en vigueur
 29.06.2012
 15.05.2014
 01.01.2017
+04.09.2018
 
 01.01.2013
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 9
@@ -206,3 +208,4 @@ a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 9. n.t. : 5/1
 10. n.t. : rectification selon 7C/1, B 2 05 (6/4)
 11. n.t. : rectification selon 7C/1, B 2 05 (6/3)
+12. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/3, 6/4)
