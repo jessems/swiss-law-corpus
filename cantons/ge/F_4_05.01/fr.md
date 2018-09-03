@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2018-05-30"
-source: "https://www.lexfind.ch/tolv/174599/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -26,16 +26,14 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1(19) Compétences
-1 Le département de l’aménagement, du logement et de l’énergie(27) et le département de la sécurité et de
+1 Le département du territoire(33) et le département de la sécurité(33) sont chargés de l’application de la loi et du présent
+règlement. Ils agissent en qualité d’autorité de surveillance.
+Département du territoire(33)
+2 Le département du territoire(33) est chargé de la prévention des sinistres (chapitre II).
 
-l’économie(27) sont chargés de l’application de la loi et du présent règlement. Ils agissent en qualité d’autorité de
-surveillance.
-Département de l’aménagement, du logement et de l’énergie(27)
-2 Le département de l’aménagement, du logement et de l’énergie(27) est chargé de la prévention des sinistres (chapitre II).
 3 Il délègue tout ou partie de cette compétence à la direction de l’inspectorat de la construction(30).
-
-Département de la sécurité et de l’économie(27)
-4 Le département de la sécurité et de l’économie(27) est chargé de la défense contre les sinistres (chapitres III à V).
+Département de la sécurité(33)
+4 Le département de la sécurité(33) est chargé de la défense contre les sinistres (chapitres III à V).
 
 5 Il délègue tout ou partie de cette compétence à l’office cantonal de la protection de la population et des affaires
 militaires(24) (ci-après : l’office cantonal(24)).
@@ -62,10 +60,9 @@ Art. 4 Définition
 Par prévention, en entend toutes mesures propres à assurer la protection des personnes et des biens, à éviter un dommage
 et à limiter l’extension d’un sinistre.
 Art. 5 Entreprises et exploitations et ouvrages présentant des risques spéciaux
-1 Le département de l’aménagement, du logement et de l’énergie(27) détermine les entreprises et exploitations publiques
+1 Le département du territoire(33) détermine les entreprises et exploitations publiques ou privées importantes ainsi que les
 
-ou privées importantes ainsi que les ouvrages particuliers présentant des risques spéciaux en matière de défense contre
-l’incendie (ci-après : entreprises).
+ouvrages particuliers présentant des risques spéciaux en matière de défense contre l’incendie (ci-après : entreprises).
 2 Sont réputés présenter des risques spéciaux en matière de défense contre l’incendie, notamment :
 
 a) les bâtiments administratifs, commerciaux et industriels d’une certaine importance;
@@ -76,15 +73,15 @@ e) les écoles et établissements similaires;
 f) les établissements hospitaliers et assimilés;
 g) les salles de spectacle ou de réunion, cabarets, dancings, théâtres, cinémas, les magasins, les expositions, les
 hôtels, les cafés-restaurants, auberges et autres établissements pouvant accueillir du public.
-3 Le département de l’aménagement, du logement et de l’énergie(27) définit, à l’intention des propriétaires et utilisateurs,
-les mesures de protection incendie applicables, conformément aux directives du présent règlement, ainsi qu’à la norme et
-aux directives de l’Association des établissements cantonaux d’assurance incendie (AEAI); cas échéant, il dénonce aux
-départements concernés les carences constatées.(5)
+3 Le département du territoire(33) définit, à l’intention des propriétaires et utilisateurs, les mesures de protection incendie
+applicables, conformément aux directives du présent règlement, ainsi qu’à la norme et aux directives de l’Association des
+établissements cantonaux d’assurance incendie (AEAI); cas échéant, il dénonce aux départements concernés les carences
+constatées.(5)
 Art. 5A(8) Evacuation
 En vue de faciliter l’évacuation d’une salle de cinéma, l’exploitant doit inviter le public, par moyen audiovisuel ou système
 équivalent, à observer l’emplacement des sorties de secours et à les utiliser en fin de spectacle.
-
 Art. 6 Contrôle
+
 1 Le contrôle et la surveillance des mesures de prévention et de sécurité incendie dans les entreprises incombent à la
 direction de l’inspectorat de la construction(30).
 2 Celle-ci peut contrôler en tout temps le respect des mesures prescrites.
@@ -95,13 +92,12 @@ de contrôler ou de surveiller.
 tâche.
 
 Art. 7(15) Frais et émoluments
-
 Le tarif des interventions de l’office cantonal(24) et de la direction de l’inspectorat de la construction(30) est fixé par le
 Conseil d'Etat.
 Art. 8 Délégation aux communes
-1 Le département de l’aménagement, du logement et de l’énergie(27) peut déléguer aux communes le contrôle de l’état de
+1 Le département du territoire(33) peut déléguer aux communes le contrôle de l’état de sécurité incendie d’entreprises de
 
-sécurité incendie d’entreprises de moyenne ou petite importance.
+moyenne ou petite importance.
 2 Cas échéant, elles mettent à disposition du personnel qualifié pour assurer la prévention incendie dans des salles recevant
 du public.
 3 Le service de garde de préservation nécessaire est assuré, en principe, par le corps de sapeurs-pompiers (ci-après :
@@ -113,25 +109,22 @@ Art. 9 Entretien
 
 2 Le propriétaire ou l’exploitant est responsable du bon état d’entretien des installations; il s’en assure, notamment, par des
 contrats passés, en principe, avec les fournisseurs.
-3 Le département de l’aménagement, du logement et de l’énergie(27) peut exiger du propriétaire ou de l’exploitant le
+3 Le département du territoire(33) peut exiger du propriétaire ou de l’exploitant le remplacement d’une installation ou d’un
 
-remplacement d’une installation ou d’un équipement si son état le justifie.
+équipement si son état le justifie.
 
 Art. 10 Adaptation
 Le propriétaire ou l’exploitant, lors de tout changement d’affectation de locaux, adapte les installations à la nouvelle
 situation.
 Art. 11 Mise en conformité
+Le département du territoire(33), d’entente avec les autres départements concernés, peut demander des mesures
 
-Le département de l’aménagement, du logement et de l’énergie(27), d’entente avec les autres départements concernés,
-peut demander des mesures complémentaires de sécurité incendie dans les établissements existants, quelle que soit la date
-de leur construction.
+complémentaires de sécurité incendie dans les établissements existants, quelle que soit la date de leur construction.
 
 Chapitre III(19) Défense contre les sinistres
 Section 1(19) Service de défense interne des entreprises
 Art. 12 Champ d’application
-1 L’entreprise peut être astreinte par le département de la sécurité et de l’économie(27) à créer un service de défense
-interne.
-
+1 L’entreprise peut être astreinte par le département de la sécurité(33) à créer un service de défense interne.
 Entreprises soumises aux dispositions relatives à la protection civile
 
 2 Il en va de même, dès le 1 er janvier 1995, pour les entreprises ou exploitations jusqu’alors astreintes à mettre sur pied un
@@ -165,19 +158,17 @@ Art. 16 Equipement et matériel
 temps en parfait état de fonctionnement.(15)
 
 Section 2(19) Corps de sapeurs-pompiers volontaires non permanents
-
 Art. 17 Recrutement
 1 Les communes sont chargées du recrutement.
 
 2 L’engagement dans les corps volontaires doit avoir lieu avant 35 ans révolus, exceptionnellement avant 40 ans révolus.
+
 3 Les membres du corps doivent être domiciliés dans la commune ou, exceptionnellement, à proximité; dans ce cas,
 l’accord du chef de corps du lieu de domicile est requis.
 4 Les officiers doivent, dans la mesure du possible, être domiciliés sur le territoire communal.
 
 Art. 18 Effectif
-1 L’effectif de chaque corps est fixé par le département de la sécurité et de l’économie(27), après consultation de la
-
-commune.
+1 L’effectif de chaque corps est fixé par le département de la sécurité(33), après consultation de la commune.
 2 Il comprend, au minimum :
 
 a) un chef de corps, son remplaçant et un ou plusieurs officiers;
@@ -185,14 +176,14 @@ b) un sergent-major et un fourrier;
 c) des sergents, caporaux, appointés et sapeurs.
 3 L'organigramme de chaque corps est soumis à l’office cantonal(24).
 Art. 19 Nomination des officiers(28)
-1 Les nominations et promotions d’officiers sont proposées au département de la sécurité et de l’économie(27) par le
-maire ou le Conseil administratif, conformément à l’article 8 de la loi.
+1 Les nominations et promotions d’officiers sont proposées au département de la sécurité(33) par le maire ou le Conseil
+
+administratif, conformément à l’article 8 de la loi.
 2 Elles interviennent, en principe, le 1er janvier ou le 1er juillet de chaque année.
 
 Art. 20(28) Nomination des instructeurs
-1 Les nominations à la fonction d’instructeur sont proposées au département de la sécurité et de l’économie par l’office
+1 Les nominations à la fonction d’instructeur sont proposées au département de la sécurité(33) par l’office cantonal.
 
-cantonal.
 2 La Fédération des corps de sapeurs-pompiers (ci-après : la fédération) peut proposer des candidatures à l’office cantonal.
 Art. 21 Dossiers de candidature
 La proposition de nomination pour les officiers et les instructeurs comprend :
@@ -234,9 +225,8 @@ que les qualifications le permettent. L’adjudant fonctionne en qualité de por
 Officier
 
 7 Les officiers doivent avoir subi avec succès un examen devant une commission composée de l’inspecteur cantonal du
-
-service du feu ou de son remplaçant et d’un officier, chef de corps du comité de la fédération; le département de la sécurité
-et de l’économie(27) fixe les conditions auxquelles les candidats doivent satisfaire pour pouvoir être promus officiers.(12)
+service du feu ou de son remplaçant et d’un officier, chef de corps du comité de la fédération; le département de la
+sécurité(33) fixe les conditions auxquelles les candidats doivent satisfaire pour pouvoir être promus officiers.(12)
 Premier-lieutenant
 
 8 La promotion au grade de premier-lieutenant intervient après 5 ans de service à titre de lieutenant, pour autant que les
@@ -248,23 +238,19 @@ de premier-lieutenant.(4)
 
 Dérogation
 
-10 Le département de la sécurité et de l’économie(27) peut accorder une dérogation, sur demande du maire ou du Conseil
-administratif.(4)
-
+10 Le département de la sécurité(33) peut accorder une dérogation, sur demande du maire ou du Conseil administratif.(4)
 Art. 24A(28) Conditions de promotion et de nomination des instructeurs
 1 Pour être nommé instructeur, le candidat doit avoir accompli la formation de base pour instructeur dispensée par l’office
-
-cantonal ou être issu de l’Ecole suisse d’instructeur sapeur-pompier; le département de la sécurité et de l’économie fixe les
-
-conditions auxquelles doivent satisfaire les candidats pour entrer dans le cursus de formation.
+cantonal ou être issu de l’Ecole suisse d’instructeur sapeur-pompier; le département de la sécurité(33) fixe les conditions
+auxquelles doivent satisfaire les candidats pour entrer dans le cursus de formation.
 2 Les instructeurs portent les grades de lieutenant, premier-lieutenant ou capitaine.
-
-3 Le département de la sécurité et de l’économie définit les grades portés en fonction des formations accomplies.
+3 Le département de la sécurité(33) définit les grades portés en fonction des formations accomplies.
 Art. 25 Décision du Conseil d’Etat
 
-Le Conseil d’Etat décide, sur proposition du département de la sécurité et de l’économie(27), des grades correspondant à la
-fonction d’inspecteur cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef du service d’incendie et de
-secours; le grade tient compte des effectifs.
+Le Conseil d’Etat décide, sur proposition du département de la sécurité(33), des grades correspondant à la fonction
+d’inspecteur cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef du service d’incendie et de secours; le
+
+grade tient compte des effectifs.
 Art. 26 Absences
 1 Toute absence à un exercice doit faire l’objet d’une excuse écrite auprès du chef de corps avec motif à l’appui.
 
@@ -280,8 +266,8 @@ motif justificatif, adressée par écrit au chef de corps.
 3 Tout congé excédant 3 mois d’une année civile entraîne la suppression d’une année de service.
 Art. 28(28) Démissions
 1 Les démissions de sapeurs-pompiers doivent être adressées par écrit au chef de corps qui les transmet, dûment visées, au
-maire ou au Conseil administratif qui, pour les officiers, les fera suivre au département de la sécurité et de l’économie.
-2 Les démissions d’instructeurs doivent être adressées par écrit au département de la sécurité et de l’économie.
+maire ou au Conseil administratif qui, pour les officiers, les fera suivre au département de la sécurité(33).
+2 Les démissions d’instructeurs doivent être adressées par écrit au département de la sécurité(33).
 
 3 En cas de démission, exclusion ou décès, l’équipement reçu doit être restitué au corps, ou à l’office cantonal pour les
 instructeurs.
@@ -312,7 +298,7 @@ Art. 30A(19) Cartes de légitimation
 cantonal(24), pour annulation, dans le mois qui suit notamment toute démission, exclusion ou tout changement de
 compagnie.
 3 L’office cantonal(24) édicte des directives relatives à l’établissement des cartes de légitimation, après approbation du
-département de la sécurité et de l’économie(27).
+département de la sécurité(33).
 
 Art. 31 Cours, exercices et rapports
 1 Le chef de corps fixe, chaque année, le nombre et la durée des exercices, en fonction de l’importance du corps mais au
@@ -320,6 +306,7 @@ moins 4 exercices de 2 heures au minimum, dont un sous forme d’alarme.
 2 La convocation doit être adressée par écrit 15 jours à l’avance, au minimum.
 
 3 La planification des exercices de l'année, avec les dates et les heures, doit être adressée à l’office cantonal(24) au plus
+
 tard le 15 février.(15)
 4 Un rapport d’état-major est organisé régulièrement par le chef de corps.
 
@@ -327,30 +314,29 @@ Art. 32 Inspection des services de défense
 1 Les services de défense sont inspectés périodiquement par l’inspecteur cantonal ou son remplaçant qui fixe la fréquence
 des contrôles.
 2 La date est arrêtée par l’office cantonal(24) après consultation du chef de corps.(15)
-
 Art. 33 Règlement communal
-Chaque commune peut établir un règlement de détail du corps qui est approuvé par le département de la sécurité et de
-l’économie(27).
+
+Chaque commune peut établir un règlement de détail du corps qui est approuvé par le département de la sécurité(33).
 
 Chapitre IV Matériel et équipement
 Art. 34 Commission de l’équipement et du matériel
-
-Le département de la sécurité et de l’économie(27) nomme une commission de l’équipement et du matériel chargée
-d’établir des normes uniformes pour les équipements, le matériel et les véhicules ainsi que pour les achats centralisés.
+Le département de la sécurité(33) nomme une commission de l’équipement et du matériel chargée d’établir des normes
+uniformes pour les équipements, le matériel et les véhicules ainsi que pour les achats centralisés.
 Art. 35 Composition
 1 La commission de l’équipement et du matériel est composée :
 
 a) de 2 représentants de l’office cantonal(24);
 b) de 3 représentants de la fédération;
 c) du chef du service d’incendie et de secours ou de son remplaçant.
+
 2 Elle est présidée par l'un des représentants de l’office cantonal(24); ce dernier assure le secrétariat.(15)
 Art. 36 Acquisitions
 La procédure pour les achats centralisés d’équipement, de matériel et de véhicules est fixée comme suit :
 a) l’office cantonal(24) soumet à la commission de l'équipement et du matériel des propositions d'acquisition pour
 préavis;(15)
 
-b) le département de la sécurité et de l’économie(27) propose aux communes la liste des acquisitions centralisées
-possibles ainsi que les conditions d’achat;
+b) le département de la sécurité(33) propose aux communes la liste des acquisitions centralisées possibles ainsi que
+les conditions d’achat;
 c) l’office cantonal(24) est responsable de l'organisation de ces acquisitions et en contrôle l'utilisation.(15)
 Art. 37 Locaux
 1 Les locaux mis à disposition du corps doivent être affectés exclusivement à ses besoins propres et facilement accessibles
@@ -373,7 +359,7 @@ Art. 39 Nouvelles constructions
 l'incendie.(15)
 2 Il communique sa décision à la commune.
 
-3 Celle-ci peut recourir dans un délai de 30 jours auprès du département de la sécurité et de l’économie(27) qui tranche.
+3 Celle-ci peut recourir dans un délai de 30 jours auprès du département de la sécurité(33) qui tranche.
 Art. 40 Nouveaux aménagements
 Lors de nouvelles poses ou de réparations importantes sur des conduites d’eau, celles-ci sont adaptées afin d’assurer la
 quantité d’eau nécessaire à la lutte contre l’incendie.
@@ -410,7 +396,6 @@ bâtiments, sans avoir droit à une indemnité.
 
 Chapitre VI(22) Intervention
 Art. 45(22) Répartition des interventions
-
 1 L’office cantonal(24) détermine la répartition des interventions entre les services de défense, selon qu'ils interviennent
 
 seuls ou de manière mixte.
@@ -424,22 +409,22 @@ Art. 46(22) Facturation
 1 Les catégories d'intervention des services de défense qui, à teneur de l'article 14B de la loi, peuvent donner lieu à une
 
 participation financière à la charge de leur bénéficiaire, ainsi que leurs tarifs, sont fixés comme suit :
-a) le dépannage d’ascenseurs ou l’ouverture de portes : de 100 F à 2 000 F;
-b) la récupération d’insectes ou d’autres animaux : de 100 F à 1 000 F;
-c) la récupération d’objets : de 100 F à 500 F;
-d) le levage et le treuillage : de 400 F à 2 000 F;
-e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de 200 F à
-5 000 F;
-f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 F à 2 000 F;
-g) le déclenchement erroné d’alarme automatique : de 500 F à 2 000 F.
+a) le dépannage d’ascenseurs ou l’ouverture de portes : de 100 francs à 2 000 francs;
+b) la récupération d’insectes ou d’autres animaux : de 100 francs à 1 000 francs;
+c) la récupération d’objets : de 100 francs à 500 francs;
+d) le levage et le treuillage : de 400 francs à 2 000 francs;
+e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de 200 francs à
+5 000 francs;
+f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 francs à
+2 000 francs;
+g) le déclenchement erroné d’alarme automatique : de 500 francs à 2 000 francs.
 2 La facturation tient compte du matériel et du personnel engagés, ainsi que du temps consacré à l'intervention.
 3 La facturation est établie par la commune dont dépend le service de défense qui est intervenu.
 
 Chapitre VII(16) Directives techniques
 Art. 47(22) Etablissement des directives techniques(22)
 
-Le département de la sécurité et de l’économie(27) établit les directives techniques nécessaires à l’application du présent
-règlement.
+Le département de la sécurité(33) établit les directives techniques nécessaires à l’application du présent règlement.
 
 Chapitre VIII(16) Dispositions finales et transitoires
 Art. 48(22) Clause abrogatoire
@@ -485,15 +470,14 @@ de la construction(30) avant leur impression.(17)
 1.6. Consigne « réception »
 Cette consigne est destinée aux collaborateurs qui occupent ce poste, en permanence ou non. Elle indique comment :
 – l’alarme est annoncée depuis les chambres, couloirs ou autres locaux (téléphone, etc.);
-
 – l’alarme est transmise aux sapeurs-pompiers :
-
 par bouton-poussoir d’alarme directe et par appel téléphonique No 118;
 – le personnel de sécurité est alerté;
 
 – l’évacuation du personnel ou le transfert des patients sont ordonnés et réalisés (directives nos 2 et 4).
 1.7. Consigne « personnel »
 Cette consigne indique au personnel :
+
 – où il doit se rendre, le cas échéant, pour recevoir des ordres ou des instructions;
 – où se trouvent les moyens de lutte contre le feu (extincteurs, postes incendie, etc.);
 – de quelle façon il doit informer les clients ou les visiteurs de l’ordre d’évacuation et les diriger vers les issues;
@@ -1045,7 +1029,7 @@ Les expositions, kermesses et manifestations similaires publiques ou privées pr
 bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
 – loi fédérale sur le commerce itinérant, du 23 mars 2001, et l'ordonnance fédérale sur le commerce itinérant, du 4
 septembre 2002;
-– lois et règlements d’application du département de la sécurité et de l’économie(27);
+– lois et règlements d’application du département de la sécurité(33);
 
 – prescriptions de la Ville de Genève et des communes en ce qui concerne l’empiètement sur le domaine public;
 – loi sur les constructions et les installations diverses, du 14 avril 1988;
@@ -1057,11 +1041,11 @@ pyrotechniques), du 25 novembre 1987;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
 du 25 juillet 1990;
 – directives de l’office cantonal de la protection de la population et des affaires militaires(24);
+
 – prescriptions fédérales et cantonales sur les installations électriques;
 – prescriptions fédérales et cantonales sur l’emploi de matériaux de décoration;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
-
 6.2. Responsabilité des organisateurs
 Les organisateurs de manifestations sont responsables de l’application de ces diverses réglementations.
 Ils doivent exécuter les mesures demandées par les services officiels compétents.
@@ -1528,3 +1512,11 @@ n.t. : 1.10, 1.11, 1.12, 1.13, 1.14 de la directive N° 1
 23.05.2018
 
 30.05.2018
+
+33. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2 (sous-note), 1/2, 1/4 (sous-note), 1/4,
+5/1, 5/3, 8/1, 9/3, 11, 12/1, 18/1, 19/1, 20/1, 24/7, 24/10, 24A/1, 24A/3, 25, 28/1, 28/2,
+30A/3, 33, 34, 36/b, 39/3, 47, directive 6.1)
+
+04.09.2018
+
+04.09.2018
