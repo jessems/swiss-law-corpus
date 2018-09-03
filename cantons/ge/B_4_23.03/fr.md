@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 23.03"
 title: "Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication"
 lang: "fr"
-version: "2018-05-23"
-source: "https://www.lexfind.ch/tolv/179942/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31883"
 format: "pdf"
 ---
@@ -30,11 +30,12 @@ de la sécurité de l’information.
 Art. 2 Champ d’application
 1 Le présent règlement s’applique à tous les offices, directions et services des départements et de la chancellerie d’Etat, tels que définis par le règlement sur l’organisation de
 l’administration cantonale, du 11 décembre 2013(2), à l’exception des organismes placés sous la surveillance des départements.
-2 Le cas échéant, sont réglées par des conventions spéciales les relations entre la direction générale des systèmes d’information (ci-après : la direction générale) et :
+2 Le cas échéant, sont réglées par des conventions spéciales les relations entre la direction générale des systèmes d’information et du numérique (4) (ci-après : la direction générale)
+et :
 a) le pouvoir judiciaire;
 b) le Grand Conseil.
-3 La relation entre la direction générale et le département de l’instruction publique, de la culture et du sport, pour la part consacrée aux systèmes d’information et de communication
-pédagogiques, est également réglée par une convention spéciale.
+3 La relation entre la direction générale et le département de l’instruction publique, de la formation et de la jeunesse (4), pour la part consacrée aux systèmes d’information et de
+communication pédagogiques, est également réglée par une convention spéciale.
 4 Toute personne s’intégrant dans un rapport de hiérarchie avec l’Etat et accédant aux systèmes d’information et de communication de l’administration cantonale doit se soumettre aux
 principes et dispositions du présent règlement, en particulier en matière de sécurité de l’information.
 Art. 3 Définitions
@@ -86,7 +87,7 @@ b) approuve :
 c) détermine les moyens – financiers et en ressources humaines – qu’il entend consacrer aux investissements et au fonctionnement des systèmes d’information et de
 communication de l’administration cantonale.
 
-Section 2 Direction générale des systèmes d’information
+Section 2 Direction générale des systèmes d’information et du numérique (4)
 Art. 5 Mission générale
 La direction générale a pour mission de développer, d’entretenir, d’exploiter et de faire évoluer – avec les départements et offices bénéficiaires – les systèmes d’information et de
 communication de l’administration cantonale, en adéquation avec les objectifs de politiques publiques du Conseil d’Etat et en conformité avec les dispositions légales.
@@ -102,8 +103,8 @@ d) d’élaborer et de piloter le système de contrôle interne :
 2° de la sécurité de l’information, en identifiant et en évaluant les risques;
 e) d’élaborer les règlements et directives en matière de systèmes d’information et de communication, en particulier dans le domaine de la sécurité de l’information;
 f) de préaviser tout projet de loi ou de règlement ayant des conséquences sur les systèmes d’information et de communication;
-g) de conduire les projets relatifs aux systèmes d’information et de communication, et d’en gérer le portefeuille;
 
+g) de conduire les projets relatifs aux systèmes d’information et de communication, et d’en gérer le portefeuille;
 h) de l’élaboration, puis du suivi des plans directeurs; (3)
 i) d’assurer le bon fonctionnement, le cycle de vie technique, la cohérence, l’efficience, la compatibilité et l’interopérabilité des systèmes d’information et de communication;
 j) d’inventorier les actifs de l’administration cantonale dans le domaine des systèmes d’information et de communication;
@@ -199,8 +200,8 @@ e) de communiquer à la direction générale :
 une intervention de la direction générale,
 2° les problèmes majeurs ou récurrents rencontrés par les différents offices de son département;
 f) de conseiller et d’aider les différents offices de son département dans les activités décrites à l’article 10, en particulier, pour l'expression des besoins et l'accompagnement aux
-changements;
 
+changements;
 g) de porter les intérêts du département au collège spécialisé, en référence aux articles 20 et suivants;
 h) de promouvoir et de mettre en application au sein de son département les recommandations du collège spécialisé.
 Art. 12 Responsable départemental de la sécurité de l’information
@@ -292,8 +293,8 @@ b) dispose toutefois d’un droit de veto lorsqu’une décision :
 1° ne peut pas être concrétisée, faute de ressources financières ou humaines en suffisance, ou
 2° si le risque est objectivement jugé comme trop important.
 5 La commission a toute latitude pour convier des représentants des offices, des directions départementales, du collège spécialisé, du comité et de la direction générale pour fournir
-toute information nécessaire à l’avancement de ses travaux et à la prise de décisions.(3)
 
+toute information nécessaire à l’avancement de ses travaux et à la prise de décisions.(3)
 6 Les décisions font l’objet d’un procès-verbal communiqué au conseiller d’Etat chargé des systèmes d’information et de communication.
 Art. 19(3)
 
@@ -316,10 +317,10 @@ Art. 21 Composition
 1 Le collège spécialisé est composé :
 a) pour chaque département, du responsable de la direction départementale; (3)
 b) d’un représentant pour chacun des pouvoirs spécifiés à l’article 2, alinéa 2, si la convention spéciale le prévoit;
-c) d’un représentant de la direction générale, désigné par le directeur général des systèmes d’information;
+c) d’un représentant de la direction générale, désigné par le directeur général des systèmes d’information et du numérique (4);
 d) du directeur général adjoint de la direction générale;
-e) du directeur général des systèmes d’information.
-2 Le collège spécialisé est présidé par le directeur général des systèmes d’information; il est remplacé par le directeur général adjoint de la direction générale.
+e) du directeur général des systèmes d’information et du numérique (4).
+2 Le collège spécialisé est présidé par le directeur général des systèmes d’information et du numérique (4); il est remplacé par le directeur général adjoint de la direction générale.
 3 Un membre absent peut se faire remplacer par un autre représentant de son organisation.
 4 Sont systématiquement invités aux séances du collège spécialisé, mais s’abstiennent lors des prises de décision :
 a) les directeurs des Archives d’Etat de Genève et de l'office cantonal de la statistique;
@@ -380,6 +381,7 @@ a) la concrétisation des besoins :
 2° relatifs aux services de soutien,
 3° dont le coût est en dessous d’une valeur-seuil précisée dans la directive validée par la commission, sur proposition du directeur général des systèmes d’information;
 b) la maintenance des systèmes d’information et de communication. (3)
+
 4 Dans tous les cas, la direction générale prend sans délai les mesures adéquates pour remédier aux urgences avérées (catastrophe naturelle, incendie, dégâts d’eau, faille de sécurité
 majeure, etc.) et informe immédiatement le conseiller d’Etat chargé des systèmes d’information et de communication.
 
@@ -481,9 +483,14 @@ Entrée en vigueur
 01.09.2014
 23.05.2018
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 8/2, 12/2b 2°
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 3. n. : 3/4k, 10/3;
 n.t. : 6/1h, 10/1e, 11, 12/1, 12/2 phr. 1, 12/2b 2°, 13/4j, 18/5, 20, 21/1a, 28/3b, 32/3b, 33/3;
 a. : 12/3, 12/4, 19, 23, 27, 38, 39
+4. n.t. : rectification selon 7C/1, B 2 05 (2/2, 2/3, section 2 du chap. II (note), 21/1c, 21/1e, 21/2)
