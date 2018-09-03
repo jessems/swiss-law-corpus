@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08.01"
 title: "Règlement d'application de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179550/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31832"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ prise en charge des intérêts;
 b) la procédure de calcul et versement des contributions des communes, respectivement des allocations aux communes prévues par la loi, à l’exception des subventions du
 ressort du Fonds intercommunal institué par l’article 27 de la loi.
 Art. 2 Autorité compétente
-L’autorité d’exécution au sens de l’article 23 de la loi est le département des finances.
+L’autorité d’exécution au sens de l’article 23 de la loi est le département des finances et des ressources humaines (4).
 
 Chapitre II Prise en charge des intérêts des dettes des communes à faible indice de capacité financière
 Art. 3 Principe
@@ -44,8 +44,8 @@ a) sur le 90% des intérêts comptabilisés au titre de l’ensemble des dettes 
 b) à concurrence de la valeur historique du patrimoine administratif, sous déduction des amortissements cumulés.
 2 Le taux de prise en charge est fonction d’une part de l’indice de capacité financière (ICF) de chaque commune et d’autre part de l’écart entre le taux de centime additionnel de la
 commune et le taux de 48 centimes (taux neutre).
-3 Est déterminant l’indice général de capacité financière tel que déterminé par le département des finances, en vertu du règlement concernant le calcul de la capacité financière des
-communes, du 3 avril 1974, pour la deuxième année précédant l’année pour laquelle la prise en charge des intérêts est calculée.
+3 Est déterminant l’indice général de capacité financière tel que déterminé par le département des finances et des ressources humaines (4), en vertu du règlement concernant le calcul
+de la capacité financière des communes, du 3 avril 1974, pour la deuxième année précédant l’année pour laquelle la prise en charge des intérêts est calculée.
 Art. 4 Communes non éligibles à la prise en charge des intérêts
 N’ont pas droit à la prise en charge des intérêts de leurs dettes les communes :
 a) dont l’indice de capacité financière est supérieur à 80;
@@ -62,39 +62,40 @@ Art. 7 Calcul du montant de prise en charge
 Le montant de prise en charge des intérêts pour chaque commune est calculé au moyen de la formule mathématique annexée au présent règlement.
 
 Chapitre III Procédure de calcul et de versement des contributions et allocations
-Art. 8 Informations à fournir par le département de l'instruction publique, de la culture et du sport (1)
-1 Le département de l’instruction publique, de la culture et du sport (1) fournit au département des finances, avant le 28 février de chaque année et pour chaque commune, la liste en sa
-possession des places d’accueil dans les structures d’accueil de la petite enfance, au 31 décembre de l’année précédente.
-2 Sur requête du département des finances, le département de l’instruction publique, de la culture et du sport (1) fournit tout renseignement additionnel en sa possession quant aux
-modalités d’exploitation des places de crèche répertoriées, respectivement effectue les vérifications utiles auprès des structures d’accueil et des structures de coordination.
+Art. 8 Informations à fournir par le département de l'instruction publique, de la formation et de la jeunesse (4)
+1 Le département de l’instruction publique, de la formation et de la jeunesse (4) fournit au département des finances et des ressources humaines (4), avant le 28 février de chaque
+année et pour chaque commune, la liste en sa possession des places d’accueil dans les structures d’accueil de la petite enfance, au 31 décembre de l’année précédente.
+2 Sur requête du département des finances et des ressources humaines (4), le département de l’instruction publique, de la formation et de la jeunesse (4) fournit tout renseignement
+additionnel en sa possession quant aux modalités d’exploitation des places de crèche répertoriées, respectivement effectue les vérifications utiles auprès des structures d’accueil et des
+structures de coordination.
 Art. 9 Informations à fournir par les communes
-Sur la base de la liste dressée par le département de l’instruction publique, de la culture et du sport (1), communiquée par le département des finances, les communes indiquent à ce
-dernier, au plus tard au 30 avril de chaque année :
+Sur la base de la liste dressée par le département de l’instruction publique, de la formation et de la jeunesse (4), communiquée par le département des finances et des ressources
+humaines(4), les communes indiquent à ce dernier, au plus tard au 30 avril de chaque année :
 a) le nombre de places d’accueil pour la petite enfance, au sens de l’article 18, alinéa 1, de la loi, effectivement exploitées au 31 décembre de l’année précédente;
 b) les financements privés à déduire au sens de l’article 18, alinéa 2, de la loi.
 Art. 10 Informations à fournir par le département présidentiel (3)
-Le service chargé de la surveillance des communes communique au département des finances, au plus tard au 20 juin de chaque année et pour chaque commune, le montant du
-patrimoine administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année précédente, ainsi que les revenus de la taxe professionnelle communale (sans les
-dégrèvements) durant la même année.
+Le service chargé de la surveillance des communes communique au département des finances et des ressources humaines (4), au plus tard au 20 juin de chaque année et pour chaque
+commune, le montant du patrimoine administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année précédente, ainsi que les revenus de la taxe professionnelle
+communale (sans les dégrèvements) durant la même année.
 Art. 11 Notification aux communes des montants des contributions et allocations
-1 Au plus tard le 30 juin de chaque année, le département des finances notifie à chaque commune les montants des contributions et allocations calculées en vertu de la loi et du
-présent règlement.
-2 Le département des finances joint à sa notification un tableau récapitulatif des contributions et allocations concernant toutes les communes. Ce tableau mentionne également les
-données utilisées aux fins du calcul des contributions et allocations.
+1 Au plus tard le 30 juin de chaque année, le département des finances et des ressources humaines (4) notifie à chaque commune les montants des contributions et allocations
+calculées en vertu de la loi et du présent règlement.
+2 Le département des finances et des ressources humaines (4) joint à sa notification un tableau récapitulatif des contributions et allocations concernant toutes les communes. Ce tableau
+mentionne également les données utilisées aux fins du calcul des contributions et allocations.
 Art. 12 Communication au Fonds intercommunal
-Simultanément à la notification aux communes selon l’article 11 ci-dessus, le département des finances communique au Fonds intercommunal le montant total des contributions des
-communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la loi.
+Simultanément à la notification aux communes selon l’article 11 ci-dessus, le département des finances et des ressources humaines (4) communique au Fonds intercommunal le
+montant total des contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la loi.
 Art. 13 Versement des allocations aux communes et contributions au Fonds intercommunal
-Le département des finances verse mensuellement les allocations prévues par la loi, autant en faveur des communes que du Fonds intercommunal, dans le cadre du versement des
-acomptes des centimes additionnels selon l’article 300 de la loi générale sur les contributions publiques, du 9 novembre 1887.
+Le département des finances et des ressources humaines (4) verse mensuellement les allocations prévues par la loi, autant en faveur des communes que du Fonds intercommunal,
+dans le cadre du versement des acomptes des centimes additionnels selon l’article 300 de la loi générale sur les contributions publiques, du 9 novembre 1887.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 14 Clause abrogatoire
 Le règlement concernant l'élection de 6 administrateurs du fonds d'équipement communal par les conseillers administratifs, maires et adjoints des communes du canton, du 2 juin 1961,
 est abrogé avec effet au 31 décembre 2009.
+
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-
 Art. 16 Dispositions transitoires
 1 Les dates et délais prévus au chapitre III du présent règlement ne sont pas applicables en 2009. Le département des finances fixe lui-même les délais aux autorités concernées pour
 la communication des informations nécessaires au calcul des contributions et allocations pour 2010.
@@ -147,9 +148,15 @@ développement de l'intercommunalité
 03.09.2012
 15.05.2014
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (8 (note), 8/1, 8/2, 9, 10 (note))
 2. n.t. : rectification selon 7C/1, B 2 05 (10 (note))
 3. n.t. : rectification selon 7C/1, B 2 05
 (10 (note))
+4. n.t. : rectification selon 7C/1, B 2 05
+(2, 3/3, 8 (note), 8/1, 8/2, 9 phr. 1, 10, 11/1, 11/2, 12, 13)
