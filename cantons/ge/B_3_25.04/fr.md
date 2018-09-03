@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 25.04"
 title: "Règlement sur les cartes de légitimation attestant un pouvoir d’autorité"
 lang: "fr"
-version: "2017-12-23"
-source: "https://www.lexfind.ch/tolv/176917/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31552"
 format: "pdf"
 ---
@@ -97,9 +97,8 @@ Cartes de légitimation ordinaires
 fournies par les départements et autorités concernés. Ces derniers désignent à cette fin un interlocuteur chargé d’assurer cette collaboration.
 Cartes de police
 
-6 Les cartes de police régies par le présent règlement sont délivrées par le département de la sécurité et de l’économie (1).
-7 Le département de la sécurité et de l’économie (1) tient à jour un registre central des cartes de police qu’il délivre. Il veille à l’application du présent règlement concernant lesdites
-cartes.
+6 Les cartes de police régies par le présent règlement sont délivrées par le département de la sécurité (4).
+7 Le département de la sécurité (4) tient à jour un registre central des cartes de police qu’il délivre. Il veille à l’application du présent règlement concernant lesdites cartes.
 Autres documents
 
 8 La délivrance des autres documents visés à l’article 7 est de la compétence du département ou des autorités chargés du domaine concerné.
@@ -143,8 +142,13 @@ Entrée en vigueur
 15.04.2017
 23.12.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (10/6, 10/7)
 2. n.t. : rectification selon 7C/1, B 2 05 (6/3)
 3. n. : 13/3, 13/4;
 n.t. : 2°cons., 3°cons., 4, 5/2, 6/1
+4. n.t. : rectification selon 7C/1, B 2 05 (10/6, 10/7)
