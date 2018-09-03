@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d’application de l’ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171334/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/199741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ H 1 40.02
 
 Tableau historique
 du 12 septembre 2001
-(Entrée en vigueur : 1 er octobre 2001)
+(Entrée en vigueur : 1er octobre 2001)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur le transport de voyageurs et les entreprises de transport par route, du 18 juin 1993;
@@ -31,8 +31,8 @@ Chapitre I Dispositions générales
 Art. 1 Autorité compétente
 Autorisations cantonales
 
-1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département de l’environnement, des transports
-et de l’agriculture(8) (ci-après : département).
+1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département des infrastructures (9) (ci-après :
+département).
 Surveillance
 
 2 Le département exerce la surveillance des activités autorisées au sens de l’alinéa 1.
@@ -90,22 +90,21 @@ Le département perçoit les émoluments suivants pour :
 a) l’octroi d’une autorisation
 b) le renouvellement d’une autorisation
 c) la modification d’une autorisation du fait d’une extension de ligne
-
-1 000 F
-800 F
-1 000 F
-
 d) la modification d’une autorisation autre que celle prévue sous lettre c
 
-600 F
+1 000 fr.
+800 fr.
+1 000 fr.
+
+600 fr.
 
 e) le transfert d’une autorisation
 
-600 F
+600 fr.
 
 f) l’octroi d’une autorisation pour les services de remplacement qui ne concernent qu’une partie de l’offre
 
-600 F
+600 fr.
 
 Art. 10 Poursuite pénale
 La poursuite des infractions à la régale du transport des personnes est de la compétence de la Confédération.
@@ -147,6 +146,7 @@ Entrée en vigueur
 04.03.2013
 16.04.2014
 15.05.2014
+04.09.2018
 
 28.02.2006
 21.12.2006
@@ -156,6 +156,7 @@ Entrée en vigueur
 04.03.2013
 23.04.2014
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
@@ -166,3 +167,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
 7. n.t. : 8/2, 8/3
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
