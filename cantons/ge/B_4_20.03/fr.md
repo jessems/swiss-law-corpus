@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 20.03"
 title: "Règlement de la centrale commune d'achats"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/174548/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31337"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ de sa compétence.
 la réglementation relative aux marchés publics.
 3 Elle approvisionne également les entités publiques et privées subventionnées selon les modalités définies par les parties et le département de tutelle ou de surveillance.
 Art. 2 Rattachement
-La centrale est un service du département des finances.
+La centrale est un service du département des finances et des ressources humaines (4).
 
 Chapitre II Compétences
 Art. 3 En général
@@ -93,11 +93,11 @@ Art. 10 Fonctionnement interne
 1 La centrale conduit les procédures d’appel d’offres dans les domaines de sa compétence sur la base des besoins exprimés par les départements, la chancellerie d'Etat ou leurs
 services.
 2 Pour tous ses domaines de compétences, la centrale est l'instance de négociation, de signature et de gestion des contrats y relatifs. En outre, elle conduit les procédures
+
 contentieuses y relatives au nom du Conseil d'Etat.
 
 Chapitre IV Rapport avec les départements et la chancellerie d'Etat
 Art. 11 Principes
-
 1 La centrale fournit aide et conseil aux départements, à la chancellerie d'Etat ou à leurs services pour définir et satisfaire de manière optimum leurs besoins.
 2 La centrale a la compétence d’imposer certains articles ou le fournisseur dans le cas des achats directs autorisés.
 3 La centrale mandate une entreprise afin de :
@@ -177,6 +177,7 @@ Art. 21 Procédure
 1 Un fournisseur peut demander en tout temps à être agréé en produisant les documents énoncés à l’article 20.
 2 Si sa demande est admise et qu’il remplit les conditions de l’article 16, alinéa 3, il est inscrit dans le répertoire.
 3 La centrale doit radier du répertoire un fournisseur qui ne remplit plus les conditions pour y être inscrit ou lorsque ses qualifications professionnelles, commerciales ou financières,
+
 appréciées objectivement par la centrale, ne sont pas ou plus satisfaisantes.
 4 Le refus d’inscription ou la radiation est communiquée au fournisseur par voie de décision.
 5 Le fait d’être inscrit dans le répertoire ne donne pas au fournisseur le droit de présenter une offre ou d’obtenir un marché. Il ne le dispense en aucun cas de déposer son offre dans le
@@ -186,7 +187,6 @@ Chapitre VII Budget et comptabilité
 Art. 22 Budget
 1 Les départements et la chancellerie d'Etat sont responsables d'établir leurs prévisions annuelles d'achats dans le cadre de l'élaboration du budget.
 2 Les départements et la chancellerie d'Etat restent responsables de l’utilisation des crédits qui leur sont alloués pour leurs fournitures. (1)
-
 3 Aucun engagement ou dépense ne peut être effectué par la centrale si le département concerné ou la chancellerie d'Etat ne dispose pas de la couverture financière effective. (1)
 Art. 23 Comptabilité
 La centrale effectue les paiements selon la procédure en vigueur.
@@ -219,12 +219,15 @@ Entrée en vigueur
 
 21.02.2012
 20.08.2014
+04.09.2018
 
 21.02.2012
 27.08.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 11/3;
 a. : 11/4, 22/2 (d. : 22/3-4 >> 22/2-3)
 2. n.t. : rectification selon 7C/1, B 2 05 (16/2)
 3. n.t. : 2°cons.
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
