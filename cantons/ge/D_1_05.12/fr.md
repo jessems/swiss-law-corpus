@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.12"
 title: "Règlement sur le contentieux pécuniaire de l'Etat de Genève"
 lang: "fr"
-version: "2015-12-16"
-source: "https://www.lexfind.ch/tolv/179841/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31866"
 format: "pdf"
 ---
@@ -31,8 +31,9 @@ contentieux pécuniaire de l'Etat de Genève (ci‑après : l'Etat).
 Art. 2 Objet
 Le présent règlement définit :
 a) les principes généraux applicables au recouvrement des créances de l'Etat;
-b) les compétences du département des finances en matière de recouvrement centralisé des créances impayées;
-c) les compétences du département des finances en matière d’organisation des processus comptables et financiers relatifs au recouvrement des créances.
+b) les compétences du département des finances et des ressources humaines (1) en matière de recouvrement centralisé des créances impayées;
+c) les compétences du département des finances et des ressources humaines (1) en matière d’organisation des processus comptables et financiers relatifs au recouvrement des
+créances.
 Art. 3 Champ d'application
 1 Le présent règlement est applicable aux créances de l'Etat au sens de la loi, à savoir :
 a) les créances de l'administration cantonale, au sens du règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013, et des entités qui lui sont rattachées;
@@ -66,7 +67,8 @@ d) la gestion des créances faisant l'objet d'actes de défaut de biens définit
 Art. 6 Recouvrement par les services émetteurs
 1 Les deux premières étapes du recouvrement (art. 5, lettres a et b) sont du ressort de chaque entité ou service qui émet une facture ou une injonction de paiement (ci-après : services
 émetteurs).
-2 Les services émetteurs doivent respecter les directives transversales édictées par le département des finances en matière de recouvrement des créances.
+2 Les services émetteurs doivent respecter les directives transversales édictées par le département des finances et des ressources humaines (1) en matière de recouvrement des
+créances.
 Art. 7 Gestion centralisée du recouvrement
 1 Les deux dernières étapes du recouvrement (art. 5, lettres c et d), à savoir les procédures d'exécution forcée et le traitement des actes de défaut de biens, sont du ressort des
 services désignés aux alinéas 2 à 4.
@@ -95,18 +97,19 @@ doit dans tous les cas transmettre l'original de l'acte de défaut de biens et a
 Art. 9 Traitement administratif et comptable
 1 Lorsque le traitement de la créance est transféré au service compétent pour la gestion centralisée du contentieux, le service émetteur est tenu de lui transmettre les informations cidessus ainsi que tout autre élément nécessaire au recouvrement efficace de la créance, notamment les pièces justificatives indispensables dans le cadre d'une procédure de
 mainlevée.
-2 Les services émetteurs sont tenus de provisionner leurs créances conformément à la directive relative à la gestion des débiteurs édictée par le département des finances.
+2 Les services émetteurs sont tenus de provisionner leurs créances conformément à la directive relative à la gestion des débiteurs édictée par le département des finances et des
+ressources humaines(1).
 3 Les créances faisant l'objet d'actes de défaut de biens remis à la direction de la perception doivent être comptabilisées comme définitivement irrécouvrables.
 Art. 10 Transfert interne des compétences
 Lorsque la gestion d'une créance ou d'un acte de défaut de biens est transférée par un service émetteur au service compétent pour le recouvrement centralisé, ce dernier exerce, au
 nom de l'Etat, toutes les compétences attachées à la gestion de la créance. En particulier :
 a) le service émetteur est dessaisi de toute compétence ou prérogative relative à la créance transmise, notamment en matière d'obtention d’informations de la part du service
 compétent pour le recouvrement centralisé;
+
 b) la créance est imputable au service compétent pour le recouvrement centralisé et son montant ainsi que les produits recouvrés sont intégralement comptabilisés sur le centre
 de responsabilité dudit service.
 
 Chapitre III Compétences
-
 Section 1 Règles ordinaires
 Art. 11 Compétences générales
 Les services mentionnés à l'article 7 ont notamment la responsabilité, dans leurs domaines respectifs :
@@ -131,9 +134,9 @@ f) fixer les prix et la stratégie de revente des actifs et droits mobiliers ou 
 valeurs du marché. Lorsqu'il s'agit de biens immobiliers, ces valeurs sont définies le cas échéant avec la collaboration de l'office des bâtiments de l'Etat.
 Art. 13 Ratification par la direction générale des finances de l'Etat
 La direction générale des finances de l'Etat doit ratifier les décisions de la direction du service du contentieux dans les cas suivants :
-a) article 12, lettre b, dans les cas où les montants en cause excèdent 20 000 F;
-b) article 12, lettre c, en cas d'adhésion à un concordat judiciaire impliquant un abandon de créance excédant 20 000 F ou à un concordat extrajudiciaire, quel que soit le montant
-en cause;
+a) article 12, lettre b, dans les cas où les montants en cause excèdent 20 000 francs;
+b) article 12, lettre c, en cas d'adhésion à un concordat judiciaire impliquant un abandon de créance excédant 20 000 francs ou à un concordat extrajudiciaire, quel que soit le
+montant en cause;
 c) article 12, lettres e et f, lorsqu'il s'agit d'actifs ou de droits de nature immobilière.
 Art. 14 Procédure applicable à la direction de la perception
 Les compétences de décision de la direction de la perception sont réglées selon les règles qui lui sont applicables.
@@ -152,8 +155,8 @@ règlement du Grand Conseil de la République et canton de Genève, du 13 septem
 
 Chapitre IV Directives d'exécution
 Art. 18 Directives transversales
-En application de l'article 61, alinéa 2, lettre d, de la loi, le département des finances édicte les directives transversales nécessaires à l'exécution du présent règlement, qui revêtent un
-caractère obligatoire. Les directives portent en particulier sur :
+En application de l'article 61, alinéa 2, lettre d, de la loi, le département des finances et des ressources humaines (1) édicte les directives transversales nécessaires à l'exécution du
+présent règlement, qui revêtent un caractère obligatoire. Les directives portent en particulier sur :
 a) la procédure de gestion des débiteurs, en particulier les délais de rappels et de sommation;
 b) les règles relatives à la constitution de provisions et au traitement comptable des créances entre les différents services.
 
@@ -182,10 +185,17 @@ D 1 05.12
 
 R sur le contentieux pécuniaire de l’Etat de Genève
 
-Modification : néant
-
 Date d'adoption
-09.12.2015
 
 Entrée en vigueur
+
+09.12.2015
+
 16.12.2015
+
+04.09.2018
+
+04.09.2018
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/b, 2/c, 6/2, 9/2, 18 phr. 1)
