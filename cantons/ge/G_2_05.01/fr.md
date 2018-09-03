@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171283/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ arrête :
 
 Chapitre I Autorités
 Art. 1 Département compétent
-L'application de la législation sur la protection civile est du ressort du département de la sécurité et de l’économie (5) (ci-après : département) chargé de l’office cantonal de la protection
-de la population et des affaires militaires(4) (ci-après : l’office cantonal (4)) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département de la sécurité (6) (ci-après : département) chargé de l’office cantonal de la protection de la population
+et des affaires militaires(4) (ci-après : l’office cantonal (4)) qui exerce les compétences en la matière.
 Art. 2 Prescriptions en matière de protection civile
 L’office cantonal (4) édicte, après approbation du chef du département, des prescriptions d’ordre technique, organisationnel et administratif en matière de protection civile et en contrôle
 l’application.
@@ -172,9 +172,9 @@ Art. 30 Conformité de l’abri
 2 En cas de défauts, l’office cantonal (4) procède conformément aux articles 19 et 20 de la loi cantonale.
 Art. 31 Contrôle
 1 Les personnes chargées du contrôle des mesures prescrites sont autorisées à pénétrer dans les bâtiments et locaux concernés.
-2 Tout premier contrôle est gratuit. Un émolument de 150 F à 300 F sera perçu pour tout contrôle supplémentaire effectué par l’office cantonal (4) et rendu nécessaire par suite d’une
+2 Tout premier contrôle est gratuit. Un émolument de 150 francs à 300 francs sera perçu pour tout contrôle supplémentaire effectué par l’office cantonal (4) et rendu nécessaire par suite
 
-carence du propriétaire.
+d’une carence du propriétaire.
 Art. 32 Désaffectation
 L’office cantonal (4) statue sur les demandes de désaffectation d’abris privés et publics.
 
@@ -238,8 +238,10 @@ vigueur
 04.03.2013
 
 15.05.2014
+04.09.2018
 
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -248,3 +250,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3 (note), 3 phr. 1, 11/1, 11/2, 13/2, 14/1, 19/1, 19/2, 19/3, 21, 22/1, 22/2, 23, 24/1, 24/2, 25, 26/1, 27, 28/3, 29, 30/1,
 30/2, 31/2, 32)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1)
