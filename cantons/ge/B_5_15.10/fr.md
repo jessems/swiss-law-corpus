@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2016-11-16"
-source: "https://www.lexfind.ch/tolv/171992/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/199532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ B 5 15.10
 
 Tableau historique
 du 26 février 2003
-(Entrée en vigueur : 1 er janvier 2003)
+(Entrée en vigueur : 1er janvier 2003)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'accord du 21 juin 1999, entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes, en
@@ -45,8 +45,8 @@ Majorations
 2 Ces majorations correspondent :
 a) pour une activité d’enseignement avec les titres requis : à une augmentation annuelle de la classe d'engagement par année d'expérience reconnue;
 b) pour une activité d'enseignement sans l'un des titres requis ou pour une autre activité professionnelle : à une augmentation annuelle de la classe d'engagement pour deux
-années d'expérience reconnues conformément aux directives du département de l'instruction publique, de la culture et du sport (5), et avec l’accord préalable de la direction
-générale concernée;
+années d'expérience reconnues conformément aux directives du département de l'instruction publique, de la formation et de la jeunesse (13), et avec l’accord préalable de la
+direction générale concernée;
 c) pour les années consacrées exclusivement à l'éducation des enfants : à une augmentation annuelle de la classe d'engagement pour deux années, le nombre d'années impair
 étant arrondi à l'unité supérieure; 5 annuités au plus peuvent être accordées.
 Limites
@@ -69,7 +69,7 @@ HES requis. Les années d'expérience professionnelle dépassant 3 ans donnent d
 année d'expérience reconnue.(12)
 2 Si le titre HES ou un titre équivalent n'existe pas pour le domaine d'enseignement considéré, ou si, lors de l'engagement, l'intéressé n'a pas le titre correspondant au niveau de
 formation HES requis, la durée de la formation manquante peut être compensée par une expérience professionnelle supplémentaire fixée par directive du département de l'instruction
-publique, de la culture et du sport(5). Dans ce cas, le certificat de maturité professionnelle ou un niveau de culture générale équivalent est en outre exigé.
+publique, de la formation et de la jeunesse(13). Dans ce cas, le certificat de maturité professionnelle ou un niveau de culture générale équivalent est en outre exigé.
 3 Les années consacrées exclusivement à l'éducation des enfants donnent en outre droit à une majoration du traitement initial selon l'article 2, alinéa 2, lettre c, du présent règlement.
 4 Les fractions d'années d'expérience professionnelle ne sont pas prises en compte. (4)
 Art. 5 Transfert
@@ -99,10 +99,10 @@ son activité à l'Etat pour assumer exclusivement des tâches éducatives. Le t
 du présent règlement.
 Art. 7 Analyse des prestations durant la période probatoire
 1 Durant la période probatoire, la maîtresse ou le maître fait l’objet d’une évaluation qui débouche sur un rapport annuel élaboré sous la responsabilité générale de la direction à
+
 laquelle l’enseignant est rattaché au plan administratif.
 2 Demeure réservée la résiliation des rapports de service selon les dispositions du statut des membres du corps enseignant. (12)
 Art. 7A (9) Prolongation de la période probatoire
-
 La période probatoire peut être prolongée :
 a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les 2 années scolaires précédentes. La nomination ne sera possible, en
 principe, que si les absences, quels qu'en soient les motifs, ne dépassent pas 60 jours civils en dehors des vacances scolaires pendant la prolongation de la période probatoire.
@@ -151,9 +151,9 @@ l'expérience professionnelle exigée engagés pour faire face à une pénurie d
 pédagogique conforme à la législation fédérale sur la formation professionnelle;
 c) maîtresses et maîtres stagiaires en responsabilité au bénéfice du grade universitaire exigé et inscrits à la formation dispensée par l'Institut universitaire de formation des
 enseignants ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département de l’instruction publique, de la
-culture et du sport, en vue d'obtenir un diplôme d'enseignement requis par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité,
-du 4 juin 1998, et le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999,
-adoptés par la Conférence suisse des directeurs cantonaux de l'instruction publique;
+formation et de la jeunesse(13), en vue d'obtenir un diplôme d'enseignement requis par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles
+de maturité, du 4 juin 1998, et le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août
+1999, adoptés par la Conférence suisse des directeurs cantonaux de l'instruction publique;
 d) suppléantes et suppléants dans l'enseignement secondaire au bénéfice du titre d'une haute école exigé pour l'enseignement secondaire, engagés pour une durée dûment
 précisée inférieure à une année scolaire et qui ne sont pas inscrits en formation professionnelle initiale ou engagés pour une durée égale à une année scolaire et dont l'inscription
 à une formation professionnelle initiale ne peut être requise;
@@ -188,10 +188,10 @@ classe 17(12)
 
 c) maîtresses et maîtres stagiaires en responsabilité :
 1° maîtresses et maîtres d'enseignement général :
+2° maîtresses et maîtres de disciplines spéciales :
 
 classe 18
 
-2° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
 
 classe 15
@@ -265,6 +265,12 @@ Modifications :
 2. n.t. : 12/a 1°-2°, 12/b 1°-2°, 12/c 2°
 3. n.t. : 10
 4. n.t. : chap. I, 2/3, 4/4, 5/3
+
+22.10.2003 30.10.2003
+29.11.2004 01.09.2003
+27.06.2007 01.09.2007
+18.12.2008 01.01.2009
+
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2b, 4/2)
 6. n.t. : intitulé du règlement, 9, 11, 12
 7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 5/2)
@@ -273,11 +279,8 @@ Modifications :
 10. n.t. : 3°cons.
 11. n.t. : chap. I
 12. n.t. : 2/4, 4/1, 7/2, 12/a 1°, 12/a 2°, 12/b 1°, 12/b 2°, 12/d 1°, 12/d 2°, 12/e 1°, 12/e 2°
+13. n.t. : rectification selon 7C/1, B 2 05 (2/2b, 4/2, 11/c)
 
-22.10.2003 30.10.2003
-29.11.2004 01.09.2003
-27.06.2007 01.09.2007
-18.12.2008 01.01.2009
 18.05.2010 18.05.2010
 09.06.2010 15.08.2010
 31.08.2010 31.08.2010
@@ -286,3 +289,4 @@ Modifications :
 20.01.2016 27.01.2016
 27.07.2016 29.08.2016
 09.11.2016 16.11.2016
+04.09.2018 04.09.2018
