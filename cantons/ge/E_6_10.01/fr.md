@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10.01"
 title: "Règlement d’application de la loi sur la profession d’avocat"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172076/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31104"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ E 6 10.01
 
 Tableau historique
 du 7 décembre 2010
-(Entrée en vigueur : 1 er janvier 2011)
+(Entrée en vigueur : 1er janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 52 de la loi sur la profession d’avocat, du 26 avril 2002 (ci-après : la loi),
@@ -46,17 +46,17 @@ Art. 4 Rémunération des membres de la commission du barreau
 a) pour chaque séance de délibération ou audience :
 1° pour la première heure
 
-300 F
+300 fr.
 
 2° par heure supplémentaire
 
-50 F
+50 fr.
 
-b) pour l'étude du dossier, l'instruction de la cause, la préparation et la rédaction des décisions, par heure : 150 F
+b) pour l'étude du dossier, l'instruction de la cause, la préparation et la rédaction des décisions, par heure : 150 fr.
 2 L'état de frais établi par les commissaires est vérifié et visé par le président ou, en son absence, par le vice-président. Sur préavis du président ou du vice-président, les indemnités
 prévues à l'alinéa 1 peuvent être augmentées ou réduites en fonction de l'activité effective du commissaire concerné.
 3 Le président ou le vice-président qui le remplace a droit à une indemnité pour l'activité supplémentaire qu'il déploie (préparation des séances de délibération, planification et suivi des
-tâches, traitement des affaires courantes, représentation de la commission et supervision du greffe), à raison de 150 F par heure.
+tâches, traitement des affaires courantes, représentation de la commission et supervision du greffe), à raison de 150 francs par heure.
 4 Les heures sont arrêtées à l’heure près suivant la règle d’arrondi à l’unité supérieure ou inférieure selon que l’heure commencée dépasse ou non 30 minutes. La première heure
 d'audience et de séance de délibération entamée compte pour une heure entière.
 Art. 5 Inscription au registre cantonal (tableau)
@@ -79,7 +79,7 @@ Art. 8 Avocats étrangers non membres de l'UE ou de l'AELE
 1 L'avocat étranger qui sollicite l'autorisation prévue à l'article 23 de la loi doit présenter au département chargé de la justice (ci-après : département) une requête écrite avec les pièces
 justificatives à l'appui et le nom de l'avocat inscrit au barreau de Genève ou d'un autre canton constitué par la partie qu'il est appelé à assister.
 2 Le département, agissant par délégation du Conseil d'Etat, statue par arrêté sur la requête et délivre l'autorisation.
-3 Le département perçoit un émolument de 150 F.
+3 Le département perçoit un émolument de 150 francs.
 Art. 9 Frais de procédure et émoluments
 Frais de procédure
 
@@ -90,43 +90,41 @@ Emoluments relatifs à l'exercice de la profession d'avocat
 2 Pour les décisions et actes relatifs à l'exercice de la profession d'avocat dans le canton, les émoluments suivants sont perçus :
 a) inscription ou réinscription au registre cantonal des clercs d'avocat
 
-50 F
+50 fr.
 
 b) inscription ou réinscription au registre cantonal des avocats stagiaires
 
-100 F
+100 fr.
 
 c) inscription ou réinscription au registre cantonal des avocats et au tableau des avocats ressortissants des Etats membres de l'UE ou de l'AELE
 
-300 F
+300 fr.
 
 d) radiation du registre, lorsque la radiation nécessite des actes d’instruction particuliers de la part de la commission du barreau
 e) désignation d'un avocat suppléant en cas de retrait provisoire ou définitif du droit de pratiquer
-
-de 50 F à 500 F
-150 F
-
 f) agrément de l’exercice de la profession d’avocat sous la forme d’une société de capitaux
 
-de 500 F à 1 500 F
+de 50 fr. à 500 fr.
+150 fr.
+de 500 fr. à 1 500 fr.
 
 g) levée du secret professionnel
 
-de 100 F à 600 F
+de 100 fr. à 600 fr.
 
 h) délivrance d’une attestation
 
-de 50 F à 150 F
+de 50 fr. à 150 fr.
 
 3 Est débiteur de l’émolument prévu à l’alinéa 2 l’avocat ou l’avocat stagiaire concerné par la décision ou l’acte.
 4 L'émolument prévu à l'alinéa 2, lettres a à c, est perçu avant l'inscription ou la réinscription au registre ou tableau concerné.
 Emoluments relatifs aux mesures disciplinaires
 
-5 Un émolument de 100 F à 5 000 F ainsi que les frais de procédure, en tout ou partie, peuvent être mis à la charge de l'avocat ou l'avocat stagiaire lorsqu'une sanction disciplinaire est
-prononcée à son encontre ou si, à défaut de sanction, il a provoqué, prolongé ou compliqué l'enquête par son attitude.
-6 Un émolument de 100 F à 1 000 F peut être mis à la charge de l'avocat ou l'avocat stagiaire faisant l'objet d'une interdiction provisoire de pratiquer ou de toute injonction prononcée à
-titre provisionnel ou définitif afin d'assurer le respect des règles professionnelles (art. 43, al. 3, et 44 de la loi).
-7 Les frais de procédure, en tout ou partie, et un émolument de 100 F à 5 000 F peuvent être mis à la charge du dénonciateur lorsque sa plainte apparaît abusive.
+5 Un émolument de 100 francs à 5 000 francs ainsi que les frais de procédure, en tout ou partie, peuvent être mis à la charge de l'avocat ou l'avocat stagiaire lorsqu'une sanction
+disciplinaire est prononcée à son encontre ou si, à défaut de sanction, il a provoqué, prolongé ou compliqué l'enquête par son attitude.
+6 Un émolument de 100 francs à 1 000 francs peut être mis à la charge de l'avocat ou l'avocat stagiaire faisant l'objet d'une interdiction provisoire de pratiquer ou de toute injonction
+prononcée à titre provisionnel ou définitif afin d'assurer le respect des règles professionnelles (art. 43, al. 3, et 44 de la loi).
+7 Les frais de procédure, en tout ou partie, et un émolument de 100 francs à 5 000 francs peuvent être mis à la charge du dénonciateur lorsque sa plainte apparaît abusive.
 8 En raison de circonstances particulières (notamment difficulté, durée ou volume de la procédure), il peut, à titre exceptionnel, être dérogé aux montants énoncés ci-dessus.
 
 Chapitre II Stage
@@ -134,7 +132,7 @@ Art. 10 Prestation de serment
 1 Le requérant désireux de prêter le serment professionnel prévu par l'article 27 de la loi doit présenter au département une requête écrite avec les pièces justificatives établissant qu'il
 remplit les conditions de l'article 26, alinéa 1, de la loi.
 2 Le département, agissant par délégation du Conseil d'Etat, statue par arrêté sur la requête et autorise le requérant à prêter serment.
-3 Le département perçoit un émolument de 150 F.
+3 Le département perçoit un émolument de 150 francs.
 4 Le Conseil d'Etat reçoit le serment.
 Art. 11 Inscription au registre
 1 L'avocat stagiaire qui requiert son inscription au registre (art. 26, al. 2, de la loi) doit présenter une demande écrite à la commission et indiquer s'il est personnellement couvert par une
@@ -144,7 +142,7 @@ reprise du stage consécutive à un abandon (art. 29, al. 3, de la loi), le temp
 2 En cas de cessation de l'assurance ou de changement d'étude, l'avocat stagiaire doit en aviser la commission et lui fournir tous renseignements nécessaires.
 3 A défaut d'une telle couverture, la commission doit signaler ce fait au département, afin de permettre à l'avocat stagiaire d'être mis au bénéfice de l'assurance collective contractée par
 l'Etat de Genève (art. 32 de la loi).
-4 La garantie est fixée au minimum à 500 000 F par sinistre.
+4 La garantie est fixée au minimum à 500 000 francs par sinistre.
 Art. 12 Obligations du maître de stage
 1 Sous réserve des articles 14 et 15, seul peut être maître de stage l'avocat titulaire du brevet, inscrit à un registre cantonal depuis 5 ans au moins, dont 3 à Genève, et pratiquant
 comme chef d'étude ou collaborateur.
@@ -177,7 +175,7 @@ Le conseil de direction prend toutes les décisions et mesures nécessaires au b
 financière, sous réserve des compétences des autres organes de l’université et de la faculté de droit.
 Art. 18 Composition du conseil de direction
 1 Le conseil de direction est composé de 7 membres, nommés par le Conseil d’Etat, soit :
-a) 1 représentant du département de l’instruction publique, de la culture et du sport;
+a) 1 représentant du département de l’instruction publique, de la formation et de la jeunesse (2);
 b) 1 représentant du département (1);
 c) 2 avocats inscrits au registre cantonal;
 d) 1 magistrat du pouvoir judiciaire;
@@ -191,18 +189,18 @@ Le conseil de direction assume les tâches suivantes :
 a) il nomme le directeur de l’Ecole d’avocature;
 b) il approuve annuellement le budget, le bilan et le compte d’exploitation;
 c) il propose au Conseil d’Etat le montant de la taxe d’inscription;
+
 d) il décide des exonérations de taxe et adopte les directives y relatives;
 e) il propose le règlement et le plan d’études au doyen de la faculté de droit et les publie;
 f) il fixe le nombre d’enseignants en fonction du plan d’études, du nombre d’étudiants et du budget;
 g) il propose au collège des professeurs de la faculté de droit la nomination des enseignants de l’Ecole d’avocature, conformément au règlement sur le personnel de l’université;
 h) il fixe les modalités de l’examen approfondi et de l’examen final;
-i) il nomme les membres de la commission d’examens en charge de l'examen final et fixe leur rémunération;
+i) il nomme les membres de la commission d’examens chargés de l'examen final et fixe leur rémunération;
 j) il valide les résultats de l’examen approfondi et de l’examen final;
 k) il règle les modalités d’organisation et de fonctionnement de l’Ecole d’avocature, dans les limites du présent règlement;
 l) il représente l'Ecole d’avocature à l’égard des tiers;
 m) il établit le rapport annuel de l'Ecole d’avocature;
 n) il assume toutes les fonctions qui ne sont pas expressément attribuées à un autre organe de l'Ecole d’avocature ou de l'université;
-
 o) il peut déléguer certaines de ses tâches au bureau.
 Art. 20 Organisation du conseil de direction
 1 Le conseil de direction élit le président et le vice-président.
@@ -247,8 +245,8 @@ litigieuse.
 3 Pour le surplus, la procédure est régie par le règlement relatif à la procédure d'opposition au sein de l’Université de Genève (RIO-UNIGE), à l’exclusion de ses articles 28 et 29, et par
 les directives édictées par le conseil de direction.
 Art. 26 Taxes
-Le montant de la taxe d'inscription est de 3 500 F, y compris les taxes universitaires, pour les étudiants qui suivent tous les cours et de 3 000 F pour les étudiants qui ont déjà suivi
-avec succès le cours sur les juridictions fédérales dans le cadre de leur formation universitaire. La taxe est due dans les 30 jours suivant l’acceptation de l’inscription.
+Le montant de la taxe d'inscription est de 3 500 francs, y compris les taxes universitaires, pour les étudiants qui suivent tous les cours et de 3 000 francs pour les étudiants qui ont déjà
+suivi avec succès le cours sur les juridictions fédérales dans le cadre de leur formation universitaire. La taxe est due dans les 30 jours suivant l’acceptation de l’inscription.
 Art. 27 Exonération de taxes
 1 Le conseil de direction peut accorder une exonération de taxe, totale ou partielle, à l’étudiant, susceptible d’exercer la profession d’avocat en Suisse, qui poursuit régulièrement ses
 études, pour autant qu'il apporte la preuve que lui et son répondant sont dans une situation financière particulièrement difficile, que son inscription à l'Ecole d'avocature a été acceptée
@@ -270,19 +268,19 @@ Art. 29 Organisation
 1 La commission d'examens est présidée par son président ou un membre désigné par lui. Elle siège valablement lorsque 10 membres au moins sont présents.
 2 La commission d'examens se réunit à huis clos. Ses séances font l'objet de procès-verbaux.
 3 La commission d'examens se subdivise en sous-commissions de 3 membres pour apprécier l'examen final.
+
 Art. 30 Sessions
 L'examen final est organisé à raison de 5 sessions au moins par an.
 Art. 31 Demandes d'admission et taxe
 1 Chaque session est annoncée dans la Feuille d’avis officielle, 2 mois au moins à l’avance.
 2 Les demandes d'inscription à l'examen final sont adressées, avec toutes les pièces utiles, à la commission d'examens, au plus tard 1 mois avant le début de la session.
-3 Elles ne sont admises que moyennant le versement d'un émolument de 500 F et vérification que toutes les conditions sont remplies, sur le vu :
+3 Elles ne sont admises que moyennant le versement d'un émolument de 500 francs et vérification que toutes les conditions sont remplies, sur le vu :
 a) des attestations visées à l'article 13, lettres c à e;
 b) des procès-verbaux de l'examen approfondi attestant de sa réussite.
 Art. 32 Modalités de l'examen final
 1 L'examen final a lieu à huis clos.
 2 Les modalités de l'examen final sont fixées par le conseil de direction de l'Ecole d'avocature sur proposition de la commission d'examens, sous la forme d’une directive.
 Art. 33 Champ
-
 L'examen final porte sur l'ensemble du droit positif, fédéral et genevois, en vigueur au moment où il a lieu.
 Art. 34 Nombre et genre d'épreuves
 L'examen final comprend une épreuve écrite et une épreuve orale qui doivent être subies au cours de la même session, en principe le même jour.
@@ -299,7 +297,7 @@ Le président de la commission d'examens délivre au candidat un certificat ment
 Art. 38 Délivrance du brevet
 1 Le candidat qui sollicite la délivrance du brevet d'avocat doit présenter au département une requête écrite accompagnée du certificat d'examen final.
 2 Le département, agissant par délégation du Conseil d'Etat, statue par arrêté sur la requête et délivre le brevet d'avocat.
-3 Le département perçoit un émolument de 500 F.
+3 Le département perçoit un émolument de 500 francs.
 Art. 39 Défaut
 1 Le candidat qui ne se présente pas à un examen pour lequel il est inscrit obtient la note 0, sauf cas d’absence justifiée.
 2 Le candidat doit remettre tout justificatif utile à la commission d’examens dans les 3 jours, sauf cas de force majeure; pour les cas de maladie ou d’accident, un certificat médical
@@ -315,8 +313,8 @@ c) l'annulation de l'examen dans son entier avec, le cas échéant, l'interdicti
 Chapitre V Epreuve d'aptitude pour les avocats des Etats membres de l'UE ou de l'AELE
 Art. 41 Demande d'admission et taxe
 1 Les inscriptions à l'épreuve d'aptitude (art. 33D de la loi) sont adressées, avec toutes les pièces utiles, à la commission d'examens.
-2 Elles ne sont admises que moyennant le versement d'un émolument de 500 F et vérification que les conditions fixées à l'article 31, alinéa 1, de la loi fédérale sur la libre circulation
-des avocats, du 23 juin 2000, sont remplies.
+2 Elles ne sont admises que moyennant le versement d'un émolument de 500 francs et vérification que les conditions fixées à l'article 31, alinéa 1, de la loi fédérale sur la libre
+circulation des avocats, du 23 juin 2000, sont remplies.
 Art. 42 Champ et modalités
 Le contenu et les modalités de l'épreuve sont fixés, conformément à l'article 31, alinéa 3, de la loi fédérale sur la libre circulation des avocats, du 23 juin 2000, par le conseil de direction
 de l'Ecole d'avocature sur proposition de la commission d'examens.
@@ -325,9 +323,9 @@ Chapitre VI Entretien de vérification des compétences professionnelles pour le
 membres de l'UE ou de l'AELE
 Art. 43 Demande d'admission et taxe
 1 Les inscriptions à l'entretien de vérification des compétences professionnelles (art. 33D de la loi) sont adressées, avec toutes les pièces utiles, à la commission d'examens.
-2 Elles ne sont admises que moyennant le versement d'un émolument de 400 F et vérification que le candidat a été inscrit pendant 3 ans au moins au tableau des avocats pratiquant
-sous leur titre d'origine et qu'il justifie d'une activité effective et régulière d'une durée moindre en droit suisse (art. 30, al. 1, lettre b, chiffre 2, de la loi fédérale sur la libre circulation des
-avocats, du 23 juin 2000).
+2 Elles ne sont admises que moyennant le versement d'un émolument de 400 francs et vérification que le candidat a été inscrit pendant 3 ans au moins au tableau des avocats
+pratiquant sous leur titre d'origine et qu'il justifie d'une activité effective et régulière d'une durée moindre en droit suisse (art. 30, al. 1, lettre b, chiffre 2, de la loi fédérale sur la libre
+circulation des avocats, du 23 juin 2000).
 Art. 44 Champ et modalités
 Le contenu et les modalités de l'entretien sont fixés, conformément à l'article 32, alinéas 2 et 3, de la loi fédérale sur la libre circulation des avocats, du 23 juin 2000, par le conseil de
 direction de l'Ecole d'avocature sur proposition de la commission d'examens.
@@ -345,11 +343,12 @@ Art. 47 Epreuves intermédiaires
 obtenues aux épreuves intermédiaires de procédure et de déontologie. Dans ce cas :
 a) ils seront dispensés de suivre les cours de procédure pénale, civile et administrative prévus par le plan d’études, ainsi que de présenter l'épreuve d’examen y relative;
 b) la moyenne des épreuves intermédiaires de procédure sera prise en compte en lieu et place de la note de l'épreuve de procédure de l'examen approfondi;
+
 c) ils ne seront pas dispensés de suivre le cours sur la profession d'avocat prévu par le plan d’études, ainsi que de présenter l'épreuve d’examen y relative;
 d) la note de l'épreuve relative au cours sur la profession d’avocat de l'examen approfondi est la moyenne de la note de l'épreuve intermédiaire de déontologie et de celle de
 l'épreuve relative au cours sur la profession d’avocat;
 e) pour le surplus, ils sont tenus de suivre les cours et ateliers, ainsi que de passer les épreuves correspondantes prévus par le plan d'études de la formation approfondie;
-f) le montant de la taxe d’inscription à l’Ecole d’avocature est réduit à 2 500 F.
+f) le montant de la taxe d’inscription à l’Ecole d’avocature est réduit à 2 500 francs.
 2 Le choix de conserver les notes est effectué de manière irrévocable et définitive au moment de l’inscription à l’Ecole d’avocature.
 Art. 48 Durée du stage
 La durée du stage de 24 mois pour les avocats stagiaires ayant prêté serment et débuté de manière effective leur stage avant le 31 décembre 2010 comprend 21 mois effectifs de stage
@@ -380,8 +379,11 @@ Entrée en vigueur
 01.01.2011
 
 03.09.2012
+04.09.2018
 
 03.09.2012
+04.09.2018
 
 Modification :
 1. n.t. : rectification selon 7C/1, B 2 05 (18/1b)
+2. n.t. : rectification selon 7C/1, B 2 05 (18/1a)
