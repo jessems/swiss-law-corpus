@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2016-05-18"
-source: "https://www.lexfind.ch/tolv/177109/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ protection et de surveillance dans les stades ou autres lieux où sont exercées
 2 Les dispositions des articles 10A, 10B, 11, alinéa 1, 11A, 12, 12A, alinéas 1 à 3, 13, 14, 14A, 15, 15A, 16, alinéas 1 et 2, 17, 18, 22, 23 et 24 du concordat s’appliquent par analogie
 aux employeurs et aux employés visés par le présent article.
 Art. 3 (14) Département
-1 Le département de la sécurité et de l’économie (12) (ci-après : département) est chargé de l’application du concordat et de la loi.
+1 Le département de la sécurité (15) (ci-après : département) est chargé de l’application du concordat et de la loi.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
 a) délivrer les autorisations d’exploiter et les autorisations d’engager du personnel (art. 8 et 9 du concordat);
 b) nommer les membres de la commission d’examens pour les entreprises de sécurité (art. 8, al. 2, du concordat);
@@ -188,7 +188,7 @@ Le règlement d’exécution de la loi sur la profession d’agent de sécurité
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er mai 2000.
 Art. 16(14) Disposition transitoire
-Les employeurs visés à l'article 5, alinéa 3, lettre a, du concordat disposent d’un délai de 6 mois dès l’entrée en vigueur de la modification du 11 mai 2016 pour se conformer aux
+Les employeurs viséa à l'article 5, alinéa 3, lettre a, du concordat disposent d’un délai de 6 mois dès l’entrée en vigueur de la modification du 11 mai 2016 pour se conformer aux
 exigences de l’article 2 du présent règlement.
 
 RSG
@@ -224,6 +224,7 @@ Entrée en vigueur
 15.05.2014
 16.12.2015
 11.05.2016
+04.09.2018
 
 30.05.2006
 12.10.2006
@@ -238,6 +239,7 @@ Entrée en vigueur
 15.05.2014
 19.12.2015
 18.05.2016
+04.09.2018
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -256,3 +258,4 @@ a. : chap. II, 6, 8-9, 11
 12. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 13. n.t. : 5/1
 14. n. : (d. : 2 >> 3) 2, 16
+15. n.t. : rectification selon 7C/1, B 2 05 (3/1)
