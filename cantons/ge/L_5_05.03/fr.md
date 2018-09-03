@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2017-04-22"
-source: "https://www.lexfind.ch/tolv/177163/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177164/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -59,8 +59,9 @@ Art. 4 Avis et contrôle préalables
 1 Afin d’en permettre le contrôle, aucun chantier ne peut être ouvert et aucun échafaudage ne peut être dressé avant
 
 d’avoir été annoncé à la direction de l’inspectorat de la construction(31) sur une formule ad hoc fournie par l’administration.
-2 Selon la nature et l’importance des travaux, le département de l’aménagement, du logement et de l’énergie(28) (ciaprès : département) peut exiger de toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou
-la remise de garanties d’ordre réel, dont il détermine la nature et le montant.
+2 Selon la nature et l’importance des travaux, le département du territoire(32) (ci-après : département) peut exiger de
+toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou la remise de garanties d’ordre réel,
+dont il détermine la nature et le montant.
 3 Il est interdit d’utiliser un échafaudage ou tout autre système de protection qui n’a pas, au préalable, été déclaré conforme
 aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté et par la direction de
 l’inspectorat de la construction(31).
@@ -161,14 +162,12 @@ contenant toutes les indications nécessaires concernant la sécurité des trava
 doit être placé sur tout chantier de plus de 10 ouvriers.
 Art. 17 Signalisation
 1 Toutes les mesures de sécurité dictées par les circonstances doivent être prises pour la signalisation des chantiers.
-
-2 La pose de signaux de circulation doit se faire selon les indications du département de l’environnement, des transports et
-de l’agriculture(28).
+2 La pose de signaux de circulation doit se faire selon les indications du département des infrastructures(32).
 
 Art. 18 Occupation du domaine public ou privé(11)
 1 Le département(23) et les communes sont compétents pour délivrer les autorisations d’occuper le domaine public.(17)
-
 2 Sont réservées les dispositions du règlement fixant le tarif des empiétements sur ou sous le domaine public, du 21
+
 décembre 1988.(22)
 3 Toute occupation du domaine public doit faire l’objet d’un examen préalable sur place.(11)
 
@@ -1229,9 +1228,11 @@ de lavage pourvue d’un système d’écoulement adéquat peut être exigée.(1
 Mesures de signalisation et nettoiement des chaussées souillées, débouchés sur la voie publique et
 cheminement des véhicules
 
-6 Le département de l’environnement, des transports et de l’agriculture(28) est compétent pour ordonner, de cas en cas,
-les mesures nécessaires à la signalisation et au nettoiement des chaussées souillées, aux débouchés des chantiers sur la
-voie publique et au cheminement des véhicules lourds.(15)
+6 Le département(32) est compétent pour ordonner, de cas en cas, les mesures nécessaires à la signalisation et au
+
+nettoiement des chaussées souillées, aux débouchés des chantiers sur la voie publique et au cheminement des véhicules
+lourds.(15)
+
 Art. 187 Boisage (voir croquis)
 1 Toute paroi d’excavation d’une profondeur de 1,50 m et plus doit être boisée lorsqu’il n’est pas possible d’éviter que la
 pente du talus dépasse le rapport suivant :
@@ -1570,15 +1571,15 @@ participation régulière aux cours spéciaux,
 réussite des examens théoriques.
 2 La direction de l’inspectorat de la construction(31) perçoit, au moment du dépôt du dossier de candidature, un
 émolument de :
-a) 80 F pour l'octroi d'un permis de machiniste, si le candidat est au bénéfice d'un diplôme reconnu par la direction de
-l’inspectorat de la construction(31);
-b) 115 F pour l'octroi d'un permis de machiniste, si le candidat n'est pas au bénéfice d'un diplôme reconnu par la
+a) 80 francs pour l'octroi d'un permis de machiniste, si le candidat est au bénéfice d'un diplôme reconnu par la direction
+de l’inspectorat de la construction(31);
+b) 115 francs pour l'octroi d'un permis de machiniste, si le candidat n'est pas au bénéfice d'un diplôme reconnu par la
 
 direction de l’inspectorat de la construction(31);
-c) 260 F pour l'octroi d'un permis de conducteur d'engins de terrassement;
-d) 240 F pour l'octroi d'un permis de conducteur d’engins de levage.(22)
+c) 260 francs pour l'octroi d'un permis de conducteur d'engins de terrassement;
+d) 240 francs pour l'octroi d'un permis de conducteur d’engins de levage.(22)
 
-3 L'émolument pour la délivrance d'un duplicata du permis s'élève à 20 F.(22)
+3 L'émolument pour la délivrance d'un duplicata du permis s'élève à 20 francs.(22)
 
 Art. 236 Commission des cours
 1 Les cours spéciaux que doivent suivre les candidats à un titre de capacité sont organisés par une commission consultative
@@ -1800,9 +1801,9 @@ Engagement
 
 2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable de la direction de l’inspectorat de la
 
-construction(31) et d’une autorisation du département de la sécurité et de l’économie(28) que s’il n’existe pas d’autres
-moyens techniques adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement
-disproportionné compte tenu des travaux à effectuer.(17)
+construction(31) et d’une autorisation du département de la sécurité(32) que s’il n’existe pas d’autres moyens techniques
+adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement disproportionné compte tenu
+des travaux à effectuer.(17)
 Chute d’installations
 
 3 L’intervenant doit s’assurer que tout risque de chute d’installations ou de matériaux est éliminé, notamment les
@@ -2037,7 +2038,7 @@ l’office de contrôle des Services industriels de Genève.
 
 Chapitre VIII Explosifs et liquides inflammables
 Art. 328 Explosifs
-1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité et de l’économie(28).
+1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité(32).
 
 2 Les formules de demande d’autorisation peuvent être obtenues auprès du service des armes, explosifs et autorisations de
 la police.(30)
@@ -2052,9 +2053,10 @@ du 25 novembre 1987, doivent être observées.
 
 Chapitre IX Contrôles et sanctions
 Art. 330 Inspection
-1 Le personnel assermenté du département de l’aménagement, du logement et de l’énergie, du département de la sécurité
-et de l’économie et du département de l’environnement, des transports et de l’agriculture a le droit d’inspecter en tout
-temps les chantiers et de constater et signaler les infractions au présent règlement.(29)
+1 Le personnel assermenté du département(32), du département de la sécurité(32) et du département des
+
+infrastructures(32) a le droit d’inspecter en tout temps les chantiers et de constater et signaler les infractions au présent
+règlement.(29)
 Saisie
 
 2 Il a le droit de saisir tout objet afin d’assurer la mise hors service de machines ou de choses défectueuses ou dangereuses.
@@ -2067,8 +2069,8 @@ l’inspectorat de la construction(31) si la sécurité des ouvriers ou du publi
 2 Si la durée de cette interdiction doit se prolonger au-delà de 48 heures, elle est ordonnée par arrêté du département(23).
 Art. 333 Accident de chantier
 1 Tout accident de chantier qui provoque un décès ou appelle l’intervention d’un médecin ou l’évacuation d’un blessé doit être
-immédiatement annoncé par téléphone à la police et à la direction de l’inspectorat de la construction(31).
 
+immédiatement annoncé par téléphone à la police et à la direction de l’inspectorat de la construction(31).
 2 Aucune modification ne doit être apportée à l’état des lieux avant que l’enquête et les constatations techniques aient pu
 être faites, sous réserve des mesures destinées à porter secours aux victimes.
 3 Tout dégât matériel important avec ou sans victime doit être également annoncé à la direction de l’inspectorat de la
@@ -2080,9 +2082,7 @@ les installations diverses.
 
 Chapitre X Dispositions finales et transitoires
 Art. 335(17) Application et entrée en vigueur
-
-Le département de l’aménagement, du logement et de l’énergie(28) est chargé de l’application du présent règlement qui
-entre vigueur le 1er octobre 1958.
+Le département(32) est chargé de l’application du présent règlement qui entre vigueur le 1er octobre 1958.
 Art. 336 Clause abrogatoire
 Sont abrogées toutes dispositions contraires au présent règlement et notamment :
 a) le règlement concernant les précautions à prendre pour éviter les accidents sur les chantiers de construction et de
@@ -2346,3 +2346,9 @@ de la construction » : 3/2, 3/3, 3/4, 4/1, 4/3, 6/1, 7/2, 7/4, 9, 18/4, 21/2, 2
 12.04.2017
 
 22.04.2017
+
+32. n.t. : rectification selon 7C/1, B 2 05 (4/2, 17/2, 186/6, 266/2, 328/1, 330/1, 335)
+
+04.09.2018
+
+04.09.2018
