@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2016-08-03"
-source: "https://www.lexfind.ch/tolv/178578/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ de l'ordonnance fédérale réglant le placement d'enfants à des fins d'entreti
 structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003;(7)
 b) la mission de la commission cantonale et de l’observatoire de la petite enfance. (3)
 Art. 2 Autorité d'application et d'exécution
-1 Le département de l'instruction publique, de la culture et du sport (6) (ci‑après : département), soit pour lui la direction générale de l’office de l’enfance et de la jeunesse (9), agit en tant
-qu’autorité de surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
+1 Le département de l'instruction publique, de la formation et de la jeunesse (15) (ci‑après : département), soit pour lui la direction générale de l’office de l’enfance et de la jeunesse (9),
+agit en tant qu’autorité de surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
 2 Par ailleurs, le service de santé de l’enfance et de la jeunesse (9) est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément
 à l’article 8 de la loi sur l’office de l’enfance et de la jeunesse(10), du 28 juin 1958.
 
@@ -258,8 +258,8 @@ Art. 1 Accueillante familiale et employeur
 1 Est considérée comme accueillante familialePour faciliter la lecture du document, le féminin est utilisé pour désigner les deux sexes. la personne autorisée, au sens de la loi, soit celle
 qui, publiquement s'offre à accueillir régulièrement dans son cadre familial, à la journée et contre rémunération, des enfants de moins de 12 ans.
 2 Pour pouvoir pratiquer l’accueil familial de jour au sens de la loi, l'accueillante familiale doit être au bénéfice d’une autorisation officielle du département de l’instruction publique, de la
-culture et du sport (ci-après : département). Cette autorisation est délivrée avec la spécification du nom de l’accueillante familiale et du nombre maximal d'enfants pouvant être accueillis
-simultanément au domicile de l'accueillante familiale.
+formation et de la jeunesse(15) (ci‑après : département). Cette autorisation est délivrée avec la spécification du nom de l’accueillante familiale et du nombre maximal d'enfants pouvant
+être accueillis simultanément au domicile de l'accueillante familiale.
 3 Est considérée comme employeur la structure de coordination communale, intercommunale ou privée, qui propose aux parents des places d'accueil chez une accueillante familiale,
 gère les montants payés par les parents et, cas échéant, les subventions. Pour pouvoir fonctionner en tant qu'employeur, la structure de coordination doit être au bénéfice d'une
 autorisation d'exploitation délivrée par le département.
@@ -511,6 +511,7 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 13. n.t. : 25/1a 2°
 14. n. : (d. : 9/3-6 >> 9/4-7) 9/3;
 n.t. : 9/2, 23, 24/1, 25/1
+15. n.t. : rectification selon 7C/1, B 2 05 (2/1, annexe (1/2))
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -527,3 +528,4 @@ n.t. : 9/2, 23, 24/1, 25/1
 08.10.2014 15.10.2014
 19.08.2015 01.09.2015
 27.07.2016 03.08.2016
+04.09.2018 04.09.2018
