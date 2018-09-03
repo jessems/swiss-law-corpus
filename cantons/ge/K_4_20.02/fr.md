@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 20.02"
 title: "Règlement relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176893/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 Compétence – En général
-1 Le département de l'emploi, des affaires sociales et de la santé (7) (ci-après : département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée
-d'appliquer la loi.
-2 Demeurent toutefois réservées les attributions conférées au département de la sécurité et de l’économie (7) et aux autorités judiciaires.
+1 Le département de l'emploi et de la santé (8) (ci-après : département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée d'appliquer la loi.
+2 Demeurent toutefois réservées les attributions conférées au département de la sécurité (8) et aux autorités judiciaires.
 Art. 2 (3) Département
 Le département délivre aux établissements hospitaliers, aux instituts de recherche scientifique ainsi qu'aux autorités cantonales et communales les autorisations prévues aux articles 14
 et 14a de la loi fédérale.
@@ -91,8 +90,8 @@ f) l'état du stock.
 3 Concernant les substances soumises à contrôle du tableau b, il peut être renoncé à tenir la comptabilité prévue à l'article 57 de l'ordonnance fédérale pour autant que les éléments
 exigés par cette comptabilité puissent être obtenus par un moyen électronique et fournis rapidement à la demande de l'autorité.
 Art. 12(3) Inventaires
-
 1 Les personnes visées à l'article 11, alinéa 1, sont tenues d'arrêter au 31 décembre un relevé exact des quantités de stupéfiants des tableaux a, d et e qu'elles détiennent.
+
 2 Un inventaire peut être demandé. Les personnes responsables remplissent et signent les formules d'inventaire remises par le pharmacien cantonal et les retournent à ce dernier pour
 le 1er février au plus tard. Ces inventaires doivent répertorier la totalité des mouvements effectués pendant l'année écoulée, y compris pour les stupéfiants dont le stock est à zéro en
 fin d'année.
@@ -184,11 +183,13 @@ Entrée en vigueur
 03.09.2012
 12.02.2014
 15.05.2014
+04.09.2018
 
 25.04.2012
 03.09.2012
 19.02.2014
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
@@ -200,3 +201,4 @@ a. : 9, 13, 20/2
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 6. n. : 3/3; n.t. : 3 (note)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
