@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2016-05-14"
-source: "https://www.lexfind.ch/tolv/170791/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170792/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ Art. 4 Définition
 1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en
 âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et
 des soins sans justifier un traitement hospitalier.
-2 Les établissements peuvent, moyennant une dérogation du département de l'emploi, des affaires sociales et de la santé (3) (ci-après : département), accueillir des personnes plus
-jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
+2 Les établissements peuvent, moyennant une dérogation du département de l'emploi et de la santé (5) (ci-après : département), accueillir des personnes plus jeunes, dont l'état de
+santé physique et psychique nécessite un encadrement médico-social.
 Art. 5 Compétences cantonales
 1 Le Conseil d'Etat :
 a) s'assure de la complémentarité et de la coordination des activités des établissements avec les autres modes, hospitalier et domiciliaire, de prise en charge des personnes
@@ -220,7 +220,7 @@ domaines de compétence.
 Art. 37 Nature des sanctions
 1 Les sanctions administratives suivantes peuvent être prononcées par le département :
 a) l'avertissement;
-b) l'amende jusqu'à 60 000 F;
+b) l'amende jusqu'à 60 000 francs;
 c) la limitation de l'autorisation d'exploitation;
 d) le retrait, temporaire ou définitif, de l'autorisation d'exploitation.
 2 L'amende est cumulable avec les autres sanctions.
@@ -290,14 +290,17 @@ Entrée en vigueur
 14.09.2012
 15.05.2014
 18.03.2016
+04.09.2018
 
 01.01.2011
 23.03.2013
 15.05.2014
 14.05.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (38/2)
 2. n. : (d. : 17/3 >> 17/4) 17/3
 3. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 4. n. : 42/8; a. : 17/3 (d. : 17/4 >> 17/3)
+5. n.t. : rectification selon 7C/1, B 2 05 (4/2)
