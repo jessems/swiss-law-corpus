@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2017-02-21"
-source: "https://www.lexfind.ch/tolv/177002/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Art. 1 (6) Fonds de compensation
 a) 50% pour les équipements communaux;
 b) 50% pour le fonds de compensation agricole créé par la loi sur la promotion de l’agriculture, du 21 octobre 2004.
 Sont réservées les indemnités à verser en application de l’article 30F de la loi.
-2 Le département de l’aménagement, du logement et de l’énergie (10) (ci‑après : département) gère le fonds de compensation de l’article 30D de la loi et établit à l’attention du Conseil
-d’Etat le rapport que ce dernier doit présenter au Grand Conseil, à la fin de chaque législature, conformément à l’article 30D, alinéa 4, de la loi.
+2 Le département du territoire (13) (ci-après : département) gère le fonds de compensation de l’article 30D de la loi et établit à l’attention du Conseil d’Etat le rapport que ce dernier doit
+présenter au Grand Conseil, à la fin de chaque législature, conformément à l’article 30D, alinéa 4, de la loi.
 3 Par équipements communaux au sens de l’article 30D, alinéa 1, lettre a, de la loi et de l’alinéa 1, lettre a, du présent article, il faut entendre toutes les constructions et installations à la
 charge des communes suite à l’adoption d’une mesure d’aménagement, notamment les infrastructures de quartier liées à la petite enfance et aux écoles primaires, à l’activité
 socioculturelle ou à celle des associations locales, ainsi que celles liées à l’aménagement d’espaces et de parcs publics intégrant la nature en ville, y compris les terrains nécessaires à
@@ -50,20 +50,20 @@ d’équipements communaux visés à l’article 30D, alinéa 1, lettre a, de la
 
 Section 2(6) Taxe sur la plus-value
 Art. 3 (9) Taxation
-Le département des finances est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir à l'office du registre foncier et de la mensuration
-officielle(10) les mentions relatives aux décisions de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures
+Le département des finances et des ressources humaines (13) est compétent pour procéder à la taxation prévue à l’article 30J de la loi, ainsi que pour requérir à l'office du registre
+foncier(13) les mentions relatives aux décisions de taxation entrées en force. Il fonde notamment ses décisions sur la base des indications pertinentes en matière de mesures
 d’aménagement du territoire que lui fournit régulièrement le département (10).
 Art. 3A (8) Exonération
 L'Etat et les communes sont exonérés de la taxe prévue par l’article 30J de la loi.
 Art. 4 (6) Révision
-1 Le département des finances est compétent pour procéder, le cas échéant, à la révision de la taxe.
+1 Le département des finances et des ressources humaines (13) est compétent pour procéder, le cas échéant, à la révision de la taxe.
 2 Sont de nature à influencer sensiblement les possibilités de mise en valeur du terrain, au sens de l’article 30L de la loi, les éléments postérieurs à la taxation qui ont pour effet de
-provoquer une différence de valeur du terrain égale ou supérieure à 100 000 F par rapport à la valeur de ce même terrain après déclassement retenue par la décision initiale de
+provoquer une différence de valeur du terrain égale ou supérieure à 100 000 francs par rapport à la valeur de ce même terrain après déclassement retenue par la décision initiale de
 taxation.
 Art. 5 (9) Obligations de l’aliénateur
-Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser immédiatement le département des finances, au plus tard lors du dépôt de l'acte à
-l'office du registre foncier et de la mensuration officielle (10). Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K de
-la loi est définie par l’article 80, alinéa 4, de la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
+Le propriétaire qui aliène un bien-fonds qui fait l’objet d’une décision de taxation est tenu d'en aviser immédiatement le département des finances et des ressources humaines (13), au
+plus tard lors du dépôt de l'acte à l'office du registre foncier(13). Il lui communique simultanément une copie certifiée conforme de cet acte. La notion d’aliénation au sens de l’article 30K
+de la loi est définie par l’article 80, alinéa 4, de la loi générale sur les contributions publiques, du 9 novembre 1887, applicable par analogie.
 Art. 6 (6) Adaptation du montant de la taxe
 1 L’adaptation prévue à l’article 30I de la loi est calculée en fonction de l’évolution de l’indice suisse des prix à la consommation (base décembre 2010 = 100).
 2 Le calcul tient compte de l’indice du mois au cours duquel le bordereau de taxation initial a été notifié (indice de référence), et de l’indice du troisième mois qui précède celui au cours
@@ -71,8 +71,8 @@ duquel la créance devient exigible selon l’article 30K de la loi. Aucune adap
 de taxation initial.
 3 L’adaptation selon les alinéas 1 et 2 porte sur le montant de la taxe révisée le cas échéant.
 Art. 7 (6) Recouvrement
-Le département des finances est compétent pour procéder au recouvrement des créances exigibles découlant de taxations définitives et notamment pour requérir, le cas échéant,
-l’inscription au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
+Le département des finances et des ressources humaines (13) est compétent pour procéder au recouvrement des créances exigibles découlant de taxations définitives et notamment
+pour requérir, le cas échéant, l’inscription au registre foncier de l’hypothèque légale prévue à l’article 30M de la loi.
 
 Chapitre II(6) Surfaces d’assolement
 Art. 8 (6) Plan
@@ -92,6 +92,7 @@ Décision
 modifications. L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.
 5 Le plan fait l’objet de révisions périodiques; il peut être adapté, notamment lorsque des surfaces d’assolement sont remplacées par des surfaces compensatoires.
 6 Le Conseil d’Etat est compétent pour abroger ou modifier le plan des surfaces d’assolement. Dans l’une ou l’autre de ces hypothèses, les alinéas 1 à 3 ne sont pas applicables. La
+
 décision est publiée dans la Feuille d’avis officielle. (4)
 
 Chapitre III(11) Zones réservées
@@ -138,6 +139,7 @@ Entrée en vigueur
 15.05.2014
 17.06.2015
 21.02.2017
+04.09.2018
 
 25.09.1993
 01.01.1994
@@ -151,6 +153,7 @@ Entrée en vigueur
 15.05.2014
 24.06.2015
 21.02.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 2
@@ -165,3 +168,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/1b, 2/3, 3, 5, 9/1)
 11. n. : (d. : chap. III >> chap. IV) chap. III, ( d. : 10 >> 11) 10
 12. n.t. : rectification selon 7C/1, B 2 05 (10/3)
+13. n.t. : rectification selon 7C/1, B 2 05 (1/2, 3, 4/1, 5, 7)
