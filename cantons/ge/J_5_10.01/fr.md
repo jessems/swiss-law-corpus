@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/178181/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -88,7 +88,7 @@ a) les statuts de la caisse;
 b) la liste de ses représentants;
 c) la liste contenant nom, prénom, raison sociale et adresse des employeurs et personnes exerçant une activité indépendante qu’elle regroupe;
 d) l’indication du nombre des salariés occupés par chaque employeur mentionné à la lettre c.
-2 Le département de l’emploi, des affaires sociales et de la santé (10) (ci-après : département) statue par écrit dans les 3 mois dès la réception de la demande complète. (2)
+2 Le département de la cohésion sociale (15) (ci-après : département) statue par écrit dans les 3 mois dès la réception de la demande complète. (2)
 Art. 6 Procédure d'autorisation pour une caisse d'allocations familiales privée gérée par une caisse de compensation AVS (art. 14, al. 2, de la loi)
 1 Ces caisses doivent s'annoncer par écrit auprès du fonds cantonal de compensation des allocations familiales et joindre l'attestation de l'Office fédéral des assurances sociales
 autorisant la caisse de compensation concernée à gérer une caisse d'allocations familiales.
@@ -145,13 +145,13 @@ versées.(14)
 Art. 13 Fixation et perception des contributions (art. 30 de la loi)
 1 Les contributions sont perçues selon les mêmes modalités et dans les mêmes intervalles que les cotisations dues à l’assurance-vieillesse et survivants fédérale. La caisse peut
 cependant prélever les contributions :
-a) annuellement, si elles ne dépassent pas 150 F;
-b) semestriellement, si elles s’élèvent à 151 F au moins et à 300 F au plus;
-c) trimestriellement, si elles s’élèvent à 301 F au moins et à 1 200 F au plus;
+a) annuellement, si elles ne dépassent pas 150 francs;
+b) semestriellement, si elles s’élèvent à 151 francs au moins et à 300 francs au plus;
+c) trimestriellement, si elles s’élèvent à 301 francs au moins et à 1 200 francs au plus;
 d) mensuellement, dans les autres cas.
 2 Les employeurs remettent à la caisse copie des déclarations des salaires faites à l’intention des organes de l’assurance-vieillesse et survivants.
 3 Les personnes de condition indépendante fournissent à la caisse copie des décisions de cotisations personnelles dues à l’assurance-vieillesse et survivants fédérale. Elles paient une
-contribution annuelle d'au moins 120 F.
+contribution annuelle d'au moins 120 francs.
 Art. 14 Fonds cantonal de compensation des allocations familiales (art. 32 de la loi)
 1 Le fonds cantonal de compensation des allocations familiales :
 a) encaisse les excédents provenant des contributions versées aux caisses d’allocations familiales publiques et privées en vertu de la loi;
@@ -234,6 +234,7 @@ Entrée en vigueur
 11.11.2015
 25.11.2015
 01.11.2017
+04.09.2018
 
 01.01.2009
 11.11.2010
@@ -249,6 +250,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2018
+04.09.2018
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
@@ -265,3 +267,4 @@ Modifications :
 12. n.t. : 12/1
 13. n.t. : 12/2
 14. n.t. : 12/2
+15. n.t. : rectification selon 7C/1, B 2 05 (5/2)
