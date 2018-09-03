@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2015-01-23"
-source: "https://www.lexfind.ch/tolv/171108/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -106,8 +106,8 @@ b) les entreprises publiques ou privées en Suisse qui sont autorisées à forme
 c) les établissements de formation privés qui offrent des cours dans le cadre de professions ou de formations reconnues au plan fédéral, intercantonal ou cantonal, s'ils sont au
 bénéfice d'une autorisation. (1)
 2 Les établissements de formation ne sont reconnus que s'ils délivrent un diplôme reconnu par le canton ou la Confédération.
-3 Sur proposition du département de l'instruction publique, de la culture et du sport, le Conseil d'Etat peut reconnaître d'autres établissements de formation, pour autant qu'ils puissent
-justifier d'une qualité de formation équivalente.
+3 Sur proposition du département de l'instruction publique, de la formation et de la jeunesse (7), le Conseil d'Etat peut reconnaître d'autres établissements de formation, pour autant
+qu'ils puissent justifier d'une qualité de formation équivalente.
 Art. 13 Délai pour le dépôt de la demande
 Les demandes de bourses ou de prêts doivent être déposées au plus tard 6 mois après le début de l'année scolaire ou académique. Les aides financières ne sont octroyées que pour
 l'année de formation en cours.
@@ -194,10 +194,10 @@ Art. 21 Obligation d'informer
 financière.
 2 Les bénéficiaires des aides financières sont tenus de communiquer immédiatement toute modification relative aux données personnelles servant de base de calcul.
 Art. 22 Montants des bourses et prêts d'études
-1 Le montant maximum annuel des bourses et/ou prêts d'études s'élève à 12 000 F pour le niveau secondaire II et à 16 000 F pour le niveau tertiaire.
-2 Le maximum annuel prévu à l'alinéa 1 est augmenté de 4 000 F par enfant à charge de la personne en formation.
-3 La bourse n'est pas octroyée lorsqu'elle n'atteint pas 500 F.
-4 La somme totale des prêts ne peut pas dépasser 50 000 F par personne en formation.
+1 Le montant maximum annuel des bourses et/ou prêts d'études s'élève à 12 000 francs pour le niveau secondaire II et à 16 000 francs pour le niveau tertiaire.
+2 Le maximum annuel prévu à l'alinéa 1 est augmenté de 4 000 francs par enfant à charge de la personne en formation.
+3 La bourse n'est pas octroyée lorsqu'elle n'atteint pas 500 francs.
+4 La somme totale des prêts ne peut pas dépasser 50 000 francs par personne en formation.
 Art. 23 Cas particuliers
 1 Lors de l'octroi des bourses et des prêts d'études, il est tenu compte des particularités que comportent les filières d'études en matière d'organisation dans le temps ou de contenu.
 2 La bourse peut être complétée par un prêt lorsqu'une formation fortement structurée rend plus difficile l'exercice d'une activité professionnelle en parallèle. Il en va de même lorsque
@@ -228,10 +228,10 @@ justificatives, dans un délai de 30 jours à compter de la notification.
 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt.
 3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (3) dans un délai de 30 jours, dès sa notification.
 Art. 29 Sanctions pénales
-1 A moins d'encourir une peine plus sévère en vertu du code pénal suisse, sera puni d’une amende pouvant s’élever jusqu’à 10 000 F celui qui :
+1 A moins d'encourir une peine plus sévère en vertu du code pénal suisse, sera puni d’une amende pouvant s’élever jusqu’à 10 000 francs celui qui :
 a) étant astreint à donner des renseignements, en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
 b) par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, une prestation indue.
-2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la cohésion sociale (7) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007 (3), s'applique.
 
 Chapitre VI Dispositions finales et transitoires
@@ -281,12 +281,14 @@ Entrée en vigueur
 15.05.2014
 05.06.2014
 23.01.2015
+04.09.2018
 
 01.04.2014
 09.09.2013
 15.05.2014
 06.09.2014
 23.01.2015
+04.09.2018
 
 Modifications :
 1. n. : (d. : 18/4 >> 18/5) 18/4;
@@ -296,3 +298,4 @@ n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
 5. n.t. : 18/2
 6. n.t. : rectification selon 216A/3a, B 1 01 (11/2c)
+7. n.t. : rectification selon 7C/1, B 2 05 (12/3, 29/2)
