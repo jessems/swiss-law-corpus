@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.01"
 title: "Règlement sur le protocole"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/180043/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31898"
 format: "pdf"
 ---
@@ -85,8 +85,8 @@ Lorsqu'un conseiller fédéral prononce un discours, la parole lui est donnée e
 
 Chapitre IV Prestations de serment
 Art. 11 Prestation de serment du Conseil d’Etat
-1 La prestation de serment du Conseil d’Etat est organisée par le secrétariat général du Grand Conseil, en collaboration avec le département présidentiel (2). Elle se déroule au temple
-de Saint-Pierre.
+1 La prestation de serment du Conseil d’Etat est organisée par le secrétariat général du Grand Conseil, en collaboration avec la chancellerie d'Etat (3). Elle se déroule au temple de
+Saint-Pierre.
 2 La présence des membres du Conseil d’Etat et du Grand Conseil est obligatoire.
 3 Les invités sont :
 a) le procureur général;
@@ -113,8 +113,8 @@ Art. 12 Prestation de serment du Grand Conseil
 La prestation de serment du Grand Conseil est régie par la constitution de la République et canton de Genève, du 24 mai 1847, et par la loi portant règlement du Grand Conseil de la
 République et canton de Genève, du 13 septembre 1985.
 Art. 13 Prestation de serment du pouvoir judiciaire
-1 La prestation de serment des magistrats du pouvoir judiciaire est organisée par le secrétariat général du Grand Conseil, en collaboration avec le département présidentiel (2). Elle se
-déroule au temple de Saint-Pierre.
+1 La prestation de serment des magistrats du pouvoir judiciaire est organisée par le secrétariat général du Grand Conseil, en collaboration avec la chancellerie d'Etat (3). Elle se déroule
+au temple de Saint-Pierre.
 2 La présence des membres du Conseil d’Etat, des députés et des magistrats du pouvoir judiciaire est obligatoire.
 3 Les invités sont :
 a) les députés genevois aux Chambres fédérales;
@@ -134,7 +134,7 @@ c) discours du procureur général;
 d) discours du président du Grand Conseil;
 e) clôture de la cérémonie.
 Art. 14 Prestation de serment des conseillers administratifs, maires et adjoints
-1 La prestation de serment des conseillers administratifs, maires et adjoints est organisée par le département présidentiel (2). Elle se déroule au temple de Saint-Pierre.
+1 La prestation de serment des conseillers administratifs, maires et adjoints est organisée par la chancellerie d'Etat (3). Elle se déroule au temple de Saint‑Pierre.
 2 La présence des membres du Conseil d’Etat et des conseillers administratifs, maires et adjoints est obligatoire.
 3 Les invités sont :
 a) les députés genevois aux Chambres fédérales;
@@ -154,14 +154,14 @@ b) prestation de serment des conseillers administratifs, maires et adjoints;
 c) discours du conseiller d’Etat chargé des communes;
 d) clôture de la cérémonie.
 Art. 15 Prestation de serment des juges prud’hommes
-1 La prestation de serment des juges prud’hommes est organisée par le département présidentiel (2), en collaboration avec le secrétariat général du pouvoir judiciaire.
+1 La prestation de serment des juges prud’hommes est organisée par la chancellerie d'Etat (3), en collaboration avec le secrétariat général du pouvoir judiciaire.
 2 La présence d’une délégation du Conseil d’Etat et des juges prud’hommes est obligatoire.
 3 Les invités sont :
 a) les députés au Grand Conseil;
 b) le procureur général;
 c) le Conseil administratif de la Ville de Genève et le président du Conseil municipal;
 d) les juges fédéraux genevois;
-e) les députés genevois aux chambres fédérales;
+e) les députés genevois aux Chambres fédérales;
 f) les présidents de juridictions;
 g) les secrétaires généraux des départements;
 h) le président de l’Association des communes genevoises;
@@ -175,7 +175,7 @@ c) message d’un magistrat du pouvoir judiciaire;
 d) discours d’un membre du Conseil d’Etat;
 e) clôture de la cérémonie.
 Art. 16 Prestation de serment des écoles de police
-1 La prestation de serment des écoles de police est organisée par le département présidentiel (2). Elle se déroule sur la promenade de la Treille.
+1 La prestation de serment des écoles de police est organisée par la chancellerie d'Etat (3). Elle se déroule sur la promenade de la Treille.
 2 La présence d’une délégation du Conseil d’Etat, de l’état-major de la police et des policiers prêtant serment est obligatoire.
 3 Les invités sont :
 a) le bureau du Grand Conseil;
@@ -188,7 +188,7 @@ b) prestation de serment des policiers;
 c) discours d’un membre du Conseil d’Etat;
 d) clôture de la cérémonie.
 Art. 17 Prestation de serment des notaires
-1 La prestation de serment des notaires est organisée par le département présidentiel (2).
+1 La prestation de serment des notaires est organisée par la chancellerie d'Etat (3).
 2 La présence des membres du Conseil d’Etat et des notaires prêtant serment est obligatoire.
 3 Le Conseil d’Etat peut inviter d’autres personnes.
 4 La cérémonie est publique.
@@ -289,7 +289,7 @@ alinéa 1.
 
 Chapitre VIII Obsèques
 Art. 34 Généralités
-1 Les obsèques officielles sont organisées par le département présidentiel (2), en accord avec la famille du défunt, lorsque ce dernier est conseiller d’Etat, président du Grand Conseil,
+1 Les obsèques officielles sont organisées par la chancellerie d'Etat (3), en accord avec la famille du défunt, lorsque ce dernier est conseiller d’Etat, président du Grand Conseil,
 procureur général ou chancelier d’Etat.
 2 Les désirs du défunt ou de sa famille sont déterminants.
 3 Lorsque le Conseil d’Etat est représenté aux obsèques, il est toujours accompagné d’un huissier et une couronne est envoyée. Une lettre de condoléances est adressée à la famille du
@@ -316,7 +316,7 @@ Officier supérieur
 Art. 36 Autorités genevoises
 Conseiller d’Etat
 
-1 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée selon le protocole établi par le département présidentiel (2).
+1 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée selon le protocole établi par la chancellerie d'Etat (3).
 Président du Grand Conseil
 
 2 Le Conseil d’Etat in corpore assiste aux obsèques. La cérémonie est réglée en accord avec le bureau du Grand Conseil.
@@ -590,10 +590,13 @@ Entrée en vigueur
 
 11.11.2013
 25.06.2014
+04.09.2018
 
 11.11.2013
 02.07.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (annexe (ch. 9d, ch. 15e))
 2. n.t. : Remplacement de « la chancellerie d’Etat » par « le département présidentiel » : 11/1, 13/1, 14/1, 15/1, 16/1, 17/1, 34/1, 36/1
+3. n.t. : rectification selon 7C/1, B 2 05 (11/1, 13/1, 14/1, 15/1, 16/1, 17/1, 34/1, 36/1)
