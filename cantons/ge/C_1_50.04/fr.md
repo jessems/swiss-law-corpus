@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 50.04"
 title: "Règlement concernant l’octroi de subventions en faveur de la formation sportive des jeunes"
 lang: "fr"
-version: "2015-05-15"
-source: "https://www.lexfind.ch/tolv/180340/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31988"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 (1) Principe
 atteignent l’âge de 9 ans), en octroyant une aide financière aux sociétés et aux associations sportives du canton (ci-après : organisations) assurant une telle formation.
 2 Cette aide est complémentaire aux prestations du mouvement « Jeunesse et Sport » réservé aux jeunes sportifs de 10 à 20 ans révolus en vertu de la loi fédérale.
 Art. 2 Département compétent
-Le département de l’instruction publique, de la culture et du sport (2) (ci‑après : département) est chargé de l’application des dispositions du présent règlement.
+Le département de la cohésion sociale (5) (ci-après : département) est chargé de l’application des dispositions du présent règlement.
 Art. 3 Conditions
 Une subvention, calculée sur la base du nombre des participants et du nombre des séances d’entraînement, peut être accordée aux organisations qui :
 a) sont sans but lucratif;
@@ -68,12 +68,14 @@ Entrée en vigueur
 20.08.2014
 01.04.2015
 15.05.2015
+04.09.2018
 
 01.07.1994
 18.05.2010
 27.08.2014
 08.04.2015
 15.05.2015
+04.09.2018
 
 Modifications et commentaire :
 1. n.t. : 1
@@ -81,3 +83,4 @@ Modifications et commentaire :
 3. n.t. : 6
 4. n.t. : 3°cons., 7
 a. changement de la référence du règlement (anc. B 6 15.04)
+5. n.t. : rectification selon 7C/1, B 2 05 (2)
