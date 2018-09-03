@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177639/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -26,11 +26,11 @@ Titre I Autorités
 Art. 1 (11) Autorités compétentes
 Autorité d'application
 
-1 L'autorité compétente en matière de tourisme est le département de la sécurité et de l'économie (17) (ci-après : département).
+1 L'autorité compétente en matière de tourisme est le département de la sécurité (21) (ci-après : département).
 Autorité de perception
 
-2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département des finances, soit pour lui l'administration fiscale cantonale (art. 8, 20 et
-25 de la loi).
+2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département des finances et des ressources humaines (20), soit pour lui
+l'administration fiscale cantonale (art. 8 et 25(20) de la loi).
 Art. 2 (11)
 
 Titre II Organismes en charge du tourisme
@@ -539,10 +539,6 @@ Modifications du 24 juillet 2013
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand
 Conseil et du Conseil d’Etat.
 
-ANNEXES
-Plan secteur A aéroport
-Plan secteur A centre-ville
-
 RSG
 
 Intitulé
@@ -601,6 +597,8 @@ a. : 5A, 6, chap. II du titre II
 28.10.2015
 19. n. : 29/6; n.t. : 9/2, 29/1, 29/2, 29/3, 29/4
 18.11.2015
+20. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
+04.09.2018
 
 18.06.1994
 
@@ -626,3 +624,4 @@ Modifications :
 15.05.2014
 01.01.2016
 01.01.2016
+04.09.2018
