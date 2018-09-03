@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/179401/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31808"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ D 3 18
 
 Tableau historique
 du 26 juin 2008
-(Entrée en vigueur : 1 er janvier 2009)
+(Entrée en vigueur : 1er janvier 2009)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -35,8 +35,8 @@ Art. 2 Hiérarchie des normes
 2 Les dispositions de la loi de procédure fiscale, contenues dans la 1 re partie et la 2 e partie, titres I et II et IV à VI, sont applicables à la procédure de perception, pour autant que la
 présente loi n'y déroge pas.
 Art. 3 Autorité compétente
-Le département des finances (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des
-intérêts régis par celle-ci.
+Le département des finances et des ressources humaines (8) (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la
+présente loi s'applique et des intérêts régis par celle-ci.
 
 Titre II Perception des impôts périodiques
 Chapitre I Perception provisoire
@@ -86,11 +86,11 @@ montants payés.
 respectivement et au plus tard jusqu'au terme général d'échéance.
 4 Durant la période mentionnée à l'alinéa 3, il est tenu compte des versements volontaires, à la date du paiement, et des transferts de crédits, à la date du transfert.
 5 Le Conseil d'Etat fixe, par voie réglementaire, les modalités d'application de la présente disposition.
+
 Art. 10 Recalcul des intérêts sur acomptes
 1 Lorsque le montant de l'impôt qui découle d'une décision ou d'un jugement entrés en force est inférieur à celui facturé au titre d'acomptes, l'intérêt est calculé dans les limites des
 acomptes recalculés selon le montant de l'impôt.
 2 Lorsque le contribuable a obtenu la diminution ou la suppression de ses acomptes et que le montant de l'impôt est supérieur au montant total des acomptes ainsi modifiés, l'intérêt est
-
 calculé en tenant compte des acomptes recalculés selon le montant de l'impôt, mais au plus selon celui des acomptes facturés initialement.
 
 Section 4 Décompte intermédiaire
@@ -164,6 +164,7 @@ Le solde du décompte final, en faveur de l'Etat, porte intérêt moratoire, s'i
 
 Titre III Perception des autres impôts, rappels d'impôt, amendes, intérêts et frais
 Chapitre I Principes
+
 Art. 21 Bases de la perception
 Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçus sur la base d’une décision de taxation ou d'un prononcé.
 Art. 22 Contenu de la décision
@@ -172,7 +173,6 @@ Art. 22 Contenu de la décision
 ainsi que les éléments prévus à l'article 36, alinéas 2 et 3, de la loi de procédure fiscale.
 3 Chaque impôt, y compris les intérêts et les frais y relatifs, fait l'objet d'un bordereau séparé. De même en est-il du rappel d'impôt et des intérêts moratoires qui y sont liés et de
 l'amende prononcée suite à une procédure de soustraction, y compris les frais résultant de la procédure pénale.
-
 4 La décision de taxation et le prononcé indiquent les voies de droit et les délais y relatifs.
 
 Chapitre II Echéance, délais de paiement et de remboursement
@@ -241,6 +241,7 @@ perçus sur la base d'une taxation conjointe.
 2 Lorsque des montants d'impôt perçus auprès de contribuables mariés, qui faisaient ménage commun, doivent être remboursés après leur divorce ou leur séparation en droit ou de
 fait, le remboursement est effectué par moitié à chacun d'eux. Les époux ou ex-époux peuvent toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée
 par chacun d'eux prévoyant une clé de répartition différente.
+
 3 Dans le cas de transferts de crédit ou de compensation par le département, les alinéas 1 et 2 sont applicables par analogie.
 4 Les alinéas 1 à 3 sont applicables par analogie aux partenaires enregistrés, conformément à la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin
 2004.
@@ -248,12 +249,11 @@ par chacun d'eux prévoyant une clé de répartition différente.
 Section 2 Restitution
 Art. 32 Restitution : montants payés par erreur
 1 Le contribuable peut demander la restitution d'un montant payé par erreur, s'il ne le devait pas ou ne le devait qu'en partie.
-2 La demande en restitution doit être adressée au département des finances, dans les 5 ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la
-restitution s'éteint 10 ans après la fin de l'année au cours de laquelle a eu lieu le paiement.
+2 La demande en restitution doit être adressée au département (8), dans les 5 ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la restitution
+s'éteint 10 ans après la fin de l'année au cours de laquelle a eu lieu le paiement.
 3 L'article 22, alinéas 2 et 3, de la loi de procédure fiscale est applicable par analogie à la suspension et l'interruption de la prescription.
 4 La restitution a lieu pour autant qu'aucune dette susceptible de compensation n'existe. Demeure réservé l’article 29.
 5 Le rejet de la demande de restitution ouvre les mêmes voies de droit qu'une décision de taxation.
-
 6 Les montants restitués portent intérêt rémunératoire s'ils ne sont pas remboursés dans les 30 jours dès la date du paiement fait par erreur.
 
 Chapitre III Compensation
@@ -319,6 +319,7 @@ de sûretés.
 2 Toute réquisition de la radiation d'une personne morale ou d'une succursale d'entreprise étrangère doit être communiquée par le préposé au registre du commerce, au plus tard le
 lendemain de son dépôt, au département qui est invité à déclarer s'il s'y oppose.
 3 S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
+
 4 En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés
 en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice (3) contre le refus du département de
 retirer son opposition, dans les 30 jours dès la notification de la décision.
@@ -334,7 +335,6 @@ Art. 42 Prescription du droit de percevoir l'impôt
 prononcé ou du jugement.
 2 Pour la suspension et l'interruption de la prescription, l'article 22, alinéas 2 et 3, de la loi de procédure fiscale s'applique par analogie.
 3 La prescription est acquise dans tous les cas 10 ans à compter de la fin de l'année au cours de laquelle la décision, le prononcé ou le jugement sont entrés en force.
-
 Art. 43 Réclamation et recours
 A moins que la présente loi ne contienne des dispositions spéciales, toutes les décisions contenues dans celle-ci peuvent faire l'objet d'une réclamation et d'un recours aux mêmes
 conditions qu'une décision de taxation.
@@ -374,6 +374,7 @@ Entrée en vigueur
 21.02.2012
 11.10.2012
 12.10.2012
+04.09.2018
 
 01.01.2011
 01.01.2011
@@ -381,6 +382,7 @@ Entrée en vigueur
 21.02.2012
 01.01.2013
 01.01.2013
+04.09.2018
 
 Modifications :
 1. n.t. : 1/b;
@@ -391,3 +393,4 @@ a. : 1/c-e, 1/g ( d. : 1/f-h >> 1/c-d)
 5. n.t. : rectification selon 7C/1, B 2 05 (38/4)
 6. n.t. : 41/1
 7. n.t. : chap. I du titre IV, 28
+8. n.t. : rectification selon 7C/1, B 2 05 (3, 32/2)
