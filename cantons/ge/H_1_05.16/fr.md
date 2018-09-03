@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.16"
 title: "Règlement sur les patrouilleurs et patrouilleuses scolaires adultes"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/174729/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31352"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ exceptionnellement, dans des secteurs plus éloignés des centres scolaires.
 circulation.
 Art. 3 Engagement et supervision
 1 Les patrouilleuses sont engagées par les communes et sont aux frais de celles-ci.
-2 Leur engagement doit être préalablement agréé par le département de la sécurité et de l’économie (5) (ci-après : département).
+2 Leur engagement doit être préalablement agréé par le département de la sécurité (8) (ci-après : département).
 3 A titre exceptionnel et sur présentation de justificatifs, les communes qui rencontrent des difficultés momentanées en matière de recrutement ou de gestion des patrouilleuses peuvent
 demander au département l'autorisation de mandater, à leurs frais, une entreprise de sécurité. L'autorisation est délivrée pour une durée d'une année, renouvelable sur présentation de
 justificatifs. Les personnes affectées à cette tâche doivent être préalablement agréées par le département et sont soumises aux mêmes obligations que les patrouilleuses engagées par
@@ -44,8 +44,8 @@ les communes.(6)
 Art. 4 (6) Formation
 1 Les patrouilleuses engagées par les communes reçoivent une formation de base, théorique et pratique, ainsi qu'une formation continue dispensées par la brigade d'éducation routière,
 sans frais pour les communes.
-2 Les patrouilleuses engagées par les entreprises de sécurité mandatées par les communes reçoivent la même formation, moyennant paiement d'un émolument de 500 F, à charge des
-entreprises.
+2 Les patrouilleuses engagées par les entreprises de sécurité mandatées par les communes reçoivent la même formation, moyennant paiement d'un émolument de 500 francs, à
+charge des entreprises.
 Art. 5 Cahier des charges
 Les communes établissent un cahier des charges et en remettent un exemplaire au département.
 
@@ -100,6 +100,7 @@ Entrée en vigueur
 15.05.2014
 13.04.2016
 15.06.2016
+04.09.2018
 
 01.01.1994
 28.02.2006
@@ -108,6 +109,7 @@ Entrée en vigueur
 15.05.2014
 20.04.2016
 01.07.2016
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (3/2)
@@ -117,3 +119,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 6. n. : (d. : 3/3 >> 3/4) 3/3; n.t. : 4, 9/2, 10
 7. n.t. : 3/4
+8. n.t. : rectification selon 7C/1, B 2 05 (3/2)
