@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/173857/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Art. 4 Information et formation
 particulier sur la diminution à la source et la valorisation des déchets. Le département peut déléguer, sous sa surveillance, tout ou partie de cette tâche à un organisme de droit public ou
 privé.
 2 Le département tient une liste des installations d’élimination des déchets dûment autorisées, des types de déchets éliminés et, si possible, leurs heures d’ouverture.
-3 Le département et le département de l’instruction publique, de la culture et du sport (23) collaborent en vue de sensibiliser les jeunes, à différents niveaux de la vie scolaire.
+3 Le département et le département de l’instruction publique, de la formation et de la jeunesse (31) collaborent en vue de sensibiliser les jeunes, à différents niveaux de la vie scolaire.
 Art. 5 Information communale
 1 Les communes sont tenues d’informer la population sur les emplacements et les horaires des collectes sélectives et sur les modes d’élimination des déchets ménagers en vigueur
 sur leur territoire.
@@ -284,10 +284,9 @@ Art. 40(24) Requête en autorisation d’exploiter
 support informatique).
 2 La requête en autorisation d'exploiter contient les documents suivants :
 a) le plan de situation de l'installation;
-b) l'extrait du plan du registre foncier authentifié par son numéro d'enregistrement dans le journal de l’office du registre foncier et de la mensuration officielle (30) ou certifié
-conforme par un ingénieur géomètre officiel. Dans ce plan doivent être précisés notamment l'aire de l'installation, les limites de propriété, l'aménagement des accès, le sens de
-circulation prévu, les emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d'évacuation des eaux, les bâtiments et les
-constructions existantes;
+b) l'extrait du plan du registre foncier authentifié par son numéro d'enregistrement dans le journal de la direction de l'information du territoire (31) ou certifié conforme par un
+ingénieur géomètre officiel. Dans ce plan doivent être précisés notamment l'aire de l'installation, les limites de propriété, l'aménagement des accès, le sens de circulation prévu,
+les emplacements de stationnement, les raccordements à la voie publique, les raccords aux canalisations d'évacuation des eaux, les bâtiments et les constructions existantes;
 c) la justification du projet, en particulier les besoins en capacité d'élimination et sa conformité au plan cantonal de gestion des déchets;
 d) la description technique du fonctionnement de l'installation, y compris :
 1° les types et les quantités des déchets collectés ou traités, leur composition, leur provenance et leur destination,
@@ -382,8 +381,8 @@ d) les frais généraux d’administration. (8)
 valorisation énergétique du traitement des déchets à l'usine des Cheneviers, des taxes d'élimination des déchets industriels et spéciaux et des autres déchets soumis à contrôle, et des
 taxes perçues auprès d'usagers externes au canton. Toutefois, en cas de livraison non conforme aux conditions de livraison des déchets industriels spéciaux et autres déchets soumis à
 contrôle, les taxes d'élimination peuvent être majorées jusqu'à 10 fois la taxe de base mentionnée dans l'annexe.(17)
-3 La taxe d’élimination des déchets ménagers et des déchets industriels ordinaires à l’usine des Cheneviers est diminuée de 40 F par tonne par rapport au tarif donné en annexe pour
-les usagers externes au canton, lorsque les déchets doivent être transbordés avant leur transport.(3)
+3 La taxe d’élimination des déchets ménagers et des déchets industriels ordinaires à l’usine des Cheneviers est diminuée de 40 francs par tonne par rapport au tarif donné en annexe
+pour les usagers externes au canton, lorsque les déchets doivent être transbordés avant leur transport.(3)
 4 Dans des cas particuliers, relatifs à des usagers externes au canton et liés notamment à la conclusion de contrats permettant d'accroître considérablement le rendement de l'usine,
 l'exploitant peut déroger au tarif mentionné en annexe, sur préavis du comité de l'Association des communes genevoises et avec l'accord du département.(17)
 5 La taxe d’élimination des déchets organiques à l’installation de compostage et de méthanisation du site de Châtillon tient compte en outre des recettes résultant de la vente du
@@ -395,16 +394,16 @@ Art. 53(27) Redevance sur l’incinération ou la mise en décharge
 1 La redevance prévue par l'article 35 de la loi est perçue sur les déchets ménagers, les déchets agricoles, les déchets industriels ordinaires et les déchets spéciaux et autres déchets
 soumis à contrôle incinérés en four à grille ainsi que sur les déchets de chantier minéraux – hors matériaux d'excavation non pollués – stockés en décharge contrôlée au sens de
 l'article 30, alinéa 5, de la loi.
-2 La redevance sur l'incinération est fixée à 8 F par tonne pour les déchets de bois usagés bénéficiant du code 30 figurant en annexe et à 25 F par tonne pour tous les autres déchets
-incinérés à l'usine des Cheneviers.
-3 La redevance sur la mise en décharge contrôlée est fixée à 2 F par tonne pour les déchets de chantier minéraux hors matériaux d'excavation non pollués.
+2 La redevance sur l'incinération est fixée à 8 francs par tonne pour les déchets de bois usagés bénéficiant du code 30 figurant en annexe et à 25 francs par tonne pour tous les autres
+déchets incinérés à l'usine des Cheneviers.
+3 La redevance sur la mise en décharge contrôlée est fixée à 2 francs par tonne pour les déchets de chantier minéraux hors matériaux d'excavation non pollués.
 4 Les détenteurs d'installations d'incinération et de décharges contrôlées sont tenus de restituer chaque semestre au département les redevances qu'ils ont facturées au nom et pour le
 compte de l'Etat auprès de leurs clients.
 5 Ils remettent une fois par année au département les relevés des tonnages de déchets facturés et sont responsables à l'égard de ce dernier de l'exactitude des relevés.
 6 D'entente entre le département et les détenteurs, la redevance peut être versée par acomptes.
 7 La redevance est mentionnée sur les factures et quittances remises aux particuliers.
 Art. 53A(25) Modalités financières relatives aux décharges contrôlées pour matériaux inertes n'accueillant que des matériaux d'excavation non pollués
-Le montant perçu par le département en application de l'article 30A, alinéa 12, de la loi s'élève à 0,50 F par m 3 exploité.
+Le montant perçu par le département en application de l'article 30A, alinéa 12, de la loi s'élève à 0,50 franc par m 3 exploité.
 Art. 54(8) Taxe pour l'assainissement des sites contaminés
 1 La taxe prévue par l’ordonnance relative à la taxe pour l’assainissement des sites contaminés, du 5 avril 2000, est répercutée sur les tarifs d’élimination des installations.
 2 Pour l’incinération des déchets à l’usine des Cheneviers, le montant répercuté est le montant des taxes multiplié par le tonnage total respectif des mâchefers et autres déchets de
@@ -465,7 +464,7 @@ Art. 57 Perception
 Le département notifie un bordereau pour la perception des émoluments administratifs.
 Art. 58(17) Contrôles et expertises
 1 Le contrôle d'une installation d'élimination des déchets au bénéfice d'une autorisation d'exploiter donne lieu, selon la complexité du contrôle, à la perception d'un émolument de 200 à
-5 000 F. Le département peut renoncer à la perception d'un tel émolument lors de contrôles de peu d'importance.(24)
+5 000 francs. Le département peut renoncer à la perception d'un tel émolument lors de contrôles de peu d'importance.(24)
 2 Les autres contrôles et expertises exécutés en application de la loi ou du règlement donnent lieu à la perception d'un émolument facturé selon le tarif horaire.
 3 Une expertise technique confiée à des tiers donne lieu à la perception d'un émolument facturé au prix coûtant, toutes taxes comprises.
 Art. 59(17) Travaux d'office
@@ -925,12 +924,14 @@ vigueur
 26.06.2013
 04.12.2013
 15.05.2014
+04.09.2018
 
 14.11.2012
 01.01.2013
 01.01.2014
 01.06.2014
 15.05.2014
+04.09.2018
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -990,3 +991,4 @@ le 30.01.2013)
 28. n.t. : annexe
 29. n.t. : 62
 30. n.t. : rectification selon 7C/1, B 2 05 (40/2b)
+31. n.t. : rectification selon 7C/1, B 2 05 (4/3, 40/2b)
