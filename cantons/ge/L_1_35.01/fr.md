@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/171891/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/199897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ arrête :
 
 Chapitre I Etudes et projets
 Art. 1 (6) Etudes directrices
-Le département de l’aménagement, du logement et de l’énergie (13) (ci-après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études directrices
-contenant les indications générales nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
+Le département du territoire (17) (ci-après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études directrices contenant les indications générales
+nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
 Art. 2 (6) Plans localisés de quartier
 1 Les projets de plans localisés de quartier sont élaborés, au fur et à mesure des besoins, selon les modalités fixées par l’article 5A de la loi.
 2 En règle générale, les éléments d’un projet de plan localisé de quartier sont déterminés à partir de l’analyse des composantes de la demande de renseignement.
@@ -77,12 +77,17 @@ définitive de construire. (15)
 transférée à ce dernier.
 Art. 11(15) Calcul
 1 La taxe d'équipement est due à raison de l'importance des surfaces brutes de plancher assignées à la parcelle du débiteur, selon l’autorisation de construire considérée.
-2 La taxe d'équipement se monte à 47 F le m 2 de surface brute de plancher à créer selon l'autorisation de construire considérée.
-Art. 11A(15)
+2 La taxe d'équipement se monte à 47 francs le m 2 de surface brute de plancher à créer selon l'autorisation de construire considérée.
+Art. 11A(16) Surface brute de plancher
+La surface de plancher prise en considération dans le calcul des surfaces destinées aux logements ou aux activités correspond à la surface brute de plancher utile de la totalité de la
+construction selon la norme 514.420 de l'Institut für Orts-, Regional- und Landesplanung de l'Ecole polytechnique fédérale de Zurich (ORL 514.420), dans sa teneur au 1 er août 2018, à
+l'exception des surfaces occupées par les façades double peau créant des espaces-tampons non chauffés et des surfaces occupées par des atriums non chauffés, des halls et des
+paliers permettant un usage autre que la distribution des logements ou des activités.
 Art. 11B(15) Taxation
 La taxation s’opère sur la base d’un bordereau notifié à la suite de la délivrance d’une autorisation définitive de construire.
 Art. 11C(15) Perception
 1 La créance résultant de la taxe visée à l'article 3A de la loi est exigible au plus tard lors de l'ouverture du chantier de construction découlant de l'autorisation de construire considérée,
+
 sauf indication contraire de la décision de taxation.
 2 Toutefois, conformément à l’article 3C, alinéa 3, de la loi, en cas de défaillance de la commune relative à son obligation d’équiper, et dans les cas où les propriétaires font l’avance
 des frais d’équipement nécessaires, la taxe d’équipement n’est exigible :
@@ -90,7 +95,6 @@ a) qu’après l’achèvement des travaux d’équipement à charge de la commu
 b) qu’après remboursement par la commune des avances de frais faites par les propriétaires, y compris les intérêts.
 Art. 11D(4) Prescription
 La taxe d'équipement se prescrit par dix ans à compter de sa notification; l'article 22 est cependant réservé.
-
 Art. 11E (15) Révision
 Au cas où, postérieurement à la décision de taxation, l'un des éléments entrant dans le calcul de celle-ci subit une modification de nature à entraîner une modification de l'ordre de 10%
 du montant de la taxe, le Fonds intercommunal d’équipement peut, d'office ou à la demande de la commune ou du propriétaire concerné, procéder à une révision de la taxe.
@@ -150,9 +154,9 @@ admissibles dans les plans financiers pour les opérations de logement soumis à
 protection des locataires, du 4 décembre 1977, ou à la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
 2 Il publie son arrêté dans la Feuille d'avis officielle lequel est également inséré au recueil systématique de la législation genevoise.
 Art. 14B(14) Commission consultative tripartite
-1 Sur proposition du département de l'aménagement, du logement et de l'énergie, le Conseil d'Etat nomme une commission consultative tripartite (ci‑après : la commission) chargée
-d'établir des recommandations en matière de rendement admissible dans les plans financiers des opérations de logement soumis à la loi générale sur les zones de développement, du
-29 juin 1957, à la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, ou à la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
+1 Sur proposition du département (17), le Conseil d'Etat nomme une commission consultative tripartite (ci-après : la commission) chargée d'établir des recommandations en matière de
+rendement admissible dans les plans financiers des opérations de logement soumis à la loi générale sur les zones de développement, du 29 juin 1957, à la loi générale sur le logement
+et la protection des locataires, du 4 décembre 1977, ou à la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
 2 La commission formule ses recommandations en s'appuyant sur les objectifs de la politique sociale du logement du Conseil d'Etat qui visent à fournir dans la durée des logements
 dont les loyers répondent aux besoins de la population et à permettre une exploitation saine et durable du parc de logements contrôlés.
 3 La commission se compose de :
@@ -170,16 +174,17 @@ Mesures
 
 Les articles 129 et 136 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables, par analogie, en cas d’inobservation de la loi, du règlement ou des
 décisions prises en application de ces dispositions légales ou réglementaires.
+
 Art. 16(1) Amendes
 Les articles 137 et 138 de la loi sur les constructions et les installations diverses sont applicables par analogie, sous réserve de l’article 9 de la loi, en cas de violation de la loi, du
 règlement ou des décisions prises en application de ces dispositions légales ou réglementaires.
 Art. 17 Compétences
-Les mesures sont ordonnées et les amendes infligées par le département, sous réserve de celles relatives à l’article 5 de la loi, qui ressortissent au département des finances. (3)
+Les mesures sont ordonnées et les amendes infligées par le département, sous réserve de celles relatives à l’article 5 de la loi, qui ressortissent au département des finances et des
+ressources humaines(17).
 
 Section 2 Recouvrement
 Art. 18(15) Taxes d’équipement et frais des mesures d’office
 1 Les taxes d’équipement sont mises à la charge des intéressés par la notification d’un bordereau par le Fonds intercommunal d’équipement.
-
 2 Les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département.
 3 Les bordereaux visés aux alinéas 1 et 2 peuvent être frappés d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
 4 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces taxes et frais.
@@ -287,6 +292,12 @@ Entrée en vigueur
 06.05.2015
 01.02.2017
 
+29.08.2018
+04.09.2018
+
+05.09.2018
+04.09.2018
+
 Modifications :
 1. n.t. : 15-16
 2. n.t. : 25
@@ -305,3 +316,5 @@ Modifications :
 15. n. : 25/5;
 n.t. : 3, 10/1, 11, 11B, 11C, 11E, 18, 19/2, 22/1, 22/2, 22/3;
 a. : 8, 9, 11A, 22/5
+16. n. : 11A
+17. n.t. : rectification selon 7C/1, B 2 05 (1, 14B/1, 17)
