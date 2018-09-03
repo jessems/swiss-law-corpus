@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/180149/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31923"
 format: "pdf"
 ---
@@ -418,7 +418,7 @@ Chapitre X Secret de fonction et responsabilité
 Art. 55 Secret de fonction
 1 Les membres du comité, des commissions et de l'administration, ainsi que l'organe de contrôle et l'expert en prévoyance professionnelle sont soumis au secret de fonction, sous
 réserve de devoirs de communication et d'information imposés par la présente loi ou la législation fédérale.
-2 L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances.
+2 L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances et des ressources humaines (2).
 3 Les membres du comité, les personnes chargées de la gestion et de l'administration, ainsi que l'organe de révision et l'expert en prévoyance professionnelle répondent du dommage
 qu'ils causent à la Caisse intentionnellement ou par négligence.
 
@@ -692,8 +692,11 @@ Entrée en vigueur
 23.03.2013
 
 29.11.2013
+04.09.2018
 
 01.02.2014
+04.09.2018
 
 Modifications :
 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2
+2. n.t. : rectification selon 7C/1, B 2 05 (55/2)
