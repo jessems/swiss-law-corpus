@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.08"
 title: "Règlement sur l'organe de médiation de la police"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/180395/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32001"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ inversement. Il documente les situations qui lui sont soumises. (2)
 Art. 3 Indépendance
 1 L’indépendance de l’organe de médiation est garantie.
 2 L’organe de médiation ne reçoit ni ordres ni injonctions relatifs aux affaires dont il est saisi ou pourrait être saisi.
-3 L’organe de médiation est administrativement rattaché au département de la sécurité et de l'économie (ci-après : département).
+3 L’organe de médiation est administrativement rattaché au département de la sécurité (3) (ci-après : département).
 Art. 4 Nomination du médiateur principal et de ses adjoints
 1 Le médiateur principal est nommé par le Conseil d’Etat, sur proposition du chef du département, pour une période de 4 ans, renouvelable une fois. Il est au bénéfice du statut d’agent
 spécialisé au sens de l’article 8 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997,
@@ -165,7 +165,12 @@ Entrée en vigueur
 08.02.2017
 01.07.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n. : 13/1f
 2. n. : 11/2, 12A, ( d. : 13/1c, 13/1d, 13/1e, 13/1f >> 13/1d, 13/1e, 13/1g, 13/1h) 13/1c, 13/1f, ( d. : 14/3-4 >> 14/4-5) 14/3;
 n.t. : 1, 2/1, 5, 11 (note), 13/1a, 13/3
+3. n.t. : rectification selon 7C/1, B 2 05 (3/3)
