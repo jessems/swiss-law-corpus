@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05"
 title: "Loi sur la faune"
 lang: "fr"
-version: "2016-11-20"
-source: "https://www.lexfind.ch/tolv/177181/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31577"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 4 Restrictions
 Demeurent réservées les dispositions en matière de police des épizooties.
 Art. 5 Autorité compétente
 1 La haute surveillance appartient au Conseil d’Etat.
-2 Le département de l’environnement, des transports et de l’agriculture (12) (ci‑après : département) est l’autorité compétente pour l’application de la présente loi. (2)
+2 Le département du territoire (16) (ci-après : département) est l’autorité compétente pour l’application de la présente loi. (2)
 
 Chapitre II Protection des espèces animales
 Art. 6 Etendue de la protection
@@ -116,10 +116,10 @@ Art. 19 Taxidermistes
 à un contrôle du département.
 2 Le service de la consommation et des affaires vétérinaires assure leur surveillance en matière de police des épizooties.
 Art. 20 Prélèvements
-Le ramassage d’œufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
+Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
 Art. 21(14) Animaux blessés ou tués
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la police (15), à la direction générale de l'agriculture et de la nature
-ou au service de la consommation et des affaires vétérinaires.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de l'agriculture et de la
+nature ou au service de la consommation et des affaires vétérinaires.
 
 Chapitre V Dégâts à la propriété
 Art. 22 Prévention
@@ -173,8 +173,8 @@ Art. 33 Dommages-intérêts
 Celui qui tue illicitement un gibier ou un animal protégé est tenu au paiement de dommages-intérêts.
 
 Chapitre VII Commissions
-
 Art. 34(2) Commission consultative de la diversité biologique
+
 1 La commission consultative de la diversité biologique assiste le département dans l’application de la présente loi.
 2 Elle propose toute mesure utile appropriée à l’équilibre et au maintien de la faune indigène.
 3 Elle préavise les mesures régulatrices jugées nécessaires, notamment en cas de dommages à la propriété, et examine leur exécution.
@@ -257,6 +257,7 @@ Entrée en vigueur
 23.01.2015
 18.03.2016
 20.11.2016
+04.09.2018
 
 25.06.1994
 01.01.2000
@@ -273,6 +274,7 @@ Entrée en vigueur
 21.03.2015
 17.05.2016
 20.11.2016
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (5/2)
@@ -290,3 +292,4 @@ Modifications :
 13. n.t. : 8, 16 (note), 16/1, 37 (note), 37/1
 14. n.t. : 21, 28/1, 37/3
 15. n.t. : rectification selon 7C/1, B 2 05 (21)
+16. n.t. : rectification selon 7C/1, B 2 05 (5/2)
