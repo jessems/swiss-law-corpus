@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 18.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer au concordat instituant des mesures contre la violence lors de manifestations sportives"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179596/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31838"
 format: "pdf"
 ---
@@ -28,12 +28,13 @@ adopté par la Conférence des directrices et directeurs des départements canto
 2 Il est autorisé à adhérer à la convention portant révision du concordat, adoptée par la Conférence des directrices et directeurs des départements cantonaux de justice et police le 2
 février 2012.
 Art. 2 Compétence(3)
-Le département de la sécurité et de l’économie (4) est chargé des relations avec les cantons concordataires.
+Le département de la sécurité (5) est chargé des relations avec les cantons concordataires.
 Art. 3 (3) Frais d’intervention et émoluments
 1 Les dispositions relatives à la facturation des frais de sécurité aux organisateurs de manifestations sportives sont réservées.
-2 Le Conseil d’Etat fixe le montant des émoluments perçus pour les autorisations délivrées en application de l’article 3A du concordat, dans une limite comprise entre 500 F et 2 000 F,
-ainsi que le montant des émoluments perçus pour les mesures prononcées en application des articles 4 à 9 du concordat, dans une limite comprise entre 100 F et 300 F. Les limites
-maximales sont adaptées au coût de la vie, calculé à partir de la date d’entrée en vigueur de la loi 11262, du 29 novembre 2013, selon l’indice genevois des prix à la consommation.
+2 Le Conseil d’Etat fixe le montant des émoluments perçus pour les autorisations délivrées en application de l’article 3A du concordat, dans une limite comprise entre 500 francs et
+2 000 francs, ainsi que le montant des émoluments perçus pour les mesures prononcées en application des articles 4 à 9 du concordat, dans une limite comprise entre 100 francs et
+300 francs. Les limites maximales sont adaptées au coût de la vie, calculé à partir de la date d’entrée en vigueur de la loi 11262, du 29 novembre 2013, selon l’indice genevois des prix
+à la consommation.
 Art. 4 (3) Dispositions d’application
 Le Conseil d’Etat édicte, par voie réglementaire, les dispositions complémentaires nécessaires.
 Art. 5 (3) Entrée en vigueur
@@ -58,14 +59,17 @@ manifestations sportives
 03.09.2012
 29.11.2013
 15.05.2014
+04.09.2018
 
 18.05.2010
 03.09.2012
 12.03.2014
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n. : (d. : 3 >> 5) 3, 4; n.t. : 1, 2 (note)
 4. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. n.t. : rectification selon 7C/1, B 2 05 (2)
