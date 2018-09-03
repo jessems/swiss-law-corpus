@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à l’école de culture générale"
 lang: "fr"
-version: "2017-12-20"
-source: "https://www.lexfind.ch/tolv/175258/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175259/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
@@ -373,7 +373,7 @@ Art. 41 Attribution du certificat de l'école de culture générale
 Titre III Maturité spécialisée
 Chapitre I Dispositions générales
 Art. 42 Principes
-Le département de l’instruction publique, de la culture et du sport délivre un certificat de maturité spécialisée dans les orientations suivantes :
+Le département de l’instruction publique, de la formation et de la jeunesse (3) délivre un certificat de maturité spécialisée dans les orientations suivantes :
 a) arts et design;
 b) communication et information;
 c) musique;
@@ -658,7 +658,10 @@ Modifications :
 
 50/1, 50/2, 51/6, 55/1
 2. n.t. : 53
+3. n.t. : rectification selon 7C/1, B 2 05 (42 phr. 1)
 
 13.12.2017
+04.09.2018
 
 20.12.2017
+04.09.2018
