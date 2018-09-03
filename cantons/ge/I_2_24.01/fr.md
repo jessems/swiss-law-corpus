@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24.01"
 title: "Règlement d’exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/177203/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 17 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004 (ci-après : la loi),
 arrête :
 Art. 1 (3) Département compétent
-Le département de la sécurité et de l'économie (7), soit pour lui le service de police du commerce et de lutte contre le travail au noir (10) (ci-après : service), est chargé de l'application
-des dispositions concernant la vente à l'emporter de boissons alcooliques.
+Le département de l'emploi et de la santé (11), soit pour lui le service de police du commerce et de lutte contre le travail au noir (10) (ci-après : service), est chargé de l'application des
+dispositions concernant la vente à l'emporter de boissons alcooliques.
 Art. 2 Requête
 1 Celui qui requiert une autorisation de vente à l'emporter de boissons alcooliques au sens de l'article 5 de la loi doit déposer, au moins deux mois à l'avance, une requête en bonne et
 due forme au moyen de la formule adéquate édictée par le service.(3)
@@ -51,12 +51,12 @@ Art. 4 Décision
 3 En cas d'imprévu ou d'urgence, une décision peut être notifiée oralement; dans ce cas, elle doit être confirmée par écrit.
 4 Les décisions contiennent toutes les conditions et réserves nécessaires à leur bonne application.
 Art. 5 (3) Emoluments
-Le service est habilité, dans les limites de sa compétence, à percevoir un émolument de 200 F lors du dépôt de la demande d'autorisation et de renouvellement de celle-ci (art. 16 de la
-loi).
+Le service est habilité, dans les limites de sa compétence, à percevoir un émolument de 200 francs lors du dépôt de la demande d'autorisation et de renouvellement de celle-ci (art. 16
+de la loi).
 Art. 6 (8) Achats-tests (art. 12A de la loi)
 1 Le service organise des achats-tests pour vérifier le respect des prescriptions légales, notamment en matière d’interdiction de la vente d’alcool à l’emporter entre 21 h et 7 h.
 2 Pour les achats-tests portant sur les limites d’âge effectués par des adolescents, le service procède conformément à la directive interdépartementale élaborée par le département de
-l’instruction publique, de la culture et du sport, le département de l’emploi, des affaires sociales et de la santé, ainsi que par le département de la sécurité et de l’économie.
+l’instruction publique, de la formation et de la jeunesse(11), le département de l’emploi et de la santé (11), ainsi que par le département de la sécurité (11).
 3 Cette directive fixe le protocole et la documentation relative aux achats-tests, ainsi que les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la
 personnalité des adolescents participants.
 4 Le service peut confier la réalisation des achats-tests aux organismes subventionnés œuvrant en matière de prévention de l’alcoolisme et des addictions.
@@ -94,6 +94,7 @@ Entrée en vigueur
 28.10.2015
 15.06.2016
 01.01.2017
+04.09.2018
 
 30.05.2006
 01.12.2006
@@ -105,6 +106,7 @@ Entrée en vigueur
 01.01.2016
 01.07.2016
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -117,3 +119,4 @@ Modifications :
 8. n. : (d. : 6 >> 7) 6
 9. n.t. : 3/c
 10. n.t. : rectification selon 7C/1, B 2 05 (1)
+11. n.t. : rectification selon 7C/1, B 2 05 (1, 6/2)
