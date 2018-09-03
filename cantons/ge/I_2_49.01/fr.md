@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/179716/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ vu l'article 27 de la loi sur la prostitution, du 17 décembre 2009 (ci-après :
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de la sécurité et de l’économie (7)
-1 Le département de la sécurité et de l’économie (7) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
+Art. 1 Département de la sécurité(11)
+1 Le département de la sécurité (11) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
 2 Il prend les mesures nécessaires pour atteindre les buts visés par la loi et assurer une application cohérente de cette dernière en coordonnant ses activités avec celles des autres
 autorités et des associations dont le but est de venir en aide aux personnes exerçant la prostitution.
 3 Il prend toutes les décisions et les mesures qui ne sont pas attribuées à une autre autorité et est notamment compétent pour :
@@ -41,13 +41,13 @@ a) recevoir les personnes qui se prostituent et procéder à leur enregistrement
 b) recevoir les annonces des personnes qui cessent toute activité liée à la prostitution;
 c) recevoir les personnes responsables de salons et d'agences d'escorte et procéder à leur enregistrement;
 d) recevoir les communications et informations des personnes responsables de salons et d'agences d'escorte ainsi que les alertes en cas de constat d'infractions.
-Art. 3 Département des finances
-Le département des finances, soit pour lui l'administration fiscale cantonale, est compétent pour :
+Art. 3 Département des finances et des ressources humaines (11)
+Le département des finances et des ressources humaines (11), soit pour lui l'administration fiscale cantonale, est compétent pour :
 a) recevoir de la police cantonale les annonces des personnes qui se prostituent;
 b) recevoir de la police cantonale les annonces des personnes qui cessent toute activité liée à la prostitution;
 c) recevoir de la police cantonale les annonces des personnes responsables de salons et d'agences d'escorte.
-Art. 4 Département de l’emploi, des affaires sociales et de la santé (7)
-1 Le département de l’emploi, des affaires sociales et de la santé (7), soit pour lui la direction générale de la santé ainsi que le médecin cantonal, est compétent pour :
+Art. 4 Département de l’emploi et de la santé (11)
+1 Le département de l’emploi et de la santé (11), soit pour lui la direction générale de la santé ainsi que le médecin cantonal, est compétent pour :
 a) procéder à des contrôles dans les salons et les agences d'escorte;
 b) prendre les mesures sanitaires relevant de sa compétence.
 2 Il informe la brigade de lutte contre la traite des êtres humains et la prostitution illicite de ses contrôles et des mesures prises. (8)
@@ -92,11 +92,11 @@ e) un modèle des quittances détaillées qui doivent être remises aux personne
 fournitures diverses, et toute autre prestation, conformément à l'article 12, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
 3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête afin de s'assurer que la personne responsable
-d'un salon répond aux conditions prévues à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département de l'aménagement du logement et de l'énergie, confirmant que les
-locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
+d'un salon répond aux conditions prévues à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département du territoire(11), confirmant que les locaux utilisés peuvent être
+affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
 
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département de l'aménagement, du logement et de l'énergie délivre le préavis prévu à l'alinéa
-3, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'un salon. (9)
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du territoire (11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la
+traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'un salon. (9)
 Art. 10 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à leurs clients (9)
 1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite tout
 changement de personnes exerçant la prostitution et toute modification des conditions personnelles intervenue depuis l'annonce initiale.(8)
@@ -125,10 +125,10 @@ e) un modèle des quittances détaillées qui doivent être remises aux personne
 fournitures diverses, et toute autre prestation, conformément à l'article 19, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution par son intermédiaire, avec leur identité complète.
 3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête afin de s'assurer que la personne responsable
-d'une agence d'escorte répond aux conditions prévues à l'article 17, lettres c et e, de la loi. Elle sollicite le préavis du département de l'aménagement, du logement et de l'énergie,
-confirmant que les locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée.(9)
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département de l'aménagement, du logement et de l'énergie délivre le préavis prévu à l'alinéa
-3, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte.(9)
+d'une agence d'escorte répond aux conditions prévues à l'article 17, lettres c et e, de la loi. Elle sollicite le préavis du département du territoire (11), confirmant que les locaux utilisés
+peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée.(9)
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du territoire (11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la
+traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte.(9)
 Art. 13 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à leurs clients (9)
 1 La personne responsable d'une agence d'escorte est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite
 tout changement de personnes exerçant la prostitution par son intermédiaire et toute modification des conditions personnelles intervenue depuis l'annonce initiale. (8)
@@ -149,9 +149,9 @@ Art. 15 Autorités compétentes et associations
 1 Le département veille à ce que les différentes autorités compétentes collaborent entre elles et avec les associations dont le but est de venir en aide aux personnes qui exercent la
 prostitution.
 2 Il organise une ou deux fois par année une réunion pluridisciplinaire sur la prostitution, à laquelle il associe les représentants de ses propres services concernés (secrétariat général,
-brigade de lutte contre la traite des êtres humains et la prostitution illicite, office cantonal de la population et des migrations et office cantonal de l'inspection et des relations du travail),
-les représentants du département de l'emploi, des affaires sociales et de la santé (direction générale de la santé, médecin cantonal et direction générale de l'action sociale), ainsi que
-les représentants des associations visées à l'alinéa 1.(8)
+brigade de lutte contre la traite des êtres humains et la prostitution illicite et office cantonal de la population et des migrations), les représentants du département de l'emploi et de la
+santé(11) (office cantonal de l'inspection et des relations du travail, direction générale de la santé et médecin cantonal), les représentants du département de la cohésion sociale (11)
+(direction générale de l'action sociale), ainsi que les représentants des associations visées à l'alinéa 1. (8)
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de questions particulières .
 
 Chapitre VII Dispositions finales et transitoires
@@ -163,8 +163,8 @@ Art. 18(9) Dispositions transitoires
 Modification du 30 novembre 2016
 
 Les personnes responsables d'un salon ou d'une agence d'escorte qui s'étaient valablement annoncées conformément aux articles 9 et 12 et qui, suite à l'entrée en vigueur de la
-modification du 30 novembre 2016, ne peuvent bénéficier du préavis positif du département de l'aménagement, du logement et de l'énergie prévu aux articles 9, alinéa 3, et 12, alinéa 3,
-disposent d'un délai de 2 ans pour libérer les locaux dès la notification de la décision par le département de la sécurité et de l'économie.
+modification du 30 novembre 2016, ne peuvent bénéficier du préavis positif du département du territoire (11) prévu aux articles 9, alinéa 3, et 12, alinéa 3, disposent d'un délai de 2 ans
+pour libérer les locaux dès la notification de la décision par le département de la sécurité et de l'économie.
 
 RSG
 
@@ -205,8 +205,10 @@ Entrée en vigueur
 07.12.2016
 
 15.04.2017
+04.09.2018
 
 15.04.2017
+04.09.2018
 
 Modifications :
 1. a. : 9/2e, 12/2e
@@ -221,3 +223,4 @@ n.t. : 2/2a, 5/1, 5/2
 9. n. : 10/4, 13/4, 18;
 n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4, 13 (note)
 10. n.t. : rectification selon 7C/1, B 2 05 (6/2b)
+11. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 3 (note), 3 phr. 1, 4 (note), 4/1 phr. 1, 9/3, 9/4, 12/3, 12/4, 15/2, 18)
