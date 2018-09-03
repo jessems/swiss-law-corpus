@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies)"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172482/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31147"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ arrête :
 
 Chapitre I Lutte contre les maladies transmissibles de l’homme et leur propagation
 Art. 1 Département compétent
-Le département de l'emploi, des affaires sociales et de la santé (14) (ci-après : département) est désigné pour l’application dans le canton de la loi fédérale sur les épidémies (ci-après :
-la loi fédérale) et des ordonnances qui la complètent.
+Le département de l'emploi et de la santé (15) (ci-après : département) est désigné pour l’application dans le canton de la loi fédérale sur les épidémies (ci-après : la loi fédérale) et des
+ordonnances qui la complètent.
 Art. 2 Organe d’exécution : médecin cantonal
 Le département charge le service médical et prophylactique de l’institut d’hygiène, représenté par le médecin cantonal, de prendre les mesures propres à lutter contre les maladies
 transmissibles sur le territoire du canton.
@@ -37,8 +37,8 @@ Art. 3 (8) Maladies à déclaration obligatoire
 Le médecin cantonal reçoit les déclarations obligatoires prévues à l’article 27 de la loi fédérale et dans l’ordonnance concernant la déclaration des maladies transmissibles de l’homme,
 du 21 septembre 1987; il procède, à la suite des déclarations qui lui parviennent, conformément aux dispositions des articles 13 et 14 de l’ordonnance précitée.
 Art. 4 Coordination
-Le médecin cantonal et le chimiste cantonal (institut d’hygiène) collaborent avec le vétérinaire cantonal (département de l'emploi, des affaires sociales et de la santé (14)) pour
-coordonner leurs activités dans le sens de l’article 25 de la loi fédérale.
+Le médecin cantonal et le chimiste cantonal (institut d’hygiène) collaborent avec le vétérinaire cantonal (département de l'emploi et de la santé (15)) pour coordonner leurs activités dans
+le sens de l’article 25 de la loi fédérale.
 Art. 5 Surveillance médicale
 Le médecin cantonal s’assure que les personnes pouvant propager une maladie transmissible sont placées sous surveillance médicale, lorsque cette mesure est nécessaire pour
 prévenir la propagation de la maladie.
@@ -73,14 +73,14 @@ Chapitre IV Vaccinations
 Art. 11 Vaccinations
 1 L’organisation des vaccinations contre les maladies transmissibles qui présentent un danger considérable pour la population est du ressort du médecin cantonal. Ce dernier peut
 requérir la collaboration d’autres organismes officiels, en particulier la policlinique de pédiatrie et le service de santé de l’enfance et de la jeunesse(13) (département de l’instruction
-publique, de la culture et du sport(11)), ainsi que des médecins-chirurgiens autorisés.
+publique, de la formation et de la jeunesse(15)), ainsi que des médecins-chirurgiens autorisés.
 2 Conformément aux dispositions de l’article 23, alinéa 2, de la loi fédérale, un règlement du Conseil d’Etat détermine les vaccinations obligatoires et les vaccinations facultatives.
 
 Chapitre V Dispositions particulières relatives à la lutte contre la tuberculose
 Art. 12 Vaccination, radiophotographie, contrôle et tâches cliniques
 1 Un centre de vaccination contre la tuberculose dit centre de vaccination BCG est rattaché au service médical et prophylactique de l’institut d’hygiène (médecin cantonal).
-2 Le service de santé de l’enfance et de la jeunesse (13) (département de l’instruction publique, de la culture et du sport (11)) collabore avec le centre de vaccination BCG pour tout ce
-qui concerne la vaccination contre la tuberculose.
+2 Le service de santé de l’enfance et de la jeunesse (13) (département de l’instruction publique, de la formation et de la jeunesse (15)) collabore avec le centre de vaccination BCG pour
+tout ce qui concerne la vaccination contre la tuberculose.
 3 Un service cantonal de radiophotographie est rattaché à la policlinique de médecine de l’hôpital cantonal universitaire, de même que le centre antituberculeux pour les tâches
 cliniques et de contrôle.(1)
 Art. 13 Activités coordonnées
@@ -110,8 +110,8 @@ tuberculose. Le département lui confie, en application des articles 12 de la lo
 Chapitre VI Inspection des logements
 Art. 17 Autorité compétente
 En application des articles 11 de la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928, et 42 de son ordonnance d’exécution, du 20 juin 1930, relatifs à l’hygiène des
-habitations, le département de l’aménagement, du logement et l’énergie(14) est chargé du service d’inspection des logements; il est l’autorité compétente pour interdire d’habiter des
-locaux reconnus susceptibles de favoriser la propagation de la tuberculose ou pour prescrire les améliorations que ces locaux doivent subir avant de pouvoir être utilisés à nouveau.
+habitations, le département du territoire (15) est chargé du service d’inspection des logements; il est l’autorité compétente pour interdire d’habiter des locaux reconnus susceptibles de
+favoriser la propagation de la tuberculose ou pour prescrire les améliorations que ces locaux doivent subir avant de pouvoir être utilisés à nouveau.
 
 Chapitre VII(7)
 [Art. 18, 19] (7)
@@ -153,6 +153,7 @@ l’homme (loi sur les épidémies)
 03.09.2012
 24.04.2013
 15.05.2014
+04.09.2018
 
 29.01.1981
 25.03.1982
@@ -168,6 +169,7 @@ l’homme (loi sur les épidémies)
 03.09.2012
 01.05.2013
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 12/3
@@ -184,3 +186,4 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (17)
 13. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 11/1, 12/2, 13/1
 14. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 17)
+15. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 11/1, 12/2, 17)
