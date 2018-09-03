@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2018-04-18"
-source: "https://www.lexfind.ch/tolv/173819/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ sur la formation professionnelle.(48)
 
 Chapitre II Conditions générales de travail
 Art. 1B (20) Autorité compétente
-1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (18) (ci-après : département) est l'autorité compétente pour la catégorie
-des fonctionnaires sous sa responsabilité.
+1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la formation et de la jeunesse (51) (ci-après : département) est l'autorité compétente pour la
+catégorie des fonctionnaires sous sa responsabilité.
 2 La direction générale concernée est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L'engagement et l'augmentation du taux d'activité peuvent
 être soumis à l'accord de la secrétaire générale ou du secrétaire général par la conseillère ou le conseiller d'Etat chargé du département.(43)
 3 Demeurent réservées :
@@ -189,7 +189,7 @@ l’assignation.
 Art. 14 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
-Art. 14A(47) Prise en charge des frais de procédure et honoraires d'avocat
+Art. 14A(47)Prise en charge des frais de procédure et honoraires d'avocat
 1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
 des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
 a) le membre du personnel concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à ladite prise en charge;
@@ -203,10 +203,10 @@ c) la procédure ne soit pas dirigée contre l'Etat.
 3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
 4 La prise en charge des frais de procédure et honoraires d’avocat intervient en principe sous forme d’avances en cours de procédure, sur la base d’une décision du département
 concerné.
-5 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+5 La prise en charge s'élève au maximum à 100 000 francs par cas, comprenant :
 a) les frais de procédure;
-b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F et un montant maximal de 25 000 F par instance.
-6 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du chef du département.
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 francs et un montant maximal de 25 000 francs par instance.
+6 Dans des cas exceptionnels, un montant supérieur à 100 000 francs par cas peut être alloué après accord du chef du département.
 7 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à leur couverture par une éventuelle assurance de l'Etat ou du membre du personnel concerné, par un
 syndicat ou une association professionnelle ou par un autre tiers.
 8 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens qui lui ont été alloués. L'Etat procède par compensation sur le traitement selon l’article 36. L'Etat rembourse à
@@ -1435,375 +1435,153 @@ s’agissant des règles concernant le non-renouvellement et la résiliation des
 4 Les dispositions du présent règlement concernant les collaborateurs nommés s’appliquent aux collaborateurs stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du
 17 septembre 2015.(43)
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-12.06.2002
-
-01.09.2002
-
-1. n. : (d. : 94/4 >> 94/5) 94/4;
-n.t. : 94/3;
-a. : 94/2c
-
-21.04.2004
-
-29.04.2004
-
-2. n.t. : 30/2a
-
-11.05.2005
-
-01.07.2005
-
-3. n.t. : 1/2
-
-18.05.2005
-
-26.05.2005
-
-4. a. : 38, 118
-
-23.11.2005
-
-01.01.2006
-
-5. n.t. : 29/1a, 29/1b, 29/1d, 29/1f, 29/1g, 29/1j
-
-01.11.2006
-
-01.01.2007
-
-6. n. : 128; n.t. : 46/2, titre IX
-
-27.06.2007
-
-01.09.2007
-
-7. n. : (d. : 40 >> 40A) 40, 40B, 55A, 64A, 75A, 92A, 106A;
-n.t. : 4°cons., 17/4, chap. IX du titre I, 40A/3, 49/1, 55 (note), 55/1, 56, 57, 58, 62, 64, 65/1 phr. 1,
-65/5, 65/6, 74, 75, 77/2c, 77/3, 78, 80/1 phr. 1, 80/5, 80/6, 91, 92, 94/3, 95, 97/1 phr. 1, 97/5, 97/6,
-105, 106, 107/2 phr. 1, 107/2d, 107/3, 108, 111/1 phr. 1, 111/5, 111/6, 119/2
-
-03.10.2007
-
-11.10.2007
-
-8. n.t. : 1°cons.
-
-17.03.2008
-
-01.04.2008
-
-9. n.t. : 80/6, 97/6, 111/6; a. : 3
-
-18.06.2008
-
-01.01.2009
-
-10. n. : 6/3, 25/4, 51A, 51B, 67A, 82/3, 85A, chap. VI du titre VII, 120A, 126/c;
-n.t. : intitulé du règlement, 7, 51 (note), 51/1, 67, 82 (note), titre V, 84/b, titre VII;
-a. : 1/2, 51/4
-
-25.06.2008
-
-03.07.2008
-
-11. n. : 1A;
-n.t. : 10/1, 10/2, 10/3, 15/2, 15/4, 15/5, 16/2, 16/3, 33/2, 33/5, 37/3, 42, 43, 46/1, 46/3, 47, 49/1, 52,
-61/2, 63/1, 63/3, 64/1, 79/1, 96/1, 110/1;
-a. : 48, 50
-
-25.06.2008
-
-01.10.2008
-
-12. n. : 21A
-
-23.07.2008
-
-31.07.2008
-
-13. n.t. : 94/4
-
-23.07.2008
-
-01.09.2008
-
-14. n.t. : 31/2, 33/4
-
-18.12.2008
-
-01.01.2009
-
-15. n. : 30A; n.t. : 29/1c
-
-01.04.2009
-
-09.04.2009
-
-16. n.t. : 4/3, 65, 80, 97, 111
-
-29.04.2009
-
-07.05.2009
-
-17. a. : 51B
-
-10.03.2010
-
-01.06.2010
-
-18. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
-
-18.05.2010
-
-18.05.2010
-
 RSG
-
-B 5 10.04
 
 Intitulé
 
-R fixant le statut des membres du corps enseignant primaire,
-secondaire et tertiaire B
+Date
+Entrée en
+d'adoption vigueur
 
-a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre
-(loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les jours fériés du 10.05.1844)
+B 5 10.04
+
+R fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B
+
+12.06.2002 01.09.2002
+
+a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les
+jours fériés du 10.05.1844)
 Modifications et commentaire :
-
+1. n. : (d. : 94/4 >> 94/5) 94/4;
+21.04.2004 29.04.2004
+n.t. : 94/3;
+a. : 94/2c
+2. n.t. : 30/2a
+11.05.2005 01.07.2005
+3. n.t. : 1/2
+18.05.2005 26.05.2005
+4. a. : 38, 118
+23.11.2005 01.01.2006
+5. n.t. : 29/1a, 29/1b, 29/1d, 29/1f, 29/1g, 29/1j
+01.11.2006 01.01.2007
+6. n. : 128; n.t. : 46/2, titre IX
+27.06.2007 01.09.2007
+7. n. : (d. : 40 >> 40A) 40, 40B, 55A, 64A, 75A, 92A, 106A;
+03.10.2007 11.10.2007
+n.t. : 4°cons., 17/4, chap. IX du titre I, 40A/3, 49/1, 55 (note), 55/1, 56, 57, 58, 62, 64, 65/1 phr. 1, 65/5, 65/6, 74, 75, 77/2c, 77/3, 78, 80/1 phr. 1, 80/5, 80/6, 91, 92, 94/3, 95,
+97/1 phr. 1, 97/5, 97/6, 105, 106, 107/2 phr. 1, 107/2d, 107/3, 108, 111/1 phr. 1, 111/5, 111/6, 119/2
+8. n.t. : 1°cons.
+17.03.2008 01.04.2008
+9. n.t. : 80/6, 97/6, 111/6; a. : 3
+18.06.2008 01.01.2009
+10. n. : 6/3, 25/4, 51A, 51B, 67A, 82/3, 85A, chap. VI du titre VII, 120A, 126/c;
+25.06.2008 03.07.2008
+n.t. : intitulé du règlement, 7, 51 (note), 51/1, 67, 82 (note), titre V, 84/b, titre VII;
+a. : 1/2, 51/4
+11. n. : 1A;
+25.06.2008 01.10.2008
+n.t. : 10/1, 10/2, 10/3, 15/2, 15/4, 15/5, 16/2, 16/3, 33/2, 33/5, 37/3, 42, 43, 46/1, 46/3, 47, 49/1, 52, 61/2, 63/1, 63/3, 64/1, 79/1, 96/1, 110/1;
+a. : 48, 50
+12. n. : 21A
+23.07.2008 31.07.2008
+13. n.t. : 94/4
+23.07.2008 01.09.2008
+14. n.t. : 31/2, 33/4
+18.12.2008 01.01.2009
+15. n. : 30A; n.t. : 29/1c
+01.04.2009 09.04.2009
+16. n.t. : 4/3, 65, 80, 97, 111
+29.04.2009 07.05.2009
+17. a. : 51B
+10.03.2010 01.06.2010
+18. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
+18.05.2010 18.05.2010
 19. n.t. : 21A (note), 21A/1, 21A/5, 21A/6
-
-26.05.2010
-
-03.06.2010
-
-20. n. : 1/f, (d. : 1A >> 1B) 1A, 70/3, 88/3, 93A, (d. : titre VI >> titre VII, titre VII >> titre X) titre VI,
-chap. I du titre VI, (d. : 98-111 >> 113-127) 98, 99, 100, 101, 102, 103, 104, 105, chap. II du titre
-VI, 106, 107, chap. III du titre VI, 108, 109, 110, chap. IV du titre VI, 111, chap. V du titre VI, (d. :
-112-120A >> 151-159) 112, 117/3, (d. : titre VIII >> titre XI) titre VIII, chap. I du titre VIII, 128, 129,
-130, 131, 132, chap. II du titre VIII, 133, 134, chap. III du titre VIII, 135, 136, 137, chap. IV du titre
-VIII, 138, 139, 140, chap. V du titre VIII, 141, (d. : titre IX >> titre XII) titre IX, chap. I du titre IX,
-142, 143, 144, 145, 146, chap. II du titre IX, 147, 148, chap. III du titre IX, 149, chap. IV du titre IX,
-150, 165/d,
+26.05.2010 03.06.2010
+20. n. : 1/f, (d. : 1A >> 1B) 1A, 70/3, 88/3, 93A, ( d. : titre VI >> titre VII, titre VII >> titre X) titre VI, chap. I du titre VI, ( d. : 98-111 >> 113-127) 98, 99, 100, 101, 102, 103, 104, 09.06.2010 15.08.2010
+105, chap. II du titre VI, 106, 107, chap. III du titre VI, 108, 109, 110, chap. IV du titre VI, 111, chap. V du titre VI, (d. : 112-120A >> 151-159) 112, 117/3, ( d. : titre VIII >> titre
+XI) titre VIII, chap. I du titre VIII, 128, 129, 130, 131, 132, chap. II du titre VIII, 133, 134, chap. III du titre VIII, 135, 136, 137, chap. IV du titre VIII, 138, 139, 140, chap. V du titre
+VIII, 141, (d. : titre IX >> titre XII) titre IX, chap. I du titre IX, 142, 143, 144, 145, 146, chap. II du titre IX, 147, 148, chap. III du titre IX, 149, chap. IV du titre IX, 150, 165/d,
 (d. : chap. IV-VI du titre X >> chap. III-V du titre X) chap. III du titre X;
-n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5, 25/2, 25/4, 33/3, 35/2, 46/2, 54/2, 67A, 77/1, 82/2, 83/2c,
-titre V, 84, 85, 85A, 88/2b, 88/2g, 88/2h, 93 phr. 1, 93/a, 94, titre VII, 113, 114, 117/2f, 117/2g, 123,
-127/1, 167;
+n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5, 25/2, 25/4, 33/3, 35/2, 46/2, 54/2, 67A, 77/1, 82/2, 83/2c, titre V, 84, 85, 85A, 88/2b, 88/2g, 88/2h, 93 phr. 1, 93/a, 94, titre VII, 113,
+114, 117/2f, 117/2g, 123, 127/1, 167;
 Renumérotation des articles :
 (d. : 121-128 >> 160-167)
-
-09.06.2010
-
-15.08.2010
-
 21. n.t. : rectification selon 7C/1, B 2 05 (5°cons., 24/1, 62/7)
-
-31.08.2010
-
-31.08.2010
-
+31.08.2010 31.08.2010
 22. n.t. : 167/2
-
-10.11.2010
-
-24.11.2010
-
-23. n.t. : rectification selon 7C/1, B 2 05 (4/3, 65/1, 65/2, 65/4, 65/6, 80/1, 80/2, 80/4, 80/6, 97/1,
-97/2, 97/4, 97/6, 112/1, 112/2, 112/4, 112/6, 127/1, 127/2, 127/4, 127/6, 141/1, 141/2, 141/4,
-141/6, 167/2)
-
-01.01.2011
-
-01.01.2011
-
+10.11.2010 24.11.2010
+23. n.t. : rectification selon 7C/1, B 2 05 (4/3, 65/1, 65/2, 65/4, 65/6, 80/1, 80/2, 80/4, 80/6, 97/1, 97/2, 97/4, 97/6, 112/1, 112/2, 112/4, 112/6, 127/1, 127/2, 127/4, 127/6, 141/1, 01.01.2011 01.01.2011
+141/2, 141/4, 141/6, 167/2)
 24. n. : 33/8, 33/9
-
-09.02.2011
-
-17.02.2011
-
+09.02.2011 17.02.2011
 25. n. : 40/6, 40/7; n.t. : 40/3, 40/5
-
-02.03.2011
-
-15.03.2011
-
+02.03.2011 15.03.2011
 26. a. : 4
-
-06.04.2011
-
-14.04.2011
-
+06.04.2011 14.04.2011
 27. n. : (d. : 101/a-k >> 101/b-l) 101/a;
+02.11.2011 10.11.2011
 n.t. : 67, titre VII, 113, 114, 152, 159 (note), 159/3
-
-02.11.2011
-
-10.11.2011
-
 28. n. : 14A
-
-14.12.2011
-
-17.12.2011
-
+14.12.2011 17.12.2011
 29. n. : 50
-
-21.12.2011
-
-29.12.2011
-
+21.12.2011 29.12.2011
 30. n.t. : 57/2, 57/5, 75A, 78/2, 82/1, 92A/2, 95/2, 110/2, 122/2, 124/2, 137/2, 138/2
-
-18.01.2012
-
-25.01.2012
-
+18.01.2012 25.01.2012
 31. n.t. : 54/3
-
-02.10.2013
-
-09.10.2013
-
-32. n. : 7A, 7B, 7C, (d. : 33/2-9 >> 33/3-10) 33/2;
+02.10.2013 09.10.2013
+32. n. : 7A, 7B, 7C, ( d. : 33/2-9 >> 33/3-10) 33/2;
+27.11.2013 25.08.2014
 n.t. : 6, 7, 25/1, 25/2, 25/3, 33/1, 33/9;
 a. : 8
-
-27.11.2013
-
-25.08.2014
-
-b. ad 7B/4, 7B/6 : (autre date d​entrée en vigueur)
-
-27.11.2013
-
-29.08.2016
-
+b. ad 7B/4, 7B/6 : (autre date d’entrée en vigueur)
+27.11.2013 29.08.2016
 33. n.t. : 29/1k, 29/1l
-
-26.02.2014
-
-05.03.2014
-
+26.02.2014 05.03.2014
 34. a. : 61/1 (d. : 61/2 >> 61/1)
-
-26.02.2014
-
-05.03.2014
-
+26.02.2014 05.03.2014
 35. n.t. : 12
-
-26.03.2014
-
-02.04.2014
-
+26.03.2014 02.04.2014
 36. n.t. : 31
-
-26.03.2014
-
-02.04.2014
-
+26.03.2014 02.04.2014
 37. n. : (d. : 5/1-3 >> 5/2-4) 5/1, 5A, 48, 111/5, 111/6;
-n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a, 70/2f, 70/2g, 70/3, 80/1, 83/2, 88/2a, 88/2f, 88/2h, 88/3,
-97/1, titre VI, 98/2, 100/2, 100/3, 101/a, 101/g, 101/h, 101/i, 101/j, 101/k, 111/4, 112/1, 117/2a,
-117/2g, 117/3, 128/1, 128/3, 132/2a, 132/2f, 132/2g, 132/3, 132/4, 141/1, 167/2;
-a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3, 100/4, 101/l, 116,
-126/4, 131, 140/4, 146
-
-11.06.2014
-
-25.08.2014
-
+11.06.2014 25.08.2014
+n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a, 70/2f, 70/2g, 70/3, 80/1, 83/2, 88/2a, 88/2f, 88/2h, 88/3, 97/1, titre VI, 98/2, 100/2, 100/3, 101/a, 101/g, 101/h, 101/i, 101/j, 101/k,
+111/4, 112/1, 117/2a, 117/2g, 117/3, 128/1, 128/3, 132/2a, 132/2f, 132/2g, 132/3, 132/4, 141/1, 167/2;
+a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3, 100/4, 101/l, 116, 126/4, 131, 140/4, 146
 38. n.t. : 27/2
-
-12.11.2014
-
-19.11.2014
-
+12.11.2014 19.11.2014
 39. n.t. : 81/1, 81/2
-
-14.01.2015
-
-21.01.2015
-
+14.01.2015 21.01.2015
 40. n.t. : 33/1, 33/2, 33/6
-
-13.05.2015
-
-20.05.2015
-
+13.05.2015 20.05.2015
 41. n.t. : 164/1
-
-16.12.2015
-
-19.12.2015
-
+16.12.2015 19.12.2015
 42. n.t. : 4°cons., 17/4, 40A/3, 49/1, 57/3, 64A/1, 65/1, 80/1, 84, 97/1, 112/1, 141/1, 157/2, 167/2
-
-20.01.2016
-
-27.01.2016
-
+20.01.2016 27.01.2016
 43. n. : 167/3, 167/4;
-n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7, 7C/3, 40B/2, chap. I du titre II, 42, 43, 44, 46/2, 47/1 phr. 1,
-49/1, 51A (note), 51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e, 70/3, 76, 78, 80/1, 85/1, 88/1, 88/2c, 88/2e,
-88/3, 93, 95, 97/1, 111/1, 111/4, 113/1, 114/1, 117/2e, 117/3, 124, 127/1, 129, 132/2e, 132/4, 138,
-141/1, 143, titre X, 152/1;
+24.02.2016 02.03.2016
+n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7, 7C/3, 40B/2, chap. I du titre II, 42, 43, 44, 46/2, 47/1 phr. 1, 49/1, 51A (note), 51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e, 70/3, 76, 78, 80/1,
+85/1, 88/1, 88/2c, 88/2e, 88/3, 93, 95, 97/1, 111/1, 111/4, 113/1, 114/1, 117/2e, 117/3, 124, 127/1, 129, 132/2e, 132/4, 138, 141/1, 143, titre X, 152/1;
 a. : 6°cons., 51, 77, 94, 123
-
-24.02.2016
-
-02.03.2016
-
 44. n.t. : 7B/3, 7B/4, 7B/5, 7B/6, 7B/7, 7B/8;
+22.06.2016 29.08.2016
 a. : 7B/9, 7B/10
-
-22.06.2016
-
-29.08.2016
-
 45. n. : 7B/9, 7B/10;
+22.06.2016 27.08.2018
 n.t. : 7B/3, 7B/4, 7B/5, 7B/6, 7B/7, 7B/8
-
-22.06.2016
-
-27.08.2018
-
 46. n.t. : intitulé du règlement, 1/c 2°, 1A (note), 1A phr. 1, 1A/a, 49/1, 84
-
-27.07.2016
-
-29.08.2016
-
+27.07.2016 29.08.2016
 47. n.t. : 14A
-
-31.08.2016
-
-01.09.2016
-
+31.08.2016 01.09.2016
 48. n. : 45/2, 76/c, 79A, 93/d, 96A, 113/3, 113/4, 126A;
-n.t. : 25/2, 33/5, 65/1, 65/4, 65/5, 65/6, 80/1, 80/4, 80/5, 80/6, 84, 97/1, 97/5, 97/6, 112/1, 112/5,
-112/6, 125/2, 127/1, 127/5, 127/6, 139/2, 139/3, 141/1, 141/5, 141/6;
-a. : 1A/f, 1A/g (d. : 1A/h >> 1A/f), 40B, 125/2 (d. : 125/3 >> 125/2)
-
-09.11.2016
-
-16.11.2016
-
+09.11.2016 16.11.2016
+n.t. : 25/2, 33/5, 65/1, 65/4, 65/5, 65/6, 80/1, 80/4, 80/5, 80/6, 84, 97/1, 97/5, 97/6, 112/1, 112/5, 112/6, 125/2, 127/1, 127/5, 127/6, 139/2, 139/3, 141/1, 141/5, 141/6;
+a. : 1A/f, 1A/g ( d. : 1A/h >> 1A/f), 40B, 125/2 ( d. : 125/3 >> 125/2)
 49. n.t. : 5/2, 5/3, 66/4°
-
-26.04.2017
-
-03.05.2017
-
+26.04.2017 03.05.2017
 50. n. : (d. : 29/1d-m >> 29/1e-n) 29/1d;
+11.04.2018 18.04.2018
 n.t. : 27/2
-
-11.04.2018
-
-18.04.2018
+51. n.t. : rectification selon 7C/1, B 2 05 (1B/1)
+04.09.2018 04.09.2018
