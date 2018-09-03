@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/172035/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -28,22 +28,22 @@ arrête :
 
 Chapitre I Autorités d'exécution et procédure
 Art. 1 Autorités compétentes
-1 Le département de l'emploi, des affaires sociales et de la santé (6), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi fédérale et des
-ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.
-2 La direction générale de l’agriculture et de la nature du département de l'environnement, des transports et de l’agriculture est l'autorité compétente pour le contrôle des dispositions
-relatives à l'application des produits phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin
-que ce dernier prenne les mesures prévues par la loi fédérale. (7)
-3 Le service de l'air, du bruit et des rayonnements non ionisants du département de l'environnement, des transports et de l’agriculture est l'autorité compétente pour l'application de
-l'article 87, alinéa 5, de l'ordonnance fédérale sur les produits chimiques.(8)
-4 L'office cantonal de l'inspection et des relations du travail du département de la sécurité et de l’économie (6) est l'autorité compétente pour le contrôle des dispositions relatives à la
-sécurité et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la
-loi fédérale.
+1 Le département de l'emploi et de la santé (9), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le
+canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.
+2 La direction générale de l’agriculture et de la nature du département du territoire (9) est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits
+phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures
+prévues par la loi fédérale. (7)
+3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire (9) est l'autorité compétente pour l'application de l'article 87, alinéa 5, de l'ordonnance
+fédérale sur les produits chimiques.(8)
+4 L'office cantonal de l'inspection et des relations du travail du département de l'emploi et de la santé (9) est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité
+et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assurance-accidents, du 20
+mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la loi fédérale.
 Art. 2 Echange d'informations et collaboration
 Les autorités d'exécution échangent toute information nécessaire à l'accomplissement de leurs tâches et collaborent afin de garantir une exécution optimale du règlement.
 Art. 3 Contrôle ultérieur
 1 Dans le cadre du contrôle ultérieur, les autorités contrôlent, notamment par le biais d'inspections, toute personne physique ou morale utilisant des produits chimiques.
 2 Elles peuvent prélever des émoluments pour les inspections qu'elles effectuent en cas de non-respect réitéré des dispositions légales.
-3 L'émolument est de 250 F par heure et par inspecteur.
+3 L'émolument est de 250 francs par heure et par inspecteur.
 Art. 4 Prélèvement d'échantillon
 1 A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi fédérale.
 2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou le service de l'air, du bruit et des rayonnements non ionisants. Ces
@@ -85,6 +85,7 @@ Entrée en vigueur
 15.05.2014
 25.11.2015
 15.06.2016
+04.09.2018
 
 11.11.2008
 18.05.2010
@@ -94,6 +95,7 @@ Entrée en vigueur
 15.05.2014
 17.05.2016
 01.07.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
@@ -104,3 +106,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4)
 7. n.t. : 1/2
 8. n.t. : 1/3, 4/2
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4)
