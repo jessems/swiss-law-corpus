@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 25.04"
 title: "Règlement concernant les inventaires et l’assurance-incendie des biens de l’Etat"
 lang: "fr"
-version: "2017-08-05"
-source: "https://www.lexfind.ch/tolv/171735/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31064"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Les estimations du mobilier et du matériel ainsi que celles des immeubles serve
 Art. 6 (8) Paiement des indemnités
 1 En cas de sinistre, les indemnités des compagnies d’assurance sont payées à l’office du personnel, division des assurances sociales, qui en crédite le service intéressé, afin de leur
 permettre de remplacer ou de réparer le mobilier ou le matériel endommagé.(2)
-2 Les indemnités concernant la remise en état des immeubles sont créditées au département des finances (6).
+2 Les indemnités concernant la remise en état des immeubles sont créditées au département des infrastructures (9).
 
 Chapitre III Dispositions finales et transitoires
 Art. 7 (8) Clause abrogatoire
@@ -83,6 +83,7 @@ Entrée en vigueur
 15.05.2014
 28.05.2014
 26.07.2017
+04.09.2018
 
 01.01.1994
 29.01.2004
@@ -92,6 +93,7 @@ Entrée en vigueur
 15.05.2014
 01.06.2014
 05.08.2017
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (5/2, 7/1-3, 12/2)
@@ -102,3 +104,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (12/2)
 7. n.t. :1/3b, 9/2b, 9/3a
 8. a. : 2, 3, 4, 5, 6, 7 (d. : 8-13 >> 2-7)
+9. n.t. : rectification selon 7C/1, B 2 05 (6/2)
