@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2018-03-23"
-source: "https://www.lexfind.ch/tolv/177567/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ c) la procédure d'octroi des autorisations d'exploitation des établissements e
 d) les modalités de l'octroi de la subvention accordée aux établissements dans le cadre du contrat de prestations;
 e) les règles de fixation du prix de pension.
 Art. 2 (4) Autorité compétente
-1 Le département de l'emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi, sous
-réserve des compétences que la loi ou le présent règlement attribue à une autre instance.
+1 Le département de l'emploi et de la santé (7) (ci-après : département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi, sous réserve des compétences
+que la loi ou le présent règlement attribue à une autre instance.
 2 La direction générale de la santé requiert, le cas échéant, tout préavis émanant d'autres départements, directions ou services concernés et consulte, selon les besoins, les
 organisations et milieux intéressés.
 
@@ -115,8 +115,8 @@ Art. 11 Publication et émoluments
 2 La direction générale de la santé tient un registre public des autorisations délivrées par le département et, sur cette base, le département édicte la liste des établissements reconnus
 par le canton.(4)
 3 Il est perçu :
-a) un émolument de 1 000 F pour une autorisation d'exploitation;
-b) un émolument de 300 F pour les modifications de ladite autorisation.
+a) un émolument de 1 000 francs pour une autorisation d'exploitation;
+b) un émolument de 300 francs pour les modifications de ladite autorisation.
 Art. 12 Modifications
 1 Toute modification d'un des éléments contenus dans l'autorisation d'exploitation doit être soumise par écrit pour approbation à la direction générale de la santé. (4)
 2 Le département délivre, le cas échéant, une nouvelle autorisation d'exploitation.
@@ -332,9 +332,11 @@ Entrée en vigueur
 
 28.02.2018
 21.03.2018
+04.09.2018
 
 07.03.2018
 28.03.2018
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
@@ -344,3 +346,4 @@ Modifications :
 a. : 32/3
 5. n. : 43; n.t. : 33
 6. n.t. : 4/3
+7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
