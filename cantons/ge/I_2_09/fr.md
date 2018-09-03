@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172543/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31152"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ b) la participation à des foires ou à des activités caritatives temporaires.
 Art. 3 Dispositions réservées
 Les dispositions de la législation sur les armes et les métaux précieux sont réservées.
 Art. 4 Autorisation préalable
-1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de la sécurité et de
-l'économie(7) (ci-après : département).
+1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de l'emploi et de la santé (8) (ciaprès : département).
 Conditions et délivrance
 
 2 L’autorisation est délivrée à condition que le requérant :
@@ -74,7 +73,7 @@ Art. 12 Emolument
 1 Le département est habilité à percevoir un émolument :
 a) dès le dépôt de la demande d’autorisation et à différer son examen en cas de non-paiement;
 b) lors du renouvellement de l’autorisation.
-2 Le montant de l’émolument est compris entre 50 F et 300 F.
+2 Le montant de l’émolument est compris entre 50 francs et 300 francs.
 3 La limite maximale de l’émolument est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la loi, selon l’indice genevois des prix à la
 consommation.
 Art. 13 Sanctions administratives
@@ -82,8 +81,8 @@ Art. 13 Sanctions administratives
 a) l’avertissement;
 b) la suspension de l’autorisation pour 1 à 6 mois;
 c) le retrait de l’autorisation.
-2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne qui enfreint la loi ou ses dispositions
-d’application.
+2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 francs à 20 000 francs à toute personne qui enfreint la loi ou ses
+dispositions d’application.
 3 (5)
 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondant
@@ -94,8 +93,8 @@ Art. 15 Dispositions d’application
 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la loi.
 Art. 16 Entrée en vigueur
 Le Conseil d’Etat fixe la date de l’entrée en vigueur de la loi.
-
 Art. 17 Dispositions finales et transitoires
+
 1 Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir l’autorisation prévue à l’article 4.
 2 Elles peuvent continuer à exercer leur commerce jusqu’à ce que le département ait statué sur leur requête. Elles sont tenues de respecter les obligations imposées par la loi dès son
 entrée en vigueur.
@@ -123,6 +122,7 @@ Entrée en vigueur
 17.11.2006
 18.05.2010
 15.05.2014
+04.09.2018
 
 01.09.1993
 25.06.1994
@@ -131,6 +131,7 @@ Entrée en vigueur
 27.01.2007
 18.05.2010
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 13/4
@@ -140,3 +141,4 @@ Modifications :
 5. a. : 13/3
 6. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (4/1)
