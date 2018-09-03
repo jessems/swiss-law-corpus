@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/176022/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -28,11 +28,13 @@ Ville de Genève
 
 Collex-Bossy
 
+Onex
+
 Aire-la-Ville
 
-Collonge-Bellerive Perly-Certoux
+Collonge-Bellerive
 
-Onex
+Perly-Certoux
 
 Anières
 
@@ -66,7 +68,9 @@ Russin
 
 Bernex
 
-Grand-Saconnex Satigny
+Grand-Saconnex
+
+Satigny
 
 Carouge
 
@@ -92,7 +96,9 @@ Laconnex
 
 Vandœuvres
 
-Chêne-Bougeries Lancy
+Chêne-Bougeries
+
+Lancy
 
 Vernier
 
@@ -585,7 +591,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité et de l’économie (43).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité(53).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -801,9 +807,9 @@ g) l’ouverture, la suppression ainsi que les changements d’assiettes de voie
 h) la garantie financière accordée à des entreprises privées;
 i) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède :
 
-1° 50 000 F dans les communes jusqu’à 3 000 habitants,
-2° 300 000 F dans les communes de plus de 3 000 habitants,
-3° 1 000 000 F en Ville de Genève;
+1° 50 000 francs dans les communes jusqu’à 3 000 habitants,
+2° 300 000 francs dans les communes de plus de 3 000 habitants,
+3° 1 000 000 de francs en Ville de Genève;
 j) la création de fonds;
 k) les baux d’une durée qui excède 12 ans;
 l) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
@@ -855,7 +861,7 @@ sont passibles de sanctions disciplinaires.
 Art. 98(49) Sanctions disciplinaires
 1 Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
 a) le blâme;
-b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
+b) l’amende, proportionnée au traitement, jusqu’à 10 000 francs;
 c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
 d) la révocation dans les cas prévus à l’article 99. (49)
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
@@ -948,10 +954,11 @@ Art. 108 (49) Présentation des comptes annuels
 2 Le Conseil d'Etat fixe par voie réglementaire les éléments devant se trouver dans les comptes annuels, les règles sur la tenue des comptes, les règles d'amortissement et
 d'évaluation des biens et les indicateurs financiers.
 Art. 109 (49) Informations des départements
-Le département des finances, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au
-bouclement des comptes.
-Art. 110 (49) Comptes tenus par le département des finances
-1 Le département des finances tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
+Le département des finances et des ressources humaines (53), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et
+financière nécessaires au bouclement des comptes.
+Art. 110 (49) Comptes tenus par le département des finances et des ressources humaines (53)
+1 Le département des finances et des ressources humaines (53) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de
+Genève.
 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 Art. 111 (49) Transmission au département
 1 Les comptes annuels sont transmis dans leur intégralité au département pour approbation.
@@ -968,8 +975,8 @@ Art. 113 (49) Approbation du budget
 d'Etat fixe par voie réglementaire les règles d'application.
 4 Dans les communes de plus de 50 000 habitants, le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du
 Conseil d’Etat le 20 février au plus tard. Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive
-voter un ou plusieurs douzièmes provisionnels.
 
+voter un ou plusieurs douzièmes provisionnels.
 5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
 couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière.
@@ -990,9 +997,9 @@ jours qui suivent la notification de l’arrêté et doit être porté à l’or
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
 Art. 117 (49) Informations aux communes
-1 Le département des finances transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil
-administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
-2 Le département et le département des finances coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+1 Le département des finances et des ressources humaines (53) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à
+l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
+2 Le département et le département des finances et des ressources humaines (53) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 Art. 118 (49) Evaluation des recettes fiscales
 1 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
 2 Aux fins de l’élaboration du budget, l’évaluation des recettes fiscales est du ressort exclusif du conseil administratif ou du maire et de ses adjoints.
@@ -1223,3 +1230,5 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 23.09.2016 19.11.2016
 52. n. : 30/4, 30/5, 33/3, 110/3
 17.03.2017 13.05.2017
+53. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2)
+04.09.2018 04.09.2018
