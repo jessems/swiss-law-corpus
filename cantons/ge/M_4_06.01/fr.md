@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/175641/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -24,8 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (12) (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre
-1994, et du présent règlement.(11)
+1 Le département du territoire (16) (ci-après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994, et du présent règlement. (11)
 2 Il agit par l'intermédiaire de la direction générale de l'eau à laquelle est rattaché le service du lac, de la renaturation des cours d'eau et de la pêche (ci‑après : service). (13)
 3 Le service collabore avec les gardes de l'environnement, lesquels exercent la fonction de garde-pêche au sens de l'article 6 de la loi sur les gardes de l'environnement et autres
 agents techniques chargés de fonctions de police, du 31 août 2017.(15)
@@ -90,7 +89,7 @@ b) aux personnes domiciliées dans le canton de Genève, bénéficiant des prest
 selon la loi du 25 octobre 1968; une attestation du service des prestations complémentaires doit être jointe au formulaire de demande de permis.(9)
 Art. 10 Duplicata
 1 En cas de perte, les duplicata des permis et des carnets de contrôle ne peuvent être obtenus qu’une seule fois pendant la période de validité du permis et moyennant le paiement
-d’un émolument de 40 F.(2)
+d’un émolument de 40 francs.(2)
 2 En ce cas, il est interdit de faire usage du carnet de contrôle original. Si ce dernier est retrouvé, il doit être immédiatement remis au service.
 
 Art. 11 Droit de pêche dans les eaux privées
@@ -185,10 +184,12 @@ c) omble chevalier (Salvelinus alpinus )
 
 d) corégone (Coregonus sp.)
 e) brochet (Esox lucius)
-f) perche (Perca fluviatilis)
 
 30 cm
 45 cm(14)
+
+f) perche (Perca fluviatilis)
+
 15 cm
 
 g) tanche (Tinca tinca)
@@ -284,9 +285,9 @@ rivières suivantes : Rhône, Arve, Drize, Seymaz.
 
 Section 3 Interdictions
 Art. 23 Lieux où la pêche est interdite
-
 1 La pêche, y compris celle des appâts, est interdite toute l’année dans les secteurs suivants, délimités en principe par des écriteaux : (14)
 a) Rhône :
+
 1° depuis l’île Rousseau et la passerelle qui y conduit,
 2° depuis le pont de la Coulouvrenière et le côté amont du pont des Bergues,
 3° depuis le bâtiment des forces motrices de la Coulouvrenière,
@@ -369,7 +370,6 @@ Le département fixe dans un règlement interne l’utilisation de ces installat
 Art. 38 Fonds piscicole
 1 Le 80% du produit des permis de pêche est versé au fonds piscicole. (2)
 2 Il doit être affecté aux repeuplements en jeunes poissons et aux interventions favorisant le milieu piscicole.
-
 3 Le service prélève sur le fonds piscicole les montants nécessaires à l’élevage du poisson dans les installations cantonales, au perfectionnement des agents chargés de la surveillance
 de la pêche, à l’acquisition de matériels, engins et marchandises nécessaires aux interventions piscicoles.
 
@@ -523,8 +523,10 @@ R d’application de la loi sur la pêche
 01.01.2017
 
 25.04.2018
+04.09.2018
 
 01.05.2018
+04.09.2018
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -550,3 +552,4 @@ a. : 23/1e (d. : 23/1f >> 23/1e)
 n.t. : cons., 7/1, 8/2, 13/1, 13/2c, 13/2e, 13/3, 13/4, 14, 15/2a 1°, 15/2a 2°, 15/2c, 15/2e, 15/3, 16/1, 16/2, 17, 18, 21/a, 21/b, 21/c, 22, 23/1 phr. 1, 23/1a, 23/1c, 23/1e,
 28
 15. n.t. : 1/3
+16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
