@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.09"
 title: "Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l’Etat en cas d’accidents"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/177136/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31574"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Art. 4 Risques assurés
 complémentaires.
 2 Au sens du présent règlement, les accidents subis sur le trajet séparant le domicile du lieu de travail sont réputés accidents professionnels.
 Art. 5 Application
-1 L’office des assurances de l’Etat, rattaché au département des finances (2), est chargé des relations avec les assureurs selon la loi fédérale.
+1 L’office des assurances de l’Etat, rattaché au département des finances et des ressources humaines (8), est chargé des relations avec les assureurs selon la loi fédérale.
 2 Il est en outre chargé de l’application du présent règlement.
 Art. 6 Déclaration d’accident
 1 Tout accident doit être signalé sans retard à l’office des assurances de l’Etat au moyen des formules établies à cet effet.
@@ -123,7 +123,7 @@ la loi fédérale.
 été publiés avant l'accident.(4)
 3 En cas d’absence d’autres ayants droit, l’indemnité est dévolue aux personnes qui, par suite du décès de la victime, perdent effectivement leur soutien.
 Art. 23 Indemnité funéraire
-Lorsque aucune indemnité de décès n’est due faute d’ayant droit, les frais funéraires effectifs sont payés à concurrence de 4 000 F, y compris l’indemnité prévue par la loi fédérale.
+Lorsque aucune indemnité de décès n’est due faute d’ayant droit, les frais funéraires effectifs sont payés à concurrence de 4 000 francs, y compris l’indemnité prévue par la loi fédérale.
 
 Chapitre IV Financement
 Art. 24 Couverture financière
@@ -161,6 +161,7 @@ en cas d’accidents
 09.06.2010
 31.08.2010
 22.02.2017
+04.09.2018
 
 01.01.1988
 01.01.1994
@@ -169,6 +170,7 @@ en cas d’accidents
 15.08.2010
 31.08.2010
 01.03.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 21/2
@@ -178,3 +180,4 @@ Modifications :
 5. n.t. : 2/1
 6. n.t. : rectification selon 7C/1, B 2 05 (21/2)
 7. n.t. : 15/3, 15/4
+8. n.t. : rectification selon 7C/1, B 2 05 (5/1)
