@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 09.01"
 title: "Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/171855/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31078"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 15 de la loi sur le commerce d’objets usagés ou de seconde main, du 16 juin 1988 (ci-après : la loi),
 arrête :
 Art. 1 (7) Département compétent
-Le département de la sécurité et de l'économie (10), soit pour lui le service de police du commerce et de lutte contre le travail au noir (11) (ci-après : service), est chargé de l'application
-des dispositions sur le commerce d'objets usagés ou de seconde main.
+Le département de l'emploi et de la santé (12), soit pour lui le service de police du commerce et de lutte contre le travail au noir (11) (ci-après : service), est chargé de l'application des
+dispositions sur le commerce d'objets usagés ou de seconde main.
 Art. 2 Foires et activités caritatives temporaires
 Sont considérées comme temporaires les foires et les activités caritatives dont la durée n’excède pas 7 jours.
 Art. 3 Pièce à produire et enquête de police (6)
@@ -49,7 +49,7 @@ Il est interdit au marchand de conclure un achat avec un mineur, sous réserve d
 Art. 7 Délai de revente
 Le délai de revente prévu par l’article 8, alinéa 1 de la loi court, en cas d’obligation de remplir des fiches descriptives, dès leur transmission aux services de police (art. 9, al. 3, de la loi).
 Art. 8 Montant de l’émolument et remise
-1 Le service perçoit un émolument de 150 F lors du dépôt de la demande d'autorisation et du renouvellement de celle-ci. (7)
+1 Le service perçoit un émolument de 150 francs lors du dépôt de la demande d'autorisation et du renouvellement de celle-ci. (7)
 2 Lorsque le requérant est dépourvu de ressources suffisantes, l’émolument peut, sur requête, être remis partiellement ou totalement.
 Art. 9 Clause abrogatoire
 Le règlement concernant l’achat et la vente d’objets usagés ou de seconde main, du 10 janvier 1930, est abrogé.
@@ -83,6 +83,7 @@ Entrée en vigueur
 03.06.2013
 15.05.2014
 01.01.2017
+04.09.2018
 
 15.10.1992
 08.04.1993
@@ -95,6 +96,7 @@ Entrée en vigueur
 03.06.2013
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n. : 5/4; n.t. : 8/1
@@ -108,3 +110,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
 10. n.t. : rectification selon 7C/1, B 2 05 (1)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
+12. n.t. : rectification selon 7C/1, B 2 05 (1)
