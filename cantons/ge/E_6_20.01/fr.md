@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176606/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -38,11 +38,11 @@ l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que 
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
 des poursuites(4), et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité et de l’économie (22).
+4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité (23).
 
 Chapitre II Exercice de la profession d’agent d’affaires – Conditions d’admission
 Art. 4 (18) Autorité compétente
-Le département de la sécurité et de l’économie (22) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+Le département de la sécurité (23) (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
 Art. 5 (13) Requête
 1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -57,8 +57,8 @@ Sont dispensés de l'obligation de solliciter cette autorisation :
 a) ceux qui, sans en faire profession, agissent exceptionnellement en qualité de mandataire des parties auprès des offices;
 b) ceux qui, étant domiciliés dans un autre canton, y exercent la profession d'agent d'affaires.
 Art. 7 (13) Cautionnement
-1 Le cautionnement des agents d'affaires est fixé à 10 000 F. Il doit être fourni dès que l'examen prévu à l'article 5, alinéa 2, a été subi avec succès, ainsi que dans le cas de dispense
-d'examen.
+1 Le cautionnement des agents d'affaires est fixé à 10 000 francs. Il doit être fourni dès que l'examen prévu à l'article 5, alinéa 2, a été subi avec succès, ainsi que dans le cas de
+dispense d'examen.
 2 Le cautionnement consiste soit en argent ou en valeurs acceptées par le département, soit en une hypothèque sur biens suffisants, soit en une assurance individuelle ou collective
 contractée auprès d’une compagnie reconnue en Suisse. S'il est constitué en espèces, il est déposé à la caisse des consignations de l'Etat et productif du taux d'intérêt pratiqué par
 ladite caisse. (14)
@@ -67,8 +67,8 @@ Art. 8 (13) But du cautionnement
 Le cautionnement garantit la gestion de l'agent d'affaires. Si celui-ci cesse d'exercer sa profession ou en cas de décès, le cautionnement ne peut être restitué qu'après un an. Si le
 cautionnement consiste en une assurance, l'agent d'affaires doit justifier périodiquement du paiement des primes.
 Art. 9 (13) Emolument
-1 Le département perçoit un émolument de 500 F pout toute autorisation délivrée.
-2 L'émolument est réduit à 20 F s'il s'agit d'un changement d'adresse ou de qualités.
+1 Le département perçoit un émolument de 500 francs pout toute autorisation délivrée.
+2 L'émolument est réduit à 20 francs s'il s'agit d'un changement d'adresse ou de qualités.
 
 Chapitre III Examen
 Art. 10 Contenu de l’examen (18)
@@ -97,7 +97,7 @@ droit.(16)
 2 La commission est présidée par le conseiller d'Etat chargé du département ou par un des membres de la commission désigné par lui. Elle siège selon les besoins. (13)
 Art. 12(13) Convocation
 1 Le département convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins 8 jours d'avance du jour de l'examen.
-2 Un émolument de 250 F doit être versé au département préalablement à tout examen.
+2 Un émolument de 250 francs doit être versé au département préalablement à tout examen.
 Art. 13 Dispense de l’examen (18)
 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l’examen.
@@ -193,11 +193,13 @@ R sur l’exercice de la profession d’agent d’affaires
 03.09.2012
 11.11.2013
 15.05.2014
+04.09.2018
 
 01.01.2011
 03.09.2012
 11.11.2013
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -224,3 +226,4 @@ n.t. : 4
 20. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
 21. n.t. : rectification selon 7C/1, B 2 05 (5/1e)
 22. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
+23. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
