@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/170043/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Titre I Autorités compétentes
 Art. 1 Autorités compétentes
-1 Le département de l’instruction publique, de la culture et du sport (9), soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est chargé de
-l’application de la loi sur la formation continue des adultes, du 18 mai 2000 (ci-après : la loi) ainsi que du présent règlement. (4)
+1 Le département de l’instruction publique, de la formation et de la jeunesse (16), soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est
+chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000 (ci-après : la loi) ainsi que du présent règlement.(4)
 2 A cette fin, l’office collabore avec les services de l’Etat.
 3 Sont réservées les compétences dévolues par la loi et le présent règlement au service des bourses et prêts d’études (11) (ci-après : service).
 
@@ -114,7 +114,7 @@ Art. 11(3) Principe
 2 La reconnaissance et la validation des acquis de l'expérience permettent d'obtenir une attestation de qualification. (12)
 3 L'attestation de qualification peut avoir valeur de tout ou partie d'un diplôme officiel si les conditions pour son obtention sont réalisées.
 4 Le chèque annuel de formation prévu à l'article 9 de la loi peut être utilisé pour contribuer au financement de la procédure de reconnaissance et de validation des acquis de
-l'expérience. Le coût de cette procédure est fixé par le département de l’instruction publique, de la culture et du sport, sur proposition du Centre de bilan de Genève.(12)
+l'expérience. Le coût de cette procédure est fixé par le département de l’instruction publique, de la formation et de la jeunesse(16), sur proposition du Centre de bilan de Genève. (12)
 Art. 12(12) Procédure de reconnaissance et de validation des acquis de l'expérience
 La procédure en vue de la reconnaissance et de la validation des acquis de l'expérience comporte les 6 étapes suivantes :
 a) l'information et le conseil;
@@ -208,13 +208,13 @@ Art. 23(12) Formations qualifiantes et formations de base
 des fins professionnelles conduisant à l'obtention totale ou partielle des titres suivants :
 a) une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation professionnelle,
 du 15 juin 2007;
-b) une certification cantonale reconnue par le département de l'instruction publique, de la culture et du sport au sens des articles 39 à 51 du règlement d'application de la loi sur la
-formation professionnelle, du 17 mars 2008;
+b) une certification cantonale reconnue par le département de l'instruction publique, de la formation et de la jeunesse (16) au sens des articles 39 à 51 du règlement d'application
+de la loi sur la formation professionnelle, du 17 mars 2008;
 c) une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale).
 2 Les formations de base, au sens de l'article 9, alinéa 4, lettre b, de la loi se réfèrent à l'acquisition des compétences requises pour l'apprentissage tout au long de la vie et qui
 couvrent des connaissances fondamentales dans les domaines suivants : lecture, écriture, mathématique élémentaire, utilisation des technologies de l'information et de la
 communication, ainsi que la connaissance de base des principaux droits et devoirs. Ces formations de base doivent conduire à un titre reconnu par le département de l'instruction
-publique, de la culture et du sport, au sens des articles 39 à 51 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008.
+publique, de la formation et de la jeunesse(16), au sens des articles 39 à 51 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008.
 Art. 24(3) Modalités d'octroi(12)
 1 Le service décide de l’octroi d’un chèque annuel de formation, valant titre de paiement, aux personnes majeures qui remplissent les conditions posées aux articles 10 et 11 de la loi.
 2 La personne majeure qui sollicite un chèque annuel de formation doit être domiciliée et contribuable dans le canton, sans interruption depuis une année au moins, au moment du
@@ -258,8 +258,8 @@ a) des listes des bénéficiaires qui suivent un cours répertorié;
 b) des chèques qui ont servi de moyen de paiement.
 
 Chapitre II Analyse et évaluation
-Art. 31(3) Rapport quadriennal d’évaluation
 
+Art. 31(3) Rapport quadriennal d’évaluation
 1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et
 3, de la loi.(12)
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations nécessaires, notamment auprès des bénéficiaires du chèque annuel de
@@ -345,10 +345,12 @@ R d'application de la loi sur la formation continue des adultes
 04.03.2013
 04.06.2014
 19.08.2015
+04.09.2018
 
 04.03.2013
 05.03.2014
 01.09.2015
+04.09.2018
 
 Modifications :
 1. n.t. : 14/3
@@ -372,3 +374,4 @@ a. : 4/2c
 13. n.t. : rectification selon 7C/1, B 2 05 (16/1)
 14. n.t. : 5/1 phr. 1, 5/3
 15. n.t. : 16/1
+16. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4, 23/1b, 23/2)
