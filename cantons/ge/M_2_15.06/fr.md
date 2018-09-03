@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 15.06"
 title: "Règlement sur la lutte contre le feu bactérien"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/176258/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176259/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31497"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Le présent règlement a pour but de fournir au canton les bases nécessaires à
 maladie particulièrement dangereuse et contagieuse qui noircit et déforme jusqu'à la mort les arbres fruitiers à pépins et les arbres et arbustes indigènes et ornementaux à pépins de la
 famille des rosacées.
 Art. 2 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture, soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est l'autorité
-compétente pour l'application du présent règlement.(7)
+1 Le département du territoire (8), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est l'autorité compétente pour l'application du présent
+règlement.(7)
 2 Il travaille selon les directives de l’Office fédéral de l’agriculture et des stations fédérales de recherches agronomiques.
 Art. 3 Champ d'application
 1 Les dispositions du présent règlement s'appliquent aux plantes hôtes du feu bactérien.
@@ -103,8 +103,8 @@ Art. 13 Contrôleurs
 L’accès aux propriétés privées ou publiques par les contrôleurs doit être facilité. Ceux-ci sont munis d’une pièce de légitimation délivrée par l’autorité communale pour le personnel
 communal ou l’autorité compétente pour le personnel directement au service du canton.
 Art. 14 Sanctions
-Les contrevenants sont passibles d'une amende maximum de 40 000 F s'ils ont agi intentionnellement et de 10 000 F s'ils ont agi par négligence, conformément à l'article 173 de la loi
-fédérale.
+Les contrevenants sont passibles d'une amende maximum de 40 000 francs s'ils ont agi intentionnellement et de 10 000 francs s'ils ont agi par négligence, conformément à l'article 173
+de la loi fédérale.
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -190,6 +190,7 @@ Entrée en vigueur
 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons., 3/3, annexe)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 7. n.t. : 2/1
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 28.02.2006
 11.11.2008
@@ -198,6 +199,7 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 25.11.2015
+04.09.2018
 
 28.02.2006
 11.11.2008
@@ -206,5 +208,6 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 17.05.2016
+04.09.2018
 
 Modifications :
