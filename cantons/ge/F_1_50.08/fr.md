@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/172371/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -179,7 +179,7 @@ Chapitre V Assistance spirituelle et sociale
 Art. 26 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée philosophique, librement et sans témoin. L'interlocuteur retenu doit être
 
-agréé par le chef du département de la sécurité et de l’économie(5) (ci-après : département).
+agréé par le chef du département de la sécurité (10) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire fixé par le directeur de l'établissement.
 Art. 27 Assistance sociale
 1 La personne détenue peut solliciter l'aide d'un assistant social.
@@ -284,7 +284,7 @@ gravité de l'infraction, lui est infligée.
 a) un avertissement écrit;
 b) la suppression, complète ou partielle, pour une durée maximum de 3 mois, des autorisations de sortie, des loisirs, des visites et de la possibilité de disposer des ressources
 financières;
-c) l'amende jusqu'à 1 000 F;
+c) l'amende jusqu'à 1 000 francs;
 d) les arrêts pour 10 jours au plus.
 4 L'exécution de la sanction peut être prononcée avec un sursis ou un sursis partiel de 6 mois au maximum.
 5 Le sursis à l'exécution peut être révoqué lorsque la personne détenue fait l'objet d'une nouvelle sanction durant le délai d'épreuve.
@@ -405,8 +405,10 @@ Entrée en vigueur
 08.05.2017
 
 13.12.2017
+04.09.2018
 
 01.01.2018
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
@@ -423,3 +425,4 @@ a. : 1/a
 n.t. : 1, 2/1 phr. 1, 3 (note), 3/1 phr. 1, 5/1, 5/3b, 9/3, 11, 12, 16/1, 21/1, 22/2, 30/1 phr. 1, 31/1, 32/1 phr. 2, 42, 46, 48, 49;
 a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53 (d. : 54‑56 >> 53-55)
 9. n.t. : 2/4a
+10. n.t. : rectification selon 7C/1, B 2 05 (26/1)
