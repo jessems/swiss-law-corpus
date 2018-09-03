@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.24"
 title: "Règlement relatif au contrôle sanitaire des piscines et bains publics"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172406/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31142"
 format: "pdf"
 ---
@@ -41,9 +41,10 @@ g) les bassins thérapeutiques. (6)
 5 Par établissements et emplacements de bains publics, on entend tous les lieux aménagés ou non permettant la natation ou la baignade en commun en eaux de surface naturelles
 courantes, ou stagnantes.
 Art. 2 Département compétent
-Le département de l'emploi, des affaires sociales et de la santé (9) est chargé de l’exécution du présent règlement.
+Le département de l'emploi et de la santé (10) est chargé de l’exécution du présent règlement.
 Art. 3 (6) Tâches de contrôle
-1 Le contrôle sanitaire des piscines publiques est assuré par le service de la consommation et des affaires vétérinaires (ci-après : service) du département chargé de la santé.
+1 Le contrôle sanitaire des piscines publiques est assuré par le service de la consommation et des affaires vétérinaires (ci-après : service) du département de l'emploi et de la
+santé(10).
 2 Le contrôle sanitaire des établissements et emplacements de bains publics en eaux de surface naturelles est assuré par le département chargé de l'écologie de l'eau.
 Art. 4 (6) Déclarations
 Les dates d'ouverture et de fermeture des piscines publiques, ainsi que leur création, doivent être annoncées au service par le responsable de l'exploitation.
@@ -89,8 +90,8 @@ Art. 11(8) Exigences de qualité de l'eau
 La qualité de l'eau des piscines doit correspondre aux exigences fixées dans la norme SIA 385/9, édition 2011.
 
 Chapitre III Contrôle des bains publics
-Art. 12 Contrôles et prélèvements
 
+Art. 12 Contrôles et prélèvements
 1 En ce qui concerne les établissements et emplacements de bains publics, le service de l'écologie de l'eau procède à des contrôles et à des prélèvements quand et aussi souvent qu'il
 le juge nécessaire.(4)
 2 Les prélèvements sont soumis à des analyses microbiologiques. Si le service de l'écologie de l'eau le juge nécessaire, des analyses physico-chimiques peuvent être effectuées.
@@ -105,7 +106,7 @@ Les frais de désinfection et des autres mesures ordonnées en application des a
 
 Chapitre IV Tarifs
 Art. 16(3) Facturation des analyses
-1 Lors du contrôle d'une piscine, un émolument de 110 F est perçu pour l'examen physico-chimique d'un bassin. Un émolument de 40 F est perçu par bassin supplémentaire.
+1 Lors du contrôle d'une piscine, un émolument de 110 francs est perçu pour l'examen physico-chimique d'un bassin. Un émolument de 40 francs est perçu par bassin supplémentaire.
 2 Toute analyse supplémentaire est facturée conformément au tarif pour le contrôle officiel des denrées alimentaires de l'Association des chimistes cantonaux de Suisse. (6)
 
 Chapitre V Dispositions finales et transitoires
@@ -142,6 +143,7 @@ a. : 17
 7. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 7/2
 8. n.t. : 11
 9. n.t. : rectification selon 7C/1, B 2 05 (2)
+10. n.t. : rectification selon 7C/1, B 2 05 (2, 3/1)
 
 22.12.1993
 28.02.2006
@@ -160,9 +162,11 @@ a. : 17
 24.04.2013
 12.06.2013
 15.05.2014
+04.09.2018
 
 01.05.2013
 19.06.2013
 15.05.2014
+04.09.2018
 
 Modifications :
