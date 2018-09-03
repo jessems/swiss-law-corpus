@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 25"
 title: "Loi sur les droits de succession"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173772/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31275"
 format: "pdf"
 ---
@@ -108,16 +108,16 @@ d'application.(39)
 dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(33).
 Art. 7 Exonérations de base
 1 Lorsque les conditions à l'exonération selon l'article 6A, alinéa 1, ne sont pas réunies, sont exempts de tous droits pour les successions ouvertes dans le canton de Genève : (27)
-a) les parts héréditaires, legs, assurances, rentes et autres libéralités d'une valeur n'excédant pas 5 000 F pour tout successible de la première catégorie visée à l'article 17; le
-bénéfice de cette disposition est accordé au conjoint survivant quelle que soit la nature de son droit successoral;(27)
-b) les libéralités résultant de legs, d’assurances, de rentes et d’institutions d’héritiers d’une valeur n’excédant pas 2 500 F en faveur de bénéficiaires de l’article 17 qui n’ont pas la
-qualité d’héritiers légaux;
-c) les legs et parts héréditaires d’une valeur n’excédant pas 500 F par ayant droit pour toutes les autres catégories;
-d) la première tranche des parts héréditaires, legs, assurances, rentes et autres libéralités, à concurrence de 10 000 F au total, revenant à un descendant mineur, s’il est héritier
-légal;
-e) la première tranche de 1 000 F de toute libéralité faite par le disposant à tout employé de maison qui est ou a été au service personnel du défunt ou de son conjoint. Toutefois,
-cette tranche est portée à 5 000 F si le contrat de travail, aux conditions ci-dessus, a duré au moins 10 ans; les absences pour cause de force majeure ne sont pas déduites de
-cette période, même s’il y a eu rupture momentanée du contrat.
+a) les parts héréditaires, legs, assurances, rentes et autres libéralités d'une valeur n'excédant pas 5 000 francs pour tout successible de la première catégorie visée à l'article 17;
+le bénéfice de cette disposition est accordé au conjoint survivant quelle que soit la nature de son droit successoral;(27)
+b) les libéralités résultant de legs, d’assurances, de rentes et d’institutions d’héritiers d’une valeur n’excédant pas 2 500 francs en faveur de bénéficiaires de l’article 17 qui n’ont
+pas la qualité d’héritiers légaux;
+c) les legs et parts héréditaires d’une valeur n’excédant pas 500 francs par ayant droit pour toutes les autres catégories;
+d) la première tranche des parts héréditaires, legs, assurances, rentes et autres libéralités, à concurrence de 10 000 francs au total, revenant à un descendant mineur, s’il est
+héritier légal;
+e) la première tranche de 1 000 francs de toute libéralité faite par le disposant à tout employé de maison qui est ou a été au service personnel du défunt ou de son conjoint.
+Toutefois, cette tranche est portée à 5 000 francs si le contrat de travail, aux conditions ci-dessus, a duré au moins 10 ans; les absences pour cause de force majeure ne sont pas
+déduites de cette période, même s’il y a eu rupture momentanée du contrat.
 2 Les exonérations prévues ci-dessus ne sont pas applicables aux transmissions de biens dépendant de successions ouvertes hors du canton de Genève. Dans ce cas, le montant qui,
 de ce chef, n’est pas exonéré est assujetti aux droits sans exonération de base, aux taux prévus pour la première tranche de la catégorie correspondante.
 
@@ -142,7 +142,7 @@ Art. 10(13) Immeubles
 Principe
 
 Les immeubles et droits immobiliers sont estimés à leur valeur vénale au jour du décès.
-Art. 10A(13) Exception
+Art. 10A(13)Exception
 1 Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour du décès pour autant que l’héritier ou les héritiers continuent à les exploiter ou à les faire
 exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès la date du décès.
 2 Si, dans cette période, l’héritier ou les héritiers cessent partiellement ou totalement l’exploitation, sauf pour cause de décès, l’administration perçoit les droits de succession tels qu’ils
@@ -279,11 +279,11 @@ versements du salarié reste soumise aux droits de succession;
 c) les indemnités et rentes payées aux ayants droit du défunt par suite de l’application de dispositions sur la responsabilité civile, l’assurance militaire, l’assurance-vieillesse et
 survivants et l’assurance-invalidité;(4)
 d) une tranche du montant total des assurances-vie et accidents et de la valeur capitalisée des rentes, à l’exclusion de celles visées à la lettre a du présent alinéa, dues au
-conjoint survivant et s’ils sont héritiers légaux aux descendants mineurs; cette tranche est de 25 000 F pour le conjoint survivant et de 10 000 F par descendant mineur; cette
-déduction n’est applicable en totalité qu’au profit de l’ayant droit dont la part héréditaire nette, assurances et valeur capitalisée des rentes non comprises, ne dépasse pas
-20 000 F. Si la part héréditaire définie ci-dessus dépasse 20 000 F, l’exonération sur l’ensemble des assurances et rentes est diminuée d’une somme égale à la différence entre
-cette part héréditaire et 20 000 F. Si la part héréditaire du conjoint survivant dépasse 45 000 F, ce dernier ne bénéficie d’aucune exonération. Si la part héréditaire du descendant
-mineur dépasse 30 000 F, ce dernier ne bénéficie d’aucune exonération;
+conjoint survivant et s’ils sont héritiers légaux aux descendants mineurs; cette tranche est de 25 000 francs pour le conjoint survivant et de 10 000 francs par descendant mineur;
+cette déduction n’est applicable en totalité qu’au profit de l’ayant droit dont la part héréditaire nette, assurances et valeur capitalisée des rentes non comprises, ne dépasse pas
+20 000 francs. Si la part héréditaire définie ci-dessus dépasse 20 000 francs, l’exonération sur l’ensemble des assurances et rentes est diminuée d’une somme égale à la
+différence entre cette part héréditaire et 20 000 francs. Si la part héréditaire du conjoint survivant dépasse 45 000 francs, ce dernier ne bénéficie d’aucune exonération. Si la part
+héréditaire du descendant mineur dépasse 30 000 francs, ce dernier ne bénéficie d’aucune exonération;
 e) les sommes uniques découlant d'assurances et les prestations en capital provenant de la prévoyance dans la mesure où elles sont soumises à l'impôt sur le revenu. (27)
 Art. 13 Avances d’hoirie et donations
 1 Les héritiers légaux et les héritiers institués ont l’obligation de déclarer, pour la perception des droits en conformité des dispositions de la présente loi, toutes les libéralités, quelle que
@@ -416,7 +416,7 @@ d’héritiers légaux, sont, dans tous les cas, taxées au taux de 2% sur la tr
 5 Pour les autres descendants et ascendants, les droits prévus à l’alinéa 2 sont majorés de 30%. (27)
 6 Pour les conjoints des descendants du défunt jusqu’aux petits-enfants inclus, pour les conjoints de ses ascendants jusqu’aux grands-parents inclus, pour ses beaux-fils et belles-filles
 ainsi que pour le père et la mère du conjoint, le droit est doublé.(27)
-7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant, même si l’adoption n’est prononcée qu’après le décès de celui-ci. (27)
+7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant, même si l’adoption n’est prononcée qu’après le décès de celui‑ci. (27)
 8 L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur mariage. (27)
 9 L’enfant mineur placé en vue d’une future adoption peut bénéficier, sur demande, du même statut que l’enfant adopté; il doit établir par une attestation du Tribunal de protection de
 l’adulte et de l’enfant que le placement était effectivement fait en vue d’adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions
@@ -520,8 +520,8 @@ Art. 23 Calcul des droits
 autres bénéficiaires.
 2 Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 17, et 19 à 21, en tenant compte des taux applicables aux tranches inférieures ainsi que de
 l'exonération de base.(27)
-3 La perception des droits proportionnels et progressifs suit les sommes et valeurs de 10 en 10 F inclusivement et sans fraction, sans que, dans aucun cas, ce droit puisse être inférieur
-à 2 F.
+3 La perception des droits proportionnels et progressifs suit les sommes et valeurs de 10 en 10 francs inclusivement et sans fraction, sans que, dans aucun cas, ce droit puisse être
+inférieur à 2 francs.
 4 Pour les successions ouvertes hors du canton de Genève, les dispositions de l’article 7, alinéa 2, demeurent applicables.
 Art. 24 Donations antérieures au décès
 
@@ -649,7 +649,7 @@ remettre la déclaration de succession dans les délais prévus à l’article 3
 2 Le fait de n’avoir pas reçu l’avertissement ne dispense pas les personnes visées à l’article 31 de faire la déclaration de succession.
 Art. 38 Attributions de l’administration de l’enregistrement et du timbre
 Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur
-ou de son remplaçant et sous l’autorité du conseiller d’Etat chargé du département des finances.(21)
+ou de son remplaçant et sous l’autorité du conseiller d’Etat chargé du département des finances et des ressources humaines (40).
 Art. 39 Timbre
 Les documents produits lors du dépôt de la déclaration de succession sont soumis à la législation sur le timbre, dans la mesure où celle-ci les y assujettit.
 
@@ -702,7 +702,7 @@ termes prévus par l'article 147 de la loi d'application du code civil suisse et
 Titre VIII Pénalités
 Art. 49(19) Inobservation des délais de déclaration
 Celui qui, tenu par la présente loi de déposer une déclaration de succession, n’accomplit pas cette formalité dans les délais prescrits, alors même qu’il résulte de l’état de cette
-succession qu’elle n’est passible d’aucun droit, est passible d’une amende égale à un vingtième du montant total des droits, mais de 100 F au minimum.
+succession qu’elle n’est passible d’aucun droit, est passible d’une amende égale à un vingtième du montant total des droits, mais de 100 francs au minimum.
 Art. 50 Fraude
 1 Celui qui frustre l’Etat de tout ou partie des droits de succession est passible d’une amende égale au double des droits éludés.
 Cas
@@ -716,7 +716,7 @@ e) déclare d’une manière inexacte, incomplète ou fausse les qualités et de
 f) fait usage de documents, livres, pièces ou actes falsifiés, contrefaits ou altérés, pour se soustraire en totalité ou en partie au paiement des droits.
 3 Celui qui déclare un bien pour une valeur qui, ensuite de la procédure d’expertise prévue à l’article 15, se trouve majorée d’un tiers ou plus, est passible d’une amende; celle-ci est au
 maximum égale au montant de la différence des droits due par le fait du supplément d’estimation; en cas de fraude, l’alinéa 1 reste applicable.
-4 Alors même que la succession ne donne pas lieu à perception de droits, une amende de 20 à 2 000 F peut être infligée dans les cas prévus au présent article.
+4 Alors même que la succession ne donne pas lieu à perception de droits, une amende de 20 à 2 000 francs peut être infligée dans les cas prévus au présent article.
 5 Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui y incite ou qui, intentionnellement ou par négligence, y participe ou les
 favorise.
 Art. 51 Dispositions diverses
@@ -731,7 +731,7 @@ Art. 52 Poursuite pénale
 5 La complicité est punissable.(28)
 6 Ces dispositions s’appliquent également aux représentants mentionnés à l’article 53, alinéa 2.
 7 (28)
-8 Le département des finances dénonce les faits au Ministère public, qui décide de la poursuite pénale. (34)
+8 Le département des finances et des ressources humaines (40) dénonce les faits au Ministère public, qui décide de la poursuite pénale. (34)
 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été
 épuisées ou lorsque les délais légaux de recours sont expirés.(32)
 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
@@ -799,7 +799,7 @@ qu’à défaut de paiement l’administration de l’enregistrement et du timbr
 Art. 63 Recouvrement
 1 Si les droits, amendes, intérêts, pénalités, frais, débours et émoluments ne sont pas payés à l’expiration du délai de sommation, l’administration de l’enregistrement et du timbre
 procède à leur recouvrement, conformément à la loi fédérale sur la poursuite pour dettes et la faillite.
-2 Les poursuites en matière de droits de succession sont faites à la requête du conseiller d’Etat chargé du département des finances, (21) au nom de l’Etat.
+2 Les poursuites en matière de droits de succession sont faites à la requête du conseiller d’Etat chargé du département des finances et des ressources humaines (40), au nom de l’Etat.
 Art. 64 Obligations et responsabilités des notaires, exécuteurs testamentaires, liquidateurs et administrateurs
 1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeuble sans qu’ils se soient préalablement assurés du paiement des droits de succession
 afférents à l’immeuble dont ils requièrent la mutation ou le transfert, sous réserve des dispositions de l’article 73.
@@ -816,22 +816,22 @@ Délai
 2 Le délai de réclamation est de trente jours dès la notification du bordereau.
 Procédure
 
-3 La réclamation motivée est adressée au département des finances, (21) par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
+3 La réclamation motivée est adressée au département des finances et des ressources humaines (40), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
 Paiement partiel
 
 4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
 5 (19)
 Notification de la décision
 
-6 La décision motivée du département des finances (21) est notifiée au débiteur par lettre recommandée.
+6 La décision motivée du département des finances et des ressources humaines (40) est notifiée au débiteur par lettre recommandée.
 7 Elle doit rappeler que les modalités et le délai de recours figurent au verso du bordereau antérieurement notifié.
 Art. 66 Contestation en matière d’assujettissement
 1 En cas de contestation en matière d’assujettissement, l’administration de l’enregistrement et du timbre peut, même avant l’expiration du délai prévu pour le dépôt de la déclaration de
 succession, notifier sa décision aux ayants droit; celle-ci a force exécutoire.
 2 Cette notification mentionne qu’elle peut être l’objet d’une réclamation ou d’un recours en application du droit cantonal, fédéral ou international.
 Art. 67(5) Recours ordinaire au Tribunal administratif de première instance (36)
-1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financesauprès du Tribunal administratif de
-première instance(36), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32)
+1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financeset des ressources humaines (40)
+auprès du Tribunal administratif de première instance (36), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32)
 Paiement partiel
 
 2 Le montant non contesté des droits de succession doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
@@ -840,14 +840,16 @@ Art. 68 Recours à la chambre administrative de la Cour de justice (36)
 encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(32)
 2 Ce jugement est immédiatement exécutoire. (24)
 Art. 69 Remise exceptionnelle
-1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances au débiteur qui se trouve, par suite de circonstances
-indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(31)
+1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances et des ressources humaines (40) au débiteur qui se
+trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement
+dures.(31)
 Procédure
 
 2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le
 débiteur peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif.
-3 Elle est adressée au département des finances, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives. (31)
-4 Les décisions du département des finances ouvrent les mêmes voies de droit que les décisions de taxation. (31)
+3 Elle est adressée au département des finances et des ressources humaines (40), par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces
+justificatives. (31)
+4 Les décisions du département des finances et des ressources humaines (40) ouvrent les mêmes voies de droit que les décisions de taxation. (31)
 Art. 70 Restitution des droits
 1 Le débiteur ou l’ayant droit peut demander, dans le délai d’une année à compter de la notification du bordereau, restitution de l’indu, avec intérêts au taux fixé selon les dispositions
 de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, s’il établit : (31)
@@ -857,8 +859,8 @@ c) qu’une erreur de calcul ou de taux a été commise par l’administration d
 d) que tout ou partie de la taxation constitue manifestement un déni de justice.
 Procédure
 
-2 La demande motivée est adressée au département des finances, (21) sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
-3 La décision du département des finances (21) est susceptible des recours prévus aux articles 67 et 68.
+2 La demande motivée est adressée au département des finances et des ressources humaines (40), sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
+3 La décision du département des finances et des ressources humaines (40) est susceptible des recours prévus aux articles 67 et 68.
 
 Titre XI Computation des délais et prescription
 Art. 71 Computation des délais
@@ -869,11 +871,11 @@ Art. 71 Computation des délais
 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi ou en cas de décès de la partie à laquelle ils
 s’appliquent.(35)
 Art. 72 Prolongation de délais
+
 1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été
 empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
-
 2 (32)
-3 Le conseiller d’Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive.
+3 Le conseiller d’Etat chargé du département des finances et des ressources humaines (40) statue sur la prolongation du délai en matière de réclamation tardive.
 4 Le Tribunal administratif de première instance (38) statue sur la prolongation du délai en matière de recours tardif. (32)
 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 Art. 73 Prescription en matière fiscale
@@ -972,6 +974,7 @@ des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
 37. n.t. : 48
 38. n.t. : rectification selon 7C/1, B 2 05 (72/4)
 39. n.t. : 6A/1b, 17/9, 31/1d, 33/5b, 45/2, 48/1, 54/2
+40. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3)
 
 24.09.1965
 16.03.1967
@@ -1051,6 +1054,7 @@ des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
 18.11.2011
 21.02.2012
 11.10.2012
+04.09.2018
 
 01.01.2011
 01.01.2011
@@ -1058,3 +1062,4 @@ des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
 01.01.2012
 21.02.2012
 01.01.2013
+04.09.2018
