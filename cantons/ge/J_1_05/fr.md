@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2017-05-15"
-source: "https://www.lexfind.ch/tolv/175308/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle et les compétences respectives du département de la sécurité et de l’économie (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département de l'emploi et de la santé (18) (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 b) les relations du travail et le maintien de la paix sociale;
 c) les conditions de travail et prestations sociales en usage à Genève;
@@ -267,7 +267,7 @@ Art. 19 Observatoire du marché du travail
 1 Il est constitué un observatoire du marché du travail (ci-après : l'observatoire), rattaché au conseil de surveillance. Il est composé :
 a) d'une personne représentant l'office;
 b) d'une personne représentant l'office cantonal de la statistique;
-c) d'une personne représentant l'institut de recherche appliquée en économie et gestion (17).
+c) d'une personne représentant l’institut de recherche appliquée en économie et gestion (17).
 2 Les membres de l'observatoire peuvent être assistés ou remplacés par des collaborateurs ou collaboratrices.
 3 Au besoin, l'observatoire peut également avoir recours à des experts externes.
 4 L’inspection paritaire collabore avec l’observatoire dans la détection de l’existence, dans une branche économique ou une profession, d’une sous‑enchère salariale abusive et
@@ -290,7 +290,7 @@ et à l'article 1a de la loi du 26 septembre 1956 permettant d'étendre le champ
 Art. 21 Fonctionnement de l'observatoire
 1 Les compétences se répartissent de la manière suivante au sein de l'observatoire :
 a) l'office cantonal de la statistique recueille et exploite les données statistiques utiles;
-b) l'institut de recherche appliquée en économie et gestion (17) effectue des analyses ponctuelles sur la base des données statistiques recueillies;
+b) l’institut de recherche appliquée en économie et gestion(17) effectue des analyses ponctuelles sur la base des données statistiques recueillies;
 c) l'office procède aux investigations directes auprès des entreprises.
 2 L'observatoire bénéficie de l'assistance du conseil de la statistique cantonale, avec lequel il coordonne ses activités.
 Art. 22 Protection des données
@@ -503,14 +503,14 @@ peuvent requérir l’intervention de la police cantonale.(16)
 Art. 45(12) Mesures et sanctions pour non-respect des usages
 1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage, l'office peut prononcer :
 a) une décision de refus de délivrance de l'attestation visée à l’article 25 pour une durée de 3 mois à 5 ans. La décision est immédiatement exécutoire;
-b) une amende administrative de 60 000 F au plus;
+b) une amende administrative de 60 000 francs au plus;
 
 c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
 2 Les mesures et sanctions visées à l’alinéa 1 sont infligées en tenant compte de la gravité et de la fréquence de l’infraction ainsi que des circonstances dans lesquelles elle a été
 commise. Elles peuvent être cumulées.
 3 L'office établit et met à jour une liste des entreprises faisant l’objet d’une décision exécutoire. Cette liste est accessible au public.
 Art. 46(2) Amendes d’ordre(12)
-1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 F à 5 000 F. (12)
+1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 francs à 5 000 francs. (12)
 2 L'office prononce l'amende.
 Art. 47 Recours
 1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la Chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
@@ -565,8 +565,9 @@ L sur l’inspection et les relations du travail
 12.03.2004 15.05.2004
 01.06.2004
 
-(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999
-(b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992
+(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de
+services,
+du 18 septembre 1992
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 46, 48
@@ -591,6 +592,7 @@ a. : 37/3, 39F/2, 46/3
 (d. : 19/4 >> 19/5) 19/4, 27/2, 27/3, 39B/2, 39F/2, ( d. : 44/4-5 >> 44/5-6) 44/4;
 n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
 17. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b)
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 30.05.2006
 17.11.2006
@@ -631,3 +633,4 @@ n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 
 01.05.2016
 
 15.05.2017 15.05.2017
+04.09.2018 04.09.2018
