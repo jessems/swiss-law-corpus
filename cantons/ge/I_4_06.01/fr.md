@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 06.01"
 title: "Règlement d'exécution de la loi pour la construction de logements d'utilité publique"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/179566/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31834"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ I 4 06.01
 
 Tableau historique
 du 23 novembre 2009
-(Entrée en vigueur : 1 er décembre 2009)
+(Entrée en vigueur : 1er décembre 2009)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi pour la construction de logements d'utilité publique, du 24 mai 2007 (ci-après : la loi);
@@ -88,11 +88,11 @@ Art. 13 Utilisation du Fonds propre affecté
 1 Si une commune, une fondation communale de droit public ou une fondation immobilière de droit public souhaite acquérir ou construire des logements d’utilité publique avec l’aide du
 Fonds, elle doit adresser une demande écrite au service compétent.
 2 Les prestations sollicitées doivent être indiquées dans les conclusions de la demande.
-Art. 14 Commission d’attribution
-1 A la demande du département de l’aménagement, du logement et de l’énergie (3) (ci-après : département), les fondations immobilières de droit public, la Fondation pour la promotion
-du logement bon marché et de l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires et
-l’Association des communes genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
 
+Art. 14 Commission d’attribution
+1 A la demande du département du territoire (5) (ci-après : département), les fondations immobilières de droit public, la Fondation pour la promotion du logement bon marché et de
+l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires et l’Association des communes
+genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
 2 Le département nomme les membres de la commission d’attribution parmi les propositions faites par les entités représentées, pour une durée de 5 ans. Il peut radier les membres en
 cas de faute grave ou de non-présence répétée à la commission d’attribution. (4)
 3 La commission d’attribution siège en fonction des besoins à la demande du président, mais au minimum 3 fois par an.
@@ -149,7 +149,7 @@ b) pour les LUP de catégorie IV, les taux d’effort sont les mêmes que ceux v
 Art. 20 Non respect du taux d’effort ou du taux d’occupation en cours de bail
 1 Les conséquences liées au non respect du taux d’effort ou du taux d’occupation sont les suivantes :
 a) pour les LUP de catégorie I et IV :
-1° dans les immeubles soumis à la catégorie 1 ou 2 de l’article 16 de la loi générale sur le logement, la surtaxe est limitée à 1 000 F par pièce et par an,
+1° dans les immeubles soumis à la catégorie 1 ou 2 de l’article 16 de la loi générale sur le logement, la surtaxe est limitée à 1 000 francs par pièce et par an,
 2° dans les immeubles soumis à la catégorie 1 ou 2 de l’article 16 de la loi générale sur le logement, la résiliation n’est pas requise s’il est constaté une sous-occupation
 égale ou inférieure à 3 pièces de plus que le nombre de personnes;
 b) pour les LUP de catégorie II et III, pendant la durée des prestations LGL, les normes applicables sont celles prévues pour les catégories LGL. A l’achèvement des prestations
@@ -170,6 +170,7 @@ Art. 24 Pour les propriétaires privés de logements d’utilité publique, les 
 Lorsqu’une convention ou un règlement a été approuvé par le service compétent, des exceptions à la loi générale sur le logement peuvent être prévues. Sont notamment
 envisageables :
 a) la renonciation par l’Etat à son contingent d’attribution de logements;
+
 b) la délégation d’une partie des modalités du contrôle des loyers en application de l’article 42 de la loi générale sur le logement.
 
 Section 3 Convention et mention
@@ -180,7 +181,6 @@ b) les plans techniques et financiers ainsi que l’état locatif initial agré�
 c) des clauses pénales en cas de dénonciation anticipée de la convention ou d’inobservation grave des conditions légales, réglementaires et/ou contractuelles;
 d) un taux d’occupation lors de l’accès au logement au maximum de 2 pièces de plus que le nombre de personnes;
 e) un taux d’occupation en cours de bail autorisant 1 pièce de plus que celui prévu par la loi générale sur le logement, soit 3 pièces de plus que le nombre de personnes;
-
 f) un taux d’effort équivalant en tout temps à ceux prévus au chapitre III du présent règlement;
 g) des conséquences attachées au non respect des taux d’effort et d’occupation en cours de bail, dont, par exemple, les conditions de la résiliation du bail;
 h) des conséquences attachées au non respect des taux d’effort et d’occupation en cours de bail, dont, par exemple, une rente foncière majorée.
@@ -210,14 +210,17 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 16.12.2015
+04.09.2018
 
 14.04.2012
 03.09.2012
 15.05.2014
 19.12.2015
+04.09.2018
 
 Modifications :
 1. n. : 16/2
 2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (14/1)
 4. n.t. : 14/2
+5. n.t. : rectification selon 7C/1, B 2 05 (14/1)
