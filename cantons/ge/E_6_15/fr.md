@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179863/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31871"
 format: "pdf"
 ---
@@ -35,8 +35,7 @@ peut être requise pour la notification des actes judiciaires ou l’exécution 
 Art. 2 Obligation de procéder personnellement
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction.
-3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité et
-de l’économie (3).
+3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité (4).
 Art. 3 Nomination
 Le Conseil d’Etat nomme les huissiers judiciaires et en fixe le nombre.
 Art. 4 Conditions
@@ -74,7 +73,7 @@ e) de 3 membres et de 3 suppléants désignés par le Conseil d’Etat.
 2 La composition de la commission est fixée par arrêté du Conseil d’Etat.
 Art. 9 Organisation
 1 La commission est présidée par le procureur général ou par le magistrat désigné par lui.
-2 Son secrétariat est assuré par le département de la sécurité et de l’économie (3).
+2 Son secrétariat est assuré par le département de la sécurité (4).
 Art. 10 Compétences
 1 La commission statue sur tout manquement aux devoirs professionnels.
 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d.
@@ -82,7 +81,7 @@ Art. 10 Compétences
 amiable et d’un préavis par la commission. (1)
 Art. 11 Sanctions
 1 En cas de manquement aux devoirs professionnels, la commission peut, suivant la gravité de la faute, prononcer un avertissement ou un blâme, ces sanctions pouvant être cumulées
-avec une amende de 20 000 F au plus.
+avec une amende de 20 000 francs au plus.
 2 Sur préavis de la commission, le Conseil d’Etat peut prononcer la suspension pour un an au plus ou la destitution.
 Art. 12 Délibération
 1 La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents.
@@ -92,7 +91,6 @@ Chapitre IV Dispositions finales et transitoires
 Art. 13 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 14 Entrée en vigueur
-
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
@@ -114,12 +112,15 @@ Entrée en vigueur
 27.05.2011
 03.09.2012
 15.05.2014
+04.09.2018
 
 27.09.2011
 03.09.2012
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 10/3, 12/2
 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2)
