@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.03"
 title: "Règlement relatif à la caisse cantonale genevoise de chômage"
 lang: "fr"
-version: "2016-01-20"
-source: "https://www.lexfind.ch/tolv/180009/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31892"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Chapitre I Généralités
 Art. 1 Constitution et surveillance
 1 Le canton de Genève institue, sous le nom de caisse cantonale genevoise de chômage (ci-après : la caisse), une caisse de chômage publique, conformément à l'article 77 de la loi
 fédérale.
-2 La caisse est placée sous la surveillance de l'organe de compensation de l'assurance-chômage ainsi que du Conseil d'Etat, soit pour lui du département de l'emploi, des affaires
-sociales et de la santé(ci-après : département), lequel constitue pour l'exécution de cette tâche un conseil de surveillance. (3)
+2 La caisse est placée sous la surveillance de l'organe de compensation de l'assurance-chômage ainsi que du Conseil d'Etat, soit pour lui du département de l'emploi et de la santé (4)
+(ci-après : département), lequel constitue pour l'exécution de cette tâche un conseil de surveillance.(3)
 Art. 1A (3) Conseil de surveillance
 1 Les membres du conseil de surveillance sont nommés par le département pour une durée de 5 ans, renouvelable.
 2 Le conseil de surveillance est composé d’un président, soit pour lui le secrétaire général du département, et d’au moins 2 membres désignés au sein du département. Le directeur de
@@ -107,12 +107,15 @@ Entrée en vigueur
 15.05.2014
 28.05.2014
 13.01.2016
+04.09.2018
 
 15.05.2014
 01.06.2014
 20.01.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 3/2, 6/3)
 2. n.t. : 8
 3. n. : 1A; n.t. : 1/2, 3/2, 6/3
+4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
