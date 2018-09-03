@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.05"
 title: "Règlement relatif à la répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2015-12-23"
-source: "https://www.lexfind.ch/tolv/179560/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/199777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31833"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ I 3 15.05
 
 Tableau historique
 du 23 novembre 2009
-(Entrée en vigueur : 1 er décembre 2009)
+(Entrée en vigueur : 1er décembre 2009)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 1923 (ci-après : la loi fédérale), et son ordonnance d'exécution, du 27 mai 1924;
@@ -37,7 +37,7 @@ convention intercantonale.
 3 Il est exonéré des impôts cantonaux et communaux.
 4 Il est destiné à soutenir des activités et des projets d'utilité publique. (6)
 Art. 2 (4) Surveillance
-Le fonds est soumis à la surveillance du Conseil d'Etat qui en confie l'exercice au département présidentiel (ci-après : département).
+Le fonds est soumis à la surveillance du Conseil d'Etat qui en confie l'exercice au département de la cohésion sociale (7) (ci-après : département).
 Art. 3 Gestion
 Le fonds est géré par un organe de répartition des bénéfices de la Loterie romande (ci-après : l'organe de répartition), dont la composition et les attributions sont régies par les articles
 10 à 15 du présent règlement.
@@ -49,7 +49,8 @@ couvrir les décaissements résultant de futures contributions.(6)
 4 Il est débité des contributions décidées conformément aux articles 13 à 15 du présent règlement, ainsi que des frais liés à la gestion du fonds. (6)
 Art. 5 Liquidités
 1 Les liquidités du fonds sont déposées auprès de la trésorerie générale de l'Etat.
-2 Les conditions relatives au dépôt ainsi qu'à la rémunération des avoirs du fonds sont définies au préalable par convention avec le département des finances.
+2 Les conditions relatives au dépôt ainsi qu'à la rémunération des avoirs du fonds sont définies au préalable par convention avec le département des finances et des ressources
+humaines(7).
 Art. 6 Normes comptables et système de contrôle interne
 1 Le fonds applique les normes Swiss GAAP RPC .
 2 Il met en place un système de contrôle interne adapté à ses missions et à sa structure dans le respect des articles 50 et 51 de la loi sur la gestion administrative et financière de l'Etat,
@@ -86,11 +87,11 @@ attribués au canton de Genève;(6)
 b) de statuer sur les propositions de contributions à des bénéficiaires actifs dans plusieurs cantons (art. 10, al. 4, de la convention romande et art. 10 des conditions-cadre
 romandes);(6)
 c) de veiller à une utilisation des contributions accordées conforme aux projets présentés et aux conditions fixées; (6)
+
 d) de formuler les propositions de révocation de contributions; (6)
 e) d'assurer le versement des contributions et le recouvrement des montants devant être restitués; (6)
 f) de mettre en place et maintenir le système de contrôle interne; (3)
 g) d'assurer la gestion du fonds et l'établissement des états financiers; (3)
-
 h) d'engager et de licencier le personnel éventuel du fonds, soumis par analogie à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des
 établissements publics médicaux(2),du 4 décembre 1997; (3)
 i) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département; (3)
@@ -167,6 +168,10 @@ Entrée en vigueur
 01.06.2014
 23.12.2015
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 11; a. : 12
 2. n.t. : rectification selon 7C/1, B 2 05 (13/f)
@@ -177,3 +182,4 @@ n.t. : 15/1
 6. n. : 1/4, 12;
 n.t. : 4/3, 4/4, 10/1, 13/a, 13/b, 13/c, 13/d, 13/e, 14/1, 14A/1, 14B, 15/1;
 a. : 9/a (d. : 9/b-c >> 9/a-b), 14/5
+7. n.t. : rectification selon 7C/1, B 2 05 (2, 5/2)
