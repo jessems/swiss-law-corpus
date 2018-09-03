@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/177721/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31630"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ Art. 1 But
 Art. 2 Objet
 1 Peuvent faire l'objet de l'expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports
 de voisinage, les droits personnels portant sur des immeubles, qu'ils appartiennent à des communes, à des établissements publics ou à des particuliers, ainsi que les droits à bâtir
-résultant des schémas de répartition et de localisation de tels droits figurant dans les plans localisés de quartier ou résultant de l'accord du département de l’aménagement, du
-logement et de l’énergie et de tous les propriétaires concernés qui pourrait s'y substituer et qui doivent être exercés sur une autre surface que celles correspondant aux parcelles
-auxquelles ils sont attachés.(29)
+résultant des schémas de répartition et de localisation de tels droits figurant dans les plans localisés de quartier ou résultant de l'accord du département du territoire(31) et de tous les
+propriétaires concernés qui pourrait s'y substituer et qui doivent être exercés sur une autre surface que celles correspondant aux parcelles auxquelles ils sont attachés.(29)
 2 L’expropriation peut être totale ou partielle, définitive ou temporaire.
 Art. 3 (15) Constatation de l’utilité publique
 1 La constatation de l’utilité publique ne peut résulter que :
@@ -191,8 +190,7 @@ ci-dessus.(3)
 procéder à l’estimation des indemnités d’expropriation, notamment lorsqu’il est procédé à une expropriation partielle.(3)
 Art. 25 Examen du projet par le Conseil d’Etat
 1 Le projet est soumis au Conseil d’Etat :
-a) par le département de l’aménagement, du logement et de l’énergie (28) (ci‑après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans
-l’intérêt de l’Etat;
+a) par le département du territoire (31) (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
 b) par le département, en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt d’une commune, à la requête de la commune intéressée, à moins
 qu’une loi n’en dispose autrement;
 c) par le cessionnaire, dans le cas prévu par l’article 5.
@@ -267,8 +265,8 @@ Art. 45(21) A la requête d’une partie
 L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête déposée au greffe du Tribunal administratif de première instance (24), saisir le tribunal (25) de toute réclamation ou
 demande non comprise dans la procédure générale, ou distincte de celle-ci.
 Art. 45A(10) Parties
-
 1 L’Etat n’est pas partie à la procédure d’estimation des droits expropriés dans l’intérêt d’autrui. Il peut cependant assister aux audiences à titre consultatif.
+
 2 Le greffe du tribunal (25) communique au département copie des décisions finales rendues.
 Art. 46 Conciliation
 Essai préalable
@@ -429,8 +427,8 @@ délai.
 Art. 83 Aux autres titulaires de droits réels
 Si, dans un délai convenable imparti par le conservateur du registre foncier, qui ne dépasse pas trois mois, le propriétaire exproprié ou l’ayant droit d’une servitude expropriée ne prouve
 pas que tous les titulaires de droits réels restreints consentent au paiement en ses mains ou à une convention de répartition, le conservateur du registre foncier procède à la répartition
-
 du montant de l’indemnité, conformément aux articles 96 à 100 de la loi fédérale sur l’expropriation du 20 juin 1930.
+
 Art. 84 Mise à jour du registre foncier et des titres
 1 Après avoir procédé à la répartition, le conservateur du registre foncier pourvoit aux modifications et radiations nécessaires au registre foncier, à la rectification ou à l’annulation des
 titres de gage.
@@ -550,6 +548,8 @@ a. : 35, 36/2, 36/3, 36/4, 37, 38, 39, 40, 41, 42, 48, 49, 56, 61
 23.01.2015
 30. n.t. : cons.
 23.01.2015
+31. n.t. : rectification selon 7C/1, B 2 05 (2/1, 25/1a)
+04.09.2018
 
 15.08.1958
 01.04.1959
@@ -587,3 +587,4 @@ Modifications :
 15.05.2014
 21.03.2015
 21.03.2015
+04.09.2018
