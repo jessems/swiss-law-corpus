@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2017-07-05"
-source: "https://www.lexfind.ch/tolv/169639/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/169640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -92,7 +92,7 @@ Compétences
 
 1 L'office et les communes sont chargés de percevoir les taxes afférentes au séjour et au domicile des Confédérés.
 
-2 Pour une demande de reconsidération, une taxe de 100 F est perçue. (26)
+2 Pour une demande de reconsidération, une taxe de 100 francs est perçue. (26)
 Encaissement
 
 3 Les taxes sont perçues d'avance. Elles sont dues même en cas de refus ou de retrait de la demande. Sur demande dûment motivée, la direction de l'office peut accorder l'exonération
@@ -118,10 +118,10 @@ c) enquête
 100 F
 
 Art. 12(26) Taxes pour communication de données personnelles
-1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou non) est soumise à une taxe de 20 F.
-2 La communication de données personnelles excédant le cadre fixé aux articles 3, alinéa 1, et 4 est soumise à une taxe de 30 F.
+1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou non) est soumise à une taxe de 20 francs.
+2 La communication de données personnelles excédant le cadre fixé aux articles 3, alinéa 1, et 4 est soumise à une taxe de 30 francs.
 Art. 13(23) Taxe pour délivrance d'une attestation
-1 La délivrance d'une attestation est soumise à une taxe de 25 F.
+1 La délivrance d'une attestation est soumise à une taxe de 25 francs.
 2 La délivrance d'une attestation relative à une personne à la charge de l'Hospice général est gratuite.
 Art. 14(23) Taxes pour les Confédérés
 L'autorité communale du lieu de résidence ou l'office sont autorisés à percevoir les taxes suivantes pour :
@@ -266,7 +266,7 @@ règlement.(26)
 Autres réductions
 
 5 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité sont prévues par une loi, un règlement, une convention spéciale ou des directives du
-département de la sécurité et de l’économie (25).
+département de la sécurité(28).
 6 Les réductions ne sont pas cumulables. Elles ne s’appliquent pas aux taxes perçues en vertu de l’article 19, lettre a, chiffre 2. (26)
 Art. 19(23) Tarifs
 Les tarifs sont les suivants pour :
@@ -286,16 +286,13 @@ a) tarif de base :
 b) suppléments :
 1° impression d'étiquettes autocollantes :
 jusqu'à 500 étiquettes et par tranche de 500
-
-200 F
-
 2° travaux de développement informatique,
 par personne et par heure
 
+200 F
 250 F
 
 3° travaux de traitement informatique, par heure
-
 375 F
 
 Chapitre V(23) Dispositions finales et transitoires
@@ -389,8 +386,10 @@ vigueur
 01.03.2015
 
 28.06.2017
+04.09.2018
 
 05.07.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 4/c
@@ -431,3 +430,4 @@ Renumérotation des articles et chapitre :
 n.t. : 3/2, 3/3, 5/1, 10/2, 12, 15/4, 15/5, 15/7, 15/8, 18 (note), 18/1, 18/2, 18/3, 18/4, 19/a;
 a. : 16/f, 16/g, 19/c
 27. n. : 9A, 19/a 3°
+28. n.t. : rectification selon 7C/1, B 2 05 (18/5)
