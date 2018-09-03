@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/178975/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -311,8 +311,8 @@ présent règlement.
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa mère est intégré au groupe familial de celui‑ci.
 
 5 Sont au bénéfice de l'aide ordinaire :
-a) les personnes en formation dans une filière professionnelle postobligatoire, de niveau secondaire II (attestation fédérale ou certificat fédéral de capacité) ou tertiaire non
-universitaire (écoles professionnelles supérieures);
+a) les personnes en formation dans une filière professionnelle du degré secondaire II (23) (attestation fédérale ou certificat fédéral de capacité) ou tertiaire B (23) (écoles
+professionnelles supérieures);
 b) les étudiants ou personnes en formation dont le groupe familial compte un ou plusieurs enfants mineurs à charge. (3)
 Art. 14 Jeunes adultes sans formation qui ne suivent aucune formation
 1 Peut être mis au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19 du présent règlement, le jeune adulte âgé de 18 à 25 ans révolus qui ne
@@ -501,7 +501,7 @@ conjointement avec le service;
 c) le service est compétent pour l'octroi des mesures;
 d) le service est l'interlocuteur des prestataires pour ce qui est du suivi individuel de chaque bénéficiaire dans les mesures.
 3 Le service pilote l'ensemble des flux, des délais, et des trajectoires individuelles. A cet effet, il met en place des instruments de monitoring et de reporting appropriés. Les statistiques
-et indicateurs de résultat sont établis trimestriellement et communiqués au département de l’emploi, des affaires sociales et de la santé (17).
+et indicateurs de résultat sont établis trimestriellement et communiqués au département de l’emploi et de la santé (23).
 
 Section 2(21) Stage d'évaluation à l'emploi ou motif d'équivalence et mesures d'insertion professionnelle
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi ou motif d'équivalence (21)
@@ -804,6 +804,7 @@ n.t. : 7A/2, 7A/3
 21. n. : 23A/4, (d. : 23D/2 >> 23D/3) 23D/2;
 n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 22. n. : 43/5, 43/6, 43/7; n.t. : 4, 9/2, 9/3
+23. n.t. : rectification selon 7C/1, B 2 05 (13/5a, 23C/3)
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -828,3 +829,4 @@ n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 04.02.2015 01.01.2015
 25.05.2016 01.01.2017
 02.11.2016 01.01.2017
+04.09.2018 04.09.2018
