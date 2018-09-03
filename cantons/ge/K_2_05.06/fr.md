@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/178759/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -51,14 +51,14 @@ b) les plans des locaux et les aménagements envisagés;
 c) les documents spécifiques requis pour chacune des institutions concernées.
 3 Chaque lieu d'exploitation fait l'objet d'une demande et d'une autorisation séparées, sauf lorsque le présent règlement y déroge expressément. (15)
 Art. 3 Autorisation
-1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui par la direction
-générale de la santé.(14)
+1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi et de la santé (18) (ci-après : département), soit pour lui par la direction générale de la
+santé.(14)
 2 La conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la sécurité et à la salubrité des constructions, ainsi qu’à la lutte contre
 l’incendie, est réservée.
 Art. 4 Création, transformation
 1 Toute demande de création, d'extension ou de transformation d’une institution doit être transmise, avec les plans, à l'autorité compétente, soit au pharmacien cantonal ou au médecin
 cantonal, avant le début des travaux.
-2 L’autorité compétente préavise les plans à l’attention du département de l’aménagement, du logement et de l’énergie. (13)
+2 L’autorité compétente préavise les plans à l’attention du département du territoire (18).
 3 Dès l’achèvement des travaux, l’autorité compétente contrôle que les conditions de l’autorisation et les règles en vigueur sont respectées. Elle délivre son préavis à l’attention du
 département.
 Art. 5 Reprise
@@ -774,6 +774,8 @@ n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
 17. n. : 8A, 58/3;
 30.05.2018
 n.t. : 19/1b, 41/1b, 55/b, 56/1 phr. 1, 57, 59, 64/2 phr. 1, 64/2 phr. 2, 67, 68B/1, 80/b
+18. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2)
+04.09.2018
 
 01.07.2007
 05.07.2007
@@ -797,3 +799,4 @@ Modifications :
 23.03.2016
 31.08.2016
 06.06.2018
+04.09.2018
