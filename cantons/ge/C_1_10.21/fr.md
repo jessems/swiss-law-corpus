@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2018-06-27"
-source: "https://www.lexfind.ch/tolv/174889/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -50,15 +50,15 @@ Art. 2B (32) Terminologie
 1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
 Art. 2C (32) Attestations et duplicatas
-1 Le département de l’instruction publique, de la culture et du sport (ci-après : département) est autorisé à percevoir un émolument de 30 F pour toute demande de duplicatas relatifs
-aux documents suivants :
+1 Le département de l’instruction publique, de la formation et de la jeunesse (40) (ci-après : département) est autorisé à percevoir un émolument de 30 francs pour toute demande de
+duplicatas relatifs aux documents suivants :
 a) un titre (certificat, diplôme ou attestation) délivré;
 b) un bulletin de notes;
 c) un procès-verbal du titre.
-2 Il est également autorisé à percevoir un émolument de 10 F pour l'établissement des documents suivants :
+2 Il est également autorisé à percevoir un émolument de 10 francs pour l'établissement des documents suivants :
 a) une attestation de scolarité;
 b) une carte d'élève.
-3 Lorsque la requête implique des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 10 F par demi-heure supplémentaire.
+3 Lorsque la requête implique des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 10 francs par demi-heure supplémentaire.
 
 Chapitre II Organisation de l’enseignement primaire
 Art. 3 (32) Enseignement primaire
@@ -861,6 +861,7 @@ n.t. : 23A (note)
 37. n.t. : 33/2
 38. n.t. : 72/b
 39. n. : 25
+40. n.t. : rectification selon 7C/1, B 2 05 (2C/1 phr. 1)
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -877,3 +878,4 @@ n.t. : 23A (note)
 28.03.2018 07.04.2018
 23.05.2018 06.06.2018
 20.06.2018 27.06.2018
+04.09.2018 04.09.2018
