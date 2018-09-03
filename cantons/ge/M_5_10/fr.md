@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/173629/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Art. 4 Constatation de la nature forestière et délimitation des forêts
 1 Quiconque prouve un intérêt digne d'être protégé peut demander à l'inspecteur cantonal des forêts (ci-après : l'inspecteur) de décider si un bien-fonds doit être considéré comme forêt
 ou non. Les communes et les associations d'importance cantonale, qui, aux termes de leurs statuts, se vouent par pur idéal à la protection des monuments, de la nature et des sites,
 ainsi qu'à la protection de l'environnement, ont également qualité pour déposer une telle demande.
-2 Il appartient à l'inspecteur rattaché au département compétent (ci-après : département) de procéder à la constatation de la nature forestière des terrains, de façon :
+2 Il appartient à l'inspecteur rattaché au département du territoire (17) (ci-après : département) de procéder à la constatation de la nature forestière des terrains, de façon :
 a) à déterminer si un bien-fonds doit être considéré comme forêt;
 b) à dresser le cadastre des forêts;
 c) à permettre à l'autorité compétente de délimiter la zone des bois et forêts;
@@ -110,7 +110,7 @@ fixée à 80% de la plus-value.
 Section 3 Constructions
 Art. 11 Constructions à proximité de la forêt
 1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15)
-2 Le département de l’aménagement, du logement et de l’énergie peut accorder des dérogations pour : (16)
+2 Le département (17) peut accorder des dérogations pour : (16)
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de
 constructions existantes;
@@ -348,7 +348,7 @@ Art. 61 Constatation des infractions
 Les gardes assermentés de chaque secteur forestier, les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la présente loi et de son règlement
 d'application, sont compétents pour prendre toutes dispositions nécessaires afin de prévenir ou faire cesser un acte illicite et pour dresser des procès-verbaux de contravention.
 Art. 62 Infractions
-1 Celui qui contrevient aux dispositions de la présente loi et de son règlement d'application sera puni de l'amende jusqu'à 60 000 F.
+1 Celui qui contrevient aux dispositions de la présente loi et de son règlement d'application sera puni de l'amende jusqu'à 60 000 francs.
 2 La tentative et la complicité sont punissables.
 3 Un avertissement peut être donné dans les cas mineurs.
 4 L'action pénale se prescrit par 7 ans. (5)
@@ -429,6 +429,10 @@ Entrée en vigueur
 
 18.11.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
 2. n.t. : 63-64
@@ -450,3 +454,4 @@ Modifications :
 n.t. : 4/5, 5 (note), 11/1
 16. n. : (d. : 11/3-4 >> 11/5-6) 11/3, 11/4;
 n.t. : 11/2 phr. 1
+17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 11/2 phr. 1)
