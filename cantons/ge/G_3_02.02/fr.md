@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/177820/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ Le présent règlement a pour but d'appliquer dans le canton de Genève les mesu
 
 Chapitre II Office cantonal
 Art. 2 Organisation
-1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département de la sécurité et de l'économie (8).
+1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département de la sécurité (10).
 2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après : délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
-département de la sécurité et de l'économie(8).
+département de la sécurité(10).
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
 a) la direction générale des véhicules; (7)
@@ -94,6 +94,7 @@ Entrée en vigueur
 16.04.2014
 15.05.2014
 01.01.2017
+04.09.2018
 
 30.05.2006
 01.12.2007
@@ -104,6 +105,7 @@ Entrée en vigueur
 23.04.2014
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
@@ -115,3 +117,4 @@ Modifications :
 7. n.t. : 2/3a
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
 9. n.t. : rectification selon 7C/1, B 2 05 (2/3b)
+10. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
