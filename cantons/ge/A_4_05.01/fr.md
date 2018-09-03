@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/172813/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ vu la loi sur la nationalité genevoise, du 13 mars 1992,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 (9) Département de la sécurité et de l’économie (19)
-1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi). (24)
+Art. 1 (9) Département de la sécurité (26)
+1 Le département de la sécurité (26) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi). (24)
 2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service état civil et légalisations (22).
 Art. 2 (24) Office cantonal de la population et des migrations
 Le service Suisses est l’autorité compétente pour :
@@ -34,7 +34,7 @@ b) tenir le registre des citoyens genevois;
 c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
 d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise;
 e) régler la procédure de prestation de serment des nouveaux citoyens majeurs et percevoir, pour les candidats ayant obtenu leur majorité civile en cours de procédure, un
-émolument complémentaire de 350 F, notamment pour la délivrance de l'arrêté au sens de l'article 18, alinéa 1, de la loi.(25)
+émolument complémentaire de 350 francs, notamment pour la délivrance de l'arrêté au sens de l'article 18, alinéa 1, de la loi.(25)
 Art. 3 (9) Service état civil et légalisations(22)
 Le service état civil et légalisations (22) est chargé :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
@@ -57,7 +57,7 @@ a) la durée de séjour répond aux normes cantonales;
 b) tous les documents requis sont présentés.
 3 Le Conseil d'Etat statue par arrêté. (9)
 Art. 6 (7) Emoluments
-Le département perçoit, au moment du dépôt de la requête, un émolument pour frais administratifs de 100 F.
+Le département perçoit, au moment du dépôt de la requête, un émolument pour frais administratifs de 100 francs.
 [Art. 7, 8, 9] (9)
 Art. 10 Lettre d’engagement solennel
 Le candidat majeur signe au département la lettre d’engagement solennel.
@@ -92,13 +92,13 @@ d) le séjour en Suisse du candidat n’a pas subi d’interruption de fait de p
 de séjour n'a pas encore été produit et délivré.
 Art. 12(25) Emoluments de naturalisation ordinaire
 Le département perçoit, au moment du dépôt de la requête, un émolument de naturalisation ordinaire destiné à couvrir les frais de procédure de :
-a) 300 F pour l'étranger mineur de 11 à 17 ans (procédure allégée);
-b) 850 F pour l'étranger majeur de moins de 25 ans (procédure allégée);
-c) 1 250 F pour l'étranger de plus de 25 ans (procédure individuelle);
-d) 1 360 F pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
-e) 2 000 F pour les couples de plus de 25 ans (procédure pour couple);
+a) 300 francs pour l'étranger mineur de 11 à 17 ans (procédure allégée);
+b) 850 francs pour l'étranger majeur de moins de 25 ans (procédure allégée);
+c) 1 250 francs pour l'étranger de plus de 25 ans (procédure individuelle);
+d) 1 360 francs pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
+e) 2 000 francs pour les couples de plus de 25 ans (procédure pour couple);
 
-f) 300 F par enfant compris dans les différents types de procédure.
+f) 300 francs par enfant compris dans les différents types de procédure.
 Art. 13 Procédure
 1 Le département procède à l’enquête prescrite par la loi. (16)
 2 Si le préavis cantonal est favorable, le département adresse le rapport d’enquête, à titre confidentiel :
@@ -187,7 +187,7 @@ demandant à être compris dans l’acte de libération.
 Art. 29 Examen par le Conseil d’Etat
 Le Conseil d’Etat examine la requête et statue par arrêté.
 Art. 30 Emoluments
-L’émolument de libération des liens de la nationalité genevoise est fixé à 200 F. Le département est chargé de sa perception.
+L’émolument de libération des liens de la nationalité genevoise est fixé à 200 francs. Le département est chargé de sa perception.
 
 Section 3 Annulation et retrait par décision de l’autorité cantonale
 Art. 31 Autorité compétente
@@ -211,8 +211,8 @@ Le règlement d’application de la loi sur la nationalité genevoise, du 17 fé
 
 Chapitre VII Dispositions transitoires
 Art. 35 Calcul des taxes
-1 Les taxes fixées à plus de 10 000 F avant l’entrée en vigueur de la loi sont ramenées à 10 000 F.
-2 Les autres taxes font l’objet d’une réduction de 30%, le montant minimum étant de 300 F.
+1 Les taxes fixées à plus de 10 000 francs avant l’entrée en vigueur de la loi sont ramenées à 10 000 francs.
+2 Les autres taxes font l’objet d’une réduction de 30%, le montant minimum étant de 300 francs.
 Art. 36 Demandes pendantes
 Les demandes sont pendantes au sens de la loi tant qu’elles n’ont pas fait l’objet d’un arrêté du Conseil d’Etat.
 
@@ -263,6 +263,7 @@ a. : 11/4
 24. n.t. : 1/1, 2, 33/c;
 a. : 33/a (d. : 33/b-e >> 33/a-d)
 25. n.t. : 2/e, 12
+26. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 
 24.02.1993
 22.12.1993
@@ -321,7 +322,9 @@ a. : 33/a (d. : 33/b-e >> 33/a-d)
 01.07.2016
 
 26.04.2017
+04.09.2018
 
 01.06.2017
+04.09.2018
 
 Modifications :
