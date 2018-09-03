@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.09"
 title: "Règlement fixant les indemnités pour la direction et le personnel de surveillance des établissements de détention"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/180084/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31909"
 format: "pdf"
 ---
@@ -61,10 +61,13 @@ Entrée en vigueur
 
 30.01.2013
 15.05.2014
+04.09.2018
 
 01.01.2012
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 2
 2. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (3/1)
