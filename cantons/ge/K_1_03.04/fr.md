@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "K 1 03.04"
-title: "Règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et ses services"
+title: "Règlement fixant les émoluments perçus par le département de l’emploi et de la santé et ses services"
 lang: "fr"
-version: "2016-12-21"
-source: "https://www.lexfind.ch/tolv/178794/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
 
 Règlement fixant les émoluments perçus par le
-département de l’emploi, des affaires sociales et
-de la santé(12) et ses services
-(REmDEAS)
+département de l’emploi et de la santé (19) et ses
+services
+(REmDES)
 
 K 1 03.04
 
@@ -26,21 +26,22 @@ arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
 Art. 1 Direction générale de la santé
-Le département de l’emploi, des affaires sociales et de la santé (12), soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
+Le département de l’emploi et de la santé (19), soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° profession médicale, à l'exception des pharmaciens
 
 900 F
 
-2° autre profession, à l'exception des assistants-pharmaciens, des droguistes, des opticiens, des optométristes, des préparateurs en pharmacie et
-des spécialistes en analyses médicales
+2° autre profession, à l'exception des assistants-pharmaciens, des droguistes, des opticiens, des optométristes, des préparateurs en pharmacie et des spécialistes en
+analyses médicales
 
 500 F
 
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
-100 à 400 F (4)
+100 à
+400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -57,12 +58,12 @@ b) autorisation d'exploiter une institution de santé :
 
 1 650 F(9)
 550 F
-200 à 500 F (1)
+200 à
+500 F (1)
 
 c) procréation médicalement assistée :
-1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou
-de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée
-(ci-après : le règlement)
+1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la
+cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée (ci-après : le règlement)
 
 400 F
 
@@ -76,7 +77,8 @@ de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'applic
 
 d) autorisations diverses en fonction du temps consacré
 
-100 à 1 500 F
+100 à
+1 500 F
 
 e) dépôt de dossiers de patients auprès du médecin cantonal :
 1° dossiers en ordre
@@ -87,8 +89,8 @@ e) dépôt de dossiers de patients auprès du médecin cantonal :
 
 5 000 F
 
-Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et
-contre remboursement selon le tarif postal effectif.(1)
+Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et contre
+remboursement selon le tarif postal effectif.(1)
 f) inspections de tout lieu de pratique :
 par heure d'inspection et par inspecteur
 
@@ -165,7 +167,7 @@ n) événements de divertissement de grande affluence :
 150 F (14)
 
 Art. 2 Service du pharmacien cantonal
-1 Le département de l’emploi, des affaires sociales et de la santé (12), soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
+1 Le département de l’emploi et de la santé (19), soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° pharmacien
 
@@ -178,7 +180,8 @@ a) autorisation de pratiquer une profession de la santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
-100 à 400 F (4)
+100 à
+400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -196,10 +199,10 @@ b) autorisation d'exploiter une institution de santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
 2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
 
-200 à 500 F (1)
+200 à
+500 F (1)
 
-c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin
-2007 :
+c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
 1° délivrance de l'autorisation
 
 300 F
@@ -217,8 +220,8 @@ d) autorisation relative à l'utilisation de fluides frigorigènes dans les inst
 100 F (2)
 
 e) médicaments, sang et produits sanguins :
-1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins
-selon le règlement sur les produits thérapeutiques du 22 août 2006
+1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
+règlement sur les produits thérapeutiques du 22 août 2006
 2° pour le renouvellement ou la modification de l'autorisation précitée
 
 200 F
@@ -256,10 +259,10 @@ i) spécialités de comptoir :
 150 F
 
 3° pour le renouvellement ou la modification des autorisations précitées
+j) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 
 75 F(17)
 
-j) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1° par heure d'inspection et par inspecteur
 
 250 F
@@ -275,9 +278,11 @@ par heure d'inspection et par inspecteur
 
 l) inspection effectuée en raison d'une infraction à la législation :
 par heure d'inspection et par inspecteur
-m) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
 
 250 F (17)
+
+m) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
+
 200 F (17)
 
 n) émoluments divers :
@@ -310,8 +315,7 @@ n) émoluments divers :
 2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
 l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
 Art. 3 (3) Service de la consommation et des affaires vétérinaires
-1 Le département de l’emploi, des affaires sociales et de la santé (12), soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments
-suivants :
+1 Le département de l’emploi et de la santé (19), soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
 1° les analyses qui ont donné lieu à contestation sont facturées selon le tarif pour le contrôle officiel des denrées alimentaires établi par l'Association des
 chimistes cantonaux de Suisse(10)
@@ -497,8 +501,8 @@ selon le barème horaire (lettre g)
 dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007(10)
 2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers. (10)
 Art. 3A (11) Commission cantonale d'éthique de la recherche
-1 Le département de l'emploi, des affaires sociales et de la santé, soit pour lui la commission cantonale d'éthique de la recherche, est autorisé à percevoir les émoluments suivants
-pour les protocoles qu'elle examine :
+1 Le département de l'emploi et de la santé (19), soit pour lui la commission cantonale d'éthique de la recherche, est autorisé à percevoir les émoluments suivants pour les protocoles
+qu'elle examine :
 Protocoles sans financement externe
 
 a) procédures ordinaires
@@ -565,7 +569,7 @@ p) travaux spéciaux
 
 2 La commission cantonale d'éthique de la recherche peut renoncer à percevoir des émoluments pour des protocoles qui ne disposent d'aucun financement.
 Art. 4 Autres émoluments
-Sont réservés les émoluments que le département de l’emploi, des affaires sociales et de la santé (12) peut percevoir en exécution d'autres législations cantonales.
+Sont réservés les émoluments que le département de l’emploi et de la santé (19) peut percevoir en exécution d'autres législations cantonales.
 
 Chapitre II Dispositions finales et transitoires
 Art. 5 (3) Clause abrogatoire
@@ -580,14 +584,13 @@ RSG
 
 Intitulé
 
+K 1 03.04
+
+R fixant les émoluments perçus par le département de l’emploi et de la santé et ses services
+
 Date d'adoption
 
 Entrée en vigueur
-
-K 1 03.04
-
-R fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et
-ses services
 
 22.08.2006
 
@@ -633,6 +636,7 @@ ses services
 18.05.2016
 24.08.2016
 14.12.2016
+04.09.2018
 
 29.04.2015
 01.01.2016
@@ -640,6 +644,7 @@ ses services
 25.05.2016
 31.08.2016
 21.12.2016
+04.09.2018
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -667,3 +672,5 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
 17. n. : (d. : 2/1h-m >> 2/1i-n) 2/1h
 18. n.t. : 3/1f 15°
+19. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
