@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 10.03"
 title: "Règlement d'application des dispositions fédérales sur l'indication des prix"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180348/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31990"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ arrête :
 Art. 1 But et champ d’application
 Le présent règlement désigne les autorités cantonales chargées de mettre en œuvre les prescriptions fédérales sur l’indication des prix.
 Art. 2 Autorités compétentes
-1 Le département de la sécurité et de l’économie est chargé de l’application des dispositions légales mentionnées en préambule; ses compétences sont exercées conformément aux
+1 Le département de l'emploi et de la santé (2) est chargé de l’application des dispositions légales mentionnées en préambule; ses compétences sont exercées conformément aux
 alinéas 2 et 3.
 2 Le service de police du commerce et de lutte contre le travail au noir (1) assure la mise en œuvre des articles 16 à 20 de la loi fédérale contre la concurrence déloyale, du 19
 décembre 1986, et de l’ordonnance fédérale sur l’indication des prix, du 11 décembre 1978; il procède aux contrôles et enquêtes préliminaires.
@@ -57,8 +57,11 @@ Entrée en vigueur
 22.04.2015
 
 01.01.2017
+04.09.2018
 
 01.01.2017
+04.09.2018
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
