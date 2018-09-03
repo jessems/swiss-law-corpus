@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/176132/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31479"
 format: "pdf"
 ---
@@ -63,11 +63,11 @@ Art. 9 Restriction du droit de propriété
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une mention au registre foncier. Les bois et forêts compris dans le périmètre de
 protection visé à l’article 2 sont accessibles aux piétons à des conditions fixées par le Conseil d’Etat.
 Art. 10 Recours
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de
-l’aménagement, du logement et de l’énergie(6) prises en application de la présente loi et de ses dispositions d’exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (6). Ont également qualité pour recourir
-les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la
-protection de l’environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département du
+territoire (9) prises en application de la présente loi et de ses dispositions d’exécution.
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département du territoire (9). Ont également qualité pour recourir les communes et les associations
+d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des
+monuments, de la nature et des sites.
 Art. 11 Oppositions
 Les oppositions à la création de la zone à protéger formées par :
 – la Nouvelle Société des Tennis de Champel SA et l’Association du Tennis-Club de Genève-Champel, représentées par M e Nicolas Peyrot, avocat;
@@ -102,6 +102,7 @@ Entrée en vigueur
 15.05.2014
 18.03.2016
 22.09.2017
+04.09.2018
 
 01.01.2000
 30.05.2006
@@ -111,6 +112,7 @@ Entrée en vigueur
 15.05.2014
 17.05.2016
 18.11.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 5, 7 phr. 2, 8
@@ -121,3 +123,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
 7. n.t. : 5, 7
 8. n.t. : 5
+9. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
