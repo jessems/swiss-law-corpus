@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2017-05-10"
-source: "https://www.lexfind.ch/tolv/178942/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ d) les conseils et le soutien technique aux utilisateurs, leur information régu
 e) l’application des procédures relatives au revenu déterminant unifié par les services et entités intégrés au dispositif;
 f) la gestion et le contrôle de la qualité des données du système d’information du revenu déterminant unifié placées sous la responsabilité du département chargé des politiques
 sociales;
-g) la qualification des incidents, leur signalement à la direction générale des systèmes d’information et la contribution à leur résolution;
+g) la qualification des incidents, leur signalement à la direction générale des systèmes d’information et du numérique (3) et la contribution à leur résolution;
 h) la sécurité du dispositif du système d’information du revenu déterminant unifié;
 i) le contrôle interne du système d’information du revenu déterminant unifié selon le modèle défini par le département chargé des politiques sociales;
 j) la supervision du contrôle interne effectué par les services et entités intégrés au dispositif du revenu déterminant unifié en adéquation avec le contrôle interne visé à la lettre i.
@@ -124,9 +124,9 @@ Chapitre IV Base unique de données du revenu déterminant unifié et protection
 Art. 8 Données répertoriées dans la base unique de données du revenu déterminant unifié
 1 Les données qui peuvent être traitées dans la base unique de données du revenu déterminant unifié au sens des articles 13B à 13D de la loi sont mentionnées en annexe.
 2 La base unique de données du revenu déterminant unifié, visée à l’article 13B de la loi, contient les données fiscales nécessaires au calcul des revenus déterminants unifiés inférieurs
-ou égaux à 120 000 F pour une personne.
+ou égaux à 120 000 francs pour une personne.
 3 Les données nécessaires au calcul d'une prestation sociale visée à l'article 13 de la loi, qui dépassent la limite fixée à l'alinéa 2 du présent article, sont accessibles jusqu'à un plafond
-de 300 000 F de revenu brut pour une personne, de manière non automatique et moyennant des règles de contrôle renforcées.
+de 300 000 francs de revenu brut pour une personne, de manière non automatique et moyennant des règles de contrôle renforcées.
 4 Les données qui sont nécessaires aux services mais ne sont pas disponibles dans la base unique de données du revenu déterminant unifié sont demandées directement aux
 personnes intéressées.
 Art. 9 Traitement et protection des données
@@ -190,8 +190,8 @@ invalidité.
 3 Pour les prestations octroyées en vertu des dispositions de la loi sur les bourses et prêts d’études, du 17 décembre 2009, et de son règlement d’application, du 2 mai 2012, les
 coefficients visés à l’article 4A du règlement d’exécution de la loi déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, continuent à s'appliquer, pendant une
 période de 2 ans à compter de l'entrée en vigueur du présent règlement, de la manière suivante :
-a) pour les personnes soumises à l’impôt au barème ordinaire, le revenu déterminant est calculé sur la base du revenu brut fiscal résultant du dernier avis de taxation de
 
+a) pour les personnes soumises à l’impôt au barème ordinaire, le revenu déterminant est calculé sur la base du revenu brut fiscal résultant du dernier avis de taxation de
 l'administration fiscale cantonale, multiplié par le coefficient 0,96, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi;
 b) pour les personnes imposées à la source, le revenu déterminant est calculé sur la base du produit brut de l'activité lucrative ou du salaire brut le plus récent, multiplié par le
 coefficient 0,94, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi.
@@ -278,8 +278,8 @@ Etat civil du contribuable
 Sexe du contribuable
 Numéro de référence du contribuable
 N° AVS13 du contribuable
-Nom du contribuable à la date de l'assujettissement
 
+Nom du contribuable à la date de l'assujettissement
 Prénom du contribuable à la date de l'assujettissement
 Etat civil du contribuable à la date de l'assujettissement
 Nom du conjoint
@@ -327,7 +327,12 @@ Entrée en vigueur
 01.01.2017
 10.05.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 1/b
 2. n. : 4/4, 4/5, 6A, 6B, 9A, 11/1d, 17/4;
 n.t. : 1, 4/2, 4/3, 5, 6, 10, 11/1 phr. 1, 11/1c, 12/2, 12/3, annexe (ch. 2)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/g)
