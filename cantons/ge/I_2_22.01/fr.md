@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180365/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ requises.
 5 L’autorité statue dans un délai de 2 mois à compter de la réception d’une demande complète visée aux alinéas 2 ou 4 du présent article.
 6 L’article 62 du présent règlement régit les voies de droit.
 Art. 3 Autorité compétente
-1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'application de la loi et du présent règlement.
+1 Le département de l'emploi et de la santé (5) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
 2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (2) (ci-après : service).
 3 Les compétences attribuées aux autorités de police et autres autorités mentionnées dans la loi et/ou dans le présent règlement sont réservées.
 Art. 4 Autorités de décision en matière d’autorisation (art. 4 de la loi)
@@ -874,19 +874,19 @@ prévention, préalablement validé par le service du médecin cantonal. Le conc
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition par le service du médecin cantonal. Il peut également s’adresser au
 service du médecin cantonal pour bénéficier d’une assistance. Celle-ci est en principe gratuite lorsqu’elle peut être déléguée aux organismes subventionnés œuvrant dans ce domaine.
 5 Les prestations du service du médecin cantonal peuvent, le cas échéant, faire l’objet d’un émolument calculé en fonction du temps consacré conformément au tarif horaire figurant à
-l’article 1, lettre n, chiffre 1, du règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santéet ses services, du 22 août 2006.
+l’article 1, lettre n, chiffre 1, du règlement fixant les émoluments perçus par le département de l’emploi et de la santé(5) et ses services, du 22 août 2006.
 6 Lorsque le concept de prévention doit prévoir la mise en place de mesures spéciales, au vu de l’importance des risques préalablement identifiés, celles-ci peuvent être mises à la
 charge de l’organisateur.
 7 Le concept de prévention, tel que validé par le service du médecin cantonal, doit être déployé lors de l’événement sous peine de sanctions fondées sur la loi.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la collaboration des autres autorités. Lorsque le service du médecin cantonal doit
 suppléer aux défaillances de l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2, du règlement fixant les émoluments perçus
-par le département de l’emploi, des affaires sociales et de la santéet ses services, du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
+par le département de l’emploi et de la santé(5) et ses services, du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes environnementales est exigé lorsque les conditions alternatives
 suivantes sont réalisées :
-a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’horaire de clôture de l’événement est fixé au-delà de 24 h 00;
 
+a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’horaire de clôture de l’événement est fixé au-delà de 24 h 00;
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus de 2 jours.
 10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 2, du présent règlement un concept de
 prévention, préalablement validé par le service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
@@ -907,7 +907,7 @@ de la demande, respectivement de la réclamation. La facture est mise à la char
 6 Les taxes annuelles visées à l’article 59 du présent règlement sont exigibles dès le 1 er janvier de l’année civile en cours, sous réserve de l’article 59C, alinéa 2, de la loi. La facture
 est mise à la charge de l'exploitant propriétaire de l’entreprise. Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent solidairement du paiement (art. 59B de
 la loi).
-7 En cas de non-paiement de taxes ou d’émoluments dus, le service peut percevoir des frais de rappel et de sommation avant poursuite de 60 F au plus.
+7 En cas de non-paiement de taxes ou d’émoluments dus, le service peut percevoir des frais de rappel et de sommation avant poursuite de 60 francs au plus.
 8 La créance du service est productive d'intérêts au taux légal à partir de la date d'échéance du bordereau; elle se prescrit par 5 ans à compter de sa notification.
 9 La facture définitive du service vaut titre de mainlevée définitive au sens de l’article 80, alinéa 2, chiffre 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 10 Le service peut en outre refuser d'entrer en matière sur une demande lorsque le demandeur est débiteur du service d’une créance impayée.
@@ -973,12 +973,12 @@ d) contestation, par voie de réclamation, des décisions de la commission d’e
 
 Autres émoluments perçus par le service
 
-3 L’émolument forfaitaire perçu pour renseignements délivrés aux tiers (art. 7, al. 3, du présent règlement) s’élève à :
-
 30 F
 
+3 L’émolument forfaitaire perçu pour renseignements délivrés aux tiers (art. 7, al. 3, du présent règlement) s’élève à :
 Art. 59 Taxes annuelles d’exploitation (art. 59D de la loi)
 1 Les taxes annuelles d’exploitation sont calculées de la manière suivante :
+
 a) pour les établissements voués à la restauration et au débit de boissons, en fonction de la superficie d’exploitation (surface utile) destinée au service à la clientèle arrêtée par le
 service sur la base des plans de l’établissement;
 b) pour les établissements voués à l’hébergement, en fonction du nombre de chambres.
@@ -1058,6 +1058,7 @@ assujettissement à la taxe sur la valeur ajoutée sont tenus de s’acquitter d
 d’exploitation.
 6 Pour bénéficier de la taxe préférentielle, les solutions d'hébergement visées à l'alinéa 1, lettre b, chiffre 6, ne peuvent comporter plus de 50 chambres. A défaut, l'alinéa 1, lettre b,
 chiffre 5, s'applique.(4)
+
 7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés. (4)
 
 Titre V Mesures et sanctions administratives
@@ -1141,10 +1142,12 @@ Entrée en vigueur
 01.01.2017
 12.04.2017
 13.12.2017
+04.09.2018
 
 01.01.2017
 22.04.2017
 01.01.2018
+04.09.2018
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1153,3 +1156,4 @@ a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2, 5/2a)
 3. n.t. : 20/4a
 4. n. : (d. : 59/6 >> 59/7) 59/6; n.t. : 59/1b
+5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
