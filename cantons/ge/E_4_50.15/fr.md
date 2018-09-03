@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/177352/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -63,12 +63,12 @@ Société genevoise de probation
 
 2 La société est une association de droit privé qui apporte son aide aux personnes prévenues d'une infraction pénale et aux personnes ayant fait l'objet d'une condamnation pénale afin
 de favoriser l'intégration sociale ou une adaptation à la vie en société. Les statuts de la société sont approuvés par le Conseil d'Etat. Le conseiller d'Etat chargé du département de la
-sécurité et de l’économie(5), ou son délégué, fait partie de droit du comité, avec voix délibérative.
+sécurité(9), ou son délégué, fait partie de droit du comité, avec voix délibérative.
 Fondation des Ateliers Feux-Verts
 
 3 La fondation est une fondation de droit privé qui a pour but de gérer des ateliers favorisant des mesures éducatives ainsi que la réinsertion sociale. La modification des buts de la
 fondation doit être approuvée par le Conseil d'Etat.
-4 La société et la fondation sont placées sous la surveillance du département de la sécurité et de l’économie (5).
+4 La société et la fondation sont placées sous la surveillance du département de la sécurité (9).
 Art. 7 (8) Rapports
 1 A la demande du juge ou de l'autorité d'exécution, dans le cadre de l’examen de la libération conditionnelle, le service établit un rapport sur la personne susceptible de faire l'objet
 d'une assistance de probation ou de règles de conduite. La personne est entendue. Les avis divergents sont mentionnés dans le rapport qui est, dans la mesure du possible, également
@@ -139,6 +139,10 @@ Entrée en vigueur
 01.03.2017
 01.01.2018
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
 2. n.t. : 2°cons., 7/3, 11; a. : 3°cons.
@@ -149,3 +153,4 @@ Modifications :
 7. n.t. : 2/3b, 11
 8. n. : 5°cons., 6°cons.;
 n.t. : 2°cons., 3°cons., 4°cons., 1, 2, 3/1, 4, 7
+9. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
