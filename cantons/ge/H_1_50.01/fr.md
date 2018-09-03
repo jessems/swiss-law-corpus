@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 50.01"
 title: "Règlement d’exécution de la loi sur le réseau des transports publics"
 lang: "fr"
-version: "2018-02-07"
-source: "https://www.lexfind.ch/tolv/177543/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31614"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ d’études, respectivement de réalisation d’infrastructures. Elle présente 
 Art. 9 Autorité organisatrice des transports
 1 Le département, par la direction générale des transports, est l’autorité organisatrice des transports (ci-après : l’autorité organisatrice) pour le canton.
 2 Celle-ci est chargée de la mise en œuvre des options stratégiques en matière de mobilité. Elle collabore à cet effet étroitement d'une part avec les autorités organisatrices du canton
-de Vaud et de la France voisine et d'autre part avec le département de l’aménagement, du logement et de l’énergie.
+de Vaud et de la France voisine et d'autre part avec le département du territoire (1).
 3 Elle élabore et suit la mise en œuvre des contrats de prestations et conventions avec les opérateurs de transport.
 4 Elle est le répondant du canton auprès de l’Office fédéral des transports.
 Art. 10 Plan d'actions des transports collectifs
@@ -85,10 +85,17 @@ H 1 50.01
 
 R d’exécution de la loi sur le réseau des transports publics
 
-Modification : néant
-
 Date d'adoption
-31.01.2018
 
 Entrée en vigueur
+
+31.01.2018
+
 07.02.2018
+
+04.09.2018
+
+04.09.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
