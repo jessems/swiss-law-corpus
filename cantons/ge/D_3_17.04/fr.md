@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17.04"
 title: "Règlement d'application de l'article 34 de la loi de procédure fiscale"
 lang: "fr"
-version: "2017-05-31"
-source: "https://www.lexfind.ch/tolv/180457/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32028"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 3, alinéa 2, et 34, alinéa 1, lettre e, de la loi de procédure fiscale, du 4 octobre 2001,
 arrête :
 Art. 1 Mode de transmission des copies des certificats de salaire
-Les employeurs remettent au département des finances les copies des certificats de salaire au choix :
+Les employeurs remettent au département des finances et des ressources humaines (1) les copies des certificats de salaire au choix :
 a) soit par le traitement électronique au moyen du logiciel Swissdec;
 b) soit par le traitement électronique au moyen du logiciel mis à disposition par l'Administration fédérale des contributions;
 c) soit par la remise d'une copie sur support papier du certificat de salaire établi sur la formule officielle.
@@ -41,10 +41,17 @@ D 3 17.04
 
 R d’application de l’article 34 de la loi de procédure fiscale
 
-Modification : néant
-
 Date d'adoption
-24.05.2017
 
 Entrée en vigueur
+
+24.05.2017
+
 31.05.2017
+
+04.09.2018
+
+04.09.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1)
