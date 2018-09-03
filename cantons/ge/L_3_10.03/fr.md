@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/171976/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
@@ -157,7 +157,7 @@ Art. 25 Clôture
 Une clôture solide et efficace doit être maintenue pendant toute la période d’exploitation de la gravière, jusqu’à la remise en état. Un portail d’accès muni d’un écriteau mentionnant le
 nom et l’adresse de l’exploitant doit être mis en place et verrouillé en dehors des heures de travail.
 Art. 26 Explosifs
-L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité et de l’économie (8).
+L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité (10).
 Art. 27 Eaux usées
 L’eau de lavage et l’eau ayant servi au nettoiement des roues des véhicules de l’exploitation ne doivent pas être refoulées dans la nappe et ne peuvent être rejetées dans les cours
 d’eau sans traitement préalable.
@@ -282,13 +282,13 @@ volume global d’exploitation supérieur à 300 000 m 3
 1 000 F
 
 2 Le département (7) perçoit pour toute autorisation qu’il délivre un émolument calculé comme suit :
-a) volume global d’exploitation inférieur ou égal à 100 000 m 3 : 500 F;
-b) volume global d’exploitation supérieur à 100 000 m 3 : 0,005 F par m 3 .
+a) volume global d’exploitation inférieur ou égal à 100 000 m 3 : 500 francs;
+b) volume global d’exploitation supérieur à 100 000 m 3 : 0,005 franc par m 3 .
 3 Le département (7) notifie un bordereau pour la perception des émoluments administratifs.
 Art. 46(7) Frais de prospection et de surveillance
-Le département perçoit 0,50 F par m3 de matériaux minéraux remblayés durant l'année écoulée, selon le décompte remis par l'exploitant. Cette redevance est versée sur un compte
-« gravière » du département, qui finance partiellement les frais de prospection et de surveillance. Le département en rétrocède 60% à la commune sur le territoire de laquelle se trouve
-la gravière, conformément à l'article 39, alinéa 2, de la loi.
+Le département perçoit 0,50 franc par m3 de matériaux minéraux remblayés durant l'année écoulée, selon le décompte remis par l'exploitant. Cette redevance est versée sur un
+compte « gravière » du département, qui finance partiellement les frais de prospection et de surveillance. Le département en rétrocède 60% à la commune sur le territoire de laquelle se
+trouve la gravière, conformément à l'article 39, alinéa 2, de la loi.
 Art. 47 Clause abrogatoire
 Le règlement concernant les gravières et exploitations assimilées, du 7 septembre 1977, est abrogé.
 
@@ -324,9 +324,11 @@ R d’application de la loi sur les gravières et exploitations assimilées
 
 15.05.2014
 25.11.2015
+04.09.2018
 
 15.05.2014
 17.05.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 26, 36, 37)
@@ -340,3 +342,4 @@ n.t. : 1, 7/b, 14, 16/5b, 16/5d, 30/1, 30/2, 32/2, 32/4, 35, 39/7, 40/4, 40/5, 4
 Remplacement de « service » par « département » : 5, 6/1, 6/2, 16/1, 16/4, 18, 21/1, 22/1, 23/1, 23/2, 32/3, 33/1, 34/2, 40/1, 42/3, 45/1, 45/2, 45/3
 8. n.t. : rectification selon 7C/1, B 2 05 (26)
 9. n.t. : 39/8
+10. n.t. : rectification selon 7C/1, B 2 05 (26)
