@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2015-12-23"
-source: "https://www.lexfind.ch/tolv/171416/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -28,12 +28,12 @@ arrête :
 
 Titre I Compétences
 Art. 1 Champ d’application
-1 Le département de la sécurité et de l’économie (11) (ci-après : département) est chargé de l’application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous
-réserve des compétences attribuées expressément au département de l’aménagement, du logement et de l’énergie (11).
+1 Le département de la sécurité (13) (ci-après : département) est chargé de l’application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous réserve des
+compétences attribuées expressément au département du territoire(13).
 2 En application de l’article 3 de la loi fédérale sur les substances explosibles, du 25 mars 1977, il faut entendre par commerce des matières explosives et des engins pyrotechniques,
 toutes les opérations relatives aux matières explosives et les engins pyrotechniques, en particulier le fait d’en fabriquer, entreposer, détenir, importer, fournir, acquérir, utiliser et détruire.
-3 Sont réservées les compétences du département (11), soit pour lui l’office cantonal de l’inspection et des relations du travail (4), en matière de protection des travailleurs dans les
-entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
+3 Sont réservées les compétences du département de l'emploi et de la santé (13), soit pour lui l’office cantonal de l’inspection et des relations du travail (4), en matière de protection des
+travailleurs dans les entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 
 Titre II Commerce des matières explosives et des engins pyrotechniques
 Chapitre I Dispositions générales
@@ -45,8 +45,7 @@ détention, l’utilisation, la saisie et la destruction des matières explosive
 a) délivrer, retirer ou révoquer les autorisations de vente et les permis d’acquisition, ainsi que pour retirer les permis d’emploi;
 b) prescrire toute mesure en matière de protection des tiers;
 c) séquestrer, le cas échéant, les matières explosives et les engins pyrotechniques, sous réserve des compétences des autorités pénales.
-4 L’emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département de l’aménagement, du logement et de
-l’énergie (11) avant le début des travaux.
+4 L’emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département du territoire (13) avant le début des travaux.
 
 Chapitre II Matières explosives
 Art. 3 Poudre de guerre à l’état foisonné
@@ -98,8 +97,8 @@ les pièces d'artifice qui présentent un risque moyen lorsqu'elles sont utilis�
 espaces ouverts, et dont le niveau sonore n'est pas dangereux pour la santé humaine,
 4° Catégorie 4 :
 les pièces d'artifice qui présentent un risque élevé même lorsqu'elles sont utilisées conformément à leur destination, qui sont destinées à être utilisées uniquement par des
-
 personnes ayant des connaissances particulières (normalement désignées par l'expression « pièces d'artifice à usage professionnel ») et dont le niveau sonore n'est pas
+
 dangereux pour la santé humaine.
 Art. 8 (7) Permis d'acquisition pour engins pyrotechniques
 1 Un permis est requis pour l'acquisition d'engins pyrotechniques des catégories T2, P2 et 4.
@@ -174,27 +173,27 @@ Art. 16 Tarif
 En cas de délivrance d’autorisations ou de contrôles spéciaux, les émoluments suivants sont perçus :
 a) autorisations de vente
 
-20 à 200 F
+20 à 200 fr.
 
 b) permis d'acquisition
 
-5 à 50 F (5)
+5 à 50 fr. (5)
 
 c) autorisations de mise à feu
 
-20 à 500 F (10)
+20 à 500 fr. (10)
 
 d) autorisations exceptionnelles délivrées en application des articles 5 et 11
 
-20 à 50 F (10)
+20 à 50 fr. (10)
 
 e) contrôles spéciaux effectués notamment en raison d’infraction aux prescriptions ou nécessités par le comportement du titulaire d’une autorisation
 
-50 à 200 F (10)
+50 à 200 fr. (10)
 
 f) autorisations exceptionnelles délivrées en application de l'article 12, à l'exception des fêtes nationales ou commémoratives
 
-100 à 500 F (10)
+100 à 500 fr. (10)
 
 [Art. 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39] (3)
 
@@ -258,9 +257,11 @@ Entrée en vigueur
 
 15.05.2014
 16.12.2015
+04.09.2018
 
 15.05.2014
 23.12.2015
+04.09.2018
 
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
@@ -282,3 +283,4 @@ n.t. : 8A/2;
 a. : titre III (d. : titre IV >> titre III)
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 2/4)
 12. n.t. : 8B, 9/2, 14/2c
+13. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 2/4)
