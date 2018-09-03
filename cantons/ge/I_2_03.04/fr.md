@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/170719/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -27,13 +27,12 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorisation de construire
-1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département de l’aménagement, du logement et de
-l’énergie (15) doit être demandée.
+1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département du territoire (18) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2 (12) Autorisation d'exploitation et obligation d'annonce
 1 L'installation et l'exploitation de tout appareil automatique placé dans un établissement public ou dans un lieu accessible au public sont assujettis à l'obtention préalable d'une patente
-établie par le département de la sécurité et de l'économie(15), soit pour lui le service de police du commerce et de lutte contre le travail au noir (17) (ci-après : service), au nom de
-l'exploitant. La patente mentionne le genre d'appareil autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
+établie par le département de l'emploi et de la santé (18), soit pour lui le service de police du commerce et de lutte contre le travail au noir (17) (ci-après : service), au nom de l'exploitant.
+La patente mentionne le genre d'appareil autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
 2 Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est tenu également d'annoncer son activité au chimiste cantonal.
 Art. 3 (11) Vente interdite
 La vente de viande ou de poisson frais ou de denrées alimentaires qui en contiennent, la vente de boissons contenant de l'alcool ainsi que la vente de médicaments sont interdites.
@@ -54,7 +53,7 @@ d) les conditions requises pour obtenir le cas échéant une ou plusieurs partie
 Art. 7 (12) Taxes
 1 Pour chaque appareil, il est perçu une taxe annuelle et, le cas échéant, une redevance pour empiétement sur la voie publique.
 2 Tout transfert d'un appareil automatique d'un lieu d'exploitation dans un autre doit être immédiatement communiqué au service, qui le mentionne sur la patente et perçoit un
-émolument de 50 F pour chaque opération.
+émolument de 50 francs pour chaque opération.
 3 L'exploitant qui veut effectuer un échange de jeux entre deux établissements pour lesquels il possède déjà les patentes est dispensé de cette obligation.
 
 Chapitre II Appareils distributeurs automatiques de marchandises à l’exception des boissons et des
@@ -67,12 +66,12 @@ le faire fonctionner.
 Art. 9 Produits distribués
 Les produits distribués par les appareils exploités sur la voie publique doivent être similaires à ceux vendus par le commerçant intéressé.
 Art. 10 Patente
-1 La taxe annuelle minimum est de 50 F par distributeur pour une valeur unitaire de marchandise jusqu'à 1 F. (12)
-2 Elle est augmentée de 10 F par franc ou fraction de franc supplémentaire.
+1 La taxe annuelle minimum est de 50 francs par distributeur pour une valeur unitaire de marchandise jusqu'à 1 franc. (12)
+2 Elle est augmentée de 10 francs par franc ou fraction de franc supplémentaire.
 3 On entend par distributeur chaque dispositif permettant de retirer une marchandise déterminée.
 4 Lorsque plusieurs distributeurs sont assemblés, il est perçu une taxe globale calculée selon le système progressif de l’alinéa 2.
 5 Pour les distributeurs ne contenant pas de stock, la taxe globale est calculée sur le tiers de la valeur de la marchandise exposée.
-6 La taxe annuelle ne peut toutefois pas dépasser 500 F par appareil. (8)
+6 La taxe annuelle ne peut toutefois pas dépasser 500 francs par appareil. (8)
 
 Chapitre III Appareils distributeurs automatiques de boissons ou d’aliments liquides
 Art. 11 Installation interdite
@@ -83,10 +82,10 @@ Art. 12 Conditions pour installer
 3 Des aménagements propres à éviter une gêne pour le voisinage, notamment en raison du bruit, peuvent être exigés.
 Art. 13(7)
 Art. 14 Patente
-1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 F par distributeur ne débitant qu'une boisson ou aliment liquide. (12)
+1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 francs par distributeur ne débitant qu'une boisson ou aliment liquide. (12)
 2 On entend par distributeur chaque dispositif qui débite une boisson ou un aliment liquide.
-3 Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 F par débit supplémentaire.
-4 Un supplément de 5 F est perçu pour chaque dispositif permettant d’apprêter la boisson ou l’aliment liquide au goût du consommateur.
+3 Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 francs par débit supplémentaire.
+4 Un supplément de 5 francs est perçu pour chaque dispositif permettant d’apprêter la boisson ou l’aliment liquide au goût du consommateur.
 
 Chapitre IV Dispositions pénales
 Art. 15(12) Sanctions
@@ -143,12 +142,14 @@ Entrée en vigueur
 15.05.2014
 28.10.2015
 01.01.2017
+04.09.2018
 
 18.05.2010
 03.09.2012
 15.05.2014
 01.01.2016
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 2°cons.
@@ -169,3 +170,4 @@ n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
 15. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
 16. n.t. : 3°cons.
 17. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
