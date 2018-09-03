@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/178453/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l’environnement, des transports et de l’agriculture (12) (ci‑après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi)
-et du présent règlement (ci-après : règlement).(2)
+1 Le département du territoire (14) (ci-après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi) et du présent règlement (ci-après :
+règlement).(2)
 Autorité de surveillance
 
 2 Il a qualité d’autorité de surveillance.
@@ -39,7 +39,8 @@ Art. 2 Contrôle
 1 La direction générale (4) contrôle tous les travaux d’améliorations foncières ainsi que leurs incidences financières.
 Coordination
 
-2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement l'office du registre foncier et de la mensuration officielle (12).
+2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement l'office du registre foncier (14) et la direction de l'information
+du territoire(14).
 3 Elle coordonne, dans la mesure du possible, les travaux effectués par les administrations et les services publics qui sont en relation avec les travaux d’améliorations foncières.
 Art. 3 Information
 1 La direction générale (4) doit être informée de tous les travaux d’améliorations foncières effectués en zone agricole, qu’ils soient ou non subventionnés.
@@ -96,7 +97,6 @@ Art. 16 Surveillance
 de l’Etat
 
 1 La direction générale (4) s’assure que les travaux sont effectués conformément aux plans et aux devis sur la base desquels les subventions ont été allouées.
-
 du syndicat
 
 2 Le syndicat surveille les travaux en tant que maître de l’ouvrage.
@@ -117,9 +117,9 @@ b) les autorités exécutives des communes concernées par l’étude;
 c) l'Office fédéral de l'agriculture. (6)
 Art. 21 Choix du technicien
 La direction générale (4) désigne comme technicien chargé de l’étude, un ingénieur en génie rural et géomètre ou tout autre ingénieur compétent en la matière.
-Art. 22 Requête à l'office du registre foncier et de la mensuration officielle (12)
-La direction générale est seule compétente pour demander à l'office du registre foncier et de la mensuration officielle (12) la mise à disposition, à titre gratuit, et en fonction du périmètre
-provisoire, des documents suivants :(10)
+Art. 22 Requête à l'office du registre foncier (14)
+La direction générale est seule compétente pour demander à l'office du registre foncier (14) la mise à disposition, à titre gratuit, et en fonction du périmètre provisoire, des documents
+suivants :(10)
 a) la liste des parcelles et leur surface;
 b) la liste des propriétaires et leur adresse;
 c) les plans cadastraux.
@@ -236,14 +236,14 @@ Le ou les contrats signés entre le ou les techniciens et le syndicat ne sont va
 Art. 44 Rapports périodiques
 Le technicien rend périodiquement compte au comité du déroulement des travaux.
 Art. 45 Opérations géométriques
-Les opérations géométriques, lors de remaniements parcellaires, doivent être effectuées par un ingénieur-géomètre conformément aux directives établies par l'office du registre foncier
-et de la mensuration officielle(12) de manière à pouvoir être utilisées pour la mensuration cadastrale.
+Les opérations géométriques, lors de remaniements parcellaires, doivent être effectuées par un ingénieur-géomètre conformément aux directives établies par la direction de
+l'information du territoire (14) de manière à pouvoir être utilisées pour la mensuration cadastrale.
 
 Chapitre VII Remaniement parcellaire
 Section 1 Enquêtes publiques
 Art. 46 Organisation
 La direction générale (4) coordonne la consultation des services de l’Etat.
-Art. 47 Information au communes
+Art. 47 Information aux communes
 1 Après l’adoption par le Conseil d’Etat d’un périmètre de remaniement parcellaire, les communes et les services concernés reçoivent le plan du périmètre définitif.
 2 L’autorité communale doit indiquer dans son préavis lors d’une requête en autorisation de construire que l’immeuble considéré est situé dans un périmètre de remaniement parcellaire
 et qu’il est, par conséquent, soumis aux restrictions du droit de disposer de l’article 52 de la loi.
@@ -301,7 +301,7 @@ d) sa profondeur physiologique.
 2 Cette estimation peut être pondérée par des critères particuliers tels que les conditions topographiques et microclimatiques, les obstacles à l’exploitation, les ombrages.
 Art. 59 Calcul des valeurs foncières de l’ancien état
 Le calcul des valeurs foncières de l’ancien état s’opère sur la base des surfaces cadastrales. A l’occasion de ce calcul, les surfaces cadastrales doivent être contrôlées; les surfaces
-inexactes font l’objet d’une rectification au registre foncier par l’intermédiaire de l'office du registre foncier et de la mensuration officielle (12).
+inexactes font l’objet d’une rectification au registre foncier par l’intermédiaire de la direction de l'information du territoire (14).
 Art. 60 Vœux des propriétaires
 Avant l’étude de la répartition des terres, la commission de classification demande aux propriétaires quels sont leurs vœux pour l’attribution des nouvelles parcelles.
 Art. 61 Valeurs passagères
@@ -334,19 +334,20 @@ Art. 65 Inscription de l’hypothèque légale
 
 Section 3 Nouvel état – Immatriculation et mise en vigueur
 Art. 66 Inscription(8)
-Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans des directives, est adressé à l'office du registre foncier et de la
-mensuration officielle(12) pour l’inscription du nouvel état.
+Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans des directives, est adressé à l'office du registre foncier (14) et la direction
+de l'information du territoire (14) pour l’inscription du nouvel état.
 
 Section 4 Dissolution du syndicat
 Art. 67 Dissolution du syndicat
 Lors de l’assemblée générale convoquée pour procéder à la dissolution du syndicat, le comité présente :
 a) le rapport final sur l’exécution des travaux;
 b) le rapport final sur les comptes;
+
 c) l’attribution des soldes éventuels.
 
 Section 5(2) Emolument
 Art. 67A(2) Emolument
-Le département est autorisé à percevoir un émolument de 220 F, pour statuer sur un tableau de mutation relatif à un terrain qui a fait l’objet d’un remaniement parcellaire.
+Le département est autorisé à percevoir un émolument de 220 francs, pour statuer sur un tableau de mutation relatif à un terrain qui a fait l’objet d’un remaniement parcellaire.
 
 Chapitre VIII(6) Procédure de réclamation auprès de la commission de classification
 Art. 68 Contenu de la réclamation
@@ -425,6 +426,8 @@ a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 15.02.2014
 13. n.t. : 1/3
 25.11.2015
+14. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2, 22 (note), 22, 45, 59, 66)
+04.09.2018
 
 30.12.1989
 07.01.1995
@@ -442,3 +445,4 @@ Modifications :
 01.01.2014
 15.02.2014
 17.05.2016
+04.09.2018
