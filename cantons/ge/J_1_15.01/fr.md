@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15.01"
 title: "Règlement d’application de la loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173669/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31262"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ profession;
 c) l’employeur qui a un différend d’ordre collectif avec ses salariés ou, inversement, lesdits salariés avec leur employeur.
 2 Sont notamment considérés comme autorités et ayant qualité pour requérir la réunion de la chambre au sens de l’article 8, alinéa 1, de la loi :
 a) le Conseil d’Etat;
-b) le département de la sécurité et de l’économie (6);
+b) le département de l'emploi et de la santé (7);
 c) l’office cantonal de l’inspection et des relations du travail.
 Art. 2 Différends d’ordre collectif
 1 Un différend est considéré comme étant d’ordre collectif lorsque 6 salariés au moins sont directement concernés par celui-ci.
@@ -68,7 +68,7 @@ Art. 8 Mesures provisionnelles
 3 Tout tiers intéressé n’ayant pas comparu peut former opposition dans les 10 jours dès la connaissance de la mesure ordonnée. L’opposition n’a pas d’effet suspensif.
 Art. 9 Frais et débours
 1 L’arrêt détermine, lorsque la chambre l’estime nécessaire, la répartition des frais et débours entre les parties.
-2 Le montant maximum des frais pouvant être mis à la charge des parties est de 5 000 F, débours en sus.
+2 Le montant maximum des frais pouvant être mis à la charge des parties est de 5 000 francs, débours en sus.
 3 La décision portant condamnation aux frais et débours est assimilée, pour son exécution, à un jugement définitif.
 
 Chapitre III Procédure applicable à l’arbitrage
@@ -95,7 +95,7 @@ Art. 15 Sentence arbitrale
 2 La sentence arbitrale est notifiée aux parties dans sa teneur intégrale.
 3 La sentence arbitrale est minutée comme un jugement et est assimilée, pour son exécution, à un jugement définitif.
 4 La sentence arbitrale détermine, lorsque la chambre l’estime nécessaire, la répartition des frais et débours entre les parties.
-5 Le montant maximum des frais pouvant être mis à la charge des parties est de 5 000 F, débours en sus.
+5 Le montant maximum des frais pouvant être mis à la charge des parties est de 5 000 francs, débours en sus.
 6 La décision portant condamnation à des frais et débours est assimilée, pour son exécution, à un jugement définitif.
 
 Chapitre IV Représentants et mandataires des parties
@@ -165,6 +165,7 @@ Entrée en vigueur
 01.01.2011
 06.04.2011
 15.05.2014
+04.09.2018
 
 03.03.2005
 28.02.2006
@@ -172,6 +173,7 @@ Entrée en vigueur
 01.01.2011
 14.04.2011
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n. : 20A; n.t. : 20
@@ -180,3 +182,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (8/1, 12/1, 18/1)
 5. n.t. : 5/2
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2b)
+7. n.t. : rectification selon 7C/1, B 2 05 (1/2b)
