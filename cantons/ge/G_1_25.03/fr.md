@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 25.03"
 title: "Règlement sur le corps de musique officiel de l'Etat de Genève"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/175664/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31443"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Désignation, rattachement, but et composition
-1 Le corps de musique de Landwehr est la musique officielle de l’Etat de Genève (ci-après : corps de musique). Il est placé sous l’autorité du département de la sécurité et de
-l’économie (ci-après : département).
+1 Le corps de musique de Landwehr est la musique officielle de l’Etat de Genève (ci-après : corps de musique). Il est placé sous l’autorité du département de la sécurité (1) (ci-après :
+département).
 2 Son but est de prendre part aux services officiels mentionnés à l’article 2, alinéa 1, et de participer au rayonnement de la République et canton de Genève en Suisse et à l'étranger
 par des prestations musicales d'excellence et de prestige.
 3 Le corps de musique est constitué d'un orchestre d'harmonie, d'un corps de tambours et d'un comité de direction.
@@ -40,7 +40,7 @@ c) les commémorations de la Restauration genevoise et du 1 er juin;
 d) les cérémonies à la mémoire des soldats de Genève morts au service de la patrie;
 e) les cérémonies des promotions civiques;
 f) un concert annuel de gala;
-g) un concert annuel de Noël avec les chorales du département de l'instruction publique, de la culture et du sport;
+g) un concert annuel de Noël avec les chorales du département de l'instruction publique, de la formation et de la jeunesse (1);
 h) les fêtes des écoles de la Ville de Genève.
 2 Le département peut, outre les services mentionnés à l’alinéa 1, requérir la participation du corps de musique lors de commémorations historiques ponctuelles, lors de fêtes et
 manifestations confédérales et pour des prestations musicales particulières.
@@ -143,10 +143,17 @@ G 1 25.03
 
 R sur le corps de musique officiel de l’Etat de Genève
 
-Modification : néant
-
 Date d'adoption
-17.12.2014
 
 Entrée en vigueur
+
+17.12.2014
+
 01.01.2015
+
+04.09.2018
+
+04.09.2018
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1g)
