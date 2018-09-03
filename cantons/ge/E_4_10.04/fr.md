@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.04"
 title: "Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173588/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31252"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ arrête :
 Art. 1 Objet
 Le présent règlement a pour objet l'exécution des dispositions du code pénal suisse, du 21 décembre 1937, relatives à l'interruption de grossesse non punissable.
 Art. 2 Autorité compétente
-1 Le département de l’emploi, des affaires sociales et de la santé (4), soit pour lui la direction générale de la santé, est l'autorité compétente visée par les articles 119 et 120 du code
-pénal suisse.
+1 Le département de l’emploi et de la santé (5), soit pour lui la direction générale de la santé, est l'autorité compétente visée par les articles 119 et 120 du code pénal suisse.
 2 Celle-ci tient un fichier anonymisé des interruptions de grossesses, conformément aux exigences de l'article 119, alinéa 5, du code pénal suisse.
 Art. 3 Cabinets et établissements médicaux privés autorisés à pratiquer des interruptions de grossesses
 1 Les interruptions de grossesses non punissables doivent être réalisées par un médecin inscrit au registre de sa profession et au bénéfice d'un titre FMH en gynécologie et obstétrique
@@ -77,14 +76,17 @@ Entrée en vigueur
 22.08.2006
 18.05.2010
 15.05.2014
+04.09.2018
 
 28.02.2006
 01.09.2006
 18.05.2010
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 9
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
