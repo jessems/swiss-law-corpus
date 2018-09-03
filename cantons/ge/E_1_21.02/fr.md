@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 21.02"
 title: "Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/178522/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31713"
 format: "pdf"
 ---
@@ -27,19 +27,19 @@ vu l’ordonnance fédérale sur l’activité à titre professionnel de mandata
 l’étranger ou s’y rendant, du 10 novembre 1999 (ci-après : l’ordonnance fédérale),
 arrête :
 Art. 1 (5) Autorité compétente
-Le département de la sécurité et de l’économie, soit pour lui le service de police du commerce et de lutte contre le travail au noir (6) (ci-après : service), est chargé, en collaboration
-avec les services de police, de l'application de l'ordonnance fédérale et de la surveillance de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à
+Le département de l'emploi et de la santé (7), soit pour lui le service de police du commerce et de lutte contre le travail au noir (6) (ci-après : service), est chargé, en collaboration avec
+les services de police, de l'application de l'ordonnance fédérale et de la surveillance de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à
 l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant.
 Art. 2 (2) Procédure
 Les requêtes doivent être présentées au moins 2 mois à l'avance au moyen de la formule adéquate édictée par le service.
 Art. 3 (2) Sûretés
-Le montant des sûretés est fixé par le service dans une fourchette comprise entre 10 000 et 100 000 F, en tenant compte de l'étendue prévisible de l'activité et de la distance entre les
-pays pour lesquels l'autorisation d'exercer l'activité a été demandée.
+Le montant des sûretés est fixé par le service dans une fourchette comprise entre 10 000 et 100 000 francs, en tenant compte de l'étendue prévisible de l'activité et de la distance entre
+les pays pour lesquels l'autorisation d'exercer l'activité a été demandée.
 Art. 4 (2) Enquête de police
 Les requêtes d'autorisation font l'objet d'une enquête de police, demandée par le service, aux fins de s'assurer que les requérants répondent à l'article 6, lettre b, de l'ordonnance
 fédérale.
 Art. 5 Emolument
-1 Le service est habilité à percevoir un émolument de 300 F lors du dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement. (2)
+1 Le service est habilité à percevoir un émolument de 300 francs lors du dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement. (2)
 2 L’émolument reste acquis ou dû en cas de refus d’autorisation ou de retrait de la requête.
 Art. 6 (2) Autorisation
 L'autorisation est accordée pour une durée de 5 ans et peut être renouvelée sur demande.
@@ -72,6 +72,7 @@ Modifications :
 4. n.t. : 7/2
 5. n.t. : 1
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
+7. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 30.05.2006 30.05.2006
 17.10.2007 01.12.2007
@@ -79,3 +80,4 @@ Modifications :
 06.04.2011 14.04.2011
 25.06.2014 02.07.2014
 01.01.2017 01.01.2017
+04.09.2018 04.09.2018
