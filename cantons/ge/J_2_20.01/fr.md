@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/172149/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -29,8 +29,7 @@ a) désigner les organes chargés de l'exécution de la loi fédérale sur l'ass
 fédérale), ainsi que de la loi en matière de chômage, du 11 novembre 1983 (ci-après : la loi cantonale), conformément aux articles 3 et 55 de la loi cantonale;
 b) définir les autres dispositions d'exécution de la loi cantonale, notamment en matière de prestations complémentaires cantonales de chômage. (5)
 Art. 2 Département compétent
-Le département de l'emploi, des affaires sociales et de la santé (8) (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent
-règlement.
+Le département de l'emploi et de la santé (12) (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
 Art. 3 Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale et de la loi cantonale. Il est désigné en qualité d'office régional de
 placement au sens de l'article 85b de la loi fédérale.
@@ -171,8 +170,8 @@ Art. 25 Promotion de la mesure
 L'office est chargé de promouvoir la mesure auprès des entreprises et d'inciter ces dernières à offrir des places de travail permettant son application.
 Art. 26(7)
 Art. 27(11) Nombre maximum de bénéficiaires par entreprise
-
 Le nombre de personnes bénéficiant simultanément de l'allocation de retour en emploi par entreprise est limité comme suit :
+
 a) 1 bénéficiaire pour une entreprise employant jusqu'à 10 travailleurs;
 b) 3 bénéficiaires pour une entreprise employant jusqu'à 50 travailleurs;
 c) 5 bénéficiaires pour une entreprise employant 51 travailleurs et plus.
@@ -219,10 +218,10 @@ c) sont aptes au placement.
 4 Les articles 43, 45, alinéas 1 à 3, 45A, alinéas 2 et 3, et 45B de la loi cantonale sont applicables.
 Art. 34B(7) Compensation financière
 1 Pour un stage à plein temps, le bénéficiaire perçoit une compensation financière calculée sur la base du 80% du dernier revenu déclaré à sa caisse de compensation.
-2 Si le bénéficiaire n'a pas d'obligation d'entretien envers des enfants de moins de 25 ans, ou si son dernier revenu déclaré à sa caisse de compensation est supérieur à 3 800 F, ou s'il
-ne touche pas une rente d'invalidité correspondant à un taux d'invalidité d'au moins 40%, il perçoit une compensation financière calculée sur la base du 70% du dernier revenu déclaré à
-sa caisse de compensation.
-3 La compensation financière ne peut cependant pas être supérieure à 5 000 F par mois. En cas d'activité à temps partiel, la compensation financière est réduite en conséquence.
+2 Si le bénéficiaire n'a pas d'obligation d'entretien envers des enfants de moins de 25 ans, ou si son dernier revenu déclaré à sa caisse de compensation est supérieur à 3 800 francs,
+ou s'il ne touche pas une rente d'invalidité correspondant à un taux d'invalidité d'au moins 40%, il perçoit une compensation financière calculée sur la base du 70% du dernier revenu
+déclaré à sa caisse de compensation.
+3 La compensation financière ne peut cependant pas être supérieure à 5 000 francs par mois. En cas d'activité à temps partiel, la compensation financière est réduite en conséquence.
 Art. 35 Cas de rigueur
 1 Sont notamment considérés comme cas de rigueur au sens de l'article 45A, alinéa 1, de la loi cantonale :
 a) la prise d'un emploi avant la fin du droit aux indemnités ou dans le mois qui suit;
@@ -352,6 +351,10 @@ Entrée en vigueur
 31.08.2016
 01.11.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 48/2, 48/3
 2. n.t. : 11/2
@@ -368,3 +371,4 @@ a. : 44
 10. a. : 41
 11. n. : 14A, 14B, 24B, 27A;
 n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
+12. n.t. : rectification selon 7C/1, B 2 05 (2)
