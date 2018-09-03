@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170472/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -43,12 +43,12 @@ sont montrés incapables d’exercer leur fonction ou dont le comportement est i
 Art. 4 Obligations des communes
 Les autorités communales doivent mettre à la disposition des officiers de l’état civil le personnel, le matériel et les locaux nécessaires.
 Art. 5 (3) Autorité de surveillance
-Le département de la sécurité et de l’économie (16) (ci-après : département) constitue l’autorité de surveillance de l’état civil.
+Le département de la sécurité (17) (ci-après : département) constitue l’autorité de surveillance de l’état civil.
 Art. 6 (14) Délégation de compétence
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012
 (autorisations pour la célébration du mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l'un
 des départements.
-Art. 7 (3) Attributions du département de la sécurité et de l’économie (16)
+Art. 7 (3) Attributions du département de la sécurité (17)
 Le département est l’autorité compétente dans les cas suivants :
 a) demande de rectification (art. 50, al. 2, ordonnance fédérale); (9)
 b) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale). (15)
@@ -126,6 +126,7 @@ Entrée en vigueur
 11.10.2012
 26.04.2013
 15.05.2014
+04.09.2018
 
 01.01.2000
 28.02.2006
@@ -135,6 +136,7 @@ Entrée en vigueur
 01.01.2013
 01.10.2013
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 7/c, 9
@@ -156,3 +158,4 @@ a. : 3/2
 14. n.t. : 6
 15. a. : 7/b (d. : 7/c >> 7/b)
 16. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9)
+17. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note))
