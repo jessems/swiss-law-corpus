@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/173983/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -240,7 +240,7 @@ appliquant la méthode de la valeur de remplacement.
 n'apportant pas de plus-value, la valeur portée au bilan est dépréciée.
 Art. 39 Seuil d'activation des investissements du patrimoine administratif
 1 Un investissement tel que défini à l'article 25 doit être inscrit à l'actif dans le patrimoine administratif, en transitant par le compte des investissements.
-2 Une dépense d'investissement jusqu'à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
+2 Une dépense d'investissement jusqu'à 100 000 francs pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
 réalisation d’installations de vidéosurveillance.
 Art. 40 Evaluation et amortissement du patrimoine administratif
 1 Les biens du patrimoine administratif sont inscrits au bilan au coût d'acquisition ou de production.
@@ -289,8 +289,8 @@ i) aucun intérêt n'est dû sur les préfinancements propres.
 Art. 43 Evaluation des capitaux de tiers
 Les capitaux de tiers sont évalués à la valeur nominale.
 Art. 44 Evaluation des ducroires fiscaux et des recettes fiscales
-1 Les recettes fiscales sont comptabilisées selon le principe de la délimitation des impôts. A cet effet, le département des finances remet chaque année les résultats des recettes
-fiscales, des charges liées à la fiscalité et des créances fiscales qui doivent être intégralement enregistrées dans les comptes par les communes.
+1 Les recettes fiscales sont comptabilisées selon le principe de la délimitation des impôts. A cet effet, le département des finances et des ressources humaines (2) remet chaque année
+les résultats des recettes fiscales, des charges liées à la fiscalité et des créances fiscales qui doivent être intégralement enregistrées dans les comptes par les communes.
 2 La comptabilisation d'une provision sur les estimations fiscales est tolérée à condition qu'elle respecte les normes fixées par le département.
 3 Les ducroires sur les créances fiscales doivent respecter les normes fixées par le département.
 
@@ -411,7 +411,7 @@ Art. 63 Signature collective à deux
 1 Les ordres relatifs aux opérations financières que la commune effectue auprès des établissements dans lesquels elle détient un compte doivent comporter la signature collective à
 deux.
 2 La liste des personnes autorisées à signer collectivement à deux, sur laquelle figure un modèle de signatures, est adressée au département pour information ainsi qu'au département
-des finances dans le cadre de la tenue des comptes.
+des finances et des ressources humaines (2) dans le cadre de la tenue des comptes.
 
 Section 1 Contrôles par le conseil municipal
 Art. 64 Commission des finances
@@ -490,8 +490,11 @@ Entrée en vigueur
 01.01.2018
 
 26.07.2017
+04.09.2018
 
 05.08.2017
+04.09.2018
 
 Modifications :
 1. n. : 1/3i, 6A
+2. n.t. : rectification selon 7C/1, B 2 05 (44/1, 63/2)
