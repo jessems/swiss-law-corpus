@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.04"
 title: "Règlement sur l'organisation en cas de catastrophe et de situation exceptionnelle"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180499/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32042"
 format: "pdf"
 ---
@@ -182,7 +182,7 @@ Art. 20 Cellule accueil et identification
 1 La cellule accueil et identification est responsable des tâches suivantes :
 a) mettre en place et exploiter un ou plusieurs sites d'accueil pour :
 
-1° soutenir, aider, informer et identifier les personnes en quête d'assistance ,
+1° soutenir, aider, informer et identifier les personnes en quête d'assistance,
 2° recevoir et informer les proches de victimes;
 b) exploiter une morgue pour :
 1° recueillir les personnes décédées,
@@ -208,13 +208,14 @@ conduite;
 b) coordonner tous les moyens de transports terrestres engagés dans une intervention.
 2 Elle est placée sous la responsabilité du directeur général de l'office cantonal.
 Art. 25 Cellule systèmes d'information et de communication
-1 La direction générale des systèmes d’information a pour mission de développer, d’entretenir, d’exploiter et de faire évoluer les systèmes d’information et de communication utilisés par
-l’état-major cantonal de conduite, en conformité avec le règlement sur l'organisation et la gouvernance des systèmes d'information et de communication, du 26 juin 2013.
+1 La direction générale des systèmes d’information et du numérique (1) a pour mission de développer, d’entretenir, d’exploiter et de faire évoluer les systèmes d’information et de
+communication utilisés par l’état-major cantonal de conduite, en conformité avec le règlement sur l'organisation et la gouvernance des systèmes d'information et de communication, du
+26 juin 2013.
 2 Dans son domaine d’activité, la cellule systèmes d’information et de communication est responsable de la coordination et de l'engagement de l’ensemble des organisations
 concernées par le dispositif d’intervention, publiques et privées, y compris les opérateurs de télécommunication.
 3 Les organisations mentionnées à l’alinéa 2 collaborent activement avec la cellule systèmes d’information et de communication, en appliquant ses instructions, notamment en matière
 d’informatique, de télécommunication et de sécurité de l’information.
-4 La cellule systèmes d’information et de communication est placée sous la responsabilité du directeur général de la direction générale des systèmes d'information.
+4 La cellule systèmes d’information et de communication est placée sous la responsabilité du directeur général de la direction générale des systèmes d'information et du numérique (1).
 Art. 26 Cellule réseaux fixes
 1 La cellule réseaux fixes est responsable des tâches suivantes :
 a) rétablir la distribution d'eau, d'électricité et de gaz, en cas de rupture;
@@ -266,8 +267,8 @@ générale.
 Section 5 Poste de commandement de l'état-major cantonal de conduite (PC EMCC)
 Art. 33 Infrastructure
 1 L'état-major cantonal de conduite dispose d'un poste de commandement disponible en permanence.
-2 Il dispose de locaux dimensionnés et équipés pour recevoir toutes les personnes nécessaires au fonctionnement de l'état-major cantonal de conduite.
 
+2 Il dispose de locaux dimensionnés et équipés pour recevoir toutes les personnes nécessaires au fonctionnement de l'état-major cantonal de conduite.
 Art. 34 Conduite du poste de commandement de l'état-major cantonal de conduite
 Sous la conduite du chef de l'état-major cantonal de conduite, le poste de commandement de l'état-major cantonal de conduite assure les tâches suivantes :
 a) analyser en permanence l'évolution de la situation et ses conséquences possibles;
@@ -347,7 +348,6 @@ Dès la mise sur pied du dispositif et jusqu'à sa levée, la cellule communicat
 immédiate du poste de commandement de l'état-major cantonal de conduite et des locaux abritant l'autorité politique exécutive.
 
 Chapitre V Dispositions financières
-
 Art. 51 Répartition des charges
 1 En temps normal, les frais liés à la préparation des cellules sont à la charge du service cantonal, communal ou de l'établissement public autonome dont sont issus les responsables
 de cellules.
@@ -372,10 +372,17 @@ G 3 03.04
 
 R sur l'organisation en cas de catastrophe et de situation exceptionnelle
 
-Modification : néant
-
 Date d'adoption
-06.12.2017
 
 Entrée en vigueur
+
+06.12.2017
+
 01.01.2018
+
+04.09.2018
+
+04.09.2018
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (25/1, 25/4)
