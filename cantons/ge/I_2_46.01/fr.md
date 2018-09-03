@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.01"
 title: "Règlement d’application de la loi sur les traducteurs-jurés"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180188/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31936"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Chapitre I Procédure
 Art. 1 Déroulement
 L’admission comme traducteur-juré comprend les phases suivantes :
 a) dépôt de la requête par le candidat;
-b) instruction de la requête par la chancellerie d’Etat, préavis du département de la sécurité et de l’économie (1) et admissibilité de la candidature;
+b) instruction de la requête par la chancellerie d’Etat, préavis du département de la sécurité (3) et admissibilité de la candidature;
 c) paiement d’un émolument;
 d) examen d’aptitude;
 e) admission ou refus de la candidature par le Conseil d’Etat;
@@ -43,9 +43,9 @@ candidat.
 3 La procédure décrite aux alinéas 1 et 2 du présent article s’applique également aux demandes d’assermentation complémentaire.
 Art. 3 Instruction
 1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 de la loi sont remplies, la chancellerie d'Etat soumet la candidature au département de la
-sécurité et de l’économie(1) pour préavis. En cas de non-réalisation des conditions légales et réglementaires, la chancellerie d’Etat déclare la candidature irrecevable et rend une
-décision.
-2 Si le préavis du département de la sécurité et de l’économie (1) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés (ciaprès : la commission).
+sécurité(3) pour préavis. En cas de non-réalisation des conditions légales et réglementaires, la chancellerie d’Etat déclare la candidature irrecevable et rend une décision.
+2 Si le préavis du département de la sécurité (3) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés (ci-après : la
+commission).
 3 La commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et visés à l’article 2 du présent règlement. Si la commission refuse
 d’admettre un candidat à l’examen d’aptitude, la chancellerie d’Etat rend une décision.
 Art. 4 Emolument
@@ -90,9 +90,8 @@ Art. 10 Tarif
 1 Le prix des traductions est calculé sur la base du nombre de lignes dactylographiées de 60 frappes (espaces compris). Les lignes commencées sont groupées pour former des lignes
 entières. Les chiffres et tableaux sont convertis en lignes normalisées. Le texte de la langue d'aboutissement fait foi pour le calcul des lignes. Toutefois, pour les langues
 idéographiques, le décompte des lignes est effectué à partir du français.
-2 Le prix minimum par document est de 85 F.
+2 Le prix minimum par document est de 85 francs.
 3 Le tarif des traductions est fixé par groupe de langues. Le prix du groupe de langues le plus élevé est toujours déterminant pour le calcul. Les fourchettes suivantes sont applicables :
-
 Groupe de langues
 
 Langues indo-européennes
@@ -109,7 +108,7 @@ Prix par ligne
 5,00 F à 8,00 F
 
 Le montant le plus bas de la fourchette correspond au prix minimum conseillé et le montant le plus élevé au prix maximum autorisé.
-4 Lorsqu'une mise en page identique à l'original est demandée, un supplément jusqu’à 20 F par page peut être facturé.
+4 Lorsqu'une mise en page identique à l'original est demandée, un supplément jusqu’à 20 francs par page peut être facturé.
 5 Les traducteurs-jurés peuvent, sur devis écrit uniquement, exiger un supplément de 50 à 100% pour les travaux urgents ou pour ceux qui exigent un travail de nuit ou durant les jours
 fériés.
 6 Les travaux de vérification et de certification conforme de traductions effectuées par des tiers sont, sur devis écrit uniquement, facturés à raison de 50% au moins du tarif applicable.
@@ -117,23 +116,23 @@ fériés.
 du corps du texte, le premier document traduit est facturé conformément au tarif ci-dessus, les autres documents ne peuvent être facturés qu'à la moitié du prix de la première
 traduction.
 8 Lorsque le traducteur-juré est appelé à établir plusieurs exemplaires originaux identiques pour un seul client, le premier document traduit est facturé conformément au tarif ci-dessus,
-les autres documents étant facturés à raison de 20 F par page.
+les autres documents étant facturés à raison de 20 francs par page.
 Art. 11 Validité et renouvellement de l'autorisation
 1 La chancellerie d’Etat statue sur le renouvellement de l’autorisation.
-2 Elle perçoit un émolument de 100 F.
+2 Elle perçoit un émolument de 100 francs.
 Art. 12 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission sont nommés par le Conseil d'Etat.
 2 La commission se compose de 3 membres ayant chacun un suppléant, soit :
 a) 1 représentant de la faculté de traduction et d’interprétation de l’Université de Genève;
-b) 1 représentant du département de la sécurité et de l’économie (1);
+b) 1 représentant du département de la sécurité (3);
 c) 1 représentant de l'Association suisse des traducteurs-jurés.
 3 La chancellerie d’Etat assure le secrétariat de la commission.
 4 La commission a pour tâche d'examiner l'aptitude des candidats à exercer l'activité de traducteur-juré et d'émettre un préavis à l'intention de la chancellerie d'Etat. Elle peut également
 être amenée à donner un préavis sur toute question que la chancellerie d'Etat lui soumet en rapport avec l'autorisation d'exercer l'activité de traducteur-juré et le port de ce titre.
 Art. 13 Rémunération des jurés d’examen
 1 Les experts mandatés par la commission comme jurés d’examen sont rémunérés de la façon suivante :
-a) pour la recherche d’un texte d’examen, à raison de 100 F par texte;
-b) pour la correction d’un examen, à raison de 200 F par copie.
+a) pour la recherche d’un texte d’examen, à raison de 100 francs par texte;
+b) pour la correction d’un examen, à raison de 200 francs par copie.
 2 Cette rémunération s’applique également lorsqu’un membre de la commission est juré d’examen.
 
 Chapitre III Dispositions finales et transitoires
@@ -160,10 +159,13 @@ Entrée en vigueur
 
 15.05.2014
 07.12.2016
+04.09.2018
 
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/b, 3/1, 3/2, 12/2b)
 2. n.t. : 9
+3. n.t. : rectification selon 7C/1, B 2 05 (1/b, 3/1, 3/2, 12/2b)
