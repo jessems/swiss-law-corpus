@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2017-11-22"
-source: "https://www.lexfind.ch/tolv/179659/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -627,19 +627,19 @@ Sous-section 2 Déduction des dons (art. 37 LIPP)
 Art. 22 Justification des dons
 1 Le contribuable qui prétend à la déduction de dons au sens de l’article 37 LIPP doit joindre à sa déclaration d’impôts une liste des dons effectués au cours de la période fiscale avec
 l’indication de leur nature, de leur montant ou de leur valeur et de l’identité de l’institution bénéficiaire.
-2 Le contribuable doit en outre joindre une quittance des dons dont le montant ou la valeur sont égaux ou supérieurs à 300 F.
+2 Le contribuable doit en outre joindre une quittance des dons dont le montant ou la valeur sont égaux ou supérieurs à 300 francs.
 3 La quittance des dons en espèces est libellée comme suit :
-« L’institution ... certifie que M., Mme ... lui a versé la somme de ... F, à titre de versement bénévole. Ce don est acquis à l’institution à titre définitif et ne sera en aucun cas
+« L’institution ... certifie que M., Mme ... lui a versé la somme de ... francs, à titre de versement bénévole. Ce don est acquis à l’institution à titre définitif et ne sera en aucun cas
 restitué au donateur sous quelque forme que ce soit; en particulier, celui-ci ne reçoit aucune contre-prestation de la part de l’institution. »
 4 La quittance des dons sous forme d’autres valeurs patrimoniales est libellée comme suit :
-« L’institution ... certifie que M., Mme ... lui a fait don de ... (préciser la nature), d’une valeur estimée par l’institution à ... F. Ce don est acquis à l’institution à titre définitif et ne sera
-en aucun cas restitué au donateur sous quelque forme que ce soit; en particulier, celui-ci ne reçoit aucune contre-prestation de la part de l’institution. »
-5 La preuve des dons dont le montant ou la valeur sont inférieurs à 300 F, ainsi que celle de l’exonération de l’institution bénéficiaire en raison de ses buts de service public ou d’utilité
-publique, peuvent être exigées du contribuable.
+« L’institution ... certifie que M., Mme ... lui a fait don de ... (préciser la nature), d’une valeur estimée par l’institution à ... francs. Ce don est acquis à l’institution à titre définitif et ne
+sera en aucun cas restitué au donateur sous quelque forme que ce soit; en particulier, celui-ci ne reçoit aucune contre-prestation de la part de l’institution. »
+5 La preuve des dons dont le montant ou la valeur sont inférieurs à 300 francs, ainsi que celle de l’exonération de l’institution bénéficiaire en raison de ses buts de service public ou
+d’utilité publique, peuvent être exigées du contribuable.
 6 S’agissant des dons sous forme d’autres valeurs patrimoniales, l’administration peut demander au contribuable de démontrer la valeur de la libéralité à la déduction de laquelle il
 prétend (valeur vénale).
 7 La cotisation statutaire n’est pas un don.
-8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances.
+8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances et des ressources humaines (13).
 Art. 23 Contribution ecclésiastique
 La contribution ecclésiastique versée à l’Etat pour le compte des Eglises reconnues, au sens de la loi autorisant le Conseil d’Etat à percevoir pour les Eglises reconnues qui lui en font
 la demande, une contribution ecclésiastique, du 7 juillet 1945, est considérée comme un don. La justification du versement peut être exigée du contribuable.
@@ -674,7 +674,7 @@ Commission d'experts
 
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
 a) 4 représentants de l'administration fiscale;
-b) 4 personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le département des finances. (7)
+b) 4 personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le département des finances et des ressources humaines (13).
 
 Chapitre IV Dispositions finales et transitoires
 Art. 26 Clause abrogatoire
@@ -736,9 +736,11 @@ Entrée en vigueur
 
 07.12.2016
 15.11.2017
+04.09.2018
 
 14.12.2016
 22.11.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 20/2
@@ -757,3 +759,4 @@ n.t. : chap. I, 2 (note), 2/1 phr. 1, 3, 4, 5, 6;
 a. : 2°cons.
 11. n.t. : 25/3
 12. n.t. : 25/3
+13. n.t. : rectification selon 7C/1, B 2 05 (22/8, 25/4b)
