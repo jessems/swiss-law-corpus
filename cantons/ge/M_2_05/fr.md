@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/170358/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -150,8 +150,8 @@ e) les contributions éventuelles issues d’action de partenariat avec le secte
 f) les dons et les legs.
 2 Le fonds de promotion agricole peut également être alimenté par les compensations financières visées à l'article 22 de la présente loi.
 Art. 31 Contributions des exploitants et perception
-1 Les contributions visées à l'article 30, alinéa 1, lettre a, sont fixées en fonction de la surface agricole utile et du type de production. Elles s'échelonnent entre 5 et 100 F par hectare.
-Elles sont affectées au financement d'installations destinées à la promotion ou à la commercialisation de produits agricoles et de services en faveur des exploitants.
+1 Les contributions visées à l'article 30, alinéa 1, lettre a, sont fixées en fonction de la surface agricole utile et du type de production. Elles s'échelonnent entre 5 et 100 francs par
+hectare. Elles sont affectées au financement d'installations destinées à la promotion ou à la commercialisation de produits agricoles et de services en faveur des exploitants.
 2 Les contributions relatives aux produits viti-vinicoles sont fixées dans la loi sur la viticulture, du 17 mars 2000.
 3 Ces contributions sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet d'une réclamation auprès du département, dans les 30 jours à compter de
 leur notification.
@@ -174,7 +174,7 @@ Art. 34 Octroi des prestations
 1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton.
 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au
-noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie (4).
+noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l'emploi et de la santé(6).
 Art. 35 Délégation de compétences
 Le canton peut déléguer certaines tâches d’exécution de la présente loi à des organisations professionnelles reconnues.
 
@@ -183,8 +183,8 @@ Art. 36 Mesures
 En cas de non-respect des obligations découlant de la présente loi, le département peut exiger le remboursement total ou partiel des prestations octroyées, ainsi que, de manière
 générale, la suppression de tout avantage prévu par cette dernière.
 Art. 37 Amende administrative
-1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 F à 60 000
-F.
+1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 francs à
+60 000 francs.
 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. Les sanctions sont applicables directement aux sociétés ou entreprises précitées, lorsqu'il
 n'apparaît pas, de prime abord, quelles sont les personnes responsables.
@@ -237,12 +237,14 @@ Entrée en vigueur
 04.10.2013
 15.02.2014
 29.01.2016
+04.09.2018
 
 08.04.2008
 01.01.2011
 01.01.2014
 15.02.2014
 30.03.2016
+04.09.2018
 
 Modifications :
 1. n. : 34/3
@@ -250,3 +252,4 @@ Modifications :
 3. n.t. : 30/1b
 4. n.t. : rectification selon 7C/1, B 2 05 (34/3)
 5. n. : 6A
+6. n.t. : rectification selon 7C/1, B 2 05 (34/3)
