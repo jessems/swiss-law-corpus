@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 lang: "fr"
-version: "2017-06-03"
-source: "https://www.lexfind.ch/tolv/178130/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -79,14 +79,14 @@ développement d’activités mixtes par le Conseil d’Etat,
 du marché.(12)
 Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (15) (ci-après :
-département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département du territoire (17) (ci-après : département) peut délivrer d’emblée
+l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
 directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 a) dans les secteurs de développement déjà fortement bâtis;
 b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 c) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la
-base d’un cahier des charges accepté par le département chargé de l’aménagement.(9)
+base d’un cahier des charges accepté par le département (17).
 4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer les emprises qui doivent être cédées gratuitement au
 domaine public.(9)
 Art. 5 (1) Elaboration et approbation des plans et règlements
@@ -99,7 +99,7 @@ du 29 juin 1957, qui leur est applicable par analogie. (16)
 Art. 5A (16) Réalisation de l’équipement public
 1 Sous réserve de compétences légales, réglementaires ou conventionnelles d’autres entités, la fondation est chargée de la réalisation des équipements publics selon les programmes
 fixés par les plans directeurs et dans les limites de la convention d’objectifs conclue au début de chaque législature entre la fondation et le canton de Genève.
-2 La fondation planifie et réalise les équipements publics en coordination avec le département chargé de l’aménagement et les communes concernées.
+2 La fondation planifie et réalise les équipements publics en coordination avec le département (17) et les communes concernées.
 3 Est réservée l’exécution des équipements publics par des tiers, moyennant convention avec la fondation.
 Art. 6 (16) Taxe d’équipement
 1 La fondation prélève une taxe d’équipement destinée à couvrir les frais de réalisation, de modification ou d’adaptation des équipements et aménagements publics de la zone.
@@ -298,6 +298,10 @@ Entrée en vigueur
 15.05.2014
 03.06.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 2, 4-5, 8/a
 2. n.t. : 14, 16, 17/2
@@ -318,3 +322,4 @@ n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a
 16. n. : 3A, 3B, (d. : 5/2 >> 5/3) 5/2, 5A, 7A, 7B, 10/2, 12/8, 20/4, 20/5, 20/6;
 n.t. : 2/1l, 2/2, 6, 7, 12/3, 12/4b, 12/4c, 17;
 a. : 4/1b 1°
+17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 4/3c, 5A/2)
