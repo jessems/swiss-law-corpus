@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/171400/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ HES-SO).
 2 La HES-SO Genève constitue une haute école au sens de la convention intercantonale sur la Haute école spécialisée de Suisse occidentale, du 26 mai 2011 (ci-après : la convention
 intercantonale).
 3 La HES-SO Genève est un établissement autonome de droit public doté de la personnalité morale placé sous la surveillance du Conseil d’Etat qui l’exerce par l’intermédiaire du
-département de l’instruction publique, de la culture et du sport.
+département de l’instruction publique, de la formation et de la jeunesse(3).
 4 La HES-SO Genève s’organise elle-même, fixe ses priorités et ses modalités d’action et est responsable de sa gestion dans le cadre des orientations, principes et règles stipulés par
-la présente loi, dans le respect des dispositions pertinentes du droit fédéral, de la convention intercantonale, et du cadre normatif fixé par la HES‑SO.
+la présente loi, dans le respect des dispositions pertinentes du droit fédéral, de la convention intercantonale, et du cadre normatif fixé par la HES-SO.
 Art. 2 Missions
 1 La HES-SO Genève est un service public dédié à l’enseignement de niveau tertiaire universitaire axé sur la pratique et qui s’inscrit prioritairement dans le prolongement d’une
 formation professionnelle initiale.
@@ -430,10 +430,13 @@ Entrée en vigueur
 
 17.09.2015
 22.09.2017
+04.09.2018
 
 01.01.2016
 01.05.2018
+04.09.2018
 
 Modifications :
 1. n.t. : 19/1, 19/3
 2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 18/2
+3. n.t. : rectification selon 7C/1, B 2 05 (1/3)
