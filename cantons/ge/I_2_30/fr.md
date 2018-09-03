@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170090/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30909"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ décrète ce qui suit :
 Chapitre I Dispositions générales
 Art. 1 Principe
 1 Toute vente volontaire aux enchères publiques d’objets mobiliers doit être faite par l’intermédiaire d’un huissier judiciaire, agissant en qualité d’officier public.
-2 L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de la sécurité et de l'économie (6) (ci-après : département).
+2 L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de l'emploi et de la santé (7) (ci-après : département).
 Art. 2 Exception
 1 Les corporations de droit public peuvent être autorisées par le département à procéder elles-mêmes aux enchères qui interviennent pour leur propre compte.
 2 Les dispositions de la présente loi visant à garantir la régularité et la liberté des enchères, ainsi que leur caractère public, s’appliquent par analogie.
@@ -156,6 +156,7 @@ Entrée en vigueur
 18.05.2010
 26.09.2010
 15.05.2014
+04.09.2018
 
 25.06.1994
 30.05.2006
@@ -163,6 +164,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (1/2)
@@ -171,3 +173,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n.t. : 20/3
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
