@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 30.12"
 title: "Règlement concernant la promotion de l'égalité entre femmes et hommes et la prévention des violences domestiques"
 lang: "fr"
-version: "2016-05-04"
-source: "https://www.lexfind.ch/tolv/174094/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31301"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ d) les départements, offices et services chargés de la mise en œuvre pratique
 Chapitre II(1) Bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences
 domestiques
 Art. 3 Rattachement
-Le bureau est rattaché au département présidentiel.
+Le bureau est rattaché au département des finances et des ressources humaines (3).
 Art. 4 (1) Mission
 1 Le bureau collabore avec les départements concernés à l'élaboration des dispositions qui réalisent le principe de l'égalité entre femmes et hommes et examine le contenu de la
 législation genevoise sous l'angle de l'égalité.
@@ -88,8 +88,8 @@ e) d'examiner les projets de loi qui lui sont soumis sous l'angle de l'égalité
 f) de préaviser toutes les questions qui lui sont soumises.
 Art. 7 Composition
 La commission se compose :
-a) de 2 représentantes et représentants de l'administration cantonale parmi les structures suivantes : département des finances (office du personnel de l'Etat) et département de
-l'instruction publique, de la culture et du sport;
+a) de 2 représentantes et représentants de l'administration cantonale parmi les structures suivantes : département des finances et des ressources humaines (3) (office du
+personnel de l'Etat) et département de l'instruction publique, de la formation et de la jeunesse(3);
 b) de 3 représentantes et représentants des associations féminines genevoises;
 c) d'une représentante ou d'un représentant de chaque parti siégeant au Grand Conseil, proposés par ces partis;
 d) de 2 représentantes et représentants des organisations professionnelles faîtières du canton, proposés par l'Union des associations patronales genevoises et la Communauté
@@ -140,10 +140,13 @@ Entrée en vigueur
 01.09.2015
 
 27.04.2016
+04.09.2018
 
 04.05.2016
+04.09.2018
 
 Modifications :
 1. n. : 3°cons., 4°cons.;
 n.t. : intitulé du règlement, 1/1, 1/3, 2, chap. II, 4, 9/1
 2. n. : 1/4, 7/g
+3. n.t. : rectification selon 7C/1, B 2 05 (3, 7/a)
