@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2017-11-29"
-source: "https://www.lexfind.ch/tolv/179990/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ duquel elles sont placées. Cette liste est régulièrement mise à jour et rend
 a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013 (9);
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le règlement sur les commissions officielles, du 10 mars 2010.
 3 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise effective ou qui sont chargées de remplir des tâches de droit public
-cantonal ou communal en vertu de l’article 3, alinéa 2, de la loi font l’objet d’une liste établie et publiée chaque année par le département des finances, au plus tard simultanément au
-dépôt du budget annuel. (15)
+cantonal ou communal en vertu de l’article 3, alinéa 2, de la loi font l’objet d’une liste établie et publiée chaque année par le département des finances et des ressources humaines (18),
+au plus tard simultanément au dépôt du budget annuel.(15)
 
 Chapitre II Information du public et accès aux documents
 Art. 4 Information active (art. 18 de la loi)
@@ -173,7 +173,7 @@ b) de l’article 23A, alinéa 5, du règlement d’application de la loi géné
 médicaux, du 24 février 1999;
 c) des directives approuvées par la commission de gouvernance des systèmes d’information et de communication;
 d) des règles et mesures de sécurité édictées par les maîtres de fichiers, les responsables départementaux de la sécurité de l’information et la direction générale des systèmes
-d’information, sur la base des compétences définies par les règlements visés aux lettres a et b;
+d’information et du numérique(18), sur la base des compétences définies par les règlements visés aux lettres a et b;
 e) des prescriptions réglementaires et des directives en matière d’archivage.
 Accès aux systèmes d'information
 
@@ -195,8 +195,8 @@ b) doit être considérée comme intervenant « au sein » d’une même institu
 services généraux, office, service, direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration cantonale, du
 11 décembre 2013(9);
 c) doit être considérée comme émanant d’une « autre institution publique soumise à la loi » la requête formée par une personne ou un organe non membre de la même unité
-organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
 
+organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
 règlement.
 2 La démonstration du respect des conditions posées à l’article 39, alinéa 1, lettres a et b, peut s’effectuer de manière simplifiée en indiquant cumulativement :
 a) le contexte légal ou réglementaire dans lequel s’inscrit la mission de l’institution requérante, y compris l’existence d’éventuelles règles spéciales ou la mention de leur défaut;
@@ -220,12 +220,12 @@ c) l’existence de procédures civiles, pénales ou administratives pendantes o
 Art. 16 Vidéosurveillance (art. 42 de la loi)
 Planification
 
-1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité et de l’économie (7), planifie la
+1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité (18), planifie la
 vidéosurveillance sur le domaine public du canton.
 Commission consultative de sécurité municipale
 
-2 Le département de la sécurité et de l’économie (7) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police municipale,
-les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
+2 Le département de la sécurité (18) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police municipale, les contrôleurs
+municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
 Interconnexion entre systèmes de vidéosurveillance
 
 3 Toute institution publique exploitant un système de vidéosurveillance sur le domaine public peut autoriser une autre institution publique disposant d'ores et déjà d'un système de
@@ -245,7 +245,7 @@ d) le cercle et le statut des personnes autorisées à visionner les images.
 Etablissements scolaires
 
 7 Une institution publique exploitant un système de vidéosurveillance ne peut filmer un établissement scolaire ou ses abords immédiats durant les heures des activités scolaires et
-parascolaires, sauf autorisation expresse contraire du département de l'instruction publique, de la culture et du sport.(2)
+parascolaires, sauf autorisation expresse contraire du département de l'instruction publique, de la formation et de la jeunesse(18).
 Surveillance du trafic routier
 
 8 Les caméras affectées à la vidéosurveillance du trafic routier peuvent enregistrer les images en continu, aux fins d’analyses et d’études du trafic. Elles constituent un système de
@@ -300,8 +300,8 @@ l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de cel
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
-Art. 19 Annonces liées à des fichiers (art. 51 de la loi)
 
+Art. 19 Annonces liées à des fichiers (art. 51 de la loi)
 En général
 
 1 L’extraction d’un fichier de données pour un usage unique ou temporaire ne donne pas lieu à obligation d’annonce, pour autant que par ailleurs les conditions d’exploitation de cette
@@ -333,10 +333,11 @@ protection des données, et portant un intérêt aux nouvelles technologies.
 2 Le responsable LIPAD est chargé d’exercer les compétences visées aux articles 39, alinéas 2 et 5, 42, alinéa 3, 44, alinéas 1 et 2, 49 et 51 de la loi. Il a en outre la tâche de défendre
 la position de l’institution devant les autorités judiciaires dans le cadre de recours intentés en matière de protection des données et de transparence.
 3 Le responsable LIPAD collabore dans toute la mesure utile avec la direction et les organes de l’unité administrative concernée, ainsi qu’avec les responsables départementaux de la
-sécurité de l’information et la direction générale des systèmes d’information. (15)
+sécurité de l’information et la direction générale des systèmes d’information et du numérique (18).
 4 Il est institué un groupe interdépartemental constitué des responsables LIPAD visés à l’alinéa 1, qui coordonne l’application de la loi au sein des départements et échange
 régulièrement sur les pratiques en matière de transparence et de protection des données.
-5 Un membre de la direction générale des systèmes d'information est invité aux séances du groupe interdépartemental, mais s'abstient lors de prises de décision. (15)
+5 Un membre de la direction générale des systèmes d'information et du numérique (18) est invité aux séances du groupe interdépartemental, mais s'abstient lors de prises de
+décision.(15)
 Art. 22 Mesures de substitution (art. 50, al. 3, de la loi)
 Le délai de mise en demeure après lequel le Conseil d’Etat, après préavis du préposé cantonal, peut prescrire des mesures de substitution est adapté à l’ampleur des lacunes à
 combler, à la taille de l’institution concernée et à la complexité du processus décisionnel interne nécessaire à la prise de prescriptions autonomes appropriées; il n’excède en principe
@@ -396,19 +397,19 @@ Art. 24 Emoluments
 Remise de copies de documents (art. 28, al. 7, de la loi)
 
 1 La remise d’une copie d'un document dont l'accès a été octroyé intervient contre le paiement d'un émolument qui est calculé de la manière suivante :
-a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
+a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 francs, puis 1 franc
 supplémentaire par page à partir de la 21e page;
-b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
+b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 francs par demiheure supplémentaire;
+
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
-
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
 Accès aux données personnelles concernant le requérant (art. 44 de la loi)
 
 2 La communication de données personnelles à la personne concernée est gratuite, sauf lorsque la requête implique un traitement informatique, des recherches ou des opérations dont
-le temps excède la demi-heure. Dans ce cas, l’émolument est calculé en fonction de la durée des opérations à effectuer, à raison de 50 F par demi-heure supplémentaire. Lorsque le
-travail nécessaire apparaît disproportionné, l’émolument est exigible d’avance. A défaut de son versement préalable, le travail n’est pas effectué.
+le temps excède la demi-heure. Dans ce cas, l’émolument est calculé en fonction de la durée des opérations à effectuer, à raison de 50 francs par demi-heure supplémentaire. Lorsque
+le travail nécessaire apparaît disproportionné, l’émolument est exigible d’avance. A défaut de son versement préalable, le travail n’est pas effectué.
 Communication de données (art. 39 de la loi)
 
 3 La communication de données effectuée en application de l’article 39 de la loi intervient :
@@ -492,6 +493,10 @@ données personnelles
 01.03.2017
 29.11.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
 2. n.t. : 16/5, 16/7, 16/11
@@ -513,3 +518,4 @@ a. : 9°cons., 3/3, 3/4 ( d. : 3/5 >> 3/3)
 16. a. : 9°cons.
 17. n.t. : 22A/2, 22A/6, 22A/8, 22A/10, 22A/11;
 a. : 22A/11 ( d. : 22A/12 >> 22A/11)
+18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 13/2d, 16/1, 16/2, 16/7, 21/3, 21/5)
