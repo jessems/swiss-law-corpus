@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174018/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -40,8 +40,7 @@ prix pour une large part du hasard ou de circonstances inconnues du participant;
 c) l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l’acquisition, la nature ou la valeur du prix promis en échange
 d’un versement ou lors de la conclusion d’un contrat dépendent pour une large part du hasard.
 Art. 2 (13) Requête
-1 L'autorisation doit être demandée par écrit au département de la sécurité et de l'économie (16), soit pour lui le service de police du commerce et de lutte contre le travail au noir (18)
-(ci-après : service).
+1 L'autorisation doit être demandée par écrit au département de l'emploi et de la santé (19), soit pour lui le service de police du commerce et de lutte contre le travail au noir (18) (ciaprès : service).
 2 Le service peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des lots et
 l'expertise de ceux-ci aux frais des organisateurs.
 Art. 3 (13) Exigence de l’autorisation cantonale
@@ -50,8 +49,8 @@ Art. 4 Opérations pouvant être autorisées
 Peuvent seules être autorisées, à l’exclusion de toutes opérations à caractère commercial ou professionnel :
 a) les loteries (tombolas) organisées par des groupements régulièrement constitués, à l’occasion d’une réunion récréative, lorsque l’émission et le tirage des billets, ainsi que la
 délivrance des lots sont en corrélation directe avec la réunion récréative (art. 2 de la loi fédérale). Dans ces cas, la vente des billets peut intervenir exceptionnellement 4
-semaines au plus tôt avant le tirage pour autant que le montant de l’émission s’élève à 40 000 F. Il ne peut être délivré, ni directement, ni indirectement, plus de 3 autorisations
-par année au même groupement;(5)
+semaines au plus tôt avant le tirage pour autant que le montant de l’émission s’élève à 40 000 francs. Il ne peut être délivré, ni directement, ni indirectement, plus de 3
+autorisations par année au même groupement;(5)
 b) les loteries visant un but d’utilité publique ou de bienfaisance (art. 5 et suivants de la loi fédérale).
 Art. 5 Lots
 1 Les lots en espèces sont interdits. Toutefois, ils peuvent être exceptionnellement autorisés lorsque la vente des billets n’est pas limitée au territoire genevois.
@@ -86,8 +85,8 @@ admissibles que les enveloppes vides, non transparentes, d'un format et d'une co
 3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du service, la date de la manifestation et le prix. (13)
 4 L’offre ou la vente d’enveloppes ouvertes ou mal fermées est interdite.
 Art. 12(12) Emolument
-1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec un minimum de 100 F.
-2 Un émolument de 50 F est demandé lors du contrôle par le service des enveloppes destinées à l'organisation de tombolas américaines ou d'attractions nécessitant l'emploi
+1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec un minimum de 100 francs.
+2 Un émolument de 50 francs est demandé lors du contrôle par le service des enveloppes destinées à l'organisation de tombolas américaines ou d'attractions nécessitant l'emploi
 d'enveloppes, au sens de l'article 11, alinéa 2, du présent règlement.(13)
 Art. 13 Tirage, publication
 1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le service et avec le concours d'un fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport
@@ -95,7 +94,7 @@ toutes les opérations du tirage.(13)
 2 Le résultat de ce dernier doit être publié dans la Feuille d’avis officielle, dans un délai maximum de 15 jours.
 
 3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l’oeuvre à laquelle est destinée la loterie, s’ils ne sont pas réclamés dans un délai de 6 mois.
-4 Un émolument de 25 F à 50 F par heure ou fraction d’heure est perçu lorsque le tirage est effectué après 24 heures. (6)
+4 Un émolument de 25 francs à 50 francs par heure ou fraction d’heure est perçu lorsque le tirage est effectué après 24 heures. (6)
 Art. 14(13) Comptes
 Le ou les organisateurs responsables doivent adresser au service un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
 
@@ -111,7 +110,7 @@ b) les associations au sens des articles 60 à 79 du code civil constituées dep
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l’agglomération où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
 5° seules peuvent être utilisées les séries de cartons fournies par le service. (13)
-6° le prix maximum des cartons est fixé à 2 F. Toutefois 5 séries à 5 F peuvent être autorisées par loto.
+6° le prix maximum des cartons est fixé à 2 francs. Toutefois 5 séries à 5 francs peuvent être autorisées par loto.
 2 Aucune autorisation ne peut être délivrée aux sociétés d’épargne, de contemporains, aux amicales, « cagnottes » ou autres groupements analogues.
 
 Chapitre III(4) Opérations interdites
@@ -137,7 +136,7 @@ Art. 20(13) Retrait de l’autorisation
 L'autorisation peut être retirée par le service si le titulaire se rend coupable de violations réitérées des prescriptions fédérales et cantonales sur le commerce des valeurs à lots. Elle
 devient caduque et doit être retirée dès le moment où il cesse de remplir les conditions fixées à l'article 19 du présent règlement.
 Art. 21 Surveillance des emprunts à prime (12)
-Le département des finances (10) est chargé, dans les limites fixées par la loi fédérale (art. 17 à 27), de la surveillance des emprunts à primes.
+Le département des finances et des ressources humaines (19) est chargé, dans les limites fixées par la loi fédérale (art. 17 à 27), de la surveillance des emprunts à primes.
 
 Chapitre V(4) Paris professionnels
 Art. 22 Interdiction(12)
@@ -237,12 +236,14 @@ du droit des pauvres
 15.05.2014
 28.10.2015
 01.01.2017
+04.09.2018
 
 18.05.2010
 01.01.2011
 15.05.2014
 01.01.2016
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : chap. V
@@ -268,3 +269,4 @@ n.t. : intitulé du règlement, 2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b 5°, 
 16. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 17. n.t. : 15/1a
 18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 21)
