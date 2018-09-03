@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/178293/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ Art. 3 Rapport de surface
 alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n’est donc pas applicable.
 2 L’octroi d’une autorisation de construire portant sur un bâtiment nouveau projeté à l’intérieur du périmètre à protéger peut être subordonné à l’accord du propriétaire que la partie de sa
 parcelle bordant le lac fasse l’objet d’aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d’enrochements ou de murs dont le maintien dans leur
-état actuel ne se justifie pas et dont la suppression ou la modification n’entraîne pas un coût disproportionné. Le département de l’aménagement, du logement et de l’énergie(10) (ciaprès : département) peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une autorisation portant sur une
-construction de peu d’importance.
+état actuel ne se justifie pas et dont la suppression ou la modification n’entraîne pas un coût disproportionné. Le département du territoire (15) (ci-après : département) peut, toutefois,
+renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une autorisation portant sur une construction de peu d’importance.
 Art. 4 Plans de site
 Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus particulièrement à l’intérieur des secteurs figurant à cet effet sur les plans visés à l’article 2, des plans de site au
 sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
@@ -77,11 +77,10 @@ Les dispositions de l’article 15 de la loi sur les eaux, du 5 juillet 1961, so
 Art. 6 Constructions lacustres
 1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac.
 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport avec l’utilisation du lac ou des ouvrages de protection contre l’érosion.
-3 En outre, dans les secteurs de port et de baignade accessibles au public, le département peut autoriser des constructions lacustres, telles que murs, remblais, digues et installations,
-pour autant qu’elles soient nécessaires aux aménagements prévus par les plans annexés à la présente loi.(13)
-4 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 21 juin 1991, sont réservées. A ce titre, le département de l’environnement, des
-transports et de l’agriculture, assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à
-celle des lieux propices au frai.(13)
+3 En outre, dans les secteurs de port et de baignade accessibles au public, le département (15) peut autoriser des constructions lacustres, telles que murs, remblais, digues et
+installations, pour autant qu’elles soient nécessaires aux aménagements prévus par les plans annexés à la présente loi.(13)
+4 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 21 juin 1991, sont réservées. A ce titre, le département, assisté de la commission
+consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux propices au frai.(13)
 Art. 7 Normes de construction
 1 Les constructions situées en 5 e zone ne peuvent en principe comporter que deux niveaux avec toiture plate ou un niveau avec toiture habitable. Le nombre de niveaux est déterminé
 sur la façade côté lac.
@@ -93,9 +92,9 @@ Art. 9 Aménagements extérieurs
 La hauteur des remblayages, terrasses, talus et murs est limitée à un mètre au-dessus du terrain naturel. Ces aménagements sont admis pour autant qu’ils ne portent pas atteinte à la
 végétation arborée.
 Art. 10 Clôtures
-
 1 Le long des voies publiques, les clôtures ne doivent pas dépasser une hauteur de :
 a) 1,50 m pour les murs, palissades à partir du niveau du terrain naturel;
+
 b) 2 m pour les haies.
 2 Afin de ménager les vues, les clôtures visées à l’alinéa 1, lettre a, doivent être discontinues.
 Art. 11(12) Frondaisons
@@ -166,8 +165,10 @@ Entrée en vigueur
 19.11.2016
 
 22.09.2017
+04.09.2018
 
 18.11.2017
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (2/1, 3/2, 6/3)
@@ -185,3 +186,4 @@ Modifications :
 13. n. : 2A, (d. : 6/3 >> 6/4) 6/3;
 n.t. : 2, 5, 6/4
 14. n.t. : 13
+15. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/4)
