@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2017-05-03"
-source: "https://www.lexfind.ch/tolv/171222/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ arrête :
 Chapitre I(8) Commission consultative de l'école inclusive
 Art. 1 (8) Mission
 1 La commission consultative de l'école inclusive (ci-après : la commission) a pour mission de se positionner sur le système inclusif mis en œuvre au sein du département de
-l'instruction publique, de la culture et du sport (ci-après : département).
+l'instruction publique, de la formation et de la jeunesse(11) (ci‑après : département).
 2 Dans ce cadre, la commission est chargée :
 a) de fournir des préavis au département en matière d'école inclusive;
 b) d'étudier ou de proposer au département toute mesure de nature à favoriser l'école inclusive;
@@ -137,8 +137,8 @@ Art. 10(10) Mission
 1 Le service de la recherche en éducation contribue au pilotage et au suivi du système genevois d'enseignement et de formation.
 2 Dans ce cadre, le service de la recherche en éducation a pour mission :
 a) de produire un ensemble d'indicateurs du système genevois d'enseignement et de formation;
-b) de produire et de publier des statistiques sur le système éducatif genevois. A cet effet, il exploite des bases de données du département de l'instruction publique, de la culture
-et du sport et du département des finances;
+b) de produire et de publier des statistiques sur le système éducatif genevois. A cet effet, il exploite des bases de données du département et du département des finances et des
+ressources humaines(11);
 c) d'élaborer chaque année les prévisions des effectifs scolaires et d'évaluer les besoins en personnel enseignant pour les degrés d'enseignement;
 d) de contribuer à l'élaboration des statistiques des ressources humaines et financières du département;
 e) de mener des projets de recherches et de procéder aux évaluations visant à approfondir la connaissance de problématiques en lien direct avec le système genevois
@@ -227,6 +227,10 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 28.12.2016
 03.05.2017
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1c)
@@ -241,3 +245,4 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 9. n. : 3/7
 10. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-13 >> 8-16) 5, 6, 7;
 n.t. : 1°cons., section 1 du chap. III, 8, 9/1 phr. 1, 9/3, 15
+11. n.t. : rectification selon 7C/1, B 2 05 (1/1, 10/2b)
