@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/173341/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -49,9 +49,9 @@ Art. 6 Sécurité routière et signalisation
 1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de
 signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation.
 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application.
-3 La commune peut solliciter un préavis du département de la sécurité et de l’économie (12) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une
-confusion avec la signalisation.
-4 Dans tous les cas, la commune notifie sa décision au département de la sécurité et de l’économie (12), qui a qualité pour recourir.
+3 La commune peut solliciter un préavis du département de la sécurité (14) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la
+signalisation.
+4 Dans tous les cas, la commune notifie sa décision au département de la sécurité (14), qui a qualité pour recourir.
 Art. 7 Protection du patrimoine et des sites
 1 L’office du patrimoine et des sites doit être consulté préalablement par l’autorité de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants : (13)
 a) immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les
@@ -59,8 +59,7 @@ immeubles situés dans les périmètres des plans de sites au sens des articles 
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, ainsi que dans la zone agricole et la zone des bois et forêts au sens des articles 20 et 23 de ladite loi;
 c) immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-2 Si malgré un préavis défavorable, la commune approuve la demande d’autorisation, elle notifie sa décision au département de l’aménagement, du logement et de l’énergie (12), qui a
-qualité pour recourir.
+2 Si malgré un préavis défavorable, la commune approuve la demande d’autorisation, elle notifie sa décision au département du territoire (14), qui a qualité pour recourir.
 3 Demeurent réservées les prescriptions particulières en matière de procédés de réclame figurant dans les plans de site et leurs règlements ou dans les règlements spéciaux édictés en
 application de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 Art. 8 Procédés interdits du fait de l’emplacement ou du support utilisé
@@ -86,19 +85,19 @@ Art. 13 Caducité
 L’autorisation est caduque après six mois à compter de la délivrance si le requérant n’a pas installé le procédé de réclame autorisé.
 Art. 14 Emoluments
 1 Les autorisations sont délivrées contre paiement d’un émolument administratif.
-2 Le montant de l’émolument administratif varie de 10 F à 500 F, en fonction de la complexité et de la durée d’examen du dossier.
+2 Le montant de l’émolument administratif varie de 10 francs à 500 francs, en fonction de la complexité et de la durée d’examen du dossier.
 3 La limite maximale fixée à l’alinéa 2 est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la présente loi selon l’indice genevois des prix à la
 consommation.
 Art. 15 Taxes et redevances
 1 Les autorisations concernant les procédés de réclame situés, diffusés ou faisant saillie sur le domaine public, ne sont délivrées que contre paiement d’une taxe fixe ou d’une
 redevance annuelle.
 2 Les saillies sur le domaine public sont comptées à partir de la limite de propriété. Le mur de l’immeuble, sis à front de la voie publique, est présumé limite de propriété.
-
 3 Les taxes fixes sont perçues pour les procédés de réclame provisoires ou temporaires. Elles ne sont perçues qu’une fois lors de la délivrance de l’autorisation.
+
 4 Les redevances annuelles sont dues chaque année pendant toute la durée du procédé de réclame. Elles se fractionnent par trimestre de l’année civile pour la première année. Pour
 les années suivantes, elles restent dues pour l’année entière, même si le procédé de réclame n’a existé qu’une partie de l’année.
-5 Le montant des taxes fixes et des redevances annuelles varie entre 10 F et 500 F le m 2 . Les procédés de réclame sonores, olfactifs ou autres, font l’objet de taxes fixes ou de
-redevances annuelles d’un montant déterminé variant entre 100 F et 1000 F.
+5 Le montant des taxes fixes et des redevances annuelles varie entre 10 francs et 500 francs le m 2 . Les procédés de réclame sonores, olfactifs ou autres, font l’objet de taxes fixes ou
+de redevances annuelles d’un montant déterminé variant entre 100 francs et 1000 francs.
 6 Après une mise en demeure, le défaut de paiement de la redevance annuelle ou de la taxe fixe entraîne de plein droit la caducité de l’autorisation.
 7 La limite maximale fixée à l’alinéa 5 est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la présente loi selon l’indice genevois des prix à la
 consommation.
@@ -178,8 +177,8 @@ c) la suppression du procédé de réclame.
 2 Le Conseil d’Etat peut ordonner aux communes qu’elles prennent ces mesures administratives.
 Art. 29 Procédure
 1 La commune notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’il n’y ait urgence.
-
 2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
+
 compétence au sens de la présente loi, sur son domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire.(2)
 Art. 30 Travaux d’office
 1 Si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti par lettre
@@ -196,14 +195,15 @@ Art. 32(2) Dispositions pénales
 a) à la présente loi;
 b) aux règlements édictés en vertu de la présente loi;
 c) aux ordres ou autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
-2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 F.
+2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 francs.
 Art. 32A(9) Infractions commises par une entreprise
 1 Lorsqu’une infraction à la présente loi a été commise au sein d’une entreprise dans l’exercice de ses activités conformes à ses buts, les sanctions prévues à l’article 32 sont
 applicables aux personnes qui ont agi ou auraient dû agir en son nom.
 2 Une infraction à la présente loi qui a été commise au sein d’une entreprise dans l’exercice de ses activités conformes à ses buts est imputée à cette entreprise, si, en raison du
-manque d’organisation de celle-ci, cette infraction ne peut être imputée à aucune personne physique déterminée. Dans ce cas, l’entreprise est punie d’une amende de 60 000 F au plus.
+manque d’organisation de celle-ci, cette infraction ne peut être imputée à aucune personne physique déterminée. Dans ce cas, l’entreprise est punie d’une amende de 60 000 francs au
+plus.
 3 Indépendamment de la punissabilité des personnes physiques, l’entreprise en infraction est punissable s’il doit lui être reproché de ne pas avoir pris toutes les mesures d’organisation
-raisonnables et nécessaires pour empêcher une telle infraction. Dans ce cas, l’entreprise est punie d’une amende de 60 000 F au plus.
+raisonnables et nécessaires pour empêcher une telle infraction. Dans ce cas, l’entreprise est punie d’une amende de 60 000 francs au plus.
 4 L’autorité fixe l’amende en particulier d’après la gravité de l’infraction, du manque d’organisation et du dommage causé, et d’après la capacité économique de l’entreprise.
 5 Sont des entreprises au sens du présent article :
 a) les personnes morales de droit privé, y compris les sociétés d’économie mixte dont l’Etat est l’actionnaire majoritaire ou minoritaire;
@@ -287,6 +287,7 @@ Entrée en vigueur
 25.01.2013
 15.05.2014
 22.09.2017
+04.09.2018
 
 12.10.2007
 01.01.2009
@@ -299,6 +300,7 @@ Entrée en vigueur
 23.03.2013
 15.05.2014
 18.11.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
@@ -315,3 +317,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 11. n. : 3/2g
 12. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
 13. n.t. : 7/1 phr. 1
+14. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2)
