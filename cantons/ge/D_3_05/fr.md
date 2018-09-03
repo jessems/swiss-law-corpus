@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/170884/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -139,7 +139,7 @@ Valeur d’acquisition
 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi
 déterminante pour fixer la durée de possession.
 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des
-finances (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
+finances et des ressources humaines(248) (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant
 l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant
 l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231)
@@ -1128,8 +1128,8 @@ des actes inscrits.
 Art. 252 Retard
 Tout retard donne lieu à une amende de 10 F, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
 Art. 253 Obligation de communiquer
-1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur du registre foncier ne peuvent refuser de
-communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires.
+1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur de l'office du registre foncier (248) ne peuvent refuser
+de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires.
 Dispositions à cause de mort
 
 2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de mort, du vivant des testateurs.
@@ -1194,7 +1194,7 @@ dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département de la sécurité et de l’économie (243) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité (248) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1758,7 +1758,8 @@ Titre III(159)
 
 Titre IV(237) Impôt sur les chiens
 Art. 391 (237) Autorité de taxation et de perception
-L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances, soit pour lui l'administration fiscale cantonale.
+L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances et des ressources humaines (248), soit pour lui
+l'administration fiscale cantonale.
 Art. 392 (237) Principes
 1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans le canton, est soumis à un impôt annuel.
 2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention ait duré au moins un trimestre durant l'année.
@@ -1774,8 +1775,8 @@ b) 70 F pour le deuxième chien;
 c) 100 F pour le troisième chien et les suivants.
 Art. 394 (237) Exonérations
 1 Sont exonérés de l'impôt :
-a) les détenteurs de chiens d'assistance aux handicapés;
 
+a) les détenteurs de chiens d'assistance aux handicapés;
 b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour but l'accueil de chiens momentanément sans détenteur en vue de
 leur placement;
 c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de police, de douanes, de garde des frontières, de garde de l'environnement et de sauvetage.
@@ -1783,8 +1784,8 @@ c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de
 accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007.
 3 Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service de la consommation et des affaires vétérinaires.
 Art. 395 (237) Collaboration entre autorités
-1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances les données nécessaires à la taxation et à la perception de
-l'impôt.
+1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances et des ressources humaines (248) les données nécessaires
+à la taxation et à la perception de l'impôt.
 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 Art. 396 (237) Autres dispositions applicables
@@ -1802,7 +1803,7 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404 (166) Perception
-L’impôt est perçu par le département de l’environnement, des transports et de l’agriculture (243) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département des infrastructures (248) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 Art. 405 (166) Montant
 Le montant de l’impôt est de 10 F.
 Art. 406 (166) Dégrèvement
@@ -2117,7 +2118,8 @@ Art. 455 (167) Principe
 contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 F de la somme assurée par elles l’année précédente.
 2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
 Art. 456 (167) Obligation des compagnies d’assurance
-Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances (184), le montant de la somme assurée l’année précédente.
+Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances et des ressources humaines (248), le montant de la somme assurée
+l’année précédente.
 Art. 457 (81) Répartition
 Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusqu’à concurrence de 2% du montant perçu chaque année, est réparti comme suit :
 a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nombre des sapeurs;
@@ -2835,6 +2837,7 @@ n.t. : 303/2, 314/2, 314/3, 315/1, 318B;
 a. : 312, 313/3, 313/4, 314/4
 246. n. : (d. : 295A/4 >> 295A/5) 295A/4
 247. n.t. : 421
+248. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456)
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
@@ -2846,3 +2849,4 @@ a. : 312, 313/3, 313/4, 314/4
 
 23.09.2016 19.11.2016
 13.10.2016 01.07.2017
+04.09.2018 04.09.2018
