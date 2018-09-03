@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 11"
 title: "Loi relative à la préparation de l'estimation des immeubles"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/178365/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31698"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Chapitre I Dispositions générales
 Art. 1 But et champ d'application
 1 La présente loi a pour but de préparer l'estimation des immeubles selon les principes prévus par la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes,
 du 14 décembre 1990.
-2 A cette fin, le département des finances (ci-après : département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les données nécessaires à leur
-estimation.
+2 A cette fin, le département des finances et des ressources humaines (1) (ci-après : département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les
+données nécessaires à leur estimation.
 3 La collecte de données visée à l'alinéa 2 concerne :
 a) les immeubles non locatifs – dits estimés – au sens de l'article 52, alinéa 2, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;
 b) les immeubles agricoles au sens de l'article 50, lettre c, de cette même loi.
@@ -40,8 +40,8 @@ tous autres renseignements pertinents pour l'évaluation.
 2 Le département peut procéder ou faire procéder par des experts à une visite des immeubles moyennant la prise d'un rendez-vous préalable, afin de collecter les données
 manquantes ou celles que le questionnaire ne peut valablement appréhender pour les immeubles agricoles ou ceux présentant des caractéristiques atypiques.
 Art. 3 Sanctions administratives – Violation de l'obligation de collaborer
-Celui qui, malgré sommation, aura manqué intentionnellement ou par négligence aux obligations qui lui incombaient en vertu de l'article 2 sera puni d'une amende de 1 000 F au plus;
-dans les cas graves ou en cas de récidive, l'amende sera de 10 000 F au plus.
+Celui qui, malgré sommation, aura manqué intentionnellement ou par négligence aux obligations qui lui incombaient en vertu de l'article 2 sera puni d'une amende de 1 000 francs au
+plus; dans les cas graves ou en cas de récidive, l'amende sera de 10 000 francs au plus.
 Art. 4 Procédures de réclamation et de recours
 Les dispositions des titres IV et V de la 2 e partie de la loi de procédure fiscale, du 4 octobre 2001, s'appliquent par analogie à la contestation des amendes prévues à l'article 3 de la
 présente loi.
@@ -70,10 +70,17 @@ D 3 11
 
 L relative à la préparation de l’estimation des immeubles
 
-Modification : néant
-
 Date d'adoption
-14.03.2014
 
 Entrée en vigueur
+
+14.03.2014
+
 01.06.2014
+
+04.09.2018
+
+04.09.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/2)
