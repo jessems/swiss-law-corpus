@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2018-01-27"
-source: "https://www.lexfind.ch/tolv/178399/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ se fonde l’autorité fédérale pour approuver les tarifs des primes.
 
 Section 3 Assureurs
 Art. 8 Obligation d’information
-1 Les assureurs adressent au service de l’assurance-maladie copie de leur reconnaissance par l’office fédéral des assurances sociales et de leur autorisation de pratiquer, ainsi qu’un
+1 Les assureurs adressent au service de l’assurance-maladie copie de leur reconnaissance par l’Office fédéral des assurances sociales et de leur autorisation de pratiquer, ainsi qu’un
 exemplaire de leurs statuts et règlements rédigés en français.
 2 Par convention, les assureurs peuvent être chargés par l’Etat de missions particulières.
 
@@ -241,41 +241,41 @@ b) les assurés ayant atteint leur majorité avant le 1 er janvier de l'année c
 Art. 21(32) Limites de revenu
 1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les montants suivants :
 a) Groupe A :
-1° assuré seul, sans charge légale : 18 000 F,
-2° couple, sans charge légale : 29 000 F;
+1° assuré seul, sans charge légale : 18 000 francs,
+2° couple, sans charge légale : 29 000 francs;
 b) Groupe B :
-1° assuré seul, sans charge légale : 29 000 F,
-2° couple, sans charge légale : 47 000 F;
+1° assuré seul, sans charge légale : 29 000 francs,
+2° couple, sans charge légale : 47 000 francs;
 c) Groupe C :
-1° assuré seul, sans charge légale : 38 000 F,
-2° couple, sans charge légale : 61 000 F.
-2 Ces limites sont majorées de 6 000 F par charge légale.
+1° assuré seul, sans charge légale : 38 000 francs,
+2° couple, sans charge légale : 61 000 francs.
+2 Ces limites sont majorées de 6 000 francs par charge légale.
 3 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005.
 4 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple.
 5 Des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 si le revenu
 déterminant ne dépasse pas les montants figurant à l’alinéa 7.
 6 Des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés aux assurés n’ayant pas droit aux subsides en application de
 l’alinéa 1 si le revenu déterminant ne dépasse pas les montants figurant à l’alinéa 7. Dans ce cas, le revenu déterminant est composé du revenu déterminant des parents, additionné à
-celui du jeune adulte. Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 F.
+celui du jeune adulte. Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 francs.
 7 Les montants à ne pas dépasser sont les suivants :
 a) Groupe D1 :
-assuré seul ou couple, avec une charge légale : 72 000 F;
+assuré seul ou couple, avec une charge légale : 72 000 francs;
 b) Groupe D2 :
-assuré seul ou couple, avec une charge légale : 77 000 F;
+assuré seul ou couple, avec une charge légale : 77 000 francs;
 c) Groupe D3 :
-assuré seul ou couple, avec une charge légale : 82 000 F.
-8 Ces limites sont majorées de 6 000 F par charge légale supplémentaire.
+assuré seul ou couple, avec une charge légale : 82 000 francs.
+8 Ces limites sont majorées de 6 000 francs par charge légale supplémentaire.
 
 Art. 22(32) Montant des subsides
 1 Le montant des subsides est de :
-– Groupe A : 90 F par mois;
-– Groupe B : 70 F par mois;
-– Groupe C : 30 F par mois.
+– Groupe A : 90 francs par mois;
+– Groupe B : 70 francs par mois;
+– Groupe C : 30 francs par mois.
 2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
-– Groupes A, B, C ou D1 : il couvre le montant de la prime mensuelle, mais s’élève au maximum à : 100 F par mois;
-– Groupe D2 : 75 F par mois;
-– Groupe D3 : il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, arrondie au franc supérieur, mais s’élève au minimum à 50 F
-par mois.
+– Groupes A, B, C ou D1 : il couvre le montant de la prime mensuelle, mais s’élève au maximum à : 100 francs par mois;
+– Groupe D2 : 75 francs par mois;
+– Groupe D3 : il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, arrondie au franc supérieur, mais s’élève au minimum à
+50 francs par mois.
 3 Pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
 Département fédéral de l’intérieur, arrondie au franc supérieur.
 4 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
@@ -329,9 +329,10 @@ Art. 25 Nouveaux contribuables
 source est applicable.
 Etudiants
 
-2 Sous réserve de l'article 27, lettre c, de la présente loi, les étudiants titulaires d'une autorisation de séjour, délivrée dans le but d'une formation, immatriculés à l'université de Genève
-ou inscrits dans une école publique postobligatoire du canton, titulaires d'une bourse d'études ou pouvant justifier d'un emploi leur procurant au moins le quart de leurs ressources,
-peuvent demander des subsides. Ils doivent démontrer au service de l'assurance-maladie que leur situation financière est modeste et qu'elle justifie l'octroi de ces subsides.(8)
+2 Sous réserve de l'article 27, lettre c, de la présente loi, les étudiants titulaires d'une autorisation de séjour, délivrée dans le but d'une formation, immatriculés à l'Université de Genève
+ou à la HES-SO Genève ou inscrits dans une école publique du degré secondaire II ou tertiaire B (33) du canton, titulaires d'une bourse d'études ou pouvant justifier d'un emploi leur
+procurant au moins le quart de leurs ressources, peuvent demander des subsides. Ils doivent démontrer au service de l'assurance-maladie que leur situation financière est modeste et
+qu'elle justifie l'octroi de ces subsides.(8)
 Art. 26(7)
 Art. 27 Exceptions
 N’ont pas droit aux subsides :
@@ -348,8 +349,8 @@ Art. 29 Paiement des subsides
 1 Les subsides sont versés directement aux assureurs pour être intégralement déduits des primes des ayants droit. (1)
 2 Le Conseil d'Etat fixe par règlement les modalités de paiement. (7)
 Art. 30(7)
-Art. 31(27) Conditions de paiement
 
+Art. 31(27) Conditions de paiement
 1 Pour recevoir les subsides, les assureurs doivent exécuter leurs tâches conformément au droit fédéral.
 2 Le Conseil d’Etat fixe par règlement :
 a) les délais concernant les différentes annonces à effectuer en application du droit fédéral dans le cadre de l’attribution des subsides;
@@ -432,8 +433,8 @@ q) 3 représentants des organisations d’ergothérapie;
 r) 3 représentants des logopédistes-orthophonistes;
 s) 3 représentants de l'assurance-invalidité; (28)
 t) 3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause; (28)
-u) 3 représentants de l'assurance militaire. (28)
 
+u) 3 représentants de l'assurance militaire. (28)
 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 Art. 41 Conciliation
 Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux
@@ -453,17 +454,17 @@ Art. 45 Procédure
 à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves.
 4 Les règles générales de procédure de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des
 membres du tribunal et l’établissement des faits.
-5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
+5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’Office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
 Art. 46 Frais
 1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments
-d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F. (21)
+d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 francs. (21)
 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter.
 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
 
 Chapitre VIII Sanctions
 Art. 47 Amende administrative
-1 Le département peut infliger une amende de 100 F à 50 000 F à toute personne qui a contrevenu intentionnellement ou par négligence à la présente loi et à ses dispositions
+1 Le département peut infliger une amende de 100 francs à 50 000 francs à toute personne qui a contrevenu intentionnellement ou par négligence à la présente loi et à ses dispositions
 d’exécution.
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent
@@ -596,12 +597,14 @@ Entrée en vigueur
 18.12.2014
 15.10.2015
 23.11.2017
+04.09.2018
 
 08.12.2012
 06.09.2014
 01.07.2015
 19.12.2015
 27.01.2018
+04.09.2018
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -648,3 +651,4 @@ a. : 23A/5
 30. n. : 22/9; n.t. : 22/6
 31. n.t. : 39/1
 32. n.t. : 21, 22
+33. n.t. : rectification selon 7C/1, B 2 05 (25/2)
