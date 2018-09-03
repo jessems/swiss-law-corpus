@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170065/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ c) d'établir et de délivrer les certificats de séjour, de domicile et profess
 d) de révoquer les certificats de séjour, de domicile et professionnels, si les conditions qui y sont rattachées ne sont pas ou plus remplies;
 e) d'établir et de délivrer les attestations de résidence.
 Art. 4 Office cantonal de la population et des migrations (5)
-1 Le département de la sécurité et de l’économie (5), par l'office cantonal de la population et des migrations (5), est l'autorité supérieure de surveillance.
+1 Le département de la sécurité (6), par l'office cantonal de la population et des migrations (5), est l'autorité supérieure de surveillance.
 2 L'office agit par voie de directives et d'instructions particulières.
 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes.
 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
@@ -92,13 +92,13 @@ changement de nom.
 2 En outre, les communes ou l'office doivent être avisés de tout changement d'adresse.
 3 Les communications doivent parvenir aux communes ou à l’office dans les 14 jours qui suivent la modification intervenue. (1)
 Art. 12 Dispositions pénales
-1 Est passible d'une amende de 1 000 F au plus :
+1 Est passible d'une amende de 1 000 francs au plus :
 a) celui qui séjourne dans le canton sans s'être annoncé alors qu'il avait l'obligation de le faire;
 b) celui qui refuse de fournir aux communes ou à l'office les renseignements utiles pour déterminer son statut ou leur fournit des renseignements inexacts ou erronés;
 c) celui qui omet de demander le renouvellement de son certificat de séjour, alors qu'il avait l'obligation de le faire;
 d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
-2 Le département de la sécurité et de l’économie (5) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la sécurité (6) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
 
 Art. 13 Dispositions d'exécution et émoluments
@@ -132,12 +132,14 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+04.09.2018
 
 03.11.2009
 01.01.2011
 18.05.2010
 03.09.2012
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 1/2, 2, 6/3, 11/3
@@ -145,3 +147,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 4 (note), 4/1, 12/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2)
