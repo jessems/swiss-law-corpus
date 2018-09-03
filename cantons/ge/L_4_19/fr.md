@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/170742/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/170743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
@@ -68,9 +68,9 @@ mesures d’assainissement du site.
 2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la
 direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 Art. 8 Terres agricoles
-Sauf dérogation accordée par le département de l’environnement, des transports et de l’agriculture (8) ou convention particulière conclue entre ce département et les exploitants, les
-terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une
-agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département du territoire (11) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à
+l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de
+l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 Art. 9 (9) Frondaisons
 Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature peut demander qu'il soit adapté ou complété par des plantations d'essences
 locales.
@@ -87,11 +87,11 @@ juillet 1961.
 Art. 12 Restriction du droit de propriété
 Les restrictions du droit de propriété résultant de l'application de la présente loi peuvent faire l'objet d'une mention au registre foncier.
 Art. 13 Recours
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de
-l’aménagement, du logement et de l’énergie(8) prises en application de la présente loi et de ses dispositions d'exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (8). Ont également qualité pour recourir
-les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à
-l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département du
+territoire (11) prises en application de la présente loi et de ses dispositions d'exécution.
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département du territoire (11). Ont également qualité pour recourir les communes et les associations
+d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la
+protection de l'environnement, des monuments, de la nature et des sites.
 Art. 14 Oppositions
 Les oppositions à la création d'une zone à protéger formées par : la commune de Collex-Bossy, M. et M me René et Danièle Buchmann, M. et M me Michel et Suzy Mezzena ainsi que
 M. Christian Salzmann, Mme Fabienne Brunet, M. et M me Jean-François et Christiane Cohanier, représentés par M e Pierre-Louis Manfrini, avocat, la société Usine Electrique Jean
@@ -129,6 +129,7 @@ Entrée en vigueur
 15.05.2014
 18.03.2016
 22.09.2017
+04.09.2018
 
 30.05.2006
 11.11.2008
@@ -140,6 +141,7 @@ Entrée en vigueur
 15.05.2014
 17.05.2016
 18.11.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13/1, 13/2)
@@ -152,3 +154,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2)
 9. n.t. : 9
 10. n.t. : 7
+11. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2)
