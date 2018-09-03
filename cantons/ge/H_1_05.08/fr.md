@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.08"
 title: "Règlement sur les émoluments de l’office cantonal des véhicules"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/176694/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31534"
 format: "pdf"
 ---
@@ -27,33 +27,34 @@ arrête :
 
 Titre I Principes
 Art. 1 (1) Disposition générale
-Le département de l’environnement, des transports et de l’agriculture (30) (ci‑après : département), soit pour lui la direction générale des véhicules (30), perçoit, à raison des prestations
-offertes au public et de ses décisions, en sus des frais, des émoluments conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration
-cantonale, du 15 septembre 1975, et au tarif ci-dessous.
+Le département des infrastructures (33) (ci‑après : département), soit pour lui la direction générale des véhicules (30), perçoit, à raison des prestations offertes au public et de ses
+décisions, en sus des frais, des émoluments conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15
+septembre 1975, et au tarif ci-dessous.
 
 Titre II(1) Automobiles
 Chapitre I Conducteurs
 Art. 2 (17) Permis d’élève conducteur et permis de conduire
 Emoluments pour permis d'élève conducteur et permis de conduire :
-a) forfait pour examen théorique de base, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions
-en cas d'échec, valable 12 mois dès son paiement
-b) forfait pour examen théorique complémentaire pour les catégories professionnelles, comprenant les frais de dossier, l'ordonnance fédérale sur la durée du travail et du
-repos des conducteurs professionnels (OTR), l'examen complémentaire, ainsi qu'un maximum de 2 répétitions en cas d'échec, valable 12 mois dès son paiement
-ou
-forfait pour examen théorique portant sur l'ordonnance fédérale réglant l'admission des conducteurs au transport de personnes et de marchandises par route (OACP),
-comprenant l'enregistrement de la demande, l'examen théorique, un maximum de 2 répétitions en cas d'échec ainsi que la délivrance de l'attestation, valable 12 mois
+a) forfait pour examen théorique de base, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2
+répétitions en cas d'échec, valable 12 mois dès son paiement
+b) forfait pour examen théorique complémentaire pour les catégories professionnelles, comprenant les frais de dossier, l'ordonnance fédérale sur la durée du
+travail et du repos des conducteurs professionnels (OTR), l'examen complémentaire, ainsi qu'un maximum de 2 répétitions en cas d'échec, valable 12 mois
 dès son paiement
-c) forfait de délivrance de permis, comprenant la délivrance du permis d'élève conducteur et des attestations de cours, l'éventuelle prolongation du permis d'élève
-conducteur, la délivrance du permis de conduire, les changements d'état civil ou d'origine
+ou
+forfait pour examen théorique portant sur l'ordonnance fédérale réglant l'admission des conducteurs au transport de personnes et de marchandises par route
+(OACP), comprenant l'enregistrement de la demande, l'examen théorique, un maximum de 2 répétitions en cas d'échec ainsi que la délivrance de l'attestation,
+valable 12 mois dès son paiement
+c) forfait de délivrance de permis, comprenant la délivrance du permis d'élève conducteur et des attestations de cours, l'éventuelle prolongation du permis
+d'élève conducteur, la délivrance du permis de conduire, les changements d'état civil ou d'origine
 
 70 F(20)
 
 70 F(23)
 100 F
 
-Ces prestations ne sont accordées que si le permis de conduire est obtenu dans les limites de la validité du permis d'élève conducteur et de ses prolongations.
-d)
-il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
+Ces prestations ne sont accordées que si le permis de conduire est obtenu dans les limites de la validité du permis d'élève conducteur et de ses
+prolongations.
+d) il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
 1° pour la catégorie A
 
 90 F
@@ -114,8 +115,8 @@ e) forfait pour la délivrance du permis de la catégorie G ou M, par catégorie
 
 100 F
 
-Ce forfait inclut les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions en cas d'échec, la délivrance du
-permis de conduire et les changements d'état civil ou d'origine et est valable 12 mois dès son paiement.(20)
+Ce forfait inclut les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions en cas d'échec, la
+délivrance du permis de conduire et les changements d'état civil ou d'origine et est valable 12 mois dès son paiement.(20)
 f) examen théorique, suite à un troisième échec, dans le cadre de validité des forfaits cités sous article 2, lettre a, b ou e, par examen
 
 20 F(18)
@@ -476,8 +477,8 @@ Vente aux enchères de plaques
 3 Les plaques de contrôle à numéros à 1 chiffre pour les motocycles, à 4 chiffres pour les voitures ainsi que celles comportant des numéros particuliers à 5 ou 6 chiffres (par exemple
 tous les chiffres identiques ou un numéro se terminant par 4 zéros pour un 5 chiffres ou 5 zéros pour un 6 chiffres) sont vendues aux enchères.(31)
 4 Le détenteur pourra demander la délivrance de plaques de contrôle à 5 chiffres ou à 6 chiffres avec combinaison particulière pour autant que ces numéros ne soient pas déjà attribués
-et qu’ils ne soient pas prévus pour une vente aux enchères. Des émoluments spéciaux, en plus de celui prévu pour l’usage des plaques de contrôle, seront perçus, soit : 300 F à
-500 F.(13)
+et qu’ils ne soient pas prévus pour une vente aux enchères. Des émoluments spéciaux, en plus de celui prévu pour l’usage des plaques de contrôle, seront perçus, soit : 300 francs à
+500 francs.(13)
 5 Les émoluments perçus ne seront pas remboursés en cas de perte ou de vol des plaques. (13)
 Art. 13 Plaques correspondant à un permis à court terme ou à un permis collectif de durée limitée
 1 Emoluments d’usage des plaques de contrôle avec permis à court terme :
@@ -969,7 +970,7 @@ Art. 53(1) Vente d’imprimés, de publications officielles et de fournitures
 Le département est autorisé à vendre, aux prix fixés par l’autorité compétente ou l’éditeur, divers imprimés, publications officielles ou fournitures.
 Art. 53A(2) Modalité de perception
 1 Les émoluments et frais décidés en application du présent règlement sont payables au comptant ou peuvent faire l’objet d’une facture et sont alors exigibles à 30 jours. Lors de l’envoi
-d’un rappel, un supplément de 10 F est perçu. (31)
+d’un rappel, un supplément de 10 francs est perçu. (31)
 2 Les factures, décomptes ou autres documents comptables, les rappels d’échéance adressés aux intéressés avec sommation de payer, y compris les enregistrements y relatifs sur
 des supports de données ou d’image, sont assimilés à un jugement exécutoire conformément à l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
@@ -1084,6 +1085,7 @@ n.t. : 5, 9/1, 9/2, 10, 15/b, 16, 17, 24/1a, 24/1b, 24/1c, 24/1d, 24/1e, 24/3, 2
 31. n. : 10/2a 3°;
 n.t. : 9/1c, 9/1d, 9/1g, 9/2f, 10/2a 2°, 10/2i, 10/4, 12/3, 16, 19, 24/1a, 24/1b, 24/1c, 24/1d, 24/1f, 24/3, 28/a, 29, 42/2, 52/e, 53A/1
 32. n.t. : rectification selon 7C/1, B 2 05 (33)
+33. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 18.09.1989
 11.10.1989
@@ -1168,7 +1170,9 @@ n.t. : 9/1c, 9/1d, 9/1g, 9/2f, 10/2a 2°, 10/2i, 10/4, 12/3, 16, 19, 24/1a, 24/1
 01.07.2015
 
 15.04.2017
+04.09.2018
 
 15.04.2017
+04.09.2018
 
 Modifications et commentaire :
