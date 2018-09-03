@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 25"
 title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177702/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31628"
 format: "pdf"
 ---
@@ -47,13 +47,13 @@ c) l'unité de compétence chargée :
 Art. 3 Statut juridique
 1 Le Laboratoire estconstitué en une fondation de droit privé.
 2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
-a) 3 représentants proposés par le département de l'instruction publique, de la culture et du sport (1), dont au moins 1 proposé par l'école d'horlogerie du centre de formation
-professionnelle technique et 1 proposé par la Haute école de Genève;
-b) 2 représentants proposés par le département de la sécurité et de l’économie (3);
-c) 1 représentant proposé par le département des finances;
+a) 3 représentants proposés par le département de l'instruction publique, de la formation et de la jeunesse (6), dont au moins 1 proposé par l'école d'horlogerie du centre de
+formation professionnelle technique et 1 proposé par la Haute école de Genève;
+b) 2 représentants proposés par le département de l'emploi et de la santé (6);
+c) 1 représentant proposé par le département des finances et des ressources humaines (6);
 d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais.
 3 Le siège est dans le canton de Genève.
-4 La présidence est assurée par l'un des représentants proposés par le département de l'instruction publique, de la culture et du sport (1).
+4 La présidence est assurée par l'un des représentants proposés par le département de l'instruction publique, de la formation et de la jeunesse (6).
 5 Le conseil de fondation soumet le règlement d'organisation ainsi que les conditions générales de travail du personnel assermenté pour approbation au Conseil d'Etat.
 6 Le directeur ou la directrice du Laboratoire de même que les présidents ou présidentes des commissions techniques et scientifique peuvent être appelés à participer aux séances
 avec voix consultative.
@@ -97,7 +97,7 @@ Art. 12 Transfert de ressources
 2 Le capital de dotation de la fondation est fourni par l'Etat de Genève. Il est constitué par le capital du Bureau officiel de Genève disponible après répartition selon le bilan arrêté au 31
 décembre 2007.
 Art. 13 Exécution
-Le département de l'instruction publique, de la culture et du sport (1) est chargé de l'exécution de la présente loi.
+Le département de l'instruction publique, de la formation et de la jeunesse (6) est chargé de l'exécution de la présente loi.
 Art. 14 Clause abrogatoire
 La loi sur le contrôle facultatif des montres, du 6 novembre 1886, est abrogée.
 Art. 15 Entrée en vigueur
@@ -124,6 +124,7 @@ Entrée en vigueur
 15.05.201415.05.2014
 17.09.2015
 15.10.2015
+04.09.2018
 
 18.05.2010
 01.04.2014
@@ -134,6 +135,8 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (3/2b)
 4. n.t. : 3°cons.
 5. n.t. : 6/1, 8
+6. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 3/2b, 3/2c, 3/4, 13)
 
 01.01.2016
 19.12.2015
+04.09.2018
