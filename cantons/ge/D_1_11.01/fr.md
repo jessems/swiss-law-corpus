@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2017-12-06"
-source: "https://www.lexfind.ch/tolv/178661/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/199611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -66,9 +66,9 @@ droit public. Cette clause peut être modifiée par le Conseil d’Etat.
 3 Les tableaux financiers, le contrat de droit public ou la décision doivent figurer en annexe au projet de loi.
 4 Plusieurs aides financières ou indemnités peuvent faire l'objet d'une seule base légale ou d'un seul arrêté, pour autant que les éléments prévus à l'alinéa 1 soient présents pour
 chacune d'entre elles et qu'elles soient regroupées sous le même thème dans l'inventaire prévu à l'article 13.
-5 En application du principe de proportionnalité, pour les aides financières inférieures ou égales à 200 000 F, le dispositif légal, tel que prévu aux alinéas 1 à 4, peut être adapté aux
-spécificités du cas concret, en fonction de la nature ou du montant de l'aide financière.
-6 Le principe de proportionnalité tel que défini à l’alinéa 5 s'applique tout particulièrement aux entités bénéficiant d'une subvention inférieure à 50 000 F.
+5 En application du principe de proportionnalité, pour les aides financières inférieures ou égales à 200 000 francs, le dispositif légal, tel que prévu aux alinéas 1 à 4, peut être adapté
+aux spécificités du cas concret, en fonction de la nature ou du montant de l'aide financière.
+6 Le principe de proportionnalité tel que défini à l’alinéa 5 s'applique tout particulièrement aux entités bénéficiant d'une subvention inférieure à 50 000 francs.
 Art. 5 Modifications en cours de période d'attribution
 1 En cas de changement du bénéficiaire de la subvention, une nouvelle base légale ou un nouvel arrêté doit être adopté par le Grand Conseil, respectivement par le Conseil d'Etat.
 2 En cas de modification substantielle des prestations, avec ou sans changement du montant de la subvention, une nouvelle base légale ou un nouvel arrêté doit être adopté par le
@@ -93,24 +93,25 @@ Art. 8 Conditions et modalités d'octroi
 a) d'une base légale formelle;
 b) d'un contrat de droit public adopté par le Conseil d'Etat et ratifié par le Grand Conseil au sens de l'article 11, alinéa 4, de la loi, ou d'une décision.
 3 Dans le cas de l'article 11, alinéa 1, de la loi, la décision n'est préférée au contrat de droit public que lorsque ce dernier apparaît inadéquat au regard du principe de proportionnalité.
+
 4 Le département concerné justifie, dans l'exposé des motifs accompagnant le projet de loi, son choix d'une décision.
 
 Section 2 Aides financières
-
 Art. 9 Conditions et modalités d'octroi
 1 Les aides financières sont accordées pour une durée limitée qui ne peut excéder 4 ans, quel qu'en soit le montant.
-2 Le montant égal ou inférieur à 200 000 F, prévu à l'article 6, alinéa 2, de la loi, s'entend de la totalité des aides financières de fonctionnement obtenues de l'Etat par une entité, à titre
-unique ou au cours d'une année. N'entrent pas dans le calcul de ce seuil les financements obtenus par l'entité pour des projets ponctuels.
-Art. 10 Aides financières supérieures à 200 000 F
-1 Les aides financières supérieures à 200 000 F doivent faire l'objet :
+2 Le montant égal ou inférieur à 200 000 francs, prévu à l'article 6, alinéa 2, de la loi, s'entend de la totalité des aides financières de fonctionnement obtenues de l'Etat par une entité, à
+titre unique ou au cours d'une année. N'entrent pas dans le calcul de ce seuil les financements obtenus par l'entité pour des projets ponctuels.
+Art. 10 Aides financières supérieures à 200 000 francs
+1 Les aides financières supérieures à 200 000 francs doivent faire l'objet :
 a) d'une base légale formelle;
 b) d'un contrat de droit public adopté par le Conseil d'Etat au sens de l'article 11, alinéa 4, de la loi, ou d'une décision.
 2 Dans le cas de l'article 11, alinéa 1, de la loi, la décision n'est préférée au contrat de droit public que lorsque ce dernier paraît inadéquat au regard du principe de proportionnalité.
-Art. 11 Aides financières inférieures ou égales à 200 000 F
-1 Les aides financières inférieures ou égales à 200 000 F doivent faire l'objet :
+Art. 11 Aides financières inférieures ou égales à 200 000 francs
+1 Les aides financières inférieures ou égales à 200 000 francs doivent faire l'objet :
 a) d'un arrêté du Conseil d'Etat;
 b) d'un contrat de droit public ou d'une décision.
-2 Conformément à l'article 6, alinéa 3, de la loi, les aides financières uniques qui sont inférieures ou égales à 20 000 F peuvent faire l'objet d'une décision du département concerné.
+2 Conformément à l'article 6, alinéa 3, de la loi, les aides financières uniques qui sont inférieures ou égales à 20 000 francs peuvent faire l'objet d'une décision du département
+concerné.
 
 Chapitre III Compétences des départements
 Art. 12 Attributions
@@ -125,7 +126,7 @@ e) le contrôle périodique de l'accomplissement des tâches;
 f) le contrôle du respect du contenu de la loi et du présent règlement au moment de l'octroi et durant toute la durée de l'octroi des indemnités et des aides financières;
 g) la révocation des décisions, la restitution, en tout ou en partie, des montants reçus et le prononcé d'amendes.
 Art. 13 Inventaire
-1 Le département des finances tient à jour, à l'intention du Conseil d'Etat, l'inventaire des indemnités et des aides financières.
+1 Le département des finances et des ressources humaines (7) tient à jour, à l'intention du Conseil d'Etat, l'inventaire des indemnités et des aides financières.
 2 L'inventaire contient la désignation :
 a) de l'entité en faveur de laquelle l'indemnité ou l'aide financière est accordée;
 b) de la base légale sur laquelle se fonde l'indemnité ou l'aide financière;
@@ -133,7 +134,8 @@ c) du département et du programme concerné;
 d) du montant de l'indemnité ou de l'aide financière et des années concernées.
 3 L'inventaire mentionne également les subventions non soumises à la loi.
 4 L'inventaire est publié avec le budget et les comptes de l'Etat.
-5 Chaque département concerné communique au département des finances tous les renseignements nécessaires à l'établissement et à la mise à jour de l'inventaire.
+5 Chaque département concerné communique au département des finances et des ressources humaines (7) tous les renseignements nécessaires à l'établissement et à la mise à jour
+de l'inventaire.
 Art. 14 Contrôle périodique de l'accomplissement des tâches
 1 On entend par contrôle périodique de l'accomplissement des tâches le processus regroupant le suivi annuel des subventions, leur renouvellement ainsi que leur évaluation à
 l'échéance de la période d'attribution.
@@ -144,9 +146,9 @@ Art. 15 Instruction – Contrôle
 1 Les départements concernés coordonnent et mettent en place une organisation appropriée qui s'inscrit dans le système de contrôle interne de l'Etat de Genève.
 2 Ils élaborent conjointement les appuis méthodologiques et les divers modèles de documents (base légale, contrat de droit public, décisions, rapports d'évaluation). Ces modèles sont
 adaptés à la nature des activités subventionnées ainsi qu'au montant de l'indemnité ou de l'aide financière.
-Art. 16 Préavis du département des finances
-Le département des finances émet un préavis sur les arrêtés du Conseil d'Etat, bases légales et contrats de droit public sous l'angle du respect des dispositions applicables en matière
-de gestion financière de l'Etat.
+Art. 16 Préavis du département des finances et des ressources humaines (7)
+Le département des finances et des ressources humaines (7) émet un préavis sur les arrêtés du Conseil d'Etat, bases légales et contrats de droit public sous l'angle du respect des
+dispositions applicables en matière de gestion financière de l'Etat.
 
 Chapitre IV Référentiel comptable, contrôle des états
 Art. 17(6) Référentiel comptable
@@ -158,19 +160,20 @@ obligations, applicables par analogie à titre de droit cantonal supplétif.(5)
 2 Les entités qui reçoivent une subvention monétaire annuelle inférieure ou égale à 2 millions de francs font l’objet d’un contrôle restreint au sens de l'article 729a du code des
 obligations, applicable par analogie à titre de droit cantonal supplétif. Demeurent réservées des dispositions spécifiques de droit cantonal ou fédéral applicables à ces entités. Le
 département concerné peut en outre demander la mise en œuvre d'un contrôle ordinaire.(5)
-3 En vertu du principe de proportionnalité, les associations qui reçoivent une subvention monétaire annuelle inférieure à 100 000 F peuvent recourir à un vérificateur aux comptes. Le
-département concerné peut exiger un autre type de contrôle.(5)
+3 En vertu du principe de proportionnalité, les associations qui reçoivent une subvention monétaire annuelle inférieure à 100 000 francs peuvent recourir à un vérificateur aux comptes.
+Le département concerné peut exiger un autre type de contrôle. (5)
 4 La vérification des états financiers porte notamment sur le respect de l'article 17 de la loi relatif aux montants non dépensés.
 5 Une disposition cantonale ou fédérale ou une demande expresse du département concerné peut régler la durée du mandat de l’organe de révision.
 Art. 19 Traitement du résultat
-1 En vertu du principe de proportionnalité, il n'est demandé aucune restitution à un bénéficiaire recevant une aide financière inférieure ou égale à 10 000 F par année, pour autant qu'il
-ait fourni les prestations prévues.
+1 En vertu du principe de proportionnalité, il n'est demandé aucune restitution à un bénéficiaire recevant une aide financière inférieure ou égale à 10 000 francs par année, pour autant
+qu'il ait fourni les prestations prévues.
 2 Les modalités de traitement du résultat prévues dans le contrat de droit public ou la décision sont :
 a) soit une restitution totale du résultat dans les cas dûment justifiés;
 b) soit une répartition entre l'Etat et le bénéficiaire selon des modalités de calcul et un taux fixés.
 3 Les modalités de calcul mentionnées à l’alinéa 2 ne prennent en compte que les subventions monétaires.
 Art. 20 Restitution du résultat
 1 Le département concerné s'assure du respect des dispositions sur le traitement du résultat fixées dans le contrat de droit public ou la décision.
+
 2 Au terme de la période, le département concerné procède à l'analyse des états financiers. En cas de bénéfice constaté sur la période, il en informe l'institution en vue de la restitution
 du montant. Sauf modalités spécifiques qui seraient négociées (délai, plan de remboursement avec un taux d'intérêt), les règlements et directives en vigueur à l'Etat de Genève sont
 applicables.
@@ -178,8 +181,10 @@ Art. 21 Restitution de subvention
 En cas d'abandon total ou partiel d'une prestation ou si les cibles fixées ne sont pas atteintes, la restitution de tout ou partie de la subvention peut être demandée par le département
 concerné, conformément à l'article 23 de la loi.
 Art. 22 Information sur les restitutions
-1 Le département des finances établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées par les départements.
-2 La liste ainsi établie est communiquée par le département des finances à la commission du Grand Conseil chargée des finances lors de l'examen des comptes annuels de l'Etat.
+1 Le département des finances et des ressources humaines (7) établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées
+par les départements.
+2 La liste ainsi établie est communiquée par le département des finances et des ressources humaines (7) à la commission du Grand Conseil chargée des finances lors de l'examen des
+comptes annuels de l'Etat.
 
 Chapitre V Dispositions finales et transitoires
 Art. 23 Clause abrogatoire
@@ -209,6 +214,7 @@ Entrée en vigueur
 20.08.2014
 28.09.2016
 29.11.2017
+04.09.2018
 
 19.12.2012
 01.01.2014
@@ -216,6 +222,7 @@ Entrée en vigueur
 27.08.2014
 05.10.2016
 06.12.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 18/1, 18/2
@@ -224,3 +231,4 @@ Modifications :
 4. n.t. : 1°cons., 1/2, 17/1
 5. n.t. : 17, 18/1, 18/2, 18/3
 6. n.t. : 17
+7. n.t. : rectification selon 7C/1, B 2 05 (13/1, 13/5, 16 (note), 16, 22/1, 22/2)
