@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.12"
 title: "Règlement sur les produits thérapeutiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178686/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178687/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31730"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ arrête :
 
 Chapitre I(1) Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'emploi, des affaires sociales et de la santé (4) (ci-après : département), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'application de la
-législation fédérale et cantonale en matière de produits thérapeutiques.(3) Les compétences du vétérinaire cantonal relatives à l'ordonnance fédérale sur les médicaments vétérinaires,
-du 18 août 2004, hormis dans les commerces de détail dont l'assortiment médicamenteux n'est pas majoritairement constitué de médicaments vétérinaires, sont réservées.(1)
+1 Le département de l'emploi et de la santé (5) (ci-après : département), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'application de la législation fédérale et
+cantonale en matière de produits thérapeutiques.(3) Les compétences du vétérinaire cantonal relatives à l'ordonnance fédérale sur les médicaments vétérinaires, du 18 août 2004,
+hormis dans les commerces de détail dont l'assortiment médicamenteux n'est pas majoritairement constitué de médicaments vétérinaires, sont réservées.(1)
 2 Sur délégation du pharmacien cantonal, le médecin cantonal contrôle les dispositifs médicaux auprès des professionnels de la santé et dans les institutions de santé placés sous sa
 surveillance et le vétérinaire cantonal les contrôle dans les cabinets vétérinaires.(3)
 Art. 1A (1) Assurance de qualité
@@ -208,8 +208,10 @@ Entrée en vigueur
 12.05.2011
 
 15.05.2014
+04.09.2018
 
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n. : 1A, 1B, 1C, chap. VA, 12A, 12B, 12C, 12D, 12E, 12F, 15A, 18A, 20/2;
@@ -218,3 +220,4 @@ n.t. : cons., chap. I, 1 phr. 2, 17/4
 3. n. : 5°cons., 1/2, 6A;
 n.t. : 1/1 phr. 1, 2, chap. III, 5, 6, 17/4
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
