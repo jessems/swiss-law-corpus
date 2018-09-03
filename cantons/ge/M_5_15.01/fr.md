@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/180165/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -120,15 +120,15 @@ Art. 14 Groupe de coordination
 1 La direction générale met sur pied un groupe de travail visant à partager les connaissances relatives à la biodiversité, à identifier les moyens nécessaires et à coordonner les actions à
 mener en vue de favoriser la diffusion d'informations et la sensibilisation du public en la matière.
 2 Font notamment partie de ce groupe de travail, outre la direction générale, des représentants :
-a) du département de l'instruction publique, de la culture et du sport;
+a) du département de l'instruction publique, de la formation et de la jeunesse (4);
 b) des communes;
 c) des associations de protection de la nature;
 d) des milieux agricoles;
 e) d'autres partenaires actifs en la matière.
 Art. 15 Tâches
 1 Le groupe de travail élabore la liste des actions réalisables en appui à la stratégie cantonale de la biodiversité.
-2 Il doit veiller à la cohérence de ces actions, notamment avec les objectifs pédagogiques des plans d'étude du département de l'instruction publique, de la culture et du sport et des
-plans de gestion des différents écosystèmes.
+2 Il doit veiller à la cohérence de ces actions, notamment avec les objectifs pédagogiques des plans d'étude du département de l'instruction publique, de la formation et de la
+jeunesse(4) et des plans de gestion des différents écosystèmes.
 3 Il établit les critères permettant de définir les lieux propices à la découverte de la biodiversité, en application de l'article 18, alinéa 2, de la loi.
 4 Il contribue à la recherche de toute ressource utile au développement de l'information et de la sensibilisation, et veille à l'optimisation des moyens mis en œuvre.
 Art. 16 Organisation
@@ -181,12 +181,15 @@ Entrée en vigueur
 15.05.2014
 25.11.2015
 15.06.2016
+04.09.2018
 
 15.05.2014
 17.05.2016
 01.07.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/4)
 2. n.t. : 1/1
 3. n.t. : 20/4
+4. n.t. : rectification selon 7C/1, B 2 05 (14/2a, 15/2)
