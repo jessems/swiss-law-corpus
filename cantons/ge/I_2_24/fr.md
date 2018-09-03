@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177065/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
@@ -47,8 +47,7 @@ b) dans les commerces de vente et de location de cassettes vidéo.
 2 La vente de boissons distillées à des mineurs est strictement interdite (art. 41, al. 1, lettre i, de la loi fédérale sur l'alcool).
 3 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite (art. 37a de l'ordonnance fédérale sur les denrées alimentaires).
 Art. 5 Autorisation
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de la sécurité et de l'économie (6) (ci-après :
-département).
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'emploi et de la santé (8) (ci-après : département).
 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 Art. 5A (5) Exception
 Les producteurs de boissons fermentées du canton peuvent vendre le produit de leur récolte sans être soumis à l’obtention d’une autorisation au sens de l’article 5.
@@ -125,7 +124,7 @@ Art. 15(2) Disposition pénale
 Les contrevenants à la présente loi sont passibles de l’amende.
 Art. 16 Emoluments
 1 L'examen des demandes d'autorisation prévues par la présente loi donne lieu à la perception d'un émolument.
-2 Le montant de l'émolument, compris entre 20 F et 500 F, est fixé par le règlement d'exécution.
+2 Le montant de l'émolument, compris entre 20 francs et 500 francs, est fixé par le règlement d'exécution.
 3 La limite maximale fixée à l'alinéa 2 est adaptée à l'évolution du coût de la vie, calculée à partir de l'entrée en vigueur de la présente loi, selon l'indice genevois des prix à la
 consommation.
 4 Le département est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement.
@@ -160,6 +159,7 @@ Entrée en vigueur
 10.06.2011
 15.05.2014
 19.03.2015
+04.09.2018
 
 30.05.2006
 27.01.2007
@@ -168,6 +168,7 @@ Entrée en vigueur
 30.08.2011
 15.05.2014
 01.01.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
@@ -177,3 +178,4 @@ Modifications :
 5. n. : 5A
 6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 7. n. : 12A; n.t. : 11, 12/2, 14
+8. n.t. : rectification selon 7C/1, B 2 05 (5/1)
