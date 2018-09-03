@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 43.01"
 title: "Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174123/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31304"
 format: "pdf"
 ---
@@ -26,10 +26,10 @@ vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation,
 vu la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits, du 24 octobre 2003, notamment ses articles 1 et 3 (ci-après : la loi cantonale),
 arrête :
 Art. 1 Conditions d'octroi
-1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de la sécurité et de l'économie (8), soit pour lui le service de police du
-commerce et de lutte contre le travail au noir(9) (ci‑après : service), est compétent pour recevoir et instruire les demandes d'autorisation, ainsi que pour délivrer et retirer les
-autorisations. Le département de la sécurité et de l’économie (8) peut être chargé de recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions
-d'octroi de l'autorisation.(5)
+1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de l'emploi et de la santé (10), soit pour lui le service de police du commerce
+et de lutte contre le travail au noir(9) (ci-après : service), est compétent pour recevoir et instruire les demandes d'autorisation, ainsi que pour délivrer et retirer les autorisations. Le
+département de l'emploi et de la santé(10) peut être chargé de recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de
+l'autorisation.(5)
 2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou de courtier en crédit, doit en solliciter l'autorisation auprès du service,
 conformément aux conditions relatives à la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (3)
 3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de l'ordonnance fédérale sont respectées. Le requérant doit présenter un extrait du
@@ -56,11 +56,11 @@ les documents annexes.
 Art. 6 (3) Comptabilité
 Le service a également accès en tout temps à la comptabilité de l'entreprise qui peut être astreinte à produire ses états financiers.
 Art. 7 Emoluments d'autorisation
-1 Conformément à l'article 1, alinéa 3, de la loi cantonale, le service perçoit un émolument de 1000 F, payable d'avance, pour l'octroi d'une autorisation officielle à un prêteur ou à un
-courtier en crédit.(3)
-2 Pour chaque renouvellement d'autorisation, il est perçu un émolument de 250 F.
+1 Conformément à l'article 1, alinéa 3, de la loi cantonale, le service perçoit un émolument de 1000 francs, payable d'avance, pour l'octroi d'une autorisation officielle à un prêteur ou à
+un courtier en crédit.(3)
+2 Pour chaque renouvellement d'autorisation, il est perçu un émolument de 250 francs.
 Art. 8 (3) Emolument de surveillance
-1 En couverture des frais que comportent, pour le service, les mesures de surveillance, il est perçu un émolument de 50 F à 500 F selon l'importance et la complexité du travail
+1 En couverture des frais que comportent, pour le service, les mesures de surveillance, il est perçu un émolument de 50 francs à 500 francs selon l'importance et la complexité du travail
 accompli. Le Conseil d'Etat peut, sur demande justifiée par le service, autoriser un émolument supérieur conforme au principe juridique de la couverture des frais.
 2 Le service établit et notifie les bordereaux. Ces derniers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite,
 du 11 avril 1889.(6)
@@ -106,6 +106,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 01.01.2017
+04.09.2018
 
 01.12.2007
 18.05.2010
@@ -114,6 +115,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n. : 2/3-6
@@ -127,3 +129,4 @@ a. : chap. I-V
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
