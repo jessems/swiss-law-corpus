@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 05.02"
 title: "Règlement d'application de la loi fédérale sur la procréation médicalement assistée"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177053/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31563"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ arrête :
 Art. 1 Objet
 Le présent règlement a pour objet de mettre en œuvre les dispositions de la loi fédérale et de son ordonnance.
 Art. 2 Autorités compétentes
-1 L’octroi des autorisations prévues par les articles 8 et suivants de la loi fédérale est de la compétence du département de l’emploi, des affaires sociales et de la santé (5) (ci-après :
-département).
+1 L’octroi des autorisations prévues par les articles 8 et suivants de la loi fédérale est de la compétence du département de l’emploi et de la santé (6) (ci‑après : département).
 2 Le département, soit pour lui la direction générale de la santé, est chargé de la surveillance telle que prévue par l’article 12 de la loi fédérale.
 Art. 3 Autorisation
 1 Tout médecin qui pratique la procréation médicalement assistée ou qui conserve des gamètes ou des ovules imprégnés ou qui pratique la cession de sperme provenant de dons sans
@@ -93,12 +92,14 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 15.05.2014
+04.09.2018
 
 28.02.2006
 01.09.2006
 18.05.2010
 01.01.2011
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
@@ -106,3 +107,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (10 (note), 10)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
