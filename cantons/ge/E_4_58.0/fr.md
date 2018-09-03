@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 58.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin)"
 lang: "fr"
-version: "2017-03-11"
-source: "https://www.lexfind.ch/tolv/178864/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31745"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ départements de justice et police le 26 mars 2015.(5)
 Art. 2 Exécution
 Le Conseil d'Etat édicte, par voie réglementaire, toutes les dispositions complémentaires nécessaires.
 Art. 3 Compétence
-Le département de la sécurité et de l’économie (3) est chargé des relations avec les cantons concordataires.
+Le département de la sécurité (6) est chargé des relations avec les cantons concordataires.
 Art. 4 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -61,12 +61,14 @@ vigueur
 15.05.2014
 23.01.2015
 24.11.2016
+04.09.2018
 
 18.05.2010
 03.09.2012
 15.05.2014
 21.03.2015
 11.03.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
@@ -74,3 +76,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (3)
 4. n.t. : 1°cons.
 5. n. : 1/2
+6. n.t. : rectification selon 7C/1, B 2 05 (3)
