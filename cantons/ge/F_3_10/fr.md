@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179308/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31796"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ manifestations sur le domaine public.
 Art. 2 Définition
 On entend par manifestation au sens de la présente loi tout rassemblement, cortège, défilé ou autre réunion sur le domaine public.
 Art. 3 Principe de l'autorisation
-L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité et de l’économie (5) (ci‑après : département).
+L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité (6) (ci-après : département).
 Art. 4 Procédure d'autorisation
 1 Les demandes d’autorisation doivent être présentées au département par une ou plusieurs personnes physiques, majeures, soit à titre individuel, soit en qualité de représentant
 autorisé d’une personne morale, dans un délai fixé par voie de règlement.
@@ -78,7 +78,7 @@ Art. 9 Rétablissement des lieux
 ces coûts.
 Art. 10(2) Dispositions pénales
 Celui qui a omis de requérir une autorisation de manifester, ne s’est pas conformé à sa teneur, a violé l’interdiction édictée à l’article 6, alinéa 1, ou ne s’est pas conformé aux injonctions
-de la police est puni de l’amende jusqu’à 100 000 F.
+de la police est puni de l’amende jusqu’à 100 000 francs.
 Art. 10A(4)
 Art. 11 Règlement d’application
 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi.
@@ -110,10 +110,12 @@ Entrée en vigueur
 03.09.2012
 10.07.2013
 15.05.2014
+04.09.2018
 
 03.09.2012
 10.07.2013
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
@@ -123,3 +125,4 @@ n.t. : 5/3, 6/4, 10
 3. n.t. : rectification selon 7C/1, B 2 05 (3)
 4. a. : 10A (Arrêt TF 1C_225/2012)
 5. n.t. : rectification selon 7C/1, B 2 05 (3)
+6. n.t. : rectification selon 7C/1, B 2 05 (3)
