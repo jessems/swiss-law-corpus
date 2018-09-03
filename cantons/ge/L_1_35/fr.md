@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2018-06-30"
-source: "https://www.lexfind.ch/tolv/176558/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ b) en zone de développement affectée à de l'équipement public;
 c) dans les quartiers de développement déjà fortement urbanisés;
 d) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 e) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la
-base d’un cahier des charges accepté par le département chargé de l’aménagement.(27)
+base d’un cahier des charges accepté par le département du territoire(49) (ci-après : département).
 3 Les conditions fixées par les autorisations de construire délivrées en application de l'alinéa précédent peuvent notamment fixer tout ou partie des éléments visés à l'article 3, alinéas 1
 et 3, de la présente loi.(40)
 4 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de
@@ -75,7 +75,7 @@ e) le nombre de places de parcage, les places extérieures, l’aire d’implant
 parcage et aux garages souterrains;(40)
 f) un concept énergétique territorial au sens de l'article 6, alinéa 12, de la loi sur l'énergie, du 18 septembre 1986; (28)
 g) un tableau et schéma de répartition et localisation des droits à bâtir, auquel seul peut se substituer celui résultant d’un éventuel accord ultérieur de tous les propriétaires
-concernés et du département de l’aménagement, du logement et de l’énergie, l’indice d’utilisation du sol et l’indice de densité.(40)
+concernés et du département(49), l’indice d’utilisation du sol et l’indice de densité. (40)
 2 Dans les grands périmètres, les plans localisés de quartier peuvent en outre prévoir un ou plusieurs sous-périmètres où seuls sont fixés la surface brute de plancher et les droits à
 bâtir des terrains concernés. Ce ou ces sous-périmètres sont réservés à l’adoption ultérieure de plans localisés de quartier couvrant un ou plusieurs de ces sous-périmètres et
 respectant la surface brute de plancher et les droits à bâtir qui leur sont ainsi assignés. Dans cette hypothèse, afin de mieux garantir le principe de l’équivalence des droits à bâtir, le
@@ -96,14 +96,14 @@ c) les bâtiments dont la démolition est prévue et les arbres à abattre. (40)
 Effets
 
 5 Les projets de construction établis selon les normes d’une zone de développement doivent être conformes aux plans localisés de quartier adoptés en application de l’article 2.
-Toutefois, lors du contrôle de conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département de l’aménagement, du logement et de l’énergie
-peut admettre, ou même prescrire s'agissant du nombre de places de parcage pour autant que ce nombre ne varie pas de plus de 10%, que le projet s’écarte du plan, pour autant que
-l’indice d’utilisation du sol et l’indice de densité soient respectés et, dans la mesure où la mise au point technique du dossier ou un autre motif d’intérêt général, notamment la
-construction de logements supplémentaires, le justifie. Il en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 3, lettre c. (40)
+Toutefois, lors du contrôle de conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département(49)peut admettre, ou même prescrire s'agissant du
+
+nombre de places de parcage pour autant que ce nombre ne varie pas de plus de 10%, que le projet s’écarte du plan, pour autant que l’indice d’utilisation du sol et l’indice de densité
+soient respectés et, dans la mesure où la mise au point technique du dossier ou un autre motif d’intérêt général, notamment la construction de logements supplémentaires, le justifie. Il
+en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 3, lettre c. (40)
 6 Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures
 ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains
 différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des
-
 espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation. (40)
 7 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de
 quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif
@@ -141,10 +141,10 @@ Art. 3C (43) Equipement
 d’assainissement des eaux usées et pluviales nécessaires à l’équipement des parcelles concernées par l’autorisation de construire délivrée, cas échéant prévus par le plan localisé de
 quartier, au plus tard à l’ouverture du chantier. Ceux-ci doivent être terminés au plus tard à l’achèvement de l’ouvrage. La commune veille à adopter les crédits nécessaires à cette fin en
 temps utiles.
-2 Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département de l’aménagement, du logement et de
-l’énergie afin qu’il enjoigne la commune de les entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au
-département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes
-leurs terrains, cas échéant selon les plans approuvés par ledit département.
+2 Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département (49) afin qu’il enjoigne la commune de les
+entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au département(49), soit de procéder d’office aux
+travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes leurs terrains, cas échéant selon les plans
+approuvés par ledit département.
 3 Dans les deux cas prévus à l’alinéa 2, les propriétaires ou superficiaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de
 plancher constructibles dont chaque parcelle dispose, cas échéant selon le plan. Dans un délai de 3 mois à compter de l’achèvement des travaux d’équipement à charge de la
 commune, celle-ci rembourse aux propriétaires ou superficiaires la totalité de leurs avances de frais, y compris les intérêts.
@@ -183,18 +183,18 @@ construction de logements d’utilité publique, d'une part, et la construction 
 b) la cession à l’Etat, à une commune ou à un autre organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dans les plans financiers, de 25% du périmètre pour la
 construction de logements d'utilité publique.
 3 Dans les périmètres sis en zone de développement et dont la zone primaire est la zone agricole, ainsi que dans le périmètre des communaux d'Ambilly (commune de Thônex), il est
+
 réalisé des logements d'utilité publique pour au moins un quart du programme et des logements soumis au régime HM, HLM ou en coopérative d'habitation pour au moins un quart du
 programme. Pour permettre la réalisation de ces objectifs, celui qui réalise des logements dans un tel périmètre peut être contraint de céder à l’Etat, à une commune ou à un autre
 organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dans les plans financiers, 25% du périmètre pour la construction de logements d'utilité publique.
 4 La présente disposition est applicable à toute demande déposée jusqu’au 31 juillet 2019. A l’issue de cette période, le Conseil d’Etat présente un rapport au Grand Conseil. (47)
-5 Si les circonstances l'exigent, le département de l’aménagement, du logement et de l’énergie (38) peut accepter de déroger aux proportions énoncées dans le présent article. Dans de
-tels cas, celui qui réalise des logements doit offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du
-plan de zone, voire de la région considérée. Dans des cas de peu d'importance, le département peut exceptionnellement renoncer à cette exigence.
+5 Si les circonstances l'exigent, le département (49) peut accepter de déroger aux proportions énoncées dans le présent article. Dans de tels cas, celui qui réalise des logements doit
+offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du plan de zone, voire de la région considérée.
+Dans des cas de peu d'importance, le département peut exceptionnellement renoncer à cette exigence.
 Art. 4B (48) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
 1 Les logements construits dans le périmètre du plan N° 29712A sur toutes les parcelles propriété de l’Etat, d’une commune ou d’une fondation de droit public et en zone de
 développement sont des logements en droit de superficie, dont une part minimale de 88% à louer, et une part maximale de 12% de logements, toujours en droit de superficie, pouvant
 notamment comprendre des logements en propriété par étages. Dans ces cas, les conditions d’octroi, de transfert et de renouvellement des droits de superficie proscrivent toute
-
 spéculation tout en préservant les droits économiques légitimes des superficiaires.
 2 A l’échelle de l’ensemble du périmètre, une part minimale de 62% des logements réalisés sur les parcelles propriété de l’Etat, d’une commune ou d’une fondation de droit public et en
 zone de développement sont des logements d’utilité publique, sur toute la durée des droits de superficie.
@@ -212,7 +212,7 @@ a) les bâtiments d’habitation locatifs répondent par le nombre, le type et l
 Logements destinés à la vente
 
 b) les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de
-parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être
+parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être
 occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :
 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu
 de travail ou un état de santé ne permettant plus le maintien dans le logement,
@@ -227,28 +227,26 @@ Garanties
 
 d) les garanties appropriées, assurant le respect des restrictions dont l’autorisation de construire est assortie, soient dûment fournies.
 2 Les plans techniques et financiers, notamment les normes applicables à l’état locatif ou au plan de vente et aux réserves pour entretien, doivent être préalablement agréés par le
-département de l’aménagement, du logement et de l’énergie(39). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel
-agrément.
+département(49). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
 3 Les prix et les loyers des bâtiments visés sous alinéa 1, lettres a et b, sont soumis au contrôle de l’Etat pendant une durée de 10 ans dès la date d’entrée moyenne dans les
 logements ou locaux, selon les modalités prévues au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
-Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie (38)
-1 Le projet de plan localisé de quartier est élaboré par le département de l’aménagement, du logement et de l’énergie de sa propre initiative ou sur demande du Conseil d’Etat ou d’une
-commune; il est mis au point par le département de l’aménagement, du logement et de l’énergie, en collaboration avec la commune, et la commission d’urbanisme et les particuliers
-intéressés à développer le périmètre, sur la base d’un avant-projet étudié par le département de l’aménagement, du logement et de l’énergie, la commune ou des particuliers intéressés
-à développer le périmètre dans le cadre d’un processus de concertation avec ces derniers, les habitants, propriétaires et voisins du quartier ainsi que les associations et la commune
-concernées.(40)
+Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département (49)
+1 Le projet de plan localisé de quartier est élaboré par le département (49) de sa propre initiative ou sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le
+département(49), en collaboration avec la commune, et la commission d’urbanisme et les particuliers intéressés à développer le périmètre, sur la base d’un avant-projet étudié par le
+département(49), la commune ou des particuliers intéressés à développer le périmètre dans le cadre d’un processus de concertation avec ces derniers, les habitants, propriétaires et
+voisins du quartier ainsi que les associations et la commune concernées.(40)
 Elaboration du projet de plan localisé de quartier par la commune
 
 2 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
-effet, le Conseil administratif, le maire, élabore, en liaison avec le département de l’aménagement, du logement et de l’énergie et la commission d’urbanisme, un projet de plan localisé
-de quartier, dans le cadre d'un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les
-associations concernés. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan
-formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.(40)
+effet, le Conseil administratif, le maire, élabore, en liaison avec le département(49) et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d'un processus
+de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernés. Sur préavis du Conseil
+municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu
+d’engager la procédure prévue à l’article 6.(40)
 Proposition du Grand Conseil
 
-3 Lorsque le Grand Conseil le demande par voie de motion, le département de l’aménagement, du logement et de l’énergie (38) met au point un projet de plan localisé de quartier,
-conformément à l’alinéa 1 et en liaison avec les propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement
-du canton, le département de l’aménagement, du logement et de l’énergie (38) est tenu d’engager la procédure d’adoption prévue à l’article 6. (21)
+3 Lorsque le Grand Conseil le demande par voie de motion, le département (49) met au point un projet de plan localisé de quartier, conformément à l’alinéa 1 et en liaison avec les
+propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement du canton, le département(49) est tenu
+d’engager la procédure d’adoption prévue à l’article 6.(21)
 Art. 6 (16) Procédure d’adoption
 Enquête publique
 
@@ -264,22 +262,20 @@ dans la Feuille d’avis officielle. L’avis aux propriétaires n’indique que
 fonds n’est pas mentionné (dessertes, chemins privés).(45)
 Observations
 
-3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département de l’aménagement, du logement et de l’énergie (38) et adresser à
-ce dernier ses observations.(45)
+3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département (49) et adresser à ce dernier ses observations. (45)
 Préavis communal
 
-4 Simultanément à l’ouverture de l’enquête publique, le département de l’aménagement, du logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à
-l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département de l’aménagement, du logement et de l’énergie transmet en principe dans un délai de 60 jours, à la
-commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence vaut
-approbation sans réserve.(45)
+4 Simultanément à l’ouverture de l’enquête publique, le département (49) transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. A l’issue de
+l’enquête, le département (49) transmet en principe dans un délai de 60 jours, à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai
+de 45 jours à compter de la réception des observations. Son silence vaut approbation sans réserve.(45)
 5 L'enquête publique et l’avis aux propriétaires visés aux alinéas 1 et 2 sont toutefois facultatifs en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan
-localisé de quartier est compris dans celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département de l’aménagement, du
-logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis
-dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut approbation sans réserve.(45)
+localisé de quartier est compris dans celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département(49) transmet à la commune
+le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception
+du projet de plan. Son silence vaut approbation sans réserve.(45)
 Projet de décision
 
-6 Au terme de la procédure fixée aux alinéas 1 à 5, le département de l’aménagement, du logement et de l’énergie examine, en principe dans un délai de 90 jours, si des modifications
-doivent être apportées au projet de plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(45)
+6 Au terme de la procédure fixée aux alinéas 1 à 5, le département (49) examine, en principe dans un délai de 90 jours, si des modifications doivent être apportées au projet de plan
+localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(45)
 Modification d'un projet de plan localisé de quartier en cours de procédure
 
 7 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
@@ -302,7 +298,6 @@ c) procédure menée simultanément avec celle relative à un projet de modifica
 L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (45)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
 celle-ci en principe dans un délai de 90 jours à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
-
 est ensuite procédé conformément à l’alinéa 10.(45)
 Recours
 
@@ -310,9 +305,9 @@ Recours
 Concours avec une modification du régime des zones
 
 13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
-1987, le département de l’aménagement, du logement et de l’énergie(38) peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant
-sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette
-hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(45)
+1987, le département(49) peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle
+zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas
+approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil. (45)
 Adoption
 
 14 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
@@ -327,7 +322,7 @@ surfaces de plancher, réalisables selon ce plan, soient destinées à l’édif
 protection des locataires, du 4 décembre 1977. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
 Art. 7 (43) Recours
 Les modalités de recours prévues par les articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
-département de l’aménagement, du logement et de l’énergie, prises sur la base de la présente loi, ainsi qu’à celles du Fonds, prises sur la base de l’article 3A de la présente loi.
+département(49), prises sur la base de la présente loi, ainsi qu’à celles du Fonds, prises sur la base de l’article 3A de la présente loi.
 Art. 8 (2) Restrictions de droit public
 Les immeubles soumis aux dispositions de la présente loi sont grevés, conformément aux prescriptions réglementaires, des restrictions de droit public y relatives et des hypothèques
 légales garantissant le paiement des prestations dues et des amendes encourues; mention et inscriptions en sont faites au registre foncier.
@@ -378,6 +373,26 @@ Entrée en vigueur
 
 09.08.1957
 
+1. n.t. : 1, 7
+2. n. : 8-10; n.t. : 5
+3. n.t. : intitulé de la loi, 1-2, 6
+4. n.t. : 7
+5. n.t. : 5
+6. n.t. : 6/1
+7. n. : 5/3; n.t. : 5/2
+8. n. : 11; n.t. : intitulé de la loi, 1-3, 6
+9. n.t. : 3, 6/4
+10. n. : 2A; n.t. : 1-2, 3-5, 6
+11. n.t. : 7, 11/2
+12. n.t. : 6/7
+13. n. : 5A
+14. n. : (d. : 5A >> 6A) 5A,
+(d. : 6/9-12 >> 6/10-13) 6/9;
+n.t. : 6/1-4, 6/7-8, 6/10
+15. n.t. : dénomination du département (2A/1, 5/2, 7)
+16. n.t. : 2A/2, 6
+17. n.t. : 6/6
+
 23.06.1961
 16.11.1962
 12.12.1964
@@ -411,60 +426,124 @@ Entrée en vigueur
 28.04.1994
 23.01.1998
 11.06.1999
-16.03.2000
-06.04.2001
-30.08.2001
-27.06.2003
 
 25.06.1994
 21.03.1998
 01.01.2000
+
+18. n. : 3/3c; n.t. : 3/3a
+19. n.t. : 2
+20. n. : 12; n.t. : 3, 4/4
+
+16.03.2000
+06.04.2001
+30.08.2001
+
 13.05.2000
 02.06.2001
 27.10.2001
+
+21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15);
+n.t. : (d. : 6/11 >> 6/13), 6/4-12
+22. n.t. : 2/2, 6/13; a. : 2A
+
+27.06.2003
+
 23.08.2003
 
 01.04.2004
+
+29.05.2004
+
+23. n.t. : 3/4
+24. n. : (d. : 3/5-11 >> 3/6-12) 3/5,
+(d. : 12/1 >> 12/2) 12/1;
+n.t. : 3/3, 3/11-12
+25. n.t. : rectification selon 7C/1, B 2 05 (3, 5A, 7)
+
 01.04.2004
 27.08.2004
 
 29.05.2004
-29.05.2004
 26.10.2004
 
 30.05.2006
+
+30.05.2006
+
+26. n. : 4A
+27. n. : 2/3, 12/3; n.t. : 2/2
+
 24.05.2007
 18.09.2009
+
+31.07.2007
+24.11.2009
+
+28. n. : 3/1f; n.t. : 3/5
+29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
+
 07.03.2010
 18.05.2010
+
+05.08.2010
+18.05.2010
+
+30. n.t. : 2/1b
+31. n. : 2/4, 4B
+32. n.t. : rectification selon 7C/1, B 2 05 (3/6)
+
 19.11.2010
 23.06.2011
 15.05.2012
-03.09.2012
-04.03.2013
-16.05.2013
-11.11.2013
-14.03.2014
 
-30.05.2006
-31.07.2007
-24.11.2009
-05.08.2010
-18.05.2010
 18.01.2011
 30.08.2011
 15.05.2012
+
+33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
+34. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+
 03.09.2012
 04.03.2013
+
+03.09.2012
+04.03.2013
+
+35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5
+36. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+
+16.05.2013
+11.11.2013
+
 15.03.2014
 11.11.2013
+
+37. n. : 9/2, 9/3, 9/4, 12/4;
+n.t. : 5/1b, 9 (note), 12 (note)
+38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
+
+14.03.2014
+
 14.03.2014
 
 15.05.2014
+
+15.05.2014
+
+39. n.t. : rectification selon 7C/1, B 2 05 (5/2)
+a. annulation de la loi 11141
+(ad 5/1b, 9 (note), 9/2, 9/3, 9/4, 12 (note), 12/4)
+(Arrêt TF 1C_223/2014, 1C_225/2014, 1C_289/2014)
+40. n. : 3/1g, (d. : 3/2-12 >> 3/3-13) 3/2,
+(d. : 3/7-13 >> 3/8-14) 3/7, 4/5, 12/5;
+n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
+a. : 12/1
+41. n.t. : 4B/1
+
 01.09.2014
 15.01.2015
 
-15.05.2014
 01.09.2014
 15.01.2015
 
@@ -473,10 +552,23 @@ Entrée en vigueur
 21.03.2015
 
 23.01.2015
+
+21.03.2015
+
+42. n.t. : rectification selon 7C/1, B 2 05 (3/7)
+43. n. : 3A, 3B, 3C, 12/6, 12/7;
+n.t. : 2/1b, 3/2, 4/2, 7;
+a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c ( d. : 4/1b, 4/1d >> 4/1a-b), 4/3 ( d. : 4/4-5 >> 4/3-4)
+44. n. : 8A; n.t. : 5/1b, 9
+45. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
+n.t. : 6/4, 6/5, 6/6, 6/11
+46. n.t. : rectification selon 7C/1, B 2 05 (6/10 phr. 1, 6/10a, 6/10c)
+47. n.t. : 4A/4
+48. n.t. : 4B
+
 23.12.2015
 01.09.2016
 
-21.03.2015
 23.12.2015
 01.01.2017
 
@@ -494,67 +586,10 @@ Entrée en vigueur
 29.07.2017
 30.06.2018
 
+49. n.t. : rectification selon 7C/1, B 2 05 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7)
+
+04.09.2018
+
+04.09.2018
+
 Modifications et commentaire :
-1. n.t. : 1, 7
-2. n. : 8-10; n.t. : 5
-3. n.t. : intitulé de la loi, 1-2, 6
-4. n.t. : 7
-5. n.t. : 5
-6. n.t. : 6/1
-7. n. : 5/3; n.t. : 5/2
-8. n. : 11; n.t. : intitulé de la loi, 1-3, 6
-9. n.t. : 3, 6/4
-10. n. : 2A; n.t. : 1-2, 3-5, 6
-11. n.t. : 7, 11/2
-12. n.t. : 6/7
-13. n. : 5A
-14. n. : (d. : 5A >> 6A) 5A,
-(d. : 6/9-12 >> 6/10-13) 6/9;
-n.t. : 6/1-4, 6/7-8, 6/10
-15. n.t. : dénomination du département (2A/1, 5/2, 7)
-16. n.t. : 2A/2, 6
-17. n.t. : 6/6
-18. n. : 3/3c; n.t. : 3/3a
-19. n.t. : 2
-20. n. : 12; n.t. : 3, 4/4
-21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15);
-n.t. : (d. : 6/11 >> 6/13), 6/4-12
-22. n.t. : 2/2, 6/13; a. : 2A
-23. n.t. : 3/4
-24. n. : (d. : 3/5-11 >> 3/6-12) 3/5,
-(d. : 12/1 >> 12/2) 12/1;
-n.t. : 3/3, 3/11-12
-25. n.t. : rectification selon 7C/1, B 2 05 (3, 5A, 7)
-26. n. : 4A
-27. n. : 2/3, 12/3; n.t. : 2/2
-28. n. : 3/1f; n.t. : 3/5
-29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
-30. n.t. : 2/1b
-31. n. : 2/4, 4B
-32. n.t. : rectification selon 7C/1, B 2 05 (3/6)
-33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
-34. n.t. : rectification selon 7C/1, B 2 05 (11/2)
-35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5
-36. n.t. : rectification selon 7C/1, B 2 05 (12/2)
-37. n. : 9/2, 9/3, 9/4, 12/4;
-n.t. : 5/1b, 9 (note), 12 (note)
-38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
-39. n.t. : rectification selon 7C/1, B 2 05 (5/2)
-a. annulation de la loi 11141
-(ad 5/1b, 9 (note), 9/2, 9/3, 9/4, 12 (note), 12/4)
-(Arrêt TF 1C_223/2014, 1C_225/2014, 1C_289/2014)
-40. n. : 3/1g, (d. : 3/2-12 >> 3/3-13) 3/2,
-(d. : 3/7-13 >> 3/8-14) 3/7, 4/5, 12/5;
-n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
-a. : 12/1
-41. n.t. : 4B/1
-42. n.t. : rectification selon 7C/1, B 2 05 (3/7)
-43. n. : 3A, 3B, 3C, 12/6, 12/7;
-n.t. : 2/1b, 3/2, 4/2, 7;
-a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c ( d. : 4/1b, 4/1d >> 4/1a-b), 4/3 ( d. : 4/4-5 >> 4/3-4)
-44. n. : 8A; n.t. : 5/1b, 9
-45. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
-n.t. : 6/4, 6/5, 6/6, 6/11
-46. n.t. : rectification selon 7C/1, B 2 05 (6/10 phr. 1, 6/10a, 6/10c)
-47. n.t. : 4A/4
-48. n.t. : 4B
