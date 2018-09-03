@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 75.03"
 title: "Règlement instituant une commission consultative en matière d'addictions"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/171869/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31080"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ b) 7 représentants de l'Etat, soit :
 4° 1 représentant des Hôpitaux universitaires de Genève,
 5° 1 représentant du service de probation et d'insertion,
 6° 1 représentant de la police,
-7° 1 représentant du département de l'instruction publique, de la culture et du sport (8);
+7° 1 représentant du département de l'instruction publique, de la formation et de la jeunesse (11);
 c) 1 représentant du pouvoir judiciaire;
 d) 7 représentants des milieux privés ayant une expérience particulière dans ce domaine.
 2 Le président ainsi que 2 membres désignés par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
@@ -95,6 +95,7 @@ Entrée en vigueur
 18.05.2010
 12.12.2012
 25.06.2014
+04.09.2018
 
 13.02.1986
 14.12.1989
@@ -106,6 +107,7 @@ Entrée en vigueur
 18.05.2010
 19.12.2012
 02.07.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 3/1b, 3/1d
@@ -118,3 +120,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1b 3°, 3/1b 7°)
 9. n.t. : 1, 7
 10. n.t. : 3/1b 1°, 3/1b 3°
+11. n.t. : rectification selon 7C/1, B 2 05 (3/1b 7°)
