@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10.03"
 title: "Règlement sur les activités pouvant mettre en danger la santé"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179083/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31764"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l'ordonnance du Département fédéral de l'intérieur sur les objets destin�
 allumettes, les briquets et les articles de farces et attrapes, du 23 novembre 2005 (ci-après : l'ordonnance fédérale),
 arrête :
 Art. 1 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département de l'emploi, des affaires sociales et de la santé (3), soit pour lui la direction générale de la santé.
+L'autorité compétente pour l'exécution du présent règlement est le département de l'emploi et de la santé (4), soit pour lui la direction générale de la santé.
 Art. 2 Assujettissement
 1 Sont soumises au présent règlement les activités suivantes :
 a) le tatouage;
@@ -78,12 +78,15 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 15.05.2014
+04.09.2018
 
 18.05.2010
 01.01.2011
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
