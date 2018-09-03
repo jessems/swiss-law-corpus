@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/173959/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -146,8 +146,8 @@ b) les créances en restitution de prestations cantonales complémentaires à l�
 c) les créances découlant de la législation sur les allocations familiales.
 Art. 17(2) Sanctions
 1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à
-60 000 F.
-2 Le département de l'emploi, des affaires sociales et de la santé (7) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+60 000 francs.
+2 Le département de la cohésion sociale (10) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 Chapitre VII Voies de droit
@@ -209,9 +209,9 @@ Cotisations des salariés dont l'employeur n'est pas tenu de payer des cotisatio
 
 5 En dérogation à l'article 3, alinéa 4, de la présente loi et jusqu'au 31 décembre 2005, les cotisations des salariés dont l’employeur n’est pas tenu de payer des cotisations et les
 cotisations des indépendants sont :
-a) égales à la part du salarié lorsque le revenu de l’activité lucrative est inférieur à 60 000 F par année;
-b) égales à la part du salarié augmentée du 66% de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 F et 100 000 F par année;
-c) égales à la part du salarié augmentée du 75% de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 F par année.
+a) égales à la part du salarié lorsque le revenu de l’activité lucrative est inférieur à 60 000 francs par année;
+b) égales à la part du salarié augmentée du 66% de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 francs et 100 000 francs par année;
+c) égales à la part du salarié augmentée du 75% de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 francs par année.
 Allocations de maternité
 
 6 La présente loi s'applique lorsque l'accouchement est intervenu après son entrée en vigueur.
@@ -249,6 +249,7 @@ Entrée en vigueur
 15.05.2014
 22.09.2017
 26.01.2018
+04.09.2018
 
 28.02.2006
 27.01.2007
@@ -259,6 +260,7 @@ Entrée en vigueur
 15.05.2014
 01.05.2018
 01.04.2018
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (17)
@@ -270,3 +272,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (17/2)
 8. n. : 13/6
 9. n.t. : 7, 8/1
+10. n.t. : rectification selon 7C/1, B 2 05 (17/2)
