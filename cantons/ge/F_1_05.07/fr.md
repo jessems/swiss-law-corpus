@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2018-05-23"
-source: "https://www.lexfind.ch/tolv/180389/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
@@ -80,9 +80,9 @@ Art. 7 Piquets
 Art. 8 Indemnité pour responsabilités spéciales
 1 Les policiers et assistants de sécurité publique, hors cadres supérieurs, chargés de responsabilités particulières de par leur spécialisation peuvent être mis au bénéfice d'une
 indemnité.
-2 La liste des responsabilités particulières qui donnent lieu à l'indemnité est approuvée par l'office du personnel de l'Etat, sur proposition du département de la sécurité et de l'économie
-(ci-après : département). Elle est revue une fois par année civile.
-3 Le montant de l'indemnité, versée mensuellement, est fixé à 300 F, au prorata du taux d'activité.
+2 La liste des responsabilités particulières qui donnent lieu à l'indemnité est approuvée par l'office du personnel de l'Etat, sur proposition du département de la sécurité (3) (ci-après :
+département). Elle est revue une fois par année civile.
+3 Le montant de l'indemnité, versée mensuellement, est fixé à 300 francs, au prorata du taux d'activité.
 4 Le versement de l'indemnité cesse après 60 jours d'absence consécutifs.
 Art. 9 Débours
 1 En tant que la nature de leur activité le justifie, les policiers et les assistants de sécurité publique de certaines unités opérationnelles peuvent être mis au bénéfice d'une indemnité
@@ -108,10 +108,10 @@ c) la procédure ne soit pas dirigée contre l'Etat.
 3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
 Art. 9B (1) Etendue
 1 La prise en charge intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du département.
-2 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+2 La prise en charge s'élève au maximum à 100 000 francs par cas, comprenant :
 a) les frais de procédure;
-b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F de l'heure et un montant maximal de 25 000 F par instance.
-3 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du chef du département.
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 francs de l'heure et un montant maximal de 25 000 francs par instance.
+3 Dans des cas exceptionnels, un montant supérieur à 100 000 francs par cas peut être alloué après accord du chef du département.
 4 La prise en charge s'effectue sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la pertinence et la quotité des demandes de provision et des factures
 produites. Il peut demander au policier et à l'assistant de sécurité publique de les faire taxer.
 5 La personne bénéficiaire de la prise en charge cède à l'Etat les dépens qui lui ont été alloués. L'Etat procède par compensation sur le traitement selon l'article 40 du règlement
@@ -354,10 +354,13 @@ Entrée en vigueur
 
 31.08.2016
 16.05.2018
+04.09.2018
 
 01.09.2016
 23.05.2018
+04.09.2018
 
 Modifications :
 1. n. : section 3A du chap. I, 9A, 9B, 9C, 9D, 9E
 2. n. : (d. : 28/4-5 >> 28/6-7) 28/4, 28/5
+3. n.t. : rectification selon 7C/1, B 2 05 (8/2)
