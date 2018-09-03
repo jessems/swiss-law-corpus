@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174426/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -25,7 +25,8 @@ décrète ce qui suit :
 Chapitre I Industries permanentes
 Art. 1
 1 Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au
-préalable, se faire inscrire au département des finances (10). Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
+préalable, se faire inscrire au département des finances et des ressources humaines(17). Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un
+permis d’établissement.
 2 C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au registre du commerce dans les cas prévus par la loi.
 
 Section 1 Conditions
@@ -40,7 +41,7 @@ Art. 3
 
 Chapitre II Professions ambulantes et temporaires
 Art. 4 (11)
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de la sécurité et de l'économie (16) (ci-après :
+L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l'emploi et de la santé (17) (ci-après :
 département).
 
 Section 1 Professions ambulantes
@@ -96,8 +97,8 @@ Section 4 Prix et mode de paiement
 Art. 9
 1 Le prix des patentes est fixé par le département, en conformité du tableau ci-après, sous réserve des exceptions prévues par la présente loi et des prescriptions édictées à l’article 8
 en ce qui concerne la durée des patentes.
-2 C’est sous réserve des réductions de prix qui peuvent être accordées par le département, pour cause de maladie prolongée ou autre cas de force majeure dûment établie.
 
+2 C’est sous réserve des réductions de prix qui peuvent être accordées par le département, pour cause de maladie prolongée ou autre cas de force majeure dûment établie.
 3 Les communes fixent les conditions et les prix de location des emplacements concédés pour les étalages qui peuvent être exigés par elles à leur profit, indépendamment du prix
 réclamé par le canton pour la délivrance de la patente.
 Art. 10
@@ -116,7 +117,7 @@ lorsqu’elles sont faites dans un but purement artistique, scientifique ou de b
 Section 6 Patente spéciale pour fête
 Art. 13(4)
 1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage, d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci.
-2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 F (sous réserve d’une réduction de 50% pour les personnes
+2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 francs (sous réserve d’une réduction de 50% pour les personnes
 domiciliées dans le canton depuis 3 ans au moins).
 
 Section 7 Refus et retrait de la patente
@@ -176,11 +177,13 @@ estampes, objets d’art, librairie de luxe :
 Ire classe : par mois
 pour 3 mois
 II e classe : par mois
-pour 3 mois
 
 400 F
 1 000 F
 100 F
+
+pour 3 mois
+
 250 F
 
 pour 1 semestre
@@ -310,12 +313,11 @@ La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrée
 Section 2 Artisans ambulants et acheteurs à domicile
 Art. 22(4)
 Par jour
+Par semaine
 
 1,50 à
 
 30 F
-
-Par semaine
 
 6 à
 
@@ -389,23 +391,23 @@ Par mois
 
 Section 4 Patente pour la vente de spiritueux
 Art. 26(4)
-1 Le prix des patentes pour la vente des spiritueux est fixé à 150 F.
+1 Le prix des patentes pour la vente des spiritueux est fixé à 150 francs.
 2 Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans le canton de Genève qui prouvent, par une déclaration officielle, qu’ils
 possèdent une patente de vente au détail des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues aux négociants genevois.
 3 Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui justifient par une déclaration de l’autorité cantonale ou communale
 compétente qu’ils sont déjà soumis au droit d’inscription cantonal ou à une taxe municipale d’industrie. (Cette justification doit être mentionnée sur la patente avec l’indication du
 montant de ce droit ou de cette taxe).
-4 Dans le cas où la patente est délivrée gratuitement, il est perçu un émolument fixe de 5 F.
+4 Dans le cas où la patente est délivrée gratuitement, il est perçu un émolument fixe de 5 francs.
 
 Section 5 Appareils et distributeurs automatiques
 Art. 27(9)
-La taxe annuelle, non fractionnable, est de 30 à 100 F; toutefois, pour les distributeurs automatiques basés sur le jeu d’argent autorisé en vertu de l’article 14, alinéa 1, lettre e, de la
-présente loi, la taxe est de 500 à 1 500 F.
+La taxe annuelle, non fractionnable, est de 30 à 100 francs; toutefois, pour les distributeurs automatiques basés sur le jeu d’argent autorisé en vertu de l’article 14, alinéa 1, lettre e, de
+la présente loi, la taxe est de 500 à 1 500 francs.
 
 Section 6 Patentes pour marchandises énumérées à l’article 6, alinéa 2, lettre b
 Art. 28(4)
 1 La taxe est annuelle. Elle est délivrée au nom du tenancier du commerce principal, alors même que le commerce accessoire est exercé par une tierce personne.
-2 Taxe : 15 à 300 F, suivant l’importance du commerce principal.
+2 Taxe : 15 à 300 francs, suivant l’importance du commerce principal.
 3 Son paiement ne peut être fractionné.
 
 Section 7 Exonération partielle
@@ -428,8 +430,8 @@ Chapitre V(7)
 
 Chapitre VI Dispositions pénales
 Art. 38(4)
-1 Les contrevenants à la présente loi sont passibles de l'amende. (13)
 
+1 Les contrevenants à la présente loi sont passibles de l'amende. (13)
 2 En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et temporaires, il peut être immédiatement procédé, s’il n’est pas fourni de
 garanties suffisantes par le contrevenant, au séquestre des marchandises offertes en vente, de la recette provenant des entrées, du travail ou de la vente, ainsi que des instruments ou
 objets d’art qui sont en la possession du contrevenant; et cela jusqu’à solution définitive de la contravention dressée. En cas de non-paiement de l’amende, des droits et des frais,
@@ -488,6 +490,7 @@ Entrée en vigueur
 18.05.2010
 27.11.2011
 15.05.2014
+04.09.2018
 
 01.01.2000
 30.05.2006
@@ -495,6 +498,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2013
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : 22/2, 23
@@ -515,3 +519,4 @@ Création du rs/GE
 14. n.t. : rectification selon 7C/1, B 2 05 (4)
 15. a. : 12/2 phr. 2
 16. n.t. : rectification selon 7C/1, B 2 05 (4)
+17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4)
