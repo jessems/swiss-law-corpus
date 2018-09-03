@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/172623/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ conditions prévues par le droit national de l’un des fiancés et s’il est c
 Art. 3 (3) Enfant mort-né
 Un certificat médical émanant d'un médecin autorisé à pratiquer dans le canton de Genève doit être établi pour chaque naissance d'un enfant mort-né (art. 35, al. 5, OEC).
 Art. 4 (6) Service état civil et légalisations(12)
-La service état civil et légalisations (12) est placé sous la surveillance directe du département de la sécurité et de l’économie (10) (ci-après : département).
+Le service état civil et légalisations (12) est placé sous la surveillance directe du département de la sécurité (13) (ci-après : département).
 Art. 5 Office cantonal de l'état civil spécialisé
 L’office cantonal de l’état civil spécialisé est rattaché administrativement au service état civil et légalisations (12).
 Art. 6 Attributions du service état civil et légalisations (12)
@@ -219,6 +219,10 @@ vigueur
 01.09.2014
 01.01.2015
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
 2. n.t. : 2/1, 2/4, 6/a, 6/b, 6/e, 12, 13/2e, 15/1b, 16
@@ -236,3 +240,4 @@ a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
 11. n. : 13/2k; a. : 6/s
 12. n.t. : Remplacement de « service de l’état civil » par « service état civil et légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a, 7/c, 7/d, 7/e, 9, 12/1, 13/2a, 13/2h, 13/2i, 14,
 16/3, 17/1a, 19/2
+13. n.t. : rectification selon 7C/1, B 2 05 (4)
