@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2016-11-23"
-source: "https://www.lexfind.ch/tolv/172786/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/190394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ fiscales fédérales
 D 3 80.04
 
 Tableau historique
-du 30 décembre 1958 (a)
-(Entrée en vigueur : 1 er avril 1959)
+du 30 décembre 1958(a)
+(Entrée en vigueur : 1er avril 1959)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur l’impôt anticipé, du 13 octobre 1965, (34)
@@ -59,8 +59,8 @@ Commission fédérale de remise
 
 2 Lorsque le montant en cause excède la somme fixée par le Département fédéral des finances, la décision sur la demande de remise est du ressort de la commission fédérale de
 remise (art. 102, al. 4, et art. 167, al. 3, de la loi fédérale).
-3 Le conseiller d’Etat chargé du département des finances désigne, sur proposition de l’administration fiscale cantonale, le représentant cantonal à la commission fédérale de remise de
-l’impôt fédéral direct (art. 102, al. 4, de la loi fédérale).
+3 Le conseiller d’Etat chargé du département des finances et des ressources humaines (35) désigne, sur proposition de l’administration fiscale cantonale, le représentant cantonal à la
+commission fédérale de remise de l’impôt fédéral direct (art. 102, al. 4, de la loi fédérale).
 Art. 8 (21) Inventaire au décès
 L’autorité fiscale compétente au sens de l’article 159 de la loi fédérale est l’administration fiscale cantonale. L’apposition des scellés (art. 156, al. 2, de la loi fédérale) est du ressort de
 la Justice de paix (art. 94 à 105 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012(32)).
@@ -76,7 +76,7 @@ Chapitre II(4) Impôt anticipé
 (Loi fédérale sur l’impôt anticipé, du 13 octobre 1965)
 Art. 11(34) Office cantonal de l’impôt anticipé
 Les fonctions de l'office cantonal de l'impôt anticipé, visées à l’article 35, alinéa 3, de la loi fédérale sur l’impôt anticipé, du 13 octobre 1965 (ci‑après : LIA), sont assumées, sous la
-direction du conseiller d'Etat chargé du département des finances, par l'administration fiscale cantonale.
+direction du conseiller d'Etat chargé du département des finances et des ressources humaines(35), par l'administration fiscale cantonale.
 Art. 12(4) Compétences
 1 L’office cantonal de l’impôt anticipé a les compétences qui lui sont conférées par la LIA et par l’ordonnance d’exécution de ladite loi (ci-après : OIA). A cet effet l’office cantonal de
 l’impôt anticipé :
@@ -88,14 +88,14 @@ d) pourvoit à la conservation de la comptabilité de même que des documents et
 conformément à l’OIA;
 e) dénonce à l’administration fédérale des contributions les infractions prévues aux articles 61 et suivants LIA;
 f) est l’autorité compétente pour infliger l’amende prévue à l’article 67, alinéa 3, LIA.
+
 Contestation d’une décision de remboursement liée à une décision de taxation
 
 2 Conformément à l'article 55 LIA, lorsque la décision de remboursement a été liée à une décision de taxation, la procédure de réclamation et la procédure de recours au Tribunal
 administratif de première instance (y compris les délais) sont réglées par les dispositions du titre IV et du chapitre I du titre V de la loi de procédure fiscale, du 4 octobre 2001.(34)
-
 Art. 13(4) Règlement de comptes avec la Confédération
-En application de l’article 57, alinéa 1, LIA, le département des finances (20) adresse à la Confédération le relevé des montants d’impôt anticipé qui ont été remboursés par l’office
-cantonal de l’impôt anticipé.
+En application de l’article 57, alinéa 1, LIA, le département des finances et des ressources humaines (35) adresse à la Confédération le relevé des montants d’impôt anticipé qui ont été
+remboursés par l’office cantonal de l’impôt anticipé.
 Art. 14(4) Paiement aux contribuables
 La caisse de l’Etat effectue les remboursements en espèces sur l’ordre de l’office cantonal de l’impôt anticipé.
 Art. 15(4) Commission de recours
@@ -118,8 +118,7 @@ Section 1(23) Redevance pour le trafic des poids lourds
 (Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997 (ci-après : LRPL), et ordonnance fédérale concernant une redevance
 sur le trafic des poids lourds liée aux prestations, du 6 mars 2000 (ci-après : ORPL))
 Art. 17A(23) Autorité compétente
-Le département de l’environnement, des transports et de l’agriculture (33) (ci‑après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci
-incombe au canton.
+Le département des infrastructures (35) (ci-après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au canton.
 Art. 17B(23) Paiement et remboursement de la redevance
 1 Le département perçoit la redevance forfaitaire pour les véhicules qui stationnent sur le territoire du canton, conformément aux articles 30 et 31, ORPL.
 2 Dans les cas visés aux articles 32 et 33, ORPL, le département est compétent pour rembourser la redevance.
@@ -163,6 +162,7 @@ communaux visés ci-dessus.
 Art. 23(2)
 
 Chapitre IV Dispositions finales et transitoires
+
 Art. 24 Clause abrogatoire
 Sont abrogés les arrêtés suivants, dont le texte est incorporé dans le présent règlement :
 a) ordonnance cantonale d’application de l’arrêté du Conseil fédéral concernant la perception d’un impôt pour la défense nationale, du 28 février 1941;
@@ -186,6 +186,25 @@ Entrée en vigueur
 
 01.04.1959
 
+1. n.t. : 5/1-2, 5/4, 6 phr.1, 10/a
+2. a. : chap. III, 23 (ACE)
+3. n.t. : 1, 3
+4. n. : chap. III;
+n.t. : chap. II (11-17), 18;
+a. : 19-22
+5. n.t. : 5/4
+6. n. : 19-20
+7. a. : 10
+8. n.t. : 5/4
+9. n.t. : 18
+10. n. : 10
+11. n.t. : 19
+12. n.t. : chap. I, 1, 2/a, 2/e, 4/1, 6, 8, 9/1
+13. n.t. : 7
+14. n. : chap. IIA (17A-17D)
+15. n.t. : 7
+16. n.t. : 1, 3
+
 30.12.1958
 11.09.1959
 12.01.1960
@@ -208,13 +227,6 @@ Entrée en vigueur
 10.12.1984
 07.12.1987
 29.06.1988
-26.04.1989
-11.04.1990
-24.11.1993
-22.12.1993
-28.11.1994
-14.10.1998
-29.11.2000
 
 01.01.1966
 16.12.1967
@@ -228,74 +240,90 @@ Entrée en vigueur
 01.01.1985
 17.12.1987
 01.08.1988
-04.05.1989
-01.01.1990
-02.12.1993
-01.01.1994
-01.01.1995
-22.10.1998
-01.01.2001
 
-28.02.2006
-11.11.2008
-08.12.2008
-15.12.2008
-18.05.2010
-01.01.2011
-06.04.2011
-03.09.2012
-09.09.2013
-15.05.2014
-16.11.2016
-
-28.02.2006
-11.11.2008
-01.01.2009
-01.01.2009
-18.05.2010
-01.01.2011
-14.04.2011
-03.09.2012
-09.09.2013
-15.05.2014
-23.11.2016
-
-a. approuvé par le Département fédéral des finances et des douanes le 24.09.1959
-Modifications :
-1. n.t. : 5/1-2, 5/4, 6 phr.1, 10/a
-2. a. : chap. III, 23 (ACE)
-3. n.t. : 1, 3
-4. n. : chap. III;
-n.t. : chap. II (11-17), 18;
-a. : 19-22
-5. n.t. : 5/4
-6. n. : 19-20
-7. a. : 10
-8. n.t. : 5/4
-9. n.t. : 18
-10. n. : 10
-11. n.t. : 19
-12. n.t. : chap. I, 1, 2/a, 2/e, 4/1, 6, 8, 9/1
-13. n.t. : 7
-14. n. : chap. IIA (17A-17D)
-15. n.t. : 7
-16. n.t. : 1, 3
 17. a. : 5/4
 18. n. : 12/2, n.t. : 11
 19. n.t. : 5/2-3
+
+26.04.1989
+11.04.1990
+24.11.1993
+
+04.05.1989
+01.01.1990
+02.12.1993
+
 20. n.t. : dénomination du département (11/1, 13, 17A/1)
 21. n.t. : chap. I (1-10)
+
+22.12.1993
+28.11.1994
+
+01.01.1994
+01.01.1995
+
 22. n.t. : 18
 23. n. : section 1-2 du chap. IIA, 17E;
 n.t. : chap. IIA, 17A-17D
 24. n.t. : rectification selon 7C/1, B 2 05 (17A)
+
+14.10.1998
+29.11.2000
+
+22.10.1998
+01.01.2001
+
+28.02.2006
+
+28.02.2006
+
 25. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2)
 26. n.t. : 7/1
+
+11.11.2008
+08.12.2008
+
+11.11.2008
+01.01.2009
+
 27. n. : 15/2; n.t. : 5/1, 15/1
 28. n.t. : rectification selon 7C/1, B 2 05 (17A)
+
+15.12.2008
+18.05.2010
+
+01.01.2009
+18.05.2010
+
 29. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 8, 9/2, 15/1)
 30. n.t. : 17D
+
+01.01.2011
+06.04.2011
+
+01.01.2011
+14.04.2011
+
 31. n.t. : rectification selon 7C/1, B 2 05 (17A)
 32. n.t. : rectification selon 7C/1, B 2 05 (8)
+
+03.09.2012
+09.09.2013
+
+03.09.2012
+09.09.2013
+
 33. n.t. : rectification selon 7C/1, B 2 05 (17A)
 34. n. : cons.; n.t. : 11, 12/2
+35. n.t. : rectification selon 7C/1, B 2 05 (7/3, 11, 13, 17A)
+
+15.05.2014
+16.11.2016
+04.09.2018
+
+15.05.2014
+23.11.2016
+04.09.2018
+
+a. approuvé par le Département fédéral des finances et des douanes le 24.09.1959
+Modifications :
