@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/171604/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -225,7 +225,7 @@ b) le conseil est saisi d’une demande de préavis selon l’article 22.
 Art. 19(27) Procédure devant le conseil
 1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
 2 Le président peut classer les dénonciations qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le dénonciateur
-persiste. Si le conseil estime que la dénonciation est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au dénonciateur une amende de 1 000 F au plus.
+persiste. Si le conseil estime que la dénonciation est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au dénonciateur une amende de 1 000 francs au plus.
 3 Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.
 4 Le conseil ne peut prononcer une sanction disciplinaire sans avoir auparavant entendu le magistrat mis en cause, ainsi que le plaignant, lesquels peuvent se faire assister d’un avocat.
 5 Les décisions sont communiquées au dénonciateur, pour information.
@@ -234,7 +234,7 @@ Art. 20 Sanctions disciplinaires
 décisions du conseil est passible des sanctions disciplinaires suivantes :
 a) l’avertissement;
 b) le blâme;
-c) l’amende jusqu’à 40 000 F;
+c) l’amende jusqu’à 40 000 francs;
 d) la destitution.
 2 Ces sanctions peuvent être combinées.
 3 La poursuite et la sanction disciplinaires se prescrivent par 7 ans.
@@ -456,7 +456,7 @@ Art. 55 Inscription au budget de l’Etat
 financière de l’Etat, du 4 octobre 2013(29).
 Art. 56 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
-2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19).
+2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (31).
 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 Titre VA(20) Contrôle interne et surveillance
@@ -560,7 +560,7 @@ e) disposent de qualifications et d’aptitudes particulières en matière de m�
 f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
-a) d’un représentant du département de la sécurité et de l’économie (19), désigné par le Conseil d’Etat;
+a) d’un représentant du département de la sécurité (31), désigné par le Conseil d’Etat;
 b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 c) de 4 médiateurs, désignés par le Conseil d’Etat.
 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
@@ -596,8 +596,8 @@ le Conseil d’Etat.
 2 Les sanctions peuvent consister, selon la gravité du manquement, en :
 a) un avertissement;
 b) un blâme;
-c) une amende jusqu’à 10 000 F;
-d) une radiation provisoire pour un an ou plus;
+c) une amende jusqu’à 10 000 francs;
+d) une radiation provisoire pour 1 an ou plus;
 e) une radiation définitive.
 
 3 Ces sanctions peuvent être combinées.
@@ -1106,7 +1106,7 @@ m) les juges titulaires et les juges suppléants de la Cour d’appel de la magi
 3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction
 immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice
 dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices
-des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11)
+des poursuites et des faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11)
 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et
 les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5)
 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi.
@@ -1233,8 +1233,10 @@ n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3;
 n.t. : 124/b
 29. n.t. : rectification selon 7C/1, B 2 05 (55/2)
 30. n.t. : 91/1
+31. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
 
 25.11.2016 28.01.2017
 01.01.2018
 17.05.2017 17.05.2017
 02.06.2017 01.09.2017
+04.09.2018 04.09.2018
