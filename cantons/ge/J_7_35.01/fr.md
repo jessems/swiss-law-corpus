@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 35.01"
 title: "Règlement d’exécution de la loi concernant les Rentes genevoises – Assurance pour la vieillesse"
 lang: "fr"
-version: "2016-06-08"
-source: "https://www.lexfind.ch/tolv/171436/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/171437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31036"
 format: "pdf"
 ---
@@ -25,7 +25,8 @@ arrête :
 
 Chapitre I Champ d’application et règles générales
 Art. 1 Département compétent
-Le département des finances (1) (ci-après : département) est chargé de l’exécution de la loi concernant les Rentes genevoises – Assurance pour la vieillesse, du 3 décembre 1992 (ciaprès : la loi), et du présent règlement.
+Le département des finances et des ressources humaines (8) (ci-après : département) est chargé de l’exécution de la loi concernant les Rentes genevoises – Assurance pour la
+vieillesse, du 3 décembre 1992 (ci-après : la loi), et du présent règlement.
 Art. 2 (5) Types de contrats de rentes
 1 Les contrats de rentes mentionnés à l'article 2, alinéa 2, de la loi comprennent notamment :
 a) des rentes immédiates et différées, avec ou sans restitution;
@@ -125,6 +126,7 @@ Entrée en vigueur
 26.08.2009
 15.05.2013
 01.06.2016
+04.09.2018
 
 01.01.1994
 11.07.1996
@@ -133,6 +135,7 @@ Entrée en vigueur
 03.09.2009
 22.05.2013
 08.06.2016
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (1)
@@ -142,3 +145,4 @@ Modifications :
 5. n. : 9A/3; n.t. : 2, 4 (note), 5, 10/1
 6. n. : cons.; n.t. : 12
 7. n. : 12/2
+8. n.t. : rectification selon 7C/1, B 2 05 (1)
