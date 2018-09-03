@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/177530/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -340,8 +340,8 @@ Les frais et émoluments liés à des autorisations et attestations au profit de
 Art. 16 Manifestations d'utilité publique ou de bienfaisance
 Les frais et émoluments liés à une manifestation d'utilité publique ou de bienfaisance peuvent être remis, partiellement ou totalement.
 Art. 17(3) Compétence
-La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus auxarticles 14, 15 et 15A, le secrétariat général du département de la sécurité
-et de l'économie sur ceux prévus à l'article 16.
+La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus auxarticles 14, 15 et 15A, le secrétariat général du département de la
+sécurité(4) sur ceux prévus à l'article 16.
 
 Chapitre V Autorisations et attestations
 Art. 18 Police administrative
@@ -353,9 +353,7 @@ de tourisme lourdes, du 6 mai 1981 :
 25 F
 
 1° dispense de l’obligation de tenir le livret de travail :
-
 50 F
-
 2° renouvellement du livret de travail :
 
 25 F
@@ -379,12 +377,11 @@ e) attestation pour l'assurance après dépôt de plainte :
 f) délivrance d'une autorisation de vol d’aéronef avec occupant (hélicoptère, parachute, montgolfière, tout autre type d’aéronef) :
 1° vol :
 
-2° toute demande d'autorisation nécessitant des heures et un engagement de personnel conséquents est facturée par heure ou fraction d'heure conformément à
-l'article 8, lettre B, lettre a.(3)
-
 150 F à
 900 F
 
+2° toute demande d'autorisation nécessitant des heures et un engagement de personnel conséquents est facturée par heure ou fraction d'heure conformément à
+l'article 8, lettre B, lettre a.(3)
 g) délivrance d'une autorisation de vol d'aéronef sans occupant :
 1° 1 er vol :
 
@@ -484,6 +481,10 @@ Entrée en vigueur
 07.03.2018
 05.05.2018
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n. : 5A, 8/A j;
 n.t. : 7/1, 7/3, 18/f;
@@ -491,6 +492,7 @@ a. : 18/i (d. : 18/j-l >> 18/i-k)
 2. n. : 8/B g
 3. n. : 15A, ( d. : 18/g-k >> 18/h-l) 18/g;
 n.t. : 11/a, 17, 18/f
+4. n.t. : rectification selon 7C/1, B 2 05 (17)
 
 ANNEXE (art. 2, al. 2)
 
