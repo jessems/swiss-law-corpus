@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/172939/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
@@ -33,14 +33,13 @@ Art. 1 (1) Adhésion
 Art. 2 (5) Compétence
 1 Le Conseil d'Etat est compétent pour soumettre aux règles du concordat la protection et la surveillance exercée, sous contrat de travail, par les employés engagés par un employeur
 dans des stades ou des autres lieux où sont exercées des activités sportives (art. 5, al. 3, lettre a, du concordat).
-2 Le département de la sécurité et de l’économie (6) (ci-après : département) est chargé de l'application du concordat et de la présente loi, ainsi que des relations avec les cantons
-concordataires.
+2 Le département de la sécurité (8) (ci-après : département) est chargé de l'application du concordat et de la présente loi, ainsi que des relations avec les cantons concordataires.
 
 Chapitre II Dispositions particulières
 Art. 3 (1)
 Art. 4 Amende administrative
-1 Le département peut infliger une amende administrative d'un montant maximum de 60 000 F à celui qui contrevient aux dispositions du concordat, de ses directives d'application ou de
-la législation cantonale applicable (art. 13, al. 3, lettre c, du concordat).(5)
+1 Le département peut infliger une amende administrative d'un montant maximum de 60 000 francs à celui qui contrevient aux dispositions du concordat, de ses directives d'application
+ou de la législation cantonale applicable (art. 13, al. 3, lettre c, du concordat).(5)
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes
@@ -48,7 +47,7 @@ responsables.
 
 Chapitre III Dispositions finales et transitoires
 Art. 5 Dispositions d’application
-Le Conseil d’Etat édicte, par voie réglementaire, les dispositions complémentaires nécessaires et fixe les émoluments dans une limite comprise entre 50 F et 1 000 F. La limite
+Le Conseil d’Etat édicte, par voie réglementaire, les dispositions complémentaires nécessaires et fixe les émoluments dans une limite comprise entre 50 francs et 1 000 francs. La limite
 maximale est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la présente loi, selon l’indice genevois des prix à la consommation
 Art. 6 Clause abrogatoire
 La loi sur la profession d’agent de sécurité privé, du 15 mars 1985, est abrogée.
@@ -98,6 +97,7 @@ Entrée en vigueur
 07.06.2013
 15.05.2014
 23.01.2015
+04.09.2018
 
 01.09.2004
 30.05.2006
@@ -106,6 +106,7 @@ Entrée en vigueur
 01.04.2014
 15.05.2014
 21.03.2015
+04.09.2018
 
 Modifications :
 1. n.t. : 1°-3°cons., 1, 4/1a-b, 8; a. : 3
@@ -115,3 +116,4 @@ Modifications :
 5. n. : 1/3, 8/4, 8/5, 8/6, 8/7; n.t. : 2, 4/1
 6. n.t. : rectification selon 7C/1, B 2 05 (2)
 7. n.t. : 3°cons.
+8. n.t. : rectification selon 7C/1, B 2 05 (2/2)
