@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/177278/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -295,131 +295,183 @@ Art. 11C(243) Taux de la part privilégiée
 La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2018 :
 1. Aire-la-Ville
 
-80% 24. Gy
+80%
+
+24. Gy
 
 80%
 
 2. Anières
 
-20% 25. Hermance
+20%
+
+25. Hermance
 
 57%
 
 3. Avully
 
-80% 26. Jussy
+80%
+
+26. Jussy
 
 59%
 
 4. Avusy
 
-80% 27. Laconnex
+80%
+
+27. Laconnex
 
 75%
 
 5. Bardonnex
 
-80% 28. Lancy
+80%
+
+28. Lancy
 
 60%
 
 6. Bellevue
 
-38% 29. Meinier
+38%
+
+29. Meinier
 
 66%
 
 7. Bernex
 
-80% 30. Meyrin
+80%
+
+30. Meyrin
 
 39%
 
 8. Carouge
 
-27% 31. Onex
+27%
+
+31. Onex
 
 80%
 
 9. Cartigny
 
-70% 32. Perly-Certoux
+70%
+
+32. Perly-Certoux
 
 59%
 
 10. Céligny
 
-27% 33. Plan-les-Ouates
+27%
+
+33. Plan-les-Ouates
 
 20%
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 29%
+80%
 
-12. Chêne-Bougeries 26% 35. Presinge
+34. Pregny-Chambésy
+
+29%
+
+12. Chêne-Bougeries
+
+26%
+
+35. Presinge
 
 32%
 
 13. Chêne-Bourg
 
-76% 36. Puplinge
+76%
+
+36. Puplinge
 
 73%
 
 14. Choulex
 
-55% 37. Russin
+55%
+
+37. Russin
 
 48%
 
 15. Collex-Bossy
 
-80% 38. Satigny
+80%
+
+38. Satigny
 
 27%
 
-16. Collonge-Bellerive 20% 39. Soral
+16. Collonge-Bellerive
+
+20%
+
+39. Soral
 
 75%
 
 17. Cologny
 
-20% 40. Thônex
+20%
+
+40. Thônex
 
 60%
 
 18. Confignon
 
-80% 41. Troinex
+80%
+
+41. Troinex
 
 53%
 
 19. Corsier
 
-28% 42. Vandœuvres
+28%
+
+42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-80% 43. Vernier
+80%
+
+43. Vernier
 
 79%
 
 21. Genève
 
-28% 44. Versoix
+28%
+
+44. Versoix
 
 75%
 
 22. Genthod
 
-20% 45. Veyrier
+20%
+
+45. Veyrier
 
 47%
 
-23. Grand-Saconnex 41%
+23. Grand-Saconnex
+
+41%
 
 Art. 12(243) Péréquation centimes additionnels 2018
 Le nombre de centimes additionnels à percevoir en 2018 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
@@ -919,7 +971,7 @@ La commission permanente visée à l’article 307B, alinéa 8, de la loi est co
 a) le conseiller administratif chargé des finances de la Ville de Genève qui la préside, lequel peut se faire représenter par une personne de son choix; (213)
 b) le chef du service de la taxe professionnelle communale de la Ville de Genève qui en est le secrétaire;
 c) l’adjoint à la direction du service de la taxe professionnelle communale de la Ville de Genève;
-d) un membre représentant le département des finances (166);
+d) un membre représentant le département des finances et des ressources humaines (245);
 e) un membre délégué par l’Association des communes genevoises;
 f) 3 représentants des milieux économiques.
 Art. 13A Rémunération des membres(242)
@@ -942,12 +994,12 @@ indigents, sont exemptées de la taxe personnelle conformément à l’article 3
 Art. 27 Chômeurs
 1 Les contribuables qui ont chômé plus de 6 mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
 demander l’exonération de la taxe personnelle pour ladite année.
-2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les 30 jours qui suivent la fin de la période de 6 mois de
-chômage.
+2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances et des ressources humaines (245) dans les 30 jours qui suivent la fin de la
+période de 6 mois de chômage.
 3 La présente disposition ne dispense pas les contribuables, au bénéfice d’un permis de séjour, qui sont en cours de période de chômage inférieure à six mois, de l’obligation de payer
 la taxe personnelle lors du renouvellement du permis.
 4 Dans ce cas, si la période de chômage se prolonge au-delà de 6 mois, il en est tenu compte lors du renouvellement du permis l’année suivante; les dispenses de paiement sont
-accordées par le département des finances(166).
+accordées par le département des finances et des ressources humaines(245).
 
 Chapitre II Impôt sur les chiens
 Art. 27A(228)
@@ -956,7 +1008,7 @@ Art. 28(228) Perception de l'impôt et des taxes
 2 La délivrance de la marque de contrôle, aux conditions énoncées par l'article 16, alinéa 4, de la loi sur les chiens, du 18 mars 2011, est indépendante du paiement de l'impôt par le
 contribuable.
 3 Les détenteurs de chiens exonérés du paiement de l'impôt selon l'article 394 de la loi, qui demeurent toutefois soumis au paiement des taxes destinées à lutter contre les épizooties
-et à la couverture des dommages provoqués par les chiens errants, acquittent un émolument de perception de 5 F.
+et à la couverture des dommages provoqués par les chiens errants, acquittent un émolument de perception de 5 francs.
 Art. 28A(228)
 Art. 29(228) Commune déterminante pour la perception des centimes additionnels
 Est déterminante pour la perception des centimes additionnels communaux la commune de domicile du détenteur au moment de la taxation.
@@ -967,13 +1019,13 @@ Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
 Art. 29B Rétrocession aux communes(242)
-Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
-la délivrance du signe distinctif.
+Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 francs prélevée sur l’impôt perçu à l’occasion
+de la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département de l’environnement, des transports et de l’agriculture (236), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt
-sur les véhicules à moteur et sur leurs remorques.
+Le département des infrastructures (245), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur
+leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
@@ -981,24 +1033,22 @@ b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 k
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
-détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de l’environnement, des
-transports et de l’agriculture(236).
+détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département des infrastructures(245).
 2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422,
 al. 1, de la loi), s’ils sont utilisés exclusivement pour l’activité foraine.
 3 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice
-d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département de
-l’environnement, des transports et de l’agriculture(236) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de
-Genève.
+d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département des
+infrastructures(245) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
 4 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la valeur fixée par arrêté du Conseil d’Etat.
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
-7 Sous l’égide du département de l’environnement, des transports et de l’agriculture (236), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil
-d’Etat. Il est composé comme suit :
+7 Sous l’égide du département des infrastructures (245), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme
+suit :
 a) 1 représentant de la direction générale des véhicules (236);
 b) 1 représentant de l’office cantonal de l’énergie (233);
 c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants (230).
 Art. 33(193) Frais de rappel
-Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
+Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bordereau.
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
@@ -1007,11 +1057,11 @@ médecin cantonal, établissant qu’après examen, le véhicule a été reconnu
 ambulance.
 Art. 37(193) Plaques professionnelles(218)
 1 Les détenteurs de plaques professionnelles paient un impôt annuel de :
-a) 100 F pour les motocycles, y compris les motocycles légers;
-b) 50 F pour les motocycles légers seulement;
-c) 100 F pour les tracteurs agricoles et les véhicules agricoles;
-d) 430 F pour les autres véhicules à moteur;
-e) 130 F pour les remorques et semi-remorques.
+a) 100 francs pour les motocycles, y compris les motocycles légers;
+b) 50 francs pour les motocycles légers seulement;
+c) 100 francs pour les tracteurs agricoles et les véhicules agricoles;
+d) 430 francs pour les autres véhicules à moteur;
+e) 130 francs pour les remorques et semi-remorques.
 2 Les articles 413, 423, 424, 425, 429, 430 et 430A de la loi sont applicables aux impôts prévus par le présent article. (218)
 Art. 38(46)
 Art. 39(2) Barème applicable
@@ -1019,8 +1069,7 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département de l’environnement, des transports et de l’agriculture (236), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt
-sur les bateaux.
+Le département des infrastructures (245), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1032,12 +1081,11 @@ contrôle.(136)
 5 Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
 6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 Art. 43(193) Non-paiement de l’impôt
-1 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
+1 Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bordereau.
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
 Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à la direction générale des véhicules (236).
-
 Art. 45A(218)
 
 Chapitre IV(125)
@@ -1652,6 +1700,7 @@ a. : 12A/1 (n° : 103)
 n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 155, 156, 157, 159, 165, 169)
 243. n.t. : 11C, 12
 244. n.t. : 12A/1 (n° : 3, 7, 12, 27, 40, 42, 46, 63, 66, 80)
+245. n.t. : rectification selon 7C/1, B 2 05 (13/d, 27/2, 27/4, 30, 32/1, 32/3, 32/7 phr. 1, 40)
 
 15.02.2014 15.02.2014
 03.12.2014 01.01.2015
@@ -1667,3 +1716,4 @@ n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 15
 21.12.2016 01.01.2017
 15.11.2017 01.01.2018
 20.12.2017 01.01.2018
+04.09.2018 04.09.2018
