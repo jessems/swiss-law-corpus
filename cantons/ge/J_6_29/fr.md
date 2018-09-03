@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/178144/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31676"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ Art. 6 Participation des parents
 1 La participation financière des parents, pour la garde dans les crèches, est fixée en fonction de leur capacité économique.
 2 Les structures d'accueil travaillent en étroite collaboration avec les parents et encouragent leur participation active.
 Art. 7 Autorisation d'ouverture et surveillance des structures d'accueil
-1 Le département de l'instruction publique, de la culture et du sport (ci-après : département) autorise et surveille les structures d'accueil et les structures de coordination d'accueil
-familial de jour sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial.(6)
+1 Le département de l'instruction publique, de la formation et de la jeunesse (8) (ci-après : département) autorise et surveille les structures d'accueil et les structures de coordination
+d'accueil familial de jour sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial.(6)
 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département.
 3 Le règlement détermine la procédure.
 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
@@ -159,8 +159,10 @@ Entrée en vigueur
 01.09.2011
 
 15.10.2015
+04.09.2018
 
 19.12.2015
+04.09.2018
 
 Modifications :
 1. n.t. : 15
@@ -171,3 +173,4 @@ Modifications :
 6. n. : (d. : 11 >> 12) 11;
 n.t. : intitulé de la loi, 1/a, 2/2, 3/1, 4, 7/1, 9, 10, 12/3, 12/4
 7. n.t. : 18
+8. n.t. : rectification selon 7C/1, B 2 05 (7/1)
