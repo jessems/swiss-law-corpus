@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2018-02-14"
-source: "https://www.lexfind.ch/tolv/179820/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -46,15 +46,15 @@ Art. 2A (8) Terminologie
 1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
 Art. 2B (8) Attestations et duplicatas
-1 Le département de l’instruction publique, de la culture et du sport (ci-après : département) est autorisé à percevoir un émolument de 30 F pour toute demande de duplicatas relatifs
-aux documents suivants :
+1 Le département de l’instruction publique, de la formation et de la jeunesse (12) (ci-après : département) est autorisé à percevoir un émolument de 30 francs pour toute demande de
+duplicatas relatifs aux documents suivants :
 a) un titre (certificat, diplôme ou attestation) délivré;
 b) un bulletin de notes;
 c) un procès-verbal du titre.
-2 Il est également autorisé à percevoir un émolument de 10 F pour l'établissement des documents suivants :
+2 Il est également autorisé à percevoir un émolument de 10 francs pour l'établissement des documents suivants :
 a) une attestation de scolarité;
 b) une carte d'élève.
-3 Lorsque la requête implique des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 10 F par demi-heure supplémentaire.
+3 Lorsque la requête implique des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 10 francs par demi-heure supplémentaire.
 
 Chapitre II Direction du cycle d'orientation
 Art. 3 Direction générale
@@ -762,3 +762,5 @@ a. : 18, 26, 33, 67/3
 11. n. : (d. : 25-25A >> 25A-26) 25, 25B, 79/4;
 07.02.2018 14.02.2018
 n.t. : 25A (note)
+12. n.t. : rectification selon 7C/1, B 2 05 (2B/1 phr. 1)
+04.09.2018 04.09.2018
