@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/177228/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/177229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ l’association;
 d) les appels de fonds effectués soit au moyen de listes de souscriptions déposées dans des établissements ouverts au public, soit au moyen de souscriptions ouvertes dans les
 journaux ou publications, soit par l’envoi de chèques postaux.
 Art. 3 Autorisation préalable
-1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de la sécurité et de l’économie (12), soit pour lui le service de police du commerce et de
-lutte contre le travail au noir (13) (ci-après : service). (9)
+1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de l'emploi et de la santé (14), soit pour lui le service de police du commerce et de lutte
+contre le travail au noir(13) (ci-après : service). (9)
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d’utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4 Requête
@@ -92,9 +92,9 @@ observe pas les conditions.
 Art. 12(8)
 Art. 13 Concours d’enfants
 1 Celui qui désire faire appel, pour une vente d'insignes ou d'objets analogues, au concours d'enfants en âge de scolarité obligatoire, doit en obtenir l'autorisation du département de
-l'instruction publique, de la culture et du sport(10).(8)
+l'instruction publique, de la formation et de la jeunesse(14).
 
-2 Les modalités de la vente doivent être approuvées par le département de l’instruction publique, de la culture et du sport (10).
+2 Les modalités de la vente doivent être approuvées par le département de l’instruction publique, de la formation et de la jeunesse (14).
 3 Il est interdit de s’adresser directement aux maîtres et maîtresses ou aux directeurs des écoles pour le recrutement de jeunes vendeurs.
 4 Les responsables doivent s'engager à surveiller effectivement les jeunes vendeurs. En particulier, ils doivent veiller à ce que ces enfants leur versent intégralement les sommes qu'ils
 ont encaissées et ne pénètrent ni dans les établissements publics, ni chez les particuliers. (8)
@@ -151,12 +151,14 @@ Entrée en vigueur
 01.01.2011
 15.05.2014
 01.01.2017
+04.09.2018
 
 01.12.2007
 18.05.2010
 01.01.2011
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 12
@@ -174,3 +176,4 @@ a. : 12
 11. n.t. : rectification selon 7C/1, B 2 05 (14)
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 13. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (3/1, 13/1, 13/2)
