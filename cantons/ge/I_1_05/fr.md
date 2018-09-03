@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/169584/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/169585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Section 1(7) Champ d’application, autorité compétente et définitions
 Art. 1 Champ d’application
 La présente loi s’applique à tous les magasins sis sur le territoire du canton de Genève.
 Art. 2 Autorité compétente
-Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de l'emploi et de la santé (22) (ci-après : département) est chargé de l’application de la présente loi.
 Art. 3 (7) Définitions
 En général
 
@@ -114,8 +114,7 @@ possibilité de terminer le travail à 19 h.
 Art. 11(18) Boulangeries, pâtisseries et confiseries
 Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi et le dimanche jusqu’à 19 h.
 Art. 12(5) Pharmacies
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales
-et de la santé(19).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l'emploi et de la santé (22).
 Art. 13(12)
 
 Section 3(9) Fermeture retardée
@@ -146,8 +145,7 @@ permettant d’étendre le champ d’application de la convention collective de 
 
 Section 2 Régimes particuliers
 Art. 19(5) Pharmacies
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales
-et de la santé(19).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l'emploi et de la santé (22).
 Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier
 L’obligation de fermeture le dimanche et les jours fériés légaux n’est pas imposée entre 10 h et 15 h 30 aux magasins de fleurs sis aux abords immédiats d’un établissement hospitalier.
 Art. 21 Magasins de fleurs
@@ -176,9 +174,9 @@ l’après-midi dès 13 h.
 
 Chapitre V Dispositions diverses
 Art. 28 Avis de fermeture
-
 Les magasins assujettis à l’obligation de fermer tout ou partie d’un jour ouvrable ou au bénéfice d’un régime spécial de fermeture, doivent indiquer en permanence leurs heures de
 fermeture de manière que cette indication soit clairement visible de l’extérieur du magasin.
+
 Art. 29(7) Obligation de renseigner
 L’exploitant du magasin est tenu de fournir au département tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin
 peut être exigée.
@@ -196,8 +194,8 @@ Art. 32(21) Mesures administratives
 commerce ou le retrait de l’autorisation pour une durée d’un mois au plus.
 2 Lorsque l’infraction porte sur l’article 18, le département ordonne l’interdiction d’ouvrir le jour férié, le ou les dimanches suivants.
 Art. 33(21) Amendes administratives
-En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le département peut infliger une amende administrative de 300 F à 60 000 F en sus du prononcé des mesures
-prévues à l'article 32, respectivement à la place de celles-ci.
+En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le département peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé des
+mesures prévues à l'article 32, respectivement à la place de celles-ci.
 Art. 34(21)
 Art. 34A(14) Infractions commises dans la gestion d'une entreprise
 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie.
@@ -268,6 +266,7 @@ Entrée en vigueur
 15.05.2014
 19.03.2015
 27.11.2016
+04.09.2018
 
 14.11.2006
 27.01.2007
@@ -278,6 +277,7 @@ Entrée en vigueur
 15.05.2014
 01.01.2016
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 33
@@ -308,3 +308,4 @@ a. : 13
 19. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 20. n.t. : 4/c phr. 1
 21. n. : 18A, 33; n.t. : 18, 32; a. : 34
+22. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
