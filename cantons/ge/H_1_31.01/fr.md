@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31.01"
 title: "Règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2018-02-07"
-source: "https://www.lexfind.ch/tolv/180462/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32029"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 Objet
 Le présent règlement désigne les autorités cantonales compétentes pour l'exécution de la loi, règle les modalités d'exécution
 de celle-ci, fixe le montant de la taxe annuelle pour usage accru du domaine public et le montant des émoluments.
 Art. 2 Autorités compétentes
-1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'exécution de la loi et du présent
+1 Le département de l'emploi et de la santé(2) (ci-après : département) est chargé de l'exécution de la loi et du présent
 règlement.
 2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (ci-après : service).
 
@@ -346,10 +346,10 @@ un terme à l'instruction de celle-ci.
 autorisation d'usage accru du domaine public si elle ne dépose pas de nouvelle requête dans le délai imparti.
 
 Art. 26 Taxe annuelle
-1 La taxe annuelle pour l'usage accru du domaine public s'élève à 1 400 F. Elle est destinée notamment au financement des
-effectifs supplémentaires nécessaires au sein des services de l'Etat chargés de garantir le respect et la bonne application de
+1 La taxe annuelle pour l'usage accru du domaine public s'élève à 1 400 francs. Elle est destinée notamment au financement
+des effectifs supplémentaires nécessaires au sein des services de l'Etat chargés de garantir le respect et la bonne application
 
-la loi et du présent règlement.
+de la loi et du présent règlement.
 2 La taxe est due le premier trimestre de chaque année, soit le 31 mars au plus tard. Le montant dû pro rata temporis pour
 l'année en cours doit être versé dans les 30 jours qui suivent la délivrance de l'autorisation.
 3 Le titulaire de l'autorisation d'usage accru du domaine public ayant installé dans son véhicule un dispositif de prise en
@@ -636,7 +636,7 @@ Défaut de paiement
 
 2 En cas de non-paiement de la taxe annuelle ou d’émoluments dus, le service peut percevoir des frais de rappel et de
 
-sommation avant poursuite de 60 F au plus.
+sommation avant poursuite de 60 francs au plus.
 3 La créance du service est productive d'intérêts au taux légal. Elle se prescrit par 5 ans à compter de son échéance. La
 
 prescription est interrompue par tout acte de procédure faisant valoir la créance auprès de la personne assujettie. Un
@@ -842,7 +842,7 @@ cession. Il tient un registre des cessions.
 
 4 Le service procède conformément à l'article 47, alinéa 3, de la loi et, le cas échéant, à la radiation du cessionnaire de la
 liste d'attente de l'article 21, alinéa 3, de la loi sur les taxis et limousines.
-5 Un émolument de 50 F est perçu pour l'enregistrement de la cession.
+5 Un émolument de 50 francs est perçu pour l'enregistrement de la cession.
 
 Art. 64 Examens de chauffeurs
 1 Les candidats à la dernière session d'examens organisée sous l'ancien droit disposent d'un module de rattrapage, en
@@ -878,15 +878,6 @@ B. Impression du logo sur support magnétique
 Les supports magnétiques doivent être garantis en stabilité pour une vitesse de 180 km/h à une température comprise
 entre -20° C et +50° C.
 
-RSG
-
-H 1 31.01
-
-Intitulé
-
-R d'exécution de la loi sur les taxis et les voitures de
-transport avec chauffeur
-
 Date
 d'adoption
 
@@ -897,10 +888,25 @@ vigueur
 
 01.07.2017
 
+1. n.t. : 21, annexe
+
 31.01.2018
 
 07.02.2018
 
-Modifications :
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
-1. n.t. : 21, annexe
+04.09.2018
+
+04.09.2018
+
+RSG
+
+H 1 31.01
+
+Intitulé
+
+R d'exécution de la loi sur les taxis et les voitures de
+transport avec chauffeur
+
+Modifications :
