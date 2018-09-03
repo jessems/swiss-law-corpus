@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/174003/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -123,8 +123,8 @@ exonérés de l’impôt; les exploitations annexes et les biens fonciers qui n�
 exonération.(12)
 2 Les personnes morales mentionnées à l’alinéa 1, lettres d à g et i, sont toutefois soumises dans tous les cas à l’impôt sur les gains immobiliers. Les dispositions relatives aux biens
 acquis en remploi, aux amortissements, aux provisions et à la déduction des pertes s’appliquent par analogie.(12)
-3 Le département des finances statue sur l’exonération des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent être contestées
-immédiatement. Les titres IV à VI de la 2 e partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie. (12)
+3 Le département des finances et des ressources humaines (13) statue sur l’exonération des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent
+alinéa peuvent être contestées immédiatement. Les titres IV à VI de la 2e partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie. (12)
 
 Section 6 Allégements fiscaux
 Art. 10 Allégements fiscaux
@@ -287,13 +287,13 @@ L’impôt dû par les associations, fondations, placements collectifs de capita
 le tableau suivant :
 Taux de la tranche Impôt maximum de la tranche Impôt total
 Bénéfice (tranches)
-F
+francs
 
 %
 
-F
+francs
 
-F
+francs
 
 1 à 40 000
 
@@ -378,7 +378,7 @@ Section 2 Calcul de l’impôt
 Art. 33 Sociétés de capitaux et coopératives
 L’impôt sur le capital propre est de 1,8‰. Pour les sociétés et coopératives n’ayant pas de bénéfices imposables, ce taux est de 2‰. (2)
 Art. 34 Holding
-Les sociétés holdings sont soumises à l’impôt annuel de 0,3‰ sur leur capital propre.
+Les sociétés holdings sont soumises à l’impôt annuel de 0,3‰sur leur capital propre.
 Art. 35 Sociétés auxiliaires
 Le taux de l’impôt sur le capital propre des sociétés auxiliaires est réduit à 0,3‰ pour la partie de ce capital propre calculée proportionnellement à la valeur comptable des
 participations ayant une influence déterminante au sens de l’article 21 par rapport à la valeur comptable de l’ensemble des actifs.
@@ -386,13 +386,13 @@ Art. 36 Associations, fondations, placements collectifs de capitaux (12) et autr
 Le capital propre des associations, fondations, placements collectifs de capitaux (12) et autres personnes morales est divisé en tranches taxées selon le tableau suivant :
 Taux de la tranche Impôt maximum de la tranche Impôt total
 Tranches
-F
+francs
 
 ‰
 
-F
+francs
 
-F
+francs
 
 1 à
 
@@ -474,7 +474,7 @@ au-dessus de 2 000 000
 
 Art. 36A(10) Réduction de l’impôt sur le capital
 L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20 à 25. La réduction ne peut toutefois
-excéder 8 500 F.
+excéder 8 500 francs.
 
 Chapitre IV Imposition dans le temps
 Art. 37 Période fiscale
@@ -583,6 +583,10 @@ L sur l’imposition des personnes morales
 01.01.2016
 30.03.2016
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n. : 7/3; n.t. : 30, 45
 2. n.t. : 20, 33
@@ -601,3 +605,4 @@ a. : 21/3a
 n.t. : 1/3, 2, 4/5, 6/3, 7, 8/1, 9/1f, 9/1h, 9/2, 9/3, 12/1 phr. 1, 12/1d, 12/1h, 13/1c, 14, 16, 18 (note), 18/3, 37/3;
 Remplacement de « fonds de placement » par « placements collectifs de capitaux » : 25 (note), 25, 32 (note), 32/1, 32/2, 36 (note), 36 phr. 1;
 a. : 12/1c, 13/1e, 15
+13. n.t. : rectification selon 7C/1, B 2 05 (9/3)
