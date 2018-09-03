@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17.03"
 title: "Règlement relatif aux déclarations d'impôt établies à l'aide d'outils informatiques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/178832/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31740"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 26 septembre 2006
 (Entrée en vigueur : 5 octobre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 29A de la loi de procédure fiscale, du 4 octobre 2001;
 vu l’article 18A de la loi sur la procédure administrative, du 12 septembre 1985, (1)
 arrête :
@@ -52,8 +52,8 @@ Envoi par voie électronique
 
 6 Le contribuable personne physique, respectivement personne morale, au sens de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, de la loi sur l’imposition des
 personnes physiques, du 27 septembre 2009, respectivement de la loi sur l’imposition des personnes morales, du 23 septembre 1994, et de la loi de procédure fiscale, du 4 octobre
-2001, peut communiquer sa déclaration par voie électronique (Internet) aux conditions fixées par le département des finances. Il est alors dispensé des impressions prévues aux alinéas
-précédents.(2)
+2001, peut communiquer sa déclaration par voie électronique (Internet) aux conditions fixées par le département des finances et des ressources humaines(3). Il est alors dispensé des
+impressions prévues aux alinéas précédents.(2)
 7 En cas d’envoi sous identification simplifiée (transmission électronique des données et dépôt par support papier) au sens du règlement sur la communication électronique, du 3 février
 2010, la déclaration n’est réputée être déposée que si l’administration fiscale cantonale a reçu tant les informations détaillées, par voie électronique, que la page de synthèse munie de
 la signature manuscrite originale du contribuable.(2)
@@ -98,8 +98,13 @@ Entrée en vigueur
 01.01.2010
 01.01.2016
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n. : 2°cons.; n.t. : 2, 3, 4
 2. n. : 6/3;
 n.t. : 3/3, 3/5, 3/6, 3/7, 3/8, 4/2, 5 (note);
 a. : 2/2, 4/3
+3. n.t. : rectification selon 7C/1, B 2 05 (3/6)
