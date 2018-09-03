@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 55.04"
 title: "Règlement du Centre universitaire romand de médecine légale, site de Genève"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/172215/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/172216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ c) une unité de génétique forensique;
 d) une unité de médecine et psychologie du trafic.
 Art. 4 Direction
 Le directeur du centre doit avoir le statut de médecin chef de service et le titre de professeur ordinaire à la faculté de médecine. Il est nommé sur proposition du département de la
-sécurité et de l’économie(1) (ci-après : département) conjointement par le conseil d'administration des Hôpitaux universitaires de Genève et le recteur de l'Université de Genève.
+sécurité(3) (ci-après : département) conjointement par le conseil d'administration des Hôpitaux universitaires de Genève et le recteur de l'Université de Genève.
 Art. 5 Missions
 1 Le centre, sur mandat d'une autorité judiciaire ou administrative cantonale, procède à tout examen ou expertise d'ordre médico-légal, dans les domaines de compétence de ses
 différentes unités.
@@ -652,10 +652,13 @@ Entrée en vigueur
 
 15.05.2014
 15.04.2017
+04.09.2018
 
 15.05.2014
 15.04.2017
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : rectification selon 7C/1, B 2 05 (6/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (4)
