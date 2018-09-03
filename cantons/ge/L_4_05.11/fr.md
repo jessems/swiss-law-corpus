@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.11"
 title: "Règlement sur la protection du paysage, des milieux naturels et de la flore"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/178988/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31756"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ f) de sensibiliser la population à l'état et à l'importance du paysage, des m
 2 Il a également pour but de promouvoir l'établissement de grands ensembles paysagers mettant en valeur, en particulier, les intérêts de la nature et de l'agriculture, et de s'assurer de
 leur reconnaissance auprès de la Confédération.
 Art. 2 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (ci‑après : département), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction
-générale), est l'autorité compétente pour l'application du présent règlement.(6)
+1 Le département du territoire (7) (ci-après : département), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est l'autorité compétente
+pour l'application du présent règlement.(6)
 2 Il agit par l'intermédiaire du conservateur de la nature et du paysage, dont les compétences sont précisées dans le règlement d'application de la loi cantonale et qui est le répondant
 de la Confédération, au sens de l'article 26, alinéa 1, de l'ordonnance fédérale.
 3 Conformément à la loi instituant une commission consultative de la diversité biologique, du 20 mai 1999, ladite commission assiste la direction générale (1) dans sa tâche.
@@ -299,7 +299,7 @@ loi ou du règlement.
 Art. 34 Voies de droit
 L'article 62 de la loi cantonale est applicable aux décisions du département prises en application du présent règlement.
 Art. 35 Emoluments
-1 Pour toute demande de dérogation ou d’autorisation, la direction générale (1) peut percevoir un émolument de 50 F à 500 F.
+1 Pour toute demande de dérogation ou d’autorisation, la direction générale (1) peut percevoir un émolument de 50 francs à 500 francs.
 2 Le montant de l’émolument est fixé en fonction de l’importance de l’examen et du suivi du dossier.
 
 Chapitre VI Dispositions finales et transitoires
@@ -340,3 +340,5 @@ Modifications :
 6. n.t. : 2/1, 30/3, 31/1a;
 25.11.2015 17.05.2016
 a. : 31/1b (d. : 31/1c-f >> 31/1b-e)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+04.09.2018 04.09.2018
