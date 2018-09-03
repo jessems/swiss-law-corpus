@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/179794/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/179795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31858"
 format: "pdf"
 ---
@@ -21,16 +21,15 @@ du 7 mai 2010
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 Art. 1 Buts
-Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au service de la culture (2) du département de l’instruction publique, de la
-culture et du sport (ci-après : département), et qui a pour buts :
+Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au service de la culture (2) du département de la cohésion sociale (3) (ciaprès : département), et qui a pour buts :
 a) de promouvoir et soutenir la création actuelle dans les domaines de l’art contemporain et du design dans le canton de Genève et sa région;
 b) de contribuer à la qualité artistique des édifices et espaces publics ainsi qu'à la mise en valeur des sites et paysages;
 c) d’enrichir le patrimoine artistique de l'Etat dans les domaines précités;
 d) de sensibiliser les publics à ces buts.
 Art. 2 Financement
 1 Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget de la politique publique concernée. Le montant de l'attribution est dans la
-règle de 1 500 000 F; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du budget
-annuel.(1)
+règle de 1 500 000 francs; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du
+budget annuel.(1)
 2 Le service de la culture (2) gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et financière
 de l'Etat, du 4 octobre 2013.(1)
 3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du service de la culture (2).
@@ -103,10 +102,13 @@ Entrée en vigueur
 
 04.10.2013
 01.01.2017
+04.09.2018
 
 01.01.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 2/1, 2/2
 2. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1)
