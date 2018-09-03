@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.06"
 title: "Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/176490/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31518"
 format: "pdf"
 ---
@@ -34,9 +34,9 @@ c) des nouveaux bâtiments administratifs et commerciaux, ainsi que des nouveaux
 d) des nouveaux immeubles de logements subventionnés ou non subventionnés.
 2 L’alinéa 1 s’applique aux bâtiments faisant l’objet de transformations importantes de même qu’aux constructions provisoires, ceci dans les limites fixées par la loi et le présent
 règlement.
-3 En outre, le département de l’aménagement, du logement et de l’énergie (4) (ci-après : département) peut ordonner l’adaptation de bâtiments ou d’installations existants aux
-exigences du présent règlement, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur
-utilité et pour autant qu’elles n’altèrent pas la qualité des espaces bâtis.
+3 En outre, le département du territoire (6) (ci-après : département) peut ordonner l’adaptation de bâtiments ou d’installations existants aux exigences du présent règlement, plus
+particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur utilité et pour autant qu’elles n’altèrent
+pas la qualité des espaces bâtis.
 Art. 2 Principe
 1 Il doit être tenu compte des besoins des personnes handicapées et, en particulier, de celles qui se déplacent en fauteuil roulant, dans l’étude et l’exécution des ouvrages du bâtiment.
 2 Le département peut déroger aux dispositions du présent règlement lorsque les mesures ordonnées :
@@ -46,7 +46,7 @@ c) sont incompatibles avec des impératifs liés à la protection du patrimoine 
 Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la
 nature et des sites.
 3 Pour les constructions devant répondre à des exigences accrues (établissements hospitaliers, homes pour personnes âgées et foyers pour handicapés par exemple), les mesures à
-prendre sont déterminées de cas en cas, après consultation du département de l’emploi, des affaires sociales et de la santé(4), des offices spécialisés et des milieux intéressés.
+prendre sont déterminées de cas en cas, après consultation des départements de l’emploi et de la santé et de la cohésion sociale(6), des offices spécialisés et des milieux intéressés.
 
 Chapitre II Normes applicables aux nouveaux bâtiments publics, aux nouveaux bâtiments ouverts au
 public, aux nouveaux bâtiments industriels et aux nouveaux immeubles de logements
@@ -159,12 +159,14 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 25.06.2014
+04.09.2018
 
 01.01.1994
 28.02.2006
 03.09.2012
 15.05.2014
 02.07.2014
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (1/3, 2/3)
@@ -172,3 +174,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
 5. n.t. : 12/1
+6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
