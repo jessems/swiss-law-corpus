@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d’application de la loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/176669/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -36,8 +36,8 @@ e) la procédure d'octroi de subventions d'exploitation;
 f) la procédure d'octroi de subventions d'investissement;
 g) le fonctionnement de la commission d'indication.
 Art. 2 (6) Autorité compétente
-Le département de l’emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui la direction générale de l’action sociale, est chargé de l’exécution de la loi, sous
-réserve des compétences que la loi ou le présent règlement attribue à une autre instance.
+Le département de la cohésion sociale (7) (ci-après : département), soit pour lui la direction générale de l’action sociale, est chargé de l’exécution de la loi, sous réserve des
+compétences que la loi ou le présent règlement attribue à une autre instance.
 
 Chapitre II Financement des mesures d’intégration
 Art. 3 Création d’un fonds
@@ -95,8 +95,8 @@ Art. 13A(2) Principes de gouvernance
 a) la même personne ne peut pas à la fois assumer la présidence de l'organe suprême et être membre de la direction de l'établissement;
 b) le président ou la présidente et la direction, respectivement leurs représentants, ne doivent pas avoir de liens de parenté ou d'étroites relations commerciales.
 2 Les membres composant l'organe suprême ne doivent pas exercer d'activité générant des conflits d'intérêts dans l'exercice de leur mandat. En particulier, ils ne doivent être ni
-directement ni indirectement fournisseurs de l'établissement ou chargés de travaux pour son compte.
 
+directement ni indirectement fournisseurs de l'établissement ou chargés de travaux pour son compte.
 Art. 14 Autorisation d’exploitation et émolument
 1 L’autorisation d’exploitation est délivrée par le département au titulaire de l’autorisation. La décision du département est écrite et motivée. Elle est rendue dans les 45 jours qui suivent
 le dépôt de la demande complète.
@@ -107,8 +107,8 @@ c) le nom du directeur de l’établissement;
 d) le nombre de places d’accueil et leur classification;
 e) les différents types d’accueil, durables ou temporaires, possibles.
 3 Il est perçu :
-a) un émolument de 1 000 F pour une autorisation d’exploitation;
-b) un émolument de 300 F pour les modifications et les renouvellements de l’autorisation.
+a) un émolument de 1 000 francs pour une autorisation d’exploitation;
+b) un émolument de 300 francs pour les modifications et les renouvellements de l’autorisation.
 Art. 15 Publication de l’autorisation
 1 Les autorisations délivrées par le département sont publiées dans la Feuille d’avis officielle. Il en est de même des modifications et des renouvellements.
 2 Les autorisations d’exploitation sont inscrites dans un registre public tenu par le département.
@@ -252,11 +252,13 @@ Entrée en vigueur
 03.09.2012
 28.05.2014
 25.06.2014
+04.09.2018
 
 01.06.2010
 03.09.2012
 01.06.2014
 02.07.2014
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 26/1, 27/1, 28/2b)
@@ -268,3 +270,4 @@ a. : 11, 27
 4. n.t. : rectification selon 7C/1, B 2 05 (20/2, 25/2, 26/2, 26/3, 28/2b)
 5. n.t. : 4/2
 6. n.t. : 2, 20/2, 25/2, 26/3, 28/2b
+7. n.t. : rectification selon 7C/1, B 2 05 (2)
