@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.04"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/176504/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31519"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Art. 6 Cadre de référence
 1 Le cadre de référence spatial du registre foncier est constitué par les données de la mensuration officielle, nécessaires à la production du plan du registre foncier, des états
 descriptifs, des plans de servitudes et de la géométrie des lots de propriété par étages.
 2 Le plan du registre foncier est un document numérique, dont le contenu et la forme sont définis par l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et
-produit dynamiquement à partir du système d'information de la mensuration officielle géré par la direction de la mensuration officielle.(1)
+produit dynamiquement à partir du système d'information de la mensuration officielle géré par la direction de l'information du territoire (3).
 3 Ce plan peut être utilisé à d'autres fins dont les conditions d'utilisation sont fixées par l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et le règlement sur la
 mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D, du 24 juin 2015.(2)
 Art. 7 Registres accessoires
@@ -150,10 +150,13 @@ Entrée en vigueur
 
 25.06.2014
 24.06.2015
+04.09.2018
 
 02.07.2014
 01.07.2015
+04.09.2018
 
 Modifications :
 1. n.t. : 1, 2/2, 6/2, 6/3, 7/1, 8, 9/2, 10/1, 10/3, 11, 13/3, 14/1, 14/2, 14/3, 15, 16/3, 17/1, 18/1, 19/1
 2. n.t. : 6/3
+3. n.t. : rectification selon 7C/1, B 2 05 (6/2)
