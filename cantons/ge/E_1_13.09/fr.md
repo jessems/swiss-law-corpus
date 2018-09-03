@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.09"
 title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/173732/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/173734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
 format: "pdf"
 ---
@@ -23,22 +23,22 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 10 de la loi sur l’état civil, du 19 décembre 1953,
 arrête :
 Art. 1 Disposition générale
-Le département de la sécurité et de l’économie (6) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du
-15 septembre 1975, et au tarif prévu à l’article 2.
+Le département de la sécurité (8) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15 septembre
+1975, et au tarif prévu à l’article 2.
 Art. 2 (3) Changement de nom
 Changement de nom en application de l'article 30, alinéa 1, du code civil :
 a) changement de prénom
 
-300 F
+300 francs
 
 b) changement de nom d'un enfant
 
-350 F
+350 francs
 
-c) option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987 250 F
+c) option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987 250 francs
 d) autres cas
 
-600 F
+600 francs
 
 Art. 3 Indigence
 Sur requête, les émoluments prévus à l’article 2 peuvent être remis, partiellement ou totalement, à une personne privée de ressources suffisantes.
@@ -73,6 +73,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 17.12.2014
+04.09.2018
 
 27.09.2001
 28.02.2006
@@ -81,6 +82,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 01.01.2015
+04.09.2018
 
 Modifications :
 1. a. : 2/2
@@ -90,3 +92,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1, 4/1)
 7. n.t. : 4/1
+8. n.t. : rectification selon 7C/1, B 2 05 (1)
