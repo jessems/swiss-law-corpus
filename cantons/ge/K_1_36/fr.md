@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/174985/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ doivent être effectués en vertu de l'article 109 de la loi sur les constructio
 Art. 6 Ressources
 Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du vote du budget, une ligne de crédit permettant le financement des mesures visées par l'article 5.
 Art. 7 Affectation et utilisation
-1 Le département de l’emploi, des affaires sociales et de la santé (16) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures.
+1 Le département de la cohésion sociale (20) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures.
 2 Le Conseil d'Etat fixe la procédure d'attribution.
 Art. 7A (18) Marchés publics
 1 Dans les procédures de passation des marchés publics non soumis aux traités internationaux, l’autorité adjudicatrice peut, dans les critères d’adjudication, tenir compte de l’emploi de
@@ -190,7 +190,7 @@ renouvellement d'un objet déjà existant sans en modifier la fonctionnalité et
 b) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses qui ont pour but l'acquisition ou la
 construction d'actifs nouveaux;
 c) une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b.
-2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 F par demande de subvention.
+2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 francs par demande de subvention.
 3 Le montant des enveloppes pluriannuelles visées à l'alinéa 1 est fixé de façon globale pour l'ensemble des établissements soumis à la présente loi.
 Art. 24 Déductions et restitutions
 1 Au cas où certains frais font, après le vote de la loi d'investissement, l'objet de subventions en vertu d'autres législations, ces montants sont portés en déduction de la subvention
@@ -370,7 +370,7 @@ b) les directeurs des établissements.
 2 L'amende est cumulable avec les autres sanctions.
 3 Les sanctions administratives suivantes peuvent être prononcées par le département :
 a) l'avertissement;
-b) l'amende jusqu'à 60 000 F;
+b) l'amende jusqu'à 60 000 francs;
 c) la limitation de l'autorisation d'exploiter;
 d) le retrait temporaire ou définitif de l'autorisation.
 Art. 52(4) Réclamation et recours
@@ -499,6 +499,10 @@ vigueur
 03.06.2017
 01.05.2018
 
+04.09.2018
+
+04.09.2018
+
 Modifications :
 1. n.t. : 39/1
 2. n.t. : rectification selon 7C/1, B 2 05 (7, 30)
@@ -524,3 +528,4 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 18. n. : 7A
 19. n.t. : 33, 34/1b, 39;
 a. : 34/2, 34/3, 34/4 (d. : 34/5 >> 34/2), 35, 36, 37, 38, 40, 41, 42
+20. n.t. : rectification selon 7C/1, B 2 05 (7/1)
