@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 36.01"
 title: "Règlement d’application de la loi instituant le dépôt légal"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/169962/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/169963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30895"
 format: "pdf"
 ---
@@ -77,9 +77,9 @@ Art. 7 Périodiques à éditions multiples
 Art. 8 Ouvrages de luxe ou à tirages restreints
 1 La personne qui dépose gratuitement un exemplaire d’un ouvrage de luxe, ou tiré à moins de 250 exemplaires, en l’accompagnant des fiches prévues à l’article 10, est affranchie de
 toute autre obligation à l’égard de la bibliothèque de Genève, notamment de celle de fournir un autre exemplaire au prix coûtant.
-2 Est réputé ouvrage de luxe celui dont le prix coûtant dépasse 50 F, soit 200 F au prix de vente au public. En cas de hausse des frais d’impression prévus par le tarif minimum de la
-Société suisse des maîtres imprimeurs, le montant de 50 F, de même que celui de 200 F est augmenté proportionnellement à la majoration survenue par rapport au tarif en vigueur le
-1 er janvier 1969.
+2 Est réputé ouvrage de luxe celui dont le prix coûtant dépasse 50 francs, soit 200 francs au prix de vente au public. En cas de hausse des frais d’impression prévus par le tarif
+minimum de la Société suisse des maîtres imprimeurs, le montant de 50 francs, de même que celui de 200 francs est augmenté proportionnellement à la majoration survenue par
+rapport au tarif en vigueur le 1er janvier 1969.
 3 Le prix coûtant s’entend de l’ensemble des frais d’impression et de brochage ou de reliure, selon le cas, d’un exemplaire en supplément du tirage qui serait effectué en cas de nonexistence du dépôt légal, cet exemplaire étant confectionné en même temps que le reste de l’édition.
 4 Quand un éditeur, auteur ou imprimeur entend se mettre au bénéfice de l’article 4 de la loi, il doit fournir, en double exemplaire, les fiches prévues à l’article 10, sans les accompagner
 de l’ouvrage ou en spécifiant que ce dernier n’est remis qu’à l’examen.
@@ -107,7 +107,7 @@ Art. 11 Récépissé
 2 Le déposant doit conserver pendant 5 ans les fiches timbrées, classées par ordre numérique.
 Art. 12 Contrôle
 1 Les préposés de la bibliothèque de Genève sont habilités à consulter en tout temps les fichiers prévus aux articles 3 à 6 et à se faire présenter les fiches timbrées.
-2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention du département de la sécurité et de l’économie (8).
+2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention du département de la sécurité (9).
 Art. 13 Mise en demeure; achat
 1 Dès que la bibliothèque de Genève a connaissance de la parution d’un imprimé qui n’a pas été déposé, en contravention de la loi, ou d’un imprimé susceptible d’être exempté du
 dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, elle réclame cet imprimé à l’éditeur, auteur ou imprimeur à qui la loi prescrit le dépôt.
@@ -116,8 +116,8 @@ dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, el
 2008.(4)
 Art. 14 Dispositions pénales
 1 Les auteurs des infractions à la loi et au règlement, notamment ceux qui ne déposent pas un imprimé dans le délai prévu, sont passibles des peines de police.
-2 Les contraventions sont prononcées par le chef du département de la sécurité et de l’économie (8), sauf recours au Tribunal pénal (6).
-3 Dans les cas graves, le chef du département de la sécurité et de l’économie (8) transmet les rapports au Ministère public (6) aux fins de poursuite.
+2 Les contraventions sont prononcées par le chef du département de la sécurité (9), sauf recours au Tribunal pénal (6).
+3 Dans les cas graves, le chef du département de la sécurité (9) transmet les rapports au Ministère public (6) aux fins de poursuite.
 Art. 15 Entrée en vigueur
 La loi du 19 mai 1967 instituant le dépôt légal et le présent règlement entrent en vigueur le 1 er avril 1969.
 
@@ -145,6 +145,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 15.05.2014
+04.09.2018
 
 30.12.1989
 01.01.1994
@@ -154,6 +155,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (12/2)
@@ -164,3 +166,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (14/2, 14/3)
 7. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
 8. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
