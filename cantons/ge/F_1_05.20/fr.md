@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.20"
 title: "Règlement instituant le conseil consultatif de sécurité"
 lang: "fr"
-version: "2016-05-25"
-source: "https://www.lexfind.ch/tolv/180400/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32003"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ c) la politique de sécurité, les affaires étrangères, diplomatiques et milit
 représentations étrangères et des organisations internationales basées à Genève;
 d) le domaine de la sécurité des entreprises, essentiellement provenant du secteur privé.
 Art. 2 Président
-1 Le conseil consultatif de sécurité est présidé par le conseiller d’Etat chargé du département de la sécurité et de l’économie (ci-après : département).
+1 Le conseil consultatif de sécurité est présidé par le conseiller d’Etat chargé du département de la sécurité (1) (ci-après : département).
 2 Le président nomme un secrétaire.
 3 En cas d’absence du président, le secrétaire est chargé d’organiser la séance et de la présider.
 Art. 3 Secrétariat
@@ -64,10 +64,17 @@ F 1 05.20
 
 R instituant le conseil consultatif de sécurité
 
-Modification : néant
-
 Date d'adoption
-18.05.2016
 
 Entrée en vigueur
+
+18.05.2016
+
 25.05.2016
+
+04.09.2018
+
+04.09.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
