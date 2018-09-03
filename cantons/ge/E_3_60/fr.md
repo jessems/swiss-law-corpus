@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/175205/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31399"
 format: "pdf"
 ---
@@ -100,8 +100,8 @@ Art. 12 Renvoi de la vente
 En cas de renvoi de la vente, les nouvelles enchères doivent être précédées de la publicité prévue à l’article 11 de la présente loi.
 Art. 13 Obligations du préposé
 Les préposés sont tenus, pour les ventes effectuées sous leur autorité, de se conformer aux obligations imposées aux notaires, en ce qui concerne les inscriptions au registre foncier.
-Art. 14 Département des finances
-Le département des finances est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
+Art. 14 Département des finances et des ressources humaines (5)
+Le département des finances et des ressources humaines (5) est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
 Art. 15 Consignations
 La caisse de l'Etat remplit les fonctions de caisse des consignations. Un règlement du Conseil d'Etat règle les rapports de la caisse avec les offices.
 Art. 16 Responsabilité du canton
@@ -149,14 +149,17 @@ Entrée en vigueur
 04.10.2013
 13.03.2014
 03.11.2017
+04.09.2018
 
 27.09.2011
 01.01.2014
 01.06.2014
 01.02.2018
+04.09.2018
 
 Modifications :
 1. n.t. : 6/1; a. : 8/1i
 2. n.t. : 5
 3. n.t. : 2/3
 4. n.t. : 18/2; a. : 18/3
+5. n.t. : rectification selon 7C/1, B 2 05 (14 (note), 14)
