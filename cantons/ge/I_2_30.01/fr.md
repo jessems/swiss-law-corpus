@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174940/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 21 de la loi sur les ventes volontaires aux enchères publiques, du 24 juin 1983 (ci-après : la loi),
 arrête :
 Art. 1 Autorisation
-1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de la sécurité et de
-l'économie(9), soit pour lui le service de police du commerce et de lutte contre le travail au noir (10) (ci-après : service), sur la formule délivrée par ce dernier. (6)
+1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de l'emploi et de la santé (11),
+soit pour lui le service de police du commerce et de lutte contre le travail au noir(10) (ci-après : service), sur la formule délivrée par ce dernier. (6)
 2 Il joint à la requête les documents et attestations établissant qu’aucun des motifs prévus à l’article 3, alinéa 2, de la loi ne s’oppose à la vente, notamment les attestations de l’office
 des poursuites, de l’office des faillites, de la justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux services de la police.
 Art. 2 Vente d’armes et de munitions
@@ -39,7 +39,7 @@ a) en cas de maladie, de service militaire, de vacances ou pour d’autres raiso
 b) lorsque l’organisation de la vente, mise sur pied par le vendeur lui-même ou par un tiers mandaté à cet effet, est insuffisante pour lui permettre d’exercer consciencieusement
 ses fonctions d’officier public.
 Art. 5 (7) Emolument
-Lors de la délivrance de l'autorisation de vente, le service perçoit un émolument de base de 10 F, ainsi qu'un émolument de 25 F par vendeur.
+Lors de la délivrance de l'autorisation de vente, le service perçoit un émolument de base de 10 francs, ainsi qu'un émolument de 25 francs par vendeur.
 Art. 6 Ventes groupées
 1 Pour autant qu’il n’en résulte ni dépréciation des objets à vendre ni confusion sur leur provenance, l’huissier requis de prêter son ministère est autorisé à procéder à des ventes
 groupées, pour le compte de plusieurs vendeurs.
@@ -448,7 +448,7 @@ Art. 19(5) Autorisation de crieur
 compter du jour où tous les renseignements lui ont été fournis. (6)
 2 L'autorisation ponctuelle de crieur peut être accordée à des personnes non domiciliées en Suisse, notamment si la nature des objets mis en vente nécessite l'intervention d'un crieur
 spécialisé, ainsi que dans les cas où il est fait usage de langues étrangères. Un extrait du casier judiciaire de lieu du domicile est demandé.
-3 Le service perçoit un émolument de 300 F lors de la délivrance de l'autorisation de crieur. L'émolument est de 150 F dans les cas prévus à l'alinéa 2. (6)
+3 Le service perçoit un émolument de 300 francs lors de la délivrance de l'autorisation de crieur. L'émolument est de 150 francs dans les cas prévus à l'alinéa 2. (6)
 Art. 20 Définitions
 Au sens de la loi et du présent règlement, on entend par :
 a) proches de l'huissier ou du crieur, leur conjoint, leur partenaire enregistré, leurs parents en ligne directe, leurs frères et soeurs germains, consanguins ou utérins, leurs parents
@@ -493,6 +493,7 @@ Entrée en vigueur
 18.05.2010
 15.05.2014
 01.01.2017
+04.09.2018
 
 13.12.1984
 01.01.1994
@@ -504,6 +505,7 @@ Entrée en vigueur
 18.05.2010
 15.05.2014
 01.01.2017
+04.09.2018
 
 Modifications :
 1. n.t. : 17/5
@@ -516,3 +518,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+11. n.t. : rectification selon 7C/1, B 2 05 (1/1)
