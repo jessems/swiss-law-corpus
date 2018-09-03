@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 80.01"
 title: "Règlement sur la mobilité douce"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/180199/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/180200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31939"
 format: "pdf"
 ---
@@ -24,9 +24,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (1) est l’autorité compétente chargée d’appliquer la loi (ci-après : département). La direction générale des
-transports(1) est chargée de la planification et de la mise en œuvre des mesures prévues dans le Plan directeur cantonal du réseau de mobilité douce (ci-après : plan directeur), tandis
-que la direction générale du génie civil est chargée du financement et de l’exécution des travaux, ceci selon leurs compétences respectives.
+1 Le département des infrastructures (4) est l’autorité compétente chargée d’appliquer la loi (ci-après : département). La direction générale des transports (1) est chargée de la
+planification et de la mise en œuvre des mesures prévues dans le Plan directeur cantonal du réseau de mobilité douce (ci-après : plan directeur), tandis que la direction générale du
+génie civil est chargée du financement et de l’exécution des travaux, ceci selon leurs compétences respectives.
 2 Les sollicitations des communes en vue d’un appui financier au sens de l’article 4, alinéa 2, ainsi que le suivi de celles-ci sont assurés par la direction générale du génie civil.
 Art. 2 Définitions
 1 Par mobilité douce, on entend tous les moyens de locomotion basés sur l’utilisation de la force musculaire. Les fauteuils roulants à propulsion électrique font également partie de cette
@@ -95,11 +95,14 @@ Entrée en vigueur
 28.05.2014
 
 25.11.2015
+04.09.2018
 
 17.05.2016
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5/1, 5/3, 7/1)
 2. n.t. : 6/2;
 a. : chap. II (d. : chap. III >> chap. II), 7, 8, 9, 10 ( d. : 11-12 >> 7-8)
 3. n.t. : 5/1
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
