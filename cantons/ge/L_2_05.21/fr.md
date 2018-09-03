@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d'assainissement des eaux"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174763/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/174765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'environnement, des transports et de l'agriculture (ci‑après : département) est l’autorité compétente chargée de l’application du présent règlement.
+1 Le département du territoire (2) (ci-après : département) est l’autorité compétente chargée de l’application du présent règlement.
 2 Il statue sur toute contestation relative aux taxes d'assainissement.
 Art. 2 Assujettissement
 1 Toute personne qui déverse des eaux polluées dans le réseau public d’assainissement est soumise à la taxe d’épuration et à la taxe d’utilisation du réseau même si son immeuble
@@ -41,29 +41,24 @@ Chapitre II Taxe annuelle d’épuration
 Art. 3 Mode de calcul de la taxe annuelle d’épuration
 1 La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants applicables figurent dans le
 tableau suivant :
-Consommation d'eau [m3 /an]
-
-Calcul de la taxe d'épuration
-
+Consommation d'eau [m3 /an] Calcul de la taxe d'épuration
 0 à 100
 
-260 F/an
+260 fr./an
 
 100 à 500
 
-260 F/an + 2,28 F par m3 supérieur à 100 m 3
+260 fr./an + 2,28 fr. par m3 supérieur à 100 m 3
 
 500 à 5 000
 
-1 172 F/an + 1,73 F par m 3 supérieur à 500 m 3
+1 172 fr./an + 1,73 fr. par m3 supérieur à 500 m 3
 
 5 000 à 20 000
-
-8 957 F/an + 1,48 F par m 3 supérieur à 5 000 m 3
-
 > 20 000
 
-31 157 F/an + 1,31 F par m3 supérieur à 20 000 m 3
+8 957 fr./an + 1,48 fr. par m3 supérieur à 5 000 m 3
+31 157 fr./an + 1,31 fr. par m 3 supérieur à 20 000 m 3
 
 2 Toutefois, pour les entreprises artisanales et industrielles, la taxe annuelle d’épuration peut être majorée par le département jusqu’à concurrence de 10 fois le montant de base, dans
 les cas où les eaux usées de l’entreprise ne répondent pas aux exigences de l’ordonnance fédérale sur la protection des eaux, du 28 octobre 1998, ou contiennent une charge
@@ -91,13 +86,13 @@ La taxe unique de raccordement est constituée :
 a) d'une composante pour l'évacuation des eaux usées;
 b) d'une composante pour l'évacuation des eaux pluviales.
 Art. 6 Calcul de la composante eaux usées
-1 Pour les surfaces de bâtiments affectées à l'habitation, le montant est de 14 F par m 2 de surface brute de plancher.
-2 Pour les surfaces de bâtiments administratifs, le montant est de 3 F par m 2 de surface brute de plancher.
-3 Pour les autres bâtiments sans eaux usées issues d'activités industrielles, le montant est de 70 F par unité de raccordement.
-4 Pour les eaux usées issues d'activités industrielles, la composante eaux usées est fixée en fonction du débit maximal rejeté à raison de 4 200 F par m 3 /h.
+1 Pour les surfaces de bâtiments affectées à l'habitation, le montant est de 14 francs par m 2 de surface brute de plancher.
+2 Pour les surfaces de bâtiments administratifs, le montant est de 3 francs par m 2 de surface brute de plancher.
+3 Pour les autres bâtiments sans eaux usées issues d'activités industrielles, le montant est de 70 francs par unité de raccordement.
+4 Pour les eaux usées issues d'activités industrielles, la composante eaux usées est fixée en fonction du débit maximal rejeté à raison de 4 200 francs par m 3 /h.
 5 Pour les surfaces à diviser au gré du preneur, dont l'affectation n'est pas connue lors de la taxation, l'unité de raccordement prévaut pour le calcul de la taxe.
 Art. 7 Calcul de la composante eaux pluviales
-Pour les eaux pluviales, le montant est fixé en fonctionde la surface réduite raccordée à raison de 25 F par m 2 .
+Pour les eaux pluviales, le montant est fixé en fonctionde la surface réduite raccordée à raison de 25 francs par m 2 .
 Art. 8 Abattement de la composante eaux pluviales
 1 Les surfaces du projet, dont les eaux de ruissellement sont totalement infiltrées, ne sont pas prises en compte dans le calcul du montant de la composante eaux pluviales.
 2 La composante eaux pluviales est réduite de 30% lorsque des mesures de gestion des eaux pluviales sont prises selon les critères fixés par le département en cas d’insuffisance
@@ -105,10 +100,10 @@ hydraulique des réseaux d’assainissement.
 3 La composante eaux pluviales est réduite de 70% lorsque des mesures de gestion des eaux pluviales sont prises selon les critères fixés par le département pour la protection des
 cours d’eau récepteurs.
 4 Lorsque les mesures de gestion des eaux pluviales correspondent à celles listées à l’article 5 du règlement d’application de la loi sur la biodiversité, du 8 mai 2013,la composante
+
 eaux pluviales :
 a) est réduite de 50% pour les cas correspondant à l’alinéa 2;
 b) est réduite de 90% pour les cas correspondant à l’alinéa 3.
-
 5 Lorsque les mesures de gestion des eaux pluviales sont prises de manière volontaire en l’absence de contraintes fixées par le département, la composante eaux pluviales peut être
 réduite jusqu’à concurrence de 90% si les eaux sont récupérées pour l’arrosage, pour l’alimentation des installations sanitaires ou pour un usage industriel. Il en est de même si les
 mesures prises sont listées à l’article 5 du règlement d’application de la loi sur la biodiversité, du 8 mai 2013. Le département statue sur les taux d’abattement accordés.
@@ -142,32 +137,29 @@ Chapitre IV Taxe annuelle d'utilisation du réseau secondaire
 Art. 12 Mode de calcul de la taxe
 1 La taxe annuelle d’utilisation du réseau secondaire est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants
 applicables figurent dans le tableau suivant :
-Consommation d'eau [m3 /an]
-
-Calcul de la taxe annuelle d'utilisation
-
+Consommation d'eau [m3 /an] Calcul de la taxe annuelle d'utilisation
 0 à 100
 
-44 F/an
+44 fr./an
 
 100 à 500
 
-44 F/an + 0,40 F par m 3 supérieur à 100 m 3
+44 fr./an + 0,40 fr. par m 3 supérieur à 100 m 3
 
 500 à 5 000
 
-204 F/an + 0,30 F par m3 supérieur à 500 m 3
+204 fr./an + 0,30 fr. par m3 supérieur à 500 m 3
 
 5 000 à 20 000
 
-1 554 F/an + 0,26 F par m 3 supérieur à 5 000 m 3
+1 554 fr./an + 0,26 fr. par m3 supérieur à 5 000 m 3
 
 > 20 000
 
-5 454 F/an + 0,23 F par m 3 supérieur à 20 000 m 3
+5 454 fr./an + 0,23 fr. par m3 supérieur à 20 000 m 3
 
 2 Pour les voiries publiques, la taxe annuelle d’utilisation du réseau secondaire perçue auprès des communes et du canton est fixée en fonction de la surface réduite. Le montant de
-cette taxe est de 0,25 F par m 2 de surface réduite.
+cette taxe est de 0,25 franc par m 2 de surface réduite.
 3 Le département statue sur le montant de la taxe annuelle d'utilisation du réseau secondaire perçue au sens de l’article 2, alinéa 1.
 Art. 13 Exonération
 Les eaux exonérées de la taxe annuelle d'épuration en vertu de l'article 4 sont exonérées de la taxe annuelle d'utilisation du réseau secondaire selon les mêmes critères.
@@ -202,8 +194,11 @@ Entrée en vigueur
 01.01.2015
 
 02.12.2015
+04.09.2018
 
 01.01.2016
+04.09.2018
 
 Modifications :
 1. n. : 3A; n.t. : cons.
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
