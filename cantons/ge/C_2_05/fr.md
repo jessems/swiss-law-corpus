@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/176398/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -58,8 +58,8 @@ h) corriger un éventuel déséquilibre sur le marché de la formation professio
 i) développer la qualité de la formation et les innovations dans celle-ci.
 3 L’Etat encourage par des subventions et d’autres mesures les buts mentionnés aux lettres a à i de l’alinéa 2 du présent article.
 Art. 4 Autorités compétentes
-1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la culture et du sport (8) (ci-après : département)
-comme département compétent chargé de l’exécution de la loi fédérale et des dispositions d’application.
+1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la formation et de la jeunesse (19) (ci-après :
+département) comme département compétent chargé de l’exécution de la loi fédérale et des dispositions d’application.
 2 Sont réservées les compétences dévolues par la loi à d’autres autorités ou aux organisations du monde du travail.
 Art. 5 Organe d’application
 Par délégation du département, l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office) est chargé, en collaboration avec les services de l’Etat et les
@@ -433,7 +433,7 @@ h) actions de promotion pour la formation professionnelle et continue;
 i) mesures incitatives visant à une qualification professionnelle.
 
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte
-contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(14).(2)
+contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l'emploi et de la santé(19).
 Art. 61 Ressources de la fondation (5)
 1 Les ressources de la fondation (5) sont constituées par :
 a) une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
@@ -671,6 +671,7 @@ L sur la formation professionnelle
 15.10.2015
 24.02.2017
 22.09.2017
+04.09.2018
 
 01.01.2011
 01.01.2011
@@ -681,6 +682,7 @@ L sur la formation professionnelle
 19.12.2015
 01.05.2017
 01.05.2018
+04.09.2018
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -704,3 +706,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 16. n.t. : 74/3 phr. 1, 75/1, 75/2
 17. n. : (d. : 17/4 >> 17/6) 17/4, 17/5; n.t. : 18
 18. n. : 69/3
+19. n.t. : rectification selon 7C/1, B 2 05 (4/1, 60/5)
