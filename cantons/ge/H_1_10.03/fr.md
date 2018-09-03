@@ -3,79 +3,116 @@ jurisdiction: "GE"
 number: "H 1 10.03"
 title: "Règlement concernant la circulation et le stationnement des véhicules sur les terrains privés"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172527/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/220672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31150"
 format: "pdf"
 ---
 
-Règlement concernant la circulation et le
-stationnement des véhicules sur les terrains
+rsGE H 1 10.03: Règlement concernant la circulation et le stationnement des véhicules sur les ...
+
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 4 septembre 2018
+
+Règlement concernant la
+circulation et le stationnement
+des véhicules sur les terrains
 privés
 (RCSV)
 
 H 1 10.03
 
-Tableau historique
 du 26 juillet 1961
 (Entrée en vigueur : 2 août 1961)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 10 de la loi pénale genevoise, du 17 novembre 2006, (5)
+vu l’article 10 de la loi pénale genevoise, du 17 novembre 2006,(5)
 arrête :
-Art. 1 Requête
-Lorsqu’un propriétaire entend interdire la circulation ou le stationnement des véhicules sur son fonds, il doit en faire la demande au département de l’environnement, des transports et
-de l’agriculture(7) (ci-après : département).
-Art. 2 Pièces à joindre
-1 Le propriétaire doit, à l’appui de sa requête, produire un bulletin cadastral et un extrait du plan cadastral de la parcelle.
-2 Dans le cas d’une propriété collective, il doit en outre produire une déclaration favorable de tous les autres propriétaires.
-Art. 3 Recevabilité
+Art. 1
+Requête
+Lorsqu’un propriétaire entend interdire la circulation ou le stationnement des véhicules sur son fonds, il doit en
+faire la demande au département des infrastructures (8) (ci-après : département).
+Art. 2
+Pièces à joindre
+1 Le propriétaire doit, à l’appui de sa requête, produire un bulletin cadastral et un extrait du plan cadastral de la
+parcelle.
+2 Dans le cas d’une propriété collective, il doit en outre produire une déclaration favorable de tous les autres
+propriétaires.
+Art. 3
+Recevabilité
 La requête n’est pas recevable :
-a) si le fonds est une voie publique au sens de la loi fédérale sur la circulation routière, soit s’il est, en fait, ouvert à la circulation du public;
-b) si le fonds est clos et attenant à une maison, selon l’article 186 du code pénal.
-Art. 4 Décision
-1 Si la requête est recevable, le département, après enquête, décide d’interdire soit la circulation soit le stationnement des véhicules d’autrui sur le fonds.
+a) si le fonds est une voie publique au sens de la loi fédérale sur la circulation routière, soit s’il est, en fait,
+ouvert à la circulation du public;
+b) si le fonds est clos et attenant à une maison, selon l’article 186 du code pénal suisse, du 21 décembre
+1937.
+Art. 4
+Décision
+1 Si la requête est recevable, le département, après enquête, décide d’interdire soit la circulation soit le
+stationnement des véhicules d’autrui sur le fonds.
 2 Les droits des tiers découlant notamment de servitudes de passage sont réservés.
-Art. 5 Refus
-Le département peut rejeter la requête lorsqu’il est possible d’atteindre le résultat désiré par d’autres moyens, tels que clôture, portail ou bouteroue, et que ceux-ci sont mieux
-appropriés, en raison de la configuration de la parcelle, qu’une interdiction dûment signalée.
-Art. 6 Validité
-Une interdiction n’est valable que si elle est dûment signalée par le signal routier d’interdiction générale de circuler ou celui de stationnement interdit, complété par une plaquette
-mentionnant qu’il s’agit d’une propriété privée.
-Art. 7 Signalisation
-Les signaux sont fournis et placés par les soins du département, aux frais du requérant. Celui-ci a également à sa charge les réparations et l’entretien de la signalisation.
-Art. 8 (3) Emolument
+Art. 5
+Refus
+Le département peut rejeter la requête lorsqu’il est possible d’atteindre le résultat désiré par d’autres moyens,
+tels que clôture, portail ou bouteroue, et que ceux-ci sont mieux appropriés, en raison de la configuration de la
+parcelle, qu’une interdiction dûment signalée.
+Art. 6
+Validité
+Une interdiction n’est valable que si elle est dûment signalée par le signal routier d’interdiction générale de
+circuler ou celui de stationnement interdit, complété par une plaquette mentionnant qu’il s’agit d’une propriété
+privée.
+Art. 7
+Signalisation
+Les signaux sont fournis et placés par les soins du département, aux frais du requérant. Celui-ci a également à
+sa charge les réparations et l’entretien de la signalisation.
+Art. 8(3)
+
+Emolument
+Source SILGENEVE PUBLIC, 1
+
+rsGE H 1 10.03: Règlement concernant la circulation et le stationnement des véhicules sur les ...
 Le département perçoit les émoluments suivants pour :
 a) délivrance de la décision
-
-700 F
-
+700 francs
 b) modification de la décision
-
-200 F
-
-Art. 9 Fin de l’interdiction
+200 francs
+Art. 9
+Fin de l’interdiction
 1 L’interdiction prend fin si l’une ou l’autre des conditions fixées à l’article 3 se réalise.
-2 Elle prend également fin, par décision du département, à la demande du propriétaire, ou des propriétaires en cas de propriété collective, ou lorsque, par défaut d’entretien, l’interdiction
-n’est plus dûment signalée.
+2 Elle prend également fin, par décision du département, à la demande du propriétaire, ou des propriétaires en
+cas de propriété collective, ou lorsque, par défaut d’entretien, l’interdiction n’est plus dûment signalée.
 3 La signalisation doit alors être supprimée.
-Art. 10 Plainte
-1 En cas de violation d’une interdiction dûment signalée, le propriétaire ou son mandataire a le droit de porter plainte.
+Art. 10
+Plainte
+1 En cas de violation d’une interdiction dûment signalée, le propriétaire ou son mandataire a le droit de porter
+plainte.
 2 Il doit le faire par écrit.
-3 Si la plainte est dirigée contre inconnu, le propriétaire ou son mandataire doit, dès que l’auteur est découvert, déposer plainte contre lui s’il entend que l’infraction soit poursuivie.
-4 Les articles 30 à 33 du code pénal sont applicables. (5)
+3 Si la plainte est dirigée contre inconnu, le propriétaire ou son mandataire doit, dès que l’auteur est découvert,
+déposer plainte contre lui s’il entend que l’infraction soit poursuivie.
+4 Les articles 30 à 33 du code pénal suisse, du 21 décembre 1937, sont applicables. (5)
 
 RSG
 
 Intitulé
 
-H 1 10.03
+H 1 10.03 R concernant la circulation et le
+stationnement des véhicules sur
+les terrains privés
+Modifications :
+1. n.t. : dénomination du département (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : 8
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
+5. n.t. : cons., 10/4
+6. n.t. : rectification selon 7C/1, B 2 05 (1)
+7. n.t. : rectification selon 7C/1, B 2 05 (1)
+8. n.t. : rectification selon 7C/1, B 2 05 (1)
 
-R concernant la circulation et le stationnement des véhicules sur les terrains privés
+Date
+d'adoption
 
-Date d'adoption
-
-Entrée en vigueur
+Entrée en
+vigueur
 
 26.07.1961
 
@@ -88,6 +125,7 @@ Entrée en vigueur
 29.06.2011
 03.09.2012
 15.05.2014
+04.09.2018
 
 01.01.1994
 28.02.2006
@@ -96,12 +134,6 @@ Entrée en vigueur
 07.07.2011
 03.09.2012
 15.05.2014
+04.09.2018
 
-Modifications :
-1. n.t. : dénomination du département (1)
-2. n.t. : rectification selon 7C/1, B 2 05 (1)
-3. n.t. : 8
-4. n.t. : rectification selon 7C/1, B 2 05 (1)
-5. n.t. : cons., 10/4
-6. n.t. : rectification selon 7C/1, B 2 05 (1)
-7. n.t. : rectification selon 7C/1, B 2 05 (1)
+Source SILGENEVE PUBLIC, 2
