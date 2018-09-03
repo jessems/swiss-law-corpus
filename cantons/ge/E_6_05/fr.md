@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178112/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 4 Incompatibilités
 1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire
 (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de
 ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un
-autre notaire désigné par le département de la sécurité et de l’économie(17) (ci-après : département). (10)
+autre notaire désigné par le département de la sécurité(18) (ci‑après : département). (10)
 2 Il est interdit aux notaires :
 a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun emploi salarié (sauf le cas de collaborateurs d’autres notaires), à
 l’exception de l’enseignement juridique;
@@ -246,7 +246,7 @@ acquittées à la date de la rédaction desdites conclusions.(3)
 répertoires et archives de l’étude. (3)
 Art. 50 Sanctions disciplinaires
 1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d’une sanction disciplinaire pouvant consister, selon la gravité de l’infraction, dans l’avertissement, le
-blâme, la suspension pour un an au plus ou la destitution. L’amende jusqu’à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction.
+blâme, la suspension pour un an au plus ou la destitution. L’amende jusqu’à 20 000 francs peut aussi être prononcée; elle peut être cumulée avec une autre sanction.
 2 C’est sans préjudice des sanctions encourues en cas d’infractions pénales ou fiscales. (7)
 3 Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la profession, dans la mesure où il affecte l’honorabilité ou la dignité de
 l’intéressé.
@@ -344,6 +344,7 @@ Entrée en vigueur
 11.10.2012
 04.03.2013
 15.05.2014
+04.09.2018
 
 31.08.2010
 01.01.2011
@@ -352,6 +353,7 @@ Entrée en vigueur
 01.01.2013
 04.03.2013
 15.05.2014
+04.09.2018
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -372,3 +374,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 15. n.t. : 40
 16. n.t. : rectification selon 7C/1, B 2 05 (30)
 17. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+18. n.t. : rectification selon 7C/1, B 2 05 (4/1)
