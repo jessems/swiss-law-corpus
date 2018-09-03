@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2018-08-27"
-source: "https://www.lexfind.ch/tolv/175484/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/175485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -103,8 +103,8 @@ h) les dispositions relatives à l’écolage qui doivent indiquer : la dénomin
 obligations des élèves, dont les conditions de résiliation en cas de force majeure;(8)
 i) un exemplaire des certificats, diplômes et attestations délivrés par l’école privée. (8)
 Art. 8 (8) Portée de l’autorisation et retrait
-1 L’autorisation ne constitue pas une reconnaissance du département de l’instruction publique, de la culture et du sport (ci-après : département) quant à la valeur de l’enseignement.
-Elle peut toutefois être mentionnée par l'école privée sur son papier à lettres, sous la forme suivante : « Autorisation d’exploiter obtenue le (date exacte) ».
+1 L’autorisation ne constitue pas une reconnaissance du département de l’instruction publique, de la formation et de la jeunesse (10) (ci-après : département) quant à la valeur de
+l’enseignement. Elle peut toutefois être mentionnée par l'école privée sur son papier à lettres, sous la forme suivante : « Autorisation d’exploiter obtenue le (date exacte) ».
 2 La portée de l’autorisation est limitée au domaine d’enseignement présenté dans la requête. Tout enseignement dans un nouveau domaine doit faire l’objet d’une demande
 d’autorisation complémentaire.
 3 L’autorisation d’exploiter une école privée est initialement délivrée à titre provisoire. Elle est suivie d’un bilan annuel d’activité transmis au service jusqu’à sa confirmation qui intervient
@@ -231,8 +231,10 @@ R relatif à l’enseignement privé
 18.01.2017
 
 06.06.2018
+04.09.2018
 
 27.08.2018
+04.09.2018
 
 Modifications :
 1. n. : 13/3
@@ -247,3 +249,4 @@ l'enfance et de la jeunesse » : 1/5, 6
 n.t. : 1, 2, 3/3, 5/2, 6, 7/1a, 7/1e, 7/1f, 7/1h, 7/1i, 8, 9/1, 11/d, 11/e 1°, chap. IV du titre I, 12/1 phr. 1, 12/1d, 12/1e, 12/1f, 12/1g, 14/1, 15;
 a. : 7/2, chap. III du titre I ( d. : chap. IV-V du titre I >> chap. III-IV du titre I), 10, 12/2
 9. n. : (d. : 16-17 >> 19-20) 16, 17, 18
+10. n.t. : rectification selon 7C/1, B 2 05 (8/1)
