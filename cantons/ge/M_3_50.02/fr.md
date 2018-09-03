@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2018-05-14"
-source: "https://www.lexfind.ch/tolv/176064/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/176065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -35,9 +35,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-Le département de l’emploi, des affaires sociales et de la santé (3) et le département de l’environnement, des transports et de l’agriculture (3) sont compétents pour l'application de la loi
-fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l’intérieur (2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5)
-relatives à la protection des animaux, et du présent règlement.
+Le département de l’emploi et de la santé (6) et le département du territoire (6) sont compétents pour l'application de la loi fédérale, de l'ordonnance fédérale et des autres ordonnances
+du Département fédéral de l’intérieur(2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) relatives à la protection des animaux, et du présent règlement.
 Art. 2 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
 a) la direction générale de la santé;
@@ -105,7 +104,6 @@ e) 1 représentant de la société genevoise des vétérinaires;
 f) 2 représentants des associations de protection des animaux dont le siège est à Genève.
 3 Après leur nomination, les membres de la commission cantonale pour les expériences sur les animaux doivent suivre un cours d'introduction d'une journée organisé par l'Office
 fédéral de la sécurité alimentaire et des affaires vétérinaires(5). Ils doivent également suivre 4 jours de formation continue par période de 4 ans, conformément à l'ordonnance fédérale.
-
 Compétences
 
 4 La commission cantonale pour les expériences sur les animaux est compétente pour :
@@ -208,12 +206,14 @@ Entrée en vigueur
 15.05.2014
 25.11.2015
 14.05.2018
+04.09.2018
 
 03.09.2012
 04.03.2013
 15.05.2014
 17.05.2016
 14.05.2018
+04.09.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -221,3 +221,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : 2/c, 5/2a, 8/1, 8/3, 8/4, 12; a. : 2/d
 5. n.t. : rectification selon 7C/1, B 2 05 (5°cons., 6°cons., 7°cons., 1, 6/3, 17)
+6. n.t. : rectification selon 7C/1, B 2 05 (1)
