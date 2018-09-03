@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 15.06"
 title: "Règlement concernant l’estivage"
 lang: "fr"
-version: "2018-05-14"
-source: "https://www.lexfind.ch/tolv/178091/fr"
+version: "2018-09-04"
+source: "https://www.lexfind.ch/tolv/178092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31672"
 format: "pdf"
 ---
@@ -156,10 +156,10 @@ du 1er juillet 1966, et son ordonnance d'exécution, du 27 juin 1995. (5)
 2 Restent réservées les dispositions pouvant être prises par les organes de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (10) en cas de défaut de l’autorisation
 d’importation, de l’attestation du maire ou lors de doute sur l’identification des animaux.
 Art. 36(5) Autres sanctions
-Dans tous les cas, le département de l’emploi, des affaires sociales et de la santé (9) et le département de l’environnement, des transports et de l’agriculture (9) peuvent appliquer par
-voie administrative d'autres sanctions (notamment réduction ou suppression d'indemnités et de subventions diverses).
+Dans tous les cas, le département de l’emploi et de la santé (11) et le département du territoire (11) peuvent appliquer par voie administrative d'autres sanctions (notamment réduction
+ou suppression d'indemnités et de subventions diverses).
 Art. 37(5) Application
-1 Le département de l’emploi, des affaires sociales et de la santé (9) est chargé de l'application du présent règlement.
+1 Le département de l’emploi et de la santé (11) est chargé de l'application du présent règlement.
 2 Demeurent réservées les dispositions de la loi fédérale du 1 er juillet 1966 sur les épizooties.
 Art. 38 Clause abrogatoire
 Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
@@ -197,12 +197,14 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 14.05.2018
+04.09.2018
 
 07.10.2008
 18.05.2010
 03.09.2012
 15.05.2014
 14.05.2018
+04.09.2018
 
 a. approuvé par le département fédéral de l’économie publique le 02.06.1981
 Modifications :
@@ -218,3 +220,4 @@ a. : 17, 18, 20, 28
 8. n.t. : rectification selon 7C/1, B 2 05 (36)
 9. n.t. : rectification selon 7C/1, B 2 05 (36, 37/1)
 10. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 27/6, 33/2, 35/2)
+11. n.t. : rectification selon 7C/1, B 2 05 (36, 37/1)
