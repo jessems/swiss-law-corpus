@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2018-07-07"
-source: "https://www.lexfind.ch/tolv/118704/de"
+version: "2018-09-06"
+source: "https://www.lexfind.ch/tolv/118712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -83,8 +83,8 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 28. Juni 2018
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 1. Juni 2017
+Kantonsratsbeschlüsse bis: 6. September 2018
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
 
 C
 
@@ -462,8 +462,8 @@ T
 T
 Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Zürich
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
-in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen Richtplänen der Nachbarkantone zu
-entnehmen. Verschiedene Aussagen werden in regionalen Richtplänen behandelt, diese sind nicht überall dargestellt. Alle Angaben ohne Gewähr.
+in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen und regionalen Richtplänen der Nachbarkantone zu entnehmen. Die Richtplaninhalte der Nachbarkantone sind nicht vollständig dargestellt.
+Alle Angaben ohne Gewähr.
 Kartendaten: SMR25, SMR100; Reproduziert mit Bewilligung von swisstopo (BA100134).
 Nachführungsstand der Landeskarte 1:25'000:
 
@@ -507,7 +507,9 @@ V
 
 500
 
-© Amt für Raumplanung | 05. Juli 2018 | wa
+1000
+
+© Amt für Raum und Verkehr | Druckdatum 1. Mai 2019 | wa
 
 680000
 
@@ -539,8 +541,6 @@ V
 
 20
 
-1000
-
 Siedlung
 
 22
@@ -549,7 +549,7 @@ Siedlung
 
 Ausgangslage
 
-Amt für Raumplanung
+Amt für Raum und Verkehr
 
 S
 
