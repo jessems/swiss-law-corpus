@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2016-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2140/show_as_json"
+version: "2018-09-10"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>d'application sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire
 
-du 17.08.2016 (état 01.07.2016)
+du 17.08.2016 (état 10.09.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -39,6 +39,8 @@ ordonne:
 
 <sup>1</sup> Les fournisseurs de prestations au sens de l'article 36 LAMal ainsi que les médecins exerçant au sein d'institutions de soins ambulatoires au sens de l'article 36a LAMal sont en principe soumis à la limitation de l'admission à pratiquer à charge de l'assurance-maladie obligatoire.
 
+<sup>1<sup>bis</sup></sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1). \*
+
 <sup>2</sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement suisse de formation reconnue.
 
 <sup>3</sup> Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des soins avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin.
@@ -62,14 +64,7 @@ ordonne:
 
 <sup>2</sup> Les médecins ayant cessé leur activité à titre indépendant (remise de cabinet) restent admis dans le cadre de leur activité résiduelle limitée, selon les modalités fixées par le département.
 
-###### Art. 5 Admission exceptionnelle
-
-<sup>1</sup> A titre exceptionnel, le département peut déroger au nombre limite de médecins dans une catégorie fixée par l'OLAF aux conditions suivantes:
-
-- a) la couverture en soins dans une région est insuffisante, ou
-- b) des soins particuliers ne sont pas disponibles en l'absence de spécialistes dans une région.
-
-<sup>2</sup> L'autorisation exceptionnelle de pratiquer à charge de l'assurance-maladie obligatoire peut être assortie de conditions telles que la limitation à une région ou à une spécialité ainsi que l'obligation de participer au service médical de garde et à la régulation médicale.
+###### Art. 5 \* …
 
 ###### Art. 6 Procédure
 
@@ -110,9 +105,13 @@ RCV BO/Abl. 35/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 17.08.2016 | 01.07.2016 | Acte législatif | première version | BO/Abl. 35/2016 |
+| 08.08.2018 | 10.09.2018 | Art. 2 al. 1<sup>bis</sup> | introduit | BO/Abl. 33/2018 |
+| 08.08.2018 | 10.09.2018 | Art. 5 | abrogé | BO/Abl. 33/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.08.2016 | 01.07.2016 | première version | BO/Abl. 35/2016 |
+| Art. 2 al. 1<sup>bis</sup> | 08.08.2018 | 10.09.2018 | introduit | BO/Abl. 33/2018 |
+| Art. 5 | 08.08.2018 | 10.09.2018 | abrogé | BO/Abl. 33/2018 |

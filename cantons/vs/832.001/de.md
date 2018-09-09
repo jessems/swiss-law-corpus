@@ -3,17 +3,17 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2140/show_as_json"
+version: "2018-09-10"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
 
 832.001
 
-Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
+Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
 
-vom 17.08.2016 (Stand 01.07.2016)
+vom 17.08.2016 (Stand 10.09.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -39,6 +39,8 @@ verordnet:
 
 <sup>1</sup> Die Leistungserbringer im Sinne von Artikel 36 KVG sowie die Ärzte, die in Einrichtungen für ambulanten Krankenpflege im Sinne von Artikel 36a KVG tätig sind, unterstehen grundsätzlich der Einschränkung der Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 
+<sup>1<sup>bis</sup></sup> Die Bundesregelung der Einschränkung gilt jedoch nicht für die folgenden Fachgebiete: Allgemeine Innere Medizin, Kinder- und Jugendmedizin, Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie und -psychotherapie (Art. 3 Bst. a VEZL i.V. m. Anhang 1). \*
+
 <sup>2</sup> Die Bundesregelung der Einschränkung gilt jedoch nicht für Ärzte, die ihre Tätigkeit mindestens drei Jahre lang in einer Schweizer Einrichtung mit anerkannter Weiterbildung ausgeübt haben.
 
 <sup>3</sup> Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 17. Juni 2016 nach Artikel 36 zugelassen und in eigener Praxis zu Lasten der obligatorischen Krankenpflegeversicherung tätig waren.
@@ -62,14 +64,7 @@ verordnet:
 
 <sup>2</sup> Die Ärzte, die ihre selbständige Tätigkeit aufgegeben haben (Praxisübergabe), bleiben im Rahmen ihrer begrenzten verbleibenden Tätigkeit nach den vom Departement festgelegten Modalitäten zugelassen.
 
-###### Art. 5 Ausnahmezulassung
-
-<sup>1</sup> Das Departement kann ausnahmsweise in einer von der VEZL festgelegten Kategorie unter folgenden Bedingungen von der Höchstzahl von Ärzten abweichen, wenn:
-
-- a) die Versorgung mit Pflegeleistungen ist in einer Region ungenügend ist;
-- b) mangels Spezialisten in einer Region besondere Pflegeleistungen nicht verfügbar sind.
-
-<sup>2</sup> Die Ausnahmebewilligung für die Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung kann von Bedingungen abhängig gemacht werden wie etwa der Begrenzung auf eine Region oder eine Spezialität oder der Pflicht zur Beteiligung am ärztlichen Bereitschaftsdienst und an der ärztlichen Leitstelle.
+###### Art. 5 \* …
 
 ###### Art. 6 Verfahren
 
@@ -110,9 +105,13 @@ CSW BO/Abl. 35/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 17.08.2016 | 01.07.2016 | Erlass | Erstfassung | BO/Abl. 35/2016 |
+| 08.08.2018 | 10.09.2018 | Art. 2 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 33/2018 |
+| 08.08.2018 | 10.09.2018 | Art. 5 | aufgehoben | BO/Abl. 33/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 17.08.2016 | 01.07.2016 | Erstfassung | BO/Abl. 35/2016 |
+| Art. 2 Abs. 1<sup>bis</sup> | 08.08.2018 | 10.09.2018 | eingefügt | BO/Abl. 33/2018 |
+| Art. 5 | 08.08.2018 | 10.09.2018 | aufgehoben | BO/Abl. 33/2018 |
