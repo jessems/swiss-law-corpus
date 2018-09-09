@@ -3,20 +3,20 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/100167/de"
+version: "2018-09-10"
+source: "https://www.lexfind.ch/tolv/100172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
 
 832.001
 
-Ausführungsverordnung, über die
+Ausführungsverordnung über die
 Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten
 der obligatorischen
 Krankenpflegeversicherung
-vom 17.08.2016 (Stand 01.07.2016)
+vom 17.08.2016 (Stand 10.09.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Änderung vom 17. Juni 2016 des Artikels 55a des Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994 (KVG);
@@ -59,6 +59,11 @@ Einrichtungen für ambulanten Krankenpflege im Sinne von Artikel 36a KVG
 tätig sind, unterstehen grundsätzlich der Einschränkung der Zulassung zur
 Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 1
+
+Die Bundesregelung der Einschränkung gilt jedoch nicht für die folgenden Fachgebiete: Allgemeine Innere Medizin, Kinder- und Jugendmedizin,
+Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie und
+-psychotherapie (Art. 3 Bst. a VEZL i.V. m. Anhang 1). *
+1bis
 
 Die Bundesregelung der Einschränkung gilt jedoch nicht für Ärzte, die ihre
 Tätigkeit mindestens drei Jahre lang in einer Schweizer Einrichtung mit anerkannter Weiterbildung ausgeübt haben.
@@ -115,27 +120,9 @@ Die Ärzte, die ihre selbständige Tätigkeit aufgegeben haben (Praxisübergabe)
 den vom Departement festgelegten Modalitäten zugelassen.
 2
 
-Art. 5
+Art. 5 *
 
-Ausnahmezulassung
-
-Das Departement kann ausnahmsweise in einer von der VEZL festgelegten Kategorie unter folgenden Bedingungen von der Höchstzahl von Ärzten
-abweichen, wenn:
-1
-
-a)
-b)
-
-die Versorgung mit Pflegeleistungen ist in einer Region ungenügend
-ist;
-mangels Spezialisten in einer Region besondere Pflegeleistungen
-nicht verfügbar sind.
-
-Die Ausnahmebewilligung für die Tätigkeit zu Lasten der obligatorischen
-Krankenpflegeversicherung kann von Bedingungen abhängig gemacht werden wie etwa der Begrenzung auf eine Region oder eine Spezialität oder
-der Pflicht zur Beteiligung am ärztlichen Bereitschaftsdienst und an der
-ärztlichen Leitstelle.
-2
+…
 
 Art. 6
 
@@ -150,9 +137,6 @@ Im Fall eines Gesuchs um eine ordentliche oder eine Ausnahmezulassung
 kann die Dienststelle für Gesundheitswesen die Stellungnahme des Walliser Ärzteverbands, der santésuisse und der Patientenorganisationen einholen, die in der Region tätig sind, in der sich der Arzt niederlassen möchte.
 2
 
-3
-
-832.001
 Das Departement teilt santésuisse regelmässig sämtliche positiven und
 negativen Entscheide mit, die aufgrund der vorliegenden Verordnung ausgesprochen werden. Ihrerseits übermittelt santésuisse dem Departement
 regelmässig die Liste der Ärzte, denen eine Zahlstellenregister-Nummer
@@ -170,6 +154,9 @@ dass ein Arzt von seiner Zulassung Gebrauch gemacht hat, wenn er von
 santésuisse eine Zahlstellenregister-Nummer (ZSR-Nummer) erhalten hat.
 1
 
+3
+
+832.001
 Kann im Einzelfall die Frist aus wichtigen Gründen, insbesondere wegen
 Krankheit, Mutterschaft oder Weiterbildung, nicht eingehalten werden, kann
 das Departement diese Frist auf ein schriftliches und begründetes Gesuch
@@ -218,18 +205,28 @@ gilt längstens bis zum 30. Juni 2019.
 Änderungstabelle - Nach Beschluss
 Beschluss
 17.08.2016
+08.08.2018
+08.08.2018
 
 Inkrafttreten
 01.07.2016
+10.09.2018
+10.09.2018
 
 Element
 Erlass
+Art. 2 Abs. 1bis
+Art. 5
 
 Änderung
 Erstfassung
+eingefügt
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 35/2016
+BO/Abl. 33/2018
+BO/Abl. 33/2018
 
 5
 
@@ -238,17 +235,27 @@ BO/Abl. 35/2016
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1bis
+Art. 5
 
 6
 
 Beschluss
 17.08.2016
+08.08.2018
+08.08.2018
 
 Inkrafttreten
 01.07.2016
+10.09.2018
+10.09.2018
 
 Änderung
 Erstfassung
+eingefügt
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 35/2016
+BO/Abl. 33/2018
+BO/Abl. 33/2018

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/100167/fr"
+version: "2018-09-10"
+source: "https://www.lexfind.ch/tolv/100172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 d'application sur la limitation de l'admission
 des fournisseurs de prestations à pratiquer à
 la charge de l'assurance-maladie obligatoire
-du 17.08.2016 (état 01.07.2016)
+du 17.08.2016 (état 10.09.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu la modification du 17 juin 2016 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
@@ -57,6 +57,9 @@ médecins exerçant au sein d'institutions de soins ambulatoires au sens de
 l'article 36a LAMal sont en principe soumis à la limitation de l'admission à
 pratiquer à charge de l'assurance-maladie obligatoire.
 1
+
+Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1). *
+1bis
 
 Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement
 suisse de formation reconnue.
@@ -114,22 +117,9 @@ Les médecins ayant cessé leur activité à titre indépendant (remise de cabin
 les modalités fixées par le département.
 2
 
-Art. 5
+Art. 5 *
 
-Admission exceptionnelle
-
-A titre exceptionnel, le département peut déroger au nombre limite de médecins dans une catégorie fixée par l'OLAF aux conditions suivantes:
-1
-
-a)
-b)
-
-la couverture en soins dans une région est insuffisante, ou
-des soins particuliers ne sont pas disponibles en l'absence de spécialistes dans une région.
-
-L'autorisation exceptionnelle de pratiquer à charge de l'assurance-maladie
-obligatoire peut être assortie de conditions telles que la limitation à une région ou à une spécialité ainsi que l'obligation de participer au service médical de garde et à la régulation médicale.
-2
+…
 
 Art. 6
 
@@ -149,9 +139,6 @@ Le département communique régulièrement à santésuisse l'ensemble des
 décisions positives et négatives prononcées sur la base de la présente ordonnance. Pour sa part, santésuisse transmet régulièrement au département la liste des médecins auxquels un numéro de registre de code-créancier (numéro RCC) de santésuisse a été délivré.
 3
 
-3
-
-832.001
 Art. 7
 
 Expiration des admissions et dispositions transitoires
@@ -162,6 +149,9 @@ fait usage de son admission le médecin qui a obtenu un numéro de registre
 de code-créancier (numéro RCC) auprès de santésuisse.
 1
 
+3
+
+832.001
 Si, dans des cas particuliers, le délai ne peut pas être respecté pour de
 justes motifs, en particulier en raison de maladie, de maternité ou de formation post graduée, le département peut, sur demande écrite et motivée,
 prolonger ce délai.
@@ -208,24 +198,39 @@ Celle-ci sera publiée au Bulletin officiel. Elle entre en vigueur avec effet au
 
 Tableau des modifications par date de décision
 Décision
+
+Elément
+
 17.08.2016
 
 Entrée en
 vigueur
 01.07.2016
 
-Elément
+08.08.2018
+08.08.2018
+
+10.09.2018
+10.09.2018
+
+Art. 2 al. 1
+Art. 5
+
+Acte législatif
+bis
 
 Modification
 
 Source publication
 
-Acte législatif
-
 première
 version
+introduit
+abrogé
 
 BO/Abl. 35/2016
+BO/Abl. 33/2018
+BO/Abl. 33/2018
 
 5
 
@@ -240,11 +245,22 @@ Acte législatif
 
 17.08.2016
 
-6
-
 Entrée en
 vigueur
 01.07.2016
+
+Art. 2 al. 1
+Art. 5
+
+08.08.2018
+08.08.2018
+
+10.09.2018
+10.09.2018
+
+bis
+
+6
 
 Modification
 
@@ -252,5 +268,9 @@ Source publication
 
 première
 version
+introduit
+abrogé
 
 BO/Abl. 35/2016
+BO/Abl. 33/2018
+BO/Abl. 33/2018
