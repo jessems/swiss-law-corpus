@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/173858/fr"
+version: "2018-09-12"
+source: "https://www.lexfind.ch/tolv/173861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -363,33 +363,32 @@ Art. 49 Accords internationaux
 Demeurent réservées l’application de la Convention de Bâle sur les mouvements transfrontières de déchets dangereux et leur élimination et celle de la décision de l’OCDE sur le
 contrôle des mouvements transfrontières de déchets destinés à des opérations de valorisation.
 
-Titre VI Taxes d’élimination des déchets(17)
-Art. 50(8) Tarif
-1 Le tarif des taxes d'élimination des déchets acheminés à l'usine des Cheneviers et au site de Châtillon est mentionné en annexe. Il inclut la TVA, la redevance sur l'incinération ou la
-mise en décharge au sens de l'article 35 de la loi et la taxe prévue par l'ordonnance relative à la taxe pour l'assainissement des sites contaminés, du 5 avril 2000.(18)
-2 Le tarif des taxes d’élimination peut être adapté chaque année, totalement ou partiellement, par le Conseil d’Etat.
-3 Le montant de la TVA, tel que fixé dans la loi régissant la taxe sur la valeur ajoutée, du 2 septembre 1999, est calculé sur le tarif net des taxes d’élimination. Une modification du taux
-de TVA intervenant durant l’année en cours peut être répercutée avec effet immédiat à la date d’entrée en vigueur moyennant une publication dans la Feuille d’avis officielle.
-4 Le département peut accorder la gratuité des taxes d'élimination aux organismes caritatifs actifs dans le domaine de la gestion des déchets. (17)
-Art. 51 Mode de calcul
-1 Les taxes d’élimination des déchets sont fixées sur la base des charges d’exploitation de l’installation dans laquelle le déchet visé est traité, à savoir :
-a) la main-d’oeuvre et les charges sociales;
-b) le coût d’entretien des installation et les frais d’exploitation;
+Titre VI(32) Tarifs de traitement des déchets
+Art. 50(32) Tarifs
+1 Les tarifs de traitement des déchets acheminés à l'usine des Cheneviers et au site de Châtillon sont mentionnés en annexe. Ils n'incluent ni la TVA, ni la redevance sur l'incinération
+ou la mise en décharge au sens de l'article 35 de la loi, ni la taxe prévue par l'ordonnance fédérale relative à la taxe pour l'assainissement des sites contaminés, du 26 septembre
+2008, lesquelles sont dès lors facturées en sus.
+2 Le département peut accorder la gratuité aux organismes caritatifs actifs dans le domaine de la gestion des déchets.
+Art. 51(32) Modes de calcul
+1 Les tarifs de traitement de chaque catégorie de déchets sont fixés sur la base des charges d’exploitation de l’installation dans laquelle le déchet visé est traité, à savoir :
+a) la main-d’œuvre et les charges sociales;
+b) le coût d’entretien des installations et les frais d’exploitation (coûts d'élimination des résidus compris);
 c) les intérêts des capitaux investis et leur amortissement;
-d) les frais généraux d’administration. (8)
-2 La taxe d'élimination des déchets ménagers incinérables, ordinaires et volumineux, à l'usine des Cheneviers tient compte en outre des recettes engendrées par le produit de la
-valorisation énergétique du traitement des déchets à l'usine des Cheneviers, des taxes d'élimination des déchets industriels et spéciaux et des autres déchets soumis à contrôle, et des
-taxes perçues auprès d'usagers externes au canton. Toutefois, en cas de livraison non conforme aux conditions de livraison des déchets industriels spéciaux et autres déchets soumis à
-contrôle, les taxes d'élimination peuvent être majorées jusqu'à 10 fois la taxe de base mentionnée dans l'annexe.(17)
-3 La taxe d’élimination des déchets ménagers et des déchets industriels ordinaires à l’usine des Cheneviers est diminuée de 40 francs par tonne par rapport au tarif donné en annexe
-pour les usagers externes au canton, lorsque les déchets doivent être transbordés avant leur transport.(3)
-4 Dans des cas particuliers, relatifs à des usagers externes au canton et liés notamment à la conclusion de contrats permettant d'accroître considérablement le rendement de l'usine,
-l'exploitant peut déroger au tarif mentionné en annexe, sur préavis du comité de l'Association des communes genevoises et avec l'accord du département.(17)
-5 La taxe d’élimination des déchets organiques à l’installation de compostage et de méthanisation du site de Châtillon tient compte en outre des recettes résultant de la vente du
-compost et de l’électricité.(17)
-Art. 52(18) Perception
-Les usagers qui acheminent des déchets agricoles ou industriels de manière irrégulière ou occasionnelle doivent acquitter, directement au lieu de déversement, la taxe de traitement
-contre remise d'une quittance. Les autres usagers reçoivent une facture établie périodiquement par l'exploitant sur la base des tonnages enregistrés à chaque passage.
+d) les frais généraux d’administration.
+2 Le tarif de traitement des déchets ménagers incinérables, ordinaires et volumineux à l'usine des Cheneviers tient compte en outre des recettes engendrées par le produit de la
+valorisation énergétique des déchets à l'usine des Cheneviers, des tarifs de traitement des déchets industriels et spéciaux et des autres déchets soumis à contrôle ainsi que des tarifs
+perçus auprès d'usagers externes au canton.
+3 Toutefois, en cas de livraison non conforme aux conditions de livraison des déchets industriels spéciaux et autres déchets soumis à contrôle, les tarifs de traitement peuvent être
+majorés jusqu'à dix fois le tarif mentionné en annexe.
+4 Le tarif de traitement des déchets ménagers et des déchets industriels ordinaires à l’usine des Cheneviers est diminué de 40 francs par tonne par rapport au tarif annexé pour les
+usagers externes au canton, lorsque les déchets doivent être transbordés avant leur transport.
+5 Dans des cas particuliers, relatifs à des usagers externes au canton et liés notamment à la conclusion de contrats permettant d'accroître le rendement de l'usine, l'exploitant peut
+déroger au tarif annexé, sur préavis du comité de l'Association des communes genevoises et avec l'accord du département.
+6 Le tarif de traitement des déchets organiques à l’installation de compostage et de méthanisation du site de Châtillon tient compte en outre des recettes résultant de la vente du
+compost et de l’électricité.
+Art. 52(32) Perception
+Les usagers qui acheminent des déchets agricoles ou industriels de manière irrégulière ou occasionnelle doivent payer leur traitement directement au lieu de déversement, contre
+remise d'une quittance. Les autres usagers reçoivent une facture établie périodiquement par l'exploitant sur la base des tonnages enregistrés à chaque passage.
 Art. 53(27) Redevance sur l’incinération ou la mise en décharge
 1 La redevance prévue par l'article 35 de la loi est perçue sur les déchets ménagers, les déchets agricoles, les déchets industriels ordinaires et les déchets spéciaux et autres déchets
 soumis à contrôle incinérés en four à grille ainsi que sur les déchets de chantier minéraux – hors matériaux d'excavation non pollués – stockés en décharge contrôlée au sens de
@@ -405,7 +404,8 @@ compte de l'Etat auprès de leurs clients.
 Art. 53A(25) Modalités financières relatives aux décharges contrôlées pour matériaux inertes n'accueillant que des matériaux d'excavation non pollués
 Le montant perçu par le département en application de l'article 30A, alinéa 12, de la loi s'élève à 0,50 franc par m 3 exploité.
 Art. 54(8) Taxe pour l'assainissement des sites contaminés
-1 La taxe prévue par l’ordonnance relative à la taxe pour l’assainissement des sites contaminés, du 5 avril 2000, est répercutée sur les tarifs d’élimination des installations.
+1 La taxe prévue par l'ordonnance fédérale relative à la taxe pour l'assainissement des sites contaminés, du 26 septembre 2008, est additionnée aux tarifs de traitement mentionnés en
+annexe. (32)
 2 Pour l’incinération des déchets à l’usine des Cheneviers, le montant répercuté est le montant des taxes multiplié par le tonnage total respectif des mâchefers et autres déchets de
 l’incinération mis en décharge l’année précédente et divisé par le tonnage total des déchets incinérés l’année précédente en four à grille.
 3 Pour le centre de traitement des déchets spéciaux, la taxe n’est répercutée que sur les déchets qui sont incinérés en four à grilles. Le montant répercuté est le montant des taxes
@@ -416,49 +416,49 @@ matériaux solides mis en décharge.
 6 La taxe est mentionnée sur les factures et quittances remises aux particuliers.
 
 Titre VII(17) Emoluments
-
 Art. 55(17) Facturation des émoluments selon tarif horaire
+
 Les tarifs horaires sont les suivants :
 a) intervention du directeur du service
 
-150 F
+150 francs
 
-b) intervention d'un inspecteur cantonal 135 F
+b) intervention d'un inspecteur cantonal 135 francs
 c) intervention d'un ingénieur
 
-115 F
+115 francs
 
 d) intervention d'un inspecteur
 
-95 F
+95 francs
 
 e) intervention d'un secrétaire
 
-80 F
+80 francs
 
 Art. 56(17) Autorisations d'exploiter une installation d'élimination des déchets
 1 Le montant des émoluments relatifs aux autorisations d'exploiter une installation d'élimination des déchets est le suivant :
 a) pour l'enregistrement d'une demande préalable
 
-200 F
+200 francs
 
 b) pour l'enregistrement d'une demande définitive
 
-300 F
+300 francs
 
 c) pour la délivrance de l'autorisation d'exploiter, selon la complexité du dossier
 
-de 1 000 à 12 000 F
+de 1 000 à 12 000 francs
 
 d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
 
-de 500 à 12 000 F
+de 500 à 12 000
 
 e) pour la modification d’une autorisation d’exploiter, selon la complexité du dossier
 
-de 50 à 6 000 F (24)
+de 50 à 6 000 (24)
 
-2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires.
+2 Un émolument complémentaire de 200 à 500 francs peut être perçu lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires.
 3 Le montant des émoluments peut être réduit à titre exceptionnel jusqu'à 50% pour les projets d'intérêt général.
 Art. 57 Perception
 Le département notifie un bordereau pour la perception des émoluments administratifs.
@@ -486,19 +486,18 @@ Le premier mandat des membres de la commission de gestion globale des déchets p
 Art. 64(17) Clause abrogatoire
 Le règlement d’application de la loi sur l’élimination des résidus, du 5 mars 1979, est abrogé.
 
-ANNEXE(28)
-La classification, la codification, les taxes perçues et les limites de gratuité sont les suivantes :
+ANNEXE(32)
+La classification, la codification, les tarifs perçus et les limites de gratuité sont les suivants :
 Code
 
 Catégorie
 
-Prix
-Gratuit
-F/tonne jusqu'à :
-(TVA et
+Tarifs de Gratuit
+traitement jusqu'à :
+des
 kg
-redevances
-incluses)
+déchets
+fr./t (HT)
 
 a) Usine des Cheneviers
 Déchets urbains communaux
@@ -507,7 +506,7 @@ Déchets urbains communaux
 Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-278
+234,25
 
 0
 
@@ -516,16 +515,16 @@ directement dans les fosses de stockage »
 Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
 nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-330
+282,40
 
 0
 
 3
 
-Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
-grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
+Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus grande
+dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
-278
+234,25
 
 0
 
@@ -535,7 +534,7 @@ Déchets de voirie encombrants, soit les balayures, les déchets de marchés et 
 l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de
 stockage »
 
-330
+282,40
 
 0
 
@@ -545,33 +544,37 @@ Déchets agricoles
 Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-278
+234,25
 
 0
 
 6
 
-Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
-particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
+nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-430
+375,00
 
 0
 
-278
+234,25
+
+0
+
+289,80
 
 0
 
 Déchets urbains industriels
 10
 
-Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
-fosses de stockage »
+Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses
+de stockage »
 
-10A Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance fédérale concernant l'élimination des
-sous-produits animaux, du 25 mai 2011, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau
-international (restes d'aliments étrangers) : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement
-dans les fosses de stockage »
+10A Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant les sous-produits animaux, du
+25 mai 2011, dits déchets OSPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau international (restes d'aliments
+étrangers) : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
+
 11
 
 Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable
@@ -583,15 +586,11 @@ Déchets industriels confidentiels, c'est-à-dire les déchets devant être soit
 directement dans les fours : « déchets qui, du fait de leur caractère spécial, ne peuvent pas être déchargés dans les fosses de stockage ou dans les
 barges »
 
-338
+375,00
 
 0
 
-430
-
-0
-
-441
+385,18
 
 0
 
@@ -600,7 +599,7 @@ Autres déchets industriels
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
 
-455
+398,14
 
 0
 
@@ -608,39 +607,39 @@ Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures 
 
 Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
 
-430
+375,00
 
 0
 
 16
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.)
-et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes
-ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et
-dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.) et
+les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes ou
+des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et dont la
+qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
 
-278
+234,25
 
 0
 
-430
+375,00
 
 0
 
 17
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.)
-et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes
-ou des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des opérations
-préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les
-fosses de stockage
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes, etc.) et
+les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des douanes ou
+des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des opérations préalables
+de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les fosses de
+stockage
 
 18
 
 Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des centres
 de traitement des déchets organiques
 
-278
+234,25
 
 0
 
@@ -649,15 +648,15 @@ de traitement des déchets organiques
 Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
 traitements grossiers à l'entrée d'installations)
 
-200
+162,03
 
 0
 
-278
+234,25
 
 0
 
-128
+111,10
 
 0
 
@@ -665,8 +664,8 @@ Boues d'épuration
 20
 
 Boues déshydratées des stations d'épuration
-Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département ou au bénéfice
-d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de l'usine des Cheneviers
+Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département ou au bénéfice d'une
+autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de l'usine des Cheneviers
 
 30
 
@@ -676,10 +675,10 @@ jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de boi
 40
 
 Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
-papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses
-de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
+papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
+stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-200
+162,03
 
 0
 
@@ -687,15 +686,15 @@ Déchets industriels banals encombrants (DIB), soit les déchets combustibles et
 cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-362
+312,03
 
 0
 
-278
+234,25
 
 0
 
-430
+375,00
 
 0
 
@@ -718,15 +717,15 @@ Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou
 
 Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
 
-310
+263,88
 
 0
 
 nc
 
-Taxe additive pour livraison non conforme
+Majoration pour livraison non conforme
 
-200
+185,18
 
 0
 
@@ -736,7 +735,7 @@ Déchets urbains industriels
 
 Mâchefers pour stabilisation de la décharge
 
-98
+75,74
 
 0
 
@@ -744,90 +743,94 @@ Mâchefers pour stabilisation de la décharge
 
 Refus de mâchefers
 
-98
+75,74
 
 0
 
 100 Déchets ménagers organiques
 
-174
+161,11
 
 0
 
 101 Lavures de restaurants méthanisables
 
-174
+161,11
 
 0
 
 102 Herbes
 
-174
+161,11
 
 100
 
 104 Branchages
 
-110
+101,85
 
 100
 
 105 Déchets divers compostables
 
-174
+161,11
 
 0
 
 106 Déchets agricoles compostables
 
-174
+161,11
 
 100
 
 107 Déchets de faucardage
 
-174
+161,11
 
 100
 
 108 Troncs et souches d'arbres
 
-218
+201,85
 
 200
 
 109 Feuilles mortes
 
-174
+161,11
 
 100
 
-200 Taxe de prise en charge des déchets organiques des professionnels, par transport
+200 Tarif de prise en charge des déchets organiques des professionnels, par transport
 
-21,50
+19,90
 
 150
 
 nc
 
-200
+185,18
 
 0
 
 Déchets organiques
 
-Taxe additive pour livraison non conforme
+Majoration pour livraison non conforme
 
-Taxes de traitement
+Tarifs de traitement
 1 Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
-2 Une taxe d'un minimum de 20 F est perçue pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels confidentiels.
-3 La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
-diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
+2 Doivent être rajoutés au tarif de traitement la TVA ainsi que soit la redevance sur l'incinération (8 francs pour le code 30 ou 25 francs pour le reste, état au 5 septembre 2018), soit la
+taxe OTAS prévue par l’ordonnance fédérale relative à la taxe pour l’assainissement des sites contaminés, du 26 septembre 2008 (16 francs, état au 5 septembre 2018).
+3 Un montant d'un minimum de 20 francs est perçu pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels
+confidentiels.
+4 Le tarif de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
+diminué par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
 déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.
-4 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
+5 Le tarif de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminué par l'usine des
 Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais
 accordés.
-5 La taxe de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance fédérale concernant l'élimination des sousproduits animaux, du 25 mai 2011 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.
+6 Le tarif de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance fédérale concernant les sous-produits
+animaux, du 25 mai 2011 (code 10A), est majorée de 40 francs lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.
 
 RSG
 
@@ -925,6 +928,7 @@ vigueur
 04.12.2013
 15.05.2014
 04.09.2018
+05.09.2018
 
 14.11.2012
 01.01.2013
@@ -932,6 +936,7 @@ vigueur
 01.06.2014
 15.05.2014
 04.09.2018
+12.09.2018
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -992,3 +997,4 @@ le 30.01.2013)
 29. n.t. : 62
 30. n.t. : rectification selon 7C/1, B 2 05 (40/2b)
 31. n.t. : rectification selon 7C/1, B 2 05 (4/3, 40/2b)
+32. n.t. : titre VI, 50, 51, 52, 54/1, annexe
