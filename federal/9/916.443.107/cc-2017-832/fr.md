@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180901-fr-pdf-a.pdf"
+version: "2018-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 1er septembre 2018)
+du 18 décembre 2017 (Etat le 12 septembre 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -263,8 +263,8 @@ Lituanie
 4
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 13 août 2018 (RO 2018 3019). Mise à
-jour selon le ch. I de l’O de l’OSAV du 30 août 2018, en vigueur depuis le 1er sept. 2018
-(RO 2018 3081).
+jour selon le ch. I des O de l’OSAV du 30 août 2018 (RO 2018 3081) et du 10 sept. 2018,
+en vigueur depuis le 12 sept. 2018 (RO 2018 3159).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -319,9 +319,24 @@ Production agricole
 
 Zones de protection et zones de surveillance
 
-Aucune zone de protection ou de surveillance selon la directive 2002/60/CE20 et
-située hors des zones mentionnées au ch. 1 n’a été délimitée dans les États membres
-de l’UE.
+Les États membres de l’UE et les zones de protection et de surveillance selon la
+directive 2002/60/CE20 situées hors des zones mentionnées au ch. 1 sont inscrits
+dans la décision d’exécution suivante:
+Acte de l’UE
+
+Titre et date de publication de l’acte et dates de publication des actes modificateurs
+
+Décision d’exécution
+(UE) 2018/1216.
+
+Décision d’exécution (UE) 2018/1216 de la Commission
+du 4 septembre 2018 concernant certaines mesures provisoires de
+protection contre la peste porcine africaine en Bulgarie, version
+du JO L 224 du 5.9.2018, p. 10.
+
+Des zones de protection et de surveillance ont été délimitées dans l’État membre de
+l’UE suivant:
+Bulgarie
 
 20
 

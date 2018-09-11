@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180901-de-pdf-a.pdf"
+version: "2018-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 1. September 2018)
+vom 18. Dezember 2017 (Stand am 12. September 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -250,19 +250,20 @@ Estland
 Lettland
 Litauen
 Polen
-Rumänien
 18
 
 4
 
 Fassung gemäss Ziff. I der V des BLV vom 13. Aug. 2018 (AS 2018 3019). Bereinigt
-gemäss Ziff. I der V vom 30. Aug. 2018, in Kraft seit 1. Sept. 2018 (AS 2018 3081).
+gemäss Ziff. I der V des BLV vom 30. Aug. 2018 (AS 2018 3081) und vom
+10. Sept. 2018, in Kraft seit 12. Sept. 2018 (AS 2018 3159).
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
 
 916.443.107
 
+Rumänien
 Tschechien
 Ungarn
 
@@ -310,8 +311,23 @@ Landwirtschaftliche Produktion
 
 Schutzzonen und Überwachungszonen
 
-Es gibt keine Mitgliedstaaten der EU mit Schutzzonen oder Überwachungszonen
-nach der Richtlinie 2002/60/EG20, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Die Mitgliedstaaten der EU sowie die Schutzzonen und Überwachungszonen nach
+der Richtlinie 2002/60/EG20, die ausserhalb der unter Ziffer 1 genannten Gebiete
+liegen, sind in folgendem Durchführungsbeschluss festgelegt:
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
+mit Publikationsdaten
+
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2018/1216 der Kommission vom
+(EU) 2018/1216
+4. September 2018 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der Afrikanischen Schweinepest in Bulgarien,
+Fassung gemäss ABl. L 224 vom 5.9.2018, S. 10.
+
+In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
+festgelegt:
+Bulgarien
 
 20
 
