@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178579/fr"
+version: "2018-09-12"
+source: "https://www.lexfind.ch/tolv/178582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ Art. 9 Normes d'encadrement pédagogique
 2 La répartition du personnel éducatif encadrant les enfants doit respecter la proportion de 60% d'éducatrices et éducateurs de l'enfance titulaires d'un diplôme d'une école supérieure
 et de 40% de titulaires d'un certificat fédéral de capacité d'assistantes et d'assistants socio-éducatifs. Les éducatrices et éducateurs auxiliaires ou aides au bénéfice d'un titre du niveau
 secondaire II achevé peuvent être admis. La reconnaissance des personnes en voie de formation en tant que personnel éducatif encadrant les enfants est également possible. Le
-département en précise les conditions par voie de directive.(14)
+département précise la mise en œuvre du présent alinéa par voie de directive.(16)
 3 Une proportion de 50% d'éducatrices et éducateurs de l'enfance titulaires d'un diplôme d'une école supérieure peut être temporairement tolérée en cas de pénurie de cette catégorie
 de personnel.(14)
 4 Les normes d'encadrement, utiles pour le calcul du nombre de postes éducatifs dont doit disposer une institution pour être autorisée, sont les suivantes :
@@ -161,13 +161,17 @@ titulaires d'un diplôme professionnel de niveau tertiaire reconnu équivalent a
 reconnaissance et validation des acquis délivrée par le département.
 2 Les personnes employées en qualité d’éducatrice ou éducateur auxiliaire ou en tant qu’aide doivent être au bénéfice d’une formation de niveau secondaire II achevée.
 3 Le personnel éducatif qualifié et auxiliaire suit une formation continue régulière.
-Art. 16(7) Personnes pratiquant l'accueil familial de jour
-1 Les personnes qui sollicitent une autorisation d'accueillir des enfants dans leur cadre familial doivent suivre une formation d'introduction à l'activité d'accueil familial de jour d'une durée
-de 20 heures ou pouvoir faire valoir des acquis équivalents.
-2 Cette formation fait partie du processus conduisant à l'autorisation et doit être suivie avant l'accueil d'enfants.
-3 En cas de besoin, l'autorité de surveillance peut exiger d'une personne pratiquant l'accueil familial de jour qu'elle suive tout ou partie de cette formation d'introduction à l'activité même
-si elle est déjà titulaire d'une autorisation valable.
-4 Les personnes pratiquant l'accueil familial de jour doivent participer à des activités de formation continue.
+Art. 16(16) Personnes pratiquant l'accueil familial de jour
+1 Les personnes qui sollicitent une autorisation d'accueillir des enfants dans leur cadre familial doivent suivre une formation à l'activité d'accueil familial de jour d'une durée de 45 heures
+ou pouvoir faire valoir des acquis équivalents.
+2 Cette formation a lieu en deux phases.
+3 Une autorisation provisoire est délivrée par l’autorité de surveillance à la condition que la personne pratiquant l'accueil familial de jour ait suivi avec succès la première phase de la
+formation.
+4 L’autorisation définitive n’est accordée qu’à l’issue de la seconde phase de la formation, qui doit également avoir été suivie avec succès et dans un délai d’un an à compter de la
+délivrance de l’autorisation provisoire.
+5 En cas de besoin, l'autorité de surveillance peut exiger d'une personne pratiquant l'accueil familial de jour qu'elle suive tout ou partie de cette formation à l'activité alors même qu'elle
+est déjà titulaire d'une autorisation valable.
+6 Les personnes pratiquant l'accueil familial de jour doivent participer à des activités de formation continue au moins une fois par année.
 Art. 17 Coordinatrices et coordinateurs de l'accueil familial
 1 Les coordinatrices et coordinateurs doivent être titulaires d'une formation professionnelle dans le domaine de l'éducation ou du travail social ou d'une expérience jugée équivalente
 répondant aux exigences d'admission du certificat romand de coordinateur de réseau local d'accueil familial de jour.
@@ -175,10 +179,10 @@ répondant aux exigences d'admission du certificat romand de coordinateur de ré
 d'expérience professionnelle dans le domaine de l'éducation ou de l'appui social aux familles.
 
 Chapitre V(3)
+
 [Art. 18, 19, 20, 21, 22] (3)
 
 Chapitre VI Commission cantonale de la petite enfance
-
 Art. 23(14) Compétences et mission
 La commission cantonale de la petite enfance (ci-après : la commission) est chargée :
 a) de fournir des préavis ou de faire des recommandations dans le domaine de l'accueil de la petite enfance, en particulier sur la qualité des prestations offertes;
@@ -260,12 +264,12 @@ qui, publiquement s'offre à accueillir régulièrement dans son cadre familial,
 2 Pour pouvoir pratiquer l’accueil familial de jour au sens de la loi, l'accueillante familiale doit être au bénéfice d’une autorisation officielle du département de l’instruction publique, de la
 formation et de la jeunesse(15) (ci‑après : département). Cette autorisation est délivrée avec la spécification du nom de l’accueillante familiale et du nombre maximal d'enfants pouvant
 être accueillis simultanément au domicile de l'accueillante familiale.
+
 3 Est considérée comme employeur la structure de coordination communale, intercommunale ou privée, qui propose aux parents des places d'accueil chez une accueillante familiale,
 gère les montants payés par les parents et, cas échéant, les subventions. Pour pouvoir fonctionner en tant qu'employeur, la structure de coordination doit être au bénéfice d'une
 autorisation d'exploitation délivrée par le département.
 
 Chapitre II Objet et durée du contrat
-
 Art. 2 Mission
 1 L’accueillante familiale a pour mission de pratiquer, à son domicile et contre rémunération, l’accueil familial de jour d’enfants de 0 à 12 ans, qui lui sont attribués par l’employeur, selon
 un horaire et des conditions convenus d'entente avec elle.
@@ -332,8 +336,8 @@ Art. 15 Convention de placement
 L’employeur doit conclure avec le représentant légal de l’enfant un contrat d'accueil qui définit les conditions de l’accueil. Une copie est remise à l’accueillante familiale, qui prend en
 compte les informations mentionnées.
 Art. 16 Salaire
-1 Le salaire brut est fixé par heure d’accueil et par enfant à raison de ……… F En application de l'article 10, alinéa 6, de la loi, il appartient à la structure de coordination de fixer le
-salaire horaire. pour l’accueil d'enfants d'âge préscolaire et de …….. F En application de l'article 10, alinéa 6, de la loi, il appartient à la structure de coordination de fixer le salaire
+1 Le salaire brut est fixé par heure d’accueil et par enfant à raison de ……… francs En application de l'article 10, alinéa 6, de la loi, il appartient à la structure de coordination de fixer le
+salaire horaire. pour l’accueil d'enfants d'âge préscolaire et de …….. francs En application de l'article 10, alinéa 6, de la loi, il appartient à la structure de coordination de fixer le salaire
 horaire. pour l’accueil d'enfants d'âge scolaire. En sus, le montant du salaire comprend une indemnité afférente aux vacances correspondant à 10,64% de la rémunération horaire.
 2 L’employeur, sur la base de la convention de placement, définit le nombre d’heures fixes d’accueil journalier de l’enfant.
 3 Le salaire est versé mensuellement sur le compte de l’accueillante familiale, sauf pour l’indemnité afférente aux vacances qui est versée à l’issue des périodes de vacances
@@ -342,11 +346,11 @@ proportionnellement à celle-ci.
 l'employeur peut proposer l'accueil d'un autre enfant durant les heures de travail correspondantes.
 5 Les heures supplémentaires effectuées en dehors de l'horaire d'accueil fixé dans l'annexe prévue par l'article 9, alinéa 4, font l'objet d'une majoration de 25%.
 6 Le salaire horaire brut est majoré de 25% en cas de travail le samedi et de 50% le dimanche ou un jour férié.
+
 7 L’employeur fournit, chaque mois, à l’accueillante familiale un décompte de salaire.
 Art. 17 Frais
 En sus du salaire, l’employeur verse mensuellement une allocation destinée à rembourser, de manière forfaitaire, les frais engagés par l’accueillante familiale liés à l’accueil. Cette
 allocation est fixée d’entente avec l’administration fiscale cantonale (AFC). Elle peut être modifiée chaque année sur décision de l’administration fiscale cantonale.
-
 Art. 18 Frais de repas et de collations
 1 L’employeur rembourse, en outre, mensuellement les frais de repas et de collations pour les enfants sur la base d’un tarif forfaitaire établi chaque année.
 2 Les frais de repas et de collations sont dus à l’accueillante familiale pendant les 3 premiers jours d'absence d'un enfant ou si l’absence n’est pas annoncée au moins 3 jours à
@@ -425,53 +429,53 @@ Repas / âges
 
 Petit déjeuner
 
-1F
+1 franc
 
-2F
+2 francs
 
-2F
+2 francs
 
-2F
+2 francs
 
 Goûter du matin
 
-1F
+1 franc
 
-2F
+2 francs
 
-2F
+2 francs
 
-2F
+2 francs
 
 Repas de midi
 
-4F
+4 francs
 
-5F
+5 francs
 
-6F
+6 francs
 
-7F
+7 francs
 
 Goûter de l'après-midi
 
-1F
+1 franc
 
-2F
+2 francs
 
-2F
+2 francs
 
-2F
+2 francs
 
 Repas du soir
 
-4F
+4 francs
 
-5F
+5 francs
 
-6F
+6 francs
 
-7F
+7 francs
 
 Il est recommandé aux employeurs de se procurer un exemplaire du titre dixième du code des obligations (contrat de travail) auprès de l’Office fédéral des constructions et de la
 logistique (OFCL), Diffusion des publications fédérales, 3003 Berne ou à l'adresse www.publicationsfederales.admin.ch
@@ -512,6 +516,7 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 14. n. : (d. : 9/3-6 >> 9/4-7) 9/3;
 n.t. : 9/2, 23, 24/1, 25/1
 15. n.t. : rectification selon 7C/1, B 2 05 (2/1, annexe (1/2))
+16. n.t. : 9/2, 16
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -529,3 +534,4 @@ n.t. : 9/2, 23, 24/1, 25/1
 19.08.2015 01.09.2015
 27.07.2016 03.08.2016
 04.09.2018 04.09.2018
+05.09.2018 12.09.2018
