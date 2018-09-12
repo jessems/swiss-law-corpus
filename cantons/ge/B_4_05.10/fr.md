@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2018-06-27"
-source: "https://www.lexfind.ch/tolv/169815/fr"
+version: "2018-09-13"
+source: "https://www.lexfind.ch/tolv/169816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -412,8 +412,12 @@ Entrée en vigueur
 01.06.2018
 
 27.06.2018
+13.09.2018
 
 27.06.2018
+13.09.2018
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
+2. n. : 5/1f, 5/1g, 5/2c, 5/2d, 5/2e, 5/2f, 5/2g, 7/2d;
+a. : 2/1b, 2/1d (d. : 2/1c >> 2/1b), 2/3d, 2/3e, 2/3f, 2/3g, 2/3h, 3/3d
