@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177641/fr"
+version: "2018-09-13"
+source: "https://www.lexfind.ch/tolv/177643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -538,6 +538,9 @@ Modifications du 24 juillet 2013
 
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand
 Conseil et du Conseil d’Etat.
+ANNEXES
+Plan secteur A aéroport
+Plan secteur A centre-ville
 
 RSG
 
@@ -599,6 +602,8 @@ a. : 5A, 6, chap. II du titre II
 18.11.2015
 20. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
 04.09.2018
+21. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+13.09.2018
 
 18.06.1994
 
@@ -625,3 +630,4 @@ Modifications :
 01.01.2016
 01.01.2016
 04.09.2018
+13.09.2018
