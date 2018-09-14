@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "837.11"
 title: "Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.11/versions/1334/show_as_json"
+version: "2018-09-15"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.11/versions/2290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18450"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung \*
 
-vom 03.12.1996 (Stand 01.01.2017)
+(MASV)
+
+vom 03.12.1996 (Stand 15.09.2018)
 
 # 1. Allgemeines
 
@@ -25,17 +27,19 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 ###### § 2 \* Vollzug
 
-<sup>1</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem kantonalen Amt für Wirtschaft und Arbeit (AWA). Es beaufsichtigt die Gemeindearbeitsämter fachlich und kann Weisungen erlassen.
+<sup>1</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem kantonalen Amt für Wirtschaft und Arbeit (AWA). \*
 
-<sup>2</sup> Das AWA übt ferner die Aufsicht über die private Arbeitsvermittlung und den Personalverleih aus, entscheidet über die Erteilung und den Entzug von Betriebsbewilligungen für Unternehmen der privaten Arbeitsvermittlung und des Personalverleihs und setzt die Entschädigungen und Kautionen fest.
+<sup>2</sup> Das AWA übt ferner die Aufsicht über die private Arbeitsvermittlung und den Personalverleih aus, entscheidet über die Erteilung und den Entzug von Betriebsbewilligungen für Unternehmen der privaten Arbeitsvermittlung und des Personalverleihs und setzt die Kautionen fest. \*
 
 # 2. Arbeitslosenversicherung und Arbeitsvermittlung
 
 ###### § 3 \* Kantonale Amtsstelle
 
-<sup>1</sup> Das AWA erfüllt die Aufgaben einer kantonalen Amtsstelle gemäss Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)[^1].
+<sup>1</sup> Das AWA erfüllt die Aufgaben einer kantonalen Amtsstelle gemäss Art. 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)[^1].
 
-<sup>2</sup> Es überträgt im Rahmen von Artikel 85b AVIG einzelne Aufgaben an das regionale Arbeitsvermittlungszentrum.
+<sup>2</sup> Es überträgt im Rahmen von Art. 85b AVIG einzelne Aufgaben an das regionale Arbeitsvermittlungszentrum.
+
+<sup>3</sup> Es regelt das Verfahren zur Meldung von stellenlosen anerkannten Flüchtlingen und vorläufig aufgenommenen Personen beim regionalen Arbeitsvermittlungszentrum gemäss Art. 53 Abs. 6 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG)[^2] und erstattet dem Staatssekretariat für Migration jährlich Bericht über die Meldungen gemäss Art. 10a Abs. 3 der Verordnung über die Integration von Ausländerinnen und Ausländern[^3]. \*
 
 ###### § 4 \* Regionales Arbeitsvermittlungszentrum
 
@@ -51,6 +55,10 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 <sup>2</sup> Es vermittelt, berät und betreut die Stellensuchenden im Rahmen des Leistungsauftrages des Bundes. \*
 
+###### § 5a \* Kontrolle der Stellenmeldepflicht
+
+<sup>1</sup> Das AWA kontrolliert die Einhaltung der Stellenmeldepflicht der Arbeitgeberinnen und Arbeitgeber gemäss Art. 21a Abs. 3 bis Abs. 6 AuG und gemäss Art. 53a bis Art. 53d der Verordnung über die Arbeitsvermittlung und den Personalverleih[^4].
+
 ###### § 6 \* …
 
 ###### § 7 \* Zusammenarbeit mit privater Arbeitsvermittlung
@@ -61,7 +69,7 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 ###### § 8 Besondere Massnahmen
 
-<sup>1</sup> Der Regierungsrat entscheidet über Massnahmen gemäss §§ 6 und 7 des Gesetzes[^2].
+<sup>1</sup> Der Regierungsrat entscheidet über Massnahmen gemäss § 6 und § 7 des Gesetzes[^5].
 
 <sup>2</sup> Die Kantonsbeiträge an die Weiterbildung während der Kurzarbeit gemäss § 7 des Gesetzes richten sich in der Regel nach den in der Berufsbildung geltenden Ansätzen.
 
@@ -85,7 +93,7 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 ###### § 12 Investitionshilfegesetz
 
-<sup>1</sup> Reichen die übrigen anrechenbaren Leistungen des Kantons für das höchstmögliche Darlehen aus dem Bundesgesetz über Investitionshilfen für Berggebiete[^3] nicht aus, so kann das Departement Beiträge für Projekte von besonders hohem regionalem Entwicklungswert gewähren.
+<sup>1</sup> Reichen die übrigen anrechenbaren Leistungen des Kantons für das höchstmögliche Darlehen aus dem Bundesgesetz über Investitionshilfen für Berggebiete[^6] nicht aus, so kann das Departement Beiträge für Projekte von besonders hohem regionalem Entwicklungswert gewähren.
 
 ## 3.2. Massnahmen des Kantons
 
@@ -137,7 +145,7 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 ###### § 13 Gewährung von Bürgschaften und Zinskostenbeiträgen
 
-<sup>1</sup> Das Departement entscheidet über die Gewährung von Bürgschaften und Zinskostenbeiträgen gemäss § 10 des Gesetzes[^4].
+<sup>1</sup> Das Departement entscheidet über die Gewährung von Bürgschaften und Zinskostenbeiträgen gemäss § 10 des Gesetzes[^7].
 
 <sup>2</sup> Entsprechende Gesuche sind dem AWA über die kreditgebende Bank oder über eine Bürgschaftsgenossenschaft einzureichen. \*
 
@@ -171,7 +179,7 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 ###### § 18 Finanzierungshilfen
 
-<sup>1</sup> Gesuche um Finanzierungshilfen gemäss § 15 des Gesetzes[^5] sind über die kreditgebenden Banken an das Amt zu richten.
+<sup>1</sup> Gesuche um Finanzierungshilfen gemäss § 15 des Gesetzes[^8] sind über die kreditgebenden Banken an das Amt zu richten.
 
 ## 3.3. Technologietransfer und Innovationsberatung
 
@@ -207,7 +215,7 @@ vom 03.12.1996 (Stand 01.01.2017)
 
 ###### § 25 Inkraftsetzung
 
-<sup>1</sup> Das Gesetz über die Änderung des Gesetzes über Massnahmen gegen die Arbeitslosigkeit vom 30. September 1996 und diese Verordnung treten auf den 1. Januar 1997 in Kraft[^6].
+<sup>1</sup> Das Gesetz über die Änderung des Gesetzes über Massnahmen gegen die Arbeitslosigkeit vom 30. September 1996 und diese Verordnung treten auf den 1. Januar 1997 in Kraft[^9].
 
 ABl. 51/1996
 
@@ -217,12 +225,17 @@ ABl. 51/1996
 |---|---|---|---|---|
 | Erlass | 03.12.1996 | 01.01.1997 | Erstfassung | ABl. 51/1996 |
 | Erlasstitel | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| Erlasstitel | 11.09.2018 | 15.09.2018 | geändert | 37/2018 |
 | § 2 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
+| § 2 Abs. 1 | 11.09.2018 | 15.09.2018 | geändert | 37/2018 |
+| § 2 Abs. 2 | 11.09.2018 | 15.09.2018 | geändert | 37/2018 |
 | § 3 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
+| § 3 Abs. 3 | 11.09.2018 | 15.09.2018 | eingefügt | 37/2018 |
 | § 4 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | § 5 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | § 5 Abs. 1 | 29.11.2016 | 01.01.2017 | geändert | 48/2016 |
 | § 5 Abs. 2 | 29.11.2016 | 01.01.2017 | eingefügt | 48/2016 |
+| § 5a | 11.09.2018 | 15.09.2018 | eingefügt | 37/2018 |
 | § 6 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | § 6 | 29.11.2016 | 01.01.2017 | aufgehoben | 48/2016 |
 | § 7 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
@@ -244,8 +257,11 @@ ABl. 51/1996
 | § 23 | 27.03.2001 | 28.04.2001 | aufgehoben | 17/2001 |
 
 [^1]: SR 837.0
-[^2]: 837.1
-[^3]: vom 21. März 1997; aufgehoben.
-[^4]: 837.1
-[^5]: 837.1
-[^6]: Vom Bund genehmigt am 21. Januar 1997.
+[^2]: SR 142.20
+[^3]: SR 142.205
+[^4]: SR 823.111
+[^5]: RB 837.1
+[^6]: vom 21. März 1997; aufgehoben.
+[^7]: RB 837.1
+[^8]: RB 837.1
+[^9]: Vom Bund genehmigt am 21. Januar 1997.
