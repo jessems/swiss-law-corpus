@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordonnance du 18 décembre 2013 sur le système central d'information sur les visas et sur le système national d'information sur les visas (Ordonnance VIS, OVIS)"
 short: "OVIS"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20170501-fr-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20180915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20180915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur le système central d’information sur les visas et sur le
 système national d’information sur les visas
 (Ordonnance VIS, OVIS)
-du 18 décembre 2013 (Etat le 1er mai 2017)
+du 18 décembre 2013 (Etat le 15 septembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 109e de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -240,10 +240,10 @@ Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1
 
 Migration
 
-2 Si la demande porte sur un visa Schengen de type A ou C au sens de l’art. 11a,
-let. a à d, de l’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas14, les
+2 Si la demande porte sur un visa de court séjour ou de transit aéroportuaire, les
+
 données des catégories I à VI sont transférées au C-VIS conformément à l’art. 5,
-al. 2.
+al. 2.14
 3 Les autorités compétentes en matière de visas saisissent en outre les données de la
 
 catégorie VII mentionnées dans l’annexe 2. Ces données ne sont pas transférées au
@@ -290,7 +290,8 @@ supprimer ces liens, conformément à l’art. 8, par. 3, du règlement VIS UE.
 
 4
 
-RS 142.204
+Nouvelle teneur selon l’art. 69 al. 2 ch. 3 de l’O du 15 août 2018 sur l’entrée et l’octroi de
+visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
 Cf. note de bas de page relative à l’art. 2, let. a.
 
 142.512

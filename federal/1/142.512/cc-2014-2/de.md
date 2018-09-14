@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20170501-de-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20180915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20180915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ das nationale Visumsystem
 142.512
 
 (Visa-Informationssystem-Verordnung, VISV)
-vom 18. Dezember 2013 (Stand am 1. Mai 2017)
+vom 18. Dezember 2013 (Stand am 15. September 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 109e des Ausländergesetzes vom 16. Dezember 20051 (AuG),
@@ -31,8 +31,7 @@ Gegenstand
 Diese Verordnung regelt:
 a.
 
-die Verantwortung für das nationale Visumsystem (ORBIS) und dessen
-Inhalt;
+die Verantwortung für das nationale Visumsystem (ORBIS) und dessen Inhalt;
 
 b.
 
@@ -194,9 +193,6 @@ Erfassung der Daten durch die Visumbehörden im ORBIS10
 Visumbehörden nach den Artikeln 8–14 der EU-VIS-Verordnung13 die Daten nach
 Anhang 2 im ORBIS; zunächst sind die Daten der Kategorie I zu erfassen und
 anschliessend, je nach Verlauf des Verfahrens, die Daten der Kategorien II–VI.14
-2 Betrifft das Gesuch ein Schengen-Visum der Kategorie A oder C nach Artikel 11a
-
-Buchstaben a–d der Verordnung vom 22. Oktober 200815 über die Einreise und die
 
 6
 7
@@ -208,7 +204,6 @@ Buchstaben a–d der Verordnung vom 22. Oktober 200815 über die Einreise und di
 12
 13
 14
-15
 
 Eingefügt durch Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3047).
@@ -228,7 +223,6 @@ Ausdruck gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Mai 2017
 Siehe Fussnote zu Art. 2 Bst. a.
 Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3047).
-SR 142.204
 
 3
 
@@ -236,8 +230,10 @@ SR 142.204
 
 Migration
 
-Visumerteilung, so werden die Daten der Kategorien I–VI nach Artikel 5 Absatz 2
-an das C-VIS übermittelt.
+2 Betrifft das Gesuch ein Visum für einen kurzfristigen Aufenthalt oder für den
+
+Flughafentransit, so werden die Daten der Kategorien I–VI nach Artikel 5 Absatz 2
+an das C-VIS übermittelt.15
 3 Die
 
 Visumbehörden erfassen zudem die in Anhang 2 aufgeführten Daten der
@@ -283,34 +279,30 @@ Art. 10
 1 Die folgenden Behörden haben zur Erfüllung der ihnen übertragenen Aufgaben
 
 online Zugang zu den Daten des ORBIS:
-a.
-
+15
 16
 
 4
 
-beim SEM:
-
+Fassung gemäss Art. 69 Abs. 2 Ziff. 3 der V vom 15. Aug. 2018 über die Einreise und
+Visumerteilung, in Kraft seit 15. Sept. 2018 (AS 2018 3087).
 Siehe Fussnote zu Art. 2 Bst. a.
 
 Visa-Informationssystem-Verordnung
-
-1.
-2.
-3.
-4.
-5.
 
 17
 
 142.512
 
-die Abteilung Zulassung Aufenthalt und die Abteilung Einreise: zur Erfüllung ihrer Aufgaben in den Bereichen Visa, Reisedokumente und
+a.
+
+beim SEM:
+1. die Abteilung Zulassung Aufenthalt und die Abteilung Einreise: zur Erfüllung ihrer Aufgaben in den Bereichen Visa, Reisedokumente und
 Identifikation,
-der Direktionsbereich Asyl: zur Prüfung der Asylgesuche,
-die Registratur: zur Archivierung,
-die Sektion Informatik und der Statistikdienst: zur Erstellung von Visastatistiken,
-die Abteilung Zulassung Arbeitsmarkt: zur Prüfung von Gesuchen im
+2. der Direktionsbereich Asyl: zur Prüfung der Asylgesuche,
+3. die Registratur: zur Archivierung,
+4. die Sektion Informatik und der Statistikdienst: zur Erstellung von Visastatistiken,
+5. die Abteilung Zulassung Arbeitsmarkt: zur Prüfung von Gesuchen im
 Bereich des Ausländerrechts;
 
 b.
@@ -481,6 +473,7 @@ e.
 
 das Grenzwachtkorps und die zuständigen kantonalen Polizeibehörden:
 1. zur Durchführung von Kontrollen an den Aussengrenzen des SchengenRaums und im Hoheitsgebiet der Schweiz,
+
 Siehe Fussnote zu Art. 2 Bst. a.
 
 7
@@ -1511,8 +1504,7 @@ I. Daten bei der Gesuchstellung
 Gesuchsnummer
 Statusinformation: Gesuch gestellt
 Zuständige Behörde, Standort
-Im Namen eines anderen
-Schengen-Staats
+Im Namen eines anderen Schengen-Staats
 Nachnamen
 Vornamen
 Geburtsdatum
@@ -2241,8 +2233,7 @@ II. Daten bei der Visumerteilung
 Statusinformation: erteilt
 Ort und Datum des Entscheids
 Zuständige Behörde und Standort
-Im Namen eines anderen
-Schengen-Staats (ja/nein)
+Im Namen eines anderen Schengen-Staats (ja/nein)
 Gebiet, in das der Visuminhaber /
 die Visuminhaberin nach dem
 Visakodex66 reisen darf
@@ -2954,8 +2945,7 @@ IV. Daten bei Ablehnung des Visums
 Statusinformation: abgelehnt
 B
 B
-Im Namen eines anderen
-Schengen-Staats
+Im Namen eines anderen Schengen-Staats
 Ort und Datum des Entscheids
 B
 Zuständige Behörde und Standort
@@ -3766,6 +3756,9 @@ ESTV
 EZV
 
 142.512
+
+Visa-Informationssystem-Verordnung
+
 Anhang 3
 (Art. 11 Abs. 3 und 35 Abs. 4)
 
@@ -3842,8 +3835,7 @@ Gesuchsnummer
 Statusinformation: Gesuch gestellt
 Zuständige Behörde, Standort
 Im Namen eines anderen Schengen-Staats (welcher)
-Nachname, Geburtsnamen (oder frühere
-Nachnamen)
+Nachname, Geburtsnamen (oder frühere Nachnamen)
 Vornamen
 Geburtsdatum
 Geburtsort
@@ -4276,8 +4268,7 @@ Verfahren aufgrund von Rückzug des Gesuchs
 durch Gesuchsteller/in abgeschlossen
 Ort und Datum des Entscheids
 Zuständige Behörde und Standort
-Im Namen eines anderen Schengen-Staats
-(welcher)
+Im Namen eines anderen Schengen-Staats (welcher)
 Gebiet, in das der Visuminhaber/die Visuminhaberin nach dem Visakodex69 reisen darf
 Zahl der erlaubten Einreisen während der Gültigkeitsdauer
 Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum
@@ -4685,8 +4676,7 @@ A
 III. Daten bei Nichtfortführung der Prüfung des Gesuchs
 Statusinformation: nicht fortgeführt
 A
-Im Namen eines anderen Schengen-Staats
-(welcher)
+Im Namen eines anderen Schengen-Staats (welcher)
 Behörde und Standort
 A
 Ort und Datum des Entscheids
@@ -4695,8 +4685,7 @@ Schengen-Staat, der für die Prüfung des Gesuchs
 zuständig ist
 IV. Daten bei Ablehnung des Visums
 Statusinformation: abgelehnt
-Im Namen eines anderen Schengen-Staats
-(welcher)
+Im Namen eines anderen Schengen-Staats (welcher)
 Behörde und Standort
 Ort und Datum des Entscheids
 Gründe für die Ablehnung
@@ -4720,16 +4709,14 @@ Migration
 
 Bezeichnung der Datenfelder
 
-Im Namen eines anderen Schengen-Staats
-(welcher)
+Im Namen eines anderen Schengen-Staats (welcher)
 Behörde und Standort
 Ort und Datum des Entscheids
 Gründe für die Annullierung oder die Aufhebung
 (von Hand einzutragen)
 VI. Daten bei Verlängerung eines Visums
 Statusinformation: verlängert
-Im Namen eines anderen Schengen-Staats
-(welcher)
+Im Namen eines anderen Schengen-Staats (welcher)
 Behörde und Standort
 Ort und Datum des Entscheids
 Datum des Verlängerungsbeginns und Ablaufdatum der Verlängerung
