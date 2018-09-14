@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180701-de-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. Juli 2018)
+vom 24. Oktober 2007 (Stand am 15. September 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -203,9 +203,8 @@ Bst. c AuG);
 
 Migration
 
-c.11 die Ausländerin oder der Ausländer einen vom SEM ausgestellten Pass gemäss Artikel 4 Absatz 1 und 2 der Verordnung vom 14. November 201212
-über die Ausstellung von Reisedokumenten für ausländische Personen
-(RDV) besitzt;
+c.11 die Ausländerin oder der Ausländer einen vom SEM ausgestellten Pass gemäss Artikel 4 Absatz 1 oder Absatz 2 Buchstabe a der Verordnung vom
+14. November 201212 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) besitzt;
 d.
 
 die Ausländerin oder der Ausländer keine gültige ausländische Ausweispapiere besitzt und vom SEM einen Reiseausweis für Flüchtlinge gemäss
@@ -255,8 +254,8 @@ Aufenthaltszweck ändern wollen.
 
 4
 
-Fassung gemäss Anhang 4 Ziff. 1 der V vom 14. Nov. 2012 über die Ausstellung von
-Reisedokumenten für ausländische Personen, in Kraft seit 1. Dez. 2012 (AS 2012 6049).
+Fassung gemäss Ziff. 1 der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
+(AS 2018 3085).
 SR 143.5
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
@@ -2050,12 +2049,6 @@ handelt es sich um einen nicht biometrischen Ausländerausweis.
 
 nicht biometrischer Ausländerausweis kann in folgender Form ausgestellt
 werden:
-
-76
-77
-78
-79
-
 a.
 
 als Karte ohne biometrische Merkmale;
@@ -2063,6 +2056,17 @@ als Karte ohne biometrische Merkmale;
 b.
 
 als gedrucktes Dokument in Papierform.
+
+Art. 71c
+
+Biometrischer Ausländerausweis
+
+In Einklang mit der Verordnung (EG) Nr. 1030/200280 ist der biometrische Ausländerausweis mit einem Datenchip ausgerüstet, der ein Gesichtsbild, zwei Finger-
+
+76
+77
+78
+79
 
 SR 192.121
 SR 0.142.112.681
@@ -2073,13 +2077,10 @@ SR 192.121
 29
 
 142.201
-Art. 71c
 
 Migration
 
-Biometrischer Ausländerausweis
-
-In Einklang mit der Verordnung (EG) Nr. 1030/200280 ist der biometrische Ausländerausweis mit einem Datenchip ausgerüstet, der ein Gesichtsbild, zwei Fingerabdrücke sowie die im maschinenlesbaren Bereich eingetragenen Daten zur Inhaberin oder zum Inhaber enthält.
+abdrücke sowie die im maschinenlesbaren Bereich eingetragenen Daten zur Inhaberin oder zum Inhaber enthält.
 Art. 71d81
 
 Empfängerinnen und Empfänger des biometrischen
@@ -2112,6 +2113,8 @@ biometrischen Ausländerausweis, der lediglich die Anmerkung «persönliches Ver
 6 Staatsangehörige nach den Absätzen 1 und 4, die entweder Inhaberinnen oder
 
 Inhaber einer nicht biometrischen, nach dem 12. Dezember 2008 gemäss den Anforderungen der Verordnung (EG) Nr. 1030/200284 ausgestellten Karte oder eines
+anderen Dokuments in Papierform sind, können diese Karte oder dieses Dokument
+bis zum Ablauf der Gültigkeit behalten.85
 
 80
 
@@ -2119,6 +2122,7 @@ Inhaber einer nicht biometrischen, nach dem 12. Dezember 2008 gemäss den Anford
 82
 83
 84
+85
 
 30
 
@@ -2129,14 +2133,14 @@ Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
 SR 0.142.112.681
 SR 0.632.31
 Siehe Fussnote zu Art. 71c.
+Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-142.201
-
-anderen Dokuments in Papierform sind, können diese Karte oder dieses Dokument
-bis zum Ablauf der Gültigkeit behalten.85
 Art. 71e
+
+142.201
 
 Erfassung der Fotografie, der Fingerabdrücke und der Unterschrift
 
@@ -2189,17 +2193,6 @@ persönlich zu erscheinen, wenn ihre Identität anderweitig einwandfrei festgest
 werden kann und wenn die erforderlichen Daten auf einem anderen Weg beschafft
 werden können.
 
-85
-
-Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2637).
-
-31
-
-142.201
-
-Migration
-
 3 Bei
 
 der Erneuerung des Ausweises kann sie eine persönliche Vorsprache der
@@ -2209,6 +2202,12 @@ Art. 71g
 Aktualisierung des biometrischen Ausländerausweises
 
 Wird bei einer erwachsenen Person oder einem Kind eine dermassen starke Veränderung der Gesichtszüge festgestellt, dass sich die betreffende Person nicht mehr als
+31
+
+142.201
+
+Migration
+
 Inhaberin des Ausweises identifizieren lässt, so können die kantonalen Behörden
 von der Person vor Ablauf der fünfjährigen Frist nach Artikel 102a Absatz 2 AuG
 verlangen, ihre biometrischen Daten erfassen zu lassen.
@@ -2252,26 +2251,27 @@ d.
 die Beobachtung betrügerischer Verhaltensweisen oder neuer Vorgehensweisen, die das Lesen der Fingerabdrücke erfordern.
 
 2 Es bestimmt die Orte und die Dauer der Kontrollen.
-
-86
-
-32
-
-Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2637).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 3 Es kann mit Staaten, welche die Verordnung (EG) Nr. 1030/200287 und die gestützt darauf erlassenen Ausführungsbestimmungen einhalten, völkerrechtliche
 Verträge über das Lesen der im Chip gespeicherten Fingerabdrücke abschliessen.
 4 Das SEM ist berechtigt, die Leserechte für die Fingerabdrücke zu erteilen:
 
 a.
 
+86
+87
+
+32
+
 den Staaten, mit denen das EJPD einen Vertrag nach Absatz 3 abgeschlossen
 hat;
+
+Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
+Siehe Fussnote zu Art. 71c.
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 b.
 
@@ -2327,26 +2327,23 @@ von Personen einverlangen, deren direkte oder indirekte Beteiligung weniger als
 3 Hatte eine der Personen nach den Absätzen 1 und 2 in den letzten zehn Jahren Sitz
 
 oder Wohnsitz im Ausland, so sind gleichwertige ausländische Dokumente vorzulegen.
+4 Das SEM kann verlangen, dass die mit der Ausfertigung des biometrischen Aus-
 
-87
+länderausweises betraute Stelle nach Artikel 41b AuG den guten Ruf der betroffenen
+Personen periodisch selbstständig überprüft und die Gewährleistung des guten Rufes
+bestätigt.
+
 88
 
-Siehe Fussnote zu Art. 71c.
 Eingefügt durch Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
 (AS 2011 99).
 
 33
 
 142.201
+Art. 72c
 
 Migration
-
-4 Das SEM kann verlangen, dass die mit der Ausfertigung des biometrischen Aus-
-
-länderausweises betraute Stelle nach Artikel 41b AuG den guten Ruf der betroffenen
-Personen periodisch selbstständig überprüft und die Gewährleistung des guten Rufes
-bestätigt.
-Art. 72c
 
 Einreichungs- und Prüfungspflicht
 
@@ -2399,7 +2396,14 @@ Aufenthaltsbewilligung
 1 Gesuche um Familiennachzug von Ehegatten und Kindern von Personen mit einer
 
 Aufenthaltsbewilligung müssen innerhalb von fünf Jahren eingereicht werden. Das
+Gesuch für den Nachzug von Kindern über zwölf Jahren muss innerhalb von zwölf
+Monaten eingereicht werden.
+2 Die Fristen nach Absatz 1 beginnen mit der Erteilung der Aufenthaltsbewilligung
 
+oder mit der Entstehung des Familienverhältnisses zu laufen.
+3 Ein nachträglicher Familiennachzug kann nur bewilligt werden, wenn wichtige
+
+familiäre Gründe geltend gemacht werden. Kinder über 14 Jahren werden zum
 89
 
 34
@@ -2410,14 +2414,6 @@ Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
 
-Gesuch für den Nachzug von Kindern über zwölf Jahren muss innerhalb von zwölf
-Monaten eingereicht werden.
-2 Die Fristen nach Absatz 1 beginnen mit der Erteilung der Aufenthaltsbewilligung
-
-oder mit der Entstehung des Familienverhältnisses zu laufen.
-3 Ein nachträglicher Familiennachzug kann nur bewilligt werden, wenn wichtige
-
-familiäre Gründe geltend gemacht werden. Kinder über 14 Jahren werden zum
 Familiennachzug angehört, sofern dies erforderlich ist. Die Anhörung findet in der
 Regel bei der Schweizerischen Vertretung am Aufenthaltsort statt.
 4 Die Bestimmungen in den Absätzen 1–3 gelten für die eingetragene Partnerschaft
@@ -2462,6 +2458,13 @@ Wichtige familiäre Gründe für einen späteren Nachzug von Kindern
 Wichtige familiäre Gründe nach Artikel 47 Absatz 4 AuG und Artikel 73 Absatz 3
 und 74 Absatz 4 liegen vor, wenn das Kindswohl nur durch einen Nachzug in die
 Schweiz gewahrt werden kann.
+Art. 76
+
+Ausnahmen vom Erfordernis des Zusammenwohnens
+(Art. 49 AuG)
+
+Wichtige Gründe für eine Ausnahme vom Erfordernis des Zusammenwohnens
+können insbesondere durch berufliche Verpflichtungen oder durch eine vorübergehende Trennung wegen erheblicher familiärer Probleme entstehen.
 90
 
 SR 142.311
@@ -2469,16 +2472,9 @@ SR 142.311
 35
 
 142.201
-Art. 76
+Art. 77
 
 Migration
-
-Ausnahmen vom Erfordernis des Zusammenwohnens
-(Art. 49 AuG)
-
-Wichtige Gründe für eine Ausnahme vom Erfordernis des Zusammenwohnens
-können insbesondere durch berufliche Verpflichtungen oder durch eine vorübergehende Trennung wegen erheblicher familiärer Probleme entstehen.
-Art. 77
 
 Auflösung der Familiengemeinschaft
 (Art. 44 und 50 Abs. 1 Bst. a und b AuG)
@@ -2520,11 +2516,6 @@ Absatz 2 AuG geltend gemacht, können die zuständigen Behörden entsprechende
 Nachweise verlangen.
 6 Als Hinweise für eheliche Gewalt gelten insbesondere:
 
-91
-92
-
-36
-
 a.
 
 Arztzeugnisse;
@@ -2544,17 +2535,28 @@ Massnahmen im Sinne von Artikel 28b des Zivilgesetzbuches92; oder
 e.
 
 entsprechende strafrechtliche Verurteilungen.
+
+6bis Bei der Prüfung der wichtigen persönlichen Gründe nach Absatz 1 Buchstabe b
+
+sowie Artikel 50 Absatz 1 Buchstabe b AuG werden die Hinweise und Auskünfte
+von spezialisierten Fachstellen mit berücksichtigt.93
+
+91
+92
+93
+
+36
+
 Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1041).
 SR 210
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5855).
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
 
-6bis Bei der Prüfung der wichtigen persönlichen Gründe nach Absatz 1 Buchstabe b
-sowie Artikel 50 Absatz 1 Buchstabe b AuG werden die Hinweise und Auskünfte
-von spezialisierten Fachstellen mit berücksichtigt.93
 7 Die Bestimmungen in den Absätzen 1–6bis gelten für die eingetragene Partnerschaft gleichgeschlechtlicher Paare sinngemäss.94
 
 7. Kapitel: Beendigung des Aufenthalts
@@ -2603,12 +2605,12 @@ der Bevölkerung aufstachelt.
 2 Eine Gefährdung der öffentlichen Sicherheit und Ordnung liegt vor, wenn konkrete
 
 Anhaltspunkte dafür bestehen, dass der Aufenthalt der betroffenen Person in der
-93
+Schweiz mit erheblicher Wahrscheinlichkeit zu einem Verstoss gegen die öffentliche
+Sicherheit und Ordnung führt.
+
 94
 95
 
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5855).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5855).
 SR 142.312
@@ -2616,12 +2618,9 @@ SR 142.312
 37
 
 142.201
+Art. 81
 
 Migration
-
-Schweiz mit erheblicher Wahrscheinlichkeit zu einem Verstoss gegen die öffentliche
-Sicherheit und Ordnung führt.
-Art. 81
 
 Erlass eines Einreiseverbots
 (Art. 67 AuG)
@@ -2670,13 +2669,6 @@ der Staatsangehörigen aus Mitgliedstaaten der EU oder der EFTA:
 
 38
 
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6273).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 a.
 
 die sich im ersten Aufenthaltsjahr in der Schweiz bei einem Arbeitsamt zur
@@ -2686,6 +2678,11 @@ b.
 
 deren Anspruch auf Arbeitslosenentschädigung verneint wird;
 
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6273).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
 c.
 
 denen die Vermittlungsfähigkeit aberkannt wird;
@@ -2693,6 +2690,8 @@ denen die Vermittlungsfähigkeit aberkannt wird;
 d.
 
 für welche die Auszahlung der Arbeitslosenentschädigung endet.97
+
+142.201
 
 7 Absatz 6 ist nicht anwendbar, wenn die betroffenen Personen eine Niederlassungs-
 
@@ -2730,6 +2729,14 @@ Absatz 8 erhaltenen Daten die Nichtverlängerung oder den Widerruf einer Kurzauf
 nach Eintritt der Rechtskraft dem für die Festsetzung und die Auszahlung der
 Ergänzungsleistung zuständigen Organ.103
 
+Art. 82a104
+
+Bekanntgabe von Daten an einen Dublin-Staat
+
+1 Das
+
+SEM übermittelt im Rahmen der Anwendung der Dublin-Assoziierungsabkommen105 vor der Überstellung einer ausländischen Person in den zuständigen
+
 97
 98
 99
@@ -2737,6 +2744,9 @@ Ergänzungsleistung zuständigen Organ.103
 101
 102
 103
+104
+
+105
 
 Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4371).
@@ -2747,19 +2757,17 @@ Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 
 Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 741).
 Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 741).
 Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 741).
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
 
 39
 
 142.201
-Art. 82a104
 
 Migration
 
-Bekanntgabe von Daten an einen Dublin-Staat
-
-1 Das
-
-SEM übermittelt im Rahmen der Anwendung der Dublin-Assoziierungsabkommen105 vor der Überstellung einer ausländischen Person in den zuständigen
 Staat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist (DublinStaat), die folgenden Daten:
 a.
 
@@ -2783,13 +2791,31 @@ geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwillig
 Verordnung (EU) Nr. 604/2013107 und nach den Artikeln 8 Absatz 3 und 15a der
 Verordnung (EG) Nr. 1560/2003.
 
-104
+9. Kapitel:
+Arbeitsmarktlicher Vorentscheid und Zustimmungsverfahren
+Art. 83
 
-Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-1. Juli 2015 (AS 2015 1849).
-105 Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
-106 Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien
+Arbeitsmarktlicher Vorentscheid
+(Art. 40 Abs. 2 AuG)
+
+1 Vor der erstmaligen Erteilung einer Kurzaufenthalts- oder Aufenthaltsbewilligung
+
+zur Erwerbstätigkeit entscheidet die kantonale Behörde (Art. 88 Abs. 1), ob die
+Voraussetzungen erfüllt sind:
+
+106
+
+a.
+
+zur Ausübung einer selbstständigen oder unselbstständigen Erwerbstätigkeit
+nach den Artikeln 18–25 AuG;
+
+b.
+
+für die Erbringung einer grenzüberschreitenden Dienstleistung durch eine
+Person oder ein Unternehmen mit Wohnsitz oder Sitz im Ausland nach Artikel 26 AuG;
+
+Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien
 und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem
 Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
 ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Durchführungsverordnung (EU)
@@ -2804,30 +2830,9 @@ Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-142.201
-
-9. Kapitel:
-Arbeitsmarktlicher Vorentscheid und Zustimmungsverfahren
-Art. 83
-
-Arbeitsmarktlicher Vorentscheid
-(Art. 40 Abs. 2 AuG)
-
-1 Vor der erstmaligen Erteilung einer Kurzaufenthalts- oder Aufenthaltsbewilligung
-
-zur Erwerbstätigkeit entscheidet die kantonale Behörde (Art. 88 Abs. 1), ob die
-Voraussetzungen erfüllt sind:
-a.
-
-zur Ausübung einer selbstständigen oder unselbstständigen Erwerbstätigkeit
-nach den Artikeln 18–25 AuG;
-
-b.
-
-für die Erbringung einer grenzüberschreitenden Dienstleistung durch eine
-Person oder ein Unternehmen mit Wohnsitz oder Sitz im Ausland nach Artikel 26 AuG;
-
 c.
+
+142.201
 
 für den Wechsel zu einer selbstständigen Erwerbstätigkeit durch Personen
 mit einer Aufenthaltsbewilligung nach Artikel 38 Absatz 3 AuG.
@@ -2844,13 +2849,7 @@ Erwerbstätigkeit in der Schweiz.
 4 Im Einvernehmen mit dem SEM kann anstelle von Entscheiden im Einzelfall nach
 
 Absatz 1 Buchstabe c und Absatz 2 eine Pauschalzustimmung für bestimmte Personen- und Gesuchskategorien erteilt werden.
-
-41
-
-142.201
 Art. 83a108
-
-Migration
 
 Anerkennung von ausländischen Wegweisungsverfügungen
 
@@ -2867,21 +2866,6 @@ kunftsstaat weiterhin zulässig, zumutbar und möglich ist, und erlassen eine Ve
 
 2001/40/EG und nach der Entscheidung 2004/191/EG113 zurückerstattet. Das SEM
 ist die Kontaktstelle im Sinne dieser Entscheidung.
-Art. 84
-
-Gültigkeit der arbeitsmarktlichen Vorentscheide
-
-Die Gültigkeitsdauer arbeitsmarktlicher Vorentscheide beträgt sechs Monate. Sie
-kann aus wichtigen Gründen verlängert werden.
-Art. 85114
-
-Zustimmungspflichtige Bewilligungen und Vorentscheide
-(Art. 30 Abs. 2 und 99 AuG)
-
-1 Das SEM ist zuständig für die Zustimmung zur Erteilung und Erneuerung der
-
-Kurzaufenthalts- und Aufenthaltsbewilligung, zur Erteilung der Niederlassungsbewilligung sowie zu den Vorentscheiden der kantonalen Arbeitsmarktbehörden
-(Art. 83).
 
 108
 
@@ -2892,10 +2876,6 @@ Kurzaufenthalts- und Aufenthaltsbewilligung, zur Erteilung der Niederlassungsbew
 
 112
 113
-
-114
-
-42
 
 Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
 (AS 2008 5421). Fassung gemäss Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung
@@ -2914,13 +2894,27 @@ Entscheidung 2004/191/EG des Rates vom 23. Februar 2004 zur Festlegung der Krite
 und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der
 Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 60
 vom 27.2.2004, S. 55.
-Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
-(AS 2015 2739).
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
+41
 
 142.201
+Art. 84
 
+Migration
+
+Gültigkeit der arbeitsmarktlichen Vorentscheide
+
+Die Gültigkeitsdauer arbeitsmarktlicher Vorentscheide beträgt sechs Monate. Sie
+kann aus wichtigen Gründen verlängert werden.
+Art. 85114
+
+Zustimmungspflichtige Bewilligungen und Vorentscheide
+(Art. 30 Abs. 2 und 99 AuG)
+
+1 Das SEM ist zuständig für die Zustimmung zur Erteilung und Erneuerung der
+
+Kurzaufenthalts- und Aufenthaltsbewilligung, zur Erteilung der Niederlassungsbewilligung sowie zu den Vorentscheiden der kantonalen Arbeitsmarktbehörden
+(Art. 83).
 2 Das EJPD legt in einer Verordnung fest, in welchen Fällen die Kurzaufenthalts-,
 
 Aufenthalts- oder Niederlassungsbewilligung sowie die Vorentscheide der kantonalen Arbeitsmarktbehörden dem Zustimmungsverfahren unterliegen.115
@@ -2958,6 +2952,20 @@ Aufenthaltszwecks nachträglich bewilligt wurde.
 
 einer erstmaligen Kurzaufenthalts- oder Aufenthaltsbewilligung gegeben hat. Ausgenommen sind Bewilligungen nach Artikel 85 Absatz 2.
 4 Die Zustimmung des SEM gilt auch nach einem Kantonswechsel.
+
+114
+
+Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2739).
+115 Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
+
+42
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 5 Der Ausweis darf erst ausgestellt werden, wenn die Zustimmung des SEM vorliegt.
 
 10. Kapitel: Datenschutz
@@ -2971,17 +2979,8 @@ Datenerhebung zur Identifikation
 ders können die zuständigen Behörden bei der Prüfung der Einreisevoraussetzungen
 sowie bei ausländerrechtlichen Verfahren folgende biometrischen Daten erheben:
 a.
-115
 
 Fingerabdrücke;
-Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2637).
-
-43
-
-142.201
-
-Migration
 
 b.
 
@@ -3024,37 +3023,32 @@ rechtswidrig in der Schweiz aufhält.117
 Behörden nach Artikel 4 Absatz 1 Buchstabe e der Verordnung vom 6. Dezember
 2013118 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.119
 1quater Das SEM kann einer Behörde nach Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (auftraggebende Behörde) gestatten, im AFIS Datenabgleiche
-vorzunehmen. Die auftraggebende Behörde stellt dem SEM vorgängig einen schriftlichen Antrag, in dem sie darlegt, dass die Datenabgleiche für die Erfüllung ihrer
+vorzunehmen. Die auftraggebende Behörde stellt dem SEM vorgängig einen schrift-
+
+116
+117
+
+SR 810.12
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+118 SR 361.3
+119 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+
+43
+
+142.201
+
+Migration
+
+lichen Antrag, in dem sie darlegt, dass die Datenabgleiche für die Erfüllung ihrer
 Tätigkeit erforderlich sind.120
-1quinquies Es bereitet das Ergebnis eines Abgleichs nach Absatz 1quater, das ihm der für
-die Führung des AFIS zuständige Dienst übermittelt hat, auf und leitet es der auftraggebenden Behörde zu.121
+1quinquies Der für die Führung des AFIS zuständige Dienst übermittelt die Ergebnisse
+
+der Abgleiche nach Absatz 1quater einer vom SEM in Absprache mit der auftraggebenden Behörde bezeichneten Stelle. Diese bereitet die Abgleichergebnisse auf
+und leitet sie an die auftraggebende Behörde weiter.121
 1sexies Die biometrischen erkennungsdienstlichen Daten, die von den Behörden nach
 Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die
 Bearbeitung biometrischer erkennungsdienstlicher Daten erhoben worden sind,
 werden nicht in das AFIS aufgenommen.122
-
-116
-117
-118
-119
-120
-121
-122
-
-44
-
-SR 810.12
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-SR 361.3
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
 
 zugehörigen Personendaten richten sich nach der Verordnung vom 6. Dezember
@@ -3067,6 +3061,33 @@ sicherheit gelten die massgebenden Bestimmungen der Verordnung vom 12. April
 eines Ausländerausweises werden nach Massgabe der Verordnung (EG)
 Nr. 1030/2002125 verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der
 ZEMIS-Verordnung geregelt.126
+
+120
+121
+
+122
+123
+124
+125
+126
+
+44
+
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Ziff. 1 der V vom
+15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3085).
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4441).
+SR 142.513
+Siehe Fussnote zu Art. 71c.
+Eingefügt durch Ziff. I der V vom 17. Dez. 2010 (AS 2011 99). Fassung gemäss Ziff. I 1
+der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015
+(AS 2015 1849).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 10a. Kapitel:127 Eurodac
 Art. 87a
@@ -3089,36 +3110,7 @@ von Daten im Eurodac
 
 Das Verfahren zur Ausübung des Rechts auf Auskunft und des Rechts auf Berichtigung oder Löschung von Daten im Eurodac richtet sich nach Artikel 11a AsylV
 3129.
-
-123
-124
-125
-126
-
-127
-
-128
-129
-
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4441).
-SR 142.513
-Siehe Fussnote zu Art. 71c.
-Eingefügt durch Ziff. I der V vom 17. Dez. 2010 (AS 2011 99). Fassung gemäss Ziff. I 1
-der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015
-(AS 2015 1849).
-Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-20. Juli 2015 (AS 2015 1849).
-SR 142.314
-SR 142.314
-
-45
-
-142.201
 Art. 87c
-
-Migration
 
 Haftung in Zusammenhang mit dem Betrieb des Eurodac
 
@@ -3141,6 +3133,28 @@ Vollzugsbehörden
 1 Die Kantone bezeichnen die Behörden, die im kantonalen Aufgabenbereich für den
 
 Vollzug des AuG und der Ausführungsverordnungen zuständig sind.
+
+127
+
+128
+129
+130
+131
+
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849).
+SR 142.314
+SR 142.314
+SR 170.32
+SR 142.314
+
+45
+
+142.201
+
+Migration
+
 2 Das SEM ist für alle Vollzugsaufgaben des AuG und der Ausführungsverordnun-
 
 gen zuständig, die nicht einer kantonalen Behörde oder einer anderen Bundesbehörde zugewiesen wurden.
@@ -3164,22 +3178,6 @@ oder Artikel 64a Absatz 3bis AuG.
 betreffend das Dublin-Verfahren verfügen. Sie begleitet und unterstützt die unbegleitete minderjährige Person im Wegweisungsverfahren unter Einschluss von
 Verfahren zur Anordnung von Zwangsmassnahmen nach den Artikeln 73–81 AuG.
 4 Sie erfüllt namentlich folgende Aufgaben:
-
-130
-131
-132
-
-46
-
-SR 170.32
-SR 142.314
-Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-20. Juli 2015 (AS 2015 1849).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
 
 a.
 
@@ -3206,7 +3204,20 @@ Art. 89
 Weisungen des SEM
 
 Das SEM erlässt die für den Vollzug dieser Verordnung erforderlichen Weisungen.
+
+132
+
+46
+
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
 Art. 89a133
+
+142.201
 
 Bekanntgabe von Personendaten an einen Staat, der durch keines
 der Schengen-Assoziierungsabkommen gebunden ist
@@ -3214,9 +3225,6 @@ der Schengen-Assoziierungsabkommen gebunden ist
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 111d AuG
 liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer Bearbeitung
 Folgendes gewährleisten:
-
-133
-
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
@@ -3259,15 +3267,7 @@ j.
 
 Die Datensicherheit ist gewährleistet.
 
-Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-
-47
-
-142.201
 k.
-
-Migration
 
 Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen,
 wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
@@ -3286,23 +3286,25 @@ Mit Busse bis zu 1000 Franken wird bestraft, wer vorsätzlich oder fahrlässig d
 Pflicht zur Vorlage oder Abgabe des Ausländerausweises nach Artikel 63 oder 72
 verletzt.
 
+133
+
+Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+134 Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6273).
+
+47
+
+142.201
+
+Migration
+
 12. Kapitel: Schlussbestimmungen
 Art. 91
 
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-134
-135
-
-136
-137
-138
-139
-
-48
-
 1.
 
 Vollziehungsverordnung vom 1. März 1949135 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
@@ -3323,24 +3325,6 @@ Verordnung vom 19. Januar 1965138 über die Zusicherung der Aufenthaltsbewilligu
 
 Verordnung vom 6. Oktober 1986139 über die Begrenzung der Zahl der Ausländer.
 
-Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6273).
-[AS 1949 228, 1980 1730 Art. 16, 1983 534, 1986 1791 Art. 57 Abs. 2, 1987 1669
-Art. 13 Ziff. 2, 1989 2234 Art. 57 Abs. 2, 1996 2243 Ziff. I 31, 2006 965 Anhang Ziff. 2
-4705 Anhang Ziff. II 2]
-[AS 1983 535, 1986 1482, 1996 2243 Ziff. I 32, 1998 846, 2002 1769 Ziff. III 2,
-2006 1945 Anhang 3 Ziff. I]
-[AS 1971 69, 1996 2243 Ziff. I 33]
-[AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
-[AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
-1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
-2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
-Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 Art. 91a140
 Art. 91b141
 
@@ -3355,18 +3339,38 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-140
+135
 
+136
+137
+138
+139
+
+140
+141
+142
+
+48
+
+[AS 1949 228, 1980 1730 Art. 16, 1983 534, 1986 1791 Art. 57 Abs. 2, 1987 1669
+Art. 13 Ziff. 2, 1989 2234 Art. 57 Abs. 2, 1996 2243 Ziff. I 31, 2006 965 Anhang Ziff. 2
+4705 Anhang Ziff. II 2]
+[AS 1983 535, 1986 1482, 1996 2243 Ziff. I 32, 1998 846, 2002 1769 Ziff. III 2,
+2006 1945 Anhang 3 Ziff. I]
+[AS 1971 69, 1996 2243 Ziff. I 33]
+[AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
+[AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
+1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
+2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
+Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
 Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Aufgehoben durch
 Anhang Ziff. 1 der V vom 21. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 5113).
-141 Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 741).
-142 SR 831.30
-
-49
+Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 741).
+SR 831.30
 
 142.201
 
-Migration
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 Anhang 1143
 (Art. 19 und 19a)
@@ -3467,11 +3471,11 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6539).
 144 AS 2016 4495
 
-50
+49
 
 142.201
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
+Migration
 
 Anhang 2145
 (Art. 20 und 20a)
@@ -3573,11 +3577,11 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6539).
 146 AS 2016 4495
 
-51
+50
 
 142.201
 
-Migration
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 Anhang 3147
 (Art. 1 Abs. 2)
@@ -3593,8 +3597,6 @@ Die Schengen-Assoziierungsabkommen umfassen:
 151
 152
 153
-
-52
 
 a.
 
@@ -3641,18 +3643,19 @@ SR 0.362.32
 SR 0.362.33
 SR 0.362.311
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
-ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
-
-53
+51
 
 142.201
 
 Migration
 
+ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+52
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 Anhang 4154
 (Art. 1 Abs. 3)
 
@@ -3665,8 +3668,6 @@ Die Dublin-Assoziierungsabkommen umfassen:
 156
 157
 158
-
-54
 
 a.
 
@@ -3699,3 +3700,11 @@ SR 0.142.392.68
 SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
+
+53
+
+142.201
+
+54
+
+Migration

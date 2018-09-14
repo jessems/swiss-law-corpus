@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180701-fr-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er juillet 2018)
+du 24 octobre 2007 (Etat le 15 septembre 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -213,7 +213,8 @@ d’origine ou de provenance (art. 89 et 90, let. c, LEtr);
 Migration
 
 c.11 l’étranger possède un passeport établi par le SEM conformément à l’art. 4,
-al. 1 et 2, de l’ordonnance du 14 novembre 2012 sur l’établissement de documents de voyage pour étrangers (ODV)12;
+al. 1 ou 2, let. a, de l’ordonnance du 14 novembre 2012 sur l’établissement
+de documents de voyage pour étrangers (ODV)12;
 d.
 
 l’étranger ne possède pas de pièce de légitimation étrangère valable et qu’il a
@@ -266,8 +267,8 @@ but de leur séjour après leur arrivée en Suisse.
 
 4
 
-Nouvelle teneur selon le ch. 1 de l’annexe 4 à l’O du 14 nov. 2012 sur l’établissement de
-documents de voyage pour étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
+Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
+(RO 2018 3085).
 RS 143.5
 
 Admission, séjour et exercice d’une activité lucrative. O
@@ -747,6 +748,7 @@ demander qu’un test linguistique soit effectué.
 Section 3
 
 Rentiers
+
 (art. 28 LEtr)
 
 Art. 25
@@ -3117,10 +3119,10 @@ Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
-1quinquies Il
+1quinquies Le service chargé de la gestion d’AFIS transmet les résultats des comparai-
 
-prépare le résultat d’une comparaison effectuée conformément à
-l’al. 1quater que lui a transmis le service chargé de la gestion d’AFIS et le transmet à
+sons visées à l’al. 1quater à un service désigné par le SEM en accord avec l’autorité
+requérante. Ce service prépare les résultats des comparaisons et les transmet à
 l’autorité requérante.132
 1sexies Les données signalétiques biométriques relevées par les autorités mentionnées
 à l’art. 4, al. 1, let. h, de l’ordonnance du 6 décembre 2013 sur le traitement des
@@ -3151,10 +3153,9 @@ Expert en empreintes digitales
 police est chargé d’effectuer un contrôle des empreintes digitales en vertu de
 l’art. 102ater LAsi en cas de consultation de la banque de données Eurodac selon
 l’art. 111i, al. 6, LEtr.
-2 La procédure est régie par l’art. 11 de l’ordonnance 3 du 11 août 1999 sur l’asile
 
-(OA 3)139. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux
 132
+
 133
 134
 135
@@ -3163,10 +3164,9 @@ l’art. 111i, al. 6, LEtr.
 
 138
 
-139
-
 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
-signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+signalétiques biométriques (RO 2014 163). Nouvelle teneur selon le ch. I de l’O du
+15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3085).
 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
 signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
@@ -3179,7 +3179,6 @@ avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015 (RO 2015 
 Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
 nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015
 (RO 2015 1849).
-RS 142.314
 
 43
 
@@ -3187,6 +3186,9 @@ RS 142.314
 
 Migration
 
+2 La procédure est régie par l’art. 11 de l’ordonnance 3 du 11 août 1999 sur l’asile
+
+(OA 3)139. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux
 services (Corps des gardes-frontière, polices cantonales et communales) qui ont
 procédé à la comparaison Eurodac.
 Art. 87b
@@ -3231,10 +3233,8 @@ Situation particulière des mineurs non accompagnés
 
 recourant à des méthodes scientifiques, si l’âge indiqué par la personne concernée
 correspond bien à son âge réel.
-2 Lorsqu’il n’est pas possible d’instituer immédiatement une curatelle ou une tutelle
-en faveur d’un mineur non accompagné, l’autorité cantonale compétente désigne
-sans retard une personne de confiance au sens des art. 64, al. 4, ou 64a, al. 3bis, LEtr,
 
+139
 140
 141
 142
@@ -3242,6 +3242,7 @@ sans retard une personne de confiance au sens des art. 64, al. 4, ou 64a, al. 3b
 
 44
 
+RS 142.314
 RS 142.314
 RS 170.32
 RS 142.314
@@ -3253,6 +3254,9 @@ Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
+2 Lorsqu’il n’est pas possible d’instituer immédiatement une curatelle ou une tutelle
+en faveur d’un mineur non accompagné, l’autorité cantonale compétente désigne
+sans retard une personne de confiance au sens des art. 64, al. 4, ou 64a, al. 3bis, LEtr,
 pour la durée de la procédure de renvoi, le mandat de cette personne prenant toutefois fin à la nomination d’un curateur ou d’un tuteur ou à la majorité de l’intéressé.
 3 La personne de confiance doit posséder des connaissances du droit des étrangers et
 
@@ -3316,15 +3320,6 @@ les autorités habilitées à traiter les données transmises sont clairement d�
 e.
 
 la transmission des données à un autre Etat n’assurant pas un niveau de protection adéquat est interdite;
-
-f.
-
-la conservation et la destruction des données sont clairement réglementées;
-
-g.
-
-la personne concernée a le droit de faire rectifier des données inexactes;
-
 Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 
@@ -3333,6 +3328,14 @@ Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigue
 142.201
 
 Migration
+
+f.
+
+la conservation et la destruction des données sont clairement réglementées;
+
+g.
+
+la personne concernée a le droit de faire rectifier des données inexactes;
 
 h.
 
@@ -3373,12 +3376,6 @@ Abrogation du droit en vigueur
 Sont abrogés:
 
 145
-146
-147
-148
-149
-
-46
 
 1.
 
@@ -3390,24 +3387,25 @@ l’établissement des étrangers147;
 l’ordonnance du 20 avril 1983 sur la procédure d’approbation en droit des
 étrangers148;
 
-3.
-
-l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des
-étrangers149;
-
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+146 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5855).
-[RO 1949 232, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 al. 2, 1987 1669 art. 13
+147 [RO 1949 232, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 al. 2, 1987 1669 art. 13
 ch. 2, 1989 2234 art. 57 al. 2, 1996 2243 ch. I 31, 2006 965 annexe ch. 2 4705 ch. II 2]
-[RO 1983 535, 1986 1482, 1996 2243 ch. I 32, 1998 846, 2002 1769 ch. III 2, 2006 1945
+148 [RO 1983 535, 1986 1482, 1996 2243 ch. I 32, 1998 846, 2002 1769 ch. III 2, 2006 1945
 annexe 3 ch. 1]
-[RO 1971 69, 1996 2243 ch. I 33]
+
+46
 
 Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
+
+3.
+
+l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des
+étrangers149;
 
 4.
 
@@ -3434,9 +3432,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
+149
 150
 151
 
+[RO 1971 69, 1996 2243 ch. I 33]
 [RO 1965 62, 1996 2243 ch. I 34, 2002 1741 art. 35 ch. 1]
 [RO 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460
 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571
@@ -3542,10 +3542,6 @@ personnes visées à l’art. 19a est fixé à 3000 au total:
 
 750
 
-5. Ces maximums sont valables du 1er janvier au 31 décembre 2018; les autorisations sont accordées trimestriellement.
-6. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
-2016 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
-
 155
 
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
@@ -3558,6 +3554,9 @@ Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
+5. Ces maximums sont valables du 1er janvier au 31 décembre 2018; les autorisations sont accordées trimestriellement.
+6. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
+2016 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
 suivante.
 

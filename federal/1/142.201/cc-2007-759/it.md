@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180701-it-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° luglio 2018)
+del 24 ottobre 2007 (Stato 15 settembre 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -205,8 +205,8 @@ un documento di legittimazione (art. 89 e 90 lett. c LStr);
 Migrazione
 
 c.11 lo straniero è in possesso di un passaporto per stranieri rilasciato dalla SEM
-giusta l’articolo 4 capoversi 1 e 2 dell’ordinanza del 14 novembre 201212
-concernente il rilascio di documenti di viaggio per stranieri (ODV);
+giusta l’articolo 4 capoverso 1 o 2 lettera a dell’ordinanza del 14 novembre
+201212 concernente il rilascio di documenti di viaggio per stranieri (ODV);
 d.
 
 lo straniero non possiede un documento di legittimazione estero valido e ha
@@ -260,8 +260,8 @@ carsi al più tardi 14 giorni prima della scadenza del soggiorno esente da perme
 
 4
 
-Nuovo testo giusta l’all. 4 n. 1 dell’O del 14 nov. 2012 concernente il rilascio di
-documenti di viaggio per stranieri, in vigore dal 1° dic. 2012 (RU 2012 6049).
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3085).
 RS 143.5
 
 Ammissione, soggiorno ed attività lucrativa. O
@@ -522,7 +522,7 @@ lucrativa in Svizzera per complessivi quattro mesi, a condizione che:
 
 a.
 
-la durata e lo scopo del soggiorno siano definiti in anticipo, e
+la durata e lo scopo del soggiorno siano definiti in anticipo; e
 
 b.
 
@@ -3045,21 +3045,22 @@ dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di nat
 biometrica (autorità committente) a eseguire confronti di dati in AFIS. L’autorità
 committente presenta prima una richiesta scritta alla SEM in cui spiega la necessità
 di eseguire i confronti dei dati per adempiere le sue mansioni.130
-1quinquies Esso prepara il risultato di un confronto ai sensi del capoverso 1quater, tra-
+1quinquies Il servizio competente per la gestione di AFIS inoltra i risultati dei confronti
 
-smessogli dal servizio competente per la gestione di AFIS, e lo inoltra all’autorità
+ai sensi del capoverso 1quater a un organo designato dalla SEM d’intesa con l’autorità
+committente. Detto organo prepara i risultati dei confronti e li inoltra all’autorità
 committente.131
 1sexies I dati segnaletici di natura biometrica rilevati dalle autorità di cui all’articolo 4
 
 capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati
 segnaletici di natura biometrica non sono registrati in AFIS.132
-
 126
 127
 128
 129
 130
 131
+
 132
 
 42
@@ -3073,7 +3074,8 @@ di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
 di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
-di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+di natura biometrica (RU 2014 163). Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in
+vigore dal 15 set. 2018 (RU 2018 3085).
 Introdotto dal n. 1 dell’all. all’O del 6 dic. 2013 sul trattamento dei dati segnaletici
 di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 
