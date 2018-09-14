@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2015-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20151015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20151015-fr-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20180915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20180915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la loi sur les étrangers
 142.209
 
 (Tarif des émoluments LEtr, Oem-LEtr)
-du 24 octobre 2007 (Etat le 15 octobre 2015)
+du 24 octobre 2007 (Etat le 15 septembre 2018)
 
 Le Conseil fédéral,
 vu l’art. 123, al. 2, de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -378,20 +378,12 @@ Emoluments
 1 Le montant des émoluments est fixé en francs suisses et correspond aux montants
 
 en euros suivants:
-Euro
+EUR
 
-a. pour une demande de visa de catégorie A, C ou D (art. 13, al. 1, de
-l’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas23),
-traitée par une représentation diplomatique ou consulaire suisse,
-indépendamment de la durée de validité
-b. pour un visa de catégorie A ou C délivré par un poste frontière suisse à
-une frontière extérieure
-c. pour un visa de catégorie C ou D délivré en Suisse par le SEM ou par
-les autorités cantonales compétentes en matière d’étrangers
-d. pour un visa pour enfant de 6 ans et plus mais de moins de 12 ans
+a. pour toute demande de visa au sens des art. 8 à 10 de l’ordonnance
+du 15 août 2018 sur l’entrée et l’octroi de visas23
+b. pour un visa pour enfant de 6 ans et plus mais de moins de 12 ans
 
-60
-60
 60
 35.24
 
@@ -437,20 +429,6 @@ b.
 personnes qui se rendent en mission officielle en Suisse, y compris les personnes bénéficiaires de privilèges, d’immunités et de facilités visées à
 l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte27;
 
-Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-RS 142.204
-Nouvelle teneur selon le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010
-(RO 2010 1205).
-Nouvelle teneur selon le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010
-(RO 2010 1205).
-Abrogé par le ch. II de l’O du 12 mars 2010, avec effet au 5 avr. 2010 (RO 2010 1205).
-RS 192.12
-
-Tarif des émoluments LEtr
-
-142.209
-
 c.
 
 titulaires d’un passeport officiel valable, à savoir un passeport diplomatique,
@@ -461,7 +439,21 @@ d.
 écoliers, étudiants, étudiants postgrades et enseignants-accompagnateurs
 pour un voyage à des fins d’études ou de formation;
 
+Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+RS 142.204
+Nouvelle teneur selon l’art. 69 al. 2 ch. 2 de l’O du 15 août 2018 sur l’entrée et l’octroi de
+visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
+Nouvelle teneur selon le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010
+(RO 2010 1205).
+Abrogé par le ch. II de l’O du 12 mars 2010, avec effet au 5 avr. 2010 (RO 2010 1205).
+RS 192.12
+
+Tarif des émoluments LEtr
+
 e.
+
+142.209
 
 chercheurs ressortissants de pays tiers pour lesquels la recommandation
 2005/761/CE28 est applicable;
@@ -507,12 +499,6 @@ l’AELE suivants:
 2 Après entente avec le DFAE, le SEM peut assujettir à l’émolument les titulaires de
 
 passeports officiels lorsque ces derniers ont été:
-
-28
-
-29
-30
-
 a.
 
 établis par un Etat n’accordant pas la réciprocité; ou
@@ -522,6 +508,15 @@ b.
 délivrés à des fins qui, selon la pratique constante de la Suisse et le droit des
 gens, ne correspondent pas à ce type de passeports.
 
+3 La libération des émoluments qui est prévue dans des accords internationaux est
+
+réservée.31
+28
+
+29
+30
+31
+
 Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
 la délivrance par les Etats membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la
 Communauté (JO L 289 du 3.11.2005, p. 23).
@@ -529,16 +524,14 @@ Introduite par le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2
 (RO 2010 1205).
 Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5421).
+Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5421).
 
 7
 
 142.209
 
 Migration
-
-3 La libération des émoluments qui est prévue dans des accords internationaux est
-
-réservée.31
 
 Section 5
 
@@ -556,13 +549,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-31
 32
 
 8
 
-Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5421).
 [RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2003 1380 art. 18 ch. 2,
 2004 1569 ch. II 4, 2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1]
 
