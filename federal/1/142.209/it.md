@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2015-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20151015-it-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20180915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20180915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sugli stranieri
 142.209
 
 (Ordinanza sugli emolumenti LStr, OEmol-LStr)
-del 24 ottobre 2007 (Stato 15 ottobre 2015)
+del 24 ottobre 2007 (Stato 15 settembre 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 123 capoverso 2 della legge federale del 16 dicembre 20051
@@ -350,21 +350,14 @@ Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vi
 
 Migrazione
 
-Euro
+EUR
 
-a. per una domanda di visto di tipo A, C o D (art. 13 cpv. 1 dell’O del
-22 ott. 200822 concernente l’entrata e il rilascio del visto) trattata da
-una rappresentanza diplomatica o consolare svizzera, a prescindere
-dalla durata di validità
-b. per un visto di tipo A o C rilasciato alla frontiera esterna da un posto
-di confine svizzero
-c. per un visto di tipo C o D rilasciato in Svizzera dalla SEM o dalle autorità cantonali degli stranieri
-d. per un visto per bambini di età tra i sei e i dodici anni
+a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza
+del 15 agosto 201822 concernente l’entrata e il rilascio del visto
+b. per un visto per bambini di età tra i sei e i dodici anni
 
 60
-60
-60
-35.23
+35. 23
 
 2 Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in
 
@@ -390,14 +383,6 @@ Visti esenti da emolumento
 
 1 I visti sono esenti da emolumento per i seguenti stranieri :
 
-22
-23
-24
-25
-26
-
-6
-
 a.
 
 i minori di sei anni;
@@ -421,21 +406,37 @@ e.
 i ricercatori cittadini di Paesi terzi, ai quali è applicabile la raccomandazione
 2005/761/CE27;
 
+ebis.28 i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni
+che partecipano a manifestazioni organizzate da organizzazioni di utilità
+pubblica;
+22
+23
+24
+25
+26
+27
+
+28
+
+6
+
 RS 142.204
-Nuovo testo giusta il n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
+Nuovo testo giusta l’art. 69 cpv. 2 n. 2 dell’O del 15 ago. 2018 concernente l’entrata e il
+rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
 Nuovo testo giusta il n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
 Abrogato dal n. II dell’O del 12 mar. 2010, con effetto dal 5 apr. 2010 (RU 2010 1205).
 RS 192.12
+Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a
+facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve
+durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca
+scientifica (GU L 289 del 3.11.2005, pag. 23).
+Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
 
 O sugli emolumenti LStr
 
 142.209
 
-ebis.28 i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni
-che partecipano a manifestazioni organizzate da organizzazioni di utilità
-pubblica;
 f.
 
 i borsisti dei Politecnici federali, della Commissione federale delle borse e
@@ -488,28 +489,6 @@ per scopi che, secondo la prassi costante della Svizzera o il diritto internazio
 
 3 È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.30
 
-27
-
-28
-29
-30
-
-Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a
-facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve
-durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca
-scientifica (GU L 289 del 3.11.2005, pag. 23).
-Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
-Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-
-7
-
-142.209
-
-Migrazione
-
 Sezione 5: Disposizioni finali
 Art. 14
 
@@ -517,18 +496,30 @@ Diritto previgente: abrogazione
 
 L’ordinanza del 20 maggio 198731 sulle tasse da riscuotere in applicazione della
 legge federale concernente la dimora e il domicilio degli stranieri è abrogata.
+
+29
+30
+31
+
+Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+[RU 1987 784, 1995 5266, 1998 194 art. 30 847, 2002 3985, 2003 1380 art. 18 n. 2 4331,
+2004 1569 n. II 4, 2006 1945 all. 3 n. 3 3363 4869 n. I 1]
+
+7
+
+142.209
 Art. 15
+
+Migrazione
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-31
-
 8
-
-[RU 1987 784, 1995 5266, 1998 194 art. 30 847, 2002 3985, 2003 1380 art. 18 n. 2 4331,
-2004 1569 n. II 4, 2006 1945 all. 3 n. 3 3363 4869 n. I 1]
 
 142.209
 
