@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180601-it-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ l’Unione europea1 e i suoi Stati membri nonché gli Stati
 membri dell’Associazione europea di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° giugno 2018)
+del 22 maggio 2002 (Stato 15 settembre 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
@@ -245,7 +245,7 @@ Procedura di rilascio del visto
 Per i familiari di cittadini dell’UE o dell’AELS e per i prestatori di servizi di cui
 all’articolo 2 capoverso 3, che non possiedono la cittadinanza di uno Stato membro
 dell’UE o dell’AELS, sono applicabili le disposizioni in materia di obbligo del visto
-degli articoli 4 e 5 dell’ordinanza del 22 ottobre 200835 concernente l’entrata e il
+degli articoli 8 e 9 dell’ordinanza del 15 agosto 201835 concernente l’entrata e il
 rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizioni per il
 rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di
 dimora UE/AELS secondo le disposizioni dell’Accordo sulla libera circolazione
@@ -272,8 +272,8 @@ Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 201
 RS 142.201
 Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
 (RU 2014 1099).
-Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009
-(RU 2009 1825).
+Nuovo testo giusta l’art. 69 cpv. 2 n. 1 dell’O del 15 ago. 2018 concernente l’entrata e il
+rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
 RS 142.204
 
 O sull’introduzione della libera circolazione delle persone

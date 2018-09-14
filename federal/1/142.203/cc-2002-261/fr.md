@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180601-fr-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ ainsi qu’entre les Etats membres de l’Association
 européenne de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er juin 2018)
+du 22 mai 2002 (Etat le 15 septembre 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,
@@ -281,12 +281,11 @@ Procédure de visas
 (art. 1 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 1 de l’annexe K de la
 Conv. instituant l’AELE)
 
-Les membres de la famille d’un ressortissant de l’UE ou de l’AELE et les prestataires de services selon l’art. 2, al. 3, qui ne sont pas ressortissants d’un Etat membre
+Les membres de la famille d’un ressortissant de l’UE ou de l’AELE et les prestataires de services selon l’art. 2, al. 3, qui ne sont pas ressortissants d’un État membre
 de l’UE ou de l’AELE, sont soumis aux dispositions relatives à l’obligation du visa
-prévues aux art. 4 et 5 de l’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de
-visas34. Le visa leur est délivré si les conditions requises pour la délivrance d’une
-autorisation de séjour de courte durée ou de séjour UE/AELE selon l’accord sur la
-libre circulation des personnes ou selon la Convention instituant l’AELE sont remplies.
+prévues aux art. 8 et 9 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de
+visas34. Le visa leur est octroyé si les conditions requises pour l’octroi d’une autorisation de séjour de courte durée ou de séjour UE/AELE selon l’accord sur la libre
+circulation des personnes ou selon la Convention instituant l’AELE sont remplies.
 Art. 835
 
 Assurance d’autorisation
@@ -306,13 +305,13 @@ l’app. 1 de l’annexe K de la Conv. instituant l’AELE)38
 
 à 15 LEtr et 9, 10, 12, 13, 15 et 16 OASA39.40
 1bis En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois mois par
-
 année civile ou de services fournis par un prestataire indépendant pendant 90 jours
 ouvrables au plus par année civile, la procédure de déclaration d’arrivée (obligation
 d’annonce, procédure, éléments, délais) au sens de l’art. 6 de la loi du 8 octobre
 1999 sur les travailleurs détachés41 et de l’art. 6 de l’ordonnance du 21 mai 2003 sur
 les travailleurs détachés en Suisse42 s’applique par analogie. Le salaire ne doit pas
 être annoncé. En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois
+
 33
 34
 35
@@ -324,8 +323,8 @@ les travailleurs détachés en Suisse42 s’applique par analogie. Le salaire ne
 41
 42
 
-Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1825).
+Nouvelle teneur selon l’art. 69 al. 2 ch. 1 de l’O du 15 août 2018 sur l’entrée et l’octroi de
+visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
 RS 142.204
 Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
 (RO 2017 3093).
