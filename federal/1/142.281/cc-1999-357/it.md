@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20180101-it-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20180915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20180915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 1° gennaio 2018)
+dell’11 agosto 1999 (Stato 15 settembre 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -86,8 +86,9 @@ Accertamenti d’identità e di cittadinanza
 
 la cittadinanza degli stranieri contro i quali è stata pronunciata una decisione di
 allontanamento, espulsione o espulsione giudiziaria.11
+2A
 
-2 A tale scopo esso può effettuare in particolare interviste, organizzare incontri
+tale scopo esso può effettuare in particolare interviste, organizzare incontri
 presso le rappresentanze dei Paesi di origine, eseguire analisi linguistiche o del testo
 nonché invitare in Svizzera delegazioni dei Paesi di provenienza o d’origine. Informa il Cantone sull’esito degli accertamenti.12
 
@@ -99,7 +100,6 @@ Acquisizione dei documenti di viaggio
 1 La qualità di rifugiato è considerata negata se la domanda d’asilo è stata rifiutata o
 
 se è stata pronunciata una decisione di non entrata nel merito.
-
 2 L’acquisizione
 
 dei documenti di viaggio necessari all’esecuzione dell’allontanamento può intervenire anche in caso di ricorso a rimedi giuridici ordinari e straordinari.
@@ -152,11 +152,9 @@ Organizzazione della partenza
 1 Per l’organizzazione della partenza, la SEM può collaborare con il Servizio viaggi
 
 del DFAE, con compagnie aeree o con agenzie di viaggio private.
-
 2 Nel caso di viaggi di ritorno per via aerea, può segnatamente regolare la prenota-
 
 zione dei biglietti d’aereo e la rotta.
-
 3 Essa può organizzare voli speciali e, d’intesa con Stati terzi, voli internazionali nei
 
 Paesi di origine o di provenienza degli stranieri contro i quali è stata pronunciata una
@@ -168,8 +166,8 @@ Collaborazione con il DFAE
 (art. 71 lett. c LStr)20
 
 1 La SEM intrattiene con il DFAE e le organizzazioni internazionali uno scambio
-permanente d’informazioni su:
 
+permanente d’informazioni su:
 a.
 
 le questioni relative all’ottenimento di documenti;
@@ -220,10 +218,11 @@ Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell�
 
 Migrazione
 
-2 Intrattiene con le competenti autorità cantonali uno scambio permanente di informazioni sulle questioni relative all’esecuzione dell’allontanamento, dell’espulsione e
+2 Intrattiene con le competenti autorità cantonali uno scambio permanente di infor-
+
+mazioni sulle questioni relative all’esecuzione dell’allontanamento, dell’espulsione e
 dell’espulsione giudiziaria e organizza segnatamente corsi di perfezionamento
 professionale e incontri informativi.
-
 Art. 823
 
 Assistenza amministrativa cantonale
@@ -284,7 +283,6 @@ Servizio e prestazioni all’aeroporto28
 1 La SEM gestisce un servizio aeroportuale, a cui possono essere attribuiti segnata-
 
 mente i seguenti compiti:29
-
 a.30 coordinamento della scorta di sicurezza nell’ambito dell’esecuzione forzata
 di allontanamenti, espulsioni o espulsioni giudiziarie per via aerea;
 b.
@@ -423,11 +421,9 @@ Rimborso delle spese
 
 accordi bilaterali concernenti la riammissione di persone senza dimora autorizzata,
 sono responsabili del trattamento di domande di riammissione.
-
 2 Il sussidio federale è versato in modo forfettario. Nell’ambito di convenzioni sulle
 
 prestazioni la SEM fissa l’ammontare della somma forfettaria sulla base delle spese
-
 34
 35
 36
@@ -458,31 +454,25 @@ giorno.
 
 mente finanziato, l’importo forfettario è ridotto in ragione della pertinente quota
 parte di ammortamento. Il DFGP disciplina la procedura d’intesa con il Dipartimento federale delle finanze.
-
 3 La SEM segue l’evoluzione dei costi d’esercizio a livello svizzero. A tal fine, i
-
 Cantoni forniscono alla SEM gli elementi necessari inerenti al dettaglio delle spese
 d’esercizio.
-
-4 La SEM può concludere con le autorità giudiziarie e le autorità preposte alla sicu-
-
-rezza dei Cantoni convenzioni amministrative concernenti la messa a disposizione di
+4 La SEM può concludere con le autorità giudiziarie e le autorità preposte alla sicurezza dei Cantoni convenzioni amministrative concernenti la messa a disposizione di
 posti di carcerazione a favore della Confederazione per l’esecuzione della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 LStr.
 
 Sezione 1a:38
-Rilevamento di dati nell’ambito delle misure coercitive39
-Art. 15a40
+Rilevamento di dati nell’ambito delle misure coercitive
+Art. 15a
 1 Le autorità cantonali competenti comunicano alla SEM i seguenti dati in merito
 
 all’ordine di carcerazione secondo gli articoli 73 e 75–78 LStr nei settori dell’asilo e
-degli stranieri:41
-a.
+degli stranieri:39
 
 37
 38
 39
-40
-41
+
+a.
 
 il numero degli ordini di carcerazione e la durata di ciascuna carcerazione;
 
@@ -498,22 +488,6 @@ d.
 
 la cittadinanza delle persone incarcerate;
 
-Nuovo testo giusta il n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014
-(RU 2014 865).
-Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1649).
-Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-
-7
-
-142.281
-
-Migrazione
-
 e.
 
 il sesso e l’età delle persone incarcerate;
@@ -522,23 +496,231 @@ f.
 
 il tipo di carcerazione
 
+Nuovo testo giusta il n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014
+(RU 2014 865).
+Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I
+dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+
+7
+
+142.281
+
+Migrazione
+
 2 Per i minori, le autorità cantonali competenti in materia di stranieri comunicano
 
 anche se è stata istituita una rappresentazione legale e se sono state adottate misure a
-protezione del minore.42
-Art. 15b a 15d43
-Art. 15e44
+protezione del minore.40
 
-Sezione 1b:45 Monitoraggio dei rinvii coatti per via aerea
+Sezione 1abis: Interventi internazionali di rimpatrio
+(art. 71a e 71abis LStr) 41
+
+Art. 15b42
+
+Competenze
+
+1 Nel quadro di interventi internazionali di rimpatrio, la SEM è competente per la
+
+direzione operativa nel quadro della cooperazione con l’Agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen (Agenzia). In
+questo contesto consulta e informa l’Amministrazione federale delle dogane (AFD).
+Adempie segnatamente i compiti seguenti:
+a.
+
+è il servizio nazionale di coordinamento per la partecipazione della Svizzera
+agli interventi internazionali di rimpatrio;
+
+b.
+
+è competente per l’attuazione delle decisioni del consiglio d’amministrazione o del direttore esecutivo dell’Agenzia riguardanti gli interventi internazionali di rimpatrio.
+
+2 Per gli scopi di cui al capoverso 1 lettera b, la SEM può concludere con l’Agenzia
+
+convenzioni di sovvenzione di portata limitata o altre convenzioni in vista del
+distaccamento da parte svizzera di specialisti in materia di rimpatrio, osservatori del
+rimpatrio forzato e agenti di scorta di polizia.
+Art. 15bbis43
+
+Impieghi all’estero
+
+1 In previsione dell’impiego di personale svizzero all’estero la SEM, d’intesa con i
+
+Cantoni e con le organizzazioni che mettono a disposizione gli osservatori del rimpatrio forzato, garantisce che sia disponibile il personale necessario per i diversi
+pool.
+2 Se in virtù degli articoli 29 paragrafo 3, 30 paragrafo 3 e 31 paragrafo 3 del rego-
+
+lamento (UE) 2016/162444 l’Agenzia chiede il distaccamento all’estero di specialisti
+in materia di rimpatrio della SEM, agenti di scorta di polizia dei Cantoni od osservatori del rimpatrio forzato, in presenza di una situazione eccezionale in Svizzera la
+SEM può di rigettare la richiesta.
+
+40
+41
+42
+43
+44
+
+8
+
+Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 6949).
+Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I
+dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+Regolamento (UE) 2016/1624 del Parlamento europeo e del Consiglio, del 14 sett. 2016,
+relativo alla guardia di frontiera e costiera europea e che modifica il regolamento (UE)
+2016/399 del Parlamento europeo e del Consiglio e abroga il regolamento (CE)
+n. 863/2007 del Parlamento europeo e del Consiglio, il regolamento (CE) n. 2007/2004
+del Consiglio e la decisione 2005/267/CE del Consiglio, GU L 251 del 16.9.2016, pag. 1.
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+Art. 15c45
+
+142.281
+
+Specialisti in materia di rimpatrio della SEM
+
+1 La SEM gestisce una riserva di collaboratori composta di specialisti in materia di
+
+rimpatrio formati e perfezionati ad hoc per partecipare agli interventi internazionali
+di rimpatrio in virtù del regolamento (UE) 2016/162446.
+2 Le modalità del distaccamento degli specialisti in materia di rimpatrio sono stabili-
+
+te nel quadro di accordi individuali tra gli specialisti e la SEM.
+Art. 15d47
+
+Agenti di scorta di polizia dei Cantoni
+
+1 In virtù delle convenzioni del DFGP con i Cantoni di cui all’articolo 71a capo-
+
+verso 3 LStr, i Cantoni, previa intesa con la SEM, mettono a disposizione agenti di
+scorta di polizia per gli interventi internazionali di rimpatrio.
+2 Le modalità del distaccamento degli agenti di scorta di polizia sono stabilite nel
+
+quadro di accordi individuali tra gli agenti di scorta e i Cantoni che ne hanno la
+responsabilità.
+3 Per ogni agente di scorta di polizia messo a disposizione dai Cantoni la Confedera-
+
+zione versa un’indennità forfettaria giornaliera di 300 franchi.
+4 ... 48
+
+Art. 15e49
+
+Osservatori del rimpatrio forzato
+
+1 La SEM incarica organizzazioni che mettono a disposizione osservatori del rimpa-
+
+trio forzato. Distacca queste persone per sorvegliare gli interventi internazionali di
+rimpatrio.
+2 I compiti degli osservatori del rimpatrio forzato sono stabiliti dall’Agenzia.
+3 La
+
+SEM conclude accordi individuali con le organizzazioni di cui all’articolo 71abis capoverso 2 LStr. Gli accordi disciplinano le altre modalità del distaccamento degli osservatori del rimpatrio forzato. Gli articoli 15g–15i si applicano per
+analogia.
+
+45
+46
+47
+48
+49
+
+Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I
+dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+Vedi nota a piè di pagina relativa all’art. 15bbis cpv. 2.
+Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta il n. I
+dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+In vigore il 1° mar. 2019.
+Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal
+15 set. 2018 (RU 2018 3119).
+
+9
+
+142.281
+Art. 15ebis 50
+
+Migrazione
+
+Coordinamento degli interventi internazionali di rimpatrio
+
+1 La SEM coordina l’impiego di personale svizzero nel quadro di interventi interna-
+
+zionali di rimpatrio. Contestualmente al coordinamento informa l’AFD in merito al
+personale messo a disposizione conformemente agli articoli 15c–15e.
+2 Comunica
+
+all’AFD le informazioni riguardanti gli interventi internazionali di
+rimpatrio conformemente all’articolo 3c capoverso 3 dell’ordinanza del 26 agosto
+200951 sulla cooperazione operativa con gli altri Stati Schengen in materia di protezione delle frontiere esterne dello spazio Schengen.
+Art. 15eter 52
+
+Modalità d’intervento di personale estero in Svizzera
+
+1 In vista dell’intervento di personale estero in Svizzera la SEM presenta all’Agenzia
+
+una domanda di distaccamento di squadre d’intervento e partecipa all’elaborazione
+del piano operativo.
+2 La SEM è responsabile della direzione operativa del personale estero. Quest’ultimo
+
+è autorizzato a esercitare attività sovrane soltanto sotto la direzione di personale
+svizzero.
+3 La SEM concorda i mezzi e le modalità d’intervento di personale estero con
+
+l’Agenzia e con gli altri Stati Schengen.
+4 Le competenze del personale estero possono essere revocate in casi motivati.
+5 Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale estero
+
+soggiace alle disposizioni dello Stato d’origine.
+6 La Confederazione risponde per i danni causati dal personale estero in Svizzera,
+
+conformemente alla legge del 14 marzo 195853 sulla responsabilità.
+Art. 15equater54 Responsabilità per il personale svizzero all’estero
+1 Lo
+
+Stato ospitante è responsabile dei danni provocati dal personale svizzero
+all’estero. Se i danni sono stati causati intenzionalmente o per negligenza grave, si
+applica la legge del 14 marzo 195855 sulla responsabilità, qualora lo Stato ospitante
+esiga dalla Svizzera il risarcimento degli importi versati.
+
+2 Il personale svizzero che commette un reato in occasione di un intervento all’estero
+
+sottostà al diritto dello Stato ospitante. Se tale Stato rinuncia al perseguimento
+penale, si applica il Codice penale56.
+
+50
+51
+52
+53
+54
+55
+56
+
+10
+
+Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+RS 631.062
+Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+RS 170.32
+Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+RS 170.32
+RS 311.0
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
+Sezione 1b:57 Monitoraggio dei rinvii coatti per via aerea
 Art. 15f
 
 Estensione del monitoraggio
-(art. 71a cpv. 1 LStr)
+(art. 71abis cpv. 1 LStr)58
 
 1 Il monitoraggio del rinvio coatto per via aerea degli stranieri contro i quali è stata
 
 pronunciata una decisione di allontanamento, espulsione o espulsione giudiziaria
-comprende le seguenti fasi:46
+comprende le seguenti fasi:59
 a.
 
 l’accompagnamento delle persone interessate all’aeroporto;
@@ -563,43 +745,29 @@ consegna all’aeroporto e la consegna alle competenti autorità cantonali.
 Art. 15g
 
 Conferimento di compiti a terzi
-(art. 71a cpv. 2 LStr)
+
+(art. 71abis cpv. 2 LStr)60
 
 1 La SEM incarica terzi di compiti in materia di monitoraggio dei rinvii coatti per via
 
 aerea. I terzi incaricati devono essere indipendenti da tutti i servizi coinvolti in
-
-42
-43
-44
-
-45
-46
-
-8
-
-Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 6949).
-Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
-contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
-della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen.
-2008 (RU 2007 5567, 2008 421).
-Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
-Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-
-Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
-
-142.281
-
-procedure del diritto degli stranieri o del diritto d’asilo o nell’esecuzione di allontanamenti, espulsioni o espulsioni giudiziarie.47
+procedure del diritto degli stranieri o del diritto d’asilo o nell’esecuzione di allontanamenti, espulsioni o espulsioni giudiziarie.61
 2 La SEM conclude convenzioni con i terzi incaricati.
 
 Art. 15h
 
 Compiti dei terzi incaricati
-(art. 71a cpv. 2 LStr)
+
+(art. 71abis cpv. 2 LStr)62
 
 1 I terzi incaricati:
+
+57
+58
+59
+60
+61
+62
 
 a.
 
@@ -614,6 +782,22 @@ c.
 allestiscono un rapporto d’attività e di gestione annuale all’attenzione del
 DFGP e della Conferenza dei direttori cantonali di giustizia e polizia.
 
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3119).
+Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3119).
+Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3119).
+
+11
+
+142.281
+
+Migrazione
+
 2 I terzi incaricati possono:
 
 a.
@@ -627,15 +811,14 @@ comunicare al capogruppo competente, durante il rinvio coatto, i loro reclami o 
 Art. 15i
 
 Rimborso dei costi
-(art. 71a LStr)
+(art. 71abis LStr)63
 
 1 La SEM indennizza i terzi incaricati per i loro compiti inerenti al monitoraggio dei
 
 rinvii coatti.
-
 2 Le indennità sono versate in modo forfettario.
 
-Sezione 1c:48
+Sezione 1c:64
 Partecipazione della Confederazione ai costi di costruzione
 e sistemazione di stabilimenti carcerari cantonali
 Art. 15j
@@ -647,23 +830,11 @@ Nei limiti dei crediti stanziati, la Confederazione concede sussidi per la costr
 l’ampliamento, la trasformazione e l’equipaggiamento di stabilimenti carcerari cantonali se sono soddisfatte le condizioni seguenti:
 a.
 
-47
-48
-
 lo stabilimento carcerario è destinato esclusivamente all’esecuzione della
 carcerazione preliminare, della carcerazione in vista del rinvio coatto, della
 carcerazione cautelativa e del fermo di breve durata;
 
-Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-Introdotta dal n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
-
-9
-
-142.281
-
-Migrazione
-
-b.49 lo stabilimento carcerario è a disposizione di più Cantoni e della Confederazione per l’esecuzione degli allontanamenti, delle espulsioni o delle espulsioni giudiziarie; qualora la situazione geografica dello stabilimento carcerario lo renda difficilmente raggiungibile, è possibile prescindere dall’esigenza
+b.65 lo stabilimento carcerario è a disposizione di più Cantoni e della Confederazione per l’esecuzione degli allontanamenti, delle espulsioni o delle espulsioni giudiziarie; qualora la situazione geografica dello stabilimento carcerario lo renda difficilmente raggiungibile, è possibile prescindere dall’esigenza
 della fruizione da parte di più Cantoni e della Confederazione;
 c.
 
@@ -675,13 +846,30 @@ lo stabilimento carcerario consente di alloggiare separatamente le persone
 particolarmente vulnerabili, in particolare i minorenni non accompagnati e le
 famiglie con bambini;
 
-e.50 i detenuti fruiscono di congrue possibilità di movimento all’interno dello
-stabilimento carcerario, senza che ciò ostacoli l’esecuzione dell’allontanamento, dell’espulsione o dell’espulsione giudiziaria, il buon funzionamento
+e.66 i detenuti fruiscono di congrue possibilità di movimento all’interno dello
+stabilimento carcerario, senza che ciò ostacoli l’esecuzione dell’allontana63
+64
+65
+66
+
+12
+
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3119).
+Introdotta dal n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
+Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
+mento, dell’espulsione o dell’espulsione giudiziaria, il buon funzionamento
 dello stabilimento o l’osservanza delle prescrizioni di sicurezza;
 f.
 
 sono soddisfatte per analogia le condizioni di cui all’articolo 3 capoverso 1
-lettere a–e della legge federale del 5 ottobre 198451 sulle prestazioni della
+lettere a–e della legge federale del 5 ottobre 198467 sulle prestazioni della
 Confederazione nel campo dell’esecuzione delle pene e delle misure
 (LPPM).
 
@@ -691,9 +879,11 @@ Entità dei sussidi
 (art. 82 cpv. 1 LStr)
 
 1 Il sussidio della Confederazione ammonta al massimo al 35 per cento dei costi di
+
 costruzione ed equipaggiamento riconosciuti, se lo stabilimento carcerario costruito,
 ampliato o trasformato offre almeno 20 posti di carcerazione.
 2 Il sussidio della Confederazione ammonta al massimo al 60 per cento dei costi di
+
 costruzione ed equipaggiamento riconosciuti, se lo stabilimento carcerario costruito,
 ampliato o trasformato offre almeno 50 posti di carcerazione.
 3 La Confederazione si assume fino al 100 per cento dei costi di costruzione ed equi-
@@ -707,26 +897,10 @@ Metodo di calcolo
 1 La Confederazione calcola i suoi sussidi ai costi riconosciuti di costruzione, di
 
 ampliamento e di trasformazione secondo il metodo dei sussidi forfettari per singolo
-posto (art. 4 cpv. 2 LPPM52).
-49
-50
-51
-52
-
-10
-
-Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-RS 341
-RS 341
-
-Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
-
-142.281
-
+posto (art. 4 cpv. 2 LPPM68).
 2 Il DFGP definisce i principi di calcolo e un sussidio forfettario per singolo posto di
-«carcerazione amministrativa».
 
+«carcerazione amministrativa».
 Art. 15m
 
 Sussidi di costruzione
@@ -736,8 +910,22 @@ Ai sussidi di costruzione si applicano per analogia gli articoli 12 capoverso 2
 sussidi forfetari e dei supplementi; adeguamento all’evoluzione dei costi e al rincaro), 19 capoversi 2–4 (sussidi forfetari per singolo posto), 20 (supplementi relativi
 alla sicurezza) e 20b (supplementi per lavori di sistemazione esterna e le attrezzature
 mobili in caso di nuova costruzione e di trasformazione) dell’ordinanza del
-21 novembre 200753 sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure (OPPM).
+21 novembre 200769 sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure (OPPM).
+
+67
+68
+69
+
+RS 341
+RS 341
+RS 341.1
+
+13
+
+142.281
 Art. 15n
+
+Migrazione
 
 Notifica di cambiamenti di destinazione e restituzione di sussidi
 (art. 82 cpv. 1 LStr)
@@ -747,7 +935,7 @@ Notifica di cambiamenti di destinazione e restituzione di sussidi
 biamento di destinazione di uno stabilimento sussidiato.
 2 Alla restituzione dei sussidi si applica per analogia l’articolo 12 capoversi 1 e 2
 
-LPPM54.
+LPPM70.
 3 L’UFG può ridurre l’importo da restituire o rinunciare alla restituzione se:
 
 a.
@@ -767,23 +955,9 @@ Organizzazione e procedura
 
 merito al fabbisogno di nuovi posti di carcerazione e all’ubicazione della costruzione
 prevista.
-2 Per il rimanente, la procedura è retta per analogia dagli articoli 25–33 OPPM55.
+2 Per il rimanente, la procedura è retta per analogia dagli articoli 25–33 OPPM71.
 
-53
-54
-55
-
-RS 341.1
-RS 341
-RS 341.1
-
-11
-
-142.281
-
-Migrazione
-
-Sezione 1d:56
+Sezione 1d:72
 Conservazione e cancellazione dei dati medici per valutare l’idoneità
 al trasporto
 (art. 71b cpv. 2 LStr)
@@ -793,19 +967,32 @@ Art. 15p
 
 LStr possono trattarli fino all’esecuzione dell’allontanamento o dell’espulsione dello
 straniero.
-
 2 I dati medici sono cancellati al più tardi dodici mesi dopo che lo straniero ha
 
 lasciato la Svizzera o dopo la costatazione del suo passaggio alla clandestinità.
 
+70
+71
+72
+
+14
+
+RS 341
+RS 341.1
+Introdotta dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
 Sezione 2: Ammissione provvisoria
-Art. 1657
+Art. 1673
 
 Competenza
 
 La SEM dispone l’ammissione provvisoria e la esegue nella misura in cui la LStr
 non ne attribuisca la competenza ai Cantoni.
-Art. 1758
+Art. 1774
 
 Proposta di ammissione provvisoria
 
@@ -816,7 +1003,7 @@ competenti possono proporre l’ammissione provvisoria solo se l’esecuzione de
 
 vamente tutte le misure necessarie per l’esecuzione dell’allontanamento. Se con il
 proprio comportamento lo straniero rende impossibile l’esecuzione dell’allontanamento, non si dispone un’ammissione provvisoria.
-Art. 1859
+Art. 1875
 
 Designazione degli Stati verso i quali l’allontanamento
 è per principio esigibile
@@ -825,14 +1012,6 @@ Designazione degli Stati verso i quali l’allontanamento
 1 Per determinare se il ritorno in uno Stato di origine o di provenienza o in una
 
 regione di tale Stato è ragionevolmente esigibile sono presi in considerazione:
-
-56
-57
-58
-59
-
-12
-
 a.
 
 la stabilità politica, in particolare l’assenza di conflitto armato, guerra civile
@@ -842,84 +1021,102 @@ b.
 
 la presenza di cure mediche di base;
 
-Introdotta dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6167).
-
-Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
-
 c.
-
-142.281
 
 altre caratteristiche specifiche del Paese.
 
 2 Gli Stati d’origine o di provenienza o le regioni di tali Stati nei quali il ritorno è di
 
 norma ragionevolmente esigibile figurano nell’allegato 2.
-Art. 1960
-Art. 2061
+Art. 1976
+Art. 2077
 
 Documenti di legittimazione
 
 1 Gli stranieri ai quali è stata concessa l’ammissione provvisoria devono depositare
 
 presso la SEM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
-1bis Se le persone ammesse provvisoriamente non li depositano, la SEM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).62
-2 Conformemente
+73
+74
+75
+76
+77
 
-alla decisione della SEM, le autorità cantonali rilasciano allo
-straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e cantonali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
-3 Il luogo di soggiorno e, se del caso, il permesso per l’esercizio di un’attività lucrativa sono iscritti nella carta di soggiorno F. Eventuali modifiche a tali iscrizioni sono
-a carico delle autorità cantonali.
-4 Dalla durata di validità della carta di soggiorno F non può essere desunto un diritto
-di residenza.
-4bis Due settimane prima della scadenza della validità, le persone ammesse provvisoriamente devono presentare, spontaneamente, la loro carta di soggiorno F alla competente autorità cantonale per proroga.
-5 La carta di soggiorno F è ritirata se lo straniero deve lasciare o lascia la Svizzera
-oppure se le condizioni di residenza sono disciplinate dalla polizia degli stranieri.
-
-Art. 21
-
-Ripartizione sui Cantoni
-
-La ripartizione sui Cantoni e il cambiamento di Cantone di persone ammesse provvisoriamente sono retti dagli articoli 21 e 22 dell’ordinanza 1 sull’asilo dell’11 agosto
-199963.
-
-60
-61
-62
-
-63
-
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6167).
 Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
-Nuovo testo giusta il n. I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale
-sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-RS 142.311
 
-13
+15
 
 142.281
 
 Migrazione
 
-Art. 22 e 2364
-Art. 2465
+1bis Se le persone ammesse provvisoriamente non li depositano, la SEM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).78
+2 Conformemente
+
+alla decisione della SEM, le autorità cantonali rilasciano allo
+straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e cantonali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
+
+3 Il luogo di soggiorno e, se del caso, il permesso per l’esercizio di un’attività lucra-
+
+tiva sono iscritti nella carta di soggiorno F. Eventuali modifiche a tali iscrizioni sono
+a carico delle autorità cantonali.
+4 Dalla durata di validità della carta di soggiorno F non può essere desunto un diritto
+
+di residenza.
+4bis Due settimane prima della scadenza della validità, le persone ammesse provviso-
+
+riamente devono presentare, spontaneamente, la loro carta di soggiorno F alla competente autorità cantonale per proroga.
+5 La carta di soggiorno F è ritirata se lo straniero deve lasciare o lascia la Svizzera
+
+oppure se le condizioni di residenza sono disciplinate dalla polizia degli stranieri.
+Art. 21
+
+Ripartizione sui Cantoni
+
+La ripartizione sui Cantoni e il cambiamento di Cantone di persone ammesse provvisoriamente sono retti dagli articoli 21 e 22 dell’ordinanza 1 sull’asilo dell’11 agosto
+199979.
+Art. 22 e 2380
+Art. 2481
 
 Ricongiungimento familiare
 (art. 85 cpv. 7 LStr)
 
 La procedura concernente il ricongiungimento familiare delle persone ammesse
 provvisoriamente in Svizzera è retta dall’articolo 74 dell’ordinanza del 24 ottobre
-200766 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
-Art. 2567
-Art. 2668
+200782 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
+
+78
+
+79
+80
+81
+82
+
+16
+
+Nuovo testo giusta il n. I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale
+sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+RS 142.311
+Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+RS 142.201
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
+Art. 2583
+Art. 2684
 
 Revoca dell’ammissione provvisoria
 
@@ -935,11 +1132,11 @@ quest’ultima.
 3 La SEM impartisce un termine di partenza adeguato sempreché non si disponga
 
 l’esecuzione immediata dell’allontanamento o dell’espulsione.
-Art. 26a69
+Art. 26a85
 
-Partenza definitiva70
+Partenza definitiva86
 
-La partenza è considerata definitiva ai sensi dell’articolo 84 capoverso 4 LStr segnatamente qualora lo straniero ammesso provvisoriamente:71
+La partenza è considerata definitiva ai sensi dell’articolo 84 capoverso 4 LStr segnatamente qualora lo straniero ammesso provvisoriamente:87
 a.
 
 presenti domanda d’asilo in un altro Stato;
@@ -948,25 +1145,28 @@ b.
 
 ottenga uno statuto che gli permette di soggiornare in un altro Stato;
 
-c.72 ...
+c.88 ...
+d.89 sia tornato al Paese d’origine o di provenienza senza essere in possesso di un
+visto di ritorno ai sensi dell’articolo 7 dell’ordinanza del 14 novembre
+201290 concernente il rilascio di documenti di viaggio per stranieri (ODV) o
+di un passaporto per stranieri ai sensi dell’articolo 4 capoverso 2 lettera b
+ODV;
+e.91 permanga all’estero oltre la durata di validità di un visto di ritorno giusta
+l’articolo 7 ODV o di un passaporto per stranieri giusta l’articolo 4 capoverso 2 lettera b ODV;
+f.
+83
+84
+85
 
-64
-65
-66
-67
-68
-69
+86
+87
+88
+89
+90
+91
 
-70
-71
-72
+notifichi la propria partenza e lasci il Paese.
 
-14
-
-Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-RS 142.201
 Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
@@ -976,25 +1176,19 @@ vigore dal 1° dic. 2012 (RU 2012 6049).
 Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 Abrogata dal n. I dell’O del 26 mar. 2014, con effetto dal 1° feb. 2014 (RU 2014 865).
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3119).
+RS 143.5
+Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018
+(RU 2018 3119).
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+17
 
 142.281
 
-d.73 sia tornato al Paese d’origine o di provenienza senza essere in possesso di un
-visto di ritorno ai sensi dell’articolo 7 dell’ordinanza del 14 novembre
-201274 concernente il rilascio di documenti di viaggio per stranieri (ODV) o
-di un passaporto per stranieri ai sensi dell’articolo 4 capoverso 4 ODV;
-e.
+Migrazione
 
-permanga all’estero oltre la durata di validità del visto di ritorno giusta
-l’articolo 7 ODV o del passaporto per stranieri giusta l’articolo 4 capoverso 4 ODV;
-
-f.
-
-notifichi la propria partenza e lasci il Paese.
-
-Sezione 2a:75 Decisione di allontanamento
+Sezione 2a:92 Decisione di allontanamento
 Art. 26b
 
 Contenuto della decisione di allontanamento
@@ -1014,8 +1208,9 @@ c.
 
 i mezzi coercitivi in caso d’inadempienza.
 
-2 La decisione di allontanamento deve essere motivata e prevedere un rimedio giuridico.
+2 La decisione di allontanamento deve essere motivata e prevedere un rimedio giuri-
 
+dico.
 Art. 26c
 
 Invito senza formalità
@@ -1035,21 +1230,7 @@ Modulo standard
 (art. 64b LStr)
 
 La SEM mette a disposizione dei servizi competenti i necessari moduli standard.
-
-73
-74
-75
-
-Nuovo testo giusta il n. I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-RS 143.5
-Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
-
-15
-
-142.281
 Art. 26e
-
-Migrazione
 
 Foglio informativo
 (art. 64f cpv. 2 LStr)
@@ -1058,19 +1239,28 @@ Foglio informativo
 
 nibile in almeno cinque delle lingue utilizzate o comprese più di frequente dagli
 stranieri che entrano illegalmente.
-
 2 Il foglio informativo deve contenere in particolare indicazioni sulle basi legali su
 
 cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
 conseguenze in caso di inosservanza del termine di partenza.
 3 La SEM mette i fogli informativi a disposizione delle autorità competenti.
 
+92
+
+18
+
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
 Sezione 3: Disposizioni finali
 Art. 27
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 novembre 198776 concernente l’ammissione provvisoria degli
+L’ordinanza del 25 novembre 198793 concernente l’ammissione provvisoria degli
 stranieri è abrogata.
 Art. 28
 
@@ -1078,7 +1268,7 @@ Disposizione transitoria
 
 La SEM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione
 provvisoria per gruppi è stata revocata con l’entrata in vigore della presente ordinanza e cui le autorità cantonali non hanno sinora impartito alcun termine di partenza.
-Art. 28a77
+Art. 28a94
 
 Disposizioni transitorie della modifica del 16 dicembre 2005
 
@@ -1090,27 +1280,29 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-76
-77
-
-16
+93
+94
 
 [RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
 Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
 contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
 della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+19
 
 142.281
 
-Disposizioni finali della modifica del 24 marzo 200478
+Migrazione
+
+Disposizioni finali della modifica del 24 marzo 200495
 1 L’indennità
 
 per l’aiuto immediato (art. 15b) e l’indennità per l’esecuzione
 dell’allontanamento (art. 15c) saranno adeguate la prima volta per il 2005.
 
-2 La Confederazione versa ai Cantoni un’indennità per l’esecuzione dell’allontanamento secondo l’articolo 15c della presente ordinanza per persone oggetto di una
+2 La Confederazione versa ai Cantoni un’indennità per l’esecuzione dell’allontana-
+
+mento secondo l’articolo 15c della presente ordinanza per persone oggetto di una
 decisione di non entrata nel merito giusta gli articoli 32–34 e di una decisione di
 allontanamento ai sensi dell’articolo 44 della legge sull’asilo del 26 giugno 1998
 passate in giudicato prima dell’entrata in vigore della presente ordinanza. L’indennità forfetaria è versata soltanto se l’allontanamento è avvenuto entro nove mesi
@@ -1118,23 +1310,25 @@ dall’entrata in vigore della presente ordinanza. Non è versata l’indennità
 l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha
 garantito ai Cantoni il rimborso delle spese d’aiuto sociale secondo l’articolo 88
 capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformemente
-all’articolo 22a LDDS79.
+all’articolo 22a LDDS96.
 
-Disposizioni finali della modifica del 1° marzo 200680
+Disposizioni finali della modifica del 1° marzo 200697
 1 La SEM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra
 
 l’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 e l’indennità per
 l’aiuto immediato di cui all’articolo 15b capoverso 5 nella versione del 24 marzo
-200481. Il versamento ha luogo nel secondo trimestre del 2006.
+200498. Il versamento ha luogo nel secondo trimestre del 2006.
 2 L’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 è adeguata
 
 per la prima volta al rincaro per il 2007.
 
-78
-79
+95
+96
 
-80
-81
+97
+98
+
+20
 
 RU 2004 1549
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
@@ -1146,43 +1340,39 @@ n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 
 RU 2006 927
 RU 2004 1649
 
-17
-
 142.281
 
-Migrazione
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
-Allegato 182
+Allegato 199
 (art. 26c cpv. 2)
 
 Accordi d’associazione a Schengen
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-82
-83
-84
-85
-86
-87
-88
-
-18
+99
+100
+101
+102
+103
+104
+105
 
 a.
 
-Accordo del 26 ottobre 200483 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 2004100 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 200484 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
+Accordo del 26 ottobre 2004101 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
 comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-Convenzione del 22 settembre 201185 tra l’Unione europea e la Repubblica
+Convenzione del 22 settembre 2011102 tra l’Unione europea e la Repubblica
 d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
 assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
 quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
@@ -1190,18 +1380,18 @@ Schengen;
 
 d.
 
-Accordo del 17 dicembre 200486 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004103 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Accordo del 28 aprile 200587 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 2005104 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 f.
 
-Protocollo del 28 febbraio 200888 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 2008105 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea, riguardante l’associazione della
@@ -1210,7 +1400,6 @@ dell’acquis di Schengen.
 
 Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5769). Nuovo testo giusta il n. I
 dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3727).
-
 RS 0.362.31
 RS 0.362.1
 RS 0.362.11
@@ -1218,10 +1407,13 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+21
 
 142.281
-Allegato 289
+
+Migrazione
+
+Allegato 2106
 (art. 18)
 
 Stati d’origine o di provenienza o regioni di tali Stati nei quali
@@ -1246,7 +1438,9 @@ Kosovo
 Lettonia
 Liechtenstein
 
-89
+106
+
+22
 
 Lituania
 Lussemburgo
@@ -1268,11 +1462,3 @@ Svezia
 Ungheria
 
 Introdotto dal n. II dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
-
-19
-
-142.281
-
-20
-
-Migrazione
