@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180601-de-pdf-a.pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Union1 und deren Mitgliedstaaten sowie unter den
 Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 1. Juni 2018)
+vom 22. Mai 2002 (Stand am 15. September 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20052 über die Ausländerinnen
@@ -233,13 +233,13 @@ Artikeln 71–72 VZAE28.29
 Art. 730
 
 Visumverfahren
-(Art. 1 Anhang I Freizügigkeitsabkommen und Art. 1 Anhang K EFTA-Übereinkommen)
+(Anhang I Art. 1 Freizügigkeitsabkommen und Anhang K Art. 1 EFTA-Übereinkommen)
 
 Für Familienangehörige von Staatsangehörigen der EU oder der EFTA und Dienstleistungserbringerinnen und Dienstleistungserbringer nach Artikel 2 Absatz 3, die
 nicht die Staatsangehörigkeit eines Mitgliedstaates der EU oder der EFTA besitzen,
-gelten die Bestimmungen über die Visumpflicht der Artikel 4 und 5 der Verordnung
-vom 22. Oktober 200831 über die Einreise und die Visumerteilung. Das Visum wird
-ausgestellt, wenn die Voraussetzungen für die Erteilung einer Kurzaufenthalts- oder
+gelten die Bestimmungen über die Visumpflicht der Artikel 8 und 9 der Verordnung
+vom 15. August 201831 über die Einreise und die Visumerteilung. Das Visum wird
+erteilt, wenn die Voraussetzungen für die Erteilung einer Kurzaufenthalts- oder
 Aufenthaltsbewilligung EU/EFTA nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens erfüllt sind.
 Art. 832
 
@@ -264,8 +264,8 @@ SR 142.201
 SR 142.201
 Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
 (AS 2014 1099).
-Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1825).
+Fassung gemäss Art. 69 Abs. 2 Ziff. 1 der V vom 15. Aug. 2018 über die Einreise und
+Visumerteilung, in Kraft seit 15. Sept. 2018 (AS 2018 3087).
 SR 142.204
 Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3093).
@@ -376,6 +376,7 @@ Höchstzahlen
 
 Das Staatssekretariat für Migration (SEM) teilt die nach Artikel 10 des Freizügigkeitsabkommens festgelegten Höchstzahlen für Staatsangehörige von Kroatien,
 Bulgarien und Rumänien auf.
+
 Art. 12
 
 Ausnahmen von den Höchstzahlen
@@ -387,7 +388,6 @@ gelten die im AuG und in der VZAE46 vorgesehenen Ausnahmen sinngemäss.47
 2 Aufenthaltsbewilligungen EU/EFTA, die Staatsangehörigen von Kroatien, Bulga-
 
 rien und Rumänien gestützt auf Anhang I Artikel 27 Absatz 3 Buchstabe a des
-Freizügigkeitsabkommens erteilt werden, sind von den Höchstzahlen ausgenommen.48
 
 42
 43
@@ -395,7 +395,6 @@ Freizügigkeitsabkommens erteilt werden, sind von den Höchstzahlen ausgenommen.
 45
 46
 47
-48
 
 6
 
@@ -410,13 +409,12 @@ Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
 SR 142.201
 Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3093).
-Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
-(AS 2017 3093).
 
 V über die Einführung des freien Personenverkehrs
 
 142.203
 
+Freizügigkeitsabkommens erteilt werden, sind von den Höchstzahlen ausgenommen.48
 3 Staatsangehörige von Kroatien, Bulgarien und Rumänien, die als Doktorandinnen
 
 und Doktoranden oder Postdoktorandinnen und Postdoktoranden an einer schweizerischen Hochschule erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.49
@@ -448,14 +446,16 @@ ihr Aufenthalt 90 Arbeitstage im Kalenderjahr nicht übersteigt.
 2 Staatsangehörige von Kroatien sowie Arbeitnehmerinnen und Arbeitnehmer, die
 
 zur Erbringung einer grenzüberschreitenden Dienstleistung von einer Gesellschaft,
-welche ihren statutarischen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung
-im Gebiet von Kroatien hat, in die Schweiz entsandt werden, benötigen eine Kurzaufenthaltsbewilligung EU/EFTA, wenn sie gärtnerische Dienstleistungen, Dienstleistungen im Baugewerbe einschliesslich verwandter Wirtschaftszweige, Schutz49
+48
+49
 50
 51
 52
 53
 54
 
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
 Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3093).
 Eingefügt durch Ziff. II der V vom 10. Dez. 2004 (AS 2004 5397). Fassung gemäss Ziff. I
@@ -475,9 +475,10 @@ Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
 
 Migration
 
-dienste oder Dienstleistungen der industriellen Reinigung erbringen. Die Bewilligung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die Kontrolle
-der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen nach
-Artikel 23 AuG eingehalten werden.55
+welche ihren statutarischen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung
+im Gebiet von Kroatien hat, in die Schweiz entsandt werden, benötigen eine Kurzaufenthaltsbewilligung EU/EFTA, wenn sie gärtnerische Dienstleistungen, Dienstleistungen im Baugewerbe einschliesslich verwandter Wirtschaftszweige, Schutzdienste oder Dienstleistungen der industriellen Reinigung erbringen. Die
+Bewilligung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die
+Kontrolle der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen nach Artikel 23 AuG eingehalten werden.55
 Art. 15
 
 Dienstleistungen über 90 Arbeitstagen
@@ -509,15 +510,13 @@ allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Sit
 finanziellen Mittel sind für rentenberechtigte EU- und EFTA-Angehörige
 sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der
 einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und
-allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 196560 über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
+allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistun-
 
 55
 56
 57
 58
 59
-60
 
 8
 
@@ -530,16 +529,14 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5533).
 Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3,
 3000 Bern 13.
-[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
-1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687,
-2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2
-Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
 
 V über die Einführung des freien Personenverkehrs
 
-Art. 17
-
 142.203
+
+gen nach dem Bundesgesetz vom 19. März 196560 über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
+Art. 17
 
 Erneuerung der Aufenthaltsbewilligung EU/EFTA
 (Art. 24 Anhang I Freizügigkeitsabkommen
@@ -585,8 +582,14 @@ Bewilligungserteilung aus wichtigen Gründen
 Sind die Voraussetzungen für eine Zulassung zu einem Aufenthalt ohne Erwerbstätigkeit nach dem Freizügigkeitsabkommen oder dem EFTA-Übereinkommen nicht
 erfüllt, so können Aufenthaltsbewilligungen EU/EFTA erteilt werden, wenn wichtige Gründe es gebieten.
 
+60
+
 61
 
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
+1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687,
+2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2
+Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
 Fassung gemäss Ziff. I der V vom 13. März 2015, in Kraft seit 1. April 2015
 (AS 2015 849).
 
@@ -679,7 +682,11 @@ Kontrolle der Bewilligungen
 Die Kontrolle der Bewilligungen von EU- und EFTA-Angehörigen durch das
 Staatssekretariat für Migration (SEM)67 richtet sich nach Artikel 99 AuG sowie den
 Artikeln 83 und 85 VZAE68.69
+Art. 29
 
+Zuständigkeit des SEM
+
+Das SEM ist zuständig für:
 65
 66
 67
@@ -700,13 +707,9 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 11
 
 142.203
-Art. 29
 
 Migration
 
-Zuständigkeit des SEM
-
-Das SEM ist zuständig für:
 a.
 
 Fälle nach Artikel 12 Absatz 1, die nicht an die Höchstzahlen angerechnet
