@@ -5,729 +5,368 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/538"
 title: "Ordinanza del 26 agosto 2009 sulla cooperazione operativa con gli altri Stati Schengen in materia di protezione delle frontiere esterne dello spazio Schengen (OCOFE)"
 short: "OCOFE"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20150901-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20180915/it/xml/fedlex-data-admin-ch-eli-cc-2009-538-20180915-it-xml-1.xml"
+format: "akn"
 ---
 
 631.062
-Ordinanza
-sulla cooperazione operativa con gli altri Stati Schengen
-in materia di protezione delle frontiere esterne
-dello spazio Schengen
+
+Ordinanza <br>sulla cooperazione operativa con gli altri Stati Schengen <br>in materia di protezione delle frontiere esterne <br>dello spazio Schengen
+
 (OCOFE)
-del 26 agosto 2009 (Stato 1° settembre 2015)
+
+del 26 agosto 2009 (Stato 15 settembre 2018) (Stato 15 settembre 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 2 capoverso 2 e 130 della legge del 18 marzo 20051 sulle dogane;
-visto l’articolo 37 capoverso 1 della legge del 24 marzo 20002 sul personale
-federale,
+
+visti gli articoli 2 capoverso 2 e 130 della legge del 18 marzo 2005[^1] sulle dogane; <br>visto l’articolo 37 capoverso 1 della legge del 24 marzo 2000[^2] sul personale <br>federale,
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-1 La presente ordinanza disciplina le modalità della cooperazione operativa con gli
+<sup>1</sup>
 
-altri Stati Schengen alle frontiere esterne dello spazio Schengen ai sensi dei seguenti
-regolamenti:
-a.
+La presente ordinanza disciplina le modalità della cooperazione operativa alle frontiere esterne dello spazio Schengen tra l’Amministrazione federale delle dogane (AFD), da un lato, e l’Agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen (Agenzia) nonché gli altri Stati Schengen, dall’altro, ai sensi dei seguenti regolamenti europei:
 
-regolamento (CE) n. 2007/20043 (regolamento FRONTEX);
+- a. regolamento (UE) 2016/1624[^3];
+- b. regolamento (UE) n. 1052/2013[^4] (regolamento EUROSUR).[^5]
 
-b.
+<sup>1bis</sup> Essa disciplina inoltre l’impiego di consulenti in materia di documenti.[^6]
 
-regolamento (CE) n. 863/20074 (regolamento RABIT);
+<sup>2</sup> Per quanto attiene al personale svizzero ai sensi dell’articolo 2 lettera a, la presente ordinanza disciplina le modalità dell’impiego, sempre che la competenza in materia non spetti allo Stato ospitante, nonché le particolarità del rapporto di lavoro.
 
-c.
+<sup>3</sup> Per quanto attiene al personale estero ai sensi dell’articolo 2 lettera b, la presente ordinanza disciplina le modalità dell’impiego in Svizzera.
 
-regolamento (UE) n. 1052/20135 (regolamento EUROSUR).6
+<sup>4</sup> La collaborazione nel quadro di interventi internazionali di rimpatrio è retta dagli articoli 15*b*–15*e*<sup>quater</sup> dell’ordinanza dell’11 agosto 1999[^7] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.[^8]
 
-1bis Essa disciplina inoltre l’impiego di consulenti in materia di documenti.7
-
-RU 2009 4553
-1
-RS 631.0
-2
-RS 172.220.1
-3
-Regolamento (CE) n. 2007/2004 del Consiglio, del 26 ottobre 2004, che istituisce
-un’Agenzia europea per la gestione della cooperazione operativa alle frontiere esterne
-degli Stati membri dell’Unione europea, GU L 349 del 25.11.2004, pag. 1; modificato da
-ultimo dal regolamento (UE) n. 656/2014, GU L 189 del 27.6.2014, pag. 93.
-4
-Regolamento (CE) n. 863/2007 del Parlamento europeo e del Consiglio,
-dell’11 luglio 2007, che istituisce un meccanismo per la creazione di squadre di
-intervento rapido alle frontiere e modifica il regolamento (CE) n. 2007/2004 del Consiglio
-limitatamente a tale meccanismo e disciplina i compiti e le competenze degli agenti
-distaccati, versione della GU L 199 del 31.7.2007, pag. 30.
-5
-Regolamento (UE) n. 1052/2013 del Parlamento europeo e del Consiglio, del 22 ottobre
-2013, che istituisce il sistema europeo di sorveglianza delle frontiere (EUROSUR),
-versione della GU L 295 del 6.11.2013, pag. 11.
-6
-Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
-(RU 2015 2749).
-7
-Inrodotto dal n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2749).
-
-1
-
-631.062
-
-Ordinamento generale delle dogane
-
-2 Per quanto attiene al personale svizzero ai sensi dell’articolo 2 lettera a, la presente
-
-ordinanza disciplina le modalità dell’impiego, sempre che la competenza in materia
-non spetti allo Stato ospitante, nonché le particolarità del rapporto di lavoro.
-3 Per quanto attiene al personale estero ai sensi dell’articolo 2 lettera b, la presente
-ordinanza disciplina le modalità dell’impiego in Svizzera.
-
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
 
-personale svizzero: i collaboratori delle autorità di frontiera svizzere che,
-sotto la direzione del Corpo delle guardie di confine (Cgcf), partecipano unitamente al personale estero a impieghi in altri Stati Schengen volti a proteggere le frontiere esterne dello spazio Schengen o che operano in qualità di
-consulenti in materia di documenti in Stati Schengen o in Stati terzi;
+- a.[^9] *personale svizzero:* i collaboratori delle autorità di frontiera svizzere che, sotto la direzione dell’AFD, partecipano unitamente al personale estero a impieghi volti a proteggere le frontiere esterne dello spazio Schengen o che operano in qualità di consulenti in materia di documenti;
+- b. *personale estero*: i collaboratori delle autorità estere di protezione dei confini che partecipano in Svizzera, unitamente al personale svizzero, a impieghi alle frontiere esterne dello spazio Schengen;
+- c. *Stati Schengen*: gli Stati vincolati da uno degli accordi di associazione alla normativa di Schengen menzionati nell’allegato 1.
 
-b.
+###### Art. 3[^10] Competenze
 
-personale estero: i collaboratori delle autorità estere di protezione dei confini che partecipano in Svizzera, unitamente al personale svizzero, a impieghi alle frontiere esterne dello spazio Schengen;
+<sup>1</sup> L’AFD è competente per la collaborazione con l’Agenzia e l’attuazione delle decisioni del consiglio d’amministrazione e del direttore esecutivo. A questo scopo può concludere accordi con l’Agenzia.
 
-c.
+<sup>2</sup> Fa parte del consiglio d’amministrazione dell’Agenzia.
 
-Stati Schengen: gli Stati vincolati da uno degli accordi di associazione alla
-normativa di Schengen menzionati nell’allegato 1.
+<sup>3</sup> È il punto di contatto nazionale ai sensi dell’articolo 23 del regolamento (UE) 2016/1624[^11].
 
-Art. 3
+<sup>4</sup>
 
-Competenze
+In particolare è competente per:
 
-1 Il Cgcf è competente per la collaborazione con l’Agenzia europea per la gestione
+- a. la collaborazione con i funzionari di collegamento dell’Agenzia previsti dal regolamento (UE) 2016/1624;
+- b. il coordinamento in materia di valutazione della vulnerabilità prevista dal regolamento (UE) 2016/1624;
+- c. la collaborazione in materia di attrezzatura tecnica prevista dal regolamento (UE) 2016/1624, in particolare per quanto riguarda l’acquisto o il noleggio, il parco attrezzature tecniche e la riserva di attrezzatura di reazione rapida;
+- d. la collaborazione con il forum consultivo dell’Agenzia e il responsabile dei diritti fondamentali previsti dal regolamento (UE) 2016/1624;
+- e. il coordinamento della gestione delle denunce registrate dall’Agenzia nei confronti di personale svizzero, come previsto dal regolamento (UE) 2016/1624.
 
-della cooperazione operativa alle frontiere esterne degli Stati membri dell’Unione
-europea (FRONTEX) e per la collaborazione e lo scambio di informazioni sulla base
-del regolamento EUROSUR8. In particolare esso:9
-a.
+<sup>5</sup> Coinvolge le autorità federali e cantonali interessate nell’esecuzione dei propri incarichi.
 
-fa parte del consiglio d’amministrazione di FRONTEX;
+###### Art. 3a[^12] Impiego in Svizzera
 
-b.
+In caso di impiego di personale estero in Svizzera, l’AFD è competente per:
 
-è il referente nazionale ai sensi dell’articolo 8 septies del regolamento
-FRONTEX;
+- a. la presentazione all’Agenzia di domande di distaccamento di squadre della guardia di frontiera e costiera europea;
+- b. la partecipazione all’elaborazione dei piani operativi;
+- c. la condotta dell’impiego in collaborazione con l’Agenzia.
 
-c.
+###### Art. 3b[^13] Impiego all’estero
 
-è competente per l’attuazione delle decisioni del consiglio d’amministrazione e a questo scopo può concludere accordi con FRONTEX;
+In caso di impiego di personale svizzero all’estero deciso sulla base del regolamento (UE) 2016/1624[^14], l’AFD è competente per:
 
-d.10 è competente per l’istituzione e la gestione del centro nazionale di coordinamento ai sensi dell’articolo 5 del regolamento EUROSUR.
-2 In caso di impiego in Svizzera, il Cgcf è competente per:
+- a. la selezione del proprio personale e la durata del suo impiego;
+- b. la messa a disposizione di personale della riserva di reazione rapida secondo l’Allegato I del regolamento (UE) 2016/1624;
+- c. il rigetto, in una situazione eccezionale in Svizzera che incide in maniera sostanziale sull’adempimento dei compiti nazionali, delle richieste di messa a disposizione di agenti a complemento degli agenti della riserva di reazione rapida.
 
-a.
+###### Art. 3c[^15] Scambio di informazioni
 
-la presentazione a FRONTEX di domande di distaccamento di squadre di
-intervento in Svizzera nonché la partecipazione all’elaborazione del piano
-operativo;
+<sup>1</sup> L’AFD è competente per lo scambio di informazioni ai sensi dell’articolo 10 del regolamento (UE) 2016/1624[^16].
 
-b.
+<sup>2</sup> È autorizzata a trasmettere all’Agenzia unicamente i dati menzionati negli articoli 47 e 48 paragrafo 2 del regolamento (UE) 2016/1624 per i soli scopi previsti negli articoli 46 e 48 paragrafo 1 del regolamento (UE) 2016/1624.
 
-la direzione operativa del personale estero.
+<sup>3</sup> Previa intesa con la SEM, comunica all’Agenzia le informazioni relative agli interventi internazionali di rimpatrio.
 
-3 In caso di impiego all’estero, il Cgcf è competente per:
-8
-9
-10
+###### Art. 3d[^17] Collaborazione nel quadro di EUROSUR
 
-2
+L’AFD è competente per:
 
-Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. c.
-Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
-(RU 2015 2749).
-Inrodotta dal n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2749).
+- a. la collaborazione e lo scambio di informazioni sulla base del regolamento EUROSUR[^18];
+- b. l’istituzione e la gestione del centro nazionale di coordinamento ai sensi dell’articolo 5 del regolamento EUROSUR.
 
-Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen. O
+# Sezione 2: Impiego di personale svizzero all’estero
 
-631.062
+###### Art. 4 Personale d’impiego
 
-a.
+<sup>1</sup> L’AFD[^19] dispone di un pool di collaboratori specializzati, formato e perfezionato appositamente per impieghi all’estero.
 
-la selezione e la durata dell’impiego del proprio personale;
+<sup>2</sup> La partecipazione al pool di collaboratori è facoltativa. I presupposti per la formazione, il perfezionamento e l’uscita dal pool sono stabiliti dall’AFD.[^20]
 
-b.
+<sup>3</sup> Le regole d’impiego valide per ogni collaboratore del pool sono stabilite dall’AFD in un ordine d’impiego. Per gli impieghi nel quadro dell’Agenzia, l’ordine d’impiego si fonda su quello dell’Agenzia.[^21]
 
-il rigetto delle richieste secondo l’articolo 4 paragrafo 3 del regolamento
-RABIT.
+###### Art. 5 Responsabilità
 
-Sezione 2: Impiego di personale svizzero all’estero
-Art. 4
+<sup>1</sup> Lo Stato ospitante è responsabile dei danni provocati dal personale svizzero all’estero. Se i danni sono stati causati intenzionalmente o per negligenza grave, si applica la legge del 14 marzo 1958[^22] sulla responsabilità, qualora lo Stato ospitante esiga dalla Svizzera il risarcimento degli importi versati.
 
-Personale d’impiego
+<sup>2</sup> I membri del Corpo delle guardie di confine (Cgcf) che commettono un reato in occasione di un impiego all’estero sottostanno al diritto dello Stato ospitante. Se quest’ultimo rinuncia al perseguimento penale, si applica il Codice penale militare del 13 giugno 1927[^23].[^24]
 
-1 Il Cgcf dispone di un pool di collaboratori specializzati, formato e perfezionato
+###### Art. 6 Equipaggiamento e armamento
 
-appositamente per impieghi all’estero.
-2 La partecipazione al pool di collaboratori è facoltativa. I presupposti per la forma-
+<sup>1</sup> L’AFD stabilisce l’equipaggiamento del personale d’impiego e se ne assume i costi.
 
-zione, il perfezionamento e l’uscita dal pool sono stabiliti in un accordo aggiuntivo
-al contratto di lavoro esistente.
-3 Le regole d’impiego valide per ogni collaboratore del pool sono stabilite dal Cgcf
+<sup>2</sup> Il personale svizzero è autorizzato a portare con sé all’estero armi e equipaggiamento ai sensi dell’articolo 227 dell’ordinanza del 1° novembre 2006[^25] sulle dogane (OD). Sono fatte salve prescrizioni più severe dello Stato ospitante.
 
-in un ordine d’impiego. Quest’ultimo si fonda sull’ordine d’impiego di FRONTEX.
-Art. 5
+<sup>3</sup> L’impiego di armi all’estero è retto dal diritto dello Stato ospitante, a condizione che esso non preveda un impiego più ampio di quello previsto agli articoli 229–232 OD.
 
-Responsabilità
+###### Art. 7 Esportazione e reimportazione di armi, materiale e cani di servizio
 
-1 Lo
+<sup>1</sup> Il personale svizzero è autorizzato a esportare e reimportare le armi e il materiale di cui necessita all’estero nell’ambito di impieghi o a scopo di formazione. La tessera di servizio vale come documento di legittimazione.
 
-Stato ospitante è responsabile dei danni provocati dal personale svizzero
-all’estero. Se i danni sono stati causati intenzionalmente o per negligenza grave, si
-applica la legge del 14 marzo 195811 sulla responsabilità, qualora lo Stato ospitante
-esiga dalla Svizzera il risarcimento degli importi versati.
-2 I membri del Cgcf che commettono un reato in occasione di un impiego all’estero
+<sup>2</sup> All’esportazione e alla reimportazione di cani di servizio si applica per analogia l’ordinanza del 28 novembre 2014[^26] concernente l’importazione, il transito e l’esportazione di animali da compagnia.[^27]
 
-sottostanno al diritto dello Stato ospitante. Se quest’ultimo rinuncia al perseguimento penale, si applica il Codice penale militare del 13 giugno 192712.
-Art. 6
+###### Art. 8 Supporto logistico
 
-Equipaggiamento e armamento
+Su richiesta e se necessario e possibile, altre unità amministrative supportano gli impieghi del personale svizzero all’estero offrendo materiale e servizi logistici e di trasporto.
 
-1 Il Cgcf stabilisce l’equipaggiamento del personale d’impiego e se ne assume i
+# Sezione 3: Tempo di lavoro, vacanze e congedi del personale svizzero all’estero
 
-costi.
-2 Il personale svizzero è autorizzato a portare con sé all’estero armi e equipaggia-
+###### Art. 9 Tempo di lavoro, tempo d’impiego e giorni di libero[^28]
 
-mento ai sensi dell’articolo 227 dell’ordinanza del 1° novembre 200613 sulle dogane
-(OD). Sono fatte salve prescrizioni più severe dello Stato ospitante.
-3 L’impiego di armi all’estero è retto dal diritto dello Stato ospitante, a condizione
+<sup>1</sup> Il tempo di lavoro dipende dalle esigenze dell’impiego.
 
-che esso non preveda un impiego più ampio di quello previsto agli articoli 229–
-232 OD.
+<sup>2</sup> È considerato tempo d’impiego il tempo durante il quale i collaboratori non svolgono il regolare servizio dell’AFD. Ne fanno parte in particolare i giorni di briefing, i giorni necessari per preparare i bagagli, i giorni di libero supplementari ai sensi del capoverso 3, nonché il tempo compreso tra l’inizio e la fine dell’impiego, nel quale è incluso il tempo necessario per il viaggio*.*[^29]
 
-11
-12
-13
+<sup>2bis</sup> Il personale ha diritto al massimo a due giorni di libero per preparare i bagagli, sia all’inizio che al termine dell’impiego.[^30]
 
-RS 170.32
-RS 321.0
-RS 631.01
+<sup>3</sup> Ogni impiego della durata di quattro settimane dà diritto a un giorno di libero. In tal modo sono compensati i giorni festivi del luogo d’impiego. Per i giorni festivi riconosciuti in tutta la Svizzera che cadono in un giorno feriale sono accordati giorni di libero supplementari.
 
-3
+<sup>4</sup> I giorni di libero risultanti dal periodo d’impiego devono essere compensati e presi nel corso di tale periodo. I saldi dei giorni non compensati o non presi decadono alla fine dell’impiego e non vengono compensati con prestazioni in denaro o altre agevolazioni. In casi motivati l’AFD può autorizzare deroghe.[^31]
 
-631.062
-Art. 7
+<sup>5</sup> Terminato l’impiego, non sussiste il diritto di compensazione del tempo di lavoro o a indennità per lavoro aggiuntivo, lavoro straordinario o lavoro domenicale e notturno.
 
-Ordinamento generale delle dogane
+###### Art. 10 Viaggi di vacanza
 
-Esportazione e reimportazione di armi, materiale e cani di servizio
+<sup>1</sup> Il personale ha diritto a un viaggio di vacanza pagato ogni sei mesi di impiego. Il viaggio può essere effettuato al più presto dopo tre mesi completi d’impiego.
 
-1 Il personale svizzero è autorizzato a esportare e reimportare le armi e il materiale
+<sup>2</sup> Il diritto ai viaggi di vacanza si estingue con il sorgere di un nuovo diritto o con la conclusione dell’impiego.
 
-di cui necessita all’estero nell’ambito di impieghi o a scopo di formazione. La tessera di servizio vale come documento di legittimazione.
-2 All’esportazione e alla reimportazione di cani di servizio si applica per analogia
+<sup>3</sup> L’AFD[^32] si assume i costi del viaggio di vacanza, corrispondenti però al massimo al prezzo più conveniente di un viaggio diretto in classe economica fra il luogo d’impiego e la Svizzera o il luogo di residenza all’estero. È fatto salvo l’articolo 13 capoverso 2.
 
-l’ordinanza del 28 novembre 201414 concernente l’importazione, il transito e
-l’esportazione di animali da compagnia.15
-Art. 8
+###### Art. 11 Congedo e viaggi di congedo
 
-Supporto logistico
+<sup>1</sup> ...[^33]
 
-Su richiesta e se necessario e possibile, altre unità amministrative supportano gli
-impieghi del personale svizzero all’estero offrendo materiale e servizi logistici e di
-trasporto.
+<sup>2</sup> In caso di matrimonio, nascita e decesso nonché in caso di malattia e infortunio ai sensi dell’articolo 40 capoverso 3 dell’ordinanza del DFF del 6 dicembre 2001[^34] concernente l’ordinanza sul personale federale (O-OPers), il congedo può essere prolungato per la durata del viaggio, tuttavia al massimo di quattro giorni.
 
-Sezione 3:
-Tempo di lavoro, vacanze e congedi del personale svizzero all’estero
-Art. 9
+<sup>3</sup> L’AFD può assumersi i costi di viaggio nei casi di cui all’articolo 40 capoverso 3 lettere a–e nonché g O-OPers. L’articolo 10 capoverso 3 si applica per analogia.
 
-Tempo di lavoro e giorni di libero
+# Sezione 4: Altre prestazioni del datore di lavoro al personale svizzero all’estero
 
-1 Il tempo di lavoro dipende dalle esigenze dell’impiego.
-2 È considerato tempo d’impiego il tempo durante il quale i collaboratori non svol-
+###### Art. 12 Documenti di viaggio e di legittimazione
 
-gono il regolare servizio del Cgcf. Ne fanno parte in particolare i giorni di briefing, i
-giorni necessari per preparare i bagagli, i giorni di libero supplementari ai sensi del
-capoverso 3, nonché il tempo compreso tra l’inizio e la fine dell’impiego, nel quale è
-incluso il tempo necessario per il viaggio.
-3 Ogni impiego della durata di quattro settimane dà diritto a un giorno di libero. In
+L’AFD procura, in collaborazione con il Dipartimento federale degli affari esteri (DFAE), i documenti di viaggio e di legittimazione necessari.
 
-tal modo sono compensati i giorni festivi del luogo d’impiego. Per i giorni festivi
-riconosciuti in tutta la Svizzera che cadono in un giorno feriale sono accordati giorni
-di libero supplementari.
-4 I giorni di libero risultanti dal periodo d’impiego devono essere compensati e presi
+###### Art. 13 Spese di viaggio
 
-nel corso di tale periodo. I saldi dei giorni non compensati o non presi decadono alla
-fine dell’impiego e non vengono compensati con prestazioni in denaro o altre agevolazioni. In casi motivati, la Direzione generale delle dogane (DGD) può autorizzare
-eccezioni.
-5 Terminato l’impiego, non sussiste il diritto di compensazione del tempo di lavoro o
+<sup>1</sup> L’AFD si assume i costi del viaggio diretto di andata e ritorno. Tali costi sono calcolati in conformità agli articoli 45, 46 e 47 capoverso 1 O-OPers[^35].
 
-a indennità per lavoro aggiuntivo, lavoro straordinario o lavoro domenicale e notturno.
+<sup>2</sup> Le spese di viaggio non sono rimborsate quando è data la possibilità di viaggiare gratuitamente.
 
-14
-15
+<sup>3</sup> L’impiego di veicoli a motore privati è consentito soltanto previa autorizzazione dell’AFD.[^36]
 
-4
+###### Art. 14 Spese per il trasporto degli effetti personali
 
-RS 916.443.14
-Nuovo testo giusta il n. II 2 dell’all. 6 all’O del 28 nov. 2014 concernente
-l’importazione, il transito e l’esportazione di animali da compagnia, in vigore
-dal 29 dic. 2014 (RU 2014 4521).
+<sup>1</sup> A seconda della durata dell’impiego e delle condizioni vigenti sul posto, gli effetti personali possono essere trasportati come bagaglio accompagnato o in eccedenza oppure come merce.
 
-Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen. O
+<sup>2</sup> L’AFD organizza il trasporto degli effetti personali e se ne assume i costi effettivi.
 
-Art. 10
+<sup>3</sup> Le modalità e l’entità del trasporto sono determinate in base all’allegato 2.
 
-631.062
+<sup>4</sup> I bagagli immediatamente necessari sul luogo d’impiego possono essere trasportati come bagaglio in eccedenza fino a un massimo di 50 kg.
 
-Viaggi di vacanza
+###### Art. 15 Indennità d’impiego
 
-1 Il personale ha diritto a un viaggio di vacanza pagato ogni sei mesi di impiego. Il
+<sup>1</sup> Per ogni impiego è corrisposta un’indennità d’impiego di 60 franchi al giorno. Essa costituisce un indennizzo per le particolari condizioni d’impiego, come disponibilità permanente, privazioni ed elevati rischi nonché una compensazione materiale per i costi supplementari direttamente connessi con l’impiego.
 
-viaggio può essere effettuato al più presto dopo tre mesi completi d’impiego.
-2 Il diritto ai viaggi di vacanza si estingue con il sorgere di un nuovo diritto o con la
+<sup>2</sup> Con l’indennità d’impiego si considerano compensati i diritti derivanti, nell’ambito del regolare servizio dell’AFD, dal lavoro domenicale, notturno, a squadre e dal servizio di picchetto.
 
-conclusione dell’impiego.
-3 La DGD si assume i costi del viaggio di vacanza, corrispondenti però al massimo al
+<sup>3</sup> Il diritto all’indennità d’impiego sussiste per l’intera durata dell’impiego.
 
-prezzo più conveniente di un viaggio diretto in classe economica fra il luogo d’impiego
-e la Svizzera o il luogo di residenza all’estero. È fatto salvo l’articolo 13 capoverso 2.
-Art. 11
+###### Art. 16 Spese per pasti e pernottamenti
 
-Congedo e viaggi di congedo
+<sup>1</sup> Il rimborso dei pasti e dei pernottamenti si fonda, per analogia, sui rimborsi fissati all’articolo 67 dell’ordinanza del DFAE del 20 settembre 2002[^37] concernente l’ordinanza sul personale federale.
 
-1 Il personale ha diritto al massimo a due giorni di congedo pagati per preparare e
+<sup>2</sup> L’AFD può versare un’indennità giornaliera per i pasti corrispondente ai costi abituali locali. L’indennità può essere ridotta dopo 60 giorni d’impiego.
 
-disfare i bagagli, sia all’inizio che al termine dell’impiego.
-2 In caso di matrimonio, nascita e decesso nonché in caso di malattia e infortunio ai
+<sup>3</sup> L’AFD può rimborsare le spese effettive di un alloggio appropriato e usuale per il luogo. Le spese d’alloggio in albergo sono pagate al massimo per i primi 60 giorni d’impiego. È possibile derogare a questo termine per motivi di sicurezza o se le circostanze lo richiedono.
 
-sensi dell’articolo 40 capoverso 3 dell’ordinanza del DFF del 6 dicembre 200116
-concernente l’ordinanza sul personale federale (O-OPers), il congedo può essere
-prolungato per la durata del viaggio, tuttavia al massimo di quattro giorni.
-3 La DGD può assumersi i costi di viaggio nei casi di cui all’articolo 40 capoverso 3
+###### Art. 17 Limitazione di indennità e compensazioni orarie
 
-lettere a–e nonché g O-OPers. L’articolo 10 capoverso 3 si applica per analogia.
+<sup>1</sup> Per la durata dell’impiego non si ha diritto a indennità né a compensazioni orarie per il lavoro domenicale, notturno, a squadre e per il servizio di picchetto.
 
-Sezione 4:
-Altre prestazioni del datore di lavoro al personale svizzero all’estero
-Art. 12
+<sup>2</sup> La limitazione non si applica all’indennità di residenza ai sensi dell’articolo 43 dell’ordinanza del 3 luglio 2001[^38] sul personale federale (OPers), all’indennità in funzione del mercato del lavoro ai sensi dell’articolo 50 OPers e all’indennità di funzione ai sensi dell’articolo 46 OPers.
 
-Documenti di viaggio e di legittimazione
+###### Art. 18 Assicurazione
 
-La DGD procura, in collaborazione con il Dipartimento federale degli affari esteri
-(DFAE), i documenti di viaggio e di legittimazione necessari.
-Art. 13
+D’intesa con l’Amministrazione federale delle finanze, l’AFD stabilisce eventuali prestazioni adeguate della Confederazione per i rischi legati al salvataggio, al rimpatrio, alle spese di cura, all’invalidità e al decesso che eccedono le prestazioni dell’Istituto nazionale svizzero di assicurazione contro gli infortuni nonché delle assicurazioni malattia del personale.
 
-Spese di viaggio
+###### Art. 19 Infortuni professionali e malattie professionali
 
-1 La DGD si assume i costi del viaggio diretto di andata e ritorno. Tali costi sono
+<sup>1</sup> Sono considerati infortuni professionali del personale svizzero impiegato all’estero in particolare gli infortuni in seguito a un atto di violenza rivolto contro di essi a causa della loro funzione nonché in seguito ad azioni di guerra, rivoluzioni o tumulti.
 
-calcolati in conformità agli articoli 45, 46 e 47 capoverso 1 O-OPers17.
-2 Le spese di viaggio non sono rimborsate quando è data la possibilità di viaggiare
+<sup>2</sup> Per il personale svizzero impiegato all’estero sono considerate malattie professionali equiparabili a un infortunio professionale in particolare le malattie dovute alle condizioni igieniche e particolari nel luogo d’impiego.
 
-gratuitamente.
-3 È vietato l’impiego di veicoli a motore privati.
+###### Art. 20 Tutela della salute
 
-16
-17
+L’AFD adotta le misure necessarie a salvaguardare e migliorare la tutela della salute dei membri del pool di collaboratori e ad assicurarne la salute fisica e psichica.
 
-RS 172.220.111.31
-RS 172.220.111.31
+###### Art. 21 Assistenza nell’ambito di procedimenti
 
-5
+In casi eccezionali l’AFD può offrire assistenza giuridica e finanziaria al personale svizzero implicato in un procedimento civile o penale nell’esercizio delle sue funzioni all’estero. Essa assiste il personale interessato, segnatamente nella ricerca di un patrocinatore legale all’estero.
 
-631.062
-Art. 14
+# Sezione 5: Personale estero in Svizzera
 
-Ordinamento generale delle dogane
+###### Art. 22 Subordinazione e competenze
 
-Spese per il trasporto degli effetti personali
+<sup>1</sup> Durante l’impiego in Svizzera il personale estero è subordinato alle autorità svizzere competenti.[^39]
 
-1 A seconda della durata dell’impiego e delle condizioni vigenti sul posto, gli effetti
+<sup>2</sup> L’AFD concorda i mezzi e le modalità dell’impiego con l’Agenzia e gli altri Stati Schengen.[^40]
 
-personali possono essere trasportati come bagaglio accompagnato o in eccedenza
-oppure come merce.
-2 La DGD organizza il trasporto degli effetti personali e se ne assume i costi effet-
+<sup>3</sup> Il personale estero è autorizzato a esercitare attività sovrane soltanto sotto la direzione del personale svizzero.
 
-tivi.
-3 Le modalità e l’entità del trasporto sono determinate in base all’allegato 2.
-4 I bagagli immediatamente necessari sul luogo d’impiego possono essere trasportati
+<sup>4</sup> Le competenze possono essere revocate in casi motivati*.*
 
-come bagaglio in eccedenza fino a un massimo di 50 kg.
-Art. 15
+<sup>5</sup> In caso d’impiego, il personale estero porta un segno distintivo e indossa la propria uniforme nazionale. L’AFD può ordinare eccezioni.
 
-Indennità d’impiego
+###### Art. 23 Rapporto di lavoro e norme disciplinari
 
-1 Per ogni impiego è corrisposta un’indennità d’impiego di 60 franchi al giorno. Essa
+Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale estero soggiace alle disposizioni dello Stato d’origine.
 
-costituisce un indennizzo per le particolari condizioni d’impiego, come disponibilità
-permanente, privazioni ed elevati rischi nonché una compensazione materiale per i
-costi supplementari direttamente connessi con l’impiego.
-2 Con l’indennità d’impiego si considerano compensati i diritti derivanti, nell’ambito
+###### Art. 24 Equipaggiamento e armamento
 
-del regolare servizio del Cgcf, dal lavoro domenicale, notturno, a squadre e dal
-servizio di picchetto.
-3 Il diritto all’indennità d’impiego sussiste per l’intera durata dell’impiego.
+<sup>1</sup> Il personale estero può portare con sé armi ed equipaggiamento ai sensi dell’articolo 227 OD[^41].
 
-Art. 16
+<sup>2</sup> L’impiego di armi e di mezzi coattivi è retto dagli articoli 229–232 OD. L’AFD può ordinare restrizioni in singoli casi.
 
-Spese per pasti e pernottamenti
+###### Art. 25 Sistemi d’informazione e protezione dei dati
 
-1 Il rimborso dei pasti e dei pernottamenti si fonda, per analogia, sui rimborsi fissati
+<sup>1</sup> Il personale estero dispone degli stessi diritti d’accesso ai sistemi d’informazione dell’Amministrazione delle dogane di cui godono i collaboratori dell’AFD.
 
-all’articolo 67 dell’ordinanza del DFAE del 20 settembre 200218 concernente
-l’ordinanza sul personale federale.
-2 La DGD può versare un’indennità giornaliera per i pasti corrispondente ai costi
+<sup>2</sup> È applicabile l’ordinanza del 23 agosto 2017[^42] sul trattamento dei dati nell’AFD; l’accesso ai sistemi d’informazione può avvenire soltanto sotto la direzione del personale svizzero.[^43]
 
-abituali locali. L’indennità può essere ridotta dopo 60 giorni d’impiego.
-3 La DGD può rimborsare le spese effettive di un alloggio appropriato e usuale per il
+<sup>3</sup> L’AFD può limitare i diritti d’accesso in singoli casi.
 
-luogo. Le spese d’alloggio in albergo sono pagate al massimo per i primi 60 giorni
-d’impiego. È possibile derogare a questo termine per motivi di sicurezza o se le
-circostanze lo richiedono.
-Art. 17
+###### Art. 26 Importazione, esportazione e transito di armi, materiale e cani <br>di servizio
 
-Limitazione di indennità e compensazioni orarie
+<sup>1</sup> Il personale estero non necessita di un permesso d’importazione, d’esportazione o di transito per le armi e il materiale che porta con sé in Svizzera nell’ambito di impieghi o a scopo di formazione. La tessera di servizio vale come documento di legittimazione per l’importazione, l’esportazione e il transito di armi e materiale.
 
-1 Per la durata dell’impiego non si ha diritto a indennità né a compensazioni orarie
+<sup>2</sup> L’ordinanza del 28 novembre 2014[^44] concernente l’importazione, il transito e l’esportazione di animali da compagnia si applica per analogia all’importazione, al transito e all’esportazione di cani di servizio.[^45]
 
-per il lavoro domenicale, notturno, a squadre e per il servizio di picchetto.
-2 La limitazione non si applica all’indennità di residenza ai sensi dell’articolo 43
+###### Art. 27 Responsabilità
 
-dell’ordinanza del 3 luglio 200119 sul personale federale (OPers), all’indennità in
-funzione del mercato del lavoro ai sensi dell’articolo 50 OPers e all’indennità di
-funzione ai sensi dell’articolo 46 OPers.
-18
-19
+<sup>1</sup> La legge del 14 marzo 1958[^46] sulla responsabilità è applicabile ai danni causati dal personale estero in Svizzera.
 
-6
+<sup>2</sup> Il Codice penale militare del 13 giugno 1927[^47] è applicabile per analogia al personale estero che commette un reato durante l’impiego in Svizzera e sotto la direzione del Cgcf.
 
-RS 172.220.111.343.3
-RS 172.220.111.3
+# Sezione 6: Entrata in vigore
 
-Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen. O
+###### Art. 28
 
-Art. 18
-
-631.062
-
-Assicurazione
-
-D’intesa con l’Amministrazione federale delle finanze, la DGD stabilisce eventuali
-prestazioni adeguate della Confederazione per i rischi legati al salvataggio, al rimpatrio, alle spese di cura, all’invalidità e al decesso che eccedono le prestazioni
-dell’Istituto nazionale svizzero di assicurazione contro gli infortuni nonché delle
-assicurazioni malattia del personale.
-Art. 19
-
-Infortuni professionali e malattie professionali
-
-1 Sono considerati infortuni professionali del personale svizzero impiegato all’estero
-
-in particolare gli infortuni in seguito a un atto di violenza rivolto contro di essi a
-causa della loro funzione nonché in seguito ad azioni di guerra, rivoluzioni o tumulti.
-2 Per il personale svizzero impiegato all’estero sono considerate malattie professionali equiparabili a un infortunio professionale in particolare le malattie dovute alle
-condizioni igieniche e particolari nel luogo d’impiego.
-
-Art. 20
-
-Tutela della salute
-
-La DGD adotta le misure necessarie a salvaguardare e migliorare la tutela della
-salute dei membri del pool di collaboratori e ad assicurarne la salute fisica e psichica.
-Art. 21
-
-Assistenza nell’ambito di procedimenti
-
-In casi eccezionali la DGD può offrire assistenza giuridica e finanziaria al personale
-svizzero implicato in un procedimento civile o penale nell’esercizio delle sue funzioni all’estero. Essa assiste il personale interessato, segnatamente nella ricerca di un
-patrocinatore legale all’estero.
-
-Sezione 5: Personale estero in Svizzera
-Art. 22
-
-Subordinazione e competenze
-
-1 Durante l’impiego in Svizzera il personale estero è subordinato al Cgcf.
-2 Il Cgcf concorda i mezzi e le modalità dell’impiego con FRONTEX e gli altri Stati
-
-Schengen.
-3 Il personale estero è autorizzato a esercitare attività sovrane soltanto sotto la dire-
-
-zione del personale svizzero.
-4 Le competenze possono essere revocate in casi motivati.
-5 In caso d’impiego, il personale estero porta un segno distintivo e indossa la propria
-
-uniforme nazionale. Il Cgcf può ordinare eccezioni.
-
-7
-
-631.062
-Art. 23
-
-Ordinamento generale delle dogane
-
-Rapporto di lavoro e norme disciplinari
-
-Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale estero
-soggiace alle disposizioni dello Stato d’origine.
-Art. 24
-
-Equipaggiamento e armamento
-
-1 Il
-
-personale estero può portare con sé armi ed equipaggiamento ai sensi
-dell’articolo 227 OD20.
-
-2 L’impiego di armi e di mezzi coattivi è retto dagli articoli 229–232 OD. Il Cgcf
-
-può ordinare restrizioni in singoli casi.
-Art. 25
-
-Sistemi d’informazione e protezione dei dati
-
-1 Il personale estero dispone degli stessi diritti d’accesso ai sistemi d’informazione
-
-dell’Amministrazione delle dogane di cui godono i collaboratori del Cgcf.
-2 È applicabile l’ordinanza del 4 aprile 200721 sul trattamento dei dati personali
-
-nell’Amministrazione federale delle dogane; tuttavia, l’accesso ai sistemi d’informazione può avvenire soltanto sotto la direzione del personale svizzero.
-3 Il Cgcf può limitare i diritti d’accesso in singoli casi.
-
-Art. 26
-
-Importazione, esportazione e transito di armi, materiale e cani
-di servizio
-
-1 Il personale estero non necessita di un permesso d’importazione, d’esportazione o
-
-di transito per le armi e il materiale che porta con sé in Svizzera nell’ambito di
-impieghi o a scopo di formazione. La tessera di servizio vale come documento di
-legittimazione per l’importazione, l’esportazione e il transito di armi e materiale.
-2 L’ordinanza del 18 aprile 200722 concernente l’importazione di animali da compa-
-
-gnia si applica per analogia all’importazione, all’esportazione e al transito di cani di
-servizio.
-Art. 27
-
-Responsabilità
-
-1 La legge del 14 marzo 195823 sulla responsabilità è applicabile ai danni causati dal
-
-personale estero in Svizzera.
-2 Il Codice penale militare del 13 giugno 192724 è applicabile per analogia al perso-
-
-nale estero che commette un reato durante l’impiego in Svizzera e sotto la direzione
-del Cgcf.
-
-20
-21
-22
-
-23
-24
-
-8
-
-RS 631.01
-RS 631.061
-[RU 2007 2769, 2008 4191, 2012 2865, 2013 3111 all. n. II 3. RU 2014 4521 all. 6 n. I].
-Vedi ora l’O del 28 nov. 2014 concernente l’importazione, il transito e l’esportazione di
-animali da compagnia (RS 916.443.14).
-RS 170.32
-RS 321.0
-
-Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen. O
-
-631.062
-
-Sezione 6: Entrata in vigore
-Art. 28
 La presente ordinanza entra in vigore il 1° ottobre 2009.
 
-9
+Allegato 1
 
-631.062
-
-Ordinamento generale delle dogane
-
-Allegato 125
 (art. 2 lett. c)
 
-Accordi di associazione alla normativa di Schengen
+# Accordi di associazione alla normativa di Schengen
+
 Gli accordi di associazione alla normativa di Schengen sono:
 
-25
-26
-27
-28
-29
-30
-31
-
-10
-
-a.
-
-l’Accordo del 26 ottobre 200426 tra la Confederazione Svizzera, l’Unione
-europea e la Comunità europea, riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-
-b.
-
-l’Accordo del 26 ottobre 200427 sotto forma di scambio di lettere tra il
-Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
-comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
-esecutivi;
-
-c.
-
-la Convenzione del 22 settembre 201128 tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la
-Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei
-comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
-esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo
-dell’acquis di Schengen;
-
-d.
-
-l’Accordo del 17 dicembre 200429 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-
-e.
-
-l’Accordo del 28 aprile 200530 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
-dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
-che istituisce la Comunità europea;
-
-f.
-
-il Protocollo del 28 febbraio 200831 tra la Confederazione Svizzera, l’Unione
-europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
-del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
-l’Unione europea e la Comunità europea riguardante l’associazione della
-Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
-dell’acquis di Schengen.
-
-Nuovo testo giusta il n. II dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
-(RU 2015 2749).
-RS 0.362.31
-RS 0.362.1
-RS 0.362.11
-RS 0.362.32
-RS 0.362.33
-RS 0.362.311
-
-Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen. O
-
-631.062
+- a. l’Accordo del 26 ottobre 2004[^48] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. l’Accordo del 26 ottobre 2004[^49] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. la Convenzione del 22 settembre 2011[^50] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. l’Accordo del 17 dicembre 2004[^51] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. l’Accordo del 28 aprile 2005[^52] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. il Protocollo del 28 febbraio 2008[^53] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 2
+
 (art. 14 cpv. 3)
 
-Trasporto di effetti personali
-Paese d’origine – Paese ospitante
-Durata
-dell’impiego
+# Trasporto di effetti personali
 
-fino a tre mesi inclusi
+## Paese d’origine – Paese ospitante
 
-da tre mesi a un anno
-incluso
+| Durata dell’impiego | fino a tre mesi inclusi | da tre mesi a un anno incluso | da uno a due anni<br>inclusi | più di due anni |
+|---|---|---|---|---|
+| o | 25 kg di merce trasportata per via aerea | 100 kg di merce trasportata per via aerea | 250 kg di merce trasportata per via aerea | 500 kg di merce trasportata per via aerea |
+| oppure | – | – | 500 kg di merce trasportata per via marittima/terrestre + 50 kg per via aerea | 1000 kg di merce trasportata per via marittima/terrestre + 50 kg per via aerea |
 
-o
+## Paese ospitante – Paese d’origine o Paese ospitante – Paese ospitante
 
-25 kg di merce
-100 kg di merce
-250 kg di merce
-500 kg di merce
-trasportata per via trasportata per via trasportata per via trasportata per via
-aerea
-aerea
-aerea
-aerea
+| Durata dell’impiego | fino a tre mesi inclusi | da tre mesi a un anno incluso | da uno a due anni<br>inclusi | più di due anni |
+|---|---|---|---|---|
+| o | 30 kg di merce trasportata per via aerea | 120 kg di merce trasportata per via aerea | 300 kg di merce trasportata per via aerea | 600 kg di merce trasportata per via aerea |
+| oppure | – | – | 500 kg di merce trasportata per via marittima/terrestre + 50 kg per via aerea | 1000 kg di merce trasportata per via marittima/terrestre + 50 kg per via |
 
-oppure
-
-–
-
-–
-
-da uno a due anni
-inclusi
-
-500 kg di merce
-trasportata per via
-marittima/terrestre
-+ 50 kg per via
-aerea
-
-più di due anni
-
-1000 kg di merce
-trasportata per via
-marittima/terrestre
-+ 50 kg per via
-aerea
-
-Paese ospitante – Paese d’origine o Paese ospitante – Paese ospitante
-Durata
-dell’impiego
-
-fino a tre mesi inclusi
-
-da tre mesi a un anno
-incluso
-
-o
-
-30 kg di merce
-120 kg di merce
-300 kg di merce
-600 kg di merce
-trasportata per via trasportata per via trasportata per via trasportata per via
-aerea
-aerea
-aerea
-aerea
-
-oppure
-
-–
-
-–
-
-da uno a due anni
-inclusi
-
-500 kg di merce
-trasportata per via
-marittima/terrestre
-+ 50 kg per via
-aerea
-
-più di due anni
-
-1000 kg di merce
-trasportata per via
-marittima/terrestre
-+ 50 kg per via
-
-11
-
-631.062
-
-12
-
-Ordinamento generale delle dogane
+[^1]: RS 631.0
+[^2]: RS 172.220.1
+[^3]: Regolamento (UE) 2016/1624 del Parlamento europeo e del Consiglio, del 14 sett. 2016, relativo alla guardia di frontiera e costiera europea che modifica il regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 863/2007 del Parlamento europeo e del Consiglio, il regolamento (CE) n. 2007/2004 del Consiglio e la decisione 2005/267/CE del Consiglio, versione della GU L 251 del 16.9.2016, pag. 1.
+[^4]: Regolamento (UE) 1052/2013 del Parlamento europeo e del Consiglio, del 22 ott. 2013, che istituisce il sistema europeo di sorveglianza delle frontiere (EUROSUR), versione della GU L 295 del 6.11.2013, pag. 11.
+[^5]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^6]: Introdotto dal n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2749).
+[^7]: RS 142.281
+[^8]: Introdotto dall’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^9]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^10]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^11]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
+[^12]: Introdotto dall’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^13]: Introdotto dall’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^14]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
+[^15]: Introdotto dall’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^16]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett a.
+[^17]: Introdotto dall’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^18]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+[^19]: Nuova espressione giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119). Di detta mod. è tenuto conto nelle disp. menzionate nella RU.
+[^20]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^21]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^22]: RS 170.32
+[^23]: RS 321.0
+[^24]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^25]: RS 631.01
+[^26]: RS 916.443.14
+[^27]: Nuovo testo giusta il n. II 2 dell’all. 6 all’O del 28 nov. 2014 concernente l’importazione, il transito e l’esportazione di animali da compagnia, in vigore dal 29 dic. 2014 (RU 2014 4521).
+[^28]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^29]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^30]: Introdotto dall’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^31]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^32]: Nuova espressione giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119). Di detta mod. è tenuto conto nelle disp. menzionate nella RU.
+[^33]: Abrogato dall’all. all’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3119).
+[^34]: RS 172.220.111.31
+[^35]: RS 172.220.111.31
+[^36]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^37]: RS 172.220.111.343.3
+[^38]: RS 172.220.111.3
+[^39]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^40]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^41]: RS 631.01
+[^42]: RS 631.061
+[^43]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^44]: RS 916.443.14.
+[^45]: Nuovo testo giusta l’all. all’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^46]: RS 170.32
+[^47]: RS 321.0
+[^48]: RS 0.362.31
+[^49]: RS 0.362.1
+[^50]: RS 0.362.11
+[^51]: RS 0.362.32
+[^52]: RS 0.362.33
+[^53]: RS 0.362.311
