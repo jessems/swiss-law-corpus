@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Constitution de la République et canton de Genève, du 14 octobre 2012 (Cst.-GE)"
 short: "Cst-GE"
 lang: "fr"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20171205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20171205-fr-pdf-a.pdf"
+version: "2018-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20180917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20180917-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de la République et canton de Genève
 131.234
 
 (Cst-GE)
-du 14 octobre 2012 (Etat le 5 décembre 2017)1
+du 14 octobre 2012 (Etat le 17 septembre 2018)1
 
 Préambule
 Le peuple de Genève,
@@ -26,7 +26,8 @@ convaincu de la richesse que constituent les apports successifs et la diversité
 membres,
 résolu à renouveler son contrat social afin de préserver la justice et la paix, et à
 assurer le bien-être des générations actuelles et futures,
-attaché à l’ouverture de Genève au monde, à sa vocation humanitaire et aux principes de la Déclaration universelle des droits de l’homme,
+attaché à l’ouverture de Genève au monde, à sa vocation humanitaire et aux
+principes de la Déclaration universelle des droits de l’homme,
 déterminé à renforcer une république fondée sur les décisions de la majorité et le
 respect des minorités,
 dans le respect du droit fédéral et international,
@@ -104,12 +105,11 @@ Art. 7
 
 Armoiries et devise
 
-1 Les armoiries de la République et canton de Genève représentent la réunion de
+1 Les armoiries de la République et canton de Genève représen-
 
-l’aigle noire à tête couronnée sur fond jaune et de la clé d’or sur fond rouge. Le
-cimier représente un soleil apparaissant sur le bord supérieur et portant le trigramme
-IHS en lettres grecques.
-
+tent la réunion de l’aigle noire à tête couronnée sur fond jaune et de
+la clé d’or sur fond rouge. Le cimier représente un soleil apparaissant
+sur le bord supérieur et portant le trigramme IHS en lettres grecques.
 2 La devise est «Post tenebras lux».
 
 Art. 8
@@ -119,20 +119,20 @@ Buts
 La République et canton de Genève garantit les droits fondamentaux et s’engage en
 faveur de la prospérité commune, de la cohésion et de la paix sociales, de la sécurité
 et de la préservation des ressources naturelles.
-
-2
-
-République et canton de Genève. Constitution
-
 Art. 9
-
-131.234
 
 Principes de l’activité publique
 
 1 L’Etat agit au service de la collectivité, en complément de l’initiative privée et de
 
 la responsabilité individuelle.
+
+2
+
+République et canton de Genève. Constitution
+
+131.234
+
 2 L’activité publique se fonde sur le droit et répond à un intérêt public. Elle est
 
 proportionnée au but visé.
@@ -163,10 +163,9 @@ Responsabilité
 1 L’Etat répond des dommages causés sans droit par ses agents dans l’exercice de
 
 leurs fonctions.
-2 La
+2 La loi fixe les conditions auxquelles l’Etat répond des dommages causés de ma-
 
-loi fixe les conditions auxquelles l’Etat répond des dommages causés de
-manière licite par ses agents dans l’exercice de leurs fonctions.
+nière licite par ses agents dans l’exercice de leurs fonctions.
 Art. 13
 
 Responsabilité individuelle
@@ -192,19 +191,18 @@ Art. 15
 Egalité
 
 1 Toutes les personnes sont égales en droit.
-
-3
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 2 Nul ne doit subir de discrimination du fait notamment de son origine, de sa situa-
 
 tion sociale, de son orientation sexuelle, de ses convictions ou d’une déficience.
 3 La femme et l’homme sont égaux en droit. La loi pourvoit à l’égalité de droit et de
 
 fait en particulier dans les domaines de la famille, de la formation et du travail.
+3
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
 4 La femme et l’homme ont droit à un salaire égal pour un travail de valeur égale.
 
 Art. 16
@@ -261,20 +259,20 @@ sa correspondance et de ses communications.
 2 Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la
 
 concernent.
-
-4
-
-République et canton de Genève. Constitution
-
 Art. 22
-
-131.234
 
 Mariage, famille et autres formes de vie
 
 Toute personne a le droit de se marier, de conclure un partenariat enregistré, de
 fonder une famille ou de choisir une autre forme de vie, seule ou en commun.
+
+4
+
+République et canton de Genève. Constitution
+
 Art. 23
+
+131.234
 
 Droits de l’enfant
 
@@ -328,16 +326,18 @@ Liberté des médias
 1 La liberté des médias et le secret des sources sont garantis.
 2 La censure est interdite.
 
-5
-
-131.234
 Art. 28
-
-Garantie et publication des constitutions cantonales
 
 Droit à l’information
 
 1 Le droit à l’information est garanti.
+
+5
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
 2 Toute personne a le droit de prendre connaissance des informations et d’accéder
 
 aux documents officiels, à moins qu’un intérêt prépondérant ne s’y oppose.
@@ -365,10 +365,9 @@ Art. 32
 Liberté de réunion et de manifestation
 
 1 La liberté de réunion et de manifestation est garantie.
-2 La
+2 La loi peut soumettre à autorisation les réunions et les manifestations sur le do-
 
-loi peut soumettre à autorisation les réunions et les manifestations sur le
-domaine public.
+maine public.
 Art. 33
 
 Droit de pétition
@@ -395,18 +394,18 @@ Liberté économique
 2 Elle comprend notamment le libre choix de la profession et de l’emploi, le libre
 
 accès à une activité économique privée et son libre exercice.
+Art. 36
+
+Liberté syndicale
+
+1 La liberté syndicale est garantie.
 
 6
 
 République et canton de Genève. Constitution
 
-Art. 36
-
 131.234
 
-Liberté syndicale
-
-1 La liberté syndicale est garantie.
 2 Nul ne doit subir de préjudice du fait de son appartenance ou de son activité syndi-
 
 cale.
@@ -467,16 +466,16 @@ réaliser les droits fondamentaux.
 3 Dans la mesure où ils s’y prêtent, les droits fondamentaux s’appliquent aux rap-
 
 ports entre particuliers.
-7
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 4 L’Etat dispense une éducation au respect de la dignité humaine et des droits fon-
 
 damentaux.
+
+7
+
+131.234
 Art. 42
+
+Garantie et publication des constitutions cantonales
 
 Evaluation
 
@@ -506,11 +505,9 @@ Art. 44
 Garantie
 
 1 Les droits politiques sont garantis.
-2 La
+2 La garantie des droits politiques protège la libre formation de l’opinion des ci-
 
-garantie des droits politiques protège la libre formation de l’opinion des
-citoyennes et des citoyens et l’expression fidèle et sûre de leur volonté.
-
+toyennes et des citoyens et l’expression fidèle et sûre de leur volonté.
 3 La loi veille à l’intégrité, à la sécurité et au secret du vote.
 
 Art. 45
@@ -541,10 +538,6 @@ b)
 le refus d’une initiative sans contreprojet ou l’adoption d’un contreprojet
 pour autant que l’initiative ne soit pas retirée;
 
-République et canton de Genève. Constitution
-
-131.234
-
 c)
 
 l’écoulement du délai imparti par la constitution pour le traitement d’une initiative;
@@ -554,7 +547,11 @@ d)
 la constatation par le Conseil d’Etat de l’aboutissement d’une demande de
 référendum.
 
+République et canton de Genève. Constitution
+
 Art. 47
+
+131.234
 
 Droit de récolter des signatures
 
@@ -604,12 +601,6 @@ nue.
 
 soutenir financièrement.
 
-9
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 Chapitre II Elections
 Art. 52
 
@@ -628,6 +619,12 @@ le Conseil d’Etat;
 c)
 
 les magistrates et magistrats du pouvoir judiciaire;
+
+9
+
+131.234
+
+Garantie et publication des constitutions cantonales
 
 d)
 
@@ -680,25 +677,27 @@ plus bref délai. La loi peut prévoir des exceptions.
 tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat
 et de la députation genevoise au Conseil des Etats.2
 
+Chapitre III Initiative populaire cantonale
+Art. 56
+
+Initiative constitutionnelle
+
+1 3 % des titulaires des droits politiques peuvent soumettre au Grand Conseil une
+
+proposition de révision totale ou partielle de la constitution.3
 2
+3
 
 10
 
 Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 22 oct. 2016. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 4, 2017 5481).
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017.
+Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
 
 République et canton de Genève. Constitution
 
-Chapitre III
-Art. 56
-
 131.234
 
-Initiative populaire cantonale
-Initiative constitutionnelle
-
-1 4 % des titulaires des droits politiques peuvent soumettre au Grand Conseil une
-
-proposition de révision totale ou partielle de la constitution.
 2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en
 
 termes généraux et susceptible de formulation par une révision de la constitution
@@ -711,9 +710,9 @@ Art. 57
 
 Initiative législative
 
-1 3 % des titulaires des droits politiques peuvent soumettre au Grand Conseil une
+1 2 % des titulaires des droits politiques peuvent soumettre au Grand Conseil une
 
-proposition législative dans toutes les matières de la compétence de ses membres.
+proposition législative dans toutes les matières de la compétence de ses membres.4
 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement for-
 
 mulée est considérée comme non formulée.
@@ -747,17 +746,20 @@ Prise en considération
 
 1 Le Grand Conseil se prononce sur l’initiative.
 2 Il peut opposer un contreprojet formulé à une initiative constitutionnelle.
+3 S’il refuse une initiative législative, il peut lui opposer un contreprojet formulé.
+4 S’il accepte une initiative non formulée, il la concrétise par un projet rédigé.
+
+4
+
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017.
+Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
 
 11
 
 131.234
+Art. 62
 
 Garantie et publication des constitutions cantonales
-
-3 S’il refuse une initiative législative, il peut lui opposer un contreprojet formulé.
-4 S’il accepte une initiative non formulée, il la concrétise par un projet rédigé.
-
-Art. 62
 
 Procédure et délais
 
@@ -774,9 +776,8 @@ b)
 
 c)
 
-24 mois au plus pour l’ensemble de la procédure si le Grand Conseil a
-accepté une initiative non formulée ou décidé d’opposer un contreprojet à
-une initiative.
+24 mois au plus pour l’ensemble de la procédure si le Grand Conseil a accepté une initiative non formulée ou décidé d’opposer un contreprojet à une
+initiative.
 
 2 Ces délais sont impératifs. En cas de recours, ils sont suspendus jusqu’à droit jugé.
 
@@ -802,10 +803,9 @@ Concrétisation d’une initiative non formulée
 Si le corps électoral accepte une initiative non formulée, le Grand Conseil est tenu
 de la concrétiser dans un délai de douze mois par un projet rédigé.
 
-Chapitre IV
+Chapitre IV Référendum cantonal
 Art. 65
 
-Référendum cantonal
 Référendum obligatoire
 
 Les révisions de la constitution sont soumises d’office au corps électoral.
@@ -822,6 +822,7 @@ législative proposée à une augmentation d’impôt d’effet équivalent.
 3 Chaque personne prenant part au vote doit procéder à un choix, ne pouvant oppo-
 
 ser ni un double refus, ni une double acceptation à l’alternative proposée.
+
 12
 
 République et canton de Genève. Constitution
@@ -834,8 +835,8 @@ Référendum facultatif
 
 1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont
 
-soumis au corps électoral si le référendum est demandé par 3 % des titulaires des
-droits politiques.
+soumis au corps électoral si le référendum est demandé par 2 % des titulaires des
+droits politiques.5
 2 Sont également soumises au corps électoral si le référendum est demandé par 500
 
 titulaires des droits politiques:
@@ -847,8 +848,7 @@ du taux ou de l’assiette d’un impôt existant;
 b)
 
 les lois qui comportent une modification de la législation sur le logement, la
-protection des locataires et l’habitat, y compris les voies de droit en la
-matière.
+protection des locataires et l’habitat, y compris les voies de droit en la matière.
 
 3 Les objets visés au présent article sont également soumis au corps électoral si le
 
@@ -884,13 +884,10 @@ de ses membres. Ces lois entrent en vigueur immédiatement.
 vigueur, à moins qu’elle n’ait été dans l’intervalle acceptée par le corps électoral. La
 loi caduque ne peut être renouvelée selon la procédure d’urgence.
 
-Chapitre V
-Art. 71
+5
 
-Initiative populaire communale
-Principes
-
-1 Peuvent demander au conseil municipal de délibérer sur un objet déterminé:
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017.
+Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
 
 13
 
@@ -898,20 +895,27 @@ Principes
 
 Garantie et publication des constitutions cantonales
 
+Chapitre V Initiative populaire communale
+Art. 71
+
+Principes
+
+1 Peuvent demander au conseil municipal de délibérer sur un objet déterminé:
+
 a)
 
-20 % des titulaires des droits politiques dans les communes de moins de
+16 % des titulaires des droits politiques dans les communes de moins de
 5000 titulaires des droits politiques;
 
 b)
 
-10 % des titulaires des droits politiques, mais au moins 1000 d’entre eux,
-dans les communes de 5000 à 30 000 titulaires des droits politiques;
+8 % des titulaires des droits politiques, mais au moins 800 d’entre eux, dans
+les communes de 5000 à 30 000 titulaires des droits politiques;
 
 c)
 
-5 % des titulaires des droits politiques, mais au moins 3000 et au plus 4000
-d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques,
+4 % des titulaires des droits politiques, mais au moins 2400 et au plus 3200
+d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. 6
 
 2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 3 Les art. 58 et 59 sont applicables.
@@ -943,6 +947,11 @@ Procédure et délais
 1 La loi règle la procédure de manière à respecter les délais suivants dès la constata-
 
 tion de l’aboutissement de l’initiative:
+
+6
+
+14
+
 a)
 
 4 mois au plus pour statuer sur la validité de l’initiative;
@@ -951,7 +960,14 @@ b)
 
 12 mois au plus pour statuer sur la prise en considération;
 
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017.
+Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
+
+République et canton de Genève. Constitution
+
 c)
+
+131.234
 
 24 mois au plus pour l’ensemble de la procédure si le conseil municipal a
 accepté une initiative ou décidé de lui opposer un contreprojet.
@@ -968,12 +984,6 @@ n’est pas retirée.
 2 L’initiative qui n’a pas été traitée après l’écoulement du délai prescrit à l’art. 74,
 
 al. 1, let. b ou c, est soumise au corps électoral.
-14
-
-République et canton de Genève. Constitution
-
-131.234
-
 3 Le contreprojet du conseil municipal à une initiative est soumis au corps électoral
 
 si l’initiative n’est pas retirée. Celui-ci se prononce indépendamment sur l’initiative
@@ -986,10 +996,9 @@ Concrétisation
 Si le corps électoral accepte une initiative ou un contreprojet non formulé, le conseil
 municipal est tenu d’adopter une délibération conforme dans un délai de douze mois.
 
-Chapitre VI
+Chapitre VI Référendum communal
 Art. 77
 
-Référendum communal
 Délibérations des conseils municipaux
 
 1 Les délibérations des conseils municipaux sont soumises au corps électoral com-
@@ -997,18 +1006,18 @@ Délibérations des conseils municipaux
 munal si le référendum est demandé par:
 a)
 
-20 % des titulaires des droits politiques dans les communes de moins de
+16 % des titulaires des droits politiques dans les communes de moins de
 5000 titulaires des droits politiques;
 
 b)
 
-10 % des titulaires des droits politiques, mais au moins 1000 d’entre eux,
-dans les communes de 5000 à 30 000 titulaires des droits politiques;
+8 % des titulaires des droits politiques, mais au moins 800 d’entre eux, dans
+les communes de 5000 à 30 000 titulaires des droits politiques;
 
 c)
 
-5 % des titulaires des droits politiques, mais au moins 3000 et au plus 4000
-d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.
+4 % des titulaires des droits politiques, mais au moins 2400 et au plus 3200
+d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. 7
 
 2 L’art. 68 est applicable.
 
@@ -1020,8 +1029,17 @@ Budget
 2 Il ne peut être demandé que contre les dispositions budgétaires qui introduisent une
 recette ou une dépense nouvelle ou qui modifient le taux d’un impôt ou le montant
 d’une dépense de l’exercice précédent.
+7
 
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017.
+Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
+
+15
+
+131.234
 Art. 79
+
+Garantie et publication des constitutions cantonales
 
 Clause d’urgence
 
@@ -1036,12 +1054,6 @@ un arrêté de portée générale, la délibération devient caduque un an aprè
 en vigueur, à moins qu’elle n’ait été dans l’intervalle acceptée par le corps électoral.
 La délibération caduque ne peut être renouvelée selon la procédure d’urgence. Le
 référendum est exclu contre les autres délibérations déclarées urgentes.
-
-15
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Titre IV
 Chapitre I
@@ -1097,8 +1109,14 @@ des comptes.
 
 a)
 
+16
+
 collaboratrice ou collaborateur de l’entourage immédiat des membres du
 Conseil d’Etat et de la chancelière ou du chancelier;
+
+République et canton de Genève. Constitution
+
+131.234
 
 b)
 
@@ -1119,14 +1137,7 @@ leurs liens avec des groupes d’intérêts.
 
 conflit d’intérêts ou lorsqu’ils ont collaboré à l’élaboration de la proposition ou de la
 position du Conseil d’Etat en qualité de membre de l’administration cantonale.
-
-16
-
-République et canton de Genève. Constitution
-
 Art. 85
-
-131.234
 
 Immunité
 
@@ -1171,7 +1182,13 @@ Art. 89
 Relations avec l’administration
 
 Le Conseil d’Etat fournit au Grand Conseil tous les renseignements utiles à l’exercice de ses fonctions.
+
+17
+
+131.234
 Art. 90
+
+Garantie et publication des constitutions cantonales
 
 Commissions
 
@@ -1187,12 +1204,6 @@ l’accomplissement de leur mission.
 4 Elles peuvent se procurer des renseignements, consulter des documents, mener des
 
 enquêtes et obtenir la collaboration active du pouvoir exécutif.
-
-17
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Section 4
 
@@ -1240,7 +1251,14 @@ Poursuite pénale
 La poursuite pénale des membres du Conseil d’Etat, de la magistrature du pouvoir
 judiciaire et de la Cour des comptes pour des infractions commises dans l’exercice
 de leurs fonctions est soumise à l’autorisation préalable du Grand Conseil.
+
+18
+
+République et canton de Genève. Constitution
+
 Art. 96
+
+131.234
 
 Finances
 
@@ -1250,18 +1268,10 @@ Art. 97
 
 Vote du budget
 
-En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des
-dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la
+En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la
 couverture financière de ce dépassement. L’emprunt ne peut être considéré comme
 une couverture financière.
-
-18
-
-République et canton de Genève. Constitution
-
 Art. 98
-
-131.234
 
 Aliénation d’immeubles
 
@@ -1306,6 +1316,12 @@ Pouvoir exécutif
 
 Le Conseil d’Etat exerce le pouvoir exécutif.
 
+19
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
 Section 2
 
 Composition
@@ -1327,12 +1343,8 @@ Incompatibilités
 a)
 
 tout autre mandat électif;
-19
 
-131.234
 b)
-
-Garantie et publication des constitutions cantonales
 
 toute autre activité lucrative.
 
@@ -1372,6 +1384,10 @@ suit la proposition du Conseil d’Etat.
 Ce département est chargé notamment des relations extérieures, des relations avec la
 Genève internationale et de la cohérence de l’action gouvernementale.
 
+20
+
+République et canton de Genève. Constitution
+
 Section 4
 
 Compétences
@@ -1379,6 +1395,8 @@ Compétences
 Art. 107
 
 Programme de législature
+
+131.234
 
 1 Le Conseil d’Etat présente son programme de législature au Grand Conseil dans
 
@@ -1392,13 +1410,7 @@ sur l’état de réalisation du programme de législature.
 Conseil.
 5 Le Conseil d’Etat assure une analyse sur le long terme, au-delà de la législature.
 
-20
-
-République et canton de Genève. Constitution
-
 Art. 108
-
-131.234
 
 Budget et comptes
 
@@ -1439,7 +1451,12 @@ Politique extérieure
 1 Le Conseil d’Etat conduit la politique extérieure du canton.
 2 Il soumet au Grand Conseil un plan d’action pour la durée de la législature.
 
+21
+
+131.234
 Art. 112
+
+Garantie et publication des constitutions cantonales
 
 Sécurité
 
@@ -1457,13 +1474,6 @@ Etat de nécessité
 
 les mesures nécessaires pour protéger la population. Il en informe le Grand Conseil.
 2 S’il peut se réunir, le Grand Conseil constate la situation extraordinaire.
-
-21
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 3 Les mesures prises en état de nécessité restent valables lorsque le Grand Conseil
 
 les approuve. A défaut, elles cessent de porter effet après une année au plus tard.
@@ -1494,12 +1504,11 @@ extrajudiciaire les différends entre l’administration et les administrés.
 
 consultation du Conseil d’Etat pour la durée de la législature.
 
-Chapitre III
+Chapitre III Pouvoir judiciaire
 Section 1
+Principes
 Art. 116
 
-Pouvoir judiciaire
-Principes
 Organisation
 
 1 Le pouvoir judiciaire est exercé par:
@@ -1515,7 +1524,13 @@ les juridictions en matière constitutionnelle, administrative, civile et pénal
 2 Les tribunaux d’exception sont interdits.
 3 La justice est administrée avec diligence.
 
+22
+
+République et canton de Genève. Constitution
+
 Art. 117
+
+131.234
 
 Indépendance
 
@@ -1527,14 +1542,7 @@ Art. 118
 Publicité
 
 La publicité des audiences et des jugements est garantie. La loi prévoit les exceptions.
-
-22
-
-République et canton de Genève. Constitution
-
 Art. 119
-
-131.234
 
 Opinions séparées
 
@@ -1580,6 +1588,12 @@ par groupes professionnels.
 professionnelle en Suisse, dont la dernière année au moins dans le canton, sont
 éligibles.
 
+23
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
 Section 3
 
 Cour constitutionnelle
@@ -1602,12 +1616,6 @@ et communale;
 c)
 
 tranche les conflits de compétence entre autorités.
-
-23
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Section 4
 
@@ -1639,10 +1647,9 @@ Préavis
 Avant chaque élection du pouvoir judiciaire, le Conseil supérieur de la magistrature
 évalue les compétences des candidates et candidats. Il formule un préavis.
 
-Chapitre IV
+Chapitre IV Cour des comptes
 Art. 128
 
-Cour des comptes
 Principes
 
 1 La Cour des comptes assure un contrôle indépendant et autonome de l’administra-
@@ -1655,6 +1662,13 @@ prépondérante.
 font l’objet de rapports rendus publics, pouvant comporter des recommandations.
 Ces rapports sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à
 l’entité contrôlée.
+
+24
+
+République et canton de Genève. Constitution
+
+131.234
+
 3 La Cour des comptes exerce son contrôle selon les critères de la légalité des activi-
 
 tés, de la régularité des comptes et du bon emploi des fonds publics. Elle a également pour tâche l’évaluation des politiques publiques.
@@ -1670,14 +1684,7 @@ Budget et comptes
 La Cour des comptes établit chaque année son budget de fonctionnement inscrit au
 budget cantonal dans une rubrique spécifique, ainsi que ses comptes et son rapport
 de gestion. Ces derniers sont soumis à l’approbation du Grand Conseil.
-
-24
-
-République et canton de Genève. Constitution
-
 Art. 131
-
-131.234
 
 Secret de fonction
 
@@ -1722,7 +1729,13 @@ Art. 134
 Participation
 
 Les communes encouragent la population à participer à l’élaboration de la planification et des décisions communales. Les autorités en rendent compte dans la motivation de leurs décisions.
+
+25
+
+131.234
 Art. 135
+
+Garantie et publication des constitutions cantonales
 
 Concertation
 
@@ -1738,13 +1751,6 @@ Collaboration intercommunale
 
 entre elles, ainsi qu’avec des collectivités voisines situées de l’autre côté de la frontière cantonale ou nationale.
 2 La loi définit les instruments de la collaboration intercommunale.
-
-25
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 3 Elle garantit le contrôle démocratique des structures intercommunales. Elle peut
 
 prévoir l’exercice de l’initiative populaire et du référendum au niveau intercommunal.
@@ -1792,14 +1798,18 @@ Conseil municipal
 tion de la commune.
 3 Le conseil municipal est élu tous les cinq ans au système proportionnel.
 
+26
+
+République et canton de Genève. Constitution
+
 Art. 141
+
+131.234
 
 Exécutif communal
 
 1 L’exécutif communal est une autorité collégiale qui s’organise librement.
 2 Il est composé:
-
-26
 
 a)
 
@@ -1814,10 +1824,6 @@ d’un conseil administratif de trois membres dans les communes de plus de
 c)
 
 d’un maire et de deux adjoints dans les autres communes.
-
-République et canton de Genève. Constitution
-
-131.234
 
 3 Il est élu tous les cinq ans au système majoritaire. Le premier tour a lieu simulta-
 
@@ -1867,7 +1873,12 @@ Principes
 Confédération, les autres cantons et les régions voisines. Elle encourage les initiatives des communes, ainsi que les partenariats entre acteurs publics et privés.
 3 Les droits de participation démocratique sont garantis.
 
+27
+
+131.234
 Art. 145
+
+Garantie et publication des constitutions cantonales
 
 Politique régionale
 
@@ -1878,13 +1889,7 @@ région franco-valdo-genevoise.
 
 cohérente et démocratique, avec la participation des collectivités publiques et des
 milieux socio-économiques et associatifs.
-
-27
-
-131.234
 Art. 146
-
-Garantie et publication des constitutions cantonales
 
 Coopération internationale
 
@@ -1938,25 +1943,23 @@ Buts sociaux
 
 a)
 
+28
+
 de subvenir à ses besoins et à ceux de sa famille par un travail approprié,
 exercé dans des conditions équitables;
 
+République et canton de Genève. Constitution
+
 b)
 
-de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le besoin,
-notamment pour raison d’âge, de maladie ou de déficience.
+131.234
+
+de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le besoin, notamment pour raison d’âge, de maladie ou de déficience.
 
 2 Il combat les effets de seuil qui pourraient entraver les mesures d’incitation et
 
 d’insertion.
-
-28
-
-République et canton de Genève. Constitution
-
 Art. 150
-
-131.234
 
 Service public
 
@@ -1971,10 +1974,9 @@ Evaluation
 action.
 2 Il s’assure que les conséquences financières de son activité sont maîtrisées.
 
-Chapitre II
+Chapitre II Finances publiques
 Art. 152
 
-Finances publiques
 Principes
 
 1 L’Etat établit une planification financière globale.
@@ -2015,7 +2017,12 @@ les donations et legs.
 
 2 L’Etat peut avoir recours à l’emprunt.
 
+29
+
+131.234
 Art. 155
+
+Garantie et publication des constitutions cantonales
 
 Fiscalité
 
@@ -2025,12 +2032,6 @@ capacité économique.
 2 Les impôts des personnes physiques sont conçus de manière à ménager les per-
 
 sonnes économiquement faibles, à maintenir la volonté d’exercer une activité lucrative et à encourager la prévoyance individuelle.
-29
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 3 Les impôts des personnes morales sont conçus de manière à préserver leur compé-
 
 titivité, en prenant en considération les efforts qu’elles entreprennent pour maintenir
@@ -2052,12 +2053,11 @@ membres du Grand Conseil.
 qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce
 aux prestations et subventions qui ne répondent pas à ces conditions.
 
-Chapitre III
+Chapitre III Tâches publiques
 Section 1
+Environnement
 Art. 157
 
-Tâches publiques
-Environnement
 Principes
 
 1 L’Etat protège les êtres humains et leur environnement.
@@ -2083,20 +2083,20 @@ ressource doit être préservée et économisée.
 
 nappes d’eau principales et profondes, tels que définis par la loi, sont des biens du
 domaine public et doivent être sauvegardés.
+30
+
+République et canton de Genève. Constitution
+
 Art. 160
+
+131.234
 
 Protection de la nature et du paysage
 
 1 L’Etat protège la nature et le paysage.
 2 Il définit les zones protégées et favorise leur mise en réseau.
 
-30
-
-République et canton de Genève. Constitution
-
 Art. 161
-
-131.234
 
 Ecologie industrielle
 
@@ -2145,6 +2145,12 @@ Accès aux rives
 L’Etat assure un libre accès aux rives du lac et des cours d’eau dans le respect de
 l’environnement et des intérêts publics et privés prépondérants.
 
+31
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
 Section 3
 
 Energies
@@ -2166,11 +2172,6 @@ la réalisation d’économies d’énergie;
 c)
 
 le développement prioritaire des énergies renouvelables et indigènes;
-31
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 d)
 
@@ -2221,6 +2222,10 @@ Sous-sol et géothermie
 1 Le canton a le droit exclusif d’exploiter le sous-sol et la géothermie.
 2 Il peut l’exercer lui-même ou le confier à des tiers.
 
+32
+
+République et canton de Genève. Constitution
+
 Section 4
 
 Santé
@@ -2229,19 +2234,15 @@ Art. 171
 
 Principes
 
+131.234
+
 1 L’Etat garantit l’accès au système de santé et aux soins.
 2 Il répond de la planification sanitaire d’ensemble et de la satisfaction des besoins
 
 en matière hospitalière et ambulatoire, d’établissements médicaux, de soins et médico-sociaux, ainsi que d’aide et de soins à domicile.
 3 Les droits des patientes et des patients sont garantis.
 
-32
-
-République et canton de Genève. Constitution
-
 Art. 172
-
-131.234
 
 Promotion de la santé
 
@@ -2287,7 +2288,13 @@ Protection contre la fumée passive
 
 Il est interdit de fumer dans les lieux publics intérieurs ou fermés, en particulier dans
 ceux qui sont soumis à une autorisation d’exploitation.
+
+33
+
+131.234
 Art. 177
+
+Garantie et publication des constitutions cantonales
 
 Chiens dangereux
 
@@ -2306,13 +2313,6 @@ Principes
 
 sa famille, un logement approprié à des conditions abordables.
 2 Il met en œuvre une politique sociale du logement, incitative et concertée.
-
-33
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
 3 Pour lutter contre la pénurie, il encourage la production en suffisance de logements
 
 répondant aux divers besoins de la population.
@@ -2358,6 +2358,13 @@ Autres mesures
 1 L’Etat prend les mesures propres à la remise sur le marché des logements laissés
 
 vides dans un but spéculatif.
+
+34
+
+République et canton de Genève. Constitution
+
+131.234
+
 2 Il veille à ce que soit constitué un socle pérenne de logements sociaux.
 3 Il prend les mesures propres à éviter que des personnes soient sans logement,
 
@@ -2372,14 +2379,7 @@ Art. 183
 Principe
 
 L’Etat assure la sécurité et l’ordre public.
-
-34
-
-République et canton de Genève. Constitution
-
 Art. 184
-
-131.234
 
 Force publique
 
@@ -2406,8 +2406,7 @@ fiée et solidaire.
 3 Il
 
 encourage la création et le maintien d’entreprises innovantes, dynamiques,
-génératrices d’emplois et de richesses, orientées sur le long terme et selon les
-besoins de la région.
+génératrices d’emplois et de richesses, orientées sur le long terme et selon les besoins de la région.
 Art. 186
 
 Emploi
@@ -2428,7 +2427,12 @@ nement et de proximité.
 2 Il promeut les produits agricoles du canton.
 3 Il soutient la formation et l’emploi dans l’agriculture.
 
+35
+
+131.234
 Art. 188
+
+Garantie et publication des constitutions cantonales
 
 Consommation
 
@@ -2443,12 +2447,6 @@ but de contribuer au développement économique du canton et de la région.
 2 Le canton et les communes détiennent la majorité des voix attachées au capital
 
 social de la banque.
-
-35
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Section 8
 
@@ -2493,7 +2491,13 @@ transport public et de mobilité douce accompagnent les projets de constructions
 dédiés au logement, à l’emploi, au commerce et aux loisirs.
 3 L’Etat peut conclure des partenariats avec le secteur privé.
 
-Art. 192A3
+36
+
+République et canton de Genève. Constitution
+
+Art. 192A8
+
+131.234
 
 Traversée du Lac
 
@@ -2509,14 +2513,6 @@ parallèlement au mode de financement prévu par la Confédération.
 Traversée du Lac pour aménager les rives avec les communes concernées, réduire
 les nuisances dans les zones urbanisées, renforcer l’efficacité des transports publics,
 favoriser la mobilité douce et créer de nouveaux espaces publics.
-3
-
-36
-
-Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie
-de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
-
-République et canton de Genève. Constitution
 
 Section 9
 
@@ -2525,8 +2521,6 @@ Enseignement et recherche
 Art. 193
 
 Principes
-
-131.234
 
 1 L’Etat organise et finance un enseignement public, laïque et de qualité.
 2 L’enseignement public a pour buts principaux:
@@ -2569,7 +2563,18 @@ lisées.
 
 Elles promeuvent l’interdisciplinarité. Elles contribuent au développement de la vie
 scientifique, culturelle, économique et sociale de la collectivité.
+
+8
+
+Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie
+de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
+
+37
+
+131.234
 Art. 197
+
+Garantie et publication des constitutions cantonales
 
 Recherche
 
@@ -2584,12 +2589,6 @@ Art. 199
 Enseignement privé
 
 Les établissements privés contribuent à l’offre de formation. La loi en règle l’autorisation et la surveillance.
-
-37
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Section 10
 
@@ -2639,6 +2638,10 @@ Accueil parascolaire
 
 ficient d’un accueil à journée continue, chaque jour scolaire.
 
+38
+
+République et canton de Genève. Constitution
+
 Section 11
 
 Cohésion sociale
@@ -2646,6 +2649,8 @@ Cohésion sociale
 Art. 205
 
 Famille
+
+131.234
 
 1 L’Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et
 
@@ -2655,14 +2660,7 @@ Famille
 
 garantit, en complément de la législation fédérale, une assurance de
 seize semaines au moins en cas de maternité ou d’adoption.
-
-38
-
-République et canton de Genève. Constitution
-
 Art. 206
-
-131.234
 
 Solidarité intergénérationnelle
 
@@ -2706,7 +2704,13 @@ Population étrangère
 2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner
 
 lieu qu’à un émolument destiné à la couverture des frais.
+
+39
+
+131.234
 Art. 211
+
+Garantie et publication des constitutions cantonales
 
 Associations et bénévolat
 
@@ -2715,12 +2719,6 @@ Associations et bénévolat
 collective.
 2 Il respecte l’autonomie des associations.
 3 Il peut nouer des partenariats pour des activités d’intérêt général.
-
-39
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Section 12
 
@@ -2772,6 +2770,10 @@ tâches.
 d’accomplir ses tâches et couvre ses excédents de charges par un crédit porté chaque
 année au budget cantonal.
 
+40
+
+République et canton de Genève. Constitution
+
 Section 13
 
 Culture, patrimoine et loisirs
@@ -2779,6 +2781,8 @@ Culture, patrimoine et loisirs
 Art. 216
 
 Art et culture
+
+131.234
 
 1 L’Etat promeut la création artistique et l’activité culturelle. Il assure leur diversité
 
@@ -2788,13 +2792,7 @@ et leur accessibilité.
 travail adéquats.
 3 Il encourage les échanges culturels.
 
-40
-
-République et canton de Genève. Constitution
-
 Art. 217
-
-131.234
 
 Patrimoine culturel
 
@@ -2832,10 +2830,9 @@ té des médias.
 
 ou l’empêcher.
 
-Chapitre IV
+Chapitre IV Organes de surveillance
 Art. 221
 
-Organes de surveillance
 Contrôle et audit internes
 
 1 Le Conseil d’Etat organise au sein de chaque département un contrôle interne. Les
@@ -2843,7 +2840,13 @@ Contrôle et audit internes
 communes et les institutions de droit public en font de même.
 2 Un organe d’audit interne couvre l’ensemble de l’administration cantonale. Ratta-
 
-ché administrativement au Conseil d’Etat, il définit librement ses sujets d’investigation. Ses rapports sont communiqués au Conseil d’Etat et aux commissions compétentes du Grand Conseil.
+ché administrativement au Conseil d’Etat, il définit librement ses sujets d’investiga41
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
+tion. Ses rapports sont communiqués au Conseil d’Etat et aux commissions compétentes du Grand Conseil.
 3 La loi définit les communes et les institutions de droit public qui doivent instituer
 un tel organe.
 
@@ -2852,14 +2855,7 @@ Art. 222
 Contrôle externe et révision
 
 1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
-
-41
-
-131.234
-
-Garantie et publication des constitutions cantonales
-
-2 La révision des comptes de l’Etat est assurée par la Cour des comptes.4
+2 La révision des comptes de l’Etat est assurée par la Cour des comptes.9
 
 Art. 223
 
@@ -2903,16 +2899,8 @@ sans retard, mais au plus tard dans un délai de cinq ans dès son entrée en vi
 2 A cette fin, le Conseil d’Etat soumet au Grand Conseil un programme législatif
 
 avant le 1er janvier 2014.
-Art. 227
 
-Autorités
-
-1 Les autorités élues avant l’entrée en vigueur de la présente constitution terminent
-
-leur mandat conformément à l’ancien droit.
-2 Leur renouvellement est régi par le nouveau droit.
-
-4
+9
 
 42
 
@@ -2921,7 +2909,16 @@ Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
 
 République et canton de Genève. Constitution
 
+Art. 227
+
 131.234
+
+Autorités
+
+1 Les autorités élues avant l’entrée en vigueur de la présente constitution terminent
+
+leur mandat conformément à l’ancien droit.
+2 Leur renouvellement est régi par le nouveau droit.
 
 Chapitre II Dispositions particulières
 Art. 228
@@ -2977,6 +2974,12 @@ c)
 la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977;
 
+43
+
+131.234
+
+Garantie et publication des constitutions cantonales
+
 d)
 
 la loi sur les démolitions, transformations et rénovations de maisons
@@ -2993,11 +2996,6 @@ f)
 
 les art. 10, 17, al. 1, et 26 de la loi d’application du code civil suisse et autres
 lois fédérales en matière civile, du 28 novembre 2010.
-43
-
-131.234
-
-Garantie et publication des constitutions cantonales
 
 Art. 231
 
@@ -3026,8 +3024,7 @@ Tant qu’une législation d’application n’aura pas été adoptée, les dép
 suppléants sont élus conformément aux principes suivants:
 a)
 
-chaque liste ayant obtenu des sièges a droit à un nombre de députées et
-députés suppléants correspondant à un tiers du nombre de ses sièges;
+chaque liste ayant obtenu des sièges a droit à un nombre de députées et députés suppléants correspondant à un tiers du nombre de ses sièges;
 
 b)
 
@@ -3046,6 +3043,13 @@ Disposition transitoire ad art. 126
 
 Le premier renouvellement du Conseil supérieur de la magistrature intervenant après
 l’entrée en vigueur de la présente constitution est soumis à l’ancien droit si la législation d’application n’a pas été adoptée dans l’intervalle.
+
+44
+
+131.234
+
+République et canton de Genève. Constitution
+
 Art. 235
 
 Disposition transitoire ad art. 138 et 139 (fusion de communes)
@@ -3064,12 +3068,6 @@ Publicité des débats de l’Assemblée constituante
 
 Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
-44
-
-131.234
-
-République et canton de Genève. Constitution
-
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
 Accueil
@@ -3077,8 +3075,8 @@ Accueil
 – préscolaire 200 à 203
 Action sociale 212 à 215
 Activité publique 9, 10
-Administration 89, 94, 106, 115, 128, 148,
-221
+Administration 89, 94, 106, 115, 128,
+148, 221
 – surveillance v. Surveillance
 – fonctionnaires v. Fonctionnaires
 Age (droit de vote et éligibilité) 48
@@ -3102,6 +3100,7 @@ Art 29, 216
 Assemblée constituante 237
 Assistance juridique 403
 Associations 211
+
 Audiences (publicité des) 118
 Autonomie
 – des agents de l’Etat 1483
@@ -3117,7 +3116,6 @@ Autorités
 – Chancellerie d’Etat 114
 – communales 140 à 142
 – fonctionnaires v. Agents de l’Etat
-
 – responsabilité 12
 – surveillance v. Surveillance
 Banque cantonale 983, 189
@@ -3127,8 +3125,8 @@ Budget
 – équilibre 1523, 5, 1562
 – exclusion du référendum 69, 78
 – frein à l’endettement 156
-– généralités 96, 97, 108, 121, 130, 152, 1742,
-2153
+– généralités 96, 97, 108, 121, 130, 152,
+1742, 2153
 – publicité 1525
 Buts
 – de l’Etat 23, 8
@@ -3137,6 +3135,11 @@ Censure (interdiction de la) 272
 Chancellerie d’Etat 114
 Chasse 162
 Chiens dangereux 177
+
+45
+
+131.234
+
 Citoyen
 – Droit de cité 6
 – Egalité v. Egalité
@@ -3157,474 +3160,488 @@ Communes
 – fusions 138, 139, 235
 – soutien aux 181
 – surveillance 137
-– statut et organisation 4, 132 à 143, 221
+– statut et organisation 4, 132 à 143,
+221
 – tâches v. Tâches publiques
-– Référendum, Initiative v. Référendum,
+– Référendum, Initiative v. Référen-
 
-Initiative
+dum, Initiative
 
 Comptes v. Budget
 Concertation 111, 1352, 1473
 Confédération
 – canton membre 12
-
-45
-
-131.234
 – Conseil des Etats 52
 – garantie du territoire 4
-– relations extérieures v. Relations exté-
+– relations extérieures v. Relations
 
-Garantie et publication des constitutions cantonales
+extérieures
 
-Développement durable 10, 1451, 157, 165
-Devise 7
-rieures
-Dignité 141
 – Constitution fédérale 1
-Discriminations (interdiction des) 152
 Conflits
-Dispositions transitoires 224ss
 – de compétence 124
-Domicile
 – du travail 364
-– condition pour le droit de vote et
 – situations conflictuelles 1843
-l’éligibilité 481, 2, 3
-Conscience (liberté de – et de croyance) 25
-– droit au respect du 211
+Conscience (liberté de – et de croyance)
+25
 Conseil d’Etat
-– obligation de (pour personnes domiciliées à
-– compétences 461, 601, 721, 92, 982, 101, 107 l’étranger) 523
-à 115, 137, 221
-– soins à 1712, 2082
-– élection et organisation 52, 102, 105, 106
-Droit de cité v. Citoyen
+– compétences 461, 601, 721, 92, 982,
+101, 107 à 115, 137, 221
+– élection et organisation 52, 102, 105,
+106
 – généralités 101 à 115
-Droits constitutionnels
 – immunité et indépendance 84, 95, 104
-– accueil de jour pour les enfants 200
 – incompatibilités 103
-– interdiction des tribunaux d’exception 1162
 – programme de législature 107
-–
-libre choix de la profession 35
 – séance du Grand Conseil 86
-– libre choix du mode de transport 190
-Conseil supérieur de la magistrature 125 à – publicité v. Publicité
-– séparation des pouvoirs v. Séparation des
-127
-pouvoirs
+Conseil supérieur de la magistrature
+125 à 127
 Conseil des Etats 52
-Droits
-fondamentaux
-Conseil municipal 140, 142
-– contenu 14 à 40
-Consommation 188
-– égalité v. Egalité
-– évaluation 42
-Constitution cantonale
-– dignité 14
-– dispositions transitoires 224 ss
-– discriminations (interdiction des) 152
-– initiative v. Initiative
-– droit à la vie et à l’intégrité 18
-– révision 56, 65, 91
-– droit à l’information 28
-Constitution fédérale 1
-– droit au logement 38
-1
-– droit à un niveau de vie suffisant 39
-Consultation 11 , 110
-– droit à un environnement sain 19
-Contreprojet 612, 3, 633, 733, 753, 76
-– droit de grève 37
-Contrôle
-– droits de l’enfant 23
-– externe 128, 222, 223
-– droit de pétition 33
-– interne 221, 223
-– droits des personnes handicapées 16
-– droit d’être entendu 23, 402
-Conventions intercantonales 93, 110
-– garantie 8
-Coopération internationale 146, 147
-– garantie de la propriété 34
-Cour constitutionnelle 124
-– garanties de procédure 40
-– interdiction de l’arbitraire et protection de
-Cour des comptes 95, 128 à 131, 222
-la bonne foi 17
-Croyance (liberté de – et de conscience) 25
-– liberté d’association 31
-2
-– liberté de conscience et de croyance 25
-Culture 164, 207 , 216, 217
-– liberté de l’art 29
-Déchets 168
-– liberté de l’enseignement et de la recherche
-Délibération 732, 76, 77, 79
-30
-1
-1
-3
-3
-2
-– liberté de réunion et de manifestation 32
-Démocratie 1 , 51 , 136 , 144 , 145
-– liberté des médias 27
-Départements 106, 1141
-– liberté d’opinion et d’expression 26
-Dépenses
-– liberté économique 35
-– généralités 96, 97, 108
-– liberté personnelle 20
-1
-– référendum 67 , 69
-– liberté syndicale 36
-– mise en œuvre 41
-Députées/Députés
-– non-refoulement 183
-– généralités 81 à 85
-– protection de la sphère privée 21
-– suppléants 82
 
 46
 
+Garantie et publication des constitutions cantonales
+
+Conseil municipal 140, 142
+Consommation 188
+Constitution cantonale
+– dispositions transitoires 224 ss
+– initiative v. Initiative
+– révision 56, 65, 91
+Constitution fédérale 1
+Consultation 111, 110
+Contreprojet 612, 3, 633, 733, 753, 76
+Contrôle
+– externe 128, 222, 223
+– interne 221, 223
+Conventions intercantonales 93, 110
+Coopération internationale 146, 147
+Cour constitutionnelle 124
+Cour des comptes 95, 128 à 131, 222
+Croyance (liberté de – et de conscience)
+25
+Culture 164, 2072, 216, 217
+Déchets 168
+Délibération 732, 76, 77, 79
+Démocratie 11, 511, 1363, 1443, 1452
+Départements 106, 1141
+Dépenses
+– généralités 96, 97, 108
+– référendum 671, 69
+Députées/Députés
+– généralités 81 à 85
+– suppléants 82
+Développement durable 10, 1451, 157,
+165
+Devise 7
+Dignité 141
+Discriminations (interdiction des) 152
+Dispositions transitoires 224ss
+Domicile
+– condition pour le droit de vote et
+l’éligibilité 481, 2, 3
+– droit au respect du 211
+– obligation de (pour personnes domiciliées à l’étranger) 523
+– soins à 1712, 2082
+Droit de cité v. Citoyen
+
+Droits constitutionnels
+
+– accueil de jour pour les enfants 200
+– interdiction des tribunaux d’exception
+1162
+– libre choix de la profession 35
+– libre choix du mode de transport 190
+
 République et canton de Genève. Constitution
+
+– publicité v. Publicité
+– séparation des pouvoirs v. Séparation
+des pouvoirs
+Droits fondamentaux
+– contenu 14 à 40
+– égalité v. Egalité
+– évaluation 42
+– dignité 14
+– discriminations (interdiction des) 152
+– droit à la vie et à l’intégrité 18
+– droit à l’information 28
+– droit au logement 38
+– droit à un niveau de vie suffisant 39
+– droit à un environnement sain 19
+– droit de grève 37
+– droits de l’enfant 23
+– droit de pétition 33
+– droits des personnes handicapées 16
+– droit d’être entendu 23, 402
+– garantie 8
+– garantie de la propriété 34
+– garanties de procédure 40
+– interdiction de l’arbitraire et protection de la bonne foi 17
+– liberté d’association 31
+– liberté de conscience et de croyance
+
+25
+
+– liberté de l’art 29
+– liberté de l’enseignement et de la
+
+recherche 30
+
+– liberté de réunion et de manifestation
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+32
+
+liberté des médias 27
+liberté d’opinion et d’expression 26
+liberté économique 35
+liberté personnelle 20
+liberté syndicale 36
+mise en œuvre 41
+non-refoulement 183
+protection de la sphère privée 21
+protection des données et des communications 21
+– protection du domicile 21
+– protection du mariage, de la famille et
+d'autres formes de vie 22
+– restriction 43
+Droits politiques 44 à 79
+– droit de vote 44, 45
+– éligibilité v. Eligibilité
+– référendum, initiative v. Référendum,
+Initiative
+Eau 159, 1681
+Ecole v. Formation
+Ecologie 161
+Economie 35, 185 à 189
+Edifices ecclésiastiques 218
 
 131.234
 
-– protection des données et des communica- – transports publics 191
-tions 21
-– Université 196
-– protection du domicile 21
-Etat
-– protection du mariage, de la famille et
-– Généralités
-d'autres formes de vie 22
-– tâches v. Tâches
-– restriction 43
-– souveraineté 1
-Droits politiques 44 à 79
-– activité publique 9–12
-– droit de vote 44, 45
-– Surveillance par l’- v. Surveillance
-– éligibilité v. Eligibilité
-– Autorités v. Autorités
-– référendum, initiative v. Référendum,
-– Pouvoir v. Pouvoir
-Initiative
-– Responsabilité de l'- 12
-– budget, finances v. Budget, Finances
-Eau 159, 1681
-– impôts v. Impôts
-Ecole v. Formation
-– laïcité v. Religion
-Ecologie 161
-Etat de droit 1
-Economie 35, 185 à 189
-Etrangères/étrangers
-– Droits politiques 48, 123
-Edifices ecclésiastiques 218
-– Population étrangère 210
 Egalité
-Evaluation 42, 93, 128, 151
 – devant la loi 15
 – entre homme et femme 15
-Exécutif communal 53, 141, 142
 – des chances dans la formation 195
-Exécution 1094
 – des personnes 15
-Expropriation 342
 – régime fiscal 155
-Expression (liberté d’) 26
 Eglise v. Religion
-Famille 132, 153, 22, 1491, 1781, 205
 Elections
 – Conseil municipal 53, 54, 140
-Finances publiques 96 à 98, 108, 143, 152 à
 – Conseil des Etats 52, 55
-156
 – Conseil d’Etat 52, 55, 102
 – pouvoir judiciaire 52, 55, 122, 123
-Fiscalité 155
 – Cour des comptes 52, 55, 129
-Force publique 184
 – exécutif communal 53, 141
-Formation 152, 24, 193 à 199
 – Droit de vote 44, 45
 – Grand Conseil 52, 54, 81
-Fumée passive (protection contre la) 176
 Electricité 168
-Fusion de communes 138, 139, 235
 Eligibilité 48
-Générations
-– futures 132, 1561
 Emploi 1553, 185, 186, 1873, 1922, 2071
-– mixité intergénérationnelle 163
 Emprunt 97, 1542
-– solidarité intergénérationnelle 206
 Endettement (frein à l’) 156
-Genève internationale 1063, 146, 147
 Energies 167 à 170
-Gestion des finances 152
 Enfant 23, 200, 2042, 207
-Gouvernement v. Conseil d’Etat
-1
-2
-Enseignement 30, 174 , 193 à 199, 207
-Grâce 99
-2
-3
-3
-Entreprises 103 , 168 ,185
-Grand Conseil
+Enseignement 30, 1741, 193 à 199, 2072
+Entreprises 1032, 1683,1853
 Environnement
-– compétences 60, 61, 64, 67, 70, 72, 91 à
 – droit à un environnement sain 19
-100, 106, 107, 111, 113, 115, 121, 123,
 – généralités et protection 157 à 162
-130, 156, 169, 219
-2
-1
-1
-1
-2
-– respect de l’ 13 , 166, 167 , 187 , 190 , 191 – élection et organisation 521, 81, 82, 86 à 90
+– respect de l’ 132, 166, 1671, 1871,
+1901, 1912
 – transports publics 190, 191
-– généralités 80 à 100
-– immunité et indépendance 84, 85
 Escroquerie fiscale 1554
-– incompatibilités 83
-Etablissements autonomes de droit public – surveillance v. Surveillance
+Etablissements autonomes de droit
+public
 – aide sociale publique 208
-Grève (droit de) 37
 – établissements publics médicaux 174
 – Hospice général 214
-Groupes d’intérêts 841, 104
 – services industriels 168
+– transports publics 191
+– Université 196
+Etat
+– Généralités
+– tâches v. Tâches
+– souveraineté 1
+– activité publique 9–12
+– Surveillance par l’- v. Surveillance
+– Autorités v. Autorités
+– Pouvoir v. Pouvoir
+– Responsabilité de l'- 12
+– budget, finances v. Budget, Finances
+– impôts v. Impôts
+– laïcité v. Religion
+Etat de droit 1
 
 47
 
 131.234
 
-Garantie et publication des constitutions cantonales
-
-Mariage (droit au) 22
+Etrangères/étrangers
+– Droits politiques 48, 123
+– Population étrangère 210
+Evaluation 42, 93, 128, 151
+Exécutif communal 53, 141, 142
+Exécution 1094
+Expropriation 342
+Expression (liberté d’) 26
+Famille 132, 153, 22, 1491, 1781, 205
+Finances publiques 96 à 98, 108, 143,
+152 à 156
+Fiscalité 155
+Force publique 184
+Formation 152, 24, 193 à 199
+Fumée passive (protection contre la) 176
+Fusion de communes 138, 139, 235
+Générations
+– futures 132, 1561
+– mixité intergénérationnelle 163
+– solidarité intergénérationnelle 206
+Genève internationale 1063, 146, 147
+Gestion des finances 152
+Gouvernement v. Conseil d’Etat
+Grâce 99
+Grand Conseil
+– compétences 60, 61, 64, 67, 70, 72, 91
+à 100, 106, 107, 111, 113, 115, 121,
+123, 130, 156, 169, 219
+– élection et organisation 521, 81, 82, 86
+à 90
+– généralités 80 à 100
+– immunité et indépendance 84, 85
+– incompatibilités 83
+– surveillance v. Surveillance
+Grève (droit de) 37
+Groupes d’intérêts 841, 104
 Hautes écoles spécialisées 196
-Maternité (assurance) 205
 Hospice général 214
-Médecine 171 à 175
 Illetrisme 1951
-Médias 27, 28, 220
 Immeubles (aliénation) 98
-Médiation
 Immunité 85, 95
-– généralités 36, 120
 Impôts
-– instance de 115
 – généralités 96, 1541, 155
-Militaire 112
 – référendum 66, 67, 69, 78
-Ministère public 116
 Incapacité de discernement 484
-Mise à pied collective (droit de) 37
 Incompatibilité 83, 103, 142
-Mobilité 190 à 192A
 Indépendance 84, 104, 117
-Nationalité genevoise 6
-Information 11, 162, 26, 28, 1141, 188, 220
-Naturalisation 210
-Infrastructures 1812, 192
-Nature 160
-Initiative populaire
-– cantonale 45 à 48, 56 à 64
-Nécessité (état de -) 113
-– communale 45 à 48, 71 à 76
-Non-refoulement 183
-3
-– intercommunale 136
-Opinion
-Intégration 391, 2091, 2101, 2123
-– liberté d’ 26
-Intégrité (droit à ) 18
-– libre formation de l’ 44
-2
-2
-2
-– séparées 119
-Intérêt public 9 , 11 , 43
-Ordre public 112, 183
-Jeunesse 207
-Paix
-Jugements (publicité des) 118
-– du travail 37
-Juges v. Magistrats du pouvoir judiciaire
-– sociale 8
-3
-– soutien à la 146
-Justice 1, 116
-Parlement v. Grand Conseil
-Lac 192A
-Participation 134, 144, 145, 210
-Laïcité 3, 1931
-Partenariat enregistré (droit au) 22
-Langue 5, 163
-Partenariats 144, 192, 203, 211
-Législature
-– durée de 522, 812, 1022, 1221, 129, 1403,
-Partis politiques 51, 110
-3
-141
-Patrimoine
-– programme de 107
-– public 153
-Liberté 1
-– culturel 217
-Libertés v. Droits fondamentaux
-Paysage 157, 160
-Logement 38, 672, 178 à 182, 1922, 2071, 2092, Personnes handicapées 16, 209
-2302
-Pétition 33
-Lois
-Peuple
-– clause d’urgence 70, 79
-– initiative v. Initiative
-– contreprojet v. Contreprojet
-– initiative, référendum v. Initiative, Réfé- – souveraineté 2
-rendum
-Planification 134, 135, 152, 171
-– procédure législative 91, 109
-Police 112
-Loisirs 164, 1922, 2082, 219
-Pouvoir
-Magistrats du pouvoir judiciaire 521, 117, – législatif 80 ss
-122, 123, 125
-– exécutif 101 ss
-– judiciaire 116 ss
-Majoritaire (système) 52, 55, 102, 122,
-– séparation des pouvoirs v. Séparation des
-129, 141
-pouvoirs
-Manifestation (liberté de) 32
-Présidence
 
 48
 
+Garantie et publication des constitutions cantonales
+
+Information 11, 162, 26, 28, 1141, 188,
+220
+Infrastructures 1812, 192
+Initiative populaire
+– cantonale 45 à 48, 56 à 64
+– communale 45 à 48, 71 à 76
+– intercommunale 1363
+Intégration 391, 2091, 2101, 2123
+Intégrité (droit à ) 18
+Intérêt public 92, 112, 432
+Jeunesse 207
+Jugements (publicité des) 118
+Juges v. Magistrats du pouvoir judiciaire
+Justice 1, 1163
+Lac 192A
+Laïcité 3, 1931
+Langue 5, 163
+Législature
+– durée de 522, 812, 1022, 1221, 129,
+1403, 1413
+– programme de 107
+Liberté 1
+Libertés v. Droits fondamentaux
+Logement 38, 672, 178 à 182, 1922, 2071,
+2092, 2302
+Lois
+– clause d’urgence 70, 79
+– contreprojet v. Contreprojet
+– initiative, référendum v. Initiative,
+
+Référendum
+
+– procédure législative 91, 109
+Loisirs 164, 1922, 2082, 219
+Magistrats du pouvoir judiciaire 521,
+117, 122, 123, 125
+
+Majoritaire (système) 52, 55, 102,
+122, 129, 141
+Manifestation (liberté de) 32
+Mariage (droit au) 22
+Maternité (assurance) 205
+Médecine 171 à 175
+Médias 27, 28, 220
+Médiation
+– généralités 36, 120
+– instance de 115
+Militaire 112
+Ministère public 116
+Mise à pied collective (droit de) 37
+
 République et canton de Genève. Constitution
+
+Mobilité 190 à 192A
+Nationalité genevoise 6
+Naturalisation 210
+Nature 160
+Nécessité (état de -) 113
+Non-refoulement 183
+Opinion
+– liberté d’ 26
+– libre formation de l’ 44
+– séparées 119
+Ordre public 112, 183
+Paix
+– du travail 37
+– sociale 8
+– soutien à la 146
+Parlement v. Grand Conseil
+Participation 134, 144, 145, 210
+Partenariat enregistré (droit au) 22
+Partenariats 144, 192, 203, 211
+Partis politiques 51, 110
+Patrimoine
+– public 153
+– culturel 217
+Paysage 157, 160
+Personnes handicapées 16, 209
+Pétition 33
+Peuple
+– initiative v. Initiative
+– souveraineté 2
+Planification 134, 135, 152, 171
+Police 112
+Pouvoir
+– législatif 80 ss
+– exécutif 101 ss
+– judiciaire 116 ss
+– séparation des pouvoirs v. Séparation
+des pouvoirs
+Présidence
+– du Conseil d’Etat 105, 1063, 1141
+– du Grand Conseil 87
+Presse v. Médias
+Procédure
+– d’urgence 70, 79
+– garantie de 23, 40
+– législative 91
+– parlementaire 91, 109
+Profession (libre choix de la) 352
+Programme de législature
+v. Législature
 
 131.234
 
-– du Conseil d’Etat 105, 1063, 1141
-Santé 39, 171 à 177, 207
-– du Grand Conseil 87
-Science (liberté de la) 30
-Presse v. Médias
-Séances 86, 114
-Procédure
-Secret de fonction 131, 223
-– d’urgence 70, 79
-– garantie de 23, 40
-Sécurité 8, 20, 443, 112, 183, 184, 1902
-– législative 91
-Séparation des pouvoirs
-– parlementaire 91, 109
-– incompatibilités v. incompatibilités
-2
-Profession (libre choix de la) 35
-– principe 2
-– surveillance v. Surveillance
-Programme de législature
-Service public 28, 150
-v. Législature
-Services industriels 168
 Proportionnalité 92, 433
-Signatures
 Proportionnel (système) 54, 81, 140
-– nombre 56, 57, 67, 71, 77
 Propriété
-– récolte des 33, 47
 – garantie de la 34
-Solidarité 11, 1461, 2 , 201, 206
 – accès à la 180
-Sociale (Cohésion et paix) 8, 205 à 211
 Prud’hommes 123
-Souveraineté 2
 Publicité 11, 118, 1282, 1525
-Sphère privée (protection de la) 21
 Quorum 54
-Sport 164, 207, 219
 Rapports 107, 109, 121, 128, 130, 221
-Subsidiarité 133
 Recherche 30, 147, 167, 174, 197
-Surveillance
 Référendum
-– Conseil supérieur de la magistrature 125 à
 – cantonal 45 à 48, 65 à 70
-127
 – communal 45 à 48, 77 à 79
-– des communes 137
 – intercommunal 136
-– des magistrates et magistrats du pouvoir
 Règlement 79, 109
-judiciaire 125
 Réinsertion 186, 214
-– des professions de la santé 173
-– haute 94
 Relations extérieures 92, 106, 144 à 147
-– organes de 221 à 223
 Religion
-Syndicats 36
 – édifices ecclésiastiques 218
-Système majoritaire v. Majoritaire
 – laïcité 3, 193
-– liberté de conscience et de croyance 25
-Système proportionnel cf Proportionnel
-Représentation des femmes et deshommes 50Tâches 412, 133
+– liberté de conscience et de croyance
+25
+Représentation des femmes et deshommes 50
 République et canton
-Tâches publiques 148 - 151, 157 à 220
 – armoiries et devise 7
-Territoire
 – buts 8
-– cantonal 4
 – définition 1
-– organisation du 132 à 143
 – relations extérieures 144
 – territoire 4
-Titularité 48
 Responsabilité
-Torture (interdiction de la) 182
 – de l’Etat 12
-Traités v. Conventions intercantonales
 – financière 143
 – individuelle 1, 9, 13
-Transparence 51, 133, 148
 Ressources
-Transport
 – de l’Etat 154
-– liberté individuelle du choix du mode de
 – naturelles 8, 157
-190
-– privés 190
 Réunion (liberté de) 32
-– publics 190 à 192A
 Révision
-3, 4
-3
-2
-1
-2
-2
-2
-– de la constitution v. Constitution cantonale Travail 15 , 36 , 37 , 149 , 186 , 209 , 216
+– de la constitution v. Constitution
+cantonale
 – des comptes 222
-Traversée du Lac 192A
+Santé 39, 171 à 177, 207
+Science (liberté de la) 30
+Séances 86, 114
+Secret de fonction 131, 223
+Sécurité 8, 20, 443, 112, 183, 184, 1902
+Séparation des pouvoirs
+– incompatibilités v. incompatibilités
+– principe 2
 
 49
 
 131.234
+– surveillance v. Surveillance
+Service public 28, 150
+Services industriels 168
+Signatures
+– nombre 56, 57, 67, 71, 77
+– récolte des 33, 47
+Solidarité 11, 1461, 2 , 201, 206
 
+Sociale (Cohésion et paix) 8, 205 à 211
+Souveraineté 2
+Sphère privée (protection de la) 21
+Sport 164, 207, 219
+Subsidiarité 133
+Surveillance
+– Conseil supérieur de la magistrature
+125 à 127
+– des communes 137
+– des magistrates et magistrats du
+pouvoir judiciaire 125
+– des professions de la santé 173
+– haute 94
+– organes de 221 à 223
+Syndicats 36
+Système majoritaire v. Majoritaire
+Système proportionnel cf Proportionnel
+Tâches 412, 133
+Tâches publiques 148 - 151, 157 à 220
+Territoire
+– cantonal 4
+– organisation du 132 à 143
+
+50
+
+Garantie et publication des constitutions cantonales
+
+Titularité 48
+Torture (interdiction de la) 182
+Traités v. Conventions intercantonales
+Transparence 51, 133, 148
+Transport
+– liberté individuelle du choix du mode
+de 190
+– privés 190
+– publics 190 à 192A
+Travail 15 3, 4 , 363, 372, 1491, 1862, 2092,
+2162
+Traversée du Lac 192A
 Tribunaux
 – généralités 116
 – surveillance 125–127
@@ -3635,16 +3652,10 @@ Urgence
 – état de nécessité 113
 Vie
 – droit à la 18
-
-50
-
-Garantie et publication des constitutions cantonales
-
 – droit à un niveau de vie suffisant 39
 – privée et familiale 21, 502
 Votation 45, 46, 63, 75
 – droit de vote 44, 45
-– droit de vote des personnes de nationalité
-étrangère 483
+– droit de vote des personnes de nationalité étrangère 483
 – élections v. Elections
 – référendum v. Référendum
