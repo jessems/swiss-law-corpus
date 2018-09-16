@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Constitution de la République et canton du Tessin, du 14 décembre 1997"
 lang: "fr"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20171205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20171205-fr-pdf-a.pdf"
+version: "2018-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20180917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20180917-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 de la République et Canton du Tessin
-du 14 décembre 1997 (Etat le 5 décembre 2017)2
+du 14 décembre 1997 (Etat le 17 septembre 2018)2
 
 Préambule
 Le peuple tessinois,
@@ -50,9 +50,7 @@ Souveraineté
 1 La souveraineté du canton appartient à l’ensemble de ses citoyens et
 
 elle est exercée conformément aux règles posées dans la constitution.
-2 Le vote du canton est donné par le peuple à la majorité des bulletins
 
-valables.
 Acceptée en votation populaire du 14 déc. 1997, en vigueur depuis le 1er janv. 1998 (Bulletin
 officiel des lois et des actes d’exécution du canton du Tessin, BU 123 575). Garantie de
 l’Ass. féd. du 3 sept. 1999 (FF 1999 2373, 1998 4818).
@@ -71,6 +69,9 @@ RS 101
 
 Garantie et publication des constitutions cantonales
 
+2 Le vote du canton est donné par le peuple à la majorité des bulletins
+
+valables.
 Art. 3
 Armoiries
 
@@ -117,8 +118,6 @@ Egalité
 1 Nul ne doit subir de discrimination ou tirer avantage du fait de son
 
 origine, de sa race, de sa situation sociale, de ses convictions religieuses, philosophiques ou politiques, ou du fait de son état de santé.
-2 Les femmes et les hommes sont égaux devant la loi.
-
 4
 5
 
@@ -126,13 +125,14 @@ origine, de sa race, de sa situation sociale, de ses convictions religieuses, ph
 
 Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
 Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
-Accepté en votation populaire du 5 juin 2011, en vigueur depuis le 28 juin 2011. Garantie
-de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
+Accepté en votation populaire du 5 juin 2011, en vigueur depuis le 28 juin 2011.
+Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
+2 Les femmes et les hommes sont égaux devant la loi.
 3 Les femmes et les hommes ont droit à un salaire égal pour un travail
 
 de valeur égale.
@@ -274,7 +274,7 @@ personnes qui résident dans le canton depuis leur naissance.
 Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016.
 Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -310,13 +310,14 @@ Buts sociaux
 
 1 Le canton prend des mesures pour que:
 
+a.8 toute personne puisse subvenir à ses besoins par un travail
+exercé dans des conditions équitables, qu’elle soit protégée
+des conséquences du chômage quand il ne peut pas lui être
+imputé, et qu’elle puisse bénéficier de vacances payées;
+
 7
 
-a)
-
-toute personne puisse subvenir à ses besoins par un travail
-exercé dans des conditions équitables moyennant une rémunération qui lui assure un niveau de vie digne, qu’elle soit protégée des conséquences du chômage quand il ne peut pas lui être
-imputé, et qu’elle puisse bénéficier de vacances payées;
+8
 
 b)
 
@@ -331,11 +332,9 @@ pour les personnes physiques et morales suisses d’une façon
 qui contrevienne à l’esprit des traités internationaux conclus
 avec la Confédération;
 
-d)
-
-toute personne puisse trouver un logement approprié à des
-conditions économiquement supportables;
-
+Accepté en votation populaire du 14 juin 2015, en vigueur depuis le
+1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141
+art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
 Accepté en votation populaire du 14 juin 2015, en vigueur depuis le
 1er sept. 2015. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141
 art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
@@ -345,6 +344,11 @@ art. 3, 1383). Voir disp. trans. de cette mod. à la fin du texte.
 131.229
 
 Garantie et publication des constitutions cantonales
+
+d)
+
+toute personne puisse trouver un logement approprié à des
+conditions économiquement supportables;
 
 e)
 
@@ -390,7 +394,7 @@ d’infirmité, de maladie ou de handicap puisse bénéficier des
 soins nécessaires et disposer d’un soutien suffisant;
 
 m) l’environnement naturel soit protégé des atteintes nuisibles et
-soit préservé pour les générations futures.8
+soit préservé pour les générations futures.9
 2 Le canton facilite l’information et en assure le pluralisme; il encou-
 
 rage l’expression artistique et la recherche scientifique.
@@ -404,22 +408,27 @@ Tâches publiques 1 Les tâches publiques sont accomplies par le canton, par les
 
 munes et par d’autres corporations et institutions de droit public dans
 les formes définies par la constitution et par les lois.
-2 Le canton encourage la collaboration et la solidarité entre les com-
 
-munes et favorise un développement équilibré entre les différentes
-régions.
-
-8
+9
 
 6
 
 Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
 Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
+2 Le canton encourage la collaboration et la solidarité entre les com-
+
+munes et favorise un développement équilibré entre les différentes
+régions.
+3 Dans l’accomplissement de leurs tâches publiques, le canton et les
+
+communes fournissent solidairement leur contribution afin de garantir
+à la population une offre adaptée de service public, en particulier en
+matière de structures scolaires et de prestations sociales et sanitaires.10
 Art. 16
 Commune
 1. Garantie
@@ -428,6 +437,7 @@ Commune
 subsidiaire
 
 1 La commune est une collectivité de droit public. Son existence est
+
 garantie.
 2 Elle est autonome dans les limites de la constitution et des lois.
 3 Au niveau local, elle accomplit les tâches publiques générales que la
@@ -465,17 +475,16 @@ intercommunale
 et syndicats
 intercommunaux
 
+10
+
 1 Pour
 
 exercer certaines activités d’intérêt public, les communes
 peuvent se grouper en associations de droit public dotées de la personnalité juridique ou collaborer sous toute autre forme d’organisation, de
 nature publique, mixte ou privée.
-2 Le Conseil d’Etat, peut créer des syndicats intercommunaux dans les
 
-cas et dans les limites prévus par la loi.
-3 Le syndicat intercommunal est une collectivité de droit public créée
-
-pour exercer des activités d’intérêt public et dotée d’un statut approuvé par les communes et par le Conseil d’Etat.
+Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er nov.2017.
+Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 4 3849).
 
 7
 
@@ -483,6 +492,12 @@ pour exercer des activités d’intérêt public et dotée d’un statut approuv
 
 Garantie et publication des constitutions cantonales
 
+2 Le Conseil d’Etat, peut créer des syndicats intercommunaux dans les
+
+cas et dans les limites prévus par la loi.
+3 Le syndicat intercommunal est une collectivité de droit public créée
+
+pour exercer des activités d’intérêt public et dotée d’un statut approuvé par les communes et par le Conseil d’Etat.
 Art. 20
 Fusion et
 division de
@@ -491,15 +506,15 @@ communes
 1 Les communes ne peuvent ni fusionner avec d’autres communes ni
 
 se diviser sans le consentement de leurs citoyens et sans l’approbation
-du Grand Conseil.9
+du Grand Conseil.11
 2 Le canton favorise la fusion des communes.
 3 Le Grand Conseil peut décider de la fusion et de la séparation de
 
-communes aux conditions prévues par la loi.10
+communes aux conditions prévues par la loi.12
 4 Les communes conviennent directement des modifications de leurs
 
 frontières et des cessions de territoire de peu d’importance, sous
-réserve de la ratification du Conseil d’Etat.11
+réserve de la ratification du Conseil d’Etat.13
 Art. 21
 Districts
 
@@ -523,25 +538,15 @@ des biens bourgeoisiaux dans l’intérêt commun.
 Art. 23
 Surveillance
 
-Les communes, les syndicats intercommunaux, les bourgeoisies et les
-autres collectivités de droit public sont soumis à la surveillance du
-canton. La loi en réglemente les modalités et les limites.
-
-Communautés
-religieuses
-
-1 L’Eglise
-
-Art. 24
-
-9
-10
 11
+12
+13
 
 8
 
-catholique apostolique romaine et l’Eglise évangélique
-réformée ont la personnalité de droit public et s’organisent librement.
+Les communes, les syndicats intercommunaux, les bourgeoisies et les
+autres collectivités de droit public sont soumis à la surveillance du
+canton. La loi en réglemente les modalités et les limites.
 
 Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
@@ -550,9 +555,18 @@ Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1, ch. 5 2725).
 Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
+
+Art. 24
+Communautés
+religieuses
+
+1 L’Eglise
+
+catholique apostolique romaine et l’Eglise évangélique
+réformée ont la personnalité de droit public et s’organisent librement.
 
 2 La loi peut conférer la personnalité de droit public à d’autres com-
 
@@ -597,7 +611,7 @@ Art. 28
 tions cantonales et communales.
 2 II inclut le droit de signer les demandes d’initiative, de référendum,
 
-de révocation du Conseil d’Etat et de révocation de la Municipalité.12
+de révocation du Conseil d’Etat et de révocation de la Municipalité.14
 3 Le droit de vote s’exerce au lieu du domicile, sous réserve des ex-
 
 ceptions prévues par la loi.
@@ -610,11 +624,7 @@ une autorité cantonale.
 2 Toute personne qui est domiciliée dans la commune est éligible à
 
 une autorité communale.
-3 Les motifs d’exclusion sont déterminés par la loi.
-4 La loi fixe le délai dans lequel l’élu non domicilié dans le canton doit
-
-s’y établir.
-12
+14
 
 Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
 de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
@@ -625,7 +635,11 @@ de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
 Garantie et publication des constitutions cantonales
 
-Art. 29a13
+3 Les motifs d’exclusion sont déterminés par la loi.
+4 La loi fixe le délai dans lequel l’élu non domicilié dans le canton doit
+
+s’y établir.
+Art. 29a15
 4. Inéligibilité et
 révocation
 
@@ -641,7 +655,7 @@ des crimes ou des délits contraires à la dignité de la charge.
 conditions d’éligibilité.
 Art. 30
 5. Tessinois de
-l’étranger14
+l’étranger16
 
 Le Tessinois de l’étranger acquiert les droits politiques à l’âge de dixhuit ans révolus. La loi règle l’exercice de ces droits.
 
@@ -677,8 +691,8 @@ facilité de vote
 une votation.
 2 L’exercice du droit de vote doit être facilité.
 
-13
-14
+15
+16
 
 10
 
@@ -687,9 +701,9 @@ Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899
 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
 Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
-Titre Vbis 15
+Titre Vbis 17
 
 131.229
 
@@ -738,13 +752,13 @@ de l’équilibre financier.
 doit obtenir la majorité qualifiée des deux tiers des votants.
 
 Titre VI
-Elections, initiative populaire, référendum et révocation16
+Elections, initiative populaire, référendum et révocation18
 Art. 35
 Elections par le
 peuple
 
-15
-16
+17
+18
 
 1 Sont élus par le peuple, en une circonscription unique formée par le
 
@@ -784,7 +798,7 @@ les députés au Conseil national.
 
 rale correspondant à sa juridiction; est inéligible le citoyen condamné
 à une peine privative de liberté ou pécuniaire pour des crimes ou des
-délits contraires à la dignité de la charge.17
+délits contraires à la dignité de la charge.19
 3 Sont élus par le peuple de la commune:
 
 a.
@@ -835,7 +849,7 @@ g.
 les membres du Conseil de la magistrature qu’il lui appartient
 d’élire;
 
-h.18 les jurés cantonaux.
+h.20 les jurés cantonaux.
 2 Pour les fonctions prévues au 1er alinéa, lettres a à f, l’élection a lieu
 
 après leur mise au concours et après qu’une commission d’experts
@@ -847,22 +861,21 @@ populaire
 législative
 1. Principe
 
-17
-18
+19
+20
 
 12
 
 1 Sept mille citoyens ayant le droit de vote peuvent en tout temps
 
-présenter au Grand Conseil une demande d’initiative en matière
-législative.
+présenter au Grand Conseil une demande d’initiative en matière législative.
 
 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
 Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -972,7 +985,7 @@ plus de trois ans après l’élection générale.
 
 la date de la publication de la demande de révocation dans la Feuille
 officielle.
-Art. 44a19
+Art. 44a21
 Révocation de la
 Municipalité
 
@@ -986,18 +999,18 @@ ou la dernière année de la législature.
 ayant le droit de vote en matière communale dans les soixante jours
 suivant sa publication officielle dans la commune.
 
-19
+21
 
 14
 
 Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
 de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
-Art. 4520
+Art. 4522
 Procédure
 
 La loi fixe la procédure en matière de votations et d’élections,
@@ -1020,7 +1033,7 @@ dans la Feuille officielle.
 
 votation sur la révocation de la Municipalité a lieu dans les
 soixante jours suivant la publication officielle, dans la commune, de
-l’aboutissement de la demande de révocation.21
+l’aboutissement de la demande de révocation.23
 
 Titre VII
 Rapports avec la Confédération, les cantons
@@ -1047,11 +1060,11 @@ au premier tour.
 2 Est inéligible le citoyen condamné à une peine privative de liberté ou
 
 pécuniaire pour des crimes ou des délits contraires à la dignité de la
-charge.22
+charge.24
 
-20
-21
 22
+23
+24
 
 Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 4 fév. 2011. Garantie
 de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
@@ -1070,21 +1083,21 @@ Art. 49
 Coopération
 transfrontalière
 et principe de la
-norme minimale23
+norme minimale25
 
 1 Le canton facilite et encourage la coopération transfrontalière.
 2 Si l’Etat étranger limite sur son territoire, par des règlements internes
 
 ou des dispositifs dissuasifs, l’application de traités internationaux
 qu’il a conclus avec la Confédération, le canton appliquera les mêmes
-normes minimales, en vertu du principe de la réciprocité.24
+normes minimales, en vertu du principe de la réciprocité.26
 Art. 50
 
 Mandat aux
 autorités et lutte
 contre
 la sous-enchère
-salariale25
+salariale27
 
 1 Dans les rapports avec la Confédération, les autres cantons et les
 
@@ -1098,7 +1111,7 @@ sur le territoire du canton, en favorisant une saine complémentarité
 professionnels entre les travailleurs suisses et les travailleurs étrangers
 et en évitant le remplacement de la main-d’œuvre indigène par la
 main-d’œuvre étrangère (effet de substitution) et la sous-enchère
-salariale.26
+salariale.28
 
 Titre VIII Autorités
 A. Dispositions communes
@@ -1112,10 +1125,10 @@ Art. 52
 
 Elections
 
-23
-24
 25
 26
+27
+28
 
 16
 
@@ -1131,7 +1144,7 @@ Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
 Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 1er avr. 2018.
 Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 2, 2017 5481).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -1145,7 +1158,7 @@ Art. 54
 Incompatibilités
 
 1 Nul ne peut être simultanément Conseiller d’Etat, député au Grand
-Conseil ou magistrat de l’ordre judiciaire cantonal ou fédéral.27
+Conseil ou magistrat de l’ordre judiciaire cantonal ou fédéral.29
 
 Les Conseillers d’Etat et les magistrats de l’ordre judiciaire ne peuvent être simultanément membres du Conseil des Etats ou du Conseil
 national, ni membres d’une Municipalité. Les Conseillers d’Etat ne
@@ -1189,7 +1202,7 @@ l’autorité législative du canton.
 naux et il exerce les prérogatives de la souveraineté que la constitution
 ne réserve pas explicitement à une autre autorité.
 
-27
+29
 
 Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013.
 Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
@@ -1260,10 +1273,10 @@ fixe la rémunération des magistrats et des employés de la
 fonction publique;
 
 m. procède aux nominations qui lui sont attribuées par la constitution et par les lois;
-n.28 met un terme à la charge du membre du Grand Conseil ou du
+n.30 met un terme à la charge du membre du Grand Conseil ou du
 Conseil d’Etat qui ne remplit pas les conditions d’éligibilité;
 
-28
+30
 
 18
 
@@ -1284,11 +1297,11 @@ et celles qui comportent une dépense soumise à référendum;
 Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 1er mars 2015.
 Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
-r.29 exerce les droits d’initiative et de référendum que la Constitution fédérale attribue au canton.
+r.31 exerce les droits d’initiative et de référendum que la Constitution fédérale attribue au canton.
 2 Chaque membre du Grand Conseil a le droit d’initiative en matière
 
 de révision partielle de la constitution et en matière législative.
@@ -1341,7 +1354,7 @@ Conseil d’Etat
 
 vernementale et executive du canton.
 
-29
+31
 
 Acceptée en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
@@ -1389,7 +1402,7 @@ l’exercice est répété jusqu’à la répartition de tous les sièges.
 survenue au cours de la période administrative, en particulier si un
 groupe ne propose pas de successeur lorsque la liste des candidats est
 épuisée.
-Art. 6730
+Art. 6732
 Art. 68
 Séances
 
@@ -1410,14 +1423,14 @@ rééligibles.
 ses membres; toute révocation, suspension ou modification d’actes
 individuels et concrets est décidée à la majorité de quatre voix au
 moins.
-30
+32
 
 20
 
 Abrogé en votation populaire du 9 fév. 2014, avec effet au 1er mars 2015. Garantie de
 l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -1564,7 +1577,7 @@ compétence de statuer en première instance, et à des autorités administrativ
 
 22
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -1590,7 +1603,7 @@ d.
 
 le Tribunal des expropriations.
 
-e.31 …
+e.33 …
 2 Les décisions de première instance peuvent être prises par des autori-
 
 tés administratives.
@@ -1627,7 +1640,7 @@ et fixe les conditions de formation professionnelle ainsi que l’âge
 maximum des magistrats.
 Art. 81
 
-Durée du mandat 1 La durée du mandat des magistrats est de dix ans.32
+Durée du mandat 1 La durée du mandat des magistrats est de dix ans.34
 et élection
 2 Les juges de paix sont élus selon le système majoritaire dans les
 
@@ -1635,8 +1648,8 @@ circonscriptions uninominales et selon le système proportionnel dans
 les autres.
 3 La loi règle l’élection des magistrats qui ressortit au Grand Conseil.
 
-31
-32
+33
+34
 
 Abrogée en votation populaire du 25 sept. 2005, avec effet au 14 juil. 2006. Garantie de
 l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
@@ -1705,19 +1718,19 @@ votation unique, s’ils veulent la révision totale et si le projet doit être
 
 les règles prévues pour l’élection du Grand Conseil; elle comprend le
 même nombre de députés que le Grand Conseil et reste en charge
-pendant cinq ans au maximum.33
+pendant cinq ans au maximum.35
 4 Le Conseil d’Etat et le Grand Conseil appliquent la procédure prévue
 
 pour la législation cantonale.
 
-33
+35
 
 24
 
 Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -1801,7 +1814,7 @@ projet dans les cinq ans suivant la publication des résultats de la votation pr
 
 les délibérations dans les 18 mois suivant la publication de
 l’aboutissement de la demande d’initiative populaire dans la Feuille
-officielle ou suivant la présentation du message du Conseil d’Etat.34
+officielle ou suivant la présentation du message du Conseil d’Etat.36
 Art. 90
 Votations
 
@@ -1842,14 +1855,14 @@ la constitution sont abrogées.
 prévoit plus restent en vigueur. Leur modification suit les règles de la
 nouvelle procédure.
 
-34
+36
 
 26
 
 Accepté en votation populaire du 25 sept. 2005, en vigueur depuis le 25 sept. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 5 2725).
 
-République et canton du Tessin. Cst
+République et canton du Tessin. Constitution
 
 131.229
 
@@ -1881,7 +1894,7 @@ magistrats
 L’ancien droit régit la durée du mandat des autorités et des magistrats,
 ainsi que la procédure de leur remplacement, jusqu’à l’expiration de
 cette durée.
-Art 9635
+Art 9637
 
 Disposition
 transitoire ad
@@ -1889,13 +1902,13 @@ art. 9a
 
 L’art. 9a entre en vigueur en même temps que la loi d’application.
 
-Disposition transitoire36
+Disposition transitoire38
 Les modifications de lois rendues nécessaires par le nouvel art. 13, al.
 3, et la modification de l’art. 14, al. 1, let. a, de la constitution entrent
 en vigueur au plus tard le 1er janvier 2016.
 
-35
-36
+37
+38
 
 Accepté en votation populaire du 22 sept. 2013, en vigueur depuis le 1er juil 2016.
 Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 8, 2014 8899).
@@ -1910,7 +1923,6 @@ Garantie et publication des constitutions cantonales
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution.
-
 Amnistie 59o
 Administration
 – dirigée par le Conseil d’Etat 70d
@@ -2010,11 +2022,13 @@ Conseil d’Etat 65–72
 – révocation 29a
 – rôle lors d’une révision de la constitution
 83– 85, 89, 93
-
-Tessin
-
 – surveillance par le Grand Conseil 572,
 591e, 591g,
+
+République et canton du Tessin. Constitution
+
+131.229
+
 – séances 68
 Cf. aussi Election/s, Incompatibilités
 Constitution
@@ -2069,10 +2083,9 @@ national 35, 48
 – Grand Conseil 35, 52, 58
 – juges de paix 81
 – Municipalité et Conseil communal 18
-
-131.229
 – par le Grand Conseil 36
 – par le peuple 35
+
 – procédure 45
 Eligibilité 29
 Employé(e)s de la fonction publique
@@ -2125,12 +2138,12 @@ Initiative/s
 – constitutionnelle 592, 711
 – contre-projet du Grand conseil 40
 – demande d’ 28
+– garantie du droit d’ 174, 282
+– législative 37, 41, 71
 
 29
 
 131.229
-– garantie du droit d’ 174, 282
-– législative 37, 41, 71
 – populaires et référendum 35–46
 – recevabilité 38
 – votations 46
@@ -2185,12 +2198,12 @@ Ordre pubic 70g
 Organisations
 – économiques 26
 – professionnelles 26
+Parenté
 
 30
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
-Parenté
 – incompatibilités liées à la 54
 Partis
 – consultation des 712
@@ -2244,11 +2257,11 @@ religieuse 82m
 Révision de la constitution
 – totale 82, 83, 84, 89, 90
 – partielle 821, 85, 874, 88, 892, 903, 592,
-
-Tessin
-
 – Assemblée constituante 84
 – contre-projet 88
+
+République et canton du Tessin. Constitution
+
 – délais 89
 – recevabilité, forme 86, 87
 – votations 90
@@ -2260,6 +2273,7 @@ Révocation
 Salaire minimal 133
 – minimal 133
 – sous-enchère salariale 502
+Service public 153
 Surveillance
 – haute du Grand Conseil 572
 – magistrat 791
@@ -2299,4 +2313,4 @@ Cf. aussi Elections, Initiative/s, Référendum
 
 32
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales

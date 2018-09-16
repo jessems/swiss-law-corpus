@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997"
 lang: "de"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20171205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20171205-de-pdf-a.pdf"
+version: "2018-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20180917/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20180917-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 von Republik und Kanton Tessin
-vom 14. Dezember 1997 (Stand am 5. Dezember 2017)2
+vom 14. Dezember 1997 (Stand am 17. September 2018)2
 
 Präambel
 Das Tessiner Volk,
@@ -301,18 +301,8 @@ auch Anspruch auf eine seinen Fähigkeiten entsprechende, unentgeltliche Schulbi
 ges Dasein sichert. Ist ein Mindestlohn nicht durch einen Gesamtarbeitsvertrag garantiert, der allgemeinverbindlich ist oder der einen
 obligatorischen Mindestlohn vorsieht, so wird ein solcher vom Staatsrat festgelegt in Form eines prozentualen Anteils des nationalen Medianlohnes für die entsprechende Art der Aufgabe im entsprechenden
 Wirtschaftszweig.7
-Art. 14
-Sozialziele
-
-1 Der Kanton setzt sich dafür ein, dass:
-
-a)
 
 7
-
-jeder seinen Lebensunterhalt durch Arbeit zu angemessenen
-Bedingungen bestreiten kann, gegen die Folgen von unverschuldeter Arbeitslosigkeit geschützt ist und in den Genuss
-von bezahlten Ferien gelangt;
 
 Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015.
 Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3 1499). Siehe auch
@@ -323,6 +313,19 @@ die UeB dieser Änd. am Schluss dieses Textes.
 131.229
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Art. 14
+Sozialziele
+
+1 Der Kanton setzt sich dafür ein, dass:
+
+a)8 jeder seinen Lebensunterhalt durch Arbeit zu angemessenen
+Bedingungen bestreiten kann, gegen die Folgen von unverschuldeter Arbeitslosigkeit geschützt ist und in den Genuss
+von bezahlten Ferien gelangt;
+
+8
+
+6
 
 b)
 
@@ -373,26 +376,23 @@ k)
 
 eine gesunde berufliche Komplementarität von schweizerischen und ausländischen Arbeitnehmerinnen und Arbeitnehmern gefördert wird;
 
+Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3 1499). Siehe auch
+die UeB dieser Änd. am Schluss dieses Textes.
+
+Republik und Kanton Tessin. Verfassung
+
 l)
+
+131.229
 
 jede Person, die wegen Alter, Gebrechlichkeit, Krankheit oder
 Behinderung der Hilfe bedarf, die notwendige Pflege und ausreichende Unterstützung erhält;
 
-m) die natürliche Umwelt vor schädlichen und belastenden Einwirkungen geschützt und für die künftigen Generationen erhalten wird.8
+m) die natürliche Umwelt vor schädlichen und belastenden Einwirkungen geschützt und für die künftigen Generationen erhalten wird.9
 2 Der Kanton fördert den Informationsfluss und sichert dessen Viel-
 
 falt. Er fördert die Kunst und die wissenschaftliche Forschung.
-8
-
-6
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit
-1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33
-Art. 2, 2017 5849).
-
-Republik und Kanton Tessin. Verfassung
-
-131.229
 
 Titel IV: Gesellschaftliche Institutionen
 Art. 15
@@ -405,6 +405,11 @@ und von anderen öffentlich-rechtlichen Körperschaften und Institutionen nach M
 2 Der Kanton fördert die Zusammenarbeit und die Solidarität unter den
 
 Gemeinden und setzt sich für eine ausgeglichene Entwicklung zwischen den Regionen ein.
+3 Der Kanton und die Gemeinden leisten bei der Wahrnehmung der
+
+öffentlichen Aufgaben gemeinsam ihren Beitrag, um der Bevölkerung
+ein angemessenes Angebot an öffentlichen Dienstleistungen zu gewährleisten, insbesondere im Bereich der schulischen Einrichtungen
+und der Leistungen im Sozial- und Gesundheitswesen.10
 Art. 16
 Gemeinde
 1. Garantie
@@ -428,6 +433,20 @@ Gemeindevorstand. Nach Massgabe des Gesetzes kann sie einen Gemeinderat einsetze
 2 Die Gemeindeversammlung besteht aus den in Gemeindeangelegen-
 
 heiten Stimmberechtigten.
+9
+10
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
+Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
+Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Nov. 2017.
+Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 4 3725).
+
+7
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 3 Der Gemeindevorstand ist die Behörde, welche die Gemeinde ver-
 
 waltet und vertritt.
@@ -458,13 +477,6 @@ Gemeindeverbünden
 die Gemeinden zu Vereinigungen des öffentlichen Rechts mit eigener
 Rechtspersönlichkeit zusammenschliessen. Sie können auch andere
 öffentliche, private oder gemischte Organisationsformen wählen.
-
-7
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 2 Der
 
 Staatsrat kann in den vom Gesetz vorgesehenen Fällen und
@@ -482,16 +494,34 @@ Gemeinden
 1 Ohne die Zustimmung ihrer Bürgerinnen und Bürger und die Ge-
 
 nehmigung durch den Grossen Rat sind die Gemeinden nicht befugt,
-sich mit anderen Gemeinden zusammenzuschliessen oder sich aufzuteilen.9
+sich mit anderen Gemeinden zusammenzuschliessen oder sich aufzuteilen.11
 2 Der Kanton fördert den Zusammenschluss von Gemeinden.
 3 Unter
 
 den vom Gesetz vorgesehenen Voraussetzungen kann der
-Grosse Rat den Zusammenschluss von zwei oder mehreren Gemeinden oder die Aufteilung von Gemeinden beschliessen.10
+Grosse Rat den Zusammenschluss von zwei oder mehreren Gemeinden oder die Aufteilung von Gemeinden beschliessen.12
 
 4 Unter Vorbehalt der Genehmigung des Grossen Rates vereinbaren
 
-die Gemeinden direkt Änderungen ihrer Grenzen und Gebietsabtretungen, soweit diese von untergeordneter Bedeutung sind.11
+die Gemeinden direkt Änderungen ihrer Grenzen und Gebietsabtretungen, soweit diese von untergeordneter Bedeutung sind.13
+
+11
+12
+13
+
+8
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
+
 Art. 21
 Bezirke
 
@@ -513,36 +543,18 @@ Rahmen der vom Gesetz festgelegten Grenzen autonom.
 
 und Gemeinden sowie mit anderen Körperschaften, um im allgemeinen Interesse die rationelle Nutzung der Güter der Bürgergemeinden
 zu gewährleisten.
-
-9
-10
-11
-
-8
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-Republik und Kanton Tessin. Verfassung
-
-131.229
-
 Art. 23
 Aufsicht
 
 Die Gemeinden, die Gemeindeverbände, die Bürgergemeinden und
 die anderen Körperschaften des öffentlichen Rechts unterstehen der
 Aufsicht des Kantons. Das Gesetz regelt deren Modalitäten und Grenzen.
-Art. 24
 
 Religionsgemeinschaften
 
 1 Die römisch-katholische und die evangelisch-reformierte Kirche sind
 
+Art. 24
 mit öffentlich-rechtlicher Rechtspersönlichkeit ausgestattet und organisieren sich selbständig.
 2 Das Gesetz kann anderen Religionsgemeinschaften die Öffentlich-
 
@@ -559,6 +571,12 @@ Berufsverbände
 
 Der Kanton anerkennt die soziale Funktion der Gewerkschaften und
 der Wirtschafts- und Berufsverbände und fördert ihre Tätigkeit.
+
+9
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Titel V: Politische Rechte und Pflichten
 Art. 27
@@ -581,19 +599,7 @@ kommunalen Abstimmungen und Wahlen.
 2 Es beinhaltet zudem das Recht, Initiativ- und Referendumsbegehren
 
 sowie Begehren um Abberufung des Staatsrates und um Abberufung
-des Gemeindevorstands zu unterzeichnen.12
-
-12
-
-Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-
-9
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
+des Gemeindevorstands zu unterzeichnen.14
 3 Das Stimmrecht wird unter Vorbehalt der vom Gesetz bestimmten
 
 Ausnahmen in der Wohnsitzgemeinde ausgeübt.
@@ -610,7 +616,7 @@ meinde Wohnsitz hat.
 4 Das Gesetz bestimmt, innert welcher Frist ein Gewählter mit ausser-
 
 kantonalem Wohnsitz im Kanton Wohnsitz nehmen muss.
-Art. 29a13
+Art. 29a15
 4. Nichtwählbarkeit und
 Amtsenthebung
 
@@ -622,33 +628,12 @@ Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt
 worden sind.
 2 Wer sich als nicht wählbar erweist, wird des Amtes enthoben.
 
-Art. 30
-5. Tessiner im
-Ausland14
-
-Die Tessiner im Ausland erwerben die politischen Rechte mit dem
-vollendeten 18. Altersjahr. Das Gesetz regelt die Ausübung dieser
-Rechte.
-
-Stimmgeheimnis
-
-1 Das Stimmgeheimnis ist unantastbar.
-
-Art. 31
-2 Damit die Freiheit der Stimmberechtigten gewährleistet ist, sorgt das
-
-Gesetz dafür, dass die Kontrolle von Abstimmungen verhindert wird.
-Art. 32
-Stimmpflicht
-
-13
 14
+15
 
 10
 
-Die Teilnahme an den Abstimmungen und Wahlen ist eine Bürgerpflicht.
-
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
@@ -657,12 +642,32 @@ Republik und Kanton Tessin. Verfassung
 
 131.229
 
-Art. 33
+Art. 30
+5. Tessiner im
+Ausland16
+
+Die Tessiner im Ausland erwerben die politischen Rechte mit dem
+vollendeten 18. Altersjahr. Das Gesetz regelt die Ausübung dieser
+Rechte.
+Art. 31
+
+Stimmgeheimnis
+
+1 Das Stimmgeheimnis ist unantastbar.
+2 Damit die Freiheit der Stimmberechtigten gewährleistet ist, sorgt das
+
+Gesetz dafür, dass die Kontrolle von Abstimmungen verhindert wird.
+Art. 32
+Stimmpflicht
+
+Die Teilnahme an den Abstimmungen und Wahlen ist eine Bürgerpflicht.
+
 Pflicht zur
 Amtsannahme
 
 1 Wer vom Volk in ein Amt gewählt wird, ist verpflichtet, das Mandat
 
+Art. 33
 anzunehmen.
 2 Das Gesetz kann die Annahme für obligatorisch erklären.
 
@@ -672,7 +677,7 @@ gen.
 Stimmabgabe
 2 Die Ausübung des Stimmrechts muss erleichtert werden.
 
-Titel Vbis:15 Finanzordnung
+Titel Vbis:17 Finanzordnung
 Art. 34bis
 Allgemeine
 Grundsätze
@@ -688,8 +693,22 @@ Tragbarkeit und die Modalitäten der Finanzierung zu prüfen.
 
 Aufgabe ist regelmässig darauf zu überprüfen, ob sie noch
 notwendig und nützlich und ob sie finanziell tragbar ist.
-Art. 34ter
 
+16
+17
+
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+11
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Art. 34ter
 Schuldenbremse: 1 Voranschlag und Staatsrechnung müssen grundsätzlich im GleichGrundsätze und
 Massnahmen für gewicht sein.
 das Haushalts2 Ein Fehlbetrag kann im Rahmen der im Gesetz festgelegten Schrangleichgewicht
@@ -709,23 +728,12 @@ möglich, so müssen die Fehlbeträge innerhalb der vom Gesetz festgelegten Fris
 5 Der Kanton ergreift rechtzeitig die notwendigen Massnahmen zur
 
 Erhaltung des finanziellen Gleichgewichts.
-15
-
-Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-
-11
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 6 Die Erhöhung des kantonalen Steuerfusses bedarf der Zustimmung
 
 von zwei Dritteln der Stimmen im Grossen Rat.
 
 Titel VI: Wahlen, Volksinitiative, Referendum und
-Abberufung16
+Abberufung18
 Art. 35
 Volkswahlen
 
@@ -758,8 +766,20 @@ die Vertreter im Nationalrat.
 der mit dem Gerichtsbezirk übereinstimmt; nicht wählbar sind Bürger,
 die wegen eines Verbrechens oder Vergehens, das mit der Würde des
 Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt
-worden sind.17
+worden sind.19
 3 In der Gemeinde werden vom Volk gewählt:
+
+18
+19
+
+12
+
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+Republik und Kanton Tessin. Verfassung
 
 a)
 
@@ -773,14 +793,11 @@ c)
 
 der Gemeindepräsident.
 
+131.229
+
 Art. 36
 Wahlen durch
 den Grossen Rat
-
-16
-17
-
-12
 
 1 Vom Grossen Rat werden gewählt;
 
@@ -809,20 +826,11 @@ f)
 
 der Jugendrichter;
 
-Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-
-Republik und Kanton Tessin. Verfassung
-
 g)
-
-131.229
 
 die in seine Zuständigkeit fallenden Mitglieder des Richterrates;
 
-h)18 die kantonalen Geschworenen.
+h)20 die kantonalen Geschworenen.
 2 Die Wahl in die Ämter gemäss Abs. l Bst. a–f erfolgt nach Aus-
 
 schreibung der Stelle und nachdem eine Kommission, die vom Grossen Rat gewählt wird und aus unabhängigen Experten besteht, die
@@ -846,18 +854,29 @@ des Initiativbegehrens im Amtsblatt gesammelt werden.
 Art. 38
 2. Gültigkeit
 
+20
+
 Wird die Unterschriftenzahl erreicht, so überprüft der Grosse Rat
 zunächst die Gültigkeit der Initiative. Dabei überprüft er innert eines
 Jahres nach der Veröffentlichung des Zustandekommens im Amtsblatt
 die Übereinstimmung mit dem übergeordneten Recht, die Einheit der
 Form und der Materie und die Durchführbarkeit.
 
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+13
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Art. 39
 3. Form des
 Begehrens
 
 1 Die Volksinitiative kann in der Form eines ausgearbeiteten Entwurfs
 
-Art. 39
 oder der allgemeinen Anregung eingereicht werden.
 2 Im ersten Fall wird sie dem Volk zur Abstimmung unterbreitet, wenn
 
@@ -870,30 +889,19 @@ werden.
 Art. 40
 4. Abstimmungsverfahren
 
-18
-
 Stellt der Grosse Rat der Volksinitiative einen eigenen Gegenvorschlag gegenüber, so müssen die Stimmberechtigten in einer einzigen
 Abstimmung entscheiden, ob sie gegenüber dem geltenden Recht die
 Volksinitiative oder den Gegenvorschlag vorziehen; sie können auch
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-13
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 beide Vorschläge annehmen oder ablehnen und darüber befinden,
 welche der beiden Vorlagen sie vorziehen, wenn beide angenommen
 werden.
-Art. 41
+
 Gesetzesinitiative der
 Gemeinden
 
 1 Ein Fünftel der Gemeinden kann beim Grossen Rat jederzeit eine
 
+Art. 41
 Gesetzesinitiative einreichen.
 2 In Bezug auf die Form des Begehrens und das Abstimmungsverfah-
 
@@ -921,10 +929,17 @@ Beschlüsse über den Beitritt zu einer Vereinbarung des öffentlichen Rechts mi
 Art. 43
 Dringlichkeitsklausel
 
+14
+
 1 Die als dringlich beurteilten Gesetze und rechtsetzenden Dekrete mit
 
 allgemeinverbindlichem Charakter treten sofort in Kraft, wenn die
 Mehrheit der Mitglieder des Grossen Rates dies beschliesst.
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
+
 2 Der
 
 dringliche Beschluss tritt ein Jahr nach seinem Inkrafttreten
@@ -945,14 +960,7 @@ eingereicht werden.
 3 Die Unterschriften müssen innert 60 Tagen nach der Veröffentli-
 
 chung des Abberufungsbegehrens im Amtsblatt gesammelt werden.
-
-14
-
-Republik und Kanton Tessin. Verfassung
-
-131.229
-
-Art. 44a19
+Art. 44a21
 Abberufung des
 Gemeindevorstands
 
@@ -966,7 +974,7 @@ gehren um Abberufung eingereicht werden.
 
 sechzig Tagen seit der Publikation im amtlichen Publikationsorgan der
 Gemeinde die Zustimmung von mindestens 30 Prozent der Stimmberechtigten findet.
-Art. 4520
+Art. 4522
 Ausführungsbestimmungen
 
 Das Gesetz enthält die Ausführungsbestimmungen betreffend Abstimmungen, Wahlen, Initiativen, Referenden sowie Begehren um
@@ -982,28 +990,10 @@ Beratungen im Grossen Rat stattfinden.
 2 Die Volksabstimmung muss auf jeden Fall spätestens zwei Jahre
 
 nach Veröffentlichung des Zustandekommens der Initiative im Amtsblatt stattfinden.
-3 Die Abstimmung über die Abberufung des Gemeindevorstands muss
 
-innert sechzig Tagen seit der Veröffentlichung des Zustandekommens
-des Begehrens im amtlichen Publikationsorgan der Gemeinde erfolgen.21
-
-Titel VII:
-Verhältnis zum Bund, zu den Kantonen und zu den
-Nachbarländern
-Art. 47
-Verhältnis zum
-Bund und zu den
-Kantonen
-19
-20
 21
+22
 
-1 Der Kanton wirkt mit solidarischem Einsatz bei der Verwirklichung
-
-der gemeinsamen Interessen des Bundes und der Kantone mit.
-
-Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
@@ -1015,6 +1005,22 @@ Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
+3 Die Abstimmung über die Abberufung des Gemeindevorstands muss
+
+innert sechzig Tagen seit der Veröffentlichung des Zustandekommens
+des Begehrens im amtlichen Publikationsorgan der Gemeinde erfolgen.23
+
+Titel VII:
+Verhältnis zum Bund, zu den Kantonen und zu den
+Nachbarländern
+Art. 47
+Verhältnis zum
+Bund und zu den
+Kantonen
+
+1 Der Kanton wirkt mit solidarischem Einsatz bei der Verwirklichung
+
+der gemeinsamen Interessen des Bundes und der Kantone mit.
 2 Zu diesem Zweck pflegt der Staatsrat die Beziehungen zu den Tessi-
 
 ner Vertretern in der Bundesversammlung.
@@ -1029,12 +1035,19 @@ absolute Mehr.
 2 Nicht wählbar sind Bürger, die wegen eines Verbrechens oder Ver-
 
 gehens, das mit der Würde des Amtes nicht vereinbar ist, zu einer
-Freiheits- oder Geldstrafe verurteilt worden sind.22
+Freiheits- oder Geldstrafe verurteilt worden sind.24
 Art. 49
 Grenzüberschreitende
 Zusammenarbeit
 und Grundsatz
-des Minimalstandards23
+des Minimalstandards25
+
+23
+24
+25
+26
+
+16
 
 1 Der Kanton erleichtert und fördert die grenzüberschreitende Zusam-
 
@@ -1043,36 +1056,12 @@ menarbeit.
 
 lungen oder Umsetzungsmassnahmen den internen Vollzug völkerrechtlicher Verträge, die mit dem Bund geschlossen wurden, ein, so
 wendet der Kanton unter Beachtung des Grundsatzes der Reziprozität
-bei der Umsetzung der Verträge dieselben Mindeststandards an.24
-Art. 50
+bei der Umsetzung der Verträge dieselben Mindeststandards an.26
 
-1 In den Beziehungen zum Bund, zu den anderen Kantonen und zu den
-Auftrag an die
-Behörden und
-Bekämpfung von Nachbarländern müssen die Behörden die Identität, die Autonomie,
-Lohndumping25 die Sozialziele und die wirtschaftlichen Interessen des Kantons för-
-
-dern und schützen.
-2 In den Beziehungen mit den Nachbarländern wirken die Behörden
-
-auf den Arbeitsmarkt entsprechend den Bedürfnissen der im Kantonsgebiet lebenden Personen ein, indem sie die gesunde berufliche Komplementarität von schweizerischen und ausländischen Arbeitnehmerinnen und Arbeitnehmern fördern und den Ersatz
-inländischer Arbeitskräfte durch ausländische (Verdrängungseffekt)
-sowie den Wettlauf um Lohnsenkungen (Lohndumping) vermeiden.26
-
-22
-23
-24
-25
-26
-
-16
-
+Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2018 33 Art. 2, 2017 5849).
-Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
-Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
-Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
-Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
 Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
 Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
 Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
@@ -1081,6 +1070,20 @@ Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
 Republik und Kanton Tessin. Verfassung
 
 131.229
+
+Art. 50
+1 In den Beziehungen zum Bund, zu den anderen Kantonen und zu den
+Auftrag an die
+Behörden und
+Bekämpfung von Nachbarländern müssen die Behörden die Identität, die Autonomie,
+Lohndumping27 die Sozialziele und die wirtschaftlichen Interessen des Kantons för-
+
+dern und schützen.
+2 In den Beziehungen mit den Nachbarländern wirken die Behörden
+
+auf den Arbeitsmarkt entsprechend den Bedürfnissen der im Kantonsgebiet lebenden Personen ein, indem sie die gesunde berufliche Komplementarität von schweizerischen und ausländischen Arbeitnehmerinnen und Arbeitnehmern fördern und den Ersatz
+inländischer Arbeitskräfte durch ausländische (Verdrängungseffekt)
+sowie den Wettlauf um Lohnsenkungen (Lohndumping) vermeiden.28
 
 Titel VIII: Behörden
 A. Gemeinsame Bestimmungen
@@ -1108,7 +1111,25 @@ Unvereinbarkeit
 1 Niemand darf gleichzeitig Staatsrat, Mitglied des Grossen Rates und
 
 Mitglied einer richterlichen Behörde des Kantons oder des Bundes
-sein.27
+sein.29
+
+27
+28
+29
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
+Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
+Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018.
+Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2, 2017 5849).
+Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+17
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Die Staatsräte und die Mitglieder der richterlichen Behörden dürfen
 
 nicht gleichzeitig Mitglieder des Ständerates, des Nationalrates oder
@@ -1134,18 +1155,6 @@ seine Unabhängigkeit oder Unparteilichkeit gefährdet ist.
 2 Das Gesetz legt die Gründe für den Ausstand und die Ablehnung
 
 fest.
-
-27
-
-Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-
-17
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 Art. 56
 Information
 
@@ -1177,6 +1186,10 @@ Zuständigkeiten
 18
 
 1 Der Grosse Rat:
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
 
 a)
 
@@ -1216,10 +1229,6 @@ h)
 lässt sich vom Staatsrat über den Vollzug der Gesetze, Dekrete
 und Verordnungen unterrichten;
 
-Republik und Kanton Tessin. Verfassung
-
-131.229
-
 i)
 
 genehmigt oder bestätigt den Verkauf und die Konzessionierung von Kantonsgütern, soweit dies nach dem Gesetz nicht
@@ -1231,7 +1240,7 @@ legt die Entlöhnung der Behördenmitglieder und der Bediensteten fest;
 
 m) nimmt die Wahlen vor, die ihm durch die Verfassung und die
 Gesetze übertragen sind;
-n)28 enthebt ein Mitglied des Grossen Rates oder des Staatsrates,
+n)30 enthebt ein Mitglied des Grossen Rates oder des Staatsrates,
 welches sich als nicht wählbar erweist, seines Amtes;
 o)
 
@@ -1245,13 +1254,27 @@ q)
 
 genehmigt die öffentlich-rechtlichen Vereinbarungen rechtsetzender Natur sowie diejenigen, die Ausgaben bedingen, welche dem fakultativen Referendum unterstehen;
 
-r)29 übt das Initiativ- und Referendumsrecht aus, welches die Bundesverfassung dem Kanton zuerkennt.
+r)31 übt das Initiativ- und Referendumsrecht aus, welches die Bundesverfassung dem Kanton zuerkennt.
 2 Jedes
 
 Mitglied des Grossen Rates hat das Recht, Initiativen auf
 Teilrevision der Verfassung und Gesetzesinitiativen einzureichen.
-Art. 60
 
+30
+31
+
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+19
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Art. 60
 Sitzungen
 
 1 Innert 30 Tagen nach dem Wahltag wird der Grosse Rat vom Staats-
@@ -1276,30 +1299,16 @@ te Mehr seiner Mitglieder anwesend ist.
 2 Um die Absetzung eines Mitgliedes des Staatsrates zu beschliessen,
 
 bedarf es des absoluten Mehrs der Mitglieder des Grossen Rates.
-28
-29
-
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-19
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 Art. 63
 Öffentlichkeit
 
 Die Sitzungen des Grossen Rates sind öffentlich.
-Art. 64
 
 Zweite Lesung
 
 1 Hat der Staatsrat einem Gesetz oder einem rechtsetzenden Dekret
 
+Art. 64
 nicht zugestimmt, so nimmt der Grosse Rat eine zweite Lesung vor.
 2 Der Staatsrat kann seine Stellungnahme innerhalb von spätestens
 
@@ -1322,6 +1331,13 @@ Wahl
 1 Der Staatsrat wird in einem einzigen Wahlkreis nach dem Verhält-
 
 niswahlverfahren gewählt.
+
+20
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
+
 2 Die Verteilung der Sitze unter den Gruppierungen erfolgt nach dem
 
 Quotienten aus der Teilung der Zahl der gültigen Stimmen, welche die
@@ -1348,14 +1364,7 @@ dieses Vorgehen wird so lange wiederholt, bis alle Sitze zugeteilt sind.
 
 der Legislaturperiode, insbesondere wenn eine Gruppierung keine
 Ersatzperson vorschlägt und die Kandidatenliste erschöpft ist.
-
-20
-
-Republik und Kanton Tessin. Verfassung
-
-131.229
-
-Art. 6730
+Art. 6732
 Art. 68
 Sitzungen
 
@@ -1381,11 +1390,20 @@ mente und die übrigen untergeordneten Amtsstellen aus.
 
 Gesetz regelt das Beschwerderecht gegen Verfügungen des
 Staatsrates, der Departemente und der übrigen Amtsstellen.
+
+32
+
+Aufgehoben in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
+
+21
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 Art. 70
-
 Zuständigkeiten
-
-30
 
 Der Staatsrat, unter Vorbehalt der Rechte des Volkes und des Grossen
 Rates:
@@ -1417,19 +1435,9 @@ Bestimmungen der Verfassung und der Gesetze;
 f)
 
 übt die Aufsicht über die Behörden der Gemeinden sowie der
-anderen öffentlich-rechtlichen Körperschaften aus und koordi-
-
-Aufgehoben in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
-
-21
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
-niert deren Tätigkeiten innerhalb des vom Gesetz festgelegten
+anderen öffentlich-rechtlichen Körperschaften aus und koordiniert deren Tätigkeiten innerhalb des vom Gesetz festgelegten
 Rahmens;
+
 g)
 
 sorgt für die öffentliche Ordnung;
@@ -1463,7 +1471,13 @@ Art. 72
 Anwesenheit im
 Grossen Rat
 
+22
+
 Der Staatsrat wohnt in corpore oder mit einer Delegation den Beratungen des Grossen Rates bei.
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
 
 D. Richterliche Gewalt
 Art. 73
@@ -1487,11 +1501,8 @@ Zivilgerichte
 
 Art. 75
 a)
-22
 
 die Friedensrichter;
-
-Republik und Kanton Tessin. Verfassung
 
 b)
 
@@ -1500,8 +1511,6 @@ die Amtsrichter;
 c)
 
 das Appellationsgericht.
-
-131.229
 
 2 Das Gesetz kann die Beurteilung von handelsrechtlichen, arbeits-
 
@@ -1546,11 +1555,17 @@ c)
 
 das Steuergericht;
 
+23
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 d)
 
 das Enteignungsgericht;
 
-e)31 …
+e)33 …
 2 Erstinstanzliche
 
 Entscheide können Verwaltungsbehörden übertra-
@@ -1573,17 +1588,6 @@ Richterrat
 
 Art. 79
 welcher dem Grossen Rat Bericht darüber erstattet.
-31
-
-Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 14. Juli 2006.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-23
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 2 Der Richterrat besteht aus sieben Mitgliedern: vier davon werden
 
 vom Grossen Rat, drei von der Versammlung der vollamtlichen Richter nach den vom Gesetz festgelegten Bestimmungen gewählt.
@@ -1598,7 +1602,7 @@ Höchstalters der Richter fest.
 Amtsdauer und
 Wahl
 
-1 Die Richter werden für eine Amtsdauer von zehn Jahren gewählt.32
+1 Die Richter werden für eine Amtsdauer von zehn Jahren gewählt.34
 
 Art. 81
 2 Die Friedensrichter werden in Einerwahlkreisen nach dem Mehr-
@@ -1610,7 +1614,22 @@ Titel IX: Verfassungsrevision
 Art. 82
 Grundsatz
 
+33
+34
+
+24
+
 1 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+
+Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 14. Juli 2006.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 1. Jan. 2006.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
+
 2 Die Vorlage für eine Teilrevision darf zum gleichen Gegenstand
 
 höchstens zwei Varianten enthalten.
@@ -1639,18 +1658,6 @@ von mindestens 10 000 Stimmberechtigten.
 2 Die Unterschriften müssen innert 60 Tagen nach Veröffentlichung
 
 des Initiativbegehrens im Amtsblatt gesammelt werden.
-
-32
-
-24
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 1. Jan. 2006.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-Republik und Kanton Tessin. Verfassung
-
-131.229
-
 Art. 84
 2. Verfahren
 
@@ -1666,7 +1673,7 @@ Vorabstimmung zurückgezogen werden,
 
 Verfassungsrat wird innert sechs Monaten nach dem Wahlverfahren für den Grossen Rat gewählt; die Zahl der Mitglieder ist
 gleich wie beim Grossen Rat und ihre Amtsdauer beträgt höchstens
-fünf Jahre.33
+fünf Jahre.35
 
 4 Der Staatsrat und der Grosse Rat wenden dasselbe Verfahren wie für
 
@@ -1685,6 +1692,17 @@ ten Verfahren.
 3 Die Teilrevision muss sich auf eine einheitliche Materie beschrän-
 
 ken; sie kann mehrere Bestimmungen umfassen.
+35
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+25
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 4 Die Unterschriften müssen innert 60 Tagen nach Veröffentlichung
 
 des Initiativbegehrens im Amtsblatt gesammelt werden.
@@ -1703,20 +1721,7 @@ Volksinitiative
 1 Die Volksinitiative kann in der Form eines ausgearbeiteten Entwurfs
 
 Art. 87
-
-33
-
 oder der allgemeinen Anregung eingereicht werden.
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-25
-
-131.229
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 2 Im ersten Fall wird sie dem Volk zur Abstimmung unterbreitet; der
 
 Grosse Rat kann gleichzeitig einen Gegenvorschlag zur gleichen
@@ -1749,7 +1754,19 @@ im Amtsblatt die Vorlage ausarbeiten.
 
 der Veröffentlichung des Zustandekommens der Volksinitiative im
 Amtsblatt oder nach der Vorlage der Botschaft durch den Staatsrat die
-Beratungen abschliessen.34
+Beratungen abschliessen.36
+
+36
+
+26
+
+Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
+
+Republik und Kanton Tessin. Verfassung
+
+131.229
+
 Art. 90
 Abstimmung
 
@@ -1766,17 +1783,6 @@ oder des Verfassungsrates stattfinden.
 
 Fall spätestens innert zwei Jahren nach der Veröffentlichung des
 Zustandekommens im Amtsblatt stattfinden.
-
-34
-
-26
-
-Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5 2813).
-
-Republik und Kanton Tessin. Verfassung
-
-131.229
 
 Titel X: Übergangs- und Schlussbestimmungen
 Art. 91
@@ -1821,24 +1827,6 @@ Referendum
 Das bisherige Recht ist anwendbar auf Initiativen, die vor Inkraftsetzung der neuen Verfassung eingereicht werden, sowie auf Referenden,
 die sich gegen Gesetze und rechtsetzende Dekrete richten, welche vor
 diesem Zeitpunkt verabschiedet werden.
-Art. 95
-
-Behörden und
-Behördenmitglieder
-
-Behörden und Behördenmitglieder bleiben bis zum Ablauf der Amtszeit nach bisherigem Recht im Amt; eine allfällige Ersatzwahl vor
-Ablauf der Amtszeit richtet sich ebenfalls nach altem Recht.
-Art. 9635
-
-Übergangsbestimmung zu
-Art. 9a
-
-35
-
-Artikel 9a tritt gleichzeitig mit dem Ausführungsgesetz in Kraft.
-
-Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 1. Juli 2016.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 
 27
 
@@ -1846,20 +1834,36 @@ Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
-Übergangsbestimmung36
+Art. 95
+Behörden und
+Behördenmitglieder
+
+Behörden und Behördenmitglieder bleiben bis zum Ablauf der Amtszeit nach bisherigem Recht im Amt; eine allfällige Ersatzwahl vor
+Ablauf der Amtszeit richtet sich ebenfalls nach altem Recht.
+Art. 9637
+
+Übergangsbestimmung zu
+Art. 9a
+
+Artikel 9a tritt gleichzeitig mit dem Ausführungsgesetz in Kraft.
+
+Übergangsbestimmung38
 Die Anpassungen der Erlasse infolge der Änderung der Artikel 13
 Absatz 3 und 14 Absatz 1 Buchstabe a der Verfassung treten spätestens am 1. Januar 2016 in Kraft.
 
-36
+37
+38
 
 28
 
+Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 1. Juli 2016.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8, 2014 9091).
 Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015.
 Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3 1499).
 
 131.229
 
-Tessin
+Republik und Kanton Tessin. Verfassung
 
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -1910,8 +1914,8 @@ Beamte (Bedienstete)
 – Ernennung 70e
 – Entlöhnung 59l
 – Unvereinbarkeit 54
-Begnadigung 59o
 
+Begnadigung 59o
 Behörden
 – Auftrag an die Behörden 50
 – Ausstand 55
@@ -1943,6 +1947,7 @@ Bürgerrecht
 – kommunal und kantonal 111
 – Politische Rechte 271
 Chancengleichheit der Bürger 43
+Dienstleistungen, öffentliche 153
 Diskriminierung
 – Abschaffung der – 7
 Dringlichkeitsklausel 43
@@ -1956,13 +1961,16 @@ Garantie
 – der Individual- uns Sozialrechte 4, 8
 – des Stimmgeheimnisses 31
 – prozessuale –n 10
-Gemeinde(n)
-– Aufsicht des Kantons 23
-– Autonomie, Garantie der – 16
 
 29
 
 131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
+Gemeinde(n)
+– Aufsicht des Kantons 23
+– Autonomie, Garantie der – 16
 – interkommunale Zusammenarbeit 19
 – öffentliche Aufgaben 15
 – Organisation 17, 18
@@ -1984,6 +1992,8 @@ Gericht(e)
 – Verwaltungsgerichte 77
 – Zivilgerichte 75
 s. auch Richter
+Gesundheit
+– öffentlichen Dienstleistungen 153
 Gewerkschaften 26
 Grosser Rat 57
 – Amtsdauer 52
@@ -2013,17 +2023,15 @@ Initiative
 – Form 39
 – Garantie des Initiativrechts 174, 282
 – Gegenvorschlag 40
+
+30
+
 – Gesetzesinitiative 37
 – Gesetzesinitiative der Gemeinden 41
 – Gültigkeit 38
 – Verfassungsinitiative 592
 Kanton
 – Aufgaben und Ziele 41
-
-30
-
-Kantonsverfassungen
-
 – Hauptort 5
 – öffentliche Aufgaben 15
 – Souveränität des –s 1, 21
@@ -2072,15 +2080,15 @@ Recht(e)
 – Petitionsrecht 8l
 – Garantie der wirtschaftliche Tätigkeit 8i
 – persönliche Freiheit 9
+
+Republik und Kanton Tessin. Verfassung
+
 – Rechtsschutz 10
 – Bürgerrecht 11
 – Pflichten 12
 – Sozialrechte
 – Anspruch auf ein Obdach 131
 – unentgeltliche Schulbildung 132
-
-Tessin
-
 Rechtsgleichheit
 – gleicher Lohn für gleichwertige Arbeit 73
 – vor dem Gesetz 72
@@ -2108,6 +2116,8 @@ Richter
 – Unvereinbarkeit 54
 – Wählbarkeit 29
 s. auch Gericht(e)
+Schule
+– schulische Einrichtungen 153
 Schuldenbremse 34ter
 Schutz
 – der natürlichen Umwelt 14m
@@ -2117,6 +2127,7 @@ Schutz
 s. auch Rechte
 Soziale Sicherheit
 – Unterstützung 14l
+– öffentlichen Dienstleistungen 153
 – Sozialrechte 13
 Staatsangestellte s. Beamte
 Staatsrat 65
@@ -2127,6 +2138,8 @@ Staatsrat 65
 – Ausstand 55
 – Gesetzgeberische Tätigkeit 71
 – Kompetenzen 70
+
+131.229
 – Nichtwählbarkeit 29, 29a
 – Organisation 69
 – Sitz 5
@@ -2136,8 +2149,6 @@ Staatsrat 65
 – Wählbarkeit 29
 Staatsrechnung s. Bilanz
 Ständerat
-
-131.229
 – Wahl 35, 48
 – Unvereinbarkeit 54
 Steuern 59d
@@ -2183,6 +2194,13 @@ Verwaltung
 – Überprüfung und Genehmigung der – 59g
 Verwandtschaft
 – Unvereinbarkeit bei – 54
+
+31
+
+131.229
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 Volk
 – Gewaltenteilung 51
 – Souveränität des –s 21
@@ -2190,11 +2208,6 @@ Volk
 – Volkswahl 35
 s. auch Wahlen, Abstimmungen
 Völkerrechtliche Verträge 41, 492
-
-31
-
-131.229
-
 Vorrang für SchweizerInnen
 – auf dem Arbeitsmarkt 14b, j
 Wählbarkeit 29
@@ -2210,6 +2223,9 @@ Wahl(en)
 – der Verfassungsräte 35, 84
 – der Richter 36
 – des Gemeindevorstandes 18
+
+32
+
 Wahlkreise 35, 58, 66, 81
 Wahlverfahren
 – der Beamten (Bediensteten) 70e
@@ -2218,11 +2234,6 @@ Wahlverfahren
 – der Richter 81
 – der Verfassungsräte 843
 s. auch Wahlen
-
-32
-
-Kantonsverfassungen
-
 Wappen 3
 Wirtschaft
 – Förderung des wirtschaftlichen Wohlergehens des Kantons 41, 14b
