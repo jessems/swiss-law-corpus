@@ -5,18 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20171205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20171205-de-pdf-a.pdf"
+version: "2018-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20180917/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20180917-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verfassung
-der Republik und des Kantons Genf
-
 131.234
 
+Übersetzung1
+
+Verfassung
+der Republik und des Kantons Genf
 (KV-GE)
-vom 14. Oktober 2012 (Stand am 5. Dezember 2017)1
+vom 14. Oktober 2012 (Stand am 17. September 2018)2
 
 Präambel
 Das Volk des Kantons Genf,
@@ -44,11 +45,13 @@ keit, Verantwortung und Solidarität gründet.
 
 und übt die Befugnisse aus, die dieser nicht durch die Bundesverfassung übertragen
 werden.
-
 Angenommen in der Volksabstimmung vom 14. Okt. 2012, in Kraft seit 1. Juni 2013, mit Ausnahme der Artikel 229 Absatz 2 und 231, welche mit Annahme dieser Verfassung von den
 Stimmberechtigten in Kraft getreten sind (siehe Art. 224 Abs. 2). Gewährleistungsbeschluss
 vom 20. März 2014 (BBl 2014 3017, 2013 9275 9283).
 1
+Der Text in der französischen Originalsprache findet sich unter der gleichen Nummer in
+der entsprechenden Ausgabe dieser Sammlung.
+2
 Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten
 im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 
@@ -690,16 +693,16 @@ zungswahl durchgeführt. Das Gesetz kann Ausnahmen vorsehen.
 5 Entspricht die Anzahl der Kandidierenden der Anzahl zu besetzender Sitze, so
 
 erfolgt die Besetzung in stiller Wahl. Diese Regel gilt nicht für den ersten Wahlgang
-der Wahlen für den Staatsrat und die Genfer Deputation in den Ständerat.2
+der Wahlen für den Staatsrat und die Genfer Deputation in den Ständerat.3
 
 3. Kapitel: Kantonale Volksinitiative
 Art. 56
 
 Verfassungsinitiative
 
-1 Vier Prozent der Stimmberechtigten können dem Grossen Rat einen Vorschlag auf
+1 Drei Prozent der Stimmberechtigten können dem Grossen Rat einen Vorschlag auf
 
-Totalrevision oder Teilrevision der Verfassung unterbreiten.
+Totalrevision oder Teilrevision der Verfassung unterbreiten.4
 2 Der
 
 Vorschlag kann die Form eines ausgearbeiteten Entwurfs (ausformulierte
@@ -714,15 +717,20 @@ Art. 57
 
 Gesetzesinitiative
 
-1 Drei Prozent der Stimmberechtigten können dem Grossen Rat einen Gesetzesvor-
+1 Zwei Prozent der Stimmberechtigten können dem Grossen Rat einen Gesetzesvor-
 
 schlag in all jenen Bereichen unterbreiten, die in die Kompetenz seiner Mitglieder
-fallen.
-
-2
+fallen.5
+3
+4
+5
 
 Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 22. Okt. 2016.
 Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 4, 2017 5849).
+Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017.
+Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
+Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017.
+Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 
 11
 
@@ -865,7 +873,8 @@ Fakultatives Referendum
 
 1 Gesetze sowie andere Erlasse des Grossen Rates, die Ausgaben vorsehen, werden
 
-den Stimmberechtigten zur Abstimmung unterbreitet, wenn drei Prozent der Stimmberechtigten das Referendum ergreifen.
+den Stimmberechtigten zur Abstimmung unterbreitet, wenn zwei Prozent der
+Stimmberechtigten das Referendum ergreifen.6
 2 Wenn
 
 500 Stimmberechtigte das Referendum ergreifen, werden ebenfalls zur
@@ -914,7 +923,12 @@ ein Jahr nach seinem Inkrafttreten ausser Kraft, wenn es nicht innert dieser Fri
 den Stimmberechtigten angenommen wird. Das hinfällig gewordene Gesetz kann
 nicht im Dringlichkeitsverfahren erneuert werden.
 
+6
+
 14
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017.
+Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 
 Republik und Kanton Genf. Verfassung
 
@@ -929,18 +943,18 @@ Grundsätze
 
 a.
 
-20 Prozent der Stimmberechtigten in den Gemeinden mit weniger als
-5000 Stimmberechtigten;
+16 Prozent der Stimmberechtigten in den Gemeinden mit weniger als 5000
+Stimmberechtigten;
 
 b.
 
-10 Prozent, aber mindestens 1000 der Stimmberechtigten in den Gemeinden
+8 Prozent, aber mindestens 800 der Stimmberechtigten in den Gemeinden
 mit 5000 bis 30 000 Stimmberechtigten;
 
 c.
 
-5 Prozent, aber mindestens 3000 und höchstens 4000 der Stimmberechtigten
-in den Gemeinden mit mehr als 30 000 Stimmberechtigten.
+4 Prozent, aber mindestens 2400 und höchstens 3200 der Stimmberechtigten
+in den Gemeinden mit mehr als 30 000 Stimmberechtigten.7
 
 2 Das Gesetz bestimmt die Bereiche, in denen das Initiativrecht ausgeübt werden
 
@@ -976,6 +990,9 @@ Verfahren und Fristen
 1 Das Gesetz regelt das Verfahren so, dass vom Zeitpunkt des Zustandekommens der
 
 Initiative an folgende Fristen eingehalten werden:
+
+7
+
 a.
 
 höchstens 4 Monate für den Entscheid über die Gültigkeit der Initiative;
@@ -987,16 +1004,19 @@ höchstens 12 Monate für die Abgabe einer Stellungnahme;
 c.
 
 höchstens 24 Monate für das gesamte Verfahren, wenn der Gemeinderat einer Initiative zugestimmt hat oder sich entschieden hat, ihr einen Gegenvorschlag gegenüberzustellen.
+Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017.
+Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
+
+15
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 2 Diese Fristen sind zwingend. Im Falle einer Beschwerde werden sie bis zur Urteils-
 
 fällung unterbrochen.
-15
-
-131.234
 Art. 75
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Volksabstimmung
 
@@ -1030,18 +1050,18 @@ der Gemeinderäte sind den Stimmberechtigten der Gemeinde zur
 Abstimmung zu unterbreiten, wenn das Referendum ergriffen wird von:
 a.
 
-20 Prozent der Stimmberechtigten in den Gemeinden mit weniger als
-5000 Stimmberechtigten;
+16 Prozent der Stimmberechtigten in den Gemeinden mit weniger als 5000
+Stimmberechtigten;
 
 b.
 
-10 Prozent, aber mindestens 1000 der Stimmberechtigten in Gemeinden mit
-5000 bis 30 000 Stimmberechtigten;
+8 Prozent, aber mindestens 800 der Stimmberechtigten in den Gemeinden
+mit 5000 bis 30 000 Stimmberechtigten;
 
 c.
 
-5 Prozent, aber mindestens 3000 und höchstens 4000 der Stimmberechtigten
-in Gemeinden mit mehr als 30 000 Stimmberechtigten.
+4 Prozent, aber mindestens 2400 und höchstens 3200 der Stimmberechtigten
+in den Gemeinden mit mehr als 30 000 Stimmberechtigten.8
 
 2 Artikel 68 ist anwendbar.
 
@@ -1054,7 +1074,18 @@ Budget
 
 eine neue Einnahme oder Ausgabe eingeführt oder der Steuersatz beziehungsweise
 die Höhe der Ausgaben des vorangehenden Rechnungsjahres abgeändert wird.
+8
+
+16
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017.
+Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
+
+Republik und Kanton Genf. Verfassung
+
 Art. 79
+
+131.234
 
 Dringlichkeitsklausel
 
@@ -1063,12 +1094,6 @@ Dringlichkeitsklausel
 des Gemeinderats mit Zweidrittelmehrheit der abgegebenen Stimmen ohne die
 Stimmenthaltungen, aber mindestens der Mehrheit der Mitglieder dringlich erklärt
 werden.
-16
-
-Republik und Kanton Genf. Verfassung
-
-131.234
-
 2 Wird zu einem Beschluss betreffend ein Reglement oder eine allgemeinverbindli-
 
 che Verfügung das Referendum ergriffen, so tritt der Beschluss ein Jahr nach seinem
@@ -1123,6 +1148,11 @@ a.
 
 Mitarbeiterin oder Mitarbeiter im unmittelbaren Umfeld der Mitglieder des
 Staatsrats und der Staatskanzlerin oder des Staatskanzlers;
+17
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 b.
 
@@ -1132,12 +1162,7 @@ c.
 
 höheres Kader in der Kantonsverwaltung und in den selbstständigen öffentlich-rechtlichen Anstalten.
 
-17
-
-131.234
 Art. 84
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Unabhängigkeit
 
@@ -1191,7 +1216,6 @@ Beziehung zur Verwaltung
 
 Der Staatsrat vermittelt dem Grossen Rat die zur Wahrnehmung seiner Aufgaben
 sachdienlichen Auskünfte.
-
 18
 
 Republik und Kanton Genf. Verfassung
@@ -2483,7 +2507,7 @@ der Planung und Verwirklichung der Verkehrswege, der Infrastruktur für den öff
 
 Republik und Kanton Genf. Verfassung
 
-Art. 192A3
+Art. 192A9
 
 131.234
 
@@ -2542,7 +2566,15 @@ Zugang zu Bildung
 1 Der Staat erleichtert den Zugang zur Bildung und fördert die Chancengleichheit.
 2 Er bekämpft den Illettrismus und den Analphabetismus.
 
-3
+Art. 196
+
+Hochschulunterricht
+
+1 Der Hochschulunterricht wird von der Universität und den Fachhochschulen er-
+
+teilt.
+
+9
 
 Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016.
 Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
@@ -2550,15 +2582,9 @@ Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
 39
 
 131.234
-Art. 196
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
-Hochschulunterricht
-
-1 Der Hochschulunterricht wird von der Universität und den Fachhochschulen er-
-
-teilt.
 2 Diese streben nach einem hohen Qualitätsstandard und internationaler Anerken-
 
 nung. Sie fördern die Interdisziplinarität. Sie tragen zur Entwicklung des wissenschaftlichen, kulturellen, wirtschaftlichen und sozialen Lebens der Allgemeinheit
@@ -2610,20 +2636,19 @@ betreuungsstrukturen.
 2 Der Kanton, die Gemeinden und die Gemeindeverbände finanzieren deren Betrieb,
 
 nach Abzug der Elternbeteiligung und eventueller anderer Einnahmen.
-
-40
-
-Republik und Kanton Genf. Verfassung
-
 Art. 203
-
-131.234
 
 Partnerschaft
 
 1 Der Kanton und die Gemeinden fördern die Schaffung und den Betrieb von priva-
 
 ten Tagesbetreuungsstrukturen, namentlich von Krippenplätzen der Unternehmen.
+40
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 2 Sie fördern Partnerschaften zwischen öffentlichen und privaten Akteuren.
 
 Art. 204
@@ -2675,17 +2700,18 @@ Art. 208
 
 chen der Pflege zu Hause, der sozial-medizinischen Einrichtungen, der Freizeit- und
 der Vereinsaktivitäten sowie der Freiwilligenarbeit.
-
-41
-
-131.234
 Art. 209
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Behinderte
 
 1 Der Staat fördert die wirtschaftliche und soziale Integration Behinderter.
+
+41
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Bei Neubauten werden die Wohnungen und Arbeitsplätze für die Behinderten
 
 zugänglich gemacht und können an ihre Bedürfnisse angepasst werden. Bei Erneuerungen werden ihre Bedürfnisse angemessen berücksichtigt.
@@ -2733,14 +2759,7 @@ Sozialleistungen und gegenüber denen der Sozialversicherungen.
 3 Der Staat arbeitet im Sozialwesen und in der Sozialhilfe mit den öffentlichen und
 
 privaten Institutionen zusammen.
-
-42
-
-Republik und Kanton Genf. Verfassung
-
 Art. 214
-
-131.234
 
 Hospice général
 
@@ -2749,7 +2768,14 @@ Hospice général
 
 Begleitung und die Wiedereingliederung. Das Gesetz kann ihm weitere Aufgaben
 übertragen.
+
+42
+
+Republik und Kanton Genf. Verfassung
+
 Art. 215
+
+131.234
 
 Finanzierung
 
@@ -2798,13 +2824,7 @@ Verfügung gestellt werden. Das Gesetz kann Ausnahmen vorsehen.
 2 Die Kathedrale Saint-Pierre ist Eigentum der protestantischen Kirche von Genf.
 
 Der Staat verfügt darüber für offizielle Feiern.
-
-43
-
-131.234
 Art. 219
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Freizeit und Sport
 
@@ -2819,6 +2839,13 @@ Information
 1 Der Staat anerkennt die Bedeutung eines vielfältigen Informationsangebots und
 
 fördert die Medienvielfalt.
+
+43
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Er fördert den Zugang zur digitalen Information. Er darf sie weder stören, manipu-
 
 lieren noch verhindern.
@@ -2845,7 +2872,7 @@ Art. 222
 Externe Kontrolle und Revision
 
 1 Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
-2 Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.4
+2 Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.10
 
 Art. 223
 
@@ -2853,17 +2880,6 @@ Amtsgeheimnis
 
 Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für die
 Revision der Staatsrechnung.
-
-4
-
-44
-
-Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016.
-Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
-
-Republik und Kanton Genf. Verfassung
-
-131.234
 
 7. Titel: Schluss- und Übergangsbestimmungen
 1. Kapitel: Allgemeine Bestimmungen
@@ -2885,6 +2901,17 @@ gehoben.
 2 Bestimmungen des bisherigen Rechts, die den direkt anwendbaren Bestimmungen
 
 dieser Verfassung widersprechen, werden aufgehoben.
+10
+
+44
+
+Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
+
+Republik und Kanton Genf. Verfassung
+
+131.234
+
 3 Im Übrigen bleibt das bisherige Recht bis zum Erlass der nach dieser Verfassung
 
 erforderlichen Ausführungsgesetzgebung in Kraft.
@@ -2922,12 +2949,6 @@ zuständige richterliche Behörde die politischen Rechte gestützt auf Artikel 4
 entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde,
 aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit
 an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz
-45
-
-131.234
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
 bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
 Art. 229
 
@@ -2949,6 +2970,13 @@ Art. 230
 1 Für Referendumsbegehren zu Erlassen, die vor dem Inkrafttreten dieser Verfas-
 
 sung verabschiedet worden sind, gilt das bisherige Recht.
+
+45
+
+131.234
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Die Gesetzgebung nach Artikel 67 Absatz 2 Buchstabe b umfasst zum Zeitpunkt
 
 des Inkrafttretens dieser Verfassung folgende Gesetze:
@@ -2992,14 +3020,7 @@ Spätestens dreissig Tage vor dem Inkrafttreten dieser Verfassung legt der Staat
 fest, wie viele Unterschriften für das Zustandekommen einer Initiative oder eines
 Referendumsbegehrens nach den Artikeln 56 Absatz 1, 57 Absatz 1, 67 Absatz 1,
 71 Absatz 1 und 77 Absatz 1 erforderlich sind.
-
-46
-
-Republik und Kanton Genf. Verfassung
-
 Art. 232
-
-131.234
 
 Übergangsbestimmung zu Art. 81 Abs. 2 und 102 Abs. 2
 (Zeitpunkt der kantonalen Wahlen)
@@ -3015,6 +3036,9 @@ Art. 233
 (Stellvertretung)
 
 Solange keine Ausführungsgesetzgebung erlassen worden ist, werden die stellvertretenden Abgeordneten nach folgenden Grundsätzen gewählt:
+
+46
+
 a.
 
 jede Liste, die Sitze gewonnen hat, hat Anspruch auf die Anzahl stellvertretender Abgeordneter, die einem Drittel ihrer Sitze entspricht;
@@ -3024,7 +3048,11 @@ b.
 stellvertretende Abgeordnete sind die Kandidatinnen und Kandidaten mit
 den meisten Stimmen hinter der letzten gewählten Person der Liste;
 
+Republik und Kanton Genf. Verfassung
+
 c.
+
+131.234
 
 fehlt ein Mitglied des Grossen Rates anlässlich einer Sitzung im Plenum oder einer Kommission, so kann es sich von einer stellvertretenden Abgeordneten oder einem stellvertretenden Abgeordneten vertreten lassen.
 
