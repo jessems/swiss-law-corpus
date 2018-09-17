@@ -4,8 +4,8 @@ sr: "814.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 lang: "en"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180701-en-pdf-a.pdf"
+version: "2018-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180918/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180918-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,12 @@ Substances, Preparations and Articles
 of 18 May 2005 (Status as of 1 July 2018)
 
 The Swiss Federal Council,
-on the basis of Article 2 paragraph 4, 19, 22 paragraph 2, 24, 38, 39 paragraph 2, 44
-paragraph 2, 45 paragraphs 2 and 5 and 46 paragraph 1 of the Chemicals Act of
+on the basis of Article 2 paragraph 4, 19, 22 paragraph 2, 24, 38, 39 paragraph 2,
+44 paragraph 2, 45 paragraphs 2 and 5 and 46 paragraph 1 of the Chemicals Act of
 15 December 20001 (ChemA),
-on the basis of Article 27 paragraph 2, 29, 30a, 30b, 30c paragraph 3, 30d, 32abis, 38
-paragraph 3, 39 paragraphs 1 and 1bis, 41 paragraph 3, 44 paragraphs 2 and 3, 46
-paragraphs 2 and 3, 48 paragraph 2 and 63 paragraph 2 of the Environmental
+on the basis of Article 27 paragraph 2, 29, 30a, 30b, 30c paragraph 3, 30d, 32abis,
+38 paragraph 3, 39 paragraphs 1 and 1bis, 41 paragraph 3, 44 paragraphs 2 and 3,
+46 paragraphs 2 and 3, 48 paragraph 2 and 63 paragraph 2 of the Environmental
 Protection Act of 7 October 19832 (EPA),
 on the basis of Article 9 paragraph 2 letter c, 27 paragraph 2 and 48 paragraph 2 of
 the Waters Protection Act of 24 January 19913,
@@ -49,6 +49,11 @@ a.
 
 prohibits or restricts the use of the particularly dangerous substances, preparations and articles covered by the Annexes;
 
+b.
+
+specifies the personal and professional qualifications required for the use of
+certain particularly dangerous substances, preparations and articles.
+
 AS 2005 2917
 1
 SR 813.1
@@ -61,18 +66,13 @@ SR 817.0
 5
 SR 946.51
 6
-Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018
-(AS 2017 5963).
+Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5963).
 
 1
 
 814.81
-b.
 
 Protection of the Ecological Balance
-
-specifies the personal and professional qualifications required for the use of
-certain particularly dangerous substances, preparations and articles.
 
 2 Without prejudice to specific disposal requirements laid down in this Ordinance,
 
@@ -130,8 +130,7 @@ SR 814.610
 SR 814.620
 Amended by Annex 4 No 45 of the Customs Ordinance of 1 Nov. 2006, in force since
 1 May 2007 (AS 2007 1469).
-Amended by No I of the O of 7 Nov. 2012, in force since 1 Dec. 2012
-(AS 2012 6161).
+Amended by No I of the O of 7 Nov. 2012, in force since 1 Dec. 2012 (AS 2012 6161).
 
 814.81
 
@@ -285,7 +284,7 @@ Chemical Risk Reduction Ordinance
 b.20 the handling of refrigerants during:
 1. the manufacture, installation, maintenance or disposal of refrigeration,
 air conditioning or heat recovery appliances or systems,
-2. the disposal of refrigerants
+2. the disposal of refrigerants.
 2 Pest control with fumigants may only be carried out by natural persons with an
 
 appropriate certificate or with a qualification regarded as equivalent.
@@ -861,10 +860,10 @@ d.
 Brominated diphenyl ethers
 – Tetrabromodiphenyl ether with the formula C12H6Br4O;
 – Pentabromodiphenyl ether with the formula C12H5Br5O;
-– Hexabromodiphenyl ether with the formula C12H4Br6O;
 
 Chemical Risk Reduction Ordinance
 
+–
 –
 e.
 
@@ -872,6 +871,7 @@ e.
 
 814.81
 
+Hexabromodiphenyl ether with the formula C12H4Br6O;
 Heptabromodiphenyl ether with the formula C12H3Br7O.
 
 Dichlorodiphenyltrichloroethane (DDT).
@@ -979,24 +979,21 @@ d.
 the manufacture of 1,2,4 trichlorobenzene and substances and preparations
 containing 1,2,4 trichlorobenzene;
 
-e.
-
-the placing on the market and use of 1,2,4 trichlorobenzene and of substances and preparations containing 1,2,4 trichlorobenzene as:
-
-Amended by No II para. 1 of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015
-2367).
+Amended by No II para. 1 of the O of 1 July 2015, in force since 1 Sept. 2015
+(AS 2015 2367).
 
 Chemical Risk Reduction Ordinance
 
-1.
-2.
-f.
-
 814.81
 
-intermediate products in synthesis, in particular for the manufacture of
+e.
+
+the placing on the market and use of 1,2,4 trichlorobenzene and of substances and preparations containing 1,2,4 trichlorobenzene as:
+1. intermediate products in synthesis, in particular for the manufacture of
 1,3,5-trinitro-2,4,6-triaminobenzene,
-process solvents in closed systems in chlorination reactions;
+2. process solvents in closed systems in chlorination reactions;
+
+f.
 
 the placing on the market and use of substances and preparations with a
 maximum concentration of 0.1 per cent 1,2,4 trichlorobenzene by mass.
@@ -1004,7 +1001,6 @@ maximum concentration of 0.1 per cent 1,2,4 trichlorobenzene by mass.
 2 The prohibition specified in Number 1 paragraph 2 does not apply to the import of
 
 new textiles and new leather goods which are only finished or repackaged in Switzerland and then re-exported in their entirety.
-
 3 In relation to the substance specified in Number 3 letter g, the prohibition specified
 
 in Number 1 paragraph 3 does not apply to the placing on the market of articles if
@@ -1049,24 +1045,20 @@ X = halogen, 0  n  9;
 X = halogen, 0  n  13;
 – halogenated naphthalenes with the formula C10HnX8–n;
 X = halogen, 0  n  7.
+15
+
+814.81
+
+16
+
+Protection of the Ecological Balance
 
 f.
 
 Halogenated diarylalkanes
 – monomethyl-tetrachloro-diphenyl methane (CAS no 76253-60-6);
-15
-
-814.81
-
-Protection of the Ecological Balance
-
-–
-–
-
-16
-
-monomethyl-dichloro-diphenyl methane;
-monomethyl-dibromo-diphenyl methane (CAS no 99688-47-8).
+– monomethyl-dichloro-diphenyl methane;
+– monomethyl-dibromo-diphenyl methane (CAS no 99688-47-8).
 
 g.
 
@@ -1274,9 +1266,9 @@ text only (AS 2018 939).
 
 Protection of the Ecological Balance
 
-3 Regenerated substances that deplete the ozone layer are substances produced by
+3 Regenerated substances that deplete the ozone layer are substances produced by re-
 
-re-processing of used ozone depleting substances without chemical modification.
+processing of used ozone depleting substances without chemical modification.
 
 4 Import includes storage in a customs bonded warehouse, a bulk goods warehouse
 
@@ -1403,7 +1395,7 @@ for each substance to be imported, the following information:
 1. the chemical name according to an internationally recognised nomenclature,
 2. the customs tariff number according to the Annexes of the Federal Act
 of 9 October 198645 on Customs Tariffs,
-3. the intended quantity, expressed in kilograms,
+
 SR 632.10
 
 21
@@ -1412,8 +1404,10 @@ SR 632.10
 
 Protection of the Ecological Balance
 
+3.
 4.
 
+the intended quantity, expressed in kilograms,
 the intended uses.
 
 3 The FOEN may request further information on the origin and intended use of the
@@ -1474,7 +1468,6 @@ specified in Number 1 paragraph 1 letters a, c–f and h.
 Exemption
 
 The prohibition specified in Number 4.1 letter a does not apply to exports to countries that comply with the Montreal Protocol provisions approved by Switzerland.
-
 22
 
 Chemical Risk Reduction Ordinance
@@ -1887,7 +1880,7 @@ Nations Framework Convention on Climate Change of 11 December 199750 (Kyoto
 Protocol), or switchgear containing sulphur hexafluoride or preparations with sulphur hexafluoride, if they are labelled with the following information:
 a.
 
-the text: ‘Contains fluorinated greenhouse gases covered by the Kyoto Protocol’;
+the text: «Contains fluorinated greenhouse gases covered by the Kyoto Protocol»;
 
 b.
 
@@ -1997,14 +1990,16 @@ spare parts can be used.
 2 On receipt of a justified request and with the agreement of the FOPH, the FOEN
 
 may grant exemptions to the prohibition specified in Number 2 letter b for appliances and equipment with asbestos-containing components if they:
-a.
-30
 
-were in operation before 1 March 1990; and
+30
 
 814.81
 
 Chemical Risk Reduction Ordinance
+
+a.
+
+were in operation before 1 March 1990; and
 
 b.
 
@@ -2044,12 +2039,13 @@ black background
 Field: black or white
 text on red background
 
-2 Asbestos-containing preparations and articles must also be labelled with the markings specified in paragraph 1. If the markings are printed directly on the preparation
+2 Asbestos-containing preparations and articles must also be labelled with the mark-
+
+ings specified in paragraph 1. If the markings are printed directly on the preparation
 or article, a single colour contrasting clearly with the background is sufficient for the
 head and field. In this case, the text fields may also be combined under a single
 head, arranged either horizontally or vertically.
 3 In the case of preparations or articles with asbestos-containing components, these
-
 components must be clearly labelled with the markings specified in paragraph 1.
 
 4 If, for important reasons, a preparation or article cannot be marked in accordance
@@ -2087,6 +2083,7 @@ Transitional provisions
 1 The prohibition specified in Number 2 letter a does not apply to the use of asbestos
 
 for the manufacture of diaphragms for existing electrolysis installations.
+
 2 The
 
 prohibitions specified in Number 2 letters b and c do not apply to asbestos-containing diaphragms for use in existing electrolysis installations:
@@ -2171,7 +2168,6 @@ d.
 
 the following product types that contain mercury compounds:
 1. plant protection products,
-2. biocidal products as specified in Article 1a of the Biocidal Products Ordinance of 18 May 200553 (OBP),
 
 Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018, Nos 2.2 and 4.2 in
 force since 1 July 2018 (AS 2017 5963).
@@ -2183,12 +2179,14 @@ Comes into force on 1 Jan. 2021.
 
 Protection of the Ecological Balance
 
+2.
 3.
 4.
 
 5.
 e.
 
+biocidal products as specified in Article 1a of the Biocidal Products Ordinance of 18 May 200553 (OBP),
 paints and varnishes,
 cosmetic products, provided that they are not based on Article 54 paragraphs 4 and 7 of the Foodstuffs and Utility Articles Ordinance of 16
 December 201654 may contain mercury compounds as preservatives in
@@ -2219,10 +2217,15 @@ apply for analysis and research purposes.
 Number 1.1 paragraph 2 letter a does not apply to instruments that were more than
 50 years old on 1 September 2015 and are considered to be antiques or cultural
 goods.
-
 3 The prohibitions of the placing on the market of measuring instruments specified
 
 in Number 1.1 paragraph 2 letter b do not apply to:
+
+53
+54
+
+34
+
 a.
 
 sphygmomanometers for use as a reference standard for the validation of
@@ -2248,15 +2251,6 @@ e.
 instruments to be exhibited in public exhibitions for cultural and historical
 purposes.
 
-4 The prohibition on the placing on the market specified in Number 1.1 paragraph 2
-
-letter c does not apply to switches and relays that:
-
-53
-54
-
-34
-
 SR 813.12
 SR 817.02
 
@@ -2264,6 +2258,9 @@ Chemical Risk Reduction Ordinance
 
 814.81
 
+4 The prohibition on the placing on the market specified in Number 1.1 paragraph 2
+
+letter c does not apply to switches and relays that:
 a.
 
 are intended for appliances, which, in accordance with Annex 2.18 Number
@@ -2316,15 +2313,14 @@ b.
 evidence is provided that there are no significant risks for the environment
 and human health associated with the use of the mercury-containing preparation or mercury-containing article.
 
-1.3.3 Application
-An application must contain at least:
-
 35
 
 814.81
 
 Protection of the Ecological Balance
 
+1.3.3 Application
+An application must contain at least:
 a.
 
 information about the use of the mercury-containing preparation or mercurycontaining article and the function that the mercury or mercury compound
@@ -2388,22 +2384,20 @@ a.
 
 55
 
-56
-
 36
 
 imports mercury (CAS no 7439-97-6) or a preparation with a mercury content of 95 per cent and more by mass from a country that is a signatory55 to
-the Minamata Convention on Mercury of 10 October 201356 (Minamata
-Convention), provided that the substance or preparation is intended for analysis and research purposes;
+
 The list of the signatories can be found on the internet at the FOEN website under
 www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations
 and procedures > Mercury.
-SR 0.814.82
 
 Chemical Risk Reduction Ordinance
 
 814.81
 
+the Minamata Convention on Mercury of 10 October 201356 (Minamata
+Convention), provided that the substance or preparation is intended for analysis and research purposes;
 b.
 
 imports a mercury compound or alloy of mercury if the substance or preparation is intended for analysis and research purposes;
@@ -2432,6 +2426,9 @@ FOEN has a certificate from the exporting country stating that the mercury
 The application must contain at least:
 a.
 
+56
+57
+
 the name and address of the applicant;
 
 b.
@@ -2452,12 +2449,7 @@ d.
 
 a certificate as specified in Number 1.4.3 letter c.
 
-1.4.5 Decision
-1 The FOEN decides within 30 days of having received all the necessary documents.
-It provides the import licence with a number.
-
-57
-
+SR 0.814.82
 SR 632.10
 
 37
@@ -2466,6 +2458,9 @@ SR 632.10
 
 Protection of the Ecological Balance
 
+1.4.5 Decision
+1 The FOEN decides within 30 days of having received all the necessary documents.
+It provides the import licence with a number.
 2 In each case, an import licence is granted for a period limited to 12 months.
 
 1.4.6 Obligations relating to import and storage
@@ -2485,7 +2480,6 @@ the number of the import licence.
 2 At the request of the customs office, the person required to submit a declaration
 
 must submit a copy of the import licence as specified in this Annex.
-
 3 On storage in a customs bonded warehouse, in a customs warehouse for bulk
 
 goods or in a duty-free warehouse, the storer or depositor must enter the number of
@@ -2509,14 +2503,6 @@ treatment of mercury waste, must report to the FOEN annually by 30 April the
 quantities supplied in the previous year, broken down by substances, and the names
 and addresses of the recipients.
 
-2
-2.1
-
-Export
-Prohibitions
-
-The export of measuring instruments, switches and relays is prohibited unless placing them on the market is permitted.
-
 58
 
 38
@@ -2525,7 +2511,15 @@ SR 631.0
 
 Chemical Risk Reduction Ordinance
 
+2
+2.1
+
 814.81
+
+Export
+Prohibitions
+
+The export of measuring instruments, switches and relays is prohibited unless placing them on the market is permitted.
 
 2.2
 Export licence
@@ -2548,6 +2542,9 @@ human health and the environment when handling mercury.
 
 2.2.3 Application
 An application must contain at least:
+
+59
+
 a.
 
 the name and address of the applicant;
@@ -2565,6 +2562,16 @@ country;
 d.
 
 the anticipated date of the first export for each recipient country;
+
+The list of the signatories can be found on the internet at the FOEN website under
+www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations
+and procedures > Mercury.
+
+39
+
+814.81
+
+Protection of the Ecological Balance
 
 e.
 
@@ -2585,18 +2592,6 @@ shall give the export licence a number.
 
 terminates at the end of a calendar year.
 
-59
-
-The list of the signatories can be found on the internet at the FOEN website under
-www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations
-and procedures > Mercury.
-
-39
-
-814.81
-
-Protection of the Ecological Balance
-
 2.2.5 Obligations relating to export
 1 The person required to submit a declaration under Article 26 of the CustA must
 specify in the customs declaration:
@@ -2614,7 +2609,6 @@ the number of the export licence.
 2 At the request of the customs office, the person required to submit a declaration
 
 must submit a copy of the import licence as specified in this Annex.
-
 3 On removal from a customs bonded warehouse, a customs warehouse for bulk
 
 goods or a duty-free warehouse, the storer or depositor must enter the number of the
@@ -2630,6 +2624,9 @@ Use
 Prohibitions
 
 Prohibited is the use of:
+
+40
+
 a.
 
 mercury (CAS no 7439-97-6), mercury compounds and mercury-containing
@@ -2643,7 +2640,11 @@ b.
 dental amalgam, if priority can be given to a different filling material for
 medical reasons;
 
+Chemical Risk Reduction Ordinance
+
 c.
+
+814.81
 
 mercury (CAS no 7439-97-6), mercury compounds and mercury-containing
 preparations as auxiliary substances in industrial manufacturing processes.
@@ -2655,13 +2656,6 @@ Exemption authorisations
 
 exemptions from the prohibition specified in Number 3.1 letter c if the mercury
 (CAS no 7439-97-6), the mercury compounds or the mercury-containing preparations are not be used for chlorine-alkali electrolysis or in the manufacture of acetaldehyde, vinyl chloride, sodium- or potassium-methylate or ethylate.
-
-40
-
-Chemical Risk Reduction Ordinance
-
-814.81
-
 2 An authorisation granted within the meaning of paragraph 1 is subject to an author-
 
 isation granted on the basis of Number 2.2 paragraph 1 of this Annex in the version
@@ -2682,6 +2676,9 @@ minimum and measures necessary to protect human health and the environment are t
 
 3.2.3 Application
 An application must contain at least:
+
+60
+
 a.
 
 the identity of the mercury-containing auxiliary substance and information
@@ -2707,8 +2704,16 @@ e.
 a description of the research and development activities undertaken to avoid
 the use of the mercury-containing auxiliary substance.
 
+AS 2015 2367
+
+41
+
+814.81
+
 4
 4.1
+
+Protection of the Ecological Balance
 
 Transitional provisions
 Placing on the market
@@ -2718,20 +2723,11 @@ Placing on the market
 apply to mercury compounds or preparations and articles that contain the mercury
 compounds specified in Number 1.1 paragraph 1 letters a–e, which were first placed
 on the market before 10 October 2017.
+
 2 The prohibitions specified in Number 1.1 paragraphs 1 letter f and 3 do not apply
 
 to mercury compounds or preparations and articles that contain the mercury compounds specified in Number 1.1 paragraph 1 letter f, which were first placed on the
 market before 1 January 2018.
-
-60
-
-AS 2015 2367
-
-41
-
-814.81
-
-Protection of the Ecological Balance
 
 3 The prohibition specified in Number 1.1 paragraph 2 letter b does not apply to the
 
@@ -2771,6 +2767,10 @@ human health and the environment when handling mercury.
 
 a.
 
+61
+
+42
+
 the name and address of the applicant;
 
 b.
@@ -2785,6 +2785,14 @@ d.
 
 the export volume in kilogrammes;
 
+The list of the signatories can be found on the internet at the FOEN website under
+www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations
+and procedures > Mercury.
+
+Chemical Risk Reduction Ordinance
+
+814.81
+
 e.
 
 a written declaration from the recipient in which it undertakes to use the
@@ -2797,25 +2805,15 @@ certificates in accordance with paragraphs 1 and 2.
 4 Numbers 2.2.4–2.2.6 apply in relation to the decision, export obligations and the
 
 retention requirement.
+
 5 DETEC may extend the period allowed in paragraph 1 for the manufacture of
 
 dental amalgam capsules. In doing so, it shall take account of the demand for mercury for use in dental amalgam in contracting parties to the Minamata Convention, the
 measures taken by contracting parties to reduce the release of mercury when using
 of dental amalgam and progress made in ending the use of dental amalgam in the
 European Union.
-61
-
-42
-
-The list of the signatories can be found on the internet at the FOEN website under
-www.bafu.admin.ch > Topics > Chemicals > Information for specialists > Regulations
-and procedures > Mercury.
-
-Chemical Risk Reduction Ordinance
 
 4.3
-
-814.81
 
 Use
 
@@ -3060,7 +3058,7 @@ substances listed in Annex XVII, Appendix 11, Column 1 of Regulation
 (EC) No 1907/200668, with the applications and any time limits listed in
 Column 2.
 Amended by No II para. 2 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by No I of
-the FOPH Ordinance of 17 Nov. 2014 (AS 2014 3891) and No II para. 2 of the O of
+the FOPH Ordinance of 17 Nov. 2014 (AS 2014 3891), No II para. 2 of the O of
 1 July 2015 (AS 2015 2367), No I of the O of 25 Oct. 2017 (AS 2017 5963), and No I of
 the FOPH Ordinance of 5 Feb. 2018, in force since 1 March 2018 (AS 2018 715).
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
@@ -3156,6 +3154,11 @@ Prohibitions
 
 in:
 
+71
+72
+
+73
+
 a.
 
 ornamental articles intended to produce light or colour effects by means of
@@ -3169,17 +3172,8 @@ c.
 
 games or articles intended to be used as such, even with ornamental aspects.
 
-2 It is prohibited to add colouring agents, unless required for fiscal reasons, or per-
-
-fumes to dangerous liquid substances and preparations:
-
-71
-72
-
-73
-
-Amended by No II para. 2 of the O of 7 Nov. 2012, in force since 1 Dec. 2012 (AS 2012
-6161).
+Amended by No II para. 2 of the O of 7 Nov. 2012, in force since 1 Dec. 2012
+(AS 2012 6161).
 Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on
 the approximation of the laws, regulations and administrative provisions of the Member
 States relating to the classification, packaging and labelling of dangerous preparations,
@@ -3194,9 +3188,11 @@ No 618/2012, OJ L 179, 11.7.2012, p. 3.
 
 814.81
 
-3
-
 Protection of the Ecological Balance
+
+2 It is prohibited to add colouring agents, unless required for fiscal reasons, or perfumes to dangerous liquid substances and preparations:
+
+3
 
 a.
 
@@ -3434,7 +3430,7 @@ b.
 preparations and articles which contain dioctyltin compounds and are intended for supply to the general public for the following applications:
 1. two-component room temperature vulcanisation moulding kits (RTV-2
 moulding kits),
-2. wall and floor coverings
+2. wall and floor coverings.
 
 1.3
 
@@ -3929,13 +3925,13 @@ and fuels in closed systems;
 h.
 
 in cosmetic products, provided that the substance has been included in the
-list under Number 5 solely on the basis of the intrinsic properties ‘carcinogenic’, ‘mutagenic’, ‘toxic to reproduction’ or ‘other serious effects to human health’;
+list under Number 5 solely on the basis of the intrinsic properties «carcinogenic», «mutagenic», «toxic to reproduction» or «other serious effects to
+human health»;
 
 i.
 
 in food contact materials and articles, provided that the substance has been
-included in the list under Number 5 solely on the basis of the intrinsic properties ‘carcinogenic?, ‘mutagenic’, ‘toxic to reproduction’ or ‘other serious
-effects to human health’;
+included in the list under Number 5 solely on the basis of the intrinsic properties «carcinogenic», «mutagenic», «toxic to reproduction» or «other serious effects to human health»;
 Inserted by No II para. 1 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by No II para.
 2 of the O of 1 July 2015 (AS 2015 2367), No I of the FOEN Ordinance of 27 Oct. 2016
 (AS 2016 4051) and of 10 Jan. 2017, in force since 1 Feb. 2017 (AS 2017 173).
@@ -5022,10 +5018,10 @@ c.
 
 all the ingredients, in order of decreasing abundance by mass, divided into
 the following mass percentage ranges:
-– 10% or more;
-– 1% or over, but less than 10%;
-– 0.1% or over, but less than 1%;
-– less than 0.1%.
+– 10% or more,
+– 1% or over, but less than 10%,
+– 0.1% or over, but less than 1%,
+– less than 0.1%;
 
 d.
 
@@ -5499,10 +5495,10 @@ c.
 
 all the ingredients, in order of decreasing abundance by mass, divided into
 the following mass percentage ranges:
-– 10% or more;
-– 1% or over, but less than 10%;
-– 0.1% or over, but less than 1%;
-– less than 0.1%.
+– 10% or more,
+– 1% or over, but less than 10%,
+– 0.1% or over, but less than 1%,
+– less than 0.1%;
 
 d.
 
@@ -5671,7 +5667,7 @@ for supply to the general public for use as:
 b.
 
 spray paints and spray cleaners in aerosol dispensers containing 2-(2butoxyethoxy)ethanol (DEGBE, CAS no 112-34-5) in a concentration of 3%
-or more by mass which are intended for supply to the general public
+or more by mass which are intended for supply to the general public.
 
 1.2
 
@@ -5694,8 +5690,8 @@ Special labelling
 
 1 Neoprene-based contact adhesives containing cyclohexane (CAS no 110-82-7) in a
 concentration of 0.1% or more by mass and intended for supply to the general public
-must be labelled as follows: “This product is not to be used under conditions of poor
-ventilation. – This product is not to be used for carpet laying”.
+must be labelled as follows: «This product is not to be used under conditions of poor
+ventilation. – This product is not to be used for carpet laying».
 2 The labelling specified in paragraph 1 must appear in at least two official lan-
 
 guages and be visible, clearly legible and indelible.
@@ -5738,7 +5734,7 @@ are intended for professional or commercial use outside an industrial installati
 
 2 It is prohibited to use paint strippers containing dichloromethane in a concentration
 
-of 0.1% or more by mass for professional or commercial purposes outside an industrial installation
+of 0.1% or more by mass for professional or commercial purposes outside an industrial installation.
 
 3.2
 
@@ -6036,8 +6032,8 @@ in Annex 1 List I or Annex 2 List IA OBP and complies with the requirements spec
 
 118
 
-Revised by No I 6 of the O of 10 Dec. 2010, (AS 2011 113), No II para. 3 of the O of
-7 Nov. 2012 (AS 2012 6161) No II para. 2 of the O of 1 July 2015 (AS 2015 2367) and
+Revised by No I 6 of the O of 10 Dec. 2010 (AS 2011 113), No II para. 3 of the O of
+7 Nov. 2012 (AS 2012 6161), No II para. 2 of the O of 1 July 2015 (AS 2015 2367) and
 Annex No 2 of the O of 4 Nov. 2015, in force since 1. Jan. 2016 (AS 2015 4791).
 119 SR 813.12
 
@@ -6534,7 +6530,7 @@ of dry matter
 of dry matter
 125
 
-Revised by Annex V of 14 Nov. 2007 (AS 2007 6295), Annex 9 No 1 of the Direct
+Revised by Annex of the O of 14 Nov. 2007 (AS 2007 6295), Annex 9 No 1 of the Direct
 Payments Ordinance of 23 Oct. 2013 (AS 2013 4145), Annexe No 2 of the O of
 4 Nov. 2015 (AS 2015 4791) and Annex 6 No 11 of the Waste Management Ordinance of
 4 Dec. 2015, in force since 1 Jan. 2016 (AS 2015 5699).
@@ -6616,18 +6612,19 @@ Vanadium (V)
 
 4000
 
-2.2.3 Organic mineral fertilisers
-The pollutant content of organic mineral fertilisers must not exceed the limit values
-specified in Number 2.2.1; however, if the proportion of phosphorus is more than
-5%, the limit value for cadmium specified in Number 2.2.2 applies.
 93
 
 814.81
 
+Protection of the Ecological Balance
+
+2.2.3 Organic mineral fertilisers
+The pollutant content of organic mineral fertilisers must not exceed the limit values
+specified in Number 2.2.1; however, if the proportion of phosphorus is more than
+5%, the limit value for cadmium specified in Number 2.2.2 applies.
+
 3
 3.1
-
-Protection of the Ecological Balance
 
 Use
 Principles
@@ -6683,25 +6680,25 @@ organic mineral soil improvement agents, compost or solid digestate per hectare,
 either for soil improvement, as a substrate, for erosion protection, for recultivation
 purposes or for artificial topsoil mixtures.
 
+94
+
+814.81
+
+Chemical Risk Reduction Ordinance
+
 3.2.3 Residues from small wastewater treatment plants and from
 non-agricultural sealed cesspools
 1 Residues from non-agricultural wastewater treatment plants with a maximum of
 
 200 population equivalents and from non-agricultural sealed cesspools may be used
-
-94
-
-Chemical Risk Reduction Ordinance
-
-814.81
-
 on forage areas in remote or poorly accessible locations outside the groundwater
 protection zones if an authorisation is granted by the cantonal authority.
+
 2 Without prejudice to the provisions of Number 3.3, they
 
-vegetable plots or added to slurry pits.
-
 must not be used on
+
+vegetable plots or added to slurry pits.
 
 3.3
 Prohibitions and exemptions
@@ -6734,26 +6731,19 @@ e.
 
 in groundwater protection zone S1.
 
-2
+2 It is prohibited to use liquid farm manure and recycling fertilisers in groundwater
 
-It is prohibited to use liquid farm manure and recycling fertilisers in groundwater
 protection zones S2 and Sh.
 
 3 With regard to the use of fertilisers in the areas of contribution Z and Z , the
 u
 o
+
 cantonal authority shall specify restrictions going beyond those listed in paragraphs
 1 and 2 if this is necessary to ensure water protection.
 4 It is prohibited to use sewage sludge.
 5 It is prohibited to use fertilisers in forests and in a 3 m strip alongside the stand of
 trees.
-
-3.3.2 Exemptions
-1 Notwithstanding the prohibition specified in Number 3.3.1 paragraph 2, the can-
-
-tonal authority may permit the spreading of a maximum of 20m3 liquid farm manure
-and recycling fertilisers per hectare in groundwater protection zone S2 up to three
-times per growing season, at appropriate intervals, if the nature of the soil is such
 
 127
 128
@@ -6767,6 +6757,12 @@ The information sheet may be obtained (not in English) from Agridea, 8315 Lindau
 
 Protection of the Ecological Balance
 
+3.3.2 Exemptions
+1 Notwithstanding the prohibition specified in Number 3.3.1 paragraph 2, the can-
+
+tonal authority may permit the spreading of a maximum of 20m3 liquid farm manure
+and recycling fertilisers per hectare in groundwater protection zone S2 up to three
+times per growing season, at appropriate intervals, if the nature of the soil is such
 that no pathogenic microorganisms can enter the groundwater well or recharge
 facility.
 2 Notwithstanding the prohibition specified in Number 3.3.1 paragraph 5 and with-
@@ -7415,26 +7411,26 @@ appliances or systems using ozone-depleting refrigerants.
 
 basis, the following appliances and mobile systems using refrigerants stable in the
 atmosphere:
+a.
 
 138
 
-a.
-
 household refrigerators and freezers;
-
-b.
-
-dehumidifiers;
 
 Revised by No I 6 of the O of 10 Dec. 2010 (AS 2011 113), No II para. 3 of the O of
 7 Nov. 2012 (AS 2012 6161) and No II para. 2 of the O of 1 July 2015, in force since
-1 Sept. 2015 (AS 2015 2367).
+1 Sept. 2015 (AS 2015 2367). The correction of 18 Sept. 2018 concerns the Italian text
+only (AS 2018 3215).
 
 107
 
 814.81
 
 Protection of the Ecological Balance
+
+b.
+
+dehumidifiers;
 
 c.
 
@@ -7505,18 +7501,18 @@ state-of-the-art measures have been taken to prevent refrigerant emissions.
 systems with evaporation temperatures below – 50°C if:
 a.
 
-in the current state of the art, no substitute is available; and
-
-b.
-
-the available state-of-the-art measures for the reduction of climate impacts
-have been taken.
-
 108
+
+in the current state of the art, no substitute is available; and
 
 Chemical Risk Reduction Ordinance
 
+b.
+
 814.81
+
+the available state-of-the-art measures for the reduction of climate impacts
+have been taken.
 
 4 On receipt of a justified request, the FOEN may grant temporary exemptions to the
 
@@ -7576,19 +7572,12 @@ phere and that have at least three air coolers and a cooling capacity of more th
 80 kW must be equipped with a secondary refrigerant circuit.
 2 Air-cooled condensers must not be used in:
 
-139
-
 a.
+
+139
 
 systems containing a refrigerant which is stable in the atmosphere with a
 global warming potential of more than 4000;
-
-b.
-
-systems with a cooling capacity of more than 100kW, if they contain per kW
-of cooling capacity:
-1. over 0.18kg of a refrigerant which is stable in the atmosphere with a
-global warming potential of more than 1900,
 
 The standards can be obtained from the Schweizerischen Normenvereinigung (SNV),
 Bürglistrasse 29, 8400 Winterthur (www.snv.ch). They can be viewed at the FOEN,
@@ -7600,9 +7589,13 @@ Worblenthalstr. 68, 3063 Ittigen.
 
 Protection of the Ecological Balance
 
-2.
+b.
 
-over 0.4kg of a refrigerant which is stable in the atmosphere with a
+systems with a cooling capacity of more than 100kW, if they contain per kW
+of cooling capacity:
+1. over 0.18kg of a refrigerant which is stable in the atmosphere with a
+global warming potential of more than 1900,
+2. over 0.4kg of a refrigerant which is stable in the atmosphere with a
 global warming potential of more than 1900;
 
 c.
@@ -7719,6 +7712,7 @@ the applicant acquired the volume of refrigerant with regenerated partly halogen
 2 An exemption as specified in paragraph 1 is granted until 30 June 2016 at the
 
 latest.
+
 3 Provided that it supports the safety of a nuclear power plant or another particularly
 
 complex system, the exemption may be extended beyond 30 June 2016.
@@ -8036,9 +8030,8 @@ SR 0.814.021
 
 Protection of the Ecological Balance
 
-and the Amendments to the Protocol of 29 June 1990144,
-25 November 1992145, 17 September 1997146 and 3 December 1999147
-(Montreal Protocol), as approved by Switzerland148; and
+and the Amendments to the Protocol of 29 June 1990144, 25 November
+1992145, 17 September 1997146 and 3 December 1999147 (Montreal Protocol), as approved by Switzerland148; and
 b.
 
 the recipient has confirmed to the exporter that they will be used exclusively
@@ -8294,8 +8287,8 @@ a.
 vinyl chloride; or
 
 Amended by No II para. 2 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by Annex
-No 3 of the Ordinance on Foodstuffs and Utility Articles of 16 Dec. 2016, in force since 1
-May 2017 (AS 2017 283).
+No 3 of the Ordinance on Foodstuffs and Utility Articles of 16 Dec. 2016, in force since
+1 May 2017 (AS 2017 283).
 
 119
 
@@ -8336,7 +8329,7 @@ hazard classes 2.9 (pyrophoric liquids), 2.10 (pyrophoric solids);
 c.
 
 hazard class 2.12 (substances and mixtures which in contact with water emit
-flammable gases)..
+flammable gases).
 
 3
 
@@ -8382,7 +8375,7 @@ a.
 
 in the current state of the art, no substitute is available for the substances
 stable in the atmosphere, or for the preparations and articles containing such
-substances; and;
+substances; and
 
 b.
 
@@ -8391,8 +8384,9 @@ atmosphere being used are no greater than is required for the intended purpose i
 
 3 The prohibition on supply to the general public specified in Number 2 paragraph 3
 
-does not apply to aerosol dispensers which are referred to in Article 8 paragraph 1a
-of Directive 75/324/EEC152 and which meet the requirements specified therein.
+does not apply to aerosol dispensers which are referred to in Article 8 paragraph 1
+letter a of Directive 75/324/EEC152 and which meet the requirements specified
+therein.
 
 4
 
@@ -8400,8 +8394,7 @@ Special labelling
 
 1 Aerosol dispensers as specified in Number 2 paragraph 3 must be labelled as
 
-follows: ‘For professional users only’.
-
+follows: «For professional users only».
 2 The labelling must appear in at least two official languages and be visible, clearly
 
 legible and indelible.
@@ -8663,7 +8656,7 @@ Annex I to Regulation (EU) No 1103/2010159.
 
 5 The determination of capacity as specified in paragraph 3 and the capacity label
 
-design are governed by Articles 2 - 4 of Regulation (EU) No 1103/2010.
+design are governed by Articles 2–4 of Regulation (EU) No 1103/2010.
 
 4.2
 
@@ -9106,13 +9099,12 @@ and indelible.
 1bis
 Chromium(VI) in leather goods
 bis
-1.1
-Definition
+1 .1 Definition
 Chromium-containing leather goods are articles which consist entirely or in part of
 leather, if the chromium(VI) content is 0.0003 per cent or more of the dry weight of
 the leather by mass.
 
-1.2bis Prohibition
+1bis.2 Prohibition
 It is prohibited to place on the market chromium-containing leather goods which
 come into contact with the skin.
 
@@ -9240,7 +9232,7 @@ It is prohibited to manufacture or place on the market brazing fillers with a ca
 content of 0.01% or more by mass.
 
 3bis.3 Exemptions
-The prohibitions specified in Number 3.2bis do not apply to brazing fillers used in
+The prohibitions specified in Number 3bis.2 do not apply to brazing fillers used in
 defence and aerospace applications or used for safety reasons.
 
 3ter
@@ -9361,9 +9353,10 @@ by Directive 2006/96/EG, OJ L 363 of 20.12.2006, p. 81.
 
 Protection of the Ecological Balance
 
-2 Packaging and packaging components are products made of materials of any
-nature to be used for the containment, protection, handling, delivery or presentation
-of goods.
+2 Packaging and packaging components are products made of materials of any nature
+
+to be used for the containment, protection, handling, delivery or presentation of
+goods.
 
 4.2
 
@@ -10002,6 +9995,9 @@ a.
 
 b.
 
+182
+183
+
 to the following equipment first placed on the market in Switzerland or a
 Member State of the European Union (EU) or the European Free Trade Association (EFTA) before the dates specified:
 Equipment
@@ -10027,17 +10023,12 @@ to other electrical and electronic equipment first placed on the market in
 Switzerland or a Member State of the European Union (EU) or the European
 Free Trade Association (EFTA) before 1 July 2006.
 
-2 The prohibitions specified in Number 2, para. 1, No 7 to 10 do not apply:
-
-182
-183
-
 See footnote to No 1 para. 1.
 Directive 2002/95/EC of the European Parliament and of the Council of 27 January 2003
 on the restriction of the use of certain hazardous substances in electrical and electronic
 equipment, OJ L 37, 13.2.2003, p. 19; last amended by Decision 2011/534/EU, OJ L 234,
 10.9.2011, p. 44; repealed by Directive 2011/65/EU, OJ L 174, 1.7.2011, p. 88.
-184 .See footnote to No 1 para. 1.
+184 See footnote to No 1 para. 1.
 
 146
 
@@ -10045,12 +10036,14 @@ Chemical Risk Reduction Ordinance
 
 814.81
 
+2 The prohibitions specified in Number 2, para. 1, No 7 to 10 do not apply:
+
 a.
 
 to medical devices, monitoring and control instruments, in vitro diagnostic
 medical devices, industrial monitoring and control instruments first placed
 on the market in Switzerland or a Member State of the European Union (EU)
-or the European Free Trade Association (EFTA) before 22 July 2021.
+or the European Free Trade Association (EFTA) before 22 July 2021;
 
 b.
 
