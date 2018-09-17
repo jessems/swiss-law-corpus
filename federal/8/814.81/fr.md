@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180701-fr-pdf-a.pdf"
+version: "2018-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er juillet 2018)
+du 18 mai 2005 (Etat le 18 septembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -7533,7 +7533,8 @@ d’exporter:
 
 Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du
 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le
-1er sept. 2015 (RO 2015 2367).
+1er sept. 2015 (RO 2015 2367). Erratum du 18 sept. 2018, ne concerne que le texte italien
+(RO 2018 3215).
 
 111
 
@@ -8792,7 +8793,7 @@ les systèmes d’urgence et d’alarme, notamment les éclairages de sécurité
 
 b.
 
-les équipements médicaux;
+les équipements médicaux.
 
 4
 4.1
