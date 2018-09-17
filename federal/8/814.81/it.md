@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180701-it-pdf-a.pdf"
+version: "2018-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ determinate sostanze, preparati e oggetti
 particolarmente pericolosi
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° luglio 2018)
+del 18 maggio 2005 (Stato 18 settembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -7515,10 +7515,10 @@ frigorifere. Il termine «macchina frigorifera» designa un sistema compatto di 
 5 La ristrutturazione della parte refrigerante degli impianti esistenti è equiparata
 
 all’immissione sul mercato di impianti.
-6 Un apparecchio è un sistema di generazione di freddo pronto per l’uso collegato a un
+6 Un apparecchio è un sistema di generazione di freddo dotato di una spina elettrica
 
-condotto di distribuzione del freddo o del calore. Gli apparecchi fissi sono considerati
-apparecchi e non impianti.
+non collegato permanentemente a un condotto di distribuzione del freddo o del calore.
+Gli apparecchi fissi sono considerati apparecchi e non impianti.
 7 Il freddo positivo è la refrigerazione con una temperatura di evaporazione (t0) non
 inferiore a –10 °C e una temperatura di condensazione (tc) non superiore a +45 °C.
 8 Il freddo negativo è la refrigerazione con una temperatura di evaporazione (t0) non
@@ -7549,9 +7549,9 @@ strato di ozono.
 
 110
 
-Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov.
-2012 (RU 2012 6161) e dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
-(RU 2015 2367).
+Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del
+7 nov. 2012 (RU 2012 6161) e dal n. II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367).
+Correzione del 18 set. 2018 (RU 2018 3215).
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 

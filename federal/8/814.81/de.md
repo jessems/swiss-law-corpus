@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180701-de-pdf-a.pdf"
+version: "2018-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Juli 2018)
+vom 18. Mai 2005 (Stand am 18. September 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -7318,14 +7318,13 @@ Geräten und Anlagen, die mit ozonschichtabbauenden Kältemitteln betrieben werd
 2 Verboten sind die Herstellung und das Inverkehrbringen sowie die Einfuhr zu
 
 privaten Zwecken folgender Geräte und mobiler Anlagen, die mit in der Luft stabilen Kältemitteln betrieben werden:
-
 138
 
 106
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
-vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
-seit 1. Sept. 2015 (AS 2015 2367).
+vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit
+1. Sept. 2015 (AS 2015 2367). Die Berichtigung vom 18. Sept. 2018 betrifft nur den italienischen Text (AS 2018 3215).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8519,7 +8518,7 @@ Notsystemen und Alarmsystemen, einschliesslich Notbeleuchtungen;
 
 b.
 
-medizinischen Geräten;
+medizinischen Geräten.
 
 4
 4.1
