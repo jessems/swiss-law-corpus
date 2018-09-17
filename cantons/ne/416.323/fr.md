@@ -1,492 +1,520 @@
 ---
 jurisdiction: "NE"
 number: "416.323"
-title: "Règlement d’études et d’examens de la 1ère année du Baccalauréat universitaire en médecine"
+title: "Règlement d’études et d’examens de la 1ère année du Bachelor of Medecine de la Faculté des sciences"
 lang: "fr"
-version: "2014-09-15"
-source: "https://www.lexfind.ch/tolv/64123/fr"
+version: "2018-09-18"
+source: "https://www.lexfind.ch/tolv/226089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12264"
 format: "pdf"
 ---
 
 416.323
-31
+8
 mai
-2010
+2018
 
 Règlement
 d’études et d’examens de la 1ère année du Bachelor of
-Medicine de la Faculté des sciences1)
+Medecine de la Faculté des sciences
 
-Etat au
-15 septembre 2014
+État au
+18 septembre 2018
 
 Le Conseil de faculté de la Faculté des sciences,
 vu l’article 16 de la loi sur les professions médicales universitaires (LPMéd), du
-23 juin 20062);
-vu les articles 36, alinéa 2 et 70, alinéa 2, de la loi sur l’Université (LU), du 5
-novembre 20023);
-vu l’article 15 du règlement général de l’Université (RGU), du 10 septembre
-19974);
-vu les articles 14 et 17, alinéa 2, du règlement d’admission à l’Université de
-Neuchâtel (RAUN), du 26 mai 20085);
+23 juin 2006, état au 1er janvier 20181) ;
+vu l’article 66 de la loi sur l’Université (LUNE), du 2 novembre 20162) ;
+vu les articles 14 et 17 du règlement d’admission à l’Université de Neuchâtel
+(RAUN), du 26 mai 20083) ;
 sur la proposition du décanat de la Faculté des sciences,
-arrête:
+arrête :
 
-CHAPITRE PREMIER
-Disposition générales
+TITRE PREMIER
+Dispositions générales
 Objet
 
-Article premier6) Le présent règlement régit la 1ère année du Bachelor of
-Medicine (ci-après: BMed) dispensée par la Faculté des sciences de
+Article premier 1Le présent règlement régit la 1ère année du Bachelor of
+Medicine (ci-après : BMed1) dispensée par la Faculté des sciences de
 l’Université de Neuchâtel.
+Il institue un concours final à l’issue du BMed1 et en définit les modalités.
+
+2
 
 Champ
 d’application
 
-Art. 27) 1Le présent règlement s’applique à toute personne inscrite dans le
-cursus de Bachelor of Medicine.
-2Les personnes qui auront satisfait aux conditions de réussite de la 1 ère année
+Art. 2 1Le présent règlement s’applique à toute personne inscrite dans le
+cursus du BMed1.
+2
 
-du BMed poursuivent leur cursus dans les Ecoles de médecine humaine des
-Universités de Lausanne ou Genève en fonction des places disponibles.
+Les personnes qui auront satisfait aux conditions de réussite du concours final
+du BMed1 poursuivent leur cursus dans les universités avec lesquelles
+l’Université de Neuchâtel est liée par des conventions pour l’admission en 2ème
+année du Bachelor de médecine humaine (ci-après : BMed2), en fonction des
+places disponibles.
+Définition du
+concours final du
+BMed1
 
-CHAPITRE 2
-Organisation des études
-Objectifs des
-études
+Art. 3 1L’Université de Neuchâtel étant liée par des conventions avec d’autres
+universités pour l’admission en BMed2, le nombre de ses étudiants et
+étudiantes pouvant poursuivre leurs études après avoir suivi le BMed1 doit être
+limité.
+Sur autorisation du rectorat, le BMed1 fait l’objet d’un concours final.
 
-Art. 3 La 1ère année du BMed est consacrée à l’enseignement des
-fondements des sciences biomédicales de base et des sciences humaines
-1)
+2
+3
 
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
-o
-FO 2010 N 31
-2)
-RS 811.11
-3)
-RSN 418.10
-4)
-RSN 418.101
-5)
-RSN 416.101.2
-6)
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
-7)
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
+Le classement général, au sens des articles 21 et suivants, détermine les
+personnes candidates admissibles en BMed2. Le nombre de places
+disponibles est fixé dans les conventions au sens de l’alinéa 1.
+
+FO 2018 No 28
+1) RS 811.11
+2) RSN 416.100
+3) RSN 416.101.2
 
 1
 
 416.323
-ainsi qu’à l’enseignement des bases théoriques et pratiques pour la prise en
-charge des malades.
-Structure des
+TITRE II
+Organisation des études
+Objectif des
 études
 
-Art. 48) 1La 1ère année du BMed comprend 60 crédits ECTS et se déroule en
-principe sur deux semestres.
+Art. 4 Le BMed1 est consacré à l’enseignement des fondements des
+sciences biomédicales de base et des sciences humaines ainsi qu’à
+l’enseignement des bases théoriques et pratiques pour la prise en charge des
+malades.
+
+Structure et durée
+des études
+
+Art. 5 1Le BMed1 comprend 60 crédits ECTS et se déroule en principe sur
+deux semestres d’une seule et même année académique.
 2
 
-La durée maximale des études pour l’acquisition de l’ensemble des 60 crédits
-ECTS est de quatre semestres consécutifs sous peine d’élimination.
+Le BMed1 doit être validé au plus tard dans les quatre semestres à partir de la
+première inscription dans le cursus à l’Université de Neuchâtel, sous peine
+d’élimination.
 3
+
+La durée maximale des études tient compte de tous les semestres durant
+lesquels la personne candidate est inscrite à la Faculté sans être au bénéfice
+d’un congé. Même si la personne candidate obtient un congé au cours du
+BMed1 ou se désinscrit du BMed1, les dispositions de l’alinéa 2 s’appliquent.
+4
 
 Le doyen ou la doyenne peut prolonger ce délai dans des circonstances
 exceptionnelles, sur demande écrite dûment motivée et accompagnée des
 éventuels justificatifs.
 Plan d’études
 
-Art. 5 1Sur proposition du décanat de la Faculté des sciences, le Conseil de
-faculté adopte le plan d’études de la 1ère année du BMed puis le soumet au
-rectorat pour ratification.
+Art. 6 1Sur proposition du décanat de la Faculté des sciences, le Conseil de
+faculté adopte le plan d’études du BMed1 puis le soumet au rectorat pour
+approbation.
+Le plan d’études du BMed1 précise les intitulés et le contenu des blocs
+d’enseignement, le nombre de crédits ECTS qui leur est attribué et leur mode
+d’évaluation.
 2
 
-Le plan d’études précise les conditions générales de réussite de la 1ère année
-du BMed, en déterminant notamment les intitulés des modules et des
-enseignements, leur nombre de crédits ECTS et leur mode d’évaluation.
 Conditions
 d’admission
 
-Art. 69) 1En plus des conditions générales d’immatriculation prévues par le
-Règlement d’admission à l’Université de Neuchâtel, du 26 mai 200810), la
-personne candidate doit au préalable impérativement déposer une demande
-de préinscription, dans les délais impartis, auprès de la Conférence des
-Recteurs des Universités suisses (CRUS) pour être admise en BMed.
+Art. 7 1Préalablement à sa demande d’admission dans le BMed1 à
+l’Université de Neuchâtel, la personne candidate aura impérativement déposé
+une demande de préinscription auprès de swissuniversities, dans les délais
+impartis par celle-ci.
 2
 
 Les personnes candidates qui ne sont pas de nationalité suisse sont
-soumises aux restrictions de l’article 3, alinéa 2, de la «Directive concernant
-les titres suisses et les titres étrangers de fin d’études secondaires reconnus
-comme équivalents à la maturité», adoptée le 7 décembre 2009 par le rectorat
-de l’Université de Neuchâtel conformément aux recommandations de la
-Conférence des Recteurs des Universités suisses (CRUS).
-Poursuite des
-études
+soumises aux règles édictées par le rectorat de l’Université de Neuchâtel.
+3
 
-Art. 711) 1Au moment de sa préinscription, la personne candidate doit indiquer
-l’université dans laquelle elle souhaite poursuivre son cursus de BMed.
-2
+Demeurent réservées les recommandations de swissuniversities relatives à
+l’admission de personnes candidates étrangères aux études de médecine en
+Suisse.
+Au moment de sa préinscription, la personne candidate indique l’université
+dans laquelle elle souhaite poursuivre son cursus en BMed2. Les modalités
+relatives à l’université d’accueil pour la poursuite du cursus sont précisées aux
+articles 21 et suivants du règlement.
+4
 
-Les modalités relatives à l’université d’accueil pour la poursuite du cursus sont
-précisées à l’article 23, alinéa 3.
-Equivalences,
+Équivalences,
 mobilité et temps
 partiel
 
 Art. 8 1Aucune équivalence pour des prestations d’études antérieures ne peut
-être accordée pour la 1ère année de BMed.
+être accordée pour le BMed1.
 2
 
 Les séjours de mobilité et les études à temps partiel sont exclus.
 
 Langue
-d’enseignement et Art. 9
+d’enseignement et
 d’évaluation
-
-8)
-
-La langue d’enseignement et d’évaluation est le français.
-
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
-9)
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
-10)
-RSN 416.101.2
-11)
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
 
 2
 
-416.323
+Art. 9 La langue d’enseignement et d’évaluation est le français.
+
+416.423
 Commission
 d’encadrement
 
-Art. 1012) 1Une commission d’encadrement composée d’un membre du
-rectorat, d’un membre du décanat, du ou de la responsable des études de
-médecine, de représentant-s ou représentante-s du corps professoral de
-l’Institut de biologie et de membre-s du corps médical est constituée. Une
-personne du corps des étudiants et étudiantes fait partie de la commission.
+Art. 10 1Une commission d’encadrement composée d’un membre du rectorat,
+d’un membre du décanat, du ou de la responsable des études de médecine,
+de représentant-e-s du corps professoral de l’Institut de biologie et d’un ou
+plusieurs membres du corps médical est constituée. Une personne du corps
+estudiantin fait partie de la commission.
 2
 
-Cette commission a notamment pour tâches de:
+Cette commission a notamment pour tâches de :
 
-a) proposer le plan d’études au décanat;
-b) gérer les affaires courantes de ce cursus;
+a) proposer le plan d’études au décanat ;
+b) gérer les affaires courantes du cursus ;
 c) préaviser les demandes spéciales des étudiants et étudiantes à l’intention
-des autorités compétentes;
-d) assurer la coordination avec les universités accueillant les étudiants et
-étudiantes neuchâtelois en 2ème année.
+des autorités compétentes ;
+d) assurer la coordination avec les universités accueillant les étudiantes et
+étudiants de l’Université de Neuchâtel en BMed2.
 3
 
 Si elle le souhaite, la commission peut déléguer une ou plusieurs de ces
 tâches à un ou plusieurs de ses membres.
 
-CHAPITRE 3
-Evaluations
-Section 1: Mode d’évaluations, acquisition et comptabilisation des
-crédits ECTS
+TITRE III
+Enseignements et évaluations
+CHAPITRE PREMIER
+Mode d’évaluation et validation des prestations d’études
 Mode d’évaluation
 
-Art. 1113) 1Chaque enseignement prévu par le plan d’études fait l’objet d’une
-évaluation qui peut prendre la forme d’un:
-a) examen écrit: questions à choix multiples et questions ouvertes à réponses
-courtes;
-b) examen oral;
-c) mode alternatif d’évaluation.
+Art. 11 1Chaque enseignement prévu par le plan d’études fait l’objet d’une
+évaluation sous la forme d’un examen écrit d’une durée maximale de 4 heures.
+Les examens ont lieu dans le cadre des sessions ordinaires d’examens
+organisées par la Faculté au sens de l’article 13, alinéa 2.
 2
 
-Les examens ont lieu durant les sessions ordinaires d’examens organisées
-par la Faculté. Les examens oraux sont publics.
-3
-
-Les modes alternatifs d’évaluation ont lieu en dehors de toute session
-d’examens, durant le semestre ou à la fin d’un cours-bloc. Les dates, les
-modalités et les conditions de réussite sont annoncées dans les descriptifs des
-enseignements disponibles en ligne.
 Validation des
 prestations
-d’études et des
-crédits ECTS
+d’études
 
-Art. 12 1Toutes les prestations d’études sont exprimées en crédits ECTS
+Art. 12 Toutes les prestations d’études sont exprimées en crédits ECTS
 (European Credit Transfer and accumulation System) et doivent être validées
-par l’un des modes d’évaluation prévus à l’article 11.
-2
+par le mode d’évaluation prévu à l’article 11.
 
-Les crédits ECTS ne sont acquis qu’une fois remplies les conditions de
-réussite du mode d’évaluation.
+CHAPITRE 2
+Session d’examens, inscription aux enseignements et évaluations,
+retrait et fraude
+Session d’examen
 
-12)
-
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
-13)
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
-
-3
-
-416.323
-Section 2: Session d’examens, inscription aux cours et évaluations,
-retrait, répétition d’évaluation et fraude
-Session
-d’examens
-
-Art. 1314) 1Le doyen ou la doyenne fixe les dates des sessions d’examens
+Art. 13 1Le doyen ou la doyenne fixe les dates des sessions d’examens
 d’après le calendrier officiel de l’Université.
 2
 
-Le cursus compte 3 sessions d’examens: une à la fin du semestre d’automne
-(session de janvier-février), une à la fin des cours du semestre de printemps
-(session de juin) et une session de rattrapage (session d’août-septembre).
+Les examens du BMed1 se déroulent uniquement lors des sessions
+d’examens de janvier-février et de juin.
 Inscription aux
-cours et
+enseignements et
 évaluations
+
+Art. 14 L’inscription au cursus du BMed1 vaut inscription à l’ensemble des
+cours et évaluations prévus par le plan d’études.
 
 Retrait aux
 évaluations
 
-Art. 14 L’inscription dans le cursus du BMed vaut inscription à l’ensemble des
-cours et évaluations prévus par le plan d’études.
-Art. 1515) 1Seuls les retraits pour raisons impérieuses (par ex: maladie,
-accident, décès d’un proche) sont admis sur demande écrite et accompagnée
-des justificatifs nécessaires adressée sans délai au secrétariat-décanat de la
+Art. 15 1Seuls les retraits pour justes motifs (par exemple maladie, accident,
+décès d’un proche) sont admis sur demande écrite et accompagnée des
+justificatifs pertinents adressée sans délai au secrétariat du décanat de la
 Faculté des sciences.
+
+3
+
+416.323
+En raison de la durée maximale des études prévue à l’article 5 ci-dessus,
+aucun retrait n’est admis en cas de redoublement.
 2
+
+3
 
 Le doyen ou la doyenne décide dans les plus brefs délais si le retrait est
 admis ou non.
-3
-
 Lorsque le retrait est admis, il rend caduque l’inscription à toutes les
 évaluations concernées.
 4
 
 Lorsque le retrait n’est pas admis, l’étudiant ou l’étudiante doit se présenter à
-toutes les évaluations. A défaut, son absence à une évaluation est considérée
+toutes les évaluations. À défaut, son absence à une évaluation est considérée
 comme un échec.
 5
 
-Les notes obtenues pour chaque évaluation passée avant le retrait sont
-maintenues, que le retrait soit admis ou non.
-6
+6La présente disposition s’applique par analogie à l’absence à une évaluation.
 
-La présente disposition s’applique par analogie à l’absence à une évaluation.
+Jury des
+évaluations
 
-Jury d’examens
+1
+Art. 16
+Le jury des évaluations est composé de l’ensemble des
+responsables des enseignements rendus obligatoires par le plan d’études du
+BMed1.
 
-Art. 16 1Le jury des épreuves orales et écrites est composé de deux
-membres au moins, dont le ou la responsable de l'enseignement. Si l’examen
-porte sur des enseignements donnés par plusieurs enseignants ou
-enseignantes, chacun d’eux ou chacune d'elles doit faire partie du jury.
-pour un examen, seul un ou une responsable de l’enseignement est
-présent, le jury doit être complété par un autre membre du corps professoral
-ou des collaborateurs ou collaboratrices de l’enseignement et de la recherche,
-ou encore par un expert ou une experte externe à l'Université.
-2Si
-
-cas d’empêchement d’un membre d'un jury, le doyen ou la doyenne
+En cas d’empêchement d’un membre d'un jury, le doyen ou la doyenne
 désigne un remplaçant ou une remplaçante.
-3En
+2
 
-Répétition
-d’évaluations
+Fraude ou
+plagiat
 
-Art. 1716) 1La personne candidate qui subit un échec ou dont le retrait a été
-admis) lors des sessions d’examens de la session de janvier-février ou/et de
-juin doit impérativement passer, lors de la session de rattrapage de septembre,
-l’ensemble des évaluations sanctionnées par un échec ou auxquelles elle ne
-s’est pas présentée.
-14)
+Art. 17 1En cas de fraude ou de plagiat à une évaluation, la personne
+candidate est réputée avoir échoué à toutes les évaluations de la session, y
+compris celles auxquelles elle s'est déjà présentée, quel que soit le résultat.
+Demeurent réservées les autres sanctions prévues par la loi sur l’Université
+(LUNE), les statuts et leurs règlements d’application.
+2
 
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
-15)
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
-16)
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
-
-4
-
-416.323
-2La personne candidate qui subit un échec ou dont le retrait a été admis lors
-
-de la session de rattrapage d’août-septembre doit redoubler l’année et passer,
-lors de la session d’examens de rattrapage d’août-septembre de l’année
-académique suivante, l’ensemble des évaluations sanctionnées par un échec
-ou auxquelles elle ne s’est pas présentée.
-3
-
-La même évaluation ne peut être répétée plus d’une fois sous peine
-d’élimination.
-Art. 18 1En cas de fraude à un examen, la personne candidate est réputée
-avoir échoué à tous les examens de la session, y compris les examens
-auxquels elle s'est déjà présentée, quel que soit le résultat.
-
-Fraude
-
-2En cas de fraude à un mode alternatif d’évaluation, la personne candidate est
-
-réputée avoir échoué à celui-ci.
-3Demeurent réservées les autres sanctions prévues par le règlement général
-
-de l'Université.
-
-Section 3: Résultats
+CHAPITRE 3
+Résultats et moyenne générale du BMed1
 Déroulement des
-examens
+évaluations
 
-Art. 1917) 1L’ensemble des enseignements des modules B1 et B2 sont
-évalués lors de la session d’examens d’automne.
-2Les enseignements des modules B3, B4, B5 sont évalués lors de la session
+Art. 18 1L’ensemble des enseignements des blocs d’enseignement B1 et B2
+sont évalués lors de la session d’examens de janvier-février.
+Les enseignements des blocs d’enseignement B3, B4, B5 sont évalués lors
+de la session d’examens de juin.
+2
 
-d’examens de printemps.
+Les dispositions prévues par l’article 23 demeurent réservées.
+
 3
-
-Les dispositions prévues par l’article 17 demeurent réservées.
-
-Art. 2018) 1Chaque évaluation définie dans le plan d’études est appréciée par
-une note dont l’échelle va de 1 (la plus mauvaise) à 6 (la meilleure). Les
-modes alternatifs d’évaluation (attestations) sont notés «réussite» ou «échec».
-Une note inférieure à 4 ou une appréciation «échec» représente une prestation
-insuffisante.
 
 Résultats des
 évaluations
 
+Art. 19 1Chaque évaluation définie dans le plan d’études est appréciée par
+une note dont l’échelle va de 1.00 (la plus mauvaise) à 6.00 (la meilleure) et
+dont le 4.00 représente le seuil de réussite.
 2
 
-Les évaluations sont notées par des notes entières (pas de demi-point).
+Les évaluations sont notées au centième.
 
-3
+Moyenne générale Art. 20 1La moyenne générale du BMed1 résulte d’une pondération des notes
+du BMed1
+des blocs d’enseignement selon le nombre de crédits ECTS qui leur est
 
-Les évaluations dont la note est de 4 au moins ou dont l’appréciation est
-«réussite» sont acquises et ne peuvent plus être repassées dans le cadre du
-plan d’études.
+attribué.
+Elle est calculée au centième et elle n’est pas arrondie.
+
+2
+
+CHAPITRE 4
+Concours final du BMed1 et redoublement
+Conditions d’accès Art. 21 Les personnes candidates remplissant les conditions suivantes ont
+au concours
+accès au concours :
+
 4
 
-Les prestations insuffisantes entrainent un échec à l’évaluation. Elles ne
-peuvent être compensées et doivent faire l’objet d’une nouvelle évaluation.
-L’article 21, alinéa 2 est réservé.
-Réussite de la 1
-année
+416.423
+a) avoir présenté l’ensemble des évaluations prévues par le plan d’études du
+BMed1 au cours d’une même année académique ;
+b) avoir obtenu une moyenne générale pondérée et calculée au centième, au
+sens de l’article 20, d’au moins 4. 00 ;
+c) n’avoir pas une note inférieure à 3.00 à une ou plusieurs évaluations
+prévues par le plan d’études du BMed1.
+Principes de
+classement et
+conditions de
+réussite du
+concours
 
-Echec définitif
+Art. 22 1Seules les personnes candidates participant au concours au sens de
+l’article 21 sont classées.
+2
 
-ère
+Le classement liste le nom des personnes candidates, précise la moyenne
+générale obtenue, calculée au centième, allant de la meilleure moyenne en
+premier rang à la moins bonne.
+Le nombre de places disponibles, au sens de l’article 3 alinéa 1, détermine le
+nombre de personnes candidates ayant obtenu les meilleures moyennes
+générales autorisées à poursuivre leur cursus en BMed2.
+3
 
-Art. 2119) Toutes les notes des évaluations définies dans le plan d’études
-doivent être égales ou supérieures à 4 ou comporter l’appréciation «réussite».
-Art. 22 Est éliminée du cursus et en situation d’échec définitif, la personne
-candidate qui:
+4
 
-17)
+Lorsque des personnes candidates au dernier rang, selon le nombre de
+places disponibles, sont classé-e-s ex aequo, la plus petite décimale
+discriminante est décisive. En dernier recours, si l’égalité subsiste après cette
+opération, les personnes candidates sont départagées par un tirage au sort.
+5
 
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
-18)
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
-19)
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+En fonction des places disponibles en BMed2, la préférence des personnes
+candidates quant au choix de l’institution concernant la suite de leurs études
+(BMed2) est prise en compte selon l’ordre de classement, jusqu’à épuisement
+des possibilités.
+Lorsqu’une personne candidate ayant obtenu un résultat qui lui permet l’accès
+en BMed2 ne peut ou ne souhaite plus poursuivre le cursus, la commission
+d’encadrement peut considérer les personnes candidates suivantes dans le
+classement.
+6
+
+Redoublement du
+BMed1
+
+Art. 23 1Sous réserve du respect de la durée maximale des études au sens
+de l’article 5, peut redoubler le BMed1 la personne candidate qui :
+a) n’a pas rempli les conditions d’accès au concours final du BMed1, au sens
+de l’article 21 ;
+b) n’a pas obtenu une place en BMed2 au sens de l’article 22 ;
+c) ne s’est pas présentée à une ou plusieurs évaluations de janvier-février
+ou/et de juin.
+2Aucune
+
+note de l’année antérieure n’étant acquise, le redoublement du
+BMed1 implique pour la personne concernée de se présenter à nouveau à
+toutes les évaluations.
+3Aucune évaluation ne peut être répétée plus d’une fois.
+
+Échec définitif
+
+Art. 24 1Est éliminée du BMed1 et en situation d’échec définitif pour les
+études de médecine, la personne candidate qui :
+a) dépasse la durée maximale des études pour le BMed1 au sens de l’article
+5, alinéa 2 ;
+b) lors de la deuxième tentative à une évaluation, obtient un résultat inférieur à
+3.00 ;
 
 5
 
 416.323
-a) lors de son deuxième et ultime essai, obtient une note inférieure à 4.0 ou
-une appréciation «échec» à une évaluation;
-b) dépasse la durée maximale des études pour le cursus suivi au sens de
-l’article 4, alinéa 2.
+c) lors de la deuxième tentative, ne remplit pas les conditions d’accès au
+concours final ou obtient un résultat insuffisant pour l’accès en BMed2 au
+sens des articles 21 et suivants.
+2La
+
+personne candidate éliminée du BMed1 peut demander son admission
+dans un autre programme d’études de la Faculté des sciences ou de
+l’Université de Neuchâtel. Les conditions d’admission sont explicitées par les
+règlements en vigueur ainsi que par les directives décanales existantes.
 Procédure
-d’évaluation
+d’évaluation et
+communication
+des résultats
 
-Art. 2320) 1A la fin de chaque session d’examens, la commission
-d’encadrement se réunit afin de prendre connaissance des résultats des
-examens.
-2Le doyen ou la doyenne communique les résultats aux personnes candidates
+Art. 25 1À la fin de chaque session d’examens, la commission d’encadrement
+se réunit afin de prendre connaissance des résultats des évaluations.
+2
 
-par voie électronique sous forme de procès-verbal. Les décisions d’échec
-définitif sont par contre communiquées par courrier postal recommandé.
-3
+La notification des résultats se fait par voie électronique à la fin de chaque
+session et vaut décision. Les décisions d’échec définitif sont communiquées
+par courrier postal recommandé accompagné du relevé de notes.
+3Les
 
-Le choix de l’université pour la poursuite de la formation est laissé aux
-étudiants et étudiantes en fonction de leur classement relatif basé sur la
-moyenne générale obtenue à l’issue de la session de juin. Quant aux étudiants
-et étudiantes ayant réussi leur première année lors de la session de
-rattrapage, ils seront répartis, s'il y a lieu, entre les deux universités selon les
-mêmes modalités.
+résultats du concours sont communiqués à l’issue de la session
+d’examens de juin à toutes les personnes candidates y ayant participé.
 
-CHAPITRE 4
+TITRE IV
 Procédure et voies de recours
 Décision et voies
 de recours
 
-Art. 24 1Les mesures prises en application du présent règlement font l’objet
+Art. 26 1Les mesures prises en application du présent règlement font l’objet
 d’une décision du décanat, sur préavis de la commission d’encadrement. Elles
-peuvent faire l’objet d’un recours auprès du rectorat de l’Université dans les 30
-jours.
+peuvent faire l’objet d’un recours conformément aux articles 98 et 99 de la loi
+sur l’Université (LUNE), du 2 novembre 2016.
 2
 
-Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197921).
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19794), est applicable.
 
-CHAPITRE 5
-Dispositions transitoires et finales
-Dispositions
-transitoires
-
-Art. 25 1Les personnes inscrites en médecine humaine et dentaire avant
-l’année académique 2010-2011 sont soumises au présent règlement à
-compter de la rentrée académique 2010-2011.
-2
-
-Si la personne candidate a déjà subi un échec à l’examen propédeutique alors
-qu’elle était soumise à l’ancien règlement, elle ne peut se présenter qu’une
-seule fois aux évaluations prévues par le nouveau plan d’études sous peine
-d’élimination. Les personnes dans cette situation sont informées de la présente
-disposition par écrit par la commission d’encadrement avant la rentrée
-académique 2010-2011, mais au plus tard 2 semaines après la fin de la
-session d’examens de septembre 2010.
+TITRE V
+Dispositions finales et transitoires
 Dispositions
 finales
 
-Art. 2622) 1Le présent règlement entre en vigueur le 21 septembre 2010 et est
-applicable à toutes les personnes immatriculées en cursus de BMed à la
+Art. 27 1Le présent règlement entre en vigueur le 18 septembre 2018 et est
+applicable à toutes les personnes immatriculées en BMed1 à la Faculté des
+sciences de l’Université de Neuchâtel au moment de son entrée en vigueur.
+Il abroge dès son entrée en vigueur le règlement d’études et d’examens de la
+1ère année du Bachelor of Medicine de la Faculté des sciences, du 31 mai
+20105).
+2
 
-20)
-
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
-21)
-RSN 152.130
-22)
-Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
-
-6
-
-416.323
-Faculté des sciences de l’Université de Neuchâtel au moment de son entrée
-en vigueur.
-2Il sera publié
+3Il sera publié
 
 dans la Feuille officielle et inséré au Recueil de la législation
 
 neuchâteloise.
+Dispositions
+transitoires
 
-Règlement ratifié par le rectorat, le 28 juin 2010.
+Art. 28 1Les personnes inscrites en BMed1 avant l’année académique 20182019 et ayant obtenu un retrait à une évaluation ou à une session d’examens
+pour de justes motifs sont soumises au présent règlement à compter de la
+rentrée académique 2018-2019 à condition que les articles 4, 17 et 22 du
+règlement dans sa version du 31 mai 2010 soient respectés.
+2Les
 
-Disposition transitoire à la modification du 11 mars 201423)
-1Les
+personnes candidates qui redoublent le BMed1 sont dispensées de la
+participation aux travaux pratiques prévus par le plan d’études. En revanche,
+elles sont tenues de se présenter aux évaluations correspondantes.
+4)
+5)
 
-personnes inscrites en médecine humaine avant l’année académique
-2014-2015 sont soumises au règlement dans sa nouvelle teneur à compter de
-la rentrée académique 2014-2015.
-2Si le candidat ou la candidate a déjà subi un échec à l’examen propédeutique
+6
 
-alors qu’il ou elle était soumis-e à l’ancien règlement, il ou elle ne peut se
-présenter qu’une seule fois aux évaluations prévues par le nouveau plan
-d’études sous peine d’élimination. Les personnes dans cette situation sont
-informées de la présente disposition par écrit par la commission
-d’encadrement avant la rentrée académique 2014-2015 mais au plus tard deux
-semaines après la fin de la session d’examens d’août-septembre 2014.
+RSN 152.130
+FO 2010 N° 31
 
-23)
+416.423
+3
 
-FO 2014 N° 41
+Si la personne candidate a déjà subi un échec à une évaluation prévue par le
+plan d’études ou si elle a obtenu un retrait à une ou plusieurs évaluations pour
+justes motifs, elle ne peut se présenter qu’une seule fois aux évaluations
+prévues par le plan d’études du BMed1 sous peine d’élimination conformément
+à l’article 5 du présent règlement. Les personnes dans cette situation sont
+informées de la présente disposition par un courrier électronique du doyen de
+la Faculté des sciences avant la rentrée académique 2018-2019.
+4
+
+Sous réserve des articles 17 et 22 du règlement dans sa version du 31 mai
+2010 et lorsque la modalité d’évaluation prévue par le plan d’études n’a pas
+subi de modification, la personne candidate qui a déjà obtenu une note
+suffisante à une évaluation, a la possibilité soit de maintenir sa note soit de
+refaire l’évaluation prévue pour le bloc d’enseignement concerné selon le
+nouveau plan d’études du BMed1 :
+a) si la note est conservée, elle est alors reportée au centième dans le calcul
+de moyenne générale au sens de l’article 20 du présent règlement ;
+b) si la personne candidate décide de repasser l’évaluation, elle doit soumettre
+une demande au décanat de la Faculté des sciences au plus tard deux
+semaines après la rentrée académique de septembre 2018. La note
+obtenue précédemment ne peut plus être prise en considération dans le
+calcul de la moyenne générale du BMed1 au sens de l’article 20 du présent
+règlement.
+5Sous réserve des articles 17 et 22 du règlement dans sa version du 31 mai
+
+2010 et compte tenu du changement de la modalité d’évaluation prévue par le
+nouveau plan d’études, la personne candidate qui a obtenu une note suffisante
+à l’examen oral d’anatomie humaine et cas de liaison (athérosclérose,
+mucoviscidose) a la possibilité soit de maintenir sa note et être évaluée sur les
+enseignements restants du bloc d’enseignement soit de refaire l’évaluation
+prévue selon le nouveau plan d’études du BMed1 :
+a) si l’ancien résultat est maintenu, ce dernier est considéré au centième pour
+le calcul de la moyenne générale au sens de l’article 20 du présent
+règlement ;
+b) si la personne candidate décide de repasser l’évaluation, elle doit soumettre
+une demande au décanat de la Faculté des sciences au plus tard deux
+semaines après la rentrée académique de septembre 2018. La note
+obtenue précédemment ne peut plus être prise en considération et seule la
+dernière note est utilisée dans le calcul de la moyenne générale du BMed1
+au sens de l’article 20 du présent règlement.
+6En cas de redoublement et sous réserve des alinéas précédents, la personne
+
+candidate ayant validé l’Apprentissage par problèmes (APP) pour médecins
+devra obligatoirement valider l’intégralité du bloc d’enseignement concerné
+comme prévu par le nouveau plan d’études du BMed1.
+
+Ratifié par le rectorat le 14 mai 2018
 
 7
