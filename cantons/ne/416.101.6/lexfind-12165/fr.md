@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.6"
 title: "Règlement d'études et d'examens du programme interfacultaire de Master of Law/Arts/Science en innovation (Master in Innovation)"
 lang: "fr"
-version: "2017-09-19"
-source: "https://www.lexfind.ch/tolv/63725/fr"
+version: "2018-09-18"
+source: "https://www.lexfind.ch/tolv/63726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12165"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Master of Law/Arts/Science en innovation (Master in
 Innovation)
 
 État au
-19 septembre 2017
+18 septembre 2018
 
 Le Conseil de faculté de la Faculté de droit,
 Le Conseil de faculté de la Faculté des lettres et sciences humaines,
@@ -180,7 +180,7 @@ autoriser des études à temps partiel. Les modalités sont réglées dans un
 contrat pédagogique entre le décanat et l’étudiant ou l’étudiante.
 Plan d’études
 
-Art. 7 1Sur proposition du comité scientifique, chaque faculté adopte le plan
+Art. 72) 1Sur proposition du comité scientifique, chaque faculté adopte le plan
 d’études propre à son orientation. Le plan d’études est soumis ensuite à
 l’approbation du rectorat.
 2
@@ -200,6 +200,13 @@ des cours en ligne.
 
 Les langues d’enseignement sont en principe le français ou l’anglais.
 L’examen a lieu en principe dans la langue de l’enseignement.
+5
+
+Les cours de mise à niveau prévus par les plans d’études sont évalués sur la
+base d’un travail personnel dont les exigences sont définies dans une directive
+intitulée « Directive relative à la rédaction du travail personnel de mise à
+niveau » établie par le comité scientifique et approuvée par les décanats des
+facultés.
 Stage et mémoire
 de Master
 
@@ -220,6 +227,15 @@ ou directrice de mémoire.
 Les modalités du stage et du mémoire de Master sont définies dans une
 directive proposée par le comité scientifique. Celle-ci est ensuite approuvée
 par les décanats des facultés.
+
+2)
+
+Teneur selon A du 19 avril 2018 (FO 2018 N° 51) avec effet à la rentrée scolaire 2018-2019,
+soit le 18 septembre 2018
+
+3
+
+416.101.6
 5
 
 Le stage doit en principe être effectué dans un domaine touchant à
@@ -233,15 +249,13 @@ d’inscription, est délivré à la personne candidate qui remplit les conditio
 suivantes :
 a) être immatriculée à l’Université de Neuchâtel et inscrite à la Faculté de
 droit pour l’obtention du Master of Law; à la Faculté des lettres et sciences
-3
-
-416.101.6
 humaines pour l’obtention du Master of Arts ou à la Faculté des
 sciences économiques pour l’obtention du Master of Science;
 b) avoir été immatriculée au moins deux semestres dans le programme de
 Master ;
 c) avoir acquis les 120 crédits ECTS prévus par le plan d’études de
 l’orientation.
+
 Modalités
 d’évaluation et
 d’inscription des
@@ -295,6 +309,10 @@ Art. 14 1Le présent règlement entre en vigueur à la rentrée académique
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+4
+
+416.101.6
+
 Approuvé par le rectorat le 8 mai 2017
 
-4
+5
