@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/174890/fr"
+version: "2018-09-19"
+source: "https://www.lexfind.ch/tolv/174893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Elle encourage une ouverture sur le monde extérieur.
 Art. 2 (21) Connaissances et compétences, objectifs du plan d’études romand
 1 Le plan d'études romand et ses spécificités cantonales constituent un projet global de formation de l’élève qui comprend les domaines disciplinaires, la formation générale et les
 capacités transversales.(32)
-2 La direction générale de l'enseignement obligatoire veille à ce que les connaissances et compétences à acquérir et à développer qui sont enseignées durant la degré primaire soient
+2 La direction générale de l'enseignement obligatoire veille à ce que les connaissances et compétences à acquérir et à développer qui sont enseignées durant le degré primaire soient
 conformes au plan d’études romand et à ses spécificités cantonales.(32)
 3 La direction générale de l'enseignement obligatoire (30) indique en outre les connaissances et compétences à acquérir et à développer pour chaque année scolaire à partir de la 3 e
 année primaire.
@@ -336,10 +336,10 @@ collaboration pour le dépôt d'une demande auprès du secrétariat à la pédag
 Section 4 Absences, arrivées tardives
 Art. 27(32) Absences
 1 Les élèves ne sont autorisés à s'absenter que dans les cas de maladie, d'accident, de deuil ou de force majeure dûment motivés.
-2 En cas d'absence de l'élève, les parents doivent en informer le titulaire de classe.
-3 Si le titulaire de classe n'a pas de nouvelles de l'élève, il doit prendre contact dans les meilleurs délais avec les parents et en informer la direction de l'établissement.
-4 L'élève est tenu de fournir, à son retour en classe, un message écrit signé des parents, indiquant le motif précis et la durée de l'absence. En cas d'absence pour maladie, un certificat
-médical peut être exigé, en fonction des recommandations du service de santé de l'enfance et de la jeunesse.
+2 Toute absence doit être annoncée par les parents à l'établissement selon des modalités définies et communiquées par l'établissement. (41)
+3 Si, après 2 jours d'absence, l'enseignant titulaire de classe n'a pas de nouvelles de l'élève, il doit prendre contact avec les parents et en informer la direction. (41)
+4 L'élève est tenu de fournir, à son retour en classe, un message écrit signé des parents, indiquant le motif précis et la durée de l'absence. En cas d'absence pour maladie ou accident
+de plus de 3 jours, un certificat médical peut être exigé.(41)
 5 Une absence non motivée ou dont le motif n’est pas reconnu valable peut faire l'objet d'interventions pédagogiques et/ou d'une sanction.
 Art. 27A(32) Absences aux leçons d’éducation physique
 1 Lorsque, pour des raisons de santé, un élève est dans l’incapacité de prendre part à la leçon d’éducation physique alors qu’il assiste aux autres cours, il doit, sauf indication contraire
@@ -374,7 +374,7 @@ obligatoire, compétente pour prononcer les amendes selon l'article 39 de la loi
 
 Section 5 Assurances et réparation de dommages causés par les enfants
 Art. 33 Assurances
-1 Les enfants domiciliés dans le canton et qui fréquentent l’enseignement primaire doivent être assurés pour les soins en cas de maladie auprès d’un assureur autorisé par l’office
+1 Les enfants domiciliés dans le canton et qui fréquentent l’enseignement primaire doivent être assurés pour les soins en cas de maladie auprès d’un assureur autorisé par l’Office
 fédéral des assurances sociales à pratiquer l’assurance-maladie sociale, conformément à la loi fédérale sur l’assurance-maladie, du 18 mars 1994.(7)
 2 Les prescriptions concernant l’assurance-accidents des élèves sont fixées par le règlement concernant les prestations aux élèves victimes d’accidents, du 28 mars 2018. (37)
 Art. 34 Responsabilité civile des parents
@@ -862,6 +862,7 @@ n.t. : 23A (note)
 38. n.t. : 72/b
 39. n. : 25
 40. n.t. : rectification selon 7C/1, B 2 05 (2C/1 phr. 1)
+41. n.t. : 27/2, 27/3, 27/4
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -879,3 +880,4 @@ n.t. : 23A (note)
 23.05.2018 06.06.2018
 20.06.2018 27.06.2018
 04.09.2018 04.09.2018
+12.09.2018 19.09.2018
