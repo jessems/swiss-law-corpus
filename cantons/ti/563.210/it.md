@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "563.210"
 title: "Regolamento concernente l’uniformazione dei gradi e delle condizioni di stipendio dei corpi di polizia cantonale e comunali"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/131848/it"
+version: "2018-09-21"
+source: "https://www.lexfind.ch/tolv/131850/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23464"
 format: "pdf"
 ---
@@ -59,34 +59,37 @@ menzionati all’art. 7 LCPol fino a 15 agenti.
 Gradi e stipendi
 1Per ognuna delle categorie ai sensi del presente regolamento sono definiti gradi,
 Art. 3
-funzioni e stipendi a partire dalla funzione di aspirante fino a quella di comandante.
+funzioni e stipendi a partire dalla funzione di aspirante fino a quella di comandante. I comuni
+applicano per analogia le disposizioni cantonali vigenti in materia, in particolare il regolamento
+concernente i gradi e le promozioni presso la Polizia cantonale del 12 dicembre 2017 e il
+regolamento dei dipendenti dello Stato dell’11 luglio 2017 (RDSt).1
 2I dettagli sono contenuti nell’allegato.
 Indennità e compensazione del lavoro straordinario
 Art. 4
 Le indennità e la compensazione del lavoro straordinario sono uniformate con le
 condizioni cantonali. I Comuni applicano per analogia le disposizioni cantonali vigenti in materia e
 non possono erogare indennità non previste da tali normative.
-Formazione1
-1La formazione per ciascuna funzione e il relativo grado è definita nell’allegato. Essa di
-Art. 52
-principio corrisponde alle esigenze per funzioni dirigenziali e di gendarmeria della polizia
-cantonale ed è vincolante anche per le polizie comunali.
+Formazione2
 1
 2
 
+Cpv. modificato dal R 19.9.2018; in vigore dal 21.9.2018 - BU 2018, 354.
 Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
-Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
 1
 
 563.210
+1La formazione per ciascuna funzione e il relativo grado è definita nell’allegato. Essa di
+Art. 53
+principio corrisponde alle esigenze per funzioni dirigenziali e di gendarmeria della polizia
+cantonale ed è vincolante anche per le polizie comunali.
 2Per le funzioni di condotta o specialistiche sussiste l’obbligo di formazione fino al 56° anno di età.
-
 Per coloro che assumono tali posizioni oltre il 56° anno di età, sono definiti dei percorsi formativi
 ad hoc, d’intesa tra il relativo Comandante e il Centro formazione di polizia (CFP).
+
 Norme transitorie
-a) gradi, stipendi, e formazione3
+a) gradi, stipendi, e formazione4
 1I gradi e gli stipendi conseguiti al momento dell’entrata in vigore del presente
-Art. 64
+Art. 65
 regolamento possono essere mantenuti. La decisione spetta al Comune competente.
 2Laddove il salario conseguito con il grado acquisito al 1° giugno 2017 dovesse risultare superiore
 all’importo massimo della classe di riferimento di cui all’allegato, sarà erogato un salario fisso
@@ -97,29 +100,31 @@ ancora non dispongono della relativa formazione, sono tenuti ad ottenerla entro 
 4Qualora per una delle posizioni di cui all’allegato venga mantenuto un grado superiore
 precedentemente ottenuto, è necessario conseguire entro il 31 dicembre 2022 la formazione
 corrispondente al grado in uso.
-b) adeguamento normative5
-Art. 76
+b) adeguamento normative6
+Art. 77
 I Comuni adeguano le proprie normative alle presenti disposizioni entro il 31 dicembre
 2018.
 Entrata in vigore
 Art. 8
 Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
-delle leggi ed entra immediatamente in vigore.7
+delle leggi ed entra immediatamente in vigore.8
 
 Pubblicato nel BU 2017, 145.
 
-Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
-5 Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
-6 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
-7 Entrata in vigore: 6 giugno 2017 - BU 2017, 145.
+Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+5 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+6 Nota marginale modificata dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+7 Art. modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
+8 Entrata in vigore: 6 giugno 2017 - BU 2017, 145.
 3
 4
 
 2
 
 563.210
-Allegato8
+
+Allegato9
 Per ognuna delle categorie di cui all’art. 2 RUGraS sono stati definiti gradi, funzioni e stipendi a
 partire dalla funzione di aspirante fino a quella di comandante.
 Seguono le tabelle da A a D con la seguente legenda:
@@ -194,7 +199,7 @@ Grado
 Classi
 (min - max)
 
-8
+9
 
 comandante
 
@@ -221,12 +226,10 @@ fino a Iten
 ten
 Sgt
 sgt ccs
-sgtm
 
 13
 12
 6
-7
 7
 
 Formazione
@@ -244,34 +247,16 @@ of EM
 CAS CEP/CAS FIP
 CAS CEP/CAS FIP
 Formazione
-specialistica definita
-ad hoc in funzione
-dei compiti, che può
-integrare periodi di
-stage pratici
-comprensivi di un
-
 possono essere
-promossi ai gradi di
-sgt
-fino a sgtm anche gli
-agenti SAD 3, in
-modo da permettere
-che
+specialistica definita promossi ai gradi di
 
 Allegato modificato dal R 9.1.2018; in vigore dal 1.1.2018 - BU 2018, 6.
 3
 
 563.210
+sgtm
 
-sottufficiali
-superiori
-
-sottufficiali
-
-agenti
-
-aspiranti
+7
 
 aiut c
 
@@ -315,18 +300,13 @@ Salario
 annuo
 62’806
 
+aspiranti
+
 asp
 
-Salario
-annuo
-55’011
-4
-
 operatore di
-assistenti I
 centrale (117/118)
 operatore del
-assistente II
 traffico (controllo
 traffico, radar),
 assistenti di
@@ -334,20 +314,35 @@ polizia locale e
 operatore di
 centrale polizia
 comunale
-operatore di
-assistente III /
-sportello,
-ausiliario
-cancelleria,
-supporto logistico,
-ausiliario polizia
 
+assistenti I
+
+Salario
+annuo
+55’011
 4
+
+assistente II
 
 3
 
-2
+sottufficiali
+superiori
 
+sottufficiali
+
+agenti
+
+4
+
+ad hoc in funzione
+sgt
+dei compiti, che può fino a sgtm anche gli
+integrare periodi di agenti SAD 3, in
+stage pratici
+modo da permettere
+comprensivi di un
+che
 lavoro d’esame.
 venga loro assegnata
 Giorni minimi
@@ -424,7 +419,16 @@ Scuola assistenti
 di polizia
 
 563.210
+operatore di
+assistente III /
+sportello,
+ausiliario
+cancelleria,
+supporto logistico,
+ausiliario polizia
 comunale
+
+2
 
 Tabella B Polizia polo 2
 Funzione
@@ -500,8 +504,6 @@ agt
 agt in formaz
 
 salario
-annuo
-62’806
 
 sottufficiali
 
@@ -588,19 +590,13 @@ professionale
 federale di agente di
 polizia.
 la promozione a
-agente in formazione
-attesta il
-completamento della
-Scuola di polizia e il
-conseguimento
 
 5
 
 563.210
-dell’attestato
-professionale
-federale di agente di
-polizia.
+annuo
+62’806
+
 aspiranti
 
 asp
@@ -690,17 +686,19 @@ Salario
 annuo
 62’806
 
-asp
-
-Salario
-annuo
-55’011
-
 agenti
 
-aspiranti
-
 6
+
+agente in formazione
+attesta il
+completamento della
+Scuola di polizia e il
+conseguimento
+dell’attestato
+professionale
+federale di agente di
+polizia.
 
 Scuola assistenti
 di polizia
@@ -756,10 +754,14 @@ Scuola di polizia e il
 conseguimento
 dell’attestato
 professionale
-federale di agente di
-polizia.
 
 563.210
+federale di agente di
+polizia.
+aspiranti
+
+asp
+
 operatore di
 centrale (117/118)
 operatore del
@@ -780,6 +782,9 @@ comunale
 
 assistenti I
 
+Salario
+annuo
+55’011
 4
 
 assistente II
@@ -846,11 +851,6 @@ asp
 
 operatore di
 centrale (117/118)
-operatore del
-traffico (controllo
-traffico, radar),
-assistenti di
-polizia locale e
 
 assistenti I
 
@@ -858,10 +858,6 @@ Salario
 annuo
 55’011
 4
-
-assistente II
-
-3
 
 agenti
 
@@ -925,12 +921,16 @@ di agente di polizia.
 
 Scuola assistenti
 di polizia
-Scuola assistenti
-di polizia
 
 7
 
 563.210
+operatore del
+assistente II
+traffico (controllo
+traffico, radar),
+assistenti di
+polizia locale e
 operatore di
 centrale polizia
 comunale
@@ -945,4 +945,9 @@ comunale
 
 8
 
+3
+
 2
+
+Scuola assistenti
+di polizia
