@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "188.110"
 title: "Regolamento di applicazione della Legge organica patriziale"
 lang: "it"
-version: "2017-09-22"
-source: "https://www.lexfind.ch/tolv/102037/it"
+version: "2018-09-21"
+source: "https://www.lexfind.ch/tolv/102042/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19821"
 format: "pdf"
 ---
@@ -216,7 +216,7 @@ V. Base di computo
 (art. 27 cpv. 2 lett. a legge)
 1Sono computati i redditi netti conseguiti durante il penultimo esercizio contabile.
 Art. 23
-2L’aliquota applicata ai redditi di cui agli art. 19-22 è fissata al 4.99% del reddito netto.5
+2L’aliquota applicata ai redditi di cui agli art. 19-22 è fissata al 5.19% del reddito netto.5
 Art. 23a-23b
 
 …6
@@ -241,8 +241,8 @@ II) Alimentazione del fondo
 (art. 27b cpv. 2 legge)
 Art. 23d8 1Il fondo è alimentato dal Cantone con un apporto annuo massimo di 1’000’000.– di
 franchi.
-Cpv. modificato dal R 19.9.2017; in vigore dal 22.9.2017 - BU 2017, 336; precedenti modifiche: BU
-2015, 520; BU 2016, 499.
+Cpv. modificato dal R 19.9.2018; in vigore dal 21.9.2018 - BU 2018, 353; precedenti modifiche: BU
+2015, 520; BU 2016, 499; BU 2017, 336.
 6 Art. abrogati dal R 25.11.2015; in vigore dal 27.11.2015 - BU 2015, 520; precedente modifica: BU 2012,
 508.
 7 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
@@ -253,8 +253,8 @@ Cpv. modificato dal R 19.9.2017; in vigore dal 22.9.2017 - BU 2017, 336; precede
 
 188.110
 2L’importo non utilizzato a fine anno viene automaticamente trasposto contabilmente alla gestione
-
 corrente successiva.
+
 III) Interventi oggetto di incentivi
 Art. 23e9 1Sono oggetto di incentivi gli interventi di gestione e manutenzione del territorio aventi lo
 scopo di mantenere o/e restituire al territorio un giusto valore socioeconomico ed ambientale; sono
