@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "817.403"
 title: "Reblagenverzeichnis"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71446/de"
+version: "2018-09-21"
+source: "https://www.lexfind.ch/tolv/71448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14141"
 format: "pdf"
 ---
@@ -12,78 +12,71 @@ format: "pdf"
 817.403
 
 Reblagenverzeichnis
-vom 15. April 1988
+vom 12. September 2018
 
-Das Volkswirtschaftsdepartement 4) ,
-gestützt auf § 24 der kantonalen Weinverordnung vom 23. Dezember 20031), 4)
+Das Volkswirtschaftsdepartement,
+gestützt auf § 23 der kantonalen Weinverordnung vom 3. November
+2009 1)
 verfügt:
+
 1.
 In das Lagenverzeichnis werden aufgenommen:
 Weinbezeichnungen nach Lagen
 Gemeinde
-4)
 oder Ortschaft
 
 Bezeichnung
 
 Umfang des Rebgebietes,
-GB-Nr. (es werden ganze und
-angeschnittene Parzellen
-aufgeführt)
-
-Altdorf
-
-Wygärtli
-
-gesamtes Rebareal
+GB-Nr.
 
 Buchberg
 
 Eichhalde
 
-451–457, 470–472, 529–541,
-546–555, 559–561
+451–454, 456, 457, 470–472,
+529–541, 548–555, 559–561
 
 Murkethof
 
-508, 509, 510, 511
+508–511
 
 Bratlen
 
 151–154
 
 Heerenberg
+(Dörflingen)
 
-45–50, 115–121
+45–50, 115–121, 630, 640
 
-Räcketorn
-(Reckendorn)
+Räcketorn,
+Reckendorn
 
-589–593, 596–608, 610–616
+589, 591–593, 596–601,
+603–608, 610–616
 
 Schlemmweg
 
-713–726, 728–736, 738–746
+713, 715, 717–726, 728–736,
+738–746
 
-2)
+Chatzenbärg
 
-189–191, 657, 866 (westlich
-Hallauer Bergkirche), 867, 869,
-919–924, 926, 943–951, 981–989,
-991, 1133
+899–901, 903–906, 930, 931,
+933, 934, 958–961, 997
 
 Dörflingen
 
 Gächlingen
 
 Hallau
+(Hallau/Oberhallau)
 
-Chilcheweg
-
-Amtsblatt 1988, S. 343; Rechtsbuch 1964, Nr. 162a.
+Amtsblatt 2018, S. 1602
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2019
 
 1
 
@@ -91,13 +84,44 @@ Schaffhauser Rechtsbuch 1997
 
 Reblagenverzeichnis
 
+Löhningen
+
+Oberhallau
+(Hallau/Oberhallau)
+
+2
+
+Chilcheweg
+
+190, 191, 866, 867, 869, 919,
+920, 922–924, 926, 943–948,
+950, 951, 981–986, 988, 989,
+991, 1133, 2267
+
+Chölle
+
+891–896
+
 Chrättlimacher
 
-877–886
+877, 879–886
+
+Haalde
+
+1655, 1657, 1658, 1660, 1661,
+1663–1666, 1668, 1669, 1673
 
 Heerenberg
+(Hallau)
 
 779, 1609–1614, 1617–1621
+
+Münderet
+
+1106–1108, 1123, 1124, 1137,
+1139, 1141, 1142, 1163, 1165,
+1167–1169, 1171, 1173–1175,
+1179
 
 Rappenhalde
 
@@ -106,57 +130,52 @@ Rappenhalde
 
 Schellenweg
 
-1590, 1592–1597, 1599,
-1601–1606, 1664–1671,
-1673–1688, 1700, 1720, 1721
+1590, 1592, 1594–1597, 1599,
+1601–1606, 1670, 1671,
+1674, 1675,1677–1688, 1700,
+1720, 1721
 
 Schumpen
 
 1401–1403, 1412, 1413,
-1767–1771, 1773–1782,
+1768–1771, 1774–1782,
 1786–1789, 1791, 1792
 
 Watelenbuck
 
 1691, 1692, 1694, 1698, 1699,
-1705, 1706, 1708, 1711, 1713
+1705, 1706, 1708, 1711, 1712,
+1713
 
 Halde
 
-die unter «Klingnauer» genannten,
-zusätzlich: 702–704, 706,
-718–726, 728, 737–743, 745–754,
-770–774, 776–782
+702–704, 706, 718–726, 728,
+737–743, 748–754, 770–774,
+776–782
 
 Klingauer
 
-707–717
+707–715
 
 Lätten
 
-249–254, 256–263, 265–271
+249–254, 256, 258–262, 265–
+271
+
+Vögili, im Vögeli
+
+314, 316, 317, 319–322, 401
 
 Hasenacker
 
-421, 423–428, 434–437, 439–441,
-455, 457
+421, 423–428, 434–437,
+439–441, 455, 457
 
-(im) Vögili
+Schaffhauser Rechtsbuch 1997
 
-314–317, 319–322, 401
+817.403
 
-Buck
-
-2–9, 11, 14, 18, 21–25
-
-Stiegeli
-
-141, 142, 187–190
-
-Stuhl, Stuhlgasse
-
-114, 115, 117–120, 124–131, 133,
-134, 267, 268
+Reblagenverzeichnis
 
 Rüdlingen
 
@@ -167,93 +186,122 @@ Egghof
 Schaffhausen
 
 Heerenberg
+(Schaffhausen)
 
 2938, 2941, 2942, 2944–2946,
 2952, 4876, 5099, 5568, 5625
-Munot 924, 926
+
+Munot
+
+924, 926
 
 Rheinhalde
 
-die unter «Heerenberg» genannten, zusätzlich: 2957, 2959, 2963,
-2974, 5063, 5498, 8186
+2957, 2963, 2973, 2974, 3328,
+5063, 5498, 8186, 8862
 
 Stockarberg
 
-687, 688, 1104, 1105, 7720, 7721
-
-Müliweg
-
-gesamtes Rebareal
-
-Hallau
-
-Löhningen
-
-Oberhallau
-
-Osterfingen
+687, 1104, 1105, 7721
 
 Schleitheim
 
-2
+Müliweg
 
-Schaffhauser Rechtsbuch 1997
-
-817.403
-
-Reblagenverzeichnis
+527, 532, 533, 535–537, 539,
+540, 542, 543–545, 576, 582,
+583, 1530
 
 Siblingen
 
 Eisenhalde
 
-627–651, 654–683, 688–721
+628–633, 635–651, 654–667,
+669–673, 675–683, 689–721
 
 Stein am Rhein
 
-2)
-
 Blaurock
 
-157 (Teil südlich 220), 169,
-209–213, 217, 219, 220, 1009,
-1030, 1564
+169, 209–211, 213, 217, 219,
+220, 1009, 2260
+
+Blaurock,
+hohe Stei
+
+157
 
 Chäferstei
 
-167, 171–173, 175–181, 184,
-196–208
+167, 171–173, 175–178, 180,
+181, 184, 196–203, 206–208,
+1658
 
 Falenberg
 
-550, 1142, 1143, 1745
-
-2)
-
-150, 151, 153, 155, 157 (ausgenommen der unter«Blaurock» genannte Teil) 324, 325, 1013
-
-Wilchingen
+1142, 1143, 1745
 
 hohe Stei
 
+151, 153, 155, 324, 325, 1013
+
 Hoppihoh
 
-116–119, 123, 124, 1252–1262,
-1451
+116–119, 1252–1261
 
 Randen
 
-1268–1289, 1291, 1292
-
-2)
-
-92, 308–310, 312–323
+1268–1275, 1277–1289, 1291,
+1292
 
 Schlösserli
 
+92, 308–310, 312–323
+
+Chapf
+
+187, 590, 591, 773–778, 780,
+898, 2727, 3319
+
+Flüe
+
+1026, 1114–1117, 1120, 1121,
+2390
+
+Stoffler
+
+430, 434–437, 440, 453–457,
+459, 464–471, 473, 475–479,
+3479
+
+Wygärtli
+
+207, 209, 210, 300
+
+Thayngen
+
+Thayngen
+(Altdorf)
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+3
+
+817.403
+
+Reblagenverzeichnis
+
+Wilchingen
+
+Wilchingen
+(Osterfingen)
+
 Buebehalde
 
-509–513, 522, 523, 571–580
+509–513, 571–575, 577, 578,
+580
 
 Chilchhof
 
@@ -266,33 +314,42 @@ Holenberg
 Rötiberg
 
 988–990, 1146, 1173–1175,
-1189–1193, 1196–1201,
-1207–1217, 1224–1226,
-1228–1230, 1232–1235
+1190–1193, 1196–1201,
+1207–1212, 1214–1217,
+1224–1226, 1228–1230,
+1232–1235
+
+Badreben
+
+6408–6411, 6427–6433, 6435,
+6438–6440
+
+Buck
+
+6002–6009, 6011, 6014, 6018,
+6021–6025
+
+Stiegeli
+
+6141, 6142, 6187–6190
+
+Stuhl, Stuhlgasse
+
+6114, 6115, 6117, 6119, 6120,
+6124–6131, 6133, 6134, 6267,
+6268
 
 2.
 Für Schaffhauser Weine dürfen Lagebezeichnungen nur dann verwendet werden, wenn sie in dieses Verzeichnis aufgenommen worden sind.
+
 3.
-Diese Verfügung tritt mit der Veröffentlichung im Amtsblatt in Kraft 3)
+Diese Verfügung tritt mit der Veröffentlichung im Amtsblatt 2) in Kraft
 und ist in die kantonale Gesetzessammlung aufzunehmen.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-3
-
-817.403
-
-Reblagenverzeichnis
+Sie ersetzt das Reblagenverzeichnis vom 15. April 1988.
 
 Fussnoten:
 1) SHR 817.402.
-2) Fassung gemäss Vf vom 27. September 1988, in Kraft getreten am
-7. Oktober 1988 (Amtsblatt 1988, S. 1076).
-3) In Kraft getreten am 29. April 1988 (Amtsblatt 1988, S. 343).
-4) Fassung gemäss RRB vom 7. Dezember 2004, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2004, S. 1787).
+2) In Kraft getreten am 21. September 2018 (Amtsblatt 2018, S. 1602).
 
 4
 
