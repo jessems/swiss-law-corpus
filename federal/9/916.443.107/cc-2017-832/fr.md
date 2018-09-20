@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2018-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180912-fr-pdf-a.pdf"
+version: "2018-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180921-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 12 septembre 2018)
+du 18 décembre 2017 (Etat le 21 septembre 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -263,8 +263,8 @@ Lituanie
 4
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 13 août 2018 (RO 2018 3019). Mise à
-jour selon le ch. I des O de l’OSAV du 30 août 2018 (RO 2018 3081) et du 10 sept. 2018,
-en vigueur depuis le 12 sept. 2018 (RO 2018 3159).
+jour selon le ch. I des O de l’OSAV du 30 août 2018 (RO 2018 3081), du 10 sept. 2018
+(RO 2018 3159) et du 19 sept. 2018, en vigueur depuis le 21 sept. 2018 (RO 2018 3217).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -299,23 +299,35 @@ Des zones réglementées dans la partie IV de l’annexe de la décision d’ex�
 2014/709/UE ont été délimitées dans l’État membre de l’UE suivant:
 Italie
 
-2
-
-Zones infectées
-
-Aucune zone infectée selon la directive 2002/60/CE19 située hors des zones mentionnées au ch. 1 n’a été délimitée dans les États membres de l’UE.
-
-19
-
-Voir note de bas de page relative à l’art. 2, let. b.
-
 5
 
 916.443.107
 
-3
+2
 
 Production agricole
+
+Zones infectées
+
+Les États membres de l’UE et les zones infectées selon la directive 2002/60/CE19
+située hors des zones mentionnées au ch. 1 sont inscrits dans la décision d’exécution
+suivante:
+Acte de l’UE
+
+Titre et date de publication de l’acte et dates de publication des actes modificateurs
+
+Décision d’exécution
+(UE) 2018/1242
+
+Décision d'exécution (UE) 2018/1242 de la Commission du
+14 septembre 2018 concernant certaines mesures provisoires de
+protection contre la peste porcine africaine en Belgique, version
+du JO L 231I du 14.9.2018, p. 1.
+
+Des zones infectées ont été délimitées dans l’État membre de l’UE suivant:
+Belgique
+
+3
 
 Zones de protection et zones de surveillance
 
@@ -338,8 +350,10 @@ Des zones de protection et de surveillance ont été délimitées dans l’État
 l’UE suivant:
 Bulgarie
 
+19
 20
 
 6
 
+Voir note de bas de page relative à l’art. 2, let. b.
 Voir note de bas de page relative à l’art. 2, let. b.
