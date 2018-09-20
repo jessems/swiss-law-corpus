@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180912-de-pdf-a.pdf"
+version: "2018-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180921/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180921-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 12. September 2018)
+vom 18. Dezember 2017 (Stand am 21. September 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -255,8 +255,8 @@ Polen
 4
 
 Fassung gemäss Ziff. I der V des BLV vom 13. Aug. 2018 (AS 2018 3019). Bereinigt
-gemäss Ziff. I der V des BLV vom 30. Aug. 2018 (AS 2018 3081) und vom
-10. Sept. 2018, in Kraft seit 12. Sept. 2018 (AS 2018 3159).
+gemäss Ziff. I der V des BLV vom 30. Aug. 2018 (AS 2018 3081), vom 10. Sept. 2018
+(AS 2018 3159) und vom 19. Sept. 2018, in Kraft seit 21. Sept. 2018 (AS 2018 3217).
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
@@ -294,8 +294,9 @@ Italien
 
 Seuchengebiete
 
-Es gibt keine Mitgliedstaaten der EU mit Seuchengebieten nach der Richtlinie
-2002/60/EG19, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Die Mitgliedstaaten der EU sowie die Seuchengebiete nach der Richtlinie
+2002/60/EG19, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in
+folgendem Durchführungsbeschluss festgelegt:
 
 19
 
@@ -305,9 +306,25 @@ Siehe Fussnote zu Art. 2 Bst. b.
 
 916.443.107
 
-3
-
 Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
+mit Publikationsdaten
+
+Durchführungsbeschluss
+(EU) 2018/1242
+
+Durchführungsbeschluss (EU) 2018/1242 der Kommission vom
+14. September 2018 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der Afrikanischen Schweinepest in Belgien,
+Fassung gemäss ABl. L 231I vom 14.9.2018, S. 1.
+
+In folgendem Mitgliedstaat der EU wurden Seuchengebiete festgelegt:
+Belgien
+
+3
 
 Schutzzonen und Überwachungszonen
 
