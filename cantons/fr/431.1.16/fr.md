@@ -1,0 +1,162 @@
+---
+jurisdiction: "FR"
+number: "431.1.16"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2019/20"
+lang: "fr"
+version: "2018-09-25"
+source: "https://www.lexfind.ch/tolv/32628/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
+format: "pdf"
+---
+
+431.1.16
+Ordonnance limitant le nombre de places d'études en
+Master of Medicine (MMed) à l'Université de Fribourg pour
+l'année académique 2019/20
+du 25.09.2018 (version entrée en vigueur le 25.09.2018)
+
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi du 19 novembre 1997 sur l'Université;
+Considérant:
+Le Grand Conseil du canton de Fribourg a approuvé, le 7 septembre 2016,
+la création à l'Université de Fribourg, en collaboration avec l'hôpital fribourgeois, d'un master en médecine humaine orienté vers la médecine de famille.
+La filière d'études commence au semestre d'automne 2019. Le nombre de
+places d'études disponibles est limité, en particulier en raison des exigences
+inhérentes à la formation clinique. Etant donné que l'on peut s'attendre à ce
+que les capacités d'accueil soient dépassées, les critères pour l'attribution
+des places d'études doivent être fixés.
+La présente ordonnance a été préavisée favorablement par le Rectorat de
+l'Université de Fribourg, en sa séance du 25 juin 2018.
+Sur la proposition de la Direction de l'instruction publique, de la culture et
+du sport,
+
+Arrête:
+Art. 1
+Champ d'application
+1
+La présente ordonnance s'applique aux étudiants et étudiantes qui effec tuent le master en médecine humaine (Master of Medicine – MMed) à
+l'Université de Fribourg à partir du semestre d'automne 2019.
+Art. 2
+Nombre de places d'études
+1
+Le nombre de places d'études disponibles est limité à 40.
+
+1
+
+Université, nombre de places d'études en Master of Medicine pour 2019/20 - O
+
+431.1.16
+
+Art. 3
+Attribution des places d'études
+1
+Les places d'études sont attribuées comme il suit:
+a) en premier lieu, aux candidats et candidates qui ont réussi le Bachelor
+of Medicine (BMed) en médecine humaine à l'Université de Fribourg
+et qui souhaitent poursuivre directement les études de master sans exmatriculation ou aux candidats et candidates qui ont une garantie de
+place d'études, c'est-à-dire qui ont réussi le Bachelor of Medicine
+(BMed) en médecine humaine à l'Université de Fribourg et qui ont déjà obtenu une place durant leurs études, mais qui ne commencent le
+cursus de master qu'après une pause d'une année;
+b) ensuite, aux candidats et candidates qui ont réussi le Bachelor of Me dicine (BMed) en médecine humaine à l'Université de Fribourg mais
+qui ont été exmatriculés un semestre au minimum et qui souhaitent ensuite entreprendre des études de master;
+c) puis aux candidats et candidates qui ont réussi le Bachelor of Medicine (BMed) en médecine humaine dans une autre université suisse;
+d) finalement, aux candidats et candidates qui ont réussi le Bachelor of
+Medicine (BMed) en médecine humaine dans une université étrangère
+reconnue, si celui-là donne accès au cursus de master dans le pays
+dans lequel il a été obtenu (attestation de place d'études); entrent éga lement dans cette catégorie les candidats et candidates en possession
+d'un diplôme universitaire étranger en médecine humaine jugé équivalent par l'Université de Fribourg.
+2
+Les diplômes mentionnés à l'alinéa 1 let. b à d ne doivent en principe pas
+dater de plus de cinq ans.
+3
+Si le nombre de candidatures au sein d'une catégorie mentionnée à l'alinéa
+1 let. a à d est supérieur au nombre de places d'études disponibles, l'attribu tion des places se fait sur la base des notes, de la motivation du choix
+d'études et, dans des cas exceptionnels, de la situation personnelle des candidats et candidates.
+4
+L'attribution des places d'études se fait selon des directives adoptées par la
+Faculté des sciences et de médecine.
+Art. 4
+Dispositions réservées
+1
+Les dispositions relatives à l'admission à l'Université de Fribourg, l'admis sion au cursus de master ainsi que les dispositions relatives à l'admission de
+candidats et candidates étrangers aux études de médecine à l'Université de
+Fribourg demeurent réservées.
+
+2
+
+Université, nombre de places d'études en Master of Medicine pour 2019/20 - O
+
+431.1.16
+
+Art. 5
+Décision d'admission
+1
+Le Service d'admission et d'inscription communique la décision relative à
+l'admission aux candidats et candidates qui possèdent un diplôme mentionné à l'article 3 al. 1 let. b à d.
+2
+La Faculté des sciences et de médecine communique la décision relative à
+l'attribution de la place d'études en master aux candidats et candidates qui
+possèdent un diplôme mentionné à l'article 3 al. 1 let. a.
+Art. 6
+Voies de droit
+1
+Les décisions du Service d'admission et d'inscription peuvent faire l'objet
+d'un recours auprès du Rectorat.
+2
+Les décisions de la Faculté des sciences et de médecine peuvent faire l'ob jet d'un recours auprès de la Commission de recours interne de l'Université
+de Fribourg.
+3
+Les décisions du Rectorat ou de la Commission de recours interne de
+l'Université de Fribourg peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
+Art. 7
+Entrée en vigueur
+1
+Cette ordonnance entre en vigueur immédiatement.
+
+3
+
+Université, nombre de places d'études en Master of Medicine pour 2019/20 - O
+
+431.1.16
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+25.09.2018
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+25.09.2018
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+25.09.2018
+
+Source (ROF depuis 2002)
+
+2018_080
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+25.09.2018
+
+4
+
+2018_080
