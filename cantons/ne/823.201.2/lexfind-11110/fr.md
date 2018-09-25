@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201.2"
 title: "Arrêté relatif au programme d’activation et de coaching pour trouver un emploi (PACTE)"
 lang: "fr"
-version: "2016-09-21"
-source: "https://www.lexfind.ch/tolv/58781/fr"
+version: "2018-09-26"
+source: "https://www.lexfind.ch/tolv/58783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11110"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ septembre
 Arrêté
 relatif au programme d’activation et de coaching pour
 trouver un emploi (PACTE)
+
+Etat au
+26 septembre 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’emploi et l’assurance-chômage (LEmpl), du 25 mai 20041) ;
@@ -149,11 +152,16 @@ d’institutions ou d’entreprises sont financés conformément au RMIP.
 
 Projet pilote
 
-Art. 10 La mesure définie dans le présent arrêté est mise en œuvre au sens
-de l’article 58bis RMIP pour une durée de douze mois. Cette période peut être
-prolongée de 12 mois supplémentaires.
+Art. 104) La mesure définie dans le présent arrêté est mise en œuvre à titre
+de projet pilote au sens de l’article 58bis RMIP jusqu’au 31 décembre 2020.
+
+4)
 
 2
+
+o
+
+Teneur selon A du 26 septembre 2018 (FO 2018 N 39) avec effet immédiat
 
 823.201.2
 Art. 11 Au terme de la période d’essai, le service de l’emploi dressera un
