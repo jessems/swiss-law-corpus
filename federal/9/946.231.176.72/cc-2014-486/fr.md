@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2018-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20180816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20180816-fr-pdf-a.pdf"
+version: "2018-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20180927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20180927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 16 août 2018)
+du 27 août 2014 (Etat le 27 septembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -1570,10 +1570,11 @@ Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos.
 Cette annexe n’est pas publiée au RO (2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025). Commande: SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
-Economie extérieure et Coopération économique > Relations économiques > Contrôles à
-l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
+3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259). Commande:
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement:
+www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
+économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions
+de la Suisse
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
 Cette annexe n’est pas publiée au RO (RO 2014 4059). Commande: SECO, secteur
 Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
