@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/53033/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/53036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Februar 2018)
+vom 24. September 2002 (Stand 1. Oktober 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -408,8 +408,8 @@ Nr. 52
 
 b. *
 
-Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag,
-c. * Nachmittage 24. und 31. Dezember.
+Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Nachmittag 24. Dezember, Weihnachten, Stephanstag, Nachmittag 31. Dezember.
+c. * …
 1bis
 Für andere öffentliche Ruhetage am Arbeitsort, die auf einen Arbeitstag fallen und an
 denen die Angestellten nicht arbeiten, muss die Soll-Arbeitszeit im Verlauf des Jahres
@@ -1843,6 +1843,8 @@ Ingress
 § 15 Abs. 5
 § 16 Abs. 2
 § 18 Abs. 1, b.
+§ 18 Abs. 1, b.
+§ 18 Abs. 1, c.
 § 18 Abs. 1, c.
 § 18 Abs. 1bis
 § 34 Abs. 1, Tabelle, "bis
@@ -1878,8 +1880,6 @@ Titel 9
 § 75 Abs. 1
 § 76
 § 77 Abs. 2
-§ 77 Abs. 4
-§ 77 Abs. 5
 
 Beschlussdatum
 24.09.2002
@@ -1905,7 +1905,9 @@ Beschlussdatum
 22.11.2005
 17.01.2017
 17.01.2017
+18.09.2018
 17.01.2017
+18.09.2018
 17.01.2017
 17.01.2017
 
@@ -1933,7 +1935,9 @@ Inkrafttreten
 01.01.2006
 01.07.2017
 01.07.2017
+01.10.2018
 01.07.2017
+01.10.2018
 01.07.2017
 01.07.2017
 
@@ -1962,6 +1966,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 
@@ -1989,7 +1995,9 @@ G 2005 412
 G 2005 412
 G 2017-010
 G 2017-010
+G 2018-054
 G 2017-010
+G 2018-054
 G 2017-010
 G 2017-010
 
@@ -2042,8 +2050,6 @@ G 2017-010
 11.04.2006
 10.06.2008
 05.03.2013
-17.06.2005
-10.06.2008
 
 01.01.2007
 01.01.2007
@@ -2070,8 +2076,6 @@ G 2017-010
 01.08.2006
 01.08.2008
 01.04.2013
-01.08.2006
-01.08.2008
 
 geändert
 geändert
@@ -2096,8 +2100,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 geändert
 eingefügt
 
@@ -2126,11 +2128,11 @@ G 2010 358
 G 2006 91
 G 2008 225
 G 2013 57
-G 2005 148
-G 2008 225
 
 Nr. 52
 Element
+§ 77 Abs. 4
+§ 77 Abs. 5
 § 78 Abs. 2
 § 79 Abs. 2
 § 79 Abs. 3
@@ -2150,6 +2152,8 @@ Anhang 2
 
 33
 Beschlussdatum
+17.06.2005
+10.06.2008
 12.04.2016
 22.11.2005
 22.11.2005
@@ -2168,6 +2172,8 @@ Beschlussdatum
 24.05.2016
 
 Inkrafttreten
+01.08.2006
+01.08.2008
 01.08.2016
 01.01.2006
 01.01.2006
@@ -2187,6 +2193,8 @@ Inkrafttreten
 
 Änderung
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2204,6 +2212,8 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2005 148
+G 2008 225
 G 2016 89
 G 2005 412
 G 2005 412
@@ -2566,6 +2576,8 @@ Inkrafttreten
 16.01.2018
 16.01.2018
 16.01.2018
+18.09.2018
+18.09.2018
 
 01.08.2017
 01.08.2017
@@ -2575,6 +2587,8 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.10.2018
+01.10.2018
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -2593,6 +2607,8 @@ Element
 § 66 Abs. 2, a.
 § 66 Abs. 2, b.
 § 66 Abs. 2, c.
+§ 18 Abs. 1, b.
+§ 18 Abs. 1, c.
 
 Änderung
 geändert
@@ -2620,6 +2636,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 G 2017-010
 G 2017-037
@@ -2629,6 +2647,8 @@ G 2017-053
 G 2018-008
 G 2018-008
 G 2018-008
+G 2018-054
+G 2018-054
 
 Nr. 52-A1
 
