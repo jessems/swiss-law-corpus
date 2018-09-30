@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271.31"
 title: "Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.31/versions/1556/show_as_json"
+version: "2018-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.31/versions/2367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17750"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsver
 
 (Informationsverordnung)
 
-vom 24.10.2006 (Stand 01.05.2015)
+vom 24.10.2006 (Stand 01.10.2018)
 
 # 1. Allgemeines
 
@@ -23,11 +23,11 @@ vom 24.10.2006 (Stand 01.05.2015)
 
 <sup>1</sup> Diese Verordnung gilt für vor dem Obergericht, vor dem Zwangsmassnahmengericht und vor den Bezirksgerichten sowie ihren Einzelrichterinnen und Einzelrichtern geführten ordentlichen und vereinfachten Verfahren. \*
 
-<sup>2</sup> Auf die im summarischen Verfahren durchgeführten Zivilprozesse sowie auf Neben- und Zwischenverfahren finden die §§ 7-22 dieser Verordnung keine Anwendung.
+<sup>2</sup> Auf die im summarischen Verfahren durchgeführten Zivilprozesse sowie auf Neben- und Zwischenverfahren finden die § 7 bis § 22 dieser Verordnung keine Anwendung.
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Für die Friedensrichterämter, die Schlichtungsbehörden in Mietsachen und die Schlichtungsbehörde gemäss Gleichstellungsgesetz[^1] finden die §§ 3 bis 6, 21 und 24 ff. dieser Verordnung sinngemässe Anwendung. \*
+<sup>4</sup> Für die Friedensrichterämter, die Schlichtungsbehörden in Mietsachen und die Schlichtungsbehörde gemäss Gleichstellungsgesetz[^1] finden § 3 bis § 6, § 21 und § 24 ff. dieser Verordnung sinngemässe Anwendung. \*
 
 ###### § 2 Definitionen
 
@@ -152,7 +152,7 @@ vom 24.10.2006 (Stand 01.05.2015)
 
 <sup>3</sup> Als schwerwiegend gelten insbesondere die grobe Verletzung von öffentlichen oder privaten Interessen, die Missachtung von konkreten Auflagen der Gerichte und von Sperrfristen sowie die Weitergabe von Unterlagen an Unbefugte. \*
 
-<sup>4</sup> Die Strafverfolgung wegen unberechtigter Veröffentlichung nach Artikel 293 des Strafgesetzbuches[^2] sowie die Disziplinarbefugnisse gemäss den Prozessordnungen bleiben vorbehalten.
+<sup>4</sup> Die Strafverfolgung wegen unberechtigter Veröffentlichung nach Art. 293 des Schweizerischen Strafgesetzbuches (StGB)[^2] sowie die Disziplinarbefugnisse gemäss den Prozessordnungen bleiben vorbehalten.
 
 # 3. Information der Öffentlichkeit
 
@@ -186,7 +186,7 @@ vom 24.10.2006 (Stand 01.05.2015)
 
 <sup>4</sup> Mitteilungen an die Medien haben das Recht auf faires Verfahren, die Unschuldsvermutung, die Objektivität und den Schutz der Persönlichkeit zu wahren. \*
 
-<sup>5</sup> Für Medienmitteilungen finden die §§ 12 Absatz 3 und 13 Absatz 2 sinngemäss Anwendung. \*
+<sup>5</sup> Für Medienmitteilungen finden § 12 Abs. 3 und § 13 Abs. 2 sinngemäss Anwendung. \*
 
 <sup>6</sup> Medienmitteilungen werden in der Regel elektronisch versandt. \*
 
@@ -217,7 +217,7 @@ vom 24.10.2006 (Stand 01.05.2015)
 - 3. die zuständige kantonale Verwaltungsbehörde bei Delikten gegen kantonales Verwaltungsstrafrecht und gegen Bundesverwaltungsrecht, dessen Vollzug dieser Verwaltungsbehörde obliegt;
 - 4. das Departement für Justiz und Sicherheit, wenn dem Staat Zahlungen aus Opferhilfe auferlegt werden.
 
-<sup>3</sup> In den Fällen von Absatz 2 kann die Mitteilung vor Rechtskraft des Entscheids erfolgen. Wird Bewährungshilfe angeordnet, ist die zuständige Dienststelle sofort nach Fällung des Entscheids zu informieren. \*
+<sup>3</sup> In den Fällen von Abs. 2 kann die Mitteilung vor Rechtskraft des Entscheids erfolgen. Wird Bewährungshilfe angeordnet, ist die zuständige Dienststelle sofort nach Fällung des Entscheids zu informieren. \*
 
 <sup>4</sup> … \*
 
@@ -225,29 +225,29 @@ vom 24.10.2006 (Stand 01.05.2015)
 
 <sup>1</sup> Die Mitteilung rechtskräftiger Entscheide in Zivilsachen erfolgt nach den massgebenden Vorschriften des eidgenössischen und kantonalen Rechts.
 
-<sup>2</sup> In Verfahren, welche die Belange minderjähriger Kinder beschlagen, entscheiden die Gerichte nach freiem Ermessen, welchen Stellen der Entscheid zusätzlich mitgeteilt wird. Will das Gericht die Kindes- und Erwachsenenschutzbehörde am Aufenthaltsort der Kinder mit Vollzugsaufgaben beauftragen, ist die Behörde sofort nach Fällung des Entscheids zu informieren. \*
+<sup>2</sup> Die Gerichte melden Entscheide, welche einen Einfluss auf den Wohnsitz einer minderjährigen Person haben, dem Einwohneramt der Gemeinde, in welcher das Kind Wohnsitz hat. Sind von einem Entscheid minderjährige Kinder betroffen, entscheiden die Gerichte im Übrigen nach pflichtgemässem Ermessen, welchen Stellen der Entscheid zusätzlich mitgeteilt wird. Will das Gericht die Kindes- und Erwachsenenschutzbehörde am Aufenthaltsort der Kinder mit Vollzugsaufgaben beauftragen, ist die Behörde sofort nach Fällung des Entscheids zu informieren. \*
 
 <sup>3</sup> Entscheide in Mietsachen sind der zuständigen Schlichtungsbehörde zur Kenntnis zu bringen. \*
 
-<sup>4</sup> Die amtlichen Mitteilungen gemäss Zivilstandsverordnung[^4] werden durch die Gerichtsschreiberin oder den Gerichtsschreiber unterzeichnet. Das Obergerichtspräsidium erlässt nach Absprache mit dem Zivilstandsinspektorat das entsprechende Formular. \*
+<sup>4</sup> Die amtlichen Mitteilungen an die Zivilstandsämter und Einwohnerämter sind von der Gerichtsschreiberin oder vom Gerichtsschreiber zu unterzeichnen. \*
 
 <sup>5</sup> Teilrechtskraftbescheinigungen können seitens des Obergerichts in Briefform ausgestellt werden. \*
 
 ###### § 25 Strafverfolgungsbehörden und Strafgerichte
 
-<sup>1</sup> Die Akteneinsicht inländischer Strafgerichte und Strafverfolgungsbehörden richtet sich nach dem Strafgesetzbuch[^5] und der Strafprozessordnung (StPO)[^6]. \*
+<sup>1</sup> Die Akteneinsicht inländischer Strafgerichte und Strafverfolgungsbehörden richtet sich nach dem StGB und der Schweizerischen Strafprozessordnung (StPO)[^4]. \*
 
 <sup>2</sup> Ausländischen Strafgerichten und Strafverfolgungsbehörden wird Akteneinsicht im Rahmen der massgebenden Staatsverträge und des Bundesrechts gewährt. Ausserhalb dieser Vorschriften ist Akteneinsicht zu gewähren, sofern deren Notwendigkeit als sachlich gerechtfertigt erscheint und weder erhebliche öffentliche Interessen noch gewichtige Interessen von Privatpersonen entgegenstehen.
 
 ###### § 26 Zivilgerichte und Verwaltungsgerichte
 
-<sup>1</sup> Inländischen Zivil- und Verwaltungsgerichten ist, soweit keine gesetzlichen Bestimmungen bestehen, Akteneinsicht zu gewähren, wenn ein sachliches Interesse an der Einsichtnahme glaubhaft gemacht wird und nicht überwiegende öffentliche Interessen oder die konkrete Gefahr einer schwerwiegenden Verletzung der Persönlichkeit von Privatpersonen entgegenstehen. Vorbehalten bleibt Artikel 101 Absatz 2 StPO. \*
+<sup>1</sup> Inländischen Zivil- und Verwaltungsgerichten ist, soweit keine gesetzlichen Bestimmungen bestehen, Akteneinsicht zu gewähren, wenn ein sachliches Interesse an der Einsichtnahme glaubhaft gemacht wird und nicht überwiegende öffentliche Interessen oder die konkrete Gefahr einer schwerwiegenden Verletzung der Persönlichkeit von Privatpersonen entgegenstehen. Vorbehalten bleibt Art. 101 Abs. 2 StPO. \*
 
 <sup>2</sup> Die Akteneinsicht ausländischer Zivil- und Verwaltungsgerichte erfolgt nach den massgeblichen Bestimmungen der Staatsverträge und des Bundesrechts. Im Übrigen kann Akteneinsicht gewährt werden, sofern deren Notwendigkeit als sachlich gerechtfertigt erscheint und weder erhebliche öffentliche Interessen noch gewichtige Interessen von Privatpersonen entgegenstehen; die Einsicht kann vom Einverständnis der betroffenen Partei abhängig gemacht werden. \*
 
 ###### § 27 Inländische Verwaltungsbehörden \*
 
-<sup>1</sup> Inländischen Verwaltungsbehörden ist Akteneinsicht zu gewähren, sofern eine entsprechende gesetzliche Grundlage besteht; § 23 bleibt vorbehalten. Für die Akteneinsicht in hängige strafprozessuale Verfahren gilt Artikel 101 Absatz 2 StPO[^7]. \*
+<sup>1</sup> Inländischen Verwaltungsbehörden ist Akteneinsicht zu gewähren, sofern eine entsprechende gesetzliche Grundlage besteht; § 23 bleibt vorbehalten. Für die Akteneinsicht in hängige strafprozessuale Verfahren gilt Art. 101 Abs. 2 StPO. \*
 
 <sup>2</sup> Im Übrigen können rechtskräftige Entscheide an Verwaltungsbehörden herausgegeben werden, sofern eine eindeutige Zustimmungserklärung der betroffenen Person vorliegt, oder sofern keine überwiegenden privaten Interessen von Verfahrensbeteiligten entgegenstehen und genügende öffentliche Interessen gegeben sind. Als genügendes Interesse gilt insbesondere, wenn es einerseits um eine Polizeierlaubnis geht, die betroffene Person eine Einbürgerung verlangt oder gegen sie ein Disziplinarverfahren geführt wird, und wenn andererseits zwischen dem früheren Verfahren und dem hängigen Verwaltungsverfahren ein genügender Sachzusammenhang besteht oder das Verwaltungsverfahren eine Leumundsprüfung erfordert. \*
 
@@ -267,15 +267,15 @@ vom 24.10.2006 (Stand 01.05.2015)
 
 ###### § 29 Akteneinsicht in hängigen Verfahren
 
-<sup>1</sup> Privatpersonen, insbesondere Versicherungsgesellschaften, ist in Strafverfahren Akteneinsicht nur dann zu gewähren, wenn sie durch eine zu den Akten zu nehmende Vollmacht einer Prozesspartei dazu ausdrücklich legitimiert sind. Vorbehalten bleibt Artikel 32 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^8].
+<sup>1</sup> Privatpersonen, insbesondere Versicherungsgesellschaften, ist in Strafverfahren Akteneinsicht nur dann zu gewähren, wenn sie durch eine zu den Akten zu nehmende Vollmacht einer Prozesspartei dazu ausdrücklich legitimiert sind. Vorbehalten bleibt Art. 32 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^5].
 
-<sup>2</sup> Im Übrigen haben Privatpersonen kein Recht auf Akteneinsicht, sofern ihnen im Verfahren keine Parteistellung zukommt. Vorbehalten bleibt Artikel 101 StPO[^9]. \*
+<sup>2</sup> Im Übrigen haben Privatpersonen kein Recht auf Akteneinsicht, sofern ihnen im Verfahren keine Parteistellung zukommt. Vorbehalten bleibt Art. 101 StPO. \*
 
 ###### § 30 Akteneinsicht bei erledigten und vom Gericht archivierten Verfahren
 
 <sup>1</sup> Privatpersonen erhalten auf schriftliches Gesuch hin Einsicht in Entscheide, soweit sie dafür ein wissenschaftliches oder sonst schutzwürdiges Interesse, insbesondere beruflicher Art, glaubhaft machen und soweit durch die Einsicht keine überwiegenden Interessen der Prozessparteien oder Dritter verletzt werden. Unter den gleichen Voraussetzungen kann ausnahmsweise die Einsicht in weitere Prozessakten gewährt werden, sofern deren Notwendigkeit glaubhaft erscheint, insbesondere wenn die betroffene Person ein gerichtliches oder administratives Verfahren anstreben will, für das diese Akten von Bedeutung sind. \*
 
-<sup>2</sup> Liegen die Voraussetzungen von Absatz 1 vor, können Entscheide oder Akten in anonymisierter oder entsprechend angepasster Form in Kopie abgegeben werden. Auf eine Anonymisierung kann verzichtet werden, wenn der Empfänger Gewähr für eine sachgerechte und die notwendige Geheimhaltung wahrende Verwendung bietet.
+<sup>2</sup> Liegen die Voraussetzungen von Abs. 1 vor, können Entscheide oder Akten in anonymisierter oder entsprechend angepasster Form in Kopie abgegeben werden. Auf eine Anonymisierung kann verzichtet werden, wenn der Empfänger Gewähr für eine sachgerechte und die notwendige Geheimhaltung wahrende Verwendung bietet.
 
 <sup>3</sup> Die Akteneinsicht kann gegenüber Privatpersonen verweigert werden, wenn damit ein für den Gerichtsbetrieb unverhältnismässiger Aufwand verbunden ist. Die Akteneinsicht kann eingeschränkt, insbesondere auch auf Teile eines Entscheids beschränkt werden, wenn der Schutz der Persönlichkeit von Prozessbeteiligten oder Dritten dies erfordert.
 
@@ -301,7 +301,7 @@ vom 24.10.2006 (Stand 01.05.2015)
 
 <sup>1</sup> Die Verordnung des Obergerichts über die Gerichtsberichterstattung vom 23. November 1999 wird aufgehoben.
 
-<sup>2</sup> § 28 Absatz 1 der Verordnung des Obergerichts über die Organisation und die Geschäftsführung der unteren gerichtlichen Behörden vom 12. Juni 1992 wird aufgehoben.
+<sup>2</sup> § 28 Abs. 1 der Verordnung des Obergerichts über die Organisation und die Geschäftsführung der unteren gerichtlichen Behörden vom 12. Juni 1992 wird aufgehoben.
 
 ###### § 33 Inkrafttreten
 
@@ -345,8 +345,10 @@ ABl. 48/2006
 | § 23 Abs. 3 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
 | § 23 Abs. 4 | 27.05.2010 | 01.01.2011 | aufgehoben | 24/2010 |
 | § 24 Abs. 2 | 22.10.2012 | 01.01.2013 | geändert | 45/2012 |
+| § 24 Abs. 2 | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 24 Abs. 3 | 27.05.2010 | 01.01.2011 | eingefügt | 24/2010 |
 | § 24 Abs. 4 | 27.05.2010 | 01.01.2011 | eingefügt | 24/2010 |
+| § 24 Abs. 4 | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 24 Abs. 5 | 27.05.2010 | 01.01.2011 | eingefügt | 24/2010 |
 | § 25 Abs. 1 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
 | § 26 Abs. 1 | 27.05.2010 | 01.01.2011 | geändert | 24/2010 |
@@ -365,9 +367,5 @@ ABl. 48/2006
 [^1]: SR 151.1
 [^2]: SR 311.0
 [^3]: SR 312.3
-[^4]: SR 211.112.2
-[^5]: SR 311.0
-[^6]: SR 312.0
-[^7]: SR 312.0
-[^8]: SR 830.1
-[^9]: SR 312.0
+[^4]: SR 312.0
+[^5]: SR 830.1
