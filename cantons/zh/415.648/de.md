@@ -1,26 +1,32 @@
 ---
 jurisdiction: "ZH"
 number: "415.648"
-title: "Verordnung über die Weiterbildungsstudiengänge CAS in Grundlagen der oralen Implantologie sowie DAS und MAS in oraler Implantologie an der Medizinischen Fakultät der Universität Zürich"
+title: "Verordnung über die Weiterbildungsstudiengänge CAS in Oraler Implantologie sowie DAS und MAS in Oraler Implantologie an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2017-06-01"
-source: "https://zh.odat.ch/cc/415.648-097.html"
+version: "2018-10-01"
+source: "https://zh.odat.ch/cc/415.648-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24045"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Weiterbildungsstudiengänge CAS in Grundlagen der oralen Implantologie sowie DAS und MAS in oraler Implantologie an der Medizinischen Fakultät der Universität Zürich
+Verordnung über die Weiterbildungsstudiengänge CAS in Oraler Implantologie[^1]
 
-(vom 6. März 2017)[^1][^2]
+# sowie DAS und MAS in Oraler[^1] Implantologie an der Medizinischen Fakultät der Universität Zürich
+
+(vom 6. März 2017)[^2][^3]
 
 Der Universitätsrat beschliesst:
 
-# I. Grundlagen
+## I. Grundlagen
 
 ###### § 1 Anwendungsbereich
 
-Diese Verordnung regelt die Durchführung und die Organisation der Weiterbildungsstudiengänge CAS in Grundlagen der oralen Implantologie sowie DAS und MAS in oraler Implantologie an der Medizinischen Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
+Diese Verordnung regelt die Durchführung und die Organisation der Weiterbildungsstudiengänge CAS in Oraler[^1]
+
+Implantologie sowie DAS und MAS in Oraler[^1]
+
+Implantologie an der Medizinischen Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
 
 ###### § 2 Trägerschaft
 
@@ -30,9 +36,9 @@ Die Trägerschaft obliegt der Medizinischen Fakultät der Universität Zürich.
 
 <sup>1</sup> Die Medizinische Fakultät der Universität Zürich verleiht folgende Abschlüsse bzw. Titel als Ausweise über erfolgreich abgeschlossene Studiengänge:
 
-- a. Certificate of Advanced Studies UZH in Grundlagen der oralen Implantologie (CAS UZH),
-- b. Diploma of Advanced Studies UZH in oraler Implantologie (DAS UZH),
-- c. Master of Advanced Studies UZH in oraler Implantologie (MAS UZH).
+- a. Certificate of Advanced Studies UZH in Oraler Implantologie[^1] (CAS UZH),
+- b. Diploma of Advanced Studies UZH in Oraler[^1] Implantologie (DAS UZH),
+- c. Master of Advanced Studies UZH in Oraler[^1] Implantologie (MAS UZH).
 
 <sup>2</sup> Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben ECTS Credits beruhen, ist nicht möglich. Beim Erwerb eines DAS oder MAS wird das zuvor ausgestellte Zertifikat oder Diplom ersetzt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 
@@ -54,7 +60,7 @@ Die Trägerschaft obliegt der Medizinischen Fakultät der Universität Zürich.
 
 <sup>5</sup> Es besteht kein Anspruch auf Zulassung.
 
-# II. Organisation
+## II. Organisation
 
 ###### § 6 Medizinische Fakultät
 
@@ -62,7 +68,7 @@ Die Trägerschaft obliegt der Medizinischen Fakultät der Universität Zürich.
 
 <sup>2</sup> Die Medizinische Fakultät wählt die Präsidentin oder den Präsidenten des Leitenden Ausschusses aus ihren Reihen und auf deren oder dessen Vorschlag die übrigen Mitglieder.
 
-<sup>3</sup> Die Medizinische Fakultät verleiht die Abschlüsse «Certificate of Advanced Studies UZH in Grundlagen der oralen Implantologie», «Diploma of Advanced Studies UZH in oraler Implantologie» sowie den Titel «Master of Advanced Studies UZH in oraler Implantologie».
+<sup>3</sup> Die Medizinische Fakultät verleiht die Abschlüsse «Certificate of Advanced Studies UZH in Oraler Implantologie»[^1], «Diploma of Advanced Studies UZH in Oraler[^1] Implantologie» sowie den Titel «Master of Advanced Studies UZH in Oraler[^1] Implantologie».
 
 ###### § 7 Leitender Ausschuss
 
@@ -83,10 +89,10 @@ Die Trägerschaft obliegt der Medizinischen Fakultät der Universität Zürich.
 - e. Ernennung der Studiengangleiterin bzw. des Studiengangleiters auf Antrag der Präsidentin bzw. des Präsidenten,
 - f. Regelung der Qualitätssicherung, insbesondere durch die Festlegung der Zulassungsprinzipien und Bestimmung der Evaluationskriterien,
 - g. Genehmigung des Budgets, der Studien- und Kursgebühren, der Dozierendenhonorare und der Rechnung pro Durchgang sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-- h. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^3],
+- h. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^4],
 - i. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von privaten Institutionen unter Berücksichtigung der Leitlinien der Stipendiengeber,
 - j. Genehmigung des Rechenschaftsberichts,
-- k. Antrag an die Medizinische Fakultät auf Verleihung der Abschlüsse «Certificate of Advanced Studies UZH in Grundlagen der oralen Implantologie», «Diploma of Advanced Studies UZH in oraler Implantologie» sowie des Titels «Master of Advanced Studies UZH in oraler Implantologie»,
+- k. Antrag an die Medizinische Fakultät auf Verleihung der Abschlüsse «Certificate of Advanced Studies UZH in Oraler Implantologie»[^1], «Diploma of Advanced Studies UZH in Oraler[^1] Implantologie» sowie des Titels «Master of Advanced Studies UZH in Oraler[^1] Implantologie»,
 - l. Nomination des Beirats.
 
 <sup>6</sup> Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
@@ -142,7 +148,7 @@ Die Trägerschaft obliegt der Medizinischen Fakultät der Universität Zürich.
 
 <sup>3</sup> Für die Dozierenden der Universität Zürich besteht weder ein Anspruch noch eine Verpflichtung zur Mitwirkung an den Weiterbildungsstudiengängen.
 
-# III. Module, ECTS Credits und Leistungsnachweise
+## III. Module, ECTS Credits und Leistungsnachweise
 
 ###### § 12 Module
 
@@ -207,9 +213,9 @@ Die Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewerte
 
 Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann bezüglich der neu darin aufgeführten Leistungen innert einer Frist von 30 Tagen Einsprache beim Leitenden Ausschuss erhoben werden. Gegen den Entscheid des Leitenden Ausschusses ist ein Rekurs an die Rekurskommission der Zürcher Hochschulen innert 30 Tagen möglich.
 
-# IV. Studienabschlüsse
+## IV. Studienabschlüsse
 
-###### § 19 Certificate of Advanced Studies UZH in Grundlagen der oralen Implantologie (CAS UZH)
+###### § 19 Certificate of Advanced Studies UZH in Oraler Implantologie (CAS UZH)
 
 <sup>1</sup> Der CAS-Studiengang umfasst 15 bis 25 Präsenztage und dauert in der Regel drei Jahre.
 
@@ -217,7 +223,7 @@ Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die
 
 <sup>3</sup> Studierende, denen das Zertifikat nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen.
 
-###### § 20 Diploma of Advanced Studies UZH in oraler Implantologie (DAS UZH)
+###### § 20 Diploma of Advanced Studies UZH in Oraler Implantologie (DAS UZH)
 
 <sup>1</sup> Der DAS-Studiengang umfasst 40 bis 60 Präsenztage und dauert in der Regel drei Jahre.
 
@@ -225,7 +231,7 @@ Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die
 
 <sup>3</sup> Studierende, denen das Diplom nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen oder gegebenenfalls ein Zertifikat.
 
-###### § 21 Master of Advanced Studies UZH in oraler Implantologie (MAS UZH)
+###### § 21 Master of Advanced Studies UZH in Oraler Implantologie (MAS UZH)
 
 <sup>1</sup> Der MAS-Studiengang umfasst 60 bis 90 Präsenztage und dauert in der Regel drei Jahre.
 
@@ -247,7 +253,7 @@ Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die
 
 Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
-# V. Finanzen
+## V. Finanzen
 
 ###### § 24 Studiengebühren
 
@@ -269,7 +275,7 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 
 <sup>9</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sowie der Reise- und Unterkunftskosten sämtliche Gebühren eingeschlossen.
 
-<sup>10</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^3].
+<sup>10</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^4].
 
 ###### § 25 Rücktritt
 
@@ -277,6 +283,7 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 
 <sup>2</sup> Kursgebühren für den Besuch von einzelnen Modulen oder Teilen davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
-[^1]: OS 72, 357; Begründung siehe ABl 2017-03-17.
-[^2]: Inkrafttreten: 1. Juni 2017.
-[^3]: LS 415.112.
+[^1]: Fassung gemäss B vom 2. Juli 2018 (OS 73, 393; ABl 2018-07-13). In Kraft seit 1. Oktober 2018.
+[^2]: OS 72, 357; Begründung siehe ABl 2017-03-17.
+[^3]: Inkrafttreten: 1. Juni 2017.
+[^4]: LS 415.112.
