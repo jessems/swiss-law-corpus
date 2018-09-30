@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/175.2-099.html"
+version: "2018-10-01"
+source: "https://zh.odat.ch/cc/175.2-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -841,19 +841,18 @@ Gegen Anordnungen der Ombudsperson in eigenen personalrechtlichen oder administr
 
 ###### § 89[^49] Aufgabenbereich – a. Grundsatz
 
-<sup>1</sup> Die Ombudsperson[^28] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
+<sup>1</sup> Die Ombudsperson prüft, ob die Behörden und Verwaltungseinheiten des Kantons und der Bezirke nach Recht und Billigkeit verfahren.
 
-<sup>2</sup> Als Behörden gelten[^50]
+<sup>2</sup> Zusätzlich prüft sie
 
-- a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der unselbstständigen und der selbstständigen kantonalen Anstalten und Körperschaften, ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
-- b. alle Behörden und Ämter einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
+- a. die unselbstständigen und die selbstständigen kantonalen Anstalten und Körperschaften, ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
+- b. die Behörden und Verwaltungseinheiten einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
 
 ###### § 90 b. Ausnahmen
 
-Der Überprüfung durch die Ombudsperson[^28] sind entzogen: a.[^50]
+Der Überprüfung durch die Ombudsperson[^28] sind entzogen:
 
-der Kantonsrat und die Kirchensynoden;
-
+- a. [^50] der Kantonsrat und die Kirchensynoden;
 - b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht im Bereich der Justizverwaltung tätig sind;
 - c. andere Behörden
   - hinsichtlich Vorbereitung, Erlass, Änderung, Aufhebung und Genehmigung allgemein verbindlicher Anordnungen,
@@ -1014,7 +1013,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^46]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^47]: LS 611.
 [^48]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^49]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^49]: Fassung gemäss G vom 19. März 2018 (OS 73, 363; ABl 2016-07-15). In Kraft seit 1. Oktober 2018.
 [^50]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
 [^51]: Text siehe OS 40, 566 ff.
 [^52]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
@@ -1028,6 +1027,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^60]: SR 721.80.
 [^61]: SR 832.10.
 [^62]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
-[^63]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^64]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
-[^65]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+[^63]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^64]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^65]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September 2012.
+[^66]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
