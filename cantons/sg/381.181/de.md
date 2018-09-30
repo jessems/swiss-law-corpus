@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/181121/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/181124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. April 2018)
+vom 20. Dezember 2011 (Stand 1. Oktober 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes
 über die Krankenversicherung vom 18. März 19941
-als Beschluss: 2
+als Beschluss:2
 Art. 1
 
 Pflegeheimliste
@@ -40,8 +40,9 @@ Krankenversicherung vom 3. Juli 20023 über alle Pflegestufen nach Art. 7a Abs. 
 der Krankenpflege-Leistungsverordnung vom 29. September 19954 zu erbringen.
 1
 
-Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akutund Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung
-vom 29. September 19955 erbringen.
+Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akut- und
+Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung vom
+29. September 19955 erbringen.
 2
 
 Art. 3
@@ -104,9 +105,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -130,6 +133,7 @@ nGS-Fundstelle
 2017-065
 2018-023
 2018-035
+2018-066
 
 Erlassdatum
 20.12.2011
@@ -143,6 +147,7 @@ Erlassdatum
 12.09.2017
 12.12.2017
 06.03.2018
+14.08.2018
 
 Vollzugsbeginn
 01.01.2012
@@ -156,9 +161,11 @@ Vollzugsbeginn
 01.10.2017
 01.02.2018
 01.04.2018
+01.10.2018
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -182,6 +189,7 @@ nGS-Fundstelle
 2017-065
 2018-023
 2018-035
+2018-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -196,6 +204,7 @@ Erlassdatum
 12.09.2017
 12.12.2017
 06.03.2018
+14.08.2018
 
 Vollzugsbeginn
 01.01.2012
@@ -209,9 +218,11 @@ Vollzugsbeginn
 01.10.2017
 01.02.2018
 01.04.2018
+01.10.2018
 
 Bestimmung
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -328,8 +339,8 @@ St.Gallen
 25
 71
 49
-58
-80
+68
+70
 66
 93
 131
@@ -351,7 +362,7 @@ St.Gallen
 63
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch VII. Nachtrag vom 5. April 2016, nGS 2016-066.
+Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
@@ -370,30 +381,34 @@ Standort
 1.27 1
 1.282
 1.293
+1.304
 
 Alterszentrum Kappelhof
 Casa Solaris
 Pflegewohngruppe Kloster Notkersegg
 Sterbehospiz St.Gallen
+Senevita Oberhalden
 
 Wittenbach
 Gossau
 St.Gallen
 St.Gallen
+Engelburg
 
 100
 32
 9
 7
+52
 
 Plätze
 
 2 Wahlkreis Rorschach
 2.01
 Regionales Pflegeheim Sonnhalden
-2.024
+2.025
 «la vita» Seniorenzentrum
-2.035
+2.036
 Seniorenzentrum Horn
 2.04
 Altersheim der Stadt Rorschach
@@ -442,13 +457,13 @@ Thal
 3 Wahlkreis Rheintal
 3.01
 Alters- und Betreuungsheim Forst
-3.026
+3.027
 Haus Viva, Wohnen im Alter
-3.037
+3.038
 Haus Sonnengarten
 3.04
 Alters- und Pflegeheim Hof Haslach
-3.058
+3.059
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
@@ -458,8 +473,6 @@ Alters- und Pflegeheim Rheinauen
 Altersheim Feldhof
 3.09
 Altersheim Geserhus Rebstein-Marbach
-3.107
-Alterswohnsitz Salvia
 
 Altstätten
 Altstätten
@@ -469,7 +482,6 @@ Balgach
 Berneck
 Diepoldsau
 Oberriet
-Rebstein
 Rebstein
 
 45
@@ -481,7 +493,6 @@ Rebstein
 43
 69
 48
-24
 
 1
 2
@@ -491,10 +502,12 @@ Rebstein
 6
 7
 8
+9
 
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
@@ -505,22 +518,24 @@ Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-Name der Einrichtung
-
-Standort
-
-3.11
+3.101
+3.112
 3.12
 3.13
 
-Alterszentrum Altensteig
+Standort
+
+Alterswohnsitz Salvia
+Altensteig Pflege und Wohnen
 Alters- und Pflegeheim Fahr
 Haus Augiessen
 
+Rebstein
 Rheineck
 St.Margrethen
 Widnau
 
+24
 26
 80
 46
@@ -568,12 +583,10 @@ Walenstadt
 Wangs
 …
 Vilters
-Wangs
 
 31
 …
 39
-5
 
 4 Wahlkreis Werdenberg
 4.01
@@ -585,22 +598,22 @@ im Alter
 Alterswohnheim Möösli
 4.04
 Stütlihus Grabs, Wohnen im Alter
-4.051
+4.053
 Pflegeheim Werdenberg
-4.05.012
+4.05.014
 Sterbehospiz Pflegeheim Werdenberg
 4.06
 Altersheim Forstegg
 4.07
 Altersheim Gärbi
-4.083
+4.085
 Wiitsicht-Pflegewohngruppe
 5 Wahlkreis Sarganserland
 5.01
 Altersheim Allmend
 5.02
 Alters- und Pflegeheim Kirchbünte
-5.034
+5.036
 …
 5.04
 Altersheim Melibündte
@@ -608,20 +621,17 @@ Altersheim Melibündte
 Pflegeheim Sarganserland
 5.06
 Altersheim Monteluna
-5.075
+5.077
 Alterszentrum Castelsriet
 5.08
 Alters- und Pflegeheim RIVA
 5.09
 Haus am Bach, Alters- und Pflegeheim
 Vilters-Wangs
-5.10 6
+5.10 8
 …
-5.115
+5.117
 Novellas Generationenhaus
-5.127
-Haus Smaragd
-
 1
 2
 3
@@ -629,77 +639,38 @@ Haus Smaragd
 5
 6
 7
+8
 
+Plätze
+
+Name der Einrichtung
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
-Eingefügt durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-
-Plätze
 
 381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-Name der Einrichtung
+5.121
+5.132
 
 Standort
 
-5.131
-
+Haus Smaragd
 Tertianum Blumenaupark
 
+Wangs
 Unterterzen
 
+5
 60
-
-Plätze
-
-6 Wahlkreis See-Gaster
-6.01
-Alters- und Pflegeheim Aeschen
-6.02
-Altersheim Tschächli
-6.03 2
-Pension Mürtschen
-6.043
-…
-6.05
-Alters- und Pflegeheim Schönau
-6.06
-Altersheim Bürgerspital Rapperswil
-6.07
-RaJoVita Pflegewohnung Porthof
-6.08
-RaJoVita Pflegewohnung Spinnerei­
-strasse
-6.09
-RaJoVita Pflegezentrum Bühl
-6.10
-RaJoVita Pflegezentrum Meienberg
-6.113
-…
-6.12
-Pflegeheim Harder
-6.13
-Alters- und Pflegezentrum Kreuzstift
-6.144
-Pension Obersee
-6.152
-Altersheim Berg
-6.16
-Altersheim Städtli
-6.17
-Pflegezentrum Linthgebiet
-6.183
-Tertianum Wismetpark
-6.19
-Alters- und Pflegeheim St.Josef
-6.205
-Tertianum Park Ramendingen
 
 Amden
 Benken
@@ -745,25 +716,121 @@ Gommiswald
 13
 60
 
+6 Wahlkreis See-Gaster
+6.01
+Alters- und Pflegeheim Aeschen
+6.02
+Altersheim Tschächli
+6.03 3
+Pension Mürtschen
+6.044
+…
+6.05
+Alters- und Pflegeheim Schönau
+6.06
+Altersheim Bürgerspital Rapperswil
+6.07
+RaJoVita Pflegewohnung Porthof
+6.08
+RaJoVita Pflegewohnung Spinnerei­
+strasse
+6.09
+RaJoVita Pflegezentrum Bühl
+6.10
+RaJoVita Pflegezentrum Meienberg
+6.114
+…
+6.12
+Pflegeheim Harder
+6.13
+Alters- und Pflegezentrum Kreuzstift
+6.145
+Pension Obersee
+6.153
+Altersheim Berg
+6.16
+Altersheim Städtli
+6.17
+Pflegezentrum Linthgebiet
+6.184
+Tertianum Wismetpark
+6.19
+Alters- und Pflegeheim St.Josef
+6.206
+Tertianum Park Ramendingen
+
+1
+2
+3
+4
+5
+6
+
+Plätze
+
+Name der Einrichtung
+
+Eingefügt durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Eingefügt durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
+Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+
+381.181
+Nr.
+(nach Pflege­heim-Versorgungsgebiet)
+
+Name der Einrichtung
+
 7 Wahlkreis Toggenburg
-7.016
+7.011
 Im Horb, Wohnen im Alter
-7.027
-Alters- und Pflegeheim
+7.022
+Stiftung Helios Leben im Alter –
+Seniorenheim Neckertal
 7.03
 Seniorenzentrum Solino
 7.04
 Alters- und Pflegeheime Ebnat-Kappel
+7.053
+Tertianum Rosenau
+7.06
+Sonnegrund, Haus für Betagte
+7.074
+Pflegeheim Rosengarten
+7.08 5
+…
+7.09 6
+Alters- und Pflegeheim Hofwis
+7.10 7
+Alterszentrum Churfirsten
+7.118
+7.12
+7.139
+7.144
+7.1510
 
-Alt St.Johann
-Brunnadern
-Bütschwil
-Ebnat-Kappel
+…
+Dorfplatz Pflege und Kur für Betagte
+…
+Alters- und Pflegeheim Risi
+Tertianum Krone
 
-35
-68
-103
-117
+8 Wahlkreis Wil
+8.013
+Tertianum Steinegg und Feldegg
+8.02
+Wohn- und Pflegeheim Flawil
+8.0311
+Seniorenzentrum Uzwil, Sonnmatt
+8.0411
+Seniorenzentrum Uzwil, Marienfried
+8.054
+Betreuungs- und Pflegezentrum
+Wolfgang
+8.063
+Tertianum Christa
 
 1
 2
@@ -772,50 +839,23 @@ Ebnat-Kappel
 5
 6
 7
-
-Eingefügt durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
-Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
-Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
-
-381.181
-Nr.
-(nach Pflege­heim-Versorgungsgebiet)
-
-Plätze
-
-Name der Einrichtung
+8
+9
+10
+11
 
 Standort
 
-7.06
-7.072
-7.08 3
-7.09 4
-7.10 5
+Plätze
 
-Tertianum Rosenau
-Sonnegrund, Haus für Betagte
-Pflegeheim Rosengarten
-…
-Alters- und Pflegeheim Hofwis
-Alterszentrum Churfirsten
+Alt St.Johann
+Brunnadern
 
-7.116
-7.12
-7.137
-7.142
-7.158
+35
+68
 
-…
-Dorfplatz Pflege und Kur für Betagte
-…
-Alters- und Pflegeheim Risi
-Tertianum Krone
-
+Bütschwil
+Ebnat-Kappel
 Kirchberg
 Kirchberg
 Lichtensteig
@@ -828,11 +868,12 @@ Oberhelfenschwil
 Wattwil
 Wattwil
 
-66
+103
+117
+71
+80
+20
 …
-31
-…
-109
 36
 
 Degersheim
@@ -847,10 +888,69 @@ Niederuzwil
 
 Oberuzwil
 Oberuzwil
-Rossrüti
 
 54
 34
+
+Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
+Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
+Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
+Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48-62.
+
+66
+…
+31
+…
+109
+36
+
+381.181
+Nr.
+(nach Pflege­heim-Versorgungsgebiet)
+
+8.071
+8.08
+8.091
+8.101
+8.112
+8.121
+8.131
+8.143
+8.154
+
+1
+2
+3
+4
+
+Name der Einrichtung
+
+Standort
+
+Plätze
+
+Alters- und Pflegeheim Rosengarten,
+Thurvita AG
+Dörfli Seniorenwohnsitz AG
+Alterszentrum Sonnenhof, Thurvita AG
+Pflegezentrum Fürstenau, Thurvita AG
+Spezialwohnheim Eggfeld
+Pflegewohnung Flurhofstrasse,
+Thurvita AG
+Pflegewohnung Bergholzstrasse,
+Thurvita AG
+Wohn- und Pflegeheim Lindenbaum
+Casa Solaris
+
+Rossrüti
+
 18
 
 Schwarzenbach
@@ -865,85 +965,6 @@ Wil
 88
 15
 
-7.051
-
-8 Wahlkreis Wil
-8.011
-Tertianum Steinegg und Feldegg
-8.02
-Wohn- und Pflegeheim Flawil
-8.039
-Seniorenzentrum Uzwil, Sonnmatt
-8.049
-Seniorenzentrum Uzwil, Marienfried
-8.052
-Betreuungs- und Pflegezentrum
-Wolfgang
-8.061
-Tertianum Christa
-8.072
-Alters- und Pflegeheim Rosengarten,
-Thurvita AG
-8.08
-Dörfli Seniorenwohnsitz AG
-8.092
-Alterszentrum Sonnenhof, Thurvita AG
-8.102
-Pflegezentrum Fürstenau, Thurvita AG
-8.111
-Spezialwohnheim Eggfeld
-8.122
-Pflegewohnung Flurhofstrasse,
-Thurvita AG
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
-Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
-Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
-Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48-62.
-
-71
-80
-20
-…
-36
-
-381.181
-Nr.
-(nach Pflege­heim-Versorgungsgebiet)
-
-8.131
-8.142
-8.153
-
-1
-2
-3
-
-Plätze
-
-Name der Einrichtung
-
-Standort
-
-Pflegewohnung Bergholzstrasse,
-Thurvita AG
-Wohn- und Pflegeheim Lindenbaum
-Casa Solaris
-
 Wil
 
 15
@@ -955,5 +976,6 @@ Niederuzwil
 40
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
