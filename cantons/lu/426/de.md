@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "426"
-title: "Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung"
+title: "Beschluss über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2014-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/426/versions/2517/show_as_json"
+version: "2018-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/426/versions/3293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10112"
 format: "lexwork"
 ---
 
 426
 
-Beschluss<br>über die Gebühren für die Angebote der Berufs- und Studienberatung
+Beschluss<br>über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung
 
-vom 19.08.2014 (Stand 01.09.2014)
+vom 04.09.2018 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -23,41 +23,38 @@ auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-###### § 1 Grundsatz
+###### § 1 Grundsätze
 
-<sup>1</sup> Erwachsene haben für Beratungsgespräche der Berufs- und Studienberatung Gebühren zu entrichten. Die Beratungsgespräche dauern mindestens eine halbe Stunde und werden in Einheiten zu einer Viertelstunde abgerechnet. Einfache Orientierungsgespräche von höchstens zehn Minuten Dauer sind unentgeltlich.
+<sup>1</sup> Erwachsene ab vollendetem 25. Altersjahr haben für Beratungsgespräche der Berufs-, Studien- und Laufbahnberatung Gebühren zu entrichten. Die Beratungsgespräche werden in Einheiten zu einer Viertelstunde abgerechnet. ​Gespräche von weniger als einer Viertelstunde Dauer sind unentgeltlich.
 
-<sup>2</sup> Für Kinder und Jugendliche und deren Erziehungsberechtigte, für Bezügerinnen und Bezüger von Sozialhilfe sowie in weiteren begründeten Fällen sind die Angebote kostenlos.
+<sup>2</sup> Für Kinder und Jugendliche und deren Erziehungsberechtigte, für Erwachsene bis zum vollendeten 25. Altersjahr, für Bezügerinnen und Bezüger von Sozialhilfe sowie in weiteren begründeten Fällen sind die ​Beratungsgespräche kostenlos.
 
 ###### § 2 Höhe der Gebühren
 
 <sup>1</sup> Die Gebühren für ein Beratungsgespräch betragen pro Stunde (inkl. MwSt.):
 
-- a. für Ratsuchende in der Erst- oder einer Vollzeitausbildung 80 Franken,
-- b. für alle übrigen Ratsuchenden 120 Franken.
+- a. für Erwachsene ab vollendetem 25. Altersjahr mit Wohnsitz im Kanton Luzern 120 Franken,
+- b. für Erwachsene ab vollendetem 25. Altersjahr mit ausserkantonalem Wohnsitz 180 Franken.
 
-###### § 3 Aufhebung eines Erlasses
+###### § 3 Ausfall eines Beratungsgespräches
 
-<sup>1</sup> Der Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung vom 22. März 2005[^3] wird aufgehoben.
+<sup>1</sup> Wer einem Beratungsgespräch unentschuldigt fernbleibt oder sich verspätet davon abmeldet, hat die Gebühr für eine Beratungsstunde zu entrichten.
 
-###### § 4 Inkrafttreten
+<sup>2</sup> Eine Abmeldung gilt als verspätet, wenn sie nicht spätestens 24 Stunden vor dem vereinbarten Termin erfolgt.
 
-<sup>1</sup> Der Beschluss tritt am 1. September 2014 in Kraft. Er ist zu veröffentlichen.
-
-G 2014 330
+G 2018-053
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 19.08.2014 | 01.09.2014 | Erstfassung | G 2014 330 |
+| Erlass | 04.09.2018 | 01.10.2018 | Erstfassung | G 2018-053 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 19.08.2014 | 01.09.2014 | Erlass | Erstfassung | G 2014 330 |
+| 04.09.2018 | 01.10.2018 | Erlass | Erstfassung | G 2018-053 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 430
-[^3]: G 2005 46 (SRL Nr. 426)
