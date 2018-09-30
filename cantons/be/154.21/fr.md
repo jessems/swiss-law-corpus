@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/125151/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/125159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.06.2018)
+du 22.02.1995 (état au 01.10.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1294,9 +1294,9 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.08.2001
 01.01.2001
+01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1609,8 +1609,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-abrogé
 Contenu modifié
+abrogé
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2541,6 +2541,7 @@ Décision
 13.12.2017
 17.01.2018
 25.04.2018
+22.08.2018
 
 154.21
 Entrée en vigueur
@@ -2554,8 +2555,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2579,6 +2580,7 @@ Entrée en vigueur
 01.01.2018
 29.01.2018
 01.06.2018
+01.10.2018
 
 Elément
 
@@ -2621,7 +2623,9 @@ Annexe 05A
 Annexe 03
 Annexe 03
 Annexe 05B
+Annexe 07
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2693,6 +2697,7 @@ Contenu modifié
 17-071
 18-010
 18-036
+18-059
 
 154.21
 
@@ -4026,7 +4031,7 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
+Annexe 07
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4071,12 +4076,12 @@ Annexe 08
 26.10.2016
 08.02.2017
 20.09.2017
+22.08.2018
 17.09.1997
 21.01.1998
 24.06.1998
 14.10.1998
 17.03.2004
-20.10.2004
 
 Entrée en vigueur
 01.05.2014
@@ -4117,12 +4122,12 @@ Entrée en vigueur
 01.01.2017
 01.04.2017
 01.02.2018
+01.10.2018
 01.01.1998
 01.04.1998
 01.10.1998
 28.12.1998
 01.07.2004
-01.01.2005
 
 Modification
 
@@ -4211,12 +4216,12 @@ Contenu modifié
 16-069
 17-006
 17-044
+18-059
 97-75
 98-7
 98-45
 98-74
 04-24
-04-86
 
 33
 
@@ -4248,6 +4253,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4262,6 +4268,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+20.10.2004
 26.01.2005
 24.08.2005
 26.10.2005
@@ -4299,6 +4306,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2005
 01.04.2005
 01.11.2005
 01.01.2006
@@ -4361,6 +4369,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4375,6 +4384,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+04-86
 05-11
 05-104
 05-129
@@ -8532,7 +8542,7 @@ selon le temps requis
 154.21-A7
 
 Annexe 7: Emoluments de la Direction de l'instruction publique
-(état au 01.02.2018)
+(état au 01.10.2018)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -8632,6 +8642,7 @@ de 600 à 2400
 154.21-A7
 Points
 
+3.7a
 3.8
 3.8.1
 3.8.2
@@ -8650,6 +8661,11 @@ Points
 
 5.5
 
+1
+
+Procédure d’admission pour les formations transitoires ; coûts pour le test
+1
+linguistique selon le CECR
 Filières de formation professionnelle supérieure
 Inscription
 Examen de diplôme
@@ -8666,12 +8682,15 @@ Office de la culture
 Cession de droits de reproduction à des fins non scientifiques, par photo
 Consultation du service de documentation à des fins non scientifiques (tarif
 horaire)
-e
-Sommations et rappels à partir de la 2 fois
+Sommations et rappels à partir de la 2e fois
 Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
 des monuments historiques
 Traitement des demandes préalables, rapports techniques, rapports officiels, autorisations dans les domaines de l’archéologie et de la conservation
 des monuments historiques lorsqu’ils nécessitent un investissement important (plus d’une demi-journée de travail)
+
+Cadre européen commun de référence pour les langues
+
+Selon le montant facturé
 
 150
 300
