@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.2"
 title: "RÈGLEMENT sur la formation continue"
 lang: "fr"
-version: "2003-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0b27933d-ec58-4f73-9752-bec8a9791b33/html"
+version: "2018-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.31.2?id=7db944f8-0ae6-4d09-a0ae-88f890776a87"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19673"
 format: "portal-html"
 ---
@@ -73,7 +73,7 @@ arrête
 
 <sup>1</sup> Tout collaborateur auquel le présent règlement s'applique a droit à trois jours de formation par an, non cumulables, à des fins de perfectionnement professionnel et de perfectionnement non professionnel (cf. art. 5, lettres b et c).
 
-<sup>2</sup> Pour les personnes à temps partiel, le droit est calculé au prorata du taux d'activité.
+<sup>2</sup> Le droit n'est pas réduit en cas d'activité à temps partiel.
 
 <sup>3</sup> Pour les collaborateurs au bénéfice d'un contrat de durée déterminée inférieure à une année, ce droit est subordonné à l'accord de l'autorité d'engagement.
 
