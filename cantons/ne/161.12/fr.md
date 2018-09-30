@@ -3,141 +3,122 @@ jurisdiction: "NE"
 number: "161.12"
 title: "Règlement de la Conférence judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63529/fr"
+version: "2018-10-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/161.12.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12112"
-format: "pdf"
+format: "portal-html"
 ---
 
-161.12
-11
-novembre
-2010
+20 août 2018
 
-Règlement
-de la conférence judiciaire
+Règlement de la Conférence judiciaire
 
-Etat au
-er
-1 janvier 2011
+[^1]
 
-Article premier 1La Conférence judiciaire est l'assemblée des magistrats
-judiciaires du canton de Neuchâtel, dotée des compétences prévues à l’art. 80
-OJN.
-2
+état au 1<sup>er</sup> octobre 2018
 
-Tout magistrat titulaire d’une fonction judiciaire permanente est membre à part
-entière de la Conférence judiciaire, quel que soit son taux d’activité.
-3
+###### Article premier
 
-Le secrétaire général siège avec voix consultative.
+<sup>1</sup> La Conférence judiciaire est l’assemblée des magistrat-e-s ordinaires de l’ordre judiciaire au sens de l’article 80 OJN.
 
-Art. 2 1La Conférence judiciaire est présidée par le président de la
-Commission administrative des autorités judiciaires (CAAJ), comme prévu à
-l’art. 73 OJN.
-2
+<sup>2</sup> Tout-e magistrat-e élu-e en charge d’une fonction judiciaire est membre à part entière de la Conférence judiciaire, quel que soit son taux d’activité.
 
-Ses réunions sont préparées par la CAAJ avec l'appui du secrétaire général.
+###### Art. 2
 
-Art. 3 La Conférence judiciaire tient une réunion ordinaire une fois l’an.
-2
+<sup>1</sup> La Conférence judiciaire est présidée par la présidente ou le président de la Commission administrative des autorités judiciaires (CAAJ).
 
-Elle se réunit également à l’initiative de la CAAJ ou à la demande d’au moins
-cinq de ses membres.
-3
+<sup>2</sup> Ses réunions sont préparées par la CAAJ avec l’appui de la secrétaire générale ou du secrétaire général, qui siège avec voix consultative.
 
-Exceptionnellement, elle peut prendre une décision par voie de circulation, sur
-un objet qui ne nécessite pas un large débat.
-Art. 4 1La date de la réunion ordinaire de la Conférence judiciaire est
-annoncée au moins trois mois à l’avance.
-2
+###### Art. 3
 
-La convocation de toute réunion, accompagnée de l’ordre du jour, est
-adressée aux membres 30 jours à l’avance au moins, cas d’urgences
-exceptés.
-Art. 5
+<sup>1</sup> La Conférence judiciaire tient en principe deux réunions par an, soit au printemps (session allégée) et à l’automne (session ordinaire). Cette dernière session est notamment l’occasion pour la CAAJ de présenter son programme d’activité pour l’année suivante.
 
-1
+<sup>2</sup> La Conférence judiciaire se réunit également à la demande d’au moins cinq de ses membres ou à l’initiative de la CAAJ.
 
-La CAAJ fixe l’ordre du jour.
+###### Art. 4
 
-2
+<sup>1</sup> Les dates des réunions de la Conférence judiciaire visées à l’art. 3 al.1 sont annoncées au moins trois mois à l’avance.
 
-Tout membre peut demander l’adjonction d’un objet à traiter, au moins 10
-jours avant la réunion.
-3
+<sup>2</sup> À cette occasion, les membres de la Conférence judiciaire sont invités à proposer des objets à porter à l’ordre du jour au moins 20 jours avant la séance.
 
-En cas de contestation relative à l’ordre du jour, la Conférence tranche en
-début de séance.
-Art. 6 La Conférence judiciaire délibère et vote valablement si la majorité de
-ses membres sont présents.
-Art. 7 1Les décisions se prennent à la majorité des membres présents ou, en
-cas de décision par voie de circulation, à la majorité des membres.
-2
+<sup>3</sup> La convocation et l’ordre du jour fixé par la CAAJ sont adressés aux membres 15 jours à l’avance au moins, cas d’urgences exceptés.
 
-Chaque membre a une voix. En cas d’égalité, le président départage.
-o
+<sup>4</sup> En cas de contestation relative à l’ordre du jour, la Conférence judiciaire tranche en début de séance.
 
-FO 2011 N 1
+###### Art. 5
 
-1
+<sup>1</sup> La Conférence judiciaire délibère et vote valablement si la majorité de ses membres sont présents.
 
-161.12
-3
+<sup>2</sup> En cas d’urgence ou si un objet ne nécessite pas un large débat, elle peut valablement se prononcer par voie électronique.
 
-On vote à main levée, sauf décision de vote à bulletin secret prise à la
-majorité des votants.
-4
+###### Art. 6
 
-Lorsqu’un membre est personnellement concerné par une décision, il ne
-prend pas part au vote
-Art. 8 1Les membres du Conseil de la magistrature et leurs suppléants sont
-désignés lors de la dernière réunion ordinaire de la Conférence judiciaire qui
-précède le début de la législature.
-2
+<sup>1</sup> Les décisions se prennent à la majorité des votes exprimés.
 
-Une élection complémentaire est organisée en cas de démission au cours de
-la législature ou en cas de mobilité entraînant un changement d'entité
-judiciaire.
-Art. 9 1La représentation judiciaire au Conseil de la magistrature est issue
-des entités judiciaires suivantes:
-a) Ministère public (un membre)
-b) Tribunal d'instance (deux membres)
-c) Tribunal cantonal (un membre)
-2
+<sup>2</sup> Chaque membre a une voix. En cas d'égalité de voix, le vote de la présidente ou du président de la Conférence judiciaire est prépondérant.
 
-La règle est la même pour les suppléants.
+<sup>3</sup> On vote et on élit à main levée, sauf si la majorité des membres présents souhaite se prononcer à bulletin secret.
 
-Art. 10 1Chacune des entités mentionnées à l’article 9 présente son ou ses
-candidats à l’élection, au plus tard à l’ouverture de la Conférence.
-Art. 11 1Si le nombre de candidats est égal à celui des représentants
-attribués à une entité, l’élection est tacite.
-2
+<sup>4</sup> Il n’y a pas de vote par procuration.
 
-S’il y a plus de candidats que de sièges attribués à une entité, l’élection à ce
-ou ces sièges a lieu à bulletin secret et à la majorité simple des suffrages
-exprimés. En cas d'égalité, le sort décide.
-Art. 12 La Conférence judiciaire peut créer des commissions de travail, selon
-les modalités (durée, composition, objectifs) qu’elle arrête.
-Art. 13
+<sup>5</sup> En cas de conflit d’intérêts, le membre concerné par une décision peut s’exprimer sur l’éventuel conflit mais ne participe ni aux délibérations ni au vote.
 
-1
+###### Art. 7
 
-Les assemblées de la Conférence judiciaire ne sont pas publiques.
+<sup>1</sup> La Conférence judiciaire délibère de toute question intéressant l’ensemble des autorités judiciaires.
 
-2
+<sup>2</sup> Dans les hypothèses mentionnées à l’article 8, l’issue des délibérations de la Conférence judiciaire ou les recommandations que celle-ci pourrait émettre sont contraignantes pour la CAAJ. Dans les autres cas, elles n’ont qu’une valeur indicative.
 
-Elles font l’objet de procès-verbaux, remis à l’ensemble des membres mais
-non accessibles au public.
-Art. 14 1Le présent règlement abroge le règlement provisoire du bureau de la
-Conférence judiciaire, adopté le 5 février 2008.
-2
+###### Art. 8
 
-Il entre en vigueur au 1er janvier 2011.
+La Conférence judiciaire doit être obligatoirement consultée, et les résultats de ses délibérations ou ses recommandations sont contraignants pour la CAAJ, sur :
 
-3
+- a) les projets de modifications législatives qui touchent à l’organisation ou au fonctionnement du pouvoir judiciaire (p. ex. OJN, LMSA) ;
+- b) des questions intéressant l’ensemble des autorités judiciaires et qui doivent être concrétisées dans un acte, tel qu’un règlement ou une directive.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 9
 
-2
+<sup>1</sup> Tout membre de la Conférence judiciaire peut faire, dans le cadre de l’article 4, alinéa 2, une proposition écrite à la CAAJ tendant à ce que celle-ci étudie une question intéressant l’ensemble des autorités judiciaires et présente un rapport à ce sujet à la Conférence judiciaire.
+
+<sup>2</sup> Cette proposition est portée à l’ordre du jour et soumise au vote de la Conférence judiciaire.
+
+<sup>3</sup> Si la proposition est acceptée, la CAAJ doit y donner suite dans un délai d’une année.
+
+###### Art. 10
+
+<sup>1</sup> La Conférence judiciaire désigne ses représentant-e-s, y compris leurs suppléant-e-s, au Conseil de la magistrature.
+
+<sup>2</sup> Ceux-ci sont désignés lors de la dernière réunion ordinaire de la Conférence judiciaire qui précède le début de la législature ou en cas de mobilité entraînant un transfert entre instances judiciaires ou autre vacance, à la Conférence judiciaire précédant ou suivant immédiatement le changement.
+
+###### Art. 11
+
+<sup>1</sup> La représentation judiciaire au Conseil de la magistrature est issue des trois entités judiciaires suivantes : Ministère public (un membre), Tribunal d’instance (deux membres), Tribunal cantonal (un membre). La règle est la même pour les suppléant-e-s.
+
+<sup>2</sup> Chacune de ces trois entités présente son ou ses candidat-e-s à l’élection, au plus tard à l’ouverture de la Conférence judiciaire.
+
+<sup>3</sup> Si le nombre de candidat-e-s est égal à celui des représentant-e-s attribué-e-s à une entité, l’élection est tacite.
+
+<sup>4</sup> S’il y a plus de candidat-e-s que de sièges attribués à une entité, l’élection à ce ou ces sièges a lieu à bulletin secret à la majorité simple des suffrages exprimés.
+
+<sup>5</sup> En cas d’égalité, le sort décide.
+
+###### Art. 12
+
+La Conférence judiciaire peut créer des commissions de travail ad hoc ou permanentes en fonction des besoins, selon des modalités (durée, composition, objectifs) qu’elle arrête.
+
+###### Art. 13
+
+<sup>1</sup> Les assemblées de la Conférence judiciaire ne sont pas publiques.
+
+<sup>2</sup> Elles font l’objet de procès-verbaux, remis à l’ensemble des membres mais non accessibles au public.
+
+###### Art. 14
+
+<sup>1</sup> Le présent règlement abroge le règlement du 11 novembre 2010[^2].
+
+<sup>2</sup> Il entre en vigueur au 1<sup>er</sup> octobre 2018.
+
+<sup>3</sup> Il sera publié dans la Feuille officielle et dans le Recueil systématique de la législation neuchâteloise.
+
+[^1]: FO 2018 No 37
+[^2]: FO 2011 N° 1
