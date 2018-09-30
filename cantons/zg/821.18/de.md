@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.18"
 title: "Verordnung zum Register über die Gesundheitsfachpersonen NAREG"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/119343/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/119346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21630"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Register über die Gesundheitsfachpersonen NAREG
 (NAREG­VO)
-Vom 22. Oktober 2015 (Stand 1. Januar 2017)
+Vom 22. Oktober 2015 (Stand 1. Oktober 2018)
 
 Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheits­
 direktorinnen und ­direktoren (GDK),
@@ -232,6 +232,33 @@ Enddatum und Anzahl bewilligter Tage (Bst. i.) sowie die E­Mail­Adresse
 4
 
 821.18
+Art. 11bis * Zugang über eine Standardschnittstelle
+1
+Das SRK ermöglicht folgenden Nutzerinnen und Nutzern den Zugang zu
+den öffentlich zugänglichen Daten über eine Standardschnittstelle:
+a.
+den Datenlieferantinnen und ­lieferanten gemäss Art. 5­8
+b.
+den öffentlichen und privaten Stellen, die mit der Durchführung von
+gesetzlichen Aufgaben betraut sind oder eine Aufgabe im öffentlichen
+Interesse erfüllen, die dem Zweck des NAREG entspricht.
+2
+Die Datenlieferantinnen und ­lieferanten erhalten über die Standardschnitt­
+stelle nur zu denjenigen Daten Zugang, die die im NAREG erfassten Ge­
+sundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfül­
+lung ihrer Aufgaben im Rahmen der IKV1) erforderlich sind.
+3
+Die öffentlichen und privaten Stellen erhalten über die Standardschnittstel­
+le nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesund­
+heitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung
+ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen An­
+trag hin und gegen Gebühr gewährt. Auf das Verfahren finden die bundes­
+rechtlichen Vorschriften über das Verwaltungsverfahren2) sinngemäss An­
+wendung.
+4
+Das SRK veröffentlicht im Internet eine Liste der Stellen nach Absatz 1
+Buchstabe b, die Zugang zu den öffentlich zugänglichen Daten über eine
+Standardschnittstelle erhalten.
 Art. 12
 Bekanntgabe der besonders schützenswerten Daten
 1
@@ -248,49 +275,69 @@ Bekanntgabe der AHV­Versichertennummer
 Die AHV­Versichertennummer steht nur dem SRK sowie den für die Er­
 teilung der Berufsausübungsbewilligungen zuständigen kantonalen Behör­
 den zur Verfügung.
+
+1)
+2)
+
+Art. 12ter IKV
+SR 172.021
+
+5
+
+821.18
 Art. 14
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit der Revision der IKV in Kraft.
 
-5
+6
 
 821.18
 
 Änderungstabelle ­ Nach Beschluss
 Beschluss
 22.10.2015
-
-6
+28.06.2018
 
 Inkrafttreten
 01.01.2017
+01.10.2018
 
 Element
 Erlass
+Art. 11bis
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 2017/026
+GS 2018/032
+
+7
 
 821.18
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Art. 11bis
+
+8
 
 Beschluss
 22.10.2015
+28.06.2018
 
 Inkrafttreten
 01.01.2017
+01.10.2018
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 2017/026
-
-7
+GS 2018/032
