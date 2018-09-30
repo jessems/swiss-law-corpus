@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.51"
 title: "Gesetz über die jüdischen Gemeinden"
 lang: "de"
-version: "1997-09-01"
-source: "https://www.lexfind.ch/tolv/118700/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/118703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21528"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die jüdischen Gemeinden
-vom 28.01.1997 (Stand 01.09.1997)
+vom 28.01.1997 (Stand 01.10.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 126 Absatz 1 der Kantonsverfassung 1) (KV),
@@ -98,44 +98,91 @@ deren Statut.
 Der Austritt ist jederzeit durch schriftliche Erklärung möglich.
 
 Art. 6
-Meldewesen
+Datenzugang *
 1
-Die Einwohnergemeinden und gemischten Gemeinden melden der zuständigen jüdischen Gemeinde die zugezogenen Personen jüdischen Glaubens.
+Die jüdischen Gemeinden erhalten aus den Einwohnerregistern der Wohnsitzgemeinden im Abruf- oder Meldeverfahren die Angaben, die sie zur Erfassung
+ihrer Mitglieder, zur Führung ihrer Stimmregister oder zur Erfüllung ihrer Aufgaben benötigen. *
+1a
+
+Der Datenzugang nach Absatz 1 umfasst soweit erforderlich auch besonders
+schützenswerte Personendaten. *
 2
 
-Die jüdischen Gemeinden leisten ihnen dafür eine Gebühr, die der Regierungsrat festlegt.
+…*
+
 Art. 7
 Jugendunterricht
 1
 Die jüdischen Gemeinden können für den religiösen Jugendunterricht im Rahmen der Volksschulgesetzgebung Schulräumlichkeiten benützen.
-Art. 8
-Geistliche Betreuung in öffentlichen Anstalten
-1
-Geistliche Amtsträgerinnen und Amtsträger der jüdischen Gemeinden werden
-zur Seelsorge und zu Gottesdiensten in Strafanstalten, Untersuchungsgefängnissen, psychiatrischen Kliniken und Spitälern sowie in andern Anstalten des
-Kantons, der Einwohnergemeinden und der gemischten Gemeinden zugelassen.
+2
+
+Sie erhalten von den Schulleitungen die Klassenlisten sowie weitere für die
+Organisation des religiösen Jugendunterrichts nötige Angaben unentgeltlich. *
+3
+
+Der Datenzugang nach Absatz 2 umfasst soweit erforderlich auch besonders
+schützenwerte Personendaten. *
 
 3
 
 410.51
 
+Art. 8
+Geistliche Betreuung in Institutionen *
+1
+Die jüdischen Geistlichen werden im Kanton Bern zur Seelsorge und zu
+Gottesdiensten in Institutionen des Justizvollzugs sowie in Institutionen, die
+dem Gesundheitsgesetz vom 2. Dezember 1984 (GesG) 1), dem Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG)2) oder dem Gesetz vom 11. Juni 2001
+über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 3) unterstellt sind, zugelassen. *
+2
+
+Sie erhalten von diesen Institutionen für ihre Seelsorge im Einzelfall auf Anfrage Namen und Adressen der Personen jüdischen Glaubens, die sich dort aufhalten, mitgeteilt. *
+3
+
+Eine betroffene Person kann die Bekanntgabe ohne Angabe von Gründen untersagen. *
 Art. 9
 Gehälter der Geistlichen
 1
-Der Regierungsrat kann durch Verordnung festlegen, dass der Kanton die
-Gehälter der jüdischen Geistlichen ganz oder teilweise übernimmt.
+Der Kanton finanziert höchstens das Gehalt einer Vollzeitstelle für einen jüdischen Geistlichen. *
+2
+
+Der Regierungsrat regelt das Nähere durch Verordnung. *
+
 Art. 10
 Friedhof
 1
 Die jüdischen Gemeinden dürfen ihre Verstorbenen auf einem eigenen Friedhof beerdigen.
 Art. 11
-Haftung und Datenschutz
+Haftung, Rechtspflege und Datenschutz *
 1
 Die jüdischen Gemeinden haften nach den Regeln des privaten Rechts, welches als kantonales öffentliches Recht Anwendung findet.
+1a
+
+Über streitige Ansprüche gegen eine jüdische Gemeinde auf Schadenersatz
+oder Genugtuung erlässt das zuständige Organ der jüdischen Gemeinde eine
+Verfügung. *
 2
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter am Sitz der jüdischen Gemeinde beurteilt auf Klage hin öffentlichrechtliche Ansprüche gegen
-die Gemeinde.
+Die Regierungsstatthalterin oder der Regierungsstatthalter am Sitz der jüdischen Gemeinde beurteilt Beschwerden gegen Verfügungen gemäss Absatz
+1a oder gegen Verfügungen gestützt auf öffentliches Recht des zuständigen
+Organs der jüdischen Gemeinde. *
+
+1)
+2)
+3)
+
+BSG 811.01
+BSG 812.11
+BSG 860.1
+
+410.51
+
+4
+
+2a
+
+Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
+(VRPG)1). *
 3
 
 Der Datenschutz richtet sich nach den Bestimmungen für gemeinderechtliche
@@ -143,7 +190,7 @@ Körperschaften.
 Art. 12
 Änderung eines Erlasses
 1
-Das Gesetz vom 29. Oktober 1944 über die direkten Staats- und Gemeindesteuern1) wird wie folgt geändert:
+Das Gesetz vom 29. Oktober 1944 über die direkten Staats- und Gemeindesteuern2) wird wie folgt geändert:
 Art. 13
 Inkrafttreten
 1
@@ -151,17 +198,9 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 28. Januar 1997
 
-1)
-
 Im Namen des Grossen Rates
 Der Präsident: Kaufmann
 Der Staatsschreiber: Nuspliger
-
-Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11
-
-410.51
-
-4
 
 Inkraftsetzung:
 1.Das Gesetz tritt am 1. September 1997 in Kraft.
@@ -172,6 +211,12 @@ a bei der Veranlagung natürlicher Personen in der Veranlagungsperiode
 b bei der Veranlagung juristischer Personen in der Veranlagungsperiode, in die
 der 1. Januar 1999 fällt.
 
+1)
+2)
+
+BSG 155.21
+Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11
+
 5
 
 410.51
@@ -179,18 +224,98 @@ der 1. Januar 1999 fällt.
 Änderungstabelle - nach Beschluss
 Beschluss
 28.01.1997
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 Inkrafttreten
 01.09.1997
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Element
 Erlass
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 1a
+Art. 6 Abs. 2
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 11
+Art. 11 Abs. 1a
+Art. 11 Abs. 2
+Art. 11 Abs. 2a
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 97-67
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 
 410.51
 
@@ -199,15 +324,95 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 1a
+Art. 6 Abs. 2
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 11
+Art. 11 Abs. 1a
+Art. 11 Abs. 2
+Art. 11 Abs. 2a
 
 Beschluss
 28.01.1997
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
 Inkrafttreten
 01.09.1997
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 97-67
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
