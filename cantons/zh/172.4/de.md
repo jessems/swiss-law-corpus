@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.4"
 title: "Verordnung zum Bundesgesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/172.4-072.html"
+version: "2018-10-01"
+source: "https://zh.odat.ch/cc/172.4-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23804"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,67 +16,87 @@ Verordnung zum Bundesgesetz über die wirtschaftliche Landesversorgung (WLV)
 
 Der Regierungsrat,
 
-gestützt auf Art. 54 Abs. 1 des Bundesgesetzes vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung[^3] und Art. 17 Abs. 2 der Verordnung vom 6. Juli 1983 über die Organisation der wirtschaftlichen Landesversorgung[^4],
+gestützt auf Art. 59 Abs. 1 des Bundesgesetzes vom 17. Juni 2016 über die wirtschaftliche Landesversorgung[^3] und Art. 9 Abs. 1 der Verordnung vom 10. Mai 2017 über die wirtschaftliche Landesversorgung[^4][^5]
 
 beschliesst:
 
-###### § 1 Organe
+###### § 1[^5] Organe
 
 <sup>1</sup> Organe der wirtschaftlichen Landesversorgung sind
 
 - a. der Regierungsrat,
 - b. die Volkswirtschaftsdirektion,
-- c. die Kantonale Zentralstelle für wirtschaftliche Landesversorgung (KZWL),
+- c. die oder der Kantonale Delegierte für wirtschaftliche Landesversorgung (KDWL),
 - d. die Gemeindestellen für wirtschaftliche Landesversorgung (GWL).
 
-<sup>2</sup> Die Organe sorgen dafür, dass ihre Einsatzbereitschaft unter Berücksichtigung der Art, der Schwere und des Umfangs der Bedrohung jederzeit sichergestellt ist.
+<sup>2</sup> Die Organe sorgen dafür, dass ihre Einsatzbereitschaft unter Berücksichtigung von Art, Schwere und Umfang von Mangellagen jederzeit sichergestellt ist.
 
 ###### § 2 Regierungsrat
 
 <sup>1</sup> Der Regierungsrat beaufsichtigt den kantonalen Vollzug der Bundesgesetzgebung über die wirtschaftliche Landesversorgung.
 
-<sup>2</sup> Bei Bedarf stellt er der KZWL auf Antrag der Volkswirtschaftsdirektion Personal, Räumlichkeiten, Material und weitere Mittel zur Verfügung.
+<sup>2</sup> Bei Bedarf stellt er der oder dem KDWL auf Antrag der Volkswirtschaftsdirektion Personal, Räumlichkeiten, Material und weitere Mittel zur Verfügung.[^5]
 
-###### § 3 Volkswirtschaftsdirektion
+###### § 3[^5] Volkswirtschaftsdirektion
 
-<sup>1</sup> Die Volkswirtschaftsdirektion bezeichnet die Leiterin oder den Leiter sowie in Absprache mit den Direktionen die Mitarbeiterinnen und Mitarbeiter der KZWL.
+Die Volkswirtschaftsdirektion bezeichnet die oder den KDWL und erlässt das Pflichtenheft.
 
-<sup>2</sup> Sie erlässt das Pflichtenheft für die KZWL.
+###### § 4[^5] KDWL
 
-###### § 4 KZWL
+<sup>1</sup> Die oder der KDWL
 
-<sup>1</sup> Die KZWL vollzieht die Gesetzgebung über die wirtschaftliche Landesversorgung auf kantonaler Stufe, soweit das Bundesrecht und diese Verordnung nichts anderes vorsehen.
+- a. leitet im Auftrag und nach Weisung des Bundes den Vollzug der wirtschaftlichen Landesversorgung auf kantonaler Stufe,
+- b. stellt die Verbindung zur Kantonalen Führungsorganisation (KFO) sicher,
+- c. informiert die Bevölkerung,
+- d. beaufsichtigt die GWL.
 
-<sup>2</sup> Sie erfüllt insbesondere folgende Aufgaben:
+<sup>2</sup> Sie oder er bezeichnet die Leiterinnen und Leiter
 
-- a. Planung, Vorbereitung und Durchführung von Aufgaben und Massnahmen der wirtschaftlichen Landesversorgung,
-- b. Koordination der Tätigkeiten der staatlichen Vollzugsorgane,
-- c. Ausbildung und Einsatz der Mitarbeiterinnen und Mitarbeiter,
-- d. Beratung der und Aufsicht über die GWL,
-- e. weitere Aufgaben gemäss Pflichtenheft.
+- a. der Fachbereiche Energie, Betriebe, Ernährung, Heilmittel, Logistik sowie Informations- und Kommunikationstechnologie (IKT),
+- b. der Stabsfunktionen Rechtsdienst, Information Bevölkerung und Geschäftsstelle.
 
-###### § 5 GWL
+<sup>3</sup> Sie oder er sorgt dabei für eine angemessene Vertretung der Wirtschaft.
 
-<sup>1</sup> Die Gemeinden bezeichnen die GWL und legen nach den Weisungen der KZWL deren Pflichtenhefte fest.
+###### § 4a[^6] Fachbereiche
 
-<sup>2</sup> Die GWL trifft nach den Vorgaben ihres Pflichtenhefts Vorbereitungsmassnahmen zur Sicherung der Versorgung der Gemeinde mit lebenswichtigen Gütern und Dienstleistungen. Sie arbeitet insbesondere ein Verteilkonzept aus, das unter anderem folgende Gegenstände regelt:
+<sup>1</sup> Die Fachbereiche sind im Auftrag und nach Weisung der oder des KDWL tätig. Sie
 
-- a. Erfassung und Nachführung aller Einwohnerinnen und Einwohner unter Angabe ihrer Bezugsberechtigung,
-- b. Vorbereitung der kommunalen Information im Bewirtschaftungsfall,
-- c. Schaffung einer geeigneten Vollzugsstruktur in personeller, organisatorischer und sachlicher Hinsicht,
-- d. Abgabe der Bezugsausweise,
-- e. Rücknahme von eingelösten Bezugsausweisen,
-- f. Behandlung von Kollektivhaushalten, Grosshändlern und Grossbezügern (namentlich Heime, Spitäler, Gefängnisse, Gastwirtschaften usw.).
+- a. nehmen die periodische Lagebeurteilung und Risikoanalyse vor,
+- b. erstellen Massnahmenpläne in ihren Bereichen und passen diese an,
+- c. vollziehen Vorschriften und Massnahmen,
+- d. bringen Fachwissen und Erfahrung aus der Wirtschaft oder der Verwaltung ein und vermitteln diese,
+- e. vernetzen sich mit den entsprechenden Organisationen der Wirtschaft und der Verwaltung.
 
-<sup>3</sup> Die GWL vollzieht die von der KZWL angeordneten Massnahmen.
+<sup>2</sup> Sie arbeiten mit den Geschäftsstellen des Bundes zusammen.
 
-###### § 6 Kosten
+###### § 4b[^6] Stabsfunktionen
 
-<sup>1</sup> Der Kanton trägt die Kosten der KZWL und der Ausbildung der Mitarbeiterinnen und Mitarbeiter der GWL.
+<sup>1</sup> Die Stabsfunktionen Rechtsdienst, Information Bevölkerung und Geschäftsstelle sind im Auftrag und nach Weisung der oder des KDWL tätig.
 
-<sup>2</sup> Die Gemeinden tragen die übrigen Kosten der GWL.
+<sup>2</sup> Die Geschäftsstelle ist insbesondere zuständig für
+
+- a. die Planung, Vorbereitung und Durchführung von Aufgaben und Massnahmen der wirtschaftlichen Landesversorgung,
+- b. die Koordination der Tätigkeiten der Fachbereiche und mit der KFO,
+- c. die Ausbildung, Information und Beratung der GWL.
+
+###### § 5[^5] GWL
+
+<sup>1</sup> Die Gemeinden bezeichnen die GWL und legen deren Pflichtenhefte nach Weisung der oder des KDWL fest.
+
+<sup>2</sup> Die GWL erarbeiten nach Weisung der Leiterinnen und Leiter der Fachbereiche Verteilkonzepte und vollziehen die von der oder dem KDWL angeordneten Massnahmen.
+
+###### § 6[^5] Kosten
+
+<sup>1</sup> Der Kanton trägt die Kosten für die oder den KDWL, die Fachbereiche und Stabsfunktionen sowie die Ausbildung der Mitarbeiterinnen und Mitarbeiter der GWL.
+
+<sup>2</sup> Leiterinnen und Leiter der Fachbereiche und der Stabsfunktionen, die nicht beim Kanton angestellt sind, werden nach § 55 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^7] entschädigt.
+
+<sup>3</sup> Die Gemeinden tragen die übrigen Kosten der GWL.
 
 [^1]: OS 66, 107; Begründung siehe ABl 2010, 2895.
 [^2]: Inkrafttreten: 1. März 2011.
 [^3]: SR 531.
 [^4]: SR 531.11.
+[^5]: Fassung gemäss RRB vom 11. Juli 2018 (OS 73, 351; ABl 2018-07-27). In Kraft seit 1. Oktober 2018.
+[^6]: Eingefügt durch RRB vom 11. Juli 2018 (OS 73, 351; ABl 2018-07-27). In Kraft seit 1. Oktober 2018.
+[^7]: LS 177.111.
