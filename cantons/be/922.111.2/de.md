@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.2"
 title: "Direktionsverordnung über die Jagdprüfung"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/100372/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/100378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19582"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Jagdprüfung (JDV)
-vom 18.05.2004 (Stand 01.05.2017)
+vom 18.05.2004 (Stand 01.10.2018)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 34 Absatz 3 des Gesetzes vom 25. März 2002 über Jagd
@@ -33,7 +33,7 @@ a
 sie in den letzten drei Kalenderjahren vor dem Prüfungsjahr im Kanton
 Bern mindestens 50 Hegestunden zugunsten von Wild und Natur geleistet
 haben,
-b * sie in den letzten drei Kalenderjahren vor dem Prüfungsjahr vier Ausbildungstage mit den Themen Jagdhundewesen, Hegeinstruktion, Schiesssicherheitskurs und Ansprechen von Wild besucht haben,
+b * sie in den letzten drei Kalenderjahren vor dem Prüfungsjahr fünf Ausbildungsmodule mit den Themen Jagdhundewesen, Hegeinstruktion, Wildbrethygiene, Schiesssicherheitskurs und Jagdpraxis besucht haben,
 c
 sie die Prüfungsgebühren bezahlt haben und
 d
@@ -63,7 +63,7 @@ Anmeldung
 Anmeldungen zur Prüfung oder zur Prüfungswiederholung sind bis zum 15.
 Januar des Prüfungsjahres dem Jagdinspektorat einzureichen zusammen mit
 der Bescheinigung einer nach Artikel 1 Absatz 2 anerkannten Institution über
-geleistete Hegestunden und besuchte Ausbildungstage.
+geleistete Hegestunden und besuchte Ausbildungsmodule. *
 2
 
 Das Jagdinspektorat prüft die eingegangenen Anmeldungen und lädt die zugelassenen Kandidatinnen und Kandidaten zur Prüfung ein.
@@ -440,6 +440,14 @@ In den Prüfungsjahren 2010 und 2011 werden sowohl der Ausbildungstag
 Im Prüfungsjahr 2010 können bei der Prüfung der Waffenhandhabung sowohl
 das Kugelgewehr «Mauser 98» als auch das Kugelgewehr «Strasser-Repetierer» eingesetzt werden.
 
+T2 Übergangsbestimmungen der Änderung vom 21. August 2018 *
+Art. T2-1 *
+1
+Kandidatinnen und Kandidaten, welche die Ausbildung für die Jagdprüfung
+vor dem 1. Oktober 2018 begonnen haben, werden auch ohne den Ausweis
+über den Besuch des Ausbildungsmoduls zum Thema Wildbrethygiene gemäss
+Artikel 1 Absatz 1 Buchstabe b zur Prüfung zugelassen.
+
 Bern, 18. Mai 2004
 
 Die Volkswirtschaftsdirektorin: Zölch
@@ -469,6 +477,10 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 
 Inkrafttreten
 01.08.2004
@@ -490,6 +502,10 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Element
 Erlass
@@ -511,6 +527,10 @@ Art. 16 Abs. 3
 Titel A1
 Titel A2
 Titel A3
+Art. 1 Abs. 1, b
+Art. 2 Abs. 1
+Titel T2
+Art. T2-1
 
 Änderung
 Erstfassung
@@ -532,10 +552,17 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 04-040
--
+18-057
+18-057
+18-057
+18-057
 
 11
 
@@ -545,6 +572,8 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 1 Abs. 1, b
+Art. 1 Abs. 1, b
+Art. 2 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 9 Abs. 1, b, 1.
@@ -562,10 +591,14 @@ Art. 16 Abs. 3
 Titel A1
 Titel A2
 Titel A3
+Titel T2
+Art. T2-1
 
 Beschluss
 18.05.2004
 28.12.2009
+21.08.2018
+21.08.2018
 25.10.2006
 25.10.2006
 08.06.2016
@@ -583,10 +616,14 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+21.08.2018
+21.08.2018
 
 Inkrafttreten
 01.08.2004
 01.03.2010
+01.10.2018
+01.10.2018
 01.02.2007
 01.02.2007
 01.05.2017
@@ -604,6 +641,8 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.10.2018
+01.10.2018
 
 Änderung
 Erstfassung
@@ -611,21 +650,28 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 04-040
--
+18-057
+18-057
+18-057
+18-057
