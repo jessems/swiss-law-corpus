@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/65409/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/65419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 (Planungs- und Baugesetz, PBG)
 vom 21. Mai 20141
 
-Der L a n dra t v o n Ni d w a ld e n,
+Der L a n dr a t v o n Ni d w a ld e n,
 gestützt auf Art. 21, 22, 60 der Kantonsverfassung, in Ausführung des
 Bundesgesetzes vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)2,
 bes c h l ies s t:
@@ -46,7 +46,7 @@ vom 22. September 2005 über die Harmonisierung der Baubegriffe
 1. massgebendes Terrain (Ziff. 1.1);
 2. Gebäude (Ziff. 2.1);
 
-Stand: 1. Juni 2018
+Stand: 1. Juni 2019
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -56,35 +56,23 @@ Kraft (vgl. NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-
-Kleinbauten (Ziff. 2.2);
-unterirdische Bauten (Ziff. 2.4);
-Unterniveaubauten (Ziff. 2.5);
-Fassadenflucht (Ziff. 3.1);
-projizierte Fassadenlinie (Ziff. 3.3);
-Gebäudelänge (Ziff. 4.1);
-Gebäudebreite (Ziff. 4.2);
-Gesamthöhe (Ziff. 5.1);
-lichte Höhe (Ziff. 5.4);
-Grenzabstand (Ziff. 7.1);
-Gebäudeabstand (Ziff. 7.2);
-Baulinien (Ziff. 7.3);
-anrechenbare Grundstücksfläche (Ziff. 8.1);
-Überbauungsziffer einschliesslich anrechenbare Gebäudefläche
+3. Kleinbauten (Ziff. 2.2);
+4. unterirdische Bauten (Ziff. 2.4);
+5. Unterniveaubauten (Ziff. 2.5);
+6. Fassadenflucht (Ziff. 3.1);
+7. projizierte Fassadenlinie (Ziff. 3.3);
+7a.56 vorspringende Gebäudeteile (Ziff. 3.4);
+8. Gebäudelänge (Ziff. 4.1);
+9. Gebäudebreite (Ziff. 4.2);
+10. Gesamthöhe (Ziff. 5.1);
+10a.56 Fassadenhöhe (Ziff. 5.2);
+11. lichte Höhe (Ziff. 5.4);
+12. Grenzabstand (Ziff. 7.1);
+13. Gebäudeabstand (Ziff. 7.2);
+14. Baulinien (Ziff. 7.3);
+14a.56 Baubereich (Ziff. 7.4);
+15. anrechenbare Grundstücksfläche (Ziff. 8.1);
+16. Überbauungsziffer einschliesslich anrechenbare Gebäudefläche
 (Ziff. 8.4);
 17. Grünflächenziffer (Ziff. 8.5).
 Art. 3
@@ -103,8 +91,31 @@ b) 30 m2 überdachte Fläche.
 
 1.
 
-2 Unterniveaubauten dürfen nicht mehr als 1 m über das massgebende
-beziehungsweise das tiefer gelegte Terrain hinausragen.
+2 Unterniveaubauten dürfen nicht mehr als 1.5 m über das massgebende beziehungsweise das tiefer gelegte Terrain hinausragen; zusätzlich darf eine sichtdurchlässige Absturzsicherung angebracht werden.56
+3 Bei unterirdischen Bauten und Unterniveaubauten dürfen sichtbare
+Hauseingänge und Garageneinfahrten bis 4 m unter das massgebende
+Terrain ragen, dies auf einer Breite von höchstens 6 m. Diese Abgrabungen sind bei der Berechnung gemäss Art. 102 Abs. 3 anzurechnen.56
+4
+
+1.
+2
+
+Als vorspringender Gebäudeteil gilt ein Gebäudeteil, der:
+höchstens 1.3 m über die Fassadenflucht hinausragt;
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+2.
+3.
+
+611.1
+
+höchstens eine Ausdehnung von 40 Prozent des zugehörigen Fassadenabschnitts aufweist; und
+nicht in den minimalen Grenzabstand von 3 m gemäss Art. 110
+Abs. 2 beziehungsweise in die speziellen Grenzabstände gemäss
+Art. 111 hineinragt.56
 
 Art. 4
 
@@ -113,27 +124,19 @@ Normen anerkannter Fachverbände
 1 Die Normen anerkannter gesamtschweizerischer Fachverbände gelten als Richtlinien.
 2 Der Regierungsrat kann die Normen in einer Verordnung als verbindlich erklären.
 
-2
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 5
-
-611.1
 
 Allgemeine Zuständigkeiten
 
 1 Der Kanton ist insbesondere zuständig für die kantonale Planung und
 für die Koordination der Planungsmassnahmen unter den einzelnen Gemeinden sowie mit den angrenzenden Kantonen und mit dem Bund.
 2 Die Raumplanung und das öffentliche Baurecht auf kommunaler
-Ebene sind Sache der politischen Gemeinde. Sie sorgt dabei auch für
-den Vollzug der Baubewilligungen, insbesondere der damit verbundenen
-Massnahmen, Auflagen und Bedingungen.
-3 Die Gemeinden können in der Gemeindeordnung die Zuständigkeiten
-des Gemeinderates für die Erteilung der Baubewilligung und der Baukontrolle einer kommunalen oder interkommunalen Baukommission von mindestens drei Mitgliedern übertragen.
+Ebene sind im Rahmen der kantonalen Planungs- und Baugesetzgebung
+Sache der politischen Gemeinde. Sie sorgt dabei auch für den Vollzug
+der Baubewilligungen, insbesondere der damit verbundenen Massnahmen, Auflagen und Bedingungen.55
+3 Die Gemeinden können in einem Reglement die Zuständigkeiten des
+Gemeinderates für die Erteilung der Baubewilligung und der Baukontrolle
+einer kommunalen oder interkommunalen Baukommission von mindestens drei Mitgliedern übertragen.55
 
 Art. 6
 
@@ -142,6 +145,17 @@ Vorprüfung
 Pläne und Erlasse, die von einer kantonalen Instanz zu genehmigen sind,
 bedürfen vor der öffentlichen Auflage der Vorprüfung durch die Direktion;
 diese erstellt einen Vorprüfungsbericht.
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+3
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
 II.
 
 RAUMPLANUNG
@@ -174,21 +188,10 @@ Planungsgrundsätze
 die Planungsgrundsätze im Sinne des RPG2.
 2 Sie achten auf die natürlichen Gegebenheiten sowie auf die Bedürfnisse der Bevölkerung und der Wirtschaft.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-3
-
-611.1
 B.
-
-Planungs- und Baugesetz, PBG
-
-Richtplanung
-
 Art. 9
 
+Richtplanung
 Allgemeine Bestimmungen
 1. Inhalt, Grundlagen
 
@@ -210,6 +213,13 @@ die Aufgaben zu erfüllen.
 3 Als Grundlagen für die Richtplanung sind alle für den Stand und die
 anzustrebende räumliche Entwicklung wesentlichen Tatsachen zu ermitteln; Art. 6 RPG2 ist sinngemäss anwendbar.
 
+4
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 10
 
 2. Inkrafttreten, Änderung, Rechtsmittel
@@ -229,6 +239,8 @@ eine gesamthaft bessere Lösung möglich ist.
 2.
 3.
 
+611.1
+
 3 Verwaltungs- und Verwaltungsgerichtsbeschwerden gegen den Erlass
 und die Genehmigung von Richtplänen sind ausgeschlossen.
 
@@ -241,24 +253,17 @@ Kantonaler Richtplan
 Direktion und in allen betroffenen Gemeinden während 60 Tagen öffentlich auf.
 2 Während dieser Frist können bei der Direktion schriftlich und begründet Anregungen und Vorschläge eingereicht werden.
 
-4
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 12
 1
-
-611.1
 
 2. Zuständigkeit, Verbindlichkeit
 
 Der Landrat erlässt den kantonalen Richtplan.
 
-2 Der Regierungsrat kann für einzelne Teile des Richtplans geringfügige
+Der Regierungsrat kann für einzelne Teile des Richtplans geringfügige
 Änderungen vornehmen, sofern dadurch keine wesentlichen raumrelevanten Auswirkungen auf die Richtplanung zu erwarten sind.
+2
+
 3
 
 Der kantonale Richtplan ist für die Behörden aller Stufen verbindlich.
@@ -283,7 +288,16 @@ Art. 14
 1 Der Gemeinderat legt den Entwurf der kommunalen Richtpläne während 30 Tagen auf der Gemeindekanzlei öffentlich auf.
 2 Während dieser Frist können beim Gemeinderat schriftlich und begründet Anregungen und Vorschläge eingereicht werden.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+5
+
+611.1
 Art. 15
+
+Planungs- und Baugesetz, PBG
 
 3. Zuständigkeit, Genehmigung
 
@@ -303,43 +317,27 @@ Zonenplanung
 
 Art. 16
 
-Zonenplan, Bau- und Zonenreglement
+Zonenplan, Bau- und Zonenreglement56
 
-1 Die Gemeinden haben einen Zonenplan sowie ein Bau- und Zonenreglement zu erlassen.
-2
-
-1.
-2.
-
-Das Bau- und Zonenreglement hat Vorschriften zu enthalten über:
-die zulässige Nutzung nach dieser Gesetzgebung;
-die Umgebungsgestaltung, insbesondere über Terraingestaltung,
+1 Die Gemeinden haben einen Zonenplan sowie ein Bau- und Zonenreglement zu erlassen. Das Bau- und Zonenreglement darf nur Regelungen enthalten, zu deren Erlass die Gemeinden in der kantonalen Planungs- und Baugesetzgebung ermächtigt werden.
+2 Das Bau- und Zonenreglement hat nach Bedarf Vorschriften zu enthalten über:
+1. die zulässige Nutzung nach dieser Gesetzgebung;
+2. die Umgebungsgestaltung, insbesondere über Terraingestaltung,
 Mauern und Bepflanzung;
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-5
-
-611.1
-3.
-4.
-
-5.
-6.
-
-Planungs- und Baugesetz, PBG
-
-den Schutz des Ortsbildes sowie die Erhaltung und Pflege der Bausubstanz ortsbildgerechter Gebäude;
-den Schutz des Landschaftsbildes, die Erhaltung und den Schutz
+3. den Schutz des Ortsbildes sowie die Erhaltung und Pflege der Bausubstanz ortsbildgerechter Gebäude;
+4. den Schutz des Landschaftsbildes, die Erhaltung und den Schutz
 von Naturobjekten sowie den Schutz von Lebensräumen für Tiere
 und Pflanzen;
-die Dachgestaltung, insbesondere Form, Neigung, Ausrichtung oder
-Materialisierung; und
-die Zuordnung zu Lärmempfindlichkeitsstufen nach der Umweltschutzgesetzgebung4.
+5. die Zuordnung zu Lärmempfindlichkeitsstufen nach der Umweltschutzgesetzgebung4.
 
-3 Die Schutzgebiete und die Pufferzonen sind in den kommunalen Zonenplänen als Information zu bezeichnen.
+Es kann Bestimmungen enthalten über:
+die Dachgestaltung, insbesondere Form, Neigung, Ausrichtung und
+Materialisierung;
+2. die Gestaltung der Bauten hinsichtlich Materialisierung und Farbe;
+3. das Verfahren zur Standortwahl bei der Bewilligung von Mobilfunkantennen.
+3
+
+1.
 
 Art. 17
 
@@ -347,9 +345,24 @@ Verfahren
 1. Auflage
 
 1 Der Gemeinderat legt während 30 Tagen auf der Gemeindekanzlei öffentlich auf:
-1. den Zonenplan;
-2. das Bau- und Zonenreglement; und
-3. den Vorprüfungsbericht.
+
+6
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+1.
+2.
+3.
+
+611.1
+
+den Zonenplan;
+das Bau- und Zonenreglement; und
+den Vorprüfungsbericht.
+
 2 Die Auflage ist unter Hinweis auf die Möglichkeit zur Einwendung zu
 veröffentlichen.
 3 Auf die Auflage und die öffentliche Bekanntmachung kann verzichtet
@@ -366,17 +379,7 @@ Art. 18
 Vom Tag der öffentlichen Auflage der Änderungen des Zonenplans sowie
 des Bau- und Zonenreglements an dürfen Bauten und Anlagen nur noch
 bewilligt werden, wenn sie sowohl den aufgelegten als auch den geltenden Zonenplänen sowie den Bau- und Nutzungsvorschriften entsprechen.
-
-6
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 19
-
-611.1
 
 3. Einwendungen
 
@@ -388,11 +391,27 @@ einer anderen oder erweiterten Nutzung zur Folge, ist das Auflageverfahren zu wi
 
 Art. 20
 
-4. Abänderungsanträge
+4. Veröffentlichung, Abänderungsanträge55
 
-1 Die Stimmberechtigten können bis spätestens zehn Tage vor der Gemeindeversammlung schriftlich und begründet beim Gemeinderat Abänderungsanträge im Sinne des Gemeindegesetzes 5 einreichen.
-2 Abänderungsanträge sind nur zulässig, wenn sie sich auf Bestimmungen oder Grundstücke beziehen, die bereits durch das öffentliche Auflageverfahren betroffen waren.
-3 Die Gemeinde orientiert die betroffenen Grundeigentümerinnen und
+1 Der Gemeinderat hat die Einberufung einer Gemeindeversammlung,
+an der die Zonenplanung behandelt wird, und den Hinweis auf die dazugehörige Aktenauflage im Amtsblatt zu veröffentlichen. Die Geschäfte zur
+Zonenplanung können getrennt von der ordentlichen Geschäftsordnung
+veröffentlicht werden.
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+7
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
+2 Die Stimmberechtigten können binnen zehn Tagen nach erfolgter Veröffentlichung beim Gemeinderat schriftlich und begründet Abänderungsanträge im Sinne des Gemeindegesetzes5 einreichen. Die Abänderungsanträge können binnen 20 Tagen eingereicht werden, wenn die Zonenplanung getrennt von der ordentlichen Geschäftsordnung veröffentlicht
+wurde.
+3 Abänderungsanträge sind nur zulässig, wenn sie sich auf Bestimmungen oder Grundstücke beziehen, die bereits durch das öffentliche Auflageverfahren betroffen waren.
+4 Die Gemeinde orientiert die betroffenen Grundeigentümerinnen und
 Grundeigentümer sowie die Direktion über den Eingang von Abänderungsanträgen.
 
 Art. 21
@@ -407,22 +426,10 @@ Art. 21
 2 Wesentliche Differenzen zum Vorprüfungsbericht der Direktion sind
 bekanntzugeben und zu begründen.
 3 Nicht stimmberechtigte Personen, die Einwendungen erhoben haben
-oder deren Grundeigentum durch Einwendungen oder Abänderungsanträge direkt betroffen ist, sind berechtigt, sich an der Gemeindeversamm-
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-7
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
-lung persönlich zur Einwendung beziehungsweise zum Abänderungsantrag zu äussern; die Vertretung durch eine bevollmächtigte Person ist
+oder deren Grundeigentum durch Einwendungen oder Abänderungsanträge direkt betroffen ist, sind berechtigt, sich an der Gemeindeversammlung persönlich zur Einwendung beziehungsweise zum Abänderungsantrag zu äussern; die Vertretung durch eine bevollmächtigte Person ist
 nicht zulässig.
 4 Vor einer allfälligen Urnenabstimmung findet die Bereinigung an der
-Gemeindeversammlung statt.
+Gemeindeversammlung statt. An der Urnenabstimmung wird über die bereinigte Gesamtvorlage einschliesslich sämtlicher Einwendungsentscheide abgestimmt.55
 
 Art. 22
 
@@ -430,6 +437,16 @@ Art. 22
 
 1 Der Gemeinderat eröffnet den einwendenden Personen den Entscheid
 über ihre Einwendungen und den betroffenen Grundeigentümerinnen oder Grundeigentümern die beschlossenen Änderungen.
+
+8
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
 2 Betreffen beschlossene Änderungen grössere Gebiete, kann die Mitteilung an die betroffenen Grundeigentümerinnen oder Grundeigentümer
 durch Veröffentlichung des Dispositivs im Amtsblatt unter Hinweis auf das
 Rechtsmittel erfolgen. Die Zustellung gilt am Tag der Veröffentlichung als
@@ -461,16 +478,6 @@ Art. 25
 1 Der Gemeinderat hat Anträge auf Änderung des Zonenplans oder des
 Bau- und Zonenreglements in der Regel binnen dreier Jahre seit deren
 Einreichung der Gemeindeversammlung vorzulegen.
-
-8
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 2 Bei Änderungen, die nicht im Rahmen einer Gesamtrevision oder ordentlichen Teilrevision erfolgen, können die amtlichen Kosten des Kantons und der Gemeinden ganz oder teilweise der Gesuchstellerin oder
 dem Gesuchsteller auferlegt werden.
 
@@ -478,15 +485,29 @@ Art. 26
 
 Überbauungsvereinbarung
 
-Der Gemeinderat ist verpflichtet, vor der Beschlussfassung über die
+1 Der Gemeinderat ist verpflichtet, vor der Beschlussfassung über die
 Einzonung neuer Bauzonen auf schriftliche Überbauungsvereinbarungen
 mit den Grundeigentümerinnen und Grundeigentümern des einzuzonenden Landes hinzuwirken, die insbesondere regeln:
-1. den spätesten Ausführungszeitpunkt des Bauvorhabens, wobei die
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+9
+
+611.1
+1.
+2.
+
+3.
+
+Planungs- und Baugesetz, PBG
+
+den spätesten Ausführungszeitpunkt des Bauvorhabens, wobei die
 Frist gemäss Art. 27 nicht überschritten werden darf;
-2. die Modalitäten der Auszonung des Grundstücks oder von Grundstücksteilen für den Fall der Nichtrealisierung des Bauvorhabens;
+die Modalitäten der Auszonung des Grundstücks oder von Grundstücksteilen für den Fall der Nichtrealisierung des Bauvorhabens;
 und
-3. die Entschädigungsfolgen für den Fall der Auszonung.
-1
+die Entschädigungsfolgen für den Fall der Auszonung.
 
 2 Kommt eine Vereinbarung nicht zustande, orientiert der Gemeinderat
 die Stimmberechtigten über die Gründe.
@@ -518,19 +539,10 @@ betroffen sind.
 
 1.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-9
-
-611.1
 Art. 27a
 
-Planungs- und Baugesetz, PBG
-
-Vereinbarung über preisgünstigen Wohnraum
-1. Grundsatz50
+Vereinbarung über preisgünstigen Wohnraum50
+1. Grundsatz
 
 1 Der Gemeinderat kann vor der Beschlussfassung über Ein-, Um- oder
 Aufzonungen in Wohnzonen, Kernzonen, Zentrumszonen, Wohn- und
@@ -541,27 +553,9 @@ In dieser Vereinbarung ist insbesondere zu regeln:
 wie viele Wohnungen als preisgünstige Wohnungen erstellt werden
 müssen;
 2. welches die Anforderungen an die preisgünstigen Wohnungen sind;
-3. wie die Kontrolle erfolgt und welche regelmässigen Nachweise zu
-erbringen sind; und
-4. welche Folgen die Nichterfüllung der Vereinbarung wie Gewinnabschöpfungen und dergleichen hat.
 2
 
 1.
-
-3 Der Gemeinderat hat die Vereinbarung den Stimmberechtigten vor der
-Beschlussfassung zu unterbreiten.
-4 Der Gemeinderat hat die Vereinbarung als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anmerken zu lassen.
-
-Art. 27b
-
-2. Kontrolle50
-
-1 Der Gemeinderat hat die Einhaltung der Vereinbarungen zu überprüfen.
-2 Stellt der Gemeinderat eine Verletzung der Vereinbarung fest, hat er
-von den Grundeigentümerinnen und Grundeigentümer die Herstellung
-des vereinbarungsgemässen Zustands binnen einer angemessenen Frist
-zu verlangen.
-3 Der Gemeinderat ist zur Strafanzeige und zur Einleitung der in der Vereinbarung vorgesehenen rechtlichen Schritte verpflichtet, wenn der vereinbarungsgemässe Zustand nicht hergestellt wird.
 
 10
 
@@ -569,6 +563,30 @@ Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
 
 Planungs- und Baugesetz, PBG
+
+3.
+4.
+
+611.1
+
+wie die Kontrolle erfolgt und welche regelmässigen Nachweise zu
+erbringen sind; und
+welche Folgen die Nichterfüllung der Vereinbarung wie Gewinnabschöpfungen und dergleichen hat.
+
+3 Der Gemeinderat hat die Vereinbarung den Stimmberechtigten vor der
+Beschlussfassung zu unterbreiten.
+4 Der Gemeinderat hat die Vereinbarung als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anmerken zu lassen.
+
+Art. 27b
+
+2. Kontrolle
+
+1 Der Gemeinderat hat die Einhaltung der Vereinbarungen zu überprüfen.
+2 Stellt der Gemeinderat eine Verletzung der Vereinbarung fest, hat er
+von den Grundeigentümerinnen und Grundeigentümer die Herstellung
+des vereinbarungsgemässen Zustands binnen einer angemessenen Frist
+zu verlangen.
+3 Der Gemeinderat ist zur Strafanzeige und zur Einleitung der in der Vereinbarung vorgesehenen rechtlichen Schritte verpflichtet, wenn der vereinbarungsgemässe Zustand nicht hergestellt wird.
 
 2.
 
@@ -579,8 +597,6 @@ a)
 Allgemeine Bestimmungen
 
 Art. 28
-
-611.1
 
 Genehmigung, Anmerkung im Grundbuch
 
@@ -600,11 +616,23 @@ Die Direktion genehmigt die übrigen Gestaltungspläne.
 4 Die Sondernutzungspläne sind durch den Gemeinderat auf Kosten der
 Grundeigentümerinnen und Grundeigentümer als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anmerken zu lassen.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+11
+
+611.1
 Art. 29
 
-Ausnahmen von kantonalen Bauvorschriften
+Planungs- und Baugesetz, PBG
 
-Beinhalten Sondernutzungspläne Ausnahmen von kantonalen Bauvorschriften gemäss Art. 99, hat die Genehmigung der Direktion vor dem Beschluss der Gemeinde vorzuliegen.
+Ausnahme- und Sonderbewilligungen55
+
+Für das Sondernutzungsplanungsverfahren erforderliche Bewilligungen,
+insbesondere Ausnahmebewilligungen der Direktion gemäss Art. 99 und
+spezialrechtliche Sonderbewilligungen, müssen vor dem Beschluss der
+Gemeinde vorliegen.
 Art. 30
 
 Kosten
@@ -623,22 +651,11 @@ Art. 31
 Zweck, Inhalt
 
 1 Der Bebauungsplan bezweckt die Festlegung massgeblicher Elemente einer Überbauung, die weitere Unterteilung der Bauzonen, die
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-11
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
 Freihaltung des für die Erschliessungsanlagen erforderlichen Landes und
 die Ausscheidung des im öffentlichen Interesse nicht zu überbauenden
 Gebietes.
 2 Die Baubewilligung für ein Einkaufszentrum mit einer Nettofläche von
-mehr als 4000 m 2 darf nur in Berücksichtigung eines Bebauungsplanes
+mehr als 4000 m2 darf nur in Berücksichtigung eines Bebauungsplanes
 erteilt werden, welcher in der betreffenden Zone ein Einkaufszentrum mit
 Angabe der maximalen Nettofläche vorsieht.
 3 Der Regierungsrat legt Form und Inhalt von Bebauungsplänen in einer
@@ -649,7 +666,17 @@ Art. 32
 Verhältnis zur Zonenplanung
 
 Der Bebauungsplan kann in Einzelheiten vom Zonenplan sowie vom Bauund Zonenreglement abweichen.
+
+12
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 33
+
+611.1
 
 Verfahren
 
@@ -665,21 +692,13 @@ Art. 34
 
 Zusätzliche Rechtswirkungen
 
-1 Mit der Genehmigung des Bebauungsplanes erhalten die Gemeinwesen und die Anstalten des kantonalen öffentlichen Rechts für die für öffentliche Zwecke ausgeschiedenen Flächen das Recht zur Enteignung.
+Mit der Genehmigung des Bebauungsplanes erhalten die Gemeinwesen und die Anstalten des kantonalen öffentlichen Rechts für die für öffentliche Zwecke ausgeschiedenen Flächen das Recht zur Enteignung.
+1
+
 2 Soweit in der Grünzone und in der Zone für Sport- und Freizeitanlagen
 gelegene Grundstücke für die Erfüllung von Aufgaben benötigt werden,
 die im öffentlichen Interesse liegen, kann der Regierungsrat das Enteignungsrecht nach dem Enteignungsgesetz6 erteilen. Unter der gleichen
 Voraussetzung ist er befugt, das Enteignungsrecht Dritten zu erteilen.
-
-12
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 3 Die Gemeinwesen und die Körperschaften, die öffentliche Zwecke erfüllen, sind berechtigt, gegen Ersatz des verursachten Schadens schon
 vor dem Erwerb des Landes, das für Verkehrsanlagen vorgesehen ist,
 Leitungen einzulegen und diese zu unterhalten. Die Höhe der Entschädigung wird im Streitfall von der Enteignungskommission festgesetzt.
@@ -696,7 +715,17 @@ Zweck, Inhalt, Mindestfläche
 Umgebung angepasste Überbauung beziehungsweise Nutzung eines zusammenhängenden Gebietes.
 2 Der Regierungsrat legt Form und Inhalt von Gestaltungsplänen in einer
 Verordnung fest.
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+13
+
+611.1
 3
+
+Planungs- und Baugesetz, PBG
 
 Die Mindestfläche für einen Gestaltungsplan beträgt 3‘000 m2.
 
@@ -709,7 +738,7 @@ erfordern, im Zonenplan Gebiete bezeichnen, in denen nur im Rahmen
 eines Gestaltungsplanes gebaut werden darf.
 2 Sofern kein Bebauungsplan vorliegt, dürfen Baubewilligungen für Bauten in Wohnzonen, Wohn- und Gewerbezonen sowie Gewerbezonen nur
 aufgrund eines Gestaltungsplans erteilt werden:
-1. in Gebieten mit einer Gesamtfläche von mehr als 5‘000 m2;
+1.56 in Gebieten mit einer zusammenhängenden, weitgehend unbebauten Gesamtfläche von mehr als 5'000 m2;
 2. für Bauten mit einer Gesamthöhe über 25 m.
 3 Der Inhalt von Gestaltungsplänen über Gewerbezonen beschränkt
 sich auf die grundlegenden Gestaltungselemente wie insbesondere die
@@ -717,7 +746,9 @@ Erschliessung sowie die Festlegung der Baufelder.
 
 Art. 37
 
-Verhältnis zur Zonen- und Bebauungsplanung
+56
+
+Qualitätsbonus
 
 1 Der Gestaltungsplan kann vom Zonenplan, Bau- und Zonenreglement
 oder Bebauungsplan abweichen, wenn:
@@ -725,35 +756,32 @@ oder Bebauungsplan abweichen, wenn:
 erscheint;
 2. der Zonencharakter gewahrt bleibt;
 3. die geplante Überbauung gegenüber der Normalbauweise wesentliche Vorteile aufweist;
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-13
-
-611.1
-4.
-5.
-6.
-7.
-
+4. es sich um eine siedlungs- und landschaftsgerechte sowie architektonisch und wohnhygienisch qualitätsvolle Überbauung handelt;
+5. grössere zusammenhängende Grünflächen und ein gutes Bepflanzungskonzept vorgesehen sind;
+6. abseits des Verkehrs gelegene Spielplätze oder andere Freizeitanlagen erstellt werden; und
+7. die Flächen für den Fussgänger- und Fahrverkehr sowie die vorgeschriebenen Abstellflächen für Fahrzeuge zweckmässig angelegt
+werden.
 2
 
-Planungs- und Baugesetz, PBG
-
-es sich um eine siedlungs- und landschaftsgerechte sowie architektonisch und wohnhygienisch qualitätsvolle Überbauung handelt;
-grössere zusammenhängende Grünflächen und ein gutes Bepflanzungskonzept vorgesehen sind;
-abseits des Verkehrs gelegene Spielplätze oder andere Freizeitanlagen erstellt werden; und
-die Flächen für den Fussgänger- und Fahrverkehr sowie die vorgeschriebenen Abstellflächen für Fahrzeuge zweckmässig angelegt
-werden.
 In Gewerbe- und Industriezonen sind Ziff. 5 und 6 nicht anwendbar.
 
 3 Je nach dem Verhältnis der Umsetzung der Qualitätsmerkmale kann
 folgender Qualitätsbonus zugesprochen werden:
 1. Erhöhung der Gesamthöhe um höchstens 3.5 m;
-2. Erhöhung der Überbauungsziffer um höchstens 20 Prozent; und
-3. Reduktion der Grünflächenziffer um höchstens 20 Prozent.
+
+14
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
+2.56 Erhöhung des Höchstanteils an Hauptbauten gemäss Art. 104a
+Abs. 2 um höchstens einen Fünftel;
+3.56 Erhöhung des Höchstanteils an Nebenbauten und Hauptbauten gemäss Art. 104a Abs. 3 um höchstens einen Fünftel;
+4.56 Erhöhung der Gebäudelänge um höchstens 10 Prozent.
 4 Weitere Boni sind nicht zulässig; vorbehalten bleibt der Nutzungsbonus gemäss Art. 57c Abs. 3.50
 
 Art. 38
@@ -777,23 +805,15 @@ Folge, ist das Einwendungsverfahren zu wiederholen.
 3 Der Gemeinderat entscheidet gleichzeitig über den Gestaltungsplan
 und die nicht erledigten öffentlich-rechtlichen Einwendungen.
 
-14
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 40
-
-611.1
 
 Erstellung
 
 1 Die Erstellung eines Gestaltungsplanes bedarf der Zustimmung aller
 Grundeigentümerinnen und Grundeigentümer.
 2 Verständigen sich diese nicht, kann der Gemeinderat auf begründetes
-Gesuch eines oder mehrerer Beteiligter den Gestaltungsplan erstellen.
+Gesuch eines oder mehrerer Beteiligter die Erstellung eines Gestaltungsplanes beschliessen, wenn eine Gestaltungsplanpflicht besteht oder es
+die öffentlichen Interessen erfordern.55
 
 Art. 41
 
@@ -801,6 +821,17 @@ Art. 41
 
 1 Verständigen sich mindestens zwei Drittel der Grundeigentümerinnen
 und Grundeigentümer, die mindestens über zwei Drittel der betroffenen
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+15
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
 Gestaltungsplanfläche verfügen, über die Änderung eines Gestaltungsplanes, beschliesst der Gemeinderat auf begründetes Gesuch die Änderung des Gestaltungsplans. Gemeinschaftliche Eigentumsverhältnisse
 gelten als eine Grundeigentümerschaft.
 2 Erfordern es öffentliche Interessen, verlangt der Gemeinderat von Amtes wegen die Änderung eines Gestaltungsplanes.
@@ -821,7 +852,36 @@ fünf Jahren nach der rechtskräftigen Genehmigung begonnen wird.
 2 Der Gemeinderat kann die Geltungsdauer um höchstens zwei Jahre
 verlängern.
 
+Art. 42a
+
+Aufhebung56
+
+Gestaltungspläne können ersatzlos aufgehoben werden, wenn:
+für das Gestaltungsplangebiet im Zonenplan keine Gestaltungsplanpflicht verankert ist;
+2. im Gestaltungsplangebiet keine Bauten mit einer Gesamthöhe über
+25 m erstellt werden dürfen;
+3. die Aufhebung keinen öffentlichen Interessen widerspricht;
+4. höchstens kleine Bauteile die zonengemäss maximal zulässige Gesamthöhe überschreiten; und
+5. die Zustimmung der Grundeigentümerinnen und Grundeigentümer
+gemäss Art. 41 Abs. 1 vorliegt oder öffentliche Interessen die Aufhebung erforderlich machen.
+1
+
+1.
+
+2 Für die Aufhebung von Gestaltungsplänen gelten die gleichen Verfahrensvorschriften wie beim Erlass.
+3 Bestehende Bauten und Anlagen, die aufgrund der Aufhebung des
+Gestaltungsplans der Nutzungszone oder den baupolizeilichen Bestimmungen widersprechen, dürfen erhalten und zeitgemäss erneuert werden.
+
+16
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 3.
+
+611.1
 
 Planungszone
 
@@ -833,16 +893,7 @@ Zweck, provisorische Bestimmungen
 Nutzungsplanung; sie soll Vorkehren verhindern, welche deren Verwirklichung erschweren.
 2 Mit dem Erlass einer Planungszone sind gleichzeitig die provisorischen Bau- und Nutzungsvorschriften festzulegen. Sie treten mit der Veröffentlichung in Kraft.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-15
-
-611.1
 Art. 44
-
-Planungs- und Baugesetz, PBG
 
 Geltungsdauer, Verlängerung, Erlöschen
 
@@ -882,7 +933,16 @@ in der Gemeinde beziehungsweise bei der Direktion während 20 Tagen öffentlich 
 4 Während der Auflagefrist kann gegen die Planungszone Beschwerde
 beim Regierungsrat erhoben werden; die Beschwerde hat keine aufschiebende Wirkung.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+17
+
+611.1
 4.
+
+Planungs- und Baugesetz, PBG
 
 Baulinien
 
@@ -900,14 +960,6 @@ Mindestabstände einzuhalten sind; oder
 
 2
 
-16
-
-Sie können insbesondere festgelegt werden entlang von:
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 1.
 2.
 3.
@@ -917,8 +969,7 @@ Planungs- und Baugesetz, PBG
 1.
 2.
 
-611.1
-
+Sie können insbesondere festgelegt werden entlang von:
 Verkehrsanlagen und Leitungen;
 Gewässern;
 Wäldern;
@@ -950,10 +1001,17 @@ Ausmass der Freihalteflächen bezeichnet werden; oder
 1.
 2.
 
+18
+
 Sie dürfen überschritten werden für:
 Wärmedämmungen an der Aussenhülle bestehender Bauten;
 öffentliche Einrichtungen wie insbesondere Brunnen, Polizeimelder,
 Telefonkabinen, Schutzdächer, Verteilerkästen, Kompakttrafostationen oder Toilettenanlagen, soweit das öffentliche Interesse es erfordert.
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
 
 III.
 
@@ -969,6 +1027,8 @@ Allgemeine Bestimmungen
 
 Art. 48
 
+611.1
+
 Zoneneinteilung, Zonenüberlagerung
 
 1 Die Gemeinden unterteilen ihr Gebiet in den Zonenplänen nach Massgabe der kantonalen Zonenvorschriften.
@@ -981,16 +1041,6 @@ Zonen können sich überlagern, wenn:
 sich ihre Zwecke nicht ausschliessen; oder
 die Nutzung zeitlich gestaffelt erfolgt.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-17
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
 3 Zonen können nur überlagert werden durch:
 1. Sondernutzungszonen;
 1a.50 Zonen mit Nutzungsbonus für Organisationen des gemeinnützigen
@@ -998,7 +1048,10 @@ Wohnbaus;
 2. Schutzzonen;
 3. Freihaltezonen;
 4. Gewässerraumzonen;
-5. Gefahrenzonen.
+5.56 Zonen für dicht überbautes Gebiet im Gewässerraum;
+6.56 Abflusswegzonen;
+7.56 Gefahrenzonen;
+8.56 Abflusskorridorzonen.
 
 2.
 
@@ -1019,11 +1072,23 @@ Art. 50
 Kernzone
 
 1 Die Kernzone bezweckt die Erhaltung des Ortsbildes sowie die qualitätsvolle Einordnung von Bauten und Anlagen in die historisch gewachsene Siedlungsstruktur.
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+19
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
 2 Zulässig sind in diesen Zonen öffentliche Bauten, Wohnbauten, sowie
 mässig störende Geschäfts-, Gewerbe- und Dienstleistungsbetriebe, sofern:
 1. der Zonencharakter gewahrt bleibt; und
 2
 sich diese mit dem gewachsenen Charakter des Ortskerns vereinbaren lassen.
+3 Die Gemeinden können im Bau- und Zonenreglement einen Mindestund Höchstanteil für Wohnzwecke sowie ergänzende Vorschriften zur zulässigen Nutzung durch Geschäfts-, Gewerbe- und Dienstleistungsbetriebe festlegen.56
 
 Art. 51
 
@@ -1036,23 +1101,16 @@ Bauten, sofern der Zonencharakter gewahrt bleibt.
 2 Bauten und Anlagen sind nur aufgrund eines Sondernutzungsplanes
 zulässig.
 
-18
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 52
-
-611.1
 
 Wohn- und Gewerbezone
 
 1 Die Wohn- und Gewerbezone ist bestimmt für Wohnzwecke und für
 mässig störende Geschäfts-, Gewerbe- und Dienstleistungsbetriebe.
-2 Die Gemeinden legen im Bau- und Zonenreglement den Mindestanteil
-für Bauten zu Wohnzwecken fest.
+2 Die Gemeinden legen im Bau- und Zonenreglement den Mindest- und
+Höchstanteil für Wohnzwecke fest.56
+3 Sie können im Bau- und Zonenreglement ergänzende Vorschriften zur
+zulässigen Nutzung durch Geschäfts-, Gewerbe- und Dienstleitungsbetriebe festlegen.56
 
 Art. 53
 
@@ -1062,7 +1120,16 @@ Gewerbezone
 Dienstleistungsbetriebe bestimmt.
 2 Wohnraum darf nur für betrieblich an den Standort gebundenes Personal und innerhalb des Betriebsgebäudes erstellt werden.
 
+20
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 54
+
+611.1
 
 Industriezone
 
@@ -1082,26 +1149,23 @@ Die Kurzone dient Kur- und Erholungszwecken.
 2 Die zulässige Nutzung ist im Bau- und Zonenreglement konkret zu umschreiben.
 
 Art. 56
-Ferienhauszone
-Die Ferienhauszone ist für Ferien- und Wochenendhäuser bestimmt; eine
-ganzjährige Wohnnutzung ist zulässig.
+
+Ferienhauszone56
+
+1 Die Ferienhauszone ist für Ferien- und Wochenendhäuser bestimmt;
+eine ganzjährige Wohnnutzung ist zulässig.
+2 Sie kann nur in Gebieten ausgeschieden werden, die sich für eine touristische Entwicklung eignen.
+3 Die Kosten für die notwendige Erschliessung können abweichend von
+spezialgesetzlichen Regelungen den Grundeigentümerinnen und Grundeigentümern überbunden werden.
+
 Art. 57
 
 Zone für öffentliche Zwecke
 
-1 Die Zone für öffentliche Zwecke ist für die dem öffentlichen Interesse
+Die Zone für öffentliche Zwecke ist für die dem öffentlichen Interesse
 dienenden Bauten und Anlagen bestimmt, für die ein voraussehbares Bedürfnis besteht. Die zulässige Nutzung ist im Bau- und Zonenreglement
 konkret zu umschreiben.
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-19
-
-611.1
-
-Planungs- und Baugesetz, PBG
+1
 
 2 Andere Bauten und Anlagen dürfen belassen und unterhalten werden,
 bis der Boden für öffentliche Zwecke beansprucht wird.
@@ -1110,10 +1174,19 @@ die vom öffentlichen Recht des Kantons anerkannt sind, vorbehalten.
 4 Der Gemeinderat kann mit Genehmigung der Direktion im Einzelfall
 Abweichungen von Abs. 1 und 3 bewilligen.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+21
+
+611.1
 Art. 57a
 
-Zone mit Nutzungsbonus für Organisationen des gemeinnützigen Wohnbaus
-1. Zweck, Überlagerung50
+Planungs- und Baugesetz, PBG
+
+Zone mit Nutzungsbonus für Organisationen des gemeinnützigen Wohnbaus50
+1. Zweck, Überlagerung
 
 1 Die Zone mit Nutzungsbonus für Organisationen des gemeinnützigen
 Wohnbaus bezweckt insbesondere den Erhalt und die Schaffung von
@@ -1123,7 +1196,7 @@ preisgünstigem Wohnraum durch anerkannte Organisationen des gemeinnützigen Woh
 Art. 57b
 
 2. Nutzungsbonus
-a) Voraussetzungen50
+a) Voraussetzungen
 
 1 In der Zone mit Nutzungsbonus für Organisationen des gemeinnützigen Wohnbaus wird ein Nutzungsbonus gewährt an:
 1. anerkannte Organisationen des gemeinnützigen Wohnbaus gemäss
@@ -1136,35 +1209,36 @@ anerkannte Organisation des gemeinnützigen Wohnbaus Rechtswirkung.
 
 Art. 57c
 
-b) Höhe des Nutzungsbonus50
+b) Höhe des Nutzungsbonus
 
 1 Sind die Voraussetzungen für den Nutzungsbonus erfüllt, besteht ein
 Anspruch auf:
 1. Erhöhung der zonengemässen maximalen Gesamthöhe um 3.5 m;
 oder
+2. Erhöhung der zonengemässen maximalen Überbauungsziffer um
+25 Prozent.
+2 Je Grundstück darf nur entweder ein Nutzungsbonus zur Gesamthöhe
+oder zur Überbauungsziffer gewährt werden. Die Grundeigentümerinnen
+und Grundeigentümer entscheiden, welchen Bonus sie in Anspruch nehmen wollen.
+3 In Gestaltungsplangebieten ist folgender Nutzungsbonus zu gewähren:
 
-20
+22
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
+1.
+
 2.
 
 611.1
 
-Erhöhung der zonengemässen maximalen Überbauungsziffer um
-25 Prozent.
-
-2 Je Grundstück darf nur entweder ein Nutzungsbonus zur Gesamthöhe
-oder zur Überbauungsziffer gewährt werden. Die Grundeigentümerinnen
-und Grundeigentümer entscheiden, welchen Bonus sie in Anspruch nehmen wollen.
-3 In Gestaltungsplangebieten ist folgender Nutzungsbonus zu gewähren:
-1. Erhöhung der zonengemässen maximalen Gesamthöhe um 3.5 m,
+Erhöhung der zonengemässen maximalen Gesamthöhe um 3.5 m,
 wenn kein Qualitätsbonus gemäss Art. 37 Abs. 3 Ziff. 1 gewährt
 wurde;
-2. Erhöhung der zonengemässen maximalen Überbauungsziffer um
+Erhöhung der zonengemässen maximalen Überbauungsziffer um
 20 Prozent, wenn ein Qualitätsbonus gemäss Art. 37 Abs. 3 Ziff. 1
 gewährt wurde; dieser Nutzungsbonus kann zusätzlich zum Qualitätsbonus gemäss Art. 37 Abs. 3 Ziff. 2 gewährt werden, wenn die
 Baute mit dem Gestaltungsplan vereinbar ist.
@@ -1172,7 +1246,7 @@ Baute mit dem Gestaltungsplan vereinbar ist.
 Art. 57d
 
 3. Sicherung des Zwecks
-a) Veräusserungsbeschränkung50
+a) Veräusserungsbeschränkung
 
 1 Organisationen des gemeinnützigen Wohnbaus, die einen Nutzungsbonus gemäss Art. 57c in Anspruch genommen haben, dürfen das
 Grundstück oder Teile davon nur an anerkannte Organisationen des gemeinnützigen Wohnbaus veräussern.
@@ -1180,7 +1254,7 @@ Grundstück oder Teile davon nur an anerkannte Organisationen des gemeinnützige
 
 Art. 57e
 
-b) Kaufrecht50
+b) Kaufrecht
 
 1 An Grundstücken, auf denen Bauten mit einem Nutzungsbonus gemäss Art. 57c bewilligt wurden, hat die Gemeinde ein Kaufrecht in der
 Höhe des Ertragswertes.
@@ -1192,18 +1266,9 @@ des gemeinnützigen Wohnbaus abtreten, wenn:
 1. die Anerkennung gemäss Art. 5 WRFG51 entzogen wurde; und
 2. die Ausübung des Kaufrechts sichergestellt ist.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-21
-
-611.1
 Art. 57f
 
-Planungs- und Baugesetz, PBG
-
-c) Eintragung und Löschung im Grundbuch 50
+c) Eintragung und Löschung im Grundbuch
 
 1 Die Baubewilligungsbehörde hat die Veräusserungsbeschränkung
 und das Kaufrecht als öffentlich-rechtliche Eigentumsbeschränkung im
@@ -1211,7 +1276,16 @@ Grundbuch anmerken zu lassen.
 2 Der Gemeinderat hat die Anmerkungen löschen zu lassen, wenn das
 Grundstück nicht mehr in der Zone mit Nutzungsbonus für Organisationen des gemeinnützigen Wohnbaus liegt.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+23
+
+611.1
 Art. 58
+
+Planungs- und Baugesetz, PBG
 
 Zone für Sport- und Freizeitanlagen
 
@@ -1252,23 +1326,21 @@ Strassenverzeichnis aufgeführt sind, sowie Plätze, öffentliche Abstellplätze
 einer Verkehrszone zuzuweisen.
 1
 
-22
+2 Bauten und Anlagen sind zulässig, soweit sie der Verkehrsraumgestaltung oder -nutzung dienen.
+
+24
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
+Art. 61
+3.
+
 611.1
 
-2 Bauten und Anlagen sind zulässig, soweit sie der Verkehrsraumgestaltung oder -nutzung dienen.
-
-Art. 61
-
-Sondernutzungszone
-
-Die zulässige Nutzung in der Sondernutzungszone ist im Bau- und Zonenreglement konkret zu umschreiben.
-3.
+…56
 
 Nichtbauzonen
 
@@ -1276,7 +1348,7 @@ Art. 62
 
 Landwirtschaftszone
 
-Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung 2
+Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung2
 aufgeführten Zielen.
 Art. 63
 
@@ -1286,18 +1358,13 @@ Speziallandwirtschaftszone
 Grundsätze der Raumplanungsgesetzgebung2 Speziallandwirtschaftszonen festlegen, in denen zusätzlich auch Bauten, Anlagen und Nutzungen
 zulässig sind, die über die innere Aufstockung eines landwirtschaftlichen
 oder eines dem produzierenden Gartenbau zugehörigen Betriebes hinausgehen.
-
-Der Regierungsrat:
-kann die Gebiete bezeichnen, in denen Speziallandwirtschaftszonen
-nicht zulässig sind;
+2 Der Regierungsrat:
+1.56 …
 2. regelt die Anforderungen, welche die Gemeinden bei der Festlegung
 der Speziallandwirtschaftszonen zu beachten haben;
 3. regelt die Anforderungen an Erschliessungsanlagen, die infolge der
 Ausscheidung der Speziallandwirtschaftszonen neu zu erstellen oder auszubauen sind; und
 4. regelt die Überwälzung von Infrastrukturkosten, die infolge der Ausscheidung von Speziallandwirtschaftszonen zusätzlich anfallen.
-2
-
-1.
 
 Art. 64
 
@@ -1310,23 +1377,27 @@ das keiner Nutzung zugewiesen werden kann, wie insbesondere Ödland oder Geröll
 
 1.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-23
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
 2 In dieser Zone gelten die Bestimmungen des Bundesrechts bezüglich
 Bauten und Anlagen ausserhalb Bauzonen, soweit keine einschränkenderen Nutzungsvorschriften festgelegt sind.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+25
+
+611.1
 4.
+
+Planungs- und Baugesetz, PBG
 
 Weitere Zonen
 
+Art. 64a
+
+Sondernutzungszone56
+
+Die zulässige Nutzung in der Sondernutzungszone ist im Bau- und Zonenreglement konkret zu umschreiben.
 Art. 65
 
 Schutzzone
@@ -1365,7 +1436,7 @@ insbesondere Hanglagen oder Seeufer.
 sich insbesondere aufgrund von Volumen, Materialisierung, Erscheinungsbild, Dachgestaltung, Ausrichtung, Farbgebung und Umgebungsgestaltung harmonisch ins Siedlungs- und Landschaftsbild einfügen.
 3 Bei Bauvorhaben in diesem Gebiet ist die Stellungnahme der kantonalen Fachbehörde erforderlich.
 
-24
+26
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
@@ -1374,10 +1445,18 @@ Planungs- und Baugesetz, PBG
 
 611.1
 
+4 Solaranlagen sind in diesem Gebiet gestützt auf Art. 18a Abs. 2 lit. b
+RPG2 bewilligungspflichtig.56
+
 Art. 67
+
 3. Ortsbildschutz
-In Schutzzonen für bedeutende Orts- und Strassenbilder sind Neubauten
-und bauliche Veränderungen im Massstab, im Material und in der Farbgebung der bestehenden Bebauung anzupassen.
+
+1 In Schutzzonen für bedeutende Orts- und Strassenbilder sind Neubauten und bauliche Veränderungen im Massstab, im Material und in der
+Farbgebung der bestehenden Bebauung anzupassen.
+2 Solaranlagen sind in der Ortsbildschutzzone gestützt auf Art. 18a
+Abs. 2 lit. b RPG2 bewilligungspflichtig.56
+
 Art. 68
 
 Freihaltezone
@@ -1389,13 +1468,68 @@ Der Zweck ist im Bau- und Zonenreglement zu umschreiben.
 
 Art. 69
 
-Gewässerraumzone
+Gewässerraumzone55
 
-1 Die Gewässerraumzone dient dazu, Bach-, Fluss- und Seeufer zur Sicherung der natürlichen Funktion des Gewässers und der Förderung der
-Artenvielfalt sowie im Interesse des Hochwasserschutzes und der Gewährleistung des Gewässerunterhaltes von Bauten und Anlagen freizuhalten.
-2 Die Ausscheidung und die zulässige Nutzung des Gewässerraums richten sich nach den Vorschriften der Bundesgesetzgebung über den Gewässerschutz11 und den Wasserbau12. Der Gewässerraum beträgt für Fliessgewässer mit einer Gerinnesohle von mehr als 15 m natürlicher Breite mindestens die Breite der Gerinnesohle plus insgesamt 30 m.
-3 Die Uferlinie des Vierwaldstädtersees ergibt sich aus seiner horizontalen Begrenzung bei einem Wasserstand von 434.00 m.ü.M. Die Direktion
-legt die Uferlinie bei den übrigen Seen gestützt auf den mittleren Wasserstand im Einzelfall fest.
+1 Die Gewässerraumzone dient zur Sicherstellung des Raumbedarfs,
+der für die Gewährleistung der Funktionen gemäss Art. 36a des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz,
+GSchG)11 erforderlich ist.
+2 Die Ausscheidung der Gewässerraumzone und die in ihr zulässige
+Nutzung richten sich nach den Vorschriften zum Gewässerraum57.
+3 Bei Verbauung oder Korrektion eines Gewässers kann der Gewässerraum unter Beachtung der Wasserrechtsgesetzgebung38 mit Zustimmung
+der Direktion abweichend von der Gewässerraumzone festgelegt werden.
+
+Art. 69a
+
+Zone für dicht überbautes Gebiet im Gewässerraum56
+
+1 Die Zone für dicht überbautes Gebiet im Gewässerraum überlagert
+Gewässerraumzonen beziehungsweise Gewässerräume.
+2 Sind die bundesrechtlichen Voraussetzungen erfüllt, können in dieser
+Zone unter Vorbehalt der Genehmigung durch die Direktion:
+1. die Breite der Gewässerräume im Rahmen eines Verfahrens zur Bewilligung von Bauten und Anlagen gestützt auf Art. 41a Abs. 4 oder
+Art. 41b Abs. 3 der eidgenössischen Gewässerschutzverordnung
+(GSchV)58 reduziert werden;
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+27
+
+611.1
+2.
+
+Planungs- und Baugesetz, PBG
+
+Ausnahmebewilligungen gemäss Art. 41c Abs. 1 lit. a GSchV erteilt
+werden.
+
+3 Die von der Gewässerraumzone abweichende Festlegung der Gewässerräume bei der Verbauung oder Korrektion eines Gewässers bleibt vorbehalten.
+
+Art. 69b
+
+Abflusswegzone55
+1. Zweck
+
+1 Die Abflusswegzone dient dem Hochwasserschutz; sie bewahrt vor
+Schäden, indem sie den erforderlichen Raum für den Hochwasserschutz,
+die Intervention bei Ereignissen und den Gewässerunterhalt freihält.
+2 Sie wird als überlagernde Zone entlang von kleineren Gewässern,
+Runsen und Geländemulden ausgeschieden, bei denen keine Gewässerraumzone festgelegt wird.
+
+Art. 69c
+
+2. Bau- und Nutzungsbeschränkungen
+
+1 Bauten und Anlagen sowie Nutzungen, die dem Zonenzweck zuwiderlaufen, sind untersagt. Sie sind ausnahmsweise erlaubt, wenn:
+1. sie auf den Standort in der Abflusswegzone angewiesen sind; und
+2. der Zonenzweck nicht wesentlich beeinträchtigt wird.
+2 Baubewilligungen in der Abflusswegzone bedürfen der Zustimmung
+der Direktion.
+3 Die Bestimmungen zur Abflusswegzone schränken die zulässige landwirtschaftliche Bewirtschaftung nicht weiter ein.
+4 In Sondernutzungsplanungsverfahren, Wasserbauverfahren gemäss
+der Wasserrechtsgesetzgebung38 und Baubewilligungsverfahren können
+die Abflusswege mit Zustimmung der Direktion abweichend von der Abflusswegzone festgelegt werden.
 
 Art. 70
 
@@ -1407,32 +1541,35 @@ nicht oder nur unter sichernden Massnahmen bebaut werden dürfen.
 2 Grundstücke werden aufgrund ihrer Gefährdung durch Naturgefahren
 Gefahrenzonen zugeordnet; die Gefährdung ergibt sich aus der Kombination der Dynamik des Prozesses sowie der Intensität und Häufigkeit
 der Ereignisse.
+
+28
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 3
 
 1.
 2.
 3.
 
+611.1
+
 Je nach Gefährdungssituation sind die Gebiete zuzuweisen:
 der Gefahrenzone 1 (Bauverbot);
 der Gefahrenzone 2 (Bauen mit Auflagen); oder
 der Gefahrenzone 3 (Hinweisbereich).
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-25
-
-611.1
 Art. 71
-
-Planungs- und Baugesetz, PBG
 
 2. Nachweis Naturgefahren
 
-1 Sondernutzungspläne und Bauvorhaben in Gefahrenzonen benötigen
+Sondernutzungspläne und Bauvorhaben in Gefahrenzonen benötigen
 einen fachtechnisch korrekt und stufengerecht erstellten Nachweis Naturgefahren.
+1
+
 2
 
 1.
@@ -1465,8 +1602,34 @@ Der Regierungsrat erlässt in einer Verordnung Ausführungsbestimmungen zu den G
 1. zur Bewilligungspflicht für Terrainveränderungen und Abflusshindernisse, welche die Gefährdung beeinflussen;
 2. zu Bauvorschriften sowie Nutzungsbeschränkungen; und
 3. zu Ausnahmeregelungen bei nicht ausreichendem Objektschutz.
+Art. 72a
+
+Abflusskorridorzone55
+
+1 Die Abflusskorridorzone bezweckt, das Risiko bei ausserordentlichen
+Ereignissen aller gravitativen Naturgefahren im Raum zu begrenzen.
+2 Sie stellt dauerhaft sicher, dass der Abfluss im Überlastfall gewährleistet ist und die Abflusskorridore raumplanerisch gesichert sind.
+3 Der Regierungsrat erlässt in einer Verordnung die erforderlichen Bestimmungen zur Abflusskorridorzone, insbesondere:
+1. zur Unterscheidung verschiedener Typen von Abflusskorridorzonen;
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+29
+
+611.1
+2.
+3.
+
 B.
 
+Planungs- und Baugesetz, PBG
+
+über die zu erbringenden Nachweise bei Sondernutzungsplänen
+und Baugesuchen;
+zur Zulässigkeit und Bewilligung von Bauten und Anlagen sowie zu
+den Nutzungen in der Abflusskorridorzone.
 Erschliessung von Bauzonen
 
 Art. 73
@@ -1478,21 +1641,14 @@ Erschliessungspflicht, Erschliessungsanlagen
 
 Der Gemeinderat erstellt ein Erschliessungsprogramm.
 
-3 Die Gemeinde erstellt die Erschliessungsanlagen, sofern nicht andere
+Die Gemeinde erstellt die Erschliessungsanlagen, sofern nicht andere
 Erschliessungsträger dazu ermächtigt oder verpflichtet sind.
+3
+
 4 Der Gemeinderat kann den betroffenen Grundeigentümerinnen und
 Grundeigentümern die Erstellung der Erschliessungsanlagen überbinden.
 
-26
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 74
-
-611.1
 
 Erschliessungsvereinbarung
 
@@ -1512,6 +1668,16 @@ Grundeigentümer
 1 Die betroffenen Grundeigentümerinnen und Grundeigentümer können
 sich durch die Direktion ermächtigen lassen, ihr Land selber zu erschliessen, wenn die Gemeinde binnen dreier Jahre nach Bezeichnung des Erschliessungsbereiches die Erschliessung nicht in Angriff genommen hat.
 2 Diesen Grundeigentümerinnen und Grundeigentümern steht das Enteignungsrecht gemäss Art. 73 oder das Recht zur Benutzung des öffentlichen Grundes zu.
+
+30
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
 3 Ein von der Gemeinde zu tragender Teil der Erschliessungskosten ist
 zu leisten, wenn die Erschliessungsanlagen benutzbar sind; sie legt die
 Verteilung der Erschliessungskosten sinngemäss nach Art. 76 fest.
@@ -1526,16 +1692,6 @@ die Erschliessungskosten.
 2 Bestehen keine spezialgesetzlichen Bestimmungen, erhebt die Gemeinde von den Grundeigentümerinnen und Grundeigentümern Beiträge
 im Verhältnis zu dem aus der Erschliessung erwachsenden Vorteil.
 3 Die Beiträge sind zu leisten, wenn die Erschliessungsanlagen benutzbar sind.
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-27
-
-611.1
-
-Planungs- und Baugesetz, PBG
 
 IV.
 
@@ -1562,9 +1718,22 @@ Voraussetzungen
 1 Eine Landumlegung darf in der Regel nur aufgrund eines rechtskräftigen Zonen-, Sondernutzungs-, Strassenlinien- oder Baulinienplans, eines Strassen- oder Wasserbauprojektes oder im Zusammenhang mit der
 Ausarbeitung oder Anpassung eines solchen Planes oder Projektes vorgenommen werden.
 2 Der Gemeinderat kann eine Landumlegung anordnen und durchführen, wenn:
-1. dadurch eine den Zielen der Raumplanung besser entsprechende
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+31
+
+611.1
+1.
+2.
+
+Planungs- und Baugesetz, PBG
+
+dadurch eine den Zielen der Raumplanung besser entsprechende
 Nutzungsordnung verwirklicht werden kann; oder
-2. das öffentliche Interesse die Sanierung eines überbauten Gebietes
+das öffentliche Interesse die Sanierung eines überbauten Gebietes
 erfordert.
 
 Er ist zur Durchführung einer Landumlegung verpflichtet, wenn:
@@ -1582,16 +1751,6 @@ Entscheid, Einleitung, Auflage
 
 1 Der Gemeinderat leitet die Landumlegung nach Anhörung der betroffenen Grundeigentümerinnen und Grundeigentümer sowie weiterer Beteiligter durch Entscheid ein. Der Zweck und das betroffene Gebiet sind zu
 umschreiben.
-
-28
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 2 Der Entscheid ist unter Hinweis auf das Rechtsmittel zu veröffentlichen
 und den Grundeigentümerinnen und Grundeigentümern zu eröffnen.
 
@@ -1611,6 +1770,16 @@ Land für den Gemeinbedarf
 1 Von den betroffenen Grundstücken können Flächen für Verkehrsanlagen, Abstellflächen für Fahrzeuge, Spielplätze, Freizeitanlagen und weitere den gemeinsamen Bedürfnissen dienende Anlagen ausgeschieden
 werden.
 2 Diese Flächen sind den Eigentümerinnen und Eigentümern zu Gesamteigentum zuzuweisen, soweit sie nicht ins Eigentum eines Gemeinwesens übergehen.
+
+32
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
 3 Für die Abtretung von Rechten zu öffentlichen Zwecken ist die Entschädigung nach den Bestimmungen der Enteignungsgesetzgebung6
 festzusetzen, wenn eine gütliche Einigung nicht zustande kommt.
 
@@ -1627,17 +1796,6 @@ eingebrachten Flächen anzurechnen.
 auszugleichen. Durch Dienstbarkeiten Betroffene haben einen angemessenen Vorteilbeitrag zu leisten oder sind zu entschädigen.
 3 Reicht der Anteil einer Grundeigentümerin oder eines Grundeigentümers an der Verteilmasse zur Bildung eines überbaubaren Grundstücks
 nicht aus, ist eine finanzielle Abgeltung zu entrichten.
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-29
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
 4 Für die Schätzung der betroffenen Grundstücke, Bauten und Anlagen,
 Bäume und anderer Bestandteile der Grundstücke ist der Verkehrswert
 massgebend.
@@ -1656,7 +1814,16 @@ werden.
 3 Während der Auflagefrist kann beim Gemeinderat schriftlich, begründet und mit Anträgen Einwendung erhoben werden.
 4 Der Gemeinderat entscheidet gleichzeitig über den Landumlegungsplan und allfällige Einwendungen.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+33
+
+611.1
 Art. 84
+
+Planungs- und Baugesetz, PBG
 
 Genehmigung, Inkrafttreten, Eintrag im Grundbuch
 
@@ -1676,16 +1843,6 @@ Kosten
 
 1 Die Kosten der Landumlegung und der Aufwendungen für Anlagen,
 die vorwiegend den allgemeinen Bedürfnissen des Landumlegungsgebietes dienen, kann der Gemeinderat nach Massgabe der Vor- und Nachteile auf die Beteiligten verlegen.
-
-30
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 2 Gegen den Kostenverteiler kann binnen 20 Tagen nach erfolgter Zustellung beim Gemeinderat Einsprache erhoben werden.
 3 Dieser entscheidet über die Einsprache, wenn keine gütliche Einigung
 herbeigeführt werden kann.
@@ -1707,7 +1864,16 @@ wegen eine Grenzregulierung anordnen, wenn das Baugrundstück:
 werden, nicht selbständig überbaubar sein. Der Wert der Grundstücke
 darf nur unerheblich verändert werden.
 
+34
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 87
+
+611.1
 
 Wertausgleich
 
@@ -1722,7 +1888,6 @@ Art. 88
 1.
 2.
 3.
-2
 
 Verfahren
 
@@ -1730,18 +1895,12 @@ Der Gemeinderat entscheidet nach Anhörung der Beteiligten über:
 die neuen Grenzen;
 die allfällig zu leistenden Entschädigungen; und
 die Verteilung der Kosten.
+
+2
+
 Im Übrigen gelten die Bestimmungen über die Landumlegung.
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-31
-
-611.1
 V.
-
-Planungs- und Baugesetz, PBG
 
 ÜBERNAHMEPFLICHT, ENTSCHÄDIGUNGEN UND
 BEITRÄGE
@@ -1766,6 +1925,17 @@ Beiträge für öffentliche Werke
 
 1 Gemeinden, Gemeindeverbände und Genossenschaften des kantonalen Rechts können für öffentliche Werke oder für Werke im öffentlichen
 Interesse von den interessierten Grundeigentümerinnen oder Grundeigentümern Beiträge an die Bau-, Korrektions-, Betriebs- und Unterhaltskosten erheben. Für Wasser- und Energieversorgungsanlagen sowie Abwasseranlagen steht dieses Recht auch privaten Unternehmen zu, wenn
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+35
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
 sie eine öffentlich-rechtliche Aufgabe im Auftrag des zuständigen Gemeinwesens erfüllen.
 2 Beitragspflichtig sind auch interessierte Eigentümerinnen oder Eigentümer von Anlagen jeder Art wie insbesondere Geleisen, Leitungen, Kanäle oder Seilbahnen, soweit diese nicht bereits als Bestandteil eines
 Grundstücks erfasst werden.
@@ -1778,16 +1948,6 @@ Art. 92
 2 Die Träger von Werken im Sinne von Art. 91 Abs. 1 haben die Beiträge
 der interessierten Grundeigentümerinnen und Grundeigentümer in einem
 Reglement zu ordnen, bei Strassen unter sinngemässer Berücksichtigung der Vorschriften der Perimeterverordnung.
-
-32
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 3 Ist der Träger des Werkes ein privates Unternehmen, bedarf das Reglement der Genehmigung durch:
 1. den Gemeinderat, wenn das Reglement nur für das Gemeindegebiet
 gilt;
@@ -1816,6 +1976,16 @@ Benützung öffentlichen Grundes
 
 1 Die vorübergehende oder dauernde Benützung öffentlichen Grundes
 ist bewilligungspflichtig.
+
+36
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
 2 Für diese Benützung kann eine Verwaltungsgebühr und eine Benützungsgebühr erhoben werden.
 
 Die Höhe der Gebühren ist zu regeln:
@@ -1836,21 +2006,12 @@ Zeichen und Einrichtungen auf privatem Grund
 Der Kanton, die Gemeinden und die Unternehmen der Kommunikation
 sowie der Wasser- und Energieversorgung sind berechtigt, auf eigene
 Kosten an Grundstücken und Bauten unentgeltlich Zeichen und Einrichtungen anzubringen, soweit es das öffentliche Interesse erfordert.
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-33
-
-611.1
 Art. 96
-
-Planungs- und Baugesetz, PBG
 
 Strassenbenennung, Häusernummerierung
 
 1 Die Benennung von Strassen gemäss Art. 3 lit. f der eidgenössischen
-Verordnung über die geografischen Namen (GeoNV) 14 und die Häusernummerierung ist Sache des Gemeinderates.
+Verordnung über die geografischen Namen (GeoNV)14 und die Häusernummerierung ist Sache des Gemeinderates.
 2 Er berücksichtigt nach Möglichkeit begründete Wünsche; wo möglich
 sind geografische Namen der amtlichen Vermessung zu übernehmen.
 3 Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung15.
@@ -1869,7 +2030,19 @@ Unterhalt von Gebäuden und Grundstücken
 2 Der Gemeinderat kann von der Grundeigentümerin oder vom Grundeigentümer verlangen:
 1. zerfallene Gebäude oder Bauruinen abzubrechen und das Terrain
 dem ursprünglichen Zustand anzupassen; oder
-2. Umgebungsarbeiten binnen zwölf Monaten nach der Abnahme der
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+37
+
+611.1
+2.
+
+Planungs- und Baugesetz, PBG
+
+Umgebungsarbeiten binnen zwölf Monaten nach der Abnahme der
 Baute oder Anlage fertig zu erstellen.
 
 Art. 99
@@ -1885,16 +2058,6 @@ der kommunalen Bauvorschriften eine unzumutbare Härte bedeuten
 würde;
 2. bei der Änderung bestehender rechtswidriger Bauten, wenn die Änderung gesamthaft gesehen zu einer besseren Nutzung des vorhandenen umbauten Raumes führt; oder
 3. wenn die Einhaltung gesetzlicher Bestimmungen im Einzelfall zu einer offensichtlich unzweckmässigen Lösung führen würde.
-
-34
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 2 Ausnahmen dürfen die öffentlichen Interessen nicht wesentlich verletzen und dem Sinn und Zweck des Bau- und Zonenreglements nicht zuwiderlaufen.
 3 Unter den gleichen Voraussetzungen kann der Gemeinderat im Einzelfall mit Genehmigung der Direktion Ausnahmen von kantonalen Bauvorschriften bewilligen.
 
@@ -1918,6 +2081,16 @@ Art. 101
 Rechtliche Sicherung
 
 1 Zufahrten über Privatgrundstücke sind durch Eintrag im Grundbuch sicherzustellen.
+
+38
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
 2 Die Änderung oder Löschung dieses Eintrags bedarf der Genehmigung des Gemeinderates.
 
 C.
@@ -1940,50 +2113,87 @@ Abstand gemäss Art. 118 ff. oder der Spezialgesetzgebung zu berücksichtigen is
 
 2 Über diese Begrenzungen dürfen keine Gebäudeteile hinausragen, mit
 Ausnahme von:
-1. Kamine um höchstens 2 m;
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-35
-
-611.1
-2.
-3.
-
-Planungs- und Baugesetz, PBG
-
-technisch bedingten Dachaufbauten um höchstens 1 m;
-Dachvorsprüngen mit einer horizontalen Ausladung um höchstens
-1 m.
-
-Abgrabungen sind zulässig:
-1. bis 3 m unter das Niveau des massgebenden Terrains auf höchstens
-der Hälfte der nicht überbauten anrechenbaren Grundstücksfläche;
-2. bis auf das Strassenniveau für Hauseingänge und Garageneinfahrten mit höchstens einem Drittel der Gebäudelänge oder bis zu 5 m.
-3
+1. Kaminen um höchstens 2 m;
+2. technisch bedingten Dachaufbauten um höchstens 1 m;
+3.56 nicht begehbaren Dachvorsprüngen mit einer horizontalen Ausladung um höchstens 1.3 m;
+4.56 vorspringenden Gebäudeteilen.
+3 Abgrabungen sind bis 3 m beziehungsweise für Hauseingänge und
+Garageneinfahrten einschliesslich der dazugehörigen Rampen bis 4 m
+unter das Niveau des massgebenden Terrains auf höchstens der Hälfte
+der nicht überbauten anrechenbaren Grundstücksfläche zulässig.56
+4 Das massgebende Terrain kann aus planerischen oder erschliessungstechnischen Gründen in Sondernutzungsplanungs- oder Baubewilligungsverfahren abweichend vom natürlich gewachsenen Geländeverlauf festgelegt werden. Diese Festlegung bedarf der Zustimmung der Direktion.56
 
 Art. 103
 
 2. bei Giebelbauten
 
-Bei Giebelbauten kann die zulässige Gesamthöhe in einem Punkt des
+1 Bei Giebelbauten kann die zulässige Gesamthöhe in einem Punkt des
 mittleren Drittels der Gebäudelänge oder der Gebäudebreite um höchstens 2 m überschritten werden, wenn die beiden anderen Gebäudeseiten
 die zulässige Gesamthöhe um mindestens dasselbe Mass unterschreiten.
+2 Erlässt eine Gemeinde für eine genau bestimmte Zone Vorschriften
+zur Dachgestaltung, kann sie das Recht gemäss Abs. 1 für diese Zone
+im Bau- und Zonenreglement ausschliessen.56
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+39
+
+611.1
 Art. 104
 
-3. kommunale Bebauungsvorschriften
+Planungs- und Baugesetz, PBG
+
+3. kommunale Bebauungsvorschriften56
 
 1 Die Gemeinden bestimmen im Bau- und Zonenreglement für Bauzonen:
 1. eine maximale Gesamthöhe;
-2. eine maximale und eine minimale Überbauungsziffer; diese kann mit
-einer Grünflächenziffer ergänzt werden.
+2. eine maximale und eine minimale Überbauungsziffer;
+3. einen Höchstanteil an Hauptbauten gemäss Art. 104a Abs. 2;
+4. einen Höchstanteil an Nebenbauten und Hauptbauten gemäss
+Art. 104a Abs. 3.
 2 Sie können im Bau- und Zonenreglement die Bebaubarkeit von Grundstücken ergänzend regeln, indem sie in einzelnen Bauzonen:
-1. eine minimale Gesamthöhe;
-2. eine maximale Gebäudelänge; oder
+1. eine minimale Gesamthöhe vorsehen;
+2. eine maximale Gebäudelänge festlegen;
 3. den Mehrlängenzuschlag gemäss Art. 110 bereits für Gebäude mit
-einer Fassadenflucht von mehr als 25 m vorsehen.
+einer Fassadenflucht von mehr als 25 m vorsehen;
+4. eine Grünflächenziffer vorsehen;
+5. das zulässige Mass bei Abgrabungen zusätzlich begrenzen; oder
+6. die höhenmässige Bebaubarkeit in steilen Hanglagen zusätzlich begrenzen.
+3 Die Gemeinden können im Bau- und Zonenreglement bei bestimmten
+Zonen auf die Festlegung kommunaler Bebauungsvorschriften verzichten. Ein Verzicht ist zulässig bei:
+1. Zonen für öffentliche Zwecke, Zonen für Sport- und Freizeitanlagen,
+Grünzonen und Verkehrszonen, wenn für die jeweilige Zone kein
+fester Grenzabstand gemäss Art. 110 Abs. 4 festgelegt ist;
+2. Zonen, in denen grundsätzlich keine Bauten über das massgebende
+Terrain hinausragen dürfen;
+3. allen Zonen, in denen eine Pflicht zur Erstellung eines Bebauungsplans besteht.
+
+40
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+Art. 104a
+
+611.1
+
+4. Unterteilung der Überbauungsziffer56
+
+1 Die Bebaubarkeit wird durch folgende zwei Prozentsätze eingeschränkt:
+1. Höchstanteil an Hauptbauten;
+2. Höchstanteil an Nebenbauten und Hauptbauten, der auch den Prozentsatz gemäss Ziff. 1 umfasst.
+2 Der Höchstanteil an Hauptbauten legt fest, welcher prozentuale Anteil
+der maximal zulässigen anrechenbaren Gebäudefläche höchstens mit
+Gebäuden oder Teilen von Gebäuden bebaut werden darf, die mehr als
+4.5 m über das massgebende Terrain hinausragen.
+3 Der Höchstanteil an Nebenbauten und Hauptbauten legt fest, welcher
+prozentuale Anteil der maximal zulässigen anrechenbaren Gebäudefläche höchstens mit Gebäuden oder Teilen von Gebäuden bebaut werden
+darf, die mehr als 1.5 m über das massgebende beziehungsweise tiefer
+gelegte Terrain hinausragen.
 
 Art. 105
 
@@ -1996,31 +2206,27 @@ liegen;
 2. das belastete und das begünstigte Grundstück der gleichen Bauzonenart angehören;
 3. die Überbauungsziffer beim begünstigten Grundstück um höchstens
 einen Fünftel erhöht wird;
-
-36
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-4.
-5.
-6.
+4. die Grünflächenziffer beim begünstigten Grundstück um höchstens
+einen Fünftel gesenkt wird;
+5. die Bauten und Anlagen auf dem belasteten Grundstück durch die
+Nutzungsübertragung nicht baurechtswidrig werden; und
+6. die übrigen Bauvorschriften einer Nutzungsübertragung nicht entgegenstehen.
 2
 
-611.1
-
-die Grünflächenziffer beim begünstigten Grundstück um höchstens
-einen Fünftel gesenkt wird;
-die Bauten und Anlagen auf dem belasteten Grundstück durch die
-Nutzungsübertragung nicht baurechtswidrig werden; und
-die übrigen Bauvorschriften einer Nutzungsübertragung nicht entgegenstehen.
 Kettenübertragungen sind nicht zulässig.
 
 3 Die Nutzungsübertragung über Strassen und kleinere Gewässer hinweg ist zulässig.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+41
+
+611.1
 Art. 106
+
+Planungs- und Baugesetz, PBG
 
 2. in Sondernutzungsplangebieten
 
@@ -2040,21 +2246,14 @@ Art. 108
 
 Nutzungsziffern bei Parzellierungen
 
-1 Wird ein bereits überbautes Grundstück geteilt, hat das Grundbuchamt
+Wird ein bereits überbautes Grundstück geteilt, hat das Grundbuchamt
 dem Gemeinderat davon Kenntnis zu geben.
+1
+
 2 Der Gemeinderat stellt die tatsächlich beanspruchten Nutzungsziffern
-der einzelnen Grundstücke fest. Er verfügt die erforderlichen Nutzungsübertragungen, wenn die zulässige Nutzungsziffer bei einzelnen Grundstücken überschritten ist; die Beschränkung gemäss Art. 105 ist nicht anwendbar.
+der einzelnen Grundstücke fest. Er verfügt die erforderlichen Nutzungsübertragungen, wenn die zulässige Nutzungsziffer bei einzelnen Grundstücken überschritten ist; die Beschränkung gemäss Art. 105 ist nicht
+anwendbar.
 3 Die Nutzungsübertragung ist gemäss Art. 107 im Grundbuch anzumerken.
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-37
-
-611.1
-
-Planungs- und Baugesetz, PBG
 
 D.
 
@@ -2070,30 +2269,44 @@ Mehrere Abstände
 
 Kommen mehrere Abstandsvorschriften zur Anwendung, sind sämtliche
 Abstände einzuhalten.
+
+42
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 2.
+
+611.1
 
 Grenzabstand
 
 Art. 110
 
-Messweise, Grundabstand, Mehrlängenzuschlag
+Grundabstand, Mehrlängenzuschlag56
 
-1 Der Grenzabstand ist die kürzeste horizontale Entfernung zwischen
-der Grundstücksgrenze und der projizierten Fassadenlinie des äussersten Gebäude- beziehungsweise Anlageteils; er setzt sich zusammen aus
-dem Grundabstand und dem Mehrlängenzuschlag.
+1 Der Grenzabstand setzt sich zusammen aus dem Grundabstand und
+dem Mehrlängenzuschlag; vorbehalten bleiben Baulinien und die speziellen Grenzabstände gemäss Art. 111 ff.
 2 Der Grundabstand beträgt einen Drittel der zonengemässen Gesamthöhe, mindestens jedoch 3 m und höchstens 10 m.
-3 Bei Gebäuden mit einer Gebäudelänge beziehungsweise einer Gebäudebreite von über 40 m Länge beträgt der Mehrlängenzuschlag einen
+3 Bei Gebäuden mit einer Gebäudelänge beziehungsweise einer Gebäudebreite von über 40 m Länge beträgt der Mehrlängenzuschlag ein
 Zehntel der Mehrlänge. Er beträgt höchstens 4 m.
+4 Die Gemeinden können im Bau- und Zonenreglement für genau bestimmte Zonen, in denen eine bauliche Verdichtung angestrebt wird, feste
+Grenzabstände von mindestens 3 m und höchstens 10 m festlegen.
 
 Art. 111
 
 Spezielle Grenzabstände
-1. Kleinbauten, Unterniveaubauten,
-unterirdische Bauten
+1. Kleinbauten, Unterniveaubauten, unterirdische
+Bauten, Nebenbauten56
 
 Der Grenzabstand beträgt:
-1. bei Kleinbauten 2 m;
-2. bei Unterniveaubauten und unterirdischen Bauten 1 m.
+1. für Kleinbauten 2 m;
+2. für Gebäudeteile von Unterniveaubauten, die über das massgebende Terrain hinausragen, 2 m;
+3. für die übrigen Gebäudeteile von Unterniveaubauten und für unterirdische Bauten 1 m;
+4. für weitere Gebäude und Gebäudeteile, die höchstens 4.5 m über
+das massgebende Terrain hinausragen, 3 m.
 Art. 112
 
 2. Einfriedungen
@@ -2104,19 +2317,18 @@ werden.
 2 Übersteigen künstliche Einfriedungen dieses Höhenmass, sind sie um
 ihre Mehrhöhe von der Grenze zurückzusetzen. Sie dürfen die Höhe von
 3 m nicht überschreiten.
-
-38
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-611.1
-
 3 Für Grünhäge und Hecken gelten die Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch13.
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+43
+
+611.1
 Art. 113
+
+Planungs- und Baugesetz, PBG
 
 3. Terrainveränderungen
 
@@ -2158,25 +2370,21 @@ Ausnahmebewilligung
 2. bei Industrie- und Gewerbebauten innerhalb ihrer Anlage;
 3. bei schwierigem Baugelände;
 4. zur Erhaltung architektonisch oder historisch wertvoller Ortsteile;
+5. für Wärmedämmungen bei bestehenden Gebäuden;
+6. innerhalb von Sondernutzungsplangebieten;
+7. für Lärmschutzeinrichtungen;
 
-Stand: 1. Juni 2018
+44
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-39
-
-611.1
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-5.
-6.
-7.
+611.1
+
 8.
 
-für Wärmedämmungen bei bestehenden Gebäuden;
-innerhalb von Sondernutzungsplangebieten;
-für Lärmschutzeinrichtungen;
 für zeitlich befristete Bauten, wobei gegenüber den Nachbargrundstücken die ordentlichen Abstände einzuhalten sind;
 9. bei Bauten auf dem gleichen Grundstück; oder
 10. in ausserordentlichen Fällen, wenn die Einhaltung der ordentlichen
@@ -2209,16 +2417,7 @@ Diese ist zu erteilen, wenn die Voraussetzungen gemäss Art. 116 Abs. 2
 eingehalten sind.
 3 Die Vereinbarung ist im Grundbuch als Grunddienstbarkeit einzutragen.
 
-40
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 5.
-
-611.1
 
 Andere Abstände
 
@@ -2227,6 +2426,16 @@ Art. 118
 Messweise
 
 Die anderen Abstände bemessen sich aufgrund der jeweiligen Entfernung zwischen der projizierten Fassadenlinie des äussersten, für den
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+45
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
 Grenzabstand massgebenden Gebäude- beziehungsweise Anlageteils
 und:
 1. dem Fahrbahnrand einschliesslich Radstreifen beim Strassenabstand;
@@ -2275,27 +2484,27 @@ für Hochbauten, Unterniveaubauten und Kleinbauten gemäss Art. 3 Abs. 1 Ziff. 2
 2 In Ausnahmefällen kann der Gemeinderat beim Vorliegen besonderer
 Verhältnisse mit Genehmigung des für den Wald zuständigen Amtes in
 Abweichung von Abs. 1 Ziff. 1 einen geringeren Abstand bewilligen.
-3 Die Genehmigung darf nur erteilt werden, wenn:
 
-Stand: 1. Juni 2018
+Die Genehmigung darf nur erteilt werden, wenn:
+die Erhaltung des Waldes und seiner Funktionen nicht gefährdet ist;
+und
+2. die Grundeigentümerin oder der Grundeigentümer mit der Waldeigentümerin oder dem Waldeigentümer eine Vereinbarung über die
+dauerhafte Waldrandpflege und über die Mehrkosten für die Holzerei
+getroffen hat; die Vereinbarung ist im Grundbuch anzumerken.
+3
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-41
-
-611.1
 1.
-2.
+
+46
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-die Erhaltung des Waldes und seiner Funktionen nicht gefährdet ist;
-und
-die Grundeigentümerin oder der Grundeigentümer mit der Waldeigentümerin oder dem Waldeigentümer eine Vereinbarung über die
-dauerhafte Waldrandpflege und über die Mehrkosten für die Holzerei
-getroffen hat; die Vereinbarung ist im Grundbuch anzumerken.
-
 Art. 121
+
+611.1
 
 Gewässerraumabstand
 1. Grundsätze
@@ -2313,6 +2522,15 @@ Art. 122
 Gewässer angewiesen sind, kann der Gemeinderat die Herabsetzung oder Aufhebung des Gewässerraumabstandes bewilligen; diese Bewilligung bedarf der Genehmigung der Direktion.
 2 Der Gemeinderat erteilt Ausnahmebewilligungen für Bauten und Anlagen im Gewässerraum; sie bedürfen der Genehmigung der Direktion.
 
+Art. 122a
+
+Gewässerabstand55
+
+1 Ist weder ein Gewässerraum noch ein Abflussweg beziehungsweise
+eine entsprechende Zone festgelegt, beträgt der von abflussverändernden Bauten freizuhaltende Abstand 7 m vom Gewässerrand; vorbehalten
+bleiben abweichende bundesrechtliche Bestimmungen.
+2 Der Gemeinderat kann gemäss Art. 122 Abs. 1 Ausnahmen bewilligen.
+
 Art. 123
 
 Abstand gegenüber Bahnlinien
@@ -2329,23 +2547,21 @@ Erstellungspflicht, Aufhebung
 1 Bei der Errichtung von Bauten oder Anlagen sind unter Vorbehalt von
 Art. 126 Abstellplätze für Fahrzeuge zu erstellen.
 2 Bei der Änderung von Bauten und Anlagen sind zusätzliche Abstellplätze zu erstellen, wenn mehr Abstellplätze als bisher erforderlich sind.
-3 Der Gemeinderat kann bei bestehenden Bauten und Anlagen unabhängig von baulichen Massnahmen die Aufhebung von Abstellplätzen für
-Fahrzeuge anordnen, wenn:
 
-42
+Stand: 1. Juni 2019
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-1.
-2.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+47
 
 611.1
 
-der bisherige Zustand regelmässig Verkehrsstörungen bewirkt; und
-die Verpflichtung zumutbar ist.
+Planungs- und Baugesetz, PBG
+
+3 Der Gemeinderat kann bei bestehenden Bauten und Anlagen unabhängig von baulichen Massnahmen die Aufhebung von Abstellplätzen für
+Fahrzeuge anordnen, wenn:
+1. der bisherige Zustand regelmässig Verkehrsstörungen bewirkt; und
+2. die Verpflichtung zumutbar ist.
 
 Art. 125
 
@@ -2385,18 +2601,20 @@ Gemeinschaftsanlagen, Erstellungspflicht
 die Beteiligung an solchen können vom Gemeinderat im Baubewilligungsverfahren verfügt werden, wenn:
 1. ein öffentliches Interesse, insbesondere des Verkehrs, des Schutzes
 von Wohngebieten, Luft, Gewässern oder geschützten Objekten der
-Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht; oder
-2. wenn die Schaffung von Abstellplätzen wegen der örtlichen Verhältnisse nicht möglich oder nicht zumutbar ist.
 
-Stand: 1. Juni 2018
+48
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-43
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+2.
 
 611.1
 
-Planungs- und Baugesetz, PBG
+Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht; oder
+wenn die Schaffung von Abstellplätzen wegen der örtlichen Verhältnisse nicht möglich oder nicht zumutbar ist.
 
 2 Diese Verfügungen schliessen das Verbot ein, auf den betreffenden
 Grundstücken Abstellplätze zu schaffen. Zulässig sind Abstellplätze für:
@@ -2435,16 +2653,16 @@ vorgesehenen öffentlichen Anlage und deren Art; und
 
 1.
 
-44
+Stand: 1. Juni 2019
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-F.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+49
 
 611.1
+F.
+
+Planungs- und Baugesetz, PBG
 
 Gestaltung
 
@@ -2465,11 +2683,11 @@ Art. 132
 Allgemeine Anforderungen
 
 1 Bauten und Anlagen sowie technische Einrichtungen sind nach den
-allgemeinen Regeln der Baukunde und dem Stand der Technik in Konstruktion und Material so zu erstellen, zu betreiben und zu unterhalten,
-dass:
+allgemeinen Regeln der Baukunde und dem Stand der Technik in Konstruktion, Material und Konzeption so zu erstellen, zu betreiben und zu
+unterhalten, dass:
 1. sie die für ihren Zweck notwendige Festigkeit und Feuersicherheit
-aufweisen;
-2. weder Menschen noch Tiere oder Sachen gefährdet werden.
+aufweisen; und
+2. weder Menschen noch Tiere oder Sachen gefährdet werden.56
 2 Der Gemeinderat fordert die Grundeigentümerinnen oder die Grundeigentümer unter Androhung der Ersatzvornahme auf, binnen der von ihm
 gesetzten Frist die erforderlichen Massnahmen zu ergreifen; er kann insbesondere die Benützung und den Betrieb von Bauten, Anlagen und
 technischen Einrichtungen verbieten, wenn die Gesundheit oder die Sicherheit der Benützerinnen und Benützer oder der Allgemeinheit nicht
@@ -2487,16 +2705,16 @@ Stand der Technik entsprechenden Massnahmen zu treffen, die:
 1. zum Schutze von Menschen, Tieren und Sachen erforderlich sind;
 oder
 
-Stand: 1. Juni 2018
+50
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-45
-
-611.1
-2.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
+
+2.
+
+611.1
 
 übermässige Einwirkungen auf die Nachbarschaft und die Verkehrsteilnehmerinnen und Verkehrsteilnehmer vermeiden.
 
@@ -2535,16 +2753,16 @@ einzelnen Wohneinheiten muss an deren Bedürfnisse anpassbar sein.
 3 Gebäude mit mehr als 30 Arbeitsplätzen müssen für Menschen mit Behinderungen zugänglich und im Innern an deren Bedürfnisse anpassbar
 sein.
 
-46
+Stand: 1. Juni 2019
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-Art. 136
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+51
 
 611.1
+Art. 136
+
+Planungs- und Baugesetz, PBG
 
 2. Verhältnismässigkeit, Vollzug
 
@@ -2585,26 +2803,44 @@ Besitzstandsgarantie
 
 Art. 139
 
-Innerhalb der Bauzone
+Innerhalb der Bauzone56
 
 1 Bestehende Bauten und Anlagen innerhalb der Bauzone, die dem
 Zweck der Nutzungszone oder den baupolizeilichen Bestimmungen widersprechen, dürfen erhalten und zeitgemäss erneuert werden.
-2 Wenn keine überwiegenden öffentlichen und privaten Interessen entgegenstehen, dürfen:
-1. bestehende Bauten und Anlagen, die dem Zweck der Nutzungszone
-widersprechen, massvoll erweitert werden;
+2
 
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-47
-
-611.1
+1.
 2.
+3
+
+52
+
+Sie können massvoll erweitert oder teilweise geändert werden, wenn:
+sie rechtmässig erstellt oder geändert worden sind; und
+keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+Sie können wiederaufgebaut werden, wenn:
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-bestehende Bauten und Anlagen, die den baupolizeilichen Bestimmungen widersprechen, neubauähnlich umgebaut und massvoll erweitert werden.
+1.
+2.
+3.
+
+611.1
+
+sie rechtmässig erstellt oder geändert worden sind;
+sie durch höhere Gewalt ganz oder teilweise zerstört worden sind;
+sie im Zeitpunkt der Zerstörung nutzbar waren und an ihrer Nutzung
+ein ununterbrochenes Interesse besteht;
+dem Wiederaufbau kein überwiegendes öffentliches oder privates
+Interesse entgegensteht; und
+das Baugesuch für den Wiederaufbau binnen dreier Jahre seit der
+Zerstörung eingereicht wird.
+
+4.
+5.
 
 Art. 140
 Ausserhalb der Bauzone
@@ -2636,22 +2872,25 @@ Baubewilligungsverfahren
 
 1.
 
-Vorentscheid
+Vorabklärung55
 
 Art. 142
 
-Begriff, Verbindlichkeit, Geltungsdauer
+Begriff55
 
-1 Der Gemeinderat erlässt auf Gesuch hin zur Abklärung wichtiger Bauund Nutzungsfragen einen Vorentscheid.
-2
+1 Der Gemeinderat kann vor Einreichung eines Baugesuchs zur Abklärung wichtiger Bau- und Nutzungsfragen ersucht werden.
+2 Vorabklärungen des Gemeinderates stellen keine verbindlichen Entscheide dar.
 
-Dieser ist einzig für die am Verfahren beteiligten Parteien verbindlich.
+Stand: 1. Juni 2019
 
-3
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+53
 
-Die Geltungsdauer des Vorentscheids richtet sich nach Art. 159.
-
+611.1
 2.
+
+Planungs- und Baugesetz, PBG
 
 Ordentliches Verfahren
 
@@ -2661,16 +2900,7 @@ Baugesuch
 
 Der Regierungsrat regelt in der Verordnung die Anforderungen an das
 Baugesuch.
-48
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 144
-
-611.1
 
 Überprüfung des Baugesuchs, Mängelbehebung
 1. Grundsatz
@@ -2706,7 +2936,16 @@ veröffentlichen und zusammen mit den Beilagen während 20 Tagen zur
 öffentlichen Einsicht auf der Gemeindekanzlei aufzulegen.
 2 Während der Auflagefrist kann beim Gemeinderat schriftlich, begründet und mit Anträgen Einwendung erhoben werden.
 
+54
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 148
+
+611.1
 
 Baugespann
 1. allgemeine Bestimmungen
@@ -2715,21 +2954,11 @@ Baugespann
 sofern sie neu erstellt werden oder sich ihre äussere Form verändert.
 2
 
-Der Regierungsrat regelt in einer Verordnung:
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-49
-
-611.1
 1.
 2.
 3.
 
-Planungs- und Baugesetz, PBG
-
+Der Regierungsrat regelt in einer Verordnung:
 die Ausführungsweise der Aussteckung;
 die Erleichterungen; und
 die Ausnahmen in Sondernutzungsplangebieten.
@@ -2765,26 +2994,28 @@ die Direktion weiterzuleiten, wenn für ein Bauvorhaben neben der kommunalen Bau
 die erforderlichen Bewilligungen und Vernehmlassungen ein.
 
 Art. 151
+1
 
 2. kantonale Gesamtstellungnahme,
 kantonale Gesamtbewilligung
 
 Die Direktion:
-erstellt gestützt auf die kantonalen Vernehmlassungen die kantonale
-Gesamtstellungnahme;
-2. entscheidet gestützt auf die kantonalen Bewilligungen über die kantonale Gesamtbewilligung.
-1
 
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+55
+
+611.1
 1.
-
-50
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
+2.
 
 Planungs- und Baugesetz, PBG
 
-611.1
+erstellt gestützt auf die kantonalen Vernehmlassungen die kantonale
+Gesamtstellungnahme;
+entscheidet gestützt auf die kantonalen Bewilligungen über die kantonale Gesamtbewilligung.
 
 2 Bestehen zwischen kantonalen Vernehmlassungen oder Bewilligungen Widersprüche, sind sie in der kantonalen Gesamtstellungnahme beziehungsweise in der kantonalen Gesamtbewilligung begründet inhaltlich
 aufeinander abzustimmen.
@@ -2825,37 +3056,34 @@ keine besonderen Auflagen und Bedingungen festgelegt werden.
 2 Soweit Ausnahmebewilligungen erteilt werden, sind sie in der Baubewilligung samt Auflagen und Bedingungen ausdrücklich festzuhalten und
 zu begründen.
 
-Stand: 1. Juni 2018
+56
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-51
-
-611.1
-3.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
+
+3.
+
+611.1
 
 Einfaches Verfahren
 
 Art. 154
 
-Voraussetzungen, Inhalt, Verfahren
+Voraussetzungen, Inhalt, Verfahren55
 
-1 Der Gemeinderat kann, sofern keine wesentlichen öffentlichen Interessen betroffen sind, die Durchführung des einfachen Baubewilligungsverfahrens gestatten:
-1. bei Bauten und Anlagen, die offensichtlich keine privaten Interessen
-Dritter berühren;
-2. für zeitlich befristete Bauten und Anlagen; oder
-3. bei Bauten, deren Baukosten unter 50‘000 Franken veranschlagt
-sind.
-
-Es ist dadurch gekennzeichnet, dass:
-dem Baugesuch nur ein Situationsplan und weitere sachdienliche
-Unterlagen beizulegen sind; und
-2. kein Baugespann auszustecken ist.
-2
-
-1.
+1 Der Gemeinderat kann bei Bauten und Anlagen das einfache Baubewilligungsverfahren gestatten, wenn:
+1. die Bauten und Anlagen zeitlich befristet sind oder deren Baukosten
+unter 50'000 Franken veranschlagt sind;
+2. offensichtlich keine privaten Interessen Dritter und keine wesentlichen öffentlichen Interessen berührt sind; und
+3. alle Anstösserinnen und Anstösser sowie alle allfällige weiteren betroffenen Grundeigentümerinnen und Grundeigentümer dem Baugesuch im Voraus unterschriftlich zugestimmt haben.
+2 Das einfache Baubewilligungsverfahren ist dadurch gekennzeichnet,
+dass:
+1. dem Baugesuch nur ein Situationsplan und weitere sachdienliche
+Unterlagen beizulegen sind;
+2. kein Baugespann auszustecken ist; und
+3. keine öffentliche Auflage des Baugesuchs und kein Einwendungsverfahren erfolgt.
 
 4.
 
@@ -2882,16 +3110,16 @@ wiederholen ist. Der Entscheid ist den Parteien, insbesondere den einwendenden P
 3 Planänderungen im einfachen Baubewilligungsverfahren sind nur zulässig, wenn das Bauvorhaben als Ganzes die Voraussetzungen gemäss
 Art. 154 erfüllt.
 
-52
+Stand: 1. Juni 2019
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-5.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+57
 
 611.1
+5.
+
+Planungs- und Baugesetz, PBG
 
 Baubeginn
 
@@ -2930,25 +3158,27 @@ Art. 159
 Grundsatz
 
 Die Baubewilligung erlischt, wenn:
-1. die Baute oder Anlage nicht binnen Jahresfrist, vom Tage des Eintritts der Rechtskraft der Baubewilligung oder im Falle einer Zivilklage vom Tage der rechtskräftigen Erledigung an gerechnet, begonnen wird; oder
+die Baute oder Anlage nicht binnen Jahresfrist, vom Tage des Eintritts der Rechtskraft der Baubewilligung oder im Falle einer Zivilklage vom Tage der rechtskräftigen Erledigung an gerechnet, begonnen wird; oder
 2. die Bauarbeiten unterbrochen beziehungsweise über unverhältnismässig lange Zeit erstreckt wurden und innerhalb einer vom Gemeinderat mittels Verfügung festzusetzenden Frist nicht vollendet
 werden.
 1
+
+1.
 
 2 Der Gemeinderat kann die Gültigkeit einer Baubewilligung höchstens
 zweimal um höchstens je ein Jahr erstrecken; der Regierungsrat regelt in
 einer Verordnung die Voraussetzungen für die Verlängerung der Geltungsdauer.
 
-Stand: 1. Juni 2018
+58
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-53
-
-611.1
-7.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
+
+7.
+
+611.1
 
 Meldepflicht, Baukontrolle
 
@@ -2995,20 +3225,20 @@ Sicherstellung von Auflagen
 1.
 2.
 
-54
-
 Diese darf nicht höher angesetzt werden, als:
 die Kosten, welche die Ersatzvornahme ausmachen würden; oder
 das massgebende Interesse schätzungsweise wert ist.
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
+Stand: 1. Juni 2019
 
-Planungs- und Baugesetz, PBG
-
-VIII.
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+59
 
 611.1
+VIII.
+
+Planungs- und Baugesetz, PBG
 
 AUFSICHT
 
@@ -3034,12 +3264,12 @@ festgelegten, bis zum Baubeginn zu erfüllenden Bedingungen, nicht
 nachgekommen worden ist; oder
 3. die Ausführung der Bauten und Anlagen nicht der Baubewilligung
 oder den genehmigten Plänen entspricht.
-2 Mit dem Erlass der Verfügung sind die Straffolgen gemäss Art. 292
-des Schweizerischen Strafgesetzbuches18 anzudrohen.
 1
 
 1.
 
+2 Mit dem Erlass der Verfügung sind die Straffolgen gemäss Art. 292
+des Schweizerischen Strafgesetzbuches18 anzudrohen.
 3 Beschwerden gegen Einstellungsverfügungen haben keine aufschiebende Wirkung.
 
 Art. 166
@@ -3047,13 +3277,12 @@ Art. 166
 Anmerkung öffentlich-rechtlicher
 Eigentumsbeschränkungen
 
-Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung2, dieses
-Gesetzes oder der sich darauf stützenden Bestimmungen hat die Behörde oder Amtsstelle ihre Massnahmen, Auflagen und Bedingungen als
-öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1
-des Gesetzes über das Grundbuch19 auf Kosten der Gesuchstellerin oder
-des Gesuchstellers im Grundbuch des Baugrundstücks anmerken zu lassen.
-1
-
+2
+1 Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung , dieses
+Gesetzes oder der sich darauf stützenden Bestimmungen hat die Behörde oder Amtsstelle ihre Massnahmen, Auflagen und Bedingungen mit
+längerdauernder Wirkung als öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das Grundbuch19 auf
+Kosten der Gesuchstellerin oder des Gesuchstellers im Grundbuch des
+Baugrundstücks anmerken zu lassen.55
 2 Fällt die Eigentumsbeschränkung dahin, veranlasst die Behörde oder
 Amtsstelle die Löschung der Anmerkung.
 
@@ -3061,21 +3290,20 @@ Art. 167
 
 Wiederherstellung des gesetzmässigen Zustandes
 
-Wer einer gestützt auf die Raumplanungsgesetzgebung 2 oder dieses
+Wer einer gestützt auf die Raumplanungsgesetzgebung2 oder dieses
 Gesetz erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder
 Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu
 beseitigen.
 1
 
-Stand: 1. Juni 2018
+60
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-55
-
-611.1
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
+
+611.1
 
 2 Der Gemeinderat hat nach den Bestimmungen der Verwaltungsrechtspflegegesetzgebung20 für die Wiederherstellung des gesetzmässigen Zustandes zu sorgen.
 3 Für die entstehenden Kosten steht der Gemeinde an der Liegenschaft
@@ -3116,10 +3344,13 @@ erfolgter Zustellung beim Regierungsrat Beschwerde erhoben werden.49
 3 Bei der Koordination baurechtlicher Verfahren und für die übrigen
 Rechtsmittelbestimmungen gilt das Verwaltungsrechtspflegegesetz20.53
 
-56
+Stand: 1. Juni 2019
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+61
+
+611.1
 
 Planungs- und Baugesetz, PBG
 
@@ -3131,10 +3362,8 @@ Art. 170
 
 Legitimation, Behördenbeschwerde
 
-611.1
-
 1 Die Befugnis zur Einreichung von Einwendungen und Beschwerden
-richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 20.
+richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege20.
 2
 
 ...49
@@ -3172,16 +3401,16 @@ Busse verurteilt.
 der Tat, spätestens aber nach fünf Jahren seit der letzten strafbaren
 Handlung.
 
-Stand: 1. Juni 2018
+62
 
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-57
-
-611.1
-Art. 172
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
 
 Planungs- und Baugesetz, PBG
+
+Art. 172
+
+611.1
 
 Anzeigepflicht
 
@@ -3206,9 +3435,11 @@ Art. 175
 
 2. Auszonung von eingezontem Bauland
 
-Bauland mit einer Fläche von 3‘000 m2, das rechtskräftig einer Wohnzone oder einer Wohn- und Gewerbezone zugewiesen ist und auf dem
-mit dem Bau nicht binnen zehn Jahren nach dem gemeindeweisen Inkrafttreten dieses Gesetzes begonnen wird, ist im Rahmen der nächsten,
-ordentlichen Revision der Zonenplanung einer Nichtbauzone zuzuweisen.
+Zusammenhängendes Bauland mit einer Fläche über 3‘000 m2, das
+rechtskräftig einer Wohnzone oder einer Wohn- und Gewerbezone zugewiesen ist und auf dem mit dem Bau nicht binnen zehn Jahren nach dem
+gemeindeweisen Inkrafttreten dieses Gesetzes begonnen wird, ist im
+Rahmen der nächsten, ordentlichen Revision der Zonenplanung einer
+Nichtbauzone zuzuweisen.56
 1
 
 2 Diese Frist steht still, wenn sich der Baubeginn aus Gründen verzögert,
@@ -3231,31 +3462,79 @@ Art. 176
 
 Die beim Inkrafttreten dieses Gesetzes bestehenden Ausnützungsübertragungen sind im Baubewilligungs- und Sondernutzungsplanverfahren
 sowohl auf den berechtigten wie auch auf den belasteten Grundstücken
-58
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+63
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
+bei der Einhaltung der Nutzungsziffern verhältnismässig zu berücksichtigen.
+Art. 177
+
+4. Anpassung von Zonenplänen, sowie Bau- und
+Zonenreglementen54
+
+1 Die Gemeinden haben ihre Zonenpläne sowie die Bau- und Zonenreglemente bis am 1. Januar 2023 an die Bestimmungen dieses Gesetzes
+anzupassen.
+2 Art. 18 ist nicht anwendbar, wenn Zonenpläne sowie Bau- und Zonenreglemente zur Anpassung an dieses Gesetz öffentlich aufgelegt werden.
+3 Nach Ablauf der Frist für die Anpassung der Zonenpläne sowie Bauund Zonenreglemente beschliesst der Regierungsrat anstelle und auf
+Kosten der Gemeinden die nötigen Änderungen. Die Bestimmungen über
+das Verfahren für den Erlass kommunaler Nutzungspläne sind sinngemäss anwendbar.
+
+Art. 177a
+
+5. bestehende Sondernutzungspläne55
+
+1 Vor der Erteilung einer Baubewilligung in Gebieten mit einem Sondernutzungsplan ist dieser an das neue Recht anzupassen, wenn dessen
+verbindlicher Inhalt durch das Bauvorhaben beeinträchtigt wird.
+2 Können sich die Grundeigentümerinnen und Grundeigentümer bei der
+Anpassung eines Gestaltungsplanes nicht verständigen, sind Art. 41
+Abs. 1 und 2 anwendbar.
+3 Bauvorhaben in Gebieten mit einem Sondernutzungsplan können
+nach bisherigem Recht bewilligt werden, wenn:
+1. der Sondernutzungsplan bereits teilweise umgesetzt ist und das
+Baugesuch binnen zehn Jahren nach dem gemeindeweisen Inkrafttreten dieses Gesetzes gemäss Art. 207 Abs. 2 eingereicht wird; oder
+2. die öffentliche Auflage im Sondernutzungsplanungsverfahren vor
+dem gemeindeweisen Inkrafttreten begonnen hat und das Baugesuch binnen zehn Jahren nach Rechtskraft des Sondernutzungsplans eingereicht wird.
+
+Art. 177b
+
+6. bestehende Sondernutzungszonen55
+
+1 Bestehende Sondernutzungszonen können vorübergehend nach den
+bisherigen Bestimmungen gemäss Bau- und Zonenreglement weitergeführt werden, wenn:
+
+64
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
+1.
+2.
+
 611.1
 
-bei der Einhaltung der Nutzungsziffern verhältnismässig zu berücksichtigen.
-Art. 177
+die sofortige Überführung in eine Zone, welche diesem Gesetz entspricht, aufgrund öffentlicher Interessen nicht zweckmässig ist; und
+im Bau- und Zonenreglement eine Frist von längstens zehn Jahren
+zur Überführung in einen Bebauungsplan beziehungsweise in eine
+Zone, die diesem Gesetz entspricht, festgesetzt wird.
 
-4. Anpassung von Zonenplänen, Bau- und
-Zonenreglementen sowie Sondernutzungsplänen
+2 Baugesuche in diesen Sondernutzungszonen werden nach bisherigem Recht beurteilt.
 
-1 Die Gemeinden haben ihre Zonenpläne sowie die Bau- und Zonenreglemente bis am 1. Januar 2019 an die Bestimmungen dieses Gesetzes
-anzupassen.
-2 Art. 80 Abs. 6 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz; BauG)21 ist nicht anwendbar, wenn Zonenpläne sowie Bau- und Zonenreglemente zur Anpassung an dieses Gesetz öffentlich aufgelegt werden.
-3 Vor der Erteilung einer Baubewilligung in Gebieten mit einem Sondernutzungsplan ist dieser an das neue Recht anzupassen, wenn dessen
-verbindlicher Inhalt durch das Bauvorhaben beeinträchtigt wird. Ausgenommen sind Bauvorhaben in Gebieten mit teilweise umgesetztem Sondernutzungsplan; diese können bis spätestens 31. Dezember 2018 nach
-dem bisherigen Recht bewilligt werden. Verständigen sich die Grundeigentümerinnen und Grundeigentümer nicht, gelten Art. 41 Abs. 1 und 2
-sinngemäss.
-4 Nach Ablauf der Frist für die Anpassung der Zonenpläne sowie Bauund Zonenreglemente beschliesst der Regierungsrat anstelle und auf
-Kosten der Gemeinden die nötigen Änderungen. Die Bestimmungen über
-das Verfahren für den Erlass kommunaler Nutzungspläne sind sinngemäss anwendbar.
+Art. 177c
+
+7. Bauzonen im Seegebiet55
+
+1 Gebiete, die im Zeitpunkt des gemeindeweisen Inkrafttretens gemäss
+Art. 207 Abs. 2 PBG27 im Zonenplan einer Bauzone zugewiesen sind und
+seeseitig der Uferlinie liegen, gelten von Gesetzes wegen als Nichtbauzonen.
+2 Die Gemeinde hat den Zonenplan im Rahmen der nächsten ordentlichen Nutzungsplanungsrevision an die tatsächlichen Verhältnisse anzupassen.
 
 Art. 178
 
@@ -3267,17 +3546,7 @@ Abs. 2 werden für die entsprechende Gemeinde jeweils aufgehoben:
 2. die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über die
 Raumplanung und das öffentliche Baurecht (Bauverordnung;
 BauV)22.
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-59
-
-611.1
 Art. 179
-
-Planungs- und Baugesetz, PBG
 
 Änderung bisherigen Rechts
 1. Bürgerrechtsgesetz
@@ -3291,7 +3560,17 @@ Art. 180
 Die Vollziehungsverordnung vom 14. Juni 1969 zum Gesetz Über Erwerb
 und Verlust des Kantons- und des Gemeindebürgerrechts (Kantonale
 Bürgerrechtsverordnung, kBüV)24 wird wie folgt geändert: …
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+65
+
+611.1
 Art. 181
+
+Planungs- und Baugesetz, PBG
 
 3. Proporzgesetz
 
@@ -3314,7 +3593,7 @@ Art. 184
 6. Einführungsgesetz zum Zivilgesetzbuch
 
 Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen
-Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB) 13
+Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)13
 wird wie folgt geändert: …
 Art. 185
 
@@ -3328,28 +3607,29 @@ Art. 186
 
 Das Gesetz vom 19. Dezember 2012 über die Flurgenossenschaften
 (Flurgenossenschaftsgesetz, FlurG)29 wird wie folgt geändert: …
-60
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 187
-
-611.1
 
 9. Verwaltungsrechtspflegeverordnung
 
 Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung) 20
+und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)20
 wird wie folgt geändert: …
 Art. 188
 
 10. Enteignungsgesetz
 
 Das Gesetz vom 27. April 1975 über die Enteignung31 wird wie folgt geändert: …
+
+66
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 189
+
+611.1
 
 11. Enteignungsverordnung
 
@@ -3371,7 +3651,7 @@ Art. 192
 14. Zivilschutzgesetz
 
 Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung
-über den Zivilschutz (Zivilschutzgesetz) 33 wird wie folgt geändert: …
+über den Zivilschutz (Zivilschutzgesetz)33 wird wie folgt geändert: …
 Art. 193
 
 15. Feuerschutzverordnung
@@ -3391,16 +3671,7 @@ Art. 195
 
 Das Gesetz vom 24. April 1966 über den Bau und Unterhalt der Strassen
 (Strassengesetz)7 wird wie folgt geändert: …
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-61
-
-611.1
 Art. 196
-
-Planungs- und Baugesetz, PBG
 
 18. Strassenverordnung
 
@@ -3411,7 +3682,16 @@ Art. 197
 19. Wasserrechtsgesetz
 
 Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)38 wird wie folgt geändert: …
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+67
+
+611.1
 Art. 198
+
+Planungs- und Baugesetz, PBG
 
 20. Wasserrechtsverordnung
 
@@ -3430,7 +3710,7 @@ Art. 200
 15. kantonales Gewässerschutzgesetz
 
 Das Einführungsgesetz vom 1. April 2009 zum Bundesgesetz über den
-Schutz der Gewässer (Kantonales Gewässerschutzgesetz, kGSchG) 41
+Schutz der Gewässer (Kantonales Gewässerschutzgesetz, kGSchG)41
 wird wie folgt geändert: …
 Art. 201
 
@@ -3448,28 +3728,27 @@ Art. 203
 25. Bergregalgesetz
 
 Das Gesetz vom 29. April 1979 über die Gewinnung mineralischer Rohstoffe (Bergregalgesetz)44 wird wie folgt geändert: …
-
-62
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
 Art. 204
-
-611.1
 
 26. Bergregalverordnung
 
-Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die Gewinnung mineralischer Rohstoffe (Bergregalverordnung) 45 wird wie folgt
+Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die Gewinnung mineralischer Rohstoffe (Bergregalverordnung)45 wird wie folgt
 geändert: …
 Art. 205
 
 27. Gastgewerbeverordnung
 
 Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbeverordnung)46 wird wie folgt geändert: …
+68
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
 Art. 206
+
+611.1
 
 28. Markt- und Reisendengesetz
 
@@ -3481,11 +3760,10 @@ Inkrafttreten
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Es tritt gemeindeweise52 mit dem Inkrafttreten der neurechtlichen kommunalen Zonenpläne sowie Bau- und Zonenreglemente, spätestens am
-1. Januar 2019 in Kraft.
-2
-
-3 Art. 177 Abs. 1, 2 und 4 treten gemäss Art. 24 des Wahl- und Abstimmungsgesetzes26 in Kraft.
+2 Es tritt gemeindeweise mit dem Inkrafttreten der neurechtlichen kommunalen Zonenpläne sowie Bau- und Zonenreglemente, spätestens am
+1. Januar 2023 in Kraft.55
+3 Art. 177 tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes
+(WAG)9 in Kraft.55
 4 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens für Art. 150
 und 151 sowie die Art. 179-206 fest; er kann bei Bedarf weitere Bestimmungen vorzeitig in Kraft setzen und die entsprechenden Bestimmungen
 des bisherigen Rechts aufheben.
@@ -3516,22 +3794,11 @@ SR 814.20
 SR 721.100
 13
 NG 211.1
-2
-
-Stand: 1. Juni 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-63
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
 14
-
 SR 510.625
+15
 SR 510.62
+16
 NG 611.12
 17
 SR 151.3
@@ -3553,11 +3820,22 @@ NG 121.11
 NG 132.1
 26
 NG 132.2
+2
+
+Stand: 1. Juni 2019
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+69
+
+611.1
+
+Planungs- und Baugesetz, PBG
+
 27
+
 NG 611.1
-28
 NG 211.15
-29
 NG 211.4
 30
 NG 265.5
@@ -3610,10 +3888,22 @@ Gemeindeweises Inkrafttreten gemäss NG 611.111
 53
 Fassung gemäss Landratsbeschluss vom 28. Februar 2018, A 2018, 427, 981; in Kraft
 seit 1. Juni 2018
-15
-16
+54
+Fassung gemäss Landratsbeschluss vom 13. Juni 2018, A 2018, 1109, 1620; in Kraft
+seit 21. August 2018
+55
+Fassung gemäss Landratsbeschluss vom 13. Juni 2018, A 2018, 1109, 1623; in Kraft
+seit 1. Oktober 2018
+56
+Fassung gemäss Landratsbeschluss vom 13. Juni 2018, A 2018, 1109, 1623; gemeindeweises Inkrafttreten gemäss NG 611.111
+57
+SR 814.20, NG 631.1
+58
+SR 814.201
+28
+29
 
-64
+70
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
