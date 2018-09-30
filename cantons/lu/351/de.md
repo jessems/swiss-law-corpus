@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/54463/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/54464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Oktober 2017)
+vom 6. April 2004 (Stand 1. Oktober 2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über
-die Luzerner Polizei vom 27. Januar 19981, auf § 81 des Personalgesetzes vom 26. Juni
-20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009 3,
+gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1, auf § 81 des Personalgesetzes vom 26. Juni 20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz
+vom 6. November 20093,
 auf Antrag des Justiz- und Sicherheitsdepartementes, *
 beschliesst:
 
@@ -79,8 +78,8 @@ Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkor
 3
 Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften
 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19728 angefochten werden.
-Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS oder
-im Konkordat. *
+Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS, im
+Konkordat oder im Gesetz über die Luzerner Polizei. *
 4
 
 Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung
@@ -94,6 +93,36 @@ nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Auss
 6
 
 Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 10. *
+7
+
+Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend
+die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201611). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
+
+6
+7
+8
+9
+10
+11
+
+SR 120
+SRL Nr. 353
+SRL Nr. 40
+SRL Nr. 354
+SR 121
+SR 780.1
+
+Nr. 351
+
+3
+
+§ 2a *
+
+Zusammenarbeit
+Die Luzerner Polizei ist befugt, Vereinbarungen mit dem Bund, mit anderen Kantonen
+und Dritten abzuschliessen, sofern dabei keine hoheitlichen Aufgaben übertragen werden und die finanziellen Auswirkungen die Ausgabenkompetenz der Luzerner Polizei
+nicht übersteigen.
+1
 
 § 3
 
@@ -101,21 +130,18 @@ Information
 Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Luzerner Polizei erlassen.
 1
 
-6
-7
-8
-9
-10
+§ 3a *
 
-SR 120
-SRL Nr. 353
-SRL Nr. 40
-SRL Nr. 354
-SR 121
+Koordination Gefährdungsmeldungen
+Das Departementssekretariat des Justiz- und Sicherheitsdepartementes koordiniert die
+Zusammenarbeit zwischen der Luzerner Polizei, anderen Behörden sowie Dritten bei
+Gefährdungsmeldungen nach § 13b des Gesetzes über die Luzerner Polizei.
+1
 
-Nr. 351
+2
 
-3
+Innerhalb des Departementssekretariates sind einzig die Mitarbeitenden der Anlaufstelle Kantonales Bedrohungsmanagement berechtigt, die Personendaten gemäss § 13b des
+Gesetzes über die Luzerner Polizei einzusehen und zu bearbeiten.
 
 2 Dienstrechtliche Vorschriften
 § 4
@@ -149,6 +175,10 @@ die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen
 mitbringt.
 1
 
+4
+
+Nr. 351
+
 § 6
 
 Ausrüstung
@@ -160,7 +190,7 @@ leihweise ab.
 
 Besoldung
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das
-Staatspersonal vom 24. September 200211.
+Staatspersonal vom 24. September 200212.
 1
 
 3 Organisation
@@ -174,21 +204,12 @@ Kriminalpolizei,
 c. * Sicherheits- und Verkehrspolizei,
 d. * Technik und Logistik,
 e. * Stab,
-1
-
-11
-
-SRL Nr. 73a
-
-4
-
-Nr. 351
-
 f. * Human Resources Management.
 2
 Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
 Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder
 stellvertretende Kommandantin. *
+1
 
 § 8a *
 
@@ -213,26 +234,45 @@ Meggen: Meggen
 Root: Root, Gisikon, Honau
 5.
 Weggis: Weggis, Greppen, Vitznau
-c. * Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
+1
+
+12
+
+SRL Nr. 73a
+
+Nr. 351
+c. *
+
+d. *
+
+e.
+
+f.
+
+g.
+
+h.
+
+5
+
+Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
 und Gemeindeteilen:
 1.
 Reussbühl: Ortsteil Littau von Luzern
 2.
 Emmenbrücke: Emmen
 3. * Rothenburg: Rothenburg
-d. * Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Horw: Horw
 2.
 Kriens: Kriens
 3.
 Malters: Malters, Schwarzenberg
-e.
 Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
 2. * Eschenbach: Eschenbach, Inwil, Rain
 3. * Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
-f.
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
@@ -244,15 +284,6 @@ Triengen: Triengen, Büron, Schlierbach
 5.
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
-1
-
-Nr. 351
-g.
-
-h.
-
-5
-
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Willisau: Willisau, Gettnau, Hergiswil, Menznau
@@ -280,6 +311,10 @@ Grundsätze
 Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei
 ausüben, können bestimmte Dienstgrade zugewiesen werden.
 1
+
+6
+
+Nr. 351
 
 2
 
@@ -324,10 +359,6 @@ Dienstgrade zuständig.
 Zuordnung der Dienstgrade
 Den einzelnen Funktionen werden in der Regel folgende Grade zugeordnet:
 
-6
-
-Nr. 351
-
 Funktionen
 
 Dienstgrade
@@ -360,6 +391,10 @@ Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tie
 Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 1
 
+Nr. 351
+
+7
+
 2
 
 Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens
@@ -371,7 +406,7 @@ neuen Funktion angepasst werden.
 
 Einvernahme von Zeuginnen und Zeugen
 Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2
-Schweizerische Strafprozessordnung vom 5. Oktober 200712; StPO).
+Schweizerische Strafprozessordnung vom 5. Oktober 200713; StPO).
 1
 
 § 13a *
@@ -380,14 +415,6 @@ Längere vorläufige Festnahme wegen Übertretung
 Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festgenommen werden, ist dies von einem Offizier oder einer Offizierin anzuordnen (Art. 219
 Abs. 5 StPO).
 1
-
-12
-
-SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 351
-
-7
 
 6 Gewerbsmässige Gefahrenabwehr
 § 14
@@ -406,42 +433,57 @@ unaufgefordert innert zehn Tagen zu melden.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199813,
-b.
-Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
-die Kantonspolizei vom 16. Dezember 200314.
-1
-
-§ 16
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199814,
 1
 
 13
 14
 
-Inkrafttreten
-Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
-
+SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 G 1998 244 (SRL Nr. 351)
-G 2003 410 (SRL Nr. 352)
 
 8
 
 Nr. 351
+
+b.
+
+Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
+die Kantonspolizei vom 16. Dezember 200315.
+
+§ 16
+1
+
+15
+
+Inkrafttreten
+Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
+
+G 2003 410 (SRL Nr. 352)
+
+Nr. 351
+
+9
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Erlasstitel
 Ingress
+Ingress
 §1
 § 1 Abs. 2
 §2
 § 2 Abs. 2
 § 2 Abs. 3
+§ 2 Abs. 3
 § 2 Abs. 4
 § 2 Abs. 5
 § 2 Abs. 5
 § 2 Abs. 6
+§ 2 Abs. 7
+§ 2a
+§ 3a
 § 4 Abs. 1, b.
 §5
 §8
@@ -474,15 +516,20 @@ Beschlussdatum
 06.04.2004
 14.12.2010
 21.01.2011
+04.09.2018
 20.11.2007
 21.01.2011
 11.06.2004
 22.01.2013
 22.01.2013
+04.09.2018
 21.01.2011
 10.11.2009
 22.03.2016
 19.09.2017
+04.09.2018
+04.09.2018
+04.09.2018
 20.11.2007
 20.11.2007
 07.04.2014
@@ -515,15 +562,20 @@ Inkrafttreten
 01.05.2004
 01.01.2011
 01.02.2011
+01.10.2018
 01.01.2008
 01.02.2011
 01.07.2004
 10.01.2013
 10.01.2013
+01.10.2018
 01.02.2011
 01.01.2010
 01.06.2016
 01.10.2017
+01.10.2018
+01.10.2018
+01.10.2018
 01.01.2008
 01.01.2008
 01.09.2014
@@ -560,10 +612,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -597,15 +654,20 @@ Fundstelle G
 G 2004 293
 G 2010 358
 G 2011 47
+G 2018-051
 G 2007 378
 G 2011 47
 G 2004 331
 G 2013 34
 G 2013 34
+G 2018-051
 G 2011 47
 G 2009 369
 G 2016 69
 G 2017-094
+G 2018-051
+G 2018-051
+G 2018-051
 G 2007 378
 G 2007 378
 G 2014 194
@@ -634,9 +696,9 @@ G 2010 358
 G 2010 358
 G 2010 358
 
-Nr. 351
+10
 
-9
+Nr. 351
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -679,6 +741,11 @@ Beschlussdatum
 22.03.2016
 14.03.2017
 19.09.2017
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
 
 Inkrafttreten
 01.05.2004
@@ -720,6 +787,11 @@ Inkrafttreten
 01.06.2016
 01.05.2017
 01.10.2017
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Element
 Erlass
@@ -761,6 +833,11 @@ Ingress
 § 9 Abs. 1, e., 2.
 § 8 Abs. 1, f.
 § 2 Abs. 6
+Ingress
+§ 2 Abs. 3
+§ 2 Abs. 7
+§ 2a
+§ 3a
 
 Änderung
 Erstfassung
@@ -800,6 +877,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -843,3 +925,8 @@ G 2016 69
 G 2016 69
 G 2017-050
 G 2017-094
+G 2018-051
+G 2018-051
+G 2018-051
+G 2018-051
+G 2018-051
