@@ -4,8 +4,8 @@ sr: "784.401"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20180101-en-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20181001/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20181001-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Ordinance on Radio and Television
 (RTVO)
-of 9 March 2007 (Status as of 1 January 2018)
+of 9 March 2007 (Status as of 1 October 2018)
 
 The Swiss Federal Council,
 based on the Federal Act of 24 March 20061 on Radio and Television (RTVA),
@@ -147,7 +147,7 @@ Inserted by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3
 Term in accordance with No I of the O of 12 March 2010, in force since 1 Apr. 2010
 (AS 2010 965). This amendment has been made throughout the text.
 
-Radio and Television. Ordinance
+Radio and Television. O
 
 Art. 3
 
@@ -240,33 +240,59 @@ All expenditure incurred in the reporting year for the purchase, production or c
 3 The use of the support fee is based on Article 15 paragraphs 2 and 3 of the Film
 
 Act of 14 December 20018.
-Art. 7
+Art. 79
 
 Adaptation for the disabled of television programmes on SRG SSR
 channels
 (Art. 7 para. 3 and 24 para. 3 RTVA)
 
-1 The Swiss Broadcasting Corporation (SRG SSR) is obliged gradually to increase
+1 The Swiss Broadcasting Corporation (SRG SSR) shall subtitle its contributions for
 
-the proportion of subtitled television programmes in its editorial programme service
-to one third of the total broadcasting time in each linguistic region. This obligation
-also applies to television broadcasters which broadcast their programme service in
-accordance with Article 25 para. 4 RTVA in cooperation with SRG SSR.
-2 SRG SSR must broadcast every day in each official language at least one infor-
+each linguistic region to the following extent:
+a.
+
+in its television programme service: three quarters of the entire broadcasting
+time for editorial programmes;
+
+b.
+
+on the internet: two thirds of the programming that is only offered on the internet.
+
+2 It shall ensure that the largest possible number of programmes broadcast in the first
+
+television programme services between 18.00 and 22.30 are accessible to the visually impaired.
+3 It may achieve the numbers in paragraphs 1 and 2 by gradual expansion.
+4 SRG SSR must broadcast every day in each official language at least one infor-
 
 mation programme in sign language.
-3 SRG SSR must broadcast at least 24 television programmes with an audio descrip-
+5 At least one third of television programme services that are offered in terms of
 
-tion for the visually impaired every year in each linguistic region.9
-4 The range of content to be subtitled and the scope of the other services to be pro-
+Article 25 paragraph 4 RTVA in collaboration between SRG SSR and other broadcasters must be subtitled.
+6 Programming for people with sensory disabilities, and the scope of the other ser-
 
-vided by SRG SSR, as well as the schedule for implementation, are fixed in an
-agreement between SRG SSR and the disabled persons associations concerned. If no
-agreement is reached within six months of the commencement of the RTVA or if the
-agreement is repealed, DETEC shall fix the services to be provided by SRG SSR.
-5 Every three years at least, OFCOM shall examine the possibility of increasing the
+vices to be provided by SRG SSR, as well as the schedule for implementation, are
+fixed in an agreement between SRG SSR and the disabled persons associations
+concerned. If no agreement is reached or if the existing agreement is terminated
+without being replaced, DETEC shall fix the services to be provided by SRG SSR.
+7 Every three years at least, OFCOM shall examine the possibility of increasing the
 
 proportion of television programmes adapted for the disabled. If the regulations in
+6
+7
+8
+9
+
+4
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+SR 443.1
+Amended by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
+
+Radio and Television. O
+
+784.401
+
 force no longer appear to be appropriate, DETEC shall request the Federal Council
 to amend them.
 Art. 8
@@ -277,24 +303,6 @@ Adaptation for the disabled by other television broadcasters
 1 Television broadcasters with a national or regional-language programme service
 
 which do not broadcast their programme service in cooperation with SRG SSR must
-6
-7
-8
-9
-10
-
-4
-
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-SR 443.1
-Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
-Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-
-Radio and Television. Ordinance
-
-784.401
-
 provide the visually impaired or hard of hearing with at least one weekly programme
 adapted for the disabled, during prime time.
 2 OFCOM exempts broadcasters from the obligation relating to editing to ensure
@@ -320,6 +328,14 @@ Broadcasting obligations
 1 SRG SSR and all broadcasters with a licence based on Article 38 paragraph 1 letter
 
 a or 43 paragraph 1 letter a RTVA must broadcast the following information:
+
+10
+11
+12
+13
+14
+15
+
 a.
 
 urgent police announcements;
@@ -333,19 +349,9 @@ conduct,
 2. warnings issued by the authorities of natural dangers and earthquake
 reports of levels 4 and 5 as well as related all-clear announcements,
 3. announcements correcting false alarms,
-4. warnings relating to siren tests;
+4. warnings relating to siren tests.
 
-c.16 a public mobilisation call for active service pursuant to Article 3 of the Ordinance of 22 November 201717 on Mobilisation for Specific Civil Support
-and Active Service Duties.
-
-11
-12
-13
-14
-15
-16
-17
-
+Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
 Inserted by No I of the O of 12 March 2010 (AS 2010 965). Amended by No I of the O of
 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849)
 Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
@@ -353,9 +359,6 @@ Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 21
 Amended by Art. 23 Abs. 2 of the Alarm O of 18 Aug. 2010, in force since 1 Jan. 2011
 (AS 2010 5179).
 SR 520.12
-Inserted by Art. 16 of the O of 22 Nov. 2017 on Mobilisation for Specific Civil Support
-and Active Service Duties, in force since 1 Jan. 2018 (AS 2017 7525).
-SR 519.2
 
 5
 
@@ -363,6 +366,8 @@ SR 519.2
 
 Telecommunications
 
+c.16 a public mobilisation call for active service pursuant to Article 3 of the Ordinance of 22 November 201717 on Mobilisation for Specific Civil Support
+and Active Service Duties.
 2 The broadcasts are made on the order:
 
 a.
@@ -415,21 +420,29 @@ Information in crisis situations
 
 possible to the same extent for all broadcasters in a crisis situation because of technical circumstances or limited space, the first radio programme services of the SRG
 SSR shall take precedence.
-2 The Federal Chancellery shall guarantee that non-accredited broadcasters will be
-able to access the SRG SSR’s corresponding electronic raw material immediately
-and free of charge.
 
+16
+17
 18
 19
 
 6
 
+Inserted by Art. 16 of the O of 22 Nov. 2017 on Mobilisation for Specific Civil Support
+and Active Service Duties, in force since 1 Jan. 2018 (AS 2017 7525).
+SR 519.2
 Amended by Art. 16 of the O of 22 Nov. 2017 on Mobilisation for Specific Civil Support
 and Active Service Duties, in force since 1 Jan. 2018 (AS 2017 7525).
 Inserted by Art. 16 of the O of 22 Nov. 2017 on Mobilisation for Specific Civil Support
 and Active Service Duties, in force since 1 Jan. 2018 (AS 2017 7525).
 
-Radio and Television. Ordinance
+Radio and Television. O
+
+784.401
+
+2 The Federal Chancellery shall guarantee that non-accredited broadcasters will be
+able to access the SRG SSR’s corresponding electronic raw material immediately
+and free of charge.
 
 Section 3
 
@@ -438,10 +451,8 @@ Advertising and Sponsorship
 Art. 11
 
 Definitions
-
-784.401
-
 (Art. 10 para. 3 and Art. 2 let. k and o RTVA)
+
 1 The following do not qualify as advertising:
 
 a.
@@ -484,12 +495,6 @@ screen.21
 
 seconds must be clearly and recognisably identified throughout by the display of the
 term «Advertisement» in the relevant national language on the screen.22
-3 Self-contained advertisements on the radio which are not clearly identifiable as
-
-such shall not last longer than 60 seconds.
-4 In the advertising of local or regional radio broadcasters whose coverage area
-
-contains fewer than 150,000 inhabitants of 15 years of age and above, editorial
 20
 21
 22
@@ -504,6 +509,12 @@ Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 9
 
 Telecommunications
 
+3 Self-contained advertisements on the radio which are not clearly identifiable as
+
+such shall not last longer than 60 seconds.
+4 In the advertising of local or regional radio broadcasters whose coverage area
+
+contains fewer than 150,000 inhabitants of 15 years of age and above, editorial
 employees may participate provided they do not present news or current affairs
 programmes. The same applies to local or regional television broadcasters whose
 coverage area contains fewer than 250,000 inhabitants who are 15 years of age or
@@ -566,7 +577,14 @@ with Article 10 paragraphs 1 and 2 RTVA.
 
 the editorial part of the programme, the provisions of Article 13 apply to the inserted
 button.
+
+8
+
+Radio and Television. O
+
 Art. 15
+
+784.401
 
 Virtual advertising
 (Art. 9 para. 1 RTVA)
@@ -575,12 +593,6 @@ Virtual advertising
 
 ing areas at the site of the recording by others.
 2 Virtual advertising is permitted under the following conditions:
-
-8
-
-Radio and Television. Ordinance
-
-784.401
 
 a.
 
@@ -645,6 +657,13 @@ programmes which are aimed at children or young people.
 advertising for an alcohol-free product must not generate any advertising effect for
 beverages which contain alcohol. In particular, the scenario, references to the product and the manufacturer, design elements, backgrounds and persons must differ
 from those which are used in commercial communication for alcoholic beverages
+
+9
+
+784.401
+
+Telecommunications
+
 from the same manufacturer. The advertised product must be available on the market.
 Art. 17
 
@@ -654,12 +673,6 @@ Political advertising
 1 Any group which takes part in popular elections is considered to be a political
 
 party.
-9
-
-784.401
-
-Telecommunications
-
 2 Political offices are offices to which persons are appointed by popular elections.
 3 The prohibition on advertising relating to matters that are the subject of a popular
 
@@ -705,7 +718,18 @@ permitted only between these parts.
 
 gramme services which cannot be received abroad, no restrictions apply to the
 insertion of advertising with the exception of the restriction mentioned in paragraph 3.
+
+23
+
+10
+
+Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+
+Radio and Television. O
+
 Art. 1924
+
+784.401
 
 Duration of advertising
 (Art. 11 para. 2 RTVA)
@@ -717,22 +741,7 @@ complete hour.25
 
 gramme services which cannot be received abroad, no restrictions apply to the
 duration of advertising.
-
-23
-24
-25
-
-10
-
-Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-
-Radio and Television. Ordinance
-
 Art. 2026
-
-784.401
 
 Mention of the sponsor
 (Art. 12 para. 2 and 3, and 13 para. 4 RTVA)
@@ -772,6 +781,23 @@ placements, production aids and prizes of a low value of up to CHF 5000.
 4 The following cinema feature films, television films and documentary films are
 
 exempted from the identification obligation according to paragraph 3:
+
+24
+25
+26
+27
+
+Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+
+11
+
+784.401
+
+Telecommunications
+
 a.
 
 those not produced or commissioned by the broadcaster itself or by a company controlled by the broadcaster;
@@ -790,18 +816,6 @@ programme services
 1 In SRG SSR’s television programme services, the following programmes may be
 
 interrupted by advertising:
-26
-27
-
-Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-
-11
-
-784.401
-
-Telecommunications
-
 a.
 
 news and current affairs programmes: once for each programmed period of
@@ -842,6 +856,20 @@ as this serves predominantly to build audience loyalty.
 be broadcast as self-advertising if they serve predominantly to build audience loyalty
 and the media partnership was not concluded for the purpose of financing the programme service. A media partnership exists when cooperation exists between the
 broadcaster and the organiser of a public event and the broadcaster undertakes to
+28
+29
+30
+
+12
+
+Amended by No I of the O of 13 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5219).
+Inserted by No I of the O of 13 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5219).
+Amended by No I of the O of 13 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5219).
+
+Radio and Television. O
+
+784.401
+
 refer to the event in the programme service and is compensated with advantages at
 the location and similar services.
 7 The mention of sponsors in SRG radio programme services may only include
@@ -855,22 +883,6 @@ SRG SSR
 
 In the other journalistic services of SRG SSR that are required in addition to radio
 and television programme services to fulfil the programme service mandate and
-28
-29
-30
-31
-
-12
-
-Amended by No I of the O of 13 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5219).
-Inserted by No I of the O of 13 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5219).
-Amended by No I of the O of 13 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5219).
-Inserted by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-
-Radio and Television. Ordinance
-
-784.401
-
 which are financed from radio and television fees (Art. 25 para. 3 let. b RTVA),
 advertising and sponsorship are not permitted, with the following exceptions:32
 a.
@@ -912,7 +924,20 @@ changes is subject to the obligation to notify.
 4 Non-licensed broadcasters whose annual operating costs do not exceed CHF 1
 
 million are exempt from the obligation to notify.33
+31
+32
+33
+
+Inserted by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+
+13
+
+784.401
 Art. 25
+
+Telecommunications
 
 Obligation to notify substantial holdings of the broadcaster in other
 enterprises
@@ -926,19 +951,6 @@ capital, or the voting rights of an enterprise.
 2 All changes in the holdings which are subject to the obligation to notify in accord-
 
 ance with para. 1 must also be notified.
-
-32
-33
-
-Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-
-13
-
-784.401
-
-Telecommunications
-
 3 Notification must take place within one month.
 4 Non-licensed broadcasters whose annual operating costs do not exceed CHF 1
 
@@ -968,10 +980,16 @@ Broadcasters’ annual report and annual accounts
 
 1 All licensed broadcasters and other broadcasters whose operating costs exceed
 
-CHF 1 million must submit an annual report. 35
+CHF 1 million must submit an annual report.35
 2 In particular, the annual report of a licensed broadcaster must include the following
 
 details:
+
+34
+35
+
+14
+
 a.
 
 the name and place of residence or domicile of the broadcaster;
@@ -986,6 +1004,13 @@ the identity as well as the share of capital or voting rights of shareholders
 and other co-owners possessing at least 5 per cent of the capital or voting
 rights of the broadcaster, as well as their holdings of at least 20 per cent in
 other undertakings in the media sector;
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+
+Radio and Television. O
+
+784.401
 
 d.
 
@@ -1006,26 +1031,18 @@ g.
 
 the number of employees;
 
-h.36 the training and professional development of programme producers;
-34
-35
-36
+h.36
 
-14
-
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-
-Radio and Television. Ordinance
+the training and professional development of programme producers;
 
 i.
 
-784.401
-
 the technical means and the area of broadcasting;
 
-j.37 …
+j.37
+
+…
+
 k.38 the total expenditure as well as partial expenditure in the areas of personnel,
 programming, broadcasting and administration;
 l.
@@ -1054,12 +1071,34 @@ the fulfilment of the requirements in Article 7 RTVA and of the legal obligation
 
 e.40 the total expenditure and total revenue.
 4 OFCOM may publish the information from the annual reports which are explicitly
+
 mentioned in paras. 2 and 3.
 5 All licensed broadcasters must submit annual accounts comprising a profit and loss
 
 account, balance sheet and annex, as well as the auditor's report. DETEC may issue
 regulations on accounting and on separate accounting in accordance with Article 41
 paragraph 2 RTVA.41
+
+36
+37
+38
+39
+40
+41
+
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 3849).
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
+Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
+
+15
+
+784.401
+
+Telecommunications
+
 6 The balance sheet and the profit and loss account must be prepared according to a
 
 special accounting plan.42
@@ -1074,27 +1113,6 @@ Recording obligation
 1 Broadcasters with a music programme service without advertising and sponsorship
 
 are exempt from the recording obligation, if the programme service does not contain
-
-37
-38
-39
-40
-41
-42
-
-Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 3849).
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-Inserted by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
-Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
-Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
-
-15
-
-784.401
-
-Telecommunications
-
 any spoken information. It must be possible to reconstruct the programme service by
 means of playlists.
 2 Broadcasters under paragraph 1 are obliged to provide the titles of the music
@@ -1135,7 +1153,24 @@ OFCOM shall ensure the collection and processing of data and the other statistic
 work that is necessary to produce the statistics in accordance with Article 19 paragraph 1 RTVA (broadcasting statistics). It coordinates the work in application of the
 Ordinance of 30 June 199345 on the Organisation of Federal Statistics with the
 Federal Statistical Office and cooperates with the latter.
+
+42
+43
+44
+45
+
+16
+
+Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
+Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+SR 431.011
+
+Radio and Television. O
+
 Art. 30
+
+784.401
 
 Collection of data
 (Art. 19 RTVA)
@@ -1146,12 +1181,6 @@ implementation of the radio and television legislation, in particular the inform
 related to the obligation to notify and in the annual reports in accordance with Article 27 paragraphs 2 and 3.
 2 OFCOM may:
 
-43
-44
-45
-
-16
-
 a.
 
 collect any other data necessary for the broadcasting statistics from broadcasters of Swiss programme services;
@@ -1159,14 +1188,6 @@ collect any other data necessary for the broadcasting statistics from broadcaste
 b.
 
 use the data from other authorities and organisations obtained in the application of federal law.
-
-Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-SR 431.011
-
-Radio and Television. Ordinance
-
-784.401
 
 3 Broadcasters shall provide OFCOM free of charge with the information necessary
 
@@ -1201,6 +1222,12 @@ publication.
 
 the source is quoted. OFCOM may provide for exceptions.
 
+17
+
+784.401
+
+Telecommunications
+
 Section 6
 
 Legal Deposit
@@ -1221,17 +1248,7 @@ carried out and access is guaranteed according to recognised professional standa
 4 SRG SSR costs shall if necessary be taken into account in accordance with Article
 
 68a paragraph 1 letter a RTVA.
-
-46
-
-Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-
-17
-
-784.401
 Art. 33a47
-
-Telecommunications
 
 Archives of other Swiss broadcasters
 (Art. 21 RTVA)
@@ -1269,6 +1286,19 @@ ous calendar year.
 based on the gross revenue budgeted for. If, on examination of the actual gross
 revenue achieved in these years, the amount of the fee proves to be too high or too
 low, then a reimbursement will be made or an additional amount will be charged.
+
+46
+47
+
+18
+
+Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+
+Radio and Television. O
+
+784.401
+
 5 When the licence expires, the licence fee for the year of cessation of transmission
 operations and the preceding calendar year is charged on the basis of the gross
 revenue achieved in these years. If the fee charged up to cessation of operations
@@ -1277,16 +1307,6 @@ amount will be charged.
 6 OFCOM shall verify the reported gross revenues and issue the decision concerning
 
 the fee. OFCOM may commission external experts to carry out this verification.
-
-47
-
-18
-
-Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-
-Radio and Television. Ordinance
-
-784.401
 
 Chapter 2
 Service Agreement on the Swiss Broadcasting Corporation (SRG SSR)
@@ -1319,18 +1339,25 @@ Article 22 paragraph 6. The licence may provide for the broadcasting of advertis
 for broadcasters which make a special contribution to the training of media workers
 in a coverage area with fewer than 75,000 inhabitants aged 15 or more.
 Art. 3749
+
+48
+49
+
+Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
+Repealed by No I of the O of 25 May 2016, with effect from 1 July 2016 (AS 2016 2151).
+
+19
+
+784.401
 Art. 3850
+
+Telecommunications
 
 Coverage areas
 (Art. 39 para. 1 RTVA)
 
 The number and extent of the coverage areas in which licences are awarded, as well
 as the technical means of broadcasting, is stipulated by the Federal Council:
-
-48
-49
-50
-
 a.
 
 in Annex 1 for radio broadcasters;
@@ -1339,16 +1366,7 @@ b.
 
 in Annex 2 for television broadcasters.
 
-Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
-Repealed by No I of the O of 25 May 2016, with effect from 1 July 2016 (AS 2016 2151).
-Amended by No 1 of the O of 4 July 2007, in force since 1 August 2007 (AS 2007 3555)
-
-19
-
-784.401
 Art. 39
-
-Telecommunications
 
 Determining the share of fees51
 (Art. 40 RTVA)
@@ -1375,11 +1393,13 @@ Administration of shares of fees by the Confederation
 
 1 The balances of the shares of the fees received by the Confederation in accordance
 
-with Article 68a paragraph 1 letters b–e and g and Article 109a paragraphs 1 and 2
-RTVA are shown in an account on the Confederation’s balance sheet.
+with Article 68a and Article 109a paragraphs 1 and 2 RTVA are shown in an account on the Confederation’s balance sheet.54
 2 OFCOM shall publish the revenue and the manner of use of the shares of fees in
 
 accordance with paragraph 1.
+3 Unused revenue shall be taken into account when next determining the level of the
+
+fee tariff.55
 Art. 41
 
 Obligations of the licensee
@@ -1388,6 +1408,15 @@ Obligations of the licensee
 1 Broadcasters with a fee-sharing licence must produce:
 
 a.
+
+50
+51
+52
+53
+54
+55
+
+20
 
 rules of procedure which show the allocation of tasks and responsibilities;
 
@@ -1398,6 +1427,17 @@ an editorial statute; and
 c.
 
 a mission statement which describes the measures taken to fulfil the performance mandate.
+Amended by No 1 of the O of 4 July 2007, in force since 1 August 2007 (AS 2007 3555).
+Term in accordance with No I of the O of 25 May 2016, in force since 1 July 2016
+(AS 2016 2151). This amendment has been made throughout the text.
+Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
+Amended by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
+Inserted by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
+
+Radio and Television. O
+
+784.401
 
 2 In the licence, DETEC may lay down other obligations which serve to ensure
 
@@ -1413,22 +1453,7 @@ Licensee’s programme production
 (Art. 44 para. 1 let. a RTVA)
 
 The programmes broadcast during the prime time of a broadcaster with a performance mandate must as a rule be predominantly produced within the coverage area.
-51
-52
-53
-
-20
-
-Term in accordance with No I of the O of 25 May 2016, in force since 1 July 2016
-(AS 2016 2151). This amendment has been made throughout the text.
-Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
-
-Radio and Television. Ordinance
-
 Art. 43
-
-784.401
 
 Licensing procedure
 (Art. 45 para. 1 RTVA)
@@ -1471,7 +1496,13 @@ statements of the interested parties.
 
 and the award of the licence, the licensing authority may adapt, suspend or cancel
 the procedure.
-Art. 4454
+
+21
+
+784.401
+Art. 4456
+
+Telecommunications
 
 Short-term licences
 (Art. 45 para. 2 RTVA)
@@ -1490,15 +1521,40 @@ than there are available frequencies.
 
 in the coverage area, to support educational or training activity or within the framework of youth work.
 
-54
+Chapter 457
+Service Agreement with a News Agency of National Importance
+(Art. 68a para. 1 let. b RTVA)
+
+Art. 44a
+1 DETEC may enter into a service agreement with a news agency of national im-
+
+portance on application in order to guarantee regional reporting and reliable basic
+services for all linguistic regions.
+2 The Confederation may contribute a maximum of two million francs towards the
+
+uncovered costs of services eligible for subsidy.
+3 Support may be granted if the agency keeps an account, structured into sectors, that
+
+provides proof of the uncovered costs in the sectors eligible for subsidy.
+4 It shall be funded with revenue from the radio and television fee.
+5 The service agreement shall be concluded in each case for a term of no more than
+
+two years.
+6 The provisions of the Subsidies Act of 5 October 199058 apply.
+
+56
+57
+58
+
+22
 
 Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+Inserted by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
+SR 616.1
 
-21
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 Title 3
 Transmission and Technical Processing of Programme Services
@@ -1540,7 +1596,7 @@ c.
 
 control signal for the analogue or digital recording option;
 
-d.55
+d.59
 
 services for people with sensory disabilities as defined in Article 7 paragraphs 3 and 4 and 24 paragraph 3 RTVA;
 
@@ -1564,15 +1620,15 @@ defined in Article 7 paragraph 3 and 24 paragraph 3 RTVA must also be broadcast.
 
 broadcasting obligation for coupled services.
 
-55
-
-22
+59
 
 Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
 
-Radio and Television. Ordinance
+23
 
 784.401
+
+Telecommunications
 
 Chapter 2
 Section 1
@@ -1589,7 +1645,7 @@ programme services
 1 The Federal Council shall issue directives for the use of radio frequencies which
 
 are intended entirely or in part for the broadcasting of radio and television programme services in accordance with the national frequency allocation plan (Art. 25
-of the Telecommunications Act of 30 Apr. 199756; TCA), and for the award of
+of the Telecommunications Act of 30 Apr. 199760; TCA), and for the award of
 radiocommunication licences for such frequencies.
 2 The Federal Communications Commission and interested parties shall be consulted
 
@@ -1646,15 +1702,15 @@ which are customary for the sector.
 3 If a telecommunications service provider broadcasts an access-entitled programme
 
 service, it shall keep this activity separate in its accounting system from all other
-56
+60
+
+24
 
 SR 784.10
 
-23
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 activities and shall bill the broadcaster separately for the costs of broadcasting the
 programme service. The telecommunications service provider shall carry out the
@@ -1676,12 +1732,12 @@ caster has a claim to a contribution and which services are chargeable as costs.
 3 The available credit is split between broadcasters entitled to a contribution in
 
 relation to the cost per person covered. The basis for the calculation is the previous
-year’s operating costs for broadcasting and the signal feed.57
+year’s operating costs for broadcasting and the signal feed.61
 3bis A contribution may amount to a maximum of one quarter of these operating
 costs. If the entire credit is not exhausted because of this restriction, the remaining
 sum is split according to the principle in paragraph 3 between those broadcasters
 entitled to a contribution for whom less than a quarter of their operating costs have
-been covered.58
+been covered.62
 4 If a broadcaster is entitled to a contribution, OFCOM shall determine this each
 
 year in a decision. If the broadcaster does not provide the necessary information as
@@ -1694,27 +1750,27 @@ eted expenditure for the contribution year, rounded up to a full year. If a cont
 paid proves to be too high or too low on the basis of the actual costs, then a reimbursement will be made or an additional amount will be paid within the framework
 of the available credits.
 
-57
-58
-
-24
+61
+62
 
 Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
 Inserted by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
 
-Radio and Television. Ordinance
+25
+
+784.401
+
+Telecommunications
 
 Section 3
 
 Investment Contributions for New Technologies
 
-Art. 5059
+Art. 5063
 
 Eligible broadcasting technologies
-
-784.401
-
 (Art. 58 RTVA)
+
 1 OFCOM may contribute towards the introduction of terrestrial digital audio broad-
 
 casting (T-DAB).
@@ -1725,7 +1781,7 @@ and use of reception equipment.
 3 No broadcaster may receive contributions for a specific form of broadcasting for
 
 longer than ten years.
-Art. 5160
+Art. 5164
 
 Nature and measurement of the subsidies
 (Art. 58 RTVA)
@@ -1742,7 +1798,7 @@ are chargeable.
 
 requirements, all contributions in the year concerned shall be reduced by the same
 proportion. DETEC may decide on an order of priorities.
-5 The Subsidies Act of 5 October 199061 applies.
+5 The Subsidies Act of 5 October 199065 applies.
 
 Chapter 3
 
@@ -1760,9 +1816,11 @@ in a Swiss national language and which make a special contribution to fulfilling
 performance mandate provided for by the Federal Constitution, in particular in that
 they:
 
-59
-60
-61
+63
+64
+65
+
+26
 
 a.
 
@@ -1777,11 +1835,9 @@ Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 215
 Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
 SR 616.1
 
-25
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 c.
 
@@ -1813,7 +1869,7 @@ b.
 
 for the digital broadcasting of radio programme services: 50;
 
-c.62 …
+c.66 …
 d.
 
 for the digital broadcasting of television programme services: 30.
@@ -1831,19 +1887,17 @@ which reach at least 100 households are subject to the broadcasting obligation.
 1bis DETEC may revoke the obligation relating to the analogue broadcasting of
 television programme services under Articles 59 and 60 RTVA provided such services are broadcast digitally and are received digitally by an overwhelming majority
 of the public. It may do so for all programme services or for specific services and for
-the entire country or for specific regions.63
-2 …64
-3 …65
+the entire country or for specific regions.67
+2 …68
+3 …69
 
-Art. 5566
+Art. 5570
 
-62
-63
-64
-65
 66
-
-26
+67
+68
+69
+70
 
 Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 3849).
 Amended by No I of the O of 15 June 2012, in force since 1 Aug. 2012 (AS 2012 3667).
@@ -1852,7 +1906,11 @@ Inserted by No I of the O of 12 March 2010 (AS 2010 965). Repealed by No I of th
 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 3849).
 Repealed by No I of the O of 5 Nov. 2014, with effect from 1 Jan. 2015 (AS 2014 3849).
 
-Radio and Television. Ordinance
+27
+
+784.401
+
+Telecommunications
 
 Chapter 4
 
@@ -1861,10 +1919,8 @@ Technical Processing
 Art. 56
 
 Open interfaces and technical configuration
-
-784.401
-
 (Art. 64 RTVA)
+
 1 If the telecommunications service provider uses a different technical processing
 
 procedure from the broadcaster, the programme services and the coupled services
@@ -1883,13 +1939,13 @@ down the technical and commercial implementation of customer relations managemen
 connection with the implementation of paragraph 3 for other purposes and in particular may not forward it to other business units, subsidiary companies, partnership
 undertakings and third parties.
 
-Title 467
+Title 471
 Chapter 1
 
 Radio and Television Fee
 Household Fee
 
-Art. 5768
+Art. 5772
 
 Amount of the fee
 (Art. 68a RTVA)
@@ -1924,17 +1980,17 @@ hold to which they belong.
 3 The collection agency sends out the invoice in the first month of each invoice
 
 period.
-67
-68
+71
+72
+
+28
 
 Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Nov. 2017 (AS 2017 5519).
 
-27
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 4 The collection agency bases its invoice on the make-up of the household notified to
 the collection agency at the start of the first month of the fee period in terms of
@@ -2000,15 +2056,15 @@ pay under Article 69b paragraph 1 letter a RTVA is no longer being met.
 
 a.
 
-28
-
 diplomatic staff, consular officials, administrative and technical staff and
 service staff of diplomatic missions, permanent missions or other representations to intergovernmental organisations and consular posts run by professional consular officials if they hold a legitimation card issued by the Federal Department of Foreign Affairs (FDFA) (legitimation card types B, C, D,
 E, K red, K blue or K violet) and do not hold Swiss citizenship;
 
-Radio and Television. Ordinance
+29
 
 784.401
+
+Telecommunications
 
 b.
 
@@ -2045,7 +2101,7 @@ Accounting and auditing
 (Art. 69d para. 2 RTVA)
 
 1 The collection agency shall keep its books and render account according to one of
-the recognised accounting standards in terms of Article 962a of the Code of Obligations (CO)69 and der Ordinance of 21 November 201270 on Recognised Accounting
+the recognised accounting standards in terms of Article 962a of the Code of Obligations (CO)73 and der Ordinance of 21 November 201274 on Recognised Accounting
 Standards.
 2 The collection agency is required to have an ordinary audit.
 3 It shall also issue an annual report in accordance with Article 958 paragraph 2 CO.
@@ -2063,8 +2119,10 @@ Reporting and supervision
 the end of the first, second and third quarters and an activity report after the fourth
 quarter that contain the following information as a minimum:
 
-69
-70
+73
+74
+
+30
 
 a.
 
@@ -2077,11 +2135,9 @@ the amount of fees invoiced and collected;
 SR 220
 SR 221.432
 
-29
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 c.
 
@@ -2098,7 +2154,7 @@ the number of persons employed by the collection agency.
 
 2 The collection agency shall submit the annual report, the comprehensive audit
 
-report (Article 728b paragraph 1 CO71) and the accounts for the fee to OFCOM by
+report (Article 728b paragraph 1 CO75) and the accounts for the fee to OFCOM by
 the end of April of the following year at the latest.
 3 OFCOM shall approve the annual accounts for the fee.
 4 The collection agency must grant OFCOM access free of charge to all files that it
@@ -2113,7 +2169,7 @@ Art. 65
 Publication of the annual accounts, audit report and activity report
 (Art. 69e para. 4 RTVA)
 
-The collection agency shall publish the annual invoice (Art. 958 para. 2 CO72), the
+The collection agency shall publish the annual invoice (Art. 958 para. 2 CO76), the
 audit report (Art. 728b para. 2 CO) and the activity report with the details in terms of
 Article 64 paragraph 1 by the end of April of the following year at the latest
 Art. 66
@@ -2132,7 +2188,7 @@ Obtaining data on households
 
 a.
 
-the data under Article 6 letters a-h, j, o-s and u of the Register Harmonisation Act of 23 June 200673 (RHA);
+the data under Article 6 letters a-h, j, o-s and u of the Register Harmonisation Act of 23 June 200677 (RHA);
 
 b.
 
@@ -2144,28 +2200,32 @@ to pay the fee and send out the invoices.
 mation and Communication Platform. OFCOM shall specify in a directive the precise data characteristics in accordance with the official catalogue (Art. 4 para. 4
 RHA) and indicate the applicable standards for supplying the data and for correcting
 incomplete data supplies.
-71
-72
-73
-
-30
+75
+76
+77
 
 SR 220
 SR 220
 SR 431.02
 
+31
+
 784.401
 
-Radio and Television. Ordinance
+Telecommunications
 
 3 Each canton shall ensure that the data on the households of all person registered on
 
 its territory are supplies to the collection agency by a central office or via the communes.
-4 The data must be supplied to the collection agency on a monthly basis within the
+4 The
 
-first three working days of each month. Each supply shall include the entries that
-have changed since the previous supply. Once a year the canton or the commune
-must supply the entire data set by a date specified by OFCOM.
+formation, changes in membership, die dissolution and representation of
+corporate fee groups are governed by analogy by Article 13 VAT Act and Articles
+15–17, 18 paragraphs 1, 2 and 3 letter a, 19 and 20 paragraphs 1 and 2 VAT Ordinance. Requests to form a group or join a group and notice of leaving or dissolving a
+group must be submitted in writing to the Federal Tax Administration (FTA) 15
+days at the latest after the start of any calendar year. Communications that arrive late
+become effective the following year.78
+
 Art. 67a
 
 Obtaining data from Ordipro
@@ -2194,7 +2254,7 @@ legitimation card data;
 e.
 
 insurance number in terms of Article 50c of the Federal Act of 20 December
-194674 on the Old-Age and Survivors’ Insurance (OASIA).
+194679 on the Old-Age and Survivors’ Insurance (OASIA).
 
 2 The data must be supplied to the collection agency on a monthly basis within the
 
@@ -2205,7 +2265,7 @@ Chapter 2
 
 Corporate Fee
 
-Art. 67b75
+Art. 67b80
 
 Amount of the fee
 (Art. 68a para. 1 and Art. 70 RTVA)
@@ -2216,10 +2276,22 @@ the obligation to pay the fee to apply.
 2 The annual fee payable by an undertaking depending on the level of annual turno-
 
 ver is as follows:
-Turnover in francs
 
-74
-75
+78
+79
+80
+
+32
+
+Amended by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
+SR 831.10
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Nov. 2017 (AS 2017 5519).
+
+784.401
+
+Radio and Television. O
+
+Turnover in francs
 
 Fee in francs
 
@@ -2230,8 +2302,6 @@ Level 1
 500 000 to
 
 999 999
-
-365
 
 b.
 
@@ -2251,37 +2321,30 @@ Level 3
 
 2 280
 
-SR 831.10
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Nov. 2017 (AS 2017 5519).
-
-31
-
-784.401
-
-Telecommunications
-
-Turnover in francs
-
 d.
 
 Level 4
+
+20 000 000 to 99 999 999
+
+5 750
 
 e.
 
 Level 5
 
+100 000 000 to 999 999 999
+
+14 240
+
 f.
 
 Level 6
 
-20 000 000 to 99 999 999
-100 000 000 to 999 999 999
 1 000 000 000 or more
 
-Fee in francs
+365
 
-5 750
-14 240
 35 590
 
 The Federal Council shall determine the minimum turnover for the obligation to pay,
@@ -2302,15 +2365,14 @@ group members are added together.
 3 A corporate fee group is liable to pay the fee instead of its members. The joint
 
 liability of group members is governed by the Article 15 paragraph 1 letter c of the
-Value Added Tax Act of 12 June 200976 (VATA) and Article 22 of the Value Added
-Tax Ordinance of 27 November 200977 (VATO).
+Value Added Tax Act of 12 June 200981 (VATA) and Article 22 of the Value Added
+Tax Ordinance of 27 November 200982 (VATO).
 4 The formation, change in composition, dissolution and representation of corporate
 
-fee groups is governed mutatis mutandis by Article 13 VATA and Article 15–20
-paragraphs 1 and 2 VATO. Applications to form a group and to join a group, and
-notification of leaving a group and of the dissolution of a group must be submitted in
-writing to the Federal Tax Administration (FTA) 15 days at the latest after the start
-of a calendar year. Delayed submissions only take effect the following year
+fee groups is governed mutatis mutandis by Article 13 VATA and Articles 15–17,
+18 paragraphs 1, 2 and 3 letter a, 19 and 20 paragraphs 1 and 2 VATO. Applications
+to form a group and to join a group, and notification of leaving a group and of the
+dissolution of a group must be submitted in writing to the Federal Tax Administration (FTA) 15 days at the latest after the start of a calendar year. Delayed submissions only take effect the following year.83
 5 Admission to a corporate fee group is conditional on the undertaking giving writ-
 
 ten notice to the FTA that it waives the group representative from preserving tax
@@ -2322,26 +2384,23 @@ Combinations of autonomous agencies of public authorities
 
 1 A combination of autonomous agencies of a public authority that is liable to VAT
 also constitutes an undertaking in terms of Article 70 paragraph 2 RTVA.
-2 These combinations are governed by Article 12 paragraphs 1 and 2 VATA78 and
-Article 12 paragraph 1 VATO79. Article 67c paragraphs 2, 4 and 5 apply mutatis
-mutandis.
-
-76
-77
-78
-79
-
-32
+81
+82
+83
 
 SR 641.20
 SR 641.201
-SR 641.20
-SR 641.201
+Amended by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
 
-Radio and Television. Ordinance
+33
 
 784.401
 
+Telecommunications
+
+2 These combinations are governed by Article 12 paragraphs 1 and 2 VATA84 and
+Article 12 paragraph 1 VATO85. Article 67c paragraphs 2, 4 and 5 apply mutatis
+mutandis.
 3 The obligation to pay is that of the public authority to which the combined units
 belong.
 
@@ -2374,50 +2433,52 @@ b.
 
 they made a loss.
 
-Art. 67g
+Art. 67g86
 
 Transfer of the fee
 (Art. 70a RTVA)
 
-1 The FTA shall transfer the total net revenue from the corporate fee collected to
-SRG SSR.
+1 The FTA shall transfer the net revenue from the corporate fee collected to OFCOM
+
+each month or submit an invoice to OFCOM in the case of surplus expenditure.
 2 The net revenue comprises the fees invoiced in the accounting year plus default
 
 interest and also takes account of:
+
+84
+85
+86
+
+34
+
 a.
-
-the adjusted increase or decrease in the value of the receivables (change in
-the del credere);
-
-b.
-
-the change in the sum of all suspended receivables;
-
-c.
 
 the bad debt losses;
 
-d.
+b.
 
 the FTA’s operating costs for collecting the fee.
 
-3 The FTA shall transfer the net revenue in nine instalments, each 80 days after
+c.
 
-issuing an invoice. In January of the following year, the final account for the accounting year shall be issued, together with a final payment or an invoice to SRG
-SSR.
+the refunds in terms of Article 67f.
+
+SR 641.20
+SR 641.201
+Amended by No I of the O of 29 Aug. 2018, in force since 1 Oct. 2018 (AS 2018 3209).
+
+Radio and Television. O
+
 Art. 67h
+
+784.401
 
 Default interest
 (Art. 70b para. 1 RTVA)
 
 Default interest shall be invoiced by the FTA when the amount of interest exceeds
 100 francs. The foregoing does not apply if the debt is claimed as part of compulsory enforcement proceedings. The invoice is sent out electronically.
-33
-
-784.401
 Art. 67i
-
-Telecommunications
 
 Reporting by the FTA
 (Art. 70c para. 2 RTVA)
@@ -2432,10 +2493,7 @@ b.
 
 the receivables invoiced, collected and suspended, according to tariff category;
 
-c.
-
-the status and changes in the del credere;
-
+c.87 …
 d.
 
 the bad debt losses;
@@ -2481,6 +2539,17 @@ details of how the revenue is used according to category of use.
 
 tails.
 
+87
+
+Repealed by No I of the O of 29 Aug. 2018, with effect from 1 Oct. 2018
+(AS 2018 3209).
+
+35
+
+784.401
+
+Telecommunications
+
 Title 5
 Safeguarding Diversity and Promoting Programme Service Quality
 Chapter 1 Access to Public Events
@@ -2495,18 +2564,12 @@ bution of three minutes at most. The duration of the short report must be commen
 2 If a public event extends over a maximum of one day and consists of several parts,
 
 the claim to the short reporting right does not relate to each part of the event but to
-34
-
-Radio and Television. Ordinance
-
-784.401
-
 its entirety. If a public event extends over more than 24 hours, there is an entitlement
 to one daily short report.
 3 The short report may be broadcast only after the end of the public event or of the
 
 self-contained part of the event.
-Art. 6980
+Art. 6988
 
 Direct access to public events
 (Art. 72 para. 3 let. a RTVA)
@@ -2541,7 +2604,18 @@ after refusal of access.
 5 The direct access of third-party broadcasters must be exercised in such a way that,
 
 if possible, the holding of the event and the exercise of exclusive and first exploitation rights are not adversely affected.
+
+88
+
+36
+
+Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
+
+Radio and Television. O
+
 Art. 70
+
+784.401
 
 Signal delivery for short reporting
 (Art. 72 para. 3 let. b RTVA)
@@ -2553,17 +2627,7 @@ request must be made at least 48 hours before the event.
 2 The secondary broadcaster must pay the costs arising for access to the signal.
 
 These include the technical and personnel costs as well as compensation for additional costs incurred due to the granting of the short reporting right.
-
-80
-
-Amended by No I of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-
-35
-
-784.401
 Art. 71
-
-Telecommunications
 
 Free access to events of major importance to society
 (Art. 73 para. 1 RTVA)
@@ -2605,19 +2669,20 @@ research projects in the radio and television sector.
 provide information on programming, social, economic and technical developments
 in radio and television and which therefore enable the Administration and industry
 to respond to these developments.
+
+37
+
+784.401
+
+Telecommunications
+
 3 OFCOM decides on the award of contributions to research projects. The contribu-
 
 tions are as a rule awarded on the basis of a public invitation to tender; OFCOM
 may specify key topics and lay down the maximum proportional contribution that
 may be made to the imputable costs of a research project.
 
-36
-
-Radio and Television. Ordinance
-
 Chapter 3
-
-784.401
 
 Foundation for Audience Research
 (Art. 78–81 RTVA)
@@ -2668,13 +2733,13 @@ Composition
 When appointing members to the Independent Complaints Authority, the Federal
 Council shall ensure appropriate representation of both genders and the different
 linguistic regions.
+38
 
-37
+Radio and Television. O
 
-784.401
 Art. 76
 
-Telecommunications
+784.401
 
 Selection and supervision of ombudsman services
 (Art. 83 para. 1 let. b and 91 RTVA)
@@ -2693,7 +2758,7 @@ Article 93 paragraph 5 RTVA.
 2 They shall bill the procedural costs to the broadcasters concerned on the basis of
 
 time spent.
-3 An hourly rate of CHF 230 applies.81
+3 An hourly rate of CHF 230 applies.89
 
 Title 7
 
@@ -2707,7 +2772,7 @@ Principle
 1 The administrative fee charge in accordance with Article 100 RTVA shall be
 
 calculated on the basis of time spent.
-2 An hourly rate of CHF 210 applies.82
+2 An hourly rate of CHF 210 applies.90
 3 For the determination of the licence fee, an administrative fee shall be charged if
 the broadcaster causes extraordinary expenditure as a result of its conduct.
 4 For recording the data of a broadcaster which is obliged to notify and for recording
@@ -2726,13 +2791,11 @@ Reduction in the administrative fee
 
 1 A reduced hourly rate of CHF 84 applies to the granting, amending or cancelling of
 
-a licence for the broadcasting of a radio or television programme service.83
+a licence for the broadcasting of a radio or television programme service.91
 
-81
-82
-83
-
-38
+89
+90
+91
 
 Amended by No I of the O of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 3849).
 Amended by No I of the DETEC O of 4 Nov. 2009, in force since 1 Jan. 2010
@@ -2740,9 +2803,11 @@ Amended by No I of the DETEC O of 4 Nov. 2009, in force since 1 Jan. 2010
 Amended by No I of the DETEC O of 4 Nov. 2009, in force since 1 Jan. 2010
 (AS 2009 5855).
 
-Radio and Television. Ordinance
+39
 
 784.401
+
+Telecommunications
 
 2 The administrative fee in terms of para. 1 may be further reduced and the fee for
 
@@ -2762,39 +2827,41 @@ Art. 80
 Applicability of the General Fees Ordinance
 (Art. 100 RTVA)
 
-Otherwise, the provisions of the General Fees Ordinance of 8 September 200484
+Otherwise, the provisions of the General Fees Ordinance of 8 September 200492
 apply.
 
 Title 8
 Chapter 1
 
 Final Provisions
-Implementation and Repeal of Previous Law85
+Implementation and Repeal of Previous Law93
 
-Art. 80a86
+Art. 80a94
 
 Implementation
-(Art. 103 and 104 para. 2 RTVA)87
+(Art. 103 and 104 para. 2 RTVA)95
 
 1 DETEC shall issue the technical and administrative regulations.
 2 OFCOM may enter into international agreements on technical or administrative
 
-content which fall within the scope of this Ordinance.88
-3 It may represent the Confederation in international bodies. 89
+content which fall within the scope of this Ordinance.96
+3 It may represent the Confederation in international bodies.97
 
 Art. 81
 
 Repeal of existing legislation
 
-The Ordinance of 6 October 199790 on Radio and Television is repealed.
+The Ordinance of 6 October 199798 on Radio and Television is repealed.
 
-84
-85
-86
-87
-88
-89
-90
+92
+93
+94
+95
+96
+97
+98
+
+40
 
 SR 172.041.1
 Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
@@ -2805,13 +2872,11 @@ Amended by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 215
 [AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531,
 2006 959 4395]
 
-39
+Radio and Television. O
 
 784.401
 
-Telecommunications
-
-Chapter 291
+Chapter 299
 Transitional Provisions to the Amendment of 25 May 2016
 Section 1
 Use of the Surplus from the Shares of Fees
@@ -2867,9 +2932,7 @@ organisers of continuing professional development conferences devoted primarily 
 
 public subsidies:
 
-91
-
-40
+99
 
 a.
 
@@ -2881,9 +2944,11 @@ the cost of external specialists in terms of paragraph 2 letter b;
 
 Inserted by No I of the O of 25 May 2016, in force since 1 July 2016 (AS 2016 2151).
 
-Radio and Television. Ordinance
+41
 
 784.401
+
+Telecommunications
 
 c.
 
@@ -2939,25 +3004,25 @@ Date of change in system
 
 1 The reception fee shall be replaced by the radio and television fee (change in
 
-system) on 1 January 2019.92
+system) on 1 January 2019.100
 2 Until the change in system, the Swiss collection agency for Radio and Television
 
 Reception Fees (the previous fee collection agency) shall collect the reception fee in
 accordance with the previous law (Art. 58–70 and 101 Federal Act of 24 March
-2006 on Radio and Television [RTVA 2006]93 and the previous Articles 57–6794).
-92
-93
-94
+2006 on Radio and Television [RTVA 2006]101 and the previous Articles 57–67102).
+100
+101
+102
+
+42
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Nov. 2017 (AS 2017 5519).
 AS 2007 737
 AS 2007 787 6657, 2010 5219, 2014 3849
 
-41
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 3 The radio and television fee shall be collected following the change in system.
 
@@ -2971,7 +3036,7 @@ system
 2 In the last 12 months before the date of change in system, the previous fee collec-
 
 tion agency shall invoice the fee for the remaining time in accordance with the
-previous staggered scale (Article 60a paragraph 295).
+previous staggered scale (Article 60a paragraph 2103).
 3 The following applies to the invoicing and due date:
 
 a.
@@ -3019,9 +3084,7 @@ data delivery has been made in accordance with statutory requirements and withou
 technical difficulties, or it shall report the difficulties that occurred.
 3 A contribution under Article 69g paragraph 4 RTVA amounts to a single maximum payment of:
 
-95
-
-42
+103
 
 a.
 
@@ -3033,9 +3096,11 @@ b.
 
 AS 2010 5219
 
-Radio and Television. Ordinance
+43
 
 784.401
+
+Telecommunications
 
 4 The following are required in order to receive a contribution in terms of para-
 
@@ -3070,7 +3135,7 @@ Provision of data on the exemption from the obligation to pay
 1 The previous fee collection agency shall provide the new collection agency at the
 
 latest 18 months after this provision comes into force with the following data on
-persons exempt from the fee (former Art. 6496), provided the data is available:
+persons exempt from the fee (former Art. 64104), provided the data is available:
 a.
 
 surname and first name;
@@ -3092,7 +3157,7 @@ e.
 surname and first name of the persons living in the same private household
 as the person exempt from the fee.
 
-2 The details are governed by the previous Article 66 paragraph 397.
+2 The details are governed by the previous Article 66 paragraph 3105.
 
 Art. 92
 
@@ -3102,30 +3167,29 @@ Closing the reception fee system
 1 Following
 
 the change in system, Articles 68–70 and 101 paragraph 1 RTVA
-200698 and the previous Articles 57–6799 of this Ordinance continue to apply to
+2006106 and the previous Articles 57–67107 of this Ordinance continue to apply to
 circumstances that arose prior to the change in system, including competencies,
 unless the said articles provide otherwise.
-
 2 Following the change in system, DETEC may instruct the previous fee collection
 
 agency or another external agency to collect the reception fees and carry out related
 duties for a limited period.
 
-96
-97
-98
-99
+104
+105
+106
+107
+
+44
 
 AS 2007 787 6657
 AS 2007 787
 AS 2007 737
 AS 2007 787 6657, 2010 5219, 2014 3849
 
-43
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 3 Receivables due to the Confederation by persons and undertakings liable to pay the
 
@@ -3142,7 +3206,7 @@ agency assumes responsibility for the certificates of loss for outstanding recep
 fees.
 6 The prescriptive period for reception fees remains governed by the previous Article
 
-61 paragraph 3100.
+61 paragraph 3108.
 7 The expenditure of the external agencies and of OFCOM in terms of paragraphs 2
 
 and 4 is covered by the revenue from the reception fees. If this revenue is insufficient, the expenditure shall be covered by the revenue from the radio and television
@@ -3184,15 +3248,15 @@ household concerned.
 3 The collection agency shall provide an application form. The application may only
 
 be made on this form. OFCOM shall specify the content of the form.
-100
-
-44
+108
 
 AS 2007 787
 
-Radio and Television. Ordinance
+45
 
 784.401
+
+Telecommunications
 
 4 If the application is made within 30 days of the date on the annual invoice or the
 
@@ -3239,7 +3303,7 @@ which the reception device became capable of operation or began operating.
 
 fee and of their members.
 
-Chapter 2a101
+Chapter 2a109
 Transitional Provision to the Amendment of 25 October 2017
 (Art. 45 para. 1bis RTVA)
 
@@ -3248,15 +3312,15 @@ Art. 96a
 
 casters, existing licences with performance mandates (Art. 38 and 43 RTVA) shall
 be extended to 31 December 2024.
-101
+109
+
+46
 
 Inserted by No I of the O of 25 Oct. 2017, in force since 1 Dec. 2017 (AS 2017 5931).
 
-45
+Radio and Television. O
 
 784.401
-
-Telecommunications
 
 2 DETEC may amend an existing licence without compensation as per the date that
 
@@ -3268,28 +3332,12 @@ Chapter 3
 Commencement
 (Art. 114 para. 2 RTVA)
 
-Art. 97102
+Art. 97110
 This Ordinance comes into force on 1 April 2007.
 
-102
-
-46
+110
 
 Originally Art. 83.
-
-Radio and Television. Ordinance
-
-784.401
-Annex 1103
-(Art. 38 let. a)
-
-(Not available in English)
-
-103
-
-Inserted by No II para. 1 of the O of 4 July 2007 (AS 2007 3555). Revised by No II of the
-O of 5 Nov. 2014 (AS 2014 3849), 25 May 2016 (AS 2016 2151), und 25 Oct. 2017, in
-force since 1 Dec. 2017 (AS 2017 5931).
 
 47
 
@@ -3297,23 +3345,39 @@ force since 1 Dec. 2017 (AS 2017 5931).
 
 Telecommunications
 
-Annex 2104
-(Art. 38 let. b)
+Annex 1111
+(Art. 38 let. a)
 (Not available in English)
 
-104
+111
 
 48
 
 Inserted by No II para. 1 of the O of 4 July 2007 (AS 2007 3555). Revised by No II of the
-O of 15 June 2012 (AS 2012 3667) and the O of 5 Nov. 2014 (AS 2014 3849) and of
-25 May 2016, in force since 1 July 2016 (AS 2016 2951)
+O of 5 Nov. 2014 (AS 2014 3849), 25 May 2016 (AS 2016 2151), und 25 Oct. 2017, in
+force since 1 Dec. 2017 (AS 2017 5931).
+
+Radio and Television. O
+
+784.401
+Annex 2112
+(Art. 38 let. b)
+
+(Not available in English)
+
+112
+
+Inserted by No II para. 1 of the O of 4 July 2007 (AS 2007 3555). Revised by No II of the
+O of 15 June 2012 (AS 2012 3667), of 5 Nov. 2014 (AS 2014 3849) and by No I of the O
+of 25 May 2016, in force since 1 July 2016 (AS 2016 2151)
+
+49
 
 784.401
 
-Radio and Television. Ordinance
+Telecommunications
 
-Annex 3105
+Annex 3113
 (Art. 52 para. 2)
 
 List of foreign programme services to be broadcast by wire
@@ -3349,16 +3413,10 @@ Rai Uno
 In the language of the linguistic region concerned:
 –
 
-105
+113
+
+50
 
 Euronews
 
 Amended by No II of the O of 12 March 2010, in force since 1 Apr. 2010 (AS 2010 965).
-
-49
-
-784.401
-
-50
-
-Telecommunications
