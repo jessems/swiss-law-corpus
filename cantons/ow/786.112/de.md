@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.112"
 title: "Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/68660/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/236896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13398"
 format: "pdf"
 ---
@@ -12,13 +12,11 @@ format: "pdf"
 786.112
 Ausführungsbestimmungen
 über geschützte Tier- und Pflanzenarten
-vom 18. Dezember 1990 (Stand 1. April 2013)
+vom 18. Dezember 1990 (Stand 1. Oktober 2018)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 20 Absatz 2 des Bundesgesetzes über den
-Natur- und Heimatschutz vom 1. Juli 19661),
+in Ausführung von Artikel 20 Absatz 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 19661),
 gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19682)
-sowie Artikel 27 und 39 der Verordnung über den Natur- und
-Landschaftsschutz vom 30. März 19903),
+sowie Artikel 27 und 39 der Verordnung über den Natur- und Landschaftsschutz vom 30. März 19903),
 erlässt folgende Ausführungsbestimmungen:
 Art. 1
 
@@ -41,28 +39,19 @@ Der Pflanzenschutz nach Art. 4 und 5 dieser Ausführungsbestimmungen
 gilt nicht für Gärten und Parkanlagen.
 3
 
-Ergänzende Schutzbestimmungen in
-Naturschutzobjekten bleiben vorbehalten.
+Ergänzende Schutzbestimmungen in Naturschutzzonen und bei Naturschutzobjekten bleiben vorbehalten.
 Art. 3
-
-Naturschutzzonen
-
-und
-
-bei
 
 Vollständig geschützte Tierarten
 
 1
 
-In Ergänzung zu den durch die Jagd- und Fischereigesetzgebung
-geschützten Tiere dürfen die im Anhang 1 aufgeführten Tierarten weder
-vernichtet noch aus ihrem Lebensraum entfernt werden. Eier, Larven
-sowie Nester sind in den Schutz eingeschlossen.
+In Ergänzung zu den durch die Jagd- und Fischereigesetzgebung geschützten Tiere dürfen die im Anhang 1 aufgeführten Tierarten weder vernichtet noch aus ihrem Lebensraum entfernt werden. Eier, Larven sowie
+Nester sind in den Schutz eingeschlossen.
 
-1
-2
-3
+1)
+2)
+3)
 
 SR 451
 GDB 101.0
@@ -73,8 +62,7 @@ OGS 1991, 45
 786.112
 2
 
-Ist das Entfernen geschützter Tierarten unumgänglich, so hat dies in
-Absprache mit dem Amt für Wald und Raumentwicklung zu erfolgen. *
+Ist das Entfernen geschützter Tierarten unumgänglich, so hat dies in Absprache mit dem Amt für Wald und Raumentwicklung zu erfolgen. *
 Art. 3a *
 
 Teilweise geschützte Tierarten
@@ -82,73 +70,73 @@ a. Schutz der Dunklen Europäischen Biene
 
 1
 
-Die Reinrassigkeit der Dunklen Europäischen Biene (Apis mellifera
-mellifera) ist dauerhaft zu erhalten. Kreuzungen mit anderen Bienenarten
+Die Reinrassigkeit der Dunklen Europäischen Biene (Apis mellifera mellifera) ist dauerhaft zu erhalten. Kreuzungen mit anderen Bienenrassen
 sind soweit zu verhindern, als sich dies als möglich und zumutbar erweist.
 Im Übrigen darf sie weiterhin wirtschaftlich genutzt und im Krankheitsfall
-auch getötet werden.
+auch getötet werden. *
+1a
+
+Bienenvölker oder Begattungseinheiten dürfen von aussen nur in die
+Schutzzone verbracht werden, wenn vorgängig die Bewilligung des Amts
+für Wald und Landschaft eingeholt worden ist. Die Völker müssen drohnenfrei sein und deren Königinnen müssen eindeutig gekennzeichnet und
+ihre Reinrassigkeit muss mittels Hybridtest (DNA Analyse) nachgewiesen
+sein. *
 2
 
-Das Halten jeglicher fremder Bienenrassen im Einzugsgebiet der
-Belegstation
-im
-Grossen
-Melchtal
-ist
-gemäss
-folgender
-Gebietsabgrenzung verboten:
-Grenzen: Ab Gräfimattstand (P2050) entlang der Kantonsgrenze
-Obwalden–Nidwalden über Widderfeldstock–Nünalphorn–Huetstock bis
-Graustock, entlang der Kantonsgrenze Obwalden–Bern Gwärtler–
-Spycherflue–Rothorn bis Wit Ris, von da dem Grat entlang über
-Hochstollen–Brünighaupt–Bachegg–Bockistock–Heitlistock bis Wandelen
-über den Arnigrat bis Höch Dossen. Von da entlang dem Grat über
-Schiltiflue zu Unter Büelen (P1150) über Barfeld (P940) zur Melchaa,
-Richtung Muri (P803), der Kuppe entlang zur Flue (P1237) zur Linderen
-(P1427), Richtung Burch (P1682) zum Hüser und von da wieder zum
-Gräfimattstand.
+Das Halten jeglicher fremder Bienenrassen im Einzugsgebiet der Belegstation im Grossen Melchtal ist gemäss folgender Gebietsabgrenzung
+verboten:
+Grenzen: Ab Gräfimattstand (P2050) entlang der Kantonsgrenze Obwalden–Nidwalden über Widderfeldstock–Nünalphorn–Huetstock bis Graustock, entlang der Kantonsgrenze Obwalden–Bern Gwärtler–Spycherflue–
+Rothorn bis Wit Ris, von da dem Grat entlang über Hochstollen–Brünighaupt–Bachegg–Bockistock–Heitlistock bis Wandelen über den Arnigrat
+bis Höch Dossen. Von da entlang dem Grat über Schiltiflue zu Unter Büelen (P1150) über Barfeld (P940) zur Melchaa, Richtung Muri (P803), der
+Kuppe entlang zur Flue (P1237) zur Linderen (P1427), Richtung Burch
+(P1682) zum Hüser und von da wieder zum Gräfimattstand.
 Art. 3b *
 
-b. Widerhandlungen und Wiederherstellung
+b. Überwachung der Schutzzone *
 
 1
 
-Widerhandlungen gegen die Vorschriften von Art. 3a Abs. 2 dieser
-Ausführungsbestimmungen sind nach Art. 34 Bst. d der Verordnung über
-den Natur- und Landschaftsschutz (Naturschutzverordnung) 4) strafbar.
+Die Kontrolle der Schutzzone obliegt dem Amt für Wald und Landschaft.
+Dieses ist berechtigt, jederzeit im Schutzgebiet aufgestellte Völker zu
+kontrollieren und bei Zweifel betreffend Reinrassigkeit eine DNA-Analyse
+auf Kosten des Imkers oder der Imkerin zu verfügen. *
+2
+
+Völker, welche nach erfolgter Analyse nicht als reinrassig gelten, müssen unverzüglich aus dem Schutzgebiet verbracht werden, ansonsten
+kann das Amt für Wald und Landschaft deren Vernichtung anordnen. *
+
+2
+
+786.112
+3
+
+Das Amt für Wald und Landschaft ist berechtigt, seine Kontrollaufgaben
+im Rahmen des Schutzes der Dunklen Europäischen Biene geeigneten
+Personen aus dem Kreise des Bienenzüchtervereines Obwalden zu übertragen. Hierzu schlägt der Bienenzüchterverein geeignete Personen vor,
+welche vom Amt für Wald und Landschaft eingesetzt werden. *
+Art. 3c *
+
+c. Widerhandlungen und Wiederherstellung
+
+1
+
+Widerhandlungen gegen die Vorschriften von Art. 3a Abs. 1a und 2 und
+Art. 3b Abs. 2 dieser Ausführungsbestimmungen sind nach Art. 34 Bst. d
+der Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung)4) strafbar.
 2
 
 Entstehen durch eine Widerhandlung Schäden, wie insbesondere eine
 Beeinträchtigung der Reinrassigkeit der Dunklen Europäischen Biene, so
 kann die fehlbare Person in sinngemässer Anwendung von Art. 35 der
-Verordnung
-über
-den
-Naturund
-Landschaftsschutz
-(Naturschutzverordnung)5) zur Wiederherstellung des ursprünglichen
-Zustands bzw. zum Ersatz des entstandenen Schadens verhalten
-werden.
-
-4
-5
-
-2
-
-GDB 786.11
-GDB 786.11
-
-786.112
+Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung)5) zur Wiederherstellung des ursprünglichen Zustands bzw. zum
+Ersatz des entstandenen Schadens verhalten werden.
 Art. 4
 
 Vollständig geschützte Pflanzenarten
 
 1
 
-Die im Anhang 2 aufgeführten Pflanzenarten dürfen weder vernichtet
-beziehungsweise gesammelt noch aus ihrem Lebensraum entfernt
-werden.
+Die im Anhang 2 aufgeführten Pflanzenarten dürfen weder vernichtet beziehungsweise gesammelt noch aus ihrem Lebensraum entfernt werden.
 Art. 5
 
 Teilweise geschützte Pflanzenarten
@@ -175,6 +163,14 @@ bedüngt oder auf andere Weise vernichtet werden.
 
 Das Befahren dieser Pflanzenbestände mit Booten oder Sportgeräten ist
 verboten.
+4)
+5)
+
+GDB 786.11
+GDB 786.11
+3
+
+786.112
 Art. 7
 
 Übergangsbestimmung
@@ -192,37 +188,29 @@ Aufhebung bisherigen Rechts
 
 1
 
-Der
-Regierungsratsbeschluss
-betreffend
-den
-Weinbergschnecke vom 8. Mai 19676) wird aufgehoben.
+Der Regierungsratsbeschluss betreffend den Schutz der Weinbergschnecke vom 8. Mai 19676) wird aufgehoben.
 Art. 9
 1
-
-6
-
-Schutz
-
-der
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 1991 in Kraft.
 
-OGS 1971, 13
-3
-
-786.112
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1991, 45
 geändert durch
-- die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1.
-August 2007 (OGS 2007, 26 und 35),
-- Nachtrag vom 5. Februar 2013, in Kraft seit 1. April 2013 (OGS 2013, 6)
+- die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(OGS 2007, 26 und 35),
+- Nachtrag vom 5. Februar 2013, in Kraft seit 1. April 2013 (OGS 2013,
+6),
+- Nachtrag vom 4. September 2018, in Kraft seit 1. Oktober 2018 (OGS
+2018, 30)
+
+6)
 
 4
+
+OGS 1971, 13
 
 786.112
 
@@ -251,13 +239,41 @@ geändert
 
 05.02.2013
 05.02.2013
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
 
 01.04.2013
 01.04.2013
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Art. 3a
 Art. 3b
+Art. 3a Abs. 1
+Art. 3a Abs. 1a
+Art. 3b
+Art. 3b Abs. 1
+Art. 3b Abs. 2
+Art. 3b Abs. 3
+Art. 3c
 
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -266,6 +282,13 @@ OGS 2007, 26
 und 35
 OGS 2013, 6
 OGS 2013, 6
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
 
 5
 
@@ -295,14 +318,42 @@ Erstfassung
 geändert
 
 Art. 3a
+Art. 3a Abs. 1
+Art. 3a Abs. 1a
 Art. 3b
+Art. 3b
+Art. 3b Abs. 1
+Art. 3b Abs. 2
+Art. 3b Abs. 3
+Art. 3c
 
 05.02.2013
+04.09.2018
+04.09.2018
 05.02.2013
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
 
 01.04.2013
+01.10.2018
+01.10.2018
 01.04.2013
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -310,7 +361,14 @@ OGS 1991, 45
 OGS 2007, 26
 und 35
 OGS 2013, 6
+OGS 2018, 30
+OGS 2018, 30
 OGS 2013, 6
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
+OGS 2018, 30
 
 6
 
