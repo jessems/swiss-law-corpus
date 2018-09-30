@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133188/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/133191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des Kantons Zürich
 (vom 29. Januar 2009)1
 Die Synode der Römisch-katholischen Körperschaft,
 nach Einsichtnahme in den Antrag der Zentralkommission vom 7. Juli
-20084 und gestützt auf § 5 des Kirchengesetzes vom 9. Juli 20079,
+20084 und gestützt auf § 5 des Kirchengesetzes vom 9. Juli 20078,
 beschliesst:
 
 Präambel
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 1
 
@@ -121,7 +121,7 @@ Die Stimmberechtigten sind das oberste Organ der Körper- Bestand
 
 Art. 9 Den Stimmberechtigten kommen folgende Aufgaben zu: Aufgaben
 a. Wahl der Synode,
-b. Abstimmung über alle Gegenstände, die ihnen nach der Kantonsverfassung5 und dem Kirchengesetz9 und gemäss dieser Kirchenordnung zur Abstimmung zu unterbreiten sind,
+b. Abstimmung über alle Gegenstände, die ihnen nach der Kantonsverfassung5 und dem Kirchengesetz8 und gemäss dieser Kirchenordnung zur Abstimmung zu unterbreiten sind,
 c. Ausübung des Initiativ- und Referendumsrechtes.
 Art. 10 1 Stimm- und wahlberechtigt sind die Mitglieder der Kör- Stimm- und
 perschaft, welche das 18. Altersjahr zurückgelegt haben und im Be- Wahlrecht
@@ -129,9 +129,9 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 2 Die Kirchgemeinden führen ein Register der stimm- und wahlberechtigten Personen.
 3 Unvereinbarkeit, Rücktritt und Entlassung aus dem Amt richten
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
-dem Gesetz über die politischen Rechte (GPR)7.
+dem Gesetz über die politischen Rechte (GPR)6.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 5
 
@@ -317,7 +317,7 @@ c. Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresberich
 d. Festsetzung der Beitragssätze für die finanziellen Leistungen der
 Kirchgemeinden an die Zentralkasse,
 e. Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 7
 
@@ -413,7 +413,7 @@ tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht
 zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 9
 
@@ -422,7 +422,7 @@ stand eines Zweckverbandes von Kirchgemeinden.
 Römisch-katholische Körperschaft – Kirchenordnung
 
 2 Kein Mitglied des Synodalrates darf gleichzeitig der Aufsichtskommission über Kirchgemeinden und Zweckverbände angehören.20
-3 Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte7 als subsidiäres Recht
+3 Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte6 als subsidiäres Recht
 gemäss Art. 6.
 4 Die Mehrheit der Mitglieder des Synodalrates darf nicht in einem
 Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft
@@ -512,7 +512,7 @@ V. Die Rekurskommission
 Art. 4321 1 Die Rekurskommission ist die Judikative der Körper- Bestand
 schaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 11
 
@@ -534,13 +534,13 @@ Unvereinbarkeit
 
 Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände, in einer
 Kirchenpflege oder im Vorstand eines Zweckverbands von Kirchgemeinden.21
-2 Für die Unvereinbarkeit wegen Aufsichtsverhältnis und Verwandtschaft werden die §§ 26 und 28 GPR7 als subsidiäres Recht gemäss Art. 6
+2 Für die Unvereinbarkeit wegen Aufsichtsverhältnis und Verwandtschaft werden die §§ 26 und 28 GPR6 als subsidiäres Recht gemäss Art. 6
 angewendet.
 
 Aufgaben
 
 Art. 46 1 Die Rekurskommission beurteilt Rekurse in Dreierbesetzung. Vorbehalten ist die Zuständigkeit staatlicher Organe nach
-§ 18 Abs. 1 des Kirchengesetzes9 bei Anordnungen, welche sich allein
+§ 18 Abs. 1 des Kirchengesetzes8 bei Anordnungen, welche sich allein
 unmittelbar auf kantonales Recht stützen.
 2 . . .22
 
@@ -576,10 +576,10 @@ sowie die Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträ
 f. Einspracheentscheide der Kirchenpflegen in Steuersachen, wenn
 die Zugehörigkeit zur Kirche bestritten wird.
 Art. 48 1 Für das Rekursverfahren finden die für das Verwaltungs- Rekursgericht geltenden Bestimmungen des kantonalen Verwaltungsrechts- verfahren
-pflegegesetzes8 als subsidiäres Recht gemäss Art. 6 Anwendung.21
+pflegegesetzes7 als subsidiäres Recht gemäss Art. 6 Anwendung.21
 2 Für die Revision von erstinstanzlichen Anordnungen und von
 Entscheiden der Rekurskommission gilt in gleicher Weise der vierte
-Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes8.
+Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes7.
 Art. 49 Ein Mitglied der Rekurskommission hat in Angelegen- Besondere
 heiten der eigenen Kirchgemeinde oder des eigenen Zweckverbandes Ausstandsbestimmung
 in den Ausstand zu treten.
@@ -597,7 +597,7 @@ aufgeführt.
 2 Sie umfassen die auf ihrem Gebiet wohnhaften Mitglieder der
 Körperschaft.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 13
 
@@ -627,7 +627,7 @@ keine eigenen Bestimmungen enthalten, wird das staatliche Recht sinngemäss als 
 
 Organisation
 
-Art. 55 1 Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes9, der Kirchenordnung und des Kirchgemeindereglements10 in einer
+Art. 55 1 Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes8, der Kirchenordnung und des Kirchgemeindereglements10 in einer
 Kirchgemeindeordnung.21
 2 Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
 3 Der Pfarrer sowie der Diakon, die Pastoralassistentin oder der
@@ -662,15 +662,15 @@ Römisch-katholische Körperschaft – Kirchenordnung
 bei der Rekurskommission der Körperschaft anfechtbar. Für die Verfahren gilt das kantonale Recht als subsidiäres Recht gemäss Art. 6.
 
 Art. 58 1 Die Kirchgemeinden wählen nach den Bestimmungen Wahl der
-der §§ 113–118 GPR7 die Pfarrer auf eine Amtsdauer von sechs Jahren. Pfarrer
+der §§ 113–118 GPR6 die Pfarrer auf eine Amtsdauer von sechs Jahren. Pfarrer
 2 Pfarradministratoren mit Gemeindeleitungsfunktion müssen sich
 nach spätestens zwei Jahren der Wahl nach Abs. 1 unterziehen.
 3 Wählbar sind Personen, welche die Voraussetzungen für die Amtsausübung nach der kirchlichen Ordnung erfüllen.
-4 Für das Wahlverfahren gelten das GPR7 sowie das Reglement
+4 Für das Wahlverfahren gelten das GPR6 sowie das Reglement
 über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen.
 Die Kirchgemeindeordnungen bestimmen, ob die Neuwahl der Pfarrer
 an der Kirchgemeindeversammlung oder an der Urne erfolgt.
-5 Die vorzeitige Entlassung nach § 115 GPR7 regelt die Synode im
+5 Die vorzeitige Entlassung nach § 115 GPR6 regelt die Synode im
 Reglement.
 Art. 59 1 Kann kein Priester als Pfarrer gewählt werden, wählt die Wahl der
 Kirchgemeinde den Diakon, die Pastoralassistentin oder den Pastoral- Gemeindeassistenten mit Gemeindeleitungsfunktion auf eine Amtsdauer von leitung
@@ -692,7 +692,7 @@ gemeinden
 namentlich für die Organisation von Seelsorgeräumen und für die
 Seelsorge Anderssprachiger.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 15
 
@@ -773,10 +773,10 @@ gleichs zwischen den Kirchgemeinden.
 
 VIII. Übergangs- und Schlussbestimmungen
 Art. 74 1 Die Kirchenordnung tritt nach Annahme durch die Inkrafttreten
-Stimmberechtigten und Genehmigung durch den Regierungsrat2 zusammen mit dem neuen kantonalen Kirchengesetz9 in Kraft3.
+Stimmberechtigten und Genehmigung durch den Regierungsrat2 zusammen mit dem neuen kantonalen Kirchengesetz8 in Kraft3.
 2 Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 17
 
@@ -796,10 +796,10 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 3 Inkrafttreten: 1. Januar 2010 (OS 63, 152).
 4 ABl 2009, 1384.
 5 LS 101.
-6 LS 131.1.
-7 LS 161.
-8 LS 175.2.
-9 LS 180.1.
+6 LS 161.
+7 LS 175.2.
+8 LS 180.1.
+9 LS 182.25.
 10 LS 182.60.
 11 Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
 2012.
@@ -822,6 +822,8 @@ seit 1. Januar 2018.
 seit 1. Januar 2018.
 22 Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft
 seit 1. Januar 2018.
+23 Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft
+seit 1. Oktober 2018.
 2
 
 18
@@ -917,9 +919,9 @@ Hinwil
 
 Hinwil
 
-Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
-
-1. 1. 18 - 99
+Hirzel-Schönenberg-Hütten23 Horgen (Gemeindeteil Hirzel),
+Schönenberg, Hütten
+1. 1. 19 - 103
 
 19
 
@@ -932,9 +934,9 @@ Hombrechtikon19
 Bubikon (Gemeindeteil Wolfhausen),
 Grüningen, Hombrechtikon
 
-Horgen
+Horgen23
 
-Horgen
+Horgen (ohne Gemeindeteil Hirzel)
 
 Illnau-Effretikon18
 
@@ -1148,7 +1150,7 @@ Zürich
 (Quartier Hirslanden sowie
 Hauptteil des Quartiers Hottingen)
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 21
 
