@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/92977/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/92983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 210.1
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-vom 3. Juli 1991 (Stand 1. Januar 2018)
+(EG ZGB)
+vom 3. Juli 1991 (Stand 1. Oktober 2018)
 
 1. Sachliche Zuständigkeit
 § 1
@@ -36,10 +37,11 @@ angehören (Artikel 84 Absatz 1 ZGB);
 ZGB).
 § 3*
 Kindes- und Erwachsenenschutzbehörde
-1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Der Regierungsrat bezeichnet
-die einzelnen Aufgaben und Entscheide.
+1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Das Obergericht bezeichnet die einzelrichterlichen Zuständigkeiten für diejenigen Geschäfte, die nicht einer
+interdisziplinären Beurteilung durch die Behörde bedürfen. *
 2 … *
-
+3 Angelegenheiten, die in die einzelrichterliche Zuständigkeit fallen, können von der
+Behörde beurteilt werden, wenn es die Besonderheit der Rechtslage oder des Sachverhaltes oder prozessökonomische Gründe rechtfertigen. *
 1)
 
 SR 210
@@ -49,70 +51,11 @@ SR 210
 1
 
 210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 § 4*
-Einzelrichterliche Zuständigkeiten
-1 Der Präsident oder ein von diesem bezeichnetes Mitglied der Kindes- und Erwachsenenschutzbehörde ist für folgende Aufgaben und Entscheide zuständig:
-1.
-Antragstellung betreffend Neuregelung der elterlichen Sorge (Artikel 134 Absatz 1 ZGB1));
-2.
-Neuregelung der elterlichen Sorge bei Einigkeit der Eltern oder wenn ein El ternteil verstorben ist (Art. 134 Absatz 3 ZGB);
-3.
-Entgegennahme des Adoptionsgesuches, der Zustimmungserklärung, des Widerrufs sowie Durchführung der Untersuchung (Artikel 265a Absatz 2,
-265b Absatz 2 und 268a ZGB);
-4.
-Genehmigung von Unterhaltsverträgen sowie der Nichtabänderbarkeit von
-Unterhaltsbeiträgen (Artikel 287 Absatz 1 und 2 ZGB);
-5.
-Übertragung der elterlichen Sorge auf den anderen Elternteil oder auf beide
-Elternteile bei Vorliegen eines gemeinsamen Antrages (Artikel 298 Absatz 3
-sowie Artikel 298a Absatz 1 ZGB);
-6.
-Massnahmen zum Schutz und Bewilligung zur Anzehrung des Kindesvermögens sowie Anhalten eines Dritten zur periodischen Rechnungsstellung und
-Berichterstattung (Artikel 318 Absatz 3, Artikel 320 Absatz 2 und Artikel 322 Absatz 2 ZGB);
-7.
-Anordnung von Vorkehrungen (Artikel 333 Absatz 3 ZGB);
-8.
-Erkundigung beim Zivilstandsamt betreffend Vorliegen eines Vorsorgeauftrages (Artikel 363 Absatz 1 ZGB);
-9.
-Prüfung der Kündigung eines Vorsorgeauftrages (Artikel 367 Absatz 1 ZGB);
-10. Zustimmung für Rechtshandlungen im Rahmen der ausserordentlichen Vermögensverwaltung (Artikel 374 Absatz 3 ZGB);
-11. Errichtung einer Vertretungsbeistandschaft oder Bestimmung der vertretungsberechtigten Person (Artikel 381 ZGB);
-12. Inventaraufnahme und Anordnung der Aufnahme eines öffentlichen Inventars
-(Artikel 405 Absatz 2 und 3 ZGB);
-13. Rechnungsprüfung (Artikel 415 Absatz 1 und Artikel 425 Absatz 2 ZGB);
-14. Einleitung des Übertragungsverfahrens bei Wohnsitzwechsel (Artikel 442 Absatz 5 ZGB);
-15. Prüfung und Entscheid über die Akteneinsicht (Artikel 449b ZGB);
-16. Mitteilung an das Zivilstandsamt (Artikel 449c ZGB);
-17. Erteilung von Auskunft über das Vorliegen und die Wirkungen einer Massnahme (Artikel 451 Absatz 2 ZGB);
-18. Mitteilung an Schuldner (Artikel 452 Absatz 2 ZGB);
-19. Antrag auf Aufnahme eines Erbschaftsinventars (Artikel 553 Absatz 1 Ziffer 3
-ZGB);
 
-1)
+EG ZGB
 
-2
-
-SR 210
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-20.
-21.
-
-210.1
-
-Mitteilung an das Betreibungsamt (Artikel 68c und 68d des Bundesgesetzes
-vom 11. April 1889 über Schuldbetreibung und Konkurs, SchKG1));
-Ausstellung einer Bescheinigung über die Berechtigung zum Handeln und die
-übertragenen Befugnisse (Artikel 40 Absatz 3 des Haager Übereinkommens
-vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die
-Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern [Haager
-Kindesschutzübereinkommen, HKsÜ2)] sowie Artikel 38 Absatz 3 des Haager
-Übereinkommens vom 13. Januar 2000 über den internationalen Schutz von
-Erwachsenen [Haager Erwachsenenschutzübereinkommen, HEsÜ 3)]).
+…
 
 § 5
 Zivilstandsamt
@@ -121,11 +64,11 @@ Zivilstandsamt
 Betreibungsamt
 1 Das Betreibungsamt ist ausserhalb des Schuldbetreibungs- und Konkurswesens zuständig für:
 1. * Entgegennahme der Zahlung des Grundpfandschuldners bei unbekanntem
-Wohnsitz des Gläubigers (Artikel 851 Absatz 2 ZGB4));
+Wohnsitz des Gläubigers (Artikel 851 Absatz 2 ZGB1));
 2.
 Führung des Viehverpfändungsprotokolls (Artikel 885 Absatz 3 ZGB);
 3.
-Aufnahme von Wechselprotesten (Artikel 1033 folgende OR5)).
+Aufnahme von Wechselprotesten (Artikel 1033 folgende OR2)).
 § 7
 Grundbuchamt
 1 Das Grundbuchamt ist zuständig für:
@@ -136,76 +79,69 @@ Führung des Grundbuches;
 3.
 Beglaubigungen im Zusammenhang mit Rechtsgeschäften über Rechte an
 Grundstücken.
-
-1)
-2)
-3)
-4)
-5)
-
-SR 281.1
-SR 0.211.231.011
-SR 0.211.232.1
-SR 210
-SR 220
-
-3
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 § 8*
-Notariat1)
+Notariat3)
 1 Das Notariat ist insbesondere zuständig für:
 1.
 Öffentliche Beurkundung rechtsgeschäftlicher Erklärungen oder rechtlich erheblicher Tatsachen in Fällen, in denen diese Form vorgeschrieben ist oder
 von den Beteiligten gewünscht wird;
 2.
 Beglaubigungen;
-3. * Aufnahme des Inventars im Bereich des ehelichen Güterrechts und nach Artikel 20 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (PartG2))3);
+3. * Aufnahme des Inventars im Bereich des ehelichen Güterrechts und nach Artikel 20 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (PartG4))5);
 4.
 Aufnahme des amtlichen Inventars gemäss § 49 Absatz 2 und § 64 Absatz 1;
 5.
-Anordnung und Aufnahme des Inventars sowie Anordnung der Erbschaftsverwaltung bei Nacherbeneinsetzungen (Artikel 490 Absatz 1 und 3 ZGB4));
-6.
-Aufbewahrung von Verfügungen von Todes wegen (Artikel 504 und 505 Absatz 2 ZGB);
-7.
-Mitteilung des Auftrages an den Willensvollstrecker (Artikel 517 Absatz 2
-ZGB);
-8.
-Verwaltung des Anteils eines Verschollenen (Artikel 548 Absatz 1 ZGB);
-9.
-Antrag auf Verschollenenerklärung (Artikel 550 Absatz 1 ZGB);
-10. Anordnung und Durchführung der Massregeln zur Sicherung des Erbganges
-(Artikel 551 folgende ZGB);
-11. Eröffnung von Verfügungen von Todes wegen (Artikel 557 ZGB);
-12. Ausstellen von Erbenbescheinigungen (Artikel 559 Absatz 1 ZGB);
-13. Aufnahme des öffentlichen Inventars (Artikel 580 folgende ZGB);
-14. Durchführung der amtlichen Liquidation (Artikel 595 ZGB);
-15. Mitwirkung bei der Teilung auf Verlangen eines Gläubigers (Artikel 609 Absatz 1 ZGB);
-16. Anordnung und Durchführung der amtlichen Mitwirkung bei der Teilung gemäss § 65;
-17. Durchführung der Versteigerung von Erbschaftssachen (Artikel 612 Absatz 3
-ZGB);
-18. Aufnahme von Wechselprotesten (Artikel 1033 folgende OR5)).
-
+Anordnung und Aufnahme des Inventars sowie Anordnung der Erbschaftsverwaltung bei Nacherbeneinsetzungen (Artikel 490 Absatz 1 und 3 ZGB6));
 1)
 2)
 3)
 4)
 5)
+6)
 
-4
+2
 
+SR 210
+SR 220
 Vom Bund genehmigt am 14. August 2000.
 SR 211.231
 Vom Bund genehmigt am 20. Juli 2009.
 SR 210
-SR 220
-
-Einführungsgesetz zum ZGB (EG ZGB)
 
 210.1
+
+EG ZGB
+
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+
+Aufbewahrung von Verfügungen von Todes wegen (Artikel 504 und 505 Absatz 2 ZGB);
+Mitteilung des Auftrages an den Willensvollstrecker (Artikel 517 Absatz 2
+ZGB);
+Verwaltung des Anteils eines Verschollenen (Artikel 548 Absatz 1 ZGB);
+Antrag auf Verschollenenerklärung (Artikel 550 Absatz 1 ZGB);
+Anordnung und Durchführung der Massregeln zur Sicherung des Erbganges
+(Artikel 551 folgende ZGB);
+Eröffnung von Verfügungen von Todes wegen (Artikel 557 ZGB);
+Ausstellen von Erbenbescheinigungen (Artikel 559 Absatz 1 ZGB);
+Aufnahme des öffentlichen Inventars (Artikel 580 folgende ZGB);
+Durchführung der amtlichen Liquidation (Artikel 595 ZGB);
+Mitwirkung bei der Teilung auf Verlangen eines Gläubigers (Artikel 609 Absatz 1 ZGB);
+Anordnung und Durchführung der amtlichen Mitwirkung bei der Teilung gemäss § 65;
+Durchführung der Versteigerung von Erbschaftssachen (Artikel 612 Absatz 3
+ZGB);
+Aufnahme von Wechselprotesten (Artikel 1033 folgende OR1)).
 
 § 8a *
 Anwälte
@@ -219,7 +155,7 @@ ZGB);
 3.
 öffentliche Beurkundungen der Anerkennung der direkten Vollstreckung einer
 geschuldeten Leistung (Artikel 347 der Schweizerischen Zivilprozessordnung,
-ZPO1));
+ZPO2));
 4.
 Beglaubigungen.
 § 9*
@@ -227,11 +163,27 @@ Beglaubigungen.
 ...
 
 § 10 *
-Amt für Handelsregister und Zivilstandswesen 2)
+Amt für Handelsregister und Zivilstandswesen 3)
 1 Das Amt für Handelsregister und Zivilstandswesen führt das kantonale Handelsregister.
-2 Das Amt ist berechtigt, die für Registereinträge erforderlichen Beurkundungen und
+1)
+2)
+3)
+
+SR 220
+SR 272
+Vom Bund genehmigt am 2. Juli 2003.
+
+3
+
+210.1
+
+EG ZGB
+
+Das Amt ist berechtigt, die für Registereinträge erforderlichen Beurkundungen und
 Beglaubigungen vorzunehmen, soweit es nicht um Rechtsgeschäfte über Rechte an
 Grundstücken geht.
+2
+
 § 11
 Departemente des Regierungsrates
 1 Das vom Regierungsrat bezeichnete Departement ist zuständig für:
@@ -240,7 +192,7 @@ Aufsicht über die Stiftungen des Privatrechtes, die ihrer Bestimmung nach
 mehreren Gemeinden oder dem Kanton angehören (Artikel 84 Absatz 1
 ZGB);
 2.
-Aufsicht über Einrichtungen der beruflichen Vorsorge insbesondere über Personalvorsorgestiftungen (Artikel 62 Absatz 2 BVG3));
+Aufsicht über Einrichtungen der beruflichen Vorsorge insbesondere über Personalvorsorgestiftungen (Artikel 62 Absatz 2 BVG1));
 3. * administrative Aufsicht über die Kindes- und Erwachsenenschutzbehörden sowie Aufgaben, die das Bundesrecht einer kantonalen Behörde überträgt, insbesondere
 3.1.
 Namensänderung (Artikel 30 Absatz 1 und 2 ZGB);
@@ -252,38 +204,47 @@ Kindern zur Adoption (Artikel 269c Absatz 3 ZGB);
 3.4.
 Erteilung von Bewilligungen und Ausübung der Aufsicht im Bereich
 der ausserfamiliären Kinderbetreuung (Artikel 316 Absatz 1 ZGB;
-1)
-2)
-3)
-
-SR 272
-Vom Bund genehmigt am 2. Juli 2003.
-SR 831.40
-
-5
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 3.5.
-
 Aufgaben und Entscheide im Zusammenhang mit Adoptionsplatzierungen (Artikel 316 Absatz 1bis ZGB);
 3.6.
 Aufgaben, die gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum
-Schutz von Kindern und Erwachsenen (BG-KKE1)) der für das
-HKsÜ2) und das HEsÜ3) zuständigen Zentralen Behörde des Kantons
+Schutz von Kindern und Erwachsenen (BG-KKE2)) der für das
+HKsÜ3) und das HEsÜ4) zuständigen Zentralen Behörde des Kantons
 obliegen.
 4.
 Ermächtigung von Geldinstituten und Genossenschaften zur Viehverpfändung
 (Artikel 885 Absatz 1 ZGB);
 5.
-Vollziehung von Schenkungsauflagen (Artikel 246 Absatz 2 OR4));
-5a. * Bewilligung und Aufsicht betreffend die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen im Ausland (Artikel 406c Absatz 1 OR)5) 6);
+Vollziehung von Schenkungsauflagen (Artikel 246 Absatz 2 OR5));
+5a. * Bewilligung und Aufsicht betreffend die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen im Ausland (Artikel 406c Absatz 1 OR)6) 7);
 6.
 Bewilligung zur Ausgabe von Warenpapieren (Artikel 482 Absatz 1 OR);
+1)
+2)
+3)
+4)
+5)
+6)
+
+SR 831.40
+SR 211.222.32
+SR 0.211.231.011
+SR 0.211.232.1
+SR 220
+Gemäss RRB vom 7. Dezember 1999 ist das Departement für Justiz und Sicherheit zuständig.
+7)
+Vom Bund genehmigt am 13. Juli 1999.
+
+4
+
+EG ZGB
+
 7.
+
+210.1
+
 Genehmigung von Verpfründungsbedingungen (Artikel 552 und 524 OR).
+
 § 11a *
 Weisungsrecht, Leistungsvereinbarungen
 1 Dem zuständigen Departement steht im Rahmen der administrativen Aufsicht über
@@ -302,32 +263,9 @@ fachliche Begutachtung und Beratung in allen Fragen der ausserfamiliären
 Kinderbetreuung;
 4.
 Begleitung und Krisenintervention bei ausserfamiliärer Kinderbetreuung, soweit diese Aufgaben nicht von Dritten wahrgenommen werden;
-
-1)
-2)
-3)
-4)
-5)
-
-SR 211.222.32
-SR 0.211.231.011
-SR 0.211.232.1
-SR 220
-Gemäss RRB vom 7. Dezember 1999 ist das Departement für Justiz und Sicherheit zuständig.
-6)
-Vom Bund genehmigt am 13. Juli 1999.
-
-6
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 5.
-
-210.1
-
 Sicherstellung der Aus- und Weiterbildung von Personen, welche im Bereich
 der ausserfamiliären Kinderbetreuung tätig sind.
-
 § 11c *
 Obergericht
 1 Das Obergericht ist gerichtliche Beschwerdeinstanz im Sinne von Artikel 450 Absatz 1 ZGB1).
@@ -335,13 +273,26 @@ Obergericht
 sorgt für eine einheitliche Rechtsanwendung.
 3 Das Obergericht ist zuständiges Gericht für Kindesentführungsverfahren (Artikel 7 Absatz 1 BG-KKE2)). Es beauftragt die Generalstaatsanwaltschaft mit dem
 Vollzug (Artikel 12 Absatz 1 BG-KKE).
+
+1)
+2)
+
+SR 210
+SR 211.222.32
+
+5
+
+210.1
+
+EG ZGB
+
 § 12
 Amt für Handelsregister und Zivilstandswesen
 1 Das Amt für Handelsregister und Zivilstandswesen beaufsichtigt für das zuständige
 Departement die Zivilstandsämter und trifft Anordnungen sowie Entscheide, welche
 gemäss Bundesrecht Sache der kantonalen Aufsichtsbehörden im Zivilstandswesen
 sind3). *
-2 Es ist im weiteren zuständig für die Bewilligung der Eheschliessung von ausländischen Brautleuten ohne Wohnsitz in der Schweiz (Artikel 43 Absatz 2 des Bundesgesetzes über das Internationale Privatrecht4)).5) *
+2 Es ist im weiteren zuständig für die Bewilligung der Eheschliessung von ausländischen Brautleuten ohne Wohnsitz in der Schweiz (Artikel 43 Absatz 2 des Bundesgesetzes über das Internationale Privatrecht2)).3) *
 § 13
 Grundbuch- und Notariatsinspektorat
 1 Das kantonale Grundbuch- und Notariatsinspektorat beaufsichtigt für das zuständige Departement:
@@ -357,30 +308,27 @@ Regierungsrat
 2. * ...
 3.
 Bewilligung für das Pfandleihgewerbe (Artikel 907 Absatz 1 ZGB);
-1)
+4.
+Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR4)).
+§ 15 *
+
+3)
 2)
 3)
 4)
-5)
 
-SR 210
-SR 211.222.32
+6
+
+...
+
 Vom Bund genehmigt am 2. Juli 2003.
 SR 291
 Vom Bund genehmigt am 13. Juli 1999.
+SR 220
 
-7
+EG ZGB
 
 210.1
-4.
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR1)).
-
-§ 15 *
-
-...
 
 2. Behörden
 2.1. Kindes- und Erwachsenenschutzbehörde *
@@ -388,7 +336,7 @@ Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR1)).
 Wahl und Stellung
 1 Der Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel beide Geschlechter
 an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von Artikel 6 Absatz 1
-der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 19502).
+der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 19505).
 2 Der Regierungsrat ermöglicht den Gemeinden des Bezirks, sich vor der Wahl zu
 den vorgeschlagenen Kandidaten zu äussern.
 3 Als Mitglieder dieser Behörde sind Personen wählbar, die
@@ -407,28 +355,28 @@ Mitglieder und der Sekretariate der Kindes- und Erwachsenenschutzbehörden.
 3 Jede Kindes- und Erwachsenenschutzbehörde regelt in einer Geschäftsordnung die
 Aufgabenteilung und die interne Organisation. Diese Geschäftsordnung bedarf der
 Genehmigung durch das Obergericht.
-
-1)
-2)
-
-8
-
-SR 220
-SR 0.101
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
-
 § 16b * Arbeitsweise
 1 Die Kindes- und Erwachsenenschutzbehörde entscheidet unter Vorbehalt von § 4 in
 Dreierbesetzung. Der Präsident setzt für den zu beurteilenden Fall den Spruchkörper
 aus den fachlich geeigneten Mitgliedern zusammen und bezeichnet den zuständigen
 Referenten.
-2 Ist ein Mitglied des Spruchkörpers verhindert, bestimmt der Präsident aus den Mitgliedern der Behörde einen Stellvertreter.
+
+5)
+
+SR 0.101
+
+7
+
+210.1
+
+EG ZGB
+
+Ist ein Mitglied des Spruchkörpers verhindert, bestimmt der Präsident aus den Mitgliedern der Behörde einen Stellvertreter.
 3 Die Mitglieder der Kindes- und Erwachsenenschutzbehörden üben ihr Amt in der
 Regel hauptberuflich aus. Nebenbeschäftigungen dürfen die Aufgabenerfüllung
 nicht beeinträchtigen und keine Interessenkollision zur Folge haben. Sie bedürfen einer Bewilligung des Obergerichtes, wenn damit ein wesentlicher Nebenerwerb erzielt wird.
+2
+
 § 16c *
 Sekretariat
 1 Die Kindes- und Erwachsenenschutzbehörde bestellt ein Sekretariat.
@@ -454,18 +402,19 @@ Bestellung
 1 Die Gemeinden schaffen und finanzieren Berufsbeistandschaften.
 2 Die fachliche Eignung des Leiters und der Berufsbeistände muss nachgewiesen
 sein.
+§ 17a * Aufgaben
+1 Die Berufsbeistandschaft sorgt im Auftrag der Kindes- und Erwachsenenschutzbehörde für die nötige Betreuung. Sie legt verbindliche Standards fest, in welcher Qualität und Quantität die Betreuungsleistungen zu erbringen sind.
 
-9
+8
 
 210.1
 
-Einführungsgesetz zum ZGB (EG ZGB)
+EG ZGB
 
-§ 17a * Aufgaben
-1 Die Berufsbeistandschaft sorgt im Auftrag der Kindes- und Erwachsenenschutzbehörde für die nötige Betreuung. Sie legt verbindliche Standards fest, in welcher Qualität und Quantität die Betreuungsleistungen zu erbringen sind.
-2 Die Berufsbeistandschaft ist für die Instruktion und Begleitung von Privatbeiständen zuständig.
+Die Berufsbeistandschaft ist für die Instruktion und Begleitung von Privatbeiständen zuständig.
 3 Sie sorgt für eine fachliche Weiterbildung der Berufs- und Privatbeistände.
 4 Sie führt im Auftrag der Kindes- und Erwachsenenschutzbehörde Sachverhaltsabklärungen durch.
+2
 
 2.2. Grundbuchamt und Notariat
 § 18 *
@@ -490,16 +439,21 @@ Fähigkeitsausweis *
 Grundbuchverwalter und Notar ist ein Fähigkeitsausweis erforderlich. Der Regierungsrat regelt die fachlichen Voraussetzungen. *
 2 … *
 
-10
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
-
 2.3. Zivilstandsamt1)
 § 22 *
 Amtsgebiet
 1 Jeder Bezirk hat ein Zivilstandsamt.
+
+1)
+
+Vom Bund genehmigt am 16. Juni 2004.
+
+9
+
+210.1
+
+EG ZGB
+
 § 23 *
 Amtssitz, Traulokal
 1 Der Regierungsrat legt den Sitz des Zivilstandsamtes fest.
@@ -524,22 +478,16 @@ dem zuständigen Notariat.
 Vorverfahren
 1 Die Identität der an der Beurkundung beteiligten Personen ist festzustellen. Ihre
 Urteils- oder Handlungsfähigkeit ist zu überprüfen.
-
-1)
-
-Vom Bund genehmigt am 16. Juni 2004.
-
-11
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-Die Feststellung des übereinstimmenden Parteiwillens hat von Amtes wegen zu erfolgen. Nötigenfalls sind die Parteien auf die Wahrheitspflicht hinzuweisen. Die Erklärungen können überprüft werden, und die Beteiligten sind, soweit erforderlich,
+2 Die Feststellung des übereinstimmenden Parteiwillens hat von Amtes wegen zu erfolgen. Nötigenfalls sind die Parteien auf die Wahrheitspflicht hinzuweisen. Die Erklärungen können überprüft werden, und die Beteiligten sind, soweit erforderlich,
 auf deren Bedeutung hinzuweisen.
 3 Fehlt die erforderliche Urteils- oder Handlungsfähigkeit oder werden offensichtlich
 unwahre Angaben gemacht, ist die öffentliche Beurkundung zu verweigern.
-2
+
+10
+
+EG ZGB
+
+210.1
 
 § 25
 Erstellen der Urkunde
@@ -564,18 +512,18 @@ Einheit des Beurkundungsaktes
 1 Die Beurkundung erfolgt in der Regel ohne Unterbruch bei gleichzeitiger Anwesenheit der Beteiligten in den Amtsräumen der Urkundsperson.
 2 Wird ausnahmsweise auf die gleichzeitige Anwesenheit verzichtet, ist das Hauptverfahren trotzdem mit allen Beteiligten durchzuführen. Die Beurkundung erfolgt
 erst nach der Unterzeichnung der Urkunde durch alle Beteiligten.
-
-12
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
-
 § 30
 Bundesrechtliche Beurkundungsformen
 1 Die Beurkundung eines Rechtsgeschäftes kann ausnahmsweise auch in derjenigen
 Form erfolgen, welche das Bundesrecht für die öffentliche letztwillige Verfügung
 und den Erbvertrag vorsieht, insbesondere wenn ein solches Rechtsgeschäft gleichzeitig mit einem Geschäft abgeschlossen wird, das der bundesrechtlichen Beurkundungsform unterliegt.
+
+11
+
+210.1
+
+EG ZGB
+
 § 31
 Verträge über Grundpfandrechte
 1 Bei der Beurkundung von Verträgen über Grundpfandrechte kann der Gläubiger,
@@ -605,15 +553,13 @@ oder vom Unterzeichner als die seinige erklärt wird.
 § 36
 Übrige Veröffentlichungen
 1 Unter Vorbehalt entgegenstehender Vorschriften erfolgen alle übrigen durch das Zivilrecht vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Ankündigungen im kantonalen Amtsblatt.
+2 Unter demselben Vorbehalt entscheidet die zuständige Behörde, wie oft die Veröffentlichung stattzufinden hat und ob auch andere Publikationsorgane miteinzubeziehen sind.
 
-13
+12
+
+EG ZGB
 
 210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-Unter demselben Vorbehalt entscheidet die zuständige Behörde, wie oft die Veröffentlichung stattzufinden hat und ob auch andere Publikationsorgane miteinzubeziehen sind.
-2
 
 4. Juristische Personen des kantonalen Rechtes
 § 37
@@ -651,23 +597,23 @@ Auflösung;
 8.
 Ermittlung und Verwendung des Liquidationsergebnisses.
 2 Statuten bedürfen der Genehmigung durch den Regierungsrat.
-
-1)
-
-14
-
-SR 210
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
-
 § 40
 Auflösung
 1 Die Auflösung einer juristischen Person gemäss § 37 bedarf der Genehmigung
 durch den Regierungsrat.
 2 Die Genehmigung ist insbesondere zu erteilen, wenn die Aufgaben in wesentlichen
 Teilen erfüllt, weggefallen oder durch eine andere Organisation übernommen worden sind.
+
+1)
+
+SR 210
+
+13
+
+210.1
+
+EG ZGB
+
 § 41
 Privatrechtliche Körperschaften
 1 Bestehende Allmendgenossenschaften und ähnliche Körperschaften sind Genossenschaften des kantonalen Privatrechtes im Sinne von Artikel 59 Absatz 3 ZGB1). Die
@@ -688,26 +634,27 @@ eine von ihr beauftragte Person oder Stelle delegieren, in der Regel an die zust
 5.1bis. Adoption *
 § 42a * Gesuch
 1 Das Adoptionsverfahren wird durch ein schriftliches, von den Adoptiveltern unterzeichnetes Gesuch eingeleitet.
+2 Die Kindes- und Erwachsenenschutzbehörde orientiert die Adoptiveltern über die
+Voraussetzungen und die Rechtswirkungen der Adoption. Zudem teilt sie ihnen mit,
+welche Anforderungen das Gesuch erfüllen muss und welche Unterlagen diesem
+beizufügen sind.
+
 1)
 2)
 3)
+
+14
 
 SR 210
 SR 220
 SR 272
 
-15
-
 210.1
 
-Einführungsgesetz zum ZGB (EG ZGB)
+EG ZGB
 
-Die Kindes- und Erwachsenenschutzbehörde orientiert die Adoptiveltern über die
-Voraussetzungen und die Rechtswirkungen der Adoption. Zudem teilt sie ihnen mit,
-welche Anforderungen das Gesuch erfüllen muss und welche Unterlagen diesem
-beizufügen sind.
-3 Sind die zeitlichen Voraussetzungen gemäss Artikel 264, 264a oder 264b ZGB 1) erfüllt, ist die Entgegennahme des Gesuches schriftlich zu bestätigen. Diese Bestätigung darf nicht von der gleichzeitigen Einreichung der vollständigen Unterlagen abhängig gemacht werden.
-2
+Sind die zeitlichen Voraussetzungen gemäss Artikel 264, 264a oder 264b ZGB 1) erfüllt, ist die Entgegennahme des Gesuches schriftlich zu bestätigen. Diese Bestätigung darf nicht von der gleichzeitigen Einreichung der vollständigen Unterlagen abhängig gemacht werden.
+3
 
 § 43 *
 Zustimmung
@@ -722,29 +669,14 @@ Widerrufsfrist (Artikel 265b Absatz 2 ZGB) läuft.
 5.2. Feststellung des Kindesverhältnisses, Regelung der
 Unterhaltspflicht
 § 45 *
-Beistandschaft
-1 Die Errichtung einer Beistandschaft für das Kind nicht miteinander verheirateter
-Eltern (Artikel 309 und 308 Absatz 2 ZGB) erübrigt sich, wenn
-1.
-die Anerkennung (Artikel 260 ZGB) innerhalb von drei Monaten seit der Geburt und
-2.
-die Regelung der Unterhaltspflicht durch einen von der Kindes- und Erwachsenenschutzbehörde genehmigten Unterhaltsvertrag (Artikel 287 Absatz 1
-ZGB) innerhalb von sechs Monaten seit der Geburt erfolgt ist.
+
+…
+
 § 46 *
 Abfindungsvertrag
 1 Mit der Genehmigung eines Abfindungsvertrages (Artikel 288 Absatz 2 Ziffer 1
 ZGB) ist zu prüfen, ob die periodische Rechnungsstellung und Berichterstattung
 (Artikel 318 Absatz 3 ZGB) anzuordnen ist.
-
-1)
-
-16
-
-SR 210
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
 
 5.3. Kindesschutzmassnahmen
 § 47 *
@@ -753,6 +685,17 @@ Melderecht, Meldepflicht
 Amts- oder Berufsgeheimnisses berechtigt, dies der Kindes- und Erwachsenenschutzbehörde zu melden.
 2 Wer in Ausübung seiner amtlichen Tätigkeit von einer schweren Gefährdung des
 Kindeswohls erfährt, ist zur Meldung an die Kindes- und Erwachsenenschutzbehörde verpflichtet.
+
+1)
+
+SR 210
+
+15
+
+210.1
+
+EG ZGB
+
 § 48 *
 Zurückbehaltung in der Klinik
 1 Die vom Regierungsrat bezeichneten Kliniken für Kinder und Jugendliche sind bei
@@ -771,26 +714,25 @@ wird der Mangel innert einer Nachfrist nicht behoben, ordnet die Kindes- und Erw
 Ernennung des Beistandes
 1 Die Kindes- und Erwachsenenschutzbehörde ernennt als Beistand im Sinne von Artikel 400 Absatz 1 ZGB einen Berufsbeistand, eine Fachperson eines privaten oder
 öffentlichen Sozialdienstes oder eine geeignete Privatperson.
-
-1)
-
-SR 210
-
-17
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-Sie weist die von der Massnahme betroffene Person auf ihr Recht hin, eine Vertrauensperson als Beistand vorzuschlagen oder eine bestimmte Person abzulehnen (Artikel 401 Absatz 1 und 3 ZGB1)).
-2
-
+2 Sie weist die von der Massnahme betroffene Person auf ihr Recht hin, eine Vertrauensperson als Beistand vorzuschlagen oder eine bestimmte Person abzulehnen (Artikel 401 Absatz 1 und 3 ZGB2)).
 § 51 *
 Entschädigung und Spesen
 1 Das Obergericht regelt Entschädigung und Ersatz der Spesen im Sinne von Artikel 404 Absatz 3 ZGB.
 § 52 *
 
+1)
+2)
+
+16
+
+SR 210
+SR 210
+
 …
+
+210.1
+
+EG ZGB
 
 § 53 *
 
@@ -822,20 +764,21 @@ oder Betreuung anordnen (Artikel 426 Absatz 1 und Artikel 429 Absatz 1 ZGB).
 2 Über Beschwerden gegen ärztliche Unterbringungsentscheide (Artikel 439 ZGB)
 befindet die Kindes- und Erwachsenenschutzbehörde am zivilrechtlichen Wohnsitz
 der betroffenen Person.
-1)
-
-18
-
-SR 210
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
-
 § 59 *
 Entschädigung der Vertrauensperson
 1 Einer von der untergebrachten Person beigezogenen Vertrauensperson (Artikel 432
 ZGB1)) steht für ihre Tätigkeit kein Anspruch auf Entschädigung zu.
+
+1)
+
+SR 210
+
+17
+
+210.1
+
+EG ZGB
+
 § 59a * Nachbetreuung, ambulante Massnahmen
 1 Fehlt die Zustimmung der betroffenen Person, kann die Kindes- und Erwachsenenschutzbehörde die zur Nachbetreuung im Rahmen einer Entlassung (Artikel 428 sowie Artikel 429 Absatz 3 ZGB) oder zur Vermeidung einer fürsorgerischen Unterbringung erforderlichen Massnahmen anordnen, insbesondere:
 1.
@@ -864,25 +807,24 @@ Zweck erfüllt haben oder eine Unterbringung angeordnet wird.
 
 6. Erbrecht
 § 61 *
-Erbberechtigtes Gemeinwesen2)
+Erbberechtigtes Gemeinwesen1)
 1 Hinterlässt der Erblasser keine erbberechtigten Personen (Artikel 466 und 550
 ZGB), fällt die Erbschaft an die Gemeinde des letzten Wohnsitzes.
-1)
-2)
-
-SR 210
-Vom Bund genehmigt am 20. Juli 2009.
-
-19
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 § 62
 Todesfallmeldung
 1 Jeder Todesfall ist vom Zivilstandsamt am letzten Wohnsitz des Verstorbenen dem
 Notariat unverzüglich mitzuteilen.
+
+1)
+
+18
+
+Vom Bund genehmigt am 20. Juli 2009.
+
+210.1
+
+EG ZGB
+
 § 63 *
 Siegelung der Erbschaft1)
 1 Die Siegelung der Erbschaft wird angeordnet, wenn ein Erbe es verlangt oder das
@@ -904,27 +846,28 @@ beim Notariat am letzten Wohnsitz des Erblassers schriftlich das Gesuch um amtli
 7. Sachenrecht
 7.1. Beschränkungen des Grundeigentums
 § 66 *
+
+…
+
+§ 67 *
+
+…
+
 1)
 2)
 3)
 4)
-
-20
-
-…
 
 Vom Bund genehmigt am 14. August 2000.
 SR 210
 Vom Bund genehmigt am 14. August 2000.
 Vom Bund genehmigt am 14. August 2000.
 
-Einführungsgesetz zum ZGB (EG ZGB)
-
-§ 67 *
+19
 
 210.1
 
-…
+EG ZGB
 
 7.2. Grundpfandrechte
 § 68
@@ -950,12 +893,18 @@ betreffenden Grundstück einen engen Zusammenhang aufweist;
 gravitativen Naturgefahren 5).
 2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre 6). *
 3 Die gesetzlichen Grundpfandrechte gehen den im Grundbuch eingetragenen Belastungen vor; sie stehen untereinander im gleichen Rang.
+§ 69 *
+
 1)
 2)
 3)
 4)
 5)
 6)
+
+20
+
+…
 
 SR 210
 Vom Bund genehmigt am 2. Juli 2003.
@@ -964,14 +913,9 @@ Vom Bund genehmigt am 27. Januar 1994.
 721.1
 Vom Bund genehmigt am 27. Januar 1994.
 
-21
+EG ZGB
 
 210.1
-§ 69 *
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-…
 
 6.3. Grundbuch
 § 70
@@ -995,25 +939,25 @@ Kantonales Grundbuch
 2 Die Eintragungen und Löschungen haben in bezug auf Entstehung, Änderung oder
 Untergang von dinglichen Rechten an Grundstücken Grundbuchwirkung.
 3 Die Vorschriften der eidgenössischen Grundbuchverordnung 3) sind auf das kantonale Grundbuch sinngemäss anzuwenden.
+§ 73
+Einführung des Grundbuches
+1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB an. Das Grundbuch kann
+auch für Teile einer Gemeinde eingeführt werden.
 
 1)
 2)
 3)
 
-22
-
 SR 210
 Vom Bund genehmigt am 27. Januar 1994.
 SR 211.432.1
 
-Einführungsgesetz zum ZGB (EG ZGB)
+21
 
 210.1
 
-§ 73
-Einführung des Grundbuches
-1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB an. Das Grundbuch kann
-auch für Teile einer Gemeinde eingeführt werden.
+EG ZGB
+
 § 74
 Übertragung, nicht eingetragene Rechte
 1 Die im kantonalen Grundbuch eingetragenen Rechtsverhältnisse werden von Amtes
@@ -1044,19 +988,20 @@ Altrechtliche Pfandtitel
 1 Die unter dem kantonalen Recht errichteten Pfandtitel sind vor der Anlage des
 Grundbuches in Grundpfandrechte des Zivilgesetzbuches umzuschreiben und neu
 auszufertigen.
-
-23
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 § 78
 Inkraftsetzung des Grundbuches, Wirkung
 1 Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
 2 Hängige Rechtsstreite über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
-3 Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
+
+22
+
+210.1
+
+EG ZGB
+
+Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
 nicht eingetragenen dinglichen Rechte.
+3
 
 8. Freiwillige öffentliche Versteigerung
 § 79
@@ -1078,25 +1023,26 @@ Zuschlag erfolgt ist.
 § 82
 Hängige Verfahren
 1 Unter Vorbehalt von Artikel 14 und 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch1) werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. *
-
-1)
-
-24
-
-SR 210
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-210.1
-
 § 83
 Ergänzende Anordnungen
 1 Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB
-ist im Zusammenhang mit der Zivilrechtspflege 1) das Obergericht, im übrigen der
+ist im Zusammenhang mit der Zivilrechtspflege 2) das Obergericht, im übrigen der
 Regierungsrat zuständig.
 § 83a *
 
+1)
+2)
+
 …
+
+SR 210
+SR 272
+
+23
+
+210.1
+
+EG ZGB
 
 § 83b *
 
@@ -1108,25 +1054,23 @@ Regierungsrat zuständig.
 
 § 85
 
-...2)
+...1)
 
 § 86
 Inkrafttreten
-1 Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 3).
+1 Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 2).
 
 1)
 2)
-3)
 
-SR 272
+24
+
 Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
 In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
 
-25
-
 210.1
 
-Einführungsgesetz zum ZGB (EG ZGB)
+EG ZGB
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -1140,7 +1084,10 @@ Erlass
 § 2 Abs. 1, 5.
 § 2 Abs. 1, 6.
 §3
+§ 3 Abs. 1
 § 3 Abs. 2
+§ 3 Abs. 3
+§4
 §4
 § 6 Abs. 1, 1.
 §8
@@ -1170,11 +1117,6 @@ Titel 2.1bis.
 § 17
 § 17
 § 17a
-§ 18
-§ 18
-§ 18 Abs. 1
-
-26
 
 Beschluss
 03.07.1991
@@ -1187,8 +1129,11 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+07.12.2016
 03.12.2014
+07.12.2016
 29.02.2012
+07.12.2016
 29.02.2012
 10.05.2000
 17.06.2009
@@ -1217,9 +1162,6 @@ Beschluss
 10.05.2000
 29.02.2012
 29.02.2012
-10.05.2000
-22.04.2015
-22.04.2015
 
 Inkrafttreten
 01.06.1992
@@ -1232,8 +1174,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2018
 01.09.2015
+01.10.2018
 01.01.2013
+01.10.2018
 01.01.2013
 01.01.2001
 01.01.2011
@@ -1262,9 +1207,6 @@ Inkrafttreten
 01.01.2001
 01.01.2013
 01.01.2013
-01.01.2001
-01.06.2016
-01.06.2016
 
 Änderung
 Erstfassung
@@ -1277,11 +1219,14 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
 geändert
-geändert
 eingefügt
 aufgehoben
 geändert
@@ -1307,9 +1252,6 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-geändert
-Titel geändert
-geändert
 
 Amtsblatt
 ABl. 7/1992
@@ -1322,8 +1264,11 @@ ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
+ABl. 50/2016
 ABl. 50/2014
+ABl. 50/2016
 ABl. 10/2012
+ABl. 50/2016
 ABl. 10/2012
 ABl. 20/2000
 ABl. 26/2009
@@ -1352,15 +1297,14 @@ ABl. 10/2012
 ABl. 20/2000
 ABl. 10/2012
 ABl. 10/2012
-ABl. 20/2000
-ABl. 18/2015
-ABl. 18/2015
+
+25
 
 210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 Element
+§ 18
+§ 18
+§ 18 Abs. 1
 § 18 Abs. 2
 § 18 Abs. 3
 § 19
@@ -1385,6 +1329,7 @@ Titel 5.1bis.
 § 43
 § 44
 § 45
+§ 45
 § 46
 § 47
 § 48
@@ -1402,12 +1347,15 @@ Titel 5.6.
 § 58
 § 59
 § 59a
-§ 59a
-§ 59b
-§ 59b
-§ 60
+
+26
+
+EG ZGB
 
 Beschluss
+10.05.2000
+22.04.2015
+22.04.2015
 22.04.2015
 22.04.2015
 22.04.2015
@@ -1432,6 +1380,7 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+07.12.2016
 29.02.2012
 29.02.2012
 29.02.2012
@@ -1449,12 +1398,11 @@ Beschluss
 29.02.2012
 29.02.2012
 26.06.1996
-29.02.2012
-26.06.1996
-29.02.2012
-17.06.2009
 
 Inkrafttreten
+01.01.2001
+01.06.2016
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1479,6 +1427,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1496,13 +1445,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.1997
-01.01.2013
-01.01.1997
-01.01.2013
-01.01.2011
 
 Änderung
 geändert
+Titel geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1526,6 +1474,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1543,12 +1492,11 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
 
 Amtsblatt
+ABl. 20/2000
+ABl. 18/2015
+ABl. 18/2015
 ABl. 18/2015
 ABl. 18/2015
 ABl. 18/2015
@@ -1573,6 +1521,7 @@ ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
+ABl. 50/2016
 ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
@@ -1590,15 +1539,16 @@ ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
 ABl. 27/1996
-ABl. 10/2012
-ABl. 27/1996
-ABl. 10/2012
-ABl. 26/2009
-
-27
 
 210.1
+
+EG ZGB
+
 Element
+§ 59a
+§ 59b
+§ 59b
+§ 60
 § 60
 § 61
 § 63
@@ -1632,11 +1582,11 @@ Element
 § 84
 Anhang 1
 
-28
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
 Beschluss
+29.02.2012
+26.06.1996
+29.02.2012
+17.06.2009
 29.02.2012
 17.06.2009
 10.05.2000
@@ -1672,6 +1622,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.01.1997
+01.01.2013
+01.01.2011
+01.01.2013
 01.01.2011
 01.01.2001
 01.01.2001
@@ -1705,6 +1659,10 @@ Inkrafttreten
 01.06.2016
 
 Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
@@ -1740,6 +1698,10 @@ aufgehoben
 
 Amtsblatt
 ABl. 10/2012
+ABl. 27/1996
+ABl. 10/2012
+ABl. 26/2009
+ABl. 10/2012
 ABl. 26/2009
 ABl. 20/2000
 ABl. 20/2000
@@ -1771,3 +1733,5 @@ ABl. 18/2015
 ABl. 10/2012
 ABl. 18/2015
 ABl. 18/2015
+
+27
