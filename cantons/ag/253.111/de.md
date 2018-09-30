@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2548/show_as_json"
+version: "2018-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.01.2018)
+Vom 09.07.2003 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -1000,6 +1000,7 @@ beschliesst:
 
 - a) \* tageweisem Vollzug
 - b) \* Halbgefangenschaft
+- c) \* elektronisch überwachtem Vollzug
 
 <sup>2<sup>bis</sup></sup> Auf begründetes Gesuch hin kann der pauschale Kostenanteil bis auf die Hälfte reduziert werden. \*
 
@@ -1025,7 +1026,7 @@ beschliesst:
 
 <sup>2</sup> Gegen Verfügungen und erstinstanzliche Entscheide des Departements Volkswirtschaft und Inneres kann, sofern sie nicht die Kostentragung oder die Entlassung aus dem Straf- und Massnahmenvollzug betreffen, Beschwerde beim Regierungsrat erhoben werden. \*
 
-<sup>3</sup> Verfügungen und Entscheide betreffend Kosten des Vollzugs oder die Entlassung aus dem Straf- und Massnahmenvollzug sowie Rechtsmittelentscheide des Departements Volkswirtschaft und Inneres können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Rechtsschutz im Disziplinarwesen richtet sich nach den Vorschriften des § 76.
 
@@ -1428,9 +1429,11 @@ Pfirter
 | 25.10.2017 | 01.01.2018 | § 99 Abs. 2 | geändert | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 99 Abs. 2, lit. a) | eingefügt | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 99 Abs. 2, lit. b) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.10.2018 | § 99 Abs. 2, lit. c) | eingefügt | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 99 Abs. 2<sup>bis</sup> | eingefügt | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 99 Abs. 2<sup>ter</sup> | eingefügt | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 102 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.10.2018 | § 102 Abs. 3 | aufgehoben | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. a) | aufgehoben | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. b) | aufgehoben | 2017/9-21 |
 | 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. f) | geändert | 2017/9-21 |
@@ -1767,6 +1770,7 @@ Pfirter
 | § 99 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 99 Abs. 2, lit. a) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 99 Abs. 2, lit. b) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 99 Abs. 2, lit. c) | 25.10.2017 | 01.10.2018 | eingefügt | 2017/9-21 |
 | § 99 Abs. 2<sup>bis</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 99 Abs. 2<sup>ter</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 100 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 352 |
@@ -1779,6 +1783,7 @@ Pfirter
 | § 102 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 102 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
 | § 102 Abs. 3 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
+| § 102 Abs. 3 | 25.10.2017 | 01.10.2018 | aufgehoben | 2017/9-21 |
 | § 102 Abs. 6 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 352 |
 | § 102 Abs. 6, lit. a) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 102 Abs. 6, lit. b) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
