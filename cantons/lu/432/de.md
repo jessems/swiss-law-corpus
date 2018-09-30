@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/53706/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/184718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. August 2018)
+vom 6. Juni 2006 (Stand 1. Oktober 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -31,7 +31,7 @@ Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Berufsbildung v
 2
 
 Die Dienststelle Berufs- und Weiterbildung ist die zuständige Dienststelle gemäss § 38
-des Gesetzes über die Berufsbildung und die Weiterbildung4. *
+des Gesetzes über die Berufsbildung und die Weiterbildung 4. *
 
 § 2
 
@@ -765,8 +765,8 @@ mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragspart
 
 Fachkundige individuelle Begleitung
 Ist bei der zweijährigen Grundbildung (Attest) der Bildungserfolg in Frage gestellt,
-entscheidet die Dienststelle Berufs- und Weiterbildung über die Gewährung einer fachkundigen individuellen Begleitung. Der oder die Lernende, die Berufsfachschule und
-der Anbieter der Bildung in beruflicher Praxis sind anzuhören.
+entscheidet die Dienststelle Berufs- und Weiterbildung über die Gewährung einer fachkundigen individuellen Begleitung. Der oder die Lernende, die Berufsfachschule und der
+Anbieter der Bildung in beruflicher Praxis sind anzuhören.
 1
 
 2
@@ -1245,13 +1245,13 @@ gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datensc
 § 73
 
 Kosten
-Die Information und Beratung für Lernende in der beruflichen Grundbildung, die Information an Bildungseinrichtungen und alle Angebote für Jugendliche sind kostenlos.
+Die Information und Beratung für Jugendliche und Erwachsene bis zum vollendeten
+25. Altersjahr sowie die Information an Bildungseinrichtungen sind kostenlos. *
 1
 
 2
 
-Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die
-vom Regierungsrat festgelegten Gebühren10 zu entrichten.
+Erwachsene ab dem vollendeten 25. Altersjahr haben für Angebote die vom Regierungsrat festgelegten Gebühren10 zu entrichten. *
 
 7.2 Schulberatung (schulpsychologische Dienste) *
 § 73a *
@@ -1290,8 +1290,7 @@ sinngemäss nach den §§ 7 und 8 Absatz 1.
 10
 
 SRL Nr. 38
-Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung
-vom 22. März 2005, SRL Nr. 426.
+Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung vom 4. September 2018, SRL Nr. 426.
 
 24
 
@@ -1531,7 +1530,7 @@ G 1983 175 (SRL Nr. 443)
 28
 
 Nr. 432
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 199814,
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 14,
 Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
 
 c.
@@ -1886,6 +1885,8 @@ Element
 Titel 7
 Titel 7.1
 § 71
+§ 73 Abs. 1
+§ 73 Abs. 2
 Titel 7.2
 § 73a
 § 74 Abs. 2
@@ -1921,6 +1922,8 @@ Beschlussdatum
 19.06.2009
 19.06.2009
 05.07.2013
+04.09.2018
+04.09.2018
 19.06.2009
 19.06.2009
 05.06.2018
@@ -1955,6 +1958,8 @@ Inkrafttreten
 01.08.2009
 01.08.2009
 01.01.2014
+01.10.2018
+01.10.2018
 01.08.2009
 01.08.2009
 01.08.2018
@@ -1988,6 +1993,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2023,6 +2030,8 @@ G 2017-095
 G 2009 189
 G 2009 189
 G 2013 305
+G 2018-053
+G 2018-053
 G 2009 189
 G 2009 189
 G 2018-037
@@ -2385,6 +2394,8 @@ Beschlussdatum
 27.02.2018
 05.06.2018
 05.06.2018
+04.09.2018
+04.09.2018
 
 Nr. 432
 Inkrafttreten
@@ -2420,6 +2431,8 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.10.2018
+01.10.2018
 
 Element
 § 26
@@ -2454,6 +2467,8 @@ Element
 § 32a
 § 74 Abs. 2
 § 85 Abs. 1
+§ 73 Abs. 1
+§ 73 Abs. 2
 
 Änderung
 geändert
@@ -2486,6 +2501,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -2522,3 +2539,5 @@ G 2017-095
 G 2018-017
 G 2018-037
 G 2018-037
+G 2018-053
+G 2018-053
