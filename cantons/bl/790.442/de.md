@@ -1,19 +1,19 @@
 ---
 jurisdiction: "BL"
 number: "790.442"
-title: "Verordnung über das Naturschutzgebiet «Schöntalfluh-Holznacht», Langenbruck"
+title: "Verordnung über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.442/versions/2275/show_as_json"
+version: "2018-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.442/versions/2296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3955"
 format: "lexwork"
 ---
 
 790.442
 
-Verordnung<br>über das Naturschutzgebiet «Schöntalfluh-Holznacht», Langenbruck
+Verordnung<br>über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck \*
 
-Vom 28.11.2000 (Stand 01.01.2013)
+Vom 28.11.2000 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 \* Schutzgebiet
 
-<sup>1</sup> Das Naturschutzgebiet «Schöntalfluh-Holznacht», Gemeinde Langenbruck, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 388 und 556 sowie Teilflächen der Parzellen Nr. 376, 381, 389 und 557 des Grundbuchs Langenbruck. Die Grenzhecke zwischen den Parzellen Nr. 389 und 556 ist ebenfalls Teil des Naturschutzgebiets.
+<sup>1</sup> Das Naturschutzgebiet «Schöntalfluh-Spittelweid», Gemeinde Langenbruck, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 388 und 556 sowie Teilflächen der Parzellen Nr. 376, 381, 389 und 557 des Grundbuchs Langenbruck. Die Grenzhecke zwischen den Parzellen Nr. 389 und 556 ist ebenfalls Teil des Naturschutzgebiets. \*
 
 <sup>2</sup> Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche des Naturschutzgebiets beträgt 55,78 ha.
 
@@ -128,13 +128,17 @@ GS 33.1417
 | 11.12.2012 | 01.01.2013 | § 1 | totalrevidiert | GS 37.1206 |
 | 11.12.2012 | 01.01.2013 | § 4 Abs. 3 | geändert | GS 37.1206 |
 | 11.12.2012 | 01.01.2013 | § 4 Abs. 4 | geändert | GS 37.1206 |
+| 11.09.2018 | 01.10.2018 | Erlasstitel | geändert | GS 2018.059 |
+| 11.09.2018 | 01.10.2018 | § 1 Abs. 1 | geändert | GS 2018.059 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 28.11.2000 | 01.01.2001 | Erstfassung | GS 33.1417 |
+| Erlasstitel | 11.09.2018 | 01.10.2018 | geändert | GS 2018.059 |
 | § 1 | 11.12.2012 | 01.01.2013 | totalrevidiert | GS 37.1206 |
+| § 1 Abs. 1 | 11.09.2018 | 01.10.2018 | geändert | GS 2018.059 |
 | § 4 Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | GS 37.1206 |
 | § 4 Abs. 4 | 11.12.2012 | 01.01.2013 | geändert | GS 37.1206 |
 | § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
