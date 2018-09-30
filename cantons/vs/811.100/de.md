@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2383/show_as_json"
+version: "2018-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ausübung und Beaufsichtigung der Gesundheitsberufe
 
-vom 18.03.2009 (Stand 01.01.2018)
+vom 18.03.2009 (Stand 01.10.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -143,6 +143,18 @@ verordnet:
 ###### Art. 16 Spezifische Weisungen
 
 <sup>1</sup> Nach Vernehmlassung bei den betreffenden Berufsvereinigungen und bei der Aufsichtskommission kann das Departement Weisungen erlassen, welche die beruflichen Pflichten näher festlegen, die von Gesetzes wegen mit der Ausübung jedes Gesundheitsberufes verbunden sind.
+
+###### Art. 16a \* Ärztliche Weiterbildung
+
+<sup>1</sup> In Anwendung von Artikel 76 GG muss sich jede Ärztin und jeder Arzt kontinuierlich weiterbilden.
+
+<sup>2</sup> Die fortlaufende Weiterbildung wird grundsätzlich durch die Teilnahme an Weiterbildungsprogrammen gewährleistet, die von den Berufsschulen und Berufsverbänden angeboten werden. Sie kann weitere Formen annehmen, dazu gehört ein Kurs über die Kenntnisse zum Walliser Gesundheitswesen, der von der Dienststelle für Gesundheitswesen organisiert wird und zu dessen Besuch Ärztinnen und Ärzte verpflichtet werden können, die über eine neue Berufsausübungsbewilligung verfügen. Sonderfälle bleiben vorbehalten.
+
+<sup>3</sup> Die Dienststelle für Gesundheitswesen kann auf der Grundlage der Fortbildungsordnung (FBO) des Schweizerischen Instituts für ärztliche Weiter- und Fortbildung (SIWF) Kontrollen durchführen. Die Kontrolle ist kostenlos, wenn die Ärztin oder der Arzt ein Diplom eines Weiterbildungsprogramms des SIWF absolviert. Ansonsten wird sie mit 300 Franken in Rechnung gestellt.
+
+<sup>4</sup> Die Dienststelle für Gesundheitswesen kann die Kontrolle der fortlaufenden Weiterbildung ihrer angestellten Ärztinnen und Ärzte an die Gesundheitseinrichtungen delegieren. Gegebenenfalls werden die Modalitäten der Delegation in einer Richtlinie der Dienststelle für Gesundheitswesen festgehalten.
+
+<sup>5</sup> Vorbehalten bleibt die Sondersituation der Ärztinnen und Ärzte, die im Spital Riviera-Chablais (HRC) angestellt sind.
 
 ## 2.5 Bereitschaftsdienst
 
@@ -433,6 +445,7 @@ CSW BO/Abl. 18/2009
 | 25.10.2017 | 01.01.2018 | Art. 49 Abs. 2 | geändert | BO/Abl. 44/2017 |
 | 25.10.2017 | 01.01.2018 | Art. 49 Abs. 3 | eingefügt | BO/Abl. 44/2017 |
 | 25.10.2017 | 01.01.2018 | Art. 49 Abs. 4 | eingefügt | BO/Abl. 44/2017 |
+| 08.08.2018 | 01.10.2018 | Art. 16a | eingefügt | BO/Abl. 33/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -443,6 +456,7 @@ CSW BO/Abl. 18/2009
 | Art. 1 Abs. 1, b) | 16.12.2010 | 01.01.2011 | geändert | BO/Abl. 2/2011 |
 | Art. 1 Abs. 1, b) | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 11 Abs. 2 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
+| Art. 16a | 08.08.2018 | 01.10.2018 | eingefügt | BO/Abl. 33/2018 |
 | Art. 21 Abs. 2 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 24 Abs. 1 | 18.12.2013 | 01.01.2014 | geändert | BO/Abl. 52/2013 |
 | Art. 26 | 18.12.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 52/2013 |

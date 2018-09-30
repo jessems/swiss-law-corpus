@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2383/show_as_json"
+version: "2018-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'exercice des professions de la santé et leur surveillance
 
-du 18.03.2009 (état 01.01.2018)
+du 18.03.2009 (état 01.10.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -143,6 +143,18 @@ ordonne:
 ###### Art. 16 Directives spécifiques
 
 <sup>1</sup> Après consultation des associations professionnelles concernées et de la commission de surveillance, le département peut édicter des directives précisant les devoirs professionnels attachés par la loi à l’exercice de chaque profession de la santé.
+
+###### Art. 16a \* Formation continue des médecins
+
+<sup>1</sup> En application de l’article 76 de la loi, chaque médecin doit suivre une formation continue.
+
+<sup>2</sup> La formation continue est en principe assurée par la participation aux programmes mis sur pied par les associations professionnelles. Elle peut toutefois revêtir d'autres formes, notamment un cours sur la connaissance du système de santé valaisan organisé par le service de la santé publique auquel les médecins nouvellement autorisés à pratiquer sont tenus d’assister. Demeurent réservés les cas particuliers.
+
+<sup>3</sup> Le service de la santé publique peut procéder à des contrôles, en principe fondés sur la Réglementation pour la formation continue (RFC) de l’Institut suisse pour la formation médicale postgraduée et continue (ISFM). Le contrôle est gratuit lorsque le médecin produit les diplômes de formation continue de l’ISFM. Il est facturé 300 francs au médecin dans les autres cas.
+
+<sup>4</sup> Le service de la santé publique peut déléguer aux institutions sanitaires le contrôle de la formation continue des médecins qu’elles emploient. Le cas échéant, les modalités de cette délégation font l’objet d’une directive du service de la santé publique.
+
+<sup>5</sup> Demeure réservée la situation particulière des médecins travaillant au sein de l’Hôpital Riviera-Chablais (HRC).
 
 ## 2.5 Service de garde
 
@@ -433,6 +445,7 @@ RCV BO/Abl. 18/2009
 | 25.10.2017 | 01.01.2018 | Art. 49 al. 2 | modifié | BO/Abl. 44/2017 |
 | 25.10.2017 | 01.01.2018 | Art. 49 al. 3 | introduit | BO/Abl. 44/2017 |
 | 25.10.2017 | 01.01.2018 | Art. 49 al. 4 | introduit | BO/Abl. 44/2017 |
+| 08.08.2018 | 01.10.2018 | Art. 16a | introduit | BO/Abl. 33/2018 |
 
 # Tableau des modifications par disposition
 
@@ -443,6 +456,7 @@ RCV BO/Abl. 18/2009
 | Art. 1 al. 1, b) | 16.12.2010 | 01.01.2011 | modifié | BO/Abl. 2/2011 |
 | Art. 1 al. 1, b) | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 11 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 16a | 08.08.2018 | 01.10.2018 | introduit | BO/Abl. 33/2018 |
 | Art. 21 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 24 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 26 | 18.12.2013 | 01.01.2014 | révisé totalement | BO/Abl. 52/2013 |
