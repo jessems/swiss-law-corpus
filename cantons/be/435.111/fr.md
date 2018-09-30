@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/114769/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/114771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP)
-du 09.11.2005 (état au 01.07.2018)
+du 09.11.2005 (état au 01.10.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)1),
@@ -161,11 +161,12 @@ les conseils d’experts.
 Art. 8
 Expériences pilotes
 1
-Le Conseil-exécutif autorise et suit des expériences pilotes. Il est responsable
-de leur évaluation.
+La Direction de l’instruction publique autorise et suit des expériences pilotes.
+Elle est responsable de leur évaluation. *
 2
 
-Les compétences financières de la Direction de l’instruction publique sont réservées.
+…*
+
 Art. 9 *
 Biel/Bienne
 1
@@ -267,22 +268,30 @@ La Section des écoles professionnelles de l'Office de l'enseignement secondaire
 Art. 14 *
 2. Lieu scolaire
 1
-Les personnes en formation fréquentent en principe
-a
+Le lieu scolaire ordinaire des personnes en formation est en principe *
+a*
 
-l’année scolaire de préparation professionnelle appropriée et attribuée à
-leur lieu de domicile ou
-b
-la classe de préapprentissage appropriée la plus proche de leur domicile.
+le lieu attribué à leur domicile où l’année scolaire de préparation professionnelle appropriée est proposée ou
+b * le lieu le plus proche de leur domicile où une classe de préapprentissage
+appropriée est proposée.
 2
-Afin d’équilibrer les effectifs des classes ou de garantir l’offre régionale, il peut
-être dérogé à cette règle.
+Pour de justes motifs, il est possible de déroger à cette règle, en particulier *
+a * afin d’équilibrer les effectifs des classes;
+b * afin de garantir l’offre régionale ou
+c * si la personne en formation fait valoir des motifs personnels importants.
 3
+L’affectation de la personne en formation à un lieu scolaire extraordinaire est
+décidée sur demande ou d’office par *
+a*
 
-L’inspecteur des écoles professionnelles compétent ou l’inspectrice des
-écoles professionnelles compétente de l’Office de l’enseignement secondaire
-du 2e degré et de la formation professionnelle décide sur demande ou d’office
-de l’attribution à un lieu scolaire extraordinaire.
+b*
+
+l’inspecteur des écoles professionnelles compétent ou l’inspectrice des
+écoles professionnelles compétente de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle lorsque le lieu scolaire
+extraordinaire se trouve dans une autre école professionnelle ou
+la direction d’école compétente, si le lieu scolaire extraordinaire se trouve
+sur un autre site de la même école professionnelle.
+
 Art. 15
 3. Droit subsidiaire
 1
@@ -304,23 +313,25 @@ Art. 18a * Encadrement et surveillance des préapprentissages *
 1
 La Section de la formation en entreprise de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle *
 a
-b
-
-c
 
 encadre et conseille les parties au contrat de préapprentissage,
+
+7
+
+435.111
+
+b
+
 délivre les autorisations de formation aux entreprises de préapprentissage
 qui n’ont pas d’autorisation de formation au sens de l’article 21, alinéa 1,
 lettre d, dans la mesure où l’encadrement adéquat des personnes en formation est assuré et
 approuve les contrats de préapprentissage.
 
+c
+
 Art. 19 *
 
 …
-
-7
-
-435.111
 
 Art. 20
 Autres formations transitoires
@@ -336,45 +347,45 @@ La Section de la formation en entreprise de l'Office de l'enseignement secondair
 a
 b
 c
+d
+e
+f
+g*
+h
+i
+k
+l
+m
 
 approuver et résilier les contrats d’apprentissage et de stage;
 encadrer et conseiller les parties au contrat d’apprentissage;
 coordonner les personnes et les organisations impliquées dans la formation professionnelle initiale;
-d
 délivrer et retirer les autorisations de formation;
-e
 autoriser la prolongation ou le raccourcissement de la durée de formation;
-f
 statuer sur le dépassement du nombre maximal de contrats d’apprentissage autorisé par entreprise formatrice dans une profession;
-g * statuer sur la dispense de domaines de qualification et des cours correspondants à l’école professionnelle pour les personnes en formation;
-h
+statuer sur la dispense de domaines de qualification et des cours correspondants à l’école professionnelle pour les personnes en formation;
 promouvoir l’autoévaluation auprès des prestataires de la formation à la
 pratique professionnelle;
-i
 statuer sur la fréquentation de cours facultatifs et de cours d’appui en cas
 de désaccord entre les parties;
-k
 statuer sur l’exclusion de cours facultatifs en cas de désaccord entre les
 parties impliquées;
-l
 prendre des mesures en cas de fermeture d’entreprises formatrices, de
 manquements dans l’entreprise ou si la réussite de la formation est remise en question;
-m statuer sur un changement de profil ou de profession en cas de désaccord entre les parties au contrat d’apprentissage et
+statuer sur un changement de profil ou de profession en cas de désaccord entre les parties au contrat d’apprentissage et
+
+435.111
+
+8
+
 n
+
 statuer sur un encadrement individuel spécialisé dans la formation initiale
 de deux ans (art. 10, al. 4 de l’ordonnance fédérale du 19 novembre 2003
 sur la formation professionnelle (OFPr)1).
 2
 Elle accomplit ces tâches en collaboration avec les organisations du monde
 du travail et les écoles professionnelles.
-1)
-
-RS 412.101
-
-435.111
-
-8
-
 Art. 22
 Délégation aux organisations du monde du travail
 1
@@ -409,7 +420,15 @@ Le contrat d’apprentissage ou de stage est approuvé si les conditions fixées
 par le droit fédéral sont remplies.
 2
 
+1)
+
 L’approbation peut être révoquée si des dispositions légales sont enfreintes.
+
+RS 412.101
+
+9
+
+435.111
 
 Art. 26
 Autorisations de formation
@@ -422,11 +441,6 @@ conditions fixées par le droit fédéral dans l’ordonnance sur la formation c
 
 Elle peut être assortie de conditions, en particulier si l’entreprise formatrice ne
 remplit pas encore toutes les exigences.
-
-9
-
-435.111
-
 3
 
 Si l’ordonnance sur la formation prévoit que les responsables de la formation
@@ -456,6 +470,15 @@ de contrats d’apprentissage
 Le raccourcissement ou la prolongation de la durée de la formation sont régis
 par l’article 18, alinéa 1 et l’article 24, alinéa 4, lettre a de la loi fédérale du 13
 décembre 2003 sur la formation professionnelle (LFPr) 1) et par les recommandations intercantonales.
+
+1)
+
+RS 412.1
+
+435.111
+
+10
+
 2
 
 Le nombre maximal de contrats d’apprentissage autorisé par entreprise formatrice dans une profession par les dispositions de l’ordonnance sur la formation y afférente peut être relevé dans des cas motivés après que l’organisation
@@ -467,14 +490,6 @@ Encadrement individuel spécialisé des personnes suivant la formation professio
 Si la réussite de la formation professionnelle initiale en deux ans d’une personne est compromise, la Section de la formation en entreprise de l’Office de
 l’enseignement secondaire du 2e degré et de la formation professionnelle décide, sur proposition d’une partie au contrat d’apprentissage, d’un encadrement
 par un ou une spécialiste durant une période limitée. *
-1)
-
-RS 412.1
-
-435.111
-
-10
-
 2
 
 L’encadrement par un ou une spécialiste présuppose l’accord de la personne
@@ -497,6 +512,11 @@ Art. 30
 2. Dispense
 1
 La Section de la formation en entreprise de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut dispenser partiellement ou totalement les responsables de la formation professionnelle de la fréquentation de filières de formation, s’ils ont acquis les compétences nécessaires par d’autres voies.
+
+11
+
+435.111
+
 Art. 31
 
 Cours interentreprises
@@ -514,11 +534,6 @@ formatrices.
 3
 
 Dans des situations particulières, notamment si le nombre de places d’apprentissage est faible dans une profession, l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut prendre d’autres mesures adéquates.
-
-11
-
-435.111
-
 Art. 32
 2. Coordination
 1
@@ -540,6 +555,11 @@ Art. 34
 Lieux d'implantation
 1
 Le choix du lieu d’implantation des écoles professionnelles obéit à des considérations relevant de la politique éducative et à des considérations économiques.
+
+435.111
+
+12
+
 2
 
 Les communes-sièges et les organisations du monde du travail concernées
@@ -562,11 +582,6 @@ proposition des écoles professionnelles, pour les formations qui ne sont pas r�
 Elle édicte des plans d’études cantonaux ou peut émettre des consignes à
 leur sujet, si la législation fédérale prévoit l’édiction de plans d’études par les
 écoles.
-
-435.111
-
-12
-
 Art. 36 *
 Enseignement
 1
@@ -586,20 +601,25 @@ a
 b
 c
 d
+e
 
 la structure organisationnelle,
 la constitution d’organes consultatifs
 les tâches, les compétences et la composition du conseil d’école,
 les tâches, les compétences et la composition de la direction d’école et
 des directions de section, dans le cadre des dispositions cantonales,
-e
 les tâches et les compétences du corps enseignant et du personnel administratif et technique,
+
+13
+
+435.111
+
 f
-l’organisation du corps enseignant,
 g
+
+l’organisation du corps enseignant,
 le droit de participation du corps enseignant et des personnes en formation,
-h
-la gestion et le développement de la qualité,
+h* …
 i * l’édiction d’autres règlements.
 2
 Il est approuvé par la Direction de l’instruction publique.
@@ -615,10 +635,6 @@ la structure organisationnelle,
 la constitution d’organes consultatifs ou d’un conseil d’école,
 l’attribution de tâches et de compétences aux organes, dans la mesure où
 aucune compétence décisionnelle n’est touchée.
-
-13
-
-435.111
 
 Art. 39
 Conseil et surveillance
@@ -644,11 +660,17 @@ Conseil d’école
 La Direction de l’instruction publique peut nommer un conseil d’école. La direction et le conseil d’école disposent d’un droit de proposition. L’institution
 d’un conseil d’école procède des critères suivants:
 a
+b
 
 intérêt d’un conseil d’école pour l’ancrage souhaité dans le monde du travail et
-b
 intérêt d’un conseil d’école pour l’ancrage souhaité dans la région.
+
+435.111
+
+14
+
 2
+
 Le conseil d’école se compose de cinq à neuf membres nommés par la Direction de l’instruction publique. En règle générale, ces membres représentent en
 majorité les organisations du monde du travail et la région. La représentation
 des hommes et des femmes doit être équilibrée. Les organisations du monde
@@ -668,11 +690,6 @@ La direction d’école et une représentation appropriée du corps enseignant
 participent aux séances avec voix consultative. Le règlement de l’école peut
 prévoir la participation aux séances avec voix consultative des personnes en
 formation ou d’autres représentations. *
-
-435.111
-
-14
-
 5
 
 Les membres avec voix consultative peuvent être exclus des séances lorsqu’elles portent sur des affaires relatives au personnel. *
@@ -695,6 +712,11 @@ soutient la direction d’école dans le recrutement d’entreprises de stage
 pour autant qu’elle en soit responsable
 2
 Le règlement de l’école peut déléguer d’autres tâches au conseil d’école.
+
+15
+
+435.111
+
 Art. 42
 3. Commissions spécialisées
 1
@@ -722,11 +744,6 @@ professionnelles apparentées, d’agriculteurs et d’agricultrices en activit�
 paysannes, de formateurs et formatrices en agriculture et d’autres spécialistes.
 Le directeur ou la directrice de l’école ainsi qu’une représentation appropriée
 du corps enseignant y participent avec voix consultative.
-
-15
-
-435.111
-
 3
 
 Les organisations visées à l’alinéa 2 jouissent d’un droit de proposition pour
@@ -753,6 +770,11 @@ l’école professionnelle. *
 2
 
 La responsabilité générale de l’école peut être partagée entre deux personnes au plus.
+
+435.111
+
+16
+
 3
 
 La direction d’école est compétente pour toutes les affaires qui lui sont attribuées en vertu de la LFOP ou de la présente ordonnance ou qui ne sont pas
@@ -773,14 +795,7 @@ Pool de direction au degré secondaire II *
 Un pool de direction exprimé en pourcentages de degré d’occupation est mis
 à la disposition des écoles pour l’accomplissement des tâches de direction au
 degré secondaire II. *
-1)
-
-RSB 430.251.0
-
-435.111
 2
-
-16
 
 Le volume du pool de direction est calculé sur la base *
 
@@ -799,6 +814,15 @@ Art. 47a * Structures complexes
 1
 Dans le cas de structures complexes (p. ex. écoles bilingues), l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut
 augmenter le volume du pool de direction en appliquant au maximum un facteur de 1,1.
+
+1)
+
+RSB 430.251.0
+
+17
+
+435.111
+
 Art. 47b * Pool destiné aux tâches spéciales au degré secondaire II
 1
 Un pool destiné aux tâches spéciales exprimé en pourcentages de degré
@@ -834,10 +858,6 @@ employées pour rémunérer des engagements régis par la législation sur
 le personnel ou
 transformées en ressources matérielles et utilisées comme telles.
 
-17
-
-435.111
-
 Art. 48 *
 
 Conférence des écoles professionnelles du canton de Berne,
@@ -863,6 +883,11 @@ Elle peut constituer des sous-conférences.
 4
 
 Elle se dote d'un règlement interne. Celui-ci est approuvé par l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle.
+
+435.111
+
+18
+
 5
 
 Une représentation de l'Office de l'enseignement secondaire du 2e degré et
@@ -890,32 +915,34 @@ Art. 50
 Personnes en formation
 1. Lieu scolaire
 1
-Les personnes en formation fréquentent en principe l’école professionnelle la
-plus proche de leur lieu d’apprentissage. Il peut être dérogé à ce principe pour
-de justes motifs.
-
-435.111
+Le lieu scolaire ordinaire des personnes en formation est en principe l’école
+professionnelle adaptée la plus proche de leur lieu d’apprentissage. *
 2
 
-18
+Pour de justes motifs, il est possible de déroger à cette règle, en particulier *
 
-Sont considérés comme de justes motifs, en particulier
+a*
+b*
 
-a
-b
-
-le maintien de l’équilibre des effectifs des classes,
-la garantie d’une répartition régionale adéquate des écoles professionnelles ou
-c
-les intérêts prépondérants de la personne en formation.
+afin d'équilibrer les effectifs des classes;
+afin de garantir une répartition régionale adéquate des écoles professionnelles ou
+c * si la personne en formation fait valoir des motifs personnels importants.
 3
-L’inspecteur des écoles professionnelles compétent ou l’inspectrice des
-écoles professionnelles compétente de l’Office de l’enseignement secondaire
-du 2e degré et de la formation professionnelle décide sur demande ou d’office
-de l’attribution à un lieu scolaire extraordinaire. *
-4
+L'affectation de la personne en formation à un lieu scolaire extraordinaire est
+décidée sur demande ou d’office par *
+a*
 
+l’inspecteur des écoles professionnelles compétent ou l’inspectrice des
+écoles professionnelles compétente de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle lorsque le lieu scolaire
+extraordinaire se trouve dans une autre école professionnelle ou
+b * la direction d’école compétente, si le lieu scolaire extraordinaire se trouve
+sur un autre site de la même école professionnelle.
+4
 …*
+
+19
+
+435.111
 
 Art. 51
 2. Absences
@@ -951,17 +978,17 @@ Art. 53
 1
 Le corps enseignant évalue les résultats des personnes en formation dans
 des bulletins généralement semestriels.
-
-19
-
-435.111
-
 2
 
 Si la réussite de la formation est compromise, l’école établit les contacts nécessaires avec l’entreprise formatrice et avec le représentant légal ou la représentante légale de la personne en formation et s’assure le concours de l’autorité de surveillance de la pratique professionnelle.
 3
 
 Dans des cas graves, la direction d’école peut proposer de révoquer l’approbation du contrat d’apprentissage.
+
+435.111
+
+20
+
 Art. 54
 5. Discipline, mesures
 1
@@ -993,15 +1020,6 @@ Art. 55
 1
 La délivrance d’une réprimande écrite donne lieu au prélèvement d’un émolument. Les dispositions de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (Ordonnance sur les émoluments, OEmo) 1)
 s’appliquent.
-
-1)
-
-RSB 154.21
-
-435.111
-
-20
-
 2
 
 Aucun émolument n’est prélevé auprès des personnes suivant une formation
@@ -1011,6 +1029,14 @@ Art. 56
 1
 Les personnes qui, pendant leur formation, souhaitent subir un examen médical gratuit ou obtenir un avis médical mettant l’accent sur la médecine du travail peuvent bénéficier de ces prestations au service médical scolaire aux frais
 de l’école professionnelle.
+1)
+
+RSB 154.21
+
+21
+
+435.111
+
 2
 
 Les personnes en formation ont accès aux prestations des services psychologiques pour enfants et du Service pédopsychiatrique.
@@ -1042,11 +1068,6 @@ Art. 58
 La Section des écoles professionnelles de l’Office de l’enseignement secondaire du 2e degré oriente les personnes en formation vers une école située en
 dehors du canton si la profession d’apprentissage souhaitée n’est pas enseignée dans le canton de Berne. Elle peut orienter les personnes en formation
 vers un autre canton lorsque le surplus de personnes en formation nécessiterait l’ouverture d’une classe en sous-effectif.
-
-21
-
-435.111
-
 2
 
 Sur demande motivée, elle autorise les personnes en formation à fréquenter
@@ -1057,6 +1078,10 @@ Art. 59
 La Direction de l’instruction publique règle les modalités de détail concernant
 l’organisation scolaire, les absences, les dispenses, l’évaluation des résultats
 et la fréquentation d’une école extracantonale par voie d’ordonnance.
+
+435.111
+
+22
 
 2.4.2 Ecoles à plein temps et écoles de métiers
 Art. 60
@@ -1093,11 +1118,6 @@ scolaire et les contenus de formation des cours interentreprises.
 
 L’admission peut se fonder sur une recommandation absolue d’un établissement de la scolarité obligatoire ou sur un examen permettant de vérifier que le
 candidat ou la candidate possède les connaissances scolaires requises.
-
-435.111
-
-22
-
 Art. 64
 2. Ecoles de métiers
 1
@@ -1112,6 +1132,11 @@ L’Office de l’enseignement secondaire du 2e degré et de la formation profes
 
 Des limites d’âge peuvent être fixées pour l’admission à certaines offres ou
 l’admission peut être réservée aux personnes en formation qui n’ont pas encore obtenu de diplôme du degré secondaire II. *
+
+23
+
+435.111
+
 3
 
 Lors de la procédure d’admission, les candidats et les candidates doivent
@@ -1145,11 +1170,6 @@ Art. 67
 Reconnaissance fédérale
 1
 Les filières de maturité professionnelle requièrent une reconnaissance fédérale. *
-
-23
-
-435.111
-
 2
 
 Les demandes en ce sens doivent être présentées à l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle au moins huit
@@ -1169,6 +1189,11 @@ requises.
 
 Est admis en MP 2 quiconque a suivi avec succès un cours CGE ou a réussi
 un examen d'admission.
+
+435.111
+
+24
+
 3
 
 La Direction de l'instruction publique règle les détails concernant la procédure
@@ -1191,11 +1216,6 @@ privés qui préparent à une maturité professionnelle cantonale.
 L’Office de l’enseignement secondaire du 2 e degré et de la formation professionnelle conclut un contrat de prestations avec ces prestataires privés. Ce
 contrat règle en particulier le transfert d'attributions relevant de la puissance
 publique. *
-
-435.111
-
-24
-
 Art. 69
 
 Commission cantonale de maturité professionnelle (CCMP)
@@ -1211,15 +1231,23 @@ La CCMP se compose de:
 
 a*
 b*
+c*
+d*
+e
 
 quatre représentants ou représentantes des hautes écoles spécialisées,
 deux représentants ou représentantes des organisations du monde du
 travail,
-c * deux représentants ou représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne,
-d * deux représentants ou représentantes de la CEPB,
-e
+deux représentants ou représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne,
+deux représentants ou représentantes de la CEPB,
 un représentant ou une représentante de l’Université de Berne,
+
+25
+
+435.111
+
 f
+
 un représentant ou une représentante de la Commission cantonale de
 maturité,
 g
@@ -1246,11 +1274,6 @@ Art. 71
 3. Tâches
 1
 La CCMP surveille et coordonne les examens de maturité professionnelle. *
-
-25
-
-435.111
-
 2
 
 En collaboration avec l'Office de l'enseignement secondaire du 2e degré et de
@@ -1271,7 +1294,11 @@ Art. 72 *
 1
 La CCMP nomme pour chaque branche d'examen un expert principal ou une
 experte principale issue du milieu des hautes écoles.
+
+435.111
 2
+
+26
 
 Les experts principaux et les expertes principales
 
@@ -1298,21 +1325,16 @@ Autorisation de formation
 Les demandes d’autorisation de formation sont présentées à l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle.
 2
 
+La demande est assortie:
+
 a
 b
 c
+d
 
-La demande est assortie:
 de l’organisation de l’école professionnelle privée,
 du projet d’établissement,
 des plans de formation,
-
-435.111
-
-26
-
-d
-
 de la qualification du directeur ou de la directrice de l’école et des responsables de la formation,
 e
 de l’accord de collaboration avec les entreprises de stage et
@@ -1328,14 +1350,21 @@ Les titulaires d’une autorisation présentent un rapport annuel à l’Office 
 l’enseignement secondaire du 2e degré et de la formation professionnelle. Celui-ci contient:
 a
 b
-c
-d
 
 une évaluation de la procédure de qualification à la fin de la formation initiale,
 les réponses des personnes en formation à un questionnaire sur la partie
 scolaire de leur formation
+
+27
+
+435.111
+
+c
+
 un rapport sur l’assurance de la qualité de la formation dans les entreprises formant à la pratique professionnelle et
 des informations sur les modifications du profil de qualification des responsables de la formation.
+
+d
 
 2.6 Institutions sociales et institutions d'exécution des peines et
 mesures
@@ -1351,16 +1380,13 @@ les responsables de la formation ont des qualifications conformes aux dispositio
 2
 Il peut être dérogé à la condition fixée à l’alinéa 1, lettre b pour de justes motifs.
 3
-4
 
 L’autorisation peut-être révoquée si les conditions ne sont plus remplies.
 
+4
+
 Les institutions sociales et les institutions d'exécution des peines et mesures
 présentent un rapport annuel à l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle. Son contenu est régi par l'article 74. *
-
-27
-
-435.111
 
 2.7 Procédure de qualification et certificats
 Art. 76
@@ -1370,6 +1396,11 @@ L’Office de l’enseignement secondaire du 2e degré et de la formation profes
 2
 
 Il encourage la coordination intercantonale des contenus d’examen et de l’organisation des examens.
+
+435.111
+
+28
+
 Art. 77
 
 Procédure de qualification
@@ -1409,21 +1440,16 @@ a
 
 de six représentants ou représentantes des organisations du monde du
 travail et
-
-435.111
 b
-2
-
-28
-
 d’un représentant ou d’une représentante des écoles professionnelles.
+2
 Les commissions cantonales d’examen *
-
 a
 b
 c
 d
 e
+f*
 
 surveillent les examens;
 statuent sur les résultats d’examen;
@@ -1431,9 +1457,15 @@ vérifient le niveau d’exigence et la qualité de la procédure de qualificati
 nomment les experts et les expertes en chef;
 font appel à des spécialistes lorsqu’il s’agit d’éclaircir des questions liées
 au contenu des examens et
-f * ordonnent des mesures conformément à l’article 83, alinéa 3.
+ordonnent des mesures conformément à l’article 83, alinéa 3.
+
+29
 3
+
+435.111
+
 Elles se constituent elles-mêmes.
+
 Art. 79
 3. Commissions d’examen non cantonales
 1
@@ -1464,11 +1496,8 @@ Les experts et les expertes d’examen disposent de qualifications correspondant
 
 Des enseignants et des enseignantes sont appelés, dans le cadre de leur
 mandat d’enseignement, à jouer le rôle d’experts ou d’expertes pour des examens organisés par l’école professionnelle.
-
-29
 Art. 82 *
 
-435.111
 …
 
 Art. 83
@@ -1481,6 +1510,11 @@ se voient attribuer la note 1 pour les branches ou les positions concernées.
 Les irrégularités dans le déroulement des examens ou les fraudes commises
 par un candidat ou une candidate, en particulier l’utilisation, la mise à disposition ou la transmission de moyens non autorisés, doivent être signalées sans
 délai à l’expert ou à l’experte en chef. *
+
+435.111
+
+30
+
 3
 
 Celui-ci ou celle-ci peut proposer à la commission d’examen de prendre
@@ -1521,15 +1555,15 @@ Art. 86 *
 
 …
 
-435.111
-
-30
-
 Art. 87
 Délégation
 1
 La Direction de l’instruction publique règle par voie d’ordonnance les modalités de détail concernant l’organisation des examens, les dispenses, la répétition et les allégements ainsi que la procédure de qualification en cas de formation acquise par des voies informelles. Elle définit en particulier des critères de
 qualité pour la conduite de la procédure de reconnaissance et de validation.
+
+31
+
+435.111
 
 3 Formation professionnelle supérieure
 3.1 … *
@@ -1562,27 +1596,24 @@ b* …
 2
 Le canton peut verser, en complément de la subvention fédérale, une subvention aux personnes qui suivent un cours préparatoire pour autant que *
 a*
-b*
-
-1)
 
 le prestataire prouve que le cours ne peut pas être proposé à des conditions économiquement viables et que
-ce cours conduise à un diplôme professionnel dans un domaine considéré
+b * ce cours conduise à un diplôme professionnel dans un domaine considéré
 comme présentant un intérêt public majeur au sens de l’accord intercantonal du 3 septembre 2014 sur les contributions dans le domaine des
 écoles supérieures (AES)1) ou que
-
-RSB 439.175-1
-
-31
-
-435.111
-
-c*
-
-des motifs liés à la région linguistique rendent nécessaire un encouragement supplémentaire.
+c * des motifs liés à la région linguistique rendent nécessaire un encouragement supplémentaire.
 3
 La subvention peut être versée pour la fréquentation d’un cours préparatoire
 dispensé dans le canton de Berne ou dans un autre canton. *
+
+1)
+
+RSB 439.175-1
+
+435.111
+
+32
+
 4
 
 L’Office de l’enseignement secondaire du 2 e degré et de la formation professionnelle statue sur l'octroi d’une subvention cantonale sur la base d’une demande de l’organisation du monde du travail compétente ou d’un prestataire de
@@ -1624,9 +1655,9 @@ Les filières de formation en école supérieure requièrent une reconnaissance
 fédérale. Les demandes dans ce sens sont présentées à l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle et doivent
 contenir les indications prévues par la législation fédérale.
 
-435.111
+33
 
-32
+435.111
 
 Art. 94a *
 1
@@ -1638,8 +1669,7 @@ Hôtelier/Hôtelière – Restaurateur/Restauratrice dipl. ES (Hotelfachschule
 Thun),
 b
 Technicien/ne paysagiste dipl. ES (Gartenbauschule Oeschberg),
-c
-Technicien/ne dipl. ES Technique du bois (ES Bois Bienne),
+c * Technicien/ne dipl. ES Technique du bois (ES Bois Bienne) et
 d
 Technicien/ne dipl. ES en génie mécanique/en systèmes industriels (Höhere Fachschule für Technik Mittelland).
 2
@@ -1648,19 +1678,10 @@ mentionnées en annexe à l'ordonnance du 23 octobre 2013 sur les soins hospital
 Art. 94b * Financement
 1
 Le financement des filières est régi par l'article 130b.
-Art. 95
-Règlement d’études et diplôme *
-1
-Les prestataires d'une filière de formation édictent un règlement d'études, qui
-règle en particulier l'admission, la structure de la filière de formation, les promotions, la procédure de qualification et les compétences décisionnelles. *
-2
+Art. 95 *
 
-La Direction de l’instruction publique approuve le règlement d’études.
+…*
 
-3
-
-Quiconque passe avec succès l’examen ou une procédure de qualification
-équivalente obtient le diplôme de l’école.
 Art. 96
 Commission de la formation, de la branche et des examens
 1
@@ -1675,16 +1696,17 @@ Art. 97
 Procédure d’admission en cas de demande trop importante
 1
 Si la demande de places de formation est plus importante que l’offre, les candidats et les candidates sont admis en fonction de leurs aptitudes.
+2
+
 1)
+
+Le règlement d’études règle les modalités de détail.
 
 RSB 812.112
 
-33
-2
-
 435.111
 
-Le règlement d’études règle les modalités de détail.
+34
 
 3.4 Filières d’études postgrades
 Art. 98
@@ -1730,9 +1752,9 @@ du 2e degré et de la formation professionnelle coordonne les formations encoura
 le domaine de la formation continue et d’autres procédures de qualification ainsi qu’avec les mesures financées par d’autres autorités et institutions dans ce
 même domaine (art. 29, al. 2 OFPr).
 
-435.111
+35
 
-34
+435.111
 
 Art. 102
 Conseil de la formation continue
@@ -1783,9 +1805,9 @@ f * les mesures d'accompagnement.
 2
 Elle publique règle les modalités de détail par voie d’ordonnance. *
 
-35
-
 435.111
+
+36
 
 4.3 Prestataires *
 Art. 105
@@ -1840,9 +1862,9 @@ L’orientation professionnelle et personnelle soutient le corps enseignant des
 degrés secondaires I et II dans la préparation des élèves au choix de leurs
 études et de leur profession. *
 
-435.111
+37
 
-36
+435.111
 
 2
 
@@ -1897,9 +1919,9 @@ d’admission en année scolaire de préparation professionnelle. *
 La Direction de l’instruction publique règle les modalités de détail par voie
 d’ordonnance.
 
-37
-
 435.111
+
+38
 
 Art. 112
 Offre élargie
@@ -1948,9 +1970,9 @@ Toute délégation suppose
 que le prestataire privé dispose des compétences nécessaires;
 qu'il faille répondre à une nécessité régionale;
 
-435.111
+39
 
-38
+435.111
 
 c
 
@@ -2005,14 +2027,16 @@ la durée de validité et les modalités de résiliation,
 la nature et l’étendue de l’offre de prestations,
 les objectifs de prestation,
 
-39
-
 435.111
-
 f
 g
 h
 i
+k
+l
+m
+
+40
 
 les objectifs en matière d’égalité des sexes,
 le financement,
@@ -2022,10 +2046,6 @@ prestataires cantonaux,
 les normes minimales en matière de qualité et d’évaluation,
 le contenu et l’étendue du reporting et du controlling et
 les modalités et l’étendue de la collecte de données.
-
-k
-l
-m
 
 Art. 116
 Contrats de prestations avec des prestataires privés
@@ -2064,9 +2084,9 @@ le résultat du contrôle de qualité s’avère à plusieurs reprises insatisfa
 Dans les cas graves visés à l’alinéa 1, lettre b, le contrat de prestations peut
 être résilié sans délai.
 
-435.111
+41
 
-40
+435.111
 
 3
 
@@ -2114,9 +2134,9 @@ conséquence s’applique aux prestataires cantonaux. *
 
 Des montants forfaitaires peuvent être convenus pour certaines offres.
 
-41
-
 435.111
+
+42
 
 Art. 121
 
@@ -2163,9 +2183,9 @@ Art. 124
 Le prestataire qui modifie l’affectation d’un objet ou qui l’aliène doit restituer
 les rétributions d’investissements qu’il a perçues.
 
-435.111
+43
 
-42
+435.111
 
 2
 
@@ -2210,9 +2230,9 @@ cours prescrits. Les montants sont alignés sur les tarifs négociés au plan in
 Des montants forfaitaires divers peuvent être fixés par profession ou domaine
 professionnel.
 
-43
-
 435.111
+
+44
 
 3
 
@@ -2257,9 +2277,9 @@ forfaitaire aux frais est versée. Le montant de cette contribution est calculé
 manière à ce qu’elle couvre les coûts et à ce que la procédure ne revienne pas
 plus cher que si le canton fournissait lui-même la prestation.
 
-435.111
+45
 
-44
+435.111
 
 Art. 130a * Cours préparatoires
 1
@@ -2306,9 +2326,9 @@ a
 
 40 pour cent au plus des frais pour les formations sur des thèmes spécifiques conformément à l’article 104, alinéa 1, lettre d,
 
-45
-
 435.111
+
+46
 
 b
 
@@ -2362,9 +2382,9 @@ Des contributions allant jusqu’à 100 pour cent des frais déterminants peuven
 Des contributions au financement de projets dépassant 100 000 francs par an
 sont autorisées sur proposition du Conseil pour la formation professionnelle.
 
-435.111
+47
 
-46
+435.111
 
 4
 
@@ -2383,7 +2403,8 @@ francs par an;
 b
 de cours d’écoles professionnelles destinés aux auditeurs et auditrices
 libres sont conformes au tarif des conventions intercantonales;
-c * d’un cours préparatoire proposé par un prestataire cantonal correspondent aux coûts complets;
+c * d’un cours préparatoire ou d’une offre non encouragée proposés par un
+prestataire cantonal correspondent aux coûts complets;
 d * d'une filière d’une école supérieure cantonale ou d’une filière visée à l'article 94a, alinéa 1 correspondent aux coûts complets après déduction du
 forfait de subventionnement cantonal;
 e * d'une filière d’une école supérieure visée à l'article 94a, alinéa 2 ou à l'article 99, alinéa 2 se montent à 1500 francs par an;
@@ -2403,9 +2424,9 @@ Comme le prévoient l'article 23, alinéa 4 LFPr et l'article 21, alinéa 3 OFPr
 les prestataires de cours interentreprises avec lesquels l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle a conclu un
 contrat de prestations prélèvent auprès des entreprises formatrices une contribution correspondant aux coûts des cours.
 
-47
-
 435.111
+
+48
 
 Art. 135
 Gratuité
@@ -2458,9 +2479,9 @@ les experts et les expertes des EMP,
 les spécialistes de la pratique professionnelle et
 les présidents et les présidentes du Conseil de la formation professionnelle et des commissions.
 
-435.111
+49
 
-48
+435.111
 
 Art. 139
 Corps enseignant
@@ -2510,9 +2531,9 @@ les modalités de détail concernant le lieu scolaire, les absences, les dispens
 ainsi que la fréquentation d’établissements situés en dehors du canton,
 …
 
-49
-
 435.111
+
+50
 
 f
 
@@ -2566,9 +2587,9 @@ Conventions de prestations
 Les conventions de prestations conclues conformément à l’ancien droit
 doivent être adaptées jusqu’au 1er janvier 2007.
 
-435.111
+51
 
-50
+435.111
 
 Art. 146
 Financement
@@ -2612,9 +2633,9 @@ Utilisation de l’infrastructure
 1
 Les frais d’utilisation de l’infrastructure des écoles professionnelles sont facturés au plus tôt à partir de l’exercice 2009.
 
-51
-
 435.111
+
+52
 
 Art. 151
 Modification d’actes législatifs
@@ -2673,9 +2694,9 @@ RSB 430.41
 RSB 915.11
 RSB 921.111
 
-435.111
+53
 
-52
+435.111
 
 T2 Disposition transitoire de la modification du 20.01.2010 *
 Art. T2-1 *
@@ -2718,17 +2739,17 @@ Art. A1-4 * …
 
 RSB 439.17-1
 
-53
+435.111
 Berne, le 9 novembre 2005
 
-435.111
+54
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-435.111
+55
 
-54
+435.111
 
 Tableau des modifications par date de décision
 Décision
@@ -2949,7 +2970,7 @@ introduit
 09-46
 09-46
 
-55
+435.111
 Décision
 08.04.2009
 08.04.2009
@@ -2996,7 +3017,7 @@ Décision
 29.10.2014
 29.10.2014
 
-435.111
+56
 Entrée en vigueur
 01.07.2009
 01.07.2009
@@ -3180,241 +3201,6 @@ modifié
 14-31
 14-31
 14-31
-14-104
-14-104
-14-104
-
-435.111
-Décision
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-
-56
-Entrée en vigueur
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 13
-Art. 16
-Art. 17
-Art. 18
-Art. 18a
-Art. 18a al. 1
-Art. 19
-Art. 21 al. 1
-Art. 21 al. 1, g
-Art. 36
-Art. 47
-Art. 47 al. 1
-Art. 47 al. 2
-Art. 47 al. 3
-Art. 47a
-Art. 47b
-Art. 48
-Art. 52 al. 2
-Art. 66 al. 2, a
-Art. 66 al. 2, b
-Art. 68
-Art. 68a al. 1
-Art. 68b
-Art. 71 al. 1
-Art. 71 al. 2
-Art. 72
-Art. 75 al. 4
-Art. 79 al. 1
-Art. 79 al. 2
-Art. 79 al. 3
-Art. 82
-Art. 88
-Art. 89
-Art. 90
-Art. 91
-Art. 91a
-Art. 91b
-Art. 91c
-Art. 91d
-Art. 92
-Art. 94a
-Art. 94b
-Art. 95 al. 1
-Art. 99 al. 2
-
-modifié
-modifié
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
 14-104
 14-104
 14-104
@@ -3452,6 +3238,241 @@ Décision
 29.10.2014
 29.10.2014
 29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+
+435.111
+Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 13
+Art. 16
+Art. 17
+Art. 18
+Art. 18a
+Art. 18a al. 1
+Art. 19
+Art. 21 al. 1
+Art. 21 al. 1, g
+Art. 36
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47 al. 3
+Art. 47a
+Art. 47b
+Art. 48
+Art. 52 al. 2
+Art. 66 al. 2, a
+Art. 66 al. 2, b
+Art. 68
+Art. 68a al. 1
+Art. 68b
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 72
+Art. 75 al. 4
+Art. 79 al. 1
+Art. 79 al. 2
+Art. 79 al. 3
+Art. 82
+Art. 88
+Art. 89
+Art. 90
+Art. 91
+Art. 91a
+Art. 91b
+Art. 91c
+Art. 91d
+Art. 92
+Art. 94a
+Art. 94b
+Art. 95 al. 1
+Art. 99 al. 2
+
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+
+435.111
+Décision
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 05.07.2017
 05.07.2017
 05.07.2017
@@ -3466,7 +3487,7 @@ Décision
 05.07.2017
 05.07.2017
 
-435.111
+58
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3654,7 +3675,7 @@ modifié
 17-036
 17-036
 
-435.111
+59
 Décision
 05.07.2017
 05.07.2017
@@ -3701,7 +3722,7 @@ Décision
 23.05.2018
 23.05.2018
 
-58
+435.111
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -3889,7 +3910,7 @@ modifié
 18-043
 18-043
 
-59
+435.111
 Décision
 23.05.2018
 23.05.2018
@@ -3897,8 +3918,32 @@ Décision
 23.05.2018
 23.05.2018
 23.05.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
-435.111
+60
 Entrée en vigueur
 01.07.2018
 01.07.2018
@@ -3906,6 +3951,30 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Elément
 
@@ -3919,6 +3988,30 @@ Art. 69 al. 2, b
 Art. 69 al. 2, c
 Art. 69 al. 2, d
 Art. 102 al. 2
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 2
+Art. 14 al. 2, a
+Art. 14 al. 2, b
+Art. 14 al. 2, c
+Art. 14 al. 3
+Art. 14 al. 3, a
+Art. 14 al. 3, b
+Art. 38 al. 1, h
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 2, a
+Art. 50 al. 2, b
+Art. 50 al. 2, c
+Art. 50 al. 3
+Art. 50 al. 3, a
+Art. 50 al. 3, b
+Art. 94a al. 1, c
+Art. 95
+Art. 134 al. 1, c
 
 modifié
 modifié
@@ -3926,6 +4019,30 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
 
 18-043
 18-043
@@ -3933,10 +4050,34 @@ modifié
 18-043
 18-043
 18-043
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+
+61
 
 435.111
-
-60
 
 Tableau des modifications par disposition
 Elément
@@ -3950,11 +4091,23 @@ Art. 4 al. 1, b
 Art. 4 al. 1, f
 Art. 4 al. 2
 Art. 4 al. 4
+Art. 8 al. 1
+Art. 8 al. 2
 Art. 9
 Art. 11a
 Art. 12 al. 1
 Art. 13
 Art. 14
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 2
+Art. 14 al. 2, a
+Art. 14 al. 2, b
+Art. 14 al. 2, c
+Art. 14 al. 3
+Art. 14 al. 3, a
+Art. 14 al. 3, b
 Art. 16
 Art. 17
 Art. 18
@@ -3967,23 +4120,11 @@ Art. 21 al. 1, g
 Art. 28 al. 1
 Art. 36
 Art. 38 al. 1
+Art. 38 al. 1, h
 Art. 38 al. 1, i
 Art. 38a
 Art. 39 al. 1
 Art. 39 al. 2
-Art. 39 al. 3
-Art. 40
-Art. 40 al. 2a
-Art. 40 al. 3
-Art. 40 al. 4
-Art. 40 al. 5
-Art. 41 al. 1, b
-Art. 43 al. 1
-Art. 44
-Art. 45 al. 1
-Art. 45 al. 3
-Art. 45 al. 4
-Art. 46
 
 09.11.2005
 29.10.2014
@@ -3992,11 +4133,23 @@ Art. 46
 29.10.2014
 23.05.2018
 23.05.2018
+22.08.2018
+22.08.2018
 14.10.2009
 20.06.2012
 29.10.2014
 29.10.2014
 08.04.2009
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
 29.10.2014
 29.10.2014
 29.10.2014
@@ -4009,23 +4162,11 @@ Art. 46
 20.06.2012
 29.10.2014
 28.03.2007
+22.08.2018
 28.03.2007
 20.06.2012
 08.04.2009
 08.04.2009
-08.04.2009
-28.03.2007
-23.05.2018
-23.05.2018
-08.04.2009
-08.04.2009
-28.03.2007
-28.03.2007
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-28.03.2007
 
 Entrée en vigueur
 01.01.2006
@@ -4035,11 +4176,23 @@ Entrée en vigueur
 01.01.2015
 01.07.2018
 01.07.2018
+01.10.2018
+01.10.2018
 01.01.2010
 01.09.2012
 01.01.2015
 01.01.2015
 01.07.2009
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 01.01.2015
 01.01.2015
 01.01.2015
@@ -4052,23 +4205,11 @@ Entrée en vigueur
 01.09.2012
 01.01.2015
 01.08.2007
+01.10.2018
 01.08.2007
 01.09.2012
 01.07.2009
 01.07.2009
-01.07.2009
-01.08.2007
-01.07.2018
-01.07.2018
-01.07.2009
-01.07.2009
-01.08.2007
-01.08.2007
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2007
 
 Modification
 
@@ -4082,10 +4223,22 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
 modifié
 abrogé
 abrogé
@@ -4098,22 +4251,10 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
 abrogé
-modifié
-modifié
 introduit
+introduit
+modifié
 modifié
 
 05-136
@@ -4123,11 +4264,23 @@ modifié
 14-104
 18-043
 18-043
+18-059
+18-059
 09-119
 12-56
 14-104
 14-104
 09-46
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
 14-104
 14-104
 14-104
@@ -4140,32 +4293,33 @@ modifié
 12-56
 14-104
 07-57
+18-059
 07-57
 12-56
 09-46
 09-46
-09-46
-07-57
-18-043
-18-043
-09-46
-09-46
-07-57
-07-57
-12-56
-12-56
-12-56
-12-56
-07-57
-
-61
 
 435.111
+
+62
 
 Elément
 
 Décision
 
+Art. 39 al. 3
+Art. 40
+Art. 40 al. 2a
+Art. 40 al. 3
+Art. 40 al. 4
+Art. 40 al. 5
+Art. 41 al. 1, b
+Art. 43 al. 1
+Art. 44
+Art. 45 al. 1
+Art. 45 al. 3
+Art. 45 al. 4
+Art. 46
 Art. 46
 Art. 46 al. 1
 Art. 47
@@ -4179,7 +4333,15 @@ Art. 47b al. 1
 Art. 47b al. 2
 Art. 47c
 Art. 48
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 2, a
+Art. 50 al. 2, b
+Art. 50 al. 2, c
 Art. 50 al. 3
+Art. 50 al. 3
+Art. 50 al. 3, a
+Art. 50 al. 3, b
 Art. 50 al. 4
 Art. 51 al. 5
 Art. 52 al. 2
@@ -4189,6 +4351,200 @@ Art. 65 al. 1
 Art. 65 al. 2
 Art. 66 al. 2, a
 Art. 66 al. 2, b
+
+08.04.2009
+28.03.2007
+23.05.2018
+23.05.2018
+08.04.2009
+08.04.2009
+28.03.2007
+28.03.2007
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+28.03.2007
+26.02.2014
+26.02.2014
+26.02.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+08.04.2009
+22.08.2018
+22.08.2018
+22.08.2018
+08.04.2009
+20.06.2012
+29.10.2014
+08.04.2009
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+29.10.2014
+
+Entrée en vigueur
+01.07.2009
+01.08.2007
+01.07.2018
+01.07.2018
+01.07.2009
+01.07.2009
+01.08.2007
+01.08.2007
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2007
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.07.2009
+01.10.2018
+01.10.2018
+01.10.2018
+01.07.2009
+01.09.2012
+01.01.2015
+01.07.2009
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+titre modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+
+09-46
+07-57
+18-043
+18-043
+09-46
+09-46
+07-57
+07-57
+12-56
+12-56
+12-56
+12-56
+07-57
+14-31
+14-31
+14-31
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+17-036
+17-036
+17-036
+14-104
+18-059
+18-059
+18-059
+18-059
+18-059
+09-46
+18-059
+18-059
+18-059
+09-46
+12-56
+14-104
+09-46
+17-036
+17-036
+17-036
+14-104
+14-104
+
+63
+
+435.111
+
+Elément
+
+Décision
+
 Art. 67 al. 1
 Art. 67 al. 2
 Art. 67 al. 3
@@ -4210,200 +4566,6 @@ Art. 75 al. 4
 Art. 77
 Art. 77 al. 1
 Art. 77 al. 1
-
-26.02.2014
-26.02.2014
-26.02.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-08.04.2009
-08.04.2009
-20.06.2012
-29.10.2014
-08.04.2009
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-20.06.2012
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-23.05.2018
-23.05.2018
-23.05.2018
-23.05.2018
-23.05.2018
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-20.06.2012
-20.06.2012
-05.07.2017
-
-Entrée en vigueur
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.07.2009
-01.07.2009
-01.09.2012
-01.01.2015
-01.07.2009
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.09.2012
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.07.2018
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.09.2012
-01.09.2012
-01.08.2017
-
-Modification
-
-Référence ROB
-
-titre modifié
-modifié
-titre modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-titre modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-
-14-31
-14-31
-14-31
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-17-036
-17-036
-17-036
-14-104
-09-46
-09-46
-12-56
-14-104
-09-46
-17-036
-17-036
-17-036
-14-104
-14-104
-17-036
-17-036
-17-036
-14-104
-12-56
-14-104
-14-104
-17-036
-17-036
-18-043
-18-043
-18-043
-18-043
-18-043
-14-104
-14-104
-14-104
-14-104
-12-56
-12-56
-17-036
-
-435.111
-
-62
-
-Elément
-
-Décision
-
 Art. 77 al. 1, c
 Art. 77 al. 2
 Art. 77 al. 3
@@ -4427,6 +4589,200 @@ Titre 3.1
 Art. 88
 Art. 88
 Art. 89
+
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+20.06.2012
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+20.06.2012
+20.06.2012
+05.07.2017
+05.07.2017
+08.04.2009
+20.06.2012
+05.07.2017
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+20.06.2012
+29.10.2014
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.09.2012
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.09.2012
+01.09.2012
+01.08.2017
+01.08.2017
+01.07.2009
+01.09.2012
+01.08.2017
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.09.2012
+01.01.2015
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+titre modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+
+17-036
+17-036
+17-036
+14-104
+12-56
+14-104
+14-104
+17-036
+17-036
+18-043
+18-043
+18-043
+18-043
+18-043
+14-104
+14-104
+14-104
+14-104
+12-56
+12-56
+17-036
+17-036
+09-46
+12-56
+17-036
+09-46
+09-46
+09-46
+09-46
+14-104
+14-104
+14-104
+09-46
+12-56
+14-104
+12-56
+12-56
+12-56
+12-56
+12-56
+17-036
+14-104
+17-036
+14-104
+
+435.111
+
+64
+
+Elément
+
+Décision
+
 Art. 90
 Titre 3.2
 Art. 91
@@ -4448,205 +4804,13 @@ Art. 91c
 Art. 91c
 Art. 91d
 Art. 91d
-
-05.07.2017
-08.04.2009
-20.06.2012
-05.07.2017
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
-08.04.2009
-20.06.2012
-29.10.2014
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-
-Entrée en vigueur
-01.08.2017
-01.07.2009
-01.09.2012
-01.08.2017
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.07.2009
-01.09.2012
-01.01.2015
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-abrogé
-introduit
-titre modifié
-
-17-036
-09-46
-12-56
-17-036
-09-46
-09-46
-09-46
-09-46
-14-104
-14-104
-14-104
-09-46
-12-56
-14-104
-12-56
-12-56
-12-56
-12-56
-12-56
-17-036
-14-104
-17-036
-14-104
-14-104
-17-036
-14-104
-17-036
-14-104
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-14-104
-17-036
-14-104
-17-036
-14-104
-17-036
-
-63
-
-435.111
-
-Elément
-
-Décision
-
 Art. 91d al. 1
 Art. 92
 Art. 94a
+Art. 94a al. 1, c
 Art. 94a al. 2
 Art. 94b
+Art. 95
 Art. 95
 Art. 95 al. 1
 Art. 96 al. 1
@@ -4663,6 +4827,200 @@ Art. 106 al. 3
 Art. 107 al. 1
 Art. 107 al. 1
 Art. 107 al. 2
+
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+05.07.2017
+29.10.2014
+29.10.2014
+22.08.2018
+05.07.2017
+29.10.2014
+20.06.2012
+22.08.2018
+29.10.2014
+08.04.2009
+20.06.2012
+29.10.2014
+23.05.2018
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+10.01.2013
+10.01.2013
+
+Entrée en vigueur
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.10.2018
+01.08.2017
+01.01.2015
+01.09.2012
+01.10.2018
+01.01.2015
+01.07.2009
+01.09.2012
+01.01.2015
+01.07.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.08.2013
+01.08.2013
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+14-104
+17-036
+14-104
+17-036
+14-104
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+14-104
+17-036
+14-104
+17-036
+14-104
+17-036
+17-036
+14-104
+14-104
+18-059
+17-036
+14-104
+12-56
+18-059
+14-104
+09-46
+12-56
+14-104
+18-043
+14-104
+14-104
+14-104
+09-46
+09-46
+09-46
+09-46
+09-46
+13-9
+13-9
+
+65
+
+435.111
+
+Elément
+
+Décision
+
 Art. 108
 Art. 109
 Art. 110
@@ -4686,200 +5044,6 @@ Art. 121
 Art. 121 al. 1
 Art. 121 al. 2
 Art. 121 al. 3
-
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-29.10.2014
-20.06.2012
-29.10.2014
-08.04.2009
-20.06.2012
-29.10.2014
-23.05.2018
-29.10.2014
-29.10.2014
-29.10.2014
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-10.01.2013
-10.01.2013
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-20.01.2010
-20.01.2010
-20.01.2010
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-20.01.2010
-05.07.2017
-05.07.2017
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-08.04.2009
-29.10.2014
-
-Entrée en vigueur
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.09.2012
-01.01.2015
-01.07.2009
-01.09.2012
-01.01.2015
-01.07.2018
-01.01.2015
-01.01.2015
-01.01.2015
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.08.2013
-01.08.2013
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2010
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.07.2009
-01.01.2015
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-introduit
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-introduit
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-
-17-036
-14-104
-14-104
-17-036
-14-104
-12-56
-14-104
-09-46
-12-56
-14-104
-18-043
-14-104
-14-104
-14-104
-09-46
-09-46
-09-46
-09-46
-09-46
-13-9
-13-9
-09-46
-09-46
-09-46
-09-46
-09-46
-10-20
-10-20
-10-20
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-10-20
-17-036
-17-036
-14-104
-14-104
-14-104
-14-104
-09-46
-14-104
-
-435.111
-
-64
-
-Elément
-
-Décision
-
 Art. 122 al. 3
 Art. 123
 Art. 128 al. 1
@@ -4900,6 +5064,201 @@ Art. 130b
 Art. 133 al. 1
 Art. 134
 Art. 134 al. 1
+Art. 134 al. 1, c
+
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+20.01.2010
+20.01.2010
+20.01.2010
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+20.01.2010
+05.07.2017
+05.07.2017
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+29.10.2014
+20.01.2010
+29.10.2014
+08.04.2009
+08.04.2009
+20.06.2012
+20.06.2012
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+20.01.2010
+29.10.2014
+29.10.2014
+05.07.2017
+
+Entrée en vigueur
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2010
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.01.2015
+01.01.2010
+01.01.2015
+01.07.2009
+01.07.2009
+01.09.2012
+01.09.2012
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2010
+01.01.2015
+01.01.2015
+01.08.2017
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+modifié
+
+09-46
+09-46
+09-46
+09-46
+09-46
+10-20
+10-20
+10-20
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+10-20
+17-036
+17-036
+14-104
+14-104
+14-104
+14-104
+09-46
+14-104
+10-20
+14-104
+09-46
+09-46
+12-56
+12-56
+14-104
+14-104
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+14-104
+10-20
+14-104
+14-104
+17-036
+
+435.111
+
+66
+
+Elément
+
+Décision
+
 Art. 134 al. 1, c
 Art. 134 al. 1, d
 Art. 134 al. 1, e
@@ -4924,28 +5283,14 @@ Art. T2-1
 Titre T4
 Art. T4-1
 Art. T4-2
+Titre A1
+Art. A1-1
+Art. A1-1 al. 2, d
+Art. A1-2
+Art. A1-3
+Art. A1-4
 
-20.01.2010
-29.10.2014
-08.04.2009
-08.04.2009
-20.06.2012
-20.06.2012
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-20.01.2010
-29.10.2014
-29.10.2014
-05.07.2017
+22.08.2018
 05.07.2017
 05.07.2017
 29.10.2014
@@ -4969,29 +5314,15 @@ Art. T4-2
 05.07.2017
 05.07.2017
 05.07.2017
+29.10.2014
+29.10.2014
+08.04.2009
+29.10.2014
+29.10.2014
+29.10.2014
 
 Entrée en vigueur
-01.01.2010
-01.01.2015
-01.07.2009
-01.07.2009
-01.09.2012
-01.09.2012
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2010
-01.01.2015
-01.01.2015
-01.08.2017
+01.10.2018
 01.08.2017
 01.08.2017
 01.01.2015
@@ -5015,31 +5346,17 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2015
+01.08.2015
+01.07.2009
+01.08.2015
+01.08.2015
+01.08.2015
 
 Modification
 
 Référence ROB
 
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-introduit
-modifié
-titre modifié
-modifié
 modifié
 modifié
 modifié
@@ -5064,28 +5381,14 @@ introduit
 introduit
 introduit
 introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
-10-20
-14-104
-09-46
-09-46
-12-56
-12-56
-14-104
-14-104
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-14-104
-10-20
-14-104
-14-104
-17-036
+18-059
 17-036
 17-036
 14-104
@@ -5109,48 +5412,6 @@ introduit
 17-036
 17-036
 17-036
-
-65
-
-435.111
-
-Elément
-
-Décision
-
-Titre A1
-Art. A1-1
-Art. A1-1 al. 2, d
-Art. A1-2
-Art. A1-3
-Art. A1-4
-
-29.10.2014
-29.10.2014
-08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
-
-Entrée en vigueur
-01.08.2015
-01.08.2015
-01.07.2009
-01.08.2015
-01.08.2015
-01.08.2015
-
-Modification
-
-Référence ROB
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-
 14-104
 14-104
 09-46
