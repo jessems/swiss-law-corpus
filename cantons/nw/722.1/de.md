@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "722.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64403/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/64406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12339"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ zum Bundesgesetz über den Schutz der Gewässer
 (Kantonales Gewässerschutzgesetz, kGSchG)20
 vom 1. April 20091
 
-D e r La ndrat v o n N i dwa ld en ,
+Der L a n dr a t v o n Ni d w a ld e n,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 45
 des Bundesgesetzes vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)2,
-beschliess t:
+bes c h l ies s t:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -28,8 +28,7 @@ Gegenstand
 1 Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über den
 Gewässerschutz und enthält kantonales Recht zum Schutz der Gewässer vor nachteiligen Einwirkungen.
 2 Es regelt insbesondere die Aufgabenteilung und Finanzierung der
-Massnahmen zum Schutze der Gewässer durch den Kanton und die
-Gemeinden.
+Massnahmen zum Schutze der Gewässer durch den Kanton und die Gemeinden.
 Art. 2
 
 Aufgaben von Kanton und Gemeinden
@@ -45,7 +44,7 @@ Allgemeines
 1 Als planerische Schutzmassnahmen gelten die Einteilung des Kantonsgebietes in Gewässerschutzbereiche sowie die Ausscheidung von
 Grundwasserschutzzonen und Grundwasserschutzarealen.
 
-Stand: 1. Januar 2017
+Stand: 1. Oktober 2018
 
 1
 
@@ -59,8 +58,7 @@ Art. 4
 
 Gewässerschutzbereiche
 
-Der Regierungsrat teilt das Kantonsgebiet nach der Gefährdung der
-ober- und unterirdischen Gewässer in Schutzbereiche ein.
+Der Regierungsrat teilt das Kantonsgebiet nach der Gefährdung der oberund unterirdischen Gewässer in Schutzbereiche ein.
 Art. 5
 
 Grundwasserschutzzonen
@@ -73,15 +71,16 @@ Art. 6
 
 2. Verfahren
 
-1 Der Gemeinderat legt den Plan und das Reglement während 30 Tagen öffentlich auf. Die Auflage ist unter Hinweis auf die Einwendungsmöglichkeit zu veröffentlichen.22
+1 Der Gemeinderat legt den Plan und das Reglement während 30 Tagen
+öffentlich auf. Die Auflage ist unter Hinweis auf die Einwendungsmöglichkeit zu veröffentlichen.22
 2 Während der Auflagefrist kann beim Gemeinderat schriftlich, begründet und mit Anträgen Einwendung erhoben werden.22
 3 Zonenausscheidung und Reglement bedürfen der Genehmigung des
 Regierungsrates.
 
 Art. 7
 3. Kosten
-Die aus der Zonenausscheidung erwachsenden Kosten trägt die Eigentümerin beziehungsweise der Eigentümer der Grundwasserfassung
-oder -anreicherungsanlage.
+Die aus der Zonenausscheidung erwachsenden Kosten trägt die Eigentümerin beziehungsweise der Eigentümer der Grundwasserfassung oder
+-anreicherungsanlage.
 Art. 8
 
 4. Kontrolle
@@ -101,7 +100,8 @@ Kantonales Gewässerschutzgesetz, kGSchG
 
 722.1
 
-3 Während der Auflagefrist kann schriftlich, begründet und mit Anträgen Einwendung erhoben werden.22
+3 Während der Auflagefrist kann schriftlich, begründet und mit Anträgen
+Einwendung erhoben werden.22
 
 III.
 
@@ -110,15 +110,26 @@ NATURNAHEN GEWÄSSERN
 
 Art. 10
 
-Verbauungen, Korrektionen
+Verbauung, Korrektion, Gewässer in
+Sondernutzungsplangebieten26
 
-Bei Verbauungen und Korrektionen von Fliessgewässern im Sinne von
-Art. 37 GSchG2 sind die ökologischen Ziele für das Wasserbauprojekt
-im Rahmen des Bewilligungsverfahrens festzulegen; massgebend ist
-Anhang 1 der eidgenössischen Gewässerschutzverordnung (GSchV)3.
+1 Bei Verbauung und Korrektion von Fliessgewässern im Sinne von
+Art. 37 GSchG2 sind die ökologischen Ziele für das Wasserbauprojekt im
+Rahmen des Sondernutzungsplanungs- beziehungsweise Bewilligungsverfahrens festzulegen; massgebend ist Anhang 1 der eidgenössischen
+Gewässerschutzverordnung (GSchV)3.
+2 Eingedolte Gewässer in Sondernutzungsplangebieten sind grundsätzlich zu öffnen, wenn das Gebiet überbaut wird. Auf die Öffnung kann mit
+Zustimmung der Direktion verzichtet werden, wenn dies:
+1. aus Gründen des Hochwasserschutzes oder der Siedlungsentwässerung nicht erforderlich ist; und
+2. für die Natur und Landschaft nur einen geringen Nutzen bringt.
+3 Mit Zustimmung der Direktion kann auf die Öffnung verzichtet werden,
+wenn dies gestützt auf einen Sondernutzungsplan, der beim Inkrafttreten
+der Änderung dieses Gesetzes vom 13. Juni 2018 bereits genehmigt war,
+nicht umsetzbar ist.
+
 Art. 11
 Renaturierungen
-Der Kanton und die Gemeinden fördern Renaturierungen von Gewässern und ihrer Uferbereiche.
+Der Kanton und die Gemeinden fördern Renaturierungen von Gewässern
+und ihrer Uferbereiche.
 Art. 12
 
 …25
@@ -127,13 +138,19 @@ Art. 13
 
 Ersatz, Abgeltung
 
-1 Lässt sich eine Beeinträchtigung des Wasserkreislaufs oder von
-Wasserlebensräumen nicht verhindern, hat die Verursacherin oder der
-Verursacher für gleichwertigen Ersatz zu sorgen.
-2 Ist ein gleichwertiger Ersatz nicht oder nur in ungenügendem Ausmass möglich, ist eine zweckgebundene Abgeltung im Sinne von Art. 26
-Abs. 2 des Naturschutzgesetzes5 zu leisten.
+1 Lässt sich eine Beeinträchtigung des Wasserkreislaufs oder von Wasserlebensräumen nicht verhindern, hat die Verursacherin oder der Verursacher für gleichwertigen Ersatz zu sorgen.
+2 Ist ein gleichwertiger Ersatz nicht oder nur in ungenügendem Ausmass
+möglich, ist eine zweckgebundene Abgeltung im Sinne von Art. 26 Abs. 2
+des Naturschutzgesetzes5 zu leisten.
 
+Stand: 1. Oktober 2018
+
+3
+
+722.1
 IV.
+
+Kantonales Gewässerschutzgesetz, kGSchG
 
 ENTWÄSSERUNG
 
@@ -148,43 +165,43 @@ Der Kanton regelt Inhalt und Darstellung dieser Pläne.
 
 Art. 15
 Entwässerungsplanung
-1 Die Gemeinden erstellen einen behördenverbindlichen generellen
-Entwässerungsplan; sie stimmen ihre Planung aufeinander ab.
-
-Stand: 1. Januar 2017
-
-3
-
-722.1
-
-Kantonales Gewässerschutzgesetz, kGSchG
-
-2 Der generelle Entwässerungsplan sowie die darauf basierenden
-Entwässerungsprojekte bedürfen der Genehmigung des Kantons.
+1 Die Gemeinden erstellen einen behördenverbindlichen generellen Entwässerungsplan; sie stimmen ihre Planung aufeinander ab.
+2 Der generelle Entwässerungsplan sowie die darauf basierenden Entwässerungsprojekte bedürfen der Genehmigung des Kantons.
 3 Kann eine gemeindeübergreifende Koordination nicht sichergestellt
-werden oder erweist sich die kommunale Planung als unwirtschaftlich
-oder nicht wirkungsvoll, kann der Kanton auf Kosten der betroffenen
-Gemeinden einen behördenverbindlichen regionalen Entwässerungsplan erstellen.
-
+werden oder erweist sich die kommunale Planung als unwirtschaftlich oder nicht wirkungsvoll, kann der Kanton auf Kosten der betroffenen Gemeinden einen behördenverbindlichen regionalen Entwässerungsplan
+erstellen.
 Art. 16
 Nicht verschmutztes Abwasser
 1 Die Gemeinden sorgen nach Massgabe der Entwässerungsplanung
 für die Versickerung oder Ableitung des nicht verschmutzten Abwassers.
 2 Sie erstellen, betreiben, unterhalten, sanieren und erneuern die
 notwendigen Entwässerungssysteme.
-3 Die Gemeinden erteilen die Bewilligung zum Anschluss an die Ableitsysteme für nicht verschmutztes Abwasser und legen die bautechnischen Auflagen und Bedingungen fest.
+3 Die Gemeinden erteilen die Bewilligung zum Anschluss an die Ableitsysteme für nicht verschmutztes Abwasser und legen die bautechnischen
+Auflagen und Bedingungen fest.
 Art. 17
 Verschmutztes Abwasser
-1 Die Gemeinden haben nach Massgabe der Entwässerungsplanung
-für die Sammlung, Ableitung und Reinigung des verschmutzten
-Abwassers das erforderliche Kanalisationsnetz und die zentralen
+1 Die Gemeinden haben nach Massgabe der Entwässerungsplanung für
+die Sammlung, Ableitung und Reinigung des verschmutzten Abwassers
+das
+erforderliche
+Kanalisationsnetz
+und
+die
+zentralen
 Abwasserreinigungsanlagen zu erstellen, zu betreiben, fachgerecht zu
 unterhalten, zu sanieren und zu erneuern.
 2 Sie erteilen die Bewilligung zum Anschluss an die Ableitsysteme für
 verschmutztes Abwasser und legen die bautechnischen Auflagen und
 Bedingungen fest. Vorbehalten bleiben Auflagen und Bedingungen des
 Kantons zur Sicherstellung der erforderlichen Abwasserqualität.
+
+4
+
+Kantonales Gewässerschutzgesetz, kGSchG
+
 Art. 18
+
+722.1
 
 Zuleitungen, Versickerungsanlagen
 
@@ -192,13 +209,6 @@ Die Grundeigentümerinnen und Grundeigentümer sorgen nach Massgabe der Entwäss
 1. den Bau, den Betrieb, den fachgerechten Unterhalt, die Sanierung
 und die Erneuerung der Zuleitungen zur öffentlichen Kanalisation;
 2. Versickerungsanlagen für nicht verschmutztes Abwasser.
-
-4
-
-Kantonales Gewässerschutzgesetz, kGSchG
-
-722.1
-
 Art. 19
 Finanzierung
 1 Die Gemeinden erheben von den Grundeigentümerinnen und Grundeigentümern für die Bau-, Betriebs-, Unterhalts-, Sanierungs- und
@@ -217,8 +227,8 @@ UMGANG MIT WASSERGEFÄHRDENDEN FLÜSSIGKEITEN
 
 Art. 20
 Tankanlagen
-1 Alle bewilligungs- und meldepflichtigen Tankanlagen mit wassergefährdenden Flüssigkeiten sind mit einer gebührenpflichtigen Vignette
-zum Nachweis der Funktionstüchtigkeit zu versehen.
+1 Alle bewilligungs- und meldepflichtigen Tankanlagen mit wassergefährdenden Flüssigkeiten sind mit einer gebührenpflichtigen Vignette zum
+Nachweis der Funktionstüchtigkeit zu versehen.
 2 Tankanlagen ohne gültige Vignette oder mit offensichtlichen Mängeln
 dürfen nicht befüllt werden.
 3 Der Kanton führt einen Kataster der Tankanlagen.
@@ -230,18 +240,19 @@ GEFAHRENABWEHR
 Art. 21
 Schadendienst
 1 Die Gemeinden organisieren den Schadendienst.
-2 Sie ergreifen bei Gefährdung oder Verunreinigung eines Gewässers
-Sofortmassnahmen; sie werden durch die kantonale Gewässerschutzfachstelle und die ordentlichen Polizeiorgane unterstützt.
-3 Der Kanton kann Betriebe, von denen eine erhebliche Gefährdung für
-die Gewässer ausgeht, verpflichten, auf ihre Kosten einen Schadendienst sicherzustellen.
-
-Stand: 1. Januar 2017
+Stand: 1. Oktober 2018
 
 5
 
 722.1
 
 Kantonales Gewässerschutzgesetz, kGSchG
+
+2 Sie ergreifen bei Gefährdung oder Verunreinigung eines Gewässers
+Sofortmassnahmen; sie werden durch die kantonale Gewässerschutzfachstelle und die ordentlichen Polizeiorgane unterstützt.
+3 Der Kanton kann Betriebe, von denen eine erhebliche Gefährdung für
+die Gewässer ausgeht, verpflichten, auf ihre Kosten einen Schadendienst
+sicherzustellen.
 
 Art. 22
 Kostentragung
@@ -254,11 +265,11 @@ Lasten des Strasseneigentümers.
 Art. 23
 Gewässerschutzpolizei
 1 Die Gemeinden organisieren die Gewässerschutzpolizei.
-2 Sie werden durch die kantonale Gewässerschutzfachstelle und die
-ordentlichen Polizeiorgane unterstützt.
+2 Sie werden durch die kantonale Gewässerschutzfachstelle und die ordentlichen Polizeiorgane unterstützt.
 Art. 24
 Gefahrenabwehr
-Die kantonale Gewässerschutzfachstelle kann zur Abwehr einer unmittelbar drohenden Einwirkung auf die Gewässer vorsorglich Massnahmen anordnen.
+Die kantonale Gewässerschutzfachstelle kann zur Abwehr einer unmittelbar drohenden Einwirkung auf die Gewässer vorsorglich Massnahmen
+anordnen.
 VII.
 
 VERFAHREN
@@ -272,26 +283,21 @@ gewässerschutzrechtlichen Vorschriften im Rahmen des Baubewilligungsverfahrens 
 2. die unter den mittleren Grundwasserspiegel reichen;
 3. in Grundwasserschutzzonen und -arealen sowie für Grabungen,
 Erdbewegungen und ähnliche Arbeiten in diesen Gebieten.
-Die Baukontrolle gemäss der Planungs- und Baugesetzgebung10
-betreffend die Einhaltung der gewässerschutzrechtlichen Vorschriften
-erfolgt durch die Gemeinden, sofern sich nicht der Kanton im Rahmen
-einer kantonalen Bewilligung die entsprechende Kontrolle vorbehalten
-hat.22
-3
-
 6
 
 Kantonales Gewässerschutzgesetz, kGSchG
 
-Art. 26
-
 722.1
+
+Die Baukontrolle gemäss der Planungs- und Baugesetzgebung10 betreffend die Einhaltung der gewässerschutzrechtlichen Vorschriften erfolgt durch die Gemeinden, sofern sich nicht der Kanton im Rahmen einer
+kantonalen Bewilligung die entsprechende Kontrolle vorbehalten hat.22
+3
+
+Art. 26
 
 Sicherheitsleistung
 
-Die verfügende Instanz kann zur Sicherstellung der im Rahmen einer
-Bewilligung festgelegten Bedingungen und Auflagen eine angemessene
-Sicherheit verlangen.
+Die verfügende Instanz kann zur Sicherstellung der im Rahmen einer Bewilligung festgelegten Bedingungen und Auflagen eine angemessene Sicherheit verlangen.
 Art. 27
 
 Enteignung
@@ -302,23 +308,32 @@ Art. 28
 
 Zutrittsrecht, Auskunfts- und Duldungspflicht
 
-Personen mit rechtlicher oder tatsächlicher Herrschaft über Grundstücke und Anlagen haben den mit Kontrollen nach diesem Gesetz beauftragten Stellen:
+Personen mit rechtlicher oder tatsächlicher Herrschaft über Grundstücke
+und Anlagen haben den mit Kontrollen nach diesem Gesetz beauftragten
+Stellen:
 1. jederzeit Zutritt zu diesen Grundstücken und Anlagen zu gewähren;
 2. die erforderlichen Auskünfte zu erteilen;
 3. Untersuchungen auf dem Grundstück sowie in und um die Anlagen
 zu dulden.
 Art. 29
 Anmerkung im Grundbuch20
-Gestützt auf die Gewässerschutzgesetzgebung verfügte oder vereinbarte öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20
-Abs. 1 des Gesetzes über das Grundbuch21 sind im Grundbuch anmerken zu lassen.
+Gestützt auf die Gewässerschutzgesetzgebung verfügte oder vereinbarte
+öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1
+des Gesetzes über das Grundbuch21 sind im Grundbuch anmerken zu
+lassen.
 Art. 30
 Gesetzliches Grundpfandrecht
 Dem Kanton beziehungsweise den Gemeinden steht für sämtliche Forderungen, die sich auf die Gewässerschutzgesetzgebung des Bundes
-und des Kantons sowie die Siedlungsentwässerungsreglemente der
-Gemeinden stützen, ein gesetzliches, allen eingetragenen Belastungen
-vorgehendes Grundpfandrecht zu, das mit den übrigen gesetzlichen
-Grundpfandrechten im gleichen Range steht.
+und des Kantons sowie die Siedlungsentwässerungsreglemente der Gemeinden stützen, ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht zu, das mit den übrigen gesetzlichen Grundpfandrechten im gleichen Range steht.
+
+Stand: 1. Oktober 2018
+
+7
+
+722.1
 VIII.
+
+Kantonales Gewässerschutzgesetz, kGSchG
 
 STRAF- UND RECHTSSCHUTZBESTIMMUNGEN
 
@@ -327,26 +342,18 @@ Art. 31
 Strafbestimmungen
 1. Allgemeines
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts wird mit
-Busse bestraft, wer vorsätzlich oder fahrlässig gegen die Vorschriften
-Stand: 1. Januar 2017
-
-7
-
-722.1
-
-Kantonales Gewässerschutzgesetz, kGSchG
-
-dieses Gesetzes sowie die darauf gestützten Ausführungsbestimmungen und Verfügungen verstösst, insbesondere wer Tankanlagen ohne
-gültige Vignette oder mit offensichtlichen Mängeln befüllt.
+Busse bestraft, wer vorsätzlich oder fahrlässig gegen die Vorschriften dieses Gesetzes sowie die darauf gestützten Ausführungsbestimmungen
+und Verfügungen verstösst, insbesondere wer Tankanlagen ohne gültige
+Vignette oder mit offensichtlichen Mängeln befüllt.
 2 Mit Busse bis zu 100'000 Franken wird bestraft, wer Abwasser, das
 einer Vorbehandlung unterzogen werden muss, ohne Bewilligung in die
-öffentliche Kanalisation, in eine Kläranlage oder in ein Gewässer einleitet oder versickern lässt.
+öffentliche Kanalisation, in eine Kläranlage oder in ein Gewässer einleitet
+oder versickern lässt.
 3
 
 Versuch und Gehilfenschaft sind strafbar.
 
-Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht8
-gelten auch für strafbare Handlungen nach diesem Gesetz.
+Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht8 gelten auch für strafbare Handlungen nach diesem Gesetz.
 4
 
 Art. 32
@@ -356,8 +363,7 @@ Art. 33
 
 3. Mitteilungspflicht, Mitwirkungsrecht
 
-1 Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf das Gewässerschutzrecht stützen, sind der kantonalen Gewässerschutzfachstelle und
-der betreffenden Gemeinde mitzuteilen.
+1 Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf das Gewässerschutzrecht stützen, sind der kantonalen Gewässerschutzfachstelle und der betreffenden Gemeinde mitzuteilen.
 2 Die kantonale Gewässerschutzfachstelle kann im Strafverfahren Parteirechte ausüben.
 
 Art. 34
@@ -365,17 +371,19 @@ Art. 34
 Rechtsschutzbestimmungen
 1. Zustellung von Verfügungen
 
-1 Verfügungen von öffentlich-rechtlichen Anstalten, beauftragten Privaten und Gemeinden, die sich auf die Gewässerschutzgesetzgebung
-stützen, sind zusammen mit der Eröffnung an die Betroffenen gleichzeitig der kantonalen Gewässerschutzfachstelle mitzuteilen.
+1 Verfügungen von öffentlich-rechtlichen Anstalten, beauftragten Privaten und Gemeinden, die sich auf die Gewässerschutzgesetzgebung stützen, sind zusammen mit der Eröffnung an die Betroffenen gleichzeitig der
+kantonalen Gewässerschutzfachstelle mitzuteilen.
 2 Verfügungen der kantonalen Gewässerschutzfachstelle, der Direktion
-und des Regierungsrates, die sich auf die Gewässerschutzgesetzgebung stützen, sind zusammen mit der Eröffnung an die Betroffenen
-gleichzeitig der betroffenen Gemeinde und dem Bundesamt für Umwelt
-mitzuteilen.
+und des Regierungsrates, die sich auf die Gewässerschutzgesetzgebung
 
 8
 
 Kantonales Gewässerschutzgesetz, kGSchG
 
+722.1
+
+stützen, sind zusammen mit der Eröffnung an die Betroffenen gleichzeitig
+der betroffenen Gemeinde und dem Bundesamt für Umwelt mitzuteilen.
 Art. 35
 
 …24
@@ -384,13 +392,11 @@ Art. 36
 
 2. 24Behördenbeschwerde
 
-722.1
-
 1 Die Direktion kann gegen Verfügungen von öffentlich-rechtlichen Anstalten, beauftragten Privaten und Gemeinden das erstinstanzliche
 Rechtsmittel des kantonalen Rechts ergreifen.
 2 Die Gemeinden können gegen Verfügungen sämtliche Rechtsmittel
-des kantonalen Rechts ergreifen, sofern sie ein rechtliches oder tatsächliches, schutzwürdiges Interesse an der Aufhebung oder Änderung
-eines Entscheides haben.
+des kantonalen Rechts ergreifen, sofern sie ein rechtliches oder tatsächliches, schutzwürdiges Interesse an der Aufhebung oder Änderung eines
+Entscheides haben.
 
 IX.
 
@@ -406,17 +412,15 @@ Art. 38
 Übergangsbestimmungen
 1. Siedlungsentwässerungsreglemente
 
-Die Gemeinden haben ihre Siedlungsentwässerungsreglemente bis
-spätestens am 31. Dezember 2010 an die Vorschriften dieses Gesetzes
-anzupassen, insbesondere im Hinblick auf die vollumfängliche Finanzierung der Aufwendungen für die Siedlungsentwässerung durch Beiträge
-und Gebühren.
+Die Gemeinden haben ihre Siedlungsentwässerungsreglemente bis spätestens am 31. Dezember 2010 an die Vorschriften dieses Gesetzes anzupassen, insbesondere im Hinblick auf die vollumfängliche Finanzierung
+der Aufwendungen für die Siedlungsentwässerung durch Beiträge und
+Gebühren.
 Art. 39
 
 2. Kantonsbeiträge nach bisherigem Recht9
 a) Grundsätze
 
-1 Ein Kantonsbeitrag wird nur gewährt, wenn die vorgesehene Massnahme einen sachgemässen Gewässerschutz gewährleistet, den technischen Anforderungen genügt und wirtschaftlich ist; die Abwasserbeseitigungsanlagen müssen zudem die vorgeschriebene Abflussqualität
-erreichen.
+1 Ein Kantonsbeitrag wird nur gewährt, wenn die vorgesehene Massnahme einen sachgemässen Gewässerschutz gewährleistet, den technischen Anforderungen genügt und wirtschaftlich ist; die Abwasserbeseitigungsanlagen müssen zudem die vorgeschriebene Abflussqualität erreichen.
 2
 
 Die Anlagen müssen eine bestimmte Grösse aufweisen.
@@ -425,16 +429,17 @@ Die Anlagen müssen eine bestimmte Grösse aufweisen.
 
 An Provisorien werden keine Kantonsbeiträge ausgerichtet.
 
-4 Die Kantonsbeiträge sind aufgrund der subventionsberechtigten Kosten zu ermitteln.
-
-Stand: 1. Januar 2017
+Stand: 1. Oktober 2018
 
 9
 
 722.1
-Art. 40
 
 Kantonales Gewässerschutzgesetz, kGSchG
+
+4 Die Kantonsbeiträge sind aufgrund der subventionsberechtigten Kosten zu ermitteln.
+
+Art. 40
 
 b) an Gemeinden
 
@@ -456,17 +461,16 @@ d) Rückerstattung
 2 Die Rückforderung ist auch zulässig, wenn eine Anlage oder Einrichtung ihrem Zweck entfremdet wird.
 3 Die Rückerstattungsansprüche des Kantons verjähren mit Ablauf eines Jahres, nachdem die zuständigen Organe des Kantons vom Tatbestand Kenntnis erhalten haben, in jedem Fall aber mit Ablauf von zehn
 Jahren seit der Entstehung des Anspruches; wird jedoch der Anspruch
-aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine
-längere Verjährung vorsieht, gilt diese.
+aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorsieht, gilt diese.
 
 Art. 43
 
 Hängige Verfahren
 
-1 Über die beim Inkrafttreten dieses Gesetzes nicht entschiedenen
-Verfahren ist nach neuem Recht zu entscheiden.
-2 Über die beim Inkrafttreten dieses Gesetzes entschiedenen Verfahren, die noch nicht in Rechtskraft erwachsen sind, ist nach bisherigem
-Recht zu entscheiden.
+1 Über die beim Inkrafttreten dieses Gesetzes nicht entschiedenen Verfahren ist nach neuem Recht zu entscheiden.
+2 Über die beim Inkrafttreten dieses Gesetzes entschiedenen Verfahren,
+die noch nicht in Rechtskraft erwachsen sind, ist nach bisherigem Recht
+zu entscheiden.
 
 Art. 44
 
@@ -475,7 +479,6 @@ Art. 44
 
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der
 Gemeinden (Gemeindegesetz)6 wird wie folgt geändert: ...
-
 10
 
 Kantonales Gewässerschutzgesetz, kGSchG
@@ -491,7 +494,8 @@ Art. 46
 
 3. Strassengesetz
 
-Das Gesetz vom 24. April 1966 über den Bau und Unterhalt von Strassen (Strassengesetz)13 wird wie folgt geändert: ...
+Das Gesetz vom 24. April 1966 über den Bau und Unterhalt von Strassen
+(Strassengesetz)13 wird wie folgt geändert: ...
 Art. 47
 
 4. Wasserrechtsgesetz
@@ -509,8 +513,7 @@ Art. 49
 6. Kantonales Umweltschutzgesetz
 
 Das Einführungsgesetz vom 26. Januar 2005 zum Bundesgesetz über
-den Umweltschutz (kantonales Umweltschutzgesetz)15 wird wie folgt
-geändert: ...
+den Umweltschutz (kantonales Umweltschutzgesetz)15 wird wie folgt geändert: ...
 Art. 50
 
 Aufhebung bisherigen Rechts
@@ -534,7 +537,7 @@ Es bedarf gemäss Art. 962 Abs. 2 ZGB19 der Genehmigung des Bundes.
 
 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
-Stand: 1. Januar 2017
+Stand: 1. Oktober 2018
 
 11
 
@@ -599,5 +602,8 @@ Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft 
 25
 Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016 1180, 1604; in Kraft
 seit 1. Januar 2017
+26
+Fassung gemäss Landratsbeschluss vom 13. Juni 2018, A 2018, 1109, 1623; in Kraft
+seit 1. Oktober 2018
 
 12
