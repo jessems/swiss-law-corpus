@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2016-10-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.012/versions/1449/show_as_json"
+version: "2018-10-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/741.012/versions/1536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über das gebührenpflichtige Parkieren
 
-vom 20.10.2015 (Stand 01.10.2016)
+vom 20.10.2015 (Stand 01.10.2018)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -79,6 +79,7 @@ beschliesst:
 - 2. Brauereiparkplatz
 - 3. Hallenbadparkplatz
 - 4. Parkplätze zwischen Wühre- und Jakob-Signer-Strasse
+- 5. \* Spitalparkplätze auf der Parzelle Nr. 1144, Bezirk Appenzell
 
 cGS -
 
@@ -88,6 +89,7 @@ cGS -
 |---|---|---|---|---|
 | 20.10.2015 | 01.10.2016 | Erlass | Erstfassung | - |
 | 16.08.2016 | 01.10.2016 | Art. A1-1 | geändert | - |
+| 01.10.2018 | 01.10.2018 | Art. A1-1 Abs. 1, 5. | eingefügt | -- |
 
 # Änderungstabelle – Nach Artikel
 
@@ -95,5 +97,6 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 20.10.2015 | 01.10.2016 | Erstfassung | - |
 | Art. A1-1 | 16.08.2016 | 01.10.2016 | geändert | - |
+| Art. A1-1 Abs. 1, 5. | 01.10.2018 | 01.10.2018 | eingefügt | -- |
 
 [^1]: Gemäss StKB vom 20. September 2016 am 1. Oktober 2016 in Kraft getreten.
