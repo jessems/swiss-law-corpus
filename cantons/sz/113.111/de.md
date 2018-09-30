@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "113.111"
 title: "Kantonale Ausweisverordnung"
 lang: "de"
-version: "2016-04-26"
-source: "https://www.lexfind.ch/tolv/84419/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/84421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17086"
 format: "pdf-layout"
 ---
@@ -23,7 +23,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Migration (Passbüro) ist zuständig für die Ausstellung von Pässen und Identitätskarten (Art. 4 Abs. 1 und 5 Abs. 1 AwG).
 
-<sup>2</sup> Identitätskarten ohne Chip sind bei der Wohnsitzgemeinde zu beantragen.
+<sup>2</sup> Identitätskarten ohne Chip können bei der Wohnsitzgemeinde oder beim Amt beantragt werden.
 
 <sup>3</sup> Wird die Identitätskarte ohne Chip zusammen mit einem Pass beantragt, ist für beide Ausweise beim Amt Antrag zu stellen.
 
@@ -36,7 +36,7 @@ beschliesst:
 
 <sup>2</sup> Das Amt fertigt digitale Gesichtsbilder an. Mitgebrachte Fotografien in digitaler Form oder Papierform werden nicht angenommen.
 
-<sup>3</sup> Für die Beantragung einer Identitätskarte ohne Chip muss die antragstellende Person persönlich bei der Wohnsitzgemeinde vorsprechen. Sie hat eine Passfotografie in Papierform mitzubringen.
+<sup>3</sup> Wird eine Identitätskarte ohne Chip bei der Wohnsitzgemeinde beantragt, muss die antragstellende Person persönlich bei der Wohnsitzgemeinde vorsprechen. Sie hat eine Passfotografie in Papierform mitzubringen.
 
 ###### § 3[^7] Datenbearbeitung
 
@@ -72,15 +72,15 @@ Die Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959[^
 
 <sup>2</sup> Sie tritt rückwirkend auf den 1. März 2010 in Kraft.[^12]
 
-[^1]: GS 22-101 mit Änderung vom 7. Februar 2012 (GS 23-25) und vom 26. April 2016 (GS 24-65).
+[^1]: GS 22-101 mit Änderungen vom 7. Februar 2012 (GS 23-25), vom 26. April 2016 (GS 24-65) und vom 21. August 2018 (GS 25-28).
 [^2]: SR 143.1.
 [^3]: SR 143.11.
 [^4]: Fassung vom 7. Februar 2012.
-[^5]: Fassung vom 7. Februar 2012 (Abs. 2 und 3 neu).
-[^6]: Fassung vom 26. April 2016.
+[^5]: Abs. 2 und 3 neu eingefügt am 7. Februar 2012; Abs. 2 in der Fassung vom 21. August 2018.
+[^6]: Abs. 1 und 2 in der Fassung vom 26. April 2016; Abs. 3 in der Fassung vom 21. August 2018.
 [^7]: Neu eingefügt am 26. April 2016, bisherige §§ 4, 5, 6, 7 und 8 werden zu §§ 5, 6, 7, 8 und 9.
 [^8]: Abs. 2 neu eingefügt am 26. April 2016.
 [^9]: Fassung vom 7. Februar 2012 (Abs. 2 neu).
 [^10]: Aufgehoben am 7. Februar 2012.
 [^11]: GS 14-279.
-[^12]: Abl 2010 1139. Änderungen vom 7. Februar 2012 am 1. März 2012 (Abl 2012 372) und vom 26. April 2016 am 26. April 2016 (Abl 2016 1042) in Kraft getreten.
+[^12]: Abl 2010 1139. Änderungen vom 7. Februar 2012 am 1. März 2012 (Abl 2012 372), vom 26. April 2016 am 26. April 2016 (Abl 2016 1042) und vom 21. August 2018 am 1. Oktober 2018 (Abl 2018 1970) in Kraft getreten.
