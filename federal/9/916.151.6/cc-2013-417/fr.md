@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordonnance de l'OFAG du 12 juin 2013 sur les catalogues et les listes de variétés végétales utilisées à des fins agricoles (Ordonnance sur les variétés)"
 lang: "fr"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20171101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20171101-fr-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20181001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20181001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 sur les catalogues et les listes de variétés végétales utilisées
 à des fins agricoles
 (Ordonnance sur les variétés)
-du 12 juin 2013 (Etat le 1er novembre 2017)
+du 12 juin 2013 (Etat le 1er octobre 2018)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 4, al. 3, et 9, al. 3, de l’ordonnance du 7 décembre 1998 sur le matériel
@@ -145,10 +145,13 @@ Responsable de la
 sélection conservatrice
 
 1. Avoine/Avena sativa L.
+Canyon
 Ebène
 
+2018
 1990
 
+Forme de printemps
 Avoine à grain noir, forme de printemps
 
 2. Orge/Hordeum vulgare L.
@@ -160,6 +163,7 @@ Plaisant
 1997
 1993
 
+93
 134
 
 Forme de printemps, 2 rangs
@@ -191,6 +195,7 @@ Ataro
 Balmi
 Bardan
 Baretta
+Cadlimo
 Camadra
 Cambrena
 Campanin
@@ -200,8 +205,6 @@ Caral
 Carasso
 Caroti
 Cervino
-Chaumont
-Chasseral
 CH Camedo
 CH Campala
 CH Claro
@@ -218,6 +221,7 @@ CH Claro
 1994
 2014
 2016
+2018
 2012
 2009
 2010
@@ -227,8 +231,6 @@ CH Claro
 2005
 2010
 2011
-2012
-2012
 2007
 2008
 2007
@@ -244,14 +246,13 @@ Forme d’automne
 Forme de printemps
 Forme d’automne
 Forme d’automne
-Forme de printemps
 Forme d’automne
 Forme de printemps
 Forme d’automne
-Forme d’automne
-Forme de printemps
 Forme de printemps
 Forme d’automne
+Forme d’automne
+Forme de printemps
 Forme de printemps
 Forme d’automne
 Forme de printemps
@@ -277,17 +278,16 @@ Forme d’automne
 41
 41
 41
+41
 266
-41
-41
 41
 41
 41
 41
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
-jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359) et du 28 sept. 2017,
-en vigueur depuis le 1er nov. 2017 (RO 2017 5555).
+jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359), du 28 sept. 2017
+(RO 2017 5555) et du 13 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3239).
 
 3
 
@@ -305,12 +305,15 @@ Responsable de la
 sélection conservatrice
 
 CH Combin
-CH Matro
 CH Nara
 CH Rubli
+Chasseral
+Chaumont
+Chilly
 Ciavena
 Colmetta
 Corbetta
+Diavel
 Digana
 Dilago
 Fiorina
@@ -341,33 +344,33 @@ Montdor
 Muveran
 Nadro
 Nendaz
+Nufenen
 Orzival
 Paradisin
 Piotta
+Piznair
 Pizza
 Poesie
 Pollux
 Poncione
 Posmeda
+Prim
 Prosa
 Rigi
 Rosatch
 Royal
 Runal
-Scaletta
-Scaro
-Segor
-Sella
-Sertori
-Siala
 
 2007
-2009
 2007
 2007
+2012
+2012
+2018
 2013
 2015
 2012
+2018
 2011
 2017
 2001
@@ -398,29 +401,29 @@ Siala
 2004
 2002
 2014
+2018
 2010
 2016
 2004
+2018
 2013
 2015
 2004
 2017
 2017
+2018
 2011
 2004
 2017
 2016
 1995
-2005
-2006
-2003
-2007
-2009
-2005
 
 41
 41
 41
+41
+41
+131
 41
 41
 41
@@ -458,14 +461,10 @@ Siala
 41
 41
 41
+41
+41
 56
 56
-56
-41
-41
-41
-41
-41
 56
 41
 41
@@ -473,17 +472,21 @@ Siala
 41
 41
 41
+56
 41
 
 4
 
 Forme d’automne
-Forme de printemps
 Forme d’automne
 Forme de printemps
 Forme de printemps
 Forme d’automne
+Forme d’automne
 Forme de printemps
+Forme d’automne
+Forme de printemps
+Forme de printemps et d’automne
 Forme de printemps
 Forme d’automne
 Forme de printemps
@@ -514,6 +517,9 @@ Forme d’automne
 Forme d’automne
 Forme de printemps
 Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
 Forme d’automne
 Forme d’automne
 Forme d’automne
@@ -525,12 +531,6 @@ Forme d’automne
 Forme de printemps
 Forme d’automne
 Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme d’automne
-Forme de printemps
 Forme d’automne
 Forme d’automne
 
@@ -547,6 +547,12 @@ ment
 Responsable de la
 sélection conservatrice
 
+Scaletta
+Scaro
+Segor
+Sella
+Sertori
+Siala
 Simano
 Soliat
 Spigolo
@@ -563,10 +569,18 @@ Titlis
 Togano
 Toronit
 Vanilnoir
+Varappe
 Vully
+Wital
 Wiwa
 Zinal
 
+2005
+2006
+2003
+2007
+2009
+2005
 2011
 2010
 2017
@@ -583,11 +597,19 @@ Zinal
 2004
 1996
 2014
+2018
 2012
+2018
 2005
 2003
 
 41
+56
+41
+41
+41
+41
+41
 41
 41
 41
@@ -604,10 +626,18 @@ Zinal
 41
 41
 41
+41
+56
 56
 41
 
 Forme d’automne
+Forme d’automne
+Forme d’automne
+Forme de printemps
+Forme d’automne
+Forme d’automne
+Forme d’automne
 Forme de printemps
 Forme d’automne
 Forme d’automne
@@ -623,13 +653,21 @@ Forme d’automne
 Forme de printemps
 Forme de printemps
 Forme d’automne
+Forme d’automne
 Forme de printemps
+Forme d’automne
 Forme d’automne
 Forme d’automne
 
 5. Epeautre/Triticum spelta L.
 Alkor
 2002
+Copper
+2018
+2018
+Edelweisser
+Gletscher
+2018
 Hubel
 1992
 1990
@@ -637,6 +675,10 @@ Lueg
 Oberkulmer Rotkorn 1948
 Ostro
 1978
+Raisa
+2018
+2018
+Serpentin
 Sirino
 2004
 Tauro
@@ -647,16 +689,22 @@ Zürcher Oberländer 2012
 Rotkorn
 
 56
+56
+56
+56
 41
 41
 41
 41
+56
+56
 56
 56
 56
 56
 
 6. Triticale/X Triticosecale Wittm.
+Balino
 Bedretto
 Blenio
 Larossa
@@ -665,8 +713,8 @@ Sandro
 Trado
 Trialdo
 Tridel
-Villars
 
+2018
 2003
 2003
 2014
@@ -675,8 +723,8 @@ Villars
 1998
 2011
 1994
-2013
 
+Forme d’automne
 Forme d’automne
 Forme d’automne
 Forme d’automne
@@ -685,54 +733,6 @@ Forme de printemps
 Forme alternative
 Forme d’automne
 Forme d’automne
-Forme de printemps
-
-Dénomination
-de la variété
-
-Inscription
-
-Type
-d’utilisation*
-
-Région
-Précocité
-d’examen**
-
-Responsable de la
-sélection conservatrice
-
-M.G./M.E.
-M.G.
-M.E.
-M.G.
-M.E.
-
-N
-N
-N
-N
-N
-
-41
-41
-41
-255
-41
-
-7. Maïs/Zea mays L.
-
-Ceresia
-Delcampo
-Delizia
-Farmgold
-Fox
-
-2011
-2011
-2009
-2012
-2013
 
 41
 41
@@ -743,12 +743,6 @@ Fox
 41
 41
 41
-
-mi-précoce
-mi-tardive
-précoce
-précoce
-précoce
 
 5
 
@@ -759,6 +753,23 @@ Production agricole
 Dénomination
 de la variété
 
+Enregistre- Remarques
+ment
+
+Responsable de la
+sélection conservatrice
+
+Villars
+
+2013
+
+Forme de printemps
+
+41
+
+Dénomination
+de la variété
+
 Inscription
 
 Type
@@ -771,26 +782,15 @@ d’examen**
 Responsable de la
 sélection conservatrice
 
-Gottardo KWS
-Poya
-Pralinia
-Quattro
-Suvitan
-Tiago
-
-2014
-2010
-2008
-2015
-2015
-2009
-
+M.G./M.E.
+M.G.
+M.G.
+M.E.
 M.G./M.E.
 M.E.
 M.E.
 M.E.
 M.G.
-M.E.
 
 N
 N
@@ -798,14 +798,31 @@ N
 N
 N
 N
+N
+N
+N
 
+41
+41
+255
+41
 78
 41
 41
 41
 41
-41
 
+7. Maïs/Zea mays L.
+
+Ceresia
+Delcampo
+Farmgold
+Fox
+Gottardo KWS
+Poya
+Pralinia
+Quattro
+Suvitan
 *
 **
 
@@ -814,6 +831,19 @@ M.E.:
 N:
 S:
 
+2011
+2011
+2012
+2013
+2014
+2010
+2008
+2015
+2015
+
+mi-précoce
+mi-tardive
+précoce
 précoce
 précoce
 précoce
@@ -894,9 +924,12 @@ Agrostide blanche/Agrostis gigantea Roth
 Vulpin des prés/Alopecurus pratensis L.
 2006
 Alopex
+Velox
+2018
 Vulpera
 1988
 
+162
 162
 162
 
@@ -907,12 +940,12 @@ Bromus catharticus/Bromus catharticus Vahl
 Bromus sitchensis/Bromus sitchensis Trin.
 –
 Dactyle/Dactylis glomerata L.
-2008
 Beluga
+2008
+2005
 Foly
-2005
-2005
 Greenly
+2005
 Pizza
 2013
 Prato
@@ -957,8 +990,6 @@ Praniza
 2012
 Preval
 1993
-Tetrax
-2013
 5
 
 8
@@ -968,11 +999,10 @@ Tetrax
 162
 162
 162
-162
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
-jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359) et du 28 sept. 2017,
-en vigueur depuis le 1er nov. 2017 (RO 2017 5555).
+jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359), du 28 sept. 2017
+(RO 2017 5555) et du 13 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3239).
 
 916.151.6
 
@@ -980,17 +1010,26 @@ O sur les variétés
 
 Dénomination de la variété Enregistrement
 
+Tetrax
+
 Remarques
+
+2013
 
 Responsable de la
 sélection conservatrice
 
+162
+
 Fétuque rouge/Festuca rubra L.
 –
 Festulolium/x Festulolium braunii
+Felimare
+2018
 Felovia
 2009
 
+162
 162
 
 Ray-grass d’Italie/Ray-Grass Westerwold/Lolium multiflorum Lam.
@@ -1053,15 +1092,18 @@ Speedyl
 116
 
 Ray-grass anglais/Lolium perenne L.
+Algira
 2013
 précoce
-Algira
-Alligator
 2001
 tardive
+Alligator
 Allodia
 2013
 tardive
+Araias
+2018
+précoce, diploïde
 précoce
 Arara
 2007
@@ -1083,30 +1125,33 @@ précoce
 Calibra
 2001
 tardive
-précoce
+Koala
+2018
+tardive, diploïde
 Lacerta
 1996
-Lipresso
+précoce
 2001
 précoce
+Lipresso
 Premium
 2001
 tardive
-précoce
 Salamandra
 2001
+précoce
+précoce
 Salmo
 2013
-précoce
+Soraya
 2012
 tardive
-Soraya
 Soronia
 2017
 tardive
+précoce
 Vercade
 2013
-précoce
 Vidalia
 2014
 tardive
@@ -1120,7 +1165,9 @@ tardive
 162
 162
 162
+162
 192
+162
 162
 182
 21
@@ -1131,6 +1178,19 @@ tardive
 205
 162
 
+9
+
+916.151.6
+
+Dénomination de la variété Enregistrement
+
+Production agricole
+
+Remarques
+
+Responsable de la
+sélection conservatrice
+
 Ray-grass hybride/Lolium x boucheanum Kunth
 1995
 Antilope
@@ -1138,48 +1198,32 @@ Bobak
 2016
 Daboya
 2010
-
-162
-162
-162
-
-9
-
-916.151.6
-
-Production agricole
-
-Dénomination de la variété Enregistrement
-
 Delicial
+2000
 Dorcas
-Ibex
-Leonis
-Marmota
-Ocadia
-Palio
-Palmata
-Pereneia
-Rusa
-Sorex
-
-Remarques
-
-2000
 1995
+Ibex
 2000
+Leonis
 2005
+Marmota
 2001
+Ocadia
 2010
+Palio
 2016
+Palmata
 2011
+Pereneia
 2017
+Rusa
 2000
+Sorex
 2011
 
-Responsable de la
-sélection conservatrice
-
+162
+162
+162
 116
 162
 162
@@ -1193,10 +1237,10 @@ sélection conservatrice
 162
 
 Fléole des prés/Phleum pratense L.
-Anjo
 2005
-1998
+Anjo
 Comer
+1998
 Moverdi
 2004
 
@@ -1250,25 +1294,11 @@ Elite II
 1980
 pour 1 seule coupe
 Tabor
-Winner
-2001
+
+10
 
 219
 222
-224
-
-Trèfle violet/Trifolium pratense L.
-1999
-Longue durée, tétraploïde
-Astur
-Carbo
-2010
-Longue durée, tétraploïde
-
-162
-162
-
-10
 
 916.151.6
 
@@ -1276,31 +1306,34 @@ O sur les variétés
 
 Dénomination de la variété Enregistrement
 
-Remarques
+Winner
 
+2001
+
+Trèfle violet/Trifolium pratense L.
+1999
+Astur
+Carbo
+2010
 Columba
+2016
 Corvus
+1999
 Dafila
+2008
 Forelia
+2016
 Formica
-Fregata
-Larus
-Lestris
-LINRA
-
-2016
-1999
-2008
-2016
 1993
+Fregata
 2008
+Larus
 1999
+Lestris
 2009
+LINRA
 2017
-
-Maro
 Merula
-Merviot
 Milonia
 Milvus
 Monaco
@@ -1308,11 +1341,10 @@ Pastor
 Pavo
 Pavona
 Semperina
-Tedi
 
-1998
+Remarques
+
 2004
-1988
 2016
 1993
 2012
@@ -1320,52 +1352,10 @@ Tedi
 2003
 2016
 2016
-1998
-
-Longue durée, diploïde
-162
-Longue durée, diploïde
-162
-162
-Longue durée, diploïde
-Longue durée, tétraploïde
-162
-Longue durée, diploïde
-162
-Longue durée, diploïde
-162
-Longue durée, tétraploïde
-162
-Longue durée, diploïde
-162
-diploïde, non destinée à être utilisée 162
-comme plante fourragère
-Courte durée, tétraploïde
-228
-162
-Longue durée, diploïde
-Courte durée, diploïde
-202
-Longue durée, diploïde
-162
-162
-Longue durée, diploïde
-Courte durée, diploïde
-162
-Longue durée, diploïde
-162
-162
-Longue durée, diploïde
-Longue durée, tétraploïde
-162
-Longue durée, diploïde
-162
-193
-Courte durée, tétraploïde
 
 Trèfle blanc/Trifolium repens L.
-2000
 Apis
+2000
 Beaumont
 2015
 Bombus
@@ -1376,15 +1366,57 @@ Hebe
 2000
 Munida
 2014
-2009
 Pepsi
-Regal
+2009
 1987
+Regal
 Seminole
 1995
-2000
 Vysocan
+2000
 
+Responsable de la
+sélection conservatrice
+
+224
+Longue durée, tétraploïde
+162
+Longue durée, tétraploïde
+162
+162
+Longue durée, diploïde
+Longue durée, diploïde
+162
+Longue durée, diploïde
+162
+162
+Longue durée, tétraploïde
+Longue durée, diploïde
+162
+Longue durée, diploïde
+162
+162
+Longue durée, tétraploïde
+Longue durée, diploïde
+162
+diploïde, non destinée à être utilisée 162
+comme plante fourragère
+Longue durée, diploïde
+162
+Longue durée, diploïde
+162
+162
+Longue durée, diploïde
+Courte durée, diploïde
+162
+Longue durée, diploïde
+162
+162
+Longue durée, diploïde
+Longue durée, tétraploïde
+162
+Longue durée, diploïde
+162
 Grosses feuilles
 Grosses feuilles
 Grosses feuilles
@@ -1397,11 +1429,8 @@ Grosses feuilles
 Feuilles petites à moyennes
 
 Trèfle de Perse/Trifolium resupinatum L.
-2001
 Lightning
-
-Responsable de la
-sélection conservatrice
+2001
 
 162
 165
@@ -1476,7 +1505,9 @@ sélection conservatrice
 2013
 2015
 2005
+2018
 
+41
 41
 41
 41
@@ -1529,11 +1560,9 @@ Toliman
 Tourmaline
 Toutatis
 Vanessa
+Xena
 
 3. Colza/Brassica napus L. (partim)
-–
-
-4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
 –
 
 6
@@ -1541,23 +1570,21 @@ Vanessa
 12
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
-jour selon le ch. I de l’O de l’OFAG du 28 sept. 2017, en vigueur depuis le 1er nov. 2017
-(RO 2017 5555).
+jour selon le ch. I de l’O de l’OFAG du 28 sept. 2017 (RO 2017 5555) et du 13 août 2018,
+en vigueur depuis le 1er oct. 2018 (RO 2018 3239).
 
 916.151.6
 
 O sur les variétés
 
-Annexe 5
-(art. 1, let. e)
-
-Catalogue des variétés de betteraves
 Dénomination de la variété
 
 Enregistrement
 
-Responsable de la sélection conservatrice
+Responsable de la
+sélection conservatrice
 
+4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
 –
 
 13
@@ -1566,10 +1593,10 @@ Responsable de la sélection conservatrice
 
 Production agricole
 
-Annexe 6
-(art. 1, let. f)
+Annexe 5
+(art. 1, let. e)
 
-Catalogue des variétés de légumes
+Catalogue des variétés de betteraves
 Dénomination de la variété
 
 –
@@ -1583,6 +1610,24 @@ Responsable de la sélection conservatrice
 916.151.6
 
 O sur les variétés
+
+Annexe 6
+(art. 1, let. f)
+
+Catalogue des variétés de légumes
+Dénomination de la variété
+
+Enregistrement
+
+Responsable de la sélection conservatrice
+
+–
+
+15
+
+916.151.6
+
+Production agricole
 
 Annexe 77
 (art. 1, let. g)
@@ -1617,8 +1662,8 @@ Coing Adams
 Coing BA29
 Semis Pyrus
 Kirchensaller
-Coing C
 Peters
+Coing C
 Coing A – EMA
 1.3 Cerise (Prunus avium)
 Prunus avium F12/1
@@ -1635,103 +1680,14 @@ Prunus St. Julien
 GF 655-2
 Prunus cerasifera Myrobolana
 Prunus St. Julien A
-Prunus St. Julien
-Wangenheims
+
 7
-
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 juin 2014, en vigueur depuis le
-1er juil. 2014 (RO 2014 1601).
-
-15
-
-916.151.6
-
-Dénomination de la variété
-
-Production agricole
-
-Clone
-
-Prunus St. Julien Typ
-Wädenswil
-Prunus WaVit
-
-2. Greffons
-2.1 Pomme (Malus Mill)
-Admiral
-Dalili
-Ananas Reinette
-Ariwa
-Arlet
-jaune
-Bellefleur
-Baron de Berlepsch
-rouge
-Rose de Berne
-Wädenswil
-Blauacher
-Bittenfelder Sämling
-Bohnapfel
-Boskoop
-Ordinaire
-Boskoop
-rouge
-Schmitz-Hübsch
-Boskoop
-Boskoop
-Bielaar
-Braeburn
-Hillwell
-Braeburn
-MaririRed
-Bramley’s Seedling
-Brettacher
-Champagner Reinette
-Cox Orange
-Korallo = T21
-Cox Orange
-Kummer
-Delgollune – Delbard
-Jubilé
-Discovery
-Dülmener Herbstrosenapfel
-Elstar
-Elshof
-Elstar
-Elstar
-Red Elstar
-Empire
-Engelberger Reinette
-Enterprise
-Fiesta
-Florina
-Frureru - Red Boy
-Gala
-Galaxy
-Gala
-Royal Gala
-Gala
-Schniga
-Gala
-Mondial
-Galmac
-CH 101
-Gehrers Rambur
-Gewürzluikenapfel
-Glockenapfel
-Gloster
-Golden Delicious
-GD 85
-Golden Delicious
-Reinders
-Golden Delicious
-Smoothee
-Golden Delicious
-Klon B
 
 16
 
-Synonyme
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 juin 2014 (RO 2014 1601). Mise à
+jour selon le ch. I de l’O de l’OFAG du 13 août 2018, en vigueur depuis le 1er oct. 2018
+(RO 2018 3239).
 
 916.151.6
 
@@ -1739,6 +1695,98 @@ O sur les variétés
 
 Dénomination de la variété
 
+Clone
+
+Synonyme
+
+Prunus St. Julien
+Wangenheims
+Prunus St. Julien Typ
+Wädenswil
+Prunus WaVit
+
+2. Greffons
+2.1 Pomme (Malus Mill)
+Admiral
+Alant
+Dalili
+Ananas Reinette
+Ariwa
+Arlet
+Bellefleur
+Baron de Berlepsch
+Rose de Berne
+Blauacher
+Bittenfelder Sämling
+Bohnapfel
+Boskoop
+Boskoop
+Boskoop
+Boskoop
+Braeburn
+Braeburn
+Bramley’s Seedling
+Brettacher
+Champagner Reinette
+Cox Orange
+Cox Orange
+Delgollune – Delbard
+Jubilé
+Discovery
+Dülmener Herbstrosenapfel
+Elstar
+Elstar
+Elstar
+Empire
+Engelberger Reinette
+Enterprise
+Fiesta
+Florina
+Frureru - Red Boy
+Gala
+Gala
+Gala
+Gala
+Galmac
+CH 101
+Gehrers Rambur
+Gewürzluikenapfel
+Glockenapfel
+
+Grosser Prinzessinapfel, Edler Prinzessinapfel, Princesse Noble, Zimtapfel
+
+jaune
+rouge
+Wädenswil
+Ordinaire
+rouge
+Schmitz-Hübsch
+Bielaar
+Hillwell
+MaririRed
+
+Korallo = T21
+Kummer
+
+Elshof
+Red Elstar
+
+Galaxy
+Royal Gala
+Schniga
+Mondial
+
+17
+
+916.151.6
+
+Dénomination de la variété
+
+Gloster
+Golden Delicious
+Golden Delicious
+Golden Delicious
+Golden Delicious
 Golden Orange
 Goldlane
 Reine des Reinettes
@@ -1749,6 +1797,7 @@ Goro
 Grahams Jubiläumsapfel
 Granny Smith
 Grauer Hordapfel
+Gravensteiner
 Gravensteiner
 Gravensteiner
 Hauxapfel
@@ -1788,20 +1837,21 @@ Milwa
 Mira
 Moonlight
 Nela
-Ontario Reinette
-Opal
-Orion
-Otava
-Pilot
-Pinova
-Pinova
+
+18
+
+Production agricole
 
 Clone
 
-Synonyme
+GD 85
+Reinders
+Smoothee
+Klon B
 
 rouge
 
+Friedli
 Oeschberg
 Rellstab
 
@@ -1811,18 +1861,26 @@ Novajo
 (10313)
 Watson
 
-Evelina (RoHo 3615)
-
-17
+Synonyme
 
 916.151.6
 
-Dénomination de la variété
+O sur les variétés
 
-Production agricole
+Dénomination de la variété
 
 Clone
 
+Niederhelfenschwiler
+Beeriapfel
+Ontario Reinette
+Opal
+Orion
+Otava
+Pilot
+Pinova
+Pinova
+Evelina (RoHo 3615)
 Piros
 Primerouge
 Prinz Albrecht von
@@ -1837,6 +1895,7 @@ Remo
 René
 Resi
 Retina
+Rewena
 Rheinischer Krummstiel
 Rheinischer Krummstiel
 Rondo
@@ -1859,17 +1918,36 @@ Stina Lohmann
 Summerred
 Thurgauer Weinapfel
 Topaz
-Topaz
 Red
+Topaz
 Usterapfel
 Vista Bella
+Waldhöfler
 Zuccalmaglioreinette
 Cripps Pink
+
+Synonyme
+
+Beeriapfel
+
+Waldhöfler Holzapfel
+
 2.2 Poire (Pyrus L.)
 Abbé Fétel
 Alexander Lukas
 Anjou
 Benita
+
+19
+
+916.151.6
+
+Dénomination de la variété
+
+Production agricole
+
+Clone
+
 Bayerische Weinbirne
 Bunte Julibirne
 Cascade
@@ -1881,21 +1959,7 @@ Comice
 Concorde
 Conférence
 Conférence
-
-18
-
 M 202
-
-Synonyme
-
-916.151.6
-
-O sur les variétés
-
-Dénomination de la variété
-
-Clone
-
 Doppelte Philippsbirne
 Dr. Jules Guyot
 Echte Knausbirne
@@ -1930,6 +1994,7 @@ Paradiesbirne
 Paulsbirne
 Pastoren
 Pierre Corneille
+Poire à Botzi
 President Heron
 Schöne Helene
 Schweizer Hose
@@ -1941,13 +2006,8 @@ Uta
 Valérac
 Verdi
 Wahlsche Schnapsbirne
-Wasserbirne, Schweizer
-Wilde Eierbirne
-Williams
-Williams Christ rouge
-Williams
-Swiss Williams
-Winter Nelis
+
+20
 
 Synonyme
 
@@ -1957,22 +2017,28 @@ Bosc
 
 Curé
 
+916.151.6
+
+O sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
+Wasserbirne, Schweizer
+Wilde Eierbirne
+Williams
+Williams Christ rouge
+Williams
+Swiss Williams
+Winter Nelis
 2.3 Coing (Cydonia oblonga)
 Bereczki Birnenquitte
 Cydora Robusta
 Isfahan
 Konstantinopler Apfelquitte
-
-19
-
-916.151.6
-
-Dénomination de la variété
-
-Production agricole
-
-Clone
-
 Lescovas
 Portugiesische Birnenquitte
 Reas Mammouth
@@ -2013,6 +2079,17 @@ Englische Morelle
 Gerema
 Giorgia
 Grace Star
+
+21
+
+916.151.6
+
+Dénomination de la variété
+
+Production agricole
+
+Clone
+
 Grosse Prinzessinkirsche
 (Napoleon)
 Grosse Schwarze Knorpelkirsche (Diemitz)
@@ -2024,21 +2101,6 @@ Hudson
 Karina
 Karneol
 Königin Hortense
-
-20
-
-Synonyme
-
-916.151.6
-
-O sur les variétés
-
-Dénomination de la variété
-
-Clone
-
-Synonyme
-
 Kordia
 Lampnästler
 Lapins
@@ -2085,6 +2147,21 @@ Weisse Herzkirsche
 Wölflinsteiner
 2.6 Pêche (Prunus persica)
 Amsden
+
+22
+
+Synonyme
+
+916.151.6
+
+O sur les variétés
+
+Dénomination de la variété
+
+Clone
+
+Synonyme
+
 Benedicte
 Crimsongold
 Fairhaven
@@ -2096,17 +2173,6 @@ Revita
 Roter Weinbergpfirsich
 South Haven
 Suncrest
-
-21
-
-916.151.6
-
-Dénomination de la variété
-
-Production agricole
-
-Clone
-
 2.7 Prune (Prunus domestica)
 Anna Späth
 Aprimira
@@ -2154,6 +2220,17 @@ Pogauner
 Presenta
 President
 Reineclaude d’Oullins
+
+23
+
+916.151.6
+
+Dénomination de la variété
+
+Production agricole
+
+Clone
+
 Reineclaude, Grosse
 Grüne
 Rheingold
@@ -2166,34 +2243,22 @@ Tophitplus
 Topking
 Toptaste
 Valjevka
+Wangenheim
+Ziebartle
+bleu
+Ziebartle
+jaune
+Zimmers
 
-22
+24
 
 Synonyme
+
+Zimmers Précocezwetschge, DietrichZwetschge
 
 916.151.6
 
 O sur les variétés
-
-Dénomination de la variété
-
-Clone
-
-Wangenheim
-Ziebartle
-Ziebartle
-Zimmers
-
-bleu
-jaune
-
-Synonyme
-
-23
-
-916.151.6
-
-Production agricole
 
 Annexe 88
 (art. 1, let. h)
@@ -2212,6 +2277,7 @@ Dénomination de la variété
 
 5BB
 
+3
 5 Gm
 198
 111
@@ -2220,20 +2286,16 @@ Dénomination de la variété
 173
 RAC 1
 
-RAC 66
-
-Fercal
-Gravesac
-
-24
-
-3
-
 6-13 Gm
 6-16 Gm
 6-22 Gm
 
 8B
+
+RAC 66
+
+Fercal
+Gravesac
 
 8
 
@@ -2259,22 +2321,24 @@ ENTAV 264
 2 Gm
 2 Wü
 31 Op
-6-13 Gm
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
-jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359) et du 28 sept. 2017,
-en vigueur depuis le 1er nov. 2017 (RO 2017 5555).
+jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359), du 28 sept. 2017
+(RO 2017 5555) et du 13 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3239).
+
+25
 
 916.151.6
 
-O sur les variétés
-
 Dénomination de la variété
+
+Production agricole
 
 Clone
 
 Synonyme/Remarques
 
+6-13 Gm
 762
 FR 78
 
@@ -2296,8 +2360,6 @@ Cornarello
 
 Clone
 
-Synonyme/Remarques
-
 RAC 32
 RAC 22
 RAC 42
@@ -2306,9 +2368,6 @@ RAC 44
 RAC 45
 RAC 46
 
-Petite Arvine
-
-RAC 52
 RAC 30
 ENTAV 76
 RAC 17
@@ -2322,34 +2381,48 @@ RAC 5
 RAC 6
 RAC 7
 RAC 8
+RAC 72
+RAC 73
+RAC 74
+RAC 75
+RAC 76
+
+26
 
 Gutedel
 
 RAC 67
 RAC 53
-
-Cornalin N
-
 Rouge du Pays/Landroter
 RAC 41
 
-Diolinoir N
 Divico
-Doral B
-Galotta N
+
+Petite Arvine
+
+RAC 52
+
+Cornalin N
+Diolinoir N
+
+Synonyme/Remarques
 
 RAC 16
 RMW 1
-RAC 40
-RAC 13
-RAC 29
-
-25
 
 916.151.6
 
+O sur les variétés
+
 Dénomination de la variété
 
+Clone
+
+Synonyme/Remarques
+
+RAC 40
+Doral B
+Galotta N
 Gamarello
 Gamaret N
 Gamay N
@@ -2357,10 +2430,8 @@ Gamay N
 Gamay de Chaudenay N
 Garanoir N
 
-Production agricole
-
-Clone
-
+RAC 13
+RAC 29
 RAC 51
 RAC 14
 RAC 9
@@ -2368,11 +2439,13 @@ RAC 10
 RAC 23
 RAC 55
 RAC 37
+RAC 15
 
+Gewürztraminer RS
 RAC 25
 RAC 64
 RMW 97-43
-
+Humagne blanc B
 Humagne rouge N
 IRAC 2060
 Johanniter B
@@ -2383,20 +2456,7 @@ Merlot N
 
 Müller-Thurgau B
 
-Nerolo
-Pinot blanc B
-
-26
-
 Färbertraube/Gamay teinturier
-
-RAC 15
-
-Gewürztraminer RS
-
-Humagne blanc B
-
-Synonyme/Remarques
 
 Roter Traminer/Savagnin rose
 aromatique/Traminer
@@ -2422,29 +2482,31 @@ RAC 19
 RAC 20
 RAC 21
 RAC 65
+RAC 77
 RMW 97-34
 FR1
 FR2
 FR3
-RAC 48
-RMW 50/30
 
 Riesling x Sylvaner
 
-RAC 54
-Weissburgunder/Weisser Burgunder/
-Pinot bianco
+27
 
 916.151.6
 
-O sur les variétés
-
 Dénomination de la variété
+
+Nerolo
+
+Production agricole
 
 Clone
 
-Synonyme/Remarques
+RAC 48
+RMW 50/30
+RAC 54
 
+Pinot blanc B
 FR 70
 RAC 28
 Pinot gris G
@@ -2463,6 +2525,10 @@ RAC 59
 RAC 60
 RAC 61
 RAC 62
+RAC 68
+RAC 69
+RAC 70
+RAC 71
 RMW 10/5-5
 RMW 89-3
 RMW Classic
@@ -2474,11 +2540,12 @@ Rheinriesling B
 Savagnin blanc B
 Solaris B
 
+Grauburgunder/Pinot grigio/Malvoisie/Ruländer
+
 Blauburgunder/Blauer Burgunder/Blauer
 Spätburgunder/Clevner/Frühburgunder/Klevner/
 Pinot nero
 
-48C
 RAC 49
 FR 52
 Gm 239-25
@@ -2488,23 +2555,29 @@ Weisser Riesling
 Heida/Païen/Weisser Traminer
 
 FR 240-75
+RAC 39
+
+28
+
+Weissburgunder/Weisser Burgunder/
+Pinot bianco
+
+48C
 
 Sylvaner B
-RAC 39
 Syrah N
 
-Grauburgunder/Pinot grigio/Malvoisie/Ruländer
+Synonyme/Remarques
+
+ENTAV 470
+RAC 78
 
 Gros Rhin/Grüner Sylvaner/
 Johannisberg/Rhin/Silvaner
 
-ENTAV 470
-
-27
-
 916.151.6
 
-Production agricole
+O sur les variétés
 
 Liste B:
 Variétés de cépages dont la production et la commercialisation du
@@ -2563,8 +2636,6 @@ Lafnetscha B
 Limberger N
 Léon Millot N
 
-28
-
 Synonyme
 
 VB 91-26-01
@@ -2580,9 +2651,9 @@ Gwäss
 
 Blauer Lemberger/Blaufränkisch/Lemberger
 
-916.151.6
+29
 
-O sur les variétés
+916.151.6
 
 Dénomination de la variété
 
@@ -2624,6 +2695,10 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
+30
+
+Production agricole
+
 Synonyme
 
 Muscat blanc/Muscat en Valais
@@ -2640,11 +2715,9 @@ Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
 
-29
-
 916.151.6
 
-Production agricole
+O sur les variétés
 
 Annexe 99
 (art. 1, let. i)
@@ -2657,39 +2730,33 @@ Dénomination de la variété
 Commercialisable jusqu’au
 
 Blé tendre (blé)/Triticum aestivum L.
-Casana
 Cassia
 Clivio
-Fluela
-Terza
 
-30 juin 2018
 30 juin 2019
 30 juin 2019
-30 juin 2018
-30 juin 2018
 
-Maïs /Zea mays L.
-Maeva
+Trèfle violet/Trifolium pratense L.
+Maro
+Merviot
+Tedi
 
-30 juin 2018
-
-Dactyle/Dactylis glomerata L.
-Reda
-
-30 juin 2018
+30 juin 2020
+30 juin 2020
+30 juin 2020
 
 9
 
-30
-
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 juin 2015 (RO 2015 1765). Mise à
-jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359) et du 28 sept. 2017,
-en vigueur depuis le 1er nov. 2017 (RO 2017 5555).
+jour selon le ch. I des O de l’OFAG du 24 juin 2016 (RO 2016 2359), du 28 sept. 2017
+(RO 2017 5555) et du 13 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3239).
 
-O sur les variétés
+31
 
 916.151.6
+
+Production agricole
+
 Annexe 1010
 (art. 1, let. j)
 
@@ -2794,14 +2861,12 @@ PBI, UK-Cambridge CB2 ZLQ, GB
 101
 10
 
+32
+
 Mise à jour selon le ch. I de l’O de l’OFAG du 24 juin 2016, en vigueur depuis le
 15 juil. 2016 (RO 2016 2359).
 
-31
-
-916.151.6
-
-Production agricole
+O sur les variétés
 
 No
 
@@ -2923,11 +2988,13 @@ Dairyland Seed Co, Sloughhouse, CA, US
 IG Saatzucht GmbH & Co KG, Biendorf, DE
 IG Saatzucht GmbH & Co KG, Bocksee, DE
 
-32
+916.151.6
 
-O sur les variétés
+33
 
 916.151.6
+
+Production agricole
 
 No
 
@@ -3049,9 +3116,9 @@ Agrogen, Troubsko, CZ
 Saatzucht M. Herz, DE
 CFIAHPD, CA
 
-33
+34
 
-916.151.6
+O sur les variétés
 
 No
 
@@ -3105,6 +3172,12 @@ Saaten-Zentrum Schöndorf, Weimar/Thür., DE
 Monsanto SAS, St. Amand Longpré, FR
 Südwestsaat GbR, Rastatt, DE
 
-34
+916.151.6
+
+35
+
+916.151.6
+
+36
 
 Production agricole
