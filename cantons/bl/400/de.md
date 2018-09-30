@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9143/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/9145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 400
 
 Raumplanungs- und Baugesetz (RBG)
-Vom 8. Januar 1998 (Stand 1. Januar 2018)
+Vom 8. Januar 1998 (Stand 1. Oktober 2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 116 und § 119 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
@@ -2441,8 +2441,7 @@ Kostenentscheide können die Gemeinden nicht selbständig anfechten. *
 Gebühren
 1
 Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen
-wird eine Gebühr bis CHF 100'000 erhoben. Der Regierungsrat erlässt eine
-Gebührenordnung.
+wird eine Gebühr erhoben. Der Regierungsrat erlässt eine Gebührenordnung. *
 2
 Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 3
@@ -2456,7 +2455,12 @@ der Gemeinde auf 1/4 der Gebühr. Ist die Gemeinde für die Erteilung der Bau be
 Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der
 Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und
 ihren Gemeinden sowie des Kirchen- und Schulgutes erhoben.
-
+§ 136
+Strafen
+1
+Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf
+stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der
+Gemeinden verstösst, wird mit Busse bestraft. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -2465,16 +2469,12 @@ GS 33.0289
 
 400
 
-§ 136
-Strafen
-1
-Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf
-stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der
-Gemeinden verstösst, wird mit Busse bestraft. *
 2
+
 In schweren Fällen kann die Busse auf CHF 100'000 erhöht werden. *
-3
 Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
+3
+
 § 137
 Einstellung der Bauarbeiten und Benützungsverbot
 1
@@ -3266,6 +3266,26 @@ Inhalt geändert
 
 GS 2017.043
 
+30.11.2017
+
+01.10.2018
+
+§ 135 Abs. 1
+
+geändert
+
+GS 2018.051
+
+30.11.2017
+
+01.10.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -3742,6 +3762,16 @@ eingefügt
 
 GS 36.579
 
+§ 135 Abs. 1
+
+30.11.2017
+
+01.10.2018
+
+geändert
+
+GS 2018.051
+
 § 136 Abs. 1
 
 21.04.2005
@@ -3842,6 +3872,16 @@ Inhalt geändert
 
 GS 2017.043
 
+Anhang 1
+
+30.11.2017
+
+01.10.2018
+
+Inhalt geändert
+
+GS 2018.051
+
 Anhang 2
 
 22.05.2014
@@ -3868,6 +3908,8 @@ GS-Nr.
 
 33.0289
 
+22.02.2001
+
 Erlassdatum 8. Januar 1998 (Landratsgeschäft 1998/308)
 In Kraft seit
 
@@ -3882,9 +3924,28 @@ Datum
 
 GS-Nr.
 
+2
+
 In Kraft seit
 
 Bemerkungen
+VAGS
+
+$
+
+$
+
+$
+
+LRV 2018-581
+
+30.11.2017
+
+2018.051
+
+01.10.2018
+
+LRV 2017-035 (Änderung Gebühren)
 
 12.01.2017
 
@@ -4003,8 +4064,6 @@ Landratsgeschäft 2004/001
 01.07.2004
 
 Landratsgeschäft 2003/182
-
-22.02.2001
 
 34.208
 
