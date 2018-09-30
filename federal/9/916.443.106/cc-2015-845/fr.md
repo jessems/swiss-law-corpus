@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180825-fr-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 25 août 2018)
+du 18 novembre 2015 (Etat le 1er octobre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -236,19 +236,28 @@ d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1
 
 4.
 
-Décision
-92/260/CEE
-
-Décision 92/260/CEE de la Commission du 10 avril 1992 relative
-aux conditions sanitaires et à la certification sanitaire requises pour
-l’admission temporaire de chevaux enregistrés, JO L 130 du
-15.5.1992, p. 67; modifiée en dernier lieu par la décision d’exécution
-(UE) 2018/1143, JO L 207 du 16.8.2018, p. 58.
+…
 
 5.
 
 Directive
 92/65/CEE
+
+5
+
+Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
+du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016 (RO
+2016 1661), du 11 oct. 2016 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct.
+2016 (RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017 (RO 2017 471),
+du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO
+2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017 (RO 2017 4039), du 28
+nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018
+1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO
+2018 1863), du 25 juil. 2018 (RO 2018 2793), du 2 août 2018 (RO 2018 2841), du 23
+août 2018 (RO 2018 3043) et du 27 sept. 2018, en vigueur depuis le 1er oct. 2018 (RO
+2018 3261).
+
+4
 
 Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant les
 conditions de police sanitaire régissant les échanges et les importations dans la Communauté d’animaux, de spermes, d’ovules et
@@ -257,22 +266,6 @@ sanitaire, aux réglementations communautaires spécifiques visées à
 l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 14.9.1992, p. 54; modifiée en dernier lieu par le règlement d’exécution
 (UE) 2017/2174, JO L 306 du 22.11.2017, p. 28.
-
-5
-
-Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
-du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016 (RO
-2016 1661), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441), du 3 nov.
-2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017 (RO 2017 107),
-du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO
-2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16
-août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017
-6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018
-(RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793) et du
-2 août 2018 (RO 2018 2841) et du 23 août 2018, en vigueur depuis le 25 août 2018 (RO
-2018 3043).
-
-4
 
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
@@ -285,9 +278,6 @@ Titre et date de publication du texte législatif et de l’acte modificateur
 
 6.
 
-Directive
-92/118/CEE
-
 Directive 92/118/CEE du Conseil du 17 décembre 1992 définissant les
 conditions de police sanitaire ainsi que les conditions sanitaires
 régissant les échanges et les importations dans la Communauté de
@@ -298,39 +288,10 @@ pathogènes, de la directive 90/425/CEE, JO L 62 du 15.3.1993, p. 49;
 modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 2.6.2004, p. 12
 
-7.
+Directive
+92/118/CEE
 
-Décision
-93/195/CEE
-
-Décision 93/195/CEE de la Commission du 2 février 1993 relative aux
-conditions sanitaires et à la certification sanitaire requises pour la
-réadmission de chevaux enregistrés en vue des courses, de la compétition et de manifestations culturelles après exportation temporaire,
-JO L 86 du 6.4.1993, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2018/518, JO L 84 du 28.3.2018, p. 27.
-
-8.
-
-Décision
-93/196/CEE
-
-Décision 93/196/CEE de la Commission du 5 février 1993 relative aux
-conditions sanitaires et à la certification sanitaire requises pour les
-importations d’équidés de boucherie, JO L 86 du 6.4.1993, p. 7;
-modifiée en dernier lieu par la décision d’exécution (UE) 2015/1009,
-JO L 161 du 26.6.2015, p. 22
-
-9.
-
-Décision
-93/197/CEE
-
-Décision 93/197/CEE de la Commission du 5 février 1993 relative
-aux conditions sanitaires et à la certification sanitaire requises pour
-les importations d’équidés enregistrés ainsi que d’équidés d’élevage et
-de rente, JO L 86 du 6.4.1993, p. 16; modifiée en dernier lieu par la
-décision d’exécution (UE) 2018/1143, JO L 207 du 16.8.2018, p. 58.
-
+7.–9. …
 10. Directive 96/22/CE Directive 96/22/CE du Conseil, du 29 avril 1996, concernant
 l’interdiction d’utilisation de certaines substances à effet hormonal ou
 thyréostatique et des substances β-agonistes dans les spéculations
@@ -361,16 +322,6 @@ du 22 mai 2001 fixant des règles pour la prévention, le contrôle et
 l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
 règlement (UE) 2018/969, JO L 174 du 10.7.2018, p. 12.
 
-5
-
-916.443.106
-
-Production agricole
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
-
 14. Règlement (CE)
 no 178/2002
 
@@ -388,6 +339,16 @@ Décision 2002/805/CE de la Commission du 15 octobre 2002 relative
 à certaines mesures de protection à l’égard de certains produits
 d’origine animale destinés à l’alimentation animale et importés
 d’Ukraine, version du JO L 278 du 16.10.2002, p. 24
+
+5
+
+916.443.106
+
+Production agricole
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
 
 16. Directive
 2002/99/CE
@@ -442,27 +403,7 @@ des importations de certains animaux ainsi que de leur sperme, leurs
 embryons et leurs ovules, provenant d’Albanie, de l’ancienne République yougoslave de Macédoine et de la Serbie-et-Monténégro,
 version du JO L 321 du 6.12.2003, p. 61
 
-6
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
-916.443.106
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
-
-24. Décision
-2004/211/CE
-
-Décision 2004/211/CE de la Commission du 6 janvier 2004 établissant
-la liste des pays tiers et des parties de territoires de ces pays en provenance desquels les États membres autorisent les importations
-d’équidés vivants et de sperme, d’ovules et d’embryons de l’espèce
-équine, et modifiant les décisions 93/195/CEE et 94/63/CE, JO L 73
-du 11.3.2004, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2018/518, JO L 84 du 28.3.2018, p. 27.
-
+24. …
 25. Règlement (CE)
 no 136/2004
 
@@ -480,6 +421,17 @@ Décision 2004/225/CE de la Commission du 2 mars 2004 relative à
 des mesures de protection à l’égard de certains animaux vivants et
 produits animaux originaires ou en provenance d’Albanie, version du
 JO L 68 du 6.3.2004, p. 34
+
+6
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+916.443.106
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
 
 27. Directive
 2004/68/CE
@@ -526,17 +478,6 @@ annexes et modifiant les directives 64/432/CEE et 93/119/CE et le
 règlement (CE) no 1255/97, JO L 3 du 5.1.2005, p. 1.
 
 31. …
-
-7
-
-916.443.106
-
-Production agricole
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
-
 32. Décision
 2005/290/CE
 
@@ -569,6 +510,16 @@ du Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu
 par le règlement d’exécution (UE) 2016/759, JO L 126 du 14.5.2016,
 p. 13.
+
+7
+
+916.443.106
+
+Production agricole
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
 
 35. Décision
 2006/168/CE
@@ -612,17 +563,6 @@ d’aquaculture, et relative à la prévention de certaines maladies chez
 les animaux aquatiques et aux mesures de lutte contre ces maladies
 JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45
 
-8
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
-916.443.106
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
-
 40. Décision
 2006/766/CE
 
@@ -664,6 +604,17 @@ Décision 2007/642/CE de la Commission du 4 octobre 2007 relative à
 des mesures d’urgence applicables aux produits de la pêche importés
 d’Albanie, version du JO L 260 du 5.10.2007, p. 21
 
+8
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+916.443.106
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
+
 45. Décision
 2007/777/CE
 
@@ -690,16 +641,6 @@ Décision 2008/698/CE de la Commission du 8 août 2008 concernant
 l’admission temporaire et les importations dans la Communauté de
 chevaux enregistrés en provenance d’Afrique du Sud, version du
 JO L 235 du 2.9.2008, p. 16
-
-9
-
-916.443.106
-
-Production agricole
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
 
 49. Règlement (CE)
 no 798/2008
@@ -746,6 +687,16 @@ Règlement no 1252/2008 de la Commission du 12 décembre 2008
 dérogeant au règlement (CE) no 1251/2008 et suspendant les importations dans la Communauté de lots de certains animaux d’aquaculture
 en provenance de Malaisie, version du JO L 337 du 16.12.2008, p. 76
 
+9
+
+916.443.106
+
+Production agricole
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
+
 54. Règlement (CE)
 no 119/2009
 
@@ -775,17 +726,6 @@ les importations d’équidés en provenance des pays tiers, JO L 192 du
 23.7.2010, p. 1; modifiée en dernier lieu par la décision d’exécution
 (UE) 2016/1840, JO L 280 du 18.10.2016, p. 33.
 
-10
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
-916.443.106
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
-
 57. Directive
 2009/158/CE
 
@@ -795,15 +735,7 @@ d’œufs à couver, JO L 343 du 22.12.2009, p. 74; modifiée en dernier
 lieu par la décision d’exécution 2011/879/UE, JO L 343 du
 23.12.2011, p. 105
 
-58. Décision
-2010/57/UE
-
-Décision 2010/57/UE de la Commission du 3 février 2010 établissant
-des garanties sanitaires pour le transit des équidés transportés à travers
-les territoires mentionnés à l’annexe I de la directive 97/78/CE du
-Conseil, version du JO L 32 du 4.2.2010, p. 9, corrigée dans le
-JO L 159 du 25.6.2010, p. 28
-
+58. …
 59. Règlement (CE)
 no 206/2010
 
@@ -834,16 +766,18 @@ des mesures d’urgence applicables aux lots de produits de l’aquaculture impo
 JO L 174 du 9.7.2010, p. 51; modifiée en dernier lieu par la décision
 d’exécution (UE) 2016/1774, JO L 271 du 6.10.2016, p. 7.
 
-62. Décision
-2010/471/UE
+62. …
 
-Décision 2010/471/UE de la Commission du 26 août 2010 relative
-aux importations de sperme, d’ovules et d’embryons d’équidés dans
-l’Union en ce qui concerne les listes des stations et des centres de
-collecte et de stockage de sperme et des équipes de collecte et de
-production d’embryons ainsi que les conditions de certification,
-JO L 228 du 31.8.2010, p. 52; modifiée en dernier lieu par la décision
-d’exécution (UE) 2015/261, JO L 52 du 24.2.2015, p. 1
+10
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+916.443.106
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
 
 63. Décision
 2010/472/UE
@@ -853,16 +787,6 @@ importations dans l’Union de sperme, d’ovules et d’embryons d’ovins
 et de caprins, JO L 228 du 31.8.2010, p. 74; modifiée en dernier lieu
 par la décision d’exécution (UE) 2016/2002, JO L 308 du 16.11.2016,
 p. 29.
-
-11
-
-916.443.106
-
-Production agricole
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
 
 64. Règlement (UE)
 no 142/2011
@@ -934,6 +858,16 @@ applicables aux déclarations attestant la conformité à certaines conditions p
 lieu par le règlement d’exécution (UE) no 1219/2014, JO L 329 du
 14.11.2014, p. 23
 
+11
+
+916.443.106
+
+Production agricole
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
+
 71. Règlement
 d’exécution (UE)
 no 743/2013
@@ -943,17 +877,6 @@ Règlement d’exécution (UE) no 743/2013 de la Commission du
 humaine, JO L 205 du 1.8.2013, p. 1; modifié en dernier lieu par
 le règlement d’exécution (UE) 2017/2369, JO L 337 du 19.12.2017,
 p. 26.
-
-12
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
-916.443.106
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
 
 72. Décision
 d’exécution
@@ -1027,6 +950,17 @@ abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
 modifié en dernier lieu par le règlement d’exécution (UE) 2017/731,
 JO L 108 du 26.4.2017, p. 7.
 
+12
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+916.443.106
+
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
+
 83. Règlement (UE)
 2017/185
 
@@ -1034,16 +968,6 @@ Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
 dispositions d'application transitoires pour certaines dispositions des
 règlements du Parlement européen et du Conseil (CE) no 853/2004 et
 (CE) no 854/2004, JO L 29 du 3.2.2017, p. 21.
-
-13
-
-916.443.106
-
-Production agricole
-
-Acte législatif de l’UE
-
-Titre et date de publication du texte législatif et de l’acte modificateur
 
 84. Décision
 d’exécution (UE)
@@ -1082,12 +1006,20 @@ Règlement d’exécution (UE) 2018/700 de la Commission du 8 mai
 sont autorisées, pour ce qui concerne certains établissements situés
 au Brésil, version du JO L 118 du 14.5.2018, p. 1.
 
-14
+88. Règlement
+d’exécution (UE)
+2018/659
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+Règlement d’exécution (UE) 2018/659 de la Commission du
+12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
+vivants et de sperme, d’ovules et d’embryons d’équidés, version du
+JO L 110 du 30.4.2018, p. 1.
+
+13
 
 916.443.106
+
+Production agricole
 
 Annexe 26
 (art. 2, al. 2)
@@ -1113,6 +1045,8 @@ Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, 
 
 8
 
+14
+
 Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016 (RO 2016 2557) et du
 13 oct. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3441).
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
@@ -1127,11 +1061,10 @@ intracommunautaires et fixant les critères relatifs aux renseignements à fourn
 maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision d’exécution
 (UE) no 2016/1782, JO L 272 du 7.10.2016, p. 90.
 
-15
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-Production agricole
 
 Annexe 39
 (art. 3)
@@ -1145,8 +1078,6 @@ OITE-PT sont des produits qui doivent être munis d’un des documents d’accom
 
 9
 10
-
-16
 
 1.
 
@@ -1192,13 +1123,17 @@ qui concerne certains échantillons et articles exemptés des contrôles vétér
 aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
 lieu par le règlement (UE) no 2017/786, JO L 119 du 9.5.2017, p. 1.
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+15
 
 916.443.106
 
+Production agricole
+
 ter par celle-ci, conformément à l’annexe XV, chap. 14, let. B, du règlement
 (UE) no 142/2011.
+
+16
+
 7.
 
 Modèle de déclaration pour l’importateur d’os et de produits à base d’os (à
@@ -1215,11 +1150,10 @@ de la farine de corne) ainsi que les onglons et produits à base d’onglons (à
 l’exclusion de la farine d’onglon) devant servir à la production d’engrais organiques ou d’amendements et destinés à être expédiés vers l’UE ou à transiter par celle-ci, conformément à l’annexe XV, chap. 18, du règlement (UE)
 no 142/2011.
 
-17
-
 916.443.106
 
-Production agricole
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 Annexe 411
 (art. 5)
@@ -1314,8 +1248,6 @@ Tous
 
 11
 
-18
-
 Extraits de malt et préparations alimentaires
 de farines, gruaux, semoules, amidons, fécules
 ou extraits de malt
@@ -1333,10 +1265,11 @@ ou des produits laitiers
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 9 mai 2017, en vigueur depuis le
 1er juin 2017 (RO 2017 3215).
 
+17
+
 916.443.106
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+Production agricole
 
 Position tarifaire
 
@@ -1393,6 +1326,9 @@ ex-2005
 Champ d’application
 
 II. Peuvent être importés en Suisse ou peuvent transiter par celle-ci sans restrictions:
+
+18
+
 a.
 
 les extraits et concentrés de viande;
@@ -1417,13 +1353,13 @@ d.
 
 autres denrées alimentaires composées, à condition qu’elles:
 
-19
-
 916.443.106
-–
-–
 
-Production agricole
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+–
+–
 
 ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
 comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
@@ -1459,8 +1395,6 @@ sous le ch. I, let. b, et sous-produits
 animaux destinés à l’alimentation
 des animaux de compagnie.
 
-20
-
 Iles Féroé, Groenland
 autres pays tiers
 
@@ -1487,10 +1421,11 @@ par personne;
 au maximum 10 kg
 par personne;
 
+19
+
 916.443.106
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+Production agricole
 
 Annexe 5
 (art. 7)
@@ -1509,11 +1444,12 @@ JO L 307 du 28.10.2014, p. 28.
 
 Annexe II
 
-21
+20
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-Production agricole
 
 Annexe 6
 (art. 8)
@@ -1568,12 +1504,11 @@ dûment signées et cachetées par la personne chargée de la certification.
 Le certificat doit être délivré avant que le lot auquel il se réfère ne quitte le
 service de contrôle de l’autorité compétente du pays expéditeur.
 
-22
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+21
 
 916.443.106
+
+Production agricole
 
 Annexe 7
 (art. 9)
@@ -1602,11 +1537,12 @@ abreuver, soigner et, le cas échéant, abattre ou tuer les animaux;
 e. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES; et
 f. d’appareils et d’équipements de nettoyage et de désinfection.
 
-23
+22
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-Production agricole
 
 Annexe 8
 (art. 10)
@@ -1655,18 +1591,15 @@ fournir un niveau d’hygiène adéquat et à éviter toute contamination crois�
 
 Les locaux où les produits sont déchargés, examinés ou entreposés doivent
 être suffisamment vastes et comporter les éléments suivants:
+23
 
-24
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
+916.443.106
 a.
 b.
 c.
 d.
 
-916.443.106
+Production agricole
 
 des surfaces murales à finition lisse et lavable qui, tout comme les sols,
 sont faciles à nettoyer et à désinfecter, et un système d’écoulement des
@@ -1714,11 +1647,14 @@ d’autres examens;
 f. de locaux et d’équipements appropriés pour le prélèvement et le traitement des échantillons et pour les contrôles de routine;
 g. des services d’un laboratoire qui soit en mesure d’analyser les échantillons prélevés au poste d’inspection;
 h. de locaux et d’installations frigorifiques permettant le stockage des
-échantillons prélevés sur les lots pour analyse et des produits dont la li25
+échantillons prélevés sur les lots pour analyse et des produits dont la li-
+
+24
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-Production agricole
 
 bération n’a pas été autorisée par le vétérinaire de frontière responsable
 du poste d’inspection frontalier;
@@ -1737,6 +1673,12 @@ que de conteneurs adaptés au transport de ces échantillons.
 
 12
 
+RS 916.441.22
+
+25
+
+916.443.106
+
 26
 
-RS 916.441.22
+Production agricole
