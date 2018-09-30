@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/125151/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/125159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.06.2018)
+vom 22.02.1995 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,9 +1243,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.08.2001
 01.01.2001
+01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1557,8 +1557,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-aufgehoben
 Inhalt geändert
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2447,6 +2447,7 @@ Beschluss
 13.12.2017
 17.01.2018
 25.04.2018
+22.08.2018
 
 154.21
 Inkrafttreten
@@ -2465,8 +2466,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2490,6 +2491,7 @@ Inkrafttreten
 01.01.2018
 29.01.2018
 01.06.2018
+01.10.2018
 
 Element
 Anhang 02C
@@ -2532,8 +2534,10 @@ Anhang 05A
 Anhang 03
 Anhang 03
 Anhang 05B
+Anhang 07
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2616,6 +2620,7 @@ BAG-Fundstelle
 17-071
 18-010
 18-036
+18-059
 
 154.21
 
@@ -3885,7 +3890,7 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
+Anhang 07
 
 32
 Beschluss
@@ -3933,7 +3938,7 @@ Beschluss
 26.10.2016
 08.02.2017
 20.09.2017
-17.09.1997
+22.08.2018
 
 Inkrafttreten
 01.01.2005
@@ -3980,7 +3985,7 @@ Inkrafttreten
 01.01.2017
 01.04.2017
 01.02.2018
-01.01.1998
+01.10.2018
 
 Änderung
 Inhalt geändert
@@ -4074,10 +4079,11 @@ BAG-Fundstelle
 16-069
 17-006
 17-044
-97-75
+18-059
 
 33
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4121,6 +4127,7 @@ Anhang 10
 
 154.21
 Beschluss
+17.09.1997
 21.01.1998
 24.06.1998
 14.10.1998
@@ -4163,6 +4170,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.1998
 01.04.1998
 01.10.1998
 28.12.1998
@@ -4232,6 +4240,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4247,6 +4256,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+97-75
 98-7
 98-45
 98-74
@@ -8196,7 +8206,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Erziehungsdirektion
-(Stand 01.02.2018)
+(Stand 01.10.2018)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8230,9 +8240,6 @@ Taxpunkte
 3.7.1
 3.7.2
 3.7.3
-3.8
-3.8.1
-3.8.2
 
 Generalsekretariat
 Kirchlich-theologische Maturitätsprüfung
@@ -8265,9 +8272,6 @@ Aufnahmeverfahren Schule für Gestaltung Bern und Biel
 Vorbereitungskurse Gestalten
 Fachklassen Keramikdesign
 Fachklassen Grafik
-Bildungsgänge der höheren Berufsbildung
-Einschreibung
-Diplomprüfung
 
 200
 20
@@ -8290,39 +8294,63 @@ Diplomprüfung
 150
 150
 150
-150
-300
 
 2
 
 154.21-A7
-Taxpunkte
 
+1
+
+3.7a
+
+Aufnahmeverfahren Brückenangebote; Kosten für Sprachstandtest nach GER
+
+3.8
+3.8.1
+3.8.2
 3.9
+3.9.1
+3.9.2
+
+Bildungsgänge der höheren Berufsbildung
+Einschreibung
+Diplomprüfung
 Passerelle Berufsmaturität – universitäre Hochschule
-3.9.1 Einschreibung
-3.9.2 Abschlussprüfung
+Einschreibung
+Abschlussprüfung
 Einschreibung in Vorbereitungskurse auf Fachhochschulstudiengänge in den
-3.10 Bereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
-3.11 Berufs-, Studien- und Laufbahnberatung; Berufsinformationszentren, Mahnungen
-4.
+Bereichen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
+Berufs-, Studien- und Laufbahnberatung; Berufsinformationszentren, Mahnungen
 Aufgehoben.
-5.
 Amt für Kultur
 Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro
-5.1
 Aufnahme
 Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke
-5.2
 pro Std.
-5.3
 Mahnungen und Rückrufe ab 2. Mal
 Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligungen in den
-5.4
 Bereichen Archäologie oder Denkmalpflege
-Aufwändige Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilli5.5
-gungen in den Bereichen Archäologie oder Denkmalpflege (mehr als ½ Arbeitstag)
+Aufwändige Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligungen in den Bereichen Archäologie oder Denkmalpflege (mehr als ½ Arbeitstag)
 
+3.10
+3.11
+4.
+5.
+5.1
+5.2
+5.3
+5.4
+5.5
+
+1
+
+Gemeinsamer Europäischer Referenzrahmen für Sprachen
+
+Taxpunkte
+nach dem in
+Rechnung gestellten Aufwand
+150
+300
 150
 250
 150
