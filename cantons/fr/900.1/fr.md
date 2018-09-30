@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.1"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/5769/show_as_json"
+version: "2018-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/6324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la promotion économique
 
 (LPEc)
 
-du 03.10.1996 (version entrée en vigueur le 01.01.2008)
+du 03.10.1996 (version entrée en vigueur le 01.10.2018)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -52,9 +52,11 @@ Décrète:
 - c) l'acquisition et la mise en valeur de terrains et de bâtiments destinés aux activités économiques;
 - d) les initiatives, les programmes et les projets de politique d'innovation régionale;
 - e) l'action des acteurs régionaux;
-- f) l'action des organismes d'aide aux entreprises, de promotion à l'innovation, de transfert technologique et de valorisation du savoir.
+- f) l'action des organismes d'aide aux entreprises, de promotion de l'innovation, de transfert technologique et de valorisation du savoir.
 
-<sup>2</sup> La nature, la forme et l'importance des contributions financières sont précisées dans le règlement d'exécution.
+<sup>1<sup>bis</sup></sup> Les projets qui bénéficient de contributions au sens de l'alinéa 1 et qui réalisent des contributions significatives au développement durable de l'économie cantonale peuvent être mis au bénéfice de contributions financières exceptionnelles.
+
+<sup>2</sup> La nature, la forme et l'importance des contributions financières sont précisées dans le règlement.
 
 # 2 Mesures générales
 
@@ -64,19 +66,22 @@ Décrète:
 
 ###### Art. 4a Rôle du Conseil d'Etat
 
-<sup>1</sup> Le Conseil d'Etat définit la politique cantonale de promotion économique, notamment ses stratégies à court et à moyen termes.
+<sup>1</sup> Le Conseil d'Etat définit la politique cantonale de promotion économique.
 
-<sup>2</sup> La Direction chargée du développement économique[^1](ci-après: la Direction) est l'autorité d'application de la présente loi.
+<sup>2</sup> La Direction chargée de l'économie[^1] (ci-après: la Direction) est l'autorité d'application de la présente loi.
 
 ###### Art. 5 Rôle de la Promotion économique
 
-<sup>1</sup> La Promotion économique du canton de Fribourg (ci-après: la Promotion économique) a notamment pour tâches:
+<sup>1</sup> L'unité administrative chargée de la promotion économique[^2] (ci-après: la Promotion économique) a notamment pour tâches:
 
-- a) de promouvoir le canton comme site d'implantation;
-- b) de servir d'intermédiaire entre les milieux de l'économie et de l'administration;
-- c) de conduire, sur le plan opérationnel, la politique économique régionale et d'appliquer la législation en la matière.
+- a) de promouvoir le canton comme place économique;
+- b) de soutenir les entreprises établies dans le canton dans leurs efforts d'innovation, d'investissements et de transmission;
+- c) de soutenir l'implantation d'entreprises;
+- d) de soutenir la création d'entreprises;
+- e) de servir d'intermédiaire entre les acteurs jouant un rôle dans la poursuite de buts de promotion économique;
+- f) de conduire, sur le plan opérationnel, la politique économique régionale et d'appliquer la législation en la matière.
 
-<sup>2</sup> Elle est subordonnée à la Direction dont elle relève[^2] (ci-après: la Direction).
+<sup>2</sup> Elle est subordonnée à la Direction et peut mandater des organes externes pour la seconder dans l'exécution de ses tâches.
 
 ###### Art. 6 …
 
@@ -86,44 +91,59 @@ Décrète:
 
 ###### Art. 7 Octroi de contributions financières – Principe
 
-<sup>1</sup> L'Etat peut octroyer des contributions financières pour soutenir des projets favorisant la création de nouvelles places de travail ou le maintien à long terme de places de travail existantes, à condition que lesdits projets aient un caractère novateur.
+<sup>1</sup> L'Etat peut octroyer des contributions financières pour soutenir des projets favorisant la création de nouvelles places de travail ou le maintien de places de travail existantes, à condition que lesdits projets aient un caractère novateur ou un impact jugé important sur l'économie cantonale.
 
-<sup>2</sup> Le soutien financier peut être accordé aussi bien à des projets d'entreprises existantes que dans le cadre de la création et de l'implantation d'entreprises.
-
-###### Art. 8 Octroi de contributions financières – Montant
-
-<sup>1</sup> Le montant des contributions financières, octroyées pour une durée limitée, est fixé en fonction de l'importance du projet pour l'économie cantonale.
-
-###### Art. 9 Cautionnements
-
-<sup>1</sup> L'Etat peut garantir, à titre exceptionnel et de manière subsidiaire, sous forme de cautionnements, des crédits d'investissements jusqu'à concurrence d'un tiers du coût total du projet, à condition que:
-
-- a) le capital propre investi couvre une part importante du coût total du projet;
-- b) une banque soumise à la législation fédérale sur les banques et les caisses d'épargne accorde, aux conditions usuelles du marché, les crédits nécessaires au financement du projet, après l'avoir examiné selon les principes commerciaux habituels.
-
-<sup>2</sup> Les engagements sous forme de cautionnements peuvent être contractés en général pour cinq ans, exceptionnellement pour huit ans.
-
-###### Art. 10 Conditions de l'aide
-
-<sup>1</sup> Les contributions financières sont allouées pour le financement de projets crédibles d'entreprises dont l'activité, orientée vers un marché situé de manière prépondérante à l'extérieur du canton, est conforme aux objectifs de la politique cantonale et régionale de développement économique.
-
-## 3.2 Soutien à l'innovation
-
-###### Art. 11 Principe
-
-<sup>1</sup> L'Etat peut soutenir, par le versement de contributions financières, les efforts d'innovation et de diversification ainsi que les réformes de structures au sein des entreprises, à condition que ceux-là concourent, à moyen ou à long terme, au maintien ou à la création d'emplois.
-
-###### Art. 12 Définition
-
-<sup>1</sup> L'innovation comprend notamment les projets visant à:
+<sup>2</sup> Par projets à caractère novateur on entend notamment les projets visant à:
 
 - a) la modernisation des processus de production et de gestion existants;
 - b) l'amélioration et le développement de produits et de services;
-- c) l'industrialisation de nouveaux produits et de services.
+- c) l'industrialisation de nouveaux produits et de services;
+- d) le développement de nouveaux marchés.
 
-###### Art. 13 Conditions
+<sup>3</sup> Le soutien financier peut être accordé aussi bien à des projets d'entreprises existantes que dans le cadre de la création et de l'implantation d'entreprises.
 
-<sup>1</sup> En principe, les entreprises concernées prennent à leur charge au moins l'équivalent de l'aide de l'Etat.
+###### Art. 8 Octroi de contributions financières – Conditions de l'aide
+
+<sup>1</sup> Les contributions financières sont allouées pour le financement de projets d'entreprises dont l'activité est conforme aux objectifs de la politique cantonale et régionale de développement économique.
+
+<sup>2</sup> L'Etat veille à ce que ces contributions ne créent pas de distorsion de concurrence.
+
+<sup>3</sup> Le montant des contributions financières, octroyées pour une durée limitée, est fixé en fonction de l'importance du projet pour l'économie cantonale.
+
+###### Art. 9 Cautionnement supracantonal
+
+<sup>1</sup> L'Etat peut participer à des organisations régionales de cautionnement au sens de la loi fédérale sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises, afin de cautionner des crédits d'exploitation ou d'investissement en faveur des petites et moyennes entreprises.
+
+- a) …
+- b) …
+
+<sup>2</sup> …
+
+###### Art. 9a Cautionnement cantonal
+
+<sup>1</sup> L'Etat peut garantir de manière subsidiaire, sous forme de cautionnements, des crédits destinés à financer des projets liés à des investissements stratégiques ou à des transmissions d'entreprises, à la condition qu'une banque soumise à la législation fédérale sur les banques et les caisses d'épargne accorde, aux conditions usuelles du marché, les crédits nécessaires au financement du projet, après l'avoir examiné selon les principes commerciaux habituels. Le montant maximal du cautionnement est de la moitié du financement bancaire. Le Conseil d'Etat peut y déroger en cas de projets exceptionnels.
+
+<sup>2</sup> L'Etat peut mandater un organisme chargé de l'analyse et du suivi des projets.
+
+<sup>3</sup> Il peut fournir, au cas par cas, un cautionnement à un autre organisme de cautionnement.
+
+<sup>4</sup> Le règlement fixe les modalités, notamment concernant le taux de la prime de risque, la durée maximale des cautionnements, ainsi que le taux de couverture de ces derniers au bilan de l'Etat.
+
+###### Art. 10 …
+
+###### Art. 10a Prêts d'amorçage et capital-risque
+
+<sup>1</sup> Les prêts d'amorçage peuvent être octroyés par l'intermédiaire d'une structure externe à l'Etat.
+
+<sup>2</sup> Le soutien en capital-risque se fait par le biais de la prise de participations de l'Etat dans une société ad hoc.
+
+## 3.2 Soutien à l'innovation
+
+###### Art. 11 …
+
+###### Art. 12 …
+
+###### Art. 13 …
 
 ## 3.3 Terrains et bâtiments destinés aux activités économiques
 
@@ -147,6 +167,14 @@ Décrète:
 ## 3.4 …
 
 ###### Art. 16 …
+
+## 3.4a Aide au développement régional
+
+###### Art. 16a
+
+<sup>1</sup> L'Etat peut participer par le biais de prêts au préfinancement des études de planification régionale en lien avec les stratégies économiques et territoriales de ces dernières.
+
+<sup>2</sup> Le règlement fixe les conditions et modalités des prêts, notamment en matière de taux, de garantie ainsi que de durée maximale.
 
 # 4 Politique d'innovation régionale
 
@@ -195,23 +223,35 @@ Décrète:
 
 <sup>2</sup> La Promotion économique instruit les demandes et les transmet avec son préavis à l'organe de décision.
 
-###### Art. 21 Décisions du Conseil d'Etat
+###### Art. 21 Organes de décision – Conseil d'Etat
 
 <sup>1</sup> Lorsque le montant total, cautionnements y compris, des aides financières sollicitées en vertu de la présente loi est supérieur à 300'000 francs, la requête fait l'objet d'une décision prise par le Conseil d'Etat.
 
 <sup>2</sup> Celui-ci peut aussi être saisi directement de demandes inférieures au montant précité, lorsque les circonstances l'exigent.
 
-###### Art. 22 Décisions de la Commission des mesures d'aide en matière de promotion économique
+###### Art. 22 Organes de décision – Commission des mesures d'aide en matière de promotion économique
 
-<sup>1</sup> Dans tous les autres cas, la requête fait l'objet d'une décision prise par une Commission des mesures d'aide en matière de promotion économique (ci-après: la Commission).
+<sup>1</sup> Lorsque le montant des aides financières sollicitées en vertu de la présente loi se situe entre 30'000 et 300'000 francs, la requête fait l'objet d'une décision prise par une Commission des mesures d'aide en matière de promotion économique (ci-après: la Commission).
 
-###### Art. 23 Composition et fonctionnement
+<sup>2</sup> La Commission est présidée par le conseiller d'Etat-Directeur; elle est composée au maximum de dix autres membres nommés par le Conseil d'Etat et représentant équitablement les milieux économiques et sociaux, les collectivités et les régions.
 
-<sup>1</sup> La Commission est présidée par le conseiller d'Etat-Directeur; elle est composée au maximum de dix autres membres nommés par le Conseil d'Etat et représentant équitablement les milieux économiques et sociaux, les collectivités et les régions.
+<sup>3</sup> Elle est rattachée administrativement à la Direction.
 
-<sup>2</sup> Elle est rattachée administrativement à la Direction.
+###### Art. 22a Organes de décision – Direction
 
-<sup>3</sup> …
+<sup>1</sup> Lorsque le montant des aides financières sollicitées en vertu de la présente loi est inférieur à 30'000 francs, la requête fait l'objet d'une décision prise par la Direction.
+
+###### Art. 22b Organes de décision – Structure chargée de l'octroi de prêts d'amorçage
+
+<sup>1</sup> Les prêts d'amorçage sont octroyés, le cas échéant, par la structure prévue à l'article 10a al. 1, selon les limites fixées par le règlement.
+
+###### Art. 22c Organes de décision – Structure chargée de la gestion du capital-risque
+
+<sup>1</sup> Le soutien en capital-risque est géré, le cas échéant, par la structure prévue à l'article 10a al. 2.
+
+<sup>2</sup> Les modalités de participation de l'Etat au capital de cette structure sont fixées par le règlement.
+
+###### Art. 23 …
 
 ###### Art. 23a Suivi des projets de politique d'innovation régionale
 
@@ -221,29 +261,49 @@ Décrète:
 
 ###### Art. 24 Recours
 
-<sup>1</sup> Les décisions de la Commission peuvent faire l'objet d'un recours préalable au Conseil d'Etat, dans les trente jours dès leur communication.
+<sup>1</sup> Les voies de recours ordinaires s'appliquent contre les décisions rendues par le Conseil d'Etat et la Direction.
+
+<sup>2</sup> Les décisions de la Commission peuvent faire l'objet d'un recours préalable au Conseil d'Etat, dans les trente jours dès leur communication.
 
 # 6 Financement
 
 ###### Art. 25 Financement des contributions aux entreprises
 
-<sup>1</sup> Les contributions financières sont portées au budget de la Promotion économique.
+<sup>1</sup> Les contributions financières, à l'exception de celles qui sont prévues à l'article 10a al. 2, sont portées au budget de la Promotion économique.
 
 <sup>2</sup> Leur total est fixé par voie de décret pour une période maximale de cinq ans. Le Conseil d'Etat présente annuellement un rapport sur la situation des contributions financières promises et versées.
 
-###### Art. 25a Fonds cantonal
+###### Art. 25a Fonds cantonal de politique régionale
 
-<sup>1</sup> Il est institué un Fonds cantonal (ci-après: le Fonds) servant au financement d'initiatives, de programmes et de projets, conformément aux dispositions de la législation fédérale, ainsi qu'au financement des contributions prévues à l'article 15.
+<sup>1</sup> Il est institué un Fonds cantonal de politique régionale (ci-après: le Fonds) servant au financement d'initiatives, de programmes et de projets, conformément aux dispositions de la législation fédérale, ainsi qu'au financement des contributions prévues à l'article 15.
 
 <sup>2</sup> Le Fonds est alimenté par des contributions financières portées au budget de la Promotion économique.
 
 <sup>3</sup> Leur total est fixé par voie de décret sur la base du programme pluriannuel selon l'article 19 et pour une période maximale de cinq ans. Le Conseil d'Etat présente annuellement un rapport sur la situation des contributions financières promises et versées.
 
-<sup>4</sup> Les modalités de fonctionnement du Fonds sont précisées dans le règlement d'exécution.
+<sup>4</sup> Les modalités de fonctionnement du Fonds sont précisées dans le règlement.
 
 ###### Art. 25b Financement pour l'acquisition d'immeubles
 
 <sup>1</sup> Les montants destinés à l'acquisition de terrains et de bâtiments, selon l'article 15 al. 3, sont portés au budget de la Direction chargée de l'aménagement du territoire[^4].
+
+###### Art. 25c Financement du soutien à la création et au développement de nouvelles entreprises
+
+<sup>1</sup> Toute dotation en capital aux structures de l'article 10a fait l'objet d'une décision de l'autorité compétente.
+
+<sup>2</sup> Les modalités de dotation sont précisées dans le règlement.
+
+###### Art. 25d Financement des cautionnements – Structure supracantonale
+
+<sup>1</sup> Les participations du canton au financement des organisations régionales prévues à l'article 9 sont portées au bilan de l'Etat.
+
+<sup>2</sup> Le règlement fixe les compétences décisionnelles relatives à l'allocation de ces moyens financiers.
+
+###### Art. 25e Financement des cautionnements – Structure cantonale
+
+<sup>1</sup> Les engagements de cautionnement par le biais de l'organisation cantonale sont couverts par une provision au bilan de l'Etat, dont le taux de couverture est fixé par le règlement.
+
+<sup>2</sup> Le montant de la provision est adapté périodiquement aux volumes d'engagements de cautionnement cantonal.
 
 # 7 Obligation de renseigner et sanctions
 
@@ -273,6 +333,8 @@ Décrète:
 
 <sup>1</sup> Les aides octroyées sur la base de la législation sur l'aide aux investissements dans les régions de montagne avant l'entrée en vigueur de la modification du 14 décembre 2007 de la présente loi restent soumises aux conditions prévues dans cette législation.
 
+<sup>2</sup> Les règles de la modification du 24 mai 2018 s'appliquent aux demandes d'aides pendantes à l'entrée en vigueur de cette modification.
+
 ###### Art. 30 …
 
 ###### Art. 31 Abrogation
@@ -281,7 +343,7 @@ Décrète:
 
 ###### Art. 32 Règlement d'exécution
 
-<sup>1</sup> Le Conseil d'Etat édicte le règlement d'exécution.
+<sup>1</sup> Le Conseil d'Etat édicte le règlement.
 
 ###### Art. 33 Exécution et entrée en vigueur
 
@@ -328,6 +390,64 @@ BL/AGS 1996 f 460 / d 465
 | 14.12.2007 | Art. 25b | introduit | 01.01.2008 | 2007_139 |
 | 14.12.2007 | Art. 29 | modifié | 01.01.2008 | 2007_139 |
 | 14.12.2007 | Art. 30 | abrogé | 01.01.2008 | 2007_139 |
+| 24.05.2018 | Art. 3 al. 1, f) | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 3 al. 1<sup>bis</sup> | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 3 al. 2 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 4a al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 4a al. 2 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1, a) | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1, b) | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1, c) | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1, d) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1, e) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 1, f) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 al. 2 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 2 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 2, a) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 2, b) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 2, c) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 2, d) | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 al. 3 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 | titre modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 al. 2 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 al. 3 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 | titre modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 al. 1, a) | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 al. 1, b) | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 al. 2 | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9a | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 10 | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 10a | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 11 | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 12 | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 13 | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Section 3.4a | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 16a | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 21 | titre modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 | titre modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 al. 2 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 al. 3 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22a | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22b | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22c | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 23 | abrogé | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 23a al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 24 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 24 al. 2 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25 al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25a | titre modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25a al. 1 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25a al. 4 | modifié | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25c | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25d | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25e | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 29 al. 2 | introduit | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 32 al. 1 | modifié | 01.10.2018 | 2018_032 |
 
 # Tableau des modifications – Par article
 
@@ -337,16 +457,53 @@ BL/AGS 1996 f 460 / d 465
 | Art. 1 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 2 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 3 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 3 al. 1, f) | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 3 al. 1<sup>bis</sup> | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 3 al. 2 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 4a | introduit | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 4a al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 4a al. 2 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 5 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 1, a) | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 1, b) | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 1, c) | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 1, d) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 1, e) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 1, f) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 al. 2 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 6 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 7 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 al. 2 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 al. 2, a) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 al. 2, b) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 al. 2, c) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 al. 2, d) | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 al. 3 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 | titre modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 al. 2 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 al. 3 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 9 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 9 | titre modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 al. 1, a) | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 al. 1, b) | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 al. 2 | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9a | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 10 | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 10a | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 11 | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 12 | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 13 | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Section 3.3 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 14 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 15 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Section 3.4 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 16 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Section 3.4a | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 16a | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Section 4 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 17 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 18 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
@@ -356,19 +513,40 @@ BL/AGS 1996 f 460 / d 465
 | Art. 19c | introduit | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 20 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 21 | titre modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 | titre modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 al. 2 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 al. 3 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22a | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22b | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22c | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 23 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 23 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 23 | abrogé | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 23a | introduit | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 23a al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 24 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
+| Art. 24 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 24 al. 2 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 25 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25a | introduit | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25a | titre modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25a al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25a al. 4 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25b | introduit | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25c | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25d | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25e | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 29 | modifié | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 29 al. 2 | introduit | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 30 | abrogé | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 32 al. 1 | modifié | 24.05.2018 | 01.10.2018 | 2018_032 |
 
 [^1]: Actuellement: Direction de l'économie et de l'emploi.
-[^2]: Actuellement: Direction de l'économie et de l'emploi.
+[^2]: Actuellement: Promotion économique du canton de Fribourg.
 [^3]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
 [^4]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
 [^5]: Date d'entrée en vigueur: 1<sup>er</sup> février 1997 (ACE 04.02.1997).
