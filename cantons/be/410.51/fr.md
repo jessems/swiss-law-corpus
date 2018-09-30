@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.51"
 title: "Gesetz über die jüdischen Gemeinden"
 lang: "fr"
-version: "1997-09-01"
-source: "https://www.lexfind.ch/tolv/118700/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/118703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21528"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 concernant les communautés israélites
-du 28.01.1997 (état au 01.09.1997)
+du 28.01.1997 (état au 01.10.2018)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 126, 1er alinéa de la Constitution cantonale (ConstC)1),
@@ -23,8 +23,7 @@ arrête:
 Art. 1
 But
 1
-La présente loi règle les effets de la reconnaissance des communautés
-israélites en tant que collectivités de droit public (art. 126 ConstC).
+La présente loi règle les effets de la reconnaissance des communautés israélites en tant que collectivités de droit public (art. 126 ConstC).
 Art. 2
 Communautés israélites
 1
@@ -36,17 +35,14 @@ Les communautés israélites sont regroupées dans la Communauté d'intérêt
 des communautés israélites du canton de Berne.
 3
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques peut reconnaître d'autres communautés lorsque leur
-confession respecte les principes de la Communauté d'intérêt.
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut reconnaître d'autres communautés lorsque leur confession respecte les principes de la Communauté d'intérêt.
 Art. 3
 Statuts
 1
 Les communautés israélites se dotent de statuts.
 2
 
-Ces statuts respectent les principes démocratiques de même que les
-dispositions de la Constitution cantonale et du droit public impératif.
+Ces statuts respectent les principes démocratiques de même que les dispositions de la Constitution cantonale et du droit public impératif.
 3
 
 a
@@ -80,15 +76,12 @@ h
 la protection juridique contre les décisions rendues par les organes des
 communautés.
 4
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques peut retirer les droits prévus par les articles 6, 7 et 11 aux
-communautés qui ne satisfont plus aux exigences énoncées ci-dessus.
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut retirer les droits prévus par les articles 6, 7 et 11 aux communautés
+qui ne satisfont plus aux exigences énoncées ci-dessus.
 Art. 4
 Approbation
 1
-Les statuts des communautés israélites et leurs modifications requièrent
-l'approbation du service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques.
+Les statuts des communautés israélites et leurs modifications requièrent l'approbation du service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
 2
 
 L'approbation est accordée lorsque les statuts sont conformes au droit fédéral
@@ -107,59 +100,102 @@ par les statuts de celle-ci.
 La sortie de la communauté est possible en tout temps par une déclaration
 écrite.
 Art. 6
-Communications
+Accès aux données *
 1
-Les communes municipales et les communes mixtes annoncent l'arrivée de
-personnes de confession israélite à la communauté israélite concernée.
+Les communautés israélites ont accès, selon une procédure d’appel ou d’annonce, aux données des registres du contrôle des habitants des communes de
+domicile dont elles ont besoin pour enregistrer leurs membres, tenir le registre
+des votants ou accomplir leurs tâches. *
+1a
+
+L’accès aux données au sens de l'alinéa 1 porte aussi, dans la mesure où il
+est nécessaire, sur des données particulièrement dignes de protection. *
 2
 
-La communauté israélite concernée verse aux communes un émolument fixé
-par le Conseil-exécutif.
+…*
+
 Art. 7
 Enseignement religieux
 1
-Les communautés israélites peuvent utiliser des locaux scolaires pour
-l'enseignement religieux, conformément à la législation sur l'école obligatoire.
-Art. 8
-Accompagnement spirituel dans les établissements publics
-1
-Les membres des autorités religieuses israélites sont admis dans les
-établissements pénitentiaires, les maisons d'arrêt, les cliniques psychiatriques
-et les hôpitaux, de même que dans les autres établissements du canton, des
-communes municipales et des communes mixtes pour la cure d'âmes et les
-services religieux.
+Les communautés israélites peuvent utiliser des locaux scolaires pour l'enseignement religieux, conformément à la législation sur l'école obligatoire.
+2
+
+Les directions d’école leur communiquent gratuitement les listes de classe et
+les autres données nécessaires à l’organisation de l’enseignement religieux. *
+3
+
+L’accès aux données au sens de l'alinéa 2 porte aussi, dans la mesure où il
+est nécessaire, sur des données particulièrement dignes de protection. *
 
 3
 
 410.51
 
+Art. 8
+Accompagnement spirituel dans les institutions *
+1
+Les ministres du culte israélites sont admis, sur le territoire cantonal, dans les
+institutions d'exécution judiciaire, de même que dans les institutions soumises
+à la loi du 2 décembre 1984 sur la santé publique (LSP) 1), à la loi du 13 juin
+2013 sur les soins hospitaliers (LSH)2) ou à la loi du 11 juin 2001 sur l’aide sociale (LASoc)3) pour l’accompagnement spirituel et les services religieux. *
+2
+
+Ces institutions leur communiquent, au cas par cas et sur demande, les nom
+et adresse des personnes de confession israélite qu'elles accueillent et dont ils
+ont besoin pour l’accompagnement spirituel. *
+3
+
+Une personne concernée peut s’opposer à la communication de ses données
+sans fournir de motivation. *
 Art. 9
 Rémunération des rabbins
 1
-Le Conseil-exécutif peut prévoir par voie d'ordonnance la rémunération
-partielle ou totale des rabbins par le canton.
+Le canton finance au plus le traitement d'un poste de rabbin à temps complet. *
+2
+
+Le Conseil-exécutif règle les détails par voie d'ordonnance. *
+
 Art. 10
 Cimetière
 1
-Les communautés israélites peuvent inhumer leurs morts dans leur propre
-cimetière.
+Les communautés israélites peuvent inhumer leurs morts dans leur propre cimetière.
 Art. 11
-Responsabilité et protection des données
+Responsabilité, voies de droit et protection des données *
 1
 La responsabilité des communautés israélites est régie par les prescriptions
 du droit privé qui sont appliquées au titre de droit public cantonal.
+1a
+
+L’organe compétent de la communauté israélite concernée statue par voie de
+décision sur les prétentions contestées qui sont dirigées contre cette communauté et qui concernent des dommages-intérêts ou une indemnité à titre de réparation morale. *
 2
 
-Le préfet ou la préfète du siège de la communauté israélite connaît des
-actions qui portent sur des prétentions découlant du droit public.
+Le préfet ou la préfète du siège de la communauté israélite connaît des recours contre les décisions au sens de l’alinéa 1a ou les décisions de l’organe
+compétent de la communauté israélite qui sont fondées sur le droit public. *
+
+1)
+2)
+3)
+
+RSB 811.01
+RSB 812.11
+RSB 860.1
+
+410.51
+
+4
+
+2a
+
+Au surplus, la procédure et les voies de droit sont régies par les dispositions
+de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
+(LPJA)4). *
 3
 
-La protection des données est régie par les prescriptions applicables aux
-collectivités de droit communal.
+La protection des données est régie par les prescriptions applicables aux collectivités de droit communal.
 Art. 12
 Modification d'un acte législatif
 1
-La loi du 29 octobre 1944 sur les impôts directs de l'Etat et des communes 1)
+La loi du 29 octobre 1944 sur les impôts directs de l'Etat et des communes 2)
 est modifiée comme suit:
 Art. 13
 Entrée en vigueur
@@ -168,17 +204,9 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
 Berne, le 28 janvier 1997
 
-1)
-
 Au nom du Grand Conseil,
 le président: Kaufmann
 le chancelier: Nuspliger
-
-Abrogée par L du 21. 5. 2000 sur les impôts; RSB 661.11
-
-410.51
-
-4
 
 Entrée en vigueur:
 1.La loi entre en vigueur le 1er septembre 1997.
@@ -189,6 +217,12 @@ physiques;
 b à la période de taxation sur laquelle tombe le 1er janvier 1999 s'agissant de la
 taxation des personnes morales.
 
+4)
+2)
+
+RSB 155.21
+Abrogée par L du 21. 5. 2000 sur les impôts; RSB 661.11
+
 5
 
 410.51
@@ -196,10 +230,41 @@ taxation des personnes morales.
 Tableau des modifications par date de décision
 Décision
 28.01.1997
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.1997
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Elément
 
@@ -208,10 +273,58 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 1a
+Art. 6 al. 2
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 11
+Art. 11 al. 1a
+Art. 11 al. 2
+Art. 11 al. 2a
 
 première version
+titre modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+introduit
+modifié
+introduit
 
 97-67
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
 
 410.51
 
@@ -223,17 +336,96 @@ Elément
 Décision
 
 Texte législatif
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 1a
+Art. 6 al. 2
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 11
+Art. 11 al. 1a
+Art. 11 al. 2
+Art. 11 al. 2a
 
 28.01.1997
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.1997
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Modification
 
 Référence ROB
 
 première version
+titre modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+introduit
+modifié
+introduit
 
 97-67
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
