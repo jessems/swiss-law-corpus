@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/1964/show_as_json"
+version: "2018-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/2278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Raumplanungs- und Baugesetz
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.01.2018)
+Vom 08.01.1998 (Stand 01.10.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1420,7 +1420,7 @@ benötigt werden.
 
 ###### § 135 Gebühren
 
-<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr bis CHF 100'000 erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr erhoben. Der Regierungsrat erlässt eine Gebührenordnung. \*
 
 <sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 
@@ -1549,8 +1549,8 @@ GS 33.0289
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3682)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/3683)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3690)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/3691)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1611,6 +1611,8 @@ GS 33.0289
 | 12.01.2017 | 01.01.2018 | § 101 Abs. 2<sup>bis</sup> | eingefügt | GS 2017.043 |
 | 12.01.2017 | 01.01.2018 | § 103 Abs. 1, Bst. b. | aufgehoben | GS 2017.043 |
 | 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.043 |
+| 30.11.2017 | 01.10.2018 | § 135 Abs. 1 | geändert | GS 2018.051 |
+| 30.11.2017 | 01.10.2018 | Anhang 1 | Inhalt geändert | GS 2018.051 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1660,6 +1662,7 @@ GS 33.0289
 | § 134 Abs. 1 | 22.02.2001 | 01.04.2002 | eingefügt | GS 34.208 |
 | § 134 Abs. 5 | 24.01.2008 | 01.05.2008 | geändert | GS 36.579 |
 | § 134 Abs. 6 | 24.01.2008 | 01.05.2008 | eingefügt | GS 36.579 |
+| § 135 Abs. 1 | 30.11.2017 | 01.10.2018 | geändert | GS 2018.051 |
 | § 136 Abs. 1 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1089 |
 | § 136 Abs. 2 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1089 |
 | § 137 Abs. 3 | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
@@ -1670,6 +1673,7 @@ GS 33.0289
 | Anhang 1 | 04.06.2015 | 01.09.2015 | Inhalt geändert | GS 2015.050 |
 | Anhang 1 | 12.01.2017 | 01.01.2018 | Inhalt geändert | GS 2017.042 |
 | Anhang 1 | 12.01.2017 | 01.01.2018 | Inhalt geändert | GS 2017.043 |
+| Anhang 1 | 30.11.2017 | 01.10.2018 | Inhalt geändert | GS 2018.051 |
 | Anhang 2 | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
 
 [^1]: GS 29.276, SGS 100
