@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/1774/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/1776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug von Strafen und Massnahmen
 (Strafvollzugsverordnung, SMV)
-Vom 9. Juli 2003 (Stand 1. Januar 2018)
+Vom 9. Juli 2003 (Stand 1. Oktober 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der
@@ -240,7 +240,6 @@ oder die Vollzugsbehörde auch eine Sicherheitsleistung der einzuweisenden Perso
 anordnen. Die Art. 237 ff. der Schweizerischen Strafprozessordnung gelten sinngemäss. *
 § 19
 3. Vorladung
-1
 Befindet sich die einzuweisende Person noch nicht in Haft und besteht keine
 Fluchtgefahr, kündigt die Vollzugsbehörde bei Freiheitsstrafen, sofern es sich nicht
 um Ersatzfreiheitsstrafen handelt, und bei stationären Massnahmen in der Regel den
@@ -252,6 +251,8 @@ Die einzuweisende Person wird durch die Vollzugsbehörde aufgefordert, sich zur
 bestimmten Zeit am vorgegebenen Einrückungsort einzufinden. Leistet sie dem
 Aufgebot nicht Folge, kann die Vollzugsbehörde sie verhaften und zum Vollzug
 vorführen lassen.
+1
+
 5
 
 253.111
@@ -345,6 +346,7 @@ eine geeignete Beschäftigung in einer zugelassenen Einrichtung zur Verfügung s
 
 § 26
 4. Einsatzzeit *
+1
 Beim Vollzug der gemeinnützigen Arbeit werden Arbeitsweg und Essenspausen
 nicht angerechnet. *
 2
@@ -353,8 +355,6 @@ leisten. *
 3
 Der tägliche oder wöchentliche Ruhebedarf der verurteilten Person darf durch den
 Vollzug der gemeinnützigen Arbeit nicht gänzlich beseitigt werden.
-1
-
 § 27 * 5. Gesuch und Entscheid *
 1
 Das Gesuch, die Strafe durch gemeinnützige Arbeit zu verbüssen, ist innerhalb von
@@ -453,6 +453,7 @@ elektronischen Überwachung nicht möglich.
 Die Bestimmungen zur elektronischen Überwachung gelten sinngemäss auch im
 Jugendstrafvollzug, soweit es das Bundesrecht zulässt.
 § 31b * 2. Voraussetzungen
+1
 Die Gewährung der Vollzugsform der elektronischen Überwachung setzt insbesondere voraus, dass
 a)
 die verurteilte Person ein Aufenthaltsrecht in der Schweiz hat und gegen sie
@@ -463,8 +464,6 @@ die Datenübertragung des Überwachungsgeräts aus der dauernden Unterkunft
 möglich ist; und
 c)
 die verurteilte Person eine Privathaftpflichtversicherung abgeschlossen hat.
-1
-
 § 31c * 3. Gesuch und Entscheid
 1
 Das Gesuch, die Strafe durch elektronische Überwachung zu verbüssen, ist innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise der
@@ -587,12 +586,12 @@ eine neue Strafuntersuchung eingeleitet wird.
 Die nach dem Abbruch verbleibende Reststrafe wird in Halbgefangenschaft oder
 im Normalvollzug vollzogen.
 § 31i * 9. Beendigung
+1
 Der Vollzug ist beendet
 a)
 mit der vollständigen Strafverbüssung, oder
 b)
 nach Ablauf der Probezeit bei einer bedingten Entlassung.
-1
 
 5bis.1. … *
 5.3. Tageweiser Vollzug bei Jugendlichen *
@@ -729,6 +728,7 @@ Wird der Vollzug in der Form der Halbgefangenschaft abgelehnt, ordnet die Vollzu
 
 § 44
 6. Abbruch und Vollzug der Reststrafe *
+1
 Die Vollzugsbehörde bricht den Vollzug in der Form der Halbgefangenschaft ab,
 wenn *
 a) * die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an die
@@ -746,8 +746,6 @@ Mahnung unterbrechen oder abbrechen, wenn gegen die verurteilte Person eine neue
 Strafuntersuchung eingeleitet wird. *
 2
 Im Falle des Abbruchs ordnet die Vollzugsbehörde die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an. *
-1
-
 § 45
 7. Beendigung
 1
@@ -948,8 +946,8 @@ Der Vollzug der Verwahrung obliegt dem Departement Volkswirtschaft und Inneres.
 
 Die Verwahrung wird gemäss den Bestimmungen über den Normalvollzug in einer
 geschlossenen Vollzugsanstalt vollzogen.
-
 § 58b * 2. Aufhebung und Entlassung
+1
 Die Vollzugsbehörde prüft, ob die verurteilte Person schon aus dem Vollzug der
 Freiheitsstrafe bedingt entlassen werden kann und lässt beim Gericht einen entsprechenden Antrag stellen.
 2
@@ -969,7 +967,6 @@ ein schwerwiegender Rückfall ernsthaft zu erwarten ist.
 6
 Die Vollzugsbehörde entlässt die bedingt entlassene Person endgültig aus der
 Verwahrung, wenn sie sich bis zum Ablauf der Probezeit bewährt hat.
-1
 
 7. Gemeingefährliche Straftäter und Straftäterinnen
 § 59 *
@@ -1237,7 +1234,7 @@ Vor der Anordnung einer Disziplinierung ist die betroffene Person anzuhören.
 2
 
 Disziplinarverfügungen können innert drei Tagen seit deren Eröffnung mit schriftlicher Beschwerde beim Amt für Justizvollzug oder, wenn sie von der Leiterin oder
-dem Leiter einer anerkannten Einrichtung des Jugendstraf- und –massnahmenvollzugs erlassen werden, beim Departement Bildung, Kultur und Sport angefochten
+dem Leiter einer anerkannten Einrichtung des Jugendstraf- und -massnahmenvollzugs erlassen werden, beim Departement Bildung, Kultur und Sport angefochten
 werden. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Personal
 übergeben wird. Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. *
 3
@@ -1340,12 +1337,12 @@ insbesondere durch die planmässige Vorbereitung der Entlassung sowie durch die
 Unterstützung bei der Regelung der finanziellen Verhältnisse und bei Behördengängen.
 § 87
 2. Zuständigkeiten
+1
 Die Betreuung kann auf Antrag der inhaftierten Person durch die Verfahrensleitung, die Vollzugsbehörde oder die Vollzugsanstalt angeordnet werden. *
 2
 Die durchgehende soziale Betreuung wird sichergestellt durch die Seelsorge, das
 Personal und die Sozialdienste der Vollzugsanstalten sowie durch Private, die durch
 das Departement Volkswirtschaft und Inneres bezeichnet werden. *
-1
 
 10. Geldstrafen, Bussen und andere Massnahmen *
 § 88
@@ -1509,6 +1506,8 @@ a) * tageweisem Vollzug
 Fr. 10.–
 b) * Halbgefangenschaft
 Fr. 40.–
+c) * elektronisch überwachtem Vollzug
+Fr. 30.–
 2bis
 Auf begründetes Gesuch hin kann der pauschale Kostenanteil bis auf die Hälfte
 reduziert werden. *
@@ -1546,9 +1545,7 @@ Gegen Verfügungen und erstinstanzliche Entscheide des Departements Volkswirtsch
 dem Straf- und Massnahmenvollzug betreffen, Beschwerde beim Regierungsrat
 erhoben werden. *
 3
-Verfügungen und Entscheide betreffend Kosten des Vollzugs oder die Entlassung
-aus dem Straf- und Massnahmenvollzug sowie Rechtsmittelentscheide des Departements Volkswirtschaft und Inneres können mit Verwaltungsgerichtsbeschwerde
-angefochten werden. *
+…*
 4
 Der Rechtsschutz im Disziplinarwesen richtet sich nach den Vorschriften des § 76.
 5
@@ -1578,18 +1575,16 @@ werden bezüglich der hängigen Beschwerden nach bisherigem Recht zu Ende gefüh
 Für vor Inkrafttreten der Verordnungsänderung vom 22. November 2006 ausgesprochene Freiheitsstrafen kann das Departement Volkswirtschaft und Inneres unter
 den altrechtlichen Voraussetzungen den Vollzug in der Form der gemeinnützigen
 Arbeit bewilligen. *
+3
+Diejenigen Strafvollzugsverfahren, die beim Inkrafttreten dieser Verordnung hängig sind, werden von den nach altem Recht zuständigen Behörden bis am
+31. Dezember 2012 weitergeführt. Die am 1. Januar 2013 noch hängigen Verfahren
+werden von der nach neuem Recht zuständigen Behörde weitergeführt. *
 1
 
 34
 
 253.111
-3
-
-Diejenigen Strafvollzugsverfahren, die beim Inkrafttreten dieser Verordnung hängig sind, werden von den nach altem Recht zuständigen Behörden bis am
-31. Dezember 2012 weitergeführt. Die am 1. Januar 2013 noch hängigen Verfahren
-werden von der nach neuem Recht zuständigen Behörde weitergeführt. *
 § 104 Aufhebung bisherigen Rechts
-1
 Mit Inkrafttreten dieser Verordnung sind folgende Erlasse aufgehoben:
 a)
 Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten
@@ -1609,6 +1604,8 @@ f)
 Verordnung über die Schutzaufsicht vom 11. August 1999 6);
 g)
 Verordnung über die Bezirksgefängnisse vom 7. Juli 1961 7).
+1
+
 § 105 Inkrafttreten und Publikation
 1
 Diese Verordnung tritt am 1. September 2003 in Kraft.
@@ -3379,6 +3376,8 @@ Beschluss
 25.10.2017
 25.10.2017
 25.10.2017
+25.10.2017
+25.10.2017
 
 Inkrafttreten
 01.01.2018
@@ -3389,9 +3388,11 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.10.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.10.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3406,9 +3407,11 @@ Element
 § 99 Abs. 2
 § 99 Abs. 2, lit. a)
 § 99 Abs. 2, lit. b)
+§ 99 Abs. 2, lit. c)
 § 99 Abs. 2bis
 § 99 Abs. 2ter
 § 102 Abs. 1
+§ 102 Abs. 3
 § 102 Abs. 6, lit. a)
 § 102 Abs. 6, lit. b)
 § 102 Abs. 6, lit. f)
@@ -3425,13 +3428,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
 aufgehoben
 
 AGS Fundstelle
+AGS 2017/9-21
+AGS 2017/9-21
 AGS 2017/9-21
 AGS 2017/9-21
 AGS 2017/9-21
@@ -4884,10 +4891,10 @@ Titel 10.
 § 99 Abs. 2
 § 99 Abs. 2, lit. a)
 § 99 Abs. 2, lit. b)
+§ 99 Abs. 2, lit. c)
 § 99 Abs. 2bis
 § 99 Abs. 2ter
 § 100
-§ 100 Abs. 1
 
 46
 
@@ -4957,8 +4964,8 @@ Beschluss
 25.10.2017
 25.10.2017
 25.10.2017
+25.10.2017
 22.11.2006
-23.06.2010
 
 Inkrafttreten
 01.01.2018
@@ -5024,10 +5031,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.10.2018
 01.01.2018
 01.01.2018
 01.01.2007
-01.01.2011
 
 Änderung
 geändert
@@ -5095,8 +5102,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 totalrevidiert
-geändert
 
 AGS Fundstelle
 AGS 2017/9-21
@@ -5164,11 +5171,12 @@ AGS 2017/9-21
 AGS 2017/9-21
 AGS 2017/9-21
 AGS 2017/9-21
+AGS 2017/9-21
 AGS 2006 S. 352
-AGS 2010/5-12
 
 253.111
 Element
+§ 100 Abs. 1
 § 101
 § 101 Abs. 1
 § 101 Abs. 2
@@ -5176,6 +5184,7 @@ Element
 § 102 Abs. 1
 § 102 Abs. 1
 § 102 Abs. 2
+§ 102 Abs. 3
 § 102 Abs. 3
 § 102 Abs. 6
 § 102 Abs. 6, lit. a)
@@ -5186,6 +5195,7 @@ Element
 § 103 Abs. 3
 
 Beschluss
+23.06.2010
 22.11.2006
 23.06.2010
 23.06.2010
@@ -5194,6 +5204,7 @@ Beschluss
 25.10.2017
 21.05.2008
 21.05.2008
+25.10.2017
 22.11.2006
 25.10.2017
 25.10.2017
@@ -5203,6 +5214,7 @@ Beschluss
 23.06.2010
 
 Inkrafttreten
+01.01.2011
 01.01.2007
 01.01.2011
 01.01.2011
@@ -5211,6 +5223,7 @@ Inkrafttreten
 01.01.2018
 01.01.2009
 01.01.2009
+01.10.2018
 01.01.2007
 01.01.2018
 01.01.2018
@@ -5220,6 +5233,7 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -5228,6 +5242,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
@@ -5237,6 +5252,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2010/5-12
 AGS 2006 S. 352
 AGS 2010/5-12
 AGS 2010/5-12
@@ -5245,6 +5261,7 @@ AGS 2010/5-12
 AGS 2017/9-21
 AGS 2008 S. 453
 AGS 2008 S. 453
+AGS 2017/9-21
 AGS 2006 S. 352
 AGS 2017/9-21
 AGS 2017/9-21
