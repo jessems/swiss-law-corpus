@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131678/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/131682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles moyennes (OEM)
-du 07.11.2007 (état au 01.08.2017)
+du 07.11.2007 (état au 01.10.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) 1),
@@ -674,9 +674,9 @@ La commune-siège est entendue avant toute décision sur la création ou la
 suppression d’écoles moyennes.
 3
 
-Le chiffre1 de l’annexe définit les communes-sièges des écoles moyennes et
-des classes décentralisées ainsi que les formations gymnasiales et formations
-en école de culture générale qui y sont dispensées.
+L'article A1-1 de l’annexe 1 définit les communes-sièges des écoles
+moyennes et des classes décentralisées ainsi que les formations gymnasiales
+et formations en école de culture générale qui y sont dispensées. *
 4
 
 Les écoles de culture générale sont gérées comme des sections de gymnases.
@@ -717,13 +717,13 @@ Le règlement d’école règle en particulier
 a
 b
 c
-d
+d*
 e
 
 la structure organisationnelle,
 les tâches, les compétences et la composition des organes,
 les droits et obligations des élèves,
-la mise en œuvre de la gestion et du développement de la qualité et
+…
 l’édiction d’autres règlements internes à l’école.
 
 Art. 36
@@ -900,7 +900,7 @@ d’une représentation équilibrée des hommes et des femmes, de la zone de re 
 2
 
 Le nombre de commissions scolaires, leurs compétences et le nombre de
-leurs membres sont réglés dans le chiffre 2 de l’annexe.
+leurs membres sont réglés à l'article A1-2 de l’annexe 1. *
 3
 
 Les membres sont nommés par la Direction de l’instruction publique sur proposition des partis cantonaux. La commission scolaire se constitue elle-même.
@@ -1913,16 +1913,24 @@ Art. T3-1 *
 1
 Les contrats conclus entre les communes de la partie germanophone du canton et l'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle concernant l’enseignement gymnasial de 9e année dans un gymnase cantonal sont résiliés au 31 juillet 2017.
 
-A1 Annexe 1 aux articles 32, alinéa 3 et 44, alinéa 2 *
-Art. A1-1 * Ecoles moyennes cantonales, formations délivrées, communessièges (art. 32, al. 3)
+T4 Dispositions transitoires de la modification du 22.08.2018 *
+Art. T4-1 *
 1
-Les écoles moyennes cantonales et les formations proposées se répartissent
-comme suit dans le canton:
+La dernière volée de l'école de commerce du Gymnasium Thun entame sa
+formation à la rentrée scolaire 2018.
+2
+
+Les élèves qui commencent leur formation à l'école de commerce du Gymnasium Thun à la rentrée scolaire 2018 et qui, par la suite, doivent refaire une année terminent leur formation à la Wirtschaftsmittelschule Bern.
 
 433.121
 
 36
 
+A1 Annexe 1 aux articles 32, alinéa 3 et 44, alinéa 2 *
+Art. A1-1 * Ecoles moyennes cantonales, formations délivrées, communessièges (art. 32, al. 3)
+1
+Les écoles moyennes cantonales et les formations proposées se répartissent
+comme suit dans le canton:
 Région
 
 Ecoles
@@ -1988,22 +1996,9 @@ formation en
 l'article 63
 OFOP *
 
-Emmental-Haute- Gymnasium Burg- Formation gymArgovie
-dorf
-nasiale
-
 Classes décentralisées
 
 Münchenbuchsee
-
-Berthoud
-
-Emmental-Haute- Gymnasium Obe- Formation gymLangenthal
-Argovie
-raargau
-nasiale, formation
-en école de
-culture générale *
 
 Moutier
 
@@ -2017,18 +2012,28 @@ Ecoles
 
 Formations
 
+Emmental-Haute- Gymnasium Burg- Formation gymArgovie
+dorf
+nasiale
+
 Communessièges
 
+Classes décentralisées
+
+Berthoud
+
+Emmental-Haute- Gymnasium Obe- Formation gymLangenthal
+Argovie
+raargau
+nasiale, formation
+en école de
+culture générale *
 Oberland
 
 Gymnasium Thun Formation gymThoune
 nasiale, formation
 en école de
-culture générale,
-formation en
-école de commerce au sens de
-l'article 63
-OFOP *
+culture générale *
 
 Oberland
 
@@ -2036,8 +2041,6 @@ Gymnasium Inter- Formation gymlaken
 nasiale
 
 Interlaken
-
-Classes décentralisées
 
 Saanen
 
@@ -2770,6 +2773,12 @@ Entrée en vigueur
 05.07.2017
 05.07.2017
 05.07.2017
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
 01.08.2017
 01.08.2017
@@ -2781,6 +2790,12 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Elément
 
@@ -2805,6 +2820,13 @@ Art. 74 al. 2
 Art. 76
 Art. 76 al. 1
 Art. 76 al. 2
+Art. 32 al. 3
+Art. 35 al. 1, d
+Art. 44 al. 2
+Titre T4
+Art. T4-1
+Art. A1-1 al. 1, Tableau, "Oberland"
+/ "Formations"
 
 modifié
 
@@ -2836,6 +2858,12 @@ introduit
 titre modifié
 modifié
 introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
 
 17-010
 17-036
@@ -2847,6 +2875,12 @@ introduit
 17-036
 17-036
 17-036
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
 
 43
 
@@ -3094,16 +3128,19 @@ Art. 29 al. 2
 Art. 29 al. 3
 Art. 29 al. 4
 Art. 30 al. 1
+Art. 32 al. 3
 Art. 34 al. 2
 Art. 34 al. 2
 Art. 34 al. 3
 Art. 34 al. 3
+Art. 35 al. 1, d
 Art. 38 al. 2, a
 Art. 38 al. 2, b1
 Art. 39 al. 1
 Art. 39 al. 2
 Art. 41 al. 2, c
 Art. 41 al. 2, e
+Art. 44 al. 2
 Art. 54
 Art. 58 al. 2, d
 Art. 58 al. 2, e
@@ -3121,9 +3158,6 @@ Art. 73
 Art. 73 al. 3
 Art. 73 al. 3, a
 Art. 73 al. 3, b
-Art. 73 al. 4
-Art. 73 al. 4
-Art. 74
 
 15.02.2017
 21.09.2011
@@ -3139,16 +3173,19 @@ Art. 74
 15.02.2017
 15.02.2017
 15.02.2017
+22.08.2018
 21.09.2011
 15.02.2017
 21.09.2011
 15.02.2017
+22.08.2018
 15.02.2017
 15.02.2017
 26.02.2014
 26.02.2014
 15.02.2017
 10.01.2013
+22.08.2018
 15.02.2017
 21.05.2014
 21.05.2014
@@ -3166,9 +3203,6 @@ Art. 74
 15.02.2017
 15.02.2017
 15.02.2017
-15.02.2017
-05.07.2017
-05.07.2017
 
 Entrée en vigueur
 01.08.2017
@@ -3185,16 +3219,19 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.10.2018
 01.01.2012
 01.08.2017
 01.01.2012
 01.08.2017
+01.10.2018
 01.08.2017
 01.08.2017
 01.08.2015
 01.08.2015
 01.08.2017
 01.08.2013
+01.10.2018
 01.08.2017
 01.08.2014
 01.08.2014
@@ -3209,9 +3246,6 @@ Entrée en vigueur
 01.08.2017
 01.08.2015
 01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -3239,7 +3273,10 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -3261,9 +3298,6 @@ titre modifié
 modifié
 introduit
 introduit
-modifié
-abrogé
-titre modifié
 
 17-010
 11-108
@@ -3279,16 +3313,19 @@ titre modifié
 17-010
 17-010
 17-010
+18-059
 11-108
 17-010
 11-108
 17-010
+18-059
 17-010
 17-010
 14-31
 14-31
 17-010
 13-9
+18-059
 17-010
 14-52
 14-52
@@ -3306,9 +3343,6 @@ titre modifié
 17-010
 17-010
 17-010
-17-010
-17-036
-17-036
 
 45
 
@@ -3318,85 +3352,9 @@ Elément
 
 Décision
 
-Modification
-
-Référence ROB
-
-21.05.2014
-05.07.2017
-05.07.2017
-21.05.2014
-21.05.2014
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-07.05.2008
-15.02.2017
-15.02.2017
-17.06.2009
-21.09.2011
-21.09.2011
-21.05.2014
-21.05.2014
-21.05.2014
-21.09.2011
-21.09.2011
-15.02.2017
-15.02.2017
-21.09.2011
-21.09.2011
-21.05.2014
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-21.05.2014
-15.02.2017
-
-Entrée en vigueur
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2008
-01.08.2017
-01.08.2017
-01.08.2009
-01.01.2012
-01.01.2012
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2012
-01.01.2012
-01.08.2017
-01.08.2017
-01.01.2012
-01.01.2012
-01.08.2014
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2014
-01.08.2017
-
+Art. 73 al. 4
+Art. 73 al. 4
+Art. 74
 Art. 74 al. 1
 Art. 74 al. 1
 Art. 74 al. 2
@@ -3430,11 +3388,104 @@ Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
+Titre T4
+Art. T4-1
 Titre A1
 Art. A1-1
 Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 
+15.02.2017
+05.07.2017
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+21.05.2014
+21.05.2014
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+07.05.2008
+15.02.2017
+15.02.2017
+17.06.2009
+21.09.2011
+21.09.2011
+21.05.2014
+21.05.2014
+21.05.2014
+21.09.2011
+21.09.2011
+15.02.2017
+15.02.2017
+21.09.2011
+21.09.2011
+21.05.2014
+21.05.2014
+15.02.2017
+15.02.2017
+22.08.2018
+22.08.2018
+15.02.2017
+21.05.2014
+15.02.2017
+
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2008
+01.08.2017
+01.08.2017
+01.08.2009
+01.01.2012
+01.01.2012
+01.08.2014
+01.08.2014
+01.08.2014
+01.01.2012
+01.01.2012
+01.08.2017
+01.08.2017
+01.01.2012
+01.01.2012
+01.08.2014
+01.08.2014
+01.08.2017
+01.08.2017
+01.10.2018
+01.10.2018
+01.08.2017
+01.08.2014
+01.08.2017
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+titre modifié
 modifié
 modifié
 introduit
@@ -3468,10 +3519,15 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
 modifié
 modifié
 
+17-010
+17-036
+17-036
 14-52
 17-036
 17-036
@@ -3505,16 +3561,10 @@ modifié
 14-52
 17-010
 17-010
+18-059
+18-059
 17-010
 14-52
-17-010
-
-15.02.2017
-
-01.08.2017
-
-modifié
-
 17-010
 
 433.121
@@ -3534,12 +3584,15 @@ Référence ROB
 Entrée en vigueur
 01.08.2017
 
+Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Ecoles"
 Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 Art. A1-1 al. 1, Tableau, "BienneSeeland" / "Formations"
 Art. A1-1 al. 1, Tableau, "BienneJura bernois" /
 "Formations"
 Art. A1-1 al. 1, Tableau, "Emmental-Haute-Argovie" / "Formations"
+Art. A1-1 al. 1, Tableau, "Oberland"
+/ "Formations"
 Art. A1-1 al. 1, Tableau, "Oberland"
 / "Formations"
 Art. A1-2 al. 1, d
@@ -3592,6 +3645,22 @@ modifié
 modifié
 
 17-010
+
+15.02.2017
+
+01.08.2017
+
+modifié
+
+17-010
+
+22.08.2018
+
+01.10.2018
+
+modifié
+
+18-059
 
 15.02.2017
 21.05.2014
