@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eae29bfa-f9c7-4a1a-9741-cae11e834f78/html"
+version: "2018-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7d73d9fe-5536-4498-88db-2d501934b826/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "portal-html"
 ---
@@ -88,6 +88,8 @@ décrète
 <sup>2</sup> Ils mettent en oeuvre des démarches adéquates pour contribuer à la diminution des émissions de CO<sub>2</sub>et autres émissions nocives.
 
 <sup>3</sup> Le Conseil d'Etat peut imposer des normes de construction ou de rénovation énergétiquement plus exigeantes à l'égard de bâtiments dont l'Etat est propriétaire ou pour lesquels il participe financièrement à la construction, à la rénovation ou à l'exploitation.
+
+<sup>4</sup> Lors d'une construction ou d'une rénovation importante d'un bâtiment dont l'Etat est propriétaire ou pour lequel il participe financièrement, le Conseil d'Etat propose au Grand Conseil en règle générale de mettre en place des dispositifs de production d'énergie renouvelable, notamment des panneaux photovoltaïques.
 
 ###### Art. 11 Renseignements et confidentialité[^10]
 
