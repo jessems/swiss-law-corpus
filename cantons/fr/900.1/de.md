@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.1"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "de"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/5769/show_as_json"
+version: "2018-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.1/versions/6324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Wirtschaftsförderung
 
 (WFG)
 
-vom 03.10.1996 (Fassung in Kraft getreten am 01.01.2008)
+vom 03.10.1996 (Fassung in Kraft getreten am 01.10.2018)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -52,9 +52,11 @@ beschliesst:
 - c) den Erwerb und die Erschliessung von Grundstücken und Gebäuden, die für wirtschaftliche Tätigkeiten bestimmt sind;
 - d) Initiativen, Programme und Projekte, die der regionalen Innovationspolitik entsprechen;
 - e) die Tätigkeit der regionalen Akteure;
-- f) die Tätigkeit von Einrichtungen, die Unternehmen unterstützen sowie die Innovation, den Technologietransfer und die bessere Nutzung des vorhandenen Wissens fördern.
+- f) die Tätigkeit von Einrichtungen, die beauftragt sind, die Unternehmen zu unterstützen und die Innovation, den Technologietransfer und die Valorisierung von Wissen zu fördern.
 
-<sup>2</sup> Die Art, die Form und der Umfang der finanziellen Beiträge werden im Ausführungsreglement festgelegt.
+<sup>1<sup>bis</sup></sup> Für Projekte, die in den Genuss von Beiträgen im Sinne von Absatz 1 kommen und einen bedeutenden Beitrag zur nachhaltigen Entwicklung der kantonalen Wirtschaft leisten, können Sonderbeiträge gewährt werden.
+
+<sup>2</sup> Die Art, die Form und der Umfang der finanziellen Beiträge werden im Reglement festgelegt.
 
 # 2 Allgemeine Massnahmen
 
@@ -64,19 +66,22 @@ beschliesst:
 
 ###### Art. 4a Aufgaben des Staatsrats
 
-<sup>1</sup> Der Staatsrat definiert die kantonale Wirtschaftsförderungspolitik, insbesondere die kurz- und mittelfristigen Strategien.
+<sup>1</sup> Der Staatsrat definiert die kantonale Wirtschaftsförderungspolitik.
 
-<sup>2</sup> Die für die Wirtschaftsförderung zuständige Direktion[^1] (die Direktion) ist die Vollzugsbehörde dieses Gesetzes.
+<sup>2</sup> Die für die Wirtschaft zuständige Direktion[^1] (die Direktion) ist die Vollzugsbehörde dieses Gesetzes.
 
 ###### Art. 5 Rolle der Wirtschaftsförderung
 
-<sup>1</sup> Die Wirtschaftsförderung Kanton Freiburg (die Wirtschaftsförderung) hat insbesondere die folgenden Befugnisse:
+<sup>1</sup> Die für die Wirtschaftsförderung zuständige Verwaltungseinheit[^2] (die Wirtschaftsförderung) hat insbesondere die folgenden Befugnisse:
 
 - a) Sie nimmt die Standortpromotion des Kantons wahr.
-- b) Sie vermittelt zwischen den Wirtschaftskreisen und der Verwaltung.
-- c) Sie leitet die regionale Wirtschaftspolitik operationell und wendet die einschlägige Gesetzgebung an.
+- b) Sie unterstützt die im Kanton niedergelassenen Unternehmen bei ihrer Innovationstätigkeit, bei Investitionen und bei Firmenübergaben.
+- c) Sie unterstützt die Ansiedlung von Unternehmen.
+- d) Sie unterstützt die Gründung von Unternehmen.
+- e) Sie vermittelt zwischen den Akteuren, die eine Rolle im Bereich der Wirtschaftsförderung spielen.
+- f) Sie setzt die regionale Wirtschaftspolitik um und wendet die einschlägige Gesetzgebung an.
 
-<sup>2</sup> Sie ist der Direktion, der sie angehört[^2] (die Direktion), unterstellt.
+<sup>2</sup> Sie ist der Direktion unterstellt und kann externe Organe beauftragen, sie bei der Ausführung ihrer Aufgaben zu unterstützen.
 
 ###### Art. 6 …
 
@@ -86,44 +91,59 @@ beschliesst:
 
 ###### Art. 7 Beitragsgewährung – Grundsatz
 
-<sup>1</sup> Der Staat kann finanzielle Beiträge gewähren, um Vorhaben zu unterstützen, die die Schaffung neuer Arbeitsplätze oder die langfristige Erhaltung bestehender Arbeitsplätze fördern und die auf Innovation ausgerichtet sind.
+<sup>1</sup> Der Staat kann finanzielle Beiträge gewähren, um Vorhaben zu unterstützen, welche die Schaffung neuer oder die Erhaltung bestehender Arbeitsplätze fördern, sofern sie auf Innovation ausgerichtet sind oder einen grossen Einfluss auf die kantonale Wirtschaft haben.
 
-<sup>2</sup> Die finanzielle Unterstützung kann sowohl für Vorhaben bestehender Unternehmen als auch im Rahmen von Unternehmensgründungen und -ansiedlungen gewährt werden.
+<sup>2</sup> Innovativ sind insbesondere Vorhaben zur:
 
-###### Art. 8 Beitragsgewährung – Beitragshöhe
+- a) Modernisierung bestehender Produktions- und Führungsprozesse;
+- b) Verbesserung und Entwicklung von Produkten und Dienstleistungen;
+- c) Industrialisierung neuer Produkte und Dienstleistungen;
+- d) Erschliessung neuer Märkte.
 
-<sup>1</sup> Die Höhe der befristeten finanziellen Beiträge bemisst sich nach der Bedeutung des Vorhabens für die Wirtschaft des Kantons.
+<sup>3</sup> Die finanzielle Unterstützung kann sowohl für Vorhaben bestehender Unternehmen als auch im Rahmen von Unternehmensgründungen und ‑ansiedlungen gewährt werden.
 
-###### Art. 9 Bürgschaften
+###### Art. 8 Beitragsgewährung – Bedingungen für die Beitragsgewährung
 
-<sup>1</sup> Der Staat kann ausnahmsweise und subsidiär Investitionskredite bis zu einem Drittel der Gesamtkosten des Vorhabens verbürgen, wenn:
+<sup>1</sup> Die finanziellen Beiträge werden für die Finanzierung von Vorhaben von Unternehmen gewährt, deren Tätigkeit den Zielen der kantonalen und regionalen Wirtschaftsförderungspolitik entspricht.
 
-- a) ein wesentlicher Teil der Gesamtkosten des Vorhabens durch eigene Mittel gedeckt wird;
-- b) eine Bank, die der Bundesgesetzgebung über die Banken und Sparkassen untersteht, das Vorhaben nach geschäftsüblichen Grundsätzen geprüft und die erforderlichen Kredite zu marktüblichen Bedingungen zugesichert hat.
+<sup>2</sup> Der Staat stellt sicher, dass diese Beiträge nicht zu Wettbewerbsverzerrungen führen.
 
-<sup>2</sup> Bürgschaftsverpflichtungen können in der Regel für fünf Jahre, ausnahmsweise für acht Jahre, eingegangen werden.
+<sup>3</sup> Die Höhe der befristeten finanziellen Beiträge bemisst sich nach der Bedeutung des Vorhabens für die Wirtschaft des Kantons.
 
-###### Art. 10 Bedingungen für die Beitragsgewährung
+###### Art. 9 Überkantonale Bürgschaft
 
-<sup>1</sup> Die finanziellen Beiträge werden für die Finanzierung glaubwürdiger Vorhaben von Unternehmen gewährt, deren Tätigkeit überwiegend auf einen ausserhalb des Kantons gelegenen Markt ausgerichtet ist und den Zielen der kantonalen und regionalen Wirtschaftsförderungspolitik entspricht.
+<sup>1</sup> Der Staat kann sich an regionalen Bürgschaftsorganisationen im Sinne des Bundesgesetzes über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen beteiligen, um Betriebs- oder Investitionskredite für kleine und mittlere Unternehmen zu verbürgen.
+
+- a) …
+- b) …
+
+<sup>2</sup> …
+
+###### Art. 9a Kantonale Bürgschaft
+
+<sup>1</sup> Der Staat kann subsidiär Kredite zur Finanzierung von Projekten in Verbindung mit strategischen Investitionen oder Firmenübergaben verbürgen, wenn eine Bank, die der Bundesgesetzgebung über die Banken und Sparkassen untersteht, das Vorhaben nach geschäftsüblichen Grundsätzen geprüft und die erforderlichen Kredite zu Marktbedingungen zugesichert hat. Die Bürgschaft deckt höchstens die Hälfte des Bankkredits. Der Staatsrat kann für ausserordentliche Projekte davon abweichen.
+
+<sup>2</sup> Der Staat kann eine Organisation mit der Analyse und Betreuung der Projekte beauftragen.
+
+<sup>3</sup> Er kann für einzelne Bürgschaften von anderen Bürgschaftsorganisationen eine Rückbürgschaft eingehen.
+
+<sup>4</sup> Im Reglement werden die Modalitäten, insbesondere die Höhe der Risikoprämien, die maximale Laufzeit und der Deckungsgrad der Bürgschaften in der Staatsbilanz, festgelegt.
+
+###### Art. 10 …
+
+###### Art. 10a Seed-Darlehen und Risikokapital
+
+<sup>1</sup> Seed-Darlehen können über eine verwaltungsexterne Organisation gewährt werden.
+
+<sup>2</sup> Die Unterstützung mit Risikokapital erfolgt über die Beteiligung des Staates an einer Risikokapitalgesellschaft.
 
 ## 3.2 Innovationsförderung
 
-###### Art. 11 Grundsatz
+###### Art. 11 …
 
-<sup>1</sup> Der Staat kann mit der Ausrichtung finanzieller Beiträge Innovations- und Diversifikationsbemühungen sowie strukturelle Reformen in den Unternehmen unterstützen, sofern sie mittel- oder langfristig zur Erhaltung oder Schaffung von Arbeitsplätzen beitragen.
+###### Art. 12 …
 
-###### Art. 12 Begriff
-
-<sup>1</sup> Innovativ sind insbesondere Vorhaben:
-
-- a) zur Modernisierung bestehender Produktions- und Managementmethoden;
-- b) zur Verbesserung und Entwicklung von Produkten und Dienstleistungen;
-- c) zur Industrialisierung neuer Produkte und Dienstleistungen.
-
-###### Art. 13 Bedingungen
-
-<sup>1</sup> Die betreffenden Unternehmen übernehmen einen Betrag, der in der Regel mindestens dem Betrag des Staates entspricht.
+###### Art. 13 …
 
 ## 3.3 Grundstücke und Gebäude für wirtschaftliche Tätigkeiten
 
@@ -147,6 +167,14 @@ beschliesst:
 ## 3.4 …
 
 ###### Art. 16 …
+
+## 3.4a Regionale Wirtschaftsförderung
+
+###### Art. 16a
+
+<sup>1</sup> Der Staat kann sich mit Darlehen an der Vorfinanzierung von regionalen Planungsstudien, die in Verbindung mit wirtschaftlichen und raumplanerischen Strategien stehen, beteiligen.
+
+<sup>2</sup> Im Reglement werden die Bedingungen und Modalitäten der Darlehen, insbesondere der Zinssatz, die verlangten Garantien und die maximale Laufzeit, festgelegt.
 
 # 4 Regionale Innovationspolitik
 
@@ -195,55 +223,87 @@ beschliesst:
 
 <sup>2</sup> Die Wirtschaftsförderung prüft die Gesuche und leitet sie mit ihrer Stellungnahme an das Entscheidungsorgan weiter.
 
-###### Art. 21 Beschluss des Staatsrats
+###### Art. 21 Entscheidungsorgane – Staatsrat
 
 <sup>1</sup> Sind die nach diesem Gesetz beantragten Beiträge einschliesslich Bürgschaften höher als 300'000 Franken, entscheidet der Staatsrat über das Gesuch.
 
 <sup>2</sup> Wenn es die Umstände erfordern, können ihm auch Gesuche um kleinere Beiträge vorgelegt werden.
 
-###### Art. 22 Beschluss der Kommission für Wirtschaftsförderungsmassnahmen
+###### Art. 22 Entscheidungsorgane – Kommission für Wirtschaftsförderungsmassnahmen
 
-<sup>1</sup> In allen anderen Fällen entscheidet die Kommission für Wirtschaftsförderungsmassnahmen (die Kommission) über das Gesuch.
+<sup>1</sup> Liegen die nach diesem Gesetz beantragten Beiträge zwischen 30'000 und 300'000 Franken, so entscheidet die Kommission für Wirtschaftsförderungsmassnahmen (die Kommission) über das Gesuch.
 
-###### Art. 23 Zusammensetzung und Arbeitsweise
+<sup>2</sup> Die Kommission wird vom Direktionsvorsteher präsidiert; sie besteht aus höchstens zehn weiteren vom Staatsrat ernannten Mitgliedern, welche die wirtschaftlichen und sozialen Kreise, die Körperschaften und die Regionen ausgewogen vertreten.
 
-<sup>1</sup> Die Kommission wird vom Direktionsvorsteher präsidiert; sie besteht aus höchstens zehn weiteren vom Staatsrat ernannten Mitgliedern, die die wirtschaftlichen und sozialen Kreise, die Körperschaften und die Regionen ausgewogen vertreten.
+<sup>3</sup> Sie ist der Direktion administrativ zugewiesen.
 
-<sup>2</sup> Sie ist der Direktion administrativ zugewiesen.
+###### Art. 22a Entscheidungsorgane – Direktion
 
-<sup>3</sup> …
+<sup>1</sup> Liegen die nach diesem Gesetz beantragten Beiträge unter 30'000 Franken, so entscheidet die Direktion über das Gesuch.
+
+###### Art. 22b Entscheidungsorgane – Organisation für die Gewährung von Seed-Darlehen
+
+<sup>1</sup> Seed-Darlehen werden bei Bedarf von der Organisation nach Artikel 10a Abs. 1 innerhalb der vom Reglement vorgesehenen Grenzen gewährt.
+
+###### Art. 22c Entscheidungsorgane – Organisation für den Einsatz von Risikokapital
+
+<sup>1</sup> Risikokapital wird bei Bedarf von der Organisation nach Artikel 10a Abs. 2 eingesetzt.
+
+<sup>2</sup> Im Reglement werden die Modalitäten für die Beteiligung des Staates am Kapital dieser Organisation festgelegt.
+
+###### Art. 23 …
 
 ###### Art. 23a Kontrolle der Projekte der regionalen Innovationspolitik
 
-<sup>1</sup> Die Realisierung der geförderten Initiativen, Programme und Projekte werden kontrolliert und regelmässig evaluiert.
+<sup>1</sup> Die Realisierung der geförderten Initiativen, Programme und Projekte wird kontrolliert und regelmässig evaluiert.
 
 <sup>2</sup> Die Einrichtungen, denen der Staat finanzielle Beiträge im Sinne dieses Gesetzes gewährt, legen jährlich einen Tätigkeitsbericht vor.
 
 ###### Art. 24 Beschwerde
 
-<sup>1</sup> Gegen einen Entscheid der Kommission kann innert dreissig Tagen ab Empfang eine vorgängige Beschwerde an den Staatsrat erhoben werden.
+<sup>1</sup> Die Verfügungen des Staatsrats und der Direktion sind mit den ordentlichen Rechtsmitteln anfechtbar.
+
+<sup>2</sup> Gegen einen Entscheid der Kommission kann innert dreissig Tagen ab Empfang eine vorgängige Beschwerde an den Staatsrat erhoben werden.
 
 # 6 Finanzierung
 
 ###### Art. 25 Finanzierung der Beiträge an Unternehmen
 
-<sup>1</sup> Die finanziellen Beiträge werden in den Voranschlag der Wirtschaftsförderung aufgenommen.
+<sup>1</sup> Die finanziellen Beiträge mit Ausnahme der Beiträge gemäss Artikel 10a Abs. 2 werden in den Voranschlag der Wirtschaftsförderung aufgenommen.
 
 <sup>2</sup> Der Gesamtwert der finanziellen Beiträge wird für einen Zeitraum von höchstens 5 Jahren in einem Dekret festgelegt. Der Staatsrat legt jährlich einen Bericht über die ausbezahlten und versprochenen finanziellen Beiträge vor.
 
-###### Art. 25a Kantonaler Fonds
+###### Art. 25a Kantonaler Fonds für die Regionalpolitik
 
-<sup>1</sup> Für die Finanzierung von Initiativen, Programmen und Projekten im Sinne der Gesetzgebung des Bundes sowie für die Finanzierung der Beiträge gemäss Artikel 15 wird ein kantonaler Fonds (der Fonds) geschaffen.
+<sup>1</sup> Für die Finanzierung von Initiativen, Programmen und Projekten im Sinne der Gesetzgebung des Bundes sowie für die Finanzierung der Beiträge gemäss Artikel 15 wird ein kantonaler Fonds für die Regionalpolitik (der Fonds) geschaffen.
 
 <sup>2</sup> Der Fonds wird durch finanzielle Mittel gespeist, die in den Voranschlag der Wirtschaftsförderung aufgenommen werden.
 
 <sup>3</sup> Der Gesamtwert dieser finanziellen Mittel wird auf der Grundlage des mehrjährigen Umsetzungsprogramms nach Artikel 19 für einen Zeitraum von höchstens fünf Jahren in einem Dekret festgelegt. Der Staatsrat legt jährlich einen Bericht über die ausbezahlten und zugesicherten finanziellen Beiträge vor.
 
-<sup>4</sup> Die Verwaltung des Fonds wird im Ausführungsreglement festgelegt.
+<sup>4</sup> Die Verwaltung des Fonds wird im Reglement festgelegt.
 
 ###### Art. 25b Finanzielle Mittel für den Erwerb von Grundstücken
 
 <sup>1</sup> Die Beträge für den Erwerb von Grundstücken und Gebäuden gemäss Artikel 15 Abs. 3 werden in den Voranschlag der für die Raumplanung zuständigen Direktion[^4] aufgenommen.
+
+###### Art. 25c Finanzierung der Unterstützung für die Gründung und Entwicklung neuer Unternehmen
+
+<sup>1</sup> Über die finanziellen Mittel, mit denen die Organisationen nach Artikel 10a dotiert werden, entscheidet die zuständige Behörde.
+
+<sup>2</sup> Im Reglement werden die Modalitäten für die Dotierung festgelegt.
+
+###### Art. 25d Finanzierung der Bürgschaften – Überkantonale Bürgschaftsorganisation
+
+<sup>1</sup> Die in Artikel 9 vorgesehene Beteiligung des Staates an der Finanzierung von Bürgschaftsorganisationen wird in die Staatsbilanz aufgenommen.
+
+<sup>2</sup> Im Reglement werden die Entscheidungskompetenzen für diese Beteiligung festgelegt.
+
+###### Art. 25e Finanzierung der Bürgschaften – Kantonale Bürgschaftsorganisation
+
+<sup>1</sup> Zur Deckung der Bürgschaftsverpflichtungen der kantonalen Bürgschaftsorganisation wird eine Rückstellung in der Staatsbilanz gebildet; der Deckungsgrad der Rückstellung wird im Reglement festgelegt.
+
+<sup>2</sup> Der Betrag der Rückstellung wird periodisch an den Umfang der kantonalen Bürgschaftsverpflichtungen angepasst.
 
 # 7 Auskunftspflicht und Sanktionen
 
@@ -273,6 +333,8 @@ beschliesst:
 
 <sup>1</sup> Die Hilfen, die vor dem Inkrafttreten der Änderung vom 14. Dezember 2007 dieses Gesetzes gestützt auf die Gesetzgebung über die Investitionshilfe für Berggebiete gewährt wurden, bleiben der bisherigen Gesetzgebung unterstellt.
 
+<sup>2</sup> Die seit der Änderung vom 24. Mai 2018 geltenden Regeln gelten für die Beitragsgesuche, die zum Zeitpunkt des Inkrafttretens dieser Änderung hängig sind.
+
 ###### Art. 30 …
 
 ###### Art. 31 Aufhebung bisherigen Rechts
@@ -281,7 +343,7 @@ beschliesst:
 
 ###### Art. 32 Ausführungsreglement
 
-<sup>1</sup> Der Staatsrat erlässt das Ausführungsreglement.
+<sup>1</sup> Der Staatsrat erlässt das Reglement.
 
 ###### Art. 33 Vollzug und Inkrafttreten
 
@@ -328,6 +390,64 @@ BL/AGS 1996 f 460 / d 465
 | 14.12.2007 | Art. 25b | eingefügt | 01.01.2008 | 2007_139 |
 | 14.12.2007 | Art. 29 | geändert | 01.01.2008 | 2007_139 |
 | 14.12.2007 | Art. 30 | aufgehoben | 01.01.2008 | 2007_139 |
+| 24.05.2018 | Art. 3 Abs. 1, f) | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 3 Abs. 2 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 4a Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 4a Abs. 2 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1, a) | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1, b) | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1, c) | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1, d) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1, e) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 1, f) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 5 Abs. 2 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 2 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 2, a) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 2, b) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 2, c) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 2, d) | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 7 Abs. 3 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 | Titel geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 Abs. 2 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 8 Abs. 3 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 | Titel geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 Abs. 1, a) | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 Abs. 1, b) | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9 Abs. 2 | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 9a | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 10 | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 10a | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 11 | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 12 | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 13 | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Abschnitt 3.4a | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 16a | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 21 | Titel geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 | Titel geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 Abs. 2 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22 Abs. 3 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22a | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22b | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 22c | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 23 | aufgehoben | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 23a Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 24 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 24 Abs. 2 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25a | Titel geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25a Abs. 1 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25a Abs. 4 | geändert | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25c | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25d | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 25e | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 29 Abs. 2 | eingefügt | 01.10.2018 | 2018_032 |
+| 24.05.2018 | Art. 32 Abs. 1 | geändert | 01.10.2018 | 2018_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -337,16 +457,53 @@ BL/AGS 1996 f 460 / d 465
 | Art. 1 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 2 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 3 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 3 Abs. 1, f) | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 3 Abs. 1<sup>bis</sup> | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 3 Abs. 2 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 4a | eingefügt | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 4a Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 4a Abs. 2 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 5 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 1, a) | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 1, b) | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 1, c) | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 1, d) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 1, e) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 1, f) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 5 Abs. 2 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 6 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 7 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 Abs. 2 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 Abs. 2, a) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 Abs. 2, b) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 Abs. 2, c) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 Abs. 2, d) | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 7 Abs. 3 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 | Titel geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 Abs. 2 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 8 Abs. 3 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 9 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 9 | Titel geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 Abs. 1, a) | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 Abs. 1, b) | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9 Abs. 2 | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 9a | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 10 | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 10a | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 11 | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 12 | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 13 | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Abschnitt 3.3 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 14 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 15 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Abschnitt 3.4 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 16 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Abschnitt 3.4a | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 16a | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Abschnitt 4 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 17 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 18 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
@@ -356,19 +513,40 @@ BL/AGS 1996 f 460 / d 465
 | Art. 19c | eingefügt | 14.12.2007 | 01.01.2008 | 2007_139 |
 | Art. 20 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 21 | Titel geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 | Titel geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 Abs. 2 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22 Abs. 3 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22a | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22b | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 22c | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 23 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 23 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 23 | aufgehoben | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 23a | eingefügt | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 23a Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 24 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
+| Art. 24 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 24 Abs. 2 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 25 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25a | eingefügt | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25a | Titel geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25a Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25a Abs. 4 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 25b | eingefügt | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 25c | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25d | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
+| Art. 25e | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 29 | geändert | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 29 Abs. 2 | eingefügt | 24.05.2018 | 01.10.2018 | 2018_032 |
 | Art. 30 | aufgehoben | 14.12.2007 | 01.01.2008 | 2007_139 |
+| Art. 32 Abs. 1 | geändert | 24.05.2018 | 01.10.2018 | 2018_032 |
 
 [^1]: Heute: Volkswirtschaftsdirektion.
-[^2]: Heute: Volkswirtschaftsdirektion.
+[^2]: Heute: Wirtschaftsförderung Kanton Freiburg.
 [^3]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
 [^4]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
 [^5]: Datum des Inkrafttretens: 1. Februar 1997 (StRB 04.02.1997).
