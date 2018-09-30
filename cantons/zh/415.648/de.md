@@ -1,42 +1,42 @@
 ---
 jurisdiction: "ZH"
 number: "415.648"
-title: "Verordnung über die Weiterbildungsstudiengänge CAS in Grundlagen der oralen Implantologie sowie DAS und MAS in oraler Implantologie an der Medizinischen Fakultät der Universität Zürich"
+title: "Verordnung über die Weiterbildungsstudiengänge CAS in Oraler Implantologie sowie DAS und MAS in Oraler Implantologie an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/134305/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/134307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24045"
 format: "pdf"
 ---
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 415.648
 
 Verordnung
 über die Weiterbildungsstudiengänge CAS
-in Grundlagen der oralen Implantologie
-sowie DAS und MAS in oraler Implantologie
-an der Medizinischen Fakultät der Universität Zürich
+in Oraler Implantologie4 sowie DAS und MAS
+in Oraler4 Implantologie an der Medizinischen
+Fakultät der Universität Zürich
 (vom 6. März 2017)1, 2
 Der Universitätsrat beschliesst:
 
 I. Grundlagen
-§ 1. Diese Verordnung regelt die Durchführung und die Organi- Anwendungssation der Weiterbildungsstudiengänge CAS in Grundlagen der oralen bereich
-Implantologie sowie DAS und MAS in oraler Implantologie an der
-Medizinischen Fakultät der Universität Zürich. Der Leitende Ausschuss
-erlässt ausführende Bestimmungen.
+§ 1. Diese Verordnung regelt die Durchführung und die Organi- Anwendungssation der Weiterbildungsstudiengänge CAS in Oraler4 Implantologie bereich
+sowie DAS und MAS in Oraler4 Implantologie an der Medizinischen
+Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
 § 2. Die Trägerschaft obliegt der Medizinischen Fakultät der Uni- Trägerschaft
 versität Zürich.
 § 3. 1 Die Medizinische Fakultät der Universität Zürich verleiht Verliehene
 folgende Abschlüsse bzw. Titel als Ausweise über erfolgreich abgeschlos- Abschlüsse
 und Titel
 sene Studiengänge:
-a. Certificate of Advanced Studies UZH in Grundlagen der oralen
-Implantologie (CAS UZH),
-b. Diploma of Advanced Studies UZH in oraler Implantologie (DAS
+4
+a. Certificate of Advanced Studies UZH in Oraler Implantologie
+(CAS UZH),
+b. Diploma of Advanced Studies UZH in Oraler4 Implantologie (DAS
 UZH),
-c. Master of Advanced Studies UZH in oraler Implantologie (MAS
+c. Master of Advanced Studies UZH in Oraler4 Implantologie (MAS
 UZH).
 2 Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben ECTS Credits beruhen, ist nicht möglich. Beim Erwerb eines DAS
 oder MAS wird das zuvor ausgestellte Zertifikat oder Diplom ersetzt.
@@ -45,13 +45,13 @@ Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 terbildungen mit dem Ziel, Zahnärztinnen und Zahnärzten ein fundiertes theoretisches und klinisches Wissen und Können im Bereich
 der oralen Implantologie und den angrenzenden Fachgebieten (Parodontologie, Oralchirurgie, rekonstruktive Zahnmedizin, Oral Health,
 orale Radiologie, Pharmakologie und Biostatistik) zu vermitteln.
-1. 7. 17 - 97
+1. 10. 18 - 102
 
 1
 
 415.648
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 2 Die Studiengänge verbinden akademische Lehre und Forschung
 mit der Praxis und fördern gleichzeitig fachliche, methodische sowie
@@ -80,9 +80,7 @@ Fakultät
 2 Die Medizinische Fakultät wählt die Präsidentin oder den Präsidenten des Leitenden Ausschusses aus ihren Reihen und auf deren
 oder dessen Vorschlag die übrigen Mitglieder.
 3 Die Medizinische Fakultät verleiht die Abschlüsse «Certificate of
-Advanced Studies UZH in Grundlagen der oralen Implantologie»,
-«Diploma of Advanced Studies UZH in oraler Implantologie» sowie
-den Titel «Master of Advanced Studies UZH in oraler Implantologie».
+Advanced Studies UZH in Oraler Implantologie»4, «Diploma of Advanced Studies UZH in Oraler4 Implantologie» sowie den Titel «Master of Advanced Studies UZH in Oraler4 Implantologie».
 
 Leitender
 Ausschuss
@@ -92,7 +90,7 @@ Studiengangleiterin oder der Studiengangleiter nimmt an den Sitzungen mit berate
 
 2
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 415.648
 
@@ -124,20 +122,20 @@ i. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von pr
 Leitlinien der Stipendiengeber,
 j. Genehmigung des Rechenschaftsberichts,
 k. Antrag an die Medizinische Fakultät auf Verleihung der Abschlüsse
-«Certificate of Advanced Studies UZH in Grundlagen der oralen
-Implantologie», «Diploma of Advanced Studies UZH in oraler Implantologie» sowie des Titels «Master of Advanced Studies UZH in
-oraler Implantologie»,
+«Certificate of Advanced Studies UZH in Oraler Implantologie»4,
+«Diploma of Advanced Studies UZH in Oraler4 Implantologie»
+sowie des Titels «Master of Advanced Studies UZH in Oraler4 Implantologie»,
 l. Nomination des Beirats.
 6 Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit
 diese nicht in die Zuständigkeit anderer Organe fallen.
 
-1. 7. 17 - 97
+1. 10. 18 - 102
 
 3
 
 415.648
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 7 Der Leitende Ausschuss kann zur inhaltlichen Unterstützung einen
 Beirat aus Persönlichkeiten aus Wissenschaft und Praxis wählen.
@@ -179,7 +177,7 @@ b. Beratung der Studierenden in Bezug auf die Weiterbildungsstudiengänge und de
 
 4
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 415.648
 
@@ -211,13 +209,13 @@ Module, die in Deutsch und Englisch angeboten werden. Die Ziele und
 die Inhalte der Module werden in der Ausschreibung der Studiengänge
 definiert. Der Leitende Ausschuss kann Teile der Weiterbildungsstudiengänge an in- oder ausländischen universitären Hochschulen durchführen lassen.
 
-1. 7. 17 - 97
+1. 10. 18 - 102
 
 5
 
 415.648
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 European
 Credit Transfer
@@ -255,7 +253,7 @@ einzureichen.
 
 6
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 415.648
 
@@ -286,14 +284,14 @@ eingezogen.
 4 Der Leitende Ausschuss beschliesst, ob ein Disziplinarverfahren
 beantragt werden soll.
 
-1. 7. 17 - 97
+1. 10. 18 - 102
 
 7
 
 415.648
 Rechtsmittel
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 § 18. Die Studierenden erhalten nach jeweils einem Semester eine
 Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann bezüglich der neu darin aufgeführten Leistungen innert
@@ -306,9 +304,8 @@ IV. Studienabschlüsse
 Certificate
 of Advanced
 Studies UZH
-in Grundlagen
-der oralen
-Implantologie
+in Oraler
+Implantologie4
 (CAS UZH)
 
 § 19. 1 Der CAS-Studiengang umfasst 15 bis 25 Präsenztage und
@@ -321,7 +318,7 @@ einen Nachweis über die erbrachten Leistungen.
 Diploma
 of Advanced
 Studies UZH
-in oraler
+in Oraler4
 Implantologie
 (DAS UZH)
 
@@ -335,7 +332,7 @@ Nachweis über die erbrachten Leistungen oder gegebenenfalls ein Zertifikat.
 Master
 of Advanced
 Studies UZH
-in oraler
+in Oraler4
 Implantologie
 (MAS UZH)
 
@@ -353,7 +350,7 @@ Credits.
 
 8
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 415.648
 
@@ -389,13 +386,13 @@ auf Reduktion der Studiengebühren bei einer genehmigten Teildispensation aufgru
 Hochschule oder bei einem freiwilligen Verzicht der Studentin bzw.
 des Studenten auf Leistungen des Studiengangs.
 
-1. 7. 17 - 97
+1. 10. 18 - 102
 
 9
 
 415.648
 
-CAS Grundlagen sowie DAS und MAS in oraler Implantologie
+CAS sowie DAS und MAS in Oraler Implantologie
 
 9 In den Studiengebühren sind mit Ausnahme der nicht während
 des Studiengangs abgegebenen Lehrmittel sowie der Reise- und Unterkunftskosten sämtliche Gebühren eingeschlossen.
@@ -417,6 +414,8 @@ davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zur�
 OS 72, 357; Begründung siehe ABl 2017-03-17.
 Inkrafttreten: 1. Juni 2017.
 3 LS 415.112.
+4 Fassung gemäss B vom 2. Juli 2018 (OS 73, 393; ABl 2018-07-13). In Kraft seit
+1. Oktober 2018.
 2
 
 10
