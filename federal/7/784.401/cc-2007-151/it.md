@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20180101-it-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20181001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20181001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radiotelevisione
 784.401
 
 (ORTV)
-del 9 marzo 2007 (Stato 1° gennaio 2018)
+del 9 marzo 2007 (Stato 1° ottobre 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 20061 sulla radiotelevisione (LRTV),
@@ -225,30 +225,37 @@ sono computate.
 3 L’utilizzazione della tassa di promozione cinematografica è retta dall’articolo 15
 capoversi 2 e 3 della legge del 14 dicembre 20018 sul cinema.
 
-Art. 7
+Art. 79
 
-Adattamento dei programmi televisivi alle esigenze dei disabili sui
-canali della SSR
+Adattamento dei programmi televisivi alle esigenze dei disabili
+sui canali della SSR
 (art. 7 cpv. 3 e 24 cpv. 3 LRTV)
 
-1 La Società svizzera di radiotelevisione (SSR) è tenuta ad aumentare progressiva-
+1 La Società svizzera di radiotelevisione (SSR) è tenuta a sottotitolare i suoi contri-
 
-mente sino a un terzo del tempo complessivo d’antenna la quota di trasmissioni
-televisive sottotitolate diffuse nell’ambito dei suoi programmi redazionali in ogni
-regione linguistica. Tale obbligo si applica anche alle emittenti televisive che trasmettono il loro programma in collaborazione con la SSR secondo l’articolo 25
-capoverso 4 LRTV.
-2 La SSR è tenuta a trasmettere quotidianamente in ogni lingua ufficiale almeno una
+buti per ciascuna regione linguistica come segue:
+a.
+
+nel programma televisivo: tre quarti dell’intero tempo d’antenna delle
+trasmissioni redazionali;
+
+b.
+
+in Internet: due terzi delle offerte diffuse solo su Internet.
+
+2 La SSR rende accessibile alle persone ipovedenti la quota più elevata possibile di
+
+trasmissioni diffuse nei primi canali televisivi tra le 18.00 e le 22.30.
+3 La SSR può raggiungere le quote di cui ai capoversi 1 e 2 attraverso un amplia-
+
+mento progressivo.
+4 La SSR è tenuta a trasmettere quotidianamente in ogni lingua ufficiale almeno una
 
 trasmissione informativa elaborata in linguaggio gestuale.
-3 La SSR è tenuta a trasmettere annualmente in ogni regione linguistica almeno
+5 Deve essere sottotitolato almeno un terzo dei programmi televisivi che secondo
 
-24 trasmissioni televisive con descrizione audio per gli ipovedenti.9
-4 I contenuti da sottotitolare e la portata delle altre prestazioni che la SSR deve
-
-fornire, come pure lo scadenziario di attuazione sono fissati in un accordo concluso
-tra la SSR e le associazioni di disabili interessate. Se entro sei mesi dall’entrata in
-vigore della LRTV non si è giunti a un accordo o se l’accordo è denunciato, il
-DATEC stabilisce le prestazioni che la SSR deve fornire.
+l’articolo 25 capoverso 4 LRTV sono offerti nel quadro di una collaborazione tra la
+SSR e altre emittenti.
 6
 7
 8
@@ -261,14 +268,19 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 965).
 RS 443.1
-Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012
-(RU 2012 3667).
+Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018
+(RU 2018 3209).
 
 Radiotelevisione. O
 
 784.401
 
-5 L’UFCOM esamina almeno ogni tre anni la possibilità di aumentare la quota delle
+6 L’offerta destinata alle persone affette da disabilità sensoriali, la portata delle altre
+
+prestazioni che la SSR deve fornire, come pure lo scadenziario di attuazione sono
+fissati in un accordo concluso tra la SSR e le associazioni di disabili interessate. Se
+non si è giunti a un accordo o se l’accordo esistente viene abrogato senza sostituzione, il DATEC stabilisce le prestazioni che la SSR deve fornire.
+7 L’UFCOM esamina almeno ogni tre anni la possibilità di aumentare la quota delle
 
 trasmissioni televisive adattate alle esigenze dei disabili. Se la normativa vigente
 non sembra più adeguata, il DATEC incarica il Consiglio federale di modificarla.
@@ -279,7 +291,6 @@ di altre emittenti televisive
 (art. 7 cpv. 3 e 4 LRTV)10
 
 1 Le emittenti di programmi televisivi nazionali o destinati alle regioni linguistiche
-
 che non trasmettono il loro programma in collaborazione con la SSR sono tenute a
 proporre agli audiolesi e agli ipovedenti almeno una volta alla settimana in orario di
 grande ascolto una trasmissione adattata alle loro esigenze.
@@ -308,25 +319,15 @@ Obblighi di diffusione
 
 a o l’articolo 43 capoverso 1 lettera a LRTV sono tenute a diffondere le seguenti
 informazioni:
+a.
 
 10
 11
 12
 13
 14
-15
-
-a.
 
 comunicati urgenti della polizia;
-
-b.
-
-i seguenti comunicati ai sensi dell’ordinanza del 18 agosto 201015
-sull’allarme (OAll):
-1. comunicati d’allarme ufficiali e le relative istruzioni di comportamento
-nonché comunicati relativi alla revoca dell’allarme e all’allentamento o
-alla revoca delle istruzioni di comportamento,
 
 Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
 (RU 2016 2151).
@@ -336,21 +337,23 @@ Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2
 Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
 Nuovo testo giutsa l’art. 23 cpv. 2 dell’O del 18 ago. 2010 sull’allarme, in vigore dal
 1° gen. 2011 (RU 2010 5179).
-RS 520.12
 
 5
 
 784.401
-2.
-3.
-4.
+b.
 
 Telecomunicazioni
 
-allerte ufficiali di pericoli naturali e notifiche di terremoto dei livelli 4 e
+i seguenti comunicati ai sensi dell’ordinanza del 18 agosto 201015
+sull’allarme (OAll):
+1. comunicati d’allarme ufficiali e le relative istruzioni di comportamento
+nonché comunicati relativi alla revoca dell’allarme e all’allentamento o
+alla revoca delle istruzioni di comportamento,
+2. allerte ufficiali di pericoli naturali e notifiche di terremoto dei livelli 4 e
 5 nonché le relative revoche dell’allerta,
-rettifiche di falsi allarmi,
-annunci di prove delle sirene;
+3. rettifiche di falsi allarmi,
+4. annunci di prove delle sirene;
 
 c.16 una chiamata in servizio pubblica per il servizio attivo ai sensi dell’articolo 3
 dell’ordinanza del 22 novembre 201717 sulla mobilitazione per determinati
@@ -396,21 +399,15 @@ per principio senza modifiche; gli avvisi di temporali possono subire modifiche 
 e.19 in caso di chiamata in servizio pubblica per un servizio attivo, a scadenze
 regolari nelle 24 ore successive.
 5 Il DATEC disciplina i dettagli della diffusione.
-
-Art. 10
-
-Informazione nelle situazioni di crisi
-(art. 8 cpv. 4 LRTV)
-
-1 Se in una situazione di crisi le condizioni tecniche o lo spazio disponibile non
-
-consentono più l’accesso diretto alle fonti d’informazione ufficiali della Confedera16
+15
+16
 17
 18
 19
 
 6
 
+RS 520.12
 Introdotta dall’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi
 d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
 RS 519.2
@@ -421,9 +418,16 @@ d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
 
 Radiotelevisione. O
 
+Art. 10
+
 784.401
 
-zione nella stessa misura per tutte le emittenti, i primi programmi radiofonici della
+Informazione nelle situazioni di crisi
+(art. 8 cpv. 4 LRTV)
+
+1 Se in una situazione di crisi le condizioni tecniche o lo spazio disponibile non
+
+consentono più l’accesso diretto alle fonti d’informazione ufficiali della Confederazione nella stessa misura per tutte le emittenti, i primi programmi radiofonici della
 SSR hanno la priorità.
 2 La Cancelleria federale garantisce che le emittenti non autorizzate abbiano accesso
 
@@ -441,10 +445,7 @@ a.
 
 i riferimenti relativi al programma nel quale sono trasmessi;
 
-b.20
-
-i riferimenti senza carattere pubblicitario relativi a trasmissioni in altri programmi della stessa azienda;
-
+b.20 i riferimenti senza carattere pubblicitario relativi a trasmissioni in altri programmi della stessa azienda;
 c.
 
 i riferimenti relativi al materiale d’accompagnamento trasmessi senza controprestazione e il cui contenuto è in relazione diretta con la trasmissione
@@ -475,7 +476,6 @@ termine «pubblicità».
 1bis Si può eccezionalmente rinunciare al segnale di separazione per gli spot pubbli-
 
 citari di una durata massima di dieci secondi e diffusi isolatamente secondo l’articolo 18 capoverso 1, se tali messaggi sono costantemente e chiaramente riconoscibili mediante la dicitura «pubblicità».21
-
 20
 21
 
@@ -1376,22 +1376,21 @@ della Confederazione
 
 1 I saldi delle quote di partecipazione al canone incassate dalla Confederazione
 
-conformemente all’articolo 68a capoverso 1 lettere b–e e g, nonché all’articolo 109a
-capoversi 1 e 2 LRTV sono esposti nel bilancio della Confederazione.
+conformemente agli articoli 68a e 109a capoversi 1 e 2 LRTV sono esposti nel
+bilancio della Confederazione.53
 2 L’UFCOM pubblica il provento e l’utilizzazione delle quote di partecipazione al
 
 canone secondo il capoverso 1.
-Art. 41
+3 Alla successiva determinazione degli importi del canone, sarà tenuto conto della
 
-Obblighi del concessionario
-(art. 41 cpv. 1 LRTV)
-
-1 Le emittenti titolari di una concessione con partecipazione al canone devono allestire:
+quota dei proventi del canone non utilizzata.54
 
 49
 50
 51
 52
+53
+54
 
 20
 
@@ -1402,11 +1401,22 @@ Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 201
 (RU 2016 2151).
 Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
 (RU 2016 2151).
+Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018
+(RU 2018 3209).
+Introdotto dal n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
 
 Radiotelevisione. O
 
+Art. 41
+
 784.401
 
+Obblighi del concessionario
+(art. 41 cpv. 1 LRTV)
+
+1 Le emittenti titolari di una concessione con partecipazione al canone devono alle-
+
+stire:
 a.
 
 un regolamento interno che definisca la ripartizione dei compiti e le responsabilità;
@@ -1473,19 +1483,20 @@ candidatura.
 
 trasmette alle cerchie interessate tutti i documenti rilevanti per la
 valutazione della candidatura. Il candidato può invocare un interesse privato preponderante e chiedere che determinate indicazioni non siano trasmesse. Al termine della
+
+21
+
+784.401
+
+Telecomunicazioni
+
 procedura, il candidato ha la possibilità di esprimersi sulle osservazioni formulate
 dalle cerchie interessate.
-
 5 Se tra la pubblicazione del concorso pubblico e il rilascio della concessione inter-
 
 vengono cambiamenti straordinari, l’autorità concedente può adeguare, sospendere o
 interrompere la procedura.
-21
-
-784.401
-Art. 4453
-
-Telecomunicazioni
+Art. 4455
 
 Concessioni per programmi di breve durata
 (art. 45 cpv. 2 LRTV)
@@ -1502,6 +1513,41 @@ alle frequenze disponibili.
 4 Le concessioni per i programmi di breve durata possono essere rilasciate segnata-
 
 mente in occasione di un avvenimento importante nella zona di copertura per sostenere le attività di insegnamento e di formazione o nell’ambito di attività giovanili.
+
+Capitolo 4:56
+Accordi sulle prestazioni con agenzie di stampa d’importanza nazionale
+(art. 68a cpv. 1 lett. b LRTV)
+
+Art. 44a
+1 Su domanda, il DATEC può concludere accordi sulle prestazioni con agenzie di
+
+stampa d’importanza nazionale per garantire la cronaca regionale e la fornitura di
+prestazioni di base affidabili in tutte le regioni linguistiche.
+2 La Confederazione può partecipare con un contributo massimo di 2 milioni di
+franchi all’anno ai costi scoperti delle prestazioni aventi diritto al sostegno.
+3 Il sostegno è accordato se l’agenzia tiene una contabilità per settori e se questa
+
+contabilità attesta i costi scoperti dei settori aventi diritto al sostegno.
+4 Esso è finanziato tramite i proventi del canone radiotelevisivo.
+5 L’accordo sulle prestazioni viene concluso ogni volta per una durata di due anni al
+
+massimo.
+6 Sono applicabili le disposizioni della legge del 5 ottobre 199057 sui sussidi.
+
+55
+56
+57
+
+22
+
+Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 965).
+Introdotto dal n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+RS 616.1
+
+Radiotelevisione. O
+
+784.401
 
 Titolo terzo: Trasmissione e preparazione tecnica dei programmi
 Capitolo 1: Disposizioni generali
@@ -1540,21 +1586,10 @@ c.
 
 il segnale di comando per le registrazioni analogiche o digitali;
 
-d.54 i servizi per le persone affette da deficienze sensorie ai sensi degli articoli 7
+d.58
+
+i servizi per le persone affette da deficienze sensorie ai sensi degli articoli 7
 capoversi 3 e 4 e 24 capoverso 3 LRTV;
-53
-54
-
-22
-
-Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 965).
-Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2151).
-
-Radiotelevisione. O
-
-784.401
 
 e.
 
@@ -1576,6 +1611,17 @@ da deficienze sensorie ai sensi degli articoli 7 capoverso 3 e 24 capoverso 3 LR
 
 gie eccezioni all’obbligo di diffusione per i servizi abbinati.
 
+58
+
+Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2151).
+
+23
+
+784.401
+
+Telecomunicazioni
+
 Capitolo 2: Diffusione di programmi via etere
 Sezione 1: Utilizzazione delle frequenze di radiocomunicazione
 Art. 47
@@ -1587,7 +1633,7 @@ diffusione di programmi radiotelevisivi
 1 Il Consiglio federale emana direttive sull’utilizzazione delle frequenze di radio-
 
 comunicazione che, secondo il piano nazionale d’attribuzione delle frequenze
-(art. 25 della L del 30 apr. 199755 sulle telecomunicazioni), sono completamente o
+(art. 25 della L del 30 apr. 199759 sulle telecomunicazioni), sono completamente o
 parzialmente previste per la diffusione di programmi radiotelevisivi, nonché sul
 rilascio di concessioni di radiocomunicazione per tali frequenze.
 2 La Commissione federale delle comunicazioni e le cerchie interessate sono consul-
@@ -1618,8 +1664,6 @@ una quota proporzionale dei costi comuni e dei costi generali.
 
 2 I costi di cui al capoverso 1 sono fissati secondo i seguenti principi:
 
-55
-
 a.
 
 i costi corrispondono alle spese e agli investimenti di un fornitore efficiente;
@@ -1627,14 +1671,6 @@ i costi corrispondono alle spese e agli investimenti di un fornitore efficiente;
 b.
 
 gli impianti sono valutati sulla base di valori contabili;
-
-RS 784.10
-
-23
-
-784.401
-
-Telecomunicazioni
 
 c.
 
@@ -1655,6 +1691,17 @@ del settore.
 
 d’accesso separa contabilmente queste prestazioni da eventuali altre attività e fattura
 separatamente alle emittenti le spese causate dalla diffusione dei programmi. Il
+
+59
+
+24
+
+RS 784.10
+
+Radiotelevisione. O
+
+784.401
+
 fornitore di servizi di telecomunicazione presenta i conti secondo i principi riconosciuti della migliore prassi.
 
 Sezione 2: Contributi alla diffusione di programmi radiofonici
@@ -1670,11 +1717,11 @@ cui spese d’esercizio annue per la diffusione del programma e il trasporto del
 un contributo e le prestazioni computabili come spese.
 3 Il credito disponibile è ripartito tra le emittenti aventi diritto ai contributi in fun-
 
-zione delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffusione del programma e il trasporto del segnale costituiscono la base di calcolo.56
+zione delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffusione del programma e il trasporto del segnale costituiscono la base di calcolo.60
 3bis Un contributo non deve tuttavia superare un quarto di queste spese d’esercizio.
 Se, a causa di questa restrizione, il credito non viene esaurito, la somma rimanente è
 ripartita, secondo il principio di cui al capoverso 3, tra le emittenti aventi diritto ai
-contributi le cui spese d’esercizio non sono ancora state coperte per un quarto.57
+contributi le cui spese d’esercizio non sono ancora state coperte per un quarto.61
 4 Se un’emittente ha diritto a un contributo, l’UFCOM lo fissa annualmente median-
 
 te decisione formale. Se l’emittente non fornisce tempestivamente i dati necessari
@@ -1686,21 +1733,9 @@ capoverso 3, per l’anno in questione l’emittente non ha diritto al contribut
 preventivo per l’anno di contributo, stimate sull’intero anno, costituiscono la base di
 calcolo. Se in base alle spese effettive il contributo versato è eccessivo o insufficiente, si procede a un rimborso o alla riscossione della differenza nell’ambito dei crediti
 disponibili.
-56
-57
-
-24
-
-Nuovo testo giusta il n .I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 965).
-Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-
-Radiotelevisione. O
-
-784.401
 
 Sezione 3: Contributi agli investimenti per nuove tecnologie
-Art. 5058
+Art. 5062
 
 Tecnologie di diffusione degne di promozione
 (art. 58 LRTV)
@@ -1708,6 +1743,23 @@ Tecnologie di diffusione degne di promozione
 1 L’UFCOM può versare contributi per l’introduzione del «Terrestrial Digital Audio
 
 Broadcasting (T-DAB)».
+
+60
+61
+62
+
+Nuovo testo giusta il n .I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 965).
+Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2151).
+
+25
+
+784.401
+
+Telecomunicazioni
+
 2 Il DATEC fissa previamente a partire da quando sono disponibili sufficienti possi-
 
 bilità di finanziamento alternative. A tale scopo tiene conto in particolare della
@@ -1715,7 +1767,7 @@ disponibilità di apparecchi di ricezione e del loro utilizzo.
 3 Contributi agli investimenti per una determinata modalità di diffusione possono
 
 essere versati a un’emittente al massimo per dieci anni.
-Art. 5159
+Art. 5163
 
 Genere e modalità dei contributi
 (art. 58 LRTV)
@@ -1731,7 +1783,7 @@ programma. Sono computabili solo i costi di diffusione, commisurati all’utilit
 
 domande che adempiono le condizioni, nell’anno interessato tutti i contributi sono
 ridotti nella stessa proporzione. Il DATEC può stabilire un ordine di priorità.
-5 È applicabile la legge del 5 ottobre 199060 sui sussidi.
+5 È applicabile la legge del 5 ottobre 199064 sui sussidi.
 
 Capitolo 3: Diffusione su linea
 Art. 52
@@ -1744,11 +1796,6 @@ Programmi di emittenti estere
 devono essere diffusi su linea i programmi diffusi in una lingua nazionale svizzera
 che contribuiscono in modo particolare all’adempimento del mandato di prestazioni
 costituzionale, segnatamente:
-
-58
-59
-60
-
 a.
 
 riferendo in modo approfondito su fenomeni sociali, politici, economici o
@@ -1757,18 +1804,6 @@ culturali nell’ambito di formati redazionali onerosi;
 b.
 
 accordando ampio spazio a produzioni artistiche di film;
-
-Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2151).
-Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2151).
-RS 616.1
-
-25
-
-784.401
-
-Telecomunicazioni
 
 c.
 
@@ -1787,7 +1822,21 @@ temi svizzeri.
 2 I programmi esteri secondo il capoverso 1 e la zona in cui devono essere diffusi su
 
 linea sono elencati nell’allegato.
+
+63
+64
+
+26
+
+Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2151).
+RS 616.1
+
+Radiotelevisione. O
+
 Art. 53
+
+784.401
 
 Numero massimo di programmi con diritto di accesso
 (art. 59 cpv. 3 e 60 cpv. 2 LRTV)
@@ -1802,7 +1851,7 @@ b.
 
 per la diffusione digitale di programmi radiofonici: 50;
 
-c.61 ...
+c.65 ...
 d.
 
 per la diffusione digitale di programmi televisivi: 30.
@@ -1819,30 +1868,11 @@ fondono programmi e raggiungono almeno 100 economie domestiche.
 
 secondo gli articoli 59 e 60 LRTV, se questi vengono diffusi in modalità digitale e
 vengono captati in modalità digitale da una maggioranza preponderante del pubblico. Esso può decidere l’esonero per tutti i programmi o solo per alcuni di essi ed
-estenderlo a tutto il Paese o solo a determinate regioni.62
-2 ...63
-3 ...64
+estenderlo a tutto il Paese o solo a determinate regioni.66
+2 ...67
+3 ...68
 
-Art. 5565
-
-61
-62
-63
-64
-65
-
-26
-
-Abrogata dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-Introdotto dal n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
-Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 965). Abrogato dal n. I dell’O del
-5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-
-Radiotelevisione. O
-
-784.401
+Art. 5569
 
 Capitolo 4: Preparazione tecnica
 Art. 56
@@ -1857,6 +1887,26 @@ zione tecnica diversa da quella dell’emittente, i programmi e i servizi abbina
 
 vizi che servono alla preparazione tecnica dei programmi, il DATEC può dichiarare
 tali norme obbligatorie se è necessario per garantire la pluralità delle opinioni.
+
+65
+66
+67
+68
+69
+
+Abrogata dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
+Introdotto dal n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
+Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
+Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 965). Abrogato dal n. I dell’O del
+5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
+Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
+
+27
+
+784.401
+
+Telecomunicazioni
+
 3 Il fornitore di servizi di telecomunicazione permette all’emittente di gestire le sue
 
 relazioni con la clientela. Essi disciplinano contrattualmente l’attuazione tecnica e
@@ -1865,10 +1915,10 @@ commerciale di tale gestione. Il DATEC può emanare disposizioni tecniche e ammi
 
 ricevuti in relazione all’applicazione del capoverso 3 e in particolare non può trasmetterli ad altre unità aziendali, filiali, imprese partner o a terzi.
 
-Titolo quarto:66 Canone radiotelevisivo
+Titolo quarto:70 Canone radiotelevisivo
 Capitolo 1:
 Canone per le economie domestiche di tipo privato e le collettività
-Art. 5767
+Art. 5771
 
 Importo del canone
 (art. 68a LRTV)
@@ -1903,20 +1953,6 @@ fissa l’inizio del periodo di riscossione in modo scaglionato.
 persona soggetta al canone può chiedere una fattura trimestrale per
 l’economia domestica cui appartiene.
 
-66
-67
-
-Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2151).
-Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017
-(RU 2017 5519).
-
-27
-
-784.401
-
-Telecomunicazioni
-
 3 L’organo di riscossione emette la fattura nel primo mese del periodo di fattura-
 
 zione.
@@ -1931,6 +1967,21 @@ Esigibilità, ricupero, rimborso e prescrizione
 1 Il canone è esigibile 60 giorni dopo l’emissione di una fattura annuale e 30 giorni
 
 dopo l’emissione di una fattura trimestrale.
+
+70
+71
+
+28
+
+Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2151).
+Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017
+(RU 2017 5519).
+
+Radiotelevisione. O
+
+784.401
+
 2 Se l’organo di riscossione ha omesso di fatturare il canone o la fattura risulta
 
 errata, esso procede al ricupero o al rimborso dell’importo corrispondente.
@@ -1985,20 +2036,14 @@ lettera a LRTV.
 
 a.
 
-28
-
 il personale diplomatico, i funzionari consolari, il personale amministrativo e
 tecnico e il personale di servizio delle missioni diplomatiche, delle missioni
 permanenti o di altre rappresentanze presso organizzazioni intergovernative
 e dei posti consolari diretti da funzionari consolari di carriera, se sono titolari
-
-Radiotelevisione. O
-
-784.401
-
 di una carta di legittimazione del Dipartimento federale degli affari esteri
 (DFAE) (carta di legittimazione di tipo B, C, D, E, K rossa, K blu, K viola) e
 non possiedono la cittadinanza svizzera;
+
 b.
 
 i membri dell’alta direzione (carta di legittimazione di tipo B) e i funzionari
@@ -2010,6 +2055,11 @@ c.
 
 le persone autorizzate ad accompagnare una persona di cui alla lettera a o b
 con lo stesso statuto della persona accompagnata, se non possiedono la cittadinanza svizzera.
+29
+
+784.401
+
+Telecomunicazioni
 
 4 Sono esentate dal canone le persone sordocieche purché alla loro economia dome-
 
@@ -2037,7 +2087,7 @@ Presentazione dei conti e revisione
 1 L’organo di riscossione tiene la contabilità e presenta i conti in base a una norma
 
 contabile riconosciuta conformemente all’articolo 962a del diritto delle obbligazioni
-(CO)68 e all’ordinanza del 21 novembre 201269 sulle norme contabili riconosciute.
+(CO)72 e all’ordinanza del 21 novembre 201273 sulle norme contabili riconosciute.
 2 L’organo di riscossione è tenuto a effettuare una revisione ordinaria.
 3 Esso redige una relazione sulla gestione conformemente all’articolo 958 capover-
 
@@ -2045,18 +2095,7 @@ so 2 CO. Sono applicabili i requisiti supplementari conformemente all’articolo
 CO.
 4 L’articolo 961d capoverso 1 CO non è applicabile all’organo di riscossione.
 
-68
-69
-
-RS 220
-RS 221.432
-
-29
-
-784.401
 Art. 64
-
-Telecomunicazioni
 
 Rapporto e vigilanza
 (art. 69d cpv. 2 LRTV)
@@ -2064,6 +2103,12 @@ Rapporto e vigilanza
 1 Entro 30 giorni dalla scadenza del primo, secondo e terzo trimestre l’organo di
 
 riscossione presenta all’UFCOM un rapporto intermedio e alla fine del quarto trimestre un rapporto d’attività contenente almeno i seguenti dati:
+
+72
+73
+
+30
+
 a.
 
 numero delle economie domestiche di tipo privato e delle collettività assoggettate al canone;
@@ -2085,9 +2130,16 @@ e.
 
 numero delle persone impiegate presso l’organo di riscossione.
 
+RS 220
+RS 221.432
+
+Radiotelevisione. O
+
+784.401
+
 2 L’organo di riscossione presenta all’UFCOM la relazione sulla gestione, la rela-
 
-zione di revisione completa dell’ufficio di revisione (art. 728b cpv. 1 CO70) e il
+zione di revisione completa dell’ufficio di revisione (art. 728b cpv. 1 CO74) e il
 conteggio del canone al più tardi entro fine aprile dell’anno successivo.
 3 L’UFCOM approva il conteggio annuo del canone.
 4 L’organo di riscossione consente all’UFCOM di consultare gratuitamente tutti i
@@ -2104,7 +2156,7 @@ e del rapporto d’attività
 (art. 69e cpv. 4 LRTV)
 
 L’organo di riscossione pubblica al più tardi entro fine aprile dell’anno successivo il
-conto annuale (art. 958 cpv. 2 CO71), la relazione di revisione (art. 728b cpv. 2 CO)
+conto annuale (art. 958 cpv. 2 CO75), la relazione di revisione (art. 728b cpv. 2 CO)
 nonché il rapporto d’attività contenente i dati di cui all’articolo 64 capoverso 1.
 Art. 66
 
@@ -2121,22 +2173,10 @@ sulle collettività
 
 1 I Cantoni e i Comuni forniscono all’organo di riscossione:
 
-70
-71
-
-30
-
-RS 220
-RS 220
-
-Radiotelevisione. O
-
-784.401
-
 a.
 
 i dati di cui all’articolo 6 lettere a–h, j, o–s e u della legge del
-23 giugno 200672 sull’armonizzazione dei registri (LArRa);
+23 giugno 200676 sull’armonizzazione dei registri (LArRa);
 
 b.
 
@@ -2152,6 +2192,21 @@ rettifica di forniture di dati lacunose.
 
 zato o tramite i Comuni, i dati sulle economie domestiche di tipo privato e sulle
 collettività di tutte le persone registrate sul proprio territorio.
+
+74
+75
+76
+
+RS 220
+RS 220
+RS 431.02
+
+31
+
+784.401
+
+Telecomunicazioni
+
 4 I dati vanno forniti all’organo di riscossione mensilmente entro i primi tre giorni
 
 lavorativi di ogni mese. Ogni fornitura contiene solo le modifiche sopraggiunte dopo
@@ -2184,7 +2239,7 @@ dati relativi alla carta di legittimazione;
 e.
 
 numero d’assicurato secondo l’articolo 50c della legge federale del
-20 dicembre 194673 sull’assicurazione per la vecchiaia e per i superstiti
+20 dicembre 194677 sull’assicurazione per la vecchiaia e per i superstiti
 (LAVS).
 
 2 I dati vanno forniti all’organo di riscossione mensilmente entro i primi tre giorni
@@ -2193,20 +2248,8 @@ lavorativi di ogni mese tramite la piattaforma informatica e di comunicazione de
 Confederazione. Ogni fornitura contiene l’intera raccolta di dati relativi a ogni
 specificità. L’UFCOM determina in una direttiva gli standard applicabili alla fornitura dei dati e alla rettifica di forniture di dati lacunose.
 
-72
-73
-
-RS 431.02
-RS 831.10
-
-31
-
-784.401
-
-Telecomunicazioni
-
 Capitolo 2: Canone per le imprese
-Art. 67b74
+Art. 67b78
 
 Importo del canone
 (art. 68a cpv. 1 e art. 70 LRTV)
@@ -2216,6 +2259,11 @@ Importo del canone
 imprese ammonta a 500 000 franchi.
 2 Il canone annuo per un’impresa ammonta, in base al livello di cifra d’affari, a:
 Cifra d’affari in franchi
+
+77
+78
+
+32
 
 Canone in franchi
 
@@ -2261,27 +2309,39 @@ da
 
 5 750
 
+RS 831.10
+Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017
+(RU 2017 5519).
+
+365
+
+784.401
+
+Radiotelevisione. O
+
+Cifra d’affari in franchi
+
 e.
 
 Livello 5
-
-da
-
-100 000 000 a 999 999 999
-
-14 240
 
 f.
 
 Livello 6
 
+Art. 67c
+
+da
+
+Canone in franchi
+
+100 000 000 a 999 999 999
+
+14 240
+
 1 000 000 000 e oltre
 
 35 590
-
-Art. 67c
-
-365
 
 Gruppi di imprese assoggettati al canone
 (art. 70 LRTV)
@@ -2296,31 +2356,17 @@ al canone sono sommate tutte le cifre d’affari dei suoi membri.
 3 Il gruppo di imprese assoggettato al canone sottostà all’obbligo di pagare il canone
 
 in vece dei suoi membri. La responsabilità solidale dei membri del gruppo è retta
-dall’articolo 15 capoverso 1 lettera c della legge del 12 giugno 200975 sull’IVA
-(LIVA) e dall’articolo 22 dell’ordinanza del 27 novembre 200976 sull’IVA (OIVA).
-4 L’articolo 13 LIVA e gli articoli 15–20 capoversi 1 e 2 OIVA si applicano per
+dall’articolo 15 capoverso 1 lettera c della legge del 12 giugno 200979 sull’IVA
+(LIVA) e dall’articolo 22 dell’ordinanza del 27 novembre 200980 sull’IVA (OIVA).
+4 L’articolo 13 LIVA nonché gli articoli 15–17, 18 capoversi 1, 2 e 3 lettera a, 19 e
 
-analogia alla costituzione, alle modifiche nella composizione del gruppo, allo scioglimento e alla rappresentanza del gruppo di imprese assoggettato al canone. Le
-domande di costituzione di un gruppo e di entrata in un gruppo, nonché le notifiche
-di uscita da un gruppo e di scioglimento dello stesso sono comunicate per scritto
-all’Amministrazione federale delle contribuzioni (AFC) al più tardi 15 giorni dopo
-l’inizio di un anno civile. Le comunicazioni tardive hanno effetto solo l’anno successivo.
-
-74
-75
-76
-
-32
-
-Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017
-(RU 2017 5519).
-RS 641.20
-RS 641.201
-
-Radiotelevisione. O
-
-784.401
-
+20 capoversi 1 e 2 OIVA si applicano per analogia alla costituzione, alla modifica
+nella composizione del gruppo, allo scioglimento e alla rappresentanza del gruppo
+assoggettato al canone. Le domande di costituzione di un gruppo e di ingresso in un
+gruppo nonché le notifiche di uscita da un gruppo e di scioglimento di un gruppo
+sono comunicate per scritto all’Amministrazione federale delle contribuzioni (AFC)
+al più tardi 15 giorni dopo l’inizio di un anno civile. Le comunicazioni tardive hanno
+effetto solo l’anno successivo.81
 5 La partecipazione a un gruppo di imprese assoggettato al canone presuppone che
 
 l’impresa esoneri per scritto l’AFC dal segreto fiscale nei confronti della rappresentanza del gruppo, se ciò è funzionale alla riscossione e all’incasso del canone.
@@ -2336,8 +2382,27 @@ aggiunto.
 2 La
 
 riunione dei servizi summenzionati è retta dall’articolo 12 capoversi 1 e 2
-LIVA77 e dall’articolo 12 capoverso 1 OIVA78. L’articolo 67c capoversi 2, 4 e 5 si
+LIVA82 e dall’articolo 12 capoverso 1 OIVA83. L’articolo 67c capoversi 2, 4 e 5 si
 applica per analogia.
+79
+80
+81
+82
+83
+
+RS 641.20
+RS 641.201
+Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018
+(RU 2018 3209).
+RS 641.20
+RS 641.201
+
+33
+
+784.401
+
+Telecomunicazioni
+
 3 L’obbligo di pagare il canone spetta alla collettività pubblica alla quale apparten-
 
 gono i servizi riuniti.
@@ -2369,50 +2434,31 @@ b.
 
 abbiano registrato una perdita.
 
-Art. 67g
+Art. 67g84
 
 Versamento del canone
 (art. 70a LRTV)
 
-1 L’AFC versa alla SSR l’intero provento netto del canone riscosso presso le impre-
+1 L’AFC
 
-se.
+versa mensilmente all’UFCOM il provento netto del canone riscosso
+presso le imprese o gli presenta una fattura in caso di eccedenza di oneri.
+
 2 Il provento netto comprende il canone e gli interessi di mora fatturati nell’anno
-
 contabile e considera inoltre:
-77
-78
-
-RS 641.20
-RS 641.201
-
-33
-
-784.401
-
-Telecomunicazioni
 
 a.
 
-l’aumento o la diminuzione delle rettifiche di valore dei crediti (variazione
-del delcredere);
+le perdite su debitori;
 
 b.
 
-la variazione della somma di tutti i crediti sospesi;
+i costi d’esercizio dell’AFC per la riscossione del canone;
 
 c.
 
-le perdite su debitori;
+i rimborsi secondo l’articolo 67f.
 
-d.
-
-i costi d’esercizio dell’AFC per la riscossione del canone.
-
-3 L’AFC versa il provento netto in nove rate, 80 giorni dopo la fatturazione. Nel
-
-gennaio dell’anno successivo viene allestito il conteggio finale riguardante l’anno
-contabile ed effettuato un pagamento finale o emessa una fattura per la SSR.
 Art. 67h
 
 Interesse di mora
@@ -2421,7 +2467,19 @@ Interesse di mora
 L’AFC fattura gli interessi di mora a partire da un importo di almeno 100 franchi.
 Ciò non si applica se il credito viene fatto valere nell’ambito di una procedura
 d’esecuzione forzata. La fattura viene emessa per via elettronica.
+
+84
+
+34
+
+Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018
+(RU 2018 3209).
+
+Radiotelevisione. O
+
 Art. 67i
+
+784.401
 
 Rapporto dell’AFC
 (art. 70c cpv. 2 LRTV)
@@ -2435,10 +2493,7 @@ b.
 
 i crediti fatturati, incassati e sospesi, secondo la categoria tariffaria;
 
-c.
-
-lo stato attuale e la variazione del delcredere;
-
+c.85 ...
 d.
 
 le perdite su debitori;
@@ -2467,8 +2522,6 @@ Capitolo 3: Pubblicazione di cifre relative al canone
 Art. 67j
 1 L’UFCOM pubblica ogni anno:
 
-34
-
 a.
 
 riguardo al canone per le economie domestiche di tipo privato e le collettività e a quello per le imprese, nonché per entrambe in forma consolidata:
@@ -2478,10 +2531,6 @@ riguardo al canone per le economie domestiche di tipo privato e le collettività
 b.
 
 l’utilizzo delle entrate in base allo scopo previsto.
-
-Radiotelevisione. O
-
-784.401
 
 2 L’organo di riscossione e l’AFC forniscono all’UFCOM i dati necessari.
 
@@ -2496,6 +2545,17 @@ Portata del diritto alla sintesi di avvenimenti pubblici
 1 Il diritto alla sintesi di un avvenimento pubblico in Svizzera comprende un contri-
 
 buto di tre minuti al massimo. La durata della sintesi deve essere adeguata all’avvenimento.
+
+85
+
+Abrogata dal n. I dell’O del 29 ago. 2018, con effetto dal 1° ott. 2018 (RU 2018 3209).
+
+35
+
+784.401
+
+Telecomunicazioni
+
 2 Se un avvenimento pubblico composto di diverse parti dura al massimo un giorno,
 
 il diritto alla sintesi non concerne le singole parti, bensì l’evento nel suo insieme. Se
@@ -2503,7 +2563,7 @@ l’avvenimento pubblico supera le 24 ore, tale diritto concerne una sintesi al 
 3 La sintesi può essere diffusa solo al termine dell’avvenimento pubblico o di una
 
 sua parte a sé stante.
-Art. 6979
+Art. 6986
 
 Accesso diretto ad avvenimenti pubblici
 (art. 72 cpv. 3 lett. a LRTV)
@@ -2533,18 +2593,6 @@ esempio in base al loro mandato di prestazioni o allo stretto legame tra l’avv
 
 provvedimenti secondo l’articolo 72 capoverso 4 LRTV. La domanda deve essere
 presentata immediatamente dopo il rifiuto dell’accesso.
-
-79
-
-Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 965).
-
-35
-
-784.401
-
-Telecomunicazioni
-
 5 Nella misura del possibile l’accesso diretto delle emittenti terze deve essere utiliz-
 
 zato in modo tale da non pregiudicare lo svolgimento dell’avvenimento e l’esercizio
@@ -2561,7 +2609,18 @@ deve essere presentata al più tardi 48 ore prima dell’avvenimento.
 2 L’emittente terza assume i costi causati dall’accesso al segnale. Questi costi com-
 
 prendono le spese per gli oneri tecnici e in materia di personale, nonché un indennizzo per i costi supplementari connessi alla concessione del diritto alla sintesi.
+86
+
+36
+
+Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 965).
+
+Radiotelevisione. O
+
 Art. 71
+
+784.401
 
 Libero accesso ad avvenimenti di grande importanza sociale
 (art. 73 cpv. 1 LRTV)
@@ -2599,13 +2658,6 @@ Ricerca mediatica
 1 Di regola, almeno la metà dei proventi della tassa di concessione è utilizzata per
 
 sostenere progetti di ricerca nel settore radiotelevisivo.
-
-36
-
-Radiotelevisione. O
-
-784.401
-
 2 Sono segnatamente sostenuti i progetti di ricerca scientifici i cui risultati fornisco-
 
 no indicazioni sull’evoluzione della radiotelevisione nell’ambito dei programmi,
@@ -2615,6 +2667,12 @@ e al settore di reagire a tali sviluppi.
 sono di regola attribuiti sulla base di un concorso pubblico; l’UFCOM può fissare
 temi prioritari e determinare la quota massima di un contributo rispetto ai costi
 computabili di un progetto di ricerca.
+
+37
+
+784.401
+
+Telecomunicazioni
 
 Capitolo 3: Fondazione per la ricerca sull’utenza radiotelevisiva
 (art. 78 - 81 LRTV)
@@ -2655,12 +2713,6 @@ b.
 sono considerati fondamentali e devono essere messi a disposizione a prezzi
 volti a coprire le spese secondo l’articolo 79 capoverso 2 LRTV.
 
-37
-
-784.401
-
-Telecomunicazioni
-
 Titolo sesto:
 Autorità indipendente di ricorso in materia radiotelevisiva
 Art. 75
@@ -2678,7 +2730,14 @@ Nomina e sorveglianza degli organi di mediazione
 
 Il regolamento dell’Autorità di ricorso (art. 85 cpv. 2 LRTV) disciplina i particolari
 della nomina e dell’attività dei tre organi di mediazione e la loro vigilanza.
+
+38
+
+Radiotelevisione. O
+
 Art. 77
+
+784.401
 
 Spese di procedura degli organi di mediazione
 (art. 93 cpv. 5 LRTV)
@@ -2689,7 +2748,7 @@ lo 93 capoverso 5 LRTV.
 2 Essi fatturano alle emittenti interessate le spese di procedura in base al tempo
 
 impiegato.
-3 La tariffa oraria è di 230 franchi.80
+3 La tariffa oraria è di 230 franchi.87
 
 Titolo settimo: Emolumenti amministrativi
 Art. 78
@@ -2700,7 +2759,7 @@ Principio
 1 Gli emolumenti amministrativi riscossi secondo l’articolo 100 LRTV sono calco-
 
 lati in funzione del tempo impiegato.
-2 La tariffa oraria è di 210 franchi.81
+2 La tariffa oraria è di 210 franchi.88
 3 Per la determinazione della tassa di concessione è riscosso un emolumento ammi-
 
 nistrativo se con il suo comportamento l’emittente genera un onere straordinario.
@@ -2709,21 +2768,6 @@ nistrativo se con il suo comportamento l’emittente genera un onere straordinar
 fiche della fattispecie secondo l’articolo 2, l’UFCOM riscuote un emolumento
 amministrativo se con il suo comportamento l’emittente genera un onere superiore al
 semplice rilevamento.
-
-80
-81
-
-38
-
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3849).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5855).
-
-Radiotelevisione. O
-
-784.401
-
 5 Per il disbrigo delle richieste è riscosso un emolumento amministrativo se esso
 
 comporta un onere straordinario. L’UFCOM ne informa previamente la persona
@@ -2737,16 +2781,31 @@ Riduzione dell’emolumento amministrativo
 
 il rilascio, la modifica o la soppressione di una concessione relativa
 all’emittenza di un programma radiotelevisivo si applica una tariffa oraria ridotta, di
-84 franchi.82
+84 franchi.89
 
 2 Possono beneficiare di una riduzione supplementare dell’emolumento amministra-
 
 tivo di cui al capoverso 1 e di una riduzione degli emolumenti relativi allo svolgimento di altre attività:
 a.
 
-le emittenti cui è stata rilasciata una concessione per la diffusione di un programma senza pubblicità;
+87
+88
+89
 
+le emittenti cui è stata rilasciata una concessione per la diffusione di un programma senza pubblicità;
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3849).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5855).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5855).
+
+39
+
+784.401
 b.
+
+Telecomunicazioni
 
 le emittenti che provano di avere ricavi d’esercizio inferiori a 1 milione
 di franchi. I ricavi d’esercizio comprendono le entrate legate alle attività
@@ -2759,30 +2818,39 @@ Applicabilità dell’ordinanza generale sugli emolumenti
 (art. 100 LRTV)
 
 Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre
-200483 sugli emolumenti.
+200490 sugli emolumenti.
 
 Titolo ottavo: Disposizioni finali
-Capitolo 1: Esecuzione e abrogazione del diritto previgente84
-Art. 80a85
+Capitolo 1: Esecuzione e abrogazione del diritto previgente91
+Art. 80a92
 
 Esecuzione
-(art. 103 e 104 cpv. 2 LRTV)86
+(art. 103 e 104 cpv. 2 LRTV)93
 
 1 Il DATEC emana le disposizioni amministrative e tecniche.
 2 L’UFCOM è autorizzato a concludere accordi internazionali riguardanti questioni
 
 tecniche o amministrative che rientrano nel campo di applicazione della presente
-ordinanza.87
+ordinanza.94
+3 L’UFCOM è autorizzato a rappresentare la Confederazione in seno a organismi
 
-82
-83
-84
-85
-86
-87
+internazionali.95
+Art. 81
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5855).
+Diritto previgente: abrogazione
+
+L’ordinanza del 6 ottobre 199796 sulla radiotelevisione è abrogata.
+
+90
+91
+92
+93
+94
+95
+96
+
+40
+
 RS 172.041.1
 Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
 Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
@@ -2790,23 +2858,16 @@ Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 201
 (RU 2016 2151).
 Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
 (RU 2016 2151).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2151).
+[RU 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531,
+2006 959 4395]
 
-39
+Radiotelevisione. O
 
 784.401
 
-Telecomunicazioni
-
-3 L’UFCOM è autorizzato a rappresentare la Confederazione in seno a organismi
-
-internazionali.88
-Art. 81
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 6 ottobre 199789 sulla radiotelevisione è abrogata.
-
-Capitolo 2:90
+Capitolo 2:97
 Disposizioni transitorie relative alla modifica del 25 maggio 2016
 Sezione 1:
 Utilizzazione delle eccedenze delle quote di partecipazione al canone
@@ -2834,12 +2895,6 @@ tecnico–finanziario, purché esse contribuiscano all’adempimento del mandato
 prestazioni.
 2 Il sostegno è accordato in particolare a:
 
-88
-89
-90
-
-40
-
 a.
 
 collaboratori che fruiscono di offerte di istituti esterni di formazione e formazione continua e istituti e organizzazioni vicini al giornalismo e ai media;
@@ -2853,15 +2908,6 @@ media, permettono ai loro collaboratori di seguire internamente una formazione o
 c.
 
 emittenti radiofoniche complementari senza scopo di lucro che costantemente formano diversi praticanti allo stesso tempo e per questo impiegano personale qualificato;
-Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2151).
-[RU 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531,
-2006 959 4395]
-Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-
-Radiotelevisione. O
-
-784.401
 
 d.
 
@@ -2876,8 +2922,16 @@ l’organizzazione di seminari per la formazione continua, innanzitutto nel sett
 
 segnatamente:
 a.
+97
 
 i costi dei corsi per offerte ai sensi del capoverso 2 lettera a;
+Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+
+41
+
+784.401
+
+Telecomunicazioni
 
 b.
 
@@ -2931,12 +2985,6 @@ canone ammonta al massimo all’80 per cento delle loro spese computabili.
 
 articolo non disponga diversamente.
 
-41
-
-784.401
-
-Telecomunicazioni
-
 Sezione 2: Passaggio dal canone di ricezione al canone radiotelevisivo
 Art. 86
 
@@ -2945,9 +2993,22 @@ Data del passaggio
 
 1 Il nuovo canone radiotelevisivo subentrerà al canone di ricezione (cambiamento di
 
-sistema) il 1° gennaio 2019.91
-2 Fino al cambiamento di sistema, l’Ufficio svizzero di riscossione del canone radiotelevisivo (organo di riscossione attuale) riscuote il canone di ricezione conformemente al diritto previgente (art. 58–70 e 101 della LF del 24 marzo 200692 sulla
-radiotelevisione [LRTV 2006], nonché art. 57–67 previgenti93).
+sistema) il 1° gennaio 2019.98
+2 Fino al cambiamento di sistema, l’Ufficio svizzero di riscossione del canone radiotelevisivo (organo di riscossione attuale) riscuote il canone di ricezione conforme-
+
+98
+
+42
+
+Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017
+(RU 2017 5519).
+
+Radiotelevisione. O
+
+784.401
+
+mente al diritto previgente (art. 58–70 e 101 della LF del 24 marzo 200699 sulla
+radiotelevisione [LRTV 2006], nonché art. 57–67 previgenti100).
 3 Il canone radiotelevisivo è riscosso a partire dal cambiamento di sistema.
 
 Art. 87
@@ -2959,7 +3020,7 @@ Ultima fatturazione del canone di ricezione in base al sistema attuale
 2 Negli ultimi dodici mesi prima del cambiamento di sistema, l’organo di riscossione
 
 attuale fattura il canone per il tempo rimanente secondo lo scaglionamento in vigore
-(art. 60a cpv. 294).
+(art. 60a cpv. 2101).
 3 Per la fatturazione e l’esigibilità si applicano le seguenti modalità:
 
 a.
@@ -2990,24 +3051,7 @@ riscossione del canone e sono esigibili entro 30 giorni.
 3 Una parte delle economie domestiche di tipo privato e delle collettività riceve già
 
 una fattura su 12 mesi. L’esigibilità è disciplinata nell’articolo 59 capoverso 1.
-91
-92
-93
-94
-
-42
-
-Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017
-(RU 2017 5519).
-RU 2007 737
-RU 2007 787 6657, 2010 5219, 2014 3849
-RU 2010 5219
-
-Radiotelevisione. O
-
 Art. 89
-
-784.401
 
 Fornitura di dati da parte dei Comuni e dei Cantoni
 (art. 69g LRTV)
@@ -3020,6 +3064,20 @@ relativi a tutte le specificità.
 2 L’organo di riscossione conferma all’autorità competente per la fornitura di dati
 
 che quest’ultima è avvenuta conformemente alle prescrizioni legali e in modo tecnicamente ineccepibile o segnala eventuali mancanze riscontrate.
+99
+100
+101
+
+RU 2007 737
+RU 2007 787 6657, 2010 5219, 2014 3849
+RU 2010 5219
+
+43
+
+784.401
+
+Telecomunicazioni
+
 3 Un contributo conformemente all’articolo 69g capoverso 4 LRTV ammonta al
 
 massimo a:
@@ -3065,11 +3123,8 @@ Consegna di dati per l’esenzione dall’obbligo di pagare il canone
 1 Al più tardi 18 mesi dopo l’entrata in vigore della presente disposizione, l’organo
 
 di riscossione attuale mette a disposizione del nuovo organo di riscossione i seguenti
-dati relativi alle persone esentate dal canone (art. 64 previgente95), purché i dati
+dati relativi alle persone esentate dal canone (art. 64 previgente102), purché i dati
 siano disponibili:
-
-95
-
 a.
 
 cognome e nome;
@@ -3086,18 +3141,11 @@ d.
 
 lingua della corrispondenza;
 
-RU 2007 787 6657
-
-43
-
-784.401
 e.
-
-Telecomunicazioni
 
 cognome e nome delle persone che appartengono alla stessa economia domestica della persona esentata dal canone.
 
-2 I dettagli sono disciplinati dall’articolo 66 capoverso 3 previgente96.
+2 I dettagli sono disciplinati dall’articolo 66 capoverso 3 previgente103.
 
 Art. 92
 
@@ -3107,7 +3155,19 @@ Fine del sistema del canone di ricezione
 1 A partire dal cambiamento di sistema, per le fattispecie che si sono verificate fino
 
 al cambiamento di sistema, comprese le competenze, continueranno ad applicarsi gli
-articoli 68–70 e 101 capoverso 1 LRTV 200697 nonché gli articoli 57–67 previgenti98 della presente ordinanza, sempre che il presente articolo non disponga diversamente.
+102
+103
+
+44
+
+RU 2007 787 6657
+RU 2007 787
+
+Radiotelevisione. O
+
+784.401
+
+articoli 68–70 e 101 capoverso 1 LRTV 2006104 nonché gli articoli 57–67 previgenti105 della presente ordinanza, sempre che il presente articolo non disponga diversamente.
 2 Dopo il cambiamento di sistema, per un periodo limitato il DATEC può affidare la
 
 riscossione dei canoni di ricezione e i compiti a essa correlati all’organo di riscossione attuale o a un altro organo esterno.
@@ -3122,7 +3182,7 @@ scossione riprende gli attestati di carenza dei beni per i canoni non ancora pag
 6 Il
 
 termine di prescrizione per il canone di ricezione continua ad essere retto
-dall’articolo 61 capoverso 3 previgente 99.
+dall’articolo 61 capoverso 3 previgente 106.
 
 7 Le spese sostenute dagli organi esterni e dall’UFCOM conformemente ai capoversi
 
@@ -3142,25 +3202,23 @@ civile, la classificazione nelle categorie tariffarie si basa sulla cifra d’af
 2 Nel primo anno, l’AFC fattura per via elettronica il canone nel primo mese dopo il
 
 cambiamento di sistema a tutte le imprese assoggettate al canone, per le quali sono
-96
-97
-98
-99
+disponibili le informazioni necessarie per la loro classificazione in una categoria
+tariffaria. Alle altre imprese l’AFC invia una fattura per via elettronica non appena
+dispone delle informazioni necessarie.
 
-44
+104
+105
+106
 
-RU 2007 787
 RU 2007 737
 RU 2007 787 6657, 2010 5219, 2014 3849
 RU 2007 787
 
-Radiotelevisione. O
+45
 
 784.401
 
-disponibili le informazioni necessarie per la loro classificazione in una categoria
-tariffaria. Alle altre imprese l’AFC invia una fattura per via elettronica non appena
-dispone delle informazioni necessarie.
+Telecomunicazioni
 
 Sezione 3:
 Economie domestiche di tipo privato senza apparecchi di ricezione
@@ -3208,22 +3266,23 @@ apparecchi multifunzionali, se sono equivalenti agli apparecchi di cui alla
 lettera a per quanto concerne la varietà dei programmi captabili e la qualità
 di ricezione.
 
-45
-
-784.401
 Art. 96
-
-Telecomunicazioni
 
 Notifica di un apparecchio di ricezione
 (art. 109c cpv. 4 LRTV)
 
 1 Un apparecchio di ricezione di cui all’articolo 109c capoverso 4 LRTV deve essere
-
 notificato per scritto all’organo di riscossione.
 2 Ogni componente maggiorenne di un’economia domestica di tipo privato è respon-
 
 sabile della notifica.
+
+46
+
+Radiotelevisione. O
+
+784.401
+
 3 L’obbligo di pagare il canone decorre dal primo giorno del mese successivo alla
 
 predisposizione all’uso o alla messa in funzione di un apparecchio di ricezione.
@@ -3232,7 +3291,7 @@ predisposizione all’uso o alla messa in funzione di un apparecchio di ricezion
 di riscossione informa l’UFCOM delle nuove economie domestiche
 assoggettate al canone e dei relativi componenti.
 
-Capitolo 2a:100
+Capitolo 2a:107
 Disposizione transitoria relativa alla modifica del 25 ottobre 2017
 (art. 45 cpv. 1bis LRTV)
 
@@ -3249,21 +3308,22 @@ a causa delle mutate condizioni di fatto o di diritto.
 Capitolo 3: Entrata in vigore
 (art. 114 cpv. 2 LRTV)
 
-Art. 97101
+Art. 97108
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-100
-101
-
-46
+107
+108
 
 Introdotto dal n. I dell’O del 25 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 5931).
 Originario art. 83.
 
-Radiotelevisione. O
+47
 
 784.401
-Allegato 1102
+
+Telecomunicazioni
+
+Allegato 1109
 (art. 38 lett. a)
 
 Emittenti radiofoniche con mandato di prestazioni e
@@ -3323,19 +3383,19 @@ ne di frequenza massima di +/–75 kHz con un tasso di deviazione massimo del 10
 per cento nella gamma tra i +/–75 kHz e i +/–85 kHz e una potenza di modulazione
 (potenza del segnale multiplex) massima di +3 dBr. Per le misurazioni di questi
 
-102
+109
+
+48
 
 Introdotto dal n. II cpv. 1 dell’O del 4 lug. 2007 (RU 2007 3555). Aggiornato dai n. II
 delle O del 5 nov. 2014 (RU 2014 3849), del 25 mag. 2016 (RU 2016 2151) e del 25 ott.
 2017, in vigore dal 1° dic. 2017 (RU 2017 5931).
 
-47
+Radiotelevisione. O
 
 784.401
 
-Telecomunicazioni
-
-parametri va applicata la raccomandazione UIT-R SM.1268-3103 dell’Unione internazionale delle telecomunicazioni.
+parametri va applicata la raccomandazione UIT-R SM.1268-3110 dell’Unione internazionale delle telecomunicazioni.
 2bis La deviazione di frequenza va misurata per una durata di almeno 20 minuti e il
 valore di picco va determinato in un intervallo di tempo di al massimo 10 secondi.
 Per la distribuzione cumulativa occorre applicare il metodo di misurazione 1E-5.
@@ -3381,18 +3441,18 @@ numero 4 garantiscono la ricezione stazionaria, portatile e mobile di regola di 
 buona o sufficiente. Nell’intera zona di copertura locale o regionale è garantita
 possibilmente su tutto il territorio una sufficiente qualità di copertura e ricezione.
 
-103
-
-48
+110
 
 Il testo di questa raccomandazione è disponibile in francese o inglese all’indirizzo
 www.itu.int.
 
+49
+
 784.401
 
-Radiotelevisione. O
-
 3.3
+
+Telecomunicazioni
 
 Rinuncia alle frequenze OUC
 
@@ -3472,16 +3532,16 @@ Verbier; autostrada A9 Sion – Evionnaz
 Regione Alto Vallese
 Emittente:
 1
-49
 
-784.401
+50
+
+Radiotelevisione. O
 
 Concessione:
 Zone di copertura:
 Nucleo:
 
-Telecomunicazioni
-
+784.401
 con mandato di prestazioni e partecipazione al canone
 Alto Vallese fino a Sierre, autostrada A9 Salgesch – Sion
 valle del Rodano da Fiesch a Salgesch; Comuni Stalden,
@@ -3536,13 +3596,14 @@ Zone di copertura: circondari La Sarine, See e Sense; autostrada A 12
 Thörishaus – Berna-Forsthaus, autostrada A1 Kerzers –
 Berna-Forsthaus
 
-50
+51
 
-Radiotelevisione. O
+784.401
 
 Nucleo:
 
-784.401
+Telecomunicazioni
+
 agglomerato Friburgo; Comuni Morat e Kerzers; autostrada A1 Morat – Berna-Brünnen, autostrada A12
 Friburgo – Thörishaus
 
@@ -3611,16 +3672,15 @@ Emittente:
 con mandato di prestazioni e partecipazione al canone
 Concessione:
 
-51
+52
 
-784.401
+Radiotelevisione. O
 
 Zone di copertura:
 
 Nucleo:
 
-Telecomunicazioni
-
+784.401
 circondari Fraubrunnen, Burgdorf, Trachselwald, Konolfingen, Signau e Entlebuch; circondari Wangen e Aarwangen a sud della strada cantonale Herzogenbuchsee –
 Langenthal; parte sud del circondario di Willisau, delimitato dalla strada cantonale Huttwil – Ettiswil; Comune di
 Wolhusen; autostrada A6/A1 Thun-Nord – BernaWankdorf – Schönbühl nonché i Comuni che si trovano a
@@ -3655,8 +3715,6 @@ Nucleo:
 
 16.
 
-52
-
 1
 con mandato di prestazioni
 Cantone Argovia; circondari Gösgen, Olten (SO) e
@@ -3678,10 +3736,9 @@ tratta Lenzburg – Wohlen
 agglomerati Aarau, Lenzburg, Baden-Brugg e OltenNucleo:
 Zofingen (senza i Comuni a ovest della linea Trimbach –
 Rothrist); autostrada A1 da Aarburg – Wettingen/Baden
+53
 
 784.401
-
-Radiotelevisione. O
 
 17.
 
@@ -3690,6 +3747,8 @@ Emittenti:
 Concessione:
 Zone di copertura:
 Nucleo:
+
+Telecomunicazioni
 
 2
 con mandato di prestazioni
@@ -3741,6 +3800,8 @@ Nucleo:
 
 21.
 
+54
+
 1 (programma complementare senza scopo di lucro)
 con mandato di prestazioni e partecipazione al canone
 agglomerato di Lucerna; Cantone Obvaldo (senza Comune Lungern)
@@ -3752,16 +3813,13 @@ Emittente:
 con mandato di prestazioni
 Concessione:
 
-53
-
-784.401
+Radiotelevisione. O
 
 Zone di copertura:
 
 Nucleo:
 
-Telecomunicazioni
-
+784.401
 Cantoni Zugo e Nidvaldo e Svitto (senza circondari Höfe
 e March); circondari Lucerna, Willisau, Sursee, Hochdorf (LU), circondari Affoltern (ZH) e Muri (AG);
 Comune Engelberg; autostrada A2 Beckenried – Altdorf;
@@ -3814,20 +3872,21 @@ Emittenti:
 Concessione 1:
 Concessione 2
 
-54
-
 2
 con mandato di prestazioni
 programma complementare senza scopo di lucro con
 mandato di prestazioni e partecipazione al canone
 
-Radiotelevisione. O
+55
+
+784.401
 
 Zone di copertura:
 
 Nucleo:
 
-784.401
+Telecomunicazioni
+
 circondari Zurigo, Dietikon, Dielsdorf (senza i Comuni a
 nord della linea Otelfingen – Steinmaur – Neerach),
 Bülach (senza i Comuni a nord di Hochfelden e Bülach
@@ -3874,6 +3933,8 @@ Zone di copertura:
 Nucleo:
 28.
 
+56
+
 1
 con mandato di prestazioni e partecipazione al canone
 Cantone Sciaffusa; circondari Diessenhofen (TG) e
@@ -3891,11 +3952,9 @@ Zone di copertura: agglomerato di Sciaffusa
 città di Sciaffusa
 Nucleo:
 
-55
+Radiotelevisione. O
 
 784.401
-
-Telecomunicazioni
 
 29.
 
@@ -3955,12 +4014,11 @@ media conformemente all’art. 36 cpv. 2 ORTV
 Zone di copertura: città di S. Gallo
 città di S. Gallo
 Nucleo:
-
-56
-
-Radiotelevisione. O
+57
 
 784.401
+
+Telecomunicazioni
 
 32.
 
@@ -4010,13 +4068,13 @@ agglomerati Lugano e Chiasso – Mendrisio; autostrada
 Nucleo:
 A2 Monte Ceneri – Chiasso
 
-57
+58
 
 784.401
 
-Telecomunicazioni
+Radiotelevisione. O
 
-Allegato 2104
+Allegato 2111
 (art. 38 lett. b)
 
 Emittenti televisive regionali con partecipazione
@@ -4076,22 +4134,22 @@ Regione Arco giurassiano
 Zona di copertura: Cantoni Jura e Neuchâtel; circondari La Neuveville,
 Courtelary, Moutier (BE), Grandson e Yverdon (VD)
 
-104
+111
 
 Introdotto dal n. II cpv. 1 dell’O del 4 lug. 2007 (RU 2007 3555). Aggiornato dai n. II
 dell’O del 15 giu. 2012 (RU 2012 3667) e del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3849).
 
-58
+59
 
-Radiotelevisione. O
+784.401
 
 5.
 
 Regione Berna
 Zona di copertura:
 
-784.401
+Telecomunicazioni
 
 Cantone Berna (senza circondari La Neuveville, Courtelary e Moutier); circondari Soletta, Lebern, Wasseramt;
 Bucheggberg (SO), See, Sense, Gruyères, Sarine, La
@@ -4151,9 +4209,11 @@ Interno; circondari Arbon e Bischofszell (TG)
 Regione Svizzera sud orientale
 Zona di copertura: Cantoni Grigioni e Glarona; circondari elettorali Sarganserland e Werdenberg (SG)
 
-59
+60
 
 784.401
+
+Radiotelevisione. O
 
 Diffusione:
 
@@ -4174,15 +4234,13 @@ Oneri:
 
 13.
 
-60
-
-Telecomunicazioni
+61
 
 784.401
 
-Radiotelevisione. O
+Telecomunicazioni
 
-Allegato 3105
+Allegato 3112
 (art. 52 cpv. 2)
 
 Elenco dei programmi esteri che devono essere diffusi su linea
@@ -4218,17 +4276,11 @@ Rai Uno
 Nella lingua della rispettiva regione linguistica:
 –
 
-105
+112
+
+62
 
 Euronews
 
 Nuovo testo giusta il n. II dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 965).
-
-61
-
-784.401
-
-62
-
-Telecomunicazioni
