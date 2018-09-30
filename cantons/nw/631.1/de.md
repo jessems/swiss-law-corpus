@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/65100/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/65104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Seen
 
 1 Der Strandboden an den Seen ist Bestandteil des öffentlichen Gewässers; wo keine Grundbuchvermessung besteht, gilt der mittlere Hochwasserstand als Grenze.
 
-Stand: 1. Juni 2018
+Stand: 1. Oktober 2018
 
 1
 
@@ -153,7 +153,7 @@ Begriffsbestimmung
 1 Der Wasserbau umfasst die Korrektion bestehender und die Erstellung
 neuer Gewässer.
 
-Stand: 1. Juni 2018
+Stand: 1. Oktober 2018
 
 3
 
@@ -176,6 +176,16 @@ Art. 12
 Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes und der
 Ufer nötigen Arbeiten, insbesondere Reinigung oder Ausbaggerung des
 Bettes, Schneiden des Ufergebüsches sowie kleinere Wiederherstellungsarbeiten und Ausbesserungen des Bettes und der Ufer.
+Art. 12a
+
+Kataster der Gefahrengebiete und Abflusskorridore28
+
+1 Der Kanton führt einen Kataster für diejenigen Gebiete, bei denen die
+Errichtung oder Änderung von Bauten oder Anlagen zu einer Gefährdung
+von Menschen, Tieren oder Sachen durch Gewässer führen kann.
+2 Der Kataster bedarf der Genehmigung des Regierungsrates und ist öffentlich einsehbar.
+3 Bei der baubewilligungspflichtigen Errichtung oder Änderung von Bauten oder Anlagen in Gefahrengebieten und Abflusskorridoren ist nachzuweisen, dass Art. 132 des Planungs- und Baugesetzes (PBG)7 aus wasserbaulicher Sicht eingehalten ist.
+
 2.
 
 Wasserbau
@@ -192,9 +202,15 @@ Gewässer sind zuständig:
 2 Mit Bewilligung des Regierungsrates können an Stelle der Gemeinden
 Bodenverbesserungsgenossenschaften oder Private öffentliche Gewässer korrektionieren oder neu anlegen.
 3 Projektierung und Durchführung von Wasserbauarbeiten durch Gemeinden, Bodenverbesserungsgenossenschaften oder Private haben im
+
+4
+
+Wasserrechtsgesetz, WRG
+
+631.1
+
 Einvernehmen mit den für Wasserbau und Gewässerschutz zuständigen
 Direktionen zu erfolgen.18
-
 Art. 14
 
 2. Einwendungsverfahren23
@@ -204,13 +220,6 @@ durch die geplanten Wasserbauarbeiten bedingten Veränderungen im
 Gelände sind durch Aussteckungen kenntlich zu machen.
 2 Während der Auflagefrist von 20 Tagen kann gegen Wasserbauprojekte für die Engelbergeraa beim Kanton und gegen solche für die übrigen
 öffentlichen Gewässer bei der Gemeinde Einwendung erhoben werden.27
-
-4
-
-Wasserrechtsgesetz, WRG
-
-631.1
-
 3 Über die Einwendungen entscheidet der Regierungsrat beziehungsweise der Gemeinderat.24
 4 Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz25.24
 
@@ -239,7 +248,14 @@ sofern ein freihändiger Erwerb ausser Betracht fällt, im Landumlegungsoder Ent
 2 Für den Landerwerb ist unter Vorbehalt der bundesrechtlichen Bestimmungen das in der Strassengesetzgebung4 festgesetzte Verfahren
 sinngemäss anwendbar.
 
+Stand: 1. Oktober 2018
+
+5
+
+631.1
 Art. 18
+
+Wasserrechtsgesetz, WRG
 
 Private Gewässer, Bewilligungspflicht
 
@@ -247,18 +263,54 @@ Die Korrektion bestehender und die Erstellung neuer privater Gewässer,
 die Einfluss auf das Einzugsgebiet, die Wasserführung oder die Wasserstandsverhältnisse öffentlicher Gewässer ausüben, bedürfen der Bewilligung des Regierungsrates.
 Art. 18a
 
-Gewässerraum18
+Gewässerraum28
+1. Begrenzung
 
-Bei der Verbauung oder der Korrektion eines Gewässers ist der Gewässerraum im Rahmen des Bauprojektes festzulegen.
+1 Der Gewässerraum beträgt für Fliessgewässer mit einer Gerinnesohle
+von mehr als 15 m natürlicher Breite mindestens die Breite der Gerinnesohle plus insgesamt 30 m.
+2 Die Uferlinie des Vierwaldstädtersees ergibt sich aus seiner horizontalen
+Begrenzung bei einem Wasserstand von 434.00 m.ü.M. Bei der Revitalisierung von Seeufern wird die Uferlinie an die veränderten Verhältnisse
+angepasst; seeseitig bleibt der Gewässerraum jedoch durch die Uferlinie
+vor der Revitalisierung begrenzt.
+3 Die Direktion legt die Uferlinie bei den übrigen Seen gestützt auf dem
+regelmässig wiederkehrenden höchsten Wasserstand im Einzelfall fest.
 
-Stand: 1. Juni 2018
+Art. 18b
 
-5
+2. Festlegung bei Verbauung oder Korrektion
+eines Gewässers
 
-631.1
-3.
+1 Bei der Verbauung oder der Korrektion eines Gewässers hat die Bewilligungsinstanz den Gewässerraum festzulegen, wenn:
+1. die Festlegung eines solchen gemäss Bundesrecht erforderlich ist
+und keine Gewässerraumzone ausgeschieden ist; oder
+2. der Gewässerraum abweichend von der Gewässerraumzone festgelegt werden soll.
+2 Die Festlegung der Gewässerräume bedarf der Zustimmung der Direktion.
+
+Art. 18c
+
+Abflusswege
+
+7
+1 Als Abflusswege gelten die gemäss Planungs- und Baugesetzgebung
+festgelegten Abflusswegzonen.
+2 In Sondernutzungsplanungsverfahren, Wasserbauverfahren und Baubewilligungsverfahren können die Abflusswege mit Zustimmung der Direktion festgelegt werden, wenn:
+1. kein Gewässerraum festzulegen ist und keine Abflusswegzone ausgeschieden ist; oder
+
+6
 
 Wasserrechtsgesetz, WRG
+
+2.
+
+631.1
+
+die Abflusswege abweichend von der Abflusswegzone festgelegt
+werden sollen.
+
+3 Für die Abflusswege gelten die Bau- und Nutzungsbeschränkungen
+gemäss den Bestimmungen zur Abflusswegzone.
+
+3.
 
 Gewässerunterhalt
 
@@ -294,7 +346,11 @@ Buoholzbach zuständig.10
 durch die Unterhaltspflichtigen vorzunehmen; in wichtigen Fällen ist die
 Zustimmung der zuständigen Direktion einzuholen.
 
-6
+Stand: 1. Oktober 2018
+
+7
+
+631.1
 
 Wasserrechtsgesetz, WRG
 
@@ -307,8 +363,6 @@ NUTZUNG DER GEWÄSSER
 Allgemein
 
 Art. 22
-
-631.1
 
 Gemeingebrauch
 1. oberirdische Gewässer
@@ -344,18 +398,16 @@ Ansprüche des Kantons oder Dritter vorbehalten.
 Art. 26
 1
 
+8
+
 2. Verleihungsbedürftige Nutzungen
 a) Nutzungsarten
 
 Einer Verleihung durch den Regierungsrat bedürfen:
 
-Stand: 1. Juni 2018
-
-7
+Wasserrechtsgesetz, WRG
 
 631.1
-
-Wasserrechtsgesetz, WRG
 
 1.10 die Fortleitung von Quellwasser oder Grundwasser über die Kantonsgrenze sowie Wasserentnahmen aus dem Vierwaldstättersee,
 die nicht der Versorgung der Uferkantone mit Trink- oder Brauchwasser dienen;
@@ -388,37 +440,32 @@ Art. 28
 3. Bewilligungspflichtige Nutzungen
 
 Der Bewilligung des Regierungsrates bedürfen insbesondere:
-1. ...11
+1.11 ...
 2. die Nutzung von Privatgewässern zur Krafterzeugung;
 3. die Ableitung oder Veränderung des Abflusses einer Quelle oder eines andern privaten Gewässers, sofern:
 a) das Wasser schon bisher für den häuslichen, landwirtschaftlichen oder gewerblichen Gebrauch eines grösseren Personenkreises benützt wurde;
 
-8
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
-
-b)
-c)
-4.
-5.
-6.
-7.
-8.
+9
 
 631.1
+b)
+c)
+
+Wasserrechtsgesetz, WRG
 
 das Wasser für die Erhaltung der Fruchtbarkeit des Bodens in
 einem grösseren Umkreis unentbehrlich ist;
 dadurch der Wasserstand oder Wasserlauf eines öffentlichen
 Gewässers in erheblicher Weise beeinflusst wird;
 
-...18
-...18
-...18
-das Erstellen von Brücken, Stegen, Uferschutzmauern, Stützmauern
+4.18 ...
+5.18 ...
+6.18 ...
+7. das Erstellen von Brücken, Stegen, Uferschutzmauern, Stützmauern
 und dergleichen an öffentlichen Gewässern;
-die Abweichung von genehmigten Plänen sowie der Umbau von bewilligungspflichtigen Anlagen.
-
+8. die Abweichung von genehmigten Plänen sowie der Umbau von bewilligungspflichtigen Anlagen.
 Art. 29
 
 4. Aufsicht
@@ -444,14 +491,13 @@ widerspricht; die Projektierungsbewilligung ist zu befristen.
 4 Die Ergebnisse der Messungen, Markierungen, Sondierungen und
 Pumpversuche sowie übrigen Untersuchungen sind der zuständigen Direktion vorzulegen.
 
-Stand: 1. Juni 2018
-
-9
-
-631.1
-Art. 31
+10
 
 Wasserrechtsgesetz, WRG
+
+Art. 31
+
+631.1
 
 Veröffentlichung des Verleihungsgesuches23
 
@@ -493,13 +539,14 @@ Verleihung
 Die Verleihung verschafft dem Beliehenen nach Massgabe ihres Inhalts
 sowie der gegenwärtigen und zukünftigen Gesetzgebung ein wohlerworbenes Recht auf die Nutzung des Gewässers.
 
-10
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
-
-Art. 36
+11
 
 631.1
+Art. 36
+
+Wasserrechtsgesetz, WRG
 
 2. Erteilung
 
@@ -531,14 +578,13 @@ des Wassers sowie Schutz des Grundwassers und des Landschaftsbildes.
 4 Der Bewerber ist vor dem Verleihungsbeschluss über die Verleihungsbedingungen anzuhören; nach dem Beschluss ist ihm eine angemessene
 Frist zur Annahme der Verleihung anzusetzen.
 
-Stand: 1. Juni 2018
-
-11
-
-631.1
-Art. 39
+12
 
 Wasserrechtsgesetz, WRG
+
+Art. 39
+
+631.1
 
 5. Dauer
 
@@ -581,13 +627,15 @@ Art. 42
 
 Soweit die Verleihung nichts anderes bestimmt, verfügt der Regierungsrat, ob der Beliehene nach Erlöschen der Verleihung den früheren Zu-
 
-12
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
+13
 
 631.1
 
-stand wieder herzustellen hat und welche Sicherungsarbeiten vorzunehmen sind; die Arbeiten sind im Einvernehmen mit der zuständigen Direktion auszuführen.
+Wasserrechtsgesetz, WRG
+
+stand wiederherzustellen hat und welche Sicherungsarbeiten vorzunehmen sind; die Arbeiten sind im Einvernehmen mit der zuständigen Direktion auszuführen.
 Art. 42a
 
 Streitigkeiten24
@@ -611,7 +659,7 @@ wenn dies im unbestreitbaren öffentlichen Interesse liegt.
 dinglichen Rechte sowie der entgegenstehenden privaten und öffentlichen Nutzungsrechte.
 3 Soweit nicht eidgenössische Enteignungsvorschriften anzuwenden
 sind, richtet sich die Enteignung nach dem kantonalen Recht; Art. 10 und
-18 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung 6 finden
+18 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung6 finden
 als kantonales Recht Anwendung.
 
 3.
@@ -625,13 +673,11 @@ Veröffentlichung der Bewilligungsgesuche23
 1 Bewilligungsgesuche sind durch die Direktion mit den zugehörigen
 Beilagen in den betroffenen Gemeinden während 20 Tagen öffentlich aufzulegen.
 
-Stand: 1. Juni 2018
-
-13
-
-631.1
+14
 
 Wasserrechtsgesetz, WRG
+
+631.1
 
 2 Die Auflage ist durch die Direktion im Amtsblatt zu veröffentlichen mit
 der Aufforderung, allfällige Einwendungen wegen Verletzung öffentlicher
@@ -672,11 +718,13 @@ Bauaufsicht und Überwachung der Anlagen
 2 Die Anlagen dürfen nicht in Betrieb gesetzt werden, bevor sie durch
 die zuständige Direktion abgenommen worden sind; die teilweise Nutzung vor Vollendung der ganzen Nutzungsanlagen darf erst nach Genehmigung durch die zuständige Direktion erfolgen.
 
-14
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
+15
 
 631.1
+
+Wasserrechtsgesetz, WRG
 
 3 Die zuständige Direktion überwacht die Aufrechterhaltung des verleihungsmässigen Zustandes der Bauten und Anlagen; für die Überwachung kann es die Erstellung besonderer Einrichtungen verlangen, und
 die Inhaber von Verleihungen sind verpflichtet, die Ergebnisse eigener
@@ -715,14 +763,13 @@ Löscheinrichtungen der Gemeinden
 
 Die Gemeinden sind unter Vorbehalt des Bundesrechts befugt, ohne Entschädigungspflicht auf eigene Kosten Löscheinrichtungen mit den Nutzungsanlagen in Verbindung zu setzen und im Brandfall oder für Proben
 zu benützen, sofern dies ohne erhebliche Schädigung möglich ist.
-Stand: 1. Juni 2018
-
-15
-
-631.1
-Art. 52
+16
 
 Wasserrechtsgesetz, WRG
+
+Art. 52
+
+631.1
 
 Haftung
 
@@ -731,7 +778,7 @@ beseitigen; im Falle einer Gefährdung kann der Regierungsrat Sicherungsmassnahm
 2 Wird den Anordnungen des Regierungsrates nicht oder ungenügend
 Folge geleistet, kann er nach fruchtloser Mahnung und Fristansetzung
 die erforderlichen Arbeiten auf Kosten des Nutzungsberechtigten ausführen lassen.
-3 Der Nutzungsberechtigte haftet im übrigen für den aus Bau, Bestand
+3 Der Nutzungsberechtigte haftet im Übrigen für den aus Bau, Bestand
 und Betrieb der Nutzungsanlage entstehenden Schaden nach den zivilrechtlichen Vorschriften; der Kanton kann hiefür von keiner Seite in Anspruch genommen werden.
 
 Art. 53
@@ -753,10 +800,11 @@ oder durch entsprechende Sachleistung zu ersetzen.
 3 Wird die Wassernutzung durch äussere Ereignisse oder durch Verschulden Dritter geschädigt oder behindert, hat der Berechtigte keinen
 Anspruch auf Schadenersatz durch den Kanton.
 
-16
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
+17
 
+631.1
 5.
 
 Wasserrechts- und Grundwasserverzeichnis
@@ -764,7 +812,7 @@ Wasserrechts- und Grundwasserverzeichnis
 Art. 55
 1
 
-631.1
+Wasserrechtsgesetz, WRG
 
 Verzeichnis
 1. Wasserrechte
@@ -813,14 +861,13 @@ zu Beginn des folgenden Jahres im Amtsblatt zu veröffentlichen.
 meldenden Resultate von Grundwasserbohrungen laufend zu ergänzen;
 sie unterliegt der Auflagepflicht gemäss Abs. 1 nicht.
 
-Stand: 1. Juni 2018
-
-17
-
-631.1
-Art. 58
+18
 
 Wasserrechtsgesetz, WRG
+
+Art. 58
+
+631.1
 
 Wirkung des Wasserrechts- und Grundwasserverzeichnisses
 
@@ -858,13 +905,14 @@ Schutzzone
 Zur Verhütung von Wasserverunreinigungen kann der Gemeinderat die
 Errichtung von Schutzzonen anordnen.
 
-18
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
-
-Art. 62
+19
 
 631.1
+Art. 62
+
+Wasserrechtsgesetz, WRG
 
 2. Entschädigung
 
@@ -911,13 +959,11 @@ Gemeinde die Hauptleitungen des Wasserversorgungsnetzes auf eigene
 Kosten.
 2 Die Erstellung der Zweigleitungen und der Hauszuleitungen ist im Reglement über die Wasserversorgung zu ordnen.
 
-Stand: 1. Juni 2018
-
-19
-
-631.1
+20
 
 Wasserrechtsgesetz, WRG
+
+631.1
 
 3 Der Inhaber der Wasserversorgung kann von den Grundeigentümern
 oder Inhabern von Baurechten nach erteilter Anschlussbewilligung im
@@ -958,13 +1004,14 @@ Schifffahrt
 
 Art. 71 – 73 ...14
 
-20
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
-
-V.
+21
 
 631.1
+V.
+
+Wasserrechtsgesetz, WRG
 
 FINANZIELLE BESTIMMUNGEN
 
@@ -999,14 +1046,13 @@ dem Grad der Verursachung.
 3 Können sich die Pflichtigen nicht einigen, legt der Regierungsrat die
 Kostenaufteilung mittels Verfügung fest.
 
-Stand: 1. Juni 2018
-
-21
-
-631.1
-Art. 77
+22
 
 Wasserrechtsgesetz, WRG
+
+Art. 77
+
+631.1
 
 4. Wasserbaumassnahmen
 
@@ -1049,13 +1095,14 @@ Die beitragsberechtigten Kosten richten sich nach dem Bundesrecht.
 
 2 Zur Berechnung der beitragsberechtigten Kosten sind die Nutzenabgeltungen gemäss Art. 79e Abs. 1 und 2 sowie Beiträge gestützt auf andere gesetzliche Grundlagen in Abzug zu bringen; nicht in Abzug zu bringen sind Nutzenabgeltungen gemäss Art. 79e Abs. 3.
 
-22
+Stand: 1. Oktober 2018
 
-Wasserrechtsgesetz, WRG
-
-Art. 79b
+23
 
 631.1
+Art. 79b
+
+Wasserrechtsgesetz, WRG
 
 4. Höhe
 a) Grundsatz
@@ -1092,18 +1139,18 @@ Art. 79e
 
 5. Nutzenabgeltung
 
-1 Entsteht für Dritte aus Massnahmen zusätzlich zum Schutz vor Hochwasser ein besonderer Nutzen, ist dieser abzugelten.
+Entsteht für Dritte aus Massnahmen zusätzlich zum Schutz vor Hochwasser ein besonderer Nutzen, ist dieser abzugelten.
+1
+
 2 Werden Bauten und Anlagen infolge einer Wasserbaumassnahme
 umgebaut, haben sich die Eigentümerinnen und Eigentümer im Umfang
 des besonderen Nutzens zu beteiligen; der besondere Nutzen bemisst
 
-Stand: 1. Juni 2018
-
-23
-
-631.1
+24
 
 Wasserrechtsgesetz, WRG
+
+631.1
 
 sich nach dem Umfang des heutigen Neuwerts der bisherigen Baute oder
 Anlage abzüglich des Zeitwerts.
@@ -1138,13 +1185,16 @@ wird nach den bundesrechtlichen Bestimmungen ermittelt.
 entschuldbaren Gründen nicht benützt, kann der Regierungsrat den Wasserzins auf Gesuch hin angemessen ermässigen; natürlicher Wassermangel gibt keinen Anspruch auf Ermässigung.
 
 Art. 82
-24
 
 2. Ausnahme21
 
-Wasserrechtsgesetz, WRG
+Stand: 1. Oktober 2018
+
+25
 
 631.1
+
+Wasserrechtsgesetz, WRG
 
 1 Die öffentlichen Wasserversorgungsunternehmen sind von der Wasserzinspflicht befreit.
 2 Die Wasserzinsen für die Nutzung der Wasserkraft durch das Elektrizitätswerk Nidwalden werden gemäss Art. 5 des Elektrizitätswerkgesetzes22 geregelt.
@@ -1181,15 +1231,13 @@ Vollzug des Gesetzes
 
 Art. 87
 
+26
+
 2. durch die Gemeinden
 
-Stand: 1. Juni 2018
-
-25
+Wasserrechtsgesetz, WRG
 
 631.1
-
-Wasserrechtsgesetz, WRG
 
 Die Gemeinden regeln im Rahmen der Gesetzgebung die Zuständigkeiten zur Erfüllung der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
 Art. 88
@@ -1233,13 +1281,15 @@ finden unter Vorbehalt der wohlerworbenen Rechte auf alle bestehenden
 Gewässernutzungen Anwendung.
 Art. 93
 
-26
-
 2. ohne Verleihung anerkannte Anlagen
 
-Wasserrechtsgesetz, WRG
+Stand: 1. Oktober 2018
+
+27
 
 631.1
+
+Wasserrechtsgesetz, WRG
 
 1 Die folgenden Nutzungsanlagen werden ohne Verleihungsurkunden
 anerkannt:
@@ -1273,14 +1323,13 @@ Art. 96
 Die Kosten der bis zum 31. Dezember 1967 durchgeführten Wasserbauarbeiten an der Engelbergeraa und den Einmündungen von Steinibach
 und Buoholzbach sind nach den Vorschriften der bisherigen Gesetzgebung zu tragen; auf den genannten Zeitpunkt ist eine Kostenabrechnung
 zu erstellen.
-Stand: 1. Juni 2018
-
-27
-
-631.1
-Art. 97
+28
 
 Wasserrechtsgesetz, WRG
+
+Art. 97
+
+631.1
 
 6. Rechtsmittel
 
@@ -1324,13 +1373,15 @@ Grundbuch anmerken lassen.
 
 Art. 99
 
-28
-
 Genehmigung durch den Bundesrat
 
-Wasserrechtsgesetz, WRG
+Stand: 1. Oktober 2018
+
+29
 
 631.1
+
+Wasserrechtsgesetz, WRG
 
 Die Einführungsbestimmungen dieses Gesetzes zum Bundesgesetz betreffend die Wasserbaupolizei und die Vorschriften über die Anmerkung
 der öffentlichrechtlichen Beschränkungen des Grundeigentums im
@@ -1393,14 +1444,13 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 Kraft seit 1. Januar 2007
 2
 
-Stand: 1. Juni 2018
-
-29
-
-631.1
-17
+30
 
 Wasserrechtsgesetz, WRG
+
+631.1
+
+17
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92;
 in Kraft seit 1. Januar 2008
@@ -1430,6 +1480,11 @@ seit 1. Januar 2017
 27
 Fassung gemäss Landratsbeschluss vom 28. Februar 2018, A 2018, 427, 981; in Kraft
 seit 1. Juni 2018
+28
+Fassung gemäss Landratsbeschluss vom 13. Juni 2018, A 2018, 1109, 1623; in Kraft
+seit 1. Oktober 2018
 18
 
-30
+Stand: 1. Oktober 2018
+
+31
