@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "539e"
-title: "Rahmenreglement für die Institute der Universität Luzern"
+title: "Rahmenreglement für die Institute und Zentren der Universität Luzern"
 lang: "de"
-version: "2006-10-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539e/versions/2319/show_as_json"
+version: "2018-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539e/versions/3297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9905"
 format: "lexwork"
 ---
 
 539e
 
-Rahmenreglement<br>für die Institute der Universität Luzern
+Rahmenreglement<br>für die Institute und Zentren der Universität Luzern
 
-vom 09.04.2003 (Stand 01.10.2006)
+vom 20.09.2018 (Stand 01.10.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -27,149 +27,164 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Vorliegendes Rahmenreglement stellt Mindestvorschriften für die inhaltliche und formale Gestaltung der einzelnen Institutsreglemente im Sinne von § 21 des Universitätsstatuts[^2] auf.
+<sup>1</sup> Das vorliegende Rahmenreglement stellt Mindestvorschriften für die Organisation und Leitung von Instituten und Zentren der Universität Luzern auf.
 
 ###### § 2 Begriffe
 
-<sup>1</sup> Als Institute im Sinne dieses Reglements gelten
+<sup>1</sup> Institute und Zentren sind öffentlich-rechtliche Organisationseinheiten der Universität ohne eigene Rechtspersönlichkeit. Sie dienen der themenbezogenen Vernetzung und Koordination der Forschung mehrerer Professuren und nehmen folgende Aufgaben wahr:
 
-- a. ausschliesslich von der Universität getragene Institute ohne Drittbeteiligung,
-- b. Institute mit struktureller Beteiligung dritter, nicht akademischer Organisationen.
+- a. Durchführung von Forschung in einem bestimmten Wissenschaftsbereich,
+- b. Wissenschaftliche Zusammenarbeit innerhalb der Universität Luzern sowie mit anderen in- und ausländischen Universitäten und Forschungseinrichtungen,
+- c. Vermittlung von Forschungsschwerpunkten nach aussen sowie Förderung des Diskurses zwischen Wissenschaft, Politik und Praxis.
 
-# 2 Gründung und Organisation neuer Institute
+<sup>2</sup> Weiter können Institute und Zentren insbesondere:
+
+- a. Tagungen und andere wissenschaftliche Veranstaltungen durchführen,
+- b. universitäre Lehre und Weiterbildung anbieten,
+- c. Drittmittel einwerben.
+
+<sup>3</sup> Institute sind auf allgemeine Forschungsgebiete ausgerichtet, Zentren auf spezifische.
+
+# 2 Organisation von Instituten und Zentren
 
 ###### § 3 Gründung
 
-<sup>1</sup> Die Gründung neuer Institute erfolgt gemäss § 16 Universitätsgesetz[^3] durch den Universitätsrat.
+<sup>1</sup> Institute und Zentren werden auf Antrag der beteiligten Fakultäten und des Senats durch den Universitätsrat errichtet.[^2]
 
-<sup>2</sup> … \*
+<sup>2</sup> Institute und Zentren sind einer oder mehreren Fakultäten der Universität Luzern zuzuordnen.[^3]
 
-###### § 4 Organisationsform
+<sup>3</sup> Institute und Zentren regeln insbesondere Zweckbestimmung, Aufgaben, Organisation und Finanzen in einem Organisationsreglement. Das Reglement sowie dessen Änderungen werden von den beteiligten Fakultäten erlassen.
 
-<sup>1</sup> Die Institute sind gemäss § 12 Universitätsgesetz öffentlich-rechtlich und als Organisationseinheiten der Universität zu organisieren.
+###### § 4 Zusammensetzung
 
-###### § 5 Zuordnung
+<sup>1</sup> Institute bestehen aus mindestens drei, Zentren aus mindestens zwei universitätsinternen stimmberechtigten Mitgliedern mit Ordinariat oder Extraordinariat.
 
-<sup>1</sup> Die Institute sind einer oder mehreren Fakultäten zuzuordnen.
+<sup>2</sup> Die Mitglieder eines Instituts oder Zentrums der Universität Luzern können aus einer oder mehreren Fakultäten stammen.
 
-<sup>2</sup> Im Falle der Zuordnung zu mehreren Fakultäten wird das Institut einer dieser Fakultäten administrativ unterstellt.
+<sup>3</sup> Stimmberechtigte Mitglieder der Universität Luzern benötigen ein Doktorat oder eine noch höhere Qualifikation.
 
-###### § 5a \* Geschäftsleitender Ausschuss
+<sup>4</sup> Über die Aufnahme und den Ausschluss von stimmberechtigten Mitgliedern entscheiden die jeweiligen Fakultäten. Die Fristen für einen Austritt eines stimmberechtigten Mitglieds regelt das Organisationsreglement. Die Mitgliedschaft endet automatisch mit dem Ende des Arbeitsverhältnisses an der Universität Luzern.
 
-<sup>1</sup> Jedes Institut verfügt über einen Geschäftsleitenden Ausschuss. Dieser besteht aus
+<sup>5</sup> Institute und Zentren können eine administrative Leiterin oder einen administrativen Leiter anstellen. Diese oder dieser ist Mitglied des Instituts oder Zentrums.
 
-- a. dem Präsidenten oder der Präsidentin,
-- b. den Mitgliedern der Institutsleitung, wobei das geschäftsführende Mitglied das Stimmrecht und allfällige weitere Mitglieder beratende Stimme haben,
-- c. einem oder zwei Vertretern oder Vertreterinnen der Dozentenschaft,
-- d. einem oder zwei weiteren fachkundigen Mitgliedern.
+<sup>6</sup> Institute und Zentren können auch Personen ausserhalb der Universität Luzern als Mitglieder aufnehmen. Dabei stellen die universitätsinternen stimmberechtigten Mitglieder die Mehrheit. Über Ausnahmen entscheiden die zuständigen Fakultäten.
 
-<sup>2</sup> Die Fakultätsversammlung wählt den Präsidenten oder die Präsidentin und die übrigen Mitglieder des Geschäftsleitenden Ausschusses mit Ausnahme der Mitglieder der Institutsleitung. Sie achtet darauf, dass die Mitglieder der Universität Luzern über die Mehrheit der Stimmen verfügen. Die Wahl bedarf der Genehmigung durch den Rektor oder die Rektorin.
+###### § 5 Organe
 
-<sup>3</sup> Der Geschäftsleitende Ausschuss
+<sup>1</sup> Institute und Zentren weisen folgende Organe auf:
 
-- a. erlässt das Institutsreglement; dieses unterliegt der Genehmigung durch den Rektor oder die Rektorin,
-- b. bestimmt auf Antrag der Institutsleitung Arbeitsprogramm und Arbeitsplan des Instituts und überwacht die gesamte Tätigkeit sowie die Geschäftsführung des Instituts,
-- c. genehmigt Budget, Jahresrechnung und Jahresbericht,
-- d. wählt die Mitglieder der Institutsleitung.
+- a. die Mitgliederversammlung,
+- b. die Instituts- oder Zentrumsleitung.
 
-###### § 6 Institutsleitung \*
+<sup>2</sup> Sofern alle Mitglieder eines Instituts oder Zentrums zugleich Mitglieder der Instituts- oder Zentrumsleitung sind, kommen letzterer die Zuständigkeiten der Mitgliederversammlung zu.
 
-<sup>1</sup> Jedes Institut verfügt über eine Institutsleitung, die aus einem Direktor oder einer Direktorin oder mehreren Direktoren oder Direktorinnen beziehungsweise Institutsleitern oder Institutsleiterinnen besteht. \*
+<sup>3</sup> Institute und Zentren können einen wissenschaftlichen Beirat bestellen.
 
-<sup>2</sup> Die Institutsleitung konstituiert sich selbst. Sie kann für die administrative Leitung einen oder mehrere Geschäftsführer oder Geschäftsführerinnen bestellen, die nicht der Institutsleitung angehören müssen.
+###### § 6 Mitgliederversammlung
 
-<sup>3</sup> Die Organisation der Institutsleitung ist im Institutsreglement zu regeln. \*
+<sup>1</sup> Die Mitgliederversammlung besteht aus allen stimmberechtigten Mitgliedern. Sie ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist und die universitätsinternen stimmberechtigten Mitglieder die Mehrheit stellen. Vorbehalten bleiben Beschlüsse auf dem Zirkularweg, welche zu ihrer Gültigkeit eine Stimmabgabe durch alle stimmberechtigten Mitglieder erfordern.
 
-<sup>4</sup> Die wissenschaftliche Leitung des Instituts hat ein ordentlicher oder ausserordentlicher Professor oder eine ordentliche oder ausserordentliche Professorin der Universität Luzern inne. Zur Förderung des wissenschaftlichen Nachwuchses können Mitglieder des akademischen Mittelbaus an der wissenschaftlichen Leitung beteiligt werden.
+<sup>2</sup> Die Teilnahme von nicht stimmberechtigten Mitgliedern regelt das Organisationsreglement.
 
-###### § 7 Institutsrat
+<sup>3</sup> Die Mitgliederversammlung beschliesst mit einfacher Mehrheit, soweit sich aus dem Organisationsreglement nichts anderes ergibt. Bei Stimmengleichheit fällt die oder der Vorsitzende der Instituts- oder Zentrumsleitung den Stichentscheid.
 
-<sup>1</sup> Bei erheblicher finanzieller Mitbeteiligung von Dritten am Institut kann ein Institutsrat bestellt werden.
+<sup>4</sup> Die ordentliche Mitgliederversammlung wird von der Instituts- oder Zentrumsleitung einberufen. Die stimmberechtigten Mitglieder können jederzeit ausserordentliche Mitgliederversammlungen einberufen.
 
-<sup>2</sup> Die Schaffung weiterer Organe, wie namentlich einer Fördergesellschaft oder eines Vereins, ist möglich.
+<sup>5</sup> Die Mitgliederversammlung ist vorbehältlich der Kompetenzzuweisungen an die Instituts- oder Zentrumsleitung zuständig für alle Beschlüsse des Instituts oder Zentrums; die folgenden Zuständigkeiten sind unentziehbar:
 
-<sup>3</sup> In jedem Falle ist dem bestimmenden Einfluss der Universität im Institutsrat Beachtung zu schenken.
+- a. Anträge auf Änderungen des Organisationsreglements zuhanden der beteiligten Fakultäten,
+- b. Wahl der Mitglieder der Instituts- oder Zentrumsleitung sowie der oder des Vorsitzenden der Instituts- oder Zentrumsleitung; die Wahlen bedürfen der Genehmigung durch die beteiligten Fakultäten,
+- c. Aufnahme und Ausschluss von Mitgliedern; die Aufnahme bzw. der Ausschluss von stimmberechtigten Mitgliedern bedarf der Genehmigung durch die beteiligten Fakultäten,
+- d. Wahl einer administrativen Leiterin oder eines administrativen Leiters,
+- e. Genehmigung von Leistungsauftrag und Berichten zuhanden der Fakultäten,
+- f. Genehmigung von Budget und Jahresrechnung einschliesslich der Kenntnisnahme des internen Kontrollberichts (Management Letter) der Verwaltungsdirektion,
+- g. Oberaufsicht über die Instituts- bzw. Zentrumsleitung,
+- h. Entscheid über Massnahmen beim Vorliegen von Interessenkonflikten einzelner Mitglieder oder der Instituts- oder Zentrumsleitung sowie über Sanktionen, falls die Interessenkonflikte nicht vorgängig aufgezeigt wurden.
 
-###### § 8 Institutsreglemente
+###### § 7 Instituts- oder Zentrumsleitung
 
-<sup>1</sup> Die einzelnen Institutsreglemente ordnen insbesondere die Aufgaben, die Zweckbestimmung, die Organisation, das Personal sowie die Finanzen des Instituts und seiner Organe.
+<sup>1</sup> Die Instituts- oder Zentrumsleitung besteht aus mehreren stimmberechtigten Mitgliedern, wovon mindestens zwei über ein Ordinariat oder Extraordinariat an der Universität Luzern verfügen. Die universitätsinternen Mitglieder stellen die Mehrheit der professoralen Mitglieder.
 
-# 3 Aussenbeziehungen der Institute
+<sup>2</sup> Ein Mitglied mit Ordinariat oder Extraordinariat an der Universität übt den Vorsitz der Instituts- oder Zentrumsleitung aus. Die Amtszeit der oder des Vorsitzenden der Instituts- oder Zentrumsleitung beträgt zwei Jahre; Wiederwahl ist möglich.
 
-###### § 9 Auftritt nach aussen
+<sup>3</sup> Die Instituts- oder Zentrumsleitung beschliesst mit einfacher Mehrheit, soweit sich aus dem Organisationsreglement nichts anderes ergibt. Bei Stimmengleichheit fällt die oder der Vorsitzende der Instituts- oder Zentrumsleitung den Stichentscheid.
 
-<sup>1</sup> Die Institute werden durch ihre Institutsleitung und – nach Massgabe der im Reglement oder durch Beschluss der Institutsleitung geregelten Geschäftsführungsbefugnis – durch die geschäftsführenden Personen nach aussen vertreten.
+<sup>4</sup> Die Instituts- oder Zentrumsleitung
 
-<sup>2</sup> Institute ohne Drittbeteiligung treten unter Nennung der Universität und der Fakultät auf und verwenden zusätzlich zum Logo der Universität gegebenenfalls ein Institutslogo.
+- a. koordiniert die Tätigkeiten des Instituts oder Zentrums,
+- b. kann Weisungen für den Betrieb des Instituts oder Zentrums erlassen,
+- c. ist verantwortlich für die Finanzen des Instituts oder Zentrums, insbesondere erstellt sie das Budget und die Jahresrechnung,
+- d. ist zuständig für das Berichtswesen und stellt die Berichte jährlich den beteiligten Fakultäten zur Verfügung.
 
-<sup>3</sup> Institute mit struktureller Beteiligung dritter, nicht akademischer Organisationen agieren lediglich auf akademischer Stufe und im universitären Bereich unter Nennung der Universität und der Fakultät.
+<sup>5</sup> Die oder der Vorsitzende der Instituts- oder Zentrumsleitung ist gegenüber der administrativen Leiterin bzw. dem administrativen Leiter weisungsberechtigt.
+
+###### § 8 Wissenschaftlicher Beirat
+
+<sup>1</sup> Der wissenschaftliche Beirat besteht aus fachkundigen Persönlichkeiten, die aktiv zur Erfüllung der Aufgaben des Instituts oder Zentrums beitragen.
+
+<sup>2</sup> Die Mitgliederversammlung beschliesst über die Aufnahme und den Ausschluss von Mitgliedern des Beirats.
+
+<sup>3</sup> Die oder der Vorsitzende des Instituts oder Zentrums beruft den wissenschaftlichen Beirat ein.
+
+# 3 Finanzen, Personal und Corporate Design
+
+###### § 9 Finanzen
+
+<sup>1</sup> Die finanzielle Führung von Instituten und Zentren erfolgt gemäss den Grundsätzen des Rechnungswesens der Universität. Insbesondere werden
+
+- a. Institute und Zentren als Kostenstellen geführt,
+- b. Aufwand und Ertrag in der Rechnungslegung der Universität dargestellt.
+
+<sup>2</sup> Institute und Zentren finanzieren sich insbesondere durch
+
+- a. jährliche Beiträge der Universität im Rahmen der Fakultätsbudgets,
+- b. Forschungsdrittmittel,
+- c. Beiträge und Zuwendungen von Gemeinwesen, Organisationen, Unternehmen und Privatpersonen,
+- d. Honorare und andere Entgelte für Dienstleistungen und Veröffentlichungen,
+- e. Gebühren von Teilnehmerinnen und Teilnehmern an Veranstaltungen.
+
+<sup>3</sup> Der Abschluss von Drittmittelverträgen unterliegt den Richtlinien zur Annahme von privaten Drittmitteln der Universität Luzern.
+
+<sup>4</sup> Die Offenlegung von Donationen erfolgt gemäss Praxis der Universität.
 
 ###### § 10 Eingehen von Verpflichtungen und Haftung
 
-<sup>1</sup> Die Institutsleitung geht im Rahmen des Budgets Verpflichtungen ein.
+<sup>1</sup> Die Instituts- oder Zentrumsleitung kann im Rahmen der vorhandenen finanziellen Mittel Verpflichtungen eingehen. Mehrjährige Verpflichtungen bedürfen der Genehmigung durch die Dekanin bzw. den Dekan der beteiligten Fakultäten.
 
-<sup>2</sup> Für längerfristige Verpflichtungen ist der Rektor oder die Rektorin beziehungsweise der Universitätsrat zuständig.
+<sup>2</sup> Die Mitglieder des Instituts oder Zentrums arbeiten im Rahmen ihrer Anstellung an der Universität für das Institut oder Zentrum. Für die Instituts- oder Zentrumsleitung werden keine zusätzlichen Entschädigungen ausbezahlt. Vorbehalten bleiben Entschädigungen für Dozierendenleistungen im Rahmen der Weiterbildung.
 
-# 4 Finanzen und Personal
+###### § 11 Personal
 
-###### § 11 Finanzen
+<sup>1</sup> Die Anstellung des Personals wird auf der Grundlage des Personalrechts des Kantons bzw. der Universität vorgenommen. Dies gilt auch für Anstellungen, welche durch Drittmittel oder selbst generierte Einnahmen finanziert werden.
 
-<sup>1</sup> Die finanzielle Führung der Institute erfolgt gemäss den Grundsätzen des Rechnungswesens der Universität. Insbesondere werden Aufwand und Ertrag der Institute in der Rechnungslegung der Universität dargestellt.
+<sup>2</sup> Wissenschaftliche und administrative Mitarbeiterinnen und Mitarbeiter werden unter Vorbehalt der Zuständigkeiten der Rektorin bzw. des Rektors von der Instituts- oder Zentrumsleitung angestellt.
 
-<sup>2</sup> Die Institute werden als Kostenstellen gemäss den Grundsätzen der Vollkostenrechnung geführt.
+###### § 12 Corporate Design
 
-<sup>3</sup> Der Abschluss von Drittmittelverträgen durch die Institute ist erwünscht und erfolgt nach vorgängiger Absprache mit dem Rektor oder der Rektorin. Er oder sie verfügt über ein Einspracherecht ab Fr. 50 000.–.
+<sup>1</sup> Die Vorgaben des Corporate Design der Universität Luzern gelten auch für die Institute und Zentren. Der Auftritt erfolgt unter dem Logo der Universität Luzern. Details sind mit der Öffentlichkeitsarbeit abzusprechen.
 
-###### § 12 Personal
+<sup>2</sup> Die Institute und Zentren sind in die Website der Universität Luzern integriert.
 
-<sup>1</sup> Die Anstellung des Personals wird auf der Grundlage des Personalrechts des Kantons beziehungsweise der Universität vorgenommen.
+# 4 Schlussbestimmungen
 
-<sup>2</sup> Die Mitglieder der Institutsleitung und der Geschäftsführung können an allfälligen Entschädigungen für Dienstleistungen, die sie selber erbracht haben, beteiligt werden. Der Geschäftsleitende Ausschuss bestimmt den Beteiligungssatz; dieser darf 70 Prozent nicht übersteigen. Die Bestimmungen über Nebentätigkeiten bleiben vorbehalten. \*
+###### § 13 Bestehende Institute und Zentren
 
-<sup>3</sup> Die Institute können Personal auch auf der Grundlage von Drittmittelverträgen anstellen. \*
+<sup>1</sup> Bei Inkrafttreten dieses Rahmenreglements bestehende Institute und Zentren können weitergeführt werden, auch wenn sie die Mindestanforderungen gemäss § 4 Absatz 1 nicht erfüllen. Sie passen ihre Organisationsreglemente innerhalb eines Jahres den vorliegenden Bestimmungen an. Die Rektorin oder der Rektor kann Ausnahmen gewähren.
 
-# 5 Anpassung bestehender Institute und Institutsreglemente
-
-###### § 13 Bestehende Institute
-
-<sup>1</sup> Bereits vor Inkrafttreten dieses Reglements bestehende Institute und die entsprechenden Institutsreglemente sind den vorliegenden Bestimmungen innert drei Jahren anzupassen.
-
-<sup>2</sup> Dieser Grundsatz gilt insbesondere für die mit der Universität vertraglich verbundenen Institute.
-
-<sup>3</sup> Ausnahmen bedürfen der Genehmigung durch den Rektor oder die Rektorin.
-
-###### § 14 Inkrafttreten
-
-<sup>1</sup> Das Reglement tritt am 1. Juli 2003 in Kraft. Es ist zu veröffentlichen.
-
-G 2003 95
+G 2018-057
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 09.04.2003 | 01.07.2003 | Erstfassung | G 2003 95 |
-| § 3 Abs. 2 | 20.09.2006 | 01.10.2006 | aufgehoben | G 2006 409 |
-| § 5a | 20.09.2006 | 01.10.2006 | eingefügt | G 2006 409 |
-| § 6 | 20.09.2006 | 01.10.2006 | Titel geändert | G 2006 409 |
-| § 6 Abs. 1 | 20.09.2006 | 01.10.2006 | geändert | G 2006 409 |
-| § 6 Abs. 3 | 20.09.2006 | 01.10.2006 | geändert | G 2006 409 |
-| § 12 Abs. 2 | 20.09.2006 | 01.10.2006 | eingefügt | G 2006 409 |
-| § 12 Abs. 3 | 20.09.2006 | 01.10.2006 | eingefügt | G 2006 409 |
+| Erlass | 20.09.2018 | 01.10.2018 | Erstfassung | G 2018-057 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 09.04.2003 | 01.07.2003 | Erlass | Erstfassung | G 2003 95 |
-| 20.09.2006 | 01.10.2006 | § 3 Abs. 2 | aufgehoben | G 2006 409 |
-| 20.09.2006 | 01.10.2006 | § 5a | eingefügt | G 2006 409 |
-| 20.09.2006 | 01.10.2006 | § 6 | Titel geändert | G 2006 409 |
-| 20.09.2006 | 01.10.2006 | § 6 Abs. 1 | geändert | G 2006 409 |
-| 20.09.2006 | 01.10.2006 | § 6 Abs. 3 | geändert | G 2006 409 |
-| 20.09.2006 | 01.10.2006 | § 12 Abs. 2 | eingefügt | G 2006 409 |
-| 20.09.2006 | 01.10.2006 | § 12 Abs. 3 | eingefügt | G 2006 409 |
+| 20.09.2018 | 01.10.2018 | Erlass | Erstfassung | G 2018-057 |
 
 [^1]: SRL Nr. 539
-[^2]: SRL Nr. 539c
-[^3]: SRL Nr. 539. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: § 16 Abs. 1i Universitätsgesetz
+[^3]: § 12 Abs. 2 Universitätsgesetz
