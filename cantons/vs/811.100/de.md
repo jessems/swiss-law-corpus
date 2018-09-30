@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99265/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/99266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ausübung und Beaufsichtigung der
 Gesundheitsberufe
-vom 18.03.2009 (Stand 01.01.2018)
+vom 18.03.2009 (Stand 01.10.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen des Bundesgesetzes über die universitären
@@ -274,6 +274,34 @@ der Aufsichtskommission kann das Departement Weisungen erlassen, welche die beru
 der Ausübung jedes Gesundheitsberufes verbunden sind.
 1
 
+Art. 16a * Ärztliche Weiterbildung
+In Anwendung von Artikel 76 GG muss sich jede Ärztin und jeder Arzt kontinuierlich weiterbilden.
+1
+
+Die fortlaufende Weiterbildung wird grundsätzlich durch die Teilnahme an
+Weiterbildungsprogrammen gewährleistet, die von den Berufsschulen und
+Berufsverbänden angeboten werden. Sie kann weitere Formen annehmen,
+dazu gehört ein Kurs über die Kenntnisse zum Walliser Gesundheitswesen,
+der von der Dienststelle für Gesundheitswesen organisiert wird und zu dessen Besuch Ärztinnen und Ärzte verpflichtet werden können, die über eine
+neue Berufsausübungsbewilligung verfügen. Sonderfälle bleiben vorbehalten.
+2
+
+6
+
+811.100
+Die Dienststelle für Gesundheitswesen kann auf der Grundlage der Fortbildungsordnung (FBO) des Schweizerischen Instituts für ärztliche Weiterund Fortbildung (SIWF) Kontrollen durchführen. Die Kontrolle ist kostenlos,
+wenn die Ärztin oder der Arzt ein Diplom eines Weiterbildungsprogramms
+des SIWF absolviert. Ansonsten wird sie mit 300 Franken in Rechnung gestellt.
+3
+
+Die Dienststelle für Gesundheitswesen kann die Kontrolle der fortlaufenden Weiterbildung ihrer angestellten Ärztinnen und Ärzte an die Gesundheitseinrichtungen delegieren. Gegebenenfalls werden die Modalitäten der
+Delegation in einer Richtlinie der Dienststelle für Gesundheitswesen festgehalten.
+4
+
+Vorbehalten bleibt die Sondersituation der Ärztinnen und Ärzte, die im
+Spital Riviera-Chablais (HRC) angestellt sind.
+5
+
 2.5 Bereitschaftsdienst
 Art. 17
 
@@ -283,9 +311,6 @@ Jede Gesundheitsfachperson ist verpflichtet, sich am eingerichteten Bereitschaft
 Anwendung.
 1
 
-6
-
-811.100
 Art. 18
 
 Kantonale Koordinationskommission
@@ -304,14 +329,19 @@ insbesondere die folgenden Punkte:
 3
 
 a)
+
+die Vereinigungen, die verpflichtet sind, zur Deckung der Bedürfnisse
+der Bevölkerung einen Bereitschaftsdienst einzurichten;
+
+7
+
+811.100
 b)
 c)
 
 d)
 e)
 
-die Vereinigungen, die verpflichtet sind, zur Deckung der Bedürfnisse
-der Bevölkerung einen Bereitschaftsdienst einzurichten;
 die Befreiung oder die Verpflichtung der Gesundheitsfachpersonen
 zur Beteiligung am Bereitschaftsdienst;
 die Modalitäten der Organisation des Bereitschaftsdienstes, insbesondere des ärztlichen Bereitschaftsdienstes, durch die Berufsvereinigungen auf dem gesamten Kantonsgebiet und im Rahmen der Gesundheitsplanung;
@@ -333,9 +363,6 @@ des Budgets vorübergehend oder andauernd die berücksichtigten Ausgaben der Ber
 Gesundheitsgesetzes und der vorliegenden Verordnung geschaffen wurden, um den Bedürfnissen der Bevölkerung nachzukommen.
 1
 
-7
-
-811.100
 Um Subventionen zu erhalten, muss jedes Bereitschaftsdienstprojekt, sei
 es in Form eines ärztlichen Leitstellendienstes, in Form von Bereitschaftspraxen oder in einer anderen Form dem Department vorgängig mit einem
 Konzept, einem Budget, einem Finanzierungsplan und einem bezifferten
@@ -347,6 +374,9 @@ Die Subventionsgesuche werden der Koordinationskommission zur Stellungnahme unte
 Bedingungen und Modalitäten festlegt.
 3
 
+8
+
+811.100
 2.6 Zwangsmassnahmen
 Art. 20
 
@@ -381,9 +411,6 @@ Das Departement legt mittels Weisungen insbesondere die technischen
 Modalitäten der Führung von elektronischen Patientendossiers fest.
 2
 
-8
-
-811.100
 Nötigenfalls erlässt es Weisungen über die Form, die Erstellung, die Bearbeitung, die Aufbewahrung und die Übergabe der Dossiers und der dazugehörigen Schriftstücke.
 3
 
@@ -394,6 +421,9 @@ Patientendossiers bei Aufgabe der Tätigkeit
 Die Gesundheitsfachperson, die ihre Tätigkeit einstellt, teilt dies ihren Patienten mit. Auf deren Begehren übergibt sie ihnen ihr Dossier oder übermittelt es der neuen Gesundheitsfachperson, die von jedem Patient frei bezeichnet wurde.
 1
 
+9
+
+811.100
 Im Fall des Todes der Gesundheitsfachperson oder im Falle von höherer
 Gewalt gehen die Dossiers in die Verantwortung der Aufsichtskommission
 über.
@@ -419,9 +449,6 @@ Das Ambulanzpersonal ist von der Verpflichtung entbunden, für die von
 ihm betreuten Patienten ein Dossier zu führen. Es muss aber ein Einsatzprotokoll erstellen, das die Informationen enthält, die in einer vom Departement nach Anhörung der Dachorganisation für das Rettungswesen erlassenen Weisung vorgesehen sind.
 2
 
-9
-
-811.100
 Art. 26 *
 1
 
@@ -443,6 +470,9 @@ sowie im Rahmen der betreffenden Gesetzgebung Sehtests wie sie für den
 Fahrausweis verlangt werden, durchzuführen.
 2
 
+10
+
+811.100
 Die diplomierten Optiker, die Optometristen sind einzig berechtigt, die Brillengläser, die für eine Sehkorrektur bestimmt sind und die von einem Augenarzt, einem diplomierten Optiker oder einem Optometrist verschrieben
 wurden, zu formen und abzugeben.
 3
@@ -469,9 +499,6 @@ Die Bewilligung zur selbstständigen Berufsausübung als PsychologePsychotherape
 PsyG ausgestellt. *
 1
 
-10
-
-811.100
 Das Departement kann zu Beginn jeder Amtsperiode die Mitglieder der
 Subkommission der Aufsichtskommission bestehend aus Experten bestimmen. Diese beurteilt auf Anfrage der Dienststelle für Gesundheitswesen die
 Ausbildung und Berufserfahrung der Psychotherapeuten, welche im Kanton
@@ -481,6 +508,9 @@ Wallis eine Bewilligung zur Berufsausübung beantragen. *
 Das Departement kann die Subkommission zu anderen Fragen der Berufsausübung zu Rate ziehen. *
 3
 
+11
+
+811.100
 3 Aufsicht über die Gesundheitsberufe
 3.1 Aufsichtskommission
 Art. 28
@@ -519,21 +549,25 @@ Die Aufsichtskommission organisiert sich selbst. Das Sekretariat wird von
 einem Juristen französischer Sprache und einem Juristen deutscher Sprache geführt, die nicht der Kommission angehören.
 4
 
-11
-
-811.100
 Der Staatsrat kann ihr eine oder mehrere Subkommissionen anschliessen, um spezielle Aufgaben zu erfüllen.
 5
 
 Art. 29
 1
 
-Befugnisse
-
 Die Aufsichtskommission ist insbesondere zuständig für:
 
 a)
 b)
+
+12
+
+Befugnisse
+
+die Behandlung von Beschwerden wegen einer beruflichen Verfehlung;
+die Behandlung von Beschwerden wegen einer Verletzung der Patientenrechte;
+
+811.100
 c)
 
 d)
@@ -542,8 +576,6 @@ f)
 g)
 h)
 
-die Behandlung von Beschwerden wegen einer beruflichen Verfehlung;
-die Behandlung von Beschwerden wegen einer Verletzung der Patientenrechte;
 die Behandlung von Konflikten zwischen Gesundheitsfachpersonen,
 sofern sie nicht in die Zuständigkeit einer anderen Instanz oder von
 Berufsverbänden fällt;
@@ -574,9 +606,6 @@ Plenarsitzung
 Die ständigen Mitglieder, die nicht ständigen Mitglieder sowie ihre Stellvertreter versammeln sich einmal pro Jahr, um dem Staatsrat einen Tätigkeits bericht zu erstatten und jegliche Fragen zur Aufsicht über die Gesundheitsberufe oder zur Funktionsweise der Kommission zu prüfen.
 1
 
-12
-
-811.100
 Art. 32
 
 Finanzierung
@@ -592,6 +621,9 @@ Entgelts für die Experten.
 
 Für die Gebühren, Kosten und Auslagen bleibt Artikel 51 vorbehalten.
 
+13
+
+811.100
 3.2 Verfahren vor der Aufsichtskommission
 Art. 33
 
@@ -633,9 +665,6 @@ Falls der Beschwerdeführer den Weg der Mediation akzeptiert, wird die
 Beschwerde an den Mediator weitergeleitet.
 2
 
-13
-
-811.100
 Art. 37
 
 Untersuchung
@@ -648,6 +677,9 @@ Umständen über die Zusammensetzung des Ausschusses.
 Die Angelegenheit wird sodann von der Kommission geprüft, die beschlussfähig ist, wenn fünf ihrer Mitglieder anwesend sind.
 2
 
+14
+
+811.100
 Art. 38
 
 Parteistellung
@@ -689,9 +721,6 @@ berufliche Verfehlung, eine Verletzung eines Patientenrechts oder eine Frage der
 Falls die Kommission vom Departement angegangen wurde, um die Möglichkeit der Verweigerung, des Entzugs oder der Einschränkung einer Berufsausübungsbewilligung zu prüfen, so enthält die Vormeinung die Stellungnahme der Kommission zu dieser Frage.
 3
 
-14
-
-811.100
 Wenn die Kommission dazu aufgerufen ist, sich mit der Anerkennung eines Diploms oder der Gleichwertigkeit eines Spezialistentitels zu befassen,
 enthält ihre Vormeinung ebenfalls ihre diesbezügliche Stellungnahme.
 4
@@ -703,6 +732,9 @@ Entscheide
 Die Aufsichtskommission fällt ihre Entscheide mit der Mehrheit der anwesenden Mitglieder; bei Stimmengleichheit trifft der Präsident den Stichentscheid.
 1
 
+15
+
+811.100
 Sie entscheidet unverzüglich über Gesuche um die Aufhebung von
 Zwangsmassnahmen.
 2
@@ -746,13 +778,14 @@ Art. 46 *
 Art. 47 *
 
 …
-15
 
-811.100
 Art. 48 *
 
 …
 
+16
+
+811.100
 4 Übergangs- und Schlussbestimmungen
 Art. 49
 
@@ -792,9 +825,6 @@ Alle Bestimmungen, die mit der vorliegenden Verordnung in Widerspruch
 stehen, insbesondere die Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe vom 20. November 1996, sind aufgehoben.
 1
 
-16
-
-811.100
 Art. 51
 
 Übergangsbestimmungen
@@ -804,6 +834,9 @@ Die Gesundheitsfachpersonen, die nach dem Gesundheitsgesetz von
 um eine Bewilligung zur unselbständigen Berufsausübung zu erlangen.
 1
 
+17
+
+811.100
 Art. 52
 
 Inkrafttreten
@@ -814,7 +847,7 @@ Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
 Sie wird im Amtsblatt veröffentlicht, und tritt gleichzeitig mit dem Gesund heitsgesetz vom 14. Februar 2008 in Kraft.
 2
 
-17
+18
 
 811.100
 
@@ -843,8 +876,7 @@ Beschluss
 25.10.2017
 25.10.2017
 25.10.2017
-
-18
+08.08.2018
 
 Inkrafttreten
 01.07.2009
@@ -870,6 +902,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.10.2018
 
 Element
 Erlass
@@ -895,6 +928,7 @@ Art. 48
 Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 4
+Art. 16a
 
 Änderung
 Erstfassung
@@ -918,6 +952,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -945,6 +980,9 @@ BO/Abl. 47/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
+BO/Abl. 33/2018
+
+19
 
 811.100
 
@@ -955,6 +993,7 @@ Ingress
 Art. 1 Abs. 1, b)
 Art. 1 Abs. 1, b)
 Art. 11 Abs. 2
+Art. 16a
 Art. 21 Abs. 2
 Art. 24 Abs. 1
 Art. 26
@@ -974,12 +1013,15 @@ Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 4
 
+20
+
 Beschluss
 18.03.2009
 18.12.2013
 16.12.2010
 18.12.2013
 18.12.2013
+08.08.2018
 18.12.2013
 18.12.2013
 18.12.2013
@@ -1005,6 +1047,7 @@ Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2014
+01.10.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1030,6 +1073,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 totalrevidiert
@@ -1055,6 +1099,7 @@ BO/Abl. 52/2013
 BO/Abl. 2/2011
 BO/Abl. 52/2013
 BO/Abl. 52/2013
+BO/Abl. 33/2018
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
@@ -1073,5 +1118,3 @@ BO/Abl. 47/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
-
-19

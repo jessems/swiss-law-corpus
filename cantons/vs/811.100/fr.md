@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99265/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/99266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l'exercice des professions de la santé et
 leur surveillance
-du 18.03.2009 (état 01.01.2018)
+du 18.03.2009 (état 01.10.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu les dispositions de la loi fédérale sur les professions médicales universitaires du 23 juin 2006 (LPMéd);
@@ -274,6 +274,36 @@ commission de surveillance, le département peut édicter des directives précis
 profession de la santé.
 1
 
+Art. 16a * Formation continue des médecins
+En application de l’article 76 de la loi, chaque médecin doit suivre une formation continue.
+1
+
+La formation continue est en principe assurée par la participation aux programmes mis sur pied par les associations professionnelles. Elle peut toutefois revêtir d'autres formes, notamment un cours sur la connaissance du
+système de santé valaisan organisé par le service de la santé publique auquel les médecins nouvellement autorisés à pratiquer sont tenus d’assister.
+Demeurent réservés les cas particuliers.
+2
+
+Le service de la santé publique peut procéder à des contrôles, en principe
+fondés sur la Réglementation pour la formation continue (RFC) de l’Institut
+suisse pour la formation médicale postgraduée et continue (ISFM). Le
+contrôle est gratuit lorsque le médecin produit les diplômes de formation
+continue de l’ISFM. Il est facturé 300 francs au médecin dans les autres
+cas.
+3
+
+Le service de la santé publique peut déléguer aux institutions sanitaires le
+contrôle de la formation continue des médecins qu’elles emploient. Le cas
+échéant, les modalités de cette délégation font l’objet d’une directive du
+service de la santé publique.
+4
+
+Demeure réservée la situation particulière des médecins travaillant au
+sein de l’Hôpital Riviera-Chablais (HRC).
+5
+
+6
+
+811.100
 2.5 Service de garde
 Art. 17
 
@@ -306,19 +336,14 @@ A cette fin, la commission de coordination élabore et adresse aux partenaires l
 
 a)
 b)
-
-6
-
-les associations tenues de mettre sur pied un service de garde pour
-répondre aux besoins de la population;
-la dispense ou l'obligation faite aux professionnels de la santé de participer au service de garde;
-
-811.100
 c)
 
 d)
 e)
 
+les associations tenues de mettre sur pied un service de garde pour
+répondre aux besoins de la population;
+la dispense ou l'obligation faite aux professionnels de la santé de participer au service de garde;
 les modalités d'organisation, par les associations professionnelles,
 sur l'ensemble du territoire cantonal et dans le cadre de la planification sanitaire, du service de garde, en particulier du service médical
 de garde;
@@ -332,6 +357,9 @@ propositions utiles concernant notamment les contrôles à effectuer et les
 mesures correctrices qui leur incombent en cas de dysfonctionnement.
 4
 
+7
+
+811.100
 Art. 19
 
 Subventions
@@ -365,9 +393,6 @@ préciser, par voie de directives, les modalités d’application des mesures de
 contrainte prévues aux articles 26 et 27 LS.
 1
 
-7
-
-811.100
 2.7 Protection des données du patient
 Art. 21
 
@@ -384,6 +409,9 @@ doivent être consignés dans son dossier dûment daté. Les droguistes sont
 exemptés de cette obligation. *
 2
 
+8
+
+811.100
 Art. 22
 
 Tenue des dossiers des patients
@@ -420,9 +448,6 @@ Les diététiciennes, ergothérapeutes, hygiénistes dentaires, infirmières, lo
 titre indépendant. *
 1
 
-8
-
-811.100
 Art. 25
 
 Ambulanciers
@@ -436,6 +461,9 @@ Les ambulanciers sont dispensés de tenir un dossier pour chacun des patients qu
 secours.
 2
 
+9
+
+811.100
 Art. 26 *
 
 Opticiens, opticiens diplômés et optométristes
@@ -472,9 +500,6 @@ L’autorisation de pratiquer en qualité d’ostéopathe est accordée aux pers
 des directrices et directeurs de la santé.
 1
 
-9
-
-811.100
 L’exigence prévue au précédent alinéa est impérative à partir du 1 er janvier 2013.
 2
 
@@ -487,6 +512,9 @@ indépendant est délivrée par le département aux conditions fixées par la
 LPsy. *
 1
 
+10
+
+811.100
 Le département peut désigner, au début de chaque période administrative, les membres d'une sous-commission de la commission de surveillance
 formée d'experts pour évaluer, sur demande du Service de la santé publique, la formation et l'expérience professionnelle des psychothérapeutes
 demandant une autorisation de pratique dans le canton. *
@@ -515,7 +543,7 @@ suivante:
 
 a)
 
-10
+b)
 
 membres permanents:
 1.
@@ -526,10 +554,6 @@ trois représentants des autres professions de la santé;
 trois représentants des patients;
 4.
 un juriste.
-
-811.100
-b)
-
 membre non permanent:
 5.
 un professionnel exerçant la profession de la personne mise en
@@ -545,6 +569,9 @@ assuré par un juriste de langue française et un juriste de langue allemande
 qui ne font pas partie de la commission.
 4
 
+11
+
+811.100
 Le Conseil d’Etat peut lui rattacher une ou plusieurs sous-commissions,
 en vue de remplir des tâches spécifiques.
 5
@@ -582,9 +609,6 @@ Elle peut être amenée en outre à examiner, à la demande du département, tou
 santé.
 2
 
-11
-
-811.100
 Art. 30
 
 Secret de fonction
@@ -603,6 +627,9 @@ suppléants se réunissent une fois par année pour rendre un rapport d’activi
 des professions de la santé ou au fonctionnement de la commission.
 1
 
+12
+
+811.100
 Art. 32
 
 Financement
@@ -644,11 +671,8 @@ plaintes ou des dénonciations manifestement infondées.
 
 2
 
-12
-
 Elle en informe alors le département et les parties concernées.
 
-811.100
 Art. 36
 
 Relations avec le médiateur
@@ -661,6 +685,9 @@ Si le plaignant accepte la voie de la médiation, la plainte est transmise au
 médiateur.
 2
 
+13
+
+811.100
 Art. 37
 
 Instruction
@@ -708,9 +735,6 @@ Le préavis à l'intention du département contient une proposition de classemen
 ou une affaire de publicité.
 2
 
-13
-
-811.100
 Si la commission a été saisie par le département pour examiner l’opportunité de refuser, de retirer ou de limiter une autorisation de pratique, le préavis présente la détermination de la commission sur cette question.
 3
 
@@ -718,6 +742,9 @@ De même, lorsque la commission est appelée à se pencher sur la reconnaissance
 contient son appréciation à ce propos.
 4
 
+14
+
+811.100
 Art. 40
 
 Décisions
@@ -767,9 +794,6 @@ Art. 46 *
 
 …
 
-14
-
-811.100
 Art. 47 *
 
 …
@@ -778,6 +802,9 @@ Art. 48 *
 
 …
 
+15
+
+811.100
 4 Dispositions transitoires et finales
 Art. 49
 
@@ -821,9 +848,6 @@ Sont abrogées toutes les dispositions contraires à la présente ordonnance, no
 et leur surveillance du 20 novembre 1996.
 1
 
-15
-
-811.100
 Art. 51
 
 Dispositions transitoires
@@ -834,6 +858,9 @@ année, à compter de l’entrée en vigueur de la loi sur la santé, pour obten
 une autorisation de pratique à titre dépendant.
 1
 
+16
+
+811.100
 Art. 52
 1
 
@@ -845,7 +872,7 @@ Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même
 temps que la loi sur la santé du 14 février 2008.
 2
 
-16
+17
 
 811.100
 
@@ -909,6 +936,7 @@ Art. 26
 25.10.2017
 25.10.2017
 25.10.2017
+08.08.2018
 
 01.01.2014
 01.01.2014
@@ -924,6 +952,7 @@ Art. 26
 01.01.2018
 01.01.2018
 01.01.2018
+01.10.2018
 
 Art. 27 al. 1
 Art. 27 al. 2
@@ -939,6 +968,7 @@ Art. 48
 Art. 49 al. 2
 Art. 49 al. 3
 Art. 49 al. 4
+Art. 16a
 
 première
 version
@@ -965,6 +995,9 @@ abrogé
 modifié
 introduit
 introduit
+introduit
+
+18
 
 BO/Abl. 2/2011
 BO/Abl. 2/2011
@@ -988,8 +1021,7 @@ BO/Abl. 47/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
-
-17
+BO/Abl. 33/2018
 
 811.100
 
@@ -1010,6 +1042,7 @@ Préambule
 Art. 1 al. 1, b)
 Art. 1 al. 1, b)
 Art. 11 al. 2
+Art. 16a
 Art. 21 al. 2
 Art. 24 al. 1
 Art. 26
@@ -1018,6 +1051,7 @@ Art. 26
 16.12.2010
 18.12.2013
 18.12.2013
+08.08.2018
 18.12.2013
 18.12.2013
 18.12.2013
@@ -1026,6 +1060,7 @@ Art. 26
 01.01.2011
 01.01.2014
 01.01.2014
+01.10.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1078,8 +1113,6 @@ Art. 49 al. 4
 01.01.2018
 01.01.2018
 
-18
-
 Modification
 
 Source publication
@@ -1090,6 +1123,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 révisé
@@ -1115,6 +1149,7 @@ BO/Abl. 52/2013
 BO/Abl. 2/2011
 BO/Abl. 52/2013
 BO/Abl. 52/2013
+BO/Abl. 33/2018
 BO/Abl. 52/2013
 BO/Abl. 52/2013
 BO/Abl. 52/2013
@@ -1133,3 +1168,5 @@ BO/Abl. 47/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
+
+19
