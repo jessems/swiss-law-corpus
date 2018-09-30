@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/55310/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/55311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'application de la loi sur le statut de la fonction publique
 
 Etat au
 er
-1 août 2018
+1 octobre 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -628,11 +628,19 @@ loyers dans la région ou de travaux de réfection ou de rénovation.
 
 Le logement doit être évacué au plus tard au moment où les rapports de
 service cessent définitivement.
-Réglementation
+Assistance
+juridique et
+psychologique
 
-Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
-ressources humaines tout renseignement sur les dispositions légales ou
-réglementaires applicables à leur statut.
+Art. 35a24) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
+infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une plainte, en
+raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions,
+il-elle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
+charge d’une assistance psychologique et juridique.
+2
+
+Le Conseil d’État charge le service des ressources humaines d'édicter les
+directives y relatives et de statuer sur la prise en charge de l'assistance.
 
 20)
 
@@ -647,17 +655,26 @@ La désignation du département a été adaptée en application de l'article 12 
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+24)
+er
+Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 octobre 2018
 21)
 
 8
 
 152.511
+Réglementation
+
+Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
+ressources humaines tout renseignement sur les dispositions légales ou
+réglementaires applicables à leur statut.
+
 CHAPITRE 9
 Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199624), est abrogé.
+publique, du 15 janvier 199625), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -669,7 +686,7 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-24)
+25)
 
 FO 1996 N° 5
 
