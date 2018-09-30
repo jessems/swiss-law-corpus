@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2608/show_as_json"
+version: "2018-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 01.08.2018)
+Vom 16.03.2010 (Stand 01.10.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -167,7 +167,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann durch Verordnung andere Behörden mit dem Vollzug von Strafen und Massnahmen sowie mit der Einforderung der Kosten beauftragen.
 
-<sup>3</sup> Für die Beurteilung von Beschwerden gegen Vollzugsmassnahmen des zuständigen Departements ist der Regierungsrat zuständig. Ausgenommen sind Beschwerdeentscheide des Departements, die mit Verwaltungsgerichtsbeschwerde anzufechten sind.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Regierungsrat kann durch Verordnung Entscheide der Vollzugsbehörde als endgültig bezeichnen, wenn diesen von Amtes wegen oder auf Antrag hin ein materieller Entscheid einer strafrichterlichen Behörde nachfolgt.
 
@@ -370,7 +370,7 @@ beschliesst:
 
 <sup>3</sup> Haben Verwaltungsbehörden eine Busse oder eine Geldstrafe ausgesprochen, wird diese nicht bezahlt und ist sie auf dem Betreibungsweg uneinbringlich, überweisen sie die Akten der Staatsanwaltschaft. Diese beantragt dem Einzelgericht die Ausfällung einer Ersatzfreiheitsstrafe.
 
-# 10. Rechtsmittel
+# 10. Rechtsmittel im Strafprozess \*
 
 ###### § 40 Legitimation der Staatsanwaltschaft
 
@@ -434,7 +434,7 @@ beschliesst:
 - a) Bei längerem Freiheitsentzug ist am Anfang und allenfalls auch später abzuklären, welche Förderungsmassnahmen und Behandlungen zur Erreichung des Vollzugsziels eingesetzt werden können (Vollzugsplan).
 - b) Das für die Leistung zugewiesener Arbeit ausgerichtete Arbeitsentgelt gemäss Art. 83 StGB ist für besondere Bedürfnisse während des Anstaltsaufenthalts sowie nach Möglichkeit zur Erfüllung finanzieller Verpflichtungen und zur Bildung einer Rücklage zu verwenden.
 - c) Der Verkehr mit der Aussenwelt, insbesondere mit den Angehörigen und anderen geeigneten Personen, ist zu fördern; wenn es verantwortbar ist, wird er ohne Überwachung gestattet. Behördenmitglieder, Vormünder, Sozialarbeiterinnen und Sozialarbeiter sowie Seelsorgerinnen und Seelsorger können mit den Eingewiesenen in der Regel unbeaufsichtigt verkehren.
-- d) Schuldhafte Pflichtverletzungen der eingewiesenen Person werden mit Arrest bis zu 20 Tagen oder anderen durch Verordnung festgelegten Disziplinarstrafen oder Disziplinarmassnahmen geahndet. Die disziplinarische Bestrafung ist auf die Erreichung des Vollzugszwecks auszurichten. Die Frist für Beschwerden gegen Disziplinarentscheide beträgt drei Tage.
+- d) \* Schuldhafte Pflichtverletzungen der eingewiesenen Person werden mit Arrest bis zu 20 Tagen oder anderen durch Verordnung festgelegten Disziplinarstrafen oder Disziplinarmassnahmen geahndet. Die disziplinarische Bestrafung ist auf die Erreichung des Vollzugszwecks auszurichten.
 
 <sup>2</sup> Der Regierungsrat kann durch Verordnung vom Bund zugelassene Vollzugsformen einführen und regeln.
 
@@ -451,7 +451,7 @@ beschliesst:
 
 <sup>4</sup> Vor dem Entscheid ist die gefangene Person von der ermächtigten Person anzuhören, wenn keine Gefahr im Verzug liegt. Der Entscheid ist der gefangenen Person auch nach mündlicher Mitteilung von der Fachärztin oder vom Facharzt mit Begründung und Rechtsmittelbelehrung schriftlich zu eröffnen, unter Mitteilung an die einweisende Behörde und an die Kantonsärztin oder den Kantonsarzt. Die Kantonsärztin oder der Kantonsarzt führt ein entsprechendes Verzeichnis.
 
-<sup>5</sup> Der Entscheid über die Durchführung von Zwangsmassnahmen kann innert 10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden. Die Beschwerde hat nur aufschiebende Wirkung, wenn das Verwaltungsgericht diese verfügt. Es gelten keine Gerichtsferien.
+<sup>5</sup> … \*
 
 ###### § 48 Bewährungshilfe und freiwillige soziale Betreuung
 
@@ -492,7 +492,7 @@ beschliesst:
 
 <sup>2</sup> Das zuständige Departement verpflichtet die verurteilte Person nach Massgabe ihrer Vermögens- und Einkommensverhältnisse ganz oder teilweise zum Ersatz, wenn sie eine ihr zugewiesene Arbeit verweigert oder ausserhalb der Vollzugseinrichtung arbeitet.
 
-<sup>3</sup> Wird ein Urteil tageweise oder in Form der Halbgefangenschaft oder in einem Arbeits- beziehungsweise Arbeits- und Wohnexternat vollzogen, hat die verurteilte Person einen vom Regierungsrat festzulegenden, von der Vollzugsinstitution unabhängigen Kostenanteil pro Vollzugstag zu tragen.
+<sup>3</sup> Wird ein Urteil tageweise, durch elektronische Überwachung, in Form der Halbgefangenschaft oder in einem Arbeits- beziehungsweise Arbeits- und Wohnexternat vollzogen, hat die verurteilte Person einen vom Regierungsrat festzulegenden Kostenanteil pro Vollzugstag zu tragen. \*
 
 ###### § 52 Massnahmen (Art. 59-61 und 63 StGB)
 
@@ -516,6 +516,18 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen Behörden, die gemäss Art. 367 Abs. 1 StGB im Strafregister Personendaten über Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle.
 
+## 12.4 Rechtsmittel im Straf- und Massnahmenvollzug \*
+
+###### § 55a \* Beschwerderecht
+
+<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide der Vollzugsbehörden betreffend den Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7].
+
+<sup>2</sup> Für die Beurteilung von Beschwerden gegen Entscheide betreffend die Kosten des Vollzugs, die Aufhebung einer Massnahme (Art. 59–61, 63 und 64 Abs. 1 StGB), die Entlassung aus dem Straf- und Massnahmenvollzug oder den Aufschub der Landesverweisung ist das Verwaltungsgericht zuständig.
+
+<sup>3</sup> Der Entscheid über die Durchführung von Zwangsmassnahmen gemäss § 47 kann innert 10 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden. Die Beschwerde hat nur aufschiebende Wirkung, wenn das Verwaltungsgericht diese verfügt. Es gelten keine Gerichtsferien.
+
+<sup>4</sup> Die Frist für Beschwerden gegen Disziplinarentscheide der Vollzugsanstalten und -einrichtungen beträgt drei Tage.
+
 # 12.<sup>bis</sup> Bearbeitung von Personendaten \*
 
 ###### § 55b \* Register über Datenbearbeitungstätigkeiten
@@ -529,7 +541,7 @@ beschliesst:
 <sup>2</sup> Die für den Datenschutz zuständige Person hat folgende Aufgaben:
 
 - a) sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
-- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^7] vor,
+- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^8] vor,
 - c) sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
 
 # 13. Übergangs- und Schlussbestimmungen
@@ -574,7 +586,7 @@ Datum der Veröffentlichung: 26. April 2010
 
 Ablauf der Referendumsfrist: 26. Juli 2010
 
-Inkrafttreten: 1. Januar 2011[^8]
+Inkrafttreten: 1. Januar 2011[^9]
 
 2010/5-03
 
@@ -601,6 +613,13 @@ Inkrafttreten: 1. Januar 2011[^8]
 | 09.01.2018 | 01.08.2018 | Titel 12.<sup>bis</sup> | eingefügt | 2018/4-09 |
 | 09.01.2018 | 01.08.2018 | § 55b | eingefügt | 2018/4-09 |
 | 09.01.2018 | 01.08.2018 | § 55c | eingefügt | 2018/4-09 |
+| 20.03.2018 | 01.10.2018 | § 14 Abs. 3 | aufgehoben | 2018/5-01 |
+| 20.03.2018 | 01.10.2018 | Titel 10. | geändert | 2018/5-01 |
+| 20.03.2018 | 01.10.2018 | § 46 Abs. 1, lit. d) | geändert | 2018/5-01 |
+| 20.03.2018 | 01.10.2018 | § 47 Abs. 5 | aufgehoben | 2018/5-01 |
+| 20.03.2018 | 01.10.2018 | § 51 Abs. 3 | geändert | 2018/5-01 |
+| 20.03.2018 | 01.10.2018 | Titel 12.4 | eingefügt | 2018/5-01 |
+| 20.03.2018 | 01.10.2018 | § 55a | eingefügt | 2018/5-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -616,11 +635,18 @@ Inkrafttreten: 1. Januar 2011[^8]
 | § 7 Abs. 4<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 14 Abs. 3 | 20.03.2018 | 01.10.2018 | aufgehoben | 2018/5-01 |
 | § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| Titel 10. | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
 | § 45 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
+| § 46 Abs. 1, lit. d) | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
+| § 47 Abs. 5 | 20.03.2018 | 01.10.2018 | aufgehoben | 2018/5-01 |
 | § 49 Abs. 1 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-09 |
 | § 49 Abs. 1, lit. a) | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 49 Abs. 1, lit. b) | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
+| § 51 Abs. 3 | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
+| Titel 12.4 | 20.03.2018 | 01.10.2018 | eingefügt | 2018/5-01 |
+| § 55a | 20.03.2018 | 01.10.2018 | eingefügt | 2018/5-01 |
 | Titel 12.<sup>bis</sup> | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 55b | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 55c | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
@@ -632,5 +658,6 @@ Inkrafttreten: 1. Januar 2011[^8]
 [^4]: SAR 531.200
 [^5]: SR 312.4
 [^6]: SR 312.5
-[^7]: SAR 150.700
-[^8]: RRB vom 23. Juni 2010
+[^7]: SAR 271.200
+[^8]: SAR 150.700
+[^9]: RRB vom 23. Juni 2010
