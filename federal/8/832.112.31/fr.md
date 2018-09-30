@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180901-fr-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20181001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20181001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er septembre 2018)
+du 29 septembre 1995 (Etat le 1er octobre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -4385,6 +4385,8 @@ Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 O sur les prestations de l’assurance des soins
 
+832.112.31
+
 Mesure
 
 Obligatoire- Conditions
@@ -4403,7 +4405,16 @@ cas de varices
 
 Non
 
+25.8.1988
+
 Oui
+
+Par radiofréquence ou laser
+1.7.2002/
+Seulement par des médecins avec attestation de 1.1.2004/
+formation continue (AFC) en ablation thermique 1.1.2016
+endoveineuse de veines saphènes en cas de varices.
+1.7.2013
 
 Non
 Traitement des
@@ -4412,24 +4423,9 @@ mécano-chimique
 endoveineuse de type
 Clarivein®
 
-832.112.31
-
 Décision
 valable à
 partir du
-
-25.8.1988
-
-Par radiofréquence ou laser
-Seulement par des médecins avec attestation de
-formation continue (AFC) en ablation thermique
-endoveineuse de veines saphènes en cas de varices.
-
-1.7.2002/
-1.1.2004/
-1.1.2016
-
-1.7.2013
 
 1.2
 Chirurgie de transplantation
@@ -4875,9 +4871,9 @@ recommandation du médecin-conseil.
 1.1.2004/
 1.1.2007
 Fractures récentes, douloureuses, du corps verté1.1.2004/
-1.1.2005/
-bral qui ne répondent pas au traitement analgé1.1.2008/
+bral qui ne répondent pas au traitement analgé1.1.2005/
 sique et qui montrent une déformation ayant
+1.1.2008/
 1.1.2011/
 besoin d’être corrigée.
 1.1.2013
@@ -7286,6 +7282,13 @@ Embolisation des
 hémangiomes du
 visage (radiologie
 interventionnelle)
+Stimulation des
+Non
+cellules par des ondes
+acoustiques pulsées
+(PACE) pour le
+traitement des problèmes de cicatrisation de la peau aigus
+ou chroniques
 
 94
 
@@ -7334,6 +7337,8 @@ traitement chirurgical (excision).
 
 27.8.1987
 
+1.7.2009
+
 O sur les prestations de l’assurance des soins
 
 Mesure
@@ -7343,16 +7348,6 @@ ment à la
 charge de
 l’assurance
 
-Stimulation des
-Non
-cellules par des ondes
-acoustiques pulsées
-(PACE) pour le
-traitement des
-problèmes de
-cicatrisation de la
-peau aigus ou
-chroniques
 Traitement au laser
 de:
 Oui
@@ -7381,6 +7376,16 @@ Traitement de la
 lipoatrophie du visage
 par materiel de
 comblement
+6
+Ophtalmologie
+Oui
+Traitement
+orthoptique
+Potentiels évoqués Oui
+visuels dans le cadre
+d’examens
+ophtalmologiques
+spéciaux
 
 307
 
@@ -7389,8 +7394,6 @@ comblement
 Décision
 valable à
 partir du
-
-1.7.2009
 
 1.1.1993
 1.1.1993
@@ -7415,16 +7418,24 @@ soins de plaies, il est nécessaire de demander
 préalablement une garantie spéciale à l’assureurmaladie qui prend en compte la recommandation
 du médecin-conseil.
 Pour le traitement de plaies chroniques.
+
+1.7.2011
+
+1.7.2011
+
 En cas de lipoatrophie faciale découlant d’un
 traitement médicamenteux ou d’une maladie.
 Prise en charge uniquement sur garantie spéciale
 de l’assureur-maladie qui prend en compte la
 recommandation du médecin-conseil.
 
-1.7.2011
-
-1.7.2011
 1.7.2013
+
+Par le médecin lui-même ou sous sa surveillance
+directe.
+
+27.3.1969
+15.11.1979
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
@@ -7441,16 +7452,6 @@ ment à la
 charge de
 l’assurance
 
-6
-Ophtalmologie
-Oui
-Traitement
-orthoptique
-Potentiels évoqués Oui
-visuels dans le cadre
-d’examens
-ophtalmologiques
-spéciaux
 Biométrie par
 Oui
 échographie oculaire
@@ -7477,29 +7478,9 @@ Correction réfractive Oui
 par implantation de
 lentille intraoculaire
 
-Greffe de membrane Oui
-amniotique pour
-recouvrir des lésions
-cornéennes
-Thérapie
-Oui
-photodynamique de la
-dégénérescence
-maculaire par
-perfusion de
-Verteporfine
-
-96
-
-Par le médecin lui-même ou sous sa surveillance
-directe.
-
 Décision
 valable à
 partir du
-
-27.3.1969
-15.11.1979
 
 8.12.1983
 
@@ -7529,10 +7510,42 @@ de l’assureur-maladie qui prend en compte la
 recommandation du médecin-conseil.
 1.1.2001
 
+Greffe de membrane Oui
+amniotique pour
+recouvrir des lésions
+cornéennes
+Thérapie
+Oui
+photodynamique de la
+dégénérescence
+maculaire par
+perfusion de
+Verteporfine
+Oui
+
 Dégénérescence maculaire exsudative liée à l’âge,
 sous sa forme prédominante classique.
 
 1.1.2006
+
+En cas de néovascularisation provoquée par une
+myopie pathologique.
+
+Non
+
+Autres formes de la dégénérescence maculaire liée
+à l’âge.
+
+1.7.2000/
+1.7.2002/
+1.1.2004/
+1.1.2005/
+1.1.2006/
+1.1.2009/
+1.1.2012
+1.1.2008
+
+96
 
 O sur les prestations de l’assurance des soins
 
@@ -7543,9 +7556,6 @@ ment à la
 charge de
 l’assurance
 
-Oui
-
-Non
 Dilatation par ballon- Oui
 net en cas de sténose
 du canal lacrymal
@@ -7574,18 +7584,6 @@ Décision
 valable à
 partir du
 
-En cas de néovascularisation provoquée par une
-myopie pathologique.
-
-1.7.2000/
-1.7.2002/
-1.1.2004/
-1.1.2005/
-1.1.2006/
-1.1.2009/
-1.1.2012
-Autres formes de la dégénérescence maculaire liée 1.1.2008
-à l’âge.
 1.1.2006/
 – sous contrôle radiologique
 – avec ou sans implantation d’un stent
@@ -7638,6 +7636,15 @@ Implantation pendant ou après une laryngectomie
 totale.
 Le remplacement d’une prothèse vocale implantée
 est une prestation obligatoire.
+Traitement au laser
+de:
+– papillomatose des Oui
+1.1.1993
+voies respiratoires
+Oui
+1.1.1993
+– résection de la
+langue
 
 97
 
@@ -7652,13 +7659,6 @@ ment à la
 charge de
 l’assurance
 
-Traitement au laser
-de:
-– papillomatose des Oui
-voies respiratoires
-– résection de la
-Oui
-langue
 Implant cochléaire Oui
 pour le traitement
 d’une surdité
@@ -7697,15 +7697,16 @@ Traitement de la
 toxicomanie
 – ambulatoire
 Oui
+– hospitalier
 
 98
+
+Oui
 
 Décision
 valable à
 partir du
 
-1.1.1993
-1.1.1993
 Prise en charge seulement si l’assureur a donné
 1.4.1994/
 préalablement une garantie spéciale et avec
@@ -7765,8 +7766,6 @@ ment à la
 charge de
 l’assurance
 
-– hospitalier
-Oui
 Traitement de
 Oui
 substitution en cas de
@@ -7827,6 +7826,7 @@ traitement de substitution;
 la préparation, pour autant que celle-ci
 ne se fasse pas par l’intermédiaire d’un
 pharmacien;
+– assurance de la qualité;
 
 Décision
 valable à
@@ -7862,7 +7862,6 @@ Décision
 valable à
 partir du
 
-– assurance de la qualité;
 – traitement des troubles liés à l’usage
 d’autres substances psychotropes;
 – évaluation du processus thérapeutique;
@@ -7935,8 +7934,6 @@ O sur les prestations de l’assurance des soins
 
 Mesure
 
-832.112.31
-
 Obligatoire- Conditions
 ment à la
 charge de
@@ -7987,6 +7984,8 @@ pour le traitement de
 la dépression
 9
 
+832.112.31
+
 Décision
 valable à
 partir du
@@ -8020,11 +8019,6 @@ une fracture provoquée par un traumatisme
 minime
 – Corticothérapie de longue durée ou
 hypogonadisme
-– Maladies du système digestif avec syndrome
-de malabsorption (en particulier la maladie de
-Crohn, la rectocolite hémorragique, la maladie
-cœliaque)
-– Hyperparathyroïdie primaire (lorsque
 
 15.11.1979
 
@@ -8032,9 +8026,6 @@ cœliaque)
 1.1.1999/
 1.7.2010/
 1.7.2012
-1.1.1999/
-1.7.2010/
-1.1.2015
 
 101
 
@@ -8048,14 +8039,6 @@ Obligatoire- Conditions
 ment à la
 charge de
 l’assurance
-
-Décision
-valable à
-partir du
-
-l’indication chirurgicale n’est pas nette)
-– Ostéogenèse imparfaite
-– VIH.
 
 – par scanner total Non
 du corps
@@ -8073,6 +8056,19 @@ formation osseuse
 Mammographie
 Oui
 
+– Maladies du système digestif avec syndrome
+de malabsorption (en particulier la maladie de
+Crohn, la rectocolite hémorragique, la maladie
+cœliaque)
+– Hyperparathyroïdie primaire (lorsque
+l’indication chirurgicale n’est pas nette)
+– Ostéogenèse imparfaite
+– VIH.
+
+1.1.1999/
+1.7.2010/
+1.1.2015
+
 Les coûts engendrés par la DEXA ne sont pris en
 charge que pour l’application de cette mesure à
 une seule région du corps.
@@ -8080,6 +8076,8 @@ Des examens ultérieurs par la DEXA sont
 uniquement pris en charge en cas de traitement
 médicamenteux de l’ostéoporose et au maximum
 tous les deux ans.
+
+1.3.1995
 
 102
 
@@ -8101,9 +8099,9 @@ Oui
 Résonance
 magnétique nucléaire
 (IRM)
-Tomographie par
 Oui
 Dans des centres qui satisfont aux directives
+Tomographie par
 émission de posiadministratives du 20 juin 2008 de la Société
 trons (TEP, TEP/TC)
 suisse de médecine nucléaire (SSMN)310.
@@ -8116,16 +8114,12 @@ une transplantation cardiaque,
 et contrôle thérapeutique
 2. en oncologie:
 – selon les directives cliniques du
-28 avril 2011 de la SSMN311,
-chapitre 1.0, pour TEP au FDG,
-3. en neurologie:
-– comme mesure préopératoire en cas
 310
-311
 
-1.3.1995
+Décision
+valable à
+partir du
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
 
 1.1.2003/
@@ -8149,7 +8143,6 @@ Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
 1.7.2013/
 1.7.2014/
 1.1.2016/
-1.7.2018
 
 O sur les prestations de l’assurance des soins
 
@@ -8166,6 +8159,11 @@ Décision
 valable à
 partir du
 
+1.7.2018
+28 avril 2011 de la SSMN311,
+chapitre 1.0, pour TEP au FDG,
+3. en neurologie:
+– comme mesure préopératoire en cas
 d’épilepsie focale résistante à la thérapie,
 – pour diagnostic de démence: comme
 examen complémentaire dans des cas
@@ -8179,8 +8177,8 @@ de 80 ans, avec un test de Folstein
 1.7.2014/
 1.1.2018
 pour la question «effet de masse», selon
-jusqu’au
 les directives cliniques du 28 avril 2011
+jusqu’au
 31.12.2018
 de la SSMN, chapitre 2.0, pour TEP au
 FDG.
@@ -8190,8 +8188,8 @@ pour l’indication suivante:
 Pour examiner la perfusion du myocarde
 (au repos et à l’effort) en vue d’évaluer
 l’ischémie du myocarde.
-1.7.2013
 c) Au moyen de rubidium 82, seulement pour
+1.7.2013
 l’indication suivante:
 Pour examiner la perfusion du myocarde
 (au repos et à l’effort) en vue d’évaluer
@@ -8212,21 +8210,16 @@ nome parathyroïdien en cas
 d’hyperparathyroïdie primaire, si l’imagerie
 médicale conventionnelle est négative ou non
 conclusive (scintigraphie au sestamibi ou TEMP/TC).
-1.1.2016
 e) Au moyen de 18F Ethyl-Thyrosine (FET)
+1.1.2016
 Pour les indications suivantes:
 À des fins d’évaluation dans le cas des tumeurs cérébrales et de réévaluation dans
 le cas des tumeurs cérébrales malignes.
-f) Au moyen du Gallium-68-PSMA-11
 1.1.2017
-jusqu’au
-En cours d’évaluation pour les indications
-31.12.2018
-suivantes:
-Pour examen d’une récidive biochimique
-démontrée (élévation du PSA) d’un carcinome prostatique.
-g) Au moyen de peptides DOTA, seulement
-1.7.2017
+f) Au moyen du Gallium-68-PSMA-11
+311
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
 
 103
 
@@ -8250,35 +8243,40 @@ Elastographie
 impulsionnelle du
 foie
 
+Décision
+valable à
+partir du
+
+jusqu’au
+En cours d’évaluation pour les indications
+31.12.2018
+suivantes:
+Pour examen d’une récidive biochimique
+démontrée (élévation du PSA) d’un carcinome prostatique.
+g) Au moyen de peptides DOTA, seulement
+1.7.2017
 pour l’indication suivante:
 Tumeurs neuroendocrines différenciées:
 évaluation (staging) et réévaluation (restaging)
 du stade d’évolution de la maladie.
+1.7.2018
 h) Au moyen de H215O, pour l’indication
 suivante uniquement:
 pour mesurer la perfusion avant et après
 une intervention de revascularisation cérébrale
 en cas de maladie de Moyamoya.
-a) Au moyen de 18F-Fluoride
-b) Au moyen de 18F-Florbetapir
-c) Avec d’autres isotopes que F-2-Fluoro-DeoxyGlucose (FDG), 18F-Fluorocholine, N-13
-Ammoniaque, rubidium 82 ou 18F-EthylThyrosine (FET), Gallium-68-PSMA-11, péptides DOTA ou H215O
-
-Décision
-valable à
-partir du
-
-1.7.2018
-
 1.1.2013/
+a) Au moyen de 18F-Fluoride
 1.7.2014/
+b) Au moyen de 18F-Florbetapir
 1.1.2015/
-1.1.2011/
+c) Avec d’autres isotopes que F-2-Fluoro-Deoxy- 1.1.2011/
+Glucose (FDG), 18F-Fluorocholine, N-13
 1.1.2016/
-1.7.2017/
-1.7.2018
+Ammoniaque, rubidium 82 ou 18F-Ethyl1.7.2017/
+Thyrosine (FET), Gallium-68-PSMA-11, pé1.7.2018
+ptides DOTA ou H215O
 1.7.2002
-
 Pour le diagnostic et le suivi en cas de fibrose ou
 de cirrhose hépatique (par ex. par hépatite virale,
 prise régulière de toxines hépatiques).
@@ -8321,16 +8319,6 @@ Irradiation thérapeu- Oui
 tique par faisceau de
 a) Mélanomes intraoculaires.
 protons
-1.1.2002/
-b) Lorsqu’il n’est pas possible de procéder à une
-1.7.2002/
-irradiation suffisante par faisceau de photons
-1.8.2007/
-du fait d’une trop grande proximité d’organes
-sensibles au rayonnement ou du besoin de pro- 1.1.2011/
-1.7.2011
-tection spécifique de l’organisme des enfants
-et des jeunes.
 
 104
 
@@ -8353,17 +8341,22 @@ Oui
 
 Oui
 
-Radiochirurgie par
-LINAC
-
-Oui
-
 832.112.31
 
 Décision
 valable à
 partir du
 
+b) Lorsqu’il n’est pas possible de procéder à une
+1.1.2002/
+irradiation suffisante par faisceau de photons
+1.7.2002/
+du fait d’une trop grande proximité d’organes
+1.8.2007/
+sensibles au rayonnement ou du besoin de pro- 1.1.2011/
+1.7.2011
+tection spécifique de l’organisme des enfants
+et des jeunes.
 Pour les indications suivantes:
 – tumeurs du crâne (chordome, chondrosarcome,
 carcinome épidermoïde, adénocarcinome, carcinome adénoïde kystique, lymphoépithéliome, carcinome mucoépidermoïde, esthésioneuroblastome, sarcomes des parties molles et
@@ -8402,19 +8395,6 @@ moteurs (p. ex., tremblement essentiel, maladie de
 Parkinson), épilepsie (p. ex., épilepsie temporale,
 hamartome associé à une épilepsie, épilepsie
 extra-temporale)
-1.1.1999/
-– métastases cérébrales d’un volume maximum
-de 25 cm3 ou d’un diamètre ne dépassant pas
-1.1.2000/
-3,5 cm, s’il y a au maximum 3 métastases et
-1.1.2003
-que la maladie primaire est bien contrôlée (pas
-de métastases systémiques démontrables), en
-cas de douleurs résistant à toute autre thérapie;
-– tumeurs malignes primaires d’un volume de
-maximum de 25 cm3 ou ne dépassant pas un
-diamètre de 3,5 cm, lorsque la localisation de
-la tumeur ne permet pas de l’opérer.
 
 105
 
@@ -8430,6 +8410,11 @@ charge de
 l’assurance
 
 Radiochirurgie par
+LINAC
+
+Oui
+
+Radiochirurgie par
 couteau gamma
 
 Non
@@ -8440,8 +8425,8 @@ marqueurs en or
 Injection d’hydrogel àNon
 base de polyéthylène
 glycol
-Radiothérapie
 Oui
+Radiothérapie
 interstitielle sélective
 (SIRT) recourant à
 des microsphères en
@@ -8458,27 +8443,23 @@ Non
 percutanée par
 fluoroscopie et
 contrôle CT
-Non
 Implantation
+Non
 transpérinéale d’un
 ballon biodégradable
-Hyperthermie super- Oui
-ficielle régionale lors
-de traitement antitumoral combinée avec
-une radiothérapie
-externe ou une
-brachythérapie
-
-Hyperthermie pro-
 
 106
 
-Oui
-
-Décision
-valable à
-partir du
-
+– métastases cérébrales d’un volume maximum
+de 25 cm3 ou d’un diamètre ne dépassant pas
+3,5 cm, s’il y a au maximum 3 métastases et
+que la maladie primaire est bien contrôlée (pas
+de métastases systémiques démontrables), en
+cas de douleurs résistant à toute autre thérapie;
+– tumeurs malignes primaires d’un volume de
+maximum de 25 cm3 ou ne dépassant pas un
+diamètre de 3,5 cm, lorsque la localisation de
+la tumeur ne permet pas de l’opérer.
 – métastases cérébrales d’un volume maximum
 de 25 cm3 ou d’un diamètre ne dépassant pas
 3,5 cm, s’il y a au maximum 3 métastases et
@@ -8491,10 +8472,20 @@ diamètre de 3,5 cm, lorsque la localisation de
 la tumeur ne permet pas de l’opérer.
 Pour le traitement de la prostate par marquage
 
+Décision
+valable à
+partir du
+
+1.1.1999/
+1.1.2000/
+1.1.2003
+
 1.1.1999/
 1.1.2000/
 1.4.2003/
 1.7.2011
+
+1.8.2008
 
 Comme dispositif d’éloignement entre la prostate
 et le rectum en cas de radiothérapie de la prostate
@@ -8521,6 +8512,53 @@ Installation angiographique moderne.
 Dispositif d’écartement entre la prostate et le
 rectum en cas d’irradiation percutanée de la
 prostate.
+
+1.1.2004/
+1.1.2005/
+1.1.2010/
+1.1.2011/
+1.1.2013
+1.1.2014
+
+1.1.2015
+
+O sur les prestations de l’assurance des soins
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
+
+Hyperthermie super- Oui
+ficielle régionale lors
+de traitement antitumoral combinée avec
+une radiothérapie
+externe ou une
+brachythérapie
+
+Hyperthermie pro- Oui
+fonde régionale lors
+de traitement tumoral
+combinée avec une
+radiothérapie externe
+ou une brachythérapie
+
+Oui
+
+Pharmacothérapie
+de la médecine
+traditionnelle
+chinoise
+
+Oui
+
+Décision
+valable à
+partir du
+
+1.1.2017
 Pour les indications suivantes:
 – Récidive d’un carcinome mammaire à la
 poitrine/paroi thoracique inopérable, dans
@@ -8534,45 +8572,10 @@ de compression dans les situations palliatives
 Les traitements se font dans une clinique rattachée
 au Swiss Hyperthermia Network. Indications par
 son tumorboard.
+1.1.2017
 Pour les indications suivantes:
-
-1.8.2008
-
-1.1.2004/
-1.1.2005/
-1.1.2010/
-1.1.2011/
-1.1.2013
-1.1.2014
-
-1.1.2015
-1.1.2017
-
-1.1.2017
-
-O sur les prestations de l’assurance des soins
-
-Mesure
-
-Obligatoire- Conditions
-ment à la
-charge de
-l’assurance
-
-fonde régionale lors
-de traitement tumoral
-combinée avec une
-radiothérapie externe
-ou une brachythérapie
-
-832.112.31
-
-Décision
-valable à
-partir du
-
-– Cancer du col de l’utérus, en cas de contrejusqu’au
-indications pour une chimiothérapie ou dans 31.12.2018
+jusqu’au
+– Cancer du col de l’utérus, en cas de contreindications pour une chimiothérapie ou dans 31.12.2018
 une zone déjà irradiée
 – Carcinome de la vessie (maintien des fonctions), en cas de contre-indications pour
 une chimiothérapie ou dans une zone déjà
@@ -8596,14 +8599,36 @@ Oui
 Médecine
 anthroposophique
 
-Oui
+832.112.31
 
-Pharmacothérapie
-de la médecine
-traditionnelle
-chinoise
+1.7.1999/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
 
-Oui
+107
+
+832.112.31
+
+Assurance en cas de maladie et d’accidents
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
 
 Homéopathie
 classique uniciste
@@ -8614,46 +8639,6 @@ Phytothérapie
 
 Oui
 
-1.7.1999/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
-
-107
-
-832.112.31
-
-Mesure
-
-Assurance en cas de maladie et d’accidents
-
-Obligatoire- Conditions
-ment à la
-charge de
-l’assurance
-
 11
 Réadaptation
 Réadaptation hospita- Oui
@@ -8663,11 +8648,8 @@ patients souffrant de
 maladies cardiovasculaires ou de
 diabète
 
-Oui
-
 312
 313
-314
 
 108
 
@@ -8675,13 +8657,25 @@ Décision
 valable à
 partir du
 
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+
 1.1.2003
 Prise en charge uniquement sur garantie spéciale
 de l’assureur-maladie qui prend en compte la
 recommandation du médecin-conseil.
 Prise en charge uniquement sur garantie spéciale 12.5.1977/
-1.1.1997/
 de l’assureur-maladie qui prend en compte la
+1.1.1997/
 1.1.2000/
 recommandation du médecin-conseil.
 1.1.2003/
@@ -8714,17 +8708,7 @@ des cliniques de réhabilitation /institutions reconnues officiellement par le G
 Réadaptation en cas de MAP: profil indiqué par la
 Société suisse d’angiologie le 5 mars 2009313.
 Réadaptation en cas de diabète: profil indiqué par
-la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010314.
-Indications:
-– Patients ayant fait un infarctus du myocarde,
-avec ou sans PTCA
-– Patients ayant subi un pontage
-– Patients ayant subi d’autres interventions au
-niveau du cœur ou des gros vaisseaux
-– Patients après PTCA, en particulier après une
-période d’inactivité ou présentant de multiples
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
@@ -8738,16 +8722,28 @@ charge de
 l’assurance
 
 Oui
+
+Oui
 Non
 Réadaptation
 pulmonaire
 
+314
 315
 
 832.112.31
 
 Oui
 
+la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010314.
+Indications:
+– Patients ayant fait un infarctus du myocarde,
+avec ou sans PTCA
+– Patients ayant subi un pontage
+– Patients ayant subi d’autres interventions au
+niveau du cœur ou des gros vaisseaux
+– Patients après PTCA, en particulier après une
+période d’inactivité ou présentant de multiples
 facteurs de risque
 – Patients souffrant d’une maladie cardiaque
 chronique et présentant de multiples facteurs
@@ -8789,6 +8785,7 @@ partir du
 1.7.2013
 1.1.2005
 
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 109
