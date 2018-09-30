@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "de"
-version: "2016-02-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/5724/show_as_json"
+version: "2018-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung des Handels
 
 (HAR)
 
-vom 14.09.1998 (Fassung in Kraft getreten am 16.02.2016)
+vom 14.09.1998 (Fassung in Kraft getreten am 01.10.2018)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -57,9 +57,10 @@ beschliesst:
 
 <sup>1</sup> Als ganzjährige touristische Gebiete gelten:
 
-- a) im Sensebezirk: der Schwarzsee (Gemeinde Plaffeien);
-- b) im Greyerzbezirk: Gruyères, Jaun und Val-de-Charmey;
-- c) im Vivisbachbezirk: Les Paccots (Gemeinde Châtel-Saint-Denis).
+- a) im Saanebezirk: die Altstadt von Freiburg (Burg-, Au- und Neustadtquartier);
+- b) im Sensebezirk: Schwarzsee (Gemeinde Plaffeien);
+- c) im Greyerzbezirk: Gruyères, Jaun und Val-de-Charmey;
+- d) im Vivisbachbezirk: Les Paccots (Gemeinde Châtel-Saint-Denis).
 
 ###### Art. 4 Saisonale touristische Gebiete
 
@@ -263,20 +264,20 @@ BL/AGS 1998 f 434 / d 439
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.09.1998 | Erlass | Grunderlass | 01.01.1999 | BL/AGS 1998 f 434 / d 439 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 16 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 19 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 21 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 23 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 24 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 25 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 27 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 29 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 30 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 32 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 37 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 16 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 19 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 21 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 23 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 24 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 25 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 27 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 29 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 32 | geändert | 01.01.2003 | 2002_120 (d) |
 | 19.11.2002 | Art. 25 | geändert | 01.06.2002 | 2002_125 |
 | 08.04.2003 | Art. 1 | geändert | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 9 | geändert | 01.01.2003 | 2003_054 |
@@ -296,42 +297,50 @@ BL/AGS 1998 f 434 / d 439
 | 23.11.2010 | Art. 37 | aufgehoben | 01.01.2011 | 2010_129 |
 | 16.02.2016 | Art. 3 | geändert | 16.02.2016 | 2016_019 |
 | 16.02.2016 | Art. 4 | geändert | 16.02.2016 | 2016_019 |
+| 04.09.2018 | Art. 3 Abs. 1, a) | geändert | 01.10.2018 | 2018_072 |
+| 04.09.2018 | Art. 3 Abs. 1, b) | geändert | 01.10.2018 | 2018_072 |
+| 04.09.2018 | Art. 3 Abs. 1, c) | geändert | 01.10.2018 | 2018_072 |
+| 04.09.2018 | Art. 3 Abs. 1, d) | eingefügt | 01.10.2018 | 2018_072 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.09.1998 | 01.01.1999 | BL/AGS 1998 f 434 / d 439 |
-| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | geändert | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 1 | geändert | 16.12.2003 | 01.01.2004 | 2004_006 |
-| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 16.02.2016 | 16.02.2016 | 2016_019 |
+| Art. 3 Abs. 1, a) | geändert | 04.09.2018 | 01.10.2018 | 2018_072 |
+| Art. 3 Abs. 1, b) | geändert | 04.09.2018 | 01.10.2018 | 2018_072 |
+| Art. 3 Abs. 1, c) | geändert | 04.09.2018 | 01.10.2018 | 2018_072 |
+| Art. 3 Abs. 1, d) | eingefügt | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 4 | geändert | 16.02.2016 | 16.02.2016 | 2016_019 |
 | Art. 9 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
-| Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Abschnitt 4 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
-| Art. 16 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 16 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 16 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 17 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 18 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
-| Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 19 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 20 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
-| Art. 21 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 21 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 22 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
-| Art. 23 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 23 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 23 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
-| Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
-| Art. 25 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 25 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 25 | geändert | 19.11.2002 | 01.06.2002 | 2002_125 |
-| Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 29 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 29 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 30 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 32 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 32 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 36a | eingefügt | 16.12.2003 | 01.01.2004 | 2004_006 |
 | Art. 37 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 37 | aufgehoben | 23.11.2010 | 01.01.2011 | 2010_129 |
