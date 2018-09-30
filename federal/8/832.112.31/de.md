@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180901-de-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20181001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20181001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. September 2018)
+vom 29. September 1995 (Stand am 1. Oktober 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -1148,23 +1148,19 @@ Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007 (AS 2007 6839). Fassung
 
 832.112.31
 
-Kranken- und Unfallversicherung
-
 Massnahme
+
+Kranken- und Unfallversicherung
 
 Voraussetzung
 
 a.85 Impfung und Booster gegen
-Diphtherie, Tetanus, Pertussis,
-Poliomyelitis; Impfung gegen
-Masern, Mumps und Röteln
-
 Gemäss dem «Schweizerischen
-Impfplan 201886» (Impfplan 2018)87 des
-Bundesamts für Gesundheit (BAG) und
+Diphtherie, Tetanus, Pertussis, Po- Impfplan 201886» (Impfplan 2018)87 des
+liomyelitis; Impfung gegen Masern, Bundesamts für Gesundheit (BAG) und
+Mumps und Röteln
 der Eidgenössischen Kommission für
 Impffragen (EKIF).
-
 b.88 Haemophilus-Influenzae-Impfung Bei Kindern bis zum Alter von fünf Jahren
 gemäss Impfplan 2018.
 c.89 Impfung gegen Influenza
@@ -1175,7 +1171,8 @@ gemäss Impfplan 2018.
 2. Während einer Influenza-PandemieBedrohung oder einer InfluenzaPandemie bei Personen, bei denen das
 BAG eine Impfung empfiehlt (nach
 Art. 12 der Influenza-Pandemieverordnung vom 27. April 200590).
-Auf dieser Leistung wird keine Franchise erhoben. Für die Impfung inklusive Impfstoff wird eine pauschale
+Auf dieser Leistung wird keine Franchise erhoben. Für die Impfung
+inklusive Impfstoff wird eine pauschale
 Vergütung vereinbart.
 
 d.91 Hepatitis-B-Impfung
@@ -1451,8 +1448,8 @@ Die Kostenübernahme erfolgt für höchstens acht Untersuchungen.
 
 Art. 12d111
 
-Massnahmen zur frühzeitigen Erkennung von Krankheiten bei
-bestimmten Risikogruppen
+Massnahmen zur frühzeitigen Erkennung von Krankheiten
+bei bestimmten Risikogruppen
 
 1 Die Versicherung übernimmt die Kosten für folgende Massnahmen zur frühzeiti-
 
@@ -1472,9 +1469,9 @@ des BAG vom 18. November 2013113.
 
 b.114 Koloskopie
 
-Bei familiärem Kolonkarzinom (im ersten
-Verwandtschaftsgrad mindestens drei
-Personen befallen oder eine Person vor
+Bei familiärem Kolonkarzinom (im
+ersten Verwandtschaftsgrad mindestens
+drei Personen befallen oder eine Person vor
 dem 30. Altersjahr).
 
 c.
@@ -1517,8 +1514,10 @@ Massnahme
 
 Voraussetzung
 
-d.115 Digitale Mammografie, Mamma- 1. Bei Frauen mit mässig oder stark erhöhMRI
-tem familiären Brustkrebsrisiko oder
+d.115 Digitale Mammografie,
+Mamma-MRI
+
+1. Bei Frauen mit mässig oder stark erhöhtem familiären Brustkrebsrisiko oder
 mit vergleichbarem individuellen Risiko. Risikoeinstufung gemäss BAGReferenzdokument «Risikoabschätzung» (Stand 02/2015)116.
 Voraussetzung für die Einstufung in die
 Kategorie «stark erhöhtes Risiko» ist
@@ -1541,7 +1540,9 @@ Specialists (EUSOMA), veröffentlicht
 am 19. August 2013119, oder nach den
 Kriterien im «Erhebungsbogen Brustkrebszentren» der Deutschen Krebsgesellschaft und der Deutschen Gesellschaft für Senologie vom 14. Juli
 2016120 erfüllt.
-Durchführung der bildgebenden Unter115
+Durchführung der bildgebenden Unter-
+
+115
 116
 117
 118
@@ -1554,7 +1555,7 @@ Das Dokument ist einsehbar unter www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter www.bag.admin.ch/ref.
-Das Dokument ist einsehbar unter www.bag.admin.ch/ref
+Das Dokument ist einsehbar unter www.bag.admin.ch/ref.
 
 23
 
@@ -1581,9 +1582,9 @@ Grades von Personen, bei denen eine
 maligne Hyperthermie unter Anästhesie
 bekannt ist und eine Prädisposition für
 maligne Hyperthermie dokumentiert ist.
-In einem Zentrum, das von der «European
-Malignant Hyperthermia Group» anerkannt
-ist.
+In einem Zentrum, das von der
+«European Malignant Hyperthermia
+Group» anerkannt ist.
 
 f.121 Genetische Beratung, Indikations- Bei Patienten und Patientinnen und Angehörigen ersten Grades von
 stellung für genetische UnterPatienten und Patientinnen mit:
@@ -2739,8 +2740,8 @@ Bei einem Gesuch nach Artikel 31 Absatz 2 Buchstabe abis erfolgt die Beurteilung
 der Wirtschaftlichkeit ausschliesslich durch einen therapeutischen Quervergleich mit
 den bereits in der Spezialitätenliste aufgeführten Packungsgrössen oder Dosisstärken
 dieses Arzneimittels.
-Art. 34abis 202 Auslandpreisvergleich: Referenzländer und Gegenstand des
-Vergleichs
+Art. 34abis 202 Auslandpreisvergleich: Referenzländer und Gegenstand
+des Vergleichs
 1 Die Wirtschaftlichkeit wird aufgrund eines Vergleichs mit den Preisen in Deutsch-
 
 land, Dänemark, Grossbritannien, den Niederlanden, Frankreich, Österreich, Belgien, Finnland und Schweden beurteilt. Der Vergleich kann mit weiteren Ländern mit
@@ -2935,7 +2936,8 @@ Referenzländer sowie aktualisierte Daten mit Angabe der gegenüber der vorherge
 lagen einreichen:
 a.
 
-die von einer zeichnungsberechtigten Person im Ausland, einer Behörde oder einem Verband bestätigten, am 1. Januar des Überprüfungsjahres geltenden Fabrikabgabepreise aller Referenzländer;
+die von einer zeichnungsberechtigten Person im Ausland, einer Behörde
+oder einem Verband bestätigten, am 1. Januar des Überprüfungsjahres geltenden Fabrikabgabepreise aller Referenzländer;
 
 b.
 
@@ -4383,11 +4385,12 @@ Jodoformöl zur
 Arthrosebehandlung
 Extrakorporale Stoss- Nein
 wellentherapie (ESWT)
-am Bewegungsapparat
+am
+Bewegungsapparat
 Radiale Stosswellen- Nein
 therapie
-Hüftprotektor zur
 Nein
+Hüftprotektor zur
 Verhinderung von
 Schenkelhalsfrakturen
 Osteochondrale Mosa- Ja
@@ -4476,8 +4479,8 @@ Vertrauensärztin berücksichtigt.
 Viskosupplementation Nein
 zur Arthrosebehandlung
 Ballon-Kyphoplastie Ja
-zur Behandlung von
-Wirbelkörperfrakturen
+zur Behandlung
+von Wirbelkörperfrakturen
 
 Plättchen-Gel bei Knie- Nein
 Totalprothese
@@ -4869,8 +4872,6 @@ Durchführung gemäss den von «The Joint
 Accreditation Committee-ISCT & EBMT
 (JACIE)» und der «Foundation for the Accreditation of Cellular Therapy (Fact)» herausgegebenen Normen: «FACT-JACIE International
 Standards for Cellular Therapy Product Collection, Processing and Administration», 5. Ausgabe vom März 2012284.
-Eingeschlossen ist die Operation beim Spender
-oder der Spenderin samt der Behandlung all-
 
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
@@ -4896,7 +4897,29 @@ Massnahmen
 
 Leistungspflicht
 
+Voraussetzungen
+
 Ja
+
+Eingeschlossen ist die Operation beim Spender
+oder der Spenderin samt der Behandlung allfälliger Komplikationen sowie die Leistungen
+nach Artikel 14 Absätze 1 und 2 des Transplantationsgesetzes vom 8. Oktober 2004285 und
+nach Artikel 12 der Transplantationsverordnung
+vom 16. März 2007286.
+Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der Empfängerin beim
+allfälligen Tod des Spenders oder der Spenderin.
+– bei Lymphomen
+– bei akuter lymphatischer Leukämie
+– bei akuter myeloischer Leukämie
+– beim multiplen Myelom
+– beim Neuroblastom
+– beim Medulloblastom
+– beim Keimzelltumor
+– bei der systemischen Sklerose
+Im Rahmen von klinischen Studien:
+– beim Ewing-Sarkom
+– bei Weichteilsarkomen
+– beim Wilms-Tumor
 
 Ja
 
@@ -4909,46 +4932,28 @@ Nein
 285
 286
 
-Voraussetzungen
-
 832.112.31
 
 gültig ab
 
-fälliger Komplikationen sowie die Leistungen
-nach Artikel 14 Absätze 1 und 2 des Transplantationsgesetzes vom 8. Oktober 2004285 und
-nach Artikel 12 der Transplantationsverordnung
-vom 16. März 2007286.
-Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der Empfängerin beim
-allfälligen Tod des Spenders oder der Spenderin.
 1.1.1997/
-– bei Lymphomen
-– bei akuter lymphatischer Leukämie
 1.1.2013/
-– bei akuter myeloischer Leukämie
 1.1.2018
-– beim multiplen Myelom
-– beim Neuroblastom
-– beim Medulloblastom
-– beim Keimzelltumor
-– bei der systemischen Sklerose
+
 1.1.2002/
-Im Rahmen von klinischen Studien:
-– beim Ewing-Sarkom
 1.1.2008/
-– bei Weichteilsarkomen
 1.1.2013/
-– beim Wilms-Tumor
-1.1.2018 bis
+1.1.2018
+bis
 31.12.2022
 In prospektiven kontrollierten klinischen Multi1.1.2002/
 1.1.2008/
 zenterstudien:
 – bei Autoimmunerkrankungen ausser syste1.1.2013/
-mischer Sklerose, Multipler Sklerose, Mor- 1.1.2018 bis
-31.12.2022
+1.1.2018
+mischer Sklerose, Multipler Sklerose, Morbis
 bus Crohn, Diabetes Mellitus
-Kostenübernahme nur auf vorgängige besondere
+Kostenübernahme nur auf vorgängige besondere 31.12.2022
 Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 Nach erfolgloser konventioneller Therapie
 oder bei Progression der Erkrankung.
@@ -4969,10 +4974,6 @@ Leukämie
 Leukämie
 – beim Mammakarzinom
 – beim kleinzelligen Bronchuskarzinom
-– bei kongenitalen Erkrankungen
-– beim Ovarialkarzinom
-– bei seltenen soliden Tumoren
-im Kindesalter
 
 SR 810.21
 SR 810.211
@@ -5008,28 +5009,23 @@ Ja
 
 Voraussetzungen
 
-–
-–
-–
-–
-–
-–
-–
-–
-
 gültig ab
 
-bei myelodysplastischen Syndromen
-bei der chronisch myeloischen Leukämie
-bei Morbus Crohn
-bei Diabetes mellitus
-bei akuter myeloischer Leukämie
+– bei kongenitalen Erkrankungen
+– beim Ovarialkarzinom
+– bei seltenen soliden Tumoren
+im Kindesalter
+– bei myelodysplastischen Syndromen
+– bei der chronisch myeloischen Leukämie
+– bei Morbus Crohn
+– bei Diabetes mellitus
+– bei akuter myeloischer Leukämie
 1.1.1997/
-bei akuter lymphatischer Leukämie
+– bei akuter lymphatischer Leukämie
 1.1.2013/
-bei der chronischen myeloischen Leukämie
+– bei der chronischen myeloischen Leukämie
 1.1.2018
-beim myelodysplastischen
+– beim myelodysplastischen
 Syndrom
 – bei der aplastischen Anämie
 – bei Immundefekten und
@@ -5053,8 +5049,8 @@ Empfehlung des Vertrauensarztes oder der
 Vertrauensärztin berücksichtigt.
 Nach erfolgloser konventioneller Therapie
 oder bei Progression der Erkrankung.
-– bei soliden Tumoren
 1.1.1997/
+– bei soliden Tumoren
 – beim Melanom
 1.1.2002/
 – beim Mammakarzinom
@@ -5084,8 +5080,6 @@ im Schlaf), wenn die Diagnose unsicher ist
 und daraus therapeutische Konsequenzen
 erwachsen.
 Indikationsstellung und Durchführung in Zentren, die die Anforderungen der «Richtlinien zur
-Zertifizierung von Zentren für Schlafmedizin
-und für die Erteilung des Zertifikats zur Durch-
 
 Krankenpflege-Leistungsverordnung
 
@@ -5111,7 +5105,8 @@ Voraussetzungen
 
 gültig ab
 
-führung von respiratorischen Polygraphien»
+Zertifizierung von Zentren für Schlafmedizin
+und für die Erteilung des Zertifikats zur Durchführung von respiratorischen Polygraphien»
 vom 2. November 2016287 der «Swiss Society
 for Sleep Research, Sleep Medicine and Chronobiology» (SSSSC) erfüllen.
 Bei den von der SSSSC anerkannten Zentren
@@ -5121,8 +5116,8 @@ anerkannt ist, so ist vorgängig die besondere
 Gutsprache des Versicherers einzuholen, der die
 Empfehlung des Vertrauensarztes oder der
 Vertrauensärztin berücksichtigt.
-Routineabklärung der vorübergehenden und
 1.1.1997
+Routineabklärung der vorübergehenden und
 der chronischen Insomnie, der Fibrositis und
 des Chronic Fatigue Syndrome
 Bei dringender Verdachtsdiagnose auf:
@@ -5138,8 +5133,8 @@ Bei Geschwistern von Säuglingen, die am
 1.7.2011
 Sudden Infant Syndrome (SIDS) verstorben
 sind.
-Bei dringender Verdachtsdiagnose auf
 1.7.2002/
+Bei dringender Verdachtsdiagnose auf
 1.1.2006/
 Schlafapnoe-Syndrom.
 1.1.2012/
@@ -5157,7 +5152,6 @@ Polygraphien durch ORL-Ärzte»
 der Schweizerischen Gesellschaft für OtoRhino-Laryngologie, Hals- und Gesichtschirurgie (SGORL) vom 26. März 2015289
 erfüllen.
 Bei den Fachärzten und Fachärztinnen
-(Pneumologie oder ORL), die von der Schweizerischen Gesellschaft für Pneumologie (SGP)
 
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Die Richtlinien sind einsehbar unter: www.bag.admin.ch/ref.
@@ -5177,6 +5171,7 @@ Voraussetzungen
 
 gültig ab
 
+(Pneumologie oder ORL), die von der Schweizerischen Gesellschaft für Pneumologie (SGP)
 oder der SGORL anerkannt sind, wird davon
 ausgegangen, dass sie diese Voraussetzungen
 erfüllen.
@@ -5226,7 +5221,6 @@ SSSSC anerkannten Zentrum durchgeführt
 werden, so ist vorgängig die besondere Gutsprache des Versicherers einzuholen, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 Indikationsstellung und Durchführung in Zentren, die die Anforderungen der «Richtlinien
 zur Zertifizierung von Zentren für Schlafmedizin und für die Erteilung des Zertifikats
-zur Durchführung von respiratorischen Poly-
 
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
@@ -5252,7 +5246,7 @@ Voraussetzungen
 
 gültig ab
 
-graphien» vom 2. November 2016292 der
+zur Durchführung von respiratorischen Polygraphien» vom 2. November 2016292 der
 SSSSC erfüllen.
 Bei den von der SSSSC anerkannten Zentren
 wird davon ausgegangen, dass sie diese Anforderungen erfüllen.
@@ -5347,10 +5341,11 @@ Ja
 
 In Evaluation
 1.1.2009/
-1.8.2016 bis
+1.8.2016
 Nach einer Lungentransplantation nur bei
-31.12.2019
-Bronchiolitis-obliterans-Syndrom, wenn augmentierte Immunsuppression sowie ein Behandlungsversuch mit Makroliden erfolglos waren.
+bis
+Bronchiolitis-obliterans-Syndrom, wenn augmentierte Immunsuppression sowie ein Behand- 31.12.2019
+lungsversuch mit Makroliden erfolglos waren.
 
 2.2
 Herz- und Kreislauferkrankungen, Intensivmedizin
@@ -5501,7 +5496,7 @@ Spezialuntersuchungen
 
 15.11.1979
 
-Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref
+Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref.
 
 79
 
@@ -6066,7 +6061,8 @@ mittels Swan-Ganz-Katheter durchgeführt
 werden.
 Bei Melanomen und Sarkomen mit
 – Befall oder Infiltration der ExtremitätenWurzel (z. B. Inguinalbefall);
-– Fernmetastasen
+–
+Fernmetastasen
 
 1.1.1997/
 1.1.2001
@@ -6104,8 +6100,8 @@ gültig ab
 Qualifiziertes Zentrum mit enger interdisziplinärer Kooperation zwischen Fachärzten und
 Fachärztinnen für Urologie, Radio-Onkologie
 und Medizin-Physikern und -Physikerinnen.
-1.1.2011/
 In Evaluation
+1.1.2011/
 1.1.2015 bis
 Indikation:
 31.12.2018
@@ -6146,18 +6142,18 @@ In-Vitro-Fertilisation Nein
 1.4.1994
 und Embryotransfer
 Sterilisation:
-11.12.1980
 Ja
 Im Rahmen der ärztlichen Behandlung einer
+11.12.1980
 – bei der Frau
 Frau in gebärfähigem Alter ist die Sterilisation
 eine Pflichtleistung, wenn eine Schwangerschaft
 wegen eines voraussichtlich bleibenden krankhaften Zustandes oder einer körperlichen
 Anomalie zu einer Gefährdung des Lebens oder
-zu einer voraussichtlich dauernden gesundheitlichen Schädigung der Patientin
-führen müsste und andere Methoden der
-Schwangerschaftsverhütung aus medizinischen
-Gründen (im Sinne weitherziger Interpretation)
+zu einer voraussichtlich dauernden gesundheitlichen Schädigung der Patientin führen müsste
+und andere Methoden der Schwangerschaftsverhütung aus medizinischen Gründen (im
+Sinne weitherziger Interpretation) nicht in
+Betracht kommen.
 295
 296
 
@@ -6174,14 +6170,20 @@ Massnahmen
 
 Leistungspflicht
 
+Voraussetzungen
+
 – beim Ehemann
 
 Ja
 
-Ja
-Laser bei CervixCarcinom in situ
-Ja
+Wo die zu vergütende Sterilisation der Frau
+nicht möglich oder vom Ehepaar nicht erwünscht ist, hat der Versicherer der Frau für die
+Kosten der Sterilisation des Ehemannes aufzukommen.
+
+Laser bei CervixJa
+Carcinom in situ
 Nicht chirurgische
+Ja
 Ablation des
 Endometriums
 Papanicolau-Test zur Ja
@@ -6212,13 +6214,6 @@ Frau
 298
 
 88
-
-Voraussetzungen
-
-nicht in Betracht kommen.
-Wo die zu vergütende Sterilisation der Frau
-nicht möglich oder vom Ehepaar nicht erwünscht ist, hat der Versicherer der Frau für die
-Kosten der Sterilisation des Ehemannes aufzukommen.
 
 gültig ab
 
@@ -6740,6 +6735,8 @@ Nein
 
 Ja
 
+gültig ab
+
 1.1.2004/
 1.8.2008
 
@@ -6751,60 +6748,51 @@ Kontaktlinsenunverträglichkeit besteht.
 Durchführung an A-, B- und C-Zentren/ Kliniken (gemäss der Liste der FMH für anerkannte
 Weiterbildungsstätten in der Ophthalmologie).
 
+1.8.2007
+
+1.1.2010
+
 7
 Oto-Rhino-Laryngologie
+23.3.1972
 Sprachheilbehandlung Ja
 Wenn sie vom Arzt oder der Ärztin selbst
 vorgenommen oder unter unmittelbarer ärztlicher Leitung und Aufsicht durchgeführt wird
 (vgl. auch Art. 10 und 11 der KLV).
 Ultraschall-vibratiJa
+7.3.1974
 onsaerosole
 Behandlung mit
 Nein
+18.1.1979
 «Elektronischem Ohr»
 nach Methode Tomatis
 (sog. Audio-Psychophonologie)
+1.3.1995
 Stimmprothese
 Ja
 Implantation anlässlich einer totalen Laryngektomie oder nach erfolgter totaler Laryngektomie. Der Wechsel einer implantierten Stimmprothese gehört zur Pflichtleistung.
 Laseranwendung bei:
+1.1.1993
 – Papillomatose der Ja
 Ja
+1.1.1993
 Atemwege
 – Zungenresektion
 Cochlea-Implantat
 Ja
-Kostenübernahme nur auf vorgängige
-zur Behandlung beidbesondere Gutsprache des Versicherers, der
+Kostenübernahme nur auf vorgängige besondere 1.4.1994/
+zur Behandlung beidGutsprache des Versicherers, der die Empfeh1.7.2002/
 seitiger Taubheit ohne
-die Empfehlung des Vertrauensarztes oder
+lung des Vertrauensarztes oder der Vertrauens1.1.2004/
 nutzbare Hörreste
-der Vertrauensärztin berücksichtigt.
+ärztin berücksichtigt.
 Bei peri- und postlingual ertaubten Kindern und
 spät ertaubten Erwachsenen.
 In folgenden Zentren: Hôpital cantonal universitaire de Genève, Universitätsspitäler Basel,
 Bern und Zürich, Kantonsspital Luzern.
 
 94
-
-gültig ab
-
-1.8.2007
-
-1.1.2010
-
-23.3.1972
-
-7.3.1974
-18.1.1979
-
-1.3.1995
-
-1.1.1993
-1.1.1993
-1.4.1994/
-1.7.2002/
-1.1.2004/
 
 Krankenpflege-Leistungsverordnung
 
@@ -6837,11 +6825,8 @@ Rauschgiftsüchtigen
 ambulant
 Ja
 –
-
 stationär
-
 Ja
-
 SubstitutionsJa
 behandlung bei Opiatabhängigkeit
 
@@ -7098,6 +7083,7 @@ resorptionsmarker
 – KnochenNein
 formationsmarker
 Mammographie
+
 Ja
 
 Keine Routineuntersuchungen (Screening).
@@ -7233,8 +7219,8 @@ Zur Untersuchung der Myokardperfusion
 
 gültig ab
 
-Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref
-Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref
+Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref.
+Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref.
 
 99
 
@@ -7264,13 +7250,14 @@ Zur Abklärung bei biochemisch nachgewie- 1.1.2018 bis
 senem Rezidiv (PSA-Anstieg) eines Prosta- 31.12.2018
 takarzinoms
 In Evaluation:
-1.7.2018 bis
-Zur präoperativen Lokalisation von Neben30.6.2020
-schilddrüsen-Adenomen bei primärem Hyperparathyreoidismus nach negativer oder
+1.7.2018
+Zur präoperativen Lokalisation von Nebenbis
+schilddrüsen-Adenomen bei primärem Hy30.6.2020
+perparathyreoidismus nach negativer oder
 inkonklusiver konventioneller Bildgebung
 (Sestamibi-Szintigraphie bzw. -SPECT/CT).
-e) Mittels 18F-Ethyl-Thyrosin (FET)
 1.1.2016
+e) Mittels 18F-Ethyl-Thyrosin (FET)
 Bei folgenden Indikationen:
 Zur Evaluation bei Hirntumoren und ReEvaluation bei malignen Hirntumoren.
 f) Mittels Gallium-68-PSMA-11
@@ -7329,11 +7316,22 @@ Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
+ProtonenStrahlentherapie
+
 Leistungspflicht
 
-832.112.31
+Ja
+
+Nein
+
+Radiochirurgie
+(LINAC, GammaKnife)
+
+Ja
 
 Voraussetzungen
+
+832.112.31
 
 gültig ab
 
@@ -7345,22 +7343,18 @@ CNV trotz intensiver Injektionstherapie und
 kein erwarteter Rückgang einer notwendigen, hohen Wiederbehandlungsfrequenz für
 die Zukunft
 – Durchmesser der CNV maximal 4 mm (Zentrum maximal 3 mm von der Fovea entfernt)
-ProtonenStrahlentherapie
-
-Ja
-
-Nein
-
-Radiochirurgie
-(LINAC, GammaKnife)
-
-Ja
-
-Durchführung am Paul-Scherrer-Institut Villigen
+Durchführung am Paul-Scherrer-Institut Villi28.8.1986/
+gen
+1.1.1993
 a) Bei intraokulären Melanomen.
 b) Wenn aufgrund von enger Nachbarschaft
-zu strahlenempfindlichen Organen oder aufgrund von besonderem Schutzbedarf
-des kindlichen oder jugendlichen Organismus keine ausreichende Photonenbestrahlung möglich ist.
+1.1.2002/
+zu strahlenempfindlichen Organen oder auf1.7.2002/
+grund von besonderem Schutzbedarf
+1.8.2007/
+des kindlichen oder jugendlichen Organis1.1.2011/
+1.7.2011
+mus keine ausreichende Photonenbestrahlung möglich ist.
 Bei folgenden Indikationen:
 – Tumore im Bereich des Schädels (Chordome, Chondrosarkome, Plattenepithelkarzinome, Adeno- und adenocystische Karzinome, Lymphoepitheliome, Mucoepidermoidkarzinome, Esthesioneuroblastome,
 Weichteil- und Knochensarkome, undifferenzierte Karzinome, seltene Tumore wie
@@ -7374,10 +7368,14 @@ Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der 
 Empfehlung des Vertrauensarztes oder der
 Vertrauensärztin berücksichtigt.
 – Postoperative Radiotherapie von
+1.7.2012/
 Mammakarzinomen
+15.7.2015/
 – Nicht-kleinzelliges Bronchialkarzinom
+1.1.2018
 (NSCLC) UICC-Stadien IIB und IIIA/B
 – Alle übrigen Indikationen
+1.1.1996
 Indikationen:
 – Akustikusneurinome
 – Rezidive von Hypophysenadenomen oder
@@ -7386,19 +7384,6 @@ Kraniopharyngeomen
 oder Kraniopharyngeome
 – arterio-venöse Missbildungen
 – Meningeome
-
-28.8.1986/
-1.1.1993
-1.1.2002/
-1.7.2002/
-1.8.2007/
-1.1.2011/
-1.7.2011
-
-1.7.2012/
-15.7.2015/
-1.1.2018
-1.1.1996
 
 101
 
@@ -7657,6 +7642,7 @@ gültig ab
 1.7.2005/
 1.1.2012/
 1.8.2017
+
 1.1.2003
 Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die
 Empfehlung des Vertrauensarztes oder der
@@ -7703,8 +7689,14 @@ Ja
 
 Nein
 
+Pulmonale
+Rehabilitation
+
 311
 312
+313
+
+Ja
 
 832.112.31
 
@@ -7733,33 +7725,6 @@ Herzkrankheit und mit schlechter Ventrikelfunktion
 mellitus Typ II (Limitation: höchstens einmal in drei Jahren).
 – Patienten und Patientinnen mit symptomatischer peripherer arterieller Verschlusskrankheit (PAVK), ab Stadium IIa nach Fontaine.
 – Patienten und Patientinnen mit asymptomatischer peripherer arterieller Verschlusskrankheit (PAVK) im Stadium I nach Fontaine.
-
-gültig ab
-
-1.7.2009/
-1.1.2013
-1.7.2013
-
-Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-
-105
-
-832.112.31
-
-Kranken- und Unfallversicherung
-
-Massnahmen
-
-Leistungspflicht
-
-Voraussetzungen
-
-Pulmonale
-Rehabilitation
-
-Ja
-
 Programme für Patienten und Patientinnen mit
 schweren chronischen Lungenkrankheiten.
 Die Therapie kann ambulant oder stationär in
@@ -7773,19 +7738,38 @@ muss durch die Schweizerische Gesellschaft für
 Pneumologie, Kommission für Pulmonale
 Rehabilitation und Patientenschulung, anerkannt
 sein.
+
+gültig ab
+
+1.7.2009/
+1.1.2013
+1.7.2013
+
+1.1.2005
+
+Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+
+105
+
+832.112.31
+
+Massnahmen
+
+Kranken- und Unfallversicherung
+
+Leistungspflicht
+
+Voraussetzungen
+
 Kostenübernahme maximal 1 mal pro Jahr.
 Kostenübernahme nur auf vorgängige besondere
 Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 
-313
-
 106
 
-Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-
 gültig ab
-
-1.1.2005
 
 Krankenpflege-Leistungsverordnung
 
