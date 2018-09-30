@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/122957/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/122964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 170.11
 
 Gemeindegesetz (GG)
-vom 16.03.1998 (Stand 01.01.2014)
+vom 16.03.1998 (Stand 01.10.2018)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -123,7 +123,7 @@ b
 sich zwei oder mehrere Gemeinden zu einer neuen Gemeinde zusammenschliessen (Kombinationsfusion).
 2
 Zusammenschlüsse von Einwohnergemeinden und gemischten Gemeinden
-sind zulässig.
+sowie von Kirchgemeinden und Gesamtkirchgemeinden zu einer Kirchgemeinde sind zulässig. *
 Art. 4d *
 Wirkung des Zusammenschlusses
 1
@@ -1832,10 +1832,10 @@ Art. 126
 Grundsatz
 1
 Für die Kirchgemeinden gelten die Vorschriften dieses Gesetzes, soweit nicht
-die Gesetzgebung über das Kirchenwesen abweichende Bestimmungen enthält.
+die Landeskirchengesetzgebung abweichende Bestimmungen enthält. *
 2
 
-Artikel 23 Absatz 1 Buchstabe a ist auf Gesamtkirchengemeinden nicht anwendbar.
+Artikel 23 Absatz 1 Buchstabe a ist auf Gesamtkirchgemeinden nicht anwendbar. *
 Art. 127
 Stimmrecht
 1
@@ -1864,18 +1864,21 @@ selber erfüllt haben, erfordert deren Zustimmung.
 Soweit die Gesamtkirchgemeinde keine andere Regelung vorsieht, kann eine
 Kirchgemeinde unter Beachtung einer Frist von mindestens sechs Jahren austreten, wenn dadurch die Erfüllung der Aufgaben der Gesamtkirchgemeinde
 nicht übermässig erschwert wird.
+4
+
+Tritt eine Kirchgemeinde aus, hat sie keinen Anspruch auf das Finanzvermögen der Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde nichts anderes bestimmt.
 
 35
 
 170.11
 
-4
+5
 
-Tritt eine Kirchgemeinde aus, hat sie keinen Anspruch auf das Finanzvermögen der Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde nichts anderes bestimmt.
+Über die Auflösung von Gesamtkirchgemeinden und die Grundsätze der Liquidation beschliessen deren Parlamente abschliessend oder, wo solche fehlen, die Stimmberechtigten. *
 Art. 129
 Mittelbeschaffung, Haftung
 1
-Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelten die Bestimmungen der Kirchengesetzgebung.
+Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelten die Bestimmungen der Landeskirchengesetzgebung. *
 2
 
 Für Schulden der Gesamtkirchgemeinde haftet sie allein.
@@ -2514,10 +2517,10 @@ nicht mehr gültig; BAG 10–73
 5.
 
 Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung5)
-Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK) 2)
-Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 3)
-Gesetz vom 17. April 1966 über die Vorführung von Filmen 4)
-Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)5)
+Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK) 6)
+Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 7)
+Gesetz vom 17. April 1966 über die Vorführung von Filmen 8)
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)9)
 
 6.
 7.
@@ -2549,20 +2552,18 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Bern, 16. März 1998
+T1 Übergangsbestimmung der Änderung vom 21.03.2018 *
+Art. T1-1 *
+1
+Die Änderung der Artikel 126 Absatz 1 und 2 sowie 129 Absatz 1 sind erst ab
+dem 1. Januar 2020 anwendbar.
 
-Im Namen des Grossen Rates
-Der Präsident: Seiler
-Der Staatsschreiber: Nuspliger
-
-RRB Nr. 1972 vom 2. September 1998
-Inkraftsetzung auf den 1. Januar 1999
 5)
-2)
+6)
 
-3)
-4)
-5)
+7)
+8)
+9)
 
 BSG 841.11
 Aufgehoben durch EinführungsG vom 27. 11. 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG 841.31
@@ -2571,8 +2572,19 @@ Aufgehoben durch BAG 03–121
 BSG 107.1
 
 170.11
+Bern, 16. März 1998
 
 48
+Im Namen des Grossen Rates
+Der Präsident: Seiler
+Der Staatsschreiber: Nuspliger
+
+RRB Nr. 1972 vom 2. September 1998
+Inkraftsetzung auf den 1. Januar 1999
+
+49
+
+170.11
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2795,7 +2807,7 @@ BAG-Fundstelle
 07-103
 07-103
 
-49
+170.11
 Beschluss
 17.06.2007
 17.06.2007
@@ -2843,7 +2855,7 @@ Beschluss
 10.04.2008
 10.04.2008
 
-170.11
+50
 Inkrafttreten
 01.01.2008
 01.01.2008
@@ -3032,7 +3044,7 @@ BAG-Fundstelle
 08-109
 08-109
 
-170.11
+51
 Beschluss
 10.04.2008
 28.01.2009
@@ -3080,7 +3092,7 @@ Beschluss
 28.03.2012
 28.03.2012
 
-50
+170.11
 Inkrafttreten
 01.01.2009
 01.09.2009
@@ -3269,7 +3281,7 @@ BAG-Fundstelle
 12-67
 12-67
 
-51
+170.11
 Beschluss
 28.03.2012
 28.03.2012
@@ -3298,8 +3310,15 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
-170.11
+52
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3328,6 +3347,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Element
 Art. 77 Abs. 2
@@ -3357,6 +3383,13 @@ Art. 4l
 Art. 23 Abs. 1, e
 Art. 23 Abs. 1, f
 Art. 118 Abs. 3
+Art. 4c Abs. 2
+Art. 126 Abs. 1
+Art. 126 Abs. 2
+Art. 128 Abs. 5
+Art. 129 Abs. 1
+Titel T1
+Art. T1-1
 
 Änderung
 geändert
@@ -3386,6 +3419,13 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 12-67
@@ -3415,10 +3455,17 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+
+53
 
 170.11
-
-52
 
 Änderungstabelle - nach Artikel
 Element
@@ -3436,6 +3483,7 @@ Art. 4a
 Titel 1.1a
 Art. 4b
 Art. 4c
+Art. 4c Abs. 2
 Art. 4d
 Art. 4e
 Art. 4f
@@ -3463,7 +3511,6 @@ Titel 1.3.9
 Art. 47 Abs. 2
 Art. 47 Abs. 2, a
 Art. 47 Abs. 2, b
-Art. 49a
 
 Beschluss
 16.03.1998
@@ -3480,6 +3527,7 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+21.03.2018
 23.09.2012
 23.09.2012
 23.09.2012
@@ -3507,7 +3555,6 @@ Beschluss
 08.09.2005
 28.03.2012
 28.03.2012
-10.04.2008
 
 Inkrafttreten
 01.01.1999
@@ -3524,6 +3571,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3551,7 +3599,6 @@ Inkrafttreten
 01.01.2007
 01.01.2013
 01.01.2013
-01.01.2009
 
 Änderung
 Erstfassung
@@ -3568,6 +3615,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3595,7 +3643,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 98-57
@@ -3612,6 +3659,7 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+18-062
 12-83
 12-83
 12-83
@@ -3639,10 +3687,10 @@ BAG-Fundstelle
 06-39
 12-67
 12-67
-08-109
 
-53
+170.11
 Element
+Art. 49a
 Titel 1.3a
 Art. 49b
 Art. 49c
@@ -3687,10 +3735,10 @@ Art. 84 Abs. 1
 Art. 84 Abs. 1
 Art. 84 Abs. 2
 Art. 91a
-Titel 1.9
 
-170.11
+54
 Beschluss
+10.04.2008
 24.03.2010
 24.03.2010
 24.03.2010
@@ -3735,9 +3783,9 @@ Beschluss
 24.03.2010
 10.04.2008
 10.04.2008
-10.04.2008
 
 Inkrafttreten
+01.01.2009
 01.11.2010
 01.11.2010
 01.11.2010
@@ -3782,9 +3830,9 @@ Inkrafttreten
 01.11.2010
 01.01.2009
 01.01.2009
-01.01.2009
 
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3829,9 +3877,9 @@ geändert
 geändert
 eingefügt
 eingefügt
-aufgehoben
 
 BAG-Fundstelle
+08-109
 10-75
 10-75
 10-75
@@ -3876,10 +3924,10 @@ BAG-Fundstelle
 10-75
 08-109
 08-109
-08-109
 
-170.11
+55
 Element
+Titel 1.9
 Art. 92
 Art. 93
 Art. 94
@@ -3901,6 +3949,10 @@ Art. 118 Abs. 3
 Art. 123 Abs. 1
 Art. 124
 Art. 125 Abs. 2
+Art. 126 Abs. 1
+Art. 126 Abs. 2
+Art. 128 Abs. 5
+Art. 129 Abs. 1
 Art. 130 Abs. 1
 Art. 133 Abs. 1
 Titel 2.8
@@ -3920,14 +3972,10 @@ Art. 143
 Art. 143 Abs. 4
 Art. 144
 Art. 144 Abs. 5
-Art. 145
-Art. 146
-Art. 146 Abs. 2
-Art. 146 Abs. 3, d
-Art. 146 Abs. 4
 
-54
+170.11
 Beschluss
+10.04.2008
 10.04.2008
 10.04.2008
 10.04.2008
@@ -3949,6 +3997,10 @@ Beschluss
 17.06.2007
 10.04.2008
 10.04.2008
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 17.06.2007
 23.06.2004
 17.06.2007
@@ -3968,13 +4020,9 @@ Beschluss
 24.03.2010
 17.06.2007
 24.03.2010
-17.06.2007
-17.06.2007
-24.03.2010
-24.03.2010
-24.03.2010
 
 Inkrafttreten
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3996,6 +4044,10 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2009
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 01.01.2008
 01.05.2005
 01.01.2008
@@ -4015,11 +4067,6 @@ Inkrafttreten
 01.11.2010
 01.01.2008
 01.11.2010
-01.01.2008
-01.01.2008
-01.11.2010
-01.11.2010
-01.11.2010
 
 Änderung
 aufgehoben
@@ -4038,6 +4085,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -4046,9 +4094,7 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -4056,11 +4102,12 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4086,10 +4133,15 @@ BAG-Fundstelle
 08-109
 08-109
 08-109
+08-109
 12-83
 07-103
 08-109
 08-109
+18-062
+18-062
+18-062
+18-062
 07-103
 05-14
 07-103
@@ -4109,14 +4161,14 @@ BAG-Fundstelle
 10-75
 07-103
 10-75
-07-103
-07-103
-10-75
-10-75
-10-75
 
-55
+170.11
 Element
+Art. 145
+Art. 146
+Art. 146 Abs. 2
+Art. 146 Abs. 3, d
+Art. 146 Abs. 4
 Art. 147
 Art. 147 Abs. 3
 Art. 148
@@ -4144,9 +4196,16 @@ Art. 159 Abs. 1
 Art. 160 Abs. 2
 Art. 161 Abs. 2, h
 Art. 161 Abs. 3
+Titel T1
+Art. T1-1
 
-170.11
+56
 Beschluss
+17.06.2007
+17.06.2007
+24.03.2010
+24.03.2010
+24.03.2010
 17.06.2007
 24.03.2010
 17.06.2007
@@ -4174,8 +4233,15 @@ Beschluss
 23.06.2004
 31.03.2009
 23.06.2004
+21.03.2018
+21.03.2018
 
 Inkrafttreten
+01.01.2008
+01.01.2008
+01.11.2010
+01.11.2010
+01.11.2010
 01.01.2008
 01.11.2010
 01.01.2008
@@ -4203,6 +4269,8 @@ Inkrafttreten
 01.05.2005
 01.01.2010
 01.05.2005
+01.10.2018
+01.10.2018
 
 Änderung
 eingefügt
@@ -4215,25 +4283,37 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
 eingefügt
-geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
+07-103
+07-103
+10-75
+10-75
+10-75
 07-103
 10-75
 07-103
@@ -4261,3 +4341,5 @@ BAG-Fundstelle
 05-14
 09-146
 05-14
+18-062
+18-062
