@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180825-de-pdf-a.pdf"
+version: "2018-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 25. August 2018)
+vom 18. November 2015 (Stand am 1. Oktober 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -230,19 +230,28 @@ Durchführungsverordnung (EU) Nr. 176/2012, ABl. L 61 vom
 
 4.
 
-Entscheidung
-92/260/EWG
-
-Entscheidung 92/260/EWG der Kommission vom 10. April 1992 über
-die tierseuchenrechtlichen Bedingungen und die Beurkundung für die
-zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992,
-S. 67; zuletzt geändert durch Durchführungsbeschluss (EU)
-2018/1143, ABl. L 207 vom 16.8.2018, S. 58.
+…
 
 5.
 
 Richtlinie
 92/65/EWG
+
+5
+
+Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
+14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016
+(AS 2016 1661), vom 11. Okt. 2016 (AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701),
+vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017 (AS 2017 107), vom 30. Jan. 2017
+(AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679),
+vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
+16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017
+(AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom
+24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018
+(AS 2018 2793), vom 2. Aug. 2018 (AS 2018 2841), vom 23. Aug. 2018 (AS 2018 3043)
+und vom 27. Sept. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3261).
+
+4
 
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die tierseuchenrechtlichen Bedingungen für den Handel mit Tieren, Samen,
 Eizellen und Embryonen in der Gemeinschaft sowie für ihre Einfuhr
@@ -251,22 +260,6 @@ Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie
 90/425/EWG unterliegen, ABl. L 268 vom 14.9.1992, S. 54; zuletzt
 geändert durch Durchführungsverordnung (EU) 2017/2174,
 ABl. L 306 vom 22.11.2017, S. 28.
-
-5
-
-Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016
-(AS 2016 1661), vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441),
-vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017
-(AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703),
-vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom
-8. Aug. 2017 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017
-(AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
-vom 7. März 2018 (AS 2018 997), vom 24. April 2018 (AS 2018 1659), vom
-16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018 (AS 2018 2793), vom 2. Aug. 2018
-(AS 2018 2841) und vom 23. Aug. 2018, in Kraft seit 25. Aug. 2018 (AS 2018 3043).
-
-4
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -280,9 +273,6 @@ Publikationsdaten
 
 6.
 
-Richtlinie
-92/118/EWG
-
 Richtlinie 92/118/EWG des Rates vom 17. Dezember 1992 über die
 tierseuchenrechtlichen und gesundheitlichen Bedingungen für den
 Handel mit Erzeugnissen tierischen Ursprungs in der Gemeinschaft
@@ -292,37 +282,10 @@ Kapitel I der Richtlinie 89/662/EWG und – in Bezug auf Krankheitserreger – d
 15.3.1993, S. 49; zuletzt geändert durch Richtlinie 2004/41/EG in der
 Fassung gemäss ABl. L 195 vom 2.6.2004, S. 12.
 
-7.
+Richtlinie
+92/118/EWG
 
-Entscheidung
-93/195/EWG
-
-Entscheidung 93/195/EWG der Kommission vom 2. Februar 1993
-über die tierseuchenrechtlichen Bedingungen und die Beurkundung
-für die Wiedereinfuhr von registrierten Renn-, Turnier- und für
-kulturelle Veranstaltungen bestimmten Pferden nach vorübergehender
-Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/518, ABl. L 84 vom 28.3.2018, S. 27.
-
-8.
-
-Entscheidung
-93/196/EWG
-
-Entscheidung 93/196/EWG der Kommission vom 5. Februar 1993
-über die tierseuchenrechtlichen Bedingungen und die Beurkundung
-für die Einfuhr von Schlachtequiden, ABl. L 86 vom 6.4.1993, S. 7;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2015/1009,
-ABl. L 161 vom 26.6.2015, S. 22.
-
-9.
-
-Entscheidung
-93/197/EWG
-
-Entscheidung 93/197/EWG der Kommission vom 5. Februar 1993
-über die tierseuchenrechtlichen Bedingungen und die Beurkundung
-für die Einfuhr von registrierten Equiden sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/1143, ABl. L 207 vom 16.8.2018, S. 58.
-
+7.–9. …
 10. Richtlinie
 96/22/EG
 
@@ -351,17 +314,6 @@ zur Festlegung der Veterinärbedingungen und der Veterinärbescheinigungen für 
 Durchführungsbeschluss (EU) 2017/622, ABl. L 89 vom 1.4.2017,
 S. 11.
 
-5
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 13. Verordnung (EG)
 Nr. 999/2001
 
@@ -387,6 +339,17 @@ Entscheidung 2002/805/EG der Kommission vom 15. Oktober 2002
 über Schutzmassnahmen betreffend für die Tierernährung bestimmte
 und aus der Ukraine eingeführte Erzeugnisse tierischen Ursprungs,
 Fassung gemäss ABl. L 278 vom 16.10.2002, S. 24.
+
+5
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 16. Richtlinie
 2002/99/EG
@@ -440,29 +403,7 @@ ehemaligen jugoslawischen Republik Mazedonien sowie Serbien und
 Montenegro angesichts von Ausbrüchen der Blauzungenkrankheit,
 Fassung gemäss ABl. L 321 vom 6.12.2003, S. 61.
 
-6
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
-24. Entscheidung
-2004/211/EG
-
-Entscheidung 2004/211/EG der Kommission vom 6. Januar 2004 zur
-Erstellung der Liste von Drittländern und Teilen von Drittländern, aus
-denen die Mitgliedstaaten die Einfuhr von lebenden Equiden sowie
-von Equidensperma, -eizellen und -embryonen zulassen, und zur
-Änderung der Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73
-vom 11.3.2004, S. 1; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2018/518, ABl. L 84 vom 28.3.2018, S. 27.
-
+24. …
 25. Verordnung (EG)
 Nr. 136/2004
 
@@ -478,6 +419,18 @@ Entscheidung 2004/225/EG der Kommission vom 2. März 2004 über
 Schutzmassnahmen im Zusammenhang mit bestimmten lebenden
 Tieren und tierischen Erzeugnissen mit Ursprung in oder Herkunft aus
 Albanien, Fassung gemäss ABl. L 68 vom 6.3.2004, S. 34.
+
+6
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 27. Richtlinie
 2004/68/EG
@@ -524,18 +477,6 @@ den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sow
 ABl. L 3 vom 5.1.2005, S. 1.
 
 31. …
-
-7
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 32. Entscheidung
 2005/290/EG
 
@@ -551,6 +492,17 @@ Verordnung (EG) Nr. 2073/2005 der Kommission vom 15. November
 2005 über mikrobiologische Kriterien für Lebensmittel, ABl. L 338
 vom 22.12.2005, S. 1; zuletzt geändert durch Verordnung (EU)
 2017/1495, ABl. L 218 vom 24.8.2017, S. 1.
+
+7
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 34. Verordnung (EG)
 Nr. 2074/2005
@@ -610,18 +562,6 @@ Wassertierkrankheiten, ABl. L 328 vom 24.11.2006, S. 14; zuletzt
 geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
 14.2.2014, S. 45.
 
-8
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 40. Entscheidung
 2006/766/EG
 
@@ -639,6 +579,18 @@ pathogene Aviäre Influenza und zur Regelung der Verbringung von
 Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
 werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/2410, ABl. L 342 vom 21.12.2017,
 S. 13.
+
+8
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 42. Entscheidung
 2007/82/EG
@@ -694,17 +646,6 @@ Entscheidung 2008/698/EG der Kommission vom 8. August 2008
 Pferde aus Südafrika in die Gemeinschaft, Fassung gemäss
 ABl. L 235 vom 2.9.2008, S. 16.
 
-9
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 49. Verordnung (EG)
 Nr. 798/2008
 
@@ -732,6 +673,17 @@ Entscheidung 2008/946/EG der Kommission vom 12. Dezember 2008
 zur Durchführung der Richtlinie 2006/88/EG des Rates in Bezug auf
 Quarantänevorschriften für Tiere in Aquakultur, Fassung gemäss ABl.
 L 337 vom 16.12.2008, S. 94.
+
+9
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 52. Verordnung (EG)
 Nr. 1251/2008
@@ -775,18 +727,6 @@ zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung
 zuletzt geändert durch Verordnung (EU) Nr. 1385/2013, ABl. L 354
 vom 28.12.2013, S. 86.
 
-10
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 56. Richtlinie
 2009/156/EG
 
@@ -804,17 +744,11 @@ Handel mit Geflügel und Bruteiern sowie für ihre Einfuhr aus Drittländern, AB
 Durchführungsbeschluss 2011/879/EU, ABl. L 343 vom 23.12.2011,
 S. 105.
 
-58. Beschluss
-2010/57/EU
-
-Beschluss 2010/57/EU der Kommission vom 3. Februar 2010 zur
-Festlegung von Gesundheitsgarantien für die Durchfuhr von Equiden
-durch die in Anhang I der Richtlinie 97/78/EG des Rates aufgeführten
-Gebiete, Fassung gemäss ABl. L 32 vom 4.2.2010, S. 9, berichtigt in
-ABl. L 159 vom 25.6.2010, S. 28.
-
+58. …
 59. Verordnung (EU)
 Nr. 206/2010
+
+10
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom 12. März 2010
 zur Erstellung von Listen der Drittländer, Gebiete und Teile davon,
@@ -823,6 +757,16 @@ Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
 (EU)2017/731, ABl. L 108 vom 26.4.2017, S. 7.
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 60. Verordnung (EU)
 Nr. 605/2010
@@ -842,17 +786,7 @@ Sofortmassnahmen für aus Indien eingeführte Sendungen mit zum
 menschlichen Verzehr bestimmten Aquakulturerzeugnissen,
 ABl. L 174 vom 9.7.2010, S. 51; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1774, ABl. L 271 vom 6.10.2016, S. 7.
 
-62. Beschluss
-2010/471/EU
-
-Beschluss 2010/471/EU der Kommission vom 26. August 2010 über
-die Einfuhr von Samen, Eizellen und Embryonen von Equiden in die
-Union bezüglich der Listen der Besamungsstationen, Samendepots,
-Embryo-Entnahmeeinheiten und Embryo-Erzeugungseinheiten sowie
-bezüglich der Bescheinigungsanforderungen, ABl. L 228 vom
-31.8.2010, S. 52; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/261, ABl. L 52 vom 24.2.2015, S. 1.
-
+62. …
 63. Beschluss
 2010/472/EU
 
@@ -860,17 +794,6 @@ Beschluss 2010/472/EU der Kommission vom 26. August 2010 über
 die Einfuhr von Samen, Eizellen und Embryonen von Schafen und
 Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/2002, ABl. L 308 vom
 16.11.2016, S. 29.
-
-11
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
 
 64. Verordnung (EU)
 Nr. 142/2011
@@ -916,6 +839,17 @@ ABl. L 108 vom 26.4.2017, S. 7.
 Durchführungsbeschluss 2012/137/EU der Kommission vom 1. März
 2012 über die Einfuhr von Samen von Hausschweinen in die Europäische Union, Fassung gemäss ABl. L 64 vom 3.3.2012, S. 29.
 
+11
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
+
 69. Durchführungsverordnung (EU)
 Nr. 139/2013
 
@@ -944,18 +878,6 @@ Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom
 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die Einfuhr von
 zum menschlichen Verzehr bestimmten Muscheln aus der Türkei,
 ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2017/2369, ABl. L 337 vom 19.12.2017, S. 26.
-
-12
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
 
 72. Durchführungsbeschluss
 2013/503/EU
@@ -993,6 +915,19 @@ Sendungen mit lebenden Tieren und tierischen Erzeugnissen aus
 Neuseeland in die Union sowie zur Aufhebung der Entscheidung
 2003/56/EG, Fassung gemäss ABl. L 277 vom 22.10.2015, S. 32.
 80. …
+
+12
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
+
 81. Durchführungsverordnung (EU)
 2016/6
 
@@ -1021,17 +956,6 @@ Festlegung von Übergangsmassnahmen für die Anwendung gewisser
 Bestimmungen der Verordnungen (EG) Nr. 853/2004 und (EG)
 Nr. 854/2004 des Europäischen Parlaments und des Rates, ABl. L 29
 vom 3.2.2017, S. 21.
-
-13
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
 
 84. Durchführungsbeschluss (EU)
 2017/675
@@ -1069,12 +993,19 @@ aus denen bestimmte Erzeugnisse tierischen Ursprungs eingeführt
 werden dürfen, im Hinblick auf bestimmte Betriebe aus Brasilien,
 Fassung gemäss ABl. L 118 vom 14.5.2018, S. 1.
 
-14
+88. Durchführungsverordnung (EU)
+2018/659
+
+Durchführungsverordnung (EU) 2018/659 der Kommission vom
+12. April 2018 über die Bestimmungen für den Eingang lebender
+Equiden sowie von Sperma, Eizellen und Embryonen von Equiden in
+die Union, Fassung gemäss ABl. L 110 vom 30.4.2018, S. 1.
+
+13
 
 916.443.106
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
+Landwirtschaftliche Produktion
 
 Anhang 26
 (Art. 2 Abs. 2)
@@ -1100,6 +1031,8 @@ erfüllt sind.
 
 8
 
+14
+
 Bereinigt gemäss Ziff. I der V des BLV vom 11. Juli 2016 (AS 2016 2557) und vom
 13. Okt. 2016, in Kraft seit 15. Okt. 2016 (AS 2016 3441).
 Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der
@@ -1112,11 +1045,10 @@ zusätzlicher Garantien für den innergemeinschaftlichen Handel mit Schweinen hi
 ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU)
 2016/1782, ABl. L 272 vom 7.10.2016, S. 90.
 
-15
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
 
 916.443.106
-
-Landwirtschaftliche Produktion
 
 Anhang 39
 (Art. 3)
@@ -1129,8 +1061,6 @@ eines der folgenden Begleitdokumente erforderlich ist:
 
 9
 10
-
-16
 
 1.
 
@@ -1179,24 +1109,26 @@ gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreite
 und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
 2017/786, ABl. L 119 vom 9.5.2017, S. 1.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
+15
 
 916.443.106
+
+Landwirtschaftliche Produktion
 
 Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang
 XV Kapitel 16 der Verordnung (EU) Nr. 142/2011.
 8.
 
+16
+
 Bescheinigung für die Einfuhr oder Durchfuhr von Hörnern und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl),
 die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln bestimmt sind, nach Anhang XV Kapitel 18 der Verordnung
 (EU) Nr. 142/2011.
 
-17
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
 
 916.443.106
-
-Landwirtschaftliche Produktion
 
 Anhang 411
 (Art. 5)
@@ -1287,8 +1219,6 @@ Alle
 
 11
 
-18
-
 Geltungsbereich
 
 Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
@@ -1303,10 +1233,11 @@ Zubereitungen
 Fassung gemäss Ziff. I der V des BVET vom 9. Mai 2017, in Kraft seit 1. Juni 2017
 (AS 2017 3215).
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
+17
 
 916.443.106
+
+Landwirtschaftliche Produktion
 
 Zolltarifnummer
 
@@ -1353,6 +1284,9 @@ ex 2005
 Geltungsbereich
 
 II. Uneingeschränkt ein- oder durchgeführt werden dürfen:
+
+18
+
 a.
 
 Fleischextrakte und Fleischkonzentrate;
@@ -1378,11 +1312,11 @@ andere zusammengesetzte Lebensmittel, sofern sie:
 – weder Fleisch, Fleischerzeugnisse, Milch noch Milchprodukte enthalten, und
 – zu weniger als der Hälfte aus Eiprodukten oder Fischereierzeugnissen
 bestehen.
-19
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
 
 916.443.106
-
-Landwirtschaftliche Produktion
 
 III. Folgende Tierprodukte dürfen nur in den nachstehend aufgeführten Mengen einoder durchgeführt werden:
 Produkt
@@ -1402,16 +1336,6 @@ Färöer
 und Fischereierzeugnisse.
 Andere Drittstaaten
 
-3. Lebensmittel, die nicht in Ziffer I, II Färöer, Grönland
-oder III Ziffern 1 und 2 aufgeführt
-Andere Drittstaaten
-sind, wie Eier, Honig, Froschschenkel, Gelatine, Landschnecken
-(nicht lebend), Insekten (nicht lebend) oder Kollagen.
-4. Lebensmittel, die in Ziffer I BuchFäröer, Grönland
-stabe b aufgeführt sind, sowie tierische Nebenprodukte, die zur Verfütterung an Heimtiere bestimmt sind.
-
-20
-
 Bedingungen
 
 höchstens 10 kg pro Person
@@ -1422,15 +1346,24 @@ bzw. mitgeführtem Tier
 Ohne Gewichtsbeschränkung
 höchstens 20 kg pro Person
 oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
+Färöer, Grönland
 höchstens 10 kg pro Person
-höchstens 2 kg pro Person
+Andere Drittstaaten höchstens 2 kg pro Person
+
+3. Lebensmittel, die nicht in Ziffer I, II
+oder III Ziffern 1 und 2 aufgeführt
+sind, wie Eier, Honig, Froschschenkel, Gelatine, Landschnecken
+(nicht lebend), Insekten (nicht lebend) oder Kollagen.
+4. Lebensmittel, die in Ziffer I BuchFäröer, Grönland
+stabe b aufgeführt sind, sowie tierische Nebenprodukte, die zur Verfütterung an Heimtiere bestimmt sind.
 
 höchstens 10 kg pro Person
+
+19
 
 916.443.106
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
+Landwirtschaftliche Produktion
 
 Anhang 5
 (Art. 7)
@@ -1449,11 +1382,12 @@ ABl. L 307 vom 28.10.2014, S. 28.
 
 Anhang II
 
-21
+20
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
 
 916.443.106
-
-Landwirtschaftliche Produktion
 
 Anhang 6
 (Art. 8)
@@ -1505,12 +1439,11 @@ Die Gesundheitsbescheinigungen müssen ausgestellt werden, bevor die
 Sendung, zu der sie gehören, die Kontrolle der zuständigen Behörde des
 Versandstaats verlässt.
 
-22
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
+21
 
 916.443.106
+
+Landwirtschaftliche Produktion
 
 Anhang 7
 (Art. 9)
@@ -1542,11 +1475,12 @@ e. eine angemessene Ausrüstung für einen raschen Informationsaustausch
 über TRACES; und
 f. Reinigungs- und Desinfektionsmittel, -geräte und -vorrichtungen.
 
-23
+22
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
 
 916.443.106
-
-Landwirtschaftliche Produktion
 
 Anhang 8
 (Art. 10)
@@ -1595,17 +1529,15 @@ Hygieneniveau gewährleistet ist und Kreuzkontaminationen vermieden werden.
 Die Räume der Grenzkontrollstelle, in denen Tierprodukte entladen, untersucht oder gelagert werden, müssen genügend gross sein und Folgendes
 aufweisen:
 
-24
+23
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
+916.443.106
 a.
 b.
 c.
 d.
 
-916.443.106
+Landwirtschaftliche Produktion
 
 glatte, abwaschbare Wände, die zusammen mit den Böden leicht zu reinigen und zu desinfizieren sind, sowie ein angemessenes Abflusssystem;
 leicht zu reinigende Decken;
@@ -1647,15 +1579,18 @@ g. die Dienste eines Labors, das in der Lage ist, die Untersuchung der an
 dieser Grenzkontrollstelle entnommenen Proben durchzuführen;
 h. Räume und Kühleinrichtungen zur Lagerung der entnommenen Proben
 von Sendungen sowie der Tierprodukte, die von der verantwortlichen
+Grenztierärztin oder vom verantwortlichen Grenztierarzt nicht freigegeben worden sind;
 
-25
+24
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
 
 916.443.106
 
-Landwirtschaftliche Produktion
+i.
 
-Grenztierärztin oder vom verantwortlichen Grenztierarzt nicht freigegeben worden sind;
-i. Kühlräume und Einrichtungen, die getrennt sind für Lebensmittel und
+Kühlräume und Einrichtungen, die getrennt sind für Lebensmittel und
 andere Tierprodukte und für die verschiedenen Temperaturkategorien;
 j. eine angemessene Ausrüstung für einen raschen Informationsaustausch
 über TRACES;
@@ -1669,6 +1604,12 @@ werden können, sowie geeignete Transportbehälter für diese Proben.
 
 12
 
+SR 916.441.22
+
+25
+
+916.443.106
+
 26
 
-SR 916.441.22
+Landwirtschaftliche Produktion
