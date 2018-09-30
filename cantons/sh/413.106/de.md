@@ -1,74 +1,73 @@
 ---
 jurisdiction: "SH"
 number: "413.106"
-title: "Verordnung über die Erhebung von Schulgeldern für die nicht im Kanton Schaffhausen wohnhaften Schülerinnen und Schüler der Kantonsschule"
+title: "Verordnung betreffend die Schulgelder an gymnasialen Mittelschulen und Fachmittelschulen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/70693/de"
+version: "2018-10-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/413.106/versions/816/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14004"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.106
 
-Verordnung
-über die Erhebung von Schulgeldern
-für die nicht im Kanton Schaffhausen wohnhaften
-Schülerinnen und Schüler der Kantonsschule
-vom 11. Dezember 2001
+Verordnung betreffend die Schulgelder an gymnasialen Mittelschulen und Fachmittelschulen
+
+Vom 11.09.2018 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 10 Abs. 2 des Schulgesetzes vom 27. April 1981 1) ,
-verordnet:
-§ 1
-1
-Von Schülerinnen und Schülern, deren Eltern oder Inhaber der elterlichen Sorge nicht im Kanton Schaffhausen wohnhaft sind, wird ein jährliches Schulgeld erhoben.
-2
-Das jährliche Schulgeld richtet sich in seiner Höhe nach den Schulbeiträgen gemäss interkantonaler Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales
-Schulabkommen) vom 1. März 2001.
-3
-Bei Wohnsitz im Ausland, ausgenommen in Büsingen, erhöht sich das
-jährliche Schulgeld gemäss Abs. 2 für Ausländer um Fr. 1'000.--.
-§ 2
-Die Schulgelder für Hospitantinnen und Hospitanten werden von der
-Schulleitung festgesetzt.
-§ 3
-Von Schülerinnen und Schülern, die zusätzliche oder ausserordentliche
-Prüfungen zu absolvieren haben, kann ein Prüfungsgeld erhoben werden.
-Es wird von der Schulleitung festgesetzt und beträgt im Minimum Fr.
-250.--.
 
-Amtsblatt 2001, S. 1889.
-Schaffhauser Rechtsbuch 1997
+gestützt auf Art. 10 Abs. 2 und Art. 50 des Schulgesetzes vom 27. April 1981,
 
-1/2002
+beschliesst:
 
-1
+# 1 Kantonsschule Schaffhausen
 
-413.106
+###### § 1
 
-V über Schulgelder ausserkantonaler Kantonsschülerinnen und -schüler
+<sup>1</sup> Von Schülerinnen und Schülern, deren Erziehungsberechtigte nicht im Kanton Schaffhausen wohnhaft sind, wird ein jährliches Schulgeld erhoben.
 
-§ 4
-1
-Das Schulgeld kann in ausserordentlichen Fällen vom Erziehungsdepartement ermässigt oder erlassen werden.
-2
-Das Prüfungsgeld kann in ausserordentlichen Fällen von der Schulleitung ermässigt oder erlassen werden.
-§ 5
-Diese Verordnung tritt auf den 1. Januar 2002 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-3
-Sie ersetzt die gleichnamige Verordnung vom 18. August 1992.
-4
-Für bisherige Schülerinnen und Schüler sind die günstigeren Ansätze der
-Verordnung vom 18. August 1992 weiterhin anwendbar.
-1
+<sup>2</sup> Das jährliche Schulgeld richtet sich in seiner Höhe nach den Schulbeiträgen gemäss interkantonaler Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen)[^1].
 
-Fussnoten:
-1) SHR 410.100.
-2) Amtsblatt 2001, S. 1889.
+<sup>3</sup> Bei Wohnsitz im Ausland, ausgenommen in Büsingen, erhöht sich das jährliche Schulgeld gemäss Abs. 2 um Fr. 1'000.00.
 
-2
+###### § 2
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Schulgelder für Hospitantinnen und Hospitanten werden von der Schulleitung festgesetzt.
+
+###### § 3
+
+<sup>1</sup> Das Schulgeld kann in Einzelfällen auf begründetes Gesuch hin vom Erziehungsdepartement ermässigt oder erlassen werden.
+
+# 2 Ausserkantonale Mittelschulen
+
+###### § 4
+
+<sup>1</sup> Das Erziehungsdepartement kann die Übernahme der Schulgelder für ausserkantonale Mittelschulen in Einzelfällen auf begründetes Gesuch hin bewilligen, wenn infolge besonderer Umstände eine Ausbildung an einer solchen notwendig ist.
+
+# 3 Schlussbestimmung
+
+###### § 5
+
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2018 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>3</sup> Sie ersetzt die Verordnung über die Erhebung von Schulgeldern für die nicht im Kanton Schaffhausen wohnhaften Schülerinnen und Schüler der Kantonsschule vom 11. Dezember 2001 und die Verordnung betreffend die Übernahme des Schulgeldes für den Besuch ausserkantonaler Mittelschulen und Seminare vom 15. Januar 1985.
+
+Abl. 2018, S. 1547
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.09.2018 | 01.10.2018 | Erlass | Erstfassung | Abl. 2018, S. 1547 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.09.2018 | 01.10.2018 | Erstfassung | Abl. 2018, S. 1547 |
+
+[^1]: SHR 410.231.
+[^2]: Amtsblatt 2018, S. 1547.
