@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131678/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/131682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121
 
 Mittelschulverordnung (MiSV)
-vom 07.11.2007 (Stand 01.08.2017)
+vom 07.11.2007 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG 1)),
@@ -638,7 +638,8 @@ Für die Wahl der Standortgemeinden von Mittelschulen stehen bildungspolitische 
 Die Standortgemeinde ist vor einem Entscheid über die Errichtung oder Aufhebung von Mittelschulen anzuhören.
 3
 
-Anhang Ziffer 1 legt die Standortgemeinden der Mittelschulen und der Filialklassen sowie die dort geführten gymnasialen Bildungsgänge und Fachmittelschulbildungsgänge fest.
+Anhang 1 Artikel A1-1 legt die Standortgemeinden der Mittelschulen und der
+Filialklassen sowie die dort geführten gymnasialen Bildungsgänge und Fachmittelschulbildungsgänge fest. *
 4
 
 Fachmittelschulen werden als Abteilungen von Gymnasien geführt.
@@ -675,13 +676,13 @@ Das Schulreglement regelt insbesondere
 a
 b
 c
-d
+d*
 e
 
 die Organisationsstruktur,
 die Aufgaben, Befugnisse und die Zusammensetzung der Organe,
 die Pflichten und Rechte der Schülerinnen und Schüler,
-die Umsetzung von Qualitätsmanagement und Qualitätsentwicklung und
+…
 den Erlass weiterer schulinterner Reglemente.
 
 Art. 36
@@ -843,7 +844,7 @@ Die Zusammensetzung der Schulkommissionen orientiert sich unter Berücksichtigun
 des Grossen Rates.
 2
 
-Die Anzahl der Schulkommissionen, deren Zuständigkeit und Anzahl Mitglieder sind in Anhang Ziffer 2 geregelt.
+Die Anzahl der Schulkommissionen, deren Zuständigkeit und Anzahl Mitglieder sind in Anhang 1 Artikel A1-2 geregelt. *
 3
 
 Die Mitglieder werden von der Erziehungsdirektion auf Antrag der Kantonalparteien ernannt. Die Schulkommission konstituiert sich selbst. Sie bestimmt
@@ -1820,6 +1821,17 @@ deutschsprachigen Kantonsteil und dem Mittelschul- und Berufsbildungsamt für
 den Besuch des gymnasialen Unterrichts im 9. Schuljahr an einem kantonalen
 Gymnasium aufgelöst.
 
+T4 Übergangsbestimmung der Änderung vom 22.08.2018 *
+Art. T4-1 *
+1
+Im Schuljahr 2018/19 startet der letzte Handelsmittelschulbildungsgang am
+Gymnasium Thun.
+2
+
+Schülerinnen und Schüler, die im Schuljahr 2018/19 in den Handelsmittelschulbildungsgang am Gymnasium Thun eingetreten sind und in der Folge ein
+Ausbildungsjahr wiederholen müssen, beenden ihre Ausbildung an der
+Wirtschaftsmittelschule Bern.
+
 A1 Anhang 1 zu den Artikeln 32 Absatz 3 und 44 Absatz 2 *
 Art. A1-1 * Kantonale Mittelschulen, geführte Bildungsgänge, Standortgemeinden (Art. 32 Abs. 3)
 1
@@ -1842,17 +1854,6 @@ Gymnasialer Bildungsgang
 
 Bern
 
-Gymnasium Neufeld
-
-Gymnasialer Bil- Bern
-dungsgang, Fachmittelschulbildungsgang *
-
-Gymnasium Hofwil
-
-Gymnasialer Bildungsgang *
-
-Münchenbuchsee
-
 433.121
 Region
 
@@ -1863,6 +1864,15 @@ Bildungsgänge
 
 Standortgemein- Filialklassen
 de
+
+Gymnasium Neufeld
+
+Gymnasialer Bil- Bern
+dungsgang, Fachmittelschulbildungsgang *
+
+Gymnasium Hofwil
+
+Gymnasialer Bildungsgang *
 
 Gymnasium Lerbermatt *
 
@@ -1897,26 +1907,35 @@ Oberaargau
 Oberland
 
 Gymnasium Thun Gymnasialer Bil- Thun
-dungsgang, Fachmittelschulbildungsgang, Handelsmittelschulbildungsgang gemäss Artikel 63
-BerV *
+dungsgang, Fachmittelschulbildungsgang *
 
-Moutier
+Münchenbuchsee
 
 Burgdorf
 
 Gymnasialer Bil- Langenthal
 dungsgang, Fachmittelschulbildungsgang *
 
-Gymnasium Inter- Gymnasialer Billaken
-dungsgang
-
-Interlaken
-
-Saanen
+Moutier
 
 35
 
 433.121
+
+Region
+
+Schule
+
+Bildungsgänge
+
+Gymnasium Inter- Gymnasialer Billaken
+dungsgang
+
+Standortgemein- Filialklassen
+de
+Interlaken
+
+Saanen
 
 Art. A1-2 Schulkommissionen (Art. 44 Abs. 2)
 1
@@ -2656,6 +2675,12 @@ Inkrafttreten
 05.07.2017
 05.07.2017
 05.07.2017
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
 01.08.2017
 01.08.2017
@@ -2667,6 +2692,12 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Element
 Art. A1-1 Abs. 1,
@@ -2687,6 +2718,13 @@ Art. 74 Abs. 2
 Art. 76
 Art. 76 Abs. 1
 Art. 76 Abs. 2
+Art. 32 Abs. 3
+Art. 35 Abs. 1, d
+Art. 44 Abs. 2
+Titel T4
+Art. T4-1
+Art. A1-1 Abs. 1,
+Tabelle, "Oberland" / "Bildungsgänge"
 
 Änderung
 geändert
@@ -2712,6 +2750,12 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
 
 17-010
 17-036
@@ -2723,6 +2767,12 @@ eingefügt
 17-036
 17-036
 17-036
+18-059
+18-059
+18-059
+18-059
+18-059
+18-059
 
 433.121
 
@@ -2964,16 +3014,19 @@ Art. 29 Abs. 2
 Art. 29 Abs. 3
 Art. 29 Abs. 4
 Art. 30 Abs. 1
+Art. 32 Abs. 3
 Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 3
 Art. 34 Abs. 3
+Art. 35 Abs. 1, d
 Art. 38 Abs. 2, a
 Art. 38 Abs. 2, b1
 Art. 39 Abs. 1
 Art. 39 Abs. 2
 Art. 41 Abs. 2, c
 Art. 41 Abs. 2, e
+Art. 44 Abs. 2
 Art. 54
 Art. 58 Abs. 2, d
 Art. 58 Abs. 2, e
@@ -2993,9 +3046,6 @@ Art. 73 Abs. 3, a
 Art. 73 Abs. 3, b
 Art. 73 Abs. 4
 Art. 73 Abs. 4
-Art. 74
-Art. 74 Abs. 1
-Art. 74 Abs. 1
 
 433.121
 Beschluss
@@ -3012,16 +3062,19 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
+22.08.2018
 21.09.2011
 15.02.2017
 21.09.2011
 15.02.2017
+22.08.2018
 15.02.2017
 15.02.2017
 26.02.2014
 26.02.2014
 15.02.2017
 10.01.2013
+22.08.2018
 15.02.2017
 21.05.2014
 21.05.2014
@@ -3040,9 +3093,6 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
-05.07.2017
-05.07.2017
-21.05.2014
 05.07.2017
 
 Inkrafttreten
@@ -3059,16 +3109,19 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.10.2018
 01.01.2012
 01.08.2017
 01.01.2012
 01.08.2017
+01.10.2018
 01.08.2017
 01.08.2017
 01.08.2015
 01.08.2015
 01.08.2017
 01.08.2013
+01.10.2018
 01.08.2017
 01.08.2014
 01.08.2014
@@ -3087,9 +3140,6 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2015
 01.08.2017
 
 Änderung
@@ -3111,7 +3161,10 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3135,9 +3188,6 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
 11-108
@@ -3153,16 +3203,19 @@ BAG-Fundstelle
 17-010
 17-010
 17-010
+18-059
 11-108
 17-010
 11-108
 17-010
+18-059
 17-010
 17-010
 14-31
 14-31
 17-010
 13-9
+18-059
 17-010
 14-52
 14-52
@@ -3181,13 +3234,13 @@ BAG-Fundstelle
 17-010
 17-010
 17-010
-17-036
-17-036
-14-52
 17-036
 
 433.121
 Element
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 1
 Art. 74 Abs. 2
 Art. 75
 Art. 76
@@ -3219,20 +3272,20 @@ Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
+Titel T4
+Art. T4-1
 Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1,
 Tabelle, "" / "Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "" /
-"Schule"
-Art. A1-1 Abs. 1,
-Tabelle, "" / "Bildungsgänge"
 
 42
 Beschluss
+05.07.2017
+21.05.2014
+05.07.2017
 05.07.2017
 21.05.2014
 21.05.2014
@@ -3264,11 +3317,16 @@ Beschluss
 21.05.2014
 15.02.2017
 15.02.2017
+22.08.2018
+22.08.2018
 15.02.2017
 21.05.2014
 15.02.2017
 
 Inkrafttreten
+01.08.2017
+01.08.2015
+01.08.2017
 01.08.2017
 01.08.2015
 01.08.2015
@@ -3300,11 +3358,16 @@ Inkrafttreten
 01.08.2014
 01.08.2017
 01.08.2017
+01.10.2018
+01.10.2018
 01.08.2017
 01.08.2014
 01.08.2017
 
 Änderung
+Titel geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 Titel geändert
@@ -3330,6 +3393,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3341,6 +3406,9 @@ geändert
 geändert
 
 BAG-Fundstelle
+17-036
+14-52
+17-036
 17-036
 14-52
 14-52
@@ -3372,24 +3440,10 @@ BAG-Fundstelle
 14-52
 17-010
 17-010
+18-059
+18-059
 17-010
 14-52
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
 17-010
 
 15.02.2017
@@ -3403,6 +3457,11 @@ geändert
 43
 Element
 Art. A1-1 Abs. 1,
+Tabelle, "" /
+"Schule"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
 Tabelle, "BielSeeland" / "Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "BienneJura Bernois" /
@@ -3410,6 +3469,8 @@ Tabelle, "BienneJura Bernois" /
 Art. A1-1 Abs. 1,
 Tabelle, "Emmental-Oberaargau" /
 "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Oberland" / "Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "Oberland" / "Bildungsgänge"
 Art. A1-2 Abs. 1, d
@@ -3455,6 +3516,30 @@ geändert
 geändert
 
 17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+22.08.2018
+
+01.10.2018
+
+geändert
+
+18-059
 
 15.02.2017
 21.05.2014
