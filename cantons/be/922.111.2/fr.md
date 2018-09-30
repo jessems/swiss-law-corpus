@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.2"
 title: "Direktionsverordnung über die Jagdprüfung"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/100372/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/100378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19582"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur l'examen de chasse (ODEC)
-du 18.05.2004 (état au 01.05.2017)
+du 18.05.2004 (état au 01.10.2018)
 
 La Direction de l’économie publique du canton de Berne,
 vu l’article 34, alinéa 3 de la loi du 25 mars 2002 sur la chasse et la protection
@@ -34,8 +34,9 @@ a
 qu’ils ont accompli, au cours des trois ans qui précèdent l’année de l’examen, au moins 50 heures d’activité pour la protection de la faune sauvage
 et de la nature dans le canton de Berne;
 b * qu’ils ont suivi, au cours des trois ans qui précèdent l’année de l’examen,
-quatre journées d’instruction sur les thèmes suivants : chiens de chasse,
-protection de la faune sauvage, tir et sécurité ainsi qu’identification du gibier;
+cinq modules d’instruction sur les thèmes suivants : chiens de chasse,
+protection de la faune sauvage, hygiène du gibier, tir et sécurité ainsi que
+pratique de la chasse;
 c
 qu’ils ont payé les émoluments d’examen et
 d
@@ -67,7 +68,7 @@ Inscription
 L’inscription à l’examen ou à la répétition de l’examen doit être adressée à
 l’Inspection de la chasse jusqu’au 15 janvier de l’année de l’examen et accompagnée de l’attestation d’une institution reconnue au sens de l’article 1, alinéa
 2 certifiant le nombre d’heures accomplies pour la protection du gibier ainsi que
-la participation aux journées d’instruction.
+la participation aux modules d’instruction. *
 2
 
 L’Inspection de la chasse examine les inscriptions déposées et convoque à
@@ -458,6 +459,13 @@ Durant l'année d'examen 2010, on peut utiliser la carabine à balle «Mauser
 98» ou la carabine à répétition «Strasser» pour l'examen du maniement des
 armes.
 
+T2 Dispositions transitoires de la modification du 21 août 2018 *
+Art. T2-1 *
+1
+Les candidats et candidates qui ont commencé leur formation pour l'examen
+de chasse avant le 1er octobre 2018 seront admis à l'examen sans devoir prouver qu'ils ont effectué le module d'instruction sur le thème de l'hygiène du gibier
+conformément à l'article 1, alinéa 1, lettre b.
+
 Berne, le 18 mai 2004
 
 La directrice de l'économie publique: Zölch
@@ -487,6 +495,10 @@ Décision
 08.06.2016
 08.06.2016
 08.06.2016
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 
 Entrée en vigueur
 01.08.2004
@@ -508,6 +520,10 @@ Entrée en vigueur
 01.05.2017
 01.05.2017
 01.05.2017
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Elément
 
@@ -534,6 +550,10 @@ Art. 16 al. 3
 Titre A1
 Titre A2
 Titre A3
+Art. 1 al. 1, b
+Art. 2 al. 1
+Titre T2
+Art. T2-1
 
 première version
 modifié
@@ -554,9 +574,16 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+introduit
+introduit
 
 04-040
--
+18-057
+18-057
+18-057
+18-057
 
 11
 
@@ -569,6 +596,8 @@ Décision
 
 Texte législatif
 Art. 1 al. 1, b
+Art. 1 al. 1, b
+Art. 2 al. 1
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 9 al. 1, b, 1.
@@ -586,9 +615,13 @@ Art. 16 al. 3
 Titre A1
 Titre A2
 Titre A3
+Titre T2
+Art. T2-1
 
 18.05.2004
 28.12.2009
+21.08.2018
+21.08.2018
 25.10.2006
 25.10.2006
 08.06.2016
@@ -606,10 +639,14 @@ Titre A3
 08.06.2016
 08.06.2016
 08.06.2016
+21.08.2018
+21.08.2018
 
 Entrée en vigueur
 01.08.2004
 01.03.2010
+01.10.2018
+01.10.2018
 01.02.2007
 01.02.2007
 01.05.2017
@@ -627,6 +664,8 @@ Entrée en vigueur
 01.05.2017
 01.05.2017
 01.05.2017
+01.10.2018
+01.10.2018
 
 Modification
 
@@ -637,20 +676,27 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
 
 04-040
--
+18-057
+18-057
+18-057
+18-057
