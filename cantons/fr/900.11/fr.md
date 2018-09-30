@@ -1,459 +1,369 @@
 ---
 jurisdiction: "FR"
 number: "900.11"
-title: "Ausführungsreglement über die Wirtschaftsförderung"
+title: "Reglement über die Wirtschaftsförderung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/27979/fr"
+version: "2018-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.11/versions/5925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5977"
-format: "pdf"
+format: "lexwork"
 ---
 
 900.11
-Règlement sur la promotion économique (RPEc)
-du 01.12.2009 (version entrée en vigueur le 01.01.2014)
+
+Règlement sur la promotion économique
+
+(RPEc)
+
+du 18.09.2018 (version entrée en vigueur le 01.10.2018)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 3 octobre 1996 sur la promotion économique (LPEc);
+
+Vu la loi du 24 mai 2018 modifiant la loi sur la promotion économique (LPEc);
+
 Sur la proposition de la Direction de l'économie et de l'emploi,
 
 Arrête:
-1
-
-Objet et champ d'application
-
-Art. 1
-1
-Le présent règlement énonce les dispositions d'exécution de la loi sur la
-promotion économique (ci-après: la loi) et règle en particulier les mesures
-cantonales de soutien et la procédure d'octroi de ces mesures.
-2
-
-Mesures financières
-
-Art. 2
-
-Création, implantation et extension d'entreprises – Types de
-contributions
-1
-L'Etat peut octroyer les contributions suivantes:
-a) contributions au service de l'intérêt;
-b) contributions financières directes;
-c) cautionnements.
-Art. 3
-
-Création, implantation et extension d'entreprises – Conditions et
-modalités
-1
-Les contributions au service de l'intérêt et les cautionnements ne sont ac cordés que pour des crédits d'investissement à moyen et long termes néces saires à l'exécution d'un projet. Entrent notamment en ligne de compte les
-crédits pour l'acquisition de machines, d'installations, d'outillage, d'appareils, de brevets, de licences et d'immeubles.
-2
-La durée des contributions financières est de cinq ans au maximum.
-
-1
-
-900.11
-
-Promotion économique – R
-3
-
-Exceptionnellement, la durée des contributions financières peut être étendue par le Conseil d'Etat, la durée des cautionnements étant toutefois limi tée par l'article 9 al. 2 de la loi.
-4
-Les contributions au service de l'intérêt sont fixées au maximum sur un
-tiers de l'investissement reconnu.
-5
-Les cautionnements sont limités au maximum à un tiers de l'investissement et au maximum à la moitié des crédits bancaires octroyés.
-Art. 4
-
-Soutien à l'innovation – Types de contributions pour les entreprises
-1
-Le soutien à l'innovation prend la forme de contributions financières directes.
-2
-Il est régi par les articles 11 à 13 de la loi.
-Art. 5
-Soutien à l'innovation – Conditions et modalités
-1
-Les projets d'innovation, de diversification ou de réorganisation des pro cessus doivent permettre aux entreprises d'adapter leur offre au développement et aux demandes nouvelles du marché.
-2
-A titre exceptionnel, en fonction de la situation financière d'une entreprise
-donnée et de son impact régional, le montant des contributions financières
-peut aller au-delà de la moitié des coûts du projet pris en considération.
-Art. 6
-
-Terrains et bâtiments destinés aux activités économiques –
-Types de contributions
-1
-L'Etat peut, en vertu de l'article 15 de la loi et des dispositions de la législation fédérale sur la politique régionale, octroyer les contributions financières suivantes:
-a) contributions financières directes;
-b) prêts;
-c) garanties de loyer.
-Art. 7
-
-Terrains et bâtiments destinés aux activités économiques –
-Conditions et modalités
-1
-Seuls sont pris en compte les secteurs stratégiques et/ou reconnus d'importance cantonale par le plan sectoriel des zones d'activités d'importance can tonale.
-2
-Une contribution financière directe peut aussi être octroyée pour les études
-de planification dans les secteurs stratégiques; 50 % des coûts au plus sont
-pris en considération.
-2
-
-900.11
-
-Promotion économique – R
-3
-
-L'équipement comprend les travaux relatifs à l'aménagement des terrains
-et à la réalisation des infrastructures de base ainsi que les études y relatives.
-4
-Afin que la construction de bâtiments soit favorisée, les garanties de loyer
-peuvent être octroyées à titre exceptionnel à des privés, pour la moitié du
-loyer annuel au plus (charges non comprises) et pour une durée maximale
-de cinq ans.
-Art. 8
-
-Terrains et bâtiments destinés aux activités économiques – Modalités des prêts en faveur des communes ou des associations de
-communes
-1
-Dans les secteurs stratégiques, les prêts s'élèvent au maximum à deux tiers
-du coût de l'investissement (achat et équipement de terrain) et, dans les
-zones d'activités d'importance cantonale, au maximum à un tiers du coût de
-l'investissement (achat et équipement de terrain).
-2
-Un taux d'intérêt favorable est fixé en tenant compte de la situation sur le
-marché des capitaux. Il est déterminé de manière à rester attrayant par rapport aux taux pratiqués sur le marché.
-3
-Le taux d'intérêt peut être révisé périodiquement par ordonnance en fonc tion de l'évolution du marché des capitaux. Pour la période courante, il est
-fixé à 1 %.
-4
-Les bénéficiaires des prêts fournissent des garanties suffisantes pour leur
-remboursement.
-5
-Le prêt est remboursé par annuités dès le versement de son montant total,
-sur une durée maximale de quinze ans et au prorata des ventes réalisées.
-6
-Le prêt est versé au prorata des décaissements effectués par le ou la bénéficiaire, jusqu'à concurrence de quatre cinquièmes du montant du prêt; le
-solde est versé après approbation du décompte final de construction.
-Art. 9
-Politique d'innovation régionale – Types de contributions
-1
-L'Etat peut, en vertu des articles 19b et 19c de la loi et des dispositions de
-la législation fédérale sur la politique régionale, octroyer les contributions
-financières suivantes:
-a) contributions financières directes;
-b) prêts.
-Art. 10
-Politique d'innovation régionale – Fonds propres
-1
-La participation minimale exigée en fonds propres est d'un cinquième des
-coûts pris en considération, en fonction de la capacité financière du ou de la
-bénéficiaire.
-3
-
-900.11
-
-Promotion économique – R
-2
-
-Les autorités de décision peuvent, dans des cas concrets, déroger à ce
-pourcentage minimal.
-3
-Aucune contribution financière n'est octroyée pour des projets bénéficiant
-d'autres aides financières importantes de l'Etat.
-Art. 11
-
-Politique d'innovation régionale – Modalités des prêts fondés
-sur la politique d'innovation régionale
-1
-Un taux d'intérêt favorable est fixé en tenant compte de la situation sur le
-marché des capitaux. Il est déterminé de manière à rester attrayant par rapport aux taux pratiqués sur le marché.
-2
-Le taux d'intérêt peut être révisé périodiquement par ordonnance en fonc tion de l'évolution du marché des capitaux. 1)
-3
-Les bénéficiaires des prêts fournissent des garanties suffisantes pour leur
-remboursement telles que titres hypothécaires, polices d'assurances, cautionnements ou engagements solidaires.
-4
-D'un montant minimal de 100'000 francs (comprenant la part du canton et
-celle de la Confédération), les prêts sont octroyés pour une durée adaptée à
-la nature du projet. En règle générale, la durée du prêt est de dix ans. Elle
-peut être portée à vingt ans au maximum.
-5
-Le montant du prêt s'élève au maximum à la moitié du coût reconnu de
-l'infrastructure pour des projets de nature privée et au maximum à deux tiers
-du coût reconnu de l'infrastructure pour des projets de nature publique ou
-réalisés en partenariat privé–public.
-6
-Le prêt est remboursé par annuités dès le versement de son montant total.
-Il fait toutefois l'objet d'un remboursement anticipé en cas d'aliénation de
-l'infrastructure financée.
-7
-Les prêts sont versés au prorata des décaissements effectués par le ou la
-bénéficiaire, jusqu'à concurrence de quatre cinquièmes du montant du prêt;
-le solde est versé après approbation du décompte final de construction.
-
-1)
-
-Taux d'intérêt fixé à 1 % par l'ordonnance du 11.11.2013 (ROF 2013_103).
-
-4
-
-900.11
-
-Promotion économique – R
-
-3
-
-Procédure
-
-Art. 12
-Demandes
-1
-Toutes les demandes de contributions financières, accompagnées des
-pièces et documents nécessaires (notamment un plan d'affaires), doivent
-être présentées à la Promotion économique du canton de Fribourg (ci-après:
-la Promotion économique) avant le début de l'exécution des projets concer nés ou avant l'acquisition des terrains ou avant le début des travaux d'équipement ou de construction, sous peine d'irrecevabilité.
-Art. 13
-
-Organisation de la Commission des mesures d'aide en matière
-de promotion économique
-1
-Le secrétariat de la Commission des mesures d'aide en matière de promotion économique (ci-après: la Commission) est assuré par la Promotion économique.
-2
-Le règlement sur l'organisation et le fonctionnement des commissions de
-l'Etat est applicable pour le reste.
-4
-
-Obligation de renseigner et sanctions
-
-Art. 14
-Obligations des bénéficiaires
-1
-Pendant la durée de l'aide au sens des articles 7, 9 et 11 de la loi, l'entre prise bénéficiaire est tenue de présenter à la Promotion économique ses
-comptes annuels ainsi que l'état et l'évolution de ses emplois, dans un délai
-de six mois après la clôture de l'exercice.
-2
-Pendant la durée de l'aide selon les articles 15 et 19b de la loi, chaque bé néficiaire est tenu de présenter annuellement un rapport intermédiaire sur
-l'évolution de son projet. Au terme de la période d'aide, un rapport final
-comprenant le décompte final du projet doit être présenté.
-Art. 15
-Suppression de l'aide et restitution
-1
-Si les contributions financières octroyées ne sont pas utilisées conformément à leur destination ou si les charges et conditions ne sont pas respectées, le Conseil d'Etat ou la Commission peut supprimer l'aide et exiger le
-remboursement des montants déjà versés.
-
-5
-
-900.11
-
-Promotion économique – R
-
-5
-
-Dispositions finales
-
-Art. 16
-Abrogations
-1
-Sont abrogés:
-a) le règlement du 8 février 1999 d'exécution de la loi sur la promotion
-économique (RPEc) (RSF 900.11);
-b) le règlement du 31 octobre 2000 sur l'aide aux investissements dans
-les régions de montagne (RLIM) (RSF 901.11).
-Art. 17
-Entrée en vigueur
-1
-Le présent règlement entre en vigueur le 1er décembre 2009.
-
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
-
-Mesures et modalités selon la loi et le règlement sur la promotion économique (LPEc et RPEc)
-
-6
-
-900.11
-
-Promotion économique – R
-
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-01.12.2009
-21.12.2010
-11.11.2013
-11.11.2013
-11.11.2013
-
-Acte
-Art. 11
-Art. 7
-Art. 8
-Art. 11
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-
-Entrée en
-vigueur
-01.12.2009
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.12.2009
-01.01.2014
-01.01.2014
-01.01.2011
-01.01.2014
-
-Source (ROF depuis 2002)
-
-2009_130
-2010_158
-2013_114
-2013_114
-2013_103
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 7
-Art. 8
-Art. 11
-Art. 11
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-01.12.2009
-11.11.2013
-11.11.2013
-21.12.2010
-11.11.2013
-
-7
-
-2009_130
-2013_114
-2013_114
-2010_158
-2013_103
-
-900.11
-
-Promotion économique – R
-
-ANNEXE 1
-Mesures et modalités selon la loi et le règlement sur la promotion économique (LPEc et RPEc)
-
-Modalités
-Mesures
-
-1. Création, implantation
-et extension d’entreprises
-
-2. Soutien à l’innovation
-
-Contributions directes
-à fonds perdu
-
-– selon les caractéristiques du projet
-
-– en principe, au maximum 1/2 des coûts
-
-Contributions
-au service de l’intérêt
-
-– durée maximale de 5 ans (exceptions possibles)
-
-Cautionnements
-
-– exceptionnellement jusqu’à un maximum de 4/5 selon
-la situation financière des bénéficiaires et l’impact
-régional du projet
-– au maximum sur 1/3 de l’investissement reconnu
-– seulement à titre exceptionnel et subsidiaire
-– durée maximale de 5 ans, exceptionnellement 8 ans
-– au maximum sur 1/3 de l’investissement reconnu
-– au maximum sur 1/2 des crédits bancaires octroyés
-
-1
-
-900.11
-
-Promotion économique – R
-
-Modalités
-Mesures
-
-3. Terrains et bâtiments destinés
-aux activités économiques
-
-4. Politique d’innovation régionale
-
-Contributions directes
-à fonds perdu
-
-– études de planification, uniquement dans les
-secteurs stratégiques, au maximum 2/3 des coûts
-
-– en règle générale, 1/5 de fonds propres au moins, en
-fonction de la capacité financière des bénéficiaires
-
-Cautionnements
-
-– garanties de loyer : seulement à titre exceptionnel,
-en faveur de personnes privées, afin de favoriser la
-mise à disposition de bâtiments
-– au maximum sur 1/2 du loyer annuel (charges non
-comprises)
-– durée maximale de 5 ans
-
-Prêts
-
-– en faveur de communes ou d’associations de
-communes pour l’achat et l’équipement de terrains
-et d’immeubles (études et travaux relatifs)
-– taux d’intérêt de 0 %, adaptable selon l’évolution du
-marché des capitaux
-– au maximum 2/3 du coût de l’investissement dans
-les secteurs stratégiques et au maximum 1/3 de
-l’investissement dans les secteurs d’importance
-cantonale
-– remboursement par annuités dès le versement de la
-totalité du prêt, sur une durée maximale de 15 ans et
-remboursements anticipés au prorata des ventes
-
-2
-
-– pour des projets d’infrastructure touristique
-– taux d’intérêt de 1 %, adaptable selon l’évolution du
-marché des capitaux
-– garanties suffisantes à fournir
-– durée usuelle de 10 ans, au maximum 20 ans, en
-fonction de la nature du projet
-– montant du prêt : au maximum 1/2 du coût pour les
-projets de nature privée et au maximum 2/3 du coût
-pour les projets de nature publique ou réalisés en
-partenariat public–privé (PPP)
-– remboursement par annuités dès le versement de la
-totalité du prêt
+
+# 1 Objet et champ d'application
+
+###### Art. 1
+
+<sup>1</sup> Le présent règlement énonce les dispositions d'exécution de la loi sur la promotion économique et règle en particulier les mesures cantonales de soutien et la procédure d'octroi de ces mesures.
+
+# 2 Mesures financières (art. 7ss LPEc)
+
+## 2.1 Création, implantation et extension d'entreprises
+
+###### Art. 2 Types de contributions
+
+<sup>1</sup> L'Etat peut octroyer les contributions suivantes:
+
+- a) contributions financières à fonds perdu;
+- b) cautionnements;
+- c) prêts d'amorçage;
+- d) capital-risque.
+
+### 2.1.1 Contributions financières à fonds perdu (art. 7 LPEc)
+
+###### Art. 3 Catégories de projets
+
+<sup>1</sup> Les contributions financières à fonds perdu visent principalement à la création, à l'implantation et/ou à l'extension d'entreprises.
+
+<sup>2</sup> Ce type de mesures offre un soutien:
+
+- a) à la recherche et au développement;
+- b) à l'investissement;
+- c) aux études liées aux processus;
+- d) à l'emploi;
+- e) au loyer;
+- f) au développement de nouveaux marchés.
+
+###### Art. 4 Conditions et modalités générales
+
+<sup>1</sup> La durée des contributions financières à fonds perdu est de cinq ans au maximum.
+
+<sup>2</sup> L'octroi de ces contributions est conditionné à l'existence d'une clause de restitution des aides versées (clause de «clawback»).
+
+###### Art. 5 Conditions et modalités spécifiques
+
+<sup>1</sup> Pour le soutien à la recherche et au développement:
+
+- a) la contribution aux frais de recherche et de développement est d'au maximum 50 % des coûts à la charge de l'entreprise et d'un montant maximal de 100'000 francs;
+- b) elle s'adresse en principe à des sociétés comptant au maximum 150 employé–e–s (EPT);
+- c) le caractère novateur du projet doit être validé par une expertise indépendante, par exemple par l'Agence suisse pour l'encouragement de l'innovation (Innosuisse).
+
+<sup>2</sup> Pour le soutien à l'investissement:
+
+- a) la contribution permet l'acquisition notamment de machines, d'installations, d'outillage, d'appareils, d'immeubles et d'actifs immatériels;
+- b) elle est fixée au maximum à un tiers des charges financières liées à l'investissement reconnu et calculée au taux du marché.
+
+<sup>3</sup> Pour le soutien aux études liées aux processus:
+
+- a) la contribution soutient des prestations de tiers spécialisés visant à définir les mesures d'amélioration des processus de l'entreprise;
+- b) elle s'adresse en principe à des sociétés comptant au maximum 150 employé–e–s (EPT);
+- c) elle est d'au maximum 50 % des frais à la charge de l'entreprise et d'un montant global maximal de 50'000 francs;
+- d) une société ne peut prétendre à l'octroi d'une contribution qu'au plus tous les trois ans.
+
+<sup>4</sup> Pour le soutien à l'emploi:
+
+- a) la contribution cible la création ou le maintien d'emplois ou les frais de formation répondant à des besoins décisifs pour le projet concerné, liés au manque de main-d'œuvre présentant les qualifications nécessaires sur le marché du travail;
+- b) pour la création ou le maintien d'emplois, la contribution est d'un montant maximal de 10'000 francs par emploi, exceptionnellement de 15'000 francs pour des emplois hautement qualifiés;
+- c) pour les besoins de formation, la contribution est en principe d'un montant maximal de 15'000 francs par emploi.
+
+<sup>5</sup> Pour le soutien au loyer:
+
+- a) la contribution est d'au maximum 50 % du loyer hors charges, sur une période de trois ans au plus;
+- b) elle est versée de manière dégressive.
+
+<sup>6</sup> Pour le soutien aux nouveaux marchés:
+
+- a) la contribution soutient les dépenses liées à des prestations de tiers, telles que des études de marché, la participation à des missions de prospection, des certifications, dépôts ou extensions de brevets;
+- b) elle s'adresse en principe à des sociétés comptant au maximum 50 employé–e–s (EPT), en fonction de l'importance du marché visé pour ces dernières;
+- c) elle est d'au maximum 50 % des frais à la charge de l'entreprise et d'un montant global maximal de 30'000 francs;
+- d) une société ne peut prétendre à l'octroi d'une contribution qu'au plus tous les trois ans.
+
+<sup>7</sup> En fonction des spécificités du projet ou de son impact régional, il peut être dérogé aux modalités des alinéas 1 à 6, sur décision du Conseil d'Etat.
+
+### 2.1.2 Cautionnements
+
+###### Art. 6 Cautionnement supracantonal (art. 9 LPEc)
+
+<sup>1</sup> Les structures régionales de cautionnement prévues à l'article 9 LPEc comprennent la société coopérative Cautionnement romand et son antenne fribourgeoise, l'association Cautionnement Fribourg (CRC-PME Fribourg).
+
+<sup>2</sup> Le Conseil d'Etat décide, sur la proposition de la Direction de l'économie et de l'emploi (ci-après: la Direction), de la prise de participation au capital de la société coopérative Cautionnement romand.
+
+<sup>3</sup> Les montants nécessaires au financement des activités de l'association CRC-PME Fribourg liées au cautionnement supracantonal sont portés au budget de la Promotion économique du canton de Fribourg (ci-après: la Promotion économique).
+
+###### Art. 7 Cautionnement cantonal (art. 9a LPEc)
+
+<sup>1</sup> L'Etat mandate l'association CRC-PME Fribourg pour l'analyse et le suivi des projets.
+
+<sup>2</sup> Les montants nécessaires au financement des activités de l'association CRC-PME Fribourg liées au cautionnement cantonal sont portés au budget de la Promotion économique.
+
+<sup>3</sup> La provision au bilan de l'Etat pour couvrir les cautionnements cantonaux accordés est ajustée périodiquement de manière à assurer un taux de couverture suffisant, jusqu'à ce qu'elle atteigne un montant de 20 millions de francs.
+
+###### Art. 8 Conditions
+
+<sup>1</sup> Les conditions d'octroi cumulatives d'un cautionnement cantonal sont les suivantes:
+
+- a) le projet porte sur un investissement stratégique, lié à une activité innovante, pour une entreprise qui ne dispose pas des fonds propres suffisants pour le réaliser;
+- b) il doit être décrit dans un plan d'affaires qui en démontre l'importance pour l'économie cantonale à moyen terme;
+- c) il fait l'objet d'une demande auprès de la société coopérative Cautionnement romand pour la part de financement que cet organisme peut cautionner;
+- d) il doit être soumis à une banque et obtenir son accord de principe.
+
+<sup>2</sup> Les projets de transmission d'entreprises sont également éligibles s'ils remplissent les critères de l'alinéa 1 let. a et b.
+
+###### Art. 9 Modalités
+
+<sup>1</sup> Les modalités d'un cautionnement cantonal sont les suivantes:
+
+- a) le cautionnement octroyé est un cautionnement simple au sens de l'article 495 du code des obligations;
+- b) la durée maximale du cautionnement est de huit ans;
+- c) le montant maximal du cautionnement ne doit en principe pas dépasser 3 millions de francs;
+- d) l'Etat prélève une contribution unique aux frais d'expertise sur chaque cautionnement accordé de 1,0 % du crédit cautionné jusqu'à un montant de 1 million de francs et de 0,5 % au-delà de ce montant;
+- e) l'Etat prélève une prime de risque annuelle de 1,25 % sur le solde ouvert du crédit cautionné.
+
+### 2.1.3 Prêts d'amorçage (art. 10a LPEc)
+
+###### Art. 10 Principes
+
+<sup>1</sup> Les prêts d'amorçage sont destinés à financer les activités nécessaires au développement et à la validation du plan d'affaires d'une société en création, notamment le développement de prototypes et d'études de marché.
+
+<sup>2</sup> Ils peuvent être accordés à une personne physique ou morale; auquel cas, les 50 % du prêt doivent être garantis par une personne physique au moyen d'un cautionnement.
+
+<sup>3</sup> Le montant maximal des prêts d'amorçage est en principe de 100'000 francs, qui peuvent être octroyés en plusieurs tranches successives.
+
+<sup>4</sup> Les prêts d'amorçage sont octroyés et gérés par la Fondation Seed Capital Fribourg (ci-après: la Fondation SCF).
+
+###### Art. 11 Conditions
+
+<sup>1</sup> Des prêts d'amorçage peuvent être accordés aux conditions cumulatives suivantes:
+
+- a) le porteur ou la porteuse de projet développe un projet innovant ou à haute valeur ajoutée;
+- b) le caractère innovant porte sur la technologie, le processus de production ou le modèle d'affaires que le projet intègre.
+
+<sup>2</sup> Le porteur ou la porteuse de projet conclut une convention avec la Fondation SCF, laquelle prévoit au moins:
+
+- a) le devoir d'information de la part du porteur ou de la porteuse de projet;
+- b) les conditions du prêt;
+- c) le plan de remboursement;
+- d) l'obligation pour le porteur ou la porteuse de projet ou la future société d'être domicilié–e, ou d'exercer son activité économique principale dans le canton de Fribourg dans un délai maximal de douze mois à compter de l'octroi du prêt.
+
+<sup>3</sup> En cas de non-respect de l'obligation de domicile ou en cas de départ du canton, le solde du remboursement est immédiatement exigible dans sa totalité, avec un intérêt rétroactif de 10 % et un intérêt couru de 10 % au-delà de ce délai.
+
+###### Art. 12 Modalités
+
+<sup>1</sup> Le financement est limité dans le temps et est soumis à un plan de remboursement. Il est remboursable:
+
+- a) en tout temps par le porteur ou la porteuse de projet;
+- b) selon le plan de remboursement fixé par décision d'octroi ou une révision ultérieure de cette dernière;
+- c) en cas d'abandon du projet, le conseil de fondation peut décider d'une renonciation partielle jusqu'à un maximum de 50 % du remboursement du prêt et fixer un nouveau calendrier de remboursement pour le solde du prêt;
+- d) en principe totalement dès qu'une levée de fonds totale est supérieure à 1 million de francs.
+
+<sup>2</sup> Le taux d'intérêt est de 0 % tant que le projet ne génère pas de chiffre d'affaires, mais au plus durant trois ans. Passé ce délai ou dès que le projet génère un chiffre d'affaires, le taux d'intérêt est fixé à 5 %.
+
+<sup>3</sup> Dès que le projet a levé un montant total de capital supérieur à 1 million de francs, le remboursement du prêt est en principe exigible, et le taux passe à 10 %.
+
+<sup>4</sup> Ces taux peuvent être révisés périodiquement en fonction de l'évolution du marché des capitaux.
+
+### 2.1.4 Capital-risque (art. 10a LPEc)
+
+###### Art. 13
+
+<sup>1</sup> Les moyens de capital-risque servent à financer des sociétés avec un caractère innovant ou à haute valeur ajoutée, et avec un fort potentiel de croissance.
+
+<sup>2</sup> L'Etat participe à l'octroi de capital-risque par le biais de sa participation dans la société Capital Risque Fribourg SA.
+
+## 2.2 Terrains et bâtiments destinés aux activités économiques (art. 14ss LPEc)
+
+###### Art. 14 Types de contributions
+
+<sup>1</sup> L'Etat peut, en vertu de l'article 15 LPEc et des dispositions de la législation fédérale sur la politique régionale, octroyer les contributions financières suivantes:
+
+- a) contributions financières à fonds perdu;
+- b) prêts.
+
+###### Art. 15 Conditions et modalités
+
+<sup>1</sup> Seuls sont pris en compte les secteurs stratégiques et/ou les zones d'activités cantonales reconnus par le plan directeur cantonal.
+
+<sup>2</sup> Une contribution financière directe peut aussi être octroyée pour les études de planification dans les secteurs stratégiques. La moitié des coûts au plus est prise en considération.
+
+<sup>3</sup> L'équipement comprend les travaux relatifs à l'aménagement des terrains et à la réalisation des infrastructures de base ainsi que les études y relatives.
+
+###### Art. 16 Modalités des prêts en faveur des communes ou des associations de communes
+
+<sup>1</sup> Les prêts s'élèvent au maximum:
+
+- a) aux deux tiers du coût de l'investissement (achat et équipement de terrain) dans les secteurs stratégiques;
+- b) à un tiers du coût de l'investissement (achat et équipement de terrain) dans les zones d'activités d'importance cantonale.
+
+<sup>2</sup> Un taux d'intérêt favorable est fixé en tenant compte de la situation sur le marché des capitaux. Il est déterminé de manière à rester attrayant par rapport aux taux pratiqués sur le marché.
+
+<sup>3</sup> Le taux d'intérêt est fixé à 0 % pour la période courante. Il peut être révisé périodiquement en fonction de l'évolution du marché des capitaux.
+
+<sup>4</sup> Les bénéficiaires des prêts fournissent des garanties suffisantes pour leur remboursement.
+
+<sup>5</sup> Le prêt est remboursé par annuités dès le versement de son montant total, sur une durée maximale de quinze ans et au prorata des ventes réalisées.
+
+<sup>6</sup> Le prêt est versé au prorata des décaissements effectués par le ou la bénéficiaire, jusqu'à concurrence des quatre cinquièmes du montant du prêt; le solde est versé après approbation du décompte final de construction.
+
+## 2.3 Aide au développement régional (art. 16a LPEc)
+
+###### Art. 17
+
+<sup>1</sup> Les prêts accordés par l'Etat aux régions, en application de l'article 16a LPEc, ne portent pas d'intérêts.
+
+<sup>2</sup> Les bénéficiaires des prêts fournissent des garanties suffisantes pour leur remboursement.
+
+<sup>3</sup> Le prêt fait l'objet d'une convention. Il est remboursé par annuités, dès le versement de son montant total, sur une durée maximale de quinze ans.
+
+## 2.4 Politique d'innovation régionale (art. 17ss LPEc)
+
+###### Art. 18 Types de contributions
+
+<sup>1</sup> L'Etat peut, en vertu des articles 19b et 19c LPEc et des dispositions de la législation fédérale sur la politique régionale, octroyer les contributions financières suivantes:
+
+- a) contributions financières à fonds perdu;
+- b) prêts.
+
+###### Art. 19 Fonds propres
+
+<sup>1</sup> La participation minimale exigée en fonds propres est de un cinquième des coûts pris en considération, en fonction de la capacité financière du ou de la bénéficiaire.
+
+<sup>2</sup> Les autorités de décision peuvent, dans des cas concrets, déroger à ce pourcentage minimal.
+
+<sup>3</sup> Aucune contribution financière n'est octroyée pour des projets bénéficiant d'autres aides financières importantes de l'Etat.
+
+###### Art. 20 Modalités des prêts fondés sur la politique d'innovation régionale
+
+<sup>1</sup> Un taux d'intérêt favorable est fixé en tenant compte de la situation sur le marché des capitaux. Il est déterminé de manière à rester attrayant par rapport aux taux pratiqués sur le marché.
+
+<sup>2</sup> Le taux d'intérêt est fixé à 0 % pour la période courante. Il peut être révisé périodiquement en fonction de l'évolution du marché des capitaux.
+
+<sup>3</sup> Les bénéficiaires des prêts fournissent des garanties suffisantes pour leur remboursement telles que titres hypothécaires, polices d'assurances, cautionnements ou engagements solidaires.
+
+<sup>4</sup> D'un montant minimal de 100'000 francs (comprenant la part du canton et celle de la Confédération), les prêts sont octroyés pour une durée adaptée à la nature du projet. En règle générale, la durée du prêt est de dix ans. Elle peut être portée à vingt ans au maximum.
+
+<sup>5</sup> Le montant du prêt s'élève au maximum à la moitié du coût reconnu de l'infrastructure pour des projets de nature privée et au maximum aux deux tiers du coût reconnu de l'infrastructure pour des projets de nature publique ou réalisés en partenariat privé–public.
+
+<sup>6</sup> Le prêt est remboursé par annuités dès le versement de son montant total. Il fait toutefois l'objet d'un remboursement anticipé en cas d'aliénation de l'infrastructure financée.
+
+<sup>7</sup> Les prêts sont versés au prorata des décaissements effectués par le ou la bénéficiaire, jusqu'à concurrence des quatre cinquièmes du montant du prêt; le solde est versé après approbation du décompte final de construction.
+
+# 3 Procédure et compétences (art. 20ss LPEc)
+
+###### Art. 21 Demandes
+
+<sup>1</sup> Les demandes de contributions financières, accompagnées des pièces et des documents nécessaires (notamment un plan d'affaires), doivent être déposées auprès de la Promotion économique.
+
+<sup>2</sup> Un préavis favorable de la Promotion économique avant le début de la réalisation du projet ou avant l'acquisition des terrains ou avant le début des travaux d'équipement ou de construction vaut autorisation au sens de l'article 24 al. 2 de la loi du 17 novembre 1999 sur les subventions.
+
+###### Art. 22 Organisation de la Commission des mesures d'aide en matière de promotion économique
+
+<sup>1</sup> Le secrétariat de la Commission des mesures d'aide en matière de promotion économique est assuré par la Promotion économique.
+
+<sup>2</sup> Le règlement sur l'organisation et le fonctionnement des commissions de l'Etat est applicable pour le reste.
+
+###### Art. 23 Organisation de la structure chargée de l'octroi des prêts d'amorçage
+
+<sup>1</sup> La structure chargée de l'octroi des prêts d'amorçage est une fondation d'intérêt public à but non lucratif, la Fondation SCF.
+
+<sup>2</sup> Les statuts et le règlement d'organisation de la Fondation SCF sont approuvés par le Conseil d'Etat. Ils doivent respecter le présent règlement.
+
+<sup>3</sup> Le conseil de fondation est composé de trois membres au moins, dont une personne représentant la Direction. Le Conseil d'Etat en nomme le président ou la présidente et est informé de toute modification de la composition du conseil de fondation.
+
+<sup>4</sup> Le conseil de fondation est chargé de prendre des décisions liées à l'octroi et au remboursement des prêts.
+
+<sup>5</sup> Il peut confier tout ou partie du traitement et du suivi des dossiers sous la forme d'un mandat à l'association Fri Up.
+
+###### Art. 24 Suivi
+
+<sup>1</sup> Le conseil de fondation remet à la fin du mois de janvier de chaque année une liste à l'attention de la Promotion économique comprenant l'état des prêts accordés, ainsi qu'une évaluation des chances de succès de ces projets.
+
+<sup>2</sup> Le conseil de fondation remet son rapport annuel à la fin du mois de mai de chaque année à l'attention de la Direction.
+
+###### Art. 25 Financement des prêts d'amorçage
+
+<sup>1</sup> L'Etat porte au budget, sous le centre de charges GENE, une contribution annuelle destinée aux prêts d'amorçage issue du crédit d'engagement approuvé par le Grand Conseil pour une période pluriannuelle, en fonction des besoins.
+
+<sup>2</sup> Cette contribution est versée à la Fondation SCF sous forme de dotation en capital, par tranches et en fonction des besoins de celle-ci.
+
+<sup>3</sup> Elle peut compléter son capital par des capitaux privés, des dons, des legs et d'autres contributions de personnes physiques ou morales, sous réserve que ces libéralités ne soient pas grevées de charges ou de conditions incompatibles avec son but.
+
+<sup>4</sup> Les éventuels revenus de l'activité de la Fondation SCF servent également à compléter son capital.
+
+<sup>5</sup> La fortune de la Fondation SCF doit être administrée conformément aux principes de liquidité, de sécurité, de rendement et de répartition appropriée des risques, tout en tenant compte de ses buts.
+
+<sup>6</sup> La fortune de la Fondation SCF couvre les frais de fonctionnement de cette dernière.
+
+###### Art. 26 Organisation de la structure de capital-risque
+
+<sup>1</sup> Capital Risque Fribourg SA est une société anonyme au sens des articles 620 et suivants du code des obligations et s'organise par ses statuts.
+
+<sup>2</sup> L'Etat s'assure qu'une personne représentant la Direction siège au conseil d'administration de Capital Risque Fribourg SA, dans le respect des statuts de la société.
+
+###### Art. 27 Rapport de gestion
+
+<sup>1</sup> Dans un délai de six mois après la clôture de l'exercice, Capital Risque Fribourg SA remet à la Direction son rapport de gestion annuel contenant les comptes audités ainsi que la liste des participations en cours accompagnés des montants y relatifs.
+
+# 4 Obligation de renseigner et sanctions (art. 26ss LPEc)
+
+###### Art. 28 Obligations des bénéficiaires
+
+<sup>1</sup> Pendant la durée de l'aide au sens des articles 7, 9 et 9a LPEc, l'entreprise bénéficiaire est tenue de présenter, à l'organisme chargé du suivi, les informations exigées dans le cadre du contrat et ses comptes annuels, dans un délai de un mois, ou de six mois après la clôture de l'exercice.
+
+<sup>2</sup> Pendant la durée de l'aide selon les articles 15 et 19b LPEc, chaque bénéficiaire est tenu–e de présenter annuellement un rapport intermédiaire sur l'évolution de son projet. Au terme de la période d'aide, un rapport final comprenant le décompte final du projet doit être présenté.
+
+###### Art. 29 Suppression de l'aide et restitution
+
+<sup>1</sup> Si les contributions financières octroyées ne sont pas utilisées conformément à leur destination ou si les charges et conditions ne sont pas respectées, l'organe ou la structure qui a octroyé l'aide peut la supprimer et exiger le remboursement des montants déjà versés.
+
+# 5 Dispositions finales (art. 29ss LPEc)
+
+###### Art. 30 Abrogations
+
+<sup>1</sup> Sont abrogés:
+
+- a) le règlement du 1er décembre 2009 sur la promotion économique (RSF 900.11);
+- b) le règlement du 2 mars 2010 relatif à la structure Seed capital (RSF 900.65);
+- c) le règlement du 6 décembre 2010 fixant les conditions d'utilisation du Fonds de soutien à l'innovation (RSF 900.66).
+
+###### Art. 31 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> octobre 2018.
+
+2018_079 / 2018_079a
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 18.09.2018 | Acte | acte de base | 01.10.2018 | 2018_079 / 2018_079a |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 18.09.2018 | 01.10.2018 | 2018_079 / 2018_079a |
