@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/3/1"
 title: "Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/3/1/versions/1792/show_as_json"
+version: "2018-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/3/1/versions/2081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7248"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für S�
 
 (Pachtzins-Verordnung)
 
-Vom 24.06.2015 (Stand 01.01.2015)
+Vom 24.06.2015 (Stand 01.10.2018)
 
 Der Landrat,
 
@@ -31,7 +31,7 @@ verordnet:
 
 <sup>3</sup> Im Übrigen und darüber hinaus ist die Notwendigkeit glaubhaft zu machen.
 
-###### Art. 2 Höhe des Zuschlags bei Anwendung der Schätzungsanleitung 2004
+###### Art. 2 Höhe des Zuschlags \*
 
 <sup>1</sup> Liegt der Berechnung des Pachtzinses die Schätzungsanleitung 2004 zugrunde, beträgt der Zuschlag je Normalstoss höchstens:
 
@@ -39,13 +39,19 @@ verordnet:
 - b. 90 Franken für Milchkühe, -schafe und -ziegen;
 - c. 65 Franken für die übrigen Tiere.
 
+<sup>1a</sup> Liegt der Berechnung des Pachtzinses die Schätzungsanleitung 2018 zugrunde, beträgt der Zuschlag je Normalstoss höchstens: \*
+
+- a. 25 Franken für Schafe;
+- b. 75 Franken für Milchkühe, -schafe und -ziegen;
+- c. 52.50 Franken für die übrigen Tiere.
+
 <sup>2</sup> Der Zuschlag ist in dem Masse zu reduzieren, wie der Alpeigentümer beispielsweise durch Pächterinvestitionen, Baurechte oder die nur teilweise Verpachtung des Betriebes entlastet wird.
 
 <sup>3</sup> Entlastungen in Bezug auf die Erschliessung reduzieren den Zuschlag um 30 bis 50 Prozent. Betreffen die Entlastungen die Gebäulichkeiten, beträgt die Kürzung 20 bis 40 Prozent, betreffen sie die Weide, beträgt diese 10 bis 30 Prozent.
 
-###### Art. 3 Höhe des Zuschlags bei Anwendung einer älteren Anleitung
+<sup>4</sup> Basiert die Pachtzinsberechnung auf einer älteren Anleitung, beträgt der Zuschlag 75 Franken je Stoss Grossvieh (RGVE). \*
 
-<sup>1</sup> Basiert die Pachtzinsberechnung auf einer älteren Anleitung, beträgt der Zuschlag 75 Franken je Stoss Grossvieh (in RGVE).
+###### Art. 3 \* …
 
 SBE 2015 28
 
@@ -54,11 +60,19 @@ SBE 2015 28
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 24.06.2015 | 01.01.2015 | Erlass | Erstfassung | SBE 2015 28 |
+| 19.12.2018 | 01.10.2018 | Art. 2 | Sachüberschrift geänd. | SBE 2019 01 |
+| 19.12.2018 | 01.10.2018 | Art. 2 Abs. 1a | eingefügt | SBE 2019 01 |
+| 19.12.2018 | 01.10.2018 | Art. 2 Abs. 4 | eingefügt | SBE 2019 01 |
+| 19.12.2018 | 01.10.2018 | Art. 3 | aufgehoben | SBE 2019 01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.06.2015 | 01.01.2015 | Erstfassung | SBE 2015 28 |
+| Art. 2 | 19.12.2018 | 01.10.2018 | Sachüberschrift geänd. | SBE 2019 01 |
+| Art. 2 Abs. 1a | 19.12.2018 | 01.10.2018 | eingefügt | SBE 2019 01 |
+| Art. 2 Abs. 4 | 19.12.2018 | 01.10.2018 | eingefügt | SBE 2019 01 |
+| Art. 3 | 19.12.2018 | 01.10.2018 | aufgehoben | SBE 2019 01 |
 
 [^1]: GS IX D/1/1
