@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/122957/fr"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/122964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les communes (LCo)
-du 16.03.1998 (état au 01.01.2014)
+du 16.03.1998 (état au 01.10.2018)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -126,7 +126,8 @@ b
 deux communes ou plus se réunissent pour créer une nouvelle commune
 (fusion par combinaison).
 2
-Les fusions de communes municipales et de communes mixtes sont admissibles.
+Les fusions de communes municipales et de communes mixtes en une nouvelle commune ainsi que les fusions de paroisses et de paroisses générales en
+une nouvelle paroisse sont admissibles. *
 Art. 4d *
 Effets de la fusion
 1
@@ -1887,10 +1888,10 @@ Art. 126
 Principe
 1
 Les dispositions de la présente loi s'appliquent aux paroisses, à moins que la
-législation sur les Eglises n'en dispose autrement.
+législation sur les Eglises nationales n’en dispose autrement. *
 2
 
-L'article 23, 1er alinéa, lettre a n'est pas applicable aux paroisses générales.
+L'article 23, 1er alinéa, lettre a n'est pas applicable aux paroisses générales. *
 
 Art. 127
 Droit de vote
@@ -1928,10 +1929,15 @@ paroisse générale.
 4
 
 La paroisse sortante ne dispose d'aucun droit sur la fortune de la paroisse générale, sauf disposition contraire du règlement d'organisation de cette dernière.
+5
+
+Le parlement d’une paroisse générale ou, à défaut, les ayants droit au vote
+statuent définitivement sur la dissolution de celle-ci et les principes de la liquidation. *
 Art. 129
 Ressources financières, responsabilité
 1
-Les dispositions de la législation sur les Eglises sont applicables aux ressources financières des paroisses et des paroisses générales.
+Les dispositions de la législation sur les Eglises nationales sont applicables
+aux ressources financières des paroisses et des paroisses générales. *
 2
 
 La paroisse générale répond seule de ses dettes.
@@ -1945,6 +1951,11 @@ Art. 130
 Notion
 1
 Le syndicat de communes est une collectivité de droit public que forment plusieurs communes afin d'assumer ensemble une ou plusieurs tâches communales ou régionales. *
+
+170.11
+
+36
+
 Art. 131
 Statut juridique
 1
@@ -1954,11 +1965,7 @@ exerce les droits et assume les obligations des communes qui lui sont affiliées
 
 Il peut percevoir des émoluments ou des contributions pour les tâches qu'il
 accomplit.
-
-170.11
 3
-
-36
 
 Il ne peut percevoir aucun impôt.
 
@@ -2009,14 +2016,14 @@ les ressources financières et la répartition des coûts,
 la responsabilité de la commune qui sort du syndicat et
 l'information des communes affiliées.
 
+37
+
+170.11
+
 Art. 135
 Responsabilité en cas de liquidation
 1
 En cas de liquidation d'un syndicat de communes, les communes affiliées répondent solidairement des dettes syndicales existant au moment de la dissolution.
-
-37
-
-170.11
 
 2.7 Corporations de digues
 Art. 136
@@ -2057,15 +2064,15 @@ La conférence régionale décide sa dissolution lors d'une votation populaire r
 
 La création et la dissolution d'une conférence régionale requièrent la majorité
 des votants et celle des communes concernées.
-5
-
-La procédure de votation est régie par les dispositions de la législation sur les
-droits politiques applicables par analogie. Le droit de vote appartient aux personnes domiciliées dans le périmètre concerné qui ont le droit de vote en matière cantonale.
 
 170.11
 
 38
 
+5
+
+La procédure de votation est régie par les dispositions de la législation sur les
+droits politiques applicables par analogie. Le droit de vote appartient aux personnes domiciliées dans le périmètre concerné qui ont le droit de vote en matière cantonale.
 Art. 139 * Périmètre
 1
 Le Conseil-exécutif fixe le périmètre de chacune des conférences régionales
@@ -2107,6 +2114,11 @@ Art. 142 * 2. Autres tâches
 1
 Les communes peuvent déléguer d'autres tâches relevant de leur domaine de
 compétence aux conférences régionales.
+
+39
+
+170.11
+
 2
 
 Les conférences régionales fixent par voie réglementaire les conditions du
@@ -2116,11 +2128,6 @@ que les conditions régissant l'affiliation et la sortie ultérieures de commune
 
 Les communes délèguent des tâches en approuvant les règlements ad hoc.
 La délégation n'engage que les communes qui les ont approuvés.
-
-39
-
-170.11
-
 4
 
 Le règlement désigne les objets qui sont soumis à la votation populaire facultative.
@@ -2168,15 +2175,15 @@ les commissions, dans la mesure où elles ont un pouvoir décisionnel.
 2
 L'assemblée régionale désigne un président ou une présidente. Les autres
 membres du directoire sont des personnes siégeant à l'assemblée régionale.
-3
-
-Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les
-débats ont lieu en allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l'autre langue. Les documents faisant l'objet des délibérations doivent être disponibles dans les deux langues.
 
 170.11
 
 40
 
+3
+
+Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les
+débats ont lieu en allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l'autre langue. Les documents faisant l'objet des délibérations doivent être disponibles dans les deux langues.
 4
 
 Le Conseil-exécutif édicte un règlement d'organisation par voie d'ordonnance.
@@ -2217,21 +2224,23 @@ Elle est compétente, sous réserve de la votation populaire facultative (art.
 150), pour
 a
 b
+c
+d*
 
 les objets mentionnés dans la législation spéciale;
 la modification ou l’abrogation des règlements qui délèguent l’accomplissement d’autres tâches à la conférence régionale, pour autant qu’ils ne
 soumettent pas de telles décisions à la votation obligatoire;
-c
 l’édiction, la modification ou l’abrogation du règlement d’organisation (art.
 144, al. 4), ainsi que
-d * l’édiction, la modification ou l’abrogation des autres règlements.
-4
-Elle peut autoriser le directoire et les commissions à édicter des ordonnances. *
+l’édiction, la modification ou l’abrogation des autres règlements.
 
 41
 
 170.11
 
+4
+
+Elle peut autoriser le directoire et les commissions à édicter des ordonnances. *
 5
 
 L'assemblée régionale arrête les décisions pour autant que cette compétence
@@ -2278,20 +2287,15 @@ et habitantes ou fraction de tranche, en sus:
 
 1 voix
 
+170.11
+
+42
+
 4
 
 L’importance démographique servant de base au calcul de la pondération des
 voix est déterminée en application des articles 7 et 9 de la loi du 27 novembre
 2000 sur la péréquation financière et la compensation des charges (LPFC) 1). *
-
-1)
-
-RSB 631.1
-
-170.11
-
-42
-
 5
 
 Les règles ci-dessous s'appliquent à la prise de décisions au sein de l'assemblée régionale de la conférence régionale de Biel/Bienne-Seeland-Jura bernois:
@@ -2334,28 +2338,30 @@ c
 l'édiction ou la modification du règlement d'organisation.
 2
 Sauf réglementation contraire des communes, le conseil communal est compétent en matière de référendum des autorités.
+
+1)
+
+RSB 631.1
+
+43
+
+170.11
+
 Art. 151 * Initiative populaire et initiative des autorités
 1
 Cinq pour cent du corps électoral ou vingt pour cent des communes peuvent
 exiger par le biais d'une initiative
 a
 b
-c
 
 un arrêté portant sur un objet mentionné dans la législation spéciale;
 l'édiction, la modification ou l'abrogation de règlements qui confient l'accomplissement d'autres tâches à la conférence régionale;
+c
 l'édiction ou la modification du règlement d'organisation, et
-
-43
-
-170.11
-
 d
-
 la dissolution de la conférence régionale.
-Sauf réglementation contraire des communes, le conseil communal est compétent en matière d'initiative des autorités.
 2
-
+Sauf réglementation contraire des communes, le conseil communal est compétent en matière d'initiative des autorités.
 3
 
 L'initiative peut être conçue en termes généraux ou revêtir la forme d'un projet
@@ -2389,6 +2395,11 @@ L'objet d'un référendum ou d'une initiative est approuvé à la majorité des 
 
 La procédure de votation est régie par application analogique des dispositions
 de la législation sur les droits politiques.
+
+170.11
+
+44
+
 Art. 153 * Rapport de gestion, droit à l'information et à la consultation
 1
 Les conférences régionales rendent compte chaque année de leurs activités
@@ -2398,11 +2409,6 @@ communaux, le cas échéant.
 
 Elles informent régulièrement le public de leurs activités et lui font part, à un
 stade précoce et de manière détaillée, des projets d'importance régionale.
-
-170.11
-
-44
-
 3
 
 Avant d'adopter des projets importants, elles consultent les services cantonaux compétents, les communes et au besoin les autres collectivités de droit
@@ -2437,17 +2443,17 @@ Dans le domaine des tâches obligatoires, la répartition des coûts et le verse
 5
 
 Dans le domaine des autres tâches déléguées par les communes, le financement et la répartition des coûts sont régis par voie réglementaire.
+
+45
+
+170.11
+
 Art. 156 *
 1
 Les décisions et les actes législatifs des organes d’une conférence régionale,
 les élections et votations auxquelles ils procèdent ainsi que leurs autres arrêtés
 sont susceptibles de recours conformément aux dispositions de la loi sur la
 procédure et la juridiction administratives.
-
-45
-
-170.11
-
 Art. 157 * Responsabilité
 1
 La conférence régionale répond de ses engagements sur sa fortune. La responsabilité civile est régie par l'article 84.
@@ -2490,16 +2496,16 @@ courir dès l'entrée en vigueur de la présente loi. *
 Le Conseil-exécutif établit dans un délai d'un an un plan d'assainissement
 contraignant avec toute commune ayant un découvert au moment de l'entrée
 en vigueur de la présente loi.
-Art. 160
-Adaptation des prescriptions communales
-1
-Les communes adaptent leurs prescriptions à la présente loi dans un délai de
-cinq ans.
 
 170.11
 
 46
 
+Art. 160
+Adaptation des prescriptions communales
+1
+Les communes adaptent leurs prescriptions à la présente loi dans un délai de
+cinq ans.
 2
 
 L'interdiction de restreindre l'éligibilité par le biais des limites d'âge (art. 35, al.
@@ -2544,37 +2550,34 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 4.
-5.
-
 1)
 2)
 3)
 4)
-5)
 
 Loi du 5 mai 1980 sur les droits politiques (LDP) 1)
 Loi du 19 mars 1992 sur l'école obligatoire (LEO)2)
 Loi du 16 novembre 1989 sur la protection de l'air3)
 Loi du 9 septembre 1975 sur le maintien de locaux d'habitation 4)
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)5)
 Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
 RSB 432.210
 RSB 823.1
 RSB 853.1, n'est plus valable; ROB 10–73
-RSB 841.11
 
 47
 
 170.11
 
-6.
+5.
 
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)5)
 Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC) 6)
 Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels 7)
 Loi du 17 avril 1966 sur la projection des films8)
 Loi du 2 novembre 1993 sur l'information du public (Loi sur l'information;
 LIn)9)
 
+6.
 7.
 8.
 9.
@@ -2603,29 +2606,39 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
+T1 Disposition transitoire de la modification du 21.03.2018 *
+Art. T1-1 *
+1
+La modification des articles 126, alinéas 1 et 2 et 129, alinéa 1 ne sont appli cables qu'au 1er janvier 2020.
+
 Berne, 16 mars 1998
 
-Au nom du Grand Conseil,
-le président: Seiler
-le chancelier: Nuspliger
-
-ACE no 1972 du 2 septembre 1998:
-entrée en vigueur le 1er janvier 1999
-
+5)
 6)
 
 7)
 8)
 9)
 
+Au nom du Grand Conseil,
+le président: Seiler
+le chancelier: Nuspliger
+
+RSB 841.11
 Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale sur les prestations complé mentaires à l'AVS et à l'AI (LiLPC); RSB 841.31
 RSB 555.1
 Abrogée le 14. 4. 2003 (ROB 03–121); RSB 935.41
 RSB 107.1
 
 170.11
+ACE no 1972 du 2 septembre 1998:
+entrée en vigueur le 1er janvier 1999
 
 48
+
+49
+
+170.11
 
 Tableau des modifications par date de décision
 Décision
@@ -2846,7 +2859,7 @@ introduit
 07-103
 07-103
 
-49
+170.11
 Décision
 17.06.2007
 17.06.2007
@@ -2893,7 +2906,7 @@ Décision
 10.04.2008
 10.04.2008
 
-170.11
+50
 Entrée en vigueur
 01.01.2008
 01.01.2008
@@ -3081,7 +3094,7 @@ abrogé
 08-109
 08-109
 
-170.11
+51
 Décision
 10.04.2008
 10.04.2008
@@ -3128,7 +3141,7 @@ Décision
 28.03.2012
 28.03.2012
 
-50
+170.11
 Entrée en vigueur
 01.01.2009
 01.01.2009
@@ -3316,7 +3329,7 @@ modifié
 12-67
 12-67
 
-51
+170.11
 Décision
 28.03.2012
 28.03.2012
@@ -3348,8 +3361,15 @@ Décision
 23.09.2012
 23.09.2012
 23.09.2012
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 
-170.11
+52
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -3381,6 +3401,13 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 
 Elément
 
@@ -3418,6 +3445,13 @@ Art. 4l
 Art. 23 al. 1, e
 Art. 23 al. 1, f
 Art. 118 al. 3
+Art. 4c al. 2
+Art. 126 al. 1
+Art. 126 al. 2
+Art. 128 al. 5
+Art. 129 al. 1
+Titre T1
+Art. T1-1
 
 modifié
 titre modifié
@@ -3449,6 +3483,13 @@ introduit
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
 
 12-67
 12-67
@@ -3480,10 +3521,17 @@ introduit
 12-83
 12-83
 12-83
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+18-062
+
+53
 
 170.11
-
-52
 
 Tableau des modifications par disposition
 Elément
@@ -3504,6 +3552,7 @@ Art. 4a
 Titre 1.1a
 Art. 4b
 Art. 4c
+Art. 4c al. 2
 Art. 4d
 Art. 4e
 Art. 4f
@@ -3530,7 +3579,6 @@ Art. 37 al. 2
 Titre 1.3.9
 Art. 47 al. 2
 Art. 47 al. 2, a
-Art. 47 al. 2, b
 
 16.03.1998
 17.06.2007
@@ -3546,6 +3594,7 @@ Art. 47 al. 2, b
 23.09.2012
 23.09.2012
 23.09.2012
+21.03.2018
 23.09.2012
 23.09.2012
 23.09.2012
@@ -3572,7 +3621,6 @@ Art. 47 al. 2, b
 10.04.2008
 08.09.2005
 28.03.2012
-28.03.2012
 
 Entrée en vigueur
 01.01.1999
@@ -3589,6 +3637,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3615,7 +3664,6 @@ Entrée en vigueur
 01.01.2009
 01.01.2007
 01.01.2013
-01.01.2013
 
 Modification
 
@@ -3635,6 +3683,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -3657,7 +3706,6 @@ introduit
 introduit
 introduit
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -3677,6 +3725,7 @@ modifié
 12-83
 12-83
 12-83
+18-062
 12-83
 12-83
 12-83
@@ -3703,16 +3752,16 @@ modifié
 08-109
 06-39
 12-67
-12-67
-
-53
 
 170.11
+
+54
 
 Elément
 
 Décision
 
+Art. 47 al. 2, b
 Art. 49a
 Titre 1.3a
 Art. 49b
@@ -3756,8 +3805,8 @@ Art. 83
 Art. 83 al. 3
 Art. 84 al. 1
 Art. 84 al. 1
-Art. 84 al. 2
 
+28.03.2012
 10.04.2008
 24.03.2010
 24.03.2010
@@ -3801,9 +3850,9 @@ Art. 84 al. 2
 10.04.2008
 10.04.2008
 24.03.2010
-10.04.2008
 
 Entrée en vigueur
+01.01.2013
 01.01.2009
 01.11.2010
 01.11.2010
@@ -3847,12 +3896,12 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.11.2010
-01.01.2009
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 introduit
 introduit
@@ -3896,8 +3945,8 @@ modifié
 modifié
 modifié
 modifié
-introduit
 
+12-67
 08-109
 10-75
 10-75
@@ -3941,16 +3990,16 @@ introduit
 08-109
 08-109
 10-75
-08-109
+
+55
 
 170.11
-
-54
 
 Elément
 
 Décision
 
+Art. 84 al. 2
 Art. 91a
 Titre 1.9
 Art. 92
@@ -3974,6 +4023,10 @@ Art. 118 al. 3
 Art. 123 al. 1
 Art. 124
 Art. 125 al. 2
+Art. 126 al. 1
+Art. 126 al. 2
+Art. 128 al. 5
+Art. 129 al. 1
 Art. 130 al. 1
 Art. 133 al. 1
 Titre 2.8
@@ -3990,12 +4043,8 @@ Art. 141 al. 1, b
 Art. 141 al. 1, d
 Art. 142
 Art. 143
-Art. 143 al. 4
-Art. 144
-Art. 144 al. 5
-Art. 145
-Art. 146
 
+10.04.2008
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4019,6 +4068,10 @@ Art. 146
 17.06.2007
 10.04.2008
 10.04.2008
+21.03.2018
+21.03.2018
+21.03.2018
+21.03.2018
 17.06.2007
 23.06.2004
 17.06.2007
@@ -4033,11 +4086,6 @@ Art. 146
 17.06.2007
 15.05.2011
 15.05.2011
-17.06.2007
-17.06.2007
-24.03.2010
-17.06.2007
-24.03.2010
 17.06.2007
 17.06.2007
 
@@ -4061,10 +4109,15 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2009
 01.01.2013
 01.01.2008
 01.01.2009
 01.01.2009
+01.10.2018
+01.10.2018
+01.10.2018
+01.10.2018
 01.01.2008
 01.05.2005
 01.01.2008
@@ -4079,11 +4132,6 @@ Entrée en vigueur
 01.01.2008
 01.01.2012
 01.01.2012
-01.01.2008
-01.01.2008
-01.11.2010
-01.01.2008
-01.11.2010
 01.01.2008
 01.01.2008
 
@@ -4092,6 +4140,7 @@ Modification
 Référence ROB
 
 introduit
+introduit
 abrogé
 abrogé
 abrogé
@@ -4117,9 +4166,7 @@ modifié
 modifié
 modifié
 introduit
-introduit
-introduit
-introduit
+modifié
 modifié
 modifié
 introduit
@@ -4127,15 +4174,17 @@ introduit
 introduit
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
 introduit
-introduit
+modifié
 introduit
 introduit
 introduit
 
+08-109
 08-109
 08-109
 08-109
@@ -4159,6 +4208,10 @@ introduit
 07-103
 08-109
 08-109
+18-062
+18-062
+18-062
+18-062
 07-103
 05-14
 07-103
@@ -4175,20 +4228,20 @@ introduit
 11-91
 07-103
 07-103
-10-75
-07-103
-10-75
-07-103
-07-103
-
-55
 
 170.11
+
+56
 
 Elément
 
 Décision
 
+Art. 143 al. 4
+Art. 144
+Art. 144 al. 5
+Art. 145
+Art. 146
 Art. 146 al. 2
 Art. 146 al. 3, d
 Art. 146 al. 4
@@ -4219,7 +4272,14 @@ Art. 159 al. 1
 Art. 160 al. 2
 Art. 161 al. 2, h
 Art. 161 al. 3
+Titre T1
+Art. T1-1
 
+24.03.2010
+17.06.2007
+24.03.2010
+17.06.2007
+17.06.2007
 24.03.2010
 24.03.2010
 24.03.2010
@@ -4250,8 +4310,15 @@ Art. 161 al. 3
 23.06.2004
 31.03.2009
 23.06.2004
+21.03.2018
+21.03.2018
 
 Entrée en vigueur
+01.11.2010
+01.01.2008
+01.11.2010
+01.01.2008
+01.01.2008
 01.11.2010
 01.11.2010
 01.11.2010
@@ -4282,6 +4349,8 @@ Entrée en vigueur
 01.05.2005
 01.01.2010
 01.05.2005
+01.10.2018
+01.10.2018
 
 Modification
 
@@ -4300,24 +4369,36 @@ introduit
 introduit
 introduit
 introduit
-modifié
-modifié
 introduit
-modifié
 introduit
-abrogé
-abrogé
-abrogé
+introduit
 introduit
 introduit
 modifié
-introduit
 modifié
+introduit
 modifié
 introduit
 abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
 introduit
 
+10-75
+07-103
+10-75
+07-103
+07-103
 10-75
 10-75
 10-75
@@ -4348,3 +4429,5 @@ introduit
 05-14
 09-146
 05-14
+18-062
+18-062
