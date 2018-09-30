@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "790.442"
-title: "Verordnung über das Naturschutzgebiet «Schöntalfluh-Holznacht», Langenbruck"
+title: "Verordnung über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/17181/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/222380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3955"
 format: "pdf"
 ---
@@ -14,19 +14,18 @@ format: "pdf"
 790.442
 
 Verordnung
-über das Naturschutzgebiet «Schöntalfluh-Holznacht»,
-Langenbruck
-Vom 28. November 2000 (Stand 1. Januar 2013)
-
+über das Naturschutzgebiet «Schöntalfluh-Spittelweid»,
+Langenbruck *
+Vom 28. November 2000 (Stand 1. Oktober 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1*
 Schutzgebiet
 1
-Das Naturschutzgebiet «Schöntalfluh-Holznacht», Gemeinde Langenbruck,
+Das Naturschutzgebiet «Schöntalfluh-Spittelweid», Gemeinde Langenbruck,
 durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 388 und 556 sowie Teilflächen der Parzellen Nr. 376, 381, 389 und 557 des Grundbuchs Langenbruck. Die Grenzhecke
-zwischen den Parzellen Nr. 389 und 556 ist ebenfalls Teil des Naturschutzgebiets.
+zwischen den Parzellen Nr. 389 und 556 ist ebenfalls Teil des Naturschutzgebiets. *
 2
 Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
 auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
@@ -74,7 +73,7 @@ i.
 Schutzmassnahmen
 1
 Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
-Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wir kung zu beeinträchtigen.
+Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 2
 Verboten sind insbesondere:
 a.
@@ -105,8 +104,7 @@ Ausbringen von Düngemitteln auf den Magerwiesen sowie an Hecken
 und Waldrändern;
 l.
 Pflügen des Offenlandes;
-m. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie
-Sammeln, Fangen, Aussetzen oder Stören von Tieren;
+m. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
 n.
 Erstellen neuer Wald- und Maschinenwege, sofern diese im Schutz- und
 Nutzungsplan nicht enthalten sind.
@@ -116,7 +114,6 @@ a.
 sämtliche Eingriffe und Massnahmen gemäss Schutz- und Nutzungsplan;
 b.
 die forstwirtschaftliche Nutzung des Waldareals gemäss Waldwirtschaftsplan sowie Schutz- und Nutzungsplan mit Abgeltungsberechnung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1417
@@ -125,15 +122,15 @@ GS 33.1417
 
 790.442
 
-4
-
 Der Unterhalt bestehender Wald- und Maschinenwege und die Rechte der
 privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet.
+4
+
 § 4
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Forstamt beider Basel und den Grundeigentümern für die Betreuung des Na turschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20. November 19911) über den Natur- und Landschaftsschutz.
+Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20. November 19912) über den Natur- und Landschaftsschutz.
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
@@ -149,7 +146,7 @@ gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf i
 5
 Die auf die Schutzziele abgestimmte Nutzung und Pflege der naturschützerisch wertvollen Bereiche im Offenland wird mit Bewirtschaftungsvereinbarungen geregelt.
 6
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichts massnahmen zu treffen.
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 § 5
 Haftung
 1
@@ -158,7 +155,7 @@ sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erf
 2
 Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -174,8 +171,7 @@ Waldareal
 Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
 des naturnahen Waldbaus.
 2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind
-jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
+Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
 3
 Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
 § 7
@@ -183,12 +179,12 @@ Jagd
 1
 Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin gestattet.
 2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortge rechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
 verjüngt werden können.
 § 8
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansie deln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
 Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 9
 Übertretungen
@@ -196,8 +192,8 @@ Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
 Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
-Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche
-Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
@@ -211,8 +207,8 @@ GS 33.1417
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -272,6 +268,26 @@ geändert
 
 GS 37.1206
 
+11.09.2018
+
+01.10.2018
+
+Erlasstitel
+
+geändert
+
+GS 2018.059
+
+11.09.2018
+
+01.10.2018
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2018.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1417
@@ -283,7 +299,7 @@ GS 33.1417
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -301,6 +317,16 @@ Erstfassung
 
 GS 33.1417
 
+Erlasstitel
+
+11.09.2018
+
+01.10.2018
+
+geändert
+
+GS 2018.059
+
 §1
 
 11.12.2012
@@ -310,6 +336,16 @@ GS 33.1417
 totalrevidiert
 
 GS 37.1206
+
+§ 1 Abs. 1
+
+11.09.2018
+
+01.10.2018
+
+geändert
+
+GS 2018.059
 
 § 4 Abs. 3
 
