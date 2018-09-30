@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/65373/de"
+version: "2018-10-01"
+source: "https://www.lexfind.ch/tolv/65376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ zum Planungs- und Baugesetz
 (Planungs- und Bauverordnung, PBV)
 vom 25. November 20141
 
-Der R e g ier u ngs r a t v on N i d wa ld e n ,
+Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 173
 des Gesetzes vom 21. Mai 2014 über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz, PBG)3,
-bes c h l ie s s t:
+bes c h l ies s t:
 I.
 
 ALLGEMEINE BESTIMMUNG
@@ -47,7 +47,7 @@ Information im Zonenplanungsverfahren
 über das Recht zur Erhebung von Einwendungen zu informieren.
 2 Wenn die Änderung nur wenige Grundstücke betrifft, sind nur die betroffenen Personen zu informieren.
 
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111)
@@ -143,7 +143,7 @@ für Fahrzeuge, Gewässern und Flächen für die Entsorgung;
 10. den energetischen Baustandard und die vorgesehenen Anlagen zur
 Energieerzeugung;
 11. Vorkehrungen zum Schutz vor Naturgefahren;
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -181,9 +181,10 @@ Die Übersicht und die Nachführungen sind der Direktion zuzustellen.
 Wohn- und Gewerbezonen
 
 § 10
-Wohnanteil
-Der Wohnanteil gemäss Art. 52 Abs. 2 PBG3 ergibt sich aus der Summe
-aller Wohnflächen im Verhältnis zur Summe aller Geschossflächen.
+Wohnanteil24
+Der Wohnanteil gemäss Art. 50 Abs. 3 und Art. 52 Abs. 2 PBG3 ergibt
+sich aus der Summe aller Hauptnutzflächen Wohnen im Verhältnis zur
+Summe aller Geschossflächen.
 C.
 
 Zonen für öffentliche Zwecke
@@ -193,17 +194,15 @@ Inhalt
 Als öffentliche oder im öffentlichen Interesse liegende Bauten und Anlagen gelten insbesondere:
 1. Bauten von öffentlich-rechtlichen Körperschaften und Anstalten, die
 der Erfüllung öffentlicher Aufgaben dienen;
-2. Bauten und Anlagen im öffentlichen Interesse tätiger kultureller und
-gemeinnütziger Institutionen sowie für die Gestaltung von Orts- und
-Quartierzentren;
+
 4
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 
-611.11
-
 Planungs- und Bauverordnung, PBV
+
+2.
 
 3.
 4.
@@ -211,6 +210,11 @@ Planungs- und Bauverordnung, PBV
 6.
 D.
 
+611.11
+
+Bauten und Anlagen im öffentlichen Interesse tätiger kultureller und
+gemeinnütziger Institutionen sowie für die Gestaltung von Orts- und
+Quartierzentren;
 Parks und Gärten;
 Abstellplätze und Parkhäuser für Fahrzeuge;
 Spielplätze und Sportanlagen, einschliesslich der zugehörigen Abstellplätze für Fahrzeuge;
@@ -246,9 +250,10 @@ Die Gebiete sind zuzuweisen:
 2. der Gefahrenzone 2
 
 3.
-§ 15
 
 der Gefahrenzone 3
+
+Stand: 1. Oktober 2018
 
 bei erheblicher Gefährdung;
 bei mittlerer Gefährdung sowie bei
@@ -257,18 +262,17 @@ Rutschungen mit mittlerer Häufigkeit
 unabhängig der Intensität;
 bei allen übrigen Gefährdungen.
 
-Allgemeine Bestimmungen
-1. Grundsatz
-
-Stand: 1. Juli 2018
-
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 5
 
 611.11
+§ 15
 
 Planungs- und Bauverordnung, PBV
+
+Allgemeine Bestimmungen
+1. Grundsatz
 
 Bauten und Anlagen in der Gefahrenzone sind angemessen vor Naturgefahren zu schützen und dürfen:
 1. die Umwelt nicht gefährden; und
@@ -309,7 +313,6 @@ Gefahrenzone 121
 
 1 In der Gefahrenzone 1 ist die Errichtung neuer Bauten und Anlagen
 verboten.
-2 Die massvolle Erweiterung, die teilweise Änderung sowie der Wiederaufbau von Bauten und Anlagen kann bewilligt werden, wenn:
 
 6
 
@@ -318,14 +321,11 @@ gemeindeweise in Kraft (vgl. NG 611.111).
 
 Planungs- und Bauverordnung, PBV
 
-1.
-2.
-
 611.11
 
-mit baulichen Massnahmen das Schadenrisiko auf ein Minimum reduziert wird; und
-die Anzahl der gefährdeten Personen nicht erhöht wird.
-
+2 Die massvolle Erweiterung, die teilweise Änderung sowie der Wiederaufbau von Bauten und Anlagen kann bewilligt werden, wenn:
+1. mit baulichen Massnahmen das Schadenrisiko auf ein Minimum reduziert wird; und
+2. die Anzahl der gefährdeten Personen nicht erhöht wird.
 3 Standortgebundene Bauten und Anlagen wie Wasserkraftwerke können bewilligt werden, wenn sie mit sichernden Massnahmen vor Zerstörung oder Beschädigung geschützt werden.
 4 Für die massvolle Erweiterung, die teilweise Änderung und den Wiederaufbau von Bauten und Anlagen sowie für standortgebundene Bauten
 und Anlagen gelten zusätzlich die Bestimmungen für die Gefahrenzone 2.
@@ -355,20 +355,22 @@ durch Naturgefahren schadlos standhalten, insbesondere bei:
 3. Auflast durch flüssige oder feste Stoffe;
 4. Anprall von Einzelkomponenten;
 5. Unterkolkung;
-6. Rutschen des gesamten Geländes;
-7. partieller oder differentieller Rutschung.
 
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 7
 
 611.11
+6.
+7.
 § 23
 
 Planungs- und Bauverordnung, PBV
 
+Rutschen des gesamten Geländes;
+partieller oder differentieller Rutschung.
 3. prozessspezifische Bauvorgaben
 a) wasserhaltige Prozesse im Allgemeinen
 
@@ -398,15 +400,6 @@ c) Aawasser
 eindringen kann.
 2 Die Überflutungshöhen können bei der Gemeindeverwaltung eingesehen werden.
 
-§ 26
-
-d) Wildbäche
-
-Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungsund Geschiebeablagerungshöhe bei seltenen Ereignissen der Wildbäche
-kein Wasser ins Gebäude eindringen kann. Die Lichtschächte sind über
-diese Höhe hochzuziehen.
-1
-
 8
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
@@ -414,8 +407,15 @@ gemeindeweise in Kraft (vgl. NG 611.111).
 
 Planungs- und Bauverordnung, PBV
 
+§ 26
+
 611.11
 
+d) Wildbäche
+
+1 Bauten und Anlagen sind so zu erstellen, dass bis zur Überflutungsund Geschiebeablagerungshöhe bei seltenen Ereignissen der Wildbäche
+kein Wasser ins Gebäude eindringen kann. Die Lichtschächte sind über
+diese Höhe hochzuziehen.
 2 Gefährdete Gebäudeseiten sind baulich dicht auszugestalten. Sofern
 Öffnungen auf diesen Gebäudeseiten unabdingbar sind, sind sie mit dichten, druck- und schlagfesten Türen, Toren und Fenstern auszustatten.
 3 Tiefgarageneinfahrten, Hauseingänge und dergleichen sind talseitig oder auf den angrenzenden Gebäudeseiten anzuordnen und gegen einströmendes Wasser mittels Rampen und dergleichen zu sichern.
@@ -446,12 +446,8 @@ Seite anzuordnen.
 3 Die Umgebung ist so zu gestalten, dass sich Personen im Freien
 hauptsächlich auf der nicht gefährdeten Seite aufhalten. Nicht zulässig
 sind insbesondere Spiel- und Sitzplätze auf den gefährdeten Gebäudeseiten.
-4 Bei der Umgebung ist auf eine gefahrmindernde Gestaltung wie insbesondere Geländeterrassen, steile Geländeabsätze oder stabile Mauern
-zu achten.
-5 Die statischen Kräfte, die erforderlich sind, um eine maximal zulässige
-dynamische Verformung zu bewirken (statische Ersatzlasten), sind im
 
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -461,26 +457,124 @@ gemeindeweise in Kraft (vgl. NG 611.111).
 
 Planungs- und Bauverordnung, PBV
 
+4 Bei der Umgebung ist auf eine gefahrmindernde Gestaltung wie insbesondere Geländeterrassen, steile Geländeabsätze oder stabile Mauern
+zu achten.
+5 Die statischen Kräfte, die erforderlich sind, um eine maximal zulässige
+dynamische Verformung zu bewirken (statische Ersatzlasten), sind im
 Nachweis Naturgefahren zu ermitteln und deren Berücksichtigung bei der
 Dimensionierung der Bauten und Anlagen darzustellen.
+
 § 29
+
 g) Lawinen
+
 1 Bauten und Anlagen sind so zu erstellen, dass sie durch Lawinen bei
 seltenen Ereignissen keinen Schaden nehmen.
 2 Türen, Tore und Fenster sind so zu errichten, dass sie dem Druck
 standhalten oder mit vor Ort gelagerten Materialien über längere Zeit gesichert werden können.
 3 Die statischen Ersatzlasten sind im Nachweis Naturgefahren zu ermitteln und deren Berücksichtigung bei der Dimensionierung der Bauten und
 Anlagen darzustellen.
+
+§ 29a
+
+h) Dolinen23
+
+1 Bei Bauten und Anlagen in karstgefährdeten Gebieten ist die Stabilität
+des Baugrundes vorgängig mittels Untersuchungen zu ermitteln.
+2 Die Eignung des Baugrundes und die gebäudesichernden Massnahmen sind im Nachweis Naturgefahren darzustellen.
+
 § 30
+
 Gefahrenzone 3
+
 1 In der Gefahrenzone 3 liegt der Schutz von Bauten und Anlagen in der
 Eigenverantwortung der Eigentümerinnen und Eigentümer.
 2 Im Nachweis Naturgefahren ist nur der Nachweis bezüglich Gefährdung der Umwelt und Dritter zu erbringen.
 3 Bei Sonderrisiken, insbesondere bei Tanklagern, wichtigen Versorgungseinrichtungen oder grossen Warenlagern, gelten die Bestimmungen der Gefahrenzone 2.
 
-IV.
+F.
+§ 30a
+10
 
-BAUVORSCHRIFTEN
+Abflusskorridorzonen23
+Grundsatz
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+
+Planungs- und Bauverordnung, PBV
+
+611.11
+
+1 In Abflusskorridorzonen sind alle Teilprozesse der gravitativen Naturgefahren zu berücksichtigen; insbesondere sind bei Hochwasser der
+Wasser-, Geschiebe- und Holztransport sowie deren Folgeprozesse wie
+Ablagerungen und Erosionen einzubeziehen.
+2 Abflusskorridorzonen überlagern Nichtbauzonen; Gebiete in Bauzonen können überlagert werden, wenn sie:
+1. bereits vor Inkrafttreten dieser Bestimmung als Bauzonen ausgeschieden waren; und
+2. besonders gefährdet sind.
+3 Bei der Ausscheidung der Abflusskorridorzonen ist der Kataster der
+Gefahrengebiete und Abflusskorridore gemäss Art. 12a Wasserrechtsgesetz (WRG)25 zu berücksichtigen.
+
+§ 30b
+
+Abflussverändernde Bauten und Anlagen
+
+1 Abflussverändernde Bauten und Anlagen sind soweit möglich ausserhalb der Abflusskorridorzonen zu errichten.
+
+Als abflussverändernde Bauten und Anlagen gelten insbesondere:
+Hochbauten aller Art;
+Anlagen wie Strassen, Terrainveränderungen, Materiallager und
+Parkplätze;
+3. Bepflanzungen wie Hochkulturen und quer zur Fliessrichtung angeordnete Gehölzreihen.
+2
+
+1.
+2.
+
+3 Das Ableiten von Naturgefahrenprozessen aus den Abflusskorridorzonen ist nicht zulässig.
+
+§ 30c
+
+Nachweis Naturgefahren, Bewilligung
+
+1 Mit dem Baugesuch beziehungsweise mit dem Gesuch um Erlass eines Sondernutzungsplanes ist der Nachweis Naturgefahren zu erbringen.
+2 Der Nachweis Naturgefahren hat aufzuzeigen, dass die Bestimmungen der Abflusskorridorzone eingehalten werden.
+3 Baubewilligungspflichtige Bauten und Anlagen innerhalb der Abflusskorridorzonen benötigen zusätzlich eine Stellungnahme der Fachkommission Naturgefahren.
+
+§ 30d
+
+Typen von Abflusskorridorzonen
+1. Grundsatz
+
+Stand: 1. Oktober 2018
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+11
+
+611.11
+
+Planungs- und Bauverordnung, PBV
+
+Die Abflusskorridorzonen werden in die eigentümerverbindlichen Typen
+A und B eingeteilt.
+§ 30e
+
+2. Abflusskorridorzone A
+
+1 Die Abflusskorridorzone A bezweckt das Sicherstellen des Abflusses
+gravitativer Naturgefahrenprozesse in systemrelevante Korridorbereiche.
+2 In der Abflusskorridorzone A sind keine neuen abflussverändernden
+oder das System beeinträchtigenden, baubewilligungspflichtigen Bauten
+und Anlagen zulässig.
+
+§ 30f
+
+3. Abflusskorridorzone B
+
+1 Die Abflusskorridorzone B bezweckt die raumplanerische Sicherung
+der Abflusskorridore für gravitative Naturgefahrenprozesse.
+2 Abflussverändernde, baubewilligungspflichtige Bauten und Anlagen
+sind nur zulässig, wenn sie standortgebunden sind sowie die Umweltund Nachbargefährdung nicht erheblich erhöhen.
 
 § 31
 Zufahrt
@@ -494,15 +588,8 @@ der Zufahrt zum Baugrundstück anordnen.
 5
 4 Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung .
 § 32
-10
 
 Dachvorsprünge, Abgrabungen, Einfahrten
-Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
-gemeindeweise in Kraft (vgl. NG 611.111).
-
-Planungs- und Bauverordnung, PBV
-
-611.11
 
 Bei der Ausgestaltung von Dachvorsprüngen, Abgrabungen und Einfahrten im Sinne von Art. 102 PBG3 sind die Skizzen im Anhang zu beachten.
 § 33
@@ -510,7 +597,16 @@ Giebelbauten
 Die Bebaubarkeit eines Grundstücks wird gemäss Art. 103 PBG3 durch
 die direkten Verbindungen des höchsten Punktes des Giebels mit den
 Punkten an den Gebäudeseiten begrenzt (Anhang).
+12
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+
+Planungs- und Bauverordnung, PBV
+
 § 34
+
+611.11
 
 Seeuferlinie Vierwaldstättersee
 
@@ -540,30 +636,30 @@ b) zusätzlich für Besucherinnen und Besucher 0.15 Abstellplatz je
 Arbeitsplatz, mindestens aber 1 Abstellplatz und höchstens
 30 Abstellplätze je Betrieb;
 c) für die betriebseigenen Fahrzeuge sind zusätzliche Abstellplätze zu erstellen;
+d) für Büro- und Verwaltungsabteilungen eines Industrie- oder Gewerbebetriebes ist die Zahl der Abstellplätze gemäss Ziff. 4 zu
+ermitteln;
+4. Dienstleistungsbetriebe (einschliesslich Büros):
+a) 1 Abstellplatz für je 5 Mitarbeiterinnen oder Mitarbeiter, mindestens aber 1 Abstellplatz je Betrieb;
+b) zusätzlich für Besucherinnen und Besucher 20 Prozent der Anzahl Abstellplätze gemäss lit. a, mindestens aber 1 Abstellplatz
+je Betrieb;
+5. Spitäler/Pflegeheime, Altersheime/Alterssiedlungen:
 2
 
 1.
 
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
-11
+13
 
 611.11
 
 Planungs- und Bauverordnung, PBV
 
-d)
+a)
 
-für Büro- und Verwaltungsabteilungen eines Industrie- oder Gewerbebetriebes ist die Zahl der Abstellplätze gemäss Ziff. 4 zu
-ermitteln;
-Dienstleistungsbetriebe (einschliesslich Büros):
-a) 1 Abstellplatz für je 5 Mitarbeiterinnen oder Mitarbeiter, mindestens aber 1 Abstellplatz je Betrieb;
-b) zusätzlich für Besucherinnen und Besucher 20 Prozent der Anzahl Abstellplätze gemäss lit. a, mindestens aber 1 Abstellplatz
-je Betrieb;
-Spitäler/Pflegeheime, Altersheime/Alterssiedlungen:
-a) für Spitäler und Pflegeheime: 1 Abstellplatz für je 4 Mitarbeiterinnen oder Mitarbeiter sowie zusätzlich für Besucherinnen und
+für Spitäler und Pflegeheime: 1 Abstellplatz für je 4 Mitarbeiterinnen oder Mitarbeiter sowie zusätzlich für Besucherinnen und
 Besucher 1 Abstellplatz je 4 Betten;
 b) für Altersheime und Alterssiedlungen: 1 Abstellplatz für je 8 Mitarbeiterinnen oder Mitarbeiter sowie zusätzlich 1 Abstellplatz je
 4 Wohneinheiten;
@@ -579,10 +675,6 @@ Sportanlagen, Bahnstationen, Kirchen usw. gilt die VSS-Norm6 als
 Richtlinie; der Gemeinderat kann die Anzahl unter Berücksichtigung
 der örtlichen Verhältnisse reduzieren.
 
-4.
-
-5.
-
 6.
 
 7.
@@ -594,20 +686,13 @@ der örtlichen Verhältnisse reduzieren.
 
 Abstellplätze sind auf dem Baugrundstück zu erstellen.
 
-2 Erweist sich diese Erstellungspflicht als unverhältnismässig, können
+Erweist sich diese Erstellungspflicht als unverhältnismässig, können
 Abstellplätze in begründeten Fällen in angemessener Entfernung ausserhalb des Baugrundstückes erstellt werden.
+2
+
 3 Abstellplätze für Bewohnerinnen und Bewohner sind in der Regel unterirdisch, für Besucherinnen und Besucher in der Regel oberirdisch anzulegen.
 
-12
-
-Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
-gemeindeweise in Kraft (vgl. NG 611.111).
-
-Planungs- und Bauverordnung, PBV
-
 § 37
-
-611.11
 
 Schutz der Gesundheit
 1. Belichtung, Belüftung
@@ -616,6 +701,16 @@ Schutz der Gesundheit
 Bodenfläche zu betragen.
 2 Für Geschäfts-, Industrie- und Gewerbebetriebe und dergleichen sowie für Küchen, Badezimmer, Toiletten und Abstellräume kann eine
 künstliche Belichtung gestattet werden, sofern diese nachweisbar ausreichend ist.
+
+14
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+
+Planungs- und Bauverordnung, PBV
+
+611.11
+
 3 Geschlossene Autoeinstellhallen, Treppenhäuser und Containerräume müssen ausreichend belüftbar sein.
 
 § 38
@@ -647,35 +742,42 @@ V.
 BAUBEWILLIGUNG UND BAUKONTROLLE
 Bewilligungspflicht
 
-Stand: 1. Juli 2018
+Bewilligungspflichtig sind insbesondere:
+1. die Errichtung neuer und der Abbruch bestehender Bauten und Anlagen;
+2. die Änderung bestehender Bauten und Anlagen, einschliesslich bauliche Veränderungen in deren Innern, sofern damit statisch bedeutende Änderungen verbunden oder Auswirkungen auf die Umgebung zu erwarten sind;
+3. die nutzungsmässige Zweckänderung bestehender Bauten und Anlagen;
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
-13
+15
 
 611.11
 
 Planungs- und Bauverordnung, PBV
 
-Bewilligungspflichtig sind insbesondere:
-1. die Errichtung neuer und der Abbruch bestehender Bauten und Anlagen;
-2. die Änderung bestehender Bauten und Anlagen, einschliesslich bauliche Veränderungen in deren Innern, sofern damit statisch bedeutende Änderungen verbunden oder Auswirkungen auf die Umgebung zu erwarten sind;
-3. die nutzungsmässige Zweckänderung bestehender Bauten und Anlagen;
-4. die wesentliche Veränderung von Fassaden und Dachflächen in Gestaltung oder Farbe;
-5. der Bau von Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung;
+4.
+
+die wesentliche Veränderung von Fassaden und Dachflächen in Gestaltung oder Farbe;
+5.23 der Bau von Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung, im landschaftlich empfindlichen
+Siedlungsgebiet und in Ortsbildschutzzonen;
 6. die Erstellung von Verkehrsanlagen einschliesslich Abstell- und Verkehrsflächen für Fahrzeuge, sofern sich das Verfahren nicht nach
 der Strassengesetzgebung5 richtet;
 7. die Anlage und Veränderung von Werk-, Lager- und Ablagerungsplätzen;
 8. die Anlage und Veränderung von Campingplätzen;
 9. die Erstellung von Schwimmbassins und -teichen, Aussenantennen,
-Wintergärten, Hundezwinger und dergleichen.
+Wintergärten, Hundezwinger und dergleichen;
+10.23 abflussverändernde Bepflanzungen in den Abflusskorridorzonen A
+wie quer zur Fliessrichtung angeordnete Gehölzreihen;
+11.23 erhebliche vorübergehende und fortdauernde Eingriffe in die Ufer
+oder Sohle eines Gewässers.
 § 41
 1
 
 1.
 2.
 
-14
+16
 
 Bewilligungsfreiheit
 
@@ -690,10 +792,11 @@ d) mindestens einseitig offene Fahrradunterstände bis 6 m2
 Grundfläche und 2.5 m Höhe;
 e) Abgrabungen und Aufschüttungen von weniger als 1.0 m Tiefe
 beziehungsweise Höhe;
-f)
-Einfriedungen und Böschungen, sofern sie gemessen ab dem
-massgebenden Terrain die Höhe beziehungsweise Tiefe von
-1.0 m nicht übersteigen;
+f)23 künstliche Einfriedungen und Böschungen, sofern sie gemessen ab dem massgebenden Terrain die Höhe beziehungsweise
+Tiefe von 1.0 m nicht übersteigen;
+g) mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und Pergolen mit einer Grundfläche von weniger als
+12 m2;
+h) Werkzeughäuschen, Kleinställe oder Hütten für die hobbymässige Gartenbewirtschaftung beziehungsweise Kleintierhaltung
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -702,14 +805,10 @@ Planungs- und Bauverordnung, PBV
 
 611.11
 
-g)
-
-mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und Pergolen mit einer Grundfläche von weniger als
-12 m2;
-h) Werkzeughäuschen, Kleinställe oder Hütten für die hobbymässige Gartenbewirtschaftung beziehungsweise Kleintierhaltung
 mit einer Grundfläche unter 6 m2 und einer Gesamthöhe unter
 2.5 m.
-2 Die in einer Gefahrenzone gelegenen Abgrabungen und Aufschüttungen sowie abflussverändernde Bauten und Anlagen bedürfen unabhängig ihrer Ausmasse einer Baubewilligung.
+2 Die in einer Gefahren- oder Abflusskorridorzone gelegenen abflussverändernden Abgrabungen und Aufschüttungen sowie abflussverändernde Bauten und Anlagen bedürfen unabhängig ihrer Ausmasse einer
+Baubewilligung.23
 3 Bauten und Anlagen gemäss Abs. 1 Ziff. 2 lit. e-h, die ausserhalb einer
 Bauzone oder in einer Schutzzone gelegen sind, bedürfen unabhängig
 ihrer Ausmasse einer Baubewilligung.
@@ -742,18 +841,19 @@ d) die in der jeweiligen Zone zulässige maximale Gebäudehöhe;
 e) sämtliche Abstände und Baulinien;
 f)
 die Abstellflächen für Fahrzeuge;
+g) die Spielplätze und anderen Freizeitanlagen;
+3. der Nachweis einer hinreichenden rechtlichen Sicherung der Zufahrt, sofern das Baugrundstück nicht an einer öffentlichen Strasse
+liegt;
 
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
-15
+17
 
 611.11
+4.
 
-g) die Spielplätze und anderen Freizeitanlagen;
-der Nachweis einer hinreichenden rechtlichen Sicherung der Zufahrt, sofern das Baugrundstück nicht an einer öffentlichen Strasse
-liegt;
 die Grundrisse aller Geschosse im Massstab von 1:100 oder 1:50
 mit vollständigen, vermassten Angaben über:
 a) Gesamthöhe;
@@ -769,10 +869,6 @@ der Nachweis der Einhaltung der Nutzungsziffern;
 die Pläne der vorhandenen und geplanten Leitungen und Anschlüsse betreffend Ver- und Entsorgung, einschliesslich Vermessung, Höhenkoten und Gefällsangaben;
 ausgefüllte Formulare für Sonderbewilligungen (Feuerpolizei, Umwelt-, und Gewässerschutz, Zivilschutz und dergleichen) mit den erforderlichen Plänen; und
 in Gefahrenzonen der Nachweis Naturgefahren.
-
-3.
-
-4.
 
 5.
 6.
@@ -803,16 +899,7 @@ rot
 gelb
 2
 
-16
-
 Die Pläne sind mit einer Plannummer zu versehen.
-
-Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
-gemeindeweise in Kraft (vgl. NG 611.111).
-
-Planungs- und Bauverordnung, PBV
-
-611.11
 
 § 45
 
@@ -823,6 +910,15 @@ Baute oder Anlage ersichtlich ist.
 2 Der Gemeinderat kann bei hohen Bauten Erleichterungen gestatten,
 wobei die tatsächliche Höhe in mindestens einem Punkt während einer
 festgesetzten Frist markiert werden muss.
+18
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+
+Planungs- und Bauverordnung, PBV
+
+611.11
+
 § 46
 2. Bauten und Anlagen in Sondernutzungsplangebieten
 1 Bauten und Anlagen in einem Sondernutzungsplangebiet sind im Baubewilligungsverfahren nicht auszustecken, sofern:
@@ -846,19 +942,7 @@ Mitteilung
 1 Der Gemeinderat teilt die den Parteien eröffnete Baubewilligung zusätzlich mit:
 1. der Nachführungsgeometerin oder dem Nachführungsgeometer;
 und
-Stand: 1. Juli 2018
-
-Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
-gemeindeweise in Kraft (vgl. NG 611.111).
-17
-
-611.11
-2.
-
-Planungs- und Bauverordnung, PBV
-
-den am Baubewilligungsverfahren beteiligten Instanzen.
-
+2. den am Baubewilligungsverfahren beteiligten Instanzen.
 2 Der Gesuchstellerin oder dem Gesuchsteller ist mit der Baubewilligung
 ein Satz der Pläne auszuhändigen, die mit dem Genehmigungsvermerk
 versehen sind.
@@ -866,6 +950,16 @@ versehen sind.
 § 49
 
 Bauplatzinstallationen
+
+Stand: 1. Oktober 2018
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+19
+
+611.11
+
+Planungs- und Bauverordnung, PBV
 
 1 Mit der Erteilung der Baubewilligung gelten auch die für die Erstellung
 und Änderung von Bauten und Anlagen erforderlichen Bauplatzinstallationen wie insbesondere Baubaracken, Krane, Bauwasser, Baustrom oder
@@ -898,17 +992,8 @@ c) an den einschlägigen Bau- und Nutzungsbestimmungen.
 
 § 52
 
-18
-
 Baukontrolle
 1. allgemeine Kontrolltätigkeit
-
-Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
-gemeindeweise in Kraft (vgl. NG 611.111).
-
-Planungs- und Bauverordnung, PBV
-
-611.11
 
 1 Der Gemeinderat hat regelmässig die Bauausführung auf ihre Übereinstimmung mit der Baubewilligung und den bewilligten Plänen zu kontrollieren.
 2
@@ -917,12 +1002,20 @@ Planungs- und Bauverordnung, PBV
 2.
 3.
 
+20
+
 Er ist dabei insbesondere zuständig für:
 die Kontrolle des Baugespanns und des Schnurgerüsts;
 die Rohbauabnahme; und
 die Abnahme der Bauten und Anlagen vor dem Bezug beziehungsweise vor der Inbetriebnahme.
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+
+Planungs- und Bauverordnung, PBV
 
 § 53
+
+611.11
 
 2. Ausübung durch Private
 
@@ -958,25 +1051,25 @@ LANDUMLEGUNG UND GRENZREGULIERUNG
 § 56
 Vorprüfung
 1 Vor der Einleitung eines Landumlegungsverfahrens ist bei der Direktion ein Vorprüfungsverfahren durchzuführen.
-Stand: 1. Juli 2018
-
-Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
-gemeindeweise in Kraft (vgl. NG 611.111).
-19
-
-611.11
-
-Planungs- und Bauverordnung, PBV
-
 2 Das Vorprüfungsgesuch umschreibt den Zweck der Landumlegung in
 einem Bericht und bezeichnet das Gebiet in einem Plan.
-
 § 57
 Fälligkeit von Ausgleichszahlungen
 1 Ausgleichszahlungen werden im Zeitpunkt des Inkrafttretens der
 neuen Rechtsverhältnisse gemäss Art. 84 Abs. 2 PBG3 fällig und sind ab
 diesem Zeitpunkt zu fünf Prozent zu verzinsen; abweichende Regelungen im Einvernehmen der Betroffenen bleiben vorbehalten.
+Stand: 1. Oktober 2018
+
+Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
+gemeindeweise in Kraft (vgl. NG 611.111).
+21
+
+611.11
+
+Planungs- und Bauverordnung, PBV
+
 2 Ergeben sich bei der Vermessung Korrekturen im Landumlegungsplan, entscheidet der Gemeinderat über Nach- und Rückforderungen.
+
 § 58
 
 Kosten
@@ -1011,21 +1104,37 @@ Erhebung
 1 Fallen in einem Verfahren sowohl kommunale als auch kantonale amtliche Kosten an, verfügt die Gemeinde diese gesamthaft.
 2
 
-20
-
 Das Inkasso dieser amtlichen Kosten erfolgt durch die Gemeinde.
+
+VIII.
+
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 62a
+Übergangsbestimmung24
+3
+1 Die Umrechnung der Ausnützungsübertragung gemäss Art. 176 PBG
+wirkt sich beim begünstigten und beim belasteten Grundstück ausschliesslich auf den prozentualen Höchstanteil an Hauptbauten gemäss
+Art. 104a Abs. 2 PBG3 aus.
+
+22
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 
 Planungs- und Bauverordnung, PBV
 
-VIII.
-§ 63
-
 611.11
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+2 Die auf das begünstigte Grundstück übertragenen anrechenbaren
+Bruttogeschossflächen sind in übertragene anrechenbare Gebäudeflächen zugunsten von Gebäuden und Teilen von Gebäuden, die mehr als
+4.5 m über das massgebende Terrain hinausragen dürfen, umzurechnen.
+3 Diese übertragenen anrechenbaren Gebäudeflächen ergeben sich
+mittels Division der übertragenen anrechenbaren Bruttogeschossflächen
+durch die im Zeitpunkt der Übertragung zulässige Anzahl Vollgeschosse.
+
+§ 63
+
 Änderung bisherigen Rechts
 1. Regierungsratsverordnung
 
@@ -1061,22 +1170,22 @@ und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)15 w
 
 Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV)16 wird wie
 folgt geändert: …
-§ 69
 
-7. Kantonale Landwirtschaftsverordnung
-
-Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV) 17 wird wie folgt geändert: …
-
-Stand: 1. Juli 2018
+Stand: 1. Oktober 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
-21
+23
 
 611.11
-§ 70
+§ 69
 
 Planungs- und Bauverordnung, PBV
+
+7. Kantonale Landwirtschaftsverordnung
+
+Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)17 wird wie folgt geändert: …
+§ 70
 
 8. Kantonale Waldverordnung
 
@@ -1141,9 +1250,16 @@ seit 1. April 2018
 22
 Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 640; in Kraft
 seit 1. Juli 2018
+23
+Fassung gemäss Regierungsratsbeschluss vom 18. September 2018, A 2018, 1611; in
+Kraft seit 1. Oktober 2018
+24
+Fassung gemäss Regierungsratsbeschluss vom 18. September 2018, A 2018, 1611; gemeindeweises Inkrafttreten gemäss NG 611.111
+25
+NG 631.1
 2
 
-22
+24
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
