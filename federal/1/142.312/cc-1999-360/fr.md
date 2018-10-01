@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2018-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20180213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20180213-fr-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20181002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20181002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au financement
 142.312
 
 (Ordonnance 2 sur l’asile, OA 2)
-du 11 août 1999 (Etat le 13 février 2018)
+du 11 août 1999 (Etat le 2 octobre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi)
@@ -556,8 +556,8 @@ Berne
 Fribourg
 Genève
 Glaris
-Grisons
 39
+
 40
 41
 42
@@ -575,7 +575,6 @@ en pour-cent
 92,8
 102,3
 93,5
-100,9
 
 Canton
 
@@ -588,7 +587,6 @@ Soleure
 Tessin
 Thurgovie
 Uri
-Valais
 
 en pour-cent
 
@@ -601,10 +599,10 @@ en pour-cent
 89,4
 94,4
 89,4
-80,0
 
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5359).
+(RO 2013 5359). L’erratum du 2 oct. 2018 ne concerne que le texte italien
+(RO 2018 3311).
 Voir aussi les disp. trans. de la mod. du 7 déc. 2012 à la fin du texte.
 Voir aussi les disp. trans. des mod. des 24 oct. 2007, 12 déc. 2008 et 7 déc. 2012 à la fin
 du texte.
@@ -619,22 +617,26 @@ Canton
 
 en pour-cent
 
+Grisons
 Jura
 Lucerne
 Neuchâtel
 
+100,9
 80,0
 100,8
 80,0
 
 Canton
 
+Valais
 Vaud
 Zoug
 Zurich
 
 en pour-cent
 
+80,0
 95,8
 120,0
 113,9
