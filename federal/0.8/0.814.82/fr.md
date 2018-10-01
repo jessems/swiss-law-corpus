@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2018-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20180405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20180405-fr-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20181002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20181002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 2017
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 5 avril 2018)
+(Etat le 2 octobre 2018)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -2377,7 +2377,7 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 5 avril 20186
+Champ d’application le 2 octobre 20186
 Etats parties
 
 Ratification
@@ -2397,6 +2397,7 @@ Bulgarie
 Burkina Faso
 Bénin
 Canada*
+Chili
 Chine
 Hong Kong
 Macao
@@ -2419,9 +2420,8 @@ Guinée
 Guyana
 Honduras
 Hongrie
+Inde*
 Indonésie
-Iran*
-Jamaïque*
 
 2 mai
 15 septembre
@@ -2437,6 +2437,7 @@ Jamaïque*
 10 avril
 7 novembre
 7 avril
+27 août
 31 août
 31 août
 31 août
@@ -2459,9 +2460,8 @@ Jamaïque*
 24 septembre
 22 mars
 18 mai
+18 juin
 22 septembre
-16 juin
-19 juillet
 
 6
 
@@ -2483,6 +2483,7 @@ Entrée en vigueur
 2017
 2016
 2017
+2018
 2016
 2016
 2016
@@ -2505,8 +2506,7 @@ Entrée en vigueur
 2014
 2017
 2017
-2017
-2017
+2018
 2017
 
 16 août
@@ -2523,6 +2523,7 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+25 novembre
 16 août
 16 août
 16 août
@@ -2545,9 +2546,8 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+16 septembre
 21 décembre
-14 septembre
-17 octobre
 
 2017
 2017
@@ -2563,6 +2563,7 @@ Entrée en vigueur
 2017
 2017
 2017
+2018
 2017
 2017
 2017
@@ -2585,11 +2586,10 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2017
+2018
 2017
 
-RO 2017 3917 5133, 2018 1353.
+RO 2017 3917 5133, 2018 1353 3439.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2602,6 +2602,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Iran*
+Islande
+Jamaïque*
 Japon
 Jordanie
 Kiribati
@@ -2629,7 +2632,9 @@ Nigéria
 Norvège*
 Palaos
 Panama
+Paraguay
 Pays-Bas* b
+Portugal
 République dominicaine
 Pérou*
 Roumanie
@@ -2638,16 +2643,14 @@ Rwanda
 République tchèque*
 Saint-Kitts-et-Nevis
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Seychelles*
 Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Sri Lanka
-Suisse
-Suède
 
+16 juin
+3 mai
+19 juillet
 2 février
 12 novembre
 28 juillet
@@ -2675,7 +2678,9 @@ Suède
 12 mai
 21 juin
 29 septembre
+26 juin
 18 mai
+28 août
 20 mars
 21 janvier
 18 mai
@@ -2684,18 +2689,16 @@ Suède
 19 juin
 24 mai
 24 septembre
+30 août
 3 mars
 13 janvier
 1er novembre
-22 septembre
-31 mai
-23 juin
-19 juin
-25 mai
-18 mai
 
 Entrée en vigueur
 
+2017
+2018 A
+2017
 2016
 2015
 2017 A
@@ -2723,7 +2726,9 @@ Entrée en vigueur
 2017
 2017
 2015
+2018
 2017
+2018 A
 2018
 2016
 2017
@@ -2732,16 +2737,14 @@ Entrée en vigueur
 2017
 2017 A
 2015
+2018 A
 2016
 2015
 2016
-2017
-2017
-2017
-2017
-2016
-2017
 
+14 septembre
+1er août
+17 octobre
 16 août
 16 août
 26 octobre
@@ -2769,7 +2772,9 @@ Entrée en vigueur
 16 août
 19 septembre
 16 août
+24 septembre
 16 août
+26 novembre
 18 juin
 16 août
 16 août
@@ -2778,17 +2783,15 @@ Entrée en vigueur
 17 septembre
 22 août
 16 août
+28 novembre
 16 août
-16 août
-16 août
-21 décembre
-29 août
-21 septembre
-17 septembre
 16 août
 16 août
 
 2017
+2018
+2017
+2017
 2017
 2017
 2017
@@ -2815,7 +2818,9 @@ Entrée en vigueur
 2017
 2017
 2017
+2018
 2017
+2018
 2018
 2017
 2017
@@ -2824,12 +2829,7 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2844,6 +2844,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Singapour
+Slovaquie
+Slovénie
+Sri Lanka
+Suisse
+Suède
+Suriname*
 Swaziland
 Syrie
 Tchad
@@ -2854,6 +2861,13 @@ Uruguay
 Vietnam
 Zambie
 
+22 septembre
+31 mai
+23 juin
+19 juin
+25 mai
+18 mai
+2 août
 21 septembre
 26 juillet
 24 septembre
@@ -2866,6 +2880,13 @@ Zambie
 
 Entrée en vigueur
 
+2017
+2017
+2017
+2017
+2016
+2017
+2018 A
 2016 A
 2017
 2015
@@ -2876,6 +2897,13 @@ Entrée en vigueur
 2017
 2016
 
+21 décembre
+29 août
+21 septembre
+17 septembre
+16 août
+16 août
+31 octobre
 16 août
 24 octobre
 16 août
@@ -2892,6 +2920,13 @@ Entrée en vigueur
 2017
 2017
 2017
+2018
+2017
+2017
+2017
+2017
+2017
+2017
 2017
 2017
 2017
@@ -2899,7 +2934,7 @@ Entrée en vigueur
 * Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne
 a La Convention ne s’applique pas au Groenland et aux Îles Féroé.
 b Pour le Royaume en Europe.
 
