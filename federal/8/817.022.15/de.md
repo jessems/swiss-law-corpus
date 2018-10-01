@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20180501-de-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20181002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20181002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.15
 
 (Kontaminantenverordnung, VHK)
-vom 16. Dezember 2016 (Stand am 1. Mai 2018)
+vom 16. Dezember 2016 (Stand am 2. Oktober 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 4 Buchstabe e und 95 Absatz 3 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dezember 20161 (LGV),
@@ -472,7 +472,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -500,7 +500,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -605,7 +605,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -709,7 +709,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -797,7 +797,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -819,6 +819,9 @@ bestimmtes Getreide, Getreidemehl, als Enderzeugnis für den unmittelbaren mensc
 Verzehr vermarktete Kleie und Keime
 Frühstückscerealien und Snacks auf Maisbasis
 
+750
+
+750
 750
 
 ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
@@ -868,8 +871,6 @@ Mutterkorn
 12
 
 1250
-750
-750
 
 800
 ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen
@@ -899,7 +900,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -992,7 +993,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -1081,7 +1082,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -1946,7 +1947,7 @@ Stoff
 Lebensmittel
 
 Höchstgehalt
-(μg/kg)
+(µg/kg)
 
 Bemerkungen
 
@@ -1961,10 +1962,10 @@ Sojasauce
 20
 
 Der Höchstgehalt bezieht sich auf das flüssige Erzeugnis mit 40 % Trockenmasse; dies
-entspricht einem Höchstgehalt von 50 μg/kg Trockenmasse. Der Gehalt muss proportional
+entspricht einem Höchstgehalt von 50 µg/kg Trockenmasse. Der Gehalt muss proportional
 zum Trockenmassengehalt des Erzeugnisses angepasst werden.
 Der Höchstgehalt bezieht sich auf das flüssige Erzeugnis mit 40 % Trockenmasse; dies
-entspricht einem Höchstgehalt von 50 μg/kg Trockenmasse. Der Gehalt muss proportional
+entspricht einem Höchstgehalt von 50 µg/kg Trockenmasse. Der Gehalt muss proportional
 zum Trockenmassengehalt des Erzeugnisses angepasst werden.
 
 "
@@ -3286,7 +3287,8 @@ Der Wert für konzentrierte Erzeugnisse und Trockenerzeugnisse wird auf der Grun
 Die Höchstkonzentrationen gelten für die jeweilige Radionuklidgruppe. Innerhalb der Nuklidgruppe gelten sie für die Summe der gemessenen Aktivitäten.
 Milcherzeugnisse sind Milch und Rahm sowie Milch und Rahm, eingedickt oder mit Zusatz von Zucker oder anderen Süssmitteln; ausgenommen Erzeugnisse,
 die Sojalecithin oder Emulgatoren einer grösseren Menge als 3 Gewichtshundertteile (GHT), bezogen auf die Trockenmasse, enthalten.
-Flüssige Lebensmittel sind Getränke, alkoholhaltige Getränke und Essig, auch mit Zusatz von Zucker oder anderen Süssmitteln.
+Flüssige Lebensmittel sind Getränke, alkoholhaltige Getränke und Essig, auch mit Zusatz von Zucker oder anderen Süssmitteln. Ausgenommen davon ist
+Trinkwasser.
 «Lebensmittel von geringerer Bedeutung» bezeichnet Lebensmittel von geringerer diätetischer Bedeutung, auf die nur ein geringfügiger Anteil des Lebensmittelverbrauchs der Bevölkerung entfällt. Dazu gehören Lebensmittel nach Teil B, Tabelle 1.
 
 Teil B: Tabelle 1:
@@ -3301,12 +3303,11 @@ Gemüse, Obst, Hartschalenobst, Fruchtschalen und andere Pflanzenteile, mit Zuck
 Gewürznelken, Mutternelken und Nelkenstiele
 Hefen, lebend oder nicht lebend; andere Einzeller-Mikroorganismen, nicht lebend; zubereitete Backtriebmittel in Pulverform
 Hopfen oder Blütenzapfen, frisch oder getrocknet, auch gemahlen, sonst zerkleinert oder in Form von Pellets; Lupulin
-
 9
 
 41
 
-Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539).
+Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1539). Berichtigung vom 2. Okt. 2018 (AS 2018 3313).
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -3393,6 +3394,7 @@ alpha-Teilchen emittierende, insbesondere Pu-239 und Am-241
 7500
 125
 75
+1000
 
 übrige; alpha-Teilchen emittierende, insbesondere Pu-239 und Am-241
 alpha-Teilchen emittierende, insbesondere Pu-239 und Am-241
@@ -3403,6 +3405,7 @@ insbesondere Sr-90
 insbesondere Sr-90
 "
 "
+insbesondere Cs-134 und Cs-137
 
 Iodisotope
 flüssige Lebensmittel
@@ -3425,8 +3428,8 @@ Lebensmittel von geringer Bedeutung
 Milcherzeugnisse
 "
 Säuglingsanfangs- und Folgenahrung
-flüssige Lebensmittel
 Strontiumisotope
+flüssige Lebensmittel
 "
 Lebensmittel allgemein
 "
@@ -3435,6 +3438,10 @@ Lebensmittel von geringer Bedeutung
 Milcherzeugnisse
 "
 Säuglingsanfangs- und Folgenahrung
+Übrige Radionuklide mit flüssige Lebensmittel
+einer Halbwertszeit von
+mehr als 10 Tagen ausser
+C-14, Tritium und K-40
 
 43
 
@@ -3460,9 +3467,10 @@ Höchstgehalt
 
 Bemerkungen
 
-1000
-
-insbesondere Cs-134 und Cs-137
+Lebensmittel allgemein
+Lebensmittel von geringer Bedeutung
+Milcherzeugnisse
+Säuglingsanfangs- und Folgenahrung
 
 1250
 12 500
@@ -3474,17 +3482,9 @@ insbesondere Cs-134 und Cs-137
 "
 "
 
-Übrige Radionuklide mit flüssige Lebensmittel
-einer Halbwertszeit von
-mehr als 10 Tagen ausser
-C-14, Tritium und K-40
 "
-Lebensmittel allgemein
 "
-Lebensmittel von geringer Bedeutung
 "
-Milcherzeugnisse
 "
-Säuglingsanfangs- und Folgenahrung
 
 44
