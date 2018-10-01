@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20180501-it-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20181002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-156-20181002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui tenori massimi di contaminanti
 817.022.15
 
 (Ordinanza sui contaminanti, OCont)
-del 16 dicembre 2016 (Stato 1° maggio 2018)
+del 16 dicembre 2016 (Stato 2 ottobre 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera e, nonché 95 capoverso 3 dell’ordinanza del
@@ -665,9 +665,9 @@ G1 e G2)
 "
 arachidi e altri semi oleosi e relativi prodot- 4
 ti di trasformazione
+4
 "
 cereali e prodotti derivati dai cereali,
-4
 compresi prodotti trasformati a base di
 cereali
 "
@@ -2017,10 +2017,10 @@ salsa di soia
 20
 
 Il tenore massimo è indicato per il prodotto liquido contenente il 40 % di materia secca, corrispondente
-a un tenore massimo di 50 μg/kg nella materia secca. Il tenore deve essere proporzionalmente adeguato
+a un tenore massimo di 50 µg/kg nella materia secca. Il tenore deve essere proporzionalmente adeguato
 a seconda del contenuto di materia secca del prodotto.
 Il tenore massimo è indicato per il prodotto liquido contenente il 40 % di materia secca, corrispondente
-a un tenore massimo di 50 μg/kg nella materia secca. Il tenore deve essere proporzionalmente adeguato
+a un tenore massimo di 50 µg/kg nella materia secca. Il tenore deve essere proporzionalmente adeguato
 a seconda del contenuto di materia secca del prodotto.
 
 "
@@ -2558,7 +2558,7 @@ Sostanza
 Derrata alimentare
 
 Tenore massimo
-(μg/kg)
+(µg/kg)
 
 Osservazioni
 
@@ -2610,7 +2610,7 @@ Sostanza
 Derrata alimentare
 
 Tenore massimo
-(μg/kg)
+(µg/kg)
 
 Osservazioni
 
@@ -2710,7 +2710,7 @@ Sostanza
 Derrata alimentare
 
 Tenore massimo
-(μg/kg)
+(µg/kg)
 
 Osservazioni
 
@@ -2798,7 +2798,7 @@ Sostanza
 Derrata alimentare
 
 Tenore massimo
-(μg/kg)
+(µg/kg)
 
 Osservazioni
 
@@ -3348,11 +3348,11 @@ Il livello applicabile ai prodotti concentrati o essiccati è calcolato sulla ba
 Le concentrazioni massime valgono per il rispettivo gruppo di radionuclidi. Nel gruppo di nuclidi esse valgono per la somma delle attività misurate.
 Per latte e derivati del latte si intendono latte e crema di latte nonché latte e crema di latte concentrati o con aggiunta di zuccheri o altri dolcificanti, eccetto i
 prodotti con un tenore di lecitina di soia o emulsionanti superiore al 3 %, in peso sulla sostanza secca.
-Le derrate alimentari liquide sono bevande, bevande alcoliche e aceto, anche con aggiunta di zucchero o di altri dolcificanti.
+Le derrate alimentari liquide sono bevande, bevande alcoliche e aceto, anche con aggiunta di zucchero o di altri dolcificanti. È esclusa l’acqua potabile.
 Le «derrate alimentari secondarie» sono derrate alimentari di relativa importanza dietetica che rappresentano soltanto un contributo marginale nel consumo
 alimentare della popolazione. Ne fanno parte le derrate alimentari elencate nella parte B, tabella 1.
 
-Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539).
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1539). Correzione del 2 ott. 2018 (RU 2018 3313).
 
 O sui contaminanti
 
