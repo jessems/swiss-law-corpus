@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2)"
 short: "OAsi 2"
 lang: "it"
-version: "2018-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20180213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20180213-it-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20181002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20181002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alle questioni finanziarie
 142.312
 
 (Ordinanza 2 sull’asilo, OAsi 2)
-dell’11 agosto 1999 (Stato 13 febbraio 2018)
+dell’11 agosto 1999 (Stato 2 ottobre 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -504,12 +504,11 @@ la protezione provvisoria ha termine o è revocata con decisione passata in
 giudicato, ma al più tardi fino al momento in cui va rilasciato un permesso di
 dimora giusta l’articolo 74 capoverso 2 LAsi;
 
-f.38 è rilasciato un permesso di dimora o di domicilio in virtù del diritto in materia di stranieri o sono soddisfatte le condizioni di cui agli articoli 42 capoverso 1 o 43 LStr per la pretesa al rilascio di un permesso. Se sussiste la pretesa al rilascio di un permesso di dimora, la somma forfettaria non è versata
-per la durata della procedura di rilascio del permesso. In presenza di una
-decisione cantonale passata in giudicato di rifiuto a rilasciare un permesso di
-dimora o di domicilio, la Confederazione versa al Cantone su richiesta la
-somma forfettaria globale retroattivamente fino al massimo al venir meno
-del motivo di rifiuto.
+f.38 è rilasciato un permesso di dimora o di domicilio in virtù del diritto in materia di stranieri o sono soddisfatte le condizioni di cui agli articoli 42 capoverso 1 oppure 43 capoverso 1 o 3 LStr per la pretesa al rilascio di un permesso. Se sussiste la pretesa al rilascio di un permesso, la somma forfettaria
+non è versata per la durata della procedura di rilascio del permesso. In presenza di una decisione cantonale passata in giudicato di rifiuto a rilasciare un
+permesso di dimora o di domicilio, la Confederazione versa al Cantone su
+richiesta la somma forfettaria globale retroattivamente fino al massimo al
+venir meno del motivo di rifiuto.
 Art. 2139
 
 Portata dell’obbligo di rimborsare le spese
@@ -582,7 +581,7 @@ percentuale
 94,4
 
 Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5359).
+(RU 2013 5359). Correzione del 2 ott. 2018 (RU 2018 3311).
 Vedi anche le disp. trans. della mod. del 7 dic. 2012 alla fine del presente testo.
 Vedi anche le disp. fin. delle mod. del 24 ott. 2007, del 12 dic. 2008 e del 7 dic. 2012 alla
 fine del presente testo.
