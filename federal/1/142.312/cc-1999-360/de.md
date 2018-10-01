@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2018-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20180213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20180213-de-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20181002/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20181002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 13. Februar 2018)
+vom 11. August 1999 (Stand am 2. Oktober 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -530,8 +530,8 @@ Genf
 Glarus
 Graubünden
 Jura
-Luzern
 38
+
 39
 40
 41
@@ -551,7 +551,6 @@ in Prozent
 93,5
 100,9
 80,0
-100,8
 
 Kanton
 
@@ -566,7 +565,6 @@ Thurgau
 Uri
 Waadt
 Wallis
-Zug
 
 in Prozent
 
@@ -581,10 +579,10 @@ in Prozent
 89,4
 95,8
 80,0
-120,0
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5359).
+(AS 2013 5359). Die Berichtigung vom 2. Okt. 2018 betrifft nur den italienischen Text
+(AS 2018 3311).
 Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
 Siehe auch die UeB Änd. 24.10.2007, 12.12.2008 und 7.12.2012 am Ende dieses Textes.
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
@@ -602,12 +600,16 @@ Kanton
 
 in Prozent
 
+100,8
 80,0
 
+Zug
 Zürich
 
+120,0
 113,9
 
+Luzern
 Neuenburg
 
 Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das SEM die
