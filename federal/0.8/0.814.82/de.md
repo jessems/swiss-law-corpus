@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2018-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20180405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20180405-de-pdf-a.pdf"
+version: "2018-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20181002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20181002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2017
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 5. April 2018)
+(Stand am 2. Oktober 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -2294,7 +2294,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 5. April 20188
+Geltungsbereich am 2. Oktober 20188
 Vertragsstaaten
 
 Ratifikation
@@ -2313,14 +2313,15 @@ Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
+Chile
 China
 Hongkong
 Macau
 Costa Rica
+Dänemark a
 Deutschland*
 Dominikanische Republik
 Dschibuti
-Dänemark a
 Ecuador
 El Salvador
 Estland
@@ -2333,15 +2334,14 @@ Ghana
 Guinea
 Guyana
 Honduras
+Indien*
 Indonesien
 Iran*
+Island
 Jamaika*
 Japan
 Jordanien
 Kanada*
-Kiribati
-Kroatien
-Kuba*
 
 2. Mai
 2017 B
@@ -2361,6 +2361,8 @@ Kuba*
 2017
 10. April
 2017
+27. August
+2018
 31. August
 2016
 31. August
@@ -2369,12 +2371,12 @@ Kuba*
 2016
 19. Januar
 2017
+18. Mai
+2017
 15. September 2017
 20. März
 2018
 23. September 2014
-18. Mai
-2017
 29. Juli
 2016
 20. Juni
@@ -2396,9 +2398,13 @@ Kuba*
 24. September 2014
 22. März
 2017
+18. Juni
+2018
 22. September 2017
 16. Juni
 2017
+3. Mai
+2018 B
 19. Juli
 2017
 2. Februar
@@ -2406,11 +2412,6 @@ Kuba*
 12. November 2015
 7. April
 2017
-28. Juli
-2017 B
-25. September 2017
-30. Januar
-2018 B
 
 16. August
 2017
@@ -2432,6 +2433,9 @@ Kuba*
 2017
 16. August
 2017
+25. November 2018
+16. August
+2017
 16. August
 2017
 16. August
@@ -2443,8 +2447,6 @@ Kuba*
 14. Dezember 2017
 18. Juni
 2018
-16. August
-2017
 16. August
 2017
 16. August
@@ -2468,8 +2470,11 @@ Kuba*
 2017
 16. August
 2017
+16. September 2018
 21. Dezember 2017
 14. September 2017
+1. August
+2018
 17. Oktober
 2017
 16. August
@@ -2478,16 +2483,11 @@ Kuba*
 2017
 16. August
 2017
-26. Oktober
-2017
-24. Dezember 2017
-30. April
-2018
 
 8
 
-AS 2017 3917 5133, 2018 1353. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3917 5133, 2018 1353 3439. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2502,6 +2502,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kiribati
+Kroatien
+Kuba*
 Kuwait
 Laos
 Lesotho
@@ -2528,11 +2531,14 @@ Norwegen*
 Österreich*
 Palau
 Panama
+Paraguay
 Peru*
+Portugal
 Ruanda
 Rumänien
 Sambia
 Samoa
+São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
@@ -2541,13 +2547,12 @@ Sierra Leone
 Singapur
 Slowakei
 Slowenien
-Sri Lanka
-St. Kitts und Nevis
-Swasiland
-Syrien
-Thailand*
-Togo
 
+28. Juli
+2017 B
+25. September 2017
+30. Januar
+2018 B
 3. Dezember 2015
 21. September 2017 B
 12. November 2014 B
@@ -2590,8 +2595,12 @@ Togo
 21. Juni
 2017
 29. September 2015
+26. Juni
+2018
 21. Januar
 2016
+28. August
+2018 B
 29. Juni
 2017 B
 18. Mai
@@ -2599,6 +2608,8 @@ Togo
 11. März
 2016
 24. September 2015
+30. August
+2018 B
 18. Mai
 2017
 25. Mai
@@ -2613,18 +2624,12 @@ Togo
 2017
 23. Juni
 2017
-19. Juni
-2017
-24. Mai
-2017 B
-21. September 2016 B
-26. Juli
-2017
-22. Juni
-2017 B
-3. Februar
-2017
 
+26. Oktober
+2017
+24. Dezember 2017
+30. April
+2018
 16. August
 2017
 20. Dezember 2017
@@ -2668,8 +2673,10 @@ Togo
 19. September 2017
 16. August
 2017
+24. September 2018
 16. August
 2017
+26. November 2018
 27. September 2017
 16. August
 2017
@@ -2677,6 +2684,7 @@ Togo
 2017
 16. August
 2017
+28. November 2018
 16. August
 2017
 16. August
@@ -2691,16 +2699,6 @@ Togo
 29. August
 2017
 21. September 2017
-17. September 2017
-22. August
-2017
-16. August
-2017
-24. Oktober
-2017
-20. September 2017
-16. August
-2017
 
 48
 
@@ -2715,6 +2713,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sri Lanka
+St. Kitts und Nevis
+Suriname*
+Swasiland
+Syrien
+Thailand*
+Togo
 Tschad
 Tschechische Republik*
 Ungarn
@@ -2724,6 +2729,19 @@ Vereinigtes Königreich
 Vereinigte Staaten*
 Vietnam
 
+19. Juni
+2017
+24. Mai
+2017 B
+2. August
+2018 B
+21. September 2016 B
+26. Juli
+2017
+22. Juni
+2017 B
+3. Februar
+2017
 24. September 2015
 19. Juni
 2017
@@ -2738,6 +2756,18 @@ Vietnam
 23. Juni
 2017
 
+17. September 2017
+22. August
+2017
+31. Oktober
+2018
+16. August
+2017
+24. Oktober
+2017
+20. September 2017
+16. August
+2017
 16. August
 2017
 17. September 2017
