@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2018-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180731/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180731-fr-pdf-a.pdf"
+version: "2018-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20181004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20181004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 31 juillet 2018)
+du 21 novembre 2016 (Etat le 4 octobre 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -332,10 +332,11 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2018/1044, JO L 188
-du 25.7.2018, p. 12.
+dernier lieu par la décision d’exécution (UE) 2018/1307, JO L 244
+du 28.9.2018, p. 117.
 
-Dans son annexe, la décision d’exécution (UE) 2017/247 énumère les zones de protection, les zones de surveillance et les autres zones réglementées comme suit:
+Dans son annexe, la décision d’exécution (UE) 2017/247 énumère les zones de
+protection, les zones de surveillance et les autres zones réglementées comme suit:
 Partie A
 
 Zones de protection
@@ -348,12 +349,10 @@ Partie C
 
 Autres zones réglementées
 
-Pour le moment, aucun des États membres n’a d’autres zones réglementées.
-
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 27 juil. 2018, en vigueur depuis le
-31 juil. 2018 (RO 2018 2799).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 2 oct. 2018, en vigueur depuis le
+4 oct. 2018 (RO 2018 3315).
 
 5
 
