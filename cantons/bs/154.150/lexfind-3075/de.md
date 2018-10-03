@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.150"
 title: "Organisationsreglement des Appellationsgerichts"
 lang: "de"
-version: "2017-03-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.150/versions/4206/show_as_json"
+version: "2018-10-04"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.150/versions/4583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3075"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement des Appellationsgerichts
 
-Vom 14. März 2017 (Stand 14. März 2017)
+Vom 14. März 2017 (Stand 4. Oktober 2018)
 
 Das Appellationsgericht des Kantons Basel-Stadt,
 
@@ -243,7 +243,17 @@ beschliesst:
 
 ###### § 21 Spruchkörperbildung
 
-<sup>1</sup> Die Zusammensetzung der Spruchkörper in den einzelnen Verfahren obliegt nach Massgabe der von den Abteilungskonferenzen getroffenen Beschlüsse der Ersten Gerichtsschreiberin oder dem Ersten Gerichtsschreiber oder der jeweiligen Abteilungsgerichtsschreiberin oder dem jeweiligen Abteilungsgerichtsschreiber.
+<sup>1</sup> Die Zusammensetzung der Spruchkörper in den einzelnen Verfahren obliegt nach Massgabe der von den Abteilungskonferenzen getroffenen Beschlüsse den Vorsitzenden der Abteilungen und im Falle der Verhinderung ihrer jeweiligen Stellvertretung. \*
+
+###### § 21a \* Zuteilungsgrundsätze
+
+<sup>1</sup> Bei der Fallzuteilung und Spruchkörperbildung berücksichtigen die Abteilungsvorsitzenden namentlich folgende Kriterien und Umstände:
+
+- a) eine gleichmässige Berücksichtigung der Präsidentinnen und Präsidenten nach Massgabe ihrer Pensen in den jeweiligen Abteilungen, ihrer Belastung und zeitlichen Verfügbarkeit (insbesondere Abwesenheiten wegen Ferien, Krankheit etc.);
+- b) eine gleichmässige Berücksichtigung der Richterinnen und Richter nach Massgabe ihrer zeitlichen Verfügbarkeit (insbesondere Abwesenheiten wegen Ferien, Krankheit etc.);
+- c) die spezifischen Fachkenntnisse der Richterinnen und Richter sowie Präsidentinnen und Präsidenten im jeweiligen Sachbereich;
+- d) die Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der Streitsache als angezeigt erscheinen lässt;
+- e) die Mitwirkung in früheren Entscheiden im gleichen Sachbereich oder bei konnexen Verfahren.
 
 ###### § 22 Verfahrensleitung betreffend Ausstand
 
@@ -314,12 +324,16 @@ KB 15.07.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.03.2017 | 14.03.2017 | Erlass | Erstfassung | KB 15.07.2017 |
+| 30.08.2018 | 04.10.2018 | § 21 Abs. 1 | geändert | KB 29.09.2018 |
+| 30.08.2018 | 04.10.2018 | § 21a | eingefügt | KB 29.09.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2017 | 14.03.2017 | Erstfassung | KB 15.07.2017 |
+| § 21 Abs. 1 | 30.08.2018 | 04.10.2018 | geändert | KB 29.09.2018 |
+| § 21a | 30.08.2018 | 04.10.2018 | eingefügt | KB 29.09.2018 |
 
 [^1]: SG 154.100.
 [^2]: SG 153.260.
