@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2017-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20171105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20171105-fr-pdf-a.pdf"
+version: "2018-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20181004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20181004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 16 juin 20171
 Instrument de ratification déposé par la Suisse le 6 octobre 2017
 Entré en vigueur pour la Suisse le 5 novembre 2017
 
-(Etat le 5 novembre 2017)
+(Etat le 4 octobre 2018)
 
 Les Parties au présent Accord,
 étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques2, ci-après dénommée «la Convention»;
@@ -921,7 +921,7 @@ Accord.
 
 Climat. Ac. de Paris
 
-Champ d’application le 10 octobre 20173
+Champ d’application le 4 octobre 20183
 Etats parties
 
 Ratification
@@ -955,6 +955,7 @@ Brunéi
 Brésil
 Bulgarie*
 Burkina Faso
+Burundi
 Cambodge
 Cameroun
 Canada*
@@ -964,9 +965,7 @@ Chine
 Hong Kong
 Macao
 Chypre
-Comores
-Congo (Kinshasa)
-Corée (Nord)
+Colombie
 
 15 février
 1er novembre
@@ -997,6 +996,7 @@ Corée (Nord)
 21 septembre
 29 novembre
 11 novembre
+17 janvier
 6 février
 29 juillet
 5 octobre
@@ -1006,9 +1006,7 @@ Corée (Nord)
 3 septembre
 3 septembre
 4 janvier
-23 novembre
-21 avril
-1er août
+12 juillet
 
 3
 
@@ -1043,6 +1041,7 @@ Entrée en vigueur
 2016
 2016
 2016
+2018
 2017
 2016
 2016
@@ -1052,9 +1051,7 @@ Entrée en vigueur
 2016
 2016
 2017
-2016
-2017
-2016
+2018
 
 17 mars
 1er décembre
@@ -1085,6 +1082,7 @@ Entrée en vigueur
 4 novembre
 29 décembre
 11 décembre
+16 février
 8 mars
 4 novembre
 4 novembre
@@ -1094,9 +1092,7 @@ Entrée en vigueur
 4 novembre
 4 novembre
 3 février
-23 décembre
-21 mai
-4 novembre
+11 août
 
 2017
 2016
@@ -1127,6 +1123,7 @@ Entrée en vigueur
 2016
 2016
 2016
+2018
 2017
 2016
 2016
@@ -1136,11 +1133,10 @@ Entrée en vigueur
 2016
 2016
 2017
-2016
-2017
-2016
+2018
 
-Une version du champ d'application mise à jour est publiée sur le site Internet du DFAE
+RO 2017 5735, 2018 3895.
+Une version du champ d’application mise à jour est publiée sur le site Internet du DFAE
 (www.dfae.admin.ch/traites).
 
 21
@@ -1153,6 +1149,10 @@ Etats parties
 
 Ratification
 
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -1195,11 +1195,11 @@ Israël*
 Italie
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
-Kenya
-Kiribati
 
+23 novembre
+21 avril
+13 décembre
+1er août
 3 novembre
 13 octobre
 25 octobre
@@ -1242,16 +1242,16 @@ Kiribati
 11 novembre
 10 avril
 8 novembre
-4 novembre
-6 décembre
-28 décembre
-21 septembre
 
 22
 
 Entrée en vigueur
 
 2016
+2017
+2017
+2016
+2016
 2016
 2016
 2017
@@ -1292,12 +1292,12 @@ Entrée en vigueur
 2016
 2016
 2017
-2016
-2016
-2016
-2016
 2016
 
+23 décembre
+21 mai
+12 janvier
+4 novembre
 3 décembre
 12 novembre
 24 novembre
@@ -1340,12 +1340,12 @@ Entrée en vigueur
 11 décembre
 10 mai
 8 décembre
-4 décembre
-5 janvier
-27 janvier
-4 novembre
 
 2016
+2017
+2018
+2016
+2016
 2016
 2016
 2017
@@ -1385,10 +1385,6 @@ Entrée en vigueur
 2016
 2016
 2016
-2017
-2016
-2016
-2017
 2017
 2016
 
@@ -1400,12 +1396,19 @@ Etats parties
 
 Ratification
 
+Jordanie
+Kazakhstan
+Kenya
+Kiribati
+Koweït
 Laos
 Lesotho
 Lettonie
+Libéria
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Madagascar
 Malaisie
 Malawi
@@ -1420,10 +1423,13 @@ Micronésie*
 Moldova
 Monaco
 Mongolie
+Monténégro
+Mozambique
 Myanmar
 Namibie
 Nauru*
 Népal
+Nicaragua
 Niger
 Nigéria
 Nioué*
@@ -1436,23 +1442,20 @@ Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* c
-Pérou
-Philippines*
-Pologne*
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
 
+4 novembre
+6 décembre
+28 décembre
+21 septembre
+23 avril
 7 septembre
 20 janvier
 16 mars
+27 août
 20 septembre
 2 février
 4 novembre
+9 janvier
 21 septembre
 16 novembre
 29 juin
@@ -1467,10 +1470,13 @@ Roumanie
 20 juin
 24 octobre
 21 septembre
+20 décembre
+4 juin
 19 septembre
 21 septembre
 22 avril
 5 octobre
+23 octobre
 21 septembre
 16 mai
 28 octobre
@@ -1483,42 +1489,22 @@ Roumanie
 21 septembre
 21 septembre
 14 octobre
-28 juillet
-25 juillet
-23 mars
-7 octobre
-5 octobre
-23 juin
-11 octobre
-21 septembre
-5 octobre
-1er juin
 
 Entrée en vigueur
 
 2016
-2017
-2017
-2017
-2017
 2016
 2016
+2016
+2018
 2016
 2017
-2016
-2016
-2016
-2016
-2016
+2017
+2018
+2017
 2017
 2016
-2016
-2017
-2016
-2016
-2017
-2016
-2016
+2018
 2016
 2016
 2017
@@ -1527,28 +1513,45 @@ Entrée en vigueur
 2016
 2016
 2016
-2016
-2016
-2016
-2016
-2016
-2017
-2016
 2017
 2016
 2016
 2017
 2016
+2016
 2017
+2018
 2017
+2016
+2016
+2016
+2017 A
+2016
 2017
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
 
+4 décembre
+5 janvier
+27 janvier
+4 novembre
+23 mai
 4 novembre
 19 février
 15 avril
+26 septembre
 20 octobre
 4 mars
 4 décembre
+8 février
 4 novembre
 16 décembre
 29 juillet
@@ -1563,10 +1566,13 @@ Entrée en vigueur
 20 juillet
 23 novembre
 4 novembre
+19 janvier
+4 juillet
 19 octobre
 4 novembre
 4 novembre
 4 novembre
+22 novembre
 4 novembre
 15 juin
 27 novembre
@@ -1579,40 +1585,20 @@ Entrée en vigueur
 4 novembre
 4 novembre
 13 novembre
-27 août
-4 novembre
-22 avril
-6 novembre
-4 novembre
-23 juillet
-10 novembre
-21 octobre
-4 novembre
-1er juillet
 
 2016
 2017
 2017
+2016
+2018
+2016
+2017
+2017
+2018
 2017
 2017
 2016
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2017
-2016
-2016
-2017
-2016
-2016
+2018
 2016
 2016
 2017
@@ -1621,8 +1607,15 @@ Entrée en vigueur
 2016
 2016
 2016
+2017
 2016
 2016
+2017
+2016
+2016
+2018
+2018
+2017
 2016
 2016
 2016
@@ -1631,11 +1624,14 @@ Entrée en vigueur
 2017
 2016
 2016
-2017
 2016
-2017
-2017
-2017
+2016
+2016
+2016
+2016
+2016
+2016
+2016
 23
 
 0.814.012
@@ -1646,9 +1642,20 @@ Etats parties
 
 Ratification
 
+Pays-Bas* c
+Pérou
+Philippines*
+Pologne*
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
 Royaume-Uni
 Rwanda
 Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Samoa
@@ -1666,27 +1673,36 @@ Sri Lanka
 Suisse
 Suède
 Swaziland
+Syrie
 Tadjikistan
+Tanzanie
 Tchad
 Thaïlande
 Timor-Leste
 Togo
 Tonga
+Trinité-et-Tobago
 Tunisie
 Turkménistan
 Tuvalu*
 Ukraine
 Union européenne*
 Uruguay
-Vanuatu*
-Venezuela
-Vietnam
-Zambie
-Zimbabwe
 
+28 juillet
+25 juillet
+23 mars
+7 octobre
+5 octobre
+23 juin
+11 octobre
+21 septembre
+5 octobre
+1er juin
 18 novembre
 6 octobre
 22 avril
+26 septembre
 29 juin
 22 avril
 22 avril
@@ -1704,18 +1720,181 @@ Zimbabwe
 6 octobre
 13 octobre
 21 septembre
+13 novembre
 22 mars
+18 mai
 12 janvier
 21 septembre
 16 août
 28 juin
 21 septembre
+22 février
 10 février
 20 octobre
 22 avril
 19 septembre
 5 octobre
 19 octobre
+
+24
+
+Entrée en vigueur
+
+2017
+2016
+2017
+2016
+2016
+2017
+2016
+2017
+2017
+2017
+2016
+2016
+2016
+2018
+2016
+2016
+2016
+2016
+2016
+2017
+2016
+2016
+2016
+2016
+2016
+2016
+2017
+2016
+2017
+2016
+2016
+2017 A
+2017
+2018
+2017
+2016
+2017
+2017
+2016
+2018
+2017
+2016
+2016
+2016
+2016
+2016
+
+27 août
+4 novembre
+22 avril
+6 novembre
+4 novembre
+23 juillet
+10 novembre
+21 octobre
+4 novembre
+1er juillet
+18 décembre
+5 novembre
+4 novembre
+26 octobre
+4 novembre
+4 novembre
+4 novembre
+2 décembre
+4 novembre
+24 août
+4 novembre
+1er décembre
+4 novembre
+4 novembre
+15 janvier
+4 novembre
+1er septembre
+4 novembre
+5 novembre
+12 novembre
+4 novembre
+13 décembre
+21 avril
+17 juin
+11 février
+4 novembre
+15 septembre
+28 juillet
+4 novembre
+24 mars
+12 mars
+19 novembre
+4 novembre
+4 novembre
+4 novembre
+18 novembre
+
+2017
+2016
+2017
+2016
+2016
+2017
+2016
+2017
+2017
+2017
+2016
+2016
+2016
+2018
+2016
+2016
+2016
+2016
+2016
+2017
+2016
+2016
+2016
+2016
+2017
+2016
+2017
+2016
+2017
+2016
+2016
+2017
+2017
+2018
+2017
+2016
+2017
+2017
+2016
+2018
+2017
+2016
+2016
+2016
+2016
+2016
+
+0.814.012
+
+Climat. Ac. de Paris
+
+Etats parties
+
+Ratification
+
+Vanuatu*
+Venezuela
+Vietnam
+Zambie
+Zimbabwe
+
 21 septembre
 21 juillet
 3 novembre
@@ -1725,95 +1904,35 @@ Zimbabwe
 Entrée en vigueur
 
 2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2016
-2017
-2017
-2016
-2017
-2017
-2016
-2017
-2016
-2016
-2016
-2016
-2016
-2016
 2017
 2016
 2016
 2017
 
-18 décembre 2016
-5 novembre 2016
-4 novembre 2016
-4 novembre 2016
-4 novembre 2016
-4 novembre 2016
-2 décembre 2016
-4 novembre 2016
-24 août
-2017
-4 novembre 2016
-1er décembre 2016
-4 novembre 2016
-4 novembre 2016
-15 janvier
-2017
-4 novembre 2016
-1er septembre 2017
-4 novembre 2016
-5 novembre 2017
-12 novembre 2016
-4 novembre 2016
-21 avril
-2017
-11 février
-2017
-4 novembre 2016
-15 septembre 2017
-28 juillet
-2017
-4 novembre 2016
-12 mars
-2017
-19 novembre 2016
-4 novembre 2016
-4 novembre 2016
-4 novembre 2016
-18 novembre 2016
-4 novembre 2016
+4 novembre
 20 août
-2017
-3 décembre 2016
+3 décembre
 8 janvier
+6 septembre
+
+2016
 2017
-6 septembre 2017
+2016
+2017
+2017
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a L’Accord ne s’applique pas au Groenland.
-b L’Accord ne s’applique pas aux Tokélaou.
+b L’Accord s’applique aux Tokélaou.
 c Pour la partie européenne des Pays-Bas.
 
-24
+25
+
+0.814.012
+
+26
+
+Protection de l’équilibre écologique
