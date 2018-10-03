@@ -4,14 +4,13 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima)"
 lang: "it"
-version: "2017-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20171105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20171105-it-pdf-a.pdf"
+version: "2018-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20181004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20181004-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione
-
 0.814.012
+Traduzione
 
 Accordo di Parigi sul clima
 Concluso a Parigi il 12 dicembre 2015
@@ -19,7 +18,7 @@ Approvato dall’Assemblea federale il 16 giugno 20171
 Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017
 Entrato in vigore per la Svizzera il 5 novembre 2017
 
-(Stato 5 novembre 2017)
+(Stato 4 ottobre 2018)
 
 Le Parti del presente Accordo,
 in qualità di Parti alla Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -44,9 +43,6 @@ sottolineando il rapporto intrinseco che le azioni, le misure di risposta e l’
 cambiamenti climatici hanno con l’accesso equo allo sviluppo sostenibile e lo sradicamento della povertà;
 riconoscendo la priorità fondamentale di proteggere la sicurezza alimentare e porre
 fine alla fame nonché le particolari vulnerabilità dei sistemi di produzione alimentare rispetto agli impatti negativi dei cambiamenti climatici;
-tenendo conto degli imperativi di una transizione giusta per la forza lavoro e della
-creazione di posti di lavoro decorosi e di qualità, in linea con le priorità di sviluppo
-definite a livello nazionale;
 
 RU 2017 5735; FF 2017 265
 1
@@ -60,6 +56,9 @@ RS 0.814.01
 
 Protezione dell’equilibrio ecologico
 
+tenendo conto degli imperativi di una transizione giusta per la forza lavoro e della
+creazione di posti di lavoro decorosi e di qualità, in linea con le priorità di sviluppo
+definite a livello nazionale;
 riconoscendo che i cambiamenti climatici sono preoccupazione comune dell’umanità, e che le Parti, al momento di intraprendere azioni volte a contrastarli, rispettino,
 promuovano e tengano conto dei loro obblighi rispettivi in materia di diritti umani,
 di diritto alla salute, di diritti delle popolazioni indigene, delle comunità locali, dei
@@ -99,15 +98,14 @@ Per «Parte» si intende una Parte al presente Accordo.
 Art. 2
 1. Il presente Accordo, nel contribuire all’attuazione della Convenzione, inclusi i
 suoi obiettivi, mira a rafforzare la risposta globale alla minaccia dei cambiamenti
-climatici, nel contesto dello sviluppo sostenibile e degli sforzi volti a sradicare la
-povertà, segnatamente:
-
 2
 
-Acc. di Parigi sul clima
+Clima. Acc. di Parigi
 
 0.814.012
 
+climatici, nel contesto dello sviluppo sostenibile e degli sforzi volti a sradicare la
+povertà, segnatamente:
 a)
 
 mantenendo l’aumento della temperatura media globale ben al di sotto di
@@ -149,14 +147,14 @@ progressione rispetto al contributo determinato a livello nazionale precedente e
 corrisponde alla più alta ambizione possibile, tenuto conto delle sue responsabilità
 comuni ma differenziate e delle rispettive capacità, alla luce delle diverse circostanze nazionali.
 4. Le Parti che sono Paesi sviluppati continuano a svolgere un ruolo guida, prefissando obiettivi assoluti di riduzione delle emissioni che coprono tutti i settori
-dell’economia. Le Parti che sono Paesi in sviluppo continuano a migliorare i loro
-sforzi di mitigazione, e sono incoraggiate a intraprendere, con il passare del tempo,
 3
 
 0.814.012
 
 Protezione dell’equilibrio ecologico
 
+dell’economia. Le Parti che sono Paesi in sviluppo continuano a migliorare i loro
+sforzi di mitigazione, e sono incoraggiate a intraprendere, con il passare del tempo,
 obiettivi di riduzione o limitazione delle emissioni che coprono tutti i settori
 dell’economia, alla luce delle diverse circostanze nazionali.
 5. Alle Parti che sono Paesi in sviluppo è fornito sostegno per l’attuazione del
@@ -189,14 +187,15 @@ Parigi.
 14. Nel quadro dei loro contributi determinati a livello nazionale, al momento di
 riconoscere e attuare le azioni di mitigazione rispetto alle emissioni e agli assorbimenti antropogenici, le Parti tengono conto, ove opportuno, dei metodi esistenti e
 degli orientamenti adottati nell’ambito della Convenzione, alla luce delle disposizioni del paragrafo 13 del presente articolo.
-15. Nell’attuazione del presente Accordo, le Parti tengono conto delle preoccupazioni delle Parti le cui economie sono le più colpite dall’impatto delle misure di
-risposta, in particolare di quelle Parti che sono Paesi in sviluppo.
+
 4
 
-Acc. di Parigi sul clima
+Clima. Acc. di Parigi
 
 0.814.012
 
+15. Nell’attuazione del presente Accordo, le Parti tengono conto delle preoccupazioni delle Parti le cui economie sono le più colpite dall’impatto delle misure di
+risposta, in particolare di quelle Parti che sono Paesi in sviluppo.
 16. Le Parti, comprese le organizzazioni regionali d’integrazione economica e i loro
 Stati membri, che hanno raggiunto un accordo per agire congiuntamente in virtù del
 paragrafo 2 del presente articolo, notificano al segretariato, al momento di comunicare i loro contributi determinati a livello nazionale, anche i termini di tale accordo,
@@ -231,14 +230,14 @@ Art. 6
 nell’attuazione dei loro contributi determinati a livello nazionale per accrescere
 l’ambizione delle loro azioni di mitigazione e adattamento e promuovere lo sviluppo
 sostenibile e l’integrità ambientale.
-2. Le Parti, quando si impegnano a livello volontario in approcci cooperativi i cui
-risultati di mitigazione sono trasferiti a livello internazionale ai fini del raggiungimento dei loro contributi determinati a livello nazionale, promuovono lo sviluppo
 5
 
 0.814.012
 
 Protezione dell’equilibrio ecologico
 
+2. Le Parti, quando si impegnano a livello volontario in approcci cooperativi i cui
+risultati di mitigazione sono trasferiti a livello internazionale ai fini del raggiungimento dei loro contributi determinati a livello nazionale, promuovono lo sviluppo
 sostenibile e assicurano l’integrità e la trasparenza ambientali, anche in materia di
 governance, e applicano un metodo di calcolo rigoroso per garantire, inter alia, che
 si eviti la doppia contabilizzazione, in linea con l’orientamento adottato dalla Conferenza delle Parti che agisce come riunione delle Parti all’Accordo di Parigi.
@@ -286,15 +285,16 @@ Parigi adotta le regole, le modalità e le procedure del meccanismo di cui al pa
 8. Le Parti riconoscono l’importanza degli approcci non di mercato, integrati, olistici ed equilibrati che siano messi a loro disposizione per assisterle nell’attuazione dei
 loro contributi determinati a livello nazionale, nell’ambito dello sviluppo sostenibile
 e dello sradicamento della povertà, in modo coordinato ed efficace, anche, inter alia,
-attraverso mitigazione, adattamento, finanza, trasferimento di tecnologia e rafforzamento delle capacità, ove opportuno. Tali approcci tendono a:
-a)
 6
 
-promuovere l’ambizione di mitigazione e adattamento;
-
-Acc. di Parigi sul clima
+Clima. Acc. di Parigi
 
 0.814.012
+
+attraverso mitigazione, adattamento, finanza, trasferimento di tecnologia e rafforzamento delle capacità, ove opportuno. Tali approcci tendono a:
+a)
+
+promuovere l’ambizione di mitigazione e adattamento;
 
 b)
 
@@ -330,10 +330,7 @@ che sia basata e ispirata dalle migliori conoscenze scientifiche disponibili e, 
 appropriato, dalle conoscenze tradizionali, dalle culture delle popolazioni indigene e
 dalle culture locali, al fine di integrare l’adattamento, se del caso, nelle pertinenti
 politiche e misure socioeconomiche e ambientali.
-6. Le Parti riconoscono l’importanza del sostegno e della cooperazione internazionale a favore degli sforzi di adattamento e l’importanza di tenere conto delle esigenze delle Parti che sono Paesi in sviluppo, in special modo quelli che sono particolarmente vulnerabili agli effetti negativi dei cambiamenti climatici.
-7. Le Parti rafforzano la loro cooperazione in materia di miglioramento dell’azione
-di adattamento, tenendo conto del Quadro di adattamento di Cancún, in particolare
-per:
+6. Le Parti riconoscono l’importanza del sostegno e della cooperazione internazionale a favore degli sforzi di adattamento e l’importanza di tenere conto delle esigen-
 
 7
 
@@ -341,6 +338,10 @@ per:
 
 Protezione dell’equilibrio ecologico
 
+ze delle Parti che sono Paesi in sviluppo, in special modo quelli che sono particolarmente vulnerabili agli effetti negativi dei cambiamenti climatici.
+7. Le Parti rafforzano la loro cooperazione in materia di miglioramento dell’azione
+di adattamento, tenendo conto del Quadro di adattamento di Cancún, in particolare
+per:
 a)
 
 scambiare informazioni, buone pratiche, esperienze e lezioni apprese, anche,
@@ -400,18 +401,18 @@ attraverso la diversificazione economica e la gestione sostenibile delle
 risorse naturali.
 
 10. Ciascuna Parte, ove opportuno, presenta e aggiorna periodicamente una comunicazione sull’adattamento, che può contenere le priorità, le esigenze di attuazione e
+
+8
+
+Clima. Acc. di Parigi
+
+0.814.012
+
 di sostegno, i piani e le azioni, senza istituire alcun onere aggiuntivo per le Parti che
 sono Paesi in sviluppo.
 11. La comunicazione sull’adattamento di cui al paragrafo 10 del presente articolo,
 ove opportuno, è presentata e aggiornata periodicamente come componente di altri
 comunicati e documenti, segnatamente di un piano di adattamento nazionale, di un
-
-8
-
-Acc. di Parigi sul clima
-
-0.814.012
-
 contributo determinato a livello nazionale di cui al paragrafo 2 dell’articolo 4 e/o di
 una comunicazione nazionale, oppure congiuntamente a essi.
 12. La comunicazione sull’adattamento di cui al paragrafo 10 del presente articolo è
@@ -463,6 +464,11 @@ preparazione alle emergenze;
 c)
 
 eventi lenti a manifestarsi;
+9
+
+0.814.012
+
+Protezione dell’equilibrio ecologico
 
 d)
 
@@ -476,11 +482,6 @@ f)
 
 strumenti di assicurazione rischi, messa in comune dei rischi climatici e altre
 soluzioni assicurative;
-9
-
-0.814.012
-
-Protezione dell’equilibrio ecologico
 
 g)
 
@@ -520,17 +521,18 @@ base volontaria.
 comunicate dalle Parti che sono Paesi sviluppati, e/o dagli organi creati in virtù
 dell’Accordo, relative agli sforzi compiuti in materia di finanziamento dell’azione
 climatica.
+
+10
+
+Clima. Acc. di Parigi
+
+0.814.012
+
 7. Ogni due anni le Parti che sono Paesi sviluppati forniscono informazioni trasparenti e coerenti sul sostegno dato o mobilitato attraverso gli interventi pubblici alle
 Parti che sono Paesi in sviluppo, conformemente alle modalità, procedure e linee
 guida che la Conferenza delle Parti che agisce come riunione delle Parti all’Accordo
 di Parigi potrà adottare in occasione della sua prima sessione, come indicato al
 paragrafo 13 dell’articolo 13. Le altre Parti sono incoraggiate a fare altrettanto.
-10
-
-Acc. di Parigi sul clima
-
-0.814.012
-
 8. Il Meccanismo finanziario della Convenzione, inclusi i suoi uffici operativi,
 funge da meccanismo finanziario del presente Accordo.
 9. Le istituzioni che concorrono all’applicazione del presente Accordo, incluse le
@@ -564,17 +566,18 @@ sviluppo per l’attuazione del presente articolo, anche per rafforzare la coope
 in materia di sviluppo e trasferimento delle tecnologie nelle varie fasi del ciclo
 tecnologico, in modo da raggiungere un equilibrio tra il sostegno per la mitigazione
 e quello per l’adattamento. Il bilancio globale di cui all’articolo 14 include anche le
-informazioni disponibili circa gli sforzi connessi al sostegno allo sviluppo e al
-trasferimento di tecnologie a vantaggio delle Parti che sono Paesi in sviluppo.
-Art. 11
-1. Il rafforzamento delle capacità nel quadro del presente Accordo contribuisce a
-migliorare le capacità e abilità delle Parti che sono Paesi in sviluppo, in particolare i
+
 11
 
 0.814.012
 
 Protezione dell’equilibrio ecologico
 
+informazioni disponibili circa gli sforzi connessi al sostegno allo sviluppo e al
+trasferimento di tecnologie a vantaggio delle Parti che sono Paesi in sviluppo.
+Art. 11
+1. Il rafforzamento delle capacità nel quadro del presente Accordo contribuisce a
+migliorare le capacità e abilità delle Parti che sono Paesi in sviluppo, in particolare i
 Paesi con meno capacità, quali i Paesi meno sviluppati, e quelli che sono particolarmente vulnerabili agli effetti negativi dei cambiamenti climatici, quali i piccoli Paesi
 insulari in sviluppo, a intraprendere azioni efficaci contro i cambiamenti climatici,
 tra cui attuare azioni di adattamento e mitigazione, e contribuisce ad agevolare lo
@@ -602,17 +605,17 @@ Art. 12
 Le Parti cooperano nel prendere le misure necessarie, ove opportuno, a migliorare
 l’istruzione, la formazione, la coscienza e la partecipazione pubblica, e l’accesso del
 pubblico alle informazioni in materia di cambiamenti climatici, riconoscendo
+12
+
+Clima. Acc. di Parigi
+
+0.814.012
+
 l’importanza di tali passi per rafforzare le attività portate avanti in virtù del presente
 Accordo in materia di cambiamenti climatici.
 Art. 13
 1. Al fine di rafforzare la fiducia reciproca e promuovere un’attuazione efficace, è
 istituito un quadro di trasparenza rinforzato per l’azione e il supporto, dotato di
-12
-
-Acc. di Parigi sul clima
-
-0.814.012
-
 flessibilità, che tenga conto delle diverse capacità delle Parti e si basi sull’esperienza
 collettiva.
 2. Il quadro di trasparenza offre flessibilità nell’attuazione delle disposizioni del
@@ -646,7 +649,12 @@ metodologiche riconosciute dal Gruppo intergovernativo sui cambiamenti
 climatici e accettate dalla Conferenza delle Parti che agisce come riunione
 delle Parti all’Accordo di Parigi;
 
+13
+
+0.814.012
 b)
+
+Protezione dell’equilibrio ecologico
 
 le informazioni necessarie per seguire i progressi compiuti nell’attuazione e
 nel conseguimento del proprio contributo determinato a livello nazionale
@@ -656,13 +664,6 @@ conformemente all’articolo 4.
 impatti dei cambiamenti climatici e all’adattamento di cui all’articolo 7.
 9. Le Parti che sono Paesi sviluppati forniscono informazioni, e le altre Parti che
 offrono sostegno possono fare altrettanto, in merito ai trasferimenti finanziari e di
-
-13
-
-0.814.012
-
-Protezione dell’equilibrio ecologico
-
 tecnologia e al sostegno in materia di rafforzamento delle capacità fornito alle Parti
 che sono Paesi in sviluppo conformemente agli articoli 9, 10 e 11.
 10. Le Parti che sono Paesi in sviluppo possono fornire informazioni in merito ai
@@ -695,6 +696,12 @@ materia di trasparenza delle Parti che sono Paesi in sviluppo.
 Art. 14
 1. La Conferenza delle Parti che agisce come riunione delle Parti all’Accordo di
 Parigi verifica periodicamente l’attuazione del presente Accordo al fine di valutare i
+14
+
+Clima. Acc. di Parigi
+
+0.814.012
+
 progressi collettivi compiuti verso la realizzazione dello scopo del presente Accordo
 e dei suoi obiettivi a lungo termine (qui di seguito «bilancio globale»). Tale verifica,
 globale e basata sulla facilitazione, prende in considerazione l’attenuazione, l’adattamento e i mezzi di attuazione e sostegno e tiene altresì conto dell’equità e delle
@@ -702,12 +709,6 @@ migliori conoscenze scientifiche disponibili.
 2. La Conferenza delle Parti che agisce come riunione delle Parti all’Accordo di
 Parigi tiene il suo primo bilancio globale nel 2023 e in seguito ogni cinque anni,
 salvo se stabilisce diversamente.
-14
-
-Acc. di Parigi sul clima
-
-0.814.012
-
 3. Il bilancio globale offre indicazioni alle Parti per aggiornare e migliorare, in
 maniera determinata a livello nazionale, le misure e il sostegno conformi alle disposizioni pertinenti del presente Accordo, oltre che il rafforzamento della cooperazione
 internazionale in materia di azioni per il clima.
@@ -736,6 +737,12 @@ presente Accordo.
 Parigi verifica a intervalli regolari l’attuazione del presente Accordo e adotta,
 nell’ambito del suo mandato, le decisioni necessarie a promuoverne l’effettiva
 attuazione. Essa adempie alle funzioni che le sono assegnate dal presente Accordo e:
+15
+
+0.814.012
+
+Protezione dell’equilibrio ecologico
+
 a)
 
 istituisce gli organi sussidiari ritenuti necessari all’attuazione del presente
@@ -749,13 +756,6 @@ esercita ogni altra funzione necessaria per l’attuazione del presente Accordo.
 applicate in virtù della Convenzione si applicano, mutatis mutandis, al presente
 Accordo, salvo se deciso altrimenti, per consenso, dalla Conferenza delle Parti che
 agisce come riunione delle Parti all’Accordo di Parigi.
-
-15
-
-0.814.012
-
-Protezione dell’equilibrio ecologico
-
 6. La prima sessione della Conferenza delle Parti che agisce come riunione delle
 Parti all’Accordo di Parigi è convocata dal segretariato unitamente alla prima sessione della Conferenza delle Parti, dopo l’entrata in vigore del presente Accordo. Le
 successive sessioni ordinarie della Conferenza delle Parti che agisce come riunione
@@ -786,18 +786,19 @@ segretariato, si applicano mutatis mutandis al presente Accordo. Il segretariato
 inoltre, esercita le funzioni che gli sono assegnate in virtù del presente Accordo e
 dalla Conferenza delle Parti che agisce come riunione delle Parti all’Accordo di
 Parigi.
+
+16
+
+Clima. Acc. di Parigi
+
+0.814.012
+
 Art. 18
 1. L’Organo sussidiario di consulenza scientifica e tecnica e l’Organo sussidiario di
 attuazione istituiti in virtù degli articoli 9 e 10 della Convenzione esercitano, rispettivamente, le funzioni di Organo sussidiario di consulenza scientifica e tecnica e
 Organo sussidiario di attuazione del presente Accordo. Le disposizioni della Convenzione riguardanti il funzionamento di questi due organi si applicano, mutatis
 mutandis, al presente Accordo. Le sessioni delle riunioni dell’Organo sussidiario di
 consulenza scientifica e tecnica e dell’Organo sussidiario di attuazione sono convocate congiuntamente alle riunioni, rispettivamente, dell’Organo sussidiario di consulenza scientifica e tecnica e dell’Organo sussidiario di attuazione.
-16
-
-Acc. di Parigi sul clima
-
-0.814.012
-
 2. Le Parti alla Convenzione che non sono Parti al presente Accordo possono partecipare in qualità di osservatori ai lavori di qualsiasi sessione degli organi sussidiari.
 Quando gli organi sussidiari agiscono come organi sussidiari del presente Accordo,
 le decisioni assunte in virtù del presente Accordo sono assunte esclusivamente dalle
@@ -821,18 +822,17 @@ adesione sono depositati presso il depositario.
 2. Un’organizzazione regionale di integrazione economica che divenga Parte al
 presente Accordo, senza che nessuno dei suoi Stati membri ne sia parte, deve rispettare tutti gli obblighi derivanti dal presente Accordo. In caso di organizzazioni
 regionali di integrazione economica in cui uno o più Stati membri siano Parte
-all’Accordo, l’organizzazione e i suoi Stati membri si accordano sulle rispettive
-responsabilità per l’assolvimento degli obblighi loro derivanti in virtù del presente
-Accordo. In tali casi, l’organizzazione e lo Stato membro non hanno diritto di esercitare in modo concorrenziale diritti derivanti dal presente Accordo.
-3. Nei loro strumenti di ratifica, accettazione, approvazione o adesione, le organizzazioni regionali d’integrazione economica dichiarano l’estensione delle loro competenze per quanto concerne gli ambiti disciplinati dal presente Accordo. Tali organizzazioni informano altresì il depositario, il quale a sua volta ne informa le Parti, in
-merito ad ogni modifica sostanziale nell’estensione delle loro competenze.
-
 17
 
 0.814.012
 
 Protezione dell’equilibrio ecologico
 
+all’Accordo, l’organizzazione e i suoi Stati membri si accordano sulle rispettive
+responsabilità per l’assolvimento degli obblighi loro derivanti in virtù del presente
+Accordo. In tali casi, l’organizzazione e lo Stato membro non hanno diritto di esercitare in modo concorrenziale diritti derivanti dal presente Accordo.
+3. Nei loro strumenti di ratifica, accettazione, approvazione o adesione, le organizzazioni regionali d’integrazione economica dichiarano l’estensione delle loro competenze per quanto concerne gli ambiti disciplinati dal presente Accordo. Tali organizzazioni informano altresì il depositario, il quale a sua volta ne informa le Parti, in
+merito ad ogni modifica sostanziale nell’estensione delle loro competenze.
 Art. 21
 1. Il presente Accordo entra in vigore il trentesimo giorno successivo alla data in cui
 almeno 55 Parti alla Convenzione, che rappresentino almeno una percentuale stimata
@@ -856,6 +856,13 @@ Accordo.
 espressamente previsto altrimenti; ogni riferimento al presente Accordo s’intende
 allo stesso tempo come riferimento a detti allegati. Tali allegati possono essere
 unicamente liste, moduli e ogni altro materiale di natura descrittiva che abbia carattere scientifico, tecnico, procedurale o amministrativo.
+
+18
+
+Clima. Acc. di Parigi
+
+0.814.012
+
 Art. 24
 Le disposizioni dell’articolo 14 della Convenzione sulla composizione delle controversie, si applicano, mutatis mutandis, al presente Accordo.
 Art. 25
@@ -863,12 +870,6 @@ Art. 25
 articolo.
 2. Le organizzazioni regionali d’integrazione economica esercitano il diritto di voto,
 negli ambiti di loro competenza, con un numero di voti pari al numero dei loro Stati
-18
-
-Acc. di Parigi sul clima
-
-0.814.012
-
 membri che sono Parti al presente Accordo. Tale organizzazione non esercita il
 diritto di voto se uno dei suoi Stati membri esercita il suo diritto e viceversa.
 Art. 26
@@ -888,14 +889,13 @@ lingua inglese, in lingua francese, in lingua russa e in lingua spagnola fanno u
 Fatto a Parigi, il 12 dicembre 2015.
 In fede di che i sottoscritti, debitamente autorizzati a tal fine hanno firmato il presente Accordo.
 (Seguono le firme)
-
 19
 
 0.814.012
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 10 ottobre 20173
+Campo d’applicazione il 4 ottobre 20183
 Stati partecipanti
 
 Ratifica
@@ -911,6 +911,7 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Burundi
 Bahamas
 Bahrein
 Bangladesh
@@ -933,14 +934,6 @@ Camerun
 Canada*
 Ciad
 Cile
-Cina
-Hong Kong
-Macao
-Cipro
-Comore
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
 
 15 febbraio
 21 settembre
@@ -953,6 +946,7 @@ Corea (Sud)
 9 novembre
 5 ottobre
 9 gennaio
+17 gennaio
 22 agosto
 23 dicembre
 21 settembre
@@ -975,14 +969,6 @@ Corea (Sud)
 5 ottobre
 12 gennaio
 10 febbraio
-3 settembre
-3 settembre
-3 settembre
-4 gennaio
-23 novembre
-21 aprile
-1° agosto
-3 novembre
 
 3
 
@@ -1001,6 +987,7 @@ Entrata in vigore
 2016
 2016
 2017
+2018
 2016
 2016
 2016
@@ -1023,14 +1010,6 @@ Entrata in vigore
 2016
 2017
 2017
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2016
 
 17 marzo
 4 novembre
@@ -1043,6 +1022,7 @@ Entrata in vigore
 9 dicembre
 4 novembre
 8 febbraio
+16 febbraio
 4 novembre
 22 gennaio
 4 novembre
@@ -1065,17 +1045,10 @@ Entrata in vigore
 4 novembre
 11 febbraio
 12 marzo
-4 novembre
-4 novembre
-4 novembre
-3 febbraio
-23 dicembre
-21 maggio
-4 novembre
-3 dicembre
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2017 5735 e 2018 3895.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2017
 2016
@@ -1088,6 +1061,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2016
 2016
 2017
+2018
 2016
 2017
 2016
@@ -1110,18 +1084,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2016
 2017
 2017
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2016
 
 0.814.012
 
-Acc. di Parigi sul clima
+Clima. Acc. di Parigi
 
 Stati partecipanti
 
@@ -1129,6 +1095,16 @@ Ratifica
 
 Entrata in vigore
 
+Cina
+Hong Kong
+Macao
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
 Costa d’Avorio
 Costa Rica
 Croazia
@@ -1165,17 +1141,21 @@ India*
 Indonesia
 Irlanda
 Islanda
-Isole Cook*
-Isole Marshall*
-Isole Salomon*
-Israele*
-Italia
-Kazakstan
-Kenya
-Kiribati
-Laos
-Lesotho
 
+3 settembre 2016
+3 settembre 2016
+3 settembre 2016
+4 gennaio
+2017
+12 luglio
+2018
+23 novembre 2016
+21 aprile
+2017
+13 dicembre 2017
+1° agosto
+2016
+3 novembre 2016
 25 ottobre
 2016
 13 ottobre
@@ -1231,19 +1211,17 @@ Lesotho
 2016
 4 novembre 2016
 21 settembre 2016
-1° settembre 2016
-22 aprile
-2016
-21 settembre 2016
-22 novembre 2016
-11 novembre 2016
-6 dicembre 2016
-28 dicembre 2016
-21 settembre 2016
-7 settembre 2016
-20 gennaio
-2017
 
+4 novembre
+4 novembre
+4 novembre
+3 febbraio
+11 agosto
+23 dicembre
+21 maggio
+12 gennaio
+4 novembre
+3 dicembre
 24 novembre
 12 novembre
 23 giugno
@@ -1280,19 +1258,19 @@ Lesotho
 30 novembre
 4 dicembre
 4 novembre
-4 novembre
-4 novembre
-4 novembre
-22 dicembre
-11 dicembre
-5 gennaio
-27 gennaio
-4 novembre
-4 novembre
-19 febbraio
 
 2016
 2016
+2016
+2017
+2018
+2016
+2017
+2018
+2016
+2016
+2016
+2016
 2017
 2017
 2016
@@ -1327,16 +1305,6 @@ Lesotho
 2016
 2016
 2016
-2016
-2016
-2016
-2016
-2016
-2017
-2017
-2016
-2016
-2017
 21
 
 0.814.012
@@ -1347,10 +1315,23 @@ Stati partecipanti
 
 Ratifica
 
+Isole Cook*
+Isole Marshall*
+Isole Salomon*
+Israele*
+Italia
+Kazakstan
+Kenya
+Kiribati
+Kuwait
+Laos
+Lesotho
 Lettonia
+Liberia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Madagascar
 Malaisia
 Malawi
@@ -1365,10 +1346,13 @@ Micronesia*
 Moldova
 Monaco
 Mongolia
+Montenegro
+Mozambico
 Myanmar
 Namibia
 Nauru*
 Nepal
+Nicaragua
 Niger
 Nigeria
 Niue*
@@ -1377,6 +1361,209 @@ Nuova Zelanda b
 Paesi Bassi* c
 Pakistan
 Palau
+
+1° settembre
+22 aprile
+21 settembre
+22 novembre
+11 novembre
+6 dicembre
+28 dicembre
+21 settembre
+23 aprile
+7 settembre
+20 gennaio
+16 marzo
+27 agosto
+20 settembre
+2 febbraio
+4 novembre
+9 gennaio
+21 settembre
+16 novembre
+29 giugno
+22 aprile
+23 settembre
+5 ottobre
+21 settembre
+27 febbraio
+22 aprile
+21 settembre
+15 settembre
+20 giugno
+24 ottobre
+21 settembre
+20 dicembre
+4 giugno
+19 settembre
+21 settembre
+22 aprile
+5 ottobre
+23 ottobre
+21 settembre
+16 maggio
+28 ottobre
+20 giugno
+4 ottobre
+28 luglio
+10 novembre
+22 aprile
+
+22
+
+Entrata in vigore
+
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2018
+2016
+2017
+2017
+2018
+2017
+2017
+2016
+2018
+2016
+2016
+2017
+2016
+2016
+2016
+2016
+2017
+2016
+2016
+2016
+2017
+2016
+2016
+2017
+2018
+2017
+2016
+2016
+2016
+2017 A
+2016
+2017
+2016
+2016
+2016
+2017
+2016
+2016
+
+4 novembre
+4 novembre
+4 novembre
+22 dicembre
+11 dicembre
+5 gennaio
+27 gennaio
+4 novembre
+23 maggio
+4 novembre
+19 febbraio
+15 aprile
+26 settembre
+20 ottobre
+4 marzo
+4 dicembre
+8 febbraio
+4 novembre
+16 dicembre
+29 luglio
+4 novembre
+4 novembre
+4 novembre
+4 novembre
+29 marzo
+4 novembre
+4 novembre
+4 novembre
+20 luglio
+23 novembre
+4 novembre
+19 gennaio
+4 luglio
+19 ottobre
+4 novembre
+4 novembre
+4 novembre
+22 novembre
+4 novembre
+15 giugno
+27 novembre
+4 novembre
+4 novembre
+27 agosto
+10 dicembre
+4 novembre
+
+2016
+2016
+2016
+2016
+2016
+2017
+2017
+2016
+2018
+2016
+2017
+2017
+2018
+2017
+2017
+2016
+2018
+2016
+2016
+2017
+2016
+2016
+2016
+2016
+2017
+2016
+2016
+2016
+2017
+2016
+2016
+2018
+2018
+2017
+2016
+2016
+2016
+2017
+2016
+2017
+2016
+2016
+2016
+2017
+2016
+2016
+
+0.814.012
+
+Clima. Acc. di Parigi
+
+Stati partecipanti
+
+Ratifica
+
+Entrata in vigore
+
 Palestina
 Panama
 Papua Nuova Guinea
@@ -1393,217 +1580,16 @@ Romania
 Ruanda
 Saint Kitts e Nevis
 Saint Lucia
-
-16 marzo
-20 settembre
-2 febbraio
-4 novembre
-21 settembre
-16 novembre
-29 giugno
-22 aprile
-23 settembre
-5 ottobre
-21 settembre
-27 febbraio
-22 aprile
-21 settembre
-15 settembre
-20 giugno
-24 ottobre
-21 settembre
-19 settembre
-21 settembre
-22 aprile
-5 ottobre
-21 settembre
-16 maggio
-28 ottobre
-20 giugno
-4 ottobre
-28 luglio
-10 novembre
-22 aprile
-22 aprile
-21 settembre
-21 settembre
-14 ottobre
-25 luglio
-7 ottobre
-5 ottobre
-23 giugno
-18 novembre
-5 ottobre
-11 ottobre
-21 settembre
-1° giugno
-6 ottobre
-22 aprile
-22 aprile
-
-22
-
-Entrata in vigore
-
-2017
-2017
-2017
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2017
-2017
-2016
-2016
-2016
-
-15 aprile
-20 ottobre
-4 marzo
-4 dicembre
-4 novembre
-16 dicembre
-29 luglio
-4 novembre
-4 novembre
-4 novembre
-4 novembre
-29 marzo
-4 novembre
-4 novembre
-4 novembre
-20 luglio
-23 novembre
-4 novembre
-19 ottobre
-4 novembre
-4 novembre
-4 novembre
-4 novembre
-15 giugno
-27 novembre
-4 novembre
-4 novembre
-27 agosto
-10 dicembre
-4 novembre
-4 novembre
-4 novembre
-4 novembre
-13 novembre
-4 novembre
-6 novembre
-4 novembre
-23 luglio
-18 dicembre
-4 novembre
-10 novembre
-21 ottobre
-1° luglio
-5 novembre
-4 novembre
-4 novembre
-
-2017
-2017
-2017
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2017
-2017
-2016
-2016
-2016
-
-0.814.012
-
-Acc. di Parigi sul clima
-
-Stati partecipanti
-
-Ratifica
-
-Entrata in vigore
-
 Saint Vincent e Grenadine
 Samoa
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
 Sierra Leone
 Singapore
+Siria
 Slovacchia
 Slovenia
 Somalia
@@ -1616,28 +1602,48 @@ Svezia
 Svizzera
 Swaziland
 Tagikistan
+Tanzania
 Thailandia
 Timor Est
 Togo
 Tonga
+Trinidad e Tobago
 Tunisia
 Turkmenistan
-Tuvalu*
-Ucraina
-Uganda
-Ungheria
-Unione europea*
-Uruguay
-Vanuatu*
-Venezuela
-Vietnam
-Zambia
-Zimbabwe
 
+22 aprile
+2016
+21 settembre 2016
+21 settembre 2016
+14 ottobre
+2016
+25 luglio
+2016
+7 ottobre
+2016
+5 ottobre
+2016
+23 giugno
+2017
+18 novembre 2016
+5 ottobre
+2017
+11 ottobre
+2016
+21 settembre 2017
+1° giugno
+2017
+6 ottobre
+2016
+22 aprile
+2016
+22 aprile
+2016
 29 giugno
 2016
 22 aprile
 2016
+26 settembre 2018
 2 novembre 2016
 29 aprile
 2016
@@ -1646,6 +1652,7 @@ Zimbabwe
 2017
 1° novembre 2016
 21 settembre 2016
+13 novembre 2017 A
 5 ottobre
 2016
 16 dicembre 2016
@@ -1665,42 +1672,47 @@ Zimbabwe
 21 settembre 2016
 22 marzo
 2017
+18 maggio
+2018
 21 settembre 2016
 16 agosto
 2017
 28 giugno
 2017
 21 settembre 2016
+22 febbraio
+2018
 10 febbraio
 2017
 20 ottobre
 2016
-22 aprile
-2016
-19 settembre 2016
-21 settembre 2016
-5 ottobre
-2016
-5 ottobre
-2016
-19 ottobre
-2016
-21 settembre 2016
-21 luglio
-2017
-3 novembre 2016
-9 dicembre 2016
-7 agosto
-2017
 
 4 novembre
 4 novembre
+4 novembre
+13 novembre
+4 novembre
+6 novembre
+4 novembre
+23 luglio
+18 dicembre
+4 novembre
+10 novembre
+21 ottobre
+1° luglio
+5 novembre
+4 novembre
+4 novembre
+4 novembre
+4 novembre
+26 ottobre
 2 dicembre
 4 novembre
 4 novembre
 24 agosto
 1° dicembre
 4 novembre
+13 dicembre
 4 novembre
 15 gennaio
 4 novembre
@@ -1713,12 +1725,109 @@ Zimbabwe
 5 novembre
 4 novembre
 21 aprile
+17 giugno
 4 novembre
 15 settembre
 28 luglio
 4 novembre
+24 marzo
 12 marzo
 19 novembre
+
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2017
+2016
+2017
+2016
+2017
+2017
+2016
+2016
+2016
+2016
+2016
+2018
+2016
+2016
+2016
+2017
+2016
+2016
+2017
+2016
+2017
+2016
+2017
+2016
+2016
+2016
+2017
+2016
+2017
+2016
+2017
+2018
+2016
+2017
+2017
+2016
+2018
+2017
+2016
+23
+
+0.814.012
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+
+Tuvalu*
+Ucraina
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Vanuatu*
+Venezuela
+Vietnam
+Zambia
+Zimbabwe
+
+22 aprile
+19 settembre
+21 settembre
+5 ottobre
+5 ottobre
+19 ottobre
+21 settembre
+21 luglio
+3 novembre
+9 dicembre
+7 agosto
+
+Entrata in vigore
+
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2017
+2016
+2016
+2017
+
 4 novembre
 4 novembre
 4 novembre
@@ -1731,32 +1840,6 @@ Zimbabwe
 8 gennaio
 6 settembre
 
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2016
-2016
-2017
-2016
-2017
-2016
-2017
-2016
-2017
-2017
-2016
-2017
-2016
 2016
 2016
 2016
@@ -1775,13 +1858,7 @@ può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Uni
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a L’Acc. non si applica alla Groenlandia.
-b L’Acc. non si applica a Tokelau.
+b L’Acc. si applica a Tokelau.
 c Per il territorio europeo dei Paesi Bassi.
 
-23
-
-0.814.012
-
 24
-
-Protezione dell’equilibrio ecologico
