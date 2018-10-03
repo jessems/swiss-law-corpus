@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.150"
 title: "Organisationsreglement des Appellationsgerichts"
 lang: "de"
-version: "2017-03-14"
-source: "https://www.lexfind.ch/tolv/12229/de"
+version: "2018-10-04"
+source: "https://www.lexfind.ch/tolv/186811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3075"
 format: "pdf"
 ---
@@ -14,11 +14,10 @@ Appellationsgericht: Organisationsreglement
 154.150
 
 Organisationsreglement des Appellationsgerichts
-Vom 14. März 2017 (Stand 14. März 2017)
+Vom 14. März 2017 (Stand 4. Oktober 2018)
 Das Appellationsgericht des Kantons Basel-Stadt,
-gestützt auf die §§ 10, 32, 35, 36, 47, 48, 50, 55 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1) sowie die §§ 2 – 8,
-20 – 23 und 33 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni
-2010 2),
+gestützt auf die §§ 10, 32, 35, 36, 47, 48, 50, 55 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1) sowie die §§
+2 – 8, 20 – 23 und 33 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010 2),
 beschliesst:
 
 1. Grundsätze
@@ -26,78 +25,70 @@ beschliesst:
 
 Grundsätze
 
-Das Appellationsgericht ist in der Rechtsprechung unabhängig und
-nur dem Recht verpflichtet.
-2
-Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und Befugnisse des Gerichtsrats verwaltet es sich selbst. Dabei
-beachten seine Leitungsorgane die Grundsätze der Haushaltführung
-gemäss § 3 in Verbindung mit § 2 des Gesetzes über den kantonalen
-Finanzhaushalt (Finanzhaushaltsgesetz) vom 14. März 2012.
+Das Appellationsgericht ist in der Rechtsprechung unabhängig und nur dem Recht verpflichtet.
+Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und Befugnisse des Ge richtsrats verwaltet es sich selbst. Dabei beachten seine Leitungsorgane die Grundsätze der Haushaltführung gemäss § 3 in Verbindung mit § 2 des Gesetzes über den kantonalen Finanzhaushalt (Finanzhaushaltsgesetz) vom 14. März 2012.
 3
-Das Appellationsgericht bekennt sich gegen innen und aussen zum
-Grundsatz der Transparenz und zum Recht auf Information, unter Beachtung des Amtsgeheimnisses und des Datenschutzes.
+Das Appellationsgericht bekennt sich gegen innen und aussen zum Grundsatz der Transparenz und
+zum Recht auf Information, unter Beachtung des Amtsgeheimnisses und des Datenschutzes.
 1
+2
 
 2. Organe der Gerichtsleitung und ihre Aufgaben
 § 2
 1
-
-1)
-2)
 
 Organe der Gerichtsleitung
 
 Organe der Gerichtsleitung des Appellationsgerichts sind:
 a)
 das Gesamtgericht;
-b)
-die Präsidienkonferenz;
+b) die Präsidienkonferenz;
 c)
 die Vorsitzende Präsidentin oder der Vorsitzende Präsident;
-d)
-der Personalausschuss;
+d) der Personalausschuss;
 e)
 die Abteilungskonferenzen;
 f)
 die Abteilungspräsidien;
-g)
-die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber;
-h)
-die Verwaltungschefin oder der Verwaltungschef.
+g) die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber;
+h) die Verwaltungschefin oder der Verwaltungschef.
+
+§ 3
+
+Allgemeine Grundsätze
+
+Jedes Gerichtsmitglied verfügt in allen Organen des Appellationsgerichts, denen es mit Stimmrecht
+angehört, über eine Stimme; das vorsitzende Mitglied des Organs bzw. bei Verhinderung dessen Stellvertretung stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
+1
+
+1)
+2)
 
 SG 154.100.
 SG 153.260.
 
 1
 
+Appellationsgericht: Organisationsreglement
+
 154.150
-§ 3
-
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
-
-Allgemeine Grundsätze
-
-Jedes Gerichtsmitglied verfügt in allen Organen des Appellationsgerichts, denen es mit Stimmrecht angehört, über eine Stimme; das vorsitzende Mitglied des Organs bzw. bei Verhinderung dessen Stellvertretung stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
-1
 
 2.1 Gesamtgericht
 § 4
 
 Bestand und Verfahren
 
-Dem Gesamtgericht gehören alle Präsidentinnen und Präsidenten
-sowie alle Richterinnen und Richter des Appellationsgerichts an. Die
-Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber sowie die
+Dem Gesamtgericht gehören alle Präsidentinnen und Präsidenten sowie alle Richterinnen und Richter
+des Appellationsgerichts an. Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber sowie die
 Verwaltungschefin oder der Verwaltungschef gehören dem Gesamtgericht mit beratender Stimme an.
 2
-Das Gesamtgericht fasst seine Beschlüsse nach Anordnung der Vorsitzenden Präsidentin oder des Vorsitzenden Präsidenten entweder in
-Plenarsitzungen oder auf dem Zirkulationsweg.
+Das Gesamtgericht fasst seine Beschlüsse nach Anordnung der Vorsitzenden Präsidentin oder des
+Vorsitzenden Präsidenten entweder in Plenarsitzungen oder auf dem Zirkulationsweg.
 3
-Die Vorsitzende Präsidentin oder der Vorsitzende Präsident lädt
-mindestens 10 Tage vorher auf schriftlichem Wege in Plenarsitzungen.
+Die Vorsitzende Präsidentin oder der Vorsitzende Präsident lädt mindestens 10 Tage vorher auf
+schriftlichem Wege in Plenarsitzungen.
 4
-Auf Antrag von mindestens fünf Gerichtsmitgliedern hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident eine Plenarsitzung
-einzuberufen. Ein allenfalls bereits eingeleitetes Zirkulationsverfahren ist auf entsprechenden Antrag aufzuheben.
+Auf Antrag von mindestens fünf Gerichtsmitgliedern hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident eine Plenarsitzung einzuberufen. Ein allenfalls bereits eingeleitetes Zirkulationsverfahren ist auf entsprechenden Antrag aufzuheben.
 5
 Das Gesamtgericht ist bei Anwesenheit von wenigstens 14 Mitgliedern beschlussfähig.
 6
@@ -108,56 +99,45 @@ Das Gesamtgericht kann weitere Personen zu seinen Sitzungen beiziehen.
 
 Aufgaben des Gesamtgerichts
 
-Das Gesamtgericht erlässt die Reglemente, deren Erlass in die Kompetenz des Appellationsgerichts fällt.
+Das Gesamtgericht erlässt die Reglemente, deren Erlass in die Kompetenz des Appellationsgerichts
+fällt.
 2
 Es genehmigt und verabschiedet die Jahresberichte und Jahresrechnungen des Appellationsgerichts.
 3
 Es wählt
 a)
-die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten und deren beziehungsweise dessen Stellvertretung sowohl
-hinsichtlich der Leitung des Appellationsgerichts wie auch
-mit Bezug auf den Einsitz im Gerichtsrat für die Dauer einer
-Amtszeit;
-b)
-die Richterinnen und Richter für Zwangsmassnahmen im
-Ausländerrecht für die Dauer einer Amtszeit (§ 2 Abs. 2 des
-Gesetzes über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010);
+die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten und deren beziehungsweise
+dessen Stellvertretung sowohl hinsichtlich der Leitung des Appellationsgerichts wie auch mit
+Bezug auf den Einsitz im Gerichtsrat für die Dauer einer Amtszeit;
+b) die Richterinnen und Richter für Zwangsmassnahmen im Ausländerrecht für die Dauer einer
+Amtszeit (§ 2 Abs. 2 des Gesetzes über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010);
 c)
-die vom Appellationsgericht zu wählenden Mitglieder und
-Ersatzmitglieder der Aufsichtsbehörde über die Anwältinnen
-und Anwälte für die Dauer einer Amtszeit von sechs Jahren
-(§ 18 Abs. 3 des Advokaturgesetzes vom 15. Mai 2002);
+die vom Appellationsgericht zu wählenden Mitglieder und Ersatzmitglieder der Aufsichtsbehörde über die Anwältinnen und Anwälte für die Dauer einer Amtszeit von sechs Jahren (§
+18 Abs. 3 des Advokaturgesetzes vom 15. Mai 2002);
+d) die vom Appellationsgericht zu wählenden Mitglieder der Anwaltsprüfungsbehörde für die
+Dauer einer Amtszeit von 6 Jahren (§ 9 des Advokaturgesetzes);
+e)
+die vom Kanton Basel-Stadt zu bestellenden Mitglieder der Rekurskommission Bostadel für
+die Dauer einer Amtszeit von 6 Jahren (Art. 17 des Vertrages zwischen den Kantonen BaselStadt und Zug zur Errichtung und zum Betrieb einer gemeinsamen Strafanstalt im Bostadel
+[Kanton Zug] vom 27. Februar 1973);
+f)
+die Visitatorinnen und Visitatoren des Zivilgerichts, des Strafgerichts und des Jugendgerichts
+für die Dauer von zwei Jahren.
 1
+
+Es beschliesst über die Genehmigung der gesetzlich vorgesehenen Reglemente des Zivilgerichts, des
+Strafgerichts und des Jugendgerichts.
+5
+Es übt die Aufsicht über das Zivilgericht, das Strafgericht und das Jugendgericht aus. Es beschliesst
+über die Genehmigung der jährlichen Aufsichtsberichte der Visitatorinnen und Visitatoren. Das Ge samtgericht kann im Einzelfall ein kürzeres Berichtsintervall beschliessen, wenn dies für die Aus übung der Aufsicht über ein unteres Gericht erforderlich erscheint. Es übt seine Aufsicht durch Beschlüsse und Weisungen an die unteren Gerichte aus und berichtet nötigenfalls dem Grossen Rat oder
+dessen Organen der Oberaufsicht.
+4
 
 2
 
 Appellationsgericht: Organisationsreglement
 
 154.150
-
-d)
-
-die vom Appellationsgericht zu wählenden Mitglieder der
-Anwaltsprüfungsbehörde für die Dauer einer Amtszeit von
-6 Jahren (§ 9 des Advokaturgesetzes);
-e)
-die vom Kanton Basel-Stadt zu bestellenden Mitglieder der
-Rekurskommission Bostadel für die Dauer einer Amtszeit
-von 6 Jahren (Art. 17 des Vertrages zwischen den Kantonen
-Basel-Stadt und Zug zur Errichtung und zum Betrieb einer
-gemeinsamen Strafanstalt im Bostadel [Kanton Zug] vom
-27. Februar 1973);
-f)
-die Visitatorinnen und Visitatoren des Zivilgerichts, des Strafgerichts und des Jugendgerichts für die Dauer von zwei
-Jahren.
-4
-Es beschliesst über die Genehmigung der gesetzlich vorgesehenen
-Reglemente des Zivilgerichts, des Strafgerichts und des Jugendgerichts.
-5
-Es übt die Aufsicht über das Zivilgericht, das Strafgericht und das Jugendgericht aus. Es beschliesst über die Genehmigung der jährlichen
-Aufsichtsberichte der Visitatorinnen und Visitatoren. Das Gesamtgericht kann im Einzelfall ein kürzeres Berichtsintervall beschliessen,
-wenn dies für die Ausübung der Aufsicht über ein unteres Gericht erforderlich erscheint. Es übt seine Aufsicht durch Beschlüsse und Weisungen an die unteren Gerichte aus und berichtet nötigenfalls dem
-Grossen Rat oder dessen Organen der Oberaufsicht.
 
 2.2 Präsidienkonferenz
 § 6
@@ -165,126 +145,108 @@ Grossen Rat oder dessen Organen der Oberaufsicht.
 Bestand und Verfahren
 
 Der Präsidienkonferenz gehören alle Präsidentinnen und Präsidenten des Appellationsgerichts an.
-2
-Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber und
-die Verwaltungschefin oder der Verwaltungschef gehören der Präsidienkonferenz mit beratender Stimme an. Auf Beschluss der Präsidienkonferenz können weitere Mitarbeitende des Appellationsgerichts mit beratender Stimme in die Präsidienkonferenz aufgenommen werden.
+Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber und die Verwaltungschefin oder der
+Verwaltungschef gehören der Präsidienkonferenz mit beratender Stimme an. Auf Beschluss der Präsidienkonferenz können weitere Mitarbeitende des Appellationsgerichts mit beratender Stimme in die
+Präsidienkonferenz aufgenommen werden.
 3
-Die Präsidienkonferenz fasst ihre Beschlüsse nach Anordnung der
-Vorsitzenden Präsidentin oder des Vorsitzenden Präsidenten entweder in einer Sitzung oder auf dem Zirkulationsweg.
+Die Präsidienkonferenz fasst ihre Beschlüsse nach Anordnung der Vorsitzenden Präsidentin oder des
+Vorsitzenden Präsidenten entweder in einer Sitzung oder auf dem Zirkulationsweg.
 4
-Auf Antrag von mindestens zwei stimmberechtigten Mitgliedern hat
-die Vorsitzende Präsidentin oder der Vorsitzende Präsident die Präsidienkonferenz in eine Sitzung zu laden. Ein allenfalls bereits eingeleitetes Zirkulationsverfahren ist auf entsprechenden Antrag aufzuheben.
+Auf Antrag von mindestens zwei stimmberechtigten Mitgliedern hat die Vorsitzende Präsidentin oder
+der Vorsitzende Präsident die Präsidienkonferenz in eine Sitzung zu laden. Ein allenfalls bereits eingeleitetes Zirkulationsverfahren ist auf entsprechenden Antrag aufzuheben.
 5
-Die Präsidienkonferenz ist bei Anwesenheit von wenigstens sechs
-stimmberechtigten Mitgliedern beschlussfähig.
+Die Präsidienkonferenz ist bei Anwesenheit von wenigstens sechs stimmberechtigten Mitgliedern beschlussfähig.
 6
-Auf Beschluss der Vorsitzenden Präsidentin oder des Vorsitzenden
-Präsidenten können weitere Personen zu den Präsidienkonferenzen
-beigezogen werden.
+Auf Beschluss der Vorsitzenden Präsidentin oder des Vorsitzenden Präsidenten können weitere Personen zu den Präsidienkonferenzen beigezogen werden.
 1
+2
 
-3
-
-154.150
 § 7
-
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
 
 Aufgaben
 
-Die Präsidienkonferenz beschliesst
-a)
-über die Zuteilung der einzelnen Präsidentinnen und Präsidenten an die Abteilungen des Appellationsgerichts (§ 89
-Abs. 3 GOG) und über die Aushilfe von Präsidentinnen und
-Präsidenten in anderen Abteilungen;
-b)
-über den Abtausch von Pensen der Präsidiumsmitglieder untereinander (§ 38 Abs. 1 GOG);
-c)
-über die Übertragung der Funktion einer Präsidentin oder eines Präsidenten für einzelne Fälle an eine Richterin oder
-einen Richter (§ 39 GOG);
-d)
-über besondere Entschädigungen für Richterinnen und Richter, die mit besonderen Funktionen beauftragt oder die über
-das übliche Mass in Anspruch genommen werden
-(§ 61 Abs. 4 GOG);
-e)
-über unverzüglich notwendige Massnahmen im Rahmen von
-Amtsenthebungsverfahren, welche das Appellationsgericht,
-das Zivil-, Straf- oder Jugendgericht sowie die Präsidentin
-oder den Präsidenten des Gerichts für fürsorgerische Unterbringungen betreffen (§ 65 Abs. 3 GOG);
-f)
-über den Bestand einer Pflicht zur Offenlegung einer Interessenbindung, wenn diese von einem Mitglied des Präsidiums
-oder einer Richterin oder einem Richter bestritten wird
-(§ 60 Abs. 5 GOG).
-2
-Sie wählt
-a)
-die Vorsitzenden der öffentlich-rechtlichen, strafrechtlichen
-und zivilrechtlichen Abteilung des Appellationsgerichts und
-deren Stellvertretungen (§ 89 Abs. 2 GOG);
-b)
-die Mitglieder des Personalausschusses;
-c)
-die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber und die Leitende Gerichtsschreiberin oder den
-Leitenden Gerichtsschreiber als deren beziehungsweise dessen Stellvertretung;
-d)
-die drei Abteilungsgerichtsschreiberinnen oder -schreiber.
-3
-Sie ist zuständig für die Begründung und die Aufhebung von Anstellungsverhältnissen der Gerichtsschreiberinnen und Gerichtsschreiber
-sowie der Verwaltungschefin oder des Verwaltungschefs und erlässt in
-diesen Anstellungsverhältnissen personalrechtliche Massnahmen
-(§ 62 Abs. 2 GOG).
-4
-Sie macht dem Grossen Rat Mitteilung, wenn aufgrund der Aufsicht
-über die unteren Gerichte über eine Amtsenthebung gemäss
-§ 65 GOG entschieden werden muss.
-5
-Sie fördert die Einheitlichkeit der Rechtsprechung bezüglich Rechtsfragen und weiterer Belange, die der Koordination über die Abteilungen hinaus bedürfen (§ 35 Abs. 1 Satz 2 GOG).
-6
-Im Übrigen beschliesst die Präsidienkonferenz über alle Gegenstände, die nicht durch Reglement oder Beschluss einem anderen Organ
-des Gerichts delegiert worden sind (§ 35 Abs. 1 GOG).
 1
 
+Die Präsidienkonferenz beschliesst
+a)
+über die Zuteilung der einzelnen Präsidentinnen und Präsidenten an die Abteilungen des Appellationsgerichts (§ 89 Abs. 3 GOG) und über die Aushilfe von Präsidentinnen und Präsi denten in anderen Abteilungen;
+b) über den Abtausch von Pensen der Präsidiumsmitglieder untereinander (§ 38 Abs. 1 GOG);
+c)
+über die Übertragung der Funktion einer Präsidentin oder eines Präsidenten für einzelne Fälle
+an eine Richterin oder einen Richter (§ 39 GOG);
+d) über besondere Entschädigungen für Richterinnen und Richter, die mit besonderen Funktionen beauftragt oder die über das übliche Mass in Anspruch genommen werden
+(§ 61 Abs. 4 GOG);
+e)
+über unverzüglich notwendige Massnahmen im Rahmen von Amtsenthebungsverfahren, welche das Appellationsgericht, das Zivil-, Straf- oder Jugendgericht sowie die Präsidentin oder
+den Präsidenten des Gerichts für fürsorgerische Unterbringungen betreffen (§ 65 Abs. 3
+GOG);
+f)
+über den Bestand einer Pflicht zur Offenlegung einer Interessenbindung, wenn diese von einem Mitglied des Präsidiums oder einer Richterin oder einem Richter bestritten wird
+(§ 60 Abs. 5 GOG).
+
+2
+
+Sie wählt
+a)
+die Vorsitzenden der öffentlich-rechtlichen, strafrechtlichen und zivilrechtlichen Abteilung
+des Appellationsgerichts und deren Stellvertretungen (§ 89 Abs. 2 GOG);
+b) die Mitglieder des Personalausschusses;
+c)
+die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber und die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber als deren beziehungsweise dessen Stellvertretung;
+d) die drei Abteilungsgerichtsschreiberinnen oder -schreiber.
+
+Sie ist zuständig für die Begründung und die Aufhebung von Anstellungsverhältnissen der Gerichtsschreiberinnen und Gerichtsschreiber sowie der Verwaltungschefin oder des Verwaltungschefs und erlässt in diesen Anstellungsverhältnissen personalrechtliche Massnahmen (§ 62 Abs. 2 GOG).
 4
+Sie macht dem Grossen Rat Mitteilung, wenn aufgrund der Aufsicht über die unteren Gerichte über
+eine Amtsenthebung gemäss § 65 GOG entschieden werden muss.
+3
+
+3
 
 Appellationsgericht: Organisationsreglement
 
 154.150
+
+Sie fördert die Einheitlichkeit der Rechtsprechung bezüglich Rechtsfragen und weiterer Belange, die
+der Koordination über die Abteilungen hinaus bedürfen (§ 35 Abs. 1 Satz 2 GOG).
+6
+Im Übrigen beschliesst die Präsidienkonferenz über alle Gegenstände, die nicht durch Reglement
+oder Beschluss einem anderen Organ des Gerichts delegiert worden sind (§ 35 Abs. 1 GOG).
+5
 
 2.3 Vorsitzende Präsidentin oder Vorsitzender Präsident
 § 8
 
 Aufgaben
 
-Die Vorsitzende Präsidentin oder der Vorsitzende Präsident vertritt
-das Appellationsgericht nach innen und aussen (§ 36 Abs. 2 GOG).
+Die Vorsitzende Präsidentin oder der Vorsitzende Präsident vertritt das Appellationsgericht nach innen und aussen (§ 36 Abs. 2 GOG).
 2
 Sie oder er leitet die Sitzungen des Gesamtgerichts und der Präsidienkonferenz.
 3
-Sie oder er führt unter Vorbehalt der Zuständigkeiten der Präsidienkonferenz und des Personalausschusses die Aufsicht über das Personal. Sie oder er ist zuständig für die Begründung und Aufhebung von
-Anstellungsverhältnissen mit aushilfsweise angestelltem Personal sowie mit den Volontärinnen und Volontären. Diese Aufgaben kann sie
-oder er an Mitarbeiterinnen und Mitarbeiter des Gerichts delegieren.
+Sie oder er führt unter Vorbehalt der Zuständigkeiten der Präsidienkonferenz und des Personalausschusses die Aufsicht über das Personal. Sie oder er ist zuständig für die Begründung und Aufhebung
+von Anstellungsverhältnissen mit aushilfsweise angestelltem Personal sowie mit den Volontärinnen
+und Volontären. Diese Aufgaben kann sie oder er an Mitarbeiterinnen und Mitarbeiter des Gerichts
+delegieren.
 4
-Sie oder er wacht über die Einhaltung der Pflicht zur Offenlegung
-von Interessenbindungen und verpflichtet unter Vorbehalt der Entscheidkompetenz der Präsidienkonferenz nötigenfalls mitteilungspflichtige Personen zur Offenlegung. Sie oder er erstellt das Verzeichnis der Interessenbindungen der Mitglieder des Appellationsgerichts
-zu Handen des Gerichtsrats (§ 60 Abs. 4 und 5 GOG).
+Sie oder er wacht über die Einhaltung der Pflicht zur Offenlegung von Interessenbindungen und verpflichtet unter Vorbehalt der Entscheidkompetenz der Präsidienkonferenz nötigenfalls mitteilungspflichtige Personen zur Offenlegung. Sie oder er erstellt das Verzeichnis der Interessenbindungen der
+Mitglieder des Appellationsgerichts zu Handen des Gerichtsrats (§ 60 Abs. 4 und 5 GOG).
 5
-Sie oder er nimmt Präsidentinnen und Präsidenten des Appellationsgerichts beim Amtsantritt das Handgelübde ab.
+Sie oder er nimmt Präsidentinnen und Präsidenten des Appellationsgerichts beim Amtsantritt das
+Handgelübde ab.
 6
-Sie oder er informiert die Gerichte über das dem Appellationsgericht zur Kenntnis gebrachte Prüfungsprogramm der Finanzkontrolle
-(§ 2 Abs. 4 des Finanz- und Verwaltungskontrollgesetzes [FVKG] vom
-17. September 2003).
+Sie oder er informiert die Gerichte über das dem Appellationsgericht zur Kenntnis gebrachte Prüfungsprogramm der Finanzkontrolle (§ 2 Abs. 4 des Finanz- und Verwaltungskontrollgesetzes
+[FVKG] vom 17. September 2003).
 7
-Sie oder er entscheidet über den Zugang zu Informationen mittels
-Verfügung gemäss § 33 Abs. 4 IDG. Vorbehalten bleibt § 29 dieses Reglements.
+Sie oder er entscheidet über den Zugang zu Informationen mittels Verfügung gemäss § 33 Abs. 4
+IDG. Vorbehalten bleibt § 29 dieses Reglements.
 1
 
 § 9
 
 Entlastung von Rechtsprechungsaufgaben
 
-Die Vorsitzende Präsidentin oder der Vorsitzende Präsident wird im
-Umfang ihrer beziehungsweise seiner Leitungsfunktionen von den
-Aufgaben in der Rechtsprechung entlastet.
+Die Vorsitzende Präsidentin oder der Vorsitzende Präsident wird im Umfang ihrer beziehungsweise
+seiner Leitungsfunktionen von den Aufgaben in der Rechtsprechung entlastet.
 1
 
 2.4 Personalausschuss
@@ -292,39 +254,34 @@ Aufgaben in der Rechtsprechung entlastet.
 
 Zusammensetzung und Aufgaben
 
-Dem Personalausschuss gehören die Vorsitzende Präsidentin oder
-der Vorsitzende Präsident sowie zwei von der Präsidienkonferenz
-gewählte weitere Mitglieder des Präsidiums des Appellationsgerichts
+Dem Personalausschuss gehören die Vorsitzende Präsidentin oder der Vorsitzende Präsident sowie
+zwei von der Präsidienkonferenz gewählte weitere Mitglieder des Präsidiums des Appellationsgerichts
 an.
 2
-Er ist unter Vorbehalt der Kompetenz der Präsidienkonferenz und
-der Vorsitzenden Präsidentin oder des Vorsitzenden Präsidenten zuständig für die Begründung und die Aufhebung der Anstellungsverhältnisse mit Mitarbeiterinnen und Mitarbeitern des Appellationsgerichts und erlässt in diesem Umfang personalrechtliche Massnahmen.
+Er ist unter Vorbehalt der Kompetenz der Präsidienkonferenz und der Vorsitzenden Präsidentin oder
+des Vorsitzenden Präsidenten zuständig für die Begründung und die Aufhebung der Anstellungsverhältnisse mit Mitarbeiterinnen und Mitarbeitern des Appellationsgerichts und erlässt in diesem Umfang personalrechtliche Massnahmen.
 1
 
-5
+4
+
+Appellationsgericht: Organisationsreglement
 
 154.150
-
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
 
 2.5 Abteilungskonferenzen
 § 11
 
 Zusammensetzung und Aufgaben
 
-Den Abteilungskonferenzen der öffentlich-rechtlichen, strafrechtlichen und zivilrechtlichen Abteilung gehören die der jeweiligen Abteilung zugeteilten Präsidentinnen und Präsidenten sowie mit beratender
-Stimme die jeweilige Abteilungsgerichtsschreiberin oder der jeweilige
-Abteilungsgerichtsschreiber an.
+Den Abteilungskonferenzen der öffentlich-rechtlichen, strafrechtlichen und zivilrechtlichen Abteilung gehören die der jeweiligen Abteilung zugeteilten Präsidentinnen und Präsidenten sowie mit beratender Stimme die jeweilige Abteilungsgerichtsschreiberin oder der jeweilige Abteilungsgerichtsschreiber an.
 2
-Die oder der Vorsitzende der Abteilung oder die Abteilung können
-den Beizug von weiteren Gerichtsschreiberinnen und Gerichtsschreibern, die im jeweiligen Fachbereich tätig sind, an die Sitzungen der
-Abteilungskonferenz beschliessen.
+Die oder der Vorsitzende der Abteilung oder die Abteilung können den Beizug von weiteren Gerichtsschreiberinnen und Gerichtsschreibern, die im jeweiligen Fachbereich tätig sind, an die Sitzun gen der Abteilungskonferenz beschliessen.
 3
-Die Abteilungskonferenzen fördern die Einheitlichkeit der Rechtsprechung bezüglich Rechtsfragen und weiterer Belange, die keiner
-Koordination über die jeweilige Abteilung hinaus bedürfen.
+Die Abteilungskonferenzen fördern die Einheitlichkeit der Rechtsprechung bezüglich Rechtsfragen
+und weiterer Belange, die keiner Koordination über die jeweilige Abteilung hinaus bedürfen.
 4
-Sie beschliessen über Grundsätze der Fallzuteilung innerhalb der
-Abteilung sowie der Besetzung der Spruchkörper der Abteilung.
+Sie beschliessen über Grundsätze der Fallzuteilung innerhalb der Abteilung sowie der Besetzung der
+Spruchkörper der Abteilung.
 1
 
 2.6 Vorsitzende der Abteilungen
@@ -332,9 +289,11 @@ Abteilung sowie der Besetzung der Spruchkörper der Abteilung.
 
 Aufgaben
 
-Den Vorsitzenden der Abteilungen obliegt die Zuteilung der einzelnen Geschäfte ihrer Abteilung nach Massgabe dieses Reglements.
+Den Vorsitzenden der Abteilungen obliegt die Zuteilung der einzelnen Geschäfte ihrer Abteilung
+nach Massgabe dieses Reglements.
 2
-Sie wachen über die zeitgerechte Erledigung der einzelnen Verfahren ihrer Abteilung und treffen in Absprache mit der Abteilungskonferenz gegebenenfalls erforderliche Massnahmen zu deren Gewährleistung.
+Sie wachen über die zeitgerechte Erledigung der einzelnen Verfahren ihrer Abteilung und treffen in
+Absprache mit der Abteilungskonferenz gegebenenfalls erforderliche Massnahmen zu deren Gewähr leistung.
 1
 
 2.7 Erste Gerichtsschreiberin oder Erster Gerichtsschreiber
@@ -342,15 +301,86 @@ Sie wachen über die zeitgerechte Erledigung der einzelnen Verfahren ihrer Abtei
 
 Aufgaben (§ 47 Abs. 2 GOG)
 
-Der Ersten Gerichtsschreiberin oder dem Ersten Gerichtsschreiber
-obliegen alle ihr beziehungsweise ihm durch Gesetz, von der Präsidienkonferenz oder der Vorsitzenden Präsidentin oder dem Vorsitzenden Präsidenten zugewiesenen Aufgaben, insbesondere die Führung
-des Sekretariats der Präsidienkonferenz und der Aufsichtskommission
-über die Anwältinnen und Anwälte, ferner die Leitung des Gerichtsschreiberdienstes, die Sicherstellung der internen und externen Kommunikation sowie die Anleitung der Kanzleimitarbeitenden in juristischen Belangen. Im Rahmen dieser Aufgaben obliegt ihr oder ihm die
-Vertretung nach innen und aussen.
+Der Ersten Gerichtsschreiberin oder dem Ersten Gerichtsschreiber obliegen alle ihr beziehungsweise
+ihm durch Gesetz, von der Präsidienkonferenz oder der Vorsitzenden Präsidentin oder dem Vorsitzenden Präsidenten zugewiesenen Aufgaben, insbesondere die Führung des Sekretariats der Präsidienkonferenz und der Aufsichtskommission über die Anwältinnen und Anwälte, ferner die Leitung des Gerichtsschreiberdienstes, die Sicherstellung der internen und externen Kommunikation sowie die Anleitung der Kanzleimitarbeitenden in juristischen Belangen. Im Rahmen dieser Aufgaben obliegt ihr oder
+ihm die Vertretung nach innen und aussen.
 2
-Durch die Präsidienkonferenz können bestimmte Aufgaben an die
-Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber
-oder an weitere Mitarbeitende delegiert werden.
+Durch die Präsidienkonferenz können bestimmte Aufgaben an die Leitende Gerichtsschreiberin oder
+den Leitenden Gerichtsschreiber oder an weitere Mitarbeitende delegiert werden.
+1
+
+2.8 Verwaltungschefin oder Verwaltungschef
+§ 14
+
+Aufgaben (§ 48 Abs. 2 und 50 GOG)
+
+Der Verwaltungschefin oder dem Verwaltungschef unterstehen die Kanzlei sowie die für alle Gerich te zentralisierten Bereiche des Rechnungswesens und der Informatik.
+2
+Sie oder er ist verantwortlich für die Finanz- und Investitionsplanung sowie die IT-Strategie. Sie oder
+er gewährleistet die notwendigen Informatikdienstleistungen. Sie oder er erstellt das Budget sowie die
+Rechnung mit den dazugehörigen Berichten und informiert die Präsidienkonferenz darüber. Ausser dem ist sie oder er zuständig für die Sicherheit, die Beschaffung von Archivräumen, das Mobiliar und
+die Liegenschaftsverwaltung, soweit diese nicht von anderen kantonalen Amtsstellen übernommen
+wird.
+3
+Im Rahmen dieser Aufgaben obliegt ihr oder ihm die Vertretung nach innen und aussen.
+1
+
+5
+
+Appellationsgericht: Organisationsreglement
+
+154.150
+
+Durch die Präsidienkonferenz können bestimmte Aufgaben an weitere Mitarbeitende delegiert werden.
+4
+
+3. Gerichtsschreiberinnen und Gerichtsschreiber
+§ 15
+
+Aufgaben der Gerichtsschreiberinnen und Gerichtsschreiber
+
+Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen die ihnen durch Gesetz zugewiesenen
+Aufgaben bei der Rechtsprechung. Ihnen obliegen insbesondere die Teilnahme an der Urteilsfindung
+mit beratender Stimme (einschliesslich Antragsrecht) und die Verfassung der schriftlichen Urteilsbe gründungen sowie allfälliger Beschwerdevernehmlassungen an das Schweizerische Bundesgericht. Sie
+wirken mit bei der Ausbildung juristischer Volontärinnen und Volontäre und können zur Instruktion
+der Gerichtsverfahren beigezogen werden.
+2
+Die Präsidentinnen und Präsidenten und die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber können ihnen weitere Aufgaben zuweisen.
+1
+
+4. Kanzlei, Rechnungswesen und Informatikstelle
+§ 16
+
+Aufgaben der Kanzlei
+
+Die Mitarbeitenden der Kanzlei des Appellationsgerichts sind verantwortlich für sämtliche
+administrativen Aufgaben, die bei der Rechtsprechung anfallen, insbesondere für die Erstellung der
+Falldossiers und die Zuordnung von Eingaben, die technische Verarbeitung und den Versand von Verfügungen und Entscheiden, die Organisation und Durchführung der Gerichtsverhandlungen, die Aktenzirkulation und die ordnungsgemässe Archivierung nach Abschluss der Prozesse.
+2
+Die Kanzlei gewährleistet den Schalter- und Weibeldienst. Ferner ist sie zuständig für die Beschaffung von Büromaterial und alle weiteren administrativen Belange, welche für das Funktionieren des
+Gerichtsbetriebs massgeblich sind.
+3
+Die Präsidentinnen und Präsidenten, die Verwaltungschefin oder der Verwaltungschef sowie die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber können ihnen weitere Arbeiten zuweisen.
+1
+
+§ 17
+
+Rechnungswesen
+
+Das Rechnungswesen ist verantwortlich für die Buchhaltung und das Controlling aller Gerichtsbetriebe mit den angeschlossenen Ämtern sowie die finanzielle Abwicklung der Gerichtsverfahren, ins besondere des Inkassowesens, soweit nicht einzelne dieser Aufgaben durch Beschluss des Gerichtsrats
+oder der Präsidienkonferenz des Appellationsgerichts einer anderen Amtsstelle übertragen worden
+sind. Es ist ausserdem zuständig zur Betreuung des elektronischen Systems zur Erfassung der Arbeitszeit der Mitarbeitenden und zur Eingabe der dabei notwendigen Mutationen. Ferner können ihm weitere Aufgaben im Finanzbereich zugewiesen werden.
+2
+Zudem bedient das Rechnungswesen den Schalterdienst und die Kasse.
+1
+
+§ 18
+
+Informatikstelle
+
+Die Informatikstelle ist verantwortlich für sämtliche Informatikdienstleistungen, welche für die Aufgabenerfüllung der Gerichte notwendig sind, insbesondere die Bereitstellung der notwendigen Hardund Software. Sie wirkt mit bei der Entwicklung und Umsetzung der Informatikstrategie des Appella tionsgerichts und des Gerichtsrats und ist dafür besorgt, dass die finanziellen Vorgaben und anerkannten Sicherheitsstandards eingehalten werden. Ferner gewährleistet sie die technische Koordination mit
+den Informatikstellen des Kantons. Es können ihr weitere Aufgaben im Informatikbereich zugewiesen
+werden.
 1
 
 6
@@ -359,185 +389,98 @@ Appellationsgericht: Organisationsreglement
 
 154.150
 
-2.8 Verwaltungschefin oder Verwaltungschef
-§ 14
-
-Aufgaben (§ 48 Abs. 2 und 50 GOG)
-
-Der Verwaltungschefin oder dem Verwaltungschef unterstehen die
-Kanzlei sowie die für alle Gerichte zentralisierten Bereiche des Rechnungswesens und der Informatik.
-2
-Sie oder er ist verantwortlich für die Finanz- und Investitionsplanung
-sowie die IT-Strategie. Sie oder er gewährleistet die notwendigen Informatikdienstleistungen. Sie oder er erstellt das Budget sowie die
-Rechnung mit den dazugehörigen Berichten und informiert die Präsidienkonferenz darüber. Ausserdem ist sie oder er zuständig für die Sicherheit, die Beschaffung von Archivräumen, das Mobiliar und die
-Liegenschaftsverwaltung, soweit diese nicht von anderen kantonalen
-Amtsstellen übernommen wird.
-3
-Im Rahmen dieser Aufgaben obliegt ihr oder ihm die Vertretung
-nach innen und aussen.
-4
-Durch die Präsidienkonferenz können bestimmte Aufgaben an weitere Mitarbeitende delegiert werden.
-1
-
-3. Gerichtsschreiberinnen und Gerichtsschreiber
-§ 15
-
-Aufgaben der Gerichtsschreiberinnen und Gerichtsschreiber
-
-Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen die ihnen
-durch Gesetz zugewiesenen Aufgaben bei der Rechtsprechung. Ihnen
-obliegen insbesondere die Teilnahme an der Urteilsfindung mit beratender Stimme (einschliesslich Antragsrecht) und die Verfassung der
-schriftlichen Urteilsbegründungen sowie allfälliger Beschwerdevernehmlassungen an das Schweizerische Bundesgericht. Sie wirken mit
-bei der Ausbildung juristischer Volontärinnen und Volontäre und können zur Instruktion der Gerichtsverfahren beigezogen werden.
-2
-Die Präsidentinnen und Präsidenten und die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber können ihnen weitere Aufgaben
-zuweisen.
-1
-
-4. Kanzlei, Rechnungswesen und Informatikstelle
-§ 16
-
-Aufgaben der Kanzlei
-
-Die Mitarbeitenden der Kanzlei des Appellationsgerichts sind verantwortlich für sämtliche administrativen Aufgaben, die bei der
-Rechtsprechung anfallen, insbesondere für die Erstellung der Falldossiers und die Zuordnung von Eingaben, die technische Verarbeitung
-und den Versand von Verfügungen und Entscheiden, die Organisation
-und Durchführung der Gerichtsverhandlungen, die Aktenzirkulation
-und die ordnungsgemässe Archivierung nach Abschluss der Prozesse.
-1
-
-7
-
-154.150
-
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
-
-Die Kanzlei gewährleistet den Schalter- und Weibeldienst. Ferner ist
-sie zuständig für die Beschaffung von Büromaterial und alle weiteren
-administrativen Belange, welche für das Funktionieren des Gerichtsbetriebs massgeblich sind.
-3
-Die Präsidentinnen und Präsidenten, die Verwaltungschefin oder der
-Verwaltungschef sowie die Erste Gerichtsschreiberin oder der Erste
-Gerichtsschreiber können ihnen weitere Arbeiten zuweisen.
-2
-
-§ 17
-
-Rechnungswesen
-
-Das Rechnungswesen ist verantwortlich für die Buchhaltung und das
-Controlling aller Gerichtsbetriebe mit den angeschlossenen Ämtern
-sowie die finanzielle Abwicklung der Gerichtsverfahren, insbesondere
-des Inkassowesens, soweit nicht einzelne dieser Aufgaben durch Beschluss des Gerichtsrats oder der Präsidienkonferenz des Appellationsgerichts einer anderen Amtsstelle übertragen worden sind. Es ist
-ausserdem zuständig zur Betreuung des elektronischen Systems zur
-Erfassung der Arbeitszeit der Mitarbeitenden und zur Eingabe der
-dabei notwendigen Mutationen. Ferner können ihm weitere Aufgaben
-im Finanzbereich zugewiesen werden.
-2
-Zudem bedient das Rechnungswesen den Schalterdienst und die
-Kasse.
-1
-
-§ 18
-
-Informatikstelle
-
-Die Informatikstelle ist verantwortlich für sämtliche Informatikdienstleistungen, welche für die Aufgabenerfüllung der Gerichte notwendig sind, insbesondere die Bereitstellung der notwendigen Hardund Software. Sie wirkt mit bei der Entwicklung und Umsetzung der
-Informatikstrategie des Appellationsgerichts und des Gerichtsrats und
-ist dafür besorgt, dass die finanziellen Vorgaben und anerkannten Sicherheitsstandards eingehalten werden. Ferner gewährleistet sie die
-technische Koordination mit den Informatikstellen des Kantons. Es
-können ihr weitere Aufgaben im Informatikbereich zugewiesen werden.
-1
-
 5. Fallzuteilung, Vertretung, Spruchkörperbildung und Ausstand
 § 19
 
 Fallzuteilung
 
-Die Vorsitzenden der Abteilungen teilen die einzelnen, beim Gericht
-eingehenden Geschäfte auf der Grundlage der Beschlüsse der Abteilungskonferenzen den einzelnen, der Abteilung angehörigen Präsidentinnen und Präsidenten zu.
+Die Vorsitzenden der Abteilungen teilen die einzelnen, beim Gericht eingehenden Geschäfte auf der
+Grundlage der Beschlüsse der Abteilungskonferenzen den einzelnen, der Abteilung angehörigen Präsidentinnen und Präsidenten zu.
 2
-Bei entsprechendem Bedarf sind die Präsidentinnen und Präsidenten
-auf Beschluss der Präsidienkonferenz zur Aushilfe in anderen Abteilungen verpflichtet.
-1
-
-8
-
-Appellationsgericht: Organisationsreglement
-
-154.150
-
-Im Falle der Verhinderung einer oder eines Vorsitzenden obliegt die
-Fallzuteilung der Stellvertretung und bei deren Verhinderung erfolgt
-sie nach Massgabe der Anciennität der Präsidiumsmitglieder, die der
-Abteilung angehören. Im Einzelfall ist die oder der Vorsitzende berechtigt, eine abweichende Vertretung zu bestimmen (insb. Ferienvertretung).
-4
-Die Zuteilung der Geschäfte an die Gerichtsschreiberinnen und Gerichtsschreiber erfolgt nach Massgabe eines Beschlusses der Abteilungskonferenz durch die Vorsitzende oder den Vorsitzenden der Abteilung, die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber oder die Abteilungsgerichtsschreiberin oder den Abteilungsgerichtsschreiber.
+Bei entsprechendem Bedarf sind die Präsidentinnen und Präsidenten auf Beschluss der Präsidienkonferenz zur Aushilfe in anderen Abteilungen verpflichtet.
 3
+Im Falle der Verhinderung einer oder eines Vorsitzenden obliegt die Fallzuteilung der Stellvertretung
+und bei deren Verhinderung erfolgt sie nach Massgabe der Anciennität der Präsidiumsmitglieder, die
+der Abteilung angehören. Im Einzelfall ist die oder der Vorsitzende berechtigt, eine abweichende Vertretung zu bestimmen (insb. Ferienvertretung).
+4
+Die Zuteilung der Geschäfte an die Gerichtsschreiberinnen und Gerichtsschreiber erfolgt nach Mass gabe eines Beschlusses der Abteilungskonferenz durch die Vorsitzende oder den Vorsitzenden der Abteilung, die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber oder die Abteilungsgerichtsschreiberin oder den Abteilungsgerichtsschreiber.
+1
 
 § 20
 
 Vertretung
 
-Die Instruktionsrichterin oder der Instruktionsrichter sorgt für die
-Stellvertretung in laufenden Verfahren im Falle ihrer beziehungsweise
-seiner Abwesenheit. Soweit keine Stellvertretung bestimmt ist, gelten
-die Grundsätze für die Fallzuteilung gemäss § 19 dieses Reglements
-analog.
+Die Instruktionsrichterin oder der Instruktionsrichter sorgt für die Stellvertretung in laufenden Verfahren im Falle ihrer beziehungsweise seiner Abwesenheit. Soweit keine Stellvertretung bestimmt ist,
+gelten die Grundsätze für die Fallzuteilung gemäss § 19 dieses Reglements analog.
 1
 
 § 21
 
 Spruchkörperbildung
 
-Die Zusammensetzung der Spruchkörper in den einzelnen Verfahren
-obliegt nach Massgabe der von den Abteilungskonferenzen getroffenen Beschlüsse der Ersten Gerichtsschreiberin oder dem Ersten Gerichtsschreiber oder der jeweiligen Abteilungsgerichtsschreiberin oder
-dem jeweiligen Abteilungsgerichtsschreiber.
+Die Zusammensetzung der Spruchkörper in den einzelnen Verfahren obliegt nach Massgabe der von
+den Abteilungskonferenzen getroffenen Beschlüsse den Vorsitzenden der Abteilungen und im Falle
+der Verhinderung ihrer jeweiligen Stellvertretung. 3)
+1
+
+§ 21a 4)
+
+Zuteilungsgrundsätze
+
+Bei der Fallzuteilung und Spruchkörperbildung berücksichtigen die Abteilungsvorsitzenden namentlich folgende Kriterien und Umstände:
+a)
+eine gleichmässige Berücksichtigung der Präsidentinnen und Präsidenten nach Massgabe ihrer Pensen in den jeweiligen Abteilungen, ihrer Belastung und zeitlichen Verfügbarkeit (insbesondere Abwesenheiten wegen Ferien, Krankheit etc.);
+b) eine gleichmässige Berücksichtigung der Richterinnen und Richter nach Massgabe ihrer zeitlichen Verfügbarkeit (insbesondere Abwesenheiten wegen Ferien, Krankheit etc.);
+c)
+die spezifischen Fachkenntnisse der Richterinnen und Richter sowie Präsidentinnen und Präsidenten im jeweiligen Sachbereich;
+d) die Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der
+Streitsache als angezeigt erscheinen lässt;
+e)
+die Mitwirkung in früheren Entscheiden im gleichen Sachbereich oder bei konnexen Verfahren.
 1
 
 § 22
 
 Verfahrensleitung betreffend Ausstand
 
-Tritt ein Mitglied des Gerichts von sich aus in den Ausstand, so erklärt es seinen Selbstaustritt der oder dem Vorsitzenden des Spruchkörpers oder der oder dem Vorsitzenden der Abteilung.
+Tritt ein Mitglied des Gerichts von sich aus in den Ausstand, so erklärt es seinen Selbstaustritt der
+oder dem Vorsitzenden des Spruchkörpers oder der oder dem Vorsitzenden der Abteilung.
 2
 Das Verfahren über strittige Ausstandsbegehren leitet die Instruktionsrichterin oder der Instruktionsrichter des betreffenden Verfahrens.
-3
-Ist die Instruktionsrichterin oder der Instruktionsrichter vom Ausstandsbegehren selber betroffen, so erfolgt die Zuteilung des Gesuchs
-nach den Regeln der Fallzuteilung. Sind alle Präsidentinnen und Präsidenten vom Gesuch selber betroffen und ist auf dieses einzutreten, so
-wird die Verfahrensleitung in analoger Anwendung von § 21 einer
-Richterin oder einem Richter zugewiesen.
-4
-Sind alle Präsidentinnen und Präsidenten wie auch alle Richterinnen
-und Richter vom Ausstandsbegehren betroffen und ist auf dieses einzutreten, so erfolgt die Zuteilung des Gesuchs nach dem Verfahren
-gemäss § 56 Abs. 6 GOG mittels Los.
 1
+
+3)
+4)
+
+Fassung vom 30. August 2018, in Kraft seit 4. Oktober 2018 (KB 29.09.2018)
+Eingefügt am 30. August 2018, in Kraft seit 4. Oktober 2018 (KB 29.09.2018)
+
+7
+
+Appellationsgericht: Organisationsreglement
+
+154.150
+
+Ist die Instruktionsrichterin oder der Instruktionsrichter vom Ausstandsbegehren selber betroffen, so
+erfolgt die Zuteilung des Gesuchs nach den Regeln der Fallzuteilung. Sind alle Präsidentinnen und
+Präsidenten vom Gesuch selber betroffen und ist auf dieses einzutreten, so wird die Verfahrensleitung
+in analoger Anwendung von § 21 einer Richterin oder einem Richter zugewiesen.
+4
+Sind alle Präsidentinnen und Präsidenten wie auch alle Richterinnen und Richter vom Ausstandsbegehren betroffen und ist auf dieses einzutreten, so erfolgt die Zuteilung des Gesuchs nach dem Verfahren gemäss § 56 Abs. 6 GOG mittels Los.
+3
 
 § 23
 
 Eröffnung
 
 Entscheide sind entsprechend der jeweils anwendbaren Prozessordnung auszufertigen und zu unterzeichnen.
-1
-
-9
-
-154.150
-
-Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
-
-Soweit die anwendbare Prozessordnung nichts anderes vorschreibt,
-sind in Urteilsform gefasste Entscheide von der Gerichtsschreiberin
-oder vom Gerichtsschreiber zu unterzeichnen. Deren beziehungsweise
-dessen Unterzeichnung gilt als Unterschrift des Gerichts im Sinne von
-Art. 238 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008.
-3
-Selbständig anfechtbare Beschlüsse und Verfügungen sind von der
-Verfahrensleitung zu unterzeichnen. Diese Aufgabe kann an Kanzleimitarbeitende delegiert werden.
-4
-Einfache verfahrensleitende Beschlüsse und Verfügungen müssen
-nicht unterzeichnet werden.
 2
+Soweit die anwendbare Prozessordnung nichts anderes vorschreibt, sind in Urteilsform gefasste Entscheide von der Gerichtsschreiberin oder vom Gerichtsschreiber zu unterzeichnen. Deren beziehungs weise dessen Unterzeichnung gilt als Unterschrift des Gerichts im Sinne von Art. 238 der Schweizeri schen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008.
+3
+Selbständig anfechtbare Beschlüsse und Verfügungen sind von der Verfahrensleitung zu unterzeichnen. Diese Aufgabe kann an Kanzleimitarbeitende delegiert werden.
+4
+Einfache verfahrensleitende Beschlüsse und Verfügungen müssen nicht unterzeichnet werden.
+1
 
 6. Information
 § 24
@@ -545,80 +488,73 @@ nicht unterzeichnet werden.
 Veröffentlichung von Beschlüssen
 
 Die Organe des Appellationsgerichts beschliessen über die Veröffentlichung ihrer Beschlüsse.
-2
-Reglemente werden in der amtlichen Gesetzessammlung des
-Kantons veröffentlicht.
+Reglemente werden in der amtlichen Gesetzessammlung des Kantons veröffentlicht.
 3
-Richtlinien und Beschlüsse werden auf der Homepage des Appellationsgerichts veröffentlicht, wenn sie sich zumindest mittelbar auf die
-Rechtsstellung von Privaten auswirken.
+Richtlinien und Beschlüsse werden auf der Homepage des Appellationsgerichts veröffentlicht, wenn
+sie sich zumindest mittelbar auf die Rechtsstellung von Privaten auswirken.
 4
-Gesuche um Einsicht in nicht veröffentlichte Beschlüsse prüft die
-Vorsitzende Präsidentin oder der Vorsitzende Präsident nach Massgabe des IDG.
+Gesuche um Einsicht in nicht veröffentlichte Beschlüsse prüft die Vorsitzende Präsidentin oder der
+Vorsitzende Präsident nach Massgabe des IDG.
 1
+2
 
 § 25
 
 Informationsstelle
 
 Medienbeauftragte oder Medienbeauftragter des Appellationsgerichts ist die Erste Gerichtsschreiberin beziehungsweise der Erste Gerichtsschreiber. Die Präsidienkonferenz kann die Aufgabe an eine
-andere Mitarbeiterin oder einen anderen Mitarbeiter des Gerichts
-übertragen.
+andere Mitarbeiterin oder einen anderen Mitarbeiter des Gerichts übertragen.
 1
 
 § 26
 
 Öffentliche Verhandlungen
 
-Das Appellationsgericht informiert die Öffentlichkeit über die Termine öffentlicher Verhandlungen auf seiner Internetseite oder per EMail an die akkreditierten Medienschaffenden.
+Das Appellationsgericht informiert die Öffentlichkeit über die Termine öffentlicher Verhandlungen
+auf seiner Internetseite oder per E-Mail an die akkreditierten Medienschaffenden.
 2
-Die Spruchkörper verhandeln grundsätzlich im Gerichtssaal des Appellationsgerichts. Die Verfahrensleitung kann im Einzelfall Ausnahmen beschliessen, etwa um einem besonderen Publikumsinteresse
-Rechnung zu tragen.
+Die Spruchkörper verhandeln grundsätzlich im Gerichtssaal des Appellationsgerichts. Die Verfahrensleitung kann im Einzelfall Ausnahmen beschliessen, etwa um einem besonderen Publikumsinteresse Rechnung zu tragen.
 3
-Übersteigt das Interesse des Publikums die vorhandenen räumlichen
-Ressourcen, so kann die Verfahrensleitung die Zahl der zugelassenen
-Zuschauerinnen und Zuschauer entsprechend den vorhandenen Sitzplätzen begrenzen. Dabei haben die akkreditierten Medienschaffenden den Vorrang.
+Übersteigt das Interesse des Publikums die vorhandenen räumlichen Ressourcen, so kann die Verfahrensleitung die Zahl der zugelassenen Zuschauerinnen und Zuschauer entsprechend den vorhandenen
+Sitzplätzen begrenzen. Dabei haben die akkreditierten Medienschaffenden den Vorrang.
 1
-
-10
-
-Appellationsgericht: Organisationsreglement
 
 § 27
 
-154.150
-
 Aufnahmen im Gerichtsgebäude
 
-Sollen im Gerichtsgebäude des Appellationsgerichts Aufnahmen gemacht werden, so ist dies im Zusammenhang mit konkreten Verfahren
-mit der Verfahrensleitung und ansonsten mit der Vorsitzenden Präsidentin oder dem Vorsitzenden Präsidenten abzusprechen.
+Sollen im Gerichtsgebäude des Appellationsgerichts Aufnahmen gemacht werden, so ist dies im Zusammenhang mit konkreten Verfahren mit der Verfahrensleitung und ansonsten mit der Vorsitzenden
+Präsidentin oder dem Vorsitzenden Präsidenten abzusprechen.
 1
+
+8
+
+Appellationsgericht: Organisationsreglement
 
 § 28
 
+154.150
+
 Entscheidpublikation
 
-Das Appellationsgericht veröffentlicht seine in Urteilsform ergangenen Entscheide in seiner Entscheiddatenbank im Internet. Die Präsidienkonferenz regelt die Ausnahmen durch Weisung. Im Einzelfall
-entscheidet die Instruktionsrichterin oder der Instruktionsrichter auf
-der Grundlage dieser Weisungen über Ausnahmen.
+Das Appellationsgericht veröffentlicht seine in Urteilsform ergangenen Entscheide in seiner Entscheiddatenbank im Internet. Die Präsidienkonferenz regelt die Ausnahmen durch Weisung. Im Einzelfall entscheidet die Instruktionsrichterin oder der Instruktionsrichter auf der Grundlage dieser Wei sungen über Ausnahmen.
 2
-Die Abteilungen fördern die Veröffentlichung ihrer Entscheide mit
-weitreichender präjudizieller Bedeutung für die Praxis oder über
-Streitfragen, zu denen kaum publizierte Entscheide zugänglich sind, in
-Fachzeitschriften oder juristischen Datenbanken.
+Die Abteilungen fördern die Veröffentlichung ihrer Entscheide mit weitreichender präjudizieller Bedeutung für die Praxis oder über Streitfragen, zu denen kaum publizierte Entscheide zugänglich sind,
+in Fachzeitschriften oder juristischen Datenbanken.
 1
 
 § 29
 
 Abgeschlossene Verfahren
 
-Gesuche um Einblick in abgeschlossene Verfahren richten sich nach
-dem IDG. Zuständig für deren Beurteilung ist die Instruktionsrichterin oder der Instruktionsrichter des damaligen Verfahrens. Bei Verhinderung oder im Falle des zwischenzeitlichen Ausscheidens aus dem
-Amt bestimmt sich die Zuständigkeit in analoger Anwendung von
-§ 19.
+Gesuche um Einblick in abgeschlossene Verfahren richten sich nach dem IDG. Zuständig für deren
+Beurteilung ist die Instruktionsrichterin oder der Instruktionsrichter des damaligen Verfahrens. Bei
+Verhinderung oder im Falle des zwischenzeitlichen Ausscheidens aus dem Amt bestimmt sich die Zuständigkeit in analoger Anwendung von § 19.
 1
 
 Schlussbestimmung
-Dieses Reglement ist zu publizieren. Es wird am 14. März 2017 wirksam. Auf den gleichen Zeitpunkt werden die Reglemente und Amtsordnungen für das Appellationsgericht des Kantons Basel-Stadt vom
+Dieses Reglement ist zu publizieren. Es wird am 14. März 2017 wirksam. Auf den gleichen Zeitpunkt
+werden die Reglemente und Amtsordnungen für das Appellationsgericht des Kantons Basel-Stadt vom
 1. Juli 1907 aufgehoben.
 
-11
+9
