@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2017-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20171105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20171105-de-pdf-a.pdf"
+version: "2018-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20181004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20181004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 20171
 Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 5. November 2017)
+(Stand am 4. Oktober 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -41,7 +41,9 @@ Massnahmen betroffen sein können;
 unter Betonung dessen, dass zwischen dem Vorgehen gegen und der Bewältigung
 von Klimaänderungen und ihren Auswirkungen sowie dem gerechten Zugang zu
 nachhaltiger Entwicklung und der Beseitigung der Armut ein innerer Zusammenhang besteht;
-
+in Anerkennung dessen, dass die Gewährleistung der Ernährungssicherheit und die
+Beendigung des Hungers grundsätzlich Vorrang haben und dass die Systeme der
+Nahrungsmittelerzeugung gegenüber den nachteiligen Auswirkungen der Klimaänderungen besonders anfällig sind;
 AS 2017 5735; BBl 2017 317
 1
 AS 2017 5733
@@ -54,9 +56,6 @@ SR 0.814.01
 
 Schutz des ökologischen Gleichgewichts
 
-in Anerkennung dessen, dass die Gewährleistung der Ernährungssicherheit und die
-Beendigung des Hungers grundsätzlich Vorrang haben und dass die Systeme der
-Nahrungsmittelerzeugung gegenüber den nachteiligen Auswirkungen der Klimaänderungen besonders anfällig sind;
 unter Berücksichtigung der zwingenden Notwendigkeit eines gerechten Strukturwandels für die arbeitende Bevölkerung und der Schaffung menschenwürdiger
 Arbeit und hochwertiger Arbeitsplätze im Einklang mit den national festgelegten
 Entwicklungsprioritäten;
@@ -81,14 +80,11 @@ Länder sind, die Führung übernehmen, eine wichtige Rolle bei der Bewältigung
 Klimaänderungen spielen;
 sind wie folgt übereingekommen:
 
-2
-
-Klimaübereinkommen von Paris
-
-0.814.012
-
 Art. 1
 Für die Zwecke dieses Übereinkommens finden die in Artikel 1 des Rahmenübereinkommens enthaltenen Begriffsbestimmungen Anwendung. Darüber hinaus:
+
+2
+
 1.
 
 bedeutet «Rahmenübereinkommen» das am 9. Mai 1992 in New York angenommene Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen;
@@ -97,7 +93,11 @@ bedeutet «Rahmenübereinkommen» das am 9. Mai 1992 in New York angenommene Rah
 
 bedeutet «Konferenz der Vertragsparteien» die Konferenz der Vertragsparteien des Rahmenübereinkommens;
 
+Klimaübereinkommen von Paris
+
 3.
+
+0.814.012
 
 bedeutet «Vertragspartei» eine Vertragspartei dieses Übereinkommens.
 
@@ -129,13 +129,6 @@ Zur Verwirklichung des in Artikel 2 genannten Zieles dieses Übereinkommens sind
 von allen Vertragsparteien als national festgelegte Beiträge zu der weltweiten Reaktion auf Klimaänderungen ehrgeizige Anstrengungen im Sinne der Artikel 4, 7, 9,
 10, 11 und 13 zu unternehmen und zu übermitteln. Die Anstrengungen aller Vertragsparteien werden im Laufe der Zeit eine Steigerung darstellen, wobei die Notwendigkeit anerkannt wird, die Vertragsparteien, die Entwicklungsländer sind, bei
 der wirksamen Durchführung dieses Übereinkommens zu unterstützen.
-
-3
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Art. 4
 1. Zum Erreichen des in Artikel 2 genannten langfristigen Temperaturziels sind die
 Vertragsparteien bestrebt, so bald wie möglich den weltweiten Scheitelpunkt der
@@ -143,6 +136,12 @@ Emissionen von Treibhausgasen zu erreichen, wobei anerkannt wird, dass der zeitl
 Entwicklungsländer sind, grösser sein wird, und danach rasche Reduktionen im
 Einklang mit den besten verfügbaren wissenschaftlichen Erkenntnissen herbeizuführen, um in der zweiten Hälfte dieses Jahrhunderts ein Gleichgewicht zwischen den
 anthropogenen Emissionen von Treibhausgasen aus Quellen und dem Abbau solcher
+3
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
 Gase durch Senken auf der Grundlage der Gerechtigkeit und im Rahmen der nachhaltigen Entwicklung und der Bemühungen zur Beseitigung der Armut herzustellen.
 2. Jede Vertragspartei erarbeitet, übermittelt und behält aufeinanderfolgende national festgelegte Beiträge bei, die sie zu erreichen beabsichtigt. Die Vertragsparteien
 ergreifen innerstaatliche Minderungsmassnahmen, um die Ziele dieser Beiträge zu
@@ -165,6 +164,12 @@ und/oder Plänen zur wirtschaftlichen Diversifizierung der Vertragsparteien ergi
 kann zu den Minderungsergebnissen aufgrund dieses Artikels beitragen.
 8. Bei der Übermittlung ihrer national festgelegten Beiträge stellen alle Vertragsparteien die erforderlichen Informationen zur Gewährleistung der Eindeutigkeit, Transparenz und Verständlichkeit in Übereinstimmung mit Beschluss 1/CP.21 und allen
 einschlägigen Beschlüssen der als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz der Vertragsparteien zur Verfügung.
+9. Jede Vertragspartei übermittelt alle fünf Jahre einen national festgelegten Beitrag
+in Übereinstimmung mit Beschluss 1/CP.21 und allen einschlägigen Beschlüssen der
+als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz der
+Vertragsparteien; sie wird von den Ergebnissen der in Artikel 14 genannten weltweiten Bestandsaufnahme unterrichtet.
+10. Die als Tagung der Vertragsparteien dieses Übereinkommens dienende Konferenz der Vertragsparteien prüft auf ihrer ersten Tagung gemeinsame Zeitrahmen für
+die national festgelegten Beiträge.
 
 4
 
@@ -172,12 +177,6 @@ Klimaübereinkommen von Paris
 
 0.814.012
 
-9. Jede Vertragspartei übermittelt alle fünf Jahre einen national festgelegten Beitrag
-in Übereinstimmung mit Beschluss 1/CP.21 und allen einschlägigen Beschlüssen der
-als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz der
-Vertragsparteien; sie wird von den Ergebnissen der in Artikel 14 genannten weltweiten Bestandsaufnahme unterrichtet.
-10. Die als Tagung der Vertragsparteien dieses Übereinkommens dienende Konferenz der Vertragsparteien prüft auf ihrer ersten Tagung gemeinsame Zeitrahmen für
-die national festgelegten Beiträge.
 11. Eine Vertragspartei kann ihren bestehenden national festgelegten Beitrag jederzeit in Übereinstimmung mit den Leitlinien, die von der als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz der Vertragsparteien beschlossen werden, anpassen, um ihr Ambitionsniveau anzuheben.
 12. Die von den Vertragsparteien übermittelten national festgelegten Beiträge
 werden in ein vom Sekretariat geführtes öffentliches Register eingetragen.
@@ -198,19 +197,19 @@ der betreffenden Zeitraums zugeteilten Emissionsniveaus. Das Sekretariat unterri
 17. Jede Partei einer solchen Vereinbarung ist in Übereinstimmung mit den Absätzen 13 und 14 dieses Artikels und mit den Artikeln 13 und 15 für ihr Emissionsniveau, das in der in Absatz 16 dieses Artikels bezeichneten Vereinbarung angegeben
 ist, verantwortlich.
 18. Wenn gemeinsam handelnde Vertragsparteien im Rahmen und zusammen mit
-einer Organisation der regionalen Wirtschaftsintegration handeln, die selbst Ver5
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
-tragspartei dieses Übereinkommens ist, ist jeder Mitgliedstaat dieser Organisation
+einer Organisation der regionalen Wirtschaftsintegration handeln, die selbst Vertragspartei dieses Übereinkommens ist, ist jeder Mitgliedstaat dieser Organisation
 der regionalen Wirtschaftsintegration einzeln sowie zusammen mit der Organisation
 der regionalen Wirtschaftsintegration in Übereinstimmung mit den Absätzen 13 und
 14 dieses Artikels und mit den Artikeln 13 und 15 für sein Emissionsniveau, das in
 der nach Absatz 16 dieses Artikels notifizierten Vereinbarung angegeben ist, verantwortlich.
 19. Eingedenk des Artikels 2 und unter Berücksichtigung ihrer gemeinsamen, aber
 unterschiedlichen Verantwortlichkeiten und jeweiligen Fähigkeiten angesichts der
+5
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
 unterschiedlichen nationalen Gegebenheiten sollen sich alle Vertragsparteien um die
 Ausarbeitung und Übermittlung langfristiger Strategien für eine hinsichtlich der
 Treibhausgase emissionsarme Entwicklung bemühen.
@@ -234,19 +233,17 @@ Ansätzen, die die Verwendung international übertragener Minderungsergebnisse
 zum Erreichen der national festgelegten Beiträge beinhalten, so fördern sie die
 nachhaltige Entwicklung und gewährleisten die Umweltintegrität und die Transparenz, auch beim Verwaltungshandeln; sie wenden im Einklang mit den Leitlinien,
 die von der als Tagung der Vertragsparteien dieses Übereinkommens dienenden
-Konferenz der Vertragsparteien beschlossen wurden, ein verlässliches Abrech-
-
-6
+Konferenz der Vertragsparteien beschlossen wurden, ein verlässliches Abrechnungsverfahren an, um unter anderem die Vermeidung von Doppelzählungen zu
+gewährleisten.
+3. Die Verwendung international übertragener Minderungsergebnisse zum Erreichen der national festgelegten Beiträge nach diesem Übereinkommen ist freiwillig
+und bedarf der Genehmigung durch die teilnehmenden Vertragsparteien.
+4. Hiermit wird ein Mechanismus zur Minderung der Emissionen von Treibhausgasen und zur Unterstützung der nachhaltigen Entwicklung unter der Weisungsbefugnis und Leitung der als Tagung der Vertragsparteien dieses Übereinkommens die6
 
 Klimaübereinkommen von Paris
 
 0.814.012
 
-nungsverfahren an, um unter anderem die Vermeidung von Doppelzählungen zu
-gewährleisten.
-3. Die Verwendung international übertragener Minderungsergebnisse zum Erreichen der national festgelegten Beiträge nach diesem Übereinkommen ist freiwillig
-und bedarf der Genehmigung durch die teilnehmenden Vertragsparteien.
-4. Hiermit wird ein Mechanismus zur Minderung der Emissionen von Treibhausgasen und zur Unterstützung der nachhaltigen Entwicklung unter der Weisungsbefugnis und Leitung der als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz der Vertragsparteien eingesetzt, der von den Vertragsparteien auf
+nenden Konferenz der Vertragsparteien eingesetzt, der von den Vertragsparteien auf
 freiwilliger Grundlage genutzt werden kann. Er wird von einem Gremium beaufsichtigt, das von der als Tagung der Vertragsparteien dieses Übereinkommens dienenden
 Konferenz der Vertragsparteien bestimmt wird, und ist darauf gerichtet:
 a)
@@ -281,13 +278,6 @@ ganzheitliche und ausgewogene nicht marktbasierte Ansätze zur Verfügung stehen
 die sie bei der Umsetzung ihrer national festgelegten Beiträge im Zusammenhang
 mit nachhaltiger Entwicklung und der Beseitigung der Armut in abgestimmter und
 wirksamer Weise, unter anderem durch Minderung, Anpassung, Finanzierung,
-
-7
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Weitergabe von Technologie und Aufbau von Kapazitäten, soweit angemessen,
 unterstützen. Diese Ansätze sind darauf gerichtet:
 a)
@@ -303,6 +293,12 @@ c)
 
 Gelegenheiten für eine Koordinierung zwischen den Instrumenten und den
 einschlägigen institutionellen Regelungen zu ermöglichen.
+
+7
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
 
 9. Hiermit wird ein Rahmen für nicht marktbasierte Ansätze für eine nachhaltige
 Entwicklung festgelegt, um die in Absatz 8 genannten nicht marktbasierten Ansätze
@@ -330,18 +326,18 @@ Anpassungsmassnahmen auf die besten verfügbaren wissenschaftlichen Erkenntnisse
 lokale Wissenssysteme gegründet und ausgerichtet sein sollen, um zu erreichen, dass
 die Anpassung, soweit angemessen, in die einschlägigen sozioökonomischen und
 umweltrelevanten Politiken und Massnahmen einbezogen wird.
-8
-
-Klimaübereinkommen von Paris
-
-0.814.012
-
 6. Die Vertragsparteien erkennen an, wie wichtig Unterstützung und internationale
 Zusammenarbeit bei Anpassungsbemühungen sind, und wie wichtig es ist, die
 Bedürfnisse der Vertragsparteien, die Entwicklungsländer sind, vor allem derjenigen, die besonders anfällig für die nachteiligen Auswirkungen der Klimaänderungen
 sind, zu berücksichtigen.
 7. Die Vertragsparteien sollen ihre Zusammenarbeit bei der Verstärkung der Anpassungsbemühungen unter Berücksichtigung des Anpassungsrahmens von Cancún
 intensivieren, auch im Hinblick auf:
+8
+
+Klimaübereinkommen von Paris
+
+0.814.012
+
 a)
 
 den Austausch von Informationen, bewährten Verfahren, Erfahrungen und
@@ -387,11 +383,6 @@ der Prozess der Erstellung und Umsetzung nationaler Anpassungspläne;
 c)
 
 die Abschätzung der Auswirkungen der Klimaänderungen und der Anfälligkeit gegenüber den Klimaänderungen, um die national festgelegten Vorrangmassnahmen unter Berücksichtigung der besonders gefährdeten Menschen, Orte und Ökosysteme festzulegen;
-9
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
 
 d)
 
@@ -405,6 +396,12 @@ nachhaltige Bewirtschaftung der natürlichen Ressourcen.
 10. Jede Vertragspartei soll gegebenenfalls regelmässig eine Anpassungsmitteilung,
 die ihre Prioritäten, ihren Durchführungs- und Unterstützungsbedarf, ihre Pläne und
 Massnahmen enthalten kann, vorlegen und auf den neuesten Stand bringen, wobei
+9
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
 für die Vertragsparteien, die Entwicklungsländer sind, keine zusätzliche Belastung
 entstehen soll.
 11. Die in Absatz 10 genannte Anpassungsmitteilung wird gegebenenfalls als
@@ -444,16 +441,17 @@ Schäden spielt.
 mit Klimaänderungen verbunden sind, unterliegt der Weisungsbefugnis und Leitung
 der als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz
 der Vertragsparteien und kann nach Massgabe der als Tagung der Vertragsparteien
+dieses Übereinkommens dienenden Konferenz der Vertragsparteien verbessert und
+verstärkt werden.
+3. Die Vertragsparteien sollen das Verständnis, die Massnahmen und die Unterstützung, gegebenenfalls auch im Rahmen des Internationalen Mechanismus von Warschau, in kooperativer und vermittelnder Weise im Hinblick auf die mit den nachteiligen Auswirkungen der Klimaänderungen verbundenen Verluste und Schäden
+verbessern.
+
 10
 
 Klimaübereinkommen von Paris
 
 0.814.012
 
-dieses Übereinkommens dienenden Konferenz der Vertragsparteien verbessert und
-verstärkt werden.
-3. Die Vertragsparteien sollen das Verständnis, die Massnahmen und die Unterstützung, gegebenenfalls auch im Rahmen des Internationalen Mechanismus von Warschau, in kooperativer und vermittelnder Weise im Hinblick auf die mit den nachteiligen Auswirkungen der Klimaänderungen verbundenen Verluste und Schäden
-verbessern.
 4. Folglich können zu den Bereichen der Kooperation und Vermittlung mit dem
 Ziel der Stärkung des Verständnisses, der Massnahmen und der Unterstützung
 folgende gehören:
@@ -501,20 +499,18 @@ Minderung als auch bei der Anpassung zu unterstützen.
 2. Die anderen Vertragsparteien werden ermutigt, diese Unterstützung auf freiwilliger Grundlage zu gewähren oder fortzusetzen.
 3. Im Rahmen eines weltweiten Bemühens sollen die Vertragsparteien, die entwickelte Länder sind, weiterhin die Führung dabei übernehmen, Mittel der Klimafinanzierung aus ganz verschiedenen Quellen, mittels ganz verschiedener Instrumente und über ganz verschiedene Wege unter Beachtung der bedeutenden Rolle
 öffentlicher Mittel durch verschiedene Massnahmen einschliesslich der Unterstützung der von den Ländern ausgehenden Strategien zu mobilisieren, wobei sie die
-Bedürfnisse und Prioritäten der Vertragsparteien berücksichtigen, die Entwicklungs-
-
+Bedürfnisse und Prioritäten der Vertragsparteien berücksichtigen, die Entwicklungsländer sind. Diese Mobilisierung von Mitteln der Klimafinanzierung soll eine Steigerung gegenüber den bisherigen Bemühungen darstellen.
+4. Durch die Bereitstellung zusätzlicher finanzieller Mittel soll ein Gleichgewicht
+zwischen Anpassung und Minderung angestrebt werden, und zwar unter Berücksichtigung der von den Ländern ausgehenden Strategien sowie der Prioritäten und Bedürfnisse der Vertragsparteien, die Entwicklungsländer sind, vor allem derjenigen,
+die besonders anfällig für die nachteiligen Auswirkungen der Klimaänderungen sind
+und erhebliche Kapazitätsengpässe haben, wie etwa die am wenigsten entwickelten
+Länder und die kleinen Inselstaaten unter den Entwicklungsländern, sowie unter
 11
 
 0.814.012
 
 Schutz des ökologischen Gleichgewichts
 
-länder sind. Diese Mobilisierung von Mitteln der Klimafinanzierung soll eine Steigerung gegenüber den bisherigen Bemühungen darstellen.
-4. Durch die Bereitstellung zusätzlicher finanzieller Mittel soll ein Gleichgewicht
-zwischen Anpassung und Minderung angestrebt werden, und zwar unter Berücksichtigung der von den Ländern ausgehenden Strategien sowie der Prioritäten und Bedürfnisse der Vertragsparteien, die Entwicklungsländer sind, vor allem derjenigen,
-die besonders anfällig für die nachteiligen Auswirkungen der Klimaänderungen sind
-und erhebliche Kapazitätsengpässe haben, wie etwa die am wenigsten entwickelten
-Länder und die kleinen Inselstaaten unter den Entwicklungsländern, sowie unter
 Berücksichtigung der Notwendigkeit öffentlicher Mittel und aus Zuschüssen bestehender Mittel für die Anpassung.
 5. Die Vertragsparteien, die entwickelte Länder sind, übermitteln alle zwei Jahre als
 Anhaltspunkt dienende quantitative und qualitative Informationen im Zusammenhang mit den Absätzen 1 und 3, soweit zutreffend, einschliesslich, soweit verfügbar,
@@ -540,13 +536,6 @@ finanziellen Mitteln durch vereinfachte Genehmigungsverfahren und verstärkte
 Unterstützung im Bereich der Leistungsbereitschaft für die Vertragsparteien, die
 Entwicklungsländer sind, insbesondere für die am wenigsten entwickelten Länder
 und die kleinen Inselstaaten unter den Entwicklungsländern, im Rahmen ihrer nationalen Klimaschutzstrategien und -pläne.
-
-12
-
-Klimaübereinkommen von Paris
-
-0.814.012
-
 Art. 10
 1. Die Vertragsparteien haben eine gemeinsame langfristige Vision von der Bedeutung einer uneingeschränkten Verwirklichung der Entwicklung und Weitergabe von
 Technologie für die Verbesserung der Widerstandsfähigkeit gegenüber Klimaänderungen und die Verringerung der Emissionen von Treibhausgasen.
@@ -554,6 +543,13 @@ Technologie für die Verbesserung der Widerstandsfähigkeit gegenüber Klimaänd
 Anerkennung der bisherigen Bemühungen um ihre Anwendung und Verbreitung
 verstärken die Vertragsparteien die gemeinsamen Massnahmen im Bereich der
 Entwicklung und Weitergabe von Technologie.
+
+12
+
+Klimaübereinkommen von Paris
+
+0.814.012
+
 3. Der aufgrund des Rahmenübereinkommens geschaffene Technologiemechanismus dient diesem Übereinkommen.
 4. Hiermit wird ein Technologierahmen geschaffen, der übergeordnete Leitlinien
 für die Arbeit des Technologiemechanismus in Verbindung mit der Förderung und
@@ -578,19 +574,21 @@ Art. 11
 Kapazität und die Fähigkeit der Vertragsparteien, die Entwicklungsländer sind,
 insbesondere der Länder mit den geringsten Kapazitäten wie etwa der am wenigsten
 entwickelten Länder, und der für die nachteiligen Auswirkungen der Klimaänderungen besonders anfälligen Länder wie etwa der kleinen Inselstaaten unter den Entwicklungsländern, wirksame Schritte zur Bewältigung der Klimaänderungen unter
-13
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 anderem durch die Durchführung von Minderungs- und Anpassungsmassnahmen zu
 ergreifen, gestärkt und die Entwicklung, Verbreitung und Anwendung von Technologie, der Zugang zu Klimafinanzierung, einschlägige Aspekte der Bildung, der
 Ausbildung und des öffentlichen Bewusstseins und die transparente, rechtzeitige und
 genaue Weiterleitung von Informationen erleichtert werden.
 2. Der Kapazitätsaufbau soll von den Ländern ausgehen, auf den nationalen Bedürfnissen beruhen und darauf eingehen und die Eigenverantwortung der Vertragsparteien, insbesondere der Vertragsparteien, die Entwicklungsländer sind, auch auf
 nationaler, subnationaler und lokaler Ebene fördern. Er soll sich auf die Erkenntnisse
-unter anderem aus den Tätigkeiten zum Kapazitätsaufbau aufgrund des Rahmenübereinkommens stützen und ein wirksamer, schrittweiser Prozess sein, der partizipatorisch, übergreifend und geschlechtergerecht ist.
+unter anderem aus den Tätigkeiten zum Kapazitätsaufbau aufgrund des Rahmen-
+
+13
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
+übereinkommens stützen und ein wirksamer, schrittweiser Prozess sein, der partizipatorisch, übergreifend und geschlechtergerecht ist.
 3. Alle Vertragsparteien sollen zusammenarbeiten, um die Kapazitäten der Vertragsparteien, die Entwicklungsländer sind, zur Durchführung dieses Übereinkommens zu stärken. Die Vertragsparteien, die entwickelte Länder sind, sollen die
 Unterstützung für Massnahmen zum Kapazitätsaufbau in den Vertragsparteien, die
 Entwicklungsländer sind, verstärken.
@@ -615,19 +613,19 @@ Art. 13
 1. Hiermit wird zur Stärkung des gegenseitigen Vertrauens und zur Förderung einer
 wirksamen Umsetzung ein erweiterter Transparenzrahmen für Massnahmen und
 Unterstützung geschaffen, der durch eine inhärente Flexibilität die unterschiedlichen
-14
-
-Klimaübereinkommen von Paris
-
-0.814.012
-
 Kapazitäten der Vertragsparteien berücksichtigt und auf gemeinsamen Erfahrungen
 aufbaut.
 2. Der Transparenzrahmen bietet denjenigen Vertragsparteien, die Entwicklungsländer und in Anbetracht ihrer Kapazitäten darauf angewiesen sind, Flexibilität bei
 der Durchführung dieses Artikels. Die in Absatz 13 genannten Modalitäten, Verfahren und Leitlinien tragen dieser Flexibilität Rechnung.
 3. Der Transparenzrahmen stützt sich auf die Transparenzregelungen aufgrund des
 Rahmenübereinkommens und verstärkt sie, wobei die besonderen Gegebenheiten
-der am wenigsten entwickelten Länder und der kleinen Inselstaaten unter den Entwicklungsländern berücksichtigt werden; er wird in einer vermittelnden, zurückhaltenden und nicht auf Strafen ausgerichteten Weise unter Achtung der nationalen
+der am wenigsten entwickelten Länder und der kleinen Inselstaaten unter den Entwicklungsländern berücksichtigt werden; er wird in einer vermittelnden, zurückhal14
+
+Klimaübereinkommen von Paris
+
+0.814.012
+
+tenden und nicht auf Strafen ausgerichteten Weise unter Achtung der nationalen
 Souveränität angewendet und vermeidet es, die Vertragsparteien unangemessenen zu
 belasten.
 4. Die Transparenzregelungen aufgrund des Rahmenübereinkommens einschliesslich der nationalen Mitteilungen, der Zweijahresberichte und der aktualisierten
@@ -657,12 +655,6 @@ b)
 die erforderlichen Informationen zur Verfolgung der Fortschritte bei der
 Umsetzung und dem Erreichen ihres national festgelegten Beitrags nach Artikel 4.
 
-15
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 8. Jede Vertragspartei soll, soweit angebracht, auch Informationen über die Auswirkungen der Klimaänderungen und die Anpassung daran nach Artikel 7 übermitteln.
 9. Die Vertragsparteien, die entwickelte Länder sind, müssen – und die anderen
 Vertragsparteien, die Unterstützung gewähren, sollen – Informationen über die
@@ -672,6 +664,12 @@ sind, in Form von finanziellen Mitteln, Weitergabe von Technologie und Kapazitä
 die Unterstützung übermitteln, die sie in Form von finanziellen Mitteln, Weitergabe
 von Technologie und Kapazitätsaufbau nach den Artikeln 9, 10 und 11 benötigt und
 erhalten haben.
+15
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
 11. Die von jeder Vertragspartei übermittelten Informationen nach den Absätzen 7
 und 9 unterliegen einer technischen Überprüfung durch Sachverständige im Einklang mit Beschluss 1/CP.21. Bei den Vertragsparteien, die Entwicklungsländer und
 in Anbetracht ihrer Kapazitäten darauf angewiesen sind, umfasst der Überprüfungsprozess auch Hilfe bei der Bestimmung des Bedarfs im Bereich des Kapazitätsaufbaus. Ausserdem beteiligt sich jede Vertragspartei an einer vermittelnden multilateralen Erörterung der Fortschritte im Hinblick auf die Bemühungen nach Artikel 9
@@ -697,12 +695,6 @@ Unterstützung beim Aufbau transparenzbezogener Kapazitäten gewährt.
 Art. 14
 1. Die als Tagung der Vertragsparteien dieses Übereinkommens dienende Konferenz der Vertragsparteien führt in regelmässigen Abständen eine Bestandsaufnahme
 der Durchführung dieses Übereinkommens durch, um die gemeinsamen Fortschritte
-16
-
-Klimaübereinkommen von Paris
-
-0.814.012
-
 bei der Verwirklichung des Zwecks dieses Übereinkommens und seiner langfristigen
 Ziele zu bewerten (als «weltweite Bestandsaufnahme» bezeichnet). Sie handelt
 dabei in umfassender und vermittelnder Weise unter Berücksichtigung von Minderung, Anpassung und Mitteln zur Durchführung und Unterstützung sowie im Lichte
@@ -711,7 +703,13 @@ der Gerechtigkeit und der besten verfügbaren wissenschaftlichen Erkenntnisse.
 und danach alle fünf Jahre durch, sofern sie nicht etwas anderes beschliesst.
 3. Das Ergebnis der weltweiten Bestandsaufnahme dient zur Unterrichtung der
 Vertragsparteien für die auf nationaler Ebene zu entscheidende Aktualisierung und
-Verstärkung ihrer Massnahmen und ihrer Unterstützung im Einklang mit den einschlägigen Bestimmungen dieses Übereinkommens sowie für die Verstärkung der
+Verstärkung ihrer Massnahmen und ihrer Unterstützung im Einklang mit den ein16
+
+Klimaübereinkommen von Paris
+
+0.814.012
+
+schlägigen Bestimmungen dieses Übereinkommens sowie für die Verstärkung der
 internationalen Zusammenarbeit bei Klimaschutzmassnahmen.
 Art. 15
 1. Hiermit wird ein Mechanismus zur Erleichterung der Durchführung und zur
@@ -736,13 +734,6 @@ Vertragsparteien dieses Übereinkommens, so werden Beschlüsse aufgrund dieses
 Übereinkommens, so wird jedes Mitglied des Präsidiums der Konferenz der Vertragsparteien, das eine Vertragspartei des Rahmenübereinkommens, aber zu dem
 Zeitpunkt keine Vertragspartei dieses Übereinkommens vertritt, durch ein zusätzliches Mitglied ersetzt, das von den Vertragsparteien dieses Übereinkommens aus den
 eigenen Reihen zu wählen ist.
-
-17
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 4. Die als Tagung der Vertragsparteien dieses Übereinkommens dienende Konferenz der Vertragsparteien überprüft in regelmässigen Abständen die Durchführung
 dieses Übereinkommens und fasst im Rahmen ihres Auftrags die notwendigen
 Beschlüsse, um seine wirksame Durchführung zu fördern. Sie erfüllt die ihr aufgrund dieses Übereinkommens zugewiesenen Aufgaben und:
@@ -756,7 +747,13 @@ erfüllt die zur Durchführung dieses Übereinkommens notwendigen sonstigen
 Aufgaben.
 
 5. Die Geschäftsordnung der Konferenz der Vertragsparteien und die aufgrund des
-Rahmenübereinkommens angewendete Finanzordnung finden sinngemäss im Rahmen dieses Übereinkommens Anwendung, sofern nicht die als Tagung der Vertragsparteien dieses Übereinkommens dienende Konferenz der Vertragsparteien durch
+Rahmenübereinkommens angewendete Finanzordnung finden sinngemäss im Rahmen dieses Übereinkommens Anwendung, sofern nicht die als Tagung der Vertrags17
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
+parteien dieses Übereinkommens dienende Konferenz der Vertragsparteien durch
 Konsens etwas anderes beschliesst.
 6. Die erste Tagung der als Tagung der Vertragsparteien dieses Übereinkommens
 dienenden Konferenz der Vertragsparteien wird vom Sekretariat in Verbindung mit
@@ -777,6 +774,12 @@ der als Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz
 der Vertragsparteien als Beobachter vertreten zu sein, kann als solcher zugelassen
 werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der in Absatz 5
 bezeichneten Geschäftsordnung.
+Art. 17
+1. Das nach Artikel 8 des Rahmenübereinkommens eingesetzte Sekretariat dient als
+Sekretariat dieses Übereinkommens.
+2. Artikel 8 Absatz 2 des Rahmenübereinkommens über die Aufgaben des Sekretariats und Artikel 8 Absatz 3 des Rahmenübereinkommens über die für sein ordnungsgemässes Arbeiten zu treffenden Vorkehrungen finden sinngemäss auf dieses
+Übereinkommen Anwendung. Das Sekretariat erfüllt darüber hinaus die ihm aufgrund dieses Übereinkommens und von der als Tagung der Vertragsparteien dieses
+Übereinkommens dienenden Konferenz der Vertragsparteien zugewiesenen Aufgaben.
 
 18
 
@@ -784,12 +787,6 @@ Klimaübereinkommen von Paris
 
 0.814.012
 
-Art. 17
-1. Das nach Artikel 8 des Rahmenübereinkommens eingesetzte Sekretariat dient als
-Sekretariat dieses Übereinkommens.
-2. Artikel 8 Absatz 2 des Rahmenübereinkommens über die Aufgaben des Sekretariats und Artikel 8 Absatz 3 des Rahmenübereinkommens über die für sein ordnungsgemässes Arbeiten zu treffenden Vorkehrungen finden sinngemäss auf dieses
-Übereinkommen Anwendung. Das Sekretariat erfüllt darüber hinaus die ihm aufgrund dieses Übereinkommens und von der als Tagung der Vertragsparteien dieses
-Übereinkommens dienenden Konferenz der Vertragsparteien zugewiesenen Aufgaben.
 Art. 18
 1. Das Nebenorgan für wissenschaftliche und technologische Beratung und das
 Nebenorgan für die Durchführung, die nach Artikel 9 beziehungsweise 10 des
@@ -814,19 +811,19 @@ Tagung der Vertragsparteien dieses Übereinkommens dienenden Konferenz der
 Vertragsparteien. Die als Tagung der Vertragsparteien dieses Übereinkommens
 dienende Konferenz der Vertragsparteien legt die von diesen Nebenorganen oder
 Regelungen zu erfüllenden Aufgaben fest.
-19
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 2. Die als Tagung der Vertragsparteien dieses Übereinkommens dienende Konferenz der Vertragsparteien kann diesen Nebenorganen und institutionellen Regelungen weitere Massgaben erteilen.
 Art. 20
 1. Dieses Übereinkommen liegt für die Staaten und Organisationen der regionalen
 Wirtschaftsintegration, die Vertragsparteien des Rahmenübereinkommens sind, zur
 Unterzeichnung auf; es bedarf der Ratifikation, der Annahme oder der Genehmigung
 durch sie. Es liegt vom 22. April 2016 bis 21. April 2017 am Sitz der Vereinten
-Nationen in New York zur Unterzeichnung auf. Danach steht dieses Übereinkommen von dem Tag an, an dem es nicht mehr zur Unterzeichnung aufliegt, zum Beitritt offen. Die Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunden
+Nationen in New York zur Unterzeichnung auf. Danach steht dieses Übereinkommen von dem Tag an, an dem es nicht mehr zur Unterzeichnung aufliegt, zum Bei19
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
+tritt offen. Die Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunden
 werden beim Verwahrer hinterlegt.
 2. Jede Organisation der regionalen Wirtschaftsintegration, die Vertragspartei dieses
 Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist
@@ -846,13 +843,7 @@ dem mindestens 55 Vertragsparteien des Rahmenübereinkommens, auf die insgesamt 
 der beziehungsweise die nach Erfüllung der in Absatz 1 vorgesehenen Bedingungen
 für das Inkrafttreten dieses Übereinkommen ratifiziert, annimmt, genehmigt oder
 ihm beitritt, tritt dieses Übereinkommen am dreissigsten Tag nach dem Zeitpunkt
-der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkun20
-
-Klimaübereinkommen von Paris
-
-0.814.012
-
-de durch den betreffenden Staat oder die betreffende Organisation der regionalen
+der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch den betreffenden Staat oder die betreffende Organisation der regionalen
 Wirtschaftsintegration in Kraft.
 4. Für die Zwecke des Absatzes 1 zählt eine von einer Organisation der regionalen
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
@@ -860,6 +851,13 @@ ihren Mitgliedstaaten hinterlegten Urkunden.
 Art. 22
 Die Bestimmungen des Artikels 15 des Rahmenübereinkommens über die Beschlussfassung über Änderungen des Rahmenübereinkommens finden sinngemäss
 auf dieses Übereinkommen Anwendung.
+
+20
+
+Klimaübereinkommen von Paris
+
+0.814.012
+
 Art. 23
 1. Die Bestimmungen des Artikels 16 des Rahmenübereinkommens über die Beschlussfassung über Anlagen und Änderung von Anlagen des Rahmenübereinkommens finden sinngemäss auf dieses Übereinkommen Anwendung.
 2. Die Anlagen dieses Übereinkommens sind Bestandteil dieses Übereinkommens;
@@ -881,13 +879,6 @@ Art. 26
 Der Generalsekretär der Vereinten Nationen ist Verwahrer dieses Übereinkommens.
 Art. 27
 Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
-
-21
-
-0.814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Art. 28
 1. Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Zeitpunkt, zu dem dieses Übereinkommen für sie in Kraft getreten ist, durch eine an den
 Verwahrer gerichtete schriftliche Notifikation von diesem Übereinkommen zurücktreten.
@@ -895,6 +886,13 @@ Verwahrer gerichtete schriftliche Notifikation von diesem Übereinkommen zurück
 genannten späteren Zeitpunkt wirksam.
 3. Eine Vertragspartei, die vom Rahmenübereinkommen zurücktritt, gilt auch als
 von diesem Übereinkommen zurückgetreten.
+
+21
+
+0.814.012
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 29
 Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
@@ -909,7 +907,7 @@ Zu Urkunde dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übe
 
 Klimaübereinkommen von Paris
 
-Geltungsbereich am 10. Oktober 20173
+Geltungsbereich am 4. Oktober 20183
 Vertragsstaaten
 
 Ratifikation
@@ -943,6 +941,7 @@ Brasilien
 Brunei
 Bulgarien*
 Burkina Faso
+Burundi
 Chile
 China
 Hongkong
@@ -956,7 +955,6 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
 
 15. Februar
 2017
@@ -999,6 +997,8 @@ El Salvador
 21. September 2016
 29. November 2016
 11. November 2016
+17. Januar
+2018
 10. Februar
 2017
 3. September 2016
@@ -1016,8 +1016,6 @@ El Salvador
 21. September 2017
 11. November 2016
 20. September 2017
-27. März
-2017
 
 17. März
 2017
@@ -1056,6 +1054,8 @@ El Salvador
 4. November 2016
 29. Dezember 2016
 11. Dezember 2016
+16. Februar
+2018
 12. März
 2017
 4. November 2016
@@ -1072,13 +1072,11 @@ El Salvador
 11. Dezember 2016
 20. Oktober
 2017
-26. April
-2017
 
 3
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2017 5735, 2018 3895. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1092,6 +1090,7 @@ Ratifikation
 
 Inkrafttreten
 
+El Salvador
 Estland
 Europäische Union*
 Fidschi
@@ -1125,20 +1124,21 @@ Kasachstan
 Katar
 Kenia
 Kiribati
+Kolumbien
 Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
+Kuwait
 Laos
 Lesotho
 Lettland
-Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
 
+27. März
+2017
 4. November 2016
 5. Oktober
 2016
@@ -1188,26 +1188,28 @@ Madagaskar
 2017
 28. Dezember 2016
 21. September 2016
+12. Juli
+2018
 23. November 2016
 21. April
 2017
+13. Dezember 2017
 1. August
 2016
 3. November 2016
 24. Mai
 2017
 28. Dezember 2016
+23. April
+2018
 7. September 2016
 20. Januar
 2017
 16. März
 2017
-20. September 2017
-2. Februar
-2017
-4. November 2016
-21. September 2016
 
+26. April
+2017
 4. Dezember 2016
 4. November 2016
 4. November 2016
@@ -1250,26 +1252,26 @@ Madagaskar
 27. Januar
 2017
 4. November 2016
+11. August
+2018
 23. Dezember 2016
 21. Mai
 2017
+12. Januar
+2018
 4. November 2016
 3. Dezember 2016
 23. Juni
 2017
 27. Januar
 2017
+23. Mai
+2018
 4. November 2016
 19. Februar
 2017
 15. April
 2017
-20. Oktober
-2017
-4. März
-2017
-4. Dezember 2016
-4. November 2016
 
 24
 
@@ -1283,6 +1285,11 @@ Ratifikation
 
 Inkrafttreten
 
+Liberia
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
 Malawi
 Malaysia
 Malediven
@@ -1292,16 +1299,20 @@ Marokko
 Marshallinseln*
 Mauretanien
 Mauritius
+Mazedonien
 Mexiko*
 Mikronesien*
 Moldau
 Monaco
 Mongolei
+Montenegro
+Mosambik
 Myanmar
 Namibia
 Nauru*
 Nepal
 Neuseeland b
+Nicaragua
 Niederlande* c
 Niger
 Nigeria
@@ -1320,16 +1331,14 @@ Polen*
 Portugal
 Ruanda
 Rumänien
-Salomoninseln*
-Sambia
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien
 
+27. August
+2018
+20. September 2017
+2. Februar
+2017
+4. November 2016
+21. September 2016
 29. Juni
 2017
 16. November 2016
@@ -1345,6 +1354,8 @@ Serbien
 2017
 22. April
 2016
+9. Januar
+2018
 21. September 2016
 15. September 2016
 20. Juni
@@ -1352,6 +1363,9 @@ Serbien
 24. Oktober
 2016
 21. September 2016
+20. Dezember 2017
+4. Juni
+2018
 19. September 2017
 21. September 2016
 22. April
@@ -1360,6 +1374,8 @@ Serbien
 2016
 4. Oktober
 2016
+23. Oktober
+2017 B
 28. Juli
 2017
 21. September 2016
@@ -1392,20 +1408,14 @@ Serbien
 2016
 1. Juni
 2017
-21. September 2016
-9. Dezember 2016
-22. April
-2016
-2. November 2016
-3. November 2016
-13. Oktober
-2016
-6. Oktober
-2017
-21. September 2016
-25. Juli
-2017
 
+26. September 2018
+20. Oktober
+2017
+4. März
+2017
+4. Dezember 2016
+4. November 2016
 29. Juli
 2017
 16. Dezember 2016
@@ -1417,18 +1427,25 @@ Serbien
 29. März
 2017
 4. November 2016
+8. Februar
+2018
 4. November 2016
 4. November 2016
 20. Juli
 2017
 23. November 2016
 4. November 2016
+19. Januar
+2018
+4. Juli
+2018
 19. Oktober
 2017
 4. November 2016
 4. November 2016
 4. November 2016
 4. November 2016
+22. November 2017
 27. August
 2017
 4. November 2016
@@ -1451,17 +1468,6 @@ Serbien
 5. November 2016
 1. Juli
 2017
-4. November 2016
-8. Januar
-2017
-4. November 2016
-2. Dezember 2016
-3. Dezember 2016
-12. November 2016
-5. November 2017
-4. November 2016
-24. August
-2017
 25
 
 0.814.012
@@ -1474,6 +1480,16 @@ Ratifikation
 
 Inkrafttreten
 
+Salomoninseln*
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1489,11 +1505,14 @@ St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Swasiland
+Syrien
 Tadschikistan
+Tansania
 Thailand
 Timor-Leste
 Togo
 Tonga
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1507,11 +1526,21 @@ Vanuatu*
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
-Vereinigtes Königreich
-Vietnam
-Zentralafrikanische Republik
-Zypern
 
+21. September 2016
+9. Dezember 2016
+22. April
+2016
+26. September 2018
+2. November 2016
+3. November 2016
+13. Oktober
+2016
+6. Oktober
+2017
+21. September 2016
+25. Juli
+2017
 29. April
 2016
 1. November 2016
@@ -1536,14 +1565,19 @@ Zypern
 2. August
 2017
 21. September 2016
+13. November 2017 B
 22. März
 2017
+18. Mai
+2018
 21. September 2016
 16. August
 2017
 28. Juni
 2017
 21. September 2016
+22. Februar
+2018
 12. Januar
 2017
 5. Oktober
@@ -1565,13 +1599,20 @@ Zypern
 2017
 21. September 2016
 3. September 2016
-18. November 2016
-3. November 2016
-11. Oktober
-2016
-4. Januar
-2017
 
+4. November 2016
+8. Januar
+2017
+4. November 2016
+26. Oktober
+2018
+2. Dezember 2016
+3. Dezember 2016
+12. November 2016
+5. November 2017
+4. November 2016
+24. August
+2017
 4. November 2016
 1. Dezember 2016
 6. September 2017
@@ -1589,13 +1630,18 @@ Zypern
 1. Dezember 2016
 1. September 2017
 4. November 2016
+13. Dezember 2017
 21. April
 2017
+17. Juni
+2018
 4. November 2016
 15. September 2017
 28. Juli
 2017
 4. November 2016
+24. März
+2018
 11. Februar
 2017
 4. November 2017
@@ -1612,6 +1658,31 @@ Zypern
 2017
 4. November 2016
 4. November 2016
+
+26
+
+0.814.012
+
+Klimaübereinkommen von Paris
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+18. November 2016
+3. November 2016
+11. Oktober
+2016
+4. Januar
+2017
+
 18. Dezember 2016
 3. Dezember 2016
 10. November 2016
@@ -1621,9 +1692,15 @@ Zypern
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
 a Das Abkommen gilt nicht für Groenland.
 b Das Abkommen gilt nicht für Tokelau.
 c Für den europäischen Teil der Niederlande.
 
-26
+27
+
+0.814.012
+
+28
+
+Schutz des ökologischen Gleichgewichts
