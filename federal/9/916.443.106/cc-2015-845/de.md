@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181001-de-pdf-a.pdf"
+version: "2018-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Oktober 2018)
+vom 18. November 2015 (Stand am 5. Oktober 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -249,7 +249,7 @@ vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom
 24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018
 (AS 2018 2793), vom 2. Aug. 2018 (AS 2018 2841), vom 23. Aug. 2018 (AS 2018 3043)
-und vom 27. Sept. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3261).
+und vom 3. Okt. 2018, in Kraft seit 5. Okt. 2018 (AS 2018 3317).
 
 4
 
@@ -999,7 +999,9 @@ Fassung gemäss ABl. L 118 vom 14.5.2018, S. 1.
 Durchführungsverordnung (EU) 2018/659 der Kommission vom
 12. April 2018 über die Bestimmungen für den Eingang lebender
 Equiden sowie von Sperma, Eizellen und Embryonen von Equiden in
-die Union, Fassung gemäss ABl. L 110 vom 30.4.2018, S. 1.
+die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert durch
+Durchführungsverordnung (EU) 2018/1301, ABl. L 244 vom
+28.9.2018, S. 10.
 
 13
 

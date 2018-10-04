@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181001-it-pdf-a.pdf"
+version: "2018-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° ottobre 2018)
+del 18 novembre 2015 (Stato 5 ottobre 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -247,8 +247,8 @@ ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 20
 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU
 2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr. 2018 (RU 2018 1659), del 16 mag.
 2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 2 ago. 2018 (RU 2018
-2841), del 23 ago. 2018 (RU 2018 3043) e del 27 set. 2018, in vigore dal 1° ott. 2018 (RU
-2018 3261).
+2841), del 23 ago. 2018 (RU 2018 3043) e del 3 ott. 2018, in vigore dal 5 ott. 2018 (RU
+2018 3317).
 
 4
 
@@ -968,8 +968,9 @@ esecuzione (UE)
 
 Regolamento di esecuzione (UE) 2018/659 della Commissione, del
 12 aprile 2018, relativo alle condizioni per l’introduzione nell’Unione
-di equidi vivi e di sperma, ovuli ed embrioni di equidi, versione della
-GU L 110 del 30.4.2018, pag. 1.
+di equidi vivi e di sperma, ovuli ed embrioni di equidi, GU L 110 del
+30.4.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione
+(UE) 2018/1301, GU L 244 del 28.9.2018, pag 10.
 
 13
 
