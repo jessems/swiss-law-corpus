@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181001-fr-pdf-a.pdf"
+version: "2018-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er octobre 2018)
+du 18 novembre 2015 (Etat le 5 octobre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -254,8 +254,8 @@ du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (R
 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018
 1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO
 2018 1863), du 25 juil. 2018 (RO 2018 2793), du 2 août 2018 (RO 2018 2841), du 23
-août 2018 (RO 2018 3043) et du 27 sept. 2018, en vigueur depuis le 1er oct. 2018 (RO
-2018 3261).
+août 2018 (RO 2018 3043) et du 3 oct. 2018, en vigueur depuis le 5 oct. 2018 (RO 2018
+3317).
 
 4
 
@@ -1012,8 +1012,9 @@ d’exécution (UE)
 
 Règlement d’exécution (UE) 2018/659 de la Commission du
 12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
-vivants et de sperme, d’ovules et d’embryons d’équidés, version du
-JO L 110 du 30.4.2018, p. 1.
+vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
+30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
+(UE) 2018/1301, JO L 244 du 28.9.2018, p. 10.
 
 13
 
