@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Rheinschiffsuntersuchungsordnung vom 18. Mai 1994"
 short: "RheinSchUO"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20171201-de-pdf-a.pdf"
+version: "2018-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20181007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20181007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Rheinschiffsuntersuchungsordnung1
 
 747.224.131
 
-vom 18. Mai 1994 (Stand am 1. Dezember 2017)
+vom 18. Mai 1994 (Stand am 7. Oktober 2018)
 
 In Kraft getreten am 1. Januar 1995
 
@@ -25,10 +25,10 @@ Dieser Erlass wird in der AS nicht veröffentlicht (AS 1994 1778 Art. 1, 1995 39
 3077, 2003 381, 2004 1365 2969, 2005 4689, 2007 289 293 3455 3457, 2008 705 707
 709 1633 4085 4087 6003, 2009 1273 3563, 2010 591 1605 3405 3407, 2011 1257 1259
 1261 3657 3659, 2013 745 747 2251, 2014 699 727 2359 2361 2363, 2015 369 2365,
-2016 309 311 527 und 2017 671 3711). Er kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch >
-Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Rheinschiffsuntersuchungsordnung oder www.ccr-zkr.org > Dokumente > ZKR
-Verordnungen (in deutscher und französischer Sprache) abgerufen werden. Separatdrucke
-sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
+2016 309 311 527, 2017 671 3711 und 2018 2683). Er kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter
+www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Rheinschiffsuntersuchungsordnung oder www.ccr-zkr.org >
+Dokumente > ZKR Verordnungen (in deutscher und französischer Sprache) abgerufen
+werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
 
 1
 
