@@ -4,18 +4,19 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordonnance du DETEC du 11 juin 2010 portant mise en vigueur du règlement relatif au personnel de la navigation sur le Rhin"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20171201-fr-pdf-a.pdf"
+version: "2018-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20181007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20181007-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DETEC
 portant mise en vigueur du règlement relatif au
 personnel de la navigation sur le Rhin
+du 11 juin 2010 (Etat le 7
 
 747.224.121
 
-du 11 juin 2010 (Etat le 1er décembre 2017)
+octobre 2018
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -46,9 +47,9 @@ RO 2010 3403
 RS 747.201
 2
 Ce R n’est pas publié au RO (RO 2010 3403, 2011 3653 3655, 2012 703 7155, 2013 743,
-2015 367 2361 2363, 2016 2599, 2017 669, 699). Consultation gratuite: Office fédéral
-des transports, Mühlestrasse 6, 3063 Ittigen. Téléchargement: www.oft.admin.ch >
-Droit > Autres bases légales et prescriptions > Conventions internationales > Règlement
+2015 367 2361 2363, 2016 2599, 2017 669 699, 2018 2681). Consultation gratuite: Office
+fédéral des transports, Mühlestrasse 6, 3063 Ittigen. Téléchargement: www.oft.admin.ch
+> Droit > Autres bases légales et prescriptions > Conventions internationales > Règlement
 relatif au personnel de la navigation sur le Rhin ou www.ccr-zkr.org > Documents >
 Règlements de la CCNR (en français et en allemand). Commande de tirés à part: Office
 fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne.
