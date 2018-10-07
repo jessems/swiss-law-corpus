@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "fr"
-version: "2017-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5053/show_as_json"
+version: "2018-10-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la gestion de l'informatique et des télécommunications dans l'administration cantonale
 
-du 03.11.2015 (version entrée en vigueur le 01.10.2017)
+du 03.11.2015 (version entrée en vigueur le 08.10.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -108,11 +108,20 @@ Arrête:
 - d) elle assure l'arbitrage en cas de désaccord entre le SITel et une unité administrative;
 - e) elle donne son préavis sur les ordonnances et directives, sur les concepts et sur toutes les questions importantes en matière d'informatique, notamment celles qui nécessitent une décision du Conseil d'Etat.
 
-###### Art. 9 Commission informatique de l'Etat (CIE) – Fonctionnement
+###### Art. 9 Commission informatique de l'Etat (CIE) – Fonctionnement / Bureau
 
-<sup>1</sup> Le secrétariat de la CIE est assumé par le SITel.
+<sup>1</sup> Le Bureau de la CIE est le lien entre le Conseil d'Etat et la CIE. Sa tâche est d'assurer la conduite opérationnelle de la transformation digitale de l'Etat de Fribourg. Il est chargé de proposer à l'attention de la CIE et/ou du Conseil d'Etat les mesures nécessaires à la transformation digitale de l'Etat de Fribourg et de veiller à leur mise en œuvre.
 
-<sup>2</sup> Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables à la CIE.
+<sup>2</sup> Il est présidé par le conseiller d'Etat-Directeur des finances ou la conseillère d'Etat-Directrice des finances et comprend en outre les membres suivants:
+
+- a) un membre du Conseil d'Etat;
+- b) le chancelier d'Etat ou la chancelière d'Etat;
+- c) le ou la chef– fe du Service du personnel et d'organisation;
+- d) le directeur ou la directrice du SITel.
+
+<sup>3</sup> Le secrétariat de la CIE est assumé par le SITel.
+
+<sup>4</sup> Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables à la CIE.
 
 ###### Art. 10 Commission informatique de l'Etat (CIE) – Indemnités
 
@@ -312,6 +321,15 @@ Arrête:
 | 22.08.2017 | Art. 4 | modifié | 01.10.2017 | 2017_072 |
 | 22.08.2017 | Art. A1-3 | modifié | 01.10.2017 | 2017_072 |
 | 22.08.2017 | Section A3 | introduit | 01.10.2017 | 2017_072 |
+| 08.10.2018 | Art. 9 | titre modifié | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 1 | modifié | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 2 | modifié | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 2, a) | introduit | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 2, b) | introduit | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 2, c) | introduit | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 2, d) | introduit | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 3 | introduit | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 al. 4 | introduit | 08.10.2018 | 2018_087 |
 
 # Tableau des modifications – Par article
 
@@ -320,5 +338,14 @@ Arrête:
 | Acte | acte de base | 03.11.2015 | 03.11.2015 | 2015_111 |
 | Art. 4 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Art. 4 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. 9 | titre modifié | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 1 | modifié | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 2 | modifié | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 2, a) | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 2, b) | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 2, c) | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 2, d) | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 3 | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 al. 4 | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. A1-3 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Section A3 | introduit | 22.08.2017 | 01.10.2017 | 2017_072 |

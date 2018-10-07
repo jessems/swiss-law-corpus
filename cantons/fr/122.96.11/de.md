@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "de"
-version: "2017-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5053/show_as_json"
+version: "2018-10-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung
 
-vom 03.11.2015 (Fassung in Kraft getreten am 01.10.2017)
+vom 03.11.2015 (Fassung in Kraft getreten am 08.10.2018)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -108,11 +108,20 @@ beschliesst:
 - d) Sie schlichtet bei Uneinigkeit zwischen dem ITA und einer Verwaltungseinheit.
 - e) Sie nimmt Stellung zu Verordnungen und Richtlinien, Konzepten und sonstigen wichtigen Informatikfragen, insbesondere solchen, über die der Staatsrat entscheiden muss.
 
-###### Art. 9 Informatikkommission des Staates (IKS) – Arbeitsweise
+###### Art. 9 Informatikkommission des Staates (IKS) – Arbeitsweise / Büro
 
-<sup>1</sup> Das ITA führt das Sekretariat der IKS.
+<sup>1</sup> Das Büro der IKS ist das Bindeglied zwischen dem Staatsrat und der IKS. Es stellt die operative Leitung der digitalen Transformation des Staates Freiburg sicher. Es schlägt der IKS und/oder dem Staatsrat Massnahmen vor, die für die digitale Transformation des Staates erforderlich sind, und sorgt für ihre Umsetzung.
 
-<sup>2</sup> Für die IKS gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+<sup>2</sup> Die Staatsrätin oder der Staatsrat, welche oder welcher der Finanzdirektion vorsteht, präsidiert das Büro, dem ausserdem folgende Mitglieder angehören:
+
+- a) ein weiteres Mitglied des Staatsrats;
+- b) die Staatskanzlerin oder der Staatskanzler;
+- c) die Chefin oder der Chef des Amts für Personal und Organisation;
+- d) die Direktorin oder der Direktor des ITA.
+
+<sup>3</sup> Das ITA führt das Sekretariat der IKS.
+
+<sup>4</sup> Für die IKS gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
 ###### Art. 10 Informatikkommission des Staates (IKS) – Entschädigungen
 
@@ -312,6 +321,15 @@ beschliesst:
 | 22.08.2017 | Art. 4 | geändert | 01.10.2017 | 2017_072 |
 | 22.08.2017 | Art. A1-3 | geändert | 01.10.2017 | 2017_072 |
 | 22.08.2017 | Abschnitt A3 | eingefügt | 01.10.2017 | 2017_072 |
+| 08.10.2018 | Art. 9 | Titel geändert | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 1 | geändert | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 2 | geändert | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 2, a) | eingefügt | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 2, b) | eingefügt | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 2, c) | eingefügt | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 2, d) | eingefügt | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 3 | eingefügt | 08.10.2018 | 2018_087 |
+| 08.10.2018 | Art. 9 Abs. 4 | eingefügt | 08.10.2018 | 2018_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -320,5 +338,14 @@ beschliesst:
 | Erlass | Grunderlass | 03.11.2015 | 03.11.2015 | 2015_111 |
 | Art. 4 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Art. 4 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Art. 9 | Titel geändert | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 1 | geändert | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 2 | geändert | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 2, a) | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 2, b) | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 2, c) | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 2, d) | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 3 | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
+| Art. 9 Abs. 4 | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. A1-3 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Abschnitt A3 | eingefügt | 22.08.2017 | 01.10.2017 | 2017_072 |
