@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "fr"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/22789/fr"
+version: "2018-10-08"
+source: "https://www.lexfind.ch/tolv/22790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Ordonnance sur la gestion de l'informatique et des
 télécommunications dans l'administration cantonale
-du 03.11.2015 (version entrée en vigueur le 01.10.2017)
+du 03.11.2015 (version entrée en vigueur le 08.10.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 Sur la proposition de la Direction des finances,
@@ -182,10 +182,26 @@ Gestion de l'informatique dans l'administration cantonale – O
 122.96.11
 
 Art. 9
-Commission informatique de l'Etat (CIE) – Fonctionnement
+
+Commission informatique de l'Etat (CIE) – Fonctionnement /
+Bureau
 1
-Le secrétariat de la CIE est assumé par le SITel.
+Le Bureau de la CIE est le lien entre le Conseil d'Etat et la CIE. Sa tâche
+est d'assurer la conduite opérationnelle de la transformation digitale de
+l'Etat de Fribourg. Il est chargé de proposer à l'attention de la CIE et/ou du
+Conseil d'Etat les mesures nécessaires à la transformation digitale de l'Etat
+de Fribourg et de veiller à leur mise en œuvre.
 2
+Il est présidé par le conseiller d'Etat-Directeur des finances ou la
+conseillère d'Etat-Directrice des finances et comprend en outre les membres
+suivants:
+a) un membre du Conseil d'Etat;
+b) le chancelier d'Etat ou la chancelière d'Etat;
+c) le ou la chef– fe du Service du personnel et d'organisation;
+d) le directeur ou la directrice du SITel.
+3
+Le secrétariat de la CIE est assumé par le SITel.
+4
 Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables à la CIE.
 Art. 10
 Commission informatique de l'Etat (CIE) – Indemnités
@@ -210,7 +226,14 @@ commissions spécialisées sont réglés dans les annexes de la présente ordonn
 Les membres des commissions spécialisées sont indemnisés conformément
 aux dispositions de l'ordonnance concernant la rémunération des membres
 des commissions de l'Etat.
+
+5
+
+Gestion de l'informatique dans l'administration cantonale – O
+
 3
+
+122.96.11
 
 Instruments de gestion et de conduite
 
@@ -225,13 +248,6 @@ Elle tient compte des exigences de sécurité liées à la protection des don n�
 transparence et de la protection des données.
 3
 Elle est régulièrement mise à jour et portée à la connaissance des utilisa teurs et utilisatrices sous une forme appropriée.
-
-5
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-122.96.11
-
 Art. 13
 Schéma directeur des systèmes d'information
 1
@@ -260,7 +276,14 @@ Un portefeuille de projets est un référentiel réunissant l'ensemble des infor
 Il est aligné sur le schéma directeur des systèmes d'information et le sché ma directeur informatique cantonal.
 3
 Il est tenu par domaine d'activité afin que l'allocation des ressources hu maines et financières soit optimisée.
+
+6
+
+Gestion de l'informatique dans l'administration cantonale – O
+
 4
+
+122.96.11
 
 Dispositions finales
 
@@ -276,13 +299,6 @@ Modification
 Le règlement du 29 juin 1999 sur la sécurité des données personnelles
 (RSF 17.15) est modifié comme il suit:
 …
-
-6
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-122.96.11
-
 Art. 18
 Entrée en vigueur
 1
@@ -308,21 +324,29 @@ a) elle préavise le concept général se rapportant aux technologies de l'infor
 supprimer les incompatibilités et à promouvoir toutes les synergies
 possibles, et veille à sa mise en œuvre;
 b) elle élabore les orientations et propose à la CIE le portefeuille des pro jets pédagogiques, administratifs et techniques relevant de son domaine de compétence;
-c) elle préavise, à l'intention de la CIE, les directives techniques et d'organisation élaborées par le SITel en collaboration avec le Centre fritic;
-d) elle harmonise le choix des outils informatiques utilisés dans les
-écoles;
-e) elle coordonne les demandes budgétaires des écoles cantonales;
-f)
-elle arbitre les éventuels différends entre les écoles cantonales;
-g) elle organise des groupes de travail et propose à la CIE la constitution
-de comités de pilotage des projets;
-h) elle soutient le Centre fri-tic dans ses tâches de coordination.
 
 7
 
 Gestion de l'informatique dans l'administration cantonale – O
 
+c)
+
+d)
+e)
+f)
+g)
+h)
+
 122.96.11
+
+elle préavise, à l'intention de la CIE, les directives techniques et d'organisation élaborées par le SITel en collaboration avec le Centre fritic;
+elle harmonise le choix des outils informatiques utilisés dans les
+écoles;
+elle coordonne les demandes budgétaires des écoles cantonales;
+elle arbitre les éventuels différends entre les écoles cantonales;
+elle organise des groupes de travail et propose à la CIE la constitution
+de comités de pilotage des projets;
+elle soutient le Centre fri-tic dans ses tâches de coordination.
 
 Art. A1-4 Attributions – Domaine de compétence
 1
@@ -352,7 +376,14 @@ ANNEXE 2 – Commission de la cyberadministration
 Art. A2-1 Institution et statut
 1
 Il est institué une commission spécialisée dans le domaine de la cyberad ministration (Commission de la cyberadministration, CoCyb).
+8
+
+Gestion de l'informatique dans l'administration cantonale – O
+
+122.96.11
+
 2
+
 Cette Commission est l'organe de la Commission informatique de l'Etat
 (ci-après: CIE) pour les questions relevant de ce domaine d'activité.
 Art. A2-2 Composition
@@ -362,13 +393,6 @@ La CoCyb est composée de sept à treize membres.
 Elle est présidée par le chancelier ou la chancelière d'Etat.
 3
 Les autres membres sont nommés par le Conseil d'Etat.
-
-8
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-122.96.11
-
 Art. A2-3 Attributions
 1
 La CoCyb a les attributions suivantes pour ce qui relève de la cyberadministration:
@@ -392,7 +416,14 @@ et le fonctionnement des commissions de l'Etat.
 2
 La CoCyb dispose d'un secrétariat permanent, subordonné à la Chancellerie d'Etat et pourvu des ressources techniques et juridiques nécessaires à
 l'exécution de ses tâches.
+
+9
+
+Gestion de l'informatique dans l'administration cantonale – O
+
 A3
+
+122.96.11
 
 ANNEXE 3 – Commission informatique des autorités judiciaires
 
@@ -408,31 +439,17 @@ Art. A3-2 Composition
 1
 La CIAJ est composée des personnes suivantes, nommées par la CIE:
 a) un ou une juge cantonal e qui la préside;
-9
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-122.96.11
-
-le ou la secrétaire général–e du Tribunal cantonal qui en assume le secrétariat;
-un magistrat ou une magistrate représentant le Ministère public et le
+b) le ou la secrétaire général–e du Tribunal cantonal qui en assume le secrétariat;
+c) un magistrat ou une magistrate représentant le Ministère public et le
 Tribunal des mesures de contrainte;
-un magistrat ou une magistrate représentant les tribunaux d'arrondissement;
-un magistrat ou une magistrate représentant les justices de paix;
+d) un magistrat ou une magistrate représentant les tribunaux d'arrondissement;
+e) un magistrat ou une magistrate représentant les justices de paix;
+f)
 un magistrat ou une magistrate représentant le Tribunal des mineurs;
-une personne représentant la Direction de la sécurité et de la justice;
-une personne représentant le SITel;
+g) une personne représentant la Direction de la sécurité et de la justice;
+h) une personne représentant le SITel;
+i)
 une personne représentant le Conseil de la magistrature.
-
 Art. A3-3 Attributions
 1
 La CIAJ a les attributions suivantes:
@@ -444,23 +461,28 @@ compétence et lui soumettre toute autre demande;
 d) préaviser, à l'intention de la CIE, les directives élaborées par le SITel
 et se prononcer lors de consultations ayant trait à l'informatique et aux
 télécommunications;
-e) choisir, sous réserve des compétences de la CIE, les applications logi cielles utilisées par les autorités judiciaires;
-f)
-préaviser les demandes budgétaires des autorités judiciaires;
-g) arbitrer les éventuels différends en matière informatique entre les autorités judiciaires;
-h) organiser des groupes de travail et proposer à la CIE la constitution de
-comités de pilotage des projets.
-Art. A3-4 Domaine de compétence
-1
-Le domaine de compétence de la CIAJ s'étend aux autorités judiciaires
-telles qu'elles sont définies à l'article 3 de la loi du 31 mai 2010 sur la jus tice, à l'exception des préfectures.
 
 10
 
 Gestion de l'informatique dans l'administration cantonale – O
 
+e)
+f)
+g)
+h)
+
 122.96.11
 
+choisir, sous réserve des compétences de la CIE, les applications logi cielles utilisées par les autorités judiciaires;
+préaviser les demandes budgétaires des autorités judiciaires;
+arbitrer les éventuels différends en matière informatique entre les autorités judiciaires;
+organiser des groupes de travail et proposer à la CIE la constitution de
+comités de pilotage des projets.
+
+Art. A3-4 Domaine de compétence
+1
+Le domaine de compétence de la CIAJ s'étend aux autorités judiciaires
+telles qu'elles sont définies à l'article 3 de la loi du 31 mai 2010 sur la jus tice, à l'exception des préfectures.
 Art. A3-5 Bureau
 1
 La CIAJ désigne les membres qui constituent son Bureau. Le Bureau est
@@ -478,7 +500,6 @@ Pour le surplus, les dispositions du règlement sur l'organisation et le fonctio
 122.96.11
 
 Gestion de l'informatique dans l'administration cantonale – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -489,12 +510,30 @@ Elément touché
 22.08.2017
 22.08.2017
 22.08.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 
 Acte
 Art. 4
 Art. 4
 Art. A1-3
 Section A3
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 2, a)
+Art. 9 al. 2, b)
+Art. 9 al. 2, c)
+Art. 9 al. 2, d)
+Art. 9 al. 3
+Art. 9 al. 4
 
 Type de
 modification
@@ -502,6 +541,15 @@ acte de base
 modifié
 modifié
 modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 
 Entrée en
@@ -511,6 +559,15 @@ vigueur
 01.10.2017
 01.10.2017
 01.10.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 
 Source (ROF depuis 2002)
 
@@ -519,6 +576,15 @@ vigueur
 03.11.2015
 01.10.2017
 01.10.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 01.10.2017
 01.10.2017
 
@@ -529,12 +595,30 @@ Source (ROF depuis 2002)
 2017_072
 2017_072
 2017_072
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4
 Art. 4
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 2, a)
+Art. 9 al. 2, b)
+Art. 9 al. 2, c)
+Art. 9 al. 2, d)
+Art. 9 al. 3
+Art. 9 al. 4
 Art. A1-3
 Section A3
 
@@ -543,6 +627,15 @@ modification
 acte de base
 modifié
 modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 introduit
 
@@ -550,6 +643,15 @@ Adoption
 03.11.2015
 22.08.2017
 22.08.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 22.08.2017
 22.08.2017
 
@@ -558,5 +660,14 @@ Adoption
 2015_111
 2017_072
 2017_072
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
 2017_072
 2017_072

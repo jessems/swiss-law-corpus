@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/22789/de"
+version: "2018-10-08"
+source: "https://www.lexfind.ch/tolv/22790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über das Informatik- und
 Telekommunikationsmanagement in der
 Kantonsverwaltung
-vom 03.11.2015 (Fassung in Kraft getreten am 01.10.2017)
+vom 03.11.2015 (Fassung in Kraft getreten am 08.10.2018)
 
 Der Staatsrat des Kantons Freiburg
 auf Antrag der Finanzdirektion,
@@ -171,18 +171,31 @@ d) Sie schlichtet bei Uneinigkeit zwischen dem ITA und einer Verwaltungseinheit.
 e) Sie nimmt Stellung zu Verordnungen und Richtlinien, Konzepten und
 sonstigen wichtigen Informatikfragen, insbesondere solchen, über die
 der Staatsrat entscheiden muss.
-Art. 9
-Informatikkommission des Staates (IKS) – Arbeitsweise
-1
-Das ITA führt das Sekretariat der IKS.
-2
-Für die IKS gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+
 4
 
 Informatikmanagement in der Kantonsverwaltung – V
 
 122.96.11
 
+Art. 9
+Informatikkommission des Staates (IKS) – Arbeitsweise / Büro
+1
+Das Büro der IKS ist das Bindeglied zwischen dem Staatsrat und der IKS.
+Es stellt die operative Leitung der digitalen Transformation des Staates Frei burg sicher. Es schlägt der IKS und/oder dem Staatsrat Massnahmen vor, die
+für die digitale Transformation des Staates erforderlich sind, und sorgt für
+ihre Umsetzung.
+2
+Die Staatsrätin oder der Staatsrat, welche oder welcher der Finanzdirektion
+vorsteht, präsidiert das Büro, dem ausserdem folgende Mitglieder angehören:
+a) ein weiteres Mitglied des Staatsrats;
+b) die Staatskanzlerin oder der Staatskanzler;
+c) die Chefin oder der Chef des Amts für Personal und Organisation;
+d) die Direktorin oder der Direktor des ITA.
+3
+Das ITA führt das Sekretariat der IKS.
+4
+Für die IKS gelten zudem die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 Art. 10
 Informatikkommission des Staates (IKS) – Entschädigungen
 1
@@ -204,7 +217,14 @@ Zusammensetzung, Befugnisse, Aufgaben und Funktionsweise der Fachkommissionen si
 Die Vergütungen für die Fachkommissionsmitglieder richten sich nach den
 Bestimmungen der Verordnung über die Entschädigung der Mitglieder der
 Kommissionen des Staates.
+
+5
+
+Informatikmanagement in der Kantonsverwaltung – V
+
 3
+
+122.96.11
 
 Verwaltungs- und Führungsinstrumente
 
@@ -227,13 +247,6 @@ Der Masterplan für die Informationssysteme definiert für einen bestimmten Zeit
 2
 Er entspricht den beschlossenen strategischen Ausrichtungen und wird mit
 dem Finanzplan koordiniert.
-
-5
-
-Informatikmanagement in der Kantonsverwaltung – V
-
-122.96.11
-
 Art. 14
 Kantonaler Informatikmasterplan
 1
@@ -255,7 +268,13 @@ kantonalen Informatikmasterplan.
 3
 Die Informatik-Portfolios werden nach Tätigkeitsbereichen geführt, damit
 die persönlichen und finanziellen Mittel optimal zugewiesen werden können.
+6
+
+Informatikmanagement in der Kantonsverwaltung – V
+
 4
+
+122.96.11
 
 Schlussbestimmungen
 
@@ -274,14 +293,7 @@ Art. 18
 Inkrafttreten
 1
 Diese Verordnung tritt sofort in Kraft.
-
-6
-
-Informatikmanagement in der Kantonsverwaltung – V
-
 A1
-
-122.96.11
 
 ANHANG 1 – Kommission für Informatik im Unterrichtswesen
 
@@ -303,22 +315,30 @@ a) Sie nimmt Stellung zum Gesamtkonzept über die Informations- und
 Kommunikationstechnologien im Unterrichtswesen, beseitigt Inkompatibilitäten und nutzt alle möglichen Synergien bei seiner Umsetzung.
 b) Sie erarbeitet die Ausrichtungen und beantragt der IKS das Portfolio
 der pädagogischen, administrativen und technischen Projekte ihres Zuständigkeitsbereichs.
-c) Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA in Zusammenarbeit mit der Fachstelle fri-tic aufgestellten technischen und
-organisatorischen Richtlinien ab.
-d) Sie harmonisiert die Wahl der Informatikmittel, die an den Schulen
-verwendet werden.
-e) Sie koordiniert die Budgeteingaben der kantonalen Schulen.
-f)
-Sie schlichtet allfällige Uneinigkeiten unter den kantonalen Schulen.
-g) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von
-Projektsteuerungsausschüssen vor.
-h) Sie unterstützt die Fachstelle fri-tic in ihren Koordinationsaufgaben.
 
 7
 
 Informatikmanagement in der Kantonsverwaltung – V
 
+c)
+
+d)
+e)
+f)
+g)
+h)
+
 122.96.11
+
+Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA in Zusammenarbeit mit der Fachstelle fri-tic aufgestellten technischen und
+organisatorischen Richtlinien ab.
+Sie harmonisiert die Wahl der Informatikmittel, die an den Schulen
+verwendet werden.
+Sie koordiniert die Budgeteingaben der kantonalen Schulen.
+Sie schlichtet allfällige Uneinigkeiten unter den kantonalen Schulen.
+Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von
+Projektsteuerungsausschüssen vor.
+Sie unterstützt die Fachstelle fri-tic in ihren Koordinationsaufgaben.
 
 Art. A1-4 Aufgaben – Zuständigkeitsbereich
 1
@@ -340,7 +360,14 @@ Das Sekretariat der IKU wird von der Fachstelle fri-tic geführt.
 3
 Für die IKU gelten zudem die Bestimmungen des Reglements über die
 Organisation und die Arbeitsweise der Kommissionen des Staates.
+
+8
+
+Informatikmanagement in der Kantonsverwaltung – V
+
 A2
+
+122.96.11
 
 ANHANG 2 – E-Governmentkommission
 
@@ -357,13 +384,6 @@ Der EGovK gehören 7 bis 13 Mitglieder an.
 Sie wird von der Staatskanzlerin oder vom Staatskanzler präsidiert.
 3
 Die weiteren Mitglieder werden vom Staatsrat ernannt.
-
-8
-
-Informatikmanagement in der Kantonsverwaltung – V
-
-122.96.11
-
 Art. A2-3 Befugnisse
 1
 Die EGovK hat beim E-Government folgende Befugnisse:
@@ -385,7 +405,15 @@ Art. A2-4 Arbeitsweise
 1
 Die Arbeitsweise der EGovK wird im Reglement über die Organisation
 und die Arbeitsweise der Kommissionen des Staates geregelt.
+
+9
+
+Informatikmanagement in der Kantonsverwaltung – V
+
+122.96.11
+
 2
+
 Die EGovK verfügt über ein ständiges Sekretariat, das der Staatskanzlei
 unterstellt und mit den nötigen technischen und rechtlichen Mitteln für die
 Erfüllung ihrer Aufgaben ausgestattet ist.
@@ -400,13 +428,6 @@ eingesetzt, die Informatikkommission für die Gerichtsbehörden (IKGB).
 2
 Diese Kommission ist das Organ der Informatikkommission des Staates
 (IKS) für Fragen der Informatik im Gerichtswesen.
-
-9
-
-Informatikmanagement in der Kantonsverwaltung – V
-
-122.96.11
-
 Art. A3-2 Zusammensetzung
 1
 Der IKGB gehören folgende Mitglieder, die von der IKS ernannt werden,
@@ -431,21 +452,29 @@ a) Sie nimmt die Bedarfsabklärung vor, bestimmt die allgemeinen Ausrichtungen d
 b) Sie erlässt gegebenenfalls und nach Validierung durch die IKS die
 speziell für die Gerichtsbehörden geltenden Bestimmungen über die
 Informatikausstattung.
-c) Sie unterbreitet der IKS das Projektportfolio ihres Zuständigkeitsbereichs sowie alle sonstigen Anträge.
-d) Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA ausge arbeiteten Richtlinien und zu Vernehmlassungen, welche die Informatik und Telekommunikation betreffen, ab.
-e) Sie wählt die von den Gerichtsbehörden verwendeten Softwareanwendungen aus; die Zuständigkeit der IKS bleibt vorbehalten.
-f)
-Sie nimmt Stellung zu den Budgeteingaben der Gerichtsbehörden.
-g) Sie schlichtet bei allfälligen Streitigkeiten in IT-Belangen unter den
-Gerichtsbehörden.
-h) Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von
-Projektsteuerungsausschüssen vor.
 
 10
 
 Informatikmanagement in der Kantonsverwaltung – V
 
+c)
+d)
+
+e)
+f)
+g)
+h)
+
 122.96.11
+
+Sie unterbreitet der IKS das Projektportfolio ihres Zuständigkeitsbereichs sowie alle sonstigen Anträge.
+Sie gibt zuhanden der IKS ihre Stellungnahme zu den vom ITA ausge arbeiteten Richtlinien und zu Vernehmlassungen, welche die Informatik und Telekommunikation betreffen, ab.
+Sie wählt die von den Gerichtsbehörden verwendeten Softwareanwendungen aus; die Zuständigkeit der IKS bleibt vorbehalten.
+Sie nimmt Stellung zu den Budgeteingaben der Gerichtsbehörden.
+Sie schlichtet bei allfälligen Streitigkeiten in IT-Belangen unter den
+Gerichtsbehörden.
+Sie organisiert Arbeitsgruppen und schlägt der IKS die Bildung von
+Projektsteuerungsausschüssen vor.
 
 Art. A3-4 Zuständigkeitsbereich
 1
@@ -468,7 +497,6 @@ Im Weiteren gelten die Bestimmungen des Reglements über die Organisation und di
 122.96.11
 
 Informatikmanagement in der Kantonsverwaltung – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.11.2015
@@ -476,6 +504,15 @@ Beschluss
 22.08.2017
 22.08.2017
 22.08.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 
 Berührtes Element
 Erlass
@@ -483,12 +520,30 @@ Art. 4
 Art. 4
 Art. A1-3
 Abschnitt A3
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a)
+Art. 9 Abs. 2, b)
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 2, d)
+Art. 9 Abs. 3
+Art. 9 Abs. 4
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 Inkrafttreten
@@ -497,6 +552,15 @@ Inkrafttreten
 01.10.2017
 01.10.2017
 01.10.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 
 Quelle (ASF seit 2002)
 2015_111
@@ -504,11 +568,29 @@ Quelle (ASF seit 2002)
 2017_072
 2017_072
 2017_072
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
 
 Inkrafttreten
 03.11.2015
 01.10.2017
 01.10.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 01.10.2017
 01.10.2017
 
@@ -516,6 +598,15 @@ Quelle (ASF seit 2002)
 2015_111
 2017_072
 2017_072
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
+2018_087
 2017_072
 2017_072
 
@@ -524,6 +615,15 @@ Berührtes Element
 Erlass
 Art. 4
 Art. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a)
+Art. 9 Abs. 2, b)
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 2, d)
+Art. 9 Abs. 3
+Art. 9 Abs. 4
 Art. A1-3
 Abschnitt A3
 
@@ -531,6 +631,15 @@ Abschnitt A3
 Grunderlass
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 
@@ -538,6 +647,15 @@ Beschluss
 03.11.2015
 22.08.2017
 22.08.2017
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
+08.10.2018
 22.08.2017
 22.08.2017
 
