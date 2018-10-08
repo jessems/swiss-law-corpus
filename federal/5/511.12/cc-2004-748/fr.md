@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2018-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180116-fr-pdf-a.pdf"
+version: "2018-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20181009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20181009-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’appréciation médicale de l’aptitude au service
 militaire et de l’aptitude à faire du service militaire
 (OAMAS)1
-du 24 novembre 2004 (Etat le 16 janvier 2018)
+du 24 novembre 2004 (Etat le 9 octobre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -364,9 +364,10 @@ qu’elle ne doit pas être engagée dans un domaine générant de fortes nuisan
 
 1.3
 
-«Apte au service militaire, inapte à la fonction militaire de chauffeur»
-La personne examinée est apte au service militaire, mais elle ne peut pas être
-engagée dans une fonction militaire de chauffeur pour des raisons médicales.
+«Apte au service militaire, interdiction de conduire des véhicules à moteur
+militaires»
+La personne examinée est apte au service militaire, mais elle ne peut pas
+conduire des véhicules à moteur militaires pour des raisons médicales.
 
 1.4
 
@@ -379,8 +380,7 @@ différenciées prévues à cet effet (selon les profils d’exigences).
 
 «Apte au service militaire, seulement pour le service arrière»
 La personne examinée ne peut être incorporée que dans certaines fonctions
-choisies, conformes au profil d’exigences, qui n’impliquent pas d’engagement de combat. Elle ne reçoit pas d’arme personnelle pour des raisons
-médicales ou doit la restituer.
+choisies, conformes au profil d’exigences, qui n’impliquent pas d’engagement de combat. Elle ne reçoit pas d’arme personnelle pour des raisons médicales ou doit la restituer.
 
 1.6
 
@@ -393,7 +393,7 @@ des raisons médicales.
 6
 
 Nouvelle teneur selon le ch. II de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7397).
+(RO 2017 7397). Erratum du 9 oct. 2018 (RO 2018 3341).
 
 Appréciation médicale de l’aptitude au service militaire
 et à faire du service militaire. O
@@ -408,19 +408,16 @@ Conscrits
 
 511.12
 
-La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle
-appréciation sera effectuée lors du recrutement complémentaire.
+La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du recrutement complémentaire.
 2.2
 
 «Ajourné à une année»
-La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle
-appréciation sera effectuée lors du recrutement de l’année suivante.
+La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du recrutement de l’année suivante.
 
 2.3
 
 «Ajourné à deux années»
-La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle
-appréciation sera effectuée lors du recrutement dans deux ans.
+La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du recrutement dans deux ans.
 
 2.4
 
