@@ -4,13 +4,14 @@ sr: "0.172.031.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/23/397_330_389"
 title: "Vertrag vom 14. Februar 1907 zwischen der Schweiz und dem Deutschen Reiche über die Beglaubigung öffentlicher Urkunden (mit Beilage)"
 lang: "de"
-version: "2003-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/23/397_330_389/20030630/de/pdf-a/fedlex-data-admin-ch-eli-cc-23-397_330_389-20030630-de-pdf-a.pdf"
+version: "2018-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/23/397_330_389/20181009/de/pdf-a/fedlex-data-admin-ch-eli-cc-23-397_330_389-20181009-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.172.031.36
 Originaltext
+
+0.172.031.36
 
 Vertrag
 zwischen der Schweiz und dem Deutschen Reiche
@@ -20,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19071
 Ratifikationsurkunden ausgetauscht am 16. Juli 1907
 In Kraft getreten am 16. August 1907
 
-(Stand am 2. September 2003)
+(Stand am 9. Oktober 2018)
 
 Der Schweizerische Bundesrat
 und
@@ -40,7 +41,7 @@ genügt, dem das Gericht angehört.
 Art. 2
 Urkunden, die von einer der in dem beigefügten Verzeichnis aufgeführten obersten
 und höheren Verwaltungsbehörden des einen der beiden Teile aufgenommen, ausgestellt oder beglaubigt und mit dem Siegel oder Stempel der Behörde versehen
-
+sind, bedürfen zum Gebrauche in dem Gebiete des andern Teiles keiner Beglaubigung (Legalisation).
 BS 12 401; BBl 1907 III 912
 1
 AS 23 395
@@ -52,9 +53,8 @@ Reiches vom 1. Jan. 1928 an die Bezeichnung «Gerichtsschreiber» durch «Urkund
 
 0.172.031.36
 
-Beglaubigung
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
 
-sind, bedürfen zum Gebrauche in dem Gebiete des andern Teiles keiner Beglaubigung (Legalisation).
 Das Verzeichnis kann im beiderseitigen Einverständnisse jederzeit auf dem Verwaltungswege durch Bekanntmachung geändert oder ergänzt werden.
 Art. 3
 Die Bestimmungen der Artikel 1 und 2 finden auch auf die deutschen Schutzgebiete
@@ -69,97 +69,118 @@ Der Vertrag tritt einen Monat nach Auswechslung der Ratifikationsurkunden in
 Kraft und soll nach Kündigung, die jederzeit zulässig ist, noch drei Monate in Kraft
 bleiben.
 Zu Urkund dessen haben die Bevollmächtigten diesen Vertrag in doppelter Ausfertigung unterzeichnet und mit ihren Siegeln versehen.
-So geschehen in Berlin, den 14. Februar 1907.
 
+So geschehen in Berlin, den 14. Februar 1907.
 Alfred de Claparède
 
 2
 
 von Tschirschky
 
+Beglaubigung öffentlicher Urkunden. Vetrag mit Deutschland
+
 0.172.031.36
+Beilage3
 
-Deutschland – Öffentliche Urkunden
-
-Beilage
-
-Verzeichnis
-derjenigen Verwaltungsbehörden der Schweiz und Deutschlands,
-deren Beurkundungen zum Gebrauche im Gebiet des anderen Landes
-keiner Beglaubigung bedürfen
-Die Schweiz3
+Verzeichnis derjenigen Verwaltungsbehörden der Schweiz
+und Deutschlands, deren Beurkundungen zum Gebrauche
+im Gebiet des anderen Landes keiner Beglaubigung bedürfen
+Die Schweiz
 A. Behörde der Eidgenossenschaft:
 Die Bundeskanzlei
-B. Kantonale Behörden:
-Kanton Aargau
-Kanton Appenzell Ausserrhoden
-Kanton Appenzell Innerrhoden
-Kanton Basel-Landschaft
-Kanton Basel-Stadt
-Kanton Bern
-Kanton Freiburg
-Kanton Genf
-Kanton Glarus
-Kanton Graubünden
-Kanton Jura
-Kanton Luzern
-Kanton Neuenburg
-Kanton Nidwalden
-Kanton Obwalden
-Kanton Schaffhausen
-Kanton Schwyz
-Kanton Solothurn
-Kanton St. Gallen
-Kanton Tessin
-Kanton Thurgau
-Kanton Uri
-Kanton Waadt
-Kanton Wallis
-Kanton Zug
-Kanton Zürich
 
-3
+B. Kantonale Behörden:
+Kanton
+
+Behörde(n)
+
+Aargau
 
 Die Staatskanzlei
+Das Pass- und Patentamt
 Die Kantonskanzlei
 Die Ratskanzlei
 Die Landeskanzlei
 Die Staatskanzlei
-Die Staatskanzlei (La Chancellerie d’Etat)
-La Chancellerie d’Etat (Die Staatskanzlei)
-La Chancellerie d’Etat
-Die Regierungskanzlei
-Die Standeskanzlei (La Cancelleria dello Stato)
-La Chancellerie d’Etat (Die Staatskanzlei)
+Das Justiz- und Sicherheitsdepartement, Bevölkerungsdienste u. Migration
+Die Staatskanzlei; La Chancellerie d’État
+La Chancellerie d’État; Die Staatskanzlei
+La Chancellerie d’État
+L’Office cantonal de la population et des migrations, Service état civil et légalisations
 Die Staatskanzlei
-La Chancellerie d’Etat
+Die Standeskanzlei; La Cancelleria dello Stato
+La Chancellerie d’État
+Le Bureau des passeports et des légalisations
+(au nom de la Chancellerie d’État)
+Die Staatskanzlei
+La Chancellerie d’État
 Die Staatskanzlei
 Die Staatskanzlei
 Die Staatskanzlei
-Die Staatskanzlei
-Die Staatskanzlei
-Die Staatskanzlei
-La Cancelleria dello Stato
-Die Staatskanzlei
-Das Landammanamt
-La Chancellerie d’Etat
-La Chancellerie d’Etat (Die Staatskanzlei)
 Die Staatskanzlei
 Die Staatskanzlei
 
-AS 2003 3101
+Appenzell Ausserrhoden
+Appenzell Innerrhoden
+Basel-Landschaft
+Basel-Stadt
+Bern
+Freiburg
+Genf
+Glarus
+Graubünden
+Jura
+Luzern
+Neuenburg
+Nidwalden
+Obwalden
+Schaffhausen
+Solothurn
+St. Gallen
+3
+
+Bereinigt gemäss 2003 (AS 2003 3101) und der Verbalnote vom 9. Oktober 2018, in
+Kraft seit 9. Okt. 2018 (AS 2019 1029).
 
 3
 
 0.172.031.36
 
-Beglaubigung
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
 
-Bundesrepublik Deutschland4
+Kanton
+
+Behörde(n)
+
+Schwyz
+Tessin
+Thurgau
+
+Die Staatskanzlei
+La Cancelleria dello Stato
+Die Staatskanzlei
+Die kantonale Ausweisstelle, Beglaubigungen
+(im Auftrag und Namen der Staatskanzlei)
+Die Standeskanzlei
+La Chancellerie d’État
+La Préfecture, Bureau de légalisations
+(au nom de la Chancellerie d’État)
+La Chancellerie d’État; Die Staatskanzlei
+Die Staatskanzlei
+Die Staatskanzlei
+
+Uri
+Waadt
+Wallis
+Zug
+Zürich
+
+Bundesrepublik Deutschland
 A. Bundesbehörden:
 Alle Bundesministerien
 Das Deutsche Patentamt
 Das Bundesverwaltungsamt
+
 B. Länderbehörden:
 Land Baden Württemberg
 Land Bayern
@@ -168,21 +189,12 @@ Land Brandenburg
 Land Bremen
 Land Hamburg
 Land Hessen
-Land Mecklenburg –Vorpommern
+Land Mecklenburg-Vorpommern
 Land Niedersachsen
 Land Nordrhein-Westfalen
 Land Rheinland-Pfalz
-Land Saarland
-Land Sachsen
-Land Sachsen-Anhalt
-Land Schleswig-Holstein
-Land Thüringen
 
 4
-
-4
-
-AS 2003 3101
 
 Das Innenministerium
 Die Regierungspräsidien
@@ -203,6 +215,17 @@ Der Innenminister
 Die Regierungspräsidenten
 Das Ministerium des Innern
 Die Bezirksregierungen
+
+Beglaubigung öffentlicher Urkunden. Vetrag mit Deutschland
+
+Land Saarland
+Land Sachsen
+Land Sachsen-Anhalt
+Land Schleswig-Holstein
+Land Thüringen
+
+0.172.031.36
+
 Der Minister des Innern
 Das Staatsministerium des Innern
 Die Regierungspräsidien
@@ -210,3 +233,11 @@ Das Ministerium des Innern
 Die Regierungspräsidien
 Der Innenminister
 Das Landesverwaltungsamt
+
+5
+
+0.172.031.36
+
+6
+
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
