@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2018-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180116-it-pdf-a.pdf"
+version: "2018-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20181009/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20181009-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’apprezzamento medico dell’idoneità al
 servizio militare e dell’idoneità a prestare servizio militare
 (OAMM)1
-del 24 novembre 2004 (Stato 16 gennaio 2018)
+del 24 novembre 2004 (Stato 9 ottobre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 3 e 150 capoverso 1 della legge militare del
@@ -374,7 +374,8 @@ militare.
 6
 
 Nuovo testo giusta il n. II dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 7397).
+(RU 2017 7397). La correzione del 9 ott. 2018 concerne soltanto il testo francese
+(RU 2018 3341).
 
 Apprezzamento medico dell’idoneità al servizio militare
 e dell’idoneità a prestare servizio militare. O
