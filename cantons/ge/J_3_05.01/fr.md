@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176779/fr"
+version: "2018-10-10"
+source: "https://www.lexfind.ch/tolv/176781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ neutralité concurrentielle de l’Etat.(22)
 Chapitre IIA(22) Non-paiement des primes et des participations aux coûts
 Art. 8 (22) Organe de contrôle
 1 L’organe de révision externe de l’assureur exerce en principe la fonction d’organe de contrôle chargé d’attester l’exactitude des données communiquées au service.
-2 Lorsque l’organe de révision externe de l’assureur ne présente pas les garanties nécessaires, le service désigne une autre instance comme organe de contrôle.
+2 Dans des situations particulières, le service désigne une autre instance comme organe de contrôle, telle que le service d'audit interne de l'Etat de Genève. (39)
 Art. 8A (22) Décisions équivalentes à un acte de défaut de biens
 Sont considérées comme équivalentes à un acte de défaut de biens les décisions qui octroient des prestations financières en application :
 a) des articles 45D et suivants de la loi en matière de chômage, du 11 novembre 1983, lorsque les revenus et la fortune des bénéficiaires sont inférieurs aux barèmes de l’aide
@@ -438,8 +438,10 @@ Entrée en vigueur
 27.01.2018
 
 04.09.2018
+03.10.2018
 
 04.09.2018
+10.10.2018
 
 Modifications :
 1. n.t. : 11/2
@@ -493,3 +495,4 @@ n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
 37. n.t. : 9, 10/3, 10/6, 10/7a 3°, 11B/1, 11C/1, 13/3, 13/4, 13A/3, 13B/1, 13B/4, 13C/2, 13E/3;
 a. : 10B, 11
 38. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3)
+39. n.t. : 8/2
