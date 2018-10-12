@@ -4,8 +4,8 @@ sr: "916.443.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/377"
 title: "Verordnung des BLV vom 4. Juli 2018 über Massnahmen zur Verhinderung der Einschleppung der Pest der kleinen Wiederkäuer aus Bulgarien"
 lang: "de"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20180712/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20180712-de-pdf-a.pdf"
+version: "2018-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20181013/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20181013-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Pest der kleinen Wiederkäuer aus Bulgarien
-vom 4. Juli 2018 (Stand am 12. Juli 2018)
+vom 4. Juli 2018 (Stand am 13. Oktober 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -111,28 +111,27 @@ Anhang6
 (Art. 2 und 3 Abs. 1)
 
 Sperrzonen
-Folgende Gebiete in Bulgarien sind als «Sperrzonen» definiert worden:
+Folgende Gebiete in Bulgarien sind als Sperrzonen definiert worden:
 Region (Oblast)
 
 Gemeinde
 
 Jambol
 
-Bolyarowo
-Elchovo
+gesamtes Gebiet
 
 Burgas
 
-Malko Tarnovo
-Primorsko
-Sosopol
-Sredez
-Zarewo
+gesamtes Gebiet
+
+Chaskowo
+
+gesamtes Gebiet
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 10. Juli 2018, in Kraft seit 12. Juli 2018
-(AS 2018 2573).
+Fassung gemäss Ziff. I der V des BLV vom 11. Okt. 2018, in Kraft seit 13. Okt. 2018
+(AS 2018 3343).
 
 3
 

@@ -4,8 +4,8 @@ sr: "916.443.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/377"
 title: "Ordinanza dell'USAV del 4 luglio 2018 che istituisce provvedimenti per prevenire l'introduzione della peste dei piccoli ruminanti dalla Bulgaria"
 lang: "it"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20180712/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20180712-it-pdf-a.pdf"
+version: "2018-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20181013/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20181013-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste dei piccoli ruminanti dalla Bulgaria
-del 4 luglio 2018 (Stato 12 luglio 2018)
+del 4 luglio 2018 (Stato 13 ottobre 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661 sulle
@@ -113,28 +113,27 @@ Allegato6
 (art. 2 e 3 cpv. 1)
 
 Zone soggette a restrizioni
-Sono state definite «zone soggette a restrizioni» le seguente aree della Bulgaria:
+Sono state definite «zone soggette a restrizioni» le seguenti aree della Bulgaria:
 Regione (Oblast)
 
 Comuni
 
 Yambol
 
-Balyarovo
-Elhovo
+intera area
 
 Burgas
 
-Malko Tarnovo
-Primorsko
-Sozopol
-Sredets
-Tsarevo
+intera area
+
+Haskovo
+
+intera area
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 10 lug. 2018, in vigore dal 12 lug. 2018
-(RU 2018 2573).
+Nuovo testo giusta il n. I dell’O dell’USAV dell’11 ott. 2018, in vigore dal 13 ott. 2018
+(RU 2018 3343).
 
 3
 
