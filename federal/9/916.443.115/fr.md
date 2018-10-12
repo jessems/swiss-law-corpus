@@ -4,8 +4,8 @@ sr: "916.443.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/377"
 title: "Ordonnance de l'OSAV du 4 juillet 2018 instituant des mesures destinées à prévenir l'introduction de la peste des petits ruminants présente en Bulgarie"
 lang: "fr"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20180712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20180712-fr-pdf-a.pdf"
+version: "2018-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20181013/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20181013-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste des petits ruminants présente en Bulgarie
-du 4 juillet 2018 (Etat le 12 juillet 2018)
+du 4 juillet 2018 (Etat le 13 octobre 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -117,21 +117,20 @@ Municipalité
 
 Yambol
 
-Bolyarovo
-Elhovo
+l’ensemble du territoire de la région
 
 Bourgas
 
-Malko Tarnovo
-Primorsko
-Sozopol
-Sredets
-Tsarevo
+l’ensemble du territoire de la région
+
+Haskovo
+
+l’ensemble du territoire de la région
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 juil. 2018, en vigueur depuis le
-12 juil. 2018 (RO 2018 2573).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 oct. 2018, en vigueur depuis le
+13 oct. 2018 (RO 2018 3343).
 
 3
 
