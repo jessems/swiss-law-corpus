@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.31"
 title: "Verordnung über die Annahme des kantonalen Richtplans"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/5335/show_as_json"
+version: "2018-10-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/6607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4345"
 format: "lexwork"
 ---
@@ -13,21 +13,21 @@ format: "lexwork"
 
 Ordonnance portant adoption du plan directeur cantonal
 
-du 10.06.2002 (version entrée en vigueur le 01.01.2003)
+du 02.10.2018 (version entrée en vigueur le 15.10.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 
 Vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire;
 
-Vu l'ordonnance fédérale du 26 mars 1986 sur l'aménagement du territoire;
+Vu l'ordonnance fédérale du 28 juin 2000 sur l'aménagement du territoire;
 
-Vu la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions;
+Vu la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions;
 
-Vu le décret du 17 septembre 1999 fixant les idées directrices et les objectifs en matière d'aménagement du territoire;
+Vu le décret du 2 février 2016 fixant les principes généraux et les objectifs en matière d'aménagement du territoire;
 
-Vu le rapport No 4 du 4 février 2002 du Conseil d'Etat au Grand Conseil concernant le plan directeur cantonal;
+Vu le rapport 2018-DAEC-71 du Conseil d'Etat au Grand Conseil du 3 juillet 2018 concernant le plan directeur cantonal;
 
-Sur la proposition de la Direction des travaux publics,
+Sur la proposition de la Direction de l'aménagement, de l'environnement et des constructions,
 
 Arrête:
 
@@ -39,15 +39,15 @@ Arrête:
 
 <sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de l'application de la présente ordonnance.
 
-<sup>2</sup> Le Service des constructions et de l'aménagement est le service chargé de la gestion du plan directeur cantonal et de la coordination des tâches relatives à l'aménagement cantonal. Il est également dépositaire du plan et le tient à la disposition du public pour consultation.
+<sup>2</sup> Le Service des constructions et de l'aménagement est chargé de la gestion du plan directeur cantonal et de la coordination des tâches relatives à l'aménagement cantonal. Il est également dépositaire du plan et le tient à la disposition du public pour consultation.
 
 ###### Art. 3
 
-<sup>1</sup> L'arrêté du 6 juin 1989 portant adoption du plan directeur cantonal en matière d'aménagement du territoire (RSF 710.31) est abrogé.
+<sup>1</sup> L'ordonnance du 10 juin 2002 portant adoption du plan directeur cantonal (RSF 710.31) est abrogée.
 
 ###### Art. 4
 
-<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2002.
+<sup>1</sup> La présente ordonnance entre en vigueur le 15 octobre 2018.
 
 ###### Art. 5
 
@@ -55,20 +55,20 @@ Arrête:
 
 **Approbation**
 
-Le plan directeur cantonal a été approuvé le 24.09.2004 par le Conseil fédéral.
+La partie "urbanisation" du plan directeur cantonal a été approuvé par le Conseil fédéral le 01.05.2019 (cf. ROF INFO 2019-19).
 
-2002_057
+Les autres parties du plan directeur cantonal ont été approuvées par le Conseil fédéral le 19.08.2020 (cf. ROF INFO 2020-40).
+
+2018_085
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 10.06.2002 | Acte | acte de base | 01.07.2002 | 2002_057 |
-| 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
+| 02.10.2018 | Acte | acte de base | 15.10.2018 | 2018_085 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 10.06.2002 | 01.07.2002 | 2002_057 |
-| Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Acte | acte de base | 02.10.2018 | 15.10.2018 | 2018_085 |
