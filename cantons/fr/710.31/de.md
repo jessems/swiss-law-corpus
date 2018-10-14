@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.31"
 title: "Verordnung über die Annahme des kantonalen Richtplans"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/5335/show_as_json"
+version: "2018-10-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/6607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4345"
 format: "lexwork"
 ---
@@ -13,21 +13,21 @@ format: "lexwork"
 
 Verordnung über die Annahme des kantonalen Richtplans
 
-vom 10.06.2002 (Fassung in Kraft getreten am 01.01.2003)
+vom 02.10.2018 (Fassung in Kraft getreten am 15.10.2018)
 
 Der Staatsrat des Kantons Freiburg
 
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung;
 
-gestützt auf die Verordnung des Bundesrates vom 26. März 1986 über die Raumplanung;
+gestützt auf die Raumplanungsverordnung des Bundes vom 28. Juni 2000;
 
-gestützt auf das Raumplanungs- und Baugesetz vom 9. Mai 1983;
+gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008;
 
-gestützt auf das Dekret vom 17. September 1999 über die Leitideen und die Ziele der Raumplanung;
+gestützt auf das Dekret vom 2. Februar 2016 über die Grundsätze und Ziele der Raumplanung;
 
-gestützt auf den Bericht Nr. 4 des Staatsrats an den Grossen Rat vom 4. Februar 2002 über den kantonalen Richtplan;
+gestützt auf den Bericht 2018-DAEC-71 des Staatsrats an den Grossen Rat vom 3. Juli 2018 zum kantonalen Richtplan;
 
-auf Antrag der Baudirektion,
+auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
 
@@ -39,15 +39,15 @@ beschliesst:
 
 <sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug dieser Verordnung beauftragt.
 
-<sup>2</sup> Das Bau- und Raumplanungsamt (BRPA) ist für die Verwaltung und die Nachführung des kantonalen Richtplans sowie die Koordination der raumplanerischen Tätigkeiten im Kanton zuständig. Der Richtplan wird beim BRPA aufbewahrt, wo er eingesehen werden kann.
+<sup>2</sup> Das Bau- und Raumplanungsamt ist für die Verwaltung und die Nachführung des kantonalen Richtplans sowie die Koordination der raumplanerischen Tätigkeit im Kanton zuständig. Der Richtplan wird beim BRPA aufbewahrt, wo er eingesehen werden kann.
 
 ###### Art. 3
 
-<sup>1</sup> Der Beschluss vom 6. Juni 1989 über die Genehmigung des kantonalen Richtplans für die Raumplanung (SGF 710.31) wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 10. Juni 2002 über die Annahme des kantonalen Richtplans (SGF 710.31) wird aufgehoben.
 
 ###### Art. 4
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2002 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 15. Oktober 2018 in Kraft.
 
 ###### Art. 5
 
@@ -55,20 +55,20 @@ beschliesst:
 
 **Genehmigung**
 
-Der kantonale Richtplan ist am 24.09.2004 vom Bundesrat genehmigt worden.
+Am 01.05.2019 hat der Bundesrat den Teil «Siedlung» des kantonalen Richtplans genehmigt (siehe ASF INFO 2019-19).
 
-2002_057
+Am 19.08.2020 hat der Bundesrat die andere Teile des kantonalen Richtplans genehmigt (siehe ASF INFO 2020-40).
+
+2018_085
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 10.06.2002 | Erlass | Grunderlass | 01.07.2002 | 2002_057 |
-| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 02.10.2018 | Erlass | Grunderlass | 15.10.2018 | 2018_085 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 10.06.2002 | 01.07.2002 | 2002_057 |
-| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Erlass | Grunderlass | 02.10.2018 | 15.10.2018 | 2018_085 |
