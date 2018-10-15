@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu)"
 short: "OENu"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20180101-fr-pdf-a.pdf"
+version: "2018-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20181016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20181016-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’énergie nucléaire
 732.11
 
 (OENu)
-du 10 décembre 2004 (Etat le 1er janvier 2018)
+du 10 décembre 2004 (Etat le 16 octobre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)1,
@@ -4222,14 +4222,14 @@ Classe
 
 Critères
 
-Accident grave
+Urgence grave
 (General Emergency)
 
 Un événement qui représente une menace immédiate sérieuse ou un
 pronostic de risque radiologique pour le voisinage et qui exige obligatoirement la préparation ou la réalisation de mesures de protection
 dans le voisinage des installations nucléaires.
 
-Accident de site
+Urgence de site
 Un événement qui pourrait conduire à un accident grave ou qui
 (Site Area Emergency) représente une sérieuse menace radiologique sur le site de
 l’installation. Un danger radiologique prochain (pronostiqué) pour le
@@ -4239,7 +4239,8 @@ l’installation nucléaire est possible.
 62
 
 Nouvelle teneur selon le ch. 4 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection,
-en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Mise à jour selon l’erratum du
+16 oct. 2018 (RO 2018 3441).
 
 51
 
@@ -4406,11 +4407,10 @@ que lors d’autres événements, il faut évaluer s’il existe un intérêt pu
 Délais de notification et de rapport
 Sécurité nucléaire
 A
+Urgence de site
+
 B
-Situation
 Alerte
-d’urgence sur le
-site
 
 M
 Evénement
@@ -4488,9 +4488,7 @@ Rapport
 mensuel3
 
 S
-Situation
-d’urgence
-générale
+Urgence grave
 
 1
 2

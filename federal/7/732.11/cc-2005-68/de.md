@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 short: "KEV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20180101-de-pdf-a.pdf"
+version: "2018-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20181016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20181016-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergieverordnung
 732.11
 
 (KEV)
-vom 10. Dezember 2004 (Stand am 1. Januar 2018)
+vom 10. Dezember 2004 (Stand am 16. Oktober 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 101 Absatz 1 des Kernenergiegesetzes vom
@@ -407,7 +407,7 @@ b.10
 
 6
 
-der Zustimmung zur Vereinbarung über die Rücknahme von radioaktiven Abfällen oder abgebrannten Brennelementen nach Artikel 9 Buchstabe d KEG.
+der Zustimmung zur Vereinbarung über die Rücknahme radioaktiver Abfälle.
 
 Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
@@ -2808,7 +2808,7 @@ Strahlenschutzreglement
 
 Das Strahlenschutzreglement regelt die Strahlenschutzaufgaben des
 Inhabers der Betriebsbewilligung, insbesondere die Messung der radioaktiven Abgaben an die Umgebung und den Strahlenschutz der in der
-kontrollierten Zone der Kernanlage beschäftigen Personen.
+kontrollierten Zone der Kernanlage beschäftigten Personen.
 
 Qualitätsmanagement-Handbuch
 
@@ -3840,7 +3840,8 @@ externer Notfallorganisationen erfordert, ist möglich.
 50
 
 Fassung gemäss Anhang 11 Ziff. 4 der Strahlenschutzverordnung vom 26. April 2017, in
-Kraft seit 1. Jan. 2018 (AS 2017 4261).
+Kraft seit 1. Jan. 2018 (AS 2017 4261). Die Berichtigung vom 16. Okt. 2018 betrifft nur
+den französischen Text (AS 2018 3441).
 
 732.11
 
