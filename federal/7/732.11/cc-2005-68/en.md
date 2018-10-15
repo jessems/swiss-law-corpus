@@ -4,8 +4,8 @@ sr: "732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20180101-en-pdf-a.pdf"
+version: "2018-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20181016/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20181016-en-pdf-a.pdf"
 format: "pdf"
 ---
 
