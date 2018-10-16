@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.20"
 title: "Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection de l'air"
 lang: "fr"
-version: "2018-09-19"
-source: "https://www.lexfind.ch/tolv/179045/fr"
+version: "2018-10-17"
+source: "https://www.lexfind.ch/tolv/179046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31760"
 format: "pdf"
 ---
@@ -86,7 +86,7 @@ d) intervention d'un secrétaire ou d'un technicien
 Art. 13 Emoluments pour le contrôle des installations stationnaires
 1 L'émolument pour le contrôle des installations stationnaires relevant de la compétence du service est calculé selon les tarifs horaires fixés à l'article 12.
 2 Un émolument pour l'utilisation d'équipements nécessaires à la mesure peut être perçu selon l'article 16.
-Art. 14 Emoluments de décisions d'assainissement
+Art. 14 Emoluments de décision (1)
 1 L'émolument relatif à toute décision ordonnée par le service s'élève à 250 francs.
 2 L'application des tarifs horaires fixés à l'article 12 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires ou comportant plusieurs installations sur
 un même site.
@@ -126,4 +126,9 @@ protection de l'air
 
 19.09.2018
 
-Modification : néant
+10.10.2018
+
+17.10.2018
+
+Modification :
+1. n.t. : 14 (note)
