@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2017-06-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/4420/show_as_json"
+version: "2018-10-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/4522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement des Strafgerichts
 
-Vom 16. Dezember 2016 (Stand 5. Juni 2017)
+Vom 16. Dezember 2016 (Stand 18. Oktober 2018)
 
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
 
@@ -142,7 +142,18 @@ beschliesst:
 
 ###### § 12
 
-<sup>1</sup> Die Spruchkörper werden nach den gesetzlichen Vorgaben und nach der Verfügbarkeit der Richterinnen und Richter durch die Kanzlei A zusammengestellt.
+<sup>1</sup> Die Spruchkörper werden mit Verfügung des Präsidiums der Abteilung A zusammengestellt. \*
+
+<sup>2</sup> Soweit die Spruchkörper für Verfahren des Präsidiums der Abteilung A zusammengestellt werden müssen, erfolgt der Erlass der Verfügung durch die Stellvertretung. \*
+
+<sup>3</sup> Die Verfügung wird den Parteien zugestellt. \*
+
+<sup>4</sup> Bei der Zusammenstellung der Spruchkörper werden neben den zwingenden gesetzlichen Bestimmungen namentlich folgende Kriterien und Umstände berücksichtigt: \*
+
+- a) Verfügbarkeit der Richterinnen und Richter;
+- b) Ausgewogenheit der Belastung der Richterinnen und Richter;
+- c) Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der Streitsache als angezeigt erscheinen lässt;
+- d) spezifische Fachkenntnisse in einem bestimmten Bereich.
 
 # C. Personal
 
@@ -179,11 +190,19 @@ KB 31.05.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.12.2016 | 05.06.2017 | Erlass | Erstfassung | KB 31.05.2017 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 1 | geändert | KB 13.10.2018 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 2 | eingefügt | KB 13.10.2018 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 3 | eingefügt | KB 13.10.2018 |
+| 30.06.2018 | 18.10.2018 | § 12 Abs. 4 | eingefügt | KB 13.10.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2016 | 05.06.2017 | Erstfassung | KB 31.05.2017 |
+| § 12 Abs. 1 | 30.06.2018 | 18.10.2018 | geändert | KB 13.10.2018 |
+| § 12 Abs. 2 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
+| § 12 Abs. 3 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
+| § 12 Abs. 4 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
 
 [^1]: SG 154.100.
