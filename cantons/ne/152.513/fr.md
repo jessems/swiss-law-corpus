@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/54914/fr"
+version: "2018-10-19"
+source: "https://www.lexfind.ch/tolv/54917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-er
-1 août 2018
+19 octobre 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -299,23 +298,38 @@ représentant-e d'un service d'enseignement et d'un-e juriste.
 Une suppléance est désignée pour chaque membre, afin notamment
 d'assurer que la personne concernée ne sera pas entendue par un collègue ou
 un membre de l'autorité dont elle dépend.
+Assistance
+juridique et
+psychologique
 
-CHAPITRE 4
-Charges d'enseignement et dispositions d'organisation
-Direction d'école
-
-Art. 1415) 1Les membres de la direction assurent l'organisation et le bon
-fonctionnement de l'école qu'ils dirigent et représentent, en vertu des pouvoirs
+Art. 13a15) 1Lorsqu’un ou une membre du personnel enseignant et de
+direction des établissements cantonaux d’enseignement public est victime
+d’une infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une
+plainte, en raison d’un acte grave et significatif survenu dans l’exercice de ses
+fonctions, il-elle peut se voir octroyer, sur requête et au vu des circonstances,
+la prise en charge d’une assistance psychologique et juridique.
 14)
 
 Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 15)
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+er
+Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 octobre 2018
 
 4
 
 152.513
+2
+
+Le Conseil d’État charge le service des ressources humaines d'édicter les
+directives y relatives et de statuer sur la prise en charge de l'assistance.
+
+CHAPITRE 4
+Charges d'enseignement et dispositions d'organisation
+Direction d'école
+
+Art. 1416) 1Les membres de la direction assurent l'organisation et le bon
+fonctionnement de l'école qu'ils dirigent et représentent, en vertu des pouvoirs
 qui leur sont conférés par la législation scolaire, le règlement d'école et le
 cahier des charges élaborés par l'autorité.
 2
@@ -358,7 +372,7 @@ scolarité
 obligatoire
 1. Principes
 
-Art. 14a16) 1La charge d'enseignement qui peut être confiée aux membres de
+Art. 14a17) 1La charge d'enseignement qui peut être confiée aux membres de
 la direction de la scolarité obligatoire est fixée de cas en cas dans le cahier des
 charges.
 2
@@ -375,24 +389,22 @@ d'un statut d'enseignant.
 
 Pour les collaborateurs à temps partiel qui ne sont pas au bénéfice d'un
 double statut au sens de l'alinéa 3 mais qui désirent enseigner dans le cadre
-de leur fonction de direction, le pourcentage d'enseignement est calculé au
-prorata de leur taux d'activité de direction.
-2. Dépassement
-
-Art. 14b17) 1En accord avec le membre de direction concerné, l'autorité peut
-dépasser le pourcentage d'enseignement cité à l'article 14a, alinéa 2 durant
-une année.
-
 16)
 17)
 
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet à la rentrée d'août 2013
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 
 5
 
 152.513
+de leur fonction de direction, le pourcentage d'enseignement est calculé au
+prorata de leur taux d'activité de direction.
+2. Dépassement
+
+Art. 14b18) 1En accord avec le membre de direction concerné, l'autorité peut
+dépasser le pourcentage d'enseignement cité à l'article 14a, alinéa 2 durant
+une année.
 2
 
 Au terme de celle-ci, une mesure compensatoire est établie afin d'atteindre un
@@ -458,6 +470,15 @@ hebdomadaires de deux unités au maximum. Dans ce cas, des mesures
 compensatoires établies entre la direction d'école et le maître intéressé sont
 appliquées. L'activité globale de la personne concernée au sein des écoles du
 canton est alors prise en considération.
+18)
+
+6
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+
+152.513
 3
 
 Les alinéas 1 et 2 ne sont pas applicables au personnel enseignant engagé
@@ -469,10 +490,6 @@ contractuels.
 
 Les cours temporaires de formation continue, organisés par une école et
 dispensés par un-e enseignant-e de l'école, sont intégrés aux obligations
-
-6
-
-152.513
 annuelles de cette personne pour autant qu'ils représentent l'équivalent de 39
 périodes annuelles au moins.
 Réduction de
@@ -491,7 +508,7 @@ Pendant la période visée, les membres du personnel enseignant conservent
 leur statut antérieur.
 Régularisation
 
-Art. 1918) 1A l'issue de la période convenue, les intéressés informent l'autorité
+Art. 1919) 1A l'issue de la période convenue, les intéressés informent l'autorité
 du choix qu'ils opèrent, soit:
 a) reprendre leur statut antérieur;
 b) garder un poste comptant un nombre d'heures d'enseignement inférieur.
@@ -513,21 +530,40 @@ devient vacant dans leur cercle scolaire ou, le cas échéant, en présentant le
 candidature dans un autre cercle.
 Duo
 
-Art. 2019) L'enseignement en duo au cours des sept premières années de la
+Art. 2020) L'enseignement en duo au cours des sept premières années de la
 scolarité obligatoire est régi par l'arrêté concernant l'enseignement à temps
 partiel au cours des sept premières années de la scolarité obligatoire, du 11
-décembre 198920).
+décembre 198921).
 
 Décharge pour
 raison d'âge
 
-Art. 2121) 1Le personnel enseignant bénéficie des décharges pour raison
+Art. 2122) 1Le personnel enseignant bénéficie des décharges pour raison
 d’âge suivantes :
 Taux d’activité
 Âge
 
 100 %
 
+75 – 99 %
+
+50 – 74 %
+
+19)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
+2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+20)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+21)
+RSN 410.420.12
+22)
+er
+Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 août 2017
+
+7
+
+152.513
 55 ans révolus
 
 1 période
@@ -538,10 +574,6 @@ Taux d’activité
 2 périodes
 3 périodes
 
-75 – 99 %
-
-50 – 74 %
-
 1 période
 2 périodes
 
@@ -551,22 +583,6 @@ Taux d’activité
 
 Les maîtres de pratique en formation professionnelle bénéficient des
 décharges pour raison d’âge suivantes :
-
-18)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
-2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-19)
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-20)
-RSN 410.420.12
-21)
-er
-Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 août 2017
-
-7
-
-152.513
 Taux d’activité
 100 %
 
@@ -599,7 +615,7 @@ Cette mesure est applicable dès la rentrée scolaire qui suit l’âge de réf�
 Décharge pour
 maîtrise de classe
 
-Art. 2222) 1Le personnel enseignant titulaire de classe de la scolarité
+Art. 2223) 1Le personnel enseignant titulaire de classe de la scolarité
 obligatoire, à l’exception des institutions pour enfants et adolescent-e-s, est
 déchargé d’une période hebdomadaire pour les activités socio-éducatives
 dans les années 1 et 2 et d’une période hebdomadaire dans les années 3 à 11
@@ -639,14 +655,27 @@ direction de la
 scolarité
 obligatoire
 
-Art. 24a23) Les membres de direction de la scolarité obligatoire sont tenus au
+Art. 24a24) Les membres de direction de la scolarité obligatoire sont tenus au
 perfectionnement professionnel propre à assurer l'efficacité de leur travail
 notamment par le biais de la Formation en Direction d'Institutions de Formation
 (FORDIF).
 
+23)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011, A du 20 février
+er
+2017 (FO 2017 N° 8) avec effet au 1 août 2017 et A du 26 juin 2017 (FO 2017 N° 26) avec
+effet au 14 août 2017
+24)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+
+8
+
+152.513
 Absences
 
-Art. 2524) 1En cas d'absence pour cause de maladie, d'accident, de service
+Art. 2525) 1En cas d'absence pour cause de maladie, d'accident, de service
 militaire et de protection civile ou pour tout autre cas de force majeure, la
 personne concernée doit impérativement informer l'autorité.
 2
@@ -659,26 +688,11 @@ En cas d'absence prolongée, un nouveau certificat médical sera produit
 chaque mois. L'avis du médecin cantonal, dans les écoles cantonales, ou d’un
 médecin-conseil, dans les autres écoles, peut en tout temps être requis par
 l’employeur.
-22)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011, A du 20 février
-er
-2017 (FO 2017 N° 8) avec effet au 1 août 2017 et A du 26 juin 2017 (FO 2017 N° 26) avec
-effet au 14 août 2017
-23)
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-24)
-Teneur selon A du 25 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-
-8
-
-152.513
 4
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
 conformément aux articles 11 et 12 de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197925).
+administratives (LPJA), du 27 juin 197926).
 5
 
 Les frais résultant de l'examen médical sont à la charge de l’employeur à
@@ -732,6 +746,16 @@ autres employeurs, ainsi que les taux d'activités déployés auprès de ceux-ci
 
 Si les éléments déterminants ayant entraîné l'octroi d'une allocation
 complémentaire se modifient en cours d'année, les ayants droit sont tenus
+
+25)
+26)
+
+Teneur selon A du 25 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
+RSN 152.130
+
+9
+
+152.513
 d'informer l'autorité compétente de tout élément de nature à modifier la
 décision d'octroi.
 4
@@ -748,13 +772,6 @@ versement de tout ou partie de l'allocation complémentaire, celle-ci est versé
 
 Lorsqu'un ayant droit exerce une activité partielle auprès de plusieurs
 employeurs visés par le présent règlement, l'allocation complémentaire est
-25)
-
-RSN 152.130
-
-9
-
-152.513
 versée par celui qui sert l'allocation familiale ou, à défaut, par celui auprès
 duquel s'exerce l'activité principale.
 
@@ -762,9 +779,10 @@ CHAPITRE 6
 Prime de fidélité
 Principe
 
-Art. 3126) 1La prime de fidélité versée au personnel enseignant après vingt et
-trente ans d'activité est égale au treizième du traitement annuel, sans les
-allocations complémentaires et les allocations familiales.
+Art. 3127) 1La prime de fidélité versée aux membres du personnel enseignant
+et de direction des établissements d’enseignement public après vingt et trente
+ans d'activité est égale au treizième du traitement annuel, sans les allocations
+complémentaires et les allocations familiales.
 2
 
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
@@ -772,29 +790,27 @@ de fidélité est fixée proportionnellement au taux d'activité moyen des dix
 dernières années.
 3
 
-Pour les membres du personnel enseignant et de direction des
-établissements cantonaux d’enseignement public, le montant de la prime de
-fidélité, calculée selon les modalités ci-dessus, s’élève à 80% en 2019, à 60%
-en 2020, à 40% en 2021.
+Le montant de la prime de fidélité, calculée selon les modalités ci-dessus,
+s’élève à 80% en 2019, à 60% en 2020, à 40% en 2021.
 4
 
-Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs
-pour les membres du personnel enseignant et de direction des établissements
-cantonaux d’enseignement public.
+Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs.
+
 Modalités
 d'application
 
-Art. 32 1Pour le calcul des années donnant droit à la prime de fidélité, il est
+Art. 3228) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
 tenu compte des années complètes d'activité ininterrompues passées au
 service de l'Etat, d'un établissement de l'Etat ou d'un établissement
 d'enseignement public, à partir de la date de l'engagement en une autre qualité
 que celle de stagiaire ou d'apprenti-e.
 2
 
-Si un membre du personnel enseignant a obtenu un congé pour se consacrer
-à une autre activité de caractère temporaire, la charge exercée au service de
-l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement
-public avant et après cet événement est considérée comme ininterrompue.
+Si un membre du personnel enseignant ou de direction a obtenu un congé
+pour se consacrer à une autre activité de caractère temporaire, la charge
+exercée au service de l'Etat, d'un établissement de l'Etat ou d'un établissement
+d'enseignement public avant et après cet événement est considérée comme
+ininterrompue.
 3
 
 Le versement de la prime de fidélité est suspendu si l'autorité de nomination
@@ -802,6 +818,18 @@ est saisie d'une procédure de renvoi pour justes motifs ou pour raison grave; �
 l'issue de la procédure, l'autorité qui a nommé fixe le principe, la date et les
 autres conditions du versement de la prime.
 
+27)
+
+er
+
+Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 août 2018 et A du 17
+octobre 2018 (FO 2018 N° 42) avec effet au 19 octobre 2018
+28)
+Teneur selon A du 17 octobre 2018 (FO 2018 N° 42) avec effet au 19 octobre 2018
+
+10
+
+152.513
 CHAPITRE 7
 Déplacements et indemnités
 Principe
@@ -818,16 +846,6 @@ enseignant
 Art. 34 1Le personnel enseignant d'un établissement scolaire dont dépendent
 plusieurs écoles ou collèges ne bénéficie pas d'indemnités de transport pour
 se rendre d'un lieu d'enseignement à l'autre.
-
-26)
-
-10
-
-er
-
-Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 août 2018
-
-152.513
 2
 
 Font exception les déplacements dans le cadre d'une demi-journée de travail
@@ -852,12 +870,12 @@ transport public.
 Utilisation d'un
 véhicule privé
 
-Art. 3627) L'utilisation d'un véhicule privé lors de déplacements professionnels
+Art. 3629) L'utilisation d'un véhicule privé lors de déplacements professionnels
 doit faire l'objet d'une autorisation délivrée par l'autorité.
 
 Assurance
 
-Art. 3728) 1Le Conseil d'Etat contracte une assurance couvrant les dommages
+Art. 3730) 1Le Conseil d'Etat contracte une assurance couvrant les dommages
 subis par des véhicules privés utilisés conformément à l'article 36 lors d'un
 accident survenu pendant le service.
 2
@@ -889,6 +907,17 @@ indemnités prévues par le présent chapitre.
 
 Le cas des cours obligatoires organisés sous l'égide des conventions
 intercantonales est réservé.
+
+29)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
+2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+30)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+11
+
+152.513
 2. Facultatifs
 Art. 40 1Les frais de subsistance, de logement et de transport engendrés par
 a) dont les frais ne les cours facultatifs de formation continue ayant lieu dans le canton ne sont
@@ -907,17 +936,6 @@ Art. 41 1La participation à des cours facultatifs de formation continue
 organisés hors du canton et reconnus par le département est considérée
 comme un déplacement professionnel et donne droit aux indemnités prévues,
 y compris les frais d'inscription.
-
-27)
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 et A du 14 mai
-2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-28)
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-
-11
-
-152.513
 2
 
 Le cas des cours facultatifs organisés sous l'égide de conventions
@@ -951,10 +969,12 @@ Art. 43 Le département arrête les dispositions particulières par voie de
 directives.
 
 CHAPITRE 8
+Indemnités versées au personnel enseignant des institutions pour
+enfants et adolescent-e-s
 Allocation
 mensuelle
 
-Art. 4429) 1Les tâches complémentaires liées à la conduite de la classe,
+Art. 4431) 1Les tâches complémentaires liées à la conduite de la classe,
 correspondant à une norme minimale de deux heures hebdomadaires et
 définies par le cahier des charges des membres du personnel des institutions
 pour enfants et adolescent-e-s, donnent droit à une allocation mensuelle de
@@ -967,8 +987,18 @@ prétendre.
 
 Les institutions pour enfants et adolescent-e-s présentent chaque année au
 département la liste des bénéficiaires de l’allocation définie à l’alinéa 1.
-Art. 4530)
+Exception
 
+Art. 45 Les bénéficiaires du paiement d'heures supplémentaires
+d'enseignement ne peuvent prétendre au versement de l'allocation mensuelle.
+
+31)
+
+12
+
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 14 août 2017
+
+152.513
 CHAPITRE 9
 Vacances et congés
 Personnel
@@ -988,18 +1018,8 @@ l'article premier, alinéa 2.
 Membres de
 direction
 
-Art. 4731) 1Les vacances annuelles des membres de la direction ont une
+Art. 4732) 1Les vacances annuelles des membres de la direction ont une
 durée de huit semaines.
-29)
-30)
-
-12
-
-Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 14 août 2017
-er
-Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 août 2017
-
-152.513
 2
 
 Pour les membres de direction de la scolarité obligatoire qui enseignent plus
@@ -1025,7 +1045,7 @@ enseignant.
 Congés de courte
 durée
 
-Art. 5032)
+Art. 5033)
 suivants:
 
 1
@@ -1049,10 +1069,23 @@ Autres congés
 Art. 51 L'autorité est compétente pour accorder des congés payés ou non
 payés. Elle en fixe les modalités.
 
+32)
+33)
+
+er
+
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
+er
+22) avec effet au 1 juin 2012
+
+13
+
+152.513
 Congé de
 maternité
 
-Art. 5233) 1Le congé de maternité, fixé d'entente avec l'autorité, dure quatre
+Art. 5234) 1Le congé de maternité, fixé d'entente avec l'autorité, dure quatre
 mois, soit 122 jours. Il inclut les vacances scolaires et les jours fériés qui lui
 sont liés et ne peut être échelonné.
 2
@@ -1071,21 +1104,6 @@ Sous réserve de celles qui sont dues à de graves complications médicales,
 reconnues de cas en cas par le/la médecin cantonal-e dans les écoles
 cantonales, ou par un médecin-conseil pour les autres employeurs, les
 absences pour cause de maladie survenant dans les 24 jours précédant
-31)
-
-er
-
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
-er
-22) avec effet au 1 juin 2012
-33)
-Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-32)
-
-13
-
-152.513
 l'accouchement sont imputées au congé de maternité lorsqu'elles sont dues à
 la grossesse.
 5
@@ -1094,7 +1112,7 @@ L'allaitement de l'enfant ne donne pas lieu à un congé supplémentaire.
 
 Congé parental
 
-Art. 52a34) 1Le congé parental est fixé d'entente avec l'autorité qui en définit
+Art. 52a35) 1Le congé parental est fixé d'entente avec l'autorité qui en définit
 les modalités en prenant en considération les propositions de la personne
 concernée et en veillant à ce que l'organisation du travail ne soit pas
 compromise.
@@ -1112,7 +1130,7 @@ d'hospitalisation
 prolongée du
 nouveau-né
 
-Art. 52b35) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+Art. 52b36) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
 loi fédérale sur les allocations pour perte de gain en cas de service et de
 maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
 1952, l'autorité compétente accorde à la mère dès la fin de son congé
@@ -1125,7 +1143,7 @@ partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines.
 Congé d'adoption
 
-Art. 5336) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 5337) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 vacances scolaires et les jours fériés qui y sont liés, débute dès la prise en
 charge effective de l'enfant.
 2
@@ -1135,9 +1153,24 @@ Il est ininterrompu et ne peut en principe être échelonné.
 Congés
 sabbatiques
 
-Art. 5437) 1L'autorité de nomination est compétente pour accorder des congés
+Art. 5438) 1L'autorité de nomination est compétente pour accorder des congés
 sabbatiques aux conditions prévues à l'article 75a de la sur le statut de la
 fonction publique, du 28 juin 1995 (ci-après: la loi).
+34)
+
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
+Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+36)
+Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+37)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+38)
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+35)
+
+14
+
+152.513
 2
 
 Dans les établissements d'enseignement public créés par une ou plusieurs
@@ -1157,19 +1190,6 @@ Communication
 Art. 55 L'autorité communique au service concerné du département les
 congés accordés et leur nature.
 
-34)
-
-Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-36)
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-37)
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-35)
-
-14
-
-152.513
 CHAPITRE 10
 Retraite anticipée et différée
 Retraite anticipée
@@ -1202,11 +1222,11 @@ La demande précise la durée prévisible du prolongement d'activité.
 
 CHAPITRE 11
 Suppression de poste, priorité à l'engagement, démission et
-renvoi38)
+renvoi39)
 Suppression de
 poste
 
-Art. 5839) 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
+Art. 5840) 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
 rapports de service de la personne qui en a la charge conformément à l'article
 44 de la loi.
 2
@@ -1225,8 +1245,17 @@ des délais légaux.
 
 La même règle est applicable lors d'une réduction de poste.
 
+39)
+40)
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+
+15
+
+152.513
 Priorité à
-Art. 58a40) 1Dans les établissements d'enseignement public créés par une ou
+Art. 58a41) 1Dans les établissements d'enseignement public créés par une ou
 l'engagement dans plusieurs communes ou par d'autres personnes morales et reconnus par l'Etat,
 la scolarité
 les membres du personnel enseignant ou de direction nommés et dont le poste
@@ -1243,18 +1272,6 @@ publique nommé.
 La priorité à l'engagement ne donne pas droit au maintien du taux d'activité
 correspondant à la nomination; la différence entre le taux d'activité proposé et
 le taux de nomination fait l'objet d'une augmentation du taux de nomination ou
-
-38)
-
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-40)
-Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-39)
-
-15
-
-152.513
 d'une réduction de poste au sens des articles 44 LSt et 58 du présent
 règlement.
 4
@@ -1282,7 +1299,7 @@ Démission dans la
 scolarité
 obligatoire
 
-Art. 59a41) 1En cas de démission, les membres du personnel enseignant ou
+Art. 59a42) 1En cas de démission, les membres du personnel enseignant ou
 de direction avertissent par écrit leur autorité d'engagement dans le délai
 prescrit par l'article 43 LSt.
 2
@@ -1293,7 +1310,7 @@ Renvoi dans la
 scolarité
 obligatoire
 
-Art. 59b42) 1Les procédures de renvoi pour justes motifs ou raison grave sont
+Art. 59b43) 1Les procédures de renvoi pour justes motifs ou raison grave sont
 du ressort de l'autorité d'engagement ou, par délégation, de la direction d'école
 conformément aux articles 46 et 80 LSt.
 2
@@ -1306,9 +1323,22 @@ Informatique scolaire
 Informatique
 1. Principes
 
-Art. 6043) 1Les utilisateurs de l'informatique scolaire respectent les
+Art. 6044) 1Les utilisateurs de l'informatique scolaire respectent les
 dispositions légales et réglementaires en vigueur, ainsi que les codes de
 déontologie ou chartes régissant l'usage de l'informatique dans le ou les
+41)
+
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+43)
+Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+44)
+Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
+42)
+
+16
+
+152.513
 établissements qui les emploient. Il respecte notamment les règles de
 protection et de sécurité des données, ainsi que le droit de la propriété
 intellectuelle.
@@ -1321,18 +1351,6 @@ b) le traitement non autorisé de données d'autres utilisateurs;
 c) l'atteinte à leur personnalité et à leur sensibilité, notamment par le biais de
 messages, textes ou images provocants, immoraux ou attentatoires à
 l'honneur;
-
-41)
-
-Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-43)
-Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
-42)
-
-16
-
-152.513
 d) le traitement de données illégales, par consultation, téléchargement,
 stockage ou diffusion;
 e) l'utilisation ou la copie non autorisée de logiciels;
@@ -1341,7 +1359,7 @@ protégées par la loi fédérale du 9 octobre 1992 sur le droit d'auteur et les
 droits voisins.
 2. Journal
 
-Art. 6144) 1Les traitements de données effectués sur les ordinateurs
+Art. 6145) 1Les traitements de données effectués sur les ordinateurs
 connectés au réseau pédagogique neuchâtelois peuvent être journalisés, afin
 de permettre à l'office de l'informatique scolaire et de l'organisation (ci-après:
 l'office) de vérifier a posteriori que les données ont été traitées conformément à
@@ -1356,7 +1374,7 @@ réitérées ou qu'elles sont graves, l'office en avise directement l'autorité
 hiérarchique dont l'utilisateur dépend.
 3. Sanctions
 
-Art. 6245) Tout contrevenant aux règles qui précèdent s'expose à l'exclusion
+Art. 6246) Tout contrevenant aux règles qui précèdent s'expose à l'exclusion
 du réseau. Sont réservées les autres sanctions, administratives, pénales, ainsi
 que les mesures relevant de la compétence de l'employeur.
 
@@ -1366,7 +1384,7 @@ Liste des
 enseignants
 1. Principe
 
-Art. 6346) 1Le département tient une liste des enseignants destitués du droit
+Art. 6347) 1Le département tient une liste des enseignants destitués du droit
 d'enseigner dans les écoles publiques du canton par décision ayant force
 exécutoire.
 2
@@ -1378,6 +1396,18 @@ b) la désignation du diplôme et de l’institution qui l'a délivré;
 c) la date de l'octroi du diplôme ou de l'autorisation d'exercer;
 e) la date de la décision de destitution du droit d'enseigner;
 f) l'autorité ayant prononcé la destitution et sa durée.
+
+45)
+
+Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
+Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
+47)
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+46)
+
+17
+
+152.513
 2. Droits de la
 personne
 concernée
@@ -1395,19 +1425,9 @@ données inexactes.
 Art. 65 Le département radie d'office les données de la liste:
 a) si le droit d'enseigner a été restitué par l'autorité compétente;
 b) à l'échéance de la période pour laquelle le droit d'enseigner a été retiré;
-44)
-
-Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
-Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
-46)
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-45)
-
-17
-
-152.513
 c) lorsque la personne concernée est à la retraite;
 d) en cas de décès de cette dernière.
+
 4. Communication
 de données
 
@@ -1424,10 +1444,18 @@ tâche.
 
 CHAPITRE 14
 Dispositions finales
-Modification du
-droit antérieur
+Art. 6748)
+Art. 6, note marginale, al. 1, première phrase, et 2
+1
 
-Art. 6747)
+b) en cas de
+maternité
+
+En cas de maternité, les indemnités servies par la caisse sont versées
+pendant quatre mois, soit 122 jours au maximum. (suite inchangée)
+2
+
+Le droit aux indemnités prend effet le jour de l'accouchement.
 
 Dispositions
 transitoires
@@ -1435,7 +1463,7 @@ concernant l’art.
 21 (décharge
 d’âge)
 
-Art. 67a48) 1La nouvelle grille concernant les décharges d’âge entre en
+Art. 67a49) 1La nouvelle grille concernant les décharges d’âge entre en
 vigueur dès la rentrée de l’année scolaire 2017-2018.
 2
 
@@ -1447,6 +1475,17 @@ bénéficie de trois périodes décharge dès la rentrée de l’année scolaire
 Le personnel enseignant à temps complet, engagé avant le 31 décembre
 2016, qui a 61 ans révolus avant la rentrée de l’année scolaire 2018-2019,
 bénéficie de trois périodes décharge dès la rentrée de l’année scolaire 20182019.
+
+48)
+49)
+
+18
+
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
+er
+Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 août 2017
+
+152.513
 4
 
 Les alinéas 2 et 3 s’appliquent par analogie aux maîtres de pratique en
@@ -1455,38 +1494,21 @@ porté à quatre.
 Abrogation
 
 Art. 68 Sont abrogés:
-a) le règlement des enseignants, du 3 juillet 199649);
+a) le règlement des enseignants, du 3 juillet 199650);
 b) l'arrêté concernant le statut du personnel enseignant nommé exerçant une
-activité partielle dans les écoles publiques, du 19 décembre 198350);
+activité partielle dans les écoles publiques, du 19 décembre 198351);
 c) l'arrêté concernant les obligations des membres de la direction des écoles
-primaires et secondaires du degré inférieur, du 7 décembre 198751);
+primaires et secondaires du degré inférieur, du 7 décembre 198752);
 d) l'arrêté concernant l'enseignement à temps partiel dans les écoles
-enfantines publiques, du 11 décembre 198952);
+enfantines publiques, du 11 décembre 198953);
 e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
 d'auteur servies aux membres du personnel enseignant des écoles
-cantonales et communales, du 17 février 199353);
-47)
-
-Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-er
-Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 août 2017
-49)
-FO 1996 N° 50
-50)
-RLN X 74
-51)
-RLN XIII 141
-52)
-RLN XIV 389
-48)
-
-18
-
-152.513
+cantonales et communales, du 17 février 199354);
 f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
-d'application de la loi sur le statut de la fonction publique, du 9 mars 200554);
+d'application de la loi sur le statut de la fonction publique, du 9 mars 200555);
 g) les articles 9 à 12 et 20-21 du règlement concernant les indemnités versées
-aux titulaires de fonctions publiques, du 20 décembre 200255).
+aux titulaires de fonctions publiques, du 20 décembre 200256).
+
 Entrée en vigueur
 et publication
 
@@ -1501,13 +1523,21 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-53)
+50)
 
-FO 1993 N° 30
-RSN 152.511
-55)
-RSN 152.511.2
+FO 1996 N° 50
+RLN X 74
+52)
+RLN XIII 141
+53)
+RLN XIV 389
 54)
+FO 1993 N° 30
+55)
+RSN 152.511
+56)
+RSN 152.511.2
+51)
 
 19
 
@@ -1557,6 +1587,7 @@ CHAPITRE 3
 11
 12
 13
+13a
 
 Charges d'enseignement et dispositions
 d'organisation
@@ -1575,7 +1606,6 @@ Décharge pour raison d'âge ..............................
 Décharge pour maîtrise de classe ....................
 Allégements spéciaux .......................................
 Formation continue ...........................................
-Perfectionnement professionnel des membres de
 
 20
 
@@ -1588,6 +1618,7 @@ autorités scolaires
 Mobilité professionnelle ....................................
 Qualité de vie au travail ....................................
 Groupe de confiance ........................................
+Assistance juridique et psychologique ..............
 
 CHAPITRE 4
 
@@ -1608,9 +1639,9 @@ CHAPITRE 4
 22
 23
 24
-24a
 
 152.513
+Perfectionnement professionnel des membres de
 direction de la scolarité obligatoire ....................
 Absences ..........................................................
 Exercice d'une charge publique ........................
@@ -1618,13 +1649,8 @@ Aménagement du travail en cas de grossesse ..
 
 CHAPITRE 5
 
-Allocation complémentaire
-Principe ............................................................
-Formalités .........................................................
-Modalités du versement ....................................
-
-CHAPITRE 6
-
+33
+34
 35
 36
 37
@@ -1635,33 +1661,10 @@ CHAPITRE 6
 42
 43
 
-44
-45
-
-Vacances et congés
-Personnel enseignant .......................................
-Membres de direction .......................................
-Journée syndicale .............................................
-Activités hors-cadre ..........................................
-Congés de courte durée ...................................
-Autres congés ..................................................
-Congé de maternité ..........................................
-Congé parental ..................................................
-Congé en cas d'hospitalisation prolongée du
-nouveau-né .......................................................
-Congé d'adoption ..............................................
-Congés sabbatiques .........................................
-Communication .................................................
-
-CHAPITRE 10
-
-33
-34
-
 Indemnités versées au personnel
 enseignant des institutions pour enfants
 et adolescent-e-s
-Allocation mensuelle ..........................................
+Allocation mensuelle .........................................
 Abrogé ..............................................................
 
 CHAPITRE 9
@@ -1703,6 +1706,33 @@ CHAPITRE 7
 26
 27
 
+Allocation complémentaire
+Principe ............................................................
+Formalités .........................................................
+Modalités du versement ....................................
+
+CHAPITRE 6
+
+24a
+
+44
+45
+
+Vacances et congés
+Personnel enseignant .......................................
+Membres de direction .......................................
+Journée syndicale .............................................
+Activités hors-cadre ..........................................
+Congés de courte durée ...................................
+Autres congés ..................................................
+Congé de maternité ..........................................
+Congé parental ..................................................
+Congé en cas d'hospitalisation prolongée du
+nouveau-né .......................................................
+Congé d'adoption ..............................................
+Congés sabbatiques .........................................
+Communication .................................................
+
 46
 47
 48
@@ -1716,13 +1746,13 @@ CHAPITRE 7
 54
 55
 
-Retraite anticipée et différée
-Retraite anticipée partielle ................................
-
-56
 21
 
 152.513
+CHAPITRE 10
+
+Retraite anticipée et différée
+Retraite anticipée partielle ................................
 Mise à la retraite différée des femmes ..............
 
 CHAPITRE 11
@@ -1753,9 +1783,9 @@ Renvoi dans la scolarité obligatoire ..................
 66
 
 Dispositions finales
-Modification du droit antérieur ...........................
+Abrogé ..............................................................
 Dispositions transitoires concernant l’art. 21
-(Décharge d’âge) ..............................................
+(décharge d’âge) ..............................................
 Abrogation ........................................................
 Entrée en vigueur et publication .......................
 
@@ -1784,6 +1814,7 @@ Informatique
 
 CHAPITRE 13
 
+56
 57
 
 67
