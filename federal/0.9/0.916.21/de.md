@@ -4,31 +4,30 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2016-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20161104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20161104-de-pdf-a.pdf"
+version: "2018-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20181023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20181023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.916.21
 
 Rotterdamer Übereinkommen
 über das Verfahren der vorherigen Zustimmung
 nach Inkenntnissetzung für bestimmte gefährliche Chemikalien
-sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel
+sowie Pestizide1 im internationalen Handel
 Abgeschlossen in Rotterdam am 10. September 1998
 Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 4. November 2016)
+(Stand am 23. Oktober 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
-sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel
-auf die menschliche Gesundheit und die Umwelt,
+sowie Pestizide im internationalen Handel auf die menschliche Gesundheit und die
+Umwelt,
 unter Hinweis auf die entsprechenden Bestimmungen der Erklärung von Rio über
 Umwelt und Entwicklung und des Kapitels 19 der Agenda 21 über den umweltverträglichen Umgang mit toxischen Chemikalien einschliesslich Massnahmen zur
 Verhinderung des illegalen internationalen Handels mit toxischen und gefährlichen
@@ -40,16 +39,18 @@ Zustimmung nach Inkenntnissetzung» (Prior Informed Consent – PIC), das in den
 geänderten Londoner Leitlinien für den Informationsaustausch über Chemikalien im
 internationalen Handel des UNEP (Guidelines for the Exchange of Information on
 Chemicals in International Trade; im Folgenden als «geänderte Londoner Leitlinien»
-bezeichnet) und dem Internationalen Verhaltenskodex der FAO für das Inverkehrbringen und die Anwendung von Pflanzenschutz- und Schädlingsbekämpfungsmitteln (im Folgenden als «Internationaler Verhaltenskodex» bezeichnet) verankert
-ist,
+bezeichnet) und dem Internationalen Verhaltenskodex der FAO für das Inverkehrbringen und die Anwendung von Pestiziden (im Folgenden als «Internationaler
+Verhaltenskodex» bezeichnet) verankert ist,
 unter Berücksichtigung der Gegebenheiten und besonderen Bedürfnisse der Entwicklungsländer und der Länder mit im Übergang befindlichen Wirtschaftssystemen, insbesondere der Notwendigkeit, die staatlichen Fähigkeiten und Kapazitäten
 im Bereich des Chemikalien-Managements, auch durch Technologietransfer, Bereitstellung finanzieller und technischer Hilfe und die Förderung der Zusammenarbeit
 zwischen den Vertragsparteien zu stärken,
 
 AS 2004 3465; BBl 2000 6069
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Anpassung an den im deutschsprachigen Raum üblichen Begriff, wie er in der deutschen
+Fassung des von der Europäischen Gemeinschaft genehmigten Rotterdamer Übereink.
+verwendet wird (Beschluss 2003/106/EG vom 19. Dez. 2002; ABl. L 63/27 vom 6. März
+2003). Diese Anpassung gilt für den ganzen Übereinkommenstext. Siehe AS 2006 3445.
 2
 AS 2004 3463
 
@@ -74,7 +75,8 @@ eine Hierarchie zwischen diesem Übereinkommen und anderen völkerrechtlichen
 Übereinkünften zu schaffen,
 entschlossen, die menschliche Gesundheit, einschliesslich der Gesundheit von
 Verbrauchern und Arbeitnehmern, und die Umwelt vor den potenziell schädlichen
-Wirkungen bestimmter gefährlicher Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel zu schützen –
+Wirkungen bestimmter gefährlicher Chemikalien sowie Pestizide im internationalen
+Handel zu schützen –
 sind wie folgt übereingekommen:
 
 Art. 1
@@ -89,8 +91,8 @@ durch Weitergabe dieser Entscheidungen an die Vertragsparteien zu ihrer umweltve
 2
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 Art. 2
 
@@ -104,7 +106,7 @@ a.
 bedeutet «Chemikalien» hergestellte oder aus der Natur gewonnene, allein
 oder in einem Gemisch oder in einer Zubereitung vorliegende Stoffe mit
 Ausnahme von lebenden Organismen. Dazu gehören folgende Kategorien:
-Pflanzenschutz- und Schädlingsbekämpfungsmittel (einschliesslich sehr gefährlicher Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierungen) und Industriechemikalien;
+Pestizide (einschliesslich sehr gefährlicher Pestizid-Formulierungen) und Industriechemikalien;
 
 b.
 
@@ -126,8 +128,9 @@ sein muss, dass diese Massnahmen aus Gesundheits- oder Umweltschutzgründen ergr
 
 d.
 
-bedeutet «sehr gefährliche Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierungen» für die Verwendung im Pflanzenschutz formulierte
-Chemikalien, die unter Anwendungsbedingungen nach ein- oder mehrmaliger Exposition innerhalb kurzer Zeit ernsthafte Auswirkungen auf Gesundheit oder Umwelt haben;
+bedeutet «sehr gefährliche Pestizid-Formulierungen» für die Verwendung im
+Pflanzenschutz formulierte Chemikalien, die unter Anwendungsbedingungen nach ein- oder mehrmaliger Exposition innerhalb kurzer Zeit ernsthafte
+Auswirkungen auf Gesundheit oder Umwelt haben;
 
 e.
 
@@ -140,16 +143,16 @@ f.
 
 bedeutet «Ausfuhr» und «Einfuhr» im jeweiligen Zusammenhang die Beförderung von Chemikalien von einer Vertragspartei zur anderen; reiner Transitverkehr ist jedoch ausgeschlossen;
 
+g.
+
+bedeutet «Vertragspartei» ein Staat oder eine Organisation der regionalen
+Wirtschaftsintegration, der/die zugestimmt hat, durch dieses Übereinkommen gebunden zu sein, und in dem/der das Übereinkommen in Kraft ist;
+
 3
 
 0.916.21
 
 Landwirtschaftliche Produktion
-
-g.
-
-bedeutet «Vertragspartei» ein Staat oder eine Organisation der regionalen
-Wirtschaftsintegration, der/die zugestimmt hat, durch dieses Übereinkommen gebunden zu sein, und in dem/der das Übereinkommen in Kraft ist;
 
 h.
 
@@ -172,7 +175,7 @@ verbotene oder strengen Beschränkungen unterliegende Chemikalien und
 
 b.
 
-sehr gefährliche Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierungen.
+sehr gefährliche Pestizid-Formulierungen.
 
 2 Dieses Übereinkommen findet keine Anwendung auf:
 
@@ -221,23 +224,22 @@ Bezeichnete nationale Behörden
 
 sind, in ihrem Namen zu handeln und die nach diesem Übereinkommen erforderlichen Verwaltungsaufgaben wahrzunehmen.
 2 Jede Vertragspartei bemüht sich zu gewährleisten, dass dieser Behörde oder diesen
-
 Behörden ausreichende Mittel zur wirksamen Erfüllung ihrer Aufgaben zur Verfügung stehen.
-4
-
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
-
 3 Jede Vertragspartei teilt dem Sekretariat spätestens bis zum Tag des Inkrafttretens
 
 des Übereinkommens für diese Vertragspartei Namen und Anschrift dieser Behörde(n) mit. Ausserdem teilt sie dem Sekretariat unverzüglich jede Änderung des
 Namens oder der Anschrift dieser Behörde(n) mit.
-4 Das Sekretariat informiert die Vertragsparteien umgehend über die nach Absatz 3
+4
 
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
+
+4 Das Sekretariat informiert die Vertragsparteien umgehend über die nach Absatz 3
 bei ihr eingegangenen Mitteilungen.
+
 Art. 5
 
 Verfahren für verbotene oder strengen Beschränkungen
@@ -266,6 +268,7 @@ das Sekretariat allen Vertragsparteien unverzüglich eine Zusammenfassung der ih
 zugeleiteten Informationen. Enthält die Notifikation nicht die erforderlichen Informationen, lässt das Sekretariat der notifizierenden Vertragspartei eine entsprechende
 Mitteilung zukommen.
 4 Das Sekretariat übermittelt den Vertragsparteien alle sechs Monate eine kurze
+
 Zusammenfassung der ihr auf Grund der Absätze 1 und 2 zugeleiteten Informationen, einschliesslich Informationen über diejenigen Notifikationen, die nicht alle
 nach Anlage I erforderlichen Informationen enthalten.
 5 Sobald das Sekretariat aus zwei PIC-Regionen mindestens je eine Notifikation zu
@@ -274,30 +277,26 @@ einer bestimmten Chemikalie erhalten hat, die nachweislich die Anforderungen der
 Anlage I erfüllt, leitet sie diese Notifikationen an den Chemikalienprüfungsausschuss weiter. Die Zusammensetzung der PIC-Regionen wird in einem auf der
 ersten Tagung der Konferenz der Vertragsparteien durch Konsens zu fassenden
 Beschluss festgelegt.
-6 Der Chemikalienprüfungsausschuss überprüft die in diesen Notifikationen enthal-
-
-tenen Informationen und übermittelt der Konferenz der Vertragsparteien in Übereinstimmung mit den in Anlage II niedergelegten Kriterien Empfehlungen im Hinblick
+6 Der Chemikalienprüfungsausschuss überprüft die in diesen Notifikationen enthaltenen Informationen und übermittelt der Konferenz der Vertragsparteien in Übereinstimmung mit den in Anlage II niedergelegten Kriterien Empfehlungen im Hinblick
 darauf, ob die betreffende Chemikalie dem Verfahren der vorherigen Zustimmung
+nach Inkenntnissetzung unterliegen und dementsprechend in Anlage III aufgenommen werden soll.
 
 5
 
 0.916.21
+Art. 6
 
 Landwirtschaftliche Produktion
 
-nach Inkenntnissetzung unterliegen und dementsprechend in Anlage III aufgenommen werden soll.
-Art. 6
-
-Verfahren für sehr gefährliche Pflanzenschutz- und
-Schädlingsbekämpfungsmittel-Formulierungen
+Verfahren für sehr gefährliche Pestizid-Formulierungen
 
 1 Vertragsparteien, die Entwicklungsländer sind oder deren Wirtschaftssystem sich
 
-im Übergang befindet und in deren Hoheitsgebiet eine sehr gefährliche Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierung unter Anwendungsbedingungen Probleme verursacht, können dem Sekretariat die Aufnahme dieser
-Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierung in Anlage III
-vorschlagen. Für die Erarbeitung eines Vorschlags kann die Vertragspartei fachliche
-Hilfe aus jeder einschlägigen Quelle in Anspruch nehmen. Der Vorschlag muss auch
-die nach Anlage IV Teil 1 erforderlichen Informationen enthalten.
+im Übergang befindet und in deren Hoheitsgebiet eine sehr gefährliche PestizidFormulierung unter Anwendungsbedingungen Probleme verursacht, können dem
+Sekretariat die Aufnahme dieser Pestizid-Formulierung in Anlage III vorschlagen.
+Für die Erarbeitung eines Vorschlags kann die Vertragspartei fachliche Hilfe aus
+jeder einschlägigen Quelle in Anspruch nehmen. Der Vorschlag muss auch die nach
+Anlage IV Teil 1 erforderlichen Informationen enthalten.
 2 Das Sekretariat prüft so bald wie möglich, in jedem Fall spätestens sechs Monate
 
 nach Erhalt eines Vorschlags nach Absatz 1, ob der Vorschlag die nach Anlage IV
@@ -305,20 +304,19 @@ Teil 1 erforderlichen Informationen enthält. Ist dies der Fall, übermittelt da
 Informationen. Enthält der Vorschlag nicht die erforderlichen Informationen, lässt
 das Sekretariat der vorschlagenden Vertragspartei eine entsprechende Mitteilung
 zukommen.
-3 Das Sekretariat sammelt die in Anlage IV Teil 2 vorgesehenen zusätzlichen Infor-
-
-mationen zu den nach Absatz 2 übermittelten Vorschlägen.
+3 Das Sekretariat sammelt die in Anlage IV Teil 2 vorgesehenen zusätzlichen Informationen zu den nach Absatz 2 übermittelten Vorschlägen.
 4 Sind die Anforderungen der Absätze 2 und 3 im Hinblick auf eine bestimmte
 
-sehr gefährliche Pflanzenschutz- bzw. Schädlingsbekämpfungsmittel-Formulierung
-erfüllt worden, leitet das Sekretariat den Vorschlag und die dazugehörigen Informationen an den Chemikalienprüfungsausschuss weiter.
+sehr gefährliche Pestizid-Formulierung erfüllt worden, leitet das Sekretariat den
+Vorschlag und die dazugehörigen Informationen an den Chemikalienprüfungsausschuss weiter.
 5 Der Chemikalienprüfungsausschuss überprüft die in dem Vorschlag enthaltenen
 
 Informationen und die gesammelten zusätzlichen Informationen und übermittelt der
 Konferenz der Vertragsparteien in Übereinstimmung mit den in Anlage IV Teil 3
 niedergelegten Kriterien Empfehlungen im Hinblick darauf, ob die betreffende sehr
-gefährliche Pflanzenschutz- bzw. Schädlingsbekämpfungsmittel-Formulierung dem
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung unterliegt und dementsprechend in Anlage III aufgenommen werden soll.
+gefährliche Pestizid-Formulierung dem Verfahren der vorherigen Zustimmung nach
+Inkenntnissetzung unterliegt und dementsprechend in Anlage III aufgenommen
+werden soll.
 Art. 7
 
 Aufnahme von Chemikalien in Anlage III
@@ -330,23 +328,23 @@ ein Dokument zur Unterstützung des Entscheidungsprozesses aus. Das Dokument
 zur Unterstützung des Entscheidungsprozesses soll sich mindestens auf die in Anlage I beziehungsweise Anlage IV enthaltenen Informationen stützen und auch Informationen über Verwendungen der Chemikalie in einer anderen Kategorie als derjenigen, auf die sich die unmittelbar geltenden Rechtsvorschriften beziehen, umfassen.
 2 Die in Absatz 1 bezeichnete Empfehlung wird zusammen mit dem Entwurf des
 
-Dokuments zur Unterstützung des Entscheidungsprozesses der Konferenz der Ver6
-
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
-
-tragsparteien zugeleitet. Die Konferenz der Vertragsparteien entscheidet darüber, ob
+Dokuments zur Unterstützung des Entscheidungsprozesses der Konferenz der Vertragsparteien zugeleitet. Die Konferenz der Vertragsparteien entscheidet darüber, ob
 die Chemikalie dem Verfahren der vorherigen Zustimmung nach Inkenntnissetzung
 unterliegen soll, nimmt dementsprechend die Chemikalie in Anlage III auf und
 genehmigt den Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses.
-3 Ist eine Entscheidung über die Aufnahme einer Chemikalie in Anlage III getroffen
+6
 
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
+
+3 Ist eine Entscheidung über die Aufnahme einer Chemikalie in Anlage III getroffen
 und das dazugehörige Dokument zur Unterstützung des Entscheidungsprozesses von
 der Konferenz der Vertragsparteien genehmigt worden, gibt das Sekretariat diese
 Informationen unverzüglich an alle Vertragsparteien weiter.
+
 Art. 8
 
 Chemikalien im freiwilligen Verfahren der vorherigen Zustimmung
@@ -367,7 +365,6 @@ waren, und geht aus diesen Informationen hervor, dass der Verbleib dieser Chemik
 Anlage IV nicht mehr gerechtfertigt ist, so leitet das Sekretariat die Informationen an
 den Chemikalienprüfungsausschuss weiter.
 2 Der Chemikalienprüfungsausschuss überprüft die ihm nach Absatz 1 zugeleiteten
-
 Informationen. Für jede Chemikalie, in deren Fall er in Übereinstimmung mit den
 einschlägigen Kriterien in Anlage II beziehungsweise Anlage IV entschieden hat, sie
 für die Streichung aus Anlage III zu empfehlen, arbeitet er einen geänderten Entwurf
@@ -376,15 +373,11 @@ eines Dokuments zur Unterstützung des Entscheidungsprozesses aus.
 
 men mit dem geänderten Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses zugeleitet. Die Konferenz der Vertragsparteien entscheidet darüber,
 ob die Chemikalie aus Anlage III gestrichen und der geänderte Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses genehmigt werden soll.
-4 Ist eine Entscheidung über die Streichung einer Chemikalie aus Anlage III getroffen und das dazugehörige geänderte Dokument zur Unterstützung des Entscheidungsprozesses von der Konferenz der Vertragsparteien genehmigt worden, gibt das
+4 Ist eine Entscheidung über die Streichung einer Chemikalie aus Anlage III getrof-
+
+fen und das dazugehörige geänderte Dokument zur Unterstützung des Entscheidungsprozesses von der Konferenz der Vertragsparteien genehmigt worden, gibt das
 Sekretariat diese Informationen unverzüglich an alle Vertragsparteien weiter.
-
-7
-
-0.916.21
 Art. 10
-
-Landwirtschaftliche Produktion
 
 Verpflichtungen im Hinblick auf Einfuhren von in Anlage III
 aufgenommenen Chemikalien
@@ -393,6 +386,13 @@ aufgenommenen Chemikalien
 
 eine frühzeitige Entscheidung über die Einfuhr von in Anlage III aufgenommenen
 Chemikalien zu gewährleisten.
+
+7
+
+0.916.21
+
+Landwirtschaftliche Produktion
+
 2 Jede Vertragspartei übermittelt dem Sekretariat so bald wie möglich, jedoch spä-
 
 testens neun Monate nach Absendung des in Artikel 7 Absatz 3 bezeichneten Dokuments zur Unterstützung des Entscheidungsprozesses, eine Antwort im Hinblick
@@ -432,26 +432,23 @@ mikalie in Anlage III angegebene(n) Kategorie( n).
 
 Verwaltungsvorschriften beiliegen, auf die sie sich stützt.
 7 Jede Vertragspartei übermittelt dem Sekretariat spätestens bis zum Datum des
-
 Inkrafttretens dieses Übereinkommens für diese Vertragspartei Antworten zu jeder
 in Anlage III aufgenommenen Chemikalie. Vertragsparteien, die diese Antworten
 auf Grund der geänderten Londoner Leitlinien oder des Internationalen Verhaltenskodex erteilt haben, müssen sie nicht erneut vorlegen.
-
-8
-
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
-
 8 Jede Vertragspartei stellt ihre Antworten nach diesem Artikel in Übereinstimmung
 
 mit ihren Rechts- bzw. Verwaltungsvorschriften den Betroffenen innerhalb ihres
 Hoheitsbereichs zur Verfügung.
-9 Eine Vertragspartei, die auf Grund der Absätze 2 und 4 oder des Artikels 11 Ab-
+9 Eine Vertragspartei, die auf Grund der Absätze 2 und 4 oder des Artikels 11 Absatz 2 entscheidet, der Einfuhr einer Chemikalie nicht oder nur unter bestimmten
 
-satz 2 entscheidet, der Einfuhr einer Chemikalie nicht oder nur unter bestimmten
+8
+
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
+
 Bedingungen zuzustimmen, muss – sofern sie dies nicht bereits getan hat – gleichzeitig Folgendes verbieten oder es denselben Bedingungen unterwerfen:
 a.
 
@@ -462,10 +459,10 @@ b.
 die Herstellung der Chemikalie im eigenen Land für den Inlandsverbrauch.
 
 10 Alle sechs Monate informiert das Sekretariat sämtliche Vertragsparteien über die
+
 ihr zugegangenen Antworten. Diese Information schliesst, soweit vorhanden, auch
 eine Beschreibung der Rechts- bzw. Verwaltungsvorschriften ein, auf die sich die
 Entscheidungen stützen. Das Sekretariat informiert darüber hinaus die Vertragsparteien über alle Fälle, in denen keine Antwort übermittelt worden ist.
-
 Art. 11
 
 Verpflichtungen im Hinblick auf Ausfuhren von in Anlage III
@@ -503,11 +500,6 @@ a.
 
 es handelt sich um eine Chemikalie, die zum Zeitpunkt der Einfuhr bei der
 einführenden Vertragspartei als Chemikalie registriert ist;
-9
-
-0.916.21
-
-Landwirtschaftliche Produktion
 
 b.
 
@@ -515,7 +507,12 @@ es handelt sich um eine Chemikalie, die nachweislich von der einführenden
 Vertragspartei bereits verwendet oder eingeführt worden ist und für die keine Rechtsvorschriften über ein Verbot ihrer Verwendung erlassen worden
 sind;
 
+9
+
+0.916.21
 c.
+
+Landwirtschaftliche Produktion
 
 der Ausführer hat sich über eine bezeichnete nationale Behörde bei der einführenden Vertragspartei um die ausdrückliche Zustimmung zu der Einfuhr
 bemüht und sie auch erhalten. Die einführende Vertragspartei beantwortet
@@ -538,7 +535,6 @@ notifiziert sie der einführenden Vertragspartei die Ausfuhr. Die Ausfuhrnotifik
 muss die in Anlage V aufgeführten Informationen enthalten.
 
 2 Die Notifikation der Ausfuhr der betreffenden Chemikalie erfolgt vor der ersten
-
 Ausfuhr nach Erlass der entsprechenden unmittelbar geltenden Rechtsvorschriften.
 Danach erfolgt sie vor der ersten Ausfuhr eines jeden Kalenderjahres. Die bezeichnete nationale Behörde der einführenden Vertragspartei kann darauf verzichten, dass
 vor der Ausfuhr eine Notifikation zu erfolgen hat.
@@ -557,8 +553,6 @@ erhält.
 
 5 Die in Absatz 1 niedergelegten Verpflichtungen einer Vertragspartei entfallen,
 
-10
-
 a.
 
 sobald die Chemikalie in Anlage III aufgenommen worden ist;
@@ -572,19 +566,21 @@ c.
 
 sobald das Sekretariat die Antwort nach Artikel 10 Absatz 10 an die Vertragsparteien weitergegeben hat.
 
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
 Art. 13
-
-0.916.21
 
 Begleitinformationen für ausgeführte Chemikalien
 
 1 Die Konferenz der Vertragsparteien regt die Weltzollorganisation an, den in Anla-
 
-ge III aufgenommenen einzelnen Chemikalien beziehungsweise Chemikaliengruppen im Rahmen des Harmonisierten Systems bestimmte Zoll-Codes zuzuordnen.
+ge III aufgenommenen einzelnen Chemikalien beziehungsweise Chemikaliengrup10
+
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
+
+pen im Rahmen des Harmonisierten Systems bestimmte Zoll-Codes zuzuordnen.
 Jede Vertragspartei verlangt, dass ein einer solchen Chemikalie zugeordneter Code
 bei der Ausfuhr in den Versandpapieren der Chemikalie vermerkt ist.
 2 Unbeschadet etwaiger Vorschriften der einführenden Vertragspartei schreibt jede
@@ -636,15 +632,16 @@ unmittelbar oder über das Sekretariat – über interne Rechtsvorschriften, die
 eine oder gegebenenfalls mehrere Verwendungen der Chemikalie erheblich
 einschränken.
 
+2 Vertragsparteien, die im Rahmen dieses Übereinkommens Informationen austau-
+
+schen, schützen im gegenseitigen Einvernehmen alle vertraulichen Informationen.
+
 11
 
 0.916.21
 
 Landwirtschaftliche Produktion
 
-2 Vertragsparteien, die im Rahmen dieses Übereinkommens Informationen austau-
-
-schen, schützen im gegenseitigen Einvernehmen alle vertraulichen Informationen.
 3 Folgende Informationen werden nicht als vertraulich im Sinne dieses Überein-
 
 kommens angesehen:
@@ -671,12 +668,10 @@ e.
 die Zusammenfassung der Ergebnisse der toxikologischen und ökotoxikologischen Prüfungen.
 
 4 Das Herstellungsdatum der Chemikalie wird im Allgemeinen nicht als vertraulich
-
 im Sinne dieses Übereinkommens angesehen.
-5 Eine Vertragspartei, die Informationen über den Transit von in Anlage III aufge-
-
-nommenen Chemikalien durch ihr Hoheitsgebiet benötigt, kann ihr Anliegen dem
+5 Eine Vertragspartei, die Informationen über den Transit von in Anlage III aufgenommenen Chemikalien durch ihr Hoheitsgebiet benötigt, kann ihr Anliegen dem
 Sekretariat vortragen; dieses setzt alle Vertragsparteien davon in Kenntnis.
+
 Art. 15
 
 Durchführung des Übereinkommens
@@ -704,21 +699,19 @@ die Förderung freiwilliger Vereinbarungen unter Berücksichtigung der Bestimmun
 angemessenen Zugang zu Informationen über die Handhabung von Chemikalien und
 das Verhalten bei Unfällen hat sowie über Alternativen, die für die menschliche
 Gesundheit oder die Umwelt unbedenklicher sind als die in Anlage III aufgenommenen Chemikalien.
-3 Die Vertragsparteien kommen überein, unmittelbar oder gegebenenfalls im Rah-
-
-men der zuständigen internationalen Organisationen bei der Durchführung dieses
+3 Die Vertragsparteien kommen überein, unmittelbar oder gegebenenfalls im Rahmen der zuständigen internationalen Organisationen bei der Durchführung dieses
 Übereinkommens auf subregionaler, regionaler und globaler Ebene zusammenzuarbeiten.
+4 Dieses Übereinkommen ist nicht so auszulegen, als beschränke es das Recht der
+Vertragsparteien, Massnahmen zu treffen, die die menschliche Gesundheit und die
+
 12
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
-4 Dieses Übereinkommen ist nicht so auszulegen, als beschränke es das Recht der
-
-Vertragsparteien, Massnahmen zu treffen, die die menschliche Gesundheit und die
 Umwelt strenger schützen als die in dem Übereinkommen verlangten, sofern diese
 Massnahmen im Einklang mit dem Übereinkommen und dem Völkerrecht stehen.
 Art. 16
@@ -745,6 +738,7 @@ Konferenz der Vertragsparteien
 
 1 Hiermit wird eine Konferenz der Vertragsparteien eingesetzt.
 2 Die erste Tagung der Konferenz der Vertragsparteien wird vom Exekutivdirektor
+
 des UNEP gemeinsam mit dem Generaldirektor der FAO spätestens ein Jahr nach
 Inkrafttreten dieses Übereinkommens einberufen. Danach finden ordentliche Tagungen der Konferenz der Vertragsparteien in regelmässigen Abständen statt, die von
 der Konferenz festgelegt werden.
@@ -761,18 +755,16 @@ Sekretariats.
 5 Die Konferenz der Vertragsparteien prüft und bewertet laufend die Durchführung
 
 dieses Übereinkommens. Sie nimmt die ihr auf Grund des Übereinkommens übertragenen Aufgaben wahr; zu diesem Zweck
-
-13
-
-0.916.21
-
-Landwirtschaftliche Produktion
-
 a.
 
 setzt sie zusätzlich zu den Anforderungen des Absatzes 6 die von ihr zur
 Durchführung des Übereinkommens für notwendig erachteten Nebenorgane
 ein;
+13
+
+0.916.21
+
+Landwirtschaftliche Produktion
 
 b.
 
@@ -819,18 +811,12 @@ Sekretariat
 1 Hiermit wird ein Sekretariat eingerichtet.
 2 Das Sekretariat hat folgende Aufgaben:
 
-a.
-
 14
+
+a.
 
 es veranstaltet die Tagungen der Konferenz der Vertragsparteien und ihrer
 Nebenorgane und stellt die erforderlichen Dienste bereit;
-
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
 
 b.
 
@@ -843,6 +829,12 @@ c.
 es sorgt für die notwendige Koordinierung mit den Sekretariaten anderer
 einschlägiger internationaler Gremien;
 
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
+
 d.
 
 es schliesst unter allgemeiner Aufsicht der Konferenz der Vertragsparteien
@@ -852,14 +844,12 @@ e.
 
 es nimmt die anderen in diesem Übereinkommen vorgesehenen Sekretariatsaufgaben sowie sonstige Aufgaben wahr, die von der Konferenz der Vertragsparteien festgelegt werden.
 
-3 Die Sekretariatsaufgaben im Rahmen dieses Übereinkommens werden vom Exeku-
-
-tivdirektor des UNEP und vom Generaldirektor der FAO vorbehaltlich der zwischen
+3 Die Sekretariatsaufgaben im Rahmen dieses Übereinkommens werden vom Exekutivdirektor des UNEP und vom Generaldirektor der FAO vorbehaltlich der zwischen
 ihnen vereinbarten und von der Konferenz der Vertragsparteien genehmigten Regelungen gemeinsam wahrgenommen.
 4 Die Konferenz der Vertragsparteien kann mit Dreiviertelmehrheit der anwesenden
-
 und abstimmenden Vertragsparteien beschliessen, eine oder mehrere andere zuständige internationale Organisationen mit den Sekretariatsaufgaben zu betrauen, wenn
 sie befindet, dass das Sekretariat nicht wie vorgesehen arbeitet.
+
 Art. 20
 
 Beilegung von Streitigkeiten
@@ -889,23 +879,19 @@ Vorlage der Streitigkeit beim Internationalen Gerichtshof.
 ist, kann in Bezug auf ein Schiedsverfahren nach dem in Absatz 2 Buchstabe a
 vorgesehenen Verfahren eine Erklärung mit gleicher Wirkung abgeben.
 4 Eine nach Absatz 2 abgegebene Erklärung bleibt in Kraft, bis sie nach den darin
-
 enthaltenen Bestimmungen erlischt, oder bis zum Ablauf von drei Monaten nach
 Hinterlegung einer schriftlichen Rücknahmenotifikation beim Verwahrer.
+5 Das Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue Erklärung berührt nicht die bei einem Schiedsgericht oder beim Internationalen Gerichtshof anhängigen Verfahren, es sei denn, die Streitparteien vereinbaren etwas anderes.
+6 Haben die Streitparteien nicht demselben oder keinem Verfahren nach Absatz 2
 
+zugestimmt und konnten sie ihre Streitigkeit nicht binnen zwölf Monaten, nachdem
+eine Vertragspartei einer anderen notifiziert hat, dass eine Streitigkeit zwischen
 15
 
 0.916.21
 
 Landwirtschaftliche Produktion
 
-5 Das Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue Erklä-
-
-rung berührt nicht die bei einem Schiedsgericht oder beim Internationalen Gerichtshof anhängigen Verfahren, es sei denn, die Streitparteien vereinbaren etwas anderes.
-6 Haben die Streitparteien nicht demselben oder keinem Verfahren nach Absatz 2
-
-zugestimmt und konnten sie ihre Streitigkeit nicht binnen zwölf Monaten, nachdem
-eine Vertragspartei einer anderen notifiziert hat, dass eine Streitigkeit zwischen
 ihnen besteht, beilegen, so wird der Streitfall auf Ersuchen einer der Streitparteien
 einer Vergleichskommission vorgelegt. Die Vergleichskommission erstellt einen
 Bericht mit Empfehlungen. Weitere Verfahren in Bezug auf die Vergleichskommission werden in einer von der Konferenz der Vertragsparteien spätestens auf der
@@ -929,9 +915,7 @@ Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des
 um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes
 Mittel die Änderung mit Dreiviertelmehrheit der auf der Tagung anwesenden und
 abstimmenden Vertragsparteien beschlossen.
-4 Die Änderung wird vom Verwahrer allen Vertragsparteien zur Ratifikation, An-
-
-nahme oder Genehmigung übermittelt.
+4 Die Änderung wird vom Verwahrer allen Vertragsparteien zur Ratifikation, Annahme oder Genehmigung übermittelt.
 5 Die Ratifikation, Annahme oder Genehmigung einer Änderung wird dem Verwah-
 
 rer schriftlich notifiziert. Eine nach Absatz 3 beschlossene Änderung tritt für die
@@ -947,24 +931,23 @@ Beschlussfassung über Anlagen und Änderung von Anlagen
 Anlagen dieses Übereinkommens sind Bestandteil des Übereinkommens;
 sofern nicht ausdrücklich etwas anderes vorgesehen ist, stellt eine Bezugnahme auf
 dieses Übereinkommen gleichzeitig eine Bezugnahme auf die Anlagen dar.
-
 2 Die Anlagen beschränken sich auf verfahrensmässige, wissenschaftliche, techni-
 
 sche und verwaltungsmässige Angelegenheiten.
-16
-
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
-
 3 Folgendes Verfahren findet auf den Vorschlag weiterer Anlagen dieses Überein-
 
 kommens, die Beschlussfassung darüber und das Inkrafttreten derselben Anwendung:
 a.
 
+16
+
 Weitere Anlagen werden nach dem in Artikel 21 Absätze 1, 2 und 3 festgelegten Verfahren vorgeschlagen und beschlossen;
+
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
 
 b.
 
@@ -979,7 +962,6 @@ nach Ablauf eines Jahres nach dem Zeitpunkt, zu dem der Verwahrer mitgeteilt hat
 Vertragsparteien des Übereinkommens, die keine Notifikation nach Buchstabe b vorgelegt haben, in Kraft.
 
 4 Mit Ausnahme der Anlage III unterliegen der Vorschlag von Änderungen von
-
 Anlagen dieses Übereinkommens, die Beschlussfassung darüber und das Inkrafttreten derselben demselben Verfahren wie der Vorschlag weiterer Anlagen des Übereinkommens, die Beschlussfassung darüber und das Inkrafttreten derselben.
 5 Folgendes Verfahren findet beim Vorschlag von Änderungen der Anlage III, bei
 
@@ -1012,21 +994,19 @@ Stimme.
 2 Eine Organisation der regionalen Wirtschaftsintegration übt in Angelegenheiten,
 
 die in ihrer Zuständigkeit liegen, ihr Stimmrecht mit der Anzahl von Stimmen aus,
-die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Überein-
-
-17
-
-0.916.21
-
-Landwirtschaftliche Produktion
-
-kommens sind. Eine solche Organisation übt ihr Stimmrecht nicht aus, wenn einer
+die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens sind. Eine solche Organisation übt ihr Stimmrecht nicht aus, wenn einer
 ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt.
 3 Im Sinne dieses Übereinkommens bedeutet «anwesende und abstimmende Ver-
 
 tragsparteien» die anwesenden Vertragsparteien, die eine Ja- oder eine Nein-Stimme
 abgeben.
+
+17
+
+0.916.21
 Art. 24
+
+Landwirtschaftliche Produktion
 
 Unterzeichnung
 
@@ -1046,7 +1026,6 @@ steht von dem Tag an, an dem es nicht mehr zur Unterzeichnung aufliegt, Staaten
 und Organisationen der regionalen Wirtschaftsintegration zum Beitritt offen. Die
 Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunden werden beim
 Verwahrer hinterlegt.
-
 2 Jede Organisation der regionalen Wirtschaftsintegration, die Vertragspartei dieses
 
 Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist
@@ -1068,24 +1047,24 @@ Inkrafttreten
 
 legung der fünfzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 2 Für jeden Staat oder für jede Organisation der regionalen Wirtschaftsintegration,
-
 die nach Hinterlegung der fünfzigsten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde das Übereinkommen ratifiziert, annimmt, genehmigt oder ihm
 beitritt, tritt das Übereinkommen am neunzigsten Tag nach dem Zeitpunkt der
 Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde
-18
-
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
-
 durch den betreffenden Staat oder die betreffende Organisation der regionalen Wirtschaftsintegration in Kraft.
 3 Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regiona-
 
 len Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den
 von den Mitgliedstaaten der Organisation hinterlegten Urkunden.
+
+18
+
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
 Art. 27
+
+0.916.21
 
 Vorbehalte
 
@@ -1098,10 +1077,9 @@ Rücktritt
 
 punkt, zu dem dieses Übereinkommen für sie in Kraft getreten ist, durch eine an den
 Verwahrer gerichtete schriftliche Notifikation vom Übereinkommen zurücktreten.
-2 Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang der Rücktrittsnoti-
-
-fikation beim Verwahrer oder zu einem gegebenenfalls in der Rücktrittsnotifikation
+2 Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang der Rücktrittsnotifikation beim Verwahrer oder zu einem gegebenenfalls in der Rücktrittsnotifikation
 genannten späteren Zeitpunkt wirksam.
+
 Art. 29
 
 Verwahrer
@@ -1181,8 +1159,8 @@ menschliche Gesundheit, einschliesslich der Gesundheit von Verbrauchern und Arbe
 und Risiken und über die voraussichtlichen Auswirkungen der unmittelbar geltenden Rechtsvorschriften;
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -1262,8 +1240,8 @@ d.
 berücksichtigen, dass ein absichtlicher Missbrauch für sich allein kein ausreichender Grund für die Aufnahme einer Chemikalie in Anlage III ist.
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -1282,15 +1260,14 @@ Landwirtschaftliche Produktion
 Anlage IV
 
 Informationen und Kriterien für die Aufnahme
-sehr gefährlicher Pflanzenschutz- und
-Schädlingsbekämpfungsmittel-Formulierungen in Anlage III
+sehr gefährlicher Pestizid-Formulierungen in Anlage III
 Teil 1:
 Von einer vorschlagenden Vertragspartei vorzulegende Unterlagen
 Den nach Artikel 6 Absatz 1 unterbreiteten Vorschlägen sind geeignete Unterlagen
 beizufügen, die folgende Informationen enthalten müssen:
 a.
 
-die Bezeichnung der gefährlichen Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierung;
+die Bezeichnung der gefährlichen Pestizid-Formulierung;
 
 b.
 
@@ -1352,21 +1329,21 @@ e.
 
 Bewertungen der Risiken und/oder der Gefährlichkeit, soweit vorhanden;
 
-Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
-
-0.916.21
-
 f.
 
 sofern vorhanden, über das Ausmass der Verwendung der Formulierung, wie
 etwa Anzahl der Registrierungen oder Herstellungs- oder Absatzmenge;
 
+Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
+
+0.916.21
+
 g.
 
-über andere Formulierungen des betreffenden Pflanzenschutz- und Schädlingsbekämpfungsmittels und über eventuelle Vorfälle im Zusammenhang
-mit ihnen;
+über andere Formulierungen des betreffenden Pestizids und über eventuelle
+Vorfälle im Zusammenhang mit ihnen;
 
 h.
 
@@ -1378,8 +1355,8 @@ sonstige Informationen, die der Chemikalienprüfungsausschuss für relevant
 befindet.
 
 Teil 3:
-Kriterien für die Aufnahme sehr gefährlicher Pflanzenschutz- und
-Schädlingsbekämpfungsmittel-Formulierungen in Anlage III
+Kriterien für die Aufnahme sehr gefährlicher Pestizid-Formulierungen
+in Anlage III
 Bei der Prüfung der vom Sekretariat übermittelten Vorschläge nach Artikel 6 Absatz 5 hat der Chemikalienprüfungsausschuss Folgendes zu berücksichtigen:
 a.
 
@@ -1456,8 +1433,8 @@ der zuständigen bezeichneten nationalen Behörde der ausführenden Vertragspart
 26
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -1531,8 +1508,8 @@ behandeln.
 28
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -1606,8 +1583,8 @@ der Parteien binnen einer weiteren Frist von zwei Monaten deren Ernennung vor.
 30
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -1639,7 +1616,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaftliche Produktion
 
-Geltungsbereich am 4. November 20165
+Geltungsbereich am 23. Oktober 20185
 Vertragsstaaten
 
 Ratifikation
@@ -1682,10 +1659,10 @@ Ecuador
 El Salvador
 Eritrea
 Estland*
+Eswatini
 Europäische Union*
 Finnland
 Frankreich
-Gabun
 
 6. März
 2013 B
@@ -1750,12 +1727,12 @@ Gabun
 2005 B
 13. Juni
 2006 B
+24. September 2012 B
 20. Dezember 2002
 4. Juni
 2004
 17. Februar
 2004
-18. Dezember 2003 B
 
 4. Juni
 2013
@@ -1819,12 +1796,11 @@ Gabun
 8. Juni
 2005
 11. September 2006
+23. Dezember 2012
 24. Februar
 2004
 2. September 2004
 17. Mai
-2004
-17. März
 2004
 
 5
@@ -1832,11 +1808,11 @@ Gabun
 32
 
 AS 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559, 2013 415 3535 und 2016 3869. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2011 3559, 2013 415 3535, 2016 3869, 2018 3995. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -1847,6 +1823,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Gabun
 Gambia
 Georgien
 Ghana
@@ -1858,6 +1835,7 @@ Guyana
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Israel*
@@ -1888,9 +1866,8 @@ Lettland
 Libanon
 Liberia
 Libyen
-Liechtenstein
-Litauen
 
+18. Dezember 2003 B
 26. Februar
 2002 B
 27. Februar
@@ -1909,6 +1886,8 @@ Litauen
 24. Mai
 2005 B
 24. September 2013
+18. April
+2017 B
 26. August
 2004
 10. Juni
@@ -1962,11 +1941,9 @@ Litauen
 22. September 2004 B
 9. Juli
 2002 B
-18. Juni
-2004 B
-17. März
-2004 B
 
+17. März
+2004
 24. Februar
 2004
 28. Mai
@@ -1985,6 +1962,8 @@ Litauen
 22. August
 2005
 23. Dezember 2013
+17. Juli
+2017
 24. November 2004
 8. September 2005
 1. Januar
@@ -2040,9 +2019,6 @@ Litauen
 21. Dezember 2004
 24. Februar
 2004
-16. September 2004
-15. Juni
-2004
 33
 
 0.916.21
@@ -2056,17 +2032,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
 Malediven
 Mali
+Malta
 Marokko
 Marshallinseln
 Mauretanien
 Mauritius
-Mazedonien
 Mexiko
 Moldau*
 Mongolei
@@ -2079,10 +2057,12 @@ Nicaragua
 Niederlande* c
 Niger
 Nigeria
+Nordmazedonien
 Norwegen*
 Oman
 Österreich*
 Pakistan
+Palästina
 Panama
 Paraguay
 Peru
@@ -2097,11 +2077,11 @@ Samoa
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
-Schweiz
-Senegal
-Serbien
-Sierra Leone
 
+18. Juni
+2004 B
+17. März
+2004 B
 28. August
 2002
 22. September 2004
@@ -2112,6 +2092,8 @@ Sierra Leone
 2006 B
 5. Juni
 2003
+17. Januar
+2017 B
 25. April
 2011 B
 27. Januar
@@ -2120,8 +2102,6 @@ Sierra Leone
 2005
 5. August
 2005 B
-12. August
-2010 B
 4. Mai
 2005 B
 27. Januar
@@ -2143,6 +2123,8 @@ Sierra Leone
 2006 B
 28. Juni
 2001 B
+12. August
+2010 B
 25. Oktober
 2001
 31. Januar
@@ -2151,6 +2133,7 @@ Sierra Leone
 2002
 14. Juli
 2005
+29. Dezember 2017 B
 18. August
 2000
 18. August
@@ -2175,14 +2158,10 @@ Sierra Leone
 7. September 2000 B
 10. Oktober
 2003
-10. Januar
-2002
-20. Juli
-2001
-31. Juli
-2009 B
-1. November 2016 B
 
+16. September 2004
+15. Juni
+2004
 24. Februar
 2004
 21. Dezember 2004
@@ -2194,6 +2173,8 @@ Sierra Leone
 2007
 24. Februar
 2004
+17. April
+2017
 24. Juli
 2011
 24. Februar
@@ -2201,7 +2182,6 @@ Sierra Leone
 20. Oktober
 2005
 3. November 2005
-10. November 2010
 2. August
 2005
 27. April
@@ -2224,6 +2204,7 @@ Sierra Leone
 2006
 24. Februar
 2004
+10. November 2010
 24. Februar
 2004
 24. Februar
@@ -2232,6 +2213,8 @@ Sierra Leone
 2004
 12. Oktober
 2005
+29. März
+2018
 24. Februar
 2004
 24. Februar
@@ -2258,20 +2241,12 @@ Sierra Leone
 2004
 24. Februar
 2004
-24. Februar
-2004
-24. Februar
-2004
-29. Oktober
-2009
-30. Januar
-2017
 
 34
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
-gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel
-im internationalen Handel. Rotterdamer Übereinkommen
+gefährliche Chemikalien sowie Pestizide im internationalen Handel.
+Rotterdamer Übereink.
 
 0.916.21
 
@@ -2282,6 +2257,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Schweiz
+Senegal
+Serbien
+Sierra Leone
 Simbabwe
 Singapur
 Slowakei
@@ -2294,7 +2273,6 @@ St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
-Swasiland
 Syrien*
 Tansania
 Thailand
@@ -2304,16 +2282,25 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
+Türkei
 Uganda
 Ukraine
 Ungarn
 Uruguay
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 Zypern
 
+10. Januar
+2002
+20. Juli
+2001
+31. Juli
+2009 B
+1. November 2016 B
 1. März
 2012 B
 24. Mai
@@ -2336,7 +2323,6 @@ Zypern
 2005 B
 30. Mai
 2000 B
-24. September 2012 B
 24. September 2003
 26. August
 2002
@@ -2353,6 +2339,7 @@ Zypern
 2000
 9. Februar
 2016
+21. September 2017
 18. August
 2008 B
 6. Dezember 2002 B
@@ -2360,6 +2347,8 @@ Zypern
 2000
 4. März
 2003
+16. Oktober
+2018 B
 19. April
 2005 B
 10. September 2002 B
@@ -2369,6 +2358,14 @@ Zypern
 2007 B
 17. Dezember 2004
 
+24. Februar
+2004
+24. Februar
+2004
+29. Oktober
+2009
+30. Januar
+2017
 30. Mai
 2012
 22. August
@@ -2392,7 +2389,6 @@ Zypern
 2005
 24. Februar
 2004
-23. Dezember 2012
 24. Februar
 2004
 24. Februar
@@ -2410,6 +2406,7 @@ Zypern
 2004
 9. Mai
 2016
+20. Dezember 2017
 16. November 2008
 24. Februar
 2004
@@ -2417,6 +2414,8 @@ Zypern
 2004
 24. Februar
 2004
+14. Januar
+2019
 18. Juli
 2005
 24. Februar

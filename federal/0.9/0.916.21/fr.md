@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2016-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20161104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20161104-fr-pdf-a.pdf"
+version: "2018-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20181023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20181023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 4 novembre 2016)
+(Etat le 23 octobre 2018)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -144,12 +144,12 @@ autre Partie, à l’exclusion des simples opérations de transit;
 
 g.
 
-«partie» s’entend d’un Etat ou d’une organisation régionale d’intégration
+«partie» s’entend d’un État ou d’une organisation régionale d’intégration
 économique qui a consenti à être lié par la présente Convention et pour lequel la Convention est en vigueur;
 
 h.
 
-«organisation régionale d’intégration économique» s’entend de toute organisation constituée d’Etats souverains d’une région donnée, à laquelle ses Etats
+«organisation régionale d’intégration économique» s’entend de toute organisation constituée d’États souverains d’une région donnée, à laquelle ses États
 membres ont transféré des compétences en ce qui concerne les questions régies par la présente Convention et qui a été dûment autorisée, conformément
 à ses procédures internes, à signer, ratifier, accepter, approuver cette Convention ou à y adhérer;
 
@@ -225,9 +225,7 @@ Autorités nationales désignées
 
 en son nom dans l’exercice des fonctions administratives fixées par la présente
 Convention.
-2 Chaque Partie fait en sorte que ses autorités nationales désignées disposent de res-
-
-sources suffisantes pour s’acquitter efficacement de leurs tâches.
+2 Chaque Partie fait en sorte que ses autorités nationales désignées disposent de ressources suffisantes pour s’acquitter efficacement de leurs tâches.
 3 Chaque Partie communique au Secrétariat, au plus tard à la date d’entrée en vi-
 
 gueur de la présente Convention pour elle-même, les nom et adresse de ses autorités
@@ -261,7 +259,6 @@ du commerce international. Conv. de Rotterdam
 0.916.21
 
 3 Le Secrétariat doit, dès que possible, et en tout état de cause six mois au plus tard
-
 après réception d’une notification visée aux par. 1 et 2, vérifier que cette notification
 contient les renseignements demandés à l’annexe I. Si la notification contient les
 informations requises, le Secrétariat adresse aussitôt à toutes les Parties un résumé
@@ -271,9 +268,7 @@ il en informe la Partie qui l’a adressée.
 
 gnements qui lui ont été communiqués en application des par. 1 et 2, y compris des
 renseignements figurant dans les notifications qui ne contiennent pas toutes les informations demandées à l’annexe I.
-5 Lorsque le Secrétariat a reçu, pour un produit chimique donné, au moins une noti-
-
-fication émanant de deux régions différentes considérées aux fins de la procédure de
+5 Lorsque le Secrétariat a reçu, pour un produit chimique donné, au moins une notification émanant de deux régions différentes considérées aux fins de la procédure de
 consentement préalable en connaissance de cause, il transmet ces notifications au
 Comité d’étude des produits chimiques, après avoir vérifié qu’elles sont conformes à
 l’annexe I. Les régions considérées aux fins de la procédure de consentement préalable en connaissance de cause sont définies dans une décision qui est adoptée par
@@ -290,11 +285,10 @@ dangereuses
 
 1 Toute Partie qui est un pays en développement ou un pays à économie en transition
 
-qui rencontre des problèmes du fait d’une préparation pesticide extrêmement dangereuse, dans les conditions dans lesquelles elle est utilisée sur son territoire, peut proposer au Secrétariat d’inscrire cette préparation à l’annexe III. A cette fin, la Partie
+qui rencontre des problèmes du fait d’une préparation pesticide extrêmement dangereuse, dans les conditions dans lesquelles elle est utilisée sur son territoire, peut proposer au Secrétariat d’inscrire cette préparation à l’annexe III. À cette fin, la Partie
 en question peut faire appel aux connaissances techniques de toute source compétente. La proposition doit comporter les renseignements demandés dans la première
 partie de l’annexe IV.
 2 Dès que possible et six mois au plus tard après réception d’une proposition faite en
-
 vertu du par. 1, le Secrétariat vérifie que ladite proposition contient les informations
 prescrites dans la première partie de l’annexe IV. Si la proposition contient ces informations, le Secrétariat en transmet aussitôt un résumé à toutes les Parties. Si la
 proposition ne contient pas les informations requises, il en informe la Partie qui l’a
@@ -311,7 +305,6 @@ vertu du par. 2.
 Production agricole
 
 4 Si les dispositions des par. 2 et 3 ci-dessus ont été appliquées en ce qui concerne
-
 une préparation pesticide extrêmement dangereuse donnée, le Secrétariat transmet la
 proposition et les renseignements connexes au Comité d’étude des produits chimiques.
 5 Le Comité d’étude des produits chimiques examine les renseignements contenus
@@ -331,13 +324,10 @@ comporte, au minimum, les renseignements demandés à l’annexe I ou, le cas
 échéant, à l’annexe IV; il contient également des renseignements sur les emplois du
 produit chimique dans une catégorie autre que celle à laquelle s’applique la mesure
 de réglementation finale.
-2 La
-
-recommandation visée au par. 1, accompagnée du projet de document
+2 La recommandation visée au par. 1, accompagnée du projet de document
 d’orientation des décisions, est transmise à la Conférence des Parties. La Conférence
 des Parties décide si le produit chimique doit être soumis à la procédure d’accord
 préalable en connaissance de cause, et par conséquent inscrit à l’annexe III, et approuve le projet de document d’orientation des décisions.
-
 3 Lorsque la Conférence des Parties a décidé d’inscrire un nouveau produit chimique
 
 à l’annexe III et approuvé le document d’orientation des décisions correspondant, le
@@ -370,13 +360,10 @@ du commerce international. Conv. de Rotterdam
 0.916.21
 
 2 Le Comité d’étude des produits chimiques examine les renseignements qu’il reçoit
-
 en application du paragraphe 1. Le Comité établit un projet révisé de document
 d’orientation des décisions pour chaque produit chimique dont il décide de recommander la radiation de l’annexe III sur la base des critères pertinents énoncés à
 l’annexe II ou, le cas échéant, à l’annexe IV.
-3 La recommandation visée au par. 2 est transmise à la Conférence des Parties ac-
-
-compagnée d’un projet révisé de document d’orientation des décisions. La Conférence des Parties décide s’il convient de radier le produit chimique de l’annexe III et
+3 La recommandation visée au par. 2 est transmise à la Conférence des Parties accompagnée d’un projet révisé de document d’orientation des décisions. La Conférence des Parties décide s’il convient de radier le produit chimique de l’annexe III et
 approuve le projet révisé de document d’orientation des décisions.
 4 Lorsque la Conférence des Parties a décidé de radier un produit chimique de
 
@@ -389,12 +376,10 @@ inscrits à l’annexe III
 1 Chaque Partie applique des mesures législatives ou administratives appropriées
 pour assurer la prise de décision en temps voulu concernant l’importation de produits chimiques inscrits à l’annexe III.
 2 Pour un produit donné, chaque Partie remet au Secrétariat, dès que possible et, en
-
 tout état de cause, neuf mois au plus tard après la date d’envoi du document
 d’orientation des décisions visé au par. 3 de l’art. 7, une réponse concernant
 l’importation future du produit. Si elle modifie cette réponse, elle présente immédiatement la réponse révisée au Secrétariat.
 3 Le Secrétariat, à l’expiration du délai indiqué au par. 2, adresse immédiatement à
-
 une Partie n’ayant pas remis de réponse une demande écrite l’invitant à le faire. Au
 cas où cette Partie ne serait pas en mesure de donner une réponse, le Secrétariat l’y
 aide le cas échéant, afin qu’elle adresse sa réponse dans le délai indiqué dans la dernière phrase du par. 2 de l’art. 11.
@@ -430,9 +415,7 @@ l’évaluation du produit chimique.
 
 4.
 
-5 Une réponse au titre des al. a ou b du par. 4 s’applique à la catégorie ou aux caté-
-
-gories indiquée(s) à l’annexe III pour le produit chimique considéré.
+5 Une réponse au titre des al. a ou b du par. 4 s’applique à la catégorie ou aux catégories indiquée(s) à l’annexe III pour le produit chimique considéré.
 6 Une décision finale devrait être accompagnée de renseignements sur les mesures
 
 législatives ou administratives sur lesquelles cette décision se fonde.
@@ -506,9 +489,9 @@ produits chimiques en toute sécurité durant la totalité de leur cycle de
 vie.
 
 2 Chaque Partie veille à ce qu’aucun produit chimique inscrit à l’annexe III ne soit
-
 exporté à partir de son territoire à destination d’une Partie importatrice qui, en raison
 de circonstances exceptionnelles, n’a pas communiqué sa réponse ou qui a communiqué une réponse provisoire ne contenant pas de décision provisoire, sauf:
+
 a.
 
 s’il s’agit d’un produit chimique qui, à la date de l’importation, est homologué comme produit chimique dans la Partie importatrice;
@@ -540,7 +523,6 @@ indiqués à l’annexe V.
 la première exportation faisant suite à l’adoption de la mesure de réglementation finale s’y rapportant. Par la suite, une notification d’exportation est adressée avant la
 première exportation de l’année civile. L’autorité nationale désignée de la Partie importatrice peut lever cette obligation.
 3 Une Partie exportatrice adresse une notification d’exportation à jour après avoir
-
 adopté une mesure de réglementation finale qui entraîne un important changement
 en ce qui concerne l’interdiction ou la stricte réglementation du produit chimique
 considéré.
@@ -579,16 +561,12 @@ exportés
 
 buer à chaque produit chimique ou groupe de produits chimiques inscrit à
 l’annexe III, selon qu’il conviendra, un code déterminé relevant du Système harmonisé de codification. Chaque Partie exige que, lorsqu’un code a été attribué à un produit chimique inscrit à l’annexe III, il soit porté sur le document d’expédition accompagnant l’exportation.
-2 Chaque Partie exige que, sans préjudice des conditions exigées par la Partie im-
-
-portatrice, les produits chimiques inscrits à l’annexe III et les produits chimiques
+2 Chaque Partie exige que, sans préjudice des conditions exigées par la Partie importatrice, les produits chimiques inscrits à l’annexe III et les produits chimiques
 interdits ou strictement réglementés sur son territoire soient soumis, lorsqu’ils sont
 exportés, à des règles d’étiquetage propres à assurer la diffusion des renseignements
 voulus concernant les risques et/ou les dangers pour la santé des personnes ou pour
 l’environnement, compte tenu des normes internationales applicables en la matière.
-3 Chaque Partie exige que, sans préjudice des conditions exigées par la Partie im-
-
-portatrice, les produits chimiques qui font l’objet sur son territoire de règles
+3 Chaque Partie exige que, sans préjudice des conditions exigées par la Partie importatrice, les produits chimiques qui font l’objet sur son territoire de règles
 d’étiquetage relatives à la santé ou à l’environnement, soient soumis, lorsqu’ils sont
 exportés, à des règles d’étiquetage propres à assurer la diffusion des renseignements
 voulus concernant les risques et/ou les dangers pour la santé des personnes ou pour
@@ -597,7 +575,6 @@ l’environnement, compte tenu des normes internationales applicables en la mati
 
 à des fins professionnelles, chaque Partie exportatrice veille à ce qu’une fiche technique de sécurité, établie d’après un modèle internationalement reconnu et comportant les renseignements disponibles les plus récents, soit adressée à chaque importateur.
 5 Les renseignements figurant sur l’étiquette et sur la fiche technique de sécurité
-
 sont, dans la mesure du possible, libellés dans l’une au moins des langues officielles
 de la Partie importatrice.
 
@@ -611,7 +588,7 @@ Art. 14
 
 0.916.21
 
-Echange de renseignements
+Échange de renseignements
 
 1 Conformément à l’objectif de la présente Convention, les Parties facilitent, selon
 
@@ -636,8 +613,8 @@ qu’il conviendra.
 vention protègent tout renseignement confidentiel de la manière mutuellement
 convenue.
 3 Les renseignements suivants ne sont pas considérés comme confidentiels aux fins
-
 de la présente Convention:
+
 a.
 
 les renseignements énoncés dans les annexes I et IV et communiqués en application des art. 5 et 6 respectivement;
@@ -695,7 +672,6 @@ c.
 de promouvoir des accords librement consentis, compte tenu des dispositions de l’art. 16.
 
 2 Chaque Partie veille, dans la mesure du possible, à ce que le public ait accès
-
 comme il convient aux renseignements sur la manipulation des produits chimiques et
 la gestion des accidents et sur les solutions de remplacement présentant moins de
 danger pour la santé des personnes et pour l’environnement que les produits chimiques inscrits à l’annexe III.
@@ -706,10 +682,10 @@ l’intermédiaire d’organisations internationales compétentes, à l’applic
 présente Convention aux niveaux sous-régional, régional et mondial.
 
 4 Aucune des dispositions de la présente Convention ne doit être interprétée comme
-
 limitant le droit des Parties de prendre, pour mieux protéger la santé des personnes et
 l’environnement, des mesures plus strictes que celles prévues dans la Convention,
 pourvu qu’elles soient compatibles avec les dispositions de la Convention et conformes aux règles du droit international.
+
 Art. 16
 
 Assistance technique
@@ -747,9 +723,11 @@ du commerce international. Conv. de Rotterdam
 0.916.21
 
 suite, la Conférence des Parties tient des réunions ordinaires à des intervalles réguliers déterminés par elle.
-3 Des réunions extraordinaires de la Conférence des Parties ont lieu à tout autre moment si celle-ci le juge nécessaire ou à la demande écrite d’une Partie, sous réserve
+3 Des réunions extraordinaires de la Conférence des Parties ont lieu à tout autre mo-
+
+ment si celle-ci le juge nécessaire ou à la demande écrite d’une Partie, sous réserve
 qu’un tiers au moins des Parties appuie cette demande.
-4 A sa première réunion, la Conférence des Parties arrête et adopte par consensus
+4 À sa première réunion, la Conférence des Parties arrête et adopte par consensus
 
 son règlement intérieur et ses règles de gestion financière et ceux de tout organe
 subsidiaire, ainsi que les dispositions financières régissant le fonctionnement du Secrétariat.
@@ -771,10 +749,9 @@ c.
 examine et prend toute mesure qui pourrait être nécessaires à la réalisation
 des objectifs de la Convention.
 
-6 La Conférence des Parties, à sa première réunion, crée un organe subsidiaire, dé-
+6 La Conférence des Parties, à sa première réunion, crée un organe subsidiaire, dénommé Comité d’étude des produits chimiques, qui exerce les fonctions qui lui sont
+assignées par la Convention. À ce propos:
 
-nommé Comité d’étude des produits chimiques, qui exerce les fonctions qui lui sont
-assignées par la Convention. A ce propos:
 a.
 
 les membres du Comité d’étude des produits chimiques sont nommés par la
@@ -793,13 +770,12 @@ consensus. Lorsque tous les efforts restent sans effet et qu’aucun consensus
 ne peut être dégagé, l’organe subsidiaire adopte ces recommandations, en
 dernier recours, par un vote à la majorité des deux tiers des membres présents et votants.
 
-7 L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence inter-
-
-nationale de l’énergie atomique, ainsi que tout Etat non Partie à la Convention, peuvent être représentés aux réunions de la Conférence des Parties en tant
+7 L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout État non Partie à la Convention, peuvent être représentés aux réunions de la Conférence des Parties en tant
 qu’observateurs. Tout organe ou institution, à caractère national ou international,
 gouvernemental ou non gouvernemental, compétent dans les domaines traités par la
 Convention et ayant informé le Secrétariat de son souhait d’être représenté à une
 réunion de la Conférence des Parties en tant qu’observateur, peut être admis à moins
+
 13
 
 0.916.21
@@ -860,7 +836,6 @@ Parties règlent tous leurs différends touchant à l’interprétation ou à
 l’application de la Convention par voie de négociation ou par tout autre moyen pacifique de leur choix.
 
 2 Lorsqu’elle ratifie, accepte ou approuve la présente Convention ou y adhère ou à
-
 tout autre moment par la suite, toute Partie qui n’est pas une organisation régionale
 d’intégration économique peut déclarer, dans un instrument écrit soumis au Dépositaire, que pour tout différend touchant à l’interprétation ou à l’application de la
 Convention, elle admet comme obligatoires, dans ses relations avec toute Partie acceptant la même obligation, l’un ou l’autre ou les deux modes de règlement des différends consistant à:
@@ -893,7 +868,6 @@ de trois mois à compter du dépôt, auprès du Dépositaire, de la notification
 sa révocation.
 
 5 L’expiration d’une déclaration, la notification de la révocation ou le dépôt d’une
-
 nouvelle déclaration n’affectent en rien la procédure en cours devant un tribunal arbitral ou devant la Cour internationale de Justice, à moins que les parties au différend n’en conviennent autrement.
 6 Si les parties à un différend n’ont pas accepté la même procédure ou toute procé-
 
@@ -907,9 +881,7 @@ Art. 21
 Amendements à la Convention
 
 1 Toute Partie peut proposer des amendements à la présente Convention.
-2 Les amendements à la présente Convention sont adoptés à une réunion de la Con-
-
-férence des Parties. Le texte de tout projet d’amendement est communiqué aux
+2 Les amendements à la présente Convention sont adoptés à une réunion de la Conférence des Parties. Le texte de tout projet d’amendement est communiqué aux
 Parties par le Secrétariat six mois au moins avant la réunion à laquelle il sera présenté pour adoption. Le Secrétariat communique aussi les projets d’amendement aux
 signataires de la présente Convention et, à titre d’information, au Dépositaire.
 3 Les Parties ne s’épargnent aucun effort pour parvenir à un accord par consensus
@@ -918,7 +890,6 @@ sur tout amendement proposé à la présente Convention. Si tous leurs efforts e
 sens ont été épuisés sans qu’aucun accord ne soit intervenu, l’amendement est adopté en dernier recours par un vote à la majorité des trois quarts des Parties présentes à
 la réunion et votantes.
 4 Le Dépositaire présente l’amendement à toutes les Parties aux fins de ratification,
-
 d’acceptation ou d’approbation.
 5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
 
@@ -1010,15 +981,15 @@ Convention dispose d’une voix.
 2 Les organisations régionales d’intégration économique disposent, pour exercer leur
 
 droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre de
-voix égal au nombre de leurs Etats membres qui sont Parties à la présente Convention. Elles n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres exerce le sien, et inversement.
+voix égal au nombre de leurs États membres qui sont Parties à la présente Convention. Elles n’exercent pas leur droit de vote si l’un quelconque de leurs États membres exerce le sien, et inversement.
 3 Aux fins de la présente Convention, «Parties présentes et votantes» s’entend des
-
 Parties présentes exerçant leur droit de vote par un vote affirmatif ou négatif.
+
 Art. 24
 
 Signature
 
-La présente Convention est ouverte à la signature de tous les Etats et organisations
+La présente Convention est ouverte à la signature de tous les États et organisations
 régionales d’intégration économique à Rotterdam le 11 septembre 1998, et au Siège
 de l’Organisation des Nations Unies, à New York, du 12 septembre 1998 au
 10 septembre 1999.
@@ -1029,21 +1000,20 @@ Ratification, acceptation, approbation ou adhésion
 1 La
 
 présente Convention est soumise à la ratification, à l’acceptation ou à
-l’approbation des Etats et des organisations régionales d’intégration économique.
-Elle est ouverte à l’adhésion des Etats et des organisations régionales d’intégration
+l’approbation des États et des organisations régionales d’intégration économique.
+Elle est ouverte à l’adhésion des États et des organisations régionales d’intégration
 économique à compter du jour où elle cesse d’être ouverte à la signature. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés
 auprès du Dépositaire.
 
 2 Toute organisation régionale d’intégration économique qui devient Partie à la pré-
 
-sente Convention sans qu’aucun de ses Etats membres y soit Partie est liée par toutes
-les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs Etats membres
-d’une de ces organisations sont Parties à la Convention, l’organisation et ses Etats
+sente Convention sans qu’aucun de ses États membres y soit Partie est liée par toutes
+les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs États membres
+d’une de ces organisations sont Parties à la Convention, l’organisation et ses États
 membres conviennent de leurs responsabilités respectives en ce qui concerne
 l’exécution des obligations qui leur incombent en vertu de la Convention. En pareil
-cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
+cas, l’organisation et ses États membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
 3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
-
 les organisations régionales d’intégration économique indiquent l’étendue de leur
 compétence à l’égard des questions régies par la Convention. En outre, ces organisations informent le Dépositaire, qui en informe à son tour les Parties, de toute modification pertinente de l’étendue de leur compétence.
 
@@ -1059,14 +1029,14 @@ Entrée en vigueur
 1 La présente Convention entrera en vigueur le quatre-vingt-dixième jour suivant la
 
 date du dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-2 A l’égard de chaque Etat ou organisation régionale d’intégration économique qui
+2 À l’égard de chaque État ou organisation régionale d’intégration économique qui
 ratifie, accepte ou approuve la Convention, ou y adhère, après le dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la
 Convention entrera en vigueur le quatre-vingt-dixième jour suivant la date du dépôt,
-par ledit Etat ou ladite organisation, de son instrument de ratification, d’acceptation,
+par ledit État ou ladite organisation, de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion.
 3 Aux fins des par. 1 et 2, tout instrument déposé par une organisation régionale
+d’intégration économique n’est pas considéré comme venant s’ajouter aux instruments déjà déposés par les États membres de ladite organisation.
 
-d’intégration économique n’est pas considéré comme venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
 Art. 27
 
 Réserves
@@ -1076,7 +1046,7 @@ Art. 28
 
 Dénonciation
 
-1 A l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur de la
+1 À l’expiration d’un délai de trois ans à compter de la date d’entrée en vigueur de la
 
 présente Convention à l’égard d’une Partie, ladite Partie peut à tout moment dénoncer la Convention par notification écrite donnée au Dépositaire.
 2 Toute dénonciation prend effet à l’expiration d’un délai d’un an à compter de la
@@ -1178,7 +1148,7 @@ chimique produites, importées, exportées et employées;
 
 c.
 
-dans la mesure du possible, indication de l’intérêt de la mesure de réglementation finale pour d’autres Etats et régions;
+dans la mesure du possible, indication de l’intérêt de la mesure de réglementation finale pour d’autres États et régions;
 
 d.
 
@@ -1210,7 +1180,7 @@ b.
 
 vérifie que la mesure de réglementation finale a été prise à la suite d’une
 évaluation des risques. Cette évaluation doit reposer sur une étude des données scientifiques effectuée en tenant compte des circonstances propres à la
-Partie considérée. A cette fin, la documentation fournie devra démontrer ce
+Partie considérée. À cette fin, la documentation fournie devra démontrer ce
 qui suit:
 1. les données étudiées ont été obtenues par des méthodes scientifiquement reconnues;
 2. ces données ont été analysées et corroborées selon des principes et des
@@ -1314,11 +1284,11 @@ préparation;
 b.
 
 existence de restrictions concernant la manipulation ou l’application de la
-préparation dans d’autres Etats;
+préparation dans d’autres États;
 
 c.
 
-incidents liés à la préparation dans d’autres Etats;
+incidents liés à la préparation dans d’autres États;
 
 d.
 
@@ -1370,13 +1340,13 @@ proposition a causé les incidents signalés;
 
 b.
 
-pertinence de ces incidents pour d’autres Etats connaissant un climat et des
+pertinence de ces incidents pour d’autres États connaissant un climat et des
 conditions analogues et ayant des modes d’utilisation de la préparation similaires;
 
 c.
 
 existence de restrictions concernant la manipulation ou l’application de la
-préparation et supposant l’emploi de technologies ou de techniques qui pourraient ne pas être raisonnablement ou largement applicables dans les Etats
+préparation et supposant l’emploi de technologies ou de techniques qui pourraient ne pas être raisonnablement ou largement applicables dans les États
 qui n’auraient pas les infrastructures voulues;
 
 d.
@@ -1501,7 +1471,7 @@ Art. 5
 Sauf si les parties au différend en décident autrement, le tribunal arbitral établit ses
 propres règles de procédure.
 Art. 6
-A la demande de l’une des parties, le tribunal arbitral peut recommander les mesures
+À la demande de l’une des parties, le tribunal arbitral peut recommander les mesures
 conservatoires indispensables.
 Art. 7
 Les parties au différend facilitent la tâche du tribunal arbitral et, en particulier,
@@ -1520,7 +1490,7 @@ Les parties et les arbitres sont tenus de protéger le caractère confidentiel d
 renseignement qu’ils obtiennent à titre confidentiel au cours de la procédure du
 tribunal arbitral.
 Art. 9
-A moins que le tribunal arbitral n’en décide autrement en raison des circonstances
+À moins que le tribunal arbitral n’en décide autrement en raison des circonstances
 particulières de l’affaire, les frais du tribunal sont supportés à parts égales par les
 parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
 final aux parties.
@@ -1600,7 +1570,7 @@ Si, dans un délai de deux mois après la nomination du quatrième membre de la
 commission, celle-ci n’a pas choisi son Président, le Secrétaire général de l’Organisation des Nations Unies procède, à la requête d’une partie, à sa désignation dans un
 nouveau délai de deux mois.
 Art. 5
-1. A moins que les parties au différend n’en décident autrement, la commission de
+1. À moins que les parties au différend n’en décident autrement, la commission de
 conciliation établit ses propres règles de procédure.
 
 29
@@ -1635,8 +1605,8 @@ du commerce international. Conv. de Rotterdam
 
 0.916.21
 
-Champ d’application le 4 novembre 20164
-Etats parties
+Champ d’application le 23 octobre 20184
+États parties
 
 Ratification
 Adhésion (A)
@@ -1830,8 +1800,8 @@ Entrée en vigueur
 2004
 2009
 
-RO 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559, 2013 415 3535, 2016 3869.
+RO 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
+2011 3559, 2013 415 3535, 2016 3869, 2018 3995.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1841,7 +1811,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Production agricole
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -1853,12 +1823,12 @@ Danemark a
 Djibouti
 Dominique
 El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
+Émirats arabes unis
+Équateur
+Érythrée
 Espagne
 Estonie*
-Ethiopie
+Éthiopie
 Finlande
 France
 Gabon
@@ -1873,10 +1843,11 @@ Guinée équatoriale
 Guyana
 Honduras
 Hongrie
-Iles Cook
-Iles Marshall
+Îles Cook
+Îles Marshall
 Inde
 Indonésie
+Iraq
 Iran
 Irlande
 Israël*
@@ -1890,7 +1861,6 @@ Kirghizistan
 Koweït
 Laos
 Lesotho
-Lettonie
 
 20 janvier
 16 novembre
@@ -1923,6 +1893,7 @@ Lettonie
 27 janvier
 24 mai
 24 septembre
+18 avril
 26 août
 10 juin
 3 octobre
@@ -1936,7 +1907,6 @@ Lettonie
 12 mai
 21 septembre
 30 mai
-23 avril
 
 32
 
@@ -1973,6 +1943,7 @@ Entrée en vigueur
 2003 A
 2005 A
 2013
+2017 A
 2004
 2005 A
 2011
@@ -1986,7 +1957,6 @@ Entrée en vigueur
 2006
 2010 A
 2008 A
-2003 A
 
 19 avril
 14 février
@@ -2019,6 +1989,7 @@ Entrée en vigueur
 24 février
 22 août
 23 décembre
+17 juillet
 24 novembre
 8 septembre
 1er janvier
@@ -2032,7 +2003,6 @@ Entrée en vigueur
 10 août
 20 décembre
 28 août
-24 février
 
 2004
 2008
@@ -2065,6 +2035,7 @@ Entrée en vigueur
 2004
 2005
 2013
+2017
 2004
 2005
 2012
@@ -2078,17 +2049,17 @@ Entrée en vigueur
 2006
 2010
 2008
-2004
 
 Procédure de consentement préalable en connaissance de cause applicable
 à certains produits chimiques et pesticides dangereux qui font l’objet
 du commerce international. Conv. de Rotterdam
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Lettonie
 Liban
 Libéria
 Libye
@@ -2101,6 +2072,7 @@ Malaisie
 Malawi
 Maldives
 Mali
+Malte
 Maroc
 Maurice
 Mauritanie
@@ -2119,6 +2091,7 @@ Nouvelle-Zélande b
 Oman
 Ouganda
 Pakistan
+Palestine
 Panama
 Paraguay
 Pays-Bas* c
@@ -2129,10 +2102,8 @@ Portugal
 Qatar
 République dominicaine
 République tchèque
-Roumanie
-Royaume-Uni
-Russie
 
+23 avril
 13 novembre
 22 septembre
 9 juillet
@@ -2145,6 +2116,7 @@ Russie
 27 février
 17 octobre
 5 juin
+17 janvier
 25 avril
 5 août
 22 juillet
@@ -2163,6 +2135,7 @@ Russie
 31 janvier
 18 août
 14 juillet
+29 décembre
 18 août
 18 août
 20 avril
@@ -2173,14 +2146,12 @@ Russie
 10 décembre
 24 mars
 12 juin
-2 septembre
-17 juin
-28 avril
 
 0.916.21
 
 Entrée en vigueur
 
+2003 A
 2006 A
 2004 A
 2002 A
@@ -2193,6 +2164,7 @@ Entrée en vigueur
 2009 A
 2006 A
 2003
+2017 A
 2011 A
 2005 A
 2005
@@ -2211,6 +2183,7 @@ Entrée en vigueur
 2000 A
 2008 A
 2005
+2017 A
 2000
 2003
 2000
@@ -2221,10 +2194,8 @@ Entrée en vigueur
 2004 A
 2006 A
 2000
-2003 A
-2004
-2011 A
 
+24 février
 11 février
 21 décembre
 24 février
@@ -2237,6 +2208,7 @@ Entrée en vigueur
 28 mai
 15 janvier
 24 février
+17 avril
 24 juillet
 3 novembre
 20 octobre
@@ -2255,6 +2227,7 @@ Entrée en vigueur
 24 février
 16 novembre
 12 octobre
+29 mars
 24 février
 24 février
 24 février
@@ -2265,10 +2238,8 @@ Entrée en vigueur
 10 mars
 22 juin
 24 février
-24 février
-15 septembre
-27 juillet
 
+2004
 2007
 2004
 2004
@@ -2281,6 +2252,7 @@ Entrée en vigueur
 2009
 2007
 2004
+2017
 2011
 2005
 2005
@@ -2299,6 +2271,7 @@ Entrée en vigueur
 2004
 2008
 2005
+2018
 2004
 2004
 2004
@@ -2309,20 +2282,20 @@ Entrée en vigueur
 2005
 2006
 2004
-2004
-2004
-2011
 33
 
 0.916.21
 
 Production agricole
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Roumanie
+Royaume-Uni
+Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
@@ -2349,15 +2322,18 @@ Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
+Turquie
 Ukraine
 Union européenne (UE)*
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
 Yémen
-Zambie
-Zimbabwe
 
+2 septembre
+17 juin
+28 avril
 7 janvier
 14 août
 29 octobre
@@ -2384,17 +2360,22 @@ Zimbabwe
 31 mars
 16 décembre
 9 février
+21 septembre
 6 décembre
 20 décembre
 4 mars
+16 octobre
 19 avril
 7 mai
 4 février
-28 janvier
-1er mars
+
+34
 
 Entrée en vigueur
 
+2003 A
+2004
+2011 A
 2004 A
 2012 A
 2010 A
@@ -2421,15 +2402,18 @@ Entrée en vigueur
 2010 A
 2009 A
 2016
+2017
 2002 A
 2002
 2003
+2018 A
 2005 A
 2007 A
 2006 A
-2011 A
-2012 A
 
+24 février
+15 septembre
+27 juillet
 6 avril
 12 novembre
 27 janvier
@@ -2456,15 +2440,18 @@ Entrée en vigueur
 29 juin
 16 mars
 9 mai
+20 décembre
 24 février
 24 février
 24 février
+14 janvier
 18 juillet
 5 août
 5 mai
-28 avril
-30 mai
 
+2004
+2004
+2011
 2004
 2012
 2011
@@ -2491,12 +2478,40 @@ Entrée en vigueur
 2010
 2010
 2016
+2017
 2004
 2004
 2004
+2019
 2005
 2007
 2006
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
+
+États parties
+
+Ratification
+Adhésion (A)
+
+Zambie
+Zimbabwe
+
+28 janvier
+1er mars
+
+0.916.21
+
+Entrée en vigueur
+
+2011 A
+2012 A
+
+28 avril
+30 mai
+
 2011
 2012
 
@@ -2508,4 +2523,10 @@ a Exclusion territoriale à l’égard des îles Féroé et du Groenland.
 b Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
 c Pour le Royaume en Europe.
 
-34
+35
+
+0.916.21
+
+36
+
+Production agricole

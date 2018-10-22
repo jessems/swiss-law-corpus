@@ -4,29 +4,29 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2016-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20161104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20161104-it-pdf-a.pdf"
+version: "2018-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20181023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20181023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.916.21
 
 Convenzione di Rotterdam
 concernente la procedura di assenso preliminare
 con conoscenza di causa per taluni prodotti chimici
-e antiparassitari pericolosi nel commercio internazionale
+e pesticidi1 pericolosi nel commercio internazionale
 Conclusa a Rotterdam il 10 settembre 1998
 Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 4 novembre 2016)
+(Stato 23 ottobre 2018)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
-prodotti chimici e antiparassitari pericolosi oggetto di commercio internazionale;
+prodotti chimici e pesticidi pericolosi oggetto di commercio internazionale;
 rammentando le disposizioni pertinenti della Dichiarazione di Rio sull’ambiente e lo
 sviluppo e il capitolo 19 dell’Agenda 21 sulla «Gestione ecologicamente razionale
 delle sostanze chimiche tossiche, compresa la prevenzione del traffico internazionale
@@ -46,11 +46,12 @@ riconoscendo che tutti i Paesi dovrebbero promuovere una prassi di gestione ocul
 dei prodotti chimici, basata tra l’altro sulle norme facoltative del codice di condotta
 internazionale sulla distribuzione e l’impiego di pesticidi e del codice di etica del
 commercio internazionale di prodotti chimici dell’UNEP;
-desiderose di garantire che i prodotti chimici pericolosi esportati dal loro territorio
-siano imballati ed etichettati in modo da proteggere adeguatamente la salute umana e
+
 RU 2004 3465; FF 2000 5307
 1
-Dal testo originale francese.
+Adeguamento al testo italiano della Conv. nella versione approvata dalla Comunità
+europea (Dec. 2003/106/CE, del Consiglio, del 19 dic. 2002; GU L 63 del 6 mar. 2003,
+p. 27). L’adeguamento ha effetto in tutto il testo della Conv. Vedi RU 2006 3445.
 2
 RU 2004 3463
 
@@ -60,6 +61,8 @@ RU 2004 3463
 
 Produzione agricola
 
+desiderose di garantire che i prodotti chimici pericolosi esportati dal loro territorio
+siano imballati ed etichettati in modo da proteggere adeguatamente la salute umana e
 l’ambiente, conformemente ai principi degli orientamenti di Londra modificati e del
 codice di condotta internazionale;
 riconoscendo che le politiche commerciali e ambientali dovrebbero concorrere
@@ -71,7 +74,7 @@ internazionali di prodotti chimici o la tutela dell’ambiente;
 precisando che il precedente paragrafo non è inteso a stabilire una gerarchia tra la
 presente Convenzione e altri accordi internazionali;
 decise a proteggere la salute umana, compresa la salute dei consumatori e dei lavoratori, nonché l’ambiente contro gli effetti potenzialmente nocivi di taluni prodotti
-chimici e antiparassitari pericolosi nel commercio internazionale,
+chimici e pesticidi pericolosi nel commercio internazionale,
 hanno convenuto quanto segue:
 
 Art. 1
@@ -95,8 +98,8 @@ a.
 
 «prodotto chimico»: qualsiasi sostanza, sia pura, sia sotto forma di miscela o
 di preparato, fabbricata o ricavata dalla natura, a esclusione di qualsiasi
-organismo vivente. Comprende le seguenti categorie d’uso: prodotti antiparassitari (inclusi i formulati antiparassitari altamente pericolosi) e prodotti
-chimici industriali;
+organismo vivente. Comprende le seguenti categorie d’uso: pesticidi (inclusi
+i formulati pesticidi altamente pericolosi) e prodotti chimici industriali;
 
 b.
 
@@ -106,27 +109,27 @@ precedente, mediante un atto normativo definitivo, per motivi sanitari o
 ambientali. Comprende qualsiasi prodotto chimico cui sia stata rifiutata
 l’approvazione all’immissione sul mercato o che sia stato ritirato dal fabbricante, sia dal mercato interno, sia da ogni ulteriore esame nell’ambito della procedura nazionale di approvazione, ove sia chiaramente dimostrato che tali provvedimenti sono stati presi al fine di proteggere la salute umana o l’ambiente;
 
-c.
-
-«prodotto chimico soggetto a rigorose restrizioni»: qualsiasi prodotto chimico il cui impiego sia stato vietato, teoricamente per qualsiasi fine, in una o in
-
 Procedura di assenso preliminare con conoscenza di causa per taluni
 prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
 Conv. di Rotterdam
 
 0.916.21
 
+c.
+
+«prodotto chimico soggetto a rigorose restrizioni»: qualsiasi prodotto chimico il cui impiego sia stato vietato, teoricamente per qualsiasi fine, in una o in
 entrambe le categorie di cui alla lettera a), mediante un atto normativo definitivo, per motivi sanitari o ambientali, ma il cui utilizzo sia ancora ammesso in alcuni casi particolari. Comprende qualsiasi prodotto chimico cui sia
 stata rifiutata l’approvazione, teoricamente per qualsiasi fine, o che sia stato
 ritirato dal fabbricante, sia dal mercato interno, sia da ogni ulteriore esame
 nell’ambito della procedura nazionale di approvazione, ove sia chiaramente
 dimostrato che tali provvedimenti sono stati presi al fine di proteggere la
 salute umana o l’ambiente;
+
 d.
 
-«formulato antiparassitario altamente pericoloso»: qualsiasi prodotto chimico destinato a essere utilizzato come pesticida, il quale provoca gravi danni
-alla salute umana o all’ambiente, osservabili entro un breve lasso di tempo
-dopo un’applicazione unica o ripetuta, effettuata in modo conforme alle prescrizioni d’uso;
+«formulato pesticida altamente pericoloso»: qualsiasi prodotto chimico destinato a essere utilizzato come pesticida, il quale provoca gravi danni alla
+salute umana o all’ambiente, osservabili entro un breve lasso di tempo dopo
+un’applicazione unica o ripetuta, effettuata in modo conforme alle prescrizioni d’uso;
 
 e.
 
@@ -169,7 +172,7 @@ ai prodotti chimici vietati o soggetti a rigorose restrizioni e
 
 b.
 
-ai formulati antiparassitari altamente pericolosi.
+ai formulati pesticidi altamente pericolosi.
 
 2 La presente Convenzione non si applica:
 
@@ -180,6 +183,11 @@ alle sostanze stupefacenti e psicotrope;
 b.
 
 alle materie radioattive;
+3
+
+0.916.21
+
+Produzione agricola
 
 c.
 
@@ -188,11 +196,6 @@ ai rifiuti;
 d.
 
 alle armi chimiche;
-3
-
-0.916.21
-
-Produzione agricola
 
 e.
 
@@ -227,9 +230,8 @@ no di mezzi sufficienti all’efficace adempimento delle loro attribuzioni.
 
 notificano al Segretariato il nome e l’indirizzo delle autorità designate. In seguito
 esse notificano al Segretariato ogni eventuale cambiamento del nome o dell’indirizzo di dette autorità.
-4 Il Segretariato informa immediatamente le Parti delle notifiche ricevute in applica-
+4 Il Segretariato informa immediatamente le Parti delle notifiche ricevute in applicazione del paragrafo 3.
 
-zione del paragrafo 3.
 Art. 5
 
 Procedure relative ai prodotti chimici vietati o soggetti a rigorose
@@ -242,18 +244,15 @@ comunque non oltre novanta giorni dopo l’entrata in vigore dell’atto normati
 definitivo di cui trattasi e deve recare, se disponibili, le informazioni richieste
 nell’allegato I.
 2 Al momento dell’entrata in vigore della presente Convenzione, le Parti notificano
-
 per iscritto al Segretariato i rispettivi atti normativi definitivi vigenti a quella data.
 Tuttavia, le Parti che abbiano già notificato i loro atti normativi definitivi ai sensi
 degli orientamenti di Londra modificati o del codice di condotta internazionale non
 devono più notificarli.
 3 Il Segretariato verifica quanto prima possibile, e comunque non oltre sei mesi dopo
+
 il ricevimento di una notifica ai sensi dei paragrafi 1 e 2, se la notifica stessa contiene tutte le informazioni richieste nell’allegato I. Se la notifica contiene le informazioni richieste, il Segretariato invia immediatamente a tutte le Parti un riassunto
 delle informazioni ricevute. Se la notifica non contiene le informazioni richieste, il
 Segretariato avvisa in merito la Parte che ha trasmesso la notifica.
-4 Ogni sei mesi, il Segretariato comunica alle Parti una sintesi delle informazioni
-ricevute ai sensi dei paragrafi 1 e 2, comprese le informazioni relative alle notifiche
-non contenenti tutte le informazioni richieste nell’allegato I.
 
 4
 
@@ -263,6 +262,10 @@ Conv. di Rotterdam
 
 0.916.21
 
+4 Ogni sei mesi, il Segretariato comunica alle Parti una sintesi delle informazioni
+
+ricevute ai sensi dei paragrafi 1 e 2, comprese le informazioni relative alle notifiche
+non contenenti tutte le informazioni richieste nell’allegato I.
 5 Dopo che il Segretariato ha ricevuto almeno due notifiche provenienti da regioni
 
 partecipanti al sistema di assenso preliminare con conoscenza di causa, concernenti
@@ -277,15 +280,17 @@ nell’allegato III.
 
 Art. 6
 
-Procedure relative ai formulati antiparassitari altamente pericolosi
+Procedure relative ai formulati pesticidi altamente pericolosi
 
 1 Qualsiasi Parte che sia un Paese in via di sviluppo o un Paese economicamente in
 
-transizione e nel cui territorio si verifichino problemi dovuti all’impiego di un formulato antiparassitario altamente pericoloso nelle normali condizioni d’uso può
-proporre al Segretariato l’inclusione di detto formulato antiparassitario nell’allegato III. Ai fini di tale proposta, la Parte interessata può ricorrere a perizie tecniche di
-qualsiasi fonte attendibile. La proposta deve recare le informazioni richieste
-nell’allegato IV, parte 1.
+transizione e nel cui territorio si verifichino problemi dovuti all’impiego di un formulato pesticida altamente pericoloso nelle normali condizioni d’uso può proporre
+al Segretariato l’inclusione di detto formulato pesticida nell’allegato III. Ai fini di
+tale proposta, la Parte interessata può ricorrere a perizie tecniche di qualsiasi fonte
+attendibile. La proposta deve recare le informazioni richieste nell’allegato IV, parte
+1.
 2 Il Segretariato verifica quanto prima possibile, e comunque non oltre sei mesi dopo
+
 il ricevimento di una proposta ai sensi del paragrafo 1, se la proposta stessa contiene
 le informazioni richieste nell’allegato IV, parte 1. Se la proposta contiene le informazioni richieste, il Segretariato invia immediatamente a tutte le Parti un riassunto
 delle informazioni ricevute. Se la proposta non contiene le informazioni richieste, il
@@ -295,27 +300,26 @@ Segretariato avvisa in merito la Parte proponente.
 nell’allegato IV, parte 2, in merito alle proposte trasmesse in applicazione del paragrafo 2.
 4 Se i requisiti di cui ai precedenti paragrafi 2 e 3 sono soddisfatti in relazione a un
 
-formulato antiparassitario altamente pericoloso, il Segretariato trasmette la proposta
-e le relative informazioni al Comitato di esame dei prodotti chimici.
+formulato pesticida altamente pericoloso, il Segretariato trasmette la proposta e le
+relative informazioni al Comitato di esame dei prodotti chimici.
 5 Il Comitato di esame dei prodotti chimici esamina le informazioni contenute nella
 proposta nonché le informazioni supplementari acquisite e, sulla base dei criteri
 enunciati nell’allegato IV, parte 3, raccomanda o meno alla Conferenza delle Parti di
-assoggettare il formulato antiparassitario in questione alla procedura di assenso
-preliminare con conoscenza di causa e quindi di includerlo nell’allegato III.
+assoggettare il formulato pesticida in questione alla procedura di assenso preliminare
+con conoscenza di causa e quindi di includerlo nell’allegato III.
 
+5
+
+0.916.21
 Art. 7
+
+Produzione agricola
 
 Inclusione di prodotti chimici nell’allegato III
 
 1 Quando il Comitato di esame dei prodotti chimici ha deciso di raccomandare
 
-l’inclusione di un prodotto chimico nell’allegato III, elabora un progetto di docu5
-
-0.916.21
-
-Produzione agricola
-
-mento orientativo per la decisione. Tale documento orientativo si basa, come minimo, sulle informazioni riportate nell’allegato I o, se del caso, nell’allegato IV e reca
+l’inclusione di un prodotto chimico nell’allegato III, elabora un progetto di documento orientativo per la decisione. Tale documento orientativo si basa, come minimo, sulle informazioni riportate nell’allegato I o, se del caso, nell’allegato IV e reca
 informazioni sugli usi del prodotto chimico in una categoria diversa da quella contemplata dall’atto normativo definitivo.
 2 La raccomandazione di cui al paragrafo 1 è trasmessa alla Conferenza delle Parti
 
@@ -358,7 +362,6 @@ documento orientativo.
 
 dall’allegato III e ha approvato il relativo documento orientativo, il Segretariato ne
 informa immediatamente tutte le Parti.
-
 6
 
 Procedura di assenso preliminare con conoscenza di causa per taluni
@@ -379,10 +382,10 @@ garantire che vengano prese decisioni tempestive in merito all’importazione di
 prodotti chimici figuranti nell’allegato III.
 
 2 Ciascuna delle Parti trasmette al Segretariato quanto prima possibile, e comunque
-
 non oltre nove mesi dopo la data di spedizione del documento orientativo di cui
 all’articolo 7 paragrafo 3, una risposta concernente le future importazioni del prodotto chimico in oggetto. Se una delle Parti modifica tale risposta, essa trasmette immediatamente al Segretariato il testo modificato.
 3 Alla scadenza del termine di cui al paragrafo 2, il Segretariato invia una lettera di
+
 sollecito alle Parti che non hanno trasmesso la suddetta risposta. Qualora una Parte
 sia impossibilitata a fornire la risposta in parola, il Segretariato le presta assistenza,
 per quanto possibile, affinché la risposta venga inoltrata entro il termine fissato
@@ -413,13 +416,12 @@ categorie indicate nell’allegato III per il prodotto chimico considerato.
 
 decisione definitiva deve essere corredata da una descrizione delle misure
 legislative o amministrative su cui è basata.
-
 7 Al più tardi il giorno dell’entrata in vigore della presente Convenzione, le Parti
-
 trasmettono al Segretariato le rispettive risposte riguardo a ciascuno dei prodotti
 chimici elencati nell’allegato III. Tuttavia, le Parti che hanno già inviato le loro
 risposte ai sensi degli orientamenti di Londra modificati o del codice di condotta
 internazionale non devono presentare nuove risposte.
+
 7
 
 0.916.21
@@ -476,9 +478,7 @@ del presente articolo,
 2. potenziarne le competenze e capacità in materia di sicurezza nella
 gestione dei prodotti chimici durante l’intero ciclo di vita.
 
-2 Le Parti provvedono affinché i prodotti chimici elencati nell’allegato III non ven-
-
-gano esportati dal loro territorio verso il territorio di una Parte importatrice la quale
+2 Le Parti provvedono affinché i prodotti chimici elencati nell’allegato III non vengano esportati dal loro territorio verso il territorio di una Parte importatrice la quale
 abbia eccezionalmente omesso di trasmettere la propria risposta o abbia trasmesso
 una risposta provvisoria non contenente una decisione provvisoria, salvo qualora:
 
@@ -520,7 +520,6 @@ Parti sia esportato dal territorio della stessa, tale Parte trasmette una notifi
 esportazione alla Parte importatrice. La notifica di esportazione deve recare le
 informazioni riportate nell’allegato V.
 2 La notifica di esportazione per il prodotto chimico summenzionato è rilasciata
-
 anteriormente alla prima esportazione successiva all’adozione del corrispondente
 atto normativo definitivo. In seguito, la notifica di esportazione sarà trasmessa
 anteriormente alla prima esportazione che ha luogo nel corso di un qualunque anno
@@ -530,6 +529,7 @@ civile. L’autorità nazionale designata della Parte importatrice può rinuncia
 di un atto normativo definitivo che introduce una modifica sostanziale del divieto o
 delle rigorose restrizioni cui è soggetto il prodotto chimico.
 4 Allorché la Parte importatrice riceve la prima notifica dopo l’adozione dell’atto
+
 normativo definitivo, essa ne accusa ricevuta. Se la Parte esportatrice non riceve
 l’avviso di ricezione entro trenta giorni dalla data di spedizione della notifica di
 esportazione, essa invia una seconda notifica. La Parte esportatrice si adopera, nella
@@ -656,11 +656,9 @@ i risultati sintetici degli esami tossicologici ed ecotossicologici.
 
 data di produzione non è generalmente considerata come un’informazione
 riservata ai fini della presente Convenzione.
-
-5 Qualsiasi Parte che desideri ricevere informazioni sui movimenti di transito attra-
-
-verso il proprio territorio dei prodotti chimici elencati nell’allegato III può farne
+5 Qualsiasi Parte che desideri ricevere informazioni sui movimenti di transito attraverso il proprio territorio dei prodotti chimici elencati nell’allegato III può farne
 richiesta al Segretariato, che ne informa tutte le Parti.
+
 Art. 15
 
 Attuazione della Convenzione
@@ -683,16 +681,11 @@ c.
 
 la promozione di accordi volontari, tenuto conto anche del disposto dell’articolo 16.
 
-2 Nella misura del possibile, le Parti provvedono affinché il pubblico sia adeguata-
-
-mente informato sulle modalità di manipolazione e di impiego dei prodotti chimici,
+2 Nella misura del possibile, le Parti provvedono affinché il pubblico sia adeguatamente informato sulle modalità di manipolazione e di impiego dei prodotti chimici,
 sul modo di procedere in caso di incidente e sui prodotti alternativi che sono più
 sicuri per l’uomo o per l’ambiente rispetto a quelli dell’allegato III.
-3 Le
-
-Parti convengono di cooperare all’attuazione della presente Convenzione,
+3 Le Parti convengono di cooperare all’attuazione della presente Convenzione,
 direttamente o tramite le organizzazioni internazionali competenti a livello subregionale, regionale e mondiale.
-
 4 Nessuna disposizione della presente Convenzione deve essere interpretata come
 
 limitativa del diritto delle Parti di adottare provvedimenti più rigorosi di quelli
@@ -829,11 +822,11 @@ e.
 eseguire le altre funzioni conferite al Segretariato dalla presente Convenzione, nonché eventuali altre funzioni determinate dalla Conferenza delle Parti.
 
 3 Ai fini della presente Convenzione, le funzioni del Segretariato sono eseguite sotto
+
 la responsabilità congiunta del direttore esecutivo dell’UNEP e del direttore generale
 della FAO, in base agli accordi tra essi conclusi e approvati dalla Conferenza delle
 Parti.
 4 A maggioranza di tre quarti delle Parti presenti e votanti, la Conferenza delle Parti
-
 può decidere di affidare le funzioni del Segretariato a una o più organizzazioni
 internazionali competenti, qualora ritenga che il Segretariato non adempie debitamente il proprio incarico.
 
@@ -850,7 +843,9 @@ Composizione delle controversie
 
 all’applicazione della presente Convenzione mediante trattative o con qualsiasi altro
 mezzo pacifico di loro scelta.
-2 All’atto della ratifica, dell’accettazione, dell’approvazione o dell’adesione alla
+2 All’atto
+
+della ratifica, dell’accettazione, dell’approvazione o dell’adesione alla
 presente Convenzione, o in qualsiasi altro momento successivo, le Parti che non
 costituiscono un’organizzazione d’integrazione economica regionale possono
 dichiarare, in un documento scritto inoltrato presso il depositario, che, in relazione a
@@ -858,7 +853,6 @@ qualsiasi controversia concernente l’interpretazione o l’applicazione della 
 Convenzione, esse riconoscono come obbligatori nei confronti di qualsiasi Parte che
 accetti lo stesso obbligo uno dei seguenti mezzi di composizione delle controversie o
 entrambi:
-
 a.
 
 arbitrato secondo una procedura adottata al più presto possibile dalla Conferenza delle Parti in allegato alla presente Convenzione;
@@ -875,9 +869,7 @@ procedura di cui al paragrafo 2 lettera a).
 
 scadenza in essa stabilita o fino a un termine di tre mesi a decorrere dalla data in cui
 è stato notificato al depositario un preavviso scritto di revoca della stessa.
-5 La scadenza di una dichiarazione, di un preavviso di revoca o di una nuova dichia-
-
-razione non pregiudica in alcun modo i procedimenti in corso dinanzi a un tribunale
+5 La scadenza di una dichiarazione, di un preavviso di revoca o di una nuova dichiarazione non pregiudica in alcun modo i procedimenti in corso dinanzi a un tribunale
 arbitrale o alla Corte internazionale di giustizia, salvo se le parti alla vertenza
 convengono diversamente.
 6 Se le parti a una controversia non hanno accettato la stessa procedura ai sensi del
@@ -901,8 +893,8 @@ Parti dal Segretariato almeno sei mesi prima della riunione in cui si prevede di
 procedere alla sua adozione. Il Segretariato comunica altresì le modifiche proposte
 ai firmatari della presente Convenzione e, per informazione, al depositario.
 3 Le Parti si adoperano per raggiungere un’intesa unanime sulle proposte di modifica
-
 della presente Convenzione. Qualora, nonostante gli sforzi compiuti, l’unanimità
+
 14
 
 Procedura di assenso preliminare con conoscenza di causa per taluni
@@ -914,6 +906,7 @@ Conv. di Rotterdam
 non possa essere raggiunta, la modifica sarà adottata a maggioranza di tre quarti
 delle Parti presenti e votanti.
 4 La modifica è notificata dal depositario a tutte le Parti per ratifica, accettazione o
+
 approvazione.
 5 La ratifica, l’accettazione o l’approvazione di una modifica sono notificate per
 
@@ -932,10 +925,11 @@ Adozione e modifica degli allegati
 salvo espressa disposizione contraria, ogni riferimento alla presente Convenzione si
 intende come riferimento anche ai relativi allegati.
 2 Gli allegati hanno per oggetto esclusivamente questioni procedurali, scientifiche,
+
 tecniche o amministrative.
 3 Per la proposta, l’adozione e l’entrata in vigore di nuovi allegati alla presente
-Convenzione si applica la procedura seguente:
 
+Convenzione si applica la procedura seguente:
 a.
 
 gli allegati aggiuntivi sono proposti e adottati secondo la procedura esposta
@@ -957,6 +951,7 @@ Parti che non hanno presentato una notifica di non accettazione ai sensi della
 precedente lettera b.
 
 4 Eccetto per l’allegato III, la proposta, l’adozione e l’entrata in vigore di modifiche
+
 agli allegati della presente Convenzione sono soggette alla stessa procedura prevista
 per la proposta, l’adozione e l’entrata in vigore di allegati aggiuntivi.
 5 Per la proposta, l’adozione e l’entrata in vigore di modifiche dell’allegato III si
@@ -984,10 +979,9 @@ la decisione di modificare l’allegato III è comunicata immediatamente alle
 Parti dal depositario. La modifica entra in vigore per tutte le Parti alla data
 fissata nella decisione stessa.
 
-6 Se un allegato aggiuntivo o una modifica di un allegato sono connessi a una modi-
-
-fica della Convenzione, il nuovo allegato o la modifica entrano in vigore soltanto al
+6 Se un allegato aggiuntivo o una modifica di un allegato sono connessi a una modifica della Convenzione, il nuovo allegato o la modifica entrano in vigore soltanto al
 momento dell’entrata in vigore della modifica della Convenzione.
+
 Art. 23
 
 Diritto di voto
@@ -1073,10 +1067,9 @@ Recesso
 
 può in qualsiasi momento recedere dalla Convenzione inviando notifica scritta al
 depositario.
-2 Il recesso di cui sopra ha effetto al termine di un anno dalla data in cui il deposita-
-
-rio ha ricevuto la notifica di recesso, oppure in data ulteriore precisata nella notifica
+2 Il recesso di cui sopra ha effetto al termine di un anno dalla data in cui il depositario ha ricevuto la notifica di recesso, oppure in data ulteriore precisata nella notifica
 stessa.
+
 Art. 29
 
 Depositario
@@ -1089,17 +1082,18 @@ Testi autentici
 L’originale della presente Convenzione, i cui testi in lingua araba, cinese, inglese,
 francese, russa e spagnola fanno ugualmente fede, è depositato presso il Segretario
 generale delle Nazioni Unite.
-In fede di che, i sottoscritti, all’uopo debitamente autorizzati, hanno firmato la presente Convenzione.
 
 17
 
 0.916.21
+
+Produzione agricola
+
+In fede di che, i sottoscritti, all’uopo debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Rotterdam il dieci settembre millenovecentonovantotto.
 (Seguono le firme)
 
 18
-
-Produzione agricola
 
 0.916.21
 
@@ -1266,15 +1260,15 @@ Conv. di Rotterdam
 
 Allegato IV
 
-Informazioni e criteri per l’elencazione di formulati
-antiparassitari altamente pericolosi nell’allegato III
+Informazioni e criteri per l’elencazione di formulati pesticidi
+altamente pericolosi nell’allegato III
 Parte 1:
 Documentazione che deve essere fornita dalla Parte proponente
 Le proposte presentate conformemente all’articolo 6, paragrafo 1 devono essere
 corredate dell’opportuna documentazione recante le seguenti informazioni:
 a.
 
-il nome del formulato antiparassitario pericoloso;
+il nome del formulato pesticida pericoloso;
 
 b.
 
@@ -1338,14 +1332,14 @@ f.
 
 ove disponibili, indicazioni sull’entità dell’uso del formulato, quali il numero di registrazioni o la quantità prodotta o venduta;
 
+g.
+
+altri formulati del pesticida considerato e gli incidenti da essi occasionati;
 23
 
 0.916.21
-g.
 
 Produzione agricola
-
-altri formulati dell’antiparassitario considerato e gli incidenti da essi occasionati;
 
 h.
 
@@ -1356,8 +1350,8 @@ i.
 altre informazioni ritenute rilevanti dal Comitato di esame dei prodotti chimici.
 
 Parte 3:
-Criteri per l’elencazione dei formulati antiparassitari altamente
-pericolosi nell’allegato III
+Criteri per l’elencazione dei formulati pesticidi altamente pericolosi
+nell’allegato III
 Nell’esaminare le proposte presentate dal Segretariato in applicazione dell’articolo 6, paragrafo 5, il Comitato di esame dei prodotti chimici terrà conto di quanto
 segue:
 
@@ -1628,7 +1622,7 @@ Conv. di Rotterdam
 
 0.916.21
 
-Campo d’applicazione il 4 novembre 20165
+Campo d’applicazione il 23 ottobre 20185
 Stati partecipanti
 
 Ratifica
@@ -1668,8 +1662,6 @@ Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
 
 6 marzo
 9 agosto
@@ -1705,8 +1697,6 @@ Costa Rica
 13 luglio
 23 marzo
 6 febbraio
-11 agosto
-13 agosto
 
 5
 
@@ -1746,8 +1736,6 @@ Entrata in vigore
 2006
 2005
 2004 A
-2003
-2009
 
 4 giugno
 7 novembre
@@ -1783,8 +1771,6 @@ Entrata in vigore
 11 ottobre
 21 giugno
 6 maggio
-24 febbraio
-11 novembre
 
 2013
 2010
@@ -1820,13 +1806,11 @@ Entrata in vigore
 2006
 2005
 2004
-2004
-2009
 
 RU 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243, 2011
-3559, 2013 415 3535 e 2016 3869.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+3559, 2013 415 3535, 2016 3869 e 2018 3995.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 31
 
@@ -1841,6 +1825,8 @@ Adesione (A)
 
 Entrata in vigore
 
+Corea (Sud)
+Costa Rica
 Côte d’Ivoire
 Croazia
 Cuba
@@ -1875,18 +1861,18 @@ Honduras
 India
 Indonesia
 Iran
+Iraq
 Irlanda
 Isole Cook
 Isole Marshall
 Israele*
 Italia
 Kazakstan
-Kenya
-Kirghizistan
-Kuwait
-Laos
-Lesotho
 
+11 agosto
+2003
+13 agosto
+2009
 20 gennaio
 2004
 16 novembre 2007 A
@@ -1945,6 +1931,8 @@ Lesotho
 24 settembre 2013
 26 agosto
 2004
+18 aprile
+2017 A
 10 giugno
 2005 A
 29 giugno
@@ -1956,16 +1944,9 @@ Lesotho
 27 agosto
 2002
 1° novembre 2007 A
-3 febbraio
-2005
-25 maggio
-2000
-12 maggio
-2006
-21 settembre 2010 A
-30 maggio
-2008 A
 
+24 febbraio
+11 novembre
 19 aprile
 14 febbraio
 22 maggio
@@ -2000,20 +1981,18 @@ Lesotho
 22 agosto
 23 dicembre
 24 novembre
+17 luglio
 8 settembre
 27 settembre
 24 febbraio
 1° gennaio
 24 febbraio
 30 gennaio
-4 maggio
-24 febbraio
-10 agosto
-20 dicembre
-28 agosto
 
 32
 
+2004
+2009
 2004
 2008
 2008
@@ -2048,16 +2027,12 @@ Lesotho
 2005
 2013
 2004
+2017
 2005
 2004
 2004
 2012
 2004
-2008
-2005
-2004
-2006
-2010
 2008
 
 Procedura di assenso preliminare con conoscenza di causa per taluni
@@ -2069,6 +2044,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kenya
+Kirghizistan
+Kuwait
+Laos
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -2082,6 +2062,7 @@ Malawi
 Malaysia
 Maldive
 Mali
+Malta
 Marocco
 Mauritania
 Maurizio
@@ -2098,21 +2079,17 @@ Nigeria
 Norvegia*
 Nuova Zelanda b
 Oman
-Paesi Bassi*c
+Paesi Bassi* c
 Pakistan
+Palestina
 Panama
 Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
 
+3 febbraio
+25 maggio
+12 maggio
+21 settembre
+30 maggio
 23 aprile
 13 novembre
 22 settembre
@@ -2126,6 +2103,7 @@ Saint Vincent e Grenadine
 4 settembre
 17 ottobre
 5 giugno
+17 gennaio
 25 aprile
 22 luglio
 5 agosto
@@ -2144,23 +2122,19 @@ Saint Vincent e Grenadine
 31 gennaio
 20 aprile
 14 luglio
+29 dicembre
 18 agosto
 18 agosto
-14 settembre
-14 settembre
-16 febbraio
-10 dicembre
-17 giugno
-2 settembre
-7 gennaio
-28 aprile
-14 agosto
-29 ottobre
 
 0.916.21
 
 Entrata in vigore
 
+2005
+2000
+2006
+2010 A
+2008 A
 2003 A
 2006 A
 2004 A
@@ -2174,6 +2148,7 @@ Entrata in vigore
 2002 A
 2006 A
 2003
+2017 A
 2011 A
 2005
 2005 A
@@ -2192,19 +2167,15 @@ Entrata in vigore
 2000 A
 2000
 2005
+2017 A
 2000
 2003
-2005
-2005 A
-2005
-2004 A
-2004
-2003 A
-2004 A
-2011 A
-2012 A
-2010 A
 
+4 maggio
+24 febbraio
+10 agosto
+20 dicembre
+28 agosto
 24 febbraio
 11 febbraio
 21 dicembre
@@ -2218,6 +2189,7 @@ Entrata in vigore
 24 febbraio
 15 gennaio
 24 febbraio
+17 aprile
 24 luglio
 20 ottobre
 3 novembre
@@ -2236,19 +2208,15 @@ Entrata in vigore
 24 febbraio
 24 febbraio
 12 ottobre
+29 marzo
 24 febbraio
 24 febbraio
-13 dicembre
-13 dicembre
-17 maggio
-10 marzo
-15 settembre
-24 febbraio
-6 aprile
-27 luglio
-12 novembre
-27 gennaio
 
+2005
+2004
+2006
+2010
+2008
 2004
 2007
 2004
@@ -2262,6 +2230,7 @@ Entrata in vigore
 2004
 2007
 2004
+2017
 2011
 2005
 2005
@@ -2280,18 +2249,10 @@ Entrata in vigore
 2004
 2004
 2005
+2018
 2004
 2004
-2005
-2005
-2005
-2005
-2004
-2004
-2004
-2011
-2012
-2011
+
 33
 
 0.916.21
@@ -2305,6 +2266,16 @@ Adesione (A)
 
 Entrata in vigore
 
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
 Samoa
 São Tomé e Príncipe
 Senegal
@@ -2329,17 +2300,32 @@ Togo
 Tonga
 Trinidad e Tobago
 Tunisia
+Turchia
 Ucraina
 Uganda
 Ungheria
 Unione Europea*
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+14 settembre 2005
+14 settembre 2005 A
+16 febbraio
+2005
+10 dicembre 2004 A
+17 giugno
+2004
+2 settembre 2003 A
+7 gennaio
+2004 A
+28 aprile
+2011 A
+14 agosto
+2012 A
+29 ottobre
+2010 A
 30 maggio
 2002 A
 23 maggio
@@ -2382,6 +2368,7 @@ Zimbabwe
 16 dicembre 2009 A
 9 febbraio
 2016
+21 settembre 2017
 6 dicembre 2002 A
 18 agosto
 2008 A
@@ -2390,17 +2377,23 @@ Zimbabwe
 20 dicembre 2002
 4 marzo
 2003
+16 ottobre
+2018 A
 19 aprile
 2005 A
 7 maggio
 2007 A
-4 febbraio
-2006 A
-28 gennaio
-2011 A
-1° marzo
-2012 A
 
+13 dicembre
+13 dicembre
+17 maggio
+10 marzo
+15 settembre
+24 febbraio
+6 aprile
+27 luglio
+12 novembre
+27 gennaio
 24 febbraio
 21 agosto
 24 febbraio
@@ -2425,17 +2418,28 @@ Zimbabwe
 29 giugno
 16 marzo
 9 maggio
+20 dicembre
 24 febbraio
 16 novembre
 24 febbraio
 24 febbraio
 24 febbraio
+14 gennaio
 18 luglio
 5 agosto
-5 maggio
-28 aprile
-30 maggio
 
+34
+
+2005
+2005
+2005
+2005
+2004
+2004
+2004
+2011
+2012
+2011
 2004
 2013
 2004
@@ -2460,13 +2464,45 @@ Zimbabwe
 2010
 2010
 2016
+2017
 2004
 2008
 2004
 2004
 2004
+2019
 2005
 2007
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Yemen
+Zambia
+Zimbabwe
+
+4 febbraio
+28 gennaio
+1° marzo
+
+0.916.21
+
+Entrata in vigore
+
+2006 A
+2011 A
+2012 A
+
+5 maggio
+28 aprile
+30 maggio
+
 2006
 2011
 2012
@@ -2480,4 +2516,10 @@ a Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.
 b La Conv. non vale per il Tokelau.
 c Per il Regno in Europa.
 
-34
+35
+
+0.916.21
+
+36
+
+Produzione agricola
