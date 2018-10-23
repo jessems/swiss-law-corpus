@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/179783/fr"
+version: "2018-10-24"
+source: "https://www.lexfind.ch/tolv/179785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -26,9 +26,7 @@ Chapitre I Rattachement des commissions
 Art. 1 (44) Département présidentiel
 Dépendent du département présidentiel :
 a) la commission consultative de la solidarité internationale;
-b) le conseil stratégique de la promotion économique;
-c) la commission consultative du tourisme;
-d) la commission consultative en matière de protection des données, de transparence et d'archives publiques.
+b) la commission consultative en matière de protection des données, de transparence et d'archives publiques. (46)
 Art. 2 (44) Département des finances et des ressources humaines
 Dépendent du département des finances et des ressources humaines :
 a) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des différents groupes professionnels;
@@ -73,7 +71,9 @@ p) la commission d'examens des agents d'affaires;
 q) la commission de surveillance des agents d'affaires;
 r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
-t) la commission de surveillance des agents en fonds de commerce.
+t) la commission de surveillance des agents en fonds de commerce;
+u) le conseil stratégique de la promotion économique;(46)
+v) la commission consultative du tourisme. (46)
 Art. 5 (44) Département du territoire
 Dépendent du département du territoire :
 a) le conseil du développement durable;
@@ -197,8 +197,8 @@ d) représente, cas échéant, la commission.
 Art. 16 Secrétariat
 Le département auquel la commission est rattachée pourvoit aux besoins en matière de secrétariat.
 Art. 17 Délégation de tâches
-La commission peut désigner des rapporteurs pour l'instruction de questions particulières et entendre des experts lorsque c’est nécessaire.
 
+La commission peut désigner des rapporteurs pour l'instruction de questions particulières et entendre des experts lorsque c’est nécessaire.
 Art. 18 Dates des séances et convocation
 1 Les dates des séances sont en règle générale fixées avant la fin de l’année pour l’ensemble de l’année suivante.
 2 Sauf circonstances exceptionnelles, la convocation est envoyée au plus tard 10 jours avant la date qui a été fixée.
@@ -248,15 +248,16 @@ b) un forfait de 20 francs par dossier lecteur. (16)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité sont rémunérés à raison de 200 francs par heure. (25)
 10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de 65 francs par heure, quel que soit leur statut, pour les tâches qui leur
 incombent.(37)
-11 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.(37)
+11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie romande peut être rémunérée sur la base d’un mandat. (45)
+12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
+est rattachée.(45)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 11 (40).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (47).
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -267,7 +268,7 @@ Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
-3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 11 (40).
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 12 (47).
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
@@ -276,8 +277,8 @@ indemnités et les aides financières, du 15 décembre 2005, pour autant que l�
 100 000 francs.
 
 Chapitre V Information du public
-Art. 31 Conseil d’Etat
 
+Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
 leur réception.
@@ -407,6 +408,7 @@ Entrée en vigueur
 13.12.2017
 14.03.2018
 25.07.2018
+17.10.2018
 
 03.08.2016
 03.08.2016
@@ -416,6 +418,7 @@ Entrée en vigueur
 20.12.2017
 21.03.2018
 01.08.2018
+24.10.2018
 
 Modifications :
 1. n. : 7/k
@@ -467,3 +470,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 42. n. : (d. : 4/n >> 4/m) 4/n
 43. n. : 3/t
 44. n. : 8A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
+45. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
