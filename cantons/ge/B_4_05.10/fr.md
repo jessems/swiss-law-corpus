@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2018-09-13"
-source: "https://www.lexfind.ch/tolv/169816/fr"
+version: "2018-10-24"
+source: "https://www.lexfind.ch/tolv/169817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -198,7 +198,8 @@ c) Palexpo SA;(2)
 d) les Ports Francs et Entrepôts de Genève SA; (2)
 e) la Fondation Genève Tourisme & Congrès; (2)
 f) l’Office pour la promotion de l’industrie et des technologies (OPI); (2)
-g) la Fondation d’aide aux entreprises (FAE). (2)
+g) la Fondation d’aide aux entreprises (FAE); (2)
+h) la Fondation Eclosion.(3)
 Art. 6 Territoire (DT)
 1 Le département du territoire comprend :
 a) le secrétariat général, qui comprend :
@@ -210,9 +211,9 @@ a) le secrétariat général, qui comprend :
 6° la direction générale du projet Praille-Acacias-Vernets (PAV),
 7° la direction de l’information du territoire,
 8° le service cantonal du développement durable;
-b) l'office de l'urbanisme, qui comprend :
 
-1° la direction de la planification directrice cantonale et régionale,
+b) l'office de l'urbanisme, qui comprend :
+1° la direction de la planification cantonale, (3)
 2° la direction du développement urbain,
 3° la direction juridique,
 4° la direction administrative et financière;
@@ -226,20 +227,22 @@ e) l'office du patrimoine et des sites, qui comprend :
 1° le service de l'inventaire des monuments d'art et d'histoire,
 2° le service d'archéologie,
 3° le service des monuments et des sites;
-f) l'office du registre foncier;
+f) l’office du registre foncier, qui comprend :
+1° le service juridique,
+2° le service administratif et support; (3)
 g) l'office des autorisations de construire, qui comprend :
 1° la direction des autorisations de construire,
 2° la direction de l'inspectorat de la construction,
 3° la direction administrative et juridique;
-h) la direction générale de l’environnement, qui comprend :
+h) l'office cantonal de l'environnement, qui comprend : (3)
 1° le service de l'environnement et des risques majeurs,
 2° le service de géologie, sols et déchets,
 3° le service de l’air, du bruit et des rayonnements non ionisants;
-i) la direction générale de l’eau, qui comprend :
+i) l'office cantonal de l'eau, qui comprend : (3)
 1° le service de la planification de l’eau,
 2° le service de l’écologie de l’eau,
 3° le service du lac, de la renaturation des cours d'eau et de la pêche;
-j) la direction générale de l'agriculture et de la nature, qui comprend :
+j) l'office cantonal de l'agriculture et de la nature, qui comprend : (3)
 1° le service de l'espace rural,
 2° le service de l'agronomie,
 3° le service du paysage et des forêts,
@@ -249,42 +252,41 @@ a) la Fondation HBM Camille Martin;
 b) la Fondation HBM Emma Kammacher;
 c) la Fondation HBM Jean Dutoit;
 d) la Fondation HBM Emile Dupont;
-e) la Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC);
-f) les Services industriels de Genève (SIG);
-g) la Fondation pour les terrains industriels de Genève (FTI);
-h) l’Office de promotion des produits agricoles de Genève (OPAGE);
-i) la Fondation pour les zones agricoles spéciales (FZAS).
+e) la Fondation René et Kate Block; (3)
+f) la Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC); (3)
+g) les Services industriels de Genève (SIG); (3)
+h) la Fondation pour les terrains industriels de Genève (FTI); (3)
+i) l’Office de promotion des produits agricoles de Genève (OPAGE); (3)
+j) la Fondation pour les zones agricoles spéciales (FZAS). (3)
 Art. 7 Infrastructures (DI)
 1 Le département des infrastructures comprend :
 a) le secrétariat général, qui comprend :
 1° les finances,
-2° les ressources humaines et gestion,
+2° les ressources humaines, (3)
 3° le contrôle interne,
 4° la logistique,
 5° l’organisation et la sécurité de l’information;
-b) la direction générale des transports, qui comprend :
-1° la direction des services généraux,
-2° la direction de la planification,
-3° la direction des transports collectifs,
-4° la direction régionale Lac-Rhône,
-5° la direction régionale Rhône-Arve,
-6° la direction régionale Arve-Lac,
-7° la direction de la signalisation et des marquages;
-c) la direction générale du génie civil, qui comprend :
-1° la direction des grands projets et des services généraux,
+b) l’office cantonal des transports, qui comprend :
+1° la direction des transports collectifs,
+2° la direction régionale Lac-Rhône,
+3° la direction régionale Rhône-Arve,
+4° la direction régionale Arve-Lac,
+5° la direction de la régulation du trafic; (3)
+c) l’office cantonal du génie civil, qui comprend :
+1° la direction administrative et des grands projets,
 2° la direction des ponts et chaussées,
-3° la direction de l'entretien des routes;
-d) la direction générale des véhicules, qui comprend :
+3° la direction de l'entretien des routes; (3)
+d) l’office cantonal des véhicules, qui comprend : (3)
 1° le service cantonal des véhicules,
 2° le service cantonal de la fourrière des véhicules;
-e) l’office des bâtiments, qui comprend :
+e) l’office cantonal des bâtiments, qui comprend : (3)
 1° la direction des constructions,
 2° la direction des rénovations et transformations,
 3° la direction de l’ingénierie et énergie,
 4° la direction de la gestion et valorisation,
 5° la direction pilotage et finance,
 6° la direction transversale et support;
-f) la direction générale des systèmes d’information et du numérique, qui comprend :
+f) l’office cantonal des systèmes d’information et du numérique, qui comprend : (3)
 1° la direction des services aux clients,
 2° la direction des services d’infrastructure,
 3° la direction des services à l'utilisateur,
@@ -309,32 +311,30 @@ b) l’office cantonal de l’emploi, qui comprend :
 4° le service des emplois de solidarité;
 c) la direction générale de la santé, qui comprend :
 1° le service de la consommation et des affaires vétérinaires,
+
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal,
-4° le service du réseau de soins;
-d) l'office des poursuites et des faillites, qui comprend :
-1° l'office des poursuites, qui comprend :
-– la direction de la préexécution,
-– la direction des saisies et séquestres,
-– la direction des caisses et services généraux,
-
-– la direction financière et du contrôle interne,
-– la direction juridique et de la formation,
-2° l'office des faillites, qui comprend :
-– la direction de l'exécution forcée I,
-– la direction de l'exécution forcée II,
-– la direction administration, finances et logistique;
-e) l’office cantonal de l’inspection et des relations du travail, qui comprend :
+4° le service de la planification et du réseau de soins; (3)
+d) l’office cantonal des poursuites, qui comprend :
+1° la direction de la préexécution,
+2° la direction des saisies et séquestres,
+3° la direction des caisses et services généraux,
+4° la direction financière et du contrôle interne,
+5° la direction juridique et de la formation; (3)
+e) l’office cantonal des faillites, qui comprend :
+1° la direction de l’exécution forcée I,
+2° la direction de l’exécution forcée II,
+3° la direction administration, finances et logistique; (3)
+f) l’office cantonal de l’inspection et des relations du travail, qui comprend :
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
 3° le service de police du commerce et de lutte contre le travail au noir,
-4° le registre du commerce.
+4° le registre du commerce.(3)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) la caisse cantonale genevoise de chômage;
 b) les établissements médico-sociaux (EMS);
 c) l’Institution de maintien, d’aide et de soins à domicile (IMAD);
-d) les établissements publics médicaux (HUG);
-e) la Fondation René et Kate Block.
+d) les établissements publics médicaux (HUG).
 Art. 9 Cohésion sociale (DCS)
 1 Le département de la cohésion sociale comprend :
 a) le secrétariat général, qui comprend :
@@ -350,23 +350,21 @@ b) la direction générale de l’action sociale, qui comprend :
 3° le service cantonal d’avance et de recouvrement des pensions alimentaires,
 4° le service de protection de l’adulte,
 5° le service des bourses et prêts d’études;
-c) l’office cantonal de la culture et du sport, qui comprend :
-1° le service de la culture,
-2° le service du sport,
-3° le service des loisirs;
+c) l’office cantonal de la culture et du sport; (3)
 d) le bureau de l’intégration des étrangers.
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
 1° la caisse cantonale genevoise de compensation (assurance-vieillesse et survivants, assurance-invalidité, allocations pour perte de gain; service cantonal d’allocations
 familiales, caisses d’allocations familiales des administrations et institutions cantonales),
 2° l’office cantonal de l’assurance-invalidité;
-b) le fonds de compensation de l’assurance-maternité;
+b) le fonds cantonal de compensation de l’assurance-maternité; (3)
 c) le fonds cantonal de compensation des allocations familiales;
 d) l’Hospice général (HG);
 e) les établissements publics pour l’intégration (EPI);
 f) les établissements pour personnes handicapées (EPH);
 g) la Fondation genevoise pour l'animation socioculturelle;
-h) l’organe de répartition de la Loterie romande.
+h) l’organe de répartition de la Loterie romande;
+i) le centre genevois de consultation pour les victimes d’infractions (LAVI). (3)
 Art. 10 Chancellerie d’Etat (CHA)
 La chancellerie d’Etat comprend :
 a) le service des finances;
@@ -382,12 +380,11 @@ f) la direction des affaires juridiques, qui comprend :
 1° le service de la législation,
 2° la section des recours au Conseil d’Etat,
 3° le greffe de la Cour d’appel du pouvoir judiciaire;
-g) le service de la planification;
-h) le service administratif du Conseil d’Etat;
-i) le service du protocole;
-j) le service communication et information, qui comprend :
-– le centre de documentation et publications;
-k) les Archives d’Etat de Genève.
+g) le service administratif du Conseil d’Etat; (3)
+h) le service du protocole; (3)
+i) le service communication et information, qui comprend :
+– le centre de documentation et publications;(3)
+j) les Archives d’Etat de Genève. (3)
 Art. 11 Rectifications et dénominations
 La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans les lois et règlements qui les citent.
 Art. 12 Clause abrogatoire
@@ -399,25 +396,32 @@ RSG
 
 Intitulé
 
+Date d'adoption
+
 B 4 05.10
 
 R sur l’organisation de l’administration cantonale
 
-Date d'adoption
+01.06.2018
+
+01.06.2018
 
 Entrée en vigueur
 
-01.06.2018
-
-01.06.2018
-
 27.06.2018
 13.09.2018
 
 27.06.2018
 13.09.2018
+
+17.10.2018
+
+24.10.2018
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
 2. n. : 5/1f, 5/1g, 5/2c, 5/2d, 5/2e, 5/2f, 5/2g, 7/2d;
 a. : 2/1b, 2/1d (d. : 2/1c >> 2/1b), 2/3d, 2/3e, 2/3f, 2/3g, 2/3h, 3/3d
+3. n. : 5/2h, (d. : 6/2e-i >> 6/2f-j) 6/2e, ( d. : 8/1e >> 8/1f) 8/1e, 9/2i;
+n.t. : 6/1b 1°, 6/1f, 6/1h phr. 1, 6/1i phr. 1, 6/1j phr. 1, 7/1a 2°, 7/1b, 7/1c, 7/1d phr. 1, 7/1e phr. 1, 7/1f phr. 1, 8/1c 4°, 8/1d, 9/1c, 9/2b;
+a. : 8/2e, 10/g (d. : 10/h-k >> 10/g-j)
