@@ -4,26 +4,26 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2017-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20170419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20170419-it-pdf-a.pdf"
+version: "2018-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20181029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20181029-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.353.23
 
 Convenzione internazionale
 per la repressione degli atti di terrorismo nucleare
-Conclusa a New York il 13 aprile 20052
-Approvata dall’Assemblea federale il 13 giugno 20083
+Conclusa a New York il 13 aprile 20051
+Approvata dall’Assemblea federale il 13 giugno 20082
 Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera il 14 novembre 2008
 
-(Stato 19 aprile 2017)
+(Stato 29 ottobre 2018)
 
 Gli Stati Parte alla presente Convenzione,
-avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite4 relativi al
+avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite3 relativi al
 mantenimento della pace e della sicurezza internazionali nonché allo sviluppo di
 relazioni di buon vicinato, di amicizia e di cooperazione tra gli Stati;
 ricordando la Dichiarazione del cinquantesimo anniversario dell’Organizzazione
@@ -49,12 +49,10 @@ Dichiarazione complementare alla Dichiarazione del 1994 sulle misure intese a
 eliminare il terrorismo internazionale annessa a quest’ultima;
 RU 2009 493; FF 2008 985
 1
-Dal testo originale francese.
-2
 RU 2009 2793
-3
+2
 RU 2009 491
-4
+3
 RS 0.120
 
 1
@@ -669,7 +667,7 @@ la sede dell’Organizzazione delle Nazioni Unite a New York, il 14 settembre 20
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-Campo d’applicazione il 19 aprile 20175
+Campo d’applicazione il 29 ottobre 20184
 Stati partecipanti
 
 Ratifica
@@ -688,6 +686,8 @@ Bahrein*
 Bangladesh*
 Belarus
 Belgio*
+Benin
+Bosnia ed Erzegovina
 Brasile
 Burundi
 Canada*
@@ -709,9 +709,6 @@ Dominicana, Repubblica
 El Salvador*
 Emirati Arabi Uniti*
 Figi
-Finlandia**
-Francia
-Gabon
 
 25 marzo
 3 marzo
@@ -726,6 +723,8 @@ Gabon
 7 giugno
 13 marzo
 2 ottobre
+2 novembre
+29 giugno
 25 settembre
 24 settembre
 21 novembre
@@ -747,11 +746,8 @@ Gabon
 27 novembre
 10 gennaio
 15 maggio
-13 gennaio
-11 settembre
-1° ottobre
 
-5
+4
 
 Entrata in vigore
 
@@ -768,6 +764,8 @@ Entrata in vigore
 2007 A
 2007
 2009
+2017
+2017
 2009
 2008
 2013
@@ -789,9 +787,6 @@ Entrata in vigore
 2006
 2008 A
 2008 A
-2009
-2013
-2007
 
 24 aprile
 2013
@@ -817,6 +812,9 @@ Entrata in vigore
 7 luglio
 2007
 1° novembre 2009
+2 dicembre 2017
+29 luglio
+2017
 25 ottobre
 2009
 24 ottobre
@@ -856,15 +854,9 @@ Entrata in vigore
 2008
 14 giugno
 2008
-12 febbraio
-2009
-11 ottobre
-2013
-31 ottobre
-2007
 
-RU 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123, 2016 3095
-e 2017 2653.
+RU 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123, 2016 3095,
+2017 2653 e 2018 3961.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -879,12 +871,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Finlandia**
+Francia
+Gabon
 Georgia*
 Germania
 Giamaica*
 Giappone
 Gibuti
 Giordania
+Guatemala
 Guinea-Bissau
 India*
 Indonesia*
@@ -917,20 +913,17 @@ Nauru
 Nicaragua
 Niger
 Nigeria
-Norvegia
-Nuova Zelanda b
-Paesi Bassi** c
-Panama
-Paraguay
-Perù
-Polonia
 
+13 gennaio
+11 settembre
+1° ottobre
 23 aprile
 8 febbraio
 27 dicembre
 3 agosto
 25 aprile
 29 gennaio
+26 settembre
 6 agosto
 1° dicembre
 30 settembre
@@ -963,24 +956,21 @@ Polonia
 25 febbraio
 2 luglio
 25 settembre
-20 febbraio
-18 marzo
-30 giugno
-21 giugno
-29 gennaio
-29 maggio
-8 aprile
 
 16
 
 Entrata in vigore
 
+2009
+2013
+2007
 2010 A
 2008
 2013
 2007
 2014
 2016
+2018
 2008 A
 2006
 2014 A
@@ -1013,14 +1003,13 @@ Entrata in vigore
 2009
 2008 A
 2012 A
-2014
-2016
-2010
-2007
-2009
-2009
-2010
 
+12 febbraio
+2009
+11 ottobre
+2013
+31 ottobre
+2007
 23 maggio
 2010
 9 marzo
@@ -1032,6 +1021,8 @@ Entrata in vigore
 2014
 28 febbraio
 2016
+26 ottobre
+2018
 5 settembre 2008
 7 luglio
 2007
@@ -1089,20 +1080,6 @@ Entrata in vigore
 2008
 25 ottobre
 2012
-22 marzo
-2014
-17 aprile
-2016
-30 luglio
-2010
-21 luglio
-2007
-28 febbraio
-2009
-28 giugno
-2009
-8 maggio
-2010
 
 0.353.23
 
@@ -1113,6 +1090,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia
+Nuova Zelanda b
+Paesi Bassi** c
+Palestina
+Panama
+Paraguay
+Perù
+Polonia
 Portogallo
 Qatar*
 Regno Unito
@@ -1124,6 +1109,7 @@ Salomone, Isole
 San Marino
 Santa Lucia*
 Serbia
+Singapore*
 Slovacchia
 Slovenia
 Spagna
@@ -1140,9 +1126,15 @@ Ungheria
 Uruguay
 Uzbekistan*
 Vietnam*
-Yemen*
-Zambia
 
+20 febbraio
+18 marzo
+30 giugno
+29 dicembre
+21 giugno
+29 gennaio
+29 maggio
+8 aprile
 25 settembre
 15 gennaio
 24 settembre
@@ -1154,6 +1146,7 @@ Zambia
 16 dicembre
 12 novembre
 26 settembre
+2 agosto
 23 marzo
 17 dicembre
 22 febbraio
@@ -1170,11 +1163,17 @@ Zambia
 4 marzo
 29 aprile
 23 settembre
-13 ottobre
-7 aprile
 
 Entrata in vigore
 
+2014
+2016
+2010
+2017 A
+2007
+2009
+2009
+2010
 2014
 2014
 2009
@@ -1186,6 +1185,7 @@ Entrata in vigore
 2014 A
 2012 A
 2006
+2017
 2006
 2009
 2007
@@ -1202,9 +1202,15 @@ Entrata in vigore
 2016
 2008 A
 2016 A
-2014 A
-2017 A
 
+22 marzo
+17 aprile
+30 luglio
+28 gennaio
+21 luglio
+28 febbraio
+28 giugno
+8 maggio
 25 ottobre
 14 febbraio
 24 ottobre
@@ -1216,6 +1222,7 @@ Entrata in vigore
 15 gennaio
 12 dicembre
 7 luglio
+1° settembre
 7 luglio
 16 gennaio
 7 luglio
@@ -1232,45 +1239,83 @@ Entrata in vigore
 3 aprile
 29 maggio
 23 ottobre
+
+2014
+2016
+2010
+2018
+2007
+2009
+2009
+2010
+2014
+2014
+2009
+2008
+2007
+2007
+2010
+2009
+2015
+2012
+2007
+2017
+2007
+2010
+2007
+2007
+2015
+2007
+2014
+2008
+2010
+2012
+2008
+2007
+2007
+2016
+2008
+2016
+
+17
+
+0.353.23
+
+Estradizione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Yemen*
+Zambia
+
+13 ottobre
+7 aprile
+
+Entrata in vigore
+
+2014 A
+2017 A
+
 12 novembre
 7 maggio
 
-2014
-2014
-2009
-2008
-2007
-2007
-2010
-2009
-2015
-2012
-2007
-2007
-2010
-2007
-2007
-2015
-2007
-2014
-2008
-2010
-2012
-2008
-2007
-2007
-2016
-2008
-2016
 2014
 2017
 
 * Riserve e dichiarazioni.
 * * Obiezioni,
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
-dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
-Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Gli * del campo di applicazione non comprendono le dichiarazioni di tutti gli Stati parte (v.
+art. 7 par. 4) concernenti il nome dei loro organi e i centri di collegamento competenti incaricati di comunicare e ricevere le informazioni di cui all’articolo 7.
+Gli * del campo di applicazione non comprendono nemmeno le dichiarazioni di tutti gli
+Stati parte (v. art. 9 par. 3) concernenti la competenza che ogni Stato parte ha stabilito sulla
+base della sua legislazione nazionale, conformemente all’articolo 9 paragrafo 2.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non si applica alle Isole Färöer.
 b La Conv. non si applica a Tokelau.
 c Per il Regno in Europa.
@@ -1279,12 +1324,6 @@ Dichiarazioni della Svizzera
 Conformemente all’articolo 7 paragrafo 4 della Convenzione internazionale per la
 repressione degli atti di terrorismo nucleare, la Svizzera dichiara che l’autorità
 competente incaricata di comunicare e di ricevere le informazioni di cui
-17
-
-0.353.23
-
-Estradizione
-
 all’articolo 7 è la Centrale operativa dell’Ufficio federale di polizia, Nussbaumstrasse 29, CH-3003 Berna, telefono +41 31 322 44 50, fax +41 31 322 53 04.
 Conformemente all’articolo 9 paragrafo 3 della Convenzione internazionale per la
 repressione degli atti di terrorismo nucleare, la Svizzera dichiara che stabilisce la

@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2017-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20170419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20170419-fr-pdf-a.pdf"
+version: "2018-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20181029/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20181029-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 19 avril 2017)
+(Etat le 29 octobre 2018)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -700,7 +700,7 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 19 avril 20174
+Champ d’application le 29 octobre 20184
 Etats parties
 
 Ratification
@@ -721,6 +721,8 @@ Bahreïn*
 Bangladesh*
 Bélarus
 Belgique*
+Bénin
+Bosnie et Herzégovine
 Brésil
 Burundi
 Canada*
@@ -737,13 +739,11 @@ Croatie
 Cuba*
 Danemark a
 Groenland
+Guatemala
 Djibouti
 El Salvador*
 Emirats arabes unis*
 Espagne
-Etats-Unis*
-Fidji
-Finlande**
 
 25 mars
 9 mai
@@ -760,6 +760,8 @@ Finlande**
 7 juin
 13 mars
 2 octobre
+2 novembre
+29 juin
 25 septembre
 24 septembre
 21 novembre
@@ -776,13 +778,11 @@ Finlande**
 17 juin
 20 mars
 15 juillet
+26 septembre
 25 avril
 27 novembre
 10 janvier
 22 février
-30 septembre
-15 mai
-13 janvier
 
 4
 
@@ -803,6 +803,8 @@ Entrée en vigueur
 2007 A
 2007
 2009
+2017
+2017
 2009
 2008
 2013
@@ -819,13 +821,11 @@ Entrée en vigueur
 2009 A
 2007
 2016
+2018
 2014
 2006
 2008 A
 2007
-2015
-2008 A
-2009
 
 24 avril
 7 juillet
@@ -842,6 +842,8 @@ Entrée en vigueur
 7 juillet
 7 juillet
 1er novembre
+2 décembre
+29 juillet
 25 octobre
 24 octobre
 21 décembre
@@ -858,13 +860,11 @@ Entrée en vigueur
 17 juillet
 7 juillet
 15 juillet
+26 octobre
 25 mai
 7 juillet
 9 février
 7 juillet
-30 octobre
-14 juin
-12 février
 
 2013
 2007
@@ -881,6 +881,8 @@ Entrée en vigueur
 2007
 2007
 2009
+2017
+2017
 2009
 2008
 2013
@@ -897,16 +899,14 @@ Entrée en vigueur
 2009
 2007
 2016
+2018
 2014
 2007
 2008
 2007
-2015
-2008
-2009
 
 RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123,
-2016 3095, 2017 2653.
+2016 3095, 2017 2653, 2018 3961.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -921,6 +921,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Etats-Unis*
+Fidji
+Finlande**
 France
 Gabon
 Géorgie*
@@ -963,10 +966,10 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande b
-Ouzbékistan*
-Panama
-Paraguay
 
+30 septembre
+15 mai
+13 janvier
 11 septembre
 1er octobre
 23 avril
@@ -1009,14 +1012,14 @@ Paraguay
 25 septembre
 20 février
 18 mars
-29 avril
-21 juin
-29 janvier
 
 16
 
 Entrée en vigueur
 
+2015
+2008 A
+2009
 2013
 2007
 2010 A
@@ -1059,10 +1062,10 @@ Entrée en vigueur
 2012 A
 2014
 2016
-2008 A
-2007
-2009
 
+30 octobre
+14 juin
+12 février
 11 octobre
 31 octobre
 23 mai
@@ -1105,10 +1108,10 @@ Entrée en vigueur
 25 octobre
 22 mars
 17 avril
-29 mai
-21 juillet
-28 février
 
+2015
+2008
+2009
 2013
 2007
 2010
@@ -1151,9 +1154,6 @@ Entrée en vigueur
 2012
 2014
 2016
-2008
-2007
-2009
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
@@ -1162,6 +1162,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ouzbékistan*
+Palestine
+Panama
+Paraguay
 Pays-Bas** c
 Pérou
 Pologne
@@ -1177,6 +1181,7 @@ Saint-Marin
 Saint-Vincent-et-les Grenadines*
 Sainte-Lucie*
 Serbie
+Singapour*
 Slovaquie
 Slovénie
 Sri Lanka
@@ -1191,6 +1196,10 @@ Vietnam*
 Yémen*
 Zambie
 
+29 avril
+29 décembre
+21 juin
+29 janvier
 30 juin
 29 mai
 8 avril
@@ -1206,6 +1215,7 @@ Zambie
 8 juillet
 12 novembre
 26 septembre
+2 août
 23 mars
 17 décembre
 27 septembre
@@ -1224,6 +1234,10 @@ Zambie
 
 Entrée en vigueur
 
+2008 A
+2017 A
+2007
+2009
 2010
 2009
 2010
@@ -1239,6 +1253,7 @@ Entrée en vigueur
 2010 A
 2012 A
 2006
+2017
 2006
 2009
 2007
@@ -1253,6 +1268,10 @@ Entrée en vigueur
 2014 A
 2017 A
 
+29 mai
+28 janvier
+21 juillet
+28 février
 30 juillet
 28 juin
 8 mai
@@ -1268,6 +1287,7 @@ Entrée en vigueur
 7 août
 12 décembre
 7 juillet
+1er septembre
 7 juillet
 16 janvier
 27 octobre
@@ -1282,6 +1302,10 @@ Entrée en vigueur
 12 novembre
 7 mai
 
+2008
+2018
+2007
+2009
 2010
 2009
 2010
@@ -1297,6 +1321,7 @@ Entrée en vigueur
 2010
 2012
 2007
+2017
 2007
 2010
 2007
@@ -1323,15 +1348,26 @@ Les réserves, déclarations et objections ne sont pas publiées au RO à l’ex
 réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne
-a La Convention ne s’applique pas aux îles Féroé.
-b La Convention ne s’applique pas aux Tokélaou.
-c Pour le Royaume en Europe.
 
 17
 
 0.353.23
 
+Etats parties
+a
+b
+c
+
 Extradition
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+La Convention ne s’applique pas aux îles Féroé.
+La Convention ne s’applique pas aux Tokélaou.
+Pour le Royaume en Europe.
 
 Déclarations de la Suisse
 Conformément à l’art. 7, par. 4, de la Convention internationale pour la répression
