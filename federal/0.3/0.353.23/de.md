@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2017-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20170419/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20170419-de-pdf-a.pdf"
+version: "2018-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20181029/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20181029-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 19. April 2017)
+(Stand am 29. Oktober 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -60,7 +60,7 @@ SR 0.120
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 Terrorismus umgehend zu überprüfen, um sich zu vergewissern, dass es einen umfassenden rechtlichen Rahmen gibt, der alle Aspekte der Frage erfasst;
 unter Hinweis auf die Resolution 51/210 der Generalversammlung vom 17. Dezember 1996 und die Erklärung zur Ergänzung der Erklärung von 1994 über Massnahmen zur Beseitigung des internationalen Terrorismus, die dieser als Anlage beigefügt ist;
@@ -154,7 +154,7 @@ A, D: «förmlich».
 0.353.23
 b)
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 radioaktives Material oder eine Vorrichtung auf irgendeine Weise verwendet
 oder eine Kernanlage auf eine solche Weise verwendet oder beschädigt, dass
@@ -269,7 +269,7 @@ A: «Satzung».
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 genannten Straftaten innerhalb oder ausserhalb ihrer Hoheitsgebiete zu verhindern und diesen entgegenzuwirken, einschliesslich Massnahmen, um in
 ihren Hoheitsgebieten rechtswidrige Tätigkeiten von Personen, Gruppen und
@@ -371,7 +371,7 @@ begangen zu haben, sich möglicherweise in seinem Hoheitsgebiet befindet, so tri
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 er die nach innerstaatlichem Recht notwendigen Massnahmen, um den Sachverhalt,
 über den er unterrichtet wurde, zu untersuchen.
@@ -469,7 +469,7 @@ Auslieferung zwischen den Vertragsstaaten gelten hinsichtlich der in Artikel 2
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 genannten Straftaten als im Verhältnis zwischen den Vertragsstaaten geändert,
 soweit sie mit diesem Übereinkommen unvereinbar sind.
@@ -582,7 +582,7 @@ A: «Sicherheitskontrollmassnahmen».
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 2. Nach Abschluss eines Verfahrens im Zusammenhang mit einer in Artikel 2
 genannten Straftat oder, falls nach dem Völkerrecht erforderlich, zu einem früheren
@@ -670,7 +670,7 @@ entsprechenden Antrag stellt.
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 durch Absatz 1 nicht als gebunden betrachtet. Die anderen Vertragsstaaten sind
 gegenüber einem Vertragsstaat, der einen solchen Vorbehalt angebracht hat, durch
@@ -731,9 +731,9 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
-Geltungsbereich am 19. April 201721
+Geltungsbereich am 29. Oktober 201821
 Vertragsstaaten
 
 Ratifikation
@@ -752,6 +752,8 @@ Bahrain*
 Bangladesch*
 Belarus
 Belgien*
+Benin
+Bosnien und Herzegowina
 Brasilien
 Burundi
 Chile
@@ -770,6 +772,7 @@ Finnland**
 Frankreich
 Gabun
 Georgien*
+Guatemala
 Guinea-Bissau
 Indien*
 Indonesien*
@@ -777,9 +780,6 @@ Irak
 Italien
 Jamaika*
 Japan
-Jemen*
-Jordanien
-Kanada*
 
 25. März
 2013
@@ -800,6 +800,9 @@ Kanada*
 13. März
 2007
 2. Oktober 2009
+2. November 2017
+29. Juni
+2017
 25. September 2009
 24. September 2008
 27. September 2010
@@ -828,6 +831,7 @@ Kanada*
 1. Oktober 2007
 23. April
 2010 B
+26. September 2018
 6. August
 2008 B
 1. Dezember 2006
@@ -839,11 +843,6 @@ Kanada*
 27. Dezember 2013
 3. August
 2007
-13. Oktober
-2014 B
-29. Januar
-2016
-21. November 2013
 
 24. April
 2013
@@ -864,6 +863,9 @@ Kanada*
 7. Juli
 2007
 1. November 2009
+2. Dezember 2017
+29. Juli
+2017
 25. Oktober 2009
 24. Oktober 2008
 27. Oktober 2010
@@ -894,6 +896,8 @@ Kanada*
 31. Oktober 2007
 23. Mai
 2010
+26. Oktober
+2018
 5. September 2008
 7. Juli
 2007
@@ -905,18 +909,14 @@ Kanada*
 26. Januar
 2014
 2. September 2007
-12. November 2014
-28. Februar
-2016
-21. Dezember 2013
 
 21
 
 16
 
-AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123, 2016 3095
-und 2017 2653. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123, 2016 3095,
+2017 2653, 2018 3961. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -929,6 +929,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jemen*
+Jordanien
+Kanada*
 Kasachstan
 Katar*
 Kenia
@@ -966,15 +969,17 @@ Niger
 Nigeria
 Norwegen
 Österreich
+Palästina
 Panama
 Paraguay
 Peru
 Polen
-Portugal
-Rumänien
-Russland*
-Salomoninseln
 
+13. Oktober
+2014 B
+29. Januar
+2016
+21. November 2013
 31. Juli
 2008
 15. Januar
@@ -1033,6 +1038,7 @@ Salomoninseln
 20. Februar
 2014
 14. September 2006
+29. Dezember 2017 B
 21. Juni
 2007
 29. Januar
@@ -1041,13 +1047,11 @@ Salomoninseln
 2009
 8. April
 2010
-25. September 2014
-24. Januar
-2007
-29. Januar
-2007
-24. September 2009 B
 
+12. November 2014
+28. Februar
+2016
+21. Dezember 2013
 30. August
 2008
 14. Februar
@@ -1113,6 +1117,8 @@ Salomoninseln
 2014
 7. Juli
 2007
+28. Januar
+2018
 21. Juli
 2007
 28. Februar
@@ -1121,18 +1127,11 @@ Salomoninseln
 2009
 8. Mai
 2010
-25. Oktober
-2014
-7. Juli
-2007
-7. Juli
-2007
-24. Oktober 2009
 17
 
 0.353.23
 
-Auslieferung
+Rechtshilfe und Auslieferung
 
 Vertragsstaaten
 
@@ -1141,12 +1140,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Portugal
+Rumänien
+Russland*
+Salomoninseln
 Sambia
 San Marino
 Saudi-Arabien*
 Schweden
 Schweiz
 Serbien
+Singapur*
 Slowakei
 Slowenien
 Spanien
@@ -1169,6 +1173,12 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+25. September 2014
+24. Januar
+2007
+29. Januar
+2007
+24. September 2009 B
 7. April
 2017 B
 16. Dezember 2014 B
@@ -1177,6 +1187,8 @@ Zypern
 2014
 15. Oktober 2008
 26. September 2006
+2. August
+2017
 23. März
 2006
 17. Dezember 2009
@@ -1211,6 +1223,13 @@ Zypern
 28. Januar
 2008
 
+25. Oktober
+2014
+7. Juli
+2007
+7. Juli
+2007
+24. Oktober 2009
 7. Mai
 2017
 15. Januar
@@ -1221,6 +1240,7 @@ Zypern
 14. November 2008
 7. Juli
 2007
+1. September 2017
 7. Juli
 2007
 16. Januar
@@ -1266,15 +1286,30 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
 Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
 werden.
-a Das Übereinkommen ist nicht für die Färöer Inseln.
-b Das Übereinkommen gilt nicht für Tokelau.
-c Für das Königreich in Europa.
 
 18
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
+Vertragsstaaten
+
+a
+b
+c
+
+Ratifikation
+Beitritt (B)
+
 0.353.23
+
+Inkrafttreten
+
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen ist nicht für die Färöer Inseln.
+Das Übereinkommen gilt nicht für Tokelau.
+Für das Königreich in Europa.
 
 Erklärungen der Schweiz
 Gemäss Artikel 7 Absatz 4 des Internationalen Übereinkommens zur Bekämpfung
@@ -1295,4 +1330,4 @@ Diese Erklärungen wurden am 15. Oktober 2008 abgegeben.
 
 20
 
-Auslieferung
+Rechtshilfe und Auslieferung
