@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'hygiène dans les activités liées aux denrées alimentaires (Ordonnance du DFI sur l'hygiène, OHyg)"
 short: "OHyg"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20180501-fr-pdf-a.pdf"
+version: "2018-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20181030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20181030-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ alimentaires
 817.024.1
 
 (Ordonnance du DFI sur l’hygiène, OHyg)
-du 16 décembre 2016 (Etat le 1er mai 2018)
+du 16 décembre 2016 (Etat le 30 octobre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4 et 5, et 95, al. 3, de l’ordonnance du 16 décembre 2016 sur les
@@ -1654,6 +1654,13 @@ Traitement
 1 Le lait est considéré prêt à la consommation uniquement après avoir subi un trai-
 
 tement suffisant. Sont considérés comme traitements suffisants:
+
+8
+
+9
+
+24
+
 a.
 
 le chauffage à une température minimale de 72 °C durant 15 secondes ou
@@ -1680,23 +1687,20 @@ d.
 
 tout autre procédé permettant d’obtenir une conservabilité et une hygiénisation équivalentes ou supérieures par rapport aux procédés cités à la let. a.
 
-2 Le lait peut être soumis à une pasteurisation unique avant d’être soumis à un trai-
-
-tement UHT ou stérilisé.
-8
-9
-
-24
-
-Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
 
 O du DFI sur l’hygiène
 
 817.024.1
 
+2 Le lait peut être soumis à une pasteurisation unique avant d’être soumis à un trai-
+
+tement UHT ou stérilisé.
 3 Le traitement par la chaleur du lait cru et des produits laitiers doit satisfaire aux
 
 exigences énumérées à l’art. 26 ainsi qu’à la procédure selon les principes HACCP.
@@ -1749,19 +1753,19 @@ activités en lien avec le colostrum et les produits à base de colostrum et à 
 
 ment. Dans ce cas, il doit rester congelé de son arrivée dans l’établissement de
 transformation jusqu’à sa transformation.
+
+25
+
+817.024.1
 Art. 53
+
+Denrées alimentaires et objets usuels
 
 Lait et produits laitiers provenant d’autres mammifères
 
 1 Les art. 46 à 52 à l’exception de l’art. 48, al. 3, s’appliquent par analogie aux laits
 
 provenant d’autres mammifères et aux produits laitiers qui en sont dérivés.
-25
-
-817.024.1
-
-Denrées alimentaires et objets usuels
-
 2 Si le lait ne peut pas être soumis à un traitement par la chaleur pour des raisons de
 
 technique de production, notamment le lait de jument, la personne responsable doit
@@ -1817,6 +1821,13 @@ Procédure de fabrication des ovoproduits
 
 en particulier en veillant à séparer de façon appropriée cette opération des autres.
 2 Les œufs fêlés doivent être transformés dès que possible.
+
+26
+
+O du DFI sur l’hygiène
+
+817.024.1
+
 3 Le contenu des œufs ne doit pas être extrait par centrifugation ni écrasement. De
 
 même, il est interdit d’utiliser la centrifugation des coquilles vides pour extraire des
@@ -1825,12 +1836,6 @@ résidus de blancs d’œufs destinés à la consommation humaine.
 
 possible, à une transformation visant à éliminer les risques microbiologiques ou à les
 ramener à un niveau acceptable. Un lot dont la transformation a été insuffisante peut
-26
-
-O du DFI sur l’hygiène
-
-817.024.1
-
 être soumis sans délai à un nouveau traitement dans le même établissement, à condition qu’il le rende propre à la consommation.
 5 La transformation visée à l’al. 4 n’est pas requise pour le blanc d’œuf servant à la
 
@@ -1867,7 +1872,17 @@ Art. 59
 Principe
 
 Pour les exploitations d’estivage dans lesquelles le lait est transformé, les dispositions du présent chapitre priment les art. 7, 9, 13, 14, 20 et 48.
+
+10
+
+RS 817.022.108
+
+27
+
+817.024.1
 Art. 60
+
+Denrées alimentaires et objets usuels
 
 Dispositions particulières s’appliquant aux locaux des exploitations
 d’estivage
@@ -1876,16 +1891,6 @@ d’estivage
 
 en lien avec du lait ou des produits laitiers, notamment des locaux de transformation,
 de maturation ou d’entreposage, doivent être conçus et agencés de manière à garantir
-10
-
-RS 817.022.108
-
-27
-
-817.024.1
-
-Denrées alimentaires et objets usuels
-
 les bonnes pratiques d’hygiène des denrées alimentaires et à éviter toute contamination pendant et entre les opérations.
 2 Ils doivent en particulier satisfaire aux exigences suivantes:
 
@@ -1939,18 +1944,17 @@ matériaux résistants à la corrosion et être faciles à nettoyer.
 
 exploitations d’estivage dans lesquelles le local de transformation est également
 utilisé pour cuisiner et pour manger. Dans ces exploitations, les espaces servant à la
-transformation du lait doivent être clairement distincts des espaces où l’on cuisine et
-mange.
-7 La transformation traditionnelle effectuée dans un chaudron suspendu au-dessus du
-
-feu est autorisée.
-
 28
 
 O du DFI sur l’hygiène
 
 817.024.1
 
+transformation du lait doivent être clairement distincts des espaces où l’on cuisine et
+mange.
+7 La transformation traditionnelle effectuée dans un chaudron suspendu au-dessus du
+
+feu est autorisée.
 8 Lorsque du bois est utilisé comme combustible dans le local de transformation,
 
 l’empilement de bois de chauffage dans ce local est autorisé.
@@ -2010,15 +2014,15 @@ lien avec des denrées alimentaires.
 3 Si, dans une exploitation d’estivage, une même personne est chargée de la traite et
 
 de la transformation du lait, elle doit séparer les opérations dans le temps, changer
-de vêtements, appliquer les règles d’hygiène des mains et d’autres mesures appropriées afin de garantir la réalisation hygiénique des activités en lien avec les denrées
-alimentaires.
-
 29
 
 817.024.1
-Art. 65
 
 Denrées alimentaires et objets usuels
+
+de vêtements, appliquer les règles d’hygiène des mains et d’autres mesures appropriées afin de garantir la réalisation hygiénique des activités en lien avec les denrées
+alimentaires.
+Art. 65
 
 Transformation du lait dans les exploitations d’estivage
 
@@ -2068,9 +2072,6 @@ santé publique lié à cette bactérie.
 
 procédures fondées sur les principes HACCP ou d’autres mesures de contrôle
 d’hygiène, elle procède, le cas échéant, à des analyses fondées sur les critères microbiologiques définis à l’annexe 1, parties 1 et 2.
-4 Pour le contrôle des bonnes pratiques, la personne responsable est tenue de procéder au contrôle des valeurs indicatives des produits fabriqués, transformés ou préparés pendant toute leur durée de conservation, conformément aux guides par branche
-d’activité selon l’art. 80 ODAlOUs. Si la branche n’a fixé aucune valeur indicative,
-les valeurs indicatives énoncées à l’annexe 1, partie 3, s’appliquent aux établissements de commerce de détail.
 
 30
 
@@ -2078,6 +2079,9 @@ O du DFI sur l’hygiène
 
 817.024.1
 
+4 Pour le contrôle des bonnes pratiques, la personne responsable est tenue de procéder au contrôle des valeurs indicatives des produits fabriqués, transformés ou préparés pendant toute leur durée de conservation, conformément aux guides par branche
+d’activité selon l’art. 80 ODAlOUs. Si la branche n’a fixé aucune valeur indicative,
+les valeurs indicatives énoncées à l’annexe 1, partie 3, s’appliquent aux établissements de commerce de détail.
 5 Les établissements qui n’utilisent aucun guide de branche d’activité sont tenus de
 
 développer et de respecter un concept de bonnes pratiques équivalent, adapté à
@@ -2127,6 +2131,12 @@ une fois tous les quatorze jours pour les analyses portant sur E. coli et les
 germes aérobies mésophiles si des résultats satisfaisants ont été obtenus six
 semaines d’affilée;
 
+31
+
+817.024.1
+
+Denrées alimentaires et objets usuels
+
 b.
 
 une fois tous les quatorze jours pour les analyses portant sur Salmonella si
@@ -2137,12 +2147,7 @@ c.
 deux fois par an pour les analyses portant sur Salmonella dans la viande hachée et dans les préparations de viande à base de poulet de chair d’origine
 suisse;
 
-31
-
-817.024.1
 d.
-
-Denrées alimentaires et objets usuels
 
 deux fois par an pour les analyses portant sur Salmonella typhimurium et
 Salmonella enteritidis dans la viande fraîche de poulet de chair d’origine
@@ -2180,7 +2185,20 @@ Analyses de tendances
 
 La personne responsable est tenue d’analyser l’évolution des résultats de ces analyses microbiologiques. Lorsqu’une évolution approchant des résultats insatisfaisants est observée, elle doit prendre sans retard des mesures appropriées en vue de
 prévenir l’apparition de risques microbiologiques.
+
+11
+
+32
+
+Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
+
+O du DFI sur l’hygiène
+
 Art. 71
+
+817.024.1
 
 Résultats insatisfaisants
 
@@ -2188,11 +2206,6 @@ Résultats insatisfaisants
 
 résultats insatisfaisants, la personne responsable prend les mesures correctives
 définies dans le cadre de l’autocontrôle et les mesures suivantes:
-
-11
-
-32
-
 a.
 
 elle doit découvrir la cause des résultats insatisfaisants en vue de prévenir la
@@ -2202,23 +2215,14 @@ b.
 
 lorsque les analyses fondées sur les critères de sécurité des denrées alimentaires définis à l’annexe 1, partie 1 donnent des résultats insatisfaisants, le
 produit ou le lot de denrées alimentaires doit être retiré du marché ou rappelé
-
-Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-
-O du DFI sur l’hygiène
-
-817.024.1
-
 selon l’art. 84 ODAlOUs; cependant, les produits déjà mis sur le marché, qui
 n’en sont pas encore au stade de la vente au détail, peuvent être soumis à une
 transformation supplémentaire destinée à éliminer le risque considéré; ce
 traitement ne peut être effectué que par un établissement du secteur alimentaire autre qu’un établissement de commerce de détail;
+
 c.
 
-si les résultats insatisfaisants concernant les critères d’hygiène des procédés
-sont insatisfaisants, les mesures prévues à l’annexe 1, partie 2, doivent être
-prises;
+si les résultats concernant les critères d’hygiène des procédés sont insatisfaisants, les mesures prévues à l’annexe 1, partie 2, doivent être prises;
 
 d.
 
@@ -2252,6 +2256,10 @@ Art. 73
 Abrogation d’autres actes
 
 Sont abrogées:
+
+12
+13
+
 a.
 
 l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène12;
@@ -2261,7 +2269,15 @@ b.
 l’ordonnance du DFI du 11 mai 2009 sur la transformation hygiénique du
 lait dans les exploitations d’estivage13.
 
+[RO 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
+[RO 2009 2395]
+
+33
+
+817.024.1
 Art. 74
+
+Denrées alimentaires et objets usuels
 
 Disposition transitoire
 
@@ -2273,17 +2289,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
-12
-13
+34
 
-[RO 2005 6521, 2006 5129, 2008 1167 6125, 2009 2393, 2010 4773, 2013 5307]
-[RO 2009 2395]
-
-33
+O du DFI sur l’hygiène
 
 817.024.1
-
-Denrées alimentaires et objets usuels
 
 Annexe 114
 (art. 3, al. 2, let. b, 5, al. 1, 24, al. 2, 66, al. 3 et 4, 67, al. 1 et 2, 71, al. 1, et 74)
@@ -2316,14 +2326,14 @@ Partie 4 Dispositions relatives au prélèvement d’échantillons de germes
 
 14
 
-34
-
 Mise à jour selon le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
-1er mai 2018 (RO 2018 1339).
+1er mai 2018 (RO 2018 1339). Erratum du 30 oct. 2018 (RO 2018 3795).
+
+35
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Partie 1
 
@@ -2385,7 +2395,8 @@ médicales spéciales17
 16
 
 Pour les numéros 1.1–1.25, 1.27a et 1.28: m = M
-La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 En temps normal, des essais périodiques fondés sur ce critère ne sont pas utiles pour les denrées alimentaires prêtes à la consommation suivantes:
 – denrées alimentaires ayant fait l’objet d’un traitement thermique ou d’une autre transformation efficace pour éliminer Listeria monocytogenes, lorsque la
 recontamination n’est pas possible après la transformation (par ex. les produits traités thermiquement dans leur emballage final);
@@ -2398,11 +2409,11 @@ recontamination n’est pas possible après la transformation (par ex. les produ
 
 17
 
-35
+36
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -2412,7 +2423,7 @@ Catégorie de denrées alimentaires
 19
 20
 
-36
+37
 
 Microorganismes/toxines,
 métabolites
@@ -2474,7 +2485,7 @@ de conservation.
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -2571,13 +2582,13 @@ appartiennent automatiquement à cette catégorie. D’autres catégories de den
 
 23
 
-37
+38
 
 M
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -2689,7 +2700,7 @@ leur durée de conservation
 
 1.10 Gélatine et collagène
 
-38
+39
 
 Salmonella
 
@@ -2697,7 +2708,7 @@ M
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -2719,8 +2730,8 @@ c
 
 m
 
-1.11 Fromages, beurre et crème
 Salmonella
+1.11 Fromages, beurre et crème
 fabriqués à partir de lait cru
 ou de lait soumis à un traitement par la chaleur à une
 température inférieure à celle
@@ -2793,7 +2804,7 @@ leur durée de conservation
 24
 25
 
-39
+40
 
 M
 
@@ -2803,7 +2814,7 @@ Uniquement les glaces comestibles qui contiennent des matières premières d’o
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -2925,7 +2936,7 @@ leur durée de conservation
 
 26
 
-40
+41
 
 Salmonella
 
@@ -2935,7 +2946,7 @@ Sont exceptés les germes qui ont subi un traitement efficace pour éliminer Sal
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -3013,7 +3024,7 @@ leur durée de conservation
 
 27
 
-41
+42
 
 M
 
@@ -3021,7 +3032,7 @@ Référence: laboratoire communautaire de référence pour les staphylocoques à
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -3091,7 +3102,7 @@ vaire
 29
 30
 
-42
+43
 
 M
 
@@ -3104,7 +3115,7 @@ Chaque unité d’échantillon comprend un nombre minimal d’animaux différent
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -3181,7 +3192,7 @@ leur durée de conservation
 
 36
 
-43
+44
 
 Notamment les espèces des familles: Scombridae, Clupeidae, Engraulidae, Coryfenidae, Pomatomidae et Scombraesosidae.
 Les différents échantillons peuvent être prélevés au niveau du commerce de détail. Dans ce cas, la disposition prévue par l’art. 5 de l’ordonnance du … sur
@@ -3200,7 +3211,7 @@ merlangus). J. AOAC Internat. 1999, 82, 1097 à 1101.
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -3281,7 +3292,7 @@ leur durée de conservation
 42
 43
 
-44
+45
 
 M
 
@@ -3296,7 +3307,7 @@ développent et destiné à être consommé comme denrée alimentaire, avec la g
 Sont exceptés les germes qui ont subi un traitement efficace pour éliminer Salmonella spp. et STEC.
 Les dispositions figurant dans la partie 3 s’appliquent à l’échantillonnage et à l’analyse des germes.
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 817.024.1
 
@@ -3336,7 +3347,7 @@ E. coli dans les mollusques bivalves, les échinodermes, les tuniciers et les ga
 
 44
 
-45
+46
 
 –
 
@@ -3350,7 +3361,7 @@ deux des cinq valeurs observées sont > 230 NPP/100 g de chair et de liquide int
 
 Les résultats des analyses peuvent aussi être utilisés pour démontrer l’efficacité de l’application des principes HACCP ou des bonnes pratiques d’hygiène.
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 817.024.1
 
@@ -3385,7 +3396,7 @@ qualité insatisfaisante lorsque la présence de la bactérie est détectée dan
 Histamine dans les produits de la pêche:
 –
 
-46
+47
 
 dans les produits de la pêche provenant d’espèces de poissons présentant une teneur élevée en histidine, sauf dans la sauce de poisson produite par fermentation de produits de la pêche:
 – qualité satisfaisante lorsque les exigences suivantes sont remplies:
@@ -3400,7 +3411,7 @@ ou plusieurs valeurs observées sont > M;
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Partie 2
 
@@ -3427,36 +3438,9 @@ d’équidés47
 46
 47
 
-47
+48
 
 Microorganismes
-
-Plan d’échantillonnage
-
-Limites45
-
-n
-
-m
-
-M
-
-Nombre de colonies aérobies
-mésophiles
-
-3,5 log
-UFC/cm2
-log moyen
-quotidien
-
-Enterobacteriaceae
-
-1,5 log
-UFC/cm2
-log moyen
-quotidien
-
-c
 
 Méthode d’ana- Stade d’application
 lyse de référence46 du critère
@@ -3494,14 +3478,42 @@ Améliorations de l’hygiène
 de l’abattage et réexamen des
 contrôles de procédé
 
+Plan d’échantillonnage
+
+Limites45
+
+n
+
+m
+
+M
+
+Nombre de colonies aérobies
+mésophiles
+
+3,5 log
+UFC/cm2
+log moyen
+quotidien
+
+Enterobacteriaceae
+
+1,5 log
+UFC/cm2
+log moyen
+quotidien
+
+c
+
 Pour les numéros 2.1.3 à 2.1.5: m = M
-La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout
 d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -3622,7 +3634,7 @@ de biosécurité dans les exploitations d’origine
 49
 50
 
-48
+49
 
 Ces limites (m et M) ne s’appliquent qu’aux échantillons prélevés par la méthode destructive. La valeur log moyenne quotidienne est calculée en prenant tout
 d’abord une valeur log de chacun des différents résultats d’analyse et en calculant ensuite la moyenne de ces valeurs logs.
@@ -3633,7 +3645,7 @@ matière de réduction de la prévalence des salmonelles.
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -3704,7 +3716,7 @@ UFC/g
 53
 54
 
-49
+50
 
 5
 
@@ -3721,8 +3733,8 @@ le ressuage
 ISO 4833-1
 
 Fin du procédé de Améliorations de l’hygiène de
-fabrication
 production et améliorations de
+fabrication
 la sélection et/ou de l’origine
 des matières premières
 
@@ -3736,7 +3748,7 @@ heures.
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -3791,8 +3803,8 @@ UFC/g
 ISO 4833-1
 
 Fin du procédé de Améliorations de l’hygiène de
-fabrication
 production et améliorations de
+fabrication
 la sélection et/ou de l’origine
 des matières premières
 
@@ -3806,8 +3818,8 @@ E. coli56
 ou 2
 
 Fin du procédé de Améliorations de l’hygiène de
-production et améliorations de
 fabrication
+production et améliorations de
 la sélection et/ou de l’origine
 des matières premières
 
@@ -3838,13 +3850,13 @@ Les résultats des analyses révèlent la qualité microbiologique du procédé 
 56
 57
 
-50
+51
 
 E. coli est utilisé ici comme indicateur de contamination fécale.
 E. coli est utilisé ici comme indicateur de contamination fécale.
 E. coli est utilisé ici comme indicateur de contamination fécale.
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 817.024.1
 
@@ -3885,7 +3897,7 @@ Les résultats des différents échantillons groupés sont exprimés en nombre U
 moyenne quotidienne.
 Nombre d’E. coli et de colonies aérobies mésophiles dans la viande hachée, les préparations de viande et la viande séparée mécaniquement:
 
-51
+52
 
 –
 
@@ -3901,7 +3913,7 @@ qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M o
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 2.2
 
@@ -3936,7 +3948,7 @@ subi un traitement thermique
 60
 61
 
-52
+53
 
 Microorganismes
 
@@ -3972,20 +3984,21 @@ de fabrication
 
 Pendant le procé- Améliorations de l’hygiène de
 dé de fabrication, la production et de la sélection
-au moment où
 des matières premières.
+au moment où
 l’on prévoit le
 nombre d’E. coli
 le plus élevé
 
 Pour les numéros 2.2.1, 2.2.8, 2.2.10 et 2.2.11: m = M
-La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 Ce critère ne s’applique pas aux produits destinés à être encore transformés dans le secteur alimentaire.
 E. coli est utilisée ici comme indicateur du niveau d’hygiène.
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -4036,7 +4049,7 @@ un traitement thermique
 63
 64
 
-53
+54
 
 Méthode d’analyse Stade d’application
 de référence
@@ -4068,7 +4081,7 @@ risque de contamination par entérotoxines staphylococciques.
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Catégorie de denrées alimentaires
 
@@ -4182,7 +4195,7 @@ d’une recherche des entérotoxines staphylococciques.
 66
 67
 
-54
+55
 
 5
 
@@ -4195,7 +4208,7 @@ Ce critère ne s’applique pas aux produits destinés à être encore transform
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -4246,7 +4259,7 @@ six mois
 
 70
 
-55
+56
 
 5
 
@@ -4310,7 +4323,7 @@ Des analyses en parallèle doivent être réalisées pour les Enterobacteriaceae
 une telle corrélation entre Enterobacteriaceae et Cronobacter spp. (E. sakazakii).
 1 ml d’inoculum est déposé sur une boîte de Petri d’un diamètre de 140 mm ou sur trois boîtes de Petri d’un diamètre de 90 mm.
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 817.024.1
 
@@ -4343,7 +4356,7 @@ qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M o
 Présomption de Bacillus cereus dans les préparations déshydratées pour nourrissons et des denrées alimentaires diététiques déshydratées destinées
 à des fins médicales spéciales pour nourrissons de moins de six mois:
 
-56
+57
 
 –
 
@@ -4359,7 +4372,7 @@ qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M o
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 2.3
 
@@ -4415,7 +4428,7 @@ Enterobacteriaceae dans les ovoproduits:
 
 71
 
-57
+58
 
 –
 
@@ -4429,11 +4442,12 @@ qualité acceptable lorsqu’un maximum de c/n valeurs se situe entre m et M, et
 
 qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M ou lorsque plus de c/n valeurs se situent entre m et M.
 
-La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 2.4
 
@@ -4517,7 +4531,7 @@ Staphylocoques à coagulase positive dans les produits décortiqués et décoqui
 
 72
 
-58
+59
 
 –
 
@@ -4530,11 +4544,12 @@ qualité acceptable lorsqu’un maximum de c/n valeurs se situe entre m et M, et
 –
 
 qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M ou lorsque plus de c/n valeurs se situent entre m et M.
-La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 2.5
 
@@ -4606,7 +4621,7 @@ E. coli dans les fruits et légumes prédécoupés prêts à la consommation et 
 
 73
 
-59
+60
 
 –
 
@@ -4620,11 +4635,12 @@ qualité acceptable lorsqu’un maximum de c/n valeurs se situe entre m et M, et
 
 qualité insatisfaisante lorsqu’une ou plusieurs valeurs observées sont > M ou lorsque plus de c/n valeurs se situent entre m et M.
 
-La version la plus récente de la norme doit être utilisée. Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La version la plus récente de la norme doit être utilisée. Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 
 817.024.1
 
-Denrées alimentaires et objets usuels
+O du DFI sur l’hygiène
 
 Partie 3
 3.1
@@ -4698,7 +4714,7 @@ Produits prêts à la consommation,
 autres que ceux des points 3.2.4 ou 3.2.5
 (produits mélangés)
 
-60
+61
 
 Germes aérobies mésophiles
 Enterobacteriaceae
@@ -4728,7 +4744,7 @@ contenant des ingrédients fermentés.
 
 817.024.1
 
-O du DFI sur l’hygiène
+Denrées alimentaires et objets usuels
 
 Produit
 
@@ -4785,13 +4801,13 @@ Staphylocoques à coagulase positive
 100/g
 100/g
 
-61
+62
 
 Remarques
 
-817.024.1
+O du DFI sur l’hygiène
 
-Denrées alimentaires et objets usuels
+817.024.1
 
 Partie 4
 Dispositions particulières s’appliquant à l’échantillonnage et
@@ -4836,7 +4852,7 @@ aussi des étapes dans le processus de production, qui réduit le risque
 microbiologique, et que
 b. des données rétrospectives confirment que, pendant les derniers six
 mois, tous les lots des différents types de germes produits dans
-l’établissement respectent les critères de sécurité des denrées alimentaires prévus aux ch. 1.18 et 1.27 de l’annexe 1, partie 1.
+l’établissement respectent les critères de sécurité des denrées alimentaires prévus aux ch. 1.18 et 1.29 de l’annexe 1, partie 1.
 
 4.3.
 
@@ -4852,27 +4868,32 @@ de germination.
 
 4.3.2
 
-Les échantillons de germes doivent être analysés conformément aux exigences prévues aux ch. 1.18 et 1.27 de l’annexe 1, partie 1.
+Les échantillons de germes doivent être analysés conformément aux exigences prévues aux ch. 1.18 et 1.29 de l’annexe 1, partie 1.
 
-62
-
-O du DFI sur l’hygiène
+63
 
 817.024.1
+
+Denrées alimentaires et objets usuels
 
 4.3.3
 
 Toutefois, lorsqu’un établissement producteur de germes dispose d’un plan
 d’échantillonnage, comprenant des procédures d’échantillonnage et des
-points de prélèvement des eaux d’irrigation usées, il peut remplacer le prélèvement d’échantillons conformément aux exigences prévues aux ch. 1.18 et
-1.27 de l’annexe 1, partie 1, par l’analyse de cinq échantillons de 200 ml
-d’eau utilisée pour l’irrigation des germes. Dans ce cas, les exigences susmentionnées s’appliquent à l’analyse de l’eau utilisée pour l’irrigation des
-germes, avec la limite de détection dans 200 ml.
+points de prélèvement des eaux d’irrigation usées, il peut remplacer le
+prélèvement d’échantillons conformément aux exigences prévues aux
+ch. 1.18 et 1.29 de l’annexe 1, partie 1, par l’analyse de cinq échantillons de
+200 ml d’eau utilisée pour l’irrigation des germes. Dans ce cas, les exigences
+susmentionnées s’appliquent à l’analyse de l’eau utilisée pour l’irrigation
+des germes, avec la limite de détection dans 200 ml.
 
 4.3.4
 
-Lors de la première analyse d’un lot de graines, les établissements ne pourront mettre les germes sur le marché que si les résultats de l’analyse microbiologique sont conformes aux ch. 1.18 et 1.27 de l’annexe 1, partie 1, ou, si
-le résultat de l’analyse de l’eau d’irrigation usée est négatif dans 200 ml.
+Lors de la première analyse d’un lot de graines, les établissements ne
+pourront mettre les germes sur le marché que si les résultats de l’analyse
+microbiologique sont conformes aux ch. 1.18 et 1.29 de l’annexe 1, partie 1,
+ou, si le résultat de l’analyse de l’eau d’irrigation usée est négatif dans
+200 ml.
 
 4.4.
 
@@ -4894,14 +4915,13 @@ aussi des étapes dans le processus de production, qui réduit le risque
 microbiologique, et que
 b. des données rétrospectives confirment que, pendant les derniers six
 mois, tous les lots des différents types de germes produits dans
-l’établissement respectent les critères de sécurité des denrées alimentaires prévus à l’annexe 1, partie 1, ch. 1.18 et 1.27.
+l’établissement respectent les critères de sécurité des denrées alimentaires prévus à l’annexe 1, partie 1, ch. 1.18 et 1.29.
 
-63
+64
+
+O du DFI sur l’hygiène
 
 817.024.1
-
-Denrées alimentaires et objets usuels
-
 Annexe 2
 (art. 25, al. 7)
 
@@ -4954,14 +4974,16 @@ thermomètre aisément visible.
 
 74
 
-64
+Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
 
-Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-
-O du DFI sur l’hygiène
+65
 
 817.024.1
+
+Denrées alimentaires et objets usuels
+
 Annexe 3
 (art. 66, al. 2)
 
@@ -5007,10 +5029,4 @@ raisonnablement prévisibles.
 Les études susmentionnées doivent tenir compte de la variabilité inhérente
 au produit, aux microorganismes concernés et aux conditions de transformation et d’entreposage.
 
-65
-
-817.024.1
-
 66
-
-Denrées alimentaires et objets usuels
