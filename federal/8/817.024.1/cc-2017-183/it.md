@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui requisiti igienici per il trattamento delle derrate alimentari (Ordinanza del DFI sui requisiti igienici, ORI)"
 short: "ORI"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20180501-it-pdf-a.pdf"
+version: "2018-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20181030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20181030-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sui requisiti igienici per il trattamento delle derrate
 alimentari
 (Ordinanza del DFI sui requisiti igienici, ORI)
-del 16 dicembre 2016 (Stato 1° maggio 2018)
+del 16 dicembre 2016 (Stato 30 ottobre 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoversi 4 e 5 e 95 capoverso 3 dell’ordinanza del 16 dicembre
@@ -1606,16 +1606,18 @@ basate sui principi HACCP.
 4 Nelle aziende che fabbricano prodotti a base di latte crudo, l’applicazione di ade-
 
 guati procedimenti deve garantire in ogni momento la sicurezza delle derrate alimentari.
-
 8
+
 9
 
 24
 
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a
+pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70,
+8404 Winterthur; www.snv.ch.
+I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a
+pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70,
+8404 Winterthur; www.snv.ch.
 
 O del DFI sui requisiti igienici
 
@@ -2113,8 +2115,9 @@ derrate alimentari conformemente all’articolo 84 ODerr. I prodotti immessi
 sul mercato che non hanno ancora raggiunto lo stadio della vendita al dettaglio possono essere sottoposti a un’ulteriore trasformazione destinata a eliminare il rischio in questione. Questo trattamento può essere eseguito soltanto da un’azienda alimentare che non appartiene al livello della vendita al
 dettaglio;
 
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a
+pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70,
+8404 Winterthur; www.snv.ch.
 
 O del DFI sui requisiti igienici
 
@@ -2219,7 +2222,7 @@ Parte 4 Disposizioni sulla campionatura dei germogli
 34
 
 Aggiornato dal n. I dellʼO dellʼUSAV del 12 mar. 2018, in vigore dal 1° mag. 2018
-(RU 2018 1339).
+(RU 2018 1339). Correzione del 30 ott. 2018 (RU 2018 3795).
 
 817.024.1
 
@@ -2279,8 +2282,8 @@ e a fini medici speciali17
 16
 
 Per i numeri 1.1–1.25, 1.27a e 1.28: m = M
-Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Unʼanalisi regolare relativa a questo criterio è priva di utilità in circostanze normali per le seguenti derrate alimentari pronte al consumo:
 – derrate alimentari sottoposte a un trattamento termico o ad altra trasformazione per eliminare la Listeria monocytogenes, se dopo il trattamento non è possibile una ricontaminazione (p. es. prodotti sottoposti a trattamento termico al momento del confezionamento finale);
 – frutta e verdura fresca non tagliata e non trasformata, esclusi i germogli;
@@ -3159,8 +3162,8 @@ Fase di applicazione del criterio
 M
 
 Per i numeri 1.1–1.25, 1.27a e 1.28: m = M
-Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Si applica la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Questo criterio si applica alla carne fresca di esemplari da riproduzione di Gallus gallus, galline ovaiole, polli da ingrasso e branchi di tacchini da riproduzione
 e da ingrasso.
 Incluso il ceppo monofasico di Salmonella typhimurium con formula 1,4,[5],12:i:-.
@@ -3358,8 +3361,8 @@ igieniche durante la macellazione e revisione dei controlli del
 processo
 
 Per i numeri 2.1.3–2.1.5: m = M
-Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 I valori limite (m e M) si applicano unicamente ai campioni prelevati con metodo distruttivo. Il log medio giornaliero è determinato prendendo un valore log di
 ciascun risultato delle singole analisi e calcolandone la media.
 
@@ -3602,8 +3605,8 @@ M
 UFC/g
 
 Per i numeri 2.1.3–2.1.5: m = M
-Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Qualora venga rilevata Salmonella spp., vengono poi sierotipizzati gli isolati Salmonella typhimurium e Salmonella enteritidis al fine di verificare se soddisfano
 il criterio microbiologico di cui alla parte 1 numero 1.28.
 Numero di campioni in cui si rileva la presenza di salmonella. Il valore c va adeguato in base ai progressi compiuti nel ridurre la prevalenza della salmonella.
@@ -3862,8 +3865,8 @@ il più alto numero prime
 di E. coli
 
 Per i numeri 2.2.1, 2.2.8, 2.2.10 e 2.2.11: m = M
-Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Deve essere applicata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Il criterio non si applica ai prodotti destinati a essere ulteriormente trasformati nellʼindustria alimentare.
 E. coli è qui utilizzato come indicatore del livello dʼigiene.
 
@@ -4304,8 +4307,8 @@ accettabile, se il numero massimo di c/n valori è compreso tra m e M e i restan
 
 insoddisfacente, se uno o più valori osservati sono superiori a M o più di c/n valori sono compresi tra m e M.
 
-Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 817.024.1
 
@@ -4391,8 +4394,8 @@ Stafilococchi coagulasi-positivi in crostacei e molluschi cotti e sgusciati:
 60
 
 soddisfacente, se tutti i valori osservati sono pari o inferiori a m;
-Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 817.024.1
 
@@ -4485,8 +4488,8 @@ soddisfacente, se tutti i valori osservati sono pari o inferiori a m;
 
 accettabile, se il numero massimo di c/n valori è compreso tra m e M e i restanti valori osservati sono pari o inferiori a m;
 
-Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione svizzera di
-normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Deve essere utilizzata la versione più recente della norma. I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 817.024.1
 
@@ -4686,7 +4689,9 @@ microbiologica, che nel processo di produzione può precedere la germinazione, �
 È possibile rinunciare all’analisi preliminare su un lotto di semi se:
 a. la competente autorità di esecuzione ha accertato che l’azienda attua un
 sistema di gestione della sicurezza alimentare che, nel processo di produzione, prevede fasi in grado di ridurre il rischio microbiologico; e
-b. i dati storici dimostrano che, negli ultimi sei mesi, tutte le partite dei diversi tipi di germogli fabbricati dall’azienda rispettano i criteri di sicurezza alimentare di cui all’allegato 1 parte 1 numeri 1.18 e 1.27.
+b. i dati storici dimostrano che, negli ultimi sei mesi, tutte le partite dei
+diversi tipi di germogli fabbricati dall’azienda rispettano i criteri di
+sicurezza alimentare di cui all’allegato 1 parte 1 numeri 1.18 e 1.29.
 
 4.3.
 
@@ -4702,11 +4707,11 @@ di 48 ore dopo l’inizio del processo di germinazione.
 4.3.2
 
 I campioni di germogli devono essere analizzati in conformità ai requisiti di
-cui all’allegato 1 parte 1 numeri 1.18 e 1.27.
+cui all’allegato 1 parte 1 numeri 1.18 e 1.29.
 
 4.3.3
 
-Tuttavia, un’azienda produttrice di germogli avente un piano di campionatura che indichi le procedure di campionatura e i punti di prelievo del campione dell’acqua d’irrigazione usata, può sostituire le prescrizioni di campionatura di cui all’allegato 1 parte 1 numeri 1.18 e 1.27 con l’analisi di cinque
+Tuttavia, un’azienda produttrice di germogli avente un piano di campionatura che indichi le procedure di campionatura e i punti di prelievo del campione dell’acqua d’irrigazione usata, può sostituire le prescrizioni di campionatura di cui all’allegato 1 parte 1 numeri 1.18 e 1.29 con l’analisi di
 
 64
 
@@ -4714,14 +4719,15 @@ O del DFI sui requisiti igienici
 
 817.024.1
 
-campioni di 200 ml dell’acqua utilizzata per l’irrigazione dei germogli. In
-questo caso, all’analisi dell’acqua che era stata usata per irrigare i germogli
-si applicano i suddetti requisiti con il limite di assenza in 200 ml.
+cinque campioni di 200 ml dell’acqua utilizzata per l’irrigazione dei germogli. In questo caso, all’analisi dell’acqua che era stata usata per irrigare i
+germogli si applicano i suddetti requisiti con il limite di assenza in 200 ml.
 4.3.4
 
 Quando una partita di semi viene analizzata per la prima volta, le aziende
-possono commercializzare i germogli soltanto se i risultati delle analisi microbiologiche soddisfano i requisiti di cui all’allegato 1 parte 1 numeri 1.18
-e 1.27 o il limite di assenza in 200 ml se analizzano l’acqua usata per l’irrigazione.
+possono commercializzare i germogli soltanto se i risultati delle analisi
+microbiologiche soddisfano i requisiti di cui all’allegato 1 parte 1 numeri
+1.18 e 1.29 o il limite di assenza in 200 ml se analizzano l’acqua usata per
+l’irrigazione.
 
 4.4.
 
@@ -4738,7 +4744,9 @@ trovare E. coli produttori di tossine Shiga (STEC) e Salmonella spp. è maggiore
 La frequenza della campionatura può essere ridotta se:
 a. la competente autorità di esecuzione ha accertato che l’azienda attua un
 sistema di gestione della sicurezza alimentare che, nel processo di produzione, prevede fasi in grado di ridurre il rischio microbiologico; e
-b. i dati storici dimostrano che, negli ultimi sei mesi, tutte le partite dei diversi tipi di germogli fabbricati dall’azienda rispettano i criteri di sicurezza alimentare di cui all’allegato 1 parte 1 numeri 1.18 e 1.27.
+b. i dati storici dimostrano che, negli ultimi sei mesi, tutte le partite dei
+diversi tipi di germogli fabbricati dall’azienda rispettano i criteri di
+sicurezza alimentare di cui all’allegato 1 parte 1 numeri 1.18 e 1.29.
 
 65
 
@@ -4800,8 +4808,9 @@ termometro facilmente visibile.
 
 66
 
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a
+pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70,
+8404 Winterthur; www.snv.ch.
 
 O del DFI sui requisiti igienici
 

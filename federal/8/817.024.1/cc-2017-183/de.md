@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/183"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV)"
 short: "HyV"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20180501-de-pdf-a.pdf"
+version: "2018-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/183/20181030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-183-20181030-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über die Hygiene beim Umgang mit Lebensmitteln
 (Hygieneverordnung EDI, HyV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2018)
+vom 16. Dezember 2016 (Stand am 30. Oktober 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absätze 4 und 5 und 95 Absatz 3 der Lebensmittel- und
@@ -274,7 +274,7 @@ a.
 Die Bodenbeläge sind in einwandfreiem Zustand zu halten und müssen
 leicht zu reinigen und erforderlichenfalls zu desinfizieren sein. Sie müssen
 wasserundurchlässig, wasserabstossend und abriebfest sein und aus nichttoxischem Material bestehen. Gegebenenfalls müssen sie ein geeignetes Abflusssystem aufweisen. Die verantwortliche Person kann gegenüber der zuständigen kantonalen Vollzugsbehörde nachweisen, dass andere verwendete
-Materialien geeignet sind..
+Materialien geeignet sind.
 
 b.
 
@@ -1582,6 +1582,13 @@ Behandlung
 1 Milch gilt nur dann als genussfertig, wenn sie einer ausreichenden Behandlung
 
 unterzogen worden ist. Als ausreichend gelten:
+
+8
+
+9
+
+24
+
 a.
 
 eine Erhitzung auf mindestens 72 °C während 15 Sekunden oder Temperatur-Zeit-Relationen mit gleicher Wirkung, die zu einem negativen Phosphatase- und einem positiven Peroxidasetest führen (Pasteurisation), oder Erhitzung auf eine Temperatur zwischen 85 und 135 °C, die zusätzlich zu einem
@@ -1609,22 +1616,18 @@ d.
 andere Behandlungen, die zu einer mindestens gleichwertigen Haltbarkeit
 und Hygienisierung wie die unter Buchstabe a genannten Behandlungen führen.
 
-2 Milch darf vor der UHT-Behandlung oder der Sterilisation einer einmaligen Pas-
-
-teurisation unterzogen werden.
-
-8
-9
-
-24
-
-Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 Hygieneverordnung EDI
 
 817.024.1
 
+2 Milch darf vor der UHT-Behandlung oder der Sterilisation einer einmaligen Pas-
+
+teurisation unterzogen werden.
 3 Bei
 
 der Hitzebehandlung von Rohmilch und von Milchprodukten müssen die
@@ -1681,7 +1684,6 @@ Kolostrumbasis gelten die Artikel 46, 48 Absätze 1 und 2, 49 Absätze 1 und 3 s
 
 werden. In diesem Falle muss es nach Annahme im Verarbeitungsbetrieb bis zur
 Verarbeitung gefroren bleiben.
-
 25
 
 817.024.1
@@ -2110,7 +2112,8 @@ a.
 Sie muss die Ursache der unbefriedigenden Ergebnisse finden, um das erneute Auftreten der nicht akzeptablen mikrobiologischen Kontamination zu
 verhindern.
 
-Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 Hygieneverordnung EDI
 
@@ -2223,7 +2226,7 @@ Teil 4
 Bestimmungen über die Probenahme von Sprossen
 
 Bereinigt gemäss Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1339).
+(AS 2018 1339) und durch die Berichtigung vom 30. Okt. 2018 (AS 2018 3795).
 
 817.024.1
 
@@ -2281,7 +2284,8 @@ bestimmt sind17
 16
 
 Bei Nummern 1.1–1.25, 1.27a und 1.28: m = M
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Eine regelmässige Untersuchung anhand des Kriteriums ist unter normalen Umständen bei folgenden genussfertigen Lebensmitteln nicht sinnvoll:
 – bei Lebensmitteln, die einer Wärmebehandlung oder einer anderen Verarbeitung unterzogen wurden, durch die Listeria monocytogenes abgetötet werden,
 wenn eine erneute Kontamination nach der Verarbeitung nicht möglich ist (z. B. bei in der Endverpackung wärmebehandelten Erzeugnissen);
@@ -3342,7 +3346,8 @@ Schweinen48
 47
 
 Bei Nummern 2.1.3–2.1.5: m = M
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Die Grenzwerte (m und M) gelten nur für im destruktiven Verfahren entnommene Proben. Der tagesdurchschnittliche Log-Wert wird berechnet, indem zunächst ein Log-Wert jedes einzelnen Untersuchungsergebnisses ermittelt und dann der Durchschnitt dieser Log-Werte berechnet wird.
 Die Grenzwerte (m und M) gelten nur für im destruktiven Verfahren entnommene Proben. Der tagesdurchschnittliche Log-Wert wird berechnet, indem zunächst ein Log-Wert jedes einzelnen Untersuchungsergebnisses ermittelt und dann der Durchschnitt dieser Log-Werte berechnet wird.
 
@@ -3517,7 +3522,8 @@ der Auswahl und/oder der
 Herkunft der Rohstoffe
 
 Bei Nummern 2.1.3–2.1.5: m = M
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Wird Salmonella spp. nachgewiesen, werden die Isolate für den Nachweis von Salmonella typhimurium oder Salmonella enteritidis weiter serotypisiert, damit
 die Einhaltung des mikrobiologischen Kriteriums nach Teil 1 Nummer 1.28 verifiziert werden kann.
 Die Anzahl der Proben, in denen Salmonellen nachgewiesen wurden. Der Wert c ist zu überprüfen, damit die Fortschritte bei der Verringerung der Salmonellenprävalenz berücksichtigt werden können.
@@ -3778,7 +3784,8 @@ Verbesserungen in der Herstellungshygiene und bei der
 Auswahl der Rohstoffe Sofern
 
 Bei Nummern 2.2.1, 2.2.8, 2.2.10 und 2.2.11: m = M
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 Dieses Kriterium gilt nicht für Erzeugnisse, die zur weiteren Verarbeitung in der Lebensmittelindustrie bestimmt sind.
 E. coli wird hier als Hygieneindikator verwendet.
 In der Regel ist dies für Weichkäse und Halbhartkäse beim Prozessschritt «Käse vor Salzbad», für Hart- und Extrahartkäse beim Prozessschritt «Start Brennen»
@@ -4166,7 +4173,8 @@ akzeptabel, sofern die Höchstzahl der c/n-Werte zwischen m und M liegt und die 
 
 unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind oder mehr als c/n-Werte zwischen m und M liegen.
 
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 817.024.1
 
@@ -4251,7 +4259,8 @@ befriedigend, sofern alle gemessenen Werte ≤ m sind;
 
 akzeptabel, sofern die Höchstzahl der c/n-Werte zwischen m und M liegt und die übrigen gemessenen Werte ≤ m sind;
 
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 817.024.1
 
@@ -4341,7 +4350,8 @@ akzeptabel, sofern die Höchstzahl der c/n-Werte zwischen m und M liegt und die 
 
 unbefriedigend, sofern ein gemessener Wert oder mehrere gemessene Werte > M sind oder mehr als c/n-Werte zwischen m und M liegen.
 
-Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Es ist die neueste Fassung der Norm zu verwenden. Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 817.024.1
 
@@ -4521,7 +4531,7 @@ Produktionsprozess beinhaltet, mit dem das mikrobiologische Risiko
 gesenkt wird; und
 b. historische Daten belegen, dass alle Partien der verschiedenen in dem
 Betrieb erzeugten Arten von Sprossen während der letzten 6 Monate die
-im Anhang 1 Teil 1 Ziffern 1.18 und 1.27 aufgeführten Lebensmittelsicherheitskriterien erfüllen.
+im Anhang 1 Teil 1 Ziffern 1.18 und 1.29 aufgeführten Lebensmittelsicherheitskriterien erfüllen.
 
 4.3.
 
@@ -4537,7 +4547,7 @@ Keimvorgangs.
 4.3.2
 
 Die Sprossenproben sind nach den Vorgaben nach Anhang 1 Teil 1 Ziffern
-1.18 und 1.27 zu analysieren.
+1.18 und 1.29 zu analysieren.
 
 62
 
@@ -4550,13 +4560,13 @@ Hygieneverordnung EDI
 Sprossen erzeugende Betriebe, die einen Probenahmeplan mit entsprechenden Verfahren und mit Entnahmepunkten im benutzten Bewässerungswasser
 haben, können jedoch anstelle der Analyse nach den Bestimmungen für die
 Probenahme entsprechend den Vorgaben nach Anhang 1 Teil 1 Ziffern 1.18
-und 1.27 fünf Proben zu je 200 ml von Wasser analysieren, das für die Bewässerung der Sprossen verwendet wurde. In diesem Fall gelten die genannten Anforderungen für die Analyse des für die Bewässerung der Sprossen
+und 1.29 fünf Proben zu je 200 ml von Wasser analysieren, das für die Bewässerung der Sprossen verwendet wurde. In diesem Fall gelten die genannten Anforderungen für die Analyse des für die Bewässerung der Sprossen
 benutzten Wassers mit der Nachweisgrenze in 200 ml.
 
 4.3.4
 
 Bei der erstmaligen Untersuchung einer Partie von Samen dürfen die Betriebe nur Sprossen in Verkehr bringen, wenn die Ergebnisse der mikrobiologischen Analyse den Anforderungen nach Anhang 1 Teil 1 Ziffern 1.18 und
-1.27 genügen beziehungsweise wenn das Ergebnis der Analyse von benutztem Bewässerungswasser in 200 ml negativ ist.
+1.29 genügen beziehungsweise wenn das Ergebnis der Analyse von benutztem Bewässerungswasser in 200 ml negativ ist.
 
 4.4.
 
@@ -4579,7 +4589,7 @@ Produktionsprozess beinhaltet, mit dem das mikrobiologische Risiko
 gesenkt wird; und
 b. historische Daten belegen, dass alle Partien der verschiedenen in dem
 Betrieb erzeugten Arten von Sprossen während der letzten 6 Monate die
-im Anhang 1 Teil 1 Ziffern 1.18 und 1.27 aufgeführten Lebensmittelsicherheitskriterien erfüllen.
+im Anhang 1 Teil 1 Ziffern 1.18 und 1.29 aufgeführten Lebensmittelsicherheitskriterien erfüllen.
 
 63
 
@@ -4637,7 +4647,8 @@ durch ein leicht sichtbares Thermometer gemessen werden kann.
 
 64
 
-Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 Hygieneverordnung EDI
 
