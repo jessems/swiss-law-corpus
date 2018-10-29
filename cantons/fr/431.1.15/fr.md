@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2018/19 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2019/20 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2018-01-16"
-source: "https://www.lexfind.ch/tolv/32100/fr"
+version: "2018-10-30"
+source: "https://www.lexfind.ch/tolv/32101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
@@ -12,16 +12,16 @@ format: "pdf"
 431.1.15
 Ordonnance limitant le nombre de places d'études au niveau
 bachelor en sciences du sport et de la motricité à l'Université
-de Fribourg pour l'année académique 2018/19
-du 16.01.2018 (version entrée en vigueur le 16.01.2018)
+de Fribourg pour l'année académique 2019/20
+du 30.10.2018 (version entrée en vigueur le 30.10.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université;
 Considérant:
-En automne 2007, la Faculté des sciences de l'Université de Fribourg 1) a
+En automne 2007, la Faculté des sciences 1) de l'Université de Fribourg a
 ouvert des voies d'études de Bachelor of Science (BSc) en sciences du sport
 et de la motricité (SSM).
-Rattachées à la section de médecine, ces voies d'études suscitent un large
+Rattachées à la section de médecine, ces voies d'études rencontrent un large
 intérêt. Ainsi, au 30 avril de chaque année, près de 100 candidats et candi dates demandent leur admission pour l'année académique à venir. Cependant, les infrastructures sportives disponibles sur le plateau de Pérolles et
 dans ses environs ne permettent pas d'accueillir annuellement des volées de
 plus de 50 étudiants et étudiantes, compte tenu des normes de sécurité à respecter dans l'organisation des enseignements de la formation pratique et mé thodologique. Des mesures de limitation du nombre de places d'études sont
@@ -35,13 +35,13 @@ Champ d'application et but
 1
 La présente ordonnance s'applique à tous les candidats et toutes les candi dates qui souhaitent commencer un programme d'études de niveau bachelor
 en SSM (branche principale ou branche complémentaire) à l'Université de
-Fribourg dès le semestre d'automne 2018.
+Fribourg dès le semestre d'automne 2019.
 2
 Elle règle la limitation du nombre de places d'études ainsi que la procé dure de sélection.
 
 1)
 
-Actuellement: Faculté des sciences et de médecine.
+Note d'auteur: Actuellement: Faculté des sciences et de médecine.
 
 1
 
@@ -61,7 +61,7 @@ d'accueil fixées à l'article 2.
 Art. 2
 Capacité d'accueil
 1
-Pour l'année académique 2018/19, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+Pour l'année académique 2019/20, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 Art. 3
 Test de capacités physiques et motrices (TCPM)
 1
@@ -96,7 +96,7 @@ l'ordre des résultats obtenus au test.
 2
 La décision relative à l'attribution de la place d'études est communiquée
 aux candidats et candidates par le Décanat de la Faculté des sciences et de
-médecine, par écrit, au plus tard le 30 juillet 2018.
+médecine, par écrit, au plus tard le 30 juillet 2019.
 2
 
 Université, bachelor en sciences du sport et de la motricité – O
@@ -123,8 +123,8 @@ meilleure candidate qui n'a pas été sélectionné-e.
 Art. 6
 Validité du TCPM
 1
-La validité du TCPM 2018 s'applique exclusivement pour un début
-d'études en automne 2018. Elle ne peut être reportée à l'année académique
+La validité du TCPM 2019 s'applique exclusivement pour un début
+d'études en automne 2019. Elle ne peut être reportée à l'année académique
 suivante.
 Art. 7
 Répétition du TCPM
@@ -138,7 +138,7 @@ pour un second et dernier essai au TCPM.
 Art. 8
 Dates du TCPM
 1
-Le TCPM a lieu les 2 et 3 juillet 2018.
+Le TCPM a lieu les 1er et 2 juillet 2019.
 Art. 9
 Voies de droit
 1
@@ -160,9 +160,8 @@ Université, bachelor en sciences du sport et de la motricité – O
 Art. 10
 Abrogation
 1
-L'ordonnance du 5 décembre 2016 limitant le nombre de places d'études
-au niveau bachelor en sciences du sport et de la motricité à l'Université de
-Fribourg pour l'année académique 2017/18 (RSF 431.1.15) est abrogée.
+L'ordonnance du 16 janvier 2018 limitant le nombre de places d'études au
+niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2018/19 (RSF 431.1.15) est abrogée.
 Art. 11
 Entrée en vigueur
 1
@@ -173,13 +172,12 @@ La présente ordonnance entre en vigueur immédiatement.
 431.1.15
 
 Université, bachelor en sciences du sport et de la motricité – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-16.01.2018
+30.10.2018
 
 Acte
 
@@ -189,17 +187,17 @@ acte de base
 
 Entrée en
 vigueur
-16.01.2018
+30.10.2018
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-16.01.2018
+30.10.2018
 
 Source (ROF depuis 2002)
 
-2018_003
+2018_093
 
 Tableau des modifications – Par article
 Elément touché
@@ -210,8 +208,8 @@ modification
 acte de base
 
 Adoption
-16.01.2018
+30.10.2018
 
 5
 
-2018_003
+2018_093
