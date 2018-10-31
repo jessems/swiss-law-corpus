@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "712.16"
 title: "Verordnung über Wasser, Boden und Abfall"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/81125/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/81126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16419"
 format: "pdf"
 ---
@@ -12,13 +12,11 @@ format: "pdf"
 712.16
 Verordnung über Wasser, Boden und
 Abfall (VWBA)
-Vom 22. Dezember 2009 (Stand 1. Januar 2017)
+Vom 22. Dezember 2009 (Stand 1. November 2018)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 31 Absatz 2, 38 Absatz 1, 45 Absatz 2, 73 Absatz 2, 75 Absatz 2, 83 Absatz 3 Buchstabe a, 89, 106, 130, 133 Absatz 2, 135 Absatz 3,
-159 Absatz 1 und 170 Absatz 3 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 20091) sowie § 20 des Gesetzes über Massnahmen
-für den Fall von Katastrophen und kriegerischen Ereignissen vom 5. März
-19722)
+gestützt auf §§ 38 Absatz 1, 45 Absatz 2, 73 Absatz 2, 75 Absatz 2, 83 Absatz 3 Buchstabe a, 89, 106, 130, 133 Absatz 2, 159 Absatz 1 und 170 Absatz 3 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März
+20091) sowie § 20 des Gesetzes über Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen vom 5. März 19722)*
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -44,6 +42,11 @@ Thermal- und Mineralquellen.
 Durch künstliche Fassung zu Tage tretendes privates Grundwasser
 (§ 6 Abs. 3 GWBA) bildet keine öffentliche Quelle.
 
+1.2. Vollzugsharmonisierung
+§ 2
+Zusammenarbeit und Anerkennung von Vollzugshilfen
+1
+Das Departement arbeitet zur Harmonisierung des Vollzugs mit den anderen Kantonen und den Branchenorganisationen zusammen.
 1)
 2)
 
@@ -55,32 +58,15 @@ GS 104, 183
 1
 
 712.16
-1.2. Vollzugsharmonisierung
-§ 2
-Zusammenarbeit und Anerkennung von Vollzugshilfen
-1
-Das Departement arbeitet zur Harmonisierung des Vollzugs mit den anderen Kantonen und den Branchenorganisationen zusammen.
-2
 Es anerkennt die im Rahmen dieser Zusammenarbeit erarbeiteten Vollzugshilfen.
 
-2. Wasserbau
-2.1. Naturnahe Nutzung der Gewässerufer
-§ 3
-
-Unzulässige Nutzungen (§ 24 Abs. 1 und 3 sowie § 31 Abs. 1 und
-2 GWBA)
-1
-In Uferschutzzonen und, soweit ausserhalb der Bauzone gelegen, auch im
-Bauverbotsbereich nach § 25 GWBA1) sind namentlich die folgende Nutzungen unzulässig:
-a)
-das Lagern von Material, insbesondere auch von Holz, Silageballen,
-Kompost und Abfällen aller Art;
-b)
-Gartenanlagen und Erholungseinrichtungen wie Spiel- und Grillplätze;
-c)
-die Ufer schädigendes Beweiden.
 2
-Zulässig sind Unterhaltsmassnahmen wie das Mähen von Böschungen.
+
+2. Wasserbau
+2.1. …*
+§ 3*
+
+…
 
 2.2. Gewässerunterhalt und wasserbauliche Massnahmen
 § 4
@@ -103,24 +89,18 @@ Arbeiten.
 2
 Sie werden durch das Departement festgelegt (Anhang I) und periodisch
 überprüft.
-1)
-
-2
-
-BGS 712.15.
-
-712.16
 3
-
 Das Departement richtet die Pauschale jährlich nach Eingang des Protokolls über die gemäss Unterhaltskonzept ausgeführten Massnahmen aus.
-
 § 7
 
-Verfahren bei Delegation der Ausführung wasserbaulicher Massnahmen (§ 39 Abs. 1 und § 45 Abs. 3 GWBA)
+Verfahren bei Delegation der Ausführung wasserbaulicher Massnahmen (§ 39 Abs. 1 GWBA)*
 1
 Beabsichtigt der Regierungsrat, die Ausführung wasserbaulicher Massnahmen zu delegieren, hat die Einwohnergemeinde dem Departement
 einen Kostenvoranschlag und, soweit nötig, ein Bauprojekt einzureichen.
 
+2
+
+712.16
 3. Gewässernutzung
 3.1. Begriffsbestimmungen
 § 8
@@ -148,7 +128,7 @@ Für bewilligungs- und konzessionspflichtige Nutzungen von öffentlichen
 oder privaten Gewässern ist beim Departement oder, wenn zugleich baubewilligungspflichtig, bei der zuständigen Baubehörde ein schriftliches
 Gesuch zu stellen.
 2
-Das Gesuch ist, falls zutreffend, mit folgenden Beilagen im Doppel einzureichen:
+Das Gesuch ist, falls zutreffend, mit folgenden Beilagen in der vom Departement zu bestimmenden Anzahl einzureichen:*
 a)
 amtlich nachgeführte Kopie des Grundbuchplanes mit eingetragener Lage der Baute oder Anlage beziehungsweise Nutzung;
 b)
@@ -159,14 +139,7 @@ d)
 Beschreibung der Auswirkungen des Projekts auf die Umwelt, insbesondere auf das Gewässer;
 e)
 Bericht über durchgeführte Untersuchungen;
-
-1
-
-3
-
-712.16
 f)
-
 bei Nutzungen auf fremdem Grund: die schriftliche Zustimmung der
 Grundeigentümerin oder des Grundeigentümers;
 g)
@@ -175,6 +148,15 @@ Anzeige.
 3
 Das Departement kann weitere Angaben und Unterlagen verlangen oder
 eine Vereinfachung des Gesuches gestatten.
+1
+
+1)
+
+BGS 712.15.
+
+3
+
+712.16
 § 11
 Untersuchungen im Hinblick auf Nutzungen
 Die für die vorgesehene Nutzung gebotenen Untersuchungen sind mit
@@ -184,7 +166,7 @@ Dem Departement ist ein Programm vorzulegen, das Aufschluss gibt über
 Art, Methode, Zweck, Ort und Ablauf der Untersuchungen.
 3
 Erforderliche gewässerschutzrechtliche Bewilligungen oder solche nach
-dem Planungs- und Baugesetz vom 3. Dezember 19782) bleiben vorbehalten.
+dem Planungs- und Baugesetz vom 3. Dezember 19781) bleiben vorbehalten.
 1
 
 § 12
@@ -210,12 +192,12 @@ die Dauer des Nutzungsrechts;
 e)
 die festgesetzten Auflagen und Bedingungen;
 f)
-die Anordnung zur Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch3);
+die Anordnung zur Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch2);
 g)
 die Gebühren oder andern Leistungen, gegen die den Berechtigten
 das Nutzungsrecht erteilt wird.
 2
-Weitergehende Bestimmungen des Bundesrechts4) bezüglich Mindestinhalt der Konzession bleiben vorbehalten.
+Weitergehende Bestimmungen des Bundesrechts3) bezüglich Mindestinhalt der Konzession bleiben vorbehalten.
 3
 Nach Eintritt der Rechtskraft der Bewilligung oder Konzession ist dem
 Gesuchsteller oder der Gesuchstellerin ein von der Bewilligungs- oder Konzessionsbehörde unterzeichnetes Exemplar des Gesuches auszuhändigen.
@@ -224,11 +206,9 @@ Gesuchsteller oder der Gesuchstellerin ein von der Bewilligungs- oder Konzession
 1)
 2)
 3)
-4)
 
 4
 
-BGS 712.15.
 BGS 711.1.
 Vgl. § 299 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 (BGS 211.1).
@@ -269,7 +249,6 @@ sind ohne Zins zurückzuerstatten oder nachzuzahlen.
 
 § 17
 Nachprüfung
-1
 Die Nachprüfung der berechneten Bruttoleistung richtet sich nach der
 Konzession.
 2
@@ -280,6 +259,7 @@ zehn Jahre eine Revision der Berechnung vorzunehmen.
 Die Kosten von Nachprüfungen gehen zu Lasten der Nutzungsberechtigten, es sei denn, dass die ursprüngliche Berechnung mit einem erheblichen
 Fehler behaftet war. Eine abweichende Regelung in der Konzession bleibt
 vorbehalten.
+1
 
 1)
 
@@ -308,16 +288,18 @@ auch im Voraus zu leisten.
 Gebühren, welche sich ganz oder zum Teil nach Massgabe der effektiven
 Nutzung bemessen, sind im Folgejahr zu leisten. Sie werden im ersten
 Halbjahr des Folgejahres in Rechnung gestellt.
+
 1
 
 § 20
 Bestimmung der Menge bei Wasserentnahmen
-1
 Die bezogene Wassermenge ist in der Regel durch Messungen zu erheben.
 2
 Wo Messungen unverhältnismässig oder unzweckmässig sind, wird die
 bezogene Wassermenge aufgrund der bewilligten oder konzessionierten
 Entnahmeleistung und der geschätzten Betriebsdauer festgelegt.
+1
+
 § 21
 Neue Bewilligungen und Konzessionen
 1
@@ -356,8 +338,8 @@ zuständigen kantonalen Behörden zusammen.
 Verfahren bei der Erteilung gewässerschutzrechtlicher
 Bewilligungen
 1
-Gesuche um Erteilung gewässerschutzrechtlicher Bewilligungen sind im
-Doppel bei der zuständigen Baubehörde einzureichen. Sie haben alle massgeblichen Angaben inklusive zugehöriger Pläne und Unterlagen zu enthalten. Im Übrigen gilt § 12 sinngemäss.
+Gesuche um Erteilung gewässerschutzrechtlicher Bewilligungen sind in
+der von der zuständigen Baubehörde zu bestimmenden Anzahl einzureichen. Sie haben alle massgeblichen Angaben inklusive zugehöriger Pläne und Unterlagen zu enthalten. Im Übrigen gilt § 12 sinngemäss.*
 2
 Bedürfen Untersuchungen nach § 11 einer gewässerschutzrechtlichen
 Bewilligung, kann das Gesuch direkt beim Departement eingereicht werden, falls nicht zugleich eine Baubewilligung der kommunalen Baubehörde erforderlich ist.
@@ -431,11 +413,10 @@ vorbehalten.
 
 § 29
 Anerkennung von Standards
+1
 Das Departement anerkennt die im Rahmen der Zusammenarbeit mit
 anderen Kantonen und Branchenorganisationen festgelegten Regeln der
 Technik, den veröffentlichten Stand der Technik sowie die erlassenen Bescheinigungen für Anlagen und Anlagenteile.
-
-1
 
 5. Siedlungswasserwirtschaft
 5.1. Aufgaben der Träger
@@ -530,13 +511,13 @@ SR 531.32.
 
 712.16
 2
-
 Sie treffen die notwendigen baulichen, betrieblichen und organisatorischen Massnahmen.
 3
 Träger ohne direkte Wasserabgabe an Bezüger und Bezügerinnen sind
 nur für ihre eigenen Anlagen verantwortlich, sofern ihnen nicht zusätzliche Aufgaben übertragen werden.
 4
 Die Träger wie auch Private können dazu angehalten werden, überschüssiges Trinkwasser an notleidende Gebiete abzugeben.
+
 § 37
 Aufgaben der Einwohnergemeinden
 1
@@ -559,10 +540,11 @@ Publikation des Katasters der belasteten Standorte
 (§ 133 Abs. 2 GWBA)
 1
 Der Kataster wird im Internet öffentlich zugänglich gemacht.
+
 § 40
 
 Anmerkung von belasteten Standorten im Grundbuch
-(§ 135 Abs. 3 GWBA)
+(§ 134 GWBA)*
 1
 Auf den Grundbuchnummern, welche im Kataster der belasteten Standorte4) verzeichnet sind, ist auf Meldung des Amtes die Anmerkung "Einbezug in den Kataster der belasteten Standorte" vorzunehmen.
 2
@@ -603,27 +585,28 @@ der Aufgaben nach § 84 Absatz 2 GWBA.
 2
 Der Beitragssatz beträgt maximal 35 %. Basis der Beitragsberechnung
 bilden die erforderlichen Gesamtkosten.
-§ 42
-Prioritätenordnung
-Das Departement erstellt zuhanden des Regierungsrates jährlich eine
-Prioritätenordnung betreffend die Verwendung der für Beiträge nach
-§ 165 GWBA verfügbaren Mittel. Es berücksichtigt dabei die Dringlichkeit,
-Wichtigkeit und Wirkung der geförderten Massnahmen im Hinblick auf die
-wasserbaulichen Ziele, den Gewässerschutz, die angestrebte Siedlungswasserwirtschaft sowie den Umweltschutz.
+§ 42*
 
-1
+…
 
 7.2. Vollzug
 § 43
 Massgebliche Bestimmungen
 1
-Für Beiträge nach § 165 Absatz 1 Buchstabe b GWBA1) gelten die Vollzugsbestimmungen der kantonalen Energiegesetzgebung2), im Übrigen die
-nachfolgenden.
+Für Beiträge nach § 165 Absatz 1 Buchstabe b GWBA1) gelten die Vollzugsbestimmungen der kantonalen Energiegesetzgebung2), für solche nach
+Buchstaben a und e die nachfolgenden.*
 § 44
 Zuständigkeiten
 Beitragsgesuche sind beim Amt einzureichen.
 2
-Der Entscheid über die Gesuche obliegt dem Regierungsrat.
+Beiträge bis zu 100'000 Franken spricht das Departement, höhere der
+Regierungsrat.
+Die
+Ablehnung
+von
+Beitragsgesuchen
+obliegt
+dem Regierungsrat.*
 1
 
 § 45
@@ -631,7 +614,12 @@ Zeitpunkt des Beitragsgesuches
 Das Gesuch ist zu stellen, bevor das Gegenstand bildende Vorhaben an
 die Hand genommen wird. Späteren Gesuchen kann nicht entsprochen
 werden.
-
+2
+Bei Vorhaben, welche den Bau von Anlagen mit umfassen, entfällt die
+Beitragsberechtigung nur für die Planungskosten, wenn das Gesuch noch
+vor Baubeginn gestellt wird.
+3
+Nicht nachteilig wirken vorgezogene Planungsvorkehren, die für die Dokumentation des Gesuches unerlässlich sind.
 1
 
 1)
@@ -643,13 +631,12 @@ BGS 941.
 11
 
 712.16
-2
+In begründeten Ausnahmefällen kann das Departement dem vorzeitigen
+Planungs- oder Baubeginn zustimmen.*
+5
+Sind nach § 41 Absatz 1 Buchstaben a oder b potentiell beitragsberechtigte Massnahmen aus der Sicht einer zweckmässigen Siedlungswasserwirtschaft angezeigt und dringlich, kann der Regierungsrat bereits für das Stellen des hinreichend dokumentierten Beitragsgesuches Frist ansetzen, verbunden mit der Androhung, dass einem späteren Gesuch nicht mehr entsprochen wird.*
+4
 
-Bei Vorhaben, welche den Bau von Anlagen mit umfassen, entfällt die
-Beitragsberechtigung nur für die Planungskosten, wenn das Gesuch noch
-vor Baubeginn gestellt wird.
-3
-Nicht nachteilig wirken vorgezogene Planungsvorkehren, die für die Dokumentation des Gesuches unerlässlich sind.
 § 46
 Auszahlung der Beiträge
 Entsprechend dem Fortschritt der Arbeiten können Abschlagszahlungen
@@ -733,6 +720,7 @@ die Sicherheitsvorschriften für den Bau und Betrieb von Wärmepumpen mit öffen
 i)
 die Verordnung über den Vollzug der Altlasten-Verordnung und der
 Verordnung über Belastungen des Bodens (ABV)9).
+
 1
 
 § 51
@@ -781,44 +769,180 @@ BGS 712.15.
 Beschluss
 07.11.2016
 07.11.2016
-
-14
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 
 Inkrafttreten
 01.01.2017
 01.01.2017
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
 
 Element
 § 49 Abs. 2
 § 49 Abs. 2bis
+Ingress
+Titel 2.1.
+§3
+§7
+
+21.08.2018
+21.08.2018
+21.08.2018
+
+01.11.2018
+01.11.2018
+01.11.2018
+
+§ 10 Abs. 2
+§ 24 Abs. 1
+§ 40
+
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
+
+§ 42
+§ 43 Abs. 1
+§ 44 Abs. 2
+§ 45 Abs. 4
+§ 45 Abs. 5
+
+14
 
 Änderung
 geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2016, 33
 GS 2016, 33
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
 
 712.16
 * Änderungstabelle - Nach Artikel
 Element
+Ingress
+Titel 2.1.
+§3
+§7
+
+Beschluss
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+
+Inkrafttreten
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
+
+§ 10 Abs. 2
+§ 24 Abs. 1
+§ 40
+
+21.08.2018
+21.08.2018
+21.08.2018
+
+01.11.2018
+01.11.2018
+01.11.2018
+
+§ 42
+§ 43 Abs. 1
+§ 44 Abs. 2
+§ 45 Abs. 4
+§ 45 Abs. 5
 § 49 Abs. 2
 § 49 Abs. 2bis
 
-Beschluss
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 07.11.2016
 07.11.2016
 
-Inkrafttreten
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
 01.01.2017
 01.01.2017
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
+GS 2018, 17
 GS 2016, 33
 GS 2016, 33
 
