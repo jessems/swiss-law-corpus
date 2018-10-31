@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/76425/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/76426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,32 +12,35 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-Vom 5. Mai 1970 (Stand 1. Januar 2016)
+Vom 5. Mai 1970 (Stand 1. November 2018)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 92 des Volksschulgesetzes vom 14. September 1969 1)
+gestützt auf § 92 des Volksschulgesetzes vom 14. September 19691)
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Unentgeltliche Lehrmittel und Schulmaterialien*
-1
 Der Schulträger stellt unentgeltlich zur Verfügung:*
 a)*
 die allgemeinen Lehrmittel, Apparate, Gruppenausrüstungen sowie
 technischen Unterrichtshilfen;
-b)* die individuellen Lehrmittel und Werkzeuge für die Schüler;
+b)*
+die individuellen Lehrmittel und Werkzeuge für die Schüler;
 c)*
 sowie das Verbrauchsmaterial.
+
+1
+
 § 2*
 
 …
 
 § 3*
 Schuljahr*
-1
 Das Schuljahr beginnt administrativ am 1. August und endet am 31. Juli.
-Das erste Semester dauert vom 1. August bis 31. Januar und das zweite Semester vom 1. Februar bis 31. Juli.*
+Das erste Semester dauert vom 1. August bis 31. Januar und das zweite
+Semester vom 1. Februar bis 31. Juli.*
 2
 Im ersten Semester beginnt der Unterricht am Montag nach dem 10. August (fällt Mariä Himmelfahrt auf einen Dienstag, so beginnt er am Mittwoch) und endet vor den Winterferien (beginnen diese nach dem 15. Februar, endet er am ersten Samstag nach dem 31. Januar).*
 3
@@ -45,11 +48,14 @@ Im zweiten Semester beginnt der Unterricht nach den Winterferien und
 endet vor den Sommerferien.*
 4
 …*
+1
+
 § 4
 Verlegung des Unterrichts in Schullager*
-1
 Die Verlegung des Unterrichts in Schullager gilt nicht als Ferien; sie kann
 1–3 Wochen dauern.
+1
+
 § 5
 Sport- und Wanderlager*
 1
@@ -67,9 +73,8 @@ GS 85, 46
 413.121.1
 § 6*
 Ferienplan
-1
 Die zur Festlegung der Ferien zuständige kommunale Behörde hat den
-Ferienplan spätestens ein Jahr vor der zu regelnden Periode der kantona len Aufsichtsbehörde einzureichen.
+Ferienplan spätestens ein Jahr vor der zu regelnden Periode der kantonalen Aufsichtsbehörde einzureichen.
 2
 Sie hat den Ferienplan in geeigneter Form öffentlich bekannt zu machen.
 3
@@ -77,14 +82,17 @@ Die Herbst-, Winter-, Frühlings- und Sommerferien sind so zu bemessen,
 dass das Schuljahr mindestens 38 Unterrichtswochen umfasst.*
 4
 Die Frühlingsferien dauern mindestens zwei Wochen.*
+1
+
 § 7*
 Bildungsplan*
-1
 Die Bildungspläne enthalten den Bildungsauftrag und die Bildungsziele
 der Schularten und Schulstufen.*
+
+1
+
 § 8
 Standardbildungsplan*
-1
 Das Departement erlässt für die einzelnen Schulstufen und Anforderungsniveaus Standardbildungspläne (Lehrpläne).*
 a)*
 …
@@ -104,6 +112,8 @@ Schuljahr, 5.–8. Schuljahr und 9.–11. Schuljahr;
 c)
 die Lektionentafel und die Unterrichtsdauer sowie Richtlinien für die
 Belastung der Schüler.
+1
+
 § 9
 3. Koordination
 1
@@ -119,14 +129,16 @@ oder externe Stellen.
 
 § 12
 Tagesschule*
-1
 Wo ein grosser Teil der Schüler weite Schulwege zurückzulegen hat und
 die Mittagsverpflegung in der Schule eingenommen werden kann, bleibt
 eine besondere zeitliche Regelung des Schultages vorbehalten.
+1
+
 § 13
 Religionsunterricht*
 1
-Der Religionsunterricht soll so angesetzt werden, dass dadurch keine vermeidbaren Zwischenstunden entstehen.
+Der Religionsunterricht soll so angesetzt werden, dass dadurch keine
+vermeidbaren Zwischenstunden entstehen.
 
 2
 
@@ -144,23 +156,27 @@ und beinhaltet:*
 a)
 das obligatorische Bildungsangebot (Pflichtbereich);
 abis)* das Angebot der speziellen Förderung gemäss § 36 des Volksschulgesetzes vom 14. September 19691);
-b)* das fakultative Bildungsangebot (Wahlpflichtbereich).
+b)*
+das fakultative Bildungsangebot (Wahlpflichtbereich).
 4
 Das kommunale Volksschulangebot richtet sich nach den speziellen Bedürfnissen des kommunalen Schulträgers und beinhaltet:*
 a)*
 …
-b)* …
+b)*
+…
 c)*
 …
-d)* …
+d)*
+…
 e)*
 …
 f)
 den zusätzlichen Unterricht für Blockzeitenmodelle/Tagesschulen;
-g)* das Freifachangebot;
-h)* …
+g)*
+das Freifachangebot;
+h)*
+…
 § 13ter* 2. Staatsbeiträge, Terminierung und Einzelheiten
-1
 …*
 1bis
 Der Regierungsrat bestimmt die Bruttowerte pro Schulart für die Grundund Lektionenpauschalen sowie die Wertzuschüsse als individuelle Leistungen im ersten Halbjahr vor dem Geltungsjahr.*
@@ -178,7 +194,9 @@ Die kantonale Aufsichtsbehörde fertigt die Leistungsvereinbarungen bis
 am 31. August, das Jahresreporting bis am 31. Januar im Folgejahr an die
 kantonale Aufsichtsbehörde einzureichen.
 4
-Die kantonale Aufsichtsbehörde regelt namens des Departements die Einzelheiten zur fachlichen Leistungsvereinbarung.
+Die kantonale Aufsichtsbehörde regelt namens des Departements die
+Einzelheiten zur fachlichen Leistungsvereinbarung.
+1
 
 1)
 
@@ -188,16 +206,17 @@ BGS 413.111.
 
 413.121.1
 § 13quater* Externe Schulevaluation
-1
 Das Volksschulamt schliesst namens des Departementes mit einer externen Fachstelle eine Leistungsvereinbarung zur Evaluation der Volksschulen
 ab.*
 2
 Es bestimmt jährlich die zu evaluierenden Schulen.
 3
-Eine Schule wird in der Regel alle vier bis sechs Jahre evaluiert. Das Volks schulamt kann auf Antrag der kommunalen Aufsichtsbehörde oder von
+Eine Schule wird in der Regel alle vier bis sechs Jahre evaluiert. Das Volksschulamt kann auf Antrag der kommunalen Aufsichtsbehörde oder von
 sich aus eine zusätzliche Schulevaluation innerhalb dieser Zeit anordnen.*
 4
 Es kann eine vertiefte Evaluation eines Entwicklungsschwerpunktes anordnen.
+1
+
 § 13quinquies* Evaluationskriterien
 1
 Die kantonale Aufsichtsbehörde legt höchstens acht Qualitätsmerkmale
@@ -210,8 +229,7 @@ b)
 gelb, wenn das Kriterium nicht erfüllt, der Mangel jedoch nur vorübergehender Natur ist;
 c)
 rot, wenn bezüglich des Kriteriums schwerwiegende Mängel festgestellt werden.
-§ 13sexies*
-Externe Schulevaluationsteams
+§ 13sexies* Externe Schulevaluationsteams
 1
 Zur Durchführung der Schulevaluation setzt die externe Stelle Evaluationsteams ein.
 2
@@ -224,23 +242,22 @@ Die externe Schulevaluationsstelle hält die Evaluationsergebnisse in einem deta
 kommunalen und der kantonalen Aufsichtsbehörde fest. Sie informiert die
 Adressaten vorgängig mündlich über die wesentlichen Feststellungen.
 2
-Die Schulleitung erarbeitet aufgrund des Berichts nötigenfalls einen
-Massnahmenplan. Dieser wird von der kommunalen Aufsichtsbehörde genehmigt und der kantonalen Aufsichtsbehörde zur Kenntnis gebracht.
+Die Schulleitung erarbeitet aufgrund des Berichts nötigenfalls einen Massnahmenplan. Dieser wird von der kommunalen Aufsichtsbehörde genehmigt und der kantonalen Aufsichtsbehörde zur Kenntnis gebracht.
 3
-Die kantonale Aufsichtsbehörde ordnet Massnahmen an, wenn bei mindestens einem Qualitätsmerkmal schwerwiegende Mängel festgestellt wurden oder der Massnahmenplan ungenügend ist.
+Die kantonale Aufsichtsbehörde ordnet Massnahmen an, wenn bei mindestens einem Qualitätsmerkmal schwerwiegende Mängel festgestellt
+wurden oder der Massnahmenplan ungenügend ist.
 4
 Die externe Schulevaluationsstelle erstattet dem Departement jeweils per
 31. Juli einen zusammenfassenden und qualitativen Bericht mit Empfehlungen zur Qualitätsentwicklung.
-§ 13octies*
-Staatsbeitragszahlungen und Abrechnungen
-1
+§ 13octies* Staatsbeitragszahlungen und Abrechnungen
 Für die ersten drei Quartale des Geltungsjahrs werden pro Quartal je ein
 Viertel der nach § 13ter Absatz 2 bewilligten Planungswerte ausgerichtet.
+
+1
+
 4
 
 413.121.1
-2
-
 Die bis Ende des laufenden Schuljahrs (31. Juli) bewilligten Grund- und
 Lektionenpauschalen bilden die Grundlage für die auszurichtenden Staatsbeiträge. Die Gesuche sind im Geltungsjahr spätestens bis zum 31. August
 dem Volksschulamt einzureichen.
@@ -249,6 +266,8 @@ Das Volksschulamt eröffnet dem Schulträger per 30. September des Geltungsjahrs
 4
 Die Auszahlung des Restanspruchs für das Geltungsjahr erfolgt im vierten
 Quartal.
+2
+
 § 14*
 
 …
@@ -277,7 +296,6 @@ Quartal.
 …
 
 § 14decies* Einsatz von Schulassistenten und Schulhilfen*
-1
 Die kantonale Aufsichtsbehörde entscheidet im Einzelfall über den Einsatz von Schulassistenten bei sonderpädagogischem Bedarf*
 2
 Schulassistenten sind Lehrpersonen gemäss dem Gesamtarbeitsvertrag
@@ -295,8 +313,9 @@ c)
 die Lehrperson mit Handreichungen unterstützt.
 4
 Die Anstellung kommunaler Schulhilfen erfolgt gemäss den kommunalen
-Rechtsgrundlagen der Standortgemeinde beziehungsweise des Schulträgers. Die Besoldungskosten werden gemäss den Regelungen für den
-sonderpädagogischen Bereich abgerechnet.*
+Rechtsgrundlagen der Standortgemeinde beziehungsweise des Schulträgers. Die Besoldungskosten werden gemäss den Regelungen für den sonderpädagogischen Bereich abgerechnet.*
+1
+
 § 14undecies* …
 § 15*
 1)
@@ -323,29 +342,32 @@ geführt. Nach Bedarf kann das Departement weitere Ambulatorien einrichten.
 Der SPD erfüllt seine Aufgaben fachlich unabhängig. Er arbeitet nach den
 ethischen und fachlichen Richtlinien der Föderation der Schweizer Psychologinnen und Psychologen (FSP).
 § 16ter* 2. Zielgruppen
-1
 Der SPD ist hauptsächlich für Volksschüler, aber auch für Mittel- und Berufsschüler in der beruflichen Grundbildung bei Lern- und Leistungsbesonderheiten sowie bei psychischen oder psychosozialen Schwierigkeiten, die
 sich im schulischen Umfeld manifestieren oder sich darauf auswirken, tätig.
 2
-Er begutachtet Kinder ab Geburt bezüglich sonderpädagogischen Massnahmen; er zieht zur Abklärung wenn nötig andere Fachstellen bei 1).
+Er begutachtet Kinder ab Geburt bezüglich sonderpädagogischen Massnahmen; er zieht zur Abklärung wenn nötig andere Fachstellen bei1).
 3
 Er kann für die psychologische Intervention und erste Hilfestellungen
 nach traumatisierenden Ereignissen auch auf der Sekundarstufe II beigezogen werden.
 4
 Er berät Schüler, Lehrer, Eltern, Ärzte und weitere Bezugspersonen sowie
 Institutionen und Behörden.
-§ 16quater* 3. Leistungen
+
 1
+
+§ 16quater* 3. Leistungen
 Der SPD übernimmt Aufträge, die Fragestellungen im Zusammenhang mit
-einem bestimmten Kind umfassen, und solche, die gruppenbezogene
-psychologische Tätigkeiten erfordern.
+einem bestimmten Kind umfassen, und solche, die gruppenbezogene psychologische Tätigkeiten erfordern.
 2
 Er entwickelt auf das Umfeld des Kindes bezogene Aktivitäten, leistet
 präventive Aufklärungsarbeit, berät Instanzen der Schule und Behörden in
 Konflikt- und Krisensituationen sowie in lern- und entwicklungspsychologischen Fragen.
-§ 16quinquies* 4. Angestrebte Wirkung
+
 1
-Der SPD richtet seine Dienstleistungen im Wesentlichen auf folgende Wirkungen aus:
+
+§ 16quinquies* 4. Angestrebte Wirkung
+Der SPD richtet seine Dienstleistungen im Wesentlichen auf folgende
+Wirkungen aus:
 a)
 Die altersgemässe Entwicklung und Leistungsfähigkeit der Kinder
 und Schüler werden optimiert;
@@ -355,10 +377,8 @@ verhindert, behoben oder gemildert;
 c)
 Lehrer, Eltern und weitere Bezugspersonen sowie Institutionen und
 Behörden werden befähigt, die Entwicklung des Kindes oder Schülers positiv zu fördern und in Konflikt- und Krisensituationen fachlich angemessen zu handeln.
-§ 16sexies*
-5. Kosten
 1
-Der Kanton trägt die Kosten des SPD.
+
 1)
 
 6
@@ -366,26 +386,33 @@ Der Kanton trägt die Kosten des SPD.
 Fassung gemäss RRB Nr. 2012/505 vom 6. März 2012.
 
 413.121.1
+§ 16sexies* 5. Kosten
+1
+Der Kanton trägt die Kosten des SPD.
 § 17
 Staatsbeiträge an kommunale Musikschulen*
 1
 Staatsbeiträge an die Besoldungen für den freiwilligen kommunalen Musikunterricht werden unter folgenden Voraussetzungen gewährt:*
 a)
 der Musiklehrer muss vom Kanton anerkannte Diplome oder Ausweise besitzen;
-b)* der Unterricht muss in der Regel in Gruppen erteilt werden;
+b)*
+der Unterricht muss in der Regel in Gruppen erteilt werden;
 c)*
-die Pensenplanung und Bewilligung erfolgt gemäss § 13 ter;
-d)* die Abrechnung erfolgt gemäss § 13octies.
+…
+d)*
+die Abrechnung erfolgt gemäss § 13octies.
 § 18
 Berechnung der Staatsbeiträge an kommunale Musikschulen*
-1
 Der Kanton entrichtet Nettobeiträge an die folgenden Bruttopauschalen:*
 a)*
 Fachbelegung pro Musikschüler 640 Franken;
-b)* Leitungspauschale 80 Franken.
+b)*
+Leitungspauschale 80 Franken.
 2
-Die staatlichen Nettobeiträge errechnen sich in Anwendung von § 47 bis
-Absatz 4 des Volksschulgesetzes vom 14. September 1969 1).*
+Die staatlichen Nettobeiträge errechnen sich in Anwendung von § 47bis
+Absatz 4 des Volksschulgesetzes vom 14. September 19691).*
+1
+
 § 18bis* …
 § 19*
 
@@ -425,9 +452,11 @@ BGS 111.1.
 413.121.1
 2. Schüler
 § 21* Einschreiben zur Einschulung*
-1
 Spätestens 2 Monate vor Beginn des administrativen Schuljahres sind die
 Eltern der schulpflichtig werdenden Kinder vom Schulleiter zur Einschreibung einzuladen.
+
+1
+
 § 22*
 
 …
@@ -442,22 +471,26 @@ Eltern der schulpflichtig werdenden Kinder vom Schulleiter zur Einschreibung ein
 
 § 25
 Ende der Schulpflicht*
-1
 …*
 2
 In Fällen, in denen sich das Jahr des tatsächlichen Schuleintritts nicht ermitteln lässt oder ein Schüler erst im Verlaufe des schulpflichtigen Alters
 aus einem andern Land mit kürzerer Dauer der Schulpflicht in eine solothurnische Schule eintritt, endet in der Regel die Schulpflicht mit dem
 Schulschluss desjenigen Jahres, in dem der Schüler bis am 31. Juli das 15.
 Altersjahr vollendet.*
+
+1
+
 § 26
 Absenz*
-1
 Als Absenz zählt der während eines Halbtages versäumte Unterricht.*
 2
-Verlässt ein Schüler mit Einwilligung des Lehrers oder Schulleiters den Unterricht vorzeitig, zählt der Halbtag nicht als Absenz.*
+Verlässt ein Schüler mit Einwilligung des Lehrers oder Schulleiters den
+Unterricht vorzeitig, zählt der Halbtag nicht als Absenz.*
 3
 Wird ein Schulausschluss verfügt, so gilt die Abwesenheit vom Unterricht
 als entschuldigte Absenz.*
+1
+
 § 26bis* Absenzgründe
 1
 Als zureichende Absenzgründe gelten insbesondere:
@@ -472,8 +505,8 @@ der Schüler;
 d)
 hohe Feiertage oder besondere Anlässe religiöser oder konfessioneller Art;
 e)
-Vorbereitung und aktive Teilnahme an bedeutenden kulturellen und
-sportlichen Anlässen;
+Vorbereitung und aktive Teilnahme an bedeutenden kulturellen
+und sportlichen Anlässen;
 f)
 aussergewöhnlicher Förderbedarf von besonderen künstlerischen
 und sportlichen Begabungen;
@@ -482,9 +515,11 @@ Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung;
 h)
 Bezug von Jokertagen.
 § 26ter* Unbegründete Absenzen
-1
 Als unbegründet gelten Absenzen, für welche keine Dispensation oder
 kein zureichender Grund vorliegt.
+
+1
+
 8
 
 413.121.1
@@ -507,9 +542,11 @@ Gesuch. Er berücksichtigt dabei die persönlichen, familiären und schulischen 
 Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei
 Vorliegen besonderer Umstände möglich.*
 § 27bis* Abmeldung bei voraussehbarer längerer Absenz
-1
 Dauert eine voraussehbare Absenz vom gesamten Unterricht länger als
 zwölf Kalenderwochen, melden die Eltern den Schüler von der Schule ab.
+
+1
+
 § 27ter* Meldung bei nicht voraussehbarer Absenz
 1
 Die Schule muss unverzüglich benachrichtigt werden, wenn ein Schüler
@@ -517,7 +554,6 @@ aus nicht voraussehbaren Gründen dem Unterricht ganz oder teilweise
 fernbleibt.
 § 28
 Jokertage*
-1
 Die Schüler können dem Unterricht während zweier Tage pro Schuljahr
 ohne Angabe von Gründen fernbleiben (Jokertage).*
 2
@@ -525,11 +561,14 @@ ohne Angabe von Gründen fernbleiben (Jokertage).*
 3
 Die Eltern teilen den Bezug von Jokertagen vorgängig mit.*
 4
-Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag der
-Unterricht nur während eines halben Tages stattfindet. Nicht bezogene Jokertage verfallen.*
+Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag
+der Unterricht nur während eines halben Tages stattfindet. Nicht bezogene Jokertage verfallen.*
 5
 Die kommunale Aufsichtsbehörde kann bestimmen, ob bei besonderen
-Schulanlässen wie Besuchs- oder Sporttagen keine Jokertage bezogen werden können.*
+Schulanlässen wie Besuchs- oder Sporttagen keine Jokertage bezogen
+werden können.*
+1
+
 § 28bis* …
 § 29*
 
@@ -571,11 +610,13 @@ Solothurn.*
 1
 Für die Regionen Olten und Solothurn findet der progymnasiale Unterricht an den kantonalen Mittelschulen statt.
 2
-Die anderen Regionen können beim Regierungsrat die Führung einer regionalen Sekundarschule P beantragen.
+Die anderen Regionen können beim Regierungsrat die Führung einer
+regionalen Sekundarschule P beantragen.
 3
 Der Regierungsrat erteilt die Bewilligung, wenn die folgenden Voraussetzungen erfüllt sind und auch langfristig erfüllt werden können:
 a)
-Es werden über 250 Schüler pro Schuljahr in die Sekundarschule aufgenommen;
+Es werden über 250 Schüler pro Schuljahr in die Sekundarschule
+aufgenommen;
 b)
 es müssen mindestens zwei parallele Klassenzüge geführt werden.
 4
@@ -659,8 +700,7 @@ einer Sekundarschule P ausserhalb ihres Sekundarschulkreises zuweisen.*
 
 § 49bis* Talentförderklassen G § 36
 1
-Das Department bewilligt die Führung von Talentförderklassen für musisch und sportlich hochbegabte Schüler und entscheidet über die
-Standorte dieser Klassen.
+Das Department bewilligt die Führung von Talentförderklassen für musisch und sportlich hochbegabte Schüler und entscheidet über die Standorte dieser Klassen.
 2
 Es legt die Voraussetzungen für die Zulassung von Schülern in die Talentförderklassen fest.
 § 50*
@@ -675,18 +715,16 @@ Die Verträge von Schulgemeinden oder die Statuten von Zweckverbänden sind vor 
 …*
 § 52
 Schulgeld*
-1
 Für Schüler aus Gemeinden, die keine eigene Schule haben oder eine
 Schulart nicht führen und keinem entsprechenden Schulkreis angehören,
 hat die Wohngemeinde an den Schulort ein jährliches Schulgeld zu bezahlen.*
 
+1
+
 11
 
 413.121.1
-2
-
-Bei der Verrechnung durch innerkantonale Schulträger gilt das Nettoprinzip. Der Nettobeitrag einer Gemeinde errechnet sich nach der Formel:
-Massgebende Schülerzahl der Gemeinde multipliziert mit der Grundpauschale der entsprechenden Schulart multipliziert mit dem Beitragsprozentsatz gemäss § 47bis Absatz 4 des Volksschulgesetzes vom 14. September
+Bei der Verrechnung durch innerkantonale Schulträger gilt das Nettoprinzip. Der Nettobeitrag einer Gemeinde errechnet sich nach der Formel: Massgebende Schülerzahl der Gemeinde multipliziert mit der Grundpauschale der entsprechenden Schulart multipliziert mit dem Beitragsprozentsatz gemäss § 47bis Absatz 4 des Volksschulgesetzes vom 14. September
 19691).*
 2bis
 Die Verrechnung der verbleibenden Restkosten regeln die betroffenen
@@ -695,6 +733,8 @@ Gemeinden unter sich.*
 Stichtag für die Ermittlung der Schülerzahl ist der 15. November.*
 4
 …*
+2
+
 § 53*
 
 …*
@@ -710,17 +750,15 @@ Ausbildungskosten von Kindern in Heimen
 1
 An die Ausbildungskosten von Kindern und Jugendlichen, die aus einem
 Heim oder aus einer Institution die öffentliche Schule am Aufenthaltsort
-besuchen, haben die entlasteten Schulträger Beiträge nach § 52 zu leis ten.*
+besuchen, haben die entlasteten Schulträger Beiträge nach § 52 zu leisten.*
 § 56* Sonderregelung für einzelne Schüler G § 46
-1
 Ein besonderer Fall im Sinne des Gesetzes liegt namentlich vor, wenn
 a)
 der Schulweg unverhältnismässig weit, beschwerlich oder gefährlich
 ist;
 b)
-die Eltern des Schülers in einer anderen Gemeinde ein Geschäft
-führen und der Schulbesuch in dieser Gemeinde im Interesse des
-Kindes ist;
+die Eltern des Schülers in einer anderen Gemeinde ein Geschäft führen und der Schulbesuch in dieser Gemeinde im Interesse des Kindes
+ist;
 c)
 gesundheitliche oder soziale Gründe oder besondere Begabungen
 vorliegen.
@@ -735,6 +773,8 @@ Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Ki
 der kantonalen Aufsichtsbehörde um eine generelle Bewilligung nachsuchen.*
 5
 Die Verrechnung des Schulgelds richtet sich nach § 52 Absatz 2.*
+1
+
 § 56bis* …
 § 57*
 1)
@@ -789,8 +829,7 @@ Die Gemeinden, welche Staatsbeiträge geltend machen wollen, haben
 die Abrechnung über ihre Verpflegungs- und Unterkunftskosten für das
 vergangene Schuljahr jeweils bis zum 31. August bei der kantonalen Aufsichtsbehörde einzureichen.
 2
-Die Abrechnung ist nach Schularten getrennt und unter Angabe der
-betreffenden Kinder vorzulegen.
+Die Abrechnung ist nach Schularten getrennt und unter Angabe der betreffenden Kinder vorzulegen.
 3
 Schulkreise haben ihre Kosten nach den Einwohnerzahlen auf die Kreisgemeinden aufzuteilen.
 4
@@ -823,10 +862,11 @@ In Gemeinden mit mehreren Schulleitern ist die Anstellung zu koordinieren.
 
 § 66
 Administrative Pflichten der Lehrer*
-1
 Der Lehrer führt ein Tagebuch, das auf Grund seines langfristigen Stoffplanes über den vermittelten Unterrichtsstoff Auskunft gibt.
 2
 Die Zeugnisnoten und das Total der Schulversäumnisse sind auf Schülerkarten einzutragen.*
+1
+
 § 67
 Differenzierung des Unterrichts*
 1
@@ -842,7 +882,8 @@ der Leistungsfähigkeit des einzelnen anzupassen. Besonders begabte Schüler sin
 
 § 70* Voraussehbarer Unterrichtsausfall
 1
-Der Schulleiter teilt die durch einen voraussehbaren Unterrichtsausfall bedingte Stundenplanänderung den Eltern rechtzeitig mit.
+Der Schulleiter teilt die durch einen voraussehbaren Unterrichtsausfall
+bedingte Stundenplanänderung den Eltern rechtzeitig mit.
 § 71*
 
 …
@@ -858,24 +899,23 @@ Der Schulleiter teilt die durch einen voraussehbaren Unterrichtsausfall bedingte
 § 73bis* …
 § 73ter* …
 § 73quater* Weiterbildungskosten*
-1
-Die Kosten der Weiterbildung der Lehrer sind vom Kanton, von den
-Gemeinden als Arbeitgeberinnen und den Lehrern aufzubringen.*
+Die Kosten der Weiterbildung der Lehrer sind vom Kanton, von den Gemeinden als Arbeitgeberinnen und den Lehrern aufzubringen.*
 2
 Die Kostenbeteiligung der Lehrer richtet sich nach den Bestimmungen
 des GAV. Soweit der GAV die anteilsmässige Auferlegung der Kosten auf
 den Lehrer unter Berücksichtigung des Interessengrades vorsieht, legt die
 kantonale Aufsichtsbehörde den Kostenanteil des Lehrers fest.*
 3
-Kanton bzw. Schulträger leisten je einen hälftigen Beitrag der nach
-Abzug der Kostenbeteiligung der Lehrer verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4 und 5 werden vorbehalten.*
+Kanton bzw. Schulträger leisten je einen hälftigen Beitrag der nach Abzug der Kostenbeteiligung der Lehrer verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4 und 5 werden vorbehalten.*
 4
 Die Kosten für Weiterbildungskurse und –veranstaltungen, deren Besuch
-die kantonale Aufsichtsbehörde als obligatorisch erklärt, werden vom
-Kanton getragen.
+die kantonale Aufsichtsbehörde als obligatorisch erklärt, werden vom Kanton getragen.
 5
 Der Kanton leistet Beiträge nur an die vom Departement für Bildung und
 Kultur anerkannten Veranstaltungen.
+
+1
+
 § 73quinquies* …
 14
 
@@ -949,16 +989,18 @@ Schulleiters.*
 …
 
 § 90* Kantonale Aufsichtsbehörde
-1
-Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde sollen zu
-Sitzungen der kommunalen Aufsichtsbehörde eingeladen werden, wenn
-die Verhandlungsgegenstände dies als notwendig erscheinen lassen.
+Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde sollen
+zu Sitzungen der kommunalen Aufsichtsbehörde eingeladen werden,
+wenn die Verhandlungsgegenstände dies als notwendig erscheinen lassen.
 2
 Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde können
-das Begehren stellen, zu Sitzungen der kommunalen Aufsichtsbehörde eingeladen zu werden, oder die Einberufung der kommunalen Aufsichtsbehörde verlangen.
+das Begehren stellen, zu Sitzungen der kommunalen Aufsichtsbehörde
+eingeladen zu werden, oder die Einberufung der kommunalen Aufsichtsbehörde verlangen.
 3
 Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde können
 Schulleitungskonferenzen einberufen und durchführen.
+1
+
 15
 
 413.121.1
@@ -997,20 +1039,20 @@ Schulleitungskonferenzen einberufen und durchführen.
 7.2 Übergangsregelung der Gesetzesänderung vom
 30. November 2014*
 § 97quater* Altrechtlich rückwirkende Staatsbeitragsforderungen
-1
 Altrechliche und rückwirkende Staatsbeitragsforderungen für die Kalenderjahre 2011-2015 sind bis 30. Juni 2016 dem Volksschulamt als Antrag
 einzureichen.
 2
 Ab dem 1. Juli 2016 entfällt der Anspruch auf altrechliche Staatsbeiträge.
-§ 97quinquies* Auflösung und Überführung des Klassifikationsfonds
 1
-Die Abrechnung sämtlicher altrechtlichen Staatsbeiträge erfolgt bis
-spätestens 1. Dezember 2016.
+
+§ 97quinquies* Auflösung und Überführung des Klassifikationsfonds
+Die Abrechnung sämtlicher altrechtlichen Staatsbeiträge erfolgt bis spätestens 1. Dezember 2016.
 2
-Der für die Ausrichtung der altrechtlichen Staatsbeiträge benötigte Klassifikationsfonds wird per 31. Dezember 2016 in den Finanz- und Lastenausgleichsfonds gemäss § 21 des Gesetzes über den Finanz- und Lastenaus gleich der Einwohnergemeinden (Finanz- und Lastenausgleichsgesetz, FILAG EG) vom 30. November 20141) überführt.
+Der für die Ausrichtung der altrechtlichen Staatsbeiträge benötigte Klassifikationsfonds wird per 31. Dezember 2016 in den Finanz- und Lastenausgleichsfonds gemäss § 21 des Gesetzes über den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und Lastenausgleichsgesetz, FILAG EG) vom 30. November 20141) überführt.
+1
+
 § 98
 Aufhebung bisheriger Vorschriften
-1
 Durch diese Verordnung werden alle mit ihr in Widerspruch stehenden
 bisherigen Erlasse des Regierungsrates und des Departementes für Bildung
 und Kultur aufgehoben.
@@ -1019,6 +1061,8 @@ Insbesondere werden aufgehoben:
 a)
 die I. Vollzugsverordnung zum Primarschulgesetz vom 26. Mai 1877
 mit den seitherigen Änderungen;
+1
+
 1)
 
 16
@@ -1632,9 +1676,11 @@ Element
 01.08.2011
 
 03.05.2011
-03.05.2011
 
 01.08.2011
+
+03.05.2011
+
 01.08.2011
 
 03.05.2011
@@ -1649,7 +1695,8 @@ b)
 a)
 § 13bis Abs. 4,
 b)
-§ 13bis Abs. 4, c)
+§ 13bis Abs. 4,
+c)
 § 13bis Abs. 4,
 d)
 § 13bis Abs. 4,
@@ -1715,9 +1762,11 @@ aufgehoben
 GS 2011, 13
 
 aufgehoben
-aufgehoben
 
 GS 2011, 13
+
+aufgehoben
+
 GS 2011, 13
 
 aufgehoben
@@ -2176,12 +2225,12 @@ Sachüberschrift
 geändert
 § 68
 aufgehoben
-bis
-§ 73
+§ 73bis
 aufgehoben
 § 73ter
 aufgehoben
-§ 73quater
+quater
+§ 73
 Sachüberschrift
 geändert
 § 73quinquies
@@ -2217,18 +2266,14 @@ aufgehoben
 aufgehoben
 § 8 Abs. 2
 eingefügt
-bis
-§ 13 Abs. 1
+§ 13bis Abs. 1
 geändert
-bis
-§ 13 Abs. 3
+§ 13bis Abs. 3
 geändert
 § 13bis Abs. 4
 geändert
 § 13quater Abs. 1 geändert
-quater
-§ 13
-Abs. 3 geändert
+§ 13quater Abs. 3 geändert
 § 16bis
 eingefügt
 
@@ -2739,12 +2784,12 @@ eingefügt
 aufgehoben
 § 53
 aufgehoben
-§ 53bis
-aufgehoben
-§ 54
-aufgehoben
 bis
+§ 53
+aufgehoben
 § 54
+aufgehoben
+§ 54bis
 aufgehoben
 § 55 Abs. 1
 geändert
@@ -2754,7 +2799,8 @@ aufgehoben
 geändert
 § 56 Abs. 5
 eingefügt
-§ 56bis
+bis
+§ 56
 aufgehoben
 § 57
 aufgehoben
@@ -2766,9 +2812,7 @@ aufgehoben
 aufgehoben
 § 65
 aufgehoben
-quater
-§ 73
-Abs. 1 geändert
+§ 73quater Abs. 1 geändert
 § 73quater Abs. 2 geändert
 
 GS Fundstelle
@@ -2830,6 +2874,7 @@ Beschluss
 16.12.2014
 16.12.2014
 16.12.2014
+21.08.2018
 
 Inkrafttreten
 01.01.2016
@@ -2838,6 +2883,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2018
 
 Element
 § 73quater Abs. 3
@@ -2846,6 +2892,7 @@ Element
 Titel 7.2
 § 97quater
 § 97quinquies
+§ 17 Abs. 1, c)
 
 Änderung
 geändert
@@ -2854,6 +2901,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2014, 70
@@ -2862,6 +2910,7 @@ GS 2014, 70
 GS 2014, 70
 GS 2014, 70
 GS 2014, 70
+GS 2018, 18
 
 25
 
@@ -3113,7 +3162,8 @@ b)
 a)
 § 13bis Abs. 4,
 b)
-§ 13bis Abs. 4, c)
+§ 13bis Abs. 4,
+c)
 § 13bis Abs. 4,
 d)
 § 13bis Abs. 4,
@@ -3194,15 +3244,19 @@ aufgehoben
 GS 2011, 13
 
 03.05.2011
-03.05.2011
 
 01.08.2011
-01.08.2011
 
-aufgehoben
 aufgehoben
 
 GS 2011, 13
+
+03.05.2011
+
+01.08.2011
+
+aufgehoben
+
 GS 2011, 13
 
 03.05.2011
@@ -3304,7 +3358,6 @@ GS 2011, 13
 § 14decies Abs. 4
 § 14decies Abs. 4
 § 14undecies
-§ 14undecies
 
 03.05.2011
 16.12.2014
@@ -3313,7 +3366,6 @@ GS 2011, 13
 03.05.2011
 16.12.2014
 04.04.2006
-16.12.2014
 
 01.08.2011
 01.01.2016
@@ -3322,7 +3374,6 @@ GS 2011, 13
 01.08.2011
 01.01.2016
 01.08.2006
-01.01.2016
 
 eingefügt
 geändert
@@ -3356,7 +3407,6 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
-aufgehoben
 
 GS 2011, 13
 GS 2014, 70
@@ -3364,12 +3414,13 @@ GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2014, 70
-GS 2014, 70
+-
 
 27
 
 413.121.1
 Element
+§ 14undecies
 § 15
 § 15
 § 15 Abs. 1
@@ -3383,6 +3434,7 @@ Element
 § 17
 
 Beschluss
+16.12.2014
 07.09.2010
 16.12.2014
 03.05.2011
@@ -3396,6 +3448,7 @@ Beschluss
 16.12.2014
 
 Inkrafttreten
+01.01.2016
 01.01.2011
 01.01.2016
 01.08.2011
@@ -3411,18 +3464,21 @@ Inkrafttreten
 § 17 Abs. 1
 § 17 Abs. 1, b)
 § 17 Abs. 1, c)
+§ 17 Abs. 1, c)
 § 17 Abs. 1, d)
 § 18
 
 16.12.2014
 16.12.2014
 16.12.2014
+21.08.2018
 16.12.2014
 16.12.2014
 
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2018
 01.01.2016
 01.01.2016
 
@@ -3517,18 +3573,12 @@ Inkrafttreten
 § 22
 § 23
 § 23
-§ 24
-§ 24
 
 04.04.2006
 29.11.2011
 04.04.2006
 29.11.2011
-04.04.2006
-29.11.2011
 
-01.08.2006
-01.08.2012
 01.08.2006
 01.08.2012
 01.08.2006
@@ -3537,6 +3587,7 @@ Inkrafttreten
 28
 
 Änderung
+aufgehoben
 totalrevidiert
 aufgehoben
 geändert
@@ -3552,6 +3603,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 Sachüberschrift
 geändert
@@ -3584,8 +3636,6 @@ aufgehoben
 totalrevidiert
 Sachüberschrift
 geändert
-totalrevidiert
-aufgehoben
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -3593,25 +3643,26 @@ aufgehoben
 
 GS Fundstelle
 GS 2014, 70
-GS 2011, 13
-GS 2014, 70
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
 GS 2014, 70
 GS 2011, 13
+GS 2014, 70
 GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2018, 18
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2011, 13
 GS 2011, 62
 GS 2011, 62
 GS 2011, 62
@@ -3623,53 +3674,22 @@ GS 2011, 62
 
 413.121.1
 Element
+§ 24
+§ 24
 § 24 Abs. 2
 § 25
 
 Beschluss
+04.04.2006
+29.11.2011
 07.09.2010
 29.11.2011
 
 Inkrafttreten
+01.08.2006
+01.08.2012
 01.01.2011
 01.08.2012
-
-Änderung
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-aufgehoben
-geändert
-
-GS Fundstelle
-GS 2011, 62
 
 § 25 Abs. 1
 § 25 Abs. 2
@@ -3797,11 +3817,12 @@ b)
 01.08.2011
 01.08.2011
 
-GS 2014, 70
-GS 2011, 62
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
+03.05.2011
+03.05.2011
+07.09.2010
+03.05.2011
+07.09.2010
+29.11.2011
 
 01.08.2011
 01.08.2011
@@ -3810,6 +3831,49 @@ GS 2011, 13
 01.01.2011
 01.08.2012
 
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35bis
+§ 35bis Abs. 4
+§ 35ter
+§ 35ter Abs. 2,
+b)
+
+Änderung
+totalrevidiert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -3829,56 +3893,34 @@ eingefügt
 eingefügt
 geändert
 
-§ 35 Abs. 1
-§ 35 Abs. 2
-§ 35bis
-§ 35bis Abs. 4
-§ 35ter
-§ 35ter Abs. 2,
-b)
-§ 36
-§ 37
-
-03.05.2011
-03.05.2011
-07.09.2010
-03.05.2011
-07.09.2010
-29.11.2011
-03.05.2011
-03.05.2011
-
-01.08.2011
-01.08.2011
-
-aufgehoben
-aufgehoben
-
+GS Fundstelle
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2014, 70
+GS 2011, 62
 GS 2011, 13
 GS 2011, 13
-
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
--
-
+GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
@@ -3888,6 +3930,8 @@ GS 2011, 62
 
 413.121.1
 Element
+§ 36
+§ 37
 § 38
 § 39
 § 40
@@ -3898,8 +3942,12 @@ Beschluss
 03.05.2011
 03.05.2011
 03.05.2011
+03.05.2011
+03.05.2011
 
 Inkrafttreten
+01.08.2011
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -4021,8 +4069,6 @@ Inkrafttreten
 § 53 Abs. 1, f)
 § 53 Abs. 1, g)
 § 53 Abs. 2
-§ 53 Abs. 3
-§ 53 Abs. 3
 
 16.12.2014
 04.04.2006
@@ -4034,8 +4080,6 @@ Inkrafttreten
 03.05.2011
 03.05.2011
 03.05.2011
-03.05.2011
-27.03.2001
 03.05.2011
 
 01.01.2016
@@ -4049,8 +4093,6 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2001
-01.08.2011
 
 30
 
@@ -4058,6 +4100,8 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 Sachüberschrift
 geändert
 geändert
@@ -4106,10 +4150,10 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
-geändert
 
 GS Fundstelle
+GS 2011, 13
+GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
@@ -4148,27 +4192,28 @@ GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
-GS 2011, 13
 
 413.121.1
 Element
+§ 53 Abs. 3
+§ 53 Abs. 3
 § 53 Abs. 4
 § 53 Abs. 4
 § 53bis
 
 Beschluss
+27.03.2001
+03.05.2011
 04.04.2006
 03.05.2011
 04.04.2006
 
 Inkrafttreten
+01.08.2001
+01.08.2011
 01.08.2006
 01.08.2011
 01.08.2006
-
-GS Fundstelle
-GS 2011, 13
--
 
 01.01.2016
 01.08.2011
@@ -4189,6 +4234,8 @@ GS 2011, 13
 Änderung
 geändert
 geändert
+geändert
+geändert
 Sachüberschrift
 geändert
 Sachüberschrift
@@ -4220,7 +4267,9 @@ geändert
 
 01.08.2011
 
-§ 53bis
+bis
+
+§ 53
 § 53bis Abs. 1
 § 54
 § 54
@@ -4288,6 +4337,30 @@ b)
 16.12.2014
 03.05.2011
 14.05.2013
+
+§ 65
+§ 65 Abs. 1
+§ 65 Abs. 2
+
+GS Fundstelle
+GS 2011, 13
+GS 2011, 13
+-
+
+GS 2014, 70
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2013, 14
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2011, 13
+GS 2013, 14
+
 03.05.2011
 
 01.08.2011
@@ -4349,12 +4422,10 @@ GS 2011, 13
 16.12.2014
 03.05.2011
 03.05.2011
-03.05.2011
 
 01.01.2016
 01.08.2011
 01.08.2011
-01.08.2011
 
 aufgehoben
 geändert
@@ -4377,34 +4448,13 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-Sachüberschrift
-geändert
-
-§ 65
-§ 65 Abs. 1
-§ 65 Abs. 2
-§ 66
 
 GS 2011, 13
 GS 2014, 70
 GS 2011, 13
 GS 2011, 13
-GS 2014, 70
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2013, 14
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2014, 70
-GS 2011, 13
-GS 2013, 14
 
 GS 2014, 70
-GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 
@@ -4412,14 +4462,20 @@ GS 2011, 13
 
 413.121.1
 Element
-§ 66 Abs. 2
-§ 67
+§ 66
 
 Beschluss
 03.05.2011
-03.05.2011
 
 Inkrafttreten
+01.08.2011
+
+§ 66 Abs. 2
+§ 67
+
+03.05.2011
+03.05.2011
+
 01.08.2011
 01.08.2011
 
@@ -4539,8 +4595,6 @@ Inkrafttreten
 § 95
 § 96
 § 97
-§ 97
-§ 97bis
 
 03.05.2011
 07.09.2010
@@ -4556,8 +4610,6 @@ Inkrafttreten
 03.09.1985
 07.09.2010
 22.12.1998
-03.05.2011
-22.12.1998
 
 01.08.2011
 01.01.2011
@@ -4572,13 +4624,13 @@ Inkrafttreten
 16.10.1985
 16.10.1985
 01.01.2011
-01.01.1999
-01.08.2011
 01.01.1999
 
 32
 
 Änderung
+Sachüberschrift
+geändert
 geändert
 Sachüberschrift
 geändert
@@ -4630,8 +4682,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
-aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 2011, 13
@@ -4640,18 +4690,20 @@ GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
+GS 2011, 13
 GS 2014, 70
 GS 2014, 70
 GS 2014, 70
 GS 2011, 13
 GS 2014, 70
-GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 -
 
 413.121.1
 Element
+§ 97
+§ 97bis
 § 97ter
 § 97ter
 Titel 7.2
@@ -4661,6 +4713,8 @@ Titel 7.2
 
 Beschluss
 03.05.2011
+22.12.1998
+03.05.2011
 16.12.2014
 16.12.2014
 16.12.2014
@@ -4669,6 +4723,8 @@ Beschluss
 
 Inkrafttreten
 01.08.2011
+01.01.1999
+01.08.2011
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4676,6 +4732,8 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -4684,6 +4742,7 @@ eingefügt
 aufgehoben
 
 GS Fundstelle
+GS 2011, 13
 GS 2011, 13
 GS 2014, 70
 GS 2014, 70
