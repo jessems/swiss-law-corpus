@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/127383/fr"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/127384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la délégation de compétences de la Direction de la santé publique et
 de la prévoyance sociale (ODél SAP)
-du 17.01.2001 (état au 01.01.2017)
+du 17.01.2001 (état au 01.11.2018)
 
 La Direction de la santé publique et de la prévoyance sociale du canton de
 Berne,
@@ -207,8 +207,9 @@ dépenses liées uniques inférieures ou égales à 500 000 francs,
 d
 dépenses liées périodiques inférieures ou égales à 100 000 francs.
 2
-Le secrétaire général ou la secrétaire générale ainsi que les chefs ou cheffes
-d’office peuvent déléguer, dans le règlement interne de leur unité administrative, tout ou partie de cette compétence à leurs suppléants ou suppléantes ainsi qu’aux responsables des secteurs et services qui leur sont subordonnés.
+Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes
+d’office peuvent déléguer, dans le règlement interne de leur unité administrative, tout ou partie de cette compétence à leurs suppléants et suppléantes ainsi
+qu’aux responsables des secteurs et services qui leur sont subordonnés. *
 
 5
 
@@ -216,10 +217,15 @@ d’office peuvent déléguer, dans le règlement interne de leur unité adminis
 
 3
 
-Les chefs et cheffes de l’Office des personnes âgées et handicapées (OPAH)
-et de l’Office des affaires sociales (OAS) autorisent tous les crédits d’engagement relevant de leurs domaines de compétence pour des subventions d’exploitation versées à des organismes responsables proposant des prestations
-d’aide sociale institutionnelle, dans la mesure où il leur incombe de conclure
-les contrats ou mandats de prestations avec lesdits organismes responsables. *
+Les chefs et cheffes d'office autorisent tous les crédits d’engagement relevant
+de leurs domaines de compétence pour des subventions d’exploitation versées
+à des organismes responsables proposant des prestations d’aide sociale institutionnelle, dans la mesure où il leur incombe de conclure les contrats ou mandats de prestations avec lesdits organismes responsables. L'alinéa 4 est réservé. *
+4
+
+Ils soumettent périodiquement au directeur ou à la directrice de la santé publique et de la prévoyance sociale une liste des crédits d’engagement visés à
+l’alinéa 3 qui sont prévus. Le directeur ou la directrice de la santé publique et
+de la prévoyance sociale peut refuser certains crédits d’engagement dans le
+délai convenu avec le chef ou la cheffe d’office. *
 Art. 11 *
 Unités administratives assimilées
 1
@@ -253,6 +259,10 @@ des compétences en matière de personnel et d'autorisation de dépenses.
 
 En cas d'empêchement, la compétence revient au suppléant ou à la suppléante.
 
+152.221.121.2
+
+6
+
 5 Dispositions transitoires et dispositions finales
 Art. 15
 Disposition transitoire
@@ -260,11 +270,6 @@ Disposition transitoire
 La présente ordonnance s'applique à tous les rapports de service existants et
 à toutes les procédures d'engagement en cours au moment de son entrée en
 vigueur.
-
-152.221.121.2
-
-6
-
 Art. 16
 Entrée en vigueur
 1
@@ -336,8 +341,8 @@ Entrée en vigueur
 01.09.2003
 01.09.2003
 01.09.2003
-01.02.2005
 01.01.2005
+01.02.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -510,11 +515,19 @@ abrogé
 Décision
 26.10.2016
 26.10.2016
+17.09.2018
+17.09.2018
+17.09.2018
+17.09.2018
 
 8
 Entrée en vigueur
 01.01.2017
 01.01.2017
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
 
 Elément
 
@@ -524,12 +537,24 @@ Référence ROB
 
 Art. 7 al. 1, c
 Art. 11 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 4
 
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 
 16-072
 16-072
+18-069
+18-069
+18-069
+18-069
 
 9
 
@@ -574,13 +599,13 @@ Art. 9 al. 1
 Art. 10
 Art. 10 al. 1
 Art. 10 al. 1
+Art. 10 al. 1
 Art. 10 al. 1, a
+Art. 10 al. 2
 Art. 10 al. 3
+Art. 10 al. 3
+Art. 10 al. 4
 Art. 11
-Art. 11 al. 1
-Art. 11 al. 1
-Art. 11 al. 1, a
-Art. 12
 
 17.01.2001
 03.05.2006
@@ -616,13 +641,13 @@ Art. 12
 03.05.2006
 08.02.2008
 18.09.2015
+17.09.2018
 18.09.2015
+17.09.2018
 08.02.2008
+17.09.2018
+17.09.2018
 03.05.2006
-18.09.2015
-26.10.2016
-18.09.2015
-14.02.2005
 
 Entrée en vigueur
 01.02.2001
@@ -659,13 +684,13 @@ Entrée en vigueur
 01.05.2006
 01.03.2001
 01.01.2015
+01.11.2018
 01.01.2015
+01.11.2018
 01.03.2001
+01.11.2018
+01.11.2018
 01.05.2006
-01.01.2015
-01.01.2017
-01.01.2015
-01.01.2005
 
 Modification
 
@@ -706,12 +731,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
+introduit
 modifié
-modifié
-modifié
-titre modifié
 
 01-14
 06-60
@@ -747,13 +772,13 @@ titre modifié
 06-60
 08-21
 15-80
+18-069
 15-80
+18-069
 08-21
+18-069
+18-069
 06-60
-15-80
-16-072
-15-80
-05-19
 
 152.221.121.2
 
@@ -763,13 +788,25 @@ Elément
 
 Décision
 
+Art. 11 al. 1
+Art. 11 al. 1
+Art. 11 al. 1, a
+Art. 12
 Art. 12
 Art. 13
 
+18.09.2015
+26.10.2016
+18.09.2015
+14.02.2005
 03.05.2006
 14.02.2005
 
 Entrée en vigueur
+01.01.2015
+01.01.2017
+01.01.2015
+01.01.2005
 01.05.2006
 01.01.2005
 
@@ -777,8 +814,16 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+titre modifié
 abrogé
 abrogé
 
+15-80
+16-072
+15-80
+05-19
 06-60
 05-19

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/127383/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/127384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Gesundheits- und
 Fürsorgedirektion (DelDV GEF)
-vom 17.01.2001 (Stand 01.01.2017)
+vom 17.01.2001 (Stand 01.11.2018)
 
 Die Gesundheits- und Fürsorgedirektion des Kantons Bern,
 gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -197,7 +197,7 @@ delegiert worden ist. *
 Art. 10 *
 Generalsekretariat, Ämter
 1
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher bewilligen, unter Vorbehalt von Absatz 3, in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen, unter Vorbehalt von Absatz 3, in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
 a*
 b
 c
@@ -216,16 +216,20 @@ BSG 621.1
 d
 
 gebundene wiederkehrende Ausgaben bis 100 000 Franken.
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Verwaltungseinheit ganz oder teilweise an ihre Stellvertreterinnen
-oder Stellvertreter sowie an die Leiterinnen oder Leiter der ihnen unterstellten
-Abteilungen und Dienste delegieren.
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Verwaltungseinheit ganz oder teilweise an ihre Stellvertreterinnen
+und Stellvertreter sowie an die Leiterinnen und Leiter der ihnen unterstellten
+Abteilungen und Dienste delegieren. *
 2
 
 3
 
-Die Vorsteherinnen oder Vorsteher des Alters- und Behindertenamts und des
-Sozialamts bewilligen in ihrem Zuständigkeitsbereich alle Verpflichtungskredite
-für Betriebsbeiträge an Trägerschaften von Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompetenz zum Abschluss von Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. *
+Die Vorsteherinnen und Vorsteher der Ämter bewilligen in ihrem Zuständigkeitsbereich alle Verpflichtungskredite für Betriebsbeiträge an Trägerschaften
+von Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompetenz zum Abschluss von Leistungsverträgen oder Leistungsaufträgen mit
+diesen Trägerschaften übertragen worden ist. Die Bewilligung erfolgt unter Vorbehalt von Absatz 4. *
+4
+
+Sie unterbreiten der Gesundheits- und Fürsorgedirektorin oder dem Gesundheits- und Fürsorgedirektor periodisch eine Liste mit den vorgesehenen Verpflichtungskrediten gemäss Absatz 3. Die Gesundheits- und Fürsorgedirektorin
+oder der Gesundheits- und Fürsorgedirektor kann einzelne Verpflichtungskredite innerhalb der mit der Vorsteherin oder dem Vorsteher vereinbarten Frist ablehnen. *
 Art. 11 *
 Gleichgestellte Organisationseinheiten
 1
@@ -252,6 +256,10 @@ Art. 13 *
 
 …
 
+152.221.121.2
+
+6
+
 4 Unterschriftsregelung
 Art. 14
 1
@@ -260,10 +268,6 @@ Die Unterschriftsbefugnis richtet sich nach den Befugnissen im Personalbereich u
 
 Im Verhinderungsfall kommt die Unterschriftsbefugnis den Stellvertreterinnen
 und Stellvertretern zu.
-
-152.221.121.2
-
-6
 
 5 Übergangs- und Schlussbestimmungen
 Art. 15
@@ -342,8 +346,8 @@ Inkrafttreten
 01.09.2003
 01.09.2003
 01.09.2003
-01.02.2005
 01.01.2005
+01.02.2005
 01.01.2005
 01.01.2005
 01.01.2005
@@ -516,19 +520,39 @@ BAG-Fundstelle
 152.221.121.2
 Beschluss
 26.10.2016
+17.09.2018
+17.09.2018
+17.09.2018
+17.09.2018
 
 8
 Inkrafttreten
 01.01.2017
+01.11.2018
+01.11.2018
+01.11.2018
+01.11.2018
 
 Element
 Art. 11 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 16-072
+18-069
+18-069
+18-069
+18-069
 
 9
 
@@ -570,14 +594,14 @@ Art. 9 Abs. 1
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 1, a
+Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 10 Abs. 3
+Art. 10 Abs. 4
 Art. 11
 Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a
-Art. 12
-Art. 12
 
 Beschluss
 17.01.2001
@@ -614,14 +638,14 @@ Beschluss
 03.05.2006
 08.02.2008
 18.09.2015
+17.09.2018
 18.09.2015
+17.09.2018
 08.02.2008
+17.09.2018
+17.09.2018
 03.05.2006
 18.09.2015
-26.10.2016
-18.09.2015
-14.02.2005
-03.05.2006
 
 Inkrafttreten
 01.02.2001
@@ -658,14 +682,14 @@ Inkrafttreten
 01.05.2006
 01.03.2001
 01.01.2015
+01.11.2018
 01.01.2015
+01.11.2018
 01.03.2001
+01.11.2018
+01.11.2018
 01.05.2006
 01.01.2015
-01.01.2017
-01.01.2015
-01.01.2005
-01.05.2006
 
 Änderung
 Erstfassung
@@ -703,13 +727,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
 
 BAG-Fundstelle
 01-14
@@ -746,28 +770,48 @@ BAG-Fundstelle
 06-60
 08-21
 15-80
+18-069
 15-80
+18-069
 08-21
+18-069
+18-069
 06-60
 15-80
-16-072
-15-80
-05-19
-06-60
 
 152.221.121.2
 Element
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+Art. 12
+Art. 12
 Art. 13
 
 10
 Beschluss
+26.10.2016
+18.09.2015
+14.02.2005
+03.05.2006
 14.02.2005
 
 Inkrafttreten
+01.01.2017
+01.01.2015
+01.01.2005
+01.05.2006
 01.01.2005
 
 Änderung
+geändert
+geändert
+Titel geändert
+aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+16-072
+15-80
+05-19
+06-60
 05-19
