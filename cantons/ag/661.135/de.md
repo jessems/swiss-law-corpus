@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.135"
 title: "Verordnung über die von der Kantonspolizei zu beziehenden Gebühren"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/2275/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/193727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/790"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Verordnung
 über die von der Kantonspolizei zu beziehenden Gebühren
-Vom 24. April 1996 (Stand 1. Januar 2015)
+Vom 24. April 1996 (Stand 1. November 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 2 Abs. 1 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 1) sowie § 25 Abs. 3 und § 26 Abs. 2 des Dekretes
-über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November
-1987 2),
+gestützt auf § 55 Abs. 2 des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 1) sowie die §§ 25 Abs. 3 und
+26 Abs. 2 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD)
+vom 24. November 1987 2), *
 beschliesst:
 § 1*
 
@@ -49,43 +49,43 @@ Fällen die Kantonspolizei. *
 1)
 2)
 
-SAR 661.110
+SAR 531.200
 SAR 221.150
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 1996 S. 114
+1996 S. 114
 
 1
 
 661.135
 § 2a * Personen- und Passkontrollen
-Die Gebühren für die Durchführung der Personen- und Passkontrollen auf Flugplätzen werden dem Betreiber oder der Betreiberin des Flugplatzes auferlegt und
-betragen:
+1
+Die Gebühren für die Durchführung der Personen- und Passkontrollen auf Flugplätzen werden dem Betreiber oder der Betreiberin des Flugplatzes auferlegt und be tragen:
 a)
-pro Einsatz während des Tages (Einsatzbeginn ab
-6.00 Uhr)
+pro Einsatz während des Tages (Einsatzbeginn ab 6.00
+Uhr)
 Fr. 100.–
 b)
-pro Einsatz während der Nacht (Einsatzbeginn ab
-20.00 Uhr) sowie an Sonn- und Feiertagen
+pro Einsatz während der Nacht (Einsatzbeginn ab 20.00
+Uhr) sowie an Sonn- und Feiertagen
 Fr. 125.–
-1
-
 § 2b * Arbeitsbücher
-Die Gebühren im Bereich der Kontrolle der Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen betragen:
+1
+Die Gebühren im Bereich der Kontrolle der Arbeits-, Lenk- und Ruhezeit der
+berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen betragen:
 a)
 für ein Arbeitsbuch nach Massgabe der Kosten, mindestens aber
 Fr. 5.–
 b)
-für die Befreiung von der Pflicht zur Führung des Arbeitsbuchs pro Person
+für die Befreiung von der Pflicht zur Führung des
+Arbeitsbuchs pro Person
 Fr. 15.–
 2
 Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen. *
-1
-
 § 2c * Verbrechensprävention
 1
-Die Gebühr für Dienstleistungen der Fachstelle Verbrechensprävention der Kantonspolizei beträgt Fr. 150.– pro Einsatzstunde und Beratungsperson. Teile einer
+Die Gebühr für Dienstleistungen der Fachstelle Verbrechensprävention der
+Kantonspolizei beträgt Fr. 150.– pro Einsatzstunde und Beratungsperson. Teile einer
 Stunde werden anteilsmässig berechnet.
 § 2d * Sportliche, kulturelle und weitere Anlässe *
 1
@@ -94,10 +94,9 @@ anderen Anlässen beträgt Fr. 120.– pro Stunde und Einsatzkraft. Sie wird zu 
 der Veranstalterin oder des Veranstalters erhoben. Teile einer Stunde werden anteilsmässig berechnet. *
 2
 Bei gemeinnützigen Veranstaltungen oder bei Anlässen der Jugend- und Nachwuchsförderung kann das Departement Volkswirtschaft und Inneres auf die Kosten
-des Polizeieinsatzes Ermässigungen bis maximal 50 % gewähren. Bei jährlich
-mehrmals stattfindenden Sportveranstaltungen kann im Rahmen einer Vereinbarung
-eine Jahrespauschale festgelegt werden, die mindestens ein Viertel der effektiven
-Kosten ausmachen muss. *
+des Polizeieinsatzes Ermässigungen bis maximal 50 % gewähren. Bei jährlich mehrmals stattfindenden Sportveranstaltungen kann im Rahmen einer Vereinbarung eine
+Jahrespauschale festgelegt werden, die mindestens ein Viertel der effektiven Kosten
+ausmachen muss. *
 3
 Die Gebühr für eine Bewilligung gemäss Art. 3a Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November
 2007 1) beträgt je nach Aufwand Fr. 50.– bis Fr. 2'000.–. *
@@ -110,18 +109,17 @@ SAR 533.100
 
 661.135
 § 2e * Verkehrsunterricht
-Für die Durchführung des Verkehrsunterrichts im Kindergarten und an der Volksschule durch die Kantonspolizei wird eine Gebühr zu Lasten der Trägergemeinde
-erhoben.
+1
+Für die Durchführung des Verkehrsunterrichts im Kindergarten und an der Volksschule durch die Kantonspolizei wird eine Gebühr zu Lasten der Trägergemeinde erhoben.
 2
 Die Gebühr beträgt Fr. 150.– pro Unterrichtsstunde und Instruktionsperson. Teile
 einer Stunde werden anteilsmässig berechnet. Für den Hin- und Rückfahrtsweg wird
 eine Pauschale von Fr. 150.– verrechnet.
-1
-
 § 2f * Ausnahme- und Schwertransporte
 1
 Für die verkehrspolizeiliche Planung und Begleitung von Ausnahme- und Schwertransporten wird eine Gebühr von Fr. 150.– pro Stunde und Einsatzkraft erhoben.
-Teile einer Stunde werden anteilsmässig berechnet. Für den Hin- und Rückfahrtsweg wird eine Pauschale von Fr. 150.– verrechnet.
+Teile einer Stunde werden anteilsmässig berechnet. Für den Hin- und Rückfahrtsweg
+wird eine Pauschale von Fr. 150.– verrechnet.
 § 2g * Nukleartransporte
 1
 Die Gebühr für die sicherheitspolizeiliche Planung und Begleitung von Nukleartransporten (Castor) beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden anteilsmässig berechnet.
@@ -131,22 +129,19 @@ Für ausserordentliche Dienstleistungen im Rahmen der Amts- und Rechtshilfe, wie
 gesonderte Gefangenentransporte, Mietausweisungen etc. wird eine Gebühr von
 Fr. 120.– pro Stunde und Einsatzkraft erhoben. Teile einer Stunde werden anteilsmässig berechnet.
 § 2i * Ein- und Abstellen von Motorfahrzeugen
-Für das Ein- und Abstellen von sichergestellten oder beschlagnahmten Motorfahrzeugen wird den fehlbaren Lenkerinnen und Lenkern eine Gebühr auferlegt. Diese
-beträgt pro Tag:
+1
+Für das Ein- und Abstellen von sichergestellten oder beschlagnahmten
+Motorfahrzeugen wird den fehlbaren Lenkerinnen und Lenkern eine Gebühr auferlegt. Diese beträgt pro Tag:
 a)
 in Einstellgaragen
 Fr. 10.50
 b)
 auf Abstellplätzen
 Fr. 6.50
-1
-
 § 2k * Private Sicherheitsdienste
 1
-Die Gebühr für Leistungen im Bereich der privaten Sicherheitsdienste, wie die
-Bearbeitung von Bewilligungsgesuchen, Änderungen, Entzug von Bewilligungen,
-Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben, etc., beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden
-anteilsmässig berechnet. *
+Die Gebühr für Leistungen im Bereich der privaten Sicherheitsdienste, wie die Bearbeitung von Bewilligungsgesuchen, Änderungen, Entzug von Bewilligungen, Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben,
+etc., beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden an teilsmässig berechnet. *
 a) * …
 b) * …
 
@@ -155,6 +150,7 @@ b) * …
 661.135
 § 3
 Kanzleigebühren
+1
 Die Kanzleigebühren für die Erstellung von Kopien von Unfallrapporten und anderen Anzeigesachen und deren Abgabe an Versicherungsgesellschaften und weitere
 Berechtigte betragen:
 a)
@@ -168,8 +164,6 @@ Höchstens
 Fr. 330.–
 2
 Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen. *
-1
-
 § 4*
 Mehrwertsteuer
 1
@@ -185,9 +179,9 @@ Die §§ 13 Abs. 2 und 3, 15 Abs. 7, 26a sowie 29 der Verordnung über die Steue
 Abgaben und Gebühren im Strassenverkehr vom 5. November 1984 2) sind aufgehoben. *
 § 6
 Inkrafttreten
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli
 1996 in Kraft.
-1
 
 Aarau, den 24. April 1996
 
@@ -235,6 +229,7 @@ Beschluss
 17.12.2014
 17.12.2014
 17.12.2014
+29.08.2018
 
 Inkrafttreten
 01.01.1999
@@ -262,6 +257,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.11.2018
 
 Element
 § 2a
@@ -289,6 +285,7 @@ Element
 § 2k Abs. 1
 § 2k Abs. 1, lit. a)
 § 2k Abs. 1, lit. b)
+Ingress
 
 Änderung
 eingefügt
@@ -316,33 +313,35 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
-AGS 1998 S. 317
-AGS 1998 S. 329
-AGS 1998 S. 337
-AGS 2000 S. 289
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2004 S. 338
-AGS 2004 S. 338
-AGS 2005 S. 763
-AGS 2006 S. 186
-AGS 2006 S. 186
-AGS 2013/3-23
-AGS 2014/6-22
-AGS 2014/6-22
-AGS 2014/6-22
+1998 S. 317
+1998 S. 329
+1998 S. 337
+2000 S. 289
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2004 S. 338
+2004 S. 338
+2005 S. 763
+2006 S. 186
+2006 S. 186
+2013/3-23
+2014/6-22
+2014/6-22
+2014/6-22
+2018/6-07
 
 5
 
@@ -350,6 +349,7 @@ AGS 2014/6-22
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 §1
 § 2 Abs. 1, lit. d)
 § 2 Abs. 2
@@ -379,6 +379,7 @@ Element
 6
 
 Beschluss
+29.08.2018
 25.11.1998
 24.11.2004
 04.09.2002
@@ -406,6 +407,7 @@ Beschluss
 04.09.2002
 
 Inkrafttreten
+01.11.2018
 01.01.1999
 01.01.2005
 01.01.2003
@@ -433,6 +435,7 @@ Inkrafttreten
 01.01.2003
 
 Änderung
+geändert
 aufgehoben
 geändert
 geändert
@@ -460,28 +463,29 @@ totalrevidiert
 eingefügt
 
 AGS Fundstelle
-AGS 1998 S. 337
-AGS 2004 S. 338
-AGS 2002 S. 300
-AGS 2006 S. 186
-AGS 1998 S. 317
-AGS 1998 S. 329
-AGS 2002 S. 300
-AGS 2004 S. 338
-AGS 2000 S. 289
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2005 S. 763
-AGS 2013/3-23
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2006 S. 186
-AGS 2014/6-22
-AGS 2014/6-22
-AGS 2014/6-22
-AGS 2002 S. 300
-AGS 2002 S. 300
-AGS 2002 S. 300
+2018/6-07
+1998 S. 337
+2004 S. 338
+2002 S. 300
+2006 S. 186
+1998 S. 317
+1998 S. 329
+2002 S. 300
+2004 S. 338
+2000 S. 289
+2002 S. 300
+2002 S. 300
+2005 S. 763
+2013/3-23
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2002 S. 300
+2006 S. 186
+2014/6-22
+2014/6-22
+2014/6-22
+2002 S. 300
+2002 S. 300
+2002 S. 300
