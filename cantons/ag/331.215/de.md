@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.215"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2013-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.215/versions/1802/show_as_json"
+version: "2018-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.215/versions/2653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1623"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Spitalliste
 
 (SpiliV)
 
-Vom 06.03.2013 (Stand 01.05.2013)
+Vom 06.03.2013 (Stand 01.11.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -30,32 +30,51 @@ beschliesst:
 - a) die allgemeinen Anforderungen, die ein Spital erfüllen muss, um auf der Spitalliste des Kantons aufgeführt zu sein,
 - b) das Verfahren zum Erlass der nach Leistungsaufträgen in Kategorien gegliederten Spitalliste.
 
+###### § 1a \* Definitionen
+
+<sup>1</sup> Ein Leistungsauftrag ist eine auf die Versorgungsplanung gemäss Art. 58b der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^2] in Verbindung mit Art. 39 Abs. 2<sup>ter</sup> des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3] abgestützte, bedarfsorientierte Sicherung des Angebots einer Einrichtung auf der Spitalliste gemäss Art. 58b Abs. 3 KVV. Bei der Erteilung ist die Wirtschaftlichkeit und Qualität der Leistungserbringung zwingend zu beachten. Die Erteilung kann zudem an Bedingungen und Auflagen geknüpft werden. Namentlich kann festgehalten werden, welche Leistungen in der Regel nicht stationär erbracht werden sollen oder ob Mindestfallzahlen erreicht werden müssen.
+
 ###### § 2 Allgemeine Anforderungen
 
-<sup>1</sup> Spitäler, die auf der Spitalliste mit einem Leistungsauftrag des Kantons aufgeführt sein wollen, müssen im Besitz einer gesundheitspolizeilichen Zulassung gemäss Art. 39 Abs. 1 lit. a–c des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] sein.
+<sup>1</sup> Die Leistungsaufträge werden pro Spitalstandort vergeben. Jeder Spitalstandort muss über eine Betriebsbewilligung als Spital des Standortkantons verfügen. \*
 
 <sup>2</sup> Sie müssen zudem die folgenden allgemeinen Anforderungen erfüllen:
 
-- a) Bereitschaft zur uneingeschränkten Aufnahme von Patientinnen und Patienten gemäss Art. 41a KVG,
-- b) Einhaltung von Mindestmengen und Infrastrukturvorgaben gemäss den Vorgaben in den Bewerbungsunterlagen, die sich an anerkannten Standards orientieren,
-- c) Nachweis von qualifiziertem Fachpersonal und dessen zeitlicher Verfügbarkeit gemäss den Vorgaben in den Bewerbungsunterlagen,
-- d) Vorlage eines Konzepts zur Verhinderung von Gelegenheitschirurgie und Gelegenheitsmedizin,
-- e) bei einem innerkantonalen Spital: Nachweis der Ausbildung einer angemessenen Zahl von Gesundheitsfachleuten oder des entsprechenden Einkaufs von Ausbildungsleistungen,
+- a) \* Bereitschaft zur uneingeschränkten Aufnahme von Patientinnen und Patienten gemäss Art. 41a KVG. Der Anteil ausschliesslich grundversicherter Patientinnen und Patienten muss mindestens 50 % der Gesamtanzahl der stationären Behandlungen betragen,
+- b) \* Einhaltung von Mindestmengen und Infrastrukturvorgaben gemäss den Vorgaben in den Bewerbungsunterlagen,
+- c) \* schriftlicher Nachweis zu Qualitätsanforderungen, namentlich zum Beschwerde- und Risikomanagement, zur Personalverfügbarkeit und -qualifikation, zur Spitalhygiene- und Infektionsprävention, zur Patientensicherheit und zur kardiopulmonalen Reanimation gemäss den Vorgaben in den Bewerbungsunterlagen,
+- d) \* …
+- e) \* …
 - f) Verwendung allgemein anerkannter Rechnungslegungsstandards,
 - g) Vorlage einer langfristigen Investitionsplanung,
-- h) Nachweis der zweckgebundenen Verwendung des Investitionsanteils der Tarife,
-- i) jährliche Durchführung mindestens einer eingeschränkten Revision gemäss Schweizerischem Obligationenrecht[^3],
+- h) \* …
+- i) jährliche Durchführung mindestens einer eingeschränkten Revision gemäss Schweizerischem Obligationenrecht[^4],
 - j) jährliche Durchführung einer anerkannten medizinischen Kodierrevision, soweit eine gesamtschweizerische, leistungsbezogene Tarifstruktur gemäss Art. 49 Abs. 1 KVG vom Bundesrat genehmigt wurde,
-- k) Durchführung national empfohlener Qualitätsmessungen und Publikation der Ergebnisse,
-- l) Zusammenarbeit oder Austausch zwischen Anbietern von spezialisierten Leistungen.
+- k) \* Beitritt zum "Nationalen Verein zur Qualitätsentwicklung in Spitälern und Kliniken (ANQ)" und Teilnahme an den dort koordinierten nationalen Messungen sowie Zustimmung, dass der Kanton die Ergebnisse vom ANQ erhält und publiziert,
+- l) \* …
+- m) \* Auflagen zur Digitalisierung, insbesondere zum elektronischen Patientendossier gemäss den Vorgaben in den Bewerbungsunterlagen,
+- n) \* Auflagen zur Integration von vorgelagerten und nachgelagerten Versorgungspartnern gemäss den Vorgaben in den Bewerbungsunterlagen,
+- o) \* keine Ausrichtung von direkt von Fallzahlen abhängigen Bonifikationen an Ärztinnen und Ärzte.
 
 <sup>3</sup> Die einzelnen Anforderungen gemäss Absatz 2 können in den Bewerbungsunterlagen spezifiziert oder mit einer Übergangsfrist von maximal drei Jahren verknüpft werden.
+
+###### § 2a \* Interkantonale Koordination
+
+<sup>1</sup> Im Rahmen einer neuen Spitalplanung sind Kantone zu einer Stellungnahme einzuladen,
+
+- a) die benachbart sind,
+- b) die Standortkantone eines auf der Spitalliste aufgenommenen, ausserkantonalen Spitals sind und/oder
+- c) aus denen gewichtige Patientenströme in die innerkantonalen Spitäler fliessen.
+
+<sup>2</sup> Werden allfällige im Rahmen einer solchen Stellungnahme gestellte Anträge nicht berücksichtigt, ist dies schriftlich zu begründen.
+
+<sup>3</sup> Bei Aufnahme von ausserkantonalen Spitälern auf die Spitalliste erfolgt die Erteilung der Leistungsaufträge unter Koordination mit den Standortkantonen.
 
 ###### § 3 Bewerbungsverfahren
 
 <sup>1</sup> Das Bewerbungsverfahren orientiert sich an den Grundsätzen der Gleichbehandlung, der Transparenz und des Wettbewerbs.
 
-<sup>2</sup> Es untersteht nicht dem öffentlichen Beschaffungsrecht, insbesondere nicht dem Submissionsdekret (SubmD) vom 26. November 1996[^4].
+<sup>2</sup> Es untersteht nicht dem öffentlichen Beschaffungsrecht, insbesondere nicht dem Submissionsdekret (SubmD) vom 26. November 1996[^5].
 
 <sup>3</sup> Das Departement Gesundheit und Soziales (DGS) sorgt für die Publikation der Verfahrenseröffnung im Amtsblatt des Kantons Aargau.
 
@@ -66,10 +85,10 @@ beschliesst:
 <sup>2</sup> Diese enthalten
 
 - a) die allgemeinen Anforderungen gemäss § 2,
-- b) den auf der Grundlage der Versorgungsplanung ermittelten Bedarf an Spitalleistungen, eingeteilt in Leistungsgruppen,
+- b) \* den auf der Grundlage der Versorgungsplanung ermittelten Bedarf an Spitalleistungen, eingeteilt in Leistungsbereiche,
 - c) für Akutsomatik, Psychiatrie und Rehabilitation die erforderlichen leistungsspezifischen Anforderungen inklusive allfälligen Mindestmengen,
 - d) die Definition der für die Versorgungsplanung und Beurteilung der Bewerbungen verwendeten Datensätze,
-- e) die Spezifikation der massgebenden Planungskriterien gemäss § 7 Abs. 3, insbesondere zu Qualität und Wirtschaftlichkeit der Leistungserbringung gemäss Art. 39 Abs. 2<sup>ter</sup> KVG,
+- e) \* die Spezifikation der massgebenden Planungskriterien gemäss § 7 Abs. 3, insbesondere zu Versorgungsrelevanz, Qualität und Wirtschaftlichkeit der Leistungserbringung,
 - f) die notwendigen Angaben für die Bewerbung und zum Verfahren, insbesondere einen für alle Bewerber geltenden Aktenschluss.
 
 ###### § 5 Bewerbungsablauf
@@ -94,14 +113,17 @@ beschliesst:
 
 <sup>1</sup> Das DGS stellt dem Regierungsrat Antrag auf Erlass der Spitalliste.
 
-<sup>2</sup> Die Erteilung beziehungsweise Nichterteilung von Leistungsaufträgen erfolgt durch Verfügung. Der Leistungsauftrag kann an Auflagen und Bedingungen geknüpft werden.
+<sup>2</sup> Die Erteilung beziehungsweise Nichterteilung von Leistungsaufträgen gemäss § 1a Abs. 1 erfolgt durch Verfügung. \*
 
 <sup>3</sup> Beim Erlass der Spitalliste beziehungsweise bei der Vergabe der Leistungsaufträge sind insbesondere zu berücksichtigen:
 
 - a) die Planungskriterien des Bundesrechts, einschliesslich der Spezifikationen in den Bewerbungsunterlagen gemäss § 4,
-- b) versorgungskonzeptionelle Vorgaben der Gesundheitspolitischen Gesamtplanung.
+- b) \* versorgungskonzeptionelle Vorgaben der Gesundheitspolitischen Gesamtplanung,
+- c) \* die interkantonale Koordination.
 
 <sup>4</sup> Ausnahmsweise können Leistungsaufträge auch Spitälern erteilt werden, die nicht sämtliche Anforderungen gemäss § 2 Abs. 2 und der Bewerbungsunterlagen erfüllen.
+
+<sup>4<sup>bis</sup></sup> Ein Spital, das als versorgungsrelevant erachtet wird, sich aber nicht von sich aus beworben hat, kann vom DGS nachträglich zu einer Bewerbung eingeladen werden. \*
 
 <sup>5</sup> Die Spitalliste und deren Änderungen sind im Amtsblatt des Kantons Aargau zu publizieren. Die Publikation kann auf die Verteilung der Leistungsgruppen pro Spital beschränkt werden.
 
@@ -109,7 +131,7 @@ beschliesst:
 
 <sup>1</sup> Die Leistungsaufträge gelten in der Regel für vier Jahre.
 
-<sup>2</sup> Spitäler, die einen Leistungsauftrag erhalten haben, können unter Einhaltung einer Frist von mindestens sechs Monaten und mit Zustimmung des Regierungsrats vor Ende der Periode gemäss Absatz 1 von der Erfüllung des Leistungsauftrags ganz oder teilweise entbunden werden. Die Zustimmung kann insbesondere erteilt werden, wenn die Versorgung der Kantonsbevölkerung gleichwohl sichergestellt ist oder das Spital einen gleichwertigen Ersatz verbindlich anzubieten vermag.
+<sup>2</sup> Spitäler, die einen Leistungsauftrag erhalten haben, können unter Einhaltung einer Frist von mindestens neun Monaten und mit Zustimmung des Regierungsrats von der Erfüllung des Leistungsauftrags jeweils auf Ende Jahr ganz oder teilweise entbunden werden. Die Zustimmung kann erteilt werden, wenn die Versorgung der Kantonsbevölkerung gleichwohl sichergestellt ist oder das Spital einen gleichwertigen Ersatz verbindlich anzubieten vermag. \*
 
 <sup>3</sup> Der Regierungsrat entscheidet über die ganze oder teilweise Entbindung vom Leistungsauftrag. Er trifft die zur Gewährleistung der Versorgungssicherheit notwendigen Anordnungen.
 
@@ -123,11 +145,13 @@ beschliesst:
 
 ###### § 10 Evaluation
 
-<sup>1</sup> Das DGS sorgt für eine periodische Evaluation der Spitalliste.
+<sup>1</sup> Die Versorgungsplanung wird vom DGS ​periodisch überprüft. \*
 
-<sup>2</sup> Spitäler, die sich neu oder mit einem geänderten Leistungsauftrag für die Spitalliste bewerben wollen, haben dies dem DGS bis spätestens 15 Monate vor Ablauf der Leistungsauftragsperiode gemäss § 8 Abs. 1 zu melden.
+<sup>2</sup> Spitäler, die sich neu oder mit einem geänderten Leistungsauftrag für die Spitalliste bewerben wollen, haben dies dem DGS ​mit hinreichender Begründung jeweils bis 31. März zu melden. Die Meldung hat den Anforderungen an die Bewerbungsunterlagen gemäss § 4 Abs. 2 zu entsprechen. \*
 
-<sup>3</sup> Der Regierungsrat entscheidet aufgrund der Evaluationsergebnisse und der eingegangenen neuen Bewerbungen, ob für die neue Leistungsauftragsperiode ein vollständiges, ein eingeschränktes oder gar kein Bewerbungsverfahren durchgeführt wird.
+<sup>3</sup> Der Regierungsrat entscheidet aufgrund der Evaluationsergebnisse oder der eingegangenen neuen Bewerbungen, ob ein vollständiges, ein eingeschränktes oder gar kein Bewerbungsverfahren durchgeführt wird. \*
+
+<sup>4</sup> Eine Aktualisierung der Spitalliste ohne Bewerbungsverfahren ist bei kleineren Anpassungen an den laufenden Leistungsaufträgen in formaler Hinsicht möglich. Diese betreffen namentlich den Nachvollzug von IVHSM-Entscheiden, den Nachvollzug von Kataloganpassungen der CHOP und ICD in den Leistungsgruppen-Definitionen (sofern die Leistungsaufträge der Spitäler nicht betroffen sind), den Nachvollzug von formellen Änderungen (beispielsweise Namenswechsel der Trägerschaft) sowie die Korrektur von Fehlern. Die Zuständigkeit dafür liegt beim DGS. \*
 
 ###### § 11 Inkrafttreten
 
@@ -152,14 +176,65 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.03.2013 | 01.05.2013 | Erlass | Erstfassung | 2013/2-04 |
+| 12.09.2018 | 01.11.2018 | § 1a | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 1 | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. a) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. b) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. c) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. d) | aufgehoben | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. e) | aufgehoben | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. h) | aufgehoben | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. k) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. l) | aufgehoben | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. m) | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. n) | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2 Abs. 2, lit. o) | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 2a | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 4 Abs. 2, lit. b) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 4 Abs. 2, lit. e) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 7 Abs. 2 | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 7 Abs. 3, lit. b) | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 7 Abs. 3, lit. c) | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 7 Abs. 4<sup>bis</sup> | eingefügt | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 8 Abs. 2 | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 10 Abs. 1 | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 10 Abs. 2 | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 10 Abs. 3 | geändert | 2018/6-10 |
+| 12.09.2018 | 01.11.2018 | § 10 Abs. 4 | eingefügt | 2018/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.03.2013 | 01.05.2013 | Erstfassung | 2013/2-04 |
+| § 1a | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 2 Abs. 1 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 2 Abs. 2, lit. a) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 2 Abs. 2, lit. b) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 2 Abs. 2, lit. c) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 2 Abs. 2, lit. d) | 12.09.2018 | 01.11.2018 | aufgehoben | 2018/6-10 |
+| § 2 Abs. 2, lit. e) | 12.09.2018 | 01.11.2018 | aufgehoben | 2018/6-10 |
+| § 2 Abs. 2, lit. h) | 12.09.2018 | 01.11.2018 | aufgehoben | 2018/6-10 |
+| § 2 Abs. 2, lit. k) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 2 Abs. 2, lit. l) | 12.09.2018 | 01.11.2018 | aufgehoben | 2018/6-10 |
+| § 2 Abs. 2, lit. m) | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 2 Abs. 2, lit. n) | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 2 Abs. 2, lit. o) | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 2a | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 4 Abs. 2, lit. b) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 4 Abs. 2, lit. e) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 7 Abs. 2 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 7 Abs. 3, lit. b) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 7 Abs. 3, lit. c) | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 7 Abs. 4<sup>bis</sup> | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
+| § 8 Abs. 2 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 10 Abs. 1 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 10 Abs. 2 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 10 Abs. 3 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 10 Abs. 4 | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
 
 [^1]: SAR 331.200
-[^2]: SR 832.10
-[^3]: SR 220
-[^4]: SAR 150.910
+[^2]: SR 832.102
+[^3]: SR 832.10
+[^4]: SR 220
+[^5]: SAR 150.910
