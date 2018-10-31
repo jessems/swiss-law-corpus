@@ -5,402 +5,213 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/415"
 title: "Ordonnance du 24 octobre 2001 sur l'aide en cas de catastrophe à l'étranger (OACata)"
 short: "OACata"
 lang: "fr"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/415/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-415-20040801-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/415/20181101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-415-20181101-fr-xml-7.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’aide en cas de catastrophe à l’étranger
-
 974.03
+
+Ordonnance <br>sur l’aide en cas de catastrophe à l’étranger
 
 (OACata)
-du 24 octobre 2001 (Etat le 27 juillet 2004)
+
+du 24 octobre 2001 (État le 1<sup>er</sup> novembre 2018)
 
 Le Conseil fédéral suisse,
-vu l’art. 15 de la loi fédérale du 19 mars 1976 sur la coopération au développement
-et l’aide humanitaire internationales1,
-vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire2 (loi sur l’armée),
-vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de
-la population et sur la protection civile3,4
+
+vu l’art. 15 de la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^1],<br>vu l’art. 150, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)[^2],<br>vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection<br>de la population et sur la protection civile[^3],[^4]
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup>
 
-Objet et champ d’application
+En ce qui concerne l’aide en cas de catastrophe à l’étranger, la présente ordonnance régit:
 
-1 La présente ordonnance régit en ce qui concerne l’aide en cas de catastrophe à
+- a. l’engagement et la coordination des moyens civils et militaires de la Confédération;
+- b. la coordination de ces moyens avec ceux des cantons.[^5]
 
-l’étranger:
-a.
+<sup>2</sup> Elle s’applique par analogie aux exercices effectués dans le cadre de l’aide en cas de catastrophe à l’étranger.
 
-l’engagement et la coordination des moyens de la Confédération;
-
-b.
-
-la coordination des moyens de la Confédération avec ceux des cantons.
-
-2 Elle s’applique par analogie aux exercices effectués dans le cadre de l’aide en cas
-
-de catastrophe à l’étranger.
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Aux termes de la présente ordonnance, on entend par:
-a.
 
-catastrophe:
+- a. catastrophe: un événement naturel ou un événement causé par l’homme dont la communauté qui en est victime ne peut pas maîtriser les effets directs en ne comptant que sur ses propres forces;
+- a<sup>bis</sup>. [^6] aide en cas de catastrophe: des prestations visant à maîtriser ou à prévenir des catastrophes;
+- b.[^7] région étrangère limitrophe: un territoire d’un autre État se trouvant dans une zone de 30 km environ au-delà de la fron-tière nationale;
+- c. Etat requérant: l’Etat dans lequel l’aide est mise en œuvre;
+- d.[^8] moyens: l’ensemble des équipes de secours et des spécialistes à disposition, y compris l’équipement, les biens de secours, les moyens d’approvisionnement et les prestations.
 
-un événement naturel ou un événement causé par
-l’homme dont la communauté qui en est victime ne
-peut pas maîtriser les effets directs en ne comptant que
-sur ses propres forces;
+###### Art. 3 Conditions préalables et compétences
 
-RO 2001 2740
-1
-RS 974.0
-2
-RS 510.10
-3
-RS 520.1
-4
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
+<sup>1</sup>
 
-1
+L’aide en cas de catastrophe peut être fournie:
 
-974.03
+- a. à la demande des autorités compétentes de l’Etat requérant;
+- b. à la demande d’une organisation internationale;
+- c. lorsqu’une proposition d’aide faite par la Suisse est acceptée.
 
-Coopération économique et technique internationale
+<sup>2</sup> Le Département fédéral des affaires étrangères (DFAE) est habilité à recevoir les demandes d’aide et à proposer de l’aide; pour ce qui est de la région étrangère limitrophe[^9], cette compétence appartient aussi aux gouvernements des cantons concernés.
 
-b.
+<sup>3</sup> Les autorités compétentes des cantons concernés informent immédiatement le DFAE des demandes et des offres d’assistance, ainsi que des opérations de secours menées par les cantons dans la région étrangère limitrophe.
 
-régions frontalières: les «Länder» (République fédérale d’Allemagne;
-République autrichienne), les départements (République française), et les provinces (République italienne)
-adjacents à la Suisse, ainsi que la Principauté de
-Liechtenstein;
+###### Art. 4 Impartialité et neutralité
 
-c.
+L’aide en cas de catastrophe est dispensée de manière neutre, impartiale et exempte de considérations d’ordre politique.
 
-Etat requérant:
+###### Art. 5 Subsidiarité
 
-l’Etat dans lequel l’aide est mise en œuvre;
+L’aide en cas de catastrophe consiste d’abord en moyens civils. Si ceux-ci se révèlent insuffisants, il peut aussi être fait appel aux moyens de l’armée pour autant que les autorités compétentes de l’Etat requérant y consentent.
 
-d.
+###### Art. 6[^10] Formes d’assistance
 
-moyens:
+L’aide en cas de catastrophe fournie par la Suisse peut revêtir notamment les formes suivantes:
 
-l’ensemble des équipes de secours à disposition, y
-inclus l’équipement, les biens de secours et les moyens
-d’approvisionnement.
+- a. envoi de spécialistes, notamment pour des tâches de vérification ou de conseil;
+- b. envoi d’équipes de secours;
+- c. livraison de biens de secours et de moyens d’approvisionnement;
+- d. mise à disposition ou engagement de moyens de transport et de moyens spéciaux;
+- e. apport de prestations financières.
 
-Art. 3
+###### Art. 6a[^11] Traités internationaux
 
-Conditions préalables et compétences
+<sup>1</sup> Le DFAE peut conclure des traités internationaux concernant l’aide en cas de catastrophe à l’étranger.
 
-1 L’aide en cas de catastrophe peut être fournie:
+<sup>2</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) peut conclure des traités internationaux selon l’art. 150*a* LAAM pour des engagements au sens de l’art. 10, al. 2, let. a.
 
-a.
+<sup>3</sup> Les offices fédéraux compétents peuvent conclure des traités internationaux de portée mineure et des accords de droit privé ou public relatifs à l’aide en cas de catastrophe à l’étranger, sous réserve de l’ouverture des crédits nécessaires.
 
-à la demande des autorités compétentes de l’Etat requérant;
+# Section 2 Moyens affectés à l’aide en cas de catastrophe à l’étranger
 
-b.
+###### Art. 7 Instrument civil de la Confédération
 
-à la demande d’une organisation internationale;
+<sup>1</sup> L’instrument civil à disposition de la Confédération pour l’aide en cas de catastrophe à l’étranger est le Domaine aide humanitaire et Corps suisse d’aide humanitaire (CSA) de la Direction du développement et de la coopération. Ce domaine mène des opérations de manière autonome et apporte son soutien à des organisations humanitaires partenaires, suisses et internationales. Sans restriction territoriale, il offre son aide dans les domaines de la prévention, du sauvetage, de la survie et de la reconstruction.[^12]
 
-c.
+<sup>2</sup> Le délégué à l’aide humanitaire et chef du CSA («délégué») dispose du CSA et d’autres moyens spécifiques. Ceux-ci comprennent notamment la Chaîne suisse de sauvetage, spécialisée dans la localisation, le sauvetage et la première prise en charge des personnes ensevelies lors de destructions.
 
-lorsqu’une proposition d’aide faite par la Suisse est acceptée.
+<sup>3</sup> Des militaires peuvent être détachés et engagés dans la Chaîne suisse de sauvetage en tant que volontaires.
 
-2 Le Département fédéral des affaires étrangères (DFAE) est habilité à recevoir les
+###### Art. 8[^13] Moyens de l’armée
 
-demandes d’aide et à proposer de l’aide; pour ce qui est des régions frontalières,
-cette compétence appartient aussi aux gouvernements des cantons concernés.
-3 Les
+<sup>1</sup> Sur requête du délégué, des moyens militaires peuvent être engagés pour des tâches de vérification ou de conseil de même que pour des opérations de secours et d’aide à la survie. Les mesures plus étendues relèvent de la compétence du Conseil fédéral.
 
-autorités compétentes des cantons concernés informent immédiatement le
-DFAE des demandes et des offres d’assistance, ainsi que des opérations de secours
-menées par les cantons dans les régions frontalières.
-Art. 4
+<sup>2</sup> Le commandement des Opérations (cdmt Op) peut admettre les militaires ayant achevé leur école de recrues dans le pool des volontaires pour des opérations d’assistance humanitaire de l’armée.
 
-Impartialité et neutralité
+<sup>3</sup> Toute opération de secours transfrontalière spontanée incluant des moyens militaires ne peut être ordonnée que par le DDPS en accord avec le DFAE.
 
-L’aide en cas de catastrophe est dispensée de manière neutre, impartiale et exempte
-de considérations d’ordre politique.
-Art. 5
+<sup>4</sup> Le cdmt Op décide de l’équipement des militaires. Ceux-ci sont en principe non armés.
 
-Subsidiarité
+###### Art. 9 Moyens des cantons frontaliers et de leurs communes
 
-L’aide en cas de catastrophe consiste d’abord en moyens civils. Si ceux-ci se révèlent insuffisants, il peut aussi être fait appel aux moyens de l’armée pour autant que
-les autorités compétentes de l’Etat requérant y consentent.
-Art. 6
+<sup>1</sup> Les moyens civils des cantons frontaliers et de leurs communes peuvent être mis en œuvre dans la région étrangère limitrophe à la demande des autorités compétentes de l’Etat requérant et dans le respect du droit cantonal et des accords en cas de catastrophe entre la Suisse et ses voisins.
 
-Formes d’assistance
+<sup>2</sup> Les moyens de la protection civile peuvent, à l’étranger, être engagés pour des opérations de sauvetage, de protection, de secours et d’assistance dans la région étrangère limitrophe.[^14]
 
-L’aide en cas de catastrophe fournie par la Suisse peut revêtir notamment les formes
-suivantes:
+<sup>3</sup> ...[^15]
 
-2
+# Section 3 Procédure
 
-a.
+###### Art. 10[^16] Décision d’engagement
 
-envoi d’équipes de secours ou de spécialistes;
+<sup>1</sup> Le délégué décide des engagements d’aide en cas de catastrophe de la Confédération. Il peut requérir auprès des autorités fédérales l’engagement des moyens dont celles-ci disposent.
 
-b.
+<sup>2</sup>
 
-fourniture de biens de secours et mise à disposition de moyens de transport;
+L’engagement de militaires est décidé par:
 
-c.
+- a. le DDPS sur demande du DFAE, en cas d’interventions urgentes comprenant jusqu’à 100 militaires non armés; le DDPS informe ultérieurement le Conseil fédéral;
+- b. le Conseil fédéral, sur demande du DDPS et du DFAE, dans tous les autres cas.
 
-apport de prestations financières.
+<sup>3</sup> Dans le cas d’interventions de la Chaîne suisse de sauvetage, le cdmt Op met les moyens militaires disponibles directement à la disposition du délégué. Il ordonne le service de piquet et décide des convocations pour les engagements.
 
-Aide en cas de catastrophe à l'étranger
+###### Art. 11 Direction et conduite
 
-974.03
+<sup>1</sup> Le délégué désigne un chef d’intervention. Celui-ci dirige et coordonne toutes les équipes de secours suisses engagées sur place.
 
-Section 2
+<sup>2</sup> Le cdmt Op désigne le commandant de l’aide militaire en cas de catastrophe. Le commandant de l’aide militaire en cas de catastrophe et le responsable des formations de la protection civile sont mis à la disposition, sur place, du chef de l’intervention. Ils sont respectivement responsables de la conduite de la troupe et des formations de la protection civile.[^17]
 
-Moyens affectés à l’aide en cas de catastrophe à l’étranger
+<sup>3</sup> Lorsque seuls des moyens des cantons frontaliers et de leurs communes sont engagés, la conduite et la coordination des secours incombent aux autorités cantonales ou à un chef des opérations désigné par elles.
 
-Art. 7
+###### Art. 12 Responsabilité de l’engagement
 
-Instrument civil de la Confédération
+<sup>1</sup> Le délégué est responsable de l’engagement des moyens de la Confédération ainsi que, le cas échéant, de l’engagement simultané de moyens de la Confédération et des cantons.
 
-1 L’instrument civil à disposition de la Confédération pour l’aide en cas de catastro-
+<sup>2</sup> Lorsque seuls des moyens des cantons frontaliers et de leurs communes sont engagés, la responsabilité des opérations incombe aux autorités à qui appartient la décision d’intervenir et de mobiliser ces moyens.
 
-phe à l’étranger est le Domaine aide humanitaire et Corps suisse d’aide humanitaire
-(CSA) de la Direction du développement et de la coopération. Ce domaine mène des
-opérations de manière autonome et apporte son soutien à des organisations humanitaires partenaires, suisses et internationales. Sans restriction territoriale, il offre son
-aide dans les domaines de la prévention, du sauvetage, de la survie et de la reconstruction.5
-2 Le délégué à l’aide humanitaire et chef du CSA («délégué») dispose du CSA et
+###### Art. 13 Coordination et direction générale
 
-d’autres moyens spécifiques. Ceux-ci comprennent notamment la Chaîne suisse de
-sauvetage, spécialisée dans la localisation, le sauvetage et la première prise en
-charge des personnes ensevelies lors de destructions.
-3 Des militaires peuvent être détachés et engagés dans la Chaîne suisse de sauvetage
-en tant que volontaires.
+<sup>1</sup> Les missions de secours suisses sont placées sous la direction générale des autorités de l’Etat requérant ou des organisations internationales qui leur viennent en aide.
 
-Art. 8
+<sup>2</sup> Les missions de secours suisses sont coordonnées avec les opérations de l’Etat requérant ainsi qu’avec celles des organisations internationales ou d’autres Etats.
 
-Moyens de l’armée
+# Section 4 Dispositions communes
 
-1 Sur requête du délégué, les moyens de l’armée peuvent être engagés à l’étranger
+###### Art. 14[^18] Statut
 
-pour des opérations de secours et d’aide à la survie. Des mesures plus étendues relèvent de la compétence du Conseil fédéral.
-1bis L’Etat-major de conduite de l’armée (EM cond A) peut admettre dans le Pool
-des volontaires pour les opérations d’assistance humanitaire de l’armée les militaires
-ayant achevé leur école de recrues. L’EM cond A ordonne la mise de piquet et
-décide de la convocation pour des engagements.6
-2 Toute opération de secours transfrontières spontanée ne peut être ordonnée que par
+Les équipes de secours sont soumises à la législation de l’Etat de transit ou de l’Etat requérant pour la durée de l’engagement. Sont réservées les dispositions divergentes des traités internationaux[^19].
 
-le Département fédéral de la défense, de la protection de la population et des sports
-(DDPS), en accord avec le DFAE.
-3 L’EM cond A décide de l’équipement des militaires engagés dans des opérations
+###### Art. 15 Formation et niveau des prestations
 
-de secours. Ceux-ci sont en principe non armés.7
-Art. 9
+La Confédération et les cantons veillent à ce que l’instruction, les capacités et les engins spéciaux de leurs équipes de secours correspondent aux normes reconnues à l’échelon international.
 
-Moyens des cantons frontaliers et de leurs communes
+###### Art. 16 Coûts d’intervention
 
-1 Les moyens civils des cantons frontaliers et de leurs communes peuvent être mis
+<sup>1</sup> L’aide en cas de catastrophe est fournie gratuitement. Les dispositions de traités internationaux sont réservées.
 
-en œuvre dans les régions frontalières à la demande des autorités compétentes de
-l’Etat requérant et dans le respect du droit cantonal et des accords en cas de catastrophe entre la Suisse et ses voisins.
+<sup>2</sup> Les coûts de l’aide suisse en cas de catastrophe à l’étranger sont à la charge des collectivités publiques qui organisent les interventions.
 
-5
-6
-7
+<sup>3</sup>
 
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-Introduit par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
+Les départements fédéraux financent l’engagement de leurs propres moyens. Le DFAE assume en outre les frais accessoires restants découlant d’un engagement à l’étranger, en particulier pour ce qui concerne:
 
-3
+- a. le transport du personnel vers le secteur d’engagement et retour;
+- b. l’hébergement et la subsistance sur place;
+- c. le matériel supplémentaire.[^20]
 
-974.03
+###### Art. 17[^21] Indemnisations
 
-Coopération économique et technique internationale
+Sauf dispositions contraires des traités internationaux, la Confédération se porte garante pour les dommages causés à des tiers par les membres du CSA, des formations de la protection civile ou de l’armée, conformément aux dispositions de la loi du 14 mars 1958 sur la responsabilité[^22], de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile ou de loi sur l’armée.
 
-2 Les moyens de la protection civile peuvent, à l’étranger, être engagés pour des opé-
+# Section 5 Dispositions finales
 
-rations de sauvetage, de protection, de secours et d’assistance dans les régions frontalières.8
-3 Au-delà des régions frontalières, les moyens de la protection civile peuvent être
+###### Art. 18 Application
 
-engagés dans les missions du CSA ou de la Chaîne suisse de sauvetage sous la conduite de ces organes.
+L’exécution de la présente ordonnance incombe aux départements impliqués dans l’aide en cas de catastrophe à l’étranger.
 
-Section 3
+###### Art. 19 Abrogation du droit en vigueur
 
-Procédure
+L’ordonnance du 2 décembre 1985 réglant l’engagement des militaires des troupes de protection aérienne pour l’aide en cas de catastrophe à l’étranger[^23] est abrogée.
 
-Art. 10
+###### Art. 20 Entrée en vigueur
 
-Décision d’engagement et mise sur pied
+La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2001.
 
-1 Le délégué décide des opérations de secours de la Confédération en cas de catas-
-
-trophe. Il peut requérir auprès de l’EM cond A, auprès de l’Office fédéral de la protection de la population et auprès d’autres autorités fédérales, l’engagement des
-moyens dont ceux-ci disposent.9
-2 Les interventions de formations de l’armée sont décidées par le Conseil fédéral sur
-
-proposition du DDPS et du DFAE.
-3 Dans le cas d’interventions de la Chaîne suisse de sauvetage, l’EM cond A met les
-
-moyens de l’armée directement à la disposition du délégué.10
-4 L’engagement de formations de la protection civile dans les régions frontalières est
-
-décidé par le Conseil fédéral.11
-Art. 11
-
-Direction et conduite
-
-1 Le délégué désigne un chef d’intervention. Celui-ci dirige et coordonne toutes les
-
-équipes de secours suisses engagées sur place.
-2 Le commandant désigné par l’EM cond A pour diriger les formations militaires et
-
-le responsable des formations de la protection civile sont mis à la disposition, sur
-place, du chef de l’intervention. Ils sont, chacun en ce qui le concerne, responsables
-de la conduite de la troupe et des formations de la protection civile.12
-3 Lorsque seuls des moyens des cantons frontaliers et de leurs communes sont enga-
-
-gés, la conduite et la coordination des secours incombent aux autorités cantonales ou
-à un chef des opérations désigné par elles.
-
-8
-9
-10
-11
-12
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-
-Aide en cas de catastrophe à l'étranger
-
-Art. 12
-
-974.03
-
-Responsabilité de l’engagement
-
-1 Le délégué est responsable de l’engagement des moyens de la Confédération ainsi
-
-que, le cas échéant, de l’engagement simultané de moyens de la Confédération et des
-cantons.
-2 Lorsque seuls des moyens des cantons frontaliers et de leurs communes sont enga-
-
-gés, la responsabilité des opérations incombe aux autorités à qui appartient la décision d’intervenir et de mobiliser ces moyens.
-Art. 13
-
-Coordination et direction générale
-
-1 Les missions de secours suisses sont placées sous la direction générale des autori-
-
-tés de l’Etat requérant ou des organisations internationales qui leur viennent en aide.
-2 Les missions de secours suisses sont coordonnées avec les opérations de l’Etat
-
-requérant ainsi qu’avec celles des organisations internationales ou d’autres Etats.
-
-Section 4
-
-Dispositions communes
-
-Art. 1413
-
-Statut
-
-Les équipes de secours sont soumises à la législation de l’Etat de transit ou de l’Etat
-requérant pour la durée de l’engagement. Sont réservées les dispositions divergentes
-des accords internationaux.
-Art. 15
-
-Formation et niveau des prestations
-
-La Confédération et les cantons veillent à ce que l’instruction, les capacités et les
-engins spéciaux de leurs équipes de secours correspondent aux normes reconnues à
-l’échelon international.
-Art. 16
-
-Coûts d’intervention
-
-1 L’aide en cas de catastrophe est fournie gratuitement. Les dispositions d’accords
-
-internationaux sont réservées.
-2 Les coûts de l’aide suisse en cas de catastrophe
-
-à l’étranger sont à la charge des
-collectivités publiques qui organisent les interventions.
-
-3 Les départements fédéraux financent l’engagement de leurs propres moyens.
-
-13
-
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-
-5
-
-974.03
-Art. 1714
-
-Coopération économique et technique internationale
-
-Indemnisations
-
-Sauf dispositions contraires des accords internationaux, la Confédération se porte
-garante pour les dommages causés à des tiers par les membres du CSA, des formations de la protection civile ou de l’armée, conformément aux dispositions de la loi
-du 14 mars 1958 sur la responsabilité15, de la loi fédérale du 4 octobre 2002 sur la
-protection de la population et sur la protection civile ou de loi sur l’armée.
-
-Section 5
-
-Dispositions finales
-
-Art. 18
-
-Application
-
-L’exécution de la présente ordonnance incombe aux départements impliqués dans
-l’aide en cas de catastrophe à l’étranger.
-Art. 19
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 2 décembre 1985 réglant l’engagement des militaires des troupes
-de protection aérienne pour l’aide en cas de catastrophe à l’étranger16 est abrogée.
-Art. 20
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er novembre 2001.
-
-14
-15
-16
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3549).
-RS 170.32
-[RO 1985 1872, 1987 1138]
+[^1]: RS 974.0
+[^2]: RS 510.10
+[^3]: RS 520.1
+[^4]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^6]: Introduit par le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^9]: Nouvelle expression selon le ch. I de l’O. du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^11]: Introduit par le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004 (RO 2004 3549).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004 (RO 2004 3549).
+[^15]: Abrogé par le ch. I de l’O du 28 sept. 2018, avec effet au 1er nov. 2018 (RO 2004 3549).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004 (RO 2004 3549).
+[^19]: Nouvelle expression selon le ch. I de l’O. du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3379).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004 (RO 2004 3549).
+[^22]: RS 170.32
+[^23]: [RO 1985 1872, 1987 1138]
