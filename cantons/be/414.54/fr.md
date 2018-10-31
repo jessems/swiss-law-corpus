@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "414.54"
-title: "Verordnung über die Besoldung der Geistlichen der jüdischen Gemeinden"
+title: "Verordnung über die Finanzierung der Geistlichen der jüdischen Gemeinden"
 lang: "fr"
-version: "1997-09-01"
-source: "https://www.lexfind.ch/tolv/117912/fr"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/117914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21429"
 format: "pdf"
 ---
@@ -14,73 +14,86 @@ format: "pdf"
 414.54
 
 Ordonnance
-sur la rémunération des rabbins
-du 25.06.1997 (état au 01.09.1997)
+sur le financement des postes de rabbins (OFPR)
+du 29.08.2018 (état au 01.11.2018)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 9 de la loi du 28 janvier 1997 concernant les communautés
+vu l’article 9, alinéa 1 de la loi du 28 janvier 1997 concernant les communautés
 israélites1),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 Art. 1
-Principe
+Principes
 1
-Le travail d'accompagnement spirituel dans les communautés israélites est
-rémunéré par le canton de Berne à raison de l'équivalent d'un poste à cent
-pour cent.
+Le travail d'accompagnement spirituel dans la Communauté juive de Berne et
+la Communauté israélite de Bienne est rémunéré par le canton de Berne, qui
+verse à la Communauté juive de Berne une subvention finançant le traitement
+d’un poste de religieux juif ou de religieuse juive (rabbin, femme rabbin) à plein
+temps.
+2
+
+La subvention cantonale prévue à l’alinéa 1 correspond au traitement d’un
+poste cantonal de la classe de traitement 23 et aux échelons individuels du
+rabbin engagé ou de la femme rabbin engagée, cotisations de l’employeur aux
+assurances sociales comprises.
+3
+
+Si la Communauté juive de Berne n’engage un rabbin ou une femme rabbin
+qu’à temps partiel, la subvention cantonale est réduite d’autant.
 Art. 2
 Election et engagement
 1
-L'élection et l'engagement du ou des rabbin(s) appelé(s) à occuper le ou les
-poste(s) créé(s) en vertu de l'article premier sont régis par les principes figurant
-aux articles 29, 1er alinéa, 30, 31 à 34 et 51 de la loi du 6 mai 1945 sur les
-Eglises nationales bernoises2) ainsi que par l'ordonnance du 8 mai 1996 sur
-l'élection des ecclésiastiques3).
-Art. 3
-Financement
-1
-Le financement s'effectue dans le cadre du budget alloué aux postes
-d'ecclésiastiques créés par l'arrêté du Grand Conseil du 16 janvier 1996
-concernant la fixation des postes d'ecclésiastiques des Eglises nationales
-bernoises.
+La Communauté juive de Berne et la Communauté israélite de Bienne fixent
+ensemble les modalités de l’élection et de l’engagement du rabbin ou de la
+femme rabbin.
+2
+
+La Communauté juive de Berne engage directement le rabbin ou la femme
+rabbin.
 
 1)
 
 RSB 410.51
-RSB 410.11
-3)
-Abrogée, actuellement O du 19. 10. 2011 sur les rapports de travail des titulaires de poste
-d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA); RSB 414.311
 * Tableaux des modifications à la fin du document
-97-52
-2)
+18-063
 
 414.54
 
 2
 
+Art. 3
+Modalités de versement
+1
+La Communauté juive de Berne convient avec le service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
+des modalités de versement de la subvention cantonale.
 Art. 4
 Disposition transitoire
 1
-Les dispositions concernant les élections contenues dans l'ordonnance du 8
-mai 1996 sur l'élection des ecclésiastiques 4) ne s'appliquent pas au rabbin déjà
-en poste au moment de l'entrée en vigueur de la présente ordonnance.
+A la date d’entrée en vigueur de la présente ordonnance, le canton continue à
+rémunérer directement le rabbin qu’il avait engagé, jusqu’à ses 65 ans, âge de
+sa retraite ordinaire.
+2
+
+Le rabbin reste assuré à la Caisse de pension bernoise en tant que retraité.
+
 Art. 5
+Abrogation d’un acte législatif
+1
+L’ordonnance du 25 juin 1997 sur la rémunération des rabbins 1) est abrogée.
+Art. 6
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1er septembre 1997.
+La présente ordonnance entre en vigueur le 1er novembre 2018.
 
-Berne, le 25 juin 1997
+Berne, le 29 août 2018
 
-4)
+1)
+
+RSB 414.54
 
 Au nom du Conseil-exécutif,
-la présidente: Zölch
-le chancelier: Nuspliger
-
-Abrogée, actuellement O du 19. 10. 2011 sur les rapports de travail des titulaires de poste
-d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA); RSB 414.311
+le président: Neuhaus
+le chancelier: Auer
 
 3
 
@@ -88,11 +101,10 @@ d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA); RSB 414.311
 
 Tableau des modifications par date de décision
 Décision
-25.06.1997
+29.08.2018
 
-Entrée en
-vigueur
-01.09.1997
+Entrée en vigueur
+01.11.2018
 
 Elément
 
@@ -104,7 +116,7 @@ Texte législatif
 
 première version
 
-97-52
+18-063
 
 414.54
 
@@ -117,11 +129,10 @@ Décision
 
 Texte législatif
 
-25.06.1997
+29.08.2018
 
-Entrée en
-vigueur
-01.09.1997
+Entrée en vigueur
+01.11.2018
 
 Modification
 
@@ -129,4 +140,4 @@ Référence ROB
 
 première version
 
-97-52
+18-063
