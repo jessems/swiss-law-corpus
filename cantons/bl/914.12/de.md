@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "914.12"
 title: "Verordnung über die Berufe im Gesundheitswesen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/16390/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/237619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3809"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berufe im Gesundheitswesen
-Vom 17. März 2009 (Stand 1. Juli 2010)
-
+Vom 17. März 2009 (Stand 1. November 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf §§ 10, 11, 12, 18, 24, 25, 26, 29, 34 und 35 des Gesundheitsgesetzes vom 21. Februar 20081),
 beschliesst:
@@ -98,16 +97,16 @@ eine Inspektion der Ausrüstung, Einrichtung und Räumlichkeiten durchzuführen;
 c.
 Fachexperten beizuziehen;
 d.
-Auskünfte von anderen Behörden nach § 17 Abs. 2 des Gesundheitsgesetzes1) einzuholen;
+Auskünfte von anderen Behörden nach § 17 Abs. 2 des Gesundheitsgesetzes2) einzuholen;
 e.
 eine Begutachtung der Gesuchstellerin oder des Gesuchstellers nach
-§ 13 Absatz 2 des Gesundheitsgesetzes 2) anzuordnen.
+§ 13 Absatz 2 des Gesundheitsgesetzes3) anzuordnen.
 § 5
 Bewilligung
 1
 Die Bewilligung kann befristet oder mit Auflagen versehen werden.
-1) GS 36.0808, SGS 901
 2) GS 36.0808, SGS 901
+3) GS 36.0808, SGS 901
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -117,16 +116,16 @@ GS 36.0988
 
 914.12
 
-2
-
 Die bewilligungspflichtige Tätigkeit darf erst aufgenommen werden, wenn die
 Bewilligung vorliegt.
+2
+
 1.3 Meldeverfahren
 § 6
 Meldung
 1
-Tätigkeiten, die nach § 10 des Gesundheitsgesetzes 1) einer Meldepflicht unterstehen, sind der Direktion unter Angabe der Dauer der Tätigkeit schriftlich
-zu melden.
+Tätigkeiten, die nach § 10 des Gesundheitsgesetzes4) einer Meldepflicht unterstehen, sind der Direktion unter Angabe der Dauer der Tätigkeit schriftlich zu
+melden.
 2
 Der Meldung sind beizulegen:
 a.
@@ -150,7 +149,7 @@ Die meldepflichtige Tätigkeit darf erst aufgenommen werden, wenn die Bestätigu
 § 8
 Meldung von Änderungen
 1
-Die Pflicht zur Meldung von Änderungen gemäss § 18 Absatz 2 des Gesundheitsgesetzes2) betrifft insbesondere:
+Die Pflicht zur Meldung von Änderungen gemäss § 18 Absatz 2 des Gesundheitsgesetzes5) betrifft insbesondere:
 a.
 die Beendigung der selbständigen oder unselbständigen Tätigkeit, sofern
 diese nicht mit dem Ablauf einer befristeten Bewilligung, einer gesetzlichen Beschränkung der Dauer der Tätigkeit oder dem Ablauf einer im
@@ -160,8 +159,8 @@ b.
 c.
 neu erworbene Diplome und Weiterbildungstitel.
 
-1) GS 36.0808, SGS 901
-2) GS 36.0808, SGS 901
+4) GS 36.0808, SGS 901
+5) GS 36.0808, SGS 901
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -215,9 +214,7 @@ Herausgabe der Patientendokumentation im Original zu verlangen.
 § 12
 Räumlichkeiten, Einrichtungen und Apparate
 1
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber darf die bewilligte
-Tätigkeit nur in geeigneten Räumlichkeiten ausüben. Vorbehalten bleiben
-Hausbesuche.
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber darf die bewilligte Tätigkeit nur in geeigneten Räumlichkeiten ausüben. Vorbehalten bleiben Hausbesuche.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0988
@@ -226,13 +223,14 @@ GS 36.0988
 
 914.12
 
-2
-
 Die Räumlichkeiten sind geeignet, wenn sie für die Ausübung der Tätigkeit
 zweckmässig eingerichtet sind. Sie dürfen für keinen anderen Zweck genutzt
 werden.
 3
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber sowie das Praxispersonal müssen hinsichtlich deren Bedienung von Apparaten eingehend instruiert sein.
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber sowie das Praxispersonal müssen hinsichtlich deren Bedienung von Apparaten eingehend instruiert
+sein.
+2
+
 § 13
 Berufsbezeichnung
 1
@@ -243,8 +241,9 @@ anerkannten Diplomen oder Weiterbildungstiteln zu verwenden.
 3
 Besteht für eine Tätigkeit kein eidgenössischer oder eidgenössisch anerkannter Berufsabschluss, ist eine gebräuchliche, nicht irreführende Berufsbezeichnung zu verwenden.
 4
-Die Berufsbezeichnung ist in deutscher Sprache zu führen. Zusätzlich darf
-die Bezeichnung des Diploms oder des Weiterbildungstitels in der Originalsprache verwendet werden.
+Die Berufsbezeichnung ist in deutscher Sprache zu führen. Zusätzlich darf die
+Bezeichnung des Diploms oder des Weiterbildungstitels in der Originalsprache
+verwendet werden.
 5
 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialistin oder
 Spezialist oder als Fach- oder Spezialpraxis für eine bestimmte Fachrichtung
@@ -255,8 +254,9 @@ Ankündigung und Werbung
 Verboten ist jede Ankündigung oder Werbung, welche nicht wahrheitsgetreu
 oder irreführend ist, namentlich in Bezug auf die bewilligte und ausgeübte Tätigkeit, die absolvierte Aus- und Weiterbildung, besondere Fähigkeiten der Inhaberin oder des Inhabers der Bewilligung oder zu erwartende Therapieerfolge.
 2
-Hinweise auf besondere Fachkenntnisse und Schwerpunkttätigkeiten sind
-nur zulässig, wenn besondere Kenntnisse und Fähigkeiten in diesem Fachbereich nachgewiesen werden können.
+Hinweise auf besondere Fachkenntnisse und Schwerpunkttätigkeiten sind nur
+zulässig, wenn besondere Kenntnisse und Fähigkeiten in diesem Fachbereich
+nachgewiesen werden können.
 3
 Jede Ankündigung und Werbung muss gut erkennbar den Namen und die
 Berufsbezeichnung nach § 13 der Inhaberin oder des Inhabers der Bewilligung
@@ -265,7 +265,6 @@ Personen aufgeführt, sind diese als solche zu bezeichnen.
 4
 Erfolgt die Ankündigung oder Werbung unter dem Namen einer Firma, einer
 Gemeinschaftspraxis oder dergleichen sind zusätzlich Namen und Berufsbezeichnungen gemäss Abs. 3 gut erkennbar aufzuführen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0988
@@ -316,23 +315,37 @@ und Assistenzärzten dem kantonsärztlichen Dienst unter Angabe der Personalien,
 
 GS 36.0988
 
-7
-
 914.12
 
+7
 2.2 Apothekerinnen und Apotheker
-§ 19
-Stellvertreterinnen und Stellvertreter
+§ 19 *
+
+…
+
+§ 19a * Tätigkeit mit eingeschränkter Stellvertreterfunktion
 1
-Eine Bewilligung zur Tätigkeit als Stellvertreterin oder Stellvertreter wird an
-Personen erteilt, die im Besitz eines eidgenössischen oder eidgenössisch anerkannten Apotheker-Diploms sind. Die Bewilligung ist für alle Apotheken im
-Kanton gültig und unbefristet.
+Eine Bewilligung zur Ausübung des Apothekerberufes mit eingeschränkter
+Stellvertreterfunktion wird an Personen erteilt, welche:
+a.
+im Besitz eines eidgenössischen oder eidgenössisch anerkannten Apotheker-Diploms sind und
+b.
+sich in einer anerkannten Weiterbildung gemäss dem Bundesgesetz über
+die Medizinalberufe befinden.
+2
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist berechtigt, die
+Stellvertretung von in fachlicher Eigenverantwortung tätigen Personen stundenweise, für maximal einen Tag pro Woche sowie maximal vier Wochen Ferien oder Krankheitsvertretung pro Jahr zu übernehmen, sofern in diesen
+Zeiträumen eine Person mit Bewilligung zur fachlich eigenverantwortlichen Berufsausübung für Rückfragen erreichbar ist.
+3
+Die Bewilligung zur Ausübung des Apothekerberufes mit eingeschränkter
+Stellvertreterfunktion ist auf die in der Bewilligung bezeichnete Apotheke beschränkt und auf 3 Jahre befristet. Eine Verlängerung ist in begründeten Fällen
+möglich, sofern die Fortbildungspflicht erfüllt ist.
 2.3 Drogistinnen und Drogisten
 § 20
 Stellvertreterinnen und Stellvertreter
 1
 Eine Bewilligung zur Tätigkeit als Stellvertreterin oder Stellvertreter wird an
-Personen erteilt, welche die höhere eidgenössische Fachprüfung für Drogistin nen und Drogisten bestanden haben. Die Bewilligung ist für alle Drogerien im
+Personen erteilt, welche die höhere eidgenössische Fachprüfung für Drogistinnen und Drogisten bestanden haben. Die Bewilligung ist für alle Drogerien im
 Kanton gültig und unbefristet.
 2.4 Weitere Leistungserbringer in der obligatorischen
 Krankenpflegeversicherung
@@ -344,11 +357,6 @@ jeweiligen Berufs entsprechend ihrer oder seiner Aus- und Weiterbildung und
 Erfahrung.
 2
 Tätigkeiten, welche ärztliche oder chiropraktorische Fachkenntnisse voraussetzen, sind untersagt.
-3
-Hebammen, Physiotherapeutinnen und Physiotherapeuten sowie Pflegefachfrauen und Pflegefachmänner sind berechtigt, im Rahmen ihrer Befugnisse
-und ihres Tätigkeitsbereichs Heilmittel anzuwenden, soweit die Heilmittelgesetzgebung nichts anderes vorsieht. Die Direktion kann die entsprechenden
-Heilmittel näher bezeichnen. Die Abgabe von Heilmitteln an die Patientinnen
-und Patienten ist untersagt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -357,6 +365,12 @@ GS 36.0988
 914.12
 
 8
+
+Hebammen, Physiotherapeutinnen und Physiotherapeuten sowie Pflegefachfrauen und Pflegefachmänner sind berechtigt, im Rahmen ihrer Befugnisse und
+ihres Tätigkeitsbereichs Heilmittel anzuwenden, soweit die Heilmittelgesetzgebung nichts anderes vorsieht. Die Direktion kann die entsprechenden Heilmittel
+näher bezeichnen. Die Abgabe von Heilmitteln an die Patientinnen und Patienten ist untersagt.
+3
+
 2.5 Übrige Gesundheitsberufe
 
 2.5.1 Augenoptikerinnen und Augenoptiker
@@ -364,7 +378,7 @@ GS 36.0988
 Bewilligung mit umfassenden Befugnissen
 1
 Die Bewilligung zur selbstständigen Berufsausübung als Augenoptikerin und
-Augenoptiker mit umfassenden Befugnissen (Bewilligung A) berechtigt zur An fertigung und zum Verkauf von Brillen und anderen Sehhilfen, zur Durchführung von optometrischen Messungen sowie zur Anpassung und selbstständigen Abgabe von Kontaktlinsen.
+Augenoptiker mit umfassenden Befugnissen (Bewilligung A) berechtigt zur Anfertigung und zum Verkauf von Brillen und anderen Sehhilfen, zur Durchführung von optometrischen Messungen sowie zur Anpassung und selbstständigen Abgabe von Kontaktlinsen.
 § 23 *
 Bewilligung mit eingeschränkten Befugnissen
 1
@@ -394,10 +408,6 @@ e.
 dürfen ohne vorgängige augenärztliche Untersuchung keine erstmalige
 Anpassung von Kontaktlinsen und keine optometrischen Messungen an
 Personen unter 14 Jahren vornehmen.
-2
-Augenoptikerinnen und Augenoptiker im Anstellungsverhältnis dürfen optometrische Messungen sowie die Anpassung von Kontaktlinsen nur unter Aufsicht und Verantwortung einer Inhaberin oder eines Inhabers der Bewilligung A
-vornehmen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0988
@@ -406,15 +416,18 @@ GS 36.0988
 
 914.12
 
+Augenoptikerinnen und Augenoptiker im Anstellungsverhältnis dürfen optometrische Messungen sowie die Anpassung von Kontaktlinsen nur unter Aufsicht und Verantwortung einer Inhaberin oder eines Inhabers der Bewilligung A
+vornehmen.
 3
-
 Die Augenoptikerinnen und Augenoptiker haben über die nach ärztlicher Verordnung oder aufgrund von optometrischen Messungen einer dazu berechtigten Person angefertigten Brillen und Kontaktlinsen eine Dokumentation zu führen. Die Aufzeichnungen sind während mindestens 10 Jahren aufzubewahren.
+2
+
 § 26
 Stellvertretung
 1
 Bei längerer Krankheit oder beim Tod einer Bewilligungsinhaberin oder eines
 Bewilligungsinhabers kann ein Betrieb mit Bewilligung der Direktion vorübergehend durch eine Augenoptikerin oder einen Augenoptiker geführt werden, die
-oder der die fachliche Bewilligungsvoraussetzungen nach § 34 des Gesundheitsgesetzes1) nicht erfüllt, zumindest aber über das eidgenössische Fähigkeitszeugnis für Augenoptiker oder einen gleichwertigen ausländischen Ausweis verfügt. Die Direktion legt den Umfang der bewilligten Tätigkeit fest.
+oder der die fachliche Bewilligungsvoraussetzungen nach § 34 des Gesundheitsgesetzes6) nicht erfüllt, zumindest aber über das eidgenössische Fähigkeitszeugnis für Augenoptiker oder einen gleichwertigen ausländischen Ausweis verfügt. Die Direktion legt den Umfang der bewilligten Tätigkeit fest.
 
 2.5.2 Medizinische Masseurinnen und Masseure
 § 27
@@ -434,14 +447,7 @@ sind nur auf ärztliche Anordnung erlaubt.
 3
 Die Krankheitsdiagnostik ist der Bewilligungsinhaberin oder dem Bewilligungsinhaber untersagt.
 
-2.5.3 Podologinnen und Podologen
-§ 29
-Fachliche Bewilligungsvoraussetzungen
-1
-Die Bewilligung zur selbständigen Tätigkeit als Podologin oder Podologe wird
-an Personen erteilt, welche die höhere Fachprüfung als diplomierte Podologin
-oder diplomierter Podologe bestanden haben.
-1) GS 36.0808, SGS 901
+6) GS 36.0808, SGS 901
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -451,6 +457,13 @@ GS 36.0988
 
 914.12
 
+2.5.3 Podologinnen und Podologen
+§ 29
+Fachliche Bewilligungsvoraussetzungen
+1
+Die Bewilligung zur selbständigen Tätigkeit als Podologin oder Podologe wird
+an Personen erteilt, welche die höhere Fachprüfung als diplomierte Podologin
+oder diplomierter Podologe bestanden haben.
 § 30
 Befugnisse
 1
@@ -462,7 +475,7 @@ Fusspflege entsprechend ihrer oder seiner Aus- und Weiterbildung und Erfahrung.
 Fachliche Bewilligungsvoraussetzungen
 1
 Die Bewilligung zur selbständigen Tätigkeit als Zahntechnikerin oder Zahntechniker wird an Personen erteilt, die über das eidgenössische Fähigkeitszeugnis als Zahntechniker oder einen gleichwertigen ausländischen Ausweis
-gemäss Bundesgesetz über die Berufsbildung 1) verfügen.
+gemäss Bundesgesetz über die Berufsbildung7) verfügen.
 § 32
 Befugnisse
 1
@@ -470,7 +483,7 @@ Die Bewilligung berechtigt die Zahntechnikerin oder den Zahntechniker zur
 Ausführung der ihr oder ihm gemäss Fähigkeitsausweis zustehenden Arbeiten.
 2
 Jede Betätigung im Mund der Patientinnen und Patienten, insbesondere das
-Abdrucknehmen für ein künstliches Gebiss oder für eine Reparatur sowie Biss nahmen, Unterfütterungen und Einproben, ist untersagt. Vorbehalten bleibt das
+Abdrucknehmen für ein künstliches Gebiss oder für eine Reparatur sowie Bissnahmen, Unterfütterungen und Einproben, ist untersagt. Vorbehalten bleibt das
 Einproben auf ausdrückliche Anordnung einer Zahnärztin oder eines Zahnarztes.
 
 2.5.5 Dentalhygienikerinnen und Detalhygieniker
@@ -479,6 +492,17 @@ Fachliche Bewilligungsvoraussetzungen
 1
 Die Bewilligung zur selbständigen Tätigkeit als Dentalhygienikerin oder Dentalhygieniker wird an Personen erteilt, die über ein eidgenössisches Diplom als
 Dentalhygienikerin oder Dentalhygieniker HF oder ein gleichwertiges ausländisches Diplom verfügen.
+
+7) SR 412.10
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0988
+
+11
+
+914.12
+
 § 34
 Befugnisse
 1
@@ -488,17 +512,7 @@ selbständig Zahnreinigungen und Zahnsteinentfernungen durchzuführen
 sowie Patientinnen und Patienten bezüglich Mundhygiene und Prophylaxe zu beraten und anzuleiten;
 b.
 auf Verordnung einer Zahnärztin oder eines Zahnarztes paradontaltherapeutische Leistungen zu erbringen, soweit diese Behandlung keine zahnärztlichen Fachkenntnisse voraussetzt;
-1) SR 412.10
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0988
-
-914.12
-
-11
 c.
-
 im Rahmen ihrer Befugnisse und ihres Tätigkeitsbereichs Heilmittel anzuwenden, soweit die Heilmittelgesetzgebung nichts anderes vorsieht.
 2
 Es ist den Dentalhygienikerinnen und Dentalhygienikern insbesondere untersagt,
@@ -513,40 +527,53 @@ Heilmittel an die Patientinnen und Patienten abzugeben.
 § 35
 Übergangsbestimmung
 1
-Die nach altem Recht ausgestellten Stellvertreter-Bewilligungen für Apothekerinnen und Apotheker behalten ihre Gültigkeit und können verlängert werden, auch wenn die Voraussetzungen gemäss § 19 nicht erfüllt sind.
+*
+…
 2
 Drogistinnen und Drogisten, welche zum Zeitpunkt des Inkrafttretens dieser
-Verordnung im Kanton als Stellvertreterin oder als Stellvertreter tätig sind,
-kann eine Bewilligung gemäss § 20 erteilt werden, auch wenn die Voraussetzungen dieser Bestimmung nicht erfüllt sind. Voraussetzung ist ein eidgenössi sches Fähigkeitszeugnis als Drogistin oder Drogist oder eine gleichwertige
-Ausbildung sowie der Nachweis einer in der Regel mindestens 15-jährigen
-Berufserfahrung. Die Bewilligung kann mit Auflagen versehen werden. Gesuche sind innerhalb eines Jahres ab Inkrafttreten dieser Verordnung einzureichen.
+Verordnung im Kanton als Stellvertreterin oder als Stellvertreter tätig sind, kann
+eine Bewilligung gemäss § 20 erteilt werden, auch wenn die Voraussetzungen
+dieser Bestimmung nicht erfüllt sind. Voraussetzung ist ein eidgenössisches
+Fähigkeitszeugnis als Drogistin oder Drogist oder eine gleichwertige Ausbildung sowie der Nachweis einer in der Regel mindestens 15-jährigen Berufserfahrung. Die Bewilligung kann mit Auflagen versehen werden. Gesuche sind innerhalb eines Jahres ab Inkrafttreten dieser Verordnung einzureichen.
+§ 35a * Übergangsbestimmung zur Änderung vom 23. Oktober 2018
+1
+Stellvertreterbewilligungen für Apothekerinnen und Apotheker, welche vor
+dem 1. Januar 2018 erteilt wurden, behalten ihre Gültigkeit.
 § 37
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-Verordnung vom 7. November 2000 1) über die Bewilligungserteilung für
+Verordnung vom 7. November 20008) über die Bewilligungserteilung für
 Medizinalpersonen und für weitere Heilberufe;
+
+8) GS 33.1383, SGS 901.21
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0988
+
+12
+
+914.12
+
 b.
-Verordnung vom 12. Oktober 19982) über die stellvertretenden und assistierenden Medizinalpersonen;
+
+Verordnung vom 12. Oktober 19989) über die stellvertretenden und assistierenden Medizinalpersonen;
+Verordnung vom 14. Dezember 197610) über Heilberufe;
+Optikerverordnung vom 30. Juni 199211).
+
 c.
-Verordnung vom 14. Dezember 19763) über Heilberufe;
 d.
-Optikerverordnung vom 30. Juni 19924).
+
 § 38
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. April 2009 in Kraft.
 
-1)
-2)
-3)
-4)
-
-GS 33.1383, SGS 901.21
-GS 33.280, SGS 915.11
-GS 26.248, SGS 914.11
-GS 31.101, SGS 918.11
+9) GS 33.280, SGS 915.11
+10) GS 26.248, SGS 914.11
+11) GS 31.101, SGS 918.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -554,7 +581,7 @@ GS 36.0988
 
 914.12
 
-12
+13
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -617,13 +644,53 @@ totalrevidiert
 
 GS 37.169
 
+23.10.2018
+
+01.11.2018
+
+§ 19
+
+aufgehoben
+
+GS 2018.066
+
+23.10.2018
+
+01.11.2018
+
+§ 19a
+
+eingefügt
+
+GS 2018.066
+
+23.10.2018
+
+01.11.2018
+
+§ 35 Abs. 1
+
+aufgehoben
+
+GS 2018.066
+
+23.10.2018
+
+01.11.2018
+
+§ 35a
+
+eingefügt
+
+GS 2018.066
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0988
 
 914.12
 
-13
+14
 
 Änderungstabelle - Nach Artikel
 Element
@@ -645,6 +712,26 @@ Erlass
 Erstfassung
 
 GS 36.0988
+
+§ 19
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+GS 2018.066
+
+§ 19a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+GS 2018.066
 
 § 22
 
@@ -685,6 +772,26 @@ GS 37.169
 totalrevidiert
 
 GS 37.169
+
+§ 35 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+GS 2018.066
+
+§ 35a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+GS 2018.066
 
 * Änderungstabellen am Schluss des Erlasses
 
