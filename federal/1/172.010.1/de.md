@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20180101-de-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20181101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Januar 2018)
+vom 25. November 1998 (Stand am 1. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47, 57c Absatz 2 und 57g Absatz 1 des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -1343,7 +1343,9 @@ Art. 18
 Richtlinien der Regierungspolitik
 (Art. 45bis GVG64)
 
-1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orientierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
+1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orien-
+
+tierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 2 Sie ziehen Bilanz über die vergangene Legislaturperiode.
 3 Sie legen die Ziele und Wirkungen sowie die prioritären Massnahmen fest und
 
@@ -2049,6 +2051,7 @@ Mitteilung des Prüfungsergebnisses; Einwand gegen die Verträge
 seit der Orientierung im Bundesblatt nach Artikel 27q den Vertragskantonen oder
 der Koordinationsstelle sowie der Bundeskanzlei mit.
 2 Stellt das Departement fest, dass der Vertrag dem Recht oder den Interessen des
+
 Bundes zuwiderläuft, so macht es diesen Einwand gegenüber den Vertragskantonen
 und gegebenenfalls der Koordinationsstelle geltend und lädt sie zur Stellungnahme
 ein.
@@ -2381,7 +2384,7 @@ I.
 Eidgenössisches Departement für auswärtige Angelegenheiten (EDA)
 Département fédéral des affaires étrangères (DFAE)
 Dipartimento federale degli affari esteri (DFAE)
-Departament federal dals affars exteriurs (DFAE)
+Departament federal d’affars exteriurs (DFAE)
 1.
 
 Verwaltungseinheiten der zentralen Bundesverwaltung:
@@ -3035,13 +3038,7 @@ Edelmetallprüferinnen und -prüfer
 
 EFD
 
-WBF
-
 103
-
-Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung
-Rat für Raumordnung
-Schweizerischer Wissenschaftsrat (SWR)
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. I 2
 Abs. 2 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631).
@@ -3054,7 +3051,9 @@ vom 26. Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der B
 vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz
 (AS 2014 4137), Ziff. II der V vom 5. Dez. 2014 (AS 2014 4445)Art. 24 Abs. 2 der
 Schweizerschulenverordnung vom 28. Nov. 2014 (AS 2014 4605), Ziff. I der V vom
-1. Juli 2015 (AS 2015 2239), Ziff. II der V vom 9. Dez. 2016 (AS 2016 4813) und Anhang Ziff. 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+1. Juli 2015 (AS 2015 2239), Ziff. II der V vom 9. Dez. 2016 (AS 2016 4813), Anhang
+Ziff. 1 der V vom 15. Nov. 2017 (AS 2017 6607) und Ziff. I der V vom 21. Sept. 2018, in
+Kraft seit 1. Nov. 2018 (AS 2018 3475).
 
 49
 
@@ -3066,6 +3065,12 @@ Zuständiges
 Departement
 
 Ausserparlamentarische Kommission
+
+WBF
+
+Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung
+Rat für Raumordnung
+Schweizerischer Wissenschaftsrat (SWR)
 
 UVEK
 
@@ -3236,8 +3241,6 @@ Ausserparlamentarische Kommission
 UVEK
 
 Eidgenössische Arbeitszeitgesetzkommission
-Eidgenössische Kommission für die Wählbarkeit in den öffentlichen
-Forstdienst
 Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
 Eidgenössische Kommission für Jugend- und Rekrutenbefragungen

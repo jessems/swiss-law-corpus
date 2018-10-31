@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20180101-it-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20181101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° gennaio 2018)
+del 25 novembre 1998 (Stato 1° novembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47, 57c capoverso 2 e 57g capoverso 1 della legge del
@@ -2366,7 +2366,7 @@ I.
 Eidgenössisches Departement für auswärtige Angelegenheiten (EDA)
 Département fédéral des affaires étrangères (DFAE)
 Dipartimento federale degli affari esteri (DFAE)
-Departament federal dals affars exteriurs (DFAE)
+Departament federal d'affars exteriurs (DFAE)
 1.
 
 Unità amministrative dell’Amministrazione federale centrale:
@@ -3029,9 +3029,9 @@ dell’O del 23 ott. 2013 (RU 2013 3697), dell’art. 62 cpv. 2 n. 1 dell’O de
 sulla promozione della ricerca e dell’innovazione (RU 2013 4593), dal n. 1 dell’all. all’O
 del 12 nov. 2014 (promozione e coordinamento del settore universitario svizzero) (RU
 2014 4137), dall’art. 24 cpv. 2 dell’O del 28 nov. 2014 sulle scuole svizzere all’estero
-(RU 2014 4605), dal n. II dell’O del 5 dic. 2014 (RU 2014 4445), dal n. I dell’O del 1°
-lug. 2015 (RU 2015 2239), dal n. II dell’O del 9 dic. 2016 (RU 2016 4813) e dal n. 1
-dell’all. all’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+(RU 2014 4605), dal n. II dell’O del 5 dic. 2014 (RU 2014 4445), dal n. I dell’O del
+1° lug. 2015 (RU 2015 2239), dal n. II dell’O del 9 dic. 2016 (RU 2016 4813), dal n. 1
+dell’all. all’O del 15 nov. 2017 (RU 2017 6607) e dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3475).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -3220,18 +3220,17 @@ Commissione extraparlamentare
 DATEC
 
 Commissione federale della legge sulla durata del lavoro
-Commissione federale per l’eleggibilità nei servizi forestali pubblici
 Commissione peritale per la tassa d’incentivazione sui COV
 Commissione per la ricerca nel settore stradale
 
 DDPS
 
-2.
-
 Commissione federale delle inchieste presso i giovani e le reclute
 Commissione federale per la telematica in ambito di salvataggio e
 sicurezza
 Commissione dell’armamento
+
+2.
 
 Commissioni di vigilanza sul mercato: categoria di indennizzo,
 importo forfetario e attribuzione ai dipartimenti

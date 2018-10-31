@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20180101-fr-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20181101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er janvier 2018)
+du 25 novembre 1998 (Etat le 1er novembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47, 57c, al. 2, et 57g, al. 1, de la loi du 21 mars 1997
@@ -2469,7 +2469,7 @@ I.
 Eidgenössisches Departement für auswärtige Angelegenheiten (EDA)
 Département fédéral des affaires étrangères (DFAE)
 Dipartimento federale degli affari esteri (DFAE)
-Departament federal dals affars exteriurs (DFAE)
+Departament federal d’affars exteriurs (DFAE)
 1.
 
 Unités de l’administration fédérale centrale:
@@ -2760,7 +2760,7 @@ de renseignement
 Autorità di vigilanza indipendente sulle attività
 informative
 Autoritad da surveglianza independenta davart las
-activitads d'infurmaziun
+activitads d’infurmaziun
 
 V. Eidgenössisches Finanzdepartement (EFD)
 Département fédéral des finances (DFF)
@@ -3133,7 +3133,8 @@ nov. 2013 sur l’encouragement de la recherche et de l’innovation (RO 2013 45
 le ch. 1 de l’annexe à l’O du 12 nov. 2014 (Encouragement et coordination des hautes
 écoles; RO 2014 4137), le ch. II de l’O du 5 déc. 2014 (RO 2014 4445), l’art. 24 al. 2 de
 l’O du 28 nov. 2014 sur les écoles suisses à l’étranger (RO 2014 4605), le ch. II de l’O du
-9 déc. 2016 (RO 2016 4813) et le ch. 1 de l’annexe à l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+9 déc. 2016 (RO 2016 4813), le ch. 1 de l’annexe à l’O du 15 nov. 2017 (RO 2017 6607)
+et le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3475).
 
 49
 
@@ -3263,9 +3264,12 @@ DETEC
 
 Commission d’experts pour la taxe d’incitation sur les COV
 Commission de la recherche en matière de routes
-Commission fédérale d’admission à l’éligibilité dans les services
-forestiers publics
 Commission fédérale de la loi sur la durée du travail
+
+DFAE
+
+Commission consultative de la coopération internationale
+Commission suisse pour l’UNESCO
 51
 
 172.010.1
@@ -3275,11 +3279,6 @@ Conseil fédéral et administration fédérale
 Département compétent
 
 Commission
-
-DFAE
-
-Commission consultative de la coopération internationale
-Commission suisse pour l’UNESCO
 
 DFF
 
@@ -3323,6 +3322,7 @@ Commission fédérale pour les questions liées à l’addiction
 Commission fédérale pour les vaccinations
 Commission pour la diffusion de la formation suisse à l’étranger
 Commission fédérale pour la préparation et la gestion en cas de
+pandémie
 
 52
 
@@ -3334,10 +3334,7 @@ Département compétent
 
 Commission
 
-pandémie
 DFJP
-
-2.
 
 Commission chargée d’examiner les demandes de subventions
 pour des projets pilotes
@@ -3345,6 +3342,8 @@ Commission fédérale d’experts en matière de registre de
 commerce
 Commission fédérale en matière de poursuite et de faillite
 Commission fédérale des migrations102
+
+2.
 
 Commissions extraparlementaires de suivi du marché: types
 de commission, montant de l’indemnité et département
