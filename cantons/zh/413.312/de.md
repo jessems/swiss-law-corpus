@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/129796/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/129800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Sie werden in der Regel durch Jahresvereinbarungen konkretisiert.
 4 Gesuche um Verlängerung sind spätestens ein Jahr vor Ablauf der
 Frist dem Amt einzureichen.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 1
 
@@ -107,10 +107,11 @@ ton Zürich aus.
 Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen vom 22. März 2012 (HFSV)*.
 3 Hat die Konferenz der Vereinbarungskantone HFSV für einen
 Bildungsgang noch keine Pauschale beschlossen, legt das Amt die Pauschale fest.
-§ 5 c.5, 15 1 Kantonale Schulen und Bildungseinrichtungen, die im b.15 BerufsAuftrag des Kantons Berufsfachschul- oder Berufsmaturitätsunter- orientierte
-richt oder überbetriebliche Kurse durchführen, können berufsorien- Weiterbildung
-tierte Weiterbildung gemäss § 37 Abs. 1 lit. c EG BBG anbieten.
-2 Werden solche Angebote vom Amt bewilligt, richtet es eine Lektionenpauschale von Fr. 7 pro Teilnehmerin oder Teilnehmer aus.
+§ 5 c. 1 Schulen und Bildungseinrichtungen, die im Auftrag des b.15 BerufsKantons Berufsfachschul- oder Berufsmaturitätsunterrichts durchfüh- orientierte
+ren, können berufsorientierte Weiterbildung gemäss § 37 Abs. 1 lit. c Weiterbildung
+EG BBG anbieten.18
+2 Das Amt richtet für bewilligte Angebote pro Teilnehmerin oder
+Teilnehmer eine Lektionenpauschale von Fr. 7 für höchstens 500 Lektionen aus.18
 3 Das Amt kann bewilligen:
 a. Angebote, welche die berufliche Qualifikation erweitern oder erhalten (Förderung der berufsorientierten Fachkompetenz),
 b. Angebote, die der Herstellung, Erhaltung oder Verbesserung der
@@ -125,19 +126,20 @@ erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von hö
 § 5 e.8, 15 1 Das Amt richtet den Anbietenden von Berufsvorbe- Kostenanteil für
 reitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als Berufsvorbereitungsjahre
 Pauschalen aus.
-2 Massgebend ist die Anzahl Lernender mit stipendienrechtlichem
-Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen
-richtet sich die Höhe der Pauschalen nach Anhang 3.
 
 * Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/
 personal_finanzen/finanzen/beitragswesen.html.
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 3
 
 413.312
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+2 Massgebend ist die Anzahl Lernender mit stipendienrechtlichem
+Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen
+richtet sich die Höhe der Pauschalen nach Anhang 3.
 
 Investitionsbeiträge
 
@@ -189,7 +191,6 @@ Mindestbeitrag
 
 § 12. Beiträge unter Fr. 1000 pro Ausbildungsjahr werden nicht
 ausgerichtet. Ausgenommen sind Beiträge an überbetriebliche Kurse.
-
 4
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
@@ -229,7 +230,7 @@ oder eine Mittelschule oder eine Berufsmaturitätsschule besuchen,
 bezahlen für Weiterbildungsangebote, die ihnen nicht als Freikurs
 ermöglicht werden, die Hälfte des ordentlichen Kursgeldes.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 5
 
@@ -311,7 +312,7 @@ gen, die der Kanton und der Bund der Bildungseinrichtung bisher ausgerichtet hab
 1987. Die ergänzende Pauschale bemisst sich nach dem durchschnittlichen Bundesbeitragsanteil der Beitragsjahre 2008 und 2009.
 3 Die Übergangsbestimmungen gemäss Abs. 1 und 2 gelten bis 31. Dezember 2012.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 7
 
@@ -389,9 +390,11 @@ In Kraft seit 1. Januar 2017.
 seit 1. August 2017.
 17 Aufgehoben durch RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In
 Kraft seit 1. August 2017.
+18 Fassung gemäss RRB vom 20. September 2017 (OS 73, 436; ABl 2017-10-06).
+In Kraft seit 1. November 2018 (ABl 2018-09-07).
 2
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 9
 
@@ -481,6 +484,6 @@ d. Andere
 
 3 800
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 11
