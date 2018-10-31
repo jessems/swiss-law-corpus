@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/4448/show_as_json"
+version: "2018-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/4757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Volksschulgesetz
 
-Vom 05.05.1970 (Stand 01.01.2016)
+Vom 05.05.1970 (Stand 01.11.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -263,7 +263,7 @@ beschliesst:
 
 - a) der Musiklehrer muss vom Kanton anerkannte Diplome oder Ausweise besitzen;
 - b)\* der Unterricht muss in der Regel in Gruppen erteilt werden;
-- c)\* die Pensenplanung und Bewilligung erfolgt gemäss § 13<sup>ter</sup>;
+- c)\* …
 - d)\* die Abrechnung erfolgt gemäss § 13<sup>octies</sup>.
 
 ###### § 18 Berechnung der Staatsbeiträge an kommunale Musikschulen\*
@@ -1041,6 +1041,7 @@ GS 85, 46
 | 16.12.2014 | 01.01.2016 | Titel 7.2 | eingefügt | GS 2014, 70 |
 | 16.12.2014 | 01.01.2016 | § 97<sup>quater</sup> | eingefügt | GS 2014, 70 |
 | 16.12.2014 | 01.01.2016 | § 97<sup>quinquies</sup> | eingefügt | GS 2014, 70 |
+| 21.08.2018 | 01.11.2018 | § 17 Abs. 1, c) | aufgehoben | GS 2018, 18 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1144,6 +1145,7 @@ GS 85, 46
 | § 17 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 17 Abs. 1, b) | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 17 Abs. 1, c) | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 17 Abs. 1, c) | 21.08.2018 | 01.11.2018 | aufgehoben | GS 2018, 18 |
 | § 17 Abs. 1, d) | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 18 | 16.12.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 70 |
 | § 18 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
