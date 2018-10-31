@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180901-de-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20181101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2018)
+vom 4. April 2007 (Stand am 1. November 2018)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -769,8 +769,8 @@ Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereini
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 2016
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
 (AS 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017
-(AS 2017 6665) und der OZD vom 23. Aug. 2018, in Kraft seit 1. Sept. 2018
-(AS 2018 3139 3141).
+(AS 2017 6665), der OZD vom 23. Aug. 2018 (AS 2018 3139 3141) und vom
+24. Okt. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3813).
 
 631.012
 
@@ -1027,8 +1027,8 @@ Warenbezeichnung
 
 1001.
 
-Hartweizen
 zur Herstellung von
+Hartweizen
 Futtermittelenzymen
 Bemerkung:
 Die Zollbegünstigung wird gewährt,
@@ -1239,7 +1239,7 @@ frei
 1.50
 3.50
 3.50
-5.––
+4.––
 3.50
 20.—
 20.—
@@ -1411,7 +1411,7 @@ brutto
 10.—
 10.—
 10.—
-9.—
+7.80
 —.60
 
 10.—
@@ -1420,7 +1420,7 @@ brutto
 40.—
 —.35
 10.—
-9.60
+9.––
 
 15
 
