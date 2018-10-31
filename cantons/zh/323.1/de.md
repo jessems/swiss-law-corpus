@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "323.1"
 title: "Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/323.1-099.html"
+version: "2018-11-01"
+source: "https://zh.odat.ch/cc/323.1-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21918"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,8 +28,8 @@ Diese Verordnung gilt für folgende Strafverfolgungsbehörden:
 
 - a. Staatsanwaltschaften und Oberstaatsanwaltschaft,
 - b. Jugendanwaltschaften und Oberjugendanwaltschaft,
-- c. Statthalterämter,
-- d. [^6] Übertretungsstrafbehörden der Gemeinden.
+- c. Statthalterämter.
+- d. . . .[^6]
 
 # B. Gebühren
 
@@ -166,7 +166,7 @@ Zur einheitlichen Bemessung der Gebühren erlässt die Direktion der Justiz und 
 [^3]: LS 211.1.
 [^4]: SR 312.0.
 [^5]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 314; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^6]: Eingefügt durch RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^6]: Aufgehoben durch RRB vom 22. August 2018 (OS 73, 435; ABl 2018-09-07). In Kraft seit 1. November 2018.
 [^7]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
 [^8]: LS 170.41.
 [^9]: LS 211.12.
@@ -174,4 +174,5 @@ Zur einheitlichen Bemessung der Gebühren erlässt die Direktion der Justiz und 
 [^11]: LS 211.14.
 [^12]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 499; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
 [^13]: LS 131.1.
-[^14]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^14]: Eingefügt durch RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^15]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
