@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20150601-de-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20181101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.012
 
 (Störfallverordnung, StFV)
-vom 27. Februar 1991 (Stand am 1. Juni 2015)
+vom 27. Februar 1991 (Stand am 1. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes
@@ -65,7 +65,7 @@ SR 814.912
 Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1337).
 8
-[AS 1983 678. SR 741.272 Art. 7]. Heute: die Durchgangsstrassenverordnung vom
+[AS 1983 678. AS 1992 341 Art. 7]. Heute: die Durchgangsstrassenverordnung vom
 18. Dez. 1991 (SR 741.272).
 
 1
@@ -160,7 +160,7 @@ Begriffe
 1 Ein Betrieb umfasst Anlagen nach Artikel 7 Absatz 7 USG, die in einem engen
 
 räumlichen und betrieblichen Zusammenhang zueinander stehen (Betriebsareal).
-2 ...21
+2 …21
 3 Als
 
 Gefahrenpotenzial gilt die Gesamtheit der Einwirkungen, die infolge der
@@ -302,8 +302,7 @@ Verkehrswegs mit Übersichtsplan und Angaben zur Umgebung;
 
 b.
 
-Angaben über das Verkehrsaufkommen, die Verkehrsstruktur und das
-Unfallgeschehen auf dem Verkehrsweg;
+Angaben über das Verkehrsaufkommen, die Verkehrsstruktur und das Unfallgeschehen auf dem Verkehrsweg;
 
 c.
 
@@ -336,7 +335,7 @@ d.
 eine Einschätzung der Wahrscheinlichkeit eines Störfalls mit schweren
 Schädigungen der Bevölkerung oder der Umwelt.32
 
-4 ...33
+4 …33
 5 Die Vollzugsbehörde befreit den Inhaber einer Durchgangsstrasse von der Pflicht
 
 einen Kurzbericht einzureichen, wenn sie aufgrund der ihr vorliegenden Angaben
@@ -362,8 +361,8 @@ bei Verkehrswegen, ob die Einschätzung der Wahrscheinlichkeit eines Störfalls 
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
 (AS 2013 749).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Aufgehoben durch Ziff.
-I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Aufgehoben durch
+Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
 Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1337).
 
@@ -491,7 +490,7 @@ Art. 9 und 1043
 3. Abschnitt: Bewältigung von Störfällen
 Art. 11
 1 Der Inhaber muss alle Anstrengungen unternehmen, um Störfälle zu bewältigen.
-
+2 Er muss insbesondere:
 41
 42
 43
@@ -508,8 +507,6 @@ Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
 814.012
 
 Schutz des ökologischen Gleichgewichts
-
-2 Er muss insbesondere:
 
 a.
 
@@ -544,14 +541,14 @@ eine Auswertung des Störfalls.
 behörde ein begründetes Gesuch um Fristverlängerung und einen Zwischenbericht
 über den Stand der Abklärungen einreichen.
 
-4. Abschnitt: Aufgaben der Kantone
-Art. 11a44
+3a. Abschnitt: Koordination mit raumwirksamen Tätigkeiten44
+Art. 11a45
 
-Koordination mit der Richt- und Nutzungsplanung
+…46
 
-1 Die Kantone berücksichtigen die Störfallvorsorge in der Richt- und Nutzungs-
+1 Die Kantone berücksichtigen die Störfallvorsorge in der Richt- und Nutzungspla-
 
-planung.
+nung sowie bei ihren übrigen raumwirksamen Tätigkeiten.47
 2 Die Vollzugsbehörde bezeichnet bei Betrieben, Verkehrswegen und Rohrleitungs-
 
 anlagen den angrenzenden Bereich, in dem die Erstellung neuer Bauten und Anlagen
@@ -560,6 +557,8 @@ zu einer erheblichen Erhöhung des Risikos führen kann.
 
 planung in einem Bereich nach Absatz 2 entscheidet, holt sie zur Beurteilung des
 Risikos bei der Vollzugsbehörde eine Stellungnahme ein.
+
+4. Abschnitt:48 Aufgaben der Kantone
 Art. 12
 
 Meldestelle
@@ -567,26 +566,33 @@ Meldestelle
 1 Die Kantone bezeichnen eine Meldestelle. Diese hat die Aufgabe, die Meldung von
 
 Störfällen jederzeit entgegenzunehmen und die Ereignisdienste unverzüglich zu benachrichtigen.
-2 Die Kantone sorgen zudem dafür, dass eine zentrale Stelle bezeichnet wird, welche
-
-die Meldung von Störfällen unverzüglich an die Alarmstelle NAZ (ASNAZ) bei der
-Nationalen Alarmzentrale (NAZ) weiterleitet.45
-
 44
 45
+46
+47
+48
 
 8
 
+Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3505).
 Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
 (AS 2013 749).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
+Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Nov. 2018
+(AS 2018 3505).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3505).
+Ursprünglich: vor Art. 11a.
 
 Störfallverordnung
 
-Art. 1346
-
 814.012
+
+2 Die Kantone sorgen zudem dafür, dass eine zentrale Stelle bezeichnet wird, welche
+
+die Meldung von Störfällen unverzüglich an die Alarmstelle NAZ (ASNAZ) bei der
+Nationalen Alarmzentrale (NAZ) weiterleitet.49
+Art. 1350
 
 Information und Alarmierung
 
@@ -611,39 +617,33 @@ Art. 14
 Koordination der Ereignisdienste
 
 Die Kantone koordinieren die Ereignisdienste mit der Einsatzplanung der Inhaber.
-Art. 1547
+Art. 1551
 
-Koordination der Betriebskontrollen
+Koordination der Kontrollen
 
 Die Kantone koordinieren bei Betrieben und Verkehrswegen soweit möglich die
 Kontrollen, die sie aufgrund dieses und anderer Erlasse durchführen.
 Art. 16
 
-Information des BAFU48
+Information des BAFU52
 
 1 Die Kantone informieren das Bundesamt für Umwelt (BAFU) periodisch in Form
 
 einer Übersicht über die auf ihrem Gebiet vorhandenen Gefahrenpotentiale und
-Risiken (Risikokataster) sowie über die getroffenen Massnahmen.49
+Risiken (Risikokataster) sowie über die getroffenen Massnahmen.53
 2 Zu diesem Zweck stellen ihnen die zuständigen Stellen des Bundes und der Kan-
 
 tone auf Anfrage die erforderlichen Angaben zur Verfügung.
 3 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
-5. Abschnitt: Aufgaben des Bundes
-Art. 17
-
-Datensammlung des BAFU50
-
-1 Die zuständigen Stellen des Bundes und der Kantone teilen dem BAFU auf Anfra-
-
-ge die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
-46
-47
-48
 49
 50
+51
+52
+53
 
+Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
+(AS 2013 749).
 Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1337).
 Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
@@ -652,8 +652,6 @@ Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1337).
 Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1337).
-Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 9
 
@@ -661,13 +659,21 @@ Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 
 Schutz des ökologischen Gleichgewichts
 
+5. Abschnitt: Aufgaben des Bundes
+Art. 17
+
+Datensammlung des BAFU54
+
+1 Die zuständigen Stellen des Bundes und der Kantone teilen dem BAFU auf Anfra-
+
+ge die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
 2 Das BAFU sorgt für die Verarbeitung der Angaben und stellt sie den zuständigen
 
 Stellen zur Verfügung, soweit dies für die Anwendung dieser Verordnung erforderlich ist.
 3 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
-Art. 18 und 1951
-Art. 2052
+Art. 18 und 1955
+Art. 2056
 
 Information
 
@@ -684,7 +690,7 @@ die angrenzenden Bereiche gemäss Artikel 11a Absatz 2.
 2 Bei Störfällen, die erhebliche Einwirkungen über die Landesgrenze hinaus haben
 
 können, informieren die zuständigen Stellen des Bundes die interessierten schweizerischen Vertretungen im Ausland und die betroffenen ausländischen Behörden.
-Art. 2153
+Art. 2157
 Art. 22
 
 Richtlinien
@@ -692,8 +698,28 @@ Richtlinien
 Das BAFU veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen Bestimmungen der Verordnung erläutern; dazu gehören insbesondere die Bestimmungen
 über den Geltungsbereich, die Sicherheitsmassnahmen, die Erstellung des Kurzberichts und der Risikoermittlung sowie deren Prüfung und Beurteilung.
 
+54
+55
+56
+57
+
+10
+
+Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1337). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
+(AS 2015 1337)
+Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1337).
+Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
+(AS 2015 1337)
+
+Störfallverordnung
+
+814.012
+
 6. Abschnitt: Schlussbestimmungen
-Art. 2354
+Art. 2358
 
 Vollzug
 
@@ -707,33 +733,11 @@ vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der
 Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten
 bleiben vorbehalten.
 
-51
-52
-53
-54
-
-10
-
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
-(AS 2000 703).
-
-Störfallverordnung
-
-814.012
-
 3 Das
 
 BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200855 als Fachstelle des Bundes bezeichnet ist.56
-
-Art. 23a57
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200859 als Fachstelle des Bundes bezeichnet ist.60
+Art. 23a61
 
 Änderung von Anhängen
 
@@ -749,9 +753,35 @@ Art. 24
 
 Änderung bisherigen Rechts
 
-…58
-Art. 2559
-Art. 25a60
+…62
+Art. 2563
+
+58
+
+59
+60
+61
+62
+63
+
+Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
+SR 510.620
+Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (AS 2008 2809).
+Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1337).
+Die Änderungen können unter AS 1991 748 konsultiert werden.
+Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
+(AS 2015 1337)
+
+11
+
+814.012
+Art. 25a64
+
+Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen zur Änderung vom 13. Februar 2013
 
@@ -762,45 +792,26 @@ einreichen.
 2 Die Vollzugsbehörde befreit die Auskunftspflichtigen von ihrer Pflicht nach Ab-
 
 satz 1, wenn sie bereits über entsprechende Angaben verfügt.
-Art. 25b61
+Art. 25b65
 
 Übergangsbestimmungen zur Änderung vom 29. April 2015
 
 Inhaber von Betrieben, die mit der Änderung vom 29. April 2015 neu in den Geltungsbereich dieser Verordnung fallen, müssen der Vollzugsbehörde den Kurzbericht spätestens drei Jahre nach Inkrafttreten der Verordnungsänderung einreichen.
-
-55
-56
-57
-58
-59
-60
-61
-
-SR 510.620
-Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (AS 2008 2809).
-Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-Die Änderungen können unter AS 1991 748 konsultiert werden.
-Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015
-(AS 2015 1337)
-Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
-(AS 2013 749).
-Eingefügt durch Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
-
-11
-
-814.012
 Art. 26
-
-Schutz des ökologischen Gleichgewichts
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1991 in Kraft.
 
+64
+65
+
 12
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
+(AS 2013 749).
+Eingefügt durch Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1337).
 
 Störfallverordnung
 
@@ -808,7 +819,7 @@ Störfallverordnung
 Anhang 1
 
 Geltungsbereich und Kurzbericht
-Anhang 1.162
+Anhang 1.166
 (Art. 1 und 5)
 
 Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle
@@ -828,7 +839,7 @@ ten die dort festgelegten Mengenschwellen.
 2 Für
 
 die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle nach den in Ziffer 4 gemäss Anhang I der Verordnung (EG) Nr.
-1272/200863 festgelegten Kriterien und den in Ziffer 5 festgelegten Kriterien für
+1272/200867 festgelegten Kriterien und den in Ziffer 5 festgelegten Kriterien für
 hochaktive Stoffe und Zubereitungen. Massgebend ist die tiefste der so ermittelten
 Mengenschwellen.
 
@@ -840,12 +851,13 @@ werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverh�
 
 Sonderabfälle
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200564 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere:
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200568 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere:
 
-62
-63
+66
 
-64
+67
+
+68
 
 a.
 
@@ -855,15 +867,16 @@ b.
 
 physikalische Gefahren;
 
-Fassung gemäass Ziff. II Abs. 2 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
+Fassung gemäass Ziff. II Abs. 2 der V vom 29. April 2015 (AS 2015 1337). Bereinigt
+gemäss Ziff. II Abs. 1 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3505).
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
 Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
 und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
-S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1297/2014, ABl. L 350 vom 6.12.2014,
-S. 1.
-SR 814.610.1
+S. 1; zuletzt geändert durch Verordnung (EU) 2016/1179, ABl. L 195 vom 20.7.2016,
+S. 11.
+SR 814.610
 
 13
 
@@ -905,6 +918,7 @@ Arsen(V)oxid, Arsen(V)säure und/oder ihre Salze
 Benzidin und seine Salze3
 Benzin (Normalbenzin, Superbenzin)
 Chlor
+Chrom (VI) und seine Salze
 1,2-Dibrom-3-chlorpropan3
 1,2-Dibromethan3
 Diethylsulfat3
@@ -937,6 +951,7 @@ Wasserstoff
 1 000
 500
 200 000
+200
 200
 500
 500
@@ -978,6 +993,7 @@ Wasserstoff
 24
 25
 26
+27
 1
 2
 3
@@ -1170,8 +1186,9 @@ Hochaktive Stoffe (HAS)
 
 Kriterien1
 
-Werte für Kriterien
-MS2= 20 kg
+Werte für
+Kriterien
+MS2 = 20 kg
 
 a. Inhalations-Arbeitsplatzgrenzwerte in der
 Luft3
@@ -1185,10 +1202,10 @@ c. CMR-Stoffe mit Störfallpotential
 
 16
 
-<10 μg/m3
- 10 mg
-Kategorie 1
-und 2
+< 10 μg/m3
+≤ 10 mg
+Kategorie 1A
+und 1B
 
 Es gelten die aufgeführten Kriterien, wobei die Reihenfolge der Kriterien (Buchstaben) eine
 Priorisierung ausdrückt d.h. falls ein Wert gemäss Kriterium a vorliegt, spielen die Kriterien b und c keine Rolle mehr.
@@ -1196,23 +1213,20 @@ Kommt der Inhaber für einen Stoff/eine Zubereitung, welche/r eine der Kriterien
 aufgrund seiner Selbstbeurteilung zum Schluss, dass eine Schädigung der Bevölkerung bei
 einer Einmalexposition auszuschliessen ist oder dass der schlimmste Effekt des Stoffes/der
 Zubereitung nicht störfallrelevant ist, so gilt der Stoff/die Zubereitung nicht als HAS im
-Sinne der Störfallverordnung. Zur Beurteilung, ob ein Effekt störfallrelevant ist, gilt die
-Definition der «Temporary Emergency Exposure Limits (TEEL-2)».
+Sinne der Störfallverordnung. Zur Beurteilung, ob ein Effekt störfallrelevant ist, gilt die Definition der «Temporary Emergency Exposure Limits (TEEL-2)».
 Nicht in den Geltungsbereich der Störfallverordnung fallen Betriebe, die mit HAS nur in
-Form von gebrauchsfertigen Produkten (Fertigprodukten) umgehen, die für den Eigengebrauch oder für die Abgabe an berufliche oder gewerbliche Verbraucher oder die breite
-Öffentlichkeit bestimmt sind.
+Form von gebrauchsfertigen Produkten (Fertigprodukten) umgehen, die für den Eigengebrauch oder für die Abgabe an berufliche oder gewerbliche Verbraucher oder die breite Öffentlichkeit bestimmt sind.
 MS = Mengenschwelle
 MAK, TLV, OEL, IOEL, etc.
 Entspricht einer Effekt-Dosis ED50 von 0.17 mg/kg bei einem Körpergewicht von 60 kg.
-Die Effekt-Dosis bezieht sich auf den schlimmsten Effekt des Stoffes/der Zubereitung
-gemäss Selbstbeurteilung des Inhabers.
+Die Effekt-Dosis bezieht sich auf den schlimmsten Effekt des Stoffes/der Zubereitung gemäss Selbstbeurteilung des Inhabers.
 
 Störfallverordnung
 
 814.012
-Anhang 1.265
+Anhang 1.269
 
-65
+69
 
 Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
 mit Wirkung seit 1. Nov. 1999 (AS 1999 2783).
@@ -1223,7 +1237,7 @@ mit Wirkung seit 1. Nov. 1999 (AS 1999 2783).
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 1.2a66
+Anhang 1.2a70
 (Art. 1)
 
 Geltungsbereich für Eisenbahnanlagen
@@ -1231,231 +1245,282 @@ Geltungsbereich für Eisenbahnanlagen
 
 Streckenabschnitte
 
-Der Störfallverordnung unterstellt sind folgende Streckenabschnitte (ohne Streckenteile auf ausländischem Hoheitsgebiet):
-Strecke
+Der Störfallverordnung unterstellt sind die Streckenabschnitte zwischen den folgenden Betriebspunkten (ohne Streckenabschnitte auf ausländischem Hoheitsgebiet).
+Die Betriebspunkte beruhen auf dem Geobasisdatenidentifikator 98.1 nach der Verordnung vom 21. Mai 200871 über Geoinformation (GeoIV).
+Kilome- von
+trierungs- Betriebslinie
+punkt
 
-Abschn.
-
-Ortschaften/Haltestellen/Betriebspunkte
+bis Betriebspunkt
 
 100
-
-1-6
-
+109
 131
 150
-
-1
-2-7
-
-Lausanne – Vevey – St-Maurice – Martigny – Sierre – St. German –
-Visp – Brig – Iselle (-Domodossola)
-St-Maurice – Les Paluds (bif) – Monthey
-Châtelaine (bif) – St-Jean (bif) – Genève – Morges – Lonay-Préveranges
-– Denges-Echandens – Lausanne-Triage Est – Lausanne-Triage Nord –
-Renens VD – Lausanne
-(Genève – St. Jean-) Châtelaine (bif) – La Plaine-Front. (–Bellegarde)
-St-Jean (bif) – Genève La Praille
-Chatelaîne (bif) – Genève La Praille
-Lonay-Préveranges – Lausanne-Triage – Renens VD
-Lausanne-Triage-P1 – Lausanne Triage Sectionnement – Lécheires
-Lausanne-Triage-Est – Bussigny
-Denges-Echandens – Lécheires (bif) – Bussigny
-Renens VD – Bussigny – Daillens (bif) – Chavornay – Yverdon – Auvernier – Neuchâtel-Vauseyon – Neuchâtel – Biel/Bienne
-Biel/Bienne – Madretsch (Abzw) – Busswil – Lyss – Zollikofen
-Biel/Bienne – Biel/Bienne RB – Biel Mett (Abzw)
-Biel/Bienne RB – Madretsch (Abzw)
-Ostermundigen – Gümligen/Thun AB – Thun
-Löchligut (Abzw) – Wankdorf (Abzw) – Ostermundigen
-Spiez – Wengi-Ey (Abzw) – Frutigen – Lötschberg-Tunnel – Brig
-Wengi-Ey (Abzw) – Frutigen Nordportal (Abzw) – LötschbergBasistunnel – St. German (Abzw)
-Frutigen – Frutigen Nordportal (Abzw)
-Thun – Spiez
-Biel/Bienne – Biel Mett (Abzw) – Lengnau – Solothurn West – Solothurn – Niederbipp – Oensingen – Olten
-Löchligut (Abzw) – Zollikofen – Mattstetten (Abzw) – Burgdorf –
-Herzogenbuchsee – Langenthal – Rothrist – Aarburg-Oftringen – Olten
-Löchligut (Abzw) – Grauholz-Tunnel – Äspli (Abzw) – NBS –
-Wanzwil (Abzw) – Rothrist – Born-Tunnel – Olten & Äspli (Abzw) –
-Mattstetten (Abzw)
-
 151
 152
-153
-160
+154
 160
 161
-202
+162
+164
+166
+169
+170
+200
+206
 210
-
-1
-1-2
-
-1-2
-1-8
-
 260
 265
 266
 290
+291
 299
 300
-300.1
+302
+310
 
-1-3
-1-2
+STDG
+Lausanne – Simplon Tunnel I – Iselle
+STDG(109) Simplon Tunnel II
+MTH
+Les Paluds – St-Gingolph (Frontière)
+SJ
+Lausanne – Genève-Aéroport
+LPFR
+Genève St-Jean – La Plaine-Frontière
+GEPB
+St-Jean – Genève-Eaux-Vives – Annemasse
+JON
+Furet – Jonction
+LTSE
+Renens VD Ouest – Lausanne-Triage sect.
+LONA
+Lausanne-Triage F – Lonay A (bif)
+LONB
+Lausanne-Triage P1 – Lonay B
+DENA
+Lécheires – Denges A
+LT
+Renens VD Ouest – Lausanne-Triage Est
+BY
+Lausanne-Triage sect. – Bussigny
+LTS
+Lausanne-Triage (Est – Sud)
+DAIB
+Renens VD Ouest – Vallorbe
+Renens VD Ouest – Bussigny Est
+BYE(206)
+BI
+Daillens – Biel/Bienne
+BIAE
+Zollikofen Nord – Biel/Bienne Aebistr.
+BIO
+Biel Mett Abzweigung – Biel/Bienne Ost
+BIRW
+Madretsch – Biel/Bienne RB West
+THEG
+Bern Wylerfeld – Thun
+WKD
+Löchligut – Wankdorf
+THSC
+Thun Abzweigung – Thun GB – Thun Schadau
+BRLO
+Spiez – Kandersteg – Brig
+MGTN(302) Zweiter Mittalgrabentunnel
+SPNI
+Thun – Spiez – Interlaken Ost
 
-300.2
-301
-410
+70
 
-1-7
-
-450
-
-2-7
-
-450.1
-
-1-5
-
-66
+71
 
 18
 
-1-4
-1-2
-2-3
+LS
+BRTU
+PDS
+LS
+SJ
+SJ
+FUBI
+RENO
+LTF
+LTP
+LECR
+RENO
+LTSE
+LTE
+RENO
+RENO
+DAIB
+ZOLN
+BIMA
+MAD
+WKD
+LGUS
+THAB
+SPNI
+MGTN
+THEG
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1337).
+Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte
+liegen
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 29. April 2015 (AS 2015 1337). Fassung
+gemäss Ziff. II Abs. 2 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3505).
+SR 510.620
 
 814.012
 
 Störfallverordnung
 
-Strecke
+Kilome- von
+trierungs- Betriebslinie
+punkt
 
-Abschn.
-
-Ortschaften/Haltestellen/Betriebspunkte
-
+330
+331
+332
+400
+410
+450
+451
+453
+455
+456
+457
+459
 500
-
-3-6
-
-507
-508
-
-1-4
-
-508.1
-509
-509.1
 510
-
-1-2
-1-3
-
-512
-513
+511
+514
+518
+520
 521
-550
+522
+523
+525
+531
+540
+594
+595
 600
-
-1&3
-1-2
-1-4
-2-9
-
-Basel SBB – Muttenz – Pratteln – Liestal – Sissach – HauensteinBasistunnel – Olten Nord (Abzw) – Olten
-Basel SBB RB – Birsfelden Hafen
-Basel SBB RB – Gellert (Abzw) – Basel Bad Bf – Basel Bad Bf RB W
-568 & Basel Bad Bf RB W 568 – Infrastrukturgrenze HBS – Basel
-Kleinhüningen Hafen & Basel Bad Bf RB W 568 – Basel Bad Rbf Staatsgrenze
-Muttenz – Gellert (Abzw)
-Pratteln – Basel SBB RB
-Basel SBB RB – Basel SBB GB – Basel SBB
-Olten – Aarburg-Oftringen – Zofingen – Sursee – Hübeli (Abzw) –
-Emmenbrücke
-Olten Nord (Abzw) – VL – Olten Ost (Abzw) – Dulliken
-Basel SBB – Basel St. Johann – Grenze (–St-Louis)
-Weil am Rhein Staatsgrenze – Basel Bad Bf – Grenzach Staatsgrenze
-Olten – Olten Ost (Abzw) – Dulliken – Aarau – Rupperswil – Brugg AG
-Immensee – Arth-Goldau – Erstfeld – Gotthard-Tunnel – Bellinzona –
-Giubiasco – Galleria Mte Ceneri – Taverne-Torricella – Lugano – Mendrisio – Balerna – Chiasso
-Giubiasco – Cadenazzo
-Cadenazzo – Ranzo-S. A. – Confine (–Pino-T.–Luino)
-Balerna – Chiasso Sm
-Ein, Ausfahrt Chiasso Sm
-Gruemet – Wettingen
-Rupperswil – Lenzburg – Gexi (Abzw.) – Othmarsingen – Gruemet
-(Abzw) – Heitersberg-Tunnel – Killwangen-Spreitenbach
-Gexi (Abzw) – Hendschiken – Wohlen – Rotkreuz – Immensee
-Hendschiken – Othmarsingen – Lupfig – Brugg Süd (Abzw) – Brugg AG
-Brugg Nord (Abzw) – Brugg Süd (Abzw)
-Pratteln – Stein-Säckingen – Bözberg-Tunnel – Brugg Nord (Abzw) –
-Brugg AG
-Würenlos – Killwangen-Spreitenbach – Rangierbahnhof Limmattal –
-Dietikon – Zürich Mülligen – Zürich Altstetten-Hard (Abzw) – HardOerlikon inkl. Ein/Ausfahrt RBL Feld A
-Eglisau – Rekingen – Koblenz – Laufenburg – Stein-Säckingen
-Brugg AG – Turgi – Wettingen – Killwangen-Spreitenbach – Zürich
-Altstetten
-Zürich Altstetten – Zürich GB – Zürich Aussersihl (Abzw)
-Winterthur – Effretikon – Hürlistein (Abzw) – Bassersdorf & Opfikon
-(Abzw) – Zürich Oerlikon
-Wettingen – Würenlos – Zürich Seebach – Opfikon (Abzw) – Kloten –
-Bassersdorf
-Schaffhausen – Neuhausen – Eglisau – Bülach – Oberglatt – Glattbrugg –
-Zürich Oerlikon
-Glattbrugg – Opfikon Süd (Abzw) – Zürich Seebach
-
+601
+604
+605
+606
+607
+608
 630
 631
-637
+638
+639
+640
+641
+647
+648
 
-1
+bis Betriebspunkt
 
-645
-650
+Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte
+liegen
 
-Teils.
-1-5
-
-653
-657
-658
-700
-
-1-4
-1-4
-
-704
-
-1-5
-
-705
-710
-
-1-2
-1-4
-
-715
-750
-
-1-2
-1-2 & 4
-
-755
-
-1-4
-
-760
-
-1-6
-
-761
-
-1-3
+WENE STGE
+Wengi-Ey – Lötschberg – St.German (Ost)
+FERD STGE(331) Wengi-Ey – Lötschberg – St.German (West)
+FRS
+FRNP
+Frutigen – Frutigen Nordportal (Ost)
+LGUT RTRW
+Löchligut – Wanzwil – Rothrist West
+OL
+BI
+Olten – Solothurn – Biel/Bienne
+OLS
+LGUS
+Olten Süd – Bern
+Aarburg-Oftringen – Rothrist Gleis 1
+ABO
+RTR(451)
+BFG
+RTR(453)
+Rothrist Ost – Rothrist Gleis 4
+UHDB AESP
+Unterhalden BE – Aespli
+OHBD AESP
+Oberhard BE – Aespli
+OHBD MAT
+Hardfeld (Spw) – Mattstetten
+RUTT LGUT(459) Rütti – Löchligut
+MU
+RBG
+Basel SBB – Olten – Luzern
+BSFR BSW
+Mulhouse-Ville – Basel SBB
+BSO
+BSNK
+Basel SBB – Basel GB – Basel RB
+BSW
+BSO
+SNCF Verbindungslinie
+8519315 BAD
+Müllheim (Baden) – Basel Bad Bhf
+GELN BAD
+Gellert – Basel Bad DB
+Umfahrung Süd: Basel SBB RB I – Muttenz
+BSNK MU
+GELN BSNK
+Umfahrung Nord: Gellert – Pratteln
+BAD
+BSKE
+Basel Bad RB – Kleinhünigen Hafen
+Basel SBB RB – Basel Auhafen
+BSNK BSAU
+OLN
+OLO
+Olten Verbindungslinie
+OL
+WOES
+Olten – Wöschnau
+RYSP POZZ
+GBT West
+RYSP GIDI
+GBT Ost
+IMW
+CHIE
+Immensee – Bellinzona – Chiasso
+RYAB ERNA(601) Rynächt – Erstfeld Nord Gleis links
+BRUA SKN(604) Brunnen – Sisikon (Gleis links)
+SK
+GRUO(605) Sisikon – Gruonbach (Gleis links)
+ALSA ALME(606) Al Sasso – Al Motto (binario sinistro)
+MCEN RIBN(607) Mt. Ceneri – Rivera (binario destro)
+MASN LGN(608) Massagno – Lugano (binario destro)
+GIUS
+CDO
+Giubiasco – Locarno
+CDO
+PINC
+Cadenazzo – Pino confine
+BASM CHSM
+Balerna SM – Chiasso Smistamento
+CHIE
+CHSM
+Monte Olimpino II – Chiasso Smistamento
+BG
+RU
+Brugg – Rupperswil
+RUO
+RU(641)
+Rupperswil Ost – Rupperswil Gleis rechts
+BG
+HDKN
+Brugg – Hendschiken Nord
+BGS
+BGN
+Brugg Süd – Brugg Nord (VL)
 
 19
 
@@ -1463,56 +1528,158 @@ Teils.
 
 Schutz des ökologischen Gleichgewichts
 
-Strecke
+Kilome- von
+trierungs- Betriebslinie
+punkt
 
-Abschn.
-
-Ortschaften/Haltestellen/Betriebspunkte
-
+649
+650
+653
+691
+692
+693
+698
+699
+700
+701
+703
+704
+706
+710
+711
+715
+718
+720
+721
+722
+723
+725
+751
+752
+757
+760
+762
 763
-
-2
-
-820
-822
+764
+770
+824
 830
 840
 850
 880
 881
+890
 900
 
-4
+20
 
-Schaffhausen (Infrastrukturgrenze Gemeinschaftsbahnhof) – Thayngen
-(Staatsgrenze)
-Kreuzlingen Hafen – Romanshorn
-Konstanz (Staatsgrenze Infrastrukturgrenze SBB) – Kreuzlingen Hafen
-Weinfelden – Wil
-Weinfelden – Sulgen – Romanshorn West (Abzw) – Romanshorn
-Winterthur – Winterthur Grüze – Will – Gossau SG
-Buchs SG – Trübbach
-Sargans – Schleife – Trübbach
-Zürich Aussersihl (Abzw) – Zürich Wiedikon – Thalwil – Wädenswil –
-Pfäffikon SZ – Ziegelbrücke – Kerenzerberg-Tunnel – Sargans – Chur
-Zürich Aussersihl (Abzw) – Zimmerberg-Basistunnel – Thalwil
+bis Betriebspunkt
 
-901
+Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte
+liegen
+
+AA
+WOET(649) Aarau – Wöschnau Tunnel alt
+KLWW WOES
+Killwangen West – Lenzburg – Däniken Ost
+GEXO IMW
+Gexi Ost – Rotkreuz – Immensee West
+RBL
+KLWW
+RBL Kopf Zürich – Killwangen West
+RBLZ RBLD
+RBL Nord
+RBLD RBLE
+RBL Mitte
+KLWW HBLO(698) Killwangen West -411- Heitersbergl. Ost
+SDO
+EFG(699)
+Neuer Bözbergtunnel
+BG
+PRO
+Brugg – Pratteln Ost
+EGL
+STSO
+Eglisau – Koblenz – Stein Säckingen Ost
+ZSEO GMT
+ZH Oerlikon Nord – Wettingen – Gruemet
+WUER KLWW
+Würenlos – Killwangen West (RBL)
+ZSEO OPS
+Zürich Seebach – Glattbrugg Süd
+ZASO BG
+Zürich HB – Brugg AG
+ZASN ZASS
+ZH Hardbrücke – Kollermühle
+ZASO HRD
+Zürich Altstetten Ost – Zürich Hard
+ZAU
+ZASS
+ZH Aussersihl – ZH Altstetten Süd
+ZAU
+ZB
+ZH Langstrasse – Thalwil – Ziegelbrücke
+TW
+TWS(721) Thalwil – Thalwil Süd
+ZAU
+NIDS
+ZH Langstrasse – Nidelbad – Litti
+NIDS
+TWNO
+Nidelbad Süd – Thalwil Nord
+NIDB NIDO
+Nidelbad – Nidelbad Ost
+HUER WNO
+ZH Langstr. – Wallisellen – Winterthur
+ZOEN HUER
+Zürich Oerlikon Nord – Hürlistein (Abzw)
+KL
+DORF
+Kloten – Dorfnest (Überwerfung)
+ZHDB BUE
+Zürich Hardbrücke – Bülach
+NH
+SH
+Winterthur Nord – Schaffhausen RB Ost
+BAD
+8519316
+Basel Bad Bhf – Waldshut – Schaffhausen
+SH
+EULG
+Schaffhausen – Singen – Konstanz
+BUE
+NH
+Bülach – Eglisau – Neuhausen
+RH
+KGHR
+Romanshorn – Konstanz
+WIL
+WF
+Wil – Weinfelden
+WF
+RH
+Winterthur Nord – Romanshorn
+GSS
+WNO
+St.Gallen – Winterthur Nord
+TRUE HAG
+Sargans Ost – St.Gallen
+SASL TRUE
+Sargans Schl. West – Schleife – Trübbach
+SASO ZB
+Sargans Ost – Ziegelbrücke
+SASO CHW
+Sargans Ost – Chur West (Gleisende)
+
+Störfallverordnung
 
 2
 
-3
-3-5
-1-2
-3
-2-7
+814.012
 
 Güterverkehrsanlagen
 
 Der Störfallverordnung unterstellt sind folgende Güterverkehrsanlagen:
-
-20
-
 –
 
 Basel SBB RB (BSRB)
@@ -1533,11 +1700,13 @@ Chiasso Smistamento (CHSM)
 
 Genève-La-Praille
 
+21
+
 814.012
 
-Störfallverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 1.367
+Anhang 1.372
 (Art. 1)
 
 Kriterien bei Rohrleitungsanlagen
@@ -1564,18 +1733,18 @@ den Geltungsbereich dieser Verordnung, wenn bei einem genehmigten Betriebsdruck 
 Pascal (Pa) und dem Aussendurchmesser in m grösser als 200 000 Pa m (200 bar
 cm) ist (bei den Angaben ist der Druck als Überdruck zu verstehen).
 
-67
+72
+
+22
 
 Eingefügt durch Ziff. II der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
 (AS 2013 749).
 
-21
-
 814.012
 
-Schutz des ökologischen Gleichgewichts
+Störfallverordnung
 
-Anhang 1.468
+Anhang 1.473
 (Art. 1 Abs. 2bis)
 
 Liste der Organismen, die sich aufgrund ihrer Eigenschaften in der Bevölkerung oder in der Umwelt
@@ -1587,6 +1756,8 @@ Nom français
 Nome italiano
 
 English name
+
+Bemerkungen
 
 Östliche Pferdeenzephalomyelitis
 Hepatitis B Virus
@@ -1606,7 +1777,8 @@ Virus de l’hépatite G
 Virus de l’immunodéficience humaine
 Virus de la fièvre jaune
 
-Virus dell’encefalite equina dell’Est
+Virus dell’encefalite equina
+dell’Est
 Virus dell’epatite B
 Virus dell’epatite C
 Virus dell’epatite D
@@ -1625,18 +1797,22 @@ Hepatitis G virus
 Human immunodeficiency virus
 Yellow fever virus
 
+Nur wenn nicht mit Insekten-Vektoren
+gearbeitet wird
+
 Trypanosomen
 Plasmodien
 Humanes T-lymphotropes
 Virus 1 und 2
 Frühsommer-Meningoenzephalitis (FSME)
+Bovine spongiforme Enzephalopathie (BSE)
 
 Trypanosoma
 Plasmodium
 Virus T-lymphotropique
 humain 1 et 2
-Virus de la méningoencéphalite à tiques,
-(VMET)
+Virus de la méningo-encéphalite à tiques, (VMET)
+Encéphalopathie spongiforme bovine (ESB)
 
 Trypanosoma
 Plasmodium
@@ -1644,6 +1820,8 @@ Virus T-linfotropico
 dell’uomo 1 e 2
 Virus meningoencefalite
 da zecche (FSME)
+Encefalopatia spongiforme
+bovina (BSE)
 
 Trypanosoma
 Plasmodium
@@ -1651,14 +1829,11 @@ Human T-lymphotropic
 virus 1 and 2
 Tick-borne encephalitis
 virus (TBE)
+Bovine spongiform encephalopathy (BSE)
 
-68
+73
 
-22
-
-Eingefügt durch Ziff. II Abs. 1 der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
-
-Bemerkungen
+23
 
 Nur wenn nicht mit Insekten-Vektoren
 gearbeitet wird
@@ -1667,10 +1842,13 @@ Falls mit Insekten-Vektoren gearbeitet wird
 
 Nur wenn nicht mit Insekten-Vektoren
 gearbeitet wird
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 29. April 2015 (AS 2015 1337). Fassung gemäss Ziff. II Abs. 2 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3505).
 
 814.012
 
-Störfallverordnung
+Schutz des ökologischen Gleichgewichts
 
 Deutscher Name
 
@@ -1678,44 +1856,30 @@ Nom français
 
 Nome italiano
 
+Transmissible Spongiforme Encéphalopathies spongiEncefalopatie spongiformi
+Enzephalopathie (TSE)
+formes transmissibles (EST) trasmissibili (TSE)
+Louping ill Virus
+Louping ill Virus
+Louping ill Virus
+
+24
+
 English name
 
-Bovine spongiforme Enzephalopathie (BSE)
-Transmissible Spongiforme
-Enzephalopathie (TSE)
-
-Encéphalopathie spongiforme bovine (ESB)
-Encéphalopathies spongiformes transmissibles
-(EST)
-Louping ill Virus
-
-Encefalopatia spongiforme
-bovina (BSE)
-Encefalopatie spongiformi
-trasmissibili (TSE)
-
-Bovine spongiform encephalopathy (BSE)
 Transmissible spongiform
 encephalopathies (TSEs)
-
 Louping ill Virus
-
-Louping ill Virus
-
-Louping ill Virus
-
-23
 
 Bemerkungen
 
 Nur wenn nicht mit Insekten-Vektoren
 gearbeitet wird
 
+Störfallverordnung
+
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
-Anhang 269
+Anhang 274
 
 Treffen von Sicherheitsmassnahmen
 Anhang 2.1
@@ -1725,9 +1889,7 @@ Vorgehen für Betriebe, Verkehrswege und Rohrleitungsanlagen
 Der Inhaber eines Betriebs, Verkehrswegs oder einer Rohrleitungsanlage muss beim
 Treffen der Sicherheitsmassnahmen:
 
-69
-
-24
+74
 
 a.
 
@@ -1771,9 +1933,12 @@ die wesentlichen Ergebnisse nach den Buchstaben b–h dokumentieren.
 Fassung gemäss Ziff. II Abs. 2 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1337).
 
-Störfallverordnung
+25
 
 814.012
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2.2
 (Art. 3)
 
@@ -1781,14 +1946,16 @@ Massnahmen für Betriebe mit Stoffen, Zubereitungen
 oder Sonderabfällen
 Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss
 beim Treffen der Sicherheitsmassnahmen:
+
+26
+
 a.
 
 gefährliche Stoffe oder Zubereitungen soweit möglich durch weniger gefährliche ersetzen oder ihre Mengen beschränken und gefährliche Prozesse, Verfahren oder Betriebsabläufe soweit möglich vermeiden;
 
 b.
 
-tragende Gebäudeteile so gestalten, dass durch die bei einem Störfall zu
-erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
+tragende Gebäudeteile so gestalten, dass durch die bei einem Störfall zu erwartenden Beanspruchungen keine weiteren schwerwiegenden Einwirkungen entstehen;
 
 c.
 
@@ -1835,21 +2002,15 @@ Störfällen bereit stellen, eine Einsatzplanung für Störfälle erarbeiten und
 den öffentlichen Ereignisdiensten absprechen sowie auf der Basis dieser
 Einsatzplanung periodisch Übungen durchführen.
 
-25
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.3
 (Art. 3)
 
 Massnahmen für Betriebe mit Organismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten,
 pathogenen oder einschliessungspflichtigen gebietsfremden Organismen durchgeführt wird, muss beim Treffen der Sicherheitsmassnahmen:
-
-26
-
 a.
 
 gefährliche Organismen soweit möglich durch weniger gefährliche ersetzen;
@@ -1877,8 +2038,7 @@ die Anlagen mit ausreichenden Warn- und Alarmeinrichtungen ausrüsten;
 f.
 
 Organismen oder Sonderabfälle unter Berücksichtigung ihrer Eigenschaften
-geordnet lagern und in einem aktuellen Verzeichnis die Mengen der Organismen oder Sonderabfälle und deren Arbeits- und Aufbewahrungsorte
-erfassen;
+geordnet lagern und in einem aktuellen Verzeichnis die Mengen der Organismen oder Sonderabfälle und deren Arbeits- und Aufbewahrungsorte erfassen;
 
 g.
 
@@ -1896,14 +2056,20 @@ in angemessenem Umfang eigene Einsatzmittel für die Bewältigung von
 Störfällen bereit stellen, eine Einsatzplanung für Störfälle erarbeiten, mit den
 öffentlichen Ereignisdiensten absprechen sowie auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
-Störfallverordnung
+27
 
 814.012
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2.4
 (Art. 3)
 
 Massnahmen für Verkehrswege
 Der Inhaber eines Verkehrswegs muss beim Treffen der Sicherheitsmassnahmen:
+
+28
+
 a.
 
 den Verkehrsweg baulich so gestalten, dass durch die bei einem Störfall zu
@@ -1935,20 +2101,14 @@ g.
 
 zusammen mit den Ereignisdiensten eine Einsatzplanung für Störfälle erarbeiten und auf der Basis dieser Einsatzplanung periodisch Übungen durchführen.
 
-27
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.5
 (Art. 3)
 
 Massnahmen für Rohrleitungsanlagen
 Der Inhaber einer Rohrleitungsanlage muss beim Treffen der Sicherheitsmassnahmen:
-
-28
-
 a.
 
 die Rohrleitungsanlage unter Berücksichtigung der Umgebung mit den erforderlichen sicherheitstechnischen Einrichtungen ausrüsten sowie die erforderlichen baulichen, technischen und organisatorischen Schutzvorkehrungen
@@ -1959,26 +2119,29 @@ b.
 die verfügbaren Informationen über die Gefahren der transportierten Brennund Treibstoffe sammeln, auswerten und an betroffene Dritte (z.B. Personal,
 Ereignisdienste und Grundeigentümer) weitergeben.
 
-Störfallverordnung
-
-814.012
-Anhang 370
-
-70
-
-Aufgehoben durch Ziff. II Abs. 3 der V vom 29. April 2015, mit Wirkung seit 1. Juni
-2015 (AS 2015 1337)
-
 29
 
 814.012
 
 Schutz des ökologischen Gleichgewichts
 
+Anhang 375
+
+75
+
+30
+
+Aufgehoben durch Ziff. II Abs. 3 der V vom 29. April 2015, mit Wirkung seit 1. Juni
+2015 (AS 2015 1337)
+
+814.012
+
+Störfallverordnung
+
 Anhang 4
 
 Risikoermittlung
-Anhang 4.171
+Anhang 4.176
 (Art. 6)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -2032,17 +2195,17 @@ Liste der vorhandenen Stoffe, Zubereitungen oder
 Sonderabfälle pro Untersuchungseinheit
 –
 
-71
-
-30
+76
 
 Bezeichnung (chemische Name, CAS-Nummer, Handelsname usw.),
+
 Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 
-Störfallverordnung
+31
 
+814.012
 –
 
 maximale Menge,
@@ -2059,6 +2222,9 @@ Angaben zu den physikalisch-chemischen Eigenschaften.
 
 Baustruktur,
 
+23
+
+Beschreibung der Anlagen pro Untersuchungseinheit
 –
 
 Verfahren und Prozesse,
@@ -2095,12 +2261,6 @@ Massnahmen zur Verhinderung von Störfällen,
 
 Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
 
-23
-
-814.012
-
-Beschreibung der Anlagen pro Untersuchungseinheit
-
 24
 
 Sicherheitsmassnahmen pro Untersuchungseinheit
@@ -2125,6 +2285,10 @@ Gefahrenpotentiale
 33
 331
 
+32
+
+Schutz des ökologischen Gleichgewichts
+
 Wesentliche Störfallszenarien
 Freisetzungsvorgänge
 
@@ -2141,11 +2305,11 @@ Darstellung wesentlicher Freisetzungsvorgänge,
 Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
 Sicherheitsmassnahmen.
 
-31
-
-814.012
+Störfallverordnung
 
 332
+
+814.012
 
 Wirkung der Freisetzung
 
@@ -2186,10 +2350,6 @@ Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
 5
 
-32
-
-Schutz des ökologischen Gleichgewichts
-
 Zusammenfassung der Risikoermittlung
 –
 
@@ -2207,10 +2367,13 @@ Beschreibung der wesentlichen Störfallszenarien,
 
 Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 
-Störfallverordnung
+33
 
 814.012
-Anhang 4.272
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 4.277
 (Art. 6)
 
 Betriebe mit Organismen
@@ -2260,14 +2423,16 @@ Angaben zur Umgebung mit Übersichtsplan.
 
 22
 
-72
+77
 
-73
+78
+
+34
 
 Tätigkeiten mit Organismen
 –
 
-Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 201273, insbesondere Identität und Eigenschaften
+Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 201278, insbesondere Identität und Eigenschaften
 der Organismen sowie Art und Umfang der Tätigkeit,
 
 –
@@ -2280,9 +2445,10 @@ Bereinigt gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 19
 (AS 2015 1337).
 SR 814.912
 
-33
+Störfallverordnung
 
 814.012
+
 –
 
 Kulturvolumina,
@@ -2368,19 +2534,14 @@ Gefahrenpotentiale
 
 33
 
-34
-
-Schutz des ökologischen Gleichgewichts
-
 Wesentliche Störfallszenarien
 
-Störfallverordnung
+35
 
+814.012
 –
 
 4
-
-814.012
 
 Abschätzung der Eintretenswahrscheinlichkeit unter Berücksichtigung der
 Sicherheitsmassnahmen.
@@ -2395,6 +2556,10 @@ Darlegung des Risikos unter Berücksichtigung der Sicherheitsmassnahmen,
 Einschätzung des vom Betrieb ausgehenden Risikos.
 
 5
+
+36
+
+Schutz des ökologischen Gleichgewichts
 
 Zusammenfassung der Risikoermittlung
 –
@@ -2413,12 +2578,9 @@ Beschreibung der wesentlichen Störfallszenarien,
 
 Einschätzung des vom Betrieb ausgehenden Risikos.
 
-35
+Störfallverordnung
 
 814.012
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 4.3
 (Art. 6)
 
@@ -2470,8 +2632,6 @@ Angaben zur Umgebung mit Übersichtsplan.
 
 22
 
-36
-
 Verkehrsaufkommen, Verkehrsstruktur
 und Unfallgeschehen
 –
@@ -2486,11 +2646,11 @@ Angaben über Anteil des Transports gefährlicher Güter am gesamten Güterschwe
 
 Angaben über Unfallrate, Unfallschwerpunkte und generelles Unfallgeschehen.
 
-Störfallverordnung
-
-23
+37
 
 814.012
+
+23
 
 Sicherheitsmassnahmen
 –
@@ -2566,6 +2726,10 @@ Einschätzung des vom Verkehrsweg ausgehenden Risikos.
 
 5
 
+38
+
+Schutz des ökologischen Gleichgewichts
+
 Zusammenfassung der Risikoermittlung
 –
 
@@ -2582,13 +2746,12 @@ Beschreibung der wesentlichen Störfallszenarien,
 –
 
 Einschätzung des vom Verkehrsweg ausgehenden Risikos.
-37
 
 814.012
 
-Schutz des ökologischen Gleichgewichts
+Störfallverordnung
 
-Anhang 4.474
+Anhang 4.479
 (Art. 6)
 
 Rohrleitungsanlagen
@@ -2656,21 +2819,19 @@ Massnahmen zur Begrenzung der Einwirkungen von Störfällen.
 
 22
 
-74
-
-38
+79
 
 Sicherheitsmassnahmen
 
 Eingefügt durch Ziff. II der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
 (AS 2013 749).
 
-Störfallverordnung
+39
+
+814.012
 
 3
 31
-
-814.012
 
 Analyse
 Methoden
@@ -2722,6 +2883,10 @@ Einschätzung des von der Rohrleitungsanlage ausgehenden Risikos.
 
 5
 
+40
+
+Schutz des ökologischen Gleichgewichts
+
 Zusammenfassung der Risikoermittlung
 –
 
@@ -2738,11 +2903,3 @@ Beschreibung der wesentlichen Störfallszenarien,
 –
 
 Einschätzung des von der Rohrleitungsanlage ausgehenden Risikos.
-
-39
-
-814.012
-
-40
-
-Schutz des ökologischen Gleichgewichts
