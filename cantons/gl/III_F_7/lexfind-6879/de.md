@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/7"
 title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/33865/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/193962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6879"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ III F/7
 Verordnung über den Vollzug in den Bereichen
 Strafprozess, Straf- und Massnahmenvollzug und
 Opferhilfe *
-Vom 21. März 2006 (Stand 1. Januar 2017)
+(VSMO)
+Vom 21. März 2006 (Stand 1. November 2018)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), das Einführungsgesetz vom 2. Mai 1965 zum Schweizerischen Strafgesetzbuch (EG
@@ -26,8 +27,6 @@ Art. 1 *
 
 Geltungsbereich
 
-1
-
 Diese Verordnung regelt die administrativen Zuständigkeiten beim Strafprozess und beim Vollzug von Strafen und Massnahmen gemäss dem
 Schweizerischen Strafgesetzbuch und dem Jugendstrafgesetz, soweit diese
 nicht in Spezialerlassen geregelt sind, und bestimmt die Vollzugsorgane im
@@ -35,11 +34,11 @@ Bereich der Opferhilfe.
 2
 Sie enthält zudem Vollzugsbestimmungen in Ausführung von Artikel 31 EG
 StGB.
+1
+
 Art. 2
 
 Departement Sicherheit und Justiz
-
-1
 
 Das Departement Sicherheit und Justiz ist das zuständige Departement im
 Bereich Straf- und Massnahmenvollzug. Es beaufsichtigt die Strafvollzugsorgane und erfüllt sämtliche Verwaltungsaufgaben in diesem Bereich, die
@@ -51,6 +50,7 @@ bedingte Entlassung aus bzw. über die Aufhebung von stationären therapeutische
 die Entlassung von Tätern aus der Verwahrung (Art. 64a–64b StGB). *
 3
 …… *
+1
 
 1)
 2)
@@ -71,32 +71,30 @@ Art. 3 *
 
 Abteilung Verwaltungspolizei
 
-1
-
 Die Abteilung Verwaltungspolizei ist im Erwachsenenstrafrecht zuständig
 für:
-a.
-die Entscheide über die bedingte Entlassung von zu Freiheitsstrafe
-verurteilten Personen (Art. 86 - 89 StGB);
-b.
-die Entscheide über die bedingte Entlassung aus bzw. über die Aufhebung von stationären therapeutischen Massnahmen gegenüber abhängigen Tätern (Art. 60 i.V.m. Art. 62–62d StGB);
+a. *
+die Entscheide über die bedingte Entlassung von zu Freiheitsstrafe verurteilten Personen (Art. 86–89 StGB);
+b. *
+die Entscheide über die bedingte Entlassung aus bzw. über die
+Aufhebung von stationären therapeutischen Massnahmen gegenüber abhängigen Tätern (Art. 60 i.V.m. Art. 62–62d StGB) oder gegenüber jungen Erwachsenen (Art. 61 i.V.m. Art. 62–62d StGB);
 c.
-die Entscheide beim Vollzug des Berufsverbots, die das StGB der zuständigen Behörde zuweist (Art. 67 und 67a StGB); sie sorgt für Mitteilungen und Vollzugsaufträge an die betroffenen Stellen;
-d. * ……
-e.
-die Entscheide über den Aufschub oder die Einstellung des Vollzuges
-gemäss den Artikeln 27 und 28 EG StGB;
+die Entscheide beim Vollzug des Berufsverbots, die das StGB der
+zuständigen Behörde zuweist (Art. 67 und 67a StGB); sie sorgt für
+Mitteilungen und Vollzugsaufträge an die betroffenen Stellen;
+d.–e. * ……
 f.
-die Entscheide über den Unterbruch des Strafvollzugs (Art. 92 StGB);
+die Entscheide über den Unterbruch des Strafvollzugs (Art. 92
+StGB);
 g.
 die Entscheide über das Tragen von Vollzugskosten gemäss Artikel 30a EG StGB.
 2
 …… *
+1
+
 Art. 4 *
 
 Fachstelle Justizvollzug
-
-1
 
 Die Fachstelle Justizvollzug ist für den Vollzug der rechtskräftigen Entscheide und Beschlüsse im Erwachsenenstrafrecht besorgt, soweit nicht
 eine andere Verwaltungsstelle zuständig ist. *
@@ -105,71 +103,78 @@ Sie ist insbesondere zuständig für Anordnungen und Verfügungen im Zusammenhan
 StGB, soweit sie nicht dem Gericht vorbehalten sind. Sie kann für einzelne
 Aufgaben sowie für die fachliche Beratung und Begleitung sowie die
 Kontrolle den kantonalen Sozialdienst beiziehen und diesem Vollzugsaufträge erteilen.
+2a
+Sie nimmt die Aufgaben der kantonalen Einweisungsbehörde wahr. *
+2b
+Sie holt vor Vollzugsöffnungen gegenüber Personen, die wegen eines
+gemeingefährlichen Delikts verurteilt worden sind, vorgängig die Zustimmung der Abteilung Verwaltungspolizei ein. Vorbehalten ist die Zuständigkeit des Departements für die bedingte Entlassung gegenüber verurteilten
+Personen gemäss Artikel 2 Absatz 2. *
 3
 Sie leitet das Kantonsgefängnis Glarus, übt die Aufsicht über das Personal
 sowie die Haftlokalitäten aus und erteilt den Gefangenenbetreuern die nötigen Anweisungen. Sie kann generelle Weisungen über den Gefängnisbetrieb
 erlassen. *
 4
 Sie bereitet die Entscheide der Abteilung Verwaltungspolizei gemäss Artikel 3 vor. Namentlich holt sie zu diesem Zweck die notwendigen Stellungnahmen ein und gewährt das rechtliche Gehör.
-Art. 4a *
 1
-
-Kantonspolizei
-
-Die Kantonspolizei führt die Verwertungen und Vernichtungen eingezogener Gegenstände im Sinne der Artikel 69–72 StGB und des Artikels 1 Absatz 2 Buchstabe d JStG durch und trifft die nötigen Vorkehrungen
-(Art. 25a Abs. 3 EG StGB).
 
 2
 
 III F/7
+Art. 4a *
+
+Kantonspolizei
+
+Die Kantonspolizei führt auf Anordnung der zuständigen Behörden die Verwertungen und Vernichtungen eingezogener Gegenstände durch. *
+1
+
 Art. 4b *
 
 Staats- und Jugendanwaltschaft
 
-1
-
 Die Staats- und Jugendanwaltschaft vollzieht die rechtskräftigen Urteile
 von strafrechtlichen Fahrverboten und trägt diese im Fahrberechtigungsregister ein (Art. 67b StGB).
+1
+
 Art. 4c *
 
 Abteilung Migration
 
-1
-
 Die Abteilung Migration vollzieht die rechtskräftigen Urteile von Landesverweisungen (Art. 66c StGB) und entscheidet über einen Aufschub des
 Vollzugs von Landesverweisungen (Art. 66d StGB).
+1
+
 Art. 5
 
 Departement Volkswirtschaft und Inneres
 
+Das Departement Volkswirtschaft und Inneres ist das zuständige Departement im Sinne der Kantonalen Opferhilfeverordnung.
 1
 
-Das Departement Volkswirtschaft und Inneres ist das zuständige Departement im Sinne der Kantonalen Opferhilfeverordnung.
 Art. 6
 
 Opferberatung *
 
-1
-
 Die Sozialen Dienste sind die zuständige kantonale Verwaltungsbehörde im
 Sinne der Kantonalen Opferhilfeverordnung. *
+1
+
 Art. 7 *
 
 Soziale Dienste des Kantons Glarus *
-
-1
 
 Der kantonale Sozialdienst ist insbesondere zuständig für:
 a.
 den Bewährungsdienst (Art. 93 und 376 StGB);
 b.
 die Kontrolle von Weisungen (Art. 95 StGB);
-c.
-die freiwillig in Anspruch genommene soziale Betreuung während der
-Dauer des Strafverfahrens und des Strafvollzugs (Art. 96 StGB);
-d.
-den Vollzug der Aufsicht und der persönlichen Betreuung im Sinne der
-Artikel 12 und 13 JStG.
+c. *
+die freiwillig in Anspruch genommene soziale Betreuung während
+der Dauer des Strafverfahrens und des Strafvollzugs (Art. 96 StGB)
+im Kantonsgefängnis Glarus;
+d. *
+den Vollzug der Aufsicht und der persönlichen Betreuung (Art. 12
+und 13 JStG), soweit es nicht eine Änderung (Art. 18 JStG) oder
+eine Beendigung der Massnahme (Art. 19 JStG) betrifft.
 2
 Die Sozialen Dienste des Kantons Glarus können von der Staats- und Jugendanwaltschaft für den Vollzug der rechtskräftigen Entscheide im Bereich
 der Jugendstrafrechtspflege sowie zur Beratung, Mitwirkung und Erfüllung
@@ -177,51 +182,56 @@ entsprechender Abklärungs- und Begleitungsaufträge beigezogen werden
 (Art. 9 und 17 JStG, Art. 42 Abs. 2 JStPO). Sie unterstützen die Fachstelle
 Justizvollzug sowie die Staats- und Jugendanwaltschaft bei der Platzierung
 von Erwachsenen und Jugendlichen in geeigneten Anstalten. *
+1
 
+3
+
+III F/7
 2. Vollzugsverfahren bei Erwachsenen *
 2.1. Allgemeine Bestimmungen *
 Art. 8 *
 
 Besprechung, Vollzugsplanung
 
+Die Fachstelle Justizvollzug bespricht mit der verurteilten Person einen bevorstehenden Straf- und Massnahmenvollzug, wenn es die verurteilte Person beantragt. *
+2
+Die Fachstelle Justizvollzug koordiniert die Planung des Vollzuges von längerfristigen Strafen und Massnahmen nach Massgabe der Richtlinien der
+Ostschweizer Strafvollzugskommission (einsehbar bei der Fachstelle Justizvollzug). Sie kann dafür den kantonalen Sozialdienst oder andere Fachstellen beratend beiziehen, insbesondere für Risikoeinschätzungen und die Entlassungsvorbereitung. *
 1
 
-Die Fachstelle Justizvollzug bespricht mit der verurteilten Person in der
-Regel einen bevorstehenden Straf- und Massnahmenvollzug.
-3
-
-III F/7
-2
-
-Die Fachstelle Justizvollzug erstellt eine Planung des Vollzugs insbesondere nach Massgabe der einschlägigen Richtlinien der Ostschweizer Strafvollzugskommission (einsehbar bei der Fachstelle Justizvollzug oder www. justizvollzug.ch oder www.prison.ch); sie kann dafür den kantonalen Sozialdienst oder andere Fachstellen beratend beiziehen, insbesondere bei der
-Auswahl einer geeigneten Einrichtung und für die Entlassungsvorbereitung.
 Art. 9 *
 
 Einweisung
 
-1
-
-Die Fachstelle Justizvollzug erlässt für den Vollzug einer unbedingten oder
-teilbedingten Freiheitsstrafe oder einer freiheitsentziehenden strafrechtlichen Massnahme eine Verfügung und legt darin die erforderlichen Anordnungen, Bedingungen und Auflagen fest. Diese enthält insbesondere den
-Urteilsspruch, den Vollzugsort und die Vollzugsdaten.
+Die Fachstelle Justizvollzug verfügt den Antritt einer unbedingten oder teilbedingten Freiheitsstrafe, einer freiheitsentziehenden strafrechtlichen Massnahme oder einer besonderen Vollzugsform. *
+1a
+Die Verfügung enthält das Urteilsdispositiv, die erforderlichen Angaben in
+örtlicher und zeitlicher Hinsicht sowie allfällige Bedingungen und Auflagen. *
 2
-Der Vollzug von kurzen unbedingten Freiheitsstrafen (Art. 41 StGB) bis zu
-sechs Monaten, von Ersatzfreiheitsstrafen (Art. 36 StGB), von Umwandlungsstrafen (Art. 39 StGB), des Arbeitsexternats (Art. 77a Abs. 1 und 2
-StGB), der Halbgefangenschaft (Art. 77b StGB) und des tageweisen Vollzugs
-(Art. 79 Abs. 2 StGB) erfolgt in der Regel im Kantonsgefängnis Glarus, soweit sich dieses dafür eignet. *
+Der Vollzug von unbedingten Freiheitsstrafen bis zu sechs Monaten, von
+Ersatzfreiheitsstrafen bis zu sechs Monaten (Art. 36 StGB), des Arbeitsexternats (Art. 77a Abs. 1 und 2 StGB) und der Halbgefangenschaft (Art. 77b
+StGB) erfolgt in der Regel im Kantonsgefängnis Glarus, soweit sich dieses
+dafür eignet. *
 2a
 Der Vollzug kann auch in geeigneten, anerkannten privaten Einrichtungen
 vollzogen werden, namentlich in Bezug auf das Wohn- und Arbeitsexternat. *
+2b
+Die Bewilligung des vorzeitigen Massnahmenvollzugs durch die Verfahrensleitung bedarf der Zustimmung der zuständigen Einweisungsbehörde. *
 3
 …… *
+1
+
 Art. 10 *
 
 Strafunterbrechung, Verlegung
 
+Die Abteilung Verwaltungspolizei entscheidet über Begehren um Unterbrechung eines Straf- und Massnahmenvollzugs aus wichtigen Gründen (Art. 92
+StGB). Über Gesuche von Personen im vorzeitigen Straf- oder Massnahmenvollzug bezüglich Unterbrechung oder Entlassung aus dem Vollzug entscheidet die Verfahrensleitung. *
 1
 
-Die Abteilung Verwaltungspolizei entscheidet auf Antrag der Vollzugseinrichtung über Begehren um Unterbrechung eines Straf- und Massnahmenvollzugs aus wichtigen Gründen.
-2
+4
+
+III F/7
 Die Fachstelle Justizvollzug kann eine verurteilte Person zur Fortsetzung
 des Straf- oder Massnahmenvollzugs in eine andere Vollzugsanstalt, psychiatrische Klinik oder anerkannte private Institution verlegen, wenn:
 a.
@@ -230,307 +240,330 @@ b.
 ihre Behandlung es notwendig macht oder
 c.
 ihre Eingliederung dadurch eher erreicht wird.
+2
+
 Art. 11 *
-1
 
 Ausgang, Urlaub
 
 Die Fachstelle Justizvollzug gewährt im Rahmen von Artikel 84 Absatz 6,
 Artikel 75a StGB und der entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission Ausgang sowie Sach-, Beziehungs- und
-Sonderurlaub. Die Ablehnung eines Gesuchs wird der eingewiesenen Person kurz begründet.
-
-4
-
-III F/7
+Sonderurlaub. Die Ablehnung eines Gesuchs wird der eingewiesenen Person
+kurz begründet.
 2
-
 Die Fachstelle Justizvollzug kann sich die Befugnis zur Bewilligung von
-Ausgang und Urlaub bei Einweisungen in ausserkantonale Vollzugseinrichtungen vorbehalten. *
+Ausgang und Urlaub bei Einweisungen in ausserkantonale Vollzugseinrichtungen vorbehalten, ansonsten sie als delegiert gilt. *
 3
 Bei Personen, die ihre Strafe oder Massnahme vorzeitig angetreten haben,
-kann Ausgang oder Urlaub nur bewilligt werden, wenn die zuständige Strafverfolgungsbehörde zustimmt bzw. keinen Einspruch erhebt.
+kann Ausgang oder Urlaub nur bewilligt werden, wenn die zuständige Verfahrensleitung zustimmt bzw. keinen Einspruch erhebt. Zuständig für das
+Einholen der Zustimmung ist die Einweisungsbehörde. *
+1
+
 Art. 12 *
 
 Arbeitsentgelt
 
+Die inhaftierte Person erhält für ihre im Kantonsgefängnis Glarus geleistete
+Arbeit ein von den Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. *
+2
+Das Departement Sicherheit und Justiz legt die Ansätze für die verschiede nen Haftarten fest. Für die Verwendung und Auszahlung des Arbeitsentgelts
+gelten sinngemäss die Richtlinien der Ostschweizerischen Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten. *
+3
+Bei inhaftierten Personen, die nur während eines Teils der Arbeitszeit zur
+Verfügung stehen, wird das Arbeitsentgelt angemessen reduziert. *
 1
 
-Die eingewiesene Person erhält für ihre Arbeit im Gefängnis ein von den
-Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. *
-2
-Für die Ansätze, Bemessung, Verwendung und Auszahlung des Arbeitsentgelts gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission
-über das Arbeitsentgelt in Strafvollzugsanstalten.
-3
-Bei verurteilten Personen, die der Vollzugseinrichtung nur während eines
-Teils der Arbeitszeit zur Verfügung stehen, wird das Arbeitsentgelt angemessen reduziert.
 Art. 13 *
 
-Bedingte Entlassung
-
-1
+Verfahren bei bedingter Entlassung *
 
 Die bedingte Entlassung wird auf Gesuch der verurteilten Person oder von
 Amtes wegen geprüft. Die Vollzugseinrichtung macht die verurteilte Person
-rechtzeitig darauf aufmerksam, dass sie ein Gesuch um bedingte Entlassung bei der zuständigen Behörde einreichen kann; sie reicht einen Führungsbericht ein und stellt einen Antrag. Den Verzicht auf ein solches Gesuch muss die verurteilte Person schriftlich bestätigen.
+rechtzeitig darauf aufmerksam, dass sie ein Gesuch um bedingte Entlassung
+bei der zuständigen Behörde einreichen kann; sie reicht einen Führungsbericht ein und stellt einen Antrag. Den Verzicht auf ein solches Gesuch muss
+die verurteilte Person schriftlich bestätigen.
 2
 Die Fachstelle Justizvollzug nimmt in der Regel vor der Anordnung von Bewährungshilfe mit dem Bewährungsdienst Rücksprache über die Modalitäten. *
 3
-Für die Gewährung der bedingten Entlassung und die Anordnung des Bewährungsdienstes bei bedingter Entlassung gelten im Übrigen die einschlägigen Richtlinien der Ostschweizerischen Strafvollzugskommission.
+…… *
+1
+
+5
+
+III F/7
+Art. 13a * Antrag auf Rückversetzung
+Anträge an das zuständige Gericht auf Rückversetzung in den Straf- oder
+Massnahmenvollzug werden von der Vollzugsbehörde gestellt, welche die
+verurteilte Person bedingt entlassen hat.
+1
 
 2.2. Gemeinnützige Arbeit *
 Art. 14 *
 
 Grundsätze der Durchführung
 
-1
-
-Die Fachstelle Justizvollzug bestimmt die Art und Form der zu leistenden
-gemeinnützigen Arbeit. Sie führt eine Liste von Institutionen, die zur Durchführung der gemeinnützigen Arbeit geeignet sind; sie kann Vorschläge der
-verurteilten Person berücksichtigen. Die mit der gemeinnützigen Arbeit verbundene Belastung muss mit jener anderer Strafen insgesamt vergleichbar
-sein.
-
-5
-
-III F/7
+Die Fachstelle Justizvollzug bestimmt nach Massgabe der Richtlinien der
+Ostschweizerischen Strafvollzugskommission die Art und Form der zu leistenden gemeinnützigen Arbeit. Sie kann Vorschläge der verurteilten Person
+berücksichtigen. *
+1a
+Bei teilbedingten Strafen ist die Gesamtdauer der Strafe (bedingter und
+unbedingter Teil) massgeblich. *
 2
-
-Die Fachstelle Justizvollzug bestimmt den Zeitraum, innert welchem die
-verurteilte Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in
-der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die
-gemeinnützige Arbeit ist innerhalb einer Frist von längstens zwei Jahren
-bzw. bei Übertretungen innert einem Jahr zu leisten. Die gemeinnützige
-Arbeit kann neben der normalen Arbeitszeit geleistet werden, z. B. am Wochenende, am Abend oder während der Ferien, wobei die gesetzlich bestimmte Höchstarbeitszeit auch überschritten werden darf.
+Die Fachstelle Justizvollzug bestimmt insbesondere den Vollzugsbeginn
+sowie den Zeitraum, innert welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in der Regel mindestens acht Stun den gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit kann neben
+der normalen Arbeitszeit geleistet werden, z. B. am Wochenende, am Abend
+oder während der Ferien, wobei die gesetzlich bestimmte Höchstarbeitszeit
+auch überschritten werden darf. *
 3
 Die verurteilte Person hat die persönlichen Aufwendungen zur Erbringung
-der gemeinnützigen Arbeit selbst zu tragen, namentlich die Kosten für
-Arbeitsweg und Verpflegung.
+der gemeinnützigen Arbeit selbst zu tragen, namentlich die Kosten für die
+Deckung einer Unfall- und Haftpflichtversicherung, den Arbeitsweg und die
+Verpflegung, andernfalls die gemeinnützige Arbeit nicht bewilligt wird. *
 4
-Die Fachstelle Justizvollzug weist die verurteilte Person auf das soziale
-Betreuungsangebot des Bewährungsdienstes hin.
+Die Fachstelle Justizvollzug ordnet eine soziale Begleitung durch die Bewährungshilfe nur an, wenn sich aus dem Vollzugsverlauf konkrete Hinweise
+für einen besonderen Unterstützungsbedarf ergeben. *
+1
+
 Art. 15 *
 
 Verfahren
 
-1
-
 Die Fachstelle Justizvollzug fordert die verurteilte Person auf, sich innert
 Frist mit einer geeigneten Institution über die Modalitäten der Ableistung der
 gemeinnützigen Arbeit zu einigen. Die Fachstelle stellt der verurteilten Person eine Liste mit geeigneten Institutionen zur Verfügung. *
+1a
+Die für den Einzug von Bussen und Geldstrafen zuständigen kantonalen
+Inkassostellen leiten ein Gesuch der verurteilten Person um Bewilligung von
+gemeinnütziger Arbeit an die Fachstelle Justizvollzug weiter, und geben den
+offenen Bussen- oder Geldstrafenbetrag sowie während des Vollzugs nachträglich geleistete Zahlungen an. *
 2
 Die Fachstelle Justizvollzug erlässt eine Verfügung über die Ableistung der
 gemeinnützigen Arbeit, nötigenfalls auch ohne vorgängige Einigung der Vertragspartner, wenn die Arbeit gebende Institution mit der Beschäftigung der
 verurteilten Person einverstanden ist. *
-3
-Die Fachstelle Justizvollzug kann den Einsatz unter Auflagen und Bedingungen sowie im Einzelfall ausnahmsweise zugunsten einer hilfsbedürftigen
-Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
-Art. 16 *
-
-Versicherung
-
 1
-
-Der Kanton versichert die Verurteilten gegen Unfall und Haftpflicht aus
-gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende
-Institution getragen oder versichert werden. *
-2
-Der Kanton versichert die Verurteilten gegen Unfall und Haftpflicht aus
-gemeinnütziger Arbeit, soweit diese Risiken nicht durch die verurteilte Person oder die Arbeit gebende Einrichtung getragen oder versichert werden. *
-Art. 17 *
-1
-
-Abbruch
-
-Die Fachstelle Justizvollzug bricht die gemeinnützige Arbeit ab, wenn die
-verurteilte Person:
-a.
-auf die Weiterführung der gemeinnützigen Arbeit verzichtet;
-b.
-den Einsatzplan mit der Institution trotz Mahnung nicht einhält;
-c.
-die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen, Anweisungen, Bedingungen und Auflagen leistet.
 
 6
 
 III F/7
-2
-
-Die Fachstelle Justizvollzug beantragt dem Richter diesfalls umgehend die
-Umwandlung in Geld- oder Freiheitsstrafe bzw. die Vollstreckung der Busse.
+Die Fachstelle Justizvollzug kann den Einsatz unter Auflagen und Bedingungen sowie im Einzelfall ausnahmsweise zugunsten einer hilfsbedürftigen
+Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
+3a
+Die Fachstelle Justizvollzug informiert die Inkassostellen über die Bewilligung oder Ablehnung, einen Abbruch oder den Abschluss der gemeinnützigen Arbeit. *
 3
-In Fällen leichten Verschuldens der verurteilten Person kann an die Stelle
-des Abbruchs zunächst die förmliche Verwarnung durch die Fachstelle treten.
 
+Art. 16 *
+
+……
+
+Art. 16a * Bedingte Entlassung
+Die bedingte Entlassung aus dem Vollzug einer Busse oder Geldstrafe in
+Form der gemeinnützigen Arbeit ist nicht zulässig.
+2
+Die bedingte Entlassung aus dem Vollzug einer Freiheitsstrafe in Form der
+gemeinnützigen Arbeit richtet sich im Übrigen nach den Richtlinien der Ostschweizerischen Strafvollzugskommission.
+1
+
+Art. 17 *
+
+Abbruch
+
+Die Fachstelle Justizvollzug bricht die gemeinnützige Arbeit namentlich ab,
+wenn die verurteilte Person: *
+a.
+auf die Weiterführung der gemeinnützigen Arbeit verzichtet;
+b.
+den Einsatzplan mit der Institution trotz Mahnung nicht einhält;
+c. *
+die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den
+Abmachungen, Anweisungen, Fristen, Bedingungen und Auflagen
+leistet.
+2
+…… *
+2a
+Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann
+der Vollzug der gemeinnützigen Arbeit unterbrochen oder abgebrochen werden. *
+3
+…… *
+3a
+Kommt während des laufenden Vollzugs der gemeinnützigen Arbeit eine
+Ersatzfreiheitsstrafe für eine Busse oder Geldstrafe zur Vollstreckung hinzu,
+hat dies in der Regel den Abbruch der gemeinnützigen Arbeit zur Folge, genauso wie beim Überschreiten der maximal zulässigen Höchstdauer der laufenden, bewilligten gemeinnützigen Arbeit durch das Hinzukommen weiterer
+Strafen. *
+1
+
+7
+
+III F/7
 2.3. Halbgefangenschaft *
 Art. 18 *
 
 Grundsatz und Voraussetzungen
 
-1
-
-Freiheitsstrafen bis zu einer Gesamtdauer von einem Jahr werden in Form
-der Halbgefangenschaft vollzogen, wenn:
+Freiheitsstrafen sowie Ersatzfreiheitsstrafen für Bussen und Geldstrafen
+bis zu einem Jahr oder eine Reststrafe von nicht mehr als sechs Monaten
+werden im Rahmen der Richtlinien der Ostschweizerischen Strafvollzugskommission auf Gesuch hin in Form der Halbgefangenschaft vollzogen,
+wenn insbesondere: *
 a.
 keine Flucht- oder Wiederholungsgefahr besteht;
-b.
-die verurteilte Person in der Schweiz ein Anwesenheitsrecht hat;
-c.
-die verurteilte Person während der Strafverbüssung ihrer bisherigen
-Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann; Haus und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
-d.
-die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält.
+b. *
+die verurteilte Person in der Schweiz ein Anwesenheitsrecht sowie
+ein Recht zur Erwerbstätigkeit oder Ausbildung hat und sie nicht
+mit einer strafrechtlichen Landesverweisung belegt wurde;
+c. *
+die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von mindestens 20 Stunden pro Woche nachgehen
+kann; Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
+d. *
+die verurteilte Person voraussichtlich Gewähr bietet, dass sie die
+Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält.
 2
-Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit im
-Gefängnis. Jede im Gefängnis verbrachte Nacht zählt als Tageshaft.
+Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in
+der Vollzugseinrichtung. Jede in der Vollzugseinrichtung verbrachte Nacht
+zählt als Tageshaft. Pro Woche hat die verurteilte Person wenigstens einen
+Tag in der Vollzugseinrichtung zu verbringen. *
 3
-Für die Zulassung ist die Dauer der vom Richter ausgesprochenen Gesamtstrafe massgebend. Untersuchungs- und Sicherheitshaft sowie die im
-vorzeitigen Strafvollzug oder wegen Anrechnung von Massnahmenvollzug
-erstandene Strafzeit werden nicht abgezogen; vorbehalten bleiben Reststrafen nach Artikel 79 Absatz 1 StGB von weniger als sechs Monaten. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer
-zusammengerechnet.
+Für die Zulassung ist bei teilbedingten Freiheitsstrafen in zeitlicher Hinsicht
+nur der unbedingte Teil massgeblich. *
+1
+
 Art. 19 *
 
 Verfahren
 
+Die verurteilte Person hat innert 30 Tagen nach Rechtskraft des Urteils bei
+der Fachstelle Justizvollzug ein Gesuch um Bewilligung der Halbgefangenschaft zu stellen; bei Vorliegen wichtiger Gründe tritt die Fachstelle auch auf
+später eingereichte Gesuche ein. Die verurteilte Person hat mit dem Gesuch
+insbesondere eine Bestätigung des Arbeitgebers, einen Ausweis für eine
+selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils
+mit Angabe von Arbeitsort oder Ausbildungsstätte und mit Arbeits- bzw. Unterrichtszeiten einzureichen. Die Fachstelle Justizvollzug kann weitere Nachweise über die Erfüllung der rechtlichen Zulassungsvoraussetzungen verlangen. *
+2
+Die Fachstelle Justizvollzug entscheidet über das Gesuch. Die Bewilligung
+kann mit Auflagen oder Bedingungen versehen werden. *
 1
 
-Die verurteilte Person hat grundsätzlich innert 20 Tagen nach Rechtskraft
-des Urteils bei der Fachstelle Justizvollzug ein Gesuch um Bewilligung der
-Halbgefangenschaft zu stellen; bei Vorliegen wichtiger Gründe tritt die Fachstelle auch auf später eingereichte Gesuche ein. Die verurteilte Person hat
-mit dem Gesuch eine Bestätigung des Arbeitgebers, einen Ausweis für eine
-selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils
-mit Angabe von Arbeitsort oder Ausbildungsstätte und mit Arbeits- bzw. Unterrichtszeiten einzureichen.
-
-7
+8
 
 III F/7
-2
-
-Die Fachstelle Justizvollzug entscheidet über das Gesuch. Die Bewilligung
-bzw. die Vollzugsvereinbarung kann mit Auflagen oder Bedingungen versehen werden. Die Fachstelle Justizvollzug kann diese Vollzugsform auch von
-Amtes wegen anordnen.
-3
 Die Fachstelle Justizvollzug legt den Termin des Strafantritts fest und bestimmt unter Berücksichtigung des Wohn- und Arbeits- oder Ausbildungsortes den Vollzugsort.
+3
+
 Art. 20 *
 
 Kostgeld, Transportkosten, Versicherung
 
-1
-
 Die verurteilte Person behält ihren Arbeitserwerb. Sie hat während der
-Dauer der Halbgefangenschaft ein Kostgeld zu entrichten, das sich nach
-dem Tarif der jeweiligen Vollzugseinrichtung richtet. Für jede nicht im
-Kantonsgefängnis Glarus eingenommene Hauptmahlzeit und für jedes Frühstück reduziert sich das Kostgeld um den vom Departement Sicherheit und
-Justiz festgelegten Betrag.
+Dauer der Halbgefangenschaft einen Kostenbeitrag an den Vollzug zu entrichten, das sich nach dem Kostgeld-Tarif des Ostschweizerischen Strafvollzugskonkordates richtet. Für jede nicht im Kantonsgefängnis Glarus eingenommene Hauptmahlzeit und für jedes Frühstück reduziert sich das Kostgeld um den vom Departement Sicherheit und Justiz festgelegten Betrag. *
 2
 Die von der Fachstelle Justizvollzug im Einzelfall festgelegten Barvorschüsse sind bei Strafantritt für eine Woche und in der Folge wöchentlich im
 Voraus zu entrichten.
 3
-Die Abteilung Verwaltungspolizei kann den Kostenbeitrag auf Gesuch hin
-stunden sowie ganz oder teilweise erlassen, wenn die verurteilte Person ihre
-unverschuldete Notlage selber nachweist, insbesondere wenn ansonsten
-die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
+Die Fachstelle Justizvollzug kann den Kostenbeitrag auf Gesuch der verurteilten Person für eine gewisse Zeit stunden sowie ganz oder teilweise erlassen, wenn sie ihre unverschuldete Notlage nachweist, insbesondere wenn
+ansonsten die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde. *
 4
 Die Transportkosten von der Vollzugseinrichtung zum Arbeitsplatz und zurück gehen zulasten der verurteilten Person.
 5
 Die Versicherung gegen Betriebs- und Nichtbetriebsunfall während der
 Halbgefangenschaft ist Sache der verurteilten Person bzw. ihres Arbeitgebers.
+1
+
 Art. 21 *
 
 Urlaube, Besuche
 
-1
-
 Besuche sind während der Halbgefangenschaft grundsätzlich nicht gestattet.
+1a
+Der verurteilten Person steht pro Arbeitstag ein Zeitfenster von höchstens
+14 Stunden zur Verfügung für Arbeit, Beschäftigung oder Ausbildung, Verpflegung, Einkäufe oder Behördengänge sowie die Teilnahme an Therapien
+ausserhalb der Vollzugseinrichtung. Die Zeitfenster sind mit der Vollzugseinrichtung vorgängig zu besprechen und in einem Wochenplan festzuhalten. *
 2
-Die Bewilligung von Urlauben während der Halbgefangenschaft richtet sich
-nach den Richtlinien der Ostschweizer Strafvollzugskommission. *
-a. * ……
-b. * ……
-c. * ……
-Art. 22 *
+Die Bewilligung von zusätzlichen Urlauben und Ausgängen während der
+Halbgefangenschaft richtet sich im Übrigen nach den Richtlinien der Ostschweizer Strafvollzugskommission. *
 1
 
-Briefverkehr, Arztbesuch, Betreuung
+Art. 22 *
 
-Die Korrespondenz der verurteilten Person unterliegt keinen Beschränkungen.
+Arztbesuch, Betreuung *
 
-8
+…… *
+2
+Ärztliche und zahnärztliche Behandlungen haben während der auswärts
+verbrachten Zeit zu erfolgen. Der Gefängnisarzt wird nur in Notfällen beige zogen.
+1
+
+9
 
 III F/7
-2
-
-Ärztliche und zahnärztliche Behandlungen haben während der auswärts
-verbrachten Zeit zu erfolgen. Der Gefängnisarzt wird nur in Notfällen beigezogen.
-3
 Für die notwendige Betreuung der verurteilten Person (insbesondere bei
-längerer Halbgefangenschaft) sorgt eine Fachperson des kantonalen Bewährungsdienstes.
+längerer Halbgefangenschaft) sorgen die Gefangenenbetreuer und auf Gesuch der verurteilten Person hin bei Bedarf eine Fachperson der kantonalen
+sozialen Dienste oder der Bewährungshilfe. *
+3
+
 Art. 23 *
 
 Abbruch
 
-1
-
-Die Fachstelle Justizvollzug kann die Halbgefangenschaft abbrechen und
-den Normalvollzug anordnen, wenn die Voraussetzungen nach Artikel 18
-dieser Verordnung nicht mehr erfüllt sind, bei mangelndem Wohlverhalten in
-der Vollzugseinrichtung, bei einem Verlust der Arbeits- oder Ausbildungsstelle oder bei einem Missbrauch der Halbgefangenschaft.
+Die Fachstelle Justizvollzug kann die Halbgefangenschaft nach vorausgegangener Ermahnung abbrechen und den Normalvollzug anordnen, wenn
+die Bewilligungsvoraussetzungen nach Artikel 18 nicht mehr erfüllt sind, bei
+mangelndem Wohlverhalten in der Vollzugseinrichtung, bei einem Verlust
+der Arbeits- oder Ausbildungsstelle oder bei einem Missbrauch der Halbgefangenschaft. *
 2
 Als Missbrauch der Halbgefangenschaft gelten insbesondere:
-a.
-Verwendung der Zeit ausserhalb des Gefängnisses zu anderen als den
-erlaubten Zwecken;
+a. *
+Verwendung der Zeit ausserhalb des Gefängnisses zu anderen als
+den erlaubten oder im Wochenplan vereinbarten Zwecken;
 b.
 keine oder verspätete Rückkehr;
 c.
 Einrücken in alkoholisiertem Zustand oder unter Drogeneinfluss;
 d.
-Besitz, Einschmuggeln oder Konsumation von Gegenständen, Alkohol
-oder Drogen in die Vollzugseinrichtung oder deren Weitergabe an Insassen;
-e.
-Missachten von Weisungen, insbesondere der verfügten Antrittszeiten;
+Besitz, Einschmuggeln oder Konsumation von Gegenständen, Alkohol oder Drogen in die Vollzugseinrichtung oder deren Weitergabe an Insassen;
+e. *
+Missachten von Weisungen, Bedingungen und Auflagen, insbesondere bezüglich der verfügten Antrittszeiten oder der Absolvierung einer Therapie oder Kontrolle;
 f.
 Verweigerung der Leistung des Barvorschusses oder des Kostgeldes.
 3
-Von einem Widerruf der Bewilligung kann Umgang genommen werden bei
-einem leichten Verschulden, und wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb
-von zwei Wochen eine andere geeignete Einsatzmöglichkeit findet, sofern
-die Betreuung und Überwachung während der Beschäftigungslosigkeit
-gewährleistet sind.
+Von einem Abbruch kann Umgang genommen werden bei einem leichten
+Verschulden, und wenn die verurteilte Person nach unverschuldetem Verlust
+der Beschäftigung während des Strafvollzugs innerhalb von zwei Wochen
+eine andere geeignete Einsatzmöglichkeit findet, sofern die Betreuung und
+Überwachung während der Beschäftigungslosigkeit gewährleistet sind. Vorbehalten bleibt stattdessen eine Ermahnung oder die Anordnung einer Disziplinarmassnahme. *
 4
 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann
-der Vollzug der Halbgefangenschaft unterbrochen und bei einer Verurteilung
-abgebrochen werden.
+der Vollzug der Halbgefangenschaft unterbrochen oder abgebrochen werden, genauso wie bei Überschreitung der maximal zulässigen Höchstdauer
+der laufenden, bewilligten Halbgefangenschaft durch das Hinzukommen
+weiterer Strafen. *
+1
 
-9
+10
 
 III F/7
-2.4. Arbeits- und Wohnexternat, Beschäftigung bei externem
-Arbeitgeber *
+2.4. Arbeitsexternat und Wohn- und Arbeitsexternat, Beschäftigung bei
+externem Arbeitgeber *
 Art. 24 *
 
 Grundsätze der Durchführung
 
-1
-
 Das Arbeitsexternat und das Wohn- und Arbeitsexternat (nachfolgend
-Wohnexternat) sind Vorstufen zur Entlassung; sie dienen der schrittweisen
-Eingliederung der eingewiesenen Person und sind damit Teil des Vollzugsplans. Die eingewiesene Person arbeitet ausserhalb der Vollzugseinrichtung
-und verbringt ihre Ruhe- und Freizeit in der Vollzugseinrichtung. Bewährt sie
-sich im Arbeitsexternat, kann sie bei langen Strafen auch ausserhalb der
-Vollzugseinrichtung wohnen.
+Wohnexternat) sind Vorstufen zur Entlassung aus einer Freiheitsstrafe oder
+Verwahrung; sie dienen der schrittweisen Eingliederung der eingewiesenen
+Person durch Zulassung zu auswärtiger Arbeit oder Ausbildung sowie durch
+auswärtiges Wohnen. Die eingewiesene Person arbeitet ausserhalb der Vollzugseinrichtung und verbringt ihre Ruhe- und Freizeit in der Vollzugseinrichtung. Bewährt sie sich im Arbeitsexternat, kann sie bei langen Strafen im
+Rahmen des Wohnexternates auch ausserhalb der Vollzugseinrichtung wohnen. Diese Vollzugsarten können elektronisch überwacht werden. *
 2
 Die eingewiesene Person kann während des Normalvollzugs einzeln oder
-in Gruppen bei einem privaten oder öffentlichen Arbeitgeber ausserhalb der
-Anstalt beschäftigt werden. Sie muss dem Einsatz zustimmen. Sie bleibt
-während der Arbeitseinsätze dem Vollzugsregime und der Disziplinargewalt
-der Vollzugseinrichtung unterstellt.
+in Gruppen bei einem Arbeitgeber ausserhalb der Anstalt beschäftigt werden, wenn die nötige Betreuung und Kontrolle gewährleistet sind. Sie muss
+dem Einsatz zustimmen. Sie bleibt während der Arbeitseinsätze dem
+Vollzugsregime und der Disziplinargewalt der Vollzugseinrichtung unterstellt. *
+2a
+Anstelle des Arbeits- oder Wohnexternates kann die Fachstelle Justizvollzug der verurteilten Person für die Dauer von drei bis zwölf Monaten unter
+bestimmten Voraussetzungen auf Gesuch hin die elektronische Überwachung bewilligen. *
 3
 Für den Massnahmenvollzug gelten die nachstehenden Bestimmungen
 sinngemäss.
+1
+
 Art. 25 *
 
 Bewilligungszuständigkeiten
-
-1
 
 Die Fachstelle Justizvollzug entscheidet über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmt den
 Vollzugsort. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
@@ -538,26 +571,26 @@ Vollzugsort. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen
 Person bei einem privaten oder öffentlichen Arbeitgeber. Die Fachstelle Justizvollzug kann sich diese Kompetenz vorbehalten.
 3
-Die Bewilligung des Arbeitsexternats, des Wohnexternats und der Beschäftigung bei einem privaten oder öffentlichen Arbeitgeber kann mit Bedingungen und Auflagen verbunden werden, insbesondere auch mit der
-Pflicht zur Erfüllung finanzieller Verpflichtungen.
-Art. 26 *
+Die Bewilligung des Arbeitsexternats, des Wohnexternats, der elektronischen Überwachung und der Beschäftigung bei einem Arbeitgeber kann mit
+Bedingungen und Auflagen verbunden werden, insbesondere auch mit der
+Pflicht zur Erfüllung finanzieller Verpflichtungen. *
 1
+
+11
+
+III F/7
+Art. 26 *
 
 Zulassung, Rahmenbedingungen
 
 Für die Bewilligungsvoraussetzungen, die Festlegung der Rahmenbedingungen und den Vollzug des Arbeits- und des Wohnexternats sowie der Beschäftigung bei einem privaten oder öffentlichen Arbeitgeber gelten die entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission.
 2
-Persönliche, berufliche und rechtliche Angelegenheiten sind während der
-Arbeitszeit, des Urlaubs oder der Ausgänge zu regeln.
+…… *
+1
 
-10
-
-III F/7
 Art. 27 *
 
 Disziplinarwesen beim Arbeits- oder Wohnexternat
-
-1
 
 Die Vollzugseinrichtung meldet der Fachstelle Justizvollzug unverzüglich
 Unregelmässigkeiten, insbesondere wenn die eingewiesene Person der
@@ -565,32 +598,144 @@ Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die
 Hausordnung oder besondere Anordnungen und Weisungen schwerwiegend
 oder wiederholt verstösst. Die Fachstelle Justizvollzug entscheidet über die
 Rückversetzung in den Normalvollzug.
-
-2.5. Tageweiser Vollzug *
-Art. 28 *
-
-Grundsätze der Durchführung
-
 1
 
-Die Fachstelle Justizvollzug kann für zu erstehende Freiheitsstrafen von
-nicht mehr als vier Wochen den tageweisen Vollzug anordnen, wenn damit
-der Vermeidung einer Desintegration aus der Arbeitswelt besser als mit der
-Halbgefangenschaft Rechnung getragen werden kann und weder Fluchtnoch Wiederholungsgefahr besteht. Die Strafe wird in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- und Ferientage der verurteilten Person fallen.
+2.5. …… *
+Art. 28–29 *
+
+……
+
+2.6. Elektronische Überwachung *
+Art. 29a * Grundsätze und Voraussetzungen
+Freiheitsstrafen, Ersatzfreiheitsstrafen für Bussen und Geldstrafen oder
+Reststrafen von nicht weniger als 20 Tagen und nicht mehr als zwölf Monaten können im Rahmen der Richtlinien der Ostschweizerischen Strafvollzugskommission auf Gesuch der verurteilten Person hin in Form der elektronischen Überwachung vollzogen werden, wenn neben den Voraussetzungen
+des Bundesrechts insbesondere:
+a.
+die verurteilte Person in der Schweiz ein Aufenthaltsrecht sowie
+ein Recht zur Erwerbstätigkeit oder Ausbildung hat;
+b.
+die verurteilte Person nicht mit einer strafrechtlichen Landesverweisung belegt wurde;
+c.
+die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von mindestens 20 Stunden pro Woche nachgehen
+kann; Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
+d.
+die verurteilte Person Gewähr bietet, dass sie die Vollzugsbedingungen der elektronischen Überwachung einhalten wird;
+e.
+eine geeignete dauerhafte Unterkunft vorhanden ist, welche die
+elektronische Datenübertragung des Überwachungsgerätes durch
+Festnetzanschluss oder Mobilfunkempfang zulässt;
+1
+
+12
+
+III F/7
+die in derselben Wohnung lebenden erwachsenen Personen der
+Überwachung und dem jederzeitigen, unangemeldeten Zutrittsrecht der Vollzugsbehörden zugestimmt haben; bei einem Wohnheim muss die Zustimmung der Institutionsleitung vorliegen;
+g.
+die verurteilte Person dem Vollzugs- und Wochenplan sowie dem
+jederzeitigen, unangemeldeten Zutrittsrecht der Vollzugsbehörden
+zustimmt;
+h.
+die verurteilte Person für die Dauer des Vollzugs eine Privathaftpflichtversicherung nachweisen kann;
+i.
+keine überwiegenden schutzwürdigen Interessen von Drittpersonen gegen den Vollzug durch elektronische Überwachung sprechen.
 2
-Die Anordnung sowie die Festlegung der im Vollzug zu verbringenden Tage
-kann auch ohne Zustimmung der verurteilten Person erfolgen.
+Die Fachstelle Justizvollzug bezeichnet gestützt auf die Richtlinien der Ostschweizerischen Strafvollzugskommission die mit dem Gesuch einzureichenden Unterlagen und Nachweise.
 3
-Die verurteilte Person untersteht während der Zeit der Inhaftierung den
-Vollzugsbedingungen des Normalvollzugs, doch kann sie grundsätzlich keinen Besuch empfangen und keine Urlaube beanspruchen.
-Art. 29 *
+Für die Zulassung ist bei teilbedingten Freiheitsstrafen in zeitlicher Hinsicht
+die Gesamtdauer der Strafe (bedingter und unbedingter Teil) massgeblich.
+f.
 
-Widerruf
+Art. 29b * Verfahren und Vollzugsplan
+Für das Bewilligungsverfahren gilt Artikel 19 sinngemäss.
+Die zuständigen Vollzugsbehörden legen im Rahmen des Vollzugsplans
+fest:
+a.
+die psychosoziale Betreuung der verurteilten Person während der
+elektronischen Überwachung;
+b.
+das Wochenprogramm (Arbeits- oder Ausbildungszeiten, überwachungsfreie Zeit usw.).
+3
+Der verurteilten Person steht pro Arbeitstag ein Zeitfenster von höchstens
+14 Stunden zur Verfügung für Arbeit, Beschäftigung oder Ausbildung, Freizeit, Einkäufe, Arztbesuche oder Behördengänge sowie die Teilnahme an
+Therapien.
+4
+An arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen,
+Sonntagen und Feiertagen, kann die Fachstelle Justizvollzug der verurteilten
+Person nach Massgabe der Richtlinien der Ostschweizerischen Strafvollzugskommission weitere freie Zeit gewähren.
+1
+2
 
+Art. 29c * Kostenbeteiligung, Transportkosten
+Die verurteilte Person behält ihren Arbeitserwerb. Sie hat während der
+Dauer der elektronischen Überwachung einen Kostenbeitrag an den Vollzug
+zu entrichten, der sich nach dem Kostgeld-Tarif des Ostschweizerischen
+Strafvollzugskonkordates richtet.
+2
+Die von der Fachstelle Justizvollzug festgelegten Vorschüsse sind periodisch gemäss den im Vollzugsplan festgelegten Bedingungen zu entrichten.
 1
 
-Die Fachstelle Justizvollzug kann den tageweisen Vollzug bei Missbrauch
-widerrufen. An seine Stelle tritt der Normalvollzug.
+13
+
+III F/7
+Die Fachstelle Justizvollzug kann den Kostenbeitrag auf Gesuch der verurteilten Person für eine gewisse Zeit stunden sowie ganz oder teilweise erlassen, wenn sie ihre unverschuldete Notlage nachweist, insbesondere wenn
+ansonsten die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
+3
+
+Art. 29d * Abbruch
+Die Fachstelle Justizvollzug kann die elektronische Überwachung, in der
+Regel nach vorgängiger Ermahnung, abbrechen und den Normalvollzug
+oder den Vollzug in Halbgefangenschaft anordnen, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, bei mangelndem Wohlverhalten
+während des Vollzugs, bei einem Verlust der Arbeits- oder Ausbildungsstelle
+oder bei einem Missbrauch dieser besonderen Vollzugsform.
+2
+Als Missbrauch der elektronischen Überwachung gelten insbesondere:
+a.
+Verwendung der freien Zeit ausserhalb der Unterkunft zu anderen
+als den erlaubten oder im Vollzugs- oder Wochenplan vereinbarten
+Zwecken;
+b.
+keine oder verspätete Rückkehr von der Arbeit oder der freien
+Zeit;
+c.
+Besitz und Konsum von Drogen;
+d.
+Rückkehr in alkoholisiertem Zustand;
+e.
+Missachten des Vollzugs- oder Wochenplans, von Weisungen, Bedingungen und Auflagen, namentlich zur Absolvierung einer
+Therapie oder betreffend Alkoholabstinenz;
+f.
+Manipulation der technischen Überwachungsgeräte oder Versuche dazu;
+g.
+Verweigerung oder wiederholte Säumigkeit bei der Bezahlung des
+festgelegten Kostenbeitrages.
+3
+Von einem Abbruch kann Umgang genommen werden bei einem leichten
+Verschulden, oder wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von zwei Wochen eine andere geeignete Tätigkeit findet, sofern die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind. Vorbehalten bleibt stattdessen die Ermahnung oder Einschränkung der freien Zeit.
+4
+Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann
+der Vollzug der elektronischen Überwachung unterbrochen oder abgebrochen werden, genauso wie beim Überschreiten der maximal zulässigen
+Höchstdauer der laufenden elektronischen Überwachung durch das Hinzukommen weiterer Strafen.
+5
+Eine Weiterverbüssung der Strafe erfolgt nach einem Abbruch der elektronischen Überwachung im offenen oder geschlossenen Normalvollzug oder
+in Halbgefangenschaft. Verzichtet die verurteilte Person freiwillig auf die
+elektronische Überwachung, ist die Halbgefangenschaft in der Regel ausgeschlossen.
+1
+
+14
+
+III F/7
+3. Befreiung von der ärztlichen Schweigepflicht *
+Art. 29e * Amtliche Aufklärungspflicht
+Die Fachstelle Justizvollzug klärt eine verurteilte Person darüber auf, dass
+ein beauftragter Therapeut oder eine beauftragte Therapeutin oder die mit
+der Durchführung einer stationären oder ambulanten Massnahme beauftragte Einrichtung den zuständigen Vollzugsbehörden gegenüber berichterstattungs- und informationspflichtig ist, sowie namentlich in Bezug auf die Erreichung der Behandlungsziele und den Behandlungsverlauf von der ärztlichen
+Schweigepflicht entbunden ist.
+2
+Sie informiert die Therapeutin oder den Therapeuten über die Befreiung
+von der ärztlichen Schweigepflicht im Behandlungsauftrag.
+1
+
 Art. 30 *
 1
 
@@ -598,7 +743,7 @@ Inkrafttreten
 
 Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
-11
+15
 
 III F/7
 
@@ -983,7 +1128,7 @@ eingefügt
 
 SBE X/4 175
 
-12
+16
 
 III F/7
 Beschluss
@@ -1296,7 +1441,783 @@ eingefügt
 
 SBE 2016 30
 
-13
+23.10.2018
+
+01.11.2018
+
+Erlasstitel
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 3 Abs. 1, a.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 3 Abs. 1, b.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 3 Abs. 1, e.
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 4 Abs. 2a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 4 Abs. 2b
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 4a Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 7 Abs. 1, c.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 7 Abs. 1, d.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+17
+
+III F/7
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+23.10.2018
+
+01.11.2018
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 9 Abs. 1a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 9 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 9 Abs. 2b
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 11 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 12 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 12 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 13
+
+Sachüberschrift geänd.
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 13 Abs. 3
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 13a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 14 Abs. 1a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 14 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 14 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 14 Abs. 4
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 15 Abs. 1a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 15 Abs. 3a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 16
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 16a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 17 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 17 Abs. 1, c.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 17 Abs. 2
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 17 Abs. 2a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 17 Abs. 3
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 17 Abs. 3a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 18 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 18 Abs. 1, b.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 18 Abs. 1, c.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 18 Abs. 1, d.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 18 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 18 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 19 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 20 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 20 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 21 Abs. 1a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 21 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 22
+
+Sachüberschrift geänd.
+
+SBE 2018 35
+
+18
+
+III F/7
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+23.10.2018
+
+01.11.2018
+
+Art. 22 Abs. 1
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 22 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 23 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 23 Abs. 2, a.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 23 Abs. 2, e.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 23 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 23 Abs. 4
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Titel 2.4.
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 24 Abs. 1
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 24 Abs. 2
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 24 Abs. 2a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 25 Abs. 3
+
+geändert
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 26 Abs. 2
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Titel 2.5.
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 28
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 29
+
+aufgehoben
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Titel 2.6.
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 29a
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 29b
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 29c
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 29d
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Titel 3.
+
+eingefügt
+
+SBE 2018 35
+
+23.10.2018
+
+01.11.2018
+
+Art. 29e
+
+eingefügt
+
+SBE 2018 35
+
+19
 
 III F/7
 
@@ -1320,6 +2241,16 @@ Erlasstitel
 geändert
 
 SBE 2014 27
+
+Erlasstitel
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
 
 Ingress
 
@@ -1391,6 +2322,26 @@ totalrevidiert
 
 SBE X/4 175
 
+Art. 3 Abs. 1, a.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 3 Abs. 1, b.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 3 Abs. 1, d.
 
 30.11.2010
@@ -1400,6 +2351,16 @@ Art. 3 Abs. 1, d.
 aufgehoben
 
 SBE XI/8 519
+
+Art. 3 Abs. 1, e.
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
 
 Art. 3 Abs. 2
 
@@ -1431,6 +2392,26 @@ geändert
 
 SBE XI/8 519
 
+Art. 4 Abs. 2a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 4 Abs. 2b
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
 Art. 4 Abs. 3
 
 22.04.2014
@@ -1450,6 +2431,16 @@ Art. 4a
 eingefügt
 
 SBE X/4 175
+
+Art. 4a Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
 
 Art. 4b
 
@@ -1521,6 +2512,26 @@ Sachüberschrift geänd.
 
 SBE XI/8 519
 
+Art. 7 Abs. 1, c.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 7 Abs. 1, d.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 7 Abs. 2
 
 30.11.2010
@@ -1561,6 +2572,26 @@ totalrevidiert
 
 SBE X/4 175
 
+Art. 8 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 8 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 9
 
 06.02.2007
@@ -1570,6 +2601,39 @@ Art. 9
 eingefügt
 
 SBE X/4 175
+
+20
+
+III F/7
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 9 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 9 Abs. 1a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
 
 Art. 9 Abs. 2
 
@@ -1581,6 +2645,16 @@ geändert
 
 SBE XI/8 519
 
+Art. 9 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 9 Abs. 2a
 
 22.04.2014
@@ -1590,6 +2664,16 @@ Art. 9 Abs. 2a
 eingefügt
 
 SBE 2014 27
+
+Art. 9 Abs. 2b
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
 
 Art. 9 Abs. 3
 
@@ -1621,6 +2705,16 @@ eingefügt
 
 SBE X/4 175
 
+Art. 10 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 11
 
 06.02.2007
@@ -1640,6 +2734,26 @@ Art. 11 Abs. 2
 geändert
 
 SBE XI/8 519
+
+Art. 11 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 11 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
 
 Art. 12
 
@@ -1661,6 +2775,36 @@ geändert
 
 SBE 2014 27
 
+Art. 12 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 12 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 12 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 13
 
 06.02.2007
@@ -1670,6 +2814,16 @@ Art. 13
 eingefügt
 
 SBE X/4 175
+
+Art. 13
+
+23.10.2018
+
+01.11.2018
+
+Sachüberschrift geänd.
+
+SBE 2018 35
 
 Art. 13 Abs. 2
 
@@ -1681,18 +2835,25 @@ geändert
 
 SBE XI/8 519
 
-14
+Art. 13 Abs. 3
 
-III F/7
-Element
+23.10.2018
 
-Beschluss
+01.11.2018
 
-Inkrafttreten
+aufgehoben
 
-Änderung
+SBE 2018 35
 
-SBE Fundstelle
+Art. 13a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
 
 Titel 2.2.
 
@@ -1714,6 +2875,56 @@ eingefügt
 
 SBE X/4 175
 
+Art. 14 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 14 Abs. 1a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 14 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 14 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 14 Abs. 4
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 15
 
 06.02.2007
@@ -1733,6 +2944,16 @@ Art. 15 Abs. 1
 geändert
 
 SBE XI/8 519
+
+Art. 15 Abs. 1a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
 
 Art. 15 Abs. 2
 
@@ -1754,6 +2975,16 @@ geändert
 
 SBE 2014 27
 
+Art. 15 Abs. 3a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
 Art. 16
 
 06.02.2007
@@ -1763,6 +2994,16 @@ Art. 16
 eingefügt
 
 SBE X/4 175
+
+Art. 16
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
 
 Art. 16 Abs. 1
 
@@ -1784,6 +3025,29 @@ eingefügt
 
 SBE 2014 27
 
+21
+
+III F/7
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 16a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
 Art. 17
 
 06.02.2007
@@ -1793,6 +3057,66 @@ Art. 17
 eingefügt
 
 SBE X/4 175
+
+Art. 17 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 17 Abs. 1, c.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 17 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
+
+Art. 17 Abs. 2a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 17 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
+
+Art. 17 Abs. 3a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
 
 Titel 2.3.
 
@@ -1814,6 +3138,66 @@ eingefügt
 
 SBE X/4 175
 
+Art. 18 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 18 Abs. 1, b.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 18 Abs. 1, c.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 18 Abs. 1, d.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 18 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 18 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 19
 
 06.02.2007
@@ -1823,6 +3207,26 @@ Art. 19
 eingefügt
 
 SBE X/4 175
+
+Art. 19 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 19 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
 
 Art. 20
 
@@ -1834,6 +3238,26 @@ eingefügt
 
 SBE X/4 175
 
+Art. 20 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 20 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 21
 
 06.02.2007
@@ -1844,6 +3268,16 @@ eingefügt
 
 SBE X/4 175
 
+Art. 21 Abs. 1a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
 Art. 21 Abs. 2
 
 22.04.2014
@@ -1853,6 +3287,16 @@ Art. 21 Abs. 2
 geändert
 
 SBE 2014 27
+
+Art. 21 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
 
 Art. 21 Abs. 2, a.
 
@@ -1894,6 +3338,36 @@ eingefügt
 
 SBE X/4 175
 
+Art. 22
+
+23.10.2018
+
+01.11.2018
+
+Sachüberschrift geänd.
+
+SBE 2018 35
+
+Art. 22 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
+
+Art. 22 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 23
 
 06.02.2007
@@ -1903,6 +3377,56 @@ Art. 23
 eingefügt
 
 SBE X/4 175
+
+Art. 23 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 23 Abs. 2, a.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 23 Abs. 2, e.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 23 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 23 Abs. 4
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
 
 Titel 2.4.
 
@@ -1914,6 +3438,29 @@ eingefügt
 
 SBE X/4 175
 
+Titel 2.4.
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+22
+
+III F/7
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 24
 
 06.02.2007
@@ -1923,6 +3470,36 @@ Art. 24
 eingefügt
 
 SBE X/4 175
+
+Art. 24 Abs. 1
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 24 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
+Art. 24 Abs. 2a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
 
 Art. 25
 
@@ -1934,6 +3511,16 @@ eingefügt
 
 SBE X/4 175
 
+Art. 25 Abs. 3
+
+23.10.2018
+
+01.11.2018
+
+geändert
+
+SBE 2018 35
+
 Art. 26
 
 06.02.2007
@@ -1943,6 +3530,16 @@ Art. 26
 eingefügt
 
 SBE X/4 175
+
+Art. 26 Abs. 2
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
 
 Art. 27
 
@@ -1964,6 +3561,16 @@ eingefügt
 
 SBE X/4 175
 
+Titel 2.5.
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
+
 Art. 28
 
 06.02.2007
@@ -1973,6 +3580,16 @@ Art. 28
 eingefügt
 
 SBE X/4 175
+
+Art. 28
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
 
 Art. 29
 
@@ -1984,6 +3601,86 @@ eingefügt
 
 SBE X/4 175
 
+Art. 29
+
+23.10.2018
+
+01.11.2018
+
+aufgehoben
+
+SBE 2018 35
+
+Titel 2.6.
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 29a
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 29b
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 29c
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 29d
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Titel 3.
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
+Art. 29e
+
+23.10.2018
+
+01.11.2018
+
+eingefügt
+
+SBE 2018 35
+
 Art. 30
 
 06.02.2007
@@ -1994,4 +3691,4 @@ eingefügt
 
 SBE X/4 175
 
-15
+23
