@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.01.6"
 title: "RÈGLEMENT sur les cours préparatoires organisés par les hautes écoles vaudoises de type HES"
 lang: "fr"
-version: "2015-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2845637d-baaa-48a6-84f7-759e643c8e04/html"
+version: "2018-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.01.6?id=b2cba260-a935-4ff1-b09f-3e23e0f8ed5b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24317"
 format: "portal-html"
 ---
@@ -77,7 +77,7 @@ arrête
 
 ###### Art. 6 Titres étrangers[^2]
 
-<sup>1</sup> L'accès à la procédure d'admission aux MC est ouvert aux titulaires d'un titre étranger d'études secondaires reconnu, selon la liste établie par le Centre suisse d'information sur les questions de reconnaissance (Swiss ENIC), comme équivalent aux titres suisses requis.
+<sup>1</sup> L'accès à la procédure d'admission aux MC est ouvert aux titulaires d'un titre étranger d'études secondaires reconnu par la HES-SO comme équivalent aux titres suisses requis.
 
 ###### Art. 7 Candidats dépourvus des titres requis
 
@@ -103,20 +103,20 @@ arrête
 - d. le candidat de nationalité suisse ou étrangère domicilié en permanence pendant deux ans au moins dans le Canton de Vaud (au moment où il commence les cours) et qui y a exercé, sans être simultanément en formation, une activité lucrative qui lui a permis d'être financièrement indépendant. La gestion d'un ménage familial ainsi que l'accomplissement du service militaire et du service civil sont également considérés comme activités lucratives ;
 - e. le candidat majeur, réfugié ou apatride, attribué au Canton de Vaud, si ses parents résident à l'étranger ou sont décédés.
 
-###### Art. 11 Domicile dans un canton membre de la HES-SO ou organisant des MC reconnus par la HES-SO[^3]
+###### Art. 11 Domicile de l'un des parents du candidat dans un canton membre de la HES-SO ou organisant des MC reconnus par la HES-SO[^3]
 
-<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que l'un de ses parents au moins est domicilié dans un canton membre de la HES-SO ou qui organise des MC reconnus par la HES-SO, l'accès à la procédure d'admission aux MC lui est ouvert à condition que le canton de domicile de son parent ou de ses parents s'engage à s'acquitter de la taxe spécifique d'études prévue à l'article 59, alinéa 1.
+<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que l'un de ses parents au moins est domicilié dans un canton membre de la HES-SO ou qui organise des MC reconnus par la HES-SO, l'admission aux MC est subordonnée à l'octroi, par le canton de domicile de son ou de ses parents, de l'autorisation de suivre les MC dans le Canton de Vaud.
 
-###### Art. 12 Domicile dans un canton n'organisant pas de MC reconnus par la HES-SO[^4]
+###### Art. 12 Domicile de l'un des parents du candidat dans un canton n'organisant pas de MC reconnus par la HES-SO[^4]
 
-<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que l'un de ses parents au moins est domicilié dans un canton n'organisant pas de MC reconnus par la HES-SO, l'accès à la procédure d'admission aux MC lui est ouvert à condition :
+<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que l'un de ses parents au moins est domicilié dans un canton n'organisant pas de MC reconnus par la HES-SO ,l'admission aux MC est subordonnée :
 
-- a. que le canton de domicile de son parent ou de ses parents s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 59, alinéa 2, ou,
-- b. que le candidat lui-même s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 59, alinéa 2.
+- a. à l'engagement par le canton de domicile de son parent ou de ses parents de s'acquitter d'un montant égal à la contribution cantonale convenue entre les cantons membres de la HES-SO pour cette formation, ou,
+- b. à l'engagement par le candidat lui-même de s'acquitter d'un montant égal à la contribution cantonale convenue entre les cantons membres de la HES-SO pour cette formation.
 
-###### Art. 13 Domicile à l'étranger ou depuis moins de deux ans dans le Canton de Vaud ou candidat non indépendant financièrement[^5]
+###### Art. 13 Candidat de nationalité étrangère : autre domicile[^5]
 
-<sup>1</sup> Lorsque le candidat de nationalité étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que ses parents sont domiciliés à l'étranger ou sont décédés, l'accès à la procédure d'admission aux MC lui est ouvert à condition qu'il s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 59, alinéa 1.
+<sup>1</sup> Lorsque le candidat de nationalité étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que ses parents sont domiciliés à l'étranger ou sont décédés, l'admission aux MC est subordonnée à l'engagement par le candidat de s'acquitter d'un montant égal à la contribution cantonale convenue entre les cantons membres de la HES-SO pour cette formation.
 
 ## Section II Procédure d'admission
 
@@ -130,7 +130,7 @@ arrête
 
 - a. proposer aux directions des hautes écoles du domaine de la santé les modalités de mise en œuvre des procédures de pré-admission et d'admission aux modules complémentaires ;
 - b. préaviser les dossiers de candidature particuliers ;
-- c. proposer aux directions des hautes écoles du domaine de la santé qui dispensent les modules complémentaires une répartition des candidats, selon une directive du département ;
+- c. proposer aux directions des hautes écoles du domaine de la santé qui dispensent les modules complémentaires une répartition des candidats ;
 - d. établir un bilan annuel des admissions, proposer aux directions des hautes écoles du domaine de la santé des mesures d'adaptation et exercer une fonction de veille en matière d'admission.
 
 ###### Art. 15 Dossier de candidature
@@ -179,7 +179,7 @@ arrête
 
 ###### Art. 21 Titres étrangers[^7]
 
-<sup>1</sup> L'accès à la procédure d'admission en PP est ouvert aux titulaires d'un titre étranger d'études secondaires reconnu, selon la liste établie par le Centre suisse d'information sur les questions de reconnaissance (Swiss ENIC), comme équivalent aux titres suisses requis.
+<sup>1</sup> L'accès à la procédure d'admission en PP est ouvert aux titulaires d'un titre étranger d'études secondaires reconnu par la HES-SO comme équivalent aux titres suisses requis.
 
 ###### Art. 22 Candidats dépourvus des titres requis
 
@@ -195,16 +195,24 @@ arrête
 
 <sup>2</sup> Est considéré comme domicilié dans le Canton de Vaud le candidat qui remplit les conditions de l'une des lettres de l'article 10, alinéa 2.
 
-###### Art. 25 Domicile dans un autre canton[^8]
+###### Art. 25 Domicile de l'un des parents du candidat dans un autre canton[^8]
 
-<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que l'un de ses parents au moins est domicilié dans un autre canton, l'accès à la procédure d'admission en PP lui est ouvert à condition :
+<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que l'un de ses parents au moins est domicilié dans un autre canton, l'admission en PP est subordonnée :
 
-- a. que le canton de domicile de son parent ou de ses parents s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 63, alinéa 1, ou,
-- b. que le candidat lui-même s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 63, alinéa 1.
+- a. à l'engagement, par le canton de domicile de son parent ou de ses parents de s'acquitter de la contribution cantonale prévue par la convention intercantonale du 20 mai 2005 réglant la fréquentation d'une école située dans un canton autre que celui de domicile (ci-après : C-FE) pour ce type de formation, ou,
+- b. à l'engagement du candidat lui-même de s'acquitter d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
 
-###### Art. 26 Domicile à l'étranger ou depuis moins de deux ans dans le Canton de Vaud ou candidat non indépendant financièrement[^9]
+<sup>2</sup> Lorsque le montant prévu à l'alinéa 1, lettre b représente un obstacle à la fréquentation de l'année propédeutique et que le canton de domicile ne propose pas une année propédeutique équivalente, le candidat a la possibilité de solliciter de la direction de l'ECAL une réduction de ce montant de soixante pour cent lors du dépôt de sa candidature.
 
-<sup>1</sup> Lorsque le candidat de nationalité étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que ses parents sont domiciliés à l'étranger ou sont décédés, l'accès à la procédure d'admission en PP lui est ouvert à condition qu'il s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 63, alinéa 2.
+<sup>3</sup> La direction de l'ECAL statue sur cette demande selon des modalités fixées par elle et approuvées par le département.
+
+###### Art. 26 Candidat de nationalité étrangère : autre domicile[^9]
+
+<sup>1</sup> Lorsque le candidat de nationalité étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que ses parents sont domiciliés à l'étranger ou sont décédés, l'admission en PP est subordonnée à l'engagement par le candidat de s'acquitter d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
+
+<sup>2</sup> Lorsque le montant prévu à l'alinéa 1 représente un obstacle à la fréquentation de l'année propédeutique et que le pays de domicile ne propose pas une année propédeutique équivalente, le candidat a la possibilité de solliciter de la direction de l'ECAL une réduction de ce montant de soixante pour cent lors du dépôt de sa candidature.
+
+<sup>3</sup> La direction de l'ECAL statue sur cette demande selon des modalités fixées par elle et approuvées par le département.
 
 ## Section II Procédure d'admission
 
@@ -274,16 +282,16 @@ arrête
 
 <sup>2</sup> Est considéré comme domicilié dans le Canton de Vaud le candidat qui remplit les conditions de l'une des lettres de l'article 10, alinéa 2.
 
-###### Art. 38 Domicile dans un autre canton[^10]
+###### Art. 38 Domicile de l'un des parents du candidat dans un autre canton[^10]
 
-<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que l'un de ses parents au moins est domicilié dans un autre canton, l'accès au SP lui est ouvert à condition :
+<sup>1</sup> Lorsque le candidat de nationalité suisse ou étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que l'un de ses parents au moins est domicilié dans un autre canton, l'admission au SP est subordonnée :
 
-- a. que le canton de domicile de son parent ou de ses parents s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 64, alinéa 1, ou,
-- b. que le candidat lui-même s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 64, alinéa 1.
+- a. à l'engagement, par le canton de domicile de son ou de ses parents de s'acquitter de la contribution cantonale prévue par la C-FE pour ce type de formation, ou,
+- b. à l'engagement du candidat lui-même de s'acquitter d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
 
-###### Art. 39 Domicile à l'étranger ou depuis moins de deux ans dans le Canton de Vaud ou candidat non indépendant financièrement[^11]
+###### Art. 39 Candidat de nationalité étrangère : autre domicile[^11]
 
-<sup>1</sup> Lorsque le candidat de nationalité étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que ses parents sont domiciliés à l'étranger ou sont décédés, l'accès au SP lui est ouvert à condition qu'il s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 64, alinéa 2.
+<sup>1</sup> Lorsque le candidat de nationalité étrangère n'est pas considéré comme domicilié dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que ses parents sont domiciliés à l'étranger ou sont décédés, l'admission au SP est subordonnée à l'engagement par le candidat de s'acquitter d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
 
 ## Section II Procédure d'admission
 
@@ -321,7 +329,7 @@ arrête
 
 ###### Art. 45 Titres étrangers[^12]
 
-<sup>1</sup> L'accès à la procédure d'admission à l'AP-FI est ouvert aux titulaires d'un titre étranger d'études secondaires reconnu, selon la liste établie par le Centre suisse d'information sur les questions de reconnaissance (Swiss ENIC), comme équivalent aux titres suisses requis.
+<sup>1</sup> L'accès à la procédure d'admission à l'AP-FI est ouvert aux titulaires d'un titre étranger d'études secondaires reconnu par la HES-SO comme équivalent aux titres suisses requis.
 
 ###### Art. 46 Maîtrise du français
 
@@ -333,16 +341,16 @@ arrête
 
 <sup>2</sup> Est considérée comme domiciliée dans le Canton de Vaud la candidate qui remplit les conditions de l'une des lettres de l'article 10, alinéa 2.
 
-###### Art. 48 Domicile dans un autre canton[^13]
+###### Art. 48 Domicile de l'un des parents de la candidate dans un autre canton[^13]
 
-<sup>1</sup> Lorsque la candidate de nationalité suisse ou étrangère n'est pas considérée comme domiciliée dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que l'un de ses parents au moins est domicilié dans un autre canton, l'accès à la procédure d'admission à l'AP-FI lui est ouvert à condition :
+<sup>1</sup> Lorsque la candidate de nationalité suisse ou étrangère n'est pas considérée comme domiciliée dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que l'un de ses parents au moins est domicilié dans un autre canton, l'admission à l'AP-FI est subordonnée :
 
-- a. que le canton de domicile de son parent ou de ses parents s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 65, alinéa 1, ou,
-- b. que la candidate elle-même s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 65, alinéa 1.
+- a. à l'engagement, par le canton de domicile de son ou de ses parents de s'acquitter de la contribution cantonale prévue par la C-FE pour ce type de formation, ou,
+- b. à l'engagement de la candidate elle-même de s'acquitter d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
 
-###### Art. 49 Domicile à l'étranger ou depuis moins de deux ans dans le Canton de Vaud ou candidate non indépendante financièrement[^14]
+###### Art. 49 Candidate de nationalité étrangère : autre domicile[^14]
 
-<sup>1</sup> Lorsque la candidate de nationalité étrangère n'est pas considérée comme domiciliée dans le Canton de Vaud au sens de l'article 10, alinéa 2 et que ses parents sont domiciliés à l'étranger ou sont décédés, l'accès à la procédure d'admission à l'AP-FI lui est ouvert à condition qu'elle s'engage à s'acquitter, en cas d'admission, de la taxe spécifique d'études prévue à l'article 65, alinéa 2.
+<sup>1</sup> Lorsque la candidate de nationalité étrangère n'est pas considérée comme domiciliée dans le Canton de Vaud au sens de l'article 10, alinéa 2, et que ses parents sont domiciliés à l'étranger ou sont décédés, l'admission à l'AP-FI est subordonnée à l'engagement par la candidate de s'acquitter d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
 
 ## Section II Procédure d'admission
 
@@ -376,9 +384,14 @@ arrête
 
 <sup>1</sup> La fréquentation des unités d'enseignement (modules de cours, stages, ateliers, séminaires) est obligatoire.
 
-###### Art. 55 Taxe ordinaire d'études[^15]
+###### Art. 55 Taxe d'études[^15]
 
-<sup>1</sup> La taxe ordinaire d'études pour les MC, la PP, le SP et l'AP-FI se monte à CHF 500.- par semestre. Sont réservés les articles 59, 63, 64 et 65 relatifs aux taxes spécifiques d'études.
+<sup>1</sup> La taxe d'études pour les MC, la PP, le SP et l'AP-FI se monte à CHF 500.- par semestre.
+
+<sup>1bis</sup> Est exonéré du paiement de la taxe d'études :
+
+- a. l'étudiant dont le canton de domicile s'est engagé à s'acquitter, en cas d'admission, de la contribution cantonale prévue par la C-FE pour ce type de formation ;
+- b. l'étudiant qui s'est engagé lui-même à s'acquitter, en cas d'admission, d'un montant égal à la contribution cantonale prévue par la C-FE pour ce type de formation.
 
 <sup>2</sup> Les hautes écoles peuvent percevoir la taxe d'études chaque semestre ou en une fois pour l'année académique.
 
@@ -415,17 +428,7 @@ arrête
 
 ## Section II Domaine de la santé
 
-###### Art. 59 Taxe spécifique d'études MC[^16]
-
-<sup>1</sup> La taxe spécifique d'études, au sens des articles 11 et 13 du présent règlement, se monte à CHF 8'091.- par semestre.
-
-<sup>2</sup> La taxe spécifique d'études, au sens de l'article 12 du présent règlement, se monte à CHF 1'000.- par semestre.
-
-Cet alinéa entre en vigueur le 01.09.2016.
-
-<sup>3</sup> Les hautes écoles peuvent percevoir la taxe d'études chaque semestre ou en une fois pour l'année académique.
-
-<sup>4</sup> Si l'étudiant s'est acquitté de l'entier de la taxe d'études annuelle et qu'il cesse de suivre les cours durant le semestre d'automne, il peut, sur demande écrite envoyée à la direction de la haute école jusqu'au 30 novembre, se faire rembourser le montant de la taxe d'études correspondant au semestre de printemps.
+###### Art. 59 …[^16]
 
 ###### Art. 60 Indemnité de formation
 
@@ -439,43 +442,9 @@ Cet alinéa entre en vigueur le 01.09.2016.
 
 <sup>1</sup> Les étudiants MC sont tenus de conserver le secret sur les informations auxquelles ils ont eu accès même au-delà de la fin de leur formation.
 
-## Section III Domaine du design et des arts visuels[^17]
+## Section III …[^17]
 
-###### Art. 63 Taxe spécifique d'études PP[^18]
-
-<sup>1</sup> La taxe spécifique d'études, au sens de l'article 25 du présent règlement, se monte à CHF 1'000.- par semestre.
-
-<sup>2</sup> La taxe spécifique d'études, au sens de l'article 26 du présent règlement, se monte à CHF 2'000.- par semestre.
-
-<sup>3</sup> Les hautes écoles peuvent percevoir la taxe d'études chaque semestre ou en une fois pour l'année académique.
-
-<sup>4</sup> Si l'étudiant s'est acquitté de l'entier de la taxe d'études annuelle et qu'il cesse de suivre les cours durant le semestre d'automne, il peut, sur demande écrite envoyée à la direction de la haute école jusqu'au 30 novembre, se faire rembourser le montant de la taxe d'études correspondant au semestre de printemps.
-
-Cet article entre en vigueur le 01.09.2016.
-
-## Section IV Domaine de l'ingénierie[^19]
-
-###### Art. 64 Taxe spécifique d'études SP[^20]
-
-<sup>1</sup> La taxe spécifique d'études, au sens de l'article 38 du présent règlement, se monte à CHF 1'000.- par semestre.
-
-<sup>2</sup> La taxe spécifique d'études, au sens de l'article 39 du présent règlement, se monte à CHF 2'000.- par semestre.
-
-<sup>3</sup> Cette taxe n'est pas remboursable.
-
-Cet article entre en vigueur le 01.09.2016.
-
-###### Art. 65 Taxe spécifique d'études AP-FI[^21]
-
-<sup>1</sup> La taxe spécifique d'études, au sens de l'article 48 du présent règlement, se monte à CHF 1'000.- par semestre.
-
-<sup>2</sup> La taxe spécifique d'études, au sens de l'article 49 du présent règlement, se monte à CHF 2'000.- par semestre.
-
-<sup>3</sup> La haute école peut percevoir la taxe d'études chaque semestre ou en une fois pour l'année académique.
-
-<sup>4</sup> Si l'étudiante s'est acquittée de l'entier de la taxe d'études annuelle et qu'elle cesse de suivre les cours durant le semestre d'automne, elle peut, sur demande écrite envoyée à la direction de la haute école jusqu'au 30 novembre, se faire rembourser le montant de la taxe d'études correspondant au semestre de printemps.
-
-Cet article entre en vigueur le 01.09.2016.
+## Section IV …[^18]
 
 # Chapitre VII Disposition finale
 
@@ -484,23 +453,20 @@ Cet article entre en vigueur le 01.09.2016.
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er septembre 2015, à l'exception des articles 59, alinéa 2, 63, 64 et 65 dont l'entrée en vigueur est fixée au 1er septembre 2016.
 
 [^1]: Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
-[^2]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^3]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^4]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^5]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^6]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 3 c; entrée en vigueur au 01.11.2018; Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^7]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^8]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^9]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. 1,2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^10]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^11]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^12]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^13]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^14]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018)
-[^15]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Al. 1bis; entrée en vigueur au 01.11.2018)
-[^16]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018; Abrogation Art. 59; entrée en vigueur au 01.11.2018)
+[^2]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018)
+[^3]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^4]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^5]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018)
+[^6]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 3 c; entrée en vigueur au 01.11.2018)
+[^7]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018)
+[^8]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Al. 2,3; entrée en vigueur au 01.11.2018)
+[^9]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1,2,3; entrée en vigueur au 01.11.2018)
+[^10]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^11]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^12]: Historique: Modif. 1 du 14.11.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018)
+[^13]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^14]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
+[^15]: Historique: Modif. 1 du 14.11.2018 (Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Al. 1bis; entrée en vigueur au 01.11.2018)
+[^16]: Historique: Modif. 1 du 14.11.2018 (Abrogation Art. 59; entrée en vigueur au 01.11.2018)
 [^17]: Historique: Modif. 1 du 14.11.2018 (Abrogation ; entrée en vigueur au 01.11.2018)
-[^18]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018; Abrogation Art. 63; entrée en vigueur au 01.11.2018)
-[^19]: Historique: Modif. 1 du 14.11.2018 (Abrogation ; entrée en vigueur au 01.11.2018)
-[^20]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018; Abrogation Art. 64; entrée en vigueur au 01.11.2018)
-[^21]: Historique: Modif. 1 du 14.11.2018 (Introduction Art. 25, Al. 2,3; entrée en vigueur au 01.11.2018; Introduction Art. 55, Al. 1bis; entrée en vigueur au 01.11.2018; Abrogation Art. 65; entrée en vigueur au 01.11.2018)
+[^18]: Historique: Modif. 1 du 14.11.2018 (Abrogation ; entrée en vigueur au 01.11.2018)
