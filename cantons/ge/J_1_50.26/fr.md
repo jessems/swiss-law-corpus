@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.26"
 title: "Convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de Genève"
 lang: "fr"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/170333/fr"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/170334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30930"
 format: "pdf"
 ---
@@ -619,15 +619,15 @@ Une indemnité forfaitaire applicable à tous les travailleurs quel que soit le 
 Elle est payée mensuellement de janvier à décembre et s’élève à :
 i)
 
-150 F par mois en cas d’utilisation d'un véhicule fourni par l'entreprise pour l'exécution d'un travail, aller et retour à l'entreprise;
+150 francs par mois en cas d’utilisation d'un véhicule fourni par l'entreprise pour l'exécution d'un travail, aller et retour à l'entreprise;
 
 ii)
 
-75 F par mois en cas de mise à disposition d'un véhicule fourni par l'entreprise pour effectuer les trajets du domicile au lieu de la prestation de travail;
+75 francs par mois en cas de mise à disposition d'un véhicule fourni par l'entreprise pour effectuer les trajets du domicile au lieu de la prestation de travail;
 
-iii) 220 F par mois en cas d’utilisation d'un véhicule non fourni par l'entreprise, quel qu'il soit, pour se rendre sur le lieu de la prestation de travail (soit du domicile, soit du siège
-de l'entreprise);
-iv) 350 F par mois en cas d'utilisation d'un véhicule non fourni par l'entreprise, quel qu'il soit, pour exécuter le travail (transport de matériel, déplacements entre plusieurs
+iii) 220 francs par mois en cas d’utilisation d'un véhicule non fourni par l'entreprise, quel qu'il soit, pour se rendre sur le lieu de la prestation de travail (soit du domicile, soit du
+siège de l'entreprise);
+iv) 350 francs par mois en cas d'utilisation d'un véhicule non fourni par l'entreprise, quel qu'il soit, pour exécuter le travail (transport de matériel, déplacements entre plusieurs
 chantiers).
 6.
 
@@ -650,18 +650,18 @@ L’indemnisation n’est par ailleurs pas due lorsque le repas est fourni par l
 10. Si le versement de l’indemnité se justifie, son montant s’élève à :
 i)
 
-15 F par jour, si le travailleur utilise un véhicule fourni par l'entreprise pour l'exécution de son travail et se déplace au-delà de 4 kilomètres du siège de l'entreprise pendant
-plus de 5 heures (aller et retour à l'entreprise);
+15 francs par jour, si le travailleur utilise un véhicule fourni par l'entreprise pour l'exécution de son travail et se déplace au-delà de 4 kilomètres du siège de l'entreprise
+pendant plus de 5 heures (aller et retour à l'entreprise);
 
 ii)
 
-8 F par jour, si le travailleur utilise un véhicule fourni par l’entreprise pour l’exécution de son travail, mais également pour effectuer les trajets de son domicile au lieu de la
-prestation de travail, si celui-ci se trouve à plus de 4 kilomètres du siège de l'entreprise et que la prestation de travail dure plus de 5 heures;
+8 francs par jour, si le travailleur utilise un véhicule fourni par l’entreprise pour l’exécution de son travail, mais également pour effectuer les trajets de son domicile au lieu de
+la prestation de travail, si celui-ci se trouve à plus de 4 kilomètres du siège de l'entreprise et que la prestation de travail dure plus de 5 heures;
 
-iii) 15 F par jour, si le travailleur utilise un véhicule non fourni par l'entreprise uniquement pour se rendre sur le chantier et qu’il se déplace au-delà de 4 kilomètres du siège de
-l’entreprise pendant plus de 5 heures;
-iv) 0,70 F par kilomètre, quels que soient la durée et le nombre de kilomètres parcourus, si le travailleur utilise son véhicule pour se rendre sur divers chantiers et exécuter son
-travail (transport de matériel, etc.). En plus, il a droit à une indemnité de 15 F par jour, si le lieu de prestation de travail se trouve à plus de 4 kilomètres du siège de
+iii) 15 francs par jour, si le travailleur utilise un véhicule non fourni par l'entreprise uniquement pour se rendre sur le chantier et qu’il se déplace au-delà de 4 kilomètres du siège
+de l’entreprise pendant plus de 5 heures;
+iv) 0,70 franc par kilomètre, quels que soient la durée et le nombre de kilomètres parcourus, si le travailleur utilise son véhicule pour se rendre sur divers chantiers et exécuter
+son travail (transport de matériel, etc.). En plus, il a droit à une indemnité de 15 francs par jour, si le lieu de prestation de travail se trouve à plus de 4 kilomètres du siège de
 l'entreprise et que la prestation de travail dure plus de 5 heures.
 3) Récapitulatif des variantes A et B
 Variante A « Forfait mensuel »
@@ -679,13 +679,13 @@ iii)
 
 iv)
 
-150 F
+150 francs
 
-75 F
+75 francs
 
-220 F
+220 francs
 
-350 F
+350 francs
 
 Variante B « Sur justificatif »
 Véhicule fourni par l’entreprise Véhicule non fourni par l’entreprise
@@ -697,13 +697,13 @@ iii)
 
 iv)
 
-15 F
+15 francs
 
-8F
+8 francs
 
-15 F
+15 francs
 
-0,70 F/km
+0,70 franc/km
 
 si plus de 4 kms et plus
 de 5 heures
@@ -724,7 +724,7 @@ iii)
 
 Véhicule non fourni par l'entreprise pour se rendre sur le chantier.
 
-(+ 15 F
+(+ 15 francs
 si plus de 4 kms et plus de 5 heures)
 
 iv) Véhicule non fourni par l'entreprise pour exécuter le travail sur le chantier.
@@ -756,7 +756,7 @@ un supplément de 50% du salaire horaire est versé pour les travaux reconnus co
 
 3. Dans le cadre des métiers de la construction métallique, de la serrurerie et du store métallique, un supplément est versé au travailleur pour les travaux réputés dangereux,
 salissants ou nuisibles à la santé. Son montant sera fixé de cas en cas entre l’employeur et le travailleur.
-4. Dans le cadre des métiers du chauffage et de la ventilation, une allocation de base de 3 F par jour majorée de 0,50 F par heure est versée pour chaque travailleur pour :
+4. Dans le cadre des métiers du chauffage et de la ventilation, une allocation de base de 3 francs par jour majorée de 0,50 franc par heure est versée pour chaque travailleur pour :
 a.
 
 le nettoyage des chaudières (démontage, nettoyage de chaque élément remontage);
@@ -799,7 +799,6 @@ cette interruption pouvant, au maximum, être fractionnée en deux périodes. Le
 2. Le travailleur a droit au versement d'un complément équivalent à 8,33% des indemnités journalières de l'assurance-maladie.
 3. En application de l’article 39 de la présente convention collective de travail, la Caisse de compensation compétente verse le complément au 13 e salaire en cas de maladie de
 longue durée aux travailleurs ayant subi une longue maladie au sens de l'article 24 susmentionné, si les conditions suivantes sont réalisées :
-
 i.
 
 Le travailleur doit formuler une demande auprès de la Caisse de compensation compétente précitée dans les deux mois suivant la date du paiement du 13 e salaire par
@@ -1779,8 +1778,8 @@ réparation totale ou partielle par le fautif avant le prononcé de la peine con
 
 taille de l’entreprise/nombre d’ouvriers.
 
-2. Les infractions à la présente convention collective sont passibles d’une amende de 10 000 F au plus par cas. Ce montant peut être porté à 20 000 F en cas de récidive ou de
-violation grave des dispositions de la présente convention.
+2. Les infractions à la présente convention collective sont passibles d’une amende de 10 000 francs au plus par cas. Ce montant peut être porté à 20 000 francs en cas de récidive
+ou de violation grave des dispositions de la présente convention.
 3. Lorsque l’employeur n’a pas du tout ou pas totalement versé des prestations prévues par la présente convention collective, il est passible d’une amende pouvant aller jusqu’à
 100% de la valeur des prestations dues.
 4. La Commission paritaire professionnelle peut de plus imposer aux employeurs ou travailleurs, pour lesquels les contrôles ont prouvé le non-respect de leurs obligations
@@ -1815,7 +1814,7 @@ rapide.
 que les sentences arbitrales soient rendues dans les 48 heures qui suivent la comparution des parties. Ces dernières peuvent être représentées par leur secrétaire permanent.
 7. Après avoir entendu les représentants des parties, le Tribunal arbitral se prononce sans appel.
 8. Si la plainte en violation de la paix absolue du travail est reconnue fondée, le Tribunal arbitral détermine librement le montant des dommages-intérêts qui doit être alloué à la
-partie lésée sans toutefois dépasser la somme de 5 000 F respectivement 10 000 F en cas de récidive.
+partie lésée sans toutefois dépasser la somme de 5 000 francs respectivement 10 000 francs en cas de récidive.
 9. Le montant des dommages-intérêts fixé par le Tribunal arbitral doit être versé en main à la partie lésée dans les 30 jours qui suivent le prononcé du jugement.
 10. Le Tribunal arbitral statue librement sur la répartition des frais.
 2. Procédure civile
@@ -1882,19 +1881,19 @@ Salaire minimum mensuel
 
 1 re année
 
-840 F
+840 francs
 
 2 e année
 
-1 150 F
+1 150 francs
 
 3 e année
 
-1 500 F
+1 500 francs
 
 4 e année
 
-1 850 F
+1 850 francs
 
 b) Les apprentis CFC constructeurs métalliques et polybâtisseurs option « systèmes de protection solaire » sont rémunérés de la manière suivante :
 Degré
@@ -1903,19 +1902,19 @@ Salaire minimum mensuel
 
 1 re année
 
-840 F
+840 francs
 
 2 e année
 
-1 150 F
+1 150 francs
 
 3 e année
 
-1 500 F
+1 500 francs
 
 4 e année
 
-1 850 F
+1 850 francs
 
 c) Les apprentis CFC ferblantiers et installateurs sanitaires sont rémunérés de la manière suivante :
 Degré
@@ -1924,15 +1923,15 @@ Salaire minimum mensuel
 
 1 re année
 
-840 F
+840 francs
 
 2 e année
 
-1 150 F
+1 150 francs
 
 3 e année
 
-1 500 F
+1 500 francs
 
 d) Les apprentis CFC installateurs électriciens, télématiciens, électriciens de montage sont rémunérés de la manière suivante :
 Degré
@@ -1941,19 +1940,19 @@ Salaire minimum mensuel
 
 1 re année
 
-745 F
+745 francs
 
 2 e année
 
-1 020 F
+1 020 francs
 
 3 e année
 
-1 300 F
+1 300 francs
 
 4 e année
 
-1 850 F
+1 850 francs
 
 3. Vacances des apprentis
 Les apprentis de moins de 20 ans bénéficient de 6 semaines de vacances par année en 1 re et 2 e années d’apprentissage, et de 5 semaines en 3 e et 4 e années.
@@ -1971,33 +1970,33 @@ Salaire mensuel
 
 1 re année après l’apprentissage
 
-26,92 F
+26,92 francs
 
-4 665,25 F
+4 665,25 francs
 
 2 e année après l’apprentissage
 
-27,47 F
+27,47 francs
 
-4 760,55 F
+4 760,55 francs
 
 Dès la 3 e année après l’apprentissage
 
-29,25 F
+29,25 francs
 
-5 069,00 F
+5 069,00 francs
 
 Monteur B
 
-28,06 F
+28,06 francs
 
-4 862,80 F
+4 862,80 francs
 
 Aide-monteur
 
-24,68 F
+24,68 francs
 
-4 277,05 F
+4 277,05 francs
 
 Monteur A
 
@@ -2009,27 +2008,27 @@ Salaire mensuel
 Monteur A
 1 re année après l’apprentissage
 
-26,92 F
+26,92 francs
 
-4 665,25 F
+4 665,25 francs
 
 2 e année après l’apprentissage
 
-27,47 F
+27,47 francs
 
-4 760,55 F
+4 760,55 francs
 
 Dès la 3 e année après l’apprentissage
 
-29,25 F
+29,25 francs
 
-5 069,00 F
+5 069,00 francs
 
 Aide-monteur
 
-24,68 F
+24,68 francs
 
-4 277,05 F
+4 277,05 francs
 
 Salaire horaire
 
@@ -2037,27 +2036,27 @@ Salaire mensuel
 
 1 re année après l’apprentissage
 
-26,92 F
+26,92 francs
 
-4 665,25 F
+4 665,25 francs
 
 2 e année après l’apprentissage
 
-27,47 F
+27,47 francs
 
-4 760,55 F
+4 760,55 francs
 
 Dès la 3 e année après l’apprentissage
 
-29,25 F
+29,25 francs
 
-5 069,00 F
+5 069,00 francs
 
 Aide-monteur
 
-24,68 F
+24,68 francs
 
-4 277,05 F
+4 277,05 francs
 
 Salaire horaire
 
@@ -2071,65 +2070,63 @@ D. Branche de l’installation électrique
 Installateurs électriciens (monteur A)
 1 re année après l’apprentissage
 
-26,92 F
+26,92 francs
 
-4 665,25 F
+4 665,25 francs
 
 2 e année après l’apprentissage
 
-27,47 F
+27,47 francs
 
-4 760,55 F
+4 760,55 francs
 
 Dès la 3 e année après l’apprentissage
 
-29,25 F
+29,25 francs
 
-5 069,00 F
+5 069,00 francs
 
 1 re année après l’apprentissage
 
-26,92 F
+26,92 francs
 
-4 665,25 F
+4 665,25 francs
 
 Dès la 2 e année après l’apprentissage
 
-29,25 F
+29,25 francs
 
-5 069,00 F
+5 069,00 francs
 
 18 premiers mois après l’apprentissage
 
-26,92 F
+26,92 francs
 
-4 665,25 F
+4 665,25 francs
 
 19e mois après l’apprentissage
 
-27,47 F
+27,47 francs
 
-4 760,55 F
+4 760,55 francs
 
 Dès le 30 e mois après l’apprentissage
 
-29,25 F
+29,25 francs
 
-5 069,00 F
+5 069,00 francs
 
 Aide-monteur
 
-24,68 F
+24,68 francs
 
-4 277,05 F
+4 277,05 francs
 
 Télématiciens (monteur A)
 
 Electriciens de montage (monteur A)
 
-2. Augmentation des salaires réels
-En application de l’article 16, alinéa 4, de la convention collective de travail, les salaires réels sont augmentés de 70 F par mois (pour un travail à temps complet) ou de 0,40 F de
-l’heure.
+2.(2)
 Annexe III
 Suppléments de salaire en cas de travail en dehors de l’horaire normal
 En application de l’article 18 de la convention collective de travail, les suppléments de salaire suivants doivent être versés en cas de travail en dehors de l’horaire normal de travail
@@ -2160,8 +2157,8 @@ Suppléments
 – Le dimanche
 (travail non urgent, notamment réparations non
 urgentes de dommages causées par le froid)
-Si le travail de nuit se prolonge au-delà de minuit, il donne droit à une indemnité de repas de 13 F, à moins que le maître de l’ouvrage ne fournisse au travailleur un repas pendant la
-nuit.
+Si le travail de nuit se prolonge au-delà de minuit, il donne droit à une indemnité de repas de 13 francs, à moins que le maître de l’ouvrage ne fournisse au travailleur un repas
+pendant la nuit.
 B. Branche constructions métalliques, serrurerie et store métallique
 Heures, jours
 
@@ -2265,10 +2262,13 @@ vigueur
 01.05.2016
 
 26.07.2017
+05.09.2018
 
 01.10.2017
+01.11.2018
 
 a. ad 13.1, 25/d.3, 26.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : annexe IV, annexe V
+2. a. : annexe II (chiffre 2)
