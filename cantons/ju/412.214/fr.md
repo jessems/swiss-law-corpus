@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.214"
 title: "Directives concernant la prise en charge des élèves artistes ou sportifs prometteurs ou reconnus de haut niveau dans les écoles des niveaux secondaires I et II"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/47928/fr"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/47930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9030"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ du 16 août 2011
 
 Le Gouvernement de la République et Canton du Jura,
 vu l’article 30 de la Constitution de la République et Canton du Jura1),
-vu les articles 56, alinéa 3, et 56 a de la loi scolaire du 20 décembre 19902),
+vu les articles 56, alinéa 3, et 56 a de la loi scolaire du 20 décembre 1990 2),
 vu l’article 9 de la loi du 1er octobre 2008 sur l'enseignement et la formation
-des niveaux secondaire II et tertiaire et sur la formation continue3),
+des niveaux secondaire II et tertiaire et sur la formation continue 3),
 vu les articles 11, 12, alinéa 4, 30 et 31 de la loi du 17 novembre 2010 visant
 à encourager les activités physiques et le sport4),
 vu la convention de collaboration des 8 mai et 8 août 2001 entre le Canton de
@@ -411,8 +411,8 @@ la préparation mentale, les techniques d’apprentissage.
 Participation
 financière
 
-Art. 25 1 Une contribution forfaitaire annuelle de 150 francs par élève admis
-est perçue au titre des frais particuliers occasionnés par les dispositifs SAE.
+Art. 25 1 Une contribution forfaitaire annuelle de 200 francs par élève admis
+est perçue au titre des frais particuliers occasionnés par les dispositifs SAE. 6)
 2 Elle est facturée par les services concernés.
 
 Attestation
@@ -725,11 +725,14 @@ Le chancelier : Sigismond Jacquod
 3)
 4)
 5)
+6)
 
 RSJU 101
 RSJU 410.11
 RSJU 412.11
 RSJU 415.1
 RSJU 412.292
+Nouvelle teneur selon le ch. I des directives du 18 septembre 2018, en vigueur depuis le
+1er novembre 2018
 
 14
