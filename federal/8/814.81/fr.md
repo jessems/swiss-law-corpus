@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2018-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20180918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20180918-fr-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 18 septembre 2018)
+du 18 mai 2005 (Etat le 1er novembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -4102,14 +4102,16 @@ i.
 dans les matériaux et les objets destinés à entrer en contact avec des denrées
 alimentaires, lorsque la substance a été incluse dans la liste au ch. 5 uniqueIntroduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour selon le
 ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I des O de l’OFEV du
-27 oct. 2016 (RO 2016 4051) et du 10 janv 2017, en vigueur depuis le 1er fév. 2017
-(RO 2017 173).
+27 oct. 2016 (RO 2016 4051), du 10 janv 2017 (RO 2017 173) et du 27 sept. 2018,
+en vigueur depuis le 1er nov. 2018 (RO 2018 3519).
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
-concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
-que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission
+concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques,
+ainsi que les restrictions applicables à ces substances (REACH), instituant une agence
+européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le
+règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission
 ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
-dernier lieu par le règlement (UE) no 895/2014, JO L 244 du 19.8.2014, p. 6.
+dernier lieu par le règlement (UE) no 2017/999, JO L 150 du 14.6.2017, p. 7.
 RS 813.11
 
 63
@@ -4756,7 +4758,171 @@ reproduction
 
 –
 
+23.
+
+Formaldéhyde,
+produits de réaction
+oligomères avec
+l’aniline
+(MDA technique)
+No CE: 500-036-1
+No CAS: 25214-70-4
+
+Cancérogène
+1er novembre
+(de catégorie 1B) 2021
+
+–
+
+–
+
+24.
+
+Acide arsénique
+No CE: 231-901-9
+No CAS: 7778-39-4
+
+Cancérogène
+1er novembre
+(de catégorie 1A) 2021
+
+–
+
+–
+
+25.
+
+Ether de bis(2-métho- Toxique pour la 1er novembre
+reproduction
+xyéthyle)
+2021
+(de catégorie 1B)
+(diglyme)
+No CE: 203-924-4
+No CAS: 111-96-6
+
+–
+
+–
+
+26.
+
+1,2-dichloroéthane
+(DCE)
+No CE: 203-458-1
+No CAS: 107-06-2
+
+Cancérogène
+1er février 2021 –
+(de catégorie 1B)
+
+–
+
+27.
+
+2,2′-dichloro-4,4′méthylènedianiline
+(MOCA)
+No CE: 202-918-9
+No CAS: 101-14-4
+
+Cancérogène
+1er février 2021 –
+(de catégorie 1B)
+
+–
+
+28.
+
+Tri(chromate) de
+dichrome
+No CE: 246-356-2
+No CAS: 24613-89-6
+
+Cancérogène
+1er avril 2023
+(de catégorie 1B)
+
+–
+
 22.
+
+–
+
+69
+
+814.81
+
+Protection de l’équilibre écologique
+
+Entrée Substance
+no
+
+Propriétés
+Délai transitoire
+intrinsèques motivant
+l’interdiction
+
+Emplois ou catégories
+d’emploi exemptés
+
+Périodes
+de
+révision
+
+29.
+
+Chromate de strontium Cancérogène
+1er avril 2023
+No CE: 232-142-6
+(de catégorie 1B)
+No CAS: 7789-06-2
+
+–
+
+–
+
+30.
+
+1er avril 2023
+Hydroxyoctaoxodizin- Cancérogène
+(de catégorie 1A)
+catédichromate de
+potassium
+No CE: 234-329-8
+No CAS: 11103-86-9
+
+–
+
+–
+
+31.
+
+Chromate octahydroxyde de pentazinc
+No CE: 256-418-0
+No CAS: 49663-84-5
+
+Cancérogène
+1er avril 2023
+(de catégorie 1A)
+
+–
+
+–
+
+1bis Pour les substances des entrées no 4 à 7, 10 à 12, ainsi que 14 et 15, un délai
+
+transitoire jusqu’au 1er mai 2021 s’applique en outre pour les emplois suivants:
+a.
+
+production d’une pièce de rechange destinée à la réparation d’un objet lorsque la substance concernée est ou a été employée dans la production de cet
+objet et que celui-ci ne peut fonctionner comme prévu sans cette pièce de
+rechange;
+
+b.
+
+réparation d’un objet lorsque la substance concernée est ou a été employée
+dans la production de cet objet et que celui-ci ne peut être réparé autrement
+qu’en utilisant cette substance.
 
 2 Après entente avec l’OFSP et le SECO, l’OFEV adapte les dispositions de l’al. 1.
 
@@ -4765,13 +4931,13 @@ Ce faisant, il prend en considération les modifications de l’annexe XIV du r�
 
 95
 
-Voir la note relative au titre de la présente annexe.
+70
 
-69
+Voir la note relative au titre de la présente annexe.
 
 814.81
 
-Protection de l’équilibre écologique
+O sur la réduction des risques liés aux produits chimiques
 
 Annexe 2
 
@@ -4831,8 +4997,6 @@ lessives qui contiennent:
 
 96
 
-70
-
 a.
 
 des composés organiques halogénés liquides tels que le dichlorométhane
@@ -4847,9 +5011,11 @@ Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 
 le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du
 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
 
+71
+
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 c.
 
@@ -4908,6 +5074,8 @@ qu’elles représentent plus de 0,2 % masse:
 
 98
 
+72
+
 a.
 
 phosphonates;
@@ -4935,11 +5103,9 @@ frais ou consultés gratuitement auprès de l’organe de réception des notific
 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch.
 Union internationale de chimie pure et appliquée.
 
-71
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 f.
 
@@ -5034,16 +5200,16 @@ l’adresse et le numéro de téléphone du responsable de la première mise sur
 99
 100
 
-72
-
 International Nomenclature of Cosmetic Ingredients
 Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre
 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier
 lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
 
-O sur la réduction des risques liés aux produits chimiques
+73
 
 814.81
+
+Protection de l’équilibre écologique
 
 sens de l’art. 3 de l’ordonnance du 5 juin 2015 sur les produits chimiques
 (OChim)101 et destinées à être remises au grand public.
@@ -5086,6 +5252,8 @@ des fins médicales.
 
 101
 
+74
+
 a.
 
 nom de la lessive;
@@ -5102,11 +5270,9 @@ tous les composants, en ordre décroissant de poids, selon la répartition suiva
 – 1 % ou plus, mais moins de 10 %,
 RS 813.11
 
-73
-
 814.81
 
-Protection de l’équilibre écologique
+O sur la réduction des risques liés aux produits chimiques
 
 –
 –
@@ -5157,8 +5323,6 @@ Dispositions transitoires
 
 1 Les dispositions suivantes entrent en vigueur le 8 octobre 2005:
 
-102
-
 a.
 
 les interdictions au sens du ch. 2, al. 1, let. f, g et h;
@@ -5172,14 +5336,16 @@ c.
 
 les dispositions concernant la fiche d’information au sens du ch. 5.
 
+102
+
 Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
 103 RS 813.12
 
-74
-
-O sur la réduction des risques liés aux produits chimiques
+75
 
 814.81
+
+Protection de l’équilibre écologique
 
 2 Les lessives qui contiennent des agents de surface au sens du ch. 2, al. 1, let. g, et
 
@@ -5204,12 +5370,11 @@ s’il a reçu une demande de dérogation au sens du ch. 6, al. 5.
 dispositions détaillées aux al. 2 et 3 s’appliquent jusqu’au moment où
 l’autorité compétente a statué sur la demande de dérogation.
 
-75
+76
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
-
 Annexe 2.2104
 (art. 3)
 
@@ -5284,8 +5449,6 @@ aucune substance odorante allergène au sens du ch. 3, al. 4.
 
 104
 
-76
-
 Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I de l’O du
 13 fév. 2008 (RO 2008 561), le ch. 2 de l’annexe à l’O du 14 janv. 2009 (RO 2009 401),
 le ch. I de l’O de l’OFEV du 19 oct. 2009 (RO 2009 5429), le ch. I 6 de l’O du
@@ -5293,11 +5456,13 @@ le ch. I de l’O de l’OFEV du 19 oct. 2009 (RO 2009 5429), le ch. I 6 de l’
 ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2016 (RO 2015 2367).
 Erratum du 20 juin 2017 (RO 2017 3541).
 
+77
+
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
-
 2
+
+Protection de l’équilibre écologique
 
 Interdictions
 
@@ -5365,11 +5530,11 @@ acquittement des frais ou consultés gratuitement auprès de l’organe de réce
 www.cheminfo.ch.
 106 Union internationale de chimie pure et appliquée.
 
-77
+78
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 public si leur teneur en 1,4-dichlorobenzène (no CAS 106-46-7) est égale ou
 supérieure à 1 % masse.
@@ -5469,9 +5634,6 @@ moins de 5 %,
 3 La présence des substances suivantes doit toujours être indiquée, quelle que soit
 
 leur concentration et sans mention de leur titre massique:
-
-78
-
 a.
 
 enzymes;
@@ -5480,7 +5642,11 @@ b.
 
 agents de conservation;
 
-O sur la réduction des risques liés aux produits chimiques
+79
+
+814.81
+
+Protection de l’équilibre écologique
 
 c.
 
@@ -5489,8 +5655,6 @@ agents de désinfection;
 d.
 
 substances odorantes.
-
-814.81
 
 3bis S’il existe une nomenclature INCI107, les agents de conservation doivent être
 mentionnés conformément à celle-ci.
@@ -5541,13 +5705,13 @@ Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre
 lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
 109 RS 813.11
 
-79
+80
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 5
 
-Protection de l’équilibre écologique
+814.81
 
 Fiche d’information sur les composants
 
@@ -5599,8 +5763,6 @@ sens du ch. 2, al. 1, let. a:
 
 110
 
-80
-
 a.
 
 si, selon l’état de la technique, on ne connaît pas encore de substitut, et
@@ -5612,9 +5774,11 @@ est nécessaire pour atteindre le but visé.
 
 Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
 
+81
+
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 3 Les exigences du ch. 2, al. 1, let. c à f, ne s’appliquent pas aux agents de surface
 
@@ -5688,14 +5852,14 @@ plus être fabriqués pour usage personnel ou être mis sur le marché que:
 111
 112
 
+82
+
 RS 813.12
 RS 812.213
 
-81
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 a.
 
@@ -5719,11 +5883,12 @@ marché pour la première fois avant le 1er janvier 2017.
 mis en circulation selon l’al. 5 doit indiquer le dosage à respecter afin qu’il ne soit
 pas utilisé plus de 2,5 grammes de phosphore par cycle de lavage.
 
-82
-
-O sur la réduction des risques liés aux produits chimiques
+83
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.3113
 (art. 3)
 
@@ -5777,18 +5942,18 @@ produit ne doit pas être utilisé pour la pose de moquette.»
 et être visible, bien lisible et indélébile.
 113
 
+84
+
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012, en vigueur depuis le
 1er déc. 2012, sauf les ch. 1.1 et 3.1 al. 1 let. a, en vigueur depuis le 1er juin 2013, les
 ch. 1.2 et 2, en vigueur depuis le 1er déc. 2013, et les ch. 3.1, al. 1, let. b, al. 2 et 3.2, en
 vigueur depuis le 1er déc. 2014 (RO 2012 6161).
 
-83
-
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 2.2
 
-Protection de l’équilibre écologique
+814.81
 
 Emballage spécial
 
@@ -5841,9 +6006,6 @@ stables dans l’air
 Interdictions
 
 Il est interdit:
-
-84
-
 a.
 
 de fabriquer, de mettre sur le marché, d’importer à des fins privées et
@@ -5855,9 +6017,11 @@ b.
 
 de fabriquer, de mettre sur le marché et d’importer à des fins privées des objets contenant des substances appauvrissant la couche d’ozone (annexe 1.4)
 
-O sur la réduction des risques liés aux produits chimiques
+85
 
 814.81
+
+Protection de l’équilibre écologique
 
 ou des substances stables dans l’air (annexe 1.5) à des fins de nettoyage, de
 dissolution, d’émulsification ou de mise en suspension.
@@ -5926,6 +6090,8 @@ plus de 1 % masse des substances suivantes:
 
 114
 
+86
+
 a.
 
 dichlorométhane (no CAS 75-09-2);
@@ -5936,11 +6102,7 @@ b.
 
 RS 814.318.142.1
 
-85
-
-814.81
-
-Protection de l’équilibre écologique
+O sur la réduction des risques liés aux produits chimiques
 
 c.
 
@@ -5967,6 +6129,8 @@ h.
 substances stables dans l’air (annexe 1.5).
 
 5.2
+
+814.81
 
 Interdiction de mélanger
 
@@ -6008,9 +6172,6 @@ un tiers.
 Valorisation
 
 Le canton peut exiger des détenteurs de déchets de solvants halogénés ou des entreprises qui acceptent de tels solvants pour les éliminer qu’ils:
-
-86
-
 a.
 
 déterminent s’il existe des possibilités de valorisation ou s’il est possible de
@@ -6026,9 +6187,11 @@ veillent à la valorisation de ces déchets, si elle est techniquement possible 
 économiquement supportable et qu’elle n’occasionne pas une consommation
 d’énergie disproportionnée.
 
+87
+
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 Annexe 2.4115
 (art. 3)
@@ -6114,11 +6277,11 @@ ch. 2 de l’annexe à l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4791).
 116 RS 813.12
 
-87
+88
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 a.
 
@@ -6182,15 +6345,15 @@ al. 3. Il rend sa décision en accord avec les organes d’évaluation compéten
 de l’art. 52 OPBio.
 117
 
-88
-
 RS 813.11
 
-O sur la réduction des risques liés aux produits chimiques
+89
+
+814.81
 
 1.4
 
-814.81
+Protection de l’équilibre écologique
 
 Emploi dans les zones de protection des eaux souterraines
 
@@ -6253,13 +6416,13 @@ Définition
 On entend par rodenticides des produits biocides appartenant au type de produits 14
 au sens de l’annexe 10 OPBio.
 
-89
+90
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 3.2
 
-Protection de l’équilibre écologique
+814.81
 
 Interdiction
 
@@ -6326,11 +6489,11 @@ Disposition transitoire
 aux exigences mentionnées au ch. 1.3, al. 1, let. a, peut être employé pour les usages
 détaillés au ch. 1.3, al. 3, let. b, s’il a été remis jusqu’au 30 juin 2005 et qu’il sera
 utilisé avant le 31 décembre 2011.
-90
+91
 
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 Annexe 2.5118
 (art. 3)
@@ -6385,6 +6548,9 @@ sur les voies ferrées et le long de celles-ci dans les zones S2 et Sh de protec
 
 des plantes ou des parties de plantes indésirables ou à influencer une croissance
 indésirable:
+
+118
+
 a.
 
 sur les toits et les terrasses;
@@ -6401,18 +6567,16 @@ d.
 
 sur les talus et les bandes de verdure le long des routes et des voies ferrées.
 
-118
-
 Mise à jour selon le ch. I 3 de l’O du 29 juin 2011 (RO 2011 3379), le ch. II al. 3 de l’O
 du 7 nov. 2012 (RO 2012 6161), le ch. 1 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs (RO 2013 4145) et le ch. 2 de l’annexe à l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
 119 RS 814.201
 120 La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
 
-91
+92
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 3 L’emploi de produits phytosanitaires dans les zones S2 et Sh de protection des eaux
 souterraines est régi par l’ordonnance du 12 mai 2010 sur les produits phytosanitaires121.
@@ -6455,8 +6619,6 @@ au sens des art. 4 à 6 permettant l’usage de produits phytosanitaires:
 
 121
 
-92
-
 a.
 
 pour le traitement du bois pouvant entraîner des dégâts aux forêts à la suite
@@ -6474,9 +6636,11 @@ l’infiltration et l’entraînement par ruissellement des produits;
 
 RS 916.161
 
-O sur la réduction des risques liés aux produits chimiques
+93
 
 814.81
+
+Protection de l’équilibre écologique
 
 c.
 
@@ -6535,13 +6699,13 @@ d’entreposage, sur les routes, les chemins et les places, sur les talus et les
 verdure le long des routes et des voies ferrées». Cette mention doit être rédigée en
 deux langues officielles au moins et être visible, bien lisible et indélébile.
 
-93
+94
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 3
 
-Protection de l’équilibre écologique
+814.81
 
 Obligation de rapporter
 
@@ -6550,11 +6714,12 @@ Obligation de rapporter
 employer ou qu’il veut éliminer entre les mains d’une personne habilitée à les reprendre, ou de les déposer dans un centre de collecte prévu à cet effet.
 2 En petites quantités, les produits phytosanitaires doivent être repris gratuitement.
 
-94
-
-O sur la réduction des risques liés aux produits chimiques
+95
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.6122
 (art. 3)
 
@@ -6598,11 +6763,9 @@ l’O du 4 nov. 2015 (RO 2015 4791) et le ch. 11 de l’annexe 6 de l’O du 4 d
 les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 123 RS 916.171
 
-95
+96
 
-814.81
-
-Protection de l’équilibre écologique
+O sur la réduction des risques liés aux produits chimiques
 
 Polluant
 
@@ -6629,6 +6792,8 @@ Mercure (Hg)
 1
 
 Zinc (Zn)
+
+814.81
 
 400**
 
@@ -6679,11 +6844,11 @@ benzo(a)pyrène, indéno(1,2,3-c,d)pyrène, dibenzo(a,h)anthracène et benzo(g,h
 utilisés dans l’exploitation de production, ni aux engrais provenant d’une exploitation pratiquant l’élevage d’animaux et qui sont remis directement aux utilisateurs
 finals. Les dispositions de l’art. 30a, al. 2, OEng, sont aussi réservées.
 
-96
+97
 
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 2.2.2 Engrais minéraux et produits tirés de matières animales
 La teneur en polluants des engrais minéraux et des produits tirés de matières animales ne doit pas dépasser les valeurs limites suivantes:
@@ -6751,11 +6916,11 @@ Restrictions
 
 où les plantes peuvent absorber l’azote. Si les conditions particulières de la production végétale nécessitent une fumure en dehors de ces périodes, l’épandage de ces
 engrais n’est autorisé que s’ils ne risquent pas de porter atteinte à la qualité des eaux.
-97
+98
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 2 L’épandage d’engrais liquides n’est autorisé que si le sol est apte à les absorber. Ils
 
@@ -6792,8 +6957,6 @@ Interdictions et exceptions
 
 124
 
-98
-
 a.
 
 dans des régions classées réserves naturelles en vertu de la législation fédérale ou cantonale, à moins que les prescriptions ou les conventions déterminantes en disposent autrement;
@@ -6816,9 +6979,11 @@ pour lesquels un espace réservé au cours d’eau n’a expressément pas été
 
 RS 814.201
 
-O sur la réduction des risques liés aux produits chimiques
+99
 
 814.81
+
+Protection de l’équilibre écologique
 
 fixé, conformément à l’art. 41a, al. 5, OEaux, se mesure à partir de la ligne
 du rivage et pour les autres cours d’eau et les plans d’eau à partir de la limite
@@ -6853,9 +7018,6 @@ parvenir dans le captage ou dans l’installation d’alimentation artificielle.
 ch. 3.3.1, al. 1 à 4, l’usage d’engrais en forêt et sur une bande de 3 m de large le long
 de la zone boisée peut être autorisé en dehors des zones de protection des eaux
 souterraines (art. 4 à 6), pour:
-
-4
-
 a.
 
 l’épandage de compost, de digestats solides et d’engrais minéraux:
@@ -6870,6 +7032,8 @@ b.
 l’épandage, sur les pâturages boisés, d’engrais de ferme, de compost et de
 digestats solides ainsi que d’engrais minéraux exempts d’azote.
 
+4
+
 Analyses effectuées par les autorités
 
 1 L’OFEV effectue, à des intervalles appropriés, des analyses de compost et de
@@ -6878,13 +7042,13 @@ digestats pour contrôler leur teneur en HAP, dioxines et furanes. Il publie un 
 
 125
 
+100
+
 La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
 
-99
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 des résultats de ses analyses et en fait part au préalable aux autorités cantonales, à
 l’OFAG et aux détenteurs des installations examinées.
@@ -6893,11 +7057,12 @@ l’OFAG et aux détenteurs des installations examinées.
 tives au sens du ch. 2.2.1, al. 3, et veillent à ce que le compost et les digestats ne
 soient pas remis si leur épandage peut présenter un danger pour la fertilité du sol.
 
-100
-
-O sur la réduction des risques liés aux produits chimiques
+101
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.7126
 (art. 3)
 
@@ -6963,6 +7128,8 @@ a.
 
 126
 
+102
+
 sur les routes nationales si:
 1. l’épandage de la saumure se fait à la machine selon la technique de la
 saumure ou du sel pré-humidifié, et que
@@ -6970,17 +7137,15 @@ saumure ou du sel pré-humidifié, et que
 Mise à jour selon le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015
 (RO 2015 2367).
 
-101
-
-814.81
-
-Protection de l’équilibre écologique
+O sur la réduction des risques liés aux produits chimiques
 
 2.
 
 b.
 
 3.2
+
+814.81
 
 leur carbone organique dissous (COD) est facilement biodégradable et
 sa concentration ne dépasse pas 20 grammes par kilogramme de saumure lors de l’utilisation de la technique de la saumure et 10 grammes
@@ -7026,11 +7191,12 @@ ces du domaine public, les conditions et les modalités de l’emploi de produit
 dégeler ou du recours à d’autres procédés pour lutter contre le verglas et la neige
 glissante.
 
-102
-
-O sur la réduction des risques liés aux produits chimiques
+103
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.8127
 (art. 3)
 
@@ -7084,9 +7250,6 @@ let. a.
 2 Sous réserve de l’annexe 1.17, l’interdiction au sens du ch. 2, al. 2, ne s’applique
 
 pas:
-
-127
-
 a.
 
 à l’importation de peintures et de vernis destinés au traitement des objets qui
@@ -7097,16 +7260,19 @@ b.
 à l’importation d’objets qui sont simplement valorisés ou réemballés en
 Suisse avant d’être entièrement exportés;
 
+127
+
+104
+
 Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. II al. 3 de l’O du
 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le
 1er sept. 2015 (RO 2015 2367).
 
-103
+O sur la réduction des risques liés aux produits chimiques
 
-814.81
 c.
 
-Protection de l’équilibre écologique
+814.81
 
 à la mise sur le marché de peintures et de vernis destinés au traitement des
 objets mentionnés à l’al. 3.
@@ -7124,11 +7290,12 @@ Dispositions transitoires
 La mise sur le marché, par le fabricant, de peintures et de vernis contenant du plomb
 ainsi que d’objets qui ont été traités avec ces peintures et ces vernis est encore autorisée jusqu’au 31 juillet 2006.
 
-104
-
-O sur la réduction des risques liés aux produits chimiques
+105
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.9128
 (art. 3)
 
@@ -7170,10 +7337,10 @@ Interdictions
 
 a.
 
+128
+
 la fabrication et la mise sur le marché, par le fabricant, de matières plastiques contenant du cadmium lorsque leur teneur en cadmium est égale ou
 supérieure à 0,01 % masse;
-
-128
 
 Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le
@@ -7194,11 +7361,11 @@ réception des véhicules à moteur à deux ou trois roues et abrogeant la direc
 92/61/CEE du Conseil, JO L 124 du 9.5.2002, p. 1; modifiée en dernier lieu par le R (CE)
 no 1137/2008, JO L 311 du 21.11.2008, p. 1.
 
-105
+106
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 b.
 
@@ -7250,16 +7417,16 @@ ainsi que,
 – les bracelets de montres, les bracelets, les masques et les serre-tête;
 f.
 
-106
-
 la mise sur le marché et l’emploi d’acrylamide (no CAS 79-06-1) ainsi que
 de substances et de préparations dont la teneur en acrylamide est égale ou
 supérieure à 0,1 % masse pour les applications d’étanchéisation, telles que
 l’injection, l’injection en profondeur, le rejointage ou le scellement.
 
-O sur la réduction des risques liés aux produits chimiques
+107
 
 814.81
+
+Protection de l’équilibre écologique
 
 1bis Les méthodes d’essai et d’analyse visant à contrôler le respect des valeurs limites
 au sens de l’al. 1, let. d et e, se conforment à l’annexe XVII, entrée 50, du règlement
@@ -7303,9 +7470,9 @@ couche intermédiaire d’un tuyau multicouches et est entièrement recouvert d�
 
 a.
 
-l’état de la technique ne permet pas d’assurer l’isolation thermique nécessaire avec d’autres matériaux;
-
 132
+
+l’état de la technique ne permet pas d’assurer l’isolation thermique nécessaire avec d’autres matériaux;
 
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
@@ -7317,11 +7484,11 @@ ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67
 dernier lieu par le règlement (UE) no 2015/326, JO L 58 du 3.3.2015, p. 43.
 133 RS 817.02
 
-107
+108
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 b.
 
@@ -7382,11 +7549,11 @@ mention suivante: «Les personnes déjà sensibilisées aux diisocyanates peuven
 développer des réactions allergiques en utilisant ce produit. – Il est conseillé aux
 personnes souffrant d’asthme, d’eczéma ou de réactions cutanées d’éviter le contact,
 y compris cutané, avec ce produit. – Ce produit ne peut pas être utilisé dans les lieux
-108
-
-O sur la réduction des risques liés aux produits chimiques
+109
 
 814.81
+
+Protection de l’équilibre écologique
 
 insuffisamment ventilés, sauf avec un masque de protection équipé d’un filtre antigaz adapté (de type A1 répondant à la norme EN 14387)».
 4 L’information visée à l’al. 1 et les mentions au sens des al. 2 et 3 doivent être
@@ -7429,9 +7596,6 @@ Dispositions transitoires
 d’importer au sens du ch. 2, al. 1, let. b, ne s’applique pas à
 
 l’importation:
-
-134
-
 a.
 
 de réfrigérateurs, de chauffe-eau et de réservoirs pour l’eau chaude qui contiennent des mousses synthétiques renfermant des chlorofluorocarbures partiellement halogénés (annexe 1.4), si ces appareils ont été fabriqués avant le
@@ -7449,13 +7613,15 @@ c.
 de mousses synthétiques intégrales qui ont été fabriquées avec des chlorofluorocarbures partiellement halogénés et qui servent à la sécurité, si elles
 ont été fabriquées avant le 1er janvier 2000.
 
+134
+
+110
+
 RS 930.111
 
-109
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 2 L’interdiction
 
@@ -7473,14 +7639,13 @@ pneumatiques à partir du 1er janvier 2010.
 ché de pneumatiques et de chapes de rechapage qui ont été fabriqués avant le
 1er janvier 2010.
 5 L’interdiction au sens du ch. 2, al. 1, let. ebis, ne s’applique pas aux objets qui ont
-
 été mis sur le marché pour la première fois avant le 1er septembre 2016.
 
-110
+111
 
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 Annexe 2.10135
 (art. 3)
@@ -7514,7 +7679,9 @@ est assimilée à la mise sur le marché d’installations.
 n’est pas relié de façon permanente à des conduites de distribution de froid ou de
 chaleur. Les appareils fixes sont considérés comme des appareils et non comme des
 installations.
-7 Le froid positif est une réfrigération avec une température d’évaporation (t0) supérieure ou égale à –10 °C et une température de condensation (tc) inférieure ou égale
+7 Le froid positif est une réfrigération avec une température d’évaporation (t0) supé-
+
+rieure ou égale à –10 °C et une température de condensation (tc) inférieure ou égale
 à +45 °C.
 8 Le froid négatif est une réfrigération avec une température d’évaporation (t0)
 supérieure ou égale à –33 °C et une température de condensation (tc) inférieure ou
@@ -7531,16 +7698,16 @@ d’exporter:
 
 135
 
-Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du
-7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le
-1er sept. 2015 (RO 2015 2367). Erratum du 18 sept. 2018, ne concerne que le texte italien
-(RO 2018 3215).
+112
 
-111
+Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du
+7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et le
+ch. I de l’O de l’OFEV du 27 sept. 2018, en vigueur depuis le 1er nov. 2018
+(RO 2018 3519).
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 a.
 
@@ -7614,11 +7781,11 @@ Exceptions
 
 l’importation et à l’exportation d’appareils faisant partie d’un ménage.
 
-112
-
-O sur la réduction des risques liés aux produits chimiques
+113
 
 814.81
+
+Protection de l’équilibre écologique
 
 2 Les interdictions au sens du ch. 2.1, al. 2, let. a à c, ne s’appliquent pas à la remise
 
@@ -7668,8 +7835,8 @@ sens du ch. 2.1, al. 3, pour une installation déterminée, si:
 a.
 
 l’état de la technique ne permet pas de respecter les normes
-SN EN 378-1:2008+A2:2012, SN EN 378-2:2008+A2:2012 et SN EN 3783:2008+A1:2012136 sans l’utilisation d’un fluide frigorigène stable dans
-l’air;
+SN EN 378-1:2017, SN EN 378-2:2017 et SN EN 378-3:2017136 sans
+l’utilisation d’un fluide frigorigène stable dans l’air;
 
 b.
 
@@ -7690,16 +7857,18 @@ concerne l’obtention d’une dérogation
 
 du ch. 2.2, al. 5, a été octroyée ne peut être utilisée que si son exploitant s’est assuré
 au préalable qu’une telle dérogation existe.
+
 136
 
-Ces normes peuvent être commandées auprès de l’Association suisse de normalisation
-(switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles peuvent aussi être consultées auprès de l’OFEV, Worblentalstrasse 68, 3063 Ittigen.
+114
 
-113
+Ces normes peuvent être commandées auprès de l’Association suisse de normalisation
+(SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles peuvent aussi être
+consultées gratuitement auprès de l’OFEV, Worblentalstrasse 68, 3063 Ittigen.
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 2 Toute personne qui met une telle installation sur le marché doit fournir gratui-
 
@@ -7756,16 +7925,15 @@ fluides frigorigènes stables dans l’air figurant à l’annexe A du Protocole
 doivent porter les indications suivantes:
 a.
 
-114
-
 le texte «contient des gaz à effet de serre fluorés relevant du Protocole de
 Kyoto»;
 
-O sur la réduction des risques liés aux produits chimiques
-
-b.
+115
 
 814.81
+b.
+
+Protection de l’équilibre écologique
 
 les noms chimiques abrégés des fluides frigorigènes stables dans l’air qui
 sont ou seront contenus dans les appareils et les installations, selon une
@@ -7833,11 +8001,11 @@ couche d’ozone
 3.2.1 Interdiction
 Il est interdit de remplir des appareils ou des installations de fluides frigorigènes
 appauvrissant la couche d’ozone.
-115
+116
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 3.2.2 Exceptions
 1 Sur demande motivée, l’OFEV peut octroyer des dérogations temporaires à l’inter-
@@ -7907,9 +8075,11 @@ b.
 
 une courte description des travaux effectués;
 
-116
+117
 
-O sur la réduction des risques liés aux produits chimiques
+814.81
+
+Protection de l’équilibre écologique
 
 c.
 
@@ -7918,8 +8088,6 @@ le résultat du contrôle d’étanchéité au sens du ch. 3.4;
 d.
 
 la quantité et le type de fluide frigorigène retiré;
-
-814.81
 
 e.
 
@@ -7995,13 +8163,13 @@ c.
 
 le livret d’entretien au sens du ch. 3.5.
 
-117
+118
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 7
 
-Protection de l’équilibre écologique
+814.81
 
 Dispositions transitoires
 
@@ -8018,13 +8186,13 @@ l’installation concernée ne peut être mise en place que jusqu’au 31 décem
 
 137
 
-118
-
 RO 2005 2917
+
+119
 
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 Annexe 2.11138
 (art. 3)
@@ -8066,9 +8234,6 @@ appareils ou des installations en contenant.
 Exceptions
 
 Les interdictions au sens du ch. 2.1 ne s’appliquent pas:
-
-138
-
 a.
 
 à la remise à des fins de valorisation;
@@ -8091,17 +8256,19 @@ recours à des agents d’extinction appauvrissant la couche d’ozone ou stable
 dans l’air; l’OFEV peut octroyer une dérogation temporaire aux détenteurs
 d’objets à protéger dans d’autres cas analogues.
 
+138
+
+120
+
 Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113) et le ch. II al. 2 de l’O
 du 1er juil. 2015, en vigueur depuis le 1er sept. 2016 (RO 2015 2367).
 
-119
-
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 3
 3.1
 
-Protection de l’équilibre écologique
+814.81
 
 Exportation
 Interdictions
@@ -8145,6 +8312,8 @@ Autorisation d’exportation
 d’ozone à raison d’un poids brut dépassant 20 kg doit déposer une demande d’autorisation d’exportation auprès de l’OFEV.
 2 La demande doit indiquer:
 
+139
+
 a.
 
 le nom et l’adresse du requérant;
@@ -8163,15 +8332,13 @@ exporté:
 4. la quantité prévue pour l’exportation, en kilogrammes,
 5. la confirmation au sens de l’al. 3, let. b.
 
-139
-
-120
-
 RS 632.10
 
-O sur la réduction des risques liés aux produits chimiques
+121
 
 814.81
+
+Protection de l’équilibre écologique
 
 3 Une autorisation d’exportation est octroyée si:
 
@@ -8221,6 +8388,8 @@ couche d’ozone.
 144
 145
 
+122
+
 RS 0.814.021
 RS 0.814.021.1
 RS 0.814.021.2
@@ -8229,14 +8398,12 @@ RS 0.814.021.4
 La liste de ces pays peut être consultée sur le site Internet de l’OFEV sous
 www.bafu.admin.ch > Thèmes > Produits chimiques > Dispositions et procédures.
 
-121
-
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 6
 6.1
 
-Protection de l’équilibre écologique
+814.81
 
 Appareils et installations contenant des agents d’extinction
 appauvrissant la couche d’ozone ou stables dans l’air
@@ -8308,11 +8475,11 @@ f.
 les quantités d’agents d’extinction réimportés après avoir été valorisés à
 l’étranger (ch. 2.2, let. c).
 
-122
-
-O sur la réduction des risques liés aux produits chimiques
+123
 
 814.81
+
+Protection de l’équilibre écologique
 
 2 Les données doivent être ventilées selon:
 
@@ -8359,11 +8526,11 @@ les quantités d’agents d’extinction stables dans l’air, en kilogrammes.
 
 être visible, bien lisible et indélébile.
 
-123
+124
 
 814.81
 
-Protection de l’équilibre écologique
+O sur la réduction des risques liés aux produits chimiques
 
 Annexe 2.12146
 (art. 3)
@@ -8446,14 +8613,14 @@ usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283).
 147 Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des
 dispositions législatives, réglementaires et administratives relatives à la classification,
 
-124
+125
 
-O sur la réduction des risques liés aux produits chimiques
+814.81
+
+Protection de l’équilibre écologique
 
 1.
 2.
-
-814.81
 
 R23, R26,
 H330, H331.
@@ -8522,12 +8689,13 @@ modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6
 (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; dans la version visée à l’annexe 2,
 ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim).
 
-125
+126
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
+
 b.
 
-Protection de l’équilibre écologique
+814.81
 
 la quantité et le potentiel d’effet de serre des substances stables dans l’air
 auxquelles il est fait recours ne dépassent pas ce qui est nécessaire selon
@@ -8561,14 +8729,15 @@ trois années précédentes; les données doivent être ventilées entre importa
 
 149
 
-126
-
 JO L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par le R (CE) no 219/2009, JO L 87
 du 31.3.2009, p. 109.
 
-O sur la réduction des risques liés aux produits chimiques
+127
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.13
 (art. 3)
 
@@ -8613,14 +8782,13 @@ L’ajout d’additifs aux combustibles est régi par l’annexe 5 de l’ordonn
 
 150
 
+128
+
 RS 814.318.142.1
 
-127
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
-
 Annexe 2.14151
 (art. 3)
 
@@ -8657,6 +8825,8 @@ Interdictions
 et des transformateurs renfermant des polluants.
 2 Il est en outre interdit d’employer:
 
+3
+
 a.
 
 des condensateurs renfermant des polluants et dont le poids total dépasse
@@ -8665,8 +8835,6 @@ des condensateurs renfermant des polluants et dont le poids total dépasse
 b.
 
 des transformateurs renfermant des polluants.
-
-3
 
 Contrôle
 
@@ -8685,11 +8853,11 @@ Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010, en vigueur depuis le 1e
 (RO 2011 113).
 152 RS 734.27
 
-128
-
-O sur la réduction des risques liés aux produits chimiques
+129
 
 814.81
+
+Protection de l’équilibre écologique
 
 3 L’autorité informée au sens de l’al. 2 ordonne si nécessaire la mise hors service ou
 
@@ -8698,12 +8866,11 @@ le remplacement des condensateurs mentionnés à l’al. 1 et leur élimination.
 
 de l’installation.
 
-129
+130
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
-
 Annexe 2.15153
 (art. 3)
 
@@ -8762,13 +8929,13 @@ déchets d’équipements électriques et électroniques, JOCE L 37 du 13.2.2003
 textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à
 l’adresse www.cheminfo.ch.
 
-130
+131
 
-O sur la réduction des risques liés aux produits chimiques
+814.81
 
 2
 
-814.81
+Protection de l’équilibre écologique
 
 Interdictions
 
@@ -8828,13 +8995,13 @@ piles et accumulateurs ainsi qu’aux déchets de piles et d’accumulateurs et 
 directive 2006/66/CE du Parlement européen et du Conseil, des règles relatives au marquage de la capacité des piles secondaires (rechargeables) et accumulateurs portables et
 des piles et accumulateurs automobiles, JO L 313 du 30.11.2010, p. 3.
 
-131
+132
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 4.2
 
-Protection de l’équilibre écologique
+814.81
 
 Points de vente et publicité
 
@@ -8898,13 +9065,13 @@ pour les piles mises sur le marché (piles soumises à la taxe):
 
 157
 
-132
-
 RS 814.610
 
-O sur la réduction des risques liés aux produits chimiques
+133
 
 814.81
+
+Protection de l’équilibre écologique
 
 a.
 
@@ -8970,13 +9137,13 @@ de déchets doivent communiquer à l’organisation, selon ses prescriptions, au
 tard le 30 avril de chaque année, les quantités de piles reprises en Suisse qu’elles ont
 valorisées ou exportées l’année précédente en vue d’une élimination.
 
-133
+134
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 6.4
 
-Protection de l’équilibre écologique
+814.81
 
 Echéance de la taxe et délai de paiement
 
@@ -9041,11 +9208,11 @@ des piles.
 
 Ce contrat fixe notamment le pourcentage du produit de la taxe que l’organisation
 
-134
-
-O sur la réduction des risques liés aux produits chimiques
+135
 
 814.81
+
+Protection de l’équilibre écologique
 
 peut affecter à ses propres activités, et règle les conditions et les effets d’une résiliation anticipée.
 3 L’organisation doit confier la vérification des comptes à des tiers indépendants.
@@ -9116,13 +9283,14 @@ une décision de taxation.
 
 procédures se fondent sur les dispositions de la procédure administrative
 fédérale.
-135
 
-814.81
+136
+
+O sur la réduction des risques liés aux produits chimiques
 
 7
 
-Protection de l’équilibre écologique
+814.81
 
 Dispositions transitoires
 
@@ -9176,11 +9344,12 @@ et aux piles portables rechargeables, ni aux véhicules et aux appareils qui en 
 
 supérieur à 5 kg qui ont été mises sur le marché avant le 1er janvier 2012.
 
-136
-
-O sur la réduction des risques liés aux produits chimiques
+137
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.16158
 (art. 3)
 
@@ -9222,9 +9391,10 @@ no 1272/2008159 ou selon les critères de l’annexe II, partie A, de la directi
 
 Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le
-ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et le ch. I de l’O de l’OFEV du
-27 oct. 2016 (RO 2016 4051) et le ch. I de l’O du 25 oct. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 5963). Erratum du 20 juin 2017 (RO 2017 3541).
+ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O de l’OFEV du
+27 oct. 2016 (RO 2016 4051), du 25 oct. 2017 (RO 2017 5963) et du 27 sept. 2018,
+en vigueur depuis le 1er nov. 2018 (RO 2018 3519). Erratum du 20 juin 2017
+(RO 2017 3541).
 159 R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la
 classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et
 abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006,
@@ -9235,11 +9405,11 @@ rapprochement des dispositions législatives, réglementaires et administratives
 membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE)
 no 1272/2008, JO L 83 du 30.3.2011, p. 1.
 
-137
+138
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 du règlement (CE) no 1272/2008 ou la mention R43 conformément à l’appendice III
 de la directive 67/548/CEE161.
@@ -9299,15 +9469,15 @@ Interdictions
 nant du cadmium.
 161
 
-138
-
 Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des
 dispositions législatives, réglementaires et administratives relatives à la classification,
 l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
 
-O sur la réduction des risques liés aux produits chimiques
+139
 
 814.81
+
+Protection de l’équilibre écologique
 
 2 La mise sur le marché d’équipements électriques et électroniques est régie par
 
@@ -9351,9 +9521,6 @@ aux pièces de rechange pour des objets cadmiés.
 3 D’entente avec l’OFSP, l’OFEV peut, sur demande motivée, octroyer des déroga-
 
 tions pour d’autres objets:
-
-3
-
 a.
 
 si, selon l’état de la technique, on ne connaît pas encore de substitut non cadmié; et
@@ -9362,6 +9529,8 @@ b.
 
 si la quantité de cadmium appliquée ne dépasse pas ce qui est nécessaire
 pour employer l’objet conformément à l’usage prévu.
+
+3
 
 Cadmium dans des objets zingués
 
@@ -9379,11 +9548,11 @@ la teneur en cadmium du zinc appliqué dépasse la valeur fixée à l’al. 1.
 
 nés ou emballés différemment en Suisse et sont ensuite entièrement réexportés.
 
-139
+140
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
-
-Protection de l’équilibre écologique
 
 5 La mise sur le marché de véhicules, de matériaux ou de composants pour véhicules
 
@@ -9430,11 +9599,11 @@ mis en bouche par des enfants dans des conditions d’utilisation normales ou ra
 bois ou d’équipements électriques ou électroniques contenant du plomb ou des
 composés de plomb est régie par le ch. 4 ainsi que par les annexes 2.8, 2.17 et 2.18.
 
-140
-
-O sur la réduction des risques liés aux produits chimiques
+141
 
 814.81
+
+Protection de l’équilibre écologique
 
 3ter.3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées
 alimentaires et les objets usuels (ODAlOUs)162
@@ -9491,9 +9660,6 @@ aux batteries portables au zinc-carbure et aux piles boutons.
 
 2 L’interdiction au sens du ch. 3ter.2, al. 1, ne s’applique pas non plus:
 
-162
-163
-
 a.
 
 aux objets non enduits contenant du plomb, dès lors qu’il peut être démontré
@@ -9508,19 +9674,22 @@ le taux de libération spécifié à la let. a n’est pas dépassé et si le re
 est suffisant pour assurer que le taux de libération n’est pas dépassé pendant
 une période d’au moins deux ans d’utilisation de cet article dans des conditions normales ou raisonnablement prévisibles.
 
+162
+163
+
+142
+
 RS 817.02
 Directive 69/493/CEE du Conseil du 15 décembre 1969 concernant le rapprochement des
 législations des États membres relatives au verre cristal, JO L 326 du 29.12.1969, p. 36;
 modifiée en dernier lieu par la directive 2006/96/CE, JO L 363 du 20.12.2006, p. 81.
 
-141
-
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 4
 4.1
 
-Protection de l’équilibre écologique
+814.81
 
 Métaux lourds dans des emballages
 Définitions
@@ -9580,17 +9749,17 @@ déchets d’emballages164, ainsi que de l’état de la technique.
 
 164
 
-142
-
 JOCE L 365 du 31.12.1994, p. 10. Les textes des actes de l’UE mentionnés dans la
 présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
 
-O sur la réduction des risques liés aux produits chimiques
+143
+
+814.81
 
 5
 5.1
 
-814.81
+Protection de l’équilibre écologique
 
 Métaux lourds dans des véhicules
 Définitions
@@ -9645,17 +9814,16 @@ relative aux véhicules hors d’usage, version du JO L 269 du 21.10.2000, p. 34
 systèmes, des composants et des entités techniques destinés à ces véhicules, JO L 263 du
 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2015/45, JO L 9 du
 15.1.2015, p. 1.
-167 Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000
-relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier
-lieu par la directive (UE) 2016/774, JO L 128 du 19.5.2016, p. 4.
+167 Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier lieu
+par la directive (UE) 2017/2096, JO L 299 du 16.11.2017, p. 24.
 
-143
+144
 
-814.81
+O sur la réduction des risques liés aux produits chimiques
 
 5.4
 
-Protection de l’équilibre écologique
+814.81
 
 Etiquetage spécial
 
@@ -9708,15 +9876,15 @@ sur le marché en vertu de l’al. 2.
 169
 170
 
-144
-
 Voir la note du ch. 5.3, al. 1.
 Voir la note du ch. 5.3, al. 1.
 Voir la note relative au ch. 5.3, al. 1.
 
+145
+
 814.81
 
-O sur la réduction des risques liés aux produits chimiques
+Protection de l’équilibre écologique
 
 Annexe 2.17171
 (art. 3)
@@ -9784,20 +9952,21 @@ a.
 
 171
 
+146
+
 si les dépassements des valeurs limites ne sont pas dus à la matière première
 secondaire, et
 
 Mise à jour selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
 (RO 2008 561).
 
-145
+O sur la réduction des risques liés aux produits chimiques
 
-814.81
 b.
 
 4
 
-Protection de l’équilibre écologique
+814.81
 
 si les matériaux en bois ne contiennent pas les substances mentionnées en
 plus grande quantité que ce qui est techniquement requis pour leur fabrication ou nécessaire pour les employer conformément à l’usage prévu.
@@ -9806,11 +9975,12 @@ Disposition transitoire
 
 Les interdictions au sens du ch. 2 entrent en vigueur le 1er août 2006.
 
-146
-
-O sur la réduction des risques liés aux produits chimiques
+147
 
 814.81
+
+Protection de l’équilibre écologique
+
 Annexe 2.18172
 (art. 3)
 
@@ -9850,19 +10020,20 @@ sous son propre nom ou sa propre marque.
 172
 
 Introduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour selon le
-ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et le ch. I de l’O de l’OFEV du
-27 oct. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 4051).
+ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O de l’OFEV du
+27 oct. 2016 et du 27 sept. 2018, en vigueur depuis le 1er nov. 2018
+(RO 2018 3519).
 173 Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la
 limitation de l’utilisation de certaines substances dangereuses dans les équipements
 électriques et électroniques, version du JO L 174 du 1.7.2011, p. 88.
 
-147
+148
 
 814.81
 
-2
+O sur la réduction des risques liés aux produits chimiques
 
-Protection de l’équilibre écologique
+2
 
 Interdictions
 
@@ -9946,13 +10117,12 @@ limitation de l’utilisation de certaines substances dangereuses dans les équi
 directive déléguée (UE) 2016/1029, JO L 168 du 25.6.2016, p. 15.
 175 Voir la note relative au ch. 1, al. 1.
 
-148
-
-O sur la réduction des risques liés aux produits chimiques
-
-c.
+149
 
 814.81
+c.
+
+Protection de l’équilibre écologique
 
 aux équipements électriques et électroniques, aux câbles et aux pièces détachées qui contiennent des substances énumérées aux annexes III et IV de la
 directive 2011/65/UE176 pour les applications qui y sont mentionnées.
@@ -9991,25 +10161,26 @@ gences de la présente annexe sont respectées lors de la production en série. 
 dûment tenu compte des modifications de la conception ou des caractéristiques de
 l’équipement ainsi que des modifications des normes harmonisées ou des spécifications techniques par rapport auxquelles la conformité d’un équipement électrique ou
 électronique est déclarée.
+
+176
+
+Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la
+limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la
+directive déléguée (UE) 2018/742, JO L 123 du 18.5.2018, p. 112.
+177 D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre
+commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
+178 Voir la note du ch. 1, al. 1.
+
+150
+
+O sur la réduction des risques liés aux produits chimiques
+
+814.81
+
 6 Le fabricant doit conserver la documentation technique et la déclaration de con-
 
 formité pendant dix ans à partir de la mise sur le marché de l’équipement électrique
 ou électronique.
-
-176
-177
-
-Voir la note relative au ch. 2, al. 1.
-D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre
-commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
-178 Voir la note du ch. 1, al. 1.
-
-149
-
-814.81
-
-Protection de l’équilibre écologique
-
 7 Le fabricant d’un équipement électrique ou électronique doit s’assurer en outre
 
 que:
@@ -10070,16 +10241,16 @@ l’emballage ou dans la documentation jointe à l’équipement. En cas d’imp
 d’un équipement d’un pays membre de l’Union européenne (UE) ou de l’Association européenne de libre-échange (AELE), il est possible d’indiquer le nom, la
 marque commerciale ou la marque déposée et l’adresse de contact de l’opérateur
 économique responsable dans l’UE ou l’AELE.
+151
+
+814.81
+
+Protection de l’équilibre écologique
+
 4 L’importateur doit tenir la déclaration UE de conformité selon l’art. 13 de la direc-
 
 tive 2011/65/UE à la disposition de l’autorité cantonale compétente pendant de dix
 ans à partir de la mise sur le marché de l’équipement électrique ou électronique; il
-150
-
-O sur la réduction des risques liés aux produits chimiques
-
-814.81
-
 doit veiller à ce que la documentation technique puisse lui être présentée sur demande.
 5 L’importateur qui considère ou a des raisons de croire qu’un équipement électrique
 
@@ -10123,6 +10294,12 @@ l’équipement en question; il doit en informer immédiatement l’autorité ca
 compétente, en fournissant des précisions, notamment sur la non-conformité et toute
 mesure corrective adoptée.
 
+152
+
+814.81
+
+O sur la réduction des risques liés aux produits chimiques
+
 5
 
 Présomption de conformité
@@ -10134,12 +10311,6 @@ peut être fourni sont conformes aux exigences de la présente annexe.
 2 Les matériaux, composants et équipements électriques et électroniques sont pré-
 
 sumés conformes aux exigences de la présente annexe:
-151
-
-814.81
-
-Protection de l’équilibre écologique
-
 a.
 
 s’ils ont fait l’objet d’essais ou de mesures démontrant leur conformité avec
@@ -10184,7 +10355,6 @@ Dispositions transitoires
 a.
 
 179
-180
 
 aux équipements suivants, s’ils ont été mis sur le marché pour la première
 fois en Suisse ou dans un Etat membre de l’Union européenne (UE) ou de
@@ -10197,31 +10367,32 @@ Dispositifs médicaux
 Instruments de contrôle et de surveillance
 Dispositifs médicaux de diagnostic in vitro
 Instruments de contrôle et de surveillance industriels
-Equipements qui ne relevaient pas du champ d’application
-de la directive 2002/95/CE180 mais qui ne respecteraient
-pas les exigences de la directive 2011/65/UE181
-(art. 2, al. 2, de la directive 2011/65/UE)
 
 22 juillet 2014
 22 juillet 2014
 22 juillet 2016
 22 juillet 2017
-22 juillet 2019
 
 Voir la note du ch. 1, al. 1.
-Directive 2002/95/CE du Parlement européen et du Conseil du 27 janvier 2003 relative
-aux déchets d’équipements électriques et électroniques, JO L 37 du 13.2.2003, p. 19;
-modifiée en dernier lieu par la décision 2011/534/UE, JO L 234 du 10.9.2011, p. 44;
-abrogée par la directive 2011/65/UE, JO L 174 du 1.7.2011, p. 88.
-181 Voir la note relative au ch. 1, al. 1.
 
-152
+153
 
-O sur la réduction des risques liés aux produits chimiques
+814.81
 
 b.
 
-814.81
+Protection de l’équilibre écologique
+
+Equipement
+
+Date
+
+Equipements qui ne relevaient pas du champ d’application
+de la directive 2002/95/CE180 mais qui ne respecteraient
+pas les exigences de la directive 2011/65/UE181
+(art. 2, al. 2, de la directive 2011/65/UE)
+
+22 juillet 2019
 
 aux autres équipements électriques et électroniques qui ont été mis sur le
 marché pour la première fois en Suisse ou dans un Etat membre de l’Union
@@ -10269,13 +10440,28 @@ marché pour la première fois en Suisse ou dans un Etat membre de l’Union eur
 1er juillet 2016, à condition que ce réemploi s’effectue dans le cadre de systèmes de
 récupération interentreprises en circuit fermé et contrôlables et que le réemploi des
 pièces soit notifié aux consommateurs.
-5 Les al. 1, let. a, 3 et 4 ne s’appliquent pas aux équipements électriques et électroniques, câbles et pièces détachées qui contiennent de l’hexabromobiphényle ou des
-diphényléthers polybromés à l’exception du décabromodiphényléther.
 
-153
+180
+
+Directive 2002/95/CE du Parlement européen et du Conseil du 27 janvier 2003 relative
+aux déchets d’équipements électriques et électroniques, JO L 37 du 13.2.2003, p. 19;
+modifiée en dernier lieu par la décision 2011/534/UE, JO L 234 du 10.9.2011, p. 44;
+abrogée par la directive 2011/65/UE, JO L 174 du 1.7.2011, p. 88.
+181 Voir la note relative au ch. 1, al. 1.
+
+154
+
+O sur la réduction des risques liés aux produits chimiques
 
 814.81
 
-154
+5 Les al. 1, let. a, 3 et 4 ne s’appliquent pas aux équipements électriques et électroniques, câbles et pièces détachées qui contiennent de l’hexabromobiphényle ou des
+diphényléthers polybromés à l’exception du décabromodiphényléther.
+
+155
+
+814.81
+
+156
 
 Protection de l’équilibre écologique
