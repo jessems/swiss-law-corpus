@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20180101-de-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20181101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vermeidung und die Entsorgung von Abfällen
 (Abfallverordnung, VVEA)
-vom 4. Dezember 2015 (Stand am 1. Januar 2018)
+vom 4. Dezember 2015 (Stand am 1. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30a Buchstabe c, 30b Absatz 1, 30c Absatz 3, 30d
@@ -224,10 +224,12 @@ c.
 
 übrige Abfallanlagen auf ihrem Gebiet, in denen jährlich mehr als 100 t Abfälle entsorgt werden.
 
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann die Abfallarten nach Anhang 1 den technischen Entwicklungen anpassen.
-3 Die Kantone erstatten dem BAFU alle fünf Jahre Bericht über Betrieb und Zustand
-der Deponien auf ihrem Gebiet. Der Bericht enthält insbesondere folgende Angaben:
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
 
+kation kann die Abfallarten nach Anhang 1 den technischen Entwicklungen anpassen.
+3 Die Kantone erstatten dem BAFU auf Verlangen Bericht über Betrieb und Zustand
+
+der Deponien auf ihrem Gebiet.8 Der Bericht enthält insbesondere folgende Angaben:
 a.
 
 Menge und Art der abgelagerten Abfälle sowie Restvolumen bestehender
@@ -266,10 +268,13 @@ Arbeitswelt dafür, dass bei der Aus- und Weiterbildung von Personen, die Tätig
 Technik vermittelt wird.
 
 7
+8
 
 4
 
 Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3515).
 
 Abfallverordnung
 
@@ -297,6 +302,7 @@ Art. 11
 Massnahmen wie der Sensibilisierung und Information von Bevölkerung und Unternehmen. Sie arbeiten dabei mit den betroffenen Organisationen der Wirtschaft
 zusammen.
 2 Wer Produkte herstellt, muss die Produktionsprozesse nach dem Stand der Technik
+
 so ausgestalten, dass möglichst wenig Abfälle anfallen und die anfallenden Abfälle
 möglichst wenig Stoffe enthalten, welche die Umwelt belasten.
 
@@ -344,7 +350,6 @@ nicht betriebsspezifische Sonderabfälle bis zu 20 kg pro Anlieferung aus Untern
 
 gen Infrastruktur, insbesondere für die Einrichtung von Sammelstellen. Wenn nötig
 sorgen sie ausserdem für die Durchführung regelmässiger Sammlungen.
-
 4 Die Inhaberinnen und Inhaber von Abfällen aus Unternehmen mit 250 oder mehr
 
 Vollzeitstellen müssen verwertbare Anteile ihrer Abfälle, die von der Zusammensetzung her mit Siedlungsabfällen vergleichbar sind, so weit wie möglich und sinnvoll
@@ -370,9 +375,9 @@ die Verwertung nicht durch andere Vorschriften des Bundesrechts untersagt
 ist.
 
 2 Biogene Abfälle, die nicht nach Absatz 1 verwertet werden müssen, sind so weit
+
 wie möglich und sinnvoll rein energetisch zu verwerten oder in geeigneten Anlagen
 thermisch zu behandeln. Dabei ist deren Energiegehalt zu nutzen.
-
 Art. 15
 
 Phosphorreiche Abfälle
@@ -381,15 +386,13 @@ Phosphorreiche Abfälle
 
 gen oder aus der Asche aus der thermischen Behandlung von solchem Klärschlamm
 ist Phosphor zurückzugewinnen und stofflich zu verwerten.
-
 2 In Tier- und Knochenmehl enthaltener Phosphor ist stofflich zu verwerten, soweit
 
 das Tier- und Knochenmehl nicht als Futtermittel verwendet wird.
-
 3 Soll der phosphorhaltige Rückstand als Dünger verwendet werden, so sind bei der
 
 Rückgewinnung des Phosphors Schadstoffe so weit zu entfernen, dass der Dünger
-die Anforderungen von Anhang 2.6 Ziffer 2.2 ChemRRV8 erfüllt.9
+die Anforderungen von Anhang 2.6 Ziffer 2.2 ChemRRV9 erfüllt.10
 Art. 16
 
 Angaben zur Entsorgung von Bauabfällen
@@ -401,8 +404,8 @@ und Menge der anfallenden Abfälle und über die vorgesehene Entsorgung machen,
 wenn:
 a.
 
-8
 9
+10
 
 6
 
@@ -461,8 +464,7 @@ andere Abfälle.
 
 2 Soweit die Trennung der übrigen Bauabfälle auf der Baustelle betrieblich nicht
 
-möglich ist, sind die Abfälle in geeigneten Anlagen zu trennen.10
-
+möglich ist, sind die Abfälle in geeigneten Anlagen zu trennen.11
 3 Die Behörde kann eine weitergehende Trennung verlangen, wenn dadurch zusätz-
 
 liche Anteile der Abfälle verwertet werden können.
@@ -473,7 +475,6 @@ Abgetragener Ober- und Unterboden
 1 Abgetragener Ober- und Unterboden ist möglichst vollständig zu verwerten, wenn
 
 er:
-
 a.
 
 sich aufgrund seiner Eigenschaften für die vorgesehene Verwertung eignet;
@@ -481,7 +482,7 @@ sich aufgrund seiner Eigenschaften für die vorgesehene Verwertung eignet;
 b.
 
 die Richtwerte nach den Anhängen 1 und 2 der Verordnung vom 1. Juli
-199811 über Belastungen des Bodens (VBBo) einhält; und
+199812 über Belastungen des Bodens (VBBo) einhält; und
 
 c.
 
@@ -491,8 +492,8 @@ weder Fremdstoffe noch invasive gebietsfremde Organismen enthält.
 
 7 VBBo umzugehen.
 
-10
 11
+12
 
 Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
 SR 814.12
@@ -546,7 +547,7 @@ d.
 
 bei Tiefbauarbeiten auf dem durch Abfälle belasteten Standort, auf dem das
 Material anfällt, sofern eine allenfalls notwendige Behandlung des Materials
-auf dem belasteten Standort erfolgt; vorbehalten bleibt Artikel 3 der Altlasten-Verordnung vom 26. August 199812 (AltlV).
+auf dem belasteten Standort erfolgt; vorbehalten bleibt Artikel 3 der Altlasten-Verordnung vom 26. August 199813 (AltlV).
 
 3 Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2
 
@@ -557,7 +558,7 @@ a.
 
 als Baustoff auf Deponien der Typen C–E; oder
 
-b.13 im Rahmen der Sanierung der Altlast, auf der das Material anfällt; eine dafür
+b.14 im Rahmen der Sanierung der Altlast, auf der das Material anfällt; eine dafür
 allenfalls notwendige Behandlung des Materials muss auf oder direkt neben
 der Altlast erfolgen.
 Art. 20
@@ -570,13 +571,12 @@ Mischabbruch und Ziegelbruch ist möglichst vollständig als Rohstoff für die H
 2 Ausbauasphalt mit einem Gehalt von mehr als 250 mg PAK pro kg darf nicht
 
 verwertet werden.
-
 3 Betonabbruch ist möglichst vollständig als Rohstoff für die Herstellung von Bau-
 
 stoffen oder als Baustoff auf Deponien zu verwerten.
 
-12
 13
+14
 
 8
 
@@ -602,6 +602,7 @@ Strassensammlerschlämme und –wischgut
 Strassensammlerschlämmen und aus Strassenwischgut mit überwiegend
 mineralischer Zusammensetzung sind verwertbare Anteile wie Splitt, Sand und Kies
 abzutrennen und stofflich zu verwerten.
+
 2 Die restlichen Anteile von Strassenwischgut nach Absatz 1 sowie anderes Stras-
 
 senwischgut, das Siedlungsabfälle oder Abfälle vergleichbarer Zusammensetzung
@@ -609,10 +610,10 @@ oder einen hohen biogenen Anteil enthält, müssen in geeigneten Anlagen thermis
 behandelt werden.
 Art. 23
 
-Elektroofenschlacke14
+Elektroofenschlacke15
 
 Elektroofenschlacke darf mit Zustimmung der kantonalen Behörde nur verwertet
-werden, wenn:15
+werden, wenn:16
 a.
 
 die Verwertung im Rahmen von Bauarbeiten in hydraulisch oder bituminös
@@ -632,14 +633,14 @@ Verwertung von Abfällen bei der Herstellung von Zement und Beton
 als Zumahl- oder Zuschlagstoffe bei der Herstellung von Zement und Beton verwendet werden, wenn sie die Anforderungen nach Anhang 4 erfüllen. Als Rohmaterial oder als Brennstoffe dürfen jedoch keine gemischten Siedlungsabfälle und keine
 gemischt gesammelten und nachträglich sortierten Siedlungsabfälle verwendet
 werden.
-
 2 Stäube aus der Abluftfilterung von Anlagen zur Herstellung von Zementklinker
+
 müssen als Zumahlstoffe beim Mahlen von Zementklinker oder als Zuschlagstoffe
 bei der Herstellung von Zement verwertet werden. Dabei darf der Schwermetallgehalt des hergestellten Zements die Grenzwerte nach Anhang 4 Ziffer 3.2 nicht
 überschreiten.
 
-14
 15
+16
 
 Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
 Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
@@ -653,21 +654,21 @@ Schutz des ökologischen Gleichgewichts
 4. Abschnitt: Ablagerung von Abfällen
 Art. 25
 
-Allgemeine Vorschriften16
+Allgemeine Vorschriften17
 
 1 Abfälle dürfen auf Deponien nur abgelagert werden, wenn sie die Anforderungen
 
 nach Anhang 5 erfüllen. Die Errichtungs- und die Betriebsbewilligung können
 weitergehende Beschränkungen enthalten.
-
 2 Wenn Deponien aus mehreren mit baulichen Massnahmen abgegrenzten Kompar-
 
 timenten bestehen, gelten für jedes Kompartiment die für den jeweiligen Typ massgeblichen Anforderungen an die Abfälle zur Ablagerung.
+3 Flüssige,
 
-3 Flüssige, explosive, infektiöse und brennbare Abfälle dürfen nicht abgelagert
+explosive, infektiöse und brennbare Abfälle dürfen nicht abgelagert
+
 werden.
-
-Art. 25a17
+Art. 25a18
 
 Quecksilberabfälle
 
@@ -694,12 +695,12 @@ Betrieb
 
 1 Inhaberinnen und Inhaber von Abfallanlagen müssen:
 
-a.18 die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen
+a.19 die Anlagen so betreiben, dass möglichst keine schädlichen oder lästigen
 Einwirkungen auf die Umwelt entstehen;
 
-16
 17
 18
+19
 
 10
 
@@ -759,6 +760,7 @@ Art. 28
 
 ten einhält.
 2 Stellt sie Mängel fest, fordert sie die Inhaberin oder den Inhaber der Anlage auf,
+
 diese innert angemessener Frist zu beheben.
 
 2. Abschnitt: Zwischenlager
@@ -822,7 +824,6 @@ gär- und fäulnisfähigen Abfällen und auf Deponien der Typen C–E.
 
 schenlagerung von zur thermischen Behandlung vorgesehenen, nicht zu Ballen
 gepressten, gär- und fäulnisfähigen Abfällen bewilligen.
-
 4 Auf Zwischenlager, die auf Deponien errichtet werden, dürfen folgende Abfälle
 
 zwischengelagert werden:
@@ -875,7 +876,6 @@ Betrieb
 1 In Anlagen zur thermischen Behandlung von Abfällen dürfen nur Abfälle behan-
 
 delt werden, die sich für das angewendete thermische Verfahren eignen.
-
 2 Inhaberinnen und Inhaber von Anlagen müssen diese so betreiben, dass:
 
 a.
@@ -949,12 +949,11 @@ Betrieb
 
 annehmen, dürfen nur biogene Abfälle verrottet oder vergärt werden, die sich aufgrund ihrer Eigenschaften, insbesondere ihrer Nähr- und Schadstoffgehalte, für das
 entsprechende Verfahren und für die Verwertung als Dünger im Sinne von Artikel 5
-der Dünger-Verordnung vom 10. Januar 200119 (DüV) eignen. Ausgenommen vom
+der Dünger-Verordnung vom 10. Januar 200120 (DüV) eignen. Ausgenommen vom
 Erfordernis der Eignung als Dünger sind Abfälle, die in Anlagen zur Co-Vergärung
 in Abwasserreinigungsanlagen vergärt werden.
-2 Verpackte
+2 Verpackte biogene Abfälle dürfen in Kompostierungs- und Vergärungsanlagen
 
-biogene Abfälle dürfen in Kompostierungs- und Vergärungsanlagen
 nach Absatz 1 ausserhalb von Abwasserreinigungsanlagen nur verrottet oder vergärt
 werden, wenn:
 a.
@@ -966,8 +965,7 @@ b.
 die Verpackung vor oder während der Verrottung oder Vergärung möglichst
 vollständig entfernt wird.
 
-3 Im Übrigen gelten die Vorschriften der DüV und der ChemRRV20 betreffend
-
+3 Im Übrigen gelten die Vorschriften der DüV und der ChemRRV21 betreffend
 Kompost und Gärgut.
 
 5. Abschnitt: Deponien
@@ -999,8 +997,8 @@ Typ E für Abfälle gemäss Anhang 5 Ziffer 5.
 
 2 Deponien dürfen Kompartimente verschiedener Typen gemäss Absatz 1 enthalten.
 
-19
 20
+21
 
 14
 
@@ -1021,7 +1019,6 @@ Standort und Bauwerk von Deponien
 1 Für den Standort und das Bauwerk von Deponien gelten die Anforderungen nach
 
 Anhang 2.
-
 2 Deponien des Typs E dürfen nicht unterirdisch errichtet werden. Andere Deponien
 
 dürfen mit Zustimmung des BAFU unterirdisch errichtet werden, wenn:
@@ -1071,7 +1068,6 @@ c.
 Typ D und Typ E: 300 000 m3.
 
 2 Wenn Deponien aus Kompartimenten verschiedener Typen bestehen, so ist für die
-
 Mindestgrösse der ganzen Deponie der Kompartimentstyp mit dem grössten nutzbaren Mindestvolumen massgebend.
 3 Die kantonalen Behörden können mit Zustimmung des BAFU die Errichtung von
 
@@ -1083,7 +1079,6 @@ Bewilligungspflicht
 1 Wer eine Deponie oder ein Kompartiment errichten will, benötigt eine Errich-
 
 tungsbewilligung der kantonalen Behörde.
-
 2 Wer eine Deponie oder ein Kompartiment betreiben will, benötigt eine Betriebs-
 
 bewilligung der kantonalen Behörde.
@@ -1144,6 +1139,7 @@ c.
 ein Vorprojekt für den Abschluss vorliegt und der Nachweis über die Deckung der Kosten für den Abschluss gemäss Vorprojekt und für die voraussichtlich notwendige Nachsorge erbracht ist.
 
 2 Sie prüft die Einhaltung von Absatz 1 Buchstabe a anhand einer Dokumentation
+
 des Gesuchstellers und mittels einer Kontrolle des Deponiebauwerks vor Ort.
 3 Die Behörde legt in der Betriebsbewilligung fest:
 
@@ -1193,8 +1189,8 @@ Art. 41
 1 Die Inhaberinnen und Inhaber von Deponien müssen das gefasste Sickerwasser
 
 mindestens zweimal jährlich untersuchen.
-
 2 Sie müssen auch das Grundwasser mindestens zweimal jährlich untersuchen, wenn
+
 eine Überwachung zum Schutz der Gewässer aufgrund der hydrogeologischen
 Verhältnisse erforderlich ist. Für Deponien des Typs A ist eine Überwachung des
 Grundwassers nur erforderlich, wenn sie über nutzbaren unterirdischen Gewässern
@@ -1282,7 +1278,6 @@ Zuständigkeiten von Bund und Kantonen
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
-
 2 Wenden
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der
@@ -1293,7 +1288,7 @@ Art. 45
 Geoinformation
 
 Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200821 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200822 als Fachstelle des Bundes bezeichnet ist.
 Art. 46
 
 Vollzugshilfe des BAFU
@@ -1303,7 +1298,7 @@ der Technik der Abfallentsorgung, eine Vollzugshilfe. Es arbeitet dabei mit den
 betroffenen Bundesstellen, den Kantonen und den betroffenen Organisationen der
 Wirtschaft zusammen.
 
-21
+22
 
 18
 
@@ -1318,7 +1313,7 @@ Art. 47
 
 Aufhebung eines anderen Erlasses
 
-Die Technische Verordnung vom 10. Dezember 199022 über Abfälle wird aufgehoben.
+Die Technische Verordnung vom 10. Dezember 199023 über Abfälle wird aufgehoben.
 Art. 48
 
 Änderung anderer Erlasse
@@ -1334,11 +1329,11 @@ Siedlungsabfälle
 2 Bis zum 31. Dezember 2018 gelten als Siedlungsabfälle die aus Haushalten stam-
 
 menden Abfälle sowie andere Abfälle vergleichbarer Zusammensetzung.
-Art. 50
+Art. 5024
 
 Berichterstattung
 
-Die Pflicht zur Berichterstattung nach Artikel 6 gilt ab dem 1. Januar 2019.
+Die Pflicht zur Berichterstattung nach Artikel 6 gilt ab dem 1. Januar 2021.
 Art. 51
 
 Phosphorreiche Abfälle
@@ -1352,7 +1347,9 @@ Ausbauasphalt
 
 men von Bauarbeiten bis zum 31. Dezember 2025 verwertet werden, wenn:
 
-22
+23
+
+24
 
 a.
 
@@ -1370,6 +1367,8 @@ auf.
 15, 2004 3079 Art. 43 Abs. 2 Ziff. 2, 2005 2695 Ziff. II 11 4199 Anhang 3 Ziff. II 6,
 2007 2929 4477 Ziff. IV 32, 2008 2809 Anhang 2 Ziff. 10 4771 Anhang Ziff. II 1,
 2009 6259 Ziff. II, III, 2011 2699 Anhang 8 Ziff. II 1]
+Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3515).
 
 19
 
@@ -1380,6 +1379,14 @@ Schutz des ökologischen Gleichgewichts
 2 Ausbauasphalt mit einem Gehalt von mehr als 250 mg PAK pro kg darf bis zum
 
 31. Dezember 2025 auf einer Deponie des Typs E abgelagert werden.
+Art. 52a25
+
+Holzasche
+
+Filteraschen und -stäube aus der thermischen Behandlung von Holz, welches gemäss
+Anhang 5 Ziffer 31 Absatz 2 Luftreinhalte-Verordnung vom 16. Dezember 198526
+(LRV) nicht als Holzbrennstoff gilt, dürfen bis 1. November 2023 auf Deponien der
+Typen D und E (Anhang 5 Ziff. 4.1 und 5.1) abgelagert werden.
 Art. 53
 
 Bestehende Deponien und Kompartimente
@@ -1389,23 +1396,21 @@ Bestehende Deponien und Kompartimente
 genommenen wurden, dürfen weiterbetrieben werden, wenn die Anforderungen für
 die Erteilung einer Betriebsbewilligung gemäss Artikel 40 bis spätestens am
 31. Dezember 2020 erfüllt sind.
-
 2 Die kantonale Behörde beurteilt bis spätestens am 31. Dezember 2020, ob von den
+
 Deponien und Kompartimenten schädliche oder lästige Einwirkungen auf die Umwelt ausgehen können oder sie innerhalb von 50 Jahren nach ihrem Abschluss
 voraussichtlich zu schädlichen oder lästigen Einwirkungen führen können (Gefährdungsabschätzung). Die Inhaberinnen oder Inhaber der Deponien liefern der Behörde die dafür notwendigen Grundlagen.
 3 Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass
 
 von ihnen schädliche oder lästige Einwirkungen auf die Umwelt ausgehen oder dass
 eine konkrete Gefahr solcher Einwirkungen besteht, dürfen nicht weiterbetrieben
-werden, solange sie nicht nach den Vorgaben der AltlV23 saniert sind.
-
+werden, solange sie nicht nach den Vorgaben der AltlV27 saniert sind.
 4 Deponien und Kompartimente, bei denen die Gefährdungsabschätzung ergibt, dass
 
 sie innerhalb von 50 Jahren nach deren Abschluss voraussichtlich zu schädlichen
 oder lästigen Einwirkungen auf die Umwelt führen oder bei denen in diesem Zeitraum eine konkrete Gefahr solcher Einwirkungen besteht, dürfen weiterbetrieben
 werden, sofern die möglichen Einwirkungen mit geeigneten Massnahmen verhindert
 werden.
-
 5 Die Inhaberin oder der Inhaber einer bestehenden Deponie oder eines bestehenden
 
 Kompartiments mit Entgasungsanlagen muss diese Anlagen bis zum Ende der
@@ -1420,9 +1425,24 @@ Andere bestehende Abfallanlagen
 Abfallanlagen als Deponien und Kompartimente, die vor Inkrafttreten
 dieser Verordnung in Betrieb genommen wurden, müssen diejenigen Anforderungen
 dieser Verordnung, die bauliche Anpassungen erfordern, spätestens bis zum
+
+25
+26
+27
+
+20
+
+Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3515).
+SR 814.318.142.1
+SR 814.680
+
+Abfallverordnung
+
+814.600
+
 31. Dezember 2020 erfüllen. Die übrigen Anforderungen gelten ab Inkrafttreten
 dieser Verordnung. Vorbehalten bleiben die Absätze 2 und 3.
-
 2 Die Pflicht nach Artikel 32 Absatz 2 Buchstabe a zur Nutzung von mindestens
 
 55 Prozent des Energiegehalts von Siedlungsabfällen und Abfällen vergleichbarer
@@ -1431,16 +1451,6 @@ dem 1. Januar 2026.
 3 Die Pflicht nach Artikel 32 Absatz 2 Buchstabe g zur Rückgewinnung von Metal-
 
 len aus Filterasche, die bei der Behandlung von Siedlungsabfällen und Abfällen
-23
-
-20
-
-SR 814.680
-
-Abfallverordnung
-
-814.600
-
 vergleichbarer Zusammensetzung anfällt, gilt ab dem 1. Januar 2021. Filterasche
 darf bis zu diesem Zeitpunkt ohne Rückgewinnung von Metallen in hydraulisch
 gebundener Form auf Deponien oder Kompartimenten des Typs C abgelagert werden.
@@ -1455,7 +1465,7 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 1
+Anhang 128
 (Art. 6 Abs. 1 und 27 Abs. 1)
 
 Abfallarten
@@ -1535,7 +1545,7 @@ Altkabel, die gefährliche Stoffe enthalten
 Andere metallische Sonderabfälle
 Altkabel
 Schrottschutt und Wagenwischgut
-Metalle aus der kommunalen Sammlung
+Metalle aus kommunalen und übrigen Sammlungen
 Nach VeVA nicht kontrollpflichtige metallische Abfälle
 
 4101
@@ -1543,8 +1553,6 @@ Nach VeVA nicht kontrollpflichtige metallische Abfälle
 4103
 4104
 4105
-4106
-4107
 
 Klasse 4: Mineralische Abfälle
 Durch gefährliche Stoffe verschmutztes Aushubmaterial
@@ -1552,10 +1560,13 @@ Ausbauasphalt mit einem Gehalt von mehr als 1000 mg PAK pro kg
 Gemischte Bauabfälle, die gefährliche Stoffe enthalten
 Abfälle aus der Ausbeutung von Bodenschätzen
 Asbesthaltige Abfälle
-Andere mineralische Sonderabfälle
-Feuerfeste Materialien
+
+28
 
 22
+
+Bereinigt gemäss Ziff. II der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3515).
 
 Abfallverordnung
 
@@ -1565,22 +1576,26 @@ Code
 
 Abfallbeschreibung
 
+4106
+4107
 4201
 4202
 4203
 
-Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält24
+Andere mineralische Sonderabfälle
+Feuerfeste Materialien
+Verschmutztes Aushubmaterial, das keine gefährlichen Stoffe enthält29
 Ausbauasphalt mit einem Gehalt von 250 bis 1000 mg PAK pro kg
 Gemischte und verschmutzte Bauabfälle, die keine gefährlichen Stoffe enthalten
-Unverschmutztes Aushubmaterial25
-Schwach verschmutztes Aushubmaterial26
+Unverschmutztes Aushubmaterial30
+Schwach verschmutztes Aushubmaterial31
 Betonabbruch
 Mischabbruch
 Ziegelbruch
 Gips unverschmutzt
 Ausbauasphalt mit einem Gehalt von bis zu 250 mg PAK pro kg
 Strassenaufbruch
-Glasabfälle aus der kommunalen Sammlung
+Glasabfälle aus kommunalen und übrigen Sammlungen
 Andere nach VeVA nicht kontrollpflichtige Glasabfälle
 Andere nach VeVA nicht kontrollpflichtige mineralische Abfälle
 
@@ -1623,20 +1638,19 @@ Nach VeVA nicht kontrollpflichtige Bestandteile aus gebrauchten Elektro-/
 Elektronikgeräten
 
 6202
-6203
 6301
 6302
 6303
 6304
 
 Klasse 6: Biogene Abfälle
+problematische Holzabfälle
 Speiseöle und –fette ohne diejenigen, die aus kommunalen Sammlungen
 stammen
-Holzabfälle, die gefährliche Stoffe enthalten
 Altholz
 Naturbelassenes Holz
 Restholz
-Biogene Abfälle aus kommunaler Sammlung
+Biogene Abfälle aus kommunalen und übrigen Sammlungen
 Biogene Abfälle aus Landwirtschaft, Industrie und Gewerbe
 
 7101
@@ -1644,8 +1658,6 @@ Biogene Abfälle aus Landwirtschaft, Industrie und Gewerbe
 7103
 7104
 7105
-7106
-7107
 
 Klasse 7: Schlämme und Behandlungsrückstände
 Schlacken und Aschen
@@ -1653,14 +1665,13 @@ Rauchgasreinigungs-Rückstände
 Brennbare Leichtfraktion aus der Zerkleinerung metallhaltiger Abfälle
 Filter-, Aufsaug- und Ionenaustauschmaterialien
 Strassen- und Hofsammlerschlämme
-Andere Schlämme und Industrieabwässer
-Ölhaltige Schlämme und Behandlungsrückstände
 
+6101
 6201
 
-24
-25
-26
+29
+30
+31
 
 Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3 Ziffer 2 nicht
 einhält.
@@ -1677,6 +1688,8 @@ Code
 
 Abfallbeschreibung
 
+7106
+7107
 7108
 7201
 7301
@@ -1684,6 +1697,8 @@ Abfallbeschreibung
 7303
 7304
 
+Andere Schlämme und Industrieabwässer
+Ölhaltige Schlämme und Behandlungsrückstände
 Andere Behandlungsrückstände
 Feinmaterial aus der Bauabfallsortierung
 Klärschlamm aus der kommunalen Abwasserreinigung sowie Fäkalschlamm
@@ -1707,13 +1722,13 @@ Klasse 8: Weitere Abfallarten
 Sonderabfälle aus der kommunalen Sammlung
 Strassenwischgut
 Brandschutt
-Papier- und Kartonabfälle aus der kommunalen Sammlung
+Papier- und Kartonabfälle aus kommunalen und übrigen Sammlungen
 Andere Papier- und Kartonabfälle
-Kunststoffabfälle aus der kommunalen Sammlung
+Kunststoffabfälle aus kommunalen und übrigen Sammlungen
 Andere Kunststoffabfälle
-Textilabfälle und Kleider aus der kommunalen Sammlung
+Textilabfälle und Kleider aus kommunalen und übrigen Sammlungen
 Andere Textilabfälle und Kleider
-Andere brennbare Abfälle aus der kommunalen Sammlung
+Andere brennbare Abfälle aus kommunalen und übrigen Sammlungen
 Andere brennbare Abfälle
 
 24
@@ -1839,7 +1854,7 @@ Flanken über Abdichtungen verfügen, die während dem Betrieb und bis zum
 Ende der Nachsorgephase verhindern, dass Abwasser versickern kann und
 die ermöglichen, dass Abwasser gesammelt werden kann. Zulässig sind:
 a. Mineralische Abdichtung: Sie muss eine Mindestmächtigkeit von
-80 cm und einen mittleren k von weniger oder gleich 1 × 10-9 m/s aufweisen und in mindestens 3 Schichten eingebaut werden, wobei jede
+80 cm und einen mittleren k von weniger oder gleich 1  10-9 m/s aufweisen und in mindestens 3 Schichten eingebaut werden, wobei jede
 Schicht einzeln verdichtet und vor dem Austrocknen geschützt werden
 muss.
 b. Abdichtung aus Asphaltbelag: Sie muss eine Mindestmächtigkeit von
@@ -1877,7 +1892,7 @@ Abtrennungen zwischen Kompartimenten der Typen A und B müssen gewährleisten, d
 Abtrennungen zwischen Kompartimenten, bei denen mindestens eines dem
 Typ C, D oder E entspricht, müssen gewährleisten, dass zwischen den Kompartimenten kein Stoffaustausch stattfindet. Zulässig sind:
 a. Mineralische Abtrennungen: Sie müssen 80 cm mächtig sein und einen
-mittleren k von weniger oder gleich 1 × 10-9 m/s aufweisen.
+mittleren k von weniger oder gleich 1  10-9 m/s aufweisen.
 b. Andere Abtrennungen: Mit Labor- und Feldversuchen ist nachzuweisen, dass die Abtrennungen einer mineralischen Abtrennung nach
 Buchstabe a gleichwertig sind.
 
@@ -2154,7 +2169,7 @@ Gewässerschutzgesetzgebung.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 427
+Anhang 432
 (Art. 24)
 
 Anforderungen an Abfälle für die Herstellung von Zement
@@ -2226,7 +2241,7 @@ Gesamter organischer Kohlenstoff (TOC)
 ****
 *****
 
-27
+32
 
 32
 
@@ -2249,7 +2264,7 @@ Abfallverordnung
 1.2
 
 Die Behörde kann im Einzelfall höhere Gehalte an organischen Stoffen
-zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 198528 (LRV)
+zulassen, wenn nachgewiesen ist, dass mit geeigneten Massnahmen die Anforderungen der Luftreinhalte-Verordnung vom 16. Dezember 198533 (LRV)
 an die Emissionsbegrenzung der betroffenen Stoffe eingehalten werden.
 
 1.3
@@ -2309,7 +2324,7 @@ aufweisen oder intensiv mit Holzschutzmitteln wie Pentachlorphenol
 behandelt wurden, sofern sie nicht in der Feuerung bei einer Mindesttemperatur von 1100 °C während mindestens 2 Sekunden behandelt
 werden;
 
-28
+33
 
 SR 814.318.142.1
 
@@ -2485,7 +2500,7 @@ BAFU im Einzelfall nach den Vorschriften der Umwelt- und Gewässerschutzgesetzge
 
 Abfallverordnung
 
-Anhang 529
+Anhang 534
 (Art. 19 Abs. 3, 25 Abs. 1, 35 Abs. 1, 39 Abs. 2 und 40 Abs. 3)
 
 Anforderungen an Abfälle zur Ablagerung
@@ -2498,7 +2513,7 @@ a. Aushub- und Ausbruchmaterial, das die Anforderungen nach Anhang 3
 Ziffer 1 erfüllt, sofern verwertbare Anteile vorgängig entfernt wurden;
 b. Kieswaschschlamm aus der Behandlung von Aushub- und Ausbruchmaterial nach Buchstabe a;
 c. abgetragener Ober- und Unterboden, wenn er die Richtwerte nach den
-Anhängen 1 und 2 VBBo30 einhält;
+Anhängen 1 und 2 VBBo35 einhält;
 d. Geschiebe aus Geschiebesammlern.
 
 2
@@ -2529,11 +2544,11 @@ dem eine homogene Schmelze resultiert. Eine solche resultiert in der
 Regel dann, wenn die Schmelze eine Temperatur von mindestens
 1200 °C erreicht.
 
-29
-30
+34
+35
 
-Die Berichtigung vom 19. Juli 2016 betrifft nur den italienischen Text (AS 2016 2629).
-Die Berichtigung vom 3. Okt. 2017 betrifft nur den französischen Text (AS 2017 5137).
+Bereinigt gemäss Ziff. II der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3515).
 SR 814.12
 
 37
@@ -2584,11 +2599,16 @@ Im Rahmen der Betriebsbewilligung kann die kantonale Behörde mit Zustimmung des
 Umwelt weniger belastet wird als durch eine andere Entsorgung.
 2.3
 
+38
+
 Andere Abfälle dürfen auf Deponien und Kompartimenten des Typs B
 abgelagert werden, wenn:
 a. die Abfälle zu mehr als 95 Gewichtsprozent, bezogen auf die Trockensubstanz, aus gesteinsähnlichen Bestandteilen bestehen;
 b. sie die folgenden Grenzwerte (Gesamtgehalte) nicht überschreiten:
 Stoff
+
+Grenzwert in mg/kg
+Trockensubstanz
 
 Antimon
 Arsen
@@ -2600,10 +2620,6 @@ Kupfer
 Nickel
 Quecksilber
 Zink
-38
-
-Grenzwert in mg/kg
-Trockensubstanz
 
 30
 30
@@ -2776,8 +2792,8 @@ Ammoniak/Ammonium
 5,0 mg N/L
 Cyanid (frei)
 0,1 mg CN-/L
-0,1 mg/L
 Chrom-(VI)
+0,1 mg/L
 Fluoride
 10,0 mg/L
 Nitrite
@@ -2811,10 +2827,10 @@ Leichtflüchtige Chlorkohlenwasserstoffe (LCKW)*
 1
 Polychlorierte Biphenyle (PCB)**
 1
-Aliphatische Kohlenwasserstoffe C5–C10***
 10
-500
+Aliphatische Kohlenwasserstoffe C5–C10***
 Aliphatische Kohlenwasserstoffe C10–C40
+500
 Monocyclische aromatische Kohlenwasserstoffe
 10
 (BTEX)****
@@ -2855,9 +2871,10 @@ c. verglaste Rückstände nach Ziffer 2.2;
 d. Schlacke mit einem Gehalt von höchstens 20 000 mg TOC pro kg aus
 Anlagen, in denen Sonderabfälle thermisch behandelt werden;
 e. sauer gewaschene Filterasche;
-f. sauer gewaschene Aschen aus der thermischen Behandlung von Holz
-mit einem Gehalt von höchstens 20 000 mg TOC pro kg;
-g. nicht brennbares, mineralisches Kugelfangmaterial.
+f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz
+1 Luftreinhalte-Verordnung vom 16. Dezember 198536 (LRV);
+g. Bett- und Rostaschen aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 LRV nicht als Holzbrennstoff gilt, mit einem Gehalt von höchstens 20 000 mg TOC pro kg;
+h. nicht brennbares, mineralisches Kugelfangmaterial.
 
 4.2
 
@@ -2876,34 +2893,23 @@ b. sie höchstens 20 000 mg TOC pro kg enthält.
 
 4.4
 
-Aschen aus der thermischen Behandlung von Holz und Klärschlamm und
-nicht brennbares, mineralisches Kugelfangmaterial dürfen auf Deponien oder Kompartimenten des Typs D abgelagert werden, wenn:
+Aschen aus der thermischen Behandlung von Klärschlamm und nicht brennbares, mineralisches Kugelfangmaterial dürfen auf Deponien oder Kompartimenten des Typs D abgelagert werden, wenn:
 a. sie die folgenden Grenzwerte (Gesamtgehalte) nicht überschreiten:
 Stoff
 
 Antimon
 Arsen
-Blei
-Cadmium
-Chrom gesamt
-Chrom (VI)
-Kupfer
-Nickel
-Quecksilber
+36
+
 42
+
+SR 814.318.142.1
 
 Grenzwert in mg/kg
 Trockensubstanz
 
 50
 50
-2 000
-10
-1 000
-0,5
-5 000
-1 000
-5
 
 Abfallverordnung
 
@@ -2914,6 +2920,13 @@ Stoff
 Grenzwert in mg/kg
 Trockensubstanz
 
+Blei
+Cadmium
+Chrom gesamt
+Chrom (VI)
+Kupfer
+Nickel
+Quecksilber
 Zink
 Leichtflüchtige Chlorkohlenwasserstoffe (LCKW)*
 Polychlorierte Biphenyle (PCB)**
@@ -2927,6 +2940,13 @@ Polycyclische aromatische Kohlenwasserstoffe
 Benzo(a)pyren
 Gesamter organischer Kohlenstoff (TOC)
 
+2 000
+10
+1 000
+0,5
+5 000
+1 000
+5
 5 000
 1
 1
@@ -2961,20 +2981,27 @@ Aufwand nicht möglich ist;
 c. nicht brennbarer Feinanteil von Rückständen aus der trockenmechanischen Behandlung von Bauabfällen, sofern sie die Grenzwerte
 von Ziffer 5.2 Buchstabe a für PCB und PAK nicht überschreiten;
 d. nicht brennbare Bauabfälle aus Verbundstoffen;
-e. asbesthaltige Abfälle.
+e. asbesthaltige Abfälle;
+f. Bett- und Rostaschen sowie Filteraschen und -stäube aus der thermischen Nutzung von Holzbrennstoff gemäss Anhang 5 Ziffer 31 Absatz 1 der LRV;
 
 43
 
 814.600
+g.
 
 5.2
 
 Schutz des ökologischen Gleichgewichts
 
+Bett- und Rostaschen aus der thermischen Behandlung von Holz, welches gemäss Anhang 5 Ziffer 31 Absatz 2 LRV nicht als Holzbrennstoff gilt, mit einem Gehalt von höchstens 50 000 mg TOC pro kg.
+
 Andere Abfälle dürfen auf Deponien und Kompartimenten des Typs E
 abgelagert werden, wenn:
 a. sie die folgenden Grenzwerte (Gesamtgehalte) nicht überschreiten:
 Stoff
+
+Grenzwert in mg/kg
+Trockensubstanz
 
 Antimon
 Arsen
@@ -2997,9 +3024,6 @@ Polycyclische aromatische Kohlenwasserstoffe
 (PAK)*****
 Benzo(a)pyren
 Gesamter organischer Kohlenstoff (TOC)
-
-Grenzwert in mg/kg
-Trockensubstanz
 
 50
 50
@@ -3075,9 +3099,9 @@ Anhang 6
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…31
+…37
 
-31
+37
 
 46
 

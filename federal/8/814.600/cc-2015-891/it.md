@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20180101-it-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20181101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla prevenzione e lo smaltimento dei rifiuti
 814.600
 
 (Ordinanza sui rifiuti, OPSR)
-del 4 dicembre 2015 (Stato 1° gennaio 2018)
+del 4 dicembre 2015 (Stato 1° novembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 30a lettera c, 30b capoverso 1, 30c capoverso 3, 30d lettera a,
@@ -197,14 +197,15 @@ i comprensori di raccolta necessari.
 
 2 I Cantoni collaborano tra loro per allestire il piano di gestione dei rifiuti, in partico-
 
-lare per gli ambiti di cui al capoverso 1 lettere c−e, definendo, se necessario, regioni
+lare per gli ambiti di cui al capoverso 1 lettere ce, definendo, se necessario, regioni
 di pianificazione che si estendono al di là dei propri confini territoriali.
 3 Ogni cinque anni i Cantoni verificano e, se necessario, aggiornano il proprio piano
 
 di gestione dei rifiuti.
-4 I Cantoni trasmettono all’Ufficio federale dell’ambiente (UFAM) il piano di
-gestione dei rifiuti e le rielaborazioni integrali dello stesso.
+4I
 
+Cantoni trasmettono all’Ufficio federale dell’ambiente (UFAM) il piano di
+gestione dei rifiuti e le rielaborazioni integrali dello stesso.
 Art. 5
 
 Coordinamento con la pianificazione del territorio
@@ -243,10 +244,9 @@ smaltite ogni anno più di 100 t di rifiuti.
 
 cazioni può aggiornare i tipi di rifiuti di cui all’allegato 1 in conformità con lo stato
 degli sviluppi in ambito tecnico.
+3 Su richiesta, i Cantoni presentano all’UFAM un rapporto sull’esercizio e sulla
 
-3 I Cantoni presentano ogni cinque anni all’UFAM un rapporto sull’esercizio e sulla
-
-situazione delle discariche che si trovano sul loro territorio. Il rapporto contiene in
+situazione delle discariche che si trovano sul loro territorio.8 Il rapporto contiene in
 particolare le informazioni seguenti:
 a.
 
@@ -274,7 +274,6 @@ Informazione e consulenza
 privati e alle autorità in merito alle modalità per prevenire la formazione di rifiuti o
 per smaltirli. Tra le altre cose, li informano in merito al riciclaggio e alle misure atte
 a prevenire che piccole quantità di rifiuti siano gettate o abbandonate per terra.
-
 2 Sulla base dei resoconti dei Cantoni (art. 6 cpv. 1), l’UFAM pubblica rapporti sulle
 
 quantità di rifiuti smaltite a livello nazionale e sugli impianti per i rifiuti presenti in
@@ -289,10 +288,13 @@ persone che svolgono attività legate allo smaltimento dei rifiuti siano conform
 stato della tecnica.
 
 7
+8
 
 4
 
 Correzione del 19 lug. 2016 (RU 2016 2629).
+Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
+(RU 2018 3515).
 
 814.600
 
@@ -315,12 +317,9 @@ sottoposti a trattamento termico in impianti idonei, a condizione che non sia po
 
 Sezione 2: Prevenire la formazione di rifiuti
 Art. 11
-1 L’UFAM e i Cantoni promuovono la prevenzione della formazione di rifiuti me-
-
-diante misure idonee come la sensibilizzazione e l’informazione della popolazione e
+1 L’UFAM e i Cantoni promuovono la prevenzione della formazione di rifiuti mediante misure idonee come la sensibilizzazione e l’informazione della popolazione e
 delle imprese. In tale contesto, collaborano con le organizzazioni dell’economia
 interessate.
-
 2 Chi fabbrica prodotti deve impostare i processi di produzione in modo conforme
 
 allo stato della tecnica al fine di prevenire il più possibile la formazione di rifiuti e
@@ -378,9 +377,9 @@ quanto prescritto ai capoversi 1 e 2, istituendo in particolare centri di raccol
 necessario, provvedono inoltre a eseguire raccolte a intervalli regolari.
 
 4 Ove possibile e opportuno, i detentori di rifiuti provenienti da imprese con 250 o
+
 più posti di lavoro a tempo pieno devono raccogliere in modo separato e riciclare le
 frazioni riciclabili dei propri rifiuti che, in termini di composizione, sono comparabili ai rifiuti urbani.
-
 Art. 14
 
 Rifiuti biogeni
@@ -401,10 +400,11 @@ c.
 
 il loro riciclaggio non sia vietato da altre prescrizioni del diritto federale.
 
-2 I rifiuti biogeni che non devono essere riciclati secondo quanto disposto nel capoverso 1 devono essere avviati, ove possibile e opportuno, al recupero energetico o
+2 I rifiuti biogeni che non devono essere riciclati secondo quanto disposto nel capo-
+
+verso 1 devono essere avviati, ove possibile e opportuno, al recupero energetico o
 sottoposti a trattamento termico in impianti idonei. In tale contesto, ne deve essere
 sfruttato il contenuto energetico.
-
 Art. 15
 
 Rifiuti contenenti fosforo
@@ -418,10 +418,10 @@ recuperato e riciclato.
 
 farine non siano impiegate come alimenti per animali.
 3 Se il residuo fosforico viene impiegato come concime, le sostanze nocive prodotte
+
 dal processo di recupero del fosforo devono essere eliminate in misura tale da fare in
 modo che il concime soddisfi i requisiti di cui all’allegato 2.6 numero 2.2
-dell’ORRPChim8.9
-
+dell’ORRPChim9.10
 Art. 16
 
 Informazioni per lo smaltimento di rifiuti edili
@@ -431,8 +431,8 @@ Informazioni per lo smaltimento di rifiuti edili
 caso di lavori di costruzione, nell’ambito della domanda di autorizzazione
 edilizia il committente deve fornire alle autorità preposte le informazioni concernen-
 
-8
 9
+10
 
 6
 
@@ -497,8 +497,7 @@ altri rifiuti.
 
 2 Se le condizioni di lavoro non permettono di separare i restanti rifiuti edili sul
 
-cantiere, la separazione deve avvenire in impianti idonei.10
-
+cantiere, la separazione deve avvenire in impianti idonei.11
 3 L’autorità può esigere la separazione di ulteriori categorie se, così facendo, è
 
 possibile riciclare altre parti dei rifiuti.
@@ -510,8 +509,8 @@ Suolo asportato dallo strato superiore e da quello inferiore
 
 nella misura più completa possibile, se:
 
-10
 11
+12
 
 a.
 
@@ -520,7 +519,7 @@ in ragione delle sue caratteristiche, si presta al riciclaggio previsto;
 b.
 
 è conforme ai valori indicativi di cui agli allegati 1 e 2 dell’ordinanza del
-1° luglio 199811 contro il deterioramento del suolo (O suolo); e
+1° luglio 199812 contro il deterioramento del suolo (O suolo); e
 
 Correzione del 19 lug. 2016 (RU 2016 2629).
 RS 814.12
@@ -573,7 +572,7 @@ con leganti idraulici o bituminosi;
 
 b.
 
-come materiale da costruzione in discariche di tipo B−E;
+come materiale da costruzione in discariche di tipo BE;
 
 c.
 
@@ -583,7 +582,7 @@ d.
 
 per i lavori del genio civile, sul sito inquinato da rifiuti in cui si accumula il
 materiale, a condizione che quest’ultimo sia trattato, se necessario, sul sito
-stesso; è fatto salvo l’articolo 3 dell’ordinanza del 26 agosto 199812 sui siti
+stesso; è fatto salvo l’articolo 3 dell’ordinanza del 26 agosto 199813 sui siti
 contaminati (OSiti).
 
 3 Non è ammesso riciclare il materiale di scavo e di sgombero che non soddisfa i
@@ -592,9 +591,9 @@ requisiti di cui all’allegato 3 numero 2. Fa eccezione il riciclaggio di mater
 scavo e di sgombero che soddisfa i requisiti di cui all’allegato 5 numero 2.3:
 a.
 
-come materiale da costruzione in discariche di tipo C−E; oppure
+come materiale da costruzione in discariche di tipo CE; oppure
 
-b.13 nell’ambito del risanamento del sito contaminato in cui è prodotto il materiale; se necessario, il trattamento del materiale dev’essere effettuato sul sito
+b.14 nell’ambito del risanamento del sito contaminato in cui è prodotto il materiale; se necessario, il trattamento del materiale dev’essere effettuato sul sito
 stesso o nelle sue immediate vicinanze.
 Art. 20
 
@@ -607,8 +606,8 @@ fino a 250 mg al kg, il materiale proveniente dal rifacimento delle strade, il m
 di demolizione non separato e i cocci di mattoni devono essere riciclati, nella misura
 più completa possibile, come materia prima per la fabbricazione di materiali da
 costruzione.
-12
 13
+14
 
 8
 
@@ -622,10 +621,10 @@ O sui rifiuti
 2 L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg non
 
 dev’essere sottoposto a riciclaggio.
+3 Il
 
-3 Il calcestruzzo di demolizione dev’essere riciclato, nella misura più completa
+calcestruzzo di demolizione dev’essere riciclato, nella misura più completa
 possibile, come materia prima per la fabbricazione di materiali da costruzione oppure come materiale da costruzione nelle discariche.
-
 Art. 21
 
 Frazione leggera derivante dalla frantumazione di rifiuti metallici
@@ -647,10 +646,10 @@ analoga o una frazione consistente di materiale biogeno devono essere sottoposti
 un trattamento termico in impianti idonei.
 Art. 23
 
-Scorie di forni elettrici14
+Scorie di forni elettrici15
 
 Previa autorizzazione delle autorità cantonali, le scorie di forni elettrici possono
-essere riciclate soltanto se:15
+essere riciclate soltanto se:16
 a.
 
 il riciclaggio è effettuato nell’ambito di lavori del genio civile e avviene sotto forma di legante idraulico o bituminoso, oppure al di sotto di una superficie impermeabile;
@@ -669,14 +668,13 @@ Riciclaggio di rifiuti nella fabbricazione di cemento e calcestruzzo
 della farina cruda, come combustibili oppure come costituenti secondari o aggiunte
 minerali nella fabbricazione di cemento e calcestruzzo, se soddisfano i requisiti di
 cui all’allegato 4. Non è tuttavia ammesso impiegare come materie prime o combustibili i rifiuti urbani misti o rifiuti misti raccolti e separati a posteriori.
-
 2 Le polveri provenienti dai filtri per la ventilazione di impianti per la fabbricazione
 
 di clinker di cemento devono essere riciclate come costituenti secondari nella macinazione di clinker di cemento o come aggiunte minerali nella fabbricazione di
 cemento. In tale contesto, il tenore di metalli pesanti del cemento prodotto non può
 superare i valori limite riportati nell’allegato 4 numero 3. 2.
-14
 15
+16
 
 La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
 La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
@@ -690,9 +688,10 @@ Protezione dell'equilibrio ecologico
 Sezione 4: Deposito di rifiuti
 Art. 25
 
-Prescrizioni generali16
+Prescrizioni generali17
 
 1 I rifiuti possono essere depositati nelle discariche soltanto se soddisfano i requisiti
+
 di cui all’allegato 5. Le autorizzazioni di realizzazione e d’esercizio possono contenere ulteriori restrizioni.
 2 Se
 
@@ -701,17 +700,17 @@ costruzione, per ogni compartimento valgono i requisiti in materia di deposito d
 rifiuti applicabili alle singole tipologie di compartimento.
 
 3 I rifiuti liquidi, esplosivi, infettivi e combustibili non possono essere depositati in
-discarica.
 
-Art. 25a17
+discarica.
+Art. 25a18
 
 Rifiuti di mercurio
 
 1 I rifiuti di mercurio di cui all’articolo 3 lettera fbis numeri 1 e 2 devono essere
 
 smaltiti in modo rispettoso dell’ambiente e secondo lo stato della tecnica.
-
 2 I rifiuti di mercurio di cui all’articolo 3 lettera fbis numero 3 devono essere trattati
+
 e depositati in modo rispettoso dell’ambiente e secondo lo stato della tecnica.
 
 Capitolo 4: Impianti per i rifiuti
@@ -732,8 +731,8 @@ Esercizio
 
 1 I detentori di impianti per i rifiuti devono:
 
-16
 17
+18
 
 10
 
@@ -844,8 +843,8 @@ Alla scadenza di questo termine l’autorità può prolungare una volta il depos
 intermedio per altri cinque anni al massimo se si produce la prova che, durante il
 periodo precedente non è stata trovata una possibilità di smaltimento idonea.
 2 I rifiuti fermentescibili o putrescibili, in particolare le frazioni fermentescibili e
-
 putrescibili dei rifiuti urbani e dei fanghi di depurazione, non possono essere depositati in depositi intermedi. Fanno eccezione:
+
 a.
 
 gli scarti verdi di giardini;
@@ -857,7 +856,7 @@ i rifiuti destinati al compostaggio o alla fermentazione in impianti di composta
 c.
 
 i rifiuti pressati in balle depositati in impianti per il trattamento termico di
-rifiuti fermentescibili o putrescibili e in discariche dei tipi C−E.
+rifiuti fermentescibili o putrescibili e in discariche dei tipi CE.
 
 3 Se le possibilità di smaltire i rifiuti sono limitate, l’autorità può autorizzare il
 
@@ -873,7 +872,7 @@ discariche di tipo B: rifiuti di cui è ammesso il deposito in discarica in disc
 b.
 
 discariche di tipo C: rifiuti di cui è ammesso il deposito in discariche di tipo
-A−C e rifiuti fermentescibili o putrescibili pressati in balle;
+AC e rifiuti fermentescibili o putrescibili pressati in balle;
 
 c.
 
@@ -916,7 +915,6 @@ Esercizio
 1 Negli impianti per il trattamento termico dei rifiuti possono essere trattati soltanto i
 
 rifiuti che si prestano al trattamento eseguito.
-
 2 I detentori degli impianti devono fare in modo che:
 
 a.
@@ -981,10 +979,11 @@ c.
 le emissioni di gas climalteranti possono essere prevenute o ridotte mediante
 misure idonee.
 
-3 Negli impianti dev’essere disponibile o dev’essere garantita per contratto una
+3 Negli
+
+impianti dev’essere disponibile o dev’essere garantita per contratto una
 capacità di deposito di almeno tre mesi per il compost e il digestato solido e di
 almeno cinque mesi per il digestato liquido. L’autorità può prescrivere una capacità
-
 13
 
 814.600
@@ -1004,7 +1003,7 @@ anno più di 100 t di rifiuti possono essere decomposti o fatti fermentare solta
 rifiuti biogeni che, in ragione delle loro caratteristiche e soprattutto del loro tenore di
 sostanze nutritive e sostanze nocive, possono essere sottoposti al trattamento in
 questione e si prestano a essere riciclati come concime ai sensi dell’articolo 5
-dell’ordinanza del 10 gennaio 200118 sui concimi (OCon). Non devono soddisfare il
+dell’ordinanza del 10 gennaio 200119 sui concimi (OCon). Non devono soddisfare il
 requisito dell’idoneità al riciclaggio come concime i rifiuti destinati alla cofermentazione in impianti di depurazione delle acque di scarico.
 2I
 
@@ -1020,7 +1019,7 @@ b.
 può essere rimosso il più completamente possibile prima o durante la
 decomposizione o la fermentazione.
 
-3 Per il resto si applicano le prescrizioni dell’OCon e della ORRPChim19 concernenti
+3 Per il resto si applicano le prescrizioni dell’OCon e della ORRPChim20 concernenti
 
 il compost e il digestato.
 
@@ -1054,13 +1053,12 @@ tipo E per rifiuti di cui all’allegato 5 numero 5.
 2 Le discariche possono contenere compartimenti di vario tipo conformemente al
 
 capoverso 1.
-
 3 Se le discariche contengono più compartimenti, ogni compartimento deve soddi-
 
 sfare i requisiti applicabili per il rispettivo tipo.
 
-18
 19
+20
 
 14
 
@@ -1078,7 +1076,6 @@ Ubicazione di discariche e relative opere di costruzione
 1 All’ubicazione di discariche e alle relative opere di costruzione si applicano i
 
 requisiti di cui all’allegato 2.
-
 2 Le discariche di tipo E non possono essere sotterranee. Altre discariche possono
 
 essere sotterranee, previa approvazione dell’UFAM, se:
@@ -1141,7 +1138,6 @@ Obbligo d’autorizzazione
 1 Chi intende realizzare una discarica o un compartimento dev’essere titolare di
 
 un’autorizzazione di realizzazione rilasciata dall’autorità cantonale.
-
 2 Chi intende assicurare l’esercizio di una discarica o un compartimento dev’essere
 
 titolare di un’autorizzazione d’esercizio rilasciata dall’autorità cantonale.
@@ -1152,7 +1148,6 @@ Autorizzazione di realizzazione
 1 L’autorità cantonale rilascia un’autorizzazione di realizzazione per una discarica o
 
 un compartimento se:
-
 15
 
 814.600
@@ -1241,7 +1236,6 @@ altre restrizioni o condizioni necessarie per rispettare la legislazione sulla
 protezione dell’ambiente e delle acque.
 
 4 L’autorità cantonale limita la durata dell’autorizzazione d’esercizio a cinque anni
-
 al massimo.
 
 16
@@ -1258,7 +1252,6 @@ sotterranee
 1 I detentori di discariche devono esaminare l’acqua d’infiltrazione raccolta almeno
 
 due volte all’anno.
-
 2 I detentori di discariche devono esaminare almeno due volte all’anno anche le
 
 acque sotterranee se si rende necessario sorvegliarle allo scopo di proteggere le
@@ -1289,7 +1282,7 @@ esso soddisfa i requisiti di cui all’allegato 2 numero 2.5 in termini di chius
 b.
 
 viene garantito che, durante la fase di manutenzione postoperativa, siano
-soddisfatti i requisiti di cui all’allegato 2 numeri 2.1−2.4 stabiliti per gli
+soddisfatti i requisiti di cui all’allegato 2 numeri 2.12.4 stabiliti per gli
 impianti;
 
 c.
@@ -1317,7 +1310,6 @@ b.
 2 Durante tutta la fase di manutenzione postoperativa il detentore della discarica o
 
 del compartimento deve garantire che:
-
 17
 
 814.600
@@ -1353,7 +1345,6 @@ Competenze della Confederazione e dei Cantoni
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribui-
 
 ti alla Confederazione.
-
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
@@ -1366,7 +1357,7 @@ Geoinformazione
 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 geodati di base secondo la presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200820 sulla geoinformazione.
+200821 sulla geoinformazione.
 Art. 46
 
 Aiuto all’esecuzione dell’UFAM
@@ -1375,7 +1366,7 @@ L’UFAM elabora un aiuto all’esecuzione ai fini dell’attuazione della prese
 In tale contesto, collabora con gli uffici federali e i Cantoni interessati nonché le
 organizzazioni dell’economia interessate.
 
-20
+21
 
 18
 
@@ -1387,7 +1378,7 @@ O sui rifiuti
 
 Sezione 2: Abrogazione e modifica di altri atti normativi
 Art. 47
-L’ordinanza tecnica del 10 dicembre 199021 sui rifiuti è abrogata.
+L’ordinanza tecnica del 10 dicembre 199022 sui rifiuti è abrogata.
 Art. 48
 La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
@@ -1400,11 +1391,11 @@ Rifiuti urbani
 2 Fino al 31 dicembre 2018 sono considerati rifiuti urbani quelli che provengono
 
 dalle economie domestiche e altri rifiuti di composizione analoga.
-Art. 50
+Art. 5023
 
 Resoconto
 
-L’obbligo di presentare un resoconto secondo l’articolo 6 vige dal 1° gennaio 2019.
+L’obbligo di presentare un resoconto secondo l’articolo 6 vige dal 1° gennaio 2021.
 Art. 51
 
 Rifiuti contenenti fosforo
@@ -1432,19 +1423,31 @@ impiegato in modo tale da non produrre emissioni di PAH. L’autorità cantonale
 2 L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può essere
 
 depositato in una discarica di tipo E fino al 31 dicembre 2025.
+22
 
-21
+23
 
 [RU 1991 169 628 1370, 1993 3022 n. IV 4, 1996 905, 1998 2261 art. 26, 2000 703 n. II
 15, 2004 3079 art. 43 cpv. 2 n. 2, 2005 2695 n. II 11 4199 all. 3 n. II 6, 2007 2929 4477 n.
 IV 32, 2008 2809 all. 2 n. 10 4771 all. n. II 1, 2009 6259 II III, 2011 2699 all. 8 n. II 1]
+Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
+(RU 2018 3515).
 
 19
 
 814.600
-Art. 53
+Art. 52a24
 
 Protezione dell'equilibrio ecologico
+
+Cenere di legno
+
+Ceneri e polveri dei filtri derivanti dal trattamento termico di legna che secondo
+l’allegato 5 cifra 31 capoverso 2 dell’ordinanza del 16 dicembre 198525 contro
+l’inquinamento atmosferico (OIAt) non è considerata legna da ardere possono essere
+depositate presso discariche di tipo D ed E (all. 5 n. 4.1 e 5.1) fino al 1° novembre
+2023.
+Art. 53
 
 Discariche e compartimenti esistenti
 
@@ -1452,8 +1455,8 @@ Discariche e compartimenti esistenti
 
 della presente ordinanza possono essere mantenuti in esercizio se i requisiti per il
 rilascio dell’autorizzazione d’esercizio conformemente all’articolo 40 sono soddisfatti entro e non oltre il 31 dicembre 2020.
-
 2 Entro e non oltre il 31 dicembre 2020 l’autorità cantonale valuta se le discariche e i
+
 compartimenti possono avere effetti dannosi o molesti per l’ambiente o se tali effetti
 possono presumibilmente manifestarsi nell’arco di 50 anni dalla loro chiusura definitiva (valutazione della pericolosità). A tal fine, i detentori delle discariche forniscono all’autorità le basi necessarie.
 3 Le
@@ -1461,16 +1464,18 @@ possono presumibilmente manifestarsi nell’arco di 50 anni dalla loro chiusura 
 discariche e i compartimenti che secondo la valutazione della pericolosità
 possono avere effetti dannosi o molesti sull’ambiente o rappresentano un pericolo
 concreto in tal senso non possono essere mantenuti in esercizio finché non sono stati
-risanati secondo le prescrizioni dell’OSiti22.
+risanati secondo le prescrizioni dell’OSiti26.
+
 4 Le
 
 discariche e i compartimenti che secondo la valutazione della pericolosità
 avranno effetti dannosi o molesti sull’ambiente nell’arco di 50 anni o rappresentano
 un pericolo concreto in tal senso possono essere mantenuti in esercizio se i potenziali effetti sono prevenuti mediante apposite misure.
 
-5 Il detentore di una discarica o di un compartimento esistente dotato di un dispositivo per la captazione e lo smaltimento dei biogas deve fare controllare periodicamente questo dispositivo da una persona qualificata fino al termine del periodo
-d’esercizio e fare analizzare i gas della discarica almeno due volte all’anno.
+5 Il detentore di una discarica o di un compartimento esistente dotato di un dispositi-
 
+vo per la captazione e lo smaltimento dei biogas deve fare controllare periodicamente questo dispositivo da una persona qualificata fino al termine del periodo
+d’esercizio e fare analizzare i gas della discarica almeno due volte all’anno.
 Art. 54
 
 Altri impianti per i rifiuti esistenti
@@ -1485,21 +1490,26 @@ della presente ordinanza. Sono fatti salvi i capoversi 2 e 3.
 
 cento del contenuto energetico di rifiuti urbani e di rifiuti di composizione analoga
 in impianti per il trattamento termico vige dal 1° gennaio 2026.
-3 L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle
 
-ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di
-composizione analoga vige dal 1° gennaio 2021. Fino a tal momento le ceneri dei
-filtri possono essere depositate, senza recupero dei metalli, in discariche o compartimenti di tipo C se legate con leganti idraulici.
-
-22
+24
+25
+26
 
 20
 
+Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
+RS 814.318.142.1
 RS 814.680
 
 O sui rifiuti
 
 814.600
+
+3 L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle
+
+ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di
+composizione analoga vige dal 1° gennaio 2021. Fino a tal momento le ceneri dei
+filtri possono essere depositate, senza recupero dei metalli, in discariche o compartimenti di tipo C se legate con leganti idraulici.
 
 Sezione 4: Entrata in vigore
 Art. 55
@@ -1511,7 +1521,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 1
+Allegato 127
 (art. 6 cpv. 1 e 27 cpv. 1)
 
 Tipi di rifiuti
@@ -1591,7 +1601,7 @@ Cavi usati contenenti sostanze pericolose
 Altri rifiuti metallici speciali
 Cavi usati
 Residui di rottame metallico e materiale raccolto sui veicoli di trasporto
-Metalli provenienti dalla raccolta comunale
+Metalli provenienti dalla raccolta comunale e da altre raccolte
 Rifiuti metallici non soggetti all’obbligo di controllo secondo l’OTRif
 
 4101
@@ -1600,7 +1610,6 @@ Rifiuti metallici non soggetti all’obbligo di controllo secondo l’OTRif
 4104
 4105
 4106
-4107
 
 Classe 4: rifiuti minerali
 Materiale di scavo inquinato da sostanze pericolose
@@ -1609,9 +1618,12 @@ Rifiuti edili misti contenenti sostanze pericolose
 Rifiuti provenienti dall’estrazione di risorse naturali
 Rifiuti contenenti amianto
 Altri rifiuti minerali speciali
-Materiali refrattari
+
+27
 
 22
+
+Aggiornato dal n. II dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
 
 814.600
 
@@ -1621,22 +1633,24 @@ Codice
 
 Descrizione del rifiuto
 
+4107
 4201
 4202
 
-Materiale di scavo inquinato non contenente sostanze pericolose23
+Materiali refrattari
+Materiale di scavo inquinato non contenente sostanze pericolose28
 Asfalto di demolizione con un tenore di PAH al kg compreso tra 250 e
 1000 mg
 Rifiuti edili misti e inquinati non contenenti sostanze pericolose
-Materiale di scavo non inquinato24
-Materiale di scavo lievemente inquinato25
+Materiale di scavo non inquinato29
+Materiale di scavo lievemente inquinato30
 Calcestruzzo di demolizione
 Materiale di demolizione non separato
 Scarti di mattoni
 Gesso non inquinato
 Asfalto di demolizione con un tenore che non superi i 250 mg PAH al kg
 Materiale proveniente dal rifacimento di strade
-Rifiuti di vetro dalla raccolta comunale
+Rifiuti di vetro provenienti dalla raccolta comunale e da altre raccolte
 Altri rifiuti di vetro non soggetti all’obbligo di controllo secondo l’OTRif
 Altri rifiuti minerali non soggetti all’obbligo di controllo secondo l’OTRif
 
@@ -1664,9 +1678,9 @@ Altri rifiuti minerali non soggetti all’obbligo di controllo secondo l’OTRif
 5204
 5301
 
+6101
 6201
 6202
-6203
 6301
 6302
 6303
@@ -1678,10 +1692,9 @@ Altri rifiuti minerali non soggetti all’obbligo di controllo secondo l’OTRif
 7105
 7106
 7107
-7108
-23
-24
-25
+28
+29
+30
 
 Classe 5: impianti, macchine, veicoli e accessori nonché apparecchiature
 elettriche ed elettroniche
@@ -1699,12 +1712,12 @@ Altre apparecchiature elettriche ed elettroniche e componenti
 Componenti di apparecchiature elettriche ed elettroniche non soggette
 all’obbligo di controllo secondo l’OTRif
 Classe 6: rifiuti biogeni
+Rifiuti di legno problematici
 Oli e grassi commestibili, esclusi quelli provenienti dalle raccolte comunali
-Rifiuti di legno contenenti sostanze pericolose
 Legno usato
 Legno allo stato naturale
 Scarti di legno
-Rifiuti biogeni provenienti dalla raccolta comunale
+Rifiuti biogeni provenienti dalla raccolta comunale e da altre raccolte
 Rifiuti biogeni provenienti dall’agricoltura, dall’industria e dall’artigianato
 Classe 7: fanghi e residui di trattamento
 Scorie e ceneri
@@ -1715,7 +1728,6 @@ Assorbenti, materiali filtranti e materiali a scambio ionico
 Fanghi stradali e dei pozzetti
 Altri fanghi le acque di scarico industriali
 Fanghi oleosi e residui di trattamento
-Altri residui di trattamento
 Materiale di scavo e di sgombero che non soddisfa i requisiti di cui all’all. 3 n. 2.
 Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 1.
 Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 2.
@@ -1730,12 +1742,14 @@ Codice
 
 Descrizione del rifiuto
 
+7108
 7201
 7301
 
 7303
 7304
 
+Altri residui di trattamento
 Materiale fine proveniente dalla selezione dei rifiuti edili
 Fanghi di depurazione provenienti dalla depurazione delle acque di scarico
 comunali e fanghi delle fosse settiche
@@ -1757,16 +1771,16 @@ Materiale fine proveniente dal trattamento di rifiuti edili
 8310
 
 Classe 8: altri tipi di rifiuti
-Rifiuti speciali provenienti dalla raccolta comunale
+Rifiuti speciali provenienti dalla raccolta comunale e da altre raccolte
 Residui della pulizia stradale
 Residui di incendi
-Rifiuti di carta e cartone provenienti dalla raccolta comunale
+Rifiuti di carta e cartone provenienti dalla raccolta comunale e da altre raccolte
 Altri rifiuti di carta e cartone
-Rifiuti di plastica provenienti dalla raccolta comunale
+Rifiuti di plastica provenienti dalla raccolta comunale e da altre raccolte
 Altri rifiuti di plastica
-Rifiuti tessili e abiti provenienti dalla raccolta comunale
+Rifiuti tessili e abiti provenienti dalla raccolta comunale e da altre raccolte
 Altri rifiuti tessili e abiti
-Altri rifiuti combustibili provenienti dalla raccolta comunale
+Altri rifiuti combustibili provenienti dalla raccolta comunale e da altre raccolte
 Altri rifiuti combustibili
 
 7302
@@ -1901,7 +1915,7 @@ essere impermeabilizzati in modo da impedire, durante l’esercizio e fino alla
 fine della fase di manutenzione postoperativa, l’infiltrazione dell’acqua di
 scarico nel sottosuolo e consentire che l’acqua di scarico possa essere raccolta. A tal fine sono ammesse:
 a. un’impermeabilizzazione minerale avente uno spessore di almeno 80
-cm e un coefficiente di permeabilità k inferiore o pari a 1 × 10-9 m/s e
+cm e un coefficiente di permeabilità k inferiore o pari a 1  10-9 m/s e
 formata da almeno tre strati ognuno dei quali compattato e protetto
 individualmente contro l’essiccamento;
 b. un’impermeabilizzazione con un rivestimento di asfalto avente uno
@@ -1943,7 +1957,7 @@ alcuna infiltrazione d’acqua dal compartimento di tipo B a quello di tipo A.
 La separazione di compartimenti di cui almeno uno è di tipo C, D o E deve
 garantire che non vi sia alcuno scambio di sostanze tra un compartimento e
 l’altro. Sono ammesse:
-a. separazioni minerali di uno spessore di 80 cm e un coefficiente di permeabilità k inferiore o pari a 1 × 10-9 m/s;
+a. separazioni minerali di uno spessore di 80 cm e un coefficiente di permeabilità k inferiore o pari a 1  10-9 m/s;
 b. altre separazioni se mediante prove di laboratorio e prove eseguite sul
 posto è dimostrato che sono equivalenti a una separazione minerale
 secondo la lettera a.
@@ -2234,7 +2248,7 @@ delle acque, con l’approvazione dell’UFAM.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 426
+Allegato 431
 (art. 24)
 
 Requisiti applicabili ai rifiuti impiegati per la fabbricazione
@@ -2305,7 +2319,7 @@ Carbonio organico totale (COT)
 ****
 *****
 
-26
+31
 
 32
 
@@ -2320,7 +2334,7 @@ antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene,
 benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, ben-zo[g,h,i]perilene,
 indeno[1,2,3-c,d]pirene
 
-La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137)
+La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
 
 814.600
 
@@ -2329,7 +2343,7 @@ O sui rifiuti
 1.2
 
 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze
-organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 198527 contro l’inquinamento atmosferico (OIAt).
+organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 198532 contro l’inquinamento atmosferico (OIAt).
 
 1.3
 
@@ -2385,7 +2399,7 @@ la protezione del legno mediante un procedimento a getto o ricoperti
 con un rivestimento contenente composti organo-alogenati oppure trattati in modo intensivo con prodotti per la protezione del legno come il
 pentaclorofenolo, il legname di scarto e i rifiuti di legname possono
 
-27
+32
 
 RS 814.318.142.1
 
@@ -2564,7 +2578,7 @@ della legislazione sulla protezione dell’ambiente e delle acque.
 
 O sui rifiuti
 
-Allegato 528
+Allegato 533
 (art. 19 cpv. 3, 25 cpv. 1, 35 cpv. 1, 39 cpv. 2 e 40 cpv. 3)
 
 Requisiti applicabili ai rifiuti in vista del deposito definitivo
@@ -2578,7 +2592,7 @@ all’allegato 3 numero 1, se sono state precedentemente rimosse le frazioni ric
 b. i fanghi di lavaggio della ghiaia provenienti dal trattamento di materiale
 di scavo e di sgombero secondo la lettera a;
 c. il materiale asportato dallo strato superiore e da quello inferiore del
-suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo29;
+suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo34;
 d. i materiali detritici provenienti da bacini di ritenuta.
 
 2
@@ -2607,11 +2621,11 @@ I residui vetrificati possono essere depositati in discariche e compartimenti
 di tipo B se si può escludere uno scambio di sostanze con altri rifiuti e sono
 soddisfatti i requisiti seguenti:
 
-28
-29
+33
+34
 
-Aggiornato dalla correzione del 19 lug. 2016 (RU 2016 2629). La correzione del 3 ott.
-2017 concerne soltanto il testo francese (RU 2017 5137).
+Aggiornato dalla correzione del 19 lug. 2016 (RU 2016 2629) e dal n.II dell’O del 21 set.
+2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
 RS 814.12
 
 37
@@ -2793,7 +2807,7 @@ Rifiuti depositabili in discariche e compartimenti di tipo C
 3.1
 
 Nelle discariche e nei compartimenti di tipo C è ammesso depositare i rifiuti
-seguenti, a condizione che soddisfino i requisiti di cui ai numeri 3.2−3.5:
+seguenti, a condizione che soddisfino i requisiti di cui ai numeri 3.23.5:
 a. residui prodotti dalla depurazione dei fumi in impianti nei quali vengono inceneriti i rifiuti urbani o i rifiuti di composizione analoga, sempre
 che siano stati precedentemente recuperati i metalli di cui all’articolo 32
 capoverso 2 lettera g;
@@ -2958,9 +2972,14 @@ c. i residui vetrificati secondo il numero 2.2;
 d. le scorie con un tenore massimo di 20 000 mg COT al kg provenienti da
 impianti nei quali sono sottoposti a trattamento termico i rifiuti speciali;
 e. le ceneri dei filtri lavate con acidi;
-f. le ceneri, lavate con acidi, derivanti dal trattamento termico di legname
-e con un tenore massimo di 20 000 mg COT al kg;
-g. il materiale minerale non combustibile proveniente da parapalle.
+f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri
+dei filtri derivanti dal trattamento termico di legna da ardere secondo
+l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 198535
+contro l’inquinamento atmosferico (OIAt);
+g. le ceneri di griglia e le ceneri residue derivanti dal trattamento termico
+di legna che secondo l’allegato 5 cifra 31 capoverso 2 OIAt non è considerata legna da ardere, con un tenore massimo di 20 000 mg COT al
+kg;
+h. il materiale minerale non combustibile proveniente da parapalle.
 
 4.2
 
@@ -2982,35 +3001,14 @@ b. contengono al massimo 20 000 mg COT al kg.
 
 4.4
 
-Le ceneri residue del trattamento termico di legname e fanghi di depurazione
-e il materiale minerale combustibile proveniente da parapalle possono essere
-depositati in discariche o compartimenti di tipo D se:
+Le ceneri residue del trattamento termico di fanghi di depurazione e il materiale minerale non combustibile proveniente da parapalle possono essere depositati in discariche o compartimenti di tipo D se:
 a. non superano i valori limite seguenti (tenori totali):
-Sostanza
 
-Antimonio
-Arsenico
-Piombo
-Cadmio
-Cromo totale
-Cromo (VI)
-Rame
-Nichel
-Mercurio
+35
+
 42
 
-Valori limite in mg/kg
-di sostanza secca
-
-50
-50
-2000
-10
-1000
-0,5
-5000
-1000
-5
+RS 814.318.142.1
 
 814.600
 
@@ -3021,6 +3019,15 @@ Sostanza
 Valori limite in mg/kg
 di sostanza secca
 
+Antimonio
+Arsenico
+Piombo
+Cadmio
+Cromo totale
+Cromo (VI)
+Rame
+Nichel
+Mercurio
 Zinco
 Idroclorofluorocarburi volatili (HCFC)*
 Bifenili policlorurati (PCB)**
@@ -3032,6 +3039,15 @@ Idrocarburi aromatici policiclici (PAH)*****
 Benzo(a)pirene
 Carbonio organico totale (COT)
 
+50
+50
+2000
+10
+1000
+0,5
+5000
+1000
+5
 5000
 1
 1
@@ -3066,14 +3082,31 @@ c. la frazione fine non combustibile risultante dal trattamento meccanico a
 secco di rifiuti edili, a condizione che tale frazione non superi i valori
 limite relativi ai PCB e ai PAH di cui al numero 5.2 lettera a;
 d. i rifiuti edili di materiali compositi non combustibili;
-e. i rifiuti contenenti amianto.
+e. i rifiuti contenenti amianto;
+f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri
+dei filtri derivanti dal trattamento termico di legna da ardere secondo
+l’allegato 5 cifra 31 capoverso 1 OIAt;
+
+43
+
+814.600
+g.
 
 5.2
+
+Protezione dell'equilibrio ecologico
+
+le ceneri di griglia e le ceneri residue derivanti dal trattamento termico
+di legna che secondo l’allegato 5 cifra 31 capoverso 2 OIAt non è considerata legna da ardere, con un tenore massimo di 50 000 mg COT al
+kg.
 
 Nelle discariche e nei compartimenti di tipo E è ammesso depositare altri
 rifiuti se:
 a. non sono superati i valori limite seguenti (tenori totali):
 Sostanza
+
+Valori limite in mg/kg
+di sostanza secca
 
 Antimonio
 Arsenico
@@ -3081,27 +3114,6 @@ Piombo
 Cadmio
 Cromo totale
 Cromo (VI)
-
-Valori limite in mg/kg
-di sostanza secca
-
-50
-50
-2000
-10
-1000
-0,5
-43
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
-Sostanza
-
-Valori limite in mg/kg
-di sostanza secca
-
 Rame
 Nichel
 Mercurio
@@ -3116,6 +3128,12 @@ Idrocarburi aromatici policiclici (PAH)*****
 Benzo(a)pirene
 Carbonio organico totale (COT)
 
+50
+50
+2000
+10
+1000
+0,5
 5000
 1000
 5
@@ -3152,6 +3170,12 @@ I rifiuti il cui deposito è ammesso nelle discariche e nei compartimenti di
 tipo A possono essere depositati in discariche e compartimenti di tipo E come strato di livellamento prima che venga ricoperta la superficie, sempre
 che, per farlo, non possano essere utilizzati rifiuti di cui ai numeri 5.1–5.3.
 
+44
+
+O sui rifiuti
+
+814.600
+
 6
 
 Prova e integrazione dei valori limite
@@ -3169,26 +3193,21 @@ Se i rifiuti contengono sostanze pericolose per l’ambiente per le quali i
 numeri 1–5 non contemplano valori limite, previa approvazione dell’UFAM
 l’autorità cantonale li stabilisce per il singolo caso conformemente alle prescrizioni della legislazione sulla protezione dell’ambiente e delle acque.
 
-44
-
-O sui rifiuti
+45
 
 814.600
+
+Protezione dell'equilibrio ecologico
+
 Allegato 6
 (art. 48)
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...30
+...36
 
-30
-
-Le mod. possono essere consultate alla RU 2015 5699.
-
-45
-
-814.600
+36
 
 46
 
-Protezione dell'equilibrio ecologico
+Le mod. possono essere consultate alla RU 2015 5699.
