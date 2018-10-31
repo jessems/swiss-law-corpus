@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181001-fr-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er octobre 2018)
+du 26 octobre 2011 (Etat le 1er novembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7937,15 +7937,15 @@ douane par tarifaire
 
 4.70
 3.70
-8.00
-0.80
-9.00
-9.00
-0.80
-9.00
-9.00
-0.90
-8.00
+6.00 *
+0.60 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
+7.00 *
+0.70 *
+6.00 *
 0.00
 0.00
 0.70
@@ -7955,10 +7955,10 @@ douane par tarifaire
 0.70
 0.70
 1.30
-1.85
+1.60 *
 42.00
 0.00
-10.00 *
+10.00
 13.00
 13.00
 0.20
@@ -7972,7 +7972,7 @@ douane par tarifaire
 17.00
 22.00
 15.00
-16.00
+14.00 *
 
 0508.0091
 0708.9010
@@ -8020,16 +8020,16 @@ douane par tarifaire
 [1]
 
 4.70
-9.00
-0.80
-8.00
-9.00
-0.90
-8.00
-9.00
-0.90
-9.00
-9.00
+7.00 *
+0.60 *
+6.00 *
+7.00 *
+0.70 *
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
 0.00
 0.00
 0.00
@@ -8042,7 +8042,7 @@ douane par tarifaire
 13.00
 0.00
 43.00
-1.00 *
+1.00
 0.00
 0.00
 13.00
@@ -8051,10 +8051,10 @@ douane par tarifaire
 13.00
 13.00
 7.00
-23.55 *
+23.55
 17.00
 15.00
-15.00
+13.00 *
 14.00
 20.00
 
@@ -8104,16 +8104,16 @@ douane par tarifaire
 [1]
 
 0.00
-10.00 *
-8.00
-9.00
-0.90
-9.00
-9.00
-0.90
-9.00
-8.00
-0.90
+10.00
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
 0.00
 0.00
 0.00
@@ -8122,10 +8122,10 @@ douane par tarifaire
 13.00
 13.00
 13.00
-4.00
-8.00
+3.50 *
+7.00 *
 13.00
-2.50 *
+2.50
 13.00
 13.00
 13.00
@@ -8133,11 +8133,11 @@ douane par tarifaire
 0.00
 13.00
 7.00
-10.00
+8.00 *
 0.20
-16.00 *
+16.00
 1.70
-17.00 *
+17.00
 20.00
 19.00
 15.00
@@ -8188,16 +8188,16 @@ douane par
 [1]
 
 3.70
-10.00 *
-8.00
-0.90
-9.00
-8.00
-0.90
-9.00
-9.00
-0.80
-9.00
+10.00
+6.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
 0.00
 0.00
 0.00
@@ -8206,8 +8206,8 @@ douane par
 7.00
 7.00
 13.00
-0.25
-1.20
+0.20 *
+1.05 *
 0.00
 13.00
 0.00
@@ -8217,17 +8217,17 @@ douane par
 13.00
 7.00
 0.20
-1.00
+0.80 *
 14.00
-21.00
+19.00 *
 18.00
-25.00 *
+25.00
 0.00
 14.00
-17.00
+16.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 sept. 2018, en vigueur depuis le
-1er oct. 2018 (RO 2018 3235).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 oct. 2018, en vigueur depuis le
+1er nov. 2018 (RO 2018 3773).
 
 916.01
 
@@ -8297,11 +8297,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.65
-6.00
-22.65
+22.30 *
+3.00 *
+22.30 *
 2.70
-11.00
+9.00 *
 1.70
 0.00
 3.70
@@ -8414,8 +8414,8 @@ douane par tarifaire
 [1]
 
 15.00
-26.95 *
-16.00
+26.95
+15.00 *
 0.00
 0.00
 1.70
@@ -8645,7 +8645,7 @@ douane par
 (CHF)
 [1]
 
-15.00
+13.00 *
 0.70
 2.70
 10.70
@@ -8747,7 +8747,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
@@ -8796,7 +8796,7 @@ douane par tarifaire
 8.70
 15.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -8841,14 +8841,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-4.00 *
+4.00
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.10 *
+4.85 *
 17.70
 
 1513.2991
@@ -8887,14 +8887,14 @@ douane par
 9.00
 0.00
 0.00
-5.00 *
+5.00
 1.00
 0.00
 0.00
 0.00
 0.00
-5.10 *
-5.10 *
+4.85 *
+4.85 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8987,9 +8987,9 @@ Contingent tarifaire
 Mise à jour selon le ch. I des O du 23 mai 2012 (RO 2012 3437), du 20 mai 2015
 (RO 2015 1759), le ch. II de l’O du 26 oct. 2016 (RO 2016 4083), le ch. I al. 1 de l’O du
 9 déc. 2016 (RO 2016 4947), le ch. I des O de l’OFAG du 12 déc. 2016 (RO 2016 4951),
-du 13 fév. 2017 (RO 2017 639), du 27 mars 2017 (RO 2017 2245), du 18 oct. 2017
-(RO 2017 6113) et le ch II de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6107).
+du 27 mars 2017 (RO 2017 2245), du 18 oct. 2017 (RO 2017 6113),
+le ch II de l’O du 18 oct. 2017 (RO 2017 6107) et le ch. I de l’O du 12 oct. 2018, en
+vigueur depuis le 1er nov. 2018 (RO 2018 3541).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9290,7 +9290,7 @@ Pommes de terre et produits à base de pommes de terre,
 dont:
 Pommes de terre de semence
 Augmentation temporaire du contingent tarifaire partiel
-pour 2017: dès le 1er mars et jusqu’au 31 décembre
+pour 2018: du 1er novembre au 31 décembre
 Pommes de terre destinées à la transformation
 Augmentation temporaire du contingent tarifaire partiel
 pour 2017: du 1er janvier au 30 juin
@@ -9305,7 +9305,7 @@ tarifaire
 
 23 750
 4000
-2500
+2 000
 9250
 30 000
 6500
