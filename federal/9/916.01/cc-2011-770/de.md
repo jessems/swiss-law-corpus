@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181001-de-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Oktober 2018)
+vom 26. Oktober 2011 (Stand am 1. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8097,15 +8097,15 @@ brutto
 
 4.70
 3.70
-8.00
-0.80
-9.00
-9.00
-0.80
-9.00
-9.00
-0.90
-8.00
+6.00 *
+0.60 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
+7.00 *
+0.70 *
+6.00 *
 0.00
 0.00
 0.70
@@ -8115,10 +8115,10 @@ brutto
 0.70
 0.70
 1.30
-1.85
+1.60 *
 42.00
 0.00
-10.00 *
+10.00
 13.00
 13.00
 0.20
@@ -8132,21 +8132,21 @@ brutto
 17.00
 22.00
 15.00
-16.00
-22.65
-6.00
+14.00 *
+22.30 *
+3.00 *
 
 4.70
-9.00
-0.80
-8.00
-9.00
-0.90
-8.00
-9.00
-0.90
-9.00
-9.00
+7.00 *
+0.60 *
+6.00 *
+7.00 *
+0.70 *
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
 0.00
 0.00
 0.00
@@ -8159,7 +8159,7 @@ brutto
 13.00
 0.00
 43.00
-1.00 *
+1.00
 0.00
 0.00
 13.00
@@ -8168,26 +8168,26 @@ brutto
 13.00
 13.00
 7.00
-23.55 *
+23.55
 17.00
 15.00
-15.00
+13.00 *
 14.00
 20.00
 15.00
-26.95 *
+26.95
 
 0.00
-10.00 *
-8.00
-9.00
-0.90
-9.00
-9.00
-0.90
-9.00
-8.00
-0.90
+10.00
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
 0.00
 0.00
 0.00
@@ -8196,10 +8196,10 @@ brutto
 13.00
 13.00
 13.00
-4.00
-8.00
+3.50 *
+7.00 *
 13.00
-2.50 *
+2.50
 13.00
 13.00
 13.00
@@ -8207,11 +8207,11 @@ brutto
 0.00
 13.00
 7.00
-10.00
+8.00 *
 0.20
-16.00 *
+16.00
 1.70
-17.00 *
+17.00
 20.00
 19.00
 15.00
@@ -8219,16 +8219,16 @@ brutto
 15.00
 
 3.70
-10.00 *
-8.00
-0.90
-9.00
-8.00
-0.90
-9.00
-9.00
-0.80
-9.00
+10.00
+6.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
 0.00
 0.00
 0.00
@@ -8237,8 +8237,8 @@ brutto
 7.00
 7.00
 13.00
-0.25
-1.20
+0.20 *
+1.05 *
 0.00
 13.00
 0.00
@@ -8248,19 +8248,19 @@ brutto
 13.00
 7.00
 0.20
-1.00
+0.80 *
 14.00
-21.00
+19.00 *
 18.00
-25.00 *
+25.00
 0.00
 14.00
-17.00
-15.00
+16.00 *
+13.00 *
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 17. Sept. 2018, in Kraft seit 1. Okt. 2018
-(AS 2018 3235).
+Fassung gemäss Ziff. I der V des BLW vom 22. Okt. 2018, in Kraft seit 1. Nov. 2018
+(AS 2018 3773).
 
 916.01
 
@@ -8510,9 +8510,9 @@ brutto
 1513.2991
 1514.9910
 
-22.65
+22.30 *
 2.70
-11.00
+9.00 *
 1.70
 0.00
 3.70
@@ -8565,7 +8565,7 @@ brutto
 0.00
 0.00
 
-16.00
+15.00 *
 0.00
 0.00
 1.70
@@ -8843,7 +8843,7 @@ brutto
 0.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
@@ -8863,7 +8863,7 @@ brutto
 8.70
 15.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -8880,14 +8880,14 @@ brutto
 0.00
 0.00
 0.00
-4.00 *
+4.00
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.10 *
+4.85 *
 17.70
 
 0.00
@@ -8898,14 +8898,14 @@ brutto
 9.00
 0.00
 0.00
-5.00 *
+5.00
 1.00
 0.00
 0.00
 0.00
 0.00
-5.10 *
-5.10 *
+4.85 *
+4.85 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8998,9 +8998,9 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
 (AS 2015 1759), Ziff. II der V vom 26. Okt. 2016 (AS 2016 4083), Ziff. I Abs. 1 der V
 vom 9. Dez. 2016 (AS 2016 4947), Ziff. I der V des BLW vom 12. Dez. 2016
-(AS 2016 4951), vom 13. Febr. 2017 (AS 2017 639), vom 27. März 2017
-(AS 2017 2245), vom Ziff. I der V vom 18. Okt. 2017 (AS 2017 6113) und Ziff. II der V
-vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
+(AS 2016 4951), vom 27. März 2017 (AS 2017 2245), vom Ziff. I der V vom
+18. Okt. 2017 (AS 2017 6113), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107) und
+Ziff. I der V des BLW vom 12. Okt. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3541).
 Gültig ab 1. Juli 2012.
 
 63
@@ -9304,7 +9304,7 @@ Erzeugnis
 Kartoffeln und Kartoffelprodukte, davon:
 Saatkartoffeln
 Vorübergehende Erhöhung des Teilzollkontingents
-für 2017: ab 1. März bis zum 31. Dezember
+für 2018: ab 1. November bis 31. Dezember 2018
 Veredelungskartoffeln
 Vorübergehende Erhöhung des Teilzollkontingents
 für 2017: ab 1. Januar bis zum 30. Juni
@@ -9320,7 +9320,7 @@ Umfang des Zollkontingents (Tonnen)
 
 23 750
 4000
-2500
+2 000
 9250
 30 000
 6500
