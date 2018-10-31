@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180901-it-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20181101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° settembre 2018)
+del 4 aprile 2007 (Stato 1° novembre 2018)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -780,8 +780,8 @@ Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Agg
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
-6665), delle O della DGD del 23 ago. 2018, in vigore dal 1° set. 2018 (RU 2018 3139
-3141).
+6665), delle O della DGD del 23 ago. 2018 (RU 2018 3139 3141) e del 24 ott. 2018, in
+vigore dal 1° nov. 2018 (RU 2018 3813).
 
 11
 
@@ -1296,7 +1296,7 @@ esente
 
 3.50
 
-5.—
+4.––
 
 3.50
 
@@ -1447,7 +1447,7 @@ peso lordo
 10.—
 10.—
 10.—
-9.—
+7.80
 
 —.60
 10.—
@@ -1581,7 +1581,7 @@ peso lordo
 —.35
 
 10.—
-9.60
+9.––
 
 10.80
 10.—
