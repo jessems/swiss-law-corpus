@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20180101-de-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20181101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 17. Februar 2010 (Stand am 1. Januar 2018)
+vom 17. Februar 2010 (Stand am 1. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -1069,10 +1069,7 @@ SR 680
 
 Bundesrat und Bundesverwaltung
 
-a.
-
-Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der EAV erteilt.
-
+a.47 Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
 b.
 
 Die EAV überwacht die Verwendung der von ihr mit Bewilligung abgegebenen gebrannten Wasser.
@@ -1082,13 +1079,44 @@ c.
 Die EAV führt den Betrieb in Schachen, Kanton Luzern, weiter und wickelt
 alle damit verbundenen Rechtsgeschäfte ab.
 
+Art. 29b48
+
+Übergangsbestimmung zur Änderung vom 28. September 2018
+
+Bis zum Inkrafttreten der Artikel 71 und 76b der Änderungen vom 30. September
+201649 des AlkG50:
+a.
+
+erfüllt die EZV alle Aufgaben des Alkoholrechts;
+
+b.
+
+schliesst die EAV alle Rechtsgeschäfte ab, die am 1. November 2018 hängig
+und mit ihrer bisherigen Geschäftstätigkeit verbunden waren.
+
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
+47
+
+48
+
+49
+50
+
 16
+
+Fassung gemäss Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der
+Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018
+(AS 2018 3503).
+Eingefügt durch Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der
+Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018
+(AS 2018 3503).
+AS 2017 777
+SR 680
 
 Organisationsverordnung für das EFD
 
@@ -1098,9 +1126,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…47
+…51
 
-47
+51
 
 Die Änd. können unter AS 2010 635 konsultiert werden.
 

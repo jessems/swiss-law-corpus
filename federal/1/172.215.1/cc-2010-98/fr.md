@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20180101-fr-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20181101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er janvier 2018)
+du 17 février 2010 (Etat le 1er novembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -1096,35 +1096,28 @@ Art. 29
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 29a45
 
-Dispositions transitoires relatives à la modification
-du 17 septembre 2017
-
-Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76b la modification du
-30 septembre 201646 de la loi fédérale du 2 juin 1932 (Lalc)47 prévues par, l’AFD
 44
-45
-46
 
 [RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
 1 5363 annexe ch. 2]
-Introduits par le ch. II 4 de l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, en vigueur
-depuis le 1er janv. 2018 (RO 2017 5161).
-RO 2017 777
 
 15
 
 172.215.1
+Art. 29a45
 
 Conseil fédéral et administration fédérale
 
+Dispositions transitoires relatives à la modification
+du 15 septembre 2017
+
+Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76b de la modification du
+30 septembre 201646 de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)47, l’AFD
 assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des
 exceptions suivantes:
-a.
-
-la RFA octroie les autorisations visées à l’art. 27, al. 2, LAlc;
-
+a.48 la Régie fédérale des alcools (RFA) octroie les autorisations visées à
+l’art. 27, al. 2, LAlc.
 b.
 
 la RFA surveille l’utilisation des boissons distillées qu’elle vend aux détenteurs de licence;
@@ -1134,16 +1127,47 @@ c.
 la RFA continue de gérer l’exploitation de Schachen, située dans le canton
 de Lucerne, et conclut les actes juridiques correspondants.
 
+Art. 29b49
+
+Dispositions transitoires relatives à la modification du
+28 septembre 2018
+
+Jusqu’à l’entrée en vigueur des art. 71 et 76b de la modification du 30 septembre
+201650 de la LAlc51:
+a.
+
+l’AFD assume toutes les tâches découlant de la législation sur l’alcool;
+
+b.
+
+la RFA conclut tous les actes juridiques qui sont pendants le 1er novembre
+2018 et qui sont liés à son ancienne activité.
+
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
+45
+46
 47
+48
+49
+50
+51
 
 16
 
+Introduit par le ch. II 4 de l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, en vigueur
+depuis le 1er janv. 2018 (RO 2017 5161).
+RO 2017 777
+RS 680
+Nouvelle teneur selon l’art. 4 de l’O du 28 sept. 2018, en vigueur depuis le
+1er nov. 2018 (RO 2018 3503).
+Introduit par l’art. 4 de l’O du 28 sept. 2018 sur l’alcool, en vigueur depuis le 1er nov.
+2018 (RO 2011 3787).
+RO 2017 777
 RS 680
 
 Organisation du DFF. O
@@ -1153,9 +1177,9 @@ Annexe
 (art. 29)
 
 Modification du droit en vigueur
-…48
+…52
 
-48
+52
 
 Les mod. peuvent être consultées au RO 2010 635.
 
