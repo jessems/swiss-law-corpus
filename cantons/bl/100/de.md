@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/15839/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/15841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 1. Januar 2018)
+Vom 17. Mai 1984 (Stand 1. November 2018)
 
 Das Baselbieter Volk,
-eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst
-am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als In dividuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den
+eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition
+und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am
+Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den
 Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in
 seiner Vielfalt zu erhalten,
 gibt sich folgende Verfassung:1)
@@ -30,7 +31,7 @@ Stellung des Kantons
 1
 Der Kanton Basel-Landschaft ist ein eigenständiger Kanton der Schweizerischen Eidgenossenschaft.
 2
-Er beteiligt sich aktiv an der Gestaltung der Eidgenossenschaft und unter stützt den Bund in der Erfüllung seiner Aufgaben.
+Er beteiligt sich aktiv an der Gestaltung der Eidgenossenschaft und unterstützt den Bund in der Erfüllung seiner Aufgaben.
 3
 Seine Behörden wirken darauf hin, dass er zu einem Vollkanton mit einer
 ganzen Standesstimme und mit zwei Mitgliedern des Ständerates wird. *
@@ -60,8 +61,8 @@ Interkantonale und regionale Zusammenarbeit
 Die Behörden des Kantons Basel-Landschaft streben in der Region und der
 Nordwestschweiz eine Verstärkung der Zusammenarbeit an. Sie arbeiten zur
 Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden anderer
-Kantone, – insbesondere der Kantone Basel-Stadt, Aargau, Solothurn und
-Jura –, der Gemeinden in der Region und des benachbarten Auslands zusammen. *
+Kantone, – insbesondere der Kantone Basel-Stadt, Aargau, Solothurn und Jura
+–, der Gemeinden in der Region und des benachbarten Auslands zusammen. *
 2
 Die Behörden des Kantons Basel-Landschaft sind bestrebt, mit Behörden des
 In- und Auslandes, der Region und insbesondere der Nordwestschweiz Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen. *
@@ -70,9 +71,9 @@ Die Behörden des Kantons Basel-Landschaft wirken darauf hin, für Vorhaben
 von regionalem, kantons- und länderübergreifendem Interesse die Unterstützung des Bundes zu erreichen. *
 4
 Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
-Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen
-ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen,
-den Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren. *
+Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden
+betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen, den
+Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren. *
 5
 Die demokratischen Mitwirkungsrechte sind zu gewährleisten. *
 § 4
@@ -98,6 +99,7 @@ staatlicher Gewalt.
 Freiheitsrechte
 1
 Der Staat schützt die Freiheitsrechte.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -110,7 +112,7 @@ GS 29.276
 
 Gewährleistet sind insbesondere:
 a.
-das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewe gungsfreiheit,
+das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit,
 b.
 Glaubens- und Gewissensfreiheit,
 c.
@@ -227,8 +229,7 @@ GS 29.276
 § 15
 Schranken der Grundrechte
 1
-Die Grundrechte dürfen nur eingeschränkt werden, wenn und soweit ein
-überwiegendes öffentliches Interesse es rechtfertigt. Ihr Kern ist unantastbar.
+Die Grundrechte dürfen nur eingeschränkt werden, wenn und soweit ein überwiegendes öffentliches Interesse es rechtfertigt. Ihr Kern ist unantastbar.
 2
 Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage;
 schwerwiegende Einschränkungen müssen im Gesetz ausdrücklich vorgesehen sein. Vorbehalten bleiben Fälle ernster, unmittelbarer und offensichtlicher
@@ -240,7 +241,7 @@ das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde
 liegt.
 4
 Verhaftungen, Durchsuchungen und Beschlagnahmungen dürfen nur in den
-vom Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und andere menschenunwürdige Behandlungen sind in keinem Fall zu lässig.
+vom Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
 2.3 Sozialrechte
 § 16
 Existenzgarantie und soziale Sicherheit
@@ -347,7 +348,7 @@ Kanton und Gemeinden sorgen dafür, dass das Stimmrecht ohne unzumutbaren Aufwan
 § 24
 Wahlen in Bundesorgane
 1
-Das Volk wählt an der Urne die basellandschaftlichen Mitglieder des Natio nalrates und des Ständerates.
+Das Volk wählt an der Urne die basellandschaftlichen Mitglieder des Nationalrates und des Ständerates.
 2
 Die Mitglieder beider Rate werden für die gleiche Amtsdauer gewählt.
 § 25
@@ -515,8 +516,7 @@ Eine Vorlage bedarf zu ihrer Annahme der Mehrheit der gültigen Stimmen.
 Anhörung
 1
 Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates wird die
-Öffentlichkeit rechtzeitig informiert. Die Betroffenen sind in geeigneter Form
-anzuhören. Jeder kann Vorschläge unterbreiten.
+Öffentlichkeit rechtzeitig informiert. Die Betroffenen sind in geeigneter Form anzuhören. Jeder kann Vorschläge unterbreiten.
 2
 Bei Vorlagen, die der Volksabstimmung offenstehen, werden die politischen
 Parteien und interessierte Organisationen zur Vernehmlassung eingeladen.
@@ -530,8 +530,8 @@ Die politischen Parteien und Organisationen wirken bei der Meinungs- und
 Willensbildung des Volkes mit.
 2
 Der Kanton fördert die politischen Parteien in der Erfüllung dieser Aufgabe,
-sofern ihr Aufbau demokratischen Grundsätzen entspricht, sie sich über die regelmässige und gesamthafte Betätigung in einem erheblichen Teil des
-Kantons ausweisen und über die Herkunft und Verwendung ihrer Mittel öffentlich Rechenschaft ablegen.
+sofern ihr Aufbau demokratischen Grundsätzen entspricht, sie sich über die regelmässige und gesamthafte Betätigung in einem erheblichen Teil des Kantons
+ausweisen und über die Herkunft und Verwendung ihrer Mittel öffentlich Rechenschaft ablegen.
 3.6 Sicherung der Volksrechte
 § 36
 Übertragung von Befugnissen
@@ -568,15 +568,15 @@ die unzulässige Übertragung von Befugnissen des Volkes an andere Organe.
 § 38
 Ausführungsbestimmungen
 1
-Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung
-der Volksrechte sowie über politische Parteien.
+Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der
+Volksrechte sowie über politische Parteien.
 
 4 Gliederung des Kantons
 4.1 Kantonsgebiet und Hauptort
 § 39
 Kantonsgebiet
 1
-Der Kanton Basel-Landschaft umfasst das Gebiet, das ihm durch die Schweizerische Eidgenossenschaft gewährleistet ist.
+Der Kanton Basel-Landschaft umfasst das Gebiet, das ihm durch die Schwei zerische Eidgenossenschaft gewährleistet ist.
 2
 Für Änderungen im Bestand des Kantonsgebietes ist eine Volksabstimmung
 erforderlich.
@@ -605,8 +605,7 @@ GS 29.276
 
 2
 
-Der Kanton ist in die Bezirke Arlesheim, Laufen, Liestal, Sissach und
-Waldenburg eingeteilt.
+Der Kanton ist in die Bezirke Arlesheim, Laufen, Liestal, Sissach und Waldenburg eingeteilt.
 3
 Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Bezirken.
 Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt
@@ -633,22 +632,20 @@ Stellung und Aufgaben
 1
 Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
 2
-Die Einwohnergemeinden erfüllen die Aufgaben von lokaler Bedeutung, soweit diese nicht in die Zuständigkeit anderer Organisationen fallen, und die ih nen vom Kanton übertragenen Obliegenheiten.
+Die Einwohnergemeinden erfüllen die Aufgaben von lokaler Bedeutung, soweit diese nicht in die Zuständigkeit anderer Organisationen fallen, und die ihnen vom Kanton übertragenen Obliegenheiten.
 3
 Die Bürgergemeinden verleihen das Bürgerrecht, fördern das Kulturleben,
 verwalten das Bürgergut und bewirtschaften ihre Waldungen. Sie arbeiten mit
 den Einwohnergemeinden zusammen.
 4
-Wo keine Bürgergemeinde besteht, verleiht die Einwohnergemeinde das Bür gerrecht.
+Wo keine Bürgergemeinde besteht, verleiht die Einwohnergemeinde das Bürgerrecht.
 § 45
 Selbständigkeit
 1
 Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich
-selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und
-Mitarbeiter zu wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Er messen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten. *
+selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter zu wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten. *
 2
-Alle kantonalen Organe achten und schützen die Selbständigkeit der
-Gemeinden. *
+Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. *
 3
 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 * Änderungstabellen am Schluss des Erlasses
@@ -691,8 +688,8 @@ Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwal tung
 1
 Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz
 der Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit
-dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die
-dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen (fiskalische Äquivalenz).
+dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen
+(fiskalische Äquivalenz).
 2
 Sie gewähren den Gemeinden grösstmögliche Regelungs- und Vollzugsfreiheit (Gemeindeautonomie) und können für sie unterschiedliche Regelungen
 vorsehen (Variabilität).
@@ -743,7 +740,7 @@ Regierungsrates sind die betroffenen Gemeinden rechtzeitig anzuhören.
 1
 Mitglieder der kantonalen Behörden werden durch Wahl auf Amtsperiode bestimmt.
 2
-Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öf fentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die
+Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öffentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die
 Wahl auf Amtsperiode vorsehen.
 § 50 *
 Voraussetzungen der Wahl oder Anstellung
@@ -770,8 +767,8 @@ GS 29.276
 
 2
 
-Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der erstinstanzlichen Gerichte, Mitglieder von Behörden selbständiger
-kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören. *
+Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber
+der erstinstanzlichen Gerichte, Mitglieder von Behörden selbständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören. *
 3
 Das Nähere bestimmt das Gesetz. Es kann weitere Unvereinbarkeiten für
 andere Behörden festlegen.
@@ -816,7 +813,7 @@ Angebrochene Amtsperioden sind ganzen gleichgestellt.
 § 55 *
 Öffentlichkeit von Verhandlungen
 1
-Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnah men bestimmt das Gesetz.
+Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen bestimmt das Gesetz.
 § 56 *
 Information
 1
@@ -851,8 +848,8 @@ Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
 § 59
 Amtsgelübde
 1
-Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung
-und Gesetz.
+Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und
+Gesetz.
 § 60
 Verantwortlichkeiten
 1
@@ -1008,7 +1005,7 @@ Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit
 ausüben. In Erwerbsunternehmungen können sie nur als Vertreter des
 Kantons tätig sein.
 2
-Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung angehören.
+Die Mitglieder des Regierungsrates können nicht gleichzeitig der Bundesversammlung angehören. *
 § 73
 Planung
 1
@@ -1064,7 +1061,7 @@ Leitung und Verwaltung
 Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die
 anderen Träger öffentlicher Aufgaben.
 2
-Er sorgt für eine rechtmässige und wirksame Verwaltungstätigkeit und bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisati on.
+Er sorgt für eine rechtmässige und wirksame Verwaltungstätigkeit und bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
 3
 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.
 4
@@ -1102,6 +1099,8 @@ Durch Gesetz können bestimmte Entscheidungsbefugnisse des Regierungsrates dem R
 Kantonale Verwaltung
 1
 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei. *
+2
+Jedes Mitglied des Regierungsrates steht einer Direktion vor.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1110,15 +1109,12 @@ GS 29.276
 
 100
 
-2
+3
 
-Jedes Mitglied des Regierungsrates steht einer Direktion vor.
 Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine
 Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
 4
-Das Gesetz bezeichnet diejenigen Verwaltungsorgane, in welche alle Stimm berechtigten im Nebenamt wählbar sind.
-3
-
+Das Gesetz bezeichnet diejenigen Verwaltungsorgane, in welche alle Stimmberechtigten im Nebenamt wählbar sind.
 § 80
 Andere Träger öffentlicher Aufgaben
 1
@@ -1128,7 +1124,7 @@ Der Kanton kann sich zur Erfüllung seiner Aufgaben an Zweckverbänden sowie an 
 3
 Er kann Verwaltungsaufgaben selbständigen Verwaltungsbetrieben, Gemeinden, interkantonalen und interkommunalen Organisationen, gemischtwirtschaftlichen Unternehmungen sowie privatrechtlichen Organisationen übertragen.
 4
-Der Rechtsschutz der Bürger und die Aufsicht durch Landrat und Regierungsrat müssen in jedem Fall sichergestellt sein.
+Der Rechtsschutz der Bürger und die Aufsicht durch Landrat und Regierungs rat müssen in jedem Fall sichergestellt sein.
 § 81
 Organisation und Verfahren
 1
@@ -1158,9 +1154,8 @@ Zivilgerichtsbarkeit
 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 a.
 die Friedensrichter,
-*
-b.
-die Zivilkreisgerichte,
+b. * die Zivilkreisgerichte,
+c. * das Kantonsgericht.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1169,11 +1164,12 @@ GS 29.276
 
 100
 
-c. * das Kantonsgericht.
 2
+
 Das Gesetz kann bestimmte Streitigkeiten besonderen Gerichten zuweisen.
-3
 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt. Schiedsgerichtsurteile können nach Massgabe des Gesetzes an kantonale Gerichte weitergezogen werden.
+3
+
 § 84 *
 Strafrechtspflege
 1
@@ -1219,32 +1215,30 @@ Beim Verfassungsgericht können nicht angefochten werden:
 a.
 Verfassungsbestimmungen und Gesetze, ausgenommen im Falle ihrer
 Anwendung,
-
+b.
+durch Bundesrecht oder Gesetz als Ausnahme bezeichnete Beschlüsse
+des Landrates und des Regierungsrates,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
 
-23
-
 100
 
-b.
-
-durch Bundesrecht oder Gesetz als Ausnahme bezeichnete Beschlüsse
-des Landrates und des Regierungsrates,
-die Dringlicherklärung eines Gesetzes.
-
+23
 c.
+
+die Dringlicherklärung eines Gesetzes.
 
 § 87
 Organisation und Verfahren
 1
 Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und
-Verfahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss gewährleistet sein. *
+Verfahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren
+muss gewährleistet sein. *
 2
 Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbarkeiten eingesetzt werden.
 3
-Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und er stattet dem Landrat jährlich Bericht. *
+Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet dem Landrat jährlich Bericht. *
 4
 Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte. *
 5.5 Ombudsman
@@ -1331,7 +1325,7 @@ GS 29.276
 
 3
 
-Der Besuch der öffentlichen Schulen soll ohne Beeinträchtigung der Glau bens- und Gewissensfreiheit möglich sein.
+Der Besuch der öffentlichen Schulen soll ohne Beeinträchtigung der Glaubens- und Gewissensfreiheit möglich sein.
 4
 Kanton und Gemeinden fördern die Integration behinderter Kinder in die Gesellschaft durch eine der Behinderung angepasste Schulbildung.
 § 96
@@ -1347,7 +1341,7 @@ Lehranstalten gemeinsam führen.
 § 97
 Berufs- und Erwachsenenbildung
 1
-Der Kanton gewährleistet und unterstützt die berufliche Aus- und Weiterbil dung.
+Der Kanton gewährleistet und unterstützt die berufliche Aus- und Weiterbildung.
 2
 Er übt die Aufsicht über das Berufsbildungswesen aus und fördert die Allgemeinbildung der Lehrlinge.
 3
@@ -1404,7 +1398,7 @@ Sie schützen erhaltenswerte Landschafts- und Ortsbilder sowie Naturdenkmäler u
 § 103
 Sozialhilfe
 1
-Kanton und Gemeinden sorgen in Zusammenarbeit mit privaten Organisatio nen für hilfsbedürftige Menschen.
+Kanton und Gemeinden sorgen in Zusammenarbeit mit privaten Organisationen für hilfsbedürftige Menschen.
 2
 Sie sind insbesondere bestrebt, sozialen Notlagen vorzubeugen, deren Ursachen zu beseitigen und deren Folgen zu beheben. Sie fördern die Vorkehren
 zur Selbsthilfe.
@@ -1455,8 +1449,8 @@ dem Grundsatz der haushälterischen Nutzung des Bodens durch verdichtetes
 Bauen und fördert das altersgerechte Wohnen. *
 2
 Für gemeinnützige Wohnbauträger erlässt er insbesondere Vorschriften für
-Anreize zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton so wie zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im
-Energiespar- und Umweltschutzbereich. *
+Anreize zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton sowie
+zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im Energiespar- und Umweltschutzbereich. *
 3
 Er erlässt insbesondere Vorschriften über Erleichterungen bei erstmaligem
 Erwerb von selbst genutztem Wohneigentum im Kanton sowie Erleichterungen
@@ -1503,8 +1497,7 @@ Jeder ist für die Erhaltung seiner Gesundheit in erster Linie selbst verantwort
 2
 Die Krankenversicherung ist in dem vom Gesetz bestimmten Rahmen obligatorisch.
 3
-Der Kanton schafft Voraussetzungen für die medizinische Versorgung der
-Bevölkerung und sorgt für die öffentliche Hygiene.
+Der Kanton schafft Voraussetzungen für die medizinische Versorgung der Bevölkerung und sorgt für die öffentliche Hygiene.
 4
 Er überwacht und koordiniert das Gesundheitswesen.
 § 111
@@ -1574,7 +1567,7 @@ Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen un
 Raumplanung
 1
 Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die
-zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum si cher.
+zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
 2
 Der Kanton erlässt Richtpläne, welche die Planungsziele des Kantons oder
 einer Region darstellen und die Planungsmassnahmen von Kanton und
@@ -1583,10 +1576,9 @@ Planungsziele.
 3
 Die Gemeinden erlassen die Nutzungspläne im Rahmen der Richtplanung.
 4
-Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rahmen des Gesetzes angemessen ausgeglichen.
+Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rah men des Gesetzes angemessen ausgeglichen.
 5
-Die für land- und forstwirtschaftliche Nutzung gesamthaft ausgeschiedene
-Zonenfläche soll erhalten werden.
+Die für land- und forstwirtschaftliche Nutzung gesamthaft ausgeschiedene Zonenfläche soll erhalten werden.
 
 1) Satz 2 unter dem Vorbehalt von Art. 24quinquies der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
 
@@ -1744,7 +1736,7 @@ auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
 § 130
 Einnahmen
 1
-Kanton, Gemeinden und Zweckverbände erheben die zur Erfüllung ihrer Auf gaben notwendigen Abgaben.
+Kanton, Gemeinden und Zweckverbände erheben die zur Erfüllung ihrer Aufgaben notwendigen Abgaben.
 2
 Ihre Ausgaben werden ferner gedeckt durch:
 a.
@@ -1803,7 +1795,7 @@ Einkommens- und Vermögenssteuern von den natürlichen Personen,
 b.
 Ertrags- und Kapitalsteuern von den juristischen Personen.
 2
-Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuer fuss innerhalb eines gesetzlich begrenzten Rahmens fest.
+Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss innerhalb eines gesetzlich begrenzten Rahmens fest.
 3
 Weitere Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen
 Gesetzgebung.
@@ -1847,7 +1839,7 @@ das selbstgenutzte Wohnungseigentum.
 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
 § 133a * Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 1
-Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
+Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprü fung wenig Kontrollaufwand erfordern.
 2
 Die Kantonsbehörden setzen sich für eine Vereinfachung der Bundesgesetzgebung im Sinne von Absatz 1 ein.
 § 134
@@ -1898,8 +1890,8 @@ die in der Kirchenverfassung genannten Erfordernisse erfüllen.
 2
 Der Austritt kann jederzeit durch schriftliche Erklärung erfolgen.
 3
-Die Kirchenverfassung ordnet das Stimm- und Wahlrecht in Landeskirche
-und Kirchgemeinden.
+Die Kirchenverfassung ordnet das Stimm- und Wahlrecht in Landeskirche und
+Kirchgemeinden.
 § 139
 Kirchgemeinden
 1
@@ -1917,7 +1909,7 @@ Erfüllung ihrer Aufgaben Kirchensteuern nach den Bestimmungen des Gesetzes und 
 Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder
 verteilt.
 3
-Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
+Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Geset zes.
 § 141
 Rechtspflege
 1
@@ -1926,8 +1918,7 @@ Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhält
 Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
 3
 Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch
-Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten
-werden.
+Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1958,10 +1949,11 @@ Wege der Gesetzgebung vorgenommen.
 § 144
 Totalrevision
 1
-In jedem Fall entscheidet das Volk, ob eine Totalrevision durchgeführt werden soll.
+In jedem Fall entscheidet das Volk, ob eine Totalrevision durchgeführt werden
+soll.
 2
 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom
-Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vor schriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
+Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
 3
 Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig
 oder zeitlich gestaffelt, vorgelegt werden.
@@ -3193,6 +3185,26 @@ Inhalt geändert
 
 GS 2017.093
 
+04.03.2018
+
+01.11.2018
+
+§ 72 Abs. 2
+
+geändert
+
+GS 2018.063
+
+04.03.2018
+
+01.11.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3739,6 +3751,16 @@ geändert
 
 GS 2014.098
 
+§ 72 Abs. 2
+
+04.03.2018
+
+01.11.2018
+
+geändert
+
+GS 2018.063
+
 § 73 Abs. 2
 
 24.09.2017
@@ -4009,16 +4031,6 @@ geändert
 
 GS 34.158
 
-§ 87 Abs. 4
-
-22.02.2001
-
-01.04.2002
-
-eingefügt
-
-GS 34.158
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -4035,6 +4047,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 87 Abs. 4
+
+22.02.2001
+
+01.04.2002
+
+eingefügt
+
+GS 34.158
 
 § 89 Abs. 3
 
@@ -4306,6 +4328,16 @@ Inhalt geändert
 
 GS 2017.093
 
+Anhang 1
+
+04.03.2018
+
+01.11.2018
+
+Inhalt geändert
+
+GS 2018.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -4332,126 +4364,8 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
 sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
 
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
-
-24.09.2017
-
-2017.093
-
-01.01.2018
-
-LRV 2017-226 (Steuerfussdekretsreferendum)
-
-24.09.2017
-
-2017.092
-
-01.01.2018
-
-LRV 2014-348 (Gegenvorschlag Initiative), 2015-435 (StäfiS)
-
-21.05.2017
-
-2017.091
-
-01.01.2018
-
-LRV 2016-028, Gemeindekooperation/Aufgabenzuordnung
-
-14.06.2015
-
-2016.053
-
-01.10.2016
-
-LRV 2014-265, Regio-Kooperation
-
-28.09.2014
-
-2014.098
-
-01.07.2015
-
-LRV 2012-018, Konstituierung LRP
-
-18.05.2014
-
-2014.059
-
-01.01.2015
-
-LRV 2013-198, Gewerbeparkkarte
-
-05.09.2013
-
-2014.023
-
-01.03.2014
-
-wg. W ohneigentumsinitiative
-
-29.11.2012
-
-38.137
-
-01.01.2014
-
-wg. Gasttaxen
-
-22.03.2012
-
-37.1056
-
-01.01.2014
-
-wg. Entlastungspaket (Amtsnotariate)
-
-22.03.2012
-
-38.109
-
-01.01.2014
-
-wg. Entlastungspaket
-
-22.09.2011
-
-38.111
-
-01.01.2012
-
-wg. Gemeindefusionen
-
-10.02.2011
-
-37.1165
-
-01.01.2013
-
-wg. G Informations- und Datenschutz
-
-27.01.2011
-
-37.720
-
-28.11.2011
-
-wg. einfaches Steuergesetz
-
-23.09.2010
-
-37.278
-
-01.01.2011
-
-wg. G Polizei (Gewalt und Sport)
-
+2
 12.03.2009
 
 37.112
@@ -4474,7 +4388,6 @@ wg. EG StPO
 
 LRV 2004-178 (Verfassungsinitiative)
 
-2
 22.05.2003
 
 34.1237
@@ -4547,6 +4460,31 @@ LRV 1997-223
 
 LRV 1997-088
 
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
+$
+
+$
+
+$
+
+LRV 2017-115, Teilrev. Gerichts-/
+Prozessrecht
+
+04.03.2018
+
+2018.063
+
+01.11.2018
+
+LRV 2017-007, Unvereinbarkeit RRBV
+
 25.09.1997
 
 32.1032
@@ -4563,6 +4501,14 @@ LRV 1997-078
 
 wg. Rheinhafengesetz
 
+24.09.2017
+
+2017.093
+
+01.01.2018
+
+LRV 2017-226 (Steuerfussdekretsreferendum)
+
 19.10.1989
 
 31.488
@@ -4570,6 +4516,14 @@ wg. Rheinhafengesetz
 01.01.1994
 
 LRV 1989-039
+
+24.09.2017
+
+2017.092
+
+01.01.2018
+
+LRV 2014-348 (Gegenvorschlag Initiative), 2015-435 (StäfiS)
 
 05.12.1988
 
@@ -4584,3 +4538,99 @@ LRV 1988-156
 30.92
 
 01.11.1989
+
+21.05.2017
+
+2017.091
+
+01.01.2018
+
+LRV 2016-028, Gemeindekooperation/Aufgabenzuordnung
+
+14.06.2015
+
+2016.053
+
+01.10.2016
+
+LRV 2014-265, Regio-Kooperation
+
+28.09.2014
+
+2014.098
+
+01.07.2015
+
+LRV 2012-018, Konstituierung LRP
+
+18.05.2014
+
+2014.059
+
+01.01.2015
+
+LRV 2013-198, Gewerbeparkkarte
+
+05.09.2013
+
+2014.023
+
+01.03.2014
+
+wg. Wohneigentumsinitiative
+
+29.11.2012
+
+38.137
+
+01.01.2014
+
+wg. Gasttaxen
+
+22.03.2012
+
+37.1056
+
+01.01.2014
+
+wg. Entlastungspaket (Amtsnotariate)
+
+22.03.2012
+
+38.109
+
+01.01.2014
+
+wg. Entlastungspaket
+
+22.09.2011
+
+38.111
+
+01.01.2012
+
+wg. Gemeindefusionen
+
+10.02.2011
+
+37.1165
+
+01.01.2013
+
+wg. G Informations- und Datenschutz
+
+27.01.2011
+
+37.720
+
+28.11.2011
+
+wg. einfaches Steuergesetz
+
+23.09.2010
+
+37.278
+
+01.01.2011
+
+wg. G Polizei (Gewalt und Sport)
