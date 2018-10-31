@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.221"
 title: "Verordnung über die Vergütung von Inkonvenienzen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/1409/de"
+version: "2018-11-01"
+source: "https://www.lexfind.ch/tolv/1411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/514"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Inkonvenienzen
 (Inkonvenienzverordnung)
-Vom 27. Februar 2002 (Stand 1. Januar 2013)
+Vom 27. Februar 2002 (Stand 1. November 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 1 lit. c des Dekrets über die Löhne des kantonalen Personals
@@ -55,7 +55,6 @@ AGS 2002 S. 75
 161.221
 § 3
 b) Entschädigung
-1
 Mitarbeitende erhalten eine Entschädigung von Fr. 7.20 pro Stunde geleisteter
 Nacht-, Wochenend- oder Feiertagsarbeit. *
 2
@@ -68,18 +67,20 @@ In der Regel ist der Zeitzuschlag zu kompensieren. Ist dies innerhalb von
 bemisst. *
 4
 Angebrochene Stunden im Monatstotal zählen als volle Stunden.
-§ 4
-c) gelegentliche Leistung
-Bei nur gelegentlich geleisteter Nacht-, Wochenend- oder Feiertagsarbeit bestimmt
-sich die Entschädigung nach der Überstundenregelung gemäss § 27 der Personalund Lohnverordnung (PLV) vom 25. September 2000 1).
 1
 
+§ 4
+c) gelegentliche Leistung
+1
+Bei nur gelegentlich geleisteter Nacht-, Wochenend- oder Feiertagsarbeit bestimmt
+sich die Entschädigung nach der Überstundenregelung gemäss § 27 der Personalund Lohnverordnung (PLV) vom 25. September 2000 1).
 § 5
 
 Pikettdienst
 a) Begriff
 1
-Pikettdienst leisten Mitarbeitende, die sich auf dienstliche Anordnung hin ausserhalb der ordentlichen Arbeitszeit bereithalten, um nötigenfalls kurzfristig einen Arbeitseinsatz zu leisten. Der Pikettdienst wird nicht am Arbeitsort geleistet.
+Pikettdienst leisten Mitarbeitende, die sich auf dienstliche Anordnung hin ausserhalb der ordentlichen Arbeitszeit bereithalten, um nötigenfalls kurzfristig einen
+Arbeitseinsatz zu leisten. Der Pikettdienst wird nicht am Arbeitsort geleistet.
 § 6
 b) Entschädigung
 1
@@ -132,13 +133,9 @@ wird mindestens eine Stunde entschädigt.
 Der Arbeitsweg gilt als Einsatzzeit.
 § 6bis * Einsatz aus der Freizeit
 Mitarbeitende, die in ihrer Freizeit infolge eines unvorhergesehenen Ereignisses zu
-einem Einsatz gelangen, werden mit einer Zeitkompensation von 150 % der Einsatzzeit entschädigt.
+einem Einsatz gelangen, werden mit einer Zeitkompensation von 150 % der Einsatzzeit und einem Geldzuschlag von Fr. 200.– pro Einsatz entschädigt. *
 2
-Als Freizeit gilt die Zeit von 20.00 Uhr bis 06.00 Uhr und an Wochenenden die
-Zeit von Freitag 20.00 Uhr bis zum darauf folgenden Montag 06.00 Uhr. Ebenso
-gelten der Vortag eines Feiertages ab 20.00 Uhr bis 06.00 Uhr des dem Feiertag
-folgenden Tages sowie vorgängig als arbeitsfrei deklarierte Tage unter der Woche
-als Freizeit.
+…*
 1
 
 § 7
@@ -150,22 +147,21 @@ Bereitschaftsdienst bedeutet, während der Nacht jederzeit im Betrieb einsatzber
 zu sein. Der Bereitschaftsdienst wird am Arbeitsort geleistet.
 § 8
 b) Entschädigung
+1
 Jeder geleistete Bereitschaftsdienst wird mit einem Geldzuschlag von Fr. 40.–
 sowie mit einer Zeitgutschrift von einem Drittel der Bereitschaftsdienstzeit entschädigt.
 2
 Geleistete Einsätze im Rahmen des Bereitschaftsdienstes werden nicht zusätzlich
 entschädigt.
-1
-
 § 9
 Ruhezeiten
-Mitarbeitenden ist nach Einsätzen während dem Pikett- beziehungsweise Bereitschaftsdienst hinreichend Ruhezeit zu gewähren.
-
 1
+Mitarbeitenden ist nach Einsätzen während dem Pikett- beziehungsweise Bereitschaftsdienst hinreichend Ruhezeit zu gewähren.
 
 3
 
 161.221
+
 2. Besondere Bestimmungen
 § 10
 Pauschale Entschädigungen für Pikettdienst *
@@ -173,7 +169,7 @@ Pauschale Entschädigungen für Pikettdienst *
 An Stelle von Entschädigungen gemäss § 6 erhalten eine jährliche Pauschalentschädigung für Pikettdienst: *
 a) * Polizeioffiziere
 Fr. 4'000.–
-b) * Oberstaatsanwältinnen/Oberstaatsanwälte, Staatsanwältinnen/ Staatsanwälte, Assistenz-Staatsanwältinnen/Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
+b) * Oberstaatsanwältinnen/Oberstaatsanwälte, Staatsanwältinnen/ Staatsanwälte, AssistenzStaatsanwältinnen/Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
 Fr. 4'000.–
 c) * …
 d) * …
@@ -191,13 +187,12 @@ Die Anstellungsbehörde kann an Stelle einer Barauszahlung Freizeit in gleichem
 Umfang gewähren. *
 § 11
 Pikettdienst von Mitgliedern des kantonalen Führungsstabes
+1
 Mitglieder des kantonalen Führungsstabes erhalten eine jährliche Entschädigung
 für Pikettdienst von Fr. 500.–, sofern sie nicht bereits eine andere Pikettdienstpauschale erhalten.
-
-1
-
 § 12
 Pikettdienst im Strassenunterhalt
+1
 Für Pikettdienst im Strassenunterhalt werden an Stelle von Entschädigungen gemäss § 6 folgende jährliche Pauschalentschädigungen ausgerichtet:
 a) * Für den Unterhalt an Kantonsstrassen während des Winterdienstes:
 Fr. 2'300.–
@@ -208,27 +203,24 @@ Strassenmeisterin/Strassenmeister und Leitung Elektrodienst:
 Fr. 3'000.–
 e) * für den ganzjährigen Elektrodienst an Kantonsstrassen:
 Fr. 1'900.–
-1
 
 4
 
 161.221
 § 13
 Überwachung des Strassenzustandes ab Wohnort
-1
 Für die Überwachung des Strassenzustandes ab Wohnort wird Mitarbeitenden, die
 mehr als 3 Kilometer vom Dienstort entfernt wohnen, eine jährliche Pauschalentschädigung ausgerichtet. Die Entschädigung richtet sich nach Anhang I dieser Verordnung.
+1
+
 § 14
 Arbeiten mit Bindemitteln, an Hand- und Balkenbrause und im Wasser
-Für Arbeiten mit Bindemitteln, an Hand- und Balkenbrause und im Wasser erhalten Mitarbeitende jährliche Pauschalentschädigungen. Diese richten sich nach Anhang II beziehungsweise Anhang III dieser Verordnung.
-
 1
-
+Für Arbeiten mit Bindemitteln, an Hand- und Balkenbrause und im Wasser erhalten Mitarbeitende jährliche Pauschalentschädigungen. Diese richten sich nach Anhang II beziehungsweise Anhang III dieser Verordnung.
 § 15
 Arbeiten mit Sandstrahlen
-Für das regelmässige Arbeiten mit Sandstrahlen erhalten Mitarbeitende eine Entschädigung von Fr. 1'000.– pro Jahr.
 1
-
+Für das regelmässige Arbeiten mit Sandstrahlen erhalten Mitarbeitende eine Entschädigung von Fr. 1'000.– pro Jahr.
 § 16
 Kursleitungen im Rahmen von Jugend- und Sport-Kursen
 1
@@ -353,6 +345,8 @@ Inkrafttreten
 16.11.2011
 16.11.2011
 27.06.2012
+12.09.2018
+12.09.2018
 
 01.01.2012
 01.01.2012
@@ -367,6 +361,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.11.2018
+01.11.2018
 
 Element
 § 1 Abs. 2
@@ -401,6 +397,8 @@ bis 4"
 § 12 Abs. 1, lit. e)
 § 17 Abs. 1
 § 10 Abs. 1, lit. g)
+§ 6bis Abs. 1
+§ 6bis Abs. 2
 
 Änderung
 geändert
@@ -455,6 +453,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 AGS 2011/6-25
 AGS 2011/6-25
@@ -469,6 +469,8 @@ AGS 2011/6-25
 AGS 2011/6-25
 AGS 2011/6-25
 AGS 2012/5-9
+AGS 2018/6-9
+AGS 2018/6-9
 
 7
 
@@ -490,6 +492,8 @@ bis 4"
 24"
 § 6 Abs. 2
 § 6bis
+§ 6bis Abs. 1
+§ 6bis Abs. 2
 § 10
 § 10 Abs. 1
 § 10 Abs. 1, lit. a)
@@ -565,6 +569,8 @@ AGS 2011/6-25
 
 16.11.2011
 08.09.2004
+12.09.2018
+12.09.2018
 16.11.2011
 08.09.2004
 16.11.2011
@@ -586,6 +592,8 @@ AGS 2011/6-25
 
 01.01.2012
 01.11.2004
+01.11.2018
+01.11.2018
 01.01.2012
 01.11.2004
 01.01.2012
@@ -607,6 +615,8 @@ AGS 2011/6-25
 
 geändert
 eingefügt
+geändert
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -628,6 +638,8 @@ geändert
 
 AGS 2011/6-25
 AGS 2004 S. 116
+AGS 2018/6-9
+AGS 2018/6-9
 AGS 2011/6-25
 AGS 2004 S. 116
 AGS 2011/6-25
