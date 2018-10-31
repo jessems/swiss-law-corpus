@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/2189/show_as_json"
+version: "2018-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/2331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.01.2018)
+Vom 17.05.1984 (Stand 01.11.2018)
 
 Das Baselbieter Volk,
 
@@ -667,7 +667,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit ausüben. In Erwerbsunternehmungen können sie nur als Vertreter des Kantons tätig sein.
 
-<sup>2</sup> Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung angehören.
+<sup>2</sup> Die Mitglieder des Regierungsrates können nicht gleichzeitig der Bundesversammlung angehören. \*
 
 ###### § 73 Planung
 
@@ -1405,7 +1405,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4206)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4208)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1517,6 +1517,8 @@ GS 29.276
 | 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. c. | geändert | GS 2017.093 |
 | 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. d. | eingefügt | GS 2017.093 |
 | 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.093 |
+| 04.03.2018 | 01.11.2018 | § 72 Abs. 2 | geändert | GS 2018.063 |
+| 04.03.2018 | 01.11.2018 | Anhang 1 | Inhalt geändert | GS 2018.063 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1573,6 +1575,7 @@ GS 29.276
 | § 66 Abs. 1, Bst. c. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 67 Abs. 1, Bst. a. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 68 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.098 |
+| § 72 Abs. 2 | 04.03.2018 | 01.11.2018 | geändert | GS 2018.063 |
 | § 73 Abs. 2 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 73 Abs. 3 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 75 Abs. 1 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
@@ -1628,6 +1631,7 @@ GS 29.276
 | Anhang 1 | 21.05.2017 | 01.01.2018 | Inhalt geändert | GS 2017.091 |
 | Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.092 |
 | Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.093 |
+| Anhang 1 | 04.03.2018 | 01.11.2018 | Inhalt geändert | GS 2018.063 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
