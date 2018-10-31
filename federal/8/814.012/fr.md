@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20150601-fr-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20181101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection contre les accidents majeurs
 814.012
 
 (Ordonnance sur les accidents majeurs, OPAM)
-du 27 février 1991 (Etat le 1er juin 2015)
+du 27 février 1991 (Etat le 1er novembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 4, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -127,8 +127,8 @@ les voies de communication en dehors des entreprises sur lesquelles des matière
 [RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
 1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183.
 RO 2002 4212 art. 29 al. 1]. Voir actuellement l’O du 29 nov. 2002 (RS 741.621).
-[RO 1971 1965, 1977 768, 1983 486, 1987 1454, 1990 1356]. Voir actuellement le R du
-29 nov. 2001 (RS 747.224.141).
+[RO 1971 1965, 1977 768, 1983 486, 1987 1454, 1990 1356]. Voir actuellement l’O du
+du 2 mars 2010 (RS 747.224.141).
 Introduite par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
 (RO 2013 749).
 RS 746.11
@@ -142,7 +142,7 @@ du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur dep
 Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
 (RO 2015 1337).
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
 814.012
 
@@ -281,7 +281,7 @@ Nouvelle teneur selon le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et 
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
 d.
 
@@ -441,7 +441,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
 (RO 2013 749).
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
 b.
 
@@ -560,17 +560,39 @@ une évaluation de l’accident majeur.
 
 d’exécution une demande de prolongation dûment motivée et un rapport intermédiaire sur l’état de ses investigations.
 
-Section 4
+Section 3a
+Coordination avec les activités ayant des effets sur l’organisation
+du territoire44
+Art. 11a45
 
-Tâches des cantons
+...46
 
-Art. 11a44
+1 Les cantons tiennent compte de la prévention des accidents majeurs dans les plans
 
-Coordination avec les plans directeurs et les plans d’affectation
+directeurs et les plans d’affectation ainsi que dans leurs autres activités ayant des
+effets sur l’organisation du territoire.47
 
-1 Les cantons prennent en considération la prévention des accidents majeurs dans les
+43
+44
+45
+46
+47
 
-plans directeurs et les plans d’affectation.
+8
+
+Abrogés par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
+Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018
+(RO 2018 3505).
+Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
+(RO 2013 749).
+Abrogé par le ch. I de l’O du 21 sept. 2018, avec effet au 1er nov. 2018 (RO 2018 3505).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018
+(RO 2018 3505).
+
+Accidents majeurs. O
+
+814.012
+
 2 L’autorité d’exécution désigne, pour les entreprises, voies de communication et
 
 installations de transport par conduites, le domaine attenant où la réalisation de
@@ -580,20 +602,12 @@ risque.
 
 des plans d’affectation dans un domaine selon l’al. 2, elle consulte l’autorité
 d’exécution pour l’évaluation du risque.
-43
-44
 
-8
+Section 448
 
-Abrogés par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
-Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
-(RO 2013 749).
-
-O sur les accidents majeurs
+Tâches des cantons
 
 Art. 12
-
-814.012
 
 Organe d’alerte
 
@@ -604,8 +618,8 @@ d’intervention.
 2 Les cantons désigneront également un organe central qui communiquera immédia-
 
 tement tout accident majeur au poste d’alarme CENAL (PA-CENAL) de la Centrale
-nationale d’alarme (CENAL).45
-Art. 1346
+nationale d’alarme (CENAL).49
+Art. 1350
 
 Information et alarme
 
@@ -633,7 +647,23 @@ Coordination en matière d’intervention
 
 Les cantons coordonnent les services d’intervention en tenant compte des plans
 d’intervention des détenteurs.
-Art. 1547
+
+48
+49
+50
+
+Initialement: avant l’art. 11a.
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
+(RO 2013 749).
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1337).
+
+9
+
+814.012
+Art. 1551
+
+Protection de l’équilibre écologique
 
 Coordination des contrôles
 
@@ -642,37 +672,14 @@ communication les contrôles découlant de la présente ordonnance et d’autres
 législatifs.
 Art. 16
 
-Information de l’OFEV48
+Information de l’OFEV52
 
 1 Les
 
 cantons informent périodiquement l’Office fédéral de l’environnement
 (OFEV) en lui soumettant une vue d’ensemble (cadastre des risques) des dangers
 potentiels et des risques existant sur leur territoire, ainsi que des mesures qui ont été
-mises en œuvre.49
-
-45
-46
-47
-48
-49
-
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
-(RO 2013 749).
-Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-
-9
-
-814.012
-
-Protection de l’équilibre écologique
+mises en œuvre.53
 
 2 A cette fin, les services compétents de la Confédération et des cantons leur trans-
 
@@ -685,7 +692,7 @@ Tâches de la Confédération
 
 Art. 17
 
-Données collectées par l’OFEV50.
+Données collectées par l’OFEV54.
 
 1 Sur demande de l’OFEV, les services compétents de la Confédération et des can-
 
@@ -696,12 +703,21 @@ présente ordonnance.
 compétents si cela est nécessaire pour l’application de la présente ordonnance.
 3 Les dispositions légales concernant l’obligation de garder le secret sont réservées.
 
-Art. 18 et 1951
-Art. 2052
+Art. 18 et 1955
+Art. 2056
 
 Information
 
 1 Les services compétents de la Confédération informent le public:
+
+51
+52
+53
+54
+55
+56
+
+10
 
 a.
 
@@ -712,10 +728,26 @@ b.
 
 des domaines attenants selon l’art. 11a, al. 2.
 
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1337).
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1337).
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1337).
+Nouvelle expression selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1337). Il a été tenu compte de cette mod. dans tout le texte.
+Abrogés par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1337).
+
+Accidents majeurs. O
+
+814.012
+
 2 En cas d’accident majeur pouvant causer des atteintes sérieuses au-delà des fron-
 
 tières nationales, les services compétents de la Confédération informent les représentations suisses à l’étranger et les autorités étrangères concernées.
-Art. 2153
+Art. 2157
 Art. 22
 
 Directives
@@ -725,31 +757,13 @@ l’ordonnance et visant notamment le champ d’application, les mesures de séc
 ainsi que l’établissement, l’examen et l’appréciation du rapport succinct et de l’étude
 de risque.
 
-50
-51
-52
-53
-
-10
-
-Nouvelle expression selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le
-1er juin 2015 (RO 2015 1337). Il a été tenu compte de cette mod. dans tout le texte.
-Abrogés par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
-Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-Abrogé par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
-
-O sur les accidents majeurs
-
 Section 6
 
 Dispositions finales
 
-Art. 2354
+Art. 2358
 
 Exécution
-
-814.012
 
 1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
 
@@ -762,8 +776,8 @@ légales sur l’obligation de garder le secret sont réservées.
 
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation55.56
-Art. 23a57
+l’ordonnance du 21 mai 2008 sur la géoinformation59.60
+Art. 23a61
 
 Modification d’annexes
 
@@ -775,21 +789,15 @@ vu de l’état de la technique de sécurité, du danger potentiel et des quanti
 
 adapte la liste de l’annexe 1.4 d’entente avec le département fédéral de
 l’économie, de la formation et de la recherche et le département fédéral de l’intérieur
-et après consultation de la CFSB s’il a connaissance de faits nouveaux concernant
-les caractéristiques de certains organismes.
-Art. 24
 
-Modification du droit en vigueur
-
-…58
-
-54
-
-55
-56
 57
 58
 
+59
+60
+61
+
+Abrogé par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
 Nouvelle teneur selon le ch. II 8 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision, en vigueur depuis le
 1er mars 2000 (RO 2000 703).
@@ -798,7 +806,6 @@ Introduit par le ch. 5 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinform
 en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
 Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
 (RO 2015 1337).
-Les mod. peuvent être consultées au RO 2012 2777.
 
 11
 
@@ -806,8 +813,15 @@ Les mod. peuvent être consultées au RO 2012 2777.
 
 Protection de l’équilibre écologique
 
-Art. 2559
-Art. 25a60
+et après consultation de la CFSB s’il a connaissance de faits nouveaux concernant
+les caractéristiques de certains organismes.
+Art. 24
+
+Modification du droit en vigueur
+
+…62
+Art. 2563
+Art. 25a64
 
 Dispositions transitoires concernant la modification du
 13 février 2013
@@ -819,7 +833,7 @@ suivant l’entrée en vigueur de la présente modification de l’ordonnance.
 2 L’autorité d’exécution libère les personnes concernées de l’obligation de rensei-
 
 gner au sens de l’al. 1 lorsqu’elle dispose déjà des informations nécessaires.
-Art. 25b61
+Art. 25b65
 
 Disposition transitoire relative à la modification du 29 avril 2015
 
@@ -833,25 +847,27 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1991.
 
-59
-60
-61
+62
+63
+64
+65
 
 12
 
+Les mod. peuvent être consultées au RO 2012 2777.
 Abrogé par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
 Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
 (RO 2013 749).
 Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
 (RO 2015 1337).
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
 814.012
 Annexe 1
 
 Champ d’application et rapport succinct
-Annexe 1.162
+Annexe 1.166
 (art. 1 et 5)
 
 Seuils quantitatifs des substances, des préparations et
@@ -866,13 +882,13 @@ des déchets spéciaux
 Détermination des seuils quantitatifs
 Substances et préparations
 
-1 Sont applicables pour les substances et les préparations du tableau figurant au ch. 3
+1 Sont applicables, pour les substances et les préparations du tableau figurant au
 
-les seuils quantitatifs figurant dans ledit tableau.
+ch. 3, les seuils quantitatifs figurant dans ledit tableau.
 2 Le détenteur détermine le seuil quantitatif des autres substances et des autres
 
 préparations en appliquant les critères énoncés au ch. 4 d’après l’annexe I de la
-classification/de l’étiquetage selon le règlement CLP (CE) no 1272/200863 et les
+classification/de l’étiquetage selon le règlement CLP (CE) no 1272/200867 et les
 critères arrêtés au ch. 5 pour les substances et les préparations de haute activité. Le
 seuil le plus bas ainsi établi est le seuil déterminant.
 3 Le détenteur peut renoncer à déterminer le seuil quantitatif pour un critère ou un
@@ -884,12 +900,13 @@ Déchets spéciaux
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC) fixe les seuils quantitatifs pour les déchets spéciaux désignés comme tels dans la liste des déchets établie en vertu de l’art. 2 de l’ordonnance
-du 22 juin 2005 sur les mouvements de déchets64. Il prend en compte notamment:
+du 22 juin 2005 sur les mouvements de déchets68. Il prend en compte notamment:
 
-62
-63
+66
 
-64
+67
+
+68
 
 a.
 
@@ -903,36 +920,35 @@ c.
 
 les dangers pour l’environnement;
 
-d.
-
-les autres dangers.
-
-Nouvelle teneur selon le ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le
-1er juin 2015 (RO 2015 1337).
+Nouvelle teneur selon le ch. II al. 2 de l’O du 29 avr. 2015 (RO 2015 1337). Mise à jour
+selon le ch. II al. 1 de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018
+(RO 2018 3505).
 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
 modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006; modifié en dernier lieu par le règlement (UE) 1297/2014, JO L 350
-du 6.12.2014, p. 1.
+(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1, modifié en dernier lieu par le règlement (UE) 2016/1179, JO L 195 du 20.7.2016, p. 11.
 RS 814.610.1
 
 13
 
 814.012
+d.
 
 Protection de l’équilibre écologique
 
+les autres dangers.
+
 3
 
-Substances et préparations et leur seuil quantitatif
+Substances et préparations avec leur seuil quantitatif
 
 No
 
 Substance
 
-N°CAS1
+No CAS1
 
-SQ(kg)2
+SQ (kg)2
 
 1
 2
@@ -948,8 +964,9 @@ détonation et de décomposition
 Trioxyde d’arsenic, acide (III) arsénieux et ses sels
 Pentoxyde d’arsenic, acide (V) arsénique et/ou ses sels
 Benzidine et ses sels3
-Essence (normal, super)
+Essence (normale, super)
 Chlore
+Chrome (VI) et ses sels
 1,2-dibromo-3-chloropropane3
 1,2-dibromoéthane3
 Sulfate de diéthyle3
@@ -962,7 +979,7 @@ Hydrazine3
 Kérosène
 Isocyanate de méthyle
 2-naphtylamine et ses sels3
-Composés du nickel sous forme pulvérulente inhalable
+Composés du nickel sous forme pulvérulente
 4-nitrodiphényle3
 1,3-propanesultone3
 Dichlorure de soufre
@@ -997,6 +1014,7 @@ Hydrogène
 24
 25
 26
+27
 1
 2
 3
@@ -1029,6 +1047,7 @@ Hydrogène
 500
 200 000
 200
+200
 500
 500
 500
@@ -1048,13 +1067,13 @@ Hydrogène
 5 000
 
 Numéro d’identification d’après le Chemical Abstract System
-SQ (kg) = seuil quantitatif en kg
+SQ(kg) = seuil quantitatif en kg
 Substances cancérogènes ou préparations contenant de telles substances dans des concentrations supérieures à 5 % de leur poids
 Carburants à l’éthanol, avec des pourcentages variables d’éthanol dans l’essence
 
 814.012
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
 4
 41
@@ -1064,6 +1083,8 @@ Dangers pour la santé
 
 Critères
 
+Valeurs pour les critères
+
 Classification/étiquetage2
 
 1
@@ -1072,7 +1093,6 @@ Classification/étiquetage2
 
 4
 
-Valeurs pour les critères
 SQ1 = 200 kg
 
 SQ1 = 2000 kg
@@ -1082,13 +1102,9 @@ SQ1 = 20 000 kg
 H330
 
 H3003, H310,
-
-H3013, H3023,
-
 H331, H370
 
-SQ1 = 200 000 kg
-
+H3013, H3023,
 H311, H 312,
 H3144, H 332,
 H371
@@ -1103,13 +1119,7 @@ comme «gaz sous pression» (H280/H281) et/ou gaz comburants, liquides ou solide
 (H270/H 271/H272) ont un seuil quantitatif de 2000 kg, à moins qu’elles n’aient un seuil
 quantitatif inférieur en raison d’un autre critère.
 
-15
-
-814.012
-
 42
-
-Protection de l’équilibre écologique
 
 Dangers physiques
 
@@ -1124,6 +1134,12 @@ Classification/étiquetage2
 2
 3
 4
+
+SQ1 = 2000 kg
+
+SQ1 = 20 000 kg
+
+SQ1 = 50 000 kg
 
 H2003, H2013,
 H2023, H2033,
@@ -1140,10 +1156,27 @@ H271, H272
 H2224, H2234,
 H228
 
+SQ = seuil quantitatif
+Ordonnance sur les produits chimiques, RS 813.11
+Le seuil quantitatif se rapporte à la quantité nette de substance explosive active.
+Pour déterminer si un seuil quantitatif est dépassé, il faut additionner les quantités stockées
+d’emballages aérosols combustibles des catégories CLP correspondantes, rapportées à la
+masse nette.
+
+43
+
+Dangers pour l’environnement
+
+Critères
+
 Valeurs pour les critères
 SQ1 = 200 kg
 
 Classification/étiquetage2
+1
+2
+
+SQ1 = 200 000 kg
 
 SQ1 = 2000 kg
 
@@ -1158,42 +1191,22 @@ SQ1 = 200 000 kg
 SQ = seuil quantitatif
 Ordonnance sur les produits chimiques, RS 813.11
 
+15
+
+814.012
+
 44
+
+Protection de l’équilibre écologique
 
 Autres dangers
 
 Critères
 
+Valeurs pour les critères
+
 Classification/étiquetage2
 
-16
-
-SQ1 = 50 000 kg
-
-Dangers pour l’environnement
-
-Critères
-
-1
-2
-
-SQ1 = 20 000 kg
-
-SQ = seuil quantitatif
-Ordonnance sur les produits chimiques, RS 813.11
-Le seuil quantitatif se rapporte à la quantité nette de substance explosive active.
-Pour déterminer si un seuil quantitatif est dépassé, il faut additionner les quantités stockées
-d’emballages aérosols combustibles des catégories CLP correspondantes, rapportées à la
-masse nette.
-
-43
-
-1
-2
-
-SQ1 = 2000 kg
-
-Valeurs pour les critères
 SQ1 = 200 kg
 
 SQ1 = 2000 kg
@@ -1204,16 +1217,11 @@ EUH014,
 EUH029,
 EUH031
 
+1
+2
+
 SQ = seuil quantitatif
 Ordonnance sur les produits chimiques, RS 813.11
-
-SQ1 = 20 000 kg
-
-SQ1 = 200 000 kg
-
-814.012
-
-O sur les accidents majeurs
 
 5
 
@@ -1221,25 +1229,29 @@ Substances de haute activité (SHA)
 
 Critères1
 
+SQ1 = 20 000 kg
+
+SQ1 = 200 000 kg
+
 Valeurs pour les critères
-SQ2= 20 kg
+SQ2 = 20 kg
 
 a. Valeur limite dans l’air
 pour l’exposition professionnelle par inhalation3
 b. Dose-effet (DE50)4
-c. Substances CMR
-présentant un potentiel
-d’accident majeur
+c. Substances CMR présentant un potentiel d’accident majeur
 1
 
 2
 3
 4
 
-<10 μg/m3
- 10 mg
-Catégories 1
-et 2
+16
+
+< 10 μg/m3
+≤ 10 mg
+Catégories
+1A et 1B
 
 Les critères énumérés s’appliquent; il faut noter que leur ordre (lettres) représente un ordre
 de priorité, c’est-à-dire que s’il existe une valeur pour le critère a, les critères b et c deviennent superflus.
@@ -1254,7 +1266,19 @@ manient des SHA uniquement sous forme de produits de consommation (produits fini
 destinés à l’usage propre, à la remise à des utilisateurs professionnels ou au grand public.
 SQ = seuil quantitatif
 CMA, TLV, LEP, IOEL, etc.
-Correspond à une dose-effet DE50 de 0,17 mg/kg pour un poids corporel de 60 kg. La doseeffet se rapporte au pire effet de la substance/préparation selon l’auto-évaluation du détenteur.
+Correspond à une dose-effet DE50 de 0,17 mg/kg pour un poids corporel de 60 kg.
+La dose-effet se rapporte au pire effet de la substance/préparation selon l’auto-évaluation
+du détenteur.
+
+Accidents majeurs. O
+
+814.012
+Annexe 1.269
+
+69
+
+Abrogée par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée, avec
+effet au 1er nov. 1999 (RO 1999 2783).
 
 17
 
@@ -1262,20 +1286,7 @@ Correspond à une dose-effet DE50 de 0,17 mg/kg pour un poids corporel de 60 kg.
 
 Protection de l’équilibre écologique
 
-Annexe 1.265
-
-65
-
-18
-
-Abrogée par le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée, avec
-effet au 1er nov. 1999 (RO 1999 2783).
-
-814.012
-
-O sur les accidents majeurs
-
-Annexe 1.2a66
+Annexe 1.2a70
 (art. 1)
 
 Champ d’application pour les installations ferroviaires
@@ -1283,108 +1294,292 @@ Champ d’application pour les installations ferroviaires
 
 Tronçons de lignes
 
-Les tronçons de lignes ci-après sont soumis à l’ordonnance sur les accidents majeurs
-(sans les parties de tronçons situés sur territoire étranger):
-Tronçon
+Les tronçons de lignes entre les points d’exploitation suivants (sans les tronçons de
+lignes situés sur territoire étranger) sont soumis à l’ordonnance sur les accidents
+majeurs. Les points d’exploitation se basent sur l’indicateur de géodonnées de base
+98.1 au sens de l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)71.
+Ligne
+de kilométrage
 
-Parties
+du point
+d’exploitation
 
-Localités, arrêts, points d’exploitation
+au point
+d’exploitation
 
 100
-
-1-6
-
+109
 131
 150
-
-1
-2-7
-
-Lausanne – Vevey – St-Maurice – Martigny – Sierre – St. German –
-Visp – Brig – Iselle (-Domodossola)
-St-Maurice – Les Paluds (bif) – Monthey
-Châtelaine (bif) – St-Jean (bif) – Genève – Morges – Lonay-Préveranges
-– Denges-Echandens – Lausanne-Triage Est – Lausanne-Triage Nord –
-Renens VD – Lausanne
-(Genève – St. Jean-) Châtelaine (bif) – La Plaine-frontière (–Bellegarde)
-St-Jean (bif) – Genève La Praille
-Chatelaîne (bif) – Genève La Praille
-Lonay-Préveranges – Lausanne-Triage – Renens VD
-Lausanne-Triage-P1 – Lausanne Triage Sectionnement – Lécheires
-Lausanne-Triage-Est – Bussigny
-Denges-Echandens – Lécheires (bif) – Bussigny
-Renens VD – Bussigny – Daillens (bif) – Chavornay – Yverdon – Auvernier – Neuchâtel-Vauseyon – Neuchâtel – Biel/Bienne
-Biel/Bienne – Madretsch (bif) – Busswil – Lyss – Zollikofen
-Biel/Bienne – Biel/Bienne RB – Biel Mett (bif)
-Biel/Bienne RB – Madretsch (bif)
-Ostermundigen – Gümligen/Thun AB – Thun
-Löchligut (bif) – Wankdorf (bif) – Ostermundigen
-Spiez – Wengi-Ey (bif) – Frutigen – Lötschberg-Tunnel – Brig
-Wengi-Ey (bif) – Frutigen portail nord (bif) – Lötschberg-Basistunnel –
-St. German (bif)
-Frutigen – Frutigen portail nord (bif)
-Thun – Spiez
-Biel/Bienne – Biel Mett (bif) – Lengnau – Solothurn West – Solothurn –
-Niederbipp – Oensingen – Olten
-Löchligut (bif) – Zollikofen – Mattstetten (bif) – Burgdorf –
-Herzogenbuchsee – Langenthal – Rothrist – Aarburg-Oftringen – Olten
-Löchligut (bif) – Grauholz-Tunnel – Äspli (bif) – NBS – Wanzwil (bif) –
-Rothrist – Born-Tunnel – Olten & Äspli (bif) – Mattstetten (bif)
-Basel SBB – Muttenz – Pratteln – Liestal – Sissach – HauensteinBasistunnel – Olten Nord (bif) – Olten
-
 151
 152
-153
-160
+154
 160
 161
-202
+162
+164
+166
+169
+170
+200
+206
 210
-
-1
-1-2
-
-1-2
-1-8
-
 260
 265
 266
 290
+291
 299
 300
-300.1
+302
+310
+330
 
-1-3
-1-2
+LS
+BRTU
+PDS
+LS
+SJ
+SJ
+FUBI
+RENO
+LTF
+LTP
+LECR
+RENO
+LTSE
+LTE
+RENO
+RENO
+DAIB
+ZOLN
+BIMA
+MAD
+WKD
+LGUS
+THAB
+SPNI
+MGTN
+THEG
+WENE
 
-300.2
-301
+STDG
+Lausanne – Simplon Tunnel I – Iselle
+STDG(109) Simplon Tunnel II
+MTH
+Les Paluds – St-Gingolph (Frontière)
+SJ
+Lausanne – Genève-Aéroport
+LPFR
+Genève St-Jean – La Plaine-Frontière
+GEPB
+St-Jean – Genève-Eaux-Vives – Annemasse
+JON
+Furet – Jonction
+LTSE
+Renens VD Ouest – Lausanne-Triage sect.
+LONA
+Lausanne-Triage F – Lonay A (bif)
+LONB
+Lausanne-Triage P1 – Lonay B
+DENA
+Lécheires – Denges A
+LT
+Renens VD Ouest – Lausanne-Triage Est
+BY
+Lausanne-Triage sect. – Bussigny
+LTS
+Lausanne-Triage (Est – Sud)
+DAIB
+Renens VD Ouest – Vallorbe
+Renens VD Ouest – Bussigny Est
+BYE(206)
+BI
+Daillens – Biel/Bienne
+BIAE
+Zollikofen Nord – Biel/Bienne Aebistr.
+BIO
+Biel Mett Abzweigung – Biel/Bienne Ost
+BIRW
+Madretsch – Biel/Bienne RB West
+THEG
+Bern Wylerfeld – Thun
+WKD
+Löchligut – Wankdorf
+THSC
+Thun Abzweigung – Thun GB – Thun Schadau
+BRLO
+Spiez – Kandersteg – Brig
+MGTN(302) Zweiter Mittalgrabentunnel
+SPNI
+Thun – Spiez – Interlaken Ost
+STGE
+Wengi-Ey – Lötschberg – St.German (Ost)
+
+70
+71
+
+18
+
+Nom usuel de la ligne de kilométrage sur laquelle se trouvent les points
+d’exploitation
+
+Introduite par le ch. II al. 1 de l’O du 29 avr. 2015 (RO 2015 1337). Nouvelle teneur selon
+le ch. II al. 2 de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3505).
+RS 510.620
+
+814.012
+
+Accidents majeurs. O
+
+Ligne
+de kilométrage
+
+du point
+d’exploitation
+
+au point
+d’exploitation
+
+Nom usuel de la ligne de kilométrage sur laquelle se trouvent les points
+d’exploitation
+
+331
+332
+400
 410
-
-1-7
-
 450
-
-2-7
-
-450.1
-
-1-5
-
+451
+453
+455
+456
+457
+459
 500
+510
+511
+514
+518
+520
+521
+522
+523
+525
+531
+540
+594
+595
+600
+601
+604
+605
+606
+607
+608
+630
+631
+638
+639
+640
+641
+647
+648
+649
 
-3-6
-
-66
-
-1-4
-1-2
-2-3
-
-Introduite par le ch. II al. 1 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
+FERD STGE(331) Wengi-Ey – Lötschberg – St.German (West)
+FRS
+FRNP
+Frutigen – Frutigen Nordportal (Ost)
+LGUT RTRW
+Löchligut – Wanzwil – Rothrist West
+OL
+BI
+Olten – Solothurn – Biel/Bienne
+OLS
+LGUS
+Olten Süd – Bern
+ABO
+RTR(451)
+Aarburg-Oftringen – Rothrist Gleis 1
+Rothrist Ost – Rothrist Gleis 4
+BFG
+RTR(453)
+UHDB AESP
+Unterhalden BE – Aespli
+OHBD AESP
+Oberhard BE – Aespli
+OHBD MAT
+Hardfeld (Spw) – Mattstetten
+RUTT LGUT(459) Rütti – Löchligut
+MU
+RBG
+Basel SBB – Olten – Luzern
+BSFR BSW
+Mulhouse-Ville – Basel SBB
+BSO
+BSNK
+Basel SBB – Basel GB – Basel RB
+BSW
+BSO
+SNCF Verbindungslinie
+8519315 BAD
+Müllheim (Baden) – Basel Bad Bhf
+GELN BAD
+Gellert – Basel Bad DB
+BSNK MU
+Umfahrung Süd: Basel SBB RB I – Muttenz
+Umfahrung Nord: Gellert – Pratteln
+GELN BSNK
+BAD
+BSKE
+Basel Bad RB – Kleinhünigen Hafen
+BSNK BSAU
+Basel SBB RB – Basel Auhafen
+OLN
+OLO
+Olten Verbindungslinie
+OL
+WOES
+Olten – Wöschnau
+RYSP POZZ
+GBT West
+RYSP GIDI
+GBT Ost
+IMW
+CHIE
+Immensee – Bellinzona – Chiasso
+RYAB ERNA(601) Rynächt – Erstfeld Nord Gleis links
+BRUA SKN(604) Brunnen – Sisikon (Gleis links)
+SK
+GRUO(605) Sisikon – Gruonbach (Gleis links)
+ALSA ALME(606) Al Sasso – Al Motto (binario sinistro)
+MCEN RIBN(607) Mt. Ceneri – Rivera (binario destro)
+MASN LGN(608) Massagno – Lugano (binario destro)
+GIUS
+CDO
+Giubiasco – Locarno
+CDO
+PINC
+Cadenazzo – Pino confine
+BASM CHSM
+Balerna SM – Chiasso Smistamento
+CHIE
+CHSM
+Monte Olimpino II – Chiasso Smistamento
+BG
+RU
+Brugg – Rupperswil
+RUO
+RU(641)
+Rupperswil Ost – Rupperswil Gleis rechts
+BG
+HDKN
+Brugg – Hendschiken Nord
+BGS
+BGN
+Brugg Süd – Brugg Nord (VL)
+AA
+WOET(649) Aarau – Wöschnau Tunnel alt
 
 19
 
@@ -1392,176 +1587,157 @@ Introduite par le ch. II al. 1 de l’O du 29 avr. 2015, en vigueur depuis le 1e
 
 Protection de l’équilibre écologique
 
-Tronçon
+Ligne
+de kilométrage
 
-Parties
+du point
+d’exploitation
 
-507
-508
-
-1-4
-
-508.1
-509
-509.1
-510
-
-1-2
-1-3
-
-512
-513
-521
-550
-600
-
-1&3
-1-2
-1-4
-2-9
-
-630
-631
-637
-
-1
-
-645
 650
-
-tr. part.
-1-5
-
 653
-657
-658
+691
+692
+693
+698
+699
 700
-
-1-4
-1-4
-
+701
+703
 704
-
-1-5
-
-705
+706
 710
-
-1-2
-1-4
-
+711
 715
-750
-
-1-2
-1-2 & 4
-
-755
-
-1-4
-
+718
+720
+721
+722
+723
+725
+751
+752
+757
 760
-
-1-6
-
-761
+762
 763
-
-2
-
-820
-
-4
-
-20
-
-1-3
-
-Localités, arrêts, points d’exploitation
-
-Basel SBB RB – Birsfelden Hafen
-Basel SBB RB – Gellert (bif) – Basel Bad Bf – Basel Bad Bf RB W 568
-& Basel Bad Bf RB W 568 – limite des infrastructures HBS – Basel
-Kleinhüningen Hafen & Basel Bad Bf RB W 568 – Basel Bad Rbf frontière
-Muttenz – Gellert (bif)
-Pratteln – Basel SBB RB
-Basel SBB RB – Basel SBB GB – Basel SBB
-Olten – Aarburg-Oftringen – Zofingen – Sursee – Hübeli (bif) –
-Emmenbrücke
-Olten Nord (bif) – VL – Olten Ost (bif) – Dulliken
-Basel SBB – Basel St. Johann – frontière (–St-Louis)
-Weil am Rhein frontière – Basel Bad Bf – Grenzach frontière
-Olten – Olten Ost (bif) – Dulliken – Aarau – Rupperswil – Brugg AG
-Immensee – Arth-Goldau – Erstfeld – Gotthard-Tunnel – Bellinzona –
-Giubiasco – Galleria Mte Ceneri – Taverne-Torricella – Lugano –
-Mendrisio – Balerna – Chiasso
-Giubiasco – Cadenazzo
-Cadenazzo – Ranzo-S. A. – frontière (–Pino-T.–Luino)
-Balerna – Chiasso Sm
-Entrée et sortie Chiasso Sm
-Gruemet – Wettingen
-Rupperswil – Lenzburg – Gexi (bif.) – Othmarsingen – Gruemet (bif) –
-Heitersberg-Tunnel – Killwangen-Spreitenbach
-Gexi (bif) – Hendschiken – Wohlen – Rotkreuz – Immensee
-Hendschiken – Othmarsingen – Lupfig – Brugg Süd (bif) – Brugg AG
-Brugg Nord (Abzw) – Brugg Süd (Abzw)
-Pratteln – Stein-Säckingen – Bözberg-Tunnel – Brugg Nord (bif) –
-Brugg AG
-Würenlos – Killwangen-Spreitenbach – RG Limmattal (RGL) – Dietikon
-– Zürich Mülligen – Zürich Altstetten-Hard (bif) – Hard-Oerlikon y
-compris entrée et sortie RBL Feld A
-Eglisau – Rekingen – Koblenz – Laufenburg – Stein-Säckingen
-Brugg AG – Turgi – Wettingen – Killwangen-Spreitenbach – Zürich
-Altstetten
-Zürich Altstetten – Zürich GB – Zürich Aussersihl (bif)
-Winterthur – Effretikon – Hürlistein (bif) – Bassersdorf & Opfikon (bif) –
-Zürich Oerlikon
-Wettingen – Würenlos – Zürich Seebach – Opfikon (bif) – Kloten –
-Bassersdorf
-Schaffhausen – Neuhausen – Eglisau – Bülach – Oberglatt – Glattbrugg –
-Zürich Oerlikon
-Glattbrugg – Opfikon Süd (bif) – Zürich Seebach
-Schaffhausen (limite des infrastructures de la gare commune) – Thayngen
-(frontière)
-Kreuzlingen Hafen – Romanshorn
-
-O sur les accidents majeurs
-
-Tronçon
-
-Parties
-
-822
+764
+770
+824
 830
 840
 850
 880
 881
+890
 900
-901
+
+KLWW WOES
+GEXO IMW
+RBL
+KLWW
+RBLZ RBLD
+RBLD RBLE
+KLWW HBLO(698)
+SDO
+EFG(699)
+BG
+PRO
+EGL
+STSO
+ZSEO GMT
+WUER KLWW
+ZSEO OPS
+ZASO BG
+ZASN ZASS
+ZASO HRD
+ZAU
+ZASS
+ZAU
+ZB
+TW
+TWS(721)
+NIDS
+ZAU
+NIDS
+TWNO
+NIDB NIDO
+HUER WNO
+ZOEN HUER
+KL
+DORF
+ZHDB BUE
+NH
+SH
+BAD
+8519316
+SH
+EULG
+BUE
+NH
+RH
+KGHR
+WIL
+WF
+WF
+RH
+GSS
+WNO
+TRUE HAG
+SASL TRUE
+SASO ZB
+SASO CHW
+
+20
+
+au point
+d’exploitation
+
+Nom usuel de la ligne de kilométrage sur laquelle se trouvent les points
+d’exploitation
+
+Killwangen West – Lenzburg – Däniken Ost
+Gexi Ost – Rotkreuz – Immensee West
+RBL Kopf Zürich – Killwangen West
+RBL Nord
+RBL Mitte
+Killwangen West -411- Heitersbergl. Ost
+Neuer Bözbergtunnel
+Brugg – Pratteln Ost
+Eglisau – Koblenz – Stein Säckingen Ost
+ZH Oerlikon Nord – Wettingen – Gruemet
+Würenlos – Killwangen West (RBL)
+Zürich Seebach – Glattbrugg Süd
+Zürich HB – Brugg AG
+ZH Hardbrücke – Kollermühle
+Zürich Altstetten Ost – Zürich Hard
+ZH Aussersihl – ZH Altstetten Süd
+ZH Langstrasse – Thalwil – Ziegelbrücke
+Thalwil – Thalwil Süd
+ZH Langstrasse – Nidelbad – Litti
+Nidelbad Süd – Thalwil Nord
+Nidelbad – Nidelbad Ost
+ZH Langstr. – Wallisellen – Winterthur
+Zürich Oerlikon Nord – Hürlistein (Abzw)
+Kloten – Dorfnest (Überwerfung)
+Zürich Hardbrücke – Bülach
+Winterthur Nord – Schaffhausen RB Ost
+Basel Bad Bhf – Waldshut – Schaffhausen
+Schaffhausen – Singen – Konstanz
+Bülach – Eglisau – Neuhausen
+Romanshorn – Konstanz
+Wil – Weinfelden
+Winterthur Nord – Romanshorn
+St.Gallen – Winterthur Nord
+Sargans Ost – St.Gallen
+Sargans Schl. West – Schleife – Trübbach
+Sargans Ost – Ziegelbrücke
+Sargans Ost – Chur West (Gleisende)
+
+Accidents majeurs. O
 
 2
 
-3
-3-5
-1-2
-3
-2-7
-
 814.012
-
-Localités, arrêts, points d’exploitation
-
-Konstanz (frontière et limite des infrastructures CFF) – Kreuzlingen
-Hafen
-Weinfelden – Wil
-Weinfelden – Sulgen – Romanshorn West (bif) – Romanshorn
-Winterthur – Winterthur Grüze – Will – Gossau SG
-Buchs SG – Trübbach
-Sargans – Schleife – Trübbach
-Zürich Aussersihl (bif) – Zürich Wiedikon – Thalwil – Wädenswil –
-Pfäffikon SZ – Ziegelbrücke – Kerenzerberg-Tunnel – Sargans – Chur
-Zürich Aussersihl (bif) – Zimmerberg-Basistunnel – Thalwil
 
 Installations de trafic marchandises
 
@@ -1593,7 +1769,7 @@ Genève-La-Praille
 
 Protection de l’équilibre écologique
 
-Annexe 1.367
+Annexe 1.372
 (art. 1)
 
 Critères pour les installations de transport par conduites
@@ -1621,7 +1797,7 @@ autorisée, exprimée en Pascal (Pa), par le diamètre extérieur, exprimé en m
 supérieur à 200 000 Pa m (200 bar cm) (les indications de pression se réfèrent à la
 surpression).
 
-67
+72
 
 22
 
@@ -1630,9 +1806,9 @@ Introduite par le ch. II de l’O du 13 fév. 2013, en vigueur depuis le 1er avr
 
 814.012
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
-Annexe 1.468
+Annexe 1.473
 (art. 1, al. 2bis)
 
 Liste des organismes qui, au vu de leurs caractéristiques, ne peuvent pas se disséminer de façon incontrôlée
@@ -1644,6 +1820,8 @@ Nom français
 Nome italiano
 
 English name
+
+Remarques
 
 Östliche Pferdeenzephalomyelitis
 Hepatitis B Virus
@@ -1664,7 +1842,8 @@ Virus de l’hépatite G
 Virus de l’immunodéficience humaine
 Virus de la fièvre jaune
 
-Virus dell’encefalite equina dell’Est
+Virus dell’encefalite equina
+dell’Est
 Virus dell’epatite B
 Virus dell’epatite C
 Virus dell’epatite D
@@ -1683,18 +1862,21 @@ Hepatitis G virus
 Human immunodeficiency virus
 Yellow fever virus
 
+Seulement s’il n’y a pas de travail avec des
+insectes vecteurs
+
 Trypanosomen
 Plasmodien
 Humanes T-lymphotropes
 Virus 1 und 2
 Frühsommer-Meningoenzephalitis (FSME)
+Bovine spongiforme Enzephalopathie (BSE)
 
 Trypanosoma
 Plasmodium
 Virus T-lymphotropique
 humain 1 et 2
-Virus de la méningoencéphalite à tiques,
-(VMET)
+Virus de la méningo-encéphalite à tiques, (VMET)
 Encéphalopathie spongiforme bovine (ESB)
 
 Trypanosoma
@@ -1703,35 +1885,30 @@ Virus T-linfotropico
 dell’uomo 1 e 2
 Virus meningoencefalite
 da zecche (FSME)
+Encefalopatia spongiforme
+bovina (BSE)
 
 Trypanosoma
 Plasmodium
 Human T-lymphotropic
 virus 1 and 2
 Tick-borne encephalitis
+Seulement s’il n’y a pas de travail avec des
 virus (TBE)
-
-Encefalopatia spongiforme
-bovina (BSE)
-
+insectes vecteurs
 Bovine spongiform encephalopathy (BSE)
 
-Bovine spongiforme Enzephalopathie (BSE)
-68
+73
 
 23
 
-Introduite par le ch. II al. 1 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
-
-Remarques
-
-Seulement si n’y a pas de travail avec des
+Seulement s’il n’y a pas de travail avec des
 insectes vecteurs
 En cas de travail avec des insectes vecteurs
 En cas de travail avec des insectes vecteurs
 
-Seulement si n’y a pas de travail avec des
-insectes vecteurs
+Introduite par le ch. II al. 1 de l’O du 29 avr. 2015 (RO 2015 1337). Nouvelle teneur selon le ch. II al. 2 de l’O du 21 sept. 2018, en vigueur depuis le
+1er nov. 2018 (RO 2018 3505).
 
 814.012
 
@@ -1741,48 +1918,43 @@ Deutscher Name
 
 Nom français
 
-Transmissible Spongiforme Encéphalopathies spongiEnzephalopathie (TSE)
-formes transmissibles
-(EST)
+Nome italiano
+
+Transmissible Spongiforme Encéphalopathies spongiEncefalopatie spongiformi
+Enzephalopathie (TSE)
+formes transmissibles (EST) trasmissibili (TSE)
+Louping ill Virus
 Louping ill Virus
 Louping ill Virus
 
 24
 
-Nome italiano
-
 English name
-
-Encefalopatie spongiformi
-trasmissibili (TSE)
 
 Transmissible spongiform
 encephalopathies (TSEs)
-
-Louping ill Virus
-
 Louping ill Virus
 
 Remarques
 
-Seulement si n’y a pas de travail avec des
+Seulement s’il n’y a pas de travail avec des
 insectes vecteurs
 
 814.012
 
-O sur les accidents majeurs
+Accidents majeurs. O
 
-Annexe 2
+Annexe 274
 
 Mesures de sécurité
-Annexe 2.169
+Annexe 2.1
 (art. 3)
 
 Démarche pour les entreprises, les voies de communication
 et les installations de transport par conduites
 Lorsque le détenteur d’une entreprise, d’une voie de communication ou d’une installation de transport par conduites prend des mesures de sécurité, il doit:
 
-69
+74
 
 a.
 
@@ -1825,9 +1997,8 @@ i.
 
 documenter les résultats essentiels des let. b à h.
 
-Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la modification du
-droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695) ) et le
-ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
+Nouvelle teneur selon le ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1337).
 
 25
 
@@ -1835,15 +2006,13 @@ ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 20
 
 Protection de l’équilibre écologique
 
-Annexe 2.270
+Annexe 2.2
 (art. 3)
 
 Mesures pour les entreprises utilisant des substances,
 des préparations ou des déchets spéciaux
 Lorsque le détenteur d’une entreprise utilisant des substances, des préparations ou
 des déchets spéciaux prend des mesures de sécurité, il doit:
-
-70
 
 26
 
@@ -1904,34 +2073,18 @@ k.
 
 préparer des moyens d’intervention suffisants pour maîtriser les accidents
 majeurs, élaborer un plan d’intervention pour les accidents majeurs et
-
-Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 25 août 1999 sur l’utilisation confinée, en vigueur depuis le 1er nov. 1999 (RO 1999 2783). Mise à jour selon le ch. 7 de
-l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée (RO 2012 2777) et le ch. II al. 2
-de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
-
-O sur les accidents majeurs
-
-814.012
-
 l’accorder avec les services d’intervention publics, et procéder à des exercices périodiques sur la base de ce plan.
 
-27
-
 814.012
 
-Protection de l’équilibre écologique
+Accidents majeurs. O
 
-Annexe 2.371
+Annexe 2.3
 (art. 3)
 
 Mesures pour les entreprises utilisant des organismes
 Lorsque le détenteur d’une entreprise qui accomplit des activités avec des organismes génétiquement modifiés ou pathogènes ou des organismes exotiques soumis
 au confinement obligatoire prend des mesures de sécurité, il doit:
-
-71
-
-28
-
 a.
 
 remplacer autant que possible les organismes dangereux par des substituts
@@ -1979,20 +2132,20 @@ préparer des moyens d’intervention suffisants pour maîtriser les accidents
 majeurs, élaborer un plan d’intervention pour les accidents majeurs et
 l’accorder avec les services d’intervention publics et procéder à des exercices périodiques sur la base de ce plan.
 
-Mise à jour selon le ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-
-O sur les accidents majeurs
+27
 
 814.012
-Annexe 2.472
+
+Protection de l’équilibre écologique
+
+Annexe 2.4
 (art. 3)
 
 Mesures pour les voies de communication
 Lorsque le détenteur d’une voie de communication prend des mesures de sécurité, il
 doit:
 
-72
+28
 
 a.
 
@@ -2028,26 +2181,16 @@ g.
 élaborer un plan d’intervention avec les services d’intervention et procéder à
 des exercices périodiques sur la base de ce plan.
 
-Introduite par le ch. II de l’O du 13 fév. 2013 (RO 2013 749). Mise à jour selon le
-ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
-
-29
-
 814.012
 
-Protection de l’équilibre écologique
+Accidents majeurs. O
 
-Annexe 2.573
+Annexe 2.5
 (art. 3)
 
 Mesures pour les installations de transport par conduites
 Lorsque le détenteur d’une installation de transport par conduites prend des mesures
 de sécurité, il doit:
-
-73
-
-30
-
 a.
 
 doter l’installation de transport par conduites des équipements de sécurité
@@ -2059,29 +2202,29 @@ collecter les informations disponibles sur les dangers que présentent les
 combustibles et les carburants transportés, les évaluer et les remettre aux
 tiers concernés (par ex. personnel, services d’intervention, propriétaires fonciers).
 
-Introduit par le ch. II al. 2 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1337).
-
-O sur les accidents majeurs
-
-814.012
-Annexe 374
-
-74
-
-Abrogée par le ch. II al. 3 de l’O du 29 avr. 2015, avec effet au 1er juin 2015
-(RO 2015 1337).
-
-31
+29
 
 814.012
 
 Protection de l’équilibre écologique
 
+Annexe 375
+
+75
+
+30
+
+Abrogée par le ch. II al. 3 de l’O du 29 avr. 2015, avec effet au 1er juin 2015
+(RO 2015 1337).
+
+814.012
+
+Accidents majeurs. O
+
 Annexe 4
 
 Etude de risque
-Annexe 4.175
+Annexe 4.176
 (art. 6)
 
 Entreprises utilisant des substances, des préparations ou
@@ -2110,9 +2253,7 @@ calculs et d’analyses détaillées, seront tenues à la disposition de l’aut
 2
 21
 
-75
-
-32
+76
 
 Données de base
 Entreprise et voisinage
@@ -2139,11 +2280,11 @@ Mise à jour par le ch. II 8 de l’O du 18 mai 2005 sur l’abrogation et la mo
 droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
-O sur les accidents majeurs
-
-22
+31
 
 814.012
+
+22
 
 Liste des substances, préparations et déchets spéciaux
 présents par unité d’investigation
@@ -2225,14 +2366,18 @@ Vue d’ensemble et caractéristiques des principaux dangers potentiels.
 
 32
 
+32
+
+Protection de l’équilibre écologique
+
 Dangers potentiels
 
-33
-
-814.012
+Accidents majeurs. O
 
 33
 331
+
+814.012
 
 Principaux scénarios d’accidents majeurs
 Modes de libération
@@ -2287,10 +2432,6 @@ estimation du risque que constitue l’ensemble de l’entreprise.
 
 5
 
-34
-
-Protection de l’équilibre écologique
-
 Récapitulation de l’étude de risque
 –
 
@@ -2308,10 +2449,13 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue l’ensemble de l’entreprise.
 
-O sur les accidents majeurs
+33
 
 814.012
-Annexe 4.276
+
+Protection de l’équilibre écologique
+
+Annexe 4.277
 (art. 6)
 
 Entreprises utilisant des organismes
@@ -2359,15 +2503,17 @@ informations sur le voisinage avec plan de situation.
 
 22
 
-76
-
 77
+
+78
+
+34
 
 Activités portant sur des organismes
 –
 
 Etude et évaluation du risque au sens des art. 6 et 7 de l’ordonnance du
-9 mai 2012 sur l’utilisation confinée77, en particulier identité et caractéristiques des organismes ainsi que nature et ampleur de l’activité relative;
+9 mai 2012 sur l’utilisation confinée78, en particulier identité et caractéristiques des organismes ainsi que nature et ampleur de l’activité relative;
 
 –
 
@@ -2379,9 +2525,10 @@ en vigueur depuis le 1er nov. 1999 (RO 1999 2783), le ch. 7 de l’annexe 5 à l
 vigueur depuis le 1er juin 2015 (RO 2015 1337).
 RS 814.912
 
-35
+Accidents majeurs. O
 
 814.012
+
 –
 
 volumes des cultures;
@@ -2454,10 +2601,6 @@ Dangers potentiels
 
 33
 
-36
-
-Protection de l’équilibre écologique
-
 Principaux scénarios d’accidents majeurs
 –
 
@@ -2472,13 +2615,12 @@ d’une étude des modes de propagation,
 
 description de l’ampleur des dommages possibles pour la population ou l’environnement,
 
-O sur les accidents majeurs
+35
 
+814.012
 –
 
 4
-
-814.012
 
 évaluation de la probabilité d’occurrence, compte tenu des mesures de sécurité.
 
@@ -2492,6 +2634,10 @@ Exposé du risque, compte tenu des mesures de sécurité,
 estimation du risque que constitue l’ensemble de l’entreprise.
 
 5
+
+36
+
+Protection de l’équilibre écologique
 
 Récapitulation de l’étude de risque
 –
@@ -2510,12 +2656,9 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue l’ensemble de l’entreprise.
 
-37
+Accidents majeurs. O
 
 814.012
-
-Protection de l’équilibre écologique
-
 Annexe 4.3
 (art. 6)
 
@@ -2584,14 +2727,11 @@ Normes et expérience prises en compte,
 
 23
 
-38
-
 Mesures de sécurité
 
-O sur les accidents majeurs
+37
 
 814.012
-
 –
 
 mesures prises pour diminuer le danger potentiel,
@@ -2660,6 +2800,10 @@ estimation du risque présenté par la voie de communication.
 
 5
 
+38
+
+Protection de l’équilibre écologique
+
 Récapitulation de l’étude de risque
 –
 
@@ -2678,13 +2822,11 @@ description des principaux scénarios d’accidents majeurs,
 
 estimation du risque que constitue la voie de communication.
 
-39
-
 814.012
 
-Protection de l’équilibre écologique
+Accidents majeurs. O
 
-Annexe 4.478
+Annexe 4.479
 (art. 6)
 
 Installations de transport par conduites
@@ -2731,9 +2873,7 @@ informations sur le voisinage avec plan de situation.
 
 22
 
-78
-
-40
+79
 
 Mesures de sécurité
 –
@@ -2756,12 +2896,12 @@ majeur.
 Introduite par le ch. II de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
 (RO 2013 749).
 
-O sur les accidents majeurs
+39
+
+814.012
 
 3
 31
-
-814.012
 
 Analyse
 Méthodes
@@ -2811,6 +2951,10 @@ estimation du risque présenté par l’installation de transport par conduites.
 
 5
 
+40
+
+Protection de l’équilibre écologique
+
 Récapitulation de l’étude de risque
 –
 
@@ -2828,11 +2972,3 @@ description des principaux scénarios d’accidents majeurs,
 –
 
 estimation du risque que constitue l’installation de transport par conduites.
-
-41
-
-814.012
-
-42
-
-Protection de l’équilibre écologique
