@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/413.312-098.html"
+version: "2018-11-01"
+source: "https://zh.odat.ch/cc/413.312-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -81,11 +81,11 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 
 <sup>3</sup> Hat die Konferenz der Vereinbarungskantone HFSV für einen Bildungsgang noch keine Pauschale beschlossen, legt das Amt die Pauschale fest.
 
-###### § 5c[^5][^8] b. Berufsorientierte Weiterbildung
+###### § 5c b. Berufsorientierte Weiterbildung
 
-<sup>1</sup> Kantonale Schulen und Bildungseinrichtungen, die im Auftrag des Kantons Berufsfachschul- oder Berufsmaturitätsunterricht oder überbetriebliche Kurse durchführen, können berufsorientierte Weiterbildung gemäss § 37 Abs. 1 lit. c EG BBG anbieten.
+<sup>1</sup> Schulen und Bildungseinrichtungen, die im Auftrag des Kantons Berufsfachschul- oder Berufsmaturitätsunterrichts durchführen, können berufsorientierte Weiterbildung gemäss § 37 Abs. 1 lit. c EG BBG anbieten.[^9]
 
-<sup>2</sup> Werden solche Angebote vom Amt bewilligt, richtet es eine Lektionenpauschale von Fr. 7 pro Teilnehmerin oder Teilnehmer aus.
+<sup>2</sup> Das Amt richtet für bewilligte Angebote pro Teilnehmerin oder Teilnehmer eine Lektionenpauschale von Fr. 7 für höchstens 500 Lektionen aus.[^9]
 
 <sup>3</sup> Das Amt kann bewilligen:
 
@@ -95,13 +95,13 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 
 <sup>4</sup> Bei Bildungseinrichtungen, die keinen Auftrag im Sinne von Abs. 1 erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
 
-###### § 5d[^9]
+###### § 5d[^10]
 
-###### § 5e[^10][^8] Kostenanteil für Berufsvorbereitungsjahre
+###### § 5e[^11][^8] Kostenanteil für Berufsvorbereitungsjahre
 
-<sup>1</sup> Das Amt richtet den Anbietenden von Berufsvorbereitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als Pauschalen aus.
+<sup>1</sup> Das Amt richtet den Anbietenden von Berufsvorbereitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als Pauschalen aus. \* Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/ personal_finanzen/finanzen/beitragswesen.html.
 
-<sup>2</sup> Massgebend ist die Anzahl Lernender mit stipendienrechtlichem Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen richtet sich die Höhe der Pauschalen nach Anhang 3. \* Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/ personal_finanzen/finanzen/beitragswesen.html.
+<sup>2</sup> Massgebend ist die Anzahl Lernender mit stipendienrechtlichem Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen richtet sich die Höhe der Pauschalen nach Anhang 3.
 
 ###### § 6 Investitionsbeiträge
 
@@ -151,19 +151,19 @@ Beiträge können durch das Amt gekürzt, verweigert oder zurückgefordert werde
 - b. die Beiträge zweckwidrig verwendet werden,
 - c. Beiträge durch falsche Angaben oder Verschweigen wesentlicher Tatsachen erwirkt worden sind.
 
-# D. Gemeindebeiträge[^10]
+# D. Gemeindebeiträge[^11]
 
-###### § 13a[^11] Berufsvorbereitungsjahr
+###### § 13a[^12] Berufsvorbereitungsjahr
 
 Die Gemeinden übernehmen für die Lernenden, die in ihrer Gemeinde stipendienrechtlichen Wohnsitz haben, die Kosten, die nach Abzug der Kostenanteile nach § 5 e und der Beiträge der Lernenden oder der Eltern nach § 18 a verbleiben.
 
-# E.[^12] Gebühren
+# E.[^13] Gebühren
 
 ###### § 14[^4] Gebühren
 
 Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Gebühren nach Anhang 1.
 
-# F.[^12] Schul- und Kursgelder
+# F.[^13] Schul- und Kursgelder
 
 ###### § 15 Höhe – a. Grundsatz
 
@@ -189,7 +189,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 ###### § 18 d. Nachholbildung
 
-<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^13] absolvieren, entrichten
+<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^14] absolvieren, entrichten
 
 - a. ein Schul- oder Kursgeld,
 - b. die im Zusammenhang mit dem Qualifikationsverfahren stehenden Materialkosten,
@@ -203,7 +203,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 - d. der Entscheid betreffend Zulassung oder Nichtzulassung zum Qualifikationsverfahren,
 - e. das Qualifikationsverfahren (Prüfung).
 
-###### § 18a[^10] e. Berufsvorbereitungsjahr
+###### § 18a[^11] e. Berufsvorbereitungsjahr
 
 <sup>1</sup> Der Beitrag einer oder eines Lernenden oder ihrer oder seiner Eltern für ein Berufsvorbereitungsjahr beträgt pro Schuljahr:
 
@@ -234,7 +234,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 Für Unterrichtsmaterial und von der Bildungseinrichtung abgegebene persönliche Lehrmittel wird eine kostendeckende Pauschale verrechnet.
 
-# G.[^12] Schlussbestimmungen
+# G.[^13] Schlussbestimmungen
 
 ###### § 22 Übergangsbestimmung
 
@@ -276,7 +276,7 @@ Für Semester der Bildungsgänge an höheren Fachschulen, die vor dem 16. Mai 20
 
 An vorbereitende Kurse für eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen mit Beginn vor dem 1. August 2017 werden Subventionen nach bisherigem Recht geleistet.
 
-# Anhang 1[^4][^12]
+# Anhang 1[^4][^13]
 
 Gebühren (§ 14)
 
@@ -298,9 +298,9 @@ Gebühren (§ 14)
 
 - 3. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
 
-# Anhang 2[^14]
+# Anhang 2[^15]
 
-# Anhang 3[^10]
+# Anhang 3[^11]
 
 Pauschale pro Schuljahr und lernende Person (§ 5 f)
 
@@ -323,12 +323,13 @@ Pauschale pro Schuljahr und lernende Person (§ 5 f)
 [^6]: Aufgehoben durch RRB vom 2. November 2016 (OS 71, 480; ABl 2016-11-11). In Kraft seit 1. Januar 2017.
 [^7]: Fassung gemäss RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
 [^8]: Nummerierung gemäss RRB vom 2. November 2016 (OS 71, 480; ABl 2016-11-11). In Kraft seit 1. Januar 2017.
-[^9]: Aufgehoben durch RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
-[^10]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
-[^11]: Fassung gemäss RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
-[^12]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
-[^13]: LS 413.311.
-[^14]: Aufgehoben durch RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
-[^15]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
-[^16]: Fassung gemäss RRB vom 13. April 2016 (OS 71, 446; ABl 2016-04-22). In Kraft seit 1. Januar 2017.
-[^17]: Fassung gemäss RRB vom 2. November 2016 (OS 71, 480; ABl 2016-11-11). In Kraft seit 1. Januar 2017.
+[^9]: Fassung gemäss RRB vom 20. September 2017 (OS 73, 436; ABl 2017-10-06). In Kraft seit 1. November 2018 (ABl 2018-09-07).
+[^10]: Aufgehoben durch RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
+[^11]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^12]: Fassung gemäss RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft seit 1. August 2017.
+[^13]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^14]: LS 413.311.
+[^15]: Aufgehoben durch RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
+[^16]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
+[^17]: Fassung gemäss RRB vom 13. April 2016 (OS 71, 446; ABl 2016-04-22). In Kraft seit 1. Januar 2017.
+[^18]: Fassung gemäss RRB vom 2. November 2016 (OS 71, 480; ABl 2016-11-11). In Kraft seit 1. Januar 2017.
