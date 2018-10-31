@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.135"
 title: "Verordnung über die von der Kantonspolizei zu beziehenden Gebühren"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.135/versions/2063/show_as_json"
+version: "2018-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.135/versions/2649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/790"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die von der Kantonspolizei zu beziehenden Gebühren
 
-Vom 24.04.1996 (Stand 01.01.2015)
+Vom 24.04.1996 (Stand 01.11.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 2 Abs. 1 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^1] sowie § 25 Abs. 3 und § 26 Abs. 2 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^2],
+gestützt auf § 55 Abs. 2 des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^1] sowie die §§ 25 Abs. 3 und 26 Abs. 2 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^2], \*
 
 beschliesst:
 
@@ -164,12 +164,14 @@ Gut
 | 17.12.2014 | 01.01.2015 | § 2k Abs. 1 | geändert | 2014/6-22 |
 | 17.12.2014 | 01.01.2015 | § 2k Abs. 1, lit. a) | aufgehoben | 2014/6-22 |
 | 17.12.2014 | 01.01.2015 | § 2k Abs. 1, lit. b) | aufgehoben | 2014/6-22 |
+| 29.08.2018 | 01.11.2018 | Ingress | geändert | 2018/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.04.1996 | 01.07.1996 | Erstfassung | 1996 S. 114 |
+| Ingress | 29.08.2018 | 01.11.2018 | geändert | 2018/6-07 |
 | § 1 | 25.11.1998 | 01.01.1999 | aufgehoben | 1998 S. 337 |
 | § 2 Abs. 1, lit. d) | 24.11.2004 | 01.01.2005 | geändert | 2004 S. 338 |
 | § 2 Abs. 2 | 04.09.2002 | 01.01.2003 | geändert | 2002 S. 300 |
@@ -196,7 +198,7 @@ Gut
 | § 4 | 04.09.2002 | 01.01.2003 | totalrevidiert | 2002 S. 300 |
 | § 5 Abs. 2 | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
 
-[^1]: SAR 661.110
+[^1]: SAR 531.200
 [^2]: SAR 221.150
 [^3]: SAR 533.100
 [^4]: AGS Bd. 13 S. 623 (SAR 661.113)
