@@ -3,105 +3,84 @@ jurisdiction: "BS"
 number: "BeE 153.500"
 title: "Reglement über die Mitwirkung von Jugendlichen"
 lang: "de"
-version: "2012-01-26"
-source: "https://www.lexfind.ch/tolv/22584/de"
+version: "2018-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20153.500/versions/4528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5154"
-format: "pdf"
+format: "lexwork"
 ---
-
-Mitwirkungsreglement
 
 BeE 153.500
 
 Reglement über die Mitwirkung von Jugendlichen
+
 (Mitwirkungsreglement)
-Vom 13. Februar 2012 (Stand 26. Februar 2012)
+
+Vom 22. Oktober 2018 (Stand 1. November 2018)
+
 Der Gemeinderat Bettingen,
-gestützt auf § 32 der Gemeindeordnung der Einwohnergemeinde
-Bettingen vom 12. November 1985 1),
+
+gestützt auf § 30 Abs. 1 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1
+###### § 1 Allgemeine Bestimmungen
 
-Zweck
+<sup>1</sup> Der Gemeinderat unterstützt das aktive Mitwirken der Jugendlichen in Bettingen am öffentlichen Leben, ermöglicht ihnen, die eigene Meinung einzubringen, zu aktuellen Themen Stellung zu beziehen und das Zusammenspiel in der Wahrnehmung von Rechten und Pflichten sowie sozialer Verantwortung zu üben.
 
-Der Gemeinderat unterstützt das aktive Mitwirken von jungen Bettingerinnen und Bettinger am öffentlichen Leben, ermöglicht ihnen,
-die eigene Meinung einzubringen, zu aktuellen Themen Stellung zu
-beziehen und das Zusammenspiel in der Wahrnehmung von Rechten
-und Pflichten sowie sozialer Verantwortung zu üben.
-2
-Er fördert die Vernetzung und die Zusammenarbeit zwischen Jugendlichen, Behörden, staatlichen Fachstellen und privaten Institutionen.
-3
-Er erfüllt diese Aufgaben mit dem Ziel, die Sozialkompetenz und die
-Selbstverantwortung der Jugendlichen zu fördern.
-4
-Er berücksichtigt die Bedürfnisse der Jugendlichen und anerkennt
-zeitgemässe Grundsätze für die Jugendarbeit.
-1
+<sup>2</sup> Er fördert die Vernetzung und die Zusammenarbeit zwischen Jugendlichen, Behörden, staatlichen Fachstellen und privaten Institutionen.
 
-§ 2
+<sup>3</sup> Er erfüllt diese Aufgaben mit dem Ziel, die Sozialkompetenz und die Selbstverantwortung der Jugendlichen zu fördern.
 
-Zuständigkeiten
+<sup>4</sup> Er berücksichtigt die Bedürfnisse der Jugendlichen und anerkennt zeitgemässe Grundsätze für die Jugendarbeit.
 
-Der Gemeinderat ist zuständig für die Sicherstellung der Koordination und Zusammenarbeit in der Jugendpolitik.
-2
-Er legt die Voraussetzungen, die Organisation und die Zuständigkeiten fest, welchen Jugendlichen die Mitwirkung am öffentlichen Leben
-ermöglicht.
-3
-Er stellt im Rahmen des Budgetprozesses einen angemessenen «Jugendkredit» ein.
-4
-Er beschliesst über die Verwendung bewilligter Kredite für die Jugendlichen.
-5
-Das Mitwirkungsrecht steht Jugendlichen mit Wohnsitz Bettingen ab
-dem 16. bis zum 25. Geburtstag zu.
-1
+###### § 2 Aufgaben des Gemeinderates
 
-§ 3
+<sup>1</sup> Der Gemeinderat ist zuständig für die Sicherstellung der Koordination und Zusammenarbeit in der Jugendpolitik.
 
-Aufgaben
+<sup>2</sup> Er legt die Voraussetzungen, die Organisation und die Zuständigkeiten fest, welche Jugendlichen die Mitwirkung am öffentlichen Leben ermöglichen.
 
-Der Gemeinderat erarbeitet ein Kinder- und Jugendkonzept zwecks
-Sensibilisierung der Jugendlichen für gesellschaftliche Belange.
-1
+<sup>3</sup> Er erarbeitet ein Kinder- und Jugendkonzept zwecks Sensibilisierung der Jugendlichen für gesellschaftliche Belange.
 
-1)
+<sup>4</sup> Er kann eine Jugendkommission einsetzen und ihr weiterführende Aufgaben übertragen.
 
-BeE 111.100.
+###### § 3 Jugendkredit
 
-1
+<sup>1</sup> Der Gemeinderat stellt im Rahmen des Budgetprozesses einen angemessenen Jugendkredit ein.
 
-BeE 153.500
+<sup>2</sup> Er beschliesst über die Verwendung bewilligter Kredite für die Jugendlichen.
 
-Bettingen: Einwohnergemeinde
+<sup>3</sup> Er kann den Jugendlichen Ausgabenkompetenzen übertragen.
 
-Er kann eine Jugendkommission einsetzen und ihr weiterführende
-Aufgaben übertragen.
-3
-Die ressortverantwortliche Gemeinderätin oder der ressortverantwortliche Gemeinderat sucht den Kontakt zu den Jugendlichen und
-pflegt die Zusammenarbeit mit Schulen, Institutionen und Organisationen, die sich in der Jugendarbeit engagieren.
-2
+###### § 4 Aufgaben der Bereichsleitung
 
-§ 4
+<sup>1</sup> Die zuständige Bereichsleiterin oder der zuständige Bereichsleiter sucht Kontakt zu den Jugendlichen und pflegt die Zusammenarbeit mit Schulen, Institutionen und Organisationen, die sich in der Jugendarbeit engagieren.
 
-Kompetenzen
+<sup>2</sup> Die zuständige Bereichsleiterin oder der zuständige Bereichsleiter stellt im Bereich der Jugendpolitik die Vernetzung zwischen den Jugendlichen und den Exekutivorganen sicher.
 
-Die ressortverantwortliche Gemeinderätin oder der ressortverantwortliche Gemeinderat stellt im Bereich der Jugendpolitik die Vernetzung zwischen den Jugendlichen und den Exekutivorganen sicher.
-2
-Die Jugendlichen nehmen ihre Rechte durch Einreichen von Mitwirkungsanträgen und gezielten Projekten wahr. Mindestens fünfzehn Jugendliche können dem Gemeinderat einen Antrag einreichen - für
-Projektvorschläge reichen die Unterschriften von fünf Jugendlichen.
-3
-Die ressortverantwortliche Gemeinderätin oder der ressortverantwortliche Gemeinderat weist deren Empfehlung an den Gesamtgemeinderat zur Beratung, Beschlussfassung und Umsetzung weiter.
-4
-Der Gemeinderat kann den Jugendlichen Ausgabenkompetenzen
-übertragen.
-1
+###### § 5 Mitwirkungsrecht
 
-Schlussbestimmungen
-Dieses Reglement ist zu publizieren; es wird per sofort wirksam. 2)
+<sup>1</sup> Das Mitwirkungsrecht steht Jugendlichen mit Wohnsitz Bettingen ab dem 16. bis zum 25. Geburtstag zu.
 
-2)
+<sup>2</sup> Die Jugendlichen nehmen ihre Rechte durch Einreichen von Mitwirkungsanträgen und gezielten Projektvorschlägen wahr, wobei dem Gemeinderat für das Unterbreiten eines Mitwirkungsantrags die Unterschrift von mindestens fünfzehn Jugendlichen und für einen konkreten Projektvorschlag die Unterschrift von fünf Jugendlichen vorzulegen sind.
 
-2
+<sup>3</sup> Die zuständige Bereichsleiterin oder der zuständige Bereichsleiter erweist eine Empfehlung an den Gesamtgemeinderat zur Beratung, Beschlussfassung und Umsetzung der Anträge und Vorschläge.
 
-Wirksam seit 26. 1. 2012.
+*Schlussbestimmung*
+
+Dieses Reglement ist zu publizieren; es tritt am fünften Tag nach der Publikation in Kraft. Auf den gleichen Zeitpunkt wird das Reglement über die Mitwirkung von Jugendlichen (Mitwirkungsreglement) vom 13. Februar 2012 aufgehoben.
+
+KB 27.10.2018
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.10.2018 | 01.11.2018 | Erlass | Erstfassung | KB 27.10.2018 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2018 | 01.11.2018 | Erstfassung | KB 27.10.2018 |
+
+[^1]: BeE 111.100
