@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.41"
 title: "LOI d'application de la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2014-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0d1bf2a8-0269-422d-ab32-9d0fe85738f2/html"
+version: "2018-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/312.41?id=1304045b-9d40-4385-a618-92bae1685c4c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22535"
 format: "portal-html"
 ---
@@ -144,7 +144,7 @@ décrète
 
 ###### Art. 16a Subrogation[^7]
 
-<sup>1</sup> Le Service juridique et législatif est compétent pour exercer le droit de subrogation de l'Etat au sens de l'article 7 LAVI , que ce soit pour les prestations qu'il a lui-même fournies ou pour celles du centre de consultation.
+<sup>1</sup> Le Service juridique et législatif est compétent pour exercer le droit de subrogation de l'Etat au sens de l'article 7 LAVI[^8] , que ce soit pour les prestations qu'il a lui-même fournies ou pour celles du centre de consultation.
 
 <sup>2</sup> Dans ce cadre, il fixe le montant dû par l'auteur par voie de décision.
 
@@ -152,9 +152,7 @@ décrète
 
 # Chapitre IV Violence domestique
 
-###### Art. 17 Définition[^8]
-
-<sup>1</sup> La violence domestique comprend un ensemble d'actes, de paroles ou de comportements qui portent atteinte à l'intégrité physique, psychique ou sexuelle de l'un ou l'autre membre d'une communauté de vie.
+###### Art. 17 …[^9]
 
 ###### Art. 18 Prévention
 
@@ -164,20 +162,9 @@ décrète
 
 <sup>3</sup> Les organismes subventionnés remettent chaque année leurs budgets et leurs comptes, ainsi qu'un rapport d'activité au département. Pour le surplus, les articles 5, alinéa 2 et 6, alinéa 2 de la présente loi sont applicables au contrôle et à l'obligation de renseigner.
 
-###### Art. 19 Commission cantonale de lutte contre la violence domestique[^9]
+###### Art. 19 …[^10]
 
-<sup>1</sup> Le Conseil d'Etat institue une commission cantonale de lutte contre la violence domestique et nomme ses membres pour la durée de la législature.
-
-<sup>2</sup> La présidence est assurée par la cheffe du Bureau de l'égalité entre les femmes et les hommes.
-
-###### Art. 20 Missions[^10]
-
-<sup>1</sup> La commission cantonale de lutte contre la violence domestique :
-
-- a. élabore un concept de mesures de prévention et de lutte contre la violence domestique, en tenant compte de l'existant, et le propose au Conseil d'Etat ;
-- b. propose la mise en place de mesures concrètes pour prévenir et lutter contre la violence domestique ;
-- c. favorise la collaboration interinstitutionnelle ;
-- d. encourage la coordination des activités des instances administratives et judiciaires de l'Etat, ainsi que des organisations privées concernées par la violence domestique.
+###### Art. 20 …[^11]
 
 # Chapitre V Dispositions finales
 
@@ -196,7 +183,7 @@ décrète
 [^5]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 [^6]: Historique: Modif. 2 du 18.03.2014 (Introduction ; entrée en vigueur au 01.06.2014)
 [^7]: Historique: Modif. 2 du 18.03.2014 (Introduction Art. 16a; entrée en vigueur au 01.06.2014)
-[^8]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 17; entrée en vigueur au 01.11.2018)
-[^9]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 19; entrée en vigueur au 01.11.2018)
-[^10]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 20; entrée en vigueur au 01.11.2018)
-[^11]: Loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions ( BLV 312.41)
+[^8]: Loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions ( BLV 312.41)
+[^9]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 17; entrée en vigueur au 01.11.2018)
+[^10]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 19; entrée en vigueur au 01.11.2018)
+[^11]: Historique: Modif. 3 du 19.09.2017 (Abrogation Art. 20; entrée en vigueur au 01.11.2018)
