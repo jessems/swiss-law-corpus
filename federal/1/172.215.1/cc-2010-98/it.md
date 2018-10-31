@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20180101-it-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20181101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° gennaio 2018)
+del 17 febbraio 2010 (Stato 1° novembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -1109,15 +1109,40 @@ RS 680
 15
 
 172.215.1
-Art. 30
+Art. 29b47
 
 Consiglio federale e Amministrazione federale
+
+Disposizione transitoria della modifica del 28 settembre 2018
+
+Fino all’entrata in vigore degli articoli 71 e 76b della modifica del 30 settembre
+201648 della LAlc49:
+a.
+
+l’AFD svolge tutti i compiti previsti nella legislazione sull’alcol;
+
+b.
+
+la RFA conclude tutti i negozi giuridici pendenti al 1° novembre 2018 e relativi alla sua attività commerciale precedente.
+
+Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
+47
+
+48
+49
+
 16
+
+Introdotto dall’art. 4 dell’O del 28 set. 2018 concernente la ripartizione del capitale
+della Regìa federale degli alcool in favore della Confederazione, in vigore dal
+1° nov. 2018 (RU 2018 3503).
+RU 2017 777
+RS 680
 
 Organizzazione del DFF. O
 
@@ -1126,9 +1151,9 @@ Allegato
 (art. 29)
 
 Modifica del diritto vigente
-…47
+…50
 
-47
+50
 
 Le mod. possono essere consultate alla RU 2010 635.
 
