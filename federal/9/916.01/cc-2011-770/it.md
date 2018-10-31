@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181001-it-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° ottobre 2018)
+del 26 ottobre 2011 (Stato 1° novembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -5064,11 +5064,14 @@ erba medica, per l’alimentazione di animali)
 32.00
 60.00
 
-916.01
-
 O sulle importazioni agricole
 
+916.01
+
 Gruppo 7
+
+40.00
+
 Gruppo 8
 Gruppo 9
 Gruppo 10
@@ -5084,7 +5087,6 @@ l’alimentazione di animali)
 3505.1010 (destrina e altri amidi modificati, per
 l’alimentazione di animali)
 
-40.00
 49.00
 59.00
 45.00
@@ -8195,15 +8197,15 @@ lordi
 
 4.70
 3.70
-8.00
-0.80
-9.00
-9.00
-0.80
-9.00
-9.00
-0.90
-8.00
+6.00 *
+0.60 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
+7.00 *
+0.70 *
+6.00 *
 0.00
 0.00
 0.70
@@ -8213,10 +8215,10 @@ lordi
 0.70
 0.70
 1.30
-1.85
+1.60 *
 42.00
 0.00
-10.00 *
+10.00
 13.00
 13.00
 0.20
@@ -8230,20 +8232,20 @@ lordi
 17.00
 22.00
 15.00
-16.00
-22.65
+14.00 *
+22.30 *
 
 4.70
-9.00
-0.80
-8.00
-9.00
-0.90
-8.00
-9.00
-0.90
-9.00
-9.00
+7.00 *
+0.60 *
+6.00 *
+7.00 *
+0.70 *
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
 0.00
 0.00
 0.00
@@ -8256,7 +8258,7 @@ lordi
 13.00
 0.00
 43.00
-1.00 *
+1.00
 0.00
 0.00
 13.00
@@ -8265,25 +8267,25 @@ lordi
 13.00
 13.00
 7.00
-23.55 *
+23.55
 17.00
 15.00
-15.00
+13.00 *
 14.00
 20.00
 15.00
 
 0.00
-10.00 *
-8.00
-9.00
-0.90
-9.00
-9.00
-0.90
-9.00
-8.00
-0.90
+10.00
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
 0.00
 0.00
 0.00
@@ -8292,10 +8294,10 @@ lordi
 13.00
 13.00
 13.00
-4.00
-8.00
+3.50 *
+7.00 *
 13.00
-2.50 *
+2.50
 13.00
 13.00
 13.00
@@ -8303,11 +8305,11 @@ lordi
 0.00
 13.00
 7.00
-10.00
+8.00 *
 0.20
-16.00 *
+16.00
 1.70
-17.00 *
+17.00
 20.00
 19.00
 15.00
@@ -8441,16 +8443,16 @@ lordi
 [1]
 
 3.70
-10.00 *
-8.00
-0.90
-9.00
-8.00
-0.90
-9.00
-9.00
-0.80
-9.00
+10.00
+6.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
 0.00
 0.00
 0.00
@@ -8459,8 +8461,8 @@ lordi
 7.00
 7.00
 13.00
-0.25
-1.20
+0.20 *
+1.05 *
 0.00
 13.00
 0.00
@@ -8470,18 +8472,18 @@ lordi
 13.00
 7.00
 0.20
-1.00
+0.80 *
 14.00
-21.00
+19.00 *
 18.00
-25.00 *
+25.00
 0.00
 14.00
-17.00
-15.00
+16.00 *
+13.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 17 set. 2018, in vigore dal 1° ott. 2018
-(RU 2018 3235).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 22 ott. 2018, in vigore dal 1° nov. 2018
+(RU 2018 3773).
 
 61
 
@@ -8555,10 +8557,17 @@ lordi
 (CHF)
 [1]
 
-6.00
-22.65
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+3.00 *
+22.30 *
 2.70
-11.00
+9.00 *
 1.70
 0.00
 3.70
@@ -8597,6 +8606,60 @@ lordi
 6.70
 14.70
 0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+26.95
+15.00 *
+0.00
+0.00
+1.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+4.00
+0.10
+60.00
+4.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
 0.00
 0.00
 0.00
@@ -8662,67 +8725,6 @@ lordi
 1510.0010
 1512.1110
 1512.2910
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-26.95 *
-16.00
-0.00
-0.00
-1.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-4.00
-0.10
-60.00
-4.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
 
 1104.2912
 1104.2993
@@ -9000,7 +9002,7 @@ lordi
 0.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
@@ -9050,7 +9052,7 @@ lordi
 8.70
 15.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -9096,14 +9098,14 @@ lordi
 0.00
 0.00
 0.00
-4.00 *
+4.00
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.10 *
+4.85 *
 17.70
 
 1513.2991
@@ -9143,14 +9145,14 @@ lordi
 9.00
 0.00
 0.00
-5.00 *
+5.00
 1.00
 0.00
 0.00
 0.00
 0.00
-5.10 *
-5.10 *
+4.85 *
+4.85 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9246,9 +9248,9 @@ Sperma di toro (dosi/unità di applicazione)
 Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
 (RU 2015 1759), dal n. II dell’O del 26 ott. 2016 (RU 2016 4083), dal n. I cpv. 1
 dell’O del 9 dic. 2016 (RU 2016 4947), dai n. I delle O dell’UFAG del 12 dic. 2016
-(RU 2016 4951), del 13 feb. 2017 (RU 2017 639), del 27 mar. 2017 (RU 2017 2245), dal
-n. I dell’O del 18 ott. 2017 (RU 2017 6113) e dal n. II dell’O del 18 ott. 2017, in vigore
-dal 1° gen. 2018 (RU 2017 6107).
+(RU 2016 4951), del 27 mar. 2017 (RU 2017 2245), dal n. I dell’O del 18 ott. 2017
+(RU 2017 6113), dal n. II dell’O del 18 ott. 2017 (RU 2017 6107) e dal n. I dell’O
+dell’UFAG del 12 ott. 2018, in vigore dal 1° nov. 2018 (RU 2018 3541).
 Con effetto dal 1° lug. 2012.
 
 O sulle importazioni agricole
@@ -9579,7 +9581,7 @@ Prodotto
 Patate e prodotti a base di patate, di cui:
 Patate da semina
 Aumento temporaneo del contingente doganale parziale
-per il 2017: dal 1° marzo fino al 31 dicembre
+per il 2018: dal 1° novembre al 31 dicembre 2018
 Patate destinate alla valorizzazione
 Aumento temporaneo del contingente doganale
 parziale per il 2017: dal 1° gennaio al 30 giugno
@@ -9604,7 +9606,7 @@ contingente doganale
 
 23 750
 4000
-2500
+2 000
 9250
 30 000
 6500
@@ -9614,7 +9616,8 @@ contingente doganale
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
-Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
+Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non sono computate
+sul contingente da ripartire.
 
 68
 
