@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "914.12"
 title: "Verordnung über die Berufe im Gesundheitswesen"
 lang: "de"
-version: "2010-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/914.12/versions/2290/show_as_json"
+version: "2018-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/914.12/versions/2334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3809"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Berufe im Gesundheitswesen
 
-Vom 17.03.2009 (Stand 01.07.2010)
+Vom 17.03.2009 (Stand 01.11.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -189,9 +189,18 @@ beschliesst:
 
 ## 2.2 Apothekerinnen und Apotheker
 
-###### § 19 Stellvertreterinnen und Stellvertreter
+###### § 19 \* …
 
-<sup>1</sup> Eine Bewilligung zur Tätigkeit als Stellvertreterin oder Stellvertreter wird an Personen erteilt, die im Besitz eines eidgenössischen oder eidgenössisch anerkannten Apotheker-Diploms sind. Die Bewilligung ist für alle Apotheken im Kanton gültig und unbefristet.
+###### § 19a \* Tätigkeit mit eingeschränkter Stellvertreterfunktion
+
+<sup>1</sup> Eine Bewilligung zur Ausübung des Apothekerberufes mit eingeschränkter Stellvertreterfunktion wird an Personen erteilt, welche:
+
+- a. im Besitz eines eidgenössischen oder eidgenössisch anerkannten Apotheker-Diploms sind und
+- b. sich in einer anerkannten Weiterbildung gemäss dem Bundesgesetz über die Medizinalberufe befinden.
+
+<sup>2</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist berechtigt, die Stellvertretung von in fachlicher Eigenverantwortung tätigen Personen stundenweise, für maximal einen Tag pro Woche sowie maximal vier Wochen Ferien oder Krankheitsvertretung pro Jahr zu übernehmen, sofern in diesen Zeiträumen eine Person mit Bewilligung zur fachlich eigenverantwortlichen Berufsausübung für Rückfragen erreichbar ist.
+
+<sup>3</sup> Die Bewilligung zur Ausübung des Apothekerberufes mit eingeschränkter Stellvertreterfunktion ist auf die in der Bewilligung bezeichnete Apotheke beschränkt und auf 3 Jahre befristet. Eine Verlängerung ist in begründeten Fällen möglich, sofern die Fortbildungspflicht erfüllt ist.
 
 ## 2.3 Drogistinnen und Drogisten
 
@@ -301,9 +310,13 @@ beschliesst:
 
 ###### § 35 Übergangsbestimmung
 
-<sup>1</sup> Die nach altem Recht ausgestellten Stellvertreter-Bewilligungen für Apothekerinnen und Apotheker behalten ihre Gültigkeit und können verlängert werden, auch wenn die Voraussetzungen gemäss § 19 nicht erfüllt sind.
+<sup>1</sup> … \*
 
 <sup>2</sup> Drogistinnen und Drogisten, welche zum Zeitpunkt des Inkrafttretens dieser Verordnung im Kanton als Stellvertreterin oder als Stellvertreter tätig sind, kann eine Bewilligung gemäss § 20 erteilt werden, auch wenn die Voraussetzungen dieser Bestimmung nicht erfüllt sind. Voraussetzung ist ein eidgenössisches Fähigkeitszeugnis als Drogistin oder Drogist oder eine gleichwertige Ausbildung sowie der Nachweis einer in der Regel mindestens 15-jährigen Berufserfahrung. Die Bewilligung kann mit Auflagen versehen werden. Gesuche sind innerhalb eines Jahres ab Inkrafttreten dieser Verordnung einzureichen.
+
+###### § 35a \* Übergangsbestimmung zur Änderung vom 23. Oktober 2018
+
+<sup>1</sup> Stellvertreterbewilligungen für Apothekerinnen und Apotheker, welche vor dem 1. Januar 2018 erteilt wurden, behalten ihre Gültigkeit.
 
 ###### § 37 Aufhebung bisherigen Rechts
 
@@ -329,16 +342,24 @@ GS 36.0988
 | 22.06.2010 | 01.07.2010 | § 23 | totalrevidiert | GS 37.169 |
 | 22.06.2010 | 01.07.2010 | § 24 | aufgehoben | GS 37.169 |
 | 22.06.2010 | 01.07.2010 | § 25 | totalrevidiert | GS 37.169 |
+| 23.10.2018 | 01.11.2018 | § 19 | aufgehoben | GS 2018.066 |
+| 23.10.2018 | 01.11.2018 | § 19a | eingefügt | GS 2018.066 |
+| 23.10.2018 | 01.11.2018 | § 35 Abs. 1 | aufgehoben | GS 2018.066 |
+| 23.10.2018 | 01.11.2018 | § 35a | eingefügt | GS 2018.066 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.03.2009 | 01.04.2009 | Erstfassung | GS 36.0988 |
+| § 19 | 23.10.2018 | 01.11.2018 | aufgehoben | GS 2018.066 |
+| § 19a | 23.10.2018 | 01.11.2018 | eingefügt | GS 2018.066 |
 | § 22 | 22.06.2010 | 01.07.2010 | totalrevidiert | GS 37.169 |
 | § 23 | 22.06.2010 | 01.07.2010 | totalrevidiert | GS 37.169 |
 | § 24 | 22.06.2010 | 01.07.2010 | aufgehoben | GS 37.169 |
 | § 25 | 22.06.2010 | 01.07.2010 | totalrevidiert | GS 37.169 |
+| § 35 Abs. 1 | 23.10.2018 | 01.11.2018 | aufgehoben | GS 2018.066 |
+| § 35a | 23.10.2018 | 01.11.2018 | eingefügt | GS 2018.066 |
 
 [^1]: GS 36.0808, SGS 901
 [^2]: GS 36.0808, SGS 901
