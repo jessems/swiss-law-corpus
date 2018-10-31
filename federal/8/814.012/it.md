@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20150601-it-pdf-a.pdf"
+version: "2018-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20181101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-814.012
 Ordinanza
 sulla protezione contro gli incidenti rilevanti
+
+814.012
+
 (OPIR)
-del 27 febbraio 1991 (Stato 1° giugno 2015)
+del 27 febbraio 1991 (Stato 1° novembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 4 e 39 capoverso 1 della legge del 7 ottobre 19831 sulla
@@ -37,6 +39,10 @@ a.4 alle aziende in cui i quantitativi soglia, ai sensi dell’allegato 1.1, per
 sostanze, i preparati o i rifiuti speciali sono superati;
 b.5 alle aziende in cui viene eseguita un’attività mediante organismi geneticamente modificati, patogeni o alloctoni soggetti a impiego confinato la
 quale, in virtù dell’ordinanza del 9 maggio 20126 sull’impiego confinato, deve essere assegnata alla classe 3 o 4;
+c.7 agli impianti ferroviari di cui all’allegato 1.2a;
+d.
+
+alle strade di grande transito ai sensi dell’ordinanza del 6 giugno 19838 concernente le strade di grande transito, sulle quali sono trasportate o trasbordate
 
 RU 1991 748
 1
@@ -55,21 +61,21 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 201
 (RU 2015 1337).
 6
 RS 814.912
+7
+Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1337).
+8
+[RU 1983 678. RU 1992 341 art. 7]. Ora: ai sensi dell’O del 18 dic. 1991 (RS 741.272).
 
 1
 
 814.012
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
-c.7 agli impianti ferroviari di cui all’allegato 1.2a;
-d.
-
-alle strade di grande transito ai sensi dell’ordinanza del 6 giugno 19838 concernente le strade di grande transito, sulle quali sono trasportate o trasbordate
 merci pericolose secondo l’ordinanza del 17 aprile 19859 concernente il
 trasporto di merci pericolose su strada (SDR) o secondo i corrispondenti
 accordi internazionali;
-
 e.
 
 al tratto di Reno sul quale sono trasportate o trasbordate merci pericolose
@@ -101,8 +107,8 @@ b.16 aziende in cui viene eseguita un’attività mediante organismi geneticamen
 modificati, patogeni o alloctoni soggetti a impiego confinato la quale, in virtù
 dell’ordinanza sull’impiego confinato, deve essere assegnata alla classe 2,
 previa consultazione della Commissione federale di esperti per la sicurezza
-7
-8
+biologica (CFSB);c. vie di comunicazione fuori delle aziende sulle quali sono trasportate o trasbordate merci pericolose ai sensi del capoverso 2;
+
 9
 
 10
@@ -116,14 +122,11 @@ previa consultazione della Commissione federale di esperti per la sicurezza
 
 2
 
-Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1337).
-[RU 1983 678. RU 1992 341 art. 7]. Ora: ai sensi dell’O del 18 dic. 1991 (RS 741.272).
 [RU 1985 620, 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866,
 1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183.
 RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 (RS 741.621).
-[RU 1971 1965, 1983 486, 1987 1454, 1990 1356]. Vedi ora: il R del 2 mar. 2010
-(ADNR; RS 747.224.141).
+[RU 1971 1965, 1983 486, 1987 1454, 1990 1356]. Vedi ora: l’O del 2 mar. 2010
+(RS 747.224.141).
 Introdotta dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
 RS 746.11
 Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
@@ -135,11 +138,10 @@ ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimic
 Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1337).
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
 814.012
 
-biologica (CFSB);c. vie di comunicazione fuori delle aziende sulle quali sono trasportate o trasbordate merci pericolose ai sensi del capoverso 2;
 d.17 impianti di trasporto in condotta secondo l’ordinanza del 2 febbraio 2000 sugli impianti di trasporto in condotta che non soddisfano i criteri di cui
 all’allegato 1.3.18
 4 La presente ordinanza non si applica agli impianti e trasporti sottoposti alla legislazione sull’energia nucleare e sulla radioprotezione, nella misura in cui possono
@@ -204,7 +206,7 @@ Introdotta dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2
 
 814.012
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
 Sezione 2: Principi per la prevenzione
 Art. 3
@@ -277,7 +279,7 @@ Nuovo testo giusta il n. 7 dell’all. 5 all’O del 9 mag. 2012 sull’impiego 
 vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 814.912
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
 f.
 
@@ -363,7 +365,7 @@ Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2
 814.012
 b.
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
 per la via di comunicazione in questione, la valutazione della probabilità di
 un incidente rilevante con gravi danni (art. 5 cpv. 2 lett. d) sia plausibile;
@@ -430,7 +432,7 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 201
 Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013
 (RU 2013 749).
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
 814.012
 
@@ -480,10 +482,15 @@ Art. 9 e 1043
 Sezione 3: Comportamento in caso di incidente rilevante
 Art. 11
 1 Il detentore deve fare di tutto per far fronte all’incidente rilevante.
+2 In particolare deve:
+
+a.
 
 41
 42
 43
+
+combattere immediatamente l’incidente e avvisare il posto d’annuncio;
 
 Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
@@ -493,13 +500,7 @@ Abrogati dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2
 
 814.012
 
-Protezione dell’equilibrio ecologico. O
-
-2 In particolare deve:
-
-a.
-
-combattere immediatamente l’incidente e avvisare il posto d’annuncio;
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -529,14 +530,14 @@ l’analisi dell’incidente.
 all’autorità esecutiva una domanda motivata di protrazione del termine e un rapporto
 intermedio sullo stato delle indagini.
 
-Sezione 4: Compiti dei Cantoni
-Art. 11a44
+Sezione 3a:44 Coordinamento con attività d’incidenza territoriale45
+Art. 11a46
 
-Coordinamento con i piani direttori e di utilizzazione
+...47
 
 1 I Cantoni tengono conto della prevenzione degli incidenti rilevanti nei piani diretto-
 
-ri e di utilizzazione.
+ri e di utilizzazione, nonché nell’ambito delle altre attività d’incidenza territoriale.48
 2 Per le aziende, le vie di comunicazione e gli impianti di trasporto in condotta
 
 l’autorità esecutiva designa il settore contiguo nel quale la realizzazione di nuovi
@@ -545,6 +546,8 @@ impianti e costruzioni può portare a un notevole incremento del rischio.
 
 settore di cui al capoverso 2, l’autorità competente chiede il parere dell’autorità
 esecutiva allo scopo di valutare il rischio.
+
+Sezione 4:49 Compiti dei Cantoni
 Art. 12
 
 Posto d’annuncio
@@ -553,25 +556,33 @@ Posto d’annuncio
 
 ogni momento l’annuncio di incidenti rilevanti e di informarne immediatamente
 l’organizzazione di catastrofe.
-2 I Cantoni provvedono inoltre affinché venga designata una centrale che trasmetta
-
-immediatamente l’annuncio dell’incidente rilevante al posto d’allarme della CENAL
-(PA) presso la Centrale nazionale d’allarme (CENAL).45
 
 44
 45
+46
+47
+48
+49
 
 8
 
+Originaria Sez. 4.
+Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
 Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
-Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013
-(RU 2013 749).
+Abrogata dal n. I dell’O del 21 set. 2018, con effetto dal 1° nov. 2018 (RU 2018 3505).
+Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
+(RU 2018 3505).
+Originario avanti art. 11a.
 
-Protezione dell’equilibrio ecologico
-
-Art. 1346
+Protezione contro gli incidenti rilevanti. O
 
 814.012
+
+2 I Cantoni provvedono inoltre affinché venga designata una centrale che trasmetta
+
+immediatamente l’annuncio dell’incidente rilevante al posto d’allarme della CENAL
+(PA) presso la Centrale nazionale d’allarme (CENAL).50
+Art. 1351
 
 Informazione e allarme
 
@@ -599,7 +610,7 @@ Coordinamento dell’organizzazione di catastrofe
 
 I Cantoni coordinano l’organizzazione di catastrofe con il piano d’intervento del
 detentore.
-Art. 1547
+Art. 1552
 
 Coordinamento dei controlli
 
@@ -608,24 +619,27 @@ effettuare nelle aziende e sulle vie di comunicazione in virtù della presente o
 e di altri atti normativi.
 Art. 16
 
-Informazione dell’UFAM48
+Informazione dell’UFAM53
 
 1I
 
 Cantoni informano periodicamente l’Ufficio federale dell’ambiente (UFAM),
 mediante una tabella sinottica, sul potenziale dei pericoli e sui rischi (catasto dei
-rischi) presenti sul loro territorio, nonché sulle misure adottate.49
+rischi) presenti sul loro territorio, nonché sulle misure adottate.54
 
 2 A tale scopo, i competenti uffici della Confederazione e dei Cantoni gli mettono a
 
 disposizione, su richiesta, le necessarie indicazioni.
 3 Restano salvi gli obblighi legali di tutela del segreto.
 
-46
-47
-48
-49
+50
+51
+52
+53
+54
 
+Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013
+(RU 2013 749).
 Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1337).
 Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
@@ -639,12 +653,12 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 201
 
 814.012
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
 Sezione 5: Compiti della Confederazione
 Art. 17
 
-Raccolta di dati dell’UFAM50
+Raccolta di dati dell’UFAM55
 
 1 Su richiesta dell’UFAM, i competenti uffici della Confederazione e dei Cantoni
 
@@ -654,14 +668,8 @@ della presente ordinanza.
 competenti uffici, nella misura necessaria all’esecuzione della presente ordinanza.
 3 Restano salvi gli obblighi legali di tutela del segreto.
 
-Art. 18 e 1951
-Art. 19
-
-Elaborazione delle indicazioni sul trasporto di merci pericolose su
-strada
-
-L’UFAM provvede all’elaborazione delle indicazioni sul trasporto di merci pericolose su strada (art. 10 e 18).
-Art. 2052
+Art. 18 e 1956
+Art. 2057
 
 Informazione
 
@@ -680,7 +688,7 @@ i settori contigui di cui all’articolo 11a capoverso 2.
 
 tenti uffici della Confederazione informano le rappresentanze svizzere all’estero e le
 autorità estere interessate.
-Art. 2153
+Art. 2158
 Art. 22
 
 Direttive
@@ -690,10 +698,10 @@ della presente ordinanza; si tratta segnatamente delle disposizioni concernenti 
 campo d’applicazione, le misure di sicurezza, la redazione del breve rapporto, la
 determinazione dei rischi nonché il loro esame e la loro valutazione.
 
-50
-51
-52
-53
+55
+56
+57
+58
 
 10
 
@@ -704,12 +712,12 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 201
 (RU 2015 1337).
 Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
 814.012
 
 Sezione 6: Disposizioni finali
-Art. 2354
+Art. 2359
 
 Esecuzione
 
@@ -724,8 +732,8 @@ sull’obbligo di tutela del segreto.
 3 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per
 
 i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200855 sulla geoinformazione.56
-Art. 23a57
+200860 sulla geoinformazione.61
+Art. 23a62
 
 Modifica degli allegati
 
@@ -739,11 +747,11 @@ presente ordinanza.
 della ricerca e il Dipartimento federale dell’interno e previa consultazione della
 CFSB, adegua l’elenco dell’allegato 1.4 se acquisisce nuove conoscenze sulle proprietà di determinati organismi.
 
-54
+59
 
-55
-56
-57
+60
+61
+62
 
 Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore
@@ -758,13 +766,13 @@ Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2
 814.012
 Art. 24
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
 Modificazione del diritto vigente
 
-…58
-Art. 2559
-Art. 25a60
+…63
+Art. 2564
+Art. 25a65
 
 Disposizioni transitorie della modifica del 13 febbraio 2013
 
@@ -775,7 +783,7 @@ vigore della presente modifica.
 2 Se dispone già delle relative indicazioni, l’autorità esecutiva lo esonera dall’obbligo
 
 di fornire informazioni secondo il capoverso 1.
-Art. 25b61
+Art. 25b66
 
 Disposizioni transitorie della modifica del 29 aprile 2015
 
@@ -787,10 +795,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1991.
 
-58
-59
-60
-61
+63
+64
+65
+66
 
 12
 
@@ -801,12 +809,12 @@ Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2
 
 814.012
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
-Allegato 162
+Allegato 1
 
 Campo d’applicazione e rapporto
-Allegato 1.1
+Allegato 1.167
 (art. 1 e 5)
 
 Quantitativi soglia per sostanze, preparati o rifiuti speciali
@@ -825,8 +833,8 @@ Sostanze o preparati
 quantitativi soglia ivi fissati.
 2 Per le altre sostanze o preparati il detentore determina i quantitativi soglia sulla
 
-base dei criteri fissati nel numero 4 secondo l’allegato I del regolamento (CE) n.
-1272/200863 e dei criteri fissati nel numero 5 per le sostanze e i preparati ad alta
+base dei criteri fissati nel numero 4 secondo l’allegato I del regolamento (CE)
+n. 1272/200868 e dei criteri fissati nel numero 5 per le sostanze e i preparati ad alta
 attività. È applicabile il minore dei quantitativi soglia così determinati.
 3 Il detentore non è tenuto a determinare il quantitativo soglia secondo un criterio o
 
@@ -839,12 +847,12 @@ Rifiuti speciali
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) stabilisce i quantitativi soglia per i rifiuti speciali designati come tali
 nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno
-200564 sul traffico di rifiuti. Tiene segnatamente conto di:
+200569 sul traffico di rifiuti. Tiene segnatamente conto di:
 
-62
-63
+67
+68
 
-64
+69
 
 a.
 
@@ -862,22 +870,23 @@ d.
 
 altri pericoli.
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del 29 apr. 2015, in vigore dal
-1° giu. 2015 (RU 2015 1337).
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dic. 2008,
-relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
-miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica
-al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima
-volta dal regolamento (UE) n. 1297/2014, GU L 350 del 6.12.2014, pag.1.
+Nuovo testo giusta il n. II cpv. 2 dell’O del 29 apr. 2015 (RU 2015 1337).Aggiornato dal
+n. II cpv. 1 dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
+Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
+16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
+sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e
+che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, p. 1;
+modificato l’ultima volta dal regolamento (UE) n. 1179/2016, GU L 195 del 20.7.2016,
+p. 11.
 RS 814.610.1
 
 13
 
 814.012
 
-3
+Protezione dell’equilibrio ecologico
 
-Protezione dell’equilibrio ecologico. O
+3
 
 Sostanze e preparati per i quali è stato fissato il quantitativo
 soglia
@@ -896,17 +905,17 @@ QS (kg)2
 
 Acetilene
 4-ammino-difenile e i suoi sali3
-Concimi a base di nitrato di ammonio con un titolo di
-azoto ≥ 25%
-Concimi a base di nitrato di ammonio con un titolo di
-azoto ≥ 25% e un risultato negativo nella prova di
-resistenza alla detonazione e all’ossidazione
-Ossido di arsenico(III), acido(III) arsenioso e i loro sali
-Ossido di arsenico(V), acido(V) arsenioso e/o
-i loro sali
+Concimi a base di nitrato di ammonio con un titolo di azoto
+≥ 25 %
+Concimi a base di nitrato di ammonio con un titolo di azoto
+≥ 25 % e un risultato negativo nella prova di resistenza alla
+detonazione e all’ossidazione
+Ossido di arsenico (III), acido (III) arsenioso e i loro sali
+Ossido di arsenico (V), acido (V) arsenioso e/o i loro sali
 Benzidina e i suoi sali3
 Benzina (normale, super)
 Cloro
+Cromo (VI) e i suoi sali
 1,2-dibromo-3-cloropropano3
 1,2-dibromoetano3
 Dietisolfato3
@@ -954,13 +963,11 @@ Idrogeno
 24
 25
 26
+27
 1
 2
 3
 4
-
-4
-41
 
 14
 
@@ -989,6 +996,7 @@ Idrogeno
 500
 200 000
 200
+200
 500
 500
 500
@@ -1013,12 +1021,15 @@ Cancerogeni o preparati contenenti questi cancerogeni in concentrazioni superior
 peso
 Carburanti a base di etanolo con vari tenori di etanolo nella benzina
 
-Criteri per determinare i quantitativi soglia
-Pericoli per la salute
-
 814.012
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
+
+4
+41
+
+Criteri per determinare i quantitativi soglia
+Pericoli per la salute
 
 Criteri
 
@@ -1129,13 +1140,13 @@ QS1 = 200 000 kg
 1 QS = quantitativo soglia
 2 Ordinanza sui prodotti chimici, RS 813.11
 
-44
-
-Altri pericoli
-
 15
 
 814.012
+
+44
+
+Altri pericoli
 
 Criteri
 
@@ -1146,7 +1157,7 @@ etichettatura2
 1
 2
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
 QS1 = 200 kg
 
@@ -1174,12 +1185,12 @@ Criteri1
 Valori per i criteri
 QS2= 20 kg
 
-a. Valori limite di esposizione
-professionale per inalazione
-nell’aria3
+a. Valori limite di esposizio- < 10 μg/m3
+ne professionale per inalazione nell’aria3
 b. Dose efficace (ED50)4
-c. Sostanze CMR con potenziale
-di incidenti rilevanti
+ 10 mg
+c. Sostanze CMR con poten- Categorie 1A
+ziale di incidenti rilevanti e 1B
 1
 
 2
@@ -1187,10 +1198,6 @@ di incidenti rilevanti
 4
 
 16
-
-<10 μg/m3
- 10 mg
-Categorie 1 e 2
 
 I criteri applicabili sono enumerati in ordine di priorità: in presenza di un valore secondo il
 criterio a, i criteri b e c sono irrilevanti.
@@ -1205,17 +1212,17 @@ sotto forma di prodotti pronti per l’uso (prodotti finiti) destinati al consum
 alla consegna a utilizzatori professionali o commerciali o al pubblico.
 QS = quantitativo soglia
 MAK, TLV, OEL, IOEL ecc.
-Corrisponde a una dose efficace ED50 di 0,17 mg/kg per un peso corporeo di 60 kg. La
-dose efficace si riferisce all’effetto peggiore della sostanza o del preparato in base
+Corrisponde a una dose efficace ED50 di 0,17 mg/kg per un peso corporeo di 60 kg. La dose
+efficace si riferisce all’effetto peggiore della sostanza o del preparato in base
 all’autovalutazione del detentore.
 
 814.012
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
-Allegato 1.265
+Allegato 1.270
 
-65
+70
 
 Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato
 (RU 1999 2783).
@@ -1224,9 +1231,9 @@ Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confina
 
 814.012
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
-Allegato 1.2a66
+Allegato 1.2a71
 (art. 1)
 
 Campo d’applicazione per gli impianti ferroviari
@@ -1234,293 +1241,475 @@ Campo d’applicazione per gli impianti ferroviari
 
 Tratte
 
-Sono sottoposte all’ordinanza sulla protezione contro gli incidenti rilevanti le
-seguenti tratte:
-Linea
-
-Tratta
-
-Località/Stazioni/Punti d’esercizio
+Sono sottoposte all’ordinanza sulla protezione contro gli incidenti rilevanti le tratte
+comprese tra i seguenti punti d’esercizio (senza le tratte su territorio estero). I punti
+d’esercizio si basano sull’indicatore 98.1 dei geodati di base secondo l’ordinanza del
+21 maggio 200872 sulla geoinformazione (OGI).
+Linea di
+dal punto al punto
+chilod’esercizio d’esercizio
+metraggio
 
 100
-
-1-6
-
+109
 131
-50
-
-1
-2-7
-
-Lausanne – Vevey – St-Maurice – Martigny – Sierre – St. German –
-Visp – Brig – Iselle (-Domodossola)
-St-Maurice – Les Paluds (bif) – Monthey
-Châtelaine (bif) – St-Jean (bif) – Genève – Genève-Morges – LonayPréveranges – Denges-Echandens – Lausanne-Triage Est – LausanneTriage Nord – Renens VD – Lausanne
-(Genève – St. Jean -) Châtelaine (bif) – La Plaine-Front.
-(-Bellegarde)
-St-Jean (bif) – Genève La Praille
-Chatelaîne (bif) – Genève La Praille
-Lonay-Préveranges – Lausanne-Triage – Renens VD
-Lausanne-Triage-P1 – Lausanne-Triage Sectionnement – Lécheires
-Lausanne-Triage-Est – Bussigny
-Denges-Echandens – Lécheires (bif) – Bussigny
-Renens VD – Bussigny – Daillens (bif) – Chavornay – Yverdon –
-Auvernier – Neuchâtel-Vauseyon – Neuchâtel – Biel/Bienne
-Biel/Bienne – Madretsch (Abzw) – Busswil – Lyss – Zollikofen
-Biel/Bienne – Biel/Bienne RB – Biel Mett (Abzw)
-Biel/Bienne RB – Madretsch (Abzw)
-Ostermundigen – Gümligen/Thun AB – Thun
-Löchligut (Abzw) – Wankdorf (Abzw) – Ostermundigen
-Spiez – Wengi-Ey (Abzw) – Frutigen – Lötschberg-Tunnel – Brig
-Wengi-Ey (Abzw) – Frutigen Nordportal (Abzw) – LötschbergBasistunnel – St. German (Abzw)
-Frutigen – Frutigen Nordportal (Abzw)
-Thun – Spiez
-Biel/Bienne – Biel Mett (Abzw) – Lengnau – Solothurn West – Solothurn – Niederbipp – Oensingen – Olten
-Löchligut (Abzw) – Zollikofen – Mattstetten (Abzw) – Burgdorf Herzogenbuchsee – Langenthal – Rothrist – Aarburg-Oftringen – Olten
-Löchligut (Abzw) – Grauholz-Tunnel – Äspli (Abzw)-NBS – Wanzwil
-(Abzw) – Rothrist – Born-Tunnel – Olten & Äspli (Abzw) – Mattstetten
-(Abzw)
-
+150
 151
 152
-153
-160
+154
 160
 161
-202
+162
+164
+166
+169
+170
+200
+206
 210
-
-1
-1-2
-
-1-2
-1-8
-
 260
 265
 266
 290
+291
 299
 300
-300.1
-
-1-3
-1-2
-
-300.2
-301
-410
-
-1-7
-
-450
-
-2-7
-
-450.1
-
-1-5
-
-66
+302
+310
+330
+71
+72
 
 18
 
-1-4
-1-2
-2-3
+LS
+BRTU
+PDS
+LS
+SJ
+SJ
+FUBI
+RENO
+LTF
+LTP
+LECR
+RENO
+LTSE
+LTE
+RENO
+RENO
+DAIB
+ZOLN
+BIMA
+MAD
+WKD
+LGUS
+THAB
+SPNI
+MGTN
+THEG
+WENE
 
-Introdotto dal n. II cpv. 1 dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1337).
+Nome usuale della linea di chilometraggio compresa tra i due punti
+d’esercizio
 
-Protezione dell’equilibrio ecologico
+STDG
+Lausanne – Simplon Tunnel I – Iselle
+STDG(109) Simplon Tunnel II
+MTH
+Les Paluds – St-Gingolph (Frontière)
+SJ
+Lausanne – Genève-Aéroport
+LPFR
+Genève St-Jean – La Plaine-Frontière
+GEPB
+St-Jean – Genève-Eaux-Vives – Annemasse
+JON
+Furet – Jonction
+LTSE
+Renens VD Ouest – Lausanne-Triage sect.
+LONA
+Lausanne-Triage F – Lonay A (bif)
+LONB
+Lausanne-Triage P1 – Lonay B
+DENA
+Lécheires – Denges A
+LT
+Renens VD Ouest – Lausanne Triage Est
+BY
+Lausanne-Triage sect. – Bussigny
+LTS
+Lausanne-Triage (Est – Sud)
+DAIB
+Renens VD Ouest – Vallorbe
+Renens VD Ouest – Bussigny Est
+BYE(206)
+BI
+Daillens – Biel/Bienne
+BIAE
+Zollikofen Nord – Biel/Bienne Aebistr.
+BIO
+Biel Mett Abzweigung – Biel/Bienne Ost
+BIRW
+Madretsch – Biel/Bienne RB West
+THEG
+Bern Wylerfeld – Thun
+WKD
+Löchligut – Wankdorf
+THSC
+Thun Abzweigung – Thun GB – Thun Schadau
+BRLO
+Spiez – Kandersteg – Brig
+MGTN(302) Zweiter Mittalgrabentunnel
+SPNI
+Thun – Spiez – Interlaken Ost
+STGE
+Wengi-Ey – Lötschberg – St.German (Ost)
+
+Introdotto dal n. II cpv. 1 dell’O del 29 apr. 2015 (RU 2015 1337). Nuovo testo giusta il n.
+II cpv. 2 giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3505).
+RS 510.620
+
+Protezione contro gli incidenti rilevanti. O
 
 814.012
 
-Linea
+Linea di
+dal punto al punto
+chilod’esercizio d’esercizio
+metraggio
 
-Tratta
+Nome usuale della linea di chilometraggio compresa tra i due punti
+d’esercizio
 
-Località/Stazioni/Punti d’esercizio
-
+331
+332
+400
+410
+450
+451
+453
+455
+456
+457
+459
 500
-
-3-6
-
-507
-508
-
-1-4
-
-508.1
-509
-509.1
 510
-
-1-2
-1-3
-
-512
-513
+511
+514
+518
+520
 521
-550
+522
+523
+525
+531
+540
+594
+595
 600
-
-1e3
-1-2
-1-4
-2-9
-
-Basel SBB – Muttenz – Pratteln – Liestal – Sissach – HauensteinBasistunnel – Olten Nord (Abzw) – Olten
-Basel SBB RB – Birsfelden Hafen
-Basel SBB RB-Gellert (Abzw) – Basel Bad Bf – Basel Bad Bf RB W
-568 & Basel Bad Bf RB W 568 – Infrastrukturgrenze HBS – Basel
-Kleinhüningen Hafen & Basel Bad Bf RB W 568 – Basel Bad Rbf
-Staatsgrenze
-Muttenz – Gellert (Abzw)
-Pratteln – Basel SBB RB
-Basel SBB RB – Basel SBB GB – Basel SBB
-Olten – Aarburg-Oftringen – Zofingen – Sursee – Hübeli (Abzw) –
-Emmenbrücke
-Olten Nord (Abzw) – VL – Olten Ost (Abzw) – Dulliken
-Basel SBB – Basel St. Johann – Grenze (-St-Louis)
-Weil am Rhein Staatsgrenze – Basel Bad Bf – Grenzach Staatsgrenze
-Olten – Olten Ost (Abzw) – Dulliken – Aarau – Rupperswil – Brugg AG
-Immensee – Arth-Goldau – Erstfeld – Gotthard-Tunnel – Bellinzona –
-Giubiasco – Galleria Mte Ceneri – Taverne-Torricella – Lugano –
-Mendrisio – Balerna – Chiasso
-Giubiasco – Cadenazzo
-Cadenazzo -Ranzo-S. A. – Confine (-Pino-T.-Luino)
-Balerna – Chiasso Sm
-Entrata/Uscita Chiasso Sm
-Gruemet – Wettingen
-Rupperswil – Lenzburg – Gexi (Abzw) – Othmarsingen – Gruemet
-(Abzw) – Heitersberg-Tunnel – Killwangen-Spreitenbach
-Gexi (Abzw) – Hendschiken – Wohlen – Rotkreuz – Immensee
-Hendschiken – Othmarsingen – Lupfig – Brugg Süd (Abzw) – Brugg
-AG
-Brugg Nord (Abzw) – Brugg Süd (Abzw)
-Pratteln – Stein-Säckingen – Bözberg-Tunnel – Brugg Nord (Abzw) –
-Brugg AG
-Würenlos – Killwangen-Spreitenbach – Rangierbahnhof Limmattal –
-Dietikon – Zürich Mülligen – Zürich Altstetten-Hard (Abzw) – HardOerlikon inkl. Ein/Ausfahrt RBL Feld A
-Eglisau -Rekingen – Koblenz – Laufenburg – Stein-Säckingen
-Brugg AG – Turgi – Wettingen – Killwangen-Spreitenbach – Zürich
-Altstetten
-Zürich Altstetten – Zürich GB – Zürich Aussersihl (Abzw)
-Winterthur – Effretikon – Hürlistein (Abzw) – Bassersdorf & Opfikon
-(Abzw) – Zürich Oerlikon
-Wettingen – Würenlos – Zürich Seebach – Opfikon (Abzw) – Kloten –
-Bassersdorf
-Schaffhausen – Neuhausen – Eglisau – Bülach – Oberglatt – Glattbrugg
-– Zürich Oerlikon
-Glattbrugg – Opfikon Süd (Abzw) – Zürich Seebach
-
+601
+604
+605
+606
+607
+608
 630
 631
-637
+638
+639
+640
+641
+647
+648
+649
 
-1
+Wengi-Ey – Lötschberg – St.German (West)
+Frutigen – Frutigen Nordportal (Ost)
+Löchligut – Wanzwil – Rothrist West
+Olten – Solothurn – Biel/Bienne
+Olten Süd – Bern
+Aarburg-Oftringen – Rothrist Gleis 1
+Rothrist Ost – Rothrist Gleis 4
+Unterhalden BE – Aespli
+Oberhard BE – Aespli
+Hardfeld (Spw) – Mattstetten
+Rütti – Löchligut
+Basel SBB – Olten – Luzern
+Mulhouse-Ville – Basel SBB
+Basel SBB – Basel GB – Basel RB
+SNCF Verbindungslinie
+Müllheim (Baden) – Basel Bad Bhf
+Gellert – Basel Bad DB
+Umfahrung Süd: Basel SBB RB I – Muttenz
+Umfahrung Nord: Gellert – Pratteln
+Basel Bad RB – Kleinhünigen Hafen
+Basel SBB RB – Basel Auhafen
+Olten Verbindungslinie
+Olten – Wöschnau
+GBT West
+GBT Ost
+Immensee – Bellinzona – Chiasso
+Rynächt – Erstfeld Nord Gleis links
+Brunnen – Sisikon (Gleis links)
+Sisikon – Gruonbach (Gleis links)
+Al Sasso – Al Motto (binario sinistro)
+Mt. Ceneri – Rivera (binario destro)
+Massagno – Lugano (binario destro)
+Giubiasco – Locarno
+Cadenazzo – Pino confine
+Balerna SM – Chiasso Smistamento
+Monte Olimpino II – Chiasso Smistamento
+Brugg – Rupperswil
+Rupperswil Ost – Rupperswil Gleis rechts
+Brugg – Hendschiken Nord
+Brugg Süd – Brugg Nord (VL)
+Aarau – Wöschnau Tunnel alt
 
-645
-650
-
-Teils.
-1-5
-
-653
-657
-
-1-4
-1-4
-
-658
-700
-
-1-3
-
-704
-
-1-5
-
-705
-710
-
-1-2
-1-4
-
-715
-750
-
-1-2
-1-2 e 4
-
-755
-
-1-4
-
-760
-
-1-6
-
-761
+FERD STGE(331)
+FRS
+FRNP
+LGUT RTRW
+OL
+BI
+OLS
+LGUS
+ABO
+RTR(451)
+BFG
+RTR(453)
+UHDB AESP
+OHBD AESP
+OHBD MAT
+RUTT LGUT(459)
+MU
+RBG
+BSFR
+BSW
+BSO
+BSNK
+BSW
+BSO
+8519315 BAD
+GELN BAD
+BSNK MU
+GELN BSNK
+BAD
+BSKE
+BSNK BSAU
+OLN
+OLO
+OL
+WOES
+RYSP
+POZZ
+RYSP
+GIDI
+IMW
+CHIE
+RYAB ERNA(601)
+BRUA SKN(604)
+SK
+GRUO(605)
+ALSA ALME(606)
+MCEN RIBN(607)
+MASN LGN(608)
+GIUS
+CDO
+CDO
+PINC
+BASM CHSM
+CHIE
+CHSM
+BG
+RU
+RUO
+RU(641)
+BG
+HDKN
+BGS
+BGN
+AA
+WOET(649)
 
 19
 
 814.012
 
-Protezione dell’equilibrio ecologico. O
+Protezione dell’equilibrio ecologico
 
-Linea
+Linea di
+dal punto al punto
+chilod’esercizio d’esercizio
+metraggio
 
-Tratta
+Nome usuale della linea di chilometraggio compresa tra i due punti
+d’esercizio
 
-Località/Stazioni/Punti d’esercizio
-
+650
+653
+691
+692
+693
+698
+699
+700
+701
+703
+704
+706
+710
+711
+715
+718
+720
+721
+722
+723
+725
+751
+752
+757
+760
+762
 763
-
-2
-
-820
-822
+764
+770
+824
 830
 840
 850
 880
 881
+890
 900
 
-4
+Killwangen West – Lenzburg – Däniken Ost
+Gexi Ost – Rotkreuz – Immensee West
+RBL Kopf Zürich – Killwangen West
+RBL Nord
+RBL Mitte
+Killwangen West -411- Heitersbergl. Ost
+Neuer Bözbergtunnel
+Brugg – Pratteln Ost
+Eglisau – Koblenz – Stein Säckingen Ost
+ZH Oerlikon Nord – Wettingen – Gruemet
+Würenlos – Killwangen West (RBL)
+Zürich Seebach – Glattbrugg Süd
+Zürich HB – Brugg AG
+ZH Hardbrücke – Kollermühle
+Zürich Altstetten Ost – Zürich Hard
+ZH Aussersihl – ZH Altstetten Süd
+ZH Langstrasse – Thalwil – Ziegelbrücke
+Thalwil – Thalwil Süd
+ZH Langstrasse – Nidelbad – Litti
+Nidelbad Süd – Thalwil Nord
+Nidelbad – Nidelbad Ost
+ZH Langstr. – Wallisellen – Winterthur
+Zürich Oerlikon Nord – Hürlistein (Abzw)
+Kloten – Dorfnest (Überwerfung)
+Zürich Hardbrücke – Bülach
+Winterthur Nord – Schaffhausen RB Ost
+Basel Bad Bhf – Waldshut – Schaffhausen
+Schaffhausen – Singen – Konstanz
+Bülach – Eglisau – Neuhausen
+Romanshorn – Konstanz
+Wil – Weinfelden
+Winterthur Nord – Romanshorn
+St.Gallen – Winterthur Nord
+Sargans Ost – St.Gallen
+Sargans Schl. West – Schleife – Trübbach
+Sargans Ost – Ziegelbrücke
+Sargans Ost – Chur West (Gleisende)
 
-Schaffhausen (Infrastrukturgrenze Gemeinschaftsbahnhof) – Thayngen
-(Staatsgrenze)
-Kreuzlingen Hafen – Romanshorn
-Konstanz (Staatsgrenze Infrastrukturgrenze SBB) – Kreuzlingen Hafen
-Weinfelden – Wil
-Weinfelden – Sulgen – Romanshorn West (biforcazione) – Romanshorn
-Winterthur – Winterthur Grüze – Wil – Gossau SG
-Buchs SG – Trübbach
-Sargans-Schleife – Trübbach
-Zürich Aussersihl (Abzw) – Zürich Wiedikon – Thalwil – Wädenswil –
-Pfäffikon SZ – Ziegelbrücke – Kerenzerberg-Tunnel – Sargans – Chur
-Zürich Aussersihl (Abzw) – Zimmerberg-Basistunnel – Thalwil
+20
 
-901
+KLWW
+GEXO
+RBL
+RBLZ
+RBLD
+KLWW
+SDO
+BG
+EGL
+ZSEO
+WUER
+ZSEO
+ZASO
+ZASN
+ZASO
+ZAU
+ZAU
+TW
+ZAU
+NIDS
+NIDB
+HUER
+ZOEN
+KL
+ZHDB
+NH
+BAD
+SH
+BUE
+RH
+WIL
+WF
+GSS
+TRUE
+SASL
+SASO
+SASO
+
+WOES
+IMW
+KLWW
+RBLD
+RBLE
+HBLO(698)
+EFG(699)
+PRO
+STSO
+GMT
+KLWW
+OPS
+BG
+ZASS
+HRD
+ZASS
+ZB
+TWS(721)
+NIDS
+TWNO
+NIDO
+WNO
+HUER
+DORF
+BUE
+SH
+8519316
+EULG
+NH
+KGHR
+WF
+RH
+WNO
+HAG
+TRUE
+ZB
+CHW
+
+Protezione contro gli incidenti rilevanti. O
 
 2
 
-3
-3-5
-1-2
-3
-2-7
+814.012
 
 Impianti del traffico merci
 
 Sono sottoposti all’ordinanza sulla protezione contro gli incidenti rilevanti i seguenti
 impianti del traffico merci:
-
-20
-
 –
 
 Basel SBB RB (BSRB)
@@ -1541,10 +1730,13 @@ Chiasso Smistamento (CHSM)
 
 Genève-La-Praille
 
-Protezione dell’equilibrio ecologico
+21
 
 814.012
-Allegato 1.367
+
+Protezione dell’equilibrio ecologico
+
+Allegato 1.373
 (art. 1)
 
 Criteri per gli impianti di trasporto in condotta
@@ -1573,17 +1765,17 @@ autorizzata superiore a 5 bar, il prodotto della pressione di servizio autorizza
 espressa in Pascal (Pa) moltiplicato per il diametro esterno espresso in metri è superiore a 200 000 Pa m (200 bar cm) (i valori di pressione indicati vanno intesi quali
 sovrappressione).
 
-67
+73
+
+22
 
 Introdotto dal n. II dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
 
-21
-
 814.012
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
-Allegato 1.468
+Allegato 1.474
 (art. 1 cpv. 2bis)
 
 Elenco degli organismi che in virtù delle loro proprietà non possono propagarsi in modo incontrollabile
@@ -1592,13 +1784,19 @@ Deutscher Name
 
 Nom français
 
+Nome italiano
+
+English name
+
+Osservazioni
+
 Östliche Pferdeenzephalomyelitis
 Hepatitis B Virus
 Hepatitis C Virus
 Hepatitis D Virus
 Hepatitis E Virus
 Hepatitis G Virus
-Humane ImmundefizienzVirus
+Humane Immundefizienz-Virus
 Gelbfieber-Virus
 Trypanosomen
 Plasmodien
@@ -1606,74 +1804,80 @@ Humanes T-lymphotropes
 Virus 1 und 2
 FrühsommerMeningoenzephalitis
 (FSME)
-Bovine spongiforme Enzephalopathie (BSE)
+Bovine spongiforme
+Enzephalopathie (BSE)
 
-Virus de l’encéphalite équine Virus dell’encefalite equina Eastern equine encephalitis
-de l’Est
-dell’Est
-virus
+Virus de l’encéphalite équine de l’Est
 Virus de l’hépatite B
-Virus dell’epatite B
-Hepatitis B virus
 Virus de l’hépatite C
-Virus dell’epatite C
-Hepatitis C virus
 Virus de l’hépatite D
-Virus dell’epatite D
-Hepatitis D virus
 Virus de l’hépatite E
-Virus dell’epatite E
-Hepatitis E virus
 Virus de l’hépatite G
-Virus dell’epatite G
-Hepatitis G virus
-Virus de l’immunodéficience Virus dell’immunodeficienza Human immunodeficiency
-humaine
-umana
-virus
+Virus de l’immunodéficience humaine
 Virus de la fièvre jaune
-Virus della febbre gialla
-Yellow fever virus
-Se non si lavora con insetti vettori
 Trypanosoma
-Trypanosoma
-Trypanosoma
-Se si lavora con insetti vettori
 Plasmodium
-Plasmodium
-Plasmodium
-Se si lavora con insetti vettori
 Virus T-lymphotropique
-Virus T-linfotropico
-Human T-lymphotropic virus
 humain 1 et 2
+Virus de la méningoencéphalite à tiques,
+(VMET)
+Encéphalopathie spongiforme bovine (ESB)
+
+Virus dell’encefalite equina
+dell’Est
+Virus dell’epatite B
+Virus dell’epatite C
+Virus dell’epatite D
+Virus dell’epatite E
+Virus dell’epatite G
+Virus dell’immunodeficienza umana
+Virus della febbre gialla
+Trypanosoma
+Plasmodium
+Virus T-linfotropico
 dell’uomo 1 e 2
-1 and 2
-Virus de la méningoVirus della meningoencefali- Tick-borne encephalitis virus Se non si lavora con insetti vettori
-encéphalite à tiques, (VMET) te da zecche (FSME)
-(TBE)
+Virus meningoencefalite
+da zecche (FSME)
 
-68
+Eastern equine encephalitis virus
+Hepatitis B virus
+Hepatitis C virus
+Hepatitis D virus
+Hepatitis E virus
+Hepatitis G virus
+Human immunodeficiency virus
+Yellow fever virus
+Trypanosoma
+Plasmodium
+Human T-lymphotropic
+virus 1 and 2
+Tick-borne encephalitis
+virus (TBE)
 
-22
+Solo se non si lavora con insetti vettori
 
-Nome italiano
-
-Encéphalopathie spongiforme Encefalopatia spongiforme
-bovine (ESB)
+Encefalopatia spongiforme
 bovina (BSE)
 
-English name
+Bovine spongiform
+encephalopathy (BSE)
 
-Bovine spongiform encephalopathy (BSE)
+74
 
-Introdotto dal n. II cpv. 1 dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
+23
 
-Osservazioni
+Solo se non si lavora con insetti vettori
+Se si lavora con insetti vettori
+Se si lavora con insetti vettori
+
+Solo se non si lavora con insetti vettori
+
+Introdotto dal n. II cpv. 1 dell’O del 29 apr. 2015 (RU 2015 1337). Nuovo testo giusta il n. II cpv. 2 giusta il n. I dell’O del 21 set. 2018, in vigore dal
+1° nov. 2018 (RU 2018 3505).
 
 814.012
 
-Incidenti rilevanti
+Protezione dell’equilibrio ecologico
 
 Deutscher Name
 
@@ -1681,15 +1885,14 @@ Nom français
 
 Nome italiano
 
-Transmissible Spongiforme Encéphalopathies spongifor- Encefalopatie spongiformi
-mes transmissibles (EST)
-trasmissibili (TSE)
+Transmissible Spongiforme Encéphalopathies spongiEncefalopatie spongiformi
 Enzephalopathie (TSE)
+formes transmissibles (EST) trasmissibili (TSE)
 Louping ill Virus
 Louping ill Virus
 Louping ill Virus
 
-23
+24
 
 English name
 
@@ -1699,26 +1902,24 @@ Transmissible spongiform
 encephalopathies (TSEs)
 Louping ill Virus
 
-Se non si lavora con insetti vettori
+Solo se non si lavora con insetti vettori
 
 814.012
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
-Allegato 269
+Allegato 275
 
 Principi per prendere le misure generali di sicurezza
 Allegato 2.1
 (art. 3)
 
-Procedura per le aziende, le vie di comunicazione e gli impianti di
-trasporto in condotta
+Procedura per le aziende, le vie di comunicazione e gli impianti
+di trasporto in condotta
 Nell’adottare le misure di sicurezza, i detentori di aziende, vie di comunicazione o
 impianti di trasporto in condotta devono:
 
-69
-
-24
+75
 
 a.
 
@@ -1760,15 +1961,21 @@ documentare i principali risultati di cui alle lettere b–h.
 Nuovo testo giusta il n. II cpv. 2 dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1337).
 
-Protezione dell’equilibrio ecologico. O
+25
 
 814.012
+
+Protezione dell’equilibrio ecologico
+
 Allegato 2.2
 (art. 3)
 
 Misure per le aziende con sostanze, preparati o rifiuti speciali
 Nell’adottare le misure di sicurezza, i detentori di aziende con sostanze, prodotti o
 rifiuti speciali devono:
+
+26
+
 a.
 
 nella misura del possibile sostituire le sostanze o i preparati pericolosi con
@@ -1786,7 +1993,9 @@ munire gli impianti di sufficienti dispositivi di segnalazione e di allarme;
 
 d.
 
-munire gli impianti, nella misura in cui lo esige la tecnica di sicurezza, di dispositivi idonei ed efficaci di misurazione, di comando e di regolazione multipli, differenziati e indipendenti fra loro;
+munire gli impianti, nella misura in cui lo esige la tecnica di sicurezza, di
+dispositivi idonei ed efficaci di misurazione, di comando e di regolazione
+multipli, differenziati e indipendenti fra loro;
 
 e.
 
@@ -1825,12 +2034,9 @@ tenere pronti adeguati mezzi d’intervento propri per far fronte a incidenti
 rilevanti, elaborare e concordare con l’organizzazione pubblica di catastrofe
 un piano d’intervento in caso di incidente rilevante nonché eseguire esercitazioni periodiche sulla base di tale piano d’intervento.
 
-25
+Protezione contro gli incidenti rilevanti. O
 
 814.012
-
-Protezione dell’equilibrio ecologico
-
 Allegato 2.3
 (art. 3)
 
@@ -1838,9 +2044,6 @@ Misure per le aziende con organismi
 Nell’adottare le misure di sicurezza, i detentori di aziende in cui vengono eseguite
 attività con organismi geneticamente modificati, patogeni o alloctoni soggetti a
 impiego confinato devono:
-
-26
-
 a.
 
 nella misura del possibile sostituire gli organismi pericolosi con altri meno
@@ -1848,7 +2051,9 @@ pericolosi;
 
 b.
 
-munire gli impianti, nella misura in cui lo esige la tecnica di sicurezza, di dispositivi idonei ed efficaci di misurazione, di comando e di regolazione multipli, differenziati e indipendenti fra loro;
+munire gli impianti, nella misura in cui lo esige la tecnica di sicurezza, di
+dispositivi idonei ed efficaci di misurazione, di comando e di regolazione
+multipli, differenziati e indipendenti fra loro;
 
 c.
 
@@ -1857,7 +2062,8 @@ di protezione edili, tecniche e organizzative necessarie;
 
 d.
 
-sorvegliare le installazioni e il funzionamento dei principali dispositivi di sicurezza dell’impianto, effettuare manutenzioni periodiche e documentare i
+sorvegliare le installazioni e il funzionamento dei principali dispositivi di
+sicurezza dell’impianto, effettuare manutenzioni periodiche e documentare i
 controlli;
 
 e.
@@ -1885,14 +2091,20 @@ tenere pronti adeguati mezzi d’intervento propri per far fronte a incidenti
 rilevanti, elaborare e concordare con l’organizzazione pubblica di catastrofe
 un piano d’intervento in caso di incidente rilevante nonché eseguire esercitazioni periodiche sulla base di tale piano d’intervento.
 
-Protezione dell’equilibrio ecologico. O
+27
 
 814.012
+
+Protezione dell’equilibrio ecologico
+
 Allegato 2.4
 (art. 3)
 
 Misure per le vie di comunicazione
 Nell’adottare le misure di sicurezza, i detentori di vie di comunicazione devono:
+
+28
+
 a.
 
 concepire la costruzione della via di comunicazione in modo tale che le sollecitazioni prevedibili in caso di incidente rilevante non abbiano ulteriori
@@ -1900,8 +2112,8 @@ gravi conseguenze;
 
 b.
 
-munire la via di comunicazione dei necessari dispositivi tecnici di sicurezza e
-prendere i necessari provvedimenti edilizi, tecnici e organizzativi di protezione;
+munire la via di comunicazione dei necessari dispositivi tecnici di sicurezza
+e prendere i necessari provvedimenti edilizi, tecnici e organizzativi di protezione;
 
 c.
 
@@ -1929,21 +2141,15 @@ elaborare insieme all’organizzazione di catastrofe un piano d’intervento in
 caso di incidente rilevante ed eseguire esercitazioni periodiche sulla base di
 tale piano d’intervento.
 
-27
+Protezione contro gli incidenti rilevanti. O
 
 814.012
-
-Protezione dell’equilibrio ecologico
-
 Allegato 2.5
 (art. 3)
 
 Misure per gli impianti di trasporto in condotta
 Nell’adottare le misure di sicurezza, i detentori di impianti di trasporto in condotta
 devono:
-
-28
-
 a.
 
 munire l’impianto di trasporto in condotta dei necessari dispositivi tecnici di
@@ -1955,29 +2161,30 @@ b.
 raccogliere, valutare e trasmettere a terzi interessati (p. es. personale, organizzazione di catastrofe e proprietari fondiari) le informazioni disponibili sui
 pericoli dei combustibili e carburanti trasportati.
 
-814.012
-
-Protezione dell’equilibrio ecologico. O
-
-Allegato 370
-
-...
-
-70
-
-Abrogato dal n. II cpv. 3 dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015
-(RU 2015 1337).
-
 29
 
 814.012
 
 Protezione dell’equilibrio ecologico
 
+Allegato 376
+
+...
+
+76
+
+30
+
+Abrogato dal n. II cpv. 3 dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015
+(RU 2015 1337).
+
+Protezione contro gli incidenti rilevanti. O
+
+814.012
 Allegato 4
 
 Analisi dei rischi
-Allegato 4.171
+Allegato 4.177
 (art. 6)
 
 Aziende con sostanze, preparati o rifiuti speciali
@@ -1999,15 +2206,12 @@ stanze; in particolare occorre tener conto del tipo di azienda, del suo potenzia
 pericoli, delle sue adiacenze nonché delle misure di sicurezza.
 4 I documenti di base per l’analisi dei rischi, in particolare i risultati delle prove, i
 
-dati empirici, le fonti bibliografiche, i risultati di calcoli e le analisi particolareggiate,
-devono essere tenuti a disposizione dell’autorità esecutiva.
+dati empirici, le fonti bibliografiche, i risultati di calcoli e le analisi particolareggiate, devono essere tenuti a disposizione dell’autorità esecutiva.
 
 2
 21
 
-71
-
-30
+77
 
 Dati di base
 Azienda e adiacenze
@@ -2028,20 +2232,16 @@ Informazioni su adiacenze con piano della situazione
 
 Suddivisione dell’azienda in unità d’indagine e motivazione
 
-Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
-in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2005 2695).
 
-Protezione dell’equilibrio ecologico. O
+31
 
 814.012
 
 22
-Elenco dei preparati, sostanze o rifiuti speciali presenti
-unità d’indagine
 
-per
-
+Elenco dei preparati, sostanze o rifiuti speciali presenti per unità
+d’indagine
 –
 
 Designazione (nome chimico, numero CAS, nome commerciale, ecc.)
@@ -2121,6 +2321,10 @@ Potenziale di pericolo
 33
 331
 
+32
+
+Protezione dell’equilibrio ecologico
+
 Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
 
 Principali scenari di incidente rilevante
@@ -2134,12 +2338,13 @@ Cause possibili
 
 Illustrazione dei più importanti casi di emanazione
 
-31
+Protezione contro gli incidenti rilevanti. O
 
-814.012
 –
 
 332
+
+814.012
 
 Valutazione delle probabilità di emanazione, tenendo conto delle misure di
 sicurezza
@@ -2185,10 +2390,6 @@ Valutazione dei rischi esistenti nell’intera azienda
 Riassunto dell’analisi del rischi
 –
 
-32
-
-Protezione dell’equilibrio ecologico
-
 Descrizione dell’azienda e dei potenziali di pericolo più importanti
 
 –
@@ -2203,10 +2404,13 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi esistenti nell’intera azienda
 
-Protezione dell’equilibrio ecologico. O
+33
 
 814.012
-Allegato 4.272
+
+Protezione dell’equilibrio ecologico
+
+Allegato 4.278
 (art. 6)
 
 Aziende con organismi
@@ -2235,16 +2439,18 @@ dati sperimentali, le fonti bibliografiche, i risultati di calcoli e le analisi 
 2
 21
 
-72
+78
 
-73
+79
+
+34
 
 Dati di base
 Azienda e adiacenze
 –
 
 Determinazione e valutazione del rischio secondo gli articoli 6 e 7
-dell’ordinanza del 9 maggio 201273 sull’impiego confinato, segnatamente
+dell’ordinanza del 9 maggio 201279 sull’impiego confinato, segnatamente
 identità e proprietà dei microrganismi, nonché tipo e portata dell’attività
 
 –
@@ -2265,13 +2471,17 @@ Aggiornato giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego
 (RU 2015 1337).
 RS 814.912
 
-33
-
-814.012
+Protezione contro gli incidenti rilevanti. O
 
 22
 
 Attività con organismi
+–
+
+Analisi e valutazione dei rischi secondo gli articoli 6 e 7 dell’ordinanza del 9
+maggio 201280 sull’impiego confinato, segnatamente identità e proprietà
+degli organismi, nonché tipo e portata dell’attività
+
 –
 
 Scopo dell’impiego in sistema chiuso
@@ -2285,6 +2495,8 @@ Volumi di coltura
 Natura del prodotto desiderato nonché dei sottoprodotti che si sviluppano o
 possono svilupparsi durante l’attività
 
+23
+
 Impianti
 –
 
@@ -2297,8 +2509,7 @@ che lavorano direttamente con gli organismi
 
 –
 
-Natura e quantità dei rifiuti e delle acque reflue che provengono dall’impiego
-degli organismi
+Natura e quantità dei rifiuti e delle acque reflue che provengono dall’impiego degli organismi
 
 –
 
@@ -2341,29 +2552,19 @@ Descrizione dei metodi impiegati
 Potenziale dei pericoli
 –
 
-34
+80
 
-Analisi e valutazione dei rischi secondo gli articoli 6 e 7 dell’ordinanza del 9
-maggio 201274 sull’impiego confinato, segnatamente identità e proprietà
-degli organismi, nonché tipo e portata dell’attività
-
-–
-
-23
-
-74
-
-Protezione dell’equilibrio ecologico
+814.012
 
 Ricapitolazione dei più importanti potenziali di pericolo e loro descrizione
 
 RS 814.912
 
-Protezione dell’equilibrio ecologico. O
-
-33
+35
 
 814.012
+
+33
 
 Principali scenari di incidente rilevante
 –
@@ -2400,6 +2601,10 @@ Valutazione dei rischi esistenti nell’azienda
 Riassunto dell’analisi dei rischi
 –
 
+36
+
+Protezione dell’equilibrio ecologico
+
 Descrizione dell’azienda e dei potenziali di pericolo più importanti
 
 –
@@ -2414,11 +2619,9 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi esistenti nell’azienda
 
-35
-
 814.012
 
-Protezione dell’equilibrio ecologico
+Protezione contro gli incidenti rilevanti. O
 
 Allegato 4.3
 (art. 6)
@@ -2470,10 +2673,8 @@ Informazioni sulle adiacenze con piano di situazione
 
 22
 
-36
-
-Volume e struttura del traffico e natura e frequenza
-degli incidenti
+Volume e struttura del traffico e natura e frequenza degli
+incidenti
 –
 
 Informazioni sul traffico come volume totale del traffico, percentuale del
@@ -2489,11 +2690,11 @@ traffico merci totale
 Informazioni sulla percentuale degli incidenti, sui tratti più pericolosi e sulla
 natura e frequenza degli incidenti
 
-Protezione dell’equilibrio ecologico. O
-
-23
+37
 
 814.012
+
+23
 
 Misure di sicurezza
 –
@@ -2557,6 +2758,10 @@ sicurezza
 
 4
 
+38
+
+Protezione dell’equilibrio ecologico
+
 Conclusioni
 –
 
@@ -2566,15 +2771,11 @@ Illustrazione dei rischi, tenendo conto delle misure di sicurezza
 
 Valutazione dei rischi della via di comunicazione
 
-37
-
-814.012
+Protezione contro gli incidenti rilevanti. O
 
 5
 
-38
-
-Protezione dell’equilibrio ecologico
+814.012
 
 Riassunto dell’analisi dei rischi
 –
@@ -2594,10 +2795,13 @@ Descrizione dei principali scenari di incidente rilevante
 
 Valutazione dei rischi derivanti dalla via di comunicazione
 
-Protezione dell’equilibrio ecologico. O
+39
 
 814.012
-Allegato 4.475
+
+Protezione dell’equilibrio ecologico
+
+Allegato 4.481
 (art. 6)
 
 Impianti di trasporto in condotta
@@ -2605,24 +2809,22 @@ Impianti di trasporto in condotta
 
 Principi
 
-1 L’analisi
+1 L’analisi dei rischi deve contenere tutte le informazioni necessarie all’autorità
 
-dei rischi deve contenere tutte le informazioni necessarie all’autorità
-esecutiva per poter esaminare e valutare secondo l’articolo 7 il rischio che l’impianto
-di trasporto in condotta rappresenta per la popolazione o per l’ambiente. Vi fanno
-parte segnatamente tutte le informazioni elencate ai numeri 2–5.
-
+esecutiva per poter esaminare e valutare secondo l’articolo 7 il rischio che
+l’impianto di trasporto in condotta rappresenta per la popolazione o per l’ambiente.
+Vi fanno parte segnatamente tutte le informazioni elencate ai numeri 2–5.
 2 In casi motivati le singole informazioni possono essere tralasciate o sostituite da
 
 altre, altrettanto buone o più adatte.
 3 Il volume e il dettaglio delle singole informazioni dipendono dalle pertinenti circo-
 
-stanze; in particolare occorre tener conto del genere di impianto di trasporto in condotta, del suo potenziale di pericoli, delle sue adiacenze nonché delle misure di
+stanze; in particolare occorre tener conto del genere di impianto di trasporto in
+condotta, del suo potenziale di pericoli, delle sue adiacenze nonché delle misure di
 sicurezza.
 4 I documenti di base per l’analisi dei rischi, in particolare i risultati delle prove, i
 
-dati empirici, le fonti bibliografiche, i risultati di calcoli e le analisi particolareggiate,
-devono essere tenuti a disposizione dell’autorità esecutiva.
+dati empirici, le fonti bibliografiche, i risultati di calcoli e le analisi particolareggiate, devono essere tenuti a disposizione dell’autorità esecutiva.
 
 2
 21
@@ -2649,7 +2851,9 @@ Informazioni sulle adiacenze con piano di situazione
 
 22
 
-75
+81
+
+40
 
 Misure di sicurezza
 –
@@ -2670,12 +2874,12 @@ Misure per limitare le conseguenze di incidenti rilevanti
 
 Introdotto dal n. II dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013 (RU 2013 749).
 
-39
-
-814.012
+Protezione contro gli incidenti rilevanti. O
 
 3
 31
+
+814.012
 
 Analisi
 Metodi
@@ -2728,10 +2932,6 @@ Valutazione dei rischi derivanti dall’impianto di trasporto in condotta
 Riassunto dell’analisi dei rischi
 –
 
-40
-
-Protezione dell’equilibrio ecologico
-
 Descrizione dell’impianto di trasporto in condotta e dei potenziali di pericoli
 più importanti
 
@@ -2746,3 +2946,11 @@ Descrizione dei principali scenari di incidente rilevante
 –
 
 Valutazione dei rischi derivanti dall’impianto di trasporto in condotta
+
+41
+
+814.012
+
+42
+
+Protezione dell’equilibrio ecologico
