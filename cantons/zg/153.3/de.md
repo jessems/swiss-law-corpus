@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/102317/de"
+version: "2018-11-03"
+source: "https://www.lexfind.ch/tolv/102319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 1. Januar 2018)
+Vom 28. November 2017 (Stand 3. November 2018)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwal­
@@ -60,25 +60,22 @@ GS 2017/075
 1
 
 153.3
-b)
-c)
-d)
-
-Mitglieder der Kindes­ und Erwachsenenschutzbehörde;
-Direktorin bzw. Direktor der Kantonsschule Zug;
-Rektorinnen und Rektoren der weiteren Schulen, die der Direkti­
-on für Bildung und Kultur unterstellt sind.
+b) Mitglieder der Kindes­ und Erwachsenenschutzbehörde;
+c) Direktorin bzw. Direktor der Kantonsschule Zug;
+d) * Rektorinnen und Rektoren der weiteren Schulen, die der Direkti­
+on für Bildung und Kultur unterstellt sind;
+e) * die oder der Kommunikationsbeauftragte des Regierungsrats.
 3
 Der Regierungsrat entscheidet über individuelle Personalgeschäfte der fol­
 genden Personenkategorien:
 1.
 der Landschreiberin oder des Landschreibers (ohne Wahl);
-2.
-der stellvertretenden Landschreiberin oder des stellvertretenden Land­
+2. * der stellvertretenden Landschreiberin oder des stellvertretenden Land­
 schreibers (vorbehältlich Mitwirkungsrecht des Büros des Kantonsrats
 bei der Anstellung gemäss § 4bis Abs. 1 des Gesetzes über die Organi­
 sation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Okto­
-ber 19981).
+ber 19981);
+3. * der oder des Kommunikationsbeauftragten.
 4
 Die Finanzdirektion ist für das verwaltungsinterne Weiterbildungspro­
 gramm zuständig.
@@ -979,13 +976,13 @@ Gesundheitsdirektion:
 a) Stiftungsrat Wohnheim Eichholz, Ernennung der kantonalen
 Vertretung im Stiftungsrat (§ 1 Abs. 2 des Kantonsratsbeschlus­
 ses betreffend Beteiligung des Kantons an der «Stiftung Männer­
-heim Zug» vom 29. August 19681));
+heim Zug» vom 29. August 19687));
 b) Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über
 den Entschädigungsfonds für Tierverluste vom 22. September
-19982));
+19988));
 c) Kommission für Suchtprobleme (§ 12 Abs. 1 des Einführungs­
 gesetzes zum Bundesgesetz über die Betäubungsmittel (EG
-BetmG) vom 6. September 19793)).
+BetmG) vom 6. September 19799)).
 
 § 13
 Organisationshandbuch
@@ -1000,9 +997,9 @@ Regierungsrat hängig sind, neu jedoch in die Zuständigkeit der Direktionen
 oder der Staatskanzlei fallen, werden vom Regierungsrat erstinstanzlich ent­
 schieden.
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 BGS 868.7
 BGS 925.161
@@ -1013,39 +1010,96 @@ BGS 823.5
 153.3
 
 Änderungstabelle ­ Nach Beschluss
-Beschluss
-28.11.2017
 
 18
 
+Beschluss
+28.11.2017
+10.07.2018
+
 Inkrafttreten
 01.01.2018
+03.11.2018
+
+10.07.2018
+
+03.11.2018
+
+10.07.2018
+
+03.11.2018
+
+10.07.2018
+
+03.11.2018
 
 Element
 Erlass
+§ 2 Abs. 2,
+2., d)
+§ 2 Abs. 2,
+2., e)
+§ 2 Abs. 3,
+2.
+§ 2 Abs. 3,
+3.
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2017/075
+GS 2018/033
+
+eingefügt
+
+GS 2018/033
+
+geändert
+
+GS 2018/033
+
+eingefügt
+
+GS 2018/033
 
 153.3
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 2 Abs. 2, 2., d)
+§ 2 Abs. 2, 2., e)
+§ 2 Abs. 3, 2.
+§ 2 Abs. 3, 3.
 
 Beschluss
 28.11.2017
+10.07.2018
+10.07.2018
+10.07.2018
+10.07.2018
 
 Inkrafttreten
 01.01.2018
+03.11.2018
+03.11.2018
+03.11.2018
+03.11.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2017/075
+GS 2018/033
+GS 2018/033
+GS 2018/033
+GS 2018/033
 
 19
