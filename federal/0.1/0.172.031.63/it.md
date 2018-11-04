@@ -4,8 +4,8 @@ sr: "0.172.031.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/33/368_376_374"
 title: "Trattato del 21 agosto 1916 fra la Svizzera e l'Austria Ungheria concernente la legalizzazione di atti pubblici (con Annesso)"
 lang: "it"
-version: "1957-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/368_376_374/19570202/it/pdf-a/fedlex-data-admin-ch-eli-cc-33-368_376_374-19570202-it-pdf-a.pdf"
+version: "2018-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/368_376_374/20181105/it/pdf-a/fedlex-data-admin-ch-eli-cc-33-368_376_374-20181105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 21 dicembre 19162
 Istrumenti di ratificazione scambiati il 30 maggio 1917
 Entrato in vigore il 30 luglio 1917
 
-(Stato 2 febbraio 1957)
+(Stato 5 novembre 2018)
 
 Il Consiglio federale della Confederazione Svizzera
 e
@@ -45,7 +45,7 @@ L’elenco può essere sempre modificato o completato di comune accordo, mediant
 una pubblicazione dell’autorità amministrativa.
 CS 12 379; FF 1916 III 511 ediz. ted. 611 ediz. franc
 1
-La validità del presente Trat. è stata confermata dall’art. 1 del Trat. del 25 mag. 1925
+La validità del presente Tratt. è stata confermata dall’art. 1 del Tratt. del 25 mag. 1925
 sull’applicazione dei Tratt. anteriori concernenti le relazioni giuridiche fra la Svizzera e
 l’Austria (RS 0.196.116.3) e dalla lett. B n. Il 3 dello scambio di note dei
 7 lug. 1948/11 ott. 1949 (RS 0.196.116.32).
@@ -72,16 +72,17 @@ in vigore altri tre mesi dopo la denunzia, la quale può esser fatta in qualunqu
 In fede di che, i plenipotenziari hanno firmato il presente trattato in due esemplari e
 l’hanno munito dei loro sigilli.
 Così fatto in Berna, il 21 agosto 1916.
+
 Hoffmann
 
 2
 
 M. Gagern Walker
 
-Legalizzazione di atti pubblici. Trat. con l’Austria
+Legalizzazione di atti pubblici. Tratt. con l’Austria
 
 0.172.031.63
-Annesso
+Annesso3
 
 Elenco
 delle Autorità amministrative della Svizzera e dell’Austria i cui
@@ -89,63 +90,79 @@ atti non hanno bisogno di legalizzazione in conformità
 dell’articolo 2 del trattato
 a. Per gli atti svizzeri:
 A. Autorità della Confederazione:
-La Cancelleria federale svizzera.
+Cancelleria federale
 
 B. Autorità cantonali:
-Cantone di Zurigo:
-Cantone di Berna:
-Cantone di Lucerna:
-Cantone d’Uri:
-Cantone di Svitto:
-Cantone d’Untervaldo Soprasselva:
-Cantone d’Untervaldo Sottoselva:
-Cantone di Glarona:
-Cantone di Zugo:
-Cantone di Friburgo:
-Cantone di Soletta:
-Cantone di Basilea Città:
-Cantone di Basilea Campagna:
-Cantone di Sciaffusa:
-Cantone d’Appenzello Esterno:
-Cantone d’Appenzello Interno:
-Cantone di San Gallo:
-Cantone dei Grigioni:
-Cantone di Argovia:
-Cantone di Turgovia:
-Cantone del Ticino:
-Cantone di Vaud:
-Cantone del Vallese:
-Cantone di Neuchâtel:
-Cantone di Ginevra:
-Cantone del Giura:
+Cantone
+
+Autorità
+
+Appenzello Esterno
+
+Die Kantonskanzlei
+
+Appenzello Interno
+
+Die Ratskanzlei
+
+Argovia
 
 Die Staatskanzlei
-Die Staatskanzlei (La Chancellerie d’Etat)
-Die Staatskanzlei
-Die Standeskanzlei
-Die Staatskanzlei
-Die Staatskanzlei
-Die Standeskanzlei
-Die Regierungskanzlei
-Die Staatskanzlei
-La Chancellerie d’Etat (Die Staatskanzlei)
-Die Staatskanzlei
-Die Staatskanzlei
+Das Pass- und Patentamt
+
+Basilea Campagna
+
 Die Landeskanzlei
+
+Basilea Città
+
 Die Staatskanzlei
-Die Kantonskanzlei
-Die Ratskanzlei
+Das Justiz- und Sicherheitsdepartement, Bevölkerungsdienste u. Migration
+
+Berna
+
+Die Staatskanzlei; La Chancellerie d’État
+
+Friburgo
+
+La Chancellerie d’État; Die Staatskanzlei
+
+Ginevra
+
+La Chancellerie d’État
+L’Office cantonal de la population et des migrations, Service état civil et légalisations
+
+Giura
+
+La Chancellerie d’État
+Le Bureau des passeports et des légalisations
+(au nom de la Chancellerie d’État)
+
+Glarona
+
 Die Staatskanzlei
-Die Standeskanzlei (La Cancelleria dello
-Stato)
+
+Grigioni
+
+Die Standeskanzlei; La Cancelleria dello Stato
+
+Lucerna
+
 Die Staatskanzlei
+
+Neuchâtel
+
+La Chancellerie d’État
+
+Nidvaldo
+
 Die Staatskanzlei
-La Cancelleria dello Stato
-La Chancellerie d’Etat
-La Chancellerie d’Etat (Die Staatskanzlei)
-La Chancellerie d’Etat
-La Chancellerie d’Etat
-La Chancellerie d’Etat
+
+3
+
+Aggiornato dalla nota della Legazione d’Austria del 2 feb. 1957 (RU 1957 221) e dalla
+nota verbale dell’Ambasciata svizzera del 5 nov. 2018, in vigore dal 5 nov. 2018 (RU
+2019 1031).
 
 3
 
@@ -153,7 +170,63 @@ La Chancellerie d’Etat
 
 Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
 
-b.3 Per gli atti austriaci:
+Cantone
+
+Autorità
+
+Obvaldo
+
+Die Staatskanzlei
+
+San Gallo
+
+Die Staatskanzlei
+
+Sciaffusa
+
+Die Staatskanzlei
+
+Soletta
+
+Die Staatskanzlei
+
+Svitto
+
+Die Staatskanzlei
+
+Ticino
+
+La Cancelleria dello Stato
+
+Turgovia
+
+Die Staatskanzlei
+Die kantonale Ausweisstelle, Beglaubigungen
+(im Auftrag und Namen der Staatskanzlei)
+
+Uri
+
+Die Standeskanzlei
+
+Vallese
+
+La Chancellerie d’État; Die Staatskanzlei
+
+Vaud
+
+La Chancellerie d’État
+La Préfecture, Bureau de légalisations
+(au nom de la Chancellerie d’État)
+
+Zugo
+
+Die Staatskanzlei
+
+Zurigo
+
+Die Staatskanzlei
+
+b. Per gli atti austriaci:
 1.
 
 Il Bundeskanzleramt.
@@ -190,6 +263,12 @@ le Finanzlandesdirektionen e la Finanzprokuratur a Vienna.
 
 Il Bundesministerium für Land- und Forstwirtschaft.
 
+4
+
+Legalizzazione di atti pubblici. Tratt. con l’Austria
+
+0.172.031.63
+
 8
 
 Il Bundesministerium für Handel und Wiederaufbau.
@@ -213,8 +292,10 @@ diversi Ministeri federali.
 
 Le Landesregierungen.
 
-3
+5
 
-4
+0.172.031.63
 
-Nuovo testo giusta la nota della Legazione d’Austria del 2 feb. 1957 (RU 1957 221).
+6
+
+Legalizzazioni. Responsabilità dello Stato. Appalti pubblici

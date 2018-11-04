@@ -4,24 +4,24 @@ sr: "0.172.031.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/33/368_376_374"
 title: "Traité du 21 août 1916 entre la Suisse et l'Autriche concernant la légalisation d'actes publics (avec liste)"
 lang: "fr"
-version: "1957-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/368_376_374/19570202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-368_376_374-19570202-fr-pdf-a.pdf"
+version: "2018-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/368_376_374/20181105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-368_376_374-20181105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
+Traduction
 
 0.172.031.63
 
 Traité
 entre la Suisse et l’Autriche concernant
-la légalisation d’actes publics2
+la légalisation d’actes publics1
 Conclu le 21 août 1916
-Approuvé par l’Assemblée fédérale le 21 décembre 19163
+Approuvé par l’Assemblée fédérale le 21 décembre 19162
 Instruments de ratification échangés le 30 mai 1917
 Entré en vigueur le 30 juillet 1917
 
-(Etat le 2 février 1957)
+(Etat le 5 novembre 2018)
 
 Le Conseil fédéral de la Confédération suisse
 et
@@ -43,14 +43,13 @@ Les actes dressés, délivrés ou légalisés par une des autorités administrat
 liste annexée au présent traité, n’ont besoin d’aucune légalisation pour être utilisés
 sur le territoire de l’autre partie, pourvu qu’ils soient munis du sceau ou du timbre de
 cette autorité.
+
 RS 12 370; FF 1916 III 611
 1
-Texte original allemand.
-2
 La validité du présent traité a été confirmée par l’art. 1 du Tr. du 25 mai 1925 sur l’application de traités antérieurs en matière de relations juridiques entre la Suisse et l’Autriche
 (RS 0.196.116.3), ainsi que par la let. B ch. Il 3 de l’échange de notes des
 7 juil. 1948/11 oct. 1949 (RS 0.196.116.32).
-3
+2
 RO 33 375
 
 1
@@ -85,73 +84,93 @@ Walker
 
 2
 
+Légalisation d’actes publics. Tr. avec l’Autriche
+
 0.172.031.63
-
-Autriche. Actes publics
-
-Annexe
+Annexe3
 
 Liste des autorités administratives suprêmes et supérieures
 dont les actes n’ont besoin d’aucune légalisation, en conformité
 de l’art. 2 du traité
 a. En ce qui concerne les actes suisses
 A. Autorité fédérale:
-La chancellerie fédérale.
+La Chancellerie fédérale
 
 B. Autorités cantonales:
-Canton de Zurich:
-Canton de Berne:
-Canton de Lucerne:
-Canton d’Uri:
-Canton de Schwyz:
-Canton d’Unterwald-le-Haut:
-Canton d’Unterwald-le-Bas:
-Canton de Glaris:
-Canton de Zoug:
-Canton de Fribourg:
-Canton de Soleure:
-Canton de Bâle-Ville:
-Canton de Bâle-Campagne:
-Canton de Schaffhouse:
-Canton d’Appenzell Rh.-Ext.:
-Canton d’Appenzell Rh.-Int.:
-Canton de Saint-Gall:
-Canton des Grisons:
-Canton d’Argovie:
-Canton de Thurgovie:
-Canton du Tessin:
-Canton de Vaud:
-Canton du Valais:
-Canton de Neuchâtel:
-Canton de Genève:
-Canton du Jura:
+Canton
 
-Die Staatskanzlei.
-Die Staatskanzlei (La Chancellerie d’Etat).
-Die Staatskanzlei.
-Die Standeskanzlei.
-Die Staatskanzlei.
-Die Staatskanzlei.
-Die Standeskanzlei.
-Die Regierungskanzlei.
-Die Staatskanzlei.
-La Chancellerie d’Etat (Die Staatskanzlei).
-Die Staatskanzlei.
-Die Staatskanzlei.
-Die Landeskanzlei.
-Die Staatskanzlei.
-Die Kantonskanzlei.
-Die Ratskanzlei.
-Die Staatskanzlei.
-Die Standeskanzlei (La Cancelleria dello Stato).
-Die Staatskanzlei.
-Die Staatskanzlei.
-La cancelleria dello Stato.
-La chancellerie d’Etat.
-La Chancellerie d’Etat (Die Staatskanzlei).
-La chancellerie d’Etat.
-La chancellerie d’Etat.
-La Chancellerie d’Etat.
+Autorité(s)
+
+Argovie
+
+Die Staatskanzlei
+Das Pass- und Patentamt
+
+Appenzell-Rhodes extérieures
+
+Die Kantonskanzlei
+
+Appenzell-Rhodes intérieures
+
+Die Ratskanzlei
+
+Bâle-Campagne
+
+Die Landeskanzlei
+
+Bâle-Ville
+
+Die Staatskanzlei
+Das Justiz- und Sicherheitsdepartement, Bevölkerungsdienste u. Migration
+
+Berne
+
+Die Staatskanzlei; La Chancellerie d’État
+
+Fribourg
+
+La Chancellerie d’État; Die Staatskanzlei
+
+Genève
+
+La Chancellerie d’État
+L’Office cantonal de la population et des migrations, Service état civil et légalisations
+
+Glaris
+
+Die Staatskanzlei
+
+Grisons
+
+Die Standeskanzlei; La Cancelleria dello Stato
+
+Jura
+
+La Chancellerie d’État
+Le Bureau des passeports et des légalisations
+(au nom de la Chancellerie d’État)
+
+Lucerne
+
+Die Staatskanzlei
+
+Neuchâtel
+
+La Chancellerie d’État
+
+Nidwald
+
+Die Staatskanzlei
+
+Obwald
+
+Die Staatskanzlei
+
+3
+
+Mise à jour selon selon la note de la légation d’Autriche du 2 fév. 1957 (RO 1957 211) et
+la note verbale de l’Ambassade suisse du 5 nov. 2018, en vigueur depuis le 5 nov. 2018
+(RO 2019 1031).
 
 3
 
@@ -159,7 +178,59 @@ La Chancellerie d’Etat.
 
 Légalisation. Responsabilité de l’Etat. Marchés publics
 
-b. En ce qui concerne les actes autrichiens4
+Canton
+
+Autorité(s)
+
+Schaffhouse
+
+Die Staatskanzlei
+
+Soleure
+
+Die Staatskanzlei
+
+St-Gall
+
+Die Staatskanzlei
+
+Schwyz
+
+Die Staatskanzlei
+
+Tessin
+
+La Cancelleria dello Stato
+
+Thurgovie
+
+Die Staatskanzlei
+Die kantonale Ausweisstelle, Beglaubigungen
+(im Auftrag und Namen der Staatskanzlei)
+
+Uri
+
+Die Standeskanzlei
+
+Vaud
+
+La Chancellerie d’État
+La Préfecture, Bureau de légalisations
+(au nom de la Chancellerie d’État)
+
+Valais
+
+La Chancellerie d’État; Die Staatskanzlei
+
+Zoug
+
+Die Staatskanzlei
+
+Zurich
+
+Die Staatskanzlei
+
+b. En ce qui concerne les actes autrichiens
 1.
 
 La chancellerie fédérale.
@@ -203,9 +274,15 @@ Le ministère fédéral de l’agriculture et des forêts.
 8
 
 Le ministère fédéral du commerce et de la reconstruction.
+
+4
+
+Légalisation d’actes publics. Tr. avec l’Autriche
+
+0.172.031.63
+
 Lui sont subordonnés:
 Das Patentamt
-
 9.
 
 Le ministère fédéral des communications et de l’économie électrique.
@@ -222,8 +299,10 @@ Les Landeshauptmänner, en leur qualité d’autorités subordonnées à la chan
 
 Les Landesregierungen.
 
-4
+5
 
-4
+0.172.031.63
 
-Nouvelle teneur selon la note de la légation d’Autriche du 2 fév. 1957 (RO 1957 211).
+6
+
+Légalisation. Responsabilité de l’Etat. Marchés publics
