@@ -4,8 +4,8 @@ sr: "0.172.031.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/33/368_376_374"
 title: "Beglaubigungsvertrag vom 21. August 1916 zwischen der Schweiz und Österreich (mit Beilage)"
 lang: "de"
-version: "1957-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/368_376_374/19570202/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-368_376_374-19570202-de-pdf-a.pdf"
+version: "2018-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/368_376_374/20181105/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-368_376_374-20181105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 19162
 Ratifikationsurkunde ausgetauscht am 30. Mai 1917
 In Kraft getreten am 30. Juli 1917
 
-(Stand am 2. Februar 1957)
+(Stand am 5. November 2018)
 
 Der Bundesrat der Schweizerischen Eidgenossenschaft
 und
@@ -60,8 +60,7 @@ Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
 
 Art. 3
 Für Urkunden, welche in den Grenzbezirken von den Finanzbehörden erster Instanz,
-den Gefällsämtern und den Forstämtern ausgestellt werden, ist keine weitere
-Beglaubigung erforderlich, wenn die Urkunden mit der Unterschrift des zuständigen
+den Gefällsämtern und den Forstämtern ausgestellt werden, ist keine weitere Beglaubigung erforderlich, wenn die Urkunden mit der Unterschrift des zuständigen
 Beamten und mit dem Siegel oder Stempel des Amtes versehen sind.
 Art. 4
 Durch den gegenwärtigen Vertrag werden die Erleichterungen nicht berührt, die auf
@@ -86,7 +85,7 @@ Walker
 
 Beglaubigungsvertrag mit Österreich
 
-Beilage
+Beilage3
 
 Verzeichnis der obersten und höheren Verwaltungsbehörden,
 deren Fertigung gemäss Artikel 2 des Beglaubigungsvertrages
@@ -96,76 +95,145 @@ A. Behörde der Eidgenossenschaft:
 Die Bundeskanzlei
 
 B. Kantonale Behörden:
-Kanton Zürich
-Kanton Bern
-Kanton Luzern
-Kanton Uri
-Kanton Schwyz
-Kanton Unterwalden ob dem Wald
-Kanton Unterwalden nid dem Wald
-Kanton Glarus
-Kanton Zug
-Kanton Freiburg
-Kanton Solothurn
-Kanton Basel-Stadt
-Kanton Basel-Landschaft
-Kanton Schaffhausen
-Kanton Appenzell A. Rh.
-Kanton Appenzell I. Rh.
-Kanton St. Gallen
-Kanton Graubünden
-Kanton Aargau
-Kanton Thurgau
-Kanton Tessin
-Kanton Waadt
-Kanton Wallis
-Kanton Neuenburg
-Kanton Genf
-Kanton Jura
+Kanton
+
+Behörde(n)
+
+Aargau
 
 Die Staatskanzlei
-Die Staatskanzlei (La Chancellerie d’Etat)
-Die Staatskanzlei
-Die Standeskanzlei
-Die Staatskanzlei
-Die Staatskanzlei
-Die Standeskanzlei
-Die Regierungskanzlei
-Die Staatskanzlei
-La Chancellerie d’Etat (Die Staatskanzlei)
-Die Staatskanzlei
-Die Staatskanzlei
-Die Landeskanzlei
-Die Staatskanzlei
+Das Pass- und Patentamt
+
+Appenzell Ausserrhoden
+
 Die Kantonskanzlei
-Die Ratskanzlei
-Die Staatskanzlei
-Die Standeskanzlei
-(La Cancelleria dello Stato)
-Die Staatskanzlei
-Die Staatskanzlei
-La Cancelleria dello Stato
-La Chancellerie d’Etat
-La Chancellerie d’Etat (Die Staatskanzlei)
-La Chancellerie d’Etat
-La Chancellerie d’Etat
-La Chancellerie d’Etat (Die Staatskanzlei)
 
-b. Für österreichische Urkunden:3
-1.
+Appenzell Innerrhoden
+
+Die Ratskanzlei
+
+Basel-Landschaft
+
+Die Landeskanzlei
+
+Basel-Stadt
+
+Die Staatskanzlei
+Das Justiz- und Sicherheitsdepartement,
+Bevölkerungsdienste u. Migration
+
+Bern
+
+Die Staatskanzlei; La Chancellerie d’État
+
+Freiburg
+
+La Chancellerie d’État; Die Staatskanzlei
+
+Genf
+
+La Chancellerie d’État
+L’Office cantonal de la population et des
+migrations, Service état civil et légalisations
+
+Glarus
+
+Die Staatskanzlei
+
+Graubünden
+
+Die Standeskanzlei; La Cancelleria dello Stato
+
+Jura
+
+La Chancellerie d’État
+Le Bureau des passeports et des légalisations
+(au nom de la Chancellerie d’État)
+
+Luzern
+
+Die Staatskanzlei
+
+Neuenburg
+
+La Chancellerie d’État
+
+Nidwalden
+
+Die Staatskanzlei
+
+Obwalden
+
+Die Staatskanzlei
 
 3
 
-Das Bundeskanzleramt
-
-Fassung gemäss Note vom 2. Febr. 1957 der Österreichischen Gesandtschaft
-(AS 1957 207).
+Bereinigt gemäss Note vom 2. Febr. 1957 der Österreichischen Gesandtschaft
+(AS 1957 207) und der Verbalnote der Schweizer Botschaft vom 5. Nov. 2018,
+in Kraft seit 5. Nov. 2018 (AS 2019 1031).
 
 3
 
 0.172.031.63
 
 Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
+
+Kanton
+
+Behörde(n)
+
+Schaffhausen
+
+Die Staatskanzlei
+
+Solothurn
+
+Die Staatskanzlei
+
+St. Gallen
+
+Die Staatskanzlei
+
+Schwyz
+
+Die Staatskanzlei
+
+Tessin
+
+La Cancelleria dello Stato
+
+Thurgau
+
+Die Staatskanzlei
+Die kantonale Ausweisstelle, Beglaubigungen
+(im Auftrag und Namen der Staatskanzlei)
+
+Uri
+
+Die Standeskanzlei
+
+Waadt
+
+La Chancellerie d’État
+La Préfecture, Bureau de légalisations
+(au nom de la Chancellerie d’État)
+
+Wallis
+
+La Chancellerie d’État; Die Staatskanzlei
+
+Zug
+
+Die Staatskanzlei
+
+Zürich
+
+Die Staatskanzlei
+
+b. Für österreichische Urkunden:
+1.
+
+Das Bundeskanzleramt
 
 2.
 
@@ -199,11 +267,17 @@ Die Finanzlandesdirektionen und die Finanzprokuratur in Wien.
 
 Das Bundesministerium für Land- und Forstwirtschaft
 
-8
+8.
 
 Das Bundesministerium für Handel und Wiederaufbau
 Ihm unterstehen:
 Das Patentamt
+
+4
+
+Beglaubigungsvertrag mit Österreich
+
+0.172.031.63
 
 9.
 
@@ -222,4 +296,10 @@ Bundesministerien
 
 Die Landesregierungen
 
-4
+5
+
+0.172.031.63
+
+6
+
+Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen
