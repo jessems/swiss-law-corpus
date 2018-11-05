@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2018-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20180724/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20180724-it-pdf-a.pdf"
+version: "2018-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20181106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20181106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20141
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 24 luglio 2018)
+(Stato 6 novembre 2018)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica2, qui di seguito denominata «la Convenzione»;
@@ -1268,7 +1268,7 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura, del paesaggio e degli animali
 
-Campo d’applicazione il 24 luglio 20185
+Campo d’applicazione il 6 novembre 20185
 Stati partecipanti
 
 Ratificazione
@@ -1292,6 +1292,7 @@ Burundi
 Cambogia
 Camerun
 Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Cina a
 Comore
@@ -1312,7 +1313,6 @@ Filippine
 Finlandia
 Francia*
 Gabon
-Gambia
 
 6 giugno
 29 gennaio
@@ -1332,6 +1332,7 @@ Gambia
 19 gennaio
 30 novembre
 6 maggio
+27 luglio
 11 ottobre
 8 giugno
 28 maggio
@@ -1352,7 +1353,6 @@ Gambia
 3 giugno
 31 agosto
 11 novembre
-3 luglio
 
 5
 
@@ -1378,6 +1378,7 @@ Entrata in vigore
 2015
 2016 A
 2016
+2018
 2017
 2016 A
 2013 A
@@ -1398,7 +1399,6 @@ Entrata in vigore
 2016
 2016
 2011
-2014 A
 
 4 settembre
 12 ottobre
@@ -1418,6 +1418,7 @@ Entrata in vigore
 19 aprile
 28 febbraio
 4 agosto
+25 ottobre
 9 gennaio
 6 settembre
 12 ottobre
@@ -1438,7 +1439,6 @@ Entrata in vigore
 1° settembre
 29 novembre
 12 ottobre
-12 ottobre
 
 2018
 2014
@@ -1459,6 +1459,7 @@ Entrata in vigore
 2017
 2016
 2018
+2018
 2016
 2014
 2015
@@ -1477,11 +1478,11 @@ Entrata in vigore
 2015
 2016
 2016
-2014
 2014
 
-RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073 e 2018 2919.
-Una aggiornata versione del campo d’applicazione è pubblicata sul sito Internet
+RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919 e
+4077.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
@@ -1496,6 +1497,7 @@ Adesione (A)
 
 Entrata in vigore
 
+Gambia
 Germania
 Giappone
 Gibuti
@@ -1518,6 +1520,7 @@ Liberia
 Lussemburgo
 Madagascar
 Malawi
+Malaysia
 Malta
 Marshall, Isole
 Mauritania
@@ -1538,9 +1541,8 @@ Pakistan
 Palau
 Panama
 Perù
-Portogallo
-Qatar
 
+3 luglio
 21 aprile
 22 maggio
 1° ottobre
@@ -1563,6 +1565,7 @@ Qatar
 25 ottobre
 3 luglio
 26 agosto
+5 novembre
 1° dicembre
 10 ottobre
 18 agosto
@@ -1578,6 +1581,7 @@ Qatar
 1° ottobre
 19 agosto
 
+2014 A
 2016
 2017
 2015
@@ -1600,6 +1604,7 @@ Qatar
 2016
 2014
 2014 A
+2018
 2016 A
 2014 A
 2015
@@ -1615,6 +1620,7 @@ Qatar
 2013
 2016
 
+12 ottobre
 20 luglio
 20 agosto
 30 dicembre
@@ -1637,6 +1643,7 @@ Qatar
 23 gennaio
 12 ottobre
 24 novembre
+3 novembre
 1° marzo
 8 gennaio
 16 novembre
@@ -1652,6 +1659,7 @@ Qatar
 12 ottobre
 17 novembre
 
+2014
 2016
 2017
 2015
@@ -1674,6 +1682,7 @@ Qatar
 2017
 2014
 2014
+2019
 2017
 2015
 2015
@@ -1694,32 +1703,24 @@ Qatar
 13 giugno
 12 dicembre
 8 luglio
-11 aprile
-25 gennaio
 
 2016
 2015 A
 2018
 2012
 2014
-2017
-2017 A
 
 17 novembre
 21 febbraio
 11 settembre
 12 ottobre
 12 ottobre
-10 luglio
-25 aprile
 
 2016
 2016
 2018
 2014
 2014
-2017
-2017
 25
 
 0.451.432
@@ -1733,12 +1734,16 @@ Adesione (A)
 
 Entrata in vigore
 
+Portogallo
+Qatar
 Regno Unito
 Ruanda
+Saint Kitts e Nevis
 Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Siria
 Slovacchia
@@ -1751,19 +1756,26 @@ Swaziland
 Tagikistan
 Tanzania
 Togo
+Tuvalu
 Uganda
 Ungheria
 Unione europea*
 Uruguay
 Vanuatu
+Venezuela
 Vietnam
 Zambia
 Zimbabwe
 
+11 aprile
+2017
+25 gennaio
+2017 A
 22 febbraio
 2016
 20 marzo
 2012
+5 settembre 2018 A
 20 maggio
 2014 A
 10 gennaio
@@ -1772,6 +1784,8 @@ Zimbabwe
 2012
 3 marzo
 2016
+30 ottobre
+2018
 1° novembre 2016 A
 5 aprile
 2013 A
@@ -1791,6 +1805,8 @@ Zimbabwe
 2018 A
 10 febbraio
 2016
+28 agosto
+2018 A
 25 giugno
 2014 A
 29 aprile
@@ -1801,18 +1817,24 @@ Zimbabwe
 2014
 1° luglio
 2014
+10 ottobre
+2018 A
 23 aprile
 2014 A
 20 maggio
 2016 A
 1° settembre 2017 A
 
+10 luglio
+25 aprile
 22 maggio
 12 ottobre
+4 dicembre
 12 ottobre
 10 aprile
 12 ottobre
 1° giugno
+28 gennaio
 30 gennaio
 12 ottobre
 28 marzo
@@ -1825,21 +1847,27 @@ Zimbabwe
 12 ottobre
 19 aprile
 10 maggio
+26 novembre
 12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
+8 gennaio
 12 ottobre
 18 agosto
 30 novembre
 
+2017
+2017
 2016
 2014
+2018
 2014
 2017
 2014
 2016
+2019
 2017
 2014
 2016
@@ -1852,11 +1880,13 @@ Zimbabwe
 2014
 2018
 2016
+2018
 2014
 2014
 2014
 2014
 2014
+2019
 2014
 2016
 2017
