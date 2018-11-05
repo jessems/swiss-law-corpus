@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2018-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20180724/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20180724-de-pdf-a.pdf"
+version: "2018-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20181106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20181106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20141
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 24. Juli 2018)
+(Stand am 6. November 2018)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt2, im Folgenden als «Übereinkommen» bezeichnet;
@@ -1303,7 +1303,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 24. Juli 20185
+Geltungsbereich am 6. November 20185
 Vertragsstaaten
 
 Ratifikation
@@ -1493,8 +1493,8 @@ Kambodscha
 
 5
 
-AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919
+4077. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
 des EDA (www.eda.admin.ch/vertraege).
 
 25
@@ -1529,6 +1529,7 @@ Liberia
 Luxemburg
 Madagaskar
 Malawi
+Malaysia
 Malta
 Marshallinseln
 Mauretanien
@@ -1554,7 +1555,6 @@ Philippinen
 Portugal
 Ruanda
 Sambia
-Samoa
 
 30. November 2016 B
 17. Juni
@@ -1589,6 +1589,7 @@ Samoa
 2014
 26. August
 2014 B
+5. November 2018
 1. Dezember 2016 B
 10. Oktober
 2014 B
@@ -1644,6 +1645,7 @@ Samoa
 12. Oktober
 2014
 24. November 2014
+3. November 2019
 1. März
 2017
 8. Januar
@@ -1687,8 +1689,6 @@ Samoa
 2012
 20. Mai
 2016 B
-20. Mai
-2014 B
 
 17. November 2016
 12. Oktober
@@ -1711,8 +1711,6 @@ Samoa
 2014
 18. August
 2016
-12. Oktober
-2014
 
 26
 
@@ -1728,15 +1726,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Samoa
 São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
 Slowakei
 Spanien
+St. Kitts und Nevis
 Sudan
 Syrien
 Südafrika
@@ -1746,14 +1747,19 @@ Tansania
 Togo
 Tschad
 Tschechische Republik
+Tuvalu
 Uganda
 Ungarn
 Uruguay
 Vanuatu
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
+Zentralafrikanische Republik
 
+20. Mai
+2014 B
 10. Januar
 2017 B
 8. September 2016
@@ -1761,6 +1767,8 @@ Vietnam
 2014
 3. März
 2016
+30. Oktober
+2018
 20. April
 2012
 1. November 2016 B
@@ -1768,6 +1776,7 @@ Vietnam
 29. Dezember 2015 B
 3. Juni
 2014
+5. September 2018 B
 7. Juli
 2014
 5. April
@@ -1784,6 +1793,8 @@ Vietnam
 2017
 6. Mai
 2016
+28. August
+2018 B
 25. Juni
 2014 B
 29. April
@@ -1792,12 +1803,18 @@ Vietnam
 2014
 1. Juli
 2014
+10. Oktober
+2018 B
 12. September 2014 B
 22. Februar
 2016
 23. April
 2014 B
+27. Juli
+2018
 
+12. Oktober
+2014
 10. April
 2017
 7. Dezember 2016
@@ -1805,6 +1822,8 @@ Vietnam
 2014
 1. Juni
 2016
+28. Januar
+2019
 12. Oktober
 2014
 30. Januar
@@ -1814,6 +1833,7 @@ Vietnam
 2016
 12. Oktober
 2014
+4. Dezember 2018
 12. Oktober
 2014
 12. Oktober
@@ -1831,6 +1851,7 @@ Vietnam
 2018
 4. August
 2016
+26. November 2018
 12. Oktober
 2014
 12. Oktober
@@ -1839,11 +1860,15 @@ Vietnam
 2014
 12. Oktober
 2014
+8. Januar
+2019
 11. Dezember 2014
 22. Mai
 2016
 12. Oktober
 2014
+25. Oktober
+2018
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
