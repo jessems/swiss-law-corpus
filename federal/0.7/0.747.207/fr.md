@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accord européen du 19 janvier 1996 sur les grandes voies navigables d'importance internationale (AGN) (avec annexes)"
 short: "AGN"
 lang: "fr"
-version: "2016-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20160707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20160707-fr-pdf-a.pdf"
+version: "2018-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20181106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20181106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Conclu à Genève le 19 janvier 1996
 Instrument de ratification déposé par la Suisse le 21 août 1997
 Entré en vigueur pour la Suisse le 26 juillet 1999
 
-(Etat le 7 juillet 2016)
+(Etat le 6
+
+novembre 2018)
 
 Les Parties contractantes,
 conscientes de la nécessité de faciliter et de développer le transport international par
@@ -97,7 +99,7 @@ Art. 5
 
 Signature
 
-1. Le présent Accord sera ouvert, à l’Office des Nations Unies à Genève, à la signature des Etats qui sont soit membres de la Commission économique des Nations
+1. Le présent Accord sera ouvert, à l’Office des Nations Unies à Genève, à la signature des États qui sont soit membres de la Commission économique des Nations
 Unies pour l’Europe, soit ayant le statut consultatif auprès de la Commission conformément aux par. 8 et 11 du mandat de la Commission, du 1er octobre 1996 au
 30 septembre 1997.
 2. Ces signatures seront soumises à ratification, acceptation ou approbation.
@@ -130,7 +132,7 @@ Art. 7
 
 Adhésion
 
-1. Le présent Accord sera ouvert à l’adhésion de tout Etat visé au paragraphe 1 de
+1. Le présent Accord sera ouvert à l’adhésion de tout État visé au paragraphe 1 de
 l’art. 5 à partir du 1er octobre 1996.
 2. L’adhésion s’effectuera par le dépôt d’un instrument auprès du Secrétaire général
 de l’Organisation des Nations Unies.
@@ -138,13 +140,13 @@ Art. 8
 
 Entrée en vigueur
 
-1. Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de cinq Etats auront déposé un instrument de ratification, d’acceptation,
+1. Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de cinq États auront déposé un instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion, à la condition qu’une ou plusieurs voies navigables du
-réseau de voies navigables d’importance internationale relient de façon ininterrompue les territoires d’au moins trois desdits Etats.
+réseau de voies navigables d’importance internationale relient de façon ininterrompue les territoires d’au moins trois desdits États.
 2. Si cette condition n’est pas remplie, l’Accord entrera en vigueur 90 jours après la
 date du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion qui aura permis de satisfaire à ladite condition.
-3. Pour chaque Etat qui déposera un instrument de ratification, d’acceptation,
+3. Pour chaque État qui déposera un instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion après la date à partir de laquelle court le délai de
 90 jours spécifié aux par. 1 et 2 du présent article, l’Accord entrera en vigueur
 90 jours après la date dudit dépôt.
@@ -186,7 +188,7 @@ Art. 11
 
 Réserves
 
-Tout Etat peut, au moment où il signe le présent Accord ou dépose son instrument
+Tout État peut, au moment où il signe le présent Accord ou dépose son instrument
 de ratification, d’acceptation, d’approbation ou d’adhésion, notifier au dépositaire
 qu’il ne se considère pas lié par l’art. 10 du présent Accord.
 Art. 12
@@ -205,7 +207,7 @@ dispositions du par. 3 du présent article entre en vigueur pour toutes les Part
 contractantes trois mois après l’expiration d’une période de douze mois suivant la
 date de sa communication, à condition qu’au cours de cette période de douze mois
 aucune objection à cette proposition d’amendement n’ait été notifiée au Secrétaire
-général de l’Organisation des Nations Unies par un Etat qui est Partie contractante.
+général de l’Organisation des Nations Unies par un État qui est Partie contractante.
 5. Si une objection à la proposition d’amendement a été notifiée conformément aux
 dispositions du par. 4 du présent article, l’amendement est réputé rejeté et dénué
 d’effet.
@@ -298,9 +300,9 @@ Art. 16
 
 Extinction
 
-Si, après l’entrée en vigueur du présent Accord, le nombre des Etats qui sont Parties
+Si, après l’entrée en vigueur du présent Accord, le nombre des États qui sont Parties
 contractantes tombe à moins de cinq pendant toute période de douze mois consécutifs, le présent Accord devient sans effet douze mois après la date à laquelle le
-cinquième Etat aura cessé d’être Partie contractante.
+cinquième État aura cessé d’être Partie contractante.
 Art. 17
 
 Notifications et communications du dépositaire
@@ -355,8 +357,9 @@ numéros impairs pour celles situées du côté gauche.
 
 Amendée lors de la 52e session du Groupe de travail des transports par voie navigable de
 la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 13 au
-15 oct. 2008 (RO 2009 7109) et le 12 oct. 2012 lors de la 56e session, en vigueur pour les
-Parties contractantes depuis le 15 oct. 2013 (RO 2014 1379).
+15 oct. 2008 (RO 2009 7109), le 12 oct. 2012 lors de la 56e session (RO 2014 1379) et le
+6 oct. 2017 lors de la 61e session, en vigueur pour les Parties contractantes depuis le
+6 nov. 2018 (RO 2019 381).
 
 7
 
@@ -560,16 +563,14 @@ Friedrichsthaler
 
 E 40
 
-[Vistule de Gdansk à Warszawa-Brest]-Pinsk-Dnipro jusqu’à
-Kherson par Kyiv
-Desna de l’embouchure à Chernihiv
-Pivdenny Bouh jusqu’à Mykolaïv
+[Wisła, de Gdansk à Warszawa-Brest]-Dneprovsko-canal de
+Buzkiy-Pina-Pinsk-Pripyat jusqu’à l’embouchure-Dnipro via Kyiv
+jusqu’à Kherson
+Dnipro, de Nizhnie Zhary jusqu’à l’embouchure de la Pripyat
+Pivdennyi Bouh jusqu'à Mykolaïv
 
 E 40-01
 E 40-02
-E 41
-
-Klaipeda-baie de Kurshskiy-Nemunas-Kaunas
 
 9
 
@@ -593,18 +594,29 @@ Branches
 
 3
 
+E 40-03
+
+Desna de l’embouchure à Chernihiv
+
+E 41
+
+Klaipeda-baie de Kurshskiy-Nemunas-Kaunas
+
+E 50
 E 50-01
-E 50-02
-E 50-02-02
+E 50-01-01
 
 Saint-Pétersbourg, par la voie navigable Volga-Baltique jusqu’à
 Vytegra-Rybinsk-Volga de Rybinsk à Astrakhan par Nijni
 Novgorod, Kazan et Volgograd
 Kama de son embouchure à Solikamsk
+Belaya, de l’embouchure au canal d’Aguidel-terminal pétrolier
+
+E 50-02
+E 50-02-02
+
 Rybinsk-Moscou
 Volga de Dubna à Tver
-
-E 50
 
 E 60
 
@@ -628,9 +640,6 @@ E 60-03-19
 E 60-03-21
 E 60-04
 E 60-05
-E 60-06
-E 60-07
-E 60-08
 
 10
 
@@ -665,10 +674,6 @@ Trent de Trent Falls à Gainsborough
 Douro jusqu’à la frontière entre le Portugal et l’Espagne
 Parcours côtier suivant le littoral occidental du Danemark et de la
 Norvège, y compris le fjord d’Oslo
-Gironde et la Garonne jusqu’à Castets-en-Dorthe
-Parcours côtier suivant le littoral occidental de la Suède jusqu’au
-fleuve Göta
-Loire jusqu’à Nantes
 
 Grandes voies navigables d’importance internationale. Ac. européen
 
@@ -690,8 +695,13 @@ Branches
 
 3
 
-E 60-09
+E 60-06
+E 60-07
 
+Gironde et la Garonne jusqu’à Castets-en-Dorthe
+Parcours côtier suivant le littoral occidental de la Suède jusqu’au
+fleuve Göta
+Loire jusqu’à Nantes
 Parcours côtier suivant le littoral oriental de la Suède y compris le
 lac Mälaren
 Du parcours côtier à la mer des Wadden jusqu’à Harlingen
@@ -700,6 +710,8 @@ De la branche E 60-11 jusqu’à Joensuu-Nurmes
 Du parcours côtier jusqu’à Ems-Dollard
 Stralsund-Peenemünde-Wolgast-Szczecin
 
+E 60-08
+E 60-09
 E 60-10
 E 60-11
 E 60-11-02
@@ -747,10 +759,6 @@ E 80-01
 E 80-01-02
 E 80-02
 E 80-03
-E 80-04
-E 80-05
-E 80-06
-E 80-07
 
 Le Havre-Conflans par le Canal du Havre à Tancarville, Seine et
 Oise-[Compiègne-Toul], Moselle jusqu’à Coblence, Rhin jusqu’à
@@ -760,10 +768,6 @@ Tisza jusqu’à Szeged
 Bega jusqu’à Timisoara
 Seine de Tancarville jusqu’à l’estuaire
 [Olt jusqu’à Slatina]
-Seine de Conflans à Nogent
-[Canal Danube-Bucuresti]
-Sarre jusqu’à Saarbrücken
-Prut jusqu’à Ungheni
 
 E 71
 
@@ -791,20 +795,30 @@ Branches
 
 3
 
+E 80-04
+E 80-05
+E 80-06
+E 80-07
 E 80-08
 E 80-09
 E 80-10
 E 80-12
 E 80-14
 E 80-14-01
-E 80-16
 
-Drava jusqu’à Osijek
-Bras Danube-Kilia
+Seine de Conflans à Nogent
+[Canal Danube-Bucuresti]
+Sarre jusqu’à Saarbrücken
+Prut jusqu’à Ungheni
+Drava jusqu'à Nemetin
+Danube − bras de la Kiliiske
 [Canal Danube-Sava de Vucovar à Samac]
 Sava jusqu’à Sisak
 Canal Danube-mer Noire
-Canal Poarta Alba-Navodari
+Canal Poarta Alba - Midia Navodari
+
+E 80-16
+
 Bras Danube-Saint-Georges
 
 E 81
@@ -812,11 +826,6 @@ E 81
 Váh de son embouchure jusqu’à Žilina et [liaison Váh-Oder]
 
 E 90
-
-E 90-01
-E 90-02
-E 90-03
-E 90-05
 
 Parcours côtier à partir de Gibraltar vers le sud suivant le littoral
 de l’Espagne, de la France, de l’Italie, de la Grèce, de la Turquie,
@@ -826,22 +835,31 @@ jusqu’à Rostov-Kalach-Volgograd-Astrakhan, ainsi que les voies
 navigables accessibles uniquement par cet itinéraire
 Parcours côtier dans l’Adriatique jusqu’à Trieste
 Parcours côtier dans la mer Noire
-Dnestr de Belgorod Dnestrovskiy à Bender
+Dnister, de Bilhorod-Dnistrovskyi à la frontière entre l’Ukraine et
+la République de Moldova
+
+E 90-01
+E 90-02
+E 90-03
+E 90-05
+
 Parcours côtier dans la mer Caspienne
 
 E 91-01
 E 91-02
 E 91-03
-E 91-03-02
-E 91-04
-E 91-05
-E 91-06
 
 [Canal Milano-Pô], Pô de Cremona à Volta Grimana, le canal
 Pô-Brondolo et la voie latérale de Veneta jusqu’à MonfalconeTrieste
 Fleuve Mincio de l’embouchure à Lago Inferiore (Mantova)
 Pô de Conca di Cremona à Casale Monferrato
 Canal Mantova − mer Adriatique jusqu’à Porto Levante
+
+E 91-03-02
+E 91-04
+E 91-05
+E 91-06
+
 Pô − Canal Mantova-mer Adriatique par la liaison de S. Leone
 Voie navigable de Ferrara à Porto Garibaldi
 [Canal Padova-Venezia]
@@ -851,7 +869,7 @@ E 91
 
 * Les portions de voies navigables E qui n’existent pas actuellement mais qui figurent dans
 des plans appropriés de développement des infrastructures sont indiquées entre crochets
-[…].
+[...].
 
 12
 
@@ -894,6 +912,7 @@ P 01-10
 P 01-10bis
 P 01-10ter
 P 01-10quater
+P 01-11
 10
 
 Dunkerque (canal Dunkerque-Valenciennes, 20,5 km)
@@ -920,17 +939,18 @@ Oss (Maas, 193,0 km)
 Maasdriel (Maas, 212,0 km)
 Waalwijk (Bergsche Maas, 236,0 km)
 Geertruidenberg (Bergsche Maas, 251,0 km)
+Dordrecht (Mervede, 974,4 km)
 
 Amendée lors de la 52e session du Groupe de travail des transports par voie navigable de
 la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 13 au
-15 oct. 2008 (RO 2009 7109) et le 12 oct. 2012 lors de la 56e session, en vigueur pour les
-Parties contractantes depuis le 15 oct. 2013 (RO 2014 1379).
+15 oct. 2008 (RO 2009 7109) et le 12 oct. 2012 lors de la 56e session (RO 2014 1379) ) et
+le 6 oct. 2017 lors de la 61e session, en vigueur pour les Parties contractantes depuis le
+6 nov. 2018 (RO 2019 381).
 
 13
 
 0.747.207
 
-P 01-11
 P 01-12
 P 01-13
 P 01-14
@@ -951,6 +971,7 @@ P 04-03bis
 P 04-04
 P 04-05
 P 05-01
+P 05-01-01
 P 05-02
 P 05-03
 P 05-04
@@ -978,7 +999,6 @@ P 10-03
 
 Navigation
 
-Dordrecht (Mervede, 974,4 km)
 Zwijndrecht (Oude Maas, 980,6 km)
 Vlaardingen (Nieuwe Waterweg, 1010,5 km)
 Maassluis (Nieuwe Waterweg, 1018,7 km)
@@ -999,6 +1019,7 @@ Willebroek (canal Bruxelles-Schelde, 61,3 km)*
 Grimbergen (canal Bruxelles-Rupel, 12,2 km)
 Bruxelles (canal Bruxelles-Rupel, 62,0 km)
 Avelgem (Bovenschelde, 35,7 km)
+Bossuit Kortrijk (Bossuit – canal de Kortrijk, 7,6 km)
 Melle (Boven-Zeeschelde, 9,9 km)
 Meerhout (Albertkanaal, 80,7 km)
 Ham (Albertkanaal, 73,7 km)
@@ -1294,16 +1315,16 @@ Pinsk (Pina, 9,0 km)
 Mikashevichi (Pripyat, 40,5 km et canal Mikashevichi, 7,0 km)
 Mozyr (Pripyat, 188,0 km)
 Kyiv (Dnipro, 856,0 km)
-Tcherkassy (Dnipro, 653,0 km)
+Cherkasy (Dnipro, 653,0 km)
 Krementchouk (Dnipro, 541,0 km)
-Entreprise d’extraction et de traitement des minerais de Poltava (Dnipro, 521,0 km)
+Entreprise d’extraction et de traitement des minerais de Poltavskyi
+(Dnipro, 521,0 km)
 
 17
 
 0.747.207
 
 P 40-08
-P 40-08bis
 P 40-09
 P 40-10
 P 40-11
@@ -1312,8 +1333,10 @@ P 41-01
 P 41-02
 P 41-03
 P 41-04
+P 41-05
 P 50-01
 P 50-01-01
+P 50-01-02
 P 50-02
 P 50-02-01
 P 50-02-02
@@ -1328,7 +1351,6 @@ P 50-08
 P 50-09
 P 50-10
 P 50-11
-P 50-12
 P 60-01
 P 60-02
 P 60-02-01
@@ -1349,34 +1371,35 @@ P 60-09
 
 Navigation
 
-Dniprodzerjynsk (Dnipro, 429,0 km)
-Terminal de chargement (Dnipro, 422,0 km)
-Dnipropetrovsk (Dnipro, 393,0 km)
-Zaporijia (Dnipro, 308,0 km)
-Nova Kakhovka (Dnipro, 96,0 km)
+Kamianske (Dnipro, 429,0 km)
+Dnipro (Dnipro, 393,0 km)
+Zaporijjia (Dnipro, 306,0 km)
+Nova Kakhovka (Dnipro, 94,0 km)
 Kherson (Dnipro, 28,0 km)
 Klaipeda, port maritime (baie de Kurshskiy)
 Nida (baie de Kurshskiy, 42,7 km)2
-Uostadvaris (Nemunas, 61,3 km)2
-Kaunas (Nemunas, 219,0 km)
+Uostadvaris (embouchure du Nemunas)
+Kaunas (Nemunas, 209,0 km)
+Port d’hivernage de Kaunas (Nemunas, 210,0 km)
 Saint-Pétersbourg, port maritime (Neva, 1397,0 km)3
 Perm (Kama, 2 260,0 km)
-Saint-Pétersbourg, port fluvial (Neva, 1385,0 km)3
+Aguidel (Belaya, 1 786,3 km)
+Podporozhie (voie navigable Volga Baltique, 1 054,0 km)
 Port Nord de Moskva, (Kanal imeni Moskvy, 46,0 km)
-Port Ouest de Moskva, (Kanal imeni Moskvy, 32,0 km)3
+Port Sud de Moskva, (Kanal imeni Moskvy, 0,0 km,
+Moskva River 151,0 km, à partir de sa confluence avec l’Oka)
 Tver (Volga, 272,0 km)
 Port Sud de Moskva, (Kanal imeni Moskvy, 0,0 km, Moskva River
 151,0 km, à partir de sa confluence avec l’Oka)
-Podporozhie (voie navigable Volga-Baltique, 1 054,0 km)
-Cherepovets (voie navigable Volga-Baltique, 540,0 km)3
-Yaroslavl (Volga, 520,0 km)3
-Nizhniy Novgorod (Volga, 907,0 km)3
+Cherepovets (voie navigable Volga Baltique, 540,0 km)
+Yaroslavl (Volga, 520,0 km)
 Nizhniy Novgorod (Volga, 905,0 km)
-Kazan (Volga, 1 311,0 km)
+Kazan (Volga, 1 311 km)
 Ulianovsk (Volga, 1 528,0 km)
 Samara (Volga, 1 738,0 km)
 Saratov (Volga, 2 165,0 km)
 Volgograd (Volga, 2 551,0 km)
+Astrakhan (Volga, 3 051,0 km, port maritime)
 Scheveningen (mer du Nord)
 Den Helder (mer du Nord)
 Sevilla (Guadalquivir, 80,0 km)
@@ -1529,7 +1552,7 @@ Frouard (Moselle, 346,5 km)
 Port autonome de Paris:
 Gennevilliers (Seine, 194,7 km);
 Bonneuil-Vigneux (Seine, 169,7 km);
-Evry (Seine, 137,8 km);
+Évry (Seine, 137,8 km);
 Melun (Seine, 110,0 km);
 Limay-Porcheville (Seine,109,0 km);
 Montereau (Seine, 67,4 km);
@@ -1544,7 +1567,7 @@ Thionville-Illange (Moselle, 271,9–270,1 km)
 Mertert (Moselle, 208,0 km)
 Osijek (Drava, 14,0 km)
 Trier (Moselle, 184,0 km)
-Ismaïl (bras Danube-Kilia, 93,0 km)
+Izmail (Danube – bras de la Kiliiske, 93,0 km)
 
 P 70-13
 P 70-14
@@ -1625,8 +1648,8 @@ P 80-47
 
 0.747.207
 
-Kilia (bras Danube-Kilia, 47,0 km)
-Oust-Dunaïsk (bras Danube-Kilia, 1,0 km)
+Kilia (Danube – bras de la Kiliiske, 47,0 km)
+Oust-Dunaïsk (Danube – bras de la Kiliiske, 1,0 km)4
 Bingen (Rhin, 527,0 km)
 Wiesbaden (Rhin, 500,0 km)
 Mainz (Rhin, 500,0 km)
@@ -1756,11 +1779,11 @@ Puchov (Vah)
 Povazska Bystrica (Vah)
 Zilina (Vah)
 Cadca (Vah-Oder Link)
-Čadca (liaison Váh – Oder, … km)4
+Čadca (liaison Váh – Oder, ... km)5
 Taganrog, port maritime (baie de Taganrog)
 Eysk, port maritime (baie de Taganrog)
 Azov, port maritime (Don, 3168,0 km)
-Belgorod Dnestrovskiy (embouchure du Dnestr)
+Bilhorod-Dnistrovskyi (embouchure du Dniestr)
 Bender (Nistru, 228,0 km)
 Rostov, port maritime (Don, 3134,0 km)
 Oust-Donetsk (Severskiy Donets, 5,0 km de l’embouchure)
@@ -1806,12 +1829,13 @@ P 91-12
 3
 4
 5
+6
 
 0.747.207
 
-Terminal de Milano (canal Milano-Pô, 0,0 km)5
+Terminal de Milano (canal Milano-Pô, 0,0 km)6
 Mantova (voie navigable Fissero-Tartaro-Canalbianco, 0,0 km)
-Lodi (canal Milano-Pô, 20,0 km du Terminal de Milano)5
+Lodi (canal Milano-Pô, 20,0 km du Terminal de Milano)6
 Piacenza (Pô, 35,0 km de Conca di Cremona)
 Pavia (Ticino, 98,0 km de Conca di Cremona)
 Casale Monferrato (Pô, 183,0 km de Conca di Cremona)
@@ -1850,6 +1874,7 @@ Allemagne à partir de la frontière germano-tchèque en commençant à 0,0 km; 
 La distance à laquelle se situent les ports lituaniens est calculée à partir du port maritime de
 Klaipeda.
 Distance à partir du port Sud de Moskva.
+Navigation interdite dans le bassin portuaire.
 Construction prévue.
 En construction ou en prévision.
 
@@ -1984,6 +2009,8 @@ internationale
 26
 
 d (m)
+
+Type de convoi : caractéristiques générales
 
 Hauteur
 minimale
@@ -2143,7 +2170,6 @@ Vlb
 B (m)
 
 Convois poussés
-Type de convoi : caractéristiques générales
 
 3)
 
@@ -2421,12 +2447,15 @@ Grandes voies navigables d’importance internationale. Ac. européen
 0.747.207
 
 Champ d’application le 7 juillet 201618
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
 Autriche*
+
+30 août
+
 Bélarus
 Bosnie et Herzégovine
 Bulgarie
@@ -2445,7 +2474,6 @@ Slovaquie
 Suisse
 Ukraine
 
-30 août
 26 mars
 10 mars
 28 avril
@@ -2467,6 +2495,7 @@ Ukraine
 Entrée en vigueur
 
 2010
+
 2008 A
 2008 A
 1999 A
@@ -2486,6 +2515,7 @@ Entrée en vigueur
 2010 A
 
 28 novembre
+
 24 juin
 8 juin
 27 juillet
@@ -2505,6 +2535,7 @@ Entrée en vigueur
 5 avril
 
 2010
+
 2008
 2008
 1999
@@ -2531,7 +2562,7 @@ a Pour le Royaume en Europe.
 
 18
 
-RO 2007 7176, 2011 3145, 2016 2623.
+RO 2007 7147, 2011 3145, 2016 2623.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
