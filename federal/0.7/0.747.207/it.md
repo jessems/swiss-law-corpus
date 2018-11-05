@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accordo europeo del 19 gennaio 1996 sulle grandi idrovie d'importanza internazionale (AGN) (con allegati)"
 short: "AGN"
 lang: "it"
-version: "2016-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20160707/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20160707-it-pdf-a.pdf"
+version: "2018-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20181106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20181106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.207
 
-Traduzione1
+Traduzione
 
 Accordo europeo
 sulle grandi idrovie d’importanza nazionale
@@ -21,7 +21,7 @@ Adottato a Ginevra il 19 gennaio 1996
 Ratificazione depositata dalla Svizzera il 21 agosto 1997
 Entrato in vigore per la Svizzera il 26 luglio 1999
 
-(Stato 7 luglio 2016)
+(Stato 6 novembre 2018)
 
 Le Parti contraenti,
 consce della necessità di facilitare e sviluppare il trasporto internazionale mediante
@@ -34,7 +34,7 @@ costi sociali e l’impatto negativo sull’ambiente dei trasporti interni nel l
 convinte che, per rendere più efficace e più attrattivo per la clientela il trasporto
 internazionale per idrovia in Europa, compreso il trasporto fluvio-marittimo per nave
 lungo i percorsi costieri, è indispensabile instaurare un quadro giuridico per un piano
-coordinato di sviluppo e di costruzione di una rete di idrovie d’importanza internazionale, sulla base di parametri convenuti in materia d’infrastruttura e di esercizio2,
+coordinato di sviluppo e di costruzione di una rete di idrovie d’importanza internazionale, sulla base di parametri convenuti in materia d’infrastruttura e di esercizio1,
 hanno convenuto quanto segue:
 
 Art. 1
@@ -46,13 +46,14 @@ un piano coordinato di sviluppo e di costruzione di una rete di idrovie, denomin
 qui appresso «rete di idrovie d’importanza nazionale» o «rete di idrovie E», e
 intendono attuarlo nel quadro di adeguati programmi. Nell’ambito del presente
 Accordo, la rete di idrovie E è costituita dalle idrovie e dai percorsi costieri seguiti
-dalle navi per il trasporto fluvio-marittimo come pure dai porti d’importanza inter-
-
+dalle navi per il trasporto fluvio-marittimo come pure dai porti d’importanza internazionale situati su tali idrovie e percorsi, menzionati negli allegati I e II del presente Accordo2.
 RU 2007 7147
 1
-Dal testo originale francese.
+Modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
+per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal
+18 al 20 ott. 2005, con effetto per le Parti dal 1° giu. 2007.
 2
-Acc. modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
+Modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
 per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal
 18 al 20 ott. 2005, con effetto per le Parti dal 1° giu. 2007.
 
@@ -62,11 +63,10 @@ per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Gin
 
 Navigazione
 
-nazionale situati su tali idrovie e percorsi, menzionati negli allegati I e II del presente Accordo3.
 2. Le Parti contraenti adottano le misure necessarie all’effettiva protezione del
 percorso previsto per le parti di idrovie E che non esistono ancora ma che rientrano
 nei programmi di pianificazione delle infrastrutture, e ciò tenendo debito conto dei
-loro futuri parametri e fino alla data in cui sarà presa una decisione sulla loro costruzione4.
+loro futuri parametri e fino alla data in cui sarà presa una decisione sulla loro costruzione3.
 Art. 2
 
 Caratteristiche tecniche e di esercizio della rete
@@ -100,25 +100,7 @@ economica delle Nazioni Unite per l’Europa oppure aventi statuto consultivo pr
 la Commissione, conformemente ai paragrafi 8 e 11 del mandato della Commissione, dal 1° ottobre 1996 al 30 settembre 1997 presso l’Ufficio delle Nazioni Unite in
 Ginevra.
 2. La firma sottostà a ratifica, accettazione o approvazione.
-
-3
-
-4
-
-2
-
-Acc. modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
-per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal
-18 al 20 ott. 2005, con effetto per le Parti dal 1° giu. 2007.
-Acc. modificato in occasione della 50a seduta del Gruppo di lavoro per il trasporto per
-idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra,
-dall’11 al 13 ott. 2006, con effetto per le Parti dal 31 gen. 2008.
-
-Grandi idrovie d’importanza nazionale. Acc. europeo
-
 Art. 6
-
-0.747.207
 
 Ratifica, accettazione o approvazione
 
@@ -126,7 +108,19 @@ Ratifica, accettazione o approvazione
 2. La ratifica, l’accettazione o l’approvazione si effettuano mediante il deposito del
 relativo strumento presso il Segretario generale dell’Organizzazione delle Nazioni
 Unite.
+3
+
+2
+
+Modificato in occasione della 50a seduta del Gruppo di lavoro per il trasporto per idrovia
+della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dall’11 al 13
+ott. 2006, con effetto per le Parti dal 31 gen. 2008.
+
+Grandi idrovie d’importanza nazionale. Acc. europeo
+
 Art. 7
+
+0.747.207
 
 Adesione
 
@@ -151,7 +145,7 @@ Art. 9
 Limiti all’applicazione dell’Accordo
 
 1. Nessuna disposizione del presente Accordo può essere interpretata nel senso di
-vietare a una Parte contraente di prendere i provvedimenti, compatibili con le disposizioni dello Statuto delle Nazioni Unite5 e limitati alle esigenze della situazione,
+vietare a una Parte contraente di prendere i provvedimenti, compatibili con le disposizioni dello Statuto delle Nazioni Unite4 e limitati alle esigenze della situazione,
 che ritenga necessari per la propria sicurezza esterna o interna.
 2. Questi provvedimenti, che devono essere temporanei, sono immediatamente
 notificati al depositario; la loro natura dev’essere precisata.
@@ -163,22 +157,21 @@ Composizione delle controversie
 o l’applicazione del presente Accordo, che le Parti in causa non abbiano potuto
 comporre mediante negoziato o in altro modo, è sottoposta ad arbitrato a richiesta di
 una qualsiasi delle Parti contraenti in causa ed è, conseguentemente, sottoposta a
-5
+uno o più arbitri scelti di comune intesa dalle Parti in causa. Se, nei tre mesi a contare dalla domanda d’arbitrato, le Parti in causa non giungono a un’intesa sulla scelta
+di un arbitro o degli arbitri, una qualsiasi di loro può chiedere al Segretario generale
+dell’Organizzazione delle Nazioni Unite di designare un arbitro unico cui la controversia è deferita per decisione.
+2. La sentenza dell’arbitro o degli arbitri designati conformemente al paragrafo 1
+vincola le Parti contraenti in causa.
+4
 
 RS 0.120
 
 3
 
 0.747.207
+Art. 11
 
 Navigazione
-
-uno o più arbitri scelti di comune intesa dalle Parti in causa. Se, nei tre mesi a contare dalla domanda d’arbitrato, le Parti in causa non giungono a un’intesa sulla scelta
-di un arbitro o degli arbitri, una qualsiasi di loro può chiedere al Segretario generale
-dell’Organizzazione delle Nazioni Unite di designare un arbitro unico cui la controversia è deferita per decisione.
-2. La sentenza dell’arbitro o degli arbitri designati conformemente al paragrafo 1
-vincola le Parti contraenti in causa.
-Art. 11
 
 Riserve
 
@@ -191,7 +184,7 @@ Procedura di emendamento del presente Accordo
 
 1. Il presente Accordo può essere emendato secondo la procedura definita nel
 presente articolo, fatte salve le disposizioni degli articoli 13 e 14.
-2.6 A domanda di una Parte contraente, qualsiasi emendamento del presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per
+2.5 A domanda di una Parte contraente, qualsiasi emendamento del presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per
 idrovia della Commissione economica delle Nazioni Unite per l’Europa.
 3. Se è adottato a maggioranza dei due terzi delle Parti contraenti presenti e votanti,
 l’emendamento è comunicato per accettazione a tutte le Parti contraenti dal Segretario generale dell’Organizzazione delle Nazioni Unite.
@@ -207,6 +200,14 @@ Procedura di emendamento degli allegati I e II
 
 1. Gli allegati I e II del presente Accordo possono essere emendati secondo la
 procedura definita nel presente articolo.
+2.6 A domanda di una Parte contraente, qualsiasi emendamento degli allegati I
+e II proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per
+idrovia della Commissione economica delle Nazioni Unite per l’Europa.
+3. Se è adottata a maggioranza delle Parti contraenti presenti e votanti, la proposta
+di emendamento è comunicata per accettazione alle Parti contraenti direttamente
+interessate dal Segretario generale dell’Organizzazione delle Nazioni Unite. Ai fini
+del presente articolo, una Parte contraente è considerata direttamente interessata se,
+5
 
 6
 
@@ -216,18 +217,15 @@ Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro pe
 trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite,
 tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013
 (RU 2014 1379).
+Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il
+trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite,
+tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013
+(RU 2014 1379).
 
 Grandi idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
 
-2.7 A domanda di una Parte contraente, qualsiasi emendamento degli allegati I
-e II proposto da quest’ultima è esaminato dal Gruppo di lavoro dei trasporti per
-idrovia della Commissione economica delle Nazioni Unite per l’Europa.
-3. Se è adottata a maggioranza delle Parti contraenti presenti e votanti, la proposta
-di emendamento è comunicata per accettazione alle Parti contraenti direttamente
-interessate dal Segretario generale dell’Organizzazione delle Nazioni Unite. Ai fini
-del presente articolo, una Parte contraente è considerata direttamente interessata se,
 in caso d’inclusione di una nuova idrovia o di un porto d’importanza nazionale o in
 caso di modifica di tali impianti, il suo territorio è attraversato da questa idrovia o il
 porto di cui si tratta è situato su tale territorio.
@@ -249,20 +247,24 @@ Procedura di emendamento dell’allegato III
 
 1. L’allegato III del presente Accordo può essere emendato conformemente alla
 procedura definita nel presente articolo.
-2.8 A domanda di una Parte contraente, qualsiasi emendamento dell’allegato III del
+2.7 A domanda di una Parte contraente, qualsiasi emendamento dell’allegato III del
 presente Accordo proposto da quest’ultima è esaminato dal Gruppo di lavoro dei
 trasporti per idrovia della Commissione economica delle Nazioni Unite per
 l’Europa.
 3. Se è adottato a maggioranza delle Parti contraenti presenti e votanti, l’emendamento è comunicato per accettazione a tutte le Parti contraenti dal Segretario generale dell’Organizzazione delle Nazioni Unite.
+4. Qualsiasi proposta di emendamento comunicata conformemente alle disposizioni
+del paragrafo 3 del presente articolo è considerata accettata salvo che, nel termine di
+sei mesi a contare dalla data della sua comunicazione, almeno un quinto delle Parti
+contraenti notifichi la propria obiezione contro tale proposta di emendamento al
+Segretario generale dell’Organizzazione delle Nazioni Unite.
+5. Qualsiasi emendamento accettato conformemente al paragrafo 4 del presente
+articolo è comunicato dal Segretario generale dell’Organizzazione delle Nazioni
+Unite a tutte le Parti contraenti e, tre mesi dopo la data di tale comunicazione, entra
+in vigore per tutte le Parti contraenti, eccetto per quelle che hanno notificato al
+Segretario generale dell’Organizzazione delle Nazioni Unite la propria obiezione
 
 7
 
-8
-
-Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il
-trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite,
-tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013
-(RU 2014 1379).
 Modificato il 12 ott. 2012 in occasione della 56a seduta del Gruppo di lavoro per il
 trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite,
 tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal 15 ott. 2013
@@ -274,16 +276,6 @@ tenuta a Ginevra dal 10 al 12 ott. 2012, con effetto per le Parti contraenti dal
 
 Navigazione
 
-4. Qualsiasi proposta di emendamento comunicata conformemente alle disposizioni
-del paragrafo 3 del presente articolo è considerata accettata salvo che, nel termine di
-sei mesi a contare dalla data della sua comunicazione, almeno un quinto delle Parti
-contraenti notifichi la propria obiezione contro tale proposta di emendamento al
-Segretario generale dell’Organizzazione delle Nazioni Unite.
-5. Qualsiasi emendamento accettato conformemente al paragrafo 4 del presente
-articolo è comunicato dal Segretario generale dell’Organizzazione delle Nazioni
-Unite a tutte le Parti contraenti e, tre mesi dopo la data di tale comunicazione, entra
-in vigore per tutte le Parti contraenti, eccetto per quelle che hanno notificato al
-Segretario generale dell’Organizzazione delle Nazioni Unite la propria obiezione
 contro l’emendamento proposto, entro un termine di sei mesi dalla data della sua
 comunicazione conformemente al paragrafo 4 del presente articolo.
 6. Se un’obiezione contro l’emendamento proposto è stata notificata conformemente al paragrafo 4 del presente articolo da almeno un quinto delle Parti contraenti,
@@ -309,7 +301,7 @@ Notificazioni e comunicazioni del depositario
 
 Oltre alle notificazioni e comunicazioni menzionate nel presente Accordo, le funzioni di depositario del Segretario generale dell’Organizzazione delle Nazioni Unite
 sono quelle definite nella Parte VII della Convenzione di Vienna sul diritto dei
-trattati, conclusa a Vienna il 23 maggio 19699.
+trattati, conclusa a Vienna il 23 maggio 19698.
 Art. 18
 
 Testi autentici
@@ -317,8 +309,11 @@ Testi autentici
 L’originale del presente Accordo, i cui testi nelle lingue inglese, francese e russa
 fanno parimenti fede, è depositato presso il Segretario generale dell’Organizzazione
 delle Nazioni Unite.
+In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il presente Accordo.
+Fatto a Ginevra, il diciannove gennaio millenovecentonovantasei.
+(Seguono le firme)
 
-9
+8
 
 6
 
@@ -327,18 +322,7 @@ RS 0.111
 Grandi idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
-
-In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il presente Accordo.
-Fatto a Ginevra, il diciannove gennaio millenovecentonovantasei.
-(Seguono le firme)
-
-7
-
-0.747.207
-
-Navigazione
-
-Allegato I10
+Allegato I9
 
 Idrovie d’importanza internazionale
 Numerazione delle idrovie d’importanza internazionale
@@ -361,8 +345,11 @@ crescente dall’inizio alla fine dell’idrovia di grado maggiore, conformement
 tabella qui appresso. I numeri pari sono utilizzati per i rami situati sul lato destro e i
 numeri dispari per quelli situati sul lato sinistro.
 
-Lista delle idrovie d’importanza internazionale
+Elenco delle idrovie d’importanza internazionale
 Numero di idrovie E
+
+Descrizione del percorso*
+
 Idrovie
 principali
 
@@ -372,19 +359,9 @@ Rami
 
 2
 
-E 01
-E 01-01
-E 01-02
-E 01-03
-E 01-04
-E 01-04-01
-10
-
-8
-
-Descrizione del percorso*
-
 3
+
+E 01-01
 
 Dunkerque-Douai-Valenciennes-Condé-Pommerœul-MonsCharleroi-Namur-Liegi-Maastricht, Moerdijk fino a Rotterdam/
 Europoort attraverso la Meuse, la Kil, la Noord e la Nieuwe Maas
@@ -392,15 +369,25 @@ Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-canale
 della Meuse
 Meuse da Namur a Givet
 Zuid-Willemsvaart dalla Meuse a Veghel
-Canale Liegi-Visé
-Canale di Monsin
+
+E 01
+
+E 01-02
+E 01-03
+9
 
 Modificato in occasione della 52a sessione del Gruppo di lavoro per il trasporto per
 idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenutasi a
-Ginevra dal 13 al 15 ott. 2008 (RU 2009 7109) ed il 12 ott. 2012 in occasione della 56a
-sessione (RU 2014 1379).
+Ginevra dal 13 al 15 ott. 2008 (RU 2009 7109), il 12 ott. 2012 in occasione della 56a sessione (RU 2014 1379) ed il 6 ott. 2017 in occasione della 61a seduta del Gruppo di lavoro
+per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni
+Unite a Ginevra, tenutasi dal 4 al 6 ott. 2017, con effetto per le Parti dal 6 nov. 2018
+(RU 2019 381).
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+7
+
+0.747.207
+
+Navigazione
 
 Numero di idrovie E
 
@@ -417,8 +404,12 @@ Rami
 
 3
 
+E 01-04
+E 01-04-01
 E 01-06
 
+Canale Liegi-Visé
+Canale di Monsin
 Canale di St. Andries
 
 E 02-02
@@ -431,8 +422,6 @@ Canale Plassendale-Nieupoort
 Canale Leie-Roeselare
 
 E 02
-
-0.747.207
 
 E 03
 
@@ -469,14 +458,6 @@ Il canale circolare di Gent-Merendree-Eeklo attraverso il canale
 Gent-Ostende-[Maldegem-Zeebrugge]
 
 E 10
-E 10-01
-E 10-02
-E 10-03
-E 10-04
-E 10-05
-E 10-06
-E 10-07
-E 10-09
 
 Rotterdam/Europoort-Lobith attraverso l’Oude Maas, il Merwede
 e il Waal, il Reno [Niffer, Mulhouse, Besançon-St. Symphorien]Lione-Marsiglia-Fos
@@ -489,21 +470,26 @@ Rodano e canale St. Louis: Barcarain-Fos
 Neckar a valle di Plochingen
 Reno da Niffer a Rheinfelden
 
-E 11-01
-
-IJmuiden-Tiel attraverso il canale del mare del Nord e
-il canale Amsterdam- Reno
-Zaan
-
+E 10-01
+E 10-02
+E 10-03
+E 10-04
+E 10-05
+E 10-06
+E 10-07
+E 10-09
 E 11
 
-9
+8
 
-0.747.207
+IJmuiden-Tiel attraverso il canale del mare del Nord e il canale
+Amsterdam- Reno
 
-Navigazione
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 Numero di idrovie E
+
+0.747.207
 
 Descrizione del percorso*
 
@@ -518,8 +504,10 @@ Rami
 
 3
 
+E 11-01
 E 11-02
 
+Zaan
 Lekkanaal
 
 E 12-02
@@ -581,13 +569,16 @@ Szczecin-Westoder-Hohensaaten-idrovia di Friedrichsthaler
 
 E 40
 
-[Vistole da Gdansk a Warszawa-Brest]-Pinsk-Dnipro fino a
-Kherson attraverso Kyiv
-Desna della foce a Chernihiv
-Pivdenny Bouh fino a Mykolaïv
+[Wisła da Gdansk a Warszawa-Brest]-Dneprovsko-canale da
+Buzkiy-Pina-Pinsk-Pripyat fino alla foce-Dnipro via Kyiv fino a
+Kherson
+Dnipro, da Nizhnie Zhary fino alla foce del Pripyat
+Pivdennyi Bouh fino a Mykolaïv
+Desna dalla foce fino a Chernihiv
 
 E 40-01
 E 40-02
+E 40-03
 E 41
 
 Klaipeda-baia di Kurshskiy-Nemunas-Kaunas
@@ -596,14 +587,12 @@ E 50
 
 San-Pietroburgo, attraverso l’idrovia Volga-Baltico fino a
 Vytegra-Rybinsk-Volga da Rybinsk a Astrakhan attraverso Nijni
-Novgorod, Kazan e Volgograd
-Kama dalla sua foce a Solikamsk
 
-E 50-01
+9
 
-10
+0.747.207
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+Navigazione
 
 Numero di idrovie E
 
@@ -620,9 +609,14 @@ Rami
 
 3
 
+E 50-01
+E 50-01-01
 E 50-02
 E 50-02-02
 
+Novgorod, Kazan e Volgograd
+Kama dalla sua foce a Solikamsk
+Belaya, dalla foce fino al terminale petrolifero del canale Aguidel
 Rybinsk-Mosca
 Volga da Dubna a Tver
 
@@ -652,9 +646,8 @@ E 60-06
 E 60-07
 E 60-08
 E 60-09
-E 60-10
 
-0.747.207
+10
 
 Percorso costiero da Gibilterra verso nord seguendo il litorale del
 Portogallo, della Spagna, della Francia, del Belgio, dei Paesi Bassi
@@ -692,19 +685,10 @@ Percorso costiero seguendo il litorale occidentale della Svezia fino
 al fiume Göta
 Loire fino a Nantes
 Percorso costiero seguendo il litorale orientale della Svezia
-compreso il lago Mälaren
-Dal percorso costiero al mare dei Wadden fino a Harlingen
 
-11
-
-0.747.207
-
-Navigazione
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 Numero di idrovie E
-
-Descrizione del percorso*
-
 Idrovie
 principali
 
@@ -714,19 +698,26 @@ Rami
 
 2
 
+E 60-10
+E 60-11
+E 60-11-02
+E 60-12
+E 60-14
+
+0.747.207
+
+Descrizione del percorso*
+
 3
 
-E 60-11
-
+compreso il lago Mälaren
+Dal percorso costiero al mare dei Wadden fino a Harlingen
 Percorso costiero fino alla Finlandia, poi fino a Savonlinna-Iisalmi
 attraverso il canale di Saimaa
 Dal ramo E 60-11 fino a Joensuu-Nurmes
 Dal percorso costiero fino a Ems-Dollard
 Stralsund-Peenemünde-Wolgast-Szczecin
 
-E 60-11-02
-E 60-12
-E 60-14
 E 61
 
 Peena a valle di Anklam
@@ -773,7 +764,6 @@ E 80-05
 E 80-06
 E 80-07
 E 80-08
-E 80-09
 
 Le Havre-Conflans attraverso il canale di Havre a Tancarville,
 Senna e Oise[Compiègne-Toul], Mosella fino a Coblenza, Reno
@@ -787,20 +777,19 @@ Senna da Conflans a Nogent
 [Canale Danubio-Bucarest]
 Sarre fino a Saarbrücken
 Prut fino a Ungheni
-Drava fino a Osijek
-Braccio Danubio-Kilia
+Drava fino a Nemetin
 
 E 71
 
 E 80
 
-12
-
-Grandi idrovie d’importanza nazionale. Acc. europeo
-
-Numero di idrovie E
+11
 
 0.747.207
+
+Navigazione
+
+Numero di idrovie E
 
 Descrizione del percorso*
 
@@ -815,16 +804,18 @@ Rami
 
 3
 
+E 80-09
 E 80-10
 E 80-12
 E 80-14
 E 80-14-01
 E 80-16
 
+Braccio Danubio − Kiliiske
 [Canale Danubio-Sava da Vucovar a Samac]
 Sava fino a Sisak
 Canale Danubio-mar Nero
-Canale Poarta Alba-Navodari
+Canale Poarta Alba - Midia Navodari
 Braccio Danubio-Saint-Georges
 
 E 81
@@ -841,7 +832,8 @@ fino a Rostov-Kalach-Volgograd-Astrakhan, nonché le idrovie
 accessibili unicamente tramite questo itinerario
 Percorso costiero nell’Adriatico fino a Trieste
 Percorso costiero nel mar Nero
-Dnestr da Belgorod Dnestrovskiy a Bender
+Dnester, da Bilhorod-Dnistrovskyi al confine fra l'Ucraina e la
+Repubblica di Moldavia
 Percorso costiero nel mar Caspio
 
 E 90-01
@@ -856,7 +848,6 @@ E 91-03-02
 E 91-04
 E 91-05
 E 91-06
-*
 
 [Canale Milano-Po], Po da Cremona a Volta Grimana, il canale
 Po-Brondolo e l’idrovia laterale da Veneta fino a MonfalconeTrieste
@@ -869,16 +860,16 @@ Idrovia da Ferrara a Porto Garibaldi
 [Canale Padova-Venezia]
 Po Grande da Volta Grimana alla sua foce
 
-I tratti di idrovie E che non esistono attualmente, ma che figurano in appropriati piani di
+* I tratti di idrovie E che non esistono attualmente, ma che figurano in appropriati piani di
 sviluppo delle infrastrutture sono indicati fra parentesi […].
 
-13
+12
 
 0.747.207
 
-Navigazione
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-Allegato II11
+Allegato II10
 
 Porti di navigazione interna d’importanza internazionale
 Numerazione dei porti di navigazione interna d’importanza
@@ -888,7 +879,7 @@ un trattino e da un numero di due cifre che indica il porto su tale idrovia e ch
 aumenta da ovest ad est e da nord a sud; il numero è preceduto dalla lettera «P». I
 porti privati appartenenti a aziende sono indicati con un asterisco (*).
 
-Lista dei porti di navigazione interna d’importanza internazionale
+Elenco dei porti di navigazione interna d’importanza internazionale
 P 01-01
 P 01-01-01
 P 01-02
@@ -911,13 +902,8 @@ P 01-09quinquies
 P 01-09sexies
 P 01-10
 P 01-10bis
-P 01-10ter
-P 01-10quater
-P 01-11
 
-11
-
-14
+10
 
 Dunkerque (canale Dunkerque-Valenciennes, 20,5 km)
 Overpelt (Kanaal Bocholt-Herentals, 14,8 km)
@@ -941,18 +927,21 @@ Cuijk (Maas, 167,0 km)
 Grave (Maas, 174,0 km)
 Oss (Maas, 193,0 km)
 Maasdriel (Maas, 212,0 km)
-Waalwijk (Bergsche Maas, 236,0 km)
-Geertruidenberg (Bergsche Maas, 251,0 km)
-Dordrecht (Mervede, 974,4 km)
 
-Acc. modificato in occasione della 52a sessione del Gruppo di lavoro per il trasporto per
+Modificato in occasione della 52a sessione del Gruppo di lavoro per il trasporto per
 idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenutasi a
-Ginevra dal 13 al 15 ott. 2008 (RU 2009 7109) ed il 12 ott. 2012 in occasione della 56a
-sessione tenutasi dal 10 al 12 ott. 2012, in vigore per le Parti dal 15 ott. 2013 (RU 2014
-1379).
+Ginevra dal 13 al 15 ott. 2008 (RU 2009 7109), il 12 ott. 2012 in occasione della 56a sessione tenutasi dal 10 al 12 ott. 2012 (RU 2014 1379) ed il 6 ott. 2017 in occasione della
+61a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica
+per l’Europa delle Nazioni Unite a Ginevra, tenutasi dal 4 al 6 ott. 2017, con effetto per le
+Parti dal 6 nov. 2018 (RU 2019 381).
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+13
 
+0.747.207
+
+P 01-10ter
+P 01-10quater
+P 01-11
 P 01-12
 P 01-13
 P 01-14
@@ -973,6 +962,7 @@ P 04-03bis
 P 04-04
 P 04-05
 P 05-01
+P 05-01-01
 P 05-02
 P 05-03
 P 05-04
@@ -990,15 +980,14 @@ P 10-01-03
 P 10-01-04
 P 10-01-05
 P 10-01-06
-P 10-01-07
-P 10-02
-P 10-02bis
-P 10-02ter
-P 10-03
-P 10-03-01
 
-0.747.207
+14
 
+Navigazione
+
+Waalwijk (Bergsche Maas, 236,0 km)
+Geertruidenberg (Bergsche Maas, 251,0 km)
+Dordrecht (Mervede, 974,4 km)
 Zwijndrecht (Oude Maas, 980,6 km)
 Vlaardingen (Nieuwe Waterweg, 1010,5 km)
 Maassluis (Nieuwe Waterweg, 1018,7 km)
@@ -1019,6 +1008,7 @@ Willebroek (canale Bruxelles-Schelde, 61,3 km)*
 Grimbergen (canale Bruxelles-Rupel, 12,2 km)
 Bruxelles (canale Bruxelles-Rupel, 62,0 km)
 Avelgem (Bovenschelde, 35,7 km)
+Bossuit Kortrijk (Bossuit – Canale di Kortrijk, 7,6 km)
 Melle (Boven-Zeeschelde, 9,9 km)
 Meerhout (Albertkanaal, 80,7 km)
 Ham (Albertkanaal, 73,7 km)
@@ -1036,17 +1026,15 @@ August Victoria* (Wesel-Datteln-Kanal, 39,0 km)
 Lünen (Datteln-Hamm-Kanal, 11,0 km)
 Berkamen* (Datteln-Hamm-Kanal, 22,0 km)
 Hamm (Datteln-Hamm-Kanal, 34,0 km)
-Schmehausen* (Datteln-Hamm-Kanal, 47,0 km)
-Albasserdam (Noord, 981,1 km)
-Gorinchem (Merwede, 956,0 km)
-Zaltbommel (Waal, 935,0 km)
-Tiel (Waal, 914,6 km)
-Essen (Rhein-Herne-Kanal, 16,0 km)
 
-15
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-0.747.207
-
+P 10-01-07
+P 10-02
+P 10-02bis
+P 10-02ter
+P 10-03
+P 10-03-01
 P 10-03-02
 P 10-03-03
 P 10-03-04
@@ -1081,19 +1069,15 @@ P 10-22
 P 10-23
 P 10-24
 P 10-25
-P 10-26
-P 10-27
-P 10-28
-P 10-29
-P 10-30
-P 10-31
-P 10-32
-P 10-33
 
-16
+0.747.207
 
-Navigazione
-
+Schmehausen* (Datteln-Hamm-Kanal, 47,0 km)
+Albasserdam (Noord, 981,1 km)
+Gorinchem (Merwede, 956,0 km)
+Zaltbommel (Waal, 935,0 km)
+Tiel (Waal, 914,6 km)
+Essen (Rhein-Herne-Kanal, 16,0 km)
 Coelln-Neuessen* (Rhein-Herne-Kanal, 17,0 km)
 Ruhr-Oel* (Rhein-Herne-Kanal, 22,0 km)
 Gelsenkirchen (Rhein-Herne Kanal, 24,0 km)
@@ -1129,17 +1113,19 @@ Neuwied (Reno, 606,0 km)
 Bendorf (Reno, 599,0 km)
 Coblenza (Reno, 596,0 km)
 Bingen (Reno, 527,0 km)
-Wiesbaden (Reno, 500,0 km)
-Gernsheim (Reno, 462,0 km)
-Worms (Reno, 444,0 km)
-Mannheim (Reno, 424,0 km)
-Ludwigshafen (Reno, 420,0 km)
-Speyer (Reno, 400,0 km)
-Germersheim (Reno, 385,0 km)
-Wörth (Reno, 366,0 km)
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+15
 
+0.747.207
+
+P 10-26
+P 10-27
+P 10-28
+P 10-29
+P 10-30
+P 10-31
+P 10-32
+P 10-33
 P 10-34
 P 10-35
 P 10-36
@@ -1172,19 +1158,19 @@ P 14-02
 P 14-03
 P 14-04
 P 15-01
-P 15-01bis
-P 15-01-01
-P 15-02
-P 15-02bis
-P 15-02ter
-P 15-03
-P 15-04
-P 15-05
-P 15-06
-P 20-01
 
-0.747.207
+16
 
+Navigazione
+
+Wiesbaden (Reno, 500,0 km)
+Gernsheim (Reno, 462,0 km)
+Worms (Reno, 444,0 km)
+Mannheim (Reno, 424,0 km)
+Ludwigshafen (Reno, 420,0 km)
+Speyer (Reno, 400,0 km)
+Germersheim (Reno, 385,0 km)
+Wörth (Reno, 366,0 km)
 Karlsruhe (Reno, 360,0 km)
 Kehl (Reno, 297,0 km)
 Strasburgo (Reno, 296,0 km)
@@ -1218,21 +1204,19 @@ Nordenham (Weser, 54,0–64,0 km)
 Brake (Weser, 41,0 km)
 Brema (Weser, 4,0–8,0 km)
 Almere (IJsselmeer, 15,0 km)
-Lelystad (IJsselmeer, 32,0 km)
-Leeuwarden (Haringsmakanaal, 23,7 km)
-Lemmer (Prinses Margarietkanaal, 90,5 km)
-Sneek (Prinses Margrietkanaal, 43,7 km)
-Zuidhorn (Van Starckenborghkanaal, 15,0 km)
-Groningen (Van Starkenborghkanaal, 7,0 km)
-Emden (Ems, 41,0 km)
-Leer (Ems, 14,0 km)
-Oldenburg* (Hunte, 0,0–5,0 km)
-Cuxhaven (Elba, 724,0 km)1
 
-17
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-0.747.207
-
+P 15-01bis
+P 15-01-01
+P 15-02
+P 15-02bis
+P 15-02ter
+P 15-03
+P 15-04
+P 15-05
+P 15-06
+P 20-01
 P 20-02
 P 20-03
 P 20-04
@@ -1264,22 +1248,19 @@ P 40-01
 P 40-01-01
 P 40-02
 P 40-02-01
-P 40-02-02
-P 40-02-03
-P 40-03
-P 40-04
-P 40-04bis
-P 40-04ter
-P 40-05
-P 40-06
-P 40-07
-P 40-07bis
-P 40-08
 
-18
+0.747.207
 
-Navigazione
-
+Lelystad (IJsselmeer, 32,0 km)
+Leeuwarden (Haringsmakanaal, 23,7 km)
+Lemmer (Prinses Margarietkanaal, 90,5 km)
+Sneek (Prinses Margrietkanaal, 43,7 km)
+Zuidhorn (Van Starckenborghkanaal, 15,0 km)
+Groningen (Van Starkenborghkanaal, 7,0 km)
+Emden (Ems, 41,0 km)
+Leer (Ems, 14,0 km)
+Oldenburg* (Hunte, 0,0–5,0 km)
+Cuxhaven (Elba, 724,0 km)1
 Brunsbüttel (Elbehafen, 693,0 km)1
 Bützfleet* (Elba, 668,0 km)1
 Amburgo (Elba, 618,0–639,0 km)1
@@ -1311,22 +1292,22 @@ Gdansk (mare Baltico-foce della Vistola)
 Chernihiv (Desna, 194,5 km)
 Bydgoszcz (Vistola, 772,3 km e Brda, 2,0 km)
 Porto fluviale di Mykolaïv (Pivdenny Bouh, 40,0 km)
-Porto marittimo di Mykolaïv (Pivdenny Bouh, 35,0 km)
-Dnipro-Buhskiy (Pivdenny Bouh, 16,0 km)
-Brest (Mukhovets, 1,5 km)
-Pinsk (Pina, 9,0 km)
-Mikashevichi (Pripyat, 40,5 km e canale Mikashevichi, 7,0 km)
-Mozyr (Pripyat, 188,0 km)
-Kyiv (Dnipro, 856,0 km)
-Tcherkassy (Dnipro, 653,0 km)
-Krementchouk (Dnipro, 541,0 km)
-Impresa di estrazione e di trattamento di minerali di Poltava
-(Dnipro, 521,0 km)
-Dniprodzerjynsk (Dnipro, 429,0 km)
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+17
 
-P 40-08bis
+0.747.207
+
+P 40-02-02
+P 40-02-03
+P 40-03
+P 40-04
+P 40-04bis
+P 40-04ter
+P 40-05
+P 40-06
+P 40-07
+P 40-07bis
+P 40-08
 P 40-09
 P 40-10
 P 40-11
@@ -1335,8 +1316,10 @@ P 41-01
 P 41-02
 P 41-03
 P 41-04
+P 41-05
 P 50-01
 P 50-01-01
+P 50-01-02
 P 50-02
 P 50-02-01
 P 50-02-02
@@ -1351,10 +1334,59 @@ P 50-08
 P 50-09
 P 50-10
 P 50-11
-P 50-12
 P 60-01
 P 60-02
 P 60-02-01
+
+18
+
+Navigazione
+
+Porto marittimo di Mykolaïv (Pivdenny Bouh, 35,0 km)
+Dnipro-Buhskiy (Pivdenny Bouh, 16,0 km)
+Brest (Mukhovets, 1,5 km)
+Pinsk (Pina, 9,0 km)
+Mikashevichi (Pripyat, 40,5 km e canale Mikashevichi, 7,0 km)
+Mozyr (Pripyat, 188,0 km)
+Kyiv (Dnipro, 856,0 km)
+Cherkasy (Dnipro, 653,0 km)
+Krementchouk (Dnipro, 541,0 km)
+Impresa di estrazione e di trattamento di minerali di Poltavskyi
+(Dnipro, 521,0 km)
+Kamianske (Dnipro, 429,0 km)
+Dnipro (Dnipro, 393,0 km)
+Zaporijjia (Dnipro, 306,0 km)
+Nova Kakhovka (Dnipro, 94,0 km)
+Kherson (Dnipro, 28,0 km)
+Klaipeda, porto marittimo (baia di Kurshskiy)
+Nida (baia di Kurshskiy, 42,7 km)2
+Uostadvaris (foce del Nemunas)
+Kaunas (Nemunas, 209,0 km)
+Porto di svernamento di Kaunas (Nemunas, 210,0 km)
+San Pietroburgo, porto marittimo (Neva, 1397,0 km)3
+Perm (Kama, 2 260,0 km)
+Aguidel (Belaya, 1 786,3 km)
+Podporozhie (idrovia Volga-Baltico, 1 054,0 km)
+Porto Nord di Mosca, (Kanal imeni Moskvy, 46,0 km)
+Porto Ovest di Mosca, (Kanal imeni Moskvy, 32,0 km) 3
+Tver (Volga, 272,0 km)
+Porto Sud di Mosca, (Kanal imeni Moskvy, 0,0 km, fiume Moskva
+151,0 km, dalla confluenza con il fiume Oka)
+Cherepovets (idrovia Volga-Baltico, 540,0 km)
+Yaroslavl (Volga, 520,0 km)
+Nizhniy Novgorod (Volga, 905,0 km)
+Kazan (Volga, 1 311 km)
+Ulianovsk (Volga, 1 528,0 km)
+Samara (Volga, 1 738,0 km)
+Saratov (Volga, 2 165,0 km)
+Volgograd (Volga, 2 551,0 km)
+Astrakhan (Volga, 3 051,0 km, porto marittimo)
+Scheveningen (mare del Nord)
+Den Helder (mare del Nord)
+Siviglia (Guadalquivir, 80,0 km)
+
+Grandi idrovie d’importanza nazionale. Acc. europeo
+
 P 60-03
 P 60-04
 P 60-04-01
@@ -1368,57 +1400,6 @@ P 60-08
 P 60-08-01
 P 60-09
 P 60-10
-
-0.747.207
-
-Terminale di carico (Dnipro, 422,0 km)
-Dnipropetrovsk (Dnipro, 393,0 km)
-Zaporijia (Dnipro, 308,0 km)
-Nova Kakhovka (Dnipro, 96,0 km)
-Kherson (Dnipro, 28,0 km)
-Klaipeda, porto marittimo (baia di Kurshskiy)
-Nida (baia di Kurshskiy, 42,7 km)2
-Uostadvaris (Nemunas, 61,3 km)2
-Kaunas (Nemunas, 219,0 km)
-San Pietroburgo, porto marittimo (Neva, 1397,0 km)3
-Perm (Kama, 2 260,0 km)
-San Pietroburgo, porto fluviale (Neva, 1385,0 km)3
-Porto Nord di Mosca, (Kanal imeni Moskvy, 46,0 km)
-Porto Ovest di Mosca, (Kanal imeni Moskvy, 32,0 km)3
-Tver (Volga, 272,0 km)
-Porto Sud di Mosca, (Kanal imeni Moskvy, 0,0 km, Moskva River
-151,0 km, dalla confluenza con il fiume Oka)
-Podporozhie (idrovia Volga-Baltico, 1 054,0 km)
-Cherepovets (Idrovia Volga-Baltico, 540,0 km)3
-Yaroslavl (Volga, 520,0 km)3
-Nizhniy Novgorod (Volga, 905,0 km)
-Kazan (Volga, 1 311,0 km)
-Ulianovsk (Volga, 1 528,0 km)
-Samara (Volga, 1 738,0 km)
-Saratov (Volga, 2 165,0 km)
-Volgograd (Volga, 2 551,0 km)
-Astrakhan (Volga, 3 051,0 km, porto marittimo)
-Scheveningen (mare del Nord)
-Den Helder (mare del Nord)
-Siviglia (Guadalquivir, 80,0 km)
-Brunsbüttel (canale di Kiel, 2,0–5,0 km)
-Rendsburg (canale di Kiel, 62,0 km)
-Douro (Douro, 5,0 km)
-Sardoura (Douro, 49,0 km)
-Régua-Lamego (Douro, 101,0 km)
-Kiel (canale di Kiel, 96,0 km)
-Flensburg
-Bordeaux (Gironde e Garonne, 359,0 km)
-Wismar
-Rostock
-Nantes (Loire, 645,0 km)
-Stralsund
-Greifswald
-
-19
-
-0.747.207
-
 P 60-10-01
 P 60-11
 P 60-11-01
@@ -1446,26 +1427,22 @@ P 70-01-02
 P 70-02
 P 70-02-01
 P 70-03
-P 70-03-01
-P 70-03-02
-P 70-04
-P 70-04-01
-P 70-05
-P 70-06
-P 70-06-01
-P 70-07
-P 70-08
-P 70-08-01
-P 70-09
-P 70-10
-P 70-10-01
-P 70-10-02
-P 70-10-03
 
-20
+0.747.207
 
-Navigazione
-
+Brunsbüttel (canale di Kiel, 2,0–5,0 km)
+Rendsburg (canale di Kiel, 62,0 km)
+Douro (Douro, 5,0 km)
+Sardoura (Douro, 49,0 km)
+Régua-Lamego (Douro, 101,0 km)
+Kiel (canale di Kiel, 96,0 km)
+Flensburg
+Bordeaux (Gironde e Garonne, 359,0 km)
+Wismar
+Rostock
+Nantes (Loire, 645,0 km)
+Stralsund
+Greifswald
 Harlingen (mare di Wadden)
 Sventoji (mare Baltico)
 Mustola (39,0 km dalla foce del canale di Saimaa)
@@ -1494,24 +1471,28 @@ Alphen aan den Rijn (Oude Rijn, 39,5 km)
 Enschede (Twentekanaal, 49,8 km)
 Osnabrück (Stichkanal, 13,0 km)
 Ibbenbüren (Mittellandkanal, 5,0 km)
-Almelo (Zijkanaal, 17,6 km)
-Almelo (Zijkanaal, 17,6 km)
-Minden (Mittellandkanal, 100,0–104,0 km)
-Hannover-Linden (Stichkanal, 11,0 km)
-Hannover (Mittellandkanal, 155,0–159,0 km)
-Mehrum* (Mittellandkanal, 194,0 km)
-Hildesheim (Stichkanal, 15,0 km)
-Braunschweig (Mittellandkanal, 220,0 km)
-Braunschweig/Thune* (Mittellandkanal, 223,0 km)
-Salzgitter (Stichkanal, 15,0 km)
-Haldensleben (Mittellandkanal, 301,0 km)
-Niegripp* (Elba-Havel-Kanal, 330,0 km)
-Terminale merci* (ramo della Spree à 0,0 km)
-Nonnendamm (Spree, 2,0 km)
-Centrale elettrica di Reuter* (Spree, 3,0 km)
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+19
 
+0.747.207
+
+Navigazione
+
+P 70-03-01
+P 70-03-02
+P 70-04
+P 70-04-01
+P 70-05
+P 70-06
+P 70-06-01
+P 70-07
+P 70-08
+P 70-08-01
+P 70-09
+P 70-10
+P 70-10-01
+P 70-10-02
+P 70-10-03
 P 70-10-04
 P 70-10-05
 P 70-10-06
@@ -1539,19 +1520,21 @@ P 80-03
 P 80-04
 P 80-04-01
 
-P 80-05
-P 80-06
-P 80-06-01
-P 80-07
-P 80-08
-P 80-08-01
-P 80-09
-P 80-09-01
-P 80-09-02
-P 80-09-03
-
-0.747.207
-
+Almelo (Zijkanaal, 17,6 km)
+Almelo (Zijkanaal, 17,6 km)
+Minden (Mittellandkanal, 100,0–104,0 km)
+Hannover-Linden (Stichkanal, 11,0 km)
+Hannover (Mittellandkanal, 155,0–159,0 km)
+Mehrum* (Mittellandkanal, 194,0 km)
+Hildesheim (Stichkanal, 15,0 km)
+Braunschweig (Mittellandkanal, 220,0 km)
+Braunschweig/Thune* (Mittellandkanal, 223,0 km)
+Salzgitter (Stichkanal, 15,0 km)
+Haldensleben (Mittellandkanal, 301,0 km)
+Niegripp* (Elba-Havel-Kanal, 330,0 km)
+Terminale merci* (ramo della Spree à 0,0 km)
+Nonnendamm (Spree, 2,0 km)
+Centrale elettrica di Reuter* (Spree, 3,0 km)
 Centrale elettrica di Charlottenburg* (Spree, 8,0 km)
 Porto ovest di Berlino (Westhafenkanal, 3,0 km)
 Porto est di Berlino (Spree, 21,0 km)
@@ -1579,30 +1562,21 @@ Conflans (Senna, 239,0 km)
 Frouard (Mosella, 346,5 km)
 Porto autonomo di Parigi:
 Gennevilliers (Senna, 194,7 km);
-Bonneuil-Vigneux (Senna, 169,7 km);
-Evry (Senna, 137,8 km);
-Melun (Senna, 110,0 km);
-Limay-Porcheville (Senna,109,0 km);
-Montereau (Senna, 67,4 km);
-Nanterre (Senna, 39,4 km);
-Bruyères-sur-Oise (Oise, 96,9 km);
-St. Ouen-l’Aumône (Oise, 119,2 km);
-Lagny (Marne, 149,8 km).
-Metz (Mosella, 297,0–294,0 km)
-Mondelange-Richemont (Mosella, 279,5–277,9 km)
-Dillingen (Sarre, 59,0 km)
-Thionville-Illange (Mosella, 271,9–270,1 km)
-Mertert (Mosella, 208,0 km)
-Osijek (Drava, 14,0 km)
-Trier (Mosella, 184,0 km)
-Ismaïl (braccio Danubio-Kilia, 93,0 km)
-Kilia (braccio Danubio-Kilia, 47,0 km)
-Oust-Dunaïsk (braccio Danubio-Kilia, 1,0 km)
 
-21
+20
 
-0.747.207
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
+P 80-05
+P 80-06
+P 80-06-01
+P 80-07
+P 80-08
+P 80-08-01
+P 80-09
+P 80-09-01
+P 80-09-02
+P 80-09-03
 P 80-10
 P 80-11
 P 80-12
@@ -1627,30 +1601,28 @@ P 80-28
 P 80-29
 P 80-30
 P 80-31
-P 80-32
-P 80-33
-P 80-34
-P 80-35
-P 80-36
-P 80-37
-P 80-38
-P 80-39
-P 80-40
-P 80-41
-P 80-42
-P 80-43
-P 80-44
-P 80-45
-P 80-46
-P 80-46bis
-P 80-47
-P 80-47bis
-P 80-47ter
 
-22
+0.747.207
 
-Navigazione
-
+Bonneuil-Vigneux (Senna, 169,7 km);
+Evry (Senna, 137,8 km);
+Melun (Senna, 110,0 km);
+Limay-Porcheville (Senna,109,0 km);
+Montereau (Senna, 67,4 km);
+Nanterre (Senna, 39,4 km);
+Bruyères-sur-Oise (Oise, 96,9 km);
+St. Ouen-l’Aumône (Oise, 119,2 km);
+Lagny (Marne, 149,8 km).
+Metz (Mosella, 297,0–294,0 km)
+Mondelange-Richemont (Mosella, 279,5–277,9 km)
+Dillingen (Sarre, 59,0 km)
+Thionville-Illange (Mosella, 271,9–270,1 km)
+Mertert (Mosella, 208,0 km)
+Osijek (Drava, 14,0 km)
+Trier (Mosella, 184,0 km)
+Izmail (braccio Danubio – Kiliiske, 93,0 km)
+Kilia (braccio Danubio – Kiliiske, 47,0 km)
+Oust-Dunaïsk (braccio Danubio − Kiliiske, 1,0 km) 4
 Bingen (Reno, 527,0 km)
 Wiesbaden (Reno, 500,0 km)
 Mainz (Reno, 500,0 km)
@@ -1675,28 +1647,30 @@ Bamberg (Canale Meno-Danubio, 3,0 km)
 Erlangen (Canale Meno-Danubio, 46,0 km)
 Nürnberg (Canale Meno-Danubio, 72,0 km)
 Regensburg (Danubio, 2370,0–2378,0 km)
-Deggendorf* (Danubio, 2281,0–2284,0 km)
-Linz (Danubio, 2128,2–2130,6 km)
-Linz-Vöest* (Danubio, 2127,2 km)
-Enns-Ennsdorf (Danubio, 2111,8 km)
-Krems (Danubio, 2001,5 km)
-Vienna (Danubio, 1916,8–1920,2 km)
-Bratislava (Danubio, 1867,0 km)
-Györ-Gönyu (Danubio, 1807,0 km)
-Komarno (Danubio, 1767,1 km)
-Štúrovo (Danubio, 1722,0 km)
-Budapest (Danubio, 1640,0 km)
-Szàzhalombatta (Danubio, 1618,7 km)
-Dunaujvaros (Danubio, 1579,0 km)
-Dunaföldvàr (Danubio, 1563,0 km)
-Baja (Danubio, 1480,0 km)
-Apatin (Danubio, 1401,5 km)
-Vukovar (Danubio, 1333,1 km)
-Bačka Palanka (Danubio, 1295,0 km)
-Novi Sad (Danubio, 1253,5 km)
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+21
 
+0.747.207
+
+P 80-32
+P 80-33
+P 80-34
+P 80-35
+P 80-36
+P 80-37
+P 80-38
+P 80-39
+P 80-40
+P 80-41
+P 80-42
+P 80-43
+P 80-44
+P 80-45
+P 80-46
+P 80-46bis
+P 80-47
+P 80-47bis
+P 80-47ter
 P 80-48
 P 80-48bis
 P 80-49
@@ -1719,30 +1693,30 @@ P 80-61
 P 80-62
 P 80-63
 P 80-64
-P 80-01-02
-P 80-09-03
-P 81-01
-P 81-02
-P 81-03
-P 81-04
-P 81-05
-P 81-06
-P 81-07
-P 81-08
-P 81-09
-P 81-10
-P 81-11
-P 81-12
-P 90-01
-P 90-02
-P 90-03
-P 90-03-01
-P 90-03-02
-P 90-04
-P 90-05
 
-0.747.207
+22
 
+Navigazione
+
+Deggendorf* (Danubio, 2281,0–2284,0 km)
+Linz (Danubio, 2128,2–2130,6 km)
+Linz-Vöest* (Danubio, 2127,2 km)
+Enns-Ennsdorf (Danubio, 2111,8 km)
+Krems (Danubio, 2001,5 km)
+Vienna (Danubio, 1916,8–1920,2 km)
+Bratislava (Danubio, 1867,0 km)
+Györ-Gönyu (Danubio, 1807,0 km)
+Komarno (Danubio, 1767,1 km)
+Štúrovo (Danubio, 1722,0 km)
+Budapest (Danubio, 1640,0 km)
+Szàzhalombatta (Danubio, 1618,7 km)
+Dunaujvaros (Danubio, 1579,0 km)
+Dunaföldvàr (Danubio, 1563,0 km)
+Baja (Danubio, 1480,0 km)
+Apatin (Danubio, 1401,5 km)
+Vukovar (Danubio, 1333,1 km)
+Bačka Palanka (Danubio, 1295,0 km)
+Novi Sad (Danubio, 1253,5 km)
 Beograd (Danubio, 1170,0 km)
 Pančevo (Danubio, 1152,8 km)
 Smederevo (Danubio, 1116,3 km)
@@ -1765,32 +1739,30 @@ Galati (Danubio, 76,0 Mm − 160,0 km)
 Giurgiulesti (Danubio, 133,0 km)
 Réni (Danubio, 128,0 km)
 Tulcea (Danubio, 34,0 Mm–42,0 Mm)
-Senta (Tisza, 122,0 km)
-Oust-Dunaïsk (braccio Danubio-Kilia, 1,0 km)
-Sala (Vah)
-Sered (Vah)
-Hlohovec (Vah)
-Piestany (Vah)
-Nove mesto nad Vahom (Vah)
-Trencin (Vah)
-Dubnica (Vah)
-Puchov (Vah)
-Povazska Bystrica (Vah)
-Zilina (Vah)
-Cadca (collegamento Vah-Oder)
-Čadca (collegamento Váh – Oder, … km)4
-Taganrog, porto marittimo (baia di Taganrog)
-Eysk, porto marittimo (baia di Taganrog)
-Azov, porto marittimo (Don, 3168,0 km)
-Belgorod Dnestrovskiy (foce del Dnestr)
-Bender (Nistru, 228,0 km)
-Rostov, porto marittimo (Don, 3134,0 km)
-Oust-Donetsk (Severskiy Donets, 5,0 km dalla foce)
 
-23
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-0.747.207
-
+P 80-01-02
+P 80-09-03
+P 81-01
+P 81-02
+P 81-03
+P 81-04
+P 81-05
+P 81-06
+P 81-07
+P 81-08
+P 81-09
+P 81-10
+P 81-11
+P 81-12
+P 90-01
+P 90-02
+P 90-03
+P 90-03-01
+P 90-03-02
+P 90-04
+P 90-05
 P 91-01
 P 91-01-01
 P 91-01-02
@@ -1810,37 +1782,34 @@ P 91-03-08
 P 91-04
 P 91-04-01
 P 91-04-02
-P 91-04-03
-P 91-04-04
-P 91-04bis
-P 91-04ter
-P 91-05
-P 91-05bis
-P 91-05ter
-P 91-06
-P 91-06-01
-P 91-07
-P 91-08
-P 91-09
-P 91-10
-P 91-11
-P 91-12
-*
-1
 
-2
-3
-4
-5
+0.747.207
 
-24
-
-Navigazione
-
-Terminale di Milano (canale Milano-Po, 0,0 km)5
+Senta (Tisza, 122,0 km)
+Oust-Dunaïsk (braccio Danubio-Kilia, 1,0 km)
+Sala (Vah)
+Sered (Vah)
+Hlohovec (Vah)
+Piestany (Vah)
+Nove mesto nad Vahom (Vah)
+Trencin (Vah)
+Dubnica (Vah)
+Puchov (Vah)
+Povazska Bystrica (Vah)
+Zilina (Vah)
+Cadca (collegamento Vah-Oder)
+Čadca (collegamento Váh – Oder, … km)5
+Taganrog, porto marittimo (baia di Taganrog)
+Eysk, porto marittimo (baia di Taganrog)
+Azov, porto marittimo (Don, 3168,0 km)
+Bilhorod-Dnistrovskyi (foce del Dnestr)
+Bender (Nistru, 228,0 km)
+Rostov, porto marittimo (Don, 3134,0 km)
+Oust-Donetsk (Severskiy Donets, 5,0 km dalla foce)
+Terminale di Milano (canale Milano-Po, 0,0 km)6
 Mantova (Idrovia Fissero-Tartaro-Canalbianco, 0,0 km)
-Ostiglia (Idrovia Fissero-Tartaro-Canalbianco, 30,0 km)5
-Lodi (canale Milano-Po, 20,0 km del Terminale di Milano)5
+Ostiglia (Idrovia Fissero-Tartaro-Canalbianco, 30,0 km)6
+Lodi (canale Milano-Po, 20,0 km del Terminale di Milano)6
 Piacenza (Po, 35,0 km da Conca di Cremona)
 Pavia (Ticino, 98,0 km da Conca di Cremona)
 Casale Monferrato (Po, 183,0 km da Conca di Cremona)
@@ -1857,6 +1826,29 @@ Porto Levante* (foce del Po di Levante)
 Cremona (canale Milano-Po, 55,0 km dal Terminale di Milano)
 Ferrara (canale Ferrara-Porto Garibaldi)
 Ferrara S. Giovanni Ostellato (canale Ferrara-Porto Garibaldi)
+
+23
+
+0.747.207
+
+P 91-04-03
+P 91-04-04
+P 91-04bis
+P 91-04ter
+P 91-05
+P 91-05bis
+P 91-05ter
+P 91-06
+P 91-06-01
+P 91-07
+P 91-08
+P 91-09
+P 91-10
+P 91-11
+P 91-12
+
+Navigazione
+
 Garibaldi (idrovia di Ferrara, 80,0 km da Ferrara)
 Ravenna
 Cremona-Casalmaggiore (Po)
@@ -1873,35 +1865,31 @@ Nogaro (via laterale di Veneta, 355,0 km del Terminale di Milano)
 Monfalcone (via laterale di Veneta, 410,0 km del Terminale di Milano)
 Trieste (mare Adriatico)
 
-I porti privati appartenenti a aziende sono indicati con un asterisco (*)
-Le distanze relative ai porti situati sull’Elba sono misurate come segue: in Germania,
-dalla frontiera germano-ceca cominciando da 0,0 km e nella Repubblica ceca dalla
-frontiera germano-ceca cominciando da 726,15 km, per evitare che le distanze misurate
-ricorrano in entrambi i Paesi interessati.
-La distanza dai porti lituani è misurata a partire dal porto marittimo di Klaipeda.
-Distanza dal porto sud di Mosca.
-Costruzione prevista.
-In costruzione o in previsione.
+* I porti privati appartenenti a aziende sono indicati con un asterisco (*)
+1 Le distanze relative ai porti situati sull’Elba sono misurate come segue: in Germania, dalla
+frontiera germano-ceca cominciando da 0,0 km e nella Repubblica ceca dalla frontiera
+germano-ceca cominciando da 726,15 km, per evitare che le distanze misurate ricorrano in
+entrambi i Paesi interessati.
+2 La distanza dai porti lituani è misurata a partire dal porto marittimo di Klaipeda.
+3 Distanza dal porto sud di Mosca.
+4 Navigazione vietata nel bacino del porto.
+5 Costruzione prevista.
+6 In costruzione o in previsione.
+
+24
 
 Grandi idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
-
-25
-
-0.747.207
-
-Navigazione
-
-Allegato III12
+Allegato III11
 
 Caratteristiche tecniche ed esercizio delle idrovie d’importanza
 internazionale
 a) Caratteristiche tecniche delle idrovie E
 Le principali caratteristiche tecniche delle idrovie E sono generalmente conformi
 alla classificazione delle idrovie interne europee di cui nella tabella 1.
-Per valutare le diverse idrovie E, ci si fonda sulle caratteristiche delle classi da IV
-a VII tenendo conto dei principi seguenti:
+Per valutare le diverse idrovie E, ci si fonda sulle caratteristiche delle classi da IV a
+VII tenendo conto dei principi seguenti:
 i)
 
 la classe dell’idrovia è determinata dalle dimensioni orizzontali dei semoventi, delle chiatte e dei convogli spinti e principalmente dalla dimensione
@@ -1923,7 +1911,7 @@ v)
 in caso di ammodernamento delle idrovie esistenti e in caso di costruzione di
 nuove idrovie, si dovrebbe sempre tenere conto di un aumento della dimensione dei battelli e dei convogli;
 
-vi) onde migliorare l’efficacia del trasporto per contenitori, si dovrebbe provvedere ad offrire la maggior altezza libera possibile sotto i ponti conformemente alla nota 4 della tabella 1;13
+vi) onde migliorare l’efficacia del trasporto per contenitori, si dovrebbe provvedere ad offrire la maggior altezza libera possibile sotto i ponti conformemente alla nota 4 della tabella 1;12
 vii) le idrovie su cui si prevede un importante traffico di contenitori o rimorchi
 dovrebbero almeno soddisfare le condizioni della classe Vb. Si potrebbe
 parimenti prevedere un aumento dal 7 al 10 per cento della larghezza di
@@ -1931,26 +1919,25 @@ parimenti prevedere un aumento dal 7 al 10 per cento della larghezza di
 oltre per tener conto dell’evoluzione futura delle dimensioni dei contenitori e
 facilitare il trasporto dei rimorchi;
 
+11
+
 12
-
-13
-
-26
 
 Acc. modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
 per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra,
 dal 18 al 20 ott. 2005, con effetto per le Parti dal 29 nov. 2006.
 Se tuttavia la proporzione di contenitori vuoti trasportati su ogni battello supera il 50 per
-cento, occorrerebbe prevedere di aumentare l’altezza libera minima sotto i ponti ad un
-valore superiore a quello indicato nella nota 4.
+cento, occorrerebbe prevedere di aumentare l’altezza libera minima sotto i ponti ad un valore superiore a quello indicato nella nota 4.
 
-Grandi idrovie d’importanza nazionale. Acc. europeo
+25
 
 0.747.207
 
+Navigazione
+
 viii) sulle idrovie con livello d’acqua variabile, il valore raccomandato del tirante
 d’acqua dovrebbe corrispondere a quello raggiunto o superato in media
-240 giorni all’anno (o il 60 per cento del periodo di navigazione).14 Il valore
+240 giorni all’anno (o il 60 per cento del periodo di navigazione).13 Il valore
 dell’altezza libera raccomandata sotto i ponti (5,25 m, 7,00 o 9,10 m)
 dovrebbe essere mantenuto per il livello di navigazione più alto per quanto
 possibile ed economicamente fattibile;
@@ -1977,20 +1964,19 @@ i battelli della navigazione interna larghi 11,4 m e lunghi 110 m circa devono p
 trasportare contenitori su tre o più livelli; se tale non è il caso, si dovrebbe autorizzare una lunghezza massima di 185 m per i convogli spinti, nel qual caso questi ultimi
 dovrebbero poter trasportare contenitori su due livelli.
 
-14
+13
+
+26
 
 Tuttavia, per i tratti a monte dei corsi d’acqua naturali caratterizzati da livelli d’acqua
 variabili, direttamente e strettamente dipendenti dalle condizioni climatiche, si raccomanda di prendere come riferimento un periodo medio di almeno 300 giorni l’anno.
 
-27
-
 0.747.207
 
-Navigazione
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-Classifica delle idrovie interne d’importanza internazionale15
-Tipo
-di
+Classifica delle idrovie interne d’importanza internazionale14
+Tipo di
 idrovia
 
 Classe
@@ -2006,13 +1992,14 @@ internazionale
 
 1
 
-28
+Pescaggio6)
 
-Lunghezza Larghezza
-massima
-massima
+Tonnellaggio
 
-Tipo di convoglio: caratteristiche generali
+Lunghezza
+
+Larghezza
+
 Pescaggio6)
 
 Tonnellaggio
@@ -2025,7 +2012,25 @@ d (m)
 
 T (t)
 
-2
+H (m)
+
+9
+
+10
+
+11
+
+12
+
+13
+
+L (m)
+
+B (m)
+
+d (m)
+
+T (t)
 
 3
 
@@ -2048,51 +2053,6 @@ Welker
 
 2,50
 
-Va
-
-Grandi
-95–110
-battelli
-del Reno
-
-11,4
-
-2,50–
-2,80
-
-Lunghezza
-
-Larghezza
-
-Pescaggio6)
-
-Tonnellaggio
-
-Altezza
-minima
-sotto i
-ponti2)
-
-L (m)
-
-B (m)
-
-d (m)
-
-T (t)
-
-H (m)
-
-9
-
-10
-
-11
-
-12
-
-13
-
 1000–
 1500
 
@@ -2109,6 +2069,18 @@ H (m)
 5,25
 oppure
 7,004)
+
+Va
+
+Grandi
+95–110
+battelli
+del Reno
+
+11,4
+
+2,50–
+2,80
 
 1500–
 3000
@@ -2173,9 +2145,39 @@ oppure
 oppure
 9,104)
 
+270–
+2801)
+
+22,8
+
+2,50–
+4,50
+
+9 600–
+18 000
+
+9,104)
+
+Vlc
+
+27
+
+Tipo di convoglio: caratteristiche generali
+
+Lunghezza Larghezza
+massima
+massima
+
+Altezza
+minima
+sotto i
+ponti2)
+
+2
+
 Vlb
 
-15
+14
 
 Convogli spinti
 
@@ -2198,10 +2200,9 @@ sulle carte
 
 0.747.207
 
-Idrovie d’importanza nazionale. Acc. europeo
+Navigazione
 
-Tipo
-di
+Tipo di
 idrovia
 
 Classe
@@ -2223,6 +2224,13 @@ Denominazione
 2
 
 3
+
+VII
+
+Altezza
+minima
+sotto i
+ponti2)
 
 Lunghezza Larghezza
 massima
@@ -2276,34 +2284,6 @@ H (m)
 
 13
 
-9,104)
-
-8
-
-Vlc
-
-VII
-
-29
-
-Altezza
-minima
-sotto i
-ponti2)
-
-7)
-
-270–
-2801)
-
-22,8
-
-2,50–
-4,50
-
-9 600–
-18 000
-
 195–
 2001)
 
@@ -2327,19 +2307,26 @@ ponti2)
 14 500–
 27 000
 
-9,104)
+8
+
+7)
 
 Simboli grafici
 sulle carte
 
 14
 
-Navigazione
-
-0.747.207
+9,104)
 
 Note alla tabella 1
 1)
+
+28
+
+La prima cifra corrisponde alle condizioni attuali generali; la seconda tiene conto dell’evoluzione futura e, in casi particolari, delle condizioni attuali.
+
+Grandi idrovie d’importanza nazionale. Acc. europeo
+
 2)
 3)
 4)
@@ -2348,9 +2335,10 @@ Note alla tabella 1
 6)
 7)
 
-30
+29
 
-La prima cifra corrisponde alle condizioni attuali generali; la seconda tiene conto dell’evoluzione futura e, in casi particolari, delle condizioni attuali.
+0.747.207
+
 Tenuto conto di un margine di sicurezza di circa 0,30 m tra il punto più elevato della sovrastruttura del battello e del suo carico e un ponte.
 È tenuto conto dell’evoluzione futura eventuale del trasporto con rimorchi, del trasporto di contenitori e della navigazione fluvio-marittima.
 Altezza verificata per il trasporto di contenitori:
@@ -2364,9 +2352,9 @@ Il valore del tirante d’acqua per un’idrovia particolare dev’essere determ
 A volte, convogli composti di un numero maggiore di chiatte possono essere utilizzati su certe sezioni delle idrovie della classe VII. In tal caso, le dimensioni
 orizzontali possono superare i valori indicati nella tabella.
 
-Idrovie d’importanza nazionale. Acc. europeo
-
 0.747.207
+
+Navigazione
 
 b) Condizioni di esercizio delle idrovie E
 Le idrovie E dovrebbero soddisfare le seguenti condizioni d’esercizio fondamentali
@@ -2409,6 +2397,9 @@ c) Caratteristiche tecniche e di esercizio dei porti E
 La rete delle idrovie E è completata con un sistema di porti di navigazione interna
 d’importanza internazionale. Ogni porto E deve soddisfare le seguenti caratteristiche
 tecniche e di esercizio:
+
+30
+
 i)
 
 dev’essere situato su un’idrovia E;
@@ -2418,15 +2409,13 @@ ii)
 deve poter accogliere battelli o convogli spinti utilizzati su questa idrovia
 conformemente alla classe di quest’ultima;
 
-31
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
 
-Navigazione
-
 iii) dev’essere servito da strade o linee ferroviarie di grande importanza (preferibilmente facenti parte della rete delle strade internazionali e delle linee ferroviarie internazionali stabilita dall’Accordo europeo sulle grandi linee di
-traffico internazionale16 (AGR), dall’Accordo europeo sulle grandi linee ferroviarie internazionali17 (AGC) e dall’Accordo europeo sulle grandi linee di
-trasporto internazionale intermodale e sugli impianti connessi18 (AGTC);
+traffico internazionale15 (AGR), dall’Accordo europeo sulle grandi linee ferroviarie internazionali16 (AGC) e dall’Accordo europeo sulle grandi linee di
+trasporto internazionale intermodale e sugli impianti connessi17 (AGTC);
 iv) deve poter trattare un volume di merci di almeno 0,5 milioni di tonnellate
 all’anno;
 v)
@@ -2441,21 +2430,21 @@ internazionale;
 viii) per rispondere ai bisogni della protezione dell’ambiente, i porti d’importanza
 internazionale dovrebbero essere provvisti di impianti di ricezione delle scorie prodotte a bordo dei battelli.
 
+15
 16
 17
-18
-
-32
 
 RS 0.725.11
 Non pubblicato nella RU.
 RS 0.740.81
 
+31
+
 0.747.207
 
-Idrovie d’importanza nazionale. Acc. europeo
+Navigazione
 
-Campo d’applicazione il 7 luglio 201619
+Campo d’applicazione il 7 luglio 201618
 Stati partecipanti
 
 Ratifica
@@ -2565,16 +2554,10 @@ http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internaz
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Applicabile al Regno in Europa.
 
-19
+18
 
-RU 2007 7176, 2011 3145, 2016 2623.
+32
+
+RU 2007 7147, 2011 3145, 2016 2623.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
-
-33
-
-0.747.207
-
-34
-
-Navigazione
