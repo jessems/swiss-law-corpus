@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Europäisches Übereinkommen vom 19. Januar 1996 über die grossen Wasserstrassen von internationaler Bedeutung (AGN) (mit Anhängen)"
 short: "AGN"
 lang: "de"
-version: "2016-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20160707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20160707-de-pdf-a.pdf"
+version: "2018-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20181106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20181106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.207
 
-Übersetzung1
+Übersetzung
 
 Europäisches Übereinkommen
 über die grossen Wasserstrassen
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 19. Januar 1996
 Ratifikationsurkunde von der Schweiz hinterlegt am 21. August 1997
 In Kraft getreten für die Schweiz am 26. Juli 1999
 
-(Stand am 7. Juli 2016)
+(Stand am 6. November 2018)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit der Förderung und Entwicklung des internationalen Transportes auf den europäischen Wasserstrassen,
@@ -34,7 +34,7 @@ in der Überzeugung, dass es zur leistungsfähigeren und kundenfreundlicheren Ge
 Rahmenbedingungen zu schaffen, die einen abgestimmten Plan für den Ausbau, die
 Entwicklung und den Bau für ein Wasserstrassennetz von internationaler Bedeutung
 und der für den Betrieb erforderlichen Infrastruktur festlegen, welcher sich auf
-international vereinbarte Infrastruktur- und Nutzungsparameter stützt2,
+international vereinbarte Infrastruktur- und Nutzungsparameter stützt1,
 sind wie folgt übereingekommen:
 
 Art. 1
@@ -44,11 +44,9 @@ Bezeichnung des Netzes
 1. Die Vertragsparteien nehmen die Bestimmungen des vorliegenden Übereinkommens in der Form eines abgestimmten Entwicklungs-, und Bauplans eines Wasserstrassennetzes, nachstehend «Wasserstrassennetz von internationaler Bedeutung»
 oder «Wasserstrassennetz E» genannt, an in der Absicht, diese im Rahmen ihrer
 diesbezüglichen Programme auszuführen.
-
+Das Wasserstrassennetz E im Sinne dieses Übereinkommens besteht aus den Wasserstrassen und Küstenstrecken, die von Küstenmotorschiffen befahren werden,
 AS 2007 7147
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom
 18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
 
@@ -58,13 +56,12 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der ents
 
 Schifffahrt
 
-Das Wasserstrassennetz E im Sinne dieses Übereinkommens besteht aus den Wasserstrassen und Küstenstrecken, die von Küstenmotorschiffen befahren werden,
 sowie den Häfen von internationaler Bedeutung, die in den Anhängen I und II des
-vorliegenden Übereinkommens erwähnt sind3.
+vorliegenden Übereinkommens erwähnt sind2.
 2. Die Vertragsparteien treffen die erforderlichen Freihaltemassnahmen zum Schutz
 der Strecke, die für diejenigen Teile des Wasserstrassennetzes E geplant ist, die bis
 zum heutigen Zeitpunkt noch nicht existieren, jedoch Teil der Infrastrukturausbauprogramme sind, dies unter gebührender Berücksichtigung ihrer künftigen Parameter
-und so lange, bis ein Entscheid betreffend ihren Bau gefällt ist.4
+und so lange, bis ein Entscheid betreffend ihren Bau gefällt ist.3
 Art. 2
 
 Technische und wirtschaftliche Merkmale des Netzes
@@ -95,9 +92,9 @@ bei den Vereinten Nationen in Genf vom 1. Oktober 1996 bis 30. September 1997
 zur Unterzeichnung auf.
 2. Die Unterzeichnung erfolgt vorbehaltlich der Ratifikation, Annahme oder Genehmigung.
 
-3
+2
 
-4
+3
 
 2
 
@@ -142,7 +139,7 @@ Art. 9
 Grenzen der Anwendung des Übereinkommens
 
 1. Keine Bestimmung des vorliegenden Übereinkommens kann einer der Vertragsparteien verbieten, jederlei Massnahmen, die mit den Bestimmungen der Charta der
-Vereinten Nationen5 in Einklang sind und sich auf die Bedürfnisse der Situation
+Vereinten Nationen4 in Einklang sind und sich auf die Bedürfnisse der Situation
 beschränken, zu ergreifen, falls er diese für die innere oder äussere Sicherheit als
 notwendig erachtet.
 2. Solche Massnahmen, die zeitlich begrenzt sein müssen, sind dem Verwahrer
@@ -154,7 +151,7 @@ Beilegung von Streitigkeiten
 1. Streitigkeiten zwischen zwei oder mehreren Vertragspartnern, die die Auslegung
 oder die Anwendung des vorliegenden Übereinkommens betreffen und die von den
 betroffenen Vertragspartnern weder durch Verhandlungen noch durch andere Mittel
-beigelegt werden konnten, werden schiedsgerichtlich beglichen, falls eine der be5
+beigelegt werden konnten, werden schiedsgerichtlich beglichen, falls eine der be4
 
 SR 0.120
 
@@ -274,7 +271,7 @@ Art. 17
 Notifikationen und Mitteilungen des Verwalters
 
 Neben den in diesem Übereinkommen angegebenen Notifikationen und Mitteilungen nimmt der Generalsekretär der Vereinten Nationen die Aufgaben wahr, die in
-Teil VII des Wiener Übereinkommens vom 23. Mai 19696 über das Recht der Verträge niedergelegt sind.
+Teil VII des Wiener Übereinkommens vom 23. Mai 19695 über das Recht der Verträge niedergelegt sind.
 Art. 18
 
 Verbindlicher Wortlaut
@@ -284,7 +281,7 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Über
 Geschehen zu Genf am 19. Januar 1996.
 (Es folgen die Unterschriften)
 
-6
+5
 
 6
 
@@ -293,7 +290,7 @@ SR 0.111
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
-Anhang I7
+Anhang I6
 
 Wasserstrassen von internationaler Bedeutung
 Nummerierung der Wasserstrassen von internationaler Bedeutung
@@ -329,23 +326,24 @@ Zweige
 2
 
 E 01
-E 01-01
-
-7
-
-Beschreibung des Verkehrsweges*
 
 3
 
 Dünkirchen-Douai-Valenciennes-Condé-Pommerœul-MonsCharleroi-Namur-Lüttich-Maastricht, Moerdijk bis Rotterdam/
 Europoort über die Maas, die Kil, die Noord und die Nieuwe Maas
-Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-Maas
-Kanal
+E 01-01
 
-Geändert anlässlich der 52. Sitzung der Arbeitsgruppe für Wasserstrassentransport
-der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom
-13.‒15. Okt. 2008 (AS 2009 7109) und der 56. Sitzung vom 10.–12. Okt. 2012, in Kraft
-für die Vertragsparteien seit 15. Okt. 2013 (AS 2014 1379).
+6
+
+Beschreibung des Verkehrsweges*
+
+Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-Maas Kanal
+
+Geändert anlässlich der 52. Sitzung der Arbeitsgruppe für Wasserstrassentransport der
+Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 13.‒15. Okt.
+2008 (AS 2009 7109), der 56. Sitzung vom 10.–12. Okt. 2012 (AS 2014 1379) und der
+61. Sitzung vom 4.–6. Okt. 2017, in Kraft für die Vertragsparteien seit 6. Nov. 2018
+(AS 2019 381).
 
 7
 
@@ -398,13 +396,13 @@ den Kreiskanal von Gent
 
 E 04
 
-Vlissingen-Antwerpen-Rupel-Brüssel-Seneffe über Westerschelde, Boven-Zeeschelde, Rupel, den Brüssel-Rupel Kanal
-und den Charleroi-Brüssel Kanal
+Vlissingen-Antwerpen-Rupel-Brüssel-Seneffe über Westerschelde, Boven-Zeeschelde, Rupel, den Brüssel-Rupel Kanal und den
+Charleroi-Brüssel Kanal
 
 E 05
 
-[Compiègne-Escaut]-Valenciennes-Condé-Turnai-GentDendermonde-Antwerpen-Hasselt-Genk-Lüttich über die Oise,
-die Verbindung Seine-Nord, den Haut Escaut, Bovenschelde, den
+[Compiègne-Escaut]-Valenciennes-Condé-Turnai-Gent-Dendermonde-Antwerpen-Hasselt-Genk-Lüttich über die Oise, die
+Verbindung Seine-Nord, den Haut Escaut, Bovenschelde, den
 Kreiskanal von Gent, Boven-Zeeschelde und den Albert Kanal
 Bossuit-Kortrijk Kanal
 Peronnes-Pommerœul über den Nimy-Blaton-Peronnes Kanal
@@ -435,6 +433,8 @@ Rhein-Herne Kanal
 Rhone-Sète Verbindung
 Ruhr
 Rhone und St. Louis Kanal: Barcarain-Fos
+Neckar stromabwärts von Plochingen
+Rhein von Niffer nach Rheinfelden
 
 E 10-01
 E 10-02
@@ -442,15 +442,14 @@ E 10-03
 E 10-04
 E 10-05
 E 10-06
+E 10-07
+E 10-09
 
 8
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 Wasserstrassennummer E
-
-Beschreibung des Verkehrsweges*
-
 Hauptwasserstrassen
 
 Zweige
@@ -459,24 +458,18 @@ Zweige
 
 2
 
-3
-
-E 10-07
-E 10-09
-
-Neckar stromabwärts von Plochingen
-Rhein von Niffer nach Rheinfelden
-
 E 11
-
-E 12
-
 E 11-01
 E 11-02
+E 12
 E 12-02
 E 12-04
 
 0.747.207
+
+Beschreibung des Verkehrsweges*
+
+3
 
 Ijmuiden-Tiel den Nordsee Kanal und den Amsterdam-Rhein
 Kanal
@@ -534,16 +527,28 @@ Szczecin-Westoder-Hohensaaten-Friedrichsthaler Wasserstrasse
 
 E 40
 
-[Vistule von Gdansk nach Warschau-Brest]-Pinsk-Dnipro bis
-Kherson über Kiev
+[Wisła, von Gdansk nach Warschau-Brest]-Dneprovsko-Kanal
+von Buzkiy-Pina-Pinsk-Pripyat bis zur Mündung-Dnipro via Kiev
+bis Kherson
+Dnipro, von Nizhnie Zhary bis zur Mündung der Pripyat
+Pivdennyi Bouh bis Mykolaïv
 Desna von der Mündung bis nach Chernihiv
-Pivdenny Bouh bis Mykolaïv
 
 E 40-01
 E 40-02
+E 40-03
 E 41
 
 Klaipedabucht von Kurshskiy-Nemunas-Kaunas
+
+E 50
+
+St. Petersburg, über die Wasserstrasse baltische Volga bis
+Vytegra-Rybinsk-Volga von Rybinsk nach Astrakhan über Nijni
+Novgorod, Kazan und Volgograd
+Kamamündung bis Solikamsk
+
+E 50-01
 
 9
 
@@ -565,18 +570,15 @@ Zweige
 
 3
 
-E 50-01
+E 50-01-01
+
+Belaya, von der Mündung bis zum Erdöl-Terminal des AguidelKanals
+
 E 50-02
 E 50-02-02
 
-St. Petersburg, über die Wasserstrasse baltische Volga bis
-Vytegra-Rybinsk-Volga von Rybinsk nach Astrakhan über Nijni
-Novgorod, Kazan und Volgograd
-Kamamündung bis Solikamsk
 Rybinsk-Moskau
 Volga von Dubna nach Tver
-
-E 50
 
 E 60
 
@@ -604,6 +606,7 @@ E 60-06
 E 60-07
 E 60-08
 E 60-09
+E 60-10
 
 10
 
@@ -640,6 +643,7 @@ Fluss Göta
 Loire bis Nantes
 Küstenstrecke der schwedischen Ostküste entlang,
 Mälerensee inbegriffen
+Küstenstrecke beim Waddenmeer bis Harlingen
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
@@ -659,19 +663,17 @@ Zweige
 
 3
 
-E 60-10
 E 60-11
+E 60-11-02
+E 60-12
+E 60-14
 
-Küstenstrecke beim Waddenmeer bis Harlingen
 Küstenstrecke bis nach Finnland und nach Savonlinna-Iissalmi
 durch den Saima Kanal
 Von dem Zweig E 60-11 bis nach Joensuu-Nurmes
 Küstenstrecke bis Ems-Dollard
 Stralsund-Peenemünde-Wolgast-Szczecin
 
-E 60-11-02
-E 60-12
-E 60-14
 E 61
 
 Peena stromabwärts von Anklam
@@ -719,6 +721,8 @@ E 80-05
 E 80-06
 E 80-07
 E 80-08
+E 80-09
+E 80-10
 
 Le Havre-Conflans über den Kanal von Le Havre nach Tancarville, Seine und Oise [Compiègne-Toul], Mosel bis nach Koblenz,
 Rhein bis nach Mainz, Main bis nach Bamberg, Main-Donau
@@ -731,7 +735,9 @@ Seine von Conflans nach Nogent
 [Donau-Bukarest Kanal]
 Saar bis nach Saarbrücken
 Prut bis Ungheni
-Drava bis nach Osijek
+Drava bis nach Nemetin
+Donau – Kiliiske Flussarm
+[Donau-Sava Kanal von Vucovar nach Samac]
 
 E 71
 
@@ -757,18 +763,14 @@ Zweige
 
 3
 
-E 80-09
-E 80-10
 E 80-12
 E 80-14
 E 80-14-01
 E 80-16
 
-Donau-Kilia Flussarm
-[Donau-Sava Kanal von Vucovar nach Samac]
 Sava bis Sisak
 Donau-Schwarzes Meer Kanal
-Poarta Alba-Navodari Kanal
+Poarta Alba Kanal – Midia Navodari
 Donau-St. George Flussarm
 
 E 81
@@ -783,7 +785,8 @@ Rumäniens und der Ukraine entlang, der Südküste der Krim
 entlang bis zum Azov Meer, durch den Don bis Rostov-KalachVolgograd-Astrakhan sowie die einzig auf diesem Wege zugänglichen Wasserstrassen
 Küstenstrecke der Adria bis Triest
 Küstenstrecke Schwarzes Meer
-Dnestr von Belgorod Dnestrovskiy bis Bender
+Dnester, von Bilhorod-Dnistrovskyi bis zur Grenze zwischen der
+Ukraine und der Republik Moldova
 Küstenstrecke Kaspisches Meer
 
 E 90-01
@@ -800,9 +803,6 @@ E 91-03-02
 E 91-04
 E 91-05
 E 91-06
-*
-
-12
 
 [Mailand-Po Kanal], Po von Cremona bis Volta Grimana,
 Po-Brondolo Kanal und Seitenkanal von Veneta bis MonfalconeTriest
@@ -816,13 +816,15 @@ Wasserstrasse von Ferrara nach Porto Garibaldi
 [Padovakanal − Venedig]
 Po Grande von Volta Grimana bis zu seiner Mündung
 
-Noch inexistente Wasserstrassen E, die jedoch in die entsprechenden Pläne für den
-Ausbau der Infrastrukturen miteinbezogen wurden, sind in Klammern […].
+* Noch inexistente Wasserstrassen E, die jedoch in die entsprechenden Pläne für den Ausbau
+der Infrastrukturen miteinbezogen wurden, sind in Klammern […].
+
+12
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
-Anhang II8
+Anhang II7
 
 Binnenhäfen von internationaler Bedeutung
 Nummerierung der Binnenhäfen von internationaler Bedeutung
@@ -833,10 +835,13 @@ Nummern steht der Buchstabe P vor. Firmenzugehörige Privathäfen sind durch
 ein *) gekennzeichnet.
 Liste der Binnenhäfen von internationaler Bedeutung
 P 01-01
+P 01-01-01
 P 01-02
 P 01-02bis
 P 01-03
 P 01-03bis
+P 01-03-01
+P 01-03-02
 P 01-04
 P 01-04bis
 P 01-05
@@ -854,17 +859,16 @@ P 01-10bis
 P 01-10ter
 P 01-10quater
 P 01-11
-P 01-12
-P 01-13
-P 01-14
-P 01-01-01
-8
+7
 
 Dünkirchen (Dünkirchen-Valenciennes Kanal, 20,5 km)
+Overpelt (Bocholt-Herentals Kanal, 14,8 km)
 Charleroi (Sambre, 38,8 km)
 Charleroi (Kanal Charleroi−Brüssel, 5,6 km)
 Namur (Maas, 46,3 km)
 Namur (Maas, 54.5 km)
+’s-Hertogenbosch (Zuid-Willemsvaart, 4,0 km)
+Veghel (Zuid-Willemsvaart, 24,0 km)
 Lüttich (Maas, 113,7 km)
 Lüttich (Albertkanal, 9,6 km)
 Maastricht (Maas, 4,5 km)
@@ -882,26 +886,24 @@ Maasdriel (Maas, 212,0 km)
 Waalwijk (Bergsche Maas, 236,0 km)
 Geertruidenberg (Bergsche Maas, 251,0 km)
 Dordrecht (Mervede, 974,4 km)
-Zwijndrecht (Oude Maas, 980,6 km)
-Vlaardingen (Nieuwe Waterweg, 1010,5 km)
-Maassluis (Nieuwe Waterweg, 1018,7 km)
-Overpelt (Bocholt-Herentals Kanal, 14,8 km)
 
 Geändert anlässlich der 52. Sitzung der Arbeitsgruppe für Wasserstrassentransport
 der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom
-13.‒15. Okt. 2008 (AS 2009 7109) und der 56. Sitzung vom 10.–12. Okt. 2012, in Kraft
-für die Vertragsparteien seit 15. Okt. 2013 (AS 2014 1379).
+13.‒15. Okt. 2008 (AS 2009 7109), der 56. Sitzung vom 10.–12. Okt. 2012 (AS 2014
+1379) und der 61. Sitzung vom 4.–6. Okt. 2017, in Kraft für die Vertragsparteien seit
+6. Nov. 2018 (AS 2019 381).
 
 13
 
 0.747.207
 
-P 01-03-01
-P 01-03-02
+P 01-12
+P 01-13
+P 01-14
 P 02-01
 P 02-02
-P 02-03
 P 02-02-01
+P 02-03
 P 02-04-01
 P 02-04-02
 P 03-01
@@ -915,41 +917,41 @@ P 04-03bis
 P 04-04
 P 04-05
 P 05-01
+P 05-01-01
 P 05-02
 P 05-03
 P 05-04
+P 05-04-01
 P 05-05
 P 05-06
 P 05-07
 P 05-08
-P 05-04-01
 P 06-01
 P 06-02
 P 10-01
+P 10-01-01
+P 10-01-02
+P 10-01-03
+P 10-01-04
+P 10-01-05
+P 10-01-06
+P 10-01-07
 P 10-02
 P 10-02bis
 P 10-02ter
 P 10-03
-P 10-04
-P 10-05
-P 10-06
-P 10-07
-P 10-08
-P 10-09
-P 10-10
-P 10-11
-P 10-12
 
 14
 
 Schifffahrt
 
-’s-Hertogenbosch (Zuid-Willemsvaart, 4,0 km)
-Veghel (Zuid-Willemsvaart, 24,0 km)
+Zwijndrecht (Oude Maas, 980,6 km)
+Vlaardingen (Nieuwe Waterweg, 1010,5 km)
+Maassluis (Nieuwe Waterweg, 1018,7 km)
 Zeebrugge (Nordsee)
 Aalter (Ostende-Brügge-Gent Kanal, 22,5 km)
-Lille (Deûle, 42,0 km)
 Ostende (Nordsee)
+Lille (Deûle, 42,0 km)
 Roeselare (Leie-Roeselare Kanal, 0,5 km)
 Izegem (Leie-Roeselare Kanal, 6,4 km)
 Moerdijk (Hollands Diep), 986 km
@@ -963,33 +965,54 @@ Willebroek (Brüssel-Schelde Kanal, 61,3 km)*
 Grimbergen (Brüssel-Rupel Kanal, 12,2 km)
 Brüssel (Brüssel-Rupel Kanal, 62,0 km)
 Avelgem (Bovenschelde, 35,7 km)
+Bossuit Kortrijk (Bossuit – Kanal von Kortrijk, 7,6 km)
 Melle (Boven-Zeeschelde, 9,9 km)
 Meerhout (Albert Kanal, 80,7 km)
 Ham (Albert Kanal, 73,7 km)
+Aalst (Dender, 53,7 km)
 Hasselt (Albert Kanal, 51,5 km)
 Genk (Albert Kanal, 42,9 km)
 Zentrum und West (Schelde, 22,0 km)
 Centre und Ouest (Canal du Centre, 10,0 km)
-Aalst (Dender, 53,7 km)
 Antwerpen (Schelde, 102,9 km)
 Bergen op Zoom (Schelde-Rhein Verbindung, 1031,8 km)
 Rotterdam (Nieuwe Maas, 1002,5 km)
+Rhein-Lippe-Hafen* (Wesel-Datteln-Kanal, 1,0 km)
+Marl Hüls-AG* (Wesel-Datteln-Kanal, 38,0 km)
+August Victoria* (Wesel-Datteln-Kanal, 39,0 km)
+Lünen (Datteln-Hamm-Kanal, 11,0 km)
+Berkamen* (Datteln-Hamm-Kanal, 22,0 km)
+Hamm (Datteln-Hamm-Kanal, 34,0 km)
+Schmehausen* (Datteln-Hamm-Kanal, 47,0 km)
 Albasserdam (Noord, 981,1 km)
 Gorinchem (Merwede, 956,0 km)
 Zaltbommel (Waal, 935,0 km)
 Tiel (Waal, 914,6 km)
-Emmerich (Rhein, 852,0 km)
-Wesel (Rhein, 814,0 km)
-Rheinberg-Ossenberg* (Rhein, 806,0 km)
-Orsoy (Rhein, 794,0 km)
-Walsum-Nordhafen* (Rhein, 793,0 km)
-Walsum-Sud* (Rhein, 791,0 km)
-Schwelgern* (Rhein, 790,0 km)
-Homberg, Sachtleben* (Rhein, 774,0 km)
-Duisburg-Ruhrort Häfen (Rhein, 774,0 km)
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
+P 10-03-01
+P 10-03-02
+P 10-03-03
+P 10-03-04
+P 10-03-05
+P 10-04
+P 10-04-01
+P 10-05
+P 10-05-01
+P 10-06
+P 10-06-01
+P 10-07
+P 10-07-01
+P 10-07-02
+P 10-07-03
+P 10-08
+P 10-09
+P 10-09-01
+P 10-09-02
+P 10-10
+P 10-11
+P 10-12
 P 10-13
 P 10-14
 P 10-15
@@ -1011,30 +1034,31 @@ P 10-30
 P 10-31
 P 10-32
 P 10-33
-P 10-34
-P 10-35
-P 10-36
-P 10-37
-P 10-38
-P 10-39
-P 10-40
-P 10-41
-P 10-42
-P 10-43
-P 10-44
-P 10-45
-P 10-01-01
-P 10-01-02
-P 10-01-03
-P 10-01-04
-P 10-01-05
-P 10-01-06
-P 10-01-07
-P 10-03-01
-P 10-03-02
 
 0.747.207
 
+Essen (Rhein-Herne-Kanal, 16,0 km)
+Coelln-Neuessen* (Rhein-Herne-Kanal, 17,0 km)
+Ruhr-Oel* (Rhein-Herne-Kanal, 22,0 km)
+Gelsenkirchen (Rhein-Herne-Kanal, 24,0 km)
+Wanne-Eickel (Rhein-Herne-Kanal, 32,0 km)
+Emmerich (Rhein, 852,0 km)
+Sète (Rhone-Sète Kanal, 96,0 km)
+Wesel (Rhein, 814,0 km)
+Mülheim (Ruhr, 8,0 km)
+Rheinberg-Ossenberg* (Rhein, 806,0 km)
+Fos (Bucht von Fos, Meerseite)
+Orsoy (Rhein, 794,0 km)
+Heilbronn (Neckar, 110,0 km)
+Stuttgart (Neckar, 186,0 km)
+Plochingen (Neckar, 200,0 km)
+Walsum-Nordhafen* (Rhein, 793,0 km)
+Walsum-Sud* (Rhein, 791,0 km)
+Huningue (Rhein, 168,4 km)
+Schweizerische Rheinhäfen (Rhein, 159,38–169,95 km)
+Schwelgern* (Rhein, 790,0 km)
+Homberg, Sachtleben* (Rhein, 774,0 km)
+Duisburg-Ruhrort Häfen (Rhein, 774,0 km)
 Krefeld (Rhein, 762,0 km)
 Düsseldorf (Rhein, 743,0 km)
 Neuss (Rhein, 740,0 km)
@@ -1056,6 +1080,58 @@ Ludwigshafen (Rhein, 420,0 km)
 Speyer (Rhein, 400,0 km)
 Germersheim (Rhein, 385,0 km)
 Wörth (Rhein, 366,0 km)
+
+15
+
+0.747.207
+
+P 10-34
+P 10-35
+P 10-36
+P 10-37
+P 10-38
+P 10-39
+P 10-40
+P 10-41
+P 10-42
+P 10-43
+P 10-44
+P 10-45
+P 11-01
+P 11-01-01
+P 11-02
+P 11-02bis
+P 11-03
+P 11-04
+P 12-01
+P 12-02
+P 12-02bis
+P 12-02-01
+P 12-03
+P 12-04
+P 13-01
+P 13-02
+P 13-03
+P 14-01
+P 14-02
+P 14-03
+P 14-04
+P 15-01
+P 15-01bis
+P 15-01-01
+P 15-02
+P 15-02bis
+P 15-02ter
+P 15-03
+P 15-04
+P 15-05
+P 15-06
+P 20-01
+
+16
+
+Schifffahrt
+
 Karlsruhe (Rhein, 360,0 km)
 Kehl (Rhein, 297,0 km)
 Strassburg (Rhein, 296,0 km)
@@ -1069,91 +1145,18 @@ Aproport (Chalon, Mâcon, Villefranche-sur-Saône) (Saône, je 230,0 km,
 Pagny (Saône), 192,75 km
 Lyon (Saône, 375,0 km)
 Marseille-Fos (Marseille-Rhone Kanal, 0,0 km)
-Rhein-Lippe-Hafen* (Wesel-Datteln-Kanal, 1,0 km)
-Marl Hüls-AG* (Wesel-Datteln-Kanal, 38,0 km)
-August Victoria* (Wesel-Datteln-Kanal, 39,0 km)
-Lünen (Datteln-Hamm-Kanal, 11,0 km)
-Berkamen* (Datteln-Hamm-Kanal, 22,0 km)
-Hamm (Datteln-Hamm-Kanal, 34,0 km)
-Schmehausen* (Datteln-Hamm-Kanal, 47,0 km)
-Essen (Rhein-Herne-Kanal, 16,0 km)
-Coelln-Neuessen* (Rhein-Herne-Kanal, 17,0 km)
-
-15
-
-0.747.207
-
-P 10-03-03
-P 10-03-04
-P 10-03-05
-P 10-05-01
-P 10-07-01
-P 10-07-02
-P 10-07-03
-P 10-09-01
-P 10-09-02
-P 10-04-01
-P 10-06-01
-P 11-01
-P 11-02
-P 11-02bis
-P 11-03
-P 11-04
-P 11-01-01
-P 12-01
-P 12-02
-P 12-02bis
-P 12-03
-P 12-04
-P 12-02-01
-P 13-01
-P 13-02
-P 13-03
-P 14-01
-P 14-02
-P 14-03
-P 14-04
-P 15-01
-P 15-01bis
-P 15-02
-P 15-02bis
-P 15-02ter
-P 15-03
-P 15-04
-P 15-05
-P 15-06
-P 15-01-01
-P 20-01
-P 20-02
-P 20-03
-
-16
-
-Schifffahrt
-
-Ruhr-Oel* (Rhein-Herne-Kanal, 22,0 km)
-Gelsenkirchen (Rhein-Herne-Kanal, 24,0 km)
-Wanne-Eickel (Rhein-Herne-Kanal, 32,0 km)
-Mülheim (Ruhr, 8,0 km)
-Heilbronn (Neckar, 110,0 km)
-Stuttgart (Neckar, 186,0 km)
-Plochingen (Neckar, 200,0 km)
-Huningue (Rhein, 168,4 km)
-Schweizerische Rheinhäfen (Rhein, 159,38–169,95 km)
-Sète (Rhone-Sète Kanal, 96,0 km)
-Fos (Bucht von Fos, Meerseite)
 Ijmond (Noordsee Kanal, 4,7 km)
+Zaandam (Zaan, 2,0 km)
 Zaanstad (Zaan, 1,4 km)
 Beverwijk (Noordzeekanaal, 4,5 km)
 Amsterdam (Noordsee Kanal, 20,6 km)
 Utrecht (Amsterdam-Rheinkanal, 35,0 km)
-Zaandam (Zaan, 2,0 km)
 Nijmegen (Waal, 884,6 km)
 Arnhem (Niederrhein, 885,8 km)
 Deventer (Geldersche IJssel, 57,3 km)
+Meppel (Meppelerdiep, 10,5 km)
 Zwolle (Ijssel, 980,7 km)
 Kampen (Geldersche IJssel, 106,8 km)
-Meppel (Meppelerdiep, 10,5 km)
 Emslet* (Dortmund-Ems-Kanal, 151,0 km)
 Münster (Dortmund-Ems-Kanal, 68,0 km)
 Dortmund (Dortmund-Ems-Kanal, 1,0 km)
@@ -1163,6 +1166,7 @@ Brake (Weser, 41,0 km)
 Bremen (Weser, 4,0–8,0 km)
 Almere (IJsselmeer, 15,0 km)
 Lelystad (IJsselmeer, 32,0 km)
+Leeuwarden (Haringsmakanaal, 23,7 km)
 Lemmer (Prinses Margariet Kanal, 90,5 km)
 Sneek (Prinses Margrietkanaal, 43,7 km)
 Zuidhorn (Van Starckenborghkanaal, 15,0 km)
@@ -1170,16 +1174,18 @@ Groningen (Van Starkenborghkanaal, 7,0 km)
 Emden (Ems, 41,0 km)
 Leer (Ems, 14,0 km)
 Oldenburg* (Hunte, 0,0–5,0 km)
-Leeuwarden (Haringsmakanaal, 23,7 km)
 Cuxhaven (Elbe, 724,0 km)1
-Brunsbüttel (Elbehafen, 693,0 km)1
-Bützfleet* (Elbe, 668,0 km)1
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
+P 20-02
+P 20-03
 P 20-04
+P 20-04-01
 P 20-05
 P 20-06
+P 20-06-01
+P 20-06-02
 P 20-07
 P 20-08
 P 20-09
@@ -1192,21 +1198,21 @@ P 20-15
 P 20-16
 P 20-17
 P 20-18
-P 20-04-01
-P 20-06-01
-P 20-06-02
 P 21-01
 P 30-01
+P 30-01-01
 P 30-02
 P 30-03
 P 30-04
 P 30-05
-P 30-01-01
 P 40-01
+P 40-01-01
 P 40-02
+P 40-02-01
+P 40-02-02
+P-40-02-03
 P 40-03
 P 40-04
-P 40-04bis
 P 40-04bis
 P 40-04ter
 P 40-05
@@ -1214,18 +1220,18 @@ P 40-06
 P 40-07
 P 40-07bis
 P 40-08
-P 40-08bis
 P 40-09
-P 40-10
-P 40-11
-P 40-12
-P 40-01-01
 
 0.747.207
 
+Brunsbüttel (Elbehafen, 693,0 km)1
+Bützfleet* (Elbe, 668,0 km)1
 Hamburg (Elbe, 618,0–639,0 km)1
+Halle-Trotha (Saale, 86,0 km)
 Lauenburg (Elbe, 568,0 km)1
 Tangermünde (Elbe, 388,0 km)1
+Mirejovice (Vltava, 18,9 km)
+Prag (Vltava, 47,4 und 55,5 km)
 Kieswerk Rogätz* (Elbe, 354,0 km)1
 Magdeburger Häfen (Elbe, 330,0 und 333,0 km)1
 Schönebeck (Elbe, 315,0 km)1
@@ -1238,48 +1244,50 @@ Decin (Elbe, 737,3 und 739,3 km)1
 Usti nad Labem (Elbe, 761,5 und 764,0 km)1
 Melník (Elbe, 834,4 km)1
 Tynec nad Labem (Elbe, 933,7 km)1
-Halle-Trotha (Saale, 86,0 km)
-Mirejovice (Vltava, 18,9 km)
-Prag (Vltava, 47,4 und 55,5 km)
 Lübeck (Trave, 2,0–8,0 km)
 Swinoujscie (Ostsee-Odermündung)
+Gliwice (Gliwicki Kanal, 41,0 km)
 Szczecin (Oder, 741,0 km)
 Kostrzyn (Oder, 617,0 km)
 Wroclaw (Oder, 255,0 km)
 Kozle (Oder, 96,0 km)
-Gliwice (Gliwicki Kanal, 41,0 km)
 Gdansk (Ostsee, Vistule-Mündung)
+Chernihiv (Desna, 194,5 km)
 Bydgoszcz (Vistule, 772,3 km und Brda, 2,0 km)
+Binnenhafen Mykolaïv (Pivdenny Buh, 40,0 km)
+Seehafen Mykolaïv (Pivdenny Buh, 35,0 km)
+Dnipro-Buhskiy (Pivdenny Buh, 16,0 km)
 Brest (Mukhovets, 1,5 km)
 Pinsk (Pina, 9,0 km)
-Mozyr (Pripyat, 185,0 km)
 Mikashevichi (Pripyat, 40,5 km und Mikashevichikanal, 7,0 km)
 Mozyr (Pripyat, 188,0 km)
 Kiev (Dnipro, 856,0 km)
-Tcherkassy (Dnipro, 653,0 km)
+Cherkasy (Dnipro, 653,0 km)
 Krementchouk (Dnipro, 541,0 km)
-Erzabbau- und verarbeitungsbetrieb von Poltava (Dnipro, 521,0 km)
-Dniprodzerjynsk (Dnipro, 429,0 km)
-Verladeterminal (Dnipro, 422,0 km)
-Dnipropetrovsk (Dnipro, 393,0 km)
-Zaporijia (Dnipro, 308,0 km)
-Nova Kakhovka (Dnipro, 96,0 km)
-Kherson (Dnipro, 28,0 km)
-Chernihiv (Desna, 194,5 km)
+Erzabbau- und verarbeitungsbetrieb von Poltavskyi (Dnipro, 521,0 km)
+Kamianske (Dnipro, 429,0 km)
+Dnipro (Dnipro, 393,0 km)
 
 17
 
 0.747.207
 
-P 40-02-01
-P 40-02-02
-P-40-02-03
+P 40-10
+P 40-11
+P 40-12
 P 41-01
 P 41-02
 P 41-03
 P 41-04
+P 41-05
 P 50-01
+P 50-01-01
+P 50-01-02
 P 50-02
+P 50-02-01
+P 50-02-02
+P 50-02-02-01
+P 50-02-03
 P 50-03
 P 50-04
 P 50-05
@@ -1289,88 +1297,80 @@ P 50-08
 P 50-09
 P 50-10
 P 50-11
-P 50-12
-P 50-02-01
-P 50-02-02
-P 50-02-03
-P 50-02-02-01
-P 50-01-01
 P 60-01
 P 60-02
+P 60-02-01
 P 60-03
 P 60-04
-P 60-05
-P 60-06
-P 60-07
-P 60-08
-P 60-09
-P 60-10
-P 60-11
-P 60-12
-P 60-13
-P 60-14
-P 60-15
-P 60-02-01
 P 60-04-01
 P 60-04-02
+P 60-04-03
+P 60-05
+P 60-06
+P 60-06-01
+P 60-07
+P 60-08
+P 60-08-01
+P 60-09
+P 60-10
+P 60-10-01
 
 18
 
 Schifffahrt
 
-Binnenhafen Mykolaïv (Pivdenny Buh, 40,0 km)
-Seehafen Mykolaïv (Pivdenny Buh, 35,0 km)
-Dnipro-Buhskiy (Pivdenny Buh, 16,0 km)
+Zaporijjia (Dnipro, 306,0 km)
+Nova Kakhovka (Dnipro, 94,0 km)
+Kherson (Dnipro, 28,0 km)
 Klaipeda, Seehafen (Bucht von Kurshskiy)
 Nida (Bucht von Kurshskiy, 42,7 km)2
-Uostadvaris (Nemunas, 61,3 km)2
-Kaunas (Nemunas, 219,0 km)
+Uostadvaris (Mündung vom Nemunas)
+Kaunas (Nemunas, 209,0 km)
+Winterhafen von Kaunas (Nemunas, 210,0 km)
 Sankt-Petersburg, Seehafen (Neva, 1397,0 km)3
-Sankt-Petersburg, Binnenhafen (Neva, 1385,0 km)3
-Podporozhie (Wasserstrasse Wolga Ostsee, 1 054,0 km)
-Cherepovets (Volga-Ostsee Wasserstrasse, 540,0 km)3
-Yaroslavl (Volga, 520,0 km)3
+Perm (Kama, 2 260,0 km)
+Aguidel (Belaya, 1 786,3 km)
+Podporozhie (Wasserstrasse Volga Ostsee, 1 054,0 km)
+Nordhafen Moskaus, (Imeni Moskvy Kanal, 46,0 km)
+Südhafen Moskaus, (Imeni Moskvy Kanal, 0,0 km, Moskva Fluss
+151,0 km, von seiner Mündung in den Oka)
+Tver (Volga, 272,0 km)
+Südhafen Moskaus (Imeni Moskvy Kanal, 0,0 km, Moskva Fluss,
+151,0 km, von seiner Mündung in den Oka)
+Cherepovets (Wasserstrasse Volga Ostsee, 540,0 km)
+Yaroslavl (Volga, 520,0 km)
 Nizhniy Novgorod (Volga, 905,0 km)
-Kazan (Volga, 1 311,0 km)
+Kazan (Volga, 1 311 km)
 Ulianovsk (Volga, 1 528,0 km)
 Samara (Volga, 1 738,0 km)
 Saratov (Volga, 2 165,0 km)
 Volgograd (Volga, 2 551,0 km)
 Astrakhan (Volga, 3 051,0 km, Seehafen)
-Nordhafen Moskaus, (Imeni Moskvy Kanal, 46,0 km)
-Westhafen Moskaus, (Imeni Moskvy Kanal, 32,0 km)3
-Südhafen Moskaus (Imeni Moskvy Kanal, 0,0 km, Moskva Fluss,
-151,0 km, von seiner Mündung in den Oka)
-Tver (Volga, 272,0 km)
-Perm (Kama, 2 260,0 km)
 Scheveningen (Nordsee)
 Den Helder (Nordsee)
+Sevilla (Guadalquivir, 80,0 km)
 Brunsbüttel (Kieler Kanal, 2,0–5,0 km)
 Rendsburg (Kieler Kanal, 62,0 km)
-Kiel (Kieler Kanal, 96,0 km)
-Flensburg
-Wismar
-Rostock
-Stralsund
-Greifswald
-Sventoji (Ostsee)
-Vyborg (Vyborger Bucht)
-Petrozavodsk (Onegasee, 1009,0 km)3
-Arkhangelsk, Seehafen (Severnaja Dvina Mündung)
-Arkhangelsk, Binnenhafen, (Severnaja Dvina Mündung, 0,0 km)
-Sevilla (Guadalquivir, 80,0 km)
 Douro (Douro, 5,0 km)
 Sardoura (Douro, 49,0 km)
+Régua-Lamego (Douro, 101,0 km)
+Kiel (Kieler Kanal, 96,0 km)
+Flensburg
+Bordeaux (Gironde und Garonne, 359,0 km)
+Wismar
+Rostock
+Nantes (Loire, 645,0 km)
+Stralsund
+Greifswald
+Harlingen (Waddenmeer)
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
-P 60-04-03
-P 60-06-01
-P 60-08-01
-P 60-10-01
-P 60-12-01
+P 60-11
 P 60-11-01
 P 60-11-02
+P 60-11-02-01
+P 60-11-02-02
 P 60-11-03
 P 60-11-04
 P 60-11-05
@@ -1378,43 +1378,43 @@ P 60-11-06
 P 60-11-07
 P 60-11-08
 P 60-11-09
-P 60-11-02-01
-P 60-11-02-02
+P 60-12
+P 60-12-01
+P 60-13
+P 60-14
+P 60-15
 P 61-01
 P 70-01
 P 70-01bis
 P 70-01ter
-P 70-02
-P 70-03
-P 70-04
-P 70-05
-P 70-06
-P 70-07
-P 70-08
-P 70-09
-P 70-10
-P 70-11
-P 70-12
-P 70-13
-P 70-14
-P 70-15
-P 70-16
-P 70-17
 P 70-01-01
 P 70-01-02
-P 70-03-02
+P 70-02
 P 70-02-01
+P 70-03
+P 70-03-02
+P 70-04
 P 70-04-01
+P 70-05
+P 70-06
+P 70-06-01
+P 70-07
+P 70-08
+P 70-08-01
+P 70-09
+P 70-10
+P 70-10-01
+P 70-10-02
+P 70-10-03
+P 70-10-04
 
 0.747.207
 
-Régua-Lamego (Douro, 101,0 km)
-Bordeaux (Gironde und Garonne, 359,0 km)
-Nantes (Loire, 645,0 km)
-Harlingen (Waddenmeer)
-Delfzijl (Waddenmeer)
+Sventoji (Ostsee)
 Mustola (39,0 km von der Mündung des Saimaa Kanals)
 Kaukas* (52,0 km von der Mündung des Saimaa Kanals)
+Puhos* (311,0 km von der Mündung des Saimaa Kanals)
+Joensuu (346,0 km von der Mündung des Saimaa Kanals)
 Rapasaari* (52,0 km von der Mündung des Saimaa Kanals)
 Joutseno* (67,0 km von der Mündung des Saimaa Kanals)
 Vuoksi* (85,0 km von der Mündung des Saimaa Kanals)
@@ -1425,69 +1425,137 @@ Saimaa Kanals)
 Varkaus (Hafen von Akonniemi, 270,0 km von der Mündung des Saimaa
 Kanals)
 Kuopio (352,0 km von der Mündung des Saimaa Kanals)
-Puhos* (311,0 km von der Mündung des Saimaa Kanals)
-Joensuu (346,0 km von der Mündung des Saimaa Kanals)
+Vyborg (Vyborger Bucht)
+Delfzijl (Waddenmeer)
+Petrozavodsk (Onegasee, 1009,0 km)3
+Arkhangelsk, Seehafen (Severnaja Dvina Mündung)
+Arkhangelsk, Binnenhafen, (Severnaja Dvina Mündung, 0,0 km)
 Anklam (Peene, 95,0 km)
 Wageningen (Niederrhein, 903,2 km)
 Lochem (Twentekanaal, 15,5 km)
 Hengelo (Twentekanaal, 45,1 km)
-Enschede (Twente Kanal, 49,8 km)
-Ibbenbüren (Mittellandkanal, 5,0 km)
-Minden (Mittellandkanal, 100,0–104,0 km)
-Hannover (Mittellandkanal, 155,0–159,0 km)
-Mehrum* (Mittellandkanal, 194,0 km)
-Braunschweig (Mittellandkanal, 220,0 km)
-Braunschweig/Thune* (Mittellandkanal, 223,0 km)
-Haldensleben (Mittellandkanal, 301,0 km)
-Niegripp* (Elbe-Havel-Kanal, 330,0 km)
-Brandenburg* (Untere Havel Wasserstrasse, 60,0 km)
-Brandenburg (Untere Havel Wasserstrasse, 57,0 km)
-Deponie Deetz* (Untere Havel Wasserstrasse, 40,0 km)
-Spandau, Südhafen (Untere Havel Wasserstrasse, 2,0 km)
-Elblag (Zalew Wiślany)
-Kaliningrad, Seehafen (Pregola, 8,0 km)
-Kaliningrad, Binnenhafen (Pregola, 9,0 km)
 Gouda (Hollandsche Ijssel, 1,4 km)
 Alphen aan den Rijn (Oude Rijn, 39,5 km)
-Almelo (Zijkanaal, 17,6 km)
+Enschede (Twente Kanal, 49,8 km)
 Osnabrück (Stichkanal, 13,0 km)
+Ibbenbüren (Mittellandkanal, 5,0 km)
+Almelo (Zijkanaal, 17,6 km)
+Minden (Mittellandkanal, 100,0–104,0 km)
 Hannover-Linden (Stichkanal, 11,0 km)
+Hannover (Mittellandkanal, 155,0–159,0 km)
+Mehrum* (Mittellandkanal, 194,0 km)
+Hildesheim (Stichkanal, 15,0 km)
+Braunschweig (Mittellandkanal, 220,0 km)
+Braunschweig/Thune* (Mittellandkanal, 223,0 km)
+Salzgitter (Stichkanal, 15,0 km)
+Haldensleben (Mittellandkanal, 301,0 km)
+Niegripp* (Elbe-Havel-Kanal, 330,0 km)
+Warenterminal* (Spreeabzweigung bei 0,0 km)
+Nonnendamm (Spree, 2,0 km)
+Reuter Elektrizitätswerk* (Spree, 3,0 km)
+Charlottenburg Elektrizitätswerk* (Spree, 8,0 km)
 
 19
 
 0.747.207
 
-P 70-06-01
-P 70-08-01
-P 70-10-01
-P 70-10-02
-P 70-10-03
-P 70-10-04
 P 70-10-05
 P 70-10-06
 P 70-10-07
+P 70-11
+P 70-12
 P 70-12-01
+P 70-13
+P 70-14
+P 70-15
+P 70-16
+P 70-17
 P 71-01
 P 71-02
+P 71-02-01
 P 71-03
 P 71-04
-P 71-02-01
 P 71-06-01
 P 71-06-02
 P 80-01
+P 80-01-01
+P 80-01-02
 P 80-02
 P 80-03
 P 80-04
+P 80-04-01
+
 P 80-05
 P 80-06
+P 80-06-01
 P 80-07
 P 80-08
+P 80-08-01
 P 80-09
+P 80-09-01
+P 80-09-02
+P 80-09-03
+
+20
+
+Schifffahrt
+
+Berliner Westhafen (Westhafenkanal, 3,0 km)
+Berliner Osthafen (Spree, 21,0 km)
+Klingenberg Wärmekraftwerk (Spree, 25,0 km)
+Brandenburg* (Untere Havel Wasserstrasse, 60,0 km)
+Brandenburg (Untere Havel Wasserstrasse, 57,0 km)
+Elektrizitätswerk Moabit* (Berlin-Spandauer Schifffahrtskanal, 9,0 km)
+Deponie Deetz* (Untere Havel Wasserstrasse, 40,0 km)
+Spandau, Südhafen (Untere Havel Wasserstrasse, 2,0 km)
+Elblag (Zalew Wiślany)
+Kaliningrad, Seehafen (Pregola, 8,0 km)
+Kaliningrad, Binnenhafen (Pregola, 9,0 km)
+Warenterminal des Teltow Kanals* (Teltow Kanal, 31,0–34,0 km)
+Warenterminal Oberschöneweide (Spree-Oder Wasserstrasse,
+28,0–29,0 km)
+Potsdam (Potsdamer Havel, 3,0 km)
+Eisenhüttenstadt EKO* (Spree-Oder Wasserstrasse, 122,0 km)
+Eisenhüttenstadt (Spree-Oder Wasserstrasse, 124,0 km)
+Niederlehme* (Dahme Wasserstrasse, 8,0 km)
+Königs Wusterhausen (Dahme Wasserstrasse, 8,0 km)
+Le Havre (Wasserstrasse von Le Havre bis Tancarville, 20,0 km)
+Szeged (Tisza, 170,0 km)
+Senta (Tisza, 122,0 km)
+Rouen (Seine, 242,0 km)
+Conflans (Seine, 239,0 km)
+Frouard (Mosel, 346,5 km)
+Autonome Häfen von Paris:
+Gennevilliers (Seine, 194,7 km);
+Bonneuil-Vigneux (Seine, 169,7 km);
+Evry (Seine, 137,8 km);
+Melun (Seine, 110,0 km);
+Limay-Porcheville (Seine,109,0 km);
+Montereau (Seine, 67,4 km);
+Nanterre (Seine, 39,4 km);
+Bruyères-sur-Oise (Oise, 96,9 km);
+St. Ouen-l’Aumône (Oise, 119,2 km);
+Lagny (Marne, 149,8 km)
+Metz (Mosel, 297,0–294,0 km)
+Mondelange-Richemont (Mosel, 279,5–277,9 km)
+Dillingen (Saar, 59,0 km)
+Thionville-Illange (Mosel, 271,9–270,1 km)
+Mertert (Mosel, 208,0 km)
+Osijek (Drava, 14,0 km)
+Trier (Mosel, 184,0 km)
+Izmail (Kilia-Donau Arm, 93,0 km)
+Kilia (Kilia-Donau Arm, 47,0 km)
+Oust-Dunaïsk (Kilia-Donau Arm, 1,0 km)4
+
+Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
+
 P 80-10
 P 80-11
 P 80-12
 P 80-13
 P 80-14
+P 80-14-01
+P 80-14-02
 P 80-15
 P 80-16
 P 80-17
@@ -1499,57 +1567,6 @@ P 80-22
 P 80-23
 P 80-24
 P 80-25
-
-20
-
-Schifffahrt
-
-Hildesheim (Stichkanal, 15,0 km)
-Salzgitter (Stichkanal, 15,0 km)
-Warenterminal* (Spreeabzweigung bei 0,0 km)
-Nonnendamm (Spree, 2,0 km)
-Reuter Elektrizitätswerk* (Spree, 3,0 km)
-Charlottenburg Elektrizitätswerk* (Spree, 8,0 km)
-Berliner Westhafen (Westhafenkanal, 3,0 km)
-Berliner Osthafen (Spree, 21,0 km)
-Klingenberg Wärmekraftwerk (Spree, 25,0 km)
-Elektrizitätswerk Moabit* (Berlin-Spandauer Schifffahrtskanal, 9,0 km)
-Warenterminal des Teltow Kanals* (Teltow Kanal, 31,0–34,0 km)
-Warenterminal Oberschöneweide (Spree-Oder Wasserstrasse,
-28,0–29,0 km)
-Eisenhüttenstadt EKO* (Spree-Oder Wasserstrasse, 122,0 km)
-Eisenhüttenstadt (Spree-Oder Wasserstrasse, 124,0 km)
-Potsdam (Potsdamer Havel, 3,0 km)
-Niederlehme* (Dahme Wasserstrasse, 8,0 km)
-Königs Wusterhausen (Dahme Wasserstrasse, 8,0 km)
-Le Havre (Wasserstrasse von Le Havre bis Tancarville, 20,0 km)
-Rouen (Seine, 242,0 km)
-Conflans (Seine, 239,0 km)
-Frouard (Mosel, 346,5 km)
-Metz (Mosel, 297,0–294,0 km)
-Mondelange-Richemont (Mosel, 279,5–277,9 km)
-Thionville-Illange (Mosel, 271,9–270,1 km)
-Mertert (Mosel, 208,0 km)
-Trier (Mosel, 184,0 km)
-Bingen (Rhein, 527,0 km)
-Wiesbaden (Rhein, 500,0 km)
-Mainz (Rhein, 500,0 km)
-Flörsheim* (Main, 9,0 km)
-Raunheim* (Main, 14,0 km)
-Hattersheim* (Main, 17,0 km)
-Kelsterbach* (Main, 19,0 km)
-Frankfurt* (Main, 22,0–29,0 km)
-Frankfurt (Main, 31,0–37,0 km)
-Offenbach (Main, 40,0 km)
-Hanau (Main, 56,0–60,0 km)
-Grosskrotzenburg* (Main, 62,0 km)
-Stockstadt (Main, 82,0 km)
-Aschaffenburg (Main, 83,0 km)
-Triefenstein* (Main, 173,0 km)
-Karlstadt* (Main, 227,0 km)
-
-Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
-
 P 80-26
 P 80-27
 P 80-28
@@ -1575,27 +1592,27 @@ P 80-46bis
 P 80-47
 P 80-47bis
 P 80-47ter
-P 80-48
-P 80-48bis
-P 80-49
-P 80-50
-P 80-51
-P 80-52
-P 80-52bis
-P 80-53
-P 80-53bis
-P 80-54
-P 80-55
-P 80-56
-P 80-57
-P 80-58
-P 80-58bis
-P 80-59
-P 80-59bis
-P 80-60
 
 0.747.207
 
+Bingen (Rhein, 527,0 km)
+Wiesbaden (Rhein, 500,0 km)
+Mainz (Rhein, 500,0 km)
+Flörsheim* (Main, 9,0 km)
+Raunheim* (Main, 14,0 km)
+Medgidia (Donau-Schwarzes Meer Kanal, 27,5 km)
+Constanta (Donau-Schwarzes Meer Kanal, 64,0 km)
+Hattersheim* (Main, 17,0 km)
+Kelsterbach* (Main, 19,0 km)
+Frankfurt* (Main, 22,0–29,0 km)
+Frankfurt (Main, 31,0–37,0 km)
+Offenbach (Main, 40,0 km)
+Hanau (Main, 56,0–60,0 km)
+Grosskrotzenburg* (Main, 62,0 km)
+Stockstadt (Main, 82,0 km)
+Aschaffenburg (Main, 83,0 km)
+Triefenstein* (Main, 173,0 km)
+Karlstadt* (Main, 227,0 km)
 Würzburg (Main, 246,0–251,0 km)
 Schweinfurt (Main, 330,0 km)
 Bamberg (Main-Donau-Kanal, 3,0 km)
@@ -1621,6 +1638,59 @@ Apatin (Donau, 1401,5 km)
 Vukovar (Donau, 1333,1 km)
 Bačka Palanka (Donau, 1295,0 km)
 Novi Sad (Donau, 1253,5 km)
+
+21
+
+0.747.207
+
+P 80-48
+P 80-48bis
+P 80-49
+P 80-50
+P 80-51
+P 80-52
+P 80-52bis
+P 80-53
+P 80-53bis
+P 80-54
+P 80-55
+P 80-56
+P 80-57
+P 80-58
+P 80-58bis
+P 80-59
+P 80-59bis
+P 80-60
+P 80-61
+P 80-62
+P 80-63
+P 80-64
+P 81-01
+P 81-02
+P 81-03
+P 81-04
+P 81-05
+P 81-06
+P 81-07
+P 81-08
+P 81-09
+P 81-10
+P 81-11
+P 81-12
+P 90-01
+P 90-02
+P 90-03
+P 90-03-01
+P 90-03-02
+P 90-04
+P 90-05
+P 91-01
+P 91-01-01
+
+22
+
+Schifffahrt
+
 Beograd (Donau, 1170,0 km)
 Pančevo (Donau, 1152,8 km)
 Smederevo (Donau, 1116,3 km)
@@ -1639,77 +1709,10 @@ Silistra (Donau, 375,5 km)
 Calarasi (Donau, 370,5 km)
 Cernavoda (Donau, 298,0 km)
 Braila (Donau, 168,5–172,0 km)
-
-21
-
-0.747.207
-
-P 80-61
-P 80-62
-P 80-63
-P 80-64
-P 80-01-02
-P 80-04-01
-
-P 80-06-01
-P 80-08-01
-P 80-01-01
-P 80-14-01
-P 80-14-02
-P 80-09-01
-P 80-09-02
-P 80-09-03
-P 81-01
-P 81-02
-P 81-03
-P 81-04
-P 81-05
-P 81-06
-P 81-07
-P 81-08
-P 81-09
-P 81-10
-P 81-11
-P 90-01
-P 90-02
-P 90-03
-P 90-04
-P 90-05
-P 90-03-01
-P 90-03-02
-P 91-01
-P 91-02
-P 91-03
-P 91-04
-
-22
-
-Schifffahrt
-
 Galati (Donau, 76,0 sm − 160,0 km)
 Giurgiulesti (Donau, 133,0 km)
 Réni (Donau, 128,0 km)
 Tulcea (Donau, 34,0 Mm–42,0 Mm)
-Senta (Tisza, 122,0 km)
-Autonome Häfen von Paris:
-Gennevilliers (Seine, 194,7 km);
-Bonneuil-Vigneux (Seine, 169,7 km);
-Evry (Seine, 137,8 km);
-Melun (Seine, 110,0 km);
-Limay-Porcheville (Seine,109,0 km);
-Montereau (Seine, 67,4 km);
-Nanterre (Seine, 39,4 km);
-Bruyères-sur-Oise (Oise, 96,9 km);
-St. Ouen-l’Aumône (Oise, 119,2 km);
-Lagny (Marne, 149,8 km)
-Dillingen (Saar, 59,0 km)
-Osijek (Drava, 14,0 km)
-Szeged (Tisza, 170,0 km)
-Medgidia (Donau-Schwarzes Meer Kanal, 27,5 km)
-Constanta (Donau-Schwarzes Meer Kanal, 64,0 km)
-Ismaïl (Kilia-Donau Arm, 93,0 km)
-Kilia (Kilia-Donau Arm, 47,0 km)
-Oust-Dunaïsk (Kilia-Donau Arm, 1,0 km)
 Sala (Vah)
 Sered (Vah)
 Hlohovec (Vah)
@@ -1721,41 +1724,24 @@ Puchov (Vah)
 Povazska Bystrica (Vah)
 Zilina (Vah)
 Cadca (Vah-Oder Verbindung)
+Čadca (Váh – Oder Verbindung, … km)5
 Taganrog, Seehafen (Taganrog Bucht)
 Eysk, Seehafen (Taganrog Bucht)
 Azov, Seehafen (Don, 3168,0 km)
+Bilhorod-Dnistrovskyi (Dnestr-Mündung)
+Bender (Nistru, 228,0 km)
 Rostov, Seehafen (Don, 3134,0 km)
 Oust-Donetsk (Severskiy Donets, 5,0 km von der Mündung)
-Belgorod Dnestrovskiy (Dnestr-Mündung)
-Bender (Nistru, 228,0 km)
-Mailänder Terminal (Mailand-Po Kanal, 0,0 km)5
-Lodi (Mailand-Po Kanal, 20,0 km vom Mailänder Terminal)5
-Pizzighettone (Mailand-Po Kanal, 40,0 km vom Mailänder Terminal)
-Cremona (Mailand-Po-Kanal, 55,0 km vom Mailänder Terminal)
+Mailänder Terminal (Mailand-Po Kanal, 0,0 km)6
+Mantova (Fissero-Tartaro-Canalbianco Wasserstrasse, 0,0 km)
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
-P 91-04bis
-P 91-04ter
-P 91-05
-P 91-05bis
-P 91-05ter
-P 91-06
-P 91-07
-P 91-08
-P 91-09
-P 91-10
-P 91-11
-P 91-12
+P 91-02
 P 91-02-01
 P 91-02-02
 P 91-02-03
-P 91-04-01
-P 91-04-02
-P 91-04-03
-P 91-04-04
-P 91-06-01
-P 91-01-01
+P 91-03
 P 91-03-01
 P 91-03-02
 P 91-03-03
@@ -1764,31 +1750,39 @@ P 91-03-05
 P 91-03-06
 P 91-03-07
 P 91-03-08
+P 91-04
+P 91-04bis
+P 91-04ter
+P 91-04-01
+P 91-04-02
+P 91-04-03
+P 91-04-04
+P 91-05
+P 91-05bis
+P 91-05ter
+P 91-06
+P 91-06-01
+P 91-07
+P 91-08
+P 91-09
+P 91-10
+P 91-11
+P 91-12
+1
+
+2
+3
+4
+5
+6
 
 0.747.207
 
-Cremona-Casalmaggiore (Po)
-Mantova Viadana (Po)
-Boretto R. Emilia Centrale (Po, 120,0 km vom Mailänder Terminal)
-Mantova S. Benedetto (Po)
-Mantova Revere (Po)
-Ferrara (Po, 200,0 km vom Mailänder Terminal)
-Adria (Mantova-Adriakanal)
-Chioggia (Po-Brondolokanal)
-Marghera (Laguna Veneta)
-Nogaro (Seitenstrasse des Veneta, 355,0 km vom Mailänder Terminal)
-Monfalcone (Seitenstrasse des Veneta, 410,0 km vom Mailänder
-Terminal)
-Triest (Adria)
+Lodi (Mailand-Po Kanal, 20,0 km vom Mailänder Terminal)6
 Piacenza (Po, 35,0 km der Conca di Cremona)
 Pavia (Ticino, 98,0 km der Conca di Cremona)
 Casale Monferrato (Po, 183,0 km der Conca di Cremona)
-Ferrara (Ferrara-Porto Garibaldikanal)
-Ferrara S. Giovanni Ostellato (Ferrara-Porto Garibaldikanal)
-Garibaldi (Ferrara Wasserstrasse, 80,0 km von Ferrara)
-Ravenna
-Porto Tolle (Po Grande, 260,0 km vom Mailänder Terminal)
-Mantova (Fissero-Tartaro-Canalbianco Wasserstrasse, 0,0 km)
+Pizzighettone (Mailand-Po Kanal, 40,0 km vom Mailänder Terminal)
 Mantova (Valdaro und private Häfen) (Mantova-Adriakanal,
 0,0 km und Seen von Mantova)
 Mantova Roncoferraro/Governolo (Mantova-Adriakanal)
@@ -1798,21 +1792,33 @@ Canda (Mantova-Adriakanal)
 Rovigo (Mantova-Adriakanal, 140,0 km)
 Conca di Volta Grimana (Mantova-Adriakanal, 170,0 km)
 Porto Levante* (Mündung des Po di Levante)
+Cremona (Mailand-Po-Kanal, 55,0 km vom Mailänder Terminal)
+Cremona-Casalmaggiore (Po)
+Mantova Viadana (Po)
+Ferrara (Ferrara-Porto Garibaldikanal)
+Ferrara S. Giovanni Ostellato (Ferrara-Porto Garibaldikanal)
+Garibaldi (Ferrara Wasserstrasse, 80,0 km von Ferrara)
+Ravenna
+Boretto R. Emilia Centrale (Po, 120,0 km vom Mailänder Terminal)
+Mantova S. Benedetto (Po)
+Mantova Revere (Po)
+Ferrara (Po, 200,0 km vom Mailänder Terminal)
+Porto Tolle (Po Grande, 260,0 km vom Mailänder Terminal)
+Adria (Mantova-Adriakanal)
+Chioggia (Po-Brondolokanal)
+Marghera (Laguna Veneta)
+Nogaro (Seitenstrasse des Veneta, 355,0 km vom Mailänder Terminal)
+Monfalcone (Seitenstrasse des Veneta, 410,0 km vom Mailänder
+Terminal)
+Triest (Adria)
 
 Firmenzugehörige Privathäfen sind durch ein *) gekennzeichnet.
-1
-Die Entfernungen, die Häfen an der Elbe betreffen wurden wie folgt gemessen: in
-Deutschland, beginnend mit 0,0 km, ab der deutsch-tschechischen Grenze; in der Tschechischen Republik, ab der deutsch-tschechischen Grenze, beginnend mit 726,15 km, um
-zu vermeiden, dass sich die in den beiden betroffenen Ländern gemessenen Distanzen
-überschneiden.
-2
-Die Entfernungen, die litauische Häfen betreffen werden ab dem Seehafen Klaipeda
-gemessen.
-3
+Die Entfernungen, die Häfen an der Elbe betreffen wurden wie folgt gemessen: in Deutschland, beginnend mit 0,0 km, ab der deutsch-tschechischen Grenze; in der Tschechischen
+Republik, ab der deutsch-tschechischen Grenze, beginnend mit 726,15 km, um zu vermeiden, dass sich die in den beiden betroffenen Ländern gemessenen Distanzen überschneiden.
+Die Entfernungen, die litauische Häfen betreffen werden ab dem Seehafen Klaipeda gemessen.
 Entfernung ab Moskauer Südhafen.
-4
+Schifffahrt im Hafenbecken verboten.
 In Planung.
-5
 Im Bau oder in Planung.
 
 23
@@ -1821,7 +1827,7 @@ Im Bau oder in Planung.
 
 Schifffahrt
 
-Anhang III9
+Anhang III8
 
 Technische und betriebliche Merkmale der Wasserstrassen
 von internationaler Bedeutung
@@ -1852,13 +1858,13 @@ von neuen Wasserstrassen, sind wachsende Hauptabmessungen der Schiffe
 und Verbände zu berücksichtigen.
 
 vi) Für effizienteren Containertransport, sollte immer auf die grösstmögliche
-Brückendurchfahrtshöhe gemäss Fussnote 4 der Tabelle 110 geachtet werden.
+Brückendurchfahrtshöhe gemäss Fussnote 4 der Tabelle 19 geachtet werden.
 vii) Die Wasserstrassen, für die wichtige Containertransporte vorgesehen sind,
 müssen wenigstens der Klasse V b) genügen. Man könnte auch eine Erhöhung der Breite von 11,4 m um 7–10 % für Schiffe, die nur auf den Wasserstrassen der Klasse Va fahren, in Erwägung ziehen um eine künftige
+Entwicklung der Containerdimensionen mit einzubeziehen und den Transport von Anhängern zu erleichtern.
+8
 
 9
-
-10
 
 24
 
@@ -1873,9 +1879,8 @@ Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 
-Entwicklung der Containerdimensionen mit einzubeziehen und den Transport von Anhängern zu erleichtern.
 viii) Auf den Wasserstrassen mit variablem Wasserstand sollte der empfohlene
-Tiefgang demjenigen Tiefgang entsprechen, der an durchschnittlich 240 Tagen des Jahres erreicht oder überschritten wird (oder 60 % der Schifffahrtsperiode)11. Der empfohlene Wert für die Brückendurchfahrtshöhe (5,25 m,
+Tiefgang demjenigen Tiefgang entsprechen, der an durchschnittlich 240 Tagen des Jahres erreicht oder überschritten wird (oder 60 % der Schifffahrtsperiode)10. Der empfohlene Wert für die Brückendurchfahrtshöhe (5,25 m,
 7,00 m oder 9,10 m) sollte für den höchsten schiffbaren Wasserstand erhalten bleiben, falls dies wirtschaftlich vertretbar ist.
 ix) Auf allen Wasserstrassen oder zumindest auf deren grösstmöglichen Strecken sollten einheitliche Normen betreffend die Klasse, den Tiefgang und
 die Brückendurchfahrtshöhe gelten.
@@ -1901,7 +1906,7 @@ Container in drei oder mehr Lagen transportieren können; falls dies nicht mögl
 ist, sollte eine maximale Länge von 185 m für Schubverbände erlaubt werden.
 Diesfalls können Container in zwei Lagen transportiert werden.
 
-11
+10
 
 Bei Wasserstrassen, die oberhalb von natürlichen Gewässern liegen und die durch variable Wasserstände charakterisiert sind, die eng und unmittelbar durch die klimatischen
 Verhältnisse beeinflusst werden, wird empfohlen, eine Referenzperiode von mindestens
@@ -1914,7 +1919,7 @@ Verhältnisse beeinflusst werden, wird empfohlen, eine Referenzperiode von minde
 Schifffahrt
 
 Tabelle 1
-Auflistung der Wasserstrassen von internationaler Bedeutung12
+Auflistung der Wasserstrassen von internationaler Bedeutung11
 Art der
 Wasserstrasse
 
@@ -1924,7 +1929,22 @@ Klasse
 der
 Wasserstrasse
 
+2
+
 Typ des Verbandes: allgemeine Merkmale
+
+Bezeichnung
+
+Mindestdurchfahrtshöhe
+unter
+Brücken2)
+
+Maximale
+Länge
+
+Maximale
+Breite
+
 Tiefgang6)
 
 Tragfähigkeit
@@ -1955,14 +1975,6 @@ T (t)
 
 H (m)
 
-4
-
-5
-
-6
-
-7
-
 9
 
 10
@@ -1972,8 +1984,6 @@ H (m)
 12
 
 13
-
-85
 
 9,55)
 
@@ -2047,25 +2057,13 @@ oder
 oder
 9,104)
 
-2
-
-Bezeichnung
-
-Mindestdurchfahrtshöhe
-unter
-Brücken2)
-
-Maximale
-Breite
-
 Vlb
 
 26
 
 Schubverbände
 
-Maximale
-Länge
+85
 
 von
 IV
@@ -2073,12 +2071,20 @@ internationaler
 Bedeu- Va
 tung
 
-12
+11
 
 Selbstfahrer und Schleppverbände
 Schiffstyp: allgemeine Merkmale
 
 3
+
+4
+
+5
+
+6
+
+7
 
 Johann
 Welker
@@ -2088,6 +2094,9 @@ Welker
 9,5
 
 2,50
+
+1000–
+1500
 
 Grosse
 Rheinschiffe
@@ -2106,9 +2115,6 @@ Rheinschiffe
 15,0
 
 8
-
-1000–
-1500
 
 3,90
 
@@ -2191,18 +2197,6 @@ H (m)
 
 7
 
-9
-
-10
-
-11
-
-12
-
-13
-
-9,104)
-
 8
 
 Vlc
@@ -2215,6 +2209,16 @@ Brücken2)
 
 7)
 
+9
+
+10
+
+11
+
+12
+
+13
+
 270–
 2801)
 
@@ -2225,6 +2229,8 @@ Brücken2)
 
 9 600–
 18 000
+
+9,104)
 
 195–
 2001)
@@ -2257,12 +2263,6 @@ den Karten
 
 9,104)
 
-27
-
-0.747.207
-
-Schifffahrt
-
 Notizen zur Tabelle 1
 1) Die erste Ziffer entspricht dem aktuellen Ausbaustandard, die zweite zieht die zukünftige Entwicklung in Betracht, und, in besonderen Fällen, den aktuellen
 Zustand.
@@ -2275,11 +2275,21 @@ Zustand.
 50 % der Container können leer sein, andernfalls, muss ballastiert werden.
 5) Einige bestehende Wasserstrassen können durch die maximal zulässige Länge für die Schiffe und Verbände als zur Klasse IV zugehörig angesehen werden,
 selbst wenn sie nur eine maximale Breite von 11,4 m und einen Tiefgang von 4,0 m zulassen.
-6) Der Tiefgang für eine bestimmte Wasserstrasse wird entsprechend den lokalen Bedingungen festgelegt.
-7) In einzelnen Fällen kann ein Verband mit einer höheren Anzahl Schubleichter auf bestimmten Abschnitten der Wasserstrassen der Klasse VII eingesetzt werden.
-In diesem Fall, dürfen die horizontalen Abmessungen die in der Tabelle angegebenen Werte überschreiten.
+
+27
+
+0.747.207
+
+6)
+7)
 
 28
+
+Schifffahrt
+
+Der Tiefgang für eine bestimmte Wasserstrasse wird entsprechend den lokalen Bedingungen festgelegt.
+In einzelnen Fällen kann ein Verband mit einer höheren Anzahl Schubleichter auf bestimmten Abschnitten der Wasserstrassen der Klasse VII eingesetzt werden.
+In diesem Fall, dürfen die horizontalen Abmessungen die in der Tabelle angegebenen Werte überschreiten.
 
 Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
@@ -2343,9 +2353,9 @@ werden, gemäss deren Klasse aufnehmen können.
 
 iii) Er muss von Strassen oder Eisenbahnlinien von grosser Bedeutung bedient
 werden (vorzugsweise von solchen Strassen oder Eisenbahnlinien die Teil
-des Europäischen Übereinkommens über die Hauptstrassen des internationalen Verkehrs13 (AGR), des Europäischen Übereinkommens über die Hauptlinien des internationalen Eisenbahnverkehrs14 (AGC) und des Europäischen
+des Europäischen Übereinkommens über die Hauptstrassen des internationalen Verkehrs12 (AGR), des Europäischen Übereinkommens über die Hauptlinien des internationalen Eisenbahnverkehrs13 (AGC) und des Europäischen
 Übereinkommens über wichtige Linien des internationalen kombinierten
-Verkehrs und damit zusammenhängende Einrichtungen15 (AGTC) sind).
+Verkehrs und damit zusammenhängende Einrichtungen14 (AGTC) sind).
 iv) Er muss einen Warenumschlag von mindestens 0,5 Millionen Tonnen pro
 Jahr aufweisen.
 v)
@@ -2359,9 +2369,9 @@ vii) Er muss alle für die gängigen Geschäfte des internationalen Transportes 
 viii) Um den Umweltschutzanforderungen zu genügen, müssen Einrichtungen zur
 Abnahme der auf den Schiffen entstandenen Abfälle vorhanden sein.
 
+12
 13
 14
-15
 
 30
 
@@ -2373,7 +2383,7 @@ Grosse Wasserstrassen von internationaler Bedeutung. Europäisches Übereink.
 
 0.747.207
 
-Geltungsbereich am 7. Juli 201616
+Geltungsbereich am 7. Juli 201615
 Vertragsstaaten
 
 Ratifikation
@@ -2479,7 +2489,7 @@ und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Für das Königreich in Europa.
 
-16
+15
 
 AS 2007 7147, 2011 3145 und 2016 2623. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
