@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181026/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181026-de-pdf-a.pdf"
+version: "2018-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181107-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 26. Oktober 2018)
+vom 18. Dezember 2017 (Stand am 7. November 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -96,10 +96,10 @@ b.
 
 aus den gestützt auf die Richtlinie 2002/60/EG10 festgelegten Seuchengebieten, Schutzzonen und Überwachungszonen.
 
-2 Die Einfuhr von freilebenden Wildschweinen aus dem gesamten Hoheitsgebiet von
+2 Die Einfuhr von lebenden Wildschweinen aus dem gesamten Hoheitsgebiet von
 
-Mitgliedstaaten der EU, Island und Norwegen ist verboten.
-Art. 311
+Mitgliedstaaten der EU, Island und Norwegen ist verboten.11
+Art. 312
 
 Betroffene Mitgliedstaaten und Gebiete
 
@@ -108,12 +108,12 @@ zudem die Verweise auf die EU-Erlasse aufgeführt, in denen die Gebiete nach
 Artikel 2 Absatz 1 Buchstaben a und b festgelegt sind.
 Art. 4
 
-Einfuhr aus im Durchführungsbeschluss 2014/709/EU12 geregelten
+Einfuhr aus im Durchführungsbeschluss 2014/709/EU13 geregelten
 Gebieten
 
 Abweichend von Artikel 2 Absatz 1 Buchstabe a ist die Einfuhr von lebenden Tieren
 und von Tierprodukten aus den im Durchführungsbeschluss 2014/709/EU geregelten
-Gebieten erlaubt, wenn:13
+Gebieten erlaubt, wenn:14
 
 7
 8
@@ -124,6 +124,7 @@ Gebieten erlaubt, wenn:13
 11
 12
 13
+14
 
 2
 
@@ -138,6 +139,8 @@ Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Ände
 der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen
 Schweinepest, ABl. L 192 vom 20.7.2002, S. 27; zuletzt geändert durch Richtlinie
 2008/73/EG, ABl. L 219 vom 14.8.2008, S. 40.
+Fassung gemäss Ziff. I der V des BLV vom 5. Nov. 2018, in Kraft seit 7. Nov. 2018
+(AS 2018 3901).
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
 Siehe Fussnote zu Art. 2 Bst. a.
@@ -159,22 +162,22 @@ b.
 
 die zuständige Behörde des betroffenen Mitgliedstaates die Ausfuhr genehmigt hat.
 
-Art. 514
+Art. 515
 
 Einfuhr aus Seuchengebieten
 
 Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten
-aus Seuchengebieten, die ausserhalb der im Durchführungsbeschluss 2014/709/EU15
+aus Seuchengebieten, die ausserhalb der im Durchführungsbeschluss 2014/709/EU16
 geregelten Gebiete liegen, erlaubt, wenn sie das Seuchengebiet nach der Richtlinie
-2002/60/EG16 für den innergemeinschaftlichen Handel verlassen dürfen.
-Art. 617
+2002/60/EG17 für den innergemeinschaftlichen Handel verlassen dürfen.
+Art. 618
 
 Einfuhr aus Schutzzonen und Überwachungszonen
 
 Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten
-aus Schutzzonen und Überwachungszonen, die ausserhalb der im Durchführungsbeschluss 2014/709/EU18 geregelten Gebiete liegen, erlaubt, wenn sie die Schutzzone
-oder die Überwachungszone nach der Richtlinie 2002/60/EG19 für den innergemeinschaftlichen Handel verlassen dürfen.
-Art. 6a20
+aus Schutzzonen und Überwachungszonen, die ausserhalb der im Durchführungsbeschluss 2014/709/EU19 geregelten Gebiete liegen, erlaubt, wenn sie die Schutzzone
+oder die Überwachungszone nach der Richtlinie 2002/60/EG20 für den innergemeinschaftlichen Handel verlassen dürfen.
+Art. 6a21
 
 Durchfuhr und Ausfuhr von freilebenden Wildschweinen
 
@@ -186,14 +189,13 @@ Art. 7
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 21. Oktober 201421 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union wird aufgehoben.
+Die Verordnung des BLV vom 21. Oktober 201422 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union wird aufgehoben.
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 20. Dezember 2017 in Kraft.
 
-14
 15
 16
 17
@@ -201,6 +203,7 @@ Diese Verordnung tritt am 20. Dezember 2017 in Kraft.
 19
 20
 21
+22
 
 Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018
 (AS 2018 3455).
@@ -220,7 +223,7 @@ Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni
 
 Landwirtschaftliche Produktion
 
-Anhang22
+Anhang23
 (Art. 3–6)
 
 Betroffene Mitgliedstaaten und Gebiete
@@ -241,8 +244,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/1576, ABl. L 262 vom
-19.10.2018, S. 71.
+durch Durchführungsbeschluss (EU) 2018/1635, ABl. L 272 vom
+31.10.2018, S. 38.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -266,17 +269,17 @@ Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wilds
 Mitgliedstaaten mit Gebieten in Teil I
 In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang Teil I des
 Durchführungsbeschlusses 2014/709/EU:
+Bulgarien
 Estland
 Lettland
 Litauen
 Polen
-22
+23
 
 4
 
-Fassung gemäss Ziff. I der V des BLV vom 26. Sept. 2018 (AS 2018 3255). Bereinigt
-gemäss Ziff. I der V des BLV vom 24. Okt. 2018, in Kraft seit 26. Okt. 2018
-(AS 2018 3543).
+Fassung gemäss Ziff. II der V des BLV vom 5. Nov. 2018, in Kraft seit 7. Nov. 2018
+(AS 2018 3901).
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
@@ -290,6 +293,7 @@ Ungarn
 Mitgliedstaaten mit Gebieten in Teil II
 In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang Teil II des
 Durchführungsbeschlusses 2014/709/EU:
+Bulgarien
 Estland
 Lettland
 Litauen
@@ -310,24 +314,19 @@ In folgendem Mitgliedstaat der EU bestehen Gebiete nach dem Anhang Teil IV des
 Durchführungsbeschlusses 2014/709/EU:
 Italien
 
-2
-
-Seuchengebiete
-
-Die Mitgliedstaaten der EU sowie die Seuchengebiete nach der Richtlinie
-2002/60/EG23, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in
-folgendem Durchführungsbeschluss festgelegt:
-
-23
-
-Siehe Fussnote zu Art. 2 Bst. b.
-
 5
 
 916.443.107
 
+2
+
 Landwirtschaftliche Produktion
 
+Seuchengebiete
+
+Die Mitgliedstaaten der EU sowie die Seuchengebiete nach der Richtlinie
+2002/60/EG24, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen, sind in
+folgendem Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
@@ -348,26 +347,13 @@ Belgien
 
 Schutzzonen und Überwachungszonen
 
-Die Mitgliedstaaten der EU sowie die Schutzzonen und Überwachungszonen nach
-der Richtlinie 2002/60/EG24, die ausserhalb der unter Ziffer 1 genannten Gebiete
-liegen, sind in folgendem Durchführungsbeschluss festgelegt:
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
-mit Publikationsdaten
-
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2018/1280 der Kommission vom
-(EU) 2018/1280
-21. September 2018 betreffend bestimmte Massnahmen zum Schutz
-vor der Afrikanischen Schweinepest in Bulgarien, Fassung gemäss
-ABl. L 239 vom 24.9.2018, S. 14.
-
-In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
-festgelegt:
-Bulgarien
+Es gibt keine Mitgliedstaaten der EU mit Schutzzonen und Überwachungszonen
+nach der Richtlinie 2002/60/EG25, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
 24
+25
 
 6
 
+Siehe Fussnote zu Art. 2 Bst. b.
 Siehe Fussnote zu Art. 2 Bst. b.
