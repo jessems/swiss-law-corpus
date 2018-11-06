@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2018-07-11"
-source: "https://www.lexfind.ch/tolv/123439/it"
+version: "2018-11-07"
+source: "https://www.lexfind.ch/tolv/123445/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4101,6 +4101,25 @@ L
 50 e 51 ss. alla misurazione ufficiale nell’ambito di procedure
 espropriative e bonali
 
+- fino a fr. 30’000: Ufficio della
+geomatica
+- fino a fr. 50’000: SAI
+- fino a fr. 100’000: SG
+
+L
+
+722.100
+
+20 cpv. 1
+
+autorizzazione all’inizio anticipato dei lavori (IAL) ai sensi CdS
+dell’art. 10 cpv. 2 LSuss per progetti esecutivi
+sussidiabili
+
+SPAAS
+
+no
+
 L
 
 722.300
@@ -4110,6 +4129,10 @@ L
 concessione per captazione acque sotterranee
 
 CdS
+
+DA
+
+no
 
 L
 
@@ -4228,6 +4251,9 @@ paesaggio
 
 sì
 
+29
+
+172.220
 L
 
 725.100
@@ -4241,18 +4267,7 @@ alla misurazione ufficiale
 geomatica
 - fino a fr. 50’000: SAI
 - fino a fr. 100’000: SG
-DA
 
-no
-
-- fino a fr. 30’000: Ufficio della
-geomatica
-- fino a fr. 50’000: SAI
-- fino a fr. 100’000: SG
-
-29
-
-172.220
 L
 
 725.100
@@ -4263,6 +4278,8 @@ concessione di sussidi per la costruzione di passaggi
 pedonali, per l’esecuzione di impianti semaforici, per la
 realizzazione di piste ciclabili e per interventi da parte
 dei Comuni
+
+fino a fr. 100'000: DC e/o DSTM
 
 L
 
@@ -4422,6 +4439,11 @@ Ufficio appalti e lavori sussidiati
 
 no
 
+30
+
+CdS
+
+172.220
 L
 
 730.100
@@ -4452,13 +4474,6 @@ Ufficio dei corsi d’acqua
 
 no
 
-30
-
-CdS
-
-fino a fr. 100'000: DC e/o DSTM
-
-172.220
 L
 
 730.110
@@ -4584,17 +4599,8 @@ L
 
 44 e segg.
 
-L
-
-833.100
-
-45-50
-
 autorizzazione preventiva a costruire impianti di
-DT
 fognatura
-ordini di allacciamento alla rete delle canalizzazioni o per Dipartimento
-sistemi speciali di evacuazione e depurazione
 
 multe per infrazioni alla legge sulle funi metalliche sino a CdS
 500 franchi (1000 franchi per la recidiva)
@@ -4623,12 +4629,11 @@ acque e dell’approvigionamento
 idrico
 Sezione della protezione dell’aria
 dell’acqua e del suolo
-Ufficio competente della Sezione
-della protezione dell’aria
-dell’acqua e del suolo
 
 no
-no
+
+DT
+
 no
 no
 
@@ -4639,25 +4644,21 @@ L
 
 833.100
 
+45-50
+
+ordini di allacciamento alla rete delle canalizzazioni o per Dipartimento
+sistemi speciali di evacuazione e depurazione
+
+L
+
+833.100
+
 53
 
 approvazione impianti comunali o consortili per
 l’evacuazione o depurazione delle acque
 
 DA
-
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per
-progetti generali consortili
-equiparabili ad un Piano generale
-di smaltimento
 
 L
 
@@ -4780,6 +4781,39 @@ ordini di risanamento e revisione impianti
 
 DT
 
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+
+32
+
+Ufficio competente della Sezione no
+della protezione dell’aria
+dell’acqua e del suolo
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per
+progetti generali consortili
+equiparabili ad un Piano generale
+di smaltimento
+
+no
+sì
+
+no
+
+sì
+
+172.220
 L
 
 833.100
@@ -4791,25 +4825,10 @@ depurazione delle acque e di smaltimento dei rifiuti
 
 CdS
 
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
 fino a fr. 100’000: DA
 
-32
-
-no
-sì
-
 no
 
-sì
-no
-
-172.220
 L
 
 833.100
@@ -4997,12 +5016,17 @@ L
 
 corsi, formazione, ricerca
 
-CdS
-
 Ufficio della caccia e della pesca
 
 no
 
+CdS
+
+no
+
+33
+
+172.220
 L
 
 922.100
@@ -5017,11 +5041,6 @@ Ufficio della caccia e della pesca
 
 no
 
-no
-
-33
-
-172.220
 L
 
 922.100
@@ -5102,14 +5121,6 @@ Art.
 
 Oggetto
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
 L
 
 173.100
@@ -5125,17 +5136,34 @@ autorizzazione alla supplenza (interna, con colleghi) e
 relative retribuzioni e alla sostituzione (esterna, con
 personale ausiliario) degli impiegati
 
-SRU,
-Direzione IAS e
-Direzione OSC
-
-no
-
 L
 
 173.100
 
 10
+
+L
+
+173.100
+
+L
+L
+
+34
+
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
+SRU,
+Direzione IAS e
+Direzione OSC
+
+no
 
 riduzione del grado di occupazione su richiesta del
 dipendente e con l’accordo del funzionario dirigente
@@ -5146,10 +5174,6 @@ CdS
 SRU e Direzione IAS
 
 no
-
-L
-
-173.100
 
 12 e 17
 
@@ -5162,8 +5186,6 @@ CdS
 SRU e Direzione IAS
 
 sì
-
-L
 
 173.100
 
@@ -5178,8 +5200,6 @@ SRU e Direzione IAS
 
 no
 
-L
-
 173.100
 
 16 lett. g
@@ -5192,6 +5212,7 @@ SRU e Direzione IAS
 
 no
 
+172.220
 L
 
 173.100
@@ -5207,9 +5228,6 @@ CdS
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
-34
-
-172.220
 L
 
 173.100
@@ -5373,6 +5391,9 @@ DR
 
 no
 
+35
+
+172.220
 L
 
 173.300
@@ -5381,16 +5402,13 @@ L
 
 concessioni di anticipo sullo stipendio mensile
 
+CdS
+
 SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
 
-CdS
-
-35
-
-172.220
 L
 
 173.300
@@ -6031,6 +6049,6 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
 2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU
-2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286.
+2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414.
 
 40
