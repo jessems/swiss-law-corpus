@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Internationales Übereinkommen von 2004 vom 13. Februar 2004 zur Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen (mit Anhang)"
 lang: "de"
-version: "2018-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20180710/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20180710-de-pdf-a.pdf"
+version: "2018-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20181107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20181107-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 20131
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 In Kraft getreten für die Schweiz am 8. September 2017
 
-(Stand am 10. Juli 2018)
+(Stand am 7. November 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 unter Berufung auf Artikel 196 Absatz 1 des Seerechtsübereinkommens der Vereinten Nationen von 19822 der wie folgt lautet, «Die Staaten ergreifen alle notwendigen
@@ -2247,7 +2247,7 @@ Internationales Übereink. von 2004
 
 0.814.296
 
-Geltungsbereich am 10. Juli 201811
+Geltungsbereich am 7. November 201811
 Vertragsstaaten
 
 Ratifikation
@@ -2276,6 +2276,7 @@ Finnland*
 Frankreich*
 Georgien
 Ghana
+Grenada
 Griechenland
 Honduras
 Indonesien
@@ -2290,9 +2291,9 @@ Kiribati
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien*
+Lettland
 Libanon
 Liberia
-Litauen
 
 11. Mai
 2007 B
@@ -2331,6 +2332,8 @@ Litauen
 12. Januar
 2015 B
 26. November 2015 B
+26. Juli
+2018 B
 26. Juni
 2017 B
 10. Juli
@@ -2355,10 +2358,10 @@ Litauen
 10. Dezember 2009 B
 29. Juni
 2010 B
+11. Oktober
+2018 B
 15. Dezember 2011 B
 18. September 2008 B
-9. Februar
-2018 B
 
 8. September 2017
 8. September 2017
@@ -2383,6 +2386,8 @@ Litauen
 8. September 2017
 8. September 2017
 8. September 2017
+26. Oktober
+2018
 26. September 2017
 10. Oktober
 2017
@@ -2399,15 +2404,15 @@ Litauen
 8. September 2017
 8. September 2017
 8. September 2017
+11. Januar
+2019
 8. September 2017
 8. September 2017
-9. Mai
-2018
 
 11
 
-AS 2017 3837 5879, 2018 2785. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3837 5879, 2018 2785 4079. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 43
 
@@ -2422,6 +2427,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Litauen
 Madagaskar
 Malaysia
 Malediven
@@ -2447,6 +2453,7 @@ Russland
 Saudi-Arabien
 Schweden*
 Schweiz
+Serbien
 Seychellen
 Sierra Leone
 Singapur
@@ -2455,12 +2462,14 @@ St. Kitts und Nevis
 St. Lucia
 Syrien
 Südafrika
+Togo
 Tonga
 Trinidad und Tobago
 Tuvalu
 Türkei*
-Vereinigte Arabische Emirate
 
+9. Februar
+2018 B
 27. Juli
 2017 B
 27. September 2010 B
@@ -2478,6 +2487,8 @@ Vereinigte Arabische Emirate
 10. Mai
 2010
 
+9. Mai
+2018
 27. Oktober
 2017
 8. September 2017
@@ -2514,6 +2525,8 @@ Vereinigte Arabische Emirate
 2017 B
 24. November 2009
 24. September 2013 B
+26. Juli
+2018 B
 27. November 2017 B
 21. November 2007 B
 8. Juni
@@ -2526,6 +2539,7 @@ Vereinigte Arabische Emirate
 2. September 2005
 15. April
 2008 B
+17. September 2018 B
 16. April
 2014 B
 3. Januar
@@ -2533,8 +2547,6 @@ Vereinigte Arabische Emirate
 2. Dezember 2005 B
 14. Oktober
 2014 B
-6. Juni
-2017 B
 
 8. September 2017
 8. September 2017
@@ -2550,6 +2562,8 @@ Vereinigte Arabische Emirate
 8. September 2017
 8. September 2017
 8. September 2017
+26. Oktober
+2018
 27. Februar
 2018
 8. September 2017
@@ -2559,11 +2573,37 @@ Vereinigte Arabische Emirate
 8. September 2017
 8. September 2017
 8. September 2017
+17. Dezember 2018
 8. September 2017
 8. September 2017
 8. September 2017
 8. September 2017
+
+44
+
+Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen.
+Internationales Übereink. von 2004
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigte Arabische Emirate
+Zypern
+
+6. Juni
+8. August
+
+0.814.296
+
+Inkrafttreten
+
+2017 B
+2018 B
+
 8. September 2017
+8. November 2018
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
@@ -2572,4 +2612,10 @@ www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staats
 3003 Bern, bezogen werden.
 a Das Übereinkommen gilt nicht für Grönland.
 
-44
+45
+
+0.814.296
+
+46
+
+Schutz des ökologischen Gleichgewichts

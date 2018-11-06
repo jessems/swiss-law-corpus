@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convention internationale de 2004 du 13 février 2004 pour le contrôle et la gestion des eaux de ballast et sédiments des navires (avec annexe)"
 lang: "fr"
-version: "2018-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20180710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20180710-fr-pdf-a.pdf"
+version: "2018-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20181107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20181107-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 20131
 Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 Entrée en vigueur pour la Suisse le 8 septembre 2017
 
-(Etat le 10 juillet 2018)
+(Etat le 7 novembre 2018)
 
 Les Parties à la présente Convention,
 rappelant l’art. 196 par. 1 de la Convention des Nations Unies de 1982 sur le droit de
@@ -2234,7 +2234,7 @@ Signature du capitaine: ........................................................
 
 Protection de l’équilibre écologique
 
-Champ d’application le 10 juillet 201811
+Champ d’application le 7 novembre 201811
 Etats parties
 
 Ratification
@@ -2254,6 +2254,7 @@ Belgique
 Brésil
 Bulgarie
 Canada
+Chypre
 Congo (Kinshasa)
 Corée (Sud)
 Croatie*
@@ -2269,16 +2270,13 @@ France*
 Géorgie
 Ghana
 Grèce
+Grenade
 Honduras
 Iles Cook
 Iles Marshall
 Indonésie
 Iran*
 Jamaïque
-Japon*
-Jordanie
-Kenya
-Kiribati
 
 15 avril
 15 janvier
@@ -2294,6 +2292,7 @@ Kiribati
 14 avril
 30 avril
 8 avril
+8 août
 19 mai
 10 décembre
 29 juin
@@ -2309,16 +2308,13 @@ Kiribati
 12 janvier
 26 novembre
 26 juin
+26 juillet
 10 juillet
 2 février
 26 novembre
 24 novembre
 6 avril
 11 septembre
-10 octobre
-9 septembre
-14 janvier
-5 février
 
 11
 
@@ -2340,6 +2336,7 @@ Entrée en vigueur
 2010
 2018 A
 2010 A
+2018 A
 2014 A
 2009 A
 2010 A
@@ -2355,16 +2352,13 @@ Entrée en vigueur
 2015 A
 2015 A
 2017 A
+2018 A
 2017 A
 2010
 2009 A
 2015
 2011 A
 2017 A
-2014 A
-2014 A
-2008
-2007 A
 
 8 septembre
 8 septembre
@@ -2380,6 +2374,7 @@ Entrée en vigueur
 8 septembre
 30 juillet
 8 septembre
+8 novembre
 8 septembre
 8 septembre
 8 septembre
@@ -2395,16 +2390,13 @@ Entrée en vigueur
 8 septembre
 8 septembre
 26 septembre
+26 octobre
 10 octobre
 8 septembre
 8 septembre
 8 septembre
 8 septembre
 11 décembre
-8 septembre
-8 septembre
-8 septembre
-8 septembre
 
 2017
 2017
@@ -2420,6 +2412,7 @@ Entrée en vigueur
 2017
 2018
 2017
+2018
 2017
 2017
 2017
@@ -2435,10 +2428,7 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2446,7 +2436,7 @@ Entrée en vigueur
 2017
 2017
 
-RO 2017 3837 5879, 2018 2785.
+RO 2017 3837 5879, 2018 2785 4079.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2462,6 +2452,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Japon*
+Jordanie
+Kenya
+Kiribati
+Lettonie
 Liban
 Libéria
 Lituanie
@@ -2489,17 +2484,22 @@ Qatar
 Russie
 Saint-Kitts-et-Nevis
 Sainte-Lucie
+Serbie
 Seychelles
 Sierra Leone
 Singapour
 Suisse
 Suède*
 Syrie
+Togo
 Tonga
 Trinité-et-Tobago
-Turquie*
-Tuvalu
 
+10 octobre
+9 septembre
+14 janvier
+5 février
+11 octobre
 15 décembre
 18 septembre
 9 février
@@ -2519,6 +2519,11 @@ Tuvalu
 19 octobre
 10 mai
 
+2014 A
+2014 A
+2008
+2007 A
+2018 A
 2011 A
 2008 A
 2018 A
@@ -2540,6 +2545,11 @@ Tuvalu
 
 8 septembre
 8 septembre
+8 septembre
+8 septembre
+11 janvier
+8 septembre
+8 septembre
 9 mai
 8 septembre
 8 septembre
@@ -2557,6 +2567,11 @@ Tuvalu
 8 septembre
 8 septembre
 
+2017
+2017
+2017
+2017
+2019
 2017
 2017
 2018
@@ -2584,16 +2599,16 @@ Tuvalu
 24 mai
 30 août
 26 mai
+26 juillet
 27 novembre
 21 novembre
 8 juin
 24 septembre
 24 novembre
 2 septembre
+17 septembre
 16 avril
 3 janvier
-14 octobre
-2 décembre
 
 2014
 2016 A
@@ -2603,16 +2618,16 @@ Tuvalu
 2012 A
 2005 A
 2016
+2018 A
 2017 A
 2007 A
 2017 A
 2013 A
 2009
 2005
+2018 A
 2014 A
 2012 A
-2014 A
-2005 A
 
 8 septembre
 8 septembre
@@ -2622,14 +2637,14 @@ Tuvalu
 8 septembre
 8 septembre
 8 septembre
+26 octobre
 27 février
 8 septembre
 8 septembre
 8 septembre
 8 septembre
 8 septembre
-8 septembre
-8 septembre
+17 décembre
 8 septembre
 8 septembre
 
@@ -2642,15 +2657,40 @@ Tuvalu
 2017
 2017
 2018
+2018
 2017
 2017
 2017
 2017
 2017
+2018
 2017
 2017
-2017
-2017
+
+41
+
+0.814.296
+
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie*
+Tuvalu
+
+14 octobre
+2 décembre
+
+Entrée en vigueur
+
+2014 A
+2005 A
+
+8 septembre 2017
+8 septembre 2017
 
 * Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
@@ -2659,10 +2699,17 @@ www.imo.org/ou obtenus à la Direction du droit international public (DDIP), Sec
 traités internationaux, 3003 Berne.
 a La Conv. ne s’applique pas au Groënland.
 
-41
+42
+
+Contrôle et gestion des eaux de ballast et sédiments des navires.
+Conv. internationale 2004
 
 0.814.296
 
-42
+43
+
+0.814.296
+
+44
 
 Protection de l’équilibre écologique

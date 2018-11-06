@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2018-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20180710/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20180710-it-pdf-a.pdf"
+version: "2018-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20181107/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20181107-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 marzo 20131
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 10 luglio 2018)
+(Stato 7 novembre 2018)
 
 Le Parti alla presente Convenzione,
 ricordando l’articolo 196 paragrafo 1 della Convenzione delle Nazioni Unite del
@@ -2192,7 +2192,7 @@ Conv. internazionale del 2004
 
 0.814.296
 
-Campo d’applicazione il 10 luglio 201811
+Campo d’applicazione il 7 novembre 201811
 Stati partecipanti
 
 Ratifica
@@ -2210,6 +2210,7 @@ Belgio
 Brasile
 Bulgaria
 Canada
+Cipro
 Congo (Kinshasa)
 Corea (Sud)
 Croazia*
@@ -2229,14 +2230,11 @@ Giamaica
 Giappone*
 Giordania
 Grecia
+Grenada
 Honduras
 Indonesia
 Iran*
 Isole Cook
-Isole Marshall
-Kenya
-Kiribati
-Libano
 
 15 gennaio
 19 dicembre
@@ -2250,6 +2248,7 @@ Libano
 14 aprile
 30 aprile
 8 aprile
+8 agosto
 19 maggio
 10 dicembre
 29 giugno
@@ -2269,14 +2268,11 @@ Libano
 10 ottobre
 9 settembre
 26 giugno
+26 luglio
 10 luglio
 24 novembre
 6 aprile
 2 febbraio
-26 novembre
-14 gennaio
-5 febbraio
-15 dicembre
 
 11
 
@@ -2294,6 +2290,7 @@ Entrata in vigore
 2010
 2018 A
 2010 A
+2018 A
 2014 A
 2009 A
 2010 A
@@ -2313,14 +2310,11 @@ Entrata in vigore
 2014 A
 2014 A
 2017 A
+2018 A
 2017 A
 2015
 2011 A
 2010
-2009 A
-2008
-2007 A
-2011 A
 
 8 settembre
 8 settembre
@@ -2334,6 +2328,7 @@ Entrata in vigore
 8 settembre
 30 luglio
 8 settembre
+8 novembre
 8 settembre
 8 settembre
 8 settembre
@@ -2353,14 +2348,11 @@ Entrata in vigore
 8 settembre
 8 settembre
 26 settembre
+26 ottobre
 10 ottobre
 8 settembre
 8 settembre
 8 settembre
-8 settembre
-8 settembre
-8 settembre
-8 settembre
 
 2017
 2017
@@ -2374,6 +2366,7 @@ Entrata in vigore
 2017
 2018
 2017
+2018
 2017
 2017
 2017
@@ -2393,18 +2386,15 @@ Entrata in vigore
 2017
 2017
 2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
 2017
 
-RU 2017 3837 5879 e 2018 2785.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2017 3837 5879, 2018 2785 e 4079.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 39
 
@@ -2419,6 +2409,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Isole Marshall
+Kenya
+Kiribati
+Lettonia
+Libano
 Liberia
 Lituania
 Madagascar
@@ -2445,6 +2440,7 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Seicelle
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -2452,11 +2448,15 @@ Spagna
 Sudafrica
 Svezia*
 Svizzera
+Togo
 Tonga
 Trinidad e Tobago
-Turchia*
-Tuvalu
 
+26 novembre
+14 gennaio
+5 febbraio
+11 ottobre
+15 dicembre
 18 settembre
 9 febbraio
 27 luglio
@@ -2473,6 +2473,11 @@ Tuvalu
 9 gennaio
 10 maggio
 
+2009 A
+2008
+2007 A
+2018 A
+2011 A
 2008 A
 2018 A
 2017 A
@@ -2490,6 +2495,11 @@ Tuvalu
 2010
 
 8 settembre
+8 settembre
+8 settembre
+11 gennaio
+8 settembre
+8 settembre
 9 maggio
 27 ottobre
 8 settembre
@@ -2505,6 +2515,11 @@ Tuvalu
 8 settembre
 8 settembre
 
+2017
+2017
+2017
+2019
+2017
 2017
 2018
 2017
@@ -2531,6 +2546,7 @@ Tuvalu
 30 agosto
 26 maggio
 27 novembre
+26 luglio
 21 novembre
 8 giugno
 2 settembre
@@ -2538,10 +2554,9 @@ Tuvalu
 15 aprile
 24 novembre
 24 settembre
+17 settembre
 16 aprile
 3 gennaio
-14 ottobre
-2 dicembre
 
 2014
 2011 A
@@ -2553,6 +2568,7 @@ Tuvalu
 2005 A
 2016
 2017 A
+2018 A
 2007 A
 2017 A
 2005
@@ -2560,10 +2576,9 @@ Tuvalu
 2008 A
 2009
 2013 A
+2018 A
 2014 A
 2012 A
-2014 A
-2005 A
 
 8 settembre
 8 settembre
@@ -2575,6 +2590,7 @@ Tuvalu
 8 settembre
 8 settembre
 27 febbraio
+26 ottobre
 8 settembre
 8 settembre
 8 settembre
@@ -2582,8 +2598,7 @@ Tuvalu
 8 settembre
 8 settembre
 8 settembre
-8 settembre
-8 settembre
+17 dicembre
 8 settembre
 8 settembre
 
@@ -2597,6 +2612,7 @@ Tuvalu
 2017
 2017
 2018
+2018
 2017
 2017
 2017
@@ -2604,16 +2620,50 @@ Tuvalu
 2017
 2017
 2017
-2017
-2017
+2018
 2017
 2017
 
-* Riserve e dichiarazioni
+40
+
+Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
+Conv. internazionale del 2004
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Turchia*
+Tuvalu
+
+14 ottobre
+2 dicembre
+
+0.814.296
+
+Entrata in vigore
+
+2014 A
+2005 A
+
+8 settembre
+8 settembre
+
+2017
+2017
+
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, a eccezione di quelle della
 Svizzera. I testi in inglese si possono consultare sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ od ottenere presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
 a La Conv. non si applica alla Groenlandia.
 
-40
+41
+
+0.814.296
+
+42
+
+Protezione dell’equilibrio ecologico
