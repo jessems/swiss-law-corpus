@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179660/fr"
+version: "2018-11-07"
+source: "https://www.lexfind.ch/tolv/179662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -55,26 +55,26 @@ Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
 Par an
 
-3 000 F
+3 000 fr.
 
-720 F
+720 fr.
 
-1 500 F
+1 500 fr.
 
-2 220 F
+2 220 fr.
 
 Par mois
 
-250 F
+250 fr.
 
-60 F
+60 fr.
 
-125 F
+125 fr.
 
-185 F
+185 fr.
 
-1° Pour les exploitations avec tea-room, ces taux sont majorés de 20%. Pour chaque fumeur, 1 500 à 2 200 F par an pour tabacs, cigares et cigarettes sont normalement
-ajoutés à ces montants. Si l'exploitation sert aussi des repas, les normes pour les restaurateurs et hôteliers sont généralement appliquées.
+1° Pour les exploitations avec tea-room, ces taux sont majorés de 20%. Pour chaque fumeur, 1 500 à 2 200 francs par an pour tabacs, cigares et cigarettes sont
+normalement ajoutés à ces montants. Si l'exploitation sert aussi des repas, les normes pour les restaurateurs et hôteliers sont généralement appliquées.
 2° Lorsque d’autres denrées alimentaires sont également vendues dans une mesure étendue, les normes pour détaillants en denrées alimentaires sont applicables.
 b) détaillants en denrées alimentaires
 
@@ -82,57 +82,55 @@ Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
 Par an
 
-5 280 F
+5 280 fr.
 
-1 320 F
+1 320 fr.
 
-2 640 F
+2 640 fr.
 
-3 960 F
+3 960 fr.
 
 Par mois
 
-440 F
+440 fr.
 
-110 F
+110 fr.
 
-220 F
+220 fr.
 
-330 F
+330 fr.
 
-1° Pour chaque fumeur, 1 500 à 2 200 F par an pour tabacs, cigares et cigarettes sont ajoutés à ces montants.
+1° Pour chaque fumeur, 1 500 à 2 200 francs par an pour tabacs, cigares et cigarettes sont ajoutés à ces montants.
 2° En cas d’assortiment moins étendu, les déductions suivantes sont admises (par an) :
 Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
 Légumes frais
 
-300 F
+300 fr.
 
-75 F
+75 fr.
 
-150 F
+150 fr.
 
-225 F
+225 fr.
 
 Fruits frais
 
-300 F
+300 fr.
 
-75 F
+75 fr.
 
-150 F
+150 fr.
 
-225 F
+225 fr.
 
-Viande et charcuterie
+Viande et charcuterie 500 fr.
 
-500 F
+125 fr.
 
-125 F
+250 fr.
 
-250 F
-
-375 F
+375 fr.
 
 c) laitiers
 
@@ -140,86 +138,81 @@ Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
 Par an
 
-2 460 F
+2 460 fr.
 
-600 F
+600 fr.
 
-1 200 F
+1 200 fr.
 
-1 800 F
+1 800 fr.
 
 Par mois
 
-205 F
+205 fr.
 
-50 F
+50 fr.
 
-100 F
+100 fr.
 
-150 F
+150 fr.
 
 1° En cas d’assortiment plus étendu, les suppléments suivants sont pris en considération (par an) :
 Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
-Légumes frais
+Légumes frais 300 fr.
 
-300 F
+75 fr.
 
-75 F
+150 fr.
 
-150 F
-
-225 F
+225 fr.
 
 Fruits frais
 
-300 F
+300 fr.
 
-75 F
+75 fr.
 
-150 F
+150 fr.
 
-225 F
+225 fr.
 
 Charcuterie
 
-200 F
+200 fr.
 
-50 F
+50 fr.
 
-100 F
+100 fr.
 
-150 F
+150 fr.
 
 2° En cas d’assortiment étendu en denrées alimentaires, ainsi qu’en produits pour lessive et nettoyage, les normes pour détaillants en denrées alimentaires sont applicables.
 3° Pour les fromagers et laitiers sans magasin de vente, la moitié des taux indiqués sont ordinairement pris en compte.
 d) bouchers
 
-Adultes
-
-Enfants
-plus de 6 ans plus de 13 ans jusqu’à 18 ans
-plus de 3 ans jusqu’à 6 ans jusqu’à 13 ans
-
+Adultes Enfants plus de 3 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+jusqu’à 6 ans
+jusqu’à 13 ans
 Par an
 
-2 760 F
+2 760 fr.
 
-660 F
+660 fr.
 
-1 380 F
+1 380 fr.
 
-2 040 F
+2 040 fr.
 
 Par mois
 
-230 F
+230 fr.
 
-55 F
+55 fr.
 
-115 F
+115 fr.
 
-170 F
+170 fr.
 
 e) restaurateurs et hôteliers
 
@@ -227,27 +220,27 @@ Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
 Par an
 
-6 480 F
+6 480 fr.
 
-1 620 F
+1 620 fr.
 
-3 240 F
+3 240 fr.
 
-4 860 F
+4 860 fr.
 
 Par mois
 
-540 F
+540 fr.
 
-135 F
+135 fr.
 
-270 F
+270 fr.
 
-405 F
+405 fr.
 
 1° Les taux ne comprennent que la valeur des prélèvements en marchandises. Les autres prélèvements en nature et les parts privées aux frais généraux doivent être
 estimés séparément, en particulier conformément aux articles 8, 9 et 10.
-2° Le prélèvement de tabacsn’est pas compris dans les taux; pour chaque fumeur, 1 500 à 2 200 F par an sont généralement ajoutés.
+2° Le prélèvement de tabacsn’est pas compris dans les taux; pour chaque fumeur, 1 500 à 2 200 francs par an sont généralement ajoutés.
 2 Pour l’application des taux mentionnés à l’alinéa 1, l’âge des enfants au début de chaque exercice est déterminant. S’il y a plus de 3 enfants, il convient de déduire du total des taux
 pour enfants : 10% pour 4 enfants, 20% pour 5 enfants, 30% pour 6 enfants ou plus.
 3 Pour les commerces non énumérés et dans lesquels des prélèvements en nature sont effectués, ces prélèvements doivent être évalués selon les particularités de chaque cas.
@@ -259,22 +252,27 @@ Art. 9 Part privée aux frais de chauffage, éclairage, nettoyage, communication
 Pour les frais de chauffage, courant électrique, gaz, matériel de nettoyage, lessive, articles de ménage, raccordement à des moyens de communication modernes, radio et télévision,
 les montants suivants sont ordinairement pris en compte comme part privée aux frais généraux, si tous les frais de ce genre concernant le ménage privé ont été portés au débit de
 l’exploitation :
-Ménage avec 1 adulte Supplément par adulte en plus Supplément par enfant
+Ménage avec 1 adulte
+
+Supplément par adulte en plus
+
+Supplément par enfant
+
 Par an
 
-3 540 F
+3 540 fr.
 
-900 F
+900 fr.
 
-600 F
+600 fr.
 
 Par mois
 
-295 F
+295 fr.
 
-75 F
+75 fr.
 
-50 F
+50 fr.
 
 Art. 10 Part privée aux salaires du personnel de l’entreprise
 Si des employés de l’entreprise travaillent partiellement pour les besoins privés du propriétaire et de sa famille (préparation des repas, entretien des locaux et du linge privés, etc.), une
@@ -283,70 +281,80 @@ Art. 11 Déduction des salaires en nature des employés
 Les prestations en nature (nourriture, logement) accordées au personnel de l’entreprise doivent être débitées dans les comptes de l’entreprise à leur prix de revient, et non pas aux taux
 à forfait valables pour les employés. Si le prix de revient n’est pas connu et s’il n’est pas non plus déterminé sur la base d’un « compte de ménage », les montants suivants sont
 ordinairement déductibles pour la nourriture, par personne :
-Dans les hôtels Dans les autres exploitations
+Dans les hôtels
 et restaurants
+
+Dans les autres exploitations
+
 Par jour
 
-16 F
+16 fr.
 
-17 F
+17 fr.
 
 Par mois
 
-480 F
+480 fr.
 
-510 F
+510 fr.
 
 Par an
 
-5 760 F
+5 760 fr.
 
-6 120 F
+6 120 fr.
 
 Sous-section 2 Prélèvements en nature et parts privées aux frais généraux des propriétaires d’entreprises agricoles et forestières
 Art. 12 Prélèvements en nature
 1 Les montants indiqués ci-dessous représentent la valeur des denrées alimentaires de l’exploitant, de sa famille et des employés provenant de l’exploitation (auto-approvisionnement).
 Pour les employés de l’exploitation, leurs parts sont déduites au titre de salaire en nature, conformément à l’article 17.
-Adultes Enfants jusqu’à 6 ans plus de 6 ans jusqu’à 13 ans plus de 13 ans jusqu’à 18 ans
+Adultes
+
+Enfants jusqu’à 6 ans
+
+plus de 6 ans jusqu’à 13 ans
+
+plus de 13 ans jusqu’à 18 ans
+
 En règle générale
 
-960 F
+960 fr.
 
-240 F
+240 fr.
 
-480 F
+480 fr.
 
-720 F
+720 fr.
 
 Sans lait
 
-600 F
+600 fr.
 
-145 F
+145 fr.
 
-300 F
+300 fr.
 
-455 F
+455 fr.
 
 Avec lait, sans viande
 
-600 F
+600 fr.
 
-145 F
+145 fr.
 
-300 F
+300 fr.
 
-455 F
+455 fr.
 
 Exploitation sans animaux
 
-240 F
+240 fr.
 
-60 F
+60 fr.
 
-120 F
+120 fr.
 
-180 F
+180 fr.
 
 2 Pour l’application des taux mentionnés à l’alinéa 1, l’âge des enfants au début de chaque exercice est déterminant. S’il y a plus de 3 enfants, il convient de déduire du total des taux
 pour enfants : 10% pour 4 enfants, 20% pour 5 enfants, 30% pour 6 enfants ou plus.
@@ -357,31 +365,35 @@ Pour les frais de chauffage, courant électrique, gaz, matériel de nettoyage, l
 les montants suivants sont ordinairement pris en compte, par an, comme part privée aux frais généraux, si tous les frais de ce genre concernant le ménage privé ont été inscrits au
 débit de l’exploitation :
 Ménage
-Supplément par adulte en plus Supplément par enfant
 avec 1 adulte
+
+Supplément par adulte en plus
+
+Supplément par enfant
+
 Conditions favorables (selon l’article 9)
 
-3 540 F
+3 540 fr.
 
-900 F
+900 fr.
 
-600 F
+600 fr.
 
 En règle générale
 
-2 640 F
+2 640 fr.
 
-660 F
+660 fr.
 
-420 F
+420 fr.
 
 Conditions modestes
 
-2 100 F
+2 100 fr.
 
-540 F
+540 fr.
 
-360 F
+360 fr.
 
 Art. 15 Part privée aux salaires du personnel de l’exploitation
 La part privée aux salaires du personnel de l’exploitation est déterminée conformément à l’article 10.
@@ -389,58 +401,76 @@ Art. 16 Salaires en nature (pension et logement) pour employés agricoles
 1 Les salaires en nature des employés agricoles sont estimés de la manière suivante :
 a) pension
 
-Adultes Déjeuner Dîner Souper Pension complète
+Adultes
+
+Déjeuner
+
+Dîner
+
+Souper
+
+Pension complète
+
 jour
 
-3,50 F
+3,50 fr.
 
-10 F
+10 fr.
 
-8F
+8 fr.
 
-21,50 F
+21,50 fr.
 
 mois
 
-105 F
+105 fr.
 
-300 F
+300 fr.
 
-240 F
+240 fr.
 
-645 F
-
-1 260 F 3 600 F 2 880 F
-
-7 740 F
+645 fr.
 
 an
+
+1 260 fr.
+
+3 600 fr.
+
+2 880 fr.
+
+7 740 fr.
 
 b) logement
 
-Adultes Logement Pension et logement
+Adultes
+
+Logement
+
+Pension et logement
+
 jour
 
-11,50 F
+11,50 fr.
 
-33 F
+33 fr.
 
 mois
 
-345 F
+345 fr.
 
-990 F
+990 fr.
 
 an
 
-4 140 F
+4 140 fr.
 
-11 880 F
+11 880 fr.
 
 2 Pour les enfants, ces montants sont pris en compte à raison de 25% jusqu’à 6 ans, 50% de 6 à 13 ans et 75% de 13 à 18 ans. Pour les familles comptant plus de 4 enfants, l’article
 12, alinéa 2, est applicable.
-3 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge du blanchissage et de l’entretien, il convient d’ajouter 80 F par mois,
-respectivement 960 F par an.
+3 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge du blanchissage et de l’entretien, il convient d’ajouter 80 francs par mois,
+respectivement 960 francs par an.
 Art. 17 Déduction du salaire en nature chez l’employeur
 1 La déduction du salaire payé en nature par l'employeur se détermine de la manière suivante (prix de revient) :
 En règle générale
@@ -451,21 +481,21 @@ est ajoutée au revenu de l’exploitant
 
 par jour
 
-17 F
+17 fr.
 
-19 F
+19 fr.
 
 par mois
 
-510 F
+510 fr.
 
-570 F
+570 fr.
 
 par an
 
-6 120 F
+6 120 fr.
 
-6 840 F
+6 840 fr.
 
 2 Le montant déboursé en faveur du bénéficiaire pour la remise de vêtements, du linge de corps et des chaussures est déductible lorsqu’il est pris en considération dans le certificat de
 salaire.
@@ -476,24 +506,57 @@ Art. 18 Pension et logement des salariés
 ci-après, par personne :
 Adultes
 jour
+Déjeuner
 
 mois
 
 an
 
-3,50 F 105 F 1 260 F
-Déjeuner
-10 F 300 F 3 600 F
+3,50 fr.
+
+105 fr.
+
+1 260 fr.
+
 Dîner
-8 F 240 F 2 880 F
+
+10 fr.
+
+300 fr.
+
+3 600 fr.
+
 Souper
-21,50 F 645 F 7 740 F
+
+8 fr.
+
+240 fr.
+
+2 880 fr.
+
 Pension complète
-11,50 F 345 F 4 140 F
+
+21,50 fr.
+
+645 fr.
+
+7 740 fr.
+
 Logement (chambre)
 
-33 F 990 F 11 880 F
+11,50 fr.
+
+345 fr.
+
+4 140 fr.
+
 Pension complète avec logement
+
+33 fr.
+
+990 fr.
+
+11 880 fr.
 
 Enfants
 jusqu’à 6 ans
@@ -504,35 +567,43 @@ jusqu’à 13 ans
 plus de 13 ans
 jusqu’à 18 ans
 
-jour mois
+jour
+
+mois
 
 an
 
-jour mois
+jour
+
+mois
 
 an
 
-jour mois
+jour
+
+mois
 
 an
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
 
-F
+fr.
+
+Déjeuner
 
 1
 
@@ -544,11 +615,15 @@ F
 
 45
 
-540 2,50
+540
+
+2,50
 
 25
 
 900
+
+Dîner
 
 2,50
 
@@ -556,7 +631,19 @@ F
 
 900
 
-5 150 1 800 7,50 225 2 700
+5
+
+150
+
+1 800
+
+7,50
+
+225
+
+2 700
+
+Souper
 
 2
 
@@ -564,40 +651,86 @@ F
 
 720
 
-4 120 1 440
+4
 
-6 180 2 160
+120
 
-5,50 165 1 980 10,50 315 3 780
+1 440
 
-16 480 5 760
+6
 
-Déjeuner
-Dîner
-Souper
+180
+
+2 160
+
 Pension complète
-3
 
-90 1 080
+5,50
 
-6 180 2 160
+165
 
-9 270 3 240
+1 980
 
-8,50 255 3 060 16,50 495 5 940
+10,50
 
-25 750 9 000
+315
+
+3 780
+
+16
+
+480
+
+5 760
 
 Logement (chambre)
+
+3
+
+90
+
+1 080
+
+6
+
+180
+
+2 160
+
+9
+
+270
+
+3 240
+
+8,50
+
+255
+
+3 060
+
+16,50
+
+495
+
+5 940
+
+25
+
+750
+
+9 000
+
 Pension complète avec logement
-2 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge du blanchissage et de l'entretien, il convient d’ajouter 80 F par mois,
-respectivement 960 F par an.
+
+2 Lorsque l’employeur fournit également des vêtements, du linge de corps et des chaussures et qu’il se charge du blanchissage et de l'entretien, il convient d’ajouter 80 francs par mois,
+respectivement 960 francs par an.
 3 Lorsque l’employeur ne met pas seulement une chambre à disposition, mais un appartement, est ajouté au revenu imposable, en lieu et place des forfaits susmentionnés, le montant
 du loyer correspondant au prix local, respectivement le montant dont le loyer a été réduit par rapport aux loyers demandés usuellement dans la localité pour un logement analogue. Par
 personne adulte, les autres prestations de l’employeur doivent être appréciées comme suit :
-a) 70 F par mois/840 F par an pour l’agencement de l’appartement;
-b) 60 F par mois/720 F par an pour le chauffage et l’éclairage;
-c) 10 F par mois/120 F par an pour le nettoyage des habits et de l’appartement.
+a) 70 francs par mois/840 francs par an pour l’agencement de l’appartement;
+b) 60 francs par mois/720 francs par an pour le chauffage et l’éclairage;
+c) 10 francs par mois/120 francs par an pour le nettoyage des habits et de l’appartement.
 Pour les enfants, sont pris en considération la moitié des taux déterminés pour les adultes, sans tenir compte de leur âge.
 4 Le taux relatif au logement (chambre) tient compte d’une éventuelle occupation cumulative de la chambre.
 5 Pour les directeurs et gérants d’hôtel ou de restaurant ainsi que leurs proches, les taux prévus pour les restaurateurs et hôteliers à l’article 7, alinéa 1, lettre e, sont applicables.
@@ -662,14 +795,14 @@ le marché immobilier entre le 1er janvier de l’année précédant l’année 
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
-Année fiscale 2017
+Année fiscale 2018
 
-3 Pour l'année fiscale 2017, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 4,60% pour les immeubles de logements;
-b) 6,00% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,30% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
-d) 3,68% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
-e) 5,26% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (12)
+3 Pour l'année fiscale 2018, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 4,40% pour les immeubles de logements;
+b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
+c) 2,88% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
+d) 3,92% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
+e) 5,15% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (14)
 Commission d'experts
 
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
@@ -737,10 +870,12 @@ Entrée en vigueur
 07.12.2016
 15.11.2017
 04.09.2018
+31.10.2018
 
 14.12.2016
 22.11.2017
 04.09.2018
+07.11.2018
 
 Modifications :
 1. n.t. : 20/2
@@ -760,3 +895,4 @@ a. : 2°cons.
 11. n.t. : 25/3
 12. n.t. : 25/3
 13. n.t. : rectification selon 7C/1, B 2 05 (22/8, 25/4b)
+14. n.t. : 25/3
