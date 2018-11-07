@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea"
 lang: "it"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20141201-it-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20181108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20181108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordinanza
 che istituisce provvedimenti nei confronti della Guinea
-del 24 febbraio 2010 (Stato 1° dicembre 2014)
+del 24 febbraio 2010 (Stato 8 novembre 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -82,7 +82,7 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato 2.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe per motivi
+2 La Segreteria di Stato della migrazione (SEM)3 può concedere deroghe per motivi
 
 umanitari documentati, se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Guinea o se la tutela di
 interessi svizzeri lo esige.
@@ -92,8 +92,8 @@ Art. 5
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 2.3
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 2.4
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
 3 Il
@@ -119,12 +119,17 @@ delle risorse economiche bloccati.
 
 3
 
+4
+
 2
 
+La designazione dell’unità amministrativa è stata adattatain applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3709).
 
-Provvedimenti nei confronti della Guinea. O
+Istituzione di provvedimenti nei confronti della Guinea. O
 
 Art. 7
 
@@ -134,7 +139,7 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 2 o 4 della presente ordinanza è punito conformemente
 
-all’articolo 9 LEmb.4
+all’articolo 9 LEmb.5
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
@@ -144,8 +149,8 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri o confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore5
-Art. 7a6
+Sezione 3: Pubblicazione ed entrata in vigore6
+Art. 7a7
 
 Pubblicazione
 
@@ -155,7 +160,7 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 16 dicembre 20097 che istituisce provvedimenti nei confronti della
+L’ordinanza del 16 dicembre 20098 che istituisce provvedimenti nei confronti della
 Guinea è abrogata.
 Art. 9
 
@@ -163,10 +168,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 25 febbraio 2010.
 
-4
 5
 6
 7
+8
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3709).
@@ -182,30 +187,31 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 Commercio con l’estero
 
-Allegato 18
+Allegato 19
 
-8
+9
 
 4
 
 Abrogato dal n. II dell’O del 5 nov. 2014, con effetto dal 1° dic. 2014 (RU 2014 3709).
 
-Provvedimenti nei confronti della Guinea. O
+Istituzione di provvedimenti nei confronti della Guinea. O
 
 946.231.138.1
-Allegato 29
+Allegato 210
 (art. 2 e 4)
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
+di entrata e di transito nonché imprese e organizzazioni
+interessate dalle sanzioni finanziarie
 
-9
+10
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+Non pubblicato nella RU (RU 2013 255, 2018 3907). È possibile ordinare il contenuto
+dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 5
 
