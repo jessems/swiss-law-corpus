@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2017-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170803-fr-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20181108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20181108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 3
-
-août 2017)
+(Etat le 8 novembre 2018)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -241,7 +239,7 @@ Art. 11
 Application des règlements de l’air
 
 Sous réserve des dispositions de la présente Convention, les lois et règlements d’un
-Etat contractant relatifs à l’entrée et à la sortie de son territoire des aéronefs employés à la navigation aérienne internationale, bu relatifs à l’exploitation et à la navigation desdits aéronefs à l’intérieur de son territoire, s’appliquent, sans distinction de
+Etat contractant relatifs à l’entrée et à la sortie de son territoire des aéronefs employés à la navigation aérienne internationale, ou relatifs à l’exploitation et à la navigation desdits aéronefs à l’intérieur de son territoire, s’appliquent, sans distinction de
 nationalité, aux aéronefs de tous les Etats contractants et lesdits aéronefs doivent s’y
 conformer à l’entrée, à la sortie et à l’intérieur du territoire de cet Etat.
 Art. 12
@@ -380,7 +378,8 @@ Au cours d’un vol à destination ou en provenance du territoire d’un autre
 Etat contractant ou transitant par ce territoire, tout aéronef est temporairement admis en franchise de droits, sous réserve des règlements douaniers de
 cet Etat. Le carburant, les huiles lubrifiantes, les pièces de rechange, l’équipement habituel et les provisions de bord se trouvant dans un aéronef d’un
 Etat contractant à son arrivée sur le territoire d’un autre Etat contractant et
-s’y trouvant encore lors de son départ de ce territoire, sont exempts des droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’Etat ou les autorités locales. Cette exemption ne s’applique pas
+s’y trouvant encore lors de son départ de ce territoire, sont exempts des
+droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’Etat ou les autorités locales. Cette exemption ne s’applique pas
 7
 
 0.748.0
@@ -479,9 +478,10 @@ Documents de bord des aéronefs
 
 Tout aéronef d’un Etat contractant employé à la navigation internationale doit, conformément aux conditions prescrites par la présente Convention, avoir à bord les
 documents suivants:
-a)
 
 5
+
+a)
 
 son certificat d’immatriculation;
 
@@ -1114,11 +1114,7 @@ La Commission de Navigation aérienne se compose de dix-neuf membres, nommés
 par le Conseil parmi des personnes proposées par des Etats contractants. Ces personnes doivent posséder les titres et qualités ainsi que l’expérience voulus en matière
 de science et de pratique de l’aéronautique. Le Conseil invite tous les Etats contractants à soumettre des candidatures. Le Président de la Commission de Navigation
 aérienne est nommé par le Conseil.
-Art. 57
 
-Fonctions de la Commission
-
-La Commission de Navigation aérienne doit:
 10
 
 18
@@ -1128,8 +1124,13 @@ Amendé par le Prot. du 6 oct. 1989, en vigueur pour la Suisse depuis le 18 avri
 
 Aviation civile internationale. Conv.
 
+Art. 57
+
 0.748.0
 
+Fonctions de la Commission
+
+La Commission de Navigation aérienne doit:
 a)
 
 examiner et recommander au Conseil, pour adoption, des modifications aux
@@ -1695,19 +1696,21 @@ Annexe 1
 
 Licences du personnel
 
-Onzième édition, juillet 2011
-Dernier amendement: no 174, applicable depuis le 9 novembre 2017
+Douzième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Dernier amendement: –
 Annexe 2
 
 Règles de l’air
 
 Dixième édition, juillet 2005
-Dernier amendement: no 45, applicable depuis le 10 novembre 2016
+Dernier amendement: n° 45, applicable depuis le 10 novembre 2016
 Annexe 3
 
 Assistance météorologique à la navigation aérienne internationale
 
-Dix-neuvième édition, juillet 2016, applicable depuis le 10 novembre 2016
+Vingtième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Partie I: SARP essentielles
+Partie II: Appendices et suppléments
 Dernier amendement: –
 Annexe 4
 
@@ -1725,19 +1728,17 @@ Annexe 6
 
 Exploitation technique des aéronefs
 
-Partie 1: Aviation de transport commercial international – Avions
-Dixième édition, juillet 2016
-Dernier amendement: 41, applicable depuis le 27 avril 2017
-Partie 2: Aviation générale internationale – Avions
-Neuvième édition, juillet 2016
-Dernier amendement: 35, applicable depuis le 27 avril 2017
-Partie 3: Vols internationaux d’hélicoptères
-Huitième édition, juillet 2016
+Partie I: Aviation de transport commercial international - Avions
+Onzième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Dernier amendement: –
+Partie II: Aviation générale internationale – Avions
+Dixième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Dernier amendement: –
 18
 
 30
 
-Ces annexes ne sont pas publiées au RO (RO 2017 6503). Consultation: site de l’OFAC,
+Ces annexes ne sont pas publiées au RO (RO 2018 5395). Consultation: site de l’OFAC,
 www.bazl.admin.ch; commande: OACI, Groupe de la vente des documents,
 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int.
 
@@ -1745,7 +1746,9 @@ Aviation civile internationale. Conv.
 
 0.748.0
 
-Dernier amendement: 21, applicable depuis le 27 avril 2017
+Partie III: Vols internationaux d’hélicoptères
+Neuvième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Dernier amendement: –
 Annexe 7
 
 Marques de nationalité et d’immatriculation des aéronefs
@@ -1756,21 +1759,21 @@ Annexe 8
 
 Navigabilité des aéronefs
 
-Onzième édition, juillet 2010
-Dernier amendement: no 105-A, applicable depuis le 10 novembre 2016
+Douzième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Dernier amendement: –
 Annexe 9
 
 Facilitation
 
-Quatorzième édition, octobre 2015, applicable depuis le 25 février 2016
+Quinzième édition, octobre 2017, applicable depuis le 23 février 2018
 Dernier amendement: –
 Annexe 10
 
 Télécommunications aéronautiques
 
 Volume I: Aides radio à la navigation
-Sixième édition, juillet 2006
-Dernier amendement: no 90, applicable depuis le 10 novembre 2016
+Septième édition, juillet 2018, applicable depuis le 8 novembre 2018
+Dernier amendement: –
 Volume II: Procédures de télécommunication, y compris celles qui ont le caractère
 de procédures pour les services de navigation aérienne
 Septième édition, juillet 2016, applicable depuis le 10 novembre 2016
@@ -1785,24 +1788,24 @@ Dernier amendement: –
 Volume V: Emploi du spectre des radiofréquences aéronautiques
 Troisième édition, juillet 2013, applicable depuis le 14 novembre 2013
 Dernier amendement: –
+
+31
+
+0.748.0
 Annexe 11
+
+Aviation
 
 Services de la circulation aérienne
 
 Quatorzième édition, juillet 2016, applicable depuis le 10 novembre 2016
-31
-
-0.748.0
-
-Aviation
-
 Dernier amendement: –
 Annexe 12
 
 Recherches et sauvetage
 
 Huitième édition, juillet 2004
-Dernier amendement: no 18, applicable depuis le 22 novembre 2007
+Dernier amendement: n° 18, applicable depuis le 22 novembre 2007
 Annexe 13
 
 Enquêtes sur les accidents et incidents d’aviation
@@ -1830,25 +1833,26 @@ Annexe 16
 Protection de l’environnement
 
 Volume I: Bruit des aéronefs
-Septième édition, juillet 2014
-Dernier amendement: no 12, applicable depuis le 1er janvier 2018
+Huitième édition, juillet 2017, applicable depuis le 1er janvier 2018
+Dernier amendement: –
 Volume II: Emissions des moteurs d’aviation
-Troisième édition, juillet 2008
-Dernier amendement: no 9, applicable depuis le 1er janvier 2018
+Quatrième édition, juillet 2017, applicable depuis le 1er janvier 2018
+Dernier amendement: –
 Volume III: Emissions de CO2 des avions
 Première édition, juillet 2017, applicable depuis le 1er janvier 2018
 Dernier amendement: –
-Annexe 17
 
-Sûreté
-
-Dixième édition, avril 2017, applicable depuis le 3 août 2017
 32
 
 Aviation civile internationale. Conv.
 
+Annexe 17
+
 0.748.0
 
+Sûreté
+
+Dixième édition, avril 2017, applicable depuis le 3 août 2017
 Dernier amendement: –
 Annexe 18
 
@@ -1867,7 +1871,8 @@ droit fédéral ni traduits dans les langues nationales suisses, à l’exceptio
 qui est une langue officielle de l’Organisation de l’aviation civile internationale
 (OACI).
 3. Le texte des annexes et de leurs amendements est accessible sur le site web de
-l’OFAC. Il peut d’autre part être obtenu contre paiement auprès de l’OACI.
+l’office fédéral de l’aviation civile (OFAC). Il peut d’autre part être obtenu contre
+paiement auprès de l’OACI.
 
 33
 
@@ -2991,11 +2996,9 @@ Réserves et déclarations
 Suisse
 Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse a fait la
 déclaration suivante:
-«Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont
-convenu avec les autorités de la Principauté de Liechtenstein que la convention
-s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le
-traité du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au
-territoire douanier suisse20 sera en vigueur.»
+«Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont convenu avec les autorités de la Principauté de Liechtenstein que la convention s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le traité du 29
+mars 1923 concernant la réunion de la Principauté de Liechtenstein au territoire
+douanier suisse20 sera en vigueur.»
 
 20
 
