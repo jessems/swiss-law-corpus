@@ -4,15 +4,15 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi"
 lang: "fr"
-version: "2015-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20151204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20151204-fr-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20181108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20181108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.121.8
 Ordonnance
 instituant des mesures à l’encontre du Burundi
-du 4 décembre 2015 (Etat le 4 décembre 2015)
+du 4 décembre 2015 (Etat le 8 novembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -190,6 +190,7 @@ les sanctions financières
 
 4
 
-Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur
-Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes
-> Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (RO 2018 3905). Le texte de l’annexe peut être commandé au SECO,
+secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos.
