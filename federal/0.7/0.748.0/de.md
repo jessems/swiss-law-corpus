@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2017-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170803/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170803-de-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20181108/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20181108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 3. August 2017)
+(Stand am 8. November 2018)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -511,6 +511,9 @@ Jedes in der internationalen Luftfahrt verwendete Luftfahrzeug eines Vertragssta
 hat gemäss den in diesem Übereinkommen vorgeschriebenen Bedingungen folgende
 Papiere mitzuführen:
 a)
+
+seinen Eintragungsschein;
+
 b)
 
 sein Lufttüchtigkeitszeugnis;
@@ -540,8 +543,6 @@ Fracht.
 Art. 30
 
 10
-
-seinen Eintragungsschein;
 
 Luftfahrzeugfunkausrüstung
 
@@ -1747,14 +1748,13 @@ Internationale Zivilluftfahrt. Übereink.
 0.748.0
 
 Anhänge16
-1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale
-Zivilluftfahrt sind in Kraft:
+1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale Zivilluftfahrt sind in Kraft:
 Anhang 1
 
 Lizenzierung von Luftfahrtpersonal
 
-Elfte Auflage, Juli 2011
-Letzte Änderung: Nr. 174, anwendbar seit 9. November 2017
+Zwölfte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
 Anhang 2
 
 Verkehrsregeln
@@ -1765,7 +1765,9 @@ Anhang 3
 
 Meteorologische Dienste
 
-Neunzehnte Auflage, Juli 2016, anwendbar seit 10. November 2016
+Zwanzigste Auflage, Juli 2018, anwendbar seit 8. November 2018
+Teil I: essentielle SARP
+Teil II: Beilage und Zusätze
 Letzte Änderung: –
 Anhang 4
 
@@ -1783,19 +1785,16 @@ Anhang 6
 
 Betrieb von Luftfahrzeugen
 
-Teil 1: Internationaler kommerzieller Lufttransport – Flugzeug
-Zehnte Auflage, Juli 2016
-Letzte Änderung: 41, anwendbar seit 27. April 2017
-Teil 2: Internationale allgemeine Luftfahrt – Flugzeug
-Neunte Auflage, Juli 2016
-Letzte Änderung: 35, anwendbar seit 27. April 2017
+Teil I: Internationaler kommerzieller Lufttransport – Flugzeug
+Elfte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
 
 16
 
-Die Anhänge sind in der AS nicht veröffentlicht (AS 2017 6503). Die Texte dieser Anhänge und der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch, in französischer oder englischer Sprache publiziert oder können bei der ICAO (Organisation de
-l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa
-Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig bezogen
-werden.
+Die Anhänge sind in der AS nicht veröffentlicht (AS 2017 6503, 2018 5395). Die Texte
+dieser Anhänge und der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch,
+in französischer oder englischer Sprache publiziert oder können bei der ICAO (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999 RobertBourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig
+bezogen werden.
 
 31
 
@@ -1803,9 +1802,12 @@ werden.
 
 Luftfahrt
 
-Teil 3: Internationale Flüge von Helikoptern
-Achte Auflage, Juli 2016
-Letzte Änderung: 21, anwendbar seit 27. April 2017
+Teil II: Internationale allgemeine Luftfahrt – Flugzeug
+Zehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
+Teil III: Internationale Flüge von Helikoptern
+Neunte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
 Anhang 7
 
 Nationalitäts- und Registrierungskennzeichen von Luftfahrzeugen
@@ -1816,21 +1818,21 @@ Anhang 8
 
 Lufttüchtigkeit von Luftfahrzeugen
 
-Elfte Auflage, Juli 2010
-Letzte Änderung: Nr. 105-A, anwendbar seit 10. November 2016
+Zwölfte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
 Anhang 9
 
 Erleichterungen der Luftfahrt (Facilitation)
 
-Vierzehnte Auflage, Oktober 2015, anwendbar seit 25. Februar 2016
+Fünftzehnte Auflage, Oktober 2017, anwendbar seit 23. Februar 2018
 Letzte Änderung: –
 Anhang 10
 
 Flugfunk
 
 Volume I: Radionavigationshilfen
-Sechste Auflage, Juli 2006
-Letzte Änderung: Nr. 90, anwendbar seit 10. November 2016
+Siebte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
 Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicherungsverfahren
 Siebte Auflage, Juli 2016, anwendbar seit 10. November 2016
 Letzte Änderung: –
@@ -1841,17 +1843,17 @@ Letzte Änderung: Nr. 90, anwendbar seit 10. November 2016
 Volume IV: Überwachungs- und Antikollisionssysteme
 Fünfte Auflage, Juli 2014, anwendbar seit 13. November 2014
 Letzte Änderung: –
-Volume V: Anwendungsspektrum aeronautischer Frequenzen
-Dritte Auflage, Juli 2013, anwendbar seit 14. November 2013
-Letzte Änderung: –
 
 32
 
 Internationale Zivilluftfahrt. Übereink.
 
-Anhang 11
-
 0.748.0
+
+Volume V: Anwendungsspektrum aeronautischer Frequenzen
+Dritte Auflage, Juli 2013, anwendbar seit 14. November 2013
+Letzte Änderung: –
+Anhang 11
 
 Luftverkehrsdienste (ATC, Luftraumüberwachung)
 
@@ -1890,21 +1892,22 @@ Anhang 16
 Umweltschutz
 
 Volume I: Flugzeuglärm
-Siebte Auflage, Juli 2014
-Letzte Änderung: Nr. 12, anwendbar seit 1. Januar 2018
+Achte Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Letzte Änderung: –
 Volume II: Triebwerk-Emissionen
-Dritte Auflage, Juli 2008
-Letzte Änderung: Nr. 9, anwendbar seit 1. Januar 2018
-Volume III: CO2-Emissionen der Flugzeugen
-Erste Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Vierte Auflage, Juli 2017, anwendbar seit 1. Januar 2018
 Letzte Änderung: –
 
 33
 
 0.748.0
-Anhang 17
 
 Luftfahrt
+
+Volume III: CO2-Emissionen der Flugzeugen
+Erste Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Letzte Änderung: –
+Anhang 17
 
 Luftsicherheit
 
@@ -1925,8 +1928,9 @@ Letzte Änderung: –
 2. Die Anhänge und ihre Änderungen werden nicht in der Amtlichen Sammlung des
 Bundesrechts veröffentlicht und werden nicht in die Landessprachen übersetzt. Eine
 Ausnahme bildet das Französische, welches eine offizielle Sprache der Internationalen Zivilluftfahrtorganisation (ICAO) ist.
-3. Die Anhänge werden auf der Website des BAZL publiziert. Sie können zudem
-bei der ICAO kostenpflichtig bezogen werden.
+3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL)
+publiziert. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation
+(ICAO) kostenpflichtig bezogen werden.
 
 34
 
@@ -2261,8 +2265,8 @@ Kongo (Brazzaville)
 1956 B
 15. Januar
 1960 B
-1946
 13. Februar
+1946
 19. August
 1976 B
 21. August
@@ -2446,8 +2450,8 @@ Niger
 1949
 11. Februar
 1947
-1953 B
 29. Januar
+1953 B
 8. Januar
 1992 B
 28. April
@@ -2467,8 +2471,8 @@ Niger
 1988 B
 13. Januar
 1962 B
-1970 B
 30. Januar
+1970 B
 10. Dezember 1992 B
 25. Juni
 1946
@@ -2655,18 +2659,18 @@ Tadschikistan
 14. November 1960 B
 5. Mai
 1947
-1973 B
 24. Januar
+1973 B
 26. August
 1948 B
 6. November 1947 B
-1995 B
 4. Oktober
+1995 B
 18. Januar
 1960 B
 15. Dezember 1975 B
-1946
 21. Januar
+1946
 8. April
 1946
 1. März
@@ -2697,8 +2701,8 @@ Tadschikistan
 19. Februar
 1962 B
 7. November 1946
-1947
 6. Februar
+1947
 11. November 1960 B
 14. Dezember 2000 B
 25. April
@@ -2872,8 +2876,8 @@ Zypern
 10. August
 1992 B
 30. September 1969 B
-1954
 14. Januar
+1954
 13. Oktober
 1992 B
 17. August
@@ -2890,8 +2894,8 @@ Zypern
 1980 B
 28. Juni
 1961 B
-1961 B
 17. Januar
+1961 B
 
 23. Mai
 1962
