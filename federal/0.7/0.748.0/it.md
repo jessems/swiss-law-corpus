@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2017-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170803/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170803-it-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20181108/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20181108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 3 agosto 2017)
+(Stato 8 novembre 2018)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
@@ -475,6 +475,9 @@ Art. 28
 Impianti e servizi di navigazione aerea e sistemi normalizzati
 
 Ogni Stato contraente si impegna, per quanto lo ritenga possibile:
+
+4
+
 a)
 
 Ad impiantare sul suo territorio aeroporti, servizi di radiocomunicazioni,
@@ -493,15 +496,6 @@ A collaborare in quei provvedimenti internazionali destinati a garantire la
 pubblicazione di carte e diagrammi aeronautici, conformemente alle norme
 che potrebbero essere raccomandate o introdotte in virtù della presente Convenzione.
 
-Capo V: Condizioni da adempiere circa gli aeromobili
-Art. 29
-
-Documenti di bordo degli aeromobili
-
-Ogni aeromobile di uno Stato contraente, adibito alla navigazione aerea internazionale, deve, in conformità delle condizioni prescritte dalla presente Convenzione,
-avere a bordo i seguenti documenti:
-4
-
 RS 0.232.01/.02
 
 9
@@ -510,6 +504,13 @@ RS 0.232.01/.02
 
 Aviazione
 
+Capo V: Condizioni da adempiere circa gli aeromobili
+Art. 29
+
+Documenti di bordo degli aeromobili
+
+Ogni aeromobile di uno Stato contraente, adibito alla navigazione aerea internazionale, deve, in conformità delle condizioni prescritte dalla presente Convenzione,
+avere a bordo i seguenti documenti:
 a)
 
 il certificato di immatricolazione;
@@ -565,34 +566,31 @@ Certificati di navigabilità
 Ogni aeromobile adibito alla navigazione aerea internazionale dev’essere munito di
 un certificato di navigabilità rilasciato o reso valido dallo Stato nel quale l’aeromobile è immatricolato.
 Art. 32
-
-Licenze del personale
-
 a)
 
+10
+
+Licenze del personale
 Il pilota e gli altri membri del personale di bordo di ogni aeromobile adibito
 alla navigazione aerea internazionale, devono essere provvisti delle patenti
 di abilitazione e delle licenze rilasciate o rese valide dallo Stato nel quale
 l’aeromobile è immatricolato.
 
-b)
+Aviazione civile internazionale. Conv.
 
-Ogni Stato contraente ha il diritto di non riconoscere, per la circolazione
-aerea al disopra del suo territorio, le patenti di abilitazione e le licenze conferite a un suo cittadino da un altro Stato contraente.
+b)
 
 Art. 33
 
+0.748.0
+
+Ogni Stato contraente ha il diritto di non riconoscere, per la circolazione
+aerea al disopra del suo territorio, le patenti di abilitazione e le licenze conferite a un suo cittadino da un altro Stato contraente.
 Riconoscimento dei certificati e delle licenze
 
 I certificati di navigabilità le patenti di abilitazione e le licenze, rilasciati o resi validi
 dallo Stato contraente nel quale l’aeromobile è immatricolato, sono riconosciuti
 validi dagli altri Stati contraenti, purché le condizioni richieste per il rilascio o la
-10
-
-Aviazione civile internazionale. Conv.
-
-0.748.0
-
 convalidazione di queste patenti e licenze siano equivalenti o superiori ai requisiti
 minimi che potrebbero essere stabiliti in virtù della presente Convenzione.
 Art. 34
@@ -632,6 +630,12 @@ Apparecchi fotografici
 Ogni Stato contraente può vietare o regolare l’uso di apparecchi fotografici a bordo
 degli aeromobili che sorvolano il suo territorio.
 
+11
+
+0.748.0
+
+Aviazione
+
 Capo VI: Norme e metodi raccomandati internazionali
 Art. 37
 
@@ -641,13 +645,6 @@ Ogni Stato contraente si impegna a prestare il suo concorso per raggiungere il p
 alto grado possibile di uniformità nei regolamenti, nelle norme, nei procedimenti e
 nei metodi d’organizzazione relativi agli aeromobili, al personale, alle aviolinee ed
 ai servizi ausiliari, laddove tale uniformità faciliterebbe e migliorerebbe la navigazione aerea.
-
-11
-
-0.748.0
-
-Aviazione
-
 A tale scopo, l’Organizzazione per l’Aviazione civile internazionale adotta e modifica, secondo le necessità, le norme, i metodi raccomandati e i procedimenti internazionali che concernono:
 a)
 
@@ -712,28 +709,32 @@ adozione dell’emendamento alla norma internazionale o indicare i provvedimenti
 che si propone di prendere. In tal caso, il Consiglio avvertirà immediatamente tutti
 gli altri Stati della diversità esistente con uno o più punti della norma internazionale
 e il metodo nazionale corrispondente dello Stato di cui si tratta.
-Art. 39
-a)
 
 12
 
+Aviazione civile internazionale. Conv.
+
+Art. 39
+
+0.748.0
+
 Annotazioni sui certificati e le licenze
+
+a)
+
 Ogni aeromobile o elemento d’aeromobile per il quale esiste una norma internazionale di navigabilità o di rendimento e che al momento del rilascio
 del certificato di navigabilità non ha in tutto i requisiti richiesti da detta norma, deve recare annotata sul suo certificato, o in allegato a questo, la distinta
 completa dei punti nei quali i requisiti richiesti non sono completamente
 raggiunti.
 
-Aviazione civile internazionale. Conv.
-
 b)
-
-Art. 40
-
-0.748.0
 
 Ogni persona munita di una licenza che non soddisfi in tutto alle condizioni
 poste dalla norma internazionale relativa alla classe di licenza o di patente di
 cui è titolare, deve far annotare sulla sua licenza, o in allegato a questa, la distinta completa dei punti in cui non soddisfa a dette condizioni.
+
+Art. 40
+
 Validità dei certificati e delle licenze annotati
 
 Nessun aeromobile o membro del personale il cui certificato o la cui licenza è stata
@@ -766,6 +767,13 @@ Nome e composizione
 È istituita un’organizzazione che porterà il nome di Organizzazione per l’Aviazione
 civile internazionale. Essa sarà composta di un’Assemblea, di un Consiglio e di tutti
 gli altri organi che potrebbero rendersi necessari.
+
+13
+
+0.748.0
+
+Aviazione
+
 Art. 44
 
 Obiettivi
@@ -777,12 +785,6 @@ a)
 
 garantire lo sviluppo ordinato e sicuro dell’aviazione civile internazionale
 nel mondo intero;
-
-13
-
-0.748.0
-
-Aviazione
 
 b)
 
@@ -838,13 +840,6 @@ Prima riunione dell’Assemblea
 
 Per la sua prima riunione, l’Assemblea è convocata dal Consiglio interinale dell’Organizzazione provvisoria sopra menzionata, non appena entrata in vigore la presente
 Convenzione, alla data e nel luogo che fisserà il Consiglio interinale.
-Art. 47
-
-Capacità giuridica
-
-L’Organizzazione ha, sul territorio di ogni Stato contraente, la capacità giuridica
-necessaria per l’esercizio delle sue funzioni. Essa ha completa personalità giuridica
-laddove la costituzione e le leggi dello Stato interessato lo permettano.
 
 5
 
@@ -855,17 +850,28 @@ mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
 
 Aviazione civile internazionale. Conv.
 
+Art. 47
+
 0.748.0
+
+Capacità giuridica
+
+L’Organizzazione ha, sul territorio di ogni Stato contraente, la capacità giuridica
+necessaria per l’esercizio delle sue funzioni. Essa ha completa personalità giuridica
+laddove la costituzione e le leggi dello Stato interessato lo permettano.
 
 Capo VIII: L’Assemblea
 Art. 48
 
 Riunioni e votazioni
 
-a)6 L’Assemblea si riunisce una volta almeno ogni tre anni ed è convocata dal
+a)6
+
+L’Assemblea si riunisce una volta almeno ogni tre anni ed è convocata dal
 Consiglio in tempo e luogo utili. Essa può tenere una sessione straordinaria
 in qualsiasi momento su convocazione dei Consiglio o su richiesta indirizzata al Segretariato generale da un numero di Stati contraenti pari al quinto
 almeno del numero totale di detti Stati.
+
 b)
 
 Tutti gli Stati contraenti hanno eguale diritto di farsi rappresentare alle riunioni dell’Assemblea e ciascuno di essi ha diritto ad un voto. I delegati rappresentanti gli Stati contraenti possono aggregarsi dei consiglieri tecnici, i
@@ -903,14 +909,24 @@ stimerà necessarie o utili;
 
 e)7 votare dei preventivi annuali e determinare le disposizioni finanziarie
 dell’Organizzazione, conformemente alle disposizioni del Capo XII;
-
+f)
 6
 
 7
 
-f)
-
 verificare le spese ed approvare i conti dell’Organizzazione;
+Emendato dai Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 (RU 1957 216;
+FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato
+dall’AF il 19 lug. 1963, in vigore per la Svizzera dall’11 set. 1975 (RU 1976 496;
+FF 1963 II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal
+12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
+
+15
+
+0.748.0
+
+Aviazione
 
 g)
 
@@ -922,19 +938,7 @@ delegare al Consiglio i poteri e l’autorità necessari od utili all’esercizi
 funzioni dell’Organizzazione, e revocare o modificare in qualsiasi momento
 tali delegazioni di potere;
 
-Emendato dai Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 (RU 1957 216;
-FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato
-dall’AF il 19 lug. 1963, in vigore per la Svizzera dall’11 set. 1975 (RU 1976 496;
-FF 1963 II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
-Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal
-12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
-
-15
-
-0.748.0
 i)
-
-Aviazione
 
 far eseguire le disposizioni risultanti dal Capo XIII;
 esaminare tutte le proposte intese a modificare o ad emendare le disposizioni
@@ -974,13 +978,19 @@ Art. 51
 Presidente del Consiglio
 
 Il Consiglio elegge il suo Presidente per un periodo di tre anni. Il presidente è rieleggibile. Non ha diritto di voto. Il Consiglio elegge nel suo seno uno o più Vicepresidenti, i quali conservano il loro diritto di voto quando funzionano come Presidente.
-Il Presidente non è necessariamente scelto tra i rappresentanti dei membri del Consiglio ma, se uno di questi rappresentanti è eletto presidente, il suo, posto è considerato vacante e lo Stato che egli rappresentava provvederà a sostituirlo. Le funzioni del
-Presidente sono le seguenti:
-
-8
+Il Presidente non è necessariamente scelto tra i rappresentanti dei membri del Consiglio ma, se uno di questi rappresentanti è eletto presidente, il suo, posto è considera8
 
 16
 
+Emendato dal Prot. del 26 ott. 1990, in vigore per la Svizzera dal 28 nov. 2002
+(RU 2004 4002).
+
+Aviazione civile internazionale. Conv.
+
+0.748.0
+
+to vacante e lo Stato che egli rappresentava provvederà a sostituirlo. Le funzioni del
+Presidente sono le seguenti:
 a)
 
 convocare il Consiglio, il Comitato dei Trasporti aerei e la Commissione di
@@ -990,17 +1000,12 @@ b)
 
 agire come rappresentante del Consiglio;
 
-Emendato dal Prot. del 26 ott. 1990, in vigore per la Svizzera dal 28 nov. 2002
-(RU 2004 4002).
-
-Aviazione civile internazionale. Conv.
-
 c)
-Art. 52
-
-0.748.0
 
 esercitare in nome del Consiglio tutte le funzioni che questi gli attribuisce.
+
+Art. 52
+
 Votazioni in seno al Consiglio
 
 Le decisioni del Consiglio debbono essere approvate dalla maggioranza dei suoi
@@ -1059,18 +1064,18 @@ nominare un agente esecutivo principale che avrà il titolo di Segretario genera
 i)
 
 chiedere, raccogliere, esaminare e pubblicare le informazioni concernenti i
-progressi fatti nella navigazione aerea e l’esercizio dei servizi aerei internazionali, comprese le informazioni sulle spese d’esercizio e quelle particolareggiate sui sussidi provenienti dai fondi pubblici, concessi alle imprese di
-trasporti aerei;
-
-j)
-
-avvisare gli Stati interessati di ogni infrazione alla presente Convenzione,
-nonché di ogni mancanza alle raccomandazioni o alle decisioni del Consiglio;
-17
+progressi fatti nella navigazione aerea e l’esercizio dei servizi aerei interna17
 
 0.748.0
 
 Aviazione
+
+zionali, comprese le informazioni sulle spese d’esercizio e quelle particolareggiate sui sussidi provenienti dai fondi pubblici, concessi alle imprese di
+trasporti aerei;
+j)
+
+avvisare gli Stati interessati di ogni infrazione alla presente Convenzione,
+nonché di ogni mancanza alle raccomandazioni o alle decisioni del Consiglio;
 
 k)
 
@@ -1446,18 +1451,19 @@ svincolarsene. Qualora un’impresa di trasporti aerei appartenente ad uno Stato
 adopererà per ottenere immediatamente la cessazione di questi obblighi e, in ogni
 caso, li farà cessare non appena sarà giuridicamente possibile, dopo l’entrata in
 vigore della presente Convenzione.
+
+24
+
+Aviazione civile internazionale. Conv.
+
 Art. 83
+
+0.748.0
 
 Registrazione dei nuovi accordi
 
 Con riserva delle disposizioni dell’articolo precedente, ogni Stato contraente ha il
 diritto di concludere qualsiasi accordo compatibile con le disposizioni della presente
-24
-
-Aviazione civile internazionale. Conv.
-
-0.748.0
-
 Convenzione. Tali accordi saranno immediatamente registrati presso il Consiglio,
 che li pubblicherà non appena possibile.
 Art. 83bis 12
@@ -1499,8 +1505,6 @@ una controversia di cui esso è parte in causa. Con riserva dell’articolo 85, 
 contraente può, contro la decisione del Consiglio, appellarsi ad un tribunale arbitrale
 ad hoc istituito d’intesa con le altre parti contendenti, o alla Corte permanente di
 Giustizia internazionale13. Qualsiasi appello dei genere deve essere notificato al
-Consiglio entro sessanta giorni dalla data alla quale è stata ricevuta la notificazione
-della decisione del Consiglio.
 
 12
 13
@@ -1513,9 +1517,12 @@ giustizia – RS 0.193.501).
 25
 
 0.748.0
-Art. 85
 
 Aviazione
+
+Consiglio entro sessanta giorni dalla data alla quale è stata ricevuta la notificazione
+della decisione del Consiglio.
+Art. 85
 
 Procedura d’arbitrato
 
@@ -1549,13 +1556,6 @@ alle disposizioni previste
 Ogni Stato contraente s’impegna a vietare, nello spazio aereo sopra al suo territorio,
 l’esercizio di un’impresa di trasporti aerei appartenente ad uno Stato contraente,
 qualora il Consiglio giudichi che l’impresa di cui si tratta non si conformi a una decisione inappellabile presa conformemente alle disposizioni dell’articolo precedente.
-Art. 88
-
-Sanzioni contro uno Stato che non si conforma alle disposizioni
-previste
-
-L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
-qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
 
 14
 15
@@ -1569,7 +1569,15 @@ giustizia – RS 0.193.501).
 
 Aviazione civile internazionale. Conv.
 
+Art. 88
+
 0.748.0
+
+Sanzioni contro uno Stato che non si conforma alle disposizioni
+previste
+
+L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
+qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
 
 Capo XIX: Guerra
 Art. 89
@@ -1617,18 +1625,17 @@ Non appena la presente Convenzione avrà raccolto le ratificazioni o adesioni di
 ventisei Stati, essa entrerà in vigore tra questi Stati trenta giorni dopo il deposito del ventiseiesimo strumento. Per ogni Stato che la ratificherà successivamente, essa entrerà in vigore trenta giorni dopo il deposito dello strumento di
 ratificazione di detto Stato.
 
-c)
-
-Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
-ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
-
 27
 
 0.748.0
+c)
+
 Art. 92
 
 Aviazione
 
+Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
+ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
 Adesione alla Convenzione
 
 a)
@@ -1737,12 +1744,14 @@ Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 Aviazione
 
 Allegati17
+1. Gli allegati alla Convenzione relativa all’aviazione civile internazionale in vigore
+sono i seguenti:
 Allegato 1
 
 Licenze del personale
 
-Undicesima edizione, luglio 2011
-Ultimo emendamento: n. 174, applicabile dal 9 novembre 2017
+Dodicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
 Allegato 2
 
 Regole dell’aria
@@ -1753,7 +1762,9 @@ Allegato 3
 
 Servizi di meteorologia per la navigazione aerea internazionale
 
-Diciannovesima edizione, luglio 2016, applicabile dal 10 novembre 2016
+Ventesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Parte I: SARP essenziali
+Parte II: Appendici e supplementi
 Ultimo emendamento: –
 Allegato 4
 
@@ -1771,20 +1782,16 @@ Allegato 6
 
 Esercizio degli aeromobili
 
-Parte 1: Trasporto aereo commerciale internazionale – Aeroplani
-Decima edizione, luglio 2016
-Ultimo emendamento: 41, applicabile dal 27 aprile 2017
-Parte 2: Aviazione generale internazionale – Aeroplani
-Nona edizione, luglio 2016
-Ultimo emendamento: 35, applicabile dal 27 aprile 2017
-Parte 3: Voli internazionali – Elicotteri
-Ottava edizione, luglio 2016
+Parte I: Trasporto aereo commerciale internazionale – Aeroplani
+Undicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
+Parte II: Aviazione generale internazionale – Aeroplani
 
 17
 
 30
 
-Non pubblicati nella RU (RU 2017 6503). Il testo degli all. e dei loro emendamenti è
+Non pubblicati nella RU (RU 2018 5395). Il testo degli all. e dei loro emendamenti è
 accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile, UFAC
 (www.ufac.admin.ch). Può essere anche acquistato presso l’OACI (Organisation de
 l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa
@@ -1794,7 +1801,11 @@ Aviazione civile internazionale. Conv.
 
 0.748.0
 
-Ultimo emendamento: 21, applicabile dal 27 aprile 2017
+Decima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
+Parte III: Voli internazionali - Elicotteri
+Nona edizione, luglio 2018, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
 Allegato 7
 
 Marche di nazionalità e di immatricolazione degli aeromobili
@@ -1805,32 +1816,40 @@ Allegato 8
 
 Aeronavigabilità degli aeromobili
 
-Undicesima edizione, luglio 2010
-Ultimo emendamento: n. 105-A, applicabile dal 10 novembre 2016
+Dodicesima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
 Allegato 9
 
 Facilitazioni
 
-Quattordicesima edizione, ottobre 2015, applicabile dal 25 febbraio 2016
+Quindicesima edizione, ottobre 2017, applicabile dal 23 febbraio 2018
 Ultimo emendamento: –
 Allegato 10
 
 Telecomunicazioni aeronautiche
 
 Volume I: Aiuti di radionavigazione
-Sesta edizione, luglio 2006
-Ultimo emendamento: n. 90, applicabile dal 10 novembre 2016
+Settima edizione, luglio 2018, applicabile dall’8 novembre 2018
+Ultimo emendamento: –
 Volume II: Procedure di comunicazione incluse quelle che hanno caratteristiche
 delle procedure per i servizi di navigazione aerea
 Settima edizione, luglio 2016, applicabile dal 10 novembre 2016
 Ultimo emendamento: –
-Volume III: Sistemi di comunicazione tramite dati digitali e a voce (Parte 1 – Sistemi di comunicazione dei dati numerici; Parte 2 – Sistemi di comunicazione vocale)
+Volume III: Sistemi di comunicazione (Parte 1: Sistemi di comunicazione di dati
+digitali; Parte 2: Sistemi di comunicazione vocale)
 Seconda edizione, luglio 2007
 Ultimo emendamento: n. 90, applicabile dal 10 novembre 2016
 Volume IV: Sistemi di sorveglianza e anticollisione
 Quinta edizione, luglio 2014, applicabile dal 13 novembre 2014
 Ultimo emendamento: –
 Volume V: Impiego dello spettro delle radiofrequenze
+
+31
+
+0.748.0
+
+Aviazione
+
 Terza edizione, luglio 2013, applicabile dal 14 novembre 2013
 Ultimo emendamento: –
 Allegato 11
@@ -1838,12 +1857,6 @@ Allegato 11
 Servizi del traffico aereo
 
 Quattordicesima edizione, luglio 2016, applicabile dal 10 novembre 2016
-31
-
-0.748.0
-
-Aviazione
-
 Ultimo emendamento: –
 Allegato 12
 
@@ -1878,25 +1891,25 @@ Allegato 16
 Protezione dell’ambiente
 
 Volume I: Rumore degli aeromobili
-Settima edizione, luglio 2014
-Ultimo emendamento: n. 12, applicabile dal 1° gennaio 2018
-Volume II: Emissioni dei motori degli aeromobili
-Terza edizione, luglio 2008
-Ultimo emendamento: n. 9, applicabile dal 1° gennaio 2018
-Volume III: Emissioni di CO2 degli aeromobili
-Prima edizione, luglio 2017, applicabile dal 1° gennaio 2018
+Ottava edizione, luglio 2017, applicabile dal 1° gennaio 2018
 Ultimo emendamento: –
-Allegato 17
-
-Misure di sicurezza
-
-Decima edizione, aprile 2017, applicabile dal 3 agosto 2017
+Volume II: Emissioni dei motori degli aeromobili
+Quarta edizione, luglio 2017, applicabile dal 1° gennaio 2018
+Ultimo emendamento: –
+Volume III: Emissioni di CO2 degli aeromobili
 32
 
 Aviazione civile internazionale. Conv.
 
 0.748.0
 
+Prima edizione, luglio 2017, applicabile dal 1° gennaio 2018
+Ultimo emendamento: –
+Allegato 17
+
+Misure di sicurezza contro gli atti di interferenza illecita
+
+Decima edizione, aprile 2017, applicabile dal 3 agosto 2017
 Ultimo emendamento: –
 Allegato 18
 
@@ -1910,6 +1923,12 @@ Gestione della sicurezza
 
 Prima edizione, luglio 2013, applicabile dal 14 novembre 2013
 Ultimo emendamento: –
+2. Gli allegati e i loro emendamenti non sono né pubblicati nella Raccolta ufficiale
+delle leggi federali né tradotti nelle lingue nazionali svizzere, ad eccezione del
+francese che è una lingua ufficiale dell’Organizzazione per l’Aviazione civile internazionale (OACI).
+3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet
+dell’Ufficio federale dell’aviazione civile (UFAC). Può essere anche acquistato
+presso l’OACI.
 
 33
 
