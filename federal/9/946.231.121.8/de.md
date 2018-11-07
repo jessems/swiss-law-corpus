@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Verordnung vom 4. Dezember 2015 über Massnahmen gegenüber Burundi"
 lang: "de"
-version: "2015-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20151204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20151204-de-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20181108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20181108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.121.8
 
-vom 4. Dezember 2015 (Stand am 4. Dezember 2015)
+vom 4. Dezember 2015 (Stand am 8. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -183,5 +183,6 @@ gegen die sich die Finanzsanktionen richten
 
 4
 
-In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen >
-Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (AS 2018 3905). Der Inhalt des Anhangs kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter ww.seco.admin.ch
+> Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
