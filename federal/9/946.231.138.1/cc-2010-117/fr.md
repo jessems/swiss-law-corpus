@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20141201-fr-pdf-a.pdf"
+version: "2018-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20181108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20181108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordonnance
 instituant des mesures à l’encontre de la Guinée
-du 24 février 2010 (Etat le 1er décembre 2014)
+du 24 février 2010 (Etat le 8 novembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -91,10 +91,11 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées dans l’annexe 2.
-2 L’Office fédéral des migrations (ODM) peut accorder des dérogations pour des
+2 Le Secrétariat d’Etat aux migrations (SEM)3 peut accorder des dérogations pour
 
-motifs humanitaires avérés, lorsque la personne se déplace pour assister à des conférences internationales ou pour mener un dialogue politique concernant la Guinée ou
-si la protection d’intérêts suisses l’exige.
+des motifs humanitaires avérés, lorsque la personne se déplace pour assister à des
+conférences internationales ou pour mener un dialogue politique concernant la
+Guinée ou si la protection d’intérêts suisses l’exige.
 
 Section 2
 
@@ -104,12 +105,12 @@ Art. 5
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 2.3
-2 L’ODM
+1 Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 2.4
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 4.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -126,11 +127,15 @@ coup du gel des avoirs prévu à l’art. 2, al. 1 doivent le déclarer sans dé
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
-
 3
+
+4
 
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3709).
 
@@ -144,7 +149,7 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions des art. 2 ou 4 est puni conformément à l’art. 9
 
-LEmb.4
+LEmb.5
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 
 LEmb.
@@ -154,9 +159,9 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Publication et entrée en vigueur5
+Publication et entrée en vigueur6
 
-Art. 7a6
+Art. 7a7
 
 Publication
 
@@ -167,17 +172,17 @@ Art. 8
 Abrogation du droit en vigueur
 
 L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la
-Guinée7 est abrogée.
+Guinée8 est abrogée.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 25 février 2010.
 
-4
 5
 6
 7
+8
 
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3709).
@@ -193,9 +198,9 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Commerce extérieur
 
-Annexe 18
+Annexe 19
 
-8
+9
 
 4
 
@@ -204,18 +209,19 @@ Abrogée par le ch. II de l’O du 5 nov. 2014, avec effet au 1er déc. 2014 (RO
 Mesures à l’encontre de la Guinée. O
 
 946.231.138.1
-Annexe 29
+Annexe 210
 (art. 2 et 4)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-9
+10
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (RO 2013 255, 2018 3907). Le texte de l’annexe peut être commandé
+au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos.
 
 5
 
