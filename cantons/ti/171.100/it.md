@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2017-07-21"
-source: "https://www.lexfind.ch/tolv/105136/it"
+version: "2018-11-09"
+source: "https://www.lexfind.ch/tolv/105140/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -923,6 +923,12 @@ Interpellanza
 1L’interpellanza è la domanda formulata per iscritto da uno o più deputati, rivolta al
 Art. 97
 Consiglio di Stato, su un oggetto d’interesse pubblico generale, che deve essere indicato nel testo.
+1bisL’Ufficio presidenziale stabilisce per ogni seduta parlamentare, secondo necessità e tenuto
+conto delle esigenze dell’ordine del giorno e della presenza dei Consiglieri di Stato e degli
+interpellanti, una fascia oraria dedicata alle risposte alle interpellanze. Essa è parte integrante dei
+lavori parlamentari.4
+1terL’elenco delle interpellanze alle quali verrà data risposta è trasmesso dal Consiglio di Stato
+all’Ufficio presidenziale almeno tre giorni prima della seduta.5
 2L’interpellante può sviluppare oralmente la sua domanda per un massimo di 5 minuti.
 3Il Consiglio di Stato risponde pubblicamente per un massimo di 10 minuti, seduta stante o nella
 seduta successiva.
@@ -951,7 +957,7 @@ comunicazione trasparente: esso informa in modo proporzionato, oggettivo e compl
 distinguendo chiaramente tra dati e valutazioni, indicando le fonti, senza tralasciare elementi
 essenziali o tacere aspetti negativi. Qualora una disposizione di legge o un interesse pubblico
 superiore gli impediscano di rispondere a determinate domande, il Consiglio di Stato indica
-espressamente l’esistenza di tale impedimento.4
+espressamente l’esistenza di tale impedimento.6
 3Le interpellanze e le interrogazioni i cui firmatari non sono più membri del Gran Consiglio sono
 stralciate, salvo che esse siano riprese da altri deputati.
 4I Servizi del Gran Consiglio informano il Gran Consiglio dell’avvenuto stralcio.
@@ -962,6 +968,16 @@ Costituzione cantonale
 Art. 100 1La proposta di revisione totale della Costituzione deve essere sottoscritta dalla
 maggioranza dei membri del Gran Consiglio.
 2La proposta viene direttamente sottoposta al voto popolare preliminare.
+
+Cpv. introdotto dalla L 17.9.2018; in vigore dal 9.11.2018 - BU 2018, 403.
+Cpv. introdotto dalla L 17.9.2018; in vigore dal 9.11.2018 - BU 2018, 403.
+6 Cpv. modificato dalla L 23.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
+4
+5
+
+15
+
+171.100
 Iniziativa per la revisione parziale
 della Costituzione cantonale e
 iniziativa in materia legislativa
@@ -971,13 +987,6 @@ a) mediante iniziativa in forma elaborata, proponendo un progetto di articolo co
 legge o di decreto legislativo;
 b) mediante iniziativa in forma generica, proponendo l’elaborazione di un progetto di articolo
 costituzionale, di legge o di decreto legislativo.
-4
-
-Cpv. modificato dalla L 23.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
-15
-
-171.100
-
 Iniziativa in forma elaborata
 Art. 102 1L’iniziativa elaborata deve essere presentata per iscritto.
 2L’iniziativa è inviata a tutti i deputati, assegnata a una Commissione e trasmessa al Consiglio di
@@ -988,7 +997,7 @@ termine massimo di 9 mesi dalla presentazione dell’iniziativa.
 dell’iniziativa.
 5Se la Commissione non riferisce al Gran Consiglio con un rapporto in tempo utile per una
 decisione entro il termine indicato al capoverso precedente, l’iniziativa viene direttamente discussa
-dal plenum.5
+dal plenum.7
 Iniziativa in forma generica
 Art. 103 1L’iniziativa in forma generica deve essere presentata per iscritto.
 2L’iniziativa è inviata a tutti i deputati e assegnata a una Commissione, la quale, sentito il Consiglio
@@ -1006,7 +1015,7 @@ Controprogetto
 Art. 104 Il Consiglio di Stato o la Commissione incaricata possono opporre un controprogetto a
 un’iniziativa parlamentare.
 Mozione
-Art. 1056 1La mozione è la proposta scritta fatta da uno o più deputati al Consiglio di Stato di
+Art. 1058 1La mozione è la proposta scritta fatta da uno o più deputati al Consiglio di Stato di
 prendere un provvedimento di interesse generale.
 2Essa è trasmessa direttamente al Consiglio di Stato.
 3È data facoltà al Consiglio di Stato di accettare integralmente la mozione, indicandone i tempi di
@@ -1021,6 +1030,16 @@ presentazione del messaggio, la mozione è trasmessa automaticamente a una Commi
 meno che l’Ufficio presidenziale del Gran Consiglio conceda una proroga per la presentazione del
 messaggio, dietro richiesta motivata del Consiglio di Stato formulata prima della scadenza del
 suddetto termine.
+
+7
+8
+
+16
+
+Cpv. introdotto dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
+Art. modificato dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
+
+171.100
 7La Commissione riferisce al Gran Consiglio con un rapporto sulla mozione entro 1 anno. Il
 rapporto firmato viene preventivamente trasmesso al Consiglio di Stato, il quale ha 30 giorni di
 tempo per accettarlo. In caso di accettazione, le conclusioni del rapporto diventano vincolanti, a
@@ -1030,18 +1049,9 @@ sospende il prosieguo delle deliberazioni parlamentari, salvo diversa decisione 
 incaricata, rispettivamente del Gran Consiglio.
 9Nella misura in cui il Gran Consiglio approva la mozione, essa diventa vincolante per il Consiglio
 di Stato, salvo le competenze costituzionali. Il Gran Consiglio può stabilire i tempi di attuazione
-
-5
-6
-
-16
-
-Cpv. introdotto dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
-Art. modificato dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
-
-171.100
 della mozione o stabilire delle scadenze per la presentazione di un rendiconto del Consiglio di
 Stato sulle misure adottate.
+
 Esercizio dei diritti di iniziativa e
 di referendum cantonali
 Art. 106 1I singoli deputati e il Consiglio di Stato possono proporre al Gran Consiglio di
@@ -1056,7 +1066,7 @@ Proponenti
 Art. 108 Se un’iniziativa o una mozione sono firmate da più deputati, il primo di essi è
 considerato come unico proponente ai fini procedurali.
 Diritto di essere sentiti
-Art. 1097 Il firmatario di un atto parlamentare deve essere sentito dalla Commissione cui
+Art. 1099 Il firmatario di un atto parlamentare deve essere sentito dalla Commissione cui
 l’oggetto è trasmesso, anche tramite uno o più commissari da essa designati, a meno che rinunci
 a tale diritto.
 Stralcio
@@ -1080,6 +1090,12 @@ svolgimento delle funzioni e quando lo domandano il Consiglio di Stato o almeno 
 2La convocazione contiene l’ordine del giorno, è inviata ai deputati con gli atti e pubblicata sul
 Foglio ufficiale.
 Giorni di seduta
+9
+
+Art. modificato dalla L 29.5.2017; in vigore dal 21.7.2017 - BU 2017, 227.
+17
+
+171.100
 Art. 114 1Le sedute sono tenute in giorni feriali, escluso il periodo dal 15 luglio al 15 agosto.
 2L’Ufficio presidenziale elabora un programma annuale, sentito il Consiglio di Stato.
 Termini di convocazione
@@ -1088,12 +1104,6 @@ deputati almeno 12 giorni prima della seduta.
 2Se tale termine non è osservato, in caso di opposizione da parte di almeno 3 deputati, il Gran
 Consiglio può deliberare solo con il voto d’urgenza.
 3Le norme del primo e del secondo capoverso non sono applicabili alla seduta costitutiva.
-7
-
-Art. modificato dalla L 29.5.2017; in vigore dal 21.7.2017 - BU 2017, 227.
-17
-
-171.100
 
 Ordine del giorno
 Art. 116 1Nell’ordine del giorno devono essere elencati separatamente e secondo priorità tutti gli
@@ -1138,6 +1148,10 @@ del bilancio preventivo dell’anno successivo a quello delle elezioni cantonali
 dell’esame dei bilanci preventivi per i successivi anni.
 Capitolo secondo
 Pubblicità e ordine delle sedute
+18
+
+171.100
+
 Pubblicità delle sedute
 Art. 122 Le sedute del Gran Consiglio sono pubbliche.
 Presenza del pubblico
@@ -1145,9 +1159,6 @@ Art. 123 1Il pubblico non è ammesso in aula; assiste alle sedute dalle tribune 
 riservate, in silenzio, astenendosi da manifestazioni di approvazione o di dissenso.
 2Chi contravviene a queste disposizioni può essere allontanato o espulso per ordine del
 Presidente.
-18
-
-171.100
 
 Mantenimento dell’ordine
 Art. 124 1Il Presidente vigila al mantenimento dell’ordine nell’aula parlamentare, nella sua
@@ -1192,6 +1203,10 @@ presentare una proposta d’ordine o per fatto personale.
 che un deputato si veda attribuire durante le deliberazioni giudizi od opinioni manifestamente
 diversi o contrari ai propri.
 7Le dichiarazioni di voto sono limitate a 1 minuto.
+
+19
+
+171.100
 Modalità dell’intervento
 Art. 129 1L’oratore deve attenersi all’argomento in discussione e astenersi da manifeste
 ripetizioni.
@@ -1199,10 +1214,6 @@ ripetizioni.
 dà seguito, il Presidente gli toglie la parola.
 Capitolo secondo
 Forme di deliberazione
-
-19
-
-171.100
 Forme previste
 Art. 130 1Gli oggetti sono deliberati in una delle seguenti forme:
 –
@@ -1214,7 +1225,7 @@ dibattito ridotto;
 –
 procedura scritta.
 2La forma di deliberazione è decisa dall’Ufficio presidenziale, su proposta motivata della
-Commissione interessata ed è indicata nell’ordine del giorno.8
+Commissione interessata ed è indicata nell’ordine del giorno.10
 Dibattito libero
 Art. 131 1Nel dibattito libero ogni intervento, riservato il caso delle interpellanze, è limitato a un
 massimo di:
@@ -1253,22 +1264,26 @@ decisa l’urgenza: in tal caso il Gran Consiglio può deliberare immediatamente
 Emendamento
 Art. 136 1L’emendamento è la proposta, formulata da un deputato o dal Consiglio di Stato,
 intesa a modificare il progetto in discussione.
-2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del primo giorno della
-seduta.
-3Non possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece
-consentito presentare emendamenti al testo di un controprogetto all’iniziativa.
-4Su decisione dell’Ufficio presidenziale ed eventualmente su richiesta della Commissione
-competente, gli emendamenti devono essere presentati 3 giorni prima dell’inizio della seduta. Gli
-stessi sono subito trasmessi alla Commissione competente e ai deputati. Il termine non vale per
-emendamenti derivanti da quelli presentati entro il suddetto termine.
-Proposta d’ordine
-8
+
+10
 
 20
 
 Cpv. modificato dalla L 7.11.2016; in vigore dal 30.12.2016 - BU 2016, 527.
 
 171.100
+2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del primo giorno della
+
+seduta.
+possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece
+consentito presentare emendamenti al testo di un controprogetto all’iniziativa.
+4Su decisione dell’Ufficio presidenziale ed eventualmente su richiesta della Commissione
+competente, gli emendamenti devono essere presentati 3 giorni prima dell’inizio della seduta. Gli
+stessi sono subito trasmessi alla Commissione competente e ai deputati. Il termine non vale per
+emendamenti derivanti da quelli presentati entro il suddetto termine.
+3Non
+
+Proposta d’ordine
 Art. 137 1Una proposta d’ordine (eccezione di incompetenza, sospensione o rinvio a una
 Commissione, all’Ufficio presidenziale o al Consiglio di Stato) ha la precedenza nella discussione
 e nel voto.
@@ -1315,6 +1330,10 @@ deliberazioni.
 5Al termine della votazione sul complesso, il Presidente, quando occorre, domanda al Consiglio di
 Stato se intende chiedere una seconda lettura.
 Commissione di redazione
+
+21
+
+171.100
 Art. 141 1Chiusa la discussione sul complesso e prima della votazione finale, salvo che il
 progetto iniziale non sia stato variato, oppure che il Gran Consiglio decida altrimenti, ogni disegno
 di riforma costituzionale, di legge o di decreto legislativo di carattere obbligatorio generale può
@@ -1325,9 +1344,6 @@ rettifiche di errori redazionali, lasciando immutata la sostanza delle deliberaz
 Consiglio.
 Seconda lettura di un disegno di legge o
 di decreto legislativo
-21
-
-171.100
 1. Principio
 Art. 142 1Se il Consiglio di Stato chiede una seconda lettura, il Gran Consiglio procederà in tal
 senso.
@@ -1361,7 +1377,7 @@ Modo di votazione, maggioranza assoluta,
 computo dei voti, pubblicazione dei risultati
 Art. 146 1La votazione avviene in modo manifesto, a meno che la legge preveda lo scrutinio
 segreto.
-2…9
+2…11
 3La maggioranza assoluta equivale alla metà più 1 dei membri del Gran Consiglio.
 4La maggioranza assoluta dei votanti equivale al numero di voti che, raddoppiato, dà un totale
 superiore di almeno un’unità a quello dei voti computabili.
@@ -1373,6 +1389,13 @@ deputati e il risultato della votazione appaiono su tabelloni elettronici.
 quello sul complesso.
 8In caso di difetto dei dispositivi elettronici, la votazione avviene per appello nominale.
 Votazione eventuale
+11
+
+22
+
+Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
+
+171.100
 Art. 147 1Quando vi sono più proposte, si procede per votazione eventuale.
 2Si mettono in votazione globalmente tutte le proposte, eliminando, in ogni susseguente
 votazione, quella che ha raggiunto il minor numero di voti affermativi.
@@ -1382,13 +1405,6 @@ interessate. In caso di ulteriore parità si procede col sorteggio.
 TITOLO XIII
 Servizi del Gran Consiglio
 Organizzazione
-9
-
-22
-
-Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
-
-171.100
 Art. 148 1I Servizi del Gran Consiglio comprendono in particolare:
 –
 il Segretario generale del Gran Consiglio;
@@ -1437,6 +1453,10 @@ presidenziale. Alla nomina si applica, per analogia, l’art. 88 della presente 
 nonché i procedimenti amministrativi e disciplinari nei loro confronti, sono di competenza
 dell’Ufficio presidenziale. Esso può avvalersi della collaborazione dei servizi dell’amministrazione
 cantonale.
+
+23
+
+171.100
 4Le decisioni riguardanti la disdetta del rapporto d’impiego del Segretario generale del Gran
 Consiglio sono di competenza del Gran Consiglio, su proposta dell’Ufficio presidenziale. Il Gran
 Consiglio decide, a scrutinio segreto, a maggioranza assoluta dei presenti.
@@ -1444,12 +1464,10 @@ Consiglio decide, a scrutinio segreto, a maggioranza assoluta dei presenti.
 6Il ricorso contro la disdetta non ha effetto sospensivo.
 7Rimane riservata l’applicazione dell’art. 91 della legge sulla procedura amministrativa del 24
 settembre 2013 in caso di disdetta ingiustificata.
+
 TITOLO XIV
 Documentazione e verbali del Gran Consiglio
 Gestione dei documenti e della corrispondenza
-23
-
-171.100
 Art. 154 Devono essere tenuti:
 a) copia degli atti e delle comunicazioni indirizzati al Gran Consiglio o inviati da quest’ultimo alle
 autorità e ai privati;
@@ -1495,19 +1513,19 @@ funzionari da quest’ultimo autorizzati. Sono riservate le disposizioni riguard
 e alla documentazione delle Commissioni parlamentari e dell’Ufficio presidenziale.
 2Per l’accesso alla documentazione e l’uso della stessa, devono essere rispettate le norme che
 tutelano la confidenzialità e la protezione dei dati.
+24
+
+171.100
 3Terzi possono richiedere l’accesso a documenti ufficiali conformemente alla legge
 sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011. Le domande di accesso
 devono essere inoltrate all’Ufficio presidenziale o, trattandosi di documenti commissionali, alla
 Commissione interessata.
+
 Altri diritti dei deputati
 Art. 159 L’Ufficio presidenziale stabilisce per ordinanza la documentazione e il materiale che
 deve essere distribuito ai deputati.
 TITOLO XV
 Finanziamento del Gran Consiglio, dei gruppi parlamentari e indennità ai deputati
-
-24
-
-171.100
 
 Finanziamento del Gran Consiglio
 Art. 160 L’Ufficio presidenziale, su proposta del Segretario generale, allestisce il progetto di
@@ -1547,17 +1565,17 @@ Disposizioni finali e abrogative
 Abrogazione
 Art. 167 È abrogata la legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato del 17
 dicembre 2002.
-Entrata in vigore
-Art. 168 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-pubblicata nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.10
-
-Pubblicata nel BU 2015, 101.
-
-10
-
-Entrata in vigore: 17 aprile 2015 - BU 2015, 101.
 25
 
 171.100
+Entrata in vigore
+Art. 168 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
+pubblicata nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.12
+
+Pubblicata nel BU 2015, 101.
+
+12
 
 26
+
+Entrata in vigore: 17 aprile 2015 - BU 2015, 101.
