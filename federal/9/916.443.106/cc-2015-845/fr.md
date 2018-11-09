@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181005-fr-pdf-a.pdf"
+version: "2018-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 5 octobre 2018)
+du 18 novembre 2015 (Etat le 10 novembre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -246,16 +246,16 @@ Directive
 5
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
-du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016 (RO
-2016 1661), du 11 oct. 2016 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct.
-2016 (RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017 (RO 2017 471),
-du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO
-2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017 (RO 2017 4039), du 28
-nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018
-1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO
-2018 1863), du 25 juil. 2018 (RO 2018 2793), du 2 août 2018 (RO 2018 2841), du 23
-août 2018 (RO 2018 3043) et du 3 oct. 2018, en vigueur depuis le 5 oct. 2018 (RO 2018
-3317).
+du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
+(RO 2016 1661), du 11 oct. 2016 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701),
+du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017
+(RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679),
+du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017
+(RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507),
+du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018
+(RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793),
+du 2 août 2018 (RO 2018 2841), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018
+(RO 2018 3317) et du 8 nov. 2018, en vigueur depuis le 10 nov. 2018 (RO 2018 3909).
 
 4
 
@@ -650,7 +650,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2017/1414, JO L 203 du 4.8.2017, p. 4.
+(UE) 2018/1650, JO L 275 du 6.11.2018, p. 10.
 
 50. Décision
 2008/866/CE

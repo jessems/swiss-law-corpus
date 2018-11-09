@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181005-it-pdf-a.pdf"
+version: "2018-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 5 ottobre 2018)
+del 18 novembre 2015 (Stato 10 novembre 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -247,8 +247,8 @@ ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 20
 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU
 2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr. 2018 (RU 2018 1659), del 16 mag.
 2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 2 ago. 2018 (RU 2018
-2841), del 23 ago. 2018 (RU 2018 3043) e del 3 ott. 2018, in vigore dal 5 ott. 2018 (RU
-2018 3317).
+2841), del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317) e dell’8 nov.
+2018, in vigore dal 10 nov. 2018 (RU 2018 3909).
 
 4
 
@@ -624,7 +624,8 @@ dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori,
 zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
-23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1414, GU L 203 del 4.8.2017, pag. 4.
+23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
+(UE) 2018/1650, GU L 275 del 6.11.2018, pag. 10.
 50. Decisione
 2008/866/CE
 
