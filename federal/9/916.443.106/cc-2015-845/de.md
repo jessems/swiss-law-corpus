@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181005-de-pdf-a.pdf"
+version: "2018-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 5. Oktober 2018)
+vom 18. November 2015 (Stand am 10. November 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -58,6 +58,9 @@ d.
 für Bruteier von Tieren nach Buchstabe c: eine Garantie, dass diese aus Herden stammen, deren Tiere:
 1. nicht geimpft worden sind,
 2. mit einem inaktivierten Impfstoff geimpft worden sind, oder
+3. mindestens 30 Tage vor der Gewinnung der Bruteier geimpft worden
+sind, falls die Impfung mit einem lebenden Impfstoff vorgenommen
+wurde.
 
 AS 2015 5251
 1
@@ -66,13 +69,8 @@ SR 916.443.10
 1
 
 916.443.106
-3.
 
 Landwirtschaftliche Produktion
-
-mindestens 30 Tage vor der Gewinnung der Bruteier geimpft worden
-sind, falls die Impfung mit einem lebenden Impfstoff vorgenommen
-wurde.
 
 2 Die Gesundheitsgarantien nach Absatz 1 Buchstaben a und b werden nur aner-
 
@@ -248,8 +246,9 @@ vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017
 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom
 24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018
-(AS 2018 2793), vom 2. Aug. 2018 (AS 2018 2841), vom 23. Aug. 2018 (AS 2018 3043)
-und vom 3. Okt. 2018, in Kraft seit 5. Okt. 2018 (AS 2018 3317).
+(AS 2018 2793), vom 2. Aug. 2018 (AS 2018 2841), vom 23. Aug. 2018 (AS 2018 3043),
+vom 3. Okt. 2018 (AS 2018 3317) und vom 8. Nov. 2018, in Kraft seit 10. Nov. 2018
+(AS 2018 3909).
 
 4
 
@@ -654,8 +653,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2017/1414,
-ABl. L 203 vom 4.8.2017, S. 4.
+geändert durch Durchführungsverordnung (EU) 2018/1650,
+ABl. L 275 vom 6.11.2018, S. 10.
 
 50. Entscheidung
 2008/866/EG
