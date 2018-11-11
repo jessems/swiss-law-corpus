@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.211"
 title: "Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/6461/de"
+version: "2018-11-12"
+source: "https://www.lexfind.ch/tolv/6464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1733"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz zum Bundesgesetz über die
 Krankenversicherung (V KVGG)
-Vom 16. März 2016 (Stand 1. April 2018)
+Vom 16. März 2016 (Stand 12. November 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17
@@ -32,8 +32,8 @@ Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug diese
 2. Prämienverbilligung
 § 2
 Verfahren bei Quellenbesteuerung
-Die SVA Aargau orientiert sich bei der Durchführung des Verfahrens bei quellensteuerpflichtigen Einzelpersonen, Ehepaaren und Familien am Verfahren bei ordentlichen Steuerpflichtigen.
 1
+Die SVA Aargau orientiert sich bei der Durchführung des Verfahrens bei quellensteuerpflichtigen Einzelpersonen, Ehepaaren und Familien am Verfahren bei ordentlichen Steuerpflichtigen.
 
 1)
 
@@ -48,6 +48,7 @@ AGS 2016/3-21
 
 § 3
 Haushaltstypen
+1
 Als Haushaltstypen gemäss § 5 KVGG gelten Haushalte von:
 a)
 Alleinstehenden,
@@ -57,8 +58,6 @@ c)
 Ehepaaren,
 d)
 Ehepaaren mit Kind(ern).
-1
-
 § 4
 Berechnungselemente
 1
@@ -154,10 +153,8 @@ SR 832.102
 837.211
 § 9
 Liste der säumigen Versicherten
-Die Liste der säumigen Versicherten wird von der SVA Aargau elektronisch geführt. Sie kann den Betrieb der Zugriffsplattform der Liste Dritten übertragen. *
-
 1
-
+Die Liste der säumigen Versicherten wird von der SVA Aargau elektronisch geführt. Sie kann den Betrieb der Zugriffsplattform der Liste Dritten übertragen. *
 § 10
 Elektronischer Zugriff auf die Liste
 1
@@ -197,6 +194,7 @@ begleichen.
 837.211
 
 § 11a * Definition Notfall
+1
 Als Notfall gemäss Art. 64a Abs. 7 KVG 1) gilt *
 a)
 ein akuter, lebensbedrohlicher Zustand, der durch Störung einer Vitalfunktion
@@ -204,8 +202,6 @@ bewirkt wird oder bei dem die Gefahr plötzlich eintretender, irreversibler Orga
 b)
 eine Situation, in der es darum geht, heftige Schmerzen, hohes Fieber oder
 vergleichbar schwerwiegende Symptome sofort zu behandeln beziehungsweise zu lindern.
-1
-
 § 12
 Antrag auf Sistierung eines Listeneintrags
 1
@@ -221,9 +217,8 @@ d)
 nachweisen kann, dass die Betreibung ungerechtfertigt war.
 § 13
 Verlustscheine: Finanzierung und Zahlungsverkehr
-Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden innert zwei Monaten nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen diese Rechnung innert 30 Tagen. 2) *
 1
-
+Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden innert zwei Monaten nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen diese Rechnung innert 30 Tagen. 2) *
 § 14
 Datenaustausch zwischen der SVA Aargau und den Gemeinden
 1
@@ -254,19 +249,18 @@ betrieben wurde, wenn eine Betreibungsmeldung gemäss § 20 KVGG eingeht.
 
 4. Übergangs- und Schlussbestimmungen
 § 14a * Geltendmachung der Differenzkosten gemäss § 17 Abs. 3 KVGG
+1
 Für das Jahr 2017 besteht seitens der Gemeinden ein einmaliges Anrecht auf
 Rückerstattung für Personen, die vor dem 1. Oktober 2016 Sozialhilfe bezogen haben. Diese ausserordentliche Rückerstattung basiert auf den folgenden hypothetischen Richtprämien: Erwachsene Fr. 4077.–, junge Erwachsene Fr. 3861.– und Kinder Fr. 900.–.
-1
-
 § 15
 Publikation und Inkrafttreten
+1
 Diese Verordnung tritt, unter Vorbehalt des gleichzeitigen Inkrafttretens des
 KVGG, wie folgt in Kraft:
 §§ 1–12, 14 und 15 auf den 1. Juli 2016,
 § 13 auf den 1. Januar des Folgejahres des Inkrafttretens des Gesetzes über den
 Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge
 (AVBiG).
-1
 
 Aarau, 16. März 2016
 
@@ -298,6 +292,7 @@ Beschluss
 15.02.2017
 15.02.2017
 07.03.2018
+17.10.2018
 
 Inkrafttreten
 01.01.2018
@@ -313,6 +308,7 @@ Inkrafttreten
 15.03.2017
 15.03.2017
 01.04.2018
+12.11.2018
 
 Element
 § 13 Abs. 1
@@ -326,6 +322,7 @@ Element
 § 11a
 § 11a Abs. 1
 § 14a
+Anhang 01
 Anhang 01
 Anhang 01
 
@@ -343,6 +340,7 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2016/3-21
@@ -358,6 +356,7 @@ AGS 2017/4-13
 AGS 2017/2-1
 AGS 2017/2-1
 AGS 2018/2-2
+AGS 2018/7-11
 
 7
 
@@ -378,6 +377,7 @@ Element
 § 14a
 Anhang 01
 Anhang 01
+Anhang 01
 
 8
 
@@ -395,6 +395,7 @@ Beschluss
 15.02.2017
 15.02.2017
 07.03.2018
+17.10.2018
 
 Inkrafttreten
 15.03.2017
@@ -410,6 +411,7 @@ Inkrafttreten
 15.03.2017
 15.03.2017
 01.04.2018
+12.11.2018
 
 Änderung
 geändert
@@ -423,6 +425,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -440,31 +443,32 @@ AGS 2016/3-21
 AGS 2017/2-1
 AGS 2017/2-1
 AGS 2018/2-2
+AGS 2018/7-11
 
 837.211
-Anhang 1 (Stand 1. April 2018)
+Anhang 1 (Stand 12. November 2018)
 
 Berechnungselemente für die Verteilung der
-Prämienverbilligung 2019
+Prämienverbilligung 2018
 
 Richtprämien
 Die Richtprämien gemäss § 5 KVGG und § 3 Abs. 1 der Verordnung zum Gesetz
 zum Bundesgesetz über die Krankenversicherung (V KVGG) betragen:
-a) für Erwachsene: Fr. 4'540.–,
-b) für junge Erwachsene: Fr. 4'210.–,
-c) für Kinder: Fr. 980.–.
+a) für Erwachsene: Fr. 4'300.–,
+b) für junge Erwachsene: Fr. 4'100.–,
+c) für Kinder: Fr. 940.–.
 
 Einkommensabzüge
 Die Einkommensabzüge gemäss § 5 KVGG betragen:
 a) für Alleinstehende: Fr. 6'000.–,
-b) für Alleinstehende mit Kind(ern): Fr. 8'500.–,
+b) für Alleinstehende mit Kind(ern): Fr. 9'000.–,
 c) für Ehepaare: Fr. 6'000.–,
-d) für Ehepaare mit Kind(ern): Fr. 8'500.–,
+d) für Ehepaare mit Kind(ern): Fr. 9'000.–,
 e) pro Kind/gemeinsam eingestuften jungen Erwachsenen in Ausbildung:
-Fr. 1'000.–.
+Fr. 800.–.
 
 Einkommenssatz
-Der Einkommenssatz gemäss § 5 KVGG beträgt 18,5 %.
+Der Einkommenssatz gemäss § 5 KVGG beträgt 17 %.
 
 1
 
@@ -472,3 +476,28 @@ Anhang zur Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung
 (V KVGG) vom 16. März 2016 (SAR 837.211)
 
 1
+
+AGS 2018/7-11
+
+Berechnungselemente für die Verteilung der
+Prämienverbilligung 2019
+Richtprämien
+Die Richtprämien gemäss § 5 KVGG und § 3 Abs. 1 der Verordnung zum Gesetz
+zum Bundesgesetz über die Krankenversicherung (V KVGG) betragen:
+d) für Erwachsene: Fr. 4'540.–,
+e) für junge Erwachsene: Fr. 4'210.–,
+f) für Kinder: Fr. 980.–.
+
+Einkommensabzüge
+Die Einkommensabzüge gemäss § 5 KVGG betragen:
+f) für Alleinstehende: Fr. 6'000.–,
+g) für Alleinstehende mit Kind(ern): Fr. 8'500.–,
+h) für Ehepaare: Fr. 6'000.–,
+i) für Ehepaare mit Kind(ern): Fr. 8'500.–,
+j) pro Kind/gemeinsam eingestuften jungen Erwachsenen in Ausbildung:
+Fr. 1'000.–.
+
+Einkommenssatz
+Der Einkommenssatz gemäss § 5 KVGG beträgt 18,5 %.
+
+2
