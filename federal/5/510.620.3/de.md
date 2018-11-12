@@ -4,239 +4,149 @@ sr: "510.620.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/437"
 title: "Vertrag vom 17. September 2015 zwischen dem Bund und den Kantonen betreffend die Abgeltung und die Modalitäten des Austauschs von Geobasisdaten des Bundesrechts unter Behörden"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/437/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-437-20161001-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/437/20181113/de/xml/fedlex-data-admin-ch-eli-cc-2016-437-20181113-de-xml-5.xml"
+format: "akn"
 ---
 
 510.620.3
-Vertrag
-zwischen dem Bund und den Kantonen betreffend die
-Abgeltung und die Modalitäten des Austauschs
-von Geobasisdaten des Bundesrechts unter Behörden
+
+Vertrag <br>zwischen dem Bund und den Kantonen betreffend die Abgeltung und die Modalitäten des Austauschs von Geobasisdaten des Bundesrechts unter Behörden
+
 Abgeschlossen am 17. September 2015
+
 Vom Bundesrat genehmigt am 6. April 2016
+
 In Kraft getreten am 1. Oktober 2016
 
-(Stand am 1. Oktober 2016)
+(Stand am 13. November 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 14 Absatz 3 des Bundesgesetzes vom 5. Oktober 20071 über
-Geoinformation (Geoinformationsgesetz, GeoIG) und
-Artikel 42 der Verordnung vom 21. Mai 20082 über Geoinformation
-(Geoinformationsverordnung, GeoIV),
+
+gestützt auf Artikel 14 Absatz 3 des Bundesgesetzes vom 5. Oktober 2007[^1] über Geoinformation (Geoinformationsgesetz, GeoIG) und <br>Artikel 42 der Verordnung vom 21. Mai 2008[^2] über Geoinformation (Geoinformationsverordnung, GeoIV)*,*
+
 und die zuständigen Organe der Kantone,
+
 gestützt auf die Ermächtigungsnormen in der kantonalen Gesetzgebung,
+
 beschliessen:
 
-1. Abschnitt: Abgeltung des Datenaustausches unter Behörden
-Art. 1
+# 1. Abschnitt: Abgeltung des Datenaustausches unter Behörden
 
-Gegenstand
-(Art. 14 Abs. 3 GeoIG)
+###### Art. 1 Gegenstand (Art. 14 Abs. 3 GeoIG)
 
-Der Vertrag regelt die Abgeltung und die Modalitäten des Austausches von Geobasisdaten des Bundesrechts zwischen Behörden des Bundes und der Kantone im
-Sinne von Art. 14 GeoIG und Art. 37 ff. GeoIV.
-Art. 2
+Der Vertrag regelt die Abgeltung und die Modalitäten des Austausches von Geobasisdaten des Bundesrechts zwischen Behörden des Bundes und der Kantone im Sinne von Art. 14 GeoIG und Art. 37 ff. GeoIV.
 
-Nutzungsberechtigte Behörden
-(Art. 14 Abs. 1 GeoIG)
+###### Art. 2 Nutzungsberechtigte Behörden (Art. 14 Abs. 1 GeoIG)
 
-1 Nutzungsberechtigt sind Behörden des Bundes und der Kantone.
-2 Als Behörden gelten:
+<sup>1</sup> Nutzungsberechtigt sind Behörden des Bundes und der Kantone.
 
-a.
+<sup>2</sup>
 
-die Organe und die Verwaltung des Bundes und der Kantone;
+Als Behörden gelten:
 
-b.
+- a. die Organe und die Verwaltung des Bundes und der Kantone;
+- b. Behörden von Gemeinden, anderen Gebietskörperschaften und Regionalstrukturen, denen durch das kantonale Recht öffentliche Aufgaben des Bundes oder eines Kantons übertragen sind;
+- c. öffentlich-rechtliche Anstalten des Bundes und der Kantone, denen öffentliche Aufgaben des Bundes oder eines Kantons übertragen sind;
+- d. natürliche und juristische Personen des Privatrechts (Private), denen öffentliche Aufgaben des Bundes oder eines Kantons übertragen sind.
 
-Behörden von Gemeinden, anderen Gebietskörperschaften und Regionalstrukturen, denen durch das kantonale Recht öffentliche Aufgaben des Bundes oder eines Kantons übertragen sind;
+<sup>3</sup> Die Berechtigung zur Nutzung der Daten anderer Behörden besteht nur zur Erfüllung von öffentlichen Aufgaben im Rahmen des rechtlichen Auftrags, einschliesslich gesetzlicher Mitteilungspflichten. Berechtigt zum Bezug und zur Nutzung der Daten ist nur, wer über eine Rechtsgrundlage zum Bearbeiten der Daten verfügt oder die Daten zur Erfüllung der öffentlichen Aufgabe benötigt.
 
-c.
+###### Art. 3 Gewerbliche Leistungen (Art. 41 GeoIV)
 
-öffentlich-rechtliche Anstalten des Bundes und der Kantone, denen öffentliche Aufgaben des Bundes oder eines Kantons übertragen sind;
+Wenn eine Behörde gleichzeitig öffentliche Aufgaben erfüllt und gewerbliche Leistungen anbietet und nicht nachweisen kann, dass die beiden Bereiche hinsichtlich der Geschäftsprozesse und in der Rechnungslegung klar abgegrenzt sind, fällt sie als Ganzes unter den 8. Abschnitt der GeoIV.
 
-AS 2016 2719
-1
-SR 510.62
-2
-SR 510.620
+###### Art. 4 Umfang des Datenaustausches
 
-1
+<sup>1</sup> Geobasisdaten des Bundesrechts müssen einschliesslich des Datenmodells, der Metadaten und sofern vorhanden eines Darstellungsmodells angeboten werden.
 
-510.620.3
-d.
+<sup>2</sup> Die Geobasisdaten müssen überprüfbar dem minimalen Geodatenmodell entsprechen.
 
-Militärische Organisation und Verwaltung
+<sup>3</sup> Von Daten, die nur in gedruckter Form vorliegen und ausgetauscht werden können, ist ein Exemplar des Drucks bzw. eine Kopie zu liefern.
 
-natürliche und juristische Personen des Privatrechts (Private), denen öffentliche Aufgaben des Bundes oder eines Kantons übertragen sind.
+<sup>4</sup> Über die Absätze 1−3 hinaus besteht keine Pflicht, Daten in anderer Form zum Austausch anzubieten oder auf Anfrage auszutauschen, sofern das Bundesrecht keine abweichende Vorschrift enthält.
 
-3 Die Berechtigung zur Nutzung der Daten anderer Behörden besteht nur zur Erfül-
+###### Art. 5 Veröffentlichung, Weitergabe an Dritte
 
-lung von öffentlichen Aufgaben im Rahmen des rechtlichen Auftrags, einschliesslich gesetzlicher Mitteilungspflichten. Berechtigt zum Bezug und zur Nutzung der
-Daten ist nur, wer über eine Rechtsgrundlage zum Bearbeiten der Daten verfügt oder
-die Daten zur Erfüllung der öffentlichen Aufgabe benötigt.
-Art. 3
+<sup>1</sup>
 
-Gewerbliche Leistungen
-(Art. 41 GeoIV)
+Geobasisdaten des Bundesrechts dürfen im Rahmen der Nutzung wie folgt veröffentlicht werden:
 
-Wenn eine Behörde gleichzeitig öffentliche Aufgaben erfüllt und gewerbliche Leistungen anbietet und nicht nachweisen kann, dass die beiden Bereiche hinsichtlich
-der Geschäftsprozesse und in der Rechnungslegung klar abgegrenzt sind, fällt sie als
-Ganzes unter den 8. Abschnitt der GeoIV.
-Art. 4
+- a. Geobasisdaten der Zugangsberechtigungsstufe A dürfen von der nutzenden Behörde in ihrem eigenen Darstellungsdienst sowie darüber hinaus beim Bestehen einer zusätzlichen rechtlichen Publikationspflicht veröffentlicht werden;
+- b. Geobasisdaten der Zugangsberechtigungsstufe B oder C dürfen von der nutzenden Behörde nicht veröffentlicht werden.
 
-Umfang des Datenaustausches
+<sup>2</sup> Auf die Quelle und den Zeitstand ist in geeigneter Weise hinzuweisen.
 
-1 Geobasisdaten
+<sup>3</sup> Für die Weitergabe an Dritte gilt Art. 40 GeoIV.
 
-des Bundesrechts müssen einschliesslich des Datenmodells, der
-Metadaten und sofern vorhanden eines Darstellungsmodells angeboten werden.
+###### Art. 6 Kosten (Art. 14 Abs. 3 GeoIG)
 
-2 Die Geobasisdaten müssen überprüfbar dem minimalen Geodatenmodell entspre-
+<sup>1</sup> Der Datenaustausch unter Behörden gemäss diesem Vertrag, einschliesslich der Nutzung und Veröffentlichung und die Nutzung von Geodiensten, sowie die mit dem Datenaustausch verbundenen Aufwendungen sind kostenlos.
 
-chen.
-3 Von Daten, die nur in gedruckter Form vorliegen und ausgetauscht werden können,
+<sup>2</sup> Über diesen Vertrag hinausgehende Dienstleistungen unter Behörden des Bundes und der Kantone (beispielsweise besondere Datenbereitstellung, besonderes Format, besonderes Bezugssystem, Auswertungen, exzessive Nutzung) sind nach den Tarifen der anbietenden Stelle entgeltlich.
 
-ist ein Exemplar des Drucks bzw. eine Kopie zu liefern.
-4 Über die Absätze 1−3 hinaus besteht keine Pflicht, Daten in anderer Form zum
+# 2. Abschnitt: Modalitäten des Vertrags
 
-Austausch anzubieten oder auf Anfrage auszutauschen, sofern das Bundesrecht
-keine abweichende Vorschrift enthält.
-Art. 5
+###### Art. 7 Beitritt
 
-Veröffentlichung, Weitergabe an Dritte
+Der Beitritt eines Vertragspartners erfolgt nach der rechtskräftigen Genehmigung des Vertrags durch das zuständige Organ mit der Mitteilung an das Bundesamt für Landestopografie.
 
-1 Geobasisdaten des Bundesrechts dürfen im Rahmen der Nutzung wie folgt veröf-
+###### Art. 8 Vertragsdauer
 
-fentlicht werden:
-a.
+<sup>1</sup> Der Vertrag wird rechtsgültig, wenn der Bund und mindestens acht Kantone den Beitritt erklärt haben. Das Bundesamt für Landestopografie setzt den Vertrag innert drei Monaten auf einen Monatsanfang in Kraft.
 
-Geobasisdaten der Zugangsberechtigungsstufe A dürfen von der nutzenden
-Behörde in ihrem eigenen Darstellungsdienst sowie darüber hinaus beim Bestehen einer zusätzlichen rechtlichen Publikationspflicht veröffentlicht werden;
+<sup>2</sup> Für alle nach dem Inkrafttreten beitretenden Kantone tritt der Vertrag am ersten Tag des dritten auf die Mitteilung folgenden Monats in Kraft.
 
-b.
+<sup>3</sup>
 
-Geobasisdaten der Zugangsberechtigungsstufe B oder C dürfen von der nutzenden Behörde nicht veröffentlicht werden.
+Der Vertrag bleibt in Kraft, so lange:
 
-2 Auf die Quelle und den Zeitstand ist in geeigneter Weise hinzuweisen.
-3 Für die Weitergabe an Dritte gilt Art. 40 GeoIV.
+- a. er nicht durch übereinstimmenden Beschluss aller Vertragspartner aufgehoben wird;
+- b. die Voraussetzung gemäss Absatz 1 erfüllt ist.
 
-2
+###### Art. 9 Vertragsänderung
 
-Abgeltung und Modalitäten des Austauschs von Geobasisdaten
-des Bundesrechts unter Behörden. Vertrag mit den Kantonen
+<sup>1</sup> Die Änderung des Vertrags bedarf der Zustimmung sämtlicher Vertragspartner.
 
-Art. 6
+<sup>2</sup> Die Änderung tritt für alle Vertragspartner auf einen im Änderungsbeschluss bestimmten Zeitpunkt in Kraft.
 
-510.620.3
+###### Art. 10 Kündigung
 
-Kosten
-(Art. 14 Abs. 3 GeoIG)
+<sup>1</sup> Der Bundesrat und jede Kantonsregierung kann den Vertrag unter Einhaltung einer Kündigungsfrist von zwei Jahren kündigen.
 
-1 Der Datenaustausch unter Behörden gemäss diesem Vertrag, einschliesslich der
+<sup>2</sup> Die Kündigung ist an das Bundesamt für Landestopografie zu richten. Dieses teilt die Kündigung den übrigen Vertragspartnern mit.
 
-Nutzung und Veröffentlichung und die Nutzung von Geodiensten, sowie die mit
-dem Datenaustausch verbundenen Aufwendungen sind kostenlos.
-2 Über diesen Vertrag hinausgehende Dienstleistungen unter Behörden des Bundes
+<sup>3</sup> Auf den Kanton, der gekündigt hat, findet ab dem Zeitpunkt des Austritts dieser Vertrag keine Anwendung mehr. Der Datenbezug und die Datennutzung sind für den ausgetretenen Kanton nach den Tarifen der anbietenden Stelle entgeltlich.
 
-und der Kantone (beispielsweise besondere Datenbereitstellung, besonderes Format,
-besonderes Bezugssystem, Auswertungen, exzessive Nutzung) sind nach den Tarifen der anbietenden Stelle entgeltlich.
-
-2. Abschnitt: Modalitäten des Vertrags
-Art. 7
-
-Beitritt
-
-Der Beitritt eines Vertragspartners erfolgt nach der rechtskräftigen Genehmigung
-des Vertrags durch das zuständige Organ mit der Mitteilung an das Bundesamt für
-Landestopografie.
-Art. 8
-
-Vertragsdauer
-
-1 Der Vertrag wird rechtsgültig, wenn der Bund und mindestens acht Kantone den
-
-Beitritt erklärt haben. Das Bundesamt für Landestopografie setzt den Vertrag innert
-drei Monaten auf einen Monatsanfang in Kraft.
-2 Für alle nach dem Inkrafttreten beitretenden Kantone tritt der Vertrag am ersten
-
-Tag des dritten auf die Mitteilung folgenden Monats in Kraft.
-3 Der Vertrag bleibt in Kraft, so lange:
-
-a.
-
-er nicht durch übereinstimmenden Beschluss aller Vertragspartner aufgehoben wird;
-
-b.
-
-die Voraussetzung gemäss Absatz 1 erfüllt ist.
-
-Art. 9
-
-Vertragsänderung
-
-1 Die Änderung des Vertrags bedarf der Zustimmung sämtlicher Vertragspartner.
-2 Die
-
-Änderung tritt für alle Vertragspartner auf einen im Änderungsbeschluss
-bestimmten Zeitpunkt in Kraft.
-Art. 10
-
-Kündigung
-
-1 Der Bundesrat und jede Kantonsregierung kann den Vertrag unter Einhaltung einer
-
-Kündigungsfrist von zwei Jahren kündigen.
-2 Die Kündigung ist an das Bundesamt für Landestopografie zu richten. Dieses teilt
-
-die Kündigung den übrigen Vertragspartnern mit.
-
-3
-
-510.620.3
-
-Militärische Organisation und Verwaltung
-
-3 Auf den Kanton, der gekündigt hat, findet ab dem Zeitpunkt des Austritts dieser
-
-Vertrag keine Anwendung mehr. Der Datenbezug und die Datennutzung sind für
-den ausgetretenen Kanton nach den Tarifen der anbietenden Stelle entgeltlich.
 (Es folgen die Unterschriften)
 
 Liste der beigetretene Kantone (Art. 7)
-Kanton
 
-Genehmigung
+| Kanton | Beitritt | Inkrafttreten |
+|---|---|---|
+| Zürich | 17. Januar 2018 | 1. April 2018 |
+| Bern | 15. September 2016 | 1. Oktober 2016 |
+| Uri | 17. Mai 2016; | 1. Oktober 2016 |
+| Schwyz | 15. Juni 2016 | 1. Oktober 2016 |
+| Obwalden | 4. Juli 2016 | 1. Oktober 2016 |
+| Nidwalden | 2. September 2016 | 1. Oktober 2016 |
+| Glarus | 29. April 2016 | 1. Oktober 2016 |
+| Zug | 24. August 2016 | 1. Oktober 2016 |
+| Solothurn | 3. Juni 2016 | 1. Oktober 2016 |
+| Basel-Stadt | 15. September 2016 | 1. Oktober 2016 |
+| Basel-Landschaft | 30. September 2016 | 1. Oktober 2016 |
+| Schaffhausen | 9. August 2016 | 1. Oktober 2016 |
+| Appenzell Ausserrhoden | 24. Januar 2018 | 1. April 2018 |
+| Appenzell Innerrhoden | 10. November 2016 | 1. Februar 2017 |
+| St. Gallen | 22. Juni 2016 | 1. Oktober 2016 |
+| Graubünden | 25. Mai 2016 | 1. Oktober 2016 |
+| Aargau | 18. Oktober 2017 | 1. Januar 2018 |
+| Thurgau | 20. Juni 2016 | 1. Oktober 2016 |
+| Waadt | 30. November 2016 | 1. Februar 2017 |
+| Wallis | 28. November 2016 | 1. Februar 2017 |
+| Neuenburg | 30. November 2017 | 1. Februar 2018 |
+| Genf | 25. August 2016 | 1. Oktober 2016 |
+| Jura | 18. Oktober 2018 | 1. Januar 2019 |
 
-Beitritt
-
-UR
-SZ
-OW
-GL
-SO
-SG
-GR
-TG
-
-10. Mai 2016
-7. Mai 2016
-21. Juni 2016
-26. April 2016
-24. Mai 2016
-14. Juni 2016
-24. Mai 2016
-14. Juni 2016
-
-17. Mai 2016;
-15. Juni 2016
-4. Juli 2016
-29. April 2016
-3. Juni 2016
-22. Juni 2016
-25. Mai 2016
-20. Juni 2016
-
-4
+[^1]: SR 510.62
+[^2]: SR 510.620
