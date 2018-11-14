@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.12"
 title: "Règlement sur le contentieux pécuniaire de l'Etat de Genève"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179842/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/179843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31866"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ c) les compétences du département des finances et des ressources humaines (1) 
 créances.
 Art. 3 Champ d'application
 1 Le présent règlement est applicable aux créances de l'Etat au sens de la loi, à savoir :
-a) les créances de l'administration cantonale, au sens du règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013, et des entités qui lui sont rattachées;
+a) les créances de l'administration cantonale, au sens du règlement sur l'organisation de l'administration cantonale, du 1 er juin 2018 (2), et des entités qui lui sont rattachées;
 b) les créances du pouvoir judiciaire, du Grand Conseil et de la Cour des comptes.
 2 Sont toutefois exclues les créances fondées sur le droit pénal, sous réserve de la gestion centralisée des actes de défaut de biens définitifs au sens de l’article 7, alinéa 3, du présent
 règlement.
@@ -131,7 +131,7 @@ d) mandater des tiers pour le recouvrement de créances dont les débiteurs sont
 e) miser lors d'enchères publiques ou formuler des offres d'achat de gré à gré concernant des actifs ou des droits mobiliers ou immobiliers, par compensation de créances ou par
 absence d'encaissements à concurrence du montant du gage ou du montant du dividende revenant à l'Etat, dans le cadre de procédures d'exécution forcée ou de concordats;
 f) fixer les prix et la stratégie de revente des actifs et droits mobiliers ou immobiliers acquis dans le cadre de procédures d'exécution forcée. Ces décisions s’appuient sur les
-valeurs du marché. Lorsqu'il s'agit de biens immobiliers, ces valeurs sont définies le cas échéant avec la collaboration de l'office des bâtiments de l'Etat.
+valeurs du marché. Lorsqu'il s'agit de biens immobiliers, ces valeurs sont définies le cas échéant avec la collaboration de l'office cantonal des bâtiments (2).
 Art. 13 Ratification par la direction générale des finances de l'Etat
 La direction générale des finances de l'Etat doit ratifier les décisions de la direction du service du contentieux dans les cas suivants :
 a) article 12, lettre b, dans les cas où les montants en cause excèdent 20 000 francs;
@@ -194,8 +194,11 @@ Entrée en vigueur
 16.12.2015
 
 04.09.2018
+15.11.2018
 
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/b, 2/c, 6/2, 9/2, 18 phr. 1)
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1a, 12/f)
