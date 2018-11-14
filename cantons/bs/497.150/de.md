@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.150"
 title: "Richtlinien der Kommission für Denkmalsubventionen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.150/versions/3696/show_as_json"
+version: "2018-11-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.150/versions/4532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2782"
 format: "lexwork"
 ---
@@ -13,9 +13,11 @@ format: "lexwork"
 
 Richtlinien der Kommission für Denkmalsubventionen
 
-Vom 19. Dezember 1995 (Stand 1. Januar 2009)
+Vom 19. Dezember 1995 (Stand 15. November 2018)
 
-Die Kommission für Denkmalsubventionen beschliesst:
+Die Kommission für Denkmalsubventionen
+
+beschliesst:
 
 # I. Geschäftsgang
 
@@ -119,9 +121,11 @@ Die Kommission für Denkmalsubventionen beschliesst:
 
 <sup>2</sup> Die Aufwendigkeit und der Denkmalwert werden bei der Bemessung des Prozentsatzes berücksichtigt.
 
+<sup>3</sup> Die Kommission für Denkmalsubventionen kann die berechnete Subvention gemäss diesen Richtlinien kürzen. \*
+
 ###### § 15 Maximaler Beitrag
 
-<sup>1</sup> Die Kommission bewilligt in der Regel Beiträge bis maximal CHF 400'000 pro Gesuch aus dem Rahmenkredit für Denkmalsubventionen. Für Gesuche, die diesen Betrag übersteigen, kann dem Grossen Rat im Einvernehmen mit der Gesuchstellerin oder dem Gesuchsteller eine separate Finanzvorlage unterbreitet werden. \*
+<sup>1</sup> Die Kommission bewilligt Beiträge bis maximal CHF 300'000 pro Gesuch aus der Rahmenausgabenbewilligung für Denkmalsubventionen. Für Gesuche, die diesen Betrag übersteigen, ist dem Grossen Rat eine separate Finanzvorlage zu unterbreiten. \*
 
 <sup>2</sup> Die Kommission kann im Rahmen der Finanzplanung die Beitragsgewährung ausstellen.
 
@@ -132,6 +136,10 @@ Die Kommission für Denkmalsubventionen beschliesst:
 ###### § 17 Subventionskürzungen
 
 <sup>1</sup> Die Kommission kann im Hinblick auf die zur Verfügung stehenden beschränkten Kredite generelle Kürzungen der Beiträge vornehmen.
+
+<sup>2</sup> Die Kommission für Denkmalsubventionen kann den Subventionsbeitrag verhältnismässig, jedoch maximal auf CHF 0 kürzen, wenn besondere Verhältnisse vorliegen. Als besondere Verhältnisse gelten unter anderem die öffentlich-rechtliche oder privatrechtliche Beteiligung der öffentlichen Hand an der Gesuchstellerin oder am Gesuchsteller; mehrere Subventionsgesuche für dasselbe Objekt innert kurzer Zeit; oder Kenntnis über die zweckentfremdete Verwendung einer früheren Subvention. \*
+
+<sup>3</sup> Verfügt die öffentliche Hand über öffentlich-rechtliche oder privatrechtliche Beteiligungen an der Gesuchstellerin oder am Gesuchsteller, entspricht die verhältnismässige Kürzung dem Beteiligungsverhältnis der öffentlichen Hand an der Gesuchstellerin oder am Gesuchsteller. Der Nachweis des Umfanges des Beteiligungsverhältnisses obliegt der Gesuchstellerin bzw. dem Gesuchsteller. \*
 
 ###### § 18 Vorabklärungen
 
@@ -196,13 +204,16 @@ KB 20.03.1996
 | 19.12.1995 | 21.03.1996 | Erlass | Erstfassung | KB 20.03.1996 |
 | 21.02.2006 | 01.01.2006 | § 6 Abs. 2 | geändert | - |
 | 21.02.2006 | 01.01.2006 | § 10 | totalrevidiert | - |
-| 21.02.2006 | 01.01.2006 | § 15 Abs. 1 | geändert | - |
 | 21.02.2006 | 01.01.2006 | § 19 Abs. 2 | geändert | - |
 | 21.02.2006 | 01.01.2006 | § 22 Abs. 1 | geändert | - |
 | 21.02.2006 | 01.01.2006 | § 24 | totalrevidiert | - |
 | 24.09.2008 | 01.01.2009 | § 1 Abs. 3 | geändert | - |
 | 24.09.2008 | 01.01.2009 | § 7 Abs. 3 | geändert | - |
 | 24.09.2008 | 01.01.2009 | § 8 Abs. 2 | geändert | - |
+| 25.09.2018 | 15.11.2018 | § 14 Abs. 3 | eingefügt | KB 10.11.2018 |
+| 25.09.2018 | 15.11.2018 | § 15 Abs. 1 | geändert | KB 10.11.2018 |
+| 25.09.2018 | 15.11.2018 | § 17 Abs. 2 | eingefügt | KB 10.11.2018 |
+| 25.09.2018 | 15.11.2018 | § 17 Abs. 3 | eingefügt | KB 10.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -214,7 +225,10 @@ KB 20.03.1996
 | § 7 Abs. 3 | 24.09.2008 | 01.01.2009 | geändert | - |
 | § 8 Abs. 2 | 24.09.2008 | 01.01.2009 | geändert | - |
 | § 10 | 21.02.2006 | 01.01.2006 | totalrevidiert | - |
-| § 15 Abs. 1 | 21.02.2006 | 01.01.2006 | geändert | - |
+| § 14 Abs. 3 | 25.09.2018 | 15.11.2018 | eingefügt | KB 10.11.2018 |
+| § 15 Abs. 1 | 25.09.2018 | 15.11.2018 | geändert | KB 10.11.2018 |
+| § 17 Abs. 2 | 25.09.2018 | 15.11.2018 | eingefügt | KB 10.11.2018 |
+| § 17 Abs. 3 | 25.09.2018 | 15.11.2018 | eingefügt | KB 10.11.2018 |
 | § 19 Abs. 2 | 21.02.2006 | 01.01.2006 | geändert | - |
 | § 22 Abs. 1 | 21.02.2006 | 01.01.2006 | geändert | - |
 | § 24 | 21.02.2006 | 01.01.2006 | totalrevidiert | - |
