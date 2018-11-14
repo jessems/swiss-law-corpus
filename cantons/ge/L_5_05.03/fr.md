@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177164/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/177166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -1793,7 +1793,7 @@ Art. 265(19)
 
 § 4 Hélicoptères(15)
 Art. 266(15) Avis à l’autorité
-1 La police doit être avisée et la direction de l’inspectorat de la construction(31) et la direction générale des transports(28)
+1 La police doit être avisée et la direction de l’inspectorat de la construction(31) et l’office cantonal des transports(33)
 
 doivent être préalablement consultées en cas d’utilisation d’un hélicoptère pour le transport de charges dans le cadre de
 l’activité du bâtiment ou du génie civil.
@@ -2352,3 +2352,9 @@ de la construction » : 3/2, 3/3, 3/4, 4/1, 4/3, 6/1, 7/2, 7/4, 9, 18/4, 21/2, 2
 04.09.2018
 
 04.09.2018
+
+33. n.t. : rectification selon 7C/1, B 2 05 (266/1)
+
+15.11.2018
+
+15.11.2018
