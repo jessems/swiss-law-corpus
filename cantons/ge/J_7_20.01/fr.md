@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177568/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/177569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -88,8 +88,8 @@ loyer et donc du prix de pension.
 Art. 9 Standards de construction
 1 La conception fonctionnelle du bâtiment tient compte de la situation des personnes âgées dépendantes.
 2 Les standards de construction au sens de l'article 30, alinéa 1, lettre b, de la loi sont définis dans la directive relative au programme des locaux des établissements médico-sociaux,
-établie en collaboration avec le département auquel est rattaché l’office des bâtiments. Les standards de construction portent notamment sur l'organisation spatiale de l'établissement,
-les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.(3)
+établie en collaboration avec le département auquel est rattaché l’office cantonal des bâtiments(8). Les standards de construction portent notamment sur l'organisation spatiale de
+l'établissement, les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.(3)
 Art. 10 Autorisation d'exploitation
 1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
 2 La demande est accompagnée des informations ou des documents suivants :
@@ -333,10 +333,12 @@ Entrée en vigueur
 28.02.2018
 21.03.2018
 04.09.2018
+15.11.2018
 
 07.03.2018
 28.03.2018
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
@@ -347,3 +349,4 @@ a. : 32/3
 5. n. : 43; n.t. : 33
 6. n.t. : 4/3
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (9/2)
