@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180284/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/180285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -126,7 +126,8 @@ b) effectuer les contrôles de cohérence, d’homogénéité et d’intelligibi
 les éventuels défauts et les moyens d’y remédier;
 c) fournir au Conseil d’Etat l’information pertinente en matière de planification et de performance financière et non financière;
 d) fournir un cadre méthodologique et un soutien aux directions financières des départements.
-2 En matière de planification financière, les directions générales désignées à l’article 37 contribuent également au contrôle de gestion transversal dans leur domaine respectif.
+2 En matière de planification financière, les directions générales et les offices cantonaux (7) désignés à l’article 37 contribuent également au contrôle de gestion transversal dans leur
+domaine respectif.
 
 Chapitre III Budget de fonctionnement et droit des crédits
 Section 1 Budget de fonctionnement
@@ -180,8 +181,8 @@ présentées selon la liste publiée dans les annexes au budget.
 octroyés.
 5 Les reclassements entre natures de charge ne peuvent concerner qu’un même objet.
 6 Les charges supplémentaires qui n’ont pas fait l’objet d’une demande de crédit supplémentaire sont autorisées a posteriori par le Grand Conseil dans le cadre de la loi approuvant les
-états financiers de l’Etat de Genève. Elles sont identifiées dans une liste spécifique.
 
+états financiers de l’Etat de Genève. Elles sont identifiées dans une liste spécifique.
 Art. 22 Reports de crédits en matière de dépenses générales
 1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année concernée, le Conseil d’Etat peut décider de reporter sur l’exercice suivant
 une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
@@ -206,11 +207,12 @@ Art. 24 Coût complet des programmes
 indirects. Les coûts relatifs à la dette financière de l’Etat ne sont pas inclus dans cette partie analytique.(5)
 3 La ventilation de ces programmes se base en principe sur la consommation effective des prestations de moyens valorisées sur la base de coût moyen ou sur des clés de répartition
 dont les règles sont décrites dans le budget et les comptes. La définition des clés de répartition doit rester stable dans le temps.
-4 Les directions générales mentionnées à l’article 37 sont responsables de l’inventaire, de la qualité et de l’exactitude de l’information financière sur leurs prestations. Elles fournissent
-aux départements, à fin de validation, toutes les informations nécessaires sur la quantité de prestations de moyens consommées par les entités qui leur sont rattachées ou qui sont
-sous leur surveillance. La direction générale des finances de l’Etat est responsable de l’élaboration et de la présentation du calcul du coût complet des programmes.
+4 Les directions générales et les offices cantonaux (7) mentionnés à l’article 37 sont responsables de l’inventaire, de la qualité et de l’exactitude de l’information financière sur leurs
+prestations. Ils fournissent aux départements, à fin de validation, toutes les informations nécessaires sur la quantité de prestations de moyens consommées par les entités qui leur sont
+rattachées ou qui sont sous leur surveillance. La direction générale des finances de l’Etat est responsable de l’élaboration et de la présentation du calcul du coût complet des
+programmes.
 5 Les mises à disposition de moyens de l’Etat à des tiers, également nommées subventions non monétaires, figurent dans le coût complet des programmes bénéficiaires. Les
-départements, ainsi que les directions générales transversales, sont responsables de leur inventaire.
+départements, ainsi que les directions générales et les offices cantonaux(7) transversaux, sont responsables de leur inventaire.
 
 Chapitre IV Procédures en cas d’absence de vote de la loi budgétaire annuelle
 Art. 25 Principes et calcul des douzièmes provisoires
@@ -264,8 +266,8 @@ b) informer le Conseil d’Etat de la prise en compte ou non des conséquences f
 4 Avant que le projet de loi ne soit soumis au Conseil d’Etat, la direction générale des finances de l’Etat procède à un contrôle formel des dispositions financières du projet de loi, en
 vue de valider ou non le préavis financier. La procédure de validation a également pour fin d’assurer une présentation et un contenu harmonisés des projets de loi contenant des
 dispositions financières.
-Art. 31 Tableaux financiers
 
+Art. 31 Tableaux financiers
 1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
 conformément aux modèles édictés par la direction générale des finances de l’Etat.
 2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
@@ -282,8 +284,8 @@ Art. 33 Système de contrôle interne transversal
 Le système de contrôle interne transversal porte sur les domaines mentionnés à l’article 52 de la loi. Il consiste à formaliser, par voie de directives transversales, les règles minimales
 relatives à la documentation ainsi qu’à l’information financière et extra-financière s’appliquant aux départements.
 Art. 34 Compétences en matière de système de contrôle interne transversal
-La compétence de définir les systèmes de contrôle interne transversaux mentionnés à l’article 52 de la loi est déléguée aux directions générales mentionnées à l’article 37 du présent
-règlement, chacun dans leur domaine de compétences.
+La compétence de définir les systèmes de contrôle interne transversaux mentionnés à l’article 52 de la loi est déléguée aux directions générales et aux offices cantonaux (7) mentionnés
+à l’article 37 du présent règlement, chacun dans leur domaine de compétences.
 
 Chapitre VIII Statistique financière
 Art. 35 Indicateurs financiers
@@ -311,13 +313,15 @@ c) de la conclusion de mandats de prestations avec les unités administratives p
 d) de la validation de la procédure d’application des douzièmes provisoires et des règles de gestion par un arrêté; dans le cadre des douzièmes provisoires, il autorise les
 dépassements de crédits qui relèvent de sa compétence.
 2 Demeurent réservées les autres compétences qui lui sont octroyées par la loi ou par d’autres règlements.
-Art. 37 Directions générales disposant de compétences à caractère transversal
-1 Les directions générales suivantes exercent des compétences à caractère transversal dans le cadre de l’application de la loi ainsi que du présent règlement :
+Art. 37 Directions générales et offices cantonaux (7) disposant de compétences à caractère transversal
+1 Les directions générales et les offices cantonaux (7) suivants exercent des compétences à caractère transversal dans le cadre de l’application de la loi ainsi que du présent
+règlement :
 a) la direction générale des finances de l’Etat, dépendant du département des finances et des ressources humaines (6);
 b) la direction générale de l’office du personnel de l’Etat, dépendant du département des finances et des ressources humaines (6);
-c) la direction générale de l’office des bâtiments, dépendant du département des infrastructures (6);
-d) la direction générale des systèmes d’information et du numérique (6), dépendant du département des infrastructures (6).
-2 Les directions générales mentionnées à l’alinéa 1 doivent communiquer aux départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
+c) l’office cantonal des bâtiments(7), dépendant du département des infrastructures (6);
+d) l’office cantonal des systèmes d’information et du numérique (7), dépendant du département des infrastructures (6).
+2 Les directions générales et les offices cantonaux (7) mentionnés à l’alinéa 1 doivent communiquer aux départements et autres entités les décisions relatives aux mécanismes
+financiers transversaux.
 Art. 38 Direction générale des finances de l’Etat
 La direction générale des finances de l’Etat est notamment responsable :
 a) de la préparation et de la coordination, à l’intention du Conseil d’Etat, du processus de planification financière;
@@ -340,32 +344,32 @@ c) de l’évaluation et de la consolidation des informations relatives aux char
 par la direction générale des finances de l’Etat;
 d) du calcul et de l’évaluation financière relative aux mécanismes salariaux en vue de la planification financière;
 e) de la mise à disposition des tableaux consolidés nécessaires à la publication du bilan social de l’Etat.
-Art. 40 Direction générale de l’office des bâtiments
-1 La direction générale de l’office des bâtiments est notamment responsable :
+Art. 40 Office cantonal des bâtiments(7)
+1 L’office cantonal des bâtiments(7) est notamment responsable :
 a) du contrôle de gestion transversal en matière de bâtiments et de terrains;
 b) du système de contrôle interne transversal en matière de bâtiments et de terrains;
-c) de l’évaluation financière des bâtiments et terrains pour les comptes et la planification financière ainsi que pour les besoins internes de l’administration; dans ce cadre, elle peut
+c) de l’évaluation financière des bâtiments et terrains pour les comptes et la planification financière ainsi que pour les besoins internes de l’administration; dans ce cadre, il peut
 recourir à des experts externes;
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés des opérations liées aux bâtiments et aux terrains susceptibles
 d’avoir des conséquences financières sur les comptes et la planification financière;
 e) de l’inventaire des bâtiments et des terrains;
 f) du calcul du coût moyen des locaux dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
-2 La direction générale de l’office des bâtiments n’est pas compétente en matière de terrains acquis et de dotations octroyées dans le cadre de la loi pour la construction de logements
-d’utilité publique, du 24 mai 2007.
-Art. 41 Direction générale des systèmes d’information et du numérique (6)
-1 La direction générale des systèmes d’information et du numérique (6) est notamment responsable :
+2 L’office cantonal des bâtiments(7) n’est pas compétent en matière de terrains acquis et de dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité
+publique, du 24 mai 2007.
+Art. 41 Office cantonal des systèmes d’information et du numérique (7)
+
+1 L’office cantonal des systèmes d’information et du numérique (7) est notamment responsable :
 a) du contrôle de gestion transversal en matière de systèmes d’information;
 b) du système de contrôle interne transversal en matière de systèmes d’information;
 c) de l’évaluation financière relative aux actifs corporels et incorporels des systèmes d’information et de communication pour les comptes et la planification financière;
-
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés des opérations liées aux actifs corporels et incorporels des systèmes
 d’information et de communication susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 e) de l’inventaire des actifs corporels et incorporels des systèmes d’information et de communication;
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
-2 Pour le surplus, la direction générale des systèmes d’information et du numérique (6) exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la
-gouvernance des systèmes d’information et de communication, du 26 juin 2013.
+2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique (7) exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance
+des systèmes d’information et de communication, du 26 juin 2013.
 Art. 42 Départements et autres entités
 1 Les départements et autres entités, soit pour eux, en fonction de l’organisation choisie, leur secrétariat général ou leur direction financière, sont notamment responsables :
 a) de l’organisation et de la coordination du processus de planification financière du département ou de l’entité;
@@ -392,22 +396,22 @@ Art. 43 Autres compétences
 Département du territoire (6)
 
 1 Le département du territoire (6), soit pour lui l’office de l’urbanisme, est notamment responsable :
-– de la communication à la direction générale des finances de l’Etat, à la direction générale de l’office des bâtiments et aux autres départements concernés des opérations en
-matière de modifications de limites de zones et des étapes ultérieures d’aménagement et de développement susceptibles d’avoir des conséquences financières pour les comptes
-et la planification financière.
+– de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et aux autres départements concernés des opérations en matière de
+modifications de limites de zones et des étapes ultérieures d’aménagement et de développement susceptibles d’avoir des conséquences financières pour les comptes et la
+planification financière.
 2 Le département du territoire (6), soit pour lui l’office cantonal du logement et de la planification foncière, est notamment responsable :
 a) de l’évaluation financière des terrains acquis et des dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007, pour les
 comptes et la planification financière; dans ce cadre, il peut recourir à des experts externes;
-b) de la communication à la direction générale des finances de l’Etat, à la direction générale de l’office des bâtiments et aux autres départements concernés des opérations liées
-aux terrains acquis et des dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007, susceptibles d’avoir des conséquences
-financières sur les comptes et la planification financière;
+b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et aux autres départements concernés des opérations liées aux terrains
+acquis et des dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007, susceptibles d’avoir des conséquences financières
+sur les comptes et la planification financière;
 c) de l’inventaire des terrains acquis et des dotations octroyées dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007;
 d) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre b.
 Département des infrastructures(6)
-3 Le département des infrastructures (6), soit pour lui la direction générale du génie civil, est notamment responsable :
+3 Le département des infrastructures (6), soit pour lui l’office cantonal du génie civil (7), est notamment responsable :
 a) de l’évaluation financière des ouvrages et infrastructures de génie civil pour les comptes et la planification financière. Dans ce cadre, il peut recourir à des experts externes;
-b) de la communication à la direction générale des finances de l’Etat, à la direction générale de l’office des bâtiments et aux autres départements concernés des opérations liées
-aux ouvrages et infrastructures de génie civil susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
+b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et aux autres départements concernés des opérations liées aux
+ouvrages et infrastructures de génie civil susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 c) de l’inventaire des ouvrages et infrastructures de génie civil;
 d) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre b.
 
@@ -448,13 +452,13 @@ E02 Energie
 E03 Gestion des eaux
 E04 Agriculture et nature
 F Formation
+
 F01 Enseignement obligatoire et orientation
 F02 Enseignement secondaire II et formation continue
 F03 Enseignement spécialisé et prestations médico-psychologiques
 F04 Enfance, jeunesse et soutien à la parentalité
 F05 Hautes écoles
 F06 Prestations transversales liées à la formation
-
 G Aménagement et logement
 G01 Logement et planification foncière
 G02 Aménagement du territoire et conformité des constructions et des chantiers
@@ -488,11 +492,15 @@ RSG
 
 Intitulé
 
-Date d'adoption Entrée en vigueur
-
 D 1 05.04
 
 R sur la planification financière et le contrôle budgétaire
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 20.08.2014
 
@@ -504,6 +512,7 @@ R sur la planification financière et le contrôle budgétaire
 17.01.2018
 20.06.2018
 04.09.2018
+15.11.2018
 
 27.05.2015
 01.01.2016
@@ -511,6 +520,7 @@ R sur la planification financière et le contrôle budgétaire
 24.01.2018
 27.06.2018
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : 22/1
@@ -519,3 +529,5 @@ Modifications :
 4. n. : (d. : 21/2b >> 21/2c) 21/2b
 5. n.t. : 12/2, 18/1, 22/3, 22/5, 24/2, annexe
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2, 21/2b, 37/1a, 37/1b, 37/1c, 37/1d, 41 (note), 41/1, 41/2, 43/1 (sous-note), 43/1, 43/2, 43/3 (sous-note), 43/3)
+7. n.t. : rectification selon 7C/1, B 2 05 (16/2, 24/4, 24/5, 34, 37 (note), 37/1 phr. 1, 37/1c, 37/1d, 37/2, 40 (note), 40/1 phr. 1, 40/2, 41 (note), 41/1 phr. 1, 41/2, 43/1,
+43/2b, 43/3 phr. 1, 43/3b)
