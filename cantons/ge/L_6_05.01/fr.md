@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/173403/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/173405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -494,10 +494,10 @@ la construction. Elle constitue une plateforme d'échange en la matière et form
 2 La commission se compose :
 a) de 4 membres proposés par les services concernés de l'Etat, à savoir les représentants des principales autorités adjudicatrices, respectivement de l'autorité de contrôle des
 conditions de travail :
-1° l'office des bâtiments,
+1° l'office cantonal des bâtiments (16),
 2° la centrale commune d'achats,
-3° la direction générale du génie civil,
-4° la direction générale de l'office cantonal de l'inspection et des relations du travail;
+3° l’office cantonal du génie civil (16),
+4° l'office cantonal de l'inspection et des relations du travail (16);
 b) d'un membre proposé par la Ville de Genève;
 c) d'un membre proposé par l'Association des communes genevoises;
 d) d'un membre proposé par l'Aéroport international de Genève;
@@ -524,12 +524,10 @@ Le présent règlement ne s'applique pas aux procédures en cours au moment de s
 l'envoi de l'invitation à soumissionner.
 
 ANNEXE 1a(3)
-Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
+Seuils en francs (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
 
 Marchés de
 Autorités adjudicatrices
-
-construction
 
 Marchés de
 
@@ -539,98 +537,88 @@ fournitures
 
 services
 
-350 000 F
+350 000 fr.
 
-350 000 F
+350 000 fr.
 
+construction
 (valeur totale de l'ouvrage)
-8 700 000 F
+8 700 000 fr.
+
 Cantons
 
 (5 000 000 DTS)
 
 (200 000 DTS) (200 000 DTS)
 
-8 700 000 F
+8 700 000 fr.
 Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
 
-700 000 F
+700 000 fr.
 
 (5 000 000 DTS)
 
-700 000 F
+700 000 fr.
 
 (400 000 DTS) (400 000 DTS)
 
 ANNEXE 1b(3)
-Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
+Seuils en francs (euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
 Marchés de
-Marchés
-de
+construction
 
-Marchés
-de
+Autorités adjudicatrices
 
 (valeur totale de
 l'ouvrage)
+8 700 000 fr.
+Communes
+
+Marchés de
+
+Marchés de
 
 fournitures
 
 services
 
-8 700 000 F
+350 000 fr.
 
-350 000 F
+350 000 fr.
 
-350 000 F
-
-(6 000 000 €)
-
-(240 000 €) (240 000 €)
-
-8 700 000 F
-
-700 000 F
-
-(6 000 000 €)
-
-(480 000 €) (480 000 €)
-
-construction
-
-Autorités adjudicatrices
-
-Communes
+(6 000 000 euros) (240 000 euros) (240 000 euros)
+8 700 000 fr.
 
 Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
 
-700 000 F
+700 000 fr.
 
-8 000 000 F
+700 000 fr.
 
-640 000 F
+(6 000 000 euros) (480 000 euros) (480 000 euros)
+8 000 000 fr.
 
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
-énergétique (approvisionnement en gaz et en chaleur)
+640 000 fr.
 
-(5 000 000 €)
+640 000 fr.
 
-(400 000 €) (400 000 €)
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le
+secteur énergétique (approvisionnement en gaz et en chaleur)
 
-8 000 000 F
-
-960 000 F
+(5 000 000 euros) (400 000 euros) (400 000 euros)
 
 Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
 
-(5 000 000 €)
+(5 000 000 euros) (600 000 euros) (600 000 euros)
 
-(600 000 €) (600 000 €)
+8 000 000 fr.
+
+960 000 fr.
 
 1 Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
 
 ANNEXE 2
-Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
+Seuils en francs pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
 Types de
 
@@ -650,7 +638,18 @@ services
 
 et génie civil
 
+jusqu’à
+
+jusqu’à
+
+jusqu’à
+
+jusqu’à
+
 Procédure de gré à gré
+
+100 000 fr. 150 000 fr. 150 000 fr. 300 000 fr.
+jusqu’à
 
 Procédure sur invitation
 
@@ -658,44 +657,21 @@ jusqu’à
 
 jusqu’à
 
-jusqu’à
-
-jusqu’à
-
-100 000 F
-
-150 000 F 150 000 F
-
-300 000 F
-
-jusqu’à
-
-jusqu’à
-
-jusqu’à
-
-jusqu’à
-
-250 000 F
-
-250 000 F 250 000 F
-
-500 000 F
-
+250 000 fr. 250 000 fr. 250 000 fr. 500 000 fr.
 dès
+
 Procédure ouverte /
 Procédure sélective
 
-250 000 F
+jusqu’à
 
 dès
 
 dès
 
-250 000 F 250 000 F
-
 dès
-500 000 F
+
+250 000 fr. 250 000 fr. 250 000 fr. 500 000 fr.
 
 ANNEXE 3
 Liste des marchés de construction soumis aux traités internationaux
@@ -736,208 +712,247 @@ n° de référence
 ANNEXE 4
 Liste des marchés de services soumis aux traités internationaux
 
-640 000 F
-
-960 000 F
+960 000 fr.
 
 Classification centrale
 des produits (CPC)
 n° de référence
-1. Entretien au sens large (entretien, inspection, réparations)
-
-6112, 6122, 633, 886
-
+1.
 2.
+3.
+4.
 
-712 (sauf 71235), 7512,
-87304
-
+Entretien au sens large (entretien, inspection, réparations)
 Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
-
-3. Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
-
-73 (sauf 7321)
-
-4. Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
-
-71235, 7321
+Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
+Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 
 5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
 satellite)
 
+6112, 6122, 633, 886
+712 (sauf 71235), 7512,
+87304
+73 (sauf 7321)
+71235, 7321
 752 (sauf 7524, 7525,
 7526)
 
 6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
 titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
 811, 812, 814
-7. Services informatiques et services connexes
+7.
+8.
+9.
+10.
+11.
 
-84
-
-8. Services comptables, d'audit et de tenue de livres
-
-862
-
-9. Etudes de marché et sondages
-
-864
-
-10. Conseil en gestion et services connexes
-
-865, 866*
-
-11. Architecture, aménagement urbain et architecture paysagère
-
-867
+Services informatiques et services connexes
+Services comptables, d'audit et de tenue de livres
+Etudes de marché et sondages
+Conseil en gestion et services connexes
+Architecture, aménagement urbain et architecture paysagère
 
 12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
 concernant des projets de construction
+13.
 
-867
-
-13. Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
-
-867
+Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
 
 14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques
 pour autant qu'ils ne concernent pas des projets de construction
+15.
 
-867
-
-15. Publicité, information et relations publiques
-
-871
+Publicité, information et relations publiques
 
 16. Nettoyage de bâtiments et gestion de propriétés
+17.
+18.
 
-874, 82201
-à 82206
-
-17. Edition et impression
-
-88442
-
-18. Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
-
-94
-
+Edition et impression
+Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
 *à l'exclusion des services d'arbitrage et de conciliation
 
-Date
-d'adoption
+84
+862
+864
+865, 866*
+867
+867
+867
+867
+871
+874, 82201
+à 82206
+88442
+94
 
-Entrée en
-vigueur
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+L 6 05.01
+
+R sur la passation des marchés publics
 
 17.12.2007
 
 01.01.2008
 
-1. n. : 42/1f
-
 02.04.2008
-
-10.04.2008
-
-2. n.t. : 42/1f
-
 03.03.2010
-
-11.03.2010
-
-3. n.t. : annexe 1a, annexe 1b
-
 11.06.2010
-
-01.07.2010
-
-4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
-
 01.01.2011
-
-01.01.2011
-
-5. n.t. : 20
-
 23.03.2011
-
-31.03.2011
-
-6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
-
 03.09.2012
-
-03.09.2012
-
-7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. : 9/9
-
 06.03.2013
-
-13.03.2013
-
-8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7) 35/2, 35/3, 35/4;
-n.t. : 20/1, 20/3, 35/1
-
 05.02.2014
 
+10.04.2008
+11.03.2010
+01.07.2010
+01.01.2011
+31.03.2011
+03.09.2012
+13.03.2013
 15.02.2014
 
-9. n.t. : rectification selon 7C/1, B 2 05
-(42/1f 2°, 59/2)
-
 15.02.2014
 
 15.02.2014
-
-10. n.t. : 59
 
 17.06.2015
-
 24.06.2015
-
-11. n.t. : 42/1f 3°
-
-24.06.2015
-
-01.07.2015
-
-12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
-a. : 51
-
 07.12.2016
 
+24.06.2015
+01.07.2015
 01.01.2017
-
-13. n. : 2/m, 35B;
-[Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif
-(ad 33/2, 35A, 36) ACST/19/2017]
 
 28.06.2017
 
 05.07.2017
 
-14. n. : 3°cons., 4°cons., 20A, 24A, 33/3, 42/2f, (d. : 43/4 >> 43/5) 43/4, 58/3, 59A;
-n.t. : 7/1a, 7/3, 20, 21, 32/1b 2°, 35, 42/1f 2°, 43/1, 54, 56/2, 58/1, 59/5;
-a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
-
 13.12.2017
 
 20.12.2017
-
-15. n. : (d. : 59/2f-g >> 59/2g-h) 59/2f;
-n.t. : 59/3, 59/5
 
 25.07.2018
 
 01.08.2018
 
-RSG
+15.11.2018
 
-L 6 05.01
+15.11.2018
+
+Modifications :
+1. n. : 42/1f
+2. n.t. : 42/1f
+3. n.t. : annexe 1a, annexe 1b
+4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
+5. n.t. : 20
+6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
+7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. : 9/9
+8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7) 35/2, 35/3, 35/4;
+n.t. : 20/1, 20/3, 35/1
+9. n.t. : rectification selon 7C/1, B 2 05
+(42/1f 2°, 59/2)
+10. n.t. : 59
+11. n.t. : 42/1f 3°
+12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
+a. : 51
+13. n. : 2/m, 35B;
+[Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif (ad 33/2, 35A, 36)ACST/19/2017]
+14. n. : 3°cons., 4°cons., 20A, 24A, 33/3, 42/2f, ( d. : 43/4 >> 43/5) 43/4, 58/3, 59A;
+n.t. : 7/1a, 7/3, 20, 21, 32/1b 2°, 35, 42/1f 2°, 43/1, 54, 56/2, 58/1, 59/5;
+a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
+15. n. : (d. : 59/2f-g >> 59/2g-h) 59/2f;
+n.t. : 59/3, 59/5
+16. n.t. : rectification selon 7C/1, B 2 05 (59/2a 1°, 59/2a 3°, 59/2a 4°)
+
+RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
+L 6 05.01
+
 R sur la passation des marchés publics
 
+17.12.2007
+
+01.01.2008
+
+02.04.2008
+03.03.2010
+11.06.2010
+01.01.2011
+23.03.2011
+03.09.2012
+06.03.2013
+05.02.2014
+
+10.04.2008
+11.03.2010
+01.07.2010
+01.01.2011
+31.03.2011
+03.09.2012
+13.03.2013
+15.02.2014
+
+15.02.2014
+
+15.02.2014
+
+17.06.2015
+24.06.2015
+07.12.2016
+
+24.06.2015
+01.07.2015
+01.01.2017
+
+28.06.2017
+
+05.07.2017
+
+13.12.2017
+
+20.12.2017
+
+25.07.2018
+
+01.08.2018
+
+15.11.2018
+
+15.11.2018
+
 Modifications :
+1. n. : 42/1f
+2. n.t. : 42/1f
+3. n.t. : annexe 1a, annexe 1b
+4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
+5. n.t. : 20
+6. n.t. : rectification selon 7C/1, B 2 05 (59/2)
+7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. : 9/9
+8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7) 35/2, 35/3, 35/4;
+n.t. : 20/1, 20/3, 35/1
+9. n.t. : rectification selon 7C/1, B 2 05
+(42/1f 2°, 59/2)
+10. n.t. : 59
+11. n.t. : 42/1f 3°
+12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
+a. : 51
+13. n. : 2/m, 35B;
+[Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif (ad 33/2, 35A, 36)ACST/19/2017]
+14. n. : 3°cons., 4°cons., 20A, 24A, 33/3, 42/2f, ( d. : 43/4 >> 43/5) 43/4, 58/3, 59A;
+n.t. : 7/1a, 7/3, 20, 21, 32/1b 2°, 35, 42/1f 2°, 43/1, 54, 56/2, 58/1, 59/5;
+a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
+15. n. : (d. : 59/2f-g >> 59/2g-h) 59/2f;
+n.t. : 59/3, 59/5
+16. n.t. : rectification selon 7C/1, B 2 05 (59/2a 1°, 59/2a 3°, 59/2a 4°)
