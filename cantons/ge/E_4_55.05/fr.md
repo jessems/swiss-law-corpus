@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.05"
 title: "Règlement sur l’exécution des peines et mesures"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180248/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/180249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31951"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ d) ordonner l'exécution de la peine privative de liberté de substitution (art.
 
 Chapitre III Office cantonal de la détention
 Art. 6 Organisation
-L'organisation de l'office cantonal de la détention est définie par le règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013.
+L'organisation de l'office cantonal de la détention est définie par le règlement sur l'organisation de l'administration cantonale, du 1 er juin 2018 (6).
 Art. 7 Missions
 1 L'office cantonal de la détention conduit et met en œuvre la politique pénitentiaire définie par le Conseil d'Etat, dans le cadre défini par le droit fédéral, le droit concordataire et le droit
 cantonal.(3)
@@ -223,6 +223,10 @@ R sur l’exécution des peines et mesures
 08.11.2017
 01.01.2018
 
+15.11.2018
+
+15.11.2018
+
 Modifications :
 1. n. : (d. : chap. VII >> chap. VIII) chap. VII, (d. : 18-20 >> 19-21) 18
 2. n. : (d. : 11/1d >> 11/1j) 11/1d, 11/1k, 11/1l, 11/3, ( d. : 15/b-c >> 15/c-d) 15/b, ( d. : 15/d >> 15/f) 15/e;
@@ -234,3 +238,4 @@ a. : 4
 n.t. : intitulé du règlement, 1°cons., 2°cons., 6°cons., 1/1, 5 phr. 1, 5/b, 5/d, 9, 10/3, 11/1a, 11/1c, 11/1g, 11/2 phr. 1, 13/2, 14/1b, 14/1f, 14/1g, 14/2, 15, 17/1,
 17/4;
 a. : 11/2 (d. : 11/3 >> 11/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (6)
