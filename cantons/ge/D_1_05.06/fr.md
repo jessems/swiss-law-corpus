@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.06"
 title: "Règlement sur la planification et la gestion financière des investissements"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178842/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/178843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31742"
 format: "pdf"
 ---
@@ -69,9 +69,9 @@ Art. 10 Charges et revenus induits
 Les charges et les revenus découlant de la mise en exploitation d'un investissement sont dénommés charges et revenus induits.
 Art. 11 Investisseurs transversaux
 1 Sont désignées par le terme d'investisseurs transversaux les unités administratives suivantes :
-a) la direction générale de l'office des bâtiments, pour les terrains, bâtiments, locaux et équipements encastrés dans les locaux;
-b) la direction générale des systèmes d'information et du numérique (1), pour les systèmes d'information, équipements et infrastructures informatiques et de télécommunication;
-c) la direction générale du génie civil, pour les routes, ouvrages d'art et infrastructures de mobilité.
+a) l’office cantonal des bâtiments (2), pour les terrains, bâtiments, locaux et équipements encastrés dans les locaux;
+b) l’office cantonal des systèmes d'information et du numérique (2), pour les systèmes d'information, équipements et infrastructures informatiques et de télécommunication;
+c) l’office cantonal du génie civil (2), pour les routes, ouvrages d'art et infrastructures de mobilité.
 2 Les investisseurs transversaux disposent de certaines compétences à caractère transversal en matière de gestion des investissements. Leurs compétences et responsabilités sont
 précisées au chapitre V.
 Art. 12 Investisseurs départementaux
@@ -152,12 +152,11 @@ Critères de délimitation
 
 2 Selon le type d'actif concerné, les crédits de renouvellement ne peuvent dépasser un certain montant. L'intégralité de la dépense doit faire l'objet d'un crédit d'ouvrage ou d'acquisition
 et d'un crédit d'étude préalable si la dépense prévue dépasse les critères définis ci-après :
-a) lorsqu'ils portent sur des actifs relevant de la direction générale de l'office des bâtiments, les crédits de renouvellement ne peuvent dépasser le montant de 10 000 000 de
-francs par bâtiment, à l'exception des bâtiments scolaires, pour lesquels un montant de 12 000 000 de francs est admis;
-b) lorsqu’ils portent sur des actifs relevant de la direction générale des systèmes d'information et du numérique (1), les crédits de renouvellement ne peuvent dépasser le montant
-de 10 000 000 de francs par système d'information et de communication;
-c) lorsqu’ils portent sur des actifs relevant de la direction générale du génie civil, les critères sont définis par cette direction par directives soumises à l’approbation du Conseil
-d’Etat.
+a) lorsqu'ils portent sur des actifs relevant de l'office cantonal des bâtiments (2), les crédits de renouvellement ne peuvent dépasser le montant de 10 000 000 de francs par
+bâtiment, à l'exception des bâtiments scolaires, pour lesquels un montant de 12 000 000 de francs est admis;
+b) lorsqu’ils portent sur des actifs relevant de l’office cantonal des systèmes d'information et du numérique (2), les crédits de renouvellement ne peuvent dépasser le montant de
+10 000 000 de francs par système d'information et de communication;
+c) lorsqu’ils portent sur des actifs relevant de l’office cantonal du génie civil (2), les critères sont définis par cet office par directives soumises à l’approbation du Conseil d’Etat.
 3 Les crédits de renouvellement peuvent intégrer des dépenses relatives à des transformations ou extensions à concurrence d'un tiers de la valeur brute de l'actif concerné.
 L'évaluation de la valeur est effectuée :
 a) par l'utilisateur pour les crédits de renouvellement départementaux;
@@ -168,9 +167,9 @@ a) par l'utilisateur pour les crédits de renouvellement départementaux;
 b) par l'investisseur transversal pour les crédits de renouvellement transversaux.
 Art. 23 Crédits de renouvellement transversaux
 Les crédits de renouvellement transversaux comprennent :
-a) le crédit de renouvellement transversal géré par la direction générale de l'office des bâtiments;
-b) le crédit de renouvellement transversal géré par la direction générale des systèmes d'information et du numérique (1);
-c) le crédit de renouvellement transversal géré par la direction générale du génie civil.
+a) le crédit de renouvellement transversal géré par l’office cantonal des bâtiments (2);
+b) le crédit de renouvellement transversal géré par l’office cantonal des systèmes d'information et du numérique (2);
+c) le crédit de renouvellement transversal géré par l’office cantonal du génie civil (2).
 Art. 24 Structure des crédits de renouvellement transversaux
 1 Chaque crédit de renouvellement transversal comprend au minimum 3 enveloppes selon les critères suivants :
 a) la première enveloppe est consacrée aux travaux de rénovation indispensables pour maintenir la valeur du patrimoine en l'état et l'adapter aux nouvelles normes;
@@ -192,14 +191,14 @@ Crédits de renouvellement transversaux
 
 1 Les crédits de renouvellement transversaux sont présentés par politique publique. Cette allocation par politique publique est indicative et n’est pas contraignante.
 2 Les crédits de renouvellement transversaux sont imputés de la manière suivante :
-a) pour la direction générale de l'office des bâtiments :
+a) pour l’office cantonal des bâtiments (2):
 1° sur la politique publique de destination lorsque les dépenses ont été planifiées lors de l'élaboration du projet de loi d'investissement,
 2° sur la politique publique B « Etats-majors et prestations transversales (1) » lorsque les dépenses ont un caractère imprévu lors de l'élaboration du projet de loi
 d'investissement et sur la politique publique de destination au moment de l'imputation comptable;
-b) pour la direction générale des systèmes d'information et du numérique (1) :
+b) pour l’office cantonal des systèmes d'information et du numérique (2) :
 1° sur la politique publique B « Etats-majors et prestations transversales (1) » lors de l’élaboration du projet de loi d'investissement,
 2° sur la politique publique de destination au moment de l’imputation comptable et dans le cadre de la planification budgétaire annuelle;
-c) pour la direction générale du génie civil : sur la politique publique M « Mobilité (1) ».
+c) pour l’office cantonal du génie civil (2) : sur la politique publique M « Mobilité (1) ».
 Crédits de renouvellement départementaux
 
 3 Les crédits de renouvellement départementaux sont imputés sur la politique publique de destination.
@@ -464,8 +463,8 @@ b) de proposer un ordre de priorité de leurs demandes d'investissement;
 c) de transmettre leurs demandes d'investissement au département des finances et des ressources humaines (1).
 Art. 55 Phase d'élaboration et d'adoption du projet de loi
 Durant la phase d'élaboration du projet de loi autorisant le crédit de renouvellement, l'investisseur départemental est responsable :
-a) de l'élaboration et de la validation du cahier des charges détaillé de l'actif;
 
+a) de l'élaboration et de la validation du cahier des charges détaillé de l'actif;
 b) de la rédaction du projet de loi;
 c) du suivi des travaux de la commission parlementaire compétente pour l'octroi du crédit en qualité de rapporteur.
 Art. 56 Phase d'exécution et de bouclement du projet de loi
@@ -522,5 +521,7 @@ R sur la planification et la gestion financière des investissements
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (11/1b, 22/2b, 23/b, 27/2a 2°, 27/2b phr. 1, 27/2b 1°, 27/2c, 32, 38 (note), 38/1 phr. 1, 39/d, 40/b, 41/3 phr. 1, 45/1g, , 45/3a, 45/4,
 47/b, 49/1e, 49/2 phr. 1, 51/1e, 52/1h, 52/5, 54/c, 56/1e, 56/3b, 57 phr. 1)
+2. n.t. : rectification selon 7C/1, B 2 05 (11/1a, 11/1b, 11/1c, 22/2a, 22/2b, 22/2c, 23/a, 23/b, 23/c, 27/2a phr. 1, 27/2b phr. 1, 27/2c)
 
 04.09.2018 04.09.2018
+15.11.2018 15.11.2018
