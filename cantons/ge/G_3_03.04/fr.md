@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.04"
 title: "Règlement sur l'organisation en cas de catastrophe et de situation exceptionnelle"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180500/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/190513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32042"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ G 3 03.04
 
 Tableau historique
 du 6 décembre 2017
-(Entrée en vigueur : 1 er janvier 2018)
+(Entrée en vigueur : 1er janvier 2018)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002, notamment le titre 2;
@@ -91,11 +91,11 @@ Sous-section 2 Comité de direction de l'état-major cantonal de conduite (CODIR
 Art. 8 Comité de direction de l'état-major cantonal de conduite
 1 L'état-major cantonal de conduite est doté d'un comité de direction, qui est composé :
 a) du directeur général de l'office cantonal, en tant que chef de l'état-major cantonal de conduite;
+
 b) du commandant de la police;
 c) du commandant du service d'incendie et de secours de la Ville de Genève;
 d) du chef de l’unité des urgences pré-hospitalières et de réanimation des Hôpitaux universitaires de Genève.
 2 Il est dirigé par le chef de l'état-major cantonal de conduite.
-
 3 Chaque membre du comité de direction peut assumer la suppléance du chef de l'état-major cantonal de conduite.
 4 Le comité de direction assure les tâches que la loi d’application des dispositions fédérales en matière de protection de la population, du 23 mai 2008, confie à la commission de la
 protection de la population.
@@ -173,15 +173,15 @@ c) solliciter l'aide intercantonale, fédérale ou transfrontalière.
 2 Elle est placée sous la responsabilité du commandant de la police.
 Art. 19 Cellule transmission
 1 La cellule transmission est responsable des tâches suivantes :
+
 a) transmettre, sur ordre du chef de l'état-major cantonal de conduite, des alarmes aux membres de l'état-major cantonal de conduite;
-b) informer le responsable communication et information du département présidentiel et le Ministère public de la mise sur pied du dispositif;
+b) informer le responsable communication et information de la chancellerie d’Etat (2) et le Ministère public de la mise sur pied du dispositif;
 c) assurer la liaison entre le poste de commandement de l'état-major cantonal de conduite et le poste de commandement de l'intervention;
 d) assurer, sur ordre du chef de l'état-major cantonal de conduite, la transmission de l'alarme à la population.
 2 Elle est placée sous la responsabilité du commandant de la police.
 Art. 20 Cellule accueil et identification
 1 La cellule accueil et identification est responsable des tâches suivantes :
 a) mettre en place et exploiter un ou plusieurs sites d'accueil pour :
-
 1° soutenir, aider, informer et identifier les personnes en quête d'assistance,
 2° recevoir et informer les proches de victimes;
 b) exploiter une morgue pour :
@@ -208,14 +208,14 @@ conduite;
 b) coordonner tous les moyens de transports terrestres engagés dans une intervention.
 2 Elle est placée sous la responsabilité du directeur général de l'office cantonal.
 Art. 25 Cellule systèmes d'information et de communication
-1 La direction générale des systèmes d’information et du numérique (1) a pour mission de développer, d’entretenir, d’exploiter et de faire évoluer les systèmes d’information et de
+1 L’office cantonal des systèmes d’information et du numérique (2) a pour mission de développer, d’entretenir, d’exploiter et de faire évoluer les systèmes d’information et de
 communication utilisés par l’état-major cantonal de conduite, en conformité avec le règlement sur l'organisation et la gouvernance des systèmes d'information et de communication, du
 26 juin 2013.
 2 Dans son domaine d’activité, la cellule systèmes d’information et de communication est responsable de la coordination et de l'engagement de l’ensemble des organisations
 concernées par le dispositif d’intervention, publiques et privées, y compris les opérateurs de télécommunication.
 3 Les organisations mentionnées à l’alinéa 2 collaborent activement avec la cellule systèmes d’information et de communication, en appliquant ses instructions, notamment en matière
 d’informatique, de télécommunication et de sécurité de l’information.
-4 La cellule systèmes d’information et de communication est placée sous la responsabilité du directeur général de la direction générale des systèmes d'information et du numérique (1).
+4 La cellule systèmes d’information et de communication est placée sous la responsabilité du directeur général de l’office cantonal des systèmes d'information et du numérique (2).
 Art. 26 Cellule réseaux fixes
 1 La cellule réseaux fixes est responsable des tâches suivantes :
 a) rétablir la distribution d'eau, d'électricité et de gaz, en cas de rupture;
@@ -253,6 +253,7 @@ d) soutenir la résolution de problèmes nécessitant une intervention au niveau
 immunités sis à Genève.
 2 Le chef de la Mission permanente de la Suisse auprès de l'Office des Nations Unies et des autres organisations internationales à Genève est l’interlocuteur de l’état-major cantonal
 de conduite.
+
 Art. 32 Aéroport international de Genève
 1 L'Aéroport international de Genève est responsable des tâches suivantes :
 a) assurer la continuité de l'exploitation de base de l'Aéroport international de Genève;
@@ -267,7 +268,6 @@ générale.
 Section 5 Poste de commandement de l'état-major cantonal de conduite (PC EMCC)
 Art. 33 Infrastructure
 1 L'état-major cantonal de conduite dispose d'un poste de commandement disponible en permanence.
-
 2 Il dispose de locaux dimensionnés et équipés pour recevoir toutes les personnes nécessaires au fonctionnement de l'état-major cantonal de conduite.
 Art. 34 Conduite du poste de commandement de l'état-major cantonal de conduite
 Sous la conduite du chef de l'état-major cantonal de conduite, le poste de commandement de l'état-major cantonal de conduite assure les tâches suivantes :
@@ -330,15 +330,16 @@ Art. 45 Levée du dispositif
 
 Section 3 Communication
 Art. 46 Communication
-Le responsable communication et information du département présidentiel élabore un concept de communication en cas de mise sur pied du dispositif, soumis à la validation périodique
+Le responsable communication et information de la chancellerie d’Etat (2) élabore un concept de communication en cas de mise sur pied du dispositif, soumis à la validation périodique
+
 de la délégation du Conseil d'Etat à la protection de la population.
 Art. 47 Compétences
-1 Le responsable communication et information du département présidentiel est responsable de la mise en œuvre du concept de communication.
+1 Le responsable communication et information de la chancellerie d’Etat (2) est responsable de la mise en œuvre du concept de communication.
 2 Il veille, en accord avec l'autorité politique exécutive et en coordination avec le chef de l'état-major cantonal de conduite,à l'information des autorités communales concernées ainsi
 que, le cas échéant, de l'autorité fédérale, des autorités vaudoises, des autorités françaises, de la Mission permanente de la Suisse auprès de l'Office des Nations Unies et des autres
 organisations internationales à Genève, ainsi que de l'Aéroport international de Genève.
 Art. 48 Engagement
-La mise sur pied du dispositif entraîne l'activation de la cellule communication coordonnée par le responsable communication et information du département présidentiel et placée sous
+La mise sur pied du dispositif entraîne l'activation de la cellule communication coordonnée par le responsable communication et information de la chancellerie d’Etat (2) et placée sous
 l'autorité du Conseil d'Etat.
 Art. 49 Organisation
 1 L'organisation et le fonctionnement de la cellule communication sont pleinement intégrés dans le dispositif global.
@@ -381,8 +382,11 @@ Entrée en vigueur
 01.01.2018
 
 04.09.2018
+15.11.2018
 
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (25/1, 25/4)
+2. n.t. : rectification selon 7C/1, B 2 05 (19/1b, 25/1, 25/4, 46, 47/1, 48)
