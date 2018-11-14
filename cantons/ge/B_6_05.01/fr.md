@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/173984/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/173985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -25,8 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département présidentiel (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci‑après : la loi), et du présent
-règlement.
+1 Le département chargé de la surveillance des communes (3) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ciaprès : la loi), et du présent règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
 3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
 a) les règlements adoptés par l’Association des communes genevoises;
@@ -491,10 +490,13 @@ Entrée en vigueur
 
 26.07.2017
 04.09.2018
+15.11.2018
 
 05.08.2017
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n. : 1/3i, 6A
 2. n.t. : rectification selon 7C/1, B 2 05 (44/1, 63/2)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
