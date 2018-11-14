@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177279/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/177280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -295,183 +295,131 @@ Art. 11C(243) Taux de la part privilégiée
 La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2018 :
 1. Aire-la-Ville
 
-80%
-
-24. Gy
+80% 24. Gy
 
 80%
 
 2. Anières
 
-20%
-
-25. Hermance
+20% 25. Hermance
 
 57%
 
 3. Avully
 
-80%
-
-26. Jussy
+80% 26. Jussy
 
 59%
 
 4. Avusy
 
-80%
-
-27. Laconnex
+80% 27. Laconnex
 
 75%
 
 5. Bardonnex
 
-80%
-
-28. Lancy
+80% 28. Lancy
 
 60%
 
 6. Bellevue
 
-38%
-
-29. Meinier
+38% 29. Meinier
 
 66%
 
 7. Bernex
 
-80%
-
-30. Meyrin
+80% 30. Meyrin
 
 39%
 
 8. Carouge
 
-27%
-
-31. Onex
+27% 31. Onex
 
 80%
 
 9. Cartigny
 
-70%
-
-32. Perly-Certoux
+70% 32. Perly-Certoux
 
 59%
 
 10. Céligny
 
-27%
-
-33. Plan-les-Ouates
+27% 33. Plan-les-Ouates
 
 20%
 
 11. Chancy
 
-80%
+80% 34. Pregny-Chambésy 29%
 
-34. Pregny-Chambésy
-
-29%
-
-12. Chêne-Bougeries
-
-26%
-
-35. Presinge
+12. Chêne-Bougeries 26% 35. Presinge
 
 32%
 
 13. Chêne-Bourg
 
-76%
-
-36. Puplinge
+76% 36. Puplinge
 
 73%
 
 14. Choulex
 
-55%
-
-37. Russin
+55% 37. Russin
 
 48%
 
 15. Collex-Bossy
 
-80%
-
-38. Satigny
+80% 38. Satigny
 
 27%
 
-16. Collonge-Bellerive
-
-20%
-
-39. Soral
+16. Collonge-Bellerive 20% 39. Soral
 
 75%
 
 17. Cologny
 
-20%
-
-40. Thônex
+20% 40. Thônex
 
 60%
 
 18. Confignon
 
-80%
-
-41. Troinex
+80% 41. Troinex
 
 53%
 
 19. Corsier
 
-28%
-
-42. Vandœuvres
+28% 42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-80%
-
-43. Vernier
+80% 43. Vernier
 
 79%
 
 21. Genève
 
-28%
-
-44. Versoix
+28% 44. Versoix
 
 75%
 
 22. Genthod
 
-20%
-
-45. Veyrier
+20% 45. Veyrier
 
 47%
 
-23. Grand-Saconnex
-
-41%
+23. Grand-Saconnex 41%
 
 Art. 12(243) Péréquation centimes additionnels 2018
 Le nombre de centimes additionnels à percevoir en 2018 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
@@ -1024,8 +972,8 @@ de la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département des infrastructures (245), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur
-leurs remorques.
+Le département des infrastructures (245), soit pour lui l’office cantonal des véhicules (246), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs
+remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
@@ -1044,7 +992,7 @@ infrastructures(245) est chargé d’établir un récapitulatif annuel des actio
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
 7 Sous l’égide du département des infrastructures (245), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme
 suit :
-a) 1 représentant de la direction générale des véhicules (236);
+a) 1 représentant de l’office cantonal des véhicules (246);
 b) 1 représentant de l’office cantonal de l’énergie (233);
 c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants (230).
 Art. 33(193) Frais de rappel
@@ -1052,7 +1000,7 @@ Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bord
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à la direction générale des véhicules (236) une attestation signée du
+2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des véhicules (246) une attestation signée du
 médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que l’on peut exiger d’une
 ambulance.
 Art. 37(193) Plaques professionnelles(218)
@@ -1069,7 +1017,7 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département des infrastructures (245), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
+Le département des infrastructures (245), soit pour lui l’office cantonal des véhicules (246), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1085,7 +1033,7 @@ Art. 43(193) Non-paiement de l’impôt
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
-Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à la direction générale des véhicules (236).
+Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l’office cantonal des véhicules (246).
 Art. 45A(218)
 
 Chapitre IV(125)
@@ -1701,6 +1649,7 @@ n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 15
 243. n.t. : 11C, 12
 244. n.t. : 12A/1 (n° : 3, 7, 12, 27, 40, 42, 46, 63, 66, 80)
 245. n.t. : rectification selon 7C/1, B 2 05 (13/d, 27/2, 27/4, 30, 32/1, 32/3, 32/7 phr. 1, 40)
+246. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 36/2, 40, 45)
 
 15.02.2014 15.02.2014
 03.12.2014 01.01.2015
@@ -1717,3 +1666,4 @@ n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 15
 15.11.2017 01.01.2018
 20.12.2017 01.01.2018
 04.09.2018 04.09.2018
+15.11.2018 15.11.2018
