@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179991/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/179993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Art. 3 Liste des entités soumises à la loi
 1 Les différentes institutions publiques auxquelles s’applique la loi selon l’article 3, alinéa 1, font l’objet d’une liste établie par le pouvoir dont elles dépendent ou sous la surveillance
 duquel elles sont placées. Cette liste est régulièrement mise à jour et rendue publique.
 2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste faisant foi :
-a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013 (9);
+a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 1 er juin 2018 (19);
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le règlement sur les commissions officielles, du 10 mars 2010.
 3 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise effective ou qui sont chargées de remplir des tâches de droit public
 cantonal ou communal en vertu de l’article 3, alinéa 2, de la loi font l’objet d’une liste établie et publiée chaque année par le département des finances et des ressources humaines (18),
@@ -105,7 +105,7 @@ c) le délégataire d’une tâche publique;
 d) la personne physique agissant comme organe de fait de l’institution.
 2 Il n’y a pas lieu à consultation d’une autre institution au sens de l’article 28, alinéa 4, de la loi, lorsque le document concerne les membres d’une même unité organisationnelle
 (secrétariat général, services généraux, office, service, direction générale, direction) et pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration
-cantonale, du 11 décembre 2013(9).
+cantonale, du 1er juin 2018 (19).
 3 Les institutions et les tiers détenteurs d’un document dont ils ne sont ni les auteurs, ni les destinataires directs, doivent transmettre à ceux-ci, pour avis, en application de l’article 28,
 alinéa 4, toute requête relative à ce document.
 Acceptation tacite
@@ -160,9 +160,9 @@ Art. 11 Identifiant sectoriel commun
 3 Lorsqu’une institution est autorisée à utiliser directement le numéro AVS par la Centrale de compensation (CdC), elle doit informer l’office cantonal de la population et des
 migrations(7) de cette autorisation.
 Art. 12 Signalement spontané de données erronées (art. 36, al. 2, de la loi)
-L'administration fiscale cantonale et les offices des poursuites et des faillites signalent spontanément à l'office cantonal de la population et des migrations (7) les données personnelles
-inexactes, incomplètes ou obsolètes relatives au domicile des personnes, à l'exception de celles se rapportant aux personnes en situation irrégulière au sens de la législation fédérale
-réglant le séjour des étrangers.
+L'administration fiscale cantonale et les offices cantonaux des poursuites et des faillites (19) signalent spontanément à l'office cantonal de la population et des migrations (7) les données
+personnelles inexactes, incomplètes ou obsolètes relatives au domicile des personnes, à l'exception de celles se rapportant aux personnes en situation irrégulière au sens de la
+législation fédérale réglant le séjour des étrangers.
 Art. 13(15) Sécurité des données personnelles (art. 37 de la loi)
 En général
 
@@ -172,8 +172,8 @@ a) du règlement sur l’organisation et la gouvernance des systèmes d’inform
 b) de l’article 23A, alinéa 5, du règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
 médicaux, du 24 février 1999;
 c) des directives approuvées par la commission de gouvernance des systèmes d’information et de communication;
-d) des règles et mesures de sécurité édictées par les maîtres de fichiers, les responsables départementaux de la sécurité de l’information et la direction générale des systèmes
-d’information et du numérique(18), sur la base des compétences définies par les règlements visés aux lettres a et b;
+d) des règles et mesures de sécurité édictées par les maîtres de fichiers, les responsables départementaux de la sécurité de l’information et l’office cantonal des systèmes
+d’information et du numérique(19), sur la base des compétences définies par les règlements visés aux lettres a et b;
 e) des prescriptions réglementaires et des directives en matière d’archivage.
 Accès aux systèmes d'information
 
@@ -192,8 +192,8 @@ Art. 14 Communication de données personnelles (art. 39 de la loi)
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe
 requis au sein du département dont il fait partie (chef de service, directeur, directeur général, secrétaire général, conseiller d’Etat chargé d’un département);
 b) doit être considérée comme intervenant « au sein » d’une même institution publique la communication entre membres d’une même unité organisationnelle (secrétariat général,
-services généraux, office, service, direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration cantonale, du
-11 décembre 2013(9);
+services généraux, office, service, direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration cantonale, du 1er juin
+2018(19);
 c) doit être considérée comme émanant d’une « autre institution publique soumise à la loi » la requête formée par une personne ou un organe non membre de la même unité
 
 organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
@@ -266,8 +266,7 @@ Statistiques
 compris à son personnel propre, ou aux biens dont elle est la victime.
 11 La République et canton de Genève est considérée comme une seule et unique institution publique aux fins de l’application de l’alinéa 10; la police cantonale tient les statistiques
 visées par cette disposition, qui portent également sur les atteintes à des tiers.(2)
-12 En ce qui concerne les caméras affectées à la vidéosurveillance du trafic routier, le département chargé de la surveillance du trafic tient une statistique séparée de ce mode
-d’utilisation.
+12 En ce qui concerne les caméras affectées à la vidéosurveillance du trafic routier, le département chargé des transports (20) tient une statistique séparée de ce mode d’utilisation.
 Art. 17 Fichiers
 Notion (art. 4, lettre d, de la loi)
 
@@ -300,8 +299,8 @@ l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de cel
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
-
 Art. 19 Annonces liées à des fichiers (art. 51 de la loi)
+
 En général
 
 1 L’extraction d’un fichier de données pour un usage unique ou temporaire ne donne pas lieu à obligation d’annonce, pour autant que par ailleurs les conditions d’exploitation de cette
@@ -333,11 +332,10 @@ protection des données, et portant un intérêt aux nouvelles technologies.
 2 Le responsable LIPAD est chargé d’exercer les compétences visées aux articles 39, alinéas 2 et 5, 42, alinéa 3, 44, alinéas 1 et 2, 49 et 51 de la loi. Il a en outre la tâche de défendre
 la position de l’institution devant les autorités judiciaires dans le cadre de recours intentés en matière de protection des données et de transparence.
 3 Le responsable LIPAD collabore dans toute la mesure utile avec la direction et les organes de l’unité administrative concernée, ainsi qu’avec les responsables départementaux de la
-sécurité de l’information et la direction générale des systèmes d’information et du numérique (18).
+sécurité de l’information et l’office cantonal des systèmes d’information et du numérique (19).
 4 Il est institué un groupe interdépartemental constitué des responsables LIPAD visés à l’alinéa 1, qui coordonne l’application de la loi au sein des départements et échange
 régulièrement sur les pratiques en matière de transparence et de protection des données.
-5 Un membre de la direction générale des systèmes d'information et du numérique (18) est invité aux séances du groupe interdépartemental, mais s'abstient lors de prises de
-décision.(15)
+5 Un membre de l’office cantonal des systèmes d’information et du numérique (19) est invité aux séances du groupe interdépartemental, mais s'abstient lors de prises de décision. (15)
 Art. 22 Mesures de substitution (art. 50, al. 3, de la loi)
 Le délai de mise en demeure après lequel le Conseil d’Etat, après préavis du préposé cantonal, peut prescrire des mesures de substitution est adapté à l’ampleur des lacunes à
 combler, à la taille de l’institution concernée et à la complexité du processus décisionnel interne nécessaire à la prise de prescriptions autonomes appropriées; il n’excède en principe
@@ -400,10 +398,10 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 francs, puis 1 franc
 supplémentaire par page à partir de la 21e page;
 b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 francs par demiheure supplémentaire;
-
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
+
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
 Accès aux données personnelles concernant le requérant (art. 44 de la loi)
 
@@ -494,8 +492,10 @@ données personnelles
 29.11.2017
 
 04.09.2018
+15.11.2018
 
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -519,3 +519,4 @@ a. : 9°cons., 3/3, 3/4 ( d. : 3/5 >> 3/3)
 17. n.t. : 22A/2, 22A/6, 22A/8, 22A/10, 22A/11;
 a. : 22A/11 ( d. : 22A/12 >> 22A/11)
 18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 13/2d, 16/1, 16/2, 16/7, 21/3, 21/5)
+19. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 9/2, 12, 13/2d, 14/1b, 21/3, 21/5)
