@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170255/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/190817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Règlement d’application de la loi fédérale sur les
 M 3 20.02
 
 Tableau historique
-du 30 mai 1969 (a)
+du 30 mai 1969(a)
 (Entrée en vigueur : 29 juillet 1969)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
@@ -84,16 +84,16 @@ Art. 20(20) Durée du mandat
 3 Ils peuvent en tout temps démissionner de leurs fonctions pour la fin d'une année, moyennant un préavis de 3 mois.
 4 En cas de faute ou de négligence grave, ils peuvent être révoqués par le Conseil d'Etat, sur préavis du service. (23)
 Art. 21(23) Numéro de contrôle
+
 1 Chaque propriétaire de ruchers habitant le canton doit être inscrit au service. Un numéro d'exploitant ainsi qu'un numéro pour chaque rucher lui sont attribués; il doit les faire figurer
 bien en vue sur toutes les ruches lui appartenant, en caractères hauts d'au moins 5 cm.
 2 Le service peut saisir, aux frais du propriétaire, toutes les ruches non munies d'un numéro.
-
 Art. 21A(20) Annonce
-1 Chaque introduction ou déplacement de colonies, d'essaims, de ruchettes de fécondation ou de reines doit être annoncé par le propriétaire à l'inspecteur en charge du cercle
-d'inspection concerné.
+1 Chaque introduction ou déplacement de colonies, d'essaims, de ruchettes de fécondation ou de reines doit être annoncé par le propriétaire à l'inspecteur chargé du cercle d'inspection
+concerné.
 2 Ces données doivent être conservées pendant 2 ans.
 Art. 22(32) Recensement
-Une fois par année, à chaque printemps, le service recense les colonies d'abeilles en collaboration avec la direction générale de l'agriculture et de la nature.
+Une fois par année, à chaque printemps, le service recense les colonies d'abeilles en collaboration avec l’office cantonal de l'agriculture et de la nature (36).
 
 Chapitre IV Trafic des animaux et des matières animales
 Section 1 Identification
@@ -126,7 +126,7 @@ Art. 31 Mention dans le permis de circulation
 1 L’utilisation de véhicules automobiles et de remorques pour des transports réguliers d’animaux vivants à onglons, au sens de l’article 74, alinéa 2, de l’ordonnance fédérale sur les
 règles de la circulation routière, du 13 novembre 1962, doit faire l’objet d’une mention dans le permis de circulation attestant que ces véhicules sont reconnus propres à de tels
 transports.
-2 La mention est faite par la direction générale des véhicules sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (30)
+2 La mention est faite par l’office cantonal des véhicules (36) sur préavis du service. Celui-ci examine si le véhicule présenté répond aux exigences fédérales. (30)
 3 Le service contrôle périodiquement l'étanchéité des véhicules destinés à transporter des animaux à onglons en cas d'épizooties. (23)
 4 La mention dans le permis de circulation n’est pas nécessaire pour le transport occasionnel, par leurs détenteurs, d’animaux élevés ou introduits dans leurs exploitations comme bétail
 de rente ou d’engraissement.
@@ -158,13 +158,13 @@ Art. 36 Vaccinations
 2 A défaut de vétérinaire, le service prend toutes dispositions pour assurer les vaccinations en cas de nécessité épizootique. (23)
 Art. 37(23) Fourniture du vaccin
 Les vaccins nécessaires aux vaccinations obligatoires peuvent être fournis gratuitement par le service.
+
 Art. 38(23) Sinistres
 Tout cas de mort par suite d'une maladie donnant lieu à une indemnité doit être immédiatement annoncé au service; en cas de non respect de cette obligation, les indemnités prévues
 par l'ordonnance fédérale sur les épizooties doivent être réduites ou, en cas de négligence grave, supprimées.
 Art. 39(23) Conditions pour l’octroi des indemnités
 Peuvent seuls être mis au bénéfice de l'indemnité prévue les cas d'épizooties survenus en cours d'estivage sur des animaux remplissant les conditions de l'article 35 et pour lesquels le
 rapport d'un laboratoire reconnu officiellement peut être produit.
-
 Art. 40 Dispositions réservées
 Les dispositions contenues dans le règlement du Conseil d’Etat sur l’estivage, ainsi que celles prises par le canton ou le pays sur les alpages duquel sont conduits les animaux, restent
 réservées.
@@ -230,6 +230,7 @@ Art. 53(23) Installations
 L'autorisation n'est délivrée qu'aux exploitants qui disposent d'une installation conforme aux exigences mentionnées aux articles 41 à 45 de l'ordonnance fédérale sur les épizooties.
 Art. 54(23) Traitement des déchets
 Les déchets doivent subir un traitement conforme aux exigences mentionnées aux articles 41 à 45 de l'ordonnance fédérale sur les épizooties.
+
 Art. 55 Récipients
 Les récipients, objets et véhicules utilisés au transport des déchets doivent être nettoyés et désinfectés après chaque emploi au moyen d’un désinfectant efficace.
 
@@ -239,7 +240,6 @@ Art. 56(23)
 Section 13 Laboratoires de diagnostics vétérinaires
 Art. 57(23) Autorisation
 Quiconque désire créer, exploiter ou modifier un laboratoire de diagnostic vétérinaire doit en obtenir l'autorisation du département sur préavis du service qui en fixe les conditions.
-
 Art. 58(23) Fermeture
 Le département, sur préavis du service, peut en tout temps ordonner la fermeture temporaire ou définitive d'un tel établissement lorsque les conditions fixées ne sont pas respectées.
 [Art. 59, 59A, 59B, 60, 60A, 60B] (23)
@@ -309,6 +309,7 @@ Art. 70 Généralités
 La révocation ou la modification de toute mesure de police des épizooties n’a lieu que par les soins du service qui les a ordonnées.
 
 Chapitre VI Indemnités allouées pour les dommages causés par les épizooties
+
 Section 1 Indemnités pour animaux contaminés
 Art. 71 Définition
 1 Les animaux sont contaminés :
@@ -323,7 +324,6 @@ Art. 72 Définition
 Un animal est sain :
 a) s’il est indemne de tout symptôme de maladie ou lésion organique suspecte;
 b) s’il ne peut être présumé avoir été exposé récemment, directement ou indirectement à la contagion.
-
 Art. 73 Indemnité
 Une indemnité de 90% de la valeur des animaux, produit de la vente compris, est allouée au propriétaire dont les animaux sains :
 a) succombent ou doivent être abattus ou détruits par suite d’une intervention ordonnée par l’autorité;
@@ -388,6 +388,7 @@ Fréquence
 les contributions publiques, du 9 novembre 1887.(13)
 Art. 97A(5) Frais
 Les frais de vaccination sont à la charge du propriétaire de l’animal.
+
 Art. 97B(5) Vaccination d’autres animaux
 Lorsque les circonstances l’exigent, le vétérinaire cantonal peut rendre obligatoire la vaccination d’autres animaux.
 Art. 98(5) Frais pour bétail bovin, ovin, caprin
@@ -401,7 +402,6 @@ Art. 98B(6) Frais pour examens
 [Art. 99, 100, 101, 102, 103, 104, 105, 106, 107, 107A, 107B, 107C, 107D, 107E, 107F, 107G, 107H, 107I, 107J, 107K, 107L] (23)
 
 Chapitre X Recours et dispositions pénales
-
 Art. 108 Recours
 Il peut être recouru dans les 5 jours à la chambre administrative de la Cour de justice (26) contre toute décision prise par un organe de la police des épizooties.
 Art. 109 Sanctions
@@ -456,20 +456,47 @@ a. : 84/2, 97/3
 n.t. : 71/2c
 9. n. : 107G-107L; n.t. : 107F
 10. n.t. : 98A
+
+16.10.1970 27.10.1970
+01.06.1971 21.06.1971
+28.02.1973 01.01.1973
+15.05.1974 23.05.1974
+
 11. n.t. : 71/2c
 12. n.t. : 1/3
 13. n. : 97/3
+
+07.09.1983 15.09.1983
+21.09.1983 29.09.1983
+20.02.1985 01.12.1985
+
 14. n.t. : dénomination du département (1/1)
 15. n.t. : 1/3
+
+20.12.1989 30.12.1989
+08.01.1992 16.01.1992
+
 16. n.t. : 4/b, 4/f, 6/1, 9/1, 9/3-4, 19/3
 17. n.t. : dénomination du département (1/1, 1/4, 27/2, 32, 104)
+
+01.04.1992 09.04.1992
+22.12.1993 01.01.1994
+
 18. n. : 111;
 n.t. : 14 phr. 1, 25;
 a. : 4/b, section 2 du chap. II, 5-13, 107G/3, 107H
 19. n.t. : 25/2
+
+24.05.2000 01.06.2000
+
 20. n.t. : intitulé du règlement, 1°cons., 17-20, 21A, 22
 21. n.t. : rectification selon 7C/1, B 2 05 (1, 27, 32, 104)
 22. n.t. : rectification selon 7C/1, B 2 05 (107E)
+
+08.01.2003 11.01.2003
+28.02.2006 28.02.2006
+30.05.2006 30.05.2006
+
 23. n. : (d. : 25/2-3 >> 25/4-5) 25/2-3, 110/2;
 n.t. : 1°cons., 2°cons., 3°cons., 4°cons., 1, 2, 3, 4/c, 4/e, 4/f, 4/l, 14, 17, 18, 19, 20/4, 21, 22, 23, 28, 30, 31/2, 31/3, 33, 34, 35, 36/2, 37, 38, 39, 41, 42, 43, 44/2, section 9 du
 chap. IV, 46, 46A/1, 46B, 47, 48, 49, section 10 du chap. IV, 50, 51, 52, 53, 54, 57, 58, 61, 62, 63, 66/1, 71/2, 77, 78, 82/2, chap. IX, 96, 97/2, 109/1;
@@ -477,23 +504,44 @@ a. : 4/g, 16, 24, section 12 du chap. IV (56), section 14 du chap. IV (59, 59A, 
 88, 89, 90, 91), section 2 du chap. IX (92, 93, 94, 95), section 3 du chap. IX, 98A, section 4 du chap. IX (99), section 5 du chap. IX (100), section 6 du chap. IX (101, 102),
 section 7 du chap. IX (103, 104), section 8 du chap. IX (105), section 9 du chap. IX (106), section 10 du chap. IX (107), section 11 du chap. IX (107A, 107B), section 12 du
 chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107J, 107K, 107L)
+
+10.12.2007 01.01.2008
+
 24. n.t. : rectification selon 7C/1, B 2 05 (31/2)
 25. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 27/2, 32)
+
+11.11.2008 11.11.2008
+18.05.2010 18.05.2010
+
 26. n.t. : rectification selon 7C/1, B 2 05 (108)
 27. a. : 25/4, 25/5, 27, 29, 29A
+
+01.01.2011 01.01.2011
+27.07.2011 30.08.2011
+
 28. n.t. : rectification selon 7C/1, B 2 05 (1/3, 32)
 29. n.t. : rectification selon 7C/1, B 2 05 (31/2)
+
+03.09.2012 03.09.2012
+04.03.2013 04.03.2013
+
 30. n.t. : 31/2
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
 32. n.t. : 22
 33. n.t. : 28/2
 34. n.t. : rectification selon 7C/1, B 2 05 (65/2)
-35. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
 
-16.10.1970 27.10.1970
-01.06.1971 21.06.1971
-28.02.1973 01.01.1973
-15.05.1974 23.05.1974
+16.04.2014 23.04.2014
+15.05.2014 15.05.2014
+25.11.2015 17.05.2016
+15.06.2016 01.07.2016
+14.05.2018 14.05.2018
+
+35. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
+36. n.t. : rectification selon 7C/1, B 2 05 (22, 31/2)
+
+04.09.2018 04.09.2018
+15.11.2018 15.11.2018
 
 10.11.1976 18.11.1976
 16.08.1978 24.08.1978
@@ -502,30 +550,5 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 11.07.1979 19.07.1979
 06.02.1980 14.02.1980
 18.03.1981 26.03.1981
-07.09.1983 15.09.1983
-21.09.1983 29.09.1983
-20.02.1985 01.12.1985
-20.12.1989 30.12.1989
-08.01.1992 16.01.1992
-01.04.1992 09.04.1992
-22.12.1993 01.01.1994
-24.05.2000 01.06.2000
 
 13.12.2000 01.01.2001
-08.01.2003 11.01.2003
-28.02.2006 28.02.2006
-30.05.2006 30.05.2006
-10.12.2007 01.01.2008
-
-11.11.2008 11.11.2008
-18.05.2010 18.05.2010
-01.01.2011 01.01.2011
-27.07.2011 30.08.2011
-03.09.2012 03.09.2012
-04.03.2013 04.03.2013
-16.04.2014 23.04.2014
-15.05.2014 15.05.2014
-25.11.2015 17.05.2016
-15.06.2016 01.07.2016
-14.05.2018 14.05.2018
-04.09.2018 04.09.2018
