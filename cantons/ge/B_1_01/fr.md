@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2018-06-30"
-source: "https://www.lexfind.ch/tolv/174709/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/174710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -391,7 +391,7 @@ Art. 45(123) Diffusion et archives
 1 Les séances du Grand Conseil sont notamment retransmises, en direct et à la demande, sur le site Internet du Grand Conseil et, en direct, sur un canal propre et dédié.
 2 Le Grand Conseil favorise la diffusion en direct à la télévision (TNT) des débats du Grand Conseil.
 3 Le Grand Conseil promeut l’instruction civique en accordant à une télévision locale une aide financière destinée à atteindre cet objectif.
-4 Lorsqu’elle est inférieure ou égale à 200 000 F, cette aide financière n’est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+4 Lorsqu’elle est inférieure ou égale à 200 000 francs, cette aide financière n’est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 Chapitre XIA(26) Information des députés et du public
 Art. 45A(26) Documentation des députés
@@ -422,8 +422,8 @@ d) une réunion des groupes par session du Grand Conseil. (19)
 2 En cas de suspension de séance plénière, le bureau décide si une indemnité est due pour chaque partie de la séance. (19)
 3 Il n’est pas attribué d’indemnité pour les séances de commission qui ont lieu entièrement pendant les séances du Grand Conseil.
 4 Chaque groupe, après en avoir fixé les modalités, peut demander au secrétariat général du Grand Conseil d'opérer une retenue sur les jetons de présence de ses députés. (76)
-5 Une somme de 100 000 F est allouée chaque année aux partis politiques représentés au Grand Conseil; de même, ils reçoivent pour chaque député élu sur leur liste la somme
-annuelle de 7 000 F.(95)
+5 Une somme de 100 000 francs est allouée chaque année aux partis politiques représentés au Grand Conseil; de même, ils reçoivent pour chaque député élu sur leur liste la somme
+annuelle de 7 000 francs.(95)
 6 Les montants prévus à l’alinéa 5 sont indexés à chaque début de législature selon l’indice genevois des prix à la consommation, l’indice de base étant celui de l’année de l’entrée en
 vigueur de la présente loi.(95)
 Art. 48 Majoration
@@ -789,8 +789,8 @@ judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cour
 3 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens
 de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91)
 a) un certificat de bonne vie et mœurs;
-b) une attestation de l’office des poursuites; (98)
-c) une attestation de l’office des faillites; (98)
+b) une attestation de l’office cantonal des poursuites (130);
+c) une attestation de l’office cantonal des faillites (130);
 d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (114)
 4 L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure en outre réservé. (127)
 5 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter
@@ -1401,8 +1401,8 @@ d) les rapports des organes ou entités de contrôle et de surveillance de l'Eta
 l'Etat.
 2 Le Grand Conseil délègue par ailleurs à la commission des finances la compétence de statuer sur les objets ci-après :
 a) les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
-b) l'approbation des abandons de créances supérieurs à 500 000 F décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation
-de valorisation des actifs de la Banque cantonale de Genève.
+b) l'approbation des abandons de créances supérieurs à 500 000 francs décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la
+Fondation de valorisation des actifs de la Banque cantonale de Genève.
 
 Section 4A (31) Commission de contrôle de gestion
 Art. 201A(31) Composition et attributions
@@ -1487,7 +1487,7 @@ Art. 206 Compétence de la commission
 a) la peine pécuniaire n’excédant pas 180 jours-amende;
 b) le travail d'intérêt général;
 c) la peine privative de liberté n’excédant pas 6 mois;
-d) l'amende n’excédant pas 10 000 F. (66)
+d) l'amende n’excédant pas 10 000 francs. (66)
 2 Si l’une des peines au sujet desquelles il est recouru ou l’une des peines prononcées simultanément à celle qui fait l’objet du recours n’est pas comprise dans l’alinéa précédent, le
 cas est de la compétence du Grand Conseil.
 Art. 207 Compétence du Grand Conseil
@@ -2050,6 +2050,7 @@ n.t. : 152 (note)
 128. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3;
 a. : 4
 129. n.t. : 107A/5c
+130. n.t. : rectification selon 7C/1, B 2 05 (107/3b, 107/3c)
 
 14.06.2007 28.08.2007
 
@@ -2118,3 +2119,4 @@ a. : 4
 22.09.2017 01.05.2018
 13.10.2017 09.12.2017
 27.04.2018 30.06.2018
+15.11.2018 15.11.2018
