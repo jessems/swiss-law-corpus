@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180366/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/180367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -799,8 +799,8 @@ promotions, par exemple).
 al. 1, de la loi).(1)
 Restrictions d’âge (art. 50 de la loi)
 
-5 L’âge d’admission des mineurs dans les salons de jeux au sens de l’alinéa 1, lettre b, du présent article est de 16 ans jusqu’à minuit et de 18 ans dès minuit. L’admission aux moins de
-16 ans est possible après minuit, s’ils sont accompagnés d'un majeur ayant autorité sur eux.(1)
+5 L’âge d’admission des mineurs dans les salons de jeux au sens de l’alinéa 1, lettre a (6), du présent article est de 16 ans jusqu’à minuit et de 18 ans dès minuit. L’admission aux moins
+de 16 ans est possible après minuit, s’ils sont accompagnés d'un majeur ayant autorité sur eux.(1)
 6 Selon les types de jeux, les restrictions d’âge sont les suivants :
 a) dès 10 ans : jeux de type simulateur de sport, de vol, de moto, de voiture ou assimilés, jeux de palet (air hockey), flippers, fléchettes, billards de café, baby-foot, jeux de sport
 (street basket-ball, kickboxer, dancing stage) ou assimilés;
@@ -917,63 +917,63 @@ Requêtes
 1 Les émoluments perçus par le service pour l’examen des demandes d’autorisation sont les suivants (art. 58, al. 1, lettres a et b, de la loi) :
 a) requête en autorisation d'exploiter toute entreprise visée à l'article 3, lettre a, de la loi, en cas de création
 
-400 F
+400 fr.
 
 b) requête en autorisation d'exploiter toute entreprise visée à l'article 3, lettre a, de la loi, en cas de changement de propriétaire du fonds de commerce, d'exploitant ou de
 catégorie
 
-280 F
+280 fr.
 
 c) requête en autorisation d'exploiter à titre précaire toute entreprise visée à l'article 3, lettre a, de la loi
 
-240 F
+240 fr.
 
 d) requête en dérogation ponctuelle à l'horaire normal d'exploitation de toute entreprise visée à l'article 5 de la loi, en cas d'événement exceptionnel
 
-30 F
+30 fr.
 
 e) requête en dérogation trimestrielle à l'horaire normal d'exploitation de toute entreprise visée à l'article 5 de la loi
 
-60 F
+60 fr.
 
 f) requête en dérogation annuelle à l'horaire normal d'exploitation de toute entreprise visée à l'article 5 de la loi
 
-200 F
+200 fr.
 
 g) requête en autorisation ponctuelle d'animation musicale, de danse et de présentation de spectacle dans toute entreprise visée à l'article 5 de la loi
 
-50 F
+50 fr.
 
 h) requête en autorisation trimestrielle d'animation musicale, de danse et de présentation de spectacle dans toute entreprise visée à l'article 5 de la loi
 
-80 F
+80 fr.
 
 i) requête en autorisation annuelle d'animation musicale, de danse et de présentation de spectacle dans toute entreprise visée à l'article 5 de la loi
 
-150 F
+150 fr.
 
 Diplôme, dispense et réclamation en rapport avec les examens
 
 2 Les émoluments prévus en matière de diplôme, de dispense d’examens ou de réclamation en rapport avec les examens (art. 58, al. 1, lettres c et d, de la loi) sont les suivants :
 a) examens de diplôme
 
-400 F
+400 fr.
 
 b) examens de diplôme partiel
 
-340 F
+340 fr.
 
 c) demande de dispense de tout ou partie des examens
 
-80 F
+80 fr.
 
 d) contestation, par voie de réclamation, des décisions de la commission d’examen
 
-200 F
+200 fr.
 
 Autres émoluments perçus par le service
 
-30 F
+30 fr.
 
 3 L’émolument forfaitaire perçu pour renseignements délivrés aux tiers (art. 7, al. 3, du présent règlement) s’élève à :
 Art. 59 Taxes annuelles d’exploitation (art. 59D de la loi)
@@ -988,43 +988,43 @@ jusqu’à 50 m 2 supérieure à 50 m 2 supérieure à 100 m 2 supérieure à 20
 
 1 cafés restaurants et bars
 
-1 050 F
+1 050 fr.
 
-1 300 F
+1 300 fr.
 
-1 700 F
+1 700 fr.
 
-2 700 F
+2 700 fr.
 
 2 dancings et cabarets-dancings
 
-1 700 F
+1 700 fr.
 
-2 300 F
+2 300 fr.
 
-3 100 F
+3 100 fr.
 
-4 300 F
+4 300 fr.
 
 3 buvettes permanentes
 
-550 F
+550 fr.
 
-700 F
+700 fr.
 
-900 F
+900 fr.
 
-1 250 F
+1 250 fr.
 
 4 buvettes permanentes de service restreint
 
-450 F
+450 fr.
 
-550 F
+550 fr.
 
-700 F
+700 fr.
 
-900 F
+900 fr.
 
 Nombre de chambres
 5 hôtels et autres établissements voués à l’hébergement
@@ -1034,21 +1034,21 @@ jusqu’à 50
 
 supérieur à 50
 
-850 F
-300 F (4)
+850 fr.
+300 fr.(4)
 
 supérieur à 100
 
-1 050 F
-–
+1 050 fr.
+—
 
 supérieur à 200
 
-1 350 F
-–
+1 350 fr.
+—
 
-1 650 F
-–
+1 650 fr.
+—
 
 2 Le non-paiement entraîne la révocation de l’autorisation d’exploiter (art. 14 de la loi et 38, al. 2, du présent règlement).
 3 Les buvettes associatives au sens de l’article 3, lettre k, de la loi ne sont pas soumises à la taxe d'exploitation.
@@ -1143,11 +1143,13 @@ Entrée en vigueur
 12.04.2017
 13.12.2017
 04.09.2018
+15.11.2018
 
 01.01.2017
 22.04.2017
 01.01.2018
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1157,3 +1159,4 @@ a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3
 3. n.t. : 20/4a
 4. n. : (d. : 59/6 >> 59/7) 59/6; n.t. : 59/1b
 5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
+6. n.t. : rectification selon 7C/1, B 2 05 (49/5)
