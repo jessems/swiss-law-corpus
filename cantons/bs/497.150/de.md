@@ -3,386 +3,236 @@ jurisdiction: "BS"
 number: "497.150"
 title: "Richtlinien der Kommission für Denkmalsubventionen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/10177/de"
+version: "2018-11-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.150/versions/4532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2782"
-format: "pdf"
+format: "lexwork"
 ---
-
-Denkmalsubventionen: Richtlinien
 
 497.150
 
 Richtlinien der Kommission für Denkmalsubventionen
-Vom 19. Dezember 1995 (Stand 1. Januar 2009)
-Die Kommission für Denkmalsubventionen beschliesst:
 
-I. Geschäftsgang
-§ 1
+Vom 19. Dezember 1995 (Stand 15. November 2018)
 
-Zusammensetzung der Kommission
+Die Kommission für Denkmalsubventionen
 
-Die Kommission für Denkmalsubventionen (nachstehend Kommission genannt) besteht aus der Präsidentin bzw. dem Präsidenten und
-acht Mitgliedern; sie werden vom Grossen Rat gewählt.
-2
-Die Kommission wählt aus ihrer Mitte eine Person als Vizepräsidenten bzw. Vizepräsidentin.
-3
-Nebst den Kommissionsmitgliedern nehmen in der Regel an den Sitzungen mit beratender Stimme teil:
+beschliesst:
+
+# I. Geschäftsgang
+
+###### § 1 Zusammensetzung der Kommission
+
+<sup>1</sup> Die Kommission für Denkmalsubventionen (nachstehend Kommission genannt) besteht aus der Präsidentin bzw. dem Präsidenten und acht Mitgliedern; sie werden vom Grossen Rat gewählt.
+
+<sup>2</sup> Die Kommission wählt aus ihrer Mitte eine Person als Vizepräsidenten bzw. Vizepräsidentin.
+
+<sup>3</sup> Nebst den Kommissionsmitgliedern nehmen in der Regel an den Sitzungen mit beratender Stimme teil:
+
 – eine Vertretung der Basler Denkmalpflege,
-– eine Protokollführerin bzw. ein Protokollführer. 1)
-4
-Die Präsidentin bzw. der Präsident kann in besonderen Fällen weitere Personen einladen.
-1
 
-§ 2
+– eine Protokollführerin bzw. ein Protokollführer. \*
 
-Sitzungen
+<sup>4</sup> Die Präsidentin bzw. der Präsident kann in besonderen Fällen weitere Personen einladen.
 
-Die Kommission tritt mindestens vierteljährlich zu Sitzungen zusammen.
-2
-Auf Verfügung des Präsidiums oder auf Antrag von mindestens drei
-Kommissionsmitgliedern kann die Kommission zu weiteren Sitzungen
-einberufen werden.
-1
+###### § 2 Sitzungen
 
-§ 3
+<sup>1</sup> Die Kommission tritt mindestens vierteljährlich zu Sitzungen zusammen.
 
-Akten
+<sup>2</sup> Auf Verfügung des Präsidiums oder auf Antrag von mindestens drei Kommissionsmitgliedern kann die Kommission zu weiteren Sitzungen einberufen werden.
 
-Kopien der notwendigen, kurzgefassten Akten werden den Kommissionsmitgliedern für jeden behandelnden Antrag zugestellt.
-2
-Die Kommissionsmitglieder können die weiteren Akten, welche die
-Grundlagen für die Subvention bilden, bei der Basler Denkmalpflege
-einsehen 2).
-1
+###### § 3 Akten
 
-§ 4
+<sup>1</sup> Kopien der notwendigen, kurzgefassten Akten werden den Kommissionsmitgliedern für jeden behandelnden Antrag zugestellt.
 
-Besichtigungen
+<sup>2</sup> Die Kommissionsmitglieder können die weiteren Akten, welche die Grundlagen für die Subvention bilden, bei der Basler Denkmalpflege einsehen[^1].
 
-Auf Verfügung des Präsidiums oder auf Antrag von mindestens drei
-Kommissionsmitgliedern werden die Subventionsobjekte besichtigt.
-2
-Die Besichtigung kann durch eine Delegation von Kommissionsmitgliedern erfolgen.
-1
+###### § 4 Besichtigungen
 
-1)
+<sup>1</sup> Auf Verfügung des Präsidiums oder auf Antrag von mindestens drei Kommissionsmitgliedern werden die Subventionsobjekte besichtigt.
 
-2)
+<sup>2</sup> Die Besichtigung kann durch eine Delegation von Kommissionsmitgliedern erfolgen.
 
-§ 1 Abs. 3 in der Fassung des Kommissionsbeschlusses vom 24. 9. 2008 (wirksam seit 1. 1. 2009, publiziert am 28. 1. 2009).
-§ 3 Abs. 2 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirk sam seit 1. 1. 2006, publiziert am 5. 5. 2007).
+###### § 5 Referent bzw. Referentin
 
-1
+<sup>1</sup> Für jedes Geschäft wird in der Regel im Turnus ein Kommissionsmitglied als Referent bzw. Referentin bestimmt.
 
-497.150
-§ 5
+<sup>2</sup> Dieser Person werden die Akten zur Verfügung gestellt. Im Verhinderungsfall sorgt sie für eine Stellvertretung.
 
-Denkmalschutz / Archäologische Forschung
+<sup>3</sup> In der Kommissionssitzung nimmt die Referentin bzw. der Referent zuerst zum Antrag des Denkmalrates Stellung.
 
-Referent bzw. Referentin
+###### § 6 Beschluss über die Festsetzung des Subventionsrahmens
 
-Für jedes Geschäft wird in der Regel im Turnus ein Kommissionsmitglied als Referent bzw. Referentin bestimmt.
-2
-Dieser Person werden die Akten zur Verfügung gestellt. Im Verhinderungsfall sorgt sie für eine Stellvertretung.
-3
-In der Kommissionssitzung nimmt die Referentin bzw. der Referent
-zuerst zum Antrag des Denkmalrates Stellung.
-1
+<sup>1</sup> Die Kommission setzt einen maximalen Subventionsbetrag aufgrund eines Prozentsatzes gemäss § 14 als Subventionsrahmen fest.
 
-§ 6
+<sup>2</sup> Die Kommission beschliesst mit einfachem Mehr der anwesenden Kommissionsmitglieder. Bei Stimmgleichheit zählt die Stimme der Präsidentin bzw. des Präsidenten doppelt. \*
 
-Beschluss über die Festsetzung des Subventionsrahmens
+<sup>3</sup> Beträge bis CHF 10'000 entscheidet in der Regel die Präsidentin bzw. der Präsident; die Beschlüsse sind der Kommission schriftlich zuzustellen.
 
-Die Kommission setzt einen maximalen Subventionsbetrag aufgrund
-eines Prozentsatzes gemäss § 14 als Subventionsrahmen fest.
-2
-Die Kommission beschliesst mit einfachem Mehr der anwesenden
-Kommissionsmitglieder. Bei Stimmgleichheit zählt die Stimme der
-Präsidentin bzw. des Präsidenten doppelt. 3)
-3
-Beträge bis CHF 10'000 entscheidet in der Regel die Präsidentin
-bzw. der Präsident; die Beschlüsse sind der Kommission schriftlich zuzustellen.
-4
-Die Beschlussfassung erfolgt in der Regel erst nach Vorliegen der
-Baubewilligung, sofern eine solche erforderlich ist.
-1
+<sup>4</sup> Die Beschlussfassung erfolgt in der Regel erst nach Vorliegen der Baubewilligung, sofern eine solche erforderlich ist.
 
-§ 7
+###### § 7 Ausserordentliche Beschlussfassung
 
-Ausserordentliche Beschlussfassung
+<sup>1</sup> In begründeten Ausnahmefällen kann die Kommission aufgrund von provisorischen Unterlagen vor der definitiven Beschlussfassung einen Vorentscheid über den Subventionsrahmen vornehmen.
 
-In begründeten Ausnahmefällen kann die Kommission aufgrund von
-provisorischen Unterlagen vor der definitiven Beschlussfassung einen
-Vorentscheid über den Subventionsrahmen vornehmen.
-2
-Treten während der Baudurchführung besondere Vorkommnisse auf,
-die bezüglich der Subventionierung kurzfristig einen Entscheid nötig
-machen, kann ausnahmsweise die Präsidentin bzw. der Präsident in
-Übereinstimmung mit der Referentin bzw. dem Referenten einen definitiven Beschluss über den Subventionsansatz und den Subventionsrahmen fassen; die Kommission ist umgehend zu informieren.
-3
-Subventionsbeiträge bis CHF 1'000 können nach Einholen des Einverständnisses des Präsidiums durch die Denkmalpflegerin oder den
-Denkmalpfleger bewilligt werden. Die Kommission für Denkmalsubventionen ist anlässlich der nächsten Sitzung zu informieren. 4)
-1
+<sup>2</sup> Treten während der Baudurchführung besondere Vorkommnisse auf, die bezüglich der Subventionierung kurzfristig einen Entscheid nötig machen, kann ausnahmsweise die Präsidentin bzw. der Präsident in Übereinstimmung mit der Referentin bzw. dem Referenten einen definitiven Beschluss über den Subventionsansatz und den Subventionsrahmen fassen; die Kommission ist umgehend zu informieren.
 
-§ 8
+<sup>3</sup> Subventionsbeiträge bis CHF 1'000 können nach Einholen des Einverständnisses des Präsidiums durch die Denkmalpflegerin oder den Denkmalpfleger bewilligt werden. Die Kommission für Denkmalsubventionen ist anlässlich der nächsten Sitzung zu informieren. \*
 
-Baubeginn
+###### § 8 Baubeginn
 
-Mit den Bauarbeiten darf erst begonnen werden, wenn die Kommission über die Festsetzung des Subventionsrahmens beschlossen hat.
-Grundsätzlich werden keine Subventionen an die Kosten von Arbeiten bewilligt, die bereits vorher begonnen oder ausgeführt worden
-sind.
-1
+<sup>1</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn die Kommission über die Festsetzung des Subventionsrahmens beschlossen hat. Grundsätzlich werden keine Subventionen an die Kosten von Arbeiten bewilligt, die bereits vorher begonnen oder ausgeführt worden sind.
 
-3)
+<sup>2</sup> Das Präsidium der Kommission für Denkmalsubventionen kann auf begründetes Gesuch hin einen vorzeitigen Baubeginn bewilligen. Die Kommission ist nachträglich zu informieren. \*
 
-4)
+###### § 9 Nachtragsgesuch
 
-2
+<sup>1</sup> Wird im Laufe der Bauarbeiten eine subventionierbare Substanz entdeckt, für deren Restaurierung die Kosten nicht im Subventionsrahmen enthalten sind, ist unverzüglich ein zusätzliches Subventionsgesuch einzureichen.
 
-§ 6 Abs. 2 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirk sam seit 1. 1. 2006, publiziert am 5. 5. 2007).
-§ 7 Abs. 3 beigefügt durch Kommissionsbeschluss vom 24. 9. 2008 (wirksam
-seit 1. 1. 2009, publiziert am 28. 1. 2009).
+<sup>2</sup> Ein Nachtragsgesuch ist auch bei einer sich abzeichnenden Überschreitung des maximal bewilligten Subventionsbetrages zu stellen.
 
-Denkmalsubventionen: Richtlinien
+###### § 10 \* Definitive Zusprechung der Subvention
 
-497.150
+<sup>1</sup> Die Basler Denkmalpflege spricht den definitiven Subventionsbetrag aufgrund detaillierter, durch Rechnungen und Zahlungsnachweise belegter Bauabrechnungen zu.
 
-Das Präsidium der Kommission für Denkmalsubventionen kann auf
-begründetes Gesuch hin einen vorzeitigen Baubeginn bewilligen. Die
-Kommission ist nachträglich zu informieren. 5)
-2
+<sup>2</sup> Sie bringt die Schlussabrechnung der Kommission zur Kenntnis.
 
-§ 9
+# II. Subventionsgrundsätze
 
-Nachtragsgesuch
+###### § 11 Subventionierbare Objekte
 
-Wird im Laufe der Bauarbeiten eine subventionierbare Substanz entdeckt, für deren Restaurierung die Kosten nicht im Subventionsrahmen enthalten sind, ist unverzüglich ein zusätzliches Subventionsgesuch einzureichen.
-2
-Ein Nachtragsgesuch ist auch bei einer sich abzeichnenden Überschreitung des maximal bewilligten Subventionsbetrages zu stellen.
-1
+<sup>1</sup> Subventionen können für Denkmäler (§ 5 des Gesetzes über den Denkmalschutz in Verbindung mit § 21 der Verordnung zum Denkmalschutzgesetz) gewährt werden.
 
-§ 10 6)
+<sup>2</sup> Von der Subventionierung ausgeschlossen sind der Bund, der Kanton und die Einwohnergemeinden.
 
-Definitive Zusprechung der Subvention
+###### § 12 Subventionierbare Aufwendungen
 
-Die Basler Denkmalpflege spricht den definitiven Subventionsbetrag
-aufgrund detaillierter, durch Rechnungen und Zahlungsnachweise belegter Bauabrechnungen zu.
-2
-Sie bringt die Schlussabrechnung der Kommission zur Kenntnis.
-1
+<sup>1</sup> Subventionierbar sind die Kosten zur Erhaltung und Restaurierung von Denkmälern, soweit die Aufwendungen in öffentlichem Interesse stehen.
 
-II. Subventionsgrundsätze
-§ 11
+###### § 13 Subventionsarten
 
-Subventionierbare Objekte
+<sup>1</sup> Es wird unterschieden zwischen Restaurierungen mit normalen und solchen mit speziellen Aufwendungen.
 
-Subventionen können für Denkmäler (§ 5 des Gesetzes über den
-Denkmalschutz in Verbindung mit § 21 der Verordnung zum Denkmalschutzgesetz) gewährt werden.
-2
-Von der Subventionierung ausgeschlossen sind der Bund, der
-Kanton und die Einwohnergemeinden.
-1
+<sup>2</sup> Die nicht subventionierbaren Aufwendungen werden detailliert ausgeschieden.
 
-§ 12
+###### § 14 Generelle Subventionsansätze
 
-Subventionierbare Aufwendungen
+<sup>1</sup> Die Subvention wird aufgrund eines Prozentsatzes der festgestellten subventionierbaren Kosten berechnet.
 
-Subventionierbar sind die Kosten zur Erhaltung und Restaurierung
-von Denkmälern, soweit die Aufwendungen in öffentlichem Interesse
-stehen.
-1
+<sup>2</sup> Die Aufwendigkeit und der Denkmalwert werden bei der Bemessung des Prozentsatzes berücksichtigt.
 
-§ 13
+<sup>3</sup> Die Kommission für Denkmalsubventionen kann die berechnete Subvention gemäss diesen Richtlinien kürzen. \*
 
-Subventionsarten
+###### § 15 Maximaler Beitrag
 
-Es wird unterschieden zwischen Restaurierungen mit normalen und
-solchen mit speziellen Aufwendungen.
-2
-Die nicht subventionierbaren Aufwendungen werden detailliert ausgeschieden.
-1
+<sup>1</sup> Die Kommission bewilligt Beiträge bis maximal CHF 300'000 pro Gesuch aus der Rahmenausgabenbewilligung für Denkmalsubventionen. Für Gesuche, die diesen Betrag übersteigen, ist dem Grossen Rat eine separate Finanzvorlage zu unterbreiten. \*
 
-5)
+<sup>2</sup> Die Kommission kann im Rahmen der Finanzplanung die Beitragsgewährung ausstellen.
 
-6)
+###### § 16 Etappenweise Sanierung
 
-§ 8 Abs. 2 in der Fassung des Kommissionsbeschlusses vom 24. 9. 2008 (wirksam seit 1. 1. 2009, publiziert am 28. 1. 2009).
-§ 10 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirksam
-seit 1. 1. 2006, publiziert am 5. 5. 2007).
+<sup>1</sup> Eine Gesamtsanierung am gleichen Objekt kann auch etappenweise ausgeführt werden.
 
-3
+###### § 17 Subventionskürzungen
 
-497.150
-§ 14
+<sup>1</sup> Die Kommission kann im Hinblick auf die zur Verfügung stehenden beschränkten Kredite generelle Kürzungen der Beiträge vornehmen.
 
-Denkmalschutz / Archäologische Forschung
+<sup>2</sup> Die Kommission für Denkmalsubventionen kann den Subventionsbeitrag verhältnismässig, jedoch maximal auf CHF 0 kürzen, wenn besondere Verhältnisse vorliegen. Als besondere Verhältnisse gelten unter anderem die öffentlich-rechtliche oder privatrechtliche Beteiligung der öffentlichen Hand an der Gesuchstellerin oder am Gesuchsteller; mehrere Subventionsgesuche für dasselbe Objekt innert kurzer Zeit; oder Kenntnis über die zweckentfremdete Verwendung einer früheren Subvention. \*
 
-Generelle Subventionsansätze
+<sup>3</sup> Verfügt die öffentliche Hand über öffentlich-rechtliche oder privatrechtliche Beteiligungen an der Gesuchstellerin oder am Gesuchsteller, entspricht die verhältnismässige Kürzung dem Beteiligungsverhältnis der öffentlichen Hand an der Gesuchstellerin oder am Gesuchsteller. Der Nachweis des Umfanges des Beteiligungsverhältnisses obliegt der Gesuchstellerin bzw. dem Gesuchsteller. \*
 
-Die Subvention wird aufgrund eines Prozentsatzes der festgestellten
-subventionierbaren Kosten berechnet.
-2
-Die Aufwendigkeit und der Denkmalwert werden bei der Bemessung des Prozentsatzes berücksichtigt.
-1
+###### § 18 Vorabklärungen
 
-§ 15
+<sup>1</sup> Vorabklärungen können im Rahmen einer Gesamtsanierung subventioniert werden, wenn dies zur Abklärung von Restaurierungsmethoden und für die Ermittlung der Kosten erforderlich ist.
 
-Maximaler Beitrag
+# III. Subventionsbedingungen
 
-Die Kommission bewilligt in der Regel Beiträge bis maximal
-CHF 400'000 pro Gesuch aus dem Rahmenkredit für Denkmalsubventionen. Für Gesuche, die diesen Betrag übersteigen, kann dem
-Grossen Rat im Einvernehmen mit der Gesuchstellerin oder dem Gesuchsteller eine separate Finanzvorlage unterbreitet werden. 7)
-2
-Die Kommission kann im Rahmen der Finanzplanung die Beitragsgewährung ausstellen.
-1
+###### § 19 Baudurchführung und Arbeitsvergebungen
 
-§ 16
+<sup>1</sup> Die Arbeiten am subventionierten Objekt sind im Einvernehmen mit der Denkmalpflege auszuführen.
 
-Etappenweise Sanierung
+<sup>2</sup> Eine Subventionierung kann nur erfolgen, wenn die fachgerechte und kostengünstige Ausführung der Arbeiten gesichert ist. In der Regel werden nur Arbeiten subventioniert, welche von entsprechend ausgewiesenen Unternehmern ausgeführt werden. Die Basler Denkmalpflege kann die Einholung von Konkurrenzofferten verlangen. \*
 
-Eine Gesamtsanierung am gleichen Objekt kann auch etappenweise
-ausgeführt werden.
-1
+###### § 20 Grundbucheintrag, Maximalpfandrecht
 
-§ 17
+<sup>1</sup> Das subventionierte Objekt ist zu pflegen und zu erhalten. Wird das Objekt ohne Einverständnis der Basler Denkmalpflege verändert oder abgebrochen, muss die Subvention zurückerstattet werden.
 
-Subventionskürzungen
+<sup>2</sup> Die Kommission kann zur Sicherung dieser Verpflichtung die Errichtung eines Maximalpfandrechts (Grundpfandverschreibung mit Nachrücken) zugunsten des Kantons für die Dauer von zehn Jahren verlangen, wenn das subventionierte Objekt nicht geschützt ist. Die Höhe des rückzahlbaren Betrages reduziert sich jedes Jahr um einen Zehntel.
 
-Die Kommission kann im Hinblick auf die zur Verfügung stehenden
-beschränkten Kredite generelle Kürzungen der Beiträge vornehmen.
-1
+<sup>3</sup> In der Regel wird ein Maximalpfandrecht ab einer Beitragshöhe von CHF 100'000 verlangt.
 
-§ 18
+###### § 21 Grundbucheintrag, Dienstbarkeit
 
-Vorabklärungen
+<sup>1</sup> Die Kommission kann die Eintragung einer Dienstbarkeit «Veränderungsbeschränkung» zugunsten des Kantons verlangen, wenn das subventionierte Objekt nicht geschützt ist. Danach hat der Eigentümer bzw. die Eigentümerin alle Veränderungen am subventionierten Objekt zu unterlassen, zu denen von der Basler Denkmalpflege keine schriftliche Stellungnahme vorliegt.
 
-Vorabklärungen können im Rahmen einer Gesamtsanierung subventioniert werden, wenn dies zur Abklärung von Restaurierungsmethoden und für die Ermittlung der Kosten erforderlich ist.
-1
+###### § 22 Verwirkung der Subvention
 
-III. Subventionsbedingungen
-§ 19
+<sup>1</sup> Die Bauarbeiten sind grundsätzlich innerhalb von zwölf Monaten nach dem Subventionsbeschluss zu beginnen und innert weiteren zwei Jahren zu beenden. Spätestens nach einem weiteren Jahr ist die Abrechnung einzureichen. Nach Ablauf dieser Fristen wird der Subventionsbeschluss hinfällig. In begründeten Ausnahmefällen kann die Basler Denkmalpflege eine Fristverlängerung bewilligen. \*
 
-Baudurchführung und Arbeitsvergebungen
+<sup>2</sup> Bei Verletzung der Subventionsbedingungen und -grundsätze kann die Subventionsverfügung geändert oder widerrufen werden; eine ausgerichtete Subvention ist zurückzuerstatten.
 
-Die Arbeiten am subventionierten Objekt sind im Einvernehmen
-mit der Denkmalpflege auszuführen.
-2
-Eine Subventionierung kann nur erfolgen, wenn die fachgerechte
-und kostengünstige Ausführung der Arbeiten gesichert ist. In der Regel werden nur Arbeiten subventioniert, welche von entsprechend
-ausgewiesenen Unternehmern ausgeführt werden. Die Basler Denkmalpflege kann die Einholung von Konkurrenzofferten verlangen. 8)
-1
+###### § 23 Spezielle Subventionsbedingungen
 
-7)
+<sup>1</sup> Im Beschluss über die Festsetzung des Subventionsrahmens können weitere spezielle Subventionsbedingungen festgelegt werden.
 
-8)
+# IV. Verfahrensvorschriften und Schlussbestimmungen
 
-4
+###### § 24 \* Mitteilung der Beschlüsse
 
-§ 15 Abs. 1 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirksam seit 1. 1. 2006, publiziert am 5. 5. 2007).
-§ 19 Abs. 2 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirksam seit 1. 1. 2006, publiziert am 5. 5. 2007).
+<sup>1</sup> Die Beschlüsse der Kommission werden den Gesuchstellerinnen bzw. Gesuchstellern mit Rechtsmittelbelehrung und einem Auszug der Subventionsbedingungen schriftlich durch die Basler Denkmalpflege eröffnet.
 
-Denkmalsubventionen: Richtlinien
+###### § 25 Weitere Verfahrensvorschriften
 
-§ 20
+<sup>1</sup> Für weitere Verfahrensvorschriften wird auf die sinngemässe Anwendung der Bestimmungen des Gesetzes über die Geschäftsordnung des Grossen Rates vom 19. November 1975[^2] und die Ausführungsbestimmungen zu diesem Gesetz verwiesen.
 
-497.150
+###### § 26 Änderung der Richtlinien
 
-Grundbucheintrag, Maximalpfandrecht
+<sup>1</sup> Diese Richtlinien können durch die absolute Mehrheit der Kommission geändert werden.
 
-Das subventionierte Objekt ist zu pflegen und zu erhalten. Wird das
-Objekt ohne Einverständnis der Basler Denkmalpflege verändert
-oder abgebrochen, muss die Subvention zurückerstattet werden.
-2
-Die Kommission kann zur Sicherung dieser Verpflichtung die Errichtung eines Maximalpfandrechts (Grundpfandverschreibung mit Nachrücken) zugunsten des Kantons für die Dauer von zehn Jahren verlangen, wenn das subventionierte Objekt nicht geschützt ist. Die Höhe
-des rückzahlbaren Betrages reduziert sich jedes Jahr um einen Zehntel.
-3
-In der Regel wird ein Maximalpfandrecht ab einer Beitragshöhe von
-CHF 100'000 verlangt.
-1
+###### § 27 Inkrafttreten
 
-§ 21
+<sup>1</sup> Diese Richtlinien sind zu publizieren; sie werden sofort wirksam.[^3]
 
-Grundbucheintrag, Dienstbarkeit
+<sup>2</sup> Die Richtlinien der Kommission für Denkmalsubventionen vom 18. April 1984 werden aufgehoben.
 
-Die Kommission kann die Eintragung einer Dienstbarkeit «Veränderungsbeschränkung» zugunsten des Kantons verlangen, wenn das subventionierte Objekt nicht geschützt ist. Danach hat der Eigentümer
-bzw. die Eigentümerin alle Veränderungen am subventionierten Objekt zu unterlassen, zu denen von der Basler Denkmalpflege keine
-schriftliche Stellungnahme vorliegt.
-1
+KB 20.03.1996
 
-§ 22
+# Änderungstabelle - Nach Beschluss
 
-Verwirkung der Subvention
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.1995 | 21.03.1996 | Erlass | Erstfassung | KB 20.03.1996 |
+| 21.02.2006 | 01.01.2006 | § 6 Abs. 2 | geändert | - |
+| 21.02.2006 | 01.01.2006 | § 10 | totalrevidiert | - |
+| 21.02.2006 | 01.01.2006 | § 19 Abs. 2 | geändert | - |
+| 21.02.2006 | 01.01.2006 | § 22 Abs. 1 | geändert | - |
+| 21.02.2006 | 01.01.2006 | § 24 | totalrevidiert | - |
+| 24.09.2008 | 01.01.2009 | § 1 Abs. 3 | geändert | - |
+| 24.09.2008 | 01.01.2009 | § 7 Abs. 3 | geändert | - |
+| 24.09.2008 | 01.01.2009 | § 8 Abs. 2 | geändert | - |
+| 25.09.2018 | 15.11.2018 | § 14 Abs. 3 | eingefügt | KB 10.11.2018 |
+| 25.09.2018 | 15.11.2018 | § 15 Abs. 1 | geändert | KB 10.11.2018 |
+| 25.09.2018 | 15.11.2018 | § 17 Abs. 2 | eingefügt | KB 10.11.2018 |
+| 25.09.2018 | 15.11.2018 | § 17 Abs. 3 | eingefügt | KB 10.11.2018 |
 
-Die Bauarbeiten sind grundsätzlich innerhalb von zwölf Monaten
-nach dem Subventionsbeschluss zu beginnen und innert weiteren zwei
-Jahren zu beenden. Spätestens nach einem weiteren Jahr ist die Abrechnung einzureichen. Nach Ablauf dieser Fristen wird der Subventionsbeschluss hinfällig. In begründeten Ausnahmefällen kann die Basler Denkmalpflege eine Fristverlängerung bewilligen. 9)
-2
-Bei Verletzung der Subventionsbedingungen und -grundsätze kann
-die Subventionsverfügung geändert oder widerrufen werden; eine ausgerichtete Subvention ist zurückzuerstatten.
-1
+# Änderungstabelle - Nach Artikel
 
-§ 23
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.1995 | 21.03.1996 | Erstfassung | KB 20.03.1996 |
+| § 1 Abs. 3 | 24.09.2008 | 01.01.2009 | geändert | - |
+| § 6 Abs. 2 | 21.02.2006 | 01.01.2006 | geändert | - |
+| § 7 Abs. 3 | 24.09.2008 | 01.01.2009 | geändert | - |
+| § 8 Abs. 2 | 24.09.2008 | 01.01.2009 | geändert | - |
+| § 10 | 21.02.2006 | 01.01.2006 | totalrevidiert | - |
+| § 14 Abs. 3 | 25.09.2018 | 15.11.2018 | eingefügt | KB 10.11.2018 |
+| § 15 Abs. 1 | 25.09.2018 | 15.11.2018 | geändert | KB 10.11.2018 |
+| § 17 Abs. 2 | 25.09.2018 | 15.11.2018 | eingefügt | KB 10.11.2018 |
+| § 17 Abs. 3 | 25.09.2018 | 15.11.2018 | eingefügt | KB 10.11.2018 |
+| § 19 Abs. 2 | 21.02.2006 | 01.01.2006 | geändert | - |
+| § 22 Abs. 1 | 21.02.2006 | 01.01.2006 | geändert | - |
+| § 24 | 21.02.2006 | 01.01.2006 | totalrevidiert | - |
 
-Spezielle Subventionsbedingungen
-
-Im Beschluss über die Festsetzung des Subventionsrahmens können
-weitere spezielle Subventionsbedingungen festgelegt werden.
-1
-
-9)
-
-§ 22 Abs. 1 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirksam seit 1. 1. 2006, publiziert am 5. 5. 2007).
-
-5
-
-497.150
-
-Denkmalschutz / Archäologische Forschung
-
-IV. Verfahrensvorschriften und Schlussbestimmungen
-§ 24 10)
-
-Mitteilung der Beschlüsse
-
-Die Beschlüsse der Kommission werden den Gesuchstellerinnen
-bzw. Gesuchstellern mit Rechtsmittelbelehrung und einem Auszug der
-Subventionsbedingungen schriftlich durch die Basler Denkmalpflege
-eröffnet.
-1
-
-§ 25
-
-Weitere Verfahrensvorschriften
-
-Für weitere Verfahrensvorschriften wird auf die sinngemässe Anwendung der Bestimmungen des Gesetzes über die Geschäftsordnung des
-Grossen Rates vom 19. November 1975 11) und die Ausführungsbestimmungen zu diesem Gesetz verwiesen.
-1
-
-§ 26
-
-Änderung der Richtlinien
-
-Diese Richtlinien können durch die absolute Mehrheit der Kommission geändert werden.
-1
-
-§ 27
-
-Inkrafttreten
-
-Diese Richtlinien sind zu publizieren; sie werden sofort wirksam. 12)
-2
-Die Richtlinien der Kommission für Denkmalsubventionen vom 18.
-April 1984 werden aufgehoben.
-1
-
-§ 24 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirksam
-seit 1. 1. 2006, publiziert am 5. 5. 2007).
-Diese Geschäftsordnung ist aufgehoben. Massgebend ist jetzt die Geschäftsordnung des Grossen Rates vom 29. 6. 2006 (SG 152.100).
-12)
-Wirksam seit 21. 3. 1996.
-10)
-
-11)
-
-6
+[^1]: § 3 Abs. 2 in der Fassung des Kommissionsbeschlusses vom 21. 2. 2006 (wirksam seit 1. 1. 2006, publiziert am 5. 5. 2007).
+[^2]: Diese Geschäftsordnung ist aufgehoben. Massgebend ist jetzt die Geschäftsordnung des Grossen Rates vom 29. 6. 2006 (SG 152.100).
+[^3]: Wirksam seit 21. 3. 1996.
