@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/173084/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/173085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -82,10 +82,10 @@ de l'air.
 ainsi que le calendrier.
 5 Le Conseil d'Etat arrête le plan de mesures OPair dans le cadre de l'adoption de la stratégie globale de protection de l'air.
 Art. 6 Comité de pilotage de la politique de protection de l'air
-1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des directeurs généraux ou directrices générales de la direction générale de
-l'environnement, de l'office cantonal de l'énergie, de la direction générale des transports, de l'office de l'urbanisme, de la direction générale de la santé et de la direction générale des
-affaires économiques. Il est présidé par le directeur général de la direction générale de l'environnement. Le service de l’air, du bruit et des rayonnements non ionisants en assure le
-secrétariat.(5)
+1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des directeurs généraux ou directrices générales de l’office cantonal de
+l'environnement(10), de l’office cantonal de l'énergie, de l’office cantonal des transports (10), de l'office de l'urbanisme, de la direction générale de la santé et de la direction générale du
+développement économique, de la recherche et de l’innovation(10). Il est présidé par le directeur général de l’office cantonal de l'environnement (10). Le service de l’air, du bruit et des
+rayonnements non ionisants en assure le secrétariat.(5)
 2 Le comité de pilotage élabore la stratégie globale de protection de l'air ainsi que le plan de mesures OPair avec le soutien du service de l’air, du bruit et des rayonnements non
 ionisants(3). Dans ce cadre, le comité de pilotage sollicite les préavis nécessaires des départements et des services de l'administration cantonale, des établissements de droit public
 chargés par la suite d'exécuter les mesures ainsi que des communes ou des associations concernées.
@@ -328,6 +328,7 @@ a. : 17/3
 7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 8. n.t. : 14
 9. n.t. : 8
+10. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 
 06.06.2012 13.06.2012
 31.10.2012 07.11.2012
@@ -340,3 +341,4 @@ a. : 17/3
 15.05.2014 15.05.2014
 25.02.2015 04.03.2015
 15.06.2016 01.07.2016
+15.11.2018 15.11.2018
