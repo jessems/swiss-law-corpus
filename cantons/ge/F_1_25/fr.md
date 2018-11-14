@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170819/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/170820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ a) le secrétariat général du Grand Conseil pour les recours en grâce;
 b) le service des passeports et de la nationalité lors de perte de passeport;
 c) le service chargé des naturalisations;
 d) la direction de l’office cantonal de la population et des migrations (26);
-e) la direction générale des véhicules (26);
+e) l’office cantonal des véhicules (34);
 f) l’office cantonal de la détention (24);
 g) l’office cantonal de la protection de la population et des affaires militaires (24) en exécution des prescriptions légales fédérales;
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
@@ -229,6 +229,7 @@ Entrée en vigueur
 20.02.2018
 01.03.2018
 04.09.2018
+15.11.2018
 
 11.11.2008
 18.05.2010
@@ -249,6 +250,7 @@ Entrée en vigueur
 20.02.2018
 19.05.2018
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -287,3 +289,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 31. n.t. : rectification selon 7C/1, B 2 05 (1/4)
 32. n.t. : 4/1j
 33. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2)
+34. n.t. : rectification selon 7C/1, B 2 05 (4/1e)
