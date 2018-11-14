@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.713"
 title: "Reglement über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank"
 lang: "de"
-version: "2018-06-12"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.713/versions/2646/show_as_json"
+version: "2018-11-15"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.713/versions/2689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1780"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank
 
-Vom 19.11.2015 (Stand 12.06.2018)
+Vom 19.11.2015 (Stand 15.11.2018)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -54,9 +54,9 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt je nach Funktion zwischen der Hälfte und drei Vierteln des maximal zulässigen Bruttolohns des Vorsitzenden der Geschäftsleitung. \*
 
-<sup>2</sup> Den Mitgliedern der Geschäftsleitung kann ein variables Salär ausgerichtet werden. Dieses beträgt je nach Funktion zwischen maximal 20 % und maximal 50 % des festen Salärs. Der Bruttolohn übersteigt insgesamt nicht den Bruttolohn des Vorsitzenden der Geschäftsleitung.
+<sup>2</sup> Den übrigen Mitgliedern der Geschäftsleitung kann ein variables Salär von bis zu einem Drittel des Bruttolohns des Vorsitzenden der Geschäftsleitung ausgerichtet werden. Deren Bruttolohn übersteigt insgesamt nicht das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
 
-<sup>3</sup> Die vorgegebenen individuellen quantitativen und qualitativen Ziele werden bei der Bemessung der Höhe des variablen Salärs je nach Funktion der Mitglieder der Geschäftsleitung jeweils zwischen einem Drittel und zwei Dritteln gewichtet.
+<sup>3</sup> Die vorgegebenen individuellen quantitativen und qualitativen Ziele können bei der Bemessung der Höhe des variablen Salärs je nach Funktion der übrigen Mitglieder der Geschäftsleitung unterschiedlich gewichtet werden. \*
 
 <sup>4</sup> Grundlage für die Berechnung und Auszahlung des variablen Salärs bilden die generellen Kriterien gemäss Bonusreglement für die Gesamtbank sowie der Erfüllungsgrad der individuellen Ziele. Ein Rechtsanspruch auf ein variables Salär besteht nicht.
 
@@ -99,6 +99,8 @@ Thomas Eichler
 | 19.07.2018 | 12.06.2018 | § 4 Abs. 1 | geändert | 2018/6-03 |
 | 19.07.2018 | 12.06.2018 | § 6 Abs. 1 | geändert | 2018/6-03 |
 | 19.07.2018 | 12.06.2018 | § 6 Abs. 2 | aufgehoben | 2018/6-03 |
+| 15.11.2018 | 15.11.2018 | § 4 Abs. 2 | geändert | 2019/1-02 |
+| 15.11.2018 | 15.11.2018 | § 4 Abs. 3 | geändert | 2019/1-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -107,6 +109,8 @@ Thomas Eichler
 | Erlass | 19.11.2015 | 01.01.2016 | Erstfassung | 2017/1-02 |
 | § 3 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
 | § 4 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 4 Abs. 2 | 15.11.2018 | 15.11.2018 | geändert | 2019/1-02 |
+| § 4 Abs. 3 | 15.11.2018 | 15.11.2018 | geändert | 2019/1-02 |
 | § 6 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
 | § 6 Abs. 2 | 19.07.2018 | 12.06.2018 | aufgehoben | 2018/6-03 |
 
