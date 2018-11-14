@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d’application de la loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176670/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/176671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -131,9 +131,9 @@ travail, d'occupation, de loisirs, aux relations entre les personnes accueillies
 4 Le département élabore les directives d'exécution.
 Art. 20(2) Projet architectural
 1 La conception architecturale de l'établissement doit répondre aux capacités des personnes accueillies.
-2 Le département élabore, conjointement avec le département auquel est rattaché l’office des bâtiments, les directives d'exécution relatives à l'aménagement des établissements qui
-portent notamment sur l'implantation et l'organisation de l'établissement, les chambres des personnes accueillies, la délimitation et la circulation entre les espaces dévolus aux
-différentes activités.(6)
+2 Le département élabore, conjointement avec le département auquel est rattaché l’office cantonal des bâtiments (8), les directives d'exécution relatives à l'aménagement des
+établissements qui portent notamment sur l'implantation et l'organisation de l'établissement, les chambres des personnes accueillies, la délimitation et la circulation entre les espaces
+dévolus aux différentes activités.(6)
 
 Chapitre V Subventions d’exploitation
 Art. 21(2) Procédure
@@ -168,12 +168,12 @@ c) le résumé des travaux envisagés;
 d) le devis général détaillé;
 e) le plan de financement des travaux envisagés, avec la répercussion sur les budgets annuels d'exploitation;
 f) le calendrier de réalisation des travaux.
-2 Les directives d'exécution sont élaborées par le département conjointement avec le département auquel est rattaché l’office des bâtiments. (6)
+2 Les directives d'exécution sont élaborées par le département conjointement avec le département auquel est rattaché l’office cantonal des bâtiments (8).
 Art. 26(2) Modalités, examen et décision pour les demandes de subventions d'investissement
 1 L'enveloppe pluriannuelle prévue à l'article 23, alinéa 1, lettres a et b, de la loi est destinée prioritairement aux dépenses d'investissement pour les ateliers.
 2 Le département (4) statue sur les dépenses mentionnées à l'alinéa 1. Le détail est présenté dans les comptes de l'Etat.
 3 Les demandes portant sur des subventions au sens de l'article 23, alinéa 1, lettre c, de la loi, sont examinées conjointement par le département et par le département auquel est
-rattaché l’office des bâtiments, en particulier sous l'angle de la conformité à la planification des besoins, de la qualité et du coût de la construction.(6)
+rattaché l’office cantonal des bâtiments(8), en particulier sous l'angle de la conformité à la planification des besoins, de la qualité et du coût de la construction. (6)
 4 Le coût pris en compte est déterminé selon les standards reconnus dans le canton de Genève. Ces standards sont spécifiés dans les directives.
 5 Sur la base du rapport conjoint des deux départements, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement.
 Art. 27(2)
@@ -184,7 +184,7 @@ devis, factures et, le cas échéant, des comptes.
 2 Pour les subventions destinées à la construction, la rénovation, l'agrandissement ou l'aménagement, les pièces suivantes sont présentées à cet effet :
 a) déclarations formelles et sans réserve des artisans et entrepreneurs reconnaissant avoir été payés et n'avoir pas lieu de requérir l'inscription d'une hypothèque légale, au sens
 de l'article 837, alinéa 1, chiffre 3, du code civil;
-b) autorisation délivrée par le département auquel est rattaché l’office des bâtiments avant la mise en exploitation; (6)
+b) autorisation délivrée par le département auquel est rattaché l’office cantonal des bâtiments (8) avant la mise en exploitation; (6)
 c) attestation prouvant le paiement des taxes d'équipement, d'épuration des eaux usées et d'écoulement des eaux.
 3 L'Etat peut consentir des versements par acomptes, échelonnés au gré de l'avancement des travaux. Les modalités de versement sont définies par les directives d'exécution.
 4 Durant les travaux, les agents et les mandataires de l'Etat ont libre accès aux chantiers et aux installations. Ils vérifient, en particulier, que les travaux exécutés sont conformes aux
@@ -253,12 +253,14 @@ Entrée en vigueur
 28.05.2014
 25.06.2014
 04.09.2018
+15.11.2018
 
 01.06.2010
 03.09.2012
 01.06.2014
 02.07.2014
 04.09.2018
+15.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 26/1, 27/1, 28/2b)
@@ -271,3 +273,4 @@ a. : 11, 27
 5. n.t. : 4/2
 6. n.t. : 2, 20/2, 25/2, 26/3, 28/2b
 7. n.t. : rectification selon 7C/1, B 2 05 (2)
+8. n.t. : rectification selon 7C/1, B 2 05 (20/2, 25/2, 26/3, 28/2b)
