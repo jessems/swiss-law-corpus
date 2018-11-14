@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 53.01"
 title: "Règlement d’application de la loi sur l’aide à la propriété individuelle"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/176868/fr"
+version: "2018-11-15"
+source: "https://www.lexfind.ch/tolv/176869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31548"
 format: "pdf"
 ---
@@ -28,13 +28,13 @@ Art. 1 Expertise
 1 Le prix d’acquisition d’un logement ne peut dépasser, en principe, la valeur de gage à dire d’expert, telle que retenue par le prêteur hypothécaire.
 2 Le prix d’acquisition doit également respecter les limites mentionnées aux articles 2, 3 ou 4 du présent règlement.
 Art. 2 Logements neufs en propriété par étage
-1 Le prix d’acquisition d’un logement neuf en propriété par étage (PPE) ne peut excéder 700 000 F.
-2 Le prix est toutefois limité à 4 000F/m 2 .
+1 Le prix d’acquisition d’un logement neuf en propriété par étage (PPE) ne peut excéder 700 000 francs.
+2 Le prix est toutefois limité à 4 000 francs/m 2 .
 3 On entend par m 2 au sens de l’alinéa précédent la surface résultant du cahier de répartition des locaux établi par le géomètre pour la mise en propriété par étage, sans les parties
 communes.
 Art. 3 Maisons individuelles neuves
-1 Le prix d’acquisition d’une maison individuelle neuve ne peut excéder 1 000 000 F.
-2 Ce prix est toutefois limité à 600 000 F pour les quatre premières pièces habitables, auquel s’ajoutent 100 000 F par pièce habitable supplémentaire.
+1 Le prix d’acquisition d’une maison individuelle neuve ne peut excéder 1 000 000 de francs.
+2 Ce prix est toutefois limité à 600 000 francs pour les 4 premières pièces habitables, auquel s’ajoutent 100 000 francs par pièce habitable supplémentaire.
 3 On entend par pièce habitable au sens de cette disposition les chambres à coucher, la cuisine, le salon, la salle à manger pour autant qu’elle constitue une pièce distincte du salon.
 Sont en revanche exclus le hall, les dégagements, les locaux sanitaires, les salles de jeux, la buanderie, les locaux techniques ou autres locaux similaires.
 Art. 4 Logements déjà construits
@@ -47,8 +47,8 @@ Chapitre II Conditions relatives aux bénéficiaires
 Art. 6 Conditions subjectives
 L’aide est accordée à des citoyens suisses majeurs ou à des étrangers titulaires d’un permis d’établissement.
 Art. 7 Limites de fortune
-La fortune nette du groupe familial du propriétaire ne peut pas excéder 50% du prix de revient du logement défini à l’article 10 et au maximum 300 000 F, avant les déductions sociales
-prévues par la loi générale sur les contributions publiques, du 9 novembre 1887.
+La fortune nette du groupe familial du propriétaire ne peut pas excéder 50% du prix de revient du logement défini à l’article 10 et au maximum 300 000 francs, avant les déductions
+sociales prévues par la loi générale sur les contributions publiques, du 9 novembre 1887.
 Art. 8 Limites de revenu
 1 Les charges du propriétaire, après déduction d’un éventuel abaissement par avances remboursables, ne doivent pas être inférieures aux 20% du revenu déterminant et supérieures
 aux 30% de ce même revenu. Dans le cas du recours exclusif au cautionnement de l’Etat, la limite supérieure est portée à 35%. Le revenu déterminant minimum est fixé en prenant en
@@ -63,10 +63,9 @@ Chapitre III Aides cantonales
 Section 1 Généralités
 Art. 10 Principe
 1 Le prix de revient d’un logement déterminant pour l’aide cantonale se compose du coût d’acquisition du logement, du prix d’achat d’un seul garage jusqu’à concurrence d’un montant
-de 35 000 F et des frais accessoires d’acquisition (les droits d’enregistrement, les émoluments de l'office du registre foncier et de la mensuration officielle(6) et les honoraires du
-notaire). (5)
+de 35 000 francs et des frais accessoires d’acquisition (les droits d’enregistrement, les émoluments de l'office du registre foncier(8) et les honoraires du notaire). (5)
 2 Pour les maisons individuelles à construire ou en construction, le prix de revient comprend le prix d’achat du terrain, le coût de construction, le coût d’un seul garage jusqu’à
-concurrence d’un montant de 35 000 F, les frais d’acquisition et les frais annexes de construction dûment justifiés.
+concurrence d’un montant de 35 000 francs, les frais d’acquisition et les frais annexes de construction dûment justifiés.
 
 Section 2 Avances remboursables
 Art. 11 Durée de remboursement
@@ -90,8 +89,8 @@ montant total maximum du cautionnement et les clauses obligatoires des conventio
 
 Section 4 Prêts fournis par l’Etat
 Art. 15 Prêts fournis par l’Etat
-
 Lorsqu’un resserrement du marché des capitaux rend le financement difficile, l’Etat peut aussi accorder lui-même des prêts aux conditions définies au chapitre V du règlement
+
 d’exécution de la loi générale sur le logement et la protection des locataires, du 24 août 1992.
 
 Chapitre IV Revente et restriction de droit public
@@ -120,7 +119,7 @@ sollicitées doivent être indiquées dans les conclusions de la demande.
 a) tous les documents utiles concernant l’identité du requérant, son domicile légal et le nombre de personnes composant le groupe familial;
 b) tous les documents utiles établissant le revenu et la fortune du groupe familial; il est tenu compte des éléments de revenu et de fortune tels qu’ils interviennent dans le calcul
 de l’impôt de l’année en cours ou à défaut, ceux de l’année en cours;
-c) les plans du logement tels qu’autorisés par le département de l’aménagement, du logement et de l’énergie (6), le cas échéant, une copie de l’autorisation de construire;
+c) les plans du logement tels qu’autorisés par le département du territoire (8), le cas échéant, une copie de l’autorisation de construire;
 d) pour les logements en propriété par étage, le cahier de répartition des locaux établi par le géomètre;
 e) le projet d’acte d’achat;
 f) pour les maisons individuelles à construire, le projet d’acte d’achat du terrain avec devis et description détaillés des travaux;
@@ -145,7 +144,7 @@ d) pour les logements qui n’étaient pas construits lors de la demande prélim
 e) une copie des accords de consolidation des prêts hypothécaires;
 f) s’il y a lieu, un plan financier définitif complet, daté et signé, sur formulaire établi par l’autorité compétente;
 g) pour les maisons individuelles, l’attestation de conformité au sens de l’article 7 de la loi sur les constructions et les installations diverses, du 14 avril 1988; (2)
-h) une attestation certifiée conforme de l'office du registre foncier et de la mensuration officielle (6) concernant l’état de propriété et l’état des gages immobiliers;(5)
+h) une attestation certifiée conforme de l'office du registre foncier (8) concernant l’état de propriété et l’état des gages immobiliers;(5)
 i) en cas de modification survenue depuis la demande préliminaire, tous les documents utiles concernant l’identité du propriétaire, son domicile légal, le nombre de personnes
 composant le groupe familial, le revenu brut et la fortune nette;
 j) tous les autres documents requis par l’autorité compétente et nécessaires à son examen final
@@ -198,6 +197,7 @@ Entrée en vigueur
 29.05.2013
 15.05.2014
 25.06.2014
+15.11.2018
 
 28.02.2006
 01.09.2010
@@ -206,6 +206,7 @@ Entrée en vigueur
 05.06.2013
 15.05.2014
 02.07.2014
+15.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (21/2c, 25/2g)
@@ -215,3 +216,4 @@ Modifications :
 5. n.t. : 10/1, 25/2h
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 21/2c, 25/2h)
 7. n.t. : 20
+8. n.t. : rectification selon 7C/1, B 2 05 (10/1, 21/2c, 25/2h)
