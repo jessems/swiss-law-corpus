@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "813.120"
 title: "Regolamento concernente l’esercizio di un’attività sanitaria da parte degli operatori sanitari"
 lang: "it"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/131997/it"
+version: "2018-11-16"
+source: "https://www.lexfind.ch/tolv/132000/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23501"
 format: "pdf"
 ---
@@ -118,13 +118,30 @@ c) chiropratico: attestazione del superamento della prima parte dell’esame fed
 d) osteopata: attestazione del superamento del primo esame CDS.
 b) Naturopati e terapisti complementari
 con diploma federale
-1Lo svolgimento dei due anni di pratica nell’ambito del percorso formativo per ottenere
-Art. 6
-il diploma federale di naturopata e il diploma federale di terapista complementare è possibile una
-volta ottenuto il certificato settoriale della corrispondente organizzazione del mondo del lavoro e
-alle dipendenze di un naturopata o terapista complementare con diploma federale oppure di un
-terapista complementare autorizzato dal Cantone ai sensi dell’art. 63 e segg. della legge sanitaria.
-2La verifica dei requisiti di cui al cpv. 1 incombe al datore di lavoro.
+1Lo svolgimento del periodo di pratica professionale sotto supervisione/mentorato
+Art. 61
+nell’ambito del percorso formativo per ottenere il diploma federale di naturopata e il diploma
+federale di terapista complementare è possibile una volta ottenuto il certificato settoriale della
+corrispondente organizzazione del mondo del lavoro.
+2I periodi di pratica in vista dell’ottenimento del certificato settoriale e di pratica professionale sotto
+supervisione/mentorato nell’ambito del percorso formativo per ottenere il diploma federale di
+naturopata e il diploma federale di terapista complementare possono essere svolti alle dipendenze
+di una struttura o servizio sanitari autorizzati o di una delle seguenti figure professionali autorizzate
+all’esercizio della professione sotto la propria responsabilità:
+a) naturopata con diploma federale;
+b) terapista complementare con diploma federale;
+c) terapista complementare autorizzato dal Cantone ai sensi dell’art. 63 e segg. della Legge
+sanitaria;
+d) un altro operatore sanitario autorizzato al libero esercizio dal Cantone.
+1
+
+2
+
+Art. modificato dal R 14.11.2018; in vigore dal 16.11.2018 - BU 2018, 420.
+
+813.120
+3La verifica dei requisiti di cui al cpv. 1 incombe al datore di lavoro.
+
 Limiti di competenza
 1Ogni operatore sanitario è tenuto a rispettare i limiti di competenza di cui all’art. 64
 Art. 7
@@ -134,11 +151,7 @@ a) non può utilizzare apparecchiature radiografiche né effettuare un’anestes
 b) non può eseguire terapie parodontologiche in presenza di parodontiti gravi;
 c) per quanto riguarda i pazienti a rischio deve concordare il trattamento con il dentista.
 3La levatrice sottostà inoltre ai limiti di cui all’art. 63e della legge sanitaria.
-2
-
-813.120
 4Il naturopata e il terapista complementare con diploma federale sottostanno agli obblighi e limiti di
-
 cui all’art. 63b della legge sanitaria, ritenuto che il naturopata con diploma federale in medicina
 tradizionale cinese MTC è autorizzato d’ufficio ad eseguire le punzioni richieste dall’agopuntura.
 Entrata in vigore
