@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170792/fr"
+version: "2018-11-17"
+source: "https://www.lexfind.ch/tolv/170793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -99,8 +99,8 @@ Art. 13 Directeur
 1 Le directeur de l'établissement doit posséder les compétences professionnelles et l'expérience requises et attestées pour la fonction.
 2 Il est responsable de la gestion organisationnelle, administrative et financière de l'établissement et répond de celle-ci devant la personne morale qui détient l'autorisation d'exploitation.
 Art. 14 Médecin répondant
-1 Le médecin répondant de l'établissement doit être au bénéfice d'un droit de pratique dans le canton et posséder une formation en gérontologie et/ou en soins palliatifs et/ou une
-expérience équivalente
+1 Le médecin répondant de l’établissement doit être au bénéfice d’un droit de pratiquer dans le canton et posséder une formation en gérontologie et/ou en soins palliatifs et/ou une
+expérience équivalente.(6)
 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
 a) organiser, en collaboration directe avec le directeur de l'établissement et l'infirmier-chef, le service médical, les mesures préventives et les soins, y compris les soins palliatifs;
 b) s'assurer que les résidants bénéficient en tout temps de la prise en charge que leur état de santé requiert et exercent librement le droit de faire appel au médecin de leur choix.
@@ -291,12 +291,14 @@ Entrée en vigueur
 15.05.2014
 18.03.2016
 04.09.2018
+21.09.2018
 
 01.01.2011
 23.03.2013
 15.05.2014
 14.05.2016
 04.09.2018
+17.11.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (38/2)
@@ -304,3 +306,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 4. n. : 42/8; a. : 17/3 (d. : 17/4 >> 17/3)
 5. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+6. n.t. : 14/1
