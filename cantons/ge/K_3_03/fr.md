@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178709/fr"
+version: "2018-11-17"
+source: "https://www.lexfind.ch/tolv/178710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -71,9 +71,7 @@ Art. 7 Compétences
 1 Dans le cadre de son mandat, la commission de surveillance exerce d'office ou sur requête les attributions suivantes :
 a) elle instruit en vue d'un préavis ou d'une décision les cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, concernant les professionnels de la santé et les
 institutions de santé, ainsi que les cas de violation des droits des patients;(6)
-b) elle fonctionne comme organe de recours contre les amendes infligées par le médecin cantonal et le pharmacien cantonal concernant les professionnels de la santé et les
-institutions de santé;(1)
-c) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé, du 7 avril 2006. (6)
+b) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé, du 7 avril 2006. (11)
 2 En cas de concours d'application entre les prescriptions légales régissant les professions de la santé et les institutions de la santé et la loi sur l'information du public, l'accès aux
 documents et la protection des données personnelles, du 5 octobre 2001, le président de la commission de surveillance statue sur l'ensemble des griefs et prétentions fondés sur l'une
 ou l'autre de ces lois selon les dispositions de procédure de la présente loi. Les compétences de la commission chargée de statuer sur les demandes de levée du secret professionnel,
@@ -93,18 +91,19 @@ particuliers.
 Art. 9 Qualité de partie
 Le patient qui saisit la commission de surveillance, la personne habilitée à décider des soins en son nom, le professionnel de la santé ou l'institution de santé mis en cause ont la
 qualité de partie.
-
 Art. 10 Bureau
 1 La commission de surveillance constitue en son sein un bureau de 5 membres, dont le médecin cantonal et le pharmacien cantonal, chargé de l’examen préalable des plaintes,
+
 dénonciations et dossiers dont elle s’est saisie d’office.(7)
-2 Le bureau peut décider :
-a) d'un classement immédiat;
-b) de l'envoi du dossier en médiation;
-c) de l'envoi du dossier pour instruction à une sous-commission conformément au chapitre IV du titre III de la présente loi.
-3 La commission de surveillance confirme l’ouverture d’une procédure au médecin cantonal ou au pharmacien cantonal ou en informe le vétérinaire cantonal en lui transmettant copie
-de la plainte ou de la dénonciation, eu égard à leurs compétences respectives.(7)
-4 Si un intérêt public le justifie, il peut également informer la direction d’une institution de santé de l’ouverture d’une procédure concernant l’un de ses employés et lui transmettre copie
-de la plainte ou de la dénonciation.
+2 Lorsqu’il est saisi d’une plainte, le bureau peut décider :
+a) d’un classement immédiat;
+b) de l’ouverture d’une procédure dans les cas présentant un intérêt public prépondérant justifiant une instruction par une sous-commission;
+c) dans tous les autres cas, d’un renvoi en médiation. En cas de refus ou d’échec de la médiation, le bureau ouvre une procédure. (11)
+3 Lorsque le bureau est saisi d’une dénonciation, il peut soit classer immédiatement l’affaire, soit ouvrir une procédure dont l’instruction est confiée à une sous-commission. (11)
+4 La commission de surveillance confirme l’ouverture d’une procédure au médecin cantonal ou au pharmacien cantonal ou en informe le vétérinaire cantonal en lui transmettant copie
+de la plainte ou de la dénonciation, eu égard à leurs compétences respectives.(11)
+5 Si un intérêt public le justifie, il peut également informer la direction d’une institution de santé de l’ouverture d’une procédure concernant l’un de ses employés et lui transmettre copie
+de la plainte ou de la dénonciation.(11)
 Art. 11 Procédure abusive
 1 La procédure devant la commission de surveillance ainsi que la médiation sont gratuites.
 2 La commission de surveillance peut toutefois mettre un émolument à charge de la partie qui agit de manière téméraire ou de celui ou celle qui fait un emploi abusif des procédures.
@@ -124,16 +123,18 @@ Le bureau peut également classer les dénonciations manifestement mal fondées,
 commission de surveillance. Il en informe le dénonciateur par simple avis. Il détermine s'il y a lieu d'informer les personnes mises en cause de la dénonciation et de son classement.
 
 Chapitre III Médiation
-Art. 16 Instance de médiation
-1 A moins qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la commission de surveillance, le bureau peut proposer aux parties de résoudre à l'amiable leur litige
-grâce au concours d'un médiateur figurant sur la liste des médiateurs agréés par le Conseil d'Etat.
-2 Le médiateur communique au mis en cause copie de la plainte et convoque les parties qui sont tenues de comparaître personnellement. Il les informe qu'elles ont un délai de 3 mois
-pour négocier un protocole d'accord.
-3 En cas d'accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau. Dans le cas contraire, le médiateur informe le bureau de l'échec
-de la médiation.
-4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle‑ci, aucune des parties ne peut
-se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l'apport de son dossier.
-5 Si l'intérêt public l'exige, le bureau peut mettre un terme à la médiation et instruire le dossier conformément au chapitre IV du titre III de la présente loi. (6)
+Art. 16(11) Instance de médiation
+1 Dans les affaires ne présentant pas un intérêt public prépondérant justifiant d’emblée une instruction, le bureau propose aux parties de résoudre à l’amiable leur litige grâce au
+concours d’un médiateur figurant sur la liste des médiateurs agréés par le Conseil d’Etat.
+2 Les sous-commissions visées à l’article 17 peuvent également, en cours d’instruction, proposer une médiation aux parties.
+3 Lorsque la médiation est proposée par le bureau, le médiateur communique au mis en cause copie de la plainte. Dans tous les cas, il convoque les parties qui sont tenues de
+comparaître personnellement. Il les informe qu’elles ont un délai de 3 mois pour négocier un protocole d’accord.
+4 En cas d’accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau ou à la sous-commission précédemment chargée de l’instruction.
+Dans le cas contraire, le médiateur informe le bureau ou la sous-commission de l’échec de la médiation.
+5 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l’exercice de la médiation. Quelle que soit l’issue de celle‑ci, aucune des parties ne peut
+se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l’apport de son dossier.
+6 Si un intérêt public l’exige, le bureau ou la sous-commission précédemment chargée de l’instruction peut mettre un terme à la médiation et instruire le dossier conformément au
+chapitre IV du titre III.
 
 Chapitre IV Sous-commissions et commission plénière
 Art. 17 Instruction
@@ -175,9 +176,9 @@ Art. 22 Recours
 1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours à la chambre administrative de la Cour de
 justice(5), laquelle a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a
 ainsi accès.(2)
+
 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
 3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de
-
 santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la chambre administrative de la Cour de justice (5) doit
 inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
 [Art. 23, 24, 25, 26, 27, 28, 29, 30] (6)
@@ -185,9 +186,9 @@ inviter le préposé cantonal à la protection des données et à la transparenc
 Titre IV Dispositions finales et transitoires
 Art. 31 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
-Art. 32 Evaluation
-Les effets de la présente loi sont évalués par une instance extérieure. Tous les 2 ans, le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette
-évaluation.
+Art. 32(11) Evaluation
+Les effets de la présente loi sont évalués par une instance extérieure 3 ans après l’entrée en vigueur des modifications du 21 septembre 2018. Le Conseil d’Etat présente au Grand
+Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 33 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 34 Dispositions transitoires
@@ -232,11 +233,13 @@ Entrée en vigueur
 15.05.2014
 15.10.2015
 04.09.2018
+21.09.2018
 
 10.05.2014
 15.05.2014
 19.12.2015
 04.09.2018
+17.11.2018
 
 Modifications :
 1. n.t. : 7/1b, 19
@@ -252,3 +255,6 @@ a. : 1/3, 7/1c, 7/1d, 7/1e, 7/1f ( d. : 7/1g >> 7/1c), 10/2d, 18/2d, chap. V du 
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 9. a. : 4/1 (d. : 4/2-4 >> 4/1-3)
 10. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+11. n. : (d. : 10/3-4 >> 10/4-5) 10/3;
+n.t. : 10/2, 16, 32;
+a. : 7/1b (d. : 7/1c >> 7/1b)
