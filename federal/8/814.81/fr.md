@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181101-fr-pdf-a.pdf"
+version: "2018-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er novembre 2018)
+du 18 mai 2005 (Etat le 20 novembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -8597,33 +8597,27 @@ des substances stables dans l’air (annexe 1.5).
 d’employer des générateurs d’aérosol qui contiennent l’une des substances suivantes:
 a.
 
-du chlorure de vinyle, ou
-
-b.
-
-des bases ou des acides en phase liquide ou des solvants, et qui doivent, en
-vertu de l’annexe III de la directive 67/548/CEE147 ou de l’annexe III du
-règlement (CE) no 1272/2008148 porter l’une des mentions suivantes:
-
 146
+
+du chlorure de vinyle, ou
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
 selon le ch. 3 de l’annexe à l’O du 16 déc. 2016 sur les denrées alimentaires et les objets
-usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283).
-147 Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des
-dispositions législatives, réglementaires et administratives relatives à la classification,
+usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283). Erratum du 20 nov. 2018
+(RO 2018 4093).
 
 125
 
 814.81
+b.
 
 Protection de l’équilibre écologique
 
-1.
-2.
-
-R23, R26,
-H330, H331.
+des bases ou des acides en phase liquide ou des solvants, et qui doivent, en
+vertu de l’annexe III de la directive 67/548/CEE147 ou de l’annexe III du
+règlement (CE) no 1272/2008148 porter l’une des mentions suivantes:
+1. R23, R26,
+2. H330, H331.
 
 2bis Il est interdit de remettre au grand public des générateurs d’aérosols s’ils contiennent des bases ou des acides en phase liquide ou des solvants, et qui doivent, en
 vertu de l’annexe III de la directive 67/548/CEE ou de l’annexe III du règlement
@@ -8666,7 +8660,7 @@ ments, aux dispositifs médicaux, aux mousses de montage ni aux produits de nett
 a.
 
 selon l’état de la technique, il n’existe pas de substitut aux substances stables
-dans l’air, ni aux préparations et aux objets contenant ces substances; et que
+dans l’air, ni aux préparations et aux objets contenant ces substances, et que
 
 b.
 
@@ -8674,14 +8668,10 @@ la quantité et le potentiel d’effet de serre des substances stables dans l’
 auxquelles il est fait recours ne dépassent pas ce qui est nécessaire selon
 l’état de la technique pour atteindre le but visé.
 
-2 Après entente avec l’OFSP, l’OFEV peut octroyer à un fabricant, sur demande
+147
 
-motivée, une dérogation temporaire aux interdictions au sens du ch. 2, al. 1, let. b, si:
-a.
-
-selon l’état de la technique, il n’existe pas de substitut aux substances stables
-dans l’air, ni aux préparations et aux objets contenant ces substances; et que
-
+Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des
+dispositions législatives, réglementaires et administratives relatives à la classification,
 l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1;
 modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
 148 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16.12.2008 relatif
@@ -8693,9 +8683,17 @@ ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim).
 
 O sur la réduction des risques liés aux produits chimiques
 
-b.
-
 814.81
+
+2 Après entente avec l’OFSP, l’OFEV peut octroyer à un fabricant, sur demande
+
+motivée, une dérogation temporaire aux interdictions au sens du ch. 2, al. 1, let. b, si:
+a.
+
+selon l’état de la technique, il n’existe pas de substitut aux substances stables
+dans l’air, ni aux préparations et aux objets contenant ces substances, et que
+
+b.
 
 la quantité et le potentiel d’effet de serre des substances stables dans l’air
 auxquelles il est fait recours ne dépassent pas ce qui est nécessaire selon
@@ -8703,7 +8701,7 @@ l’état de la technique pour atteindre le but visé.
 
 3 L’interdiction de remise au grand public au sens du ch. 2, al. 3, ne s’applique pas
 
-aux générateurs d’aérosol qui sont mentionnés à l’art. 8, al. 1, let. a, de la directive
+aux générateurs d’aérosol qui sont mentionnés à l’art. 8, par. 1bis, de la directive
 75/324/CEE du Conseil du 20 mai 1975 concernant le rapprochement des législations des Etats membres relatives aux générateurs d’aérosols149 et qui remplissent
 les exigences définies dans cet article.
 
