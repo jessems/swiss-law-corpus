@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181101-de-pdf-a.pdf"
+version: "2018-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. November 2018)
+vom 18. Mai 2005 (Stand am 20. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -5491,7 +5491,9 @@ d.
 
 Duftstoffe.
 
-3bis Soweit eine INCI-Bezeichnung110 existiert, sind Konservierungsmittel entsprechend dieser anzugeben.
+3bis Soweit eine INCI-Bezeichnung110 existiert, sind Konservierungsmittel entspre-
+
+chend dieser anzugeben.
 110
 
 76
@@ -8344,8 +8346,10 @@ a.
 
 Vinylchlorid enthalten; oder
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6161). Bereinigt gemäss Anhang Ziff. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
+gemäss Anhang Ziff. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
+16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283). Die Berichtigung vom
+20. Nov. 2018 betrifft nur den französischen und den italienischen Text (AS 2018 4093).
 
 121
 
@@ -8442,7 +8446,7 @@ Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten
 
 3 Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt
 
-nicht für Aerosolpackungen, die in Artikel 8 Absatz 1 Buchstabe a der Richtlinie
+nicht für Aerosolpackungen, die in Artikel 8 Absatz 1a der Richtlinie
 75/324/EWG152 genannt sind und die den dort aufgeführten Anforderungen entsprechen.
 
 4
