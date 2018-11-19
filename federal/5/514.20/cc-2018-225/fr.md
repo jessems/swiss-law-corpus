@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/225"
 title: "Ordonnance du DDPS du 26 mars 2018 sur l'acquisition, l'utilisation et la mise hors service du matériel (Ordonnance du DDPS sur le matériel, OMat)"
 short: "OMat"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20180501-fr-pdf-a.pdf"
+version: "2018-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20181120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20181120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ du matériel
 514.20
 
 (Ordonnance du DDPS sur le matériel, OMat)
-du 26 mars 2018 (Etat le 1er mai 2018)
+du 26 mars 2018 (Etat le 20 novembre 2018)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -204,6 +204,12 @@ il prépare le cas échéant:
 4. le plan d’exploitation pour les systèmes informatiques,
 5. le rapport de sécurité ou le plan de sécurité de l’information conformément au niveau attribué par le service chargé de la sécurité des informations et des objets (SIO);
 
+3
+
+514.20
+
+Equipement militaire
+
 d.
 
 il évalue les conséquences sur l’organisation de l’armée, l’immobilier, le
@@ -214,11 +220,6 @@ l’armée;
 e.
 
 il déclare le matériel adapté à l’usage de la troupe.
-3
-
-514.20
-
-Equipement militaire
 
 2 Les exigences tiennent compte de la nature et de la complexité du matériel ou du
 
@@ -333,8 +334,8 @@ Art. 12
 
 Maturité d’acquisition
 
-La maturité d’acquisition est déclarée par armasuisse dès lors que le service demandeur a rempli les obligations définies aux art. 3 et 10 et que les conditions ci-après
-sont remplies:
+La maturité d’acquisition est déclarée par armasuisse dès lors que le service demandeur a rempli les obligations définies aux art. 3 et 9 et que les conditions ci-après
+sont remplies:3
 a.
 
 le mandat d’acquisition est établi ou la décision concernant le type de matériel est prise;
@@ -353,6 +354,17 @@ Art. 13
 2 Le Groupement Défense peut attribuer la gestion de systèmes informatiques à la
 
 Base d’aide au commandement.
+
+3
+
+Erratum du 20 nov. 2018 (RO 2018 4091).
+
+5
+
+514.20
+
+Equipement militaire
+
 3 La gestion du matériel de l’armée comprend:
 
 a.
@@ -362,11 +374,6 @@ la responsabilité du système;
 b.
 
 l’ensemble des processus logistiques.
-5
-
-514.20
-
-Equipement militaire
 
 Section 5
 
@@ -438,7 +445,6 @@ l’armée et de son matériel. Elle est accessible aux personnes intéressées.
 conservation et la maintenance professionnelles ainsi que la gestion scientifique des
 objets et des documents de la collection. Il détermine également les conditions de
 remise d’objets et de documents à des musées reconnus sur le plan national.
-
 6
 
 O du DDPS sur le matériel
@@ -471,7 +477,7 @@ conformément à la version de la méthode de gestion de projet HERMES valable
 pour l’administration générale de la Confédération.
 2 Pour autant qu’il soit le service d’achat central responsable de l’acquisition de
 
-biens et services au sens de l’Org-OMP3, armasuisse peut, en vertu des art. 12 à 14
+biens et services au sens de l’Org-OMP4, armasuisse peut, en vertu des art. 12 à 14
 Org-OMP, octroyer une délégation pour des acquisitions d’une valeur inférieure à la
 valeur seuil aux offices qui en font la demande.
 3 Les délégations supplémentaires pour des acquisitions liées à un projet sont réser-
@@ -495,15 +501,15 @@ Art. 22
 Dispositions finales
 Abrogation d’un autre acte
 
-L’ordonnance du DDPS du 6 décembre 2007 sur le matériel de l’armée4 est abrogée.
+L’ordonnance du DDPS du 6 décembre 2007 sur le matériel de l’armée5 est abrogée.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2018.
 
-3
 4
+5
 
 RS 172.056.15
 [RO 2007 6801, 2008 547, 2009 3547, 2010 6099 ch. I 3]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/225"
 title: "Verordnung des VBS vom 26. März 2018 über die Beschaffung, die Nutzung und die Ausserdienststellung von Material (Materialverordnung VBS, MatV)"
 short: "MatV"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20180501-de-pdf-a.pdf"
+version: "2018-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20181120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20181120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ die Ausserdienststellung von Material
 514.20
 
 (Materialverordnung VBS, MatV)
-vom 26. März 2018 (Stand am 1. Mai 2018)
+vom 26. März 2018 (Stand am 20. November 2018)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -322,7 +322,7 @@ Art. 12
 
 Beschaffungsreife
 
-Die armasuisse erklärt die Beschaffungsreife, wenn die Bedarfsstelle ihren Verpflichtungen nach den Artikeln 3 und 9 nachgekommen ist und die folgenden Bedingungen erfüllt sind:
+Die armasuisse erklärt die Beschaffungsreife, wenn die Bedarfsstelle ihren Verpflichtungen nach den Artikeln 3 und 9 nachgekommen ist und die folgenden Bedingungen erfüllt sind:3
 a.
 
 Der Zuschlag beziehungsweise der Typenentscheid ist erfolgt.;
@@ -340,6 +340,16 @@ Art. 13
 Systeme zur Verwaltung zuweisen.
 3 Die Verwaltung des Armeematerials umfasst:
 
+3
+
+Die Berichtigung vom 20. Nov. 2018 betrifft nur den französischen Text (AS 2018 4091).
+
+5
+
+514.20
+
+Militärische Ausrüstung
+
 a.
 
 die Systemverantwortung;
@@ -347,11 +357,6 @@ die Systemverantwortung;
 b.
 
 sämtliche logistischen Prozesse.
-5
-
-514.20
-
-Militärische Ausrüstung
 
 5. Abschnitt: Ausserdienststellung
 Art. 14
@@ -417,13 +422,14 @@ stände und Dokumente, welche die technische und die historische Entwicklung der
 Armee und ihrer Ausrüstung nachvollziehbar darstellen. Sie ist interessierten Personen zugänglich.
 2 Der Chef oder die Chefin der Armee regelt im Einvernehmen mit dem Rüstungs-
 
-chef oder der Rüstungschefin die fachgerechte Auswahl, Aufbewahrung und Instandhaltung sowie die wissenschaftliche Betreuung der Gegenstände und der Dokumente der Sammlung. In dieser Regelung werden auch die Voraussetzungen zur
-Abgabe von Gegenständen und Dokumenten an anerkannte nationale Museen festgelegt.
-6
+chef oder der Rüstungschefin die fachgerechte Auswahl, Aufbewahrung und In6
 
 Materialverordnung VBS
 
 514.20
+
+standhaltung sowie die wissenschaftliche Betreuung der Gegenstände und der Dokumente der Sammlung. In dieser Regelung werden auch die Voraussetzungen zur
+Abgabe von Gegenständen und Dokumenten an anerkannte nationale Museen festgelegt.
 
 6. Abschnitt: Schutz und Behandlung von Armeematerial
 Art. 18
@@ -442,7 +448,7 @@ Beschaffung
 1 Die Ämter führen komplexe Beschaffungen als Projekte durch und wenden dabei
 
 die Projektmanagementmethode HERMES in der für die allgemeine Bundesverwaltung geltenden Version an.
-2 Soweit die armasuisse gestützt auf die Org-VöB3 als zentrale Beschaffungsstelle
+2 Soweit die armasuisse gestützt auf die Org-VöB4 als zentrale Beschaffungsstelle
 für die Beschaffung von Gütern und Dienstleistungen zuständig ist, kann sie den
 Ämtern auf deren Antrag hin nach Artikel 12–14 Org-VöB für Beschaffungen
 unterhalb des Schwellenwerts eine Beschaffungsdelegation erteilen.
@@ -460,29 +466,38 @@ Ausserdienststellung
 
 Nicht mehr benötigtes Material wird durch die Ämter verkauft oder entsorgt.
 
-5. Kapitel: Schlussbestimmungen
-Art. 22
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung des VBS vom 6. Dezember 20074 über das Armeematerial wird
-aufgehoben.
-Art. 23
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Mai 2018 in Kraft.
-3
 4
 
 SR 172.056.15
-[AS 2007 6801, 2008 547, 2009 3547, 2010 6099 Ziff. I 3]
 
 7
 
 514.20
 
 Militärische Ausrüstung
+
+5. Kapitel: Schlussbestimmungen
+Art. 22
+
+Aufhebung eines anderen Erlasses
+
+Die Verordnung des VBS vom 6. Dezember 20075 über das Armeematerial wird
+aufgehoben.
+Art. 23
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 2018 in Kraft.
+
+5
+
+8
+
+[AS 2007 6801, 2008 547, 2009 3547, 2010 6099 Ziff. I 3]
+
+514.20
+
+Materialverordnung VBS
 
 Anhang
 (Art. 8 Abs. 2)
@@ -577,24 +592,16 @@ Meilenstein 40: Entscheid über die Freigabe der Einführung.
 Projektphase «Einführung» von Meilenstein 40 bis Meilenstein 50: Aktivieren von System und Material, Einsatz- und Ausbildungsorganisation, Systembewirtschaftung und Betriebsorganisation. Zuständig für die Führung der
 Phase Einführung ist die armasuisse.
 
-8
-
-Materialverordnung VBS
-
-514.20
-
 1.11
 
 Meilenstein 45: Entscheid über die Einsatzfähigkeit durch die Bedarfsstelle.
-
-1.12
-
-Meilenstein 50: Übergabe an die Bedarfsstelle. Projektabschluss und Auflösen der Projektorganisation.
-
 9
 
 514.20
+1.12
 
 10
 
 Militärische Ausrüstung
+
+Meilenstein 50: Übergabe an die Bedarfsstelle. Projektabschluss und Auflösen der Projektorganisation.
