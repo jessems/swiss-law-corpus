@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/225"
 title: "Ordinanza del DDPS del 26 marzo 2018 sugli acquisti, l'utilizzazione e la messa fuori servizio di materiale (Ordinanza del DDPS sul materiale, OMAT-DDPS)"
 short: "OMAT-DDPS"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20180501-it-pdf-a.pdf"
+version: "2018-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20181120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20181120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di materiale
 514.20
 
 (Ordinanza del DDPS sul materiale, OMAT-DDPS)
-del 26 marzo 2018 (Stato 1° maggio 2018)
+del 26 marzo 2018 (Stato 20 novembre 2018)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -333,7 +333,10 @@ Art. 12
 Maturità per l’acquisto
 
 Armasuisse dichiara la maturità per l’acquisto se il servizio richiedente ha adempiuto ai suoi obblighi secondo gli articoli 3 e 9 e se sono adempiute le condizioni
-seguenti:
+seguenti:3
+
+3
+
 a.
 
 l’aggiudicazione o la scelta del modello è avvenuta;
@@ -342,6 +345,8 @@ b.
 
 sono disponibili offerte vincolanti o sono stati conclusi gli accordi necessari
 con il fornitore.
+
+La correzione del 20 nov. 2018 concerne soltanto il testo francese (RU 2018 4091).
 
 5
 
@@ -465,7 +470,7 @@ fine il metodo di gestione di progetti HERMES nella versione valevole per
 l’amministrazione generale della Confederazione.
 2 Nella misura in cui è competente quale servizio d’acquisto centrale per l’acquisto
 
-di beni e prestazioni ai sensi dell’OOAPub3, armasuisse può delegare agli uffici, su
+di beni e prestazioni ai sensi dell’OOAPub4, armasuisse può delegare agli uffici, su
 richiesta di quest’ultimi conformemente agli articoli 12–14 OOAPub, la competenza
 in materia di acquisti per acquisti inferiori al valore soglia.
 3 Sono fatte salve deleghe in materia di acquisti più estese e inerenti a progetti.
@@ -481,7 +486,7 @@ Messa fuori servizio
 
 Gli uffici vendono o eliminano il materiale non più necessario.
 
-3
+4
 
 RS 172.056.15
 
@@ -496,14 +501,14 @@ Art. 22
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DDPS del 6 dicembre 20074 sul materiale dell’esercito è abrogata.
+L’ordinanza del DDPS del 6 dicembre 20075 sul materiale dell’esercito è abrogata.
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2018.
 
-4
+5
 
 8
 
