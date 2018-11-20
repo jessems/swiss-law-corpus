@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.24"
 title: "Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63983/fr"
+version: "2018-11-21"
+source: "https://www.lexfind.ch/tolv/63984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12228"
 format: "pdf"
 ---
@@ -19,10 +19,9 @@ concernant la formation de Designer dipl. ES, orientation
 Design de produit, spécialisation Objets horlogers
 
 Etat au
-er
-1 août 2013
+21 novembre 2018
 
-Le conseiller d'Etat, cheffe du Département de l'éducation, de la culture et des
+Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
 20021);
@@ -114,7 +113,7 @@ Organisation de la formation
 Lieu des cours,
 stages
 
-Art. 7
+Art. 74)
 
 1
 
@@ -126,16 +125,17 @@ Ils peuvent être dispensés dans d'autres établissements si des besoins
 spécifiques en infrastructures l'imposent.
 3
 
-Un stage en entreprise fait partie intégrante du plan d'études détaillé. Ce
-stage se déroule dans une entreprise horlogère disposant d'un département de
-design horloger ou dans une agence de design horloger, en Suisse ou à
-l'étranger. Ce stage fait l'objet d'une évaluation notée.
+Un stage en entreprise fait partie intégrante du plan d’études détaillé et est
+considéré comme une branche à part entière. Ce stage se déroule dans une
+entreprise horlogère disposant d’un département de design horloger ou dans
+une agence de design horloger, en Suisse ou à l’étranger. Ce stage fait l’objet
+d’une évaluation notée.
 4
 
 Les modalités du stage en entreprise sont fixées dans des directives arrêtées
 par la direction de l'EAA.
 Début, durée et
-Art. 8
+Art. 85)
 mode de formation
 
 1
@@ -145,8 +145,10 @@ La formation débute à la rentrée scolaire d'août.
 2
 
 La durée de la formation s'étend sur deux années scolaires découpées en
-quatre semestres auxquels s'ajoutent douze semaines consacrées à l'examen
-de diplôme.
+quatre semestres, selon le « plan d’études détaillé: calendrier semestriel » de
+l’EAA, qui comprend un stage de neuf semaines qui suit la fin du 2e semestre
+et douze semaines consacrées à l'examen de diplôme qui suivent le 4e
+semestre.
 3
 
 A l'exception du stage en entreprise, la formation se déroule en école à plein
@@ -155,18 +157,23 @@ temps.
 
 L'enseignement est dispensé selon un mode de cours continus constitués de
 composantes théoriques et de composantes pratiques.
+4)
+5)
+
+2
+
+Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
+Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
+
+414.110.24
 Filière, orientation,
 spécialisation et
 plan d'études
 détaillé
 
-2
-
 Art. 9 1La filière de formation proposée débouche sur une formation
 professionnelle supérieure de "Designer diplômée ES" / "Designer diplômé
 ES", orientation "Design de produit", spécialisation "Objets horlogers".
-
-414.110.24
 2
 
 Un plan d'études détaillé fixe les branches enseignées et précise pour
@@ -231,16 +238,15 @@ Art. 13 Au terme de chaque semestre et dans chaque branche, une moyenne
 semestrielle de branche est calculée sur la base des notes obtenues durant le
 semestre.
 
+3
+
+414.110.24
 Moyenne générale Art. 14 1Au terme de chaque semestre, une moyenne générale semestrielle
 semestrielle de
 de toutes les branches est calculée sur la base des moyennes semestrielles
 toutes les
 de branche.
 branches
-
-3
-
-414.110.24
 2
 
 La moyenne générale semestrielle de toutes les branches s'obtient en
@@ -268,7 +274,8 @@ NEA : note de l'examen de fin d'année dans la branche "Atelier central"
 Dans la branche "Atelier central", cinq notes au minimum sont requises en
 plus de la note de l'examen de fin d'année.
 Moyenne générale Art. 16 1Au terme de chaque année (fin des semestres 2 et 4), une moyenne
-annuelle de toutes générale annuelle de toutes les branches est calculée sur la base des
+annuelle de toutes
+générale annuelle de toutes les branches est calculée sur la base des
 les branches
 
 moyennes annuelles de branche.
@@ -305,21 +312,32 @@ Les promotions sont annuelles (fin des semestres 2 et 4).
 
 Conditions de
 promotion
+annuelle
 
-Art. 18 Pour être promus, les étudiants doivent satisfaire aux conditions
+Art. 186) 1Pour être promus, les étudiants doivent satisfaire aux conditions
 cumulatives suivantes:
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
 moins;
+
+6)
+
+4
+
+Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
+
+414.110.24
 b) obtenir une moyenne annuelle dans la branche "Atelier central" de 4.0 au
 moins;
 c) ne pas avoir plus de deux moyennes annuelles de branche inférieures à
 4.0;
 d) la somme des écarts entre les différentes moyennes annuelles de branche
 insuffisantes et 4.0 doit être inférieure ou égale à 2.0.
+2
 
-4
-
-414.110.24
+En sus de ces conditions de promotion, la promotion en deuxième année est
+acquise si le stage de neuf semaines en entreprise a été effectué dans son
+entier. Sauf circonstances particulières, l’étudiant-e qui n'a pas effectué son
+stage dans le délai ne peut poursuivre sa formation.
 Pouvoir de
 décision
 
@@ -383,7 +401,9 @@ des composantes de l'examen de diplôme. Le jury est composé de professeurs
 de l'EAA et d'experts extérieurs à l'EAA, dont au moins une personne issue de
 l'organisation compétente du monde du travail ou de l'association
 professionnelle.
+5
 
+414.110.24
 Evaluation de
 l'examen de
 diplôme
@@ -402,10 +422,6 @@ diplôme
 
 Art. 26 1L'examen de diplôme est considéré comme réussi s'il satisfait aux
 conditions cumulatives suivantes:
-
-5
-
-414.110.24
 a) la moyenne pondérée du travail de diplôme et de la présentation est de 4.0
 au moins;
 b) la moyenne pondérée de toutes les composantes de l'examen de diplôme
@@ -458,28 +474,27 @@ Conditions
 d'obtention du
 diplôme
 
-Art. 30 1Pour obtenir le diplôme, les étudiants doivent satisfaire aux
+Art. 307) 1Pour obtenir le diplôme, les étudiants doivent satisfaire aux
 conditions cumulatives suivantes:
 a) remplir les conditions de réussite de l'examen de diplôme prévues à l'article
 26 du présent règlement;
 b) être titulaire d'une certification internationale externe en anglais;
-c) avoir obtenu une moyenne générale annuelle dans la branche "Stage en
-entreprise" de 4.0 au moins.
+c) abrogée.
+7)
+
+6
+
+Teneur selon A du 21 novembre 2018 (FO 2018 N° 50) avec effet immédiat
+
+414.110.24
 2
 
 En cas de non-satisfaction à la condition b) ci-dessus, le diplôme est remis au
 moment où la certification internationale est acquise.
 3
 
-En cas de non-satisfaction à la condition c) ci-dessus, le diplôme est remis
-lorsque les étudiants sont en mesure d'attester d'une activité professionnelle
-au sein d'une entreprise horlogère disposant d'un département de design
-horloger ou d'une agence de design horloger, d'une durée équivalente au
-double du stage obligatoire en entreprise.
+Abrogé.
 
-6
-
-414.110.24
 Titre, orientation et Art. 31 1Les étudiants qui ont réuni toutes les conditions d'obtention reçoivent
 spécialisation du
 un diplôme qui les autorise à porter le titre de "Designer diplômée ES" /
@@ -499,7 +514,7 @@ TITRE VII
 Dispositions financières
 Finances d'études
 
-Art. 324) Les frais suivants sont à la charge des étudiants durant toute la
+Art. 328) Les frais suivants sont à la charge des étudiants durant toute la
 durée de la formation:
 a) taxe d'inscription;
 b) taxe d'études;
@@ -516,7 +531,7 @@ TITRE VIII
 Dispositions finales
 Voies de recours
 
-Art. 335) 1Les décisions prises en application du présent règlement peuvent
+Art. 339) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, dans les trente jours, en deux exemplaires, auprès du
 Département de l'éducation et de la famille, puis auprès du Tribunal cantonal.
 2
@@ -526,7 +541,7 @@ conclusions et les moyens de preuve éventuels.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796), s'applique pour le surplus.
+197910), s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 34 1Le présent règlement entre en vigueur au début de la rentrée scolaire
@@ -536,16 +551,15 @@ Art. 34 1Le présent règlement entre en vigueur au début de la rentrée scolai
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
 
-4)
-5)
-
-6)
+8)
 
 Teneur selon A du 25 novembre 2011 (FO 2011 N° 48) avec effet immédiat
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+10)
 RSN 152.130
+9)
 
 7
