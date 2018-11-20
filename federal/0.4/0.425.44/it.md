@@ -4,8 +4,8 @@ sr: "0.425.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/421"
 title: "Accordo del 9 aprile 2010 che istituisce il Gruppo d'interesse economico EUMETNET (con all.)"
 lang: "it"
-version: "2010-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20100409/it/xml/fedlex-data-admin-ch-eli-cc-2013-421-20100409-it-xml-2.xml"
+version: "2018-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20181121/it/xml/fedlex-data-admin-ch-eli-cc-2013-421-20181121-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,45 +13,49 @@ format: "akn"
 
 RU **2013** 2009
 
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-
 Accordo<br>che istituisce il Gruppo d’interesse economico EUMETNET
 
-Concluso a Bruxelles il 17 settembre 2009
+Concluso a Bruxelles il 17 settembre 2009<br>Adesione della Svizzera il 9 aprile 2010<br>Entrata il vigore per la Svizzera il 9 aprile 2010
 
-Adesione della Svizzera il 9 aprile 2010
-
-Entrata il vigore per la Svizzera il 9 aprile 2010
-
-(Stato 9 aprile 2010)
+(Stato 21 novembre 2018)
 
 Accordo che istituisce il Gruppo d’interesse economico EUMETNET
 
-tra i Servizi meteorologici nazionali (SMN) seguenti:
+tra i Servizi meteorologici o idrometeorologici nazionali («SMN»):
 
-- 1. SMN dell’Austria, Istituto centrale di meteorologia e geodinamica («Zentralanstalt für Meteorologie und Geodynamik»), un istituto di ricerca statale creato mediante il decreto imperiale del 23 luglio 1851 emendato dalla legge sull’organizzazione della ricerca («Forschungsorganisationsgesetz», BGBl n. 341/1981), rappresentato dal suo direttore, dottor Fritz Neuwirth, con sede sociale in Hohe Warte 38, 1190 Vienna, Austria;
-- 2. SMN del Belgio, Istituto reale di meteorologia del Belgio («Institut Royal Météorologique de Belgique»), un servizio dello Stato a gestione separata, creato mediante decreto reale del 21 dicembre 1986, con partita IVA BE0349.294.822, rappresentato dal suo direttore generale, dottor Henri Malcorps, con sede sociale in Avenue Circulaire 3, 1180 Bruxelles, Belgio;
-- 3. SMN della Danimarca, Istituto danese di meteorologia («Danmarks Meteorologiske Institut»), un’istituzione statale creata mediante decisione parlamentare del dicembre del 1989, registrata sotto il numero 1815 9104, rappresentata dal suo direttore generale, dottor Peter Aakjær, con sede sociale in Lyngbyvej 100, 2100 Copenhagen, Danimarca;
-- 4. SMN della Finlandia, Istituto finlandese di meteorologia («Ilmatieteen laitos»), creato mediante la legge sull’Istituto finlandese di meteorologia («Laki ilmatieteen laitoksesta» 22.12.1967/585), con partita IVA FI02446647, rappresentato dal suo direttore generale, professor Petteri Taalas, con sede sociale in Erik Palménin aukio 1, 00560 Helsinki, Finlandia;
-- 5. SMN della Germania, Servizio meteorologico tedesco («Deutscher Wetterdienst»), un istituto di diritto pubblico con personalità giuridica parziale, facente capo al Ministero tedesco dei trasporti, delle costruzioni e dello sviluppo urbano («Bundesministerium für Verkehr, Bau und Stadtentwicklung»), creato mediante la legge del 10 settembre 1998 sul Servizio meteorologico tedesco («Gesetz über den deutschen Wetterdienst») emendata per l’ultima volta dall’articolo 10 della legge del 29 luglio 2009 sull’istituzione di un ufficio federale per la sicurezza aerea e sulla modifica e l’adeguamento di ulteriori prescrizioni («Gesetz zur Errichtung eines Bundesaufsichtsamtes für Flugsicherung und zur Änderung und Anpassung weiterer Vorschriften»), con partita IVA DE221793973, rappresentato dal suo presidente Wolfgang Kusch, con sede sociale in Frankfurter Strasse 135, 63067 Offenbach, Germania;
-- 6. SMN della Grecia, Servizio meteorologico nazionale ellenico («Εθνική Μετεωρολογική Υπηρεσία»), un servizio statale subordinato al Ministero della difesa, creato mediante la legge 5258 dell’8 agosto 1931, operante in virtù della legge 2292 del 15 febbraio 1995 e del decreto presidenziale 161 del 3 luglio 1997, rappresentato dal suo direttore luogotenente generale (HAF) Odysseas Galanopoulos, con sede sociale in Venizelou 14, 16777 Helliniko, Atene, Grecia;
-- 7. SMN dell’Ungheria, Servizio meteorologico ungherese («Országos Meteorológiai Szolgálat»), un’istituzione centrale indipendente subordinata al Ministero dell’ambiente e della gestione delle acque, le cui attività sono regolamentate dal decreto governativo n. 277/2005. (XII. 20.), registrata sotto il numero 15311760241, rappresentata dal suo presidente, dottor László Bozó, con sede sociale in Kitaibel Pál utca 1, 1024 Budapest, Ungheria;
-- 8. SMN dell’Islanda, Ufficio meteorologico islandese («Veðurstofa Íslands»), un’istituzione statale creata mediante decisione parlamentare dell’11 giugno 2008, registrata sotto il numero 99733, rappresentata dal suo direttore generale, dottor Árni Snorrasson, con sede sociale in Bustadavegur 9, 150 Reykjavik, Islanda;
-- 9. SMN dell’Irlanda, Servizio meteorologico irlandese («Met Éireann»), una divisione del Ministero dell’ambiente, del patrimonio culturale e dell’amministrazione locale, creata mediante decisione del Servizio meteorologico del 1936 (ridistribuzione dei servizi pubblici) in virtù della legge del 1924 sui ministeri e le segreterie, trasferita al Ministero dell’ambiente e dell’amministrazione locale in virtù dello strumento statutario n. 303 del 2002, rappresentata dal suo direttore Declan Murphy, con sede sociale in Met Éireann, Glasnevin Hill, Dublino 9, Irlanda;
-- 10. SMN dell’Italia, Stato maggiore aeronautica militare – Ufficio generale spazio aereo e meteorologia/USAM, creato mediante il regio decreto n. 64 del 24 gennaio 1923, seguito dal regio decreto n. 496 del 2 aprile 1925, registrato sotto il numero 05824830961, rappresentato da Massimo Capaldo, direttore della divisione meteorologica dell’USAM incaricato del Ministro della difesa, con sede sociale in Viale dell’Università 4, 00198 Roma, Italia;
-- 11. SMN della Lettonia, Centro lettone per l’ambiente, la geologia e la meteorologia («Latvijas Vides, ģeoloģijas un meteoroloģijas centrs»), creato mediante decisione del Gabinetto dei ministri (n. 448) del 1° luglio 2009, con partita IVA LV50103237791, rappresentato dal presidente del suo consiglio di amministrazione, dottor Andris Leitass, con sede sociale in Maskavas Str. 165, Riga, 1019 Lettonia;
-- 12. SMN del Lussemburgo, Servizio meteorologico del Lussemburgo («Service météorologique de Luxembourg»), un servizio statale dell’Amministrazione della navigazione aerea, creato mediante legge del 21 dicembre 2007, rappresentato dal suo capodivisione Claude Alesch, delegato del Granducato del Lussemburgo in virtù della lettera dell’11 novembre 2003 del rappresentante permanente del Lussemburgo presso l’OMM, con sede sociale in Route de Trêves 4, 2632 Lussemburgo;
-- 13. SMN dei Paesi Bassi, Istituto reale olandese di meteorologia («Koninklijk Nederlands Meteorologisch Instituut»), un servizio del Ministero dei trasporti, delle opere pubbliche e della gestione delle acque, creato mediante decreto reale del 31 gennaio 1854, con partita IVA NL003214412B14, rappresentato dal suo direttore generale, dottor Frits J.J. Brouwer, con sede sociale in Wilhelminalaan 10, 3732 GK De Bilt, Paesi Bassi;
-- 14. SMN della Norvegia, Istituto norvegese di meteorologia («Meteorologisk institutt»), un’istituzione statale subordinata al Governo, il cui statuto giuridico e i compiti sono regolamentati dal decreto reale del 9 novembre 2005, con partita IVA NO33507704, rappresentata dal suo direttore generale, professor Anton Eliassen, con sede sociale in P.O. Box 43 Blindern, Niels Henrik Abels vei 40, 0313 Oslo, Norvegia;
-- 15. SMN della Polonia, Istituto per la meteorologia e la gestione delle acque, («Instytut Meteorologii i Gospodarki Wodnej Institut»), un’istituzione di ricerca e sviluppo creata mediante il decreto n. 338/72 del Consiglio dei ministri del 30 dicembre 1972, registrata sotto il numero 0000062756 e il numero d’identificazione fiscale 525 000 88 09, rappresentata dal suo direttore generale, professor Mieczysław S. Ostojski, con sede sociale in ul. Podleśna 61, 01-673 Varsavia, Polonia;
-- 16. SMN del Portogallo, Istituto di meteorologia («Instituto de Meteorologia»), un istituto amministrativo dello Stato creato mediante il decreto legge n. 157/2007 del 27 aprile 2007, registrato sotto il numero 6000 122 39, rappresentato dal suo presidente Adérito Vicente Serrão, con sede sociale in Rua Cao Aeroporto de Lisboa, 1749-077 Lisbona, Portogallo;
-- 17. SMN della Serbia, Servizio idrometeorologico della Repubblica di Serbia («Републички хидрометеоролошки завод Србије»), un servizio specializzato creato mediante la legge sui ministeri (Foglio ufficiale della Repubblica di Serbia, n. 19/2004 e 84/2004), registrato sotto il numero d’identificazione fiscale 102217008, rappresentato dal suo direttore Milan Dacić, con sede sociale in Kneza Viseslava 66, 11030 Belgrado, Repubblica di Serbia;
-- 18. SMN della Slovenia, Agenzia ambientale della Repubblica di Slovenia («Agencija Republike Slovenije za okolje»), un servizio del Ministero dell’ambiente e della pianificazione territoriale, creato mediante la legge che modifica la legge n. 30/2001 del 26 aprile 2001 sull’organizzazione e le competenze dei ministeri, rappresentato dal direttore della divisione meteorologica, dottor Klemen Bergant, con sede sociale in Vojkova 1B, 1000 Ljubljana, Repubblica di Slvoenia;
-- 19. SMN della Spagna, Agenzia statale per la meteorologia («Agencia Estatal de Meteorología», un servizio meteorologico statale creato mediante il decreto reale n. 186 / 2008 dell’8 febbraio 2008, pubblicato nel Bollettino ufficiale di Stato del 14 febbraio 2008, registrato sotto il numero Q-2801668-A, rappresentato dal suo presidente Francisco Cadarso González, con sede sociale in Leonardo Prieto Castro, 8, 28040 Madrid, Spagna;
-- 20. SMN della Svezia, Istituto svedese di meteorologia e idrologia («Sveriges meteorologiska och hydrologiska institut»), un’istituzione statale creata mediante l’ordinanza SFS 1918:903 del 29 ottobre 1918, con partita IVA SE202100069601, rappresentata dalla sua direttrice generale Lena Häll Eriksson, con sede sociale in 601 76 Norrköping, Svezia;
-- 21. SMN del Regno Unito, Ufficio meteorologico nazionale del Regno Unito («Met Office»), un fondo di commercio governativo creato nel 1996 mediante lo strumento statutario n. SI1996/774, con partita IVA UK888 8053 62, rappresentato dal suo direttore generale John Hirst, con sede sociale in FitzRoy Road, Exeter, EX1 3PB, Regno Unito.
+- 1. SMN dell’Austria, «Zentralanstalt für Meteorologie und Geodynamik» (ZAMG), creato mediante il decreto imperiale del 23 luglio 1851 emendato dalla legge sull’organizzazione della ricerca Forschungsorganisationsgesetz BGBl n. 341/1981, rappresentante la Repubblica d’Austria, con sede sociale in Hohe Warte 38, 1190 Vienna, Austria;
+- 2. SMN del Belgio, Istituto reale di meteorologia del Belgio («Institut Royal Météorologique de Belgique», «Koninklijk Meteorologisch Instituut»), un servizio dello Stato a gestione separata, creato mediante decreto reale del 31 luglio 1913 e modificato dal decreto reale del 31 dicembre 1986, con partita IVA BE0349.294.822, con sede sociale in Avenue Circulaire 3, 1180 Bruxelles, Belgio;
+- 3. SMN della Croazia, Istituto idrometeorologico nazionale («Državni Hidrometeorološki Zavod, DHMZ»), un organo pubblico tecnico di ricerca, creato mediante decreto governativo della Repubblica di Croazia del 27 agosto 1947, con partita IVA HR 74660437164, con sede sociale in Grič 3, 10000 Zagabria, Croazia;
+- 4. SMN di Cipro, Dipartimento di meteorologia di Cipro («Τμήμα Μετεωρολογίας της Κύπρου»), un dipartimento governativo posto sotto la responsabilità del Ministero dell’agricoltura, delle risorse rurali e dell’ambiente, creato mediante decisione del Consiglio dei ministri dell’11 novembre 1975, con partita IVA CY 90001625M, con sede sociale in Nikis Ave., 28 1086 Nicosia, Cipro;
+- 5. SMN della Repubblica Ceca, Istituto idrometeorologico ceco («Český hydrometeorologický ústav»), istituto parzialmente finanziato dallo Stato che agisce in qualità di istituzione statale, creato mediante decreto governativo n. 96/1953 del 27 novembre 1953, il cui statuto è pubblicato ed emendato dal Ministero dell’ambiente, con sede sociale in Na Šabatce 2050/17, 143 06 Praga 4 – Komořany, Repubblica Ceca;
+- 6. SMN della Danimarca, Istituto danese di meteorologia («Danmarks Meteorologiske Institut»), un’istituzione statale creata mediante decisione parlamentare del dicembre del 1989, registrata sotto il numero 1815 9104, con sede sociale in Lyngbyvej 100, 2100 Copenhagen, Danimarca;
+- 7. SMN dell’Estonia, Agenzia estone per l’ambiente («Keskkonnaagentuur»), un ente di diritto pubblico posto sotto la responsabilità del Ministero dell’ambiente, creato mediante direttiva n. 509 del Ministero dell’ambiente del 21 maggio 2013, con partita IVA EE101646790, con sede sociale in Mustamäe tee 33, 10616, Tallinn, Estonia;
+- 8. SMN della Finlandia, Istituto finlandese di meteorologia («Ilmatieteen laitos», FMI), creato mediante la legge sull’Istituto finlandese di meteorologia («Laki ilmatieteen laitoksesta») 22.12.1967/585, con partita IVA FI02446647 con sede sociale in Erik Palménin aukio 1, 00560 Helsinki, Finlandia;
+- 9. SMN della Francia, Météo-France, istituto pubblico di carattere amministrativo, creato mediante decreto n. 93-861 e modificato dal decreto n. 2016-765, con partita IVA FR03180060030, con sede sociale in 73, avenue de Paris, 94165 Saint-Mandé Cedex, Francia;
+- 10. SMN della Germania, Servizio meteorologico tedesco («Deutscher Wetterdienst», DWD), un istituto di diritto pubblico con personalità giuridica parziale, facente capo al Ministero federale per il digitale e i trasporti («Bundesministerium für Digitales und Verkehr »), creato mediante la legge del 10 settembre 1998 sul Servizio meteorologico tedesco («Gesetz über den deutschen Wetterdienst»), emendata dall’articolo 1 della prima legge modificativa del 17 luglio 2017, con partita IVA DE221793973, con sede sociale in Frankfurter Strasse 135, 63067 Offenbach, Germania;
+- 11. SMN della Grecia, Servizio meteorologico nazionale ellenico («Εθνική Μετεωρολογική Υπηρεσία»), un servizio statale subordinato al Ministero della difesa, creato mediante la legge 5258 dell’8 agosto 1931, operante in virtù della legge 2292 del 15 febbraio 1995 e del decreto presidenziale 161 del 3 luglio 1997, con sede sociale in El. Venizelou 14, 16777 Helliniko, Atene, Grecia;
+- 12. SMN dell’Ungheria, Servizio meteorologico ungherese («Országos Meteorológiai Szolgálat», OMSZ), un’istituzione centrale indipendente subordinata al Ministero dell’agricoltura, le cui attività sono regolamentate dal decreto governativo n. 277/2005. (XII. 20.), con partita IVA HU 15311760, con sede sociale in Kitaibel Pál utca 1, H-1024 Budapest, Ungheria;
+- 13. SMN dell’Islanda, Ufficio meteorologico islandese («Veðurstofa Íslands», IMO), un’istituzione statale creata mediante decisione parlamentare dell’11 giugno 2008, registrata sotto il numero 99733, con sede sociale in Bustadavegur 9, 150 Reykjavik, Islanda;
+- 14. SMN dell’Irlanda, Servizio meteorologico irlandese («Met Éireann»), una divisione del Ministero dell’alloggio, della pianificazione e degli enti pubblici territoriali con partita IVA 4000068T, creata mediante la decisione del Servizio meteorologico del 1936 (ridistribuzione dei servizi pubblici) in virtù della legge del 1924 sul «Ministers and Secretaries Act», con sede sociale in Glasnevin Hill, Dublino 9, Irlanda;
+- 15. SMN dell’Italia, Aeronautica militare – Comando delle Forze operative – Servizio meteorologico (ReMET), con sede in Viale dell’Università 4 – 00185 Roma, Italia;
+- 16. SMN della Lettonia, Centro lettone per l’ambiente, la geologia e la meteorologia («Latvijas Vides, ģeoloģijas un meteoroloģijas centrs», LEGMC), creato mediante decisione del Gabinetto dei ministri (n. 448) del 1° luglio 2009, con partita IVA LV50103237791, con sede sociale in Maskavas Str. 165, Riga, 1019 Lettonia;
+- 17. SMN del Lussemburgo, MeteoLux, un servizio statale dell’Amministrazione della navigazione aerea, creato mediante legge del 21 dicembre 2007, con partita IVA LU22209540, con sede sociale in 4, route de Trêves, 2632 Lussemburgo;
+- 18. SMN di Malta, MAMO, gestito da Malta International Airport plc in virtù dell’accordo del 25 gennaio 2002 con il Governo di Malta, con partita IVA MT12357210, con sede sociale presso Malta International Airport plc, Aviation Avenue Gudja, Malta LQA 4000;
+- 19. SMN del Montenegro, Istituto idrometeorologico e sismologico del Montenegro (IHMS), ente pubblico istituito dal Governo del Montenegro mediante il decreto del 23 gennaio 2012 concernente l’organizzazione del lavoro dell’Amministrazione pubblica e in seguito alla fusione di due istituti (Istituto idrometeorologico e Osservatorio sismologico), con sede sociale in IV Proleterske 19, 81 000 Podgorica, Montenegro;
+- 20. SMN dei Paesi Bassi, Istituto reale olandese di meteorologia («Koninklijk Nederlands Meteorologisch Instituut», KNMI), un’agenzia statale subordinata al Ministero dell’infrastrutture e dell’ambiente, creato mediante decreto reale del 31 gennaio 1854, con partita IVA NL8216.93.992B01, con sede sociale in Utrechtseweg 297, NL-3731 GA De Bilt, Paesi Bassi;
+- 21. SMN della Norvegia, Istituto norvegese di meteorologia («Meteorologisk institutt», MET Norway), un’istituzione statale subordinata al Governo, il cui statuto giuridico e i compiti sono regolamentati dal decreto reale del 9 novembre 2005, con partita IVA NO971274042MVA, con sede sociale in P.O. Box 43 Blindern, Henrik Mohns plass 1, 0313 Oslo, Norvegia;
+- 22. SMN della Polonia, Istituto per la meteorologia e la gestione delle acque, («Instytut Meteorologii i Gospodarki Wodnej Institut», IMGW), un’istituzione di ricerca e sviluppo creata mediante il decreto n. 338/72 del Consiglio dei ministri del 30 dicembre 1972, registrata sotto il numero 0000062756 e il numero d’identificazione fiscale 525 000 88 09, con sede sociale in ul. Podleśna 61, 01-673 Varsavia, Polonia;
+- 23. SMN del Portogallo, Istituto portoghese del mare e dell’atmosfera («Instituto Português do Mar e da Atmosfera, IPMA»), un istituto pubblico amministrativo dello Stato creato mediante decreto di legge n. 68/2012 del 20 marzo 2012, con numero fiscale 510 265 600, con sede sociale in Rua C ao Aeroporto de Lisboa, 1749-077 Lisbona, Portogallo;
+- 24. SMN della Serbia, Servizio idrometeorologico della Repubblica di Serbia («Републички хидрометеоролошки завод Србије», RHMSS), un servizio specializzato creato mediante la legge sui ministeri (Foglio ufficiale della Repubblica di Serbia, n. 44/2014, 14/2015 e 54/2015), registrato sotto il numero d’identificazione fiscale 102217008, con sede sociale in Kneza Viseslava 66, 11030 Belgrado, Repubblica di Serbia;
+- 25. SMN della Slovacchia, Istituto idrometeorologico della Slovacchia («Slovenský hydrometeorologický ústav, SHMÚ»), un organismo sovvenzionato, creato mediante decisione n. 23/2006-1.6 del Ministro dell’ambiente della Repubblica slovacca del 12 giugno 2006, che modifica e completa l’atto costitutivo dell’Istituto idrometeorologico della Slovacchia, con numero 156 884, con sede sociale in Jeséniova 17, 833 15 Bratislava, Slovacchia;
+- 26. SMN della Slovenia, Agenzia ambientale della Repubblica di Slovenia («Agencija Republike Slovenije za okolje», ARSO), un servizio del Ministero dell’ambiente e della pianificazione territoriale, creato mediante la legge che modifica la legge n. 30/2001 del 26 aprile 2001 sull’organizzazione e le competenze dei ministeri, con sede sociale in Vojkova 1B, 1000 Ljubljana, Repubblica di Slvoenia;
+- 27. SMN della Spagna, Agenzia statale per la meteorologia («Agencia Estatal de Meteorología», AEMET), un servizio meteorologico statale creato mediante il decreto reale n. 186/2008 dell’8 febbraio 2008, pubblicato nel Bollettino ufficiale di Stato del 14 febbraio 2008, registrato sotto il numero Q‑2801668‑A, con sede sociale in Leonardo Prieto Castro, 8, 28040 Madrid, Spagna;
+- 28. SMN della Svezia, Istituto svedese di meteorologia e idrologia («Sveriges meteorologiska och hydrologiska institut», SMHI), un’istituzione statale creata mediante l’ordinanza SFS 1918:903 del 29 ottobre 1918, con partita IVA SE202100069601, con sede sociale in 601 76 Norrköping, Svezia;
+- 29. SMN della Svizzera, Ufficio federale di meteorologia e climatologia (MeteoSvizzera) del Dipartimento federale dell’interno, con sede sociale all’Operation Center 1, CP 257, CH-8058 Zurigo aeroporto, Svizzera;
+- 30. SMN dell’ex Repubblica jugoslava di Macedonia, Servizio idrometeorologico (HMS), creato mediante 5732131/Gazette 58/2000 del 27 luglio 2000, con sede sociale in Skupi 28, Skopje – 1000, ex Repubblica jugoslava di Macedonia; e
+- 31. SMN del Regno Unito, Ufficio meteorologico nazionale del Regno Unito («Met Office»), un fondo di commercio governativo creato nel 1996 mediante lo strumento statutario n. SI1996/774, con partita IVA UK888 8053 62, con sede sociale in FitzRoy Road, Exeter, EX1 3PB, Regno Unito.[^1]
 
-Di seguito gli SMN sono denominati singolarmente «Membro fondatore» e collettivamente «Membri fondatori».
+Di seguito gli SMN sono denominati singolarmente «membro» e collettivamente «membri».[^2]
 
 Salvo disposizioni contrarie previste dal presente Accordo, i termini scritti con l’iniziale maiuscola hanno il significato definito nell’Allegato 1 dell’Accordo.
 
@@ -87,17 +91,17 @@ Lo scopo del Gruppo è, nell’interesse collettivo dei suoi membri, di promuove
 
 - a) conoscenze specialistiche di prim’ordine nei settori della meteorologia, del clima e dell’ambiente e nelle attività correlate;
 - b) un supporto tecnico alla comunità scientifica corrispondente;
-- c) dati di base e prodotti di elevata qualità;
+- c) dati e prodotti[^3] di elevata qualità;
 - d) una comunicazione efficace con l’UE su questioni riguardanti la collettività dei membri.
 
 <sup>2.</sup>
 
-La portata delle attività di cooperazione in seno al Gruppo si estende alle attività principali dei suoi membri, ivi compresi i seguenti settori:
+La portata delle attività di cooperazione in seno al Gruppo si estende alle attività principali dei suoi membri, ivi compresi i seguenti settori senza tuttavia limitarsi soltanto a questi settori:[^4]
 
 - a) sistemi di osservazione;
 - b) banche dati;
 - c) sistemi di elaborazione e trasmissione dei dati;
-- d) prodotti previsionali di base;
+- d) prodotti[^5] previsionali;
 - e) ricerca e sviluppo;
 - f) formazione;
 - g) coordinamento del supporto tecnico.
@@ -126,7 +130,7 @@ La portata delle attività di cooperazione in seno al Gruppo si estende alle att
 
 <sup>4.</sup> La decisione di principio sull’istituzione di un Programma opzionale è presa durante la riunione dell’Assemblea dei membri nel corso della quale i membri dichiarano la loro intenzione di parteciparvi.
 
-<sup>5.</sup> Ciascun membro deve confermare per scritto la propria decisione di partecipare e di stanziare le risorse necessarie a un Programma opzionale entro tre mesi dalla Decisione istitutiva del programma presa dall’Assemblea dei membri. Affinché la Decisione istitutiva del programma entri in vigore sono necessari l’impegno e la partecipazione di almeno un terzo dei membri. Dopo l’entrata in vigore della Decisione istitutiva del Programma opzionale, i membri che hanno confermato la loro decisione di parteciparvi e di stanziare le risorse necessarie sono chiamati Membri partecipanti a questo Programma. L’esecuzione del Programma inizia soltanto se e quando i contributi dei membri che hanno confermato la loro partecipazione raggiungono almeno l’80 per cento dell’integralità dei contributi dei membri che hanno dichiarato la loro intenzione di partecipare al Programma opzionale. In caso contrario, l’Assemblea dei membri riesamina la decisione.
+<sup>5.</sup> Ciascun membro deve confermare per scritto la propria decisione di partecipare e di stanziare le risorse necessarie a un Programma opzionale entro tre mesi dalla Decisione istitutiva del programma presa dall’Assemblea dei membri. Affinché la Decisione istitutiva del programma entri in vigore sono necessari l’impegno e la partecipazione di almeno due[^6] membri. Dopo l’entrata in vigore della Decisione istitutiva del Programma opzionale, i membri che hanno confermato la loro decisione di parteciparvi e di stanziare le risorse necessarie sono chiamati Membri partecipanti a questo Programma. L’esecuzione del Programma inizia soltanto se e quando i contributi dei membri che hanno confermato la loro partecipazione raggiungono almeno l’80 per cento dell’integralità dei contributi dei membri che hanno dichiarato la loro intenzione di partecipare al Programma opzionale. In caso contrario, l’Assemblea dei membri riesamina la decisione.
 
 <sup>6.</sup> I membri hanno il diritto di diventare Membri partecipanti nel corso dell’esecuzione di un Programma opzionale. In questo caso devono versare un indennizzo ai Membri partecipanti per le spese generate dal Programma fino alla data di adesione. L’ammontare dell’indennizzo è stabilito dai Membri partecipanti dopo consultazione del Direttore esecutivo che fornisce assistenza e consulenza a questo riguardo.
 
@@ -148,7 +152,7 @@ La portata delle attività di cooperazione in seno al Gruppo si estende alle att
 
 <sup>5.</sup> La riunione annuale dell’Assemblea dei membri si tiene nella sede del Gruppo il terzo lunedì di maggio di ogni anno o, nel caso in cui questa data non fosse un giorno feriale in Belgio, il primo giorno feriale dopo il terzo lunedì di maggio. L’Assemblea dei membri può tuttavia decidere all’unanimità di organizzare la riunione annuale in un altro luogo e/o di anticiparla o posticiparla, a condizione che i conti annuali siano preparati e approvati entro i termini previsti dal diritto belga.
 
-<sup>6.</sup> I membri di EUMETNET che non sono membri del Gruppo hanno il diritto di assistere a tutte le riunioni dell’Assemblea dei membri, fermo restando (i) che non hanno diritto di voto finché non sono diventati membri a pieno titolo del Gruppo; e (ii) che questo diritto di assistere alle riunioni si estingue se non sono diventati membri a pieno titolo del Gruppo entro cinque (5) anni dall’entrata in vigore del presente Accordo.
+<sup>6.</sup> ...[^7]
 
 ###### Art. 5 Amministrazione
 
@@ -213,10 +217,10 @@ L’Assemblea dei membri decide all’unanimità, ossia con i voti di tutti i me
 - c) la durata di ogni Programma principale e il limite di spesa;
 - d) il limite di spesa triennale della Segreteria;
 - e) l’ammissione di nuovi membri;
-- f) l’elaborazione di progetti comuni con terzi o l’istituzione di cooperazioni con entità esterne al Gruppo;
-- g) qualsiasi emendamento al presente Accordo o qualsiasi estensione delle attività del Gruppo;
-- h) l’esonero dalla responsabilità di un membro uscente del Gruppo per impegni presi prima della notifica ufficiale della sua decisione di lasciare il Gruppo; il membro uscente è escluso dal voto in questione;
-- i) il mantenimento del Gruppo nonostante lo scioglimento di una persona giuridica membro del Gruppo; questo membro è escluso dal voto in questione;
+- f)[^8] l’elaborazione di progetti con terzi, qualora non vi sia un sottoinsieme predefinito di membri coinvolti;
+- g)[^9] l’elaborazione di Memorandum di cooperazione o di Memorandum di accordo;
+- h)[^10] qualsiasi emendamento al presente Accordo o qualsiasi estensione delle attività del Gruppo;
+- i)[^11] l’esonero dalla responsabilità di un membro uscente del Gruppo per impegni presi prima della notifica ufficiale della sua decisione di lasciare il Gruppo; il membro uscente è escluso dal voto in questione;
 - j) lo scioglimento del Gruppo e, in questo caso, gli accordi necessari sui Programmi in corso d’attuazione e i beni comuni;
 - k) la conclusione di prestiti superiori ai limiti fissati nelle Regole di gestione finanziaria;
 - l) il trasferimento della sede sociale del Gruppo.
@@ -230,8 +234,10 @@ Con la maggioranza di almeno due terzi dei membri presenti e aventi diritto di v
 - c) se necessario, approvare il preventivo annuale dei Programmi principali entro i limiti finanziari stabiliti nella Decisione istitutiva del programma;
 - d) approvare il business plan e il preventivo annuale della Segreteria entro i limiti finanziari convenuti per il triennio;
 - e) dare il suo previo accordo alle decisioni sulle transazioni conformemente alle Regole di gestione finanziaria, ivi compresi i prestiti inferiori ai limiti fissati nelle Regole di gestione finanziaria;
-- f) approvare la Scala RNL delle quote di adesione dei membri conformemente all’articolo 9;
-- g) decidere sull’esclusione di un membro; questo membro è escluso dal voto in questione.
+- f)[^12] elaborare progetti con terzi, qualora vi sia un sottoinsieme predefinito di membri coinvolti;
+- g)[^13] dal seguente tenore: «approvare gli Accordi di cooperazione;
+- h)[^14] approvare la Scala RNL delle quote di adesione dei membri conformemente all’articolo 9;
+- i)[^15] decidere sull’esclusione di un membro; questo membro è escluso dal voto in questione.
 
 <sup>5.</sup>
 
@@ -288,7 +294,7 @@ Nei casi in cui il presente Accordo non preveda una maggioranza speciale, i Memb
 
 <sup>8.</sup> L’esercizio contabile del Gruppo inizia il 1° gennaio e termina il 31 dicembre. Il primo esercizio contabile inizia alla data di deposito del presente Accordo e termina il 31 dicembre 2010.
 
-<sup>9.</sup> Il Direttore esecutivo prepara i conti annuali conformemente alla legge contabile belga del 17 luglio 1975 e alle disposizioni di applicazione (regolarmente modificate). I conti annuali sono sottoposti per approvazione all’Assemblea dei membri in occasione della riunione annuale.
+<sup>9.</sup> Il Direttore esecutivo prepara i conti annuali conformemente alla legge contabile vigente e alle disposizioni di applicazione (regolarmente modificate).[^16] I conti annuali sono sottoposti per approvazione all’Assemblea dei membri in occasione della riunione annuale.
 
 ###### Art. 10 Revisione contabile
 
@@ -302,7 +308,7 @@ Nei casi in cui il presente Accordo non preveda una maggioranza speciale, i Memb
 
 <sup>1.</sup> I membri rispondono in modo congiunto e solidale di tutti i debiti del Gruppo. Un nuovo membro può essere esonerato dai debiti del Gruppo contratti prima della sua adesione. Un membro che lascia il Gruppo risponde anche in seguito degli impegni del Gruppo assunti prima della notifica ufficiale della sua decisione di lasciare il Gruppo, a meno che l’Assemblea dei membri non decida altrimenti.
 
-<sup>2.</sup> In caso di azione legale intentata da terzi contro uno o più membri chiamati a rispondere in modo congiunto e solidale per un’inadempienza del Gruppo, tutti i membri si fanno carico, all’interno del Gruppo e senza ledere in alcun modo i diritti di terzi, delle conseguenze finanziarie; se l’inadempienza del Gruppo risulta dal comportamento di uno o più membri in particolare, soltanto questo o questi si assumono la responsabilità interna ultima delle conseguenze finanziarie dell’azione legale.
+<sup>2.</sup> In caso di azione legale intentata da terzi contro uno o più membri chiamati a rispondere in modo congiunto e solidale per un’inadempienza del Gruppo, tutti i membri si fanno carico, all’interno del Gruppo e senza ledere in alcun modo i diritti di terzi, delle conseguenze finanziarie; se l’inadempienza del Gruppo risulta dal comportamento di uno o più membri in particolare che sono implicati nella controversia con i terzi in questione, soltanto questo o questi si assumono la responsabilità interna ultima delle conseguenze finanziarie dell’azione legale. Ne risulta che i membri che non sono implicati nella controversia con i terzi in questione non si assumono la responsabilità interna ultima delle conseguenze finanziarie dell’azione legale.[^17]
 
 <sup>3.</sup> I membri rispondono dei debiti del Gruppo in misura proporzionale alla loro partecipazione finanziaria al Programma in questione e/o al Gruppo, conformemente alle Regole di gestione finanziaria.
 
@@ -339,7 +345,7 @@ I membri che non hanno partecipato a un Programma opzionale possono accedere all
 
 ###### Art. 13 Cooperazione con terzi
 
-<sup>1.</sup> Per attuare il proprio scopo e se conferma un beneficio collettivo per i membri del Gruppo, l’Assemblea dei membri può decidere di instaurare una cooperazione e di concludere contratti con terzi non appartenenti al Gruppo. Le cooperazioni e i contratti di questo genere devono essere documentati in modo adeguato per scritto.
+<sup>1.</sup> ...[^18] Le cooperazioni e i contratti di questo genere devono essere documentati in modo adeguato per scritto e precisare i diritti e gli obblighi del Gruppo e dell’entità cooperante nell’attuazione dei fini della cooperazione.[^19]
 
 <sup>2.</sup> In ogni accordo di cooperazione sono precisati i diritti e gli obblighi del Gruppo e dell’entità cooperante nell’attuazione dei fini della cooperazione. Un rappresentante dell’entità cooperante può essere invitato a seguire, in veste di osservatore, i dibattiti su punti rilevanti durante le riunioni dell’Assemblea dei membri.
 
@@ -373,19 +379,19 @@ In caso di controversie tra i membri occorre intraprendere tutti gli sforzi poss
 
 ###### Art. 18 Nuovi membri
 
-<sup>1.</sup> L’Assemblea dei membri può accogliere le domande di SMN che desiderano aderire a EUMETNET, è tuttavia esplicitamente inteso che i membri che facevano parte di EUMETNET al momento della sua istituzione hanno il diritto di aderire al Gruppo presentando una domanda scritta al Direttore esecutivo («Nuovi membri»).
+<sup>1.</sup> L’Assemblea dei membri può accogliere le domande di SMN che desiderano aderire al Gruppo presentando una domanda scritta al Direttore esecutivo («Nuovi membri»).[^20]
 
 <sup>2.</sup> Con l’adesione al Gruppo, i Nuovi membri diventano partecipanti a tutti i Programmi principali. Non è loro chiesto di contribuire retroattivamente ai costi dei Programmi principali, a meno che questi non abbiano richiesto investimenti ingenti; l’Assemblea dei membri decide in merito.
 
 <sup>3.</sup> I nuovi membri possono essere esonerati dai debiti del Gruppo contratti prima della loro adesione.
 
-<sup>4.</sup> L’allargamento del Gruppo con l’adesione di Nuovi membri deve di norma corrispondere all’allargamento dello Spazio economico europeo.
+<sup>4.</sup> ...[^21]
 
 ###### Art. 19 Durata
 
-<sup>1.</sup> Il Gruppo è istituito per una durata di dieci (10) anni. Dopo otto (8) anni di attività, l’Assemblea dei membri esamina l’opportunità di rinnovare il presente Accordo.
+<sup>1.</sup> Il Gruppo ha una durata determinata, che si conclude il 31 dicembre 2028. A partire dal 1° gennaio 2027, l’Assemblea dei membri esamina l’opportunità di rinnovare il presente Accordo.[^22]
 
-<sup>2.</sup> Lo scioglimento di una persona giuridica che è membro del Gruppo non comporta lo scioglimento del Gruppo, a meno che l’Assemblea dei membri non decida altrimenti.
+<sup>2.</sup> Lo scioglimento di una persona giuridica che è membro del Gruppo non comporta lo scioglimento del Gruppo, a meno che l’Assemblea dei membri non decida altrimenti all’unanimità[^23].
 
 <sup>3.</sup> L’Assemblea dei membri può decidere di sciogliere il Gruppo. In questo caso l’Assemblea dei membri prende le disposizioni necessarie per i programmi in corso e i beni comuni.
 
@@ -409,6 +415,8 @@ Allegato 1
 
 *Accordi di lavoro*– Gli Accordi di lavoro del Gruppo sono adottati dall’Assemblea dei membri e descritti in un documento separato.
 
+*Accordo di cooperazione* – Un accordo fra il Gruppo e uno o più terzi in cui i terzi partecipano (e quindi cofinanziano) un Programma già esistente.
+
 *Beni preesistenti* – Beni materiali acquisiti o finanziati al di fuori di un Programma, sia prima dell’inizio sia in parallelo ad esso.
 
 *Comitato consultivo del programma*– Comitato istituito dall’Assemblea dei membri che funge da organo consultivo del Membro coordinatore del Programma.
@@ -421,10 +429,6 @@ Allegato 1
 
 *Decisione istitutiva del programma*– Decisione dell’Assemblea dei membri di istituire un Programma.
 
-*Scala RNL* – Reddito nazionale lordo medio dello Stato di un membro del Gruppo durante gli ultimi tre anni civili per i quali sono disponibili statistiche OCSE.
-
-*EUMETNET* – Gli SMN europei hanno istituito nel 1996 EUMETNET quale Conferenza degli SMN europei. EUMETNET è un’associazione senza personalità giuridica il cui mandato principale è quello di promuovere la cooperazione e la collaborazione tra i suoi membri e di rappresentarli collettivamente nei confronti di terzi, in particolare nei contatti con organizzazioni europee, specialmente l’UE e la CE. In ambiti quali la scienza, la tecnica, le competenze e i servizi, la cooperazione tra i membri è stata rafforzata. L’accento è stato posto sulle capacità principali dei membri, in particolare nei settori seguenti: sistemi di osservazione, banche dati, sistemi di elaborazione e trasmissione di dati, prodotti previsionali di base, ricerca e sviluppo, formazione, coordinamento del supporto tecnico e produzione di informazioni essenziali per gli utenti finali – in particolare i cittadini europei. Al momento della costituzione del GIE EUMETNET sono membri di EUMETNET gli SMN di: Austria, Belgio, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Islanda, Italia, Lettonia, Lussemburgo, Norvegia, Paesi Bassi, Polonia, Portogallo, Regno Unito, Serbia, Slovenia, Spagna, Svezia, Svizzera e Ungheria.
-
 *Gruppi di lavoro* – Gruppi informali, costituiti su domanda di uno o più membri e con l’accordo dell’Assemblea dei membri, incaricati di condurre ricerche, coordinare, promuovere e presentare rapporti su questioni di interesse e di utilità per tutti i membri. Di norma, i costi di un Gruppo di lavoro sono sostenuti dai membri che ne fanno parte.
 
 *Iniziatore*– Persona o soggetto giuridico che ha creato una parte delle Conoscenze acquisite.
@@ -433,19 +437,27 @@ Allegato 1
 
 *Membro partecipante* – Membro oppure ex membro che ha contribuito al Programma.
 
+*Memorandum d’accordo* – Un accordo fra il Gruppo e uno o più terzi diverso da un Accordo di cooperazione e che può includere scambi di fondi.
+
+*Memorandum di cooperazione* – Un accordo fra il Gruppo e uno o più terzi diverso da un Accordo di cooperazione e che non comporta alcuno scambio di fondi.
+
 *OMM*– Organizzazione meteorologica mondiale
 
-*Programma*– Un programma principale o un programma opzionale istituito dal Gruppo per sfruttare le competenze e gli impianti dei suoi membri grazie a una ripartizione adeguata dei compiti e delle risorse.
+*Programma*– Un’attività collaborativa istituita dal Gruppo per sfruttare le competenze e gli impianti dei suoi membri grazie a una ripartizione adeguata dei compiti e delle risorse.
 
 *Programmi opzionali* – Programmi istituiti in modo opzionale da alcuni membri del Gruppo.
 
 *Programmi principali*– Programmi obbligatori istituiti da e a vantaggio di tutti i membri del Gruppo.
 
+*Progetto con terzi* – Un progetto nell’ambito del quale il Gruppo, mediante un contratto o altro, s’impegna in un’attività di tipo progettuale con uno o più terzi (per esempio l’UE) e il cui finanziamento può essere esterno o comune. Questo genere di progetti si distingue dai programmi poiché questi ultimi sono avviati a esclusivo beneficio dei membri, mentre i progetti con terzi sono avviati per il beneficio comune del terzo o dei terzi e dei membri.
+
 *Regole di gestione finanziaria* – Le Regole di gestione finanziaria del Gruppo sono adottate dall’Assemblea dei membri e descritte in un documento separato.
+
+*Scala RNL* – Reddito nazionale lordo medio dello Stato di un membro del Gruppo durante gli ultimi tre anni civili per i quali sono disponibili statistiche OCSE.
 
 *Segreteria* – Organo istituito dall’Assemblea dei membri, incaricato di organizzare le riunioni dell’Assemblea dei membri e, in maniera più generale, di assisterla nell’attuazione della strategia del Gruppo. La segreteria svolge inoltre funzioni che le sono attribuite dal presente Accordo e dalle decisioni dell’organo direttivo.
 
-*SMN* – Servizi meteorologici nazionali
+Servizio meteorologico o idrometeorologico nazionale (al singolare o al plurale).
 
 Campo d’applicazione il 6 giugno 2013
 
@@ -466,7 +478,7 @@ Campo d’applicazione il 6 giugno 2013
 | Italia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Lettonia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Lussemburgo | 17 settembre | 2009 Fi | 17 settembre | 2009 |
-| Macedonia | 1° gennaio | 2011 Fi | 1° gennaio | 2011 |
+| Macedonia del Nord | 1° gennaio | 2011 Fi | 1° gennaio | 2011 |
 | Malta | 1° giugno | 2013 Fi | 1° giugno | 2013 |
 | Montenegro | 1° gennaio | 2011 Fi | 1° gennaio | 2011 |
 | Norvegia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
@@ -481,3 +493,27 @@ Campo d’applicazione il 6 giugno 2013
 | Svezia | 17 settembre | 2009 Fi | 17 settembre | 2009 |
 | Svizzera | 9 aprile | 2010 Fi | 9 aprile | 2010 |
 | Ungheria | 17 settembre | 2009 Fi | 17 settembre | 2009 |
+
+[^1]: Nuovo testo giusta l’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^2]: Nuovo testo giusta l’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^3]: Nuova espr. giusta l’art. 2 n. 2.1 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^4]: Aggiornato dall’art. 2 n. 2.1 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^5]: Nuova espr. giusta l’art. 2 n. 2.1 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^6]: Nuova espr. giusta l’art. 2 n. 2.2 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^7]: Abrogato dall’art. 2 n. 2.3 dell’Acc. di emendamento del 21 nov. 2018, con effetto per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^8]: Introdotta dall’art. 2 n. 2.4 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^9]: Nuovo testo giusta l’art. 2 n. 2.4 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^10]: Originaria lett. g).
+[^11]: Originaria lett. h). L’originaria lett. i é abrogata dall’art. 2 n. 2.4 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^12]: Introdotta dall’art. 2 n. 2.4 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^13]: Introdotta dall’art. 2 n. 2.4 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^14]: Originaria lett. f).
+[^15]: Originaria lett. g).
+[^16]: Nuovo testo giusta l’art. 2 n. 2.5 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^17]: Nuovo testo giusta l’art. 2 n. 2.6 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^18]: Per. abrogato dall’art. 2 n. 2.7 dell’Acc. di emendamento del 21 nov. 2018, con effetto per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^19]: Nuovo testo del per. giusta l’art. 2 n. 2.7 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^20]: Nuovo testo giusta l’art. 2 n. 2.8 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^21]: Abrogato dall’art. 2 n. 2.8 dell’Acc. di emendamento del 21 nov. 2018, con effetto per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^22]: Nuovo testo giusta l’art. 2 n. 2.9 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
+[^23]: Espr. introdotta dall’art. 2 n. 2.9 dell’Acc. di emendamento del 21 nov. 2018, in vigore per la Svizzera dal 21 nov. 2018 (RU 2023 170).
