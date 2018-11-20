@@ -4,8 +4,8 @@ sr: "0.425.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/421"
 title: "Abkommen vom 9. April 2010 über die Errichtung der wirtschaftlichen Interessenvereinigung EUMETNET (mit Anhang)"
 lang: "de"
-version: "2010-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20100409/de/xml/fedlex-data-admin-ch-eli-cc-2013-421-20100409-de-xml-2.xml"
+version: "2018-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/421/20181121/de/xml/fedlex-data-admin-ch-eli-cc-2013-421-20181121-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,35 +21,45 @@ Beitritt der Schweiz am 9. April 2010
 
 In Kraft getreten für die Schweiz am 9. April 2010
 
-(Stand am 9. April 2010)
+(Stand am 21. November 2018)
 
 # Abkommen zur Errichtung der wirtschaftlichen Interessenvereinigung (EUMETNET)
 
-zwischen den folgenden nationalen Wetterdiensten (NWD):
+zwischen den folgenden nationalen meteorologischen oder hydrometeorologischen Wetterdiensten («NWD»):
 
-- 1. NWD Österreich, Zentralanstalt für Meteorologie und Geodynamik, eine staatliche Forschungsanstalt, geschaffen durch kaiserliches Dekret vom 23. Juli 1851, das durch das Forschungsorganisationsgesetz BGBL Nr. 341/1981 abgeändert wurde, vertreten durch ihren Direktor Dr. Fritz Neuwirth, Sitz Hohe Warte 38, 1190 Wien, Österreich;
-- 2. NWD Belgien, Institut Royal Météorologique de Belgique (Königliches Meteorologisches Institut von Belgien), ein staatlicher Dienst mit eigener Verwaltung, geschaffen durch königliche Verordnung vom 21. Dezember 1986, für die MwSt registriert unter der Nummer BE0349.294.822, vertreten durch seinen Generaldirektor Dr. Henri Malcorps, Sitz Avenue Circulaire 3, 1180 Brüssel, Belgien;
-- 3. NWD Dänemark, Danmarks Meteorologiske Institut (Dänisches Meteorologisches Institut), eine staatliche Institution, geschaffen durch Parlamentsbeschluss vom Dezember 1989, registriert unter der Nummer 1815 9104, vertreten durch seinen Generaldirektor Dr. Peter Aakjær, Sitz Lyngbyvej 100, 2100 Kopenhagen, Dänemark;
-- 4. NWD Finnland, Ilmatieteen laitos (Finnisches Meteorologisches Institut), geschaffen durch das Gesetz über das Finnische Meteorologische Institut, Laki ilmatieteen laitoksesta 22.12.1967/585, für die MwSt registriert unter der Nummer FI02446647, vertreten durch seinen Generaldirektor Prof. Petteri Taalas, Sitz Erik Palménin aukio 1, 00560 Helsinki, Finnland;
-- 5. NWD Deutschland, Deutscher Wetterdienst, eine teilrechtsfähige Anstalt des öffentlichen Rechts im Geschäftsbereich des Bundesministeriums für Verkehr, Bau und Stadtentwicklung, geschaffen durch das Gesetz über den Deutschen Wetterdienst vom 10. September 1998, das zuletzt abgeändert wurde durch Artikel 10 des Gesetzes zur Errichtung eines Bundesaufsichtsamtes für Flugsicherung und zur Änderung und Anpassung weiterer Vorschriften vom 29. Juli 2009, für die MwSt registriert unter der Nummer DE221793973, vertreten durch seinen Präsidenten Wolfgang Kusch, Sitz Frankfurter Strasse 135, 63067 Offenbach, Deutschland;
-- 6. NWD Griechenland, Nationaler Griechischer Wetterdienst, der dem Verteidigungsministerium untersteht, durch das Gesetz 5258 vom 8. August 1931 geschaffen wurde und seine Aufgaben gemäss Gesetz 2292 vom 15. Februar 1995 und Erlass 161 des Präsidenten vom 3. Juli 1997 wahrnimmt, vertreten durch seinen Direktor Generalleutnant (HAF) Odysseas Galanopoulos, Sitz Venizelou 14, 16777 Helliniko, Athen, Griechenland;
-- 7. NWD Ungarn, Ungarischer Wetterdienst, eine unabhängige zentrale Einrichtung, die dem Ministerium für Umwelt und Wasserwirtschaft untersteht und deren Tätigkeit geregelt wird durch den Regierungserlass Nr. 277/2005. (XII. 20.), registriert unter der Nummer 15311760241, vertreten durch seinen Präsidenten Dr. László Bozó, Sitz Kitaibel Pál utca 1, 1024 Budapest, Ungarn;
-- 8. NWD Island, Isländisches Meteorologisches Amt (IMO), eine staatliche Institution, geschaffen durch Parlamentsbeschluss vom 11. Juni 2008, registriert unter der Nummer 99733, vertreten durch seinen Generaldirektor Dr. Árni Snorrasson, Sitz Bustadavegur 9, 150 Reykjavik, Island;
-- 9. NWD Irland, Met Éireann (Irischer Wetterdienst), eine Abteilung des Ministeriums für Umwelt, kulturelles Erbe und Lokalverwaltung, geschaffen durch Beschluss des Meteorologischen Dienstes (Neugliederung der öffentlichen Dienste) von 1936 gemäss dem Gesetz über Ministerien und Sekretariate von 1924, durch die Rechtsverordnung Nr. 303 von 2002 dem Ministerium für Umwelt und Lokalverwaltung angegliedert, vertreten durch seinen Direktor Declan Murphy, Sitz Met Éireann, Glasnevin Hill, Dublin 9, Irland;
-- 10. NWD Italien, Stato Maggiore Aeronautica Militare – Ufficio Generale Spazio Aereo e Meteorologia/USAM (Generalstab der Luftwaffe – Amt für Luftraum und Meteorologie), geschaffen durch das königliche Dekret Nr. 64 vom 24. Januar 1923, gefolgt vom königlichen Dekret Nr. 496 vom 2. April 1925, registriert unter der Nummer 05824830961, vertreten durch Massimo Capaldo, Direktor der Meteorologischen Abteilung des USAM, Beauftragter des Verteidigungsministers, Sitz Viale dell'Università 4, 00198 Rom, Italien;
-- 11. NWD Lettland, Lettisches Zentrum für Umwelt, Geologie und Meteorologie, geschaffen durch Beschluss des Ministerkabinetts (Nr. 448, 01. 07. 2009), für die MwSt registriert unter der Nummer LV50103237791, vertreten durch seinen Verwaltungsratsvorsitzenden Dr. Andris Leitass, Sitz Maskavas Str. 165, Riga, 1019 Lettland;
-- 12. NWD Luxemburg, Service météorologique de Luxembourg (Meteorologischer Dienst von Luxemburg), eine Dienststelle der staatlichen Luftfahrtverwaltung, geschaffen durch Gesetz vom 21. Dezember 2007, vertreten durch seinen Abteilungsleiter Claude Alesch, Vertreter des Grossherzogtums Luxemburg durch Schreiben des ständigen Vertreters Luxemburgs bei der WMO vom 11. November 2003, Sitz Route de Trêves 4, 2632 Luxemburg;
-- 13. NWD Niederlande, Koninklijk Nederlands Meteorologisch Instituut (Königlich-niederländisches Institut für Meteorologie), eine Dienststelle des Ministeriums für Verkehr, öffentliche Werke und Wasserwirtschaft, geschaffen durch das königliche Dekret vom 31. Januar 1854, für die MwSt registriert unter der Nummer NL003214412B14, vertreten durch seinen Generaldirektor Dr. Frits J.J. Brouwer, Sitz Wilhelminalaan 10, 3732 GK De Bilt, Niederlande;
-- 14. NWD Norwegen, Meteorologisk institutt (Norwegisches Meteorologisches Institut), eine staatliche Einrichtung, die der Regierung untersteht und deren Rechtsstellung und Aufgaben durch das königliche Dekret vom 9. Dezember 2005 geregelt sind, für die MwSt registriert unter der Nummer NO33507704, vertreten durch seinen Generaldirektor Prof. Anton Eliassen, Sitz Postfach 43 Blindern, Niels Henrik Abels vei 40, 0313 Oslo, Norwegen;
-- 15. NWD Polen, Institut für Meteorologie und Wasserwirtschaft, eine Forschungs- und Entwicklungseinrichtung, geschaffen durch das Dekret Nr. 338/72 des Ministerrates vom 30. Dezember 1972, registriert unter der Nummer 0000062756 und der Steuernummer 525 000 88 09, vertreten durch Prof. Mieczysław S. Ostojski, Generaldirektor, Sitz ul. Podleśna 61, 01-673 Warschau, Polen;
-- 16. NWD Portugal, Instituto de Meteorologia (Meteorologisches Institut), ein staatliches Amt, geschaffen durch das Gesetzesdekret Nr. 157/2007 vom 27. April 2007, registriert unter der Nummer 6000 122 39, vertreten durch seinen Präsidenten Adérito Vicente Serrão, Sitz Rua Cao Aeroporto de Lisboa, 1749-077 Lissabon, Portugal;
-- 17. NWD Serbien, Hydrometeorologischer Dienst der Republik Serbien, eine Fachstelle, geschaffen durch das Gesetz über die Ministerien (Amtsblatt der RS, Nr. 19/2004 und 84/2004), registriert unter der Steuernummer 102217008, vertreten durch seinen Direktor Milan Dacić, Sitz Kneza Viseslava 66, 11030 Belgrad;
-- 18. NWD Slowenien, Agencija Republike Slovenije za okolje (Umweltagentur der Republik Slowenien), eine Dienststelle des Ministeriums für Umwelt und Raumplanung, geschaffen durch das Gesetz zur Abänderung des Gesetzes Nr. 30/2001 vom 26. April 2001 über die Organisation und die Befugnisse der Ministerien, vertreten durch Dr. Klemen Bergant, Direktor der Abteilung für Meteorologie, Sitz Vojkova 1B, 1000 Ljubljana, Slowenien;
-- 19. NWD Spanien, Agencia Estatal de Meteorología, ein staatlicher Wetterdienst gemäss dem königlichen Dekret Nr. 186 / 2008 vom 8. Februar 2008, das im amtlichen Mitteilungsblatt vom 14. Februar 2008 veröffentlicht wurde, registriert unter der Nummer Q-2801668-A, vertreten durch seinen Präsidenten Francisco Cadarso González, Sitz Leonardo Prieto Castro, 8, 28040 Madrid, Spanien;
-- 20. NWD Schweden, Schwedisches Meteorologisches und Hydrologisches Institut, eine staatliche Einrichtung, die durch die Verordnung SFS 1918:903 vom 29. Oktober 1918 geschaffen wurde, für die MwSt registriert unter der Nummer SE202100069601, vertreten durch ihre Generaldirektorin Lena Häll Eriksson, Sitz 601 76 Norrköping, Schweden;
-- 21. NWD des Vereinigten Königreichs, Met Office, eine staatliche Einrichtung, die 1996 durch die Rechtsverordnung Nr. SI1996/774 geschaffen wurde, für die MwSt registriert unter der Nummer UK888 8053 62, vertreten durch ihren Geschäftsführer John Hirst, Sitz FitzRoy Road, Exeter, EX1 3PB, Vereinigtes Königreich.
+- 1. NWD Österreich, Zentralanstalt für Meteorologie und Geodynamik, eine staatliche Forschungsanstalt, geschaffen durch kaiserliches Dekret vom 23. Juli 1851, das durch das Forschungsorganisationsgesetz BGBL Nr. 341/<br> 1981 abgeändert wurde, die österreichische Republik vertretend, Sitz Hohe Warte 38, 1190 Wien, Österreich;
+- 2. NWD Belgien, Institut Royal Météorologique de Belgique (Königliches Meteorologisches Institut von Belgien), ein staatlicher Dienst mit eigener Verwaltung, geschaffen durch königliche Verordnung vom 31. Juli 1913 und abgeändert durch königliche Verordnung vom 21. Dezember 1986, für die MwSt registriert unter der Nummer BE0349.294.822, Sitz Avenue Circulaire 3, 1180 Brüssel, Belgien;
+- 3. NWD Kroatien, Državni Hidrometeorološki Zavod («DHMZ» – Kroatischer Hydrometeorologischer Dienst), ein öffentliches Forschungsinstitut, geschaffen durch ein Dekret vom 27. August 1947 der Regierung der Republik Kroatien, für die MwSt. registriert unter der Nummer HR 74660437164, Sitz Grič 3, 10000 Zagreb, Kroatien;
+- 4. NWD Zypern, Cyprus Department of Meteorology (Zyprisches Meteorologisches Institut), eine Regierungsstelle, die dem Ministerium für Landwirtschaft, natürliche Ressourcen und Umwelt untersteht, geschaffen durch Beschluss des Ministerrates vom 11. November 1975, für die MwSt. registriert unter der Nummer CY 90001625M, Sitz Nikis Ave., 28 1086 Nikosia, Zypern;
+- 5. NWD Tschechische Republik, Český hydrometeorologický ústav (Tschechisches Hydrometeorologisches Institut), als staatliche Einrichtung tätige und teilweise staatlich finanzierte Organisation, geschaffen durch den Regierungserlass Nr. 96/1953 vom 27. November 1953, Leitbild veröffentlicht und geändert durch das Ministerium für Umwelt, Sitz Na Šabatce 2050/17, 143 06 Praha 4 – Komořany, Tschechische Republik;
+- 6. NWD Dänemark, Danmarks Meteorologiske Institut (Dänisches Meteorologisches Institut), eine staatliche Institution, geschaffen durch Parlamentsbeschluss vom Dezember 1989, registriert unter der Nummer 1815 9104, Sitz Lyngbyvej 100, 2100 Kopenhagen, Dänemark;
+- 7. NWD Estland, Estnische Umweltagentur, eine Anstalt des öffentlichen Rechts, die dem Ministerium für Umwelt untersteht, geschaffen durch die Richtlinie Nr. 509 vom 21. Mai 2013 des Ministeriums für Umwelt, für die MwSt. registriert unter der Nummer EE101646790, Sitz Mustamäe tee 33, EST–10616, Tallinn, Estland;
+- 8. NWD Finnland, Ilmatieteen laitos (Finnisches Meteorologisches Institut), geschaffen durch das Gesetz über das Finnische Meteorologische Institut, Laki ilmatieteen laitoksesta 22.12.1967/585, für die MwSt registriert unter der Nummer FI-02446647, Sitz Erik Palménin aukio 1, 00560 Helsinki, Finnland;
+- 9. NWD Frankreich, Météo-France (staatlicher französischer Wetterdienst), eine öffentliche Verwaltungseinrichtung, geschaffen durch die Verordnung Nr. 93-861 und geändert durch die Verordnung Nr. 2016-765, für die MwSt. registriert unter der Nummer FR03180060030, Sitz 73, avenue de Paris, 94165 Saint-Mandé Cedex, Frankreich;
+- 10. NWD Deutschland, Deutscher Wetterdienst, eine teilrechtsfähige Anstalt des öffentlichen Rechts im Geschäftsbereich des Bundesministeriums für Verkehr und digitale Infrastruktur, geschaffen durch das Gesetz über den Deutschen Wetterdienst vom 10. September 1998, geändert durch Artikel 1 des ersten Änderungsgesetzes vom 17. Juli 2017, für die MwSt registriert unter der Nummer DE221793973, Sitz Frankfurter Strasse 135, 63067 Offenbach, Deutschland;
+- 11. NWD Griechenland, Nationaler Griechischer Wetterdienst, der dem Verteidigungsministerium untersteht, durch das Gesetz 5258 vom 8. August 1931 geschaffen wurde und seine Aufgaben gemäss Gesetz 2292 vom 15. Februar 1995 und Erlass 161 des Präsidenten vom 3. Juli 1997 wahrnimmt, Sitz Venizelou 14, 16777 Helliniko, Athen, Griechenland;
+- 12. NWD Ungarn, Ungarischer Wetterdienst, eine unabhängige zentrale Einrichtung, die dem Ministerium für Landwirtschaft untersteht und deren Tätigkeit geregelt wird durch den Regierungserlass Nr. 277/2005. (XII. 20.), für die MWSt registriert unter der Nummer 15311760, Sitz Kitaibel Pál utca 1, 1024 Budapest, Ungarn;
+- 13. NWD Island, Isländisches Meteorologisches Amt (IMO), eine staatliche Institution, geschaffen durch Parlamentsbeschluss vom 11. Juni 2008, registriert unter der Nummer 99733, Sitz Bustadavegur 9, 150 Reykjavik, Island;
+- 14. NWD Irland, Met Éireann (Irischer Wetterdienst), eine Abteilung des Ministeriums für Wohnbau, Planung und Lokalverwaltung, für die MWSt registriert unter der Nummer 4000068T, geschaffen durch Beschluss des Meteorologischen Dienstes (Neugliederung der öffentlichen Dienste) von 1936 gemäss dem Gesetz über Ministerien und Sekretariate von 1924, Sitz Met Éireann, Glasnevin Hill, Dublin 9, Irland;
+- 15. NWD Italien, Stato Maggiore Aeronautica Militare – Ufficio Generale Spazio Aereo e Meteorologia/USAM (Generalstab der Luftwaffe – Amt für Luftraum und Meteorologie), Sitz Viale dell’Università 4 – 00185 Rom, Italien;
+- 16. NWD Lettland, Lettisches Zentrum für Umwelt, Geologie und Meteorologie, geschaffen durch Beschluss des Ministerkabinetts (Nr. 448, 01.07.2009), für die MwSt registriert unter der Nummer LV50103237791, Sitz Maskavas Str. 165, Riga, 1019 Lettland;
+- 17. NWD Luxemburg, MeteoLux, eine Dienststelle der staatlichen Luftfahrtverwaltung, geschaffen durch das Gesetz vom 21. Dezember 2007, für die MwSt registriert unter der Nummer LU22209540, Sitz route de Trêves, 2632 Luxemburg;
+- 18. NWD Malta, Meteorological Office, Malta (MAMO), betrieben durch Malta International Airport plc. kraft eines Abkommens vom 25. Januar 2002 mit der Regierung Maltas, für die MwSt. registriert unter der Nummer MT12357210, Sitz Malta International Airport plc, Aviation Avenue Gudja, Malta LQA 4000;
+- 19. NWD Montenegro, Institute of Hydrometeorology and Seismology of Montenegro (IHMS – Montenegrinisches Hydrometeorologisches und Seismologisches Institut), eine durch die Regierung Montenegros über das Dekret vom 23. Januar 2012 zur Organisation der Tätigkeit der öffentlichen Verwaltung sowie durch den Zusammenschluss des Hydrometeorologischen Instituts und des Seismologischen Observatoriums geschaffene öffentliche Einrichtung, Sitz IV Proleterske 19, 81 000 Podgorica, Montenegro;
+- 20. NWD Niederlande, Koninklijk Nederlands Meteorologisch Instituut (Königlich-niederländisches Institut für Meteorologie), eine Dienststelle des Ministeriums für Infrastruktur und Umwelt, geschaffen durch das königliche Dekret vom 31. Januar 1854, für die MwSt registriert unter der Nummer NL8216.93.992B01, Sitz Utrechtseweg 297, 3731 GK De Bilt, Niederlande;
+- 21. NWD Norwegen, Meteorologisk institutt (Norwegisches Meteorologisches Institut; MET Norway), eine staatliche Einrichtung, die der Regierung untersteht und deren Rechtsstellung und Aufgaben durch das königliche Dekret vom 9. Dezember 2005 geregelt sind, für die MwSt registriert unter der Nummer NO971274042MVA, Sitz Postfach 43 Blindern, Henrik Mohns plass 1, 0313 Oslo, Norwegen;
+- 22. NWD Polen, Institut für Meteorologie und Wasserwirtschaft, eine Forschungs- und Entwicklungseinrichtung, geschaffen durch das Dekret Nr. 338/72 des Ministerrates vom 30. Dezember 1972, registriert unter der Nummer 0000062756 und der Steuernummer 525 000 88 09, Sitz ul. Podleśna 61, 01-673 Warschau, Polen;
+- 23. NWD Portugal, Instituto Português do Mar e da Atmosfera (IPMA – Portugiesisches Institut für Meeres- und Atmosphärenforschung), ein staatliches Amt, geschaffen durch das Gesetzesdektret Nr. 68/2012 vom 20. März 2012, registriert unter der Steuernummer 510 265 600, Sitz Rua Cao Aeroporto de Lisboa, 1749-077 Lissabon, Portugal;
+- 24. NWD Serbien, Hydrometeorologischer Dienst der Republik Serbien, eine Fachstelle, geschaffen durch das Gesetz über die Ministerien (Amtsblatt der RS, Nr. 44/2014, 14/2015 und 54/2015), registriert unter der Steuernummer 102217008, Sitz Kneza Viseslava 66, 11030 Belgrad, Serbien;
+- 25. NWD Slowakei, Slovenský hydrometeorologický ústav (SHMÚ – Slowakisches Hydrometeorologisches Institut), eine subventionierte Einrichtung, geschaffen durch den Beschluss Nr. 23/2006 – 1.6 des Umweltministers der Slowakischen Republik vom 12. Juni 2006, der den Gründungstext des Slowakischen Hydrometeorologischen Instituts ändert und ergänzt, registriert unter der Nummer 156 884, Sitz Jeséniova 17, 833 15 Bratislava, Slowakei;
+- 26. NWD Slowenien, Agencija Republike Slovenije za okolje (Umweltagentur der Republik Slowenien), eine Dienststelle des Ministeriums für Umwelt und Raumplanung, geschaffen durch das Gesetz zur Abänderung des Gesetzes Nr. 30/2001 vom 26. April 2001 über die Organisation und die Befugnisse der Ministerien, Sitz Vojkova 1B, 1000 Ljubljana, Slowenien;
+- 27. NWD Spanien, Agencia Estatal de Meteorología del Reino de España, eine staatliche Agentur gemäss dem königlichen Dekret Nr. 186 / 2008 vom 8. Februar 2008, das im amtlichen Mitteilungsblatt vom 14. Februar 2008 veröffentlicht wurde, registriert unter der Nummer Q-2801668-A, Sitz Leonardo Prieto Castro, 8, 28040 Madrid, Spanien;
+- 28. NWD Schweden, Schwedisches Meteorologisches und Hydrologisches Institut, eine staatliche Einrichtung, die durch die Verordnung SFS 1918:903 vom 29. Oktober 1918 geschaffen wurde, für die MwSt registriert unter der Nummer SE202100069601, Sitz 601 76 Norrköping, Schweden;
+- 29. NWD Schweiz, Bundesamt für Meteorologie und Klimatologie (Meteo Schweiz) des Eidgenössischen Departements des Innern, Sitz Operation Center 1, Postfach 257, 8058 Flughafen Zürich, Schweiz;
+- 30. NWD Ehemalige Jugoslawische Republik Mazedonien, Hydrometeorologischer Dienst (HMD), geschaffen durch 5732131/Amtsblatt 58/2000 vom 27. Juli 2000, Sitz Skupi 28, Skopje – 1000, Ehemalige Jugoslawische Republik Mazedonien.
+- 31. NWD des Vereinigten Königreichs, Met Office, eine staatliche Einrichtung, die 1996 durch die Rechtsverordnung Nr. SI1996/774 geschaffen wurde, für die MwSt registriert unter der Nummer UK888 8053 62, Sitz FitzRoy Road, Exeter, EX1 3PB, Vereinigtes Königreich.[^1]
 
-Im Folgenden werden diese NWD einzeln als «Gründungsmitglied» und gemeinsam als «Gründungsmitglieder» bezeichnet.
+Im Folgenden werden diese NWD einzeln als «Mitglied» und gemeinsam als «Mitglieder» bezeichnet.[^2]
 
 Sofern dieses Abkommen nichts anderes vorsieht, haben die in diesem Abkommen verwendeten Begriffe die Bedeutung, die in Anhang 1 dieses Abkommens erläutert wird.
 
@@ -85,12 +95,12 @@ Die Vereinigung hat zum Zweck, im gemeinsamen Interesse der Mitglieder die forma
 
 - a) erstrangiges Fachwissen in den Bereichen Meteorologie, Klima und Umwelt sowie in den damit zusammen hängenden Tätigkeiten;
 - b) technische Hilfe für die in diesen Bereichen arbeitenden Wissenschaftlerinnen und Wissenschaftler;
-- c) hochwertige Basisdaten und Produkte;
+- c) hochwertige Daten[^3] und Produkte;
 - d) wirksame Kommunikation mit der EU und der EK im Hinblick auf Fragen, die die Gesamtheit der Mitglieder betreffen.
 
 <sup>2.</sup>
 
-Die Zusammenarbeit im Rahmen der Vereinigung umfasst die Bereiche, die die Kernaufgaben der Mitglieder betreffen, darunter:
+Die Zusammenarbeit im Rahmen der Vereinigung umfasst die Bereiche, die die Kernaufgaben der Mitglieder betreffen, darunter (ohne sich jedoch auf diese Bereiche zu beschränken)[^4]:
 
 - a) Beobachtungssysteme;
 - b) Datenbanken;
@@ -124,7 +134,7 @@ Die Zusammenarbeit im Rahmen der Vereinigung umfasst die Bereiche, die die Kerna
 
 <sup>4.</sup> Der Beschluss, ein Fakultativprogramm aufzustellen, wird von der Mitgliederversammlung getroffen, in der Mitglieder ihre Absicht erklären, an dem Programm teilzunehmen.
 
-<sup>5.</sup> Jedes Mitglied muss seine Entscheidung, an einem Fakultativprogramm teilzunehmen und Mittel für dieses Programm bereitzustellen, innerhalb von drei Monaten nach dem Beschluss der Mitgliederversammlung, das Fakultativprogramm aufzustellen, schriftlich bestätigen. Der Programmbeschluss tritt in Kraft, wenn mindestens ein Drittel der Mitglieder teilnimmt. Nach dem Inkrafttreten eines Fakultativprogrammbeschlusses werden die Mitglieder, die ihre Entscheidung, am Programm teilzunehmen und Mittel dafür bereitzustellen, bestätigt haben, als teilnehmende Mitglieder bezeichnet. Die Durchführung des Programms beginnt erst dann, wenn die Beiträge der Mitglieder, die ihre Teilnahme bestätigt haben, insgesamt mindestens 80 Prozent aller Beiträge derjenigen Mitglieder ausmachen, die ihre Absicht erklärt haben, am Fakultativprogramm teilzunehmen. Ansonsten überprüft die Mitgliederversammlung den Beschluss.
+<sup>5.</sup> Jedes Mitglied muss seine Entscheidung, an einem Fakultativprogramm teilzunehmen und Mittel für dieses Programm bereitzustellen, innerhalb von drei Monaten nach dem Beschluss der Mitgliederversammlung, das Fakultativprogramm aufzustellen, schriftlich bestätigen. Der Programmbeschluss tritt in Kraft, wenn mindestens zwei[^5] Mitglieder teilnehmen. Nach dem Inkrafttreten eines Fakultativprogrammbeschlusses werden die Mitglieder, die ihre Entscheidung, am Programm teilzunehmen und Mittel dafür bereitzustellen, bestätigt haben, als teilnehmende Mitglieder bezeichnet. Die Durchführung des Programms beginnt erst dann, wenn die Beiträge der Mitglieder, die ihre Teilnahme bestätigt haben, insgesamt mindestens 80 Prozent aller Beiträge derjenigen Mitglieder ausmachen, die ihre Absicht erklärt haben, am Fakultativprogramm teilzunehmen. Ansonsten überprüft die Mitgliederversammlung den Beschluss.
 
 <sup>6.</sup> Die Mitglieder haben das Recht, im Laufe der Durchführung eines Fakultativprogramms teilnehmende Mitglieder zu werden. In diesem Fall müssen sie die teilnehmenden Mitglieder für die vor ihrem Beitritt entstandenen Kosten des Fakultativprogramms entschädigen. Die Höhe der Entschädigung wird von den teilnehmenden Mitgliedern nach Rücksprache mit der geschäftsführenden Direktorin oder dem geschäftsführenden Direktor festgelegt, die oder der in dieser Frage Hilfe und Beratung bietet.
 
@@ -146,7 +156,7 @@ Die Zusammenarbeit im Rahmen der Vereinigung umfasst die Bereiche, die die Kerna
 
 <sup>5.</sup> Die Jahrestagung der Mitgliederversammlung findet jedes Jahr am dritten Montag im Mai am Sitz der Vereinigung statt; wenn der dritte Montag des Monats Mai in Belgien kein Werktag ist, findet die Tagung am ersten Werktag nach dem dritten Montag im Mai statt. Die Mitgliederversammlung kann jedoch einstimmig beschliessen, die Jahrestagung an einem anderen Ort und/oder zu einem früheren oder späteren Zeitpunkt durchzuführen, sofern der Jahresabschluss innerhalb der vom belgischen Recht vorgesehenen Fristen vorgelegt und gebilligt wird.
 
-<sup>6.</sup> Die Mitglieder von EUMETNET, die nicht Mitglieder der Vereinigung sind, haben das Recht, an allen Tagungen der Mitgliederversammlung teilzunehmen, wobei (i) diese Mitglieder kein Stimmrecht haben, solange sie nicht Vollmitglieder der Vereinigung sind, und (ii) dieses Recht auf Teilnahme erlischt, wenn diese Mitglieder von EUMETNET nicht innerhalb von fünf (5) Jahren nach Inkrafttreten dieses Abkommens Vollmitglieder der Vereinigung geworden sind.
+<sup>6.</sup> …[^6]
 
 ###### Art. 5 Verwaltung
 
@@ -211,10 +221,10 @@ Die Mitgliederversammlung beschliesst einstimmig mit den Stimmen aller stimmbere
 - c) die Dauer jedes Hauptprogramms sowie den Höchstbetrag seiner Ausgaben;
 - d) den Höchstbetrag der Ausgaben des Sekretariats im Zeitraum von drei Jahren;
 - e) die Zulassung neuer Mitglieder;
-- f) die Aufstellung von gemeinsamen Projekten mit Dritten und die Aufnahme von Kooperationsbeziehungen mit Einrichtungen ausserhalb der Vereinigung;
-- g) jegliche Änderung dieses Abkommens und jegliche Ausweitung der Tätigkeiten der Vereinigung;
-- h) die Befreiung eines aus der Vereinigung ausscheidenden Mitglieds von der Haftung für Verbindlichkeiten, die vor der amtlichen Mitteilung seines Ausscheidens aus der Vereinigung eingegangen wurden; das betreffende Mitglied nimmt nicht an der diesbezüglichen Abstimmung teil;
-- i) das Weiterbestehen der Vereinigung trotz der Auflösung einer juristischen Person, die Mitglied der Vereinigung ist;
+- f)[^7] die Aufstellung von Projekten mit Dritten, wenn kein vorab bestimmter Teil der Mitglieder involviert ist;
+- g)[^8] die Erstellung von Memoranden über die Zusammenarbeit oder Memoranda of Understanding;
+- h)[^9] jegliche Änderung dieses Abkommens und jegliche Ausweitung der Tätigkeiten der Vereinigung;
+- i)[^10] die Befreiung eines aus der Vereinigung ausscheidenden Mitglieds von der Haftung für Verbindlichkeiten, die vor der amtlichen Mitteilung seines Ausscheidens aus der Vereinigung eingegangen wurden; das betreffende Mitglied nimmt nicht an der diesbezüglichen Abstimmung teil;
 - j) die Auflösung der Vereinigung und in diesem Fall des Beschlusses über die für die Durchführung der Programme erforderlichen Verträge und die gemeinsamen Vermögenswerte;
 - k) die Aufnahme von Krediten durch die Vereinigung, welche die in den Vorschriften für die Finanzverwaltung vorgesehenen Höchstgrenzen überschreiten;
 - l) die Verlegung des Sitzes der Vereinigung.
@@ -228,8 +238,10 @@ Die Mitgliederversammlung ist befugt, mit einer Mehrheit von zwei Dritteln der a
 - c) den Jahreshaushalt der Hauptprogramme im Rahmen der im Programmbeschluss vorgesehenen finanziellen Höchstgrenzen zu genehmigen, wenn dies erforderlich ist;
 - d) den Jahresarbeitsplan und den Jahreshaushalt des Sekretariats im Rahmen der für den Zeitraum von drei Jahren vorgesehenen finanziellen Höchstgrenzen zu genehmigen;
 - e) ihre Zustimmung zu künftigen Beschlüssen betreffend Transaktionen gemäss den Bestimmungen der Finanzverwaltung zu geben, darunter auch zu Krediten, welche die in den Vorschriften für die Finanzverwaltung vorgesehenen Höchstgrenzen unterschreiten;
-- f) die Beitrittsentgelte der Mitglieder nach der BNE-Skala gemäss Artikel 9 zu genehmigen;
-- g) den Ausschluss eines Mitglieds zu beschliessen; das betreffende Mitglied nimmt nicht an der diesbezüglichen Abstimmung teil.
+- f)[^11] Projekte mit Dritten aufzustellen, wenn ein vorab bestimmter Teil der Mitglieder involviert ist;
+- g)[^12] die Kooperationsabkommen zu genehmigen;
+- h)[^13] die Beitrittsentgelte der Mitglieder nach der BNE-Skala gemäss Artikel 9 zu genehmigen;
+- i)[^14] den Ausschluss eines Mitglieds zu beschliessen; das betreffende Mitglied nimmt nicht an der diesbezüglichen Abstimmung teil.
 
 <sup>5.</sup>
 
@@ -286,7 +298,7 @@ In Fällen, für die dieses Abkommen keine qualifizierte Mehrheit vorsieht, fäl
 
 <sup>8.</sup> Das Rechnungsjahr beginnt am 1. Januar und endet am 31. Dezember. Das erste Rechnungsjahr beginnt am Tag der Hinterlegung dieses Abkommens und endet am 31. Dezember 2010.
 
-<sup>9.</sup> Die geschäftsführende Direktorin oder der geschäftsführende Direktor arbeitet gemäss dem belgischen Gesetz vom 17. Juli 1975 über die Rechnungslegung und den (regelmässig abgeänderten) Anwendungsvorschriften den Jahresabschluss aus. Der Jahresabschluss wird der Mitgliederversammlung auf der Jahrestagung zur Zustimmung vorgelegt.
+<sup>9.</sup> Die geschäftsführende Direktorin oder der geschäftsführende Direktor arbeitet gemäss den bestehenden Rechnungslegungsvorschriften und den (regelmässig abgeänderten) Anwendungsvorschriften den Jahresabschluss aus.[^15] Der Jahresabschluss wird der Mitgliederversammlung auf der Jahrestagung zur Zustimmung vorgelegt.
 
 ###### Art. 10 Rechnungsprüfung
 
@@ -300,7 +312,7 @@ In Fällen, für die dieses Abkommen keine qualifizierte Mehrheit vorsieht, fäl
 
 <sup>1.</sup> Alle Mitglieder der Vereinigung haften gesamtschuldnerisch für alle Schulden der Vereinigung. Ein beitretendes Mitglied kann von der Haftung für Schulden befreit werden, die der Vereinigung vor seinem Beitritt entstanden sind. Ein Mitglied, das aus der Vereinigung ausscheidet, haftet auch weiterhin für die Verbindlichkeiten, die die Vereinigung vor der amtlichen Mitteilung des Ausscheidens dieses Mitglieds eingegangen ist, sofern die Mitgliederversammlung nichts anderes beschliesst.
 
-<sup>2.</sup> Wenn ein Dritter wegen einer von der Vereinigung zu verantwortenden Nichteinhaltung gerichtlich gegen ein Mitglied oder mehrere Mitglieder in ihrer Eigenschaft als Gesamtschuldner vorgeht, wird die finanzielle Belastung der Vereinigung intern und ohne dass dies die Rechte Dritter berührt von allen Mitgliedern getragen, mit Ausnahme von Fällen, in denen die Nichteinhaltung seitens der Vereinigung die Folge des Verhaltens insbesondere von einem oder mehreren Mitgliedern ist; in solchen Fällen wird die mit dem Gerichtsverfahren verbundene finanzielle Belastung intern letztlich von dem oder den verantwortlichen Mitgliedern getragen.
+<sup>2.</sup> Wenn ein Dritter wegen einer von der Vereinigung zu verantwortenden Nichteinhaltung gerichtlich gegen ein Mitglied oder mehrere Mitglieder in ihrer Eigenschaft als Gesamtschuldner vorgeht, wird die finanzielle Belastung der Vereinigung intern und ohne dass dies die Rechte Dritter berührt von allen Mitgliedern getragen, mit Ausnahme von Fällen, in denen die Nichteinhaltung seitens der Vereinigung die Folge des Verhaltens insbesondere von einem oder mehreren Mitgliedern ist, die mit solchem Dritten in Beziehung stehen; in solchen Fällen wird die mit dem Gerichtsverfahren verbundene finanzielle Belastung intern letztlich von dem oder den verantwortlichen Mitgliedern getragen. Daraus folgt, dass die nicht mit dem Dritten in Beziehung stehenden Mitglieder intern die mit dem Gerichtsverfahren verbundene finanzielle Belastung nicht zu tragen haben.[^16]
 
 <sup>3.</sup> Die Haftung der Mitglieder für die Schulden der Vereinigung entspricht gemäss den Vorschriften der Finanzverwaltung ihrem Anteil an der Finanzierung des betreffenden Programms und/oder der Vereinigung.
 
@@ -337,9 +349,9 @@ Die Mitglieder, die nicht an einem Fakultativprogramm teilgenommen haben, könne
 
 ###### Art. 13 Zusammenarbeit mit Dritten
 
-<sup>1.</sup> Um seinen Zweck zu verwirklichen und sofern die Mitgliederversammlung bestätigt, dass für alle Mitglieder der Vereinigung ein Nutzen zu erwarten ist, kann die Mitgliederversammlung beschliessen, mit nicht an der Vereinigung beteiligten Dritten eine Kooperation zu beginnen und Verträge abzuschliessen. Jede Kooperation und jeder Vertrag dieser Art wird in geeigneter Form schriftlich dokumentiert.
+<sup>1.</sup> Um seinen Zweck zu verwirklichen und sofern die Mitgliederversammlung bestätigt, dass für alle Mitglieder der Vereinigung ein Nutzen zu erwarten ist, kann die Mitgliederversammlung beschliessen, mit nicht an der Vereinigung beteiligten Dritten eine Kooperation zu beginnen und Verträge abzuschliessen. Jede Kooperation und jeder Vertrag dieser Art wird in geeigneter Form schriftlich dokumentiert und führt auf, welche Rechte und Pflichten die Vereinigung und die mit ihr zusammenarbeitende Einrichtung bei der Umsetzung der Kooperationsziele haben.[^17]
 
-<sup>2.</sup> Jedes Kooperationsabkommen führt auf, welche Rechte und Pflichten die Vereinigung und die mit ihr zusammenarbeitende Einrichtung bei der Umsetzung der Kooperationsziele haben. Eine Vertreterin oder ein Vertreter der Einrichtung kann als Beobachterin bzw. als Beobachter zur Teilnahme an den diesbezüglichen Debatten der Mitgliederversammlung eingeladen werden.
+<sup>2.</sup> …[^18] Eine Vertreterin oder ein Vertreter der Einrichtung kann als Beobachterin bzw. als Beobachter zur Teilnahme an den diesbezüglichen Debatten der Mitgliederversammlung eingeladen werden.
 
 <sup>3.</sup> Die Mitgliederversammlung kann, wenn sie einen Nutzen für die Vereinigung bestätigt, eine oder mehrere Einrichtungen, mit denen sie zusammenarbeitet, einladen, als Partner («Partner») an Tagungen der Mitgliederversammlung teilzunehmen. Es liegt im Ermessen der Mitgliederversammlung, welche Debatten der Partner als Beobachter verfolgen kann. Es liegt im Ermessen der Mitgliederversammlung, einen Partner einzuladen, Mitglied zu werden (siehe Art. 18). Ein Partner ist nicht stimmberechtigt.
 
@@ -371,19 +383,19 @@ Bei Streitigkeiten zwischen Mitgliedern ist alles zu unternehmen, um eine einver
 
 ###### Art. 18 Neue Mitglieder
 
-<sup>1.</sup> Die Mitgliederversammlung kann Anträge von NWD entgegennehmen, wobei die Mitglieder von EUMETNET, die zum Zeitpunkt der Errichtung der Vereinigung bereits Mitglieder waren, Anspruch auf Beitritt haben, wenn sie einen schriftlichen Antrag an die geschäftsführende Direktorin oder den geschäftsführenden Direktor richten («neue Mitglieder»).
+<sup>1.</sup> Die Mitgliederversammlung kann Anträge von NWDs für einen Beitritt zur Vereinigung entgegennehmen, sofern diese einen schriftlichen Antrag an die geschäftsführende Direktorin oder den geschäftsführenden Direktor richten («neue Mitglieder»).[^19]
 
 <sup>2.</sup> Die neuen Mitglieder, die der Vereinigung beitreten, sind Teilnehmer aller Hauptprogramme. Es wird nicht von ihnen erwartet, dass sie rückwirkend Beiträge zu den Hauptprogrammen leisten, sofern diese nicht umfangreiche Investitionen erfordern; dies wird von der Mitgliederversammlung entschieden.
 
 <sup>3.</sup> Neue Mitglieder können von der Haftung für Schulden befreit werden, die der Vereinigung vor ihrem Beitritt entstanden sind.
 
-<sup>4.</sup> Die Erweiterung der Vereinigung durch die Aufnahme neuer Mitglieder sollte in der Regel der Erweiterung des Europäischen Wirtschaftsraums folgen.
+<sup>4.</sup> …[^20]
 
 ###### Art. 19 Dauer
 
-<sup>1.</sup> Die Vereinigung wird für die Dauer von zehn (10) Jahren errichtet. Nach acht (8) Jahren Tätigkeit prüft die Mitgliederversammlung, ob eine Verlängerung dieses Abkommens sinnvoll ist.
+<sup>1.</sup> Die Vereinigung wird für eine bestimmte Dauer bis zum 31. Dezember 2028 errichtet. Ab dem 1. Januar 2027 prüft die Mitgliederversammlung, ob eine Verlängerung dieses Abkommens sinnvoll ist.[^21]
 
-<sup>2.</sup> Die Auflösung einer juristischen Person, die Mitglied der Vereinigung ist, hat nicht die Auslösung der Vereinigung zur Folge, sofern die Mitgliederversammlung nichts anderes beschliesst.
+<sup>2.</sup> Die Auflösung einer juristischen Person, die Mitglied der Vereinigung ist, hat nicht die Auslösung der Vereinigung zur Folge, sofern die Mitgliederversammlung nicht einstimmig etwas anderes beschliesst[^22].
 
 <sup>3.</sup> Die Mitgliederversammlung kann die Auflösung der Vereinigung beschliessen. In diesem Fall beschliesst die Mitgliederversammlung Vorkehrungen im Hinblick auf die laufenden Programme und die gemeinsamen Vermögenswerte.
 
@@ -403,7 +415,7 @@ Unterzeichnet in Brüssel am 17. September 2009 in 21 Originalausfertigungen; je
 
 Anhang 1
 
-# Begriffe
+# Terminologie
 
 *Arbeitsabkommen*– Die Arbeitsabkommen der Vereinigung werden von der Mitgliederversammlung angenommen und in einem separaten Dokument erläutert.
 
@@ -421,8 +433,6 @@ Anhang 1
 
 *BNE-Skala* – Durchschnittliches Bruttonationaleinkommen des Staates des betreffenden Mitglieds der Vereinigung in den letzten drei Kalenderjahren, für die OECD-Statistiken vorliegen.
 
-*EUMETNET* – Die nationalen Wetterdienste Europas haben EUMETNET 1996 als Konferenz der europäischen NWD gegründet. EUMETNET ist ein Verein ohne Rechtspersönlichkeit und hat im Wesentlichen die Aufgabe, die Zusammenarbeit zwischen den Mitgliedern zu fördern und die Gesamtheit der Mitglieder nach aussen hin zu vertreten, insbesondere in den Beziehungen zu europäischen Organisationen und vor allem zur EU und der EK. In Bereichen wie Wissenschaft, Technik, Qualifikationen und Dienstleistungen konnte die Zusammenarbeit der Mitglieder verstärkt werden. Schwerpunkte der Zusammenarbeit sind die Kernkompetenzen der Mitglieder, darunter insbesondere Beobachtungssysteme, Datenbanken, Datenverarbeitungs- und Datenübertragungssysteme, Vorhersageprodukte, Forschung und Entwicklung, Ausbildung, Koordination der technischen Hilfe sowie die Produktion der für die Endverbraucherinnen und Endverbraucher – d.h. vor allem die europäischen Bürgerinnen und Bürger – wichtigsten Ausgangsdaten. Zum Zeitpunkt der Errichtung der Wirtschaftlichen Interessenvereinigung (GIE) EUMETNET sind die folgenden NWD Mitglieder des EUMETNET: die nationalen Wetterdienste Belgiens, Dänemarks, Deutschlands, Estlands, Finnlands, Frankreichs, Griechenlands, Irlands, Islands, Italiens, Kroatiens, Lettlands, Luxemburgs, der Niederlande, Norwegens, Österreichs, Polens, Portugals, Schwedens, der Schweiz, Serbiens, Sloweniens, Spaniens, Ungarns, des Vereinigten Königreichs und Zyperns.
-
 *Arbeitsgruppen* – Informelle Gruppen, die auf Antrag eines oder mehrerer Mitglieder und mit Zustimmung der Mitgliederversammlung gebildet werden, um in Fragen, die für alle Mitglieder von Interesse und von Nutzen sind, zu ermitteln, zu koordinieren, zu fördern und Bericht zu erstatten. Im Allgemeinen werden die Kosten einer Arbeitsgruppe von denjenigen Mitgliedern getragen, die ihr angehören.
 
 *Urheber*– Person oder Rechtssubjekt, die bzw. das ein Element der erworbenen Kenntnisse geschaffen hat.
@@ -433,7 +443,7 @@ Anhang 1
 
 *WMO*– World Meteorological Organization (Weltorganisation für Meteorologie)
 
-*Programm*– Ein Hauptprogramm oder ein Fakultativprogramm, das von der Vereinigung eingerichtet wurde, um das Fachwissen und die Anlagen der Mitglieder zu nutzen, wobei Aufgaben und Mittelgerecht verteilt werden. .
+*Programm*– Eine gemeinsame Tätigkeit, die von der Vereinigung eingerichtet wurde, um das Fachwissen und die Anlagen der Mitglieder zu nutzen, wobei Aufgaben und Mittelgerecht verteilt werden.
 
 *Fakultativprogramme* – Programme, die von Mitgliedern der Vereinigung getragen werden.
 
@@ -443,7 +453,15 @@ Anhang 1
 
 *Sekretariat* – Die Mitgliederversammlung richtet ein Sekretariat ein, das die Tagungen der Mitgliederversammlung organisiert und bei der Umsetzung der Strategie der Vereinigung Hilfestellung leistet. Zudem erfüllt das Sekretariat die Aufgaben, mit denen es gemäss diesem Abkommen betraut ist und die ihm auf Beschluss des Leitungsorgans zukommen.
 
-*NWD* – Nationaler Wetterdienst.
+*NWD* – Nationaler meteorologischer oder hydrometeorologischer Wetterdienst (im Singular oder im Plural).
+
+*Kooperationsabkommen* – Ein zwischen der Vereinigung und einem (oder mehreren) Dritten geschlossenes Abkommen, an dem sich der/die Dritte/n beteiligt/beteiligen und somit ein bereits bestehendes Programm mitfinanziert/mitfinanzieren.
+
+*Memorandum of Understanding* – Eine zwischen der Vereinigung und einem oder mehreren Dritten abgegebene Absichtserklärung, bei der es sich nicht um ein Kooperationsabkommen handelt und die den Austausch von Geldbeträgen beinhalten kann.
+
+*Memorandum über die Zusammenarbeit* – Ein zwischen der Vereinigung und einem oder mehreren Dritten geschlossenes Abkommen, bei dem es sich nicht um ein Kooperationsabkommen handelt und unter dem keinerlei Geldbeträge ausgetauscht werden.
+
+*Projekte mit Dritten* – Ein Projekt, bei dem sich die Vereinigung mittels Vertrag oder anderweitig mit einem (oder mehreren) Dritten (z.B. mit der EU) im Rahmen einer Projektarbeit verpflichtet und dessen Finanzierung über externe oder gemeinsame Mittel erfolgen kann. Solche Projekte unterscheiden sich von den Programmen, da Letztere ausschliesslich zum Nutzen der Mitglieder eingerichtet werden, während die Projekte mit Dritten zum gemeinsamen Nutzen des (oder der) Dritten und der Mitglieder eingerichtet werden.
 
 Geltungsbereich am 6. Juni 2013
 
@@ -463,9 +481,9 @@ Geltungsbereich am 6. Juni 2013
 | Lettland | 17. September | 2009 U | 17. September | 2009 |
 | Luxemburg | 17. September | 2009 U | 17. September | 2009 |
 | Malta | 1. Juni | 2013 U | 1. Juni | 2013 |
-| Mazedonien | 1. Januar | 2011 U | 1. Januar | 2011 |
 | Montenegro | 1. Januar | 2011 U | 1. Januar | 2011 |
 | Niederlande | 17. September | 2009 U | 17. September | 2009 |
+| Nordmazedonien | 1. Januar | 2011 U | 1. Januar | 2011 |
 | Norwegen | 17. September | 2009 U | 17. September | 2009 |
 | Österreich | 17. September | 2009 U | 17. September | 2009 |
 | Polen | 17. September | 2009 U | 17. September | 2009 |
@@ -479,3 +497,26 @@ Geltungsbereich am 6. Juni 2013
 | Ungarn | 17. September | 2009 U | 17. September | 2009 |
 | Vereinigtes Königreich | 17. September | 2009 U | 17. September | 2009 |
 | Zypern | 3. November | 2009 U | 3. November | 2009 |
+
+[^1]: Fassung gemäss Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^2]: Fassung gemäss Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^3]: Ausdruck gemäss Art. 2 Ziff. 2.1 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^4]: Klammer eingefügt durch Art. 2 Ziff. 2.1 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^5]: Ausdruck gemäss Art. 2 Ziff. 2.2 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^6]: Aufgehoben durch Art. 2 Ziff. 2.3 des Änderungsabk. vom 21. Nov. 2018, mit Wirkung für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^7]: Fassung gemäss Art. 2 Ziff. 2.4 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^8]: Eingefügt durch Art. 2 Ziff. 2.4 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^9]: Ursprünglich: Bst. g.
+[^10]: Ursprünglich: Bst. h. Ursprünglicher Bst. i aufgehoben durch Art. 2 Ziff. 2.4 des Änderungsabk. vom 21. Nov. 2018, mit Wirkung für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^11]: Eingefügt durch Art. 2 Ziff. 2.4 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^12]: Eingefügt durch Art. 2 Ziff. 2.4 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^13]: Ursprünglich: Bst. f.
+[^14]: Ursprünglich: Bst. g.
+[^15]: Fassung gemäss Art. 2 Ziff. 2.5 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^16]: Fassung gemäss Art. 2 Ziff. 2.6 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^17]: Fassung des zweiten Satzes gemäss Art. 2 Ziff. 2.7 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^18]: Erster Satz aufgehoben durch Art. 2 Ziff. 2.7 des Änderungsabk. vom 21. Nov. 2018, mit Wirkung für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^19]: Fassung gemäss Art. 2 Ziff. 2.8 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^20]: Aufgehoben durch Art. 2 Ziff. 2.8 des Änderungsabk. vom 21. Nov. 2018, mit Wirkung für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^21]: Fassung gemäss Art. 2 Ziff. 2.9 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
+[^22]: Worte gemäss Art. 2 Ziff. 2.9 des Änderungsabk. vom 21. Nov. 2018, in Kraft für die Schweiz seit 21. Nov. 2018 (AS 2023 170).
