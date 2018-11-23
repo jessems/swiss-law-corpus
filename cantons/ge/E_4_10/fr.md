@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170230/fr"
+version: "2018-11-24"
+source: "https://www.lexfind.ch/tolv/170231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -167,27 +167,7 @@ a) de la compétence prévue à l’alinéa 1, lettre d;
 b) de la compétence pour statuer sur le placement dans un établissement d’exécution ouvert ou sur l’octroi d’allégements dans l’exécution,
 impose à l’autorité désignée d’obtenir l’approbation de l’entité administrative immédiatement supérieure. (11)
 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
-Art. 5A (10) Devoir d’information
-Coopération
-
-1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité (13) et la direction de l’établissement d’exécution de la peine ou de
-la mesure, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives.
-Etat de nécessité
-
-2 Les médecins, les psychologues et tout autre intervenant thérapeutique informent sans délai le département de la sécurité (13) ou la direction de l’établissement d’exécution de la
-peine ou de la mesure de tout fait dont ils ont connaissance et qui serait de nature à faire craindre pour la sécurité de la personne détenue, celle de l’établissement, du personnel, des
-intervenants et des codétenus ou celle de la collectivité, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts sauvegardés par une
-telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP).
-Evaluation de la dangerosité
-
-3 Les médecins, les psychologues et tout autre intervenant thérapeutique peuvent communiquer aux autorités compétentes, au sens des articles 3 et 5 de la présente loi ou à tout
-expert mandaté par elles, tout fait pertinent de nature à influencer la peine ou la mesure en cours, permettant d’évaluer le caractère dangereux d’une personne condamnée à une peine
-ou à une mesure, ou de se prononcer sur un éventuel allègement dans l’exécution de celle-ci. Ils doivent le faire sur requête spécifique et motivée desdites autorités.
-Levée du secret professionnel
-
-4 Lorsqu’une information est couverte par le secret professionnel et sous réserve de l’alinéa 2, la personne condamnée est consultée et doit préalablement donner son accord à sa
-transmission. En cas de refus, les médecins, les psychologues et tout autre intervenant thérapeutique saisissent la commission du secret professionnel instituée par la loi sur la santé,
-du 7 avril 2006.
+Art. 5A (13)
 Art. 6 Conseil d’Etat
 1 Le Conseil d’Etat est compétent pour :
 a) édicter par voie de règlement les dispositions disciplinaires en matière d’exécution des peines et des mesures (art. 91, al. 3, CP);
@@ -200,7 +180,6 @@ g) adhérer aux accords intercantonaux sur la création et l’exploitation conj
 h) désigner les établissements privés d’exécution des peines et des mesures (art. 379, al. 1, CP);
 i) édicter par voie de règlement les dispositions précisant les modalités de participation des condamnés aux frais d’exécution des peines et des mesures (art. 380, al. 3, CP).
 2 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
-
 Art. 7 Grand Conseil
 1 Le Grand Conseil exerce le droit de grâce (art. 381, lettre b, CP).
 2 Il peut déléguer ce droit à une commission formée dans son sein.
@@ -213,6 +192,7 @@ supplétif, ainsi qu’à ses dispositions cantonales d’application.
 Art. 9 Poursuites à raison de propos tenus devant le Grand Conseil
 1 Les députés, les conseillers d’Etat et les magistrats du pouvoir judiciaire ne peuvent être poursuivis pénalement à raison des propos qu'ils tiennent ou des écrits qu'ils produisent
 devant le Grand Conseil ou l'une de ses commissions (art. 7, al. 2, lettre a, CPP).
+
 2 A la demande du Ministère public, le Grand Conseil peut toutefois lever cette immunité.
 3 La décision du Grand Conseil est prise à la majorité absolue et sur présentation d'un rapport de la commission législative, qui aura notamment entendu celui qui fait l'objet de la
 demande de levée d'immunité.
@@ -281,7 +261,6 @@ l’assistance judiciaire.
 2 Il administre les preuves nécessaires à cet effet.
 
 Chapitre IV Moyens de preuve
-
 Art. 21 Auditions par le Ministère public
 1 Les collaborateurs scientifiques du Ministère public peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP). (11)
 2 Les collaborateurs scientifiques du Ministère public peuvent assister et participer aux auditions exécutées par les magistrats du Ministère public. (11)
@@ -294,6 +273,7 @@ Art. 24 Protection de personnes en dehors de la procédure
 1 Lorsque des personnes doivent être protégées en dehors de la procédure pénale, le Ministère public prend les mesures rendues nécessaires par les circonstances (art. 156 CPP).
 2 A cet effet, il peut requérir l’intervention ou l’assistance d’autres services de l’Etat.
 3 La loi fédérale sur la protection extraprocédurale des témoins, du 23 décembre 2011, est réservée. (11)
+
 Art. 25 Experts officiels
 Revêtent la qualité d’experts officiels (art. 183, al. 2, CPP) :
 a) les spécialistes rattachés au Centre universitaire romand de médecine légale; (6)
@@ -362,7 +342,6 @@ Art. 35 Procédure pénale en matière de contraventions
 Dans la procédure pénale en matière de contraventions, le Ministère public a qualité pour :
 a) former opposition à l’ordonnance pénale de l’autorité administrative compétente (art. 354 en relation avec l’art. 357, al. 2, CPP);
 b) recourir contre l'ordonnance de classement de l'autorité administrative compétente (art. 393 CPP en relation avec l'art. 357, al. 3, CPP).
-
 Art. 36 Procédure en cas de décisions judiciaires ultérieures indépendantes (11)
 1 Le Tribunal d’application des peines et des mesures connaît des procédures postérieures au jugement visées à l’article 3, aux fins desquelles le droit fédéral impose l’intervention du
 juge (art. 363, al. 1, CPP).(11)
@@ -377,6 +356,7 @@ Art. 36A(11) Privation de liberté en vue d’une décision judiciaire ultérieu
 1 Lorsque des motifs de détention apparaissent dans le cadre d’une procédure postérieure au jugement pendante devant le Tribunal d’application des peines et des mesures
 conformément à l’article 36, la direction de la procédure exécute la procédure de détention en appliquant par analogie l’article 224 CPP et demande au Tribunal des mesures de
 contrainte d’ordonner la détention pour des motifs de sûreté.
+
 2 S’il y a péril en la demeure et qu’aucune procédure postérieure au jugement n’est encore pendante, le Ministère public peut décerner un mandat d’amener à l'encontre du condamné
 et proposer au Tribunal des mesures de contrainte, sans retard mais au plus tard dans les 48 heures à compter de l’arrestation, d’ordonner la détention pour des motifs de sûreté ou
 une mesure de substitution. Dans le même délai, il doit saisir le Tribunal d’application des peines et des mesures conformément à l’article 36.
@@ -446,7 +426,6 @@ d) l’autorité d’exécution (art. 16, 16a, al. 3, 17, 18, al. 1, phr. 1, 19,
 a) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou
 l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 b) allouer au lésé le montant de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation ainsi que les créances compensatrices lorsque ces
-
 mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 c) ordonner l’interruption puis la reprise de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 92 CP en relation avec l’art. 1, al. 2,
 lettre i, DPMin).
@@ -460,6 +439,7 @@ b) la levée d’une mesure de placement en établissement fermé (art. 15, al. 
 c) l’octroi d’autres allégements dans l’exécution de la peine ou de la mesure visées aux lettres a et b.
 
 Titre V Application de la loi fédérale sur la procédure pénale applicable aux mineurs (PPMin)
+
 Art. 47 Infractions de droit cantonal
 Les infractions prévues par la législation genevoise et commises par un mineur (art. 3, al. 1, DPMin; art. 1 PPMin) sont poursuivies et jugées conformément à la PPMin, appliquée à titre
 de droit cantonal supplétif, ainsi qu’à ses dispositions cantonales d’application.
@@ -529,7 +509,6 @@ Art. 61 Suspension et reprise de l’action pénale
 La suspension et la reprise de l’action pénale à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
-
 Art. 62 Suspension et reprise de l’exécution d’une sanction
 1 La suspension et la reprise de l’exécution d’une sanction à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Tribunal d’application des peines et des mesures;
@@ -615,7 +594,6 @@ Art. 76 Procédure pénale des majeurs
 Le Ministère public est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 91, al. 2, EIMP).
-
 Art. 77 Procédure pénale des mineurs
 Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin), le juge du Tribunal des mineurs est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
@@ -629,6 +607,7 @@ a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
 
 Section 2 Délégation à la Suisse
+
 Art. 79 Procédure pénale des majeurs
 1 Le Ministère public est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère d’exécution (art. 104, al. 1, phr. 1, EIMP);
@@ -701,7 +680,6 @@ d’un grade ou d’une fonction déterminés.
 lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN).
 5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les
 articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.(11)
-
 Art. 85A(11) Service central
 Le Ministère public assume les tâches du service central visé à l’article 12, alinéa 1, phrase 2, de l’ordonnance fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et
 sur l’identification de personnes inconnues ou disparues, du 3 décembre 2004.
@@ -715,6 +693,7 @@ c) la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973
 d) la loi relative au concordat sur l’entraide judiciaire et la coopération intercantonale en matière pénale, du 10 juin 1993. (1)
 Art. 87 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
+
 Art. 88(11) Dispositions transitoires
 Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’article 1, alinéa 1, s’appliquent à titre de droit cantonal supplétif.
 
@@ -755,7 +734,8 @@ a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 
 a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 
 12. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3)
-13. n.t. : rectification selon 7C/1, B 2 05 (5A/1, 5A/2)
+13. a. : 5A
+14. n.t. : rectification selon 7C/1, B 2 05 (5A/1, 5A/2)
 
 27.05.2011 27.09.2011
 
@@ -772,4 +752,5 @@ a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 
 01.01.2018
 15.04.2017 15.04.2017
+30.08.2018 24.11.2018
 04.09.2018 04.09.2018
