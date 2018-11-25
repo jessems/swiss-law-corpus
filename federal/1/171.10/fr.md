@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20180227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20180227-fr-pdf-a.pdf"
+version: "2018-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20181126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20181126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’Assemblée fédérale
 171.10
 
 (Loi sur le Parlement, LParl)
-du 13 décembre 2002 (Etat le 27 février 2018)
+du 13 décembre 2002 (Etat le 2 décembre 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. g, de la Constitution1,
@@ -58,12 +58,10 @@ Art. 2
 
 Réunion des conseils
 
-1 Le Conseil national et le Conseil des Etats se réunissent régulièrement en session
+1 Le Conseil national et le Conseil des États se réunissent régulièrement en session
 
 ordinaire.
-2 Chaque conseil peut décider de se réunir en session spéciale si les sessions ordinai-
-
-res ne lui permettent pas de traiter tous les objets prêts à être traités.
+2 Chaque conseil peut décider de se réunir en session spéciale si les sessions ordinaires ne lui permettent pas de traiter tous les objets prêts à être traités.
 3 Un quart des membres de l’un des conseils ou le Conseil fédéral peuvent demander
 
 la convocation des conseils ou de l’Assemblée fédérale (Chambres réunies) en
@@ -97,11 +95,11 @@ d.
 Assemblée fédérale
 
 déclarations du Conseil fédéral ou projets de déclaration du Conseil national
-et du Conseil des Etats de teneur identique déposés aux deux conseils.4
+et du Conseil des États de teneur identique déposés aux deux conseils.4
 
 4 Les conseils se réunissent, en règle générale, au cours des mêmes semaines en
-
 session ordinaire ou en session extraordinaire.5
+
 Art. 3
 
 Serment et promesse solennelle
@@ -114,7 +112,6 @@ nelle avant d’entrer en fonction.
 ou font la promesse solennelle devant l’Assemblée fédérale (Chambres réunies)
 immédiatement après leur élection, sauf disposition contraire de la loi.
 3 Tout élu qui refuse de prêter serment ou de faire la promesse solennelle renonce à
-
 sa fonction.
 4 La
 
@@ -123,8 +120,8 @@ d’observer la Constitution et les lois et de remplir en conscience les devoirs
 charge.»
 
 5 La formule de la promesse solennelle est la suivante: «Je promets d’observer la
-
 Constitution et les lois et de remplir en conscience les devoirs de ma charge.»
+
 Art. 4
 
 Publicité des débats
@@ -219,7 +216,7 @@ demander au Conseil fédéral et à l’administration fédérale de lui fournir
 
 a.7 qui concernent les procédures de co-rapport et les séances du Conseil fédéral;
 b.8 qui sont classées confidentielles ou secrètes pour des raisons relevant de la
-sécurité de l’Etat ou du renseignement, ou dont la prise de connaissance par
+sécurité de l’État ou du renseignement, ou dont la prise de connaissance par
 des personnes non autorisées peut porter préjudice aux intérêts du pays;
 6
 
@@ -247,7 +244,6 @@ Assemblée fédérale
 qui doivent rester confidentielles pour des motifs de protection de la personnalité.
 
 3 En cas de divergence entre un député et le Conseil fédéral quant à l’étendue du
-
 droit à l’information, le député peut saisir le collège présidentiel du conseil auquel il
 appartient. Le collège conduit la médiation entre le député et le Conseil fédéral.
 4 Le collège présidentiel statue définitivement lorsqu’un député et le Conseil fédéral
@@ -255,6 +251,7 @@ appartient. Le collège conduit la médiation entre le député et le Conseil f�
 sont en désaccord sur la nécessité de disposer d’une information pour l’exercice du
 mandat parlementaire.
 5 Lorsque le Conseil fédéral est en désaccord avec un député sur le droit de celui-ci à
+
 être informé (al. 2) et que la médiation du collège présidentiel reste infructueuse, il
 peut présenter un rapport plutôt que d’ouvrir ses dossiers.
 6 Pour préparer sa médiation, le collège présidentiel peut consulter tous les dossiers
@@ -288,27 +285,24 @@ Obligation de signaler les intérêts
 1 Lorsqu’il entre en fonction et au début de chaque année civile, tout député indique
 
 par écrit au bureau:
+a.10 ses activités professionnelles; s’il est salarié, il précise sa fonction et son
+employeur;
 
 9
+10
 
 4
 
-a.
-
-ses activités professionnelles;
-
-b.
-
-les fonctions qu’il occupe au sein d’organes de direction, de surveillance, de
-conseil ou autres dans des sociétés, établissements ou fondations suisses ou
-étrangers, de droit privé ou de droit public;
-
 RS 171.21
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019
+(RO 2018 3461; FF 2017 6425 6493).
 
 L sur le Parlement
 
 171.10
 
+b.11 les autres fonctions qu’il occupe au sein d’organes de direction, de surveillance, de conseil ou autres dans des sociétés, établissements ou fondations
+suisses ou étrangers, de droit privé ou de droit public;
 c.
 
 les fonctions de conseil ou d’expert qu’il exerce pour le compte de services
@@ -324,16 +318,18 @@ e.
 les fonctions qu’il exerce au sein de commissions ou d’autres organes de la
 Confédération.
 
-2 Les Services du Parlement établissent un registre public des indications fournies
+1bis Si le député exerce l’une des activités visées à l’al. 1, let. b à e, il précise s’il le
 
+fait à titre bénévole ou si l’activité concernée est rémunérée. Les défraiements ne
+sont pas pris en compte.12
+2 Les Services du Parlement établissent un registre public des indications fournies
 par les députés.
 3 Tout député dont les intérêts personnels sont directement concernés par un objet en
-
 délibération est tenu de le signaler lorsqu’il s’exprime sur cet objet au conseil ou en
 commission.
-4 Le secret professionnel au sens du code pénal10 est réservé.
+4 Le secret professionnel au sens du code pénal13 est réservé.
 
-Art. 11a11
+Art. 11a14
 
 Récusation
 
@@ -348,10 +344,31 @@ communautés, de partis ou d’associations, n’est pas un motif de récusation
 vement sur la récusation après avoir entendu le député concerné.
 Art. 12
 
-Indépendance à l’égard des Etats étrangers
+Indépendance à l’égard des États étrangers
 
 Il est interdit aux membres des conseils d’exercer une fonction officielle pour un
-Etat étranger et d’accepter des titres et décorations octroyés par des autorités étrangères.
+État étranger et d’accepter des titres et décorations octroyés par des autorités étrangères.
+
+11
+12
+13
+14
+
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019
+(RO 2018 3461; FF 2017 6425 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019
+(RO 2018 3461; FF 2017 6425 6493).
+RS 311.0
+Introduit par le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des
+commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
+FF 2011 1727 1749).
+
+5
+
+171.10
+
+Assemblée fédérale
+
 Art. 13
 
 Sanctions
@@ -370,10 +387,6 @@ l’exclure de la salle pour tout ou partie du reste de la séance.
 2 Si un député enfreint gravement les prescriptions en matière d’ordre ou de procé-
 
 dure, ou s’il viole le secret de fonction, le bureau du conseil concerné peut:
-
-10
-11
-
 a.
 
 lui infliger un blâme;
@@ -381,17 +394,6 @@ lui infliger un blâme;
 b.
 
 l’exclure pour six mois au plus des commissions dont il est membre.
-
-RS 311.0
-Introduit par le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information des
-commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
-FF 2011 1727 1749).
-
-5
-
-171.10
-
-Assemblée fédérale
 
 3 Si le député conteste le bien-fondé de la sanction, le conseil statue.
 
@@ -413,10 +415,15 @@ b.
 
 les juges des tribunaux fédéraux qui n’ont pas été élus par l’Assemblée fédérale;
 
-c.12 les membres du personnel de l’administration fédérale, y compris les unités
+c.15 les membres du personnel de l’administration fédérale, y compris les unités
 administratives décentralisées, des Services du Parlement, des tribunaux fédéraux, du secrétariat de l’Autorité de surveillance du Ministère public de la
 Confédération et du Ministère public de la Confédération, de même que les
 membres des commissions extra-parlementaires avec compétences décisionnelles, pour autant que les lois spéciales n’en disposent pas autrement;
+
+15
+
+6
+
 d.
 
 les membres du commandement de l’armée;
@@ -434,7 +441,14 @@ personnes de droit public ou de droit privé extérieures à l’administration 
 sont investies de tâches administratives et dans lesquelles la Confédération
 occupe une position prépondérante.
 
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+L sur le Parlement
+
 Art. 15
+
+171.10
 
 Procédure
 
@@ -447,15 +461,6 @@ charges elle entend exercer.
 incompatible avec ce mandat en vertu de l’art. 14, let. b à f, est déchue automatiquement de son mandat dans les six mois qui suivent la date à laquelle
 l’incompatibilité a été établie si elle n’a pas renoncé entre-temps à la fonction concernée.
 
-12
-
-6
-
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-L sur le Parlement
-
 Chapitre 3
 
 Immunité et garantie de participation aux sessions
@@ -464,11 +469,9 @@ Art. 16
 
 Immunité absolue
 
-171.10
-
 Aucun député ne peut être tenu pour juridiquement responsable des propos qu’il
 tient devant les conseils ou leurs organes.
-Art. 1713
+Art. 1716
 
 Immunité relative: portée et compétences
 
@@ -483,10 +486,35 @@ infractions qui relèvent de la juridiction cantonale.
 3 L’Assemblée fédérale (Chambres réunies) peut élire un procureur général extraor-
 
 dinaire.
+3bis Les présidents des commissions compétentes peuvent, d’un commun accord,
+
+renvoyer une demande de levée d’immunité insuffisamment fondée à l’autorité de
+poursuite pénale afin que cette dernière la modifie.17
 4 Si une requête est manifestement infondée, les présidents des commissions compé-
 
-tentes peuvent, d’un commun accord, liquider l’affaire eux-mêmes.
-Art. 17a14
+tentes peuvent, d’un commun accord, liquider l’affaire eux-mêmes. Ils en informent
+au préalable les commissions. Si la majorité d’une commission souhaite que la
+demande soit examinée, celle-ci est traitée selon la procédure ordinaire visée à
+l’art. 17a.18
+
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+
+7
+
+171.10
+
+Assemblée fédérale
+
+Art. 17a19
 
 Immunité relative: procédure
 
@@ -510,26 +538,13 @@ faire représenter, ni se faire accompagner par un tiers.
 tion est rendue publique. Les membres des deux conseils en sont informés simultanément par écrit.
 7 Si le député en cause est membre d’une des commissions compétentes, il se récuse.
 
-13
-14
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-Introduit par le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à lever
-l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-
-7
-
-171.10
 Art. 18
-
-Assemblée fédérale
 
 Levée du secret des postes et des télécommunications et
 autres mesures d’enquête
 
 1 La levée du secret des postes et des télécommunications au sens de l’art. 321ter du
-code pénal15 est soumise à l’autorisation des collèges présidentiels des conseils lorsque cette mesure est destinée à permettre:
+code pénal20 est soumise à l’autorisation des collèges présidentiels des conseils lorsque cette mesure est destinée à permettre:
 
 a.
 
@@ -545,14 +560,31 @@ fonctions parlementaires.
 suite sont nécessaires à l’égard d’un député pour pouvoir procéder à un premier
 examen des faits ou à la conservation des preuves.
 3 Dès que les mesures autorisées par les collèges présidentiels ont été mises en
-
 œuvre, il y a lieu de requérir auprès des commissions compétentes des deux conseils
 l’autorisation d’engager des mesures pénales conformément à l’art. 17, à moins que
-la poursuite ne soit suspendue.16
-4 Aucune arrestation ne peut avoir lieu sans l’autorisation des commissions compé-
+la poursuite ne soit suspendue.21
+4 Aucune arrestation ne peut avoir lieu sans l’autorisation des commissions compétentes des deux conseils.22
 
-tentes des deux conseils.17
+19
+20
+21
+22
+
+8
+
+Introduit par le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à lever
+l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+
+L sur le Parlement
+
 Art. 19
+
+171.10
 
 Procédure applicable à la délivrance de l’autorisation
 
@@ -563,7 +595,7 @@ Procédure applicable à la délivrance de l’autorisation
 
 accordée avant que l’autorité compétente ait ordonné la surveillance conformément
 à l’art. 7 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance
-par poste et télécommunication18.
+par poste et télécommunication23.
 Art. 20
 
 Garantie de participation aux sessions
@@ -573,42 +605,20 @@ Garantie de participation aux sessions
 qui n’a pas directement trait à ses fonctions ou activités parlementaires, sans qu’il y
 ait consenti par écrit ou que la commission compétente du conseil dont il est
 membre en ait donné l’autorisation. La commission compétente de chacun des
-conseils est désignée dans leurs règlements respectifs.19
+conseils est désignée dans leurs règlements respectifs.24
 2 L’arrestation préventive est réservée lorsqu’il y a présomption de fuite et, en cas de
-
 flagrant délit, lorsqu’il y a crime. L’autorité qui l’ordonne doit toutefois, dans les
-vingt-quatre heures, requérir directement l’autorisation de la commission compé15
-16
-17
-18
-19
-
-8
-
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-RS 780.1
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-
-L sur le Parlement
-
-171.10
-
-tente du conseil dont est membre le député en cause, à moins que celui-ci n’y ait
-consenti par écrit.20
+vingt-quatre heures, requérir directement l’autorisation de la commission compétente du conseil dont est membre le député en cause, à moins que celui-ci n’y ait
+consenti par écrit.25
 3 Si, à l’ouverture d’une session, un député est déjà poursuivi pour l’une des infrac-
 
 tions visées aux al. 1 et 2, il peut demander à la commission compétente du conseil
 dont il est membre de le faire élargir ou d’annuler les citations à comparaître à des
-audiences. La requête n’a pas d’effet suspensif.21
+audiences. La requête n’a pas d’effet suspensif.26
 4 Le droit de participer aux sessions ne peut être invoqué lorsqu’il s’agit d’une peine
-
 privative de liberté, prononcée par un jugement passé en force et dont l’exécution a
 été ordonnée hors session.
+
 Art. 21
 
 Désaccord sur la nécessité d’accorder l’autorisation
@@ -616,10 +626,30 @@ Désaccord sur la nécessité d’accorder l’autorisation
 S’il y a désaccord sur la nécessité d’obtenir l’autorisation visée aux art. 17 à 20,
 l’organe compétent pour l’accorder statue.
 
-Chapitre 422 Responsabilité découlant d’un dommage
+23
+24
+25
+26
+
+RS 780.1
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+
+9
+
+171.10
+
+Assemblée fédérale
+
+Chapitre 427 Responsabilité découlant d’un dommage
 Art. 21a
 1 La responsabilité patrimoniale du député dans l’exercice de ses fonctions est régie
-par la loi du 14 mars 1958 sur la responsabilité23.
+
+par la loi du 14 mars 1958 sur la responsabilité28.
 2 Lorsque la responsabilité du député est engagée selon les art. 7 et 8 de la loi du
 
 14 mars 1958 sur la responsabilité, la Délégation administrative tranche.
@@ -642,26 +672,6 @@ importantes qui fixent des règles de droit.
 
 droit sous la forme d’une loi ou, si la Constitution ou la loi l’y autorise, sous la
 forme d’une ordonnance de l’Assemblée fédérale.
-
-20
-21
-22
-23
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-RS 170.32
-
-9
-
-171.10
-
-Assemblée fédérale
-
 3 Avant d’édicter des règles de droit, le Conseil fédéral consulte les commissions
 
 compétentes de l’Assemblée fédérale, lorsqu’elles en font la demande et pour autant
@@ -683,47 +693,47 @@ Participation à la définition de la politique extérieure
 1 L’Assemblée fédérale suit l’évolution de la situation internationale et participe au
 
 processus de décision relatif aux questions importantes en matière de politique extérieure.
-2 Elle approuve les traités internationaux, à l’exception de ceux dont la conclusion
+2 Elle approuve la conclusion, la modification ou la dénonciation des traités interna-
 
-relève de la seule compétence du Conseil fédéral en vertu d’une loi ou d’un traité
-international approuvé par l’Assemblée fédérale.
-3 Elle approuve les traités internationaux sous la forme d’un arrêté fédéral, lorsqu’ils
+tionaux dans la mesure où le Conseil fédéral n’est pas autorisé à les conclure, modi-
 
-sont soumis à référendum et sous la forme d’un arrêté fédéral simple, lorsqu’ils ne le
-sont pas.
+27
+28
+
+10
+
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+RS 170.32
+
+L sur le Parlement
+
+171.10
+
+fier ou dénoncer seul en vertu des art. 7a et 7bbis de la loi du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration29.30
+3 Si la conclusion, la modification ou la dénonciation d’un traité international est
+soumise ou sujette à référendum, l’Assemblée fédérale en approuve la conclusion, la
+modification ou la dénonciation sous la forme d’un arrêté fédéral. Dans le cas contraire, elle en approuve la conclusion, la modification ou la dénonciation sous la
+forme d’un arrêté fédéral simple.31
 4 Elle participe aux travaux d’assemblées parlementaires internationales et entretient
-
 des relations suivies avec les parlements étrangers.
+
 Art. 25
 
 Finances
 
 1 L’Assemblée fédérale arrête les charges et les dépenses d’investissement au moyen
 
-du budget et de ses suppléments.24 Elle arrête de nouveaux crédits d’engagements et
+du budget et de ses suppléments.32 Elle arrête de nouveaux crédits d’engagement et
 plafonds de dépenses autorisés antérieurement et non utilisés au moyen du budget et
-de ses suppléments, ou au moyen d’arrêtés distincts. Elle approuve le compte d’Etat.
+de ses suppléments, ou au moyen d’arrêtés distincts. Elle approuve le compte d’État.
 2 Elle prend les décisions concernées sous la forme d’arrêtés fédéraux simples.
 3 Elle fixe dans les décisions de crédit, le but et le montant du crédit. Elle peut en
 
 outre y définir les conditions-cadres de l’utilisation du crédit, le calendrier de la
-réalisation du projet et le compte-rendu du Conseil fédéral.25
-
-24
-25
-
-10
-
-Nouvelle teneur selon l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur
-depuis le 1er mai 2006 (RO 2006 1275; FF 2005 5).
-Introduit par l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur depuis le
-1er mai 2006 (RO 2006 1275; FF 2005 5).
-
-L sur le Parlement
-
+réalisation du projet et le compte-rendu du Conseil fédéral.33
 Art. 26
-
-171.10
 
 Haute surveillance
 
@@ -731,13 +741,45 @@ Haute surveillance
 
 et de l’administration fédérale, des tribunaux fédéraux, de l’Autorité de surveillance
 du Ministère public de la Confédération, du Ministère public de la Confédération et
-d’autres organes ou personnes auxquels sont confiées des tâches de la Confédération.26
+d’autres organes ou personnes auxquels sont confiées des tâches de la Confédération.34
 2 Elle exerce la haute surveillance financière inscrite dans le cadre de l’art. 8 de la
 
-loi fédérale du 28 juin 1967 sur le Contrôle fédéral des finances27.
+loi fédérale du 28 juin 1967 sur le Contrôle fédéral des finances35.
 3 L’Assemblée fédérale exerce la haute surveillance dans le respect des critères sui-
 
 vants:
+
+29
+30
+
+31
+
+32
+33
+34
+35
+
+RS 172.010
+Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière
+de conclusion, de modification et de dénonciation des traités internationaux, en vigueur
+depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière
+de conclusion, de modification et de dénonciation des traités internationaux, en vigueur
+depuis le 2 déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+Nouvelle teneur selon l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur
+depuis le 1er mai 2006 (RO 2006 1275; FF 2005 5).
+Introduit par l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur depuis le
+1er mai 2006 (RO 2006 1275; FF 2005 5).
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+RS 614.0
+
+11
+
+171.10
+
+Assemblée fédérale
+
 a.
 
 légalité;
@@ -761,13 +803,13 @@ efficience économique.
 4 La haute surveillance ne confère pas la compétence d’annuler ou de modifier une
 
 décision. Il ne peut être exercé aucun contrôle sur le fond des décisions judiciaires ni
-des décisions du Ministère public de la Confédération.28
+des décisions du Ministère public de la Confédération.36
 Art. 27
 
-Evaluation de l’efficacité
+Évaluation de l’efficacité
 
 Les organes de l’Assemblée fédérale visés par la loi veillent à ce que l’efficacité des
-mesures prises par la Confédération fasse l’objet d’une évaluation. A cet effet, ils
+mesures prises par la Confédération fasse l’objet d’une évaluation. À cet effet, ils
 peuvent:
 a.
 
@@ -787,33 +829,23 @@ Décisions de principe et planifications
 
 1 L’Assemblée fédérale participe:
 
-26
-27
-28
-
 a.
 
-aux planifications importantes des activités de l’Etat;
+aux planifications importantes des activités de l’État;
 
 b.
 
 à la fixation des objectifs stratégiques des entités devenues autonomes au
-sens de l’art. 8, al. 5, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration29.30
-
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-RS 614.0
-Nouvelle teneur de la phrase selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur
-l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;
-FF 2008 7371).
-
-11
-
-171.10
-
-Assemblée fédérale
+sens de l’art. 8, al. 5, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration37.38
 
 1bis Dans ce cadre, l’Assemblée fédérale exerce les tâches suivantes:
+
+36
+
+37
+38
+
+12
 
 a.
 
@@ -828,12 +860,23 @@ elle charge le Conseil fédéral:
 2. de fixer les objectifs stratégiques des entités devenues autonomes ou de
 les modifier;
 
+Nouvelle teneur de la phrase selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur
+l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;
+FF 2008 7371).
+RS 172.010
+Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de
+l’Ass. féd. au pilotage des entités devenues autonomes, en vigueur depuis le
+1er janv. 2012 (RO 2011 5859; FF 2010 3057 3095).
+
+L sur le Parlement
+
 c.
 
-elle prend des décisions de principe ou de planification.31
+171.10
+
+elle prend des décisions de principe ou de planification.39
 
 2 Les arrêtés de principe et de planification sont des décisions préliminaires qui
-
 fixent les objectifs à atteindre, les principes ou critères à respecter ou les mesures à
 prévoir.
 3 Les arrêtés de principe et de planification sont pris sous la forme d’un arrêté fédé-
@@ -861,23 +904,6 @@ Autres attributions
 L’Assemblée fédérale exerce les autres attributions qui lui sont dévolues par la
 Constitution et la législation fédérale.
 
-29
-30
-
-31
-
-12
-
-RS 172.010
-Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de
-l’Ass. féd. au pilotage des entités devenues autonomes, en vigueur depuis le
-1er janv. 2012 (RO 2011 5859; FF 2010 3057 3095).
-Introduit par le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au
-pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012
-(RO 2011 5859; FF 2010 3057 3095).
-
-L sur le Parlement
-
 Titre 4
 Chapitre 1
 
@@ -888,16 +914,17 @@ Art. 31
 
 Organes
 
-171.10
-
 Les organes de l’Assemblée fédérale sont:
+
+39
+
 a.
 
 le Conseil national;
 
 b.
 
-le Conseil des Etats;
+le Conseil des États;
 
 c.
 
@@ -923,7 +950,16 @@ h.
 
 les groupes parlementaires.
 
+Introduit par le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au
+pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012
+(RO 2011 5859; FF 2010 3057 3095).
+
+13
+
+171.10
 Art. 32
+
+Assemblée fédérale
 
 Siège de l’Assemblée fédérale
 
@@ -935,7 +971,7 @@ Art. 33
 
 Convocation
 
-1 Le Conseil national et le Conseil des Etats sont convoqués par leurs bureaux res-
+1 Le Conseil national et le Conseil des États sont convoqués par leurs bureaux res-
 
 pectifs.
 2 L’Assemblée fédérale (Chambres réunies) est convoquée par la Conférence de
@@ -943,12 +979,12 @@ pectifs.
 coordination.
 3 Le président du Conseil national ou, s’il est empêché, le président du Conseil des
 
-Etats, est tenu de réunir les conseils lorsque la sécurité des autorités fédérales est
+États, est tenu de réunir les conseils lorsque la sécurité des autorités fédérales est
 compromise ou que le Conseil fédéral n’est plus en mesure d’exercer son autorité.
 
 Chapitre 2
 
-Conseil national et Conseil des Etats
+Conseil national et Conseil des États
 
 Art. 34
 
@@ -962,12 +998,6 @@ Bureaux des conseils
 1 Chaque conseil institue un bureau chargé de sa direction et des autres affaires qui
 
 le concernent.
-13
-
-171.10
-
-Assemblée fédérale
-
 2 Le bureau de chaque conseil se compose des membres du collège présidentiel et
 
 d’autres députés désignés par les règlements des conseils.
@@ -986,11 +1016,16 @@ Conférence de coordination
 
 1 La Conférence de coordination se compose du Bureau du Conseil national et du
 
-Bureau du Conseil des Etats.
+Bureau du Conseil des États.
 2 La Conférence de coordination exerce les attributions suivantes:
 
-a.32 elle détermine les semaines au cours desquelles se déroulent les sessions
-ordinaires et les sessions extraordinaires;
+14
+
+L sur le Parlement
+
+171.10
+
+a.40 elle détermine les semaines au cours desquelles se déroulent les sessions ordinaires et les sessions extraordinaires;
 b.
 
 elle veille aux rapports entre les conseils et aux rapports entre les conseils et
@@ -1001,11 +1036,8 @@ c.
 elle peut édicter des directives sur l’attribution de ressources humaines ou
 financières aux organes de l’Assemblée fédérale;
 
-d.
-
-elle nomme le secrétaire général de l’Assemblée fédérale; cette nomination
-doit être confirmée par l’Assemblée fédérale (Chambres réunies);
-
+d.41 elle élit le secrétaire général de l’Assemblée fédérale; cette élection doit être
+confirmée par l’Assemblée fédérale (Chambres réunies);
 e.
 
 elle approuve la création des nouveaux groupes parlementaires en veillant au
@@ -1013,14 +1045,10 @@ respect des critères énoncés à l’art. 61.
 
 3 Le Conseil fédéral peut participer aux délibérations, avec voix consultative.
 4 Les décisions de la Conférence de coordination sont soumises à l’approbation des
+bureaux des deux conseils. L’élection prévue à l’al. 2, let. d, a lieu à la majorité
+absolue des votants.42
+5 ...43
 
-bureaux des deux conseils. La nomination prévue à l’al. 2, let. d, a lieu à la majorité
-absolue des votants.
-5 La Conférence de coordination, élargie aux présidents des commissions des deux
-
-conseils compétentes en matière de politique extérieure, planifie et coordonne les
-relations extérieures de l’Assemblée fédérale. Les présidents d’autres organes de
-l’Assemblée fédérale concernés y sont invités avec voix consultative.
 Art. 38
 
 Délégation administrative
@@ -1029,18 +1057,6 @@ Délégation administrative
 
 conseil désignés par la Conférence de coordination. La Délégation administrative
 désigne l’un de ses membres pour assumer les fonctions de délégué. Elle se constitue elle-même.
-32
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
-des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-
-L sur le Parlement
-
-171.10
-
 2 La Délégation administrative assume la direction suprême de l’administration du
 
 Parlement.
@@ -1058,13 +1074,35 @@ Bureau de l’Assemblée fédérale (Chambres réunies)
 
 présidentiels des deux conseils.
 2 Le bureau est présidé par le président du Conseil national ou, s’il est empêché, par
+le président du Conseil des États.
 
-le président du Conseil des Etats.
+40
+
+41
+42
+43
+
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
+des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3461; FF 2017 6425 6493).
+Abrogé par le ch. I de la LF du 15 juin 2018, avec effet au 26 nov. 2018
+(RO 2018 3461 ; FF 2017 6425 6493).
+
+15
+
+171.10
+
+Assemblée fédérale
+
 3 Le bureau prépare les séances de l’Assemblée fédérale (Chambres réunies).
 4 Il peut instituer des commissions de l’Assemblée fédérale (Chambres réunies).
 
 Celles-ci se composent de douze membres du Conseil national et de cinq membres
-du Conseil des Etats.
+du Conseil des États.
 Art. 40
 
 Commission des grâces et des conflits de compétences
@@ -1075,21 +1113,17 @@ alable des recours en grâce et des conflits de compétences opposant les autori
 suprêmes de la Confédération.
 2 Elle élit alternativement à sa présidence un membre du Conseil national et un
 
-membre du Conseil des Etats.
+membre du Conseil des États.
 3 Elle transmet les recours en grâce au Conseil fédéral pour rapport et proposition.
 4 Elle peut consulter les dossiers de l’instruction et du procès ainsi que le jugement.
 
-Art. 40a33
+Art. 40a44
 
 Commission judiciaire
 
 1 La Commission judiciaire est compétente pour préparer l’élection et la révocation
 
 des personnes suivantes:
-
-33
-34
-
 a.
 
 les juges des tribunaux fédéraux;
@@ -1100,36 +1134,46 @@ les membres de l’autorité de surveillance du Ministère public de la Conféd�
 
 c.
 
-le procureur général de la Confédération et les procureurs généraux suppléants de la Confédération.34
-
-Introduit par le ch. II de la LF du 13 déc. 2002, en vigueur depuis le 1er août 2003
-(RO 2003 2119; FF 2001 4000, 2002 1128).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-15
-
-171.10
-
-Assemblée fédérale
+le procureur général de la Confédération et les procureurs généraux suppléants de la Confédération.45
 
 2 La Commission judiciaire met au concours public les postes vacants de juges, de
-
 procureur général de la Confédération et de procureurs généraux suppléants de la
 Confédération. Dans la mesure où la loi permet l’exercice à temps partiel de la
-fonction, la mise au concours indique le taux d’activité.35
+fonction, la mise au concours indique le taux d’activité.46
 3 La commission judiciaire soumet à l’Assemblée fédérale (Chambres réunies) ses
 
-propositions pour l’élection et la révocation des personnes visées à l’al. 1.36
+propositions pour l’élection et la révocation des personnes visées à l’al. 1.47
 4 Elle fixe le détail des rapports de travail des juges, du procureur général de la
 
-Confédération et des procureurs généraux suppléants.37
+Confédération et des procureurs généraux suppléants.48
 5 Chaque groupe a droit au moins à un siège au sein de la commission.
 6 Si les Commissions de gestion ou la Délégation des finances font des constatations
 
 qui mettent sérieusement en cause l’aptitude professionnelle ou personnelle du
+44
+45
+46
+47
+48
+
+16
+
+Introduit par le ch. II de la LF du 13 déc. 2002, en vigueur depuis le 1er août 2003
+(RO 2003 2119; FF 2001 4000, 2002 1128).
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+RO 2010 6385
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+L sur le Parlement
+
+171.10
+
 procureur général de la Confédération, d’un procureur général suppléant ou d’un
-juge, elles les communiquent à la Commission judiciaire.38
+juge, elles les communiquent à la Commission judiciaire.49
 Art. 41
 
 Procédure
@@ -1167,38 +1211,35 @@ Constitution des commissions
 1 Le bureau de chaque conseil désigne les membres des commissions ainsi que les
 
 membres de leurs collèges présidentiels (président et vice-président).
-35
-36
-37
-38
+2 Sauf disposition contraire de la loi, la Conférence de coordination désigne les pré-
 
-16
+sidents et les vice-présidents des commissions communes aux deux conseils et des
+commissions de l’Assemblée fédérale (Chambres réunies). Le président et le viceprésident ne peuvent être membres du même conseil.
+2bis La Conférence de coordination veille à ce que le président de la Commission de
 
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-RO 2010 6385
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+gestion du Conseil national et le président de la Commission de gestion du Conseil
+des États fassent partie de groupes parlementaires différents.50
+3 La composition des commissions et l’attribution de la présidence et de la viceprésidence dépendent de la force numérique des groupes parlementaires au sein du
+conseil. Il est également tenu compte, autant que possible, des différentes langues
+officielles et régions du pays.
 
-L sur le Parlement
+49
+50
+
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+
+17
 
 171.10
 
-2 Sauf disposition contraire de la loi, la Conférence de coordination désigne les présidents et les vice-présidents des commissions communes aux deux conseils et des
-commissions de l’Assemblée fédérale (Chambres réunies). Le président et le viceprésident ne peuvent être membres du même conseil.
-2bis La Conférence de coordination veille à ce que le président de la Commission de
-gestion du Conseil national et le président de la Commission de gestion du Conseil
-des Etats fassent partie de groupes parlementaires différents.39
-3 La composition des commissions et l’attribution de la présidence et de la vice-
+Assemblée fédérale
 
-présidence dépendent de la force numérique des groupes parlementaires au sein du
-conseil. Il est également tenu compte, autant que possible, des différentes langues
-officielles et régions du pays.
-4 Les règlements des conseils précisent la durée du mandat des membres des com-
+4 Les règlements des conseils précisent la durée du mandat des membres des commissions permanentes.
 
-missions permanentes.
 Art. 44
 
 Attributions
@@ -1224,7 +1265,7 @@ d.
 élaborent des propositions visant à résoudre des problèmes relevant de leur
 domaine de compétences;
 
-e.40 veillent, dans leur domaine de compétences, à ce que des évaluations de
+e.51 veillent, dans leur domaine de compétences, à ce que des évaluations de
 l’efficacité soient effectuées; à cette fin, elles soumettent des propositions
 aux organes concernés de l’Assemblée fédérale ou donnent un mandat au
 Conseil fédéral;
@@ -1241,10 +1282,6 @@ Pouvoirs en général
 
 1 Pour exercer leurs attributions, les commissions peuvent:
 
-39
-
-40
-
 a.
 
 déposer des initiatives et des interventions parlementaires, faire des propositions et présenter des rapports;
@@ -1252,18 +1289,6 @@ déposer des initiatives et des interventions parlementaires, faire des proposit
 b.
 
 faire appel à des experts externes;
-
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-
-17
-
-171.10
-
-Assemblée fédérale
 
 c.
 
@@ -1286,13 +1311,25 @@ Procédure
 dent, les commissions sont soumises aux règles de procédure qui s’appliquent à leur
 conseil.
 2 Sauf disposition contraire de la loi, les décisions des commissions communes aux
+
 deux conseils sont adoptées à la majorité des votants de l’un et l’autre conseil.
+51
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+
+L sur le Parlement
+
+171.10
+
 3 En règle générale, les personnes au service de la Confédération soumettent à la
 
 commission concernée les documents écrits et les présentations visuelles en deux
 langues officielles. Dans l’invitation à la séance, il est précisé aux experts externes
 ainsi qu’aux représentants des cantons et des milieux intéressés qu’ils doivent tenir
-compte, dans la mesure du possible, du plurilinguisme au sein de la commission.41
+compte, dans la mesure du possible, du plurilinguisme au sein de la commission.52
 Art. 47
 
 Confidentialité
@@ -1303,6 +1340,18 @@ de divulguer les positions défendues par les différentes personnes ayant parti
 aux séances, ainsi que la manière dont elles ont voté.
 2 Les commissions peuvent décider de procéder à des auditions publiques.
 
+Art. 47a53
+
+Classification des procès-verbaux et autres documents
+
+1 Les procès-verbaux et les autres documents des commissions doivent être classi-
+
+fiés; font exception les documents qui étaient déjà accessibles au public au moment
+où ils ont été envoyés à la commission.
+2 Les commissions peuvent déclassifier leurs documents et les rendre accessibles au
+
+public, à l’exception des procès-verbaux de leurs séances. Les modalités de l’accès
+aux documents sont fixées par une ordonnance de l’Assemblée fédérale.
 Art. 48
 
 Information du public
@@ -1323,23 +1372,27 @@ mations ou examiner une question particulière, ou confier ces missions à une c
 
 ensemble à l’examen préalable du rapport de gestion et des comptes.
 
-41
+52
 
-18
+53
 
 Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
 procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
 FF 2011 6261 6297).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 2 déc. 2019
+(RO 2018 3461; FF 2017 6425 6493).
 
-L sur le Parlement
+19
 
 171.10
+
+Assemblée fédérale
 
 4 Si un objet concerne plusieurs domaines de compétences, les autres commissions
 
 peuvent adresser un rapport aux commissions chargées de procéder à son examen
 préalable.
-5 …42
+5 ...54
 
 Section 2
 
@@ -1352,17 +1405,16 @@ Attributions des Commissions des finances
 1 Les Commissions des finances (CdF) s’occupent de la gestion financière de la
 
 Confédération; elles procèdent à l’examen préalable de la planification financière,
-du budget et de ses suppléments et du compte d’Etat. Sauf disposition contraire de la
+du budget et de ses suppléments et du compte d’État. Sauf disposition contraire de la
 loi, elles exercent la haute surveillance sur l’ensemble des finances de la Confédération conformément à l’art. 26, al. 2.
 2 Elles peuvent adresser à la commission chargée de l’examen préalable un rapport
-
 concernant les projets d’acte importants sur le plan de la politique financière. Les
-projets d’acte peuvent leur être soumis pour co-rapport ou examen préalable.43
+projets d’acte peuvent leur être soumis pour co-rapport ou examen préalable.55
 3 Les Commissions des finances sont invitées à présenter un co-rapport concernant
 
 les projets de crédits d’engagement et de plafonds de dépenses qui ne sont pas
 soumis à leur examen préalable. Elles disposent des mêmes droits que les commissions chargées de l’examen préalable s’agissant de la défense de leurs propositions
-devant les conseils.44
+devant les conseils.56
 Art. 51
 
 Délégation des finances
@@ -1370,40 +1422,38 @@ Délégation des finances
 1 Les
 
 Commissions des finances nomment la Délégation des finances (DélFin),
-composée de trois membres de chaque commission, et désignent un suppléant permanent pour chacun de ses membres. La délégation se constitue elle-même.45
+composée de trois membres de chaque commission, et désignent un suppléant permanent pour chacun de ses membres. La délégation se constitue elle-même.57
 
 2 La Délégation des finances examine et surveille l’ensemble des finances de la
 
 Confédération.
 3 Les relations qui unissent la Délégation des finances au Contrôle fédéral des finan-
 
-ces sont régies par les art. 14, 15 et 18 de la loi fédérale du 28 juin 1967 sur le Contrôle fédéral des finances46.
+ces sont régies par les art. 14, 15 et 18 de la loi fédérale du 28 juin 1967 sur le Contrôle fédéral des finances58.
 
-42
-43
-44
+54
+55
+56
 
-45
+57
 
-46
+58
 
-Abrogé par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-avec effet au 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Introduit par le ch. 1 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de gestion de
+20
+
+Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 725;
+FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Introduit par l’annexe ch. 1 de la LF du 26 sept. 2014 (Nouveau modèle de gestion de
 l’administration fédérale), en vigueur depuis le 1er juil. 2015 (RO 2015 1583;
 FF 2014 741).
-Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2010 sur la sauvegarde de la
-démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires,
-en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
+Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de l’État de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
 RS 614.0
 
-19
+L sur le Parlement
 
 171.10
-
-Assemblée fédérale
 
 4 La Délégation des finances fait rapport aux Commissions des finances et leur sou-
 
@@ -1435,49 +1485,47 @@ Délégation des Commissions de gestion
 
 (DélCdG), composée de trois membres de chaque commission. La délégation se
 constitue elle-même.
-2 La délégation surveille les activités relevant de la sécurité de l’Etat et du rensei-
+2 La délégation surveille les activités relevant de la sécurité de l’État et du rensei-
 
-gnement et examine l’action de l’Etat dans les domaines qui doivent rester secrets
+gnement et examine l’action de l’État dans les domaines qui doivent rester secrets
 parce que la prise de connaissance d’informations par des personnes non autorisées
-pourrait porter un grave préjudice aux intérêts du pays.47
-3 Chacune des Commissions de gestion peut lui confier d’autres mandats spécifi-
-
-ques.
+pourrait porter un grave préjudice aux intérêts du pays.59
+3 Chacune des Commissions de gestion peut lui confier d’autres mandats spécifiques.
 3bis Le Conseil fédéral informe la délégation dans les 24 heures au plus lorsqu’il
 
-prend une décision visant à sauvegarder les intérêts du pays ou à préserver la sécurité extérieure ou intérieure.48
+prend une décision visant à sauvegarder les intérêts du pays ou à préserver la sécurité extérieure ou intérieure.60
 4 La délégation fait rapport aux Commissions de gestion et leur soumet ses proposi-
 
-tions.49
+tions.61
 5 Elle prend ses décisions à la majorité des votants.
 
-47
+59
 
-48
+60
 
-49
-
-20
+61
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
 des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
 FF 2011 1727 1749).
 Introduit par le ch. I 2 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de
-l’Etat de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
-Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de l’Etat de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
+l’État de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
+Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2010 sur la sauvegarde de la démocratie, de l’État de droit et de la capacité d’action dans les situations extraordinaires, en vigueur depuis le 1er mai 2011 (RO 2011 1381; FF 2010 1431 2565).
 
-L sur le Parlement
-
-Section 4
+21
 
 171.10
 
-Rapport au conseil50
+Section 4
 
-Art. 5451
+Assemblée fédérale
+
+Rapport au conseil62
+
+Art. 5463
 Art. 55
 
-…52
+...64
 
 Une fois par an, les Commissions des finances et les Commissions de gestion rendent compte au conseil dont elles dépendent des principaux résultats de leurs travaux.
 
@@ -1503,6 +1551,9 @@ Attributions et fonctionnement
 1 La Commission de rédaction vérifie les textes et en arrête la version définitive
 
 avant le vote final.
+1bis Elle effectue en outre les corrections de nature rédactionnelle dans les textes des
+
+actes qui ne font pas l’objet d’un vote final.65
 2 Elle veille à ce que les textes soient intelligibles et concis. Elle s’assure qu’ils sont
 
 conformes à la volonté de l’Assemblée fédérale et vérifie leur concordance dans les
@@ -1517,26 +1568,28 @@ Erreurs constatées après le vote final
 
 1 S’il est constaté après le vote final qu’un acte contient des erreurs de forme ou
 
-qu’il n’est pas conforme aux résultats des délibérations parlementaires, la Commission de rédaction ordonne les corrections nécessaires avant qu’il soit publié dans le
-Recueil officiel des lois fédérales. Ces modifications sont signalées.
+qu’il n’est pas conforme aux résultats des délibérations parlementaires, la Commis62
+63
+64
+65
 
-50
-51
-52
+22
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Abrogé par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-avec effet au 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Abrogé par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-avec effet au 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 725; FF
+2008 1687 2813).
+Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 725; FF
+2008 1687 2813).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6493).
 
-21
+L sur le Parlement
 
 171.10
 
-Assemblée fédérale
-
+sion de rédaction ordonne les corrections nécessaires avant qu’il soit publié dans le
+Recueil officiel des lois fédérales. Ces modifications sont signalées.
 2 Après qu’un acte a été publié dans le Recueil officiel des lois fédérales, la Com-
 
 mission de rédaction peut ordonner la correction d’erreurs manifestes ou de simple
@@ -1557,7 +1610,7 @@ Délégations auprès d’assemblées internationales et délégations chargées
 d’entretenir des relations interétatiques
 Art. 60
 Une ordonnance de l’Assemblée fédérale précise les attributions des délégations qui
-représentent l’Assemblée fédérale auprès des assemblées parlementaires internationales ou dans les rapports bilatéraux avec les Parlements d’Etats tiers, ainsi que leur
+représentent l’Assemblée fédérale auprès des assemblées parlementaires internationales ou dans les rapports bilatéraux avec les Parlements d’États tiers, ainsi que leur
 organisation et la procédure applicable.
 
 Chapitre 5
@@ -1586,14 +1639,14 @@ Attributions
 2 Ils peuvent déposer des initiatives et des interventions parlementaires, présenter
 
 des propositions et proposer des candidats aux élections.
-3 Les règlements des conseils peuvent leur conférer des attributions supplémentaires.
 
-22
-
-L sur le Parlement
+23
 
 171.10
 
+Assemblée fédérale
+
+3 Les règlements des conseils peuvent leur conférer des attributions supplémentaires.
 4 Les groupes peuvent se doter d’un secrétariat. Celui-ci reçoit les mêmes documents
 
 que les députés; il est soumis aux dispositions sur le secret de fonction prévues à
@@ -1601,7 +1654,7 @@ l’art. 8.
 5 Il est alloué aux groupes une contribution destinée à couvrir leurs frais de secréta-
 
 riat. Les modalités sont fixées par la loi du 18 mars 1988 sur les moyens alloués aux
-parlementaires53.
+parlementaires66.
 
 Chapitre 6
 
@@ -1632,8 +1685,6 @@ Tâches des Services du Parlement
 attributions.
 2 Ils sont chargés:
 
-53
-
 a.
 
 de planifier et d’organiser les sessions ainsi que les séances des commissions;
@@ -1647,6 +1698,24 @@ c.
 
 de tenir à jour une documentation et de fournir des services dans les domaines de la documentation et des technologies de l’information;
 
+cbis.67 d’exploiter des systèmes d’information afin d’analyser des données pour
+l’accomplissement des tâches de l’Assemblée fédérale, de ses organes et des
+députés; ce traitement peut aussi porter sur des données sensibles; une or66
+67
+
+24
+
+RS 171.21
+Introduite par le ch. I de la LF du 16 mars 2018 (Loi sur le parlement), en vigueur depuis
+le 26 nov. 2018
+(RO 2018 3547; FF 2017 6503 6517).
+
+L sur le Parlement
+
+171.10
+
+donnance de l’Assemblée fédérale fixe les sources utilisées à cette fin et
+règle les droits d’accès ainsi que la communication de ces données;
 d.
 
 de conseiller les députés, notamment les collèges présidentiels des conseils
@@ -1661,14 +1730,7 @@ f.
 d’assister l’Assemblée fédérale dans l’exercice de ses attributions en matière
 de relations internationales;
 
-RS 171.21
-
-23
-
-171.10
 g.
-
-Assemblée fédérale
 
 sous réserve des attributions des organes des conseils, d’assumer toutes les
 autres tâches relevant de l’administration du Parlement.
@@ -1716,6 +1778,13 @@ Droit de disposer des locaux et accès au Palais du Parlement
 1 Les présidents des conseils règlent l’utilisation des salles des conseils; la Déléga-
 
 tion administrative gère les autres locaux de l’Assemblée fédérale et ceux des Services du Parlement.
+
+25
+
+171.10
+
+Assemblée fédérale
+
 2 Tout député peut faire établir une carte d’accès pour deux personnes qui désirent,
 
 pour une durée déterminée, accéder aux parties non publiques du Palais du Parlement. Le nom et les fonctions de ces personnes font l’objet d’une inscription dans un
@@ -1727,19 +1796,11 @@ Dispositions d’exécution
 1 L’Assemblée fédérale édicte sous forme d’ordonnances de l’Assemblée fédérale
 
 les dispositions d’exécution fixant des règles de droit qui s’appliquent à l’administration du Parlement.
-24
-
-L sur le Parlement
-
-171.10
-
-2 A moins qu’une ordonnance de l’Assemblée fédérale n’en dispose autrement, les
-
+2 À moins qu’une ordonnance de l’Assemblée fédérale n’en dispose autrement, les
 dispositions d’exécution fixant des règles de droit qui, édictées par le Conseil fédéral
 ou les services qui lui sont subordonnés, s’appliquent à l’administration fédérale,
 s’appliquent également à l’administration du Parlement.
 3 Les compétences que ces dispositions d’exécution confèrent au Conseil fédéral ou
-
 aux services qui lui sont subordonnés sont exercées par la Délégation administrative
 ou par le secrétaire général de l’Assemblée fédérale.
 
@@ -1795,8 +1856,14 @@ Dépôt des objets soumis à délibération
 1 Un objet émanant d’un député ou d’un organe des conseils est réputé pendant
 
 devant le conseil à compter du moment où il a été déposé au secrétariat de ce dernier.
-2 Une initiative populaire ou une demande de garantie d’une constitution cantonale
 
+26
+
+L sur le Parlement
+
+171.10
+
+2 Une initiative populaire ou une demande de garantie d’une constitution cantonale
 sont réputées pendantes devant les conseils à compter du moment où elles ont été
 déposées à la Chancellerie fédérale.
 3 Les autres objets sont réputés pendants devant les conseils à compter du moment
@@ -1809,13 +1876,6 @@ Retrait des objets soumis à délibération
 1 Après la première décision d’un conseil, un objet ne peut plus être retiré par son
 
 auteur.
-
-25
-
-171.10
-
-Assemblée fédérale
-
 2 Après qu’une commission chargée de leur examen préalable a décidé d’y donner
 
 suite, une initiative parlementaire ou une initiative d’un canton ne peuvent plus être
@@ -1836,18 +1896,35 @@ d’entrée en matière).
 
 budgets, les rapports de gestion, les comptes, le programme de législature, le plan
 financier, la garantie des constitutions cantonales et les réclamations contre les
-conventions passées par des cantons entre eux ou avec l’étranger.54
+conventions passées par des cantons entre eux ou avec l’étranger.68
 4 Un vote sur l’ensemble du texte (vote sur l’ensemble) a lieu dans chaque conseil au
-
 terme de la première discussion par article. Les projets pour lesquels l’entrée en
 matière est acquise de plein droit ne sont pas soumis à un vote sur l’ensemble, sauf
 les budgets et les comptes.
 5 Le rejet du projet lors du vote sur l’ensemble équivaut à une non-entrée en matière.
-
-Le rejet d’un budget ou de comptes équivaut à un renvoi au Conseil fédéral55.
+Le rejet d’un budget ou de comptes équivaut à un renvoi au Conseil fédéral69.
 6 Un projet d’acte qui a fait l’objet d’une décision d’entrée en matière peut être
+classé sur proposition de la commission chargée de l’examen préalable ou du Conseil fédéral s’il est devenu sans objet.70
 
-classé sur proposition de la commission chargée de l’examen préalable ou du Conseil fédéral s’il est devenu sans objet.56
+68
+
+69
+70
+
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 26 sept. 2014 (Nouveau modèle de
+gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
+FF 2014 741).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
+Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+
+27
+
+171.10
+
+Assemblée fédérale
+
 Art. 75
 
 Renvoi d’un projet
@@ -1864,27 +1941,7 @@ tains chapitres ou dispositions.
 3 Les propositions de renvoi indiquent les éléments à réexaminer, à modifier ou à
 
 compléter.
-
-54
-
-55
-56
-
-26
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de
-gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
-FF 2014 741).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-
-L sur le Parlement
-
 Art. 76
-
-171.10
 
 Propositions
 
@@ -1901,19 +1958,47 @@ un projet d’acte en suspens est scindé en plusieurs projets;
 b.
 
 un contre-projet portant sur la même matière constitutionnelle est opposé à
-une initiative populaire (art. 101).57
+une initiative populaire (art. 101).71
 
 2 En règle générale, les propositions qui concernent la procédure (motions d’ordre)
 
 sont examinées sur-le-champ.
-3 Tant qu’un projet d’acte n’a pas fait l’objet d’un vote sur l’ensemble, tout député
+3 Tant que le conseil n’a pas achevé l’examen d’un objet soumis à délibération, tout
 
-peut déposer une motion d’ordre demandant le réexamen de toute question déjà
-traitée. Toutefois, la décision d’entrer en matière ne peut plus être remise en cause.
+député peut déposer une motion d’ordre demandant le réexamen d’une décision déjà
+prise.72
+3bis Une motion d’ordre demandant la remise en cause d’une décision d’entrée en
+matière est irrecevable.73
+3ter Une motion d’ordre demandant la répétition d’un vote par lequel un conseil a
+
+achevé l’examen d’un objet soumis à délibération ne peut être déposée qu’immédiatement après le vote.74
 4 Une proposition rejetée par la majorité d’une commission peut néanmoins être
 
 déposée par une minorité (proposition de minorité).
+
+71
+
+72
+73
+74
+
+28
+
+Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+
+L sur le Parlement
+
 Art. 77
+
+171.10
 
 Clause d’urgence
 
@@ -1921,10 +2006,9 @@ Clause d’urgence
 
 urgente, la clause d’urgence est exceptée du vote sur l’ensemble.
 2 Le vote sur la clause d’urgence n’a lieu qu’une fois les divergences éliminées.
-3 Si
+3 Si la clause d’urgence est rejetée, la Commission de rédaction modifie, après avoir
+consulté les présidents des commissions chargées de l’examen préalable, la formulation des dispositions relatives au référendum et à l’entrée en vigueur.75
 
-la clause d’urgence est rejetée, tout député ou le Conseil fédéral peuvent,
-jusqu’au vote final, proposer de classer le projet de loi.
 Art. 78
 
 Procédure de vote
@@ -1940,21 +2024,28 @@ l’autre.
 
 séparément.
 4 Les propositions auxquelles personne ne s’oppose sont réputées adoptées.
+5 Les voix sont toujours comptées lorsqu’il s’agit:
 
-57
+a.
 
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
+d’un vote sur l’ensemble;
 
-27
+b.
 
-171.10
+d’un vote sur une proposition de conciliation;
+
+c.
+
+d’un vote sur une disposition dont l’adoption requiert l’approbation de la
+majorité des membres de chaque conseil (art. 159, al. 3, de la Constitution);
+
+d.
+
+d’un vote final.76
+
 Art. 79
 
-Assemblée fédérale
-
-Elimination progressive des propositions
+Élimination progressive des propositions
 
 1 S’il est déposé sur une même question plus de deux propositions, elles sont mises
 
@@ -1968,7 +2059,22 @@ fond pour s’achever avec celles qui divergent le plus.
 cessivement les propositions des députés, puis les propositions de minorité de la
 commission, puis la proposition du Conseil fédéral. La proposition qui l’a emporté
 est opposée à la proposition de la majorité de la commission.
-4 Le dépôt d’une proposition subsidiaire ne modifie pas l’ordre des votes.58
+
+75
+76
+
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+
+29
+
+171.10
+
+Assemblée fédérale
+
+4 Le dépôt d’une proposition subsidiaire ne modifie pas l’ordre des votes.77
 
 Art. 80
 
@@ -1984,15 +2090,23 @@ Art. 81
 
 Vote final
 
-1 Lorsque les deux conseils ont achevé l’examen d’un projet de loi fédérale, d’un
+1 Un vote final a lieu sur:
 
-projet d’ordonnance de l’Assemblée fédérale ou d’un projet d’arrêté fédéral soumis
-au référendum obligatoire ou facultatif, et qu’ils ont approuvé le texte définitif, ils
-procèdent chacun au vote final portant sur le texte établi par la Commission de
-rédaction.
-2 Si les deux conseils approuvent le projet, celui-ci est réputé avoir abouti valable-
+a.
 
-ment en tant qu’acte de l’Assemblée fédérale.
+toute loi fédérale;
+
+b.
+
+toute ordonnance de l’Assemblée fédérale;
+
+c.
+
+tout arrêté fédéral soumis au référendum obligatoire ou facultatif.78
+
+1bis Le vote final a lieu dans les deux conseils dès lors que ceux-ci ont pris des décisions concordantes sur le projet d’acte et qu’ils ont approuvé le texte établi par la
+Commission de rédaction. Les deux conseils procèdent au vote final le même jour.79
+2 Si les deux conseils approuvent le projet, celui-ci est réputé avoir abouti valablement en tant qu’acte de l’Assemblée fédérale.
 3 Si le projet est rejeté par un des conseils ou les deux, il est réputé avoir été refusé.
 
 Art. 82
@@ -2001,16 +2115,6 @@ Publication des listes nominatives des votes
 
 Les règlements des conseils précisent dans quels cas le résultat des votes est publié
 sous forme de liste nominative.
-
-58
-
-28
-
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-
-L sur le Parlement
 
 Chapitre 2
 Section 1
@@ -2022,13 +2126,31 @@ Art. 83
 
 Décisions concordantes des conseils
 
-171.10
-
 1 Les décisions de l’Assemblée fédérale requièrent l’approbation des deux conseils.
 2 Les pétitions et les rapports soumis aux conseils afin qu’ils en prennent acte ne
+
 requièrent pas de décision concordante.
 
+77
+
+78
+79
+
+30
+
+Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+
+L sur le Parlement
+
 Art. 84
+
+171.10
 
 Priorité d’examen
 
@@ -2065,9 +2187,8 @@ conseil a statué.
 
 message ou rapport, le conseil prioritaire peut transmettre à l’autre conseil chaque
 projet séparément une fois qu’il a procédé au vote sur l’ensemble correspondant.
-4 Tout arrêté fédéral concernant un contre-projet à une initiative populaire est trans-
+4 Tout arrêté fédéral concernant un contre-projet à une initiative populaire est transmis à l’autre conseil avec l’arrêté fédéral concernant l’initiative en question.80
 
-mis à l’autre conseil avec l’arrêté fédéral concernant l’initiative en question.59
 Art. 87
 
 Renvoi ou ajournement de l’examen d’un objet
@@ -2075,21 +2196,24 @@ Renvoi ou ajournement de l’examen d’un objet
 1 Lorsqu’un conseil renvoie un objet dans son entier au Conseil fédéral, il transmet
 
 sa décision à l’autre conseil.
-59
+2 Si l’autre conseil ne se rallie pas à cette décision de renvoi, celle-ci devient néan-
 
-Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-
-29
-
-171.10
-
-Assemblée fédérale
-
-2 Si l’autre conseil ne se rallie pas à cette décision de renvoi, celle-ci devient néanmoins effective si le premier conseil confirme sa décision initiale.
+moins effective si le premier conseil confirme sa décision initiale.
 3 La même procédure s’applique lorsqu’un conseil décide d’ajourner l’examen d’un
 
 objet et que les travaux ne reprendront vraisemblablement pas avant un an.
+
+80
+
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+
+31
+
+171.10
 Art. 88
+
+Assemblée fédérale
 
 Partage d’un projet d’acte en plusieurs parties
 
@@ -2125,7 +2249,7 @@ exclusivement.
 
 entre-temps rendent ce réexamen nécessaire ou si les commissions des deux conseils
 chargées de l’examen préalable proposent conjointement un tel réexamen.
-Art. 9060
+Art. 9081
 
 Classement d’un projet d’acte
 
@@ -2139,9 +2263,15 @@ Désignation d’une conférence de conciliation
 
 une discussion par article, une conférence de conciliation est réunie. Celle-ci est
 chargée de rechercher une solution de compromis.
-60
+2 La conférence de conciliation est composée de treize membres délégués par cha-
 
-30
+cune des commissions chargées de l’examen préalable. Si la commission de l’un des
+conseils compte moins de treize membres, elle est complétée en conséquence. La
+composition de la délégation de chaque commission est régie par l’art. 43, al. 3.
+
+81
+
+32
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
 des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
@@ -2151,15 +2281,10 @@ L sur le Parlement
 
 171.10
 
-2 La conférence de conciliation est composée de treize membres délégués par cha-
-
-cune des commissions chargées de l’examen préalable. Si la commission de l’un des
-conseils compte moins de treize membres, elle est complétée en conséquence. La
-composition de la délégation de chaque commission est régie par l’art. 43, al. 3.
 3 La conférence est présidée par le président de la commission du conseil prioritaire.
-La suppléance du président et des membres de la conférence de conciliation est régie
-par les dispositions pertinentes des règlements des conseils.61
 
+La suppléance du président et des membres de la conférence de conciliation est régie
+par les dispositions pertinentes des règlements des conseils.82
 Art. 92
 
 Procédure de vote de la conférence de conciliation
@@ -2189,43 +2314,47 @@ Divergences sur le budget ou sur ses suppléments
 
 Si une proposition de conciliation portant sur l’arrêté fédéral relatif au budget de la
 Confédération ou à l’un de ses suppléments est rejetée, est réputée adoptée la décision prise en troisième lecture qui prévoit la dépense la moins élevée.
-Art. 94a62
+Art. 94a83
 
-Divergences sur le programme de législature et le plan financier63
+Divergences sur le programme de législature et le plan financier84
 
 1 Si l’arrêté fédéral sur le programme de la législature fait l’objet de divergences
 
 entre les conseils après l’examen du projet en première lecture, une conférence de
 conciliation est réunie.
 2 Si l’arrêté fédéral sur le programme de législature et l’arrêté fédéral sur le plan
-
 financier font l’objet de divergences, la conférence de conciliation présente une
+proposition distincte pour chacune des divergences. Chacune des propositions fait
+l’objet d’un vote séparé.85
 
-61
+82
 
-62
-63
+83
+84
+
+85
 
 Phrase introduite par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
 des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
 FF 2011 6261 6297).
 Introduit par le ch. I de la LF du 22 juin 2007 (Programme de la législature), en vigueur
 depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 26 sept. 2014 (Nouveau modèle de
+gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
+FF 2014 741).
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 26 sept. 2014 (Nouveau modèle de
 gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
 FF 2014 741).
 
-31
+33
 
 171.10
 
 Assemblée fédérale
 
-proposition distincte pour chacune des divergences. Chacune des propositions fait
-l’objet d’un vote séparé.64
 3 En cas de rejet d’une proposition de conciliation, la disposition concernée est
-
 biffée.
+
 Art. 95
 
 Divergences concernant des cas particuliers
@@ -2257,12 +2386,12 @@ f.
 
 la clause d’urgence;
 
-g.65 la décision de donner suite ou non à une initiative d’un canton;
+g.86 la décision de donner suite ou non à une initiative d’un canton;
 h.
 
 l’approbation d’une ordonnance du Conseil fédéral;
 
-i.66 …
+i.87 ...
 j.
 
 le maintien en délibération d’un objet qu’il a été proposé de classer.
@@ -2275,25 +2404,6 @@ Art. 96
 Si une initiative populaire visant à la révision totale de la Constitution est déclarée
 avoir abouti, l’Assemblée fédérale la soumet au vote du peuple.
 
-64
-
-65
-66
-
-32
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de
-gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
-FF 2014 741).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Abrogée par le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à lever
-l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-
-L sur le Parlement
-
-171.10
-
 Section 2
 Initiative populaire visant à la révision partielle de la Constitution
 a. Dispositions communes aux initiatives
@@ -2302,6 +2412,20 @@ Art. 97
 Message et projet d’arrêté du Conseil fédéral
 
 1 Le Conseil fédéral soumet à l’Assemblée fédérale:
+
+86
+87
+
+34
+
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Abrogée par le ch. I de la LF du 17 juin 2011 (Examen des requêtes visant à lever
+l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+
+L sur le Parlement
+
+171.10
 
 a.
 
@@ -2315,15 +2439,14 @@ l’Assemblée fédérale d’une initiative conçue en termes généraux, un pr
 d’arrêté fédéral accompagné d’un message relatif à une révision partielle de
 la Constitution.
 
-2 Si
+2 Si le Conseil fédéral décide d’élaborer un projet d’arrêté fédéral concernant un
 
-le Conseil fédéral soumet simultanément à l’Assemblée fédérale un projet
-d’arrêté fédéral concernant un contre-projet ou un projet d’acte en rapport étroit avec
-l’initiative populaire, ce délai est porté à 18 mois.67
+contre-projet ou un projet d’acte en rapport étroit avec l’initiative populaire, ce délai
+est porté à 18 mois.88
+3 Si le Conseil fédéral ne soumet pas un projet d’arrêté fédéral accompagné d’un
 
-3 L’Assemblée fédérale peut commencer à délibérer avant que le Conseil fédéral lui
-
-ait soumis son projet d’arrêté fédéral et le message qui l’accompagne.
+message à l’Assemblée fédérale dans le délai imparti, une commission compétente
+peut élaborer le projet d’acte nécessaire.89
 Art. 98
 
 Validité de l’initiative populaire
@@ -2336,12 +2459,41 @@ al. 3, Cst.
 
 initiative populaire, et que le conseil qui a reconnu la validité confirme sa décision,
 l’initiative ou les parties en cause sont réputées valables.
+3 Si la proposition de conciliation portant sur la recommandation de vote est rejetée,
+
+seule la disposition concernée est biffée en dérogation à l’art. 93, al. 2.90
 Art. 99
 
 Interdiction de modifier le texte d’une initiative populaire
 
-L’initiative populaire ou ses parties valables sont soumises en l’état à la votation
+1 L’initiative populaire ou ses parties valables sont soumises en l’état à la votation
+
 populaire.
+2 Est réservée la compétence de la Commission de rédaction de corriger les erreurs
+
+de traduction manifestes et de procéder aux adaptations formelles nécessaires afin
+d’intégrer la modification proposée dans la Constitution. La commission donne au
+comité d’initiative la possibilité de prendre position.91
+
+88
+89
+90
+91
+
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduit par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+
+35
+
+171.10
+
+Assemblée fédérale
 
 b. Initiative populaire revêtant la forme d’un projet rédigé
 Art. 100
@@ -2351,19 +2503,7 @@ Recommandation en vue de la votation populaire
 Dans un délai de 30 mois à compter du dépôt d’une initiative revêtant la forme d’un
 projet rédigé, l’Assemblée fédérale décide si elle recommandera au peuple et aux
 cantons de l’accepter ou de la rejeter.
-
-67
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-
-33
-
-171.10
-
-Assemblée fédérale
-
-Art. 10168
+Art. 10192
 
 Contre-projet
 
@@ -2371,16 +2511,15 @@ Contre-projet
 
 temps que l’initiative, un contre-projet portant sur la même matière constitutionnelle.
 2 Les conseils examinent l’arrêté fédéral concernant le contre-projet de l’Assemblée
-
 fédérale avant de statuer sur la recommandation de vote qui doit figurer dans l’arrêté
 fédéral concernant l’initiative.
 3 Le vote final sur l’arrêté fédéral concernant le contre-projet a lieu au plus tard huit
-
 jours avant la fin de la session qui précède l’expiration du délai dans lequel
 l’initiative doit être examinée. Si l’un des conseils rejette cet arrêté au vote final, la
 conférence de conciliation propose la recommandation de vote qui doit figurer dans
 l’arrêté fédéral concernant l’initiative. Aucun contre-projet ne peut plus être proposé.
-Art. 10269
+
+Art. 10293
 
 Décisions relatives à la recommandation de vote et au contre-projet
 
@@ -2400,6 +2539,20 @@ recommander d’accepter à la fois l’initiative et le contre-projet.
 contre-projet, elle recommande aussi de donner la préférence au contre-projet dans
 la question subsidiaire.
 
+92
+93
+
+36
+
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+
+L sur le Parlement
+
+171.10
+
 c. Initiative populaire revêtant la forme d’une proposition conçue
 en termes généraux
 Art. 103
@@ -2407,35 +2560,20 @@ Art. 103
 Approbation ou rejet d’une initiative par l’Assemblée fédérale et
 votation populaire
 
-1 Si l’initiative populaire revêt la forme d’une proposition conçue en termes géné-
-
-raux, l’Assemblée fédérale décide, dans un délai de deux ans à compter de son
+1 Si l’initiative populaire revêt la forme d’une proposition conçue en termes généraux, l’Assemblée fédérale décide, dans un délai de deux ans à compter de son
 dépôt, si elle l’approuve ou non.
 2 Si elle rejette l’initiative, elle la soumet au vote du peuple.
 
-68
-69
-
-34
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-
-L sur le Parlement
-
 Art. 104
 
-171.10
-
-Elaboration d’un projet de modification constitutionnelle par
+Élaboration d’un projet de modification constitutionnelle par
 l’Assemblée fédérale
 
 1 Si l’initiative populaire est approuvée par l’Assemblée fédérale ou par le peuple,
 
 l’Assemblée fédérale élabore, dans un délai de deux ans à compter de cette approbation, un projet de révision partielle de la Constitution.
 2 Le projet élaboré par l’Assemblée fédérale reflète strictement le contenu et les
+
 objectifs visés par l’initiative populaire.
 3 Si les conseils ne parviennent pas à s’entendre sur un projet commun de révision
 
@@ -2452,7 +2590,7 @@ Prorogation du délai
 
 rapport étroit avec l’initiative populaire, l’Assemblée fédérale peut proroger d’un an
 le délai imparti pour traiter l’initiative.
-1bis …70
+1bis ...94
 2 Si les conseils ne parviennent pas à prendre de décision concordante sur la proro-
 
 gation du délai, celui-ci n’est pas prorogé.
@@ -2463,36 +2601,33 @@ Expiration du délai
 Si les conseils ne parviennent pas à prendre de décision concordante dans le délai
 imparti par la loi, le Conseil fédéral ordonne la votation populaire.
 
+94
+
+Introduit par le ch. II de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
+populaire) (RO 2010 271; FF 2009 3143 3161). Abrogé par le ch. I de la LF du 21 juin
+2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au
+25 nov. 2013 (RO 2013 3687; FF 2011 6261 6297).
+
+37
+
+171.10
+
+Assemblée fédérale
+
 Chapitre 4
 Procédure applicable au traitement des initiatives parlementaires
-Art. 10771
+Art. 10795
 
 Objet et forme
 
 1 L’initiative parlementaire permet de proposer qu’une commission élabore un projet
 
 d’acte de l’Assemblée fédérale.
+2 L’initiative
 
-70
-
-71
-
-Introduit par le ch. II de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
-populaire) (RO 2010 271; FF 2009 3143 3161). Abrogé par le ch. I de la LF du 21 juin
-2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au
-25 nov. 2013 (RO 2013 3687; FF 2011 6261 6297).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
-des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-
-35
-
-171.10
-
-Assemblée fédérale
-
-2 L’initiative fait l’objet d’un développement. Celui-ci comporte notamment les
+fait l’objet d’un développement. Celui-ci comporte notamment les
 objectifs de l’acte.
+
 3 Une commission peut présenter un projet d’acte à son conseil au moyen d’une
 
 initiative parlementaire.
@@ -2514,53 +2649,52 @@ positions déposées en commission qui visent à l’élaboration d’une initia
 
 délai d’un an après que ladite initiative lui a été attribuée, soit de donner suite à
 celle-ci, soit de proposer au conseil de ne pas y donner suite. Si le conseil se rallie à
-la proposition de la commission, l’initiative est réputée liquidée.72
+la proposition de la commission, l’initiative est réputée liquidée.96
 3 La décision de la commission de donner suite à l’initiative ou d’en élaborer une
-
 elle-même est soumise à l’approbation de la commission compétente de l’autre
 conseil. Celle-ci invite la commission du conseil prioritaire à désigner une délégation qui lui présente la décision. Si la seconde commission ne s’y rallie pas, il n’est
 donné suite à l’initiative que si les deux conseils le décident. Si le second conseil ne
-s’y rallie pas, l’initiative est réputée définitivement rejetée.73
+s’y rallie pas, l’initiative est réputée définitivement rejetée.97
 3bis La commission de l’autre conseil et, en l’absence de décision concordante, les
+
 commissions compétentes des conseils disposent d’un délai d’un an, à compter de la
 dernière décision prise par une commission ou un conseil au sujet de l’initiative,
-pour prendre la décision visée à l’al. 3 ou pour soumettre leur proposition à leur
-conseil.74
-4 Si
 
-l’auteur de l’initiative ou le député qui a déposé une proposition visant à
-l’élaboration d’une initiative n’est pas membre de la commission, il peut néanmoins
-participer avec voix consultative aux séances que la commission du conseil dont il
-est membre consacre à l’examen préalable.75
+95
 
-72
+96
 
-73
-74
+97
 
-75
+38
 
-36
-
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
-des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297). Voir la disp. trans. de cette mod. à la fin du texte.
-Phrase introduite par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297). Voir la disp. trans. de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
 des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
 FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
+des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297). Voir la disp. trans. de cette mod. à la fin du texte.
+Phrase introduite par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
 
 L sur le Parlement
 
 171.10
 
-5 Si l’auteur de l’initiative quitte le conseil et qu’aucun autre député n’a repris l’initiative à son compte pendant la première semaine de la session suivante, l’initiative
-est classée sans décision du conseil, sauf si la commission y avait déjà donné suite.76
+pour prendre la décision visée à l’al. 3 ou pour soumettre leur proposition à leur
+conseil.98
+4 Si
 
+l’auteur de l’initiative ou le député qui a déposé une proposition visant à
+l’élaboration d’une initiative n’est pas membre de la commission, il peut néanmoins
+participer avec voix consultative aux séances que la commission du conseil dont il
+est membre consacre à l’examen préalable.99
+
+5 Si l’auteur de l’initiative quitte le conseil et qu’aucun autre député n’a repris l’ini-
+
+tiative à son compte pendant la première semaine de la session suivante, l’initiative
+est classée sans décision du conseil, sauf si la commission y avait déjà donné
+suite.100
 Art. 110
 
 Objet de l’examen préalable
@@ -2581,14 +2715,14 @@ b.
 si le Conseil fédéral n’a pas procédé en temps voulu à l’élaboration d’un
 projet d’acte alors qu’une motion lui a été transmise en ce sens;
 
-c.77 s’il est probable qu’elle permettra une élaboration plus rapide du projet
+c.101 s’il est probable qu’elle permettra une élaboration plus rapide du projet
 d’acte concerné que la forme de la motion.
 3 La commission examine comment, compte tenu des moyens dont elle dispose, elle
-
 pourra élaborer le projet d’acte dans le délai voulu.
+
 Art. 111
 
-Elaboration d’un projet d’acte
+Élaboration d’un projet d’acte
 
 1 S’il a été décidé de donner suite à une initiative, la commission compétente du
 
@@ -2596,11 +2730,32 @@ conseil où elle a été déposée élabore un projet dans un délai de deux ans
 2 Même si l’auteur de l’initiative ou le député qui a déposé une proposition visant à
 
 l’élaboration d’une initiative n’est pas membre de la commission, il peut néanmoins
-participer avec voix consultative aux séances que la commission du conseil dont il
-est membre consacre à l’élaboration de l’acte.78
-3 Le rapport qui accompagne le projet d’acte de l’Assemblée fédérale répond aux
 
+98
+
+Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297). Voir la disp. trans. de cette mod. à la fin du texte.
+99
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
+des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+100 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+101 Erratum de la CdR de l’Ass. féd. du 17 fév. 2016, publié le 1er mars 2016, ne concerne
+que le texte italien (RO 2016 657).
+
+39
+
+171.10
+
+Assemblée fédérale
+
+participer avec voix consultative aux séances que la commission du conseil dont il
+est membre consacre à l’élaboration de l’acte.102
+3 Le rapport qui accompagne le projet d’acte de l’Assemblée fédérale répond aux
 mêmes exigences qu’un message du Conseil fédéral (art. 141).
+
 Art. 112
 
 Collaboration avec le Conseil fédéral et l’administration fédérale
@@ -2610,35 +2765,12 @@ Collaboration avec le Conseil fédéral et l’administration fédérale
 seignements juridiques ou matériels dont elle a besoin.
 2 Elle soumet à consultation l’avant-projet et le rapport explicatif qui l’accompagne
 
-conformément aux dispositions de la loi du 18 mars 2005 sur la consultation79.80
-76
-77
-78
-
-79
-80
-
-Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Erratum de la CdR de l’Ass. féd. du 17 fév. 2016, publié le 1er mars 2016, ne concerne
-que le texte italien (RO 2016 657).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
-des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-RS 172.061
-Nouvelle teneur selon l’art. 12 ch. 1 de la LF du 18 mars 2005 sur la consultation, en
-vigueur depuis le 1er sept. 2005 (RO 2005 4099; FF 2004 485).
-
-37
-
-171.10
-
-Assemblée fédérale
-
+conformément aux dispositions de la loi du 18 mars 2005 sur la consultation103.104
 3 Lorsqu’elle soumet au conseil dont elle dépend le projet d’acte qu’elle a élaboré et
 
 le rapport qui l’accompagne, elle les transmet simultanément au Conseil fédéral pour
-avis en lui fixant un délai raisonnable, sauf s’il s’agit d’une modification de questions relatives à l’organisation ou aux procédures de l’Assemblée fédérale qui ne sont
-pas réglées dans une loi et ne concernent pas directement le Conseil fédéral.81
+avis en lui fixant un délai raisonnable, sauf s’il s’agit d’une modification de questions relatives à l’organisation ou aux procédures de l’Assemblée fédérale qui ne
+sont pas réglées dans une loi et ne concernent pas directement le Conseil fédéral.105
 4 En cas de modification proposée par le Conseil fédéral, la commission l’examine
 
 avant que le projet d’acte ne soit traité par le premier conseil.
@@ -2668,40 +2800,46 @@ Examen d’un projet d’acte par les conseils
 1 Si le conseil adopte le projet d’acte élaboré par sa commission lors du vote sur
 
 l’ensemble, l’initiative est transmise à l’autre conseil et examinée selon la procédure
-ordinaire applicable à l’examen des projets d’acte.82
-1bis Si le conseil décide de ne pas entrer en matière sur le projet d’acte élaboré par sa
-commission ou s’il le rejette lors du vote sur l’ensemble, l’initiative est réputée
-liquidée.83
-2 Le projet du conseil prioritaire est défendu devant la commission du second conseil
+ordinaire applicable à l’examen des projets d’acte.106
+102
 
-par un membre de la commission qui l’a élaboré.
+103
+104
+105
 
-81
+106
 
-82
+40
 
-83
-
-38
-
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
+des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+RS 172.061
+Nouvelle teneur selon l’art. 12 ch. 1 de la LF du 18 mars 2005 sur la consultation, en
+vigueur depuis le 1er sept. 2005 (RO 2005 4099; FF 2004 485).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
 des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
 FF 2011 6261 6297).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
 des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
 FF 2011 6261 6297).
 
 L sur le Parlement
 
 171.10
 
+1bis Si le conseil décide de ne pas entrer en matière sur le projet d’acte élaboré par sa
+
+commission ou s’il le rejette lors du vote sur l’ensemble, l’initiative est réputée
+liquidée.107
+2 Le projet du conseil prioritaire est défendu devant la commission du second conseil
+
+par un membre de la commission qui l’a élaboré.
+
 Chapitre 5
 Procédure applicable au traitement des initiatives déposées
 par un canton
-Art. 11584
+Art. 115108
 
 Objet et forme
 
@@ -2726,39 +2864,41 @@ l’initiative est transmise à l’autre conseil. Si un même conseil refuse de
 donner suite, l’initiative est rejetée.
 3bis Pour les commissions, les délais prévus à l’art. 109, al. 2 et 3bis, sont appli-
 
-cables.85
+cables.109
 4 Lorsqu’elle procède à l’examen préalable de l’initiative, la commission du conseil
 
 prioritaire entend une délégation du canton.
 Art. 117
 
-Elaboration d’un projet d’acte
+Élaboration d’un projet d’acte
 
 1 S’il est décidé de donner suite à une initiative déposée par un canton, celle-ci est
 
 réattribuée à l’un des conseils, selon la procédure prévue à l’art. 84.
+
+107
+
+Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+108 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
+des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297).
+109 Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
+procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
+FF 2011 6261 6297). Voir la disp. trans. de cette mod. à la fin du texte.
+
+41
+
+171.10
+
+Assemblée fédérale
+
 2 La suite de la procédure est régie par les art. 111 à 114. Le classement d’une ini-
 
 tiative par un conseil doit être approuvé par l’autre conseil. Si le conseil prioritaire
 décide de ne pas entrer en matière sur le projet de la commission ou qu’il rejette ce
 dernier dans le vote d’ensemble, l’objet est réputé classé.
-
-84
-
-85
-
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et
-des procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
-Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297). Voir la disp. trans. de cette mod. à la fin du texte.
-
-39
-
-171.10
-
-Assemblée fédérale
 
 Chapitre 6
 Procédure applicable au traitement des interventions parlementaires
@@ -2797,10 +2937,10 @@ elles s’adressent aux tribunaux fédéraux; le dépôt d’une motion est excl
 
 Ministère public de la Confédération et de son autorité de surveillance, elles
 s’adressent à l’autorité de surveillance du Ministère public de la Confédération; le
-dépôt d’une motion est exclu.86
+dépôt d’une motion est exclu.110
 5 Les art. 120 à 125 s’appliquent par analogie à la procédure relative aux interven-
 
-tions adressées aux Bureaux des conseils ou aux tribunaux fédéraux.87
+tions adressées aux Bureaux des conseils ou aux tribunaux fédéraux.111
 Art. 119
 
 Dispositions générales relatives à la procédure applicable
@@ -2812,35 +2952,28 @@ les sessions uniquement, par un groupe parlementaire ou par un député.
 2 Lorsqu’une intervention concerne plusieurs points matériellement distincts, chacun
 
 d’eux peut faire l’objet d’une délibération et d’un vote distincts.
-3 Le
 
-libellé d’une intervention ne peut être modifié après le dépôt de celle-ci;
-l’art. 121, al. 3, let. b, est réservé.88
-
-4 …89
-5 Une intervention déposée par un député ou un groupe parlementaire est classée
-
-sans décision du conseil:
-86
-
-87
-88
-89
-
-40
+110
 
 Introduit par le ch. I de la LF du 21 juin 2013 (Amélioration de l’organisation et des
 procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
 FF 2011 6261 6297).
-Erratum de la CdR de l’Ass. féd. du 15 fév. 2018, publié le 27 fév. 2018 (RO 2018 935).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Abrogé par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-avec effet au 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+111 Erratum de la CdR de l’Ass. féd. du 15 fév. 2018, publié le 27 fév. 2018 (RO 2018 935).
+
+42
 
 L sur le Parlement
 
 171.10
+
+3 Le
+
+libellé d’une intervention ne peut être modifié après le dépôt de celle-ci;
+l’art. 121, al. 3, let. b, est réservé.112
+
+4 ...113
+5 Une intervention déposée par un député ou un groupe parlementaire est classée
+sans décision du conseil:
 
 a.
 
@@ -2850,9 +2983,9 @@ de son dépôt;
 b.
 
 si son auteur a quitté le conseil et qu’aucun autre député n’a repris
-l’intervention à son compte pendant la première semaine de la session suivante.90
+l’intervention à son compte pendant la première semaine de la session suivante.114
 
-6 …91
+6 ...115
 
 Section 2
 
@@ -2871,7 +3004,7 @@ l’Assemblée fédérale le projet d’un acte par lequel la motion peut être 
 3 Une motion visant à influer sur une décision administrative à prendre dans le cadre
 
 d’une procédure ordonnée par la loi ou sur une décision sur recours est irrecevable.
-Art. 12192
+Art. 121116
 
 Examen par les conseils
 
@@ -2883,6 +3016,29 @@ fédéral présente sa proposition au plus tard au début de la session suivante
 
 conseil où elle a été déposée l’adopte, elle est transmise à l’autre conseil.
 3 Lorsque le conseil prioritaire a adopté une motion, le second conseil peut:
+
+112
+113
+114
+115
+116
+
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 725; FF
+2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 725; FF
+2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+
+43
+
+171.10
+
+Assemblée fédérale
 
 a.
 
@@ -2899,24 +3055,6 @@ modification en seconde lecture ou rejeter définitivement la motion.
 5 Une motion est définitivement adoptée par le conseil prioritaire sans être transmise
 
 à l’autre conseil:
-
-90
-91
-92
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Abrogé par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
-avec effet au 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-
-41
-
-171.10
-
-Assemblée fédérale
-
 a.
 
 si elle concerne l’organisation ou le fonctionnement du conseil où elle a été
@@ -2926,7 +3064,7 @@ b.
 
 si elle a été déposée par une commission et qu’une motion de teneur identique déposée par une commission est adoptée par l’autre conseil.
 
-Art. 12293
+Art. 122117
 
 Examen des motions adoptées par les conseils
 
@@ -2939,8 +3077,8 @@ qu’il entend prendre pour la mettre en œuvre. Ce rapport est adressé aux com
 que son objectif a été atteint. Cette proposition est adressée aux deux conseils, sauf
 si la motion concerne l’organisation ou le fonctionnement d’un seul conseil.
 3 Le classement d’une motion peut également être proposé si, bien que son objectif
-
 n’ait pas été atteint, il n’est plus justifié de la maintenir. La proposition est motivée:
+
 a.
 
 soit au moyen d’un rapport ad hoc;
@@ -2959,6 +3097,16 @@ délai que les conseils lui ont fixé lorsqu’ils ont rejeté la proposition de
 commission compétente, décident à la session ordinaire suivante, soit de prolonger
 une nouvelle fois le délai, soit de classer la motion.
 
+117
+
+44
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 (Caractère contraignant de la
+motion), en vigueur depuis le 26 mai 2008 (RO 2008 2113; FF 2007 1379 2025). Voir
+aussi la disp. trans. de cette mod. à la fin du texte.
+
+L sur le Parlement
+
 Section 3
 
 Postulat
@@ -2967,24 +3115,13 @@ Art. 123
 
 Objet
 
+171.10
+
 Le postulat charge le Conseil fédéral d’examiner l’opportunité, soit de déposer un
 projet d’acte de l’Assemblée fédérale, soit de prendre une mesure et de présenter un
 rapport à ce sujet. Il peut également le charger de remettre à l’Assemblée fédérale un
 rapport sur toute autre question.
-
-93
-
-42
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 (Caractère contraignant de la
-motion), en vigueur depuis le 26 mai 2008 (RO 2008 2113; FF 2007 1379 2025). Voir
-aussi la disp. trans. de cette mod. à la fin du texte.
-
-L sur le Parlement
-
 Art. 124
-
-171.10
 
 Procédure
 
@@ -2992,7 +3129,7 @@ Procédure
 
 plus tard au début de la session ordinaire suivant son dépôt. Si le postulat a été
 déposé par une commission moins d’un mois avant le début de cette session, le
-Conseil fédéral présente sa proposition au plus tard au début de la session suivante.94
+Conseil fédéral présente sa proposition au plus tard au début de la session suivante.118
 2 Un postulat est réputé adopté dès qu’il a été approuvé par l’un des conseils.
 3 L’objectif visé par un postulat est réputé atteint lorsque le Conseil fédéral a rendu
 
@@ -3003,7 +3140,6 @@ rapport de gestion, soit dans le message sur un projet d’acte de l’Assemblé
 annuellement à l’Assemblée fédérale des travaux qu’il a entrepris et des mesures
 qu’il entend prendre pour le mettre en œuvre. Ce rapport est adressé aux commissions compétentes.
 5 Sur proposition motivée du Conseil fédéral ou d’une commission, un postulat est
-
 classé lorsque son objectif a été atteint ou qu’il n’est plus justifié de le maintenir. Le
 classement d’un postulat est soumis à l’approbation du conseil qui l’a adopté.
 
@@ -3018,18 +3154,16 @@ gnements sur une affaire touchant la Confédération.
 2 En règle générale, le Conseil fédéral répond au plus tard à la session suivante.
 3 L’interpellation et la question peuvent être déclarées urgentes.
 4 Une interpellation est réputée liquidée lorsque la discussion demandée par son
-
 auteur a eu lieu ou que le conseil a refusé d’y procéder.
 5 La question n’est pas traitée au conseil; elle est réputée liquidée lorsque le Conseil
-
 fédéral y a répondu.
 
-94
+118
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
 
-43
+45
 
 171.10
 
@@ -3038,8 +3172,8 @@ Assemblée fédérale
 Chapitre 7
 Procédure applicable au traitement des pétitions et des requêtes
 Section 1
-Pétition95
-Art. 12696
+Pétition119
+Art. 126120
 
 Généralités
 
@@ -3052,7 +3186,7 @@ tive à un objet pendant devant l’Assemblée fédérale, la commission fait ra
 conseil dans le cadre de l’examen de l’objet concerné. La commission décide de
 déposer une proposition ou d’y renoncer. Dès que l’objet examiné est liquidé, la
 pétition est classée sans décision du conseil.
-3 A l’issue de l’examen de la pétition, les Services du Parlement informent ses
+3 À l’issue de l’examen de la pétition, les Services du Parlement informent ses
 
 auteurs de la suite qui y a été donnée.
 4 Le président de la commission chargée de l’examen préalable peut répondre seul à
@@ -3066,13 +3200,13 @@ b.
 
 son contenu est manifestement aberrant, abusif ou offensant.
 
-Art. 12797
+Art. 127121
 
 Décision de donner suite à la pétition
 
 Si la commission donne suite à la pétition, elle reprend à son compte l’objectif visé
 et élabore une initiative ou une intervention parlementaires.
-Art. 12898
+Art. 128122
 
 Proposition de ne pas donner suite à la pétition
 
@@ -3095,20 +3229,18 @@ elle estime que l’objectif visé a déjà été atteint.
 2 Si le conseil, s’écartant de la proposition de sa commission, donne suite à la péti-
 
 tion, il renvoie celle-ci à la commission et la charge de reprendre à son compte
-95
-96
-97
-98
+119
 
-44
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+120 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+121 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+122 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
 
-Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+46
 
 L sur le Parlement
 
@@ -3118,7 +3250,7 @@ l’objectif de la pétition au moyen d’une initiative ou d’une intervention
 
 Section 2
 
-Requête99
+Requête123
 
 Art. 129
 La requête qui se rapporte à la gestion des affaires ou à la gestion financière du
@@ -3126,7 +3258,7 @@ Conseil fédéral, de l’administration fédérale, des tribunaux fédéraux ou
 organes auxquels sont confiées des tâches de la Confédération est transmise aux
 Commissions de gestion ou aux Commissions des finances pour qu’elles y répondent directement.
 
-Chapitre 8100
+Chapitre 8124
 Procédure applicable au traitement des réclamations contre les
 conventions passées par des cantons entre eux ou avec l’étranger
 Art. 129a
@@ -3140,7 +3272,7 @@ l’approbation de la convention.
 Titre 6
 Chapitre 1
 
-Elections, confirmation de nominations et incapacité101
+Élections, confirmation de nominations et incapacité125
 Dispositions générales relatives aux élections
 
 Art. 130
@@ -3156,15 +3288,16 @@ valables.
 3 Les bulletins blancs et les bulletins nuls ne sont pas pris en compte dans le calcul
 
 de la majorité absolue.
-99
+123
 
-Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-100 Introduit par le ch. II de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+124 Introduit par le ch. II de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
 (RO 2006 1265; FF 2004 6663).
-101 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+125 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
 
-45
+47
 
 171.10
 
@@ -3188,9 +3321,7 @@ des signes trahissant le secret du vote.
 
 même personne au moyen d’un même bulletin de vote; les noms surnuméraires sont
 biffés.
-4 Ne sont pas comptabilisés les suffrages exprimés en faveur de personnes surnumé-
-
-raires par rapport au nombre de sièges à pourvoir; les noms surnuméraires sont biffés, en remontant à partir de la fin de la liste.
+4 Ne sont pas comptabilisés les suffrages exprimés en faveur de personnes surnuméraires par rapport au nombre de sièges à pourvoir; les noms surnuméraires sont biffés, en remontant à partir de la fin de la liste.
 5 Est réputée nulle toute élection qui se solde par un nombre de bulletins rentrés
 
 supérieur au nombre des bulletins distribués; dans ce cas, un nouveau scrutin est
@@ -3198,7 +3329,7 @@ organisé.
 
 Chapitre 2
 
-Election du Conseil fédéral
+Élection du Conseil fédéral
 
 Art. 132
 
@@ -3213,7 +3344,7 @@ Les sièges auxquels sont candidats les membres sortants du Conseil fédéral so
 pourvus en premier.
 3 Aux deux premiers tours de scrutin, les députés peuvent voter pour les personnes
 
-éligibles de leur choix. A partir du troisième tour de scrutin, aucune nouvelle candidature n’est admise.
+éligibles de leur choix. À partir du troisième tour de scrutin, aucune nouvelle candidature n’est admise.
 4 Est éliminée toute personne:
 
 a.
@@ -3233,14 +3364,14 @@ Sièges vacants
 
 session qui suit la réception de la lettre de démission du titulaire, la survenance
 
-46
+48
 
 L sur le Parlement
 
 171.10
 
 d’une vacance imprévue ou la constatation de l’incapacité à exercer la fonction
-concernée.102
+concernée.126
 2 La personne nouvellement élue entre en fonction deux mois au plus tard après son
 
 élection.
@@ -3249,7 +3380,7 @@ concernée.102
 res précédents.
 Art. 134
 
-Election du président de la Confédération et du vice-président
+Élection du président de la Confédération et du vice-président
 du Conseil fédéral
 
 L’Assemblée fédérale élit parmi les membres du Conseil fédéral le président de la
@@ -3258,7 +3389,7 @@ et pour une durée d’un an.
 
 Chapitre 3
 
-Election des juges fédéraux
+Élection des juges fédéraux
 
 Art. 135
 
@@ -3269,8 +3400,8 @@ Renouvellement intégral des tribunaux fédéraux
 tive en cours; elle procède tribunal par tribunal, avec à chaque fois un scrutin pour
 les juges et un scrutin pour les juges suppléants.
 2 Le renouvellement intégral a lieu par réélection des membres sortants et en cas de
-vacance ou de non-réélection, par une élection complémentaire.
 
+vacance ou de non-réélection, par une élection complémentaire.
 Art. 136
 
 Réélection
@@ -3282,12 +3413,11 @@ candidats, présentés par ordre d’ancienneté.
 
 liste ne sont pas pris en compte. Les bulletins de vote sur lesquels tous les noms ont
 été biffés sont valables et sont pris en compte dans le calcul de la majorité absolue.
-3 Il n’y a qu’un tour de scrutin. Les candidats qui n’ont pas obtenu la majorité abso-
+3 Il n’y a qu’un tour de scrutin. Les candidats qui n’ont pas obtenu la majorité absolue peuvent se présenter à l’élection complémentaire.
 
-lue peuvent se présenter à l’élection complémentaire.
 Art. 137
 
-Election complémentaire
+Élection complémentaire
 
 1 Si un siège est vacant ou qu’un juge n’est pas réélu, une élection complémentaire
 
@@ -3296,12 +3426,12 @@ est organisée.
 
 pas enregistré plus de candidatures qu’il n’y a de sièges à pourvoir et si tous les candidats sortants sont réélus, une liste des noms des candidats présentés par ordre
 alphabétique tient lieu de bulletin de vote; dans le cas contraire, le bulletin consiste
-102
+126
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
 
-47
+49
 
 171.10
 
@@ -3311,7 +3441,7 @@ en une liste vierge de toute indication, comportant uniquement une série de lig
 dont le nombre correspond à celui des sièges à pourvoir.
 3 Aux deux premiers tours de scrutin, les députés peuvent voter pour les personnes
 
-éligibles de leur choix. A partir du troisième tour de scrutin, aucune nouvelle candidature n’est admise.
+éligibles de leur choix. À partir du troisième tour de scrutin, aucune nouvelle candidature n’est admise.
 4 Est automatiquement éliminée toute personne:
 
 a.
@@ -3326,7 +3456,7 @@ voix, sauf si ces voix se répartissent de façon égale sur plusieurs candidats
 
 Art. 138
 
-Election des présidents et vice-présidents des tribunaux fédéraux
+Élection des présidents et vice-présidents des tribunaux fédéraux
 
 Le président et le vice-président d’un tribunal sont élus pour une durée de deux ans.
 Ils sont élus en même temps sur deux bulletins distincts.
@@ -3346,24 +3476,23 @@ Confirmation de nominations
 
 Art. 140
 1 L’Assemblée fédérale procède aux confirmations de nominations qui lui incombent
-
 en vertu de la loi.
 2 Une commission de l’Assemblée fédérale (Chambres réunies) examine la nomina-
 
-tion à confirmer, à l’exception de celle du secrétaire général de l’Assemblée fédérale. A cet effet, la commission peut entendre la personne concernée et une délégation de l’organe de nomination. Elle propose à l’Assemblée fédérale (Chambres
+tion à confirmer, à l’exception de celle du secrétaire général de l’Assemblée fédérale. À cet effet, la commission peut entendre la personne concernée et une délégation de l’organe de nomination. Elle propose à l’Assemblée fédérale (Chambres
 réunies) de confirmer ou non la nomination.
 3 L’Assemblée fédérale (Chambres réunies) décide à la majorité des votants de con-
 
 firmer ou non la nomination proposée; elle vote à bulletin secret. Si elle refuse de
 confirmer la nomination, l’organe compétent procède à une nouvelle nomination.
 
-48
+50
 
 L sur le Parlement
 
 171.10
 
-Chapitre 6103
+Chapitre 6127
 Constatation de l’incapacité d’un membre du Conseil fédéral ou
 du chancelier de la Confédération à exercer sa fonction
 Art. 140a
@@ -3391,10 +3520,8 @@ la personne concernée n’a pas démissionné en bonne et due forme dans un
 délai raisonnable.
 
 4 L’Assemblée fédérale (Chambres réunies) statue au plus tard pendant la session
-
 qui suit le dépôt de la proposition.
 5 La constatation de l’incapacité d’une personne à exercer sa fonction entraîne la
-
 vacance de son siège.
 
 Titre 7
@@ -3414,14 +3541,30 @@ un message.
 
 besoin les dispositions. D’autre part, dans la mesure où des indications substantielles
 peuvent être fournies, il fait notamment le point sur:
-
-103
-
 a.
 
 les bases légales ou constitutionnelles sur lesquelles le projet se fonde, ses
 effets sur les droits fondamentaux, sa compatibilité avec le droit de rang supérieur et ses relations avec le droit européen;
 
+abis.128 l’usage de la marge de manœuvre dont la Suisse dispose lorsqu’elle reprend le droit international;
+127
+
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+128 Introduite par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6493).
+
+51
+
+171.10
+
+Assemblée fédérale
+
+ater.129 le respect du principe de subsidiarité dans l’attribution et
+l’accomplissement de tâches étatiques et les conséquences que le projet aura
+pour les communes, les villes, les agglomérations urbaines et les régions de
+montagne;
+aquater.130 l’examen d’une limitation de la durée de validité des dispositions concernées;
 b.
 
 les compétences que le projet prévoit de déléguer;
@@ -3430,13 +3573,6 @@ c.
 
 les points de vue et variantes discutés au stade préliminaire de la procédure
 législative et leur appréciation par le Conseil fédéral;
-Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-
-49
-
-171.10
-
-Assemblée fédérale
 
 d.
 
@@ -3449,28 +3585,59 @@ l’adéquation des tâches et des moyens financiers à disposition;
 
 f.
 
-les conséquences que le projet et sa mise en œuvre entraînent sur les finances et l’état du personnel de la Confédération, des cantons et des communes,
-les modalités de son financement, les incidences qu’il a eues ou aura sur la
-planification financière, enfin le rapport coût-utilité des mesures proposées;
+les conséquences que le projet et sa mise en œuvre entraînent sur les finances et l’état du personnel de la Confédération, des cantons, des communes, les modalités de son financement, enfin le rapport coût-utilité des
+mesures proposées;131
 
-g.104 les conséquences économiques, sociales et environnementales du projet ainsi
+g.132 les conséquences économiques, sociales et environnementales du projet ainsi
 que ses conséquences pour les générations futures;
-h.
-
-les relations du projet avec le programme de la législature;
-
+gbis.133 la préservation de la responsabilité personnelle et de la marge de manœuvre des particuliers concernés par une réglementation donnée;
+gter.134 les conséquences que le projet aura sur les besoins en matière de technologies de l’information et de la communication et les frais qui en découleront;
+h.135 les relations du projet avec le programme de la législature et avec le plan financier;
 i.
 
 les conséquences que le projet aura sous l’angle de l’égalité entre hommes et
-femmes.
+femmes;
+
+j.136 les conséquences que le projet aura pour les Suisses de l’étranger.
+129
+130
+131
+132
+133
+134
+135
+136
+
+52
+
+Introduite par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduite par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009
+(RO 2009 725; FF 2008 1687 2813).
+Introduite par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduite par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+Introduite par le ch. I de la LF du 15 juin 2018, en vigueur depuis le 26 nov. 2018
+(RO 2018 3461; FF 2017 6425 6493).
+
+L sur le Parlement
 
 Art. 142
 
-Budget, suppléments et compte d’Etat
+171.10
+
+Budget, suppléments et compte d’État
 
 1 Le Conseil fédéral soumet à l’Assemblée fédérale:
 
-a.105 le projet du budget de la Confédération;
+a.137 le projet du budget de la Confédération;
 b.
 
 les projets de suppléments ordinaires et de crédits supplémentaires, au plus
@@ -3479,44 +3646,24 @@ tard deux mois avant le début de la session au cours de laquelle ils doivent
 
 c.
 
-le compte d’Etat, chaque année au plus tard deux mois avant le début de la
+le compte d’État, chaque année au plus tard deux mois avant le début de la
 session au cours de laquelle il doit être traité.
 
-2 Il reprend tels quels dans son projet de budget et dans le compte d’Etat les projets
-
+2 Il reprend tels quels dans son projet de budget et dans le compte d’État les projets
 de budget et les comptes de l’Assemblée fédérale, des tribunaux fédéraux, du Contrôle fédéral des finances, du Ministère public de la Confédération et de l’Autorité
-de surveillance du Ministère public de la Confédération.106
+de surveillance du Ministère public de la Confédération.138
 3 Le Tribunal fédéral défend les projets de budget et les comptes des tribunaux
-
 fédéraux devant l’Assemblée fédérale. Le projet de budget et le compte de
 l’Assemblée fédérale sont défendus par la Délégation administrative de l’Assemblée
 fédérale, ceux du Contrôle fédéral des finances par la Délégation des finances, et
 ceux du Ministère public de la Confédération et de l’Autorité de surveillance du
 Ministère public de la Confédération, par l’autorité de surveillance du Ministère
-public de la Confédération.107
-
-104
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-105 Nouvelle teneur selon l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur
-depuis le 1er mai 2006 (RO 2006 1275; FF 2005 5).
-106 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-107 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-50
-
-L sur le Parlement
-
-171.10
-
+public de la Confédération.139
 4 Le Conseil fédéral fait établir chaque année au 30 juin et au 30 septembre un calcul
 
 approximatif du résultat prévisible de l’exercice. Il en informe les Commissions des
-finances.108
-Art. 143109
+finances.140
+Art. 143141
 
 Plan financier
 
@@ -3532,6 +3679,30 @@ prenne acte.
 
 fédérale peut compléter l’arrêté fédéral simple par des mandats
 visant à modifier le plan financier.
+
+137
+138
+139
+140
+141
+
+Nouvelle teneur selon l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur
+depuis le 1er mai 2006 (RO 2006 1275; FF 2005 5).
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Introduit par l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur depuis le
+1er mai 2006 (RO 2006 1275; FF 2005 5).
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 26 sept. 2014 (Nouveau modèle de
+gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
+FF 2014 741).
+
+53
+
+171.10
+
+Assemblée fédérale
 
 5 Le Conseil fédéral remplit en général ces mandats dans le cadre du projet de bud-
 
@@ -3551,24 +3722,7 @@ début de la session au cours de laquelle ils doivent être traités, les rappor
 activité pour l’année sous revue. Il rend compte du degré de réalisation des principaux objectifs qui avaient été prévus pour l’année, de la mise en œuvre du programme de la législature et du programme législatif, et de l’état des indicateurs
 pertinents pour l’appréciation globale de la situation et l’évaluation du degré de
 réalisation des objectifs. Il justifie les écarts éventuellement survenus entre-temps
-ainsi que les projets qu’il n’avait pas prévus.110
-
-108
-
-Introduit par l’art. 65 ch. 1 de la LF du 7 oct. 2005 sur les finances, en vigueur depuis le
-1er mai 2006 (RO 2006 1275; FF 2005 5).
-109 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 26 sept. 2014 (Nouveau modèle de
-gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 1583;
-FF 2014 741).
-110 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
-
-51
-
-171.10
-
-Assemblée fédérale
-
+ainsi que les projets qu’il n’avait pas prévus.142
 Art. 145
 
 Examen du rapport de gestion
@@ -3576,11 +3730,10 @@ Examen du rapport de gestion
 1 Sauf disposition contraire des règlements des conseils, le président de la Confédé-
 
 ration défend devant les conseils le rapport dans lequel le Conseil fédéral rend
-compte de sa gestion.111
-2 L’Assemblée fédérale approuve ce rapport sous la forme d’un arrêté fédéral sim-
+compte de sa gestion.143
+2 L’Assemblée fédérale approuve ce rapport sous la forme d’un arrêté fédéral simple.
 
-ple.
-Art. 146112
+Art. 146144
 
 Programme de la législature
 
@@ -3598,12 +3751,27 @@ pour atteindre ces objectifs.
 d’indicateurs permettant d’évaluer le degré de réalisation des objectifs. Le message
 contient également une analyse de la situation reposant sur les indicateurs. De plus,
 le message présente un aperçu de tous les projets d’acte que le Conseil fédéral
+142
+
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
+vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
+143 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Rapport de gestion du Conseil
+fédéral), en vigueur depuis le 1er mars 2009 (RO 2009 697; FF 2008 985 995).
+144 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
+vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
+
+54
+
+L sur le Parlement
+
+171.10
+
 prévoit de soumettre à l’Assemblée fédérale durant la législature (programme législatif).
 4 Le message présente le plan financier de la législature. Celui-ci fixe les besoins
-
 financiers pour la législature et indique leur financement. Les objectifs et les mesures du programme de la législature et du plan financier de la législature sont
 coordonnés par objets et par échéances.
-Art. 147113
+
+Art. 147145
 
 Examen du programme de la législature
 
@@ -3611,8 +3779,6 @@ Examen du programme de la législature
 
 successives.
 2 Les règlements des conseils peuvent prévoir:
-
-111
 
 a.
 
@@ -3625,20 +3791,7 @@ b.
 que les autres propositions doivent être déposées à la commission avant
 qu’elle entame la discussion par article sur le projet d’acte.
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Rapport de gestion du Conseil
-fédéral), en vigueur depuis le 1er mars 2009 (RO 2009 697; FF 2008 985 995).
-112 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
-113 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
-vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
-
-52
-
-L sur le Parlement
-
 Art. 148
-
-171.10
 
 Autres planifications ou rapports
 
@@ -3649,16 +3802,30 @@ fédérale pour information ou pour qu’elle en prenne acte.
 
 simple ou d’arrêté fédéral les objectifs visés par des planifications ou rapports importants, ou les conséquences de ces planifications ou rapports.
 3 Le Conseil fédéral adresse régulièrement à l’Assemblée fédérale un rapport sur la
-
 politique extérieure.
 3bis Le Conseil fédéral adresse périodiquement à l’Assemblée fédérale un rapport sur
-
 la réalisation des objectifs stratégiques qui ont été fixés pour les entités devenues
 autonomes au sens de l’art. 8, al. 5, de la loi du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration114.115
+gouvernement et de l’administration146.147
 4 L’Assemblée fédérale peut prendre les arrêtés de principe et de planification con-
 
 cernant d’autres planifications ou rapports importants, sous la forme d’arrêtés fédéraux simples ou d’arrêtés fédéraux.
+
+145
+
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007 (Programme de la législature), en
+vigueur depuis le 1er déc. 2007 (RO 2007 5231; FF 2006 1803 1825).
+146 RS 172.010
+147 Introduit par le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au
+pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012
+(RO 2011 5859; FF 2010 3057 3095).
+
+55
+
+171.10
+
+Assemblée fédérale
+
 Art. 149
 
 Transmission des messages ou rapports du Conseil fédéral
@@ -3683,10 +3850,6 @@ Droit à l’information
 1 Dans la mesure où l’exercice de leurs attributions l’exige, les commissions et leurs
 
 sous-commissions peuvent:
-
-114
-115
-
 a.
 
 inviter le Conseil fédéral à participer à une séance afin qu’il leur fournisse
@@ -3700,17 +3863,6 @@ c.
 
 interroger, sous réserve de l’accord du Conseil fédéral, une personne au service de la Confédération.
 
-RS 172.010
-Introduit par le ch. I 1 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au
-pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012
-(RO 2011 5859; FF 2010 3057 3095).
-
-53
-
-171.10
-
-Assemblée fédérale
-
 2 Elles peuvent se voir refuser des informations:
 
 a.
@@ -3719,15 +3871,14 @@ qui concernent les procédures de co-rapport et les séances du Conseil fédéra
 
 b.
 
-qui sont classées secrètes pour des raisons relevant de la sécurité de l’Etat ou
+qui sont classées secrètes pour des raisons relevant de la sécurité de l’État ou
 du renseignement, ou dont la prise de connaissance par des personnes non
-autorisées peut porter un grave préjudice aux intérêts du pays.116
+autorisées peut porter un grave préjudice aux intérêts du pays.148
 
 3 Elles prennent toutes mesures appropriées pour garantir le maintien du secret. Elles
 peuvent notamment prévoir que les informations soumises au secret de fonction
 conformément à l’art. 8 sont communiquées uniquement à une sous-commission.
 4 En cas de désaccord entre une commission et le Conseil fédéral quant à l’étendue
-
 du droit à l’information, la commission peut saisir le collège présidentiel du conseil
 dont elle dépend. Le collège conduit la médiation entre la commission et le Conseil
 fédéral.
@@ -3735,11 +3886,25 @@ fédéral.
 
 fédéral sont en désaccord sur la nécessité de certaines informations pour l’exercice
 des attributions de la commission en vertu de l’al. 1.
+
+148
+
+56
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
+des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
+FF 2011 1727 1749).
+
+L sur le Parlement
+
+171.10
+
 6 Le Conseil fédéral peut présenter un rapport plutôt que d’ouvrir ses dossiers si,
 
 fondé sur l’al. 2, il est en désaccord avec une commission sur son droit à être informé et si la médiation du collège présidentiel reste sans succès.
-7 Pour préparer sa médiation, le collège présidentiel peut consulter tous dossiers utiles du Conseil fédéral et de l’administration fédérale.
+7 Pour préparer sa médiation, le collège présidentiel peut consulter tous dossiers uti-
 
+les du Conseil fédéral et de l’administration fédérale.
 Art. 151
 
 Consultation sur un projet d’ordonnance
@@ -3748,7 +3913,6 @@ Consultation sur un projet d’ordonnance
 
 compétente peut lui demander qu’il la consulte sur le projet.
 2 Lorsqu’une ordonnance doit être édictée ou modifiée en application directe d’un
-
 acte adopté par l’Assemblée fédérale, la commission décide, lors du vote sur l’ensemble de l’acte, si elle veut être consultée.
 3 Le Conseil fédéral informe l’Assemblée fédérale de la préparation d’ordonnances.
 
@@ -3763,37 +3927,48 @@ ral procèdent régulièrement à des échanges de vues.
 
 sidentiels des conseils et les commissions compétentes en matière de politique extérieure des événements importants survenus dans ce domaine. Les commissions compétentes en matière de politique extérieure transmettent ces informations aux autres
 commissions compétentes.
-116
-
-54
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
-des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
-FF 2011 1727 1749).
-
-L sur le Parlement
-
-171.10
-
 3 Le Conseil fédéral consulte les commissions compétentes en matière de politique
 
 extérieure sur les orientations principales, sur les modifications prévues de la configuration du réseau diplomatique et consulaire suisse à l’étranger et sur les directives
 ou lignes directrices concernant un mandat pour des négociations internationales
 importantes avant d’adopter ou de modifier ce mandat. Le Conseil fédéral informe
-ces commissions de l’état d’avancement des travaux dans la perspective des orientations prises et de l’avancement des négociations.117
-3bis Le Conseil fédéral consulte les commissions compétentes avant d’appliquer à
-titre provisoire un traité international dont l’approbation relève de l’Assemblée
-fédérale. Il renonce à l’application à titre provisoire si les commissions compétentes
-des deux conseils s’y opposent.118
-4 En cas d’urgence, le Conseil fédéral consulte les présidents des commissions com-
+ces commissions de l’état d’avancement des travaux dans la perspective des orientations prises et de l’avancement des négociations.149
+3bis Le Conseil fédéral consulte les commissions compétentes avant:
 
-pétentes en matière de politique extérieure. Ceux-ci informent immédiatement leurs
+a.
+
+d’appliquer à titre provisoire un traité international dont la conclusion ou la
+modification doit être approuvée par l’Assemblée fédérale;
+
+b.
+
+de procéder à la dénonciation urgente d’un traité international, lorsque la dénonciation devrait être approuvée par l’Assemblée fédérale.150
+
+149
+
+Nouvelle teneur selon l’annexe ch. III 1 de la L du 26 sept. 2014 sur les Suisses de
+l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+150 Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur l’application à titre provisoire de traités
+internationaux (RO 2005 1245; FF 2004 703 939). Nouvelle teneur selon le ch. I 1 de la
+LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de
+dénonciation des traités internationaux, en vigueur depuis le 2 déc. 2019 (RO 2019 3119;
+FF 2018 3591 5405).
+
+57
+
+171.10
+
+Assemblée fédérale
+
+3ter Le Conseil fédéral renonce à l’application à titre provisoire ou à la dénonciation
+
+urgente d’un traité si les commissions compétentes des deux conseils s’y opposent.151
+4 En cas d’urgence, le Conseil fédéral consulte les présidents des commissions compétentes en matière de politique extérieure. Ceux-ci informent immédiatement leurs
 commissions respectives.
-5 Les commissions compétentes en matière de politique extérieure ou d’autres com-
-
-missions compétentes peuvent demander au Conseil fédéral qu’il les informe ou les
+5 Les commissions compétentes en matière de politique extérieure ou d’autres commissions compétentes peuvent demander au Conseil fédéral qu’il les informe ou les
 consulte.
-Art. 153119
+
+Art. 153152
 
 Droit à l’information des commissions de surveillance
 
@@ -3803,41 +3978,15 @@ surveillance ont le droit d’interroger directement tous services, autorités o
 application de l’art. 156, qu’ils leur remettent tous documents dont elles ont besoin.
 Elles peuvent charger leur secrétariat d’éclaircir des états de fait particuliers.
 2 Dans la mesure où l’exercice de leurs attributions en matière de haute surveillance
-
 l’exige, les commissions de surveillance peuvent également demander à des personnes ou des services extérieurs à l’administration fédérale qu’ils leur fournissent
-des renseignements ou des documents. L’art. 156 s’applique aux personnes extérieures à l’administration fédérale qui ont été au service de la Confédération. L’art.
-42 de la loi fédérale de procédure civile fédérale du 4 décembre 1947120 relatif au
-droit de refuser de témoigner est applicable par analogie.
-
-117
-
-Nouvelle teneur selon le ch. III 1 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
-l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
-118 Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur l’application à titre provisoire de traités
-internationaux (RO 2005 1245; FF 2004 703 939). Nouvelle teneur selon le ch. I 2 de la
-LF du 26 sept. 2014 sur la compétence de conclure des traités internationaux de portée
-mineure et application provisoire des traités internationaux, en vigueur depuis le
-1er mai 2015 (RO 2015 969; FF 2012 6959).
-119 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
-des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
-FF 2011 1727 1749).
-120 RS 273
-
-55
-
-171.10
-
-Assemblée fédérale
-
-3 Par analogie avec les art. 49 et 50 ainsi que 201 à 209 du code de procédure pé-
-
-nale121, les commissions de surveillance peuvent, sur décision de leurs présidents
+des renseignements ou des documents. L’art. 156 s’applique aux personnes extérieures à l’administration fédérale qui ont été au service de la Confédération.
+L’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre 1947153 relatif
+au droit de refuser de témoigner est applicable par analogie.
+3 Par analogie avec les art. 49 et 50 ainsi que 201 à 209 du code de procédure pénale154, les commissions de surveillance peuvent, sur décision de leurs présidents
 respectifs, citer à comparaître des personnes assujetties à l’obligation de donner des
 renseignements et les faire amener par des organes de police fédéraux ou cantonaux
 si elles omettent de comparaître sans fournir de motif valable.
-4 Il est possible de déposer un recours contre les citations à comparaître et les man-
-
-dats d’amener dans un délai de 10 jours auprès du président du conseil dont fait
+4 Il est possible de déposer un recours contre les citations à comparaître et les mandats d’amener dans un délai de 10 jours auprès du président du conseil dont fait
 partie le président de la commission qui a pris la décision en question. Le recours
 n’a pas d’effet suspensif. Si le président du conseil constate que la décision prise est
 illégale ou excessive, il peut accorder une réparation à l’auteur du recours. La décision sur recours est définitive.
@@ -3845,6 +3994,22 @@ illégale ou excessive, il peut accorder une réparation à l’auteur du recour
 
 lance leur fournissent des informations sur l’objet de l’audition. Avant d’interroger
 une personne qui est ou qui a été subordonnée au Conseil fédéral, les commissions
+151
+
+Introduit par le ch. I 1 de la LF du 21 juin 2019 sur les compétences en matière de conclusion, de modification et de dénonciation des traités internationaux, en vigueur depuis le 2
+déc. 2019 (RO 2019 3119; FF 2018 3591 5405).
+152 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
+des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
+FF 2011 1727 1749).
+153 RS 273
+154 RS 312.0
+
+58
+
+L sur le Parlement
+
+171.10
+
 de surveillance informent celui-ci de leur intention. Si le Conseil fédéral en fait la
 demande, elles l’entendent avant que la personne leur fournisse des renseignements
 ou des documents.
@@ -3857,12 +4022,12 @@ les procès-verbaux des séances du Conseil fédéral;
 
 b.
 
-les documents qui sont classés secrets pour des raisons relevant de la sécurité de l’Etat ou du renseignement, ou dont la prise de connaissance par des
+les documents qui sont classés secrets pour des raisons relevant de la sécurité de l’État ou du renseignement, ou dont la prise de connaissance par des
 personnes non autorisées peut porter un grave préjudice aux intérêts du pays.
 
 7 Les commissions de surveillance prennent toutes mesures appropriées pour garan-
 
-tir le maintien du secret, conformément à l’art. 150, al. 3. A cet effet, ou si leur droit
+tir le maintien du secret, conformément à l’art. 150, al. 3. À cet effet, ou si leur droit
 à l’information n’est pas suffisant pour leur permettre d’exercer leurs attributions en
 matière de haute surveillance, elles peuvent charger leurs délégations d’élucider une
 question particulière. Elles émettent des directives relatives au maintien du secret
@@ -3880,44 +4045,47 @@ tions dont elles ont besoin pour exercer leurs attributions.
 missions de surveillance ont le droit de demander:
 a.
 
-121
-
-56
-
 que leur soient remis:
 1. les procès-verbaux des séances du Conseil fédéral,
-
-RS 312.0
-
-L sur le Parlement
-
-2.
+2. les documents qui sont classés secrets pour des raisons relevant de la
+sécurité de l’État ou du renseignement, ou dont la prise de connaissance
+par des personnes non autorisées peut porter un grave préjudice aux intérêts du pays;
 
 b.
 
-171.10
-
-les documents qui sont classés secrets pour des raisons relevant de la
-sécurité de l’Etat ou du renseignement, ou dont la prise de connaissance
-par des personnes non autorisées peut porter un grave préjudice aux intérêts du pays;
-
 d’entendre des personnes en qualité de témoins; s’agissant des citations à
 comparaître et des mandats d’amener, l’art. 153, al. 3 et 4, est applicable par
-analogie.122
+analogie.155
 
 3 Toutes les décisions du Conseil fédéral sont communiquées au fur et à mesure à la
 
 Délégation des finances et à la Délégation des Commissions de gestion, accompagnées des propositions et des co-rapports correspondants. Les délégations concernées fixent ensemble les modalités de la transmission, de la consultation et de
-l’archivage des documents.123
-Art. 154a124
+l’archivage des documents.156
+
+155
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
+des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
+FF 2011 1727 1749).
+156 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
+des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
+FF 2011 1727 1749).
+
+59
+
+171.10
+Art. 154a157
+
+Assemblée fédérale
 
 Effets des enquêtes de la délégation des Commissions de gestion sur
 d’autres procédures ou investigations
 
-1 Une enquête disciplinaire ou administrative de la Confédération ne peut être engagée ou poursuivie qu’avec l’autorisation de la délégation des Commissions de gestion, si elle concerne des affaires ou des personnes qui sont visées par une enquête
+1 Une enquête disciplinaire ou administrative de la Confédération ne peut être enga-
+
+gée ou poursuivie qu’avec l’autorisation de la délégation des Commissions de gestion, si elle concerne des affaires ou des personnes qui sont visées par une enquête
 de cette même délégation.
 2 La délégation des Commissions de gestion statue sur l’autorisation après audition
-
 du Conseil fédéral.
 3 S’il y a désaccord sur la nécessité d’obtenir une autorisation, la délégation des
 
@@ -3932,49 +4100,24 @@ Audition par les délégations des commissions de surveillance
 de témoins ou de personnes appelées à fournir des renseignements
 
 1 Avant toute audition, les délégations des commissions de surveillance déterminent
-
 si la personne concernée est entendue en qualité de témoin ou de personne appelée à
 fournir des renseignements.
-2 L’audition
-
-d’un témoin n’est ordonnée formellement que s’il est établi qu’il
+2 L’audition d’un témoin n’est ordonnée formellement que s’il est établi qu’il
 n’existe aucun autre moyen de faire toute la lumière sur l’affaire à élucider.
 L’obligation de témoigner s’étend à toute personne concernée.
-
-122
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
-des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
-FF 2011 1727 1749).
-123 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
-des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
-FF 2011 1727 1749).
-124 Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er mai 2005
-(RO 2005 4793; FF 2004 1347 1355).
-
-57
-
-171.10
-
-Assemblée fédérale
-
 3 Lorsque l’enquête est dirigée uniquement ou essentiellement contre une personne
-
 en particulier, celle-ci ne peut être entendue qu’en qualité de personne appelée à
 fournir des renseignements.
 4 Les témoins sont informés de leur obligation de déposer et de dire la vérité, et les
 
 personnes appelées à fournir des renseignements, de leur droit de refuser de déposer.
-L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 1947125
+L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre 1947158
 relatif au droit de refuser de témoigner est réservé.
-5 Les
-
-dépositions sont enregistrées en vue de l’établissement du procès-verbal.
+5 Les dépositions sont enregistrées en vue de l’établissement du procès-verbal.
 Celui-ci est soumis pour signature à la personne entendue.
+6 La procédure et les droits des personnes concernées sont régis par les art. 166
 
-6 La procédure et les droits des personnes concernées sont régis par les art. 166 à
-
-171.
+à 171.
 Art. 156
 
 Statut des personnes au service de la Confédération
@@ -3982,9 +4125,21 @@ Statut des personnes au service de la Confédération
 1 Toute personne au service de la Confédération est tenue de donner des renseigne-
 
 ments complets et véridiques et de donner toutes les références aux documents utiles.
+157
+
+Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er mai 2005
+(RO 2005 4793; FF 2004 1347 1355).
+158 RS 273
+
+60
+
+L sur le Parlement
+
+171.10
+
 2 L’art. 42, al. 1, de la loi fédérale de procédure civile fédérale du 4 décembre
 
-1947126 relatif au droit de refuser de témoigner est applicable par analogie.
+1947159 relatif au droit de refuser de témoigner est applicable par analogie.
 3 Il est interdit de faire subir un quelconque préjudice à une personne au service de la
 
 Confédération en raison d’une déposition véridique qu’elle a faite devant une commission. Celle-ci est entendue avant qu’une procédure soit engagée contre la personne concernée en raison d’une telle déposition.
@@ -4007,21 +4162,7 @@ Recommandations aux autorités responsables
 
 tés responsables des recommandations touchant le domaine dans lequel elles exercent leurs attributions en matière de haute surveillance.
 2 Ces autorités informent les commissions de surveillance et leurs délégations de la
-
 suite donnée à ces recommandations.
-
-125
-126
-
-58
-
-RS 273
-RS 273
-
-L sur le Parlement
-
-171.10
-
 3 Les recommandations des commissions de surveillance et leurs délégations et les
 
 avis des autorités politiques responsables sont publiés pour autant qu’aucun intérêt
@@ -4043,6 +4184,17 @@ délibérations des conseils.
 de la Confédération ou par des experts. Exceptionnellement, et à la demande du chef
 de département, la parole peut être donnée à ces personnes ou experts lorsque la
 question traitée présente un caractère particulièrement technique.
+
+159
+
+RS 273
+
+61
+
+171.10
+
+Assemblée fédérale
+
 Art. 160
 
 Participation du Conseil fédéral aux séances des commissions
@@ -4052,7 +4204,6 @@ Participation du Conseil fédéral aux séances des commissions
 commissions consacrent aux objets que le Conseil fédéral a lui-même soumis à
 l’Assemblée fédérale ou sur lesquels il a émis un avis.
 2 Sous réserve de l’accord du président de la commission concernée, il peut se faire
-
 représenter par une ou plusieurs personnes au service de la Confédération.
 3 Les membres du Conseil fédéral ou leurs représentants peuvent se faire accompa-
 
@@ -4067,24 +4218,15 @@ objets qui relèvent de la Chancellerie fédérale.
 
 Titre 8
 Relations entre l’Assemblée fédérale, les tribunaux fédéraux et
-l’Autorité de surveillance du Ministère public de la Confédération127
+l’Autorité de surveillance du Ministère public de la Confédération160
 Art. 162
 1 Les dispositions suivantes relatives aux relations entre l’Assemblée fédérale et le
-
 Conseil fédéral s’appliquent par analogie aux relations entre l’Assemblée fédérale et
 les tribunaux fédéraux:
+
 a.
-127
 
-l’art. 142, al. 1, concernant le budget et le compte d’Etat;
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-59
-
-171.10
-
-Assemblée fédérale
+l’art. 142, al. 1, concernant le budget et le compte d’État;
 
 b.
 
@@ -4102,16 +4244,27 @@ le titre 9, concernant la commission d’enquête parlementaire.
 
 leurs commissions le projet de budget, le compte et le rapport de gestion des tribunaux fédéraux, ainsi que les avis émis par ceux-ci sur les interventions parlementaires ayant trait à sa gestion des affaires ou sa gestion financière.
 3 En ce qui concerne les séances des commissions, le membre désigné peut s’y faire
-
 accompagner, ou, sous réserve de l’accord du président de la commission concernée,
 s’y faire représenter, par des personnes au service de la Confédération.
 4 Les commissions donnent aux tribunaux fédéraux la possibilité de se prononcer
 
 lorsqu’elles procèdent à l’examen préalable d’actes qui concernent les compétences,
 lon organisation ou l’administration de ceux-ci.
+
+160
+
+62
+
+Nouvelle teneur selon l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+L sur le Parlement
+
+171.10
+
 5 Les al. 1 à 4 s’appliquent par analogie à l’Autorité de surveillance du Ministère
 
-public de la Confédération.128
+public de la Confédération.161
 
 Titre 9
 
@@ -4127,9 +4280,9 @@ lance, l’Assemblée fédérale peut, en cas d’événements d’une grande po
 parlementaire (CEP) commune aux deux conseils et la charger d’établir les faits et
 de réunir d’autres éléments d’appréciation.
 2 La commission d’enquête est instituée après audition du Conseil fédéral par un
-
 arrêté fédéral simple. Cet arrêté définit le mandat confié à la commission d’enquête
 et les moyens financiers qui lui sont alloués.
+
 Art. 164
 
 Organisation
@@ -4137,27 +4290,13 @@ Organisation
 1 La commission d’enquête parlementaire est composée de députés des deux con-
 
 seils, en nombre égal.
-2 La désignation des membres de la commission d’enquête et de son collège prési-
-
-dentiel, d’une part, et les modalités de la procédure décisionnelle de la commission,
+2 La désignation des membres de la commission d’enquête et de son collège présidentiel, d’une part, et les modalités de la procédure décisionnelle de la commission,
 d’autre part, sont régies respectivement par les art. 43, al. 1 à 3, et 92, al. 1 et 2, qui
 s’appliquent par analogie.
-
-128
-
-60
-
-Introduit par le ch. II 2 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-L sur le Parlement
-
-171.10
-
-3 La commission d’enquête dispose de son propre secrétariat. Les Services du Par-
-
-lement mettent à sa disposition le personnel dont elle a besoin. La commission peut
+3 La commission d’enquête dispose de son propre secrétariat. Les Services du Parlement mettent à sa disposition le personnel dont elle a besoin. La commission peut
 engager du personnel supplémentaire sur la base de rapports de travail régis par le
-code des obligations129.
+code des obligations162.
+
 Art. 165
 
 Procédure
@@ -4170,7 +4309,18 @@ mentaire détermine les mesures de procédure nécessaires à ses investigations
 sion d’enquête l’aide juridique ou administrative dont elle a besoin.
 3 Les principaux actes de procédure font l’objet d’un procès-verbal.
 
+161
+
+Introduit par l’annexe ch. II 2 de la LF du 19 mars 2010 sur l’organisation des autorités
+pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+162 RS 220
+
+63
+
+171.10
 Art. 166
+
+Assemblée fédérale
 
 Droit à l’information
 
@@ -4189,8 +4339,8 @@ d’enquête.
 dre aux questions qui leur sont posées ou de remettre certains documents. Dans le
 cas où elles refusent, elles sont interrogées par la commission d’enquête.
 5 Sauf disposition contraire de la présente loi, les art. 42 à 48 et 51 à 54 de la loi
+fédérale de procédure civile fédérale du 4 décembre 1947163 s’appliquent par analogie à l’administration des preuves.
 
-fédérale de procédure civile fédérale du 4 décembre 1947130 s’appliquent par analogie à l’administration des preuves.
 Art. 167
 
 Droits du Conseil fédéral
@@ -4199,26 +4349,11 @@ Droits du Conseil fédéral
 
 nes appelées à fournir des renseignements, de leur poser des questions complémentaires et de consulter les documents remis à la commission d’enquête parlementaire
 ainsi que les rapports d’expertise et procès-verbaux d’audition qu’elle a établis.
-2 Le Conseil fédéral peut commenter les conclusions de l’enquête devant la commis-
-
-sion et adresser un rapport à l’Assemblée fédérale.
-3 Le Conseil fédéral charge l’un de ses membres de le représenter devant la commis-
-
-sion d’enquête. Celui-ci peut à son tour charger un agent de liaison d’exercer les
+2 Le Conseil fédéral peut commenter les conclusions de l’enquête devant la commission et adresser un rapport à l’Assemblée fédérale.
+3 Le Conseil fédéral charge l’un de ses membres de le représenter devant la commission d’enquête. Celui-ci peut à son tour charger un agent de liaison d’exercer les
 droits conférés au Conseil fédéral en vertu de l’al. 1.
 
-129
-130
-
-RS 220
-RS 273
-
-61
-
-171.10
 Art. 168
-
-Assemblée fédérale
 
 Droits des personnes concernées
 
@@ -4232,22 +4367,28 @@ concernée le droit d’être présente aux auditions et de consulter les docume
 l’enquête en cours ou la protection de tiers l’exigent. Dans ce cas, elle lui communique oralement ou par écrit l’essentiel du contenu de ces auditions ou documents et
 lui donne la possibilité de s’exprimer ou de faire valoir d’autres moyens de preuve.
 3 Les moyens de preuve qui n’ont pas été portés à la connaissance de la personne
-
 concernée ne peuvent être utilisés contre elle.
-4 La commission d’enquête peut autoriser la personne concernée qui en fait la de-
+4 La commission d’enquête peut autoriser la personne concernée qui en fait la demande à se faire assister d’un avocat pour tout ou partie de la durée de la procédure,
+163
 
-mande à se faire assister d’un avocat pour tout ou partie de la durée de la procédure,
+64
+
+RS 273
+
+L sur le Parlement
+
+171.10
+
 si cela semble nécessaire pour garantir la défense d’intérêts légitimes. L’avocat est
 uniquement autorisé à procéder à des réquisitions de preuve ou à poser des questions
 complémentaires.
 5 Une fois achevées les investigations et avant que le rapport ne soit présenté aux
-
 conseils, les personnes auxquelles des reproches sont adressés sont admises à consulter les passages du rapport qui les concernent. La commission d’enquête leur
 donne la possibilité de s’exprimer oralement ou par écrit sur ces passages dans un
 délai approprié.
 6 Le rapport de la commission rend compte des commentaires, oraux ou écrits, faits
-
 par les personnes mises en cause.
+
 Art. 169
 
 Obligation de garder le secret
@@ -4263,32 +4404,20 @@ leur ont été posées ou des documents qui leur ont été demandés.
 3 Le président et le vice-président de la commission d’enquête, ou, s’ils ont quitté le
 
 conseil, le président et le vice-président de la délégation des Commissions de gestion, statuent sur les demandes de consultation des dossiers faites pendant les délais
-de protection prévus aux art. 9 à 12 de la loi du 26 juin 1998 sur l’archivage131.
-
-131
-
-62
-
-RS 152.1
-
-L sur le Parlement
-
+de protection prévus aux art. 9 à 12 de la loi du 26 juin 1998 sur l’archivage164.
 Art. 170
-
-171.10
 
 Faux témoignage et faux rapport
 
 1 Celui qui, étant témoin, aura fait un faux témoignage devant une commission
 
 d’enquête ou, étant expert, aura fourni un constat ou un rapport faux sera puni des
-peines prévues à l’art. 307 du code pénal132.
+peines prévues à l’art. 307 du code pénal165.
 2 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des
-
 documents sera puni des peines prévues à l’art. 292 du code pénal.
 3 Les actes punissables, y compris la violation de l’obligation de garder le secret
 
-visée à l’art. 168, al. 1, sont soumis à la juridiction pénale fédérale.
+visée à l’art. 169, al. 1, sont soumis à la juridiction pénale fédérale.
 Art. 171
 
 Effets sur d’autres procédures ou investigations
@@ -4297,10 +4426,25 @@ Effets sur d’autres procédures ou investigations
 
 lementaire aucune autre commission n’est plus autorisée à procéder à des investigations sur les événements qui font l’objet du mandat confié à cette commission
 d’enquête.
+
+164
+165
+
+RS 152.1
+RS 311.0
+
+65
+
+171.10
+
+Assemblée fédérale
+
 2 L’institution d’une commission d’enquête n’empêche pas l’engagement ou la pour-
 
 suite d’une procédure judiciaire civile ou administrative, d’une enquête pénale préliminaire ou d’une procédure pénale.
-3 Une enquête disciplinaire ou administrative de la Confédération ne peut être engagée qu’avec l’autorisation de la commission d’enquête si elle concerne des affaires
+3 Une enquête disciplinaire ou administrative de la Confédération ne peut être enga-
+
+gée qu’avec l’autorisation de la commission d’enquête si elle concerne des affaires
 ou des personnes qui sont ou ont été visées par l’enquête de la commission. Les procédures en cours doivent être interrompues jusqu’à ce que la commission d’enquête
 autorise leur reprise.
 4 S’il
@@ -4324,19 +4468,8 @@ Dispositions transitoires
 1. Disposition transitoire concernant l’art. 13 (Sanctions)
 L’art. 13 n’est applicable qu’aux manquements commis après l’entrée en vigueur de
 la présente loi.
-
-132
-
-RS 311.0
-
-63
-
-171.10
-
-Assemblée fédérale
-
 2. Disposition transitoire concernant les art. 14 et 15 (Incompatibilités)
-1 Les membres du Conseil des Etats dont le mandat n’a pas pris fin à la date du pre-
+1 Les membres du Conseil des États dont le mandat n’a pas pris fin à la date du pre-
 
 mier renouvellement intégral du Conseil national intervenant après l’entrée en
 vigueur des art. 14 et 15 restent soumis à l’ancien droit en ce qui concerne les incompatibilités.
@@ -4352,41 +4485,32 @@ droit.
 d’enquête parlementaire)
 Les art. 163 à 171 ne sont applicables qu’aux commissions instituées après l’entrée
 en vigueur de la présente loi.
-5.133 Disposition transitoire concernant l’art. 40a (Commission judiciaire)
+
+66
+
+L sur le Parlement
+
+171.10
+
+5.166 Disposition transitoire concernant l’art. 40a (Commission judiciaire)
 1 La commission judiciaire est chargée de la constitution initiale des cours du Tribu-
 
 nal administratif fédéral.
 2 Lors de la constitution des cours, elle tient compte des compétences des juges et de
 
 la représentation des langues officielles.
-6.134 Disposition transitoire concernant les art. 86, al. 4, 97, al. 2, et 101, al. 2 et 3
+6.167 Disposition transitoire concernant les art. 86, al. 4, 97, al. 2, et 101, al. 2 et 3
 (Initiative populaire)
 Les modifications apportées aux art. 86, al. 4, 97, al. 2, et 101, al. 2 et 3,
 s’appliquent aux initiatives populaires pour lesquelles le Conseil fédéral, au moment
 de l’entrée en vigueur de la modification du 3 octobre 2008, n’a pas encore présenté
 à l’Assemblée fédérale de projet d’arrêté fédéral concernant l’initiative.
-7.135 Disposition transitoire relative à la modification du 25 septembre 2009
-concernant l’art. 105, al. 1bis (prorogation du délai imparti pour traiter une
-initiative populaire)
+7.168 Disposition transitoire relative à la modification du 25 septembre 2009 concernant l’art. 105, al. 1bis (prorogation du délai imparti pour traiter une initiative
+populaire)
 Les initiatives populaires qui sont pendantes à l’entrée en vigueur de la modification
 du 25 septembre 2009 de la présente loi sont traitées conformément au nouveau
 droit.
-
-133
-
-Introduit par l’art. 5 ch. 1 de la LF du 18 mars 2005 concernant la mise en place du TAF,
-avec effet du 1er oct. 2005 au 31 déc. 2006 (RO 2005 4603; FF 2004 4481).
-134 Introduit par le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
-135 Introduit par le ch. II de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
-populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
-
-64
-
-L sur le Parlement
-
 Art. 174
-
-171.10
 
 Entrée en vigueur
 
@@ -4395,45 +4519,61 @@ Entrée en vigueur
 3 Les art. 14, 15 et 61 entrent en vigueur le premier jour de la session qui suit le
 
 premier renouvellement intégral du Conseil national intervenant après l’entrée en
-vigueur de la présente loi136. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques137 (annexe ch. II 1) est abrogé.
-Date de l’entrée en vigueur: 1er décembre 2003138
+vigueur de la présente loi169. Simultanément, l’art. 18 de la loi fédérale du 17 décembre 1976 sur les droits politiques170 (annexe ch. II 1) est abrogé.
+Date de l’entrée en vigueur: 1er décembre 2003171
 
-Disposition transitoire de la modification du 5 octobre 2007139
-L’art. 122 dans sa version du 5 octobre 2007 ne s’applique qu’aux motions qui n’ont
-pas encore été adoptées par les deux conseils au moment de l’entrée en vigueur de la
-présente loi.
+166
+167
+168
+169
+170
+171
 
-Disposition transitoire relative à la modification du 17 juin 2011140
-Les requêtes visant à lever l’immunité, ainsi que les requêtes de nature analogue qui
-sont pendantes au moment de l’entrée en vigueur de la modification du 17 juin 2011
-sont régies par l’ancien droit.
-
-Disposition transitoire concernant les art. 109, al. 2 et 3bis, et 116, al. 3bis,
-selon la modification du 21 juin 2013141
-Les initiatives parlementaires et les initiatives des cantons qui, au moment de
-l’entrée en vigueur de la présente modification, avaient déjà été transmises à une
-commission aux fins d’examen préalable sont régies par l’ancien droit.
-
-136
-137
-138
-139
-140
-141
-
+Introduit par l’art. 5 ch. 1 de la LF du 18 mars 2005 concernant la mise en place du TAF,
+avec effet du 1er oct. 2005 au 31 déc. 2006 (RO 2005 4603; FF 2004 4481).
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009
+725; FF 2008 1687 2813).
+Introduit par le ch. II de la LF du 25 sept. 2009 (Retrait conditionnel d’une initiative
+populaire), en vigueur depuis le 1er fév. 2010 (RO 2010 271; FF 2009 3143 3161).
 Premier jour de la session d’hiver 2007, le 3 déc. 2007.
 RS 161.1
 A de la Conférence de coordination de l’Ass. féd. du 16 sept. 2002
-RO 2008 2113; FF 2007 1379 2025
-RO 2011 4627; FF 2010 6719 6759
-RO 2013 3687; FF 2011 6261 6297
 
-65
+67
 
 171.10
 
 Assemblée fédérale
 
+Disposition transitoire de la modification du 5 octobre 2007172
+L’art. 122 dans sa version du 5 octobre 2007 ne s’applique qu’aux motions qui n’ont
+pas encore été adoptées par les deux conseils au moment de l’entrée en vigueur de la
+présente loi.
+
+Disposition transitoire relative à la modification du 17 juin 2011173
+Les requêtes visant à lever l’immunité, ainsi que les requêtes de nature analogue qui
+sont pendantes au moment de l’entrée en vigueur de la modification du 17 juin 2011
+sont régies par l’ancien droit.
+
+Disposition transitoire concernant les art. 109, al. 2 et 3bis, et 116, al. 3bis,
+selon la modification du 21 juin 2013174
+Les initiatives parlementaires et les initiatives des cantons qui, au moment de
+l’entrée en vigueur de la présente modification, avaient déjà été transmises à une
+commission aux fins d’examen préalable sont régies par l’ancien droit.
+
+172
+173
+174
+
+68
+
+RO 2008 2113; FF 2007 1379 2025
+RO 2011 4627; FF 2010 6719 6759
+RO 2013 3687; FF 2011 6261 6297
+
+L sur le Parlement
+
+171.10
 Annexe
 (art. 172)
 
@@ -4442,28 +4582,33 @@ I
 Sont abrogés:
 1.
 
-La loi du 26 mars 1934 sur les garanties politiques142.
+La loi du 26 mars 1934 sur les garanties politiques175.
 
 2.
 
-Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération143.
+Le décret de l’Assemblée fédérale du 15 novembre 1848 concernant le serment à prêter par les autorités supérieures de la Confédération176.
 
 3.
 
-La loi du 23 mars 1962 sur les rapports entre les conseils144. L’art. 8septies
+La loi du 23 mars 1962 sur les rapports entre les conseils177. L’art. 8septies
 reste en vigueur jusqu’à l’entrée en vigueur de l’art. 61 de la loi sur le Parlement (art. 174, al. 3).
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…145
+...178
 
-142
+175
 
-[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273
-annexe ch. 1 414, 2003 2133 annexe ch. 3]
-143 [RS 1 433]
-144 [RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642,
+[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe ch. 1 414, 2003 2133 annexe ch. 3]
+176 [RS 1 433]
+177 [RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642,
 1992 2344, 2000 273]
-145 Les mod. peuvent être consultées au RO 2003 3543.
+178 Les mod. peuvent être consultées au RO 2003 3543.
 
-66
+69
+
+171.10
+
+70
+
+Assemblée fédérale
