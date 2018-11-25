@@ -4,8 +4,8 @@ sr: "171.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20180101-en-pdf-a.pdf"
+version: "2018-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20181126/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20181126-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Standing Orders of the National Council
 (SO-NC)
-of 3 October 2003 (Status as of 1 January 2018)
+of 3 October 2003 (Status as of 26 November 2018)
 
 The National Council,
 on the basis of Article 36 of the Parliament Act of 13 December 20021 (ParlA),
@@ -34,6 +34,7 @@ Constitutive sitting
 1 Following the general election, the newly-elected Council shall convene to hold its
 
 constitutive sitting on the day determined by law.
+
 2 At this meeting, the Council:
 
 a.
@@ -54,7 +55,7 @@ establishes possible incompatibilities;
 
 e.
 
-elects the President
+elects the President;
 
 f.
 
@@ -91,6 +92,7 @@ Oldest member
 
 ed term. If two or more members of the Council have served the same term, the
 older member shall take precedence.
+
 2 The Council Bureau for the previous legislative period shall designate the Oldest
 
 Member based on the report of the Federal Council on the results of the National
@@ -107,7 +109,7 @@ Tasks of the Oldest Member
 a.
 
 designates the eight other members of the Provisional Bureau in accordance
-with Article 43, paragraph 3 ParlA,
+with Article 43, paragraph 3 ParlA;
 
 b.
 
@@ -150,12 +152,10 @@ Swearing-in
 
 1 All persons present in the chamber shall rise for the swearing-in.
 2 The President shall request the Secretary-General to read out the solemn promise
-
 or oath.
 3 Persons swearing the oath raise shall three fingers of their right hand and say the
-
-words “I swear”; persons making the solemn promise say the words “I solemnly
-promise”.
+words «I swear»; persons making the solemn promise say the words «I solemnly
+promise».
 
 2
 
@@ -180,6 +180,7 @@ first sitting of the parliamentary year.
 2 It shall take appropriate account of the size of the parliamentary groups and the
 
 official languages.
+
 3 If a vacancy arises in the Presiding College during the term of office, the Council
 
 shall elect a substitute member for the remaining period; if the post of President
@@ -210,6 +211,7 @@ d.
 represent the Council in its external dealings.
 
 2 If the President is unable to chair the meeting, or wishes by way of exception to
+
 participate in a debate, he or she shall be replaced provisionally by the First VicePresident, or if need be by the Second Vice-President.
 3 If neither Vice-President is able to chair the meeting, the presidency shall be as-
 
@@ -326,16 +328,16 @@ h.
 ascertains the results of elections and votes; the President may call on other
 members of the council if the Tellers and their replacements are impeded;
 
+SR 161.1
+
+Standing Orders of the National Council
+
+171.13
+
 i.
 
 examines whether incompatibilities exist under Article 14 ParlA, and, if
 necessary, proposes that the Council confirm the existence of any incompatibility;
-
-SR 161.1
-
-171.13
-
-Standing Orders of the National Council
 
 j.
 
@@ -392,10 +394,8 @@ Economic Affairs and Taxation Committee (EATC);
 
 10. Political Institutions Committee (PIC);
 11. Legal Affairs Committee (LAC);
-12.4 Immunity Committee (IC)
+12.4 Immunity Committee (IC).
 Art. 11
-
-.
 
 Special committees
 
@@ -412,8 +412,8 @@ apply mutatis mutandis to the standing and non-standing delegations.
 
 4
 
-Amended by No I of the Decree (Immunity Committee) of 30 Sept. 2011, in force since
-5 Dec. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+Amended by No I of the NC Decree (Immunity Committee) of 30 Sept. 2011, in force
+since 5 Dec. 2011 (AS 2011 4633; BBl 2010 7345 7385).
 
 5
 
@@ -476,24 +476,25 @@ the offices of president of the standing committees.
 
 6
 
-Amended by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
+Amended by No I of the NC Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
 force since 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Inserted by No I of the Decree of 30 Sept. 2011 (Immunity Committee), in force since
+Inserted by No I of the NC Decree of 30 Sept. 2011 (Immunity Committee), in force since
 5 Dec. 2011 (AS 2011 4633; BBl 2010 7345 7385).
 SR 161.1
-Amended by No I of the Decree of 1 Oct. 2010, in force since 5 Dec. 2011
+Amended by No I of the NC Decree of 1 Oct. 2010, in force since 5 Dec. 2011
 (AS 2010 4543; BBl 2010 5977 5983).
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Repealed by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), with effect from 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Repealed by No I of the NC Decree of 3 Oct. 2008, with effect from 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
 
 Standing Orders of the National Council
 
 171.13
 
-3 In principle, a member of the Council may not sit on more than two of the committees listed under Article 10.11
+3 In principle, a member of the Council may not sit on more than two of the commit-
 
+tees listed under Article 10.11
 Art. 16
 
 Tasks of the President
@@ -524,11 +525,11 @@ two years. It ends at the latest with the total renewal of the committees in the
 session of the new legislative period. Immediate re-election to the same office is not
 possible.
 3 The term of office of the members of a special committee corresponds to the
-
 duration of the committee’s activity.
 4 If a seat on the committee becomes vacant, the person elected to fill the seat on the
 
 committee serves out the remainder of the term of office.
+
 5 An extraordinary total renewal of the committee for the remainder of the term of
 
 office occurs if:
@@ -545,11 +546,10 @@ b.
 
 a new parliamentary group is formed.12
 
-Amended by No I of the Decree of 1 Oct. 2010, in force since 5 Dec. 2011
+Amended by No I of the NC Decree of 1 Oct. 2010, in force since 5 Dec. 2011
 (AS 2010 4543; BBl 2010 5977 5983).
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law, Miscellaneous
-Amendments), in force from the start of the winter session 2011 (AS 2009 733;
-BBl 2008 1869 3177).
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force from the start of the winter
+session 2011 (AS 2009 733; BBl 2008 1869 3177).
 
 7
 
@@ -563,12 +563,17 @@ Substitution
 1 A committee member may be substituted for a single meeting of the committee or
 
 sub-committee. The replacement member is nominated by the group.
+
 2 If a committee member leaves the Council, the parliamentary group shall nominate
 
 a replacement, as long as the Bureau has not assigned another member to the position.
+
 3 In the cases under paragraphs 1 and 2, the parliamentary group shall give notice of
 
 the name of the replacement to the secretary of the committee without delay.
+3bis A member of a sub-committee, other than the Finance Committee, may only be
+
+substituted by another member of the main committee.13
 4 Members of the Control Committee and members of a Parliamentary Investigation
 
 Committee, or their sub-committees, may not be substituted by another member.
@@ -585,10 +590,11 @@ same subject. The committee president only acts as rapporteur in exceptional cas
 
 work by topic. A repetition of reports in a different official language shall be avoided unless the matter is of great importance or complex. The introductory speech is
 limited to the main points of the matter.
-3 The committee may deliver a written report to the Council. A written report is
 
+3 The committee may deliver a written report to the Council. A written report is
 required if no other official explanatory document exists, or if the written procedure
 (Art. 49) is required to consider the item of business.
+
 Art. 20
 
 Informing the public
@@ -596,18 +602,26 @@ Informing the public
 1 The president or members selected by the committee shall inform the media in
 
 written or oral form of the main results of the committee’s deliberations.
+
 2 The information provided generally includes the main decisions taken, the results
 
 of any votes and the principal arguments presented in the course of the deliberations.
+
 3 Persons present at the meetings shall not release any information before the com-
 
 mittee has released its official communication.
+
 4 Any information regarding views expressed by persons present at the meeting or
 
 how they voted shall remain confidential, unless they decide to submit a minority
 proposal to the Council.
 
+13
+
 8
+
+Inserted by No I of the NC Decree of 15 June 2018, in force since 26 Nov. 2018
+(AS 2018 3473; BBl 2017 6797 6865).
 
 Standing Orders of the National Council
 
@@ -647,7 +661,7 @@ other items of business for consideration stipulated by law or by this order.
 2 A procedural request may be subjected to preliminary examination if the responsi-
 
 ble committee or the Council so decides.
-3 …13
+3 …14
 
 Art. 22
 
@@ -657,11 +671,10 @@ Allocation
 
 examination at the start of every session.
 2 If, as a result of a Council resolution, an item of business has to be allocated to a
-
 committee, the allocation shall take place at the end of the session.
 3 A Federal Council report may be allocated directly to the responsible committee.
-
 The committee may propose that the Bureau include the report in the session programme.
+
 Art. 23
 
 Examination of formal legality
@@ -675,14 +688,14 @@ President on its submission.
 ance with Article 71 ParlA is only conducted by the President if a corresponding
 proposal is made. If the item of business is pending in the Federal Assembly, the
 President of the Council of States shall be consulted.
-3 If an item of business is declared inadmissible by the President, the author may
 
+3 If an item of business is declared inadmissible by the President, the author may
 appeal to the Bureau. The decision of the Bureau is final.
 
-13
+14
 
-Repealed by No I of the Decree of 30 Sept. 2011 (Immunity Committee), with effect from
-5 Dec. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+Repealed by No I of the NC Decree of 30 Sept. 2011 (Immunity Committee), with effect
+from 5 Dec. 2011 (AS 2011 4633; BBl 2010 7345 7385).
 
 9
 
@@ -722,7 +735,7 @@ contain a statement of reasons.
 2 A statement of reasons must be added to a parliamentary initiative. It is optional
 
 for a motion, a postulate or an interpellation.
-Art. 2714
+Art. 2715
 
 Answering procedural requests
 
@@ -731,45 +744,44 @@ specified period, he or she shall inform the Bureau and the author stating a rea
 for the delay.
 Art. 28
 
-Procedure in the Council, General provisions15
+Procedure in the Council, General provisions16
 
 1 During every ordinary session at least eight hours shall be given over to the prelim-
 
 inary examination of parliamentary initiatives and the consideration of procedural
 requests (excluding procedural requests declared urgent). If in exceptional cases it is
 not possible to allot eight hours to these matters over the course of a session, the
-time dedicated to such matters shall be extended in the next session.16
+time dedicated to such matters shall be extended in the next session.17
 
-14
 15
 16
+17
 
 10
 
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
 
 Standing Orders of the National Council
 
 171.13
 
 2 Procedural requests submitted by individual members of the Council and groups
-
 that relate to the same or a similar matter shall be considered in the order in which
 they were submitted. Procedural requests that the Federal Council has requested be
 adopted and which are opposed from the floor of the Council shall be considered
-before procedural requests that the Federal Council has requested be rejected.17
+before procedural requests that the Federal Council has requested be rejected.18
 3 A parliamentary initiative that has been supported in committee by less than one
 fifth of its members shall be considered in the Council under the written procedure
 (Art. 49).
 4 An interpellant may declare his or her satisfaction with the Federal Council’s
 
 response, even if the Council refuses to debate the interpellation.
-Art. 28a18
+Art. 28a19
 
 Consideration of motions and postulates in the Council
 
@@ -777,9 +789,9 @@ Consideration of motions and postulates in the Council
 
 committee must be considered no later than in the second ordinary session following
 their adoption or the publication of the Federal Council’s statement.
-2 ...19
+2 ...20
 
-Art. 28b20
+Art. 28b21
 
 Preliminary examination of parliamentary initiatives in the Council
 
@@ -788,17 +800,11 @@ Preliminary examination of parliamentary initiatives in the Council
 has been allocated to the committee for preliminary examination, the committee
 shall decide within a year whether it intends to endorse the initiative or propose that
 the Council should not endorse it.
-2 If the committee proposes that the Council should endorse a parliamentary initia-
-
-tive, the Council shall consider the initiative at the latest in the second ordinary
+2 If the committee proposes that the Council should endorse a parliamentary initiative, the Council shall consider the initiative at the latest in the second ordinary
 session following submission of the committee’s proposal.
-3 If the Council of States endorses a parliamentary initiative, the Council shall con-
-
-sider the initiative no later than in the second ordinary session following the decision
+3 If the Council of States endorses a parliamentary initiative, the Council shall consider the initiative no later than in the second ordinary session following the decision
 of the Council of States.
-4 ... 21
-
-17
+4 ... 22
 
 18
 
@@ -808,20 +814,23 @@ of the Council of States.
 
 21
 
-Second sentence inserted by No I of the Decree of 12 Dec. 2014 (Priority consideration of
-opposed procedural requests), in force since 2 March 2015
-(AS 2015 649; BBl 2014 9413). See also the transitional provision at the end of the text.
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177). See also the transitional provision to this amendment at the end of this text.
-Inserted by No I of the Decree of 17 Dec. 2010 (AS 2011 637; BBl 2010 8075 8083).
-Repealed by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3693; BBl 2011
+22
+
+Second sentence inserted by No I of the NC Decree of 12 Dec. 2014 (Priority consideration of opposed procedural requests), in force since 2 March 2015 (AS 2015 649; BBl
+2014 9413). See also the transitional provision at the end of the text.
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009 (AS 2009
+733; BBl 2008 1869 3177). See also the transitional provision to this amendment at the
+end of this text.
+Inserted by No I of the NC Decree of 17 Dec. 2010 (AS 2011 637; BBl 2010 8075 8083).
+Repealed by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3693; BBl 2011
 6793 6829).
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177). See also the transitional provision to this amendment at the end of this text.
-Repealed by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), with effect from 25 Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009 (AS 2009
+733; BBl 2008 1869 3177). See also the transitional provision to this amendment at the
+end of this text.
+Repealed by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3693; BBl 2011
+6793 6829).
 
 11
 
@@ -836,6 +845,7 @@ Co-signatories
 1 A parliamentary initiative or procedural request may be signed by more than one
 
 council member. The member signing first is considered the author.
+
 2 The author may withdraw the initiative or request without approval of the co-
 
 signatories.
@@ -853,45 +863,43 @@ in the case of an interpellation, the Bureau, unless the Council decides otherwi
 b.
 
 in the case of a question, the President; if the President is of the view that the
-question is not urgent, the Bureau makes the final decision.22
+question is not urgent, the Bureau makes the final decision.23
 
 3 An urgent interpellation or an urgent question must be submitted at the latest by
 
 the beginning of the third sitting of a three-week session. It shall be answered by the
-Federal Council in the same session.23
+Federal Council in the same session.24
 4 The Bureau may with the consent of its author convert an urgent interpellation into
+an urgent question.25
 
-an urgent question.24
-
-abis.25 Debate on Current Issues
+abis.26 Debate on Current Issues
 Art. 30a
 1 In a three-week session, a debate on current issues is held if 75 Council members
-
 so request by the start of the third sitting of the session.
 2 The request for a debate on current issues shall list the urgent interpellations that
 
 must be discussed.
 
-22
 23
-
 24
 
 25
 
+26
+
 12
 
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011 6793
-6829).
-Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011 6793
-6829).
-Inserted by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011 6793
-6829).
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011
+6793 6829).
+Amended by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011
+6793 6829).
+Inserted by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011
+6793 6829).
 
 Standing Orders of the National Council
 
@@ -902,10 +910,12 @@ Art. 31
 1 In order to deal with topical questions, the second and the third weeks of each
 
 session shall open with a question time; it shall last for no more than 90 minutes.
+
 2 The questions must be submitted in writing, in a concise form and without stating
 
 the reasons for their asking before the end of the morning sitting on the Wednesday
-prior to the question time.26
+prior to the question time.27
+
 3 A written note of the questions shall be distributed among the members of the
 
 Council before the start of the sitting; the questions are not read out.
@@ -930,9 +940,11 @@ Statement by the National Council
 1 At the proposal of the majority of a committee, the Council may make a statement
 
 on important events or on foreign or domestic policy matters.
+
 2 The Council may decide to hold a discussion on the draft of a statement. It may
 
 approve or reject the draft or refer it back to the committee.
+
 3 The draft of a statement shall be abandoned if it is not considered in the ongoing or
 
 subsequent session.
@@ -943,14 +955,15 @@ Statement by the Federal Council
 1 The Federal Council may make a statement to the Council on important events or
 
 on foreign or domestic policy matters.
+
 2 At the proposal of a member, the Council may decide to hold a discussion on the
 
 statement.
 
-26
+27
 
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
 
 13
 
@@ -958,8 +971,8 @@ Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
 
 Federal Assembly
 
-d.27 Legislature Plan
-Art. 33a28
+d.28 Legislature Plan
+Art. 33a29
 Art. 33b
 
 Proposals
@@ -968,13 +981,14 @@ Proposals
 
 posals and minority proposals of the committee responsible for the preliminary
 examination.
+
 2 Other entitled persons shall submit their proposals to the committee 24 hours at the
 
 latest before it begins to consider the Federal Decree in detail.
 3 Notice of the deadline for submitting proposals shall be given to the groups and the
 
 members of the Council at least three weeks in advance.
-4 …29
+4 …30
 
 Art. 33c
 
@@ -984,7 +998,8 @@ Organised debate
 
 er the legislature plan (general introductory statements from the representatives of
 the Federal Council and the parliamentary groups and detailed consideration of the
-committee proposals).30
+committee proposals).31
+
 2 The time limit for the debate and the allocation of speaking rights shall be decided
 
 before the committee responsible for the preliminary examination begins to consider
@@ -992,34 +1007,33 @@ the Federal Decree.
 3 Each group shall have a minimum of ten minutes speaking time.
 
 e. …
-Art. 33cbis 31
+Art. 33cbis 32
 
-27
 28
 29
 30
 31
+32
 
 14
 
-Inserted by No I of the Decree of 22 June 2007, in force since 1 Dec. 2007
+Inserted by No I of the NC Decree of 22 June 2007, in force since 1 Dec. 2007
 (AS 2007 3773 5231; BBl 2006 1837 1857).
-Repealed by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), with
-effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Repealed by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), with
-effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Amended by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
+Repealed by No I of the NC Decree of 25 Sept. 2015 (Legislature Planning Procedure),
+with effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+Repealed by No I of the NC Decree of 25 Sept. 2015 (Legislature Planning Procedure),
+with effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+Amended by No I of the NC Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
 force since 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Inserted by No I of the Decree of 19 Dec. 2008 (Annual Report of the Federal Council)
-(AS 2009 699; BBl 2008 1095 1105). Repealed by No I of the Decree of 29 Sept. 2017
-(Annual Report of the Federal Council), with effect from 1 Jan. 2018 (AS 2017 5141; BBl
-2017 3419 3425).
+Inserted by No I of the NC Decree of 19 Dec. 2008 (Annual Report of the Federal Council) (AS 2009 699; BBl 2008 1095 1105). Repealed by No I of the NC Decree of
+29 Sept. 2017 (Annual Report of the Federal Council), with effect from 1 Jan. 2018
+(AS 2017 5141; BBl 2017 3419 3425).
 
 Standing Orders of the National Council
 
 171.13
 
-f.32 Relative Immunity
+f.33 Relative Immunity
 Art. 33cter
 The Immunity Committee is responsible for dealing with requests to lift the immunity of a Council member, a member of the Federal Council, the Federal Chancellor or
 federal judges, or similar requests.
@@ -1028,7 +1042,7 @@ Section 3
 
 Organisation of Council Sittings
 
-Art. 33d33
+Art. 33d34
 
 Sessions
 
@@ -1082,8 +1096,8 @@ Agenda
 
 1 Notice is given of the agenda as follows:
 
-32
 33
+34
 
 a.
 
@@ -1093,10 +1107,10 @@ b.
 
 for other sittings: at the end of the preceding sitting.
 
-Inserted by No I of the Decree of 30 Sept. 2011 (Immunity Committee), in force since
+Inserted by No I of the NC Decree of 30 Sept. 2011 (Immunity Committee), in force since
 5 Dec. 2011 (AS 2011 4633; BBl 2010 7345 7385).
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
 
 15
 
@@ -1122,7 +1136,7 @@ a.
 
 the items of business that have been discussed and deferred;
 
-b.34
+b.35
 
 …
 
@@ -1134,7 +1148,7 @@ d.
 
 the result of the votes and elections;
 
-e.35 the members of the Council who have been excused; if a member of the
+e.36 the members of the Council who have been excused; if a member of the
 Council is excused by virtue of Article 57 paragraph 4 letter e, this reason
 must be stated;
 f.
@@ -1158,30 +1172,26 @@ Quorum
 
 The President shall verify whether the Council is quorate:
 
-34
-
 35
-
 36
+37
 
 16
 
 a.
 
 before elections, votes on entire bills and final votes as well as votes on provisions that require the approval of a majority of the members of the Council
-in accordance with Article 159 paragraph 3 of the Federal Constitution36 in
+in accordance with Article 159 paragraph 3 of the Federal Constitution37 in
 order to be accepted;
 
 b.
 
 at the proposal of a member of the Council.
 
-Repealed by No I of the Decree of 26 Sept. 2014 (Death of close relative as ground for
-being excused), with effect from 24 Nov. 2014
-(AS 2014 3621; BBl 2014 7209).
-Amended by No I of the Decree of 26 Sept. 2014 (Death of close relative as ground for
-being excused), in force since 24 Nov. 2014 (AS 2014 3621;
-BBl 2014 7209).
+Repealed by No I of the NC Decree of 26 Sept. 2014 (Death of close relative as ground
+for being excused), with effect from 24 Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+Amended by No I of the NC Decree of 26 Sept. 2014 (Death of close relative as ground
+for being excused), in force since 24 Nov. 2014 (AS 2014 3621; BBl 2014 7209).
 SR 101
 
 Standing Orders of the National Council
@@ -1207,7 +1217,6 @@ by their conduct disrupt Council proceedings.
 
 the call to order is disregarded, the President may order that disciplinary
 measures be taken in accordance with Article 13 paragraph 1 ParlA.
-
 3 The Council shall decide without discussion on objections made by the person
 
 concerned.
@@ -1233,7 +1242,6 @@ Requesting and granting the right to speak
 1 In the Council, no one may speak unless granted the right to do so by the President.
 2 Anyone who wishes to speak must submit a written request to do so to the President.
 3 The President normally grants the right to speak in the order of the requests. He or
-
 she may however group speakers according to subject matter or in order to facilitate
 an appropriate exchange of languages or points of view.
 4 The
@@ -1257,9 +1265,11 @@ point of view.
 2 The incidental question may only be asked if the speaker consents in response to a
 
 corresponding request made by the President.
+
 3 The speaker shall provide an immediate and brief response to the incidental ques-
 
 tion.
+
 17
 
 171.13
@@ -1300,9 +1310,7 @@ d.
 
 for the other speakers: five minutes.
 
-2 In the other debates the speaking time amounts to five minutes for group spokes-
-
-persons, persons submitting formal proposals, authors of parliamentary initiatives
+2 In the other debates the speaking time amounts to five minutes for group spokespersons, persons submitting formal proposals, authors of parliamentary initiatives
 and procedural requests and individual speakers and the representative of the Federal
 Council, there is no limit on speaking time.
 3 By way of exception, the President may extend the speaking times specified in
@@ -1333,19 +1341,18 @@ II:
 
 Organised debate
 
-IIIa:37 Group debate
-IIIb:38 Time limited group debate
-37
+IIIa:38 Group debate
+IIIb:39 Time limited group debate
 
 38
+39
 
 18
 
-Originally No III. Amended by No I of the Decree of 3 Oct. 2008
-(Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009
+Originally No III. Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2
+March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
 (AS 2009 733; BBl 2008 1869 3177).
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
 
 Standing Orders of the National Council
 
@@ -1360,14 +1367,13 @@ in which items of business should be considered.
 
 sentative of the Federal Council may request the right to speak on an item of business.
 4 Irrespective of the form of consideration, the author of a parliamentary initiative, a
-
 motion or a postulate may provide a verbal statement of reasons for the same. The
-first person to request its rejection shall also be given the right to speak. An interpellant shall be given the right to speak when the debate has been concluded.39
+first person to request its rejection shall also be given the right to speak. An interpellant shall be given the right to speak when the debate has been concluded.40
 5 Irrespective of the form of consideration, during the preliminary examination of a
+
 cantonal initiative, a Council member from the canton that is author of the initiative
 may provide a verbal statement of reasons for the same provided a majority of the
-canton's members of parliament appoint that Council member to do so.40
-
+canton's members of parliament appoint that Council member to do so.41
 Art. 47
 
 Organised debate
@@ -1384,40 +1390,43 @@ for consideration of an interpellation or a report.
 
 2 The Bureau shall specify an overall speaking time for the groups and allocate each
 
-group a share of this time based on their size in the Council.41
-3 …42
+group a share of this time based on their size in the Council.42
+3 …43
 4 The groups shall give notice in good time of how the speaking time available to
+
 them will be allocated among the group members.
+
 5 The members of the Council that do not belong to a group shall receive an appro-
 
 priate allocation of the overall speaking time.
 Art. 48
 
-Group debate and short debate43
+Group debate and short debate44
 
 1 In a normal group debate, the right to speak shall be limited to group spokesper-
 
 sons and members proposing amendments. In a time limited group debate, speaking
-39
 
 40
 
 41
+
 42
 43
+44
 
-Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011 6793
-6829).
-Inserted by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011 6793
-6829).
-Amended by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
+Amended by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011
+6793 6829).
+Inserted by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation
+and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011
+6793 6829).
+Amended by No I of the NC Decree of 25 Sept. 2015 (Legislature Planning Procedure), in
 force since 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Repealed by No I of the Decree of 25 Sept. 2015 (Legislature Planning Procedure), with
-effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Repealed by No I of the NC Decree of 25 Sept. 2015 (Legislature Planning Procedure),
+with effect from 30 Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
 
 19
 
@@ -1426,14 +1435,13 @@ Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
 Federal Assembly
 
 times in the introductory debate in accordance with Article 44 shall be halved for all
-speakers other than those who fall within Article 44 paragraph 1 letter d.44
+speakers other than those who fall within Article 44 paragraph 1 letter d.45
 2 In the short debate, only the rapporteurs for the committee minorities shall have the
-
 right to speak.
 2bis In a short debate on motions and postulates submitted by members of the Coun-
 
 cil or groups, the first person to propose the rejection of the procedural request shall
-be given the right to speak.45
+be given the right to speak.46
 3 Article 46 paragraphs 3 and 4 are reserved in every case.
 
 Art. 49
@@ -1461,36 +1469,34 @@ they fulfil the formal requirements.
 mittee responsible if the committee so requests or the Council so decides.
 5 Proposed amendments to items of business that will be considered in debate forms
 
-I–III may be justified verbally. Proposed amendments to items of business considered in debate forms IV and V may only be justified in writing. Article 46 paragraphs 3 and 4 is reserved.46
-6 If two or more identical proposals relating to items of business that will be consid-
-
-ered in debate forms I–III, then the member who submitted the first proposal shall be
+I–III may be justified verbally. Proposed amendments to items of business considered in debate forms IV and V may only be justified in writing. Article 46 paragraphs 3 and 4 is reserved.47
+6 If two or more identical proposals relating to items of business that will be considered in debate forms I–III, then the member who submitted the first proposal shall be
 given the right to speak. A member who submitted a proposal subsequently may
 make a brief additional declaration.
-Art. 51
 
-Points of order
-
-1 The Council shall deal with a point of order immediately.
-
-44
 45
 46
+47
 
 20
 
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Inserted by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Third sentence inserted by No I of the Decree of 21 June 2013 (Improvements in the
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Third sentence inserted by No I of the NC Decree of 21 June 2013 (Improvements in the
 Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693;
 BBl 2011 6793 6829).
 
 Standing Orders of the National Council
 
+Art. 51
+
 171.13
 
+Points of order
+
+1 The Council shall deal with a point of order immediately.
 2 It shall decide without discussion on any proposal for reconsideration, after hearing
 
 a brief statement of reasons for the proposal and any counter-proposal.
@@ -1546,15 +1552,17 @@ Vote
 1 The vote is normally held using the electronic voting system.
 2 No member of the Council is obliged to vote.
 3 Voting by proxy is not permitted.
-4 The rapporteurs vote from their desks, and the other members of the Council from
 
-their seats.
 21
 
 171.13
-Art. 57
 
 Federal Assembly
+
+4 The rapporteurs vote from their desks, and the other members of the Council from
+
+their seats.
+Art. 57
 
 Publication of voting data
 
@@ -1562,7 +1570,7 @@ Publication of voting data
 
 The votes cast by the members of the Council and the result are shown on the scoreboards.
 2 The President announces the result of the vote.
-3 The result of the vote is published in the form of a list of names.47
+3 The result of the vote is published in the form of a list of names.48
 4 On the list of names, an indication is given for each member of the Council as to
 whether he or she voted Yes or No, abstained or did not participate in the vote. If a
 member of the Council is excused by reason of being on business for the standing
@@ -1584,74 +1592,50 @@ d.
 
 did not participate in the vote; or
 
-e.48 is excused; a person is excused when he or she has given notice of his or her
+e.49 is excused; a person is excused when he or she has given notice of his or her
 absence for the entire sitting by the start of the sitting at the latest due to being on business for the standing delegations in accordance with Article 60
-ParlA or due to the death of a close relative, maternity leave, accident or illness.49
-5 …50
+ParlA or due to the death of a close relative, maternity leave, accident or illness.50
+5 …51
 
-Art. 58
+Art. 5852
 
 Exceptions from electronic voting
 
-At sittings in camera or if the electronic voting equipment is out of order, voting
-takes place by standing up or by roll call.
-Art. 59
+If the electronic voting equipment is out of order, voting takes place by roll call.
 
-Voting by standing up
-
-1 In the case of voting by standing up, a count may be dispensed with if the result of
-
-the vote is obvious.
-2 The number of votes cast must be counted in every case in the case of:
-
-47
 48
 49
 50
+51
+52
 
 22
 
-a.
-
-votes on entire bills;
-
-b.
-
-final votes;
-
-Amended by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-Amended by No I of the Decree of 26 Sept. 2014 (Death of close relative as ground for
-being excused), in force since 24 Nov. 2014 (AS 2014 3621; BBl 2014 7209).
-Amended by No I of the Decree of 1 Oct. 2010 (Excused absences on name lists for
+Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 26 Sept. 2014 (Death of close relative as ground
+for being excused), in force since 24 Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+Amended by No I of the NC Decree of 1 Oct. 2010 (Excused absences on name lists for
 votes), in force since 29 Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
-Repealed by No I of the Decree of 3 Oct. 2008 (Parliamentary Law. Miscellaneous
-Amendments), with effect from 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
+Repealed by No I of the NC Decree of 3 Oct. 2008, with effect from 2 March 2009
+(AS 2009 733; BBl 2008 1869 3177).
+Amended by No I of the NC Decree of 15 June 2018, in force since 26 Nov. 2018
+(AS 2018 3473; BBl 2017 6797 6865).
 
 Standing Orders of the National Council
 
-c.
-
 171.13
 
-in the case of votes on provisions that require the approval of a majority of
-the members of the Council in accordance with Article 159 paragraph 3 of
-the Federal Constitution51 in order to be accepted.
-
+Art. 5953
 Art. 60
 
 Roll call voting
 
-1 Voting takes place by calling the roll if this is requested by 30 members of the
-
-Council in a point of order. Other than in the case of sittings in camera, the result of
-the vote is published in accordance with Article 57.
+1 …54
 2 In a vote by calling the roll, the members of the Council respond from their seats in
-
 alphabetical order of their names to question put to the vote by the President with a
-"Yes", "No" or "Abstain".
+«Yes», «No» or «Abstain».
 3 After each response the Secretary General informs the Federal Assembly of the
-
 provisional totals of votes.
 4 The only vote that counts is that cast immediately after the member's name is read
 
@@ -1704,9 +1688,13 @@ journalists.
 
 specified in paragraph 1 letters a–d have access to the Chamber and to its antechambers. The galleries are cleared.
 
-51
+53
+54
 
-SR 101
+Repealed by No I of the NC Decree of 15 June 2018, with effect from 26 Nov. 2018
+(AS 2018 3473; BBl 2017 6797 6865).
+Repealed by No I of the NC Decree of 15 June 2018, with effect from 26 Nov. 2018
+(AS 2018 3473; BBl 2017 6797 6865).
 
 23
 
@@ -1731,6 +1719,7 @@ audible expression of approval or disapproval. Picture or sound recordings are o
 permitted with authorisation of the Parliamentary Services.
 2 The President shall order unauthorised persons to be removed from the Chamber.
 3 He or she shall order authorised persons who are not members of the Council to be
+
 removed from the Chamber or visitors to be removed from the gallery if, having
 been warned, they continue to behave inappropriately or to cause a disturbance.
 4 The President shall suspend the proceedings if order in the Chamber or in the
@@ -1745,14 +1734,14 @@ Art. 63
 
 Repeal of current legislation
 
-The Standing Orders of the National Council of 22 June 199052 are repealed.
+The Standing Orders of the National Council of 22 June 199055 are repealed.
 Art. 64
 
 Transitional provisions on the validation of election results
 
 1 Until Article 189 paragraph 1 letter f of the Federal Constitution in its version of
 
-12 March 200053 comes into force, the Council at the proposal of the Provisional
+12 March 200056 comes into force, the Council at the proposal of the Provisional
 Office shall rule on appeals against decisions of a cantonal government on the validity of an election to the National Council.
 2 The Council shall rule:
 
@@ -1767,18 +1756,17 @@ on appeals against a supplementary election at the proposal of the offices
 before the new member of the Council is sworn in.
 
 3 A member of the Council whose election is contested shall stand down both from
-
 the provisional office and from the Council while the appeal against his election is
 being heard.
 
-52
-53
+55
+56
 
 24
 
 [AS 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
 1999 161 2612]
-SR 101. This Article came into force on 1 Jan. 2007.
+SR 101. This Art. came into force on 1 Jan. 2007.
 
 Standing Orders of the National Council
 
@@ -1790,7 +1778,7 @@ Commencement
 
 These Standing Orders come into force together with the Parliament Act on 1 December 2003.
 
-Transitional Provisions to the amendment of 3 October 200854
+Transitional Provisions to the amendment of 3 October 200857
 1. Transitional provision to Art. 15
 A group that is granted the right to additional committee seats in accordance with
 Article 15 paragraph 1 letter a shall be allocated a corresponding number of committee seats from the time that the Amendment of 3 October 2008 comes into force until
@@ -1800,12 +1788,12 @@ Articles 28a and 28b apply to parliamentary initiatives, motions and postulates 
 have not been submitted by the date on which the Amendment of 3 October 2008
 comes into force.
 
-Transitional Provision to the amendment of 12 December 201455
+Transitional Provision to the amendment of 12 December 201458
 Article 28 paragraph 2 second sentence applies to procedural requests that are opposed from the floor of the Council from the date on which the Amendment of
 12 December 2014 comes into force.
 
-54
-55
+57
+58
 
 AS 2009 733
 AS 2015 649
