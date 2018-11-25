@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordonnance de l'Assemblée fédérale du 3 octobre 2003 portant application de la loi sur le Parlement et relative à l'administration du Parlement (Ordonnance sur l'administration du Parlement, OLPA)"
 short: "OLPA"
 lang: "fr"
-version: "2015-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20150907/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20150907-fr-pdf-a.pdf"
+version: "2018-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20181126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20181126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et relative à l’administration du Parlement
 171.115
 
 (Ordonnance sur l’administration du Parlement, OLPA)
-du 3 octobre 2003 (Etat le 7 septembre 2015)
+du 3 octobre 2003 (Etat le 26 novembre 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 4, al. 1, 5, al. 2, et 70, al. 1, de la loi du 13 décembre 2002
@@ -244,12 +244,9 @@ Introduit par le ch. I de l’O de l’Ass. féd. du 20 mars 2009, en vigueur de
 
 Assemblée fédérale
 
-b.
-
-aux procès-verbaux relatifs aux affaires internes des commissions désignées
-à l’art. 10, ch. 3 à 12, du règlement du 3 octobre 2003 du Conseil national11
-et à l’art. 7, ch. 3 à 11, du règlement du 20 juin 2003 du Conseil des Etats12;
-
+b.11 aux procès-verbaux relatifs aux affaires internes des commissions désignées
+à l’art. 10, ch. 3 à 11, du règlement du 3 octobre 2003 du Conseil national12
+et à l’art. 7, ch. 3 à 11, du règlement du 20 juin 2003 du Conseil des Etats13;
 c.
 
 aux procès-verbaux relatifs aux affaires internes du bureau du Conseil national.
@@ -293,7 +290,7 @@ n’est autorisée, en particulier, ni à le rendre public, en tout ou en partie
 6 La consultation peut être soumise à certaines conditions, telle que l’anonymisation
 
 des données personnelles.
-Art. 813
+Art. 814
 
 Documents
 
@@ -301,15 +298,16 @@ Documents
 
 la mise à disposition des documents sur le réseau extranet et à la consultation de ces
 documents s’appliquent par analogie aux documents des commissions.
-2 Les documents volumineux sont remis sur papier et mis à disposition sur le réseau
 
-extranet.
 11
 12
 13
+14
 
 4
 
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
 RS 171.13
 RS 171.14
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
@@ -317,9 +315,12 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vig
 
 O sur l’administration du Parlement
 
-Art. 9
-
 171.115
+
+2 Les documents volumineux sont remis sur papier et mis à disposition sur le réseau
+
+extranet.
+Art. 9
 
 Procès-verbaux des séances des bureaux et des délégations
 
@@ -333,7 +334,7 @@ Contrôle parlementaire de l’administration
 Art. 10
 1 Le Contrôle parlementaire de l’administration (CPA) exerce les tâches suivantes,
 
-sur mandat des commissions de gestion:14
+sur mandat des commissions de gestion:15
 a.
 
 réaliser des évaluations dans le cadre de la haute surveillance parlementaire
@@ -343,9 +344,10 @@ b.
 
 contrôler des évaluations effectuées par l’administration fédérale et les appliquer dans les processus décisionnels.
 
-2 Sur proposition des commissions parlementaires, le CPA vérifie l’efficacité des
+2 Avec l’accord des Commissions de gestion, le CPA peut, sur mandat d’autres
 
-mesures prises par la Confédération; l’art. 54, al. 4, LParl est réservé.15
+commissions parlementaires, réaliser des évaluations dans leurs domaines de compétences et contrôler les évaluations effectuées par l’administration fédérale ainsi que
+leur application dans les processus décisionnels.16
 3 Il a les mêmes droits que le secrétariat des Commissions de gestion en matière
 
 d’information. Il peut recourir aux services d’experts externes et leur accorder les
@@ -359,9 +361,24 @@ des autres organes de contrôle de la Confédération.
 6 Les rapports du CPA sont publiés, pour autant qu’aucun intérêt digne de protection
 
 ne s’y oppose. La décision appartient aux commissions qui ont pris l’initiative des
-travaux.16
+travaux.17
+
+15
+16
+17
+
+RO 2010 1257
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+RO 2010 1257
+
+5
+
+171.115
 
 Section 4
+
+Assemblée fédérale
 
 Accréditation des journalistes
 
@@ -370,33 +387,17 @@ Art. 11
 
 pour l’Assemblée fédérale.
 2 Les Services du Parlement sont habilités à établir des accréditations journalières.
-3 L’ordonnance du 21 décembre 1990 sur l’accréditation des journalistes17 est appli-
+3 L’ordonnance du 21 décembre 1990 sur l’accréditation des journalistes18 est appli-
 
 cable par analogie.
-14
-15
-16
-17
-
-RO 2010 1257
-RO 2010 1257
-RO 2010 1257
-[RO 1991 210. RO 2007 7011 art. 16]. Voir actuellement l’O du 30 nov. 2007
-sur l’accréditation des correspondants des médias (RS 170.61).
-
-5
-
-171.115
-
-Assemblée fédérale
-
 4 S’agissant des prérogatives accordées aux journalistes accrédités et qui concernent
+
 l’Assemblée fédérale, la Délégation administrative peut en priver tout journaliste
 ayant abusé gravement des avantages auxquels l’accréditation donne droit. La personne concernée est entendue préalablement.
 
 Section 5
 
-Radio et télévision
+Enregistrement et diffusion des débats19
 
 Art. 12
 
@@ -410,12 +411,12 @@ Utilisation de l’enregistrement audiovisuel
 
 Les Services du Parlement accordent le droit d’utiliser l’enregistrement audiovisuel
 aux sociétés de radiodiffusion et de télévision.
-Art. 14
+Art. 1420
 
 Retransmission en direct des débats
 
-Les membres des conseils doivent être informés de la retransmission en direct des
-débats.
+Les délibérations des conseils et de l’Assemblée fédérale (Chambres réunies) sont
+retransmises en direct à l’intention du public. Les enregistrements sont mis à disposition et peuvent être utilisés pour des retransmissions en direct.
 Art. 15
 
 Autres enregistrements
@@ -423,7 +424,23 @@ Autres enregistrements
 Toute personne désireuse d’enregistrer elle-même les débats des conseils est tenue
 de demander préalablement l’autorisation du bureau du conseil concerné.
 
+18
+19
+20
+
+6
+
+[RO 1991 210. RO 2007 7011 art. 16].
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+
+O sur l’administration du Parlement
+
 Section 6
+
+171.115
 
 Publications biographiques
 
@@ -432,9 +449,6 @@ Art. 16
 
 bres de l’Assemblée et du Conseil fédéral. Chaque notice comporte en particulier les
 données suivantes:
-
-6
-
 a.
 
 le nom et le prénom;
@@ -463,8 +477,6 @@ g.
 
 une adresse postale;
 
-O sur l’administration du Parlement
-
 h.
 
 le grade militaire;
@@ -472,8 +484,6 @@ le grade militaire;
 i.
 
 une photographie.
-
-171.115
 
 2 Les données suivantes ne peuvent être publiées qu’avec l’accord écrit de la per-
 
@@ -498,7 +508,7 @@ le nombre d’enfants.
 
 peuvent également être publiées sur Internet.
 
-Section 718
+Section 721
 
 Droit de disposer des locaux
 
@@ -511,6 +521,8 @@ Cartes d’accès
 d’une carte d’accès.
 2 Il existe deux types de cartes d’accès:
 
+21
+
 a.
 
 les cartes d’accès de longue durée, qui sont délivrées aux personnes qui travaillent au Palais du Parlement ou qui doivent s’y rendre régulièrement;
@@ -519,6 +531,15 @@ b.
 
 les cartes d’accès journalières, qui sont délivrées aux personnes qui doivent
 se rendre ponctuellement au Palais du Parlement.
+
+Introduite par le ch. I de l’O de l’Ass. féd. du 18 juin 2004, en vigueur depuis le
+1er juil. 2004 (RO 2004 2993; FF 2004 1497 1503).
+
+7
+
+171.115
+
+Assemblée fédérale
 
 3 Quiconque
 
@@ -537,9 +558,6 @@ Données à fournir et protection des données
 1 Quiconque souhaite se voir délivrer une carte d’accès de longue durée est tenu de
 
 fournir au centre d’autorisation les données suivantes:
-
-18
-
 a.
 
 nom et prénom;
@@ -551,15 +569,6 @@ fonction;
 c.
 
 adresse;
-
-Introduite par le ch. I de l’O de l’Ass. féd. du 18 juin 2004, en vigueur depuis le
-1er juil. 2004 (RO 2004 2993; FF 2004 1497 1503).
-
-7
-
-171.115
-
-Assemblée fédérale
 
 d.
 
@@ -609,7 +618,13 @@ détruites 30 jours au plus tard après leur enregistrement.
 l’Assemblée fédérale peut étendre l’usage de la carte d’accès de longue durée à
 d’autres fins, notamment l’enregistrement des heures de présence.
 
-Section 819
+8
+
+O sur l’administration du Parlement
+
+171.115
+
+Section 822
 Traitement des données personnelles liées à l’utilisation de
 l’infrastructure électronique
 Art. 16c
@@ -618,26 +633,13 @@ Bases légales et compétences
 
 1 L’ordonnance du 22 février 2012 sur le traitement des données personnelles liées à
 
-l’utilisation de l’infrastructure électronique de la Confédération20 s’applique par
+l’utilisation de l’infrastructure électronique de la Confédération23 s’applique par
 analogie aux membres de l’Assemblée fédérale et aux collaborateurs des secrétariats
 des groupes parlementaires, sauf disposition contraire de la présente ordonnance.
 2 Pour l’Assemblée fédérale et les secrétariats des groupes parlementaires, le service
 
 désigné par le schéma directeur de l’organe fédéral concernant la protection des
-données et déclaré compétent par l’ordonnance sur le traitement des données per19
-20
-
-8
-
-Introduite par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le
-7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
-RS 172.010.442
-
-O sur l’administration du Parlement
-
-171.115
-
-sonnelles liées à l’utilisation de l’infrastructure électronique de la Confédération est
+données et déclaré compétent par l’ordonnance sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération est
 le délégué à la sécurité de l’Assemblée fédérale.
 Art. 16d
 
@@ -680,6 +682,59 @@ ou non administrées relatives à la personne concernée.
 
 sécurité de l’Assemblée fédérale. Ce dernier en informe la personne concernée et
 soit la Délégation administrative soit le président du groupe concerné.
+22
+23
+
+Introduite par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le
+7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
+RS 172.010.442
+
+9
+
+171.115
+
+Assemblée fédérale
+
+Section 924
+Systèmes d’information et analyses
+Art. 16e
+
+Systèmes d’information
+
+1 Les Services du Parlement exploitent des systèmes d’information afin d’analyser
+
+des données pour l’accomplissement des tâches de l’Assemblée fédérale, de ses
+organes, des députés, des collaborateurs des secrétariats des groupes parlementaires
+et des collaborateurs des Services du Parlement.
+2 Dans les systèmes d’information prévus à l’al. 1 sont notamment traitées et mises
+
+en relation des données issues des systèmes d’informations relatifs aux objets parlementaires, aux débats, aux votes des conseils et aux délibérations des commissions.
+3 Les données suivantes issues d’autres sources d’information peuvent être mises en
+
+relation dans les systèmes d’information prévus à l’al. 1:
+a.
+
+données de l’administration fédérale, pour autant que les dispositions en matière de protection des données et des informations qui sont applicables à ces
+données dans l’administration fédérale le permettent et que l’unité administrative compétente accorde l’accès à ces données;
+
+b.
+
+données tirées d’informations publiques issues d’organisations étatiques et
+privées.
+
+4 Lorsque des informations classifiées telles que les procès-verbaux et autres docu-
+
+ments des commissions sont traitées, les droits d’accès à ces informations sont
+restreints conformément aux art. 6a et 6b.
+Art. 16f
+
+Analyses, communication des données et accès de l’administration
+
+1 La Conférence de coordination fixe l’étendue et les destinataires des analyses.
+2 Elle peut accorder l’accès aux systèmes d’information et aux analyses à l’adminis-
+
+tration fédérale, en vue de l’exécution des processus d’affaires. Elle fixe l’étendue
+de l’accès.
 
 Chapitre 2
 Section 1
@@ -698,17 +753,23 @@ s’appuie l’Assemblée fédérale; à cet égard, ils assistent l’Assemblé
 organes dans l’exercice de leurs attributions.
 
 2 Ils remplissent les tâches énoncées à l’art. 64 LParl.
+
+24
+
+10
+
+Introduite par le ch. I de l’O de l’Ass. féd. du 16 mars 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3549; FF 2017 6503 6515).
+
+O sur l’administration du Parlement
+
+171.115
+
 3 Lorsqu’une unité des Services du Parlement remplit un mandat pour le compte
 
 d’un député en particulier, elle est tenue à la confidentialité en ce qui concerne son
 identité.
-
-9
-
-171.115
 Art. 18
-
-Assemblée fédérale
 
 Collaboration avec l’administration fédérale
 
@@ -768,7 +829,12 @@ et des Services du Parlement, dans la mesure où elles ne relèvent pas
 d’autres organes de l’Assemblée fédérale ou du secrétaire général, ou que la
 compétence concernée ne leur a pas été déléguée.
 
+11
+
+171.115
 Art. 21
+
+Assemblée fédérale
 
 Délégué
 
@@ -777,13 +843,7 @@ Délégué
 
 a.
 
-10
-
 représente la Délégation administrative auprès des Services du Parlement;
-
-O sur l’administration du Parlement
-
-171.115
 
 b.
 
@@ -824,26 +884,36 @@ Secrétaire du Conseil des Etats
 2 Il assure la suppléance du secrétaire général pour ce qui est de l’Assemblée fédé-
 
 rale (Chambres réunies) et de la direction des Services du Parlement au sens de
-l’art. 22, al. 1.21
+l’art. 22, al. 1.25
 Art. 24
 
 Direction
 
 1 La composition de la direction est définie dans le règlement des Services du Par-
 
-lement.22
+lement.26
 2 La direction assiste le secrétaire général de l’Assemblée fédérale dans l’accom-
 
 plissement notamment des tâches suivantes:
-
-21
-
-22
-
 a.
+25
+
+26
+
+12
 
 établissement du règlement régissant l’organisation et les tâches des Services
 du Parlement;
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des
+structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475;
+FF 2007 4063).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des
+structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475;
+FF 2007 4063).
+
+O sur l’administration du Parlement
+
+171.115
 
 b.
 
@@ -854,19 +924,7 @@ c.
 élaboration du plan financier, du budget et des comptes à l’intention de la
 Délégation administrative;
 
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des
-structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475;
-FF 2007 4063).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des
-structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475;
-FF 2007 4063).
-
-11
-
-171.115
 d.
-
-Assemblée fédérale
 
 compte rendu régulier de la gestion au délégué de la Délégation administrative.
 
@@ -883,7 +941,7 @@ Art. 25
 Principe
 
 Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur le
-personnel de la Confédération23. Les dispositions d’exécution de cette loi s’appliquent également au personnel des Services du Parlement, sauf disposition contraire
+personnel de la Confédération27. Les dispositions d’exécution de cette loi s’appliquent également au personnel des Services du Parlement, sauf disposition contraire
 de la présente ordonnance.
 Art. 26
 
@@ -907,42 +965,35 @@ Engagement du personnel des Services du Parlement
 1 La Délégation administrative est compétente pour la conclusion, la modification et
 
 la résiliation des rapports de travail:
-a. 24 …
+a. 28 …
 b.
 
 du secrétaire du Conseil des Etats; le bureau du Conseil des Etats est entendu
 au préalable;
 
-bbis.25 des chefs de secteur;
-
-23
-24
-25
-
-12
-
+bbis.29 des chefs de secteur;
 c.
+27
+28
+29
 
 du secrétaire des Commissions de gestion et de la Délégation de gestion;
-
-d.
-
-du secrétaire des Commissions des finances et de la Délégation des finances;
-la Délégation des finances confirme l’engagement du secrétaire.
-
 RS 172.220.1
 Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de
 direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
 Introduite par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de
 direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
 
-O sur l’administration du Parlement
+13
 
 171.115
 
+Assemblée fédérale
+
+d.30 du secrétaire des Commissions des finances et de la Délégation des finances.
 1bis La Délégation administrative nomme le délégué à la sécurité de l’Assemblée
 fédérale. Celui-ci est responsable, dans tous les domaines de la sécurité, de la planification et de l’organisation de mesures de protection à l’intention des députés et des
-collaborateurs des Services du Parlement.26
+collaborateurs des Services du Parlement.31
 2 Le secrétaire général est compétent pour la conclusion, la modification et la rési-
 
 liation des rapports de travail du personnel autre que les personnes visées à l’al. 1.
@@ -966,7 +1017,7 @@ b.
 
 le secrétaire général de l’Assemblée fédérale, pour tous les autres cas.
 
-2 Si l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)27
+2 Si l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)32
 
 prévoit l’accord ou l’information du Département fédéral des finances, le secrétaire
 général demande l’accord de la Délégation administrative ou l’informe de sa décision.
@@ -989,24 +1040,27 @@ les collaborateurs
 
 tion de ces derniers ne s’appliquent pas aux collaborateurs des Services du Parlement dont le taux d’occupation est inférieur ou égal à 25 % ou qui sont engagés en
 vertu d’un contrat de durée déterminée.
-2 Il est procédé au moins une fois tous les deux ans avec ces collaborateurs à un
 
-entretien destiné à préciser les attentes à leur égard; cet entretien est sans effet sur
-leur rémunération.
+30
+31
+32
 
-26
-27
+14
 
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le
+26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
 Introduit par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le
 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
 RS 172.220.111.3
 
-13
+O sur l’administration du Parlement
 
 171.115
 
-Assemblée fédérale
+2 Il est procédé au moins une fois tous les deux ans avec ces collaborateurs à un
 
+entretien destiné à préciser les attentes à leur égard; cet entretien est sans effet sur
+leur rémunération.
 3 Le salaire de ces collaborateurs est relevé chaque année, avec effet au 1er janvier,
 
 de deux pour cent au moins et de trois pour cent au plus, jusqu’à ce qu’il ait atteint le
@@ -1021,7 +1075,7 @@ a.
 
 secrétaire général de l’Assemblée fédérale;
 
-b. 28 …
+b. 33 …
 c.
 
 secrétaire du Conseil des Etats;
@@ -1044,7 +1098,7 @@ compétentes au sens de l’art. 27, al. 1 et 2.
 2 Le service compétent en matière de personnel pour les Services du Parlement éta-
 
 blit des recommandations.
-3 Les critères d’évaluation prévus dans l’OPers29 et les directives du Département
+3 Les critères d’évaluation prévus dans l’OPers34 et les directives du Département
 
 fédéral des finances sont applicables par analogie. Les organes chargés de l’évaluation des fonctions pour l’administration fédérale au sens de l’art. 53, let. a et b,
 OPers peuvent être consultés.
@@ -1059,25 +1113,24 @@ Le secrétaire général de l’Assemblée fédérale peut modifier et compléte
 vacances et les congés, pour les adapter aux besoins particuliers du Parlement et de
 son fonctionnement; font exception les dispositions qui concernent le temps de
 travail annuel, les vacances et le congé maternité.
-Art. 34
 
-Autres prestations de l’employeur
-
-Le secrétaire général de l’Assemblée fédérale peut modifier et compléter les dispositions d’exécution édictées par le Département fédéral des finances concernant les
-
-28
-29
-
-14
+33
+34
 
 Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de
 direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
 RS 172.220.111.3
 
-O sur l’administration du Parlement
+15
 
 171.115
+Art. 34
 
+Assemblée fédérale
+
+Autres prestations de l’employeur
+
+Le secrétaire général de l’Assemblée fédérale peut modifier et compléter les dispositions d’exécution édictées par le Département fédéral des finances concernant les
 autres prestations de l’employeur pour les adapter aux besoins particuliers des Services du Parlement.
 Art. 35
 
@@ -1085,7 +1138,7 @@ Limitation du droit de grève
 
 1 L’exercice du droit de grève est interdit aux collaborateurs des Services du Parle-
 
-ment dans la mesure où ils remplissent des tâches visées à l’art. 96 OPers30 et jugées
+ment dans la mesure où ils remplissent des tâches visées à l’art. 96 OPers35 et jugées
 essentielles au travail des commissions et à l’activité de l’Assemblée fédérale pendant les sessions.
 2 Le délégué de la Délégation administrative désigne le cas échéant les personnes
 
@@ -1106,7 +1159,7 @@ Art. 37
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement31 est abrogée.
+L’ordonnance de l’Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement36 est abrogée.
 Art. 38
 
 Entrée en vigueur
@@ -1115,22 +1168,16 @@ La présente ordonnance entre en vigueur en même temps que la loi sur le Parlem
 à l’exception de l’art. 23, al. 2. La conférence de coordination fixe la date de l’entrée
 en vigueur de l’art. 23, al. 2.
 
-Disposition transitoire de la modification du 22 juin 200732
+Disposition transitoire de la modification du 22 juin 200737
 Les secrétaires généraux adjoints en fonction conservent ce titre jusqu’à la cessation
 de leurs rapports de travail.
 
-30
-31
-32
+35
+36
+37
+
+16
 
 RS 172.220.111.3
 [RO 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
 RO 2007 3475; FF 2007 4063
-
-15
-
-171.115
-
-16
-
-Assemblée fédérale

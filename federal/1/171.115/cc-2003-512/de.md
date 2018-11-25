@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Verordnung der Bundesversammlung vom 3. Oktober 2003 zum Parlamentsgesetz und über die Parlamentsverwaltung (Parlamentsverwaltungsverordnung, ParlVV)"
 short: "ParlVV"
 lang: "de"
-version: "2015-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20150907/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20150907-de-pdf-a.pdf"
+version: "2018-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20181126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20181126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Parlamentsgesetz und
 171.115
 
 (Parlamentsverwaltungsverordnung, ParlVV)
-vom 3. Oktober 2003 (Stand am 7. September 2015)
+vom 3. Oktober 2003 (Stand am 26. November 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 4 Absatz 1, 5 Absatz 2 und 70 Absatz 1
@@ -207,17 +207,16 @@ Art. 6b7
 
 Zugriff der Fraktionssekretariate im Extranet
 
-1 Die Fraktionssekretariate erhalten im Extranet Zugriff auf:
+1 Die Fraktionssekretariate haben im Extranet Zugriff auf:8
 
 a.
-
 4
 5
 6
 7
+8
 
 Kommissionsprotokolle über Beratungsgegenstände gemäss Artikel 6 Absatz 4;
-
 Fassung gemäss Ziff. I der V der BVers vom 20. März 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2795; BBl 2008 8219 8227).
 Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2008
@@ -226,6 +225,8 @@ Aufgehoben durch Ziff. I der V der BVers vom 20. März 2009, mit Wirkung seit 1.
 2009 (AS 2009 2795; BBl 2008 8219 8227).
 Eingefügt durch Ziff. I der V der BVers vom 20. März 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2795; BBl 2008 8219 8227).
+Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3467; BBl 2017 6797 6865).
 
 3
 
@@ -233,13 +234,10 @@ Eingefügt durch Ziff. I der V der BVers vom 20. März 2009, in Kraft seit 1. Ju
 
 Bundesversammlung
 
-b.
-
-Protokolle über kommissionseigene Geschäfte der Kommissionen gemäss
-Artikel 10 Ziffern 3–12 des Geschäftsreglementes des Nationalrates vom
-3. Oktober 20038 und Artikel 7 Ziffern 3–11 des Geschäftsreglementes des
-Ständerates vom 20. Juni 20039;
-
+b. 9 Protokolle über kommissionseigene Geschäfte der Kommissionen gemäss
+Artikel 10 Ziffern 3–11 des Geschäftsreglementes des Nationalrates vom
+3. Oktober 200310 und Artikel 7 Ziffern 3–11 des Geschäftsreglementes des
+Ständerates vom 20. Juni 200311;
 c.
 
 Protokolle über eigene Geschäfte des Büros des Nationalrates.
@@ -286,17 +284,20 @@ haben.
 
 sondere kann die Anonymisierung von Personendaten verlangt werden.
 
-8
 9
+10
+11
 
 4
 
+Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3467; BBl 2017 6797 6865).
 SR 171.13
 SR 171.14
 
 Parlamentsverwaltungsverordnung
 
-Art. 810
+Art. 812
 
 171.115
 
@@ -331,9 +332,11 @@ b.
 Sie überprüft die von der Bundesverwaltung durchgeführten Evaluationen
 sowie deren Verwendung in Entscheidungsprozessen.
 
-2 Sie überprüft auf Antrag von parlamentarischen Kommissionen die Wirksamkeit
+2 Sie kann mit Zustimmung der Geschäftsprüfungskommissionen im Auftrag ande-
 
-von Massnahmen des Bundes; Artikel 54 Absatz 4 ParlG bleibt vorbehalten.
+rer parlamentarischer Kommissionen Evaluationen in deren Zuständigkeitsbereich
+durchführen und von der Bundesverwaltung durchgeführte Evaluationen und ihre
+Verwendung in Entscheidungsprozessen überprüfen.13
 3 Sie verfügt über dieselben Informationsrechte wie das Sekretariat der Geschäfts-
 
 prüfungskommissionen. Sie kann externe Sachverständige beiziehen und ihnen die
@@ -349,10 +352,13 @@ täten mit den Tätigkeiten der anderen Kontrollorgane des Bundes.
 sen entgegenstehen. Die Entscheidung liegt bei den Kommissionen, welche die
 Untersuchung veranlasst haben.
 
-10
+12
+13
 
 Fassung gemäss Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2008
 (AS 2008 47; BBl 2006 7529 7537).
+Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3467; BBl 2017 6797 6865).
 
 5
 
@@ -368,7 +374,7 @@ gelten auch für die Bundesversammlung.
 2 Die Parlamentsdienste können für Medienschaffende Tagesakkreditierungen aus-
 
 stellen.
-3 Die Akkreditierungs-Verordnung vom 21. Dezember 199011 ist sinngemäss an-
+3 Die Akkreditierungs-Verordnung vom 21. Dezember 199014 ist sinngemäss an-
 
 wendbar.
 4 Die Verwaltungsdelegation kann Medienschaffenden die durch die Akkreditierung
@@ -376,7 +382,7 @@ wendbar.
 gewährten Vergünstigungen im Zuständigkeitsbereich der Bundesversammlung
 entziehen, falls sie das ihnen gewährte Hausrecht in schwerwiegender Weise missbrauchen. Die betroffene Person ist vor dem Entscheid anzuhören.
 
-5. Abschnitt: Radio und Fernsehen
+5. Abschnitt: Aufzeichnung und Verbreitung der Ratsdebatten15
 Art. 12
 
 Audiovisuelle Aufzeichnung der Ratsdebatten
@@ -388,12 +394,13 @@ Verwendung des audiovisuellen Signals
 
 Die Parlamentsdienste stellen das audiovisuelle Signal Radio- und Fernsehanstalten
 zur Verfügung.
-Art. 14
+Art. 1416
 
-Information über Direktübertragungen
+Direktübertragung
 
-Werden die Verhandlungen der Räte direkt übertragen, sind die Ratsmitglieder
-darüber zu informieren.
+Die Beratungen der Räte und der Vereinigten Bundesversammlung werden für die
+Öffentlichkeit direkt übertragen. Die Aufnahmen werden zur Verfügung gestellt und
+können für Direktübertragungen verwendet werden.
 Art. 15
 
 Andere Aufzeichnungen
@@ -401,12 +408,17 @@ Andere Aufzeichnungen
 Personen, welche in den Räten selber Aufzeichnungen machen wollen, bedürfen
 einer Bewilligung des Büros des jeweiligen Rates.
 
-11
+14
+15
+16
 
 6
 
-[AS 1991 210. AS 2007 7011 Art. 16]. Siehe heute: die V vom 30. Nov. 2007 über die
-Akkreditierung von Medienschaffenden (SR 170.61).
+[AS 1991 210. AS 2007 7011 Art. 16].
+Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3467; BBl 2017 6797 6865).
+Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3467; BBl 2017 6797 6865).
 
 Parlamentsverwaltungsverordnung
 
@@ -477,7 +489,7 @@ Anzahl Kinder.
 
 lich auch im Internet veröffentlicht werden.
 
-7. Abschnitt:12 Hausrecht
+7. Abschnitt:17 Hausrecht
 Art. 16a
 
 Zutrittsausweise
@@ -485,7 +497,7 @@ Zutrittsausweise
 1 Wer das Parlamentsgebäude betreten will, braucht einen Zutrittsausweis.
 2 Es gibt folgende Zutrittsausweise:
 
-12
+17
 
 a.
 
@@ -585,14 +597,14 @@ Parlamentsverwaltungsverordnung
 
 171.115
 
-8. Abschnitt:13
+8. Abschnitt:18
 Bearbeitung von Personendaten, die bei der Nutzung
 der elektronischen Infrastruktur anfallen
 Art. 16c
 
 Rechtsgrundlagen und Zuständigkeiten
 
-1 Die Verordnung vom 22. Februar 201214 über die Bearbeitung von Personendaten,
+1 Die Verordnung vom 22. Februar 201219 über die Bearbeitung von Personendaten,
 
 die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, gilt sinngemäss auch für die Mitglieder der Bundesversammlung und die Mitarbeiterinnen
 und Mitarbeiter der Fraktionssekretariate, soweit die vorliegende Verordnung nichts
@@ -643,8 +655,8 @@ Parlamentsdienste übergeben das Ergebnis der Auswertung der oder dem
 Sicherheitsbeauftragten der Bundesversammlung. Diese oder dieser informiert die
 betroffene Person und entweder die Verwaltungsdelegation oder die Fraktionspräsidentin oder den Fraktionspräsidenten.
 
-13
-14
+18
+19
 
 Eingefügt durch Ziff. I der V der BVers vom 19. Juni 2015, in Kraft seit 7. Sept. 2015
 (AS 2015 2889; BBl 2015 1003 1013).
@@ -656,6 +668,49 @@ SR 172.010.442
 
 Bundesversammlung
 
+9. Abschnitt:20
+Informationssysteme und Auswertungen
+Art. 16e
+
+Informationssysteme
+
+1 Die Parlamentsdienste betreiben Informationssysteme zum Auswerten von Daten
+
+für die Aufgabenerfüllung der Bundesversammlung, ihrer Organe, der Ratsmitglieder und der Mitarbeitenden der Fraktionssekretariate und der Parlamentsdienste.
+2 In den Informationssystemen nach Absatz 1 werden insbesondere Daten aus den
+
+Informationssystemen zu den parlamentarischen Beratungsgegenständen, zu den
+Verhandlungen, zu den Abstimmungen in den Räten und zu den Kommissionsberatungen bearbeitet und verknüpft.
+3 In den Informationssystemen nach Absatz 1 können folgende Daten aus weiteren
+
+Informationsquellen verknüpft werden:
+a.
+
+Daten der Bundesverwaltung, sofern dies nach den für diese Daten in der
+Bundesverwaltung geltenden Datenschutz- und Informationsschutzbestimmungen zulässig ist und die zuständige Verwaltungseinheit den Zugriff auf
+diese Daten gewährt;
+
+b.
+
+Daten aus öffentlichen Informationen staatlicher und privater Organisationen.
+
+4 Werden klassifizierte Informationen wie Protokolle und weitere Unterlagen der
+
+Kommissionen bearbeitet, so sind die Zugriffsrechte auf diese Informationen nach
+den Artikeln 6a und 6b beschränkt.
+Art. 16f
+
+Auswertungen und Datenbekanntgabe sowie Zugang
+der Bundesverwaltung
+
+1 Die Koordinationskonferenz legt den Umfang und die Empfängerinnen und Emp-
+
+fänger der Auswertungen fest.
+2 Sie kann der Bundesverwaltung für die Abwicklung von Geschäftsprozessen Zu-
+
+gang zu den Informationssystemen und den Auswertungen gewähren. Sie legt den
+Umfang des Zugangs fest.
+
 2. Kapitel: Parlamentsverwaltung
 1. Abschnitt: Aufgaben der Parlamentsdienste und Zusammenarbeit
 Art. 17
@@ -665,6 +720,18 @@ Aufgaben
 1 Die Parlamentsdienste sind die Stabsstelle der Bundesversammlung und unter-
 
 stützen sie und ihre Organe bei der Erfüllung ihrer Aufgaben.
+
+20
+
+10
+
+Eingefügt durch Ziff. I der V der BVers vom 16. März 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3549; BBl 2017 6877 6889).
+
+Parlamentsverwaltungsverordnung
+
+171.115
+
 2 Sie nehmen die Aufgaben nach Artikel 64 ParlG wahr.
 3 Die
 
@@ -701,8 +768,6 @@ Verwaltungsdelegation
 beaufsichtigt deren Geschäftsführung und deren Finanzen.
 2 Die Verwaltungsdelegation ist insbesondere zuständig für:
 
-10
-
 a.
 
 den Entwurf des Voranschlages und der Rechnung der Bundesversammlung;
@@ -723,16 +788,17 @@ e.
 
 die Ausübung des Hausrechts nach Artikel 69 Absatz 1 ParlG; in Abwesenheit der Verwaltungsdelegation wird dieses Recht durch die Generalsekretärin oder den Generalsekretär der Bundesversammlung ausgeübt;
 
-Parlamentsverwaltungsverordnung
-
 f.
-
-171.115
 
 alle weiteren Verwaltungsgeschäfte der Bundesversammlung und der Parlamentsdienste, die nicht anderen Organen der Bundesversammlung oder der
 Generalsekretärin oder dem Generalsekretär vorbehalten sind oder an sie delegiert werden.
 
+11
+
+171.115
 Art. 21
+
+Bundesversammlung
 
 Delegierte oder Delegierter
 
@@ -780,28 +846,32 @@ Sekretärin oder Sekretär des Ständerates
 rates. Sie oder er ist zugleich stellvertretende Generalsekretärin oder stellvertretender Generalsekretär der Bundesversammlung.
 2 Sie oder er nimmt die Stellvertretung der Generalsekretärin oder des Generalsek-
 
-retärs in der Vereinigten Bundesversammlung und bei der Führung der Parlamentsdienste gemäss Artikel 22 Absatz 1 wahr.15
-
-15
-
-Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
-Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-
-11
-
-171.115
+retärs in der Vereinigten Bundesversammlung und bei der Führung der Parlamentsdienste gemäss Artikel 22 Absatz 1 wahr.21
 Art. 24
-
-Bundesversammlung
 
 Geschäftsleitung
 
 1 Die Zusammensetzung der Geschäftsleitung wird in der Geschäftsordnung der
 
-Parlamentsdienste festgelegt.16
+Parlamentsdienste festgelegt.22
 2 Die Geschäftsleitung unterstützt die Generalsekretärin oder den Generalsekretär
 
 der Bundesversammlung insbesondere bei folgenden Aufgaben:
+
+21
+22
+
+12
+
+Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
+Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
+Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+
+Parlamentsverwaltungsverordnung
+
+171.115
+
 a.
 
 Erlass der Geschäftsordnung über die Organisation und Aufgaben der Parlamentsdienste;
@@ -830,7 +900,7 @@ Art. 25
 Grundsatz
 
 Das Personal der Parlamentsdienste untersteht dem Bundespersonalgesetz vom
-24. März 200017. Die Ausführungsbestimmungen zum Bundespersonalgesetz werden angewendet, sofern diese Verordnung nichts anderes bestimmt.
+24. März 200023. Die Ausführungsbestimmungen zum Bundespersonalgesetz werden angewendet, sofern diese Verordnung nichts anderes bestimmt.
 Art. 26
 
 Wahl der Generalsekretärin oder des Generalsekretärs
@@ -854,38 +924,35 @@ Anstellung des Personals der Parlamentsdienste
 1 Die Verwaltungsdelegation ist zuständig für die Begründung, Änderung und Been-
 
 digung der Arbeitsverhältnisse:
-16
-17
-
-12
-
-Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
-Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-SR 172.220.1
-
-Parlamentsverwaltungsverordnung
-
-171.115
-
-a.18 …
+a.24 …
 b.
+
+23
+24
 
 der Sekretärin oder des Sekretärs des Ständerates; das Büro des Ständerates
 ist vorher anzuhören;
 
-bbis.19 der Bereichsleiterinnen und der Bereichsleiter;
+SR 172.220.1
+Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
+Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+
+13
+
+171.115
+
+Bundesversammlung
+
+bbis.25 der Bereichsleiterinnen und der Bereichsleiter;
 c.
 
 der Sekretärin oder des Sekretärs der Geschäftsprüfungskommissionen und
 der Geschäftsprüfungsdelegation;
 
-d.
-
-der Sekretärin oder des Sekretärs der Finanzkommissionen und der Finanzdelegation; die Finanzdelegation hat die Anstellung zu bestätigen.
-
+d.26 der Sekretärin oder des Sekretärs der Finanzkommissionen und der Finanzdelegation.
 1bis Sie ernennt eine Sicherheitsbeauftragte oder einen Sicherheitsbeauftragten der
 Bundesversammlung. Diese oder dieser ist in allen Bereichen der Sicherheit zuständig für die Planung und die Organisation von Schutzmassnahmen für Ratsmitglieder
-und Mitarbeitende der Parlamentsdienste.20
+und Mitarbeitende der Parlamentsdienste.27
 2 Die Generalsekretärin oder der Generalsekretär ist zuständig für die Begründung,
 
 Änderung und Beendigung der Arbeitsverhältnisse des übrigen Personals.
@@ -911,31 +978,32 @@ b.
 die Generalsekretärin oder der Generalsekretär der Bundesversammlung in
 allen übrigen Fällen.
 
-2 Schreibt die Bundespersonalverordnung vom 3. Juli 200121 (BPV) für einen Perso-
+2 Schreibt die Bundespersonalverordnung vom 3. Juli 200128 (BPV) für einen Perso-
 
 nalentscheid das Einvernehmen mit dem Eidgenössischen Finanzdepartement oder
 die Orientierung desselben vor, so holt die Generalsekretärin oder der Generalsekretär der Bundesversammlung die Zustimmung der Verwaltungsdelegation ein
 oder informiert diese.
 
-18
-19
-20
-21
+25
+26
+27
+28
 
-Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007(Änderung der
-Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-Eingefügt durch Ziff. I der V der BVers vom 22. Juni 2007(Änderung der
+14
+
+Eingefügt durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
 Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018
+(AS 2018 3467; BBl 2017 6797 6865).
 Eingefügt durch Ziff. I der V der BVers vom 19. Juni 2015, in Kraft seit 7. Sept. 2015
 (AS 2015 2889; BBl 2015 1003 1013).
 SR 172.220.111.3
 
-13
+Parlamentsverwaltungsverordnung
 
-171.115
 Art. 29
 
-Bundesversammlung
+171.115
 
 Personalkommission
 
@@ -971,7 +1039,7 @@ a.
 
 Generalsekretärin oder Generalsekretär der Bundesversammlung;
 
-b.22 …
+b.29 …
 c.
 
 Sekretärin oder Sekretär des Ständerates;
@@ -992,26 +1060,25 @@ Funktionsbewertung
 
 bewertet und einer Lohnklasse zugewiesen.
 2 Die für das Personalwesen zuständige Fachstelle arbeitet eine Empfehlung aus.
-3 Die Bewertungskriterien gemäss BPV23 und die Richtlinien des Eidgenössischen
+3 Die Bewertungskriterien gemäss BPV30 und die Richtlinien des Eidgenössischen
 
 Finanzdepartements sind sinngemäss anwendbar. Die Bewertungsstellen nach Artikel 53 Buchstaben a und b BPV können konsultiert werden.
 4 Weist die Verwaltungsdelegation eine Funktion den Lohnklassen 32–38 zu, so
 
 konsultiert sie die Finanzdelegation.
-22
-23
-
-14
+29
+30
 
 Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
 Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
 SR 172.220.111.3
 
-Parlamentsverwaltungsverordnung
-
-Art. 33
+15
 
 171.115
+Art. 33
+
+Bundesversammlung
 
 Arbeitszeit, Ferien und Urlaub
 
@@ -1032,7 +1099,7 @@ Einschränkung des Streikrechts
 
 1 Die Mitarbeitenden der Parlamentsdienste dürfen nicht streiken, soweit sie im
 
-Rahmen von Artikel 96 BPV24 wesentliche Aufgaben für die Sicherstellung der
+Rahmen von Artikel 96 BPV31 wesentliche Aufgaben für die Sicherstellung der
 Funktionsfähigkeit des Kommissions- und Sessionsbetriebs der Bundesversammlung wahrnehmen.
 2 Die oder der Delegierte der Verwaltungsdelegation bezeichnet im konkreten Fall
 
@@ -1049,7 +1116,7 @@ Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung der Bundesversammlung vom 7. Oktober 198825 über die Parlamentsdienste wird aufgehoben.
+Die Verordnung der Bundesversammlung vom 7. Oktober 198832 über die Parlamentsdienste wird aufgehoben.
 Art. 38
 
 Inkrafttreten
@@ -1057,23 +1124,29 @@ Inkrafttreten
 Diese Verordnung der Bundesversammlung tritt mit Ausnahme von Artikel 23 Absatz
 2 am 1. Dezember 2003 in Kraft. Die Koordinationskonferenz bestimmt das Inkrafttreten von Artikel 23 Absatz 2.
 
-24
-25
+31
+32
+
+16
 
 SR 172.220.111.3
 [AS 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
 
-15
+Parlamentsverwaltungsverordnung
 
 171.115
 
-Bundesversammlung
-
-Übergangsbestimmung zur Änderung vom 22. Juni 200726
+Übergangsbestimmung zur Änderung vom 22. Juni 200733
 Die bisherigen stellvertretenden Generalsekretärinnen oder Generalsekretäre behalten diesen Titel bis zur Beendigung ihres Arbeitsverhältnisses.
 
-26
-
-16
+33
 
 AS 2007 3475; BBl 2007 4273
+
+17
+
+171.115
+
+18
+
+Bundesversammlung
