@@ -5,342 +5,178 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Bundesgesetz vom 18. März 2005 über das Vernehmlassungsverfahren (Vernehmlassungsgesetz, VlG)"
 short: "VlG"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20160401-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20181126/de/xml/fedlex-data-admin-ch-eli-cc-2005-542-20181126-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über das Vernehmlassungsverfahren
-
 172.061
+
+Bundesgesetz <br>über das Vernehmlassungsverfahren
 
 (Vernehmlassungsgesetz, VlG)
-vom 18. März 2005 (Stand am 1. April 2016)
+
+vom 18. März 2005 (Stand am 26. November 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 147 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 21. Januar 20042,
+
+gestützt auf Artikel 147 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 21. Januar 2004[^2],
+
 beschliesst:
 
-Art. 1
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz regelt die Grundzüge des Vernehmlassungsverfahrens.
 
-1 Dieses Gesetz regelt die Grundzüge des Vernehmlassungsverfahrens.
-2 Es gilt für Vernehmlassungsverfahren, die vom Bundesrat, von einem Departe-
+<sup>2</sup> Es gilt für Vernehmlassungsverfahren, die vom Bundesrat, von einem Departement, der Bundeskanzlei, einer Einheit der Bundesverwaltung oder einer parlamentarischen Kommission eröffnet werden.[^3]
 
-ment, der Bundeskanzlei, einer Einheit der Bundesverwaltung oder einer parlamentarischen Kommission eröffnet werden.3
-Art. 2
+###### Art. 2 Zweck des Vernehmlassungsverfahrens
 
-Zweck des Vernehmlassungsverfahrens
+<sup>1</sup> Das Vernehmlassungsverfahren bezweckt die Beteiligung der Kantone, der politischen Parteien und der interessierten Kreise an der Meinungsbildung und Entscheidfindung des Bundes.
 
-1 Das Vernehmlassungsverfahren bezweckt die Beteiligung der Kantone, der politi-
+<sup>2</sup> Es soll Aufschluss geben über die sachliche Richtigkeit, die Vollzugstauglichkeit und die Akzeptanz eines Vorhabens des Bundes.
 
-schen Parteien und der interessierten Kreise an der Meinungsbildung und Entscheidfindung des Bundes.
-2 Es soll Aufschluss geben über die sachliche Richtigkeit, die Vollzugstauglichkeit
+###### Art. 3[^4] Gegenstand des Vernehmlassungsverfahrens
 
-und die Akzeptanz eines Vorhabens des Bundes.
-Art. 34
+<sup>1</sup>
 
-Gegenstand des Vernehmlassungsverfahrens
+Ein Vernehmlassungsverfahren findet statt bei der Vorbereitung von:
 
-1 Ein Vernehmlassungsverfahren findet statt bei der Vorbereitung von:
+- a. Verfassungsänderungen;
+- b. Gesetzesvorlagen im Sinne von Artikel 164 Absatz 1 der Bundesverfassung;
+- c. völkerrechtlichen Verträgen, die nach Artikel 140 Absatz 1 Buchstabe b oder nach Artikel 141 Absatz 1 Buchstabe d Ziffer 3 der Bundesverfassung dem Referendum unterliegen oder wesentliche Interessen der Kantone betreffen;
+- d. Verordnungen und anderen Vorhaben, die von grosser politischer, finanzieller, wirtschaftlicher, ökologischer, sozialer oder kultureller Tragweite sind;
+- e. Verordnungen und anderen Vorhaben, die nicht unter Buchstabe d fallen, aber einzelne oder alle Kantone in erheblichem Mass betreffen oder in erheblichem Mass ausserhalb der Bundesverwaltung vollzogen werden.
 
-a.
+<sup>2</sup> Eine Vernehmlassung kann auch bei Vorhaben durchgeführt werden, die keine der Voraussetzungen nach Absatz 1 erfüllen.
 
-Verfassungsänderungen;
+###### Art. 3a[^5] Verzicht auf ein Vernehmlassungsverfahren
 
-b.
+<sup>1</sup>
 
-Gesetzesvorlagen im Sinne von Artikel 164 Absatz 1 der Bundesverfassung;
+Auf ein Vernehmlassungsverfahren kann verzichtet werden, wenn:
 
-c.
+- a. das Vorhaben vorwiegend die Organisation oder das Verfahren von Bundesbehörden oder die Verteilung der Zuständigkeiten zwischen Bundesbehörden betrifft; oder
+- b. keine neuen Erkenntnisse zu erwarten sind, weil die Positionen der interessierten Kreise bekannt sind, insbesondere weil über den Gegenstand des Vorhabens bereits eine Vernehmlassung durchgeführt worden ist.
 
-völkerrechtlichen Verträgen, die nach Artikel 140 Absatz 1 Buchstabe b oder nach Artikel 141 Absatz 1 Buchstabe d Ziffer 3 der Bundesverfassung
-dem Referendum unterliegen oder wesentliche Interessen der Kantone betreffen;
+<sup>2</sup> Der Verzicht auf ein Vernehmlassungsverfahren muss sachlich begründet werden.
 
-AS 2005 4099
-1
-SR 101
-2
-BBl 2004 533
-3
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-4
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
+###### Art. 4 Teilnahme
 
-1
+<sup>1</sup> Jede Person und jede Organisation kann sich an einem Vernehmlassungsverfahren beteiligen und eine Stellungnahme einreichen.
 
-172.061
+<sup>2</sup>
 
-Bundesrat und Bundesverwaltung
+Zur Stellungnahme eingeladen werden:
 
-d.
+- a.[^6] die Kantonsregierungen;
+- b. die in der Bundesversammlung vertretenen politischen Parteien;
+- c. die gesamtschweizerischen Dachverbände der Gemeinden, Städte und Berggebiete;
+- d. die gesamtschweizerischen Dachverbände der Wirtschaft;
+- e.[^7] die im Einzelfall interessierten ausserparlamentarischen Kommissionen und weiteren Kreise.
 
-Verordnungen und anderen Vorhaben, die von grosser politischer, finanzieller, wirtschaftlicher, ökologischer, sozialer oder kultureller Tragweite sind;
+<sup>3</sup> Die Bundeskanzlei führt die Liste der Vernehmlassungsadressaten nach Absatz 2 Buchstaben a–d.
 
-e.
+###### Art. 5[^8] Eröffnung
 
-Verordnungen und anderen Vorhaben, die nicht unter Buchstabe d fallen,
-aber einzelne oder alle Kantone in erheblichem Mass betreffen oder in
-erheblichem Mass ausserhalb der Bundesverwaltung vollzogen werden.
+<sup>1</sup>
 
-2 Eine Vernehmlassung kann auch bei Vorhaben durchgeführt werden, die keine der
+Vernehmlassungsverfahren zu Vorhaben, die von der Bundesverwaltung ausgehen, werden eröffnet:
 
-Voraussetzungen nach Absatz 1 erfüllen.
-Art. 3a5
+- a. vom Bundesrat bei Vorhaben nach Artikel 3 Absatz 1;
+- b. vom zuständigen Departement oder von der Bundeskanzlei bei Vorhaben nach Artikel 3 Absatz 2;
+- c. von der zuständigen Einheit der zentralen oder der dezentralen Bundesverwaltung, wenn sie zur Rechtsetzung befugt ist.
 
-Verzicht auf ein Vernehmlassungsverfahren
+<sup>2</sup> Vernehmlassungsverfahren zu Vorhaben, die von der Bundesversammlung ausgehen, werden von der zuständigen parlamentarischen Kommission eröffnet.
 
-1 Auf ein Vernehmlassungsverfahren kann verzichtet werden, wenn:
+<sup>3</sup> Die Bundeskanzlei koordiniert die Vernehmlassungen. Sie gibt jede Eröffnung eines Vernehmlassungsverfahrens öffentlich bekannt und gibt dabei die Vernehmlassungsfrist und die Stelle für den Bezug der Vernehmlassungsunterlagen an.
 
-a.
+###### Art. 6[^9] Durchführung
 
-das Vorhaben vorwiegend die Organisation oder das Verfahren von Bundesbehörden oder die Verteilung der Zuständigkeiten zwischen Bundesbehörden betrifft; oder
+<sup>1</sup> Die für die Eröffnung der Vernehmlassung zuständige Behörde bereitet das Vernehmlassungsverfahren vor, führt es durch, stellt die Vernehmlassungsergebnisse zusammen und wertet sie aus. Eröffnet der Bundesrat eine Vernehmlassung, so erfüllt diese Aufgaben das zuständige Departement.
 
-b.
+<sup>2</sup> Parlamentarische Kommissionen können für die Vorbereitung der Vernehmlassungen und für die Zusammenstellung der Ergebnisse Dienststellen der Bundesverwaltung beiziehen.
 
-keine neuen Erkenntnisse zu erwarten sind, weil die Positionen der interessierten Kreise bekannt sind, insbesondere weil über den Gegenstand des
-Vorhabens bereits eine Vernehmlassung durchgeführt worden ist.
+###### Art. 6a[^10] Anforderungen an die Erläuterung des Vorhabens
 
-2 Der Verzicht auf ein Vernehmlassungsverfahren muss sachlich begründet werden.
+Für die Erläuterung des Vorhabens gelten die Anforderungen an die Botschaften des Bundesrates nach Artikel 141 Absatz 2 des Parlamentsgesetzes vom 13. Dezember 2002[^11] sinngemäss.
 
-Art. 4
+###### Art. 7[^12] Form und Frist
 
-Teilnahme
+<sup>1</sup> Die Vernehmlassungsunterlagen werden in Papierform oder in elektronischer Form zur Verfügung gestellt. Der Bundesrat kann vorsehen, dass Vernehmlassungen ausschliesslich elektronisch durchgeführt werden, wenn die nötigen technischen Voraussetzungen gegeben sind.
 
-1 Jede Person und jede Organisation kann sich an einem Vernehmlassungsverfahren
+<sup>2</sup> Die für die Durchführung des Vernehmlassungsverfahrens zuständige Behörde kann die interessierten Kreise zusätzlich zu Sitzungen einladen. Diese sind zu protokollieren.
 
-beteiligen und eine Stellungnahme einreichen.
-2 Zur Stellungnahme eingeladen werden:
+<sup>3</sup>
 
-a.6 die Kantonsregierungen;
-b.
+Die Vernehmlassungsfrist beträgt mindestens drei Monate. Sie wird unter Berücksichtigung von Ferien- und Feiertagen sowie von Inhalt und Umfang der Vorlage angemessen verlängert. Die Mindestfrist verlängert sich bei einer Vernehmlassung:
 
-die in der Bundesversammlung vertretenen politischen Parteien;
+- a. welche die Zeit vom 15. Juli bis zum 15. August umfasst: um drei Wochen;
+- b. welche die Zeit von Weihnachten und Neujahr umfasst: um zwei Wochen;
+- c. welche die Ostertage umfasst: um eine Woche.
 
-c.
+<sup>4</sup> Duldet das Vorhaben keinen Aufschub, so kann die Frist ausnahmsweise verkürzt werden. Die Dringlichkeit ist gegenüber den Vernehmlassungsadressaten sachlich zu begründen.
 
-die gesamtschweizerischen Dachverbände der Gemeinden, Städte und Berggebiete;
+###### Art. 8 Behandlung der Stellungnahmen
 
-d.
+<sup>1</sup> Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
 
-die gesamtschweizerischen Dachverbände der Wirtschaft;
+<sup>2</sup> Die Ergebnisse der Vernehmlassung werden in einem Bericht zusammengefasst.[^13]
 
-e.7 die im Einzelfall interessierten ausserparlamentarischen Kommissionen und
-weiteren Kreise.
-3 Die Bundeskanzlei führt die Liste der Vernehmlassungsadressaten nach Absatz 2
+###### Art. 9 Öffentlichkeit
 
-Buchstaben a–d.
+<sup>1</sup>
 
-5
-6
-7
+Öffentlich zugänglich sind:
 
-2
+- a. die Vernehmlassungsunterlagen sowie alle Dokumente, Stellungnahmen oder Gutachten, die im erläuternden Bericht erwähnt werden;
+- b. nach Ablauf der Vernehmlassungsfrist: die Stellungnahmen und gegebenenfalls das Protokoll der Sitzungen nach Artikel 7 Absatz 2;
+- c. nach der Kenntnisnahme durch die eröffnende Behörde: der Ergebnisbericht (Art. 8 Abs. 2).[^14]
 
-Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
+<sup>2</sup> Die Stellungnahmen werden durch Gewährung der Einsichtnahme, Abgabe von Kopien oder Veröffentlichung in elektronischer Form zugänglich gemacht und können zu diesem Zweck technisch aufbereitet werden.
 
-Vernehmlassungsgesetz
+<sup>3</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^15] findet keine Anwendung.
 
-172.061
+###### Art. 10[^16]
 
-Eröffnung
-
-Art. 58
-
-1 Vernehmlassungsverfahren zu Vorhaben, die von der Bundesverwaltung ausgehen,
-
-werden eröffnet:
-a.
-
-vom Bundesrat bei Vorhaben nach Artikel 3 Absatz 1;
-
-b.
-
-vom zuständigen Departement oder von der Bundeskanzlei bei Vorhaben
-nach Artikel 3 Absatz 2;
-
-c.
-
-von der zuständigen Einheit der zentralen oder der dezentralen Bundesverwaltung, wenn sie zur Rechtsetzung befugt ist.
-
-2 Vernehmlassungsverfahren zu Vorhaben, die von der Bundesversammlung aus-
-
-gehen, werden von der zuständigen parlamentarischen Kommission eröffnet.
-3 Die Bundeskanzlei koordiniert die Vernehmlassungen. Sie gibt jede Eröffnung
-
-eines Vernehmlassungsverfahrens öffentlich bekannt und gibt dabei die Vernehmlassungsfrist und die Stelle für den Bezug der Vernehmlassungsunterlagen an.
-Art. 69
-
-Durchführung
-
-1 Die für die Eröffnung der Vernehmlassung zuständige Behörde bereitet das Ver-
-
-nehmlassungsverfahren vor, führt es durch, stellt die Vernehmlassungsergebnisse
-zusammen und wertet sie aus. Eröffnet der Bundesrat eine Vernehmlassung, so
-erfüllt diese Aufgaben das zuständige Departement.
-2 Parlamentarische
-
-Kommissionen können für die Vorbereitung der Vernehmlassungen und für die Zusammenstellung der Ergebnisse Dienststellen der Bundesverwaltung beiziehen.
-Art. 710
-
-Form und Frist
-
-1 Die Vernehmlassungsunterlagen werden in Papierform oder in elektronischer Form
-
-zur Verfügung gestellt. Der Bundesrat kann vorsehen, dass Vernehmlassungen
-ausschliesslich elektronisch durchgeführt werden, wenn die nötigen technischen
-Voraussetzungen gegeben sind.
-2 Die
-
-für die Durchführung des Vernehmlassungsverfahrens zuständige Behörde
-kann die interessierten Kreise zusätzlich zu Sitzungen einladen. Diese sind zu protokollieren.
-
-3 Die Vernehmlassungsfrist beträgt mindestens drei Monate. Sie wird unter Berück-
-
-sichtigung von Ferien- und Feiertagen sowie von Inhalt und Umfang der Vorlage
-angemessen verlängert. Die Mindestfrist verlängert sich bei einer Vernehmlassung:
-
-8
-9
-10
-
-a.
-
-welche die Zeit vom 15. Juli bis zum 15. August umfasst: um drei Wochen;
-
-b.
-
-welche die Zeit von Weihnachten und Neujahr umfasst: um zwei Wochen;
-
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-
-3
-
-172.061
-c.
-
-Bundesrat und Bundesverwaltung
-
-welche die Ostertage umfasst: um eine Woche.
-
-4 Duldet das Vorhaben keinen Aufschub, so kann die Frist ausnahmsweise verkürzt
-
-werden. Die Dringlichkeit ist gegenüber den Vernehmlassungsadressaten sachlich zu
-begründen.
-Art. 8
-
-Behandlung der Stellungnahmen
-
-1 Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
-2 Die Ergebnisse der Vernehmlassung werden in einem Bericht zusammengefasst.11
-
-Art. 9
-
-Öffentlichkeit
-
-1 Öffentlich zugänglich sind:
-
-a.
-
-die Vernehmlassungsunterlagen sowie alle Dokumente, Stellungnahmen oder Gutachten, die im erläuternden Bericht erwähnt werden;
-
-b.
-
-nach Ablauf der Vernehmlassungsfrist: die Stellungnahmen und gegebenenfalls das Protokoll der Sitzungen nach Artikel 7 Absatz 2;
-
-c.
-
-nach der Kenntnisnahme durch die eröffnende Behörde: der Ergebnisbericht
-(Art. 8 Abs. 2).12
-
-2 Die Stellungnahmen werden durch Gewährung der Einsichtnahme, Abgabe von
-
-Kopien oder Veröffentlichung in elektronischer Form zugänglich gemacht und
-können zu diesem Zweck technisch aufbereitet werden.
-3 Das Öffentlichkeitsgesetz vom 17. Dezember 200413 findet keine Anwendung.
-
-Art. 1014
-Art. 11
-
-Ausführungsbestimmungen
+###### Art. 11 Ausführungsbestimmungen
 
 Der Bundesrat regelt in einer Verordnung die Einzelheiten, namentlich:
 
-11
-12
-13
-14
+- a. die Planung und die Koordination der einzelnen Vernehmlassungsverfahren;
+- b. den Inhalt der Vernehmlassungsunterlagen, deren Bereitstellung und Abgabe;
+- c. die Durchführung des Vernehmlassungsverfahrens in elektronischer Form;
+- d. die Behandlung der eingereichten Stellungnahmen, namentlich deren Auswertung, technische Aufbereitung, Veröffentlichung und Archivierung.
 
-4
-
-a.
-
-die Planung und die Koordination der einzelnen Vernehmlassungsverfahren;
-
-b.
-
-den Inhalt der Vernehmlassungsunterlagen, deren Bereitstellung und Abgabe;
-
-c.
-
-die Durchführung des Vernehmlassungsverfahrens in elektronischer Form;
-
-d.
-
-die Behandlung der eingereichten Stellungnahmen, namentlich deren Auswertung, technische Aufbereitung, Veröffentlichung und Archivierung.
-
-Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-SR 152.3
-Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. April 2016
-(AS 2016 925; BBl 2013 8875).
-
-Vernehmlassungsgesetz
-
-Art. 12
-
-172.061
-
-Änderung bisherigen Rechts
+###### Art. 12 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…15
-Art. 13
 
-Referendum und Inkrafttreten
+…[^17]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+###### Art. 13 Referendum und Inkrafttreten
 
-Datum des Inkrafttretens: 1. September 200516
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-15
-16
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Die Änderungen können unter AS 2005 4099 konsultiert werden.
-BRB vom 17. August 2005
+Datum des Inkrafttretens: 1. September 2005[^18]
 
-5
-
-172.061
-
-6
-
-Bundesrat und Bundesverwaltung
+[^1]: SR 101
+[^2]: BBl 2004 533
+[^3]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^4]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^5]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^6]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^7]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^8]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^9]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^10]: Eingefügt durch Ziff. II 2 des BG vom 15. Juni 2018 (Verschiedene Änderungen des Parlamentsrechts), in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^11]: SR 171.10
+[^12]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^13]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^14]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^15]: SR 152.3
+[^16]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. April 2016 (AS 2016 925; BBl 2013 8875).
+[^17]: Die Änderungen können unter AS 2005 4099 konsultiert werden.
+[^18]: BRB vom 17. August 2005
