@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2018-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20180904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20180904-de-pdf-a.pdf"
+version: "2018-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20181127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20181127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzverordnung
 455.1
 
 (TSchV)
-vom 23. April 2008 (Stand am 4. September 2018)
+vom 23. April 2008 (Stand am 27. November 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Tierschutzgesetz vom 16. Dezember 20051 (TSchG)
@@ -5479,14 +5479,12 @@ bungspflicht nach Artikel 21 TSchG unterliegen, in einem Zustand der Empfindungs
 3 Verzögert sich die Entblutung betäubter Tiere, so ist das Betäuben weiterer Tiere
 
 unverzüglich einzustellen.
-4 Nach dem Entblutungsschnitt dürfen weitere Schlachtarbeiten an einem Tier erst
 
-durchgeführt werden, wenn es tot ist.
-5 Fische können nach der Betäubung ausgenommen statt entblutet werden.
 176
 
 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
+(AS 2018 573). Die Berichtigung vom 27. Nov. 2018 betrifft nur den französischen Text
+(AS 2018 4283).
 177 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
 178 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
@@ -5497,6 +5495,11 @@ Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 455.1
 
 Schutz von Natur, Landschaft und Tieren
+
+4 Nach dem Entblutungsschnitt dürfen weitere Schlachtarbeiten an einem Tier erst
+
+durchgeführt werden, wenn es tot ist.
+5 Fische können nach der Betäubung ausgenommen statt entblutet werden.
 
 2. Abschnitt:
 Verantwortlichkeiten bei der Schlachtung und Umgang mit den Tieren
@@ -5556,10 +5559,6 @@ Anlieferung
 
 die amtliche Tierärztin oder der amtliche Tierarzt bei der Anlieferung den Pflege- und Gesundheitszustand der Tiere. Dabei sind auch die Besatzdichten in den
 Transportfahrzeugen und deren Ausstattung zu kontrollieren.
-2 In Betrieben, in denen während der Anlieferungszeiten in der Regel keine amtliche
-
-Tierärztin oder kein amtlicher Tierarzt anwesend ist, erfolgen die Untersuchung und
-die Kontrolle durch die vom Schlachtbetrieb für die Tierannahme beauftragte Person.
 
 179
 
@@ -5574,6 +5573,10 @@ Tierschutzverordnung
 
 455.1
 
+2 In Betrieben, in denen während der Anlieferungszeiten in der Regel keine amtliche
+
+Tierärztin oder kein amtlicher Tierarzt anwesend ist, erfolgen die Untersuchung und
+die Kontrolle durch die vom Schlachtbetrieb für die Tierannahme beauftragte Person.
 3 Die mit der Untersuchung und der Kontrolle betrauten Personen melden Wider-
 
 handlungen gegen die Tierschutzgesetzgebung der kantonalen Behörde.
@@ -5623,9 +5626,6 @@ Treiben
 treiben. Treibhilfen dürfen nur eingesetzt werden, wenn das getriebene Tier ausweichen kann.
 2 Der Einsatz von Elektrotreibern ist auf das absolut Notwendige zu beschränken.
 3 Treibgänge müssen ein schonendes Treiben der Tiere ermöglichen.
-4 Förderanlagen müssen so gestaltet sein und so betrieben werden, dass Schmerzen
-
-und Verletzungen vermieden werden.
 
 77
 
@@ -5633,6 +5633,9 @@ und Verletzungen vermieden werden.
 
 Schutz von Natur, Landschaft und Tieren
 
+4 Förderanlagen müssen so gestaltet sein und so betrieben werden, dass Schmerzen
+
+und Verletzungen vermieden werden.
 Art. 183–187181
 
 3. Abschnitt: Koordination der Kontrollaufgaben in
@@ -5662,11 +5665,6 @@ schonenden Umgang mit ihnen vorhanden sind.
 2 Die Aus- und Weiterbildung wird fachspezifisch nach Tierart oder Tiergruppe mit
 
 ähnlichen Ansprüchen an Haltung und Umgang vermittelt.
-Art. 190186
-
-Weiterbildungspflicht
-
-1 An mindestens vier Tagen innerhalb von vier Jahren müssen sich weiterbilden:
 
 181
 182
@@ -5674,17 +5672,8 @@ Weiterbildungspflicht
 
 184
 185
-186
 
 78
-
-a.
-
-Tierpflegerinnen und Tierpfleger;
-
-b.
-
-Tierschutzbeauftragte, Versuchsleiterinnen und -leiter, versuchsdurchführende Personen sowie Leiterinnen und Leiter von Versuchstierhaltungen;
 
 Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
 (AS 2018 573).
@@ -5697,14 +5686,26 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
 
 Tierschutzverordnung
 
-c.
+Art. 190186
 
 455.1
+
+Weiterbildungspflicht
+
+1 An mindestens vier Tagen innerhalb von vier Jahren müssen sich weiterbilden:
+
+a.
+
+Tierpflegerinnen und Tierpfleger;
+
+b.
+
+Tierschutzbeauftragte, Versuchsleiterinnen und -leiter, versuchsdurchführende Personen sowie Leiterinnen und Leiter von Versuchstierhaltungen;
+
+c.
 
 Personen, die vom BLV anerkannte Ausbildungen für Tierhalterinnen und
 Tierhalter anbieten;
@@ -5750,25 +5751,20 @@ lassen, wenn sie Mängel im Umgang mit Hunden festgestellt hat.
 
 Betriebe oder der Tierhalterinnen und Tierhalter.190
 
-2. Abschnitt: Ausbildungstypen und Berufsrichtungen
-Art. 192
-
-Ausbildungstypen
-
-1 Als anerkannte Ausbildungen im Sinne dieser Verordnung gelten:
-
-a.191 eine fachspezifische Berufs- oder Hochschulausbildung;
+186
 187
 188
+189
+190
 
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 Berichtigung vom 20. März 2018 (AS 2018 1171).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
-189 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
-190 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-191 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
 
 79
@@ -5777,6 +5773,14 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 
 Schutz von Natur, Landschaft und Tieren
 
+2. Abschnitt: Ausbildungstypen und Berufsrichtungen
+Art. 192
+
+Ausbildungstypen
+
+1 Als anerkannte Ausbildungen im Sinne dieser Verordnung gelten:
+
+a.191 eine fachspezifische Berufs- oder Hochschulausbildung;
 b.
 
 eine vom BLV anerkannte fachspezifische berufsunabhängige Ausbildung;
@@ -5824,12 +5828,26 @@ Landwirtschaftliche Berufe
 
 1 Als landwirtschaftliche Ausbildung im Sinne dieser Verordnung gelten:
 
-192
-
 a.
+
+191
 
 eine berufliche Grundbildung aus dem Berufsfeld «Landwirtschaft und deren Berufe» mit einem eidgenössischen Berufsattest nach Artikel 37 BBG194
 oder einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG;
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+192 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+193 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+194 SR 412.10
+
+80
+
+Tierschutzverordnung
+
+455.1
 
 b.
 
@@ -5842,18 +5860,6 @@ eine Fachhochschul- oder Hochschulausbildung in den Berufen nach Buchstabe a;
 d.
 
 eine gleichwertige Ausbildung in einem landwirtschaftlichen Spezialberuf.
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-193 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-194 SR 412.10
-
-80
-
-Tierschutzverordnung
-
-455.1
 
 2 Der beruflichen Grundbildung nach Absatz 1 Buchstabe a gleichgestellt ist eine
 
@@ -5898,26 +5904,14 @@ Fachausweis nach Artikel 42 BBG199;
 b.200 die Ausbildung als Fischereiaufseherin oder Fischereiaufseher mit eidgenössischem Fachausweis nach Artikel 42 BBG;
 c.
 
-eine gleichwertige, von der zuständigen kantonalen Stelle bestätigte Ausbildung oder praktische Erfahrung von mindestens drei Jahren.
-
-Art. 197
-
-Fachspezifische berufsunabhängige Ausbildung
-
-1 Die Ausbildung nach Artikel 192 Absatz 1 Buchstabe b vermittelt Fachkenntnisse
-
-und praktische Fähigkeiten, die für die tiergerechte Haltung eines Tieres, seine
-verantwortungsvolle Nutzung und Zucht und den schonenden Umgang mit ihm
-erforderlich sind.
-2 Die Ausbildung umfasst einen theoretischen und einen praktischen Teil. Der prak-
-
-tische Teil muss genügend Übungen beinhalten.
 195
 196
 197
 198
 199
 200
+
+eine gleichwertige, von der zuständigen kantonalen Stelle bestätigte Ausbildung oder praktische Erfahrung von mindestens drei Jahren.
 
 SR 412.10
 [AS 1986 1511. AS 2008 4303 Art. 70]. Siehe heute: die V des EDI vom 5. Sept. 2008
@@ -5930,9 +5924,20 @@ Die Berichtigung vom 4. Sept. 2018 betrifft nur den italienischen Text (AS 2018 
 81
 
 455.1
+Art. 197
 
 Schutz von Natur, Landschaft und Tieren
 
+Fachspezifische berufsunabhängige Ausbildung
+
+1 Die Ausbildung nach Artikel 192 Absatz 1 Buchstabe b vermittelt Fachkenntnisse
+
+und praktische Fähigkeiten, die für die tiergerechte Haltung eines Tieres, seine
+verantwortungsvolle Nutzung und Zucht und den schonenden Umgang mit ihm
+erforderlich sind.
+2 Die Ausbildung umfasst einen theoretischen und einen praktischen Teil. Der prak-
+
+tische Teil muss genügend Übungen beinhalten.
 3 Das EDI regelt Lernziele, Form, Inhalt und Umfang des theoretischen und des
 
 praktischen Teils der Ausbildung.
@@ -5966,7 +5971,22 @@ anerkennen, wenn die betreffende Person nachweislich über vergleichbare Kenntni
 verfügt. Sie kann bei Bedarf diese Personen verpflichten, eine ergänzende Ausbildung zu absolvieren.
 4 Die kantonale Behörde anerkennt die Weiterbildung im Tierversuchsbereich.203
 
+201
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+202 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+203 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+82
+
+Tierschutzverordnung
+
 Art. 200
+
+455.1
 
 Anerkennungskriterien und Anerkennungsverfahren
 
@@ -5976,26 +5996,7 @@ ses nach Artikel 198 Absatz 2 muss dem BLV zusammen mit der Dokumentation
 und dem Stundenplan in elektronischer Form zugestellt werden.204
 2 Die Dokumentation muss Angaben über Lernziele, Form, Inhalt und Umfang der
 
-Ausbildung sowie über die Ausbildung und Berufserfahrung der Lehrkräfte enthal-
-
-201
-
-Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-202 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-203 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-204 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-
-82
-
-Tierschutzverordnung
-
-455.1
-
-ten. Für Ausbildungen nach Artikel 197 muss sie zudem Angaben über die Prüfung
+Ausbildung sowie über die Ausbildung und Berufserfahrung der Lehrkräfte enthalten. Für Ausbildungen nach Artikel 197 muss sie zudem Angaben über die Prüfung
 enthalten.205
 3 Die Anerkennung wird auf fünf Jahre befristet.
 4 Die Anerkennung kann vom BLV widerrufen werden, wenn die Durchführung
@@ -6025,28 +6026,20 @@ der Ausübung einer Tätigkeit, für die diese Verordnung eine Ausbildung nach
 Artikel 192 Absatz 1 oder einen spezifischen Abschluss vorsieht, anerkennen lassen:
 a.
 
-vom Staatssekretariat für Bildung, Forschung und Innovation für einen eidgenössischen Abschluss gemäss BBG210 oder einen Abschluss gemäss dem
-Hochschulförderungs- und Koordinationsgesetz vom 30. September 2011211;
-
-b.
-
-von der zuständigen Behörde für andere Abschlüsse.212
-
-3 Für Personen, die sich auf Anhang III des Abkommens vom 21. Juni 1999213
-
-zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen
-Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder
-Anhang K des Übereinkommens vom 4. Januar 1960214 zur Errichtung der Europäi205
+204
+205
 206
 207
 208
 209
 210
 211
-212
-213
-214
 
+vom Staatssekretariat für Bildung, Forschung und Innovation für einen eidgenössischen Abschluss gemäss BBG210 oder einen Abschluss gemäss dem
+Hochschulförderungs- und Koordinationsgesetz vom 30. September 2011211;
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
@@ -6059,18 +6052,21 @@ Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
 SR 412.10
 SR 414.20
-Die Liste der zuständigen Behörden findet sich unter: www.sbfi.admin.ch > Bildung >
-Anerkennung ausländischer Diplome.
-SR 0.142.112.681
-SR 0.632.31
 
 83
 
 455.1
+b.
 
 Schutz von Natur, Landschaft und Tieren
 
-schen Freihandelsassoziation (EFTA) berufen können, bleiben die Bestimmungen
+von der zuständigen Behörde für andere Abschlüsse.212
+
+3 Für Personen, die sich auf Anhang III des Abkommens vom 21. Juni 1999213
+
+zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen
+Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder
+Anhang K des Übereinkommens vom 4. Januar 1960214 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) berufen können, bleiben die Bestimmungen
 des Bundesgesetzes vom 14. Dezember 2012215 über die Meldepflicht und die
 Nachprüfung der Berufsqualifikation von Dienstleistungserbringerinnen und erbringern in reglementierten Berufen vorbehalten.
 Art. 201216
@@ -6095,6 +6091,29 @@ Prüfung
 1 Die Ausbildungen nach Artikel 197 sind mit einer Prüfung abzuschliessen.217
 2 Das EDI erlässt die Prüfungsvorschriften.
 
+212
+213
+214
+215
+216
+217
+
+84
+
+Die Liste der zuständigen Behörden findet sich unter: www.sbfi.admin.ch > Bildung >
+Anerkennung ausländischer Diplome.
+SR 0.142.112.681
+SR 0.632.31
+SR 935.01
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+Tierschutzverordnung
+
+455.1
+
 4. Abschnitt:
 Anforderungen an die Ausbilderinnen und Ausbilder
 im Bereich Tierhaltung
@@ -6111,20 +6130,8 @@ einer Prüfung abzuschliessen. Das EDI erlässt die Prüfungsvorschriften.
 
 wenn sie zusätzlich zu den Anforderungen nach Artikel 197 folgende Inhalte vermitteln:
 a.
-215
-216
 
 didaktisches und rechtliches Grundwissen;
-
-SR 935.01
-Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-217 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-
-84
-
-Tierschutzverordnung
 
 b.
 
@@ -6133,8 +6140,6 @@ Grundlagen der Erwachsenenbildung;
 c.
 
 Kursorganisation.
-
-455.1
 
 3 Die Ausbildung muss bei einer Organisation nach Artikel 205 absolviert werden.
 
@@ -6168,6 +6173,22 @@ die Ausbildung qualifizierten Lehrkräfte verfügt und über ein gültiges Zerti
 2 Die Zertifizierung nach Absatz 1 Buchstabe c muss von einer nach der Akkreditie-
 
 rungs- und Bezeichnungsverordnung vom 17. Juni 1996221 akkreditierten Zertifizierungsstelle für Managementsysteme erteilt worden sein.
+218
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+219 Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+220 Die aufgeführte Norm kann eingesehen und bezogen werden bei der Geschäftsstelle
+eduQua, Oerlikonerstrasse 38, 8057 Zürich.
+221 SR 946.512
+
+85
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 Art. 206
 
 Anforderungen an Praktikumsbetriebe
@@ -6181,28 +6202,6 @@ muss über die erforderliche Qualifikation zur Betreuung des Bestandes verfügen
 2 Der Praktikant oder die Praktikantin muss direkt durch die für die Betreuung der
 
 Tiere verantwortliche Person angewiesen werden.
-
-218
-219
-220
-221
-222
-
-Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-Die aufgeführte Norm kann eingesehen und bezogen werden bei der Geschäftsstelle
-eduQua, Oerlikonerstrasse 38, 8057 Zürich.
-SR 946.512
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-85
-
-455.1
-
-Schutz von Natur, Landschaft und Tieren
 
 9a. Kapitel:223 Widerhandlungen
 Art. 206a
@@ -6231,6 +6230,8 @@ und 4);
 dbis.224
 kommt;
 
+222
+
 den Informationspflichten nach Artikel 76a Absatz 1 nicht nach-
 
 e.
@@ -6255,18 +6256,9 @@ i.
 als Ausbildnerin oder Ausbildner die Anforderungen nicht erfüllt (Art. 203
 und 204).
 
-10. Kapitel: Verwaltungsaufgaben und Vollzug
-1. Abschnitt: Aufgaben des BLV
-Art. 207
-
-Forschung
-
-Das BLV beschafft die wissenschaftlichen Grundlagen für die Vorgaben und Empfehlungen zur tiergerechten Haltung und zum schonenden Umgang mit Tieren. Es
-kann externe Fachleute und Institute damit betrauen.
-
-223
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+223 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 224 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
@@ -6275,9 +6267,17 @@ Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Tierschutzverordnung
 
-Art. 208
-
 455.1
+
+10. Kapitel: Verwaltungsaufgaben und Vollzug
+1. Abschnitt: Aufgaben des BLV
+Art. 207
+
+Forschung
+
+Das BLV beschafft die wissenschaftlichen Grundlagen für die Vorgaben und Empfehlungen zur tiergerechten Haltung und zum schonenden Umgang mit Tieren. Es
+kann externe Fachleute und Institute damit betrauen.
+Art. 208
 
 Aufsicht, Ausbildung und Information
 
@@ -6316,6 +6316,24 @@ a.
 
 verantwortliche Person und deren Wohn- oder Geschäftssitz;
 
+225
+226
+
+SR 916.408
+Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+227 Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 573).
+228 Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch
+Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+229 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+87
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
+
 b.
 
 Adresse und Zweck der Tierhaltung;
@@ -6339,24 +6357,6 @@ Bestand und Ausbildung des Betreuungspersonals;
 g.
 
 bei Werbung: Art und Dauer der Verwendung der Tiere;
-
-225
-226
-
-SR 916.408
-Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-227 Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018
-(AS 2018 573).
-228 Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch
-Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-229 Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
-
-87
-
-455.1
-
-Schutz von Natur, Landschaft und Tieren
 
 h.
 
@@ -6404,15 +6404,6 @@ Betrag richtet sich nach Art und Zahl der Tiere.
 2 Mit der Kaution können Kosten für Massnahmen gedeckt werden, die der Kanton
 
 nach Artikel 24 TSchG treffen muss.
-Art. 212
-
-Verweigerung und Entzug von Bewilligungen
-
-1 Bewilligungen können verweigert oder entzogen werden, wenn die Inhaberin oder
-
-der Inhaber die Vorschriften über den Tierschutz und den Artenschutz oder die
-tierseuchenrechtlichen Vorschriften wiederholt verletzt hat oder einer behördlichen
-Anordnung nicht gefolgt ist.
 
 230
 231
@@ -6426,8 +6417,17 @@ Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan.
 
 Tierschutzverordnung
 
+Art. 212
+
 455.1
 
+Verweigerung und Entzug von Bewilligungen
+
+1 Bewilligungen können verweigert oder entzogen werden, wenn die Inhaberin oder
+
+der Inhaber die Vorschriften über den Tierschutz und den Artenschutz oder die
+tierseuchenrechtlichen Vorschriften wiederholt verletzt hat oder einer behördlichen
+Anordnung nicht gefolgt ist.
 2 Die Bewilligungsbehörde entzieht eine Bewilligung, wenn die grundlegenden Vor-
 
 aussetzungen dafür nicht mehr erfüllt sind oder die Bedingungen und Auflagen trotz
@@ -6460,34 +6460,17 @@ Landwirtschaftliche Tierhaltungen
 
 Alpakas, Equiden, Schweine, Ziegen, Schafe, Kaninchen und Hausgeflügel gehalten
 werden, kontrolliert werden.
-2 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
-
-nung vom 16. Dezember 2016236 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 2013237 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.238
-3 Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BLV einen Bericht
-
-über ihre Kontrolltätigkeit und über die Massnahmen, die sie getroffen hat.
 
 232
-
-233
-234
-235
-236
-237
-238
 
 Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den
 öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom
 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+233 Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+234 Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5001).
-Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
+235 Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-SR 817.032
-SR 910.15
-Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
-(AS 2017 339).
 
 89
 
@@ -6495,6 +6478,12 @@ Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Dez. 2016 über den nationalen Ko
 
 Schutz von Natur, Landschaft und Tieren
 
+2 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
+
+nung vom 16. Dezember 2016236 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 2013237 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.238
+3 Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BLV einen Bericht
+
+über ihre Kontrolltätigkeit und über die Massnahmen, die sie getroffen hat.
 4 Die zuständigen kantonalen Behörden sorgen dafür, dass die Ergebnisse der amt-
 
 lichen Kontrollen in Nutztierbeständen in das Informationssystem für Kontrolldaten
@@ -6527,13 +6516,10 @@ Heimtierhaltungen und -zuchten, Tierheime244
 
 einmal jährlich. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens drei Jahre verlängert
 werden. Tierbörsen, Tierausstellungen und Kleintiermärkte, an denen mit Tieren
-gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.245
-2 Die
 
-kantonale Fachstelle veranlasst, dass die gewerbsmässigen Tierhaltungen,
-Tierzuchten und Tierheime alle zwei Jahre unangemeldet kontrolliert werden. Haben
-zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das
-Kontrollintervall auf höchstens fünf Jahre verlängert werden.
+236
+237
+238
 
 239
 240
@@ -6541,10 +6527,13 @@ Kontrollintervall auf höchstens fünf Jahre verlängert werden.
 242
 243
 244
-245
 
 90
 
+SR 817.032
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
 SR 919.117.71
 Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
 Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
@@ -6553,14 +6542,19 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 573).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 573).
 
 Tierschutzverordnung
 
-Art. 216
-
 455.1
+
+gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.245
+2 Die
+
+kantonale Fachstelle veranlasst, dass die gewerbsmässigen Tierhaltungen,
+Tierzuchten und Tierheime alle zwei Jahre unangemeldet kontrolliert werden. Haben
+zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das
+Kontrollintervall auf höchstens fünf Jahre verlängert werden.
+Art. 216
 
 Versuchstierhaltungen und Tierversuche
 
@@ -6624,6 +6618,16 @@ Art. 218
 
 Zieht die kantonale Fachstelle für die Kontrollen private Dritte bei, so überprüft sie
 deren Kontrolltätigkeit stichprobenweise.
+245
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 573).
+
+91
+
+455.1
+
+Schutz von Natur, Landschaft und Tieren
 
 4. Abschnitt: Kantonale Gebühren
 Art. 219
@@ -6636,13 +6640,6 @@ a.
 Bewilligungen und Verfügungen, je nach Zeitaufwand
 
 100.– bis 5000.–
-91
-
-455.1
-
-Schutz von Natur, Landschaft und Tieren
-
-Fr.
 
 b.
 
@@ -6682,6 +6679,19 @@ eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Arti
 2 Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines
 
 Betriebs zur gewerbsmässigen Haltung von Equiden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.247
+246
+247
+
+92
+
+AS 2001 2063
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 565).
+
+Tierschutzverordnung
+
+455.1
+
 3 Die
 
 Ausbildungsanforderungen nach Artikel 132 an Versuchsleiterinnen oder
@@ -6691,22 +6701,7 @@ haben.
 
 4 …248
 
-246
-247
-
-AS 2001 2063
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
-(AS 2009 565).
-248 Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
-(AS 2016 4871).
-
-92
-
-Tierschutzverordnung
-
 Art. 223
-
-455.1
 
 Übergangsbestimmungen für Tierversuche
 
@@ -6759,22 +6754,24 @@ bei der gewerbsmässigen Klauenpflege für Rinder und Hufpflege für Equiden: na
 
 forderungen an die Haltung von Afrikanischen Straussen nach Anhang 2 Tabelle 2
 ab dem 1. Januar 2024 erfüllen.
-4 Transportabteile in Aufbauten von Tiertransportfahrzeugen, die am 1. September
+248
 
-2010 in Verkehr waren, müssen den Anforderungen bezüglich der Mindesthöhen
-nach Anhang 4 ab dem 1. September 2020 entsprechen.
-
-249
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4871).
+249 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 
 93
 
 455.1
-Art. 225b250
 
 Schutz von Natur, Landschaft und Tieren
+
+4 Transportabteile in Aufbauten von Tiertransportfahrzeugen, die am 1. September
+
+2010 in Verkehr waren, müssen den Anforderungen bezüglich der Mindesthöhen
+nach Anhang 4 ab dem 1. September 2020 entsprechen.
+Art. 225b250
 
 Übergangsbestimmungen zur Änderung vom 10. Januar 2018
 

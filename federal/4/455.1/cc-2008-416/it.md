@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2018-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20180904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20180904-it-pdf-a.pdf"
+version: "2018-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20181127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20181127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 4 settembre 2018)
+del 23 aprile 2008 (Stato 27 novembre 2018)
 
 Il Consiglio federale svizzero,
 visto la legge federale del 16 dicembre 20051 sulla protezione degli animali (LPAn);
@@ -5451,11 +5451,11 @@ devono essere posizionati in modo tale che l’apparecchio possa essere applicat
 utilizzato senza difficoltà, con precisione e per la durata necessaria.
 3 Le attrezzature per immobilizzare gli animali non devono arrecare loro dolori o
 
-lesioni evitabili e devono garantire che gli animali destinati alla macellazione, eccettuato il pollame, siano storditi in piedi o in posizione eretta.
+lesioni evitabili e devono garantire che gli animali destinati alla macellazione, eccettuato il pollame, siano storditi in piedi o in posizione eretta.190
 4 Tranne in caso di macellazione rituale, il pollame deve essere stordito prima del
 
 dissanguamento.
-Art. 179c190
+Art. 179c191
 
 Apparecchi e impianti di stordimento
 
@@ -5469,7 +5469,7 @@ individuare ed eliminare immediatamente i difetti tecnici che causano errori.
 3 La manutenzione degli apparecchi e degli impianti di stordimento, il controllo del
 
 loro funzionamento e l’eliminazione dei difetti devono essere documentati.
-Art. 179d191
+Art. 179d192
 
 Dissanguamento
 
@@ -5492,8 +5492,10 @@ altre operazioni di macellazione se non dopo la morte dell’animale.
 189
 190
 191
+192
 
 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+La correzione del 27 nov. 2018 concerne soltanto il testo francese (RU 2018 4283).
 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 
@@ -5505,8 +5507,8 @@ Protezione della natura, del paesaggio e degli animali
 
 Sezione 2:
 Responsabilità al momento della macellazione e trattamento degli
-animali nei macelli192
-Art. 179e193
+animali nei macelli193
+Art. 179e194
 
 Responsabilità nel macello
 
@@ -5564,17 +5566,17 @@ attrezzature.
 2 Nelle aziende in cui in genere il veterinario ufficiale non è presente al momento
 
 della consegna degli animali, l’ispezione e il controllo sono effettuati da una persona
-incaricata dal macello194.
+incaricata dal macello195.
 3 Le persone incaricate dell’ispezione e del controllo notificano all’autorità canto-
 
 nale le violazioni alla legislazione sulla protezione degli animali.
 
-192
+193
 
 Originario prima dell’art. 180. Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore
 dal 1° mar. 2018 (RU 2018 573).
-193 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-194 Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
+194 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+195 Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
 
 76
@@ -5641,26 +5643,26 @@ dolori e ferite agli animali.
 
 Protezione della natura, del paesaggio e degli animali
 
-Art. 183 a 187195
+Art. 183 a 187196
 
-Sezione 3:196 Coordinamento dei compiti di controllo nei macelli197
+Sezione 3:197 Coordinamento dei compiti di controllo nei macelli198
 Art. 188
 1 I Cantoni disciplinano i compiti e le competenze dei veterinari ufficiali in materia
 
-di esecuzione della legislazione sulla protezione degli animali nei macelli198.
+di esecuzione della legislazione sulla protezione degli animali nei macelli199.
 2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
 
 degli animali da macello e il controllo delle carni secondo l’ordinanza del
-23 novembre 2005199 concernente la macellazione e il controllo delle carni.
+23 novembre 2005200 concernente la macellazione e il controllo delle carni.
 3 Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione
 
 degli animali nell’ambito della macellazione non sono riscossi emolumenti.
 
 Capitolo 9:
 Formazione e formazione continua in materia di detenzione di
-animali200
+animali201
 Sezione 1: Disposizioni generali
-Art. 189201
+Art. 189202
 
 Scopo della formazione e della formazione continua
 
@@ -5672,22 +5674,22 @@ e rispettoso degli stessi.
 
 conto delle specie o categorie animali con esigenze simili a livello di detenzione o
 trattamento.
-Art. 190202
+Art. 190203
 
 Obbligo di formazione continua
 
 1 Devono seguire corsi di formazione continua per almeno quattro giorni sull’arco di
 
 quattro anni:
-195
 196
 197
 198
 199
-
 200
+
 201
 202
+203
 
 78
 
@@ -5723,7 +5725,7 @@ c.
 
 le persone che offrono corsi di formazione per detentori di animali riconosciuti dall’USAV;
 
-d.203 gli impiegati del commercio al dettaglio nel commercio specializzato di
+d.204 gli impiegati del commercio al dettaglio nel commercio specializzato di
 animali con una formazione di cui all’articolo 197.
 2 Devono seguire un corso di formazione continua per almeno un giorno sull’arco di
 
@@ -5749,30 +5751,30 @@ della formazione continua.
 Art. 191
 
 Formazione e formazione continua ordinate dall’autorità
-cantonale204
+cantonale205
 
 1 Qualora vengano rilevate carenze a livello di alimentazione, accudimento o cura
 
 degli animali o altre violazioni alla legislazione sulla protezione degli animali,
 l’autorità cantonale può obbligare i detentori di animali, il personale o le aziende che
-accudiscono gli animali a seguire corsi di formazione o formazione continua.205
+accudiscono gli animali a seguire corsi di formazione o formazione continua.206
 2 L’autorità cantonale può obbligare i detentori di cani a frequentare corsi di educa-
 
 zione canina oppure verificare le conoscenze acquisite se ha accertato delle carenze
 nel modo di trattare il cane.
 3 I costi relativi alla formazione o alla formazione continua supplementare sono a
 
-carico delle aziende o dei detentori di animali.206
+carico delle aziende o dei detentori di animali.207
 
-203
 204
+205
 
 Correzione del 20 mar. 2018 (RU 2018 1171).
 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
-205 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
-(RU 2018 573).
 206 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 573).
+207 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
 
 79
@@ -5788,7 +5790,7 @@ Tipi di formazione
 
 1 Ai sensi della presente ordinanza si intendono per formazioni riconosciute:
 
-a.207 una formazione specialistica professionale o universitaria;
+a.208 una formazione specialistica professionale o universitaria;
 b.
 
 una formazione specialistica riconosciuta dall’USAV, non legata a una professione;
@@ -5826,13 +5828,13 @@ competenza.
 2 La formazione specialistica professionale o universitaria esonera dal consegui-
 
 mento di una formazione specialistica non legata a una professione; quest’ultima
-esonera dal conseguimento dell’attestato di competenza.208
+esonera dal conseguimento dell’attestato di competenza.209
 3 All’attestato di competenza di cui al capoverso 1 lettera c è equiparata la conferma
 ufficiale di un’esperienza almeno triennale con la specie animale in questione.
 4 L’USAV può prescrivere un formulario per l’attestazione della formazione richie-
 
 sta.
-Art. 194209
+Art. 194210
 
 Professioni agricole
 
@@ -5840,16 +5842,16 @@ Professioni agricole
 
 a.
 
-207
+208
 
 una formazione professionale di base nel campo professionale «agricoltura e
 professioni agricole» con un certificato federale di formazione pratica di cui
 
 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
-208 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+209 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
-209 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
+210 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
 
 80
@@ -5858,7 +5860,7 @@ Protezione degli animali. O
 
 455.1
 
-all’articolo 37 LFPr210 o un attestato federale di capacità di cui all’articolo
+all’articolo 37 LFPr211 o un attestato federale di capacità di cui all’articolo
 38 LFPr;
 b.
 
@@ -5895,34 +5897,34 @@ Ai sensi della presente ordinanza si intendono per guardiani di animali le perso
 titolari di:
 a.
 
-un attestato federale di capacità di cui all’articolo 38 LFPr211;
+un attestato federale di capacità di cui all’articolo 38 LFPr212;
 
 b.
 
-un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986212
+un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986213
 concernente l’ottenimento del certificato di capacità di guardiano d’animali;
 
 c.
 
-un certificato di capacità rilasciato dall’USAV prima del 1998213.
+un certificato di capacità rilasciato dall’USAV prima del 1998214.
 
 Art. 196
 
 Professioni legate alla pesca
 
 Rientrano nelle professioni legate alla pesca le formazioni seguenti:
-a.214 la formazione di pescatrice o pescatore professionista con attestato professionale federale di cui all’articolo 42 LFPr215;
-b.216 la formazione di guardapesca con attestato professionale federale di cui
+a.215 la formazione di pescatrice o pescatore professionista con attestato professionale federale di cui all’articolo 42 LFPr216;
+b.217 la formazione di guardapesca con attestato professionale federale di cui
 all’articolo 42 LFPr;
 c.
 
-210
 211
 212
 213
 214
 215
 216
+217
 
 una formazione equivalente confermata dall’ufficio cantonale competente o
 un’esperienza pratica di almeno tre anni.
@@ -5969,14 +5971,14 @@ della formazione.
 
 Sezione 3:
 Riconoscimento e organizzazione delle formazioni e delle formazioni
-continue217
+continue218
 Art. 199
 
 Riconoscimento da parte dell’USAV e dell’autorità cantonale
 
 1 L’USAV riconosce le formazioni di cui all’articolo 197 e i corsi di cui all’arti-
 
-colo 198 capoverso 2. Pubblica la lista delle formazioni riconosciute.218
+colo 198 capoverso 2. Pubblica la lista delle formazioni riconosciute.219
 2 Esso può affidare a organizzazioni esterne lo svolgimento o il controllo di qualità
 
 dei corsi di formazione e perfezionamento. Il capitolato d’oneri e i criteri di qualità
@@ -5985,15 +5987,15 @@ devono essere riportati nel mandato di prestazioni.
 quella richiesta se la persona in questione dimostra di possedere conoscenze e capacità equivalenti o di aver esercitato una professione con requisiti analoghi. Se necessario, può obbligare queste persone ad assolvere una formazione complementare.
 4 L’autorità cantonale riconosce la formazione continua nell’ambito della sperimen-
 
-tazione animale. 219
+tazione animale. 220
 
-217
+218
 
 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
-218 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
-(RU 2018 573).
 219 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 573).
+220 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
 
 82
@@ -6009,25 +6011,25 @@ Criteri e procedura di riconoscimento
 1 La domanda di riconoscimento di una formazione di cui all’articolo 197 o di un
 
 corso di cui all’articolo 198 capoverso 2 deve essere presentata all’USAV in forma
-elettronica corredata della documentazione e del piano di studio.220
+elettronica corredata della documentazione e del piano di studio.221
 2 La documentazione deve contenere dati sugli obiettivi di apprendimento, la forma,
 
 il contenuto e la durata della formazione nonché sulla formazione e l’esperienza
 professionale del personale docente. Per le formazioni di cui all’articolo 197 deve
-inoltre contenere dati sull’esame.221
+inoltre contenere dati sull’esame.222
 3 Il riconoscimento è limitato a cinque anni.
 4 Il riconoscimento può essere revocato dall’USAV se l’esecuzione non è conforme
 
 alla presente ordinanza o se differisce considerevolmente dalla documentazione
-presentata con la domanda di riconoscimento.222
+presentata con la domanda di riconoscimento.223
 5 Per la domanda di rinnovo del riconoscimento deve essere presentata la documen-
 
-tazione di cui al capoverso 2 e dimostrata la frequentazione della formazione continua di cui all’articolo 190 capoverso 1.223
+tazione di cui al capoverso 2 e dimostrata la frequentazione della formazione continua di cui all’articolo 190 capoverso 1.224
 6 L’USAV può vietare il rilascio degli attestati di formazione di cui all’articolo 193
 
 capoverso 1 lettere b e c alle persone che offrono le formazioni di cui all’articolo
-197 o i corsi di cui all’articolo 198 capoverso 2, se l’loro esecuzione è in contraddizione con la legislazione sulla protezione degli animali o se differisce considerevolmente dalla documentazione presentata con la domanda di riconoscimento.224
-Art. 200a225
+197 o i corsi di cui all’articolo 198 capoverso 2, se l’loro esecuzione è in contraddizione con la legislazione sulla protezione degli animali o se differisce considerevolmente dalla documentazione presentata con la domanda di riconoscimento.225
+Art. 200a226
 
 Riconoscimento di qualifiche estere
 
@@ -6041,7 +6043,6 @@ all’articolo 192 capoverso 1 o un diploma specifico devono far riconoscere il 
 diploma:
 a.
 
-220
 221
 222
 223
@@ -6049,10 +6050,11 @@ a.
 225
 226
 227
+228
 
 dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione per un
-diploma federale secondo la LFPr226 o un diploma secondo la legge federale
-del 30 settembre 2011227 sulla promozione e sul coordinamento del settore
+diploma federale secondo la LFPr227 o un diploma secondo la legge federale
+del 30 settembre 2011228 sulla promozione e sul coordinamento del settore
 universitario svizzero;
 
 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
@@ -6074,17 +6076,17 @@ b.
 
 Protezione della natura, del paesaggio e degli animali
 
-dall’autorità competente per altri diplomi228.
+dall’autorità competente per altri diplomi229.
 
 3 Per le persone che possono far valere l’allegato III dell’Accordo del 21 giugno
 
-1999229 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i
+1999230 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i
 suoi Stati membri, dall’altra, sulla libera circolazione delle persone oppure l’allegato
-K della Convenzione del 4 gennaio 1960230 istitutiva dell’Associazione europea di
+K della Convenzione del 4 gennaio 1960231 istitutiva dell’Associazione europea di
 libero scambio (AELS) rimangono salve le disposizioni della legge federale del
-14 dicembre 2012231 sull’obbligo di dichiarazione e sulla verifica delle qualifiche
+14 dicembre 2012232 sull’obbligo di dichiarazione e sulla verifica delle qualifiche
 professionali dei prestatori di servizi in professioni regolamentate.
-Art. 201232
+Art. 201233
 
 Organizzazione delle formazioni e delle formazioni continue
 specialistiche
@@ -6107,7 +6109,7 @@ Art. 202
 
 Esame
 
-1 Le formazioni di cui all’articolo 197 devono concludersi con un esame.233
+1 Le formazioni di cui all’articolo 197 devono concludersi con un esame.234
 2 Il DFI emana il regolamento d’esame.
 
 Sezione 4: Requisiti per i formatori dei detentori di animali
@@ -6119,12 +6121,12 @@ Formatori dei detentori di animali
 
 capoverso 1 lettera b o c sulla detenzione e il trattamento degli animali deve aver
 conseguito una formazione di cui all’articolo 197 e aver maturato almeno tre anni di
-228
 229
 230
 231
 232
 233
+234
 
 84
 
@@ -6143,7 +6145,7 @@ Protezione degli animali. O
 455.1
 
 esperienza con la specie animale in questione. La formazione deve concludersi con
-un esame. Il DFI emana il regolamento d’esame.234
+un esame. Il DFI emana il regolamento d’esame.235
 2 L’USAV riconosce i corsi per la formazione dei formatori qualora, oltre a soddi-
 
 sfare i requisiti di cui all’articolo 197, forniscano anche le conoscenze seguenti:
@@ -6169,7 +6171,7 @@ Formatori per gli interventi in anestesia
 Chiunque impartisce ai detentori di animali una formazione secondo l’articolo 32
 per eseguire interventi in anestesia deve essere titolare di un diploma in medicina
 veterinaria.
-Art. 205235
+Art. 205236
 
 Requisiti per i centri di formazione
 
@@ -6186,14 +6188,14 @@ un’organizzazione incaricata dal servizio specializzato cantonale;
 c.
 
 un’altra organizzazione che dimostri di avere il personale docente qualificato
-per impartire tale formazione e un certificato ISO 29990:2010236 oppure
-eduQua:2012237 valido o una certificazione equivalente per istituzioni che si
+per impartire tale formazione e un certificato ISO 29990:2010237 oppure
+eduQua:2012238 valido o una certificazione equivalente per istituzioni che si
 occupano di formazione degli adulti.
 
 2 La certificazione di cui al capoverso 1 lettera c deve essere stata rilasciata da un
 
 organismo di certificazione per i sistemi di gestione accreditato secondo l’ordinanza
-del 17 giugno 1996238 sull’accreditamento e sulla designazione.
+del 17 giugno 1996239 sull’accreditamento e sulla designazione.
 Art. 206
 
 Requisiti per le aziende in cui si svolgono periodi di pratica
@@ -6203,11 +6205,11 @@ Requisiti per le aziende in cui si svolgono periodi di pratica
 o di un perfezionamento secondo la presente ordinanza deve disporre di un effettivo
 di animali che corrisponda almeno, a livello di dimensioni e di specie animale, a
 
-234
 235
 236
 237
 238
+239
 
 Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 573).
@@ -6226,13 +6228,13 @@ RS 946.512
 Protezione della natura, del paesaggio e degli animali
 
 quello che il praticante intende accudire. La persona responsabile dell’azienda deve
-disporre della qualifica necessaria per l’accudimento di tale effettivo.239
+disporre della qualifica necessaria per l’accudimento di tale effettivo.240
 2 Il
 
 praticante deve ricevere istruzioni direttamente dalla persona responsabile
 dell’accudimento degli animali.
 
-Capitolo 9a:240 Infrazioni
+Capitolo 9a:241 Infrazioni
 Art. 206a
 Secondo l’articolo 28 capoverso 3 LPAn e se non è applicabile l’articolo 26 LPAn è
 punito chiunque, intenzionalmente o per negligenza:
@@ -6254,10 +6256,10 @@ d.
 impiega senza autorizzazione, a scopi terapeutici, apparecchi a scarica elettrica o che emettono segnali acustici molto sgradevoli per il cane oppure non
 rispetta i relativi obblighi di documentazione (art. 76 cpv. 3 e 4);
 
-dbis.241non adempie gli obblighi di informazione di cui all’articolo 76a capoverso
+dbis.242non adempie gli obblighi di informazione di cui all’articolo 76a capoverso
 1;
 
-239
+240
 
 e.
 
@@ -6285,8 +6287,8 @@ non soddisfa, in qualità di formatore, i requisiti previsti (art. 203 e 204).
 
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
-240 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-241 Introdotta dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+241 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+242 Introdotta dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 
 86
 
@@ -6321,12 +6323,12 @@ Ordinanze dell’Ufficio federale e sistema informatico centrale
 2 Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i
 
 risultati dei controlli ufficiali nel sistema dʼinformazione per i dati del servizio
-veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 2014242 concernente i sistemi dʼinformazione per il servizio
-veterinario pubblico.243
-3 e 4 ...244
-5 ...245
+veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 2014243 concernente i sistemi dʼinformazione per il servizio
+veterinario pubblico.244
+3 e 4 ...245
+5 ...246
 
-Art. 209a246
+Art. 209a247
 
 Modelli di formulario
 
@@ -6343,17 +6345,17 @@ b.
 
 l’indirizzo e lo scopo della detenzione di animali;
 
-242
 243
+244
 
 RS 916.408
 Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
 dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
 (RU 2014 1691).
-244 Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
-245 Introdotto dal n. I dell’O del 23 ott. 2013 (RU 2013 3709). Abrogato dal n. I dell’O del 10
+245 Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
+246 Introdotto dal n. I dell’O del 23 ott. 2013 (RU 2013 3709). Abrogato dal n. I dell’O del 10
 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
-246 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+247 Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 
 87
 
@@ -6415,9 +6417,9 @@ Organi esecutivi cantonali
 1 Il veterinario cantonale dirige il servizio specializzato cantonale.
 2 Il Cantone impiega persone in numero tale da assicurare un’esecuzione efficace.
 
-Le esigenze sono disciplinate dall’ordinanza del 16 novembre 2011247 concernente
+Le esigenze sono disciplinate dall’ordinanza del 16 novembre 2011248 concernente
 la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel
-settore veterinario pubblico.248
+settore veterinario pubblico.249
 Art. 211
 
 Cauzione
@@ -6430,8 +6432,8 @@ cauzione. L’importo è stabilito secondo la specie e il numero degli animali.
 
 deve prendere secondo l’articolo 24 LPAn.
 
-247
 248
+249
 
 88
 
@@ -6456,7 +6458,7 @@ sono più adempiuti oppure se, nonostante avvertimento, le condizioni e gli oner
 sono rispettati.
 3 Sono fatti salvi i provvedimenti di cui agli articoli 23 e 24 LPAn.
 
-Art. 212a249
+Art. 212a250
 
 Divieti di tenere animali
 
@@ -6466,8 +6468,8 @@ all’autorità del Cantone in cui la persona interessata ha il domicilio oppure
 sono tenuti o allevati gli animali.
 2 Le autorità cantonali competenti provvedono affinché i divieti di tenere animali
 
-secondo lʼarticolo 23 LPAn vengano inseriti in ASAN.250
-Art. 212b251
+secondo lʼarticolo 23 LPAn vengano inseriti in ASAN.251
+Art. 212b252
 
 Comunicazione di decisioni penali cantonali
 
@@ -6476,7 +6478,7 @@ abbandono del procedimento pronunciate in applicazione della legislazione sulla
 protezione degli animali.
 
 Sezione 3: Controlli
-Art. 213252
+Art. 213253
 
 Aziende agricole detentrici di animali
 
@@ -6485,18 +6487,18 @@ Aziende agricole detentrici di animali
 alpaca, equidi, suini, caprini, ovini, conigli e volatili domestici siano controllate.
 2 La frequenza e il coordinamento dei controlli sono disciplinati dall’ordinanza del
 
-16 dicembre 2016253 sul piano di controllo nazionale della catena alimentare e degli
-oggetti d’uso e dall’ordinanza del 23 ottobre 2013254 sul coordinamento dei controlli
-delle aziende agricole.255
-249
-
+16 dicembre 2016254 sul piano di controllo nazionale della catena alimentare e degli
+oggetti d’uso e dall’ordinanza del 23 ottobre 2013255 sul coordinamento dei controlli
+delle aziende agricole.256
 250
 
 251
+
 252
 253
 254
 255
+256
 
 Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per il
 Servizio veterinario pubblico (RU 2008 5589). Nuovo testo giusta il n. I dell’O del 23 ott.
@@ -6524,14 +6526,14 @@ dell’USAV, un rapporto sulla propria attività di controllo e sulle misure dis
 4 Le autorità cantonali competenti provvedono affinché i risultati dei controlli uffi-
 
 ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema
-dʼinformazione per i dati sui controlli (Acontrol) di cui agli articoli 6–9 dellʼordinanza del 23 ottobre 2013256 sui sistemi dʼinformazione nel campo
-dellʼagricoltura.257
+dʼinformazione per i dati sui controlli (Acontrol) di cui agli articoli 6–9 dellʼordinanza del 23 ottobre 2013257 sui sistemi dʼinformazione nel campo
+dellʼagricoltura.258
 5 Un’organizzazione privata può essere incaricata di svolgere controlli unicamente
 
-se è accreditata secondo la norma europea ISO/IEC 17020258 «Criteri generali per il
+se è accreditata secondo la norma europea ISO/IEC 17020259 «Criteri generali per il
 funzionamento dei vari tipi di organismi che effettuano attività di ispezione» e
-secondo l’ordinanza del 17 giugno 1996259 sull’accreditamento e sulla designazione.
-Art. 214260
+secondo l’ordinanza del 17 giugno 1996260 sull’accreditamento e sulla designazione.
+Art. 214261
 
 Detenzioni di animali selvatici soggette ad autorizzazione
 
@@ -6547,26 +6549,26 @@ Art. 215
 
 Aziende che commerciano animali, detenzioni e allevamenti
 professionali di animali da compagnia, pensioni o rifugi per
-animali261
+animali262
 
 1 L’autorità cantonale controlla le aziende che commerciano animali almeno una
 
 volta all’anno. Se due controlli consecutivi non hanno dato adito a contestazioni,
 l’intervallo tra i controlli può essere prolungato fino a tre anni al massimo. Le borse
 di settore, i mercatini e le esposizioni in cui si commerciano animali nonché
-l’impiego di animali nella pubblicità devono essere controllati a campione.262
+l’impiego di animali nella pubblicità devono essere controllati a campione.263
 2 Il servizio specializzato cantonale provvede affinché tutte le detenzioni e gli alle-
 
 vamenti di animali da compagnia nonché le pensioni o i rifugi per animali siano
 controllati ogni due anni. Se due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i controlli può essere prolungato fino a cinque anni al massimo.
-256
 257
-
 258
+
 259
 260
 261
 262
+263
 
 90
 
@@ -6696,7 +6698,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 Sezione 2: Disposizioni transitorie e derogatorie
 Art. 221
 
-Disposizione transitoria della modifica del 27 giugno 2001263
+Disposizione transitoria della modifica del 27 giugno 2001264
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i
 bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è
@@ -6715,10 +6717,10 @@ animali.
 2 Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come
 
 gestori di un’azienda di detenzione professionale di equidi non devono presentare
-l’attestato di formazione di cui all’articolo 31 capoverso 5.264
+l’attestato di formazione di cui all’articolo 31 capoverso 5.265
 
-263
 264
+265
 
 92
 
@@ -6735,7 +6737,7 @@ Protezione degli animali. O
 cui all’articolo 134 per le persone che eseguono esperimenti sugli animali non
 devono essere soddisfatti dalle persone che esercitavano già questa funzione prima
 del 1° luglio 1999.
-4 ...265
+4 ...266
 
 Art. 223
 
@@ -6762,7 +6764,7 @@ Art. 225
 Altre disposizioni derogatorie
 
 Altre disposizioni transitorie figurano nell’allegato 5.
-Art. 225a266
+Art. 225a267
 
 Disposizioni transitorie della modifica del 23 ottobre 2013
 
@@ -6789,8 +6791,8 @@ per la cura degli unghioni dei bovini e degli zoccoli degli equidi a titolo prof
 
 devono soddisfare i requisiti per la detenzione di struzzi africani secondo la tabella 2
 dell’allegato 2 dal 1° gennaio 2024.
-265
 266
+267
 
 Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
@@ -6805,7 +6807,7 @@ Protezione della natura, del paesaggio e degli animali
 
 erano in circolazione il 1° settembre 2010 devono essere conformi, dal 1° settembre
 2020, ai requisiti concernenti le altezze minime di cui all’allegato 4.
-Art. 225b267
+Art. 225b268
 
 Disposizioni transitorie della modifica del 10 gennaio 2018
 
@@ -6837,7 +6839,7 @@ Art. 226
 capoverso 1 lettera a e gli articoli 3 primo periodo, 5b e 5d dell’allegato 6 cifra II/4
 entrano in vigore il 1° gennaio 2009.
 
-267
+268
 
 94
 
@@ -6847,7 +6849,7 @@ Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2
 
 Protezione degli animali. O
 
-Allegato 1268
+Allegato 1269
 (art. 10)
 
 Requisiti minimi per la detenzione di animali domestici
@@ -6855,7 +6857,7 @@ Osservazioni preliminari
 Salvo diversa indicazione, le misure qui indicate delimitano spazi liberi. Esse possono essere ridotte solo per arrotondamento degli angoli o per
 sistemare poste di foraggiamento o abbeveraggio negli angoli.
 
-268
+269
 
 95
 
@@ -7856,7 +7858,7 @@ Altezza al garrese
 12
 13
 
-Superficie per equide269
+Superficie per equide270
 Box singoli1, 2 o di gruppo1, 3, 4
 Valori di tolleranza5
 Superficie di riposo nella stalla di gruppo con diversi
@@ -7883,7 +7885,7 @@ m2
 
 Superficie raccomandata8 per equide
 
-269
+270
 
 Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
 
@@ -8858,7 +8860,7 @@ Protezione degli animali. O
 
 455.1
 
-Allegato 2270
+Allegato 2271
 (art. 10)
 
 Requisiti minimi per la detenzione di animali selvatici (con o senza autorizzazione)
@@ -8896,7 +8898,7 @@ delle esigenze della specie interessata, p. es. aprendo finestre o porte e soffi
 un’adeguata temperatura, la luce diretta del sole o illuminando il parco con una luce artificiale che presenti uno spettro luminoso simile a
 quello della luce naturale. In questo caso le dimensioni del parco interno devono corrispondere almeno a quelle di un parco esterno o, se
 
-270
+271
 
 117
 
@@ -14280,8 +14282,8 @@ semiaride e umide
 (Varanus bengalensis, V. komodoensis, V. nebulosus)
 a)
 Varani arboricoli di grossa taglia provenienti da
-zone umide272
-Varani semiacquatici di grossa taglia273
+zone umide273
+Varani semiacquatici di grossa taglia274
 a)
 
 2
@@ -14334,8 +14336,8 @@ a)
 38
 39
 
-271
 272
+273
 
 Cordilo gigante
 (Cordylus giganteus)
@@ -14346,7 +14348,7 @@ Mostro di Gila
 (Heloderma suspectum)
 Varani (Varanidae)
 Varani terricoli di grossa taglia provenienti dalle
-zone aride271
+zone aride272
 
 Requisiti particolari
 
@@ -14369,7 +14371,7 @@ determinate specie
 Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
 Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V.
 rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
-273 Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
+274 Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
 
 147
 
@@ -14535,7 +14537,7 @@ Varano acquatico
 Varani erbivori di grossa taglia
 (Varanus mabitang, V. olivaceus)
 Pitonidi (Pythonidae) e boidi (Boidae)
-Boidi di grossa taglia274
+Boidi di grossa taglia275
 
 2) 3) 5) 8) 9) 12)
 18) 26)
@@ -14588,7 +14590,7 @@ a)
 
 –
 
-274
+275
 
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
@@ -14901,7 +14903,7 @@ a)
 
 56
 
-Sidewinder e crotali275
+Sidewinder e crotali276
 
 a)
 
@@ -15004,7 +15006,7 @@ a)
 59
 
 Coccodrilli (Crocodylia)
-Coccodrilli276
+Coccodrilli277
 
 3) 5) 11) 12) 23)
 determinate specie
@@ -15023,8 +15025,8 @@ Rinocefali (Rhynchocephalia)
 Tuatara
 (Sphenodon spp.)
 
-275
 276
+277
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
@@ -15934,7 +15936,7 @@ Profondità dell’acqua: min. 1× la lunghezza del corpo del pesce più grande
 Protezione della natura, del paesaggio e degli animali
 
 455.1
-Allegato 3277
+Allegato 3278
 (art. 10)
 
 Requisiti minimi per la detenzione di animali da laboratorio
@@ -15949,7 +15951,7 @@ Gli impianti per esperimenti con pesci sono valutati nel singolo caso nell’amb
 derogare alle dimensioni minime di cui all’allegato 2 qualora sia necessario per il raggiungimento dell’obiettivo sperimentale e sia stato
 autorizzato. I requisiti per la detenzione dei pesci sono definiti individualmente per ciascun impianto.
 
-277
+278
 
 162
 
@@ -16344,7 +16346,7 @@ cm
 
 Protezione degli animali. O
 
-Allegato 4278
+Allegato 4279
 (art. 165 cpv. 1 lett. f)
 
 Spazio minimo per il trasporto di animali da reddito
@@ -16352,7 +16354,7 @@ Osservazioni preliminari
 Le misure indicano lo spazio minimo medio per animale, non sono ammesse misure inferiori.
 A seconda della durata del trasporto, delle condizioni degli animali e delle condizioni climatiche può essere necessario aumentare i valori minimi.
 
-278
+279
 
 169
 
@@ -16631,7 +16633,7 @@ giorno
 
 Protezione degli animali. O
 
-Allegato 5279
+Allegato 5280
 (art. 225)
 
 Disposizioni transitorie
@@ -16695,7 +16697,7 @@ oltre 10 unità di bestiame grosso da reddito
 
 Cifra
 
-279
+280
 
 173
 
@@ -17889,16 +17891,16 @@ Allegato 6
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 27 maggio 1981280 sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 1981281 sulla protezione degli animali è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…281
+…282
 
-280
+281
 
 [RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1]
-281 Le mod. possono essere consultate alla RU 2008 2985.
+282 Le mod. possono essere consultate alla RU 2008 2985.
 
 185
 

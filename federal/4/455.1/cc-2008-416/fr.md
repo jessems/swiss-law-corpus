@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2018-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20180904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20180904-fr-pdf-a.pdf"
+version: "2018-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20181127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20181127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)
-du 23 avril 2008 (Etat le 4 septembre 2018)
+du 23 avril 2008 (Etat le 27 novembre 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 16 décembre 2005 sur la protection des animaux (LPA)1,
@@ -5843,18 +5843,19 @@ animaux doivent être placés dans une position telle que l’appareil puisse ê
 3 Les moyens de contention ne doivent pas causer de douleurs ou de blessures évi-
 
 tables et doivent garantir que les animaux destinés à l’abattage, à l’exception de la
-volaille, sont étourdis sur pied ou en position verticale.
+volaille, sont étourdis sur pied ou en position verticale physiologique.194
 4 La volaille doit être étourdie avant la saignée, sauf en cas d’abattage rituel.
 
 193
 
 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
+194 Erratum du 27 nov. 2018 (RO 2018 4283).
 
 79
 
 455.1
-Art. 179c194
+Art. 179c195
 
 Protection de la nature, du paysage et des animaux
 
@@ -5870,7 +5871,7 @@ que les dysfonctionnements techniques pouvant provoquer un étourdissement insuf
 3 L’entretien des appareils et installations d’étourdissement, la vérification de leur
 
 bon fonctionnement et la rectification des dysfonctionnements doivent être documentés.
-Art. 179d195
+Art. 179d196
 
 Saignée
 
@@ -5893,23 +5894,23 @@ processus d’abattage avant qu’il ne soit mort.
 
 Section 2
 Responsabilités lors de l’abattage et manière de traiter les animaux
-à l’abattoir196
-Art. 179e197
+à l’abattoir197
+Art. 179e198
 
 Responsabilités à l’abattoir
 
 1 L’exploitant de l’abattoir est responsable du respect de la législation sur la protec-
 
 tion des animaux. Il émet des directives de travail relatives à:
-194
+195
 
 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
-195 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+196 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
-196 Anciennement avant l’art. 180. Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018,
+197 Anciennement avant l’art. 180. Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018,
 en vigueur depuis le 1er mars 2018 (RO 2018 573).
-197 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+198 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 80
@@ -6033,17 +6034,17 @@ limitée à des cas de nécessité absolue.
 4 Les systèmes de déplacement d’animaux dans les abattoirs doivent être conçus et
 
 utilisés de manière à éviter les douleurs et les blessures.
-Art. 183 à 187198
+Art. 183 à 187199
 
-Section 3199 Coordination des contrôles dans les abattoirs
+Section 3200 Coordination des contrôles dans les abattoirs
 Art. 188
 1 Les
 
 cantons fixent les tâches et les compétences des vétérinaires officiels en
 matière d’exécution de la législation sur la protection des animaux dans les abattoirs.
 
-198
 199
+200
 
 82
 
@@ -6056,16 +6057,16 @@ Protection des animaux. O
 
 2 Les examens et les contrôles doivent être coordonnés avec les contrôles ante et
 post mortem prévus par l’ordonnance du 23 novembre 2005 concernant l’abattage
-d’animaux et le contrôle des viandes200.
+d’animaux et le contrôle des viandes201.
 3 La surveillance officielle de l’exécution de la législation sur la protection des
 
 animaux lors de l’abattage n’est pas soumise à émoluments.
 
 Chapitre 9
-Formation et formation continue en matière de détention d’animaux201
+Formation et formation continue en matière de détention d’animaux202
 Section 1
 Dispositions générales
-Art. 189202
+Art. 189203
 
 But de la formation et de la formation continue
 
@@ -6077,7 +6078,7 @@ traiter de manière responsable et avec ménagement.
 
 groupes d’animaux présentant des exigences similaires du point de vue de leur
 détention et de la manière de les traiter.
-Art. 190203
+Art. 190204
 
 Obligation de suivre une formation continue
 
@@ -6097,15 +6098,15 @@ c.
 
 les personnes qui proposent aux détenteurs d’animaux des formations reconnues par l’OSAV;
 
-d.204 les gestionnaires du commerce de détail dans les commerces zoologiques
+d.205 les gestionnaires du commerce de détail dans les commerces zoologiques
 avec une formation visée à l’art. 197.
 
-200
-
 201
+
 202
 203
 204
+205
 
 [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 ch. II 1, 2008 5169,
 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe
@@ -6150,18 +6151,18 @@ continue.
 Art. 191
 
 Mesures de formation ou de formation continue exigées
-par l’autorité cantonale205
+par l’autorité cantonale206
 
 1 Si elle constate des lacunes dans la manière d’alimenter les animaux, de les prendre en charge ou de les soigner, ou toute autre infraction aux dispositions de la
 législation sur la protection des animaux, l’autorité cantonale peut obliger les détenteurs d’animaux, les personnes qui prennent en charge des animaux ou le personnel
-d’un établissement à suivre une formation ou une formation continue.206
+d’un établissement à suivre une formation ou une formation continue.207
 2 Si l’autorité cantonale constate des lacunes dans la manière de traiter un chien, elle
 
 peut obliger le détenteur du chien à suivre des cours d’éducation canine ou à passer
 un examen de vérification des aptitudes acquises.
 3 Les coûts de la formation additionnelle sont à la charge des établissements ou des
 
-détenteurs concernés.207
+détenteurs concernés.208
 
 Section 2
 
@@ -6173,18 +6174,18 @@ Types de formations
 
 1 Par formations reconnues au sens de la présente ordonnance on entend:
 
-a.208 une formation spécifique dans une école professionnelle ou dans une haute
+a.209 une formation spécifique dans une école professionnelle ou dans une haute
 école;
-b.209 une formation spécifique reconnue par l’OSAV, indépendante d’une formation professionnelle;
-205
+b.210 une formation spécifique reconnue par l’OSAV, indépendante d’une formation professionnelle;
+206
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 573).
-206 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 207 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 208 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 573).
+209 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 84
@@ -6193,7 +6194,7 @@ Protection des animaux. O
 
 455.1
 
-c.210 une formation spécifique reconnue par l’OSAV assurant la transmission de
+c.211 une formation spécifique reconnue par l’OSAV assurant la transmission de
 connaissances ou d’aptitudes spécifiques.
 2 Une formation est réputée «spécifique» lorsqu’elle fournit les connaissances néces-
 
@@ -6220,7 +6221,7 @@ pour la formation visée à l’art. 192, al. 1, let. c: une attestation de comp
 2 La formation spécifique dans une école professionnelle ou dans une haute école
 
 dispense de l’obligation d’acquérir une formation spécifique indépendante d’une
-formation professionnelle; la formation indépendante d’une formation professionnelle dispense de l’obligation d’obtenir une attestation de compétences.211
+formation professionnelle; la formation indépendante d’une formation professionnelle dispense de l’obligation d’obtenir une attestation de compétences.212
 3 La confirmation officielle d’une expérience de trois ans au moins avec l’espèce
 
 animale concernée est équivalente à l’attestation de compétences visée à l’al. 1,
@@ -6228,23 +6229,23 @@ let. c.
 4 L’OSAV peut exiger l’utilisation de formulaires types pour attester les formations
 
 requises.
-Art. 194212
+Art. 194213
 
 Professions de l’agriculture
 
 1 Par formation agricole au sens de la présente ordonnance on entend:
 
-209
 210
 211
 212
 213
+214
 
 a.
 
 une formation professionnelle de base relevant du champ professionnel
 «Agriculture et ses professions» confirmée par l’attestation fédérale au sens
-de l’art. 37 LFPr213 ou par le certificat fédéral de capacité au sens de l’art. 38
+de l’art. 37 LFPr214 ou par le certificat fédéral de capacité au sens de l’art. 38
 LFPr;
 
 b.
@@ -6298,35 +6299,35 @@ Par gardiens d’animaux au sens de la présente ordonnance on entend les person
 titulaires:
 a.
 
-du certificat fédéral de capacité visé à l’art. 38 LFPr214;
+du certificat fédéral de capacité visé à l’art. 38 LFPr215;
 
 b.
 
 d’un certificat de capacité établi sur la base de l’ordonnance du 22 août 1986
-du DFI215 concernant l’obtention du certificat de capacité de gardien d’animaux216;
+du DFI216 concernant l’obtention du certificat de capacité de gardien d’animaux217;
 
 c.
 
-d’un certificat de capacité de l’OSAV délivré avant 1998217.
+d’un certificat de capacité de l’OSAV délivré avant 1998218.
 
 Art. 196
 
 Professions de la pêche
 
 Par formation dans une profession de la pêche on entend:
-a.218 la formation pour devenir pêcheur professionnel titulaire du brevet visé à
-l’art. 42 LFPr219;
-b.220 la formation pour devenir garde-pêche titulaire du brevet visé à l’art. 42
+a.219 la formation pour devenir pêcheur professionnel titulaire du brevet visé à
+l’art. 42 LFPr220;
+b.221 la formation pour devenir garde-pêche titulaire du brevet visé à l’art. 42
 LFPr;
 c.
 
-214
 215
 216
 217
 218
 219
 220
+221
 
 86
 
@@ -6352,7 +6353,7 @@ Art. 197
 455.1
 
 Formation spécifique indépendante d’une formation
-professionnelle221
+professionnelle222
 
 1 La formation visée à l’art. 192, al. 1, let. b, dispense les connaissances techniques
 
@@ -6377,14 +6378,14 @@ permet d’acquérir les aptitudes pratiques nécessaires pour détenir les anim
 
 Section 3
 Reconnaissance et organisation des formations et des formations
-continues222
+continues223
 Art. 199
 
 Reconnaissance des formations par l’OSAV et par l’autorité
 cantonale
 
 1 L’OSAV reconnaît les formations visées à l’art. 197 et les cours visés à l’art. 198,
-al. 2. Il publie la liste des formations reconnues.223
+al. 2. Il publie la liste des formations reconnues.224
 2 Il peut confier à des organisations le contrôle de la qualité des formations et des
 
 formations qualifiantes. Le cahier des charges et les critères de qualité doivent être
@@ -6396,13 +6397,13 @@ dispose de connaissances et d’aptitudes comparables ou qu’elle a un métier 
 exigences sont comparables. Elle peut au besoin obliger les personnes à suivre une
 formation complémentaire.
 
-221
+222
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
-222 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 573).
 223 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 573).
+224 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 87
@@ -6414,7 +6415,7 @@ Protection de la nature, du paysage et des animaux
 4 L’autorité
 
 cantonale reconnaît la formation continue dans le domaine de
-l’expérimentation animale.224
+l’expérimentation animale.225
 
 Art. 200
 
@@ -6422,28 +6423,28 @@ Critères et procédures de reconnaissance
 
 1 La demande de reconnaissance de la formation visée à l’art. 197 ou du cours visé à
 
-l’art. 198, al. 2, doit être déposée sous forme électronique à l’OSAV avec la documentation et le plan d’études.225
+l’art. 198, al. 2, doit être déposée sous forme électronique à l’OSAV avec la documentation et le plan d’études.226
 2 La documentation doit indiquer les objectifs, la forme, le contenu et le volume de
 
 la formation, et préciser quelle formation et quelle expérience professionnelle doivent avoir les formateurs. Pour les formations visées à l’art. 197, elle doit en outre
-contenir des précisions sur l’examen.226
+contenir des précisions sur l’examen.227
 3 La reconnaissance est limitée à cinq ans.
 4 L’OSAV peut révoquer la reconnaissance si l’exécution du cours ne respecte pas la
 
 présente ordonnance ou s’écarte considérablement de la documentation fournie à
-l’appui de la demande de reconnaissance.227
+l’appui de la demande de reconnaissance.228
 5 Dans sa demande de renouvellement de la reconnaissance, le requérant doit en-
 
 voyer la documentation prévue à l’al. 2 et une attestation confirmant qu’il a suivi les
-cours de formation continue prévus à l’art. 190, al. 1.228
+cours de formation continue prévus à l’art. 190, al. 1.229
 6 Quiconque dispense une formation au sens de l’art. 197 ou un cours au sens de
 
 l’art. 198, al. 2, peut se voir interdire par l’OSAV la délivrance de l’attestation de
 formation au sens de l’art. 193, al. 1, let. b et c, si le déroulement de la formation ou
 du cours qu’il donne contrevient à la législation sur la protection des animaux ou
 s’écarte considérablement de ce qui est prévu dans la documentation fournie à
-l’appui de la demande de reconnaissance.229
-Art. 200a230
+l’appui de la demande de reconnaissance.230
+Art. 200a231
 
 Reconnaissance des diplômes étrangers
 
@@ -6455,13 +6456,13 @@ formations exigées visées aux art. 197 et 198.
 personnes qui ont acquis leurs qualifications professionnelles à l’étranger
 doivent faire reconnaître leur diplôme avant d’exercer une activité pour laquelle la
 
-224
 225
 226
 227
 228
 229
 230
+231
 
 88
 
@@ -6489,21 +6490,21 @@ spécifique:
 a.
 
 par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation pour
-un diplôme fédéral selon la LFPr231 ou selon la loi du 30 septembre 2011 sur
-l’encouragement et la coordination des hautes écoles232;
+un diplôme fédéral selon la LFPr232 ou selon la loi du 30 septembre 2011 sur
+l’encouragement et la coordination des hautes écoles233;
 
 b.
 
-par l’autorité compétente pour les autres diplômes233.
+par l’autorité compétente pour les autres diplômes234.
 
 3 Pour les personnes qui peuvent se prévaloir de l’annexe III de l’accord du 21 juin
 
 1999 sur la libre circulation des personnes conclu entre la Confédération suisse,
-d’une part, la Communauté européenne et ses États membres, d’autre part234 ou de
+d’une part, la Communauté européenne et ses États membres, d’autre part235 ou de
 l’annexe K de la Convention du 4 janvier 1960 instituant l’Association Européenne
-de Libre-Echange (AELE)235, les dispositions de la loi fédérale du 14 décembre
-2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications236 demeurent réservées.
-Art. 201237
+de Libre-Echange (AELE)236, les dispositions de la loi fédérale du 14 décembre
+2012 portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications237 demeurent réservées.
+Art. 201238
 
 Organisation des formations spécifiques et des formations continues
 spécifiques
@@ -6528,9 +6529,8 @@ Art. 202
 
 Examens
 
-1 Les formations visées à l’art. 197 sont sanctionnées par un examen.238
+1 Les formations visées à l’art. 197 sont sanctionnées par un examen.239
 2 Le DFI établit le règlement des examens.
-231
 232
 233
 234
@@ -6538,6 +6538,7 @@ Examens
 236
 237
 238
+239
 
 RS 412.10
 RS 414.20
@@ -6593,7 +6594,7 @@ Formateurs en matière d’interventions sous anesthésie
 
 Quiconque dispense la formation visée à l’art. 32 pour effectuer des interventions
 sous anesthésie doit être titulaire d’un diplôme en médecine vétérinaire.
-Art. 205239
+Art. 205240
 
 Exigences posées aux instituts de formation
 
@@ -6610,21 +6611,21 @@ une organisation mandatée par le service cantonal spécialisé;
 c.
 
 une autre organisation qui peut justifier qu’elle dispose d’un corps enseignant qualifié pour cette formation et d’un certificat valable selon la norme
-ISO 29990:2010240 ou eduQua:2012241, ou d’une certification équivalente
+ISO 29990:2010241 ou eduQua:2012242, ou d’une certification équivalente
 pour les institutions de formation des adultes.
 
 2 La certification visée à l’al. 1, let. c, doit avoir été octroyée par un organe de certi-
 
 fication des systèmes de management accrédité selon l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation242.
+sur l’accréditation et la désignation243.
 
-239
+240
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
-240 La norme citée peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-241 La norme citée peut être consultée et obtenue auprès du secrétariat eduQua, Oerlikonerstrasse 38, 8057 Zurich.
-242 RS 946.512
+241 La norme citée peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+242 La norme citée peut être consultée et obtenue auprès du secrétariat eduQua, Oerlikonerstrasse 38, 8057 Zurich.
+243 RS 946.512
 
 90
 
@@ -6642,13 +6643,13 @@ où s’effectue le stage pratique de formation ou de formation
 qualifiante au sens de la présente ordonnance doit détenir des animaux qui, de par
 leur nombre et leur espèce, correspondent au moins à ceux que le stagiaire prévoit de
 prendre en charge. Le responsable de l’établissement doit avoir les qualifications
-nécessaires à la prise en charge des animaux.243
+nécessaires à la prise en charge des animaux.244
 
 2 Le stagiaire doit recevoir ses instructions directement de la personne qui assume la
 
 garde des animaux.
 
-Chapitre 9a244 Infractions
+Chapitre 9a245 Infractions
 Art. 206a
 Est punie conformément à l’art. 28, al. 3, LPA et pour autant que l’art. 26 LPA ne
 soit pas applicable, toute personne qui, intentionnellement ou par négligence:
@@ -6672,7 +6673,7 @@ utilise sans autorisation des appareils qui donnent des décharges électriques
 ou qui émettent des signaux sonores très désagréables pour le chien à des
 fins thérapeutiques ou ne respecte pas les exigences en matière de documentation sur ce point (art. 76, al. 3 et 4);
 
-dbis.245 ne respecte pas son devoir d’information au sens de l’art. 76a, al. 1;
+dbis.246 ne respecte pas son devoir d’information au sens de l’art. 76a, al. 1;
 e.
 
 contrevient à l’obligation d’annoncer les accidents causés par des chiens
@@ -6698,13 +6699,13 @@ i.
 
 ne remplit pas les exigences en tant que formateur (art. 203 et 204).
 
-243
+244
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
-244 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+245 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
-245 Introduite par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+246 Introduite par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 91
@@ -6742,11 +6743,11 @@ Ordonnances de l’office et système d’information central
 
 les résultats des contrôles officiels dans le système d’information pour les données
 d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin
-2014 concernant les systèmes d’information du service vétérinaire public246.247
-3 et 4 …248
-5 …249
+2014 concernant les systèmes d’information du service vétérinaire public247.248
+3 et 4 …249
+5 …250
 
-Art. 209a250
+Art. 209a251
 
 Modèles de formulaires
 
@@ -6758,18 +6759,18 @@ pour faire de la publicité avec des animaux ou pour remettre un nombre d’anim
 supérieur aux valeurs données dans l’art. 101, let. c, doit contenir les indications
 suivantes:
 a.
-246
 247
+248
 
 la personne responsable et son domicile ou siège social;
 
 RS 916.408
 Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
 (RO 2014 1691).
-248 Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
-249 Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 3709). Abrogé par le ch. I de l’O du
+249 Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
+250 Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 3709). Abrogé par le ch. I de l’O du
 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
-250 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+251 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 92
@@ -6842,7 +6843,7 @@ Organes d’exécution cantonaux
 
 l’exécution. Les exigences qu’elles doivent remplir sont fixées dans l’ordonnance du
 16 novembre 2011 concernant la formation de base, la formation qualifiante et la
-formation continue des personnes travaillant dans le secteur vétérinaire public251.252
+formation continue des personnes travaillant dans le secteur vétérinaire public252.253
 Art. 211
 
 Caution
@@ -6853,8 +6854,8 @@ l’autorisation de détenir des animaux sauvages à titre professionnel ou de f
 commerce professionnel d’animaux. Le montant de la caution est fixé en fonction de
 l’espèce et du nombre d’animaux.
 
-251
 252
+253
 
 RS 916.402
 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le
@@ -6883,7 +6884,7 @@ sement, ne remplit plus les exigences de base ou ne respecte pas les conditions 
 charges assortissant l’autorisation.
 3 Les mesures prévues aux art. 23 et 24 LPA sont réservées.
 
-Art. 212a253
+Art. 212a254
 
 Interdiction de détenir des animaux
 
@@ -6893,8 +6894,8 @@ animaux au sens de l’art. 23 LPA est celle du canton de domicile de la personn
 fait l’objet d’une interdiction ou celle du canton dans lequel les animaux sont détenus ou élevés.
 2 Les autorités cantonales compétentes veillent à ce que les interdictions de détenir
 
-des animaux au sens de l’art. 23 LPA soient saisies dans ASAN.254
-Art. 212b255
+des animaux au sens de l’art. 23 LPA soient saisies dans ASAN.255
+Art. 212b256
 
 Communication des jugements pénaux cantonaux
 
@@ -6905,23 +6906,23 @@ Section 3
 
 Contrôles
 
-Art. 213256
+Art. 213257
 
 Contrôles des unités d’élevage dans l’agriculture
 
 1 Le service cantonal spécialisé ordonne le contrôle des unités d’élevage détenant
 
 des bovins, des lamas, des alpagas, des équidés, des porcs, des chèvres, des moutons, des lapins et de la volaille domestique.
-253
+254
 
 Introduit par l’art. 26 de l’O du 29 oct. 2008 concernant le système d’information du
 Service vétérinaire public (RO 2008 5589). Nouvelle teneur selon le ch. I de l’O du
 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
-254 Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+255 Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
 (RO 2014 1691).
-255 Introduit par le ch. I de l’O du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
+256 Introduit par le ch. I de l’O du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5001).
-256 Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+257 Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 
 94
@@ -6933,8 +6934,8 @@ Protection des animaux. O
 2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du 16
 
 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets
-usuels257 et par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles
-dans les exploitations agricoles258.259
+usuels258 et par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles
+dans les exploitations agricoles259.260
 3 Chaque année, le service cantonal spécialisé établit un rapport selon le modèle de
 
 l’OSAV où il présente ses activités de contrôle et les décisions qu’il a prises.
@@ -6942,14 +6943,14 @@ l’OSAV où il présente ses activités de contrôle et les décisions qu’il 
 
 officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le système d’information pour les données de contrôle (Acontrol) visé aux art. 6 à 9 de
 l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de
-l’agriculture260.261
+l’agriculture261.262
 5 Les contrôles ne peuvent être confiés à des organisations privées que dans la
 
 mesure où elles ont été accréditées conformément à la norme européenne ISO/IEC
 17020 «Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection»262 et à l’ordonnance du 17 juin 1996 sur l’accréditation et
-la désignation263.
-Art. 214264
+procédant à l’inspection»263 et à l’ordonnance du 17 juin 1996 sur l’accréditation et
+la désignation264.
+Art. 214265
 
 Etablissements tenus de disposer d’une autorisation de détention des
 animaux sauvages
@@ -6964,16 +6965,16 @@ les contrôles peut être prolongé à quatre ans au maximum.
 nent des animaux sauvages destinés à la production de denrées alimentaires sont
 régis par l’art. 213.
 
-257
 258
 259
-
 260
-261
 
+261
 262
+
 263
 264
+265
 
 RS 817.032
 RS 910.15
@@ -6999,7 +7000,7 @@ Art. 215
 
 Établissements qui font du commerce d’animaux, établissements
 détenant et élevant des animaux de compagnie, refuges et pensions
-pour animaux265
+pour animaux266
 
 1 L’autorité cantonale contrôle les établissements qui font du commerce d’animaux
 
@@ -7007,7 +7008,7 @@ au moins une fois par an. Si deux contrôles consécutifs n’ont donné lieu à
 contestation, l’intervalle entre les contrôles peut être porté à trois ans au maximum.
 Les bourses d’animaux, les expositions d’animaux et les marchés aux petits animaux
 lors desquels il est fait du commerce d’animaux, de même que l’utilisation
-d’animaux à des fins publicitaires, doivent être contrôlés par sondage.266
+d’animaux à des fins publicitaires, doivent être contrôlés par sondage.267
 2 Le service cantonal spécialisé ordonne des contrôles non annoncés à un rythme
 
 bisannuel dans tous les établissements professionnels de détention et d’élevage, et
@@ -7048,7 +7049,7 @@ d’animaux utilisés, le degré de technicité des expériences et les défauts
 précédemment.
 4 Les contrôles portent notamment sur:
 
-265
+266
 
 a.
 
@@ -7073,7 +7074,7 @@ le personnel.
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
-266 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+267 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 96
@@ -7136,7 +7137,7 @@ Dispositions transitoires et dérogatoires
 Art. 221
 
 Dispositions transitoires relatives à la modification
-du 27 juin 2001267
+du 27 juin 2001268
 
 Les établissements détenant des animaux sauvages qui existaient le 1er septembre
 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent
@@ -7145,7 +7146,7 @@ leurs dimensions sont inférieures à 90 % des dimensions minimales prescrites �
 l’annexe 2 (animaux sauvages) ou s’ils ne satisfont pas aux exigences en matière
 d’aménagement.
 
-267
+268
 
 RO 2001 2063
 
@@ -7164,13 +7165,13 @@ agricole ou comme détenteur d’animaux au sens de l’art. 31, al. 4, ne sont 
 de rattraper la formation à la détention d’animaux prévue à l’art. 31, al. 1 et 4.
 2 Les personnes qui peuvent établir qu’elles dirigeaient le 1er septembre 2008 un
 établissement de détention professionnel d’équidés ne sont pas tenues de présenter
-d’attestation de formation visée à l’art. 31, al. 5. 268
+d’attestation de formation visée à l’art. 31, al. 5. 269
 3 Les exigences de formation auxquelles doivent satisfaire les directeurs d’expé-
 
 riences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences
 en vertu de l’art. 134 ne sont pas applicables aux personnes qui exerçaient déjà cette
 fonction avant le 1er juillet 1999.
-4 …269
+4 …270
 
 Art. 223
 
@@ -7198,7 +7199,7 @@ Art. 225
 Autres dispositions transitoires
 
 Les autres dispositions transitoires sont fixées à l’annexe 5.
-Art. 225a270
+Art. 225a271
 
 Dispositions transitoires de la modification du 23 octobre 2013
 
@@ -7207,12 +7208,12 @@ Dispositions transitoires de la modification du 23 octobre 2013
 être titulaires d’une autorisation en vertu du nouvel art. 101 à partir du 1er janvier
 2017.
 
-268
+269
 
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
 (RO 2009 565).
-269 Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
-270 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+270 Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
+271 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
 
 98
@@ -7235,7 +7236,7 @@ b.
 remettent à des tiers les animaux visés à l’art. 101, let. c: selon l’art. 102,
 al. 2, let. d;
 
-c.271 assurent les soins des onglons de bovins ou des sabots d’équidés: selon l’art.
+c.272 assurent les soins des onglons de bovins ou des sabots d’équidés: selon l’art.
 102, al. 5.
 3 Les exploitations autorisées au moment de l’entrée en vigueur de la présente modification doivent remplir les exigences visées à l’annexe 2, tableau 2, relatives à la
 détention des autruches africaines dès le 1er janvier 2024.
@@ -7243,7 +7244,7 @@ détention des autruches africaines dès le 1er janvier 2024.
 
 maux en circulation le 1er septembre 2010 devront avoir la hauteur minimale prévue
 à l’annexe 4 à partir du 1er septembre 2020.
-Art. 225b272
+Art. 225b273
 
 Dispositions transitoires de la modification du 10 janvier 2018
 
@@ -7265,11 +7266,11 @@ l’art. 200, le 31 août 2018 au plus tard.
 
 débuté avant le 28 février 2018 pourront être achevées selon l’ancien droit.
 
-271
+272
 
 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
-272 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+273 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 573).
 
 99
@@ -7295,7 +7296,7 @@ art. 3, deuxième phrase, 5b et 5d de l’annexe 6, ch. II/4, entrent en vigueur
 Protection des animaux. O
 
 455.1
-Annexe 1273
+Annexe 1274
 (art. 10)
 
 Exigences minimales pour la détention d’animaux domestiques
@@ -7303,7 +7304,7 @@ Remarque préliminaire
 Sauf mention contraire, les dimensions indiquées à l’annexe 1 délimitent les espaces libres de tout obstacle. Elles ne peuvent être réduites que par
 arrondissement des angles ou par des équipements d’alimentation et d’abreuvement placés dans les angles.
 
-273
+274
 
 101
 
@@ -9382,7 +9383,7 @@ Le rapport entre la longueur et la largeur ne doit pas dépasser 2:1.
 Protection des animaux. O
 
 455.1
-Annexe 2274
+Annexe 2275
 (art. 10)
 
 Exigences minimales concernant la détention d’animaux sauvages (avec ou sans autorisation)
@@ -9422,7 +9423,7 @@ F.
 L’enclos extérieur normalement requis pour une espèce donnée peut être omis si les besoins de l’espèce sont satisfaits d’une autre manière,
 p. ex. en ouvrant les fenêtres, les portes ou les toits coulissants afin de laisser pénétrer directement la lumière du soleil, pour autant que la
 
-274
+275
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 oct. 2013 (RO 2013 3709). Mise à jour selon l’erratum du 9 avr. 2015 (RO 2015 1023) et le ch. II de l’O du 10
 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
@@ -12143,9 +12144,9 @@ approriées supplémentaires permettant l’usure des griffes.
 53) Les aliments doivent être présentés de telle manière que l’animal soit incité à fournir un effort pour les obtenir.
 54) Fourrage de structure grossière, tels que du foin ou de la paille, et fourrage riche en vitamine C.
 55) Il est également possible de prévoir des étages, à condition que la surface de base minimale soit respectée. La hauteur de l’espace intérieur utilisable entre le sol
-et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).275
+et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).276
 
-275
+276
 
 135
 
@@ -14639,8 +14640,8 @@ Zonures géants (Cordylus giganteus)
 
 38
 
-276
 277
+278
 
 151
 
@@ -14649,12 +14650,12 @@ Héloderme granuleux
 (Heloderma horridum)
 Lézard perlé (Heloderma suspectum)
 Varans (Varanidés [Varanidae])
-Varans terricoles de grande taille provenant des régions arides276
+Varans terricoles de grande taille provenant des régions arides277
 Varans terricoles de grande taille provenant des régions semi-arides à humides
 (Varanus bengalensis, V. komodoensis,
 V. nebulosus)
 Varans arboricoles de grande taille
-provenant des régions humides277
+provenant des régions humides278
 
 Bassin
 
@@ -14854,7 +14855,7 @@ Espèces animales
 
 43b
 
-Varans semi-aquatiques de grande taille278 a)
+Varans semi-aquatiques de grande taille279 a)
 Varan aquatique de Mertens
 a)
 (Varanus mertensi)
@@ -14863,7 +14864,7 @@ a)
 (Varanus mabitang, V. olivaceus)
 Pythons (Pythonidés [Pythonidae]) et boas
 (Boïdés [Boidae])
-Boïdés de grande taille279
+Boïdés de grande taille280
 a)
 Anacondas (Eunectes spp.)
 a)
@@ -15046,8 +15047,8 @@ a)
 (Rhabdophis spp.)
 Couleuvres de Ceylan (Balanophis spp.) a)
 
-278
 279
+280
 
 Varanus bangonorum,V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
@@ -15362,7 +15363,7 @@ a)
 57
 
 Vipéridés et crotalidés à déplacement
-par déroulement latéral280
+par déroulement latéral281
 Vipéridés et crotalidés arboricoles
 
 3) 5) 11) 12) 23) 24)
@@ -15410,7 +15411,7 @@ a)
 59
 
 Crocodiliens (Crocodylia)
-Crocodiles281
+Crocodiles282
 
 a)
 
@@ -15458,8 +15459,8 @@ a) Une autorisation au sens de l’art. 89 est obligatoire pour détenir ces ani
 b) Les chiffres indiqués prescrivent non seulement la surface qui résulte de leur multiplication mais aussi le rapport à respecter entre la longueur et la largeur de la
 surface minimale.
 
-280
 281
+282
 
 154
 
@@ -16358,7 +16359,7 @@ profondeur de l’eau: au moins 1× la longueur du corps du plus grand poisson
 Protection de la nature, du paysage et des animaux
 
 455.1
-Annexe 3282
+Annexe 3283
 (art. 10)
 
 Exigences minimales pour la détention d’animaux d’expérience
@@ -16373,7 +16374,7 @@ Les installations où sont effectuées des expériences sur les poissons sont é
 par cas. Des dimensions inférieures à celles prescrites à l’annexe 2 sont admises dans la mesure où elles sont nécessaires et autorisées pour
 atteindre le but de l’expérience. Les exigences pour la détention de poissons sont fixées individuellement pour chaque établissement.
 
-282
+283
 
 166
 
@@ -16742,7 +16743,7 @@ cm
 
 Protection des animaux. O
 
-Annexe 4283
+Annexe 4284
 (art. 165, al. 1, let. f)
 
 Espace minimal requis pour le transport d’animaux de rente
@@ -16751,7 +16752,7 @@ Les dimensions indiquées correspondent au besoin d’espace moyen minimal par a
 Une augmentation appropriée des dimensions minimales peut s’imposer selon la durée du transport, l’état de santé des animaux et les conditions
 météorologiques.
 
-283
+284
 
 173
 
@@ -17043,7 +17044,7 @@ cm
 
 Protection des animaux. O
 
-Annexe 5284
+Annexe 5285
 (art. 225)
 
 Dispositions transitoires
@@ -17101,7 +17102,7 @@ Formation agricole pour plus de
 
 5 ans
 
-284
+285
 
 177
 
@@ -18347,15 +18348,15 @@ Annexe 6
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 27 mai 1981 sur la protection des animaux285 est abrogée.
+L’ordonnance du 27 mai 1981 sur la protection des animaux286 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-…286
+…287
 
-285
+286
 
 [RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
 2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1]
-286 Les mod. peuvent être consultées au RO 2008 2985.
+287 Les mod. peuvent être consultées au RO 2008 2985.
 
 190
