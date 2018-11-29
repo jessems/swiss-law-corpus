@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20180301-fr-pdf-a.pdf"
+version: "2018-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20181130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20181130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er mars 2018)
+du 30 mai 2011 (Etat le 30 novembre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -6415,9 +6415,9 @@ Désignation
 1
 
 Cathinones
-Toute substance (autre que le bupropione, la cathinone, l’amfépramone, la
-pyrovalérone ou qu’une des substances soumises à contrôle figurant dans les
-tableaux a, b, d, f et g), dont la structure est dérivée du 2-amino-1-phényl-1propanone suite à l’une des modifications suivantes:
+Toute substance (autre que le bupropion, la cathinone, l’amfépramone,
+la pyrovalérone ou qu’une des substances soumises à contrôle figurant dans
+les tableaux a, b, d, f et g), dont la structure est dérivée de la 2-amino-1phényl-1-propanone suite à une ou plusieurs des modifications suivantes:
 – Substitution au niveau du cycle phényl, à n’importe quelle extension,
 avec des substituants alkyl, alkoxy, alkyléndioxy, haloalkyl ou halide,
 encore substitués ou non dans le cycle phényl par un ou plusieurs autres
@@ -6435,10 +6435,11 @@ d’autorisation d’importer ou d’exporter.
 11
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). Mise à
-jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013 (RO
-2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093), du 1er nov.
-2016 (RO 2016 4197), ch. I al. 1 de l’O du DFI du 18 août 2017 (RO 2017 5003) et ch. I
-de l’O du DFI du 2 fév. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 949).
+jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013
+(RO 2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093), du
+1er nov. 2016 (RO 2016 4197), ch. I al. 1 de l’O du DFI du 18 août 2017 (RO 2017 5003),
+le ch. I des O du DFI du 2 fév. 2018 (RO 2018 949) et du 2 nov. 2018, en vigueur depuis
+le 30 nov. 2018 (RO 2018 4287).
 RS 812.121.1
 
 12
@@ -8021,6 +8022,141 @@ N-(1-Phénéthylpipéridin-4-yl)-N-phényltétrahydrofuran-2-carboxamide
 
 Substances thérapeutiques
 
+Numéro
+
+Désignation
+
+236
+
+Fentanyls
+Toute substance (à l’exception des substances soumises à contrôle figurant
+dans les tableaux a, b, d et f), dont la structure est dérivée de la 4-aminopipéridine,
+
+dès lors que:
+– l’azote du cycle pipéridine est substitué par des groupes arylalkyles ou
+hétéroalkyles, ces groupes, ainsi que le squelette carboné du cycle pipéridine, pouvant en outre être substitués dans n’importe quelle mesure
+et n’importe quelle position par des groupes alcoxyle, alcoxycarbonyle,
+alkyle, aryle, halogène et hydroxyle;
+que
+– le groupe amine de la 4-aminopipéridine est substitué par un groupe aryle
+ou hétéroaryle, ce groupe pouvant en outre être substitué dans n’importe
+quelle mesure et n’importe quelle position par des groupes alcoxyle,
+alkyle, halogène et hydroxyle;
+et que,
+– le groupe amine de la 4-aminopipéridine est substitué par n’importe quel
+groupe acyle.
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+237
+
+Flunitrazolam
+1-méthyl-8-nitro-6-(2-fluorophényl)-4H-[1,2,4]triazolo[4,3a][1,4]benzodiazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+238
+
+Adinazolam
+1-(8-chloro-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazépine-1-yl)N,N-diméthylméthanamine
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+239
+
+Dichloropane
+méthyl-3-(3,4-dichlorophényl)-8-méthyl-8-azabicyclo[3.2.1]octan-2carboxylate
+
+240
+
+2-Fluorkétamine
+2-(2-fluorophényl)-2-méthylamino-cyclohexanone
+2-fluordeschlorkétamine
+
+68
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Numéro
+
+Désignation
+
+241
+
+3-HO-PCE
+3-(1-éthylaminocyclohexyl)phénol
+3-hydroxyéticyclidine
+
+242
+
+Fluclotizolam
+2-chloro-4-(2-fluorophényl)-9-méthyl-6H-thiéno[3,2-f][1,2,4]triazolo[4,3-a]
+[1,4]diazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+243
+
+Troparil
+méthyl-8-méthyl-3-phényl-8-azabicyclo[3.2.1]octan-2-carboxylate
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+244
+
+Cyclopropylfentanyl
+N-phényl-N-[1-(2-phényléthyl)pipéridin-4-yl]cyclopropancarboxamide
+
+245
+
+EMB-FUBINACA
+éthyl-2-[[1-[(4-fluorophényl)méthyl]indazol-3-carbonyl]amino]-3-méthylbutanoate
+éthyl-(1-(4-fluorobenzyl)-1H-indazol-3-carbonyl)valinate
+
+246
+
+Métizolam
+4-(2-chlorphényl)-2-éthyl-6H-thiéno[3,2-f][1,2,4]triazol[4,3-a][1,4]
+diazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+247
+
+Flualprazolam
+8-chloro-6-(2-fluorophényl)-1-méthyl-4H-[1,2,4]triazolo[4,3-a][1,4]
+benzodiazépine
+L’usage industriel de même que l’usage scientifique sont soustraits au
+contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+248
+
+5F-Cumyl-P7AICA
+1-(5-fluoropentyl)-N-(2-phénylpropan-2-yl)-7-azaindole-3-carboxamide
+1-(5-fluoropentyl)-N-(2-phénylpropan-2-yl)pyrrol[2,3-b]pyridine-3carboxamide
+
+249
+
+Méthoxyacétylfentanyl
+2-méthoxy-N-phényl-N-[1-(2-phényléthyl)pipéridin-4-yl]acétamide
+
+250
+
+1,4-Butandiol
+L’usage industriel est soustrait au contrôle. L’usage privé n’est pas soustrait
+au contrôle.
+
+251
+
+Cumyl-4CN-BINACA
+1-(4-cyanobutyl)-N-(2-phénylpropan-2-yl)indazol-3-carboxamide
+69
+
+812.121.11
+
+Substances thérapeutiques
+
 Annexe 713
 (art. 2, al. 3)
 
@@ -8121,7 +8257,7 @@ N-phénéthyl-4-pipéridone (NPP)
 
 13
 
-68
+70
 
 Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 18 août 2017, en vigueur depuis le
 1er oct. 2017 (RO 2017 5003).
@@ -8205,7 +8341,7 @@ partir de 100g
 Sont soustraites au contrôle les entreprises titulaires d’une autorisation
 d’exploitation permettant d’utiliser des substances soumises à contrôle
 figurant dans le tableau f.
-69
+71
 
 812.121.11
 
@@ -8240,7 +8376,7 @@ figurant dans le tableau f.
 
 v
 
-70
+72
 
 812.121.11
 
@@ -8324,10 +8460,10 @@ Mise à jour selon le ch. I al. 1 de l’O du DFI du 18 août 2017, en vigueur d
 Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS)
 de l’Organisation des Nations Unies ou par l’Union européenne.
 
-71
+73
 
 812.121.11
 
-72
+74
 
 Substances thérapeutiques
