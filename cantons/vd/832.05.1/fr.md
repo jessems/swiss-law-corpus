@@ -3,66 +3,64 @@ jurisdiction: "VD"
 number: "832.05.1"
 title: "ARRÊTÉ sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/98107/fr"
+version: "2018-11-30"
+source: "https://www.lexfind.ch/tolv/98109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19233"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2016 (Actuelle)
+Entrée en vigueur dès le 30.11.2018 jusqu'au 30.06.2019 (Actuelle)
+Document généré le : 21.06.2019
 
 ARRÊTÉ
 832.05.1
-sur la limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurancemaladie obligatoire
+sur la limitation de l'admission des fournisseurs de prestations
+à pratiquer à la charge de l'assurance-maladie obligatoire
 (AVOLAF)
-du 29 juin 2016
+du 28 mars 2018
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie
-(LAMal)[A]
-vu l'ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisseurs
-de prestations à pratiquer à la charge de l'assurance-maladie obligatoire
-(OLAF)[B] telle que modifiée le 26 juin 2016
-vu le préavis du Département de la santé et de l'action sociale (ci-après : le
-département)
+vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)[A]
+vu l'ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisseurs de
+prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) telle que
+modifiée le 26 juin 2016[B]
+vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
 
 arrête
-[A] Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de
+[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
 
-prestations à pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
+pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
 
 Art. 1
 
 But
 
-1 Le présent arrêté a pour but de fixer les modalités d'application des dispositions
+1 Le présent arrêté a pour but de fixer les modalités d'application des dispositions fédérales relatives à
 
-fédérales relatives à la limitation de l'admission des médecins à pratiquer à la charge de
-l'assurance-maladie obligatoire.
+la limitation de l'admission des médecins à pratiquer à la charge de l'assurance-maladie obligatoire.
 
 Art. 2
 
 Principe
 
-1 Les médecins exerçant une activité dépendante ou indépendante au sens de
+1 Les médecins visés à l'article 36 LAMal[A] , les médecins qui exercent au sein des institutions de soins
 
-l'article 36 LAMal[C] , ainsi que les médecins exerçant au sein d'institutions de soins
-ambulatoires au sens de l'article 36a LAMal et dans le domaine ambulatoire des
-hôpitaux au sens de l'article 39 LAMal sont soumis à la limitation de l'admission à
-pratiquer à charge de l'assurance-maladie obligatoire.
-2 Le département augmente de manière adéquate les limites fixées à l'annexe 1 de
+ambulatoires au sens de l'article 36a LAMal ainsi que dans le domaine ambulatoire des hôpitaux visé à
+l'article 39 LAMal sont soumis à la limitation de l'admission à pratiquer à charge de l'assurancemaladie obligatoire.
 
-l'OLAF[B] .
+2 Le département augmente de manière adéquate les limites fixées à l'annexe 1 de l'OLAF[B] . A cet effet,
+
+le département prend en compte l'ensemble des consultations ambulatoires effectuées au sein des
+hôpitaux visés à l'article 39 LAMal afin de déterminer le nombre de médecins qui exercent dans ce
+domaine.
+[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
+
+pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
 
 1
-
-[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de
-
-prestations à pratiquer à la charge de l’assurance-maladie obligatoire
-(RS 832.103)
-[C] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 3
 
@@ -72,168 +70,133 @@ Exception générale
 
 a.
 
-les médecins exclus de la limitation en vertu du droit fédéral, soit les médecins
-qui ont exercé pendant au moins trois ans dans un établissement suisse de
-formation reconnu ;
+les médecins exclus de la limitation en vertu du droit fédéral, soit les médecins qui ont exercé
+dans un établissement suisse de formation reconnu par l'Institut suisse pour la formation
+médicale postgraduée et continue (ISFM). Parmi les années passées, seules comptent celles
+pour lesquelles l'établissement suisse de formation reconnu est accrédité dans le cadre de la
+spécialité concernée. Si la durée de l'accréditation est inférieure aux trois ans, les médecins
+devront compléter leur formation de spécialité dans un autre établissement suisse de formation
+reconnu pour atteindre les trois ans au minimum ;
 
 b.
 
-les médecins-dentistes ;
-
-c.
-
-les médecins assistants et chefs de clinique, toutes spécialités confondues,
-exerçant leur activité dans un établissement reconnu au sens de
-l'article 39 LAMal[C] ;
-
-d.
-
-les médecins exerçant à titre indépendant ou dépendant au sein d'une institution
-de soins ambulatoires ou dans le domaine ambulatoire d'un hôpital à qui le
-département a confié l'exécution d'une tâche spécifique de santé publique ou un
-mandat portant sur tout ou partie de l'activité ambulatoire. Dans ce dernier cas,
-le mandat fait l'objet d'une convention ou d'un contrat de prestations précisant
-les engagements du médecin, de l'institution de soins ambulatoires ou de
-l'hôpital, notamment en termes de volume d'activité ;
-
-e.
-
-les médecins exerçant une activité dépendante ou indépendante au sens de
-l'article 36 LAMal et qui ont été admis à pratiquer à charge de l'assurancemaladie obligatoire avant l'entrée en vigueur du présent arrêté ;
-
-f.
-
-les médecins exerçant à titre indépendant ou dépendant au sein d'une institution
-de soins ambulatoires au sens de l'article 36a LAMal ou dans le domaine
-ambulatoire d'un hôpital au sens de l'article 39 LAMal et qui ont été admis à
-pratiquer à charge de l'assurance-maladie obligatoire avant l'entrée en vigueur
-du présent arrêté, s'ils continuent d'exercer au sein de la même institution ou
-dans le domaine ambulatoire du même hôpital.
-[C] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+les médecins assistants et chefs de clinique adjoints, toutes spécialités confondues, exerçant
+leur activité dans un établissement reconnu au sens de l'article 39 LAMal[A] .
+[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 4
 
 Exception particulière
 
-1 Les médecins ne peuvent se prévaloir d'une exception que dans l'un des deux cas
+1 Les médecins peuvent se prévaloir d'une exception lorsqu'ils pallient une insuffisance de la
 
-suivants :
-a.
-
-le médecin concerné reprend l'activité d'un médecin admis à pratiquer à charge
-de l'assurance-maladie, soit à titre individuel, soit dans une institution de soins
-ambulatoires ou dans un hôpital ;
-
-2
-
-b.
-
-le médecin pallie à une insuffisance de la couverture des besoins de la
-population dans une région et/ou dans une spécialité donnée.
+couverture des besoins de la population pour une spécialité donnée dans une région ou pour des
+motifs particuliers de recherches et de formations.
 
 Art. 5
 
 Transmission de la demande
 
-1 Le médecin qui entend se prévaloir d'une admission particulière au sens de
+1 Le requérant qui entend se prévaloir d'une admission particulière au sens de l'article 4 s'adresse au
 
-l'article 4 s'adresse au département par l'intermédiaire du Service de la santé publique
-(ci-après : le service).
-2 Le médecin transmet au service toutes les informations utiles au traitement de sa
+département par l'intermédiaire du Service de la santé publique (ci-après : le service).
 
-demande.
+2 Le requérant transmet au service une demande motivée ainsi que toutes les informations utiles au
+
+traitement de celle-ci.
 
 Art. 6
 
 Instruction
 
-1 Avant de se prononcer, le département demande le préavis du service qui examine les
+1 Avant de se prononcer, le département demande le préavis du service qui examine les demandes,
 
-demandes, en collaboration avec l'association professionnelle représentative des
-médecins, en vertu des critères mentionnés à l'article 5 OLAF[B] .
+après consultation des partenaires concernés, notamment en vertu des critères mentionnés à
+l'article 5 OLAF[B] .
 
-2 Le service peut requérir l'avis des autres partenaires concernés, des assureurs maladie
+[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de prestations à
 
-et des organisations de patients.
-
-[B] Ordonnance du 03.07.2013 sur la limitation de l’admission des fournisseurs de
-
-prestations à pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
+pratiquer à la charge de l’assurance-maladie obligatoire (RS 832.103)
 
 Art. 7
 
 Décision
 
-1 La décision du département est communiquée au demandeur, ainsi qu'à santésuisse
+1 La décision du département est communiquée au requérant, ainsi qu'à santésuisse et aux partenaires
 
-et à l'association professionnelle concernée.
+concernés.
 
-2 Le département peut assortir l'admission à pratiquer à charge de l'assurance-maladie
+2 Le département peut assortir les autorisations de pratiquer à charge de l'assurance-maladie
 
-obligatoire de conditions, en particulier la limiter à une région ou à une spécialité.
+obligatoire de conditions, en particulier les limiter à une spécialité, à une commune, au lieu d'activité
+professionnelle ou pour une période donnée.
+
+2
 
 Art. 8
 
 Emolument
 
-1 L'octroi d'une autorisation de pratiquer à charge de l'assurance-maladie obligatoire
+1 L'octroi d'une autorisation de pratiquer à charge de l'assurance-maladie obligatoire donne lieu à la
 
-donne lieu à la perception d'un émolument de CHF 565.-.
+perception d'un émolument de CHF 565.-.
 
-2 L'examen d'une demande d'exception au sens de l'article 4 donne lieu à la perception
+2 L'examen d'une demande d'exception au sens de l'article 4 donne lieu à la perception d'un émolument
 
-d'un émolument de CHF 300.-. Cas échéant, ce montant est imputé sur l'émolument
-perçu pour l'octroi de l'autorisation conformément à l'alinéa 1.
+de CHF 300.-. Cas échéant, ce montant est imputé sur l'émolument perçu pour l'octroi de l'autorisation
+conformément à l'alinéa 1er.
 
 Art. 9
 
 Devoir d'information
 
-1 Toute modification du nombre de médecins exerçant dans une institution de soins
+1 Les institutions de soins ambulatoires au sens de l'article 36a LAMal[A] , de même que les hôpitaux
 
-ambulatoires au sens de l'article 36a LAMal, ainsi que toute modification relative à leur
-période d'emploi, leur spécialité ou leur taux d'activité, doit être annoncée dans le délai
-d'un mois au service.
+visés par l'article 39 LAMal déployant des activités ambulatoires transmettent au service dans
+les 60 jours à compter de la date d'entrée en vigueur du présent arrêté la liste nominative des médecins
+y compris les médecins assistants et chefs de clinique adjoints avec indication de leur spécialité et de
+leur taux d'activité consacré au domaine ambulatoire.
+2 Les informations demandées à l'alinéa 1 doivent en outre parvenir au service d'ici au 31 mars de
 
-3
+chaque année.
 
-2 Pour les hôpitaux, au sens de l'article 39 LAMal, déployant une activité ambulatoire, le
+3 Le service peut demander toute autre information utile auprès des institutions de soins ambulatoires
 
-département définit, après avoir consulté les partenaires concernés, les critères qui
-serviront à mesurer et réguler l'activité ambulatoire hospitalière.
+et des hôpitaux.
 
-3 Le département peut demander toute autre information utile auprès des institutions de
-
-soins ambulatoires et des hôpitaux.
+[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 10
 
 Expiration des admissions
 
-1 L'admission est caduque lorsque le médecin n'a pas facturé au moyen de son numéro
+1 L'admission est caduque lorsque :
 
-de registre du code créancier, dans un délai de 6 mois après la délivrance de ce dernier.
-Pour les hôpitaux et les institutions de soins ambulatoires, il incombe à ces derniers de
-démontrer que cette condition est satisfaite.
-2 Une prolongation du délai fixé à l'alinéa 1 peut être accordée par le département. La
+a.
 
-demande doit être formulée par écrit et motivée. Le département n'accorde la
-prolongation que si elle est fondée sur de justes motifs.
+le médecin n'a pas facturé au moyen de son numéro de registre du code créancier, dans un délai
+de 6 mois après la délivrance de ce dernier. Pour les hôpitaux et les institutions de soins
+ambulatoires, il incombe à ces derniers de démontrer que cette condition est satisfaite.
+
+2 Une prolongation du délai fixé à l'alinéa 1er peut être accordée par le département. La demande doit
+
+être formulée par écrit et motivée. Le département n'accorde la prolongation que si elle est fondée sur
+de justes motifs.
 
 Art. 11
 
 Abrogation
 
-1 L'arrêté du 21 août 2013 sur la limitation de l'admission des fournisseurs de
+1 L'arrêté du 29 juin 2016 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à
 
-prestations à pratiquer à la charge de l'assurance-maladie est abrogé.
+la charge de l'assurance-maladie est abrogé.
 
 Art. 12
 
 Entrée en vigueur
 
-1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent
+1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
 
-arrêté qui entre en vigueur le 1er juillet 2016 et échoit le 30 juin 2019.
+en vigueur le 1er avril 2018 et échoit le 30 juin 2019.
 
-4
+3
