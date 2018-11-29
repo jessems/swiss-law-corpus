@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20180301-it-pdf-a.pdf"
+version: "2018-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20181130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20181130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° marzo 2018)
+del 30 maggio 2011 (Stato 30 novembre 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -319,8 +319,8 @@ a
 
 4
 
-Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del 18 ago.
-2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
+Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del
+18 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
 
 812.121.11
 
@@ -3307,8 +3307,8 @@ a
 
 22
 
-Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del 18 ago.
-2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
+Aggiornato dal n. I cpv. 1 delle O del DFI del 5 set. 2014 (RU 2014 3011) e del
+18 ago. 2017, in vigore dal 1° ott. 2017 (RU 2017 5003).
 
 812.121.11
 
@@ -6147,8 +6147,8 @@ Designazione
 
 Catinoni
 Qualsiasi sostanza (tranne bupropione, catinone, amfepramone, pirovalerone
-o le sostanze controllate degli elenchi a, b, d, f, g) la cui struttura deriva dal
-2-amino-1-fenil-1-propanone con una delle seguenti modifiche:
+o le sostanze controllate degli elenchi a, b, d, f nonché g) la cui struttura
+deriva dal 2-amino-1-fenil-1-propanone con una o più delle seguenti modifiche:
 – per sostituzione, di qualsiasi portata, nell’anello fenilico con gruppi
 alchilici, alcossi, alchilenediossi, aloalchili o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da uno o più sostituenti univalenti di altro tipo;
 – per sostituzione sulla posizione 3 con un sostituente alchilico;
@@ -6163,14 +6163,15 @@ quantitativi fino a 100 g.
 
 11
 
-12
-
 Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649). Aggiornato
 dai n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013 (RU 2013
 4515), del 3 nov. 2014 (RU 2014 4381), del 2 nov. 2015 (RU 2015 5093), del 1° nov.
-2016 (RU 2016 4197), dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017 (RU 2017 5003) e
-dal n. I dell’O del DFI del 2 feb. 2018, in vigore dal 1° mar. 2018 (RU 2018 949).
+2016 (RU 2016 4197), dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017 (RU 2017 5003),
+dai n. I delle O del DFI del 2 feb. 2018 (RU 2018 949) e del 2 nov. 2018, in vigore dal 30
+nov. 2018 (RU 2018 4287).
 RS 812.121.1
+
+12
 
 41
 
@@ -7130,22 +7131,22 @@ N-(2-Fluorbenzil)-4-iod-2,5-dimetossifenetilamina
 4-Clor-N-(2-fluorbenzil)-2,5-dimetossifenetilamina
 2-(4-Clor-2,5-dimetossifenil)-N-(2-fluorbenzil)etilamina
 
-145
-
-25B-NBF
-
 53
 
 812.121.11
 
-Numero
-
 Sostanze terapeutiche
+
+Numero
 
 Designazione
 
+145
+
+25B-NBF
 4-Brom-N-(2-fluorbenzil)-2,5-dimetossifenetilamina
 2-(4-Brom-2,5-dimetossifenil)-N-(2-fluorbenzil)etilamina
+
 146
 
 BOD
@@ -7219,21 +7220,21 @@ bk-2C-E
 bk-2C-P
 2-Amino-1-(2,5-dimetossi-4-propilfenil)etanone
 
-159
-
-bk-2C-i
-
 54
 
 O del DFI sugli elenchi degli stupefacenti
 
-Numero
-
 812.121.11
+
+Numero
 
 Designazione
 
+159
+
+bk-2C-i
 2-Amino-1-(4-isopropil-2,5-dimetossifenil)etanone
+
 160
 
 Alfa-Metiltriptamina
@@ -7303,21 +7304,21 @@ N-[1-(amminocarbonil)-2-metilpropil]-1-(cicloesilmetil)-1H-indazolo-3carbossamid
 
 ADB-CHMINACA
 N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3carbossamide
-
-172
-
-MDMB-CHMINACA
 55
 
 812.121.11
 
-Numero
-
 Sostanze terapeutiche
+
+Numero
 
 Designazione
 
+172
+
+MDMB-CHMINACA
 Metil-2-(1-(cicloesilmetil)-1H-indazolo-3-carbossamide)-3,3dimetilbutanoato
+
 173
 
 ...
@@ -7713,6 +7714,143 @@ N-(1-fenetilpiperidin-4-il)-N-fenil-tetraidrofurano-2-carbossamide
 O del DFI sugli elenchi degli stupefacenti
 
 812.121.11
+
+Numero
+
+Designazione
+
+236
+
+Fentanili
+Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d
+nonché f) la cui struttura deriva dalla 4-amminopiridina
+
+a condizione che:
+– sia sostituita sull’azoto dell’anello piperidinico con gruppi aril-alchilici o
+etero-aril-alchilici, e questi gruppi, così come la struttura C dell’anello
+piperidinico, possano essere ulteriormente sostituiti da gruppi alcossi,
+alcossicarbonilici, alchilici, arilici, alogeni e idrossilici in qualsiasi
+misura e in qualsiasi posizione;
+e inoltre
+– sia sostituita al gruppo amminico di 4-amminopiperidina con un gruppo
+arilico o etero-arilico, e questo gruppo possa essere ulteriormente
+sostituito da gruppi alcossi, alchilici, alogeni e idrossilici in qualsiasi
+misura e in qualsiasi posizione;
+e che infine
+– sia sostituita al gruppo amminico di 4-amminopiperidina con un qualsiasi
+gruppo acilico.
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+237
+
+Flunitrazolam
+1-metil-8-nitro-6-(2-fluorofenil)-4H-[1,2,4]triazolo[4,3-a][1,4]
+benzodiazepina
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+238
+
+Adinazolam
+1-(8-cloro-6-fenil-4H-[1,2,4] triazolo[4,3-a] [1,4] benzodiazepina-1-il)-N,Ndimetilmetanamina
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+239
+
+Dicloropano
+metil-3-(3,4-diclorofenil)-8-metil-8-azabiciclo[3.2.1]ottan-2-carbossilato
+
+240
+
+2-fluoroketamina
+2-(2-fluorofenil)-2-(metilammino)cicloesanone
+2-fluorodescloroketamina
+
+61
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
+
+241
+
+3-HO-PCE
+3-[1-(etilammino)cicloesil]fenolo
+3-idrossieticiclidina
+
+242
+
+Fluclotizolam
+2-clor-4-(2-fluorofenil)-9-metil-6H-tieno[3,2-f][1,2,4]triazolo[4,3-a][1,4]
+diazepina
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+243
+
+Troparil
+metil-8-metil-3-fenil-8-azabiciclo[3.2.1]ottano-2-carbossilato
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+244
+
+Ciclopropilfentanil
+N-fenil-N-[1-(2-feniletil)piperidina-4-il]ciclopropanocarbossammide
+
+245
+
+EMB-FUBINACA
+etil-2-[[1-[(4-fluorofenil)metil]-indazolo-3-carbonil]ammino]-3metilbutanoato
+etil-(1-(4-fluorobenzil)-1H-indazol-3-carbonil)valinato
+
+246
+
+Metizolam
+4-(2-clorofenil)-2-etil-6H-tieno[3,2-f][1,2,4]triazolo[4,3-a][1,4]diazepina
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+247
+
+Flualprazolam
+8-cloro-6-(2-fluorofenil)-1-metil-4H-[1,2,4]triazolo[4,3-a][1,4]
+benzodiazepina
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+248
+
+5F-Cumyl-P7AICA
+(1-(5-fluoropentil)-N-(2-fenilpropan-2-il)-7-azaindolo-3-carbossamide
+1-(5-fluoropentil)-N-(2-fenilpropan-2-il)pirrolo[2,3-b]piridina-3carbossammide
+
+249
+
+Metossiacetilfentanil
+2-metossi-N-fenil-N-[1-(2-feniletil)piperidina-4-il]acetamide
+
+250
+
+1,4-butandiolo
+L’uso industriale è escluso dalle misure di controllo. L’impiego privato non
+è escluso dalle misure di controllo.
+
+251
+
+Cumyl-4CN-BINACA
+1-(4-cianobutil)-N-(2-fenilpropan-2-il)indazolo-3-carbossiammide
+
+62
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
 Allegato 713
 (art. 2 cpv. 3)
 
@@ -7820,7 +7958,7 @@ N-fenetil-4-piperidone (NPP)
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 18 ago. 2017, in vigore dal
 1° ott. 2017 (RU 2017 5003).
 
-61
+63
 
 812.121.11
 
@@ -7900,7 +8038,7 @@ suoi esteri da 100 g
 Sono escluse dal controllo le aziende con autorizzazione di esercizio per
 l’impiego di sostanze controllate dell’elenco f.
 
-62
+64
 
 O del DFI sugli elenchi degli stupefacenti
 
@@ -7917,7 +8055,7 @@ da 100 g
 Sono escluse dal controllo le aziende con autorizzazione di esercizio per
 l’impiego di sostanze controllate dell’elenco f.
 
-63
+65
 
 812.121.11
 
@@ -7996,7 +8134,7 @@ Etiopia
 14
 15
 
-64
+66
 
 Aggiornato dal n. I cpv. 1 dell’O del DFI del 18 ago. 2017, in vigore dal 1° ott. 2017
 (RU 2017 5003).

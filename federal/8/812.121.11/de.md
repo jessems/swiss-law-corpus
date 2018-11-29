@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20180301-de-pdf-a.pdf"
+version: "2018-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20181130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20181130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. März 2018)
+vom 30. Mai 2011 (Stand am 30. November 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -6281,8 +6281,9 @@ Nummer Bezeichnung
 1
 
 Cathinone
-Jede Substanz (ausgenommen Bupropion, Cathinon, Amfepramon, Pyrovaleron oder kontrollierte Substanzen der Verzeichnisse a, b, d, f und g), deren
-Struktur abgeleitet wird von 2-Amino-1-phenyl-1-propanon durch Modifikation auf eine der folgenden Arten:
+Jede Substanz (ausgenommen Bupropion, Cathinon, Amfepramon, Pyrovaleron oder kontrollierte Substanzen der Verzeichnisse a, b, d, f und g),
+deren Struktur abgeleitet wird von 2-Amino-1-phenyl-1-propanon durch
+Modifikation auf eine oder mehrere der folgenden Arten:
 – durch Substitution im Phenylring mit Alkyl-, Alkoxy-, Alkylendioxy-,
 Halogenalkyl- oder Halogenid-Substituenten in irgendeinem Ausmass,
 unabhängig davon, ob diese im Phenylring durch einen oder mehrere andere univalente Substituenten weiter substituiert werden;
@@ -6314,9 +6315,9 @@ Substituenten weiter substituiert werden;
 Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
 gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
 (AS 2013 4515), vom 3. Nov. 2014 (AS 2014 4381), vom 2. Nov. 2015 (AS 2015 5093),
-vom 1. Nov. 2016 (AS 2016 4197), Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017 (AS
-2017 5003) und Ziff. I der V des EDI vom 2. Febr. 2018, in Kraft seit 1. März 2018 (AS
-2018 949).
+vom 1. Nov. 2016 (AS 2016 4197), Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017
+(AS 2017 5003), Ziff. I der V des EDI vom 2. Febr. 2018 (AS 2018 949) und vom
+2. Nov. 2018, in Kraft seit 30. Nov. 2018 (AS 2018 4287).
 SR 812.121.1
 
 12
@@ -6374,6 +6375,7 @@ b, d, f und g), deren Struktur abgeleitet wird von 1-(1-Naphthylmethyl)inden
 durch Substitution an der Position 3 des Indenrings mit Alkyl-, Alkenyl-,
 Cycloalkylmethyl-, Cycloalkylethyl- oder 2-(4-Morpholinyl)ethylSubstituenten, unabhängig von weiteren Substitutionen am Indenring in
 irgendeinem Ausmass oder von weiteren Substitutionen am Naphthylring in
+irgendeinem Ausmass.
 45
 
 812.121.11
@@ -6382,7 +6384,6 @@ Heilmittel
 
 Nummer Bezeichnung
 
-irgendeinem Ausmass.
 Naphthylmethylindene sind von der Kontrolle nach den Kapiteln 5 und 6 der
 Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den
 Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell
@@ -7788,9 +7789,7 @@ Ethyl-2-(4-fluorphenyl)-2-(piperidin-2-yl)acetat
 
 Meclonazepam
 5-(2-Chlorphenyl)-1,3-dihydro-3-methyl-7-nitro-2H-1,4-benzodiazepin-2-on
-Von der Kontrolle ausgenommen ist die industrielle und die
-wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der
-Kontrolle ausgenommen.
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
 
 232
 
@@ -7814,7 +7813,127 @@ N-(4-Fluorphenyl)-N-(1-phenethylpiperidin-4-yl)isobutyramid
 Tetrahydrofuranylfentanyl
 N-(1-Phenethylpiperidin-4-yl)-N-phenyltetrahydrofuran-2-carboxamid
 
+236
+
+Fentanyle
+Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a,
+b, d und f), deren Struktur abgeleitet wird von 4-Aminopiperidin,
+
 63
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
+
+sofern sie:
+– am Stickstoff des Piperidinrings mit Arylalkyl- oder Heteroarylalkylgruppen substituiert ist, wobei diese Gruppen sowie das C-Gerüst des
+Piperidinrings durch Alkoxy-, Alkoxycarbonyl, Alkyl-, Aryl-, Halogenund Hydroxygruppen in beliebigem Ausmass und beliebiger Position
+weiter substituiert sein können;
+und zusätzlich
+– an der Aminogruppe des 4-Aminopiperidins mit einer Aryl- oder Heteroarylgruppe substituiert ist, wobei diese Gruppe durch Alkoxy-, Alkyl-,
+Halogen- und Hydroxygruppen in beliebigem Ausmass und beliebiger
+Position weiter substituiert sein kann;
+sowie zusätzlich
+– an der Aminogruppe des 4-Aminopiperidins mit einer beliebigen Acylgruppe substituiert ist.
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+237
+
+Flunitrazolam
+1-Methyl-8-nitro-6-(2-fluorphenyl)-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+238
+
+Adinazolam
+1-(8-Chlor-6-phenyl-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin-1-yl)-N,Ndimethylmethanamin
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+239
+
+Dichloropan
+Methyl-3-(3,4-dichlorophenyl)-8-methyl-8-azabicyclo[3.2.1]octan-2carboxylat
+
+240
+
+2-Fluorketamin
+2-(2-Fluorphenyl)-2-methylaminocyclohexanon
+2-Fluordeschlorketamin
+
+241
+
+3-HO-PCE
+3-(1-Ethylaminocyclohexyl)phenol
+3-Hydroxyeticyclidin
+
+64
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
+242
+
+Fluclotizolam
+2-Chlor-4-(2-fluorphenyl)-9-methyl-6H-thien[3,2-f][1,2,4]triazol[4,3-a]
+[1,4]diazepin
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+243
+
+Troparil
+Methyl-8-methyl-3-phenyl-8-azabicyclo[3.2.1]octane-2-carboxylat
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+244
+
+Cyclopropylfentanyl
+N-Phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]cyclopropancarboxamid
+
+245
+
+EMB-FUBINACA
+Ethyl-2-[[1-[(4-fluorphenyl)methyl]indazol-3-carbonyl]amino]-3-methylbutanoat
+Ethyl-(1-(4-fluorobenzyl)-1H-indazol-3-carbonyl)valinat
+
+246
+
+Metizolam
+4-(2-Chlorphenyl)-2-ethyl-6H-thien[3,2-f][1,2,4]triazol[4,3-a][1,4]diazepin
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+247
+
+Flualprazolam
+8-Chlor-6-(2-fluorphenyl)-1-methyl-4H-[1,2,4]triazol[4,3a][1,4]benzodiazepin
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+248
+
+5F-Cumyl-P7AICA
+1-(5-Fluorpentyl)-N-(2-phenylpropan-2-yl)-7-azaindole-3-carboxamide
+1-(5-Fluorpentyl)-N-(2-phenylpropan-2-yl)pyrrol[2,3-b]pyridin-3carboxamid
+
+249
+
+Methoxyacetylfentanyl
+2-Methoxy-N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]acetamid
+
+250
+
+1,4-Butandiol
+Von der Kontrolle ausgenommen ist die industrielle Verwendung.
+Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+251
+
+CUMYL-4CN-BINACA
+1-(4-Cyanobutyl)-N-(2-phenylpropan-2-yl)indazol-3-carboxamid
+
+65
 
 812.121.11
 
@@ -7920,7 +8039,7 @@ N-Phenethyl-4-piperidon (NPP)
 
 13
 
-64
+66
 
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 18. Aug. 2017, in Kraft seit
 1. Okt. 2017 (AS 2017 5003).
@@ -7991,7 +8110,7 @@ N-Alkyl-N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure
 und deren Ester ab 100g
 Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f.
 
-65
+67
 
 812.121.11
 
@@ -8003,7 +8122,7 @@ Nummer Bezeichnung
 
 v
 
-66
+68
 
 N-[3’,4’-(Methylendioxy)phenyl]propan-2-ylcarbaminsäure und deren
 Ester ab 100g
@@ -8087,10 +8206,10 @@ Vereinigte Arabische Emirate
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 18. Aug. 2017, in Kraft seit
 1. Okt. 2017 (AS 2017 5003).
 
-67
+69
 
 812.121.11
 
-68
+70
 
 Heilmittel
