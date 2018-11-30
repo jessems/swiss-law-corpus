@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/131341/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/131346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Harmonisierung amtlicher Register (RegV)
-vom 12.03.2008 (Stand 01.08.2016)
+vom 12.03.2008 (Stand 01.12.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 bis 4, 6, 14 und 15 des Gesetzes vom 28. November 2006
@@ -369,7 +369,7 @@ h*
 im Aufgabenbereich der Polizei- und Militärdirektion:
 1. * die Kantonspolizei für die Erfüllung ihrer gesetzlichen Aufgaben nach
 Artikel 1 Absatz 1 des Polizeigesetzes vom 8. Juni 1997 (PolG) 1),
-2. * das Amt für Justizvollzug zwecks Erfüllung seiner Strafvollzugsaufgaben,
+2. * das Amt für Justizvollzug zwecks Erfüllung seiner Justizvollzugsaufgaben,
 3. * das Amt für Migration und Personenstand für die Ausstellung von
 Ausweisen und für die Wahrnehmung seiner Aufgaben im Bereich
 des Zivilstandswesens und des Migrationsdienstes,
@@ -726,7 +726,7 @@ Fachliche Weisungen
 Das KAIO erlässt die für die Harmonisierung der kantonalen Register notwendigen fachlichen Weisungen.
 2
 
-Es legt die Anforderungen für die Bearbeitung von Daten auf der GERES-Plattform fest. *
+Es legt die Anforderungen für die Bearbeitung von Daten auf der GERESPlattform fest. *
 3
 
 Es definiert die Schnittstellenspezifikation für die GERES-Plattform und bestimmt die Versionen dieser Spezifikation, die für die Datenübermittlung auf die
@@ -2130,13 +2130,23 @@ Inkrafttreten
 01.08.2016
 
 08.06.2016
+22.08.2018
+22.08.2018
+22.08.2018
 
 01.08.2016
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Art. 14 Abs. 1, e,
 2.
 Anhang 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1, e
+Art. 14 Abs. 1, e,
+2.
 
 Änderung
 geändert
@@ -2145,8 +2155,14 @@ BAG-Fundstelle
 16-042
 
 Inhalt geändert
+geändert
+geändert
+geändert
 
 16-042
+18-060
+18-060
+18-060
 
 152.051
 
@@ -2178,6 +2194,7 @@ Art. 10 Abs. 2, a
 Art. 13
 Art. 14
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b,
@@ -2194,8 +2211,6 @@ Art. 14 Abs. 1, c,
 3.
 Art. 14 Abs. 1, c,
 4.
-Art. 14 Abs. 1, c,
-5.
 
 Beschluss
 12.03.2008
@@ -2222,6 +2237,7 @@ Beschluss
 09.12.2015
 30.06.2010
 09.12.2015
+22.08.2018
 09.12.2015
 09.12.2015
 09.12.2015
@@ -2251,6 +2267,7 @@ Inkrafttreten
 01.02.2016
 01.09.2010
 01.02.2016
+01.12.2018
 01.02.2016
 01.02.2016
 01.02.2016
@@ -2282,6 +2299,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -2309,6 +2327,7 @@ BAG-Fundstelle
 16-001
 10-60
 16-001
+18-060
 16-001
 16-001
 16-001
@@ -2335,14 +2354,6 @@ eingefügt
 
 12-96
 16-001
-16-001
-
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
 16-001
 
 09.12.2015
@@ -2372,6 +2383,8 @@ eingefügt
 27
 Element
 Art. 14 Abs. 1, c,
+5.
+Art. 14 Abs. 1, c,
 6.
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, d
@@ -2391,8 +2404,11 @@ Art. 14 Abs. 1, d,
 7.
 Art. 14 Abs. 1, e
 Art. 14 Abs. 1, e
+Art. 14 Abs. 1, e
 Art. 14 Abs. 1, e,
 1.
+Art. 14 Abs. 1, e,
+2.
 Art. 14 Abs. 1, e,
 2.
 Art. 14 Abs. 1, e,
@@ -2412,11 +2428,6 @@ Art. 14 Abs. 1, g,
 2.
 Art. 14 Abs. 1, g,
 3.
-Art. 14 Abs. 1, h
-Art. 14 Abs. 1, h,
-1.
-Art. 14 Abs. 1, h,
-2.
 
 152.051
 Beschluss
@@ -2429,6 +2440,14 @@ Inkrafttreten
 eingefügt
 
 BAG-Fundstelle
+16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
 16-001
 
 29.10.2014
@@ -2497,18 +2516,22 @@ eingefügt
 
 24.10.2012
 09.12.2015
+22.08.2018
 09.12.2015
 
 01.01.2013
 01.02.2016
+01.12.2018
 01.02.2016
 
+geändert
 geändert
 geändert
 eingefügt
 
 12-96
 16-001
+18-060
 16-001
 
 09.12.2015
@@ -2526,6 +2549,14 @@ eingefügt
 geändert
 
 16-042
+
+22.08.2018
+
+01.12.2018
+
+geändert
+
+18-060
 
 09.12.2015
 
@@ -2587,28 +2618,13 @@ eingefügt
 
 16-001
 
-09.12.2015
-09.12.2015
-
-01.02.2016
-01.02.2016
-
-geändert
-eingefügt
-
-16-001
-16-001
-
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
-16-001
-
 152.051
 Element
+Art. 14 Abs. 1, h
+Art. 14 Abs. 1, h,
+1.
+Art. 14 Abs. 1, h,
+2.
 Art. 14 Abs. 1, i
 Art. 14 Abs. 1, k
 Art. 14 Abs. 1, k
@@ -2649,155 +2665,155 @@ Art. 17 Abs. 1
 Art. 17 Abs. 1, a
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, c
-Art. 17 Abs. 1, d
-Art. 17 Abs. 2
-Art. 17 Abs. 2, a
-Art. 17 Abs. 2, b
-Art. 18
 
 28
 Beschluss
-09.12.2015
-26.10.2011
-26.10.2011
-09.12.2015
-26.10.2011
-09.12.2015
-26.10.2011
-09.12.2015
-24.10.2012
-09.12.2015
-24.10.2012
-09.12.2015
-24.10.2012
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
 09.12.2015
 09.12.2015
 
 Inkrafttreten
 01.02.2016
-01.01.2012
-01.01.2012
-01.02.2016
-01.01.2012
-01.02.2016
-01.01.2012
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
 01.02.2016
 
 Änderung
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
 
 BAG-Fundstelle
+16-001
+16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
+16-001
+
+09.12.2015
+26.10.2011
+26.10.2011
+09.12.2015
+26.10.2011
+09.12.2015
+26.10.2011
+09.12.2015
+24.10.2012
+09.12.2015
+24.10.2012
+09.12.2015
+24.10.2012
+09.12.2015
+29.10.2014
+09.12.2015
+29.10.2014
+09.12.2015
+29.10.2014
+09.12.2015
+29.10.2014
+09.12.2015
+29.10.2014
+09.12.2015
+29.10.2014
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+
+01.02.2016
+01.01.2012
+01.01.2012
+01.02.2016
+01.01.2012
+01.02.2016
+01.01.2012
+01.02.2016
+01.01.2013
+01.02.2016
+01.01.2013
+01.02.2016
+01.01.2013
+01.02.2016
+01.01.2015
+01.02.2016
+01.01.2015
+01.02.2016
+01.01.2015
+01.02.2016
+01.01.2015
+01.02.2016
+01.01.2015
+01.02.2016
+01.01.2015
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
 16-001
 11-120
 11-129
@@ -2838,14 +2854,14 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
-16-001
-16-001
-16-001
-16-001
-16-001
 
 29
 Element
+Art. 17 Abs. 1, d
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
+Art. 18
 Art. 18 Abs. 1
 Art. 18 Abs. 1
 Art. 18 Abs. 1, a
@@ -2886,14 +2902,14 @@ Art. 19 Abs. 2, b
 Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 20
-Art. 20 Abs. 1
-Art. 20 Abs. 1, a
-Art. 20 Abs. 1, b
-Art. 20 Abs. 2
-Art. 20 Abs. 2, a
 
 152.051
 Beschluss
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 26.10.2011
 09.12.2015
 01.07.2009
@@ -2934,13 +2950,13 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
 
 Inkrafttreten
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.01.2012
 01.02.2016
 01.10.2009
@@ -2981,13 +2997,13 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
 
 Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
 geändert
 geändert
 aufgehoben
@@ -3028,13 +3044,13 @@ eingefügt
 geändert
 eingefügt
 Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
 
 BAG-Fundstelle
+16-001
+16-001
+16-001
+16-001
+16-001
 11-120
 16-001
 09-81
@@ -3075,17 +3091,14 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
-16-001
-16-001
-16-001
-16-001
-16-001
 
 152.051
-
-30
-
 Element
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 2
+Art. 20 Abs. 2, a
 Art. 20 Abs. 2, b
 Art. 20 Abs. 2, c
 Art. 20 Abs. 3
@@ -3125,9 +3138,14 @@ Art. 35
 Titel T1
 Art. T1-1
 Anhang 1
-Anhang 1
 
+30
 Beschluss
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 09.12.2015
 09.12.2015
 09.12.2015
@@ -3167,7 +3185,6 @@ Beschluss
 30.06.2010
 30.06.2010
 29.10.2014
-09.12.2015
 
 Inkrafttreten
 01.02.2016
@@ -3187,6 +3204,11 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.01.2013
 01.02.2016
 01.02.2016
@@ -3208,25 +3230,14 @@ Inkrafttreten
 01.02.2016
 01.09.2010
 01.09.2010
-01.01.2015
-01.02.2016
-
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 3
-
-08.06.2016
-01.07.2009
-24.10.2012
-29.10.2014
-
-01.08.2016
-01.10.2009
-01.01.2013
 01.01.2015
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3266,12 +3277,6 @@ aufgehoben
 eingefügt
 eingefügt
 Inhalt geändert
-Name und Inhalt
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
 16-001
@@ -3291,6 +3296,11 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
+16-001
+16-001
+16-001
+16-001
+16-001
 12-96
 16-001
 16-001
@@ -3312,29 +3322,55 @@ BAG-Fundstelle
 16-001
 10-60
 10-60
-14-99
-16-001
-16-042
-09-81
-12-96
 14-99
 
 31
-Element
-Anhang 3
 
 152.051
+
+Element
+Anhang 1
+
 Beschluss
 09.12.2015
 
 Inkrafttreten
 01.02.2016
 
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+
+08.06.2016
+01.07.2009
+24.10.2012
+29.10.2014
+09.12.2015
+
+01.08.2016
+01.10.2009
+01.01.2013
+01.01.2015
+01.02.2016
+
 Änderung
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 
 BAG-Fundstelle
+16-001
+16-042
+09-81
+12-96
+14-99
 16-001
 
 Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
