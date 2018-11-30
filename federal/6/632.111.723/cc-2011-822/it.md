@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Ordinanza del 23 novembre 2011 concernente i contributi all'esportazione di prodotti agricoli trasformati (Ordinanza sui contributi all'esportazione)"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20160401-it-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20181201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di prodotti agricoli trasformati
 632.111.723
 
 (Ordinanza sui contributi all’esportazione)
-del 23 novembre 2011 (Stato 1° aprile 2016)
+del 23 novembre 2011 (Stato 1° dicembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -247,57 +247,57 @@ L’Amministrazione federale delle dogane (AFD) pubblica le fonti dei prezzi dei
 prodotti di base e i prezzi dei prodotti di base su cui si fondano le aliquote dei contributi all’esportazione.
 
 Sezione 3: Procedura
-Art. 9
+Art. 99
 
-Attribuzione preliminare dei mezzi a disposizione
+Attribuzione preliminare dei mezzi a disposizione per dicembre 2018
 
-1 Ai richiedenti ai quali sono stati concessi contributi all’esportazione nell’anno
+1 Ai richiedenti ai quali sono stati concessi contributi all’esportazione nel mese di
 
-precedente è riservato un importo per l’anno di contribuzione in questione. L’AFD
-riserva a tale scopo il 75 per cento dei mezzi a disposizione e comunica ai richiedenti
-su quale importo possono contare.
-2 L’anno di contribuzione inizia il 1° dicembre dell’anno precedente e termina il
-
-30 novembre dell’anno in corso.
-3 I mezzi finanziari sono riservati in base:
+dicembre 2017 è riservato un importo per il mese di contribuzione di dicembre 2018.
+L’AFD riserva a tale scopo il 75 per cento dei mezzi a disposizione e comunica ai
+richiedenti su quale importo possono contare.
+2 I mezzi finanziari sono riservati in base:
 
 a.
 
 al tipo e alla quantità dei prodotti di base secondo l’articolo 1 che sono stati
-esportati dal richiedente durante l’anno di contribuzione precedente; e
+esportati dal richiedente nel mese di dicembre 2017; e
 
 b.
 
-alle aliquote dei contributi all’esportazione in vigore al momento in cui i
-mezzi sono stati riservati.
+alle aliquote dei contributi all’esportazione non ridotte in vigore al momento
+in cui i mezzi sono stati riservati.
 
-4 Se superano il 75 per cento dei mezzi disponibili, gli importi riservati conforme-
+3 Se superano il 75 per cento dei mezzi disponibili per dicembre 2018, gli importi
 
-mente al capoverso 3 sono ridotti in funzione dei contributi all’esportazione concessi
-al richiedente durante l’anno di contribuzione precedente. A tale proposito l’AFD
-provvede affinché gli importi fino a 100 000 franchi non siano ridotti.
+riservati conformemente al capoverso 2 sono ridotti in funzione degli importi concessi
+al richiedente nel mese di dicembre 2017. A tale proposito l’AFD provvede affinché
+gli importi fino a 8000 franchi non siano ridotti.
+4 Il 25 per cento dei mezzi disponibili sono riservati per i richiedenti:
+
+9
 
 4
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° dic. 2018 (RU 2018 3935).
 
 O sui contributi all’esportazione
 
 632.111.723
 
-5 Il 25 per cento dei mezzi disponibili sono riservati per i richiedenti:
-
 a.
 
-ai quali non sono stati concessi contributi all’esportazione durante l’anno di
-contribuzione precedente;
+ai quali non sono stati concessi contributi all’esportazione nel mese di
+dicembre 2017;
 
 b.
 
 che hanno esaurito l’importo riservato.
 
-6 Se per gli importi riservati secondo il capoverso 1 non è stata presentata una do-
+5 Gli importi riservati secondo il capoverso 1 per i quali non è stata presentata una
 
-manda di contributi all’esportazione entro il 31 dicembre dell’anno previsto a questo
-scopo, tali importi possono essere utilizzati secondo il capoverso 5.
+domanda di contributi all’esportazione entro il 28 febbraio 2019 possono essere
+utilizzati secondo il capoverso 4.
 Art. 10
 
 Concessione dei contributi
@@ -354,19 +354,19 @@ zione doganale d’esportazione, nella forma prevista dal diritto doganale.
 data d’accettazione della dichiarazione doganale d’esportazione da parte
 dell’ufficio doganale è determinante per stabilire quale aliquota del contributo
 all’esportazione è applicabile.
-
-5
-
-632.111.723
 Art. 13
-
-Tariffe doganali
 
 Calcolo dei contributi all’esportazione
 
 1 I contributi all’esportazione sono calcolati secondo le quantità di prodotti di base
 
 impiegate nella fabbricazione dei prodotti trasformati esportati. Le quantità sono
+5
+
+632.111.723
+
+Tariffe doganali
+
 determinate in per cento, conformemente alla ricetta di fabbricazione del prodotto
 esportato.
 2 Se è comprovato che la fabbricazione cagiona perdite derivanti dall’evaporazione, il
@@ -492,8 +492,8 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 dicembre 20049 sui contributi all’esportazione è abrogata.
-9
+L’ordinanza del 22 dicembre 200410 sui contributi all’esportazione è abrogata.
+10
 
 [RU 2005 533, 2006 867 all. n. 1, 2007 1469 all. 4 n. 16]
 
