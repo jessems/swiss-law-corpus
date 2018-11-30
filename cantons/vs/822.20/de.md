@@ -3,302 +3,162 @@ jurisdiction: "VS"
 number: "822.20"
 title: "Gesetz betreffend die Ladenöffnung"
 lang: "de"
-version: "2002-11-01"
-source: "https://www.lexfind.ch/tolv/93819/de"
+version: "2018-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.20/versions/2460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18640"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.20
 
-Gesetz
-betreffend die Ladenöffnung
-vom 22.03.2002 (Stand 01.11.2002)
+Gesetz<br>betreffend die Ladenöffnung
+
+vom 22.03.2002 (Stand 01.12.2018)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 10, 31 und 42 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich - Definition
+###### Art. 1 Geltungsbereich - Definition
 
-Das vorliegende Gesetz ist auf alle Läden anwendbar. Als Laden im Sinne
-dieses Gesetzes gilt jedes Lokal oder jede Einrichtung, die der Öffentlichkeit zugänglich und in ständiger oder vorübergehender Weise für den Verkauf, die Vermietung und die Bestellungsaufnahme von Waren jeder Art
-nutzbar sind.
-1
+<sup>1</sup> Das vorliegende Gesetz ist auf alle Läden anwendbar. Als Laden im Sinne dieses Gesetzes gilt jedes Lokal oder jede Einrichtung, die der Öffentlichkeit zugänglich und in ständiger oder vorübergehender Weise für den Verkauf, die Vermietung und die Bestellungsaufnahme von Waren jeder Art nutzbar sind.
 
-Alle zeitweiligen oder wandernden Tätigkeiten (Reisendengewerbe), einschliesslich Märkte, Messen, Vorführungen und Ausstellungen sind, sofern
-es das vorliegende Gesetz nicht anders bestimmt, den generellen Bestimmungen über die Ladenöffnungszeiten unterstellt.
-2
+<sup>2</sup> Alle zeitweiligen oder wandernden Tätigkeiten (Reisendengewerbe), einschliesslich Märkte, Messen, Vorführungen und Ausstellungen sind, sofern es das vorliegende Gesetz nicht anders bestimmt, den generellen Bestimmungen über die Ladenöffnungszeiten unterstellt.
 
-Vorbehalten bleiben die Bestimmungen des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 17. Februar 1995
-(GGG).
-3
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 17. Februar 1995 (GGG).
 
-Art. 2
+###### Art. 2 Zuständige Behörden
 
-Zuständige Behörden
+<sup>1</sup> Die Gemeinden sind für den Vollzug des vorliegenden Gesetzes zuständig.
 
-Die Gemeinden sind für den Vollzug des vorliegenden Gesetzes zuständig.
-1
+<sup>2</sup> Das Departement, in dessen Zuständigkeit der Erlass von Bestimmungen betreffend die Ladenöffnungszeiten fällt, vertreten durch die zuständige Dienststelle, ist die Aufsichtsbehörde. Sie kann an Stelle der Gemeinden handeln, falls diese ihre Aufgabe nicht erfüllen.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Wöchentliche Öffnungszeit
 
-1
+<sup>1</sup> Die Läden können von Montag bis Freitag bis 18.30 Uhr geöffnet bleiben.
 
-822.20
-Das Departement, in dessen Zuständigkeit der Erlass von Bestimmungen
-betreffend die Ladenöffnungszeiten fällt, vertreten durch die zuständige
-Dienststelle, ist die Aufsichtsbehörde. Sie kann an Stelle der Gemeinden
-handeln, falls diese ihre Aufgabe nicht erfüllen.
-2
+<sup>2</sup> Der Gemeinderat legt nach Anhörung des lokalen Gewerbevereins an einem in Absatz 1 genannten Tag eine verlängerte Öffnung bis 21 Uhr fest.
 
-Art. 3
-1
+<sup>3</sup> Am Samstag und am Vortag von Feiertagen sind die Läden spätestens um 17 Uhr zu schliessen.
 
-Wöchentliche Öffnungszeit
+<sup>4</sup> Im Rahmen der in diesem Artikel festgehaltenen Grenzen kann jeder Laden seine eigenen Öffnungszeiten festlegen.
 
-Die Läden können von Montag bis Freitag bis 18.30 Uhr geöffnet bleiben.
+###### Art. 4 Sonn- und Feiertage
 
-Der Gemeinderat legt nach Anhörung des lokalen Gewerbevereins an einem in Absatz 1 genannten Tag eine verlängerte Öffnung bis 21 Uhr fest.
-2
+<sup>1</sup> Die Läden müssen an den Sonn- und Feiertagen geschlossen sein.
 
-Am Samstag und am Vortag von Feiertagen sind die Läden spätestens
-um 17 Uhr zu schliessen.
-3
+###### Art. 5 Vorbehalt
 
-Im Rahmen der in diesem Artikel festgehaltenen Grenzen kann jeder Laden seine eigenen Öffnungszeiten festlegen.
-4
+<sup>1</sup> Vorbehalten bleiben die Bestimmungen der Bundesgesetzgebung, insbesondere des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel.
 
-Art. 4
-1
+# 2 Ausnahmen
 
-Sonn- und Feiertage
+###### Art. 6 Sonn- und Feiertage
 
-Die Läden müssen an den Sonn- und Feiertagen geschlossen sein.
+<sup>1</sup> Bäckereien, Konditoreien, Molkereien, Blumengeschäfte, Kioske, Tabak- und Zeitungsläden können an Sonn- und Feiertagen bis 18.30 Uhr geöffnet sein, unter Vorbehalt dass sie nicht Teil eines Einkaufszentrums bilden.
 
-Art. 5
+<sup>2</sup> Für die übrigen Läden kann der Gemeinderat pro Jahr bis zu zwei Sonn- oder Feiertage bezeichnen, an denen diese Läden bis 18.30 Uhr geöffnet sein können. \*
 
-Vorbehalt
+<sup>3</sup> Eine der Öffnungen im Sinne von Absatz 2 muss im Zusammenhang mit einem besonderen Ereignis wie Volksfest, Weihnachtsmarkt, kulturelle oder sportliche Veranstaltung stehen. \*
 
-Vorbehalten bleiben die Bestimmungen der Bundesgesetzgebung, insbesondere des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
-Handel.
-1
+###### Art. 7 Weihnachtszeit
 
-2 Ausnahmen
-Art. 6
+<sup>1</sup> Während der Weihnachtszeit vom 1. bis 23. Dezember können die Läden an drei Werktagen bis 22 Uhr geöffnet sein.
 
-Sonn- und Feiertage
+<sup>2</sup> Die wöchentliche verlängerte Öffnung gemäss Artikel 3 wird während der Wochen im Dezember mit verlängerter Öffnung bis 22 Uhr aufgehoben.
 
-Bäckereien, Konditoreien, Molkereien, Blumengeschäfte, Kioske, Tabakund Zeitungsläden können an Sonn- und Feiertagen bis 18.30 Uhr geöffnet
-sein, unter Vorbehalt dass sie nicht Teil eines Einkaufszentrums bilden.
-1
+<sup>3</sup> Der Gemeinderat legt die Abende der verlängerten Spezialöffnung fest. Er hört vorgängig den lokalen Gewerbeverein an.
 
-Der Gemeinderat kann für die übrigen Läden pro Jahr höchstens eine
-Ausnahmebewilligung betreffend die Bestimmungen der Öffnung an Sonnund Feiertagen erteilen, und zwar von 13 Uhr bis 18 Uhr.
-2
+###### Art. 8 Ständige Öffnung
 
-Diese Ausnahmebewilligung muss im Zusammenhang mit einem besonderen Ereignis wie Volksfeste, Weihnachtsmärkte, kulturelle oder sportliche
-Veranstaltungen stehen.
-3
+<sup>1</sup> Unter Vorbehalt eines Gemeindereglements, welche diese Art von Aktivitäten regelt, unterliegt das Anbieten von Leistungen aus automatischen Apparaten keinen Öffnungszeiten.
 
-2
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Bundesrechts.
 
-822.20
-Art. 7
+###### Art. 9 Familienbetriebe und Lebensmittelläden
 
-Weihnachtszeit
+<sup>1</sup> Die Läden, welche als Familienbetriebe gemäss Artikel 4 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel gelten, sowie Lebensmittelläden bis 100m² Verkaufsfläche können von Montag bis Samstag bis 20 Uhr, am von der Gemeinde festgelegten verlängerten Verkaufsabend bis 21 Uhr sowie an Sonn- und Feiertagen bis 12 Uhr geöffnet sein.
 
-Während der Weihnachtszeit vom 1. bis 23. Dezember können die Läden
-an drei Werktagen bis 22 Uhr geöffnet sein.
-1
+###### Art. 10 Besondere Gruppen von Läden
 
-Die wöchentliche verlängerte Öffnung gemäss Artikel 3 wird während der
-Wochen im Dezember mit verlängerter Öffnung bis 22 Uhr aufgehoben.
-2
+<sup>1</sup> Die nachgenannten besonderen Gruppen von Läden können die ganze Woche sowie an Sonn- und Feiertagen bis spätestens 22 Uhr geöffnet sein:
 
-Der Gemeinderat legt die Abende der verlängerten Spezialöffnung fest. Er
-hört vorgängig den lokalen Gewerbeverein an.
-3
+- a) Degustations- und Verkaufszentren von Walliser Landwirtschaftsprodukten, welche die Voraussetzungen des GGG erfüllen;
+- b) Galerien und Ateliers, die Kunstgegenstände verkaufen;
+- c) Lebensmittelläden an Tankstellen, deren Verkaufsfläche 100 Quadratmeter nicht übersteigt;
+- d) Läden innerhalb von Campings und von kulturellen Anlagen, Sport- und Freizeitanlagen, deren Verkaufsfläche 100 Quadratmeter nicht übersteigt;
+- e) Video-Clubs.
 
-Art. 8
+<sup>2</sup> Märkte, Messen, Vorführungen und Ausstellungen sind spätestens um 22 Uhr zu schliessen.
 
-Ständige Öffnung
+# 3 Touristische Orte
 
-Unter Vorbehalt eines Gemeindereglements, welche diese Art von Aktivitäten regelt, unterliegt das Anbieten von Leistungen aus automatischen Apparaten keinen Öffnungszeiten.
-1
+###### Art. 11 Definition
 
-2
+<sup>1</sup> Als touristische Orte im Sinne dieses Gesetzes gelten Kur-, Sport-, Ausflugs- und Erholungsorte, in denen der Fremdenverkehr von wesentlicher Bedeutung ist und erheblichen saisonmässigen Schwankungen unterliegt sowie die unmittelbaren Grenzortschaften zu Frankreich oder Italien.
 
-Vorbehalten bleiben die Bestimmungen des Bundesrechts.
+<sup>2</sup> Der Staatsrat bestimmt nach Anhörung der Gemeinden alle zwei Jahre mittels Beschluss die touristischen Orte.
 
-Art. 9
+###### Art. 12 Öffnungszeiten
 
-Familienbetriebe und Lebensmittelläden
+<sup>1</sup> In den touristischen Orten können die Läden während der ganzen Woche sowie an Sonn- und Feiertagen bis 21 Uhr geöffnet sein.
 
-Die Läden, welche als Familienbetriebe gemäss Artikel 4 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel gelten, sowie
-Lebensmittelläden bis 100m² Verkaufsfläche können von Montag bis Samstag bis 20 Uhr, am von der Gemeinde festgelegten verlängerten Verkaufsabend bis 21 Uhr sowie an Sonn- und Feiertagen bis 12 Uhr geöffnet sein.
-1
+<sup>2</sup> Der Gemeinderat kann nach Anhörung des lokalen Gewerbevereins im Reglement restriktivere Öffnungszeiten festlegen. Dieses Reglement untersteht der Genehmigung durch den Staatsrat.
 
-Art. 10
+# 4 Strafbestimmungen und Rechtspflege
 
-Besondere Gruppen von Läden
+###### Art. 13 Verwaltungsstrafen
 
-Die nachgenannten besonderen Gruppen von Läden können die ganze
-Woche sowie an Sonn- und Feiertagen bis spätestens 22 Uhr geöffnet sein:
-1
+<sup>1</sup> Im Falle der Verletzung der Bestimmungen dieses Gesetzes bezüglich die verlängerte Öffnung, die Weihnachtszeit, die besonderen Gruppen von Läden, die ständige Öffnung sowie die Läden in den touristischen Orten, kann die zuständige Behörde die Öffnungszeiten gemäss Artikel 3 für eine Dauer von höchstens sechs Monaten auf jene der wöchentlichen Öffnung herabsetzen.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Ferner kann die zuständige Behörde im Falle der schweren oder wiederholten Verletzung dieser Bestimmungen die Schliessung des Ladens für die Dauer von höchstens zwei Wochen anordnen.
 
-e)
+<sup>3</sup> Bei Nichteinhaltung der Bestimmungen, aller vollstreckbaren Entscheide sowie von polizeilichen Anordnungen im Rahmen dieses Gesetzes kann die zuständige Behörde die Schliessung des Ladens für die Dauer von höchstens zwei Wochen anordnen.
 
-Degustations- und Verkaufszentren von Walliser Landwirtschaftsprodukten, welche die Voraussetzungen des GGG erfüllen;
-Galerien und Ateliers, die Kunstgegenstände verkaufen;
-Lebensmittelläden an Tankstellen, deren Verkaufsfläche 100 Quadratmeter nicht übersteigt;
-Läden innerhalb von Campings und von kulturellen Anlagen, Sportund Freizeitanlagen, deren Verkaufsfläche 100 Quadratmeter nicht
-übersteigt;
-Video-Clubs.
+###### Art. 14 Busse
 
-Märkte, Messen, Vorführungen und Ausstellungen sind spätestens um 22
-Uhr zu schliessen.
-2
+<sup>1</sup> Unabhängig von allfälligen Verwaltungsstrafen kann die zuständige Behörde gegen denjenigen, der den Bestimmungen dieses Gesetzes, allen vollstreckbaren Entscheiden sowie den polizeilichen Anordnungen in Anwendung dieses Gesetzes zuwiderhandelt, eine Busse von 500 bis 50'000 Franken aussprechen.
 
-3
+<sup>2</sup> Das Bussenverfahren erfolgt gemäss den Bestimmungen des Verwaltungsstrafrechts des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-822.20
-3 Touristische Orte
-Art. 11
+###### Art. 15 Beschwerde
 
-Definition
+<sup>1</sup> Entscheide des Gemeinderats oder der zuständigen kantonalen Behörde sind mittels Beschwerde an den Staatsrat anfechtbar.
 
-Als touristische Orte im Sinne dieses Gesetzes gelten Kur-, Sport-, Ausflugs- und Erholungsorte, in denen der Fremdenverkehr von wesentlicher
-Bedeutung ist und erheblichen saisonmässigen Schwankungen unterliegt
-sowie die unmittelbaren Grenzortschaften zu Frankreich oder Italien.
-1
+<sup>2</sup> Das Bussenverfahren erfolgt gemäss den Bestimmungen des Verwaltungsstrafrechts des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-Der Staatsrat bestimmt nach Anhörung der Gemeinden alle zwei Jahre
-mittels Beschluss die touristischen Orte.
-2
+# 5 Schlussbestimmungen
 
-Art. 12
+###### Art. 16 Aufhebung
 
-Öffnungszeiten
+<sup>1</sup> Die Artikel 10 und 11 des Gesetzes über die Handelspolizei vom 20. Januar 1969 werden aufgehoben.
 
-In den touristischen Orten können die Läden während der ganzen Woche
-sowie an Sonn- und Feiertagen bis 21 Uhr geöffnet sein.
-1
+###### Art. 17 Referendum und Inkrafttreten
 
-Der Gemeinderat kann nach Anhörung des lokalen Gewerbevereins im
-Reglement restriktivere Öffnungszeiten festlegen. Dieses Reglement untersteht der Genehmigung durch den Staatsrat.
-2
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-4 Strafbestimmungen und Rechtspflege
-Art. 13
+<sup>2</sup> Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen und bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes.
 
-Verwaltungsstrafen
+CSW BO/Abl. 19/2002
 
-Im Falle der Verletzung der Bestimmungen dieses Gesetzes bezüglich die
-verlängerte Öffnung, die Weihnachtszeit, die besonderen Gruppen von Läden, die ständige Öffnung sowie die Läden in den touristischen Orten, kann
-die zuständige Behörde die Öffnungszeiten gemäss Artikel 3 für eine Dauer
-von höchstens sechs Monaten auf jene der wöchentlichen Öffnung herabsetzen.
-1
+# Änderungstabelle - Nach Beschluss
 
-Ferner kann die zuständige Behörde im Falle der schweren oder wiederholten Verletzung dieser Bestimmungen die Schliessung des Ladens für die
-Dauer von höchstens zwei Wochen anordnen.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 22.03.2002 | 01.11.2002 | Erlass | Erstfassung | BO/Abl. 19/2002 |
+| 09.03.2018 | 01.12.2018 | Art. 6 Abs. 2 | geändert | RO/AGS 2018-020, 2018-052 |
+| 09.03.2018 | 01.12.2018 | Art. 6 Abs. 3 | geändert | RO/AGS 2018-020, 2018-052 |
 
-Bei Nichteinhaltung der Bestimmungen, aller vollstreckbaren Entscheide
-sowie von polizeilichen Anordnungen im Rahmen dieses Gesetzes kann die
-zuständige Behörde die Schliessung des Ladens für die Dauer von höchstens zwei Wochen anordnen.
-3
+# Änderungstabelle - Nach Artikel
 
-4
-
-822.20
-Art. 14
-
-Busse
-
-Unabhängig von allfälligen Verwaltungsstrafen kann die zuständige Behörde gegen denjenigen, der den Bestimmungen dieses Gesetzes, allen vollstreckbaren Entscheiden sowie den polizeilichen Anordnungen in Anwendung dieses Gesetzes zuwiderhandelt, eine Busse von 500 bis 50'000
-Franken aussprechen.
-1
-
-Das Bussenverfahren erfolgt gemäss den Bestimmungen des Verwaltungsstrafrechts des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-2
-
-Art. 15
-
-Beschwerde
-
-Entscheide des Gemeinderats oder der zuständigen kantonalen Behörde
-sind mittels Beschwerde an den Staatsrat anfechtbar.
-1
-
-Das Bussenverfahren erfolgt gemäss den Bestimmungen des Verwaltungsstrafrechts des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-2
-
-5 Schlussbestimmungen
-Art. 16
-
-Aufhebung
-
-Die Artikel 10 und 11 des Gesetzes über die Handelspolizei vom 20. Januar 1969 werden aufgehoben.
-1
-
-Art. 17
-1
-
-Referendum und Inkrafttreten
-
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-
-Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen und bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes.
-2
-
-5
-
-822.20
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.03.2002
-
-6
-
-Inkrafttreten
-01.11.2002
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 19/2002
-
-822.20
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-22.03.2002
-
-Inkrafttreten
-01.11.2002
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 19/2002
-
-7
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 22.03.2002 | 01.11.2002 | Erstfassung | BO/Abl. 19/2002 |
+| Art. 6 Abs. 2 | 09.03.2018 | 01.12.2018 | geändert | RO/AGS 2018-020, 2018-052 |
+| Art. 6 Abs. 3 | 09.03.2018 | 01.12.2018 | geändert | RO/AGS 2018-020, 2018-052 |
