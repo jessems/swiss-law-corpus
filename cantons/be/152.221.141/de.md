@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/127128/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/127133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Polizei- und Militärdirektion
 (Organisationsverordnung POM; OrV POM)
-vom 18.10.1995 (Stand 01.03.2018)
+vom 18.10.1995 (Stand 01.12.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 30 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -62,21 +62,21 @@ d * Amt für Migration und Personenstand (MIP),
 e * Amt für Bevölkerungsschutz, Sport und Militär (BSM).
 2
 Das Generalsekretariat und die übrigen Organisationseinheiten gliedern sich
-nach Bedarf in Stäbe, Abteilungen beziehungsweise Vollzugsanstalten und
-Heime, Unterabteilungen und Dienststellen.
+nach Bedarf in Stäbe, Abteilungen beziehungsweise Vollzugseinrichtungen und
+Heime, Unterabteilungen und Dienststellen. *
 3
 
 Für die folgenden Sachgebiete werden Zweigstellen der Zentralverwaltung
 gebildet:
 a*
 b
-c
+c*
 d*
 e
 
 Bevölkerungsschutz, Sport und Militär,
 Polizei,
-Straf- und Massnahmenvollzug,
+Justizvollzug,
 Zivilstands- und Ausweiswesen,
 Zulassung zum Strassen- und zum Schiffsverkehr.
 
@@ -272,12 +272,11 @@ Amt für Justizvollzug (AJV) *
 Das Amt für Justizvollzug *
 a*
 
-erfüllt alle mit dem Freiheitsentzug und der Betreuung zusammenhängenden Aufgaben unter Vorbehalt von Artikel 11 Absatz 1 Buchstabe i,
-b * betreut über die Bewährungshilfe Beschuldigte und Verurteilte, unter Einbezug ihrer Familien und der ihnen nahestehenden Personen, im Sinne
-der durchgehenden Betreuung und nach den Methoden der Sozialarbeit,
-c
-ist für Planung, Konzipierung, Führung und Betrieb von Vollzugsanstalten
-und Jugendheimen verantwortlich,
+erfüllt alle mit dem Justizvollzug zusammenhängenden Aufgaben unter
+Vorbehalt von Artikel 11 Absatz 1 Buchstabe i,
+b * übt im Rahmen der Bewährungshilfe und der sozialen Betreuung die im
+Schweizerischen Strafgesetzbuch vom 21. Dezember 1937 (StGB) 1) vorgesehenen Aufgaben aus,
+c * ist für Planung, Konzipierung, Führung und Betrieb von Justizvollzugsanstalten, Gefängnissen und Jugendheimen verantwortlich,
 d * besorgt die Vollzugsadministration und führt ein Vollzugsregister.
 2
 Es besorgt das Finanz-, Rechnungs- und Personalwesen, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich. *
@@ -302,6 +301,15 @@ h* …
 i * vollzieht die strafrechtliche Landesverweisung.
 2
 Es besorgt das Finanz-, Rechnungs- und Personalwesen, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich. *
+
+1)
+
+SR 311.0
+
+7
+
+152.221.141
+
 Art. 12
 Amt für Bevölkerungsschutz, Sport und Militär (BSM) *
 1
@@ -309,16 +317,8 @@ Das Amt für Bevölkerungsschutz, Sport und Militär *
 a
 
 vollzieht und überwacht alle dem Kanton personell und materiell zugewiesenen Aufgaben im Militärbereich;
-
-7
-
-152.221.141
-
-b*
-c*
-
-ist kantonale Fachstelle für Zivilschutz und Kulturgüterschutz;
-vollzieht die Aufgaben der Polizei- und Militärdirektion im Zusammenhang
+b * ist kantonale Fachstelle für Zivilschutz und Kulturgüterschutz;
+c * vollzieht die Aufgaben der Polizei- und Militärdirektion im Zusammenhang
 mit Katastrophen und Notlagen, soweit sie nicht einer anderen Organisationseinheit zugewiesen sind;
 d * leitet die Ausbildung der zivilen Führungsorgane auf Stufe Kanton und
 stellt die Schulung der koordinierten Einsätze sicher;
@@ -649,6 +649,11 @@ Beschluss
 24.01.2018
 24.01.2018
 24.01.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
 10
 Inkrafttreten
@@ -676,6 +681,11 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Art. 7 Abs. 1, r
@@ -702,6 +712,11 @@ Art. 9 Abs. 2
 Art. 10 Abs. 2
 Art. 11 Abs. 2
 Art. 12 Abs. 2
+Art. 2 Abs. 2
+Art. 2 Abs. 3, c
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, c
 
 Änderung
 eingefügt
@@ -724,6 +739,11 @@ Inhalt geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -754,6 +774,11 @@ BAG-Fundstelle
 18-012
 18-012
 18-012
+18-060
+18-060
+18-060
+18-060
+18-060
 
 11
 
@@ -768,7 +793,9 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1, c
 Art. 2 Abs. 1, d
 Art. 2 Abs. 1, e
+Art. 2 Abs. 2
 Art. 2 Abs. 3, a
+Art. 2 Abs. 3, c
 Art. 2 Abs. 3, d
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
@@ -796,13 +823,11 @@ Art. 9 Abs. 2
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1, a
+Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, c
 Art. 10 Abs. 1, d
-Art. 10 Abs. 2
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 1, a
-Art. 11 Abs. 1, d
 
 Beschluss
 18.10.1995
@@ -812,7 +837,9 @@ Beschluss
 08.06.2016
 14.05.2008
 17.09.2003
+22.08.2018
 17.09.2003
+22.08.2018
 14.05.2008
 14.05.2008
 14.05.2008
@@ -840,13 +867,11 @@ Beschluss
 08.06.2016
 08.06.2016
 14.09.2016
+22.08.2018
 14.09.2016
+22.08.2018
+22.08.2018
 01.12.1999
-24.01.2018
-14.05.2008
-20.12.2000
-09.02.2011
-12.05.1999
 
 Inkrafttreten
 01.01.1996
@@ -856,7 +881,9 @@ Inkrafttreten
 01.08.2016
 01.08.2008
 01.01.2004
+01.12.2018
 01.01.2004
+01.12.2018
 01.08.2008
 01.08.2008
 01.08.2008
@@ -884,13 +911,11 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.11.2016
+01.12.2018
 01.11.2016
+01.12.2018
+01.12.2018
 01.04.2000
-01.03.2018
-01.08.2008
-01.01.2001
-01.05.2011
-01.01.2000
 
 Änderung
 Erstfassung
@@ -905,6 +930,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -930,8 +957,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
@@ -944,7 +969,9 @@ BAG-Fundstelle
 16-042
 08-60
 03-88
+18-060
 03-88
+18-060
 08-60
 08-60
 08-60
@@ -972,16 +999,19 @@ BAG-Fundstelle
 16-042
 16-042
 16-060
+18-060
 16-060
+18-060
+18-060
 00-8
-18-012
-08-60
-01-9
-11-20
-99-48
 
 152.221.141
 Element
+Art. 10 Abs. 2
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, d
 Art. 11 Abs. 1, e
 Art. 11 Abs. 1, f
 Art. 11 Abs. 1, g
@@ -1009,6 +1039,11 @@ Anhang 1
 
 12
 Beschluss
+24.01.2018
+14.05.2008
+20.12.2000
+09.02.2011
+12.05.1999
 14.05.2008
 14.05.2008
 14.05.2008
@@ -1035,6 +1070,11 @@ Beschluss
 08.06.2016
 
 Inkrafttreten
+01.03.2018
+01.08.2008
+01.01.2001
+01.05.2011
+01.01.2000
 01.08.2008
 01.08.2008
 01.08.2008
@@ -1061,6 +1101,11 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1087,6 +1132,11 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+18-012
+08-60
+01-9
+11-20
+99-48
 08-60
 08-60
 08-60

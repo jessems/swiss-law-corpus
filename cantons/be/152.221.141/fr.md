@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/127128/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/127133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la police et des affaires
 militaires (Ordonnance d'organisation POM, OO POM)
-du 18.10.1995 (état au 01.03.2018)
+du 18.10.1995 (état au 01.12.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 30 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -64,21 +64,21 @@ d * l’Office de la population et des migrations (OPM),
 e * l'Office de la sécurité civile, du sport et des affaires militaires (OSSM),
 2
 Le Secrétariat général et les autres unités administratives se subdivisent au
-besoin en états-majors, en sections ou établissements pénitentiaires et foyers
-d'éducation, en sous-sections et en services.
+besoin en états-majors, en sections ou établissements d'exécution et foyers
+d'éducation, en sous-sections et en services. *
 3
 
 Des services administratifs décentralisés sont constitués pour accomplir les
 tâches relevant des domaines suivants:
 a*
 b
-c
+c*
 d*
 e
 
 sécurité civile, sport et affaires militaires,
 police,
-application des peines et des mesures,
+exécution judiciaire,
 état civil et documents d’identité,
 admission à la circulation et à la navigation.
 
@@ -271,19 +271,20 @@ Office de l'exécution judiciaire (OEJ) *
 L'Office de l'exécution judiciaire *
 a*
 
-accomplit toutes les tâches ayant trait à la privation de liberté et aux mesures d'encadrement, sous réserve de l'article 11, alinéa 1, lettre i;
-b * encadre les personnes prévenues ou condamnées, par l'intermédiaire du
-service de probation et en collaboration avec les familles et les proches,
-en leur fournissant une assistance continue conformément aux méthodes
-appliquées pour le travail social;
-c
-est responsable de la planification, de la conception, de la direction et de
-l'exploitation des établissements d'exécution des peines et des mesures
-et des foyers d'éducation;
+accomplit toutes les tâches ayant trait à l'exécution judiciaire, sous réserve de l'article 11, alinéa 1, lettre i;
+b * accomplit les tâches prévues par le Code pénal suisse du 21 décembre
+1937 (CP)1) dans le cadre de l'assistance de probation et de l'assistance
+sociale;
+c * est responsable de la planification, de la conception, de la direction et de
+l'exploitation des établissements pénitentiaires, des prisons et des foyers
+d'éducation;
 d * s'occupe de l'administration de l'application des peines et des mesures et
 tient un registre de l'application des peines et des mesures.
 2
 Il s'occupe des finances, de la comptabilité, du personnel, du contrôle de gestion ainsi que d'autres tâches inter-offices dans son domaine de compétences. *
+1)
+
+RS 311.0
 
 7
 
@@ -676,6 +677,11 @@ Décision
 24.01.2018
 24.01.2018
 24.01.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
 152.221.141
 Entrée en vigueur
@@ -704,6 +710,11 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Elément
 
@@ -736,6 +747,11 @@ Art. 9 al. 2
 Art. 10 al. 2
 Art. 11 al. 2
 Art. 12 al. 2
+Art. 2 al. 2
+Art. 2 al. 3, c
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
 
 modifié
 introduit
@@ -758,6 +774,11 @@ Contenu modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -788,6 +809,11 @@ modifié
 18-012
 18-012
 18-012
+18-060
+18-060
+18-060
+18-060
+18-060
 
 152.221.141
 
@@ -805,7 +831,9 @@ Art. 2 al. 1
 Art. 2 al. 1, c
 Art. 2 al. 1, d
 Art. 2 al. 1, e
+Art. 2 al. 2
 Art. 2 al. 3, a
+Art. 2 al. 3, c
 Art. 2 al. 3, d
 Art. 3 al. 1, a
 Art. 3 al. 1, b
@@ -833,12 +861,10 @@ Art. 9 al. 2
 Art. 10
 Art. 10 al. 1
 Art. 10 al. 1, a
+Art. 10 al. 1, a
 Art. 10 al. 1, b
-Art. 10 al. 1, d
-Art. 10 al. 2
-Art. 11
-Art. 11 al. 1
-Art. 11 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
 
 18.10.1995
 14.05.2008
@@ -847,7 +873,9 @@ Art. 11 al. 1, a
 08.06.2016
 14.05.2008
 17.09.2003
+22.08.2018
 17.09.2003
+22.08.2018
 14.05.2008
 14.05.2008
 14.05.2008
@@ -875,12 +903,10 @@ Art. 11 al. 1, a
 08.06.2016
 08.06.2016
 14.09.2016
+22.08.2018
 14.09.2016
-01.12.1999
-24.01.2018
-14.05.2008
-20.12.2000
-09.02.2011
+22.08.2018
+22.08.2018
 
 Entrée en vigueur
 01.01.1996
@@ -890,7 +916,9 @@ Entrée en vigueur
 01.08.2016
 01.08.2008
 01.01.2004
+01.12.2018
 01.01.2004
+01.12.2018
 01.08.2008
 01.08.2008
 01.08.2008
@@ -918,12 +946,10 @@ Entrée en vigueur
 01.08.2016
 01.08.2016
 01.11.2016
+01.12.2018
 01.11.2016
-01.04.2000
-01.03.2018
-01.08.2008
-01.01.2001
-01.05.2011
+01.12.2018
+01.12.2018
 
 Modification
 
@@ -941,6 +967,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -966,8 +994,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-titre modifié
 modifié
 modifié
 
@@ -978,7 +1004,9 @@ modifié
 16-042
 08-60
 03-88
+18-060
 03-88
+18-060
 08-60
 08-60
 08-60
@@ -1006,12 +1034,10 @@ modifié
 16-042
 16-042
 16-060
+18-060
 16-060
-00-8
-18-012
-08-60
-01-9
-11-20
+18-060
+18-060
 
 13
 
@@ -1021,6 +1047,11 @@ Elément
 
 Décision
 
+Art. 10 al. 1, d
+Art. 10 al. 2
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 1, a
 Art. 11 al. 1, d
 Art. 11 al. 1, e
 Art. 11 al. 1, f
@@ -1047,6 +1078,11 @@ Art. 14 al. 1, d
 Annexe 1
 Annexe 1
 
+01.12.1999
+24.01.2018
+14.05.2008
+20.12.2000
+09.02.2011
 12.05.1999
 14.05.2008
 14.05.2008
@@ -1074,6 +1110,11 @@ Annexe 1
 08.06.2016
 
 Entrée en vigueur
+01.04.2000
+01.03.2018
+01.08.2008
+01.01.2001
+01.05.2011
 01.01.2000
 01.08.2008
 01.08.2008
@@ -1105,6 +1146,11 @@ Modification
 Référence ROB
 
 modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1130,6 +1176,11 @@ modifié
 Contenu modifié
 Contenu modifié
 
+00-8
+18-012
+08-60
+01-9
+11-20
 99-48
 08-60
 08-60
