@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105933/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/105940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la santé publique * (LSP)
-du 02.12.1984 (état au 01.01.2017)
+du 02.12.1984 (état au 01.12.2018)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -602,15 +602,18 @@ sexuelle.
 
 Ils sont autorisés, en dépit du secret professionnel qui les lie, à informer les
 autorités compétentes de tout fait permettant de conclure, dans le cadre de
-l'exécution de peines ou de mesures privatives de liberté ou d'un placement à
-des fins d'assistance, à la dangerosité d'un patient ou d'une patiente ou, en cas
-de dangerosité reconnue, à une modification de celle-ci. *
+l'exécution judiciaire ou d'un placement à des fins d'assistance, à la dangerosité d'un patient ou d'une patiente ou, en cas de dangerosité reconnue, à une
+modification de celle-ci. *
+3a
+
+Dans le cadre de l'exécution judiciaire, ils sont soumis à l'obligation d'annonce figurant à l'article 27 de la loi du 23 janvier 2018 sur l'exécution judiciaire
+(LEJ)1). *
 4
 
 Ils sont libérés de l’obligation de dénoncer au Ministère public les crimes
 poursuivis d’office qui est inscrite à l’article 48 alinéa 1 de la loi du 11 juin 2009
 portant introduction du code de procédure civile, du code de procédure pénale
-et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) 1). *
+et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) 2). *
 5
 
 D'autres droits et obligations d'informer prévus dans la législation spéciale
@@ -635,9 +638,10 @@ urgences. Ils en assurent eux-mêmes l'organisation ou la confient aux associati
 
 Dans les localités comptant au moins deux pharmacies publiques, celles-ci
 sont tenues d'assurer une permanence pour l'approvisionnement en médicaments.
-
 1)
+2)
 
+RSB 341.1
 RSB 271.1
 
 13
@@ -1600,6 +1604,8 @@ Décision
 13.06.2013
 13.06.2013
 09.09.2015
+23.01.2018
+23.01.2018
 
 24
 Entrée en vigueur
@@ -1638,6 +1644,8 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2017
+01.12.2018
+01.12.2018
 
 Elément
 
@@ -1680,6 +1688,8 @@ Art. 41e
 Art. 17c
 Art. 18
 Art. 4 al. 2
+Art. 28 al. 3
+Art. 28 al. 3a
 
 modifié
 abrogé
@@ -1716,6 +1726,8 @@ abrogé
 introduit
 titre modifié
 modifié
+modifié
+introduit
 
 10-86
 10-86
@@ -1752,6 +1764,8 @@ modifié
 13-89
 13-89
 16-079
+18-074
+18-074
 
 25
 
@@ -2002,6 +2016,8 @@ Art. 26
 Art. 27
 Art. 28
 Art. 28 al. 3
+Art. 28 al. 3
+Art. 28 al. 3a
 Art. 28 al. 4
 Art. 29
 Art. 30
@@ -2026,8 +2042,6 @@ Art. 38
 Titre 2.3
 Titre 3
 Titre 3.1
-Art. 39
-Art. 39a
 
 19.01.2010
 13.06.2013
@@ -2047,6 +2061,8 @@ Art. 39a
 06.02.2001
 06.02.2001
 01.02.2012
+23.01.2018
+23.01.2018
 11.06.2009
 19.01.2010
 19.01.2010
@@ -2071,8 +2087,6 @@ Art. 39a
 06.02.2001
 06.02.2001
 06.02.2001
-06.02.2001
-06.02.2001
 
 Entrée en vigueur
 01.01.2011
@@ -2093,6 +2107,8 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2013
+01.12.2018
+01.12.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2113,8 +2129,6 @@ Entrée en vigueur
 01.07.2007
 01.01.2011
 01.07.2007
-01.01.2002
-01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2143,6 +2157,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
 abrogé
 abrogé
 introduit
@@ -2166,8 +2182,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-introduit
 
 10-86
 13-89
@@ -2187,6 +2201,8 @@ introduit
 01-83
 01-83
 12-47
+18-074
+18-074
 09-148, 10-44
 10-86
 10-86
@@ -2211,8 +2227,6 @@ introduit
 01-83
 01-83
 01-83
-01-83
-01-83
 
 27
 
@@ -2222,6 +2236,8 @@ Elément
 
 Décision
 
+Art. 39
+Art. 39a
 Art. 39a al. 2
 Art. 40
 Art. 40a
@@ -2258,6 +2274,8 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+06.02.2001
+06.02.2001
 31.03.2008
 06.02.2001
 01.02.2012
@@ -2295,6 +2313,8 @@ Art. T2-1
 06.02.2001
 
 Entrée en vigueur
+01.01.2002
+01.01.2002
 01.12.2008
 01.01.2002
 01.01.2013
@@ -2336,6 +2356,8 @@ Modification
 Référence ROB
 
 modifié
+introduit
+modifié
 modifié
 abrogé
 abrogé
@@ -2371,6 +2393,8 @@ introduit
 introduit
 introduit
 
+01-83
+01-83
 08-102
 01-83
 12-47
