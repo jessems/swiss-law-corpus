@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/181.131-101.html"
+version: "2018-12-01"
+source: "https://zh.odat.ch/cc/181.131-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -545,7 +545,7 @@ Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlos
 
 - a. die höchstens 3000 Mitglieder zählt,
 - b. die eine Nettoschuld von mehr als 200 Franken pro Mitglied aufweist und
-- c. die während dreier Jahre einen Steuerfuss aufwies, der mehr als drei Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse lag.
+- c. [^12] die während dreier Jahre einen Steuerfuss aufwies, der mindestens drei Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse gemäss § 61 Abs. 1 lag.
 
 ###### § 83b[^11] b. Berechnungsgrundlagen
 
@@ -604,7 +604,7 @@ Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlos
 
 <sup>1</sup> Bei Renovationen, Um- und Neubauten von kirchlichen Liegenschaften ist ein solider, einfacher und zweckmässiger Ausbau- und Installationsstandard zu wählen.
 
-<sup>2</sup> Für Pfarrhäuser und Pfarrwohnungen bleiben §§ 94–97 der Verordnung über das Pfarramt in der Landeskirche[^12] vorbehalten.
+<sup>2</sup> Für Pfarrhäuser und Pfarrwohnungen bleiben §§ 94–97 der Verordnung über das Pfarramt in der Landeskirche[^13] vorbehalten.
 
 # 9. Abschnitt: Übergangs- und Schlussbestimmungen[^3]
 
@@ -620,7 +620,7 @@ Die Kirchenpflegen und der Kirchenrat erstellen ihre Jahresberichte über das Ja
 
 <sup>3</sup> Die zu Beginn des Jahres 2012 bestehenden Restbuchwerte von der Abschreibung unterstehenden Positionen des Verwaltungsvermögens werden linear abgeschrieben. Die Abschreibung erfolgt über eine Dauer von mindestens fünf und höchstens acht Jahren. Kirchenpflegen und Kirchenrat legen die Dauer im Einzelfall fest.
 
-<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleich[^3], soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^13]
+<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleich[^3], soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^14]
 
 <sup>5</sup> Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung zu erstellen.
 
@@ -650,7 +650,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 91 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft[^14].
+Diese Verordnung tritt am 1. Januar 2011 in Kraft[^15].
 
 # Übergangsbestimmungen zur Änderung vom 4. Oktober 2017
 
@@ -666,7 +666,7 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^14].
 - VI. Der Anspruch von Kirchgemeinden auf im Zeitpunkt des Inkrafttretens der Teilrevision der Finanzverordnung vom 2. Mai 2017 vom Kirchenrat zugesicherte Baubeiträge bleibt bestehen. §§ 79–81 und 83 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 bleiben auf solche Baubeiträge anwendbar.
 - VII. Auf zugesicherte oder ausbezahlte Baubeiträge bleibt § 82 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 anwendbar.
 - VIII. Beiträge an Projektkosten, die vor dem Inkrafttreten der Teilrevision der Vollzugsverordnung zur Finanzverordnung vom 4. Oktober 2017 ausgerichtet wurden, gelten als Anschubfinanzierung gemäss § 79 Abs. 2.
-- IX. [^15] Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge an die Zentralkasse und Leistungen an den Finanzausgleich in den Rechnungsjahren 2019 und 2020 als nicht erfolgswirksame Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen). Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019. <sup>2226</sup>
+- IX. [^16] Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge an die Zentralkasse und Leistungen an den Finanzausgleich in den Rechnungsjahren 2019 und 2020 als nicht erfolgswirksame Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen). Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019. <sup>2226</sup>
 
 [^1]: OS 65, 657.
 [^2]: LS 181.13.
@@ -679,7 +679,8 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^14].
 [^9]: Fassung gemäss B des Kirchenrates vom 30. Januar 2013 (OS 68, 339; ABl 2013-02-15). In Kraft seit 1. Januar 2014.
 [^10]: LS 180.11.
 [^11]: Eingefügt durch B des Kirchenrates vom 4. Oktober 2017 (OS 72, 592; ABl 2017-10-13). In Kraft seit 1. Januar 2018.
-[^12]: LS 181.402.
-[^13]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
-[^14]: ABl 2010, 2204 und.
-[^15]: Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 2018-04-27). In Kraft seit 1. August 2018.
+[^12]: Fassung gemäss B des Kirchenrates vom 29. August 2018 (OS 73, 396; ABl 2018-09-07). In Kraft seit 1. Dezember 2018.
+[^13]: LS 181.402.
+[^14]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
+[^15]: ABl 2010, 2204 und.
+[^16]: Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 2018-04-27). In Kraft seit 1. August 2018.
