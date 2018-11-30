@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "803"
 title: "Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61976/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/61977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11710"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über den schulärztlichen Dienst und die
 Schulzahnpflege an den kantonalen Schulen und an
 den Privatschulen
-vom 10. Juni 2008 (Stand 1. Januar 2015)
+vom 10. Juni 2008 (Stand 1. Dezember 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 51 Absatz 5 und 52 Absatz 4 des Gesundheitsgesetzes vom 13. September 20051,
@@ -430,8 +430,8 @@ und in den Sonderschulheimen sind die besonderen Bedürfnisse der behinderten Le
 
 Entschädigung
 Die Entschädigung der Schulzahnärztinnen und -zahnärzte beträgt für den Untersuch
-nach den §§ 11 Absatz 2a und 21 Fr. 26.50 pro Lernenden und Lernende. Damit sind
-auch die Leistungen nach § 11 Absatz 2b und 2d abgegolten.
+nach den §§ 11 Absatz 2a und 21 Fr. 33.10 pro Lernenden und Lernende. Damit sind
+auch die Leistungen nach § 11 Absatz 2b und 2d abgegolten. *
 1
 
 2
@@ -440,11 +440,13 @@ Die Entschädigung für bestellte Leistungen nach § 11 Absatz 2c beträgt 220 F
 3
 
 Für die Behandlung durch den Schulzahnarzt oder die Schulzahnärztin gilt der Tarif
-der Schweizerischen Zahnärzte-Gesellschaft (SSO). Der Taxpunktwert beträgt Fr. 3.25.
+der Schweizerischen Zahnärzte-Gesellschaft (SSO). Der Taxpunktwert beträgt
+Fr. 1.00. *
 4
 
 Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal
-mit 45 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen). *
+mit Fr. 68.10 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung
+und ähnliche Spesen). *
 5
 
 Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz
@@ -511,6 +513,9 @@ Erlass
 §5
 §6
 § 17 Abs. 3
+§ 22 Abs. 1
+§ 22 Abs. 3
+§ 22 Abs. 4
 § 22 Abs. 4
 
 Beschlussdatum
@@ -519,7 +524,10 @@ Beschlussdatum
 18.01.2011
 18.01.2011
 04.12.2012
+06.11.2018
+06.11.2018
 05.09.2008
+06.11.2018
 
 Inkrafttreten
 01.08.2008
@@ -527,12 +535,18 @@ Inkrafttreten
 01.02.2011
 01.02.2011
 01.01.2013
+01.12.2018
+01.12.2018
 01.08.2008
+01.12.2018
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -543,7 +557,10 @@ G 2011 34
 G 2011 34
 G 2011 34
 G 2012 353
+G 2018-064
+G 2018-064
 G 2008 365
+G 2018-064
 
 Nr. 803
 
@@ -557,6 +574,9 @@ Beschlussdatum
 18.01.2011
 18.01.2011
 04.12.2012
+06.11.2018
+06.11.2018
+06.11.2018
 
 Inkrafttreten
 01.08.2008
@@ -565,6 +585,9 @@ Inkrafttreten
 01.02.2011
 01.02.2011
 01.01.2013
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Erlass
@@ -573,12 +596,18 @@ Erlass
 §5
 §6
 § 17 Abs. 3
+§ 22 Abs. 1
+§ 22 Abs. 3
+§ 22 Abs. 4
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -589,3 +618,6 @@ G 2011 34
 G 2011 34
 G 2011 34
 G 2012 353
+G 2018-064
+G 2018-064
+G 2018-064
