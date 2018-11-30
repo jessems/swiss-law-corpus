@@ -4,8 +4,8 @@ sr: "641.203.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/245"
 title: "Ordonnance du 19 avril 1999 concernant la procédure de versement au Fonds de compensation de l'AVS de la part des recettes de la TVA destinée à l'AVS"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/245/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-245-20180101-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/245/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-245-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant la procédure de versement au
 Fonds de compensation de l’AVS de la part des recettes de
 la TVA destinée à l’AVS1
-du 19 avril 1999 (Etat le 1er janvier 2018)
+du 19 avril 1999 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 4, de l’arrêté fédéral du 20 mars 1998 sur le relèvement des taux de la
@@ -36,23 +36,18 @@ Part des recettes destinées à l’AVS
 
 perception de la TVA après déduction des recettes dues au relèvement des taux de la
 TVA pour financer l’infrastructure ferroviaire et garantir ce financement.
-
 2 83 % de la part des recettes destinées à l’AVS sont crédités au Fonds de compensa-
 
 tion de l’AVS et 17 % à la caisse fédérale pour le financement des subventions de la
 Confédération en faveur de l’AVS.
-Art. 2
+Art. 1b5
 
-Versements
+Part des recettes destinées à l’AVS pour l’année 2018
 
-1 La part des recettes revenant au Fonds de compensation de l’AVS est versée sous
+1 Pour l’exercice comptable 2018, sont affectés à l’AVS 13,33 % du solde des re-
 
-forme d’acomptes les 28 février, 31 mai et 31 août de chaque année; le solde est
-versé en janvier de l’année suivante.
-
-2 Chaque acompte est égal au quart de la part des recettes inscrites au budget de la
-
-Confédération.
+cettes annuelles provenant de la perception de la TVA, après déduction des recettes
+dues au relèvement des taux de la TVA pour financer l’infrastructure ferroviaire et
 
 RO 1999 1629
 1
@@ -68,6 +63,9 @@ Introduit par l’art. 5 de l’O du 3 nov. 2010 concernant la procédure de ver
 Fonds de compensation de l’AI de la part des recettes de la TVA destinée à l’AI
 (RO 2010 5409). Nouvelle teneur selon le ch. I de l’O du 8 nov. 2017, en vigueur depuis
 le 1er janv. 2018 (RO 2017 6329).
+5
+Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er déc. 2018
+(RO 2018 3815).
 
 1
 
@@ -75,16 +73,34 @@ le 1er janv. 2018 (RO 2017 6329).
 
 Impôts
 
-3 Le solde est calculé sur la base des recettes effectives réalisées au cours de l’exercice comptable de référence.
+garantir ce financement, et des recettes dues au relèvement des taux de la TVA pour
+financer l’AI.
+2 Sur la part des recettes destinées à l’AVS, 83 % sont crédités au Fonds de compen-
 
-Art. 35
+sation de l’AVS et 17 % à la caisse fédérale pour le financement des subventions de
+la Confédération en faveur de l’AVS.
+Art. 2
+
+Versements
+
+1 La part des recettes revenant au Fonds de compensation de l’AVS est versée sous
+
+forme d’acomptes les 28 février, 31 mai et 31 août de chaque année; le solde est
+versé en janvier de l’année suivante.
+2 Chaque acompte est égal au quart de la part des recettes inscrites au budget de la
+
+Confédération.
+3 Le solde est calculé sur la base des recettes effectives réalisées au cours de l’exer-
+
+cice comptable de référence.
+Art. 36
 Art. 4
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 1999.
 
-5
+6
 
 2
 
