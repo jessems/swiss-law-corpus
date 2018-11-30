@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31.01"
 title: "Règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180463/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/180464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32029"
 format: "pdf"
 ---
@@ -106,9 +106,16 @@ Art. 7 Commission d’examens
 Composition
 
 1 Le Conseil d’Etat nomme, sur proposition du département, une commission au sens de la loi sur les commissions
+officielles, du 18 septembre 2009, composée :
+a) d'un représentant de la direction du service;
+b) de 2 représentants des chauffeurs de taxis;
+c) de 2 représentants des chauffeurs de voitures de transport avec chauffeur;
+d) de 4 experts en matière :
+1° de droit,
+2° de sécurité routière,
+3° de conduite écologique,
 
-officielles, du 18 septembre 2009, composée de représentants des milieux professionnels de chauffeurs de taxis et de
-chauffeurs de voitures de transport avec chauffeur, en nombre égal, ainsi que d'experts.
+4° d'accueil des familles avec enfants, des personnes âgées et des personnes en situation de handicap.(3)
 2 La commission d'examens est présidée par la direction du service.
 Attributions
 
@@ -175,8 +182,8 @@ b) accompagnée de la preuve des connaissances dont se prévaut le requérant (t
 Art. 11 Reconnaissance de titres ou d'acquis
 1 La demande de reconnaissance de titres d'offreurs externes est soumise à la procédure visée à l'article 10, alinéas 2 à 4.
 2 La commission d’examens peut soumettre la reconnaissance du titre à la condition que l'offreur externe réussisse un ou
-plusieurs examens.
 
+plusieurs examens.
 3 Lorsque le titre est reconnu, l'offreur externe peut solliciter la délivrance d'une carte professionnelle de chauffeur en suivant
 la procédure prévue aux articles 4 à 6; l'alinéa 4 ci-après est réservé.
 4 Les offreurs confédérés bénéficient d'une procédure simplifiée.
@@ -257,13 +264,14 @@ administrative, du 12 septembre 1985.
 
 Section 3 Entreprises de transport et diffuseurs de courses
 Art. 18 Obligation générale de s'annoncer
+
 1 L'exercice de la profession d'exploitant d'entreprise de transport, respectivement de diffuseur de courses, est soumis à
 l'obligation préalable d'annonce auprès du service au moyen de la formule officielle.
 2 Si l'annonceur est une personne physique, la formule doit être signée par ce dernier et être accompagnée des pièces
+
 suivantes :
 a) copie d'une pièce d'identité en cours de validité;
 b) justificatif de domicile en Suisse datant de moins de 3 mois (attestation originale de l'autorité cantonale
-
 compétente).
 3 Si l'annonceur est une personne morale, la formule doit être signée par la ou les personnes ayant le pouvoir de l'engager
 valablement et être accompagnée des pièces suivantes :
@@ -280,7 +288,6 @@ Art. 19 Contrôle de l'activité
 
 exploitants d'entreprises de transport, respectivement aux diffuseurs de courses.
 2 Si le service constate que ces obligations ne sont pas respectées, il peut prendre les mesures prévues à l’article 36 de la loi
-
 jusqu'au rétablissement d'une situation conforme au droit. La décision du service est immédiatement exécutoire.
 
 Art. 20 Obligation d'informer
@@ -289,8 +296,8 @@ délivrance de l'attestation d'annonce doit être communiqué au service sans d�
 l'article 18, alinéa 2, respectivement 3, du présent règlement.
 
 Section 4 Limitation du nombre de taxis
-Art. 21(1) Nombre maximal d'autorisations d'usage accru du domaine public
-Le nombre maximal d'autorisations d'usage accru du domaine public est fixé à 1 100.
+Art. 21(3) Nombre maximal d'autorisations d'usage accru du domaine public
+Le nombre maximal d'autorisations d'usage accru du domaine public est fixé à 1 200.
 Art. 22 Requête en autorisation d'usage accru du domaine public
 1 La requête en autorisation d'usage accru du domaine public est valablement déposée lorsqu'elle est formée au moyen de
 la formule officielle établie par le service.
@@ -342,13 +349,12 @@ sur une liste d'attente anonymisée publiée sur le site Internet du service.
 
 un terme à l'instruction de celle-ci.
 3 Dès qu'une immatriculation se libère, le service en informe la personne en tête de liste, par courrier recommandé, et l'invite
+
 à déposer une nouvelle requête, dans un délai de 30 jours. La personne est réputée renoncer à la délivrance d'une
 autorisation d'usage accru du domaine public si elle ne dépose pas de nouvelle requête dans le délai imparti.
-
 Art. 26 Taxe annuelle
 1 La taxe annuelle pour l'usage accru du domaine public s'élève à 1 400 francs. Elle est destinée notamment au financement
 des effectifs supplémentaires nécessaires au sein des services de l'Etat chargés de garantir le respect et la bonne application
-
 de la loi et du présent règlement.
 2 La taxe est due le premier trimestre de chaque année, soit le 31 mars au plus tard. Le montant dû pro rata temporis pour
 l'année en cours doit être versé dans les 30 jours qui suivent la délivrance de l'autorisation.
@@ -423,9 +429,9 @@ Art. 31 Marquage et équipement des voitures de taxis
 Signes distinctifs
 
 1 Les voitures de taxis immatriculées à Genève se distinguent par des numéros d'immatriculation qui leur sont spécialement
-
 dédiés. Elles doivent être munies du logo officiel tel que défini à l'annexe au présent règlement. Le logo peut être imprimé
 notamment sur support autocollant ou magnétique.
+
 2 Le logo peut être utilisé par les titulaires d'une autorisation d'usage accru du domaine public à des fins publicitaires propres,
 notamment pour la création de cartes de visites.
 3 L'utilisation du logo par une personne non titulaire d'une autorisation d'usage accru du domaine public est strictement
@@ -527,6 +533,7 @@ constructions et installations diverses, du 14 avril 1988, de la Norme VSS 640 0
 piétonnier, espace de circulation sans obstacle », afin de permettre la prise en charge de toute personne en situation de
 handicap. L'application desdites prescriptions ressortit aux collectivités publiques, respectivement aux propriétaires du lieu de
 situation des stations de taxi concernées.
+
 Art. 35 Obligation d'accepter toutes les courses
 1 Lorsqu'ils sont en attente de clients sur une station de taxis, les chauffeurs de taxis sont tenus d'accepter toute course,
 quel que soit le lieu de destination, sous réserve de l'alinéa 2.
@@ -608,6 +615,7 @@ Art. 44 Registre
 a) les noms et prénoms des chauffeurs avec lesquels il collabore directement, leur date de naissance, leur numéro
 AVS, les dates de début et de fin de la collaboration;
 b) la raison sociale des entreprises avec lesquelles il collabore, les dates de début et de fin de contrat;
+
 c) les numéros d'immatriculation et de châssis des voitures utilisées par les chauffeurs et les entreprises de transport
 avec lesquels il collabore.
 
@@ -697,9 +705,6 @@ Examens professionnels
 6 Les émoluments perçus par le service pour l'admission aux examens professionnels, selon le nombre et la
 durée des épreuves :
 
-100 à
-1 200 F
-
 Décisions de la commission d'examens
 
 7 Les émoluments perçus pour les décisions de la commission d'examens sont les suivants :
@@ -717,16 +722,19 @@ c) décisions de reconnaissance d'un titre externe, sous réserve de l'alinéa 8
 
 8 Il n'est pas perçu d'émolument pour les :
 
+100 à
+1 200 F
+
 a) décisions sur réclamation donnant droit aux conclusions du réclamant;
 b) reconnaissances de permis ou d'autorisations délivrées par d'autres cantons.
 Sanctions
 
 9 Les émoluments perçus par le service pour le prononcé des mesures prévues aux articles 36 et 37 de la loi
+s'élèvent à :
 
 150 à
 500 F
 
-s'élèvent à :
 10 Les émoluments perçus par le service des contraventions pour le prononcé des contraventions pénales prévues à l'article
 38 de la loi sont régis par le règlement fixant le tarif des frais en matière pénale, du 22 décembre 2010.
 Autres émoluments
@@ -802,8 +810,8 @@ Art. 59 Attestations d'annonce
 
 règlement dans les 6 mois à compter de l'entrée en vigueur de la loi.
 2 Les personnes visées à l'article 44, de la loi se voient délivrer une attestation d'annonce au sens de l'article 18, alinéa 4, du
-
 présent règlement. La délivrance de celle-ci n'est pas soumise à émolument.
+
 Art. 60 Cartes professionnelles et autorisations d'usage accru du domaine public
 1 Le service communique aux personnes visées aux articles 43, alinéas 1 et 2, et 46, alinéa 1, de la loi les instructions utiles
 à l'obtention de nouvelles cartes et/ou autorisations. La délivrance de celles-ci n'est pas soumise à émolument.
@@ -899,6 +907,12 @@ vigueur
 04.09.2018
 
 04.09.2018
+
+3. n.t. : 7/1, 21
+
+31.10.2018
+
+01.12.2018
 
 RSG
 
