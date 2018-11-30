@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20181101-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2018)
+du 4 avril 2007 (Etat le 1er décembre 2018)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -803,8 +803,8 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093).
 Mise à jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
 (RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
 (RO 2016 4035), du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
-(RO 2017 6665), de la DGD du 23 août 2018 (RO 2018 3139 3141) et du 24 oct. 2018,
-en vigueur depuis le 1er nov. 2018 (RO 2018 3813).
+(RO 2017 6665), de la DGD du 23 août 2018 (RO 2018 3139 3141), du 24 oct. 2018
+(RO 2018 3813) et du 22 nov. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4331).
 
 11
 
@@ -1630,7 +1630,7 @@ Fr. par 100 kg
 brut
 
 10.—
-9.—
+8.40
 
 10.80
 10.—
