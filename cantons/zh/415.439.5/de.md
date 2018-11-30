@@ -1,24 +1,24 @@
 ---
 jurisdiction: "ZH"
 number: "415.439.5"
-title: "Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich"
+title: "Gebührenverordnung für das Zentrum für Zahnmedizin der Universität Zürich"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/415.439.5-064.html"
+version: "2018-12-01"
+source: "https://zh.odat.ch/cc/415.439.5-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22451"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich
+Gebührenverordnung für das Zentrum für Zahnmedizin der Universität Zürich
 
-(vom 15. Dezember 2008)[^1]
+(vom 27. August 2018)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Die Gebührenordnung gilt für sämtliche zahnärztlichen und ärztlichen Untersuchungen und Dienstleistungen sowie zahntechnische Leistungen mit Ausnahme von privatärztlicher Tätigkeit, die das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich (ZZMK) erbringt.
+Die Gebührenverordnung gilt für sämtliche zahnärztlichen und ärztlichen Untersuchungen und Dienstleistungen sowie zahntechnische Leistungen mit Ausnahme von privatärztlicher Tätigkeit, die das Zentrum für Zahnmedizin der Universität Zürich (ZZM) erbringt.
 
 ###### § 2 Tarife
 
@@ -28,9 +28,11 @@ Die Gebührenordnung gilt für sämtliche zahnärztlichen und ärztlichen Unters
 
 ###### § 3 Taxpunkte und Taxpunktwerte
 
-<sup>1</sup> Das ZZMK berechnet seine zahnärztlichen Untersuchungen und Dienstleistungen nach den Taxpunkten und den Taxpunktwerten des jeweils gültigen Tarifs der Schweizerischen Zahnärzte-Gesellschaft (SSO-Tarif) und seine zahntechnischen Leistungen nach den Taxpunkten und Taxpunktwerten des jeweils gültigen Tarifs des Verbandes für Zahntechnische Laboratorien der Schweiz (VZLS-Tarif). Der Taxpunktwert wird von der Universitätsleitung unter Beachtung der Vorgaben der SSO- und VZLS-Tarife festgelegt.
+<sup>1</sup> Das ZZM berechnet seine zahnärztlichen Untersuchungen und Dienstleistungen nach den Taxpunkten und den Taxpunktwerten des jeweils gültigen Tarifs der Schweizerischen Zahnärzte-Gesellschaft (SSO-Tarif) und seine zahntechnischen Leistungen nach den Taxpunkten und Taxpunktwerten des jeweils gültigen Tarifs des Verbandes für Zahntechnische Laboratorien der Schweiz (VZLS-Tarif). Der Taxpunktwert wird von der Universitätsleitung unter Beachtung der Vorgaben der SSO- und VZLS-Tarife festgelegt.
 
-<sup>2</sup> Für die am ZZMK vorgenommenen ärztlichen Untersuchungen und Dienstleistungen werden die Gebühren nach dem jeweils gültigen TARMED-Taxpunktwert erhoben.
+<sup>2</sup> Für die am ZZM vorgenommenen ärztlichen Untersuchungen und Dienstleistungen werden die Gebühren nach dem jeweils gültigen TARMED-Taxpunktwert erhoben.
+
+<sup>3</sup> Für Dentalhygieneleistungen kann die Zentrumsleitung Pauschalen festlegen.
 
 ###### § 4 Leistungen der Studierenden und Assistierenden
 
@@ -40,24 +42,17 @@ Die Gebührenordnung gilt für sämtliche zahnärztlichen und ärztlichen Unters
 
 ###### § 5 Leistungen im Rahmen des Postgraduate-Unterrichts
 
-<sup>1</sup> Bei kieferorthopädischen Behandlungen im Rahmen der Postgraduate-Ausbildung kann auf den zahnärztlichen Untersuchungen und Dienstleistungen, ohne Röntgenbilder, Labor- und Materialleistungen, abhängig vom steuerbaren Einkommen und Vermögen der Patientin oder des Patienten oder ihrer bzw. seiner Eltern eine Reduktion auf den Tarif gemäss § 2 Abs. 1 gewährt werden.
+<sup>1</sup> Bei kieferorthopädischen Behandlungen im Rahmen der Postgraduate-Ausbildung kann auf den zahnärztlichen Untersuchungen und Dienstleistungen, ohne Röntgenbilder, Labor- und Materialleistungen, abhängig vom steuerbaren Einkommen und Vermögen der Patientin oder des Patienten oder ihrer bzw. seiner Eltern, eine Reduktion auf den Tarif gemäss § 2 Abs. 1 gewährt werden.
 
-<sup>2</sup> Die Zentrumsleitung legt die allfälligen Reduktionen in Absprache mit der Klinik für Kieferorthopädie fest.
+<sup>2</sup> Die zuständige Klinikdirektorin oder der zuständige Klinikdirektor legt die allfälligen Reduktionen fest.
 
 ###### § 6 Zusätzliche Reduktionen
 
-Wenn besondere Härtefälle vorliegen oder wenn die Interessen des ZZMK, insbesondere des Unterrichts, dies rechtfertigen (z. B. Festlegung von Blockleistungen für Studierendenkurse und Assistentenbetrieb zur Vereinfachung des Abrechnungswesens), können durch die zuständige Klinikdirektorin oder den zuständigen Klinikdirektor oder deren für diesen Zweck bestimmte Stellvertretungen zusätzliche Reduktionen gewährt werden.
+Wenn besondere Härtefälle vorliegen oder wenn die Interessen des ZZM, insbesondere des Unterrichts, dies rechtfertigen (z.B. Festlegung von Blockleistungen für Studierendenkurse und Assistentenbetrieb zur Vereinfachung des Abrechnungswesens), können durch die zuständige Klinikdirektorin oder den zuständigen Klinikdirektor oder deren für diesen Zweck bestimmte Stellvertretungen zusätzliche Reduktionen gewährt werden.
 
 ###### § 7 Kostenvoranschlag
 
-Jeder Behandlung von über Fr. 2000 muss ein Kostenvoranschlag zugrunde liegen. Dieser schliesst nach Möglichkeit alle voraussehbaren Kosten der Behandlung ein. Übersteigen die effektiven Behandlungskosten den Kostenvoranschlag um mehr als 15%, so ist neben der Patientin oder dem Patienten auch die Klinikdirektorin oder der Klinikdirektor zu orientieren. Letztere oder Letzterer entscheidet, unter Berücksichtigung der Gründe der Kostenüberschreitung, wer diese Mehrkosten zu tragen hat.
+Jeder Behandlung von über Fr. 2000 muss ein Kostenvoranschlag zugrunde liegen. Dieser schliesst nach Möglichkeit alle voraussehbaren Kosten der Behandlung ein. Übersteigen die effektiven Behandlungskosten den Kostenvoranschlag um mehr als 15%, ist neben der Patientin oder dem Patienten auch die Klinikdirektorin oder der Klinikdirektor zu orientieren. Letztere oder Letzterer entscheidet, unter Berücksichtigung der Gründe der Kostenüberschreitung, wer diese Mehrkosten trägt.
 
-###### § 8 Schlussbestimmungen
-
-<sup>1</sup> Die Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde vom 28. September 1994 wird aufgehoben.
-
-<sup>2</sup> Diese Gebührenordnung tritt am 1. Februar 2009 in Kraft.
-
-<sup>3</sup> Begonnene Behandlungen oder solche, für welche ein gültiger Kostenvoranschlag vorliegt, werden gemäss den bisher geltenden Tarifen abgeschlossen.
-
-[^1]: OS 64, 55.
+[^1]: OS 73, 440; Begründung siehe ABl 2018-09-07.
+[^2]: Inkrafttreten: 1. Dezember 2018.
