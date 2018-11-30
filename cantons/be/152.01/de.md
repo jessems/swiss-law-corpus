@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/128523/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/128530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2018)
+vom 20.06.1995 (Stand 01.12.2018)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -456,9 +456,8 @@ Polizei- und Militärdirektion
 1
 Die Polizei- und Militärdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem
 Gebiet der polizeilichen Angelegenheiten, des Fahrzeugs- und Schiffsverkehrs,
-des Personenstands und des Bürgerrechtswesens, der Migration, des
-Freiheitsentzugs, des Militärs, des Bevölkerungs- und Zivilschutzes, der
-wirtschaftlichen Landesversorgung sowie des Sports.
+des Personenstands und des Bürgerrechtswesens, der Migration, des Justizvollzugs, des Militärs, des Bevölkerungs- und Zivilschutzes, der wirtschaftlichen
+Landesversorgung sowie des Sports. *
 Art. 31 *
 Finanzdirektion
 1
@@ -1741,6 +1740,10 @@ Inkrafttreten
 
 01.01.2018
 
+23.01.2018
+
+01.12.2018
+
 Element
 Art. 30
 Titel A1
@@ -1782,6 +1785,7 @@ Art. A1-1 Abs. 1,
 22., a)
 Art. A2-1 Abs. 1,
 4., a)
+Art. 30 Abs. 1
 
 Änderung
 geändert
@@ -1865,6 +1869,10 @@ geändert
 
 17-062
 
+geändert
+
+18-074
+
 152.01
 
 36
@@ -1889,6 +1897,7 @@ Art. 27
 Art. 28
 Art. 29
 Art. 30
+Art. 30 Abs. 1
 Art. 31
 Art. 32
 Art. 33
@@ -1912,7 +1921,6 @@ Art. 40 Abs. 1
 Titel 2a
 Art. 40a
 Art. 44
-Art. 46 Abs. 1, c
 
 Beschluss
 20.06.1995
@@ -1933,6 +1941,7 @@ Beschluss
 25.03.2013
 18.11.2013
 19.03.2014
+23.01.2018
 19.04.2004
 14.04.2003
 19.04.2004
@@ -1956,7 +1965,6 @@ Beschluss
 01.12.1999
 01.12.1999
 26.03.2002
-08.09.2005
 
 Inkrafttreten
 01.01.1996
@@ -1977,6 +1985,7 @@ Inkrafttreten
 01.01.2015
 01.07.2014
 01.01.2015
+01.12.2018
 01.01.2005
 01.01.2004
 01.01.2005
@@ -2000,7 +2009,6 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2005
-01.01.2007
 
 Änderung
 Erstfassung
@@ -2027,23 +2035,23 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
-aufgehoben
-eingefügt
-eingefügt
+geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
@@ -2065,6 +2073,7 @@ BAG-Fundstelle
 14-80
 14-44
 14-81
+18-074
 04-72
 03-121
 04-72
@@ -2088,10 +2097,10 @@ BAG-Fundstelle
 00-29
 00-29
 03-115
-06-39
 
 37
 Element
+Art. 46 Abs. 1, c
 Titel 3.4
 Art. 48a
 Art. 48b
@@ -2135,6 +2144,7 @@ Art. A2-1 Abs. 1,
 
 152.01
 Beschluss
+08.09.2005
 26.03.2002
 26.03.2002
 26.03.2002
@@ -2148,6 +2158,7 @@ Beschluss
 28.10.2015
 
 Inkrafttreten
+01.01.2007
 01.01.2005
 01.01.2005
 01.01.2005
@@ -2161,6 +2172,7 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2174,6 +2186,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+06-39
 03-115
 03-115
 03-115
