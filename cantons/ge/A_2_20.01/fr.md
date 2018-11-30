@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2018-10-24"
-source: "https://www.lexfind.ch/tolv/179785/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/179787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -130,18 +130,15 @@ k) la commission consultative de l'aide sanitaire urgente;
 l) la commission de coordination du réseau de soins et du maintien à domicile;
 m) la commission consultative en matière d'addictions;
 n) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
-o) la commission consultative chargée d’évaluer les titres étrangers en médecine;
-p) la commission consultative chargée d’évaluer les titres étrangers en médecine dentaire;
-q) la commission consultative chargée d’évaluer les titres étrangers en médecine vétérinaire;
-r) la commission consultative chargée d’évaluer les formations des psychologues;
-s) la commission de surveillance des professions de la santé et des droits des patients;
-t) la commission chargée de statuer sur les demandes de levée du secret professionnel;
-u) la commission de surveillance en matière d’assistance au suicide;
-v) la commission cantonale d’éthique de la recherche;
-w) la commission de contrôle du fonds des épizooties;
-x) la commission consultative en matière de gestion des chiens;
-y) la commission cantonale pour la protection des animaux;
-z) la commission cantonale pour les expériences sur les animaux.
+o) la commission consultative chargée d’évaluer les formations des psychologues; (47)
+p) la commission de surveillance des professions de la santé et des droits des patients; (47)
+q) la commission chargée de statuer sur les demandes de levée du secret professionnel; (47)
+r) la commission de surveillance en matière d’assistance au suicide; (47)
+s) la commission cantonale d’éthique de la recherche; (47)
+t) la commission de contrôle du fonds des épizooties; (47)
+u) la commission consultative en matière de gestion des chiens; (47)
+v) la commission cantonale pour la protection des animaux; (47)
+w) la commission cantonale pour les expériences sur les animaux. (47)
 Art. 8 (44) Département de la cohésion sociale
 Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
@@ -257,7 +254,7 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (47).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (48).
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -268,7 +265,7 @@ Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
-3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 12 (47).
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 12 (48).
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
@@ -408,7 +405,9 @@ Entrée en vigueur
 13.12.2017
 14.03.2018
 25.07.2018
+03.10.2018
 17.10.2018
+01.12.2018
 
 03.08.2016
 03.08.2016
@@ -418,7 +417,9 @@ Entrée en vigueur
 20.12.2017
 21.03.2018
 01.08.2018
+01.12.2018
 24.10.2018
+01.12.2018
 
 Modifications :
 1. n. : 7/k
@@ -470,4 +471,6 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 42. n. : (d. : 4/n >> 4/m) 4/n
 43. n. : 3/t
 44. n. : 8A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
-45. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
+45. n. : (d. : 24/11 >> 24/12) 24/11
+46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
+47. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
