@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Finanzhaushaltsverordnung für die Bezirke und Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82377/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/82381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf-layout"
 ---
@@ -105,7 +105,7 @@ Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern: 0 Allgemeine 
 
 ###### § 9[^4] 3. Interne Zinsen
 
-Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern mit 2.5% zu verzinsen.
+Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern mit 0% zu verzinsen.
 
 ###### § 10 4. Abschreibungen
 
@@ -253,8 +253,8 @@ Der Bezirks- oder Gemeinderat trifft alle organisatorischen Massnahmen, um:
 
 <sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.[^5]
 
-[^1]: GS 19-84 mit Änderungen vom 22. November 2011 (GS 23-17), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 19-84 mit Änderungen vom 22. November 2011 (GS 23-17), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69c), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 20. November 2018 (GS 25-31).
 [^2]: SRSZ 153.100.
 [^3]: Abs. 1 Bst. a in der Fassung vom 26. März 2013.
-[^4]: Fassung vom 22. November 2011.
-[^5]: Abl 1995 1843; Änderungen vom 22. November 2011 am 1. Dezember 2011 (Abl 2011 2434), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^4]: Fassung vom 20. November 2018.
+[^5]: Abl 1995 1843; Änderungen vom 22. November 2011 am 1. Dezember 2011 (Abl 2011 2434), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 20. November 2018 am 1. Dezember 2018 (Abl 2018 2647) in Kraft getreten.
