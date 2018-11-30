@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/21014/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/21023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Beschluss über die Einreihung der Funktionen des
 Staatspersonals
-vom 19.11.1990 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.11.1990 (Fassung in Kraft getreten am 01.12.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987
@@ -116,7 +116,6 @@ Einreihung der Funktionen des Personals des Staates Freiburg
 122.72.21
 
 Staatspersonal, Einreihung der Funktionen – B
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 19.11.1990
@@ -362,8 +361,8 @@ BL/AGS 2001 f 245 / d 248
 2004_058
 2004_087
 2005_078
-2005_149
 2005_148
+2005_149
 2007_022
 2007_065
 2007_107 + 2008_001
@@ -400,8 +399,10 @@ Beschluss
 29.08.2017
 05.12.2017
 19.12.2017
+20.11.2018
 
 Berührtes Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -436,6 +437,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Inkrafttreten
 01.07.2014
@@ -454,10 +456,11 @@ Inkrafttreten
 01.07.2017
 01.01.2018
 01.01.2018
+01.12.2018
 
 Quelle (ASF seit 2002)
-2014_058
 2014_061
+2014_058
 2014_056
 2014_108
 2014_109
@@ -472,6 +475,7 @@ Quelle (ASF seit 2002)
 2017_073
 2017_107
 2017_124
+2018_109
 
 Inkrafttreten
 01.01.1991
@@ -500,7 +504,6 @@ Inkrafttreten
 01.01.2003
 01.01.2004
 01.07.2003
-01.01.2004
 01.01.2004
 01.01.2004
 
@@ -533,7 +536,6 @@ BL/AGS 2001 f 245 / d 248
 2003_092
 2003_123
 2003_149
-2003_188
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -541,7 +543,6 @@ Erlass
 Art. 4
 Art. 5
 Art. 8
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -596,7 +597,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 Beschluss
 19.11.1990
@@ -627,7 +627,6 @@ Beschluss
 23.06.2003
 06.10.2003
 03.11.2003
-16.12.2003
 
 5
 
@@ -635,6 +634,8 @@ Beschluss
 
 Staatspersonal, Einreihung der Funktionen – B
 Berührtes Element
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -711,8 +712,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Beschluss
+16.12.2003
 16.12.2003
 03.05.2004
 06.07.2004
@@ -750,10 +754,12 @@ Beschluss
 29.08.2017
 05.12.2017
 19.12.2017
+20.11.2018
 
 6
 
 Inkrafttreten
+01.01.2004
 01.01.2004
 01.03.2004
 01.09.2004
@@ -791,14 +797,16 @@ Inkrafttreten
 01.07.2017
 01.01.2018
 01.01.2018
+01.12.2018
 
 Quelle (ASF seit 2002)
+2003_188
 2004_008
 2004_058
 2004_087
 2005_078
-2005_149
 2005_148
+2005_149
 2007_022
 2007_065
 2007_107 + 2008_001
@@ -814,8 +822,8 @@ Quelle (ASF seit 2002)
 2011_098 (d)
 2011_144
 2013_030
-2014_058
 2014_061
+2014_058
 2014_056
 2014_108
 2014_109
@@ -830,6 +838,7 @@ Quelle (ASF seit 2002)
 2017_073
 2017_107
 2017_124
+2018_109
 
 Staatspersonal, Einreihung der Funktionen – B
 
@@ -4227,11 +4236,17 @@ Physiotherapeut/in
 Technische Operationsfachfrau/
 Technischer Operationsfachmann
 
+16
+
+a
+
 270
 
 Röntgentechniker/in
 
 17
+
+a
 
 310
 330
@@ -4273,11 +4288,7 @@ a
 
 15–16
 
-15
-
 20–23
-
-a
 
 122.72.21
 

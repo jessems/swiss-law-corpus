@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/21014/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/21023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Arrêté concernant la classification des fonctions du
 personnel de l'Etat
-du 19.11.1990 (version entrée en vigueur le 01.01.2018)
+du 19.11.1990 (version entrée en vigueur le 01.12.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
@@ -116,7 +116,6 @@ Classification des fonctions du personnel de l’Etat de Fribourg
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -362,8 +361,8 @@ BL/AGS 2001 f 245 / d 248
 2004_058
 2004_087
 2005_078
-2005_149
 2005_148
+2005_149
 2007_022
 2007_065
 2007_107 + 2008_001
@@ -403,7 +402,9 @@ Elément touché
 29.08.2017
 05.12.2017
 19.12.2017
+20.11.2018
 
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -441,6 +442,7 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -461,6 +463,7 @@ vigueur
 01.07.2017
 01.01.2018
 01.01.2018
+01.12.2018
 
 Source (ROF depuis 2002)
 
@@ -491,13 +494,12 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2004
-01.07.2003
 
 Source (ROF depuis 2002)
 
 2013_030
-2014_058
 2014_061
+2014_058
 2014_056
 2014_108
 2014_109
@@ -512,6 +514,7 @@ Source (ROF depuis 2002)
 2017_073
 2017_107
 2017_124
+2018_109
 
 Tableau des modifications – Par article
 Elément touché
@@ -519,7 +522,6 @@ Acte
 Art. 4
 Art. 5
 Art. 8
-Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -569,7 +571,6 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
 
 Adoption
 19.11.1990
@@ -597,7 +598,6 @@ Adoption
 18.02.2003
 25.02.2003
 24.03.2003
-23.06.2003
 
 5
 
@@ -626,12 +626,13 @@ BL/AGS 2001 f 245 / d 248
 2003_041
 2003_045
 2003_053
-2003_092
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 Elément touché
+Annexe 1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -715,8 +716,11 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
+contenu modifié
 
 Adoption
+23.06.2003
 06.10.2003
 03.11.2003
 16.12.2003
@@ -757,11 +761,13 @@ Adoption
 29.08.2017
 05.12.2017
 19.12.2017
+20.11.2018
 
 6
 
 Entrée en
 vigueur
+01.07.2003
 01.01.2004
 01.01.2004
 01.01.2004
@@ -802,8 +808,10 @@ vigueur
 01.07.2017
 01.01.2018
 01.01.2018
+01.12.2018
 
 Source (ROF depuis 2002)
+2003_092
 2003_123
 2003_149
 2003_188
@@ -811,8 +819,8 @@ Source (ROF depuis 2002)
 2004_058
 2004_087
 2005_078
-2005_149
 2005_148
+2005_149
 2007_022
 2007_065
 2007_107 + 2008_001
@@ -828,8 +836,8 @@ Source (ROF depuis 2002)
 2011_098 (d)
 2011_144
 2013_030
-2014_058
 2014_061
+2014_058
 2014_056
 2014_108
 2014_109
@@ -844,6 +852,7 @@ Source (ROF depuis 2002)
 2017_073
 2017_107
 2017_124
+2018_109
 
 Personnel de l'Etat, classification des fonctions – A
 
@@ -4213,13 +4222,17 @@ m
 
 Technicien/ne en salle d’opération
 
-15
+16
+
+m
 
 270
 
 Technicien/ne en radiologie
 
 17
+
+m
 
 310
 330
@@ -4290,7 +4303,5 @@ Sous-directeur/trice technique
 21
 
 20–23
-
-m
 
 m
