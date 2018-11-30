@@ -4,8 +4,8 @@ sr: "641.203.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/766"
 title: "Ordinanza del 3 novembre 2010 sulla procedura di versamento al fondo di compensazione dell'AI della quota del provento dell'imposta sul valore aggiunto destinata all'AI"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/766/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-766-20180101-it-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/766/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-766-20181201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sulla procedura di versamento al fondo di compensazione
 dell’AI della quota del provento dell’imposta sul valore
 aggiunto destinata all’AI
-del 3 novembre 2010 (Stato 1° gennaio 2018)
+del 3 novembre 2010 (Stato 1° dicembre 2018)
 
 Il Consiglio federale svizzero,
 visto il decreto federale del 13 giugno 20081 sul finanziamento aggiuntivo
@@ -45,6 +45,7 @@ Versamenti
 28 febbraio, 31 maggio e 31 agosto nonché sotto forma di pagamento a conguaglio
 nel mese di gennaio dell’anno successivo.
 2 Gli acconti corrispondono a un quarto della quota del provento annuo iscritta nel
+
 preventivo della Confederazione.
 3 L’importo a conguaglio è determinato sulla base del gettito effettivamente conse-
 
@@ -73,11 +74,10 @@ Versamenti per il 2011
 
 destinata all’AI ammonta al 3,98 per cento di tutte le entrate dell’imposta sul valore
 aggiunto. Il Consiglio federale può adeguare la quota quando è disponibile il risultato annuale definitivo per il 2011.
-
 2 Nel 2011 gli acconti sono versati il 31 marzo e il 31 agosto. Essi corrispondono a
+
 un terzo della quota del provento annuo iscritta nel preventivo della Confederazione.
 L’importo a conguaglio è versato nel mese di gennaio del 2012.
-
 Art. 4
 
 Versamenti per il 2017
@@ -88,24 +88,16 @@ per cento delle entrate provenienti dall’imposta sul valore aggiunto cui sono 
 le multe e gli interessi moratori e sono dedotti gli interessi rimunerativi sull’IVA. Il
 Consiglio federale può adeguare la quota quando è disponibile il risultato annuale
 definitivo per il 2018.5
-
 2 Nel 2018 l’acconto è versato il 28 febbraio. Esso corrisponde a tre quarti della
+
 quota del provento annuo iscritta nel preventivo della Confederazione. L’importo a
 conguaglio è versato nel mese di gennaio del 2019.
-
 Art. 5
 
 Modifica del diritto vigente
 
 ...6
-Art. 6
-
-Disposizione transitoria
-
-L’articolo 1 dell’ordinanza del 19 aprile 19997 sulla procedura di versamento della
-quota del provento dell’imposta sul valore aggiunto al fondo di compensazione
-dell’AVS è sospeso per la durata di validità dell’articolo 1a di detta ordinanza
-secondo l’articolo 7.
+Art. 67
 Art. 7
 
 Entrata in vigore
@@ -124,4 +116,4 @@ mento a conguaglio per il 2018.
 Nuovo testo giusta il n. II dell’O dell’8 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6329).
 La mod. può essere consultata alla RU 2010 5409.
-RS 641.203.2
+Abrogato dal n. II dell’O del 17 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 3815).
