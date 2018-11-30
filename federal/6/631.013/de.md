@@ -5,1598 +5,820 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Zollverordnung des BAZG vom 4. April 2007 (ZV-BAZG)"
 short: "ZV-BAZG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20181201/de/xml/fedlex-data-admin-ch-eli-cc-2007-253-20181201-de-xml-1.xml"
+format: "akn"
 ---
 
-Zollverordnung der EZV
-
 631.013
+
+Zollverordnung der EZV
 
 (ZV-EZV)
-vom 4. April 2007 (Stand am 1. Januar 2016)
+
+vom 4. April 2007 (Stand am 1. Dezember 2018)
 
 Die Eidgenössische Zollverwaltung (EZV),
-gestützt auf die Artikel 24 Absatz 4, 25 Absatz 3, 28 Absatz 2, 29 Absatz 1,
-33 Absatz 2, 40 Absätze 1 und 3, 56 Absatz 1, 66 Absatz 1, 71, 73 Absatz 3 und
-100 Absatz 2 des Zollgesetzes vom 18. März 20051 (ZG)
-und in Ausführung der Zollverordnung vom 1. November 20062 (ZV),
+
+gestützt auf die Artikel 24 Absatz 4, 25 Absatz 3, 28 Absatz 2, 29 Absatz 1, <br>33 Absatz 2, 40 Absätze 1 und 3, 56 Absatz 1, 66 Absatz 1, 71, 73 Absatz 3 und <br>100 Absatz 2 des Zollgesetzes vom 18. März 2005[^1] (ZG) <br>und in Ausführung der Zollverordnung vom 1. November 2006[^2] (ZV),
+
 verordnet:
 
-1. Titel: Zollpflicht
-Art. 1
+# 1. Titel: Zollpflicht
 
-Kriegsmaterial des Bundes
-(Art. 8 Abs. 2 Bst. m ZG; Art. 29 ZV)
+###### Art. 1[^3] Kriegsmaterial und Zivilschutzmaterial (Art. 8 Abs. 2 Bst. m ZG; Art. 29 ZV)
 
-Waren, die von der Gruppe armasuisse des Eidgenössischen Departements für
-Verteidigung, Bevölkerungsschutz und Sport zur Zollveranlagung angemeldet
-werden, gelten als Kriegsmaterial des Bundes.
-Art. 2
+Als Kriegsmaterial des Bundes und Zivilschutzmaterial des Bundes und der Kantone gelten die für die Landesverteidigung, für den Schutz der Bevölkerung bei Katastrophen, Notlagen und bewaffneten Konflikten sowie für die Ausbildung in diesen Bereichen bestimmten Waren, soweit sie:
 
-Kosten für Vernichtung im Zollgebiet
-(Art. 11 Abs. 4, 12 Abs. 3 und 13 Abs. 4 ZG; Art. 39 ZV)
+- a. vom Bund, von den Kantonen oder von einem bundesnahen Betrieb erworben und zur Überführung in den zollrechtlich freien Verkehr angemeldet werden;
+- b. nicht ausschliesslich dem Verwaltungsbedarf dienen; und
+- c. nicht zum Zweck der Veräusserung im Zollgebiet eingeführt werden.
 
-Die Kosten für die Vernichtung von Waren im Zollgebiet trägt die Gesuchstellerin
-oder der Gesuchsteller.
+###### Art. 2 Kosten für Vernichtung im Zollgebiet (Art. 11 Abs. 4, 12 Abs. 3 und 13 Abs. 4 ZG; Art. 39 ZV)
 
-2. Titel: Zollveranlagungsverfahren
-1. Kapitel: Überwachung des Warenverkehrs
-Art. 3
+Die Kosten für die Vernichtung von Waren im Zollgebiet trägt die Gesuchstellerin oder der Gesuchsteller.
 
-Form der summarischen Anmeldung
-(Art. 24 Abs. 4 ZG)
+# 2. Titel: Zollveranlagungsverfahren
 
-1 Die
+## 1. Kapitel: Überwachung des Warenverkehrs
 
-summarische Anmeldung muss in Papierform oder elektronisch erfolgen.
-Ausgenommen davon sind Waren des Reiseverkehrs.
+###### Art. 3 Form der summarischen Anmeldung (Art. 24 Abs. 4 ZG)
 
-2 Die Zollstelle bezeichnet die Form der summarischen Anmeldung.
+<sup>1</sup> Die summarische Anmeldung muss in Papierform oder elektronisch erfolgen. Ausgenommen davon sind Waren des Reiseverkehrs.
 
-AS 2007 1669
-1
-SR 631.0
-2
-SR 631.01
+<sup>2</sup> …[^4]
 
-1
+###### Art. 4 Frist zur Zollanmeldung (Art. 25 Abs. 1 ZG)
 
-631.013
-Art. 4
+<sup>1</sup> Die anmeldepflichtige Person muss die zugeführten, gestellten und summarisch angemeldeten Waren spätestens am Arbeitstag, der auf die Gestellung folgt, bei der Zollstelle anmelden.
 
-Zollordnung im Allgemeinen
+<sup>2</sup> Die Zollstelle kann die Frist entsprechend ihren betrieblichen Verhältnissen ändern.
 
-Frist zur Zollanmeldung
-(Art. 25 Abs. 1 ZG)
+###### Art. 5 Voranmeldung (Art. 19 Abs. 1 Bst. b, 25 Abs. 3 und 69 Bst. b ZG)
 
-1 Die anmeldepflichtige Person muss die zugeführten, gestellten und summarisch
+<sup>1</sup>
 
-angemeldeten Waren spätestens am Arbeitstag, der auf die Gestellung folgt, bei der
-Zollstelle anmelden.
-2 Die Zollstelle kann die Frist entsprechend ihren betrieblichen Verhältnissen än-
+Die anmeldepflichtige Person darf Waren bei der Zollstelle anmelden:
 
-dern.
-Art. 5
+- a. beim Verbringen der Ware ins Zollgebiet: frühestens am Arbeitstag vor dem Verbringen;
+- b. beim Verbringen der Ware aus dem Zollgebiet; frühestens vier Arbeitstage vor dem Verbringen.[^5]
 
-Voranmeldung
-(Art. 19 Abs. 1 Bst. b, 25 Abs. 3 und 69 Bst. b ZG)
+<sup>2</sup> Waren, die nur in beschränkten Mengen ein- oder ausgeführt werden dürfen (Zollkontingente), können frühestens an dem Tag angemeldet werden, an dem sie gestellt werden. Die Zollstelle kann weitere Einschränkungen anordnen, um die Einhaltung der Zollgesetzgebung und der nichtzollrechtlichen Erlasse des Bundes zu gewährleisten.
 
-1 Die anmeldepflichtige Person darf Waren bei der Zollstelle anmelden:
+<sup>3</sup> Wird die Zollanmeldung vor dem Verbringen der Waren ins Zollgebiet eingereicht, so bemisst sich der Zollbetrag nach Art, Menge und Beschaffenheit der Waren im Zeitpunkt, in dem diese über die Zollgrenze verbracht werden.
 
-a.
+## 2. Kapitel: Form der Zollanmeldung
 
-beim Verbringen der Ware ins Zollgebiet: frühestens am Arbeitstag vor dem
-Verbringen;
+### 1. Abschnitt:[^6] Allgemeine Bestimmungen
 
-b.
+###### Art. 6 Grundsatz (Art. 28 Abs. 2 ZG)
 
-beim Verbringen der Ware aus dem Zollgebiet; frühestens vier Arbeitstage
-vor dem Verbringen.3
+<sup>1</sup> Die Zollanmeldung erfolgt elektronisch, sofern diese Verordnung nicht eine andere Form vorsieht.
 
-2 Waren, die nur in beschränkten Mengen ein- oder ausgeführt werden dürfen (Zoll-
+<sup>2</sup>
 
-kontingente), können frühestens an dem Tag angemeldet werden, an dem sie gestellt
-werden. Die Zollstelle kann weitere Einschränkungen anordnen, um die Einhaltung
-der Zollgesetzgebung und der nichtzollrechtlichen Erlasse des Bundes zu gewährleisten.
-3 Wird die Zollanmeldung vor dem Verbringen der Waren ins Zollgebiet eingereicht,
+Die elektronische Zollanmeldung erfolgt über:
 
-so bemisst sich der Zollbetrag nach Art, Menge und Beschaffenheit der Waren im
-Zeitpunkt, in dem diese über die Zollgrenze verbracht werden.
+- a. das System «e-dec» oder das System «NCTS» (2. Abschnitt);
+- b. die Internetapplikation «e-dec web» (3. Abschnitt); oder
+- c.[^7] einen Anmeldeautomaten (3*a*. Abschnitt).
 
-2. Kapitel: Form der Zollanmeldung
-1. Abschnitt:4 Allgemeine Bestimmungen
-Art. 6
+###### Art. 6a[^8] Anmeldung von zur Ausfuhr bestimmten und in offenen Zollagern oder Zollfreilagern eingelagerten Waren (Art. 28 Abs. 2 ZG)
 
-Grundsatz
-(Art. 28 Abs. 2 ZG)
+Waren, die zur Ausfuhr veranlagt und anschliessend in einem offenen Zolllager oder in einem Zollfreilager gelagert werden, dürfen nicht mit dem System «NCTS» zur Ausfuhr angemeldet werden.
 
-1 Die Zollanmeldung erfolgt elektronisch, sofern diese Verordnung nicht eine andere
+###### Art. 6b[^9] Summarische Ein- und Ausgangsanmeldung zu Sicherheitszwecken (Art. 112t ZV)[^10]
 
-Form vorsieht.
-2 Die elektronische Zollanmeldung erfolgt über:
+Die summarische Ein- und Ausgangsanmeldung zu Sicherheitszwecken erfolgt elektronisch nach den Artikeln 7–9 und 11–17*a*.
 
-3
-4
-
-2
-
-a.
-
-das System «e-dec» oder das System «NCTS» (2. Abschnitt); oder
-
-b.
-
-die Internetapplikation «e-dec web» (3. Abschnitt).
-
-Fassung gemäss Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4933).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-
-Zollverordnung der EZV
-
-Art. 6a5
-
-631.013
-
-Anmeldung von zur Ausfuhr bestimmten und in offenen Zollagern
-oder Zollfreilagern eingelagerten Waren
-(Art. 28 Abs. 2 ZG)
-
-Waren, die zur Ausfuhr veranlagt und anschliessend in einem offenen Zolllager oder
-in einem Zollfreilager gelagert werden, dürfen nicht mit dem System «NCTS» zur
-Ausfuhr angemeldet werden.
-Art. 6b6
-
-Summarische Ein- und Ausgangsanmeldung zu Sicherheitszwecken
-(Art. 112r ZV)
-
-Die summarische Ein- und Ausgangsanmeldung zu Sicherheitszwecken erfolgt
-elektronisch nach den Artikeln 7–9 und 11–17a.
-Art. 7
-
-Sprache
-(Art. 28 ZG)
+###### Art. 7 Sprache (Art. 28 ZG)
 
 Die Zollanmeldung erfolgt in einer Amtssprache des Bundes.
 
-2. Abschnitt:7
-Elektronische Zollanmeldung mit den Systemen «e-dec» und «NCTS»8
-Art. 89
+### 2. Abschnitt:[^11] Elektronische Zollanmeldung mit den Systemen «e-dec» und «NCTS»[^12]
 
-Zulassung zur Verwendung der Systeme «e-dec» und «NCTS»
-(Art. 28 Abs. 2 ZG)
+###### Art. 8[^13] Zulassung zur Verwendung der Systeme «e-dec» und «NCTS» (Art. 28 Abs. 2 ZG)
 
-1 Die
+<sup>1</sup>
 
-Oberzolldirektion (OZD) gewährt einer anmeldepflichtigen Person für die
-elektronische Zollanmeldung die Verwendung des Systems «e-dec», des Systems
-«NCTS» oder beider Systeme auf schriftliches Gesuch hin, wenn diese Person:
-a.
+Die Oberzolldirektion (OZD) gewährt einer anmeldepflichtigen Person für die elektronische Zollanmeldung die Verwendung des Systems «e-dec», des Systems «NCTS» oder beider Systeme auf schriftliches Gesuch hin, wenn diese Person:
 
-Sitz oder Wohnsitz im Zollgebiet hat;
+- a. Sitz oder Wohnsitz im Zollgebiet hat;
+- b. über die erforderliche Informatikausrüstung verfügt;
+- c. für die voraussichtlichen Abgaben Sicherheit leistet; und
+- d. den ordnungsgemässen Ablauf des Verfahrens und namentlich die Datensicherheit gewährleistet.
 
-b.
+<sup>2</sup>
 
-über die erforderliche Informatikausrüstung verfügt;
+Einer anmeldepflichtigen Person mit Sitz oder Wohnsitz im grenznahen Raum des Zollauslands kann die OZD die Verwendung des Systems «e-dec» zur Einfuhrzollanmeldung gewähren, wenn die Person die Voraussetzungen nach Absatz 1 Buchstaben b–d erfüllt und:
 
-c.
+- a. über ein Zustelldomizil im Zollgebiet verfügt; und
+- b. dafür sorgt, dass die EZV auf die nach den Artikeln 94–98 ZV aufzubewahrenden Daten und Dokumente vom Zollgebiet aus zugreifen kann.
 
-für die voraussichtlichen Abgaben Sicherheit leistet; und
+<sup>3</sup>
 
-d.
+Einer anmeldepflichtigen Person mit Sitz oder Wohnsitz im Zollausland kann die OZD die Verwendung des Systems «e-dec» und des Anwendungsbereichs Ausfuhr des Systems «NCTS» zur Ausfuhrzollanmeldung gewähren, wenn die Person die Voraussetzungen nach Absatz 1 Buchstaben b und d erfüllt und:
 
-den ordnungsgemässen Ablauf des Verfahrens und namentlich die Datensicherheit gewährleistet.
+- a. auf dem Gelände nebeneinanderliegender Grenzabfertigungsstellen über Büroräumlichkeiten verfügt; und
+- b. dafür sorgt, dass die EZV auf die nach den Artikeln 94–98 ZV aufzubewahrenden Daten und Dokumente vom Zollgebiet aus zugreifen kann.
 
-2 Einer anmeldepflichtigen Person mit Sitz oder Wohnsitz im grenznahen Raum des
+<sup>4</sup> Gewährt die OZD einer anmeldepflichtigen Person für die Zollanmeldung die Verwendung des Systems «e-dec», des Systems «NCTS» oder beider Systeme, so muss die Person die zugeführten, gestellten und summarisch angemeldeten Waren über das betreffende System anmelden. Andere Anmeldeformen sind nur zulässig, wenn die EZV die Zollanmeldung über diese Systeme nicht anbieten kann.
 
-Zollauslands kann die OZD die Verwendung des Systems «e-dec» zur Einfuhrzollanmeldung gewähren, wenn die Person die Voraussetzungen nach Absatz 1 Buchstaben b–d erfüllt und:
-a.
-5
-6
-7
-8
-9
+<sup>5</sup> Für Transitzollanmeldungen ist Absatz 1 Buchstabe a nicht anwendbar.
 
-über ein Zustelldomizil im Zollgebiet verfügt; und
-Eingefügt durch Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4933).
-Urspränglich Art. 6a.
-Ursprünglich vor Art. 7.
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
+<sup>6</sup> Die OZD entscheidet spätestens 10 Tage nach Erhalt der vollständigen Unterlagen, ob sie das Gesuch bewilligt, und teilt der anmeldepflichtigen Person gegebenenfalls eine Firmennummer zu.[^14]
 
-3
+###### Art. 9[^15] Entzug der Zulassung (Art. 28 Abs. 2 ZG)
 
-631.013
-b.
+Die EZV entzieht die Zulassung zur Verwendung des Systems «e-dec», des Systems «NCTS» beziehungsweise beider Systeme, wenn die Person:[^16]
 
-Zollordnung im Allgemeinen
+- a. die Voraussetzungen für die Zulassung nicht mehr erfüllt;
+- b. die an die Zulassung geknüpften Bedingungen und Auflagen nicht einhält; oder
+- c.[^17] eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen Vollzug der EZV obliegt.
 
-dafür sorgt, dass die EZV auf die nach den Artikeln 94–98 ZV aufzubewahrenden Daten und Dokumente vom Zollgebiet aus zugreifen kann.
+###### Art. 10[^18] Meldung von Personen, die Zollanmeldungen ausstellen (Art. 28 Abs. 2 und 109 Abs. 1 ZG)
 
-3 Einer anmeldepflichtigen Person mit Sitz oder Wohnsitz im Zollausland kann die
+<sup>1</sup> Die anmeldepflichtige Person muss der OZD die Mitarbeiterinnen und Mitarbeiter, die zum Ausstellen von Zollanmeldungen mit den Systemen «e-dec» und «NCTS» berechtigt sind, sowie die ihnen zugeteilten Personennummern melden.
 
-OZD die Verwendung des Systems «e-dec» und des Anwendungsbereichs Ausfuhr
-des Systems «NCTS» zur Ausfuhrzollanmeldung gewähren, wenn die Person die
-Voraussetzungen nach Absatz 1 Buchstaben b und d erfüllt und:
-a.
+<sup>2</sup> Sie muss Änderungen unverzüglich der OZD melden.
 
-auf dem Gelände nebeneinanderliegender Grenzabfertigungsstellen über Büroräumlichkeiten verfügt; und
+###### Art. 11[^19] Identifikation der Personen, die Zollanmeldungen ausstellen (Art. 28 Abs. 2 ZG)
 
-b.
+Personen, die Zollanmeldungen mit den Systemen «e-dec» und «NCTS» ausstellen, müssen in der Zollanmeldung die ihnen zugeteilte Firmen- und Personennummer angeben.
 
-dafür sorgt, dass die EZV auf die nach den Artikeln 94–98 ZV aufzubewahrenden Daten und Dokumente vom Zollgebiet aus zugreifen kann.
+###### Art. 12 Datenübermittlung (Art. 28 Abs. 2 ZG)
 
-4 Gewährt die OZD einer anmeldepflichtigen Person für die Zollanmeldung die
+<sup>1</sup> Die OZD teilt der anmeldepflichtigen Person mit, an welche elektronische Adresse sie die Daten übermitteln muss.
 
-Verwendung des Systems «e-dec», des Systems «NCTS» oder beider Systeme, so
-muss die Person die zugeführten, gestellten und summarisch angemeldeten Waren
-über das betreffende System anmelden. Andere Anmeldeformen sind nur zulässig,
-wenn die EZV die Zollanmeldung über diese Systeme nicht anbieten kann.
-5 Für Transitzollanmeldungen ist Absatz 1 Buchstabe a nicht anwendbar.
-6 Die OZD entscheidet spätestens 10 Tage nach Erhalt der vollständigen Unterlagen,
+<sup>2</sup> Sie gibt ihr die technischen Angaben bekannt, die sie für eine sichere Übermittlung der Daten an die Systeme «e-dec» und «NCTS» benötigt.[^20]
 
-ob sie das Gesuch bewilligt, und teilt der anmeldepflichtigen Person gegebenenfalls
-eine Firmennummer zu.10
-Art. 911
+<sup>3</sup> Die anmeldepflichtige Person hat keinen Zugriff auf die elektronisch gespeicherten Daten der EZV.
 
-Entzug der Zulassung
-(Art. 28 Abs. 2 ZG)
+<sup>4</sup> Solange das System «e-dec» beziehungsweise das System «NCTS» den Eingang der Daten nicht bestätigt hat, gilt die elektronische Zollanmeldung als nicht eingereicht.[^21]
 
-Die OZD entzieht die Zulassung zur Verwendung des Systems «e-dec», des Systems
-«NCTS» beziehungsweise beider Systeme, wenn die Person:
-a.
-
-die Voraussetzungen für die Zulassung nicht mehr erfüllt;
-
-b.
-
-die an die Zulassung geknüpften Bedingungen und Auflagen nicht einhält;
-oder
-
-c.
-
-wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
-Vollzug der EZV obliegt.
-
-Art. 1012
-
-Meldung von Personen, die Zollanmeldungen ausstellen
-(Art. 28 Abs. 2 und 109 Abs. 1 ZG)
-
-1 Die anmeldepflichtige Person muss der OZD die Mitarbeiterinnen und Mitarbeiter,
-
-die zum Ausstellen von Zollanmeldungen mit den Systemen «e-dec» und «NCTS»
-berechtigt sind, sowie die ihnen zugeteilten Personennummern melden.
-2 Sie muss Änderungen unverzüglich der OZD melden.
-
-10
-11
-12
-
-4
-
-Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2307).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-
-Zollverordnung der EZV
-
-Art. 1113
-
-631.013
-
-Identifikation der Personen, die Zollanmeldungen ausstellen
-(Art. 28 Abs. 2 ZG)
-
-Personen, die Zollanmeldungen mit den Systemen «e-dec» und «NCTS» ausstellen,
-müssen in der Zollanmeldung die ihnen zugeteilte Firmen- und Personennummer
-angeben.
-Art. 12
-
-Datenübermittlung
-(Art. 28 Abs. 2 ZG)
-
-1 Die OZD teilt der anmeldepflichtigen Person mit, an welche elektronische Adresse
-
-sie die Daten übermitteln muss.
-2 Sie gibt ihr die technischen Angaben bekannt, die sie für eine sichere Übermittlung
-
-der Daten an die Systeme «e-dec» und «NCTS» benötigt.14
-3 Die anmeldepflichtige Person hat keinen Zugriff auf die elektronisch gespeicherten
-
-Daten der EZV.
-4 Solange das System «e-dec» beziehungsweise das System «NCTS» den Eingang
-
-der Daten nicht bestätigt hat, gilt die elektronische Zollanmeldung als nicht eingereicht.15
-Art. 13
-
-Haftungsausschluss
-(Art. 28 Abs. 2 ZG)
+###### Art. 13 Haftungsausschluss (Art. 28 Abs. 2 ZG)
 
 Die EZV haftet nicht:
-a.
 
-für die Auswirkungen technischer Störungen, soweit die Störung nicht auf
-Grobfahrlässigkeit seitens der EZV zurückzuführen ist; oder
+- a. für die Auswirkungen technischer Störungen, soweit die Störung nicht auf Grobfahrlässigkeit seitens der EZV zurückzuführen ist; oder
+- b. für indirekte Schäden und Folgeschäden im Zusammenhang mit der elektronischen Datenverarbeitung.
 
-b.
+###### Art. 14 Unterhalt und Weiterentwicklung der Systeme «e-dec» und «NCTS»[^22] (Art. 28 Abs. 2 ZG)
 
-für indirekte Schäden und Folgeschäden im Zusammenhang mit der elektronischen Datenverarbeitung.
+<sup>1</sup> Die anmeldepflichtige Person muss ihre Informatikausrüstung in einem den Anforderungen der EZV entsprechenden Zustand halten.
 
-Art. 14
+<sup>2</sup> Die OZD meldet der anmeldepflichtigen Person frühzeitig Änderungen der Systeme «e-dec» und «NCTS». Diese muss die Änderungen fristgerecht umsetzen.[^23]
 
-Unterhalt und Weiterentwicklung der Systeme «e-dec» und
-«NCTS»16
-(Art. 28 Abs. 2 ZG)
-
-1 Die anmeldepflichtige Person muss ihre Informatikausrüstung in einem den Anfor-
-
-derungen der EZV entsprechenden Zustand halten.
-2 Die OZD meldet der anmeldepflichtigen Person frühzeitig Änderungen der Syste-
-
-me «e-dec» und «NCTS». Diese muss die Änderungen fristgerecht umsetzen.17
-13
-14
-15
-16
-17
-
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-
-5
-
-631.013
-Art. 1518
-
-Zollordnung im Allgemeinen
-
-Kosten
-(Art. 28 Abs. 2 ZG)
+###### Art. 15[^24] Kosten (Art. 28 Abs. 2 ZG)
 
 Die anmeldepflichtige Person trägt die Kosten für:
-a.
 
-Anschaffung, Betrieb und Pflege ihrer Informatikausrüstung; und
+- a. Anschaffung, Betrieb und Pflege ihrer Informatikausrüstung; und
+- b. Anschluss, Betrieb und Pflege der Datenleitungen zur Datenübermittlung an die Systeme «e-dec» und «NCTS».
 
-b.
+###### Art. 16[^25] Annahme der Zollanmeldung (Art. 33 Abs. 2 ZG)
 
-Anschluss, Betrieb und Pflege der Datenleitungen zur Datenübermittlung an
-die Systeme «e-dec» und «NCTS».
+Die Zollanmeldung gilt als angenommen, wenn sie die summarische Prüfung des Systems «e-dec» beziehungsweise des Systems «NCTS» erfolgreich durchlaufen hat. Das System fügt der elektronischen Zollanmeldung Annahmedatum und Annahmezeit hinzu.
 
-Art. 1619
+###### Art. 17 Selektion bei der Einfuhr (Art. 35 und 40 ZG)[^26]
 
-Annahme der Zollanmeldung
-(Art. 33 Abs. 2 ZG)
+<sup>1</sup> Nach der Annahme der Zollanmeldung führt das System «e-dec» eine Selektion auf der Grundlage einer Risikoanalyse durch.[^27]
 
-Die Zollanmeldung gilt als angenommen, wenn sie die summarische Prüfung des
-Systems «e-dec» beziehungsweise des Systems «NCTS» erfolgreich durchlaufen
-hat. Das System fügt der elektronischen Zollanmeldung Annahmedatum und Annahmezeit hinzu.
-Art. 17
+<sup>2</sup> Lautet das Selektionsergebnis «gesperrt», so muss die anmeldepflichtige Person der Zollstelle einen Ausdruck der Zollanmeldung und die erforderlichen Begleitdokumente vorlegen. Die Waren dürfen erst abtransportiert werden, wenn die Zollstelle sie freigegeben hat.
 
-Selektion bei der Einfuhr20
-(Art. 25 Abs. 1, 35 Abs. 1 und 40 Abs. 1 ZG)
+<sup>3</sup> Lautet das Selektionsergebnis «frei mit», so muss die anmeldepflichtige Person der Zollstelle einen Ausdruck der Zollanmeldung und die erforderlichen Begleitdokumente vorlegen. Die Waren gelten als freigegeben.
 
-1 Nach der Annahme der Zollanmeldung führt das System «e-dec» eine Selektion
+<sup>4</sup> Lautet das Selektionsergebnis «frei ohne» oder «frei ohne / mit NZE», so muss die anmeldepflichtige Person der Zollstelle allfällige Transitdokumente und Bewilligungen sowie allfällige Zeugnisse oder Bescheinigungen, die für den Vollzug der nichtzollrechtlichen Erlasse des Bundes erforderlich sind, vorlegen. Die Waren gelten für die EZV als freigegeben.[^28]
 
-auf der Grundlage einer Risikoanalyse durch.21
-2 Lautet das Selektionsergebnis «gesperrt», so muss die anmeldepflichtige Person
+<sup>5</sup>
 
-der Zollstelle einen Ausdruck der Zollanmeldung und die erforderlichen Begleitdokumente vorlegen. Die Waren dürfen erst abtransportiert werden, wenn die Zollstelle sie freigegeben hat.
-3 Lautet das Selektionsergebnis «frei mit», so muss die anmeldepflichtige Person der
+Unterliegen die Waren nichtzollrechtlichen Erlassen des Bundes, so muss die anmeldepflichtige Person unabhängig des Selektionsergebnisses:
 
-Zollstelle einen Ausdruck der Zollanmeldung und die erforderlichen Begleitdokumente vorlegen. Die Waren gelten als freigegeben.
-4 Lautet das Selektionsergebnis «frei ohne» oder «frei ohne / mit NZE», so muss die
+- a. die Waren den zuständigen Kontrollorganen übergeben; oder
+- b.[^29] nachweisen, dass die Auflagen gestützt auf die entsprechenden nichtzollrechtlichen Erlasse des Bundes erfüllt sind.[^30]
 
-anmeldepflichtige Person der Zollstelle allfällige Transitdokumente und Bewilligungen sowie allfällige Zeugnisse oder Bescheinigungen, die für den Vollzug der nichtzollrechtlichen Erlasse des Bundes erforderlich sind, vorlegen. Die Waren gelten für
-die EZV als freigegeben.22
-5 Unterliegen
+###### Art. 17a[^31] Selektion bei der Ausfuhr (Art. 25 Abs. 1, 35 Abs. 1 und 40 Abs. 1 ZG)
 
-die Waren nichtzollrechtlichen Erlassen des Bundes, so muss die
-anmeldepflichtige Person unabhängig des Selektionsergebnisses:
+<sup>1</sup> Nach der Annahme der Zollanmeldung führt das System «e-dec» beziehungsweise der Anwendungsbereich Ausfuhr des Systems «NCTS» eine Selektion auf der Grundlage einer Risikoanalyse durch.
 
-18
-19
-20
-21
-22
+<sup>2</sup> Lautet das Selektionsergebnis «gesperrt», so muss die anmeldepflichtige Person der Zollstelle einen Ausdruck der Zollanmeldung, allfällige Begleitdokumente und die Ursprungsnachweise, die zollamtlich beglaubigt werden müssen, vorlegen. Die Waren dürfen erst abtransportiert werden, wenn die Zollstelle sie freigegeben hat.
 
-6
+<sup>3</sup> Lautet das Selektionsergebnis «frei», so gelten die Waren als freigegeben und können sofort abtransportiert werden.
 
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
+<sup>4</sup> Sind für Waren mit dem Selektionsergebnis «frei» Ursprungsnachweise zu beglaubigen, so muss die anmeldepflichtige Person diese der Zollstelle vor dem Abtransport der Waren vorlegen. Die Zollstelle kann weitere Begleitdokumente verlangen.
 
-Zollverordnung der EZV
+###### Art. 18 Kennzeichnung der Begleitdokumente (Art. 25 Abs. 1 und 28 Abs. 2 ZG)
 
-a.
+Die anmeldepflichtige Person muss die Begleitdokumente so kennzeichnen, dass diese eindeutig der entsprechenden Zollanmeldung zugeordnet werden können.
 
-die Waren den zuständigen Kontrollorganen übergeben; oder
+###### Art. 19 Fristen zur Vorlage der Dokumente bei der Einfuhr[^32] (Art. 25 Abs. 1 und 35 Abs. 1 ZG)
 
-b.
+<sup>1</sup>
 
-nachweisen, dass die Auflagen der Kontrollorgane erfüllt sind.23
+Erfolgt die Zollanmeldung vor der Gestellung der Ware, so muss die anmeldepflichtige Person die Dokumente (Art. 17) nach Bekanntgabe des Selektionsergebnisses der Zollstelle vorlegen:
 
-Art. 17a24
+- a. bei Selektionsergebnis «gesperrt»: spätestens zwei Schalteröffnungsstunden nach der Gestellung;
+- b. bei Selektionsergebnis «frei»: spätestens am Arbeitstag, der auf die Gestellung folgt.
 
-631.013
+<sup>2</sup>
 
-Selektion bei der Ausfuhr
-(Art. 25 Abs. 1, 35 Abs. 1 und 40 Abs. 1 ZG)
+Erfolgt die Zollanmeldung nach der Gestellung der Ware, so muss die anmeldepflichtige Person die Dokumente (Art. 17) nach Bekanntgabe des Selektionsergebnisses der Zollstelle vorlegen:
 
-1 Nach der Annahme der Zollanmeldung führt das System «e-dec» beziehungsweise
+- a. bei Selektionsergebnis «gesperrt»: spätestens zwei Schalteröffnungsstunden nach der Zollanmeldung;
+- b. bei Selektionsergebnis «frei»: spätestens am Arbeitstag, der auf die Zollanmeldung folgt.
 
-der Anwendungsbereich Ausfuhr des Systems «NCTS» eine Selektion auf der
-Grundlage einer Risikoanalyse durch.
-2 Lautet das Selektionsergebnis «gesperrt», so muss die anmeldepflichtige Person
+<sup>3</sup> Die Zollstelle kann die Frist entsprechend ihren betrieblichen Verhältnissen ändern.
 
-der Zollstelle einen Ausdruck der Zollanmeldung, allfällige Begleitdokumente und
-die Ursprungsnachweise, die zollamtlich beglaubigt werden müssen, vorlegen. Die
-Waren dürfen erst abtransportiert werden, wenn die Zollstelle sie freigegeben hat.
-3 Lautet das Selektionsergebnis «frei», so gelten die Waren als freigegeben und
+<sup>4</sup> Die Artikel 38–41 bleiben vorbehalten.
 
-können sofort abtransportiert werden.
-4 Sind für Waren mit dem Selektionsergebnis «frei» Ursprungsnachweise zu beglau-
+###### Art. 19a[^33] Fristen zur Vorlage der Dokumente bei der Ausfuhr (Art. 25 Abs. 1 und 35 Abs. 1 ZG)
 
-bigen, so muss die anmeldepflichtige Person diese der Zollstelle vor dem Abtransport der Waren vorlegen. Die Zollstelle kann weitere Begleitdokumente verlangen.
-Art. 18
+<sup>1</sup>
 
-Kennzeichnung der Begleitdokumente
-(Art. 25 Abs. 1 und 28 Abs. 2 ZG)
+Beim Selektionsergebnis «gesperrt» muss die anmeldepflichtige Person die Dokumente nach Artikel 17*a* der Zollstelle vorlegen:
 
-Die anmeldepflichtige Person muss die Begleitdokumente so kennzeichnen, dass
-diese eindeutig der entsprechenden Zollanmeldung zugeordnet werden können.
-Art. 19
+- a. innerhalb von 2 Schalteröffnungsstunden nach Bekanntgabe des Selektionsergebnisses im System «e-dec»;
+- b. innerhalb von 24 Stunden nach Bekanntgabe des Selektionsergebnisses im System «NCTS».
 
-Fristen zur Vorlage der Dokumente bei der Einfuhr25
-(Art. 25 Abs. 1 und 35 Abs. 1 ZG)
+<sup>2</sup> Die Zollstelle kann die Frist entsprechend ihren betrieblichen Verhältnissen ändern.
 
-1 Erfolgt die Zollanmeldung vor der Gestellung der Ware, so muss die anmelde-
+<sup>3</sup> Die Artikel 38–41 bleiben vorbehalten.
 
-pflichtige Person die Dokumente (Art. 17) nach Bekanntgabe des Selektionsergebnisses der Zollstelle vorlegen:
-a.
+###### Art. 20 Frist zur erneuten Vorlage einer zurückgewiesenen Zollanmeldung (Art. 19 Abs. 2 Bst. a, 25 Abs. 1 und 35 Abs. 2 ZG)
 
-bei Selektionsergebnis «gesperrt»: spätestens zwei Schalteröffnungsstunden
-nach der Gestellung;
+<sup>1</sup> Hat die Zollstelle in der Zollanmeldung eine Unrichtigkeit oder einen Mangel festgestellt, so kann sie von der anmeldepflichtigen Person verlangen, dass die Zollanmeldung berichtigt oder ergänzt wird.
 
-b.
+<sup>2</sup> Die anmeldepflichtige Person muss die berichtigte oder ergänzte Zollanmeldung spätestens am zehnten Arbeitstag nach der Zurückweisung erneut vorlegen. In begründeten Fällen kann die Zollstelle diese Frist verlängern.[^34]
 
-bei Selektionsergebnis «frei»: spätestens am Arbeitstag, der auf die Gestellung folgt.
+<sup>3</sup> <sup>3</sup> Reicht die anmeldepflichtige Person die berichtigte oder ergänzte Zollanmeldung nicht fristgerecht ein, so kann die Zollstelle die Waren von Amtes wegen veranlagen. Bei der Einfuhr wendet sie dabei den höchsten Zollansatz und die höchsten Bemessungsgrundlagen an, die für die betreffenden Waren anwendbar sind.[^35]
 
-2 Erfolgt die Zollanmeldung nach der Gestellung der Ware, so muss die anmelde-
+###### Art. 20a[^36] Eröffnung der Veranlagungsverfügung (Art. 38 ZG; Art. 92 ZV)
 
-pflichtige Person die Dokumente (Art. 17) nach Bekanntgabe des Selektionsergebnisses der Zollstelle vorlegen:
+<sup>1</sup> Die Veranlagungsverfügung wird auf dem System «e-dec» beziehungsweise dem System «NCTS» aufgeschaltet und gilt ab diesem Zeitpunkt als eröffnet. Sobald die anmeldepflichtige Person die Veranlagungsverfügung herunterlädt, wird dies im betreffenden System festgehalten.
 
-23
-24
-25
+<sup>2</sup> …[^37]
 
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
+<sup>3</sup> Im Anwendungsbereich Ausfuhr des Systems «NCTS/Ausfuhr» wird die Veranlagungsverfügung durch die Zollverwaltung in Papierform ausgestellt.
 
-7
+###### Art. 20b[^38] Rückgabe der Veranlagungsverfügung (Art. 174 ZV)
 
-631.013
+<sup>1</sup> Muss eine elektronische Veranlagungsverfügung zurückgegeben werden, so wird die bereits eröffnete Veranlagungsverfügung im System «e-dec» annulliert und entsprechend gekennzeichnet. Die Annullierung wird der anmeldepflichtigen Person mitgeteilt*.*
 
-Zollordnung im Allgemeinen
+<sup>2</sup> Wurde die Veranlagungsverfügung in Papierform ausgestellt, so muss die anmeldepflichtige Person diese spätestens am Arbeitstag nach der Annullierung der Zollstelle zurückgeben, die die Ware veranlagt hat.
 
-a.
+### 3. Abschnitt:[^39] Elektronische Zollanmeldung über die Internetapplikation «e-dec web»
 
-bei Selektionsergebnis «gesperrt»: spätestens zwei Schalteröffnungsstunden
-nach der Zollanmeldung;
+###### Art. 20c Grundsatz (Art. 28 und 33 ZG)
 
-b.
+Wer für die Zollanmeldung nicht die Systeme «e-dec» und «NCTS» verwendet, muss für die Zollanmeldung bei der Ein- und Ausfuhr die Internetapplikation «e-dec web» verwenden.
 
-bei Selektionsergebnis «frei»: spätestens am Arbeitstag, der auf die Zollanmeldung folgt.
+###### Art. 20d Verfahren (Art. 28 und 33 ZG)
 
-3 Die Zollstelle kann die Frist entsprechend ihren betrieblichen Verhältnissen än-
+<sup>1</sup> Die anmeldepflichtige Person meldet die Waren auf der Internetapplikation «e-dec web» an und druckt die Zollanmeldung aus.
 
-dern.
-4 Die Artikel 38–41 bleiben vorbehalten.
+<sup>2</sup> Sie legt der Zollstelle die Zollanmeldung, die gestellten Waren und die Begleitpapiere vor.
 
-Art. 19a26
+<sup>3</sup> Die Zollstelle prüft die Zollanmeldung summarisch und nimmt sie an. Sie bestätigt die Annahme der Zollanmeldung mit der Internetapplikation «e-dec web».
 
-Fristen zur Vorlage der Dokumente bei der Ausfuhr
-(Art. 25 Abs. 1 und 35 Abs. 1 ZG)
+<sup>4</sup> Die Veranlagungsverfügung wird auf der Internetapplikation «e-dec web» aufgeschaltet. Artikel 20*b* gilt sinngemäss.
 
-1 Beim Selektionsergebnis «gesperrt» muss die anmeldepflichtige Person die Doku-
+### 3a. Abschnitt:[^40] Elektronische Anmeldung und elektronische Zollanmeldung über einen Anmeldeautomaten
 
-mente nach Artikel 17a der Zollstelle vorlegen:
-a.
+###### Art. 20e Geltungsbereich (Art. 24, 28 und 33 ZG)
 
-innerhalb von 2 Schalteröffnungsstunden nach Bekanntgabe des Selektionsergebnisses im System «e-dec»;
+<sup>1</sup>
 
-b.
+Die elektronische Anmeldung und die elektronische Zollanmeldung über einen Anmeldeautomaten sind nur an entsprechend signalisierten Grenzübergängen zulässig für:
 
-innerhalb von 24 Stunden nach Bekanntgabe des Selektionsergebnisses im
-System «NCTS».
+- a.
+  Waren, die von einem internationalen Transitdokument gemäss einem der folgenden völkerrechtlichen Verträge begleitet werden:
+  - 1. Übereinkommen vom 20. Mai 1987[^41] über ein gemeinsames Versandverfahren,
+  - 2. Zollabkommen vom 14. November 1975[^42] über den internationalen Warentransport mit Carnets TIR;
+- b.
+  Waren, die von einem Carnet A.T.A. gemäss einem der folgenden völkerrechtlichen Verträge begleitet werden:
+  - 1. Zollabkommen vom 6. Dezember 1961[^43] über das Carnet A.T.A. für die vorübergehende Einfuhr von Waren,
+  - 2. Anlage A des Übereinkommens vom 26. Juni 1990[^44] über die vorübergehende Verwendung;
+- c. Waren von Unternehmen, die im Lokalverkehr tätig sind und eine Bewilligung der zuständigen Zollstelle haben;
+- d. Beförderungsmittel nach Artikel 25 Absatz 1 Buchstabe b, e oder f, mit denen ausschliesslich Waren ins Zollgebiet verbracht werden, für die die mündliche Zollanmeldung zulässig ist.
 
-2 Die Zollstelle kann die Frist entsprechend ihren betrieblichen Verhältnissen än-
+<sup>2</sup> Die Waren nach Absatz 1 Buchstaben a−c dürfen nur mit einem zum Strassenverkehr zugelassenen Beförderungsmittel nach Artikel 25 Absatz 1 Buchstabe b, e oder f ins Zollgebiet verbracht werden.
 
-dern.
-3 Die Artikel 38–41 bleiben vorbehalten.
+###### Art. 20f Verfahren (Art. 24, 25 und 28 Abs. 1 Bst. a ZG)
 
-Art. 20
+<sup>1</sup> Die anmeldepflichtige Person erfasst am Anmeldeautomaten das Kontrollschild des Beförderungsmittels, meldet die mitgeführten Waren an und bestätigt die Vollständigkeit der gemachten Angaben.
 
-Frist zur erneuten Vorlage einer zurückgewiesenen Zollanmeldung
-(Art. 19 Abs. 2 Bst. a, 25 Abs. 1 und 35 Abs. 2 ZG)
+<sup>2</sup>
 
-1 Hat die Zollstelle in der Zollanmeldung eine Unrichtigkeit oder einen Mangel
+Sie erhält vom Anmeldeautomaten:
 
-festgestellt, so kann sie von der anmeldepflichtigen Person verlangen, dass die
-Zollanmeldung berichtigt oder ergänzt wird.
-2 Die anmeldepflichtige Person muss die berichtigte oder ergänzte Zollanmeldung
+- a. die Anweisung, dass sie die Waren unverzüglich und unverändert der angegebenen Zollstelle zuführen muss; oder
+- b. die Information, dass die Waren freigegeben sind.
 
-spätestens am zehnten Arbeitstag nach der Zurückweisung erneut vorlegen. In
-begründeten Fällen kann die Zollstelle diese Frist verlängern.27
-3 Reicht die anmeldepflichtige Person die berichtigte oder ergänzte Zollanmeldung
+<sup>3</sup> Für Waren nach Artikel 20*e* Absatz 1 Buchstabe a Ziffer 1 und für Beförderungsmittel nach Artikel 20*e* Absatz 1 Buchstabe d gilt die Anmeldung als Zollanmeldung im Sinne von Artikel 25 ZG.
 
-nicht fristgerecht ein, so kann die Zollstelle die Waren von Amtes wegen veranlagen. Bei der Einfuhr wendet sie dabei den höchsten Zollansatz und die höchsten
-Bemessungsgrundlagen an, die für die betreffenden Waren anwendbar sind.28
+<sup>4</sup> Für alle anderen Waren nach Artikel 20*e* gilt die Anmeldung als summarische Anmeldung im Sinne von Artikel 24 ZG.
 
-26
-27
-28
+###### Art. 20g Annahme der Zollanmeldung (Art. 33 Abs. 2 ZG)
 
-8
+Für Waren nach Artikel 20*e* Absatz 1 Buchstabe a Ziffer 1 und für Beförderungsmittel nach Artikel 20*e* Absatz 1 Buchstabe d gilt die Zollanmeldung als angenommen, wenn der Anmeldeautomat den Eingang der Daten bestätigt.
 
-Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. April 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2119).
-Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2307).
+### 4. Abschnitt: Zollanmeldung in Papierform[^45]
 
-Zollverordnung der EZV
-
-Art. 20a29
-
-631.013
-
-Eröffnung der Veranlagungsverfügung
-(Art. 38 ZG; Art. 92 ZV)
-
-1 Die Veranlagungsverfügung wird auf dem System «e-dec» beziehungsweise dem
-
-System «NCTS» aufgeschaltet und gilt ab diesem Zeitpunkt als eröffnet. Sobald die
-anmeldepflichtige Person die Veranlagungsverfügung herunterlädt, wird dies im
-betreffenden System festgehalten.
-2 Im System «e-dec» wird die Einfuhrveranlagungsverfügung durch die Zollverwal-
-
-tung auch in Papierform ausgestellt.
-3 Im Anwendungsbereich Ausfuhr des Systems «NCTS/Ausfuhr» wird die Veranla-
-
-gungsverfügung durch die Zollverwaltung in Papierform ausgestellt.
-Art. 20b30
-
-Rückgabe der Veranlagungsverfügung
-(Art. 174 ZV)
-
-1 Muss eine elektronische Veranlagungsverfügung zurückgegeben werden, so wird
-
-die bereits eröffnete Veranlagungsverfügung im System «e-dec» annulliert und
-entsprechend gekennzeichnet. Die Annullierung wird der anmeldepflichtigen Person
-mitgeteilt.
-2 Wurde die Veranlagungsverfügung in Papierform ausgestellt, so muss die anmel-
-
-depflichtige Person diese spätestens am Arbeitstag nach der Annullierung der Zollstelle zurückgeben, die die Ware veranlagt hat.
-
-3. Abschnitt:31
-Elektronische Zollanmeldung über die Internetapplikation «e-dec web»
-Art. 20c
-
-Grundsatz
-(Art. 28 und 33 ZG)
-
-Wer für die Zollanmeldung nicht die Systeme «e-dec» und «NCTS» verwendet,
-muss für die Zollanmeldung bei der Ein- und Ausfuhr die Internetapplikation «e-dec
-web» verwenden.
-Art. 20d
-
-Verfahren
-(Art. 28 und 33 ZG)
-
-1 Die anmeldepflichtige Person meldet die Waren auf der Internetapplikation «e-dec
-
-web» an und druckt die Zollanmeldung aus.
-
-29
-
-30
-
-31
-
-Eingefügt durch Ziff. I der V der EZV vom 27. Febr. 2009 (AS 2009 1147). Fassung
-gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013
-219).
-Eingefügt durch Ziff. I der V der EZV vom 27. Febr. 2009 (AS 2009 1147). Fassung
-gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-
-9
-
-631.013
-
-Zollordnung im Allgemeinen
-
-2 Sie legt der Zollstelle die Zollanmeldung, die gestellten Waren und die Begleit-
-
-papiere vor.
-3 Die Zollstelle prüft die Zollanmeldung summarisch und nimmt sie an. Sie bestätigt
-
-die Annahme der Zollanmeldung mit der Internetapplikation «e-dec web».
-4 Die Veranlagungsverfügung wird auf der Internetapplikation «e-dec web» aufge-
-
-schaltet. Artikel 20b gilt sinngemäss.
-
-4. Abschnitt: Zollanmeldung in Papierform32
-Art. 2133
-
-Geltungsbereich
-(Art. 28 Abs. 1 Bst. b ZG)
+###### Art. 21[^46] Geltungsbereich (Art. 28 Abs. 1 Bst. b ZG)
 
 Die Zollanmeldung in Papierform ist zulässig:
-a.
 
-32
-33
-34
+- a.
+  bei der Überführung in den zollrechtlich freien Verkehr (Art. 48 ZG) von:[^47]
+  - 1. Waren für Staatsoberhäupter sowie für diplomatische, konsularische und internationale Stellen und deren Mitglieder (Art. 6 ZV),
+  - 2. Särgen mit Leichen, Urnen und Trauerschmuck (Art. 7 ZV),
+  - 3. Ehrenpreisen, Erinnerungszeichen und Ehrengaben (Art. 8 ZV), sofern sie keinen Abgaben unterliegen,
+  - 4. gesetzlichen Zahlungsmitteln, Wertpapieren, Manuskripten, Geschäftspapieren und Urkunden ohne Sammelwert, amtlichen Wertzeichen und Fahrscheinen (Art. 13 ZV),
+  - 5. Übersiedlungs-, Ausstattungs- und Erbschaftsgut (Art. 14–16 ZV),
+  - 6. gespendeten Waren für anerkannte gemeinnützige Organisationen und Hilfswerke oder bedürftige Personen (Art. 17 ZV),
+  - 7. Gegenständen für Unterricht und Forschung (Art. 19 ZV),
+  - 8. Kunst- und Ausstellungsgegenständen für Museen (Art. 20 ZV),
+  - 9. Instrumenten und Apparaten zur Untersuchung und zur Behandlung von Patientinnen und Patienten in Spitälern und Pflegeinstitutionen (Art. 21 ZV),
+  - 10. Studien und Werken schweizerischer Künstlerinnen und Künstler, die zu Studienzwecken vorübergehend im Ausland weilen (Art. 22 ZV),
+  - 11. Waren des Grenzzonenverkehrs (Art. 23 ZV; Art. 24*a*),
+  - 12. Trauben und Wein von Grundstücken der Grenzzone (Art. 24 ZV), sofern sie keinen Abgaben unterliegen,
+  - 13. Waren des Marktverkehrs (Art. 25 ZV), sofern sie keinen Abgaben unterliegen,
+  - 14. Warenmuster und Warenproben (Art. 27 ZV), sofern sie keinen Abgaben unterliegen,
+  - 15. inländischem Verpackungsmaterial (Art. 28 ZV),
+  - 16. Kriegsmaterial des Bundes (Art. 29 ZV),
+  - 17. persönlichen Gebrauchsgegenständen (Art. 63 und Anhang 1 ZV), sofern sie keinen Abgaben unterliegen,
+  - 18. Geschenksendungen (Art. 1 der Zollverordnung des EFD vom 4. April 2007[^48]), sofern sie keinen Abgaben unterliegen,
+  - 19. Waren aus den Freizonen Hochsavoyen und der Landschaft Gex, sofern sie über eine Bewilligung der Zollkreisdirektion Genf verfügen,
+  - 20. anderen Waren in geringen Mengen, sofern sie keinen Abgaben unterliegen und nicht für den Handel bestimmt sind;
+- b.[^49] …
+- c. bei der Überführung von Waren in das Verfahren der vorübergehenden Verwendung (Art. 58 ZG);
+- d. bei der Überführung von Waren in das Verfahren der aktiven Veredelung nach dem vereinfachten Nichterhebungs- und Rückerstattungsverfahren (Art. 59 ZG; Art. 168 Abs. 3 ZV);
+- e.[^50] bei der Überführung in das Ausfuhrverfahren (Art. 61 ZG) von Waren nach Buchstabe a, mit Ausnahme der Ziffern 7–9, 15, 16 und 19;
+- f. bei der Überführung in das Ausfuhrverfahren (Art. 61 ZG) von Tabakfabrikaten mit Rückerstattung oder Aussetzung der Tabaksteuer;
+- g. mit Ausnahmebewilligung der OZD oder der Zollkreisdirektion in besonderen Einzelfällen.
 
-10
+###### Art. 22 Formerfordernisse (Art. 28 Abs. 1 Bst. b und 32 Abs. 2 ZG)
 
-bei der Überführung in den zollrechtlich freien Verkehr (Art. 48 ZG) von:34
-1. Waren für Staatsoberhäupter sowie für diplomatische, konsularische
-und internationale Stellen und deren Mitglieder (Art. 6 ZV),
-2. Särgen mit Leichen, Urnen und Trauerschmuck (Art. 7 ZV),
-3. Ehrenpreisen, Erinnerungszeichen und Ehrengaben (Art. 8 ZV), sofern
-sie keinen Abgaben unterliegen,
-4. gesetzlichen Zahlungsmitteln, Wertpapieren, Manuskripten, Geschäftspapieren und Urkunden ohne Sammelwert, amtlichen Wertzeichen und
-Fahrscheinen (Art. 13 ZV),
-5. Übersiedlungs-, Ausstattungs- und Erbschaftsgut (Art. 14–16 ZV),
-6. gespendeten Waren für anerkannte gemeinnützige Organisationen und
-Hilfswerke oder bedürftige Personen (Art. 17 ZV),
-7. Gegenständen für Unterricht und Forschung (Art. 19 ZV),
-8. Kunst- und Ausstellungsgegenständen für Museen (Art. 20 ZV),
-9. Instrumenten und Apparaten zur Untersuchung und zur Behandlung
-von Patientinnen und Patienten in Spitälern und Pflegeinstitutionen
-(Art. 21 ZV),
-10. Studien und Werken schweizerischer Künstlerinnen und Künstler, die
-zu Studienzwecken vorübergehend im Ausland weilen (Art. 22 ZV),
-11. Waren des Grenzzonenverkehrs (Art. 23 ZV; Art. 24a),
-12. Trauben und Wein von Grundstücken der Grenzzone (Art. 24 ZV), sofern sie keinen Abgaben unterliegen,
-13. Waren des Marktverkehrs (Art. 25 ZV), sofern sie keinen Abgaben unterliegen,
-Ursprünglich 3. Abschnitt.
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2307).
+<sup>1</sup> Die anmeldepflichtige Person muss das für das entsprechende Zollverfahren vorgesehene amtliche Formular oder Dokument ausfüllen und es mit ihrem vollständigen Namen sowie ihrer Unterschrift versehen.[^51]
 
-Zollverordnung der EZV
+<sup>2</sup> Wird das amtliche Formular oder das Dokument handschriftlich ausgefüllt, so muss dies mit Tinte oder Kugelschreiber und in Druckschrift geschehen.
 
-631.013
+<sup>3</sup> Die anmeldepflichtige Person muss notwendige Berichtigungen oder Ergänzungen auf der Zollanmeldung mit ihrer Unterschrift beglaubigen.
 
-14. Warenmuster und Warenproben (Art. 27 ZV), sofern sie keinen Abgaben unterliegen,
-15. inländischem Verpackungsmaterial (Art. 28 ZV),
-16. Kriegsmaterial des Bundes (Art. 29 ZV),
-17. persönlichen Gebrauchsgegenständen (Art. 63 und Anhang 1 ZV), sofern sie keinen Abgaben unterliegen,
-18. Geschenksendungen (Art. 1 der Zollverordnung des EFD vom 4. April
-200735), sofern sie keinen Abgaben unterliegen,
-19. Waren aus den Freizonen Hochsavoyen und der Landschaft Gex, sofern
-sie über eine Bewilligung der Zollkreisdirektion Genf verfügen,
-20. anderen Waren in geringen Mengen, sofern sie keinen Abgaben unterliegen und nicht für den Handel bestimmt sind;
-b.36 …
-c.
+###### Art. 23 Ausfüllen der Zollanmeldung durch die EZV (Art. 28 Abs. 1 Bst. b ZG)
 
-bei der Überführung von Waren in das Verfahren der vorübergehenden
-Verwendung (Art. 58 ZG);
+<sup>1</sup> Ist die anmeldepflichtige Person nicht in der Lage die Zollanmeldung auszufüllen, so kann die Zollstelle gegen Gebühr ausnahmsweise das amtliche Formular ausfüllen.
 
-d.
+<sup>2</sup> Die anmeldepflichtige Person muss die Richtigkeit mit ihrer Unterschrift bestätigen.
 
-bei der Überführung von Waren in das Verfahren der aktiven Veredelung
-nach dem vereinfachten Nichterhebungs- und Rückerstattungsverfahren
-(Art. 59 ZG; Art. 168 Abs. 3 ZV);
+###### Art. 23a[^52] Benutzen der Anmeldebox (Art. 28 Abs. 1 Bst. b ZG)
 
-e.37 bei der Überführung in das Ausfuhrverfahren (Art. 61 ZG) von Waren nach
-Buchstabe a, mit Ausnahme der Ziffern 7–9, 15, 16 und 19;
-f.
+Wer Waren des Reiseverkehrs einführt, hat die Zollanmeldung in einer von der EZV zugelassenen Anmeldebox zu deponieren, falls die mündliche Zollanmeldung oder die Zollanmeldung durch eine andere Form der Willensäusserung nicht möglich oder nicht zugelassen ist.
 
-bei der Überführung in das Ausfuhrverfahren (Art. 61 ZG) von Tabakfabrikaten mit Rückerstattung oder Aussetzung der Tabaksteuer;
-
-g.
-
-mit Ausnahmebewilligung der OZD oder der Zollkreisdirektion in besonderen Einzelfällen.
-
-Art. 22
-
-Formerfordernisse
-(Art. 28 Abs. 1 Bst. b und 32 Abs. 2 ZG)
-
-1 Die anmeldepflichtige Person muss das für das entsprechende Zollverfahren vorge-
-
-sehene amtliche Formular oder Dokument ausfüllen und es mit dem vollständigen
-Namen sowie der Unterschrift versehen.
-2 Wird das amtliche Formular oder das Dokument handschriftlich ausgefüllt, so
-
-muss dies mit Tinte oder Kugelschreiber und in Druckschrift geschehen.
-3 Die anmeldepflichtige Person muss notwendige Berichtigungen oder Ergänzungen
-
-auf der Zollanmeldung mit ihrer Unterschrift beglaubigen.
-
-35
-36
-37
-
-SR 631.011
-Aufgehoben durch Ziff. I der V der EZV vom 25. Febr. 2015, mit Wirkung seit
-1. Mai 2015 (AS 2015 853).
-Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2307).
-
-11
-
-631.013
-Art. 23
-
-Zollordnung im Allgemeinen
-
-Ausfüllen der Zollanmeldung durch die EZV
-(Art. 28 Abs. 1 Bst. b ZG)
-
-1 Ist die anmeldepflichtige Person nicht in der Lage die Zollanmeldung auszufüllen,
-
-so kann die Zollstelle gegen Gebühr ausnahmsweise das amtliche Formular ausfüllen.
-2 Die anmeldepflichtige Person muss die Richtigkeit mit ihrer Unterschrift bestäti-
-
-gen.
-Art. 23a38
-
-Benutzen der Anmeldebox
-(Art. 28 Abs. 1 Bst. b ZG)
-
-Wer Waren des Reiseverkehrs ein- oder ausführt, hat die Zollanmeldung in einer
-von der Zollkreisdirektion zugelassenen Anmeldebox zu deponieren, falls die mündliche Zollanmeldung oder die Zollanmeldung durch eine andere Form der Willensäusserung nicht möglich oder nicht zugelassen ist.
-Art. 2439
-
-Annahme der Zollanmeldung in Papierform
-(Art. 33 Abs. 2 ZG)
+###### Art. 24[^53] Annahme der Zollanmeldung in Papierform (Art. 33 Abs. 2 ZG)
 
 Die Zollanmeldung in Papierform gilt als angenommen, wenn:
-a.
 
-die Zollstelle sie mit Datumstempel und Unterschrift versehen hat; oder
+- a. die Zollstelle sie mit Datumstempel und Unterschrift versehen hat; oder
+- b. die anmeldepflichtige Person sie in einer Anmeldebox nach Artikel 23*a*deponiert hat.
 
-b.
+###### Art. 24a[^54] Voranmeldung im landwirtschaftlichen Bewirtschaftungsverkehr (Art. 25 Abs. 1 und 3, 28 Abs. 1 und 2 sowie 43 Abs. 1 Bst. a ZG; Art. 118 ZV)
 
-die anmeldepflichtige Person sie in einer Anmeldebox nach Artikel 23a deponiert hat.
+<sup>1</sup>
 
-Art. 24a40
+Die bewirtschaftende Person, die für die Einfuhr von rohen Bodenerzeugnissen, Trauben oder Wein Zollbefreiung oder -ermässigung in Anspruch nehmen will, muss bei der auf dem Ertragsausweis genannten Zollstelle (Art. 118 Abs. 1 Bst. b ZV) mit dem dafür vorgesehenen Formular schriftlich voranmelden:
 
-Voranmeldung im landwirtschaftlichen Bewirtschaftungsverkehr
-(Art. 25 Abs. 1 und 3, 28 Abs. 1 und 2 sowie 43 Abs. 1 Bst. a ZG; Art. 118 ZV)
+- a. Art und Menge der Waren; und
+- b. Zeit und Ort des Grenzübertritts.
 
-1 Die bewirtschaftende Person, die für die Einfuhr von rohen Bodenerzeugnissen,
+<sup>2</sup> Die Voranmeldung kann per Fax oder elektronisch erfolgen oder direkt der Zollstelle übergeben werden. Sie gilt als Zollanmeldung.
 
-Trauben oder Wein Zollbefreiung oder -ermässigung in Anspruch nehmen will,
-muss bei der auf dem Ertragsausweis genannten Zollstelle (Art. 118 Abs. 1 Bst. b
-ZV) mit dem dafür vorgesehenen Formular schriftlich voranmelden:
-a.
+<sup>3</sup> Die Zollanmeldung gilt im Sinne von Artikel 33 Absatz 2 ZG als angenommen, sobald sie vollständig bei der Zollstelle eintrifft.
 
-Art und Menge der Waren; und
+<sup>4</sup> Die Voranmeldung muss spätestens zwei Stunden vor der Wareneinfuhr bei der Zollstelle eintreffen; dies gilt auch für Waren, die ausserhalb der Öffnungszeiten der Zollstelle eingeführt werden. Die gemeldeten Waren sind innerhalb einer Stunde ab der in der Voranmeldung angegebenen Einfuhrzeit einzuführen.
 
-b.
+<sup>5</sup> Die bewirtschaftende Person muss der Zollstelle jede Änderung bezüglich der angegebenen Zeit oder des angegebenen Ortes des Grenzübertritts, sowie bezüglich der Art und Menge der gemeldeten Waren mitteilen. Diese Mitteilung kann schriftlich oder telefonisch erfolgen; sie muss vor der Wareneinfuhr bei der Zollstelle eintreffen. Für telefonisch mitgeteilte Änderungen kann die Zollstelle eine schriftliche Bestätigung oder die nachträgliche Vorlage eines Nachweises verlangen.
 
-Zeit und Ort des Grenzübertritts.
+<sup>6</sup> Die bewirtschaftende Person muss ihre Angestellten sowie ihre Mitarbeiterinnen und Mitarbeiter auf dem dafür vorgesehenen Formular identifizieren; dabei ist für jede einzelne dieser Personen anzugeben, ob sie ermächtigt ist, die in diesem Artikel vorgesehene Voranmeldung vorzunehmen.
 
-2 Die Voranmeldung kann per Fax oder elektronisch erfolgen oder direkt der Zoll-
+### 5. Abschnitt:[^55] Mündliche Zollanmeldung
 
-stelle übergeben werden. Sie gilt als Zollanmeldung.
-3 Die Zollanmeldung gilt im Sinne von Artikel 33 Absatz 2 ZG als angenommen,
+###### Art. 25 Geltungsbereich (Art. 28 Abs. 1 Bst. c ZG)
 
-sobald sie vollständig bei der Zollstelle eintrifft.
-4 Die Voranmeldung muss spätestens zwei Stunden vor der Wareneinfuhr bei der
+<sup>1</sup>
 
-Zollstelle eintreffen; dies gilt auch für Waren, die ausserhalb der Öffnungszeiten der
-38
-39
-40
+Die mündliche Zollanmeldung ist zulässig für:[^56]
 
-12
+- a. Waren des Reiseverkehrs;
+- b.[^57] Beförderungsmittel, für die Anlage C des Übereinkommens vom 26. Juni 1990[^58] über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt;
+- c.[^59] ausländische Sachentransportanhänger, die nach Artikel 34 Absatz 3 ZV für grenzüberschreitende Beförderungen vorübergehend verwendet werden dürfen;
+- d.[^60] in Grenzgewässern gefangene frische Fische (Art. 26 ZV);
+- e.[^61] ausländische Beförderungsmittel, die zum Verkehr zugelassen sind und die von Personen mit Wohnsitz ausserhalb des Zollgebiets während höchstens eines Jahres zum eigenen Gebrauch verwendet werden und im Verfahren der vorübergehenden Verwendung im Zollgebiet angemeldet werden;
+- f.[^62] zum Verkehr zugelassene inländische Beförderungsmittel, die im Verfahren der vorübergehenden Verwendung ins Zollausland verbracht werden.
 
-Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-Eingefügt durch Ziff. I der V der EZV vom 11. April 2008, in Kraft seit 1. Mai 2008
-(AS 2008 1811).
+<sup>2</sup>
 
-Zollverordnung der EZV
+Die Zollstelle kann die anmeldepflichtige Person von der mündlichen Zollanmeldung ausschliessen, wenn:
 
-631.013
+- a. die Waren nicht in den zollrechtlich freien Verkehr überführt werden sollen; oder
+- b. es die betrieblichen Verhältnisse der Zollstelle oder die nichtzollrechtlichen Erlasse des Bundes erfordern.
 
-Zollstelle eingeführt werden. Die gemeldeten Waren sind innerhalb einer Stunde ab
-der in der Voranmeldung angegebenen Einfuhrzeit einzuführen.
-5 Die bewirtschaftende Person muss der Zollstelle jede Änderung bezüglich der
-
-angegebenen Zeit oder des angegebenen Ortes des Grenzübertritts, sowie bezüglich
-der Art und Menge der gemeldeten Waren mitteilen. Diese Mitteilung kann schriftlich oder telefonisch erfolgen; sie muss vor der Wareneinfuhr bei der Zollstelle
-eintreffen. Für telefonisch mitgeteilte Änderungen kann die Zollstelle eine schriftliche Bestätigung oder die nachträgliche Vorlage eines Nachweises verlangen.
-6 Die bewirtschaftende Person muss ihre Angestellten sowie ihre Mitarbeiterinnen
-
-und Mitarbeiter auf dem dafür vorgesehenen Formular identifizieren; dabei ist für
-jede einzelne dieser Personen anzugeben, ob sie ermächtigt ist, die in diesem Artikel
-vorgesehene Voranmeldung vorzunehmen.
-
-5. Abschnitt:41 Mündliche Zollanmeldung
-Art. 25
-
-Geltungsbereich
-(Art. 28 Abs. 1 Bst. c ZG)
-
-1 Die mündliche Zollanmeldung ist zulässig für:42
-
-a.
-
-Waren des Reiseverkehrs;
-
-b.
-
-immatrikulierte Beförderungsmittel, für die Anlage C des Übereinkommens
-vom 26. Juni 199043 über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt;
-
-c.44 ausländische Sachentransportanhänger, die nach Artikel 34 Absatz 3 ZV für
-grenzüberschreitende Beförderungen vorübergehend verwendet werden dürfen;
-d.45 in Grenzgewässern gefangene frische Fische (Art. 26 ZV).
-2 Die Zollstelle kann die anmeldepflichtige Person von der mündlichen Zollanmel-
-
-dung ausschliessen, wenn:
-
-41
-42
-43
-44
-45
-
-a.
-
-die Waren nicht in den zollrechtlich freien Verkehr überführt werden sollen;
-oder
-
-b.
-
-es die betrieblichen Verhältnisse der Zollstelle oder die nichtzollrechtlichen
-Erlasse des Bundes erfordern.
-
-Urspünglich 4. Abschnitt.
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-SR 0.631.24
-Eingefügt durch Ziff. I der V der EZV vom 16. Dez. 2010 (AS 2011 5). Fassung gemäss
-Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
-Eingefügt durch Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2307).
-
-13
-
-631.013
-Art. 26
-
-Zollordnung im Allgemeinen
-
-Annahme der mündlichen Zollanmeldung
-(Art. 33 Abs. 2 ZG)
+###### Art. 26 Annahme der mündlichen Zollanmeldung (Art. 33 Abs. 2 ZG)
 
 Die mündliche Zollanmeldung gilt als angenommen, wenn die Zollstelle sie entgegennimmt.
 
-6. Abschnitt:46 Zollanmeldung bei grünem Durchgang
-Art. 27
+### 6. Abschnitt:[^63] Zollanmeldung bei grünem Durchgang
 
-Grüner Durchgang
-(Art. 28 Abs. 1 Bst. d ZG)
+###### Art. 27 Grüner Durchgang (Art. 28 Abs. 1 Bst. d ZG)
 
 Die Zollkreisdirektion kann an Zollstellen einen grünen Durchgang für die Zollanmeldung zulassen, wenn die betrieblichen Verhältnisse der Zollstelle es erlauben.
-Art. 28
 
-Benutzen des grünen Durchgangs
-(Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
+###### Art. 28 Benutzen des grünen Durchgangs (Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
 
-1 Die anmeldepflichtige Person darf den grünen Durchgang nur benutzen, wenn sie
+<sup>1</sup>
 
-Waren des Reiseverkehrs mitführt, die:
-a.
+Die anmeldepflichtige Person darf den grünen Durchgang nur benutzen, wenn sie Waren des Reiseverkehrs mitführt, die:
 
-abgabenfrei sind;
+- a. abgabenfrei sind;
+- b. weder Beschränkungen noch Verboten unterliegen; und
+- c. weder zeugnis- noch bewilligungspflichtig sind.
 
-b.
+<sup>2</sup> Das Passieren des grünen Durchgangs gilt als Zollanmeldung. Mit dem Passieren gilt die Zollanmeldung als angenommen.
 
-weder Beschränkungen noch Verboten unterliegen; und
+<sup>3</sup> Verbringt die anmeldepflichtige Person andere als in Absatz 1 aufgeführte Waren ins Zollgebiet oder aus dem Zollgebiet, so muss sie die Waren nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
 
-c.
+### 7. Abschnitt:[^64] Grüne Sichtzollanmeldung im Strassenverkehr
 
-weder zeugnis- noch bewilligungspflichtig sind.
+###### Art. 29[^65] Grüne Sichtzollanmeldung (Art. 28 Abs. 1 Bst. d ZG)
 
-2 Das Passieren des grünen Durchgangs gilt als Zollanmeldung. Mit dem Passieren
+Die EZV kann im Strassenverkehr für privat genutzte Beförderungsmittel die grüne Sichtzollanmeldung zulassen.
 
-gilt die Zollanmeldung als angenommen.
-3 Verbringt die anmeldepflichtige Person andere als in Absatz 1 aufgeführte Waren
+###### Art. 30 Benutzen der grünen Sichtzollanmeldung (Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
 
-ins Zollgebiet oder aus dem Zollgebiet, so muss sie die Waren nach den allgemeinen
-Bestimmungen der Zollgesetzgebung anmelden.
+<sup>1</sup>
 
-7. Abschnitt:47 Grüne Sichtzollanmeldung im Strassenverkehr
-Art. 29
+Die Fahrzeugführerin oder der Fahrzeugführer darf die grüne Sichtzollanmeldung nur benutzen, wenn sie oder er ein zum Strassenverkehr zugelassenes Beförderungsmittel nach Artikel 25 Absatz 1 Buchstabe b, e oder f führt, und wenn alle mitgeführten Waren:[^66]
 
-Grüne Sichtzollanmeldung
-(Art. 28 Abs. 1 Bst. d ZG)
+- a. Waren des Reiseverkehrs sind;
+- b. abgabenfrei sind;
+- c. weder Beschränkungen noch Verboten unterliegen; und
+- d. weder zeugnis- noch bewilligungspflichtig sind.
 
-Die OZD kann im Strassenverkehr für private Motorfahrzeuge die grüne Sichtzollanmeldung zulassen.
-Art. 30
+<sup>2</sup> Sie oder er muss die grüne Sichtzollanmeldung so an der Windschutzscheibe anbringen, dass sie für das Personal der EZV gut sichtbar ist.
 
-Benutzen der grünen Sichtzollanmeldung
-(Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
+<sup>3</sup> Das Benutzen der grünen Sichtzollanmeldung gilt als Zollanmeldung. Mit dem Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
 
-1 Die Fahrzeugführerin oder der Fahrzeugführer darf die grüne Sichtzollanmeldung
+<sup>4</sup> Verbringt die Fahrzeugführerin oder der Fahrzeugführer andere als in Absatz 1 aufgeführte Waren ins Zollgebiet oder aus dem Zollgebiet, so muss sie oder er die Waren nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
 
-nur benutzen, wenn sie oder er ein immatrikuliertes privates Beförderungsmittel
+### 8. Abschnitt:[^67] Grünes Zollanmeldungsschild für öffentliche Verkehrsmittel
 
-46
-47
+###### Art. 31 Grünes Zollanmeldungsschild (Art. 28 Abs. 1 Bst. d ZG)
 
-14
+<sup>1</sup> Die Zollkreisdirektion kann konzessionierten Transportunternehmungen das Anbringen grüner Zollanmeldungsschilder an öffentlichen Verkehrsmitteln bewilligen, wenn es die betrieblichen Verhältnisse der Zollstelle erlauben.
 
-Urspünglich 5. Abschnitt.
-Urspünglich 6. Abschnitt.
+<sup>2</sup> Ist das Anbringen grüner Zollanmeldungsschilder nicht möglich, so kann die Zollkreisdirektion die Information der anmeldepflichtigen Personen auch in anderer Form, namentlich mittels Lautsprecherdurchsage, bewilligen.
 
-Zollverordnung der EZV
+<sup>3</sup> In der Bewilligung werden die Bedingungen und Auflagen festgelegt.
 
-631.013
+###### Art. 32 Benutzen eines öffentlichen Verkehrsmittels mit grünem <br>Zollanmeldungsschild (Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
 
-führt, für das Anlage C des Übereinkommens vom 26. Juni 199048 über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung
-verlangt, und wenn alle mitgeführten Waren:
-a.
+<sup>1</sup>
 
-Waren des Reiseverkehrs sind;
+Die anmeldepflichtige Person darf ein öffentliches Verkehrsmittel mit grünem Zollanmeldungsschild nur benutzen, wenn sie Waren des Reiseverkehrs mitführt, die:
 
-b.
+- a. abgabenfrei sind;
+- b. weder Beschränkungen noch Verboten unterliegen; und
+- c. weder zeugnis- noch bewilligungspflichtig sind.
 
-abgabenfrei sind;
+<sup>2</sup> Das Benutzen eines öffentlichen Verkehrsmittels mit grünem Zollanmeldungsschild gilt als Zollanmeldung.
 
-c.
+<sup>3</sup> Die Zollanmeldung gilt als angenommen, wenn das öffentliche Verkehrsmittel den letzten Aus- oder Zusteigeort vor der Zollgrenze verlässt.
 
-weder Beschränkungen noch Verboten unterliegen; und
+<sup>4</sup> Die Absätze 1–3 gelten sinngemäss für öffentliche Verkehrsmittel, in denen die anmeldepflichtige Person in anderer Form auf die Regelung nach Absatz 1 hingewiesen wird.
 
-d.
+### 9. Abschnitt:[^68] Zollanmeldung bei Zollstrassen mit Zollanmeldungstafel
 
-weder zeugnis- noch bewilligungspflichtig sind.
+###### Art. 33 Zollanmeldungstafeln (Art. 28 Abs. 1 Bst. d ZG)
 
-2 Sie
+Die Zollkreisdirektion kann an bestimmten Zollstrassen Zollanmeldungstafeln zulassen, wenn die betrieblichen Verhältnisse der Zollstelle es erlauben.
 
-oder er muss die grüne Sichtzollanmeldung so an der Windschutzscheibe
-anbringen, dass sie für das Personal der EZV gut sichtbar ist.
+###### Art. 34 Benutzen einer Zollstrasse mit Zollanmeldungstafel <br>«Nichts anzumelden» (Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
 
-3 Das Benutzen der grünen Sichtzollanmeldung gilt als Zollanmeldung. Mit dem
-Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
-4 Verbringt die Fahrzeugführerin oder der Fahrzeugführer andere als in Absatz 1
+<sup>1</sup>
 
-aufgeführte Waren ins Zollgebiet oder aus dem Zollgebiet, so muss sie oder er die
-Waren nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
+Zollstrassen mit der Zollanmeldungstafel «Nichts anzumelden» dürfen nur mit Waren des Reiseverkehrs benutzt werden, die:
 
-8. Abschnitt:49
-Grünes Zollanmeldungsschild für öffentliche Verkehrsmittel
-Art. 31
+- a. abgabenfrei sind;
+- b. weder Beschränkungen noch Verboten unterliegen; und
+- c. weder zeugnis- noch bewilligungspflichtig sind.
 
-Grünes Zollanmeldungsschild
-(Art. 28 Abs. 1 Bst. d ZG)
+<sup>2</sup> Die Waren nach Absatz 1 dürfen nur mit einem privat genutzten Beförderungsmittel nach Artikel 25 Absatz 1 Buchstabe b, e oder f über die Zollgrenze verbracht werden.[^69]
 
-1 Die Zollkreisdirektion kann konzessionierten Transportunternehmungen das An-
+<sup>3</sup> Das Passieren der Zollgrenze gilt als Zollanmeldung. Mit dem Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
 
-bringen grüner Zollanmeldungsschilder an öffentlichen Verkehrsmitteln bewilligen,
-wenn es die betrieblichen Verhältnisse der Zollstelle erlauben.
-2 Ist
+<sup>4</sup>
 
-das Anbringen grüner Zollanmeldungsschilder nicht möglich, so kann die
-Zollkreisdirektion die Information der anmeldepflichtigen Personen auch in anderer
-Form, namentlich mittels Lautsprecherdurchsage, bewilligen.
+Verbringt die anmeldepflichtige Person andere als in Absatz 1 aufgeführte Waren ins Zollgebiet oder aus dem Zollgebiet, so muss sie:
 
-3 In der Bewilligung werden die Bedingungen und Auflagen festgelegt.
+- a. eine für den Warenverkehr geöffnete Zollstelle benutzen; und
+- b. die Waren nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
 
-Art. 32
+###### Art. 35 Benutzen einer Zollstrasse mit Zollanmeldungstafel<br>«Nichts anzumelden/Waren anzumelden» (Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
 
-Benutzen eines öffentlichen Verkehrsmittels mit grünem
-Zollanmeldungsschild
-(Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
+<sup>1</sup> Das Benutzen einer Zollstrasse mit der Zollanmeldungstafel «Nichts anzumelden/ Waren anzumelden» ist ausserhalb der Besetzungszeiten der Zollstelle nur mit Waren des Reiseverkehrs zulässig.
 
-1 Die
+<sup>2</sup>
 
-anmeldepflichtige Person darf ein öffentliches Verkehrsmittel mit grünem
-Zollanmeldungsschild nur benutzen, wenn sie Waren des Reiseverkehrs mitführt,
-die:
+Das Passieren der Zollgrenze gilt als Zollanmeldung, wenn die Waren:
 
-48
-49
+- a. abgabenfrei sind;
+- b. weder Beschränkungen noch Verboten unterliegen; und
+- c. weder zeugnis- noch bewilligungspflichtig sind.
 
-a.
+<sup>3</sup> Die Waren nach Absatz 2 dürfen nur mit einem privat genutzten Beförderungsmittel nach Artikel 25 Absatz 1 Buchstabe b, e oder f über die Zollgrenze verbracht werden.[^70]
 
-abgabenfrei sind;
+<sup>4</sup> Mit dem Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
 
-b.
+<sup>5</sup> Verbringt die anmeldepflichtige Person andere als in Absatz 2 aufgeführte Waren ins Zollgebiet oder aus dem Zollgebiet, so muss sie diese nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
 
-weder Beschränkungen noch Verboten unterliegen; und
+## 3. Kapitel: Freigabe und Abtransport von Waren
 
-c.
-
-weder zeugnis- noch bewilligungspflichtig sind.
-SR 0.631.24
-Urspünglich 7. Abschnitt.
-
-15
-
-631.013
-
-Zollordnung im Allgemeinen
-
-2 Das
-
-Benutzen eines öffentlichen Verkehrsmittels mit grünem Zollanmeldungsschild gilt als Zollanmeldung.
-
-3 Die Zollanmeldung gilt als angenommen, wenn das öffentliche Verkehrsmittel den
-
-letzten Aus- oder Zusteigeort vor der Zollgrenze verlässt.
-4 Die Absätze 1–3 gelten sinngemäss für öffentliche Verkehrsmittel, in denen die
-
-anmeldepflichtige Person in anderer Form auf die Regelung nach Absatz 1 hingewiesen wird.
-
-9. Abschnitt:50 Zollanmeldung bei Zollstrassen mit Zollanmeldungstafel
-Art. 33
-
-Zollanmeldungstafeln
-(Art. 28 Abs. 1 Bst. d ZG)
-
-Die Zollkreisdirektion kann an bestimmten Zollstrassen Zollanmeldungstafeln
-zulassen, wenn die betrieblichen Verhältnisse der Zollstelle es erlauben.
-Art. 34
-
-Benutzen einer Zollstrasse mit Zollanmeldungstafel
-«Nichts anzumelden»
-(Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
-
-1 Zollstrassen mit der Zollanmeldungstafel «Nichts anzumelden» dürfen nur mit
-
-Waren des Reiseverkehrs benutzt werden, die:
-a.
-
-abgabenfrei sind;
-
-b.
-
-weder Beschränkungen noch Verboten unterliegen; und
-
-c.
-
-weder zeugnis- noch bewilligungspflichtig sind.
-
-2 Das Verbringen von Waren nach Absatz 1 mit einem Beförderungsmittel ist nur
-
-zulässig, wenn es sich um ein immatrikuliertes Beförderungsmittel handelt, für das
-Anlage C des Übereinkommens vom 26. Juni 199051 über die vorübergehende
-Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt.
-3 Das Passieren der Zollgrenze gilt als Zollanmeldung. Mit dem Passieren der Zoll-
-
-grenze gilt die Zollanmeldung als angenommen.
-4 Verbringt die anmeldepflichtige Person andere als in Absatz 1 aufgeführte Waren
-
-ins Zollgebiet oder aus dem Zollgebiet, so muss sie:
-
-50
-51
-
-16
-
-a.
-
-eine für den Warenverkehr geöffnete Zollstelle benutzen; und
-
-b.
-
-die Waren nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
-
-Urspünglich 8. Abschnitt.
-SR 0.631.24
-
-Zollverordnung der EZV
-
-Art. 35
-
-631.013
-
-Benutzen einer Zollstrasse mit Zollanmeldungstafel
-«Nichts anzumelden/Waren anzumelden»
-(Art. 28 Abs. 1 Bst. d und 33 Abs. 2 ZG)
-
-1 Das Benutzen einer Zollstrasse mit der Zollanmeldungstafel «Nichts anzumelden/
-
-Waren anzumelden» ist ausserhalb der Besetzungszeiten der Zollstelle nur mit
-Waren des Reiseverkehrs zulässig.
-2 Das Passieren der Zollgrenze gilt als Zollanmeldung, wenn die Waren:
-
-a.
-
-abgabenfrei sind;
-
-b.
-
-weder Beschränkungen noch Verboten unterliegen; und
-
-c.
-
-weder zeugnis- noch bewilligungspflichtig sind.
-
-3 Das Verbringen von Waren nach Absatz 2 mit einem Beförderungsmittel ist nur
-
-zulässig, wenn es sich um ein immatrikuliertes Beförderungsmittel handelt, für das
-Anlage C des Übereinkommens vom 26. Juni 199052 über die vorübergehende
-Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt.
-4 Mit dem Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
-5 Verbringt die anmeldepflichtige Person andere als in Absatz 2 aufgeführte Waren
-
-ins Zollgebiet oder aus dem Zollgebiet, so muss sie diese nach den allgemeinen
-Bestimmungen der Zollgesetzgebung anmelden.
-
-3. Kapitel: Freigabe und Abtransport von Waren
-Art. 36
-
-Bezugsdokument
-(Art. 40 Abs. 1 ZG)
+###### Art. 36 Bezugsdokument (Art. 40 Abs. 1 ZG)
 
 Zum Abtransport von Waren berechtigt auch:
-a.
 
-das von der Zollstelle gestempelte Bezugsdokument;
+- a. das von der Zollstelle gestempelte Bezugsdokument;
+- b. das von der Zollstelle gestempelte Frachtdokument;
+- c.[^71] das ungestempelte Bezugsdokument für die vom System «e-dec», vom Anwendungsbereich Ausfuhr des Systems «NCTS» beziehungsweise von der Internetapplikation «e-dec web» freigegebenen Waren;
+- d.[^72] die Anweisung des Anmeldeautomaten, dass die Waren freigegeben sind (Art. 20*f* Abs. 2 Bst. b).
 
-b.
+###### Art. 37 Frist für den Abtransport von Waren (Art. 40 Abs. 3 ZG)
 
-das von der Zollstelle gestempelte Frachtdokument;
+<sup>1</sup> Die anmeldepflichtige Person muss die freigegebenen Waren spätestens am Arbeitstag, der auf die Freigabe folgt, abtransportieren.
 
-c.53 das ungestempelte Bezugsdokument für die vom System «e-dec», vom Anwendungsbereich Ausfuhr des Systems «NCTS» beziehungsweise von der
-Internetapplikation «e-dec web» freigegebenen Waren.
-Art. 37
+<sup>2</sup> Auf Gesuch hin kann die Zollstelle die Frist verlängern, wenn ihre betrieblichen Verhältnisse es erlauben.
 
-Frist für den Abtransport von Waren
-(Art. 40 Abs. 3 ZG)
+## 4. Kapitel: Vereinfachtes Verfahren für Versand und Empfang
 
-1 Die
+###### Art. 38 Frist zur Zollanmeldung (Art. 25 Abs. 1 sowie 42 Abs. 1 Bst. a und d ZG)
 
-anmeldepflichtige Person muss die freigegebenen Waren spätestens am
-Arbeitstag, der auf die Freigabe folgt, abtransportieren.
+<sup>1</sup> Die zugelassene Empfängerin oder der zugelassene Empfänger muss die zugeführten, gestellten und summarisch angemeldeten Waren innerhalb von dreissig Tagen nach der Gestellung bei der Kontrollzollstelle anmelden.[^73]
 
-2 Auf Gesuch hin kann die Zollstelle die Frist verlängern, wenn ihre betrieblichen
+<sup>2</sup> Im Übrigen gilt Artikel 4 Absatz 2.
 
-Verhältnisse es erlauben.
-52
-53
+###### Art. 39 Zahlungsweise (Art. 42 Abs. 1 Bst. a und d sowie 73 Abs. 3 ZG; Art. 15 Abs. 1 Bst. a der Zollverordnung<br> des EFD vom 4. April 2007[^74]<sup>)</sup>
 
-SR 0.631.24
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
+Die zugelassene Versenderin oder der zugelassene Versender beziehungsweise die zugelassene Empfängerin oder der zugelassene Empfänger muss die Zollschuld bargeldlos gegen Rechnung im Rahmen des Zentralisierten Abrechnungsverfahrens der EZV (ZAZ) bezahlen.
 
-17
+###### Art. 40 Frist zur Vorlage der Zollanmeldung und <br>der erforderlichen Begleitdokumente (Art. 25 Abs. 1, 35 sowie 42 Abs. 1 Bst. a und d ZG)
 
-631.013
+<sup>1</sup>
 
-Zollordnung im Allgemeinen
+Nach Bekanntgabe des Selektionsergebnisses muss die zugelassene Versenderin oder der zugelassene Versender beziehungsweise die zugelassene Empfängerin oder der zugelassene Empfänger die Dokumente nach Artikel 17 beziehungsweise 17*a* der Kontrollzollstelle vorlegen:[^75]
 
-4. Kapitel: Vereinfachtes Verfahren für Versand und Empfang
-Art. 38
+- a. bei einer Intervention der Kontrollzollstelle im Sinne von Artikel 108 oder 112 ZV: vor der Zollprüfung;
+- b. in den übrigen Fällen: spätestens am Arbeitstag, der auf die Bekanntgabe des Selektionsergebnisses folgt.
 
-Frist zur Zollanmeldung
-(Art. 25 Abs. 1 sowie 42 Abs. 1 Bst. a und d ZG)
+<sup>2</sup> In Fällen nach Absatz 1 Buchstabe b kann die Kontrollzollstelle auf Gesuch hin die Frist verlängern, wenn ihre betrieblichen Verhältnisse es erlauben.
 
-1 Die zugelassene Empfängerin oder der zugelassene Empfänger muss die zugeführ-
-
-ten, gestellten und summarisch angemeldeten Waren innerhalb von dreissig Tagen
-nach der Gestellung bei der Kontrollzollstelle anmelden.54
-2 Im Übrigen gilt Artikel 4 Absatz 2.
-
-Art. 39
-
-Zahlungsweise
-(Art. 42 Abs. 1 Bst. a und d sowie 73 Abs. 3 ZG; Art. 15 Abs. 1 Bst. a der Zollverordnung
-des EFD vom 4. April 200755)
-
-Die zugelassene Versenderin oder der zugelassene Versender beziehungsweise die
-zugelassene Empfängerin oder der zugelassene Empfänger muss die Zollschuld
-bargeldlos gegen Rechnung im Rahmen des Zentralisierten Abrechnungsverfahrens
-der EZV (ZAZ) bezahlen.
-Art. 40
-
-Frist zur Vorlage der Zollanmeldung und
-der erforderlichen Begleitdokumente
-(Art. 25 Abs. 1, 35 sowie 42 Abs. 1 Bst. a und d ZG)
-
-1 Nach Bekanntgabe des Selektionsergebnisses muss die zugelassene Versenderin
-
-oder der zugelassene Versender beziehungsweise die zugelassene Empfängerin oder
-der zugelassene Empfänger die Dokumente nach Artikel 17 beziehungsweise 17a
-der Kontrollzollstelle vorlegen:56
-a.
-
-bei einer Intervention der Kontrollzollstelle im Sinne von Artikel 108 oder
-112 ZV: vor der Zollprüfung;
-
-b.
-
-in den übrigen Fällen: spätestens am Arbeitstag, der auf die Bekanntgabe des
-Selektionsergebnisses folgt.
-
-2 In Fällen nach Absatz 1 Buchstabe b kann die Kontrollzollstelle auf Gesuch hin die
-Frist verlängern, wenn ihre betrieblichen Verhältnisse es erlauben.
-
-Art. 41
-
-Bezugsdokument
-(Art. 40 Abs. 1 sowie 42 Abs. 1 Bst. a und d ZG)
+###### Art. 41 Bezugsdokument (Art. 40 Abs. 1 sowie 42 Abs. 1 Bst. a und d ZG)
 
 Zum Abtransport von Waren berechtigt:
-a.
 
-54
-55
-56
+- a. nach einer Intervention der Zollstelle im Sinne von Artikel 108 oder 112 ZV: die elektronische Freigabe durch die Kontrollzollstelle oder das im Abnahmebericht bezeichnete Bezugsdokument;
+- b. in den übrigen Fällen: ein Nachweis über die ordnungsgemässe Veranlagung.
 
-18
+## 5. Kapitel: Nationale Transitverfahren
 
-nach einer Intervention der Zollstelle im Sinne von Artikel 108 oder 112
-ZV: die elektronische Freigabe durch die Kontrollzollstelle oder das im
-Abnahmebericht bezeichnete Bezugsdokument;
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-SR 631.011
-Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013
-(AS 2013 219).
-
-Zollverordnung der EZV
-
-b.
-
-631.013
-
-in den übrigen Fällen: ein Nachweis über die ordnungsgemässe Veranlagung.
-
-5. Kapitel: Nationale Transitverfahren
-Art. 42
-
-Art des Verschlusses
-(Art. 49 Abs. 2 Bst. b ZG; Art. 153 Abs. 1 ZV)
+###### Art. 42 Art des Verschlusses (Art. 49 Abs. 2 Bst. b ZG; Art. 153 Abs. 1 ZV)
 
 Der Verschluss erfolgt:
-a.
 
-durch Raumverschluss, sofern das Beförderungsmittel von der Zollstelle als
-verschlusssicher anerkannt worden ist; oder
+- a. durch Raumverschluss, sofern das Beförderungsmittel von der Zollstelle als verschlusssicher anerkannt worden ist; oder
+- b. durch Packstückverschluss.
 
-b.
-
-durch Packstückverschluss.
-
-Art. 43
-
-Kosten für den Verschluss
-(Art. 49 Abs. 2 Bst. b ZG; Art. 153 Abs. 1 ZV)
+###### Art. 43 Kosten für den Verschluss (Art. 49 Abs. 2 Bst. b ZG; Art. 153 Abs. 1 ZV)
 
 Die Kosten für den Verschluss sind von der anmeldepflichtigen Person zu tragen.
-Art. 44
 
-Abschluss des Transitverfahrens
-(Art. 49 Abs. 3 ZG; Art. 155 Abs. 1 ZV)
+###### Art. 44 Abschluss des Transitverfahrens (Art. 49 Abs. 3 ZG; Art. 155 Abs. 1 ZV)
 
-Das Transitverfahren gilt als abgeschlossen, wenn die Waren ordnungsgemäss ins
-Zollausland oder in ein Zollfreilager verbracht oder in ein anderes Zollverfahren
-übergeführt worden sind.
-Art. 45
+Das Transitverfahren gilt als abgeschlossen, wenn die Waren ordnungsgemäss ins Zollausland oder in ein Zollfreilager verbracht oder in ein anderes Zollverfahren übergeführt worden sind.
 
-Ablauf der Gültigkeitsfrist
-(Art. 49 Abs. 3 ZG; Art. 155 Abs. 1 ZV)
+###### Art. 45 Ablauf der Gültigkeitsfrist (Art. 49 Abs. 3 ZG; Art. 155 Abs. 1 ZV)
 
-Verhindert ein Unfall oder höhere Gewalt den Abschluss des Transitdokuments, so
-wird das Transitverfahren trotzdem abgeschlossen. Über das Hindernis ist eine
-amtliche Bescheinigung vorzulegen.
-Art. 46
+Verhindert ein Unfall oder höhere Gewalt den Abschluss des Transitdokuments, so wird das Transitverfahren trotzdem abgeschlossen. Über das Hindernis ist eine amtliche Bescheinigung vorzulegen.
 
-Identitätsnachweis
-(Art. 49 Abs. 4 ZG)
+###### Art. 46 Identitätsnachweis (Art. 49 Abs. 4 ZG)
 
-Wird das Transitverfahren für Waren, die bereits wieder aus dem Zollgebiet verbracht worden sind, nicht ordnungsgemäss abgeschlossen, so kann die EZV den
-Identitätsnachweis von der Vorlage einer amtlichen Bescheinigung, namentlich der
-Veranlagungsverfügung einer ausländischen Zollbehörde, abhängig machen.
+Wird das Transitverfahren für Waren, die bereits wieder aus dem Zollgebiet verbracht worden sind, nicht ordnungsgemäss abgeschlossen, so kann die EZV den Identitätsnachweis von der Vorlage einer amtlichen Bescheinigung, namentlich der Veranlagungsverfügung einer ausländischen Zollbehörde, abhängig machen.
 
-19
+## 6. Kapitel: Zolllagerverfahren
 
-631.013
+### 1. Abschnitt: Offene Zolllager
 
-Zollordnung im Allgemeinen
+###### Art. 47 Frist zur Aufnahme in die Bestandesaufzeichnung (Art. 56 Abs. 1 ZG)
 
-6. Kapitel: Zolllagerverfahren
-1. Abschnitt: Offene Zolllager
-Art. 47
+Die Lagerhalterin oder der Lagerhalter muss die zugeführten, gestellten und summarisch angemeldeten Waren spätestens am Arbeitstag, der auf die Gestellung folgt, in die Bestandesaufzeichnung aufnehmen.
 
-Frist zur Aufnahme in die Bestandesaufzeichnung
-(Art. 56 Abs. 1 ZG)
+###### Art. 48 Inhalt der Bestandesaufzeichnung (Art. 56 Abs. 1 ZG)
 
-Die Lagerhalterin oder der Lagerhalter muss die zugeführten, gestellten und summarisch angemeldeten Waren spätestens am Arbeitstag, der auf die Gestellung folgt, in
-die Bestandesaufzeichnung aufnehmen.
-Art. 48
+<sup>1</sup> Die Bestandesaufzeichnung muss die Angaben nach Artikel 184 Absatz 1 ZV enthalten.[^76]
 
-Inhalt der Bestandesaufzeichnung
-(Art. 56 Abs. 1 ZG)
+<sup>2</sup> Die Artikel 184 Absätze 2−4 und 185 ZV gelten sinngemäss.[^77]
 
-1 Die Bestandesaufzeichnung muss die Angaben nach Artikel 184 Absatz 1 ZV ent-
+### 2. Abschnitt: Lager für Massengüter
 
-halten.57
-2 Artikel 184 Absätze 2–4 ZV gilt sinngemäss.
+###### Art. 49[^78] Zugelassene Waren (Art. 55 Abs. 1 ZG)
 
-2. Abschnitt: Lager für Massengüter
-Art. 49
+Als Massengüter gelten Waren in Mengen von mindestens 10 000 kg Eigenmasse, die sich aufgrund ihres gleichmässigen physikalischen Charakters für Massengutumschlag und -transport anbieten.
 
-Zugelassene Waren
-(Art. 55 Abs. 1 ZG)
+###### Art. 50 und 51[^79]
 
-Als Massengüter gelten Waren in Mengen von mindestens 10 000 kg Eigenmasse
-netto, die sich aufgrund ihres gleichmässigen physikalischen Charakters für Massengutumschlag und -transport anbieten.
-Art. 50
+## 7. Kapitel: Verfahren der vorübergehenden Verwendung
 
-Frist zur Aufnahme in die Bestandesaufzeichnung
-(Art. 56 Abs. 1 ZG)
+###### Art. 52 Identitätsnachweis (Art. 58 Abs. 3 ZG)
 
-Die Lagerhalterin oder der Lagerhalter muss die zugeführten, gestellten und summarisch angemeldeten Waren spätestens am Arbeitstag, der auf die Gestellung folgt, in
-die Bestandesaufzeichnung aufnehmen.
-Art. 51
+Wird das Verfahren der vorübergehenden Verwendung für Waren, die bereits wieder aus dem Zollgebiet verbracht worden sind, nicht ordnungsgemäss abgeschlossen, so kann die EZV den Identitätsnachweis von der Vorlage einer amtlichen Bescheinigung, namentlich der Veranlagungsverfügung der ausländischen Zollbehörde, abhängig machen.
 
-Inhalt der Bestandesaufzeichnungen
-(Art. 56 Abs. 1 ZG)
-
-Die Bestandesaufzeichnung muss die Angaben nach Artikel 184 Absatz 1 Buchstaben a–f, h–k, m, n und p ZV enthalten. Sie muss zudem die Eigenmasse der Waren
-angeben.
-
-57
-
-20
-
-Fassung gemäss Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4933).
-
-Zollverordnung der EZV
-
-631.013
-
-7. Kapitel: Verfahren der vorübergehenden Verwendung
-Art. 52
-
-Identitätsnachweis
-(Art. 58 Abs. 3 ZG)
-
-Wird das Verfahren der vorübergehenden Verwendung für Waren, die bereits wieder
-aus dem Zollgebiet verbracht worden sind, nicht ordnungsgemäss abgeschlossen, so
-kann die EZV den Identitätsnachweis von der Vorlage einer amtlichen Bescheinigung, namentlich der Veranlagungsverfügung der ausländischen Zollbehörde, abhängig machen.
-Art. 53
-
-Verlängerung der Gültigkeitsfrist
-(Art. 30 Abs. 2 ZV)
+###### Art. 53 Verlängerung der Gültigkeitsfrist (Art. 30 Abs. 2 ZV)
 
 Die Gültigkeitsfrist der Zollanmeldung wird jeweils um höchstens ein Jahr verlängert.
-Art. 54
 
-Pferde
-(Art. 30 Abs. 3 ZV)
+###### Art. 54[^80] Pferde (Art. 30 Abs. 3 ZV)
 
-1 Die Frist für die vorübergehende Verwendung von Pferden beträgt ein Jahr.
-2 Sie kann einmal um höchstens ein Jahr verlängert werden.
-3 Die Identität von Pferden, die über die Zollgrenze verbracht werden, muss mit dem
+Die Identität von Pferden, die über die Zollgrenze verbracht werden oder die unter Zollüberwachung stehen, muss mit dem Equidenpass nachgewiesen werden.
 
-Equidenpass nachgewiesen werden.
-Art. 55
+###### Art. 55[^81] Einreichen der neuen Zollanmeldung zu einem späteren Zeitpunkt (Art. 162 Abs. 3 ZV)
 
-Beförderungsmittel
-(Art. 35 Abs. 1 und 164 Abs. 2 ZV)
+Die neue Zollanmeldung kann in Abweichung von Artikel 162 Absatz 3 ZV bis spätestens 30 Kalendertage nach Übertragung des Eigentums an der Ware eingereicht werden, wenn:
 
-Personen mit Wohnsitz ausserhalb des Zollgebiets können Beförderungsmittel zum
-eigenen Gebrauch im Verfahren der vorübergehenden Verwendung grundsätzlich
-bis höchstens ein Jahr ohne Zollanmeldung verwenden.
+- a. die Ware vorgängig in Papierform angemeldet und mit dem Verwendungszweck des ungewissen Verkaufs veranlagt worden ist;
+- b. die neue Zollanmeldung innerhalb der Gültigkeitsfrist der vorangehenden Zollanmeldung eingereicht wird; und
+- c. mit dem späteren Einreichen keine Schmälerung von Abgaben und keine Umgehung der nichtzollrechtlichen Erlasse des Bundes verbunden sind.
 
-8. Kapitel: Bewilligungen für die aktive und die passive Veredelung
-Art. 56
+## 8. Kapitel: Bewilligungen für die aktive und die passive Veredelung
 
-Erteilung von Bewilligungen durch die OZD
-(Art. 59 und 60 ZG; Art. 165–173 ZV)
+###### Art. 56 Erteilung von Bewilligungen durch die OZD (Art. 59 und 60 ZG; Art. 165–173 ZV)
 
-1 Für Gesuche um Erteilung einer Bewilligung muss die Gesuchstellerin oder der
+<sup>1</sup> Für Gesuche um Erteilung einer Bewilligung muss die Gesuchstellerin oder der Gesuchsteller das im Internet zur Verfügung stehende Gesuchsformular verwenden. Sie oder er kann auch eigene Vorlagen verwenden, sofern alle erforderlichen Angaben vorhanden sind.
 
-Gesuchsteller das im Internet zur Verfügung stehende Gesuchsformular verwenden.
-Sie oder er kann auch eigene Vorlagen verwenden, sofern alle erforderlichen Angaben vorhanden sind.
-2 Für Gesuche um Erneuerung einer Bewilligung sind die Angaben nach Absatz 1
+<sup>2</sup> Für Gesuche um Erneuerung einer Bewilligung sind die Angaben nach Absatz 1 nicht erforderlich.
 
-nicht erforderlich.
-3 Die Gesuche müssen rechtsgültig unterschrieben sein und der OZD per Post oder
+<sup>3</sup> Die Gesuche müssen rechtsgültig unterschrieben sein und der OZD per Post oder Telefax zugestellt werden.
 
-Telefax zugestellt werden.
-
-21
-
-631.013
-Art. 57
-
-Zollordnung im Allgemeinen
-
-Erteilung von Bewilligungen durch die Zollstellen
-(Art. 59 und 60 ZG; Art. 165–173 ZV)
+###### Art. 57 Erteilung von Bewilligungen durch die Zollstellen (Art. 59 und 60 ZG; Art. 165–173 ZV)
 
 Für die im Anhang aufgeführten Waren und Veredelungsarten erteilen die Zollstellen die Bewilligungen für die aktive und die passive Veredelung.
 
-9. Kapitel:58 Zollfreilager
-(Art. 66 Abs. 1 ZG)
+## 9. Kapitel:[^82] Zollfreilager (Art. 66 Abs. 1 ZG)
 
-Art. 57a
+###### Art. 57a
+
 Die Lagerhalterin oder der Lagerhalter muss die zugeführten, gestellten und summarisch angemeldeten sensiblen Waren spätestens am Arbeitstag, der auf die Gestellung folgt, in die Bestandesaufzeichnung aufnehmen.
 
-3. Titel: Erhebung der Zollabgaben
-Art. 58
+# 3. Titel: Erhebung der Zollabgaben
 
-Verzicht auf Erhebung der Zollabgaben
-(Art. 71 ZG)
+###### Art. 58 Verzicht auf Erhebung der Zollabgaben (Art. 71 ZG)
 
-1 Zollabgaben von nicht mehr als 5 Franken je Veranlagungsverfügung werden nicht
+<sup>1</sup> Zollabgaben von nicht mehr als 5 Franken je Veranlagungsverfügung werden nicht erhoben.
 
-erhoben.
-2 Ausgenommen sind:
+<sup>2</sup>
 
-a.
+Ausgenommen sind:
 
-Waren des Reiseverkehrs;
+- a. Waren des Reiseverkehrs;
+- b. Fälle, in denen die Nichterhebung missbräuchlich ausgenutzt wird.
 
-b.
-
-Fälle, in denen die Nichterhebung missbräuchlich ausgenutzt wird.
-
-Art. 59
-
-Zuständigkeit für den Erlass von Zollabgaben
-(Art. 86 ZG)
+###### Art. 59 Zuständigkeit für den Erlass von Zollabgaben (Art. 86 ZG)
 
 Die OZD entscheidet über den Erlass von Zollabgaben.
-Art. 60
 
-Kosten für die Vernichtung von Waren
-(Art. 86 ZG; Art. 220 ZV)
+###### Art. 60 Kosten für die Vernichtung von Waren (Art. 86 ZG; Art. 220 ZV)
 
 Die Kosten für die Vernichtung von Waren trägt die Gesuchstellerin oder der Gesuchsteller.
 
-58
+# 4. Titel: Befugnisse des Personals der EZV (Art. 100 Abs. 2 ZG)
 
-22
+###### Art. 61
 
-Eingefügt durch Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4933).
+Die Befugnisse nach den Artikeln 101, 102 Absätze 1 und 2 sowie 103–105 ZG stehen zu:
 
-Zollverordnung der EZV
+- a. den Angehörigen des Grenzwachtkorps;
+- b.[^83] den Mitarbeiterinnen und Mitarbeitern der Sektion Zollfahndung der Zollkreisdirektionen und der Abteilung Strafsachen der OZD;
+- c. den Mitarbeiterinnen und Mitarbeitern der EZV, die mit Kontrollen nach den Artikeln 30 und 31 ZG sowie mit der Beschau nach Artikel 36 ZG betraut sind.
 
-631.013
+# 5. Titel: Schlussbestimmungen
 
-4. Titel: Befugnisse des Personals der EZV
-(Art. 100 Abs. 2 ZG)
-
-Art. 61
-Die Befugnisse nach den Artikeln 101, 102 Absätze 1 und 2 sowie 103–105 ZG
-stehen zu:
-a.
-
-den Angehörigen des Grenzwachtkorps;
-
-b.59
-
-den Mitarbeiterinnen und Mitarbeitern der Sektion Zollfahndung der Zollkreisdirektionen und der Abteilung Strafsachen der OZD;
-
-c.
-
-den Mitarbeiterinnen und Mitarbeitern der EZV, die mit Kontrollen nach den
-Artikeln 30 und 31 ZG sowie mit der Beschau nach Artikel 36 ZG betraut
-sind.
-
-5. Titel: Schlussbestimmungen
-Art. 62
-
-Aufhebung bisherigen Rechts
+###### Art. 62 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-1.
 
-Verordnung der Oberzolldirektion vom 19. November 198760 über Privatlagerwaren;
+- 1. Verordnung der Oberzolldirektion vom 19. November 1987[^84] über Privatlagerwaren;
+- 2. Reglement der Oberzolldirektion vom 25. Oktober 1967[^85] über die Zollbehandlung des vom Bund eingeführten Zivilschutzmaterials.
 
-2.
-
-Reglement der Oberzolldirektion vom 25. Oktober 196761 über die Zollbehandlung des vom Bund eingeführten Zivilschutzmaterials.
-
-Art. 63
-
-Inkrafttreten
+###### Art. 63 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-59
-60
-61
-
-Fassung gemäss Ziff. I der V der EZV vom 16. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2011 5).
-[AS 1987 2668]
-In der AS nicht veröffentlicht.
-
-23
-
-631.013
-
-Zollordnung im Allgemeinen
-
 Anhang
+
 (Art. 57)
 
-Erteilung von Bewilligungen durch die Zollstellen
-Die Veredelung der nachfolgend aufgeführten Waren wird von den Zollstellen
-bewilligt, sofern die Veranlagung im Verfahren nach den Artikeln 1 und 2 der
-Verordnung des EFD vom 4. April 200762 über den Veredelungsverkehr erfolgt:
-Ware
+# Erteilung von Bewilligungen durch die Zollstellen
 
-Veredelungsarten
+Die Veredelung der nachfolgend aufgeführten Waren wird von den Zollstellen bewilligt, sofern die Veranlagung im Verfahren nach den Artikeln 1 und 2 der Verordnung des EFD vom 4. April 2007[^86] über den Veredelungsverkehr erfolgt:
 
-a. Privatwaren aller Art
+| Ware | Veredelungsarten |
+|---|---|
+| a. Privatwaren aller Art | Veredelungen aller Art |
+| b. Handelswaren aller Art | Ausbesserung; Restaurieren; <br>Bearbeitungen wie Bedrucken, <br>Lackieren, Schleifen, Stanzen o. Ä. |
+| c. Maschinen, Geräte, Software | Modifizieren, Updaten |
+| d. Beförderungsmittel aller Art (inkl. Zubehör) | Karrossieren, Umbau, Montage oder <br>ähnliche Zwecke |
 
-Veredelungen aller Art
-
-b. Handelswaren aller Art
-
-Ausbesserung; Restaurieren;
-Bearbeitungen wie Bedrucken,
-Lackieren, Schleifen, Stanzen o. Ä.
-
-c. Maschinen, Geräte, Software
-
-Modifizieren, Updaten
-
-d. Beförderungsmittel aller Art
-(inkl. Zubehör)
-
-Karrossieren, Umbau, Montage oder
-ähnliche Zwecke
-
-62
-
-24
-
-SR 631.016
+[^1]: SR 631.0
+[^2]: SR 631.01
+[^3]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^4]: Aufgehoben durch Ziff. I der V der EZV vom 18. Okt. 2018, mit Wirkung seit 1. Dez. 2018 (AS 2018 4045).
+[^5]: Fassung gemäss Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).
+[^6]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^7]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^8]: Eingefügt durch Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).
+[^9]: Urspränglich Art. 6a.
+[^10]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^11]: Ursprünglich vor Art. 7.
+[^12]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^13]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^14]: Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2307).
+[^15]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^16]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^17]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^18]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^19]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^20]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^21]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^22]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^23]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^24]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^25]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^26]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^27]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^28]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^29]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^30]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^31]: Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^32]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^33]: Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^34]: Fassung gemäss Ziff. I der V der EZV vom 10. April 2008, in Kraft seit 1. Juli 2008 (AS 2008 2119).
+[^35]: Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2307).
+[^36]: Eingefügt durch Ziff. I der V der EZV vom 27. Febr. 2009 (AS 2009 1147). Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^37]: Aufgehoben durch Ziff. I der V der EZV vom 18. Okt. 2018, mit Wirkung seit 1. Dez. 2018 (AS 2018 4045).
+[^38]: Eingefügt durch Ziff. I der V der EZV vom 27. Febr. 2009 (AS 2009 1147). Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^39]: Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^40]: Eingefügt durch Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^41]: SR 0.631.242.04
+[^42]: SR 0.631.252.512
+[^43]: SR 0.631.244.57
+[^44]: SR 0.631.24
+[^45]: Ursprünglich 3. Abschnitt.
+[^46]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^47]: Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2307).
+[^48]: SR 631.011
+[^49]: Aufgehoben durch Ziff. I der V der EZV vom 25. Febr. 2015, mit Wirkung seit 1. Mai 2015 (AS 2015 853).
+[^50]: Fassung gemäss Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2307).
+[^51]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^52]: Eingefügt durch Ziff. I der V der EZV vom 10. Dez. 2012 (AS 2013 219). Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^53]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^54]: Eingefügt durch Ziff. I der V der EZV vom 11. April 2008, in Kraft seit 1. Mai 2008 (AS 2008 1811).
+[^55]: Urspünglich 4. Abschnitt.
+[^56]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^57]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^58]: SR 0.631.24
+[^59]: Eingefügt durch Ziff. I der V der EZV vom 16. Dez. 2010 (AS 2011 5). Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^60]: Eingefügt durch Ziff. I der V der EZV vom 23. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2307).
+[^61]: Eingefügt durch Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^62]: Eingefügt durch Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^63]: Urspünglich 5. Abschnitt.
+[^64]: Urspünglich 6. Abschnitt.
+[^65]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^66]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^67]: Urspünglich 7. Abschnitt.
+[^68]: Urspünglich 8. Abschnitt.
+[^69]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^70]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^71]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^72]: Eingefügt durch Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^73]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^74]: SR 631.011
+[^75]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^76]: Fassung gemäss Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).
+[^77]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^78]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^79]: Aufgehoben durch Ziff. I der V der EZV vom 18. Okt. 2018, mit Wirkung seit 1. Dez. 2018 (AS 2018 4045).
+[^80]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^81]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^82]: Eingefügt durch Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).
+[^83]: Fassung gemäss Ziff. I der V der EZV vom 16. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2011 5).
+[^84]: [AS 1987 2668]
+[^85]: In der AS nicht veröffentlicht.
+[^86]: SR 631.016
