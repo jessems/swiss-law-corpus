@@ -4,8 +4,8 @@ sr: "813.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 lang: "en"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20180301/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20180301-en-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20181201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20181201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Protection against Dangerous Substances
 and Preparations
 (Chemicals Ordinance, ChemO)
-of 5 June 2015 (Status as of 1 March 2018)
+of 5 June 2015 (Status as of 1 December 2018)
 
 The Swiss Federal Council,
 based on Article 19 paragraphs 2 and 3 of the Animal Protection Act of
@@ -82,11 +82,15 @@ the way in which data relating to substances and preparations is processed
 by the enforcement authorities.
 
 2 This Ordinance applies to biocidal products and the active substances contained
+
 therein, and to plant protection products and the active substances and co-formulants
 contained therein, insofar as they are referred to in the Ordinance of 18 May 2005 on
 Biocidal Products7 or the Ordinance of 12 May 20108 on Plant Protection Products.
-3 This Ordinance applies to radioactive substances and preparations, excluding
+3 This
+
+Ordinance applies to radioactive substances and preparations, excluding
 effects attributable to the radioactive nature of these substances and preparations.
+
 4 Only Articles 5–7 and 81 apply to cosmetic products within the meaning of Article
 53 paragraph 1 of the Ordinance of 16 December 20169 on Foodstuffs and Utility
 Articles in the form of finished products intended for private or professional users,
@@ -154,10 +158,9 @@ Chemicals Ordinance
 6 Articles 57, 62 and 67 apply to imported substances and preparations that are
 
 simply relabelled and then exported without alteration.17
-
 7 Dangerous substances and preparations that are exported are also governed by the
-PIC Ordinance of 10 November 200418.19
 
+PIC Ordinance of 10 November 200418.19
 Art. 2
 
 Definitions and applicable legislation
@@ -177,7 +180,7 @@ b.
 
 manufacturer means:
 1. any natural or legal person domiciled in Switzerland or with a registered office or branch in Switzerland, who manufactures, extracts or
-imports substances, preparations or objects in a professional or commercial capacity;
+imports substances, preparations or objects in a professional or commercial capacity,
 2. also deemed to be a manufacturer is any person who obtains substances,
 preparations or objects in Switzerland and supplies them on a commercial basis, without altering their composition:
 – under his own name, without specifying the name of the original
@@ -185,7 +188,7 @@ manufacturer,
 – under his own trade name,
 – in packaging other than that provided by the original manufacturer,
 or
-– for a different intended use;
+– for a different intended use,
 3.20 a person is deemed to be the sole manufacturer if he arranges for the
 manufacture of a substance, preparation or object in Switzerland by a
 third party, and if he is domiciled or has a registered office or branch in
@@ -202,12 +205,12 @@ a.
 20
 
 professional user means:
-1. any natural or legal person who obtains substances, preparations or objects in Switzerland for use in professional activities;
+1. any natural or legal person who obtains substances, preparations or objects in Switzerland for use in professional activities,
 
-Amended by No III 1 of the Ordinance of 22 March 2017, in force since 1 May 2017
+Amended by No III 1 of the O of 22 March 2017, in force since 1 May 2017
 (AS 2017 2593).
 SR 814.82
-Inserted by No III 1 of the Ordinance of 22 March 2017, in force since 1 May 2017
+Inserted by No III 1 of the O of 22 March 2017, in force since 1 May 2017
 (AS 2017 2593).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 
@@ -259,7 +262,7 @@ g.
 
 polymer means a substance consisting of molecules characterised by the sequence of one or more types of monomer units and comprising:
 1. a simple weight majority of molecules containing at least three monomer units which are covalently bound to at least one other monomer
-unit or other reactant; and
+unit or other reactant, and
 2. less than a simple weight majority of molecules of the same molecular
 weight; these molecules must be distributed over a range of molecular
 weights wherein differences in the molecular weight are primarily attributable to differences in the number of monomer units;
@@ -325,8 +328,10 @@ single-wall carbon nanotubes with one or more external dimensions below 1
 nm are considered to be nanomaterials.
 
 3 Any other terms which are used in various senses in the legislation underlying this
+
 Ordinance are used here as defined in the Chemicals Act.
 4 The equivalence of expressions between Regulation (EC) No 1907/2006 (REACH
+
 Regulation)23, Regulation (EC) No 1272/2008 (CLP Regulation)24 and Directive
 75/324/EEC25, and this Ordinance as specified in Annex 1 number 1 apply.26
 
@@ -359,6 +364,7 @@ Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 8
 Chemicals
 
 5 If in this Ordinance reference is made to provisions of the REACH Regulation, the
+
 CLP Regulation or Directive 75/324/EEC which in turn refer to other provisions of
 these acts, these other provisions shall also apply; the applicable version of the act in
 question is that specified in the footnote to paragraph 4 or, in the case of references
@@ -372,9 +378,9 @@ number 2 shall apply instead.
 the CLP Regulation which in turn refer to other EU legislation, the Swiss legislation
 specified in Annex 1 number 3 shall apply instead of the EU legislation.
 7 The provisions of the Nagoya Ordinance of 11 December 201527 are reserved with
+
 respect to the placing on the market of substances and preparations the development
 of which is based on the use of genetic resources or on traditional knowledge associated therewith.28
-
 Art. 3
 
 Dangerous substances and preparations
@@ -390,7 +396,6 @@ Persistence, bioaccumulation and toxicity
 fulfil the criteria defined in Sections 1.1.1–1.1.3 of Annex XIII to the REACH
 Regulation29.
 2 Substances are considered very persistent and very bioaccumulative (vPvB) if they
-
 fulfil the criteria defined in Sections 1.2.1 and 1.2.2 of Annex XIII to the REACH
 Regulation.
 
@@ -401,8 +406,8 @@ Regulation.
 6
 
 SR 451.61
-Inserted by Annex No 2 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb.
-2016 (AS 2016 277).
+Inserted by Annex No 2 of the Nagoya Ordinance of 11 Dec. 2015, in force since
+1 Feb. 2016 (AS 2016 277).
 See footnote to Art. 2 para. 4.
 
 Chemicals Ordinance
@@ -418,12 +423,12 @@ Self-Regulation
 Principles
 
 Art. 5
-1 The self-regulation system introduced by
+1 The self-regulation system introduced by Article 5 of the Chemicals Act and
 
-Article 5 of the Chemicals Act and
 Article 26 of the EPA requires manufacturers to assess whether substances or preparations may endanger human life or health or the environment. To this end, manufacturers must classify, package and label substances and preparations and prepare
 exposure scenarios and compile safety data sheets in accordance with this Ordinance.
 2 In the case of objects containing dangerous substances, substances considered PBT
+
 or vPvB, or substances listed in Annex 3, self-regulation under Article 26 of the
 EPA requires manufacturers to assess whether these substances may endanger the
 environment or indirectly endanger human health when these objects are used as
@@ -432,10 +437,7 @@ intended, or in a foreseeable manner, or when they are appropriately disposed of
 
 assess whether these substances may endanger human health when these objects are
 used as intended, or in a foreseeable manner, or when they are appropriately disposed of.
-4 Manufacturers must collect all available data of relevance to the obligations re-
-
-ferred to in paragraphs 1 and 2.
-
+4 Manufacturers must collect all available data of relevance to the obligations referred to in paragraphs 1 and 2.
 5 Any person importing substances, preparations or objects with dangerous constitu-
 
 ents in a professional or commercial capacity must comply with the obligations
@@ -549,9 +551,8 @@ Chemicals Ordinance
 
 Regulation must additionally be labelled in accordance with Article 25 paragraph 6
 of the CLP Regulation.
-3 In addition to paragraphs 1 and 2, the labelling must meet the following require-
+3 In addition to paragraphs 1 and 2, the labelling must meet the following requirements:
 
-ments:
 a.
 
 The name, address and telephone number of the manufacturer are to be included.
@@ -568,10 +569,10 @@ Where labelling is in languages other than those required under letter b, all
 information shall be given in all languages used.37
 
 3bis In the case of substances or preparations imported from a member state of the
-
 European Economic Area (EEA), the manufacturer’s name may be replaced on the
 labelling by the name of the person responsible for placing on the market in the
 EEA, if the substances or preparations:
+
 a.
 
 are not intended for distribution to private users; or
@@ -587,7 +588,6 @@ name, address and telephone number of the manufacturer.38
 these are to be included in the section for supplemental information in accordance
 with Article 25 of the CLP Regulation.
 5 Where the name in the IUPAC nomenclature39 exceeds 100 characters, another
-
 name may be used, provided that the report in accordance with Article 49 includes
 both the name given in the IUPAC nomenclature and the other name used.
 6 The requirements of paragraph 1 are deemed to have been met if the inner packaging
@@ -626,10 +626,10 @@ Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 8
 Chemicals
 
 2 In the case of aerosol dispensers not deemed to be dangerous under Article 3, the
+
 manufacturer’s name and address must be indicated. If such an aerosol dispenser is
 imported from an EEA member state, the manufacturer’s name may be replaced by
 the name of the person responsible for placing it on the market in the EEA.
-
 Art. 12
 
 Derogations from labelling requirements
@@ -677,11 +677,9 @@ CLP Regulation, in the applicable version referred to in Annex 2 number 1.
 2 The alternative chemical name shall be a name that identifies the most important
 
 functional groups or serves as an alternative designation.
-
 3 Manufacturers wishing to use an alternative chemical name must make a request in
 
 writing to the Notification Authority.
-
 4 The use of an alternative chemical name may be requested for a preparation:
 
 a.
@@ -692,7 +690,7 @@ a.
 
 in a specific composition;
 See footnote to Art. 2 para. 4.
-Repealed by No III 1 of the Ordinance of 22 March 2017, with effect from 1 May 2017
+Repealed by No III 1 of the O of 22 March 2017, with effect from 1 May 2017
 (AS 2017 2593).
 
 Chemicals Ordinance
@@ -801,12 +799,10 @@ Unique formula identifier
 
 which is classified as dangerous because of the physical or health hazards it poses,
 he must label the preparation with a unique formula identifier (UFI).
-
 2 He must generate the UFI using the electronic system provided by ECHA. This
 
 may be waived if the preparation is imported from an EEA member state and is
 already labelled with a UFI.
-
 3 The UFI must be printed on the label so that it is easily visible; it must be preceded
 
 by the acronym «UFI» in capital letters.
@@ -907,12 +903,12 @@ d.
 
 preparations which are not dangerous within the meaning of Article 3 and
 contain at least one of the following substances:
-1. a substance that is dangerous to health or to the environment in an individual concentration of ≥1.0 per cent by weight (non-gaseous preparations) or ≥0.2 per cent by volume (gaseous preparations),
+1. a substance that is dangerous to health or to the environment in an individual concentration of 1.0 per cent by weight (non-gaseous preparations) or 0.2 per cent by volume (gaseous preparations),
 2.51 a category 2 carcinogenic substance, a category 1A, 1B or 2 toxic for
 reproduction substance, a category 1 skin allergen, a category 1 inhalation allergen, a substance having effects on or through lactation, or a
-PBT or vPvB substance in an individual concentration of ≥0.1 per cent
+PBT or vPvB substance in an individual concentration of 0.1 per cent
 by weight,
-3. a substance listed in Annex 3 in an individual concentration of ≥0.1 per
+3. a substance listed in Annex 3 in an individual concentration of 0.1 per
 cent by weight,
 4.52 a substance for which an occupational exposure limit value has been
 laid down in Directives 2000/39/EC53, 2006/15/EC54, 2009/161/EU55
@@ -950,12 +946,10 @@ Requirements for the compilation of safety data sheets
 1 Safety data sheets must be compiled in accordance with the technical provisions
 
 referred to in Annex 2 Number 3.
-
 2 The exposure scenarios prepared in accordance with Article 16 or included in the
 
 chemical safety report (Art. 28) must be attached to the safety data sheet; the information in sections 1, 7, 8 and 13 of the safety data sheet must correspond to the uses
 described in the exposure scenarios.
-
 3 The FDHA may, in consultation with DETEC and the EAER, define the technical
 
 expertise required for the compilation of safety data sheets.
@@ -1052,7 +1046,6 @@ reasonably foreseeable conditions of use.
 
 in the form of monomer units or chemically bound, paragraph 1 applies for the
 substance on its own.
-
 3 The Notification Authority may require the notification of a substance contained in
 
 an object if it has reason to believe that the substance may be released when the
@@ -1094,9 +1087,9 @@ substances used exclusively as raw materials, active ingredients or additives
 in foodstuffs, therapeutic products and animal feedingstuffs;
 Repealed by No I of the O of 31 Jan. 2018, with effect from 1 March 2018
 (AS 2018 801).
-The NLP list can be accessed free of charge on the European Chemicals Agency website
-at: http://echa.europa.eu/information-on-chemicals/ec-inventory and
-http://echa.europa.eu/information-on-chemicals/registered-substances
+The NLP list can be accessed free of charge on the European Chemicals Agency
+website at: https://echa.europa.eu/ > information on chemicals > EC Inventory and
+https://echa.europa.eu/ > information on chemicals > Registered substances
 
 15
 
@@ -1131,8 +1124,9 @@ manufacturer to present certain test reports. The information required for these
 reports must not go beyond that which must be submitted for the technical dossier
 in accordance with Annex 4 number 8 letter a, number 9 letter a and number 10
 letter a.
-3 Dangerous substances, PBT and vPvB substances that are exempt from the obligation to notify in accordance with paragraph 1 letters a–c must be reported in accordance with Article 48.
+3 Dangerous substances, PBT and vPvB substances that are exempt from the obliga-
 
+tion to notify in accordance with paragraph 1 letters a–c must be reported in accordance with Article 48.
 Art. 27
 
 Form and content of the notification
@@ -1268,10 +1262,9 @@ Use of data from previous notifiers
 
 Switzerland, it shall inform the notifier of the names and addresses of the earlier
 notifiers.66
-
 1bis The Notification Authority may refer to data from a previous notifier instead of
-
 data produced by the notifier if:
+
 a.
 
 the new notifier proves with a letter of access from a previous notifier that
@@ -1300,9 +1293,9 @@ Data protection period
 
 1 The data protection period is 10 years.
 2 For additional data which must be submitted in accordance with Article 47, the
+
 protection period is 5 years. If the data protection period specified in paragraph 1 has
 not yet expired, the protection period for additional data is extended accordingly.
-
 Art. 3168
 
 Mandatory advance enquiries to avoid tests on vertebrates
@@ -1311,7 +1304,6 @@ Mandatory advance enquiries to avoid tests on vertebrates
 
 Notification Authority in writing to enquire whether data from such tests is already
 available.
-
 2 This enquiry must contain information on:
 
 a.
@@ -1359,7 +1351,6 @@ vertebrates
 
 er for the use of their data from previous tests on vertebrates if the term of protection
 for such data has not yet expired.
-
 2 The notifiers shall take steps independently to reach an agreement on data sharing
 
 and remuneration. They may seek an arbitrator’s report.
@@ -1434,7 +1425,6 @@ Form and content of the declaration
 
 mitted electronically in the format required by the Notification Authority. The
 accompanying letter must be written in an official language.
-
 2 The declaration must contain the following information and documents:
 
 a.
@@ -1474,6 +1464,7 @@ in the case of dangerous substances or PBT or vPvB substances: a proposed
 safety data sheet.
 
 3 The Notification Authority may request the manufacturer or only representative to
+
 furnish test reports that are relevant for the assessment of the substance, provided
 that they are available and can be obtained with reasonable effort.
 
@@ -1496,8 +1487,8 @@ Chemicals Ordinance
 813.11
 
 2 If the documents are not obviously incomplete, the Notification Authority shall
-forward them to the assessment authorities.
 
+forward them to the assessment authorities.
 Art. 37
 
 Review of the notification or declaration
@@ -1537,6 +1528,7 @@ delay.
 rate, or that further data or tests are required for an assessment of the hazards and
 risks associated with the substance, it shall inform the Notification Authority accordingly. The Notification Authority shall request the manufacturer or only representative to submit additions or corrections.
 3 If a robust study summary in accordance with Article 27 paragraph 2 letter b
+
 numbers 7–9 does not permit an independent assessment of a specific test, the Notification Authority may request the full study report.
 4 The Notification Authority shall confirm to the manufacturer or only representative
 
@@ -1605,9 +1597,7 @@ Principle
 the hazards and risks of substances and preparations, the methods used and the
 assessment of test results are in accordance with the current state of scientific and
 technical knowledge.
-
 1bis They must not carry out tests on vertebrates if the hazards can be assessed by
-
 other methods or if the test is not necessary from a scientific point of view.72
 2 The FDHA, DETEC and the EAER may regulate technical details in their respec-
 
@@ -1719,6 +1709,7 @@ Chemicals
 
 on the market the substance, preparation or object containing dangerous constituents.
 2 They must retain or ensure the availability of the main documents used in the
+
 assessment and classification, together with the results of the assessment and classification, for at least ten years after the products are last placed on the market. They
 must retain samples and specimens for as long as their condition allows them to be
 analysed.
@@ -1767,16 +1758,18 @@ they are able to obtain other test reports going beyond the technical dossier
 referred to in Article 27 paragraph 2 letter b.
 
 2 The updated information in accordance with paragraph 1 must be written in an
+
 official language or in English and be submitted electronically in the format required
 by the Notification Authority. The accompanying letter must be written in an official
 language.
-3 Only representatives must ensure that they have access to updated data, particularly as regards the quantities of substances imported annually by the importers they
+3 Only representatives must ensure that they have access to updated data, particular-
+
+ly as regards the quantities of substances imported annually by the importers they
 represent.
 4 Importers represented by an only representative in the notification of a new sub-
 
 stance must inform the representative annually of the quantities of the substance
 imported.
-
 24
 
 Chemicals Ordinance
@@ -1808,8 +1801,8 @@ Annex 4 number 9 letter d and number 10 letter d and a chemical safety report in
 
 2 After receiving the information specified in Article 46 paragraph 1 letter b, the
 
-Notification Authority shall, in accordance with Article 32, inform the notifier of the
-data that it already holds.
+Notification Authority shall, in accordance with Article 31 paragraph 375, inform the
+notifier of the data that it already holds.
 3 If the risks associated with a given substance cannot be adequately assessed, the
 
 Notification Authority shall, if so requested by an assessment authority, require the
@@ -1819,7 +1812,6 @@ substance or its transformation products.
 
 the assessment authorities, shall draw up a timetable for the performance of the
 additional tests.
-
 5 If the notifier fails to submit the additional test reports by the specified deadline,
 
 the Notification Authority may arrange for the required tests to be carried out at the
@@ -1830,13 +1822,17 @@ Chapter 3
 
 Obligation to Report
 
-Art. 4875
+Art. 4876
 
 Substances and preparations subject to reporting requirements
 
 1 Manufacturers must report the following substances and preparations to the Notifi-
 
 cation Authority within 3 months after first placing them on the market:
+
+75
+76
+
 a.
 
 the substances and preparations specified in Article 19, irrespective of
@@ -1846,28 +1842,27 @@ b.
 
 nanomaterials, other than those referred to in letter a, which specifically contain biopersistent fibres or tubes exceeding 5µm in length.
 
-2 Materials with a water solubility of less than 100mg per litre or with a half-life in
-
-the lungs of 40 days or more are considered to be biopersistent.
-
-75
-
+The reference was amended on 1 March 2018 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 
 25
 
 813.11
-Art. 49
 
 Chemicals
+
+2 Materials with a water solubility of less than 100mg per litre or with a half-life in
+
+the lungs of 40 days or more are considered to be biopersistent.
+Art. 49
 
 Content of the report
 
 The report must include the following information:
 
-76
 77
 78
+79
 
 26
 
@@ -1879,7 +1874,7 @@ b.
 
 the name of the person responsible for placing the substance or preparation
 on the market in the EEA in accordance with Article 17 paragraph 1 letter a
-of the CLP Regulation76, if the manufacturer’s identity is not mentioned on
+of the CLP Regulation77, if the manufacturer’s identity is not mentioned on
 the label;
 
 c.
@@ -1894,7 +1889,7 @@ d of the CLP Regulation,
 6. in the case of substances dangerous to the environment: the quantity
 likely to be placed on the market annually according to one of the following categories: less than 1 tonne, 1–10 tonnes, 10–100 tonnes, more
 than 100 tonnes,
-7.77 in the case of nanomaterials:
+7.78 in the case of nanomaterials:
 – the composition, particle form and mean particle size and, where
 available, the number size distribution, specific surface area by
 volume, crystal structure, aggregation status, surface coating and
@@ -1911,11 +1906,8 @@ d.
 
 in the case of preparations:
 1. the trade name,
-1a.78for preparations intended for private users and that are classified as
+1a.79for preparations intended for private users and that are classified as
 dangerous because of the physical or health hazards they pose: the UFI,
-2. data relating to the constituents in accordance with the provisions concerning the safety data sheet,
-3. the classification and labelling,
-4. the intended uses,
 
 See footnote to Art. 2 para. 4.
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
@@ -1925,17 +1917,19 @@ Chemicals Ordinance
 
 813.11
 
-5.
-6.
+2.
 
-the physical state,
-in the case of preparations dangerous to the environment: the quantity
+data relating to the constituents in accordance with the provisions concerning the safety data sheet,
+3. the classification and labelling,
+4. the intended uses,
+5. the physical state,
+6. in the case of preparations dangerous to the environment: the quantity
 likely to be placed on the market annually, according to one of the following categories: less than 1 tonne, 1–10 tonnes, 10–100 tonnes, more
 than 100 tonnes,
-7.79 in the case of preparations containing nanomaterials that must be specified in the safety data sheet: the composition of the nanomaterials, their
+7.80 in the case of preparations containing nanomaterials that must be specified in the safety data sheet: the composition of the nanomaterials, their
 particle form and mean particle size and, where available, the number
 size distribution, specific surface area by volume, crystal structure, aggregation status, surface coating and surface functionalisation.
-Art. 5080
+Art. 5081
 
 Extended report
 
@@ -1962,7 +1956,6 @@ Modifications
 1 Any modifications to the information specified in Articles 49 and 50 must be
 
 reported within 3 months.
-
 2 If the quantity of substances and preparations dangerous to the environment actual-
 
 ly supplied in a year falls outside the reported category of quantities placed on the
@@ -1975,15 +1968,9 @@ Special form of compliance with the obligation to report
 
 The requirements to report preparations in accordance with Article 48 are deemed to
 have been met if a request to use an alternative chemical name (Art. 15) has been
-submitted and the Notification Authority possesses the information required under
-Article 49 letters a, b and d and, if applicable, Article 50.
-Art. 54
 
-Exemptions from the obligation to report
-
-1 The reporting requirements specified in this Chapter do not apply to:
-79
 80
+81
 
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
@@ -1994,7 +1981,15 @@ Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 8
 
 Chemicals
 
-a.81 intermediates that:
+submitted and the Notification Authority possesses the information required under
+Article 49 letters a, b and d and, if applicable, Article 50.
+Art. 54
+
+Exemptions from the obligation to report
+
+1 The reporting requirements specified in this Chapter do not apply to:
+
+a.82 intermediates that:
 1. are not given to third parties,
 2. do not leave the manufacturing site, or
 3. are placed on the market in quantities less than 100kg per year;
@@ -2010,12 +2005,12 @@ products or animal feedingstuffs;
 
 d.
 
-fertilisers which require authorisation from the Federal Office for Agriculture (FOAG) or have to be notified to the FOAG under the Fertiliser Ordinance of 10 January 200182;
+fertilisers which require authorisation from the Federal Office for Agriculture (FOAG) or have to be notified to the FOAG under the Fertiliser Ordinance of 10 January 200183;
 
 e.
 
 explosives and pyrotechnic devices which require authorisation under the
-Explosives Ordinance of 27 November 200083;
+Explosives Ordinance of 27 November 200084;
 
 f.
 
@@ -2041,17 +2036,17 @@ j.
 preparations placed on the market in quantities of less than 100 kg per year
 and intended exclusively for professional users;
 
-k.84 substances notified by the manufacturer in accordance with Article 24.
+k.85 substances notified by the manufacturer in accordance with Article 24.
 2 Intermediates in the form of monomers which are new substances as defined in
 
 paragraph 1 letter a are not exempted from the notification requirements of this
-chapter.85
+chapter.86
 
-81
 82
 83
 84
 85
+86
 
 28
 
@@ -2076,7 +2071,6 @@ Taking account of the information provided by the manufacturer
 
 sionally or commercially only for the uses and methods of disposal stated by the
 manufacturer.
-
 2 The information and instructions given on the package and labelling and in the
 
 safety data sheet must be taken into account.
@@ -2114,6 +2108,7 @@ Storage
 given on the package and labelling and, if applicable, in the safety data sheet must
 be taken into account.
 2 Dangerous substances and preparations and their containers must be protected
+
 against hazardous, especially mechanical, impacts.
 3 Dangerous substances and preparations must be clearly identifiable and kept sepa-
 
@@ -2122,22 +2117,23 @@ may be kept in the immediate vicinity.
 4 Paragraphs 1–3 also apply to objects from which substances or preparations are
 
 released in quantities that may endanger human health or the environment.
-
 5 Substances and preparations that may react dangerously with each other must be
 
 stored separately.
+6 Dangerous substances and preparations may only be filled into and stored in con-
 
-6 Dangerous substances and preparations may only be filled into and stored in containers which meet the following requirements:
+tainers which meet the following requirements:
 
-a.
-
-They must not be capable of being confused with packaging containing
-foodstuffs, cosmetics, therapeutic products or animal feedingstuffs.
 29
 
 813.11
 
 Chemicals
+
+a.
+
+They must not be capable of being confused with packaging containing
+foodstuffs, cosmetics, therapeutic products or animal feedingstuffs.
 
 b.
 
@@ -2147,7 +2143,7 @@ the containers.
 c.
 
 They must comply with the requirements of Article 35 paragraphs 1 and 3 of
-the CLP Regulation86.
+the CLP Regulation87.
 
 d.
 
@@ -2170,7 +2166,6 @@ authorities of their chemicals contact person, designated under Article 25 parag
 2 The FDHA shall regulate mandatory notification in accordance with paragraph 1; it
 
 shall define the form and content of the notification.
-
 3 It shall define the requirements that the chemicals contact person must meet, par-
 
 ticularly with regard to technical qualifications and operational responsibilities.
@@ -2183,26 +2178,21 @@ Advertising
 impression as to the risks posed to human health and the environment or as to their
 environmental acceptability, and must not encourage inappropriate or illegitimate
 use or disposal.
+2 Terms such as «degradable», «not harmful to the environment», «non-polluting»
 
-2 Terms such as “degradable”, “not harmful to the environment”, “non-polluting”
-
-and “non-water-polluting” may be used in advertising only if the properties thus
+and «non-water-polluting» may be used in advertising only if the properties thus
 described are at the same time explained in more detail.
 3 Anyone who advertises dangerous substances or preparations that private users can
 
 purchase without seeing the labelling beforehand must indicate their hazardous
 properties in a comprehensible and clearly legible or audible manner.
-
 4 Paragraph 3 also applies to preparations labelled in accordance with Article 25
-
-paragraph 6 of the CLP Regulation87.
-
+paragraph 6 of the CLP Regulation88.
 5 Substances and preparations must not be promoted for uses for which they are not
 
 to be placed on the market.
-
-86
 87
+88
 
 30
 
@@ -2225,7 +2215,7 @@ Substances and preparations in Groups 1 and 2
 
 a.
 
-if their labelling in accordance with the CLP Regulation88 contains at least
+if their labelling in accordance with the CLP Regulation89 contains at least
 one element specified in number 1.1 of Annex 5 to this Ordinance; or
 
 b.
@@ -2253,12 +2243,11 @@ Storage
 
 1 For the storage of substances or preparations in Groups 1 and 2, Article 57 applies.
 2 Anyone who stores substances or preparations in Groups 1 and 2 must ensure that
-
 they are not accessible to unauthorised persons.
 3 Substances and preparations in Groups 1 and 2 may only be filled into and stored
+
 in containers if these are labelled with the appropriate danger symbols or hazard
 pictograms.
-
 Art. 63
 
 Exclusion of self-service
@@ -2266,7 +2255,6 @@ Exclusion of self-service
 1 Substances and preparations in Group 2 which are intended for private users must
 
 not be offered on a self-service basis.
-
 2 The prohibition specified in paragraph 1 does not apply to motor fuels.
 
 Art. 64
@@ -2279,12 +2267,8 @@ private users.
 2 Substances and preparations in Groups 1 and 2 may be commercially supplied only
 
 to persons having capacity to act.
-3 Substances and preparations in Groups 1 and 2 may be supplied to minors if they
 
-are capable of judgement and have to handle these substances or preparations in the
-course of their training or in a professional or commercial capacity.
-4 The supply restrictions specified in paragraphs 1 and 2 do not apply to motor fuels.
-88
+89
 
 See footnote to Art. 2 para. 4.
 
@@ -2294,6 +2278,12 @@ See footnote to Art. 2 para. 4.
 
 Chemicals
 
+3 Substances and preparations in Groups 1 and 2 may be supplied to minors if they
+
+are capable of judgement and have to handle these substances or preparations in the
+course of their training or in a professional or commercial capacity.
+4 The supply restrictions specified in paragraphs 1 and 2 do not apply to motor fuels.
+
 Art. 65
 
 Special obligations with regard to supply
@@ -2302,12 +2292,10 @@ Special obligations with regard to supply
 
 professional users or traders must, at the time of supply, explicitly inform them of
 the precautions required and the correct method of disposal.
-
 2 Anyone who commercially supplies a substance or preparation in Group 2 to
 
 private users must, at the time of supply, explicitly inform them of the precautions
 required and the correct method of disposal.
-
 3 Substances and preparations may be supplied in accordance with paragraph 2 only
 
 to persons who can be assumed by the supplier to be capable of judgement and able
@@ -2316,7 +2304,6 @@ requirements set out in Article 28 of the EPA.
 4 The obligations specified in paragraphs 1 and 2 do not apply to the supply of motor
 
 fuels.
-
 Art. 66
 
 Knowledge required to supply
@@ -2344,7 +2331,8 @@ b.
 
 the content, duration and organisation of courses for people seeking to acquire such knowledge.
 
-3 Articles 10 and 11 of the Chemical Risk Reduction Ordinance of 18 May 200589
+3 Articles 10 and 11 of the Chemical Risk Reduction Ordinance of 18 May 200590
+
 (ORRChem) apply mutatis mutandis.
 4 Paragraph 1 does not apply to motor fuels.
 
@@ -2356,15 +2344,7 @@ Theft, loss, erroneous placing on the market
 
 suffering the theft or loss must notify the police without delay.
 
-2 The police must inform the cantonal authority responsible for enforcing this Ordi-
-
-nance as well as the Federal Office of Police.
-
-3 Anyone who erroneously places on the market a substance or a preparation in
-
-Group 1 or 2 must immediately inform the cantonal authority responsible for enforcing this Ordinance and provide the following information:
-
-89
+90
 
 32
 
@@ -2374,6 +2354,12 @@ Chemicals Ordinance
 
 813.11
 
+2 The police must inform the cantonal authority responsible for enforcing this Ordi-
+
+nance as well as the Federal Office of Police.
+3 Anyone who erroneously places on the market a substance or a preparation in
+
+Group 1 or 2 must immediately inform the cantonal authority responsible for enforcing this Ordinance and provide the following information:
 a.
 
 all the data required for precise identification of the substance or preparation;
@@ -2394,8 +2380,8 @@ the measures taken to avert any danger, such as warnings, suspension of
 sales, withdrawal from the market or recall.
 
 4 The cantonal authority shall decide whether and in what way the public needs to be
-warned of any danger.
 
+warned of any danger.
 Art. 68
 
 Samples
@@ -2412,6 +2398,7 @@ cle 62, Article 64 paragraphs 2 and 3, Article 65 paragraphs 2 and 3, Article 66
 paragraph 1 letter b, Article 67 paragraphs 3 and 4 and Article 68 apply mutatis
 mutandis.
 2 Substances and preparations intended for self-defence must not be offered on a
+
 self-service basis.
 
 Chapter 3
@@ -2422,25 +2409,16 @@ Art. 70
 
 List of substances of very high concern
 
-1 Substances referred to in Article 57 of the REACH Regulation90 are deemed to be
+1 Substances referred to in Article 57 of the REACH Regulation91 are deemed to be
 
 of very high concern if they are included in Annex 3 (candidate list).
-
 2 The Federal Office for the Environment (FOEN) shall decide, in consultation with
 
 the Federal Office of Public Health (FOPH) and the State Secretariat for Economic
 Affairs (SECO), whether a candidate list substance listed in Annex XIV to the
-REACH Regulation is to be included in Annex 1.17 to the ORRChem91.
-Art. 71
-
-Objects containing substances of very high concern
-
-1 Anyone who commercially supplies an object containing a substance of very high
-
-concern in a concentration greater than 0.1 % by weight must provide the following
-information:
-90
+REACH Regulation is to be included in Annex 1.17 to the ORRChem92.
 91
+92
 
 See footnote to Art. 2 para. 4.
 SR 814.81
@@ -2451,6 +2429,14 @@ SR 814.81
 
 Chemicals
 
+Art. 71
+
+Objects containing substances of very high concern
+
+1 Anyone who commercially supplies an object containing a substance of very high
+
+concern in a concentration greater than 0.1 % by weight must provide the following
+information:
 a.
 
 the name of the substance concerned;
@@ -2487,15 +2473,15 @@ this Ordinance;
 
 b.
 
-the ORRChem92;
+the ORRChem93;
 
 c.
 
-the Biocidal Products Ordinance of 18 May 200593;
+the Biocidal Products Ordinance of 18 May 200594;
 
 d.
 
-the Plant Protection Products Ordinance of 12 May 201094.
+the Plant Protection Products Ordinance of 12 May 201095.
 
 2 The register shall be compiled on the basis of data:
 
@@ -2523,23 +2509,11 @@ cantonal or federal authorities specified in Article 75 paragraph 2.
 3 In particular, shall be deemed worthy of protection the interest in maintaining
 
 commercial/manufacturing secrecy, including:
-a.
-
-92
 93
 94
+95
 
 34
-
-information on the identity of intermediates;
-
-b.
-
-the complete composition of a preparation;
-
-c.
-
-the quantities of a substance of a preparation placed on the market;
 
 SR 814.81
 SR 813.12
@@ -2547,11 +2521,23 @@ SR 916.161
 
 Chemicals Ordinance
 
-d.
+a.
+
+information on the identity of intermediates;
+
+b.
+
+the complete composition of a preparation;
 
 813.11
 
-the information on nanomaterials referred to in Article 49 letter c, 7 and letter d, 7.95
+c.
+
+the quantities of a substance of a preparation placed on the market;
+
+d.
+
+the information on nanomaterials referred to in Article 49 letter c, 7 and letter d, 7.96
 
 4 If the Notification Authority discovers that data deemed to be confidential has
 
@@ -2588,7 +2574,7 @@ g.
 recommendations regarding precautions during use and emergency measures
 in the event of an accident;
 
-h.96 information that appears in the safety data sheet, with the exception of the
+h.97 information that appears in the safety data sheet, with the exception of the
 identity of intermediates;
 i.
 
@@ -2608,22 +2594,16 @@ on to the Notification Authority and the assessment authorities if requested and
 necessary for enforcement of this Ordinance:
 a.
 
-data collected by the FOAG under:
-1. the Fertilisers Ordinance of 10 January 200197,
-2. the Animal Feedstuffs Ordinance of 26 October 201198,
-3. the Plant Protection Products Ordinance of 12 May 201099;
-
-b.100 data on contaminants and constituents in foodstuffs and on substances in articles of daily use collected by the Federal Food Safety and Veterinary Of95
 96
 97
 98
-99
+
+data collected by the FOAG under:
+1. the Fertilisers Ordinance of 10 January 200198,
 
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 SR 916.171
-SR 916.307
-SR 916.161
 
 35
 
@@ -2631,7 +2611,13 @@ SR 916.161
 
 Chemicals
 
-fice under the Ordinance of 16 December 2016101 on the Implementation of
+2.
+3.
+
+the Animal Feedstuffs Ordinance of 26 October 201199,
+the Plant Protection Products Ordinance of 12 May 2010100;
+
+b.101 data on contaminants and constituents in foodstuffs and on substances in articles of daily use collected by the Federal Food Safety and Veterinary Office under the Ordinance of 16 December 2016102 on the Implementation of
 Foodstuffs Legislation;
 c.
 
@@ -2650,7 +2636,7 @@ data collected by the poisons information centre (Art. 79);
 f.
 
 data collected by examining bodies under Article 12 paragraph 3 of the
-ORRChem102;
+ORRChem103;
 
 g.
 
@@ -2668,14 +2654,21 @@ have collected or have had collected on their behalf under this Ordinance or any
 other legislation governing the protection of human health or the environment
 against substances, preparations or objects. To this end, they may establish automated retrieval procedures.
 2 They shall make available to the cantonal and federal authorities responsible for
-
 enforcing legislation governing the protection of human health or the environment
 against substances, preparations or objects the data required for the performance of
 their duties.
-
 3 They may make data concerning manufacturers and the substances or preparations
 
 that they have placed on the market accessible via retrieval procedures to the authorities listed below, if these authorities require the data for enforcement purposes:
+
+99
+100
+101
+102
+103
+
+36
+
 a.
 
 the customs authorities;
@@ -2688,23 +2681,8 @@ c.
 
 the poisons information centre (Art. 79).
 
-4 They may, in special cases, pass on data relating to substances, preparations and
-
-objects to bodies other than those specified in paragraph 2, if these bodies require
-the data in order to perform their duties.
-5 Confidential data relating to the composition of preparations may only be passed
-on under paragraphs 2, 3 and 4 if this data:
-
-a.
-
-100
-101
-102
-
-36
-
-is required by a criminal prosecution authority;
-
+SR 916.307
+SR 916.161
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 SR 817.042
 SR 814.81
@@ -2713,6 +2691,17 @@ Chemicals Ordinance
 
 813.11
 
+4 They may, in special cases, pass on data relating to substances, preparations and
+
+objects to bodies other than those specified in paragraph 2, if these bodies require
+the data in order to perform their duties.
+5 Confidential data relating to the composition of preparations may only be passed
+
+on under paragraphs 2, 3 and 4 if this data:
+a.
+
+is required by a criminal prosecution authority;
+
 b.
 
 serves to answer medical queries, particularly in cases of emergency; or
@@ -2720,7 +2709,7 @@ serves to answer medical queries, particularly in cases of emergency; or
 c.
 
 serves to answer medical queries, particularly in cases of emergency or to
-prevent an imminent danger to human life or health or to the environment.103
+prevent an imminent danger to human life or health or to the environment.104
 
 6 The cantons shall inform the FOPH of the results of surveys and analyses regard-
 
@@ -2779,8 +2768,16 @@ SECO.
 3 The steering committee has the following duties and powers:
 
 a.
+104
 
 appointing the management of the Notification Authority;
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
+
+37
+
+813.11
+
+Chemicals
 
 b.
 
@@ -2792,16 +2789,6 @@ inspection and application rights concerning the budget of the Notification
 Authority.
 
 4 The steering committee makes decisions by consensus.
-
-103
-
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
-
-37
-
-813.11
-
-Chemicals
 
 Art. 78
 
@@ -2827,7 +2814,6 @@ Poisons information centre
 1 The poisons information centre established under Article 30 of ChemA is Tox Info
 
 Suisse.
-
 2 The FOPH shall enter into an agreement with Tox Info Suisse setting the amount
 
 of remuneration that it receives for services provided under Article 30 paragraph 2
@@ -2840,7 +2826,7 @@ Review of Existing Substances
 Art. 80
 1 The assessment authorities may review any existing substances which:
 
-a.104 may represent a particular risk to human life or health or to the environment,
+a.105 may represent a particular risk to human life or health or to the environment,
 owing to the quantities manufactured or placed on the market or owing to
 their dangerous nature or the dangerous nature of their secondary products or
 wastes; or
@@ -2853,7 +2839,7 @@ are included in an international existing substances programme.
 of an assessment authority, shall require all the manufacturers concerned to provide
 the following information:
 
-104
+105
 
 38
 
@@ -2875,15 +2861,15 @@ d.
 
 information on the quantities placed on the market by the manufacturers;
 
-e.
-
-the registration dossier submitted to the European Chemicals Agency, provided it is available and can be obtained by the notifier with reasonable effort.
-
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
 
 Chemicals Ordinance
 
+e.
+
 813.11
+
+the registration dossier submitted to the European Chemicals Agency, provided it is available and can be obtained by the notifier with reasonable effort.
 
 3 If requested by an assessment authority, the Notification Authority shall request
 
@@ -2948,21 +2934,21 @@ objects, their secondary products or their wastes may endanger the environment.
 
 cle 42 of the Chemicals Act and, in the case of a danger to the environment, also
 Article 41 of the Chemicals Act.
+6 If a manufacturer does not comply with an official order, the Notification Authori-
 
-6 If a manufacturer does not comply with an official order, the Notification Authority shall, if so requested by an assessment authority, prohibit it from continuing to
+ty shall, if so requested by an assessment authority, prohibit it from continuing to
 supply the substances, preparations or objects concerned.
 7 As regards cosmetic products, and raw materials and additives intended exclusively
 
 for these products, the body responsible for these products shall order the necessary
-measures. The participation of the FOEN is governed by Articles 62a and 62b of the
-
 39
 
 813.11
 
 Chemicals
 
-Federal Act of 21 March 1997105 on the Organisation of the Government and the
+measures. The participation of the FOEN is governed by Articles 62a and 62b of the
+Federal Act of 21 March 1997106 on the Organisation of the Government and the
 Administration.
 Art. 82
 
@@ -2993,27 +2979,25 @@ In consultation with the FOEN and SECO, the FOPH shall adapt the following
 annexes:
 a.
 
-105
 106
 107
+108
 
 Annex 2:
-1. It shall specify the applicable version of the annexes to the CLP Regulation106.
+1. It shall specify the applicable version of the annexes to the CLP Regulation107.
 2. It shall take into account amendments to the Guidelines for the Testing
 of Chemicals drawn up by the Organization for Economic Cooperation
-and Development (OECD) and specify the applicable version of Regulation (EC) No. 440/2008107, and of the UN Manual of Tests and Criteria for the implementation of the UN Recommendations on the
-Transport of Dangerous Goods (RTDG)108.
+and Development (OECD) and specify the applicable version of Regulation (EC) No 440/2008108, and of the UN Manual of Tests and Criteria for the implementation of the UN Recommendations on the
+Transport of Dangerous Goods (RTDG)109.
 
 SR 172.010
 See footnote to Art. 2 para. 4.
 Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods
-pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council
-on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH),
+pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH),
 OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) No 900/2014, OJ L 247 of
 21.8.2014, p. 1.
-108 The fifth revised edition of the Manual (as amended in 2013) is available free of charge
-online at:
-www.unece.org/trans/danger/publi/manual/rev5/manrev5-files_e.html
+109 The fifth revised edition of the Manual (as amended in 2013) is available free of charge
+online at: www.unece.org/trans/danger/publi/manual/rev5/manrev5-files_e.html
 
 40
 
@@ -3023,7 +3007,7 @@ Chemicals Ordinance
 
 813.11
 
-It shall specify the applicable version of Annex II to the REACH Regulation109.
+It shall specify the applicable version of Annex II to the REACH Regulation110.
 
 b.
 
@@ -3046,8 +3030,8 @@ Art. 85
 
 private persons all or some of the duties and powers assigned to them by this Ordinance.
 2 To the extent that enforcement of health protection is concerned, delegation is
-limited to the following:
 
+limited to the following:
 a.
 
 review of self-regulation;
@@ -3071,7 +3055,7 @@ Charges
 Art. 86
 The obligation to pay charges and the calculation of charges for administrative
 actions by the federal enforcement authorities in accordance with this Ordinance are
-based on the Chemical Charges Ordinance of 18 May 2005110.
+based on the Chemical Charges Ordinance of 18 May 2005111.
 
 Chapter 2
 Section 1
@@ -3086,8 +3070,8 @@ Duties of the cantonal enforcement authorities
 1 By means of random sampling, the cantonal enforcement authorities shall inspect
 
 substances, preparations and objects placed on the market.
-109
 110
+111
 
 See footnote to Art. 2 para. 4.
 SR 813.153.1
@@ -3135,13 +3119,15 @@ Cooperation between the cantonal and federal enforcement
 authorities
 
 1 The Notification Authority, on its own initiative or at the request of an assessment
+
 authority, shall instruct the cantonal enforcement authorities to inspect certain substances, preparations or objects, especially in accordance with Article 81 paragraph
 1.
 2 The cantonal enforcement authorities shall collect samples at the request of the
 
 Notification Authority.
+3 If the inspections identify serious concerns, the authority that performed the in-
 
-3 If the inspections identify serious concerns, the authority that performed the inspections shall inform the Notification Authority and the authorities responsible for
+spections shall inform the Notification Authority and the authorities responsible for
 orders in accordance with Article 89.
 4 If there are grounds for suspecting incorrect classification, the authority that per-
 
@@ -3166,6 +3152,7 @@ Monitoring of Handling and Promotion of Environmentally
 Sound Practices
 Art. 90
 1 The cantonal enforcement authorities shall monitor compliance with the specific
+
 provisions relating to handling (Articles 55–59, 61–67 and 69). Article 25 paragraph 1 second sentence of the Chemicals Act applies accordingly.
 2 The cantons shall promote environmentally sound practices.
 
@@ -3179,7 +3166,7 @@ Art. 91
 
 Repeal of other legislation
 
-The Chemicals Ordinance of 18 May 2005111 shall be repealed.
+The Chemicals Ordinance of 18 May 2005112 shall be repealed.
 Art. 92
 
 Amendment of other legislation
@@ -3193,7 +3180,7 @@ Transitional Provisions
 Art. 93
 1 For preparations that were packaged and labelled in accordance with Articles 35–
 
-50 of the Chemicals Ordinance of 18 May 2005112 before the commencement of this
+50 of the Chemicals Ordinance of 18 May 2005113 before the commencement of this
 Ordinance, the following transitional provisions apply:
 a.
 
@@ -3201,18 +3188,18 @@ They may be supplied until 31 May 2017 if a safety data sheet was compiled
 for them in accordance with Article 19 of this Ordinance and they were reported in accordance with Article 48 of this Ordinance; if the preparations
 concerned are liquid laundry detergents contained in soluble packaging for
 private users which do not meet the requirements of Regulation (EU)
-No 1297/2014113, they may only be supplied until 31 December 2015.
+No 1297/2014114, they may only be supplied until 31 December 2015.
 
-111
+112
 
 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 No. I 3, 2014 2073 Annex 11 number 1 3857]
-112 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 No I 3, 2014 2073 Annex 11 number 1 3857]
-113 Commission Regulation (EU) No 1297/2014 of 5 December 2014 amending, for the
-purposes of its adaptation to technical and scientific progress, Regulation (EC)
-No 1272/2008 of the European Parliament and of the Council on classification, labelling
-and packaging of substances and mixtures, OJ L 350 of 6.12.2014, p. 1.
+2013 201 3041 No I 3, 2014 2073 Annex 11 No 1 3857]
+113 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
+2013 201 3041 No I 3, 2014 2073 Annex 11 No 1 3857]
+114 Commission Regulation (EU) No 1297/2014 of 5 December 2014 amending, for the
+purposes of its adaptation to technical and scientific progress, Regulation (EC) No
+1272/2008 of the European Parliament and of the Council on classification, labelling and
+packaging of substances and mixtures, OJ L 350 of 6.12.2014, p. 1.
 
 43
 
@@ -3231,18 +3218,17 @@ For handling, the provisions of Title 4 of this Ordinance apply.
 
 2 Aerosol dispensers that were packaged and labelled before the commencement of
 
-this Ordinance, do not fall within the scope of the FoodA114 and do not meet the
+this Ordinance, do not fall within the scope of the FoodA115 and do not meet the
 requirements of Articles 9 and 11 may be supplied until 31 May 2017.
-
 3 If a preparation that was labelled in accordance with Articles 39–50 of the Chemi-
 
 cals Ordinance of 18 May 2005 in the version of 1 December 2012 before the commencement of this Ordinance is refilled from the original packaging into smaller
 packages, without the composition or the intended use being changed, it may also be
 supplied in these smaller packages with the existing labelling until 31 May 2017.
 4 For substances that are placed on the market in quantities of 10 to 100 tonnes per
-year, the manufacturer must comply with the obligation to prepare exposure scenarios in accordance with Article 16 by 1 June 2018.
 
-Art. 93a115
+year, the manufacturer must comply with the obligation to prepare exposure scenarios in accordance with Article 16 by 1 June 2018.
+Art. 93a116
 
 Transitional provisions to the amendment of 31 January 2018
 
@@ -3252,8 +3238,8 @@ Transitional provisions to the amendment of 31 January 2018
 the amendment of 31 January 2018 and which are placed on the market again after
 the entry into force of the amendment of 31 January 2 shall comply with the notification requirement laid down in Articles 48–54 no later than three months after they
 are placed on the market again.
-
 2 Manufacturers may continue to place preparations under Article 15a on the market
+
 without UFI until 31 December 2021 at the latest.
 
 Chapter 3
@@ -3263,8 +3249,8 @@ Commencement
 Art. 94
 This Ordinance comes into force on 1 July 2015.
 
-114
 115
+116
 
 44
 
@@ -3275,13 +3261,13 @@ Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 
 
 Chemicals Ordinance
 
-Annex 1116
+Annex 1117
 (Art. 2 para. 4, 5 and 6)
 
 Correspondences between expressions and applicable legislation
 1
-The following expressions of the REACH Regulation117, the CLP Regulation118 and
-Directive 75/324/EEC119, and this Ordinance correspond as follows:
+The following expressions of the REACH Regulation118, the CLP Regulation119 and
+Directive 75/324/EEC120, and this Ordinance correspond as follows:
 EU
 
 Switzerland
@@ -3290,12 +3276,12 @@ a. German expressions:
 Hersteller, Lieferant, Importeur,
 nachgeschalteter Anwender
 
-Herstellerin nach Artikel 2 Absatz 1
+Herstellerin nach Article 2 Absatz 1
 Buchstabe b
 
 Inverkehrbringen
 
-Inverkehrbringen nach Artikel 4 Absatz 1
+Inverkehrbringen nach Article 4 Absatz 1
 Buchstabe i ChemG
 
 Gemisch
@@ -3308,7 +3294,7 @@ Gegenstand
 
 Zwischenprodukt
 
-Zwischenprodukt nach Artikel 2 Absatz 2
+Zwischenprodukt nach Article 2 Absatz 2
 Buchstabe j
 
 Verbraucher, Endverbraucher
@@ -3320,7 +3306,7 @@ private Verwenderin
 Tox Info Suisse (Art. 79)
 
 b. French expressions:
-fabricant, fournisseur, importateur, utilisa-fabricant selon l’art. 2, al. 1, let. b
+fabricant, fournisseur, importateur, utilisa- fabricant selon l’art. 2, al. 1, let. b
 teur en aval
 mise sur le marché
 
@@ -3348,14 +3334,14 @@ organisme consultatif officiel
 
 Tox Info Suisse (art. 79)
 
-116
+117
 
 Revised by Annex 6 No 3 of the Waste Management Ordinance of 4 Dec. 2015
-(AS 2015 5699) and No II para. 1 of the Ordinance of 31 Jan. 2018, in force since 1
-March 2018 (AS 2018 801).
-117 See footnote to Art. 2 para. 4.
+(AS 2015 5699) and No II para. 1 of the O of 31 Jan. 2018, in force since 1 March 2018
+(AS 2018 801).
 118 See footnote to Art. 2 para. 4.
 119 See footnote to Art. 2 para. 4.
+120 See footnote to Art. 2 para. 4.
 
 45
 
@@ -3482,17 +3468,17 @@ other scientific purposes, OJ L 358 of
 18.12.1986, p. 1
 
 Animal Protection Act of
-16 December 2005120
+16 December 2005121
 
-Regulation (EU) No 528/2012 of the
 Biocidal Products Ordinance of
-European Parliament and of the Coun- 18 May 2005121
+Regulation (EU) No 528/2012 of the
+European Parliament and of the Coun- 18 May 2005122
 cil of 22 May 2012 concerning the
 making available on the market and
 use of biocidal products, OJ L 167 of
 27.6.2012, p. 1
 Regulation (EC) No 1107/2009 of the Plant Protection Products Ordinance of
-European Parliament and of the Coun- 12 May 2010122
+European Parliament and of the Coun- 12 May 2010123
 cil of 21 October 2009 concerning the
 placing of plant protection products on
 the market and repealing Council
@@ -3502,9 +3488,9 @@ p. 1
 Rules on the transport of dangerous
 goods
 
-120
 121
 122
+123
 
 Regulations concerning transport by post,
 rail, road, air, water and pipelines
@@ -3530,7 +3516,7 @@ Chemical Agents, OJ L 188 of
 9.8.1995, p. 14
 
 Art. 50 para. 3 of the Ordinance of
-19 December 1983123 on Accident Prevention
+19 December 1983124 on Accident Prevention
 
 Council Directive 98/24/EC of 7 April Legislation on the protection of workers
 1998 on the protection of the health
@@ -3547,13 +3533,13 @@ National occupational exposure limit
 values
 
 List of occupational exposure limit values
-published by SUVA124
+published by SUVA125
 
 Council Directive 89/686/EEC of
 21 December 1989 on the approximation of the laws of the Member States
 relating to personal protective equipment, OJ L 399 of 30.12.1989, p. 18
 
-Ordinance of 19 May 2010125 on Product
+Ordinance of 19 May 2010126 on Product
 Safety
 
 Directive 2008/98/EC of the European
@@ -3563,20 +3549,20 @@ repealing certain Directives, OJ L 312
 of 22.11.2008, p. 3
 
 Waste Management Ordinance of
-4 December 2015126 and Ordinance of
-22 June 2005127 on the Movement of
+4 December 2015127 and Ordinance of
+22 June 2005128 on the Movement of
 Wastes
 
-Regulation (EC) No 1005/2009 of the Annex 1.4 ORRChem128
+Regulation (EC) No 1005/2009 of the Annex 1.4 ORRChem129
 European Parliament and of the Council of 16 September 2009 on substances that deplete the ozone layer, OJ L
 286 of 31.10.2009, p. 1
 
-123
 124
 125
 126
 127
 128
+129
 
 48
 
@@ -3596,23 +3582,23 @@ EU legislation
 
 Swiss legislation
 
-Regulation (EC) No 850/2004 of the
 Annexes 1.1, 1.9 and 1.16 ORRChem
+Regulation (EC) No 850/2004 of the
 European Parliament and of the Council of 29 April 2004 on persistent
 organic pollutants and amending
 Directive 79/117/EEC, OJ L 158 of
 30.4.2004, p. 7
-PIC Ordinance of 10 November 2004129
+PIC Ordinance of 10 November 2004130
 Regulation (EU) No 649/2012 of the
 European Parliament and of the Council of 4 July 2012 concerning the
 export and import of hazardous chemicals, OJ L 201 of 27.7.2012, p. 60
 Directive 2012/18/EU of the European Major Accidents Ordinance of
-Parliament and of the Council of 4 July 27 February 1991130
+Parliament and of the Council of 4 July 27 February 1991131
 2012 on the control of major-accident
 hazards involving dangerous substances, amending and subsequently repealing Council Directive 96/82/EC, OJ L
 197 of 24.7.2012, p. 1
+Measurement Act of 17 June 2011132 and
 Council Directive 80/181/EEC of
-Measurement Act of 17 June 2011131 and
 20 December 1979 on the approxima- associated ordinances in the area of
 tion of the laws of the Member States weights and measures
 relating to units of measurement and
@@ -3623,9 +3609,9 @@ Regulation (EC) No 648/2004 of the
 European Parliament and of the Council of 31 March 2004 on detergents, OJ
 L 104 of 8.4.2004, p. 1
 
-129
 130
 131
+132
 
 SR 814.82
 SR 814.012
@@ -3637,7 +3623,7 @@ SR 941.20
 
 Chemicals
 
-Annex 2132
+Annex 2133
 (Art. 2 para. 5, 3, 6 para. 2 and 4, 14 para. 1 let. b,
 20 para. 1, 43 para. 1, 84 let. a)
 
@@ -3647,7 +3633,7 @@ List of applicable technical provisions
 Technical provisions for classification, labelling and packaging
 of substances and preparations
 
-For classification, labelling and packaging of substances and preparations, Annexes I–VII to the CLP Regulation133 apply.
+For classification, labelling and packaging of substances and preparations, Annexes I–VII to the CLP Regulation134 apply.
 
 2
 
@@ -3657,8 +3643,6 @@ preparations
 Tests designed to determine the properties of substances and preparations shall be
 carried out in accordance with:
 
-132
-
 133
 
 134
@@ -3667,38 +3651,41 @@ carried out in accordance with:
 
 136
 
+137
+
 50
 
 a.
 
-the test methods specified in Regulation (EC) No. 440/2008134; or
+the test methods specified in Regulation (EC) No 440/2008135; or
 
 b.
 
 the OECD Guidelines for the Testing of Chemicals, in the version dated
-9 October 2017135; or
+27 June 2018136; or
 
 c.
 
 the test methods specified in the UN Manual of Tests and Criteria for the
 implementation of the UN Recommendations on the Transport of Dangerous
-Goods (RTDG)136.
+Goods (RTDG)137.
 
-Amended by No I para. 1 of the FOPH Ordinance of 1 Nov. 2016 (AS 2016 4041).
-Revised by No. I of the FOPH Ordinance of 5 Feb. 2018 (AS 2018 707) and No. II para. 1
-of the Ordinance of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 801).
+Amended by No I para. 1 of the FOPH O of 1 Nov. 2016 (AS 2016 4041).
+Revised by No I of the FOPH O of 5 Feb. 2018 (AS 2018 707), No II para. 1 of the O of
+31 Jan. 2018 (AS 2018 801), and No I of the FOPH O of 31 Oct. 2018, in force since
+1 Dec. 2018 (AS 2018 4063).
 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
 16 December 2008 on classification, labelling and packaging of substances and mixtures,
 amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Regulation (EU)
-2017/776, OJ L 116 of 5.5.2017, p.1.
+2018/669, OJ L 115 of 4.5.2018, p.1.
 Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods
-pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council
-on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH),
+pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH),
 OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2017/735, OJ L 112 of
 28.2.2017, p. 1.
 The OECD Guidelines for the Testing of Chemicals are available free of charge at:
-www.oecd-ilibrary.org > environment > Book series > oecd-guidelines-for-the-testing-ofchemicals
-The fifth revised edition of the Manual (as amended in 2015) is available free of charge
+www.oecd-ilibrary.org > Browse by Theme > Environment > Book Series > OECD
+Guidelines for the Testing of Chemicals.
+The sixth revised edition of the Manual as amended in 2015 is available free of charge
 online at: www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > un manual of tests and criteria > rev6
 
 Chemicals Ordinance
@@ -3710,7 +3697,7 @@ Chemicals Ordinance
 Requirements for the Safety Data Sheet
 
 3.1 The safety data sheet must comply with the requirements specified in Annex II
-to the REACH Regulation137.
+to the REACH Regulation138.
 3.2 For the information that is to be provided in accordance with Sections 1, 7, 8, 13
 and 15 of Annex II to the REACH Regulation, the correspondences listed in Annex I
 numbers 2 and 3 must be taken into account.
@@ -3719,11 +3706,12 @@ numbers 2 and 3 must be taken into account.
 
 Transitional Provisions
 
-4.1 Preparations that do not meet the requirements of Regulation (EU)
-No 286/2011138 (2nd Adaptation to Technical Progress [ATP] of the CLP Regulation) may be supplied until 31 May 2017 if they were packaged and labelled before
-the commencement of this Ordinance.
-4.2 Preparations that do not meet the requirements of Regulation (EU)
-No 487/2013139 (4th ATP) and of Annex I to Regulation (EU) No 944/2013140 (5th
+4.1 Preparations that do not meet the requirements of Regulation (EU) No
+286/2011139 (2nd Adaptation to Technical Progress [ATP] of the CLP Regulation)
+may be supplied until 31 May 2017 if they were packaged and labelled before the
+commencement of this Ordinance.
+4.2 Preparations that do not meet the requirements of Regulation (EU) No
+487/2013140 (4th ATP) and of Annex I to Regulation (EU) No 944/2013141 (5th
 ATP) may be supplied until 31 May 2017, if they were packaged and labelled before
 the commencement of this Ordinance
 
@@ -3731,13 +3719,11 @@ the commencement of this Ordinance
 
 Transitional Provision to the Amendment of 2 November 2015
 
-5.1 Substances listed in Regulation (EU) 2015/1221141 (7th ATP) and preparations
+5.1 Substances listed in Regulation (EU) 2015/1221142 (7th ATP) and preparations
 that contain such substances may, if their classification and labelling do not meet the
 requirements of the said Regulation, be supplied until 31 December 2016.
 5.2 For substances and preparations for which a safety data sheet was compiled
 under existing law before the Amendment of 2 November 2015 came into force, a
-137
-
 138
 
 139
@@ -3746,24 +3732,28 @@ under existing law before the Amendment of 2 November 2015 came into force, a
 
 141
 
+142
+
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1;
 last amended by Commission Regulation (EU) 2015/830, OJ L 132 of 29.5.2015, p. 8.
 Commission Regulation (EU) No 286/2011 of 10 March 2011 amending, for the purposes
-of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the
-European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 83 of 30.3.2011, p. 1.
+of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of
+the European Parliament and of the Council on classification, labelling and packaging of
+substances and mixtures, OJ L 83 of 30.3.2011, p. 1.
 Commission Regulation (EU) No 487/2013 of 8 May 2013 amending, for the purposes of
 its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the
 European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 149 of 1.6.2013, p. 1.
 Commission Regulation (EU) No 944/2013 of 2 October 2013 amending, for the purposes
-of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the
-European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 261 of 3.10.2013, p. 1.
-Commission Regulation (EU) 2015/1221 of 24 July 2015 amending Regulation (EC)
-No 1272/2008 on classification, labelling and packaging of substances and mixtures for
-the purposes of its adaptation to technical and scientific progress, in the version of OJ L
-197 of 25.7.2015, p. 10.
+of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of
+the European Parliament and of the Council on classification, labelling and packaging of
+substances and mixtures, OJ L 261 of 3.10.2013, p. 1.
+Commission Regulation (EU) 2015/1221 of 24 July 2015 amending Regulation (EC) No
+1272/2008 on classification, labelling and packaging of substances and mixtures for the
+purposes of its adaptation to technical and scientific progress, in the version of OJ L 197
+of 25.7.2015, p. 10.
 
 51
 
@@ -3778,30 +3768,42 @@ REACH Regulation by 1 June 2017.
 
 Transitional Provision to the Amendment of 1 November 2016
 
-6.1 Substances and preparation that do not meet the requirements of Regulation
-(EU) 2016/918142 (8th ATP) may be supplied until 31 January 2020 is they were
+6.1 Substances and preparations that do not meet the requirements of Regulation
+(EU) 2016/918143 (8th ATP) may be supplied until 31 January 2020 is they were
 packaged and labelled before 31 January 2018.
-6.2 Substances that are listed in Regulation (EU) 2016/1179143 (9th ATP) and preparations that contain such substances may if their classification and labelling do not
+6.2 Substances that are listed in Regulation (EU) 2016/1179144 (9th ATP) and preparations that contain such substances may if their classification and labelling do not
 meet the requirements of the said Regulation, be supplied until 28 February 2018.
 
 7
 
 Transitional provision to the amendment of 5 February 2018
 
-Substances which have been reclassified by Regulation (EU) 2017/776144 (10th
+Substances which have been reclassified by Regulation (EU) 2017/776145 (10th
 ATP) in Annex VI to the CLP Regulation or which have been newly included in it,
 and preparations containing such substances may be supplied until 30 November
 2018 if their classification and labelling do not meet the requirements of the abovementioned Regulation.
 
-142
+8
+
+Transitional provision to the amendment of 31 October 2018
+
+In the case of substances and preparations whose labels must under Article 18 paragraphs 2 and 3 of the CLP Regulation include the substance name (Art. 10 para. 1
+let. a), substance names that differ from the official substance names contained in
+Regulation (EU) 2018/669146 (so-called 11th ATP) in Annex VI of the CLP may
+continue to be used until 31 May 2020.
+
+143
 
 Commission Regulation (EU) 2016/918 of 19 May 2016 amending, for the purposes of its
-adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ. L 156 of 14.6.2016, p. 1.
-143 Commission Regulation (EU) 2016/1179 of 19 July 2016 amending, for the purposes of
+adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 156 of 14.6.2016, p. 1.
+144 Commission Regulation (EU) 2016/1179 of 19 July 2016 amending, for the purposes of
 its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the
 European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 195 of 20.7.2016, p. 11.
-144 Commission Regulation (EU) 2017/776 of 4 May 2017 amending, for the purposes of its
+145 Commission Regulation (EU) 2017/776 of 4 May 2017 amending, for the purposes of its
 adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 116 of 5.5.2017, p. 1.
+146 Commission Regulation (EU) 2018/669 of 16 April 2018 2016 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of
+the European Parliament and of the Council on classification, labelling and packaging of
+substances and mixtures, amended by OJ L 115 of 4.5.2018, p. 1.
 
 52
 
@@ -3809,18 +3811,18 @@ adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of
 
 Chemicals Ordinance
 
-Annex 3145
+Annex 3147
 (Art. 70 para. 1 and 84 let. b)
 
-List of substances of very high concern (candidate list)146
+List of substances of very high concern (candidate list)148
 
-145
+147
 
-Amended by No II para. 2 of the O of 31 Jan. 2018, in force since 1 March 2018
-(AS 2018 801).
-146 Not published in the AS. The list may be inspected free of charge at
-www.anmeldestelle.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. It has been updated to 1 March 2018 and contains 174
-substances.
+Amended by No I of the FOPH O of 31 Oct. 2018, in force since 1 Dec. 2018
+(AS 2018 4063).
+148 The candidate list is not published in the AS. The list may be inspected free of charge at
+www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. It has been updated to 1 Dec. 2018 and contains
+191 substances and substance groups.
 
 53
 
@@ -3828,7 +3830,7 @@ substances.
 
 Chemicals
 
-Annex 4147
+Annex 4149
 (Art. 2 para. 5, 25, 26 para. 2, 27 para. 2 let. b, 47 para. 1 and 84 let. c)
 
 Technical dossier
@@ -3888,13 +3890,13 @@ Identification of the substance
 The following information on the substance is to be provided:
 a.
 
-147
+149
 
-data specified in Section 2 of Annex VI to the REACH Regulation148;
+data specified in Section 2 of Annex VI to the REACH Regulation150;
 
-Revised by No I para. 2 of the FOPH Ordinance of 1 Nov. 2016 (AS 2016 4041) and No.
-I of the FOPH Ordinance of 5 Feb. 2018, in force since 1 March 2018 (AS 2018 707).
-148 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
+Revised by No I para. 2 of the FOPH O of 1 Nov. 2016 (AS 2016 4041) and No I of the
+FOPH O of 5 Feb. 2018, in force since 1 March 2018 (AS 2018 707).
+150 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1;
@@ -3950,7 +3952,7 @@ The following is to be indicated:
 a.
 
 the classification of the substance in accordance with Article 6 paragraph 1
-for all hazard classes and categories in the CLP Regulation149; if no classification has been given for a hazard class or differentiation of a hazard class,
+for all hazard classes and categories in the CLP Regulation151; if no classification has been given for a hazard class or differentiation of a hazard class,
 the reasons are to be provided;
 
 b.
@@ -3970,33 +3972,33 @@ The following information is to be provided; it must be consistent with that in 
 safety data sheet, where such a safety data sheet is required in accordance with
 Article 19:
 
-149
+151
 
 a.
 
-first-aid measures (safety data sheet, No. 4);
+first-aid measures (safety data sheet, No 4);
 
 b.
 
-fire-fighting measures (safety data sheet, No. 5);
+fire-fighting measures (safety data sheet, No 5);
 
 c.
 
-accidental release measures (safety data sheet, No. 6);
+accidental release measures (safety data sheet, No 6);
 
 d.
 
-handling and storage (safety data sheet, No. 7);
+handling and storage (safety data sheet, No 7);
 
 e.
 
-transport information (safety data sheet, No. 14);
+transport information (safety data sheet, No 14);
 
 f.
 
-exposure controls/personal protection (safety data sheet, No. 8);
+exposure controls/personal protection (safety data sheet, No 8);
 
-See footnote to Annex 2 Number 1.
+See footnote to Annex 2 No 1.
 
 55
 
@@ -4006,12 +4008,12 @@ Chemicals
 
 g.
 
-stability and reactivity (safety data sheet, No. 10);
+stability and reactivity (safety data sheet, No 10);
 
 h.
 
 disposal considerations: information on recycling and methods of disposal
-for industry and for the public (safety data sheet, No. 13).
+for industry and for the public (safety data sheet, No 13).
 
 7
 
@@ -4141,7 +4143,7 @@ the exposure assessment makes it possible for certain tests to be omitted.
 
 Chemicals
 
-Annex 5150
+Annex 5152
 (Art. 61)
 
 Substances and preparations in Groups 1 and 2
@@ -4149,9 +4151,9 @@ Substances and preparations in Groups 1 and 2
 1.1
 
 Substances and preparations labelled in accordance with the
-CLP Regulation151
+CLP Regulation153
 Group 1
-H300152: Fatal if swallowed, or
+H300154: Fatal if swallowed, or
 H310: Fatal in contact with skin, or
 H330: Fatal if inhaled, or
 
@@ -4166,7 +4168,7 @@ b.
 c.
 
 Substances and preparations labelled as follows in accordance with Annex 1.10 to the
-ORRChem153:
+ORRChem155:
 H340: May cause genetic defects, or
 H350: May (if inhaled) cause cancer, or
 H360: May damage fertility or the unborn child
@@ -4192,13 +4194,13 @@ b.
 
 in conjunction with
 
-150
+152
 
 Revised by No II para. 1 of the O of 31 Jan. 2018, in force since 1 March 2018
 (AS 2018 801).
-151 See footnote to Article 2 para. 4.
-152 The number of the hazard statement need not appear in the labelling.
-153 SR 814.81
+153 See footnote to Art. 2 para. 4.
+154 The number of the hazard statement need not appear in the labelling.
+155 SR 814.81
 
 58
 
@@ -4247,7 +4249,7 @@ Group 1
 
 2.1
 
-R28154: Very toxic if swallowed, or
+R28156: Very toxic if swallowed, or
 R27: Very toxic in contact with skin, or
 R26: Very toxic by inhalation, or
 
@@ -4259,7 +4261,7 @@ combinations of the above R phrases
 
 b.
 
-154
+156
 
 The number of the R phrase need not appear in the labelling.
 
@@ -4289,6 +4291,7 @@ Group 2
 a.
 
 in conjunction with
+b.
 
 R25: Toxic if swallowed, or
 R24: Toxic in contact with skin, or
@@ -4298,28 +4301,25 @@ R39: Danger of very serious irreversible effects, or
 R48: Danger of serious damage to health by prolonged
 exposure
 
-b.
-
 in conjunction with
-R35: Causes severe burns, or
-R34: Causes burns
-
 c.
 
+R35: Causes severe burns, or
+R34: Causes burns
 in conjunction with
+
 d.
 
 Containers with a content of more than 1 kg labelled as follows:
 R50/53: Very toxic to aquatic organisms, may cause longterm adverse effects in the aquatic environment.
 in conjunction with
-
-e.
-
 R17: Spontaneously flammable in air, or
 R15: Contact with water liberates extremely flammable
 gases
-in conjunction with
 
+e.
+
+in conjunction with
 f.
 
 60
@@ -4338,11 +4338,11 @@ Annex 6
 
 Amendment of other legislation
 The following legislation shall be amended as follows:
-…155
+…157
 
-155
+157
 
-The amendments may be consulted under AS 2015 1903..
+The amendments may be consulted under AS 2015 1903.
 
 61
 
