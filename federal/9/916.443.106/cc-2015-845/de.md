@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181110-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 10. November 2018)
+vom 18. November 2015 (Stand am 1. Dezember 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -247,8 +247,8 @@ vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom
 24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018
 (AS 2018 2793), vom 2. Aug. 2018 (AS 2018 2841), vom 23. Aug. 2018 (AS 2018 3043),
-vom 3. Okt. 2018 (AS 2018 3317) und vom 8. Nov. 2018, in Kraft seit 10. Nov. 2018
-(AS 2018 3909).
+vom 3. Okt. 2018 (AS 2018 3317), vom 8. Nov. 2018 (AS 2018 3909) und vom
+29. Nov. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4291).
 
 4
 
@@ -567,7 +567,8 @@ geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
 Entscheidung 2006/766/EG der Kommission vom 6. November 2006
 zur Aufstellung der Listen der Drittländer und Gebiete, aus denen die
 Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist, ABl. L 320 vom
-18.11.2006, S. 53; zuletzt geändert durch Durchführungsbeschluss(EU) 2017/1089, ABl. L 156 vom 20.6.2017, S. 34.
+18.11.2006, S. 53; zuletzt geändert durch Durchführungsbeschluss
+(EU) 2018/1668, ABl. L 278 vom 8.11.2018, S. 26.
 
 41. Entscheidung
 2007/25/EG
@@ -576,8 +577,7 @@ Entscheidung 2007/25/EG der Kommission vom 22. Dezember 2006
 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch
 pathogene Aviäre Influenza und zur Regelung der Verbringung von
 Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
-werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/2410, ABl. L 342 vom 21.12.2017,
-S. 13.
+werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/1687, ABl. L 279 vom 9.11.2018, S. 36.
 
 8
 

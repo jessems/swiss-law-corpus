@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181110-it-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 10 novembre 2018)
+del 18 novembre 2015 (Stato 1° dicembre 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -247,8 +247,8 @@ ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 20
 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU
 2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr. 2018 (RU 2018 1659), del 16 mag.
 2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 2 ago. 2018 (RU 2018
-2841), del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317) e dell’8 nov.
-2018, in vigore dal 10 nov. 2018 (RU 2018 3909).
+2841), del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317), dell’8 nov.
+2018 (RU 2018 3909) e del 29 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4291).
 
 4
 
@@ -543,7 +543,7 @@ che stabilisce gli elenchi dei paesi terzi e dei territori da cui sono
 autorizzate le importazioni di molluschi bivalvi, echinodermi, tunicati,
 gasteropodi marini e prodotti della pesca, GU L 320 del 18.11.2006,
 pag. 53; modificata da ultimo dalla decisione di esecuzione (UE)
-2017/1089, GU L 156 del 20.6.2017, pag. 34.
+2018/1668, GU L 278 dell’8.11.2018, pag. 26.
 
 41. Decisione
 2007/25/CE
@@ -551,8 +551,8 @@ pag. 53; modificata da ultimo dalla decisione di esecuzione (UE)
 Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
 relativa a talune misure di protezione contro l’influenza aviaria ad alta
 patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29;
-modificata da ultimo dalla decisione di esecuzione (UE) 2017/2410,
-GU L 342 del 21.12.2017, pag. 13.
+modificata da ultimo dalla decisione di esecuzione (UE) 2018/1687,
+GU L 279 del 9.11.2018, pag. 36.
 
 42. Decisione
 2007/82/CE
