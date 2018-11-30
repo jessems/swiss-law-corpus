@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105933/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/105940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.01.2017)
+vom 02.12.1984 (Stand 01.12.2018)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -557,17 +557,21 @@ die sexuelle Integrität schliessen lassen.
 3
 
 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
-den zuständigen Behörden Wahrnehmungen zu melden, die bei einer im Rahmen des Straf- und Massnahmenvollzugs oder des Vollzugs der fürsorgerischen Unterbringung behandelten Person auf Gemeingefährlichkeit oder bei
-erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen. *
+den zuständigen Behörden Wahrnehmungen zu melden, die bei einer im Rahmen des Justizvollzugs oder des Vollzugs der fürsorgerischen Unterbringung
+behandelten Person auf Gemeingefährlichkeit oder bei erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen. *
 
 811.01
 
 12
 
+3a
+
+Sie ist im Rahmen des Justizvollzugs zur Meldung gemäss Artikel 27 des Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz,
+JVG)1) verpflichtet. *
 4
 
 Sie ist von der Anzeigepflicht an die Staatsanwaltschaft für ein von Amtes wegen zu verfolgendes Verbrechen nach Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
-und zur Jugendstrafprozessordnung (EG ZSJ)1) befreit. *
+und zur Jugendstrafprozessordnung (EG ZSJ)2) befreit. *
 5
 
 Weitere spezialgesetzliche Auskunftspflichten und Auskunftsrechte bleiben
@@ -601,6 +605,17 @@ Art. 30b * 2 Ausnahmen
 Die Organisatoren des Notfalldienstes können bei Vorliegen eines wichtigen
 Grundes eine Person auf Gesuch hin von der Notfalldienstpflicht befreien oder
 sie von dieser Pflicht ausschliessen.
+
+1)
+2)
+
+BSG 341.1
+BSG 271.1
+
+13
+
+811.01
+
 2
 
 Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen
@@ -610,14 +625,6 @@ können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussg
 Fachpersonen, die keinen Notfalldienst leisten, haben eine Ersatzabgabe an
 die Organisatoren des Notfalldienstes zu entrichten. Die Ersatzabgabe beträgt
 500 Franken pro Notfalldienst, jedoch höchstens 15'000 Franken pro Jahr. *
-1)
-
-BSG 271.1
-
-13
-
-811.01
-
 Art. 31 *
 
 Heilmittelversorgung
@@ -655,15 +662,15 @@ Art. 33 *
 1
 Die Fachpersonen haben ihre Heilmittelbestände nach den Regeln der Fachkunde zu halten. Die zuständige Stelle der Gesundheits- und Fürsorgedirektion
 überprüft die Einhaltung dieser Vorschriften durch periodische, stichprobenartige Inspektionen.
-Art. 34 *
-Forschung am Menschen
-1
-Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
 
 811.01
 
 14
 
+Art. 34 *
+Forschung am Menschen
+1
+Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
 2
 
 Urteilsfähige Personen dürfen nur in eine medizinische Forschungsuntersuchung einbezogen werden, wenn sie nach vorgängiger vollständiger und verständlicher Aufklärung schriftlich eingewilligt haben. Der Regierungsrat bestimmt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln,
@@ -705,16 +712,16 @@ sich nach der Transplantationsgesetzgebung des Bundes. *
 2
 
 Die Entnahme von Gewebe bei Verstorbenen zu Forschungszwecken ist zulässig, wenn die verstorbene Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person nichts anderes verfügt haben. *
-3
-
-Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen
-Zwecken ist nur zulässig, wenn die verstorbene Person oder an ihrer Stelle die
-nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben. *
 
 15
 
 811.01
 
+3
+
+Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen
+Zwecken ist nur zulässig, wenn die verstorbene Person oder an ihrer Stelle die
+nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben. *
 4
 
 Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten
@@ -748,23 +755,23 @@ Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigke
 2
 
 a
+b
+c
 
 Die Aufklärung hat sich insbesondere zu erstrecken auf
-
 den Gesundheitszustand der Patientin oder des Patienten und im Rahmen der Zuständigkeit der Fachperson auf die entsprechende Diagnose,
-b
 den Gegenstand, die Modalitäten, den Zweck, die Risiken, die Vor- und
 Nachteile und die Kosten der beabsichtigten vorbeugenden, diagnostischen oder therapeutischen Massnahmen und
-c
 die Behandlungsalternativen.
-3
-Die Aufklärung hat mit der gebotenen Schonung zu erfolgen, wenn vorauszusehen ist, dass sie die Patientin oder den Patienten übermässig belastet oder
-den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleiben, wenn sofortiges Handeln notwendig ist. Die Patientinnen und Patienten sind in diesem Fall aufzuklären, sobald es ihr Zustand erlaubt.
 
 811.01
 
 16
 
+3
+
+Die Aufklärung hat mit der gebotenen Schonung zu erfolgen, wenn vorauszusehen ist, dass sie die Patientin oder den Patienten übermässig belastet oder
+den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleiben, wenn sofortiges Handeln notwendig ist. Die Patientinnen und Patienten sind in diesem Fall aufzuklären, sobald es ihr Zustand erlaubt.
 Art. 39a * Einsicht, Herausgabe
 1
 Die Fachperson hat den Patientinnen und Patienten auf Verlangen Einsicht in
@@ -815,6 +822,10 @@ Art. 41 *
 
 …
 
+17
+
+811.01
+
 Art. 41a *
 
 …
@@ -826,10 +837,6 @@ Art. 41b *
 Art. 41c *
 
 …
-
-17
-
-811.01
 
 Art. 41d *
 
@@ -877,6 +884,15 @@ Art. 45d *
 
 …
 
+1)
+
+Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
+620.0
+
+811.01
+
+18
+
 5 Rechtspflege, Strafbestimmungen und Einführung des
 Gesetzes *
 5.1 Rechtspflege und Strafbestimmungen
@@ -884,21 +900,7 @@ Art. 46 *
 Rechtspflege
 1
 Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und
-Gemeinden gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege2) und des Gemeindegesetzes3).
-1)
-
-2)
-3)
-
-Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0
-BSG 155.21
-BSG 170.11
-
-811.01
-
-18
-
+Gemeinden gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege1) und des Gemeindegesetzes2).
 Art. 47 *
 
 Strafbestimmungen
@@ -925,6 +927,17 @@ Art. 48 *
 1
 Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50'000 Franken erkannt
 werden.
+
+1)
+2)
+
+BSG 155.21
+BSG 170.11
+
+19
+
+811.01
+
 Art. 49
 3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
 1
@@ -941,11 +954,6 @@ entsprechend handelnden Täter gelten.
 Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Absatz 2 auf die schuldigen
 Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich
 leitenden Personen oder Liquidatoren angewendet.
-
-19
-
-811.01
-
 Art. 49a * 4 Information
 1
 Die Gerichte teilen rechtskräftige Urteile betreffend Pflichtverletzungen von
@@ -965,6 +973,10 @@ gestützt darauf erlassenen Ausführungsbestimmungen und Verfügungen erlangt wu
 
 Besitzt jemand Vermögenswerte, durch die er einen unrechtmässigen Vorteil
 erlangt hat, nicht mehr, so steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
+
+811.01
+
+20
 
 5.2 Einführungs- und Übergangsbestimmungen
 Art. 51
@@ -989,10 +1001,6 @@ Bewilligungsgesuche gemäss Artikel 29 sind innert eines Jahres seit Inkrafttret
 Fallen die Bewilligungsvoraussetzungen für eine bestehende Privatapotheke
 nach Inkrafttreten dieses Gesetzes durch die Eröffnung einer weiteren öffentlichen Apotheke weg, so ist der Arzt ebenfalls zur Weiterführung während längstens zehn Jahren berechtigt.
 
-811.01
-
-20
-
 5.3 Schlussbestimmungen
 Art. 53
 Inkrafttreten
@@ -1006,6 +1014,10 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 14. März 1865
 Art. 55 *
 
 …
+
+21
+
+811.01
 
 T1 Übergangsbestimmungen der Änderung vom 16.03.1993 *
 Art. T1-1 *
@@ -1036,10 +1048,6 @@ Bern, 16. Februar 1984
 Im Namen des Grossen Rates
 Der Präsident: Bärtschi
 Der Vizestaatsschreiber: Nuspliger
-
-21
-
-811.01
 
 RRB Nr. 4718 vom 19. Dezember 1984:
 1. Das Gesundheitsgesetz wird unter Vorbehalt von Ziffer 2 auf den 1. Januar
@@ -1544,6 +1552,8 @@ Beschluss
 13.06.2013
 13.06.2013
 09.09.2015
+23.01.2018
+23.01.2018
 
 24
 Inkrafttreten
@@ -1579,6 +1589,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2017
+01.12.2018
+01.12.2018
 
 Element
 Art. 15b Abs. 1, f
@@ -1613,6 +1625,8 @@ Art. 41e
 Art. 17c
 Art. 18
 Art. 4 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 3a
 
 Änderung
 aufgehoben
@@ -1647,6 +1661,8 @@ aufgehoben
 eingefügt
 Titel geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 10-86
@@ -1681,6 +1697,8 @@ BAG-Fundstelle
 13-89
 13-89
 16-079
+18-074
+18-074
 
 25
 
@@ -1925,6 +1943,8 @@ Art. 26
 Art. 27
 Art. 28
 Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 3a
 Art. 28 Abs. 4
 Art. 29
 Art. 30
@@ -1952,8 +1972,6 @@ Titel 3.1
 Art. 39
 Art. 39a
 Art. 39a Abs. 2
-Art. 40
-Art. 40a
 
 26
 Beschluss
@@ -1973,6 +1991,8 @@ Beschluss
 06.02.2001
 06.02.2001
 01.02.2012
+23.01.2018
+23.01.2018
 11.06.2009
 19.01.2010
 19.01.2010
@@ -2000,8 +2020,6 @@ Beschluss
 06.02.2001
 06.02.2001
 31.03.2008
-06.02.2001
-01.02.2012
 
 Inkrafttreten
 01.01.2002
@@ -2020,6 +2038,8 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2013
+01.12.2018
+01.12.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2047,8 +2067,6 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.12.2008
-01.01.2002
-01.01.2013
 
 Änderung
 geändert
@@ -2067,6 +2085,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -2094,8 +2114,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 01-83
@@ -2114,6 +2132,8 @@ BAG-Fundstelle
 01-83
 01-83
 12-47
+18-074
+18-074
 09-148, 10-44
 10-86
 10-86
@@ -2141,11 +2161,11 @@ BAG-Fundstelle
 01-83
 01-83
 08-102
-01-83
-12-47
 
 27
 Element
+Art. 40
+Art. 40a
 Art. 40b
 Art. 40c
 Titel 3.2
@@ -2181,6 +2201,8 @@ Art. T2-1
 
 811.01
 Beschluss
+06.02.2001
+01.02.2012
 01.02.2012
 06.02.2001
 01.02.2012
@@ -2215,6 +2237,8 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
+01.01.2002
+01.01.2013
 01.01.2013
 01.01.2002
 01.01.2013
@@ -2249,6 +2273,8 @@ Inkrafttreten
 01.01.2002
 
 Änderung
+geändert
+aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
@@ -2283,6 +2309,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+01-83
+12-47
 12-47
 01-83
 12-47
