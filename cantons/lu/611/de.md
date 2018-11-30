@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51957/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/51958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 611
 Verordnung
 über den Finanzausgleich
 (FAV)
-vom 3. Dezember 2002 (Stand 1. Januar 2016)
+vom 3. Dezember 2002 (Stand 1. Dezember 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
@@ -69,8 +69,7 @@ Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Au
 § 3
 
 Ressourcenpotenzial
-Bei der Berechnung des Ressourcenpotenzials werden die Nettovermögenserträge
-gemäss den Vorschriften im Anhang 6 erhoben. *
+Bei der Berechnung des Ressourcenpotenzials werden die Nettovermögenserträge gemäss den Vorschriften im Anhang 6 erhoben. *
 1
 
 2
@@ -168,8 +167,7 @@ Nr. 611
 
 f.
 die übrigen Güter- und Gemeindestrassen mit 0.
-Die Summe der gemäss Absatz 4a–f nach Strassenklassen gewichteten Längen der
-Güter- und Gemeindestrassen wird mit dem Verhältnis zwischen gewichteter und ungewichteter landwirtschaftlicher Nutzfläche gemäss Absatz 3 gewichtet. Die Beiträge werden an Gemeinden ausgerichtet, deren zweifach gewichtete Länge der Güter- und
+Die Summe der gemäss Absatz 4a–f nach Strassenklassen gewichteten Längen der Güter- und Gemeindestrassen wird mit dem Verhältnis zwischen gewichteter und ungewichteter landwirtschaftlicher Nutzfläche gemäss Absatz 3 gewichtet. Die Beiträge werden an Gemeinden ausgerichtet, deren zweifach gewichtete Länge der Güter- und
 Gemeindestrassen pro Einwohner das kantonale Mittel übersteigt. Die Anteile der einzelnen Gemeinden am Gesamtbeitrag nach Absatz 2b bemessen sich nach der positiven
 Differenz zwischen der zweifach gewichteten Länge der Güter- und Gemeindestrassen
 pro Einwohner und dem kantonalen Mittel, multipliziert mit der Bevölkerungszahl der
@@ -247,8 +245,7 @@ Viertel des für den Infrastrukturlastenausgleich zur Verfügung stehenden Betra
 Für die Berechnung der Anteile sind folgende Grundlagen massgebend: *
 a.
 die Wohngebäude mit mehr als drei Geschossen gemäss eidgenössischer Gebäude- und Wohnungsstatistik,
-b.
-die Beschäftigten der Wirtschaftssektoren 2 und 3 nach eidgenössischer Betriebszählung,
+b. * die Beschäftigten der Wirtschaftssektoren 2 und 3 gemäss eidgenössischer Statistik der Unternehmensstruktur,
 c.
 die mittlere Wohnbevölkerung gemäss Verordnung über die Bevölkerungsstatistik.
 3
@@ -349,7 +346,8 @@ f.
 Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mittel
 nach § 11 Absatz 1 des Gesetzes,
 g.
-Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den sozio-demografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes,
+Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2
+des Gesetzes,
 h. * …
 i.
 Änderung dieser Verordnung durch den Regierungsrat.
@@ -390,39 +388,30 @@ Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 § 18 *
 
 Berechnung
-Der fusionierten Gemeinde wird bei der Berechnung des Besitzstandes ein prozentualer
-Zuschlag bei der Mindestausstattung angerechnet, welcher den Verlust, bezogen auf den
-Anspruch auf Ressourcenausgleich vor der Fusion, ausgleicht. Dieser Zuschlag wird
-nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandberechtigt ist.
+Die Mindestaustattung und die einzelnen Teile des Lastenausgleichs werden für die beteiligten Gemeinden für das erste Jahr der Fusion mit und ohne Fusion berechnet. Der
+Differenzbetrag wird der fusionierten Gemeinde als voller Besitzstand nach § 23 des Gesetzes garantiert. *
 1
 
 2
 
-Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen Gefässe
-angepasst.
+Der volle Besitzstandbetrag bleibt während der Dauer der Besitzstandwahrung unverändert. *
 3
 
-Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte
-Gemeinde ein Verlust, wird der bestehende Besitzstand um den Verlust erhöht.
-
-Nr. 611
-
-9
+…*
 
 4
 
-Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte
-Gemeinde ein Gewinn, wird er vom bestehenden Besitzstand abgezogen, soweit der Besitzstand des einzelnen Ausgleichsgefässes dadurch nicht negativ wird. Ein Abzug entfällt, wenn der bestehende Besitzstand negativ ist.
+…*
+
 5
 
-Als Methodenwechsel gelten Änderungen im Finanzausgleichssystem des Kantons, die
-mit Änderungen des Gesetzes oder des zugehörigen Verordnungsrechtes beschlossen
-werden.
+…*
+
 6
 
-Geht eine Gemeinde aus mehr als einer Fusion hervor, werden die Verluste und Gewinne aus Methodenwechseln nach den Absätzen 4 und 5 auf die gemäss § 23 Absatz 2 des
-Gesetzes separat verwaltete Besitzstanddauer jeder Fusion verteilt. Die Verteilung erfolgt für jedes Ausgleichsgefäss im Verhältnis der Beiträge der einzelnen Fusionen zum
-Besitzstand.
+…*
+
+Nr. 611
 
 7 Inkrafttreten
 § 19
@@ -430,6 +419,8 @@ Besitzstand.
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+
+9
 
 10
 
@@ -456,6 +447,7 @@ Ingress
 §7
 § 8 Abs. 1
 § 8 Abs. 2
+§ 8 Abs. 2, b.
 § 8 Abs. 3
 § 8 Abs. 4
 Titel 4
@@ -477,10 +469,20 @@ Titel 5a.2
 § 17
 Titel 6
 § 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 18 Abs. 6
 Anhang 1
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 4
+Anhang 4
+Anhang 5
 Anhang 5
 Anhang 6
 Anhang 6
@@ -505,6 +507,7 @@ Beschlussdatum
 07.02.2012
 07.02.2012
 07.02.2012
+06.11.2018
 18.03.2008
 07.02.2012
 23.05.2014
@@ -526,11 +529,21 @@ Beschlussdatum
 07.02.2012
 07.02.2012
 07.02.2012
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
 07.02.2012
 07.02.2012
+06.11.2018
 07.02.2012
+06.11.2018
 07.02.2012
+06.11.2018
 07.02.2012
+06.11.2018
 07.02.2012
 07.04.2014
 
@@ -554,6 +567,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.12.2018
 01.01.2009
 01.01.2013
 01.06.2014
@@ -575,11 +589,21 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.01.2013
 01.01.2013
+01.12.2018
 01.01.2013
+01.12.2018
 01.01.2013
+01.12.2018
 01.01.2013
+01.12.2018
 01.01.2013
 01.07.2014
 
@@ -610,12 +634,13 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -624,6 +649,16 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -652,6 +687,7 @@ G 2012 17
 G 2012 17
 G 2012 17
 G 2012 17
+G 2018-068
 G 2008 124
 G 2012 17
 G 2014 265
@@ -673,11 +709,21 @@ G 2012.17
 G 2012 17
 G 2012 17
 G 2012 17
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
 G 2012 17
 G 2012 17
+G 2018-068
 G 2012 17
+G 2018-068
 G 2012 17
+G 2018-068
 G 2012 17
+G 2018-068
 G 2012 17
 G 2014 181
 
@@ -734,6 +780,17 @@ Beschlussdatum
 24.11.2015
 24.11.2015
 24.11.2015
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
 
 Inkrafttreten
 01.01.2003
@@ -783,6 +840,17 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Erlass
@@ -832,6 +900,17 @@ Titel 4.2
 § 11 Abs. 1, a.
 § 11 Abs. 1, b.
 § 11 Abs. 2
+§ 8 Abs. 2, b.
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 18 Abs. 6
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
 
 Änderung
 Erstfassung
@@ -881,6 +960,17 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2002 558
@@ -930,6 +1020,17 @@ G 2015 341
 G 2015 341
 G 2015 341
 G 2015 341
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
+G 2018-068
 
 Nr. 611-A1
 
@@ -973,1115 +1074,831 @@ MAi
 Mindestausstattung der
 Gemeinde i in Prozent
 
-Nr. 611-A2
-
-1
 Anhang 2
-(Stand 01.01.2013)
-
 Topografischer Lastenausgleich (§ 5)
+𝑛
+𝑀𝑊𝐵
+𝑇𝑍
+𝐻𝑍
+𝐵𝑍1
+𝐵𝑍2
+𝐵𝑍3
+𝐵𝑍4
+𝐿𝐹
 
-n
+𝐺𝐿𝐹
+
+𝐺𝐿𝐹𝐷
+
+𝐺𝐿𝐹𝐷
+
+𝑀𝐺𝐿𝐹
+𝐿1
+𝑊1
+𝐿2
+𝑊2
+𝐺1
+𝐹𝐺
+𝐺𝑆
+
+𝐺𝑆𝐷
+
+𝐺𝑆𝐷
+
+(Stand 01.12.2018)
 
 = Anzahl Gemeinden
-
-MWBiBJ–3
-
+mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ
 =
-
-mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ (gemäss Verordnung über die Bevölkerungsstatistik)
-
-TZi
-
-=
-
+(gemäss Verordnung über die Bevölkerungsstatistik)
 landwirtschaftlich genutzte Fläche in der Talzone der Gemeinde i
-(gemäss landwirtschaftlichem Produktionskataster)
-
-HZi
-
 =
-
+(gemäss landwirtschaftlichem Produktionskataster)
 landwirtschaftlich genutzte Fläche in der Hügelzone der Gemeinde i
-(gemäss landwirtschaftlichem Produktionskataster)
-
-BZ1i
-
 =
-
+(gemäss landwirtschaftlichem Produktionskataster)
 landwirtschaftlich genutzte Fläche in der Bergzone 1 der Gemeinde i
-(gemäss landwirtschaftlichem Produktionskataster)
-
-BZ2i
-
 =
-
+(gemäss landwirtschaftlichem Produktionskataster)
 landwirtschaftlich genutzte Fläche in der Bergzone 2 der Gemeinde i
-(gemäss landwirtschaftlichem Produktionskataster)
-
-BZ3i
-
 =
-
+(gemäss landwirtschaftlichem Produktionskataster)
 landwirtschaftlich genutzte Fläche in der Bergzone 3 der Gemeinde i
-(gemäss landwirtschaftlichem Produktionskataster)
-
-BZ4i
-
 =
-
-landwirtschaftlich genutzte Fläche in der Bergzone 4 der Gemeinde i
 (gemäss landwirtschaftlichem Produktionskataster)
-
-LFi
-
-= Total landwirtschaftlich genutzte Fläche ungewichtet in der Gemeinde i
+landwirtschaftlich genutzte Fläche in der Bergzone 4 der Gemeinde i
+=
+(gemäss landwirtschaftlichem Produktionskataster)
+= 𝑇𝑍 + 𝐻𝑍 + 𝐵𝑍1 + 𝐵𝑍2 + 𝐵𝑍3 + 𝐵𝑍4
+Total landwirtschaftlich genutzte Fläche ungewichtet in der Gemeinde i
 (ohne Sömmerungsgebiet; gemäss landwirtschaftlichem Produktionskataster)
-
-GLFi
-
-= BZ4i  1,775
+= 𝐻𝑍 ∗ 1.5 + 𝐵𝑍1 ∗ 1.7 + 𝐵𝑍2 ∗ 1.725 + 𝐵𝑍3 ∗ 1.75 + 𝐵𝑍4 ∗ 1.775
 Total landwirtschaftlich genutzte Fläche gewichtet in der Gemeinde i
 (ohne Sömmerungsgebiet; gemäss landwirtschaftlichem Produktionskataster)
-
-TZi + HZi + BZ1i + BZ2i + BZ3i + BZ4i
-
-HZi  1,5 + BZ1i  1,7 + BZ2i  1,725 + BZ3i  1,75 +
-
-GLFDi
-
-GLFi
+gewichtete landwirtschaftlich
+𝐺𝐿𝐹
 =
-MWBiBJ–3
-n
-
-GLFD
-
-=
-
-⌺GLFi
-i=1
-n
-
-⌺MWBiBJ–3
-i=1
-
-gewichtete landwirtschaftlich genutzte Fläche
-=
-pro Einwohner/in
+= genutzte Fläche pro Einwohner/in
+𝑀𝑊𝐵
 in der Gemeinde i
-gewichtete landwirtschaftlich genutzte Fläche
+gewichtete landwirtschaftlich
+∑ 𝐺𝐿𝐹
 =
-pro Einwohner/in
+= genutzte Fläche pro Einwohner/in
+∑ 𝑀𝑊𝐵
 im Kantonsmittel
-
-2
-
-Nr. 611-A2
-
-共GLFDi – GLFD兲  MWBiBJ–3
-MGLFi
-
-=
-
-wenn
-sonst
-
-GLFDi  GLFD
-0
-
 für den topografischen
-Lastenausgleich mass= gebende gewichtete landwirtschaftlich genutzte Fläche
-in der Gemeinde i
-
-L1i
-
+= 𝐺𝐿𝐹𝐷 − 𝐺𝐿𝐹𝐷 ∗ 𝑀𝑊𝐵
+Lastenausgleich massgebende
+=
+wenn 𝐺𝐿𝐹𝐷 > 𝐺𝐿𝐹𝐷
+gewichtete landwirtschaftlich
+sonst 0
+genutzte Fläche in der Gemeinde i
 = Länge der Güterstrassen Landwirtschaft 1. Klasse in der Gemeinde i
-
-W1i
-
 = Länge der Güterstrassen Waldwirtschaft 1. Klasse in der Gemeinde i
-
-L2i
-
 = Länge der Güterstrassen Landwirtschaft 2. Klasse in der Gemeinde i
-
-W2i
-
 = Länge der Güterstrassen Waldwirtschaft 2. Klasse in der Gemeinde i
-
-G1i
-
 = Länge der Gemeindestrassen 1. Klasse in der Gemeinde i
-
-FGi
-
+Verhältnis zwischen gewichteter und
+𝐺𝐿𝐹
+ungewichteter landwirtschaftlich
 =
-
-GSi
-
 =
-
-GLFi
-LFi
-
-Verhältnis zwischen gewichteter und ungewichteter
-= landwirtschaftlich genutzter
-Fläche der Gemeinde i
+genutzter Fläche der Gemeinde i
+𝐿𝐹
 (Flächengewicht)
-
-[(L1i + L2i +G1i ) + 0,1  (W1i +W2i)]  FGi
-Summe der zweifach gewichteten Längen der Güterstrassen 1. und 2. Klasse
-und der Gemeindestrassen 1. Klasse in der Gemeinde i
-
-GSDi
-
+= ⌊(𝐿1 + 𝐿2 + 𝐺1 ) + 0.1 ∗ (𝑊1 + 𝑊2 )⌋ ∗ 𝐹𝐺
+Summe der zweifach gewichteten Längen der Güterstrassen 1. und 2. Klasse und
+der Gemeindestrassen 1. Klasse in der Gemeinde i
+zweifach gewichtete Länge der Güter𝐺𝑆
 =
-
-GSi
-MWBiBJ–3
-n
-
-GSD
-
-=
-
-GSi
-⌺
-i=1
-n
-
-⌺MWBiBJ–3
-i=1
-共GSDi – GSD兲  MWBiBJ–3
-MGSi
-
-=
-
-wenn
-sonst
-
-GSDi  GSD
-0
-
-=
-
-zweifach gewichtete Länge
-der Güter- und Gemeindestrassen pro Einwohner/in
+= und Gemeindestrassen pro Einwohner/in
+𝑀𝑊𝐵
 in der Gemeinde i
-
-zweifach gewichtete Länge
-der Güter- und Gemeinde= strassen pro Einwohner/in
-für die Gemeinden insgesamt
-für den topografischen
-Lastenausgleich massgebende
-= zweifach gewichtete Länge
-der Güter- und Gemeindestrassen der Gemeinde i
-
-Nr. 611-A2
-
-3
-
-GWi
-
-= Länge der Fliessgewässer in der Gemeinde i
-
-GWDi
-
+zweifach gewichtete Länge der Güter∑ 𝐺𝑆
 =
-
-Länge der Fliessgewässer
-= pro Einwohner/in
-in der Gemeinde i
-
-GWi
-MWBiBJ–3
-n
-
-GWD
-
-=
-
-GWi
-⌺
-i=1
-n
-
-⌺MWBiBJ–3
-
-Länge der Fliessgewässer
-= pro Einwohner/in
+= und Gemeindestrassen pro Einwohner/in
+∑ 𝑀𝑊𝐵
 für die Gemeinden insgesamt
 
-i=1
+𝑀𝐺𝑆
 
-共GWDi – 1,5  GWD兲  MWBiBJ–3
-MGWi
+=
 
-= wenn GWDi  1,5  GWD
-sonst
+𝐺𝑊
 
-TLA
+=
 
-0
+𝐺𝑊𝐷
 
-= 0,5  TLA
+=
 
-TLAFi
+𝐺𝑊𝐷
 
-= TLAF 
+=
 
-gesprochener Kredit in Franken für jenen Teil des topografischen Lastenausgleichs,
-= der im Bezugsjahr BJ nach
-der gewichteten landwirtschaftlich genutzten Fläche
-zu verteilen ist
+𝑀𝐺𝑊
 
-MGLFi
-n
+=
 
-MGLFi
-⌺
-i=1
+𝑇𝐿𝐴
 
-TLASi
+=
 
+𝐵𝑆𝑇𝐿𝐴
+
+=
+
+𝐵𝑆𝑇𝐿𝐴
+
+=
+
+für den topografischen Lastenausgleich
+massgebende zweifach gewichtete
+=
+wenn 𝐺𝑆𝐷 > 𝐺𝑆𝐷
+Länge der Güter- und
+sonst 0
+Gemeindestrassen der Gemeinde i
+Länge der Fliessgewässer in der Gemeinde i
+𝐺𝑊
+Länge der Fliessgewässer pro
+=
+Einwohner/in in der Gemeinde i
+𝑀𝑊𝐵
+Länge der Fliessgewässer pro
+∑ 𝐺𝑊
+= Einwohner/in für die Gemeinden
+∑ 𝑀𝑊𝐵
+insgesamt
 für den topografischen
+𝐺𝑊𝐷 − 1.5 ∗ 𝐺𝑊𝐷 ∗ 𝑀𝑊𝐵
 Lastenausgleich massgebende
-gewichtete Länge der Fliessgewässer der Gemeinde i
-
-= Gesamtdotierung topografischer Lastenausgleich in Franken im Bezugsjahr BJ
+=
+wenn 𝐺𝑊𝐷 > 1.5 ∗ 𝐺𝑊𝐷
+gewichtete Länge der
+sonst 0
+Fliessgewässer der Gemeinde i
+Gesamtdotierung topografischer Lastenausgleich in Franken im Bezugsjahr BJ
 (für die Gemeinden insgesamt)
+Besitzstandwahrung der Gemeinde i im topografischen Lastenausgleich
+𝐺𝑆𝐷 − 𝐺𝑆𝐷 ∗ 𝑀𝑊𝐵
 
-TLAF
+𝐵𝑆𝑇𝐿𝐴
 
-TLAS
+𝑇𝐿𝐴𝐹
+
+= 0.5 ∗ (𝑇𝐿𝐴 − 𝐵𝑆𝑇𝐿𝐴)
+
+𝑇𝐿𝐴𝐹
+
+= 𝑇𝐿𝐴𝐹 ∗
+
+𝑇𝐿𝐴𝑆
+
+= 0.4 ∗ (𝑇𝐿𝐴 − 𝐵𝑆𝑇𝐿𝐴)
+
+𝑇𝐿𝐴𝑆
+
+= 𝑇𝐿𝐴𝑆 ∗
+
+𝑇𝐿𝐴𝐺
+
+= 0.1 ∗ (𝑇𝐿𝐴 − 𝐵𝑆𝑇𝐿𝐴)
+
+𝑇𝐿𝐴𝐺
+
+= 𝑇𝐿𝐴𝐺 ∗
+
+𝑇𝐿𝐴
+
+=
+
+𝑀𝐺𝐿𝐹
+∑ 𝑀𝐺𝐿𝐹
+
+𝑀𝐺𝑆
+∑ 𝑀𝐺𝑆
+
+𝑀𝐺𝑊
+∑ 𝑀𝐺𝑊
 
 =
 
 =
 
-topografischer Lastenausgleich nach der gewichteten
-landwirtschaftlich genutzten
+=
+
+=
+
+=
+
+=
+
+=
+
+Summe aller Besitzstandwahrungen im
+topografischen Lastenausgleich
+gesprochener Kredit in Franken für jenen
+Teil des topografischen Lastenausgleichs,
+der im Bezugsjahr BJ nach der gewichteten
+landwirtschaftlich genutzten Fläche zu
+verteilen ist
+topografischer Lastenausgleich nach der
+gewichteten landwirtschaftlich genutzten
 Fläche der Gemeinde i
-
-= 0,4  TLA
-
-gesprochener Kredit in Franken für jenen Teil des topografischen Lastenausgleichs,
-= der im Bezugsjahr nach der
-gewichteten Länge der
-Güter- und Gemeindestrassen zu verteilen ist
-
-= TLAS 
-
-topografischer Lastenausgleich nach der gewichteten
-= Länge der Güter- und
-Gemeindestrassen der
+gesprochener Kredit in Franken für jenen
+Teil des topografischen Lastenausgleichs,
+der im Bezugsjahr nach der gewichteten
+Länge der Güter- und Gemeindestrassen zu
+verteilen ist
+topografischer Lastenausgleich nach der
+gewichteten Länge der Güter- und
+Gemeindestrassen der Gemeinde i
+gesprochener Kredit in Franken für jenen
+Teil des topografischen Lastenausgleichs,
+der im Bezugsjahr nach der gewichteten
+Länge der Fliessgewässer zu verteilen ist
+topografischer Lastenausgleich nach der
+gewichteten Länge der Fliessgewässer der
 Gemeinde i
 
-MGSi
-n
-
-MGSi
-⌺
-i=1
-
-4
-
-TLAG
-
-TLAGi
-
-Nr. 611-A2
-gesprochener Kredit
-in Franken für jenen Teil
-des topografischen Lasten= ausgleichs, der im Bezugsjahr nach der gewichteten
-Länge der Fliessgewässer
-zu verteilen ist
-
-= 0,1  TLA
-
-= TLAG 
-
-MGWi
-n
-
-MGWi
-⌺
-i=1
-TLAi
-
-= TLAFi + TLASi + TLAGi
-
-topografischer Lastenausgleich nach der gewichteten
-=
-Länge der Fliessgewässer
-der Gemeinde i
-
-=
-
+𝑇𝐿𝐴𝐹 + 𝑇𝐿𝐴𝑆 + 𝑇𝐿𝐴𝐺 + 𝐵𝑆𝑇𝐿𝐴
 topografischer Lastenausgleich für die Gemeinde i
 
-Nr. 611-A3
-
-1
-Anhang3
-(Stand 01.01.2013)
+Anhang 3
 
 Bildungslastenausgleich (§ 6)
+𝑛
+𝑆𝑊𝐵
 
-n
+(Stand 01.12.2018)
 
 = Anzahl Gemeinden
-
-SWBi
-
 =
 
-共
-
-5
-
-兲
-
-1
-SWBiBJ–j
-⌺
+1
+∗
 3
-j=3
+
+𝑆𝑊𝐵
 
 ständige Wohnbevölkerung der Gemeinde i am Jahresende im Durchschnitt
 des fünften bis dritten Jahres vor dem Bezugsjahr BJ (gemäss Verordnung
 über die Bevölkerungsstatistik)
-
-SCHi
-
-=
-
-共
-
-4
-
-兲
-
-1
-SCHiBJ–j
-⌺
-3
-j=2
-
-Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort
-in der Gemeinde i und Besuch einer öffentlichen Schule im Kanton Luzern
-am Stichtag der eidgenössischen Schülerinnen- und Schülerzählung
-im Durchschnitt des vierten bis zweiten Jahres vor dem Bezugsjahr BJ
-
-SCHAKi
+𝑆𝐶𝐻
 
 =
-
-共
-
-5
-
-兲
-
-1
-SCHAKiBJ–j
-⌺
-3
-j=3
-
-Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort
-in der Gemeinde i und Besuch einer öffentlichen Schule ausserhalb
-des Kantons Luzern im Durchschnitt der Schuljahre mit Beginn drei, vier
-und fünf Jahre vor dem Bezugsjahr BJ gemäss Abrechnung der Regionalen
-Schulabkommen Nordwestschweiz und Zentralschweiz
-
-RIi
-
-= Ressourcenindex der Gemeinde i im Durchschnitt des fünften bis dritten
-Jahres vor dem Bezugsjahr BJ
-
-SINTi
-
-=
-
-SCHi + SCHAKi
- 100
-SWBi
-
-= Schülerintensität
-der Gemeinde i
-
-n
-
-SINT
-
-=
-
-⌺ (SCHi + SCHAKi)
-i=i
-n
-
-⌺SWBi
-
- 100
-
-= Schülerintensität
-im Kantonsmittel
-
-i=i
-
-SINTIi
-
-=
-
-SINTi
- 100
-SINT
-
-= Index der Schülerintensität
-der Gemeinde i
-
-2
-
-Nr. 611-A3
-
-BGi
 
 1
-= SWBi  SINTIi 
-100
-
-BBi
-
-=
-
-mit dem Index der Schülerintensität gewichtete ständige
-=
-Wohnbevölkerung der
-Gemeinde i
-
-BGi – SWBi
-RIi  90 und SINTIi  100
-
-=
-
-wenn
-
-ausgleichsberechtigte
-
-=
-
-共BGi – SWBi兲  共1 – 共RIi – 90兲 / 10兲 = Wohnbevölkerung für
-wenn
-
-=
-
-90  RIi  100 und SINTIi  100
-
-0
-wenn
-
-RIi  100 oder SINTIi  100
-
-Bildungslastenausgleich
-der Gemeinde i
-
-=
-
-BLA
-
-= Gesamtdotierung Bildungslastenausgleich in Franken im Bezugsjahr BJ
-(für die Gemeinden insgesamt)
-
-BLAi
-
-= BLA 
-
-BBi
-
-= Bildungslastenausgleich
-für die Gemeinde i
-
-n
-
-⌺BBi
-
-i=1
-
-Für die Berechnung des Bildungslastenausgleichs gemäss § 6 Absatz 2 der Verordnung
-über den Finanzausgleich werden folgende Schülerinnen und Schüler in öffentlichen Schulen
-(innerkantonal oder ausserkantonal) mit Wohnort im Kanton Luzern berücksichtigt:
-Schulstufen/Schultypen
-
-Selektion
-
-Kindergarten
-
-alle Klassen (Vollzeit und Teilzeit)
-
-Basisstufe
-
-alle Klassen
-
-Primarschule Regelklassen
-
-alle Klassen (1. bis 6.)
-
-Kleinklassen A, B, C
-
-alle Klassen
-
-Aufnahmeklassen Primar
-
-alle Klassen
-
-Langzeitgymnasium/Sekundarstufe I
-
-1. bis 3. Klassen
-
-Kurzzeitgymnasium
-
-Lernende, die von der 2. Klasse der
-Sekundarschule Niveau A oder des
-Langzeitgymnasiums in die 1. Klasse
-des Kurzzeitgymnasiums eintreten
-
-Nr. 611-A3
-
+∗
 3
 
+𝑆𝐶𝐻
+
+Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der
+Gemeinde i und Besuch einer öffentlichen Schule im Kanton Luzern am
+Stichtag der eidgenössischen Statistik der Lernenden im Durchschnitt des
+vierten bis zweiten Jahres vor dem Bezugsjahr BJ
+𝑆𝐶𝐻𝐴𝐾
+
+𝑅𝐼
+𝑆𝐼𝑁𝑇
+𝑆𝐼𝑁𝑇
+𝑆𝐼𝑁𝑇𝐼
+
+𝐵𝐺
+
+𝐵𝐵
+
+𝐵𝐿𝐴
+𝐵𝑆𝐵𝐿𝐴
+𝐵𝑆𝐵𝐿𝐴
+
+=
+
+1
+∗
+3
+
+𝑆𝐶𝐻𝐴𝐾
+
+Anzahl Schüler/innen in der obligatorischen Schulpflicht mit Wohnort in der
+Gemeinde i und Besuch einer öffentlichen Schule ausserhalb des Kantons
+Luzern im Durchschnitt der Schuljahre mit Beginn drei, vier und fünf Jahre vor
+dem Bezugsjahr BJ gemäss Abrechnung der Regionalen Schulabkommen
+Nordwestschweiz und Zentralschweiz
+Ressourcenindex der Gemeinde i im Durchschnitt des fünften bis dritten
+=
+Jahres vor dem Bezugsjahr BJ
+𝑆𝐶𝐻 + 𝑆𝐶𝐻𝐴𝐾
+Schülerintensität der
+∗ 100
+=
+=
+Gemeinde i
+𝑆𝑊𝐵
+∑ (𝑆𝐶𝐻 + 𝑆𝐶𝐻𝐴𝐾 )
+Schülerintensität im
+=
+=
+∗ 100
+Kantonsmittel
+∑ 𝑆𝑊𝐵
+𝑆𝐼𝑁𝑇
+Index der Schülerintensität
+=
+∗ 100
+=
+der Gemeinde i
+𝑆𝐼𝑁𝑇
+mit dem Index der
+1
+Schülerintensität gewichtete
+=
+= 𝑆𝑊𝐵 ∗ 𝑆𝐼𝑁𝑇𝐼 ∗
+ständige Wohnbevölkerung
+100
+der Gemeinde i
+𝐵𝐺 − 𝑆𝑊𝐵
+= ausgleichsberechtigte
+=
+wenn 𝑅𝐼 ≤ 90 und 𝑆𝐼𝑁𝑇𝐼 > 100
+Wohnbevölkerung für
+(𝐵𝐺 − 𝑆𝑊𝐵 ) ∗ (1 − (𝑅𝐼 − 90)/10)
+=
+= Bildungslastenausgleich
+wenn 90 < 𝑅𝐼 < 100 und 𝑆𝐼𝑁𝑇𝐼 > 100
+der Gemeinde i
+= sonst 0
+=
+Gesamtdotierung Bildungslastenausgleich in Franken im Bezugsjahr BJ
+=
+(für die Gemeinden insgesamt)
+= Besitzstandwahrung der Gemeinde i im Bildungslastenausgleich
+Summe aller
+=
+= Besitzstandwahrungen im
+𝐵𝑆𝐵𝐿𝐴
+Bildungslastenausgleich
+
+𝐵𝐿𝐴
+
+= (𝐵𝐿𝐴 − 𝐵𝑆𝐵𝐿𝐴) ∗
+
+𝐵𝐵
++ 𝐵𝑆𝐵𝐿𝐴
+∑ 𝐵𝐵
+
+Bildungslastenausgleich für die Gemeinde i
+Der Wohnort der Schülerinnen und Schüler entspricht in der Regel dem zivilrechtlichen
+Wohnsitz. Bei Pflegekindverhältnissen oder bei Heimaufenthalten ist gemäss § 5 der
+Verordnung zum Gesetz über die Volksschulbildung die Aufenthaltsgemeinde der
+Schülerin/des Schülers massgebend. Bei internem Sonderschulbesuch (Internat) gilt der
+zivilrechtliche Wohnsitz.
+Für die Berechnung des Bildungslastenausgleichs werden folgende Schüler/innen in
+öffentlichen Schulen (innerkantonal oder ausserkantonal) mit Wohnort im Kanton Luzern
+berücksichtigt:
 Schulstufen/Schultypen
+Kindergarten
+Basisstufe
+Primarschule Regelklassen
+Aufnahmeklassen Primar
+Langzeitgymnasium/Sekundarstufe I
+Kurzzeitgymnasium
 
-Selektion
-
-Sekundarschule Niveau A, B, C und D
-
-alle Klassen (1. bis 3.)
-
+Sekundarschule Niveau A, B und C
 Integrierte Sekundarschule
-
-alle Klassen (1. bis 3.)
-
 Aufnahmeklassen Sekundarstufe I
-
-alle Klassen
-
-Integrationskurs Ausländerinnen und Ausländer
-
-alle Klassen
-
-Heilpädagogischer Kindergarten,
-Sprachheil-Kindergarten, Sprachheilklasse
-
-alle Klassen
-
 Sonderschulen
-
-alle Klassen
-
 Time-out-Klassen
 
+Selektion
+alle Klassen
+alle Klassen
+alle Klassen (1. bis 6.)
+alle Klassen
+1. bis 3. Klassen, ohne Lernende, die das 3. Jahr
+des Langzeitgymnasiums repetieren
+Lernende, die von der 2. Klasse der
+Sekundarschule Niveau A oder des
+Langzeitgymnasiums in die erste Klasse des
+Kurzzeitgymnasiums eintreten
+alle Klassen (1. bis 3.)
+alle Klassen (1. bis 3.)
+alle Klassen
+alle Klassen der obligatorischen Schulzeit
 Lernende, die nicht in einer Regelschule
 angemeldet und erfasst sind
 
-Schülerinnen und Schüler in privaten Schulen auf allen Stufen werden nur dann berücksichtigt,
-wenn ein zum Stichtag der eidgenössischen Lernendenstatistik gültiger Entscheid der Dienststelle Volksschulbildung über die Schulung in einer privaten Schule vorliegt.
+Schülerinnen und Schüler in privaten Schulen auf allen Stufen werden nur dann
+berücksichtigt, wenn ein zum Stichtag der eidgenössischen Lernendenstatistik gültiger
+Entscheid der Dienststelle Volksschulbildung über die Schulung in einer privaten Schule oder
+eine entsprechende kantonale Leistungsvereinbarung mit der Schule vorliegt.
 
-Nr. 611-A4
-
-1
-Anhang 4
-(Stand 01.01.2013)
+Anhang 4
 
 Lasten aus der Bevölkerungszusammensetzung (§ 7)
+𝑛
+𝑀𝑊𝐵
+𝑃80
 
-n
+𝐴𝑃80
+
+𝐴𝑃80
+𝐴𝑃80𝐼
+𝐵𝐺𝐻
+
+(Stand 01.12.2018)
 
 = Anzahl Gemeinden
-
-MWBiBJ–3
-
+mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem
 =
-
-P80 iBJ–3
-
+Bezugsjahr BJ (gemäss Verordnung über die Bevölkerungsstatistik)
+Anzahl Personen im Alter von 80 und mehr Jahren (in der Folge:
+= Hochbetagte) in der Gemeinde i am Ende des dritten Jahres vor dem
+Bezugsjahr BJ (gemäss Verordnung über die Bevölkerungsstatistik)
+Anteil der Hochbetagten an der
+𝑃80
+mittleren Wohnbevölkerung in der
+∗ 100
 =
-
-AP80 i
-
-P80iBJ–3  100
 =
-MWBiBJ–3
-
-mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ (gemäss Verordnung über die Bevölkerungsstatistik)
-Anzahl Personen im Alter von 80 und mehr Jahren (in der Folge: Hochbetagte)
-in der Gemeinde i am Ende des dritten Jahres vor dem Bezugsjahr BJ
-(gemäss Verordnung über die Bevölkerungsstatistik)
-Anteil der Hochbetagten
-an der mittleren Wohn= bevölkerung in der Gemeinde i
-im dritten Jahr vor dem
+Gemeinde i im dritten Jahr vor dem
+𝑀𝑊𝐵
 Bezugsjahr BJ in Prozent
-
-n
-
-AP80
-
-AP80Ii
-
+Anteil der Hochbetagten an der
+∑ 𝑃80
+mittleren Wohnbevölkerung im
+∗ 100
 =
-
 =
-
-⌺i MWBiBJ–3
-
-Anteil der Hochbetagten
-an der mittleren Wohnbevöl= kerung im dritten Jahr
-vor dem Bezugsjahr BJ
+dritten Jahr vor dem Bezugsjahr BJ
+∑ 𝑀𝑊𝐵
 im Kantonsmittel in Prozent
-
-AP80i  100
-AP80
-
-Index Anteil der Hochbetag= ten der Gemeinde i
-(Kantonsmittel = 100)
-
-⌺i P80iBJ–3
-n
-
-BJ–3
-
-i
-
- 100
-
-AP80Ii  1
+𝐴𝑃80
+Index Anteil der Hochbetagten der
+=
+=
+∗ 100
+Gemeinde i (Kantonsmittel = 100)
+𝐴𝑃80
+mit dem Index des Anteils der
+1
+=
+= 𝑀𝑊𝐵
+Hochbetagten gewichtete mittlere
+∗ 𝐴𝑃80𝐼 ∗
 100
+Wohnbevölkerung der Gemeinde i
 
-BGHi
+𝐵𝐵𝐻
 
-= MWB
-
-BBHi
-
-BGHi – MWBiBJ–3
-= wenn AP80Ii  100
+𝐵𝐺𝐻 − 𝑀𝑊𝐵
+= wenn 𝐴𝑃80𝐼 > 100
 sonst 0
 
-MWBi
+𝑀𝑊𝐵
 
 =
 
-共
+1
+∗
+3
 
-5
-
-mit dem Index des Anteils
-der Hochbetagten gewichtete
-=
-mittlere Wohnbevölkerung
-der Gemeinde i
-ausgleichsberechtigte Wohnbevölkerung der Gemeinde i
-=
-für Soziallastenausgleich
+ausgleichsberechtigte
+Wohnbevölkerung der Gemeinde i
+= für Soziallastenausgleich
 Hochbetagte
 
-兲
+𝑀𝑊𝐵
 
-1
-MWBiBJ–j
-⌺
-3
-j=3
-
-mittlere Wohnbevölkerung der Gemeinde i im Durchschnitt des fünften
-bis dritten Jahres vor dem Bezugsjahr BJ (gemäss Verordnung über die
+mittlere Wohnbevölkerung der Gemeinde i im Durchschnitt des fünften bis
+dritten Jahres vor dem Bezugsjahr BJ (gemäss Verordnung über die
 Bevölkerungsstatistik)
+𝑆𝐻
 
-2
+𝐴𝑆𝐻
 
-Nr. 611-A4
-BJ–j
-
-SHi
+𝐴𝑆𝐻
 
 =
 
-BJ–j
+1
+∗
+3
 
-AnzPersk  Dauerk
-1 5
-⌺⌺k
-3 j=3
-FaktorkBJ–j  12
+𝐴𝑛𝑧𝑃𝑒𝑟𝑠
 
-Anzahl Personen im Alter von unter 65 Jahren in der Gemeinde i, die durch
-Sozialhilfe unterstützt werden, gemäss Schweizerischer Sozialhilfestatistik
-(exkl. Flüchtlinge), im Durchschnitt des fünften bis dritten Jahres vor dem
-Bezugsjahr BJ und gewichtet mit der Haushaltsgrösse und der Bezugsdauer;
-wobei AnzPers als Anzahl Personen im durch Sozialhilfe unterstützten Haushalt k, Dauer als Bezugsdauer der Sozialhilfe im Referenzjahr in Monaten
-und Faktor als Umrechnungsfaktor für die Gewichtung nach Haushaltsgrösse
-gemäss Skos definiert sind.
+∗ 𝐷𝑎𝑢𝑒𝑟
 
-ASHi
-
-=
-
+𝐹𝑎𝑘𝑡𝑜𝑟
+∗ 12
+Anzahl Personen im Alter von unter 65 Jahren in der Gemeinde i, die
+durch Sozialhilfe unterstützt werden, gemäss Schweizerischer
+Sozialhilfestatistik (exkl. Flüchtlinge), im Durchschnitt des fünften bis
+dritten Jahres vor dem Bezugsjahr BJ und gewichtet mit der
+Haushaltsgrösse und der Bezugsdauer; wobei AnzPers als Anzahl
+Personen im durch Sozialhilfe unterstützten Haushalt k, Dauer als
+Bezugsdauer der Sozialhilfe im Referenzjahr in Monaten und Faktor als
+Umrechnungsfaktor für die Gewichtung nach Haushaltgrösse gemäss
+Skos definiert sind.
 Anteil der durch Sozialhilfe
-unterstützten Personen
-an der mittleren Wohn=
-bevölkerung im dritten Jahr
-vor dem Bezugsjahr BJ
+unterstützten Personen an der
+𝑆𝐻
+∗ 100
+= mittleren Wohnbevölkerung im
+=
+𝑀𝑊𝐵
+dritten Jahr vor dem Bezugsjahr BJ
 in der Gemeinde i in Prozent
-
-SHi
- 100
-MWBi
-
 Anteil der durch Sozialhilfe
-unterstützten Personen
-an der mittleren Wohn=
-bevölkerung im dritten Jahr
-vor dem Bezugsjahr BJ
-im Kantonsmittel in Prozent
+∑ 𝑆𝐻
+=
+= unterstützten Personen an der
+∗ 100
+∑ 𝑀𝑊𝐵
+mittleren Wohnbevölkerung im
 
-n
+𝐴𝑆𝐻
 
-ASH
+𝐴𝑆𝐻𝐼
 
 =
 
-⌺i SHi
-n
+𝐵𝐺𝑆
 
- 100
+= 𝑀𝑊𝐵 ∗ 𝐴𝑆𝐻𝐼 ∗
 
-⌺i MWBi
-ASHi
- 100
+𝐵𝐵𝑆
+
 =
-ASH
 
-Index Anteil der durch
-Sozialhilfe unterstützten
-=
-Personen in der Gemeinde i
-(Kantonsmittel = 100)
+𝐴𝑆𝐻
 
-BGSi
-
-= MWBi  ASHIi 
-
-mit dem Index des Anteils
-der durch Sozialhilfe unter= stützten Personen gewichtete
-mittlere Wohnbevölkerung
-der Gemeinde i
-
-BBSi
-
-= BGSi – MWB i
-
-ASHIi
-
-ASHIi  100
-sonst 0
-
-wenn
-
+∗ 100
 1
 100
 
+𝐵𝐺𝑆 − 𝑀𝑊𝐵
+
+wenn 𝐴𝑆𝐻𝐼 > 100
+sonst 0
+𝑆𝐿𝐴
+
+dritten Jahr vor dem Bezugsjahr BJ
+im Kantonsmittel in Prozent
+Index Anteil der durch Sozialhilfe
+= unterstützten Personen in der
+Gemeinde i (Kantonsmittel = 100)
+mit dem Index des Anteils der durch
+Sozialhilfe unterstützten Personen
+= gewichtete mittlere
+Wohnbevölkerung der Gemeinde i
+ausgleichsberechtigte
+= Wohnbevölkerung der Gemeinde i
+für Soziallastenausgleich Sozialhilfe
+
+Gesamtdotierung Soziallastenausgleich in Franken im Bezugsjahr
+
+= BJ
+
+(für die Gemeinden insgesamt)
+𝐵𝑆𝑆𝐿𝐴
+
+= Besitzstandwahrung der Gemeinde i im Soziallastenausgleich
+
+𝐵𝑆𝑆𝐿𝐴
+
 =
 
-ausgleichsberechtigte Wohnbevölkerung der Gemeinde i
-für Soziallastenausgleich
-Sozialhilfe
+𝑆𝐿𝐴
 
-Nr. 611-A4
-
-3
-
-SLA
-
-= Gesamtdotierung Soziallastenausgleich in Franken im Bezugsjahr BJ
-(für die Gemeinden insgesamt)
-
-SLAi
-
-= SLA 
-
-(
-
-BBHi
+Summe aller Besitzstandwahrungen
+im Soziallastenausgleich
 2
-
-n
-3
-
-⌺BBHi
-
-i=1
-
-+
-
-BBSi
+𝐵𝐵𝐻
 1
-
-n
-3
+𝐵𝐵𝑆
+= (𝑆𝐿𝐴 − 𝐵𝑆𝑆𝐿𝐴) ∗
+∗
++ ∗
++ 𝐵𝑆𝑆𝐿𝐴
+3 ∑ 𝐵𝐵𝐻 3 ∑ 𝐵𝐵𝑆
+𝐵𝑆𝑆𝐿𝐴
 
-⌺BBSi
+=
 
-i=1
+Soziallastenausgleich für die Gemeinde i
 
-)
-
-= Soziallastenausgleich
-für die Gemeinde i
-
-Nr. 611-A5
-
-1
-Anhang 5
-(Stand 01.01.2013)
+Anhang 5
+(Stand 01.12.2018)
 
 Infrastrukturlastenausgleich (§ 8)
 
-n
-
 = Anzahl Gemeinden
-
-MWBiBJ–3
-
+mittlere Wohnbevölkerung der Gemeinde i (gemäss Verordnung über
 =
-
-mittlere Wohnbevölkerung der Gemeinde i im dritten Jahr vor dem Bezugsjahr BJ (gemäss Verordnung über die Bevölkerungsstatistik)
-
-MWBiJBZ
-
+die Bevölkerungsstatistik) im dritten Jahr vor dem Bezugsjahr BJ
+mittlere Wohnbevölkerung der Gemeinde i (gemäss Verordnung über
+= die Bevölkerungsstatistik) im Jahr JENT der Statistik der
+Unternehmensstruktur (STATENT) des Bundes
+Anzahl Beschäftigte (Arbeitsplätze) des 2. und 3. Sektors in der
+Gemeinde i gemäss neuesten verfügbaren Daten der Statistik der
 =
-
-mittlere Wohnbevölkerung der Gemeinde i im Jahr der eidgenössischen
-Betriebszählung JBZ (gemäss Verordnung über die Bevölkerungsstatistik)
-
-BESiJBZ
-
+Unternehmensstruktur (STATENT) des Bundes im Jahr JENT, das im
+Normalfall dem vierten Jahr vor dem Bezugsjahr BJ entspricht
+Anzahl Wohngebäude in der Gemeinde i gemäss neuesten verfügbaren
+Daten der eidgenössischen Gebäude- und Wohnungsstatistik (GWS) im
+Jahr JGWS, das im Normalfall dem dritten Jahr vor dem Bezugsjahr BJ
 =
-
-Anzahl Beschäftigte (Arbeitsplätze) in der Gemeinde i gemäss neuesten
-verfügbaren Daten der eidgenössischen Betriebszählung aus dem Jahr JBZ
-
-WG
-
-Anzahl Wohngebäude in der Gemeinde i zu Beginn des Jahres vor
-dem Bezugsjahr BJ gemäss kantonalem Gebäude- und Wohnungsregister;
-=
-die Definition von «Wohngebäude» richtet sich nach dem Merkmalskatalog zum eidgenössischen Gebäude- und Wohnungsregister
-
-WG4iBJ–1
-
+entspricht; die Definition von „Wohngebäude“ richtet sich nach dem
+Merkmalskatalog zum eidgenössischen Gebäude- und
+Wohnungsregister
 Anzahl Wohngebäude mit mehr als drei Geschossen in der Gemeinde i
-zu Beginn des Jahres vor dem Bezugsjahr BJ gemäss kantonalem Gebäude= und Wohnungsregister; die Definition von «Wohngebäude» und «Geschoss»
-richtet sich nach dem Merkmalskatalog zum eidgenössischen Gebäudeund Wohnungsregister
-
-ADi
-
-=
-
-BJ–1
-i
-
-BESiJBZ  100
-MWBiJBZ
-
-=
-
+gemäss eidgenössischer Gebäude- und Wohnungsstatistik (GWS) im
+= Jahr JGWS; die Definition von "Wohngebäude" und "Geschoss" richtet
+sich nach dem Merkmalskatalog zum eidgenössischen Gebäude- und
+Wohnungsregister
+𝐵𝐸𝑆
 Arbeitsplatzdichte
+∗ 100
+=
+=
 der Gemeinde i
+𝑀𝑊𝐵
+
+𝑛
+𝑀𝑊𝐵
+𝑀𝑊𝐵
+
+𝐵𝐸𝑆
+
+𝑊𝐺
+
+𝑊𝐺4
+
+𝐴𝐷
+𝐴𝐷
+
+=
+
+𝐴𝐷𝐼
+
+=
+
+𝐵𝐷
+
+=
+
+𝐵𝐷
+
+=
+
+𝐵𝐷𝐼
+
+=
+
+∑
+
+𝐵𝐸𝑆
+
+∑
+
+𝑀𝑊𝐵
+
+𝐴𝐷
+𝐴𝐷
+
+𝑊𝐺
+∑ 𝑊𝐺4
+𝐵𝐷
+𝐵𝐷
+
+𝑊𝐺
 
 =
 
 Arbeitsplatzdichte
 im Kantonsmittel
-
-n
-
-AD
-
-=
-
-⌺BESiJBZ
-i=1
-n
-
- 100
-
-⌺MWBiJBZ
-
-i=1
-
-ADIi
-
-=
-
-ADi  100
-AD
 
 Index Arbeitsplatzdichte
 = der Gemeinde i
 (Kantonsmittel = 100)
 
-BDi
+∗ 100
 
-=
+𝑊𝐺4
 
-WG4iBJ–1  100
-WGiBJ–1
+∑
+
+∗ 100
+
+∗ 100
+∗ 100
+
+∗ 100
+
+𝐵𝐺𝐴𝐷
+
+= 𝑀𝑊𝐵
+
+∗ 𝐴𝐷𝐼 ∗
+
+1
+100
+
+𝐵𝐺𝐵𝐷
+
+= 𝑀𝑊𝐵
+
+∗ 𝐵𝐷𝐼 ∗
+
+1
+100
+
+𝐵𝐵𝐴𝐷
+
+= 𝐵𝐺𝐴𝐷 − 𝑀𝑊𝐵
+wenn 𝐵𝐺𝐴𝐷 ≥ 𝑀𝑊𝐵
+sonst 0
 
 =
 
 Bebauungsdichte
 der Gemeinde i
 
-2
-
-Nr. 611-A5
-n
-
-BD
-
 =
-
-⌺WG4iBJ–1
-i=1
-n
-
- 100
-
-=
-
-⌺WG
-
-BJ–1
-i
-
-i=1
-
-BDIi
-
-BGADi
-
-=
-
-Index Bebauungsdichte
-= der Gemeinde i
-(Kantonsmittel = 100)
-
-BDi  100
-BD
-
-BJ–3
-
-i
-
-ADIi  1
-100
-
-mit dem Index Arbeitsplatzdichte gewichtete mittlere
-=
-Wohnbevölkerung der
-Gemeinde i
-
-BJ–3
-
-i
-
-BDIi  1
-100
-
-mit dem Index Bebauungsdichte gewichtete mittlere
-=
-Wohnbevölkerung der
-Gemeinde i
-
-= MWB
-
-BGBDi
-
-= MWB
-
-BBADi
-
-= BGADi – MWBi
-
-BJ–3
-
-wenn
-sonst
-
-BBBDi
-
-BJ–3
-i
-
-ausgleichsberechtigte Wohnbevölkerung der Gemeinde i
-=
-für Infrastrukturlastenausgleich Arbeitsplatzdichte
-
-BJ–3
-i
-
-ausgleichsberechtigte Wohnbevölkerung der Gemeinde i
-=
-für Infrastrukturlastenausgleich Bebauungsdichte
-
-BGADi  MWB
-0
-BJ–3
-
-= BGBDi – MWBi
-wenn
-sonst
 
 Bebauungsdichte
 im Kantonsmittel
 
-BGBDi  MWB
-0
-
-Gesamtdotierung Infrastrukturlastenausgleich in Franken im Bezugsjahr BJ
-(für die Gemeinden insgesamt)
-
-ILA
-
+Index Bebauungsdichte
+= der Gemeinde i
+(Kantonsmittel = 100)
+mit dem Index
+Arbeitsplatzdichte gewichtete
 =
-
-ILAi
-
-= ILA 
-
-(
-
-BBADi 1 BBBDi
-3
-
-+ n
-4 n
-4
-BBADi
-⌺
-i=1
-
-BBBDi
-⌺
-i=1
-
-)
-
+mittlere Wohnbevölkerung der
+Gemeinde i
+mit dem Index
+Bebauungsdichte gewichtete
 =
+mittlere Wohnbevölkerung der
+Gemeinde i
+ausgleichsberechtigte
+= Wohnbevölkerung der
+Gemeinde i für
+
+𝐵𝐵𝐵𝐷
+
+= 𝐵𝐺𝐵𝐷 − 𝑀𝑊𝐵
+wenn 𝐵𝐺𝐵𝐷 ≥ 𝑀𝑊𝐵
+sonst 0
+
+𝐼𝐿𝐴
 
 Infrastrukturlastenausgleich
-für die Gemeinde i
+Arbeitsplatzdichte
+ausgleichsberechtigte
+Wohnbevölkerung der
+= Gemeinde i für
+Infrastrukturlastenausgleich
+Bebauungsdichte
+
+Gesamtdotierung Infrastrukturlastenausgleich in Franken im
+
+= Bezugsjahr BJ
+
+(für die Gemeinden insgesamt)
+𝐵𝑆𝐼𝐿𝐴
+
+= Besitzstandwahrung der Gemeinde i im Infrastrukturlastenausgleich
+
+𝐵𝑆𝐼𝐿𝐴
+
+=
+
+𝐼𝐿𝐴
+
+= (𝐼𝐿𝐴 − 𝐵𝑆𝐼𝐿𝐴) ∗ 3 ∗
+
+Summe aller
+= Besitzstandwahrungen im
+Infrastrukturlastenausgleich
+
+𝐵𝑆𝐼𝐿𝐴
+
+𝐵𝐵𝐴𝐷
+1
+𝐵𝐵𝐵𝐷
++ ∗
+4 ∑ 𝐵𝐵𝐴𝐷 4 ∑ 𝐵𝐵𝐵𝐷
+
+Infrastrukturlastenausgleich für die Gemeinde i
+
++ 𝐵𝑆𝐼𝐿𝐴
 
 Nr. 611-A6
 
