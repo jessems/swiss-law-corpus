@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/128523/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/128530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2018)
+du 20.06.1995 (état au 01.12.2018)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -469,9 +469,9 @@ Art. 30 *
 Direction de la police et des affaires militaires
 1
 La Direction de la police et des affaires militaires accomplit les tâches qui lui
-sont attribuées dans les domaines des affaires de police, de la circulation routière et de la navigation, de l'état civil et du droit de cité, de l'immigration, de la
-privation de liberté, des affaires militaires, de la protection de la population et
-de la protection civile, de l’approvisionnement économique ainsi que du sport.
+sont attribuées dans les domaines des affaires de police, de la circulation routière et de la navigation, de l'état civil et du droit de cité, de l'immigration, de
+l'exécution judiciaire, des affaires militaires, de la protection de la population et
+de la protection civile, de l’approvisionnement économique ainsi que du sport. *
 
 152.01
 
@@ -1682,6 +1682,10 @@ Entrée en vigueur
 
 01.01.2018
 
+23.01.2018
+
+01.12.2018
+
 Elément
 
 Modification
@@ -1728,6 +1732,7 @@ Art. A1-1 al. 1,
 22., a)
 Art. A2-1 al. 1, 4.,
 a)
+Art. 30 al. 1
 
 modifié
 modifié
@@ -1809,6 +1814,10 @@ modifié
 
 17-062
 
+modifié
+
+18-074
+
 152.01
 
 38
@@ -1836,6 +1845,7 @@ Art. 27
 Art. 28
 Art. 29
 Art. 30
+Art. 30 al. 1
 Art. 31
 Art. 32
 Art. 33
@@ -1858,7 +1868,6 @@ Art. 40
 Art. 40 al. 1
 Titre 2a
 Art. 40a
-Art. 44
 
 20.06.1995
 26.03.2002
@@ -1878,6 +1887,7 @@ Art. 44
 25.03.2013
 18.11.2013
 19.03.2014
+23.01.2018
 19.04.2004
 14.04.2003
 19.04.2004
@@ -1900,7 +1910,6 @@ Art. 44
 28.03.2006
 01.12.1999
 01.12.1999
-26.03.2002
 
 Entrée en vigueur
 01.01.1996
@@ -1921,6 +1930,7 @@ Entrée en vigueur
 01.01.2015
 01.07.2014
 01.01.2015
+01.12.2018
 01.01.2005
 01.01.2004
 01.01.2005
@@ -1943,7 +1953,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2001
 01.01.2001
-01.01.2005
 
 Modification
 
@@ -1973,23 +1982,23 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
 modifié
 abrogé
-abrogé
-introduit
-introduit
+modifié
 modifié
 modifié
 abrogé
+abrogé
+introduit
+introduit
+modifié
+modifié
+abrogé
 introduit
 modifié
 modifié
 introduit
 introduit
-modifié
 
 95-116
 03-115
@@ -2009,6 +2018,7 @@ modifié
 14-80
 14-44
 14-81
+18-074
 04-72
 03-121
 04-72
@@ -2031,7 +2041,6 @@ modifié
 08-134
 00-29
 00-29
-03-115
 
 39
 
@@ -2045,6 +2054,7 @@ Modification
 
 Référence ROB
 
+26.03.2002
 08.09.2005
 26.03.2002
 26.03.2002
@@ -2059,6 +2069,7 @@ Référence ROB
 28.10.2015
 
 Entrée en vigueur
+01.01.2005
 01.01.2007
 01.01.2005
 01.01.2005
@@ -2072,6 +2083,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 
+Art. 44
 Art. 46 al. 1, c
 Titre 3.4
 Art. 48a
@@ -2114,6 +2126,7 @@ Art. A2-1 al. 1, 4.,
 a)
 
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -2126,6 +2139,7 @@ modifié
 modifié
 modifié
 
+03-115
 06-39
 03-115
 03-115
