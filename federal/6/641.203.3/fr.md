@@ -4,8 +4,8 @@ sr: "641.203.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/766"
 title: "Ordonnance du 3 novembre 2010 concernant la procédure de versement au Fonds de compensation de l'AI de la part des recettes de la TVA destinée à l'AI"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/766/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-766-20180101-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/766/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-766-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant la procédure de versement au
 Fonds de compensation de l’AI de la part des recettes
 de la TVA destinée à l’AI
-du 3 novembre 2010 (Etat le 1er janvier 2018)
+du 3 novembre 2010 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’arrêté fédéral du 13 juin 2008 relatif au financement additionnel de l’AI par un
@@ -41,9 +41,7 @@ Versements
 
 sous forme d’acomptes les 28 février, 31 mai et 31 août de chaque année; le solde
 est versé en janvier de l’année suivante.
-
 2 Chaque acompte est égal au quart de la part des recettes inscrites au budget de la
-
 Confédération.
 3 Le
 
@@ -74,8 +72,8 @@ RS 641.20
 Impôts
 
 2 Durant l’exercice comptable 2011, les acomptes sont versés les 31 mars et 31 août.
-
 Chacun d’eux est égal au tiers de la part des recettes inscrites au budget de la Confédération. Le solde est versé en janvier 2012.
+
 Art. 4
 
 Versements pour l’année 2017
@@ -95,14 +93,7 @@ Art. 5
 Modification du droit en vigueur
 
 …6
-Art. 6
-
-Disposition transitoire
-
-L’art. 1 de l’ordonnance du 19 avril 1999 concernant la procédure de versement au
-Fonds de compensation de l’AVS de la part des recettes de la TVA destinée à
-l’AVS7 est suspendu pour la durée de validité de l’art. 1a de ladite ordonnance,
-selon l’art. 7 de la présente ordonnance.
+Art. 67
 Art. 7
 
 Entrée en vigueur
@@ -121,4 +112,4 @@ l’année 2018.
 Nouvelle teneur selon le ch. II de l’O du 8 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6329).
 La mod. peut être consultée au RO 2010 5409.
-RS 641.203.2
+Abrogé par le ch. II de l’O du 17 oct. 2018, avec effet au 1er déc. 2018 (RO 2018 3815).
