@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/174511/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/174513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -35,11 +35,11 @@ Art. 1A (20) Inspection paritaire des entreprises
 travail, du 12 mars 2004.
 Nombre des inspecteurs paritaires
 
-2 Pour la période du 11 mai 2016 au 30 novembre 2018, les inspecteurs paritaires sont au nombre de 28.
+2 Pour la période du 1 er décembre 2018 au 30 novembre 2023, les inspecteurs paritaires sont au nombre de 30. (25)
 Prestation de serment
 
-3 Avant d’entrer en fonction, les inspecteurs paritaires prêtent, devant le conseiller d’Etat chargé du département de la sécurité et de l’économie (ci‑après : département), le serment
-prévu à l’article 4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie.
+3 Avant d’entrer en fonction, les inspecteurs paritaires prêtent, devant le conseiller d’Etat responsable du département chargé de la surveillance du marché du travail (ci-après :
+département), le serment prévu à l’article 4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie.(25)
 Rémunération et financement
 
 4 Les membres de l’inspection paritaire des entreprises sont rémunérés, conformément aux honoraires prévus à l’article 24, alinéa 10, du règlement sur les commissions officielles, du
@@ -54,7 +54,7 @@ f) activités du bureau paritaire.
 6 Les frais de l’inspection paritaire des entreprises sont pris en charge par le canton. Les montants concernés sont versés à l’association paritaire UAPG-CGAS pour les mesures
 d’accompagnement.
 Art. 2 Moyens
-1 Les représentants de l'office sont notamment habilités à :
+1 Les représentants de l'office, les membres de l'inspection paritaire des entreprises et les commissions paritaires chargées du contrôle par délégation sont notamment habilités à : (25)
 a) accéder à toute heure aux locaux et installations des entreprises ainsi qu'à tout autre lieu de travail;
 b) interroger les travailleurs hors de la présence de l'employeur;
 c) consulter et se faire remettre tous les documents et informations nécessaires à l'accomplissement de leur mission;
@@ -86,8 +86,7 @@ Art. 6 Médecine du travail
 Dans une perspective de médecine du travail, l'office :
 a) veille à la protection de la santé des travailleurs, prodigue des conseils et procède aux contrôles nécessaires;
 b) encourage les entreprises à avoir recours à des spécialistes, tels que médecins du travail et infirmières de santé au travail;
-c) mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation avec le département de l’emploi, des affaires sociales et de
-la santé(17);
+c) mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation notamment avec la direction générale de la santé; (25)
 d) procède aux investigations et consultations appropriées dans ses locaux ou ceux de l'entreprise.
 Art. 7 Déclaration d'accident
 Tout accident ou autre sinistre au sein d'une entreprise, ayant nécessité l'intervention d'un médecin ou l'évacuation d'un blessé, doit être immédiatement annoncé à l'office.
@@ -98,13 +97,13 @@ Section 2(19) Examen des plans et autorisation d'exploiter
 Art. 9 (19)
 Art. 10(19) Principes
 1 Tout projet de construction, transformation, reprise ou aménagement de locaux de travail, de même que de locaux sanitaires et d’entrepôts rattachés à des locaux de travail, fait
-
 l’objet d’un examen par l’office.
+
 2 Les plans des entreprises industrielles ou assimilées sont soumis à la procédure d’approbation; les plans des entreprises non industrielles sont soumis à la procédure de préavis.
 3 L'office, dans le cadre de son examen, se prononce sur les plans qui figurent dans la demande d'autorisation de construire, au sens de l'article 2 de la loi sur les constructions et les
 installations diverses, du 14 avril 1988 (ci-après : la loi sur les constructions), à l'exception des demandes préalables au sens de l'article 5 de ladite loi.
-4 Pour les établissements décrits à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département de
-l’aménagement, du logement et de l’énergie ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d’examen de l'office.
+4 Pour les établissements décrits à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département chargé
+des autorisations de construirene prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d’examen de l'office.(25)
 Art. 11(19) Obligation d’informer
 L'employeur doit informer spontanément tout tiers appelé à concevoir, construire, modifier ou remettre en état des installations de son entreprise, sur les particularités, besoins ou
 risques inhérents à ses activités ainsi que sur les exigences relatives à l’examen des plans.
@@ -127,7 +126,7 @@ Prévention incendie
 prévention des accidents (voies d’évacuation, mesures de protection des travailleurs contre les dangers d'explosion et d'incendie, accessibilité des dispositifs d'alarme et du matériel de
 lutte contre le feu, information des travailleurs).
 8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
-9 Les compétences du département de l’aménagement, du logement et de l’énergie sont réservées pour le surplus.
+9 Les compétences du département chargé des autorisations de construire sont réservées pour le surplus. (25)
 Art. 13(19) Entreprises non industrielles
 Procédure de préavis
 
@@ -146,7 +145,7 @@ Prévention incendie
 travailleurs contre les dangers d'explosion et d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs). La compétence de l’office
 s’étend également aux entreprises soumises uniquement à la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
-9 Les compétences du département de l’aménagement, du logement et de l’énergie sont réservées pour le surplus.
+9 Les compétences du département chargé des autorisations de construire sont réservées pour le surplus. (25)
 Art. 14(24) Entreprises exonérées de la procédure de préavis
 En application de l'article 6B, alinéa 1, de la loi, les entreprises non industrielles dont la superficie est inférieure à 100 m 2 sont exonérées de l'obligation de soumettre à l'office les plans
 d'aménagement des locaux suivants :
@@ -276,20 +275,22 @@ l'article 360b, alinéa 3, du code des obligations.(19)
 mesures immédiates.
 
 Section 2 Conditions de travail et prestations sociales en usage
-Art. 40 Attestation du respect des usages
-1 La durée de validité de l'attestation délivrée par l'office est de 3 mois, sous réserve de dispositions légales ou réglementaires prévoyant une durée inférieure. (7)
-2 L'office peut exonérer certaines entreprises de l'obligation de signer un engagement à respecter les usages, notamment lorsque, à la connaissance de l'office, elles sont liées par une
+Art. 40(25) Attestation du respect des usages
+1 L'office délivre l'attestation sur demande de l'entreprise.
+2 Il peut surseoir à la délivrance de l'attestation, si, au moment où l'attestation est demandée, l'office dispose d'indices laissant présumer que l'entreprise ne respecte pas les usages.
+Dans ce cas, l'attestation n'est délivrée qu'au terme du contrôle permettant à l'office de constater que l'entreprise respecte les usages applicables à son secteur d'activité.
+3 La durée de validité de l'attestation délivrée par l'office est de 3 mois, sous réserve de dispositions légales, réglementaires ou conventionnelles prévoyant une durée inférieure.
+Art. 40A(25) Exonération de la signature d'un engagement
+1 L'office peut exonérer certaines entreprises de l'obligation de signer un engagement à respecter les usages, notamment lorsque, à la connaissance de l'office, elles sont liées par une
 convention collective de travail en vigueur à Genève et en respectent les conditions.
-3 Ces entreprises peuvent néanmoins faire l'objet de contrôles en tout temps par les organes compétents.
-4 En cas de doute quant au respect des conditions d'exonération prévues à l'alinéa 2, la commission paritaire instituée par la convention collective de travail concernée est tenue de
-fournir sur demande de l'office tous les renseignements utiles, sous peine des sanctions prévues par l'article 46 de la loi.L’article 2, alinéa 1, lettre e, du présent règlement est réservé
-pour le surplus.(19)
-Art. 41 Contrôle du respect des usages
-1 L'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Par la suite, il effectue des contrôles réguliers.
-2 Dans les secteurs couverts par une convention collective étendue, l'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Il effectue
-au moins un deuxième contrôle dans les 12 mois qui suivent. En cas d'accord entre le département et la commission paritaire concernée, ce contrôle et les contrôles ultérieurs sont
-effectués par cette dernière sur la base d'un contrat de prestation.
-3 Le contrat de prestation précise notamment le type, la fréquence et les modalités de contrôle ainsi que l'indemnisation prévue.
+2 Ces entreprises peuvent néanmoins faire l'objet de contrôles en tout temps par les organes compétents.
+3 En cas de doute quant au respect des conditions d'exonération prévues à l'alinéa 1, la commission paritaire instituée par la convention collective de travail concernée est tenue de
+fournir sur demande de l'office tous les renseignements utiles, sous peine des sanctions prévues par l'article 46 de la loi. L’article 2, alinéa 1, lettre e, du présent règlement est réservé
+pour le surplus.
+Art. 41(25) Contrôle du respect des usages
+1 L'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Par la suite, il effectue ou fait effectuer des contrôles réguliers.
+2 En cas de délégation des compétences de contrôle au sens de l'article 26, alinéa 2, de la loi, le contrat de prestations précise notamment l'étendue de la délégation, ses objectifs, les
+modalités de contrôle et de coordination ainsi que l'indemnisation.
 Art. 42 Etendue du contrôle
 1 Dans le cadre du contrôle du respect des usages, l'employeur est tenu de donner accès à ses locaux à l'office ou à la commission paritaire chargée du contrôle par délégation. (19)
 2 Il tient à leur disposition ou fournit à leur demande toutes pièces utiles à l'établissement du respect des usages.
@@ -351,9 +352,9 @@ de la convention collective de travail, du 28 septembre 1956.(19)
 3 A cette fin, l'office recueille de la part des organisations professionnelles tous les renseignements utiles et procède à toutes les vérifications et analyses qu'il juge nécessaires. Il
 s'assure en particulier que les quorums sont atteints.
 4 Il prépare le texte des décisions de caractère cantonal. L'office peut facturer des frais aux organisations professionnelles concernées conformément à l'article 15, alinéa 1, de la loi
+
 fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
 Art. 46 Requête d'extension ordinaire
-
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie pour l'office.
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 de la loi fédérale permettant d'étendre le champ d'application de la convention collective
 de travail, du 28 septembre 1956. (19)
@@ -371,12 +372,14 @@ de l'organe spécial.
 3 Les frais de contrôle sont supportés par l'employeur ou le travailleur qui a demandé la désignation de l'organe spécial de contrôle. Toutefois, lorsque des circonstances particulières
 le justifient, la chambre des relations collectives de travail peut mettre les frais entièrement ou partiellement à la charge des parties. (19)
 Art. 49 Documentation
-Afin d'être en mesure de mettre à la disposition des intéressés (organismes officiels et associations professionnelles) par le biais du réseau internet la documentation relative à la
+Afin d'être en mesure de mettre à la disposition des intéressés (organismes officiels et associations professionnelles) par le biais du réseau Internet la documentation relative à la
 situation sociale dans le canton, notamment en matière de conventions collectives, l'office doit :
-a) recevoir gratuitement des parties signataires, en format électronique et en trois exemplaires papier conformes à l'original, dans les 15 jours qui suivent leur signature, toutes les
-conventions collectives conclues sur le territoire du canton;
-b) recevoir gratuitement de toute association concernée, en format électronique et en 3 exemplaires papier conformes à l'original, dans les 15 jours qui suivent leur signature,
-toute convention collective dont le champ d'application dépasse celui du canton de Genève;
+a) recevoir gratuitement des parties signataires, en format électronique et en un exemplaire papier conforme à l'original, dans les 15 jours qui suivent leur signature, toutes les
+conventions collectives conclues sur le territoire du canton. Les conventions collectives doivent être munies de la signature des parties et comporter les dates d'adoption, d'entrée
+en vigueur et d'échéance;(25)
+b) recevoir gratuitement de toute association concernée, en format électronique et en un exemplaire papier conforme à l'original, dans les 15 jours qui suivent leur signature, toute
+convention collective dont le champ d'application dépasse celui du canton de Genève. Les conventions collectives doivent être munies de la signature des parties et comporter
+les dates d'adoption, d'entrée en vigueur et d'échéance;(25)
 c) déterminer, pour chaque convention collective, les associations d'employeurs et d'employés signataires, ainsi que les adhésions individuelles et en tenir les listes et
 statistiques à jour;
 d) tenir à la disposition des intéressés toutes les décisions des extensions du champ d'application des conventions collectives ainsi que les contrats types en vigueur dans le
@@ -391,13 +394,12 @@ Le fonctionnement du conseil de surveillance, en qualité de commission triparti
 location de services, du 18 septembre 1992, et son règlement d'application, du 14 décembre 1992.
 
 Section 5 Travailleurs détachés
-Art. 52 Organes compétents
+Art. 52(25) Organes compétents
 Les différents organes compétents, au sens de l'article 35 de la loi, sont :
 a) l'office;
-b) l'office cantonal de la population et des migrations (17) dépendant du département de la sécurité et de l’économie (17);
-c) (5)
-d) le conseil de surveillance;
-e) les commissions paritaires instituées par les conventions collectives de travail étendues.
+b) l'office cantonal de la population et des migrations;
+c) le conseil de surveillance;
+d) les commissions paritaires instituées par les conventions collectives de travail étendues.
 Art. 53 Procédure
 Les organes compétents communiquent à l'office un rapport circonstancié accompagné des pièces justificatives utiles, afin qu'il puisse prononcer les mesures administratives et
 sanctions adéquates. L'office peut en tout temps exiger un complément d'enquête ou des pièces justificatives supplémentaires.
@@ -434,10 +436,10 @@ En application des articles 39C et 39H de la loi, l'office décide des modalité
 concerne la transmission des résultats des contrôles effectués.
 Art. 56C(8) Délégation et expertise
 1 Lorsque l'office délègue des activités de contrôle à des commissions paritaires, la procédure prévue par l'article 55 du présent règlement s'applique par analogie.
+
 2 Lorsqu'une analyse détaillée de pièces recueillies dans le cadre d'un contrôle s'avère nécessaire, l'office peut mandater des tiers.
 
 Chapitre V Répertoire des entreprises
-
 Art. 57(19) Définition
 Le répertoire des entreprises du canton de Genève (ci-après : répertoire) est une base de données cantonale sur l'activité exercée par le secteur privé, public et international dans le
 canton de Genève. Il contient des informations relatives aux entreprises, entités, collectivités et établissements qui en dépendent (ci-après : entreprises), quelle que soit leur forme
@@ -504,7 +506,7 @@ Art. 66(19) Dispositions générales
 dispositions spéciales étant réservées.
 3 Pour la reproduction de documents, les montants applicables sont ceux prévus par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975, les
 dispositions spéciales étant réservées.
-4 En cas de non-paiement des émoluments ou indemnités dus, l’office peut percevoir des frais de rappel et de sommation avant poursuite de 60 F au plus.
+4 En cas de non-paiement des émoluments ou indemnités dus, l’office peut percevoir des frais de rappel et de sommation avant poursuite de 60 francs au plus.
 5 L’office peut en outre refuser d'entrer en matière sur une requête lorsque le requérant est débiteur de l'office d’une créance impayée.
 6 Les émoluments et indemnités font l'objet d'une facture exigible à 30 jours. La créance de l'office est productive d'intérêts au taux légal à partir de la date d'échéance du bordereau;
 elle se prescrit par 5 ans à compter de sa notification.
@@ -514,20 +516,20 @@ mainlevée définitive.
 9 Les alinéas 4 à 7 sont applicables par analogie aux créances de l’office résultant du recours à des tiers et de l’exécution forcée au sens de l’article 44 de la loi ainsi que d’amendes
 administratives ou pénales.
 Art. 66A(19) Emoluments pour mesures et sanctions
-Les émoluments pour le prononcé de mesures et sanctions administratives ou pénales s’élèvent, selon l’importance de la procédure, à 500 F au plus.
-Art. 66B(8) Frais de contrôle
-L'office peut percevoir des frais, selon un tarif horaire de 150 F, pour les contrôles qu'il exécute dans le cadre de ses compétences, notamment lorsque des contrôles complémentaires
-sont nécessaires en raison de la mauvaise exécution de ses prescriptions.
+Les émoluments pour le prononcé de mesures et sanctions administratives ou pénales s’élèvent, selon l’importance de la procédure, à 500 francs au plus.
 
+Art. 66B(8) Frais de contrôle
+L'office peut percevoir des frais, selon un tarif horaire de 150 francs, pour les contrôles qu'il exécute dans le cadre de ses compétences, notamment lorsque des contrôles
+complémentaires sont nécessaires en raison de la mauvaise exécution de ses prescriptions.
 Art. 66C(8) Frais de traduction
 Les frais de traduction sont facturés selon le règlement relatif aux traducteurs-jurés, du 6 décembre 2004.
 Art. 67(19) Emoluments pour examen des plans et autorisation d'exploiter
-1 L'office perçoit un émolument de 100 F à 1 400 F pour tout examen de plans concernant la construction, la transformation ou l'aménagement de locaux de travail, locaux sanitaires ou
-entrepôts pour entreprises industrielles et non industrielles.
+1 L'office perçoit un émolument de 100 francs à 1 400 francs pour tout examen de plans concernant la construction, la transformation ou l'aménagement de locaux de travail, locaux
+sanitaires ou entrepôts pour entreprises industrielles et non industrielles.
 2 L’émolument est calculé en fonction de la surface des locaux soumis, sur la base du calcul effectué par le requérant et joint à la requête, selon le barème suivant :
 m2
 
-F
+fr.
 
 0 à
 
@@ -677,19 +679,18 @@ dès 32 001
 
 1 400
 
-3 Il est perçu un émolument de 100 F pour la délivrance d'une autorisation d'exploiter.
-4 Dans les autres cas, il est perçu un émolument de 60 F/heure, mais au minimum une heure, en particulier pour toute transformation, notamment technique, d’installations à l’intérieur
-du périmètre de l’entreprise, la réaffectation de locaux ou le réaménagement de postes de travail.
+3 Il est perçu un émolument de 100 francs pour la délivrance d'une autorisation d'exploiter.
+4 Dans les autres cas, il est perçu un émolument de 60 francs/heure, mais au minimum une heure, en particulier pour toute transformation, notamment technique, d’installations à
+l’intérieur du périmètre de l’entreprise, la réaffectation de locaux ou le réaménagement de postes de travail.
 Art. 68 Emoluments pour permis concernant la durée du travail (19)
 1 L'office perçoit, pour tout permis délivré à une entreprise industrielle ou non industrielle concernant le travail temporaire de nuit, le travail temporaire du dimanche, le travail continu
 temporaire, un émolument calculé en fonction du nombre d'heures à effectuer. Ce nombre s'obtient en multipliant le nombre de travailleurs par le nombre d'heures quotidiennes et par
 le nombre de jours. Le calcul effectué est joint à la requête.
 2 Le barème des émoluments est le suivant :
 Heures à effectuer
-
-F
-
 1 à
+
+fr.
 
 20 30
 
@@ -700,8 +701,6 @@ F
 51 à
 
 100
-
-80
 
 101 à
 
@@ -719,9 +718,11 @@ F
 
 3 000 400
 
-plus 200 F par tranche de 1 000 heures jusqu'à concurrence d'un maximum de 1 400 F. (19)
+80
+
+plus 200 francs par tranche de 1 000 heures jusqu'à concurrence d'un maximum de 1 400 francs. (19)
 Art. 69(23) Emolument pour la délivrance de l’attestation relative à l’emploi
-1 L'office perçoit un émolument de 60 F pour l'examen de la demande en délivrance de l'attestation visée à l'article 25, alinéa 1, de la loi.
+1 L'office perçoit un émolument de 60 francs pour l'examen de la demande en délivrance de l'attestation visée à l'article 25, alinéa 1, de la loi.
 2 L'émolument relatif au traitement de la demande reste acquis ou dû, même en cas de rejet ou de retrait de cette dernière.
 Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et
@@ -729,21 +730,21 @@ de ses ordonnances. L’article 66 du présent règlement est réservé.
 Art. 69B(8)Emoluments perçus par le service de police du commerce et de lutte contre le travail au noir (21)
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
-2 Un tarif horaire de 150 F est appliqué.
+2 Un tarif horaire de 150 francs est appliqué.
 3 En cas de condamnation pénale, le montant facturé des frais de contrôle ne peut sauf exception dépasser le quintuple de l’amende prononcée. A défaut d’amende, le maximum est
 égal à la valeur de la sanction sous forme de jours-amende. (19)
 Art. 70(13)
 Art. 71(19) Emoluments perçus par le répertoire des entreprises du canton de Genève
 1 Les extraits du répertoire visés aux articles 62 et 63 sont soumis à des émoluments. Les tarifs sont les suivants :
-a) extraits fournis sur la base de critères déterminés, 20 centimes par adresse jusqu'à 1 000 adresses, mais au minimum 50 F, et 10 centimes par adresse dès la 1 001 e
+a) extraits fournis sur la base de critères déterminés, 20 centimes par adresse jusqu'à 1 000 adresses, mais au minimum 50 francs, et 10 centimes par adresse dès la 1 001 e
 adresse;
-b) extraits fournis régulièrement sur la base d'un modèle préétabli, 5 centimes par adresse, mais au minimum 20 F.
+b) extraits fournis régulièrement sur la base d'un modèle préétabli, 5 centimes par adresse, mais au minimum 20 francs.
 2 La communication de données sur support électronique ou papier aux autorités judiciaires ou administratives, fédérales, cantonales ou communales ainsi qu'à d'autres institutions ou
 délégataires de tâches publiques est en principe gratuite.
 3 L'office peut également, sur demande, communiquer des données gratuitement aux organismes poursuivant un but non lucratif.
 Art. 72(19) Indemnisation de l’organe spécial de contrôle
 Le tarif horaire des membres de l'organe spécial de contrôle, au sens de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28
-septembre 1956, est fixé à 150 F.
+septembre 1956, est fixé à 150 francs.
 
 Section 2(19) Mesures et sanctions administratives
 Art. 73 Exécution forcée et recours à des tiers (19)
@@ -830,6 +831,8 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 22. n.t. : 12/8, 13/8
 23. n.t. : 69
 24. n. : 14
+25. n. : 40A;
+n.t. : 1A/2, 1A/3, 2/1 phr. 1, 6/c, 10/4, 12/9, 13/9, 40, 41, 49/a, 49/b, 52
 
 15.02.2006 23.02.2006
 30.05.2006 30.05.2006
@@ -857,3 +860,4 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 12.04.2017 22.04.2017
 13.12.2017 20.12.2017
 25.04.2018 05.05.2018
+31.10.2018 01.12.2018
