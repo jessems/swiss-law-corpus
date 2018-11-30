@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8587/show_as_json"
+version: "2018-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über das Grundbuch
 
 (ARGBG)
 
-vom 09.12.1986 (Fassung in Kraft getreten am 01.04.2017)
+vom 09.12.1986 (Fassung in Kraft getreten am 01.12.2018)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -405,7 +405,7 @@ beschliesst:
 
 <sup>3</sup> Jede Abfrage von Berechtigten, die direkt Zugriff haben, wird automatisch aufgezeichnet und protokolliert.
 
-<sup>4</sup> Für den direkten Zugriff wird eine Pauschalgebühr oder eine pro Abfrage speziell berechnete Gebühr erhoben. Bei der Gebühr pro Abfrage erfolgt die Abrechnung automatisch anhand des Zugriffsprotokolls. Es gilt der Tarif vom 26. Oktober 2010 der festen Grundbuchgebühren.
+<sup>4</sup> Für den direkten Zugriff wird eine Pauschalgebühr oder eine pro Abfrage speziell berechnete Gebühr erhoben. Bei der Gebühr pro Abfrage erfolgt die Abrechnung automatisch anhand des Zugriffsprotokolls. Es gilt der Tarif der festen Grundbuchgebühren.
 
 ###### Art. 54i Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG) – Vereinbarung
 
@@ -748,6 +748,7 @@ BL/AGS 1986 f 531 / d 547
 | 20.08.2013 | Art. 69 | geändert | 01.10.2013 | 2013_051 |
 | 20.08.2013 | Art. 72a | geändert | 01.10.2013 | 2013_051 |
 | 21.02.2017 | Art. 57 | geändert | 01.04.2017 | 2017_018 |
+| 08.10.2018 | Art. 54h Abs. 4 | geändert | 01.12.2018 | 2018_088 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -848,6 +849,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 54h | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
 | Art. 54h | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 54h | geändert | 20.08.2013 | 01.10.2013 | 2013_051 |
+| Art. 54h Abs. 4 | geändert | 08.10.2018 | 01.12.2018 | 2018_088 |
 | Art. 54i | eingefügt | 14.03.2000 | 10.05.2000 | BL/AGS 2000 f 85 / d 89 |
 | Art. 54i | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 54i | geändert | 20.08.2013 | 01.10.2013 | 2013_051 |

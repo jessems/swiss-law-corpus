@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "fr"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8587/show_as_json"
+version: "2018-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur le registre foncier
 
 (RELRF)
 
-du 09.12.1986 (version entrée en vigueur le 01.04.2017)
+du 09.12.1986 (version entrée en vigueur le 01.12.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -405,7 +405,7 @@ Arrête:
 
 <sup>3</sup> Toute interrogation par les personnes qui ont un accès direct est contrôlée automatiquement et fait l'objet d'un procès-verbal.
 
-<sup>4</sup> L'accès aux données entraîne la perception d'un émolument forfaitaire ou calculé par interrogation. Dans ce dernier cas, le décompte se fait automatiquement, sur la base du procès-verbal d'accès. Le tarif du 26 octobre 2010 des émoluments fixes du registre foncier est applicable.
+<sup>4</sup> L'accès aux données entraîne la perception d'un émolument forfaitaire ou calculé par interrogation. Dans ce dernier cas, le décompte se fait automatiquement, sur la base du procès-verbal d'accès. Le tarif des émoluments fixes du registre foncier est applicable.
 
 ###### Art. 54i Traitement électronique des données (Art. 46 al. 3 LRF) – Convention
 
@@ -748,6 +748,7 @@ BL/AGS 1986 f 531 / d 547
 | 20.08.2013 | Art. 69 | modifié | 01.10.2013 | 2013_051 |
 | 20.08.2013 | Art. 72a | modifié | 01.10.2013 | 2013_051 |
 | 21.02.2017 | Art. 57 | modifié | 01.04.2017 | 2017_018 |
+| 08.10.2018 | Art. 54h al. 4 | modifié | 01.12.2018 | 2018_088 |
 
 # Tableau des modifications – Par article
 
@@ -848,6 +849,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 54h | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
 | Art. 54h | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 54h | modifié | 20.08.2013 | 01.10.2013 | 2013_051 |
+| Art. 54h al. 4 | modifié | 08.10.2018 | 01.12.2018 | 2018_088 |
 | Art. 54i | introduit | 14.03.2000 | 10.05.2000 | BL/AGS 2000 f 85 / d 89 |
 | Art. 54i | modifié | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 54i | modifié | 20.08.2013 | 01.10.2013 | 2013_051 |
