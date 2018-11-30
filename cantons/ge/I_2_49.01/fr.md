@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179717/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/179718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -159,12 +159,6 @@ Art. 16 Clause abrogatoire
 Le règlement relatif à l'exercice de la prostitution, du 6 juillet 1994, est abrogé.
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er mai 2010.
-Art. 18(9) Dispositions transitoires
-Modification du 30 novembre 2016
-
-Les personnes responsables d'un salon ou d'une agence d'escorte qui s'étaient valablement annoncées conformément aux articles 9 et 12 et qui, suite à l'entrée en vigueur de la
-modification du 30 novembre 2016, ne peuvent bénéficier du préavis positif du département du territoire (11) prévu aux articles 9, alinéa 3, et 12, alinéa 3, disposent d'un délai de 2 ans
-pour libérer les locaux dès la notification de la décision par le département de la sécurité et de l'économie.
 
 RSG
 
@@ -206,9 +200,11 @@ Entrée en vigueur
 
 15.04.2017
 04.09.2018
+31.10.2018
 
 15.04.2017
 04.09.2018
+01.12.2018
 
 Modifications :
 1. a. : 9/2e, 12/2e
@@ -224,3 +220,4 @@ n.t. : 2/2a, 5/1, 5/2
 n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4, 13 (note)
 10. n.t. : rectification selon 7C/1, B 2 05 (6/2b)
 11. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 3 (note), 3 phr. 1, 4 (note), 4/1 phr. 1, 9/3, 9/4, 12/3, 12/4, 15/2, 18)
+12. a. : 18
