@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20180301-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 1. März 2018)
+vom 18. Mai 2005 (Stand am 1. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -4036,17 +4036,18 @@ Biozidprodukteverordnung
 
 Anhang 2239
 (Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22, 31 Abs. 1,
-62 Abs. 2, 62a Abs. 4 und 62c Abs. 1)
+62 Abs. 2, 62a Abs. 4 sowie 62c Abs. 1)
 
 Unionsliste genehmigter Wirkstoffe240
 
 239
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
+Fassung gemäss Ziff. I der V des BAG vom 31. Okt. 2018, in Kraft seit 1. Dez. 2018
+(AS 2018 4067).
 240 Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter
-www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung vom
-1. März 2018.
+www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen >
+Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung
+vom 1. Dezember 2018.
 
 59
 
@@ -4119,6 +4120,12 @@ Article
 
 Objet
 
+Mise à disposition sur le marché
+
+Mise sur le marché selon l’art. 4, al. 1,
+let. i, de la loi du 15 décembre 2000 sur
+les produits chimiques
+
 241
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
@@ -4136,12 +4143,6 @@ Biozidprodukteverordnung
 Europäische Union
 
 Schweiz
-
-Mise à disposition sur le marché
-
-Mise sur le marché selon l’art. 4, al. 1,
-let. i, de la loi du 15 décembre 2000 sur
-les produits chimiques
 
 Mise sur le marché
 
@@ -4303,6 +4304,7 @@ b. Französische Ausdrücke:
 autorisés à des fins d’utilisation dans les autorisés à des fins d’utilisation en Suisse
 États membres
 les États membres étudient
+
 244
 245
 246
@@ -4474,6 +4476,9 @@ nung (EU) Nr. 528/2012, so muss nachgewiesen werden, dass die Ausnahmebestimmung
 
 20 Absatz 1 Buchstabe a Ziffer ii der Verordnung (EU) Nr. 528/2012 vorgelegt
 werden.
+5 Abgesehen von den Unterlagen nach Artikel 17 Absatz 6 kann die Anmeldestelle
+
+von der Gesuchstellerin folgende Unterlagen verlangen:
 
 254
 
@@ -4487,9 +4492,6 @@ gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 198
 
 Chemikalien
 
-5 Abgesehen von den Unterlagen nach Artikel 17 Absatz 6 kann die Anmeldestelle
-
-von der Gesuchstellerin folgende Unterlagen verlangen:
 a.
 
 die Zusammenfassung von Behörden der EU oder der EFTA über die Eigenschaften des Biozidprodukts nach Artikel 22 Absatz 2 der Verordnung (EU)
@@ -4534,6 +4536,16 @@ nach Artikel 43 Absätze 4 und 5 ChemV258.
 
 begonnen worden sind.
 
+2.4
+
+Andere Nachweis- und Bestimmungsmethoden
+
+1 Sind vor Inkrafttreten dieser Verordnung Nachweis- und Bestimmungsergebnisse
+
+durch andere als die in Anhang V der Richtlinie 67/548/EWG259 vorgesehenen
+Methoden gewonnen worden, so ist von Fall zu Fall zu entscheiden, ob diese Daten
+für die Zwecke dieser Verordnung ausreichen oder ob neue Nachweise und Bestimmungen nach der Verordnung (EU) Nr. 440/2008 durchgeführt werden müssen.
+2 Versuche an Wirbeltieren sind so weit wie möglich einzuschränken.
 256
 
 Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von
@@ -4547,25 +4559,15 @@ Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnu
 258 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
 Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+259 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
 
 66
 
 Biozidprodukteverordnung
 
-2.4
+3
 
 813.12
-
-Andere Nachweis- und Bestimmungsmethoden
-
-1 Sind vor Inkrafttreten dieser Verordnung Nachweis- und Bestimmungsergebnisse
-
-durch andere als die in Anhang V der Richtlinie 67/548/EWG259 vorgesehenen
-Methoden gewonnen worden, so ist von Fall zu Fall zu entscheiden, ob diese Daten
-für die Zwecke dieser Verordnung ausreichen oder ob neue Nachweise und Bestimmungen nach der Verordnung (EU) Nr. 440/2008 durchgeführt werden müssen.
-2 Versuche an Wirbeltieren sind so weit wie möglich einzuschränken.
-
-3
 
 Zugangsbescheinigung und Verweis
 
@@ -4591,10 +4593,6 @@ oder 2 oder in der Liste der notifizierten Wirkstoffe aufgeführt ist, kann die 
 den Schlussfolgerungen nach Artikel 30 Absatz 3 der Verordnung (EU)
 Nr. 528/2012, beziehungsweise, für Wirkstoffe, nach Artikel 8 Absatz 1 der Verordnung (EU) Nr. 528/2012 einer zuständigen Behörde eines Mitgliedstaates der EU
 oder der EFTA beifügen.
-
-259
-
-Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
 
 67
 
@@ -4911,6 +4909,12 @@ ren, die in der Verordnung (EG) Nr. 440/2008270 beschrieben sind.
 2 Falls eine Methode ungeeignet oder nicht beschrieben ist, sollten möglichst inter-
 
 national anerkannte Methoden angewendet werden; diese müssen begründet werden.
+3 Nachweise und Bestimmungen sind, soweit zutreffend, durchzuführen:
+
+a.
+
+in Übereinstimmung mit der Richtlinie 2010/63/EU271; und
+
 267
 268
 269
@@ -4926,16 +4930,9 @@ S. 1.
 73
 
 813.12
+b.
 
 Chemikalien
-
-3 Nachweise und Bestimmungen sind, soweit zutreffend, durchzuführen:
-
-a.
-
-in Übereinstimmung mit der Richtlinie 2010/63/EU271; und
-
-b.
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
 nach Artikel 43 Absätze 4 und 5 ChemV272.
@@ -5020,6 +5017,8 @@ b. die Informationen nach Ziffer 1 Buchstaben d–i.
 Die Anmeldestelle kann von der Gesuchstellerin verlangen:
 a. eine Übersetzung der wesentlichen Teile der in Ziffer 1.1 Buchstabe d
 genannten Original-Verwendungsvorschriften; und
+b. zusätzliche Unterlagen zum Nachweis dafür, dass das Biozidprodukt
+mit dem Referenzprodukt identisch ist.
 
 274
 
@@ -5033,29 +5032,18 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 31. Jan. 2018, in Kraft seit 1. März 
 
 Chemikalien
 
-b.
-
-76
-
-zusätzliche Unterlagen zum Nachweis dafür, dass das Biozidprodukt
-mit dem Referenzprodukt identisch ist.
-
-813.12
-
-Biozidprodukteverordnung
-
 Anhang 9275
 
 275
 
+76
+
 Aufgehoben durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit
 15. Juli 2014 (AS 2014 2073).
 
-77
+Biozidprodukteverordnung
 
 813.12
-
-Chemikalien
 
 Anhang 10276
 (Art. 2 Abs. 1 Bst. b, 4 Abs. 1 und 50 Abs. 3 Bst. a sowie Anhänge 6–8)
@@ -5101,8 +5089,6 @@ Produktart 3:
 
 276
 
-78
-
 Desinfektionsmittel und Algenbekämpfungsmittel, die nicht für
 eine direkte Anwendung bei Menschen und Tieren bestimmt sind
 
@@ -5119,11 +5105,13 @@ Produkte zur Desinfektion von Materialien und Oberflächen im Zusammenhang mit d
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
 gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 
-Biozidprodukteverordnung
-
-Produktart 4:
+77
 
 813.12
+
+Chemikalien
+
+Produktart 4:
 
 Biozidprodukte für den Lebens- und Futtermittelbereich
 
@@ -5172,10 +5160,6 @@ Produkte zum Schutz von Holz, ab dem Einschnitt im Sägewerk, oder Holzerzeugnis
 Organismen, einschliesslich Insekten.
 Diese Produktart umfasst sowohl Präventivprodukte als auch Kurativprodukte.
 Produktart 9:
-
-Schutzmittel für Fasern, Leder, Gummi und polymerisierte
-Materialien
-
 a.
 
 Produkte zum Schutz von fasrigen oder polymerisierten Materialien wie Leder, Gummi, Papier und Textilerzeugnissen gegen mikrobielle Schädigung.
@@ -5186,14 +5170,18 @@ Diese Produktart umfasst Stoffe, die der Ansiedlung von Mikroorganismen
 auf der Oberfläche von Materialien entgegenwirken und somit die Entwicklung von Gerüchen hemmen oder vermeiden oder Vorteile anderer Art mit
 sich bringen.
 
-79
-
-813.12
 Produktart 10:
 
-Chemikalien
+78
+
+Schutzmittel für Fasern, Leder, Gummi und polymerisierte
+Materialien
 
 Schutzmittel für Baumaterialien
+
+Biozidprodukteverordnung
+
+813.12
 
 Produkte zum Schutz von Mauerwerk, Verbundwerkstoffen oder anderen Baumaterialien ausser Holz gegen Befall durch Schadmikroorganismen und Algen.
 Produktart 11:
@@ -5254,15 +5242,15 @@ wie z. B. Flöhe, Wirbeltiere wie z. B. Vögel, Fische und Nagetiere); hierzu ge
 auch Produkte, die entweder unmittelbar oder mittelbar für die menschliche Hygiene
 oder die Hygiene im Veterinärbereich entweder direkt auf der Haut oder indirekt in
 der Umgebung von Menschen oder Tieren verwendet werden.
-80
-
-Biozidprodukteverordnung
-
 Produktart 20:
+
+Produkte gegen sonstige Wirbeltiere
+
+79
 
 813.12
 
-Produkte gegen sonstige Wirbeltiere
+Chemikalien
 
 Produkte zur Bekämpfung anderer als der Wirbeltiere, die bereits unter die anderen
 Produktarten dieser Hauptgruppe fallen, durch andere Mittel als Fernhaltung oder
@@ -5281,10 +5269,4 @@ Flüssigkeiten für Einbalsamierung und Taxidermie
 Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder
 von Teilen davon.
 
-81
-
-813.12
-
-82
-
-Chemikalien
+80
