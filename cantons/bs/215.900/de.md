@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.900"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/14962/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/14965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3548"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Regierungsratsbeschluss betreffend
 Allgemeinverbindlicherklärung von Bestimmungen des
 Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im
 Kanton Basel-Stadt 1)
-Vom 10. November 2009 (Stand 1. September 2017)
+Vom 10. November 2009 (Stand 1. Dezember 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
 1956 2),
@@ -41,7 +41,7 @@ dem Gebiet des Kantons Basel-Stadt.
 Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe und Betriebsteile, die Gipserarbeiten
 ausführen oder ausführen lassen und zum Berufsbild der Gipserin
 oder des Gipsers gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller
-Art, Innenund Aussenputze und Stukkaturen, Sanieren von Bauten
+Art, Innenund Aussenputze und Stuckaturen, Sanieren von Bauten
 und Schützen, von Bauteilen sowie von Werkstücken gegen physikalische und chemische Einflüsse und gegen gefährliche Werkstoffe.
 3
 Mit Ausnahme des kaufmännischen Personals, der Chauffeusen oder
@@ -1418,7 +1418,7 @@ Gebiet des Kantons Basel-Stadt.
 2
 Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe und Betriebsteile, die Gipserarbeiten ausführen
 oder ausführen lassen und zum Berufsbild der Gipserin oder des Gipsers
-gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innen- und Aussenputze und Stukkaturen, Sanieren von Bauten und Schützen, von Bauteilen
+gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innen- und Aussenputze und Stuckaturen, Sanieren von Bauten und Schützen, von Bauteilen
 sowie von Werkstücken gegen physikalische und chemische Einflüsse und
 gegen gefährliche Werkstoffe.
 3
@@ -1432,7 +1432,7 @@ SR 221.215.311
 
 1
 
-215.900 Anhang 8
+215.900 Anhang 11
 
 Gesamtarbeitsvertrag: Gipsergewerbe
 
@@ -1510,5 +1510,260 @@ Die Mindestlöhne bleiben unverändert.
 3)
 
 bzw. frühestens mit Inkrafttreten der Allgemeinverbindlicherklärung.
+
+3
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+Anhang 12 215.900
+
+Nachtrag 4
+Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Nachtrags 4 zum
+Gesamtarbeitsvertrag (GAV) für das Gipsergewerbe im
+Kanton Basel-Stadt
+Vom 11. September 2018
+
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 19561),
+beschliesst:
+
+§1
+
+Gegenstand
+
+1
+
+Nachfolgende Bestimmungen des Nachtrags 4 zu den mit Regierungsratsbeschluss vom 10. November 2009 erlassenen, mit Regierungsratsbeschlüssen vom 20. Dezember 2011 sowie 23. April 2013 und
+17. Juni 2014 und 4. Juli 2017 erneuerten und mit Regierungsratsbeschlüssen vom 10. September 2013 sowie 24. November 2015 verlängerten allgemeinverbindlich erklärten Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt 20102013, abgeschlossen am 24. Juni 2009, werden allgemeinverbindlich
+erklärt.
+§2
+
+Geltungsbereich
+
+1
+
+Die Allgemeinverbindlicherklärung gilt für das Gipsergewerbe auf dem
+Gebiet des Kantons Basel-Stadt.
+2
+Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe und Betriebsteile, die Gipserarbeiten ausführen
+oder ausführen lassen und zum Berufsbild der Gipserin oder des Gipsers
+gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innen- und Aussenputze und Stuckaturen, Sanieren von Bauten und Schützen, von Bauteilen
+sowie von Werkstücken gegen physikalische und chemische Einflüsse und
+gegen gefährliche Werkstoffe.
+3
+Mit Ausnahme des kaufmännischen Personals, der Chauffeusen oder
+Chauffeure, Magazinerinnen oder Magaziner und der Berufsangehörigen
+in höherer leitender Stellung gilt die Allgemeinverbindlicherklärung für
+sämtliche in den oben genannten Betrieben beschäftigten Arbeitnehmerinnen und Arbeitnehmer, einschliesslich der Gruppenführerinnen
+1)
+
+SR 221.215.311
+
+1
+
+215.900 Anhang 12
+
+Obligationenrecht: Spezielle Erlasse
+
+und -führer, Vorarbeiterinnen und Vorarbeiter, Lernenden und Attestlernenden.
+4
+Die allgemeinverbindlich erklärten Bestimmungen des GAV über die
+Arbeits- und Lohnbedingungen im Sinne von Art. 2 Abs. 1 des Bundesgesetzes über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in
+Normalarbeitsverträgen vorgesehenen Mindestlöhne sowie Art. 1 und 2
+der dazugehörigen Verordnung gelten auch für Arbeitgeberinnen und
+Arbeitgeber mit Sitz in der Schweiz, aber ausserhalb des Kantons BaselStadt, sowie ihre Arbeitnehmerinnen und Arbeitnehmer, sofern sie im
+Kanton Basel-Stadt Arbeiten ausführen.
+
+§3
+
+Auflagen
+
+1
+
+Über den Einzug und die Verwendung der Vollzugskostenbeiträge
+(Art. 23 GAV) und der Lastenausgleichsbeiträge (Art. 32.6 GAV) sind
+dem Amt für Wirtschaft und Arbeit (AWA) Basel-Stadt jährlich die
+Abrechnung über die vergangene Geschäftsperiode sowie das Budget für
+die nächste Geschäftsperiode zuzustellen. Den Abrechnungen ist jeweils
+der Bericht einer anerkannten Revisionsstelle beizulegen. Die Führung der
+entsprechenden Kassen muss nach den von der Direktion für Arbeit des
+Staatssekretariats für Wirtschaft (SECO) aufgestellten Grundsätzen
+erfolgen und über das Ende der Allgemeinverbindlicherklärung (AVE)
+hinaus fortgesetzt werden, soweit es die Erledigung pendenter oder
+anderer Fälle erfordert, die in die Geltungszeit der AVE fallen. Das AWA
+Basel-Stadt kann weitere Auskünfte und Unterlagen zur Einsichtnahme
+verlangen sowie auf Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
+
+§4
+
+Geltungsdauer
+
+1
+
+Dieser Beschluss wird nach der Genehmigung durch den Bund 2) und der
+anschliessenden Veröffentlichung im Kantonsblatt des Kantons BaselStadt am 1. Dezember 2018 wirksam und gilt bis zum 31. Dezember 2018.
+
+2)
+
+2
+
+Vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung
+(WBF) genehmigt am 17. Oktober 2018.
+
+Anhang 12 215.900
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+Anhang
+Nachtrag 4 zum Gesamtarbeitsvertrag (GAV) für das
+Gipsergewerbe im Kanton Basel-Stadt 2010–2013
+zwischen
+dem Gipsermeisterverband Basel-Stadt einerseits
+sowie der Gewerkschaft Unia anderseits
+vom 21. Dezember 2017
+
+Allgemeinverbindlich erklärte Bestimmungen
+Nachtrag 4
+zum Gesamtarbeitsvertrag für das Gipsergewerbe im Kanton
+Basel-Stadt 2010-2013
+1. Anhebung der Mindestlöhne
+Der Mindestlohn für gelernte Berufsarbeiter ab 3 Jahren Berufserfahrung
+wird um CHF 50.00 angehoben.
+2. Es gelten folgende Mindestlöhne
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
+n)
+o)
+
+Vorarbeiter
+Gelernte Berufsarbeiter ab
+3 Jahren Berufserfahrung
+Lehrabgänger im 3. Jahr
+Lehrabgänger im 2. Jahr
+Lehrabgänger im 1. Jahr
+Berufsarbeiter
+Gipser mit Attest im 3.
+Jahr
+Gipser mit Attest im 2.
+Jahr
+Gipser mit Attest im 1.
+Jahr
+Hilfsarbeiter
+Lehrling im 1. Lehrjahr
+Lehrling im 2. Lehrjahr
+Lehrling im 3. Lehrjahr
+Attestlehrling im 1.
+Lehrjahr
+Attestlehrling im 2.
+Lehrjahr
+
+pro Stunde
+CHF
+31.90
+
+pro Monat
+pro Monat 5’728.50
+CHF
+
+CHF
+
+29.40
+
+CHF
+
+5’278.50
+
+CHF
+CHF
+CHF
+CHF
+
+27.45
+26.30
+24.65
+26.30
+
+CHF
+CHF
+CHF
+CHF
+
+4’924.50
+4’723.50
+4’422.00
+4’723.50
+
+CHF
+
+24.65
+
+CHF
+
+4’422.00
+
+CHF
+
+24.10
+
+CHF
+
+4’321.50
+
+CHF
+
+23.60
+
+CHF
+
+4’238.30
+
+CHF
+CHF
+CHF
+CHF
+
+23.60
+3.60
+4.60
+7.25
+
+CHF
+CHF
+CHF
+CHF
+
+4’238.30
+650.00
+830.00
+1’300.00
+
+CHF
+
+3.60
+
+CHF
+
+650.00
+
+CHF
+
+4.60
+
+CHF
+
+830.00
+
+(…)
 
 3
