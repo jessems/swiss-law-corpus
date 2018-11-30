@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/102381/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/102385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.08.2018)
+vom 24.10.2001 (Stand 01.12.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
@@ -634,8 +634,7 @@ gewähren imstande ist. Die Unterbringung in einer Anstalt, in einem Heim oder
 in einem Spital begründet keinen neuen Aufenthalt.
 3
 
-Personen im Straf- und Massnahmenvollzug begründen in der Standortgemeinde der Straf- oder Massnahmenvollzugsanstalt keinen Aufenthalt im Sinne
-von Artikel 46 Absatz 2 SHG.
+Personen im Justizvollzug begründen in der Standortgemeinde der Vollzugseinrichtung keinen Aufenthalt im Sinne von Artikel 46 Absatz 2 SHG. *
 Art. 13
 
 Vollzug ZUG
@@ -648,6 +647,7 @@ Art. 14
 1
 Unterstützungspflichtige Gemeinden haben dem SOA binnen 30 Tagen seit
 dem Unterstützungsbeschluss Unterstützungsanzeige zu erstatten.
+
 1)
 2)
 
@@ -1226,7 +1226,8 @@ Bestimmungen über die Leistungsabgeltung (Artikel 25ff.).
 Als lastenausgleichsberechtigte Aufwendungen für weitere Massnahmen gelten die Aufwendungen für Ombudsstellen gemäss Artikel 21 SHG 1) und für besondere Massnahmen gemäss Artikel 73 SHG.
 3
 
-Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46b Absatz 3 SHG, abzüglich allfälliger Kostenvergütungen Dritter. *
+Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46b Absatz 3 SHG, abzüglich allfälliger Kostenvergütungen Dritter, sowie die Aufwendungen gemäss der Gesetzgebung über
+den Justizvollzug. *
 4
 
 …*
@@ -1513,8 +1514,7 @@ Bei der Erteilung von Ermächtigungen für institutionelle Leistungsangebote
 sind die Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für die Erlangung einer Fachausbildung Praktika absolvieren, zu berücksichtigen. *
 Art. 41a * Ohne Ermächtigung *
 1
-Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Kostenvergütungen gemäss der Gesetzgebung über den
-Straf- und Massnahmenvollzug sowie die Aufwendungen im Rahmen der Gesetzgebung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen. *
+Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Aufwendungen im Rahmen der Gesetzgebung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen. *
 
 4.2.6 … *
 Art. 41b *
@@ -1905,8 +1905,8 @@ Art. 21 Abs. 1
 Änderung
 Erstfassung
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -3930,6 +3930,9 @@ Beschluss
 20.06.2018
 20.06.2018
 20.06.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
 860.111
 Inkrafttreten
@@ -3975,6 +3978,9 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Art. 25a Abs. 1, e
@@ -4019,6 +4025,9 @@ Titel 4.2.6
 Art. 41b
 Art. 41c
 Anhang 6
+Art. 12 Abs. 3
+Art. 32 Abs. 3
+Art. 41a Abs. 1
 
 Änderung
 geändert
@@ -4063,6 +4072,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-065
@@ -4107,6 +4119,9 @@ BAG-Fundstelle
 18-050
 18-050
 18-050
+18-060
+18-060
+18-060
 
 860.111
 
@@ -4478,8 +4493,8 @@ Inkrafttreten
 
 Änderung
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4824,6 +4839,7 @@ Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 12 Abs. 3
 Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 2
@@ -4853,7 +4869,6 @@ Art. 25a Abs. 1, c
 Art. 25a Abs. 1, c
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
-Art. 25a Abs. 1, d
 
 860.111
 Beschluss
@@ -4872,6 +4887,7 @@ Beschluss
 02.11.2011
 02.11.2011
 02.11.2011
+22.08.2018
 21.09.2005
 21.09.2005
 21.09.2005
@@ -4901,7 +4917,6 @@ Beschluss
 13.12.2017
 29.05.2013
 04.12.2013
-17.09.2014
 
 Inkrafttreten
 01.01.2014
@@ -4919,6 +4934,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.12.2018
 01.01.2006
 01.01.2006
 01.01.2006
@@ -4948,7 +4964,6 @@ Inkrafttreten
 01.01.2018
 01.01.2013
 01.01.2014
-01.01.2015
 
 Änderung
 eingefügt
@@ -4966,18 +4981,19 @@ Titel geändert
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
-geändert
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -4987,7 +5003,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -5013,6 +5028,7 @@ BAG-Fundstelle
 11-132
 11-132
 11-132
+18-060
 05-110
 05-110
 05-110
@@ -5042,13 +5058,13 @@ BAG-Fundstelle
 17-068
 13-44
 14-10
-14-85
 
 860.111
 Element
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
+Art. 25a Abs. 1, d
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
@@ -5085,7 +5101,6 @@ Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
-Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
@@ -5094,11 +5109,6 @@ Art. 25a Abs. 1, l
 
 48
 Beschluss
-16.09.2015
-19.10.2016
-13.12.2017
-29.05.2013
-04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
@@ -5139,13 +5149,13 @@ Beschluss
 16.09.2015
 19.10.2016
 13.12.2017
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
 
 Inkrafttreten
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2013
-01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
@@ -5186,6 +5196,11 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
 
 Änderung
 geändert
@@ -5235,11 +5250,6 @@ geändert
 geändert
 
 BAG-Fundstelle
-15-79
-16-065
-17-068
-13-44
-14-10
 14-85
 15-79
 16-065
@@ -5280,9 +5290,15 @@ BAG-Fundstelle
 15-79
 16-065
 17-068
+13-44
+14-10
+14-85
+15-79
+16-065
 
 49
 Element
+Art. 25a Abs. 1, l
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
@@ -5315,6 +5331,7 @@ Art. 31h
 Art. 31i
 Art. 31i Abs. 4
 Art. 32 Abs. 3
+Art. 32 Abs. 3
 Art. 32 Abs. 4
 Art. 32 Abs. 4
 Art. 32a
@@ -5326,11 +5343,10 @@ Art. 32a Abs. 5
 Art. 32b
 Art. 32c
 Titel 4.2.1
-Art. 33
-Art. 33 Abs. 2, a
 
 860.111
 Beschluss
+13.12.2017
 29.05.2013
 04.12.2013
 17.09.2014
@@ -5363,6 +5379,7 @@ Beschluss
 23.10.2013
 29.10.2014
 23.10.2013
+22.08.2018
 02.11.2011
 20.06.2018
 02.11.2011
@@ -5374,10 +5391,9 @@ Beschluss
 02.11.2011
 02.11.2011
 19.10.2016
-19.10.2016
-20.10.2004
 
 Inkrafttreten
+01.01.2018
 01.01.2013
 01.01.2014
 01.01.2015
@@ -5410,6 +5426,7 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2014
+01.12.2018
 01.01.2012
 01.08.2018
 01.01.2012
@@ -5421,8 +5438,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2017
-01.01.2017
-01.01.2005
 
 Änderung
 geändert
@@ -5431,6 +5446,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5457,6 +5473,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -5468,10 +5485,9 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
-geändert
 
 BAG-Fundstelle
+17-068
 13-44
 14-10
 14-85
@@ -5504,6 +5520,7 @@ BAG-Fundstelle
 13-91
 14-107
 13-92
+18-060
 11-132
 18-050
 11-132
@@ -5515,11 +5532,11 @@ BAG-Fundstelle
 11-132
 11-132
 16-063
-16-063
-04-82
 
 860.111
 Element
+Art. 33
+Art. 33 Abs. 2, a
 Art. 33 Abs. 2, b
 Art. 33 Abs. 2, c
 Art. 33 Abs. 2, c
@@ -5563,11 +5580,11 @@ Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 3
 
 50
 Beschluss
+19.10.2016
+20.10.2004
 20.10.2004
 20.10.2004
 02.11.2011
@@ -5611,10 +5628,10 @@ Beschluss
 02.11.2011
 02.04.2013
 04.12.2013
-06.03.2014
-04.05.2015
 
 Inkrafttreten
+01.01.2017
+01.01.2005
 01.01.2005
 01.01.2005
 01.01.2012
@@ -5658,10 +5675,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2015
-01.01.2014
-01.01.2015
 
 Änderung
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -5698,8 +5715,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5709,6 +5724,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+16-063
+04-82
 04-82
 04-82
 11-132
@@ -5752,11 +5769,11 @@ BAG-Fundstelle
 11-132
 13-35
 14-10
-14-34
-15-40
 
 51
 Element
+Art. 34 Abs. 3
+Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 4
 Art. 34 Abs. 4
@@ -5800,11 +5817,11 @@ Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 2
-Art. 38 Abs. 2
-Art. 38 Abs. 2
 
 860.111
 Beschluss
+06.03.2014
+04.05.2015
 25.01.2016
 21.09.2005
 02.11.2011
@@ -5848,10 +5865,10 @@ Beschluss
 19.09.2012
 04.12.2013
 20.10.2004
-02.11.2011
-04.12.2013
 
 Inkrafttreten
+01.01.2014
+01.01.2015
 01.01.2016
 01.01.2006
 01.01.2013
@@ -5895,14 +5912,14 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2005
-01.01.2013
-01.01.2014
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -5933,12 +5950,10 @@ aufgehoben
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5946,6 +5961,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+14-34
+15-40
 16-009
 05-110
 11-132
@@ -5989,11 +6006,11 @@ BAG-Fundstelle
 12-78
 14-10
 04-82
-11-132
-14-10
 
 860.111
 Element
+Art. 38 Abs. 2
+Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 38 Abs. 3
 Art. 38 Abs. 3
@@ -6029,6 +6046,7 @@ Art. 41a
 Art. 41a
 Art. 41a Abs. 1
 Art. 41a Abs. 1
+Art. 41a Abs. 1
 Titel 4.2.6
 Titel 4.2.6
 Art. 41b
@@ -6036,12 +6054,11 @@ Art. 41b
 Art. 41b
 Art. 41b
 Art. 41b Abs. 1, c
-Art. 41b Abs. 1, d
-Art. 41b Abs. 2, c
-Art. 41b Abs. 2, d
 
 52
 Beschluss
+02.11.2011
+04.12.2013
 20.10.2004
 19.09.2012
 04.12.2013
@@ -6077,6 +6094,7 @@ Beschluss
 19.10.2016
 19.09.2012
 23.10.2013
+22.08.2018
 19.10.2016
 20.06.2018
 02.11.2011
@@ -6084,11 +6102,10 @@ Beschluss
 19.10.2016
 20.06.2018
 23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
 
 Inkrafttreten
+01.01.2013
+01.01.2014
 01.01.2005
 01.01.2013
 01.01.2015
@@ -6124,6 +6141,7 @@ Inkrafttreten
 01.01.2017
 01.01.2013
 01.01.2014
+01.12.2018
 01.01.2017
 01.08.2018
 01.01.2012
@@ -6131,14 +6149,13 @@ Inkrafttreten
 01.01.2017
 01.08.2018
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -6171,6 +6188,7 @@ eingefügt
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -6178,11 +6196,10 @@ Titel geändert
 Titel geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-eingefügt
 
 BAG-Fundstelle
+11-132
+14-10
 04-82
 12-78
 14-10
@@ -6218,6 +6235,7 @@ BAG-Fundstelle
 16-063
 12-78
 13-92
+18-060
 16-063
 18-050
 11-132
@@ -6225,12 +6243,12 @@ BAG-Fundstelle
 16-063
 18-050
 13-92
-13-92
-13-92
-13-92
 
 53
 Element
+Art. 41b Abs. 1, d
+Art. 41b Abs. 2, c
+Art. 41b Abs. 2, d
 Art. 41c
 Art. 41c
 Art. 41c
@@ -6277,6 +6295,9 @@ Anhang 6
 860.111
 Beschluss
 23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
 19.10.2016
 20.06.2018
 20.10.2004
@@ -6320,6 +6341,9 @@ Beschluss
 20.06.2018
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2017
 01.08.2018
@@ -6365,6 +6389,9 @@ Inkrafttreten
 
 Änderung
 eingefügt
+geändert
+eingefügt
+eingefügt
 Titel geändert
 aufgehoben
 Titel geändert
@@ -6409,6 +6436,9 @@ aufgehoben
 
 BAG-Fundstelle
 13-92
+13-92
+13-92
+13-92
 16-063
 18-050
 04-82
@@ -6450,6 +6480,10 @@ BAG-Fundstelle
 16-077
 13-92
 18-050
+
+860.111
+
+54
 
 1
 
