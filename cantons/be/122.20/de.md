@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/132426/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/132429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Ausländer- und zum Asylgesetz (EG AuG und
 AsylG)
-vom 20.01.2009 (Stand 01.06.2017)
+vom 20.01.2009 (Stand 01.12.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 12 der Bundesverfassung 1) und Artikel 29 der
@@ -64,7 +64,7 @@ SR 142.31
 Er kann die Verfügungskompetenz beim Vollzug des AuG ganz oder teilweise
 den Gemeinden übertragen. Gegen Verfügungen der Gemeindeorgane kann
 bei der Polizei- und Militärdirektion Beschwerde geführt werden. Für das Beschwerdeverfahren gelten die Bestimmungen des Gesetzes vom 23. Mai 1989
-über die Verwaltungsrechtspflege (VRPG6)).
+über die Verwaltungsrechtspflege (VRPG1)).
 Art. 2a *
 Interinstitutionelle Zusammenarbeit
 1
@@ -98,7 +98,7 @@ a
 b
 c
 
-6)
+1)
 
 die für die Gewährung der Sozialhilfe nach Absatz 1 zuständige Stelle,
 die Berechnung der Frist von sieben Jahren nach Absatz 1 Buchstaben c
@@ -192,8 +192,8 @@ ausgeglichene regionale Verteilung und eine kostengünstige Unterbringung zu
 achten.
 2
 
-Die Unterkünfte müssen durch ihre Grösse, Beschaffenheit und Lage eine angemessene Unterbringung und Betreuung der Personen nach Artikel 3 Absatz
-1 ermöglichen.
+Die Unterkünfte müssen durch ihre Grösse, Beschaffenheit und Lage eine
+angemessene Unterbringung und Betreuung der Personen nach Artikel 3 Absatz 1 ermöglichen.
 3
 
 Der Kanton trägt die Kosten für den Betrieb von Unterkünften sowie für die
@@ -346,94 +346,65 @@ Art. 12a * Vollzug
 Die zuständige Stelle der Polizei- und Militärdirektion vollzieht die freiheitsentziehenden Zwangsmassnahmen des Ausländerrechts in geeigneten Räumlichkeiten.
 2
 
-Die inhaftierten Personen sind getrennt von Personen, die sich in Untersuchungshaft oder im Vollzug von Strafen und Massnahmen befinden, unterzubringen.
+Die Bestimmungen der Justizvollzugsgesetzgebung finden Anwendung, soweit dies mit dem Zweck des Freiheitsentzugs vereinbar ist und nachfolgend
+keine besonderen Regelungen getroffen werden. *
 3
 
-Den Bedürfnissen von Schutzbedürftigen und Familien mit Kindern ist bei der
-Ausgestaltung der Haft Rechnung zu tragen.
-Art. 12b * Rechte der inhaftierten Personen
+…*
+
+Art. 12b * Rechte der Eingewiesenen *
 1
-Die inhaftierten Personen haben Anspruch auf Achtung ihrer Persönlichkeit
-und ihrer Menschenwürde.
+Die Eingewiesenen haben Anspruch auf täglich mindestens eine Stunde Aufenthalt im Freien. *
 2
 
-Ihre verfassungsmässigen und gesetzlichen Rechte dürfen nur soweit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des
-Betriebs der Institution erfordern.
-3
+Soweit nicht Gründe der Sicherheit und Ordnung entgegenstehen, haben Eingewiesene zudem Anspruch auf *
+a*
+b*
 
-Der Vollzug wird so ausgestaltet, dass er den allgemeinen Lebensverhältnissen so weit als möglich entspricht, die Betreuung der inhaftierten Personen
-gewährleistet und schädlichen Folgen des Freiheitsentzugs entgegenwirkt.
+gemeinschaftliche Unterbringung und soziale Kontakte,
+nicht überwachte telefonische und briefliche Kontakte zur Aussenwelt und
+nicht überwachten Empfang von Besuch.
+3
+Dauert der Freiheitsentzug länger als zwei Monate, wird den Eingewiesenen
+eine angemessene Arbeit angeboten. *
+4
+
+Den Bedürfnissen von Schutzbedürftigen und Familien mit Kindern ist bei der
+Ausgestaltung des Vollzugs Rechnung zu tragen. *
+5
+
+…*
 
 122.20
 
 8
 
-4
-
-Die inhaftierten Personen haben insbesondere Anspruch auf täglichen Aufenthalt an der frischen Luft. Sie haben weiter Anspruch auf gemeinschaftliche Unterbringung und soziale Kontakte, auf nicht überwachte telefonische und briefliche Kontaktaufnahme zur Aussenwelt und nicht überwachten Empfang von Besuch, soweit nicht Gründe der Sicherheit und Ordnung entgegenstehen.
-5
-
-Dauert die Freiheitsentziehung länger als zwei Monate, wird ihnen eine angemessene Arbeit angeboten.
-Art. 12c * Pflichten der inhaftierten Personen
+Art. 12c * Sicherheit und Ordnung *
 1
-Die inhaftierten Personen müssen die Vollzugsvorschriften einhalten und den
-Anordnungen der Leitung und des Personals der Institution sowie der zuständigen Stelle der Polizei- und Militärdirektion Folge leisten. Sie haben alles zu unterlassen, was die geordnete Durchführung des Vollzugs und die Aufrechterhaltung von Sicherheit und Ordnung gefährdet.
+Die Bestimmungen der Justizvollzugsgesetzgebung zu Sicherheit und Ordnung sind anwendbar, soweit dies mit dem Zweck des Freiheitsentzugs vereinbar ist. *
 2
 
-Neu inhaftierte Personen müssen sich zur Abklärung allfälliger Beeinträchtigungen ihres Gesundheitszustands einer körperlichen Untersuchung durch
-medizinisches Fachpersonal unterziehen.
-Art. 12d * Sicherheit, Ordnung, unmittelbarer Zwang
+Die Artikel 28, 30 und 40 des Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG)1) sind nicht anwendbar. *
+Art. 12d * Rechtsschutz *
 1
-Die Bestimmungen über Sicherheit, Ordnung und unmittelbaren Zwang der
-Artikel 55, 57, 58 und 60 des Gesetzes vom 25. Juni 2003 über den Straf- und
-Massnahmenvollzug (SMVG1)) sind für den Vollzug freiheitsentziehender
-Zwangsmassnahmen des Ausländerrechts anwendbar.
+Gegen Verfügungen der Leitung der Vollzugseinrichtung können die Eingewiesenen Beschwerde bei der Polizei- und Militärdirektion führen. *
 2
 
-Verlegungen gemäss Artikel 58 Absatz 3 SMVG werden durch die Leitung der
-Institution angeordnet.
-Art. 12e * Disziplinarrecht
-1
-Die Bestimmungen über das Disziplinarrecht nach den Artikeln 75 bis 79
-SMVG sind für den Vollzug freiheitsentziehender Zwangsmassnahmen des
-Ausländerrechts anwendbar, soweit sie mit dem Haftzweck vereinbar sind.
-Art. 12f * Rechtsschutz
-1
-Verfügungen der Leitung der Vollzugsinstitution können mit Beschwerde bei
-der Polizei- und Militärdirektion angefochten werden. Deren Entscheide können
-mit Beschwerde beim Verwaltungsgericht angefochten werden.
-
-1)
-
-BSG 341.1
-
-9
-
-122.20
-
-2
-
-Das Verfahren richtet sich unter Vorbehalt der nachfolgenden Regelungen
-nach dem VRPG:
-a
-
-Die Beschwerdefrist beträgt in disziplinarischen Angelegenheiten drei
-Tage.
-b
-Die Beschwerde hat keine aufschiebende Wirkung.
+Entscheide der Polizei- und Militärdirektion können mit Beschwerde beim Verwaltungsgericht angefochten werden. *
 3
-Die Beschwerde an die Polizei- und Militärdirektion ist innert der Beschwerdefrist bei der zuständigen Stelle der Polizei- und Militärdirektion einzureichen.
-Diese versucht nach Durchführung eines einfachen Schriftenwechsels eine
-gütliche Einigung herbeizuführen. Gelingt ihr dies nicht innerhalb von 30 Tagen
-seit Beschwerdeeinreichung, leitet sie die Akten zur weiteren Behandlung an
-die Polizei- und Militärdirektion weiter.
-4
 
-Das Einigungsverfahren findet nicht statt, wenn die Erteilung der aufschiebenden Wirkung beantragt wird.
-Art. 12g * Ausführungsbestimmungen
+Die Beschwerde hat keine aufschiebende Wirkung. *
+
+Art. 12e * Ausführungsbestimmungen *
 1
-Der Regierungsrat regelt die Einzelheiten des Vollzugs freiheitsentziehender
-Massnahmen des Ausländerrechts durch Verordnung.
+Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
+Art. 12f *
+
+…
+
+Art. 12g *
+
+…
 
 6 Gebühreninkasso
 Art. 13
@@ -449,20 +420,21 @@ Art. 14
 1
 Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis
 spätestens 31. Dezember 2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom 11. Juni 2001 über die
-öffentliche Sozialhilfe (Sozialhilfegesetz, SHG 1)) erfolgt bis spätestens 31. Dezember 2010.
-
+öffentliche Sozialhilfe (Sozialhilfegesetz, SHG 2)) erfolgt bis spätestens 31. Dezember 2010.
 1)
+2)
 
+BSG 341.1
 BSG 860.1
 
-122.20
+9
 
-10
+122.20
 
 Art. 15
 Änderung eines Erlasses
 1
-Das Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG2)) wird wie folgt geändert:
+Das Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG1)) wird wie folgt geändert:
 Art. 16
 Inkrafttreten
 1
@@ -477,13 +449,13 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 1259 vom 1. Juli 2009:
 Inkraftsetzung auf den 1. Januar 2010
 
-2)
+1)
 
 BSG 860.1
 
-11
-
 122.20
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -511,6 +483,24 @@ Beschluss
 24.11.2016
 24.11.2016
 24.11.2016
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 Inkrafttreten
 01.01.2010
@@ -537,6 +527,24 @@ Inkrafttreten
 01.06.2017
 01.06.2017
 01.06.2017
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Erlass
@@ -563,6 +571,24 @@ Art. 4c
 Art. 4d
 Art. 7 Abs. 1
 Art. 9 Abs. 3
+Art. 12a Abs. 2
+Art. 12a Abs. 3
+Art. 12b
+Art. 12b Abs. 1
+Art. 12b Abs. 2
+Art. 12b Abs. 2, a
+Art. 12b Abs. 2, b
+Art. 12b Abs. 3
+Art. 12b Abs. 4
+Art. 12b Abs. 5
+Art. 12c
+Art. 12c Abs. 1
+Art. 12c Abs. 2
+Art. 12d
+Art. 12d Abs. 1
+Art. 12d Abs. 2
+Art. 12d Abs. 3
+Art. 12e
 
 Änderung
 Erstfassung
@@ -589,6 +615,24 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
 
 BAG-Fundstelle
 09-78
@@ -615,6 +659,51 @@ BAG-Fundstelle
 17-023
 17-023
 17-023
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+
+11
+Beschluss
+23.01.2018
+23.01.2018
+23.01.2018
+
+122.20
+Inkrafttreten
+01.12.2018
+01.12.2018
+01.12.2018
+
+Element
+Art. 12e Abs. 1
+Art. 12f
+Art. 12g
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+18-074
+18-074
+18-074
 
 122.20
 
@@ -640,12 +729,30 @@ Art. 12
 Art. 12 Abs. 3
 Art. 12 Abs. 3, c
 Art. 12a
+Art. 12a Abs. 2
+Art. 12a Abs. 3
 Art. 12b
+Art. 12b
+Art. 12b Abs. 1
+Art. 12b Abs. 2
+Art. 12b Abs. 2, a
+Art. 12b Abs. 2, b
+Art. 12b Abs. 3
+Art. 12b Abs. 4
+Art. 12b Abs. 5
 Art. 12c
+Art. 12c
+Art. 12c Abs. 1
+Art. 12c Abs. 2
 Art. 12d
+Art. 12d
+Art. 12d Abs. 1
+Art. 12d Abs. 2
+Art. 12d Abs. 3
 Art. 12e
+Art. 12e
+Art. 12e Abs. 1
 Art. 12f
-Art. 12g
 
 Beschluss
 20.01.2009
@@ -666,11 +773,29 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
+23.01.2018
+23.01.2018
 20.03.2013
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 20.03.2013
+23.01.2018
+23.01.2018
+23.01.2018
 20.03.2013
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 20.03.2013
-20.03.2013
+23.01.2018
+23.01.2018
 20.03.2013
 
 Inkrafttreten
@@ -692,11 +817,29 @@ Inkrafttreten
 01.11.2013
 01.11.2013
 01.11.2013
+01.12.2018
+01.12.2018
 01.11.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.11.2013
+01.12.2018
+01.12.2018
+01.12.2018
 01.11.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.11.2013
-01.11.2013
+01.12.2018
+01.12.2018
 01.11.2013
 
 Änderung
@@ -718,11 +861,29 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
-eingefügt
+Titel geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -744,9 +905,54 @@ BAG-Fundstelle
 13-65
 13-65
 13-65
+18-074
+18-074
 13-65
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
 13-65
+18-074
+18-074
+18-074
 13-65
+18-074
+18-074
+18-074
+18-074
 13-65
+18-074
+18-074
 13-65
+
+13
+Element
+Art. 12f
+Art. 12g
+Art. 12g
+
+122.20
+Beschluss
+23.01.2018
+20.03.2013
+23.01.2018
+
+Inkrafttreten
+01.12.2018
+01.11.2013
+01.12.2018
+
+Änderung
+aufgehoben
+eingefügt
+aufgehoben
+
+BAG-Fundstelle
+18-074
 13-65
+18-074

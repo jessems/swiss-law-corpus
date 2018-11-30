@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/132426/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/132429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
 les étrangers (LiLFAE)
-du 20.01.2009 (état au 01.06.2017)
+du 20.01.2009 (état au 01.12.2018)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 12 de la Constitution fédérale 1) et de l’article 29 de la
@@ -65,7 +65,7 @@ RS 142.31
 
 Il peut déléguer aux communes, totalement ou en partie, la compétence de
 rendre des décisions concernant l’exécution de la LEtr. Les décisions des organes communaux peuvent être attaquées par voie de recours auprès de la Direction de la police et des affaires militaires. Les dispositions de la loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA) 6) s’appliquent
+mai 1989 sur la procédure et la juridiction administratives (LPJA) 1) s’appliquent
 à la procédure de recours.
 Art. 2a *
 Collaboration interinstitutionelle
@@ -99,7 +99,7 @@ a
 b
 c
 
-6)
+1)
 
 le service compétent pour l’octroi de l’aide sociale selon l’alinéa 1,
 le mode de calcul du délai de sept ans prévu à l’alinéa 1, lettres c et d,
@@ -345,91 +345,70 @@ Le service compétent de la Direction de la police et des affaires militaires ex
 étrangers et requérant une privation de liberté.
 2
 
-Les personnes détenues le sont séparément des personnes qui se trouvent
-en détention avant jugement ou en exécution de peines et de mesures.
+Les dispositions de la législation sur l'exécution judiciaire sont applicables
+dans la mesure où elles sont compatibles avec le but de la privation de liberté
+et que la présente loi ne contient pas de dispositions particulières. *
 3
 
-La forme de la détention doit tenir compte des besoins des personnes vulné rables et des familles accompagnées d’enfants.
-Art. 12b * Droits
+…*
+
+Art. 12b * Droits des personnes détenues *
 1
-La personne détenue a droit au respect de sa personnalité et de sa dignité.
+Les personnes détenues ont le droit de séjourner quotidiennement à l'air libre
+pendant au moins une heure. *
 2
 
-Ses droits constitutionnels et légaux ne peuvent être restreints que dans la
-mesure où l’exige l’objectif de la détention et le fonctionnement de l’établissement de détention.
-3
+Pour autant qu'aucun motif lié à la sécurité et à l'ordre ne s'y oppose, elles ont
+droit de plus *
+a*
+b*
 
-L’exécution est conçue de manière à ce qu’elle soit conforme, dans la mesure
-du possible, aux conditions de vie générales, que l’assistance à la personne
-détenue soit garantie et qu’elle pallie les conséquences négatives de la priva tion de liberté.
+à un hébergement en commun et à des contacts sociaux,
+à des contacts non surveillés avec l'extérieur, par téléphone et par courrier, et à la réception de visites sans surveillance.
+3
+Si la privation de liberté excède deux mois, un travail approprié leur est proposé. *
 4
 
-En particulier, la personne détenue a droit, chaque jour, à passer un moment
-en plein air. Elle a droit à l’hébergement en commun et aux contacts sociaux,
-aux contacts extérieurs non contrôlés par courrier ou par téléphone, et aux vi sites non surveillées, pour autant que des motifs dictés par le maintien de
-l’ordre et de la sécurité ne s’y opposent pas.
+L'aménagement de l'exécution doit tenir compte des besoins des personnes
+vulnérables et des familles accompagnées d'enfants. *
+5
+
+…*
 
 122.20
 
 8
 
-5
-
-Si la privation de liberté excède deux mois, un travail approprié lui est proposé.
-Art. 12c * Obligations
+Art. 12c * Sécurité et ordre *
 1
-La personne détenue doit respecter les prescriptions d’exécution et suivre les
-ordres donnés par la direction et le personnel de l’établissement de détention
-ainsi que par le service compétent de la Direction de la police et des affaires
-militaires. Elle doit s’abstenir de tout acte qui pourrait compromettre l’exécution
-et le maintien de l’ordre et de la sécurité.
+Les dispositions de la législation sur l'exécution judiciaire au sujet de la sécurité et de l'ordre sont applicables dans la mesure où elles sont compatibles
+avec le but de la privation de liberté. *
 2
 
-La personne entrant en détention doit se soumettre à un examen médical ef fectué par un professionnel ou une professionnelle de la santé, destiné à déceler d’éventuels problèmes de santé.
-Art. 12d * Ordre et sécurité, contrainte directe
+Les articles 28, 30 et 40 de la loi du 23 janvier 2018 sur l'exécution judiciaire
+(LEJ)1) ne sont pas applicables. *
+Art. 12d * Protection juridique *
 1
-Les dispositions sur l’ordre, la sécurité et la contrainte directe des articles 55,
-57, 58 et 60 de la loi du 25 juin 2003 sur l’exécution des peines et mesures
-(LEPM)1) s’appliquent à l’exécution des mesures de contrainte relevant du droit
-des étrangers et requérant la privation de liberté.
+Les personnes détenues peuvent former recours devant la Direction de la police et des affaires militaires contre les décisions rendues par la direction de
+l'établissement d'exécution. *
 2
 
-Les transferts au sens de l’article 58, alinéa 3 LEPM sont ordonnés par la direction de l’établissement de détention.
-Art. 12e * Droit disciplinaire
-1
-Les dispositions sur le droit disciplinaire des articles 75 à 79 LEPM s’appliquent à l’exécution des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté, dans la mesure où elles sont compatibles avec le but de la détention.
-Art. 12f * Voies de droit
-1
-Les décisions rendues par la direction de l’établissement peuvent être contestées par un recours adressé à la Direction de la police et des affaires militaires.
-Les décisions de celle-ci peuvent être contestées devant le Tribunal administratif.
-2
-
-La procédure devant le Tribunal administratif est régie par la LPJA sous ré serve des dispositions suivantes:
-a
-b
-1)
-
-pour les décisions disciplinaires, le délai de recours est de trois jours;
-le recours disciplinaire n’a pas d’effet suspensif.
-RSB 341.1
-
-9
-
-122.20
-
+Les décisions rendues par la Direction de la police et des affaires militaires
+peuvent être contestées devant le Tribunal administratif. *
 3
 
-Le recours devant la Direction de la police et des affaires militaires doit parvenir au service compétent dans le délai prévu. Celui-ci tente de trouver un accord à l’amiable après un simple échange d’écritures. S’il n’y parvient pas dans
-le délai de 30 jours à compter du dépôt du recours, il transmet le dossier à la
-Direction de la police et des affaires militaires pour la suite de la procédure.
-4
+Le recours n'a pas d'effet suspensif. *
 
-La procédure de conciliation n’est pas engagée si l’octroi de l’effet suspensif
-est demandé.
-Art. 12g * Dispositions d’exécution
+Art. 12e * Dispositions d'exécution *
 1
-Le Conseil-exécutif règle par voie d’ordonnance les modalités de l’exécution
-des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté.
+Le Conseil-exécutif règle les détails par voie d'ordonnance. *
+Art. 12f *
+
+…
+
+Art. 12g *
+
+…
 
 6 Encaissement des émoluments
 Art. 13
@@ -446,27 +425,29 @@ Disposition transitoire
 1
 Pour l’aide sociale des personnes admises provisoirement entrées en Suisse
 le 31 décembre 2003 au plus tard, l’application du calcul prévu aux articles 31
-et suivants de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1) commence le
+et suivants de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 2) commence le
 31 décembre 2010 au plus tard.
+1)
+2)
+
+RSB 341.1
+RSB 860.1
+
+9
+
+122.20
+
 Art. 15
 Modification d’un acte législatif
 1
-La loi du 11 juin 2001 sur l’aide sociale (LASoc)2) est modifiée comme suit:
+La loi du 11 juin 2001 sur l’aide sociale (LASoc)1) est modifiée comme suit:
 Art. 16
 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
-1)
-2)
-
-RSB 860.1
-RSB 860.1
-
-122.20
 Berne, le 19 novembre 2015
 
-10
 Au nom du Grand Conseil,
 le président: Jost
 le secrétaire général: Trees
@@ -474,9 +455,13 @@ le secrétaire général: Trees
 ACE n° 1259 du 1er juillet 2009:
 entrée en vigueur le 1er janvier 2010
 
-11
+1)
+
+RSB 860.1
 
 122.20
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -504,6 +489,23 @@ Décision
 24.11.2016
 24.11.2016
 24.11.2016
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 Entrée en vigueur
 01.01.2010
@@ -530,6 +532,23 @@ Entrée en vigueur
 01.06.2017
 01.06.2017
 01.06.2017
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Elément
 
@@ -561,6 +580,23 @@ Art. 4c
 Art. 4d
 Art. 7 al. 1
 Art. 9 al. 3
+Art. 12a al. 2
+Art. 12a al. 3
+Art. 12b
+Art. 12b al. 1
+Art. 12b al. 2
+Art. 12b al. 2, a
+Art. 12b al. 2, b
+Art. 12b al. 3
+Art. 12b al. 4
+Art. 12b al. 5
+Art. 12c
+Art. 12c al. 1
+Art. 12c al. 2
+Art. 12d
+Art. 12d al. 1
+Art. 12d al. 2
+Art. 12d al. 3
 
 première version
 modifié
@@ -586,6 +622,23 @@ introduit
 introduit
 modifié
 modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
 
 09-78
 09-147
@@ -611,6 +664,58 @@ modifié
 17-023
 17-023
 17-023
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+
+11
+Décision
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+
+122.20
+Entrée en vigueur
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 12e
+Art. 12e al. 1
+Art. 12f
+Art. 12g
+
+titre modifié
+modifié
+abrogé
+abrogé
+
+18-074
+18-074
+18-074
+18-074
 
 122.20
 
@@ -639,12 +744,29 @@ Art. 12
 Art. 12 al. 3
 Art. 12 al. 3, c
 Art. 12a
+Art. 12a al. 2
+Art. 12a al. 3
 Art. 12b
+Art. 12b
+Art. 12b al. 1
+Art. 12b al. 2
+Art. 12b al. 2, a
+Art. 12b al. 2, b
+Art. 12b al. 3
+Art. 12b al. 4
+Art. 12b al. 5
 Art. 12c
+Art. 12c
+Art. 12c al. 1
+Art. 12c al. 2
 Art. 12d
+Art. 12d
+Art. 12d al. 1
+Art. 12d al. 2
+Art. 12d al. 3
 Art. 12e
-Art. 12f
-Art. 12g
+Art. 12e
+Art. 12e al. 1
 
 20.01.2009
 19.11.2015
@@ -664,12 +786,29 @@ Art. 12g
 20.03.2013
 20.03.2013
 20.03.2013
+23.01.2018
+23.01.2018
 20.03.2013
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 20.03.2013
+23.01.2018
+23.01.2018
+23.01.2018
 20.03.2013
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 20.03.2013
-20.03.2013
-20.03.2013
+23.01.2018
+23.01.2018
 
 Entrée en vigueur
 01.01.2010
@@ -690,12 +829,29 @@ Entrée en vigueur
 01.11.2013
 01.11.2013
 01.11.2013
+01.12.2018
+01.12.2018
 01.11.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.11.2013
+01.12.2018
+01.12.2018
+01.12.2018
 01.11.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.11.2013
-01.11.2013
-01.11.2013
+01.12.2018
+01.12.2018
 
 Modification
 
@@ -719,12 +875,29 @@ modifié
 modifié
 abrogé
 introduit
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
 introduit
 introduit
+modifié
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
 introduit
 introduit
-introduit
-introduit
+titre modifié
+modifié
 
 09-78
 16-068
@@ -744,9 +917,64 @@ introduit
 13-65
 13-65
 13-65
+18-074
+18-074
 13-65
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
 13-65
+18-074
+18-074
+18-074
 13-65
+18-074
+18-074
+18-074
+18-074
 13-65
+18-074
+18-074
+
+13
+
+122.20
+
+Elément
+
+Décision
+
+Art. 12f
+Art. 12f
+Art. 12g
+Art. 12g
+
+20.03.2013
+23.01.2018
+20.03.2013
+23.01.2018
+
+Entrée en vigueur
+01.11.2013
+01.12.2018
+01.11.2013
+01.12.2018
+
+Modification
+
+Référence ROB
+
+introduit
+abrogé
+introduit
+abrogé
+
 13-65
+18-074
 13-65
+18-074
