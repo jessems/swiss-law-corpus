@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Verordnung vom 29. September 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAV)"
 short: "ALBAV"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20171201-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ länderbezogener Berichte multinationaler Konzerne
 654.11
 
 (ALBAV)
-vom 29. September 2017 (Stand am 1. Dezember 2017)
+vom 29. September 2017 (Stand am 1. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Juni 20171 über den internationalen
@@ -92,12 +92,12 @@ zusätzliche Informationen, die der berichtende Rechtsträger als notwendig
 oder nützlich erachtet, sowie Angaben zur Art der sonstigen Tätigkeiten
 (Tabelle 3 des Anhangs).
 
-Art. 2
+Art. 22
 
 Wahlmöglichkeiten
 (Art. 3 Abs. 2 ALBAG)
 
-Sehen die OECD-Leitlinien vom 6. September 20172 für den länderbezogenen
+Sehen die OECD-Leitlinien vom 13. September 20183 für den länderbezogenen
 Bericht Wahlmöglichkeiten vor, so können diese von jedem berichtenden Rechtsträger in Anspruch genommen werden.
 Art. 3
 
@@ -121,9 +121,12 @@ Schweiz ansässige konstitutive Rechtsträger des multinationalen Konzerns den
 Bericht einreichen wird.
 
 2
+3
 
 2
 
+Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Dez. 2018
+(AS 2018 4051).
 Die OECD-Leitlinien können bei der ESTV kostenlos abgerufen werden unter
 www.estv.admin.ch > Internationales Steuerrecht > Fachinformationen > Country-byCountry-Reporting CbCR > Publikationen > Dokumente der OECD.
 
@@ -144,12 +147,15 @@ Kalenderjahres die Unternehmens-Identifikationsnummer der in der Schweiz ansäss
 
 ESTV ordnet die erhaltenen Berichte aufgrund der UnternehmensIdentifikationsnummer sowie nötigenfalls aufgrund weiterer nach dem anwendbaren
 Abkommen zur Identifikation erforderlicher Angaben den Kantonen zu.
+
 3 Sie macht die Berichte im Abrufverfahren der zur Festsetzung und Erhebung der
+
 direkten Steuern zuständigen Behörde des Kantons zugänglich, in dem die in der
 Schweiz ansässigen konstitutiven Rechtsträger steuerpflichtig sind.
-4 Mitarbeiterinnen und Mitarbeiter dieser Behörde haben nur dann auf diese Informationen Zugriff im Abrufverfahren, wenn sie sich durch zwei Faktoren authentifizieren, wobei einer der Faktoren ein physisches, eindeutiges und fälschungssicheres
-Identifikationsmerkmal sein muss.
+4 Mitarbeiterinnen und Mitarbeiter dieser Behörde haben nur dann auf diese Infor-
 
+mationen Zugriff im Abrufverfahren, wenn sie sich durch zwei Faktoren authentifizieren, wobei einer der Faktoren ein physisches, eindeutiges und fälschungssicheres
+Identifikationsmerkmal sein muss.
 Art. 6
 
 Organisation und Führung des Informationssystems
@@ -159,7 +165,9 @@ Organisation und Führung des Informationssystems
 
 der Plattform des Bundesamts für Informatik und Telekommunikation im Auftrag
 der ESTV betrieben.
-2 Werden gleiche Daten von verschiedenen Organisationseinheiten der ESTV bearbeitet, so können die entsprechenden Informationssysteme zum Austausch von
+2 Werden gleiche Daten von verschiedenen Organisationseinheiten der ESTV bear-
+
+beitet, so können die entsprechenden Informationssysteme zum Austausch von
 Stammdaten vernetzt werden, soweit dies für eine effiziente Datenbearbeitung
 notwendig ist.
 3 Das Eidgenössische Finanzdepartement regelt die Organisation und den Betrieb
@@ -275,7 +283,7 @@ other than Cash
 and Cash
 Equivalents]
 
-3
+4
 
 6
 1.
@@ -291,7 +299,7 @@ Equivalents]
 3.
 
 Die Art der sonstigen Tätigkeiten des konstitutiven Rechtsträgers des multinationalen Konzerns ist als zusätzliche Information in Tabelle 3 anzugeben.
-Sonstige Tätigkeiten3
+Sonstige Tätigkeiten4
 [other]
 
 Ruhend

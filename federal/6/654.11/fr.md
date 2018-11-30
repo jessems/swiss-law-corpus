@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Ordonnance du 29 septembre 2017 sur l'échange international automatique des déclarations pays par pays des groupes d'entreprises multinationales (OEDPP)"
 short: "OEDPP"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20171201-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’échange international automatique des déclarations
 pays par pays des groupes d’entreprises multinationales
 (OEDPP)
-du 29 septembre 2017 (Etat le 1er décembre 2017)
+du 29 septembre 2017 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 juin 2017 sur l’échange international automatique des
@@ -50,6 +50,8 @@ b.
 une liste de toutes les entités constitutives du groupe d’entreprises multinationales contenant les données suivantes sur leurs principales activités dans
 les juridictions fiscales dont elles sont résidentes ou dans lesquelles elles ont
 été fondées ou inscrites au registre du commerce (tableau 2 de l’annexe):
+1. recherche et développement (R&D),
+2. détention ou gestion de droits de propriété intellectuelle,
 
 RO 2017 5919
 1
@@ -61,8 +63,6 @@ RS 654.1
 
 Echange des déclarations pays par pays en matière fiscale
 
-1.
-2.
 3.
 4.
 5.
@@ -76,8 +76,6 @@ Echange des déclarations pays par pays en matière fiscale
 13.
 c.
 
-recherche et développement (R&D),
-détention ou gestion de droits de propriété intellectuelle,
 achats ou approvisionnement,
 fabrication ou production,
 vente, commercialisation ou distribution,
@@ -94,13 +92,13 @@ des informations complémentaires que l’entité déclarante juge nécessaires
 ou utiles, ainsi que des données sur la nature des autres activités (tableau 3
 de l’annexe).
 
-Art. 2
+Art. 22
 
 Possibilités de choix
 (art. 3, al. 2, LEDPP)
 
-Si les instructions du 6 septembre 2017 de l’Organisation de coopération et de
-développement économiques (OCDE)2 donnent des possibilités de choix quant à la
+Si les instructions du 13 septembre 2018 de l’Organisation de coopération et de
+développement économiques (OCDE)3 donnent des possibilités de choix quant à la
 déclaration pays par pays, toute entité déclarante peut exploiter ces possibilités.
 Art. 3
 
@@ -122,9 +120,12 @@ la déclaration, l’AFC lui demande de lui communiquer dans les 30 jours quelle
 entité constitutive du groupe d’entreprises multinationales résidente de Suisse fournira la déclaration.
 
 2
+3
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er déc. 2018
+(RO 2018 4051).
 Les instructions de l’OCDE peuvent être consultées gratuitement sur le site Internet de
 l’AFC à l’adresse www.estv.admin.ch > Droit fiscal international > Informations spécialisées > Country-by-Country-Reporting CbCR > Publications > Documents de l’OCDE.
 
@@ -142,14 +143,13 @@ Attribution des déclarations pays par pays et procédure d’appel
 
 année civile le numéro d’identification des entreprises des entités constitutives
 résidentes de Suisse au sens de l’art. 2, let. e, LEDPP.
-
 2 L’AFC attribue aux cantons les déclarations qu’elle a reçues, en se fondant sur le
+
 numéro d’identification des entreprises ou, au besoin, sur d’autres indications requises pour l’identification selon la convention applicable.
 3 Elle donne accès aux déclarations, au moyen d’une procédure d’appel, aux autori-
 
 tés compétentes pour la taxation et pour la perception des impôts directs du canton
 dans lequel les entités constitutives résidentes de Suisse sont assujetties à l’impôt.
-
 4 Les collaborateurs de ces autorités n’ont accès aux renseignements au moyen d’une
 
 procédure d’appel que s’ils disposent d’une authentification à deux facteurs, dont
@@ -257,9 +257,9 @@ base des règlements effectifs
 Paid (on Cash
 Basis)]
 
+Impôts sur les
 Capital social
 Bénéfices non
-Impôts sur les
 bénéfices dus de [Stated Capital] distribués avant
 l’année en cours
 affectation des
@@ -284,7 +284,7 @@ other than Cash
 and Cash
 Equivalents]
 
-3
+4
 
 6
 1.
@@ -300,7 +300,7 @@ Equivalents]
 3.
 
 Veuillez préciser la nature des autres activités de l’entité constitutive dans les informations complémentaires du tableau 3.
-Autres activités3
+Autres activités4
 [other]
 
 Activités dormantes
