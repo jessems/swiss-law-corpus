@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181120-it-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ determinate sostanze, preparati e oggetti
 particolarmente pericolosi
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 20 novembre 2018)
+del 18 maggio 2005 (Stato 1° dicembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -191,21 +191,13 @@ lettere a o b
 
 autorità cantonale
 
-Art. 4a17
-
-Impieghi non soggetti ad autorizzazione
-
-Un’autorizzazione per l’impiego secondo l’articolo 4 lettera b non è necessaria per lo
-spargimento di organismi con un aeromobile senza occupanti.
 15
 16
-17
 
 Nuovo testo giusta il n. I 6 dell’O del 4 set. 2013 (Riorganizzazione del settore della
 sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
 (RU 2015 2367).
-Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 
 3
 
@@ -213,6 +205,12 @@ Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 
 
 Protezione dell’equilibrio ecologico
 
+Art. 4a17
+
+Impieghi non soggetti ad autorizzazione
+
+Un’autorizzazione per l’impiego secondo l’articolo 4 lettera b non è necessaria per lo
+spargimento di organismi con un aeromobile senza occupanti.
 Art. 5
 
 Presupposti per il rilascio dell’autorizzazione
@@ -263,7 +261,7 @@ Utilizzazioni di sostanze e preparati soggette ad autorizzazione
 soltanto da persone fisiche che dispongono di un’apposita autorizzazione speciale o
 sotto la loro direzione:
 a.
-
+17
 18
 19
 20
@@ -271,11 +269,7 @@ a.
 4
 
 l’impiego di:
-1. prodotti fitosanitari,
-2. antiparassitari per conto di terzi,
-3. prodotti per la disinfezione dell’acqua nelle piscine pubbliche,
-4. prodotti per la protezione del legno;
-
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
 (RU 2015 2367).
 Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
@@ -284,7 +278,17 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 20
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
+1.
+2.
+3.
+4.
+
 814.81
+
+prodotti fitosanitari,
+antiparassitari per conto di terzi,
+prodotti per la disinfezione dell’acqua nelle piscine pubbliche,
+prodotti per la protezione del legno;
 
 b.21 l’utilizzazione di prodotti refrigeranti:
 1. nella fabbricazione, nel montaggio, nella manutenzione e nello smaltimento di apparecchi o impianti che servono per la refrigerazione, la
@@ -343,12 +347,21 @@ essere considerato equivalente a un’autorizzazione speciale.
 l’esperienza professionale come equivalente a un’autorizzazione professionale.
 5 Gli articoli 9–11 si applicano per analogia:
 
-21
-
 a.
+
+21
 
 alle autorizzazioni speciali rilasciate in Stati membri dell’UE e dell’AELS
 (cpv. 2);
+
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6161).
+
+5
+
+814.81
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -358,15 +371,7 @@ c.
 
 all’esperienza professionale riconosciuta come equivalente a un’autorizzazione speciale (cpv. 4).
 
-Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6161).
-
-5
-
-814.81
 Art. 9
-
-Protezione dell’equilibrio ecologico
 
 Campo d’applicazione locale
 
@@ -424,6 +429,12 @@ esami e del rilascio delle autorizzazioni speciali.
 
 della sua sfera di competenza.
 
+6
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
 Capitolo 3: Esecuzione
 Art. 13
 
@@ -431,14 +442,7 @@ Cantoni
 
 I Cantoni vigilano sul rispetto delle disposizioni della presente ordinanza, salvo nei
 casi in cui le competenze sono disciplinate diversamente.
-
-6
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
 Art. 14
-
-814.81
 
 Confederazione
 
@@ -483,20 +487,6 @@ difesa nazionale l’esecuzione è retta dall’articolo 82 dell’ordinanza del
 3 Per i concimi l’esecuzione è inoltre retta, a titolo supplementare, dalle prescrizioni
 esecutive dell’ordinanza del 10 gennaio 200126 sui concimi.
 
-Art. 17
-
-Sorveglianza dell’importazione e dell’esportazione
-
-1 Gli uffici doganali controllano, su domanda dell’UFSP, dell’UFAG o dell’UFAM,
-
-se le sostanze, i preparati o gli oggetti corrispondono alle disposizioni della presente
-ordinanza.
-2 Se sospettano un’infrazione, gli uffici doganali sono autorizzati a trattenere la merce
-
-alla frontiera e a consultare le altre autorità esecutive ai sensi della presente ordinanza.
-Queste ultime si fanno carico degli ulteriori accertamenti e adottano le misure
-necessarie.
-
 22
 23
 24
@@ -514,9 +504,21 @@ RS 916.171
 7
 
 814.81
+Art. 17
 
 Protezione dell’equilibrio ecologico
 
+Sorveglianza dell’importazione e dell’esportazione
+
+1 Gli uffici doganali controllano, su domanda dell’UFSP, dell’UFAG o dell’UFAM,
+
+se le sostanze, i preparati o gli oggetti corrispondono alle disposizioni della presente
+ordinanza.
+2 Se sospettano un’infrazione, gli uffici doganali sono autorizzati a trattenere la merce
+
+alla frontiera e a consultare le altre autorità esecutive ai sensi della presente ordinanza.
+Queste ultime si fanno carico degli ulteriori accertamenti e adottano le misure
+necessarie.
 Art. 18
 
 Controlli
@@ -552,6 +554,12 @@ concimi e dei prodotti fitosanitari; essi ne garantiscono il finanziamento.
 2 Possono disporre che le persone che impiegano a titolo professionale o commerciale
 
 concimi o prodotti fitosanitari in zone inquinate debbano:
+
+27
+28
+
+8
+
 a.
 
 ricorrere a tal fine alla consulenza tecnica;
@@ -560,33 +568,22 @@ b.
 
 mettere a disposizione i dati aziendali necessari a detta consulenza.
 
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
+(RU 2015 2367).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
+(RU 2015 2367).
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
 Art. 2129
+
+814.81
 
 Carattere confidenziale dei dati e scambio di dati
 
 Il carattere confidenziale dei dati e lo scambio di dati fra le autorità esecutive e con
 l’estero sono retti dagli articoli 73–76 OPChim30.
-
-27
-28
-29
-30
-
-8
-
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
-(RU 2015 2367).
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
-(RU 2015 2367).
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
-(RU 2015 2367).
-RS 813.11
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
 Art. 22
-
-814.81
 
 Emolumenti
 
@@ -614,9 +611,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
+29
+30
 31
 32
 
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
+(RU 2015 2367).
+RS 813.11
 RS 813.153.1
 [RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
 1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
@@ -3143,10 +3145,10 @@ Divieto
 1 Le sostanze cancerogene, mutagene o pericolose per la riproduzione di cui all’alle-
 
 gato XVII appendici 1–6 del regolamento (CE) n. 1907/2006 (regolamento
-UE-REACH)65 nonché le sostanze e i preparati che contengono sostanze di questo
+EU-REACH)65 nonché le sostanze e i preparati che contengono sostanze di questo
 tipo non possono essere forniti al grande pubblico se il loro contenuto in massa supera
 il valore soglia determinante di cui all’allegato I punto 1.1.2.2 del regolamento (CE)
-n. 1272/2008 (regolamento UE-CLP)66.
+n. 1272/200866.
 2 L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 alle modifiche
 
 dell’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006.
@@ -3191,18 +3193,21 @@ sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n.
 I dell’O dell’UFSP del 17 nov. 2014 (RU 2014 3891), dal n. II cpv. 2 dell’O del 1° lug.
-2015 (RU 2015 2367), dal n. I dell’O del 25 ott. 2017 (RU 2017 5963) e dal n. I dell’O
-dell’UFSP del 5 feb. 2018, in vigore dal 1° mar. 2018 (RU 2018 715).
-Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
-18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE)
-n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la
-direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE,
-93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da
-ultimo dal regolamento (UE) 2017/1510, GU L 224 del 31.8.2017, pag. 110.
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
-16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
-sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che
-reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2017/776, GU L 116 del 5.5.2017, pag. 1.
+2015 (RU 2015 2367), dal n. I dell’O del 25 ott. 2017 (RU 2017 5963), dai n. I delle O
+dell’UFSP del 5 feb. 2018 (RU 2018 715) e del 31 ott. 2018, in vigore dal 1° dic. 2018
+(RU 2018 4069).
+Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006,
+concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze
+chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e
+il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del
+Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e
+2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato l’ultima volta dal regolamento
+(UE) 2018/675, GU L 114 del 4.5.2018, pag. 4.
+Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
+2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e
+delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
+modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato
+da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
 Cfr. nota al n. 1 cpv. 1.
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
@@ -3229,20 +3234,18 @@ leggibile e indelebile.
 
 4
 
-Disposizione transitoria della modifica del 5 febbraio 2018
+Disposizione transitoria della modifica del 31 ottobre 2018
 
-Le sostanze nuovamente elencate nell’allegato XVII appendici 1–6 del regolamento
-UE-REACH dal regolamento (UE) 2017/151069 nonché le sostanze e i preparati che
-contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al
-31 agosto 2018.
+Le sostanze che in virtù del regolamento (UE) 2018/67569 sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al 31 maggio 2019.
 
 68
 69
 
 RS 817.02
-Regolamento (UE) 2017/1510 della Commissione, del 30 agosto 2017, recante modifica
-delle appendici dell'allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l'autorizzazione e la restrizione delle sostanze chimiche (REACH), per quanto riguarda le sostanze CMR, GU L
-224 del 31.8.2017, pag. 110.
+Regolamento (UE) 2018/675 della Commissione, del 2 maggio 2018, recante modifica
+delle appendici dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento
+europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la
+restrizione delle sostanze chimiche (REACH) per quanto riguarda le sostanze CMR, versione della GU L 114 del 4.5.2018, pag. 4.
 
 49
 
@@ -5369,15 +5372,16 @@ a.
 
 è stata fornita la prova che, prima di quella data, è stata presentata in uno Stato
 membro dell’UE una domanda di deroga relativa al campo d’impiego in
-questione secondo la procedura fissata dal regolamento (CE) n. 648/2004;
-oppure
+
 RS 813.12
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-b.
-
 814.81
+
+questione secondo la procedura fissata dal regolamento (CE) n. 648/2004;
+oppure
+b.
 
 è stata presentata una domanda di deroga secondo il numero 6 capoverso 5.
 

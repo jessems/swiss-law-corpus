@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181120-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 20. November 2018)
+vom 18. Mai 2005 (Stand am 1. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -3083,7 +3083,7 @@ Verbot
 Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACHVerordnung)66 sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen
 nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den
 massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG)
-Nr. 1272/2008 (EU-CLP-Verordnung)67 übersteigt.
+Nr. 1272/200867 übersteigt.
 2 Das Bundesamt für Gesundheit (BAG) passt im Einvernehmen mit dem Bundes-
 
 amt für Umwelt (BAFU) sowie dem SECO Absatz 1 an Änderungen von Anhang
@@ -3119,21 +3119,22 @@ Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsan
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. I der V des BAG vom 17. Nov. 2014 (AS 2014 3891), Ziff. II Abs. 2 der V
-vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963) und
-Ziff. I der V des BAG vom 5. Febr. 2018, in Kraft seit 1. März 2018 (AS 2018 715).
+vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963),
+Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 715) und vom 31. Okt. 2018, in Kraft
+seit 1. Dez. 2018 (AS 2018 4069).
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
-Verordnung (EU) 2017/1510, ABl. L 224 vom 31.8.2017, S. 110.
+Verordnung (EU) 2018/675, ABl. L 114 vom 4.5.2018, S. 4.
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
 und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom
-31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2017/776, ABl. L 116 vom
-5.5.2017, S. 1.
+31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2018/669, ABl. L 115 vom
+4.5.2018, S. 1.
 
 47
 
@@ -3169,12 +3170,11 @@ leserlich und unverwischbar sein.
 
 4
 
-Übergangsbestimmung zur Änderung vom 5. Februar 2018
+Übergangsbestimmung zur Änderung vom 31. Oktober 2018
 
-Stoffe, die durch die Verordnung (EU) 2017/151070 neu in Anhang XVII Anlagen
-1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und
-Zubereitungen, die solche Stoffe enthalten, dürfen bis zum 31. August 2018 an die
-breite Öffentlichkeit abgegeben werden.
+Stoffe, die durch die Verordnung (EU) 2018/67570 neu in Anhang XVII Anlagen 1–
+6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen bis zum 31. Mai 2019 an die breite
+Öffentlichkeit abgegeben werden.
 
 68
 69
@@ -3184,8 +3184,10 @@ breite Öffentlichkeit abgegeben werden.
 
 Siehe Fussnote zu Ziffer 1 Absatz 1.
 SR 817.02
-Verordnung (EU) 2017/1510 der Kommission vom 30. August 2017 zur Änderung der
-Anlagen zu Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) betreffend CMR-Stoffe, ABl. L 224 vom 31.8.2017, S. 110.
+Verordnung (EU) 2018/675 der Kommission vom 2. Mai 2018 zur Änderung der Anlagen
+zu Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und
+des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe
+(REACH) betreffend CMR-Stoffe, Fassung gemäss ABl. L 114 vom 4.5.2018, S. 4.
 
 Chemikalien-Risikoreduktions-Verordnung
 

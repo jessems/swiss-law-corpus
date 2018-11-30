@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181120-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 20 novembre 2018)
+du 18 mai 2005 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -3177,8 +3177,6 @@ Exceptions
 
 64
 
-65
-
 a.
 
 aux médicaments;
@@ -3195,32 +3193,32 @@ d
 
 aux produits dérivés d’huiles minérales, aux combustibles dans des installations de combustion mobiles ou fixes, et aux combustibles dans des systèmes fermés;
 
-e.
-
-aux substances énumérées à l’annexe XVII, appendice 11, première colonne,
-du règlement (CE) no 1907/200665, pour les applications mentionnées dans
-la deuxième colonne, jusqu’à la date qui y figure.
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
 selon le ch. I de l’O de l’OFSP du 17 nov. 2014 (RO 2014 3891), le ch. II al. 2 de l’O du
-1er juil. 2015 (RO 2015 2367), le ch. I de l’O du 25 oct. 2017 (RO 2017 5963) et le ch. I
-de l’O de l’OFSP du 5 fév. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 715).
+1er juil. 2015 (RO 2015 2367), le ch. I de l’O du 25 oct. 2017 (RO 2017 5963), le ch. I
+des O de l’OFSP du 5 fév. 2018 (RO 2018 715) et du 31 oct. 2018, en vigueur depuis le
+1er déc. 2018 (RO 2018 4069).
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
 que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission
 ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
-dernier lieu par le règlement (UE) 2017/1510, JO L 224 du 31.8.2017, p. 110.
+dernier lieu par le règlement (UE) 2018/675, JO L 114 du 4.5.2018, p. 4.
 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
 modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2017/776, JO L 116 du 5.5.2017, p. 1.
-Voir la note relative au ch. 1, al. 1.
+(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2018/669, JO L 115 du 4.5.2018, p. 1.
 
 49
 
 814.81
+e.
 
 Protection de l’équilibre écologique
+
+aux substances énumérées à l’annexe XVII, appendice 11, première colonne,
+du règlement (CE) no 1907/200665, pour les applications mentionnées dans
+la deuxième colonne, jusqu’à la date qui y figure.
 
 2 Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1, let. e, aux modifications de l’annexe XVII, appendice 11, du règlement (CE) no 1907/2006.
 3 L’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets
@@ -3241,22 +3239,25 @@ bien lisible et indélébile.
 
 4
 
-Disposition transitoire de la modification du 5 février 2018
+Disposition transitoire de la modification du 31 octobre 2018
 
-Les substances qui, en vertu du règlement (UE) 2017/151067 sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH ainsi que les
-substances et préparations qui en contiennent, peuvent être remises au grand public
-jusqu’au 31 août 2018.
+Les substances qui, en vertu du règlement (UE) 2018/67567 sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH ainsi que les
+substances et préparations qui en contiennent peuvent être remises au grand public
+jusqu’au 31 mai 2019.
 
+65
 66
 67
 
 50
 
+Voir la note relative au ch. 1, al. 1.
 RS 817.02
-Règlement (UE) 2017/1510 de la Commission du 30 août 2017 modifiant les appendices
-de l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil
-concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
-que les restrictions applicables à ces substances (REACH) en ce qui concerne les substances CMR, JO L 224 du 31.8.2017, p. 110.
+Règlement (UE) 2018/675 de la Commission du 2 mai 2018 modifiant les appendices de
+l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil
+concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques,
+ainsi que les restrictions applicables à ces substances (REACH) en ce qui concerne les
+substances CMR, version du JO L 114 du 4.5.2018, p. 4.
 
 814.81
 
