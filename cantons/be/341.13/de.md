@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "341.13"
-title: "Gesetz über freiheitsbeschränkende Massnahmen im Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe"
+title: "Gesetz über freiheitsbeschränkende Massnahmen im Justizvollzug bei Jugendlichen und im Vollzug von Kindesschutzmassnahmen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133234/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/133236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23734"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 341.13
 
 Gesetz
-über freiheitsbeschränkende Massnahmen im Vollzug von Jugendstrafen
-und -massnahmen und in der stationären Jugendhilfe (FMJG)
-vom 16.06.2011 (Stand 01.01.2013)
+über freiheitsbeschränkende Massnahmen im Justizvollzug bei
+Jugendlichen und im Vollzug von Kindesschutzmassnahmen * (FMJG)
+vom 16.06.2011 (Stand 01.12.2018)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 377 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB)1) in Verbindung mit Artikel 1 Absatz 2 Buchstabe n des
@@ -26,22 +26,23 @@ beschliesst:
 
 1 Allgemeines
 Art. 1
+Gegenstand *
 1
-Dieses Gesetz regelt die Anordnung und den Vollzug von freiheitsbeschränkenden Massnahmen während des Vollzugs von jugendstrafrechtlichen oder
-kindesschutzrechtlichen Einweisungen in Institutionen der stationären Jugendhilfe sowie in Gefängnissen.
+Dieses Gesetz regelt die Anordnung und den Vollzug von freiheitsbeschränkenden Massnahmen während des Vollzugs von jugendstrafrechtlichen, jugendstrafprozessualen oder kindesschutzrechtlichen Einweisungen in Institutionen der stationären Jugendhilfe sowie in Gefängnissen. *
 2
 
-Als freiheitsbeschränkende Massnahmen gelten disziplinarische Sanktionen,
-Sicherungsmassnahmen und Zwangsmittel.
+Als freiheitsbeschränkende Massnahmen gelten Disziplinarsanktionen, Sicherheitsmassnahmen und die Anwendung von physischem Zwang. *
 Art. 2
+Ziel der freiheitsbeschränkenden Massnahmen *
 1
-Ziel disziplinarischer Sanktionen ist, das geordnete Zusammenleben in der Institution aufrechtzuerhalten, das Verantwortungsbewusstsein der Jugendlichen
+Ziel von Disziplinarsanktionen ist, das geordnete Zusammenleben in der Institution aufrechtzuerhalten, das Verantwortungsbewusstsein der Jugendlichen
 zu stärken und die Jugendlichen zugunsten einer verbesserten Integration in
-der Institution und der Öffentlichkeit zu beeinflussen.
+der Institution und der Öffentlichkeit zu beeinflussen. *
 2
 
-Sicherungsmassnahmen und Zwangsmittel dienen dem Schutz der Jugendlichen, der Mitarbeiterinnen und Mitarbeiter sowie der Allgemeinheit.
-
+Sicherheitsmassnahmen und die Anwendung von physischem Zwang dienen
+dem Schutz der Jugendlichen, der Mitarbeiterinnen und Mitarbeiter sowie der
+Allgemeinheit. *
 1)
 
 SR 311.0
@@ -61,50 +62,51 @@ Art. 3
 Persönlicher Geltungsbereich
 1 Nach der Rechtsnatur der Einweisung
 1
-Dieses Gesetz ist anwendbar auf Jugendliche, die gestützt auf eine der folgenden Grundlagen in eine Institution im Sinne von Artikel 1 Absatz 1 einge wiesen sind:
+Dieses Gesetz ist anwendbar auf Jugendliche, die gestützt auf eine der folgenden Grundlagen in einer Institution im Sinne von Artikel 1 Absatz 1 eingewiesen sind: *
 a
-b
+b*
 c
 d*
 e
 
-Untersuchungs- und Sicherheitshaft gemäss Artikel 27 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO)4),
-Unterbringung in einer Erziehungs- oder Behandlungseinrichtung gemäss
-Artikel 15 JStG,
+Untersuchungs- und Sicherheitshaft gemäss Artikel 27 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO)1),
+freiheitsentziehende strafrechtliche Schutzmassnahme gemäss Artikel 15
+JStG,
 Freiheitsentzug gemäss Artikel 25 JStG,
 Unterbringung in einer geschlossenen Einrichtung gemäss Artikel 314b
 und 327c ZGB,
 Einweisung durch die Inhaberin oder den Inhaber der elterlichen Sorge.
 
 Art. 4
-2 Bei disziplinarischen Sanktionen
+2 Bei Disziplinarsanktionen *
 1
-Disziplinarische Sanktionen können gegenüber Jugendlichen angeordnet
-werden, die im Jugendheim Prêles, im Jugendheim Lory Münsingen und im Jugendheim Viktoria-Stiftung Richigen oder in einem Gefängnis eingewiesen
-sind.
+Disziplinarsanktionen können gegenüber Jugendlichen angeordnet werden,
+die im Jugendheim Lory Münsingen und im Jugendheim Viktoria-Stiftung Richigen oder in einem Gefängnis eingewiesen sind. *
 2
 
-Der Regierungsrat kann weiteren Institutionen die Anordnung von disziplinarischen Sanktionen erlauben, wenn
-a
-b
-c
+Der Regierungsrat kann weiteren Institutionen die Anordnung von Disziplinarsanktionen erlauben, wenn *
+a*
+b*
+c*
 d
 
-ein zusätzlicher Platzbedarf für den Vollzug disziplinarischer Sanktionen
+ein zusätzlicher Platzbedarf für den Vollzug von Disziplinarsanktionen
 nachgewiesen ist,
 die Institution über mindestens eine geschlossen geführte Abteilung und
-über geeignete Räumlichkeiten für den Vollzug von disziplinarischen
-Sanktionen (Disziplinarabteilung) verfügt,
-die Anordnung von disziplinarischen Sanktionen im Betriebskonzept vorgesehen ist und
+über geeignete Räumlichkeiten für den Vollzug von Disziplinarsanktionen
+(Disziplinarabteilung) verfügt,
+die Anordnung von Disziplinarsanktionen im Betriebskonzept vorgesehen
+ist und
 die Institution vom Bundesamt für Justiz anerkannt ist.
 
 Art. 5
-3 Bei Sicherungsmassnahmen und Zwangsmitteln
+3 Bei Sicherheitsmassnahmen und Zwangsanwendung *
 1
-Sicherungsmassnahmen und Zwangsmittel können gegenüber allen in einer
-Institution eingewiesenen Jugendlichen angeordnet werden, sofern die Institution deren Anordnung im Betriebskonzept vorsieht.
+Sicherheitsmassnahmen und die Anwendung von physischem Zwang können
+gegenüber allen in einer Institution eingewiesenen Jugendlichen angeordnet
+werden, sofern die Institution deren Anordnung im Betriebskonzept vorsieht. *
 
-4)
+1)
 
 SR 312.1
 
@@ -119,21 +121,21 @@ Freiheitsbeschränkende Massnahmen dürfen nur eingesetzt werden, wenn
 das Ziel mit anderen Mitteln nicht erreicht werden kann.
 2
 
-Bei der Anordnung von freiheitsentziehenden Massnahmen wird dem Entwicklungsstand und der Persönlichkeit der oder des Jugendlichen Rechnung
-getragen.
+Bei der Anordnung von freiheitsbeschränkenden Massnahmen wird dem Entwicklungsstand und der Persönlichkeit der oder des Jugendlichen Rechnung
+getragen. *
 Art. 7
 Ausbildung der Mitarbeiterinnen und Mitarbeiter
 1
 Die Mitarbeiterinnen und Mitarbeiter der Institution werden für die Durchführung von freiheitsbeschränkenden Massnahmen ausgebildet.
 
-2 Disziplinarische Sanktionen
+2 Disziplinarwesen *
 Art. 8
 Disziplinartatbestände
 1
 Jugendlichen, die schuldhaft einer Vorschrift, die das Zusammenleben in der
 Institution regelt, oder einer Anordnung der Leitung, der Mitarbeiterinnen und
 Mitarbeiter der Institution oder der einweisenden Behörde zuwiderhandeln,
-können disziplinarische Sanktionen auferlegt werden.
+können Disziplinarsanktionen auferlegt werden. *
 2
 
 Als Disziplinartatbestände gelten insbesondere
@@ -154,8 +156,7 @@ e
 Störung des Arbeits-, des Schul- oder des Wohnbetriebs,
 f
 missbräuchliche Verwendung von Geräten zur elektronischen Kommunikation, von Geräten der Unterhaltungselektronik, von elektronischer Hardund Software und von elektronischen Speichermedien,
-g
-Flucht, Entweichung oder Vorbereitungshandlungen dazu,
+g * Entweichungen oder Vorbereitungshandlungen dazu,
 h
 Urlaubsmissbrauch.
 3
@@ -174,9 +175,9 @@ Die strafrechtliche Verfolgung bleibt vorbehalten.
 4
 
 Art. 9
-Disziplinarische Sanktionen
+Disziplinarsanktionen *
 1
-Als disziplinarische Sanktionen können angeordnet werden
+Als Disziplinarsanktionen können angeordnet werden *
 a
 b
 
@@ -191,8 +192,7 @@ der Entzug oder die Einschränkung des Besitzes von Geräten zur elektronischen 
 elektronischer Hardware, von Datenträgern mit Software und von elektronischen Speichermedien bis zu zwei Monaten,
 e
 der Zimmereinschluss bis zu fünf Tagen,
-f
-der leichte Einschluss bis zu 21 Tagen,
+f * der leichte Einschluss bis zu 14 Tagen,
 g
 der strenge Einschluss bis zu sieben Tagen.
 2
@@ -205,17 +205,16 @@ Beim leichten Einschluss verbringen die Jugendlichen lediglich die Ruhe- und
 Freizeit, beim strengen Einschluss zusätzlich die übrige Zeit in der Disziplinarabteilung.
 4
 
-Disziplinarische Sanktionen können miteinander verbunden werden.
+Disziplinarsanktionen können miteinander verbunden werden. *
 
 5
 
 Jede Art von körperlicher Bestrafung ist nicht zulässig.
 
 Art. 10
-Zuständiges Organ für die Anordnung
+Zuständigkeiten *
 1
-Disziplinarische Sanktionen werden durch die Leitung der Institution schriftlich
-verfügt.
+Disziplinarsanktionen werden durch die Leitung der Institution schriftlich verfügt. *
 2
 
 Richtet sich die Widerhandlung direkt gegen die Leiterin oder den Leiter der
@@ -235,13 +234,10 @@ Vertretung sowie der einweisenden Behörde mitgeteilt.
 341.13
 
 Art. 12
-Zumessungsgrundsätze
+Sanktionszumessung *
 1
-Bei der Zumessung der disziplinarischen Sanktion werden insbesondere die
-Schwere des Verschuldens, die Schwere der Verletzung oder Gefährdung von
-Sicherheit, Ordnung und geordnetem Zusammenleben in der Institution sowie
-die persönlichen Umstände der Jugendlichen und die Wirkung der Sanktion auf
-ihre Entwicklung berücksichtigt.
+Bei der Zumessung der Disziplinarsanktion werden die Schwere des Verschuldens der oder des Jugendlichen, insbesondere die Schwere des Verstosses, das bisherige Verhalten im Vollzug, die persönlichen Verhältnisse und die
+Wirkung der Sanktion auf die Entwicklung berücksichtigt. *
 2
 
 Versuch, Anstiftung und Gehilfenschaft können milder sanktioniert werden.
@@ -250,7 +246,7 @@ Versuch, Anstiftung und Gehilfenschaft können milder sanktioniert werden.
 
 Kollektivsanktionen dürfen nicht ausgesprochen werden.
 
-3 Sicherungsmassnahmen und Zwangsmittel
+3 Sicherheitsmassnahmen und Zwangsanwendung *
 Art. 13
 Kontrollen und Durchsuchungen
 1
@@ -291,14 +287,14 @@ Die Massnahmen gemäss Absatz 1 Buchstaben b und c dürfen nur in den Institutio
 6
 
 Art. 15
-Besondere Sicherungsmassnahmen
+Besondere Sicherheitsmassnahmen *
 1
-Die Leitung der Institution oder von ihr bezeichnete Mitarbeiterinnen und Mitarbeiter können bei erhöhter Fluchtgefahr, bei Gefahr von Gewaltanwendung
-gegenüber Dritten, sich selbst oder Sachen sowie bei Gefahr einer anderen
-schwerwiegenden Störung des Institutionsbetriebs besondere Sicherungsmassnahmen anordnen.
+Besteht bei einer oder einem Jugendlichen in erhöhtem Masse Entweichungsgefahr oder die Gefahr von Gewaltanwendung gegenüber Dritten, sich
+selbst oder Sachen sowie bei Gefahr einer anderen schwerwiegenden Störung
+des Institutionsbetriebs, können die Leitung der Institution oder von ihr bezeichnete Mitarbeiterinnen und Mitarbeiter besondere Sicherheitsmassnahmen anordnen. *
 2
 
-Als besondere Sicherungsmassnahmen gelten
+Als besondere Sicherheitsmassnahmen gelten *
 
 a
 
@@ -314,35 +310,29 @@ e
 die Unterbringung in einem besonders gesicherten Raum oder in einer
 Einschlusszelle.
 3
-Die Sicherungsmassnahme gemäss Absatz 2 Buchstabe e darf nur in den Institutionen gemäss Artikel 4 angeordnet werden.
+Die Sicherheitsmassnahme gemäss Absatz 2 Buchstabe e darf nur in den Institutionen gemäss Artikel 4 angeordnet werden. *
 Art. 16
-Zwangsmittel
+Zwangsanwendung *
 1
-Die Leitung der Institution oder von ihr bezeichnete Mitarbeiterinnen und Mitarbeiter können bei unmittelbarer Gefahr für Dritte oder Sachen, bei unmittel barer Selbstgefährdung oder bei Flucht und Entweichung Zwangsmittel einsetzen, sofern keine andere Möglichkeit besteht, die Gefährdung abzuwenden.
+Die Leitung der Institution oder von ihr bezeichnete Mitarbeiterinnen und Mitarbeiter können bei unmittelbarer Gefahr für Dritte oder Sachen, bei unmittel barer Selbstgefährdung oder bei Entweichung physischen Zwang anwenden,
+sofern keine andere Möglichkeit besteht, die Gefährdung abzuwenden. *
 2
 
-Als Zwangsmittel gelten der Einsatz von
-
-a
-b
-c
-
-physischem Zwang,
-Hand- und Fussfesseln,
-chemischen Reizstoffen.
+Die Institutionen gemäss Artikel 4 können bei der Anwendung von physischem Zwang Hand- und Fussfesseln sowie Reizstoffe einsetzen. *
+a* …
+b* …
+c* …
 3
-Die Zwangsmittel gemäss Absatz 2 Buchstaben b und c dürfen nur in den Institutionen gemäss Artikel 4 angeordnet werden.
+Die Anordnung und das Verfahren bei medizinisch indizierten Zwangsmassnahmen richten sich nach den Bestimmungen des ZGB. *
 4
 
-Vorbehalten bleiben medizinische Zwangsmassnahmen nach dem Gesundheitsgesetz vom 2. Dezember 1984 (GesG)1) in einer medizinisch geführten Institution.
+…*
+
 Art. 17
 Nachträgliche Verfügung
 1
-Sicherungsmassnahmen im Sinne von Artikel 15 Absatz 2 Buchstabe e und
-Zwangsmittel im Sinne von Artikel 16 Absatz 2 Buchstabe c werden schnellstmöglich schriftlich verfügt.
-1)
-
-BSG 811.01
+Sicherheitsmassnahmen im Sinne von Artikel 15 Absatz 2 Buchstabe e und
+der Einsatz von Reizstoffen bei der Anwendung von physischem Zwang werden schnellstmöglich schriftlich verfügt. *
 
 7
 
@@ -350,9 +340,9 @@ BSG 811.01
 
 2
 
-Werden andere Sicherungsmassnahmen oder Zwangsmittel angeordnet,
-kann die oder der Jugendliche oder die gesetzliche Vertretung bis drei Tage
-nach Beendigung der Massnahme eine anfechtbare Verfügung verlangen.
+In allen anderen Fällen kann die oder der Jugendliche oder die gesetzliche
+Vertretung bis drei Tage nach Beendigung der Massnahme eine anfechtbare
+Verfügung verlangen. *
 3
 
 Die Verfügung wird durch die Leitung der Institution erlassen, der oder dem
@@ -361,15 +351,17 @@ Behörde mitgeteilt.
 
 4 Vollzug und Rechtsschutz
 Art. 18
-Vollzugsgrundsätze
+Grundsätze *
 1
 Die Anwendung von freiheitsbeschränkenden Massnahmen darf die Jugendliche oder den Jugendlichen nicht gefährden.
 2
 
-Fällt der Grund für den Einsatz von Zwangsmitteln oder von Sicherungsmassnahmen weg, werden diese umgehend abgebrochen.
+Fällt der Grund für Sicherheitsmassnahmen oder Zwangsanwendungen weg,
+werden diese umgehend abgebrochen. *
 3
 
-Hat eine disziplinarische Sanktion ihr Ziel vorzeitig erreicht, kann sie abgebrochen werden.
+Hat eine Disziplinarsanktion ihr Ziel vorzeitig erreicht, kann sie abgebrochen
+werden. *
 4
 
 Jugendliche, die gefesselt sind oder die in einem besonderen Raum oder in
@@ -386,30 +378,32 @@ mündige Person darüber informieren.
 Art. 19
 Berichterstattung
 1
-Wer Sicherungsmassnahmen oder Zwangsmittel einsetzt, teilt dies innert 24
-Stunden in einem schriftlichen Bericht der Leitung der Institution mit.
+Wer Sicherheitsmassnahmen einsetzt oder physischen Zwang anwendet, teilt
+dies innert 24 Stunden in einem schriftlichen Bericht der Leitung der Institution
+mit. *
 2
 
 Die Leitung der Institution dokumentiert alle freiheitsbeschränkenden Massnahmen. Die Dokumentation beinhaltet mindestens
 a
 b
 c
-d
 
 den Zeitpunkt des Ereignisses,
 die Umschreibung des Sachverhalts und die Stellungnahme der oder des
 Jugendlichen,
 die ausgesprochene Massnahme und den Zeitpunkt des Vollzugs,
-besondere Vorkommnisse und Anordnungen.
 
 341.13
 
 8
 
-3
+d
 
+besondere Vorkommnisse und Anordnungen.
 Die Leitung der Institution berichtet der zuständigen Stelle der Direktion, deren Aufsicht die Institution untersteht, periodisch über die angeordneten
 freiheitsbeschränkenden Massnahmen.
+3
+
 Art. 20
 Beschwerde
 1
@@ -425,7 +419,7 @@ Aufschiebende Wirkung
 Die Beschwerde hat keine aufschiebende Wirkung, es sei denn, die instruierende Behörde erteile sie aus wichtigen Gründen von Amtes wegen oder auf
 Antrag der betroffenen Person.
 Art. 22
-Gütliche Einigung
+Einigungsverfahren *
 1
 Die Polizei- und Militärdirektion leitet die Beschwerde unverzüglich an die zuständige Stelle der Direktion, deren Aufsicht die Institution untersteht, weiter.
 2
@@ -456,7 +450,7 @@ Gegen den Beschwerdeentscheid der Polizei- und Militärdirektion kann innert
 341.13
 
 Art. 24
-Verfahren
+Ergänzende Bestimmungen *
 1
 Soweit dieses Gesetz keine abweichenden Regelungen enthält, richtet sich
 das Verfahren nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
@@ -498,44 +492,568 @@ BSG 271.1
 Beschluss
 16.06.2011
 01.02.2012
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 Inkrafttreten
 01.01.2012
 01.01.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Element
 Erlass
 Art. 3 Abs. 1, d
+Erlasstitel
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 2, a
+Art. 4 Abs. 2, b
+Art. 4 Abs. 2, c
+Art. 5
+Art. 5 Abs. 1
+Art. 6 Abs. 2
+Titel 2
+Art. 8 Abs. 1
+Art. 8 Abs. 2, g
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1, f
+Art. 9 Abs. 4
+Art. 10
+Art. 10 Abs. 1
+Art. 12
+Art. 12 Abs. 1
+Titel 3
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, c
 
 Änderung
 Erstfassung
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 11-117
 12-47
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
 
 11
+Beschluss
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 341.13
+Inkrafttreten
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+
+Element
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 18
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 19 Abs. 1
+Art. 22
+Art. 24
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+
+BAG-Fundstelle
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+
+341.13
+
+12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b
 Art. 3 Abs. 1, d
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 2, a
+Art. 4 Abs. 2, b
+Art. 4 Abs. 2, c
+Art. 5
+Art. 5 Abs. 1
+Art. 6 Abs. 2
+Titel 2
+Art. 8 Abs. 1
+Art. 8 Abs. 2, g
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1, f
+Art. 9 Abs. 4
+Art. 10
+Art. 10 Abs. 1
+Art. 12
+Art. 12 Abs. 1
+Titel 3
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, c
 
 Beschluss
 16.06.2011
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 01.02.2012
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 Inkrafttreten
 01.01.2012
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.01.2013
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 11-117
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
 12-47
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+
+13
+Element
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 18
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 19 Abs. 1
+Art. 22
+Art. 24
+
+341.13
+Beschluss
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+
+Inkrafttreten
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+
+BAG-Fundstelle
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
