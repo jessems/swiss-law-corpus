@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20180101-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Registre des entreprises et des établissements
 431.903
 
 (OREE1)
-du 30 juin 1993 (Etat le 1er janvier 2018)
+du 30 juin 1993 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale
@@ -140,8 +140,7 @@ l’exploitant ou de l’éleveur, ainsi que le nom, la profession et l’année
 naissance de la personne responsable;
 
 kbis.11 pour les exploitations agricoles: en plus des données mentionnées à la
-let. k, la structure de l’exploitation, le nombre d’unités de gros bétail et des
-données sur l’utilisation du sol;
+let. k, la structure de l’exploitation;
 
 5
 6
@@ -165,17 +164,14 @@ RS 455
 ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
 Voir actuellement: LF du 20 juin 2014 (RS 817.0).
-Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3945).
+Introduite par le ch. I de l’O du 18 août 2010 (RO 2010 3945). Nouvelle teneur selon le
+ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4137).
 
 Registre des entreprises et des établissements. O
 
-l.
-
 431.903
 
-pour les entreprises forestières publiques: la surface boisée.
-
+l.12 …
 m. un numéro d’enregistrement non significatif (numéro ENTID) de l’unité
 entreprise;
 n.
@@ -191,8 +187,8 @@ p.
 
 l’indication des sources;
 
-q.12 le numéro d’identification des entreprises (IDE).13
-3 Le REE peut contenir les données suivantes:14
+q.13 le numéro d’identification des entreprises (IDE).14
+3 Le REE peut contenir les données suivantes:15
 
 a.
 
@@ -206,7 +202,7 @@ c.
 
 les coordonnées des bâtiments;
 
-d.15
+d.16
 
 l’appartenance à des zones du cadastre de la production agricole et à des
 zones de planification;
@@ -231,13 +227,13 @@ i.
 
 le chiffre d’affaires;
 
-j.16 des données auxiliaires pour les relevés statistiques;
+j.17 des données auxiliaires pour les relevés statistiques;
 k.
 
 les participations financières majoritaires dans d’autres entreprises (exprimées en %);
 
-l.17 l’indication précisant si l’unité est importatrice;
-m.18 l’indication précisant si l’unité est exportatrice.19
+l.18 l’indication précisant si l’unité est importatrice;
+m.19 l’indication précisant si l’unité est exportatrice.20
 
 12
 13
@@ -247,7 +243,9 @@ m.18 l’indication précisant si l’unité est exportatrice.19
 17
 18
 19
+20
 
+Abrogée par le ch. I de l’O du 7 nov. 2018, avec effet au 1er déc. 2018 (RO 2018 4137).
 Introduite par le ch. 5 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification
 des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
@@ -268,7 +266,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1e
 3
 
 431.903
-Art. 3a20
+Art. 3a21
 
 Statistique
 
@@ -307,8 +305,8 @@ Art. 4
 Sources
 
 Les informations enregistrées dans le REE proviennent des sources suivantes:
-a.21 les enquêtes de mise à jour du REE, selon l’ordonnance du 30 juin 1993
-concernant l’exécution des relevés statistiques fédéraux22;
+a.22 les enquêtes de mise à jour du REE, selon l’ordonnance du 30 juin 1993
+concernant l’exécution des relevés statistiques fédéraux23;
 b.
 
 d’autres relevés statistiques effectués auprès des entreprises et des établissements;
@@ -321,7 +319,7 @@ d.
 
 les registres de la Confédération, des cantons et des communes (RCCC);
 
-e.23 les communications du personnel de distribution de La Poste Suisse;
+e.24 les communications du personnel de distribution de La Poste Suisse;
 f.
 
 les registres d’adresses publics,
@@ -334,15 +332,15 @@ h.
 
 les communications des utilisateurs des données du registre;
 
-i.24 les registres des caisses cantonales de compensation (CCC);
-j.25 les registres des caisses de compensation professionnelles (CCP);
+i.25 les registres des caisses cantonales de compensation (CCC);
+j.26 les registres des caisses de compensation professionnelles (CCP);
 
-20
 21
 22
 23
 24
 25
+26
 
 4
 
@@ -362,12 +360,12 @@ Registre des entreprises et des établissements. O
 
 431.903
 
-k.26 les banques de données privées des entreprises;
-l.27 le registre des entreprises soumises à la taxe sur la valeur ajoutée de
+k.27 les banques de données privées des entreprises;
+l.28 le registre des entreprises soumises à la taxe sur la valeur ajoutée de
 l’Administration fédérale des contributions (AFC);
-m.28 la banque de données STOLIS de l’AFC;
-n.29 le Système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) de l’Office fédéral de l’agriculture (OFAG);
-o.30 le registre IDE de l’OFS.
+m.29 la banque de données STOLIS de l’AFC;
+n.30 le Système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) de l’Office fédéral de l’agriculture (OFAG);
+o.31 le registre IDE de l’OFS.
 Art. 5
 
 Accès aux données
@@ -377,12 +375,12 @@ Art. 6
 
 Enregistrement et modification des données
 
-1 L’OFS31 reprend les données, les enregistre dans le REE et les modifie, après avoir
+1 L’OFS32 reprend les données, les enregistre dans le REE et les modifie, après avoir
 
-effectué préalablement les vérifications nécessaires.32
-2 …33
+effectué préalablement les vérifications nécessaires.33
+2 …34
 
-Art. 734
+Art. 735
 
 Archivage
 
@@ -394,7 +392,6 @@ technique, après quoi elles sont détruites.
 peuvent être conservées plus longtemps.
 3 Demeure réservée la législation fédérale relative à l’archivage.
 
-26
 27
 28
 29
@@ -403,6 +400,7 @@ peuvent être conservées plus longtemps.
 32
 33
 34
+35
 
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
@@ -446,7 +444,7 @@ entreprises et les établissements.
 4 Afin d’accomplir ses travaux statistiques, l’OFS peut compléter, pour une durée
 
 déterminée, des informations statistiques à l’aide des données du REE, conformément aux principes exposés à l’art. 4 de la loi.
-Art. 935
+Art. 936
 
 Communication des données à des fins statistiques
 
@@ -458,21 +456,21 @@ de la loi.
 2 Pour la statistique des groupes d’entreprises multinationaux et de leurs unités,
 
 l’OFS communique à Eurostat les données obligatoires selon l’art. 5, al, 1 et 11,
-al. 1, du règlement (CE) no 177/200836.
+al. 1, du règlement (CE) no 177/200837.
 3 Le format, la confidentialité, la sécurité et la transmission des données que l’OFS
 
 communique à Eurostat sont régis par les art. 11, al. 3, 12 et 13 du règlement (CE)
-no 177/2008 et par les règlements (CE) no 192/200937 et (UE) no 1097/201038.
+no 177/2008 et par les règlements (CE) no 192/200938 et (UE) no 1097/201039.
 4 L’OFS peut communiquer les données suivantes d’entreprises et d’établissements à
 
 des services publics et à des particuliers:
 
-35
 36
-
 37
 
 38
+
+39
 
 6
 
@@ -545,14 +543,14 @@ indications «unité importatrice» ou «unité exportatrice».
 5 L’utilisation durable des données ainsi que les modalités d’accès sont réglées dans
 
 l’annexe.
-Art. 1039
+Art. 1040
 
 Communication à d’autres fins
 
 1 L’OFS peut communiquer en général les numéros d’enregistrement, l’activité éco-
 
 nomique et la structure de l’entreprise si les entreprises concernées ne s’y opposent
-pas expressément.40
+pas expressément.41
 2 Il peut en outre communiquer à des services publics et à des particuliers, à des fins
 
 d’intérêt public se rapportant à des personnes, le nom, l’adresse, les numéros
@@ -573,17 +571,17 @@ elles ne sont pas transmises à des tiers;
 c.
 
 les mesures organisationnelles et techniques propres à assurer la protection
-des données ont été prises.41
+des données ont été prises.42
 
 3 L’utilisation durable des données visées à l’al. 2 ainsi que les modalités d’accès
 
 sont réglées dans l’annexe.
 4 Pour le reste, le traitement des données est régi par les dispositions de la loi fédé-
 
-rale du 19 juin 1992 sur la protection des données42.
-39
+rale du 19 juin 1992 sur la protection des données43.
 40
 41
+42
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1703).
@@ -604,11 +602,11 @@ Services publics ayant accès au REE
 1 Les services publics suivants ont accès au système d’information du REE à des fins
 
 statistiques:
-a.43 l’OFS;
-b.44 le Secrétariat d’Etat à l’économie (SECO);
+a.44 l’OFS;
+b.45 le Secrétariat d’Etat à l’économie (SECO);
 c.
 
-le Secrétariat d’Etat aux migrations (SEM)45;
+le Secrétariat d’Etat aux migrations (SEM)46;
 
 d.
 
@@ -622,30 +620,30 @@ f.
 
 les offices cantonaux et communaux de statistique (OCS);
 
-g.46 les offices cantonaux de l’économie et du travail (OCET);
-h.47 les offices communaux et régionaux de l’économie et du travail (OET);
-i.48 l’AFC;
-j.49 l’Administration fédérale des douanes (AFD);
-k.50 les offices cantonaux de l’agriculture (OCA);
-l.51 …
-m.52 la Banque nationale Suisse (BNS);
-n.53 l’Office fédéral du développement territorial (ARE);
-o.54 l’Office fédéral de l’environnement (OFEV).
-42
+g.47 les offices cantonaux de l’économie et du travail (OCET);
+h.48 les offices communaux et régionaux de l’économie et du travail (OET);
+i.49 l’AFC;
+j.50 l’Administration fédérale des douanes (AFD);
+k.51 les offices cantonaux de l’agriculture (OCA);
+l.52 …
+m.53 la Banque nationale Suisse (BNS);
+n.54 l’Office fédéral du développement territorial (ARE);
+o.55 l’Office fédéral de l’environnement (OFEV).
 43
 44
 45
-
 46
+
 47
 48
 49
 50
 51
-
 52
+
 53
 54
+55
 
 8
 
@@ -685,8 +683,8 @@ Registre des entreprises et des établissements. O
 
 services publics suivants ont accès au système d’information du REE à
 d’autres fins:
-a.55 le SECO;
-abis.56 l’OFS pour la gestion du registre IDE.
+a.56 le SECO;
+abis.57 l’OFS pour la gestion du registre IDE.
 b.
 
 le SEM;
@@ -695,25 +693,24 @@ c.
 
 l’OFAS;
 
-d.57 l’Office fédéral de l’environnement (OFEV);
+d.58 l’Office fédéral de l’environnement (OFEV);
 e.
 
 l’OFAG;
 
-f.58
+f.59
 
 l’Office fédéral pour l’approvisionnement économique du pays (OFAE);
 
-g.59 les OCET;
-h.60 les OET;
-i.61 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
-(OSAV)62;
-j.63 l’Institut de virologie et d’immunologie64 (IVI);
-k.65 l’Unité fédérale pour la filière alimentaire (UFAL);
-l.66 les OCA;
-m.67 les offices vétérinaires cantonaux (OVC);
+g.60 les OCET;
+h.61 les OET;
+i.62 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+(OSAV)63;
+j.64 l’Institut de virologie et d’immunologie65 (IVI);
+k.66 l’Unité fédérale pour la filière alimentaire (UFAL);
+l.67 les OCA;
+m.68 les offices vétérinaires cantonaux (OVC);
 
-55
 56
 57
 58
@@ -721,13 +718,14 @@ m.67 les offices vétérinaires cantonaux (OVC);
 60
 61
 62
-
 63
-64
 
+64
 65
+
 66
 67
+68
 
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
@@ -764,22 +762,21 @@ Introduite par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août
 
 Statistique
 
-n.68 la RFA;
-o.69 l’AFD;
-p.70 les CCC;
-q.71 les CCP;
-r.72 le Bureau fédéral de l’égalité entre femmes et hommes (BFEG);
-s.73 les chimistes cantonaux;
-t.74 la Commission fédérale de coordination pour la sécurité au travail;
-u.75 les Offices d’assurance-invalidité cantonaux;
-v.76 l’office fédéral de la santé publique (OFSP);
-w.77 les caisses de chômage reconnues (CCh);
-x.78 le Secrétariat d’Etat à la formation, à la recherche et à l’innovation
-(SEFRI)79;
-y.80 les RCCC;
-z.81 l’Office fédéral de l’aviation civile (OFAC);
+n.69 la RFA;
+o.70 l’AFD;
+p.71 les CCC;
+q.72 les CCP;
+r.73 le Bureau fédéral de l’égalité entre femmes et hommes (BFEG);
+s.74 les chimistes cantonaux;
+t.75 la Commission fédérale de coordination pour la sécurité au travail;
+u.76 les Offices d’assurance-invalidité cantonaux;
+v.77 l’office fédéral de la santé publique (OFSP);
+w.78 les caisses de chômage reconnues (CCh);
+x.79 le Secrétariat d’Etat à la formation, à la recherche et à l’innovation
+(SEFRI)80;
+y.81 les RCCC;
+z.82 l’Office fédéral de l’aviation civile (OFAC);
 
-68
 69
 70
 71
@@ -791,9 +788,10 @@ z.81 l’Office fédéral de l’aviation civile (OFAC);
 77
 78
 79
-
 80
+
 81
+82
 
 10
 
@@ -831,13 +829,13 @@ Registre des entreprises et des établissements. O
 
 431.903
 
-zbis.82 l’Office fédéral de la communication (OFCOM);
-zter.83 l’ARE;
-zquater.84 la Commission fédérale de la poste (PostCom).
+zbis.83 l’Office fédéral de la communication (OFCOM);
+zter.84 l’ARE;
+zquater.85 la Commission fédérale de la poste (PostCom).
 3 Les modalités d’accès et le droit de traiter les données sont réglés en détail dans
 
 l’annexe.
-Art. 1285
+Art. 1286
 
 Publication des données
 
@@ -853,7 +851,7 @@ Emoluments
 services cantonaux ou communaux de statistique, ainsi qu’à d’autres services exécutant des tâches de la Confédération, est gratuite.
 3 Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin
 1993 sur les émoluments pour les prestations de services statistiques des unités
-administratives fédérales86.
+administratives fédérales87.
 
 Section 4
 
@@ -866,16 +864,16 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, en particulier le droit d’accès aux données, de
 
 rectification et de destruction de celles-ci, sont réglés par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données87.
+fédérale du 19 juin 1992 sur la protection des données88.
 2 Les données inexactes doivent être rectifiées.
 
-82
 83
 84
 85
 86
-
 87
+
+88
 
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
@@ -894,15 +892,15 @@ RS 235.1
 11
 
 431.903
-Art. 1588
+Art. 1589
 
 Statistique
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données89 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale90.
+fédérale sur la protection des données90 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale91.
 Art. 16
 
 Dispositions pénales
@@ -918,18 +916,18 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements91 est abrogée.
+L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements92 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
-88
 89
 90
-
 91
+
+92
 
 12
 
@@ -945,7 +943,7 @@ l’administration fédérale (RS 172.010.58).
 
 Registre des entreprises et des établissements. O
 
-Annexe92
+Annexe93
 (art. 5, 9 et 10)
 
 Contenu du REE et accès au registre
@@ -1051,11 +1049,11 @@ OFS
 
 Office fédéral de la statistique
 
-92
+93
 
 Nouvelle teneur selon le ch. II de l’O du 4 avr. 2012 (RO 2012 1779). Mise à jour selon le
-ch. II 1 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public (RO 2014 1691) et par le ch. II de l’O du 29 oct. 2014, en vigueur
-depuis le 15 déc. 2014 (RO 2014 3677).
+ch. II 1 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public (RO 2014 1691), le ch. II des O du 29 oct. 2014 (RO 2014 3677) et
+du 7 nov. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4137).
 
 13
 
@@ -1199,9 +1197,18 @@ nu
 avec d’autres
 REE systèmes
 
+Utilisateurs
+OFS
+
+ARE,
+OFEV,
+SECO
+
 Numéro REE de l’établissement
 
 X
+
+A,D
 
 Numéro ENTID de l’unité entreprise
 
@@ -1211,8 +1218,8 @@ Numéro de référence non significatif
 REF-ENT
 Numéro d’identification de l’entreprise
 (IDE)
-Nom et adresse de l’entreprise et de
-l’établissement
+Nom et adresse de l’entreprise et
+de l’établissement
 Numéro de la commune
 
 X
@@ -1235,52 +1242,29 @@ Forme juridique
 
 X
 
+Codes du statut d’activité
+
+X
+
 15
 
 X
 
-Utilisateurs
-OFS
-
 1,2,3,4,5,6,
-A,D
 7,8,9,10,12
 1,2,3,4,5,6,
-A,D
 7,8,9,10,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
 1,2,3,4,5,6,
-A,D
-7,8,9,10,11,12
-1,2,3,4,5,6,
-A,D
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
 7,8,9,10
 4,10,12
-B
-
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-
-ARE,
-OFEV,
-SECO
-
-AFC, AFD, AI, CCh, CFST, IVI,
-OCET, OET, OFAC, OFCOM,
-OFEN, PostCom, RFA, RCCC,
-SEFRI, SEM
 
 OFAS,
 CCC,
@@ -1312,19 +1296,7 @@ A
 
 A,C,D
 
-A,C,D A,C,D
-
-A,C,D
-
-D
-
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
+A,D
 
 A,C,D A,C,D
 
@@ -1340,19 +1312,7 @@ A
 
 A,C,D
 
-A,C,D A,C,D
-
-A,C,D
-
-D
-
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
+A,D
 
 A,C,D A,C,D
 
@@ -1368,6 +1328,8 @@ A
 
 A,C,D
 
+A,D
+
 A,C,D A,C,D
 
 A,C,D
@@ -1381,6 +1343,40 @@ A,C,D
 A
 
 A,C,D
+
+B
+
+A,C,D A,C,D
+
+A,C,D
+
+D
+
+A,C,D
+
+A,C,D
+
+A
+
+A,C,D
+
+B
+
+A,C,D A,C,D
+
+A,C,D
+
+D
+
+A,C,D
+
+A,C,D
+
+A
+
+A,C,D
+
+B
 
 A,C,D A,C,D
 
@@ -1394,6 +1390,8 @@ A
 
 A,C,D
 
+B
+
 A,D
 
 A,C,D
@@ -1404,10 +1402,11 @@ A
 
 A,C,D A,C,D
 
-D
-(seulement
+D (seulement
 OFAS)
-A,C,D D
+A,C,D
+
+D
 
 A,C,D
 
@@ -1421,6 +1420,8 @@ A,C,D A,C,D
 
 A,C,D
 
+D
+
 A,C,D
 
 A,C,D
@@ -1429,85 +1430,91 @@ A
 
 A,C,D
 
+A,C,D A,C,D
+
+A,C,D
+
 D
+
+A,C,D
+
+A,C,D
+
+A
+
+A,C,D
+
+1,2,3,4,5,6,7, B
+8,9,10,11,12
+1,2,3,4,5,6,7, B
+8,9,10,11,12
+1,2,3,4,5,6,7, B
+8,9,10,11,12
+
+AFC, AFD, AI, CCh, CFST, IVI,
+OCET, OET, OFAC, OFCOM,
+OFEN, PostCom, RFA, RCCC,
+SEFRI, SEM
 
 431.903
 
-Statistique
-
 Type d’accès et contenu
+
+Statistique
 
 Conte- Echanges
 nu
 avec d’autres
 REE systèmes
 
-Codes du statut d’activité
+Utilisateurs
+OFS
 
-X
+ARE,
+OFEV,
+SECO
 
 Indications des sources
 
 X
+
+B
 
 Date de l’enregistrement dans le REE
 
 X
 
 Date de l’inscription au registre du
-X
 commerce ou de la radiation
 Date à laquelle la fermeture d’une
-X
 entreprise ou d’un établissement a été
 connue
-X
 Capital social libéré des sociétés
 anonymes
-X
-Pour les exploitations agricoles:
-le nombre d’unités de gros bétail, des
-données sur l’utilisation du sol, la
-profession et l’année de naissance du
-chef d’exploitation
-Pour les entreprises forestières publiques: X
-les données sur la surface boisée et sur
-les livraisons de bois
 Numéro de téléphone
+
+X
+
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,7,
+8,9,10,11,12
+1,2,3,4,5,6,
+7,8,9,10
+1,2,3,4,5,6,
+7,8,9,10,11
+1,2,3,4,5,6,
+7,8,9,10,11
+1,2,3,4,5,6,7,
+8,9,10,11,12
+
+X
+X
 F
-Adresse électronique
-
-16
-
-F
-
-Utilisateurs
-OFS
-
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
-
-ARE,
-OFEV,
-SECO
-
-AFC, AFD, AI, CCh, CFST, IVI,
-OCET, OET, OFAC, OFCOM,
-OFEN, PostCom, RFA, RCCC,
-SEFRI, SEM
 
 OFAS,
 CCC,
@@ -1539,19 +1546,7 @@ A
 
 A,C,D
 
-A,C,D A,C,D
-
-A,C,D
-
-D
-
-A,C,D
-
-A,C,D
-
-A
-
-A,C,D
+B
 
 A,C,D A,C,D
 
@@ -1567,6 +1562,8 @@ A
 
 A,C,D
 
+B
+
 A,C,D A,C,D
 
 A,C,D
@@ -1579,6 +1576,20 @@ A
 
 A,C,D
 
+B
+
+A,C,D A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+A,C,D
+
+B
+
 A,C,D A,C,D
 
 A,C,D
@@ -1588,37 +1599,6 @@ A,C,D
 A,C,D
 
 A,C,D
-
-A,C,D
-
-A,C,D
-
-A,C,D
-
-A,C,D
-
-1,2,3,4,5,6,
-7,8,9,10
-1,2,9
-
-B
-
-A,C,D A,C,D
-
-B
-
-A,C,D
-
-1,2
-
-B
-
-A,C,D
-
-1,2,3,4,5,6,
-7,8,9,10,11
-1,2,3,4,5,6,
-7,8,9,10,11
 
 B
 
@@ -1648,21 +1628,31 @@ A
 
 A,C,D
 
+B
+
+A,C,D A,C,D
+
 A,C,D
 
-431.903
+A,C,D
 
-Registre des entreprises et des établissements. O
+A
 
-Type d’accès et contenu
+A,C,D
 
-Conte- Echanges
-nu
-avec d’autres
-REE systèmes
+A,C,D
 
-Utilisateurs
-OFS
+A,C,D
+
+A,C,D A,C,D
+
+A,C,D
+A,C,D
+A,C,D
+
+Adresse électronique
+
+F
 
 Coordonnées des bâtiments
 
@@ -1677,9 +1667,6 @@ Structure de l’entreprise
 
 F
 
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
 B
 
 F
@@ -1688,91 +1675,22 @@ F
 
 B
 B
-B
+1,2,3,4,5,6,7, B
+8,9,10, 11,12
 
-Relations de dépendance avec les
-F
-entreprises étrangères
-Chiffre d’affaires
-F
-Participations financières majoritaires
-F
-dans d’autres entreprises, en pour-cent
-Données auxiliaires telles que le code et F
-les numéros d’identification nécessaires à
-la tenue et à l’utilisation du registre
-Indication «unité importatrice»
-F
-Indication «unité exportatrice»
-
-F
-
-Nom et adresse de l’exploitation, nom et X
-adresse de l’exploitant ou de l’éleveur,
-nom, profession et année de naissance de
-la personne responsable
-
-17
-
-1,2,3,4,5,6,
-7,8,9,10, 11,12
-8,12
-B
-12
-12
-
-ARE,
-OFEV,
-SECO
+16
 
 AFC, AFD, AI, CCh, CFST, IVI,
 OCET, OET, OFAC, OFCOM,
 OFEN, PostCom, RFA, RCCC,
 SEFRI, SEM
 
-A,C,D A,C,D
-
-OFAS,
-CCC,
-CCP
-
-CNA
-
 A,C,D
-
-OCS
-
-A,C,D
-
-A,C,D
-
-A,C,D
-
-A,C,D A,C,D
-
-A,C,D
-A,C,D
-A,C,D
-
-A,C,D
-
-BNS
 
 D
 
 A,C,D
 
-BFEG CC, OFAG,
-OFAE, OCA,
-OVC, OFSP
-OSAV, SPE,
-UFAL
-
-A
-
-A,C,D
-A,C,D
-
 A,C,D
 
 A
@@ -1780,18 +1698,61 @@ A
 
 A,C,D
 
+431.903
+
+Registre des entreprises et des établissements. O
+
+Type d’accès et contenu
+
+Relations de dépendance avec les
+entreprises étrangères
+Chiffre d’affaires
+Participations financières majoritaires
+dans d’autres entreprises, en pour-cent
+Données auxiliaires telles que le code et
+les numéros d’identification nécessaires
+à la tenue et à l’utilisation du registre
+Indication «unité importatrice»
+
+Conte- Echanges
+nu
+avec d’autres
+REE systèmes
+
+Utilisateurs
+OFS
+
+ARE,
+OFEV,
+SECO
+
+F
+
+8,12
+
+B
+
 A,C,D
 
+F
+F
+
+12
+12
+
 B
 B
 
-1,2,3,4,5,6,
-B
-7,8,9,10,11,12
+F
+
+1,2,3,4,5,6,7, B
+8,9,10,11,12
 
 A,C,D A,C,D
 
 A,C,D
+
+F
 
 1,2,3,4,5,6,
 7,8,9,10
@@ -1813,6 +1774,48 @@ A,C,D
 
 B
 
+A,C,D
+
+Indication «unité exportatrice»
+
+F
+
+Nom et adresse de l’exploitation, nom
+et adresse de l’exploitant ou de
+l’éleveur, nom, profession et année de
+naissance de la personne responsable
+Données nécessaires à la tenue
+du registre
+
+X
+
+17
+
+–
+
+AFC, AFD, AI, CCh, CFST, IVI,
+OCET, OET, OFAC, OFCOM,
+OFEN, PostCom, RFA, RCCC,
+SEFRI, SEM
+
+OFAS,
+CCC,
+CCP
+
+CNA
+
+OCS
+
+BNS
+
+BFEG CC, OFAG,
+OFAE, OCA,
+OVC, OFSP
+OSAV, SPE,
+UFAL
+
+A,C,D
+
 D
 
 A,C,D
@@ -1834,50 +1837,10 @@ A,C,D
 A,C,D
 A,C,D
 
+A,C,D
+
 431.903
-
-Statistique
-
-Type d’accès et contenu
-
-Données nécessaires à la tenue
-du registre
 
 18
 
-Conte- Echanges
-nu
-avec d’autres
-REE systèmes
-
-–
-
-Utilisateurs
-OFS
-
-ARE,
-OFEV,
-SECO
-
-AFC, AFD, AI, CCh, CFST, IVI,
-OCET, OET, OFAC, OFCOM,
-OFEN, PostCom, RFA, RCCC,
-SEFRI, SEM
-
-OFAS,
-CCC,
-CCP
-
-A,C,D
-
-CNA
-
-OCS
-
-BNS
-
-BFEG CC, OFAG,
-OFAE, OCA,
-OVC, OFSP
-OSAV, SPE,
-UFAL
+Statistique
