@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Verordnung vom 23. November 2011 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten (Ausfuhrbeitragsverordnung)"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20160401-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ aus Landwirtschaftsprodukten
 632.111.723
 
 (Ausfuhrbeitragsverordnung)
-vom 23. November 2011 (Stand am 1. April 2016)
+vom 23. November 2011 (Stand am 1. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -248,39 +248,38 @@ Veröffentlichung
 Die Eidgenössische Zollverwaltung (EZV) veröffentlicht die Quellen der Grundstoffpreise und die den Ausfuhrbeitragsansätzen zugrunde liegenden Grundstoffpreise.
 
 3. Abschnitt: Verfahren
-Art. 9
+Art. 99
 
-Reservierung der verfügbaren Mittel
+Reservierung der für Dezember 2018 verfügbaren Mittel
 
-1 Gesuchstellern,
+1 Gesuchstellern, denen im Monat Dezember 2017 Ausfuhrbeiträge gewährt wurden,
 
-denen im vorangehenden Beitragsjahr Ausfuhrbeiträge gewährt
-wurden, wird für das Beitragsjahr ein Betrag reserviert. Die EZV reserviert dazu
-75 Prozent der verfügbaren Mittel und teilt den Gesuchstellern mit, mit welchem
-Betrag diese rechnen können.
-
-2 Das Beitragsjahr beginnt am 1. Dezember des Vorjahrs und endet am 30. Novem-
-
-ber des laufenden Jahrs.
-3 Die Reservierung der Mittel erfolgt aufgrund:
+wird für den Beitragsmonat Dezember 2018 ein Betrag reserviert. Die EZV reserviert dazu 75 Prozent der verfügbaren Mittel und teilt den Gesuchstellern mit, mit
+welchem Betrag diese rechnen können.
+2 Die Reservierung der Mittel erfolgt aufgrund:
 
 a.
 
-der Art und der Menge der Grundstoffe nach Artikel 1, die der Gesuchsteller
-im vorangehenden Beitragsjahr ausgeführt hat; und
+der Art und Menge der Grundstoffe nach Artikel 1, die der Gesuchsteller im
+Monat Dezember 2017 ausgeführt hat; und
 
 b.
 
-der im Zeitpunkt der Reservierung geltenden Ausfuhrbeitragsansätze.
+der im Zeitpunkt der Reservierung geltenden ungekürzten Ausfuhrbeitragsansätze.
 
-4 Übersteigen die nach Absatz 3 reservierten Beträge 75 Prozent der verfügbaren
+3 Übersteigen die nach Absatz 2 reservierten Beträge 75 Prozent der für Dezember
 
-Mittel, so werden sie im Verhältnis zu den im vorangehenden Beitragsjahr dem
-Gesuchsteller gewährten Ausfuhrbeiträge gekürzt. Die EZV berücksichtigt dabei,
-dass Beträge bis zu 100 000 Franken nicht gekürzt werden.
-5 25 Prozent der verfügbaren Mittel werden reserviert für Gesuchsteller:
+2018 verfügbaren Mittel, so werden sie im Verhältnis zu den im Dezember 2017
+dem Gesuchsteller gewährten Beträgen gekürzt. Die EZV berücksichtigt dabei, dass
+Beträge bis zu 8000 Franken nicht gekürzt werden.
+4 25 Prozent der verfügbaren Mittel werden reserviert für Gesuchsteller:
+
+9
 
 4
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Dez. 2018
+(AS 2018 3935).
 
 Ausfuhrbeitragsverordnung
 
@@ -288,16 +287,15 @@ Ausfuhrbeitragsverordnung
 
 a.
 
-denen im vorangehenden Beitragsjahr keine Ausfuhrbeiträge gewährt wurden;
+denen im Dezember 2017 keine Ausfuhrbeiträge gewährt wurden;
 
 b.
 
 die den reservierten Betrag ausgeschöpft haben.
 
-6 Soweit für reservierte Beträge nach Absatz 1 bis am 31. Dezember nach Abschluss
+5 Reservierte Beträge nach Absatz 1, für die bis am 28. Februar 2019 kein Gesuch
 
-des Beitragsjahrs kein Gesuch um Ausfuhrbeiträge eingereicht wurde, können diese
-Beträge nach Absatz 5 verwendet werden.
+um Ausfuhrbeiträge eingereicht wurde, können nach Absatz 4 verwendet werden.
 Art. 10
 
 Gewährung der Beiträge
@@ -361,14 +359,14 @@ Bemessung der Ausfuhrbeiträge
 1 Die Ausfuhrbeiträge bemessen sich nach den zur Herstellung des ausgeführten
 
 Verarbeitungserzeugnisses verwendeten Grundstoffmengen. Diese werden nach
+ihrem prozentualen Anteil am ausgeführten Erzeugnis gemäss Fabrikationsrezeptur
+ermittelt.
 5
 
 632.111.723
 
 Zolltarife
 
-ihrem prozentualen Anteil am ausgeführten Erzeugnis gemäss Fabrikationsrezeptur
-ermittelt.
 2 Entstehen bei der Herstellung nachweisbare Verluste durch Verdunstung, so wird
 
 der Ausfuhrbeitrag nach dem prozentualen Anteil der Grundstoffmenge am ausgeführten Verarbeitungserzeugnis berechnet.
@@ -432,16 +430,15 @@ Betriebskontrollen
 1 Die EZV kann jederzeit und ohne Vorankündigung Kontrollen beim Gesuchsteller
 
 durchführen.
+2 Sie kann eine physische Kontrolle der Art, Menge und Beschaffenheit von Grund-
 
+stoffen und von Verarbeitungserzeugnissen vornehmen, alle erforderlichen Auskünfte verlangen sowie Daten, Dokumente, Systeme und Informationen prüfen, die
 6
 
 Ausfuhrbeitragsverordnung
 
 632.111.723
 
-2 Sie kann eine physische Kontrolle der Art, Menge und Beschaffenheit von Grund-
-
-stoffen und von Verarbeitungserzeugnissen vornehmen, alle erforderlichen Auskünfte verlangen sowie Daten, Dokumente, Systeme und Informationen prüfen, die
 für den Vollzug der Gesetzgebung über die Ausfuhrbeiträge von Bedeutung sein
 können.
 3 Die Gesuchsteller sind verpflichtet, bei der Kontrolle in der vom Zollpersonal
@@ -481,14 +478,14 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Ausfuhrbeitragsverordnung vom 22. Dezember 20049 wird aufgehoben.
+Die Ausfuhrbeitragsverordnung vom 22. Dezember 200410 wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-9
+10
 
 [AS 2005 533, 2006 867 Anhang Ziff. 1, 2007 1469 Anhang 4 Ziff. 16]
 

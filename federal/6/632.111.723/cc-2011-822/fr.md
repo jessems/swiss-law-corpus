@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Ordonnance du 23 novembre 2011 réglant les contributions à l'exportation de produits agricoles transformés (Ordonnance sur les contributions à l'exportation)"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20160401-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de produits agricoles transformés
 632.111.723
 
 (Ordonnance sur les contributions à l’exportation)
-du 23 novembre 2011 (Etat le 1er avril 2016)
+du 23 novembre 2011 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation et
@@ -259,52 +259,59 @@ Section 3
 
 Procédure
 
-Art. 9
+Art. 99
 
-Réservation des moyens à disposition
+Réservation des moyens à disposition pour décembre 2018
 
-1 Pour les requérants qui avaient bénéficié de contributions à l’exportation durant
+1 Pour
 
-l’année de contributions précédente, un montant est réservé pour l’année de contributions en cours. L’AFD réserve à cette fin 75 % des moyens à disposition et communique aux requérants le montant sur lequel ils peuvent compter.
-2 L’année de contributions commence le 1er décembre de l’année précédente et se
-termine le 30 novembre de l’année en cours.
-3 La réservation des moyens s’effectue sur la base:
+les requérants qui avaient bénéficié de contributions à l’exportation en
+décembre 2017, un montant est réservé pour le mois de contributions de décembre
+2018. L’AFD réserve à cette fin 75 % des moyens à disposition et communique aux
+requérants le montant sur lequel ils peuvent compter.
+
+2 La réservation des moyens s’effectue sur la base:
+
+9
 
 4
 
 a.
 
 du type et de la quantité des produits de base visés à l’art. 1 qui ont été
-exportés par le requérant durant l’année de contributions précédente, et
+exportés par le requérant en décembre 2017, et
 
 b.
 
-des taux des contributions à l’exportation en vigueur au moment de la réservation.
+des taux des contributions à l’exportation non réduits en vigueur au moment
+de la réservation.
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er déc. 2018
+(RO 2018 3935).
 
 O sur les contributions à l’exportation
 
 632.111.723
 
-4 Si les montants réservés conformément à l’al. 3 sont supérieurs à 75 % des moyens
+3 Si les montants réservés conformément à l’al. 2 sont supérieurs à 75 % des moyens
 
-à disposition, ils sont réduits en fonction des contributions à l’exportation versées au
-requérant durant l’année de contributions précédente. L’AFD veille à ce que les
-montants inférieurs ou égaux à 100 000 francs ne soient pas réduits.
-5 25 % des moyens à disposition sont réservés pour les requérants:
+à disposition pour décembre 2018, ils sont réduits en fonction des montants versés
+au requérant en décembre 2017. L’AFD veille à ce que les montants inférieurs ou
+égaux à 8000 francs ne soient pas réduits.
+4 25 % des moyens à disposition sont réservés pour les requérants:
 
 a.
 
-à qui il n’a pas été alloué de contributions à l’exportation durant l’année de
-contributions précédente;
+à qui il n’a pas été alloué de contributions à l’exportation en décembre 2017;
 
 b.
 
 qui ont épuisé le montant réservé.
 
-6 Dans la mesure où aucune demande de contributions à l’exportation n’a été dépo-
+5 Les montants réservés en vertu de l’al. 1 pour lesquels aucune demande de contri-
 
-sée avant le 31 décembre suivant l’année de contributions pour les moyens réservés
-conformément à l’al. 1, ces montants peuvent être utilisés conformément à l’al. 5.
+butions à l’exportation n’a été déposée le 28 février 2019 au plus tard peuvent être
+utilisés conformément à l’al. 4.
 Art. 10
 
 Allocation des contributions
@@ -361,17 +368,15 @@ Déclaration d’exportation
 1 Les contributions à l’exportation ne sont allouées que si elles sont demandées dans
 
 la déclaration d’exportation, dans la forme requise selon le droit douanier.
-
-5
-
-632.111.723
-
-Tarifs douaniers
-
 2 La date d’acceptation de la déclaration d’exportation par le bureau de douane
 
 détermine le taux des contributions à l’exportation applicable.
+5
+
+632.111.723
 Art. 13
+
+Tarifs douaniers
 
 Calcul des contributions à l’exportation
 
@@ -435,23 +440,20 @@ dans leur emballage original.
 produits de base, les factures établies pour les produits transformés exportés et
 d’autres documents pouvant servir de preuve doivent être tenus à la disposition de
 l’AFD pendant au moins cinq ans.
-
-6
-
-O sur les contributions à l’exportation
-
 Art. 16
-
-632.111.723
 
 Contrôles d’entreprise
 
 1 L’AFD peut procéder en tout temps et sans préavis à des contrôles chez les requé-
 
 rants.
-2 Elle peut effectuer un contrôle physique du type, de la quantité et de la composi-
+6
 
-tion des produits de base et des produits transformés, exiger tous les renseignements
+O sur les contributions à l’exportation
+
+632.111.723
+
+2 Elle peut effectuer un contrôle physique du type, de la quantité et de la composition des produits de base et des produits transformés, exiger tous les renseignements
 nécessaires et examiner les données, les documents, les systèmes et les informations
 pouvant servir à l’exécution de la législation sur les contributions à l’exportation.
 3 Lors du contrôle, les requérants sont tenus de coopérer comme le demande le
@@ -496,25 +498,25 @@ Dispositions transitoires
 
 le lait d’une teneur en poids de matières grasses n’excédant pas 1 % du
 no 0401.1010/1090 du tarif des douanes.
+Art. 21
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 22 décembre 2004 sur les contributions à l’exportation10 est abrogée.
+
+10
+
+[RO 2005 533, 2006 867 annexe ch. 1, 2007 1469 annexe 4 ch. 16]
 
 7
 
 632.111.723
-Art. 21
+Art. 22
 
 Tarifs douaniers
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 22 décembre 2004 sur les contributions à l’exportation9 est abrogée.
-Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-9
-
 8
-
-[RO 2005 533, 2006 867 annexe ch. 1, 2007 1469 annexe 4 ch. 16]
