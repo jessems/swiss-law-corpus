@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/120363/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/120369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Loi
 portant introduction du code de procédure civile, du code de procédure
 pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)
-du 11.06.2009 (état au 01.10.2017)
+du 11.06.2009 (état au 01.12.2018)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 3 ss du code de procédure civile du 19 décembre
@@ -722,9 +722,9 @@ Sont réputées décisions de mise en détention les décisions concernant
 a
 b
 c
-d
+d*
 e
-f
+f*
 g
 h
 
@@ -734,8 +734,8 @@ la détention provisoire (art. 226 CPP),
 la prolongation de la détention provisoire (art. 227 CPP),
 les demandes de libération de la détention provisoire (art. 228 CPP),
 la détention pour des motifs de sûreté (art. 229 CPP),
-les demandes de libération de la détention pour des motifs de sûreté (art.
-230 CPP),
+les demandes de libération de la détention pour des motifs de sûreté
+(art. 230 CPP),
 la limitation des relations entre la personne prévenue en détention et son
 défenseur ou sa défenseuse (art. 235, al. 4 CPP),
 des mesures de substitution (art. 237 CPP) ainsi que les congés pendant
@@ -752,9 +752,8 @@ le cautionnement préventif (art. 373, al. 1 CPP),
 la mise en détention pendant la procédure distincte concernant le cautionnement préventif (art. 373, al. 5 CPP),
 l
 la poursuite de la détention imposée pour garantir l'exécution d'une ordonnance pénale (art. 440, al. 2, lit. b CPP),
-m * la mise en détention pour des motifs de sûreté imposée pour garantir
-l'exécution d'une réintégration ou d'une décision judiciaire ultérieure (art.
-38a LEPM).
+m * la mise en détention pour des motifs de sécurité relevant du droit de l'exé cution des peines et mesures, afin de garantir l'exécution d'une réintégration ou d'une décision judiciaire ultérieure indépendante (art. 28 de la loi
+du 23 janvier 2018 sur l'exécution judiciaire [LEJ]1)).
 Art. 39
 2. Décisions concernant la levée des scellés
 1
@@ -787,16 +786,20 @@ preuve.
 2
 Il convient en règle générale de renoncer à l’emploi de liens ou d’entraves
 pendant une audition par le Ministère public ou par un tribunal.
-Art. 42
-Récompenses (art. 211 CPP)
-1
-La personne qui dirige la procédure peut fixer une récompense pour l’aide du
-public aux recherches.
+
+1)
+
+RSB 341.1
 
 271.1
 
 16
 
+Art. 42
+Récompenses (art. 211 CPP)
+1
+La personne qui dirige la procédure peut fixer une récompense pour l’aide du
+public aux recherches.
 2
 
 Si la récompense doit excéder 10`000 francs, elle est soumise à l’autorisation
@@ -838,17 +841,15 @@ Droits et obligations des personnes prévenues en détention (art.
 235 CPP)
 1
 Les droits et les obligations des personnes prévenues en détention sont régis
-par la loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM) 2).
+par la LEJ. *
 Art. 46
 Statut des agents et agentes infiltrés (art. 288 CPP)
 1
 Le Conseil-exécutif règle le statut des agents et agentes infiltrés par voie d’ordonnance.
 
 1)
-2)
 
 RSB 153.01
-RSB 341.1
 
 17
 
@@ -1170,6 +1171,12 @@ RS 313.0
 
 271.1
 
+Art. 61a *
+
+Procédures en cas de décisions judiciaires ultérieures indépendantes (art. 363 ss CPP)
+1
+Dans les procédures en cas de décisions judiciaires ultérieures indépendantes, le service compétent de la Direction de la police et des affaires militaires a qualité de partie avec l'ensemble des droits correspondants.
+
 3.8 Voies de droit
 Art. 62
 Moyens de recours du Ministère public (art. 381 CPP)
@@ -1215,6 +1222,11 @@ tribunaux de première instance, à la personne qui dirige la procédure.
 2
 Le Commandement de la police et le Parquet général peuvent se prononcer
 eux-mêmes ou par l'intermédiaire de certains de leurs membres.
+
+271.1
+
+24
+
 Art. 64
 
 Procédure d’appel (art. 399 CPP)
@@ -1226,11 +1238,6 @@ adresse le jugement motivé au Parquet général.
 
 Le Parquet général adresse lui-même ou par l’intermédiaire d’un autre
 membre du Ministère public la déclaration d’appel écrite à la juridiction d’appel.
-
-271.1
-
-24
-
 Art. 65
 
 2. Déclarations d’appel d’autres parties ou d’autres participants à
@@ -1263,74 +1270,89 @@ Art. 68
 Le Grand Conseil règle les frais de procédure par voie de décret (art. 424
 CPP).
 
-3.10 Exécution
-Art. 69
-
-Peines privatives de liberté, travail d'intérêt général et mesures
-(art. 439 CPP)
-1
-Le service compétent de la Direction de la police et des affaires militaires est
-responsable de l'exécution des peines privatives de liberté, du travail d'intérêt
-général et des mesures.
-2
-
-L'exécution est régie par la loi sur l'exécution des peines et mesures.
-
 25
 
 271.1
+
+3.10 Exécution
+Art. 69
+
+Peines privatives de liberté et mesures de droit pénal (art. 439
+CPP)1) *
+1
+Le service compétent de la Direction de la police et des affaires militaires est
+responsable de l'exécution des peines privatives de liberté et des mesures de
+droit pénal. *
+2
+
+L'exécution est régie par la LEJ. *
 
 3
 
 Le service compétent de la Direction de la police et des affaires militaires rend
 les décisions ultérieures nécessaires dans ce domaine, à moins que le droit fédéral ou le droit cantonal ne prévoie expressément la compétence d'un tribunal. Il est en particulier compétent dans les cas suivants prévus par le Code
 pénal suisse:
-a
+a*
 b
 c
 d
 e
+f*
+g*
+h*
+i
+k
+l*
+m
+n
+o
+p
+q*
+1)
 
-Article 38: accomplissement d'un travail d'intérêt général
+…
 Article 59, alinéa 3: traitement dans un établissement fermé
 Article 59, alinéa 4: requête de prolongation de la mesure
 Article 60, alinéa 4: requête de prolongation de la mesure
 Article 62, alinéas 1 à 3: libération conditionnelle, décision concernant le
 délai d'épreuve, décisions imposant un traitement ambulatoire, une assistance de probation et des règles de conduite
-f * Article 62, alinéa 4: requête de prolongation du délai d'épreuve
-g * Article 62a, alinéa 3: requête de réintégration
-h * Article 62a, alinéa 6: décision au sens de l'article 95, alinéa 4, dans la mesure où l'autorité d'exécution a imposé une assistance de probation ou
+Article 62, alinéa 4: requête de prolongation du délai d'épreuve
+Article 62a, alinéa 3: requête de réintégration
+Article 62a, alinéa 6: décision au sens de l'article 95, alinéa 4, dans la mesure où l'autorité d'exécution a imposé une assistance de probation ou
 des règles de conduite
-i
 Article 62c, alinéa 1: levée d'une mesure institutionnelle
-k
 Article 62c, alinéa 4: requête d'internement
-l * Article 62c, alinéa 5: avis aux autorités de protection de l'enfant et de
+Article 62c, alinéa 5: avis aux autorités de protection de l'enfant et de
 l'adulte
-m Article 62d: libération conditionnelle et levée de la mesure
-n
+Article 62d: libération conditionnelle et levée de la mesure
 Article 63, alinéa 3: décision imposant un traitement institutionnel initial
 temporaire
-o
 Article 63, alinéa 4: requête de prolongation du traitement ambulatoire
-p
 Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l'arrêt du
 traitement ambulatoire
-q* …
-r * Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
-s * Article 64a, alinéa 3: requête de réintégration
-t * Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4
-u * Article 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
-v
-Article 64b, alinéa 1, lettre b: requête visant à ce qu'un traitement théra peutique institutionnel soit ordonné
-v1 * Article 67, alinéa 6: requête de prolongation de l’interdiction d’exercer une
-activité
-v2 * Article 67b, alinéa 3: utilisation d’appareils techniques
+…
+
+Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
+sur les publications officielles.
 
 271.1
 
 26
 
+r*
+s*
+t*
+u*
+
+Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
+Article 64a, alinéa 3: requête de réintégration
+Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4
+Article 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
+v
+Article 64b, alinéa 1, lettre b: requête visant à ce qu'un traitement théra peutique institutionnel soit ordonné
+v1 * Article 67, alinéa 6: requête de prolongation de l’interdiction d’exercer une
+activité
+v2 * Article 67b, alinéa 3: utilisation d’appareils techniques
 v3 * Article 67b, alinéa 5: requête de prolongation de l’interdiction de contact et
 de l’interdiction géographique
 v4 * Article 67c, alinéa 7: levée de l’assistance de probation ou décision ordonnant une nouvelle assistance de probation, pour autant que l’assistance
@@ -1348,7 +1370,7 @@ conduite
 z * Article 92a, alinéa 2: décision sur les requêtes concernant le droit à l’information
 4
 La Cour suprême statue en qualité de dernière instance cantonale sur les recours contre les décisions et décisions sur recours relatives à l'exécution de
-mesures.
+peines privatives de liberté et de mesures de droit pénal. *
 5
 
 La procédure est régie par les dispositions de la loi sur la procédure et la juri diction administratives.
@@ -1357,16 +1379,16 @@ Recouvrement de prestations financières (Art. 442 CPP)
 1
 Le recouvrement de prestations financières, en particulier de frais de procé dure, de peines pécuniaires et d'amendes, incombe à l'autorité judiciaire ou au
 ministère public compétents. *
-2
-
-Le service compétent de la Direction des finances statue par voie de décision
-sur l'obligation de rembourser au canton les frais imputables à la défense d'office et à l'assistance judiciaire qui incombe à une partie dont la situation économique s'est améliorée. La procédure et les voies de droit sont régies par la loi
-sur la procédure et la juridiction administratives. *
 
 27
 
 271.1
 
+2
+
+Le service compétent de la Direction des finances statue par voie de décision
+sur l'obligation de rembourser au canton les frais imputables à la défense d'office et à l'assistance judiciaire qui incombe à une partie dont la situation économique s'est améliorée. La procédure et les voies de droit sont régies par la loi
+sur la procédure et la juridiction administratives. *
 Art. 71
 
 Interdiction d’exercer une activité, interdiction de contact et interdiction géographique *
@@ -1402,26 +1424,27 @@ Autorité compétente
 1
 Le droit de grâce appartient
 a
+1)
 
 au Conseil-exécutif pour les amendes d’un montant ne dépassant pas
 1'000 francs et pour les peines pécuniaires de dix jours-amende au plus;
-b
-dans tous les cas au Grand Conseil.
-2
-Les autorités compétentes peuvent exercer le droit de grâce d’office ou sur
-recours.
-Art. 75
-Recours en grâce
-1
-Le droit de recourir en grâce est régi par l’article 382 CPS.
-1)
-
 RS 311.1
 
 271.1
 
 28
 
+b
+
+dans tous les cas au Grand Conseil.
+Les autorités compétentes peuvent exercer le droit de grâce d’office ou sur
+recours.
+2
+
+Art. 75
+Recours en grâce
+1
+Le droit de recourir en grâce est régi par l’article 382 CPS.
 2
 
 Le recours en grâce doit être formé par écrit devant le service compétent de
@@ -1464,15 +1487,16 @@ Art. 79
 Exécution
 1
 La décision est communiquée aux autorités d’exécution en vue de sa notification au recourant ou à la recourante et en vue des suites à lui donner.
+
+29
+
+271.1
+
 Art. 80
 Refus de la grâce
 1
 La personne condamnée ne peut décliner la grâce prononcée à son égard
 sauf en cas de commutation de peine.
-
-29
-
-271.1
 
 4. Procédure pénale applicable aux mineurs
 4.1 Autorités pénales des mineurs
@@ -1618,7 +1642,7 @@ motivation écrite de celle-ci. *
 
 Le recours n'a pas d'effet suspensif, à moins que le ou la juge en chef du Tribunal des mineurs ne l'ait expressément ordonné. *
 Art. 90 *
-Détention préventive *
+Détention préventive dans une prison *
 1
 Pendant l'exécution d'une peine ou d'une mesure, une personne mineure placée dans un établissement peut être provisoirement transférée dans une prison
 si elle se soustrait à l'exécution en prenant la fuite ou persiste à s'y opposer,
@@ -2064,8 +2088,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 modifié
 modifié
@@ -2082,8 +2106,8 @@ modifié
 modifié
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2166,6 +2190,17 @@ Décision
 29.11.2016
 29.11.2016
 29.11.2016
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 
 271.1
 Entrée en vigueur
@@ -2193,6 +2228,17 @@ Entrée en vigueur
 01.10.2017
 01.10.2017
 01.10.2017
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Elément
 
@@ -2224,6 +2270,17 @@ Art. 71 al. 3
 Art. 75 al. 2
 Art. 76 al. 2
 Art. 87 al. 2, a
+Art. 38 al. 2, d
+Art. 38 al. 2, f
+Art. 38 al. 2, m
+Art. 45 al. 1
+Art. 61a
+Art. 69
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 3, a
+Art. 69 al. 4
+Art. 90
 
 modifié
 modifié
@@ -2249,6 +2306,17 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
 
 17-038
 17-038
@@ -2274,6 +2342,17 @@ modifié
 17-038
 17-038
 17-038
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
+18-074
 
 271.1
 
@@ -2302,29 +2381,29 @@ Art. 14a
 Art. 31 al. 2
 Art. 32a
 Art. 35
+Art. 38 al. 2, d
+Art. 38 al. 2, f
 Art. 38 al. 2, m
+Art. 38 al. 2, m
+Art. 45 al. 1
 Art. 46a
 Art. 46b
 Art. 48 al. 1
 Art. 55 al. 3
+Art. 61a
 Art. 63 al. 1
 Art. 64
 Art. 67 al. 1
+Art. 69
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 3, a
 Art. 69 al. 3, f
 Art. 69 al. 3, g
 Art. 69 al. 3, h
 Art. 69 al. 3, l
 Art. 69 al. 3, q
 Art. 69 al. 3, r
-Art. 69 al. 3, s
-Art. 69 al. 3, t
-Art. 69 al. 3, u
-Art. 69 al. 3, v1
-Art. 69 al. 3, v2
-Art. 69 al. 3, v3
-Art. 69 al. 3, v4
-Art. 69 al. 3, v5
-Art. 69 al. 3, v6
 
 11.06.2009
 20.11.2012
@@ -2344,27 +2423,27 @@ Art. 69 al. 3, v6
 29.11.2016
 29.11.2016
 20.11.2012
+23.01.2018
+23.01.2018
 15.03.2010
+23.01.2018
+23.01.2018
 20.11.2012
 29.11.2016
 20.11.2012
 29.11.2016
+23.01.2018
 29.11.2016
 29.11.2016
 29.11.2016
+23.01.2018
+23.01.2018
+23.01.2018
+23.01.2018
 29.11.2016
 29.11.2016
 29.11.2016
 01.02.2012
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
 29.11.2016
 29.11.2016
 
@@ -2387,27 +2466,27 @@ Entrée en vigueur
 01.10.2017
 01.10.2017
 01.06.2013
+01.12.2018
+01.12.2018
 01.01.2011
+01.12.2018
+01.12.2018
 01.06.2013
 01.10.2017
 01.06.2013
 01.10.2017
+01.12.2018
 01.10.2017
 01.10.2017
 01.10.2017
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
 01.10.2017
 01.10.2017
 01.10.2017
 01.01.2013
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
 01.10.2017
 01.10.2017
 
@@ -2433,29 +2512,29 @@ introduit
 modifié
 introduit
 abrogé
+modifié
+modifié
 introduit
+modifié
+modifié
 introduit
 introduit
 modifié
 abrogé
+introduit
+modifié
+titre modifié
 modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
 abrogé
 modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+abrogé
+modifié
 
 09-147
 13-23
@@ -2475,27 +2554,27 @@ introduit
 17-038
 17-038
 13-23
+18-074
+18-074
 10-74
+18-074
+18-074
 13-23
 17-038
 13-23
 17-038
+18-074
 17-038
 17-038
 17-038
+18-074
+18-074
+18-074
+18-074
 17-038
 17-038
 17-038
 12-47
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
 17-038
 17-038
 
@@ -2507,9 +2586,19 @@ Elément
 
 Décision
 
+Art. 69 al. 3, s
+Art. 69 al. 3, t
+Art. 69 al. 3, u
+Art. 69 al. 3, v1
+Art. 69 al. 3, v2
+Art. 69 al. 3, v3
+Art. 69 al. 3, v4
+Art. 69 al. 3, v5
+Art. 69 al. 3, v6
 Art. 69 al. 3, x
 Art. 69 al. 3, y
 Art. 69 al. 3, z
+Art. 69 al. 4
 Art. 70 al. 1
 Art. 70 al. 2
 Art. 71
@@ -2530,11 +2619,22 @@ Art. 89 al. 3
 Art. 90
 Art. 90
 Art. 90
+Art. 90
 Art. 94 al. 4
 
 29.11.2016
 29.11.2016
 29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+23.01.2018
 20.11.2012
 20.11.2012
 29.11.2016
@@ -2555,12 +2655,23 @@ Art. 94 al. 4
 16.06.2011
 20.11.2012
 20.11.2012
+23.01.2018
 20.11.2012
 
 Entrée en vigueur
 01.10.2017
 01.10.2017
 01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.12.2018
 01.06.2013
 01.06.2013
 01.10.2017
@@ -2581,6 +2692,7 @@ Entrée en vigueur
 01.01.2012
 01.06.2013
 01.06.2013
+01.12.2018
 01.06.2013
 
 Modification
@@ -2589,7 +2701,17 @@ Référence ROB
 
 modifié
 modifié
+modifié
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
 modifié
 introduit
 titre modifié
@@ -2608,13 +2730,24 @@ modifié
 introduit
 introduit
 modifié
-titre modifié
 modifié
+titre modifié
+titre modifié
 modifié
 
 17-038
 17-038
 17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+18-074
 13-23
 13-23
 17-038
@@ -2635,4 +2768,5 @@ modifié
 11-117
 13-23
 13-23
+18-074
 13-23
