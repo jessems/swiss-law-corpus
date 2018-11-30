@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20180301-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 1er mars 2018)
+du 18 mai 2005 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -49,13 +49,11 @@ de l’Union ainsi que le commerce parallèle de produits biocides,
 2. les procédures d’autorisation,
 3. la protection et le recours aux données des propriétaires de demandes
 antérieures au profit de nouveaux demandeurs,
-4. la classification, l’emballage, l’étiquetage et la fiche de données de
-sécurité;
+4. la classification, l’emballage, l’étiquetage et la fiche de données de sécurité;
 
 b.
 
-les aspects spécifiquement liés à l’utilisation des produits biocides et des
-articles traités.
+les aspects spécifiquement liés à l’utilisation des produits biocides et des articles traités.
 
 RO 2005 2821
 1
@@ -94,9 +92,8 @@ microorganismes pathogènes ou en contenant.
 
 a.
 
-aux produits biocides et aux articles traités dont la mise sur le marché est
-exclusivement régie par les législations sur les produits thérapeutiques, les
-denrées alimentaires, les aliments pour animaux ou les produits phytosanitaires aux fins prévues par celles-ci;
+aux produits biocides et aux articles traités dont la mise sur le marché est exclusivement régie par les législations sur les produits thérapeutiques, les denrées alimentaires, les aliments pour animaux ou les produits phytosanitaires
+aux fins prévues par celles-ci;
 
 b.
 
@@ -109,8 +106,7 @@ au transport des produits biocides et des articles traités par voie routière, 
 
 d.
 
-aux denrées alimentaires et aux aliments pour animaux utilisés comme
-répulsifs ou appâts;
+aux denrées alimentaires et aux aliments pour animaux utilisés comme répulsifs ou appâts;
 
 e.
 
@@ -174,8 +170,7 @@ concernant l’autorisation ou la mise sur le marché de produits biocides, le D
 les détails, lorsqu’il est habilité à le faire, en accord avec le DETEC et le DEFR.
 3 Pour les adaptations prévues aux al. 1 et 2, le DFI tient compte des actes délégués
 
-ou des actes d’exécution édictés par la Commission européenne sur la base du
-règlement (UE) no 528/201214.
+ou des actes d’exécution édictés par la Commission européenne sur la base du règlement (UE) no 528/201214.
 4 L’adaptation des détails techniques de moindre importance est réglée par l’Office
 
 fédéral de la santé publique (OFSP), lorsqu’il est habilité à le faire, en accord avec
@@ -205,9 +200,8 @@ a.
 17
 
 produit biocide:
-1. substance, préparation ou objet, sous la forme dans laquelle ils sont
-livrés à l’utilisateur, constitués d’une ou plusieurs substances actives,
-en contenant ou en générant, qui sont destinés à détruire, repousser ou
+1. substance, préparation ou objet, sous la forme dans laquelle ils sont livrés à l’utilisateur, constitués d’une ou plusieurs substances actives, en
+contenant ou en générant, qui sont destinés à détruire, repousser ou
 rendre inoffensifs les organismes nuisibles, à en prévenir les dommages
 
 Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 15 juil. 2014
@@ -272,10 +266,8 @@ les art. 5, 6 et 7 de la directive 1999/45/CE20,
 2. substance classée comme dangereuse ou répondant aux critères requis
 pour être classée comme telle en vertu de l’art. 2, al. 2, en relation avec
 l’annexe I, parties 2 à 5 du règlement (CE) no 1272/2008 (règlement
-UE-CLP)21 et qui est contenue dans le produit biocide à une concentration telle que celui-ci doit être considéré comme dangereux au sens
-dudit règlement,
-3. substance répondant aux critères de désignation en tant que polluant
-organique persistant (POP), conformément au règlement (CE) no 850/
+UE-CLP)21 et qui est contenue dans le produit biocide à une concentration telle que celui-ci doit être considéré comme dangereux au sens dudit règlement,
+3. substance répondant aux critères de désignation en tant que polluant organique persistant (POP), conformément au règlement (CE) no 850/
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1985).
 Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des disp.
@@ -399,8 +391,7 @@ et les nanotubes de carbone à paroi simple présentant une ou plusieurs dimensi
 nanomatériaux; aux fins de la définition de nanomatériau, les définitions
 suivantes s’appliquent par ailleurs:
 1. particule: minuscule fragment de matière possédant des contours physiques bien définis,
-2. agglomérat: amas friable de particules ou d’agrégats dont la surface
-externe globale correspond à la somme des surfaces de ses constituants
+2. agglomérat: amas friable de particules ou d’agrégats dont la surface externe globale correspond à la somme des surfaces de ses constituants
 individuels,
 3. agrégat: particule constituée de particules soudées ou fusionnées;
 n. équivalence technique: similitude, en ce qui concerne la composition chimique et le profil de risques, entre une substance provenant soit d’une source
@@ -763,16 +754,12 @@ substitution est envisagée, si
 l’évaluation comparative prévue à
 l’art. 23 du règlement (UE)
 no 528/201257 a été effectuée,
-3. 5 ans pour les produits biocides
-contenant des substances actives
-autorisées par l’art. 5, par. 2, du
-règlement (UE) no 528/2012,
-4. 4 ans pour les produits biocides
-contenant une substance active dont la
-substitution est envisagée, si
-l’évaluation comparative prévue à
-l’art. 23 du règlement (UE)
-no 528/2012 n’a pas été effectuée;
+3. 5 ans pour les produits biocides contenant des substances actives autorisées
+par l’art. 5, par. 2, du règlement (UE)
+no 528/2012,
+4. 4 ans pour les produits biocides contenant une substance active dont la substitution est envisagée, si l’évaluation
+comparative prévue à l’art. 23 du règlement (UE) no 528/2012 n’a pas été
+effectuée;
 
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 817).
@@ -799,26 +786,19 @@ autorisation AnL:
 1. 4 ans, ou
 2. si elle intervient avant:
 – jusqu’à 3 ans après l’inscription de
-la dernière substance active du
-produit biocide dans la liste de
+la dernière substance active du produit biocide dans la liste de
 l’annexe 1 ou 2, ou
-– jusqu’à ce que l’organe de
-réception des notifications révoque
+– jusqu’à ce que l’organe de réception des notifications révoque
 l’autorisation, en se fondant sur la
-décision de la Commission
-européenne de ne pas approuver la
-substance active ou de ne pas
-l’inscrire dans l’annexe I du
-règlement (UE) no 528/2012;
+décision de la Commission européenne de ne pas approuver la substance active ou de ne pas l’inscrire
+dans l’annexe I du règlement (UE)
+no 528/2012;
 
 c.
 
 autorisations AN et AC:
 
-1. 6 mois après l’inscription de la
-dernière substance active du produit
-biocide dans la liste de l’annexe 1 ou
-2,
+1. 6 mois après l’inscription de la dernière substance active du produit biocide dans la liste de l’annexe 1 ou 2,
 2. 3 ans après l’inscription de la dernière
 substance active du produit biocide
 dans la liste de l’annexe 1 ou 2, pour
@@ -827,10 +807,8 @@ satisfasse aux exigences fixées à
 l’art. 22, al. 2, ou
 3. jusqu’à ce que l’organe de réception
 des notifications révoque
-l’autorisation, en se fondant sur la
-décision de la Commission européenne
-de ne pas approuver la substance
-active ou de ne pas l’inscrire dans
+l’autorisation, en se fondant sur la décision de la Commission européenne
+de ne pas approuver la substance active ou de ne pas l’inscrire dans
 l’annexe I du règlement (UE)
 no 528/2012;
 
@@ -846,10 +824,16 @@ visées à l’art. 30a, al. 1,
 
 e.
 
-aussi longtemps que l’autorisation
-nationale est valable;
-
 reconnaissance:
+
+aussi longtemps que l’autorisation nationale est valable;
+
+f.
+
+reconnaissance d’une autorisation de l’Union:
+
+aussi longtemps que l’autorisation de
+l’Union est valable;
 
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 817).
@@ -858,41 +842,22 @@ Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1
 
 O sur les produits biocides
 
-f.
-
-reconnaissance d’une
-autorisation de l’Union:
-
-aussi longtemps que l’autorisation de
-l’Union est valable;
-
 g.
 
-autorisation de commerce
-parallèle:
-
-1. aussi longtemps que l’autorisation
-pour le produit de référence est
-valable, ou
-2. si l’autorisation du produit de
-référence est révoquée sur demande du
-titulaire de l’autorisation et que les
-exigences de l’art. 11 sont encore
+autorisation de commerce paral- 1. aussi longtemps que l’autorisation
+lèle:
+pour le produit de référence est valable, ou
+2. si l’autorisation du produit de référence est révoquée sur demande du titulaire de l’autorisation et que les exigences de l’art. 11 sont encore
 satisfaites: jusqu’au jour où
-l’autorisation pour le produit de
-référence aurait normalement expiré;
+l’autorisation pour le produit de référence aurait normalement expiré;
 
 h.
 
-pour la mise sur le marché d’un
-produit biocide autorisé dans un
-Etat membre de l’UE ou de
-l’AELE, dans le cadre d’une
-procédure simplifiée:
-
-aussi longtemps que l’autorisation est
-valable dans l’Etat membre de l’UE ou de
+pour la mise sur le marché d’un aussi longtemps que l’autorisation est
+produit biocide autorisé dans un valable dans l’Etat membre de l’UE ou de
 l’AELE;
+Etat membre de l’UE ou de
+l’AELE, dans le cadre d’une procédure simplifiée:
 
 i.
 
@@ -1075,8 +1040,7 @@ l’environnement,
 
 b.70 L’identité chimique, la quantité et l’équivalence technique des substances
 actives contenues dans le produit biocide ainsi que, le cas échéant, les impuretés et substances non actives importantes et pertinentes sur le plan toxicologique ou écotoxicologique, ainsi que les résidus importants sur le plan
-toxicologique ou environnemental, pouvant résulter des utilisations à autoriser, peuvent être déterminés grâce aux méthodes d’analyse visées aux
-annexes II et III du règlement (UE) no 528/2012.
+toxicologique ou environnemental, pouvant résulter des utilisations à autoriser, peuvent être déterminés grâce aux méthodes d’analyse visées aux annexes II et III du règlement (UE) no 528/2012.
 
 69
 70
@@ -1308,8 +1272,7 @@ appropriées d’atténuation des risques, et que
 
 b.
 
-l’évaluation prévue à l’al. 1 montre que tous les produits biocides de la
-famille considérée remplissent les conditions fixées à l’art. 11.
+l’évaluation prévue à l’al. 1 montre que tous les produits biocides de la famille considérée remplissent les conditions fixées à l’art. 11.
 
 Art. 11g85
 
@@ -1628,8 +1591,7 @@ actives;
 
 e.
 
-toutes les données disponibles concernant les éventuels effets sur l’être
-humain, les animaux et l’environnement.
+toutes les données disponibles concernant les éventuels effets sur l’être humain, les animaux et l’environnement.
 
 2 Les données consignées doivent être mises à la disposition de l’organe de réception
 des notifications à sa demande.
@@ -1973,8 +1935,7 @@ projet de rapport d’évaluation de l’Etat membre de référence:
 120 jours
 h. évaluation d’une demande d’autorisation simplifiée:
 90 jours
-i. évaluation d’une demande d’autorisation de commerce
-parallèle:
+i. évaluation d’une demande d’autorisation de commerce parallèle:
 60 jours
 j. évaluation d’une demande d’autorisation AN:
 60 jours
@@ -1995,8 +1956,7 @@ Cf. note de bas de page relative à l’art. 1b, al. 3.
 
 O sur les produits biocides
 
-m. évaluation non exhaustive de la prolongation d’une
-autorisation AL ou AnL:
+m. évaluation non exhaustive de la prolongation d’une autorisation AL ou AnL:
 
 180 jours
 
@@ -2007,11 +1967,9 @@ conformément à l’art. 3, al. 3:
 a. produits biocides autorisés dans un Etat membre de l’UE ou
 de l’AELE dans le cadre d’une procédure simplifiée:
 30 jours
-b. produits biocides d’une famille de produits biocides
-autorisée:
+b. produits biocides d’une famille de produits biocides autorisée:
 30 jours
-c. produits biocides disséminés à des fins de recherche et de
-développement:
+c. produits biocides disséminés à des fins de recherche et de développement:
 45 jours
 3 Si l’organe de réception des notifications exige des informations complémentaires,
 les délais sont suspendus jusqu’au dépôt de celles-ci. La suspension des délais est
@@ -2194,8 +2152,7 @@ une demande d’autorisation simplifiée;
 
 c.
 
-une demande de reconnaissance simultanée conformément à l’art. 34, du
-règlement (UE) no 528/2012;
+une demande de reconnaissance simultanée conformément à l’art. 34, du règlement (UE) no 528/2012;
 
 d.
 
@@ -2579,8 +2536,7 @@ jusqu’au 1er septembre 2013, expirent au plus tard le 31 décembre 2025.133
 Cf. note de bas de page relative à l’art. 1b, al. 3.
 Cf. note de bas de page relative à l’art. 7, al. 1, let. b.
 Directive 98/8/CE du Parlement européen et du Conseil du 16 févr. 1998 concernant la
-mise sur le marché des produits biocides, JO L 123 du 24.4.1998, p. 1, modifiée en
-dernier lieu par la directive 2013/44/UE, JO L 204 du 31.7.2013, p. 49.
+mise sur le marché des produits biocides, JO L 123 du 24.4.1998, p. 1, modifiée en dernier lieu par la directive 2013/44/UE, JO L 204 du 31.7.2013, p. 49.
 133 Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1985).
 
@@ -3001,8 +2957,7 @@ lors d’incendie ou d’autres dangers;
 
 k.
 
-aux procédures à suivre et aux mesures à prendre au cas où le produit se
-répand ou en cas de fuite;
+aux procédures à suivre et aux mesures à prendre au cas où le produit se répand ou en cas de fuite;
 
 l.
 
@@ -3128,8 +3083,7 @@ produits biocides doivent être étiquetés:168
 
 a.
 
-conformément au résumé des caractéristiques du produit biocide décidé
-selon l’art. 20, al. 2, let. b; et
+conformément au résumé des caractéristiques du produit biocide décidé selon l’art. 20, al. 2, let. b; et
 
 b.
 
@@ -3606,7 +3560,7 @@ site Internet203.204
 
 Art. 51205
 
-organe de réception des notifications et comité de direction
+Organe de réception des notifications et comité de direction
 
 L’organe de réception des notifications et le comité de direction sont réglés à
 l’art. 77 OChim206.
@@ -4198,20 +4152,18 @@ vigueur est celle du 1er mars 2018.
 Produits chimiques
 
 Annexe 2243
-(art. 7, al. 1, 8, al. 1, 9, al. 1 et 3, 10, al. 1, 11, al. 2 et 3, 22, 31, al. 1, 62, al. 2,
-62a, al. 4, et 62c, al. 1)
+(art. 7, al. 1, 8, al. 1, 9, al. 1 et 3, 10, al. 1, 11, al. 2 et 3, 22, 31, al. 1,
+62, al. 2, 62a, al. 4, et 62c, al. 1)
 
 Liste de l’Union des substances actives approuvées244
 
 243
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 31 janv. 2018, en vigueur depuis le
-1er mars 2018 (RO 2018 817).
-244 La liste de l’Union des substances actives approuvées n’est pas publiée dans le RO. Elle
-peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes >
-Législation sur les produits chimiques et guides d’application > Législation sur les
-produits chimiques > Ordonnance sur les produits biocides > Annexe 2. La version en
-vigueur est celle du 1er mars 2018.
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 31 oct. 2018, en vigueur depuis le
+1er déc. 2018 (RO 2018 4067).
+244 Le contenu de la liste de l’Union des substances actives approuvées n’est pas publié au
+RO. Elle peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes >
+Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 2. La version en vigueur est celle du 1er décembre 2018.
 
 60
 
@@ -4362,12 +4314,8 @@ Lettera di accesso
 Lettera di accesso secondo l’articolo 2
 capoverso 2 lettera e
 
-Autorità competente ricevente risp.
-autorità di valutazione competente
-
-Organo di notifica risp. servizi di
-valutazione
-
+Autorità competente ricevente risp. auto- Organo di notifica risp. servizi di valutarità di valutazione competente
+zione
 Procedura di autorizzazione semplificata Omologazione semplificata
 
 2
@@ -4837,8 +4785,7 @@ cuments suivants:
 a.
 
 les rapports d’évaluation des autorités de l’UE ou de l’AELE concernant le
-produit et les substances actives, pour autant qu’ils soient disponibles et
-accessibles au demandeur;
+produit et les substances actives, pour autant qu’ils soient disponibles et accessibles au demandeur;
 
 b.
 
@@ -4989,8 +4936,7 @@ les données concernant les substances actives définies (ch. 2);
 
 h.
 
-la classification du produit biocide en fonction du type de produit et du
-domaine d’utilisation;
+la classification du produit biocide en fonction du type de produit et du domaine d’utilisation;
 
 i.
 
@@ -5042,8 +4988,7 @@ le produit biocide sont acquises;
 
 b.
 
-les documents visés à l’annexe II du règlement (UE) no 528/2012 ou aux
-annexe IIA, IVA et, le cas échéant, IIIA de la directive 98/8/CE271;
+les documents visés à l’annexe II du règlement (UE) no 528/2012 ou aux annexe IIA, IVA et, le cas échéant, IIIA de la directive 98/8/CE271;
 
 c.
 
@@ -5071,8 +5016,7 @@ Documents supplémentaires
 supplémentaires suivants:
 a.
 
-les rapports d’essais, expertises scientifiques, publications ou tout autre
-document justifiant les données visées au ch. 1;
+les rapports d’essais, expertises scientifiques, publications ou tout autre document justifiant les données visées au ch. 1;
 
 b.
 
@@ -5261,9 +5205,8 @@ Type de produits 2:
 a.
 
 produits utilisés pour désinfecter les surfaces, les matériaux, les équipements
-et le mobilier qui ne sont pas utilisés en contact direct avec les denrées alimentaires ou les aliments pour animaux. Les lieux d’utilisation incluent
-notamment les piscines, les aquariums, les eaux de bassin et les autres eaux,
-les systèmes de climatisation, ainsi que les murs et sols dans les lieux privés,
+et le mobilier qui ne sont pas utilisés en contact direct avec les denrées alimentaires ou les aliments pour animaux. Les lieux d’utilisation incluent notamment les piscines, les aquariums, les eaux de bassin et les autres eaux, les
+systèmes de climatisation, ainsi que les murs et sols dans les lieux privés,
 publics et industriels et dans d’autres lieux d’activités professionnelles;
 
 b.
@@ -5274,8 +5217,7 @@ déchets d’hôpitaux et le sol;
 c.
 
 produits utilisés comme produits algicides pour le traitement des piscines,
-des aquariums et des autres eaux, ainsi que pour le traitement curatif des
-matériaux de construction;
+des aquariums et des autres eaux, ainsi que pour le traitement curatif des matériaux de construction;
 
 d.
 
@@ -5437,8 +5379,7 @@ Type de produits 15:
 
 Avicides
 
-Produits utilisés pour lutter contre les oiseaux, par d’autres moyens qu’en les
-repoussant ou en les attirant.
+Produits utilisés pour lutter contre les oiseaux, par d’autres moyens qu’en les repoussant ou en les attirant.
 
 81
 
@@ -5458,8 +5399,7 @@ Type de produits 17:
 
 Piscicides
 
-Produits utilisés pour lutter contre les poissons, par d’autres moyens qu’en les
-repoussant ou en les attirant.
+Produits utilisés pour lutter contre les poissons, par d’autres moyens qu’en les repoussant ou en les attirant.
 Type de produits 18:
 
 Insecticides, acaricides et produits utilisés pour lutter
