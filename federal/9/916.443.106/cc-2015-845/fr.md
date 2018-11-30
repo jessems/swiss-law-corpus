@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181110-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 10 novembre 2018)
+du 18 novembre 2015 (Etat le 1er décembre 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -255,7 +255,8 @@ du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017
 du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018
 (RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793),
 du 2 août 2018 (RO 2018 2841), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018
-(RO 2018 3317) et du 8 nov. 2018, en vigueur depuis le 10 nov. 2018 (RO 2018 3909).
+(RO 2018 3317), du 8 nov. 2018 (RO 2018 3909) et du 29 nov. 2018, en vigueur depuis
+le 1er déc. 2018 (RO 2018 4291).
 
 4
 
@@ -566,10 +567,11 @@ JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’ex
 40. Décision
 2006/766/CE
 
-Décision 2006/766/CE de la Commission du 6 novembre 2006 établissant les listes de pays tiers et territoires en provenance desquels
-l’importation de mollusques bivalves, d’échinodermes, de tuniciers et
-de gastéropodes marins et de produits de la pêche est autorisée,
-JO L 320 du 18.11.2006, p. 53; modifiée en dernier lieu par la décision d’exécution (UE) 2017/1089, JO L 156 du 20.6.2017, p. 34.
+Décision 2006/766/CE de la Commission du 6 novembre 2006
+établissant les listes de pays tiers et territoires en provenance desquels
+l’importation de mollusques bivalves, d’échinodermes, de tuniciers
+et de gastéropodes marins et de produits de la pêche est autorisée,
+JO L 320 du 18.11.2006, p. 53; modifiée en dernier lieu par la décision d’exécution (UE) 2018/1668, JO L 278 du 8.11.2018, p. 26.
 
 41. Décision
 2007/25/CE
@@ -579,7 +581,7 @@ Décision 2007/25/CE de la Commission du 22 décembre 2006 relative
 hautement pathogène et l’introduction dans la Communauté d’oiseaux
 de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007,
 p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
-2017/2410, JO L 342 du 21.12.2017, p. 13.
+2018/1687, JO L 279 du 9.11.2018, p. 36.
 
 42. Décision
 2007/82/CE
