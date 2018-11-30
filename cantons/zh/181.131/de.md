@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/133449/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/133452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.10 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 1
 
@@ -137,7 +137,7 @@ Finanzen mit der Überprüfung der Prozentsätze gemäss § 27 Abs. 2 Zweckbindu
 und 3 FiVO, sobald er eine wesentliche Veränderung der Berechnungs- (§
 FiVO)
 grundlagen feststellt.
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 3
 
@@ -230,7 +230,7 @@ rates über den Finanzhaushalt und das Rechnungswesen der Kirch- (§§ 36–38 F
 gemeinden richtet sich nach der Verordnung über die Aufsicht und
 Visitation in den Kirchgemeinden.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 5
 
@@ -329,7 +329,7 @@ anwendbar.
 (§ 52 FiVO)
 stelle zulässig.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 7
 
@@ -419,7 +419,7 @@ einmalige Ausgabe behandelt.
 2 Die Wirtschaftlichkeit der Ausgaben für Leasing ist im Einzelfall
 auszuweisen.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 9
 
@@ -508,7 +508,7 @@ richten sich nach den für die Kirchgemeinden massgebenden Bestimmungen.
 des Finanzvermögens der Landeskirche.
 §§ 55–58.14
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 11
 
@@ -606,7 +606,7 @@ Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe (§ 86 a Abs. 
 FiVO)
 der bewilligten Kredite ausgerichtet.13
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 13
 
@@ -694,7 +694,7 @@ c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft
 des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
 5 Im Übrigen regelt der Kirchenrat das Verfahren.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 15
 
@@ -710,9 +710,9 @@ a. Voraussetzungen
 einer zusammengeschlossenen Kirchgemeinde für jede beteiligte Kirchgemeinde ausgerichtet werden,
 a. die höchstens 3000 Mitglieder zählt,
 b. die eine Nettoschuld von mehr als 200 Franken pro Mitglied aufweist und
-c. die während dreier Jahre einen Steuerfuss aufwies, der mehr als
+c.16 die während dreier Jahre einen Steuerfuss aufwies, der mindestens
 drei Prozentpunkte über dem gewogenen kantonalen Mittel der
-Kirchensteuerfüsse lag.
+Kirchensteuerfüsse gemäss § 61 Abs. 1 lag.
 
 b. Berechnungsgrundlagen
 
@@ -785,7 +785,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 17
 
@@ -875,7 +875,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 7. 18 - 101
+1. 1. 19 - 103
 
 19
 
@@ -929,6 +929,8 @@ Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 14 Aufgehoben durch B des Kirchenrates vom 4. Oktober 2017 (OS 72, 592; ABl
 2017-10-13). In Kraft seit 1. Januar 2018.
 15 Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 201804-27). In Kraft seit 1. August 2018.
-1. 7. 18 - 101
+16 Fassung gemäss B des Kirchenrates vom 29. August 2018 (OS 73, 396; ABl
+2018-09-07). In Kraft seit 1. Dezember 2018.
+1. 1. 19 - 103
 
 21
