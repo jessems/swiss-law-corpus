@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/81827/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/81831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
@@ -536,18 +536,20 @@ Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (
 |---|---|---|---|
 | 1 | Elemente des Rechnungsmodells | 25.01.2008 |  |
 | 2 | Grundsätze | 25.01.2008 |  |
-| 3 | Kontenrahmen und | 25.01.2008 | Investitionsbeiträge |
-|  | funktionale Gliederung |  | werden nicht in der Bilanz aktiviert und über eine definierte Nutzungsdauer abgeschrieben. Die Investitionsbeiträge werden im Jahr der Ausrichtung direkt über die Erfolgsrechnung verbucht. Einkommen- und Vermögenssteuern sowie Ertrags- und Kapitalsteuern werden nicht getrennt ausgewiesen. |
+| 3 | Kontenrahmen und funktionale Gliederung | 25.01.2008 | Investitionsbeiträge werden nicht in der Bilanz aktiviert und über eine definierte Nutzungsdauer abgeschrieben. Die Investitionsbeiträge werden im Jahr der Ausrichtung direkt über die Erfolgsrechnung verbucht. Einkommen- und Vermögenssteuern sowie Ertrags- und Kapitalsteuern werden nicht getrennt ausgewiesen. |
 | 4 | Erfolgsrechnung | 25.01.2015 |  |
 | 5 | Aktive und passive Rechnungsabgrenzung | 25.01.2008 |  |
 | 6 | Wertberichtigungen | 25.01.2008 |  |
 | 7 | Steuererträge | 25.01.2008 | In den Steuerteilbereichen Direkte Bundessteuern, Quellensteuern, Verrechnungssteuern und Steuern auf Lotteriegewinnen wird das Kassaprinzip angewendet. |
 | 8 | Spezialfinanzierungen und Vorfinanzierung | 25.01.2008 | Aufwände und Erträge bzw. Ausgaben und Einnahmen der Spezialfonds werden ausserhalb der Erfolgs- und Investitionsrechnung erfasst. Der Ausweis erfolgt im Anhang zur Jahresrechnung in komprimierter Form. |
-| 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^25] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
+| 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 |  |
+| 9.1 |  |  | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^25] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
+| 9.2 |  |  | Für wesentliche, ausserordentliche (einmalige) steuerliche Ereignisse mit Auswirkungen auf das Ressourcenpotenzial zur Festlegung der Zahlungen in den Nationalen Finanzausgleich (NFA) werden für die daraus resultierenden späteren NFA-Zahlungen Rückstellungen gebildet. |
 | 10 | Investitionsrechnung | 30.01.2015 |  |
 | 11 | Bilanz | 12.05.2016 |  |
 | 12 | Anlagegüter und Anlagebuchhaltung | 25.01.2008 | Investitionen der Spezialfinanzierung Strassenwesen werden im Jahr der Aktivierung zu 100% abgeschrieben. |
-| 13 | Konsolidierte Betrachtungsweise | 25.01.2008 |  |
+| 13 | Konsolidierte | 25.01.2008 |  |
+|  | Betrachtungsweise |  |  |
 | 14 | Geldflussrechnung | 30.01.2015 |  |
 | 15 | Eigenkapitalnachweis | 25.01.2008 |  |
 | 16 | Anhang zur Jahresrechnung | 25.01.2008 |  |
@@ -588,7 +590,9 @@ Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der
 | 31 | Sach- und übriger Betriebsaufwand | 41 | Regalien und Konzessionen |
 | 33 | Abschreibungen Verwaltungsvermögen | 42 | Entgelte |
 | 34 | Finanzaufwand | 43 | Verschiedene Erträge |
+
 | 35 | Einlagen in Fonds und Spezialfinanzierungen | 44 | Finanzertrag |
+|---|---|---|---|
 | 36 | Transferaufwand | 45 | Entnahmen aus Fonds und Spezialfinanzierungen |
 | 37 | Durchlaufende Beiträge | 46 | Transferertrag |
 | 38 | Ausserordentlicher Aufwand | 47 | Durchlaufende Beiträge |
@@ -616,7 +620,7 @@ Kosten- und Leistungsrechnungen der Verwaltungseinheiten (§ 23):
 |---|---|
 | Keine |  |
 
-[^1]: GS 24-60 mit Änderungen vom 29. November 2016 (GS 24-84) und vom 20. Februar 2018 (GS 25-19).
+[^1]: GS 24-60 mit Änderungen vom 29. November 2016 (GS 24-84), vom 20. Februar 2018 (GS 25-19) und vom 13. November 2018 (GS 25-30).
 [^2]: SRSZ 144.110.
 [^3]: SRSZ 231.110.
 [^4]: SRSZ 143.111.
@@ -638,6 +642,6 @@ Kosten- und Leistungsrechnungen der Verwaltungseinheiten (§ 23):
 [^20]: SRSZ 470.111.
 [^21]: SRSZ 623.111.
 [^22]: SRSZ 681.111.
-[^23]: Abl 2015 2849; Änderungen vom 29. November 2016 am 1. Dezember 2016 (Abl 2016 2743) und vom 20. Februar 2018 am 1. Januar 2018 (Abl 2018 501) in Kraft getreten.
-[^24]: Nrn. 10 und 11 in der Fassung vom 20. Februar 2018.
+[^23]: Abl 2015 2849; Änderungen vom 29. November 2016 am 1. Dezember 2016 (Abl 2016 2743), vom 20. Februar 2018 am 1. Januar 2018 (Abl 2018 501) und vom 13. November 2018 am 1. Dezember 2018 (Abl 2018 2591) in Kraft getreten.
+[^24]: Nrn. 10 und 11 in der Fassung vom 20. Februar 2018; Nr. 9 in der Fassung vom 13. November 2018.
 [^25]: SRSZ 145.210.
