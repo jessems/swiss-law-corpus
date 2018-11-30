@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "803"
 title: "Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/803/versions/3305/show_as_json"
+version: "2018-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/803/versions/3306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11710"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen
 
-vom 10.06.2008 (Stand 01.01.2015)
+vom 10.06.2008 (Stand 01.12.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -197,13 +197,13 @@ beschliesst:
 
 ###### § 22 Entschädigung
 
-<sup>1</sup> Die Entschädigung der Schulzahnärztinnen und -zahnärzte beträgt für den Untersuch nach den §§ 11 Absatz 2a und 21 Fr. 26.50 pro Lernenden und Lernende. Damit sind auch die Leistungen nach § 11 Absatz 2b und 2d abgegolten.
+<sup>1</sup> Die Entschädigung der Schulzahnärztinnen und -zahnärzte beträgt für den Untersuch nach den §§ 11 Absatz 2a und 21 Fr. 33.10 pro Lernenden und Lernende. Damit sind auch die Leistungen nach § 11 Absatz 2b und 2d abgegolten. \*
 
 <sup>2</sup> Die Entschädigung für bestellte Leistungen nach § 11 Absatz 2c beträgt 220 Franken pro Stunde.
 
-<sup>3</sup> Für die Behandlung durch den Schulzahnarzt oder die Schulzahnärztin gilt der Tarif der Schweizerischen Zahnärzte-Gesellschaft (SSO). Der Taxpunktwert beträgt Fr. 3.25.
+<sup>3</sup> Für die Behandlung durch den Schulzahnarzt oder die Schulzahnärztin gilt der Tarif der Schweizerischen Zahnärzte-Gesellschaft (SSO). Der Taxpunktwert beträgt Fr. 1.00. \*
 
-<sup>4</sup> Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal mit 45 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen). \*
+<sup>4</sup> Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal mit Fr. 68.10 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen). \*
 
 <sup>5</sup> Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz 2 und 21 ist der zuständigen Schule einzureichen. Diese stellen die Leistungen der jeweiligen Wohnsitzgemeinde der Lernenden in Rechnung. Die Kosten für die Behandlung sind den Erziehungsberechtigten direkt in Rechnung zu stellen.
 
@@ -242,7 +242,10 @@ G 2008 235
 | § 5 | 18.01.2011 | 01.02.2011 | aufgehoben | G 2011 34 |
 | § 6 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 17 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
+| § 22 Abs. 1 | 06.11.2018 | 01.12.2018 | geändert | G 2018-064 |
+| § 22 Abs. 3 | 06.11.2018 | 01.12.2018 | geändert | G 2018-064 |
 | § 22 Abs. 4 | 05.09.2008 | 01.08.2008 | geändert | G 2008 365 |
+| § 22 Abs. 4 | 06.11.2018 | 01.12.2018 | geändert | G 2018-064 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -254,6 +257,9 @@ G 2008 235
 | 18.01.2011 | 01.02.2011 | § 5 | aufgehoben | G 2011 34 |
 | 18.01.2011 | 01.02.2011 | § 6 | geändert | G 2011 34 |
 | 04.12.2012 | 01.01.2013 | § 17 Abs. 3 | geändert | G 2012 353 |
+| 06.11.2018 | 01.12.2018 | § 22 Abs. 1 | geändert | G 2018-064 |
+| 06.11.2018 | 01.12.2018 | § 22 Abs. 3 | geändert | G 2018-064 |
+| 06.11.2018 | 01.12.2018 | § 22 Abs. 4 | geändert | G 2018-064 |
 
 [^1]: SRL Nr. 800
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 4, 6, 10–12, 15, 18 und 20 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
