@@ -4,8 +4,8 @@ sr: "641.203.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/245"
 title: "Verordnung vom 19. April 1999 über das Verfahren zur Überweisung des für die AHV bestimmten Mehrwertsteuer-Ertragsanteils an den AHV-Ausgleichsfonds"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/245/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-245-20180101-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/245/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-245-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des für die AHV bestimmten MehrwertsteuerErtragsanteils an den AHV-Ausgleichsfo
 
 641.203.2
 
-vom 19. April 1999 (Stand am 1. Januar 2018)
+vom 19. April 1999 (Stand am 1. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 4 des Bundesbeschlusses vom 20. März 19982 über die
@@ -37,17 +37,16 @@ Ertragsanteil für die AHV
 dung der Einnahmen aus der Anhebung der Mehrwertsteuersätze zur Finanzierung
 der Eisenbahninfrastruktur und zur Sicherung dieser Finanzierung verbleiben, werden zweckgebunden für die AHV verwendet.
 2 Von diesem Ertragsanteil werden 83 Prozent dem Ausgleichsfonds der AHV und
+
 17 Prozent der Bundeskasse zur Finanzierung des Bundesbeitrags an die AHV
 gutgeschrieben.
+Art. 1b5
 
-Art. 2
+Ertragsanteil für die AHV im Jahr 2018
 
-Überweisungen
+1 Im Rechnungsjahr 2018 werden 13,33 Prozent der Jahreseinnahmen aus der Mehr-
 
-1 Der Ertragsanteil für den Ausgleichsfonds der AHV wird in Form von Akonto-
-
-zahlungen jeweils am 28. Februar, 31. Mai, 31. August sowie in Form einer Restzahlung im Januar des Folgejahres überwiesen.
-
+wertsteuer, die nach Ausscheidung der Einnahmen aus der Anhebung der Mehrwertsteuersätze zur Finanzierung der Eisenbahninfrastruktur und zur Sicherung dieser
 AS 1999 1629
 1
 Fassung gemäss Art. 5 der V vom 3. Nov. 2010 über das Verfahren zur Überweisung des
@@ -63,6 +62,9 @@ Eingefügt durch Art. 5 der V vom 3. Nov. 2010 über das Verfahren zur Überweis
 für die IV bestimmten Mehrwertsteuer-Ertragsanteils an den IV-Ausgleichsfonds
 (AS 2010 5409). Fassung gemäss Ziff. I der V vom 8. Nov. 2017, in Kraft seit
 1. Jan. 2018 (AS 2017 6329).
+5
+Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Dez. 2018
+(AS 2018 3815).
 
 1
 
@@ -70,21 +72,33 @@ für die IV bestimmten Mehrwertsteuer-Ertragsanteils an den IV-Ausgleichsfonds
 
 Steuern
 
+Finanzierung und der Einnahmen aus der Anhebung der Mehrwertsteuersätze zur
+Finanzierung der IV verbleiben, zweckgebunden für die AHV verwendet.
+2 Von diesem Ertragsanteil werden 83 Prozent dem Ausgleichsfonds der AHV und
+
+17 Prozent der Bundeskasse zur Finanzierung des Bundesbeitrags an die AHV
+gutgeschrieben.
+Art. 2
+
+Überweisungen
+
+1 Der Ertragsanteil für den Ausgleichsfonds der AHV wird in Form von Akonto-
+
+zahlungen jeweils am 28. Februar, 31. Mai, 31. August sowie in Form einer Restzahlung im Januar des Folgejahres überwiesen.
 2 Die Akontozahlungen entsprechen je einem Viertel des im Voranschlag des Bun-
 
 des budgetierten Ertragsanteils der Jahreseinnahmen.
-
 3 Die Restzahlung wird auf Grund der im Rechnungsjahr tatsächlich erzielten Ein-
 
 nahmen ermittelt.
-Art. 35
+Art. 36
 Art. 4
 
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1999 in Kraft.
 
-5
+6
 
 2
 
