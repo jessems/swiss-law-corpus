@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/102381/fr"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/102385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'aide sociale (OASoc)
-du 24.10.2001 (état au 01.08.2018)
+du 24.10.2001 (état au 01.12.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 13, lettre d, l’article 18, alinéa 2, l’article 20, alinéa 3, l’article 31, alinéa 1, l’article 47, alinéa 3, l’article 48, alinéa 3, l’article 74, alinéa 3, l’article
@@ -647,8 +647,9 @@ domicile ou un nouveau lieu de séjour ou jusqu'à ce que la commune de domicile
 un foyer ou un hôpital ne constitue pas un nouveau lieu de séjour.
 3
 
-La commune où est sis un établissement d'exécution des peines et des mesures n'est pas considérée comme commune de séjour au sens de l'article 46,
-alinéa 2 LASoc pour les personnes qui y sont placées.
+La commune où est sis un établissement d'exécution n'est pas considérée
+comme commune de séjour au sens de l'article 46, alinéa 2 LASoc pour les
+personnes qui y sont placées. *
 Art. 13
 
 Exécution de la LAS
@@ -1249,8 +1250,8 @@ l'article 73 LASoc.
 
 Sont considérées comme dépenses admises à la compensation des charges
 découlant de la législation spéciale les dépenses engagées dans le cadre de la
-compétence cantonale en matière d'aide sociale au sens de l’article 46b, alinéa
-3 LASoc, à l'exception des éventuels remboursements de tiers. *
+compétence cantonale en matière d'aide sociale au sens de l'article 46b, alinéa
+3 LASoc, à l'exception des éventuels remboursements de tiers, et les dépenses au sens de la législation sur l'exécution judiciaire. *
 4
 
 1)
@@ -1562,10 +1563,9 @@ versés aux personnes accomplissant un stage dans l'institution dans le cadre
 d'une formation spécialisée. *
 Art. 41a * Sans autorisation *
 1
-Sont considérés comme dépenses admises à la compensation des charges
-découlant de la législation spéciale les remboursements au sens de la législation sur l'exécution des peines et des mesures ainsi que les dépenses résultant
-de la législation sur l’aide au recouvrement et les avances de contributions
-d’entretien. *
+Sont considérées comme dépenses admises à la compensation des charges
+découlant de la législation spéciale les dépenses dans le cadre de la législation
+sur l'aide au recouvrement et les avances de contributions d'entretien. *
 
 4.2.6 … *
 Art. 41b *
@@ -1960,8 +1960,8 @@ Art. 21
 
 première version
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -4166,6 +4166,9 @@ Décision
 20.06.2018
 20.06.2018
 20.06.2018
+22.08.2018
+22.08.2018
+22.08.2018
 
 860.111
 Entrée en vigueur
@@ -4176,6 +4179,9 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.12.2018
+01.12.2018
+01.12.2018
 
 Elément
 
@@ -4190,6 +4196,9 @@ Titre 4.2.6
 Art. 41b
 Art. 41c
 Annexe 6
+Art. 12 al. 3
+Art. 32 al. 3
+Art. 41a al. 1
 
 modifié
 modifié
@@ -4198,6 +4207,9 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+modifié
 
 18-050
 18-050
@@ -4206,6 +4218,9 @@ abrogé
 18-050
 18-050
 18-050
+18-060
+18-060
+18-060
 
 860.111
 
@@ -4581,8 +4596,8 @@ Référence ROB
 
 modifié
 modifié
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -4933,6 +4948,7 @@ Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 12 al. 3
 Art. 20
 Art. 20 al. 1
 Art. 20 al. 2
@@ -4958,7 +4974,6 @@ Art. 25a al. 1, c
 Art. 25a al. 1, c
 Art. 25a al. 1, c
 Art. 25a al. 1, c
-Art. 25a al. 1, c
 
 20.06.2018
 02.11.2011
@@ -4978,6 +4993,7 @@ Art. 25a al. 1, c
 02.11.2011
 02.11.2011
 02.11.2011
+22.08.2018
 21.09.2005
 21.09.2005
 21.09.2005
@@ -5003,7 +5019,6 @@ Art. 25a al. 1, c
 04.12.2013
 17.09.2014
 16.09.2015
-19.10.2016
 
 Entrée en vigueur
 01.08.2018
@@ -5024,6 +5039,7 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.12.2018
 01.01.2006
 01.01.2006
 01.01.2006
@@ -5049,7 +5065,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2015
 01.01.2016
-01.01.2017
 
 Modification
 
@@ -5073,18 +5088,19 @@ titre modifié
 introduit
 introduit
 introduit
-titre modifié
-modifié
 modifié
 titre modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 titre modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -5094,7 +5110,6 @@ introduit
 introduit
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -5118,6 +5133,7 @@ modifié
 11-132
 11-132
 11-132
+18-060
 05-110
 05-110
 05-110
@@ -5143,7 +5159,6 @@ modifié
 14-10
 14-85
 15-79
-16-065
 
 860.111
 
@@ -5153,6 +5168,7 @@ Elément
 
 Décision
 
+Art. 25a al. 1, c
 Art. 25a al. 1, c
 Art. 25a al. 1, d
 Art. 25a al. 1, d
@@ -5196,13 +5212,7 @@ Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, k
-Art. 25a al. 1, l
 
-13.12.2017
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
 19.10.2016
 13.12.2017
 29.05.2013
@@ -5242,13 +5252,13 @@ Art. 25a al. 1, l
 19.10.2016
 13.12.2017
 29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
+13.12.2017
 
 Entrée en vigueur
-01.01.2018
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
 01.01.2017
 01.01.2018
 01.01.2013
@@ -5288,6 +5298,11 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
 
 Modification
 
@@ -5338,11 +5353,6 @@ modifié
 modifié
 modifié
 
-17-068
-13-44
-14-10
-14-85
-15-79
 16-065
 17-068
 13-44
@@ -5382,6 +5392,11 @@ modifié
 16-065
 17-068
 13-44
+14-10
+14-85
+15-79
+16-065
+17-068
 
 51
 
@@ -5391,6 +5406,7 @@ Elément
 
 Décision
 
+Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
@@ -5428,14 +5444,14 @@ Art. 31h
 Art. 31i
 Art. 31i al. 4
 Art. 32 al. 3
+Art. 32 al. 3
 Art. 32 al. 4
 Art. 32 al. 4
 Art. 32a
 Art. 32a al. 1
 Art. 32a al. 2
-Art. 32a al. 3
-Art. 32a al. 4
 
+29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
@@ -5473,15 +5489,15 @@ Art. 32a al. 4
 23.10.2013
 29.10.2014
 23.10.2013
+22.08.2018
 02.11.2011
 20.06.2018
 02.11.2011
 19.10.2016
 19.10.2016
-19.10.2016
-19.10.2016
 
 Entrée en vigueur
+01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
@@ -5519,11 +5535,10 @@ Entrée en vigueur
 01.01.2014
 01.01.2015
 01.01.2014
+01.12.2018
 01.01.2012
 01.08.2018
 01.01.2012
-01.01.2017
-01.01.2017
 01.01.2017
 01.01.2017
 
@@ -5542,6 +5557,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -5568,14 +5584,14 @@ introduit
 introduit
 modifié
 modifié
+modifié
 introduit
 abrogé
 introduit
 modifié
 abrogé
-abrogé
-modifié
 
+13-44
 14-10
 14-85
 15-79
@@ -5613,11 +5629,10 @@ modifié
 13-91
 14-107
 13-92
+18-060
 11-132
 18-050
 11-132
-16-063
-16-063
 16-063
 16-063
 
@@ -5629,6 +5644,8 @@ Elément
 
 Décision
 
+Art. 32a al. 3
+Art. 32a al. 4
 Art. 32a al. 5
 Art. 32b
 Art. 32c
@@ -5671,9 +5688,9 @@ Art. 34 al. 2, a
 Art. 34 al. 2, a
 Art. 34 al. 2, a
 Art. 34 al. 2, b
-Art. 34 al. 2, b
-Art. 34 al. 2, b
 
+19.10.2016
+19.10.2016
 19.10.2016
 02.11.2011
 02.11.2011
@@ -5716,10 +5733,10 @@ Art. 34 al. 2, b
 04.05.2015
 25.01.2016
 02.04.2013
-06.03.2014
-04.05.2015
 
 Entrée en vigueur
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2012
 01.01.2012
@@ -5762,14 +5779,14 @@ Entrée en vigueur
 01.01.2015
 01.01.2016
 01.01.2013
-01.01.2014
-01.01.2015
 
 Modification
 
 Référence ROB
 
 abrogé
+modifié
+abrogé
 introduit
 introduit
 introduit
@@ -5811,9 +5828,9 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 
+16-063
+16-063
 16-063
 11-132
 11-132
@@ -5856,8 +5873,6 @@ modifié
 15-40
 16-009
 13-35
-14-34
-15-40
 
 53
 
@@ -5867,6 +5882,8 @@ Elément
 
 Décision
 
+Art. 34 al. 2, b
+Art. 34 al. 2, b
 Art. 34 al. 2, b
 Art. 34 al. 3
 Art. 34 al. 3
@@ -5909,9 +5926,9 @@ Art. 36a al. 1
 Art. 36a al. 2
 Art. 36b
 Art. 37
-Art. 37
-Art. 37
 
+06.03.2014
+04.05.2015
 25.01.2016
 21.09.2005
 02.11.2011
@@ -5954,10 +5971,10 @@ Art. 37
 23.10.2013
 19.10.2016
 02.11.2011
-02.11.2011
-19.10.2016
 
 Entrée en vigueur
+01.01.2014
+01.01.2015
 01.01.2016
 01.01.2006
 01.01.2013
@@ -6000,8 +6017,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2017
 01.01.2013
-01.01.2013
-01.01.2017
 
 Modification
 
@@ -6018,6 +6033,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -6048,10 +6065,10 @@ abrogé
 modifié
 modifié
 introduit
-modifié
 titre modifié
-abrogé
 
+14-34
+15-40
 16-009
 05-110
 11-132
@@ -6094,8 +6111,6 @@ abrogé
 13-92
 16-063
 11-132
-11-132
-16-063
 
 860.111
 
@@ -6105,6 +6120,8 @@ Elément
 
 Décision
 
+Art. 37
+Art. 37
 Art. 38
 Art. 38 al. 1
 Art. 38 al. 1
@@ -6147,9 +6164,9 @@ Art. 41 al. 3
 Art. 41a
 Art. 41a
 Art. 41a al. 1
-Art. 41a al. 1
-Titre 4.2.6
 
+02.11.2011
+19.10.2016
 19.10.2016
 20.10.2004
 02.11.2011
@@ -6192,10 +6209,10 @@ Titre 4.2.6
 20.10.2004
 19.10.2016
 19.09.2012
-23.10.2013
-19.10.2016
 
 Entrée en vigueur
+01.01.2013
+01.01.2017
 01.01.2017
 01.01.2005
 01.01.2013
@@ -6238,13 +6255,13 @@ Entrée en vigueur
 01.01.2005
 01.01.2017
 01.01.2013
-01.01.2014
-01.01.2017
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -6287,9 +6304,9 @@ modifié
 introduit
 titre modifié
 modifié
-modifié
-introduit
 
+11-132
+16-063
 16-063
 04-82
 11-132
@@ -6332,8 +6349,6 @@ introduit
 04-82
 16-063
 12-78
-13-92
-16-063
 
 55
 
@@ -6343,6 +6358,9 @@ Elément
 
 Décision
 
+Art. 41a al. 1
+Art. 41a al. 1
+Titre 4.2.6
 Titre 4.2.6
 Art. 41b
 Art. 41b
@@ -6384,10 +6402,10 @@ Annexe 1
 Annexe 1
 Annexe 2
 Annexe 2
-Annexe 2
-Annexe 2
-Annexe 3
 
+23.10.2013
+22.08.2018
+19.10.2016
 20.06.2018
 02.11.2011
 30.10.2013
@@ -6429,11 +6447,11 @@ Annexe 3
 13.12.2017
 02.11.2011
 23.10.2013
-16.09.2015
-09.11.2016
-23.10.2013
 
 Entrée en vigueur
+01.01.2014
+01.12.2018
+01.01.2017
 01.08.2018
 01.01.2012
 01.01.2014
@@ -6475,14 +6493,14 @@ Entrée en vigueur
 01.04.2018
 01.01.2012
 01.01.2014
-01.12.2015
-01.01.2017
-01.01.2014
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
 abrogé
 introduit
 titre modifié
@@ -6524,10 +6542,10 @@ introduit
 abrogé
 introduit
 Contenu modifié
-Contenu modifié
-Contenu modifié
-introduit
 
+13-92
+18-060
+16-063
 18-050
 11-132
 13-92
@@ -6569,9 +6587,6 @@ introduit
 17-071
 11-132
 13-91
-15-69
-16-077
-13-91
 
 860.111
 
@@ -6581,6 +6596,9 @@ Elément
 
 Décision
 
+Annexe 2
+Annexe 2
+Annexe 3
 Annexe 3
 Annexe 4
 Annexe 4
@@ -6589,6 +6607,9 @@ Annexe 5
 Annexe 6
 Annexe 6
 
+16.09.2015
+09.11.2016
+23.10.2013
 09.11.2016
 23.10.2013
 09.11.2016
@@ -6598,6 +6619,9 @@ Annexe 6
 20.06.2018
 
 Entrée en vigueur
+01.12.2015
+01.01.2017
+01.01.2014
 01.01.2017
 01.01.2014
 01.01.2017
@@ -6611,6 +6635,9 @@ Modification
 Référence ROB
 
 Contenu modifié
+Contenu modifié
+introduit
+Contenu modifié
 introduit
 Contenu modifié
 introduit
@@ -6618,6 +6645,9 @@ Contenu modifié
 Contenu modifié
 abrogé
 
+15-69
+16-077
+13-91
 16-077
 13-92
 16-077
