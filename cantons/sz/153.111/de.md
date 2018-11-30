@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Finanzhaushaltsverordnung für die Bezirke und Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82377/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/82381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Finanzhaushaltsverordnung für die Bezirke und Gemeinden (FHV-BG)
 (Vom 19. Dezember 1995)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 46 Abs. 2 des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden vom 27. Januar 1994, 2
+gestützt auf § 46 Abs. 2 des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden vom 27. Januar 1994,2
 
 beschliesst:
 I. Bilanz
@@ -67,7 +67,7 @@ Nominalwert.
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -152,7 +152,6 @@ Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern:
 
 2. Laufende Rechnung
 
-1
 Die Laufende Rechnung erfasst den Aufwand und den Ertrag des Rechnungsjahres.
 2
 Der Aufwand setzt sich zusammen aus:
@@ -178,14 +177,15 @@ Der Ertrag setzt sich zusammen aus:
 47 Durchlaufenden Beiträgen,
 48 Entnahmen aus Spezialfinanzierungen,
 49 Internen Verrechnungen.
+1
 
 §94
 
 3. Interne Zinsen
 
 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von
-Sonderrechnungen sind intern mit 2.5% zu verzinsen.
-SRSZ 1.1.2015
+Sonderrechnungen sind intern mit 0% zu verzinsen.
+SRSZ 1.2.2019
 
 3
 
@@ -308,7 +308,7 @@ Rechnung zur Genehmigung unterbreitet.
 1
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 5
 
@@ -409,31 +409,37 @@ Der Bezirks- oder Gemeinderat trifft alle organisatorischen Massnahmen, um:
 a) das Vermögen des Bezirkes oder der Gemeinde zu schützen,
 b) eine genaue und zuverlässige Buchführung zu gewährleisten,
 c) sicherzustellen, dass die Vorschriften eingehalten werden.
+
 V. Schlussbestimmung
 § 28
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 1996 in Kraft. 5
+Sie tritt am 1. Januar 1996 in Kraft.5
 1
 
 1
 
 GS 19-84 mit Änderungen vom 22. November 2011 (GS 23-17), vom 26. März 2013 (VV zur
-Verordnung über den Feuerschutz, GS 23-69c) und vom 17. Dezember 2013 (RRB Anpassung an
-neue Kantonsverfassung, GS 23-97).
+Verordnung über den Feuerschutz, GS 23-69c), vom 17. Dezember 2013 (RRB Anpassung an
+neue Kantonsverfassung, GS 23-97) und vom 20. November 2018 (GS 25-31).
 2
 SRSZ 153.100.
 3
+
 Abs. 1 Bst. a in der Fassung vom 26. März 2013.
+
 4
 
-Fassung vom 22. November 2011.
-Abl 1995 1843; Änderungen vom 22. November 2011 am 1. Dezember 2011 (Abl 2011 2434),
-vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) und vom 17. Dezember 2013 am 1.
-Januar 2014 (Abl 2013 2974) in Kraft getreten.
+Fassung vom 20. November 2018.
+
 5
 
-SRSZ 1.1.2015
+Abl 1995 1843; Änderungen vom 22. November 2011 am 1. Dezember 2011 (Abl 2011 2434),
+vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 17. Dezember 2013 am 1. Januar
+2014 (Abl 2013 2974) und vom 20. November 2018 am 1. Dezember 2018 (Abl 2018 2647) in
+Kraft getreten.
+
+SRSZ 1.2.2019
 
 7
