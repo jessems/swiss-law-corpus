@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.20"
 title: "Gesetz betreffend die Ladenöffnung"
 lang: "fr"
-version: "2002-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.20/versions/2107/show_as_json"
+version: "2018-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.20/versions/2460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>concernant l'ouverture des magasins
 
-du 22.03.2002 (état 01.11.2002)
+du 22.03.2002 (état 01.12.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -63,9 +63,9 @@ ordonne:
 
 <sup>1</sup> Les boulangeries, pâtisseries, confiseries, laiteries, magasins de fleurs, kiosques, magasins de tabac et de journaux peuvent être ouverts jusqu'à 18 heures 30 les dimanches et les jours fériés, pour autant qu'ils ne fassent pas partie de centres commerciaux.
 
-<sup>2</sup> Pour les autres magasins, le conseil municipal peut accorder au maximum une dérogation par année aux dispositions concernant l'ouverture les dimanches et les jours fériés, en l'occurrence de 13 à 18 heures.
+<sup>2</sup> Pour les autres magasins, le conseil municipal peut désigner jusqu’à deux dimanches ou jours fériés par année durant lesquels ces commerces peuvent ouvrir jusqu’à 18.30 heures. \*
 
-<sup>3</sup> Cette dérogation doit être liée à des événements particuliers, notamment des fêtes populaires, des marchés de Noël, des manifestations à caractère culturel ou sportif.
+<sup>3</sup> Une des ouvertures au sens de l'alinéa 2 doit être liée à un événement particulier, notamment une fête populaire, un marché de Noël, une manifestation à caractère culturel ou sportif. \*
 
 ###### Art. 7 Période de Noël
 
@@ -152,9 +152,13 @@ RCV BO/Abl. 19/2002
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.03.2002 | 01.11.2002 | Acte législatif | première version | BO/Abl. 19/2002 |
+| 09.03.2018 | 01.12.2018 | Art. 6 al. 2 | modifié | RO/AGS 2018-020, 2018-052 |
+| 09.03.2018 | 01.12.2018 | Art. 6 al. 3 | modifié | RO/AGS 2018-020, 2018-052 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.03.2002 | 01.11.2002 | première version | BO/Abl. 19/2002 |
+| Art. 6 al. 2 | 09.03.2018 | 01.12.2018 | modifié | RO/AGS 2018-020, 2018-052 |
+| Art. 6 al. 3 | 09.03.2018 | 01.12.2018 | modifié | RO/AGS 2018-020, 2018-052 |

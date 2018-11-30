@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.20"
 title: "Gesetz betreffend die Ladenöffnung"
 lang: "de"
-version: "2002-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.20/versions/2107/show_as_json"
+version: "2018-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.20/versions/2460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Ladenöffnung
 
-vom 22.03.2002 (Stand 01.11.2002)
+vom 22.03.2002 (Stand 01.12.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -63,9 +63,9 @@ verordnet:
 
 <sup>1</sup> Bäckereien, Konditoreien, Molkereien, Blumengeschäfte, Kioske, Tabak- und Zeitungsläden können an Sonn- und Feiertagen bis 18.30 Uhr geöffnet sein, unter Vorbehalt dass sie nicht Teil eines Einkaufszentrums bilden.
 
-<sup>2</sup> Der Gemeinderat kann für die übrigen Läden pro Jahr höchstens eine Ausnahmebewilligung betreffend die Bestimmungen der Öffnung an Sonn- und Feiertagen erteilen, und zwar von 13 Uhr bis 18 Uhr.
+<sup>2</sup> Für die übrigen Läden kann der Gemeinderat pro Jahr bis zu zwei Sonn- oder Feiertage bezeichnen, an denen diese Läden bis 18.30 Uhr geöffnet sein können. \*
 
-<sup>3</sup> Diese Ausnahmebewilligung muss im Zusammenhang mit einem besonderen Ereignis wie Volksfeste, Weihnachtsmärkte, kulturelle oder sportliche Veranstaltungen stehen.
+<sup>3</sup> Eine der Öffnungen im Sinne von Absatz 2 muss im Zusammenhang mit einem besonderen Ereignis wie Volksfest, Weihnachtsmarkt, kulturelle oder sportliche Veranstaltung stehen. \*
 
 ###### Art. 7 Weihnachtszeit
 
@@ -152,9 +152,13 @@ CSW BO/Abl. 19/2002
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.03.2002 | 01.11.2002 | Erlass | Erstfassung | BO/Abl. 19/2002 |
+| 09.03.2018 | 01.12.2018 | Art. 6 Abs. 2 | geändert | RO/AGS 2018-020, 2018-052 |
+| 09.03.2018 | 01.12.2018 | Art. 6 Abs. 3 | geändert | RO/AGS 2018-020, 2018-052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.03.2002 | 01.11.2002 | Erstfassung | BO/Abl. 19/2002 |
+| Art. 6 Abs. 2 | 09.03.2018 | 01.12.2018 | geändert | RO/AGS 2018-020, 2018-052 |
+| Art. 6 Abs. 3 | 09.03.2018 | 01.12.2018 | geändert | RO/AGS 2018-020, 2018-052 |
