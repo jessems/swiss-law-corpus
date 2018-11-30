@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/646"
 title: "Ordinanza del 29 settembre 2017 sullo scambio automatico internazionale delle rendicontazioni Paese per Paese di gruppi di imprese multinazionali (OSRPP)"
 short: "OSRPP"
 lang: "it"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20171201-it-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/646/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-646-20181201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di imprese multinazionali
 654.11
 
 (OSRPP)
-del 29 settembre 2017 (Stato 1° dicembre 2017)
+del 29 settembre 2017 (Stato 1° dicembre 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 giugno 20171 sullo scambio automatico internazionale
@@ -33,11 +33,11 @@ Contenuto della rendicontazione Paese per Paese
 Una rendicontazione Paese per Paese contiene, distinti per Stato e territorio (Giurisdizioni fiscali):
 a.
 
+b.
+
 un elenco della somma dei seguenti dati per gli enti costitutivi del gruppo di
 imprese multinazionale nella Giurisdizione fiscale (tabella 1 dell’allegato):
 1.
-
-b.
 
 cifre d’affari conseguite tramite transazioni con imprese indipendenti,
 
@@ -92,7 +92,7 @@ RS 654.1
 
 654.11
 
-Scambio delle rendicontazioni Paese per Paese in materia fiscale
+Scambio di informazioni in materia fiscale
 
 3.
 4.
@@ -122,13 +122,13 @@ altre attività;
 ulteriori informazioni che l’ente notificante considera necessarie e utili nonché
 precisazioni sul genere delle attività rientranti nella categoria altre attività (tabella 3 dell’allegato).
 
-Art. 2
+Art. 22
 
 Opzioni
 (art. 3 cpv. 2 LSRPP)
 
-Laddove le Linee Guida dell’OCSE del 6 settembre 20172 consentono a uno Stato o
-a un territorio di scegliere tra più opzioni per la rendicontazione Paese per Paese,
+Laddove le Linee Guida dell’OCSE del 13 settembre 20183 consentono a uno Stato
+o a un territorio di scegliere tra più opzioni per la rendicontazione Paese per Paese,
 ogni ente notificante ha diritto di disporre delle medesime opzioni.
 Art. 3
 
@@ -148,11 +148,15 @@ Se l’Amministrazione federale delle contribuzioni (AFC) esige che un altro ent
 costitutivo residente in Svizzera appartenente a un gruppo di imprese multinazionale
 fornisca la rendicontazione Paese per Paese e nel caso in cui esso non intenda fornirla in prima persona, l’AFC lo invita a comunicarle entro 30 giorni quale ente costitutivo residente in Svizzera appartenente al gruppo di imprese multinazionale fornirà
 la rendicontazione Paese per Paese.
+
 2
+3
 
 2
 
-Le Linee Guida dell’OCSE possono essere scaricate gratuitamente dal sito internet
+Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° dic. 2018
+(RU 2018 4051).
+Le Linee Guida dell’OCSE possono essere scaricate gratuitamente dal sito Internet
 dell’AFC all’indirizzo www.estv.admin.ch > Diritto fiscale internazionale > Informazioni
 specifiche > Country-by-Country-Reporting CbCR > Pubblicazioni > Documenti
 dell’OCSE.
@@ -176,6 +180,7 @@ secondo l’articolo 2 lettera e LSRPP.
 
 sul numero d’identificazione delle imprese ed eventualmente su altri dati che, secondo l’accordo applicabile, sono necessari ai fini dell’identificazione.
 3 L’AFC rende accessibili, mediante procedura di richiamo, le rendicontazioni Paese
+
 per Paese all’autorità competente per il calcolo e la riscossione delle imposte dirette
 del Cantone in cui gli enti costitutivi residenti in Svizzera sono assoggettati
 all’imposta.
@@ -192,15 +197,14 @@ Organizzazione e gestione del sistema d’informazione
 1 Il sistema d’informazione dell’AFC è gestito come sistema d’informazione auto-
 
 nomo sulla piattaforma dell’Ufficio federale dell’informatica e della telecomunicazione per conto dell’AFC.
-
 2 Qualora gli stessi dati siano trattati da più unità organizzative dell’AFC, i rispettivi
 
 sistemi d’informazione possono essere collegati in rete tra loro per lo scambio dei
 dati di base nella misura in cui ciò sia necessario ai fini di un trattamento efficiente
 dei dati.
 3 Il Dipartimento federale delle finanze disciplina nel dettaglio l’organizzazione e la
-gestione del sistema d’informazione dell’AFC.
 
+gestione del sistema d’informazione dell’AFC.
 Art. 7
 
 Categorie dei dati personali trattati
@@ -221,7 +225,7 @@ in cui li ha ricevuti.
 654.11
 Art. 9
 
-Scambio delle rendicontazioni Paese per Paese in materia fiscale
+Scambio di informazioni in materia fiscale
 
 Richiesta per la sospensione dello scambio automatico
 di rendicontazioni Paese per Paese con uno Stato partner
@@ -274,11 +278,11 @@ Tax]
 
 Imposte sugli utili Imposte sugli
 pagate (principio utili dovute
-anno corrente
 di cassa)
+anno corrente
 [Income Tax Paid [Income Tax
-Accrued –
 (on Cash
+Accrued –
 Basis)]
 Current Year]
 
@@ -301,7 +305,7 @@ other than Cash
 and Cash
 Equivalents]
 
-3
+4
 
 6
 1.
@@ -319,7 +323,7 @@ Equivalents]
 Indicare il genere delle altre attività esercitate dall’ente costitutivo del gruppo di imprese multinazionale come informazione aggiuntiva nella tabella 3.
 [other]
 
-Altre attività3
+Altre attività4
 
 [Dormant]
 
@@ -392,7 +396,7 @@ Jurisdiction of Residence]
 Giurisdizione fiscale
 [Tax Jurisdiction]
 
-Scambio delle rendicontazioni Paese per Paese in materia fiscale
+Scambio di informazioni in materia fiscale
 
 654.11
 
@@ -402,8 +406,11 @@ Nome del gruppo di imprese multinazionale [Name of the MNE group]:
 Periodo fiscale oggetto della rendicontazione [Fiscal year concerned]:
 Principale(i) attività economica(che)
 
+Scambio delle rendicontazioni Paese per Paese in materia fiscale
+
 654.11
 Tabella 3
+
 Nome del gruppo di imprese multinazionale [Name of the MNE group]:
 Periodo fiscale oggetto della rendicontazione [Fiscal year concerned]:
 
@@ -418,4 +425,4 @@ would facilitate the understanding of the compulsory information provided in the
 
 8
 
-Scambio delle rendicontazioni Paese per Paese in materia fiscale
+Scambio di informazioni in materia fiscale
