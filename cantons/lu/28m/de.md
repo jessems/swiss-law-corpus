@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61701/de"
+version: "2018-12-01"
+source: "https://www.lexfind.ch/tolv/61702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11656"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 28m
 Verordnung
 über die Errichtung, Organisation und Finanzierung
 der zentralen Statistikstelle
-vom 15. Juni 2007 (Stand 1. Januar 2011)
+vom 15. Juni 2007 (Stand 1. Dezember 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 2 des Statistikgesetzes vom 13. Februar 2006 1,
@@ -215,9 +215,9 @@ Entschädigung der Mitglieder des Statistikrates.
 
 § 10
 
-Betriebsgewinn und Betriebsverlust
-Ein allfälliger Betriebsgewinn fällt an die Lustat. Diese hat daraus angemessene Reserven zu bilden. Die Eigenkapitalbildung darf die Grenze von 10 Prozent des jährlichen
-Bruttoaufwandes nicht überschreiten. Der Rest des Überschusses geht an den Kanton.
+Eigenkapital *
+Ein allfälliger Betriebsgewinn fällt an die Lustat. Diese hat daraus angemessene Reserven zu bilden. Die Eigenkapitalbildung darf die Summe von 10 Prozent der jährlichen
+Abgeltung und von 10 Prozent der restlichen Erträge nicht überschreiten. Ein Überschuss geht an den Kanton. *
 1
 
 2
@@ -311,22 +311,32 @@ Nr. 28m
 Element
 Erlass
 § 6a
+§ 10
+§ 10 Abs. 1
 
 Beschlussdatum
 15.06.2007
 17.12.2010
+27.11.2018
+27.11.2018
 
 Inkrafttreten
 01.01.2008
 01.01.2011
+01.12.2018
+01.12.2018
 
 Änderung
 Erstfassung
 eingefügt
+Titel geändert
+geändert
 
 Fundstelle G
 G 2007 208
 G 2010 394
+G 2018-098
+G 2018-098
 
 8
 
@@ -336,19 +346,29 @@ Nr. 28m
 Beschlussdatum
 15.06.2007
 17.12.2010
+27.11.2018
+27.11.2018
 
 Inkrafttreten
 01.01.2008
 01.01.2011
+01.12.2018
+01.12.2018
 
 Element
 Erlass
 § 6a
+§ 10
+§ 10 Abs. 1
 
 Änderung
 Erstfassung
 eingefügt
+Titel geändert
+geändert
 
 Fundstelle G
 G 2007 208
 G 2010 394
+G 2018-098
+G 2018-098
