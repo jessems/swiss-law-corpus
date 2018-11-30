@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20180301-de-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20181201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 5. Juni 2015 (Stand am 1. März 2018)
+vom 5. Juni 2015 (Stand am 1. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 2 und 3 des Tierschutzgesetzes vom
@@ -58,6 +58,11 @@ d.
 
 die Bearbeitung von Daten über Stoffe und Zubereitungen durch die Vollzugsbehörden.
 
+2 Für
+
+Biozidprodukte und deren Wirkstoffe sowie für Pflanzenschutzmittel und
+deren Wirkstoffe und Formulierungshilfsstoffe gilt diese Verordnung, soweit in der
+
 AS 2015 1903
 1
 SR 455
@@ -73,16 +78,10 @@ SR 946.51
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
 
-1
-
 813.11
 
 Chemikalien
 
-2 Für
-
-Biozidprodukte und deren Wirkstoffe sowie für Pflanzenschutzmittel und
-deren Wirkstoffe und Formulierungshilfsstoffe gilt diese Verordnung, soweit in der
 Biozidprodukteverordnung vom 18. Mai 20057 beziehungsweise in der Pflanzenschutzmittelverordnung vom 12. Mai 20108 darauf verwiesen wird.
 3 Für radioaktive Stoffe und Zubereitungen gilt diese Verordnung, soweit es nicht
 
@@ -134,6 +133,7 @@ e.
 
 Stoffe, Zubereitungen und Gegenstände, die nach Artikel 7 Absatz 6 USG
 Abfälle sind.
+
 SR 813.12
 SR 916.161
 SR 817.02
@@ -1820,20 +1820,25 @@ Anhang 4 Ziffer 9 Buchstabe d, Ziffer 10 Buchstabe d sowie einen Stoffsicherheit
 
 2 Nach Erhalt der Information nach Artikel 46 Absatz 1 Buchstabe b informiert die
 
-Anmeldestelle die Anmelderin gemäss Artikel 32, über welche Daten sie bereits
-verfügt.
+Anmeldestelle die Anmelderin gemäss Artikel 31 Absatz 375, über welche Daten sie
+bereits verfügt.
 3 Können die mit einem Stoff verbundenen Gefahren nicht genügend beurteilt wer-
 
 den, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle von der
-Anmelderin zusätzliche Auskünfte oder Prüfungen in Bezug auf den Stoff oder seine
-Umwandlungsprodukte.
+
+75
 
 26
+
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18.
+Juni 2004 (SR 170.512) auf den 1. März 2018 angepasst.
 
 Chemikalienverordnung
 
 813.11
 
+Anmelderin zusätzliche Auskünfte oder Prüfungen in Bezug auf den Stoff oder seine
+Umwandlungsprodukte.
 4 Die Anmeldestelle erstellt nach Anhörung der Anmelderin und im Einvernehmen
 
 mit den Beurteilungsstellen einen Zeitplan für die Durchführung der zusätzlichen
@@ -1844,7 +1849,7 @@ fristgerecht nach, so kann die Anmeldestelle die erforderlichen Prüfungen auf K
 des Stoffs verbieten.
 
 3. Kapitel: Meldepflicht
-Art. 4875
+Art. 4876
 
 Meldepflichtige Stoffe und Zubereitungen
 
@@ -1870,8 +1875,8 @@ Inhalt der Meldung
 
 Die Meldung muss die folgenden Angaben enthalten:
 
-75
 76
+77
 
 a.
 
@@ -1879,7 +1884,7 @@ Name und Adresse der Herstellerin;
 
 b.
 
-Name der für das Inverkehrbringen im EWR zuständigen Person gemäss Artikel 17 Absatz 1 Buchstabe a der EU-CLP-Verordnung76, wenn die Identität
+Name der für das Inverkehrbringen im EWR zuständigen Person gemäss Artikel 17 Absatz 1 Buchstabe a der EU-CLP-Verordnung77, wenn die Identität
 der Herstellerin in der Kennzeichnung nicht erwähnt ist;
 
 c.
@@ -1891,7 +1896,6 @@ der EU-CLP-Verordnung,
 3. die EG-Nr.,
 4. die Einstufung und die Kennzeichnung,
 5. die Verwendungszwecke,
-
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
 Siehe Fussnote zu Art. 2 Abs. 4.
@@ -1906,7 +1910,7 @@ Chemikalien
 
 bei umweltgefährlichen Stoffen: die voraussichtliche jährlich in Verkehr gebrachte Menge nach einer der folgenden Kategorien: weniger
 als 1 Tonne, 1–10 Tonnen, 10–100 Tonnen, mehr als 100 Tonnen,
-7.77 bei Nanomaterialien:
+7.78 bei Nanomaterialien:
 – die Zusammensetzung, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das
 spezifische Oberflächen-Volumen-Verhältnis, die Kristallstruktur,
 den Aggregationsstatus, die Oberflächenbeschichtung und die
@@ -1917,15 +1921,15 @@ Oberflächenfunktionalisierung und
 Herstellerin mit zumutbarem Aufwand beschafft werden kann;
 d.
 
-77
 78
 79
+80
 
 28
 
 bei Zubereitungen:
 1. den Handelsnamen,
-1a.78bei Zubereitungen, die für private Verwenderinnen bestimmt sind und
+1a.79bei Zubereitungen, die für private Verwenderinnen bestimmt sind und
 die aufgrund der von ihnen ausgehenden physikalischen Gefahren oder
 Gesundheitsgefahren als gefährlich eingestuft sind: den UFI,
 2. die Angaben zu den Bestandteilen nach den Bestimmungen über das
@@ -1935,7 +1939,7 @@ Sicherheitsdatenblatt,
 5. den Aggregatszustand,
 6. bei umweltgefährlichen Zubereitungen: die voraussichtliche jährlich in
 Verkehr gebrachte Menge nach einer der folgenden Kategorien: weniger als 1 Tonne, 1–10 Tonnen, 10– 100 Tonnen, mehr als 100 Tonnen,
-7.79 bei Zubereitungen, die Nanomaterialien enthalten, die im Sicherheitsdatenblatt angegeben werden müssen: die Zusammensetzung der Nanomaterialien, deren Teilchenform und mittlere Korngrösse sowie, soweit
+7.80 bei Zubereitungen, die Nanomaterialien enthalten, die im Sicherheitsdatenblatt angegeben werden müssen: die Zusammensetzung der Nanomaterialien, deren Teilchenform und mittlere Korngrösse sowie, soweit
 vorhanden, die Anzahlgrössenverteilung, das spezifische OberflächenVolumen-Verhältnis, die Kristallstruktur, den Aggregationsstatus, die
 Oberflächenbeschichtung und die Oberflächenfunktionalisierung.
 
@@ -1948,7 +1952,7 @@ Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 
 Chemikalienverordnung
 
-Art. 5080
+Art. 5081
 
 813.11
 
@@ -1998,14 +2002,14 @@ Ausnahmen von der Meldepflicht
 
 1 Von den Meldepflichten nach diesem Kapitel ausgenommen sind:
 
-a.81 Zwischenprodukte, die:
+a.82 Zwischenprodukte, die:
 1. nicht an Dritte abgegeben werden,
 2. den Herstellungsstandort nicht verlassen, oder
 3. in Mengen unter 100 kg pro Jahr in Verkehr gebracht werden;
 b.
 
-80
 81
+82
 
 Stoffe und Zubereitungen, die ausschliesslich für Analyse-, Forschungs- oder Bildungszwecke in Verkehr gebracht werden oder an denen Forschung
 und Entwicklung betrieben wird;
@@ -2028,12 +2032,12 @@ oder Futtermittel verwendet werden;
 
 d.
 
-Dünger, die nach der Dünger-Verordnung vom 10. Januar 200182 einer Bewilligung des Bundesamtes für Landwirtschaft (BLW) bedürfen oder beim
+Dünger, die nach der Dünger-Verordnung vom 10. Januar 200183 einer Bewilligung des Bundesamtes für Landwirtschaft (BLW) bedürfen oder beim
 BLW angemeldet werden müssen;
 
 e.
 
-Sprengmittel und pyrotechnische Gegenstände, die nach der Sprengstoffverordnung vom 27. November 200083 einer Bewilligung unterliegen;
+Sprengmittel und pyrotechnische Gegenstände, die nach der Sprengstoffverordnung vom 27. November 200084 einer Bewilligung unterliegen;
 
 f.
 
@@ -2064,11 +2068,11 @@ j.
 Zubereitungen, die in Mengen unter 100 kg pro Jahr in Verkehr gebracht
 werden und ausschliesslich für berufliche Verwenderinnen bestimmt sind;
 
-k.84 Stoffe, die die Herstellerin nach Artikel 24 angemeldet hat.
+k.85 Stoffe, die die Herstellerin nach Artikel 24 angemeldet hat.
 2 Von den Meldepflichten nach diesem Kapitel nicht ausgenommen sind Zwischen-
 
 produkte nach Absatz 1 Buchstabe a in Form von Monomeren, die neue Stoffe
-sind.85
+sind.86
 
 4. Titel:
 Verhaltensregeln im Umgang mit Stoffen, Zubereitungen und
@@ -2082,10 +2086,10 @@ Berücksichtigung der Angaben der Herstellerin
 
 die von der Herstellerin angegebenen Verwendungszwecke und Entsorgungsarten
 angepriesen, angeboten oder abgegeben werden.
-82
 83
 84
 85
+86
 
 30
 
@@ -2157,7 +2161,7 @@ nen, sind getrennt aufzubewahren.
 
 Behältern aufbewahrt werden, welche die folgenden Anforderungen erfüllen:
 
-86
+87
 
 a.
 
@@ -2170,7 +2174,7 @@ Behälters angegeben werden.
 
 c.
 
-Sie müssen den Anforderungen nach Artikel 35 Absätze 1 und 3 der EUCLP-Verordnung86 entsprechen.
+Sie müssen den Anforderungen nach Artikel 35 Absätze 1 und 3 der EUCLP-Verordnung87 entsprechen.
 
 Siehe Fussnote zu Art. 2 Abs. 4.
 
@@ -2222,12 +2226,12 @@ derin kaufen kann, ohne vorher die Kennzeichnung gesehen zu haben, muss in
 allgemeinverständlicher und deutlich lesbarer oder hörbarer Form auf die gefährlichen Eigenschaften hinweisen.
 4 Absatz 3 gilt auch für Zubereitungen, die nach Artikel 25 Absatz 6 der EU-CLP-
 
-Verordnung87 gekennzeichnet sind.
+Verordnung88 gekennzeichnet sind.
 5 Stoffe und Zubereitungen dürfen nicht für Verwendungen angepriesen werden, für
 
 die sie nicht in Verkehr gebracht werden dürfen.
 
-87
+88
 
 32
 
@@ -2248,7 +2252,7 @@ Stoffe und Zubereitungen der Gruppen 1 und 2
 
 a.
 
-deren Kennzeichnung nach der EU-CLP-Verordnung88 mindestens ein Element nach Anhang 5 Ziffer 1.1 der vorliegenden Verordnung enthält; oder
+deren Kennzeichnung nach der EU-CLP-Verordnung89 mindestens ein Element nach Anhang 5 Ziffer 1.1 der vorliegenden Verordnung enthält; oder
 
 b.
 
@@ -2300,7 +2304,7 @@ wenderinnen abgegeben werden.
 
 lungsfähige Personen abgegeben werden.
 
-88
+89
 
 Siehe Fussnote zu Art. 2 Abs. 4.
 
@@ -2363,10 +2367,10 @@ Inhalt, Dauer und Organisation von Kursen zur Erlangung von Sachkenntnis.
 
 3 Die Artikel 10 und 11 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai
 
-200589 (ChemRRV) gelten sinngemäss.
+200590 (ChemRRV) gelten sinngemäss.
 4 Absatz 1 gilt nicht für Motorkraftstoff.
 
-89
+90
 
 34
 
@@ -2436,10 +2440,10 @@ Art. 70
 
 Liste der besonders besorgniserregenden Stoffe
 
-1 Stoffe nach Artikel 57 der EU-REACH-Verordnung90 gelten als besonders besorg-
+1 Stoffe nach Artikel 57 der EU-REACH-Verordnung91 gelten als besonders besorg-
 
 niserregend, wenn sie in Anhang 3 (Kandidatenliste) aufgeführt sind.
-90
+91
 
 Siehe Fussnote zu Art. 2 Abs. 4.
 
@@ -2453,7 +2457,7 @@ Chemikalien
 
 desamt für Gesundheit (BAG) und dem Staatssekretariat für Wirtschaft (SECO), ob
 ein Stoff der Kandidatenliste, der in Anhang XIV der EU-REACH-Verordnung
-aufgeführt ist, in Anhang 1.17 ChemRRV91 aufgenommen wird.
+aufgeführt ist, in Anhang 1.17 ChemRRV92 aufgenommen wird.
 Art. 71
 
 Gegenstände, die besonders besorgniserregende Stoffe enthalten
@@ -2494,15 +2498,15 @@ diese Verordnung;
 
 b.
 
-ChemRRV92;
+ChemRRV93;
 
 c.
 
-Biozidprodukteverordnung vom 18. Mai 200593;
+Biozidprodukteverordnung vom 18. Mai 200594;
 
 d.
 
-Pflanzenschutzmittelverordnung vom 12. Mai 201094.
+Pflanzenschutzmittelverordnung vom 12. Mai 201095.
 
 2 Das Register wird erstellt gestützt auf Daten, die:
 
@@ -2524,10 +2528,10 @@ Vertrauliche Angaben
 
 würdiges Interesse besteht, vertraulich, soweit nicht ein überwiegendes öffentliches
 Interesse an deren Bekanntgabe besteht.
-91
 92
 93
 94
+95
 
 36
 
@@ -2560,7 +2564,7 @@ der in Verkehr gebrachten Mengen eines Stoffs oder einer Zubereitung;
 
 d.
 
-der Informationen über Nanomaterialien nach Artikel 49 Buchstabe c Ziffer 7 und Buchstabe d Ziffer 7.95
+der Informationen über Nanomaterialien nach Artikel 49 Buchstabe c Ziffer 7 und Buchstabe d Ziffer 7.96
 
 4 Erhält
 
@@ -2600,7 +2604,7 @@ g.
 die Empfehlungen über Vorsichtsmassnahmen bei der Verwendung und über
 Sofortmassnahmen bei Unfällen;
 
-h.96 die im Sicherheitsdatenblatt enthaltenen Informationen, ausgenommen die
+h.97 die im Sicherheitsdatenblatt enthaltenen Informationen, ausgenommen die
 Identität von Zwischenprodukten;
 i.
 
@@ -2610,8 +2614,8 @@ die geeigneten Analysemethoden zur Feststellung der Exposition des Menschen und 
 
 Anmeldestelle und die Beurteilungsstellen können Daten des Produkteregisters, die in keinem Fall als vertraulich gelten, veröffentlichen.
 
-95
 96
+97
 
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
@@ -2634,13 +2638,13 @@ Zubereitungen und Gegenstände weiterzugeben:
 a.
 
 Daten, die vom BLW erhoben werden gestützt auf:
-1. die Dünger-Verordnung vom 10. Januar 200197,
-2. die Futtermittel-Verordnung vom 26. Oktober 201198,
-3. die Pflanzenschutzmittelverordnung vom 12. Mai 201099;
+1. die Dünger-Verordnung vom 10. Januar 200198,
+2. die Futtermittel-Verordnung vom 26. Oktober 201199,
+3. die Pflanzenschutzmittelverordnung vom 12. Mai 2010100;
 
-b.100 Daten über Fremd- und Inhaltsstoffe von Lebensmitteln und über Stoffe in
+b.101 Daten über Fremd- und Inhaltsstoffe von Lebensmitteln und über Stoffe in
 Gebrauchsgegenständen, die vom Bundesamt für Lebensmittelsicherheit und
-Veterinärwesen gestützt auf die Verordnung vom 16. Dezember 2016101
+Veterinärwesen gestützt auf die Verordnung vom 16. Dezember 2016102
 über den Vollzug der Lebensmittelgesetzgebung erhoben werden;
 c.
 
@@ -2657,7 +2661,7 @@ Daten, die von der Auskunftsstelle für Vergiftungen (Art. 79) erhoben werden;
 
 f.
 
-Daten, die von Prüfungsstellen nach Artikel 12 Absatz 3 ChemRRV102 erhoben werden;
+Daten, die von Prüfungsstellen nach Artikel 12 Absatz 3 ChemRRV103 erhoben werden;
 
 g.
 
@@ -2678,18 +2682,18 @@ erhoben haben oder haben erheben lassen. Sie können zu diesem Zweck automatisie
 
 den Vollzug von Erlassen, die den Schutz des Menschen oder der Umwelt vor
 Stoffen, Zubereitungen oder Gegenständen regeln, die für die Erfüllung ihrer Aufgaben erforderlichen Daten zur Verfügung.
-97
 98
 99
 100
+101
 
 SR 916.171
 SR 916.307
 SR 916.161
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
-101 SR 817.042
-102 SR 814.81
+102 SR 817.042
+103 SR 814.81
 
 38
 
@@ -2732,7 +2736,7 @@ oder
 
 c.
 
-die Abwehr einer unmittelbar drohenden Gefahr für das Leben oder die Gesundheit des Menschen oder für die Umwelt zum Ziel hat.103
+die Abwehr einer unmittelbar drohenden Gefahr für das Leben oder die Gesundheit des Menschen oder für die Umwelt zum Ziel hat.104
 
 6 Die
 
@@ -2749,7 +2753,7 @@ Organisationen
 sind, an ausländische Behörden und Institutionen sowie internationale Organisationen weitergeben.
 2 Sie dürfen vertrauliche Daten weitergeben, wenn:
 
-103
+104
 
 a.
 
@@ -2849,7 +2853,7 @@ Chemikalienverordnung
 
 813.11
 
-a.104 aufgrund der hergestellten oder in Verkehr gebrachten Mengen oder aufgrund ihrer Gefährlichkeit oder der Gefährlichkeit ihrer Folgeprodukte oder
+a.105 aufgrund der hergestellten oder in Verkehr gebrachten Mengen oder aufgrund ihrer Gefährlichkeit oder der Gefährlichkeit ihrer Folgeprodukte oder
 Abfälle ein besonderes Risiko für das Leben oder die Gesundheit des Menschen oder für die Umwelt darstellen können; oder
 b.
 
@@ -2915,7 +2919,7 @@ kantonale Vollzugsbehörden zu ersuchen, Proben zu entnehmen.
 nicht korrekt erfolgt ist, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle von der Herstellerin:
 a.
 
-104
+105
 
 alle Unterlagen, die zur Feststellung der gefährlichen Eigenschaften oder zur
 Beurteilung gedient haben;
@@ -2955,7 +2959,7 @@ Zubereitungen oder Gegenstände.
 
 Zusatzstoffe verfügt die für diese Produkte zuständige Stelle die erforderlichen
 Massnahmen. Die Mitwirkung des BAFU richtet sich nach den Artikeln 62a und
-62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997105.
+62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997106.
 Art. 82
 
 Überwachung im Zusammenhang mit der Landesverteidigung
@@ -2982,7 +2986,7 @@ Anpassung der technischen Vorschriften und der Kandidatenliste
 Art. 84
 Das BAG passt im Einvernehmen mit dem BAFU und dem SECO die folgenden
 Anhänge an:
-105
+106
 
 42
 
@@ -2995,13 +2999,13 @@ Chemikalienverordnung
 a.
 
 Anhang 2:
-1. Es bezeichnet die massgebende Fassung der Anhänge der EU-CLPVerordnung106.
+1. Es bezeichnet die massgebende Fassung der Anhänge der EU-CLPVerordnung107.
 2. Es berücksichtigt die Änderungen der Testrichtlinien für Chemikalien
 der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung
 (OECD) und bezeichnet die massgebende Fassung der Verordnung
-(EG) Nr. 440/2008107, und des Handbuch der UNO über Prüfungen und
-Kriterien für die Umsetzung der UNO-Empfehlungen für die Beförderung gefährlicher Güter (UN-RTDG)108.
-3. Es bezeichnet die massgebende Fassung des Anhangs II der EUREACH-Verordnung109.
+(EG) Nr. 440/2008108, und des Handbuch der UNO über Prüfungen und
+Kriterien für die Umsetzung der UNO-Empfehlungen für die Beförderung gefährlicher Güter (UN-RTDG)109.
+3. Es bezeichnet die massgebende Fassung des Anhangs II der EUREACH-Verordnung110.
 
 b.
 
@@ -3039,8 +3043,8 @@ d.
 
 die Risikobewertung nach Artikel 16 ChemG.
 
-106
 107
+108
 
 Siehe Fussnote zu Art. 2 Abs. 4.
 Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von
@@ -3048,10 +3052,10 @@ Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlam
 und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
 Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung
 (EU) Nr. 900/2014, ABl. L 247 vom 21.8.2014, S. 1.
-108 Das Handbuch («fifth revised edition as amended in 2013») kann im Internet bei der
+109 Das Handbuch («fifth revised edition as amended in 2013») kann im Internet bei der
 UNO kostenlos abgerufen werden unter:
 www.unece.org/trans/danger/publi/manual/rev5/manrev5-files_e.html
-109 Siehe Fussnote zu Art. 2 Abs. 4.
+110 Siehe Fussnote zu Art. 2 Abs. 4.
 
 43
 
@@ -3062,7 +3066,7 @@ Chemikalien
 6. Abschnitt: Gebühren
 Art. 86
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen der
-Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005110.
+Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005111.
 
 2. Kapitel: Kantone
 1. Abschnitt: Nachträgliche Kontrolle
@@ -3117,7 +3121,7 @@ kantonalen Vollzugsbehörden an, bestimmte Stoffe, Zubereitungen oder Gegenstän
 
 ben.
 
-110
+111
 
 44
 
@@ -3156,7 +3160,7 @@ Art. 91
 
 Aufhebung eines anderen Erlasses
 
-Die Chemikalienverordnung vom 18. Mai 2005111 wird aufgehoben.
+Die Chemikalienverordnung vom 18. Mai 2005112 wird aufgehoben.
 Art. 92
 
 Änderung anderer Erlasse
@@ -3167,9 +3171,9 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 Art. 93
 1 Für Zubereitungen, die vor dem Inkrafttreten der vorliegenden Verordnung nach
 
-den Artikeln 35–50 der Chemikalienverordnung vom 18. Mai 2005112 verpackt und
+den Artikeln 35–50 der Chemikalienverordnung vom 18. Mai 2005113 verpackt und
 gekennzeichnet worden sind, gelten folgende Übergangsbestimmungen:
-111
+112
 
 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
 2013 201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857]
@@ -3184,7 +3188,7 @@ a.
 
 Sie dürfen bis zum 31. Mai 2017 abgegeben werden, wenn für sie ein Sicherheitsdatenblatt nach Artikel 19 der vorliegenden Verordnung erstellt und
 eine Meldung nach Artikel 48 der vorliegenden Verordnung vorgenommen
-wurde; handelt es sich dabei um flüssige, für private Verwenderinnen bestimmte Waschmittel in auflösbaren Verpackungen, welche die Anforderungen der Verordnung (EU) Nr. 1297/2014113 nicht erfüllen, so dürfen sie nur
+wurde; handelt es sich dabei um flüssige, für private Verwenderinnen bestimmte Waschmittel in auflösbaren Verpackungen, welche die Anforderungen der Verordnung (EU) Nr. 1297/2014114 nicht erfüllen, so dürfen sie nur
 noch bis zum 31. Dezember 2015 abgegeben werden.
 
 b.
@@ -3197,7 +3201,7 @@ Für den Umgang gelten die Bestimmungen nach dem 4. Titel der vorliegenden Veror
 
 2 Aerosolpackungen, die vor dem Inkrafttreten der vorliegenden Verordnung ver-
 
-packt und gekennzeichnet worden sind, nicht in den Geltungsbereich des LMG114
+packt und gekennzeichnet worden sind, nicht in den Geltungsbereich des LMG115
 fallen und die Anforderungen der Artikel 9 und 11 nicht erfüllen, dürfen bis zum
 31. Mai 2017 abgegeben werden.
 3 Wird eine Zubereitung, die vor dem Inkrafttreten der vorliegenden Verordnung
@@ -3209,7 +3213,7 @@ der Verwendungszweck geändert werden, so darf sie auch in diesen kleineren Verp
 
 Herstellerin für Stoffe, die jährlich in Mengen von 10 bis 100 Tonnen in Verkehr
 gebracht werden, bis zum 1. Juni 2018 nachkommen
-Art. 93a115
+Art. 93a116
 
 Übergangsbestimmungen zur Änderung vom 31. Januar 2018
 
@@ -3223,16 +3227,16 @@ nachkommen.
 2 Herstellerinnen dürfen Zubereitungen nach Artikel 15a noch längstens bis zum
 
 31. Dezember 2021 ohne UFI in Verkehr bringen.
-112
+113
 
 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
 2013 201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857]
-113 Verordnung (EU) Nr. 1297/2014 der Kommission vom 5. Dezember 2014 zur Änderung
+114 Verordnung (EU) Nr. 1297/2014 der Kommission vom 5. Dezember 2014 zur Änderung
 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 350
 vom 6.12.2014, S. 1.
-114 SR 817.0
-115 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+115 SR 817.0
+116 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
 
 46
@@ -3251,12 +3255,12 @@ Diese Verordnung tritt am 1. Juli 2015 in Kraft.
 
 Chemikalien
 
-Anhang 1116
+Anhang 1117
 (Art. 2 Abs. 4, 5 und 6)
 
 Entsprechungen von Ausdrücken und anwendbares Recht
 1
-Die nachstehenden Ausdrücke der EU-REACH-Verordnung117, der EU-CLPVerordnung118 und der Richtlinie 75/324/EWG119 und der vorliegenden Verordnung
+Die nachstehenden Ausdrücke der EU-REACH-Verordnung118, der EU-CLPVerordnung119 und der Richtlinie 75/324/EWG120 und der vorliegenden Verordnung
 entsprechen sich wie folgt:
 EU
 
@@ -3324,14 +3328,14 @@ organisme consultatif officiel
 
 Tox Info Suisse (art. 79)
 
-116
+117
 
 Bereinigt gemäss Anhang 6 Ziff. 3 der Abfallverordnung vom 4. Dez. 2015
 (AS 2015 5699) und Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
-117 Siehe Fussnote zu Art. 2 Abs. 4.
 118 Siehe Fussnote zu Art. 2 Abs. 4.
 119 Siehe Fussnote zu Art. 2 Abs. 4.
+120 Siehe Fussnote zu Art. 2 Abs. 4.
 
 48
 
@@ -3425,7 +3429,7 @@ Chemikalien
 Schweizerisches Recht
 
 Richtlinie 86/609/EWG des Rates vom Tierschutzgesetz vom 16. Dezember
-2005120
+2005121
 24. November 1986 zur Annäherung
 der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten zum Schutz der
 für Versuche und andere wissenschaftliche Zwecke verwendeten Tiere, ABl.
@@ -3438,7 +3442,7 @@ Verwendung von Biozidprodukten,
 ABl. L 167 vom 27.6.2012, S. 1
 
 Biozidprodukteverordnung vom 18. Mai
-2005121
+2005122
 
 Verordnung (EG) Nr. 1107/2009 des
 Europäischen Parlaments und des
@@ -3449,7 +3453,7 @@ Richtlinien 79/117/EWG und
 vom 24.11.2009, S. 1
 
 Pflanzenschutzmittelverordnung vom
-12. Mai 2010122
+12. Mai 2010123
 
 Vorschriften für die Beförderung
 gefährlicher Güter
@@ -3459,7 +3463,7 @@ und die Rohrleitung
 
 Art. 50 Abs. 3 der Verordnung vom
 Beschluss der Kommission vom 12.
-19. Dezember 1983123 über die UnfallJuli 1995 zur Einsetzung eines Wissenschaftlichen Ausschusses für
+19. Dezember 1983124 über die UnfallJuli 1995 zur Einsetzung eines Wissenschaftlichen Ausschusses für
 verhütung
 Grenzwerte berufsbedingter Exposition gegenüber chemischen Arbeitsstoffen, ABl. L 188 vom 9.8.1995, S. 14
 Richtlinie 98/24/EG des Rates vom 7.
@@ -3468,10 +3472,10 @@ vor der Gefährdung durch chemische
 Arbeitsstoffe bei der Arbeit, ABl. L
 131 vom 5.5.1998, S. 11
 
-120
 121
 122
 123
+124
 
 50
 
@@ -3500,17 +3504,17 @@ Arbeit, ABl. L 158 vom 30.4.2004, S.
 nationale Grenzwerte für die berufsbedingte Exposition
 
 Liste der Grenzwerte am Arbeitsplatz der
-SUVA124
+SUVA125
 
-Richtlinie 89/686/EWG des Rates vom Verordnung vom 19. Mai 2010125 über
+Richtlinie 89/686/EWG des Rates vom Verordnung vom 19. Mai 2010126 über
 die Produktesicherheit
 21. Dezember 1989 zur Angleichung
 der Rechtsvorschriften der Mitgliedstaaten für persönliche Schutzausrüstungen, ABl. L 399 vom 30.12.1989,
 S. 18
 Abfallverordnung vom 4. Dezember
-Richtlinie 2008/98/EG des Europäi2015126 sowie Verordnung vom 22. Juni
+Richtlinie 2008/98/EG des Europäi2015127 sowie Verordnung vom 22. Juni
 schen Parlaments und des Rates vom
-19. November 2008 über Abfälle und 2005127 über den Verkehr mit Abfällen
+19. November 2008 über Abfälle und 2005128 über den Verkehr mit Abfällen
 zur Aufhebung bestimmter Richtlinien,
 ABl. L 312 vom 22.11.2008, S. 3
 Verordnung (EG) Nr. 1005/2009 des
@@ -3519,7 +3523,7 @@ Rates vom 16. September 2009 über
 Stoffe, die zum Abbau der Ozonschicht führen, ABl. L 286 vom
 31.10.2009, S. 1
 
-Anhang 1.4 ChemRRV128
+Anhang 1.4 ChemRRV129
 
 Anhänge 1.1, 1.9 und 1.16 ChemRRV
 Verordnung (EG) Nr. 850/2004 des
@@ -3528,12 +3532,12 @@ Rates vom 29. April 2004 über persistente organische Schadstoffe und zur
 Änderung der Richtlinie 79/117/EWG,
 ABl. L 158 vom 30.4.2004, S. 7
 
-124
-
 125
+
 126
 127
 128
+129
 
 Die Liste der Grenzwerte am Arbeitsplatz kann im Internet bei der SUVA unter
 www.suva.ch > Prävention > Arbeit > Arbeitsmedizin «Grenzwerte am Arbeitsplatz»
@@ -3555,18 +3559,18 @@ Schweizerisches Recht
 
 PIC-Verordnung vom 10. November
 Verordnung (EU) Nr. 649/2012 des
-2004129
+2004130
 Europäischen Parlaments und des
 Rates vom 4. Juli 2012 über die Ausund Einfuhr gefährlicher Chemikalien,
 ABl. L 201 vom 27.7.2012, S. 60
 Störfallverordnung vom 27. Februar
-Richtlinie 2012/18/EU des Europäi1991130
+Richtlinie 2012/18/EU des Europäi1991131
 schen Parlaments und des Rates vom
 4. Juli 2012 zur Beherrschung der
 Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und
 anschließenden Aufhebung der Richtlinie 96/82/EG des Rates, ABl. L 197
 vom 24.7.2012, S. 1
-Richtlinie 80/181/EWG des Rates vom Messgesetz vom 17. Juni 2011131 sowie
+Richtlinie 80/181/EWG des Rates vom Messgesetz vom 17. Juni 2011132 sowie
 20. Dezember 1979 zur Angleichung
 zugehörige Verordnungen im Bereich
 der Rechtsvorschriften der MitgliedMass und Gewicht
@@ -3578,9 +3582,9 @@ Europäischen Parlaments und des
 Rates vom 31. März 2004 über Detergenzien, ABl. L 104 vom 8.4.2004, S.
 1
 
-129
 130
 131
+132
 
 52
 
@@ -3594,7 +3598,7 @@ Chemikalienverordnung
 
 813.11
 
-Anhang 2132
+Anhang 2133
 (Art. 2 Abs. 5, 3, 6 Abs. 2 und 4, 14 Abs. 1 Bst. b, 20 Abs. 1, 43 Abs. 1, 84 Bst. a)
 
 Liste der massgebenden technischen Vorschriften
@@ -3604,7 +3608,7 @@ Technische Vorschriften zum Einstufen, Kennzeichnen
 und Verpacken von Stoffen und Zubereitungen
 
 Für die Einstufung, Kennzeichnung und Verpackung von Stoffen und Zubereitungen
-gelten die Anhänge I–VII der EU-CLP-Verordnung133.
+gelten die Anhänge I–VII der EU-CLP-Verordnung134.
 
 2
 
@@ -3614,8 +3618,6 @@ und Zubereitungen
 Zur Bestimmung der Eigenschaften von Stoffen und Zubereitungen sind Prüfungen
 durchzuführen:
 
-132
-
 133
 
 134
@@ -3624,37 +3626,41 @@ durchzuführen:
 
 136
 
+137
+
 a.
 
-nach den Prüfmethoden, die in der Verordnung (EG) Nr. 440/2008134 festgelegt sind; oder
+nach den Prüfmethoden, die in der Verordnung (EG) Nr. 440/2008135 festgelegt sind; oder
 
 b.
 
 nach den OECD-Testrichtlinien für Chemikalien (OECD Guidelines for the
-Testing of Chemicals) in der Fassung vom 9. Oktober 2017135; oder
+Testing of Chemicals) in der Fassung vom 27. Juni 2018136; oder
 
 c.
 
 nach den Prüfmethoden, die im Handbuch der UNO über Prüfungen und
 Kriterien für die Umsetzung der UNO-Empfehlungen für die Beförderung
-gefährlicher Güter (UN-RTDG)136 festgelegt sind.
+gefährlicher Güter (UN-RTDG)137 festgelegt sind.
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAG vom 1. Nov. 2016 (AS 2016 4041).
-Bereinigt gemäss Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 707) und Ziff. II
-Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 801).
+Bereinigt gemäss Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 707), Ziff. II Abs. 1
+der V vom 31. Jan. 2018 (AS 2018 801) und Ziff. I der V des BAG vom 31. Okt. 2018, in
+Kraft seit 1. Dez. 2018 (AS 2018 4063).
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
 und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom
-31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2017/776, ABl. L 116 vom
-5.5.2017, S. 1.
+31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2018/669, ABl. L 115 vom
+4.5.2018, S 1.
 Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von
 Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments
 und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
 Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung
 (EU) 2017/735, ABl. L 112 vom 28.2.2017, S. 1.
 Die OECD-Testrichtlinien für Chemikalien können bei der OECD kostenlos abgerufen
-werden unter www.oecd-ilibrary.org > environment > Book series > oecd-guidelines-forthe-testing-of-chemicals
+werden unter www.oecd-ilibrary.org > Browse by Theme > Environment > Book Series >
+OECD Guidelines for the Testing of Chemicals.
 Das Handbuch («sixth revised edition as amended in 2015») kann im Internet bei der
 UNO kostenlos abgerufen werden unter www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > un manual of tests and criteria > rev6
 
@@ -3669,7 +3675,7 @@ Chemikalien
 Anforderungen an das Sicherheitsdatenblatt
 
 3.1 Das Sicherheitsdatenblatt muss die Anforderungen nach Anhang II der
-EU-REACH-Verordnung137 erfüllen.
+EU-REACH-Verordnung138 erfüllen.
 3.2 Für die Informationen, die nach Anhang II Abschnitte 1, 7, 8, 13 und 15 der EUREACH-Verordnung zu übermitteln sind, müssen die Entsprechungen nach Anhang
 1 Ziffern 2 und 3 berücksichtigt werden.
 
@@ -3678,16 +3684,16 @@ EU-REACH-Verordnung137 erfüllen.
 Übergangsbestimmungen
 
 4.1 Zubereitungen, welche die Anforderungen der Verordnung (EU) Nr.
-286/2011138 (sog. 2. Anpassung der EU-CLP-Verordnung an den technischen Fortschritt [ATP]) nicht erfüllen, dürfen bis zum 31. Mai 2017 abgegeben werden, wenn
+286/2011139 (sog. 2. Anpassung der EU-CLP-Verordnung an den technischen Fortschritt [ATP]) nicht erfüllen, dürfen bis zum 31. Mai 2017 abgegeben werden, wenn
 sie vor dem Inkrafttreten der vorliegenden Verordnung verpackt und gekennzeichnet
 worden sind.
 4.2 Zubereitungen, welche die Anforderungen der Verordnung (EU) Nr.
-487/2013139 (sog. 4. ATP) und von Anhang I der Verordnung (EU) Nr. 944/2013140
+487/2013140 (sog. 4. ATP) und von Anhang I der Verordnung (EU) Nr. 944/2013141
 (sog. 5. ATP) nicht erfüllen, dürfen bis zum 31. Mai 2017 abgegeben werden, wenn
 sie vor dem Inkrafttreten der vorliegenden Verordnung verpackt und gekennzeichnet
 worden sind.
 
-137
+138
 
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
@@ -3695,15 +3701,15 @@ zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG
 und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert
 durch die Verordnung (EU) Nr. 2015/830, ABl. L 132 vom 29.5.2015, S. 8.
-138 Verordnung (EU) Nr. 286/2011 der Kommission vom 10. März 2011 zur Änderung der
+139 Verordnung (EU) Nr. 286/2011 der Kommission vom 10. März 2011 zur Änderung der
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 83
 vom 30.3.2011, S. 1.
-139 Verordnung (EU) Nr. 487/2013 der Kommission vom 8. Mai 2013 zur Änderung der
+140 Verordnung (EU) Nr. 487/2013 der Kommission vom 8. Mai 2013 zur Änderung der
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 149
 vom 1.6.2013, S. 1.
-140 Verordnung (EU) Nr. 944/2013 der Kommission vom 2. Oktober 2013 zur Änderung der
+141 Verordnung (EU) Nr. 944/2013 der Kommission vom 2. Oktober 2013 zur Änderung der
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 261
 vom 3.10.2013, S. 1.
@@ -3718,7 +3724,7 @@ Chemikalienverordnung
 
 Übergangsbestimmungen zur Änderung vom 2. November 2015
 
-5.1 Stoffe, welche in der Verordnung (EU) 2015/1221141 (sog. 7. ATP) aufgelistet
+5.1 Stoffe, welche in der Verordnung (EU) 2015/1221142 (sog. 7. ATP) aufgelistet
 sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung
 und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen,
 bis zum 31. Dezember 2016 abgegeben werden.
@@ -3732,10 +3738,10 @@ Vorgaben von Anhang II der EU-REACH-Verordnung erstellt werden.
 Übergangsbestimmungen zur Änderung vom 1. November 2016
 
 6.1 Stoffe und Zubereitungen, welche die Anforderungen der Verordnung (EU)
-2016/918142 (sog. 8. ATP) nicht erfüllen, dürfen bis zum 31. Januar 2020 abgegeben
+2016/918143 (sog. 8. ATP) nicht erfüllen, dürfen bis zum 31. Januar 2020 abgegeben
 werden, wenn sie vor dem 31. Januar 2018 verpackt und gekennzeichnet worden
 sind.
-6.2 Stoffe, die in der Verordnung (EU) 2016/1179143 (sog. 9. ATP) aufgelistet sind,
+6.2 Stoffe, die in der Verordnung (EU) 2016/1179144 (sog. 9. ATP) aufgelistet sind,
 und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung und
 Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen, bis
 zum 28. Februar 2018 abgegeben werden.
@@ -3744,50 +3750,76 @@ zum 28. Februar 2018 abgegeben werden.
 
 Übergangsbestimmung zur Änderung vom 5. Februar 2018
 
-Stoffe, die durch die Verordnung (EU) 2017/776144 (sog. 10. ATP) in Anhang VI
+Stoffe, die durch die Verordnung (EU) 2017/776145 (sog. 10. ATP) in Anhang VI
 der EU-CLP-Verordnung neu eingestuft worden sind oder neu in diesen aufgenommen worden sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre
 Einstufung und Kennzeichnung die Anforderungen der genannten Verordnung nicht
 erfüllen, bis zum 30. November 2018 abgegeben werden.
 
-141
+142
 
 Verordnung (EU) 2015/1221 der Kommission vom 24. Juli 2015 zur Änderung der
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss
 ABl. L 197 vom 25.7.2015, S. 10.
-142 Verordnung (EU) 2016/918 der Kommission vom 19. Mai 2016 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an
+143 Verordnung (EU) 2016/918 der Kommission vom 19. Mai 2016 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an
 den technischen und wissenschaftlichen Fortschritt, ABl. L 156 vom 14.6.2016, S. 1.
-143 Verordnung (EU) 2016/1179 der Kommission vom 19. Juli 2016 zur Änderung der
+144 Verordnung (EU) 2016/1179 der Kommission vom 19. Juli 2016 zur Änderung der
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, ABl. L 195 vom 20.7.2016,
 S. 11.
-144 Verordnung (EU) 2017/776 der Kommission vom 4. Mai 2017 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an
+145 Verordnung (EU) 2017/776 der Kommission vom 4. Mai 2017 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an
 den technischen und wissenschaftlichen Fortschritt, ABl. L 116 vom 5.5.2017, S. 1.
 
 55
 
+813.11
+
+8
+
 Chemikalien
 
-813.11
-Anhang 3145
-(Art. 70 Abs. 1 und 84 Bst. b)
+Übergangsbestimmungen zur Änderung vom 31. Oktober 2018
 
-Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)146
+Für Stoffe und Zubereitungen, bei deren Kennzeichnung nach Artikel 18 Absätze 2
+und 3 der EU-CLP-Verordnung der Stoffname angegeben werden muss (Art. 10
+Abs. 1 Bst. a), dürfen Stoffnamen, die von den offiziellen Stoffnamen abweichen,
+die durch die Verordnung (EU) 2018/669146 (sog. 11. ATP) in Anhang VI der EUCLP-Verordnung aufgenommen worden sind, noch bis zum 31. Mai 2020 verwendet
+werden.
 
-145
 146
 
 56
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 801).
-In der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.ch > Themen > Chemikalienrecht und Wegleitungen >
-Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom 1. März 2018 und enthält 174 Stoffe.
-
-Chemikalienverordnung
+Verordnung (EU) 2018/669 der Kommission vom 16. April 2018 zur Änderung der
+Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
+Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 115
+vom 4.5.2018, S. 1.
 
 813.11
 
-Anhang 4147
+Chemikalienverordnung
+
+Anhang 3147
+(Art. 70 Abs. 1 und 84 Bst. b)
+
+Liste der besonders besorgniserregenden Stoffe
+(Kandidatenliste)148
+
+147
+
+Fassung gemäss Ziff. I der V des BAG vom 31. Okt. 2018, in Kraft seit 1. Dez. 2018
+(AS 2018 4063)
+148 Die Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und
+Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom
+1. Dezember 2018 und enthält 191 Stoffe und Stoffgruppen.
+
+57
+
+813.11
+
+Chemikalien
+
+Anhang 4149
 (Art. 2 Abs. 5, 26 Abs. 2, 27 Abs. 2 Bst. b, 47 Abs. 1 und 84 Bst. c)
 
 Technisches Dossier
@@ -3848,13 +3880,13 @@ Identifizierung des Stoffs
 Es sind folgende Angaben zum Stoff zu liefern:
 a.
 
-Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung148;
+149
 
-147
+Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung150;
 
 Bereinigt gemäss Ziff. I Abs. 2 der V des BAG vom 1. Nov. 2016 (AS 2016 4041) und
 Ziff. I der V des BAG vom 5. Febr. 2018, in Kraft seit 1. März 2018 (AS 2018 707).
-148 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+150 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
@@ -3862,14 +3894,15 @@ Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtl
 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
 Verordnung (EU) 2017/706, ABl. L 104 vom 20.4.2017, S. 8.
 
-57
+58
 
-813.11
+Chemikalienverordnung
+
 b.
 
 4
 
-Chemikalien
+813.11
 
 bei Nanomaterialien: Angaben über die Zusammensetzung sowie, soweit
 vorhanden, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung.
@@ -3912,7 +3945,7 @@ Anzugeben sind:
 a.
 
 die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen
-und -kategorien der EU-CLP-Verordnung149; wurde für eine Gefahrenklasse
+und -kategorien der EU-CLP-Verordnung151; wurde für eine Gefahrenklasse
 oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
 
 b.
@@ -3929,9 +3962,7 @@ Leitlinien für die sichere Verwendung
 
 Es sind folgende Angaben zu liefern, die mit denen im Sicherheitsdatenblatt übereinstimmen müssen, falls dieses gemäss Artikel 19 erforderlich ist:
 
-149
-
-58
+151
 
 a.
 
@@ -3951,9 +3982,11 @@ Lagerung und Handhabung (Ziff. 7 des Sicherheitsdatenblatts);
 
 Siehe Fussnote zu Anhang 2 Ziff. 1.
 
-Chemikalienverordnung
+59
 
 813.11
+
+Chemikalien
 
 e.
 
@@ -4006,6 +4039,9 @@ häufig.
 Angaben zu den physikalisch-chemischen Eigenschaften
 
 Es sind folgende Daten einzureichen:
+
+60
+
 a.
 
 bei in Verkehr gebrachten Mengen von 1 Tonne oder mehr pro Jahr:
@@ -4016,13 +4052,12 @@ Oberflächen-Volumen-Verhältnis und der Aggregationsstatus;
 b.
 
 bei in Verkehr gebrachten Mengen von 100 Tonnen oder mehr pro Jahr: zusätzlich zu den Angaben nach Buchstabe a die qualifizierten Prüfungszusammenfassungen zu den Angaben nach Anhang IX Abschnitt 7 der EUREACH-Verordnung.
-59
 
-813.11
+Chemikalienverordnung
 
 9
 
-Chemikalien
+813.11
 
 Toxikologische Angaben
 
@@ -4079,9 +4114,6 @@ der EU-REACH-Verordnung.
 Verzicht auf gewisse Prüfungen
 
 Es ist möglich, auf gewisse unter den Ziffern 8–10 aufgeführte Prüfungen zu verzichten, wenn nach Anwendung der Kriterien nach Anhang XI der EU-REACHVerordnung:
-
-60
-
 a.
 
 die Prüfungen aus wissenschaftlicher Sicht nicht nötig erscheinen;
@@ -4094,21 +4126,23 @@ c.
 
 die Beurteilung der Exposition den Verzicht auf gewisse Prüfungen ermöglicht.
 
+61
+
 813.11
 
-Chemikalienverordnung
+Chemikalien
 
-Anhang 5150
+Anhang 5152
 (Art. 61)
 
 Stoffe und Zubereitungen der Gruppen 1 und 2
 1
 1.1
 
-Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung151
+Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung153
 gekennzeichnet sind
 Gruppe 1
-H300152: Lebensgefahr bei Verschlucken, oder
+H300154: Lebensgefahr bei Verschlucken, oder
 
 a.
 
@@ -4122,7 +4156,7 @@ b.
 
 c.
 
-Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV153 gekennzeichnet mit:
+Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV155 gekennzeichnet mit:
 H340: Kann genetische Defekte verursachen, oder
 H350: Kann (beim Einatmen) Krebs erzeugen, oder
 in Verbindung mit
@@ -4150,19 +4184,19 @@ Exposition
 
 in Verbindung mit
 
-150
+152
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
-151 Siehe Fussnote zu Art. 2 Abs. 4.
-152 Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
-153 SR 814.81
+153 Siehe Fussnote zu Art. 2 Abs. 4.
+154 Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
+155 SR 814.81
 
-61
+62
 
 813.11
 
-Chemikalien
+Chemikalienverordnung
 
 H314: Verursacht schwere Verätzungen der Haut und
 schwere Augenschäden.
@@ -4210,25 +4244,25 @@ Gase
 Stoffe und Zubereitungen, die noch nicht nach
 der EU-CLP-Verordnung gekennzeichnet sind
 Gruppe 1
-R28154: Sehr giftig beim Verschlucken, oder
+R28156: Sehr giftig beim Verschlucken, oder
 
 a.
 
 R27: Sehr giftig bei Berührung mit der Haut, oder
 in Verbindung mit
 
-154
-
-62
+156
 
 R26: Sehr giftig beim Einatmen, oder
 Kombinationen der obgenannten R-Sätze
 
 Die Nummer des R-Satzes muss nicht in der Kennzeichnung erscheinen.
 
+63
+
 813.11
 
-Chemikalienverordnung
+Chemikalien
 
 b.
 
@@ -4279,16 +4313,16 @@ e.
 
 in Verbindung mit
 
+64
+
 R15: Reagiert mit Wasser unter Bildung hochentzündlicher
 Gase
 
-63
-
 813.11
 
-f.
+Chemikalienverordnung
 
-Chemikalien
+f.
 
 R6: Mit und ohne Luft explosionsfähig, oder
 R19: Kann explosionsfähige Peroxide bilden, oder
@@ -4297,26 +4331,21 @@ oder
 R31: Entwickelt bei Berührung mit Säure giftige Gase, oder
 R32: Entwickelt bei Berührung mit Säure sehr giftige Gase
 
-64
-
-Chemikalienverordnung
+65
 
 813.11
+
+Chemikalien
+
 Anhang 6
 (Art. 92)
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…155
+…157
 
-155
-
-Die Änderungen können unter AS 2015 1903 konsultiert werden.
-
-65
-
-813.11
+157
 
 66
 
-Chemikalien
+Die Änderungen können unter AS 2015 1903 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20180301-fr-pdf-a.pdf"
+version: "2018-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20181201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.11
 
 (Ordonnance sur les produits chimiques, OChim)
-du 5 juin 2015 (Etat le 1er mars 2018)
+du 5 juin 2015 (Etat le 1er décembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2 et 3 de la loi fédérale du 16 décembre 2005 sur la protection
@@ -1185,7 +1185,7 @@ réception des notifications exige du fabricant, à la demande d’un organe d�
 possible d’exiger des données allant au-delà de celles exigées pour le dossier technique visé à l’annexe 4, ch. 8, let. a, 9, let. a, et 10, let. a.
 3 Les substances dangereuses, PBT et vPvB non soumises à notification selon l’al. 1,
 
-let. a à c, sont soumises à de l’obligation de communiquer de l’art. 48.
+let. a à c, sont soumises à l’obligation de communiquer de l’art. 48.
 Art. 27
 
 Forme et contenu de la notification
@@ -1901,8 +1901,8 @@ O sur les produits chimiques
 
 2 Après réception de l’information visée à l’art. 46, al. 1, let. b, l’organe de réception
 
-des notifications, en application de l’art. 32, informe le notifiant des données déjà
-disponibles.
+des notifications, en application de l’art. 31, al. 378, informe le notifiant des données
+déjà disponibles.
 3 Si les dangers liés à une substance donnée ne peuvent pas être évalués de manière
 
 suffisante, l’organe de réception des notifications exige du notifiant, à la demande
@@ -1922,7 +1922,7 @@ Chapitre 3
 
 Obligation de communiquer
 
-Art. 4878
+Art. 4879
 
 Substances et préparations soumises à communication
 
@@ -1938,7 +1938,7 @@ de l’obligation d’établir une fiche de données de sécurité;
 b.
 
 les nanomatériaux non visés à la let. a. et contenant intentionnellement des
-fibres ou tubes biopersistants d’une longueur supérieure à 5 μm.
+fibres ou tubes biopersistants d’une longueur supérieure à 5 µm.
 
 2 Sont considérés comme biopersistants les matériaux ayant une solubilité dans l’eau
 
@@ -1951,6 +1951,7 @@ La communication doit contenir les données suivantes:
 
 78
 79
+80
 
 a.
 
@@ -1959,13 +1960,15 @@ les nom et adresse du fabricant;
 b.
 
 le nom de la personne responsable de la mise sur le marché dans l’EEE,
-définie à l’art 17, al. 1, let. a, du règlement UE-CLP79 si l’étiquetage ne
+définie à l’art 17, al. 1, let. a, du règlement UE-CLP80 si l’étiquetage ne
 mentionne pas l’identité du fabricant;
 
 c.
 
 pour les substances:
-1. la désignation chimique au sens de l’art. 18, al. 2, let. a à d, du règlement UE-CLP,
+
+Le renvoi a été adapté au 1er mars 2018 en application de l’art. 12 al. 2 de la L du 18 juin
+2004 sur les publications officielles (RS 170.512).
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
 Voir note relative à l’art. 2, al. 4.
@@ -1976,21 +1979,18 @@ Voir note relative à l’art. 2, al. 4.
 
 Produits chimiques
 
-2.
-3.
-4.
-5.
-6.
+1.
 
-le no CAS,
-le no CE,
-la classification et l’étiquetage,
-l’usage prévu,
-pour les substances dangereuses pour l’environnement: la quantité
+la désignation chimique au sens de l’art. 18, al. 2, let. a à d, du règlement UE-CLP,
+2. le no CAS,
+3. le no CE,
+4. la classification et l’étiquetage,
+5. l’usage prévu,
+6. pour les substances dangereuses pour l’environnement: la quantité
 annuelle qu’il est prévu de mettre sur le marché selon les catégories
 suivantes: moins de 1 tonne, de 1 à 10 tonnes, de 10 à 100 tonnes, plus
 de 100 tonnes,
-7.80 pour les nanomatériaux:
+7.81 pour les nanomatériaux:
 – la composition du nanomatériau, la forme des particules et leur
 grandeur moyenne ainsi que, lorsque ces informations sont disponibles, la distribution granulométrique, la surface spécifique en volume, la structure cristalline, l’état d’agrégation, le revêtement de
 surface et la fonctionnalisation de surface, et
@@ -2003,7 +2003,6 @@ plus de 100 tonnes,
 que le fabricant puisse se le procurer à des conditions raisonnables;
 d.
 
-80
 81
 82
 
@@ -2011,7 +2010,7 @@ d.
 
 pour les préparations:
 1. le nom commercial,
-1a.81pour les préparations destinées à des utilisateurs privés et considérées
+1a.82pour les préparations destinées à des utilisateurs privés et considérées
 comme dangereuses en raison de leurs effets physiques ou de leurs effets sur la santé: l’UFI,
 2. les données relatives aux composants, conformément aux dispositions
 s’appliquant à la fiche de données de sécurité,
@@ -2022,25 +2021,23 @@ s’appliquant à la fiche de données de sécurité,
 annuelle qu’il est prévu de mettre sur le marché selon les catégories
 suivantes: moins de 1 tonne, de 1 à 10 tonnes, de 10 à 100 tonnes, plus
 de 100 tonnes,
-7.82 pour les préparations contenant des nanomatériaux qui doivent être
+7.83 pour les préparations contenant des nanomatériaux qui doivent être
 mentionnés dans la fiche de données de sécurité: la composition des
-nanomatériaux, la forme de leurs particules et leur grandeur moyenne
 
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
 Introduit par le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 801).
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
 
 O sur les produits chimiques
 
 813.11
 
+nanomatériaux, la forme de leurs particules et leur grandeur moyenne
 ainsi que, lorsque ces informations sont disponibles, la distribution granulométrique, la surface spécifique en volume, la structure cristalline,
 l’état d’agrégation, le revêtement de surface et la fonctionnalisation de
 surface.
-Art. 5083
+Art. 5084
 
 Communication élargie
 
@@ -2087,13 +2084,14 @@ Exceptions à l’obligation de communiquer
 
 1 Ne sont pas soumis au régime de la communication au sens du présent chapitre:
 
-a.84 les produits intermédiaires qui:
+a.85 les produits intermédiaires qui:
 1. ne sont pas remis à un tiers,
-2. ne quittent pas le lieu de fabrication, ou
-3. sont mis sur le marché en quantités inférieures à 100 kg par an;
 83
 84
+85
 
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 801).
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
@@ -2104,6 +2102,12 @@ Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1
 813.11
 
 Produits chimiques
+
+2.
+3.
+
+ne quittent pas le lieu de fabrication, ou
+sont mis sur le marché en quantités inférieures à 100 kg par an;
 
 b.
 
@@ -2120,12 +2124,12 @@ d.
 
 les engrais qui doivent être autorisés par l’Office fédéral de l’agriculture
 (OFAG) ou annoncés à l’OFAG, en vertu de l’ordonnance du 10 janvier
-2001 sur les engrais85;
+2001 sur les engrais86;
 
 e.
 
 les explosifs et engins pyrotechniques qui sont soumis à une autorisation
-selon l’ordonnance du 27 novembre 2000 sur les explosifs86;
+selon l’ordonnance du 27 novembre 2000 sur les explosifs87;
 
 f.
 
@@ -2154,15 +2158,15 @@ j.
 les préparations mises sur le marché en quantité inférieure à 100 kg par an et
 exclusivement destinées à des utilisateurs professionnels;
 
-k.87 les substances que le fabricant a notifiées au sens de l’art. 24.
+k.88 les substances que le fabricant a notifiées au sens de l’art. 24.
 2 Les produits intermédiaires visés à l’al. 1, let. a, revêtant la forme de monomères
 
-qui sont des nouvelles substances ne sont pas exemptés de l’obligation de communiquer au sens du présent chapitre.88
+qui sont des nouvelles substances ne sont pas exemptés de l’obligation de communiquer au sens du présent chapitre.89
 
-85
 86
 87
 88
+89
 
 30
 
@@ -2260,7 +2264,7 @@ récipient;
 c.
 
 ils doivent être conformes aux exigences de l’art. 35, al. 1 et 3, du règlement
-UE-CLP89;
+UE-CLP90;
 
 d.
 
@@ -2304,7 +2308,7 @@ et «inoffensif pour les eaux» ne peuvent être utilisés en publicité que s�
 simultanément explicités.
 3 Toute personne qui fait de la publicité pour des substances ou des préparations
 dangereuses que l’utilisateur privé a la possibilité d’acheter sans avoir vu préalablement l’étiquetage doit indiquer leurs propriétés dangereuses de manière compréhensible et clairement lisible ou audible.
-89
+90
 
 32
 
@@ -2316,7 +2320,7 @@ O sur les produits chimiques
 
 4 L’al. 3 s’applique aussi aux préparations étiquetées selon l’art. 25, al. 6, du règle-
 
-ment UE-CLP90.
+ment UE-CLP91.
 5 Les substances et les préparations ne peuvent pas faire l’objet d’une promotion
 
 publicitaire pour une utilisation pour laquelle elles ne peuvent être mises sur le
@@ -2333,7 +2337,7 @@ Substances et préparations des groupes 1 et 2
 tions:
 a.
 
-dont l’étiquetage selon le règlement UE-CLP91 mentionne au moins un élément listé à l’annexe 5, ch. 1.1 de la présente ordonnance; ou
+dont l’étiquetage selon le règlement UE-CLP92 mentionne au moins un élément listé à l’annexe 5, ch. 1.1 de la présente ordonnance; ou
 
 b.
 
@@ -2375,8 +2379,8 @@ Exclusion de la vente en libre-service
 
 sont exclues de la vente en libre-service.
 
-90
 91
+92
 
 Voir note relative à l’art. 2, al. 4.
 Voir note relative à l’art. 2, al. 4.
@@ -2463,7 +2467,7 @@ O sur les produits chimiques
 
 3 Les art. 10 et 11 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
 
-aux produits chimiques (ORRChim)92 s’appliquent par analogie.
+aux produits chimiques (ORRChim)93 s’appliquent par analogie.
 4 L’al. 1 ne s’applique pas à la remise des carburants à moteur.
 
 Art. 67
@@ -2520,7 +2524,7 @@ s’appliquent par analogie à l’utilisation des substances et des préparatio
 
 vente en libre-service.
 
-92
+93
 
 RS 814.81
 
@@ -2538,7 +2542,7 @@ Art. 70
 
 Liste des substances extrêmement préoccupantes
 
-1 Les substances selon l’art. 57 du règlement UE-REACH93 sont réputées extrême-
+1 Les substances selon l’art. 57 du règlement UE-REACH94 sont réputées extrême-
 
 ment préoccupantes lorsqu’elles sont reprises dans l’annexe 3 (liste des substances
 candidates).
@@ -2547,7 +2551,7 @@ candidates).
 fédéral de l’environnement (OFEV) décide, en accord avec l’Office
 fédéral de la santé publique (OFSP) et le Secrétariat d’Etat à l’économie (SECO), si
 une substance de la liste des substances candidates répertoriée à l’annexe XIV du
-règlement UE-REACH doit être reprise à l’annexe 1.17 de l’ORRChim94.
+règlement UE-REACH doit être reprise à l’annexe 1.17 de l’ORRChim95.
 Art. 71
 
 Objets contenant des substances extrêmement préoccupantes
@@ -2592,25 +2596,25 @@ la présente ordonnance;
 
 b.
 
-l’ORRChim95;
+l’ORRChim96;
 
 c.
 
-l’ordonnance du 18 mai 2005 sur les produits biocides96;
+l’ordonnance du 18 mai 2005 sur les produits biocides97;
 
 d.
 
-l’ordonnance du 12 mai 2010 sur les produits phytosanitaires97.
+l’ordonnance du 12 mai 2010 sur les produits phytosanitaires98.
 
 2 Le registre est établi en fonction des données:
 
 a.
 
-93
 94
 95
 96
 97
+98
 
 36
 
@@ -2662,7 +2666,7 @@ les quantités de substance ou de préparation mises sur le marché;
 d.
 
 les informations concernant des nanomatériaux selon l’art. 49, let. c, ch. 7, et
-let. d, ch. 7.98
+let. d, ch. 7.99
 
 4 Si l’organe de réception des notifications apprend que des données réputées con-
 
@@ -2701,14 +2705,13 @@ g.
 les recommandations portant sur les précautions d’usage et sur les mesures
 d’urgence en cas d’accident;
 
-h.99 les informations figurant sur la fiche de données de sécurité, excepté l’identité des produits intermédiaires;
+h.100 les informations figurant sur la fiche de données de sécurité, excepté l’identité des produits intermédiaires;
 
-98
 99
 
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
+100 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
 
 37
@@ -2735,19 +2738,19 @@ suivantes sur les substances, les préparations et les objets:
 a.
 
 les données recueillies par l’OFAG en application de:
-1. l’ordonnance du 10 janvier 2001 sur les engrais100,
-2. l’ordonnance du 26 octobre 2011 sur les aliments pour animaux101,
-3. l’ordonnance du 12 mai 2010 sur les produits phytosanitaires102;
+1. l’ordonnance du 10 janvier 2001 sur les engrais101,
+2. l’ordonnance du 26 octobre 2011 sur les aliments pour animaux102,
+3. l’ordonnance du 12 mai 2010 sur les produits phytosanitaires103;
 
-b.103 les données sur les substances étrangères et les composants présents dans les
+b.104 les données sur les substances étrangères et les composants présents dans les
 denrées alimentaires ainsi que sur les substances présentes dans les objets
 usuels, recueillies par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires en application de l’ordonnance du 16 décembre 2016 sur
-l’exécution de la législation sur les denrées alimentaires104;
+l’exécution de la législation sur les denrées alimentaires105;
 
-100
 101
 102
 103
+104
 
 c.
 
@@ -2766,7 +2769,7 @@ les données recueillies par le centre d’information toxicologique (art. 79);
 
 f.
 
-les données recueillies par les organes responsables des examens et des permis au sens de l’art. 12, al. 3, ORRChim105;
+les données recueillies par les organes responsables des examens et des permis au sens de l’art. 12, al. 3, ORRChim106;
 
 g.
 
@@ -2778,8 +2781,8 @@ RS 916.307
 RS 916.161
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
-104 RS 817.042
-105 RS 814.81
+105 RS 817.042
+106 RS 814.81
 
 38
 
@@ -2834,7 +2837,7 @@ d’urgence, ou
 
 c.
 
-s’il s’agit de parer à un danger menaçant directement la vie ou la santé humaines ou l’environnement.106
+s’il s’agit de parer à un danger menaçant directement la vie ou la santé humaines ou l’environnement.107
 
 6 Les cantons informent l’OFSP au sujet des résultats des relevés et des analyses
 
@@ -2850,7 +2853,7 @@ internationaux
 mettre des données non confidentielles aux autorités et aux institutions étrangères.
 2 Ils peuvent transmettre des données confidentielles:
 
-106
+107
 
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
@@ -2964,7 +2967,7 @@ Réexamen des substances existantes
 Art. 80
 1 Les organes d’évaluation peuvent réexaminer une substance existante:
 
-a.107 si elle peut représenter un risque particulier pour la vie ou la santé humaines
+a.108 si elle peut représenter un risque particulier pour la vie ou la santé humaines
 ou pour l’environnement du fait des quantités fabriquées ou mises sur le
 marché, du fait de sa dangerosité, de celle de ses produits secondaires ou de
 ses déchets, ou
@@ -3015,7 +3018,7 @@ Vérification du contrôle autonome
 
 substances, des préparations et des objets:
 a.
-107
+108
 
 l’évaluation et la classification;
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
@@ -3075,7 +3078,7 @@ la remise des substances, préparations ou objets concernés.
 
 qui leur sont exclusivement destinés, le service compétent en la matière arrête les
 mesures à prendre. La collaboration de l’OFEV est régie par les art. 62a et 62b de la
-loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration108.
+loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration109.
 Art. 82
 
 Surveillance dans le contexte de la défense nationale
@@ -3092,7 +3095,7 @@ Surveillance des importations et des exportations
 cations, si les substances, préparations ou objets sont conformes aux dispositions de
 la présente ordonnance.
 
-108
+109
 
 42
 
@@ -3115,19 +3118,19 @@ substances candidates
 Art. 84
 En accord avec l’OFEV et le SECO, l’OFSP adapte les annexes suivantes:
 a. annexe 2:
-1. en définissant la version déterminante des annexes du règlement UECLP109,
+1. en définissant la version déterminante des annexes du règlement UECLP110,
 2. en prenant en considération les modifications des Lignes directrices de
 l’Organisation de coopération et de développement économiques
-(OCDE) pour les essais de produits chimiques et en définissant la version déterminante du règlement (CE) no 440/2008110 et du manuel
-d’épreuves et de critères des Nations Unies concernant les recommandations relatives au transport des marchandises dangereuses111,
-3. en définissant la version déterminante de l’annexe II du règlement UEREACH 112;
+(OCDE) pour les essais de produits chimiques et en définissant la version déterminante du règlement (CE) no 440/2008111 et du manuel
+d’épreuves et de critères des Nations Unies concernant les recommandations relatives au transport des marchandises dangereuses112,
+3. en définissant la version déterminante de l’annexe II du règlement UEREACH 113;
 b. annexe 3: il prend en considération les modifications de la «liste des substances identifiées en vue d’une inclusion dans l’annexe XIV du règlement
 (CE) no 1907/2006» mentionnée à l’art. 59, al. 1, du règlement UE-REACH;
 c. annexe 4: il prend en considération les modifications des annexes III et VII à
 XI du règlement UE-REACH.
 
-109
 110
+111
 
 Voir la note relative à l’art. 2, al. 4.
 Règlement (CE) no 440/2008 de la Commission du 30 mai 2008 établissant des méthodes
@@ -3136,10 +3139,10 @@ Conseil concernant l’enregistrement, l’évaluation et l’autorisation des s
 chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 142 du
 31.5.2008, p. 1; modifié en dernier lieu par le règlement (UE) no 900/2014, JO L 247 du
 21.8.2014, p. 1.
-111 Le manuel, 5e édition révisée, 2013, peut être consulté gratuitement sur le site de l’ONU
+112 Le manuel, 5e édition révisée, 2013, peut être consulté gratuitement sur le site de l’ONU
 à l’adresse suivante:
 www.unece.org/fileadmin/DAM/trans/danger/publi/manual/Rev5/French/ST-SG-AC1011-Rev5-FR.pdf
-112 Voir note relative à l’art. 2, al. 4.
+113 Voir note relative à l’art. 2, al. 4.
 
 43
 
@@ -3184,7 +3187,7 @@ Art. 86
 Le régime et le calcul des émoluments pour les actes administratifs auxquels les
 autorités fédérales d’exécution procèdent en vertu de la présente ordonnance sont
 régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de
-la législation sur les produits chimiques113.
+la législation sur les produits chimiques114.
 
 Chapitre 2
 Section 1
@@ -3201,7 +3204,7 @@ Tâches dévolues aux autorités cantonales d’exécution
 les préparations et les objets mis sur le marché.
 2 Dans le cadre de ces contrôles, elles vérifient:
 
-113
+114
 
 44
 
@@ -3295,7 +3298,7 @@ Art. 91
 
 Abrogation d’un autre acte
 
-L’ordonnance du 18 mai 2005 sur les produits chimiques114 est abrogée.
+L’ordonnance du 18 mai 2005 sur les produits chimiques115 est abrogée.
 Art. 92
 
 Modification d’autres actes
@@ -3310,13 +3313,13 @@ Art. 93
 1 Pour les préparations étiquetées et emballées avant l’entrée en vigueur de la pré-
 
 sente ordonnance, conformément aux art. 35 à 50 de l’ordonnance du 18 mai 2005
-sur les produits chimiques115, les dispositions transitoires suivantes s’appliquent:
+sur les produits chimiques116, les dispositions transitoires suivantes s’appliquent:
 a.
 
 elles peuvent être remises jusqu’au 31 mai 2017, si une fiche de données de
 sécurité au sens de l’art. 19 de la présente ordonnance a été établie et qu’une
 communication au sens de l’art. 48 de la présente ordonnance a été faite; s’il
-s’agit de détergents textile liquides destinés aux utilisateurs privés et conditionnés en emballages solubles, qui ne remplissent pas les exigences du règlement (UE) no 1297/2014116, ils ne peuvent être remis que jusqu’au 31 décembre 2015;
+s’agit de détergents textile liquides destinés aux utilisateurs privés et conditionnés en emballages solubles, qui ne remplissent pas les exigences du règlement (UE) no 1297/2014117, ils ne peuvent être remis que jusqu’au 31 décembre 2015;
 
 b.
 
@@ -3331,22 +3334,22 @@ l’utilisation de ces préparations.
 
 2 Les générateurs d’aérosol étiquetés et emballés avant l’entrée en vigueur de la
 
-présente ordonnance, qui ne tombent pas sous le coup de la LDAl117 et qui ne satisfont pas aux exigences des art. 9 et 11, peuvent être remis jusqu’au 31 mai 2017.
+présente ordonnance, qui ne tombent pas sous le coup de la LDAl118 et qui ne satisfont pas aux exigences des art. 9 et 11, peuvent être remis jusqu’au 31 mai 2017.
 3 Si une préparation étiquetée avant l’entrée en vigueur de la présente ordonnance,
 
 conformément aux art. 39 à 50 de l’ordonnance du 18 mai 2005 sur les produits
 chimiques dans sa version du 1er décembre 2012, est transvasée de son emballage
-114
+115
 
 [RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
 3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857]
-115 [RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
+116 [RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
 3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857]
-116 Règlement (UE) no 1297/2014 de la Commission du 5 décembre 2014 modifiant, aux fins
+117 Règlement (UE) no 1297/2014 de la Commission du 5 décembre 2014 modifiant, aux fins
 de son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008
 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à
 l’emballage des substances et des mélanges, JO L 350 du 6.12.2014, p. 1.
-117 RS 817.0
+118 RS 817.0
 
 46
 
@@ -3361,7 +3364,7 @@ emballages plus petits avec l’ancien étiquetage.
 
 d’élaborer des scénarios d’exposition pour les substances mises sur le marché en
 quantité totale de 10 à 100 tonnes par an.
-Art. 93a118
+Art. 93a119
 
 Dispositions transitoires de la modification du 31 janvier 2018
 
@@ -3382,7 +3385,7 @@ Entrée en vigueur
 Art. 94
 La présente ordonnance entre en vigueur le 1er juillet 2015.
 
-118
+119
 
 Introduit par le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
 (RO 2018 801).
@@ -3393,14 +3396,14 @@ Introduit par le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 
 
 Produits chimiques
 
-Annexe 1119
+Annexe 1120
 (art. 2, al. 4, 5 et 6)
 
 Équivalences entre les expressions et droit applicable
 1
 Les équivalences entre les expressions utilisées dans le règlement (CE) n°
-1907/2006 (règlement UE-REACH)120, le règlement (CE) n° 1272/2008 (règlement
-UE-CLP)121 et la directive 75/324/CEE122 et celles utilisées dans la présente ordonnance sont les suivantes:
+1907/2006 (règlement UE-REACH)121, le règlement (CE) n° 1272/2008 (règlement
+UE-CLP)122 et la directive 75/324/CEE123 et celles utilisées dans la présente ordonnance sont les suivantes:
 UE
 
 Suisse
@@ -3466,14 +3469,14 @@ Verbraucher
 
 private Verwenderin
 
-119
+120
 
 Mise à jour selon le ch. 3 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets
 (RO 2015 5699) et le ch. II al. 1 de l’O du 31 janv. 2018, en vigueur depuis le
 1er mars 2018 (RO 2018 801).
-120 Cf. note de bas de page relative à l’art. 2, al. 4.
 121 Cf. note de bas de page relative à l’art. 2, al. 4.
 122 Cf. note de bas de page relative à l’art. 2, al. 4.
+123 Cf. note de bas de page relative à l’art. 2, al. 4.
 
 48
 
@@ -3493,8 +3496,7 @@ c. Expressions en italien:
 Fabbricante, fornitore, importatore,
 utilizzatore a valle
 
-Fabbricante ai sensi dell’articolo 2
-capoverso 1 lettera b
+Fabbricante ai sensi dell’articolo 2 capoverso 1 lettera b
 
 Immissione sul mercato
 
@@ -3571,7 +3573,7 @@ Droit suisse
 loi fédérale du 16 décembre 2005 sur la
 directive 86/609/CEE du Conseil du
 24 novembre 1986 concernant le
-protection des animaux123
+protection des animaux124
 rapprochement des dispositions
 législatives, réglementaires et
 administratives des Etats membres
@@ -3582,7 +3584,7 @@ d’autres fins scientifiques, JO L 358 du
 ordonnance du 18 mai 2005 sur les
 règlement (UE) no 528/2012 du
 Parlement européen et du Conseil du
-produits biocides124
+produits biocides125
 22 mai 2012 concernant la mise à
 disposition sur le marché et l’utilisation
 des produits biocides, JO L 167 du
@@ -3590,7 +3592,7 @@ des produits biocides, JO L 167 du
 ordonnance du 12 mai 2010 sur les
 règlement (CE) no 1107/2009 du
 Parlement européen et du Conseil du
-produits phytosanitaires125
+produits phytosanitaires126
 21 octobre 2009 concernant la mise sur
 le marché des produits
 phytopharmaceutiques et abrogeant les
@@ -3612,7 +3614,7 @@ des agents chimiques, JO L 188 du
 
 art. 50, al. 3, de l’ordonnance du
 19 décembre 1983 sur la prévention des
-accidents126
+accidents127
 
 législation sur la protection des travailleurs
 directive 98/24/CE du Conseil du
@@ -3622,10 +3624,10 @@ contre les risques liés à des agents
 chimiques sur le lieu de travail, JO L 131
 du 5.5.1998, p. 11
 
-123
 124
 125
 126
+127
 
 50
 
@@ -3653,12 +3655,12 @@ limites nationales d’exposition
 professionnelle
 
 liste de la CNA sur les valeurs limites
-d’exposition aux postes de travail127
+d’exposition aux postes de travail128
 
 directive 89/686/CEE du Conseil, du
 ordonnance du 19 mai 2010 sur la sécurité
 21 décembre 1989, concernant le
-des produits128
+des produits129
 rapprochement des législations des États
 membres relatives aux équipements de
 protection individuelle, JO L 399 du
@@ -3670,8 +3672,8 @@ et abrogeant certaines directives,
 JO L 312 du 22.11.2008, p. 3
 
 Ordonnance du 4 décembre 2015 sur les
-déchets129 et ordonnance du 22 juin 2005
-sur les mouvements de déchets130
+déchets130 et ordonnance du 22 juin 2005
+sur les mouvements de déchets131
 
 règlement (CE) no 1005/2009 du
 Parlement européen et du Conseil du
@@ -3679,7 +3681,7 @@ Parlement européen et du Conseil du
 substances qui appauvrissent la couche
 d’ozone, JO L 286 du 31.10.2009, p. 1
 
-annexe 1.4 ORRChim131
+annexe 1.4 ORRChim132
 
 règlement (CE) no 850/2004 du
 Parlement européen et du Conseil du
@@ -3691,18 +3693,18 @@ directive 79/117/CEE, JO L 158 du
 annexes 1.1, 1.9 et 1.16 ORRChim
 
 règlement (UE) no 649/2012 du
-ordonnance PIC du 10 novembre 2004132
+ordonnance PIC du 10 novembre 2004133
 Parlement européen et du Conseil du
 4 juillet 2012 concernant les exportations
 et importations de produits chimiques
 dangereux, JO L 201 du 27.7.2012, p. 60
-127
-
 128
+
 129
 130
 131
 132
+133
 
 La liste des valeurs limites d’exposition aux postes de travail peut être téléchargée sur le
 site Internet de la CNA: www.suva.ch > Prévention > Travail > Médecine du travail >
@@ -3725,13 +3727,13 @@ Droit suisse
 
 ordonnance du 27 février 1991 sur les
 directive 2012/18/UE du Parlement
-européen et du Conseil du 4 juillet 2012 accidents majeurs133
+européen et du Conseil du 4 juillet 2012 accidents majeurs134
 concernant la maîtrise des dangers liés
 aux accidents majeurs impliquant des
 substances dangereuses, modifiant puis
 abrogeant la directive 96/82/CE du
 Conseil, JO L 197 du 24.7.2012, p. 1
-loi du 17 juin 2011 sur la métrologie134 et
+loi du 17 juin 2011 sur la métrologie135 et
 directive 80/181/CEE du Conseil, du
 20 décembre 1979, concernant le
 ordonnances y afférentes dans le domaine
@@ -3746,8 +3748,8 @@ Parlement européen et du Conseil du
 31 mars 2004 relatif aux détergents, JO L
 104 du 8.4.2004, p. 1
 
-133
 134
+135
 
 52
 
@@ -3758,8 +3760,8 @@ O sur les produits chimiques
 
 813.11
 
-Annexe 2135
-(art. 2, al. 5, 3, 6, al. 2 et 4, 14, al. 1, let. b, 20, al. 1, 43, al. 1, ainsi que 84, let. a)
+Annexe 2136
+(art. 2, al. 5, 3, 6, al. 2 et 4, 14, al. 1, let. b, 20, al. 1, 43, al. 1, et 84, let. a)
 
 Liste des exigences techniques déterminantes
 1
@@ -3767,8 +3769,8 @@ Liste des exigences techniques déterminantes
 Exigences techniques pour la classification, l’étiquetage et
 l’emballage des substances et des préparations
 
-Les annexes I à VII du règlement UE-CLP136 s’appliquent pour la classification,
-l’étiquetage et l’emballage des substances et des préparations.
+Les annexes I à VII du règlement UE-CLP137 s’appliquent à la classification, à
+l’étiquetage et à l’emballage des substances et des préparations.
 
 2
 
@@ -3778,8 +3780,6 @@ préparations
 Les essais visant à déterminer les propriétés des substances et des préparations
 doivent être réalisés:
 
-135
-
 136
 
 137
@@ -3788,38 +3788,40 @@ doivent être réalisés:
 
 139
 
+140
+
 a.
 
-selon les méthodes d’essai définies dans le règlement (CE) no 440/2008137,
+selon les méthodes d’essai définies dans le règlement (CE) no 440/2008138,
 ou
 
 b.
 
-selon les Lignes directrices de l’OCDE pour les essais de produits chimiques
-(OCDE Guidelines for the Testings of Chemicals) dans leur version du
-9 octobre 2017138, ou
+selon les Lignes directrices de l’OCDE relatives aux essais de produits chimiques (OCDE Guidelines for the Testings of Chemicals) dans leur version
+du 27 juin 2018139, ou
 
 c.
 
 selon les méthodes d’essai du manuel d’épreuves et de critères des Nations
-Unies concernant les recommandations relatives au transport des marchandises dangereuses139.
+Unies concernant les recommandations relatives au transport des marchandises dangereuses140.
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFSP du 1er nov. 2016 (RO 2016 4041).
-Mise à jour selon le ch. I de l’O de l’OFSP du 5 fév. 2018 (RO 2018 707) et le ch. II al. 1
-de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801).
+Mise à jour selon le ch. I de l’O de l’OFSP du 5 fév. 2018 (RO 2018 707), le ch. II al. 1
+de l’O du 31 janv. 2018 (RO 2018 801) et le ch. I de l’O de l’OFSP du 31 oct. 2018, en
+vigueur depuis le 1er déc. 2018 (RO 2018 4063).
 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
 modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2017/776, JO L 116 du 5.5.2017, p. 1.
+(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2018/669, JO L 115 du 4.5.2018, p. 1.
 Règlement (CE) no 440/2008 de la Commission du 30 mai 2008 établissant des méthodes
 d’essai conformément au règlement (CE) no 1907/2006 du Parlement européen et du
 Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances
 chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 142 du
 31.5.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2017/735, JO L 112 du
 28.2.2017, p. 1.
-Les lignes directrices de l’OECD pour les essais de produits chimiques peuvent être
-consultées gratuitement à l’adresse suivante: www.oecd-ilibrary.org > environment >
-Book series > oecd-guidelines-for-the-testing-of-chemicals
+Les lignes directrices de l’OECD relatives aux essais de produits chimiques peuvent être
+consultées gratuitement à l’adresse suivante: www.oecd-ilibrary.org > Browse by Theme
+> Environment > Book Series > OECD Guidelines for the Testing of Chemicals.
 Le manuel, 6e édition révisée, 2015, peut être consulté gratuitement sur le site de l’ONU à
 l’adresse suivante: www.unece.org > Our work > Transport > Dangerous Goods > Legal
 Instruments and Recommendations > un manual of tests and criteria > rev6
@@ -3835,7 +3837,7 @@ Produits chimiques
 Exigences relatives à la fiche de données de sécurité
 
 3.1 La fiche de données de sécurité doit satisfaire aux exigences de l’annexe II du
-règlement UE-REACH140.
+règlement UE-REACH141.
 3.2 Les équivalences mentionnées dans l’annexe 1, ch. 2 et 3, doivent être prises en
 considération pour les informations à fournir selon l’annexe II, rubriques 1, 7, 8, 13
 et 15, du règlement UE-REACH.
@@ -3845,27 +3847,27 @@ et 15, du règlement UE-REACH.
 Dispositions transitoires
 
 4.1 Les préparations, emballées et étiquetées avant l’entrée en vigueur de la présente ordonnance qui ne remplissent pas les exigences du règlement (UE)
-no 286/2011141 (2e adaptation du règlement UE-CLP au progrès technique [ATP]),
+no 286/2011142 (2e adaptation du règlement UE-CLP au progrès technique [ATP]),
 peuvent être remises jusqu’au 31 mai 2017.
 4.2 Les préparations, emballées et étiquetées avant l’entrée en vigueur de la présente ordonnance, qui ne remplissent pas les exigences du règlement (UE)
-no 487/2013142 [4e ATP] et de l’annexe I du règlement (UE) no 944/2013143 [5e
+no 487/2013143 [4e ATP] et de l’annexe I du règlement (UE) no 944/2013144 [5e
 ATP], peuvent être remises jusqu’au 31 mai 2017.
 
-140
+141
 
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
 que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
 dernier lieu par le règlement (UE) no 2015/830, JO L 132 du 29.5.2015, p. 8.
-141 Règlement (UE) no 286/2011 de la Commission du 10 mars 2011 modifiant, aux fins de
+142 Règlement (UE) no 286/2011 de la Commission du 10 mars 2011 modifiant, aux fins de
 son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du
 Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage
 des substances et des mélanges, version du JO L 83 du 30.3.2011, p. 1.
-142 Règlement (UE) no 487/2013 de la Commission du 8 mai 2013 modifiant, aux fins de son
+143 Règlement (UE) no 487/2013 de la Commission du 8 mai 2013 modifiant, aux fins de son
 adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des
 substances et des mélanges, version du JO L 149 du 1.6.2013, p. 1.
-143 Règlement (UE) no 944/2013 de la Commission du 2 octobre 2013 modifiant, aux fins de
+144 Règlement (UE) no 944/2013 de la Commission du 2 octobre 2013 modifiant, aux fins de
 son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du
 Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage
 des substances et des mélanges, version du JO L 261 du 3.10.2013, p. 1.
@@ -3880,7 +3882,7 @@ O sur les produits chimiques
 
 Dispositions transitoires de la modification du 2 novembre 2015
 
-5.1 Les substances qui sont listées dans le règlement (UE) 2015/1221144 (7e ATP),
+5.1 Les substances qui sont listées dans le règlement (UE) 2015/1221145 (7e ATP),
 ainsi que les préparations qui en contiennent, dont la classification et l’étiquetage ne
 remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au
 31 décembre 2016.
@@ -3894,9 +3896,9 @@ règlement UE-REACH doit être établie au plus tard d’ici au 1er juin 2017.
 Dispositions transitoires de la modification du 1er novembre 2016
 
 6.1 Les substances et les préparations, emballées et étiquetées avant le 31 janvier
-2018, qui ne remplissent pas les exigences du règlement (UE) 2016/918145 [8e ATP],
+2018, qui ne remplissent pas les exigences du règlement (UE) 2016/918146 [8e ATP],
 peuvent être remises jusqu’au 31 janvier 2020.
-6.2 Les substances qui sont listées dans le règlement (UE) 2016/1179146 [9e ATP],
+6.2 Les substances qui sont listées dans le règlement (UE) 2016/1179147 [9e ATP],
 ainsi que les préparations qui en contiennent, dont la classification et l’étiquetage ne
 remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au
 28 février 2018.
@@ -3906,24 +3908,24 @@ remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au
 Disposition transitoire de la modification du 5 février 2018
 
 Les substances nouvellement classées ou nouvellement listées à l’annexe VI du
-règlement UE-CLP par le règlement (UE) 2017/776147 (10e ATP), ainsi que les
+règlement UE-CLP par le règlement (UE) 2017/776148 (10e ATP), ainsi que les
 préparations qui en contiennent, dont la classification et l’étiquetage ne remplissent
 pas les exigences dudit règlement, peuvent être remises jusqu’au 30 novembre 2018.
 
-144
+145
 
 Règlement (UE) 2015/1221 de la Commission du 24 juillet 2015 modifiant le règlement
 (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à
 l’étiquetage et à l’emballage des substances et des mélanges aux fins de son adaptation au
 progrès scientifique et technique, version du JO L 197 du 25.7.2015, p. 10.
-145 Règlement (UE) 2016/918 de la Commission du 19 mai 2016 modifiant, aux fins de son
+146 Règlement (UE) 2016/918 de la Commission du 19 mai 2016 modifiant, aux fins de son
 adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des
 substances et des mélanges, JO L 156 du 14.6.2016, p. 1.
-146 Règlement (UE) 2016/1179 de la Commission du 19 juillet 2016 modifiant, aux fins de
+147 Règlement (UE) 2016/1179 de la Commission du 19 juillet 2016 modifiant, aux fins de
 son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du
 Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage
 des substances et des mélanges, JO L 195 du 20.7.2016, p. 11.
-147 Règlement (UE) 2017/776 de la Commission du 4 mai 2017 modifiant, aux fins de son
+148 Règlement (UE) 2017/776 de la Commission du 4 mai 2017 modifiant, aux fins de son
 adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des
 substances et des mélanges, JO L 116 du 5.5.2017, p. 1.
 
@@ -3931,31 +3933,53 @@ substances et des mélanges, JO L 116 du 5.5.2017, p. 1.
 
 813.11
 
+8
+
 Produits chimiques
 
-Annexe 3148
-(art. 70, al. 1, et 84, let. b)
+Disposition transitoire de la modification du 31 octobre 2018
 
-Liste des substances extrêmement préoccupantes («liste des
-substances candidates»)149
+En ce qui concerne les substances et préparations dont le nom doit être indiqué sur
+l’étiquette conformément à l’art. 18, par. 2 et 3, du règlement UE-CLP (art. 10, al. 1,
+let. a), les noms qui diffèrent des noms officiels figurant dans le règlement (UE)
+2018/669149 (11e ATP) inclus dans l’annexe VI du règlement UE-CLP peuvent être
+utilisés jusqu’au 31 mai 2020.
 
-148
-
-Nouvelle teneur selon le ch. II al. 2 de l’O du 31 janv. 2018, en vigueur depuis le 1er mars
-2018 (RO 2018 801).
-149 La liste des substances candidates n’est pas publiée dans le RO. Elle peut être consultée
-gratuitement à l’adresse www.organedenotification.admin.ch > Thèmes > Législation sur
-les produits chimiques et guides d’application > Législation sur les produits chimiques >
-Ordonnance sur les produits chimiques.
-Elle est applicable dans sa teneur du 1er mars 2018 et contient 174 substances.
+149
 
 56
+
+Règlement (UE) 2018/669 de la Commission du 16 avril 2018 modifiant aux fins de son
+adaptation au progrès technique et scientifique le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des
+substances et des mélanges, version du JO L 115 du 4.5.2018, p. 1.
 
 813.11
 
 O sur les produits chimiques
 
-Annexe 4150
+Annexe 3150
+(art. 70, al. 1, et 84, let. b)
+
+Liste des substances extrêmement préoccupantes («liste des
+substances candidates»)151
+
+150
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 31 oct. 2018, en vigueur depuis le
+1er déc. 2018 (RO 2018 4063).
+151 La liste des substances candidates n’est pas publiée dans le RO. Elle peut être consultée
+gratuitement à l’adresse www.organedenotification.admin.ch > Thèmes > Législation sur
+les produits chimiques et guides d’application > Législation sur les produits chimiques >
+Ordonnance sur les produits chimiques.
+Elle est applicable dans sa teneur du 1er mars 2018 et contient 174 substances.
+
+57
+
+813.11
+
+Produits chimiques
+
+Annexe 4152
 (art. 2, al. 5, 26, al. 2, 27, al. 2, let. b, 47, al. 1, et 84, let. c)
 
 Dossier technique
@@ -4015,28 +4039,29 @@ Identification de la substance
 Il y a lieu de fournir les informations suivantes sur la substance:
 a.
 
-les données conformément à l’annexe VI, section 2, du règlement UEREACH151;
+152
 
-150
+les données conformément à l’annexe VI, section 2, du règlement UEREACH153;
 
 Mise à jour selon le ch. I al. 2 de l’O de l’OFSP du 1er nov. 2016 (RO 2016 4041) et le
 ch. I de l’O de l’OFSP du 5 fév. 2018 (RO 2018 707) et le ch. II al. 1 de l’O du
 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801).
-151 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
+153 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
 que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le Règlement (CEE) no 793/93 du Conseil et le Règlement (CE) no 1488/94 de la Commission
 ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
 dernier lieu par le règlement (UE) 2017/706, JO L 104 du 20.4.2017, p. 8.
 
-57
+58
 
-813.11
+O sur les produits chimiques
+
 b.
 
 4
 
-Produits chimiques
+813.11
 
 pour les nanomatériaux: les données relatives à la composition et le cas
 échéant, au revêtement de surface et à la fonctionnalisation de surface.
@@ -4079,7 +4104,7 @@ Il y a lieu d’indiquer:
 a.
 
 la classification de la substance conformément à l’art. 6, al. 1, pour toutes les
-classes et catégories de danger du règlement UE-CLP152; si aucune classification n’est donnée pour une classe de danger ou une différenciation d’une
+classes et catégories de danger du règlement UE-CLP154; si aucune classification n’est donnée pour une classe de danger ou une différenciation d’une
 classe de danger, il convient d’en indiquer les raisons;
 
 b.
@@ -4099,9 +4124,7 @@ Il y a lieu d’indiquer les informations suivantes, qui doivent être cohérent
 celles figurant sur la fiche de données de sécurité, dans le cas où celle-ci est requise
 selon l’art. 19:
 
-152
-
-58
+154
 
 a.
 
@@ -4122,9 +4145,11 @@ manipulation et stockage (ch. 7 de la fiche de données de sécurité);
 
 Voir note relative à l’annexe 2, ch. 1.
 
-O sur les produits chimiques
+59
 
 813.11
+
+Produits chimiques
 
 e.
 
@@ -4180,6 +4205,8 @@ Informations sur les propriétés physico-chimiques
 Il y a lieu de fournir les informations suivantes:
 a.
 
+60
+
 pour les quantités déterminantes selon l’art. 25 égales ou supérieures à 1
 tonne par année:
 1. des résumés d’essais consistants relatifs aux informations mentionnées
@@ -4188,14 +4215,13 @@ tonne par année:
 moyenne, ainsi que, lorsque ces informations sont disponibles, la distribution granulométrique, la surface spécifique en volume et l’état
 d’agrégation;
 
-59
+O sur les produits chimiques
 
-813.11
 b.
 
 9
 
-Produits chimiques
+813.11
 
 pour les quantités déterminantes selon l’art. 25 égales ou supérieures à 100
 tonnes par année: en sus des informations exigées à la let. a, les résumés
@@ -4265,11 +4291,13 @@ Possibilité de renoncer à certains essais
 Il est possible de renoncer à certains essais mentionnées aux ch. 8 à 10 lorsque, en
 application des critères établis à l’annexe XI du règlement UE-REACH:
 
-60
-
-O sur les produits chimiques
+61
 
 813.11
+
+62
+
+Produits chimiques
 
 a.
 
@@ -4283,13 +4311,11 @@ c.
 
 l’évaluation de l’exposition permet de renoncer à certains essais.
 
-61
-
 813.11
 
-Produits chimiques
+O sur les produits chimiques
 
-Annexe 5153
+Annexe 5155
 (art. 61)
 
 Substances et préparations des groupes 1 et 2
@@ -4297,9 +4323,9 @@ Substances et préparations des groupes 1 et 2
 1.1
 
 Substances et préparations étiquetées selon le règlement
-UE-CLP154
+UE-CLP156
 Groupe 1
-H300155: Mortel en cas d’ingestion, ou
+H300157: Mortel en cas d’ingestion, ou
 
 a.
 
@@ -4313,7 +4339,7 @@ b.
 
 c.
 
-Substances et préparations selon l’annexe 1.10 ORRChim156 étiquetées avec:
+Substances et préparations selon l’annexe 1.10 ORRChim158 étiquetées avec:
 H340: Peut induire des anomalies génétiques, ou
 H350: Peut provoquer le cancer (par inhalation), ou
 H360: Peut nuire à la fertilité ou au fœtus
@@ -4339,19 +4365,19 @@ suite d’expositions répétées ou d’une exposition prolongée.
 
 en relation avec
 
-153
+155
 
 Mise à jour selon le ch. II al. 1 de l’O du 31 janv. 2018, en vigueur depuis le
 1er mars 2018 (RO 2018 801).
-154 Voir note relative à l’art. 2, al. 4.
-155 Le numéro de la phrase H n’a pas besoin de figurer sur l’étiquette.
-156 RS 814.81
+156 Voir note relative à l’art. 2, al. 4.
+157 Le numéro de la phrase H n’a pas besoin de figurer sur l’étiquette.
+158 RS 814.81
 
-62
+63
 
 813.11
 
-O sur les produits chimiques
+Produits chimiques
 
 H314: Provoque des brûlures de la peau et des lésions
 oculaires graves.
@@ -4394,7 +4420,7 @@ toxique.
 Substances et préparations qui ne sont pas encore étiquetées
 selon le règlement UE-CLP
 Groupe 1
-R28157: Très toxique en cas d’ingestion, ou
+R28159: Très toxique en cas d’ingestion, ou
 
 a.
 
@@ -4406,17 +4432,17 @@ combinaison des phrases R ci-dessus.
 
 b.
 
-157
+159
+
+64
 
 Le numéro de la phrase R n’a pas besoin de figurer sur l’étiquette.
 
-63
-
 813.11
 
-c.
+O sur les produits chimiques
 
-Produits chimiques
+c.
 
 Substances et préparations selon l’annexe 1.10 ORRChim étiquetées avec:
 R46: Peut provoquer des altérations génétiques héréditaires,
@@ -4477,25 +4503,20 @@ R29: Au contact de l’eau, dégage des gaz toxiques, ou
 R31: Au contact d’un acide, dégage un gaz toxique, ou
 R32: Au contact d’un acide, dégage un gaz très toxique.
 
-64
-
-O sur les produits chimiques
-
-813.11
-Annexe 6
-(art. 92)
-
-Modification d’autres actes
-…158
-
-158
-
-Les mod. peuvent être consultées au RO 2015 1903.
-
 65
 
 813.11
 
+Produits chimiques
+
+Annexe 6
+(art. 92)
+
+Modification d’autres actes
+…160
+
+160
+
 66
 
-Produits chimiques
+Les mod. peuvent être consultées au RO 2015 1903.
