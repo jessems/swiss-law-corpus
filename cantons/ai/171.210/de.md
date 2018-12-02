@@ -3,17 +3,19 @@ jurisdiction: "AI"
 number: "171.210"
 title: "Geschäftsreglement des Grossen Rates"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/171.210/versions/1141/show_as_json"
+version: "2018-12-03"
+source: "https://ai.clex.ch/api/de/texts_of_law/171.210/versions/2266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1179"
 format: "lexwork"
 ---
 
 171.210
 
-Geschäftsreglement des Grossen Rates
+Geschäftsreglement des Grossen Rates \*
 
-vom 21.11.1994 (Stand 01.12.2014)
+(GrGR)
+
+vom 21.11.1994 (Stand 03.12.2018)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -23,31 +25,47 @@ beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
-###### Art. 1 Zweck \*
+###### Art. 1 Sachliche Geltung \*
 
-<sup>1</sup> Das Geschäftsreglement regelt die Arbeitsweise und Befugnisse des Grossen Rates und der Ratsmitglieder.
+<sup>1</sup> Das Geschäftsreglement regelt die Arbeitsweise, die Organisation und die Befugnisse des Grossen Rates. \*
+
+<sup>2</sup> Für Verfahren, in denen der Grosse Rat Verfügungen erlässt oder Rechtsmittelentscheide fällt, gelten die Vorgaben für das Verwaltungsverfahren. \*
 
 ###### Art. 2 \* Parlamentarische Immunität
 
 <sup>1</sup> Die parlamentarische Immunität richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung (EG StPO).
 
+###### Art. 2a \* Ausstand
+
+<sup>1</sup> Grossräte treten im Grossen Rat und in Kommissionen in den Ausstand, wenn sie selber oder eine ihnen besonders nahestehende Person an einem Geschäft, das nicht an einen generellen Adressatenkreis gerichtet ist, ein unmittelbares persönliches Interesse haben.
+
+<sup>2</sup> Als besonders nahestehende Personen gelten Ehegatten, eingetragene Partner oder Partnerinnen, Eltern oder Nachkommen sowie in der Regel die im gleichen Haushalt lebenden weiteren Personen.
+
+<sup>3</sup> Kein Ausstandsgrund besteht bei Wahlen durch den Grossen Rat oder eine Kommission.
+
+<sup>4</sup> In Zweifelsfällen entscheidet der Grosse Rat oder die Kommission nach Anhörung des Betroffenen und unter dessen Ausschluss endgültig.
+
+<sup>5</sup> Die Mitglieder der Standeskommission beachten den Ausstand im Grossen Rat und in Kommissionen in gleicher Weise.
+
 # 2. Organisation
 
-###### Art. 3 \* Präsident
+###### Art. 3 \* Präsidium \*
 
 <sup>1</sup> Der Präsident[^1] leitet die Geschäfte des Grossen Rates und dessen Büros. Er nimmt insbesondere folgende Aufgaben wahr:
 
 - a) Er leitet die Verhandlungen des Grossen Rates und des Büros.
-- b) Er übt die Sitzungspolizei aus und entscheidet über die Erstellung von Fotografien, Film- und Tonbandaufnahmen.
+- b) \* Er sorgt für einen störungsfreien Ablauf der Sitzungen und entscheidet über die Erstellung von Fotografien, Film- und Tonaufnahmen.
 - c) Er unterzeichnet die vom Grossen Rat oder vom Büro ausgehenden Schriftstücke zusammen mit dem Ratschreiber.
 
 <sup>2</sup> Der Präsident stimmt und wählt mit Ausnahme der Stichentscheide nicht mit.
 
-<sup>3</sup> Im Falle der Verhinderung wird der Präsident durch den Vizepräsidenten vertreten. Ist auch dieser verhindert, so amten in der Reihenfolge:
+<sup>3</sup> Im Falle der Verhinderung des Präsidenten amten die Büromitglieder nach ihrer Rangordnung als Vertreter. Kann die Vertretung im Rahmen dieser Regelung nicht gestellt werden, wird ein Tagespräsident gewählt. \*
 
-- a) die Mitglieder des Büros nach ihrer Rangordnung,
-- b) die Grossräte, die Ratspräsidenten waren, der zuletzt Zurückgetretene als erster,
-- c) das älteste der anwesenden Mitglieder des Grossen Rates.
+- a) \* …
+- b) \* …
+- c) \* …
+
+<sup>4</sup> Der Präsident und der Vizepräsident des Grossen Rates dürfen nicht zugleich Präsident einer Aufsichtskommission oder einer vorberatenden Kommission sein. \*
 
 ###### Art. 4 \* Büro des Grossen Rates
 
@@ -77,7 +95,7 @@ beschliesst:
 
 ###### Art. 6 \* Erste Sitzung der Amtsperiode
 
-<sup>1</sup> Die Standeskommission beruft unter Festlegung der Geschäftsordnung zur ersten Sitzung einer neuen Amtsperiode ein.
+<sup>1</sup> Die Standeskommission beruft zur ersten Sitzung einer neuen Amtsperiode ein. \*
 
 <sup>2</sup> Bis zur Wahl des Präsidenten wird die Sitzung vom ältesten anwesenden Mitglied des Grossen Rates geleitet. Der Präsident nimmt anschliessend die Wahl der weiteren Mitglieder des Büros vor.
 
@@ -85,7 +103,7 @@ beschliesst:
 
 <sup>1</sup> Zur ersten Sitzung eines neuen Amtsjahres wird der Grosse Rat durch das Büro eingeladen.
 
-<sup>2</sup> Die Sitzung wird bis zur Wahl des Präsidenten durch den abtretenden Präsidenten geleitet. Ist dies nicht möglich, gelangt die Stellvertretungsregel nach Art. 3 zur Anwendung.
+<sup>2</sup> Die Sitzung wird bis zur Wahl des Präsidenten durch den abtretenden Präsidenten geleitet. \*
 
 ###### Art. 8 \* Konstituierung des Büros
 
@@ -107,7 +125,7 @@ beschliesst:
 
 ###### Art. 11 \* Geschäfte
 
-<sup>1</sup> Die Geschäfte der Standeskommission, die an das Büro zur Behandlung im Gros-sen Rat weitergeleitet werden, sind allen Mitgliedern des Grossen Rates zuzustellen und der Öffentlichkeit bereitzustellen.
+<sup>1</sup> Die Geschäfte der Standeskommission, die an das Büro zur Behandlung im Grossen Rat weitergeleitet werden, sind allen Mitgliedern des Grossen Rates zuzustellen und der Öffentlichkeit bereitzustellen.
 
 <sup>2</sup> Geschäfte, für die Geheimhaltung gilt oder für welche das Büro dem Grossen Rat Geheimhaltung beantragt, werden der Öffentlichkeit nur im Rahmen der Vorgaben des Büros bereitgestellt. Das Büro kann auf eine Bereitstellung ganz verzichten.
 
@@ -131,9 +149,11 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Rates haben in schicklicher Kleidung zu erscheinen.
 
-###### Art. 16 \* Dienste
+###### Art. 16 \* Protokoll- und Weibeldienst \*
 
 <sup>1</sup> Die Ratskanzlei besorgt den Protokoll- und Weibeldienst.
+
+<sup>2</sup> Die schriftlichen Protokolle sind dem Grossen Rat in der Regel an der nächsten Sitzung zur Genehmigung zu unterbreiten. \*
 
 ###### Art. 17 \* Öffentlichkeit
 
@@ -143,11 +163,11 @@ beschliesst:
 
 ###### Art. 18 \* Eintreten
 
-<sup>1</sup> Zu Beginn der Beratung findet in der Regel eine Eintretensdebatte statt, in welcher der Reihe nach der Präsident der antragstellenden Kommission, die übrigen Mitglieder der Kommission, die Mitglieder des Rates, der zuständige Departementsvorsteher und die übrigen Mitglieder der Standeskommission das Wort erhalten.
+<sup>1</sup> Zu Beginn der Beratung findet in der Regel eine Eintretensdebatte statt, in welcher der Reihe nach der Präsident der zuständigen Kommission, die übrigen Mitglieder der Kommission, die Mitglieder des Rates, der zuständige Departementsvorsteher und die übrigen Mitglieder der Standeskommission das Wort erhalten. \*
 
-<sup>2</sup> Ist keine vorberatende Kommission bestellt worden, wird das Geschäft von dem von der Standeskommission bezeichneten Mitglied erläutert.
+<sup>2</sup> Geschäfte, die nicht in einer Kommission vorberaten oder vorbereitet wurden, und von der Standeskommission überwiesene Berichte werden vom zuständigen Departementsvorsteher erläutert. Hierauf erhalten die übrigen Mitglieder der Standeskommission, danach der Präsident der zuständigen Kommission, die übrigen Mitglieder der Kommission und die übrigen Mitglieder des Rates das Wort. \*
 
-<sup>3</sup> Eintreten ist obligatorisch bei Einzelinitiativen, beim Voranschlag, bei der Staatsrechnung, bei Berichten und bei der Festsetzung der Landsgemeindeordnung.
+<sup>3</sup> Eintreten ist obligatorisch bei Initiativen, beim Budget, bei der Staatsrechnung, bei Berichten und bei der Festsetzung der Landsgemeindeordnung. \*
 
 ###### Art. 19 \* Detailberatung und Rückweisung
 
@@ -156,6 +176,12 @@ beschliesst:
 <sup>2</sup> Das Geschäft kann artikelweise, abschnittweise oder in seiner Gesamtheit beraten werden.
 
 <sup>3</sup> Ein Geschäft kann in der Detailberatung zurückgewiesen werden. Die Rückweisung ist mit einem Auftrag zu verbinden.
+
+###### Art. 19a \* Änderungsanträge
+
+<sup>1</sup> Änderungsanträge für die Detailberatung sollen nach Möglichkeit vor Sitzungsbeginn schriftlich und ausformuliert eingereicht werden. Der Antrag gilt formell als gestellt, wenn er während der Detailberatung mündlich vorgebracht wird.
+
+<sup>2</sup> Der Präsident kann bei mündlich vorgebrachten Anträgen eine schriftliche Formulierung verlangen.
 
 ###### Art. 20 \* Ordnungsanträge
 
@@ -171,7 +197,7 @@ beschliesst:
 
 ###### Art. 22 \* Zweite Lesung
 
-<sup>1</sup> Schreibt die Verfassung nicht eine zweite Lesung vor, kann der Rat auf eine solche verzichten.
+<sup>1</sup> Schreibt die Verfassung keine zweite Lesung vor, ist der Grosse Rat frei, ob er ein Geschäft einer oder mehreren Lesungen unterzieht. \*
 
 ###### Art. 23 \* …
 
@@ -189,7 +215,7 @@ beschliesst:
 
 <sup>1</sup> Mit der Anfrage kann jedes Ratsmitglied unter dem Geschäft "Allfälliges" Auskunft über eine Angelegenheit des Kantons verlangen.
 
-<sup>2</sup> Die Standeskommission kann zur Anfrage sofort oder an einer späteren Session Stellung nehmen.
+<sup>2</sup> Die Standeskommission kann zur Anfrage sofort oder an einer späteren Sitzung Stellung nehmen. \*
 
 # 7. Abstimmungen
 
@@ -201,21 +227,21 @@ beschliesst:
 
 ###### Art. 27 \* Gesamtabstimmung
 
-<sup>1</sup> Nach erfolgter Detailberatung ist eine Gesamtabstimmung durchzuführen.
+<sup>1</sup> Wird keine weitere Lesung mehr durchgeführt, ist nach erfolgter Detailberatung eine Gesamtabstimmung durchzuführen. \*
 
-<sup>2</sup> Das Ergebnis der Abstimmung, mit der ein Geschäft an die Landsgemeinde überwiesen wird, ist im Mandat vollständig anzugeben.
+<sup>2</sup> Das Ergebnis der Abstimmung, mit der ein Geschäft an die Landsgemeinde überwiesen wird, ist im Landsgemeindemandat vollständig anzugeben. \*
 
 ###### Art. 28 Mehrheit
 
-<sup>1</sup> Soweit die Verfassung oder diese Verordnung nichts anderes vorschreiben, gilt für die Annahme eines Antrags oder einer Vorlage das relative Mehr. \*
+<sup>1</sup> Soweit die Verfassung oder dieses Reglement nichts anderes vorschreiben, ist ein Antrag, ein Auftrag oder eine Vorlage angenommen, wenn die Mehrheit der Stimmenden dafür ist. \*
 
 <sup>2</sup> Abstimmungen erfolgen mit offenem Handmehr, soweit der Rat nicht geheime Abstimmung beschliesst.
 
-<sup>3</sup> Bei offensichtlichem Mehr kann der Präsident auf die Auszählung der Stimmen verzichten, es sei denn, ein Ratsmitglied verlange die Auszählung oder das Resultat werde für das Landsgemeindemandat gebraucht. \*
+<sup>3</sup> Bei offensichtlichem Mehr kann der Präsident auf die Auszählung der Stimmen verzichten, es sei denn, ein Ratsmitglied verlange die Auszählung oder das Resultat werde für das Landsgemeindemandat benötigt. \*
 
 <sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung gibt der Präsident den Stichentscheid, der nicht zu begründen ist.
 
-<sup>5</sup> Abstimmungen mit Namensaufruf finden nicht statt.
+<sup>5</sup> … \*
 
 # 8. Wahlen und Demissionen
 
@@ -223,47 +249,69 @@ beschliesst:
 
 <sup>1</sup> Wahlen erfolgen mit offenem Handmehr, soweit der Rat nicht geheime Wahl beschliesst.
 
-<sup>2</sup> Gewählt ist, wer das absolute Mehr auf sich vereinigt.
+<sup>2</sup> Ein Kandidat ist sofort gewählt, wenn mehr als die Hälfte der stimmberechtigten Anwesenden für ihn gestimmt hat. \*
 
-<sup>3</sup> Erhält kein Kandidat das absolute Mehr, werden pro Wahlgang einer oder mehrere Kandidaten aus dem Wahlverfahren entlassen, bis noch zwei Kandidaten zur Wahl stehen. Im Wahlgang zwischen diesen beiden gilt das relative Mehr; nach zweimaliger Stimmengleichheit gibt der Präsident den Stichentscheid, der nicht zu begründen ist.
+<sup>3</sup> Stehen mehr als zwei Kandidaten zur Wahl, werden pro Wahlgang ein Kandidat oder mehrere Kandidaten aus dem Wahlverfahren entlassen, bis noch zwei Kandidaten zur Wahl stehen. \*
+
+<sup>4</sup> In Wahlgängen mit zwei oder einem Kandidaten ist gewählt, wer die Mehrheit der abgegebenen Stimmen erhält. \*
+
+<sup>5</sup> Ergibt sich zweimal nacheinander Stimmengleichheit, entscheidet das durch den Präsidenten zu ziehende Los. \*
 
 ###### Art. 30 \* Demissionen
 
 <sup>1</sup> Die Demission aus einer vom Grossen Rat gewählten Kommission ist dem Präsidenten des Grossen Rates bis 10. Mai des jeweiligen Amtsjahres bekanntzugeben.
 
+<sup>2</sup> Wird ein Mitglied der Staatswirtschaftlichen Kommission oder einer vorberatenden Kommission zusätzlich in eine weitere dieser Kommissionen gewählt, kann es unmittelbar nach der Wahl den Rücktritt aus der bisherigen Kommission erklären. \*
+
 # 9. Kommissionen
 
-###### Art. 31 \* Aufsichtskommissionen
+###### Art. 31 \* Staatswirtschaftliche Kommission \*
 
-<sup>1</sup> Der Grosse Rat bestellt die Mitglieder
+<sup>1</sup> Der Grosse Rat wählt aus seiner Mitte für jeweils ein Jahr die Staatswirtschaftliche Kommission mit einem Präsidenten und sieben Mitgliedern. \*
 
-- a) der Staatswirtschaftlichen Kommission (StwK) für jeweils ein Jahr;
-- b) der Kontrollkommission der Kantonalbank für jeweils vier Jahre.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Die Staatswirtschaftliche Kommission besteht aus dem Präsidenten und sieben Mitgliedern. Alle müssen Mitglieder des Grossen Rates sein. Sie prüft die Geschäfts- und Rechnungsführung der kantonalen Verwaltungen mit Ausnahme der Kantonalbank und der Ausgleichskasse. Die Einzelheiten werden in einem gesonderten Reglement festgelegt.
+<sup>2</sup> Die Kommission prüft die Geschäfts- und Rechnungsführung der kantonalen Verwaltung. Nicht geprüft werden die Kantonalbank und die Ausgleichskasse. \*
 
-<sup>3</sup> Die Kontrollkommission der Kantonalbank besteht aus drei Mitgliedern, wovon mindestens zwei Mitglieder des Grossen Rates sind. Sie erfüllt die in der Gesetzgebung über die Kantonalbank enthaltenen Aufgaben.
+<sup>3</sup> Die Einzelheiten zu den Aufgaben und Kompetenzen der Staatswirtschaftlichen Kommission werden auf dem Verordnungsweg geregelt. \*
 
 ###### Art. 32 \* Vorberatende Kommissionen
 
-<sup>1</sup> Der Rat wählt aus seiner Mitte für jeweils ein Jahr ständige vorberatende Kommissionen, die höchstens acht Mitglieder umfassen, denen die Vorberatung von Geschäften zugewiesen werden kann. \*
+<sup>1</sup> Der Grosse Rat wählt aus seiner Mitte für jeweils ein Jahr als ständige vorberatende Kommissionen mit je höchstens acht Mitgliedern: \*
 
-<sup>2</sup> Der Präsident und der Vizepräsident des Grossen Rates können nicht gleichzeitig Präsident einer vorberatenden Kommission sein.
+- a) \* Kommission für Wirtschaft (WiKo) für Geschäfte des Finanzdepartementes, des Volkswirtschaftsdepartementes sowie des Land- und Forstwirtschaftsdepartementes;
+- b) \* Kommission für Soziales, Gesundheit, Erziehung, Bildung (SoKo) für Geschäfte des Erziehungsdepartementes sowie des Gesundheits- und Sozialdepartementes;
+- c) \* Kommission für öffentliche Bauten, Verkehr, Energie, Raumplanung, Umwelt (BauKo) für Geschäfte des Bau- und Umweltdepartementes;
+- d) \* Kommission für Recht und Sicherheit (ReKo) für Geschäfte des Justiz-, Polizei- und Militärdepartementes.
 
-<sup>3</sup> Der Aufgabenbereich der ständigen Kommissionen ist in der Regel: \*
+<sup>2</sup> Der Grosse Rat und bei Dringlichkeit auch das Büro können in Einzelfällen ad hoc vorberatende Kommissionen einsetzen. \*
 
-- a) Kommission für Wirtschaft (WiKo): Geschäfte des Finanzdepartementes, des Volkswirtschaftsdepartementes sowie des Land- und Forstwirtschaftsdepartementes;
-- b) Kommission für Soziales, Gesundheit, Erziehung, Bildung (SoKo): Geschäfte des Erziehungsdepartementes sowie des Gesundheits- und Sozialdepartementes;
-- c) Kommission für öffentliche Bauten, Verkehr, Energie, Raumplanung, Umwelt (BauKo): Geschäfte des Bau- und Umweltdepartementes;
-- d) Kommission für Recht und Sicherheit (ReKo): Geschäfte des Justiz-, Polizei- und Militärdepartementes.
+<sup>3</sup> … \*
 
-<sup>4</sup> Das Büro und der Grosse Rat können auch ad hoc vorberatende Kommissionen einsetzen. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Das Büro kann die Vorberatung von Geschäften einer vorberatenden Kommission übertragen. Überweist es ein Geschäft ohne Kommissionsvorberatung an den Grossen Rat, kann dieser von sich aus die Beratung aussetzen und die Vorberatung durch eine Kommission beschliessen. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> In der Regel nimmt der zuständige Vertreter der Standeskommission, mit beratender Stimme und Antragsrecht, an den Sitzungen der vorberatenden Kommissionen teil.
+<sup>6</sup> … \*
 
-<sup>7</sup> Die Kommissionen können unter dem Vorbehalt der entsprechenden Kostengutsprache durch das Büro Experten beiziehen.
+<sup>7</sup> … \*
+
+###### Art. 32a \* Zuweisung
+
+<sup>1</sup> Das Büro kann Geschäfte einer vorberatenden Kommission zuweisen.
+
+<sup>2</sup> Bei nicht zugewiesenen Geschäften kann der Grosse Rat nachträglich eine Vorberatung verlangen, gegebenenfalls unter Aussetzung der Beratung.
+
+<sup>3</sup> Geschäfte, die kein spezifisches Departement oder die mehrere Departemente betreffen, kann das Büro nach eigenem Ermessen einer bestehenden vorberatenden Kommission zuweisen.
+
+<sup>4</sup> Das Büro kann bei einer Zuweisung bestimmen, dass eine weitere Kommission mitwirkt, und festlegen, wer das Geschäft im Grossen Rat vertritt.
+
+###### Art. 32b \* Vorberatung
+
+<sup>1</sup> Die Kommissionen beraten die ihnen zugewiesenen Geschäfte vor. Sie können hierfür Experten beiziehen.
+
+<sup>2</sup> In der Regel nehmen die zuständigen Vertreter der Standeskommission mit beratender Stimme an den Sitzungen der vorberatenden Kommissionen teil.
 
 ###### Art. 33 \* Wiederwahl und Ausscheiden
 
@@ -276,6 +324,26 @@ beschliesst:
 <sup>1</sup> Der Grosse Rat wählt jene kantonalen Kommissionen, deren Bestellung ihm durch die Gesetzgebung übertragen ist.
 
 <sup>2</sup> Wiederwahlen sind möglich. \*
+
+###### Art. 34a \* Ergänzungswahlen
+
+<sup>1</sup> Ergänzungswahlen werden in der Regel an der nächsten Sitzung vorgenommen.
+
+<sup>2</sup> In begründeten Fällen kann davon abgewichen oder auf eine Ergänzung verzichtet werden.
+
+###### Art. 34b \* Kommissionsgeheimnis
+
+<sup>1</sup> Die Beratungen im Büro des Grossen Rates, in der Staatswirtschaftlichen Kommission und in den vorberatenden Kommissionen sind geheim.
+
+<sup>2</sup> Unter Vorbehalt abweichender Beschlüsse durch die Kommission dürfen nach Abschluss der Beratung eines Geschäfts die gefassten Beschlüsse und die Argumente zur weiteren politischen Meinungsbildung in den politischen Verbänden diskutiert werden. Nicht bekannt gegeben werden dürfen die Urheber der Meinungen und die einzelnen Stimmabgaben sowie weitere Belange, die ihrer Natur nach geheim sind.
+
+<sup>3</sup> Über eine Information der Öffentlichkeit entscheidet die Kommission.
+
+<sup>4</sup> Die Geheimhaltung in den übrigen vom Grossen Rat zu wählenden kantonalen Kommissionen richtet sich nach dem für sie geltenden Recht.
+
+###### Art. 34c \* Konstituierung der Kommissionen
+
+<sup>1</sup> Die Kommissionen konstituieren sich im Rahmen der gesetzlichen Vorgaben selber.
 
 # 10. Inkrafttreten
 
@@ -337,22 +405,90 @@ cGS -
 | 18.06.2012 | 18.06.2012 | Art. 33 | geändert | - |
 | 18.06.2012 | 18.06.2012 | Art. 34 Abs. 2 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 03.12.2018 | 03.12.2018 | Erlasstitel | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 1 | Titel geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 1 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 1 Abs. 2 | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 2a | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 | Titel geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 Abs. 1, b) | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 Abs. 3 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 Abs. 3, a) | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 Abs. 3, b) | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 Abs. 3, c) | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 3 Abs. 4 | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 6 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 7 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 16 | Titel geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 16 Abs. 2 | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 18 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 18 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 18 Abs. 3 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 19a | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 22 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 25 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 27 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 27 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 28 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 28 Abs. 3 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 28 Abs. 5 | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 29 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 29 Abs. 3 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 29 Abs. 4 | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 29 Abs. 5 | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 30 Abs. 2 | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 31 | Titel geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 31 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 31 Abs. 1, a) | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 31 Abs. 1, b) | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 31 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 31 Abs. 3 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 1 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 1, a) | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 1, b) | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 1, c) | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 1, d) | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 2 | geändert | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 3 | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 4 | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 5 | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 6 | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32 Abs. 7 | aufgehoben | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32a | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 32b | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 34a | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 34b | eingefügt | -- |
+| 03.12.2018 | 03.12.2018 | Art. 34c | eingefügt | -- |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.1994 | 30.04.1995 | Erstfassung | - |
+| Erlasstitel | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 1 | 18.06.2012 | 18.06.2012 | Titel geändert | - |
+| Art. 1 | 03.12.2018 | 03.12.2018 | Titel geändert | -- |
+| Art. 1 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 1 Abs. 2 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 2 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 2a | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 3 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 3 | 03.12.2018 | 03.12.2018 | Titel geändert | -- |
+| Art. 3 Abs. 1, b) | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 3 Abs. 3 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 3 Abs. 3, a) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 3 Abs. 3, b) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 3 Abs. 3, c) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 3 Abs. 4 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 4 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 4 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 5 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 6 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 6 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 7 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 7 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 8 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 9 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 10 | 18.06.2012 | 18.06.2012 | geändert | - |
@@ -360,35 +496,75 @@ cGS -
 | Art. 11 Abs. 3 | 23.09.1996 | 23.09.1996 | eingefügt | - |
 | Art. 12 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 16 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 16 | 03.12.2018 | 03.12.2018 | Titel geändert | -- |
+| Art. 16 Abs. 2 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 17 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 18 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 18 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 18 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 18 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 18 Abs. 3 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 19 | 23.09.1996 | 23.09.1996 | geändert | - |
 | Art. 19 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 19a | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 20 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 22 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 22 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 23 | 18.06.2012 | 18.06.2012 | aufgehoben | - |
 | Art. 24 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 25 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 25 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 27 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 27 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 27 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 28 Abs. 1 | 23.09.1996 | 23.09.1996 | geändert | - |
 | Art. 28 Abs. 1 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 28 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 28 Abs. 3 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 28 Abs. 3 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 28 Abs. 5 | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
 | Art. 29 | 23.09.1996 | 23.09.1996 | geändert | - |
 | Art. 29 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 29 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 29 Abs. 3 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 29 Abs. 4 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 29 Abs. 5 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 30 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 30 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 30 Abs. 2 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 31 | 20.02.1995 | 20.02.1995 | geändert | - |
 | Art. 31 | 23.09.1996 | 23.09.1996 | geändert | - |
 | Art. 31 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 31 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 31 | 03.12.2018 | 03.12.2018 | Titel geändert | -- |
+| Art. 31 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 31 Abs. 1, a) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 31 Abs. 1, b) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 31 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 31 Abs. 3 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 32 | 23.09.1996 | 23.09.1996 | geändert | - |
 | Art. 32 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 32 Abs. 1 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 32 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 32 Abs. 1, a) | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 32 Abs. 1, b) | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 32 Abs. 1, c) | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 32 Abs. 1, d) | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 32 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 32 Abs. 3 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 32 Abs. 3 | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
 | Art. 32 Abs. 4 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 32 Abs. 4 | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
 | Art. 32 Abs. 5 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 32 Abs. 5 | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 32 Abs. 6 | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 32 Abs. 7 | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
+| Art. 32a | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 32b | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 33 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 34 Abs. 2 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 34a | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 34b | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 34c | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 
 [^1]: Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
