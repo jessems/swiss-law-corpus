@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "160.010"
 title: "Verordnung über die Urnenabstimmungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/160.010/versions/1639/show_as_json"
+version: "2018-12-03"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.010/versions/1758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/798"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Urnenabstimmungen
 
 (VUA)
 
-vom 23.10.2017 (Stand 01.01.2018)
+vom 23.10.2017 (Stand 03.12.2018)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -129,11 +129,13 @@ beschliesst:
 
 ###### Art. 12 Überwachung der Stimmabgabe
 
-<sup>1</sup> Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig von mindestens einem Mitglied des Stimmbüros zu überwachen.
+<sup>1</sup> Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig zu überwachen. \*
 
 <sup>2</sup> Die Überwachung beinhaltet insbesondere, dass nur einmal gestimmt wird und die Urne zu Beginn leer ist sowie nach der Schliessung korrekt verwahrt wird.
 
 <sup>3</sup> Die mit der Überwachung betrauten Personen dürfen weder nach dem Inhalt der Stimmzettel forschen noch bei der Stimmabgabe Einfluss nehmen oder beim Ausfüllen der Stimmzettel helfen.
+
+<sup>4</sup> Die Standeskommission kann für die Überwachung der Urnen und der Stimmabgabe in einer Behördenweisung nähere Vorgaben machen. \*
 
 ###### Art. 13 Briefliche Stimmabgabe
 
@@ -170,7 +172,7 @@ beschliesst:
 
 <sup>4</sup> Ist ein Unterbruch der Auszählung unvermeidlich, ist das Zählbüro sicher abzuschliessen.
 
-###### Art. 17 Abstimmungs-ergebnis
+###### Art. 17 Abstimmungsergebnis \*
 
 <sup>1</sup> Über das Ergebnis der Abstimmung wird in jedem Stimmbüro ein Protokoll mit folgenden Daten erstellt:
 
@@ -300,9 +302,15 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 23.10.2017 | 01.01.2018 | Erlass | Erstfassung | - |
+| 03.12.2018 | 03.12.2018 | Art. 12 Abs. 1 | geändert | 2019-3 |
+| 03.12.2018 | 03.12.2018 | Art. 12 Abs. 4 | eingefügt | 2019-3 |
+| 03.12.2018 | 03.12.2018 | Art. 17 | Titel geändert | 2019-3 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 23.10.2017 | 01.01.2018 | Erstfassung | - |
+| Art. 12 Abs. 1 | 03.12.2018 | 03.12.2018 | geändert | 2019-3 |
+| Art. 12 Abs. 4 | 03.12.2018 | 03.12.2018 | eingefügt | 2019-3 |
+| Art. 17 | 03.12.2018 | 03.12.2018 | Titel geändert | 2019-3 |
