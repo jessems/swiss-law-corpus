@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "160.010"
 title: "Verordnung über die Urnenabstimmungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/2311/de"
+version: "2018-12-03"
+source: "https://www.lexfind.ch/tolv/2315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Urnenabstimmungen
 (VUA)
-vom 23. Oktober 2017 (Stand 1. Januar 2018)
+vom 23. Oktober 2017 (Stand 3. Dezember 2018)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz vom 17. Dezember 1976 über die politischen
 Rechte sowie auf Art. 1 Abs. 3 der Kantonsverfassung vom 24. Wintermonat
@@ -264,8 +264,8 @@ Art. 12
 
 Überwachung der Stimmabgabe
 
-Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig
-von mindestens einem Mitglied des Stimmbüros zu überwachen.
+Jede Urne und die Stimmabgabe sind während der Öffnungszeit ständig zu
+überwachen. *
 1
 
 Die Überwachung beinhaltet insbesondere, dass nur einmal gestimmt wird
@@ -276,6 +276,10 @@ wird.
 Die mit der Überwachung betrauten Personen dürfen weder nach dem Inhalt der Stimmzettel forschen noch bei der Stimmabgabe Einfluss nehmen
 oder beim Ausfüllen der Stimmzettel helfen.
 3
+
+Die Standeskommission kann für die Überwachung der Urnen und der
+Stimmabgabe in einer Behördenweisung nähere Vorgaben machen. *
+4
 
 Art. 13
 
@@ -303,7 +307,6 @@ und zu verschliessen.
 Es ist die auf dem Stimmrechtsausweis enthaltene Erklärung zu unterzeichnen, dass die Stimmabgabe dem Willen des oder der Stimmenden entspricht.
 Das neutrale Couvert mit den Stimmzetteln und der Stimmrechtsausweis mit der unterzeichneten Erklärung sind in das Fenstercouvert zu
 legen, in welchem das Abstimmungsmaterial zugestellt wurde.
-
 5
 
 160.010
@@ -359,7 +362,7 @@ abzuschliessen.
 
 Art. 17
 
-Abstimmungs-ergebnis
+Abstimmungsergebnis *
 
 Über das Ergebnis der Abstimmung wird in jedem Stimmbüro ein Protokoll
 mit folgenden Daten erstellt:
@@ -659,6 +662,36 @@ Erstfassung
 
 -
 
+03.12.2018
+
+03.12.2018
+
+Art. 12 Abs. 1
+
+geändert
+
+2019-3
+
+03.12.2018
+
+03.12.2018
+
+Art. 12 Abs. 4
+
+eingefügt
+
+2019-3
+
+03.12.2018
+
+03.12.2018
+
+Art. 17
+
+Titel geändert
+
+2019-3
+
 12
 
 160.010
@@ -685,5 +718,35 @@ Erlass
 Erstfassung
 
 -
+
+Art. 12 Abs. 1
+
+03.12.2018
+
+03.12.2018
+
+geändert
+
+2019-3
+
+Art. 12 Abs. 4
+
+03.12.2018
+
+03.12.2018
+
+eingefügt
+
+2019-3
+
+Art. 17
+
+03.12.2018
+
+03.12.2018
+
+Titel geändert
+
+2019-3
 
 13
