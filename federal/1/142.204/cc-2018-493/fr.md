@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2018-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20180915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20180915-fr-pdf-a.pdf"
+version: "2018-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20181204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20181204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 15 août 2018 (Etat le 15 septembre 2018)
+du 15 août 2018 (Etat le 4 décembre 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2072,7 +2072,7 @@ RS 0.362.311
 Entrée et octroi de visas. O
 
 142.204
-Annexe 2
+Annexe 259
 (art. 8, al. 4, let. a)
 
 États et collectivités territoriales dont les ressortissants sont
@@ -2086,6 +2086,11 @@ Moldova
 Monténégro
 Serbie
 Taïwan (Taipei chinois)
+Ukraine
+
+59
+
+Mise à jour selon l’erratum du 4 déc. 2018 (RO 2018 4559).
 
 29
 

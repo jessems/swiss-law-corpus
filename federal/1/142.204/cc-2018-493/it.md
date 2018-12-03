@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2018-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20180915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20180915-it-pdf-a.pdf"
+version: "2018-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20181204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20181204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 15 agosto 2018 (Stato 15 settembre 2018)
+del 15 agosto 2018 (Stato 4 dicembre 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -2036,7 +2036,7 @@ RS 0.362.311
 
 Migrazione
 
-Allegato 2
+Allegato 259
 (art. 8 cpv. 4 lett. a)
 
 Stati e collettività territoriali i cui cittadini sono soggetti
@@ -2050,8 +2050,13 @@ Moldova
 Montenegro
 Serbia
 Taiwan (Taipei cinese)
+Ucraina
+
+59
 
 28
+
+Aggiornato dalla correzione del 4 dic. 2018 (RU 2018 4559).
 
 142.204
 

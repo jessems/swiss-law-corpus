@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2018-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20180915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20180915-de-pdf-a.pdf"
+version: "2018-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20181204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20181204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 15. August 2018 (Stand am 15. September 2018)
+vom 15. August 2018 (Stand am 4. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Ausländergesetz vom 16. Dezember 20051 (AuG),
@@ -2044,7 +2044,7 @@ SR 0.362.311
 
 Einreise und Visumerteilung. V
 
-Anhang 2
+Anhang 259
 (Art. 8 Abs. 4 Bst. a)
 
 Staaten und Gebietskörperschaften, deren Angehörige
@@ -2058,6 +2058,11 @@ Moldau
 Montenegro
 Serbien
 Taiwan (Chinesisches Taipei)
+Ukraine
+
+59
+
+Bereinigt durch Berichtigung vom 4. Dez. 2018 (AS 2018 4559).
 
 29
 
