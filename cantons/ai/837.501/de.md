@@ -3,115 +3,104 @@ jurisdiction: "AI"
 number: "837.501"
 title: "Standeskommissionsbeschluss über die regionale Arbeitsvermittlung"
 lang: "de"
-version: "2005-08-30"
-source: "https://www.lexfind.ch/tolv/187817/de"
+version: "2018-12-04"
+source: "https://ai.clex.ch/api/de/texts_of_law/837.501/versions/1594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1112"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+837.501
 
-944
+Standeskommissionsbeschluss über die regionale Arbeitsvermittlung
 
-Standeskommissionsbeschluss
-über die regionale Arbeitsvermittlung
-vom 30. August 2005
+vom 30.08.2005 (Stand 04.12.2018)
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 9 Abs. 2 des Gesetzes über die Arbeitsvermittlung und die Arbeitslosenversicherung vom 26. April 1998 (AVALG),
+
+gestützt auf Art. 1 des Gesetzes über die Arbeitsvermittlung und die Arbeitslosenversicherung vom 26. April 1998 (AVALG), \*
+
 beschliesst:
-l. Regionales Arbeitsvermittlungszentrum
-Art. 1
-1
 
-Der Kanton führt ein regionales Arbeitsvermittlungszentrum (nachfolgend RAV genannt).
+# l. Regionales Arbeitsvermittlungszentrum
 
-Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-2
+<sup>1</sup> Der Kanton führt ein regionales Arbeitsvermittlungszentrum (nachfolgend RAV genannt).
 
-Die Standeskommission regelt die Organisation.
-Art. 2
+<sup>2</sup> Die Standeskommission regelt die Organisation.
 
-1
+<sup>3</sup> Das Arbeitsamt regelt das Verfahren zur Meldung von stellenlosen anerkannten Flüchtlingen und vorläufig aufgenommenen Personen beim regionalen Arbeitsvermittlungszentrum gemäss Art. 53 Abs. 6 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG). Es hört die direkt betroffenen Stellen an. \*
 
-Das RAV sorgt für eine rasche und dauerhafte Wiedereingliederung der Versicherten.
+###### Art. 2 Aufgaben
 
-Aufgaben
+<sup>1</sup> Das RAV sorgt für eine rasche und dauerhafte Wiedereingliederung der Versicherten.
 
-2
+<sup>2</sup> Es arbeitet mit der Arbeitslosenkasse, der Berufsberatung, der öffentlichen Fürsorge, der Sozialberatung und weiteren geeigneten Stellen zusammen.
 
-Es arbeitet mit der Arbeitslosenkasse, der Berufsberatung, der öffentlichen Fürsorge, der Sozialberatung und weiteren geeigneten Stellen zusammen.
-II. Tripartite Kommission
-Art. 3
-1
+# II. Tripartite Kommission
 
-Die tripartite Kommission (nachfolgend Kommission genannt) erfüllt die ihr vom
-Bundesrecht übertragenen Aufgaben.
+###### Art. 3 Aufgaben
 
-Aufgaben
+<sup>1</sup> Die tripartite Kommission (nachfolgend Kommission genannt) erfüllt die ihr vom Bundesrecht übertragenen Aufgaben.
 
-2
+<sup>2</sup> Sie kann dem RAV weitere Massnahmen zur Bekämpfung der Arbeitslosigkeit vorschlagen.
 
-Sie kann dem RAV weitere Massnahmen zur Bekämpfung der Arbeitslosigkeit vorschlagen.
-3
+<sup>3</sup> Die Vertreter[^1] der Sozialpartner machen in ihren Organisationen die Dienstleistungen des RAV bekannt.
 
-Die Vertreter der Sozialpartner machen in ihren Organisationen die Dienstleistungen
-des RAV bekannt.
-Art. 4
-Der Kommission gehören je ein Vertreter der Arbeitnehmer- und der Arbeitgeberorganisationen, des RAV sowie der Arbeitslosenkasse an.
+###### Art. 4 Zusammensetzung
 
-Zusammensetzung
+<sup>1</sup> Der Kommission gehören je eine Vertretung der Arbeitnehmer- und der Arbeitgeberorganisationen, des Arbeitsamts, des RAV sowie der Arbeitslosenkasse an. \*
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+###### Art. 5 Wahl
 
-944
+<sup>1</sup> Die Standeskommission wählt die Mitglieder der Kommission.
 
-2
+<sup>2</sup> Die Arbeitnehmer- und Arbeitgeberorganisationen können der Standeskommission ihre Vertreter zur Wahl vorschlagen.
 
-Art. 5
-Wahl
+###### Art. 6 Organisation
 
-1
+<sup>1</sup> Das RAV führt das Sekretariat.
 
-Die Standeskommission wählt die Mitglieder der Kommission.
+<sup>2</sup> Die Kommission tagt in der Regel zweimal jährlich.
 
-2
+<sup>3</sup> Die Vertretung des Arbeitsamts führt den Vorsitz, die Vertretung des RAV das Protokoll. \*
 
-Die Arbeitnehmer- und Arbeitgeberorganisationen können der Standeskommission
-ihre Vertreter zur Wahl vorschlagen.
-Art. 6
-Organisation
+###### Art. 7 Beizug Privater
 
-1
+<sup>1</sup> Sofern es zur Erfüllung ihrer Aufgaben notwendig ist, kann die Kommission sachkundige Personen beiziehen und anhören.
 
-Das RAV führt das Sekretariat.
+###### Art. 8 Beschlussfassung
 
-2
+<sup>1</sup> Damit die Kommission beschlussfähig ist, müssen alle stimmberechtigten Mitglieder anwesend sein.
 
-Die Kommission tagt in der Regel zweimal jährlich.
+<sup>2</sup> Die Kommission fällt ihre Beschlüsse mit einfachem Mehr der Stimmen. Bei Stimmengleichheit hat der Vorsitzende den Stichentscheid.
 
-3
+# III. Schlussbestimmung
 
-Der Vertreter des RAV führt den Vorsitz und das Protokoll.
-Art. 7
+###### Art. 9 Inkrafttreten
 
-Beizug Privater
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Sofern es zur Erfüllung ihrer Aufgaben notwendig ist, kann die Kommission sachkundige Personen beiziehen und anhören.
-Art. 8
+cGS -
 
-Beschlussfassung
+# Änderungstabelle – Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 30.08.2005 | 30.08.2005 | Erlass | Erstfassung | - |
+| 04.12.2018 | 04.12.2018 | Ingress | geändert | ---- |
+| 04.12.2018 | 04.12.2018 | Art. 1 Abs. 3 | eingefügt | ---- |
+| 04.12.2018 | 04.12.2018 | Art. 4 Abs. 1 | geändert | ---- |
+| 04.12.2018 | 04.12.2018 | Art. 6 Abs. 3 | geändert | ---- |
 
-Damit die Kommission beschlussfähig ist, müssen alle stimmberechtigten Mitglieder
-anwesend sein.
-2
+# Änderungstabelle – Nach Artikel
 
-Die Kommission fällt ihre Beschlüsse mit einfachem Mehr der Stimmen. Bei Stimmengleichheit hat der Vorsitzende den Stichentscheid.
-III. Schlussbestimmung
-Art. 9
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 30.08.2005 | 30.08.2005 | Erstfassung | - |
+| Ingress | 04.12.2018 | 04.12.2018 | geändert | ---- |
+| Art. 1 Abs. 3 | 04.12.2018 | 04.12.2018 | eingefügt | ---- |
+| Art. 4 Abs. 1 | 04.12.2018 | 04.12.2018 | geändert | ---- |
+| Art. 6 Abs. 3 | 04.12.2018 | 04.12.2018 | geändert | ---- |
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
