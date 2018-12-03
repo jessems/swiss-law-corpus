@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV)"
 short: "BSV"
 lang: "de"
-version: "2017-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20170404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20170404-de-pdf-a.pdf"
+version: "2018-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20181204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20181204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Gewässern
 747.201.1
 
 (Binnenschifffahrtsverordnung, BSV)1
-vom 8. November 1978 (Stand am 4. April 2017)
+vom 8. November 1978 (Stand am 4. Dezember 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24b Absätze 5 und 6 sowie 56 des Bundesgesetzes
@@ -51,7 +51,7 @@ unter der Wasseroberfläche bestimmter Schwimmkörper, oder ein
 schwimmendes Gerät,
 2. Schiff mit Maschinenantrieb oder Motorschiff: ein Schiff mit mechanischem Antrieb,
 3. Schleppverband: ein Verband, in dem nicht angetriebene Schiffe von
-mindestens einem Motorschiff geschleppt werden. Ein Verband, der
+mindestens einem Motorschiff geschleppt werden; ein Verband, der
 ausschliesslich aus Vergnügungsschiffen, Sportbooten oder Vergnü-
 
 AS 1979 337
@@ -87,7 +87,7 @@ oder ein eidgenössisch konzessioniertes Schifffahrtsunternehmen verkehrt,
 8. Güterschiff: ein Schiff, das für die gewerbsmässige Beförderung von
 Gütern verwendet wird,
 9. Segelschiff: ein Schiff, das für die Fortbewegung mit Segeln versehen
-ist. Ein Segelschiff, das mit oder ohne gesetzte Segel unter Motor fährt,
+ist; ein Segelschiff, das mit oder ohne gesetzte Segel unter Motor fährt,
 gilt im Sinne der Verkehrsvorschriften als Schiff mit Maschinenantrieb,
 10. Segelbrett: ein Segelschiff mit geschlossenem Rumpf ohne Ruder und
 einem oder mehreren kippbaren und um 360° drehbaren Masten,
@@ -132,7 +132,7 @@ kann, das bewohnt ist und länger als zwei zusammenhängende Kalendermonate an e
 Vergnügungsschiffe (andere Begriffe mit gleicher Bedeutung: AquaScooter oder Jet-Bike),
 19. Mietschiff: ein Schiff, das von seinem Eigentümer an Dritte auf Zeit
 und gegen Entgelt an Selbstfahrer überlassen wird,
-20. Strandboot: ein aus einer zusammenhängenden Luftkammer bestehendes Schlauch-, Vergnügungs- oder Badegerät, das aus einem trägerlosen, nicht verstärkten Werkstoff hergestellt ist. Luftmatratzen,
+20. Strandboot: ein aus einer zusammenhängenden Luftkammer bestehendes Schlauch-, Vergnügungs- oder Badegerät, das aus einem trägerlosen, nicht verstärkten Werkstoff hergestellt ist; Luftmatratzen,
 Schwimmhilfen und dergleichen gelten im Sinne dieser Verordnung als
 Strandboote,
 21. Paddelboot: ein von einem oder mehreren Doppel- oder Stechpaddeln
@@ -154,13 +154,13 @@ b.
 
 schiffstechnische Begriffe:
 1. Bauteil: ein zu einem Sportboot gehörendes Bauteil, das in Anhang II
-der EG-Richtlinie aufgeführt ist,
+der EG-Richtlinie aufgeführt ist
 2. Länge:
 – bei Sportbooten gemäss Absatz a Ziffer 15 die Rumpflänge LH
-gemäss der Norm SN EN ISO 866612,
-–13 bei anderen Schiffen die Rumpflänge des Schiffskörpers (LH) einschliesslich aller struktureller oder integrierter Bestandteile. Zur
+gemäss der Norm SN EN ISO 866612
+–13 bei anderen Schiffen die Rumpflänge des Schiffskörpers (LH) einschliesslich aller struktureller oder integrierter Bestandteile; zur
 Länge gehören alle Teile, die üblicherweise fest mit dem Schiff
-verbunden sind, auch wenn sie über das Heck hinausragen. Aussenbordmotoren, Z-Antriebe und Bauteile, die ohne Zerstörung
+verbunden sind, auch wenn sie über das Heck hinausragen; aussenbordmotoren, Z-Antriebe und Bauteile, die ohne Zerstörung
 oder ohne den Einsatz von Werkzeugen demontiert werden kön-
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
@@ -179,17 +179,17 @@ Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Jan. 2009
 
 Schifffahrt
 
-nen, gehören nicht zur Länge. Bei Mehrrumpfschiffen entspricht
-die Länge der gemessenen Rumpflänge des längsten Einzelrumpfes,
+nen, gehören nicht zur Länge; bei Mehrrumpfschiffen entspricht
+die Länge der gemessenen Rumpflänge des längsten Einzelrumpfes;
 3. Breite:
-– bei Sportbooten mit einem Schiffsrumpf die Rumpfbreite BH gemäss der Norm SN EN ISO 866614. Abweichend von der Norm ist
+– bei Sportbooten mit einem Schiffsrumpf die Rumpfbreite BH gemäss der Norm SN EN ISO 866614; abweichend von der Norm ist
 die bei Sportbooten mit mehr als einem Rumpf die Rumpfbreite
-über alle Rümpfe zu messen,
+über alle Rümpfe zu messen
 – bei anderen Schiffen die grösste Breite des Schiffskörpers (Bmax)
-einschliesslich aller struktureller oder integrierter Bestandteile.
+einschliesslich aller struktureller oder integrierter Bestandteile;
 Bauteile, die ohne Zerstörung oder den Einsatz von Werkzeugen
 vom Schiffskörper demontiert werden können, gehören nicht zur
-Breite,
+Breite;
 4. stilliegendes Schiff: ein Schiff, das unmittelbar oder mittelbar vor Anker
 liegt, am Ufer festgemacht oder festgefahren ist,
 5. fahrendes Schiff oder Schiff in Fahrt: ein Schiff, das weder unmittelbar
@@ -1883,7 +1883,7 @@ Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
 Eingefügt durch Art. 56 Ziff. 2 der Schiffbauverordnung vom 14. März 1994
 (AS 1994 1011). Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit
-15. Febr. 2016(AS 2015 4351).
+15. Febr. 2016 (AS 2015 4351).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 
@@ -4237,9 +4237,7 @@ auf der Schale:
 Marke und Typ oder Hersteller sowie die individuelle
 Schale-Nummer;
 
-b.239
-
-auf dem Motor:
+b.239 auf dem Motor:
 
 Marke und Typ oder Hersteller, Antriebsleistung in kW
 und Motorennummer
@@ -6227,17 +6225,16 @@ Ausnahmen
 
 a.
 
-Artikel 53 Absatz 1 Buchstabe a. Sie kann Längsfahrten gestatten, wenn
-keine Beeinträchtigungen und andere Nachteile zu erwarten sind, namentlich
+Artikel 53 Absatz 1 Buchstabe a; sie kann Längsfahrten gestatten, wenn keine Beeinträchtigungen und andere Nachteile zu erwarten sind, namentlich
 längs steil abfallendem Ufer;
 
 b.
 
-Artikel 54 Absätze 5 und 6. Das Schleppen von mehr als zwei Wasserskifahrern sowie von Fluggeräten kann zu Trainingszwecken auf bestimmten Gewässerabschnitten gestattet werden;
+Artikel 54 Absätze 5 und 6; das Schleppen von mehr als zwei Wasserskifahrern sowie von Fluggeräten kann zu Trainingszwecken auf bestimmten Gewässerabschnitten gestattet werden;
 
 c.
 
-Artikel 70. Sie kann das Stillliegen im Bereich von Brücken gestatten, wenn
+Artikel 70; sie kann das Stillliegen im Bereich von Brücken gestatten, wenn
 die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt wird;
 
 d.
@@ -6251,7 +6248,7 @@ Artikel 91 Absatz 1 für Teilnehmer an nautischen Veranstaltungen;
 
 g.
 
-Artikel 111 Absatz 1 Buchstabe a. Nichtgewerbsmässig gebaute Schiffe benötigen keine Baunummer;
+Artikel 111 Absatz 1 Buchstabe a; nichtgewerbsmässig gebaute Schiffe benötigen keine Baunummer;
 
 h.361 …
 359
@@ -6271,15 +6268,14 @@ i.
 
 747.201.1
 
-Artikel 139. Eine höhere Antriebsleistung ist zulässig, wenn dadurch ungenügende Fahreigenschaften beseitigt werden können;
+Artikel 139; eine höhere Antriebsleistung ist zulässig, wenn dadurch ungenügende Fahreigenschaften beseitigt werden können;
 
 k.362 …
 l.363 Artikel 148a–f für Rafts, die nicht gewerbsmässig, sondern ausschliesslich
-für Wettkampfzwecke verwendet werden. Im Schiffsausweis ist ein Eintrag
+für Wettkampfzwecke verwendet werden; im Schiffsausweis ist ein Eintrag
 über den Verwendungszweck vorzunehmen;
 m.364Anhang 15, Ziffer 7 Absätze 1 erster Strich und 2 erster Strich bei Wettkampffahrten;
-n.365 Artikel 77 Absatz 3 Buchstabe e. Sie kann den Umkreis von 100 m angemessen verkleinern, wenn dadurch die Sicherheit der Kursschifffahrt nicht in
-gefährlichem Masse eingeschränkt wird.
+n.365 Artikel 77 Absatz 3 Buchstabe e; sie kann den Umkreis von 100 m angemessen verkleinern, wenn dadurch die Sicherheit der Kursschifffahrt nicht in gefährlichem Masse eingeschränkt wird.
 2 Die Typenprüfungskommission kann für kleine Bootsarten Ausnahmen von Arti-
 
 kel 132 gestatten, wenn vorgeschriebene Ausrüstungsgegenstände nicht zweckmässig untergebracht werden können.
@@ -6935,7 +6931,7 @@ Ball
 
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219), vom 18. Juni 2008
 (AS 2008 3221) und Ziff. II Abs. 3 vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
-(AS 2015 4351).
+(AS 2015 4351) und Berichtigung vom 4. Dez. 2018 (AS 2018 4561).
 
 747.201.1
 
@@ -8157,8 +8153,8 @@ Confederaziun svizra
 747.201.1
 Schifffahrt
 
-Schiffsführerausweis für Schiffsführer
-eidgenössisch konzessionierter Schifffahrtsunternehmen
+Schiffsführerausweis für Schiffsführer eidgenössisch
+konzessionierter Schifffahrtsunternehmen
 Muster 1
 
 2
@@ -8819,10 +8815,10 @@ Emess da:
 747.201.1
 Schifffahrt
 
+Schiffsausweis für die ordentliche Zulassung von Schiffen unter kantonaler
+Aufsicht, Kollektivschiffsausweis und Schiffsausweis für Schiffe, für die keine
+Zollveranlagung durchgeführt wurde
 Muster 1
-Schiffsausweis für die ordentliche Zulassung von Schiffen unter
-kantonaler Aufsicht, Kollektivschiffsausweis und Schiffsausweis für
-Schiffe, für die keine Zollveranlagung durchgeführt wurde
 
 12
 
@@ -8997,8 +8993,8 @@ Binnenschifffahrtsverordnung
 Schifffahrt
 
 Muster 2
-Schiffsausweis für Schiffe eidgenössisch
-konzessionierter Schifffahrtsunternehmen
+Schiffsausweis für Schiffe eidgenössisch konzessionierter
+Schifffahrtsunternehmen
 Schweizerische Eidgenossenschaft
 Confédération suisse
 Confederazione svizzera
@@ -9307,7 +9303,6 @@ wie möglich an der Vollgasdrehzahl liegt, erreicht wird.
 
 2. Messgeräte und Einheiten
 Die Messungen werden mit der Zeitbewertung «fast/schnell» durchgeführt.
-
 414
 
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219), Ziff. II Abs. 2 der V
@@ -9353,8 +9348,6 @@ Richtung durchzuführen. Als Messresultat gilt der höchste, während jeder Durc
 Massgebend ist das höchste Messresultat.
 Um der Ungenauigkeit der Messgeräte Rechnung zu tragen, sind die während der
 Messung von den Geräten abgelesenen Werte um 1 dB(A) zu verringern.
-Liegt dieser Wert höher als der zulässige Pegel, ist eine Messserie mit je zwei
-Durchfahrten in beiden Richtungen durchzuführen. In diesem Fall ist der zweithöchste Messwert massgebend.
 
 416
 
@@ -9364,13 +9357,23 @@ SR 941.210
 
 747.201.1
 
-152
-
 Schifffahrt
+
+Liegt dieser Wert höher als der zulässige Pegel, ist eine Messserie mit je zwei
+Durchfahrten in beiden Richtungen durchzuführen. In diesem Fall ist der zweithöchste Messwert massgebend.
+
+152
 
 Binnenschifffahrtsverordnung
 
 747.201.1
+
+153
+
+747.201.1
+
+Schifffahrt
+
 Anhang 11417
 (Art. 139)
 
@@ -9412,6 +9415,8 @@ Schiffe mit einer Länge von mehr als 4 m bis 6,5 m
 
 417
 
+154
+
 – Gleitboote mit eingebauten Motoren
 
 15
@@ -9430,12 +9435,9 @@ Die errechnete Antriebsleistung wird auf die erste Dezimale auf- oder abgerundet
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219) und Ziff. II Abs. 2 der
 V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
-153
+Binnenschifffahrtsverordnung
 
 747.201.1
-
-Schifffahrt
-
 Anhang 12418
 (Art. 100)
 
@@ -9452,7 +9454,7 @@ Bei der Bestimmung der gesamten Segelfläche in m2 wird das Resultat der Berechn
 Das Vorsegeldreieck errechnet sich nach der Formel:
 
 1 h
-01  1 1  (m 2 )
+01  1 1  ( m 2 )
 2
 In der Formel bedeutet:
 11
@@ -9476,18 +9478,17 @@ In der Formel bedeutet:
 
 418
 
-154
-
 die Länge des Grossbaumes vom Baumlümmel bis Mitte Vermessungsmarke. Fehlt eine solche Marke, wird bis zum Befestigungspunkt des Grosssegels am Baum gemessen;
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
 
-Binnenschifffahrtsverordnung
-
-h2
+155
 
 747.201.1
+h2
+
+Schifffahrt
 
 die Höhe, gemessen von der Mitte der unteren bis zur Mitte der oberen
 Vermessungsmarke. Fehlen solche Marken, wird die Höhe vom Baumlümmel bis zum Schäkel des vollständig gehissten Grossfalls gemessen; ist der
@@ -9500,11 +9501,11 @@ festgelegt.
 5. Überrundung der Segel
 Überrundung der Lieks wird nicht berücksichtigt.
 
-155
+156
 
 747.201.1
 
-Schifffahrt
+Binnenschifffahrtsverordnung
 
 Anhang 13419
 (Art. 143)
@@ -9522,25 +9523,23 @@ d. Schiffe, die sowohl in Zone 2 wie in Zone 3 verkehren
 
 419
 
-156
-
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
 (AS 1992 219).
-
-Binnenschifffahrtsverordnung
-
-747.201.1
-
-e. Anbringen der Einsenkungsmarken für Zone 2 oder 3
-
-*) Höhe der Zahlen 8 cm
 
 157
 
 747.201.1
+e. Anbringen der Einsenkungsmarken für Zone 2 oder 3
+
+*) Höhe der Zahlen 8 cm
+
+158
 
 Schifffahrt
 
+Binnenschifffahrtsverordnung
+
+747.201.1
 Anhang 14420
 (Art. 144 und 145)
 
@@ -9593,14 +9592,14 @@ p den Beiwert als Funktion von x/L, wobei x der Abstand vom Schiffsende bis zum 
 
 420
 
-158
-
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
 
+159
+
 747.201.1
 
-Binnenschifffahrtsverordnung
+Schifffahrt
 
 x/L
 
@@ -9671,12 +9670,13 @@ Wenn
 kleiner ist als 0,6, wird die wirksame Länge le gleich Null.
 B
 
-159
+160
 
 747.201.1
-4.
 
-Schifffahrt
+Binnenschifffahrtsverordnung
+
+4.
 
 Die Erhöhung des Sicherheitsabstandes nach Artikel 145 Absatz 2 b richtet
 sich nach dem Verhältnis der Laderaumbreite an Deck (b) zur Schiffsbreite
@@ -9727,14 +9727,14 @@ Die Freibordrechnung ist nach folgenden Muster durchzuführen:421
 
 421
 
-160
-
 Die in dieser Ziff. enthaltenen Muster werden in der SR nicht mehr wiedergegeben.
 Siehe die Publikation in AS 1979 337.
 
+161
+
 747.201.1
 
-Binnenschifffahrtsverordnung
+Schifffahrt
 
 Anhang 15422
 (Art. 132 Abs. 1 und 163 Abs. 1 Bst. m)
@@ -9780,6 +9780,21 @@ kann
 – Hupe oder Horn
 – Feuerlöscher mit 2 kg Inhalt, sofern ein eingebauter Motor vorhanden ist**
 
+422
+
+162
+
+Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219), Ziff. II Abs. 2 der
+V vom 8. April 1998 (AS 1998 1476), Ziff. II Abs. 1 vom 9. März 2001 (AS 2001 1089),
+Ziff. II Abs. 2 der V vom 2. Mai 2007 (AS 2007 2275), Ziff. II der V vom 18. Juni 2008
+(AS 2008 3221), Ziff. II Abs. 1 der V vom 15. Jan. 2014 (AS 2014 261), Ziff. II Abs. 3
+der V vom 14. Okt. 2015 (AS 2015 4351). Die Berichtigung vom 22. Nov. 2016 betrifft
+nur den französischen Text (AS 2016 4145).
+
+Binnenschifffahrtsverordnung
+
+747.201.1
+
 4. Motorschiffe bis 30 kW Antriebsleistung
 –
 –
@@ -9789,7 +9804,6 @@ kann
 –
 –
 –
-422
 
 Anker mit Trosse oder Kette
 Tauwerk
@@ -9799,18 +9813,6 @@ Ruder oder Paddel
 Notflagge
 Hupe oder Horn
 Feuerlöscher mit 2 kg Inhalt, sofern ein eingebauter Motor vorhanden ist**
-Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219), Ziff. II Abs. 2 der
-V vom 8. April 1998 (AS 1998 1476), Ziff. II Abs. 1 vom 9. März 2001 (AS 2001 1089),
-Ziff. II Abs. 2 der V vom 2. Mai 2007 (AS 2007 2275), Ziff. II der V vom 18. Juni 2008
-(AS 2008 3221), Ziff. II Abs. 1 der V vom 15. Jan. 2014 (AS 2014 261), Ziff. II Abs. 3
-der V vom 14. Okt. 2015 (AS 2015 4351). Die Berichtigung vom 22. Nov. 2016 betrifft
-nur den französischen Text (AS 2016 4145).
-
-161
-
-747.201.1
-
-Schifffahrt
 
 5. Motorschiffe mit mehr als 30 kW Antriebsleistung
 –
@@ -9863,6 +9865,12 @@ eine Koch- oder eine Heizeinrichtung vorhanden ist.
 veränderliche Ladung möglichst wenig beeinflusst wird. Die Aufstellungsbestimmungen
 des Herstellers sind zu beachten.
 
+163
+
+747.201.1
+
+Schifffahrt
+
 7. Rafts
 1 Auf Rafts oder zusammen fahrenden Konvois sind mitzuführen:
 
@@ -9877,13 +9885,6 @@ Durchmesser 8 mm);
 – 1 gut passende Schwimmhilfe nach Artikel 134a;
 – 1 gut passender Helm (in der Regel bei Einsatz auf Wildwasser der Stufe III****
 oder höher);
-
-162
-
-Binnenschifffahrtsverordnung
-
-747.201.1
-
 – 1 Kälteschutzanzug (in der Regel bei Einsatz auf Wildwasser der Stufe III****
 oder höher oder Wassertemperaturen unter 15° C);
 – 1 Paddel (für jede Person, die aktiv raftet).
@@ -9912,34 +9913,19 @@ vom 14. März 1994 und der Ausführungsbestimmungen
 
 423
 
-SR 747.201.7
-
-163
-
-747.201.1
-
-Schifffahrt
-
-Anhang 16424
-
-424
-
 164
 
-Eingefügt durch Ziff. II der V vom 11. Sept. 1991 (AS 1992 219). Aufgehoben durch
-Ziff. II Abs. 1 der V vom 8. April 1998, mit Wirkung seit 15. Mai 1998 (AS 1998 1476).
+SR 747.201.7
 
 Binnenschifffahrtsverordnung
 
 747.201.1
-Anhang 17425
-(Art. 129)
+Anhang 16424
 
-425
+424
 
 Eingefügt durch Ziff. II der V vom 11. Sept. 1991 (AS 1992 219). Aufgehoben durch
-Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 1. April 2017 (AS 2015 4351,
-2017 791).
+Ziff. II Abs. 1 der V vom 8. April 1998, mit Wirkung seit 15. Mai 1998 (AS 1998 1476).
 
 165
 
@@ -9947,6 +9933,20 @@ Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 1. April 2017 (AS 2015
 
 Schifffahrt
 
+Anhang 17425
+(Art. 129)
+
+425
+
+166
+
+Eingefügt durch Ziff. II der V vom 11. Sept. 1991 (AS 1992 219). Aufgehoben durch
+Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 1. April 2017 (AS 2015 4351,
+2017 791).
+
+Binnenschifffahrtsverordnung
+
+747.201.1
 Anhang 18426
 (Art. 138a und 148f)
 
@@ -10009,16 +10009,16 @@ Li: grösste Länge im Innern des Rafts in m, gemessen an der Stelle des
 grössten Durchmessers der Längsschläuche;
 426
 
-166
-
 Eingefügt durch Ziff. II der V vom 11. Sept. 1991 (AS 1992 219). Bereinigt gemäss
 Ziff. II Abs. 2 der V vom 8. April 1998 (AS 1998 1476), Ziff. II Abs. 1 der V vom
 9. März 2001 (AS 2001 1089) und Ziff. II Abs. 2 der V vom 2. Mai 2007, in Kraft seit
 1. Dez. 2007 (AS 2007 2275).
 
-Binnenschifffahrtsverordnung
+167
 
 747.201.1
+
+Schifffahrt
 
 Bi: grösste Breite im Innern des Rafts in m, gemessen an der Stelle des
 grössten Durchmessers der Längsschläuche.
@@ -10054,11 +10054,11 @@ versehen. Der Abstand von der Vorderkante der Lehne bis zum nächstliegenden Pun
 
 Auf Segelschiffen muss genügend Raum für die sichere Bedienung der Segel und des Ruders vorhanden sein.
 
-167
+168
 
 747.201.1
 
-Schifffahrt
+Binnenschifffahrtsverordnung
 
 Anhang 19427
 (Art. 86 Abs. 1)
@@ -10141,11 +10141,11 @@ Ziff. II Abs. 2 der V vom 2. Mai 2007 (AS 2007 2275), Ziff. II Abs. 1 der V vom
 15. Febr. 2016 (AS 2015 4351).
 428 Über dieses Gebiet kann der Kandidat während der praktischen Prüfung befragt werden.
 
-168
-
-Binnenschifffahrtsverordnung
+169
 
 747.201.1
+
+Schifffahrt
 
 244
 Mann über Bord
@@ -10227,16 +10227,16 @@ Sondertransporte
 
 429
 
+170
+
 SR 747.201.7
 
-169
-
-747.201.1
+Binnenschifffahrtsverordnung
 
 2
 21
 
-Schifffahrt
+747.201.1
 
 Praktische Prüfung
 Arbeit im Ruderhaus
@@ -10290,13 +10290,9 @@ Hilfe an Schiffe in Not
 
 D. Prüfungsprogramm für Führerausweis der Kategorie D
 1
-
 Theoretische Prüfung
-
 11
-
 Schifffahrtsrecht
-
 111
 
 Gesetze und Verordnungen
@@ -10305,24 +10301,21 @@ Gesetze und Verordnungen
 (Binnenschifffahrtsverordnung)
 – Reglemente und Ordnungen für die Grenzgewässer
 
-170
-
-Binnenschifffahrtsverordnung
-
-112
+171
 
 747.201.1
+112
+
+Schifffahrt
 
 Grundlagen der Schiffsführung430
 – Seemannschaft
 – Segeltechnik
 
 2
-
-Praktische Prüfung
-
 21
 
+Praktische Prüfung
 Seemannschaft
 
 211
@@ -10356,11 +10349,9 @@ Beurteilung des Wetters und allfällig notwendiger Massnahmen
 Ankermanöver
 
 23
-
-Klarmachen des Schiffes zur Fahrt
-
 24
 
+Klarmachen des Schiffes zur Fahrt
 Segeln
 
 241
@@ -10379,35 +10370,54 @@ Anlegen an und Ablegen von Boje oder Steg
 
 430
 
+172
+
 Über dieses Gebiet kann der Kandidat während der praktischen Prüfung befragt werden.
 
-171
+Binnenschifffahrtsverordnung
 
 747.201.1
-
-Schifffahrt
-
 Anhänge 20–26431
-Anhang 26a432
-Anhang 27–31433
 
 431
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Aufgehoben
 durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
 (AS 2015 4351).
-432 Eingefügt durch Ziff. II Abs. 4 der V vom 2. Mai 2007 (AS 2007 2275). Aufgehoben
-durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
-(AS 2015 4351).
-433 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Aufgehoben
-durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
-(AS 2015 4351).
 
-172
+173
+
+747.201.1
+
+Schifffahrt
+
+Anhang 26a432
+
+432
+
+174
+
+Eingefügt durch Ziff. II Abs. 4 der V vom 2. Mai 2007 (AS 2007 2275). Aufgehoben
+durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
+(AS 2015 4351).
 
 Binnenschifffahrtsverordnung
 
 747.201.1
+Anhang 27–31433
+
+433
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Aufgehoben
+durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
+(AS 2015 4351).
+
+175
+
+747.201.1
+
+Schifffahrt
+
 Anhang 32434
 (Art. 100 Abs. 2 und 4)
 
@@ -10440,12 +10450,11 @@ gemäss Ziff. II Abs. 3 der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 435 Siehe Fussnote zu zu Art. 2 Abs. 1 Bst. a Ziff. 15.
 
-173
+176
+
+Binnenschifffahrtsverordnung
 
 747.201.1
-
-Schifffahrt
-
 Anhang 33436
 (Art. 100 Abs. 4)
 
@@ -10489,11 +10498,11 @@ frei. Es muss aber mindestens die unter Absatz 1 aufgeführten Angaben enthalten
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
 Ziff. II Abs. 3 der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016 (AS 2015 4351).
 
-174
+177
 
 747.201.1
 
-Binnenschifffahrtsverordnung
+Schifffahrt
 
 Anhang 34437
 (Art. 133 Abs. 4)
@@ -10526,9 +10535,6 @@ f.
 Mindest-Bildschirmdiagonale des Monitors 14 cm.
 
 2. Aufstellung der Geräte
-
-437
-
 a.
 
 Der Positionssensor (z.B. Satnav-Gerät-Antenne) muss so installiert werden,
@@ -10542,13 +10548,9 @@ c.
 
 Das Satnav-Gerät muss im Steuerhaus im normalen Blickfeld des Schiffsführers fest installiert sein.
 
+437
+
+178
+
 Eingefügt durch Ziff. II Abs. 3 der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
-
-175
-
-747.201.1
-
-176
-
-Schifffahrt
