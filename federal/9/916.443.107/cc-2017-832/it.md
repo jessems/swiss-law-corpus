@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181117-it-pdf-a.pdf"
+version: "2018-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 17 novembre 2018)
+del 18 dicembre 2017 (Stato 4 dicembre 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -234,8 +234,8 @@ Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2018/1689,
-GU L 279 del 9.11.2018, pag. 39.
+modificata da ultimo dalla decisione di esecuzione (UE) 2018/1856,
+GU L 302 del 28.11.2018, pag. 78.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -254,19 +254,19 @@ Parte IV zona disciplinata in base alle detenzioni di suini e alla popolazione d
 
 Stati membri con zone figuranti nella parte I
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte I della decisione di esecuzione 2014/709/UE:
+Belgio
 Bulgaria
 Estonia
 Lettonia
 Lituania
 Polonia
 Repubblica Ceca
-
 23
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 15 nov. 2018, in vigore dal 17 nov. 2018
-(RU 2018 4001).
+Nuovo testo giusta il n. I dell’O dell’USAV del 30 nov. 2018, in vigore dal 4 dic. 2018
+(RU 2018 4299).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
@@ -279,6 +279,7 @@ Ungheria
 Stati membri con zone figuranti nella parte II
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte II della
 decisione di esecuzione 2014/709/UE:
+Belgio
 Bulgaria
 Estonia
 Lettonia
@@ -311,26 +312,20 @@ Produzione agricola
 Zone infette
 
 Gli Stati membri dell’UE e le zone infette secondo la direttiva 2002/60/CE24 ubicate
-al di fuori delle zone di cui al numero 1 sono stabiliti nelle seguenti decisioni di
+al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di
 esecuzione:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/1281 della Commissione, del
-(UE) 2018/1281
-14 settembre 2018, relativa ad alcuni provvedimenti cautelari contro
-la peste suina africana in Belgio, versione della GU L 239 del
-24.9.2018, pag. 18.
 Decisione di esecuzione Decisione di esecuzione (UE) 2018/1698 della Commissione, del
 (UE) 2018/1698
 9 novembre 2018, relativa ad alcuni provvedimenti cautelari contro
 la peste suina africana in Bulgaria, versione della GU L 282 del
 12.11.2018, pag. 15.
 
-Nei seguenti Stati membri dell’UE sono state stabilite zone infette:
-Belgio
+Nel seguente Stato membro dell’UE sono state stabilite zone infette:
 Bulgaria
 
 3
