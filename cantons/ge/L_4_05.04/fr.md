@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/170965/fr"
+version: "2018-12-05"
+source: "https://www.lexfind.ch/tolv/170967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 27 octobre 1999
 (Entrée en vigueur : 4 novembre 1999)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 36 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
+vu l’article 36 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi); (12)
 vu l’article 2 du règlement général d’exécution de la loi sur la protection des monuments, de la nature et des sites, du 29 novembre 1976,
 arrête :
 
@@ -33,8 +33,8 @@ présentant un intérêt biologique ou paysager.
 2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
 3 La suppression d’arbres n’est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
 Art. 3 Autorisation
-1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l’environnement, des
-transports et de l’agriculture (ci-après : département), sous réserve de l’alinéa 2.(11)
+1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département du territoire (ci-après :
+département), sous réserve de l’alinéa 2.(12)
 2 N'est pas soumis à autorisation l'abattage, par leur propriétaire, des arbres de moins de 45 cm de circonférence, mesurés à 1 m de hauteur du tronc. Une autorisation reste toutefois
 requise :
 a) pour les arbres désignés par le département dans une directive qu'il édicte;
@@ -56,47 +56,53 @@ g) les emplacements réservés à des compensations.
 2 Lorsque la requête est liée à un projet de construction, elle doit, en outre :
 a) comporter l’indication du numéro du dossier d’autorisation de construire;
 b) être accompagnée d’un plan précis, élaboré sur la base des directives qui seront annexées au présent règlement.
-3 Les requêtes doivent être signées par le propriétaires des arbres concernés.
+3 Les requêtes doivent être signées ou déposées en ligne par le propriétaire des arbres concernés ou par son représentant. (12)
 4 Les requêtes incomplètes sont retournées au requérant.
 Art. 5 Publication
 1 Les requêtes visées à l'article 4 sont publiées dans la Feuille d'avis officielle, à l'exception :
-a) de celles liées à des demandes d'autorisation de construire soumises à la procédure d'autorisation accélérée; et
+a) de celles liées à des demandes d'autorisation de construire ou de démolir soumises à la procédure d'autorisation accélérée; et (12)
 b) de celles non liées à des projets de construction. (11)
 2 La publication des requêtes en autorisation de construire impliquant des abattages d’arbres vaut publication au sens de l’alinéa 1.
-Art. 6 (10) Observations
+Art. 6 (12) Observations
 Pendant un délai de 30 jours à compter de la publication de la requête, les tiers intéressés, la commune du lieu de situation et les associations d’importance cantonale ou actives
 depuis plus de 3 ans, qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la
-protection des monuments, de la nature ou des sites, peuvent consulter le dossier au service du paysage et des forêts rattaché à la direction générale de l'agriculture et de la nature (ciaprès : la direction générale) et lui transmettre leurs observations par une déclaration écrite.
+protection des monuments, de la nature ou des sites, peuvent consulter le dossier au service du paysage et des forêts rattaché à l'office cantonal de l'agriculture et de la nature (ciaprès : l'office cantonal) et lui transmettre leurs observations par une déclaration écrite.
+Art. 6A (12) Préavis
+1 Pour les demandes d'abattage non liées à des demandes d'autorisation de construire ou de démolir, l'office cantonal sollicite, en cas de besoin, le préavis des autres services et, en
+particulier, celui de l'office du patrimoine et des sites s'agissant des arbres situés dans des sites protégés.
+2 Les services consultés doivent formuler leur préavis dans un délai de 15 jours. A l'échéance du délai de 15 jours, le département peut statuer, considérant que le défaut de réponse
+équivaut à une approbation sans réserve.
+3 Dans les immeubles classés au sens de l'article 15 de la loi, les autorisations d'abattage ne peuvent être délivrées que sur préavis favorable de la commission des monuments, de la
+nature et des sites; cette dernière formule son préavis dans un délai de 30 jours.
 Art. 7 Autorisations
-1 Toutes les autorisations d’abattage et de défrichage, sauf celles délivrées en vertu des articles 10 et 11, sont publiées dans la Feuille d’avis officielle et comportent l’indication des
-délais et voies de recours.
+1 Toutes les autorisations d’abattage et de défrichage, sauf exception prévue par le présent règlement, sont publiées dans la Feuille d’avis officielle et comportent l’indication des délais
+et voies de recours.(12)
 2 Elles ne sont exécutoires qu’après leur entrée en force, soit après l’expiration du délai de recours, soit après l’épuisement des voies de recours, y compris devant une juridiction
 fédérale.
 Art. 8 Coordination avec les plans localisés de quartiers
-1 Les préavis délivrés par la direction générale (3) dans le cadre d'un plan localisé de quartier, sous réserve des modifications ultérieures de ce dernier, fixent à la fois le principe des
-abattages des arbres dont la conservation n'est pas prévue expressément et des plantations à créer, au sens des articles 3, alinéa 1, lettre d, et 3, alinéa 3, lettre c, de la loi sur
-l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et des articles 3, alinéa 1, lettre d, et 3, alinéa 3, lettre c, de la loi générale sur les
-zones de développement, du 29 juin 1957.(2)
+1 Les préavis délivrés par l'office cantonal dans le cadre d'un plan localisé de quartier, sous réserve des modifications ultérieures de ce dernier, fixent à la fois le principe des abattages
+des arbres dont la conservation n'est pas prévue expressément et des plantations à créer, au sens des articles 3, alinéa 1, lettre d, et 3, alinéa 3, lettre c, de la loi sur l'extension des
+voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et des articles 3, alinéa 1, lettre d, et 3, alinéa 4, lettre c, de la loi générale sur les zones de
+développement, du 29 juin 1957.(12)
 2 Les arbres à conserver doivent être relevés avec précision, avant d’être reportés sur les plans localisés de quartier.
 3 Les abattages nécessaires à la réalisation des constructions elles-mêmes sont, pour le surplus, soumis à la procédure des articles 4 à 7 du présent règlement.
-4 Lorsqu’une modification d’un plan localisé de quartier intervient, le département de l’aménagement, du logement et de l’énergie (7) en informe la direction générale (3), de manière à ce
-que cette dernière puisse se prononcer.
+4 Lorsqu’une modification d’un plan localisé de quartier intervient, le département chargé de l’aménagement en informe l'office cantonal de manière à ce que ce dernier puisse se
+prononcer. (12)
 Art. 9 (9) Coordination avec les autorisations de construire
 Lorsqu'une autorisation d'abattage ou de défrichage est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
 1988, s'applique.
 Art. 10 Cas de peu d’importance
-1 Le département détermine, en fonction de l’espèce, des dimensions et de l’emplacement des végétaux, ainsi que du motif invoqué et en se fondant sur les directives qui seront
-annexées au présent règlement, les cas de peu d’importance.
+
+1 Le département détermine, en fonction de l’espèce, des dimensions et de l’emplacement des végétaux, ainsi que du motif invoqué et en se fondant sur les directives qu'il édicte, les
+cas de peu d’importance.(12)
 2 Les autorisations relatives à ces cas sont dispensées de publication.
 Art. 11 Arbres dangereux
 1 Le département peut délivrer immédiatement une autorisation d'abattage ou d'élagage lorsqu'il constate, par lui-même, sur avis du propriétaire ou d'un tiers :
 a) qu'un arbre présente un danger imminent pour les personnes, les biens ou les milieux naturels sis alentour;
 b) qu'un arbre cause un danger d'infection ou de propagation d'une maladie à la végétation arborée;
 c) qu'un arbre est mort.(2)
-
-2 Le département notifie aux intéressés, par lettre recommandée, les mesures qu’il ordonne et fixe un délai pour leur exécution, à moins qu’il n’invoque l’urgence.
-3 Les articles 50 à 55 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi), relatifs, en particulier, à la procédure de mise en demeure et
-de travaux d’office, sont applicables.
+2 Le département notifie aux intéressés les mesures qu’il ordonne et fixe un délai pour leur exécution, à moins qu’il n’invoque l’urgence. (12)
+3 Les articles 50 à 55 de la loi, relatifs, en particulier, à la procédure de mise en demeure et de travaux d’office, sont applicables. (12)
 Art. 12 Requête en élagage
 1 La requête doit être adressée au département et comporter les indications suivantes :
 a) le nom, le prénom ou la raison sociale et l’adresse du propriétaire;
@@ -105,9 +111,10 @@ c) (11)
 d) l’adresse des travaux à effectuer (nom de la commune, nom et numéro de l’artère);
 e) la localisation, sur un plan, des arbres à élaguer, permettant leur identification formelle;
 f) les motifs de l’élagage.
-2 Les travaux d’élagage doivent être exécutés selon les directives édictées par le département.
-3 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées.
-4 La taille d'entretien régulière des arbres, telle que précisée dans les directives, n'est pas soumise à requête, sauf pour les espèces désignées « à risque » par le département. (2)
+2 Les requêtes doivent être signées ou déposées en ligne par le propriétaire des arbres concernés ou par son représentant. (12)
+3 Les travaux d’élagage doivent être exécutés selon les directives édictées par le département. (12)
+4 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées. (12)
+5 La taille d'entretien régulière des arbres, telle que précisée dans les directives, n'est pas soumise à requête, sauf pour les espèces désignées « à risque » par le département. (12)
 Art. 12A(11) Exception
 Sont dispensés de requête en élagage le canton, les communes et les établissements publics qui en dépendent, dans la mesure où ils disposent du personnel compétent ayant suivi le
 cours annuel spécialisé dispensé par le département ou par le formateur désigné par ce dernier.
@@ -133,7 +140,7 @@ département.
 Art. 15 Conditions de l’autorisation
 1 L’autorisation d’abattage d’arbres ou de défrichage de haies vives et de boqueteaux est assortie, en principe, de l’obligation de réaliser des mesures compensatoires.
 2 Une valeur de remplacement est attribuée aux végétaux dont l’abattage ou le défrichage est autorisé.
-3 Le département exige des sûretés suffisantes, visant à assurer l'exécution des compensations, lorsque la valeur fixée à l'alinéa 2 atteint ou dépasse 20 000 F, ou lorsque le
+3 Le département exige des sûretés suffisantes, visant à assurer l'exécution des compensations, lorsque la valeur fixée à l'alinéa 2 atteint ou dépasse 20 000 francs, ou lorsque le
 propriétaire des végétaux n'est pas domicilié en Suisse. Ces sûretés doivent parvenir au département avant l'exécution des abattages ou défrichages autorisés.(2)
 Art. 16 Directives
 Le département édicte des directives en matière de sauvegarde des végétaux maintenus, de leur mise en valeur et de l’exécution correcte des mesures compensatoires.
@@ -146,13 +153,13 @@ justificatifs utiles.
 4 Dans les cas où le département estime que la plantation d'arbres de compensation n'est pas possible, d'autres mesures en faveur de la nature, telles que les toitures végétalisées
 extensives, peuvent être prises en considération.(2)
 Art. 17A(8) Entreprises reconnues par le département
-1 Lorsque la valeur de remplacement, fixée conformément à l'article 15, atteint ou dépasse 20 000 F, le département recommande que les mesures compensatoires soient réalisées
-par une entreprise reconnue.
+1 Lorsque la valeur de remplacement, fixée conformément à l'article 15, atteint ou dépasse 20 000 francs, le département recommande que les mesures compensatoires soient
+réalisées par une entreprise reconnue.
 2 Pour être reconnue par le département, une entreprise doit compter, dans son personnel, au minimum un employé pouvant attester :
 a) être titulaire du certificat fédéral de capacité (CFC) d'horticulteur ou d'horticultrice, orientation paysagisme, ou d'un titre jugé équivalent; et
 b) avoir suivi le cours annuel spécialisé dispensé par le département ou par le formateur désigné par ce dernier.
-3 La liste des entreprises reconnues est établie par la direction générale. Elle est diffusée par cette dernière, ainsi que par la direction des autorisations de construire et, le cas échéant,
-par le formateur désigné par le département; elle est jointe aux autorisations d'abattage.
+3 La liste des entreprises reconnues est établie par l'office cantonal. Elle est diffusée par ce dernier, ainsi que par la direction des autorisations de construire et, le cas échéant, par le
+formateur désigné par le département; elle est jointe aux autorisations d'abattage. (12)
 4 Le formateur est choisi par le département pour une période de 4 ans.
 Art. 18 Contributions de remplacement
 1 Lorsque les conditions nécessaires à des compensations en nature ne sont pas ou que partiellement réunies, le département perçoit, en lieu et place, une contribution correspondant
@@ -161,22 +168,20 @@ en tout ou partie à la valeur de remplacement fixée à l’article 15, alinéa
 mauvaise exécution des compensations en nature.
 Art. 18A(2) Fonds de compensation
 1 Le fonds de compensation est destiné au financement des mesures encouragées ou réalisées par le département conformément au but du présent règlement.
-2 Il est alimenté par :
-a) les contributions de remplacement prévues à l'article 18;
-b) les subventions fédérales prévues par la loi fédérale sur la protection de la nature et du paysage, du 1 er juillet 1966, allouées notamment sur la base de conventionsprogrammes.
+2 Il est alimenté par les contributions de remplacement prévues à l'article 18. (12)
 3 Il peut notamment financer :
 a) les plantations nouvelles, ainsi que la restauration de la végétation formant les éléments majeurs du paysage urbain et rural;
 b) les études liées à la gestion du patrimoine arboré et tout ou partie des travaux que celles-ci préconisent;
 c) la veille sanitaire du patrimoine arboré;
 d) la rétribution d'experts extérieurs à l'administration, mandatés par le département.
 4 Les modalités d'exécution et la part d'aide attribuée sont fixées dans des directives édictées par le département, qui gère le fonds.
+
 5 Le département peut confier, sur la base de conventions, la gestion de contributions de remplacement à des fondations ou des établissements de droit public.
 Art. 19 Responsabilité
 1 Le propriétaire est responsable vis-à-vis du département de l’exécution des compensations en nature et, lorsque ces dernières ne sont pas réalisables, du paiement des montants
 compensatoires.
 2 En cas de changement de propriétaire, cette responsabilité incombe au nouveau propriétaire.
 Art. 20 Commission des arbres
-
 1 Une commission technique de 5 spécialistes assiste le département en matière de conservation et de renouvellement du patrimoine arboré. (8)
 2 En particulier, elle participe à l’élaboration des directives émises par le département.
 3 Elle accompagne le département pour le suivi et le contrôle des mesures réalisées en application de l'article 17A. (8)
@@ -188,27 +193,27 @@ a) requête d’abattage :
 
 minimum
 
-150 F
+150 fr.
 
-maximum 1 000 F
+maximum 1 000 fr.
 b) requête d’élagage :
 
 minimum
 
-150 F
+150 fr.
 
 maximum
 
-250 F
+250 fr.
 
 c) requête de défrichage : minimum
 
-150 F
+150 fr.
 
-maximum 1 000 F
+maximum 1 000 fr.
 d) prolongation :
 
-forfaitaire 50 F(2)
+forfaitaire 50 fr.(2)
 
 2 L’émolument est fixé en fonction de :
 a) l’ampleur des abattages, élagages, coupes ou défrichages projetés;
@@ -218,17 +223,17 @@ b) l’importance de l’examen et du suivi du dossier.
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics; sont notamment
 considérés d'intérêt général, les écoles, les garderies d'enfants, les églises, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.(2)
 5 Ne sont pas soumises à un émolument les requêtes présentées par la Confédération, le canton ou les communes, dans le cadre de la gestion de leur patrimoine arboré. (5)
-6 Toute modification d'une facture établie en vertu de l'alinéa 1, après l'envoi d'un rappel au débiteur, peut être soumise à un émolument supplémentaire de 50 F. (5)
+6 Toute modification d'une facture établie en vertu de l'alinéa 1, après l'envoi d'un rappel au débiteur, peut être soumise à un émolument supplémentaire de 50 francs. (5)
 
 Chapitre V Mesures, sanctions et recours
 Art. 21A(11) Chenilles processionnaires
 1 Tout propriétaire, locataire, usufruitier, fermier ou exploitant est tenu de procéder à l'enlèvement et à la destruction des nids de chenilles processionnaires, ou de mettre en place des
-mesures visant à éviter la propagation de ces insectes, dès leur apparition et jusqu'au 15 février de chaque année.
+mesures visant à éviter la propagation de ces insectes, dès leur apparition. (12)
 2 Les mesures visées à l'alinéa 1 s'appliquent aux espèces telles que les pins, les cèdres et les chênes, qui se trouvent dans un périmètre à risque autour de lieux destinés à l'accueil
 du public, tels que crèches, écoles, places et parcs publics, places de jeux et piscines.
 3 Ces mesures sont en principe à la charge du propriétaire des arbres.
 4 Le département édicte des directives en matière d'information de la population au sujet des risques liés à la présence des chenilles processionnaires ainsi que des mesures de
-précaution à respecter et des travaux à réaliser.
+précaution à respecter, des travaux à réaliser et des dates d'intervention.(12)
 Art. 22 Mesures administratives et sanctions
 Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des directives du département.
 Art. 22A(5) Surveillance et accès
@@ -281,6 +286,10 @@ Entrée en vigueur
 17.05.2016
 16.12.2015
 
+28.11.2018
+
+05.12.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4, 9/1)
 2. n. : 3/2, 17/4, 18A, 21/4;
@@ -297,3 +306,5 @@ a. : 18/3
 11. n. : (d. : 3/2 >> 3/3) 3/2, 12A, 21A;
 n.t. : 3/1, 5/1b;
 a. : 4/1c, 12/1c
+12. n. : 6A, (d. : 12/2-4 >> 12/3-5) 12/2;
+n.t. : 1°cons., 3/1, 4/3, 5/1a, 6, 7/1, 8/1, 8/4, 10/1, 11/2, 11/3, 17A/3, 18A/2, 21A/1, 21A/4
