@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/179787/fr"
+version: "2018-12-05"
+source: "https://www.lexfind.ch/tolv/179788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -407,6 +407,7 @@ Entrée en vigueur
 25.07.2018
 03.10.2018
 17.10.2018
+28.11.2018
 01.12.2018
 
 03.08.2016
@@ -419,6 +420,7 @@ Entrée en vigueur
 01.08.2018
 01.12.2018
 24.10.2018
+05.12.2018
 01.12.2018
 
 Modifications :
@@ -473,4 +475,5 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 44. n. : 8A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
 45. n. : (d. : 24/11 >> 24/12) 24/11
 46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
-47. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+47. a. : 7/o, 7/p, 7/q ( d. : 7/r-z >> 7/o-w)
+48. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
