@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/171605/fr"
+version: "2018-12-08"
+source: "https://www.lexfind.ch/tolv/171606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -768,7 +768,7 @@ Le Tribunal d’application des peines et des mesures exerce les compétences qu
 Titre IV(12) Tribunal de protection de l’adulte et de l’enfant
 Chapitre I(12) Tribunal de protection de l’adulte et de l’enfant
 Art. 103 (12) Dotation
-1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 8 postes de juge titulaire.
+1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire. (32)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant.
 3 Des juges assesseurs sont rattachés au Tribunal de protection de l'adulte et de l'enfant. Ils sont :
 a) psychiatres;
@@ -1234,9 +1234,11 @@ n.t. : 124/b
 29. n.t. : rectification selon 7C/1, B 2 05 (55/2)
 30. n.t. : 91/1
 31. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
+32. n.t. : 103/1
 
 25.11.2016 28.01.2017
 01.01.2018
 17.05.2017 17.05.2017
 02.06.2017 01.09.2017
 04.09.2018 04.09.2018
+12.10.2018 08.12.2018
