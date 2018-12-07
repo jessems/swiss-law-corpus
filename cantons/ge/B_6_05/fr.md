@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176023/fr"
+version: "2018-12-08"
+source: "https://www.lexfind.ch/tolv/176024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -433,7 +433,7 @@ chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 199
 2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le projet de schéma directeur cantonal ainsi que sur les plans directeurs
 localisés.(30)
 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
-a) les nominations et mutations d’officiers, de sapeurs-pompiers volontaires;
+a) les nominations des chefs de corps de sapeurs-pompiers volontaires; (54)
 b) la nomination des inspecteurs de bétail. (25)
 Art. 31 Ouverture de crédits extraordinaires
 Lorsque le conseil municipal prend des décisions qui impliquent des charges financières et que ces dernières ne sont pas couvertes par des crédits budgétaires, il doit ouvrir
@@ -1232,3 +1232,5 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 17.03.2017 13.05.2017
 53. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2)
 04.09.2018 04.09.2018
+54. n.t. : 30A/3a
+12.10.2018 08.12.2018
