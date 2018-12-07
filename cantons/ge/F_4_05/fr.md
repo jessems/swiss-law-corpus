@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/173270/fr"
+version: "2018-12-08"
+source: "https://www.lexfind.ch/tolv/190505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31224"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ F 4 05
 
 Tableau historique
 du 25 janvier 1990
-(Entrée en vigueur : 1 er août 1990)
+(Entrée en vigueur : 1er août 1990)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -66,8 +66,8 @@ Groupement intercommunal
 Art. 7 Conventions
 Le Conseil d’Etat peut conclure des conventions spécifiques avec les différents services de défense pour délimiter leurs compétences d’intervention; il en informe les communes.
 Art. 8 Nomination
-1 Le Conseil d’Etat nomme les officiers professionnels et non professionnels et désigne leur fonction sur préavis de l’autorité communale, conformément à l’article 30A, alinéa 3, de la loi
-sur l’administration des communes, du 13 avril 1984.
+1 Le Conseil d’Etat nomme les officiers professionnels et non professionnels. L’autorité communale préavise, conformément à l’article 30A, alinéa 3, de la loi sur l’administration des
+communes, du 13 avril 1984, les nominations des chefs de corps de sapeurs-pompiers volontaires.(8)
 2 Il nomme également les instructeurs sapeurs-pompiers, sur préavis de la fédération.
 3 Le maire ou le conseil administratif nomme les sapeurs-pompiers et les sous-officiers.
 
@@ -93,11 +93,11 @@ Chapitre III Organisation de la défense
 Art. 11 Communes
 Chaque commune organise un service de défense placé sous la surveillance du département.
 Art. 12 Organisation générale
+
 Les services de défense du canton comprennent :
 a) un service permanent formé de sapeurs-pompiers professionnels capables d’intervenir 24 heures sur 24, soit le service d’incendie et de secours;
 b) des corps de sapeurs-pompiers volontaires communaux non permanents;
 c) le service de sécurité de l’aéroport, dont les missions prioritaires sont fixées par les normes internationales et par la législation fédérale en la matière.
-
 Art. 13 Service de défense des entreprises
 1 Le département peut exiger des entreprises présentant des risques qu’elles organisent un service de défense interne.
 Equipements et matériels
@@ -173,6 +173,7 @@ Certificat médical
 Art. 26 Indemnité
 Chaque membre du corps de sapeurs-pompiers volontaires qui participe à des cours, à des exercices, à la lutte contre le feu ou contre d’autres dommages et à des gardes de
 préservation peut recevoir une indemnité de sa commune.
+
 Art. 27 Cours, exercices et rapports
 1 Chaque corps de sapeurs-pompiers volontaires est astreint à des exercices annuels d’instruction, de mobilité et d’intervention.
 2 Les cours, les exercices et les rapports sont organisés conformément aux directives cantonales, ainsi qu’aux recommandations des fédérations suisse et genevoise des sapeurspompiers.
@@ -180,7 +181,6 @@ Art. 28 Formation
 1 Les programmes de formation des sapeurs-pompiers, des spécialistes et des cadres sont élaborés par le département avec le concours de la fédération.
 2 Les cours de base, ainsi que les services d’avancement sont obligatoires.
 3 Leur durée est fonction du type du cours. En principe, ils se déroulent durant les jours ouvrables.
-
 Art. 29 Normes uniformes
 Le département, en collaboration avec la fédération, établit des normes uniformes pour les équipements, le matériel et les véhicules utilisés par les services de défense.
 Art. 30 Avancement
@@ -233,7 +233,7 @@ Art. 40 Recouvrement des frais
 peut faire l’objet d’un recours.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble ou d’une entreprise, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
 Art. 41 Amende
-1 Est passible d’une amende administrative de 100 F à 20 000 F quiconque a contrevenu intentionnellement ou par négligence :
+1 Est passible d’une amende administrative de 100 francs à 20 000 francs quiconque a contrevenu intentionnellement ou par négligence :
 a) à la présente loi;
 b) aux règlements édictés en vertu de la présente loi;
 c) aux décisions prises par le département dans les limites de la présente loi et de ses règlements d’application.
@@ -250,6 +250,7 @@ définitifs relatifs aux frais des travaux d’office sont assimilés à des jug
 Art. 44(3)
 
 Chapitre VIII Dispositions finales et transitoires
+
 Art. 45 Clause abrogatoire
 La loi sur la défense contre l’incendie et les sinistres dus aux éléments naturels, du 3 juillet 1959, est abrogée.
 Art. 46 Entrée en vigueur
@@ -278,6 +279,7 @@ Entrée en vigueur
 25.04.2008
 15.10.2015
 15.04.2017
+12.10.2018
 
 01.01.1995
 29.11.1997
@@ -286,6 +288,7 @@ Entrée en vigueur
 24.06.2008
 19.12.2015
 15.04.2017
+08.12.2018
 
 Modifications :
 1. n.t. : 35/2b-c
@@ -295,3 +298,4 @@ Modifications :
 5. n. : 14A, 14B
 6. n. : 5A; n.t. : 5 (note); a. : 19
 7. n.t. : rectification selon 7C/1, B 2 05 (4/2e)
+8. n.t. : 8/1
