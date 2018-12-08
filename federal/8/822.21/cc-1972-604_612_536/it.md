@@ -5,634 +5,377 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/604_612_536"
 title: "Legge federale dell'8 ottobre 1971 sul lavoro nelle imprese di trasporti pubblici (Legge sulla durata del lavoro, LDL)"
 short: "LDL"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20180101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20181209/it/xml/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20181209-it-xml-6.xml"
+format: "akn"
 ---
 
-Legge federale
-sul lavoro nelle imprese di trasporti pubblici
-
 822.21
 
-(Legge sulla durata del lavoro, LDL)1
-dell’8 ottobre 1971 (Stato 1° gennaio 2018)
+Legge federale <br>sul lavoro nelle imprese di trasporti pubblici
+
+(Legge sulla durata del lavoro, LDL)[^1]
+
+dell’8 ottobre 1971 (Stato 9 dicembre 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto gli articoli 24ter, 26, 34ter, 36 e 64bis della Costituzione federale2;
-visto il messaggio del Consiglio federale del 17 febbraio 19713,
+
+visti gli articoli 87, 92 e 110 della Costituzione federale[^2];[^3] <br>visto il messaggio del Consiglio federale del 17 febbraio 1971[^4],
+
 decreta:
 
-I. Campo d’applicazione
-Art. 1
+# Sezione 1: Campo d’applicazione[^5]
 
-Imprese
+###### Art. 1 Imprese
 
-1 Sottostanno alla legge
+<sup>1</sup>
 
-a.4 ...
-b.5 le imprese ferroviarie e filoviarie in concessione;
-c.6 le imprese d’autoservizi in concessione;
-d.
+Sottostanno alla presente legge:[^6]
 
-le imprese di navigazione in concessione;
+- a.[^7] …
+- b.[^8] le imprese ferroviarie e filoviarie in concessione;
+- c.[^9] le imprese d’autoservizi in concessione;
+- d. le imprese di navigazione in concessione;
+- e.[^10] le imprese di trasporto a fune in concessione e le imprese che gestiscono ascensori in concessione;
+- f.[^11] le imprese che eseguono corse regolarmente e a titolo professionale su incarico di una delle imprese di cui alle lettere b–e.
 
-e.
+<sup>1bis</sup> Sono considerate in concessione le imprese ferroviarie titolari di una concessione secondo l’articolo 5 della legge federale del 20 dicembre 1957[^12] sulle ferrovie oppure di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20 marzo 2009[^13] sul trasporto di viaggiatori. Sono equiparate alle imprese ferroviarie in concessione le imprese che circolano sull’infrastruttura di un’impresa ferroviaria in concessione avvalendosi dell’accesso alla rete o su base esclusivamente contrattuale.[^14]
 
-le imprese di funivie in concessione;
+<sup>2</sup> Qualora unicamente singole parti dell’impresa eseguano trasporti pubblici, solo le stesse sottostanno alla presente legge[^15].
 
-f.7
+<sup>3</sup> Alla presente legge sottostanno anche le imprese con sede all’estero, nella misura in cui i loro lavoratori esercitano in Svizzera un’attività sottoposta alla presente legge.[^16] Nelle concessioni possono essere definite le prescrizioni da osservare nei singoli casi.
 
-le imprese che eseguono corse regolarmente e a titolo professionale su incarico di una delle imprese indicate nelle lettere a–e.
+<sup>4</sup> Le aziende accessorie, costituenti un complemento necessario od utile di un’impresa menzionata nel capoverso 1 possono essere assoggettate alla presente legge mediante ordinanza.
 
-1bis Sono considerate in concessione le imprese ferroviarie titolari di una concessione
-secondo l’articolo 5 della legge federale del 20 dicembre 19578 sulle ferrovie oppure
-di una concessione o autorizzazione secondo gli articoli 6–8 della legge del
-20 marzo 20099 sul trasporto di viaggiatori. Sono equiparate alle imprese ferroviarie
-in concessione le imprese che circolano sull’infrastruttura di un’impresa ferroviaria
+###### Art. 2[^17] Lavoratori
 
-RU 1972 536
-1
-Abbreviazione introdotta dal n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981
-(RU 1981 1120; FF 1980 III 385).
-2
-[CS 1 3; RU 1976 2000]
-3
-FF 1971 I 279
-4
-Abrogata dal n. II 2 dell’all. alla L del 17 dic. 2010 sull’organizzazione della Posta, con
-effetto dal 1° gen. 2016 (RU 2012 5043, 2015 2067; FF 2009 4573, 2013 3973).
-5
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-6
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-7
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-8
-RS 742.101
-9
-RS 745.1
+<sup>1</sup> La presente legge è applicabile ai lavoratori occupati da un’impresa di cui all’articolo 1 e tenuti a prestare un servizio esclusivamente personale. È parimenti applicabile ai lavoratori che svolgono la loro attività all’estero; sono fatte salve le convenzioni internazionali e le disposizioni estere più severe.
 
-1
+<sup>2</sup> È applicabile agli imprenditori postali, ad altri incaricati dei trasporti e ai titolari di imprese di trasporto in concessione per quanto eseguano essi stessi le corse soggette a concessione.
 
-822.21
+<sup>3</sup> L’ordinanza disciplina l’applicabilità della presente legge ai lavoratori la cui durata giornaliera del lavoro non supera le 3 ore nella media di 28 giorni.
 
-Tutela dei lavoratori
+<sup>4</sup> La presente legge non è applicabile ai lavoratori dei servizi amministrativi.
 
-in concessione avvalendosi dell’accesso alla rete o su base esclusivamente contrattuale.10
-2 Qualora unicamente singole parti dell’impresa eseguano trasporti pubblici, solo le
+# Sezione 2: Durata del lavoro e del riposo[^18]
 
-stesse sottostanno alla legge.
-3 Alla legge soggiacciono anche le imprese con sede all’estero, nella misura in cui i
+###### Art. 3[^19] Giorno di lavoro
 
-loro lavoratori esercitano nella Svizzera un’attività sottoposta alla legge. Nelle concessioni possono essere definite le prescrizioni da osservare nei singoli casi.
-4 Le aziende accessorie, costituenti un complemento necessario od utile di un’im-
+Il giorno di lavoro ai sensi della presente legge comprende:
 
-presa menzionata nel capoverso 1 possono essere assoggettate alla legge mediante
-ordinanza.
-Art. 2
+- a. il turno di servizio e il turno di riposo; o
+- b. il turno di servizio e il tempo di riposo precedente il primo giorno di riposo.
 
-Lavoratori
+###### Art. 4 Durata del lavoro
 
-1 La legge è applicabile ai lavoratori occupati da un’impresa indicata nell’articolo 1
+<sup>1</sup> La durata giornaliera del lavoro è, nella media annuale, di 7 ore al massimo.[^20]
 
-e tenuti a prestare un servizio esclusivamente personale. La legge è parimenti applicabile alle occupazioni svolte all’estero; restano riservate le convenzioni internazionali o le disposizioni estere più severe.
-2 La legge è applicabile agli imprenditori postali e ad altri incaricati dei trasporti,
+<sup>2</sup> …[^21]
 
-nonché ai titolari di imprese di trasporto in concessione per quanto eseguano essi
-stessi le corse soggette a concessione.11
-3 L’applicabilità della legge ai lavoratori occupati solo in misura esigua da un’im-
+<sup>3</sup> La durata del lavoro non deve eccedere 10 ore in un singolo turno di servizio, né 9 ore nella media di 7 giorni di lavoro consecutivi.
 
-presa di cui all’articolo 1 e ai lavoratori occupati dalle agenzie postali è disciplinata
-mediante ordinanza.12
-4 La presente legge non è applicabile ai lavoratori dei servizi amministrativi.13
+<sup>4</sup> L’ordinanza disciplina le circostanze particolari in cui è giustificato prolungare la durata massima del lavoro di cui al capoverso 3 del tempo di viaggio senza prestazione lavorativa.[^22]
 
-II. Durata del lavoro e del riposo
-1. Lavoratori del servizio dell’esercizio
-Art. 3
+<sup>5</sup> L’ordinanza disciplina il tempo di lavoro senza prestazione lavorativa e i supplementi di tempo che devono essere considerati nel computo della durata massima del lavoro.[^23]
 
-Giorno di lavoro
+###### Art. 4a[^24] Supplemento di tempo
 
-Il giorno di lavoro, secondo la presente legge, comprende il turno di servizio e il
-turno di riposo.
+Per il servizio tra le ore 22 e le 6, deve essere di massima accordato un supplemento di tempo. Il Consiglio federale determina l’orario che dà diritto al supplemento, nonché l’aliquota di quest’ultimo e ne disciplina la compensazione.
 
-10
-11
-12
-13
+###### Art. 4b[^25] Servizio di picchetto
 
-2
+<sup>1</sup> Per servizio di picchetto si intende il servizio in cui, al di fuori del tempo di lavoro previsto, il lavoratore si tiene pronto per eventuali interventi intesi a eliminare perturbazioni o a far fronte ad analoghe situazioni speciali, nonché per i relativi sopralluoghi di controllo.
 
-Introdotto dal n. II 21della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2018
-(RU 2017 3595; FF 2015 3147).
+<sup>2</sup> Il servizio di picchetto può essere richiesto soltanto se l’impresa e i lavoratori o i loro rappresentanti lo hanno convenuto per scritto. La convenzione disciplina in particolare le indennità per le ore di picchetto prestate.
 
-L sulla durata del lavoro
+###### Art. 4c[^26] Giorni di compensazione
 
-Art. 4
+Per giorni di compensazione si intendono i giorni senza servizio che devono essere accordati ai lavoratori per rispettare le disposizioni sulla durata del lavoro. L’ordinanza disciplina le modalità.
 
-822.21
+###### Art. 5 Lavoro straordinario
 
-Durata del lavoro
+<sup>1</sup> Se la durata del lavoro stabilita nel piano di servizio è superata per motivi di servizio, la parte eccedente è considerata, di principio, lavoro straordinario.
 
-1 La durata giornaliera del lavoro è, nella media annuale, di 7 ore al massimo.14
-2 Nei servizi in cui la durata del lavoro comprende più di 2 ore di semplice presenza,
+<sup>2</sup> Di regola, il lavoro straordinario deve essere compensato con un periodo di tempo libero della stessa durata. Se la compensazione non può avvenire entro un congruo termine, il lavoro straordinario dev’essere pagato. L’indennità corrisponde al salario aumentato del 25 per cento almeno. Durante un anno civile, possono essere rimunerate in contanti 150 ore straordinarie al massimo.
 
-la durata giornaliera media può essere prolungata di 40 minuti al massimo. Questi
-servizi devono essere designati nell’ordinanza.
-3 La durata del lavoro non deve eccedere 10 ore in un singolo turno di servizio, né 9
+<sup>3</sup> Se, per motivi imperativi come casi di forza maggiore o perturbazioni dell’esercizio, la durata massima del lavoro stabilita nell’articolo 4 capoverso 3 dev’essere superata di più di 10 minuti, la durata del lavoro eccedente 10, rispettivamente 63 ore dev’essere interamente compensata con tempo libero della stessa durata, nei 3 giorni di lavoro successivi; inoltre, dev’essere pagata un’indennità calcolata giusta il capoverso 2.
 
-ore nella media di 7 giorni di lavoro consecutivi.
-Art. 4bis 15
+###### Art. 6 Turno di servizio
 
-Supplemento di tempo
+<sup>1</sup> Il turno di servizio comprende il tempo di lavoro e le pause; non può superare 12 ore nella media di 28 giorni. Tra due giorni senza servizio la durata del turno di servizio può essere prolungata una volta fino a 13 ore.[^27]
 
-Per il servizio tra le ore 22 e le 6, deve essere di massima accordato un supplemento
-di tempo. Il Consiglio federale determina l’orario che dà diritto al supplemento,
-nonché l’aliquota di quest’ultimo e ne disciplina la compensazione.
-Art. 5
+<sup>2</sup> In circostanze particolari, la durata del turno di servizio può essere prolungata fino a 15 ore, ma, considerando anche i due giorni di lavoro successivi, non può superare in media 12 ore. L’ordinanza disciplina i dettagli.[^28]
 
-Lavoro straordinario
+<sup>3</sup> Se, per motivi imperativi (casi di forza maggiore, perturbazioni dell’esercizio ecc.), la durata massima del turno di servizio stabilita nel capoverso 2 dev’essere superata di più di 10 minuti, la compensazione deve avvenire nei 3 giorni di lavoro successivi.
 
-1 Se la durata del lavoro stabilita nel piano di servizio è superata per motivi di ser-
+###### Art. 7[^29] Pause
 
-vizio, la parte eccedente è considerata, di principio, lavoro straordinario.
-2 Di regola, il lavoro straordinario deve essere compensato con un periodo di tempo
+<sup>1</sup> Dopo circa la metà della durata del lavoro, dev’essere accordata una pausa che consenta di consumare un pasto. Di norma, tale pausa deve durare almeno un’ora e, purché il servizio lo consenta, il lavoratore deve poterla trascorrere a domicilio o nel luogo di servizio.
 
-libero della stessa durata. Se la compensazione non può avvenire entro un congruo
-termine, il lavoro straordinario dev’essere pagato. L’indennità corrisponde al salario
-aumentato del 25 per cento almeno. Durante un anno civile, possono essere rimunerate in contanti 150 ore straordinarie al massimo.
-3 Se, per motivi imperativi come casi di forza maggiore o perturbazioni dell’eserci-
+<sup>2</sup> Il numero delle pause ammesse in un turno di servizio è stabilito nell’ordinanza. Una pausa deve durare almeno 30 minuti.
 
-zio, la durata massima del lavoro stabilita nell’articolo 4 capoverso 3 dev’essere
-superata di più di 10 minuti, la durata del lavoro eccedente 10, rispettivamente
-63 ore dev’essere interamente compensata con tempo libero della stessa durata, nei 3
-giorni di lavoro successivi; inoltre, dev’essere pagata un’indennità calcolata giusta il
-capoverso 2.
-Art. 6
+<sup>3</sup> L’ordinanza disciplina i supplementi di tempo da accordare per le pause nel luogo di servizio e al di fuori di esso; i supplementi di tempo dipendono dal numero delle pause o dalla durata complessiva delle stesse.
 
-Turno di servizio
+<sup>4</sup> Dopo aver consultato i lavoratori o i loro rappresentanti, si può rinunciare a una pausa se il turno di servizio non supera 9 ore e se al lavoratore è data la possibilità di consumare un pasto intermedio; in tal caso occorre prevedere un’interruzione del lavoro di almeno 20 e al massimo 29 minuti, da considerare come tempo di lavoro.
 
-1 Il turno di servizio comprende il tempo di lavoro e le pause; nella media di
+<sup>5</sup> Se il turno di servizio supera 9 ore, si possono assegnare interruzioni del lavoro e pause. Le pause non possono essere assegnate durante le prime 2 ore e le ultime 3 ore del turno di servizio.
 
-28 giorni, esso non deve superare 12 ore. In determinati giorni, la sua durata può
-però essere prolungata fino a 13 ore.
-2 Ove si diano circostanze particolari, definibili mediante ordinanza, la durata del
+###### Art. 8 Turno di riposo
 
-turno di servizio può essere prolungata fino a 15 ore, ma non deve eccedere 12 ore
-nella media di 3 giorni di lavoro consecutivi.
-3 Se, per motivi imperativi (casi di forza maggiore, perturbazioni dell’esercizio ecc.),
-la durata massima del turno di servizio stabilita nel capoverso 2 dev’essere superata
+<sup>1</sup> Il turno di riposo comprende il periodo di tempo tra due turni di servizio. Ammonta ad almeno 12 ore nella media di 28 giorni. Tra due giorni senza servizio può essere ridotto una volta a 11 ore.[^30]
 
-14
-15
+<sup>2</sup>
 
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Introdotto dal n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994 (RU 1993 2916;
-FF 1991 III 1017).
+In circostanze particolari, il turno di riposo può essere ridotto a 9 ore, ma, considerando anche i due turni di riposo successivi, deve ammontare in media ad almeno 12 ore; di norma, la compensazione deve avvenire al più tardi prima del successivo giorno senza servizio; l’ordinanza disciplina:
 
-3
+- a. le circostanze particolari;
+- b. le modalità della compensazione.[^31]
 
-822.21
+<sup>2bis</sup> L’ordinanza disciplina le condizioni alle quali il turno di riposo minimo può essere ridotto per motivi imperativi come casi di forza maggiore o perturbazioni dell’esercizio nella propria o in un’altra impresa di trasporto.[^32]
 
-Tutela dei lavoratori
+<sup>3</sup> Il turno di riposo, purché il servizio lo consenta, deve poter essere trascorso nel luogo di domicilio.
 
-di più di 10 minuti, la compensazione deve avvenire nei 3 giorni di lavoro successivi.
-Art. 7
+###### Art. 9 Lavoro notturno
 
-Pause
+<sup>1</sup> È considerato lavoro notturno quello svolto tra le 24 e le 4.
 
-1 Dopo circa la metà della durata del lavoro, dev’essere accordata una pausa che
+<sup>2</sup> …[^33]
 
-consenta di prendere un pasto. Di norma, essa non dev’essere inferiore a un’ora e,
-purché il servizio lo consenta, il lavoratore deve poterla trascorrere a domicilio.
-2 In un medesimo turno di servizio sono ammesse 3 pause; qualora siano date circostanze particolari, definibili mediante ordinanza, questo numero può essere aumentato a 4. Una pausa deve durare almeno 30 minuti.
-3 Le pause fuori del luogo di servizio devono essere computate come lavoro nella
+<sup>3</sup> Il lavoro notturno non può essere assegnato al lavoratore più di 7 volte consecutive, né per più di 15 notti durante un periodo di 28 giorni.[^34]
 
-proporzione di almeno il 30 per cento. Nel luogo di servizio, vanno computate come
-lavoro nella misura di almeno il 20 per cento qualora siano previste più di due pause
-nel medesimo turno di servizio.16
-4 Dopo aver consultato i lavoratori o i loro rappresentanti, si può rinunciare ad una
+<sup>4</sup> Le prescrizioni del capoverso 3 non sono applicabili ai lavoratori assunti esclusivamente per il lavoro notturno.
 
-pausa se il turno di servizio non eccede 9 ore e se al lavoratore è data la possibilità di
-prendere un pasto intermedio; a tale riguardo, occorre prevedere una interruzione del
-lavoro di 20 minuti, da considerare come tempo di lavoro.
-Art. 8
+<sup>5</sup> Per lavori di costruzione, che possono essere eseguiti, per esigenze aziendali, soltanto di notte, può essere eccezionalmente derogato al capoverso 3.
 
-Turno di riposo
+###### Art. 10 Giorni di riposo
 
-1 Il turno di riposo comprende il periodo di tempo tra due turni di servizio e ammon-
+<sup>1</sup> Per ogni anno civile, al lavoratore devono essere concessi 63 giorni di riposo pagati. Questi vanno adeguatamente ripartiti nell’arco dell’anno.[^35]
 
-ta, nella media di 28 giorni, ad almeno 12 ore. In singoli giorni, può essere ridotto a
-11 ore.
-2 Ove
+<sup>2</sup> L’ordinanza disciplina il numero di giorni di riposo che devono cadere di domenica.[^36]
 
-si diano circostanze particolari, definibili mediante ordinanza, il turno di
-riposo può essere ridotto a 9 ore, ma deve ammontare ad almeno 12 ore nella media
-di 3 giorni di lavoro consecutivi.
+<sup>3</sup> Il giorno di riposo comprende 24 ore consecutive e deve poter essere trascorso nel luogo di domicilio.
 
-3 Il turno di riposo, purché il servizio lo consenta, deve poter essere trascorso nel
+<sup>4</sup> Il giorno di riposo dev’essere preceduto da un tempo di riposo che ammonta ad almeno 12 ore nella media di 42 giorni; il tempo di riposo non può essere inferiore a 9 ore. Qualora siano concessi due o più giorni di riposo consecutivi, la presente disposizione si applica soltanto al primo giorno.[^37]
 
-luogo di domicilio.
-Art. 9
+<sup>5</sup> L’ordinanza disciplina il computo sui giorni di riposo delle assenze dovute a malattia, infortunio, servizio militare, servizio civile, servizio di protezione civile, congedo o altri motivi.[^38]
 
-Lavoro notturno
+###### Art. 11 Conducenti di veicoli
 
-1 È considerato lavoro notturno quello svolto tra le 24 e le 4.
-2 …17
-3 Il lavoro notturno non può essere assegnato al lavoratore più di 7 volte consecutive,
+<sup>1</sup> Il servizio al volante di un veicolo a motore o filobus e il servizio di conducente di veicoli tranviari sono disciplinati nell’ordinanza.[^39]
 
-né per più di 14 giorni durante un periodo di 28 giorni.
-4 Le prescrizioni del capoverso 3 non sono applicabili ai lavoratori assunti esclusiva-
+<sup>2</sup> Mediante ordinanza possono essere emanate, nell’ambito della legislazione federale sulla durata del lavoro e del riposo dei conducenti professionali dei veicoli a motore, disposizioni particolari per i conducenti di veicoli a motore che, oltre ai trasporti in concessione, eseguono altri trasporti.[^40]
 
-mente per il lavoro notturno.
+###### Art. 12 Piani di servizio e ripartizione del servizio
 
-16
-17
+<sup>1</sup> Le imprese devono stabilire la ripartizione dei giorni di lavoro e l’assegnazione dei giorni di riposo e delle vacanze in uno schema definibile mediante ordinanza.
 
-4
+<sup>2</sup> I lavoratori o i loro rappresentanti devono essere consultati prima della compilazione definitiva dei piani e della ripartizione del servizio.
 
-Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° giu. 1987
-(RU 1987 735; FF 1986 II 389).
-Abrogato dal n. I della LF del 19 mar. 1993, con effetto dal 1° gen. 1994 (RU 1993 2916;
-FF 1991 III 1017).
+###### Art. 13[^41]
 
-L sulla durata del lavoro
+# Sezione 3: Vacanze[^42]
 
-822.21
+###### Art. 14 …[^43]
 
-5 Per lavori di costruzione, che possono essere eseguiti, per esigenze aziendali, sol-
+<sup>1</sup> Il lavoratore ha diritto, ogni anno civile, ad almeno 4 settimane di vacanze pagate. L’età a contare dalla quale devono essere concesse 5 o 6 settimane di vacanze pagate verrà stabilita nell’ordinanza.[^44]
 
-tanto di notte, può essere eccezionalmente derogato al capoverso 3.
-Art. 10
+<sup>2</sup> Ai lavoratori del servizio dell’esercizio, dev’essere conteggiato un giorno di riposo pagato per ogni periodo di 7 giorni di vacanza.
 
-Giorni di riposo
+<sup>3</sup> …[^45]
 
-1 Per ogni anno civile, al lavoratore devono essere concessi 62 giorni di riposo
+<sup>4</sup> L’ordinanza disciplina il computo sulle vacanze delle assenze dovute a malattia, infortunio, servizio militare o di protezione civile, congedo o altri motivi.[^46]
 
-pagati, adeguatamente ripartiti, di cui almeno 20 devono cadere in domenica. Sono
-parificati alle domeniche il Capodanno, l’Ascensione, il Natale e al massimo 5 altri
-giorni festivi cantonali.18
-2 Per singoli gruppi di lavoratori delle ferrovie secondarie, delle funivie e delle
+# Sezione 4: Igiene, prevenzione degli infortuni e protezione speciale[^47]
 
-imprese di navigazione o d’autoservizi, il numero dei giorni di riposo domenicali
-può essere ridotto a 12 mediante ordinanza.
-3 Il giorno di riposo comprende 24 ore consecutive e deve poter essere trascorso nel
+###### Art. 15 Igiene, prevenzione degli infortuni e delle malattie professionali
 
-luogo di domicilio.
-Il giorno di riposo dev’essere preceduto da un turno di riposo, che ammonta ad
-almeno 12 ore nella media di 42 giorni; il turno di riposo non deve però essere inferiore a 9 ore. Qualora siano concessi due o più giorni di riposo consecutivi, questa
-disposizione si applica soltanto al primo di detti giorni.
-5 L’ordinanza disciplina il computo sui giorni di riposo delle assenze dovute a malat-
+<sup>1</sup> Mediante ordinanza sono disciplinate l’applicabilità e l’esecuzione delle prescrizioni federali sull’igiene come anche sulla prevenzione degli infortuni e delle malattie professionali.
 
-tia, infortunio, servizio militare o di protezione civile, congedo o altri motivi.
-Art. 11
+<sup>2</sup> Mediante ordinanza, possono essere emanate prescrizioni deroganti o completive per tener conto delle condizioni particolari delle imprese.
 
-Conducenti di veicoli
+###### Art. 16[^48] Giovani
 
-1 Il servizio al volante di un veicolo a motore o di un filobus, come anche il servizio
+<sup>1</sup> Ai giovani si applicano le disposizioni di protezione speciale secondo la legge del 13 marzo 1964[^49] sul lavoro e le ordinanze emanate in virtù di tale legge.
 
-di conducente di veicoli tranviari è disciplinato nell’ordinanza.
-2 Mediante ordinanza possono essere emanate, nell’ambito della legislazione fede-
+<sup>2</sup> Le autorità incaricate dell’esecuzione della presente legge sono competenti per la vigilanza e l’autorizzazione di deroghe. Sono inoltre competenti per la cooperazione specialistica secondo le disposizioni che il Consiglio federale emana per la protezione dei giovani in virtù della legge sul lavoro.
 
-rale sulla durata del lavoro e del riposo dei conducenti professionali dei veicoli a
-motore, disposizioni particolari per i conducenti di veicoli a motore che, oltre ai
-trasporti in concessione, eseguono altri trasporti.19
-Art. 12
+###### Art. 17[^50] Altri gruppi di lavoratori
 
-Piani di servizio e ripartizione del servizio
+<sup>1</sup> La tutela della salute, l’occupazione, il lavoro compensativo e il pagamento continuato del salario durante la maternità sono disciplinati dalle disposizioni della legge del 13 marzo 1964[^51] sul lavoro.
 
-1 Le imprese devono stabilire la ripartizione dei giorni di lavoro e l’assegnazione dei
+<sup>2</sup> Se necessario per motivi di salute, l’occupazione di donne incinte o di altri gruppi di lavoratori in determinati lavori può essere vietata o subordinata a condizioni speciali. L’ordinanza disciplina i dettagli.[^52]
 
-giorni di riposo e delle vacanze in uno schema definibile mediante ordinanza.
-2 I lavoratori o i loro rappresentanti devono essere consultati prima della compila-
+# Sezione 5: Esecuzione[^53]
 
-zione definitiva dei piani e della ripartizione del servizio.
+###### Art. 18 Vigilanza[^54]
 
-18
-19
+<sup>1</sup> La vigilanza e l’esecuzione della presente legge[^55] incombono ai servizi del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^56], da designare nell’ordinanza.
 
-Nuovo testo giusta il n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981
-(RU 1981 1120; FF 1980 III 385).
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+<sup>2</sup> Le autorità di vigilanza decidono sull’assoggettamento alla presente legge di singole imprese, di parti d’impresa o di esercizi accessori e sull’applicazione della presente legge a singoli lavoratori; decidono inoltre sulle controversie tra imprese e lavoratori riguardo all’osservanza della presente legge, della relativa ordinanza e delle decisioni prese in virtù di tali disposizioni. Possono presentare proposte le imprese, i lavoratori e i loro rappresentanti.[^57]
 
-5
+<sup>3</sup> I piani di servizio e la ripartizione del servizio nonché la documentazione complementare comprendente le indicazioni necessarie per l’esecuzione della presente legge e della relativa ordinanza devono essere tenuti a disposizione degli organi di esecuzione e di vigilanza.[^58]
 
-822.21
+###### Art. 19[^59] Misure contro decisioni e disposizioni illegali
 
-Tutela dei lavoratori
+Le autorità di vigilanza sono obbligate ad annullare, modificare o impedire l’applicazione di decisioni e disposizioni di organi o di servizi dell’impresa, qualora siano contrarie alla presente legge[^60], all’ordinanza, alle istruzioni, alla concessione o a convenzioni internazionali.
 
-2....
-Art. 1320
+###### Art. 20 Obbligo d’informare
 
-III. Vacanze
-Art. 14
+L’impresa e il lavoratore devono fornire agli organi di vigilanza le informazioni necessarie all’esecuzione della presente legge[^61]e della relativa ordinanza e tenere a loro disposizione i piani di servizio e la ripartizione del servizio.
 
-...21
+###### Art. 21 Deroghe alle prescrizioni legali
 
-1 Il lavoratore ha diritto, ogni anno civile, ad almeno 4 settimane di vacanze pagate.
+<sup>1</sup> In circostanze particolari, previa consultazione delle imprese interessate e dei lavoratori o dei loro rappresentanti, si possono autorizzare eccezioni alle prescrizioni della presente legge per singole categorie di imprese o singoli gruppi di lavoratori. L’ordinanza disciplina i dettagli.[^62]
 
-L’età a contare dalla quale devono essere concesse 5 o 6 settimane di vacanze pagate
-verrà stabilita nell’ordinanza.22
-2 Ai lavoratori del servizio dell’esercizio, dev’essere conteggiato un giorno di riposo
+<sup>2</sup> Per tener conto di circostanze straordinarie e previa consultazione delle imprese interessate e dei lavoratori o dei loro rappresentanti, le autorità di vigilanza possono, in singoli casi e per una durata limitata, autorizzare deroghe alle prescrizioni della presente legge.
 
-pagato per ogni periodo di 7 giorni di vacanza.
-3 ...23
-4 L’ordinanza disciplina il computo sulle vacanze delle assenze dovute a malattia,
+<sup>2bis</sup> Le disposizioni applicabili in presenza di motivi imperativi come casi di forza maggiore o perturbazioni dell’esercizio si applicano a tutte le imprese di trasporti pubblici che partecipano alla gestione diretta dell’evento.[^63]
 
-infortunio, servizio militare o di protezione civile, congedo o altri motivi.24
+<sup>3</sup> Nell’autorizzare eccezioni e deroghe, dev’essere debitamente tenuto conto delle esigenze poste dalla sicurezza del traffico e dell’esercizio, nonché dalla protezione del lavoratore.
 
-IV. Igiene e prevenzione degli infortuni
-Art. 15
+###### Art. 22 Commissione della legge sulla durata del lavoro
 
-Igiene, prevenzione degli infortuni e delle malattie professionali
+<sup>1</sup> Il Consiglio federale, dopo aver preso nota delle proposte delle imprese e dei lavoratori, istituisce la Commissione federale della legge sulla durata del lavoro. Questa è composta del presidente e di un numero uguale di rappresentanti delle imprese e dei lavoratori.[^64]
 
-1 Mediante ordinanza sono disciplinate l’applicabilità e l’esecuzione delle prescri-
+<sup>2</sup> La Commissione della legge sulla durata del lavoro esprime, a destinazione delle autorità federali, il suo parere su questioni riguardanti la legge sulla durata del lavoro e la sua esecuzione. Essa può fare proposte di propria iniziativa.
 
-zioni federali sull’igiene come anche sulla prevenzione degli infortuni e delle malattie professionali.
-2 Mediante ordinanza, possono essere emanate prescrizioni deroganti o completive
-
-per tener conto delle condizioni particolari delle imprese.
-
-20
-21
-22
-23
-24
-
-6
-
-Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018
-(RU 2017 3595; FF 2015 3147).
-Abrogata dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018
-(RU 2017 3595; FF 2015 3147).
-Nuovo testo giusta il n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981
-(RU 1981 1120; FF 1980 III 385).
-Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018
-(RU 2017 3595; FF 2015 3147).
-Nuovo testo giusta il n. 10 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
-
-L sulla durata del lavoro
-
-822.21
-
-V. Protezione speciale25
-Art. 1626
-
-Giovani
-
-Ai giovani si applicano le disposizioni di protezione speciale della legge del
-13 marzo 196427 sul lavoro.
-Art. 1728
-
-Altri gruppi di lavoratori
-
-1 La tutela della salute, l’occupazione, il lavoro compensativo e il pagamento conti-
-
-nuato del salario durante la maternità sono disciplinati dalle disposizioni della legge
-del 13 marzo 196429 sul lavoro.
-2 Il Consiglio federale può, per ragioni sanitarie, vietare l’occupazione delle donne
-
-incinte o di altri gruppi di lavoratori in determinati lavori oppure subordinarla a
-condizioni speciali.
-
-VI. Esecuzione della legge
-Art. 18
-
-Vigilanza30
-
-1 La vigilanza e l’esecuzione della legge incombono ai servizi del Dipartimento
-
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni31, da designare nell’ordinanza.
-2 Le autorità di vigilanza decidono sull’assoggettamento alla legge di singole impre-
-
-se, di parti d’impresa o di esercizi accessori e sull’applicazione della legge a singoli
-lavoratori, come anche sulle controversie tra imprese e lavoratori circa l’osservanza
-della legge, della relativa ordinanza e delle decisioni prese in applicazione delle presenti disposizioni. Possono presentare proposte tanto le imprese, quanto i lavoratori
-e i loro rappresentanti.
-3 …32
-
-25
-26
-27
-28
-29
-30
-31
-32
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1986; in vigore dal 1° giu. 1987
-(RU 1987 735; FF 1986 II 389).
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-RS 822.11
-Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-RS 822.11
-Nuovo testo giusta il n. 99 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 4000).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-Abrogato dal n. 99 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 4000).
-
-7
-
-822.21
-
-Tutela dei lavoratori
-
-Art. 1933
-
-Misure contro decisioni e disposizioni illegali
-
-Le autorità di vigilanza sono obbligate ad annullare, modificare o impedire l’applicazione di decisioni e disposizioni di organi o di servizi dell’impresa, qualora siano
-contrarie alla legge, all’ordinanza, alle istruzioni, alla concessione o a convenzioni
-internazionali.
-Art. 20
-
-Obbligo d’informare
-
-L’impresa e il lavoratore devono fornire agli organi di vigilanza le informazioni
-necessarie all’esecuzione della legge e della relativa ordinanza e tenere a loro disposizione i piani di servizio e la ripartizione del servizio.
-Art. 21
-
-Deroghe alle prescrizioni legali
-
-1 In circostanze particolari possono, previa consultazione delle imprese interessate e
-
-dei lavoratori o dei loro rappresentanti, essere autorizzate, mediante ordinanze, eccezioni alle prescrizioni della presente legge, a favore di singole imprese o di categorie
-d’imprese.
-2 Per tener conto di circostanze straordinarie e previa consultazione delle imprese
-interessate e dei lavoratori o dei loro rappresentanti, le autorità di vigilanza possono,
-in singoli casi e per una durata limitata, autorizzare deroghe alle prescrizioni della
-presente legge.
-3 Nell’autorizzare eccezioni e deroghe, dev’essere debitamente tenuto conto delle
-
-esigenze poste dalla sicurezza del traffico e dell’esercizio, nonché dalla protezione
-del lavoratore.
-Art. 22
-
-Commissione della legge sulla durata del lavoro
-
-1 Il Consiglio federale, dopo aver preso nota delle proposte delle imprese e dei lavo-
-
-ratori, nomina la Commissione federale della legge sulla durata del lavoro, composta
-del presidente e di rappresentanti, in numero uguale, delle imprese e dei lavoratori.
-2 La Commissione della legge sulla durata del lavoro esprime, a destinazione delle
-
-autorità federali, il suo parere su questioni riguardanti la legge sulla durata del lavoro
-e la sua esecuzione. Essa può fare proposte di propria iniziativa.
-Art. 23
-
-Ordinanza
+###### Art. 23 Ordinanza
 
 Il Consiglio federale emana disposizioni per ordinanza:
 
-33
+- a. nei casi espressamente previsti dalla presente legge[^65];
+- b. per l’esecuzione della presente legge.
 
-8
+# Sezione 6: Disposizioni penali[^66]
 
-a.
+###### Art. 24 Responsabilità penale
 
-nei casi espressamente previsti dalla legge;
+<sup>1</sup>
 
-b.
+Chi ha agito o avrebbe dovuto agire in qualità di datore di lavoro o per conto di esso è punibile se viola, intenzionalmente o per negligenza, le prescrizioni della presente legge, della relativa ordinanza o di una decisione presa dalle autorità competenti in virtù di tali disposizioni sulle misure di protezione seguenti:
 
-per l’esecuzione della presente legge.
+- a. durata del lavoro e del riposo;
+- b. vacanze;
+- c. igiene, prevenzione degli infortuni e protezione speciale.[^67]
 
-Nuovo testo giusta il n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994
-(RU 1993 2916; FF 1991 III 1017).
+<sup>2</sup> Il lavoratore è punibile se, intenzionalmente o per negligenza, viola le prescrizioni della presente legge, della relativa ordinanza o di una decisione presa dalle autorità competenti in virtù di tali disposizioni sulla durata del lavoro e del riposo nonché sull’igiene e la prevenzione degli infortuni*.*[^68]
 
-L sulla durata del lavoro
+<sup>3</sup> La pena è della multa.[^69]
 
-822.21
+<sup>4</sup> Se il lavoratore commette un reato secondo la presente legge ad incitamento del suo datore di lavoro o superiore oppure se questi ultimi non hanno impedito la contravvenzione secondo le loro possibilità, il datore di lavoro e il superiore sono passibili della stessa pena del lavoratore[^70]. Se le circostanze lo giustificano, per il lavoratore si può prescindere dalla pena o attenuarla.[^71]
 
-VII. Disposizioni penali
-Art. 24
+###### Art. 25 Perseguimento penale. Riserva concernente il Codice penale
 
-Responsabilità penale
+<sup>1</sup> In caso di torto o colpa di lieve entità, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^72]
 
-1 I datori di lavoro, o le persone che hanno agito o avrebbero dovuto agire per essi,
+<sup>2</sup> Sono riservate le disposizioni speciali del Codice penale svizzero[^73].
 
-sono punibili se violano, intenzionalmente o per negligenza, le prescrizioni della
-presente legge, della relativa ordinanza o di una decisione presa dalle autorità competenti in virtù delle prescrizioni:
-a.
+<sup>3</sup> Il perseguimento penale spetta ai Cantoni.
 
-sulla durata del lavoro e del riposo;
+# Sezione 7: Disposizioni finali[^74]
 
-b.
+###### Art. 26[^75]
 
-sulle vacanze;
+###### Art. 27 Disposizioni transitorie
 
-c.
+<sup>1</sup> …[^76]
 
-su l’igiene e la prevenzione degli infortuni;
+<sup>2</sup> L’applicazione della presente legge non deve cagionare alcuna diminuzione del guadagno annuo globale, finora riscosso dal lavoratore.
 
-d.34
+###### Art. 28 Abrogazione e modificazione di prescrizioni
 
-sulla protezione speciale.
+<sup>1</sup>
 
-2 Il lavoratore è punibile se, intenzionalmente o per negligenza, viola le prescrizioni
+Con l’entrata in vigore della presente legge sono abrogate tutte le disposizioni ad essa contrarie e segnatamente:
 
-della presente legge, della relativa ordinanza o di una decisione presa dalle autorità
-competenti, in virtù delle prescrizioni sulla durata del lavoro e del riposo, come
-anche sull’igiene e la prevenzione degli infortuni.
-3 La pena è della multa.35
-4 Se il lavoratore commette un reato secondo la presente legge ad incitamento del
+- – la legge federale del 6 marzo 1920[^77] sulla durata del lavoro nell’esercizio delle strade ferrate ed altre imprese di trasporto e di comunicazione;
+- – l’articolo 66 della legge federale del 13 marzo 1964[^78] sul lavoro nell’industria, nell’artigianato e nel commercio (L sul lavoro).
 
-suo datore di lavoro o superiore oppure se quest’ultimi non hanno impedito, secondo
-le loro possibilità, la contravvenzione, il datore di lavoro e il superiore sono passibili
-della stessa pena del lavoratore. Se le circostanze lo giustificano, la pena del lavoratore può essere attenuata o soppressa.
-Art. 25
+<sup>2</sup> …[^79]
 
-Perseguimento penale. Riserva concernente il Codice penale
-
-1 In caso di torto o colpa di lieve entità, l’autorità competente prescinde dal proce-
-
-dimento penale, dal rinvio a giudizio o dalla punizione.36
-2 Sono riservate le disposizioni speciali del Codice penale svizzero37.
-3 Il perseguimento penale spetta ai Cantoni.
-
-34
-35
-36
-37
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1986, in vigore dal 1° giu. 1987
-(RU 1987 735; FF 1986 II 389).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-Nuovo testo giusta il n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994
-(RU 1993 2916; FF 1991 III 1017).
-RS 311.0
-
-9
-
-822.21
-
-Tutela dei lavoratori
-
-VIII. Disposizioni finali e transitorie
-Art. 2638
-Art. 27
-
-Disposizioni transitorie
-
-1 …39
-2 L’applicazione della presente legge non deve cagionare alcuna diminuzione del
-
-guadagno annuo globale, finora riscosso dal lavoratore.
-Art. 28
-
-Abrogazione e modificazione di prescrizioni
-
-1 Con l’entrata in vigore della presente legge sono abrogate tutte le disposizioni ad
-
-essa contrarie e segnatamente:
-–
-
-la legge federale del 6 marzo 192040 sulla durata del lavoro nell’esercizio
-delle strade ferrate ed altre imprese di trasporto e di comunicazione;
-
-–
-
-l’articolo 66 della legge federale del 13 marzo 196441 sul lavoro nell’industria, nell’artigianato e nel commercio (L sul lavoro).
-
-2 …42
-
-Art. 29
-
-Entrata in vigore
+###### Art. 29 Entrata in vigore
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 28 maggio 197243
 
-38
-39
-40
-41
-42
-43
+Data dell’entrata in vigore: 28 maggio 1972[^80]
 
-10
-
-Abrogato dal n. I della LF del 20 mar. 1981, con effetto dal 1° gen. 1981 (RU 1981 1120;
-FF 1980 III 385).
-Abrogato dal n. I della LF del 20 mar. 1981, con effetto dal 1° gen. 1981 (RU 1981 1120;
-FF 1980 III 385).
-[CS 8 148; RU 1948 921, 1956 1349; RU 1966 57 art. 66]
-RS 822.11
-La mod. può essere consultata alla RU 1972 536.
-N. 1 del DCF del 26 gen. 1972.
+[^1]: Abbreviazione introdotta dal n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981 (RU 1981 1120; FF 1980 III 385).
+[^2]: RS 101
+[^3]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^4]: FF 1971 I 279
+[^5]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^6]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^7]: Abrogata dal n. II 2 dell’all. alla L del 17 dic. 2010 sull’organizzazione della Posta, con effetto dal 1° gen. 2016 (RU 2012 5043; 2015 2067; FF 2009 4573; 2013 3973).
+[^8]: Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183; 2007 2457).
+[^9]: Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183; 2007 2457).
+[^10]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^11]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^12]: RS 742.101
+[^13]: RS 745.1
+[^14]: Introdotto dal n. II 21della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183; 2007 2457).
+[^15]: Nuova espressione giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147). Di detta mod. è tenuto conto in tutto il presente testo
+[^16]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^17]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018, il cpv. 4 dal 1° gen. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^18]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^19]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^20]: Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183; 2007 2457).
+[^21]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^22]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^23]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^24]: Originario 4bis. Introdotto dal n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994 (RU 1993 2916; FF 1991 III 1017).
+[^25]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^26]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^27]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^28]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^29]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^30]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^31]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^32]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^33]: Abrogato dal n. I della LF del 19 mar. 1993, con effetto dal 1° gen. 1994 (RU 1993 2916; FF 1991 III 1017).
+[^34]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^35]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^36]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^37]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^38]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^39]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^40]: Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183; 2007 2457).
+[^41]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018 (RU 2017 3595; FF 2015 3147).
+[^42]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^43]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018 (RU 2017 3595; FF 2015 3147).
+[^44]: Nuovo testo giusta il n. I della LF del 20 mar. 1981, in vigore dal 1° gen. 1981 (RU 1981 1120; FF 1980 III 385).
+[^45]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2018 (RU 2017 3595; FF 2015 3147).
+[^46]: Nuovo testo giusta il n. 10 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+[^47]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^48]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^49]: RS 822.11
+[^50]: Nuovo testo giusta il n. II 21 della LF del 21 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183; 2007 2457).
+[^51]: RS 822.11
+[^52]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^53]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^54]: Nuovo testo giusta l’all. n. 99 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
+[^55]: Nuova espressione giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^56]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è tenuto conto in tutto il presente testo.
+[^57]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^58]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^59]: Nuovo testo giusta il n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994 (RU 1993 2916; FF 1991 III 1017).
+[^60]: Nuova espressione giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^61]: Nuova espressione giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^62]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^63]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^64]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^65]: Nuova espressione giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^66]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^67]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^68]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595, 2018 3285; FF 2015 3147).
+[^69]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^70]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10).
+[^71]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^72]: Nuovo testo giusta il n. I della LF del 19 mar. 1993, in vigore dal 1° gen. 1994 (RU 1993 2916; FF 1991 III 1017).
+[^73]: RS 311.0
+[^74]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 9 dic. 2018 (RU 2017 3595; 2018 3285; FF 2015 3147).
+[^75]: Abrogato dal n. I della LF del 20 mar. 1981, con effetto dal 1° gen. 1981 (RU 1981 1120; FF 1980 III 385).
+[^76]: Abrogato dal n. I della LF del 20 mar. 1981, con effetto dal 1° gen. 1981 (RU 1981 1120; FF 1980 III 385).
+[^77]: [CS 8 148; RU 1948 921; 1956 1349; RU 1966 57 art. 66]
+[^78]: RS 822.11
+[^79]: La mod. può essere consultata alla RU 1972 536.
+[^80]: N. 1 del DCF del 26 gen. 1972.
