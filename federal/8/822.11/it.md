@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Legge federale del 13 marzo 1964 sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro, LL)"
 short: "LL"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20131201-it-pdf-a.pdf"
+version: "2018-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20181209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20181209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e nel commercio
 822.11
 
 (Legge sul lavoro, LL1)
-del 13 marzo 1964 (Stato 1° dicembre 2013)
+del 13 marzo 1964 (Stato 9 dicembre 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 26, 31bis capoverso 2, 34bis, 34ter, 36, 64, 64bis, 85, 103 e 114bis
@@ -82,8 +82,7 @@ a.
 alle amministrazioni federali, cantonali e comunali, riservato il
 capoverso 2;
 
-b.7 alle aziende soggette alla legislazione federale sul lavoro nelle
-imprese di trasporti pubblici;
+b.7 alle aziende o parti di aziende soggette alla legislazione federale sul lavoro nelle imprese di trasporti pubblici;
 c.
 
 alle aziende soggette alla legislazione federale sulla navigazione marittima sotto bandiera svizzera;
@@ -143,8 +142,8 @@ d.
 
 ai lavoratori che esercitano un ufficio direttivo elevato, un’attività scientifica o un’attività artistica indipendente;
 
-Nuovo testo giusta l’art. 28 cpv. 2 della L dell’8 ott. 1971 sulla durata del lavoro,
-in vigore dal 28 mag. 1972 (RU 1972 536; FF 1971 I 279).
+Nuovo testo giusta il n. II della LF del 17 giu. 2016, in vigore dal 9 dic. 2018
+(RU 2017 3595, 2018 3285; FF 2015 3147).
 Introdotto dal n. I della LF del 19 mar. 1999, in vigore dal 1° ago. 2000 (RU 2000 1568;
 FF 1999 447).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005
@@ -152,9 +151,9 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. II 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010; FF 1992 I 540).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 e.11 ai docenti delle scuole private, né ai docenti, assistenti, educatori, né ai sorveglianti occupati in istituti;
 f.12 ai lavoratori a domicilio;
@@ -301,9 +300,9 @@ infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569; FF 1998 978).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 2bis Il datore di lavoro veglia affinché il lavoratore non debba consumare
 
@@ -422,12 +421,12 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 200
 Abrogato dal n. I della LF del 20 mar. 1998, con effetto dal 1° ago. 2000 (RU 2000 1569;
 FF 1998 978).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è
 tenuto conto in tutto il presente testo.
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 Art. 1036
 Lavoro diurno
@@ -571,9 +570,9 @@ FF 1998 978).
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569;
 FF 1998 978).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 Art. 1641
 Divieto del
@@ -600,9 +599,9 @@ bisogno.
 4 Il lavoro notturno tra le 5 e le 6 e tra le 23 e le 24 é autorizzato se ne
 
 é provato l’urgente bisogno.
-5 La SECO il lavoro notturno regolare o periodico; l’autorità cantona-
+5 La SECO autorizza il lavoro notturno regolare o periodico; l’autorità
 
-le, il lavoro notturno temporaneo.
+cantonale, il lavoro notturno temporaneo.
 6 Il datore di lavoro non può occupare il lavoratore nel lavoro notturno
 
 senza il suo consenso.
@@ -711,9 +710,9 @@ FF 1998 978).
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569;
 FF 1998 978).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 Art. 17e47
 Altri provvedimenti in caso di
@@ -856,9 +855,9 @@ FF 1998 978).
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569; FF 1998 978).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 Art. 2254
 Divieto
@@ -993,9 +992,9 @@ FF 2004 1403 1411).
 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° dic. 2013 (RU 2013 4081;
 FF 2011 7991, 2012 287).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 2 Dette disposizioni speciali possono essere statuite in particolare per:
 
@@ -1131,9 +1130,9 @@ Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569; FF 1998 978).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 nario come pure i corsi obbligatori svolti nel tempo di lavoro sono
 computati nella durata del lavoro.68
@@ -1259,9 +1258,9 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 200
 (RU 2000 1569; FF 1998 978).
 Primitivo avanti art. 33.
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 3. Lavoratori con responsabilità familiari76
 Art. 3677
@@ -1374,9 +1373,9 @@ Nuovo testo giusta il n. II art. 5 della LF del 25 giu. 1971 sulla revisione dei
 Nuovo testo giusta il n. II art. 5 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
 (Contratto di lavoro), in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 2 Prima di emanare le disposizioni previste nel capoverso 1 lettere a
 
@@ -1512,9 +1511,9 @@ l’adeguamento di basi legali per il trattamento di dati personali, in vigore d
 (RU 2000 1891; FF 1999 7979).
 RS 832.20
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 3 I dati possono essere eccezionalmente comunicati quando si tratta di
 
@@ -1670,9 +1669,9 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 200
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000
 (RU 2000 1569; FF 1998 978).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 2 Se, a causa d’urgenza, la domanda per un permesso concernente la
 
@@ -1794,9 +1793,9 @@ che ha emanato la decisione impugnata. Per il rimanente, la procedura
 Abrogato dal n. 98 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 Art. 5795
 Art. 5896
@@ -1930,9 +1929,9 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° gen. 2005
 (RU 2002 2547; FF 2001 2837 5429).
 
-Lavoro nell’industria, artigianato e commercio. LF
-
 822.11
+
+L sul lavoro
 
 no tuttavia essere oggetto di deroghe solo nell’interesse dei
 lavoratori;
