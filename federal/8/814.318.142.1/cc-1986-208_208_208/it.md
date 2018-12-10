@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180601-it-pdf-a.pdf"
+version: "2018-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20181211/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20181211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 1° giugno 2018)
+del 16 dicembre 1985 (Stato 11 dicembre 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -593,8 +593,7 @@ c.
 
 814.318.142.1
 
-nome e indirizzo dell’organismo di valutazione della conformità e
-numero del certificato di conformità,
+nome e indirizzo dell’organismo di valutazione della conformità e numero del certificato di conformità,
 nome e funzione della persona che firma la dichiarazione di conformità
 per il fabbricante o per l’importatore,
 la posizione esatta del contrassegno apportato sulla macchina di cantiere; e
@@ -670,7 +669,7 @@ le caldaie ai sensi della lettera b con bruciatore ad aria soffiata in combinazi
 d.25 le caldaie per combustibili gassosi con una potenza termica pari o inferiore a
 350 kW, se come vettore termico viene impiegata acqua e la temperatura
 massima di quest’ultima è limitata a 110 °C;
-e.26 ...
+e.26 …
 f.
 
 gli scaldacqua a gas ad accumulazione (boiler), con una capienza superiore a
@@ -683,7 +682,7 @@ gli scaldacqua ad azione istantanea a gas, con una potenza termica da 35 a
 
 h.27 le caldaie per combustibili solidi di cui all’allegato 5 con una potenza termica pari o inferiore a 350 kW e i bruciatori a pellet per piccole caldaie con
 una potenza termica pari o inferiore a 70 kW.
-2 ...28
+2 …28
 3 I Cantoni possono autorizzare, per un periodo massimo di due anni, la prova prati-
 
 ca, in numero limitato, di impianti privi di dichiarazione di conformità. Gli impianti,
@@ -723,8 +722,8 @@ Abrogata dal n. I dell’O dell’11 apr. 2018, con effetto dal 1° giu. 2018 (R
 Introdotta dal n. I dell’O del 4 lug. 2007 (RU 2007 3875). Nuovo testo giusta il n. I dell’O
 dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
 Abrogato dal n. I dell’O del 18 giu. 2010, con effetto dal 15 giu. 2010 (RU 2010 2965).
-Nuovo testo giusta il n. III 1 dell’O del 22 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016
-2479).
+Nuovo testo giusta il n. III 1 dell’O del 22 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2479).
 RS 946.51
 
 Inquinamento atmosferico. O
@@ -1333,7 +1332,7 @@ risanati, ma che adempiono già alle limitazioni preventive delle emissioni prev
 dalle disposizioni anteriori, l’autorità concede, in deroga all’articolo 10, un termine
 di risanamento da sei a dieci anni. Sono fatte salve le disposizioni dell’articolo 10
 capoverso 2 lettere a e c.
-2 ...70
+2 …70
 3 La benzina per motori e l’olio diesel che soddisfano le esigenze anteriori dell’al-
 
 legato 5 della presente ordinanza71 possono essere messi in commercio a partire
@@ -1499,9 +1498,8 @@ fabbricato (p. es.: in chilogrammi per tonnellata [kg/t]);
 d.
 
 tasso d’emissione:
-rapporto fra la massa emessa di un inquinante atmosferico e la massa di
-detto inquinante introdotta nell’impianto insieme al combustibile e alla
-sostanza di carica (p. es.: in per cento [% massa]);
+rapporto fra la massa emessa di un inquinante atmosferico e la massa di detto inquinante introdotta nell’impianto insieme al combustibile e alla sostanza
+di carica (p. es.: in per cento [% massa]);
 
 Aggiornato dai n. II delle O del 20 nov. 1991 (RU 1992 124), del 15 dic. 1997
 (RU 1998 223), del 23 giu. 2004 (RU 2004 3561), dal n. II 10 dell’O del 18 mag. 2005
@@ -1565,8 +1563,7 @@ secondo la cifra 6;
 
 d.
 
-per le sostanze organiche che si presentano sotto forma di gas, vapore o
-particolato: secondo la cifra 7;
+per le sostanze organiche che si presentano sotto forma di gas, vapore o particolato: secondo la cifra 7;
 
 e.
 
@@ -2019,7 +2016,6 @@ c.
 100 mg/m3
 
 sostanze della classe 3
-
 con flusso di massa pari o superiore a 3,0 kg/h
 
 150 mg/m3
@@ -2797,9 +2793,7 @@ Limitazione delle emissioni
 
 1 Le emissioni di sostanze cancerogene, indipendentemente dal rischio del carico
 
-cancerogeno da esse provocato, devono essere limitate nella maggior misura
-possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo
-economico.
+cancerogeno da esse provocato, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico.
 2 La emissioni di sostanze cancerogene secondo la cifra 83 devono essere limitate
 
 almeno in modo tale che le concentrazioni d’emissione non superino i valori seguenti:
@@ -3535,19 +3529,21 @@ a.
 
 vetro soffiato
 
+2,5 kg per tonnellata di vetro prodotto
+
 b.
 
-altro vetro 6,5 kg per tonnellata di vetro prodotto
+altro vetro
+
+6,5 kg per tonnellata di vetro prodotto
 
 134
 
-...
+…
 
 135
 
 Ossidi di zolfo
-
-2,5 kg per tonnellata di vetro prodotto
 
 Le emissioni di ossidi di zolfo provenienti dalla materia prima e indicati come anidride solforosa non devono superare 500 mg/m3.
 
@@ -3720,7 +3716,7 @@ l’allegato 1 valgono indipendentemente dai flussi di massa ivi fissati.
 
 25
 
-...
+…
 
 26
 
@@ -3815,8 +3811,7 @@ Raffinerie
 Definizione e campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti nei quali si procede alla
-distillazione o alla raffinazione di petroli o di prodotti petroliferi e per gli altri
-impianti nei quali si producono idrocarburi.
+distillazione o alla raffinazione di petroli o di prodotti petroliferi e per gli altri impianti nei quali si producono idrocarburi.
 
 312 Forni di raffinerie
 312.1 Grandezze di riferimento
@@ -4229,8 +4224,7 @@ Le disposizioni della presente cifra valgono per gli impianti per l’allevament
 
 Distanze minime
 
-Gli impianti devono essere costruiti rispettando le distanze minime dalle zone
-abitate, conformemente alle norme riconosciute per la detenzione di animali. Sono
+Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abitate, conformemente alle norme riconosciute per la detenzione di animali. Sono consi-
 
 85
 
@@ -4243,7 +4237,8 @@ Worblenstrasse 68, 3063 Ittigen oppure aquistata presso l’Associazione Svizzer
 
 Protezione dell’equilibrio ecologico
 
-considerate in particolare come norme per la detenzione di animali le raccomandazioni della Stazione di ricerca d’economia aziendale e di genio rurale86.
+derate in particolare come norme per la detenzione di animali le raccomandazioni
+della Stazione di ricerca d’economia aziendale e di genio rurale86.
 
 513
 
@@ -4332,8 +4327,7 @@ gli stabilimenti che trattano le carcasse di animali;
 
 b.
 
-le installazioni nelle quali le carcasse di animali, loro parti o prodotti di
-origine animale sono raccolti e depositati in vista del trattamento o dell’eliminazione in uno stabilimento che tratta le carcasse di animali;
+le installazioni nelle quali le carcasse di animali, loro parti o prodotti di origine animale sono raccolti e depositati in vista del trattamento o dell’eliminazione in uno stabilimento che tratta le carcasse di animali;
 
 c.
 
@@ -4443,8 +4437,7 @@ Campo d’applicazione
 
 a.
 
-per gli impianti per l’applicazione di vernici e per la stampa con sostanze
-organiche come colori, vernici o sostanze plastiche;
+per gli impianti per l’applicazione di vernici e per la stampa con sostanze organiche come colori, vernici o sostanze plastiche;
 
 b.
 
@@ -4718,7 +4711,7 @@ stabilire, in deroga al capoverso 1 lettera h, un valore limite d’emissione de
 
 715
 
-...
+…
 
 716
 
@@ -4993,8 +4986,7 @@ Con un flusso di massa pari o superiore a 2500 g/h.
 
 Divieto di incenerimento in piccoli impianti
 
-È vietato bruciare rifiuti biogeni solidi e prodotti dell’agricoltura secondo la
-cifra 741 negli impianti con una potenza termica inferiore a 70 kW.
+È vietato bruciare rifiuti biogeni solidi e prodotti dell’agricoltura secondo la cifra 741 negli impianti con una potenza termica inferiore a 70 kW.
 
 8
 81
@@ -5065,9 +5057,8 @@ l'impianto è fatto funzionare per almeno
 l'80 per cento all'anno con tali sostanze
 – in caso di alimentazione con combustibili
 o carburanti liquidi
-– Ossidi d’azoto (NOx), indicati come
-mg/m3
-diossido d’azoto (NO2)
+– Ossidi d’azoto (NOx), indicati come diossimg/m3
+do d’azoto (NO2)
 – in caso di alimentazione con combustibili
 o carburanti gassosi ai sensi dell’allegato
 5 cifra 41 capoverso 1
@@ -5399,16 +5390,14 @@ alogenate sia pari o inferiore a 1 g/m3 nell’area dalla quale vengono tolti;
 c.
 
 i gas di scarico aspirati devono essere lavati in un separatore. Le emissioni di
-sostanze organiche alogenate ai sensi dell’allegato 1 cifra 72 non devono
-superare un flusso di massa di 100 g/h e le emissioni di sostanze organiche
+sostanze organiche alogenate ai sensi dell’allegato 1 cifra 72 non devono superare un flusso di massa di 100 g/h e le emissioni di sostanze organiche
 alogenate ai sensi dell’allegato 1 cifra 83 non devono superare un flusso di
 massa di 25 g/h. Le limitazioni delle emissioni secondo l’allegato 1 cifre 7 e
 8 non sono applicabili;
 
 d.
 
-al momento di introdurre nell’impianto o di togliere da esso sostanze organiche alogenate, le emissioni devono essere ridotte mediante un sistema di
-ricupero dei gas o provvedimenti equivalenti.
+al momento di introdurre nell’impianto o di togliere da esso sostanze organiche alogenate, le emissioni devono essere ridotte mediante un sistema di ricupero dei gas o provvedimenti equivalenti.
 
 3 Se in un impianto le esigenze di cui al capoverso 2 lettere a e b non possono essere
 
@@ -5510,11 +5499,12 @@ e.
 gli impianti per il riscaldamento d’ambiente locale alimentati con carbone;
 
 Nuovo testo giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124). Aggiornato dai n. II
-delle O del 15 dic. 1997 (RU 1998 223), del 23 giu. 2004 (RU 2004 3561), del 4 lug.
-2007 (RU 2007 3875), del 22 ott. 2008 (RU 2008 5163), del 18 giu. 2010 (RU 2010
-2965), del 14 ott. 2015 (RU 2015 4171), dal n. I dell’O del 3 mar. 2017 (RU 2017 715) e
-dal n. II dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687). Vedi anche
-le disp. trans. della mod. dell’11 apr. 2018 qui avanti.
+delle O del 15 dic. 1997 (RU 1998 223), del 23 giu. 2004 (RU 2004 3561), del
+4 lug. 2007 (RU 2007 3875), del 22 ott. 2008 (RU 2008 5163), del 18 giu. 2010
+(RU 2010 2965), del 14 ott. 2015 (RU 2015 4171), dal n. I dell’O del 3 mar. 2017
+(RU 2017 715) e dal n. II dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018
+(RU 2018 1687). Correzione dell’11 dic. 2018 (RU 2018 4709). Vedi anche le disp. trans.
+della mod. dell’11 apr. 2018 qui avanti.
 
 Inquinamento atmosferico. O
 
@@ -5618,7 +5608,7 @@ devono comunque superare i 250 mg/m3.
 
 413
 
-...
+…
 
 414
 
@@ -5794,9 +5784,8 @@ di scarico del
 mg/m3 100
 3
 – Monossido di carbonio (CO) mg/m 2500
-– Ossidi di zolfo (SOx),
-indicati come anidride
-solforosa (SO2)
+– Ossidi di zolfo (SOx), indicati come anidride solforosa
+(SO2)
 – focolari a turbolenza
 mg/m3
 –
@@ -5806,11 +5795,10 @@ mg/m3
 – altri impianti
 mg/m3
 –
-– Ossidi d’azoto (NOx),
-indicati come diossido
+– Ossidi d’azoto (NOx), indicati come diossido d’azoto
+(NO2)
 mg/m3
 –
-d’azoto (NO2)
 – Ammoniaca e suoi composti,
 1
 3
@@ -6216,8 +6204,7 @@ Esigenze particolari relative a caldaie
 
 1 Le caldaie a carica manuale con una potenza termica nominale pari o inferiore a
 
-500 kW devono essere munite di un accumulatore di calore con un volume di
-almeno 12 litri per ogni litro di combustibile. Il volume non deve essere inferiore a
+500 kW devono essere munite di un accumulatore di calore con un volume di almeno 12 litri per ogni litro di combustibile. Il volume non deve essere inferiore a
 55 litri per kW di potenza termica nominale.
 2 Le caldaie a carica automatica con una potenza termica nominale pari o inferiore a
 
@@ -6275,8 +6262,8 @@ al capoverso 2 lettera b.
 4 Per le caldaie con una potenza termica pari o inferiore a 70 kW alimentate con
 
 legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 lettere a, b o d numero 1,
-nell’ambito dei controlli degli impianti a combustione non devono essere misurate le
-emissioni di particelle solide.
+nell’ambito dei controlli periodici degli impianti a combustione non devono essere
+misurate le emissioni di particelle solide.
 5 L’UFAM raccomanda procedure di misurazione e di valutazione idonee.
 6 Per gli apparecchi per il riscaldamento d’ambiente locale non sottoposti a misura-
 
@@ -6463,7 +6450,7 @@ E1
 E ( 21  B1 )
 E ( 21  B1 )
 + G2  2
-+ ... + Gn  n
++ … + Gn  n
 Etot
 Etot ( 21  B2 )
 Etot ( 21  Bn )
@@ -6482,13 +6469,13 @@ Inquinamento atmosferico. O
 
 814.318.142.1
 
-G1, G2 ... Gn
+G1, G2 … Gn
 
 =
 
 valore limite d’emissione dei diversi combustibili93
 
-E1, E2 ... En
+E1, E2 … En
 
 =
 
@@ -6498,9 +6485,9 @@ Etot
 
 =
 
-E1 + E2 + ... + En
+E1 + E2 + … + En
 
-B1, B2 ... Bn
+B1, B2 … Bn
 
 =
 
@@ -6779,8 +6766,7 @@ il nome del fabbricante o il marchio dell’impianto;
 
 b.
 
-la designazione commerciale, la categoria tipologica o il numero del
-modello;
+la designazione commerciale, la categoria tipologica o il numero del modello;
 
 c.
 
@@ -6846,8 +6832,7 @@ Esigenze per i sistemi di filtro antiparticolato
 a.
 
 separare il 97 per cento delle particelle solide di diametro compreso tra 20 e
-300 nm, da nuovi e dopo 1000 ore di funzionamento in un’utilizzazione
-tipica;
+300 nm, da nuovi e dopo 1000 ore di funzionamento in un’utilizzazione tipica;
 
 b.
 
@@ -6860,13 +6845,11 @@ pressione pericolose per il funzionamento, lanci un apposito allarme e interromp
 
 d.
 
-presentare un coefficiente d’opacità inferiore a 0.15 m-1 durante la libera
-accelerazione del motore;
+presentare un coefficiente d’opacità inferiore a 0.15 m-1 durante la libera accelerazione del motore;
 
 e.
 
-essere fabbricati in modo tale da renderne impossibile l’installazione in
-senso contrario alla direzione d’attraversamento del flusso;
+essere fabbricati in modo tale da renderne impossibile l’installazione in senso contrario alla direzione d’attraversamento del flusso;
 
 f.
 
@@ -6962,8 +6945,7 @@ esibirli alle autorità.
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
 Worblentalstr. 68, 3063 Ittigen o acquistata presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 101 Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite
-(UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei
-dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori
+(UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori
 agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione e compressione; modificato dalla serie di modifiche 1 in vigore dal 22 gennaio 2015
 (add. 131 rev. 1). Fonte: www. unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
 
@@ -7134,8 +7116,7 @@ Fosforo
 
 Applicabilità dell’allegato 2, cifra 71
 
-Gli altri composti organici liquidi che non soddisfano le esigenze secondo la
-cifra 132 sono considerati rifiuti speciali.
+Gli altri composti organici liquidi che non soddisfano le esigenze secondo la cifra 132 sono considerati rifiuti speciali.
 
 2
 
@@ -7170,10 +7151,7 @@ la legna allo stato naturale, non in pezzi, in particolare pellets, pezzetti min
 c.
 
 gli scarti di legno provenienti dalla lavorazione del legno a livello industriale
-e artigianale, purché il legno sia dipinto, rivestito, incollato o trattato
-secondo processi simili; è escluso il legno che è stato impregnato con un
-procedimento a getto oppure ricoperto con un rivestimento contenente
-composti organo-alogenati;
+e artigianale, purché il legno sia dipinto, rivestito, incollato o trattato secondo processi simili; è escluso il legno che è stato impregnato con un procedimento a getto oppure ricoperto con un rivestimento contenente composti organo-alogenati;
 
 d.
 
@@ -7251,8 +7229,7 @@ l’idrogeno;
 d.
 
 i gas assimilabili al gas naturale, al gas di petrolio o al gas di città, come il
-biogas, il gas risultante dalla gassificazione di legna da ardere secondo la
-cifra 31 capoverso 1 lettere a, b o d numero 1 o i gas provenienti dagli impianti di depurazione delle acque;
+biogas, il gas risultante dalla gassificazione di legna da ardere secondo la cifra 31 capoverso 1 lettere a, b o d numero 1 o i gas provenienti dagli impianti di depurazione delle acque;
 
 e.
 
@@ -7826,9 +7803,12 @@ a 10 µm.
 
 814.318.142.1
 
-96
-
 Protezione dell’equilibrio ecologico
+
+Determinazione del parametro H0 per camini industriali
+Diagramma 1
+
+96
 
 Inquinamento atmosferico. O
 
@@ -7916,8 +7896,7 @@ Ozono (O3)
 
 Polvere in sospensione (PM10)a 20 µg/m3
 
-Valore annuo medio
-(media aritmetica)
+Valore annuo medio (media aritmetica)
 
 50 µg/m3
 
@@ -7930,8 +7909,7 @@ Polvere in sospensione
 
 10 µg/m3
 
-Valore annuo medio
-(media aritmetica)
+Valore annuo medio (media aritmetica)
 
 Cadmio (Cd) nella polvere in
 sospensione (PM10)

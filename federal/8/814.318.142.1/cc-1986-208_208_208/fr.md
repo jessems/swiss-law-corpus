@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180601-fr-pdf-a.pdf"
+version: "2018-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20181211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20181211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’air
 814.318.142.1
 
 (OPair)
-du 16 décembre 1985 (Etat le 1er juin 2018)
+du 16 décembre 1985 (Etat le 11 décembre 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection de
@@ -3507,17 +3507,17 @@ chlorure de vinyle
 
 de l’annexe 1 sont valables indépendamment des débits massiques qui y sont fixes.
 
-43
-
-814.318.142.1
-
-Protection de l’équilibre écologique
-
 25
 
 …
 
+43
+
+814.318.142.1
+
 26
+
+Protection de l’équilibre écologique
 
 Fabrication et préparation de produits phytosanitaires
 
@@ -5329,7 +5329,8 @@ ch. II des O du 15 déc. 1997 (RO 1998 223), du 23 juin 2004 (RO 2004 3561), du
 4 juil. 2007 (RO 2007 3875), du 22 oct. 2008 (RO 2008 5163), du 18 juin 2010
 (RO 2010 2965), du 14 oct. 2015 (RO 2015 4171), le ch. I de l’O du 3 mars 2017
 (RO 2017 715) et le ch. II de l’O du 11 avr. 2018, en vigueur depuis le 1er juin 2018
-(RO 2018 1687). Voir aussi les disp. trans. de la mod. du du 11 avr. 2018 ci-devant.
+(RO 2018 1687). L’erratum du 11 déc. 2018 ne concerne que le texte italien
+(RO 2018 4709). Voir aussi les disp. trans. de la mod. du 11 avr. 2018 ci-devant.
 
 Protection de l’air. O
 
@@ -7736,16 +7737,16 @@ Substances selon l’annexe 1, ch. 8:
 
 Poussières fines en suspension dont le diamètre aérodynomique est inférieur à 10m).
 
-Détermination du paramètre Ho pour les cheminées industrielles
-Diagramme 1
-
 95
 
 814.318.142.1
 
-96
-
 Protection de l’équilibre écologique
+
+Détermination du paramètre Ho pour les cheminées industrielles
+Diagramme 1
+
+96
 
 Protection de l’air. O
 
@@ -7915,26 +7916,25 @@ d = jour
 a Poussières fines en suspension d’un diamètre aérodynamique inférieur à 10 µm.
 b Poussières fines en suspension d’un diamètre aérodynamique inférieur à 2,5 µm.
 
-99
-
-814.318.142.1
-
-Protection de l’équilibre écologique
-
 Table des matières
 
 Chapitre 1 Dispositions générales
-But et champ d’application ............................................................ Art. 1
-Définitions ..................................................................................... Art. 2
+But et champ d’application .............................................................Art. 1
+Définitions ......................................................................................Art. 2
 
 Chapitre 2 Emissions
 Section 1 Limitation des émissions dues aux nouvelles
 installations stationnaires
 Limitation préventive des émissions selon les annexes 1 à
-4 ..................................................................................................... Art. 3
-Limitation préventive des émissions par l’autorité ........................ Art. 4
-Limitation plus sévère des émissions par l’autorité ....................... Art. 5
-Captage et évacuation des émissions ............................................. Art. 6
+4 ......................................................................................................Art. 3
+Limitation préventive des émissions par l’autorité ........................Art. 4
+Limitation plus sévère des émissions par l’autorité .......................Art. 5
+Captage et évacuation des émissions ..............................................Art. 6
+99
+
+814.318.142.1
+
+Protection de l’équilibre écologique
 
 Section 2 Limitation des émissions des installations
 stationnaires existantes
@@ -7959,30 +7959,30 @@ Limitation préventive des émissions dues aux
 infrastructures destinées aux transports ....................................... Art. 18
 Mesures contre les immissions excessives dues au trafic ............ Art. 19
 
+Section 4a Exigences applicables aux machines de
+chantier et à leurs systèmes de filtres à particules
+Exigences ................................................................................... Art. 19a
+Preuve de conformité ................................................................. Art. 19b
+
+Section 5 Mise dans le commerce d’installations de
+combustion
+Conditions de mise dans le commerce......................................... Art. 20
+Preuve de conformité ................................................................. Art. 20a
+
+Section 5a Exigences applicables aux machines et
+appareils équipés d’un moteur à combustion
+Exigences ................................................................................... Art. 20b
+Preuve de conformité ..................................................................Art. 20c
+
+Section 5b Mise en service d’installations de
+combustion
+Conditions de mise en service ................................................... Art. 20d
 100
 
 Protection de l’air. O
 
 814.318.142.1
 
-Section 4a Exigences applicables aux machines de
-chantier et à leurs systèmes de filtres à particules
-Exigences ....................................................................................Art. 19a
-Preuve de conformité ..................................................................Art. 19b
-
-Section 5 Mise dans le commerce d’installations de
-combustion
-Conditions de mise dans le commerce .........................................Art. 20
-Preuve de conformité ..................................................................Art. 20a
-
-Section 5a Exigences applicables aux machines et
-appareils équipés d’un moteur à combustion
-Exigences ....................................................................................Art. 20b
-Preuve de conformité .................................................................. Art. 20c
-
-Section 5b Mise en service d’installations de
-combustion
-Conditions de mise en service ....................................................Art. 20d
 Preuve de conformité .................................................................. Art. 20e
 
 Section 6 Combustibles
@@ -8006,28 +8006,28 @@ Prévisions sur les immissions .................................................
 Surveillance de certaines installations ..........................................Art. 29
 Appréciation des immissions ........................................................Art. 30
 
+Section 2 Mesures contre les immissions excessives
+Elaboration d’un plan des mesures ...............................................Art. 31
+Contenu du plan de mesures .........................................................Art. 32
+Réalisation du plan de mesures ....................................................Art. 33
+Demandes des cantons ..................................................................Art. 34
+
+Chapitre 4 Dispositions finales
+Section 1 Exécution
+Exécution par les cantons .............................................................Art. 35
+Exécution par la Confédération ....................................................Art. 36
+Surveillance du marché des machines de chantier, de leurs
+systèmes de filtres à particules, des installations de
+combustion et des engins de travail ..............................................Art. 37
+Combustibles et carburants...........................................................Art. 38
+Relevés sur la pollution atmosphérique ........................................Art. 39
+Géoinformation...........................................................................Art. 39a
+
 101
 
 814.318.142.1
 
 Protection de l’équilibre écologique
-
-Section 2 Mesures contre les immissions excessives
-Elaboration d’un plan des mesures .............................................. Art. 31
-Contenu du plan de mesures ........................................................ Art. 32
-Réalisation du plan de mesures.................................................... Art. 33
-Demandes des cantons ................................................................. Art. 34
-
-Chapitre 4 Dispositions finales
-Section 1 Exécution
-Exécution par les cantons ............................................................ Art. 35
-Exécution par la Confédération ................................................... Art. 36
-Surveillance du marché des machines de chantier, de leurs
-systèmes de filtres à particules, des installations de
-combustion et des engins de travail ............................................. Art. 37
-Combustibles et carburants .......................................................... Art. 38
-Relevés sur la pollution atmosphérique ....................................... Art. 39
-Géoinformation .......................................................................... Art. 39a
 
 Section 2
 Modification et abrogation du droit en vigueur
@@ -8044,12 +8044,6 @@ d’installations de combustion
 
 Section 4 Entrée en vigueur
 ..................................................................................................... Art. 43
-
-102
-
-Protection de l’air. O
-
-814.318.142.1
 
 Dispositions transitoires de la modification du 20
 novembre 1991
@@ -8072,6 +8066,13 @@ Dispositions transitoires de la modification du 11 avril
 
 Annexes
 Limitation préventive générale des émissions ......................... Annexe 1
+
+102
+
+Protection de l’air. O
+
+814.318.142.1
+
 Limitation complémentaire et dérogatoire des émissions
 pour certaines installations spéciales ....................................... Annexe 2
 Limitation complémentaire et dérogatoire des émissions
