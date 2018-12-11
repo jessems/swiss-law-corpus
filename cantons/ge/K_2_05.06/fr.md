@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178760/fr"
+version: "2018-12-12"
+source: "https://www.lexfind.ch/tolv/178761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -505,7 +505,7 @@ faire face aux situations d'urgence.
 3 Des procédures doivent garantir le bon déroulement de l'acte. Toute vaccination doit de plus être documentée et figurer dans le dossier du patient.
 Art. 68C(16) Vaccinations
 1 La vaccination en pharmacie n'est pas soumise à ordonnance médicale.
-2 Seules les personnes âgées entre 16 et 65 ans ne présentant pas de facteurs de risques peuvent être vaccinées en pharmacie.
+2 Seules les personnes de plus de 16 ans ne présentant pas de facteurs de risques peuvent être vaccinées en pharmacie. (19)
 3 Une directive établie par le médecin cantonal et le pharmacien cantonal précise les modalités concernant le déroulement de la vaccination, notamment le type de vaccin admis.
 Art. 69 Dossier du patient
 Le pharmacien responsable doit tenir, pour chaque patient, un dossier contenant au minimum les informations relatives à la remise de produits thérapeutiques sur ordonnance. Celui-ci
@@ -776,6 +776,8 @@ n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
 n.t. : 19/1b, 41/1b, 55/b, 56/1 phr. 1, 57, 59, 64/2 phr. 1, 64/2 phr. 2, 67, 68B/1, 80/b
 18. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2)
 04.09.2018
+19. n.t. : 68C/2
+05.12.2018
 
 01.07.2007
 05.07.2007
@@ -800,3 +802,4 @@ Modifications :
 31.08.2016
 06.06.2018
 04.09.2018
+12.12.2018
