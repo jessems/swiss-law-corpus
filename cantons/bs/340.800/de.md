@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.800"
 title: "Verordnung über Chemikalien"
 lang: "de"
-version: "2016-08-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.800/versions/4499/show_as_json"
+version: "2018-12-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.800/versions/4553/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3793"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Chemikalien[^1]
 
 (Chemikalienverordnung)
 
-Vom 16. August 2016 (Stand 21. August 2016)
+Vom 16. August 2016 (Stand 13. Dezember 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -72,9 +72,9 @@ beschliesst:
 
 |  | Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze: |
 |---|---|
-| Leiterin bzw. Leiter der einzelnen Kontrollorgane | CHF 170 |
-| Sachbearbeiterin bzw. Sachbearbeiter | CHF 130 |
-| Mitarbeiterin bzw. Mitarbeiter des Sekretariats | CHF 80 |
+| Leiterin bzw. Leiter der Dienststelle \* | Fr. 190 \* |
+| Sachbearbeiterin bzw. Sachbearbeiter | Fr. 145 \* |
+| Mitarbeiterin bzw. Mitarbeiter des Sekretariats | Fr. 90 \* |
 
 <sup>2</sup> Angebrochene Viertelstunden werden je zu einem Viertel der vorstehend aufgeführten Beträge verrechnet.
 
@@ -103,12 +103,20 @@ KB 20.08.2016
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.08.2016 | 21.08.2016 | Erlass | Erstfassung | KB 20.08.2016 |
+| 04.12.2018 | 13.12.2018 | § 7 Abs. 1, Tabelle, "Leiterin bzw. Leiter der Dienststelle" | umbenannt | KB 08.12.2018 |
+| 04.12.2018 | 13.12.2018 | § 7 Abs. 1, Tabelle, "Leiterin bzw. Leiter der Dienststelle" / "Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze:" | geändert | KB 08.12.2018 |
+| 04.12.2018 | 13.12.2018 | § 7 Abs. 1, Tabelle, "Sachbearbeiterin bzw. Sachbearbeiter" / "Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze:" | geändert | KB 08.12.2018 |
+| 04.12.2018 | 13.12.2018 | § 7 Abs. 1, Tabelle, "Mitarbeiterin bzw. Mitarbeiter des Sekretariats" / "Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze:" | geändert | KB 08.12.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.08.2016 | 21.08.2016 | Erstfassung | KB 20.08.2016 |
+| § 7 Abs. 1, Tabelle, "Leiterin bzw. Leiter der Dienststelle" | 04.12.2018 | 13.12.2018 | umbenannt | KB 08.12.2018 |
+| § 7 Abs. 1, Tabelle, "Leiterin bzw. Leiter der Dienststelle" / "Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze:" | 04.12.2018 | 13.12.2018 | geändert | KB 08.12.2018 |
+| § 7 Abs. 1, Tabelle, "Sachbearbeiterin bzw. Sachbearbeiter" / "Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze:" | 04.12.2018 | 13.12.2018 | geändert | KB 08.12.2018 |
+| § 7 Abs. 1, Tabelle, "Mitarbeiterin bzw. Mitarbeiter des Sekretariats" / "Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze:" | 04.12.2018 | 13.12.2018 | geändert | KB 08.12.2018 |
 
 [^1]: Mit Schreiben vom 1. September 2016 dem Bund zur Kenntnis gebracht.
 [^2]: SR 813.1.
