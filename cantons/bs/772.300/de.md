@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2018-07-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4471/show_as_json"
+version: "2018-12-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 26. Juli 2018)
+Vom 11. Februar 2009 (Stand 13. Dezember 2018)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -408,13 +408,31 @@ beschliesst:
 
 <sup>3</sup> Die IWB können die Haftung bei der Erbringung von gewerblichen Leistungen vertraglich abweichend von diesen Bestimmungen regeln.
 
-## VII. 3. Videoüberwachung
+## VII. 3. Videoüberwachung und Einsatz von intelligenten, fernauslesbaren Messeinrichtungen \*
 
 ###### § 35
 
 <sup>1</sup> Die IWB können zum Schutz ihrer Anlagen und Leitungen Bildübermittlungs- und Bildaufzeichnungsgeräte einsetzen und deren Signale aufzeichnen.
 
 <sup>2</sup> Für die Auswahl und Kennzeichnung der überwachten Orte sowie die Aufbewahrungsfristen gelten die anwendbaren Datenschutzbestimmungen.
+
+###### § 35a \*
+
+<sup>1</sup> Die IWB sind berechtigt, mit Hilfe intelligenter, fernauslesbarer Messeinrichtungen (Smart Meter) Personendaten ohne Einwilligung der betroffenen Personen zu bearbeiten, soweit dies erforderlich ist für
+
+- a) die Lieferung von Energie und Wasser (insbesondere für die Erstellung von Verbrauchsprognosen, Bilanzgruppenmeldungen, Leistungsnominationen, die Energiebeschaffung und das Portfoliomanagement);
+- b) die Messung des Energie- und Wasserverbrauchs, der Energieproduktion und der Einspeisemenge;
+- c) die Abrechnung des Energie- und Wasserverbrauchs und die Vergütung von Einspeisemengen;
+- d) die Ermittlung des Netzzustandes und die Sicherstellung sicherer, effizienter und leistungsstarker Netze;
+- e) das Auffinden und Unterbinden von Leistungserschleichungen.
+
+<sup>2</sup> Die IWB sind zudem berechtigt, mit Einwilligung der betroffenen Personen Personendaten zum Zwecke der Entwicklung und Bereitstellung von Energiedienstleistungen zu bearbeiten.
+
+<sup>3</sup> Die Einzelheiten der Datenbearbeitung gemäss Abs. 1 und 2 werden in vom Verwaltungsrat zu erlassenden und vom Regierungsrat zu genehmigenden Ausführungsbestimmungen für jedes Medium (Elektrizität, Erdgas, Fernwärme und Wasser) separat geregelt. Diese Ausführungsbestimmungen zur Datenbearbeitung sind der oder dem kantonalen Datenschutzbeauftragten im Rahmen eines Vorabkontrollverfahrens vorzulegen.
+
+<sup>4</sup> Ausserhalb ihres öffentlichen Auftrags sind die IWB überdies berechtigt, über die Schnittstellen am Smart Meter Personendaten zu bearbeiten, wenn und soweit die betroffene Person sie dazu beauftragt und nach angemessener Information über den Zweck und Inhalt der Datenbearbeitung darin schriftlich eingewilligt hat. Die IWB haben ausserdem sicherzustellen, dass die erhobenen Personendaten durch angemessene technische und organisatorische Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
+
+<sup>5</sup> Die mit Smart Meter erhobenen Personendaten und Persönlichkeitsprofile sind nach zwölf Monaten zu vernichten, sofern sie nicht abrechnungsrelevant oder anonymisiert sind oder die betroffene Person in eine längere Aufbewahrung einwilligt. Vorbehalten bleibt das Bundesrecht.
 
 # VIII. Haftung und Rechtspflege
 
@@ -514,6 +532,8 @@ KB 14.02.2009
 | 14.12.2017 | 26.07.2018 | § 27 Abs. 2 | geändert | KB 16.12.2017 |
 | 14.12.2017 | 26.07.2018 | § 27 Abs. 3 | geändert | KB 16.12.2017 |
 | 14.12.2017 | 26.07.2018 | § 30 Abs. 3 | geändert | KB 16.12.2017 |
+| 19.09.2018 | 13.12.2018 | Titel VII. 3. | geändert | KB 22.09.2018 |
+| 19.09.2018 | 13.12.2018 | § 35a | eingefügt | KB 22.09.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -538,6 +558,8 @@ KB 14.02.2009
 | § 29 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 29 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 | § 30 Abs. 3 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
+| Titel VII. 3. | 19.09.2018 | 13.12.2018 | geändert | KB 22.09.2018 |
+| § 35a | 19.09.2018 | 13.12.2018 | eingefügt | KB 22.09.2018 |
 | § 45 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 
 [^1]: Softwarebedingte redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
