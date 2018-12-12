@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.900"
 title: "Verordnung über die Gebühren des Kantonalen Laboratoriums im Bereich der Umweltschutzgesetzgebung"
 lang: "de"
-version: "2004-03-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.900/versions/3968/show_as_json"
+version: "2018-12-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.900/versions/4555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3236"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren des Kantonalen Laboratoriums im Bereich der Umweltschutzgesetzgebung
 
-Vom 7. April 1992 (Stand 14. März 2004)
+Vom 7. April 1992 (Stand 13. Dezember 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -50,11 +50,11 @@ erlässt folgende Verordnung:
 
 <sup>1</sup> Die Berechnung der Tätigkeit der Kontrollorgane erfolgt nach dem getätigten Aufwand. Vorbehalten bleiben Pauschaltarife, die in eidgenössischen und kantonalen Gesetzen und Verordnungen festgelegt sind.
 
-<sup>2</sup> Pro Stunde und Mitarbeiter bzw. Mitarbeiterin gelten folgende Ansätze: \*
+<sup>2</sup> Pro Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende Ansätze: \*
 
-- a) Leiter oder Leiterin der einzelnen Kontrollorgane:[^4]
-- b) Sachbearbeiter oder Sachbearbeiterin:
-- c) Mitarbeiter oder Mitarbeiterin des Sekretariates:
+- a) \* Leiterin bzw. Leiter der Dienststelle:[^4]
+- b) \* Sachbearbeiterin bzw. Sachbearbeiter:
+- c) \* Mitarbeiterin bzw. Mitarbeiter des Sekretariates:
 
 Zusätzlich zu diesen Kosten werden – entsprechend dem Aufwand – Computerstunden sowie ausserordentliche Aufwendungen für Messungen usw. verrechnet.
 
@@ -82,6 +82,9 @@ KB 11.04.1992
 |---|---|---|---|---|
 | 07.04.1992 | 12.04.1992 | Erlass | Erstfassung | KB 11.04.1992 |
 | 09.03.2004 | 14.03.2004 | § 5 Abs. 2 | geändert | - |
+| 04.12.2018 | 13.12.2018 | § 5 Abs. 2, lit. a) | geändert | KB 08.12.2018 |
+| 04.12.2018 | 13.12.2018 | § 5 Abs. 2, lit. b) | geändert | KB 08.12.2018 |
+| 04.12.2018 | 13.12.2018 | § 5 Abs. 2, lit. c) | geändert | KB 08.12.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -89,6 +92,9 @@ KB 11.04.1992
 |---|---|---|---|---|
 | Erlass | 07.04.1992 | 12.04.1992 | Erstfassung | KB 11.04.1992 |
 | § 5 Abs. 2 | 09.03.2004 | 14.03.2004 | geändert | - |
+| § 5 Abs. 2, lit. a) | 04.12.2018 | 13.12.2018 | geändert | KB 08.12.2018 |
+| § 5 Abs. 2, lit. b) | 04.12.2018 | 13.12.2018 | geändert | KB 08.12.2018 |
+| § 5 Abs. 2, lit. c) | 04.12.2018 | 13.12.2018 | geändert | KB 08.12.2018 |
 
 [^1]: SR 814.01.
 [^2]: SG 780.100.
