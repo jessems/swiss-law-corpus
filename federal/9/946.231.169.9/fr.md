@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordonnance du 12 août 2015 instituant des mesures à l'encontre de la République du Soudan du Sud"
 lang: "fr"
-version: "2018-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180803-fr-pdf-a.pdf"
+version: "2018-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20181214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20181214-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République du Soudan du Sud
 
 946.231.169.9
 
-du 12 août 2015 (Etat le 3 août 2018)
+du 12 août 2015 (Etat le 14 décembre 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -35,64 +35,81 @@ de toute sorte, y compris les armes et les munitions, les véhicules et les équ
 militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
 rechange, à destination de la République du Soudan du Sud ou à des fins d’utilisation en République du Soudan du Sud sont interdits.
 2 La fourniture directe ou indirecte de services de toute sorte, y compris les services
-financiers, les services de courtage et la formation technique ainsi que l’octroi direct
-ou indirect de moyens financiers liés à la vente, à la fourniture, à l’exportation, au
-transit, à la fabrication ou à l’utilisation des biens cités à l’al. 1 ou en relation avec
-des activités militaires en République du Soudan du Sud sont interdits.
-3 Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à l’exportation tempo-
+financiers, les services de courtage, la formation technique et la mise à disposition
+de mercenaires armés, et l’octroi de moyens financiers liés à la vente, à la fourniture,
+à l’exportation, au transit, à la fabrication ou à l’utilisation des biens cités à l’al. 1 ou
+en relation avec des activités militaires en République du Soudan du Sud sont interdits.2
+3 Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à la vente, à la fourni-
 
-raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
-personnel des Nations Unies, de l’Union européenne (UE), de l’autorité intergouvernementale sur le développement (IGAD) et de la Confédération, de même que
-par les représentants des médias et les agents humanitaires, pour leur usage personnel.
-4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
-
-compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
-exceptions aux interdictions prévues aux al. 1 et 2 pour:
+ture, à l’exportation ou au transit:
 a.
 
-la vente, la fourniture, l’exportation et le transit:
-1. de biens d’équipement militaires non létaux destinés exclusivement à
-un usage humanitaire, de protection ou à des programmes des Nations
-Unies, de l’UE, de l’Union africaine (UA), de l’IGAD ou de la Confédération pour la mise en place d’institutions,
+de biens d’équipement militaires et de matériel connexe, ni à l’assistance et à
+la formation techniques connexes, exclusivement destinés à appuyer le personnel des Nations Unies, notamment la Mission des Nations Unies au Soudan du Sud et la Force intérimaire de sécurité des Nations unies pour Abyei,
+ou destinés à son usage;
+
+b.
+
+de vêtements de protection, y compris les gilets et casques pare-balles, temporairement exportés au Soudan du Sud par le personnel des Nations Unies
+ou de la Confédération, les représentants des médias ou les agents humanitaires, pour leur usage personnel.3
 
 RO 2015 2847
 1
 RS 946.231
+2
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 14 déc. 2018
+(RO 2018 4557).
+3
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 14 déc. 2018
+(RO 2018 4557).
 
 1
 
 946.231.169.9
-2.
-3.
-4.
-5.
 
 Commerce extérieur
 
-de biens d’équipement militaires non létaux destinés exclusivement à
-soutenir le processus de réforme du secteur de la sécurité en République
-du Soudan du Sud,
-de matériel destiné à des opérations de gestion de crise des Nations
-Unies, de l’UE, de l’UA ou de la Confédération,
-de matériel de déminage devant servir aux opérations de déminage,
-de véhicules non destinés au combat équipés de matériaux antibalistiques, aux seules fins de la protection, en République du Soudan du
-Sud, du personnel des Nations Unies, de l’UE, de l’UA, de l’IGAD ou
-de la Confédération;
+4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
+
+compétents du Département fédéral des affaires étrangères (DFAE) et notification
+préalable au comité compétent du Conseil de sécurité de l’ONU, autoriser des
+exceptions aux interdictions prévues aux al. 1 et 2 pour la vente, la fourniture,
+l’exportation ou le transit:
+a.
+
+de matériel militaire non létal destiné exclusivement à un usage humanitaire
+ou de protection ainsi qu’à l’assistance et à la formation techniques connexes;
 
 b.
 
-la fourniture d’une assistance technique, de services de courtage, d’autres
-services, ou de moyens financiers en rapport avec les biens d’équipement
-militaires visés à la let. a, ch. 1, ou le matériel visé à la let. a, ch. 3;
+de biens d’équipement militaires et d’autre matériel connexe temporairement
+exportés au Soudan su Sud par les forces d’un Etat qui contribue, conformément au droit international, uniquement et directement à la protection ou
+l’évacuation de ses ressortissants et de ceux dont il a la responsabilité consulaire au Soudan du Sud;
 
 c.
 
-la fourniture d’une assistance technique ou de moyens financiers en rapport
-avec les biens d’équipement militaires visés à la let. a, ch. 2.
+de biens d’équipement militaires et d’autre matériel connexe, la fourniture
+d’assistance et de formation techniques connexes, destinés exclusivement à
+la Force régionale d’intervention de l’Union africaine ou visant à l’appuyer
+et pouvant être utilisés exclusivement dans le cadre des opérations régionales de lutte contre «l’Armée de résistance du Seigneur».4
 
-5 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens2 et de la
+4bis Le SECO peut, après consultation des services compétents du DFAE et en conformité avec les décisions du comité compétent du Conseil de sécurité de l’ONU,
+autoriser des exceptions aux interdictions prévues aux al. 1 et 2 pour:
 
-loi fédérale du 13 décembre 1996 sur le matériel de guerre3 sont réservées.
+a.
+
+la vente, la fourniture, l’exportation ou le transit de biens d’équipement militaires et d’autre matériel connexe, la fourniture d’assistance et de formation
+techniques connexes, destinés exclusivement à appuyer la mise en œuvre de
+l’accord de paix;
+
+b.
+
+d’autres ventes ou livraisons de biens d’équipement militaires et d’autre
+matériel connexe ou la fourniture d’une assistance ou de personnel.5
+
+5 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens6 et de la
+
+loi fédérale du 13 décembre 1996 sur le matériel de guerre7 sont réservées.
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -100,7 +117,29 @@ Gel des avoirs et des ressources économiques
 1 Sont gelés les avoirs et les ressources économiques appartenant à ou sous contrôle
 
 direct ou indirect:
-a.4 des personnes physiques, entreprises et entités citées dans les annexes 1 et 2;
+a.8 des personnes physiques, entreprises et entités citées dans les annexes 1 et 2;
+
+4
+5
+6
+7
+8
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 14 déc. 2018
+(RO 2018 4557).
+Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 14 déc. 2018
+(RO 2018 4557).
+RS 946.202
+RS 514.51
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+
+Mesures à l’encontre de la République du Soudan du Sud. O
+
+946.231.169.9
+
 b.
 
 des personnes physiques, entreprises et entités agissant au nom ou selon les
@@ -117,13 +156,6 @@ visées par le gel des avoirs ou de mettre à leur disposition, directement ou i
 3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
 
 comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
-
-2
-3
-4
-
-2
-
 a.
 
 de prévenir des cas de rigueur;
@@ -140,25 +172,19 @@ d.
 
 de sauvegarder les intérêts de la Suisse.
 
-RS 946.202
-RS 514.51
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
-à 18h00 (RO 2018 1213).
-
-Mesures à l’encontre de la République du Soudan du Sud. O
-
-946.231.169.9
-
 4 Le SECO délivre les autorisations au sens de l’al. 3, après avoir consulté les ser-
 
 vices compétents du DFAE et du Département fédéral des finances, et, le cas échéant, après notification au comité compétent du Conseil de sécurité des Nations Unies
 et en conformité avec les décisions dudit comité et les résolutions pertinentes de
-l’ONU.5
+l’ONU.9
 Art. 3
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+
+9
+
 a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
@@ -178,6 +204,15 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+
+3
+
+946.231.169.9
+
+Commerce extérieur
+
 c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les
@@ -195,36 +230,18 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
-citées dans les annexes 1 et 2.6
+citées dans les annexes 1 et 2.10
 2 Le Secrétariat d’Etat aux migrations (SEM) peut accorder des dérogations aux
 
-personnes visées à l’annexe 1:7
-
-5
-6
-7
-
+personnes visées à l’annexe 1:11
 a.
 
 si l’entrée ou le transit sont nécessaires aux fins d’une procédure judiciaire;
 
 b.
 
-en conformité avec le par. 11 de la résolution 2206 (2015)8 et les décisions
+en conformité avec le par. 11 de la résolution 2206 (2015)12 et les décisions
 du comité compétent du Conseil de sécurité des Nations Unies.
-
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
-à 18h00 (RO 2018 1213).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
-à 18h00 (RO 2018 1213).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
-à 18h00 (RO 2018 1213).
-
-3
-
-946.231.169.9
-
-Commerce extérieur
 
 3 Il peut, pour des personnes physiques visées à l’annexe 2, accorder des exceptions:
 
@@ -239,7 +256,7 @@ Soudan du Sud, ou
 
 c.
 
-si la sauvegarde d’intérêts suisses l’exige.9
+si la sauvegarde d’intérêts suisses l’exige.13
 
 Section 2
 
@@ -260,7 +277,29 @@ l’art. 4.
 
 saires pour le gel des ressources économiques, par exemple la mention d’un blocage
 du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
+10
+11
+12
+
+13
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
+à 18h00 (RO 2018 1213).
+Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
+ligne à l’adresse: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité >
+Documents > Résolutions.
+Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18h00
+(RO 2018 1213).
+
+Mesures à l’encontre de la République du Soudan du Sud. O
+
 Art. 6
+
+946.231.169.9
 
 Déclaration obligatoire
 
@@ -286,32 +325,16 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-8
-
-9
-
-4
-
-Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
-ligne à l’adresse: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité >
-Documents > Résolutions.
-Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018 à 18h00
-(RO 2018 1213).
-
-Mesures à l’encontre de la République du Soudan du Sud. O
-
-946.231.169.9
-
 Section 3
-Reprise automatique de listes, publication et entrée en vigueur10
-Art. 811
+Reprise automatique de listes, publication et entrée en vigueur14
+Art. 815
 
 Reprise automatique des listes des personnes physiques, entreprises
 et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
 sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement.
-Art. 8a12
+Art. 8a16
 
 Publication
 
@@ -323,9 +346,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 août 2015 à 18 heures.
 
-10
-11
-12
+14
+15
+16
 
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
 à 18h00 (RO 2018 1213).
@@ -340,20 +363,7 @@ Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 28 mars 20
 
 Commerce extérieur
 
-Annexe13
-
-13
-
-6
-
-Abrogée par le ch. II al. 1 de l’O du 28 mars 2018, avec effet au 28 mars 2018 à 18h00
-(RO 2018 1213).
-
-Mesures à l’encontre de la République du Soudan du Sud. O
-
-946.231.169.9
-
-Annexe 114
+Annexe 117
 (art. 2, al. 1, let. a, 4, al. 1 et 2, 8 et 8a)
 
 Personnes physiques visées par les sanctions financières
@@ -361,20 +371,22 @@ et par l’interdiction d’entrée et de transit et entreprises et
 entités visées par les sanctions financières
 Remarque
 
-14
-15
+17
+18
 
-16
+19
+
+6
 
 1.
 
 La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou
-par son comité compétent15.
+par son comité compétent18.
 
 2.
 
 En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur
-communication par les Nations Unies16.
+communication par les Nations Unies19.
 
 Anciennement annexe. Nouvelle teneur selon le ch. II de l’O du 28 mars 2018, en vigueur
 depuis le 28 mars 2018 à 18h00 (RO 2018 1213).
@@ -386,22 +398,18 @@ La banque de données SESAM est librement accessible sur Internet: www.seco.admi
 sanctions > Sanctions / Embargos. Une version imprimée des listes peut être commandée
 auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
-7
+Mesures à l’encontre de la République du Soudan du Sud. O
 
 946.231.169.9
 
-Commerce extérieur
-
-Annexe 217
+Annexe 220
 (art. 2, al. 1, let. a, 4, al. 1 et 3, et 8a)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit et entreprises et entités visées
 par les sanctions financières
 
-17
-
-8
+20
 
 Introduite par le ch. II al. 2 de l’O du 28 mars 2018 (RO 2018 1213). Mise à jour selon le
 n. I de l’O du DATEC du 2 aout 2018, en vigueur depuis le 3 août 2018 à 18 heures (RO
@@ -409,3 +417,11 @@ n. I de l’O du DATEC du 2 aout 2018, en vigueur depuis le 3 août 2018 à 18 h
 secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
 Economie extérieure et Coopération économique > Relations économiques > Contrôles à
 l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+
+7
+
+946.231.169.9
+
+8
+
+Commerce extérieur
