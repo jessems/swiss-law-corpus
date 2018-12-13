@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "826.120"
-title: "Decreto esecutivo concernente i comprensori di raccolta dei rifiuti di origine animale"
+title: "Decreto esecutivo concernente i comprensori di raccolta degli scarti di origine animale"
 lang: "it"
-version: "2013-05-21"
-source: "https://www.lexfind.ch/tolv/118589/it"
+version: "2018-12-14"
+source: "https://www.lexfind.ch/tolv/118593/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21517"
 format: "pdf"
 ---
@@ -12,17 +12,17 @@ format: "pdf"
 826.120
 
 Decreto esecutivo
-concernente i comprensori di raccolta dei rifiuti
+concernente i comprensori di raccolta degli scarti
 di origine animale
-(del 14 maggio 2013)
+(del 12 dicembre 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 4 della legge di applicazione alla ordinanza concernente l’eliminazione dei sottoprodotti
-di origine animale del 20 settembre 2010,
+visto l’art. 4 della legge di applicazione all’ordinanza concernente l’eliminazione dei sottoprodotti di
+origine animale del 20 settembre 2010,
 decreta:
 Comprensori regionali
 Art. 1
-Sono istituiti i seguenti comprensori regionali di raccolta dei rifiuti di origine animale:
+Sono istituiti i seguenti comprensori regionali di raccolta degli scarti di origine animale:
 a) regione del Mendrisiotto: Arogno; Balerna; Bissone; Breggia; Brusino-Arsizio; Castel S.
 Pietro; Chiasso; Coldrerio; Maroggia; Melano; Mendrisio; Morbio Inferiore; Novazzano; Riva
 S. Vitale; Rovio; Stabio; Vacallo;
@@ -32,37 +32,37 @@ Cureglia; Curio; Grancia; Gravesano; Isone; Lamone; Lugano; Magliaso; Manno; Mas
 Melide; Mezzovico-Vira; Miglieglia; Monteceneri; Monteggio; Morcote; Muzzano; Neggio;
 Novaggio; Origlio; Paradiso; Ponte Capriasca; Ponte Tresa; Porza; Pura; Savosa; Sessa;
 Sorengo; Torricella-Taverne; Vernate; Vezia; Vico Morcote;
-c) regione del Bellinzonese: Arbedo-Castione; Bellinzona; Biasca; Cadenazzo; Camorino; Claro;
-Cresciano; Gambarogno; Giubiasco; Gnosca; Gorduno, Gudo; Iragna; Lodrino; Lumino;
-Moleno; Monte Carasso; Osogna; Pianezzo; Preonzo; S. Antonino; S. Antonio; Sementina;
+c) regione del Bellinzonese: Arbedo-Castione; Bellinzona; Biasca; Cadenazzo; Gambarogno;
+Lumino; Riviera; S. Antonino;
 d) regione del Locarnese e Vallemaggia: Ascona; Avegno-Gordevio; Bosco Gurin; Brione S.
 Minusio; Brione (Verzasca); Brissago; Campo (Vallemaggia); Centovalli; Cerentino; Cevio;
-Corippo; Cugnasco-Gerra; Frasco; Gordola; Gresso; Isorno; Lavertezzo; Lavizzara; Linescio;
-Locarno; Losone; Maggia; Mergoscia; Minusio; Mosogno; Muralto; Onsernone; Orselina;
-Ronco sopra Ascona; Sonogno; Tenero-Contra; Terre di Pedemonte; Vergeletto; Vogorno;
+Corippo; Cugnasco-Gerra; Frasco; Gordola; Lavertezzo; Lavizzara; Linescio; Locarno;
+Losone; Maggia; Mergoscia; Minusio; Muralto; Onsernone; Orselina; Ronco sopra Ascona;
+Sonogno; Tenero-Contra; Terre di Pedemonte; Vogorno;
 e) distretto di Blenio: Acquarossa; Blenio; Serravalle;
 f) distretto di Leventina: Airolo; Bedretto; Bodio; Dalpe; Faido; Giornico; Personico; Pollegio;
-Prato (Leventina); Quinto; Sobrio.
+Prato (Leventina); Quinto.
 Comuni-sede
 Art. 2
 I Comuni-sede per i centri regionali di raccolta sono:
-a) regione del Mendrisiotto: Mendrisio;
-b) regione del Luganese: Lamone;
-c) regione del Bellinzonese: Giubiasco;
-d) regione del Locarnese e Vallemaggia: Losone;
-e) distretto di Blenio: Dongio;
-f) distretto di Leventina: Faido.
+regione del Mendrisiotto: Mendrisio;
+regione del Luganese: Lamone;
+regione del Bellinzonese: Bellinzona, quartiere Giubiasco;
+regione del Locarnese e Vallemaggia: Losone;
+distretto di Blenio: Acquarossa, quartiere Dongio;
+distretto di Leventina: Faido.
 Abrogazione
 Art. 3
-È abrogato il decreto esecutivo concernente l’istituzione dei comprensori di raccolta dei
-rifiuti di origine animale dell'11 novembre 2003.
+È abrogato il decreto esecutivo concernente i comprensori di raccolta dei rifiuti di
+origine animale del 14 maggio 2013.
 Entrata in vigore
 Art. 4
-Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore. 1
-Pubblicato nel BU 2013, 239.
+Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra
+immediatamente in vigore.1
+
+Pubblicato nel BU 2018, 447.
 
 1
 
-Entrata in vigore: 21 maggio 2013 - BU 2013, 239.
+Entrata in vigore: 14 dicembre 2018 - BU 2018, 445.
 1
