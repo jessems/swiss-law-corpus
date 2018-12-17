@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2016-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20161215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20161215-fr-pdf-a.pdf"
+version: "2018-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20181218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20181218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 15 décembre 2016)
+(Etat le 18 décembre 2018)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -153,13 +153,13 @@ b.
 limite la production et l’utilisation des substances chimiques inscrites à
 l’annexe B, conformément aux dispositions de ladite annexe.
 
-2 Chaque Partie prend des mesures pour s’assurer:
-
 3
 
 0.814.03
 
 Protection de l’équilibre écologique
+
+2 Chaque Partie prend des mesures pour s’assurer:
 
 a.
 
@@ -206,14 +206,13 @@ d’être tenu par les dispositions de la Convention pour cette substance chimiq
 
 des nouveaux pesticides ou des nouvelles substances chimiques industrielles prend
 des mesures de réglementation visant à prévenir la production et l’utilisation de
-nouveaux pesticides ou de nouvelles substances chimiques industrielles qui, compte
-
 4
 
 0.814.03
 
 Convention-POP
 
+nouveaux pesticides ou de nouvelles substances chimiques industrielles qui, compte
 tenu des critères énoncés au par. 1 de l’Annexe D, présentent les caractéristiques de
 polluants organiques persistants.
 4 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
@@ -271,7 +270,6 @@ spécifiques enregistrées expirent cinq ans après la date d’entrée en vigue
 5 A sa première réunion, la Conférence des Parties arrête un processus d’examen des
 
 inscriptions au registre.
-
 5
 
 0.814.03
@@ -1457,26 +1455,20 @@ Utilisation
 Chlordécone*
 No de CAS: 143-50-0
 
-Production
-Utilisation
-
-Néant
-Néant
-
-Dieldrine*
-No de CAS: 60-57-1
-
-Production
-Utilisation
-
-Néant
-Activités agricoles
-
 5
+
 6
 
+Production
+Utilisation
+
+Néant
+Néant
+
 Nouvelle teneur selon les D no SC-7/12, SC-7/13 et SC-7/14 de la Conférence des Parties
-adoptées le 15 mai 2015, en vigueur pour la Suisse depuis le 15 déc. 2016 (RO 2017 725).
+adoptées le 15 mai 2015 (RO 2017 725). Mise à jour selon les D no SC-8/10, SC-8/11 et
+SC-8/12 de la Conférence des Parties adoptées le 5 mai 2017, en vigueur pour la Suisse
+depuis le 18 déc. 2018 (RO 2019 603).
 Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée
 pour les dérogations spécifiques énumérées à l’Annexe A concernant l’aldrine, le chlordane, la dieldrine, l’heptachlore, l’hexachlorobenzène et le mirex. Par conséquent, conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
 être accepté pour ces dérogations spécifiques, lesquelles sont indiquées en italique dans le
@@ -1486,28 +1478,84 @@ tableau ci-dessus.
 
 0.814.03
 
-Protection de l’équilibre écologique
-
 Substance chimique
+
+Protection de l’équilibre écologique
 
 Activité
 
 Dérogation spécifique
 
+Décabromodiphenyléther Production
+(BDE-209) du décabromodiphenyléther commercial Utilisation
+(no de CAS: 1163-19-5)
+
+Telle qu’autorisée pour les Parties
+inscrites sur le registre
+Conformément à la partie IX de
+cette Annexe:
+Pièces destinées aux véhicules
+spécifiés au par. 2 de la partie IX
+de cette annexe;
+Types d’aéronefs pour lesquels une
+demande d’approbation a été
+présentée avant décembre 2018 et a
+été obtenue avant décembre 2022
+et pièces de rechange destinées à
+ces aéronefs;
+Produits textiles requérant des
+caractéristiques d’inflammabilité, à
+l’exclusion des vêtements et des
+jouets;
+Additifs pour boîtiers en plastique
+et pièces destinées aux appareils
+électroménagers de chauffage, fers
+à repasser, ventilateurs, thermoplongeurs contenant des pièces
+électriques ou en contact direct
+avec ces pièces ou qui doivent
+satisfaire aux normes relatives aux
+retardateurs de flammes, à des
+teneurs inferieures à 10 % du poids
+de la pièce;
+Mousse polyuréthane pour
+l’isolation des bâtiments.
+
+Dieldrine*
+
+Production
+Utilisation
+
+Néant
+Activités agricoles
+
+Production
+
+Telle qu’autorisée pour les Parties
+inscrites sur le registre
+
+Utilisation
+
+Combinaisons culture/parasite
+inscrites conformément aux dispositions de la partie VI de la présente Annexe
+
+No de CAS: 60-57-1
 Endosulfan technique*
 (No de CAS: 115-29-7) et
 isomères de l’endosulfan*
 (No de CAS: 959-98-8 et
 No de CAS: 33213-65-9)
 
-Production
-Utilisation
+26
 
-Telle qu’autorisée pour les Parties
-inscrites sur le registre
-Combinaisons culture/parasite
-inscrites conformément aux dispositions de la partie VI de la présente
-Annexe
+0.814.03
+
+Convention-POP
+
+Substance chimique
+
+Activité
+
+Dérogation spécifique
 
 Endrine*
 No de CAS: 72-20-8
@@ -1545,34 +1593,20 @@ Hexabromocyclododécane Production
 
 Utilisation
 
-Hexabromodiphényléther* Production
-et HeptabromodiphénylUtilisation
-éther*
-
-26
-
 Telle qu’autorisée pour les Parties
 inscrites sur le registre, conformément aux dispositions de la partie
 VII de la présente Annexe
 Polystyrène expansé et extrudé
 employé dans le secteur du bâtiment, conformément aux dispositions de la partie VII de la présente
 Annexe
+
+Hexabromodiphényléther* Production
+et HeptabromodiphénylUtilisation
+éther*
+
 Néant
 Articles, conformément aux dispositions de la partie IV de la présente
 Annexe
-
-0.814.03
-
-Convention-POP
-
-Substance chimique
-
-Activité
-
-Dérogation spécifique
-
-Hexachlorobenzène
-No de CAS: 118-74-1
 
 Production
 
@@ -1582,6 +1616,9 @@ Produit intermédiaire
 Solvant dans les pesticides
 Intermédiaire en circuit fermé sur
 un site déterminé7
+
+Hexachlorobenzène
+No de CAS: 118-74-1
 
 Utilisation
 
@@ -1595,12 +1632,32 @@ Néant
 Néant
 
 Lindane*
-No de CAS: 58-89-9
 
 Production
-Utilisation
 
 Néant
+
+7
+
+Veuillez noter que, si la dérogation spécifique pour l’utilisation de l’hexachlorobenzène
+en tant qu’intermédiaire en circuit fermé sur un site déterminé n’est plus valable, cette utilisation reste néanmoins possible en vertu de la note (iii).
+
+27
+
+0.814.03
+
+Protection de l’équilibre écologique
+
+Substance chimique
+
+Activité
+
+Dérogation spécifique
+
+No de CAS: 58-89-9
+
+Utilisation
+
 Produit pharmaceutique pour le
 traitement de deuxième ligne des
 poux et de la gale chez l’homme
@@ -1609,11 +1666,61 @@ Mirex*
 No de CAS: 2385-85-5
 
 Production
-Utilisation
 
 Telle qu’autorisée pour les Parties
 inscrites sur le registre
 Termiticide
+
+Utilisation
+Paraffines chlorées à
+Production
+chaîne courte (alcanes,
+C10–13, chlorés)+: hydroUtilisation
+carbures chlorés à chaîne
+droite dont la chaîne va de
+C10 à C13 et dont la teneur
+en chlore est supérieure
+à 48 % du poids
+Par exemple, les substances
+portant les numéros CAS
+ci-après peuvent contenir
+des paraffines chlorées à
+chaîne courte:
+No de CAS: 85535-84-8
+No de CAS: 68920-70-7
+No de CAS: 71011-12-6
+No de CAS: 85536-22-7
+No de CAS: 85681-73-8
+No de CAS: 108171-26-2
+
+Telle qu’autorisée pour les Parties
+inscrites sur le registre
+Additifs dans la fabrication de
+courroies de transmission dans
+l’industrie du caoutchouc naturel et
+synthétique
+Pièces de rechange des courroies
+transporteuses en caoutchouc dans
+les industries minière et forestière
+Industrie du cuir, en particulier pour
+le graissage des cuirs
+Additifs lubrifiants, en particulier
+pour les moteurs d’automobiles, les
+générateurs électriques et les parcs
+d’éoliennes, ainsi que pour le forage
+dans la prospection du gaz et du
+pétrole et les raffineries de pétrole
+pour produire du diesel
+Tubes pour ampoules décoratives
+extérieures
+Peintures imperméabilisantes et
+ignifuges
+Adhésifs
+Transformation des métaux
+Plastifiants secondaires dans les
+chlorures de polyvinyle souples,
+sauf dans les jouets et les produits
+pour enfants
 
 Pentachlorobenzène*
 No de CAS: 608-93-5
@@ -1633,17 +1740,24 @@ Telle qu’autorisée pour les Parties
 inscrites au Registre, conformément
 aux dispositions de la partie VIII de
 la présente Annexe
-Pentachlorophénol pour traiter les
-poteaux électriques et leurs traverses, conformément aux dispositions
-de la partie VIII de la présente
-Annexe
+
+28
+
+0.814.03
+
+Convention-POP
+
+Substance chimique
+
+Activité
+
+Dérogation spécifique
 
 Utilisation
 
-Polychlorobiphényles
-(PCB)*
-
-7
+Pentachlorophénol pour traiter les
+poteaux électriques et leurs traverses, conformément aux dispositions de la partie VIII de la présente
+Annexe
 
 Production
 Utilisation
@@ -1652,57 +1766,41 @@ Néant
 Articles en circulation conformément aux dispositions de la partie II
 de la présente annexe
 
-Veuillez noter que, si la dérogation spécifique pour l’utilisation de l’hexachlorobenzène
-en tant qu’intermédiaire en circuit fermé sur un site déterminé n’est plus valable, cette
-utilisation reste néanmoins possible en vertu de la note (iii).
-
-27
-
-0.814.03
-
-Protection de l’équilibre écologique
-
-Substance chimique
-
-Activité
-
-Dérogation spécifique
-
+Production
 Polychloronaphtalènes,
-notamment les
-dichloronaphtalènes,
-trichloronaphtalènes,
-tétrachloronaphtalènes,
+notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtaUtilisation
+lènes,
 pentachloronaphtalènes,
 hexachloronaphtalènes,
 heptachloronaphtalènes,
 l’octachloronaphtalène
 
-Production
-
 Intermédiaire dans la production des
 polyfluoronaphtalènes, notamment
-l’octafluoronaphtalène
-
-Utilisation
-
-Production des polyfluoronaphtalènes, notamment
 l’octafluoronaphtalène
 
 Tétrabromodiphényléther* Production
 et PentabromodiphénylUtilisation
 éther*
-Toxaphène*
-No de CAS: 8001-35-2
-
-Production
-Utilisation
 
 Néant
 Articles, conformément aux dispositions de la partie V de la présente
 Annexe
+
+Toxaphène*
+No de CAS: 8001-35-2
+
 Néant
 Néant
+
+Polychlorobiphényles
+(PCB)*
+
+Production
+Utilisation
+
+Production des polyfluoronaphtalènes, notamment
+l’octafluoronaphtalène
 
 Notes:
 i)
@@ -1720,28 +1818,23 @@ d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette sub
 autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article
 est toujours en circulation dans cette Partie. Le Secrétariat met ces notifications à la disposition du public.
 
+29
+
+0.814.03
+
+Protection de l’équilibre écologique
+
 iii) La présente note, qui ne s’applique pas aux substances chimiques dont le
 nom est suivi d’un astérisque dans la colonne «Substance chimique» de la
 partie I de la présente annexe, ne doit pas être considérée comme constituant
 une dérogation spécifique concernant la production et l’utilisation aux fins
 du par. 2 de l’art. 3. Etant donné que des quantités appréciables de la substance chimique ne sont pas censées atteindre les êtres humains et l’environnement lors de la production et de l’utilisation d’un intermédiaire en circuit
-fermé sur un site déterminé, une Partie qui en notifie le Secrétariat peut
-autoriser la production et l’utilisation, comme intermédiaire en circuit fermé
-sur un site déterminé, de quantités d’une substance chimique inscrite à la
-présente annexe chimiquement transformées lors de la fabrication d’autres
-substances chimiques qui, compte tenu des critères énoncés au par. 1 de
-28
-
-0.814.03
-
-Convention-POP
-
-l’annexe D, ne présentent pas les caractéristiques d’un polluant organique
-persistant. Cette notification comprend des données sur la production totale
-et l’utilisation de cette substance chimique ou une estimation plausible de
-ces données et des informations sur la nature du processus en circuit fermé
-sur un site déterminé, y compris la quantité de polluant organique persistant
-utilisée comme matière de départ non transformée et présente non intentionnellement sous forme de contaminant à l’état de trace dans le produit final.
+fermé sur un site déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur
+un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe
+D, ne présentent pas les caractéristiques d’un polluant organique persistant.
+Cette notification comprend des données sur la production totale et l’utilisation de cette substance chimique ou une estimation plausible de ces données
+et des informations sur la nature du processus en circuit fermé sur un site déterminé, y compris la quantité de polluant organique persistant utilisée
+comme matière de départ non transformée et présente non intentionnellement sous forme de contaminant à l’état de trace dans le produit final.
 Cette procédure s’applique sauf disposition contraire de la présente annexe.
 Le Secrétariat met ces notifications à la disposition de la Conférence des
 Parties et du public. Cette production ou utilisation n’est pas considérée
@@ -1766,6 +1859,16 @@ L’endosulfan technique (No de CAS: 115-29-7), ses isomères (No de CAS:
 vi) Le pentachlorophénol (No de CAS: 87-86-5), le pentachlorophénate de sodium (No de CAS: 131-52-2 et 27735-64-4 (comme monohydrate)) et le laurate de pentachlorophényle No de CAS: 3772-94-9), considérés avec leur
 produit de transformation, le pentachloroanisole (No de CAS: 1825-21-4),
 ont été identifiés comme étant des polluants organiques persistants.
+30
+
+0.814.03
+
+Convention-POP
+
+(vii) La note (i) ne s’applique pas aux quantités d’une substance chimique suivie
+d’un signe «+» après son nom, dans la colonne «substance chimique» dans
+la Partie I de la présente Annexe, qui se trouvent dans des mélanges à des
+teneurs supérieures ou égales à 1 % du poids.
 
 Partie II
 
@@ -1778,23 +1881,11 @@ s’agissant de l’élimination de l’utilisation des polychlorobiphényles da
 équipements (par exemple transformateurs, condensateurs, ou autres réceptacles contenant des liquides) d’ici à 2025, sous réserve d’examen par la
 Conférence des Parties, prend des mesures conformément aux priorités
 ci-après:
-
-29
-
-0.814.03
-
-Protection de l’équilibre écologique
-
-i)
-
-s’employer résolument à identifier, étiqueter et retirer de la circulation
+i) s’employer résolument à identifier, étiqueter et retirer de la circulation
 les équipements contenant plus de 10 % et de 5 litres de polychlorobiphényles,
 ii) s’employer résolument à identifier, étiqueter et retirer de la circulation
 les équipements contenant plus de 0,05 % et de 5 litres de polychlorobiphényles,
-iii) s’efforcer d’identifier et de retirer de la circulation les équipements
-contenant plus de 0,005 % et de 0,05 litres de polychlorobiphényles;
-
-30
+iii) s’efforcer d’identifier et de retirer de la circulation les équipements contenant plus de 0,005 % et de 0,05 litres de polychlorobiphényles;
 
 b.
 
@@ -1814,14 +1905,18 @@ iii) dans le cas d’une utilisation dans des zones peuplées, y compris des
 c.
 
 nonobstant les dispositions du par. 2 de l’art. 3, veille à ce que les équipements contenant des polychlorobiphényles, tels que décrits à l’al. a), ne
-soient ni exportés ni importés, sauf en vue d’une gestion écologiquement
-rationnelle des déchets;
+soient ni exportés ni importés, sauf en vue d’une gestion écologiquement rationnelle des déchets;
 
 d.
 
-sauf pour des opérations de maintenance et d’entretien, n’autorise pas la
-récupération à des fins de réutilisation dans d’autres équipements des
-liquides dont la teneur en polychlorobiphényles dépasse 0,005 %;
+sauf pour des opérations de maintenance et d’entretien, n’autorise pas la récupération à des fins de réutilisation dans d’autres équipements des liquides
+dont la teneur en polychlorobiphényles dépasse 0,005 %;
+
+31
+
+0.814.03
+
+Protection de l’équilibre écologique
 
 e.
 
@@ -1841,10 +1936,6 @@ g.
 établit tous les cinq ans un rapport sur les progrès accomplis dans l’élimination des polychlorobiphényles et le soumet à la Conférence des Parties en
 application de l’art. 15;
 
-0.814.03
-
-Convention-POP
-
 h.
 
 les rapports visés à l’al. g) sont, selon qu’il convient, examinés par la Conférence des Parties dans le cadre de l’examen des polychlorobiphényles. La
@@ -1857,6 +1948,9 @@ Partie III
 Définitions
 
 Aux fins de la présente Annexe:
+
+32
+
 a.
 
 «Hexabromodiphényléther» et «heptabromodiphényléther» désignent le
@@ -1880,7 +1974,11 @@ CAS: 3194-55-6) et ses principaux diastéréoisomères: l’alphahexabromocyclod
 (No de CAS: 134237-51-7); et le gamma-hexabromocyclododécane (No de
 CAS: 134237-52-8).
 
+Convention-POP
+
 Partie IV
+
+0.814.03
 
 Hexabromodiphényléther et heptabromodiphényléther
 
@@ -1904,13 +2002,7 @@ importés ou manufacturés sur son territoire;
 
 c.
 
-la Partie ait signifié au Secrétariat son intention de recourir à la présente
-dérogation.
-31
-
-0.814.03
-
-Protection de l’équilibre écologique
+la Partie ait signifié au Secrétariat son intention de recourir à la présente dérogation.
 
 2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
 
@@ -1944,8 +2036,7 @@ pentabromodiphényléther supérieures à celles autorisées sur son territoire;
 
 c.
 
-la Partie ait signifié au Secrétariat son intention de recourir à la présente
-dérogation.
+la Partie ait signifié au Secrétariat son intention de recourir à la présente dérogation.
 
 2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
 
@@ -1953,8 +2044,13 @@ deux, la Conférence des Parties évaluera les progrès faits par les Parties da
 réalisation de leur objectif ultime d’éliminer le tétrabromodiphényléther et le pentabromodiphényléther contenus dans les articles et déterminera s’il est nécessaire de
 maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
 2030.
+33
+
+0.814.03
 
 Partie VI
+
+Protection de l’équilibre écologique
 
 Endosulfan technique et ses isomères (endosulfan)
 
@@ -1977,16 +2073,6 @@ Pucerons, chenilles, chenille du pois, pyrale du pois
 Haricot, dolique
 
 Pucerons, mineuse des feuilles, mouche blanche
-
-32
-
-0.814.03
-
-Convention-POP
-
-Culture
-
-Parasite
 
 Piment, oignon,
 pomme de terre
@@ -2049,6 +2135,16 @@ Pucerons, teigne des crucifères, jassides, mineuse
 des feuilles, foreuse des pousses et des fruits, mouche
 blanche
 
+34
+
+0.814.03
+
+Convention-POP
+
+Culture
+
+Parasite
+
 Blé
 
 Pucerons, noctuelle, termites
@@ -2062,12 +2158,6 @@ production et l’utilisation d’hexabromocyclododécane dans des articles en p
 pour faire en sorte que le polystyrène expansé ou extrudé contenant de l’hexabromocyclododécane puisse être facilement identifié, par son étiquetage ou d’autres
 moyens, tout au long de son cycle de vie.
 
-33
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 Partie VIII Pentachlorophénol et ses sels et esters
 Chaque Partie ayant fait enregistrer une dérogation conformément à l’art. 4 pour la
 production et l’utilisation du pentachlorophénol pour traiter les poteaux électriques
@@ -2077,7 +2167,64 @@ identifiés, par leur étiquetage ou d’autres moyens, tout au long de leur cyc
 Les articles traités au pentachlorophénol ne devraient pas être réutilisés à des fins
 autres que celles faisant l’objet de dérogations.
 
-34
+Partie IX
+
+Décabromodiphényléther
+
+1 La production et l’utilisation du décabromodiphényléther sont éliminées, sauf pour
+
+les Parties ayant notifié au Secrétariat leur intention d’en produire ou d’en utiliser,
+conformément à l’art. 4.
+2 Des dérogations spécifiques pour les pièces destinées aux véhicules peuvent être
+
+accordées pour la production et l’utilisation du décabromodiphényléther commercial
+limitées aux domaines suivants:
+a)
+
+Pièces destinées aux véhicules d’anciennes générations, définis comme des
+véhicules ayant cessé d’être produits en masse, et dont les pièces sont comprises dans l’une ou plusieurs des catégories ci-après:
+i) Groupe motopropulseur et éléments situés sous le capot, par exemple:
+câbles de masse et de connexion de batterie, tuyaux de climatisation
+mobile, groupe motopropulseur, bagues de collecteurs d’échappement,
+isolation du compartiment moteur, câblage et harnais sous le capot (câblage moteur, etc.), capteurs de vitesse, tuyaux, modules de ventilation
+et détecteurs de cliquetis;
+ii) Systèmes d’alimentation en carburant, par exemple: tuyaux, réservoir et
+parties basses du réservoir de carburant;
+iii) Dispositifs pyrotechniques et éléments touchés par ces derniers, par
+exemple: câbles de déclenchement du gonflage des airbags, revête35
+
+0.814.03
+
+Protection de l’équilibre écologique
+
+ments/tissus des sièges (seulement si pertinent en matière d’airbags) et
+airbags (frontaux et latéraux);
+iv) Suspension et utilisations intérieures, par exemple: les éléments de garnitures, les matériaux acoustiques et les ceintures de sécurité.
+b)
+
+Les pièces de véhicules spécifiées aux par. 2 (a) (i) à (iv) ci-dessus et celles
+comprises dans l’une ou plusieurs des catégories ci-après:
+i) Plastique renforcé (tableaux de bord et garnitures intérieures);
+ii) Pièces situées sous le capot ou le tableau de bord (blocs de raccordement/de fusible, fils électriques à ampérage plus élevé et gainage de
+câble [fils de bougies]);
+iii) Équipements électriques et électroniques (boîtiers de batterie et supports de batterie, connecteurs électriques de contrôle moteur, composants d’autoradios lecteurs de disques, systèmes de navigation par satellite, systèmes de géolocalisation et systèmes informatiques);
+iv) Pièces contenant des tissus telles que plages arrière, rembourrage, garniture de toit, sièges automobiles, appui-têtes, pare-soleils, panneaux de
+garniture, tapis.
+
+3 Les dérogations spécifiques concernant les pièces spécifiées au par. 2 (a) ci-dessus
+
+expireront à la fin de la vie utile des véhicules d’anciennes générations ou en 2036,
+selon que l’un ou l’autre se produise en premier.
+4 Les dérogations spécifiques concernant les pièces spécifiées au par. 2 (b) ci-dessus
+
+expireront à la fin de la vie utile des véhicules ou en 2036, selon que l’un ou l’autre
+se produise en premier.
+5 Les dérogations spécifiques concernant les pièces de rechange destinées aux types
+
+d’aéronefs pour lesquels une demande d’approbation a été présentée avant décembre
+2018 et obtenue avant décembre 2022 expireront à la fin de la vie utile de ces aéronefs.
+
+36
 
 0.814.03
 
@@ -2128,29 +2275,25 @@ pour l’Espagne le 14 nov. 2011. La Nouvelle-Zélande a soumis une notification
 amendements ne sont pas entrés en vigueur pour cet Etat partie.
 Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée pour
 les dérogations spécifiques listées à l’Annexe B concernant le DDT. Par conséquent, conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
-être accepté pour cette dérogation spécifique, laquelle est indiquée en italique dans le
-tableau ci-dessus.
+être accepté pour cette dérogation spécifique, laquelle est indiquée en italique dans le tableau ci-dessus.
 
-35
+37
 
 0.814.03
 
-Protection de l’équilibre écologique
-
 Substance chimique
+
+Protection de l’équilibre écologique
 
 Activité
 
-But acceptable ou dérogation spécifique
-
-Acide perfluorooctane
-sulfonique
+Acide perfluorooctane sulfo- Production
+nique
 (No de CAS: 1763-23-1),
-ses selsa et fluorure de
-perfluorooctane sulfonyle*
+ses selsa et fluorure de perfluorooctane sulfonyle*
 (No de CAS: 307-35-7)
 
-Production
+But acceptable ou dérogation spécifique
 
 But acceptable:
 Conformément à la partie III de la
@@ -2184,7 +2327,7 @@ perfluorooctane sulfonate de
 didécyldiméthylammonium
 (No de CAS: 251099-16-8)
 
-36
+38
 
 Utilisation
 
@@ -2212,8 +2355,7 @@ filtres couleur pour capteurs à
 couplage de charge)
 – Mousse anti-incendie
 – Appâts pour la lutte contre les
-fourmis coupeuses de feuilles
-Atta spp. et Acromyrmex spp.
+fourmis coupeuses de feuilles Atta spp. et Acromyrmex spp.
 
 0.814.03
 
@@ -2258,10 +2400,9 @@ ii)
 
 La présente note ne doit pas être considérée comme constituant une dérogation spécifique ou dans un but acceptable concernant la production ou
 l’utilisation aux fins du par. 2 de l’art. 3. Les quantités d’une substance chimique présentes sous forme de constituants d’articles manufacturés ou déjà
-en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme
-relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
+en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
 Partie. Le Secrétariat met ces notifications à la disposition du public.
-37
+39
 
 0.814.03
 
@@ -2272,21 +2413,17 @@ l’art. 3. Etant donné que des quantités appréciables de la substance chimiq
 ne sont pas censées atteindre les êtres humains et l’environnement lors de la
 production et de l’utilisation d’un intermédiaire en circuit fermé sur un site
 déterminé, une Partie qui en notifie le Secrétariat peut autoriser la production et l’utilisation, comme intermédiaire en circuit fermé sur un site déterminé, de quantités d’une substance chimique inscrite à la présente annexe
-chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe D, ne présentent pas les caractéristiques d’un polluant organique persistant. Cette
-notification comprend des données sur la production totale et l’utilisation de
+chimiquement transformées lors de la fabrication d’autres substances chimiques qui, compte tenu des critères énoncés au par. 1 de l’annexe D, ne présentent pas les caractéristiques d’un polluant organique persistant. Cette notification comprend des données sur la production totale et l’utilisation de
 cette substance chimique ou une estimation plausible de ces données et des
 informations sur la nature du processus en circuit fermé sur un site déterminé, y compris la quantité de polluant organique persistant utilisée comme
 matière de départ non transformée et présente non intentionnellement sous
 forme de contaminant à l’état de trace dans le produit final. Cette procédure
 s’applique sauf disposition contraire de la présente annexe. Le Secrétariat
-met ces notifications à la disposition de la Conférence des Parties et du
-public. Cette production ou utilisation n’est pas considérée comme une
-dérogation spécifique en matière de production ou d’utilisation. Il est mis fin
-à cette production et à cette utilisation au bout de dix ans, à moins que la
-Partie considérée n’adresse au Secrétariat une nouvelle notification, auquel
-cas le délai est prolongé de dix ans, sauf si la Conférence des Parties en
-décide autrement, après un examen de la production et de l’utilisation. La
-procédure de notification peut être répétée.
+met ces notifications à la disposition de la Conférence des Parties et du public. Cette production ou utilisation n’est pas considérée comme une dérogation spécifique en matière de production ou d’utilisation. Il est mis fin à cette
+production et à cette utilisation au bout de dix ans, à moins que la Partie
+considérée n’adresse au Secrétariat une nouvelle notification, auquel cas le
+délai est prolongé de dix ans, sauf si la Conférence des Parties en décide autrement, après un examen de la production et de l’utilisation. La procédure
+de notification peut être répétée.
 iv) Les Parties les ayant fait enregistrer en ce qui les concerne conformément à
 l’art. 4 peuvent se prévaloir de toutes les dérogations spécifiques prévues par
 la présente annexe.
@@ -2309,7 +2446,7 @@ solutions de rechange locales sûres, efficaces et abordables.
 besoin de DDT pour la lutte contre les vecteurs pathogènes, elle le notifie au Secrétariat aussitôt que possible pour être immédiatement inscrite sur le registre DDT.
 Elle le notifie en même temps à l’Organisation mondiale de la santé.
 
-38
+40
 
 Convention-POP
 
@@ -2372,7 +2509,7 @@ solutions de remplacement en toute sécurité.
 
 écrite au Secrétariat. Ce retrait prend effet à la date indiquée dans la notification.
 
-39
+41
 
 0.814.03
 
@@ -2417,8 +2554,7 @@ un plan d’action dans le cadre du plan de mise en oeuvre visé à l’art. 7;
 c.
 
 Les Parties à promouvoir, dans la mesure de leurs moyens, la recherchedéveloppement de produits, procédés, méthodes et stratégies de remplacement chimiques et non chimiques sans danger pour les Parties utilisant ces
-substances, en rapport avec la situation de ces pays. Les facteurs à privilégier pour l’étude des solutions de remplacement ou des combinaisons de
-solutions de remplacement comprennent les risques pour la santé humaine et
+substances, en rapport avec la situation de ces pays. Les facteurs à privilégier pour l’étude des solutions de remplacement ou des combinaisons de solutions de remplacement comprennent les risques pour la santé humaine et
 les incidences sur l’environnement de ces solutions de remplacement.
 
 5 La Conférence des Parties évalue si ces substances restent nécessaires pour les
@@ -2426,7 +2562,7 @@ les incidences sur l’environnement de ces solutions de remplacement.
 divers buts acceptables et dérogations spécifiques précédents, en se basant sur les
 informations scientifiques, techniques, environnementales et économiques disponibles, notamment:
 
-40
+42
 
 a.
 
@@ -2453,11 +2589,11 @@ pays à recourir à ces solutions de remplacement en toute sécurité.
 
 la suite, tous les quatre ans, à l’occasion d’une réunion ordinaire de la Conférence
 des Parties.
-7 En raison de la complexité de leur utilisation et des nombreux secteurs de la
+7 En raison de la complexité de leur utilisation et des nombreux secteurs de la socié-
 
-société qu’elles touchent, il pourrait exister d’autres applications de ces substances
-dont les pays ne sont pas au courant. Les Parties qui ont connaissance de telles
-utilisations sont encouragées à en informer le Secrétariat dès que possible.
+té qu’elles touchent, il pourrait exister d’autres applications de ces substances dont
+les pays ne sont pas au courant. Les Parties qui ont connaissance de telles utilisations
+sont encouragées à en informer le Secrétariat dès que possible.
 8 Toute Partie peut à tout moment se retirer du Registre des buts acceptables sur
 
 notification écrite adressée au Secrétariat. Le retrait prend effet à la date indiquée
@@ -2466,7 +2602,7 @@ dans la notification.
 
 pas à ces substances.
 
-41
+43
 
 0.814.03
 
@@ -2482,6 +2618,7 @@ La présente annexe s’applique aux polluants organiques persistants suivants, 
 Substance chimique
 
 Hexachlorobenzène (HCB) (No de CAS: 118-74-1)
+Hexachlorobutadiène (No de CAS: 87-68-3)
 Pentachlorobenzène (PeCB) (No de CAS: 608-93-5)
 Polychlorobiphényles (PCB)
 Polychlorodibenzo-р-dioxines et polychlorodibenzofuranes (PCDD/PCDF)
@@ -2492,16 +2629,15 @@ Partie II
 
 Catégories de sources
 
-L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes, polychloronaphtalènes,
-notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtalènes,
-pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène sont produits et rejetés involontairement lors de procédés thermiques
-faisant intervenir des matières organiques et du chlore, du fait d’une combustion
-incomplète ou de réactions chimiques. Les catégories suivantes de sources industrielles ont un potentiel relativement élevé de production et de rejet de ces substances
-dans l’environnement:
+L’hexachlorobenzène, l’hexachlorobutadiène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes, polychloronaphtalènes, notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtalènes, pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène sont produits et rejetés involontairement lors de
+procédés thermiques faisant intervenir des matières organiques et du chlore, du fait
+d’une combustion incomplète ou de réactions chimiques. Les catégories suivantes de
+sources industrielles ont un potentiel relativement élevé de production et de rejet de
+ces substances dans l’environnement:
 
 10
 
-42
+44
 
 a.
 
@@ -2515,19 +2651,20 @@ c.
 
 la production de pâte utilisant le chlore élémentaire, ou des substances chimiques générant du chlore élémentaire, pour le blanchiment;
 
-d.
-
-les procédés thermiques suivants dans l’industrie métallurgique:
-i) production secondaire de cuivre,
-ii) installations de frittage de l’industrie métallurgique,
-
 Nouvelle teneur selon les D no SC-7/12, SC-7/13 et SC-7/14 de la Conférence des Parties
-adoptées le 15 mai 2015, en vigueur pour la Suisse depuis le 15 déc. 2016 (RO 2017 725).
+adoptées le 15 mai 2015 (RO 2017 725). Mise à jour selon les D no SC-8/10, SC-8/11 et
+SC-8/12 de la Conférence des Parties adoptées le 5 mai 2017, en vigueur pour la Suisse
+depuis le 18 déc. 2018 (RO 2019 603).
 
 0.814.03
 
 Convention-POP
 
+d.
+
+les procédés thermiques suivants dans l’industrie métallurgique:
+i) production secondaire de cuivre,
+ii) installations de frittage de l’industrie métallurgique,
 iii) production secondaire d’aluminium,
 iv) production secondaire de zinc.
 
@@ -2535,10 +2672,8 @@ Partie III
 
 Catégories de sources
 
-L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes, polychloronaphtalènes,
-notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtalènes,
-pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène peuvent également être produits et rejetés involontairement par les
-catégories de sources suivantes, notamment:
+L’hexachlorobenzène, l’hexachlorobutadiène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes, polychloronaphtalènes, notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtalènes, pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène peuvent également être produits et rejetés
+involontairement par les catégories de sources suivantes, notamment:
 a.
 
 la combustion à ciel ouvert de déchets, y compris dans les décharges;
@@ -2563,8 +2698,7 @@ les installations de brûlage de bois et de combustibles issus de la biomasse;
 f.
 
 les procédés spécifiques de production de substances chimiques entraînant
-des rejets de polluants organiques persistants produits involontairement,
-notamment la production de chlorophénols et de chloranile;
+des rejets de polluants organiques persistants produits involontairement, notamment la production de chlorophénols et de chloranile;
 
 g.
 
@@ -2580,8 +2714,7 @@ la destruction de carcasses d’animaux;
 
 j.
 
-la teinture des textiles ou du cuir (au chloranile) et la finition (extraction
-alcaline);
+la teinture des textiles ou du cuir (au chloranile) et la finition (extraction alcaline);
 
 k.
 
@@ -2604,20 +2737,19 @@ a.
 «Polychlorobiphényles» s’entend des composés aromatiques dont la structure est telle que les atomes d’hydrogène de la molécule de biphényle (deux
 cycles benzéniques reliés par un seul lien carbone-carbone) peuvent être
 remplacés par un nombre d’atomes de chlore allant jusqu’à dix;
-
-b.
-
-«Polychlorodibenzo-p-dioxines» et «polychlorodibenzofuranes», s’entend
-des composés aromatiques tricycliques formés par deux cycles benzéniques
-reliés par deux atomes d’oxygène dans le cas des polychlorodibenzo-р43
+45
 
 0.814.03
+b.
 
 Protection de l’équilibre écologique
 
-dioxines et par un atome d’oxygène et un lien carbone-carbone dans le cas
+«Polychlorodibenzo-p-dioxines» et «polychlorodibenzofuranes», s’entend
+des composés aromatiques tricycliques formés par deux cycles benzéniques
+reliés par deux atomes d’oxygène dans le cas des polychlorodibenzo-рdioxines et par un atome d’oxygène et un lien carbone-carbone dans le cas
 des polychlorodibenzofuranes, et dont les atomes d’hydrogène peuvent être
 remplacés par un nombre d’atomes de chlore allant jusqu’à huit.
+
 2 Dans la présente annexe, la toxicité des polychlorodibenzo-р-dioxines et dibenzo-
 
 furanes est exprimée à l’aide de la notion d’équivalence toxique, qui définit l’activité
@@ -2639,7 +2771,7 @@ Il conviendrait de donner la priorité à l’examen des méthodes permettant de
 la formation et le rejet des substances chimiques énumérées à la partie I. Parmi les
 mesures utiles, on peut citer les suivantes:
 
-44
+46
 
 a.
 
@@ -2666,14 +2798,13 @@ f.
 
 amélioration des méthodes de gestion des déchets dans le but de mettre fin à
 leur combustion à ciel ouvert ou sous d’autres formes incontrôlées, y compris dans les décharges. Lors de l’étude des propositions de construction de
-nouvelles installations d’élimination des déchets, il conviendrait de prendre
-en compte des solutions de remplacement telles que les activités visant à
-réduire au minimum la production de déchets municipaux et médicaux, y
 
 Convention-POP
 
 0.814.03
 
+nouvelles installations d’élimination des déchets, il conviendrait de prendre
+en compte des solutions de remplacement telles que les activités visant à réduire au minimum la production de déchets municipaux et médicaux, y
 compris la récupération des ressources, la réutilisation, le recyclage, la séparation des déchets et la promotion de produits générant moins de déchets. A
 cet égard, les préoccupations de santé publique devraient être soigneusement
 prises en compte;
@@ -2696,13 +2827,11 @@ de façon générale comme dans les cas particuliers, accorder une attention par
 a.
 
 considérations générales:
-i) nature, effets et masse des rejets concernés; les techniques peuvent
-varier en fonction des dimensions de la source,
+i) nature, effets et masse des rejets concernés; les techniques peuvent varier en fonction des dimensions de la source,
 ii) date de mise en service des installations nouvelles ou existantes,
 iii) délai nécessaire pour introduire les meilleures techniques disponibles,
 iv) nature et consommation des matières premières utilisées pour le procédé considéré, et efficacité énergétique de ce procédé,
-v) nécessité de prévenir ou de réduire au minimum l’impact global des
-rejets dans l’environnement et les risques pour l’environnement,
+v) nécessité de prévenir ou de réduire au minimum l’impact global des rejets dans l’environnement et les risques pour l’environnement,
 vi) nécessité de prévenir les accidents ou d’en réduire au minimum les conséquences pour l’environnement,
 vii) nécessité de protéger la santé des travailleurs et d’assurer leur sécurité
 sur le lieu de travail,
@@ -2716,13 +2845,13 @@ mesures générales de réduction des rejets: Lors de l’examen de propositions
 de construction de nouvelles installations ou de modification substantielle
 des installations existantes à l’aide de procédés entraînant des rejets des
 substances chimiques énumérées à la présente annexe, il faudrait examiner
-en priorité les procédés, techniques ou méthodes de remplacement qui présentent la même utilité mais qui évitent la formation et le rejet de ces substances chimiques. Dans les cas de construction ou de modification substan45
+47
 
 0.814.03
 
 Protection de l’équilibre écologique
 
-tielle de telles installations, outre les mesures de prévention évoquées à la
+en priorité les procédés, techniques ou méthodes de remplacement qui présentent la même utilité mais qui évitent la formation et le rejet de ces substances chimiques. Dans les cas de construction ou de modification substantielle de telles installations, outre les mesures de prévention évoquées à la
 section A de la partie V, on pourrait envisager les mesures de réduction
 ci-après pour déterminer les meilleures techniques disponibles:
 i) recours à de meilleures méthodes pour le nettoyage des gaz de combustion, telles que l’oxydation thermique ou catalytique, la précipitation
@@ -2739,7 +2868,7 @@ température d’incinération et le temps de séjour.
 C. Meilleures pratiques environnementales
 La Conférence des Parties pourra établir des directives au sujet des meilleures pratiques environnementales.
 
-46
+48
 
 Convention-POP
 
@@ -2788,7 +2917,7 @@ ii) données de surveillance indiquant qu’une propagation à longue distance d
 potentiel de transfert dans un environnement récepteur, peut s’être produite, ou
 iii) propriétés de la substance du point de vue de son devenir dans l’environnement et/ou résultats de modèles démontrant qu’elle peut être propagée dans l’environnement sur de longues distances par l’air, l’eau ou
 des espèces migratrices, et aboutir à un environnement récepteur en des
-47
+49
 
 0.814.03
 
@@ -2815,7 +2944,7 @@ ses moyens, fournit des informations supplémentaires à l’appui de l’examen
 proposition visé au par. 6 de l’art. 8. Pour élaborer une telle proposition, une Partie
 peut faire appel aux compétences techniques de n’importe quelle source.
 
-48
+50
 
 Convention-POP
 
@@ -2866,7 +2995,7 @@ g.
 
 statut de la substance chimique au regard des conventions internationales.
 
-49
+51
 
 0.814.03
 
@@ -2884,7 +3013,7 @@ Conférence des Parties de prendre une décision. Ces informations devraient ten
 dûment compte des capacités et des situations différentes des Parties, et devraient
 inclure l’examen des éléments énumérés dans la liste indicative qui suit:
 
-50
+52
 
 a.
 
@@ -2968,7 +3097,7 @@ la nomination d’un arbitre, l’autre partie peut saisir le Secrétaire géné
 Introduite par la D no SC-1/2 de la Conférence des Parties du 6 mai 2005, en vigueur pour
 la Suisse depuis le 27 mars 2007 (RO 2007 3715).
 
-51
+53
 
 0.814.03
 
@@ -3007,7 +3136,7 @@ particulières de l’affaire, les frais du tribunal sont supportés à parts é
 parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
 final aux parties.
 
-52
+54
 
 Convention-POP
 
@@ -3045,7 +3174,7 @@ de la Convention dans la sentence lie également toute Partie intervenant confor
 Partie est intervenue. Elle est sans appel, à moins que les parties au différend ne
 soient convenues à l’avance d’une procédure d’appel.
 
-53
+55
 
 0.814.03
 
@@ -3086,7 +3215,7 @@ Art. 5
 conciliation établit ses propres règles de procédure.
 2. Les parties et les membres de la commission sont tenus de protéger la confidentialité de tout renseignement qu’ils obtiennent à titre confidentiel au cours de la
 procédure de conciliation.
-54
+56
 
 Convention-POP
 
@@ -3107,7 +3236,7 @@ Les frais de la commission sont supportés par les parties au différend dans de
 proportions dont elles conviennent. La commission tient un relevé de tous ses frais
 et en fournit un état final aux parties.
 
-55
+57
 
 0.814.03
 
@@ -3199,7 +3328,7 @@ Colombie
 
 12
 
-56
+58
 
 Entrée en vigueur
 
@@ -3565,7 +3694,7 @@ Entrée en vigueur
 2004
 2007
 2004
-57
+59
 
 0.814.03
 
@@ -3668,7 +3797,7 @@ Panama
 8 septembre
 5 mars
 
-58
+60
 
 Entrée en vigueur
 
@@ -4050,7 +4179,7 @@ Entrée en vigueur
 2004
 2010
 2004
-59
+61
 
 0.814.03
 
@@ -4121,4 +4250,4 @@ a La Convention ne s’applique pas au Groenland.
 b La Convention ne s’applique pas aux Tokélaou.
 c Pour le Royaume en Europe.
 
-60
+62
