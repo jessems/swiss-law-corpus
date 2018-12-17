@@ -4,24 +4,23 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2016-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20161215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20161215-de-pdf-a.pdf"
+version: "2018-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20181218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20181218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.814.03
+Übersetzung
 
 Stockholmer Übereinkommen
 über persistente organische Schadstoffe
 (POP-Konvention)
 Abgeschlossen in Stockholm am 22. Mai 2001
-Von der Bundesversammlung genehmigt am 2. Juni 20032
+Von der Bundesversammlung genehmigt am 2. Juni 20031
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 15. Dezember 2016)
+(Stand am 18. Dezember 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -41,16 +40,13 @@ des Umweltprogramms der Vereinten Nationen zur Einleitung internationaler Massna
 Emissionen und Einleitungen persistenter organischer Schadstoffe verringert und/
 oder verhindert werden sollen,
 unter Hinweis auf die entsprechenden Bestimmungen der einschlägigen völkerrechtlichen Umweltübereinkünfte, insbesondere des Rotterdamer Übereinkommens
-über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel3 und des Basler Übereinkommens über die
+über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel2 und des Basler Übereinkommens über die
 Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer
 
 AS 2004 2797; BBl 2002 7251
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 2004 2795
-3
+2
 SR 0.916.21
 
 1
@@ -59,14 +55,14 @@ SR 0.916.21
 
 Schutz des ökologischen Gleichgewichts
 
-Entsorgung4 einschliesslich der im Rahmen des Artikels 11 des letztgenannten Übereinkommens ausgearbeiteten regionalen Übereinkünfte,
+Entsorgung3 einschliesslich der im Rahmen des Artikels 11 des letztgenannten Übereinkommens ausgearbeiteten regionalen Übereinkünfte,
 ferner unter Hinweis auf die entsprechenden Bestimmungen der Erklärung von Rio
 über Umwelt und Entwicklung und der Agenda 21,
 in Anerkennung der Tatsache, dass der Gedanke der Vorsorge den Belangen aller
 Vertragsparteien zu Grunde liegt und in diesem Übereinkommen verankert ist,
 in der Erkenntnis, dass sich dieses Übereinkommen und andere völkerrechtliche
 Übereinkünfte in den Bereichen Handel und Umwelt wechselseitig unterstützen,
-in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen5
+in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen4
 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen
 Naturschätze gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
 sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
@@ -89,8 +85,8 @@ im Bewusstsein der Notwendigkeit, Massnahmen zur Verhinderung schädlicher
 Auswirkungen von persistenten organischen Schadstoffen während aller Phasen
 ihres Lebenszyklus zu ergreifen,
 in Bekräftigung des Grundsatzes 16 der Erklärung von Rio über Umwelt und Entwicklung, wonach sich die nationalen Behörden bemühen sollen, die Internalisierung von Umweltkosten und den Einsatz wirtschaftlicher Instrumente zu fördern,
+3
 4
-5
 
 2
 
@@ -1456,7 +1452,7 @@ Geschehen zu Stockholm am 22. Mai 2001.
 
 POP-Konvention
 
-Anlage A6
+Anlage A5
 
 Eliminierung
 Teil I
@@ -1464,7 +1460,7 @@ Chemikalie
 
 Tätigkeit
 
-Spezifische Ausnahmeregelung7
+Spezifische Ausnahmeregelung6
 
 Aldrin*
 CAS-Nr.: 309-00-2
@@ -1515,9 +1511,9 @@ Verwendung
 Chlordecon*
 CAS-Nr.: 143-50-0
 
-6
+5
 
-7
+6
 
 Produktion
 Verwendung
@@ -1526,8 +1522,9 @@ keine
 keine
 
 Fassung gemäss den Beschlüssen Nr. SC-7/12, SC-7/13 und SC-7/14 der Konferenz der
-Vertragsparteien vom 15. Mai 2015, in Kraft getreten für die Schweiz am 15. Dez. 2016
-(AS 2017 725).
+Vertragsparteien vom 15. Mai 2015 (AS 2017 725). Bereinigt gemäss den Beschlüssen
+Nr. SC-8/10, SC-8/11 und SC-8/12 der Vertragsparteienkonferenz vom 5. Mai 2017, in
+Kraft getreten für die Schweiz am 18. Dez. 2018 (AS 2019 603).
 Am 17. Mai 2009 war keine einzige Vertragspartei für die in Anlage A aufgeführten
 spezifischen Ausnahmeregelungen für Aldrin, Chlordan, Dieldrin, Heptachlor, Hexachlorbenzol und Mirex registriert. Gemäss Art. 4 Abs. 9 des Übereink. sind somit keine
 neuen Registrierungen für diese Ausnahmeregelungen mehr zulässig, welche in der Tabelle in kursiver Schrift gedruckt sind.
@@ -1536,22 +1533,50 @@ neuen Registrierungen für diese Ausnahmeregelungen mehr zulässig, welche in de
 
 0.814.03
 
-Schutz des ökologischen Gleichgewichts
-
 Chemikalie
+
+Schutz des ökologischen Gleichgewichts
 
 Tätigkeit
 
 Spezifische Ausnahmeregelung
 
+Produktion
+Decabromdiphenylether (BDE-209)
+enthalten in kommer- Verwendung
+ziellem Decabromdiphenylether
+(CAS-Nr.: 1163-19-5)
+
+zugelassen für die in das Register
+aufgenommenen Vertragsparteien
+nach Teil IX dieser Anlage:
+Teile für Fahrzeuge nach Absatz 2
+von Teil IX dieser Anlage;
+Luftfahrzeuge, für die eine Typengenehmigung vor Dezember 2018
+beantragt und vor Dezember 2022
+erteilt wurde, sowie Ersatzteile für
+diese Luftfahrzeuge;
+Textilien, die flammhemmende
+Eigenschaften aufweisen müssen, mit
+Ausnahme von Kleidern und Spielzeugen;
+Additive für Plastikgehäuse und
+Teile für elektrische Haushaltheizgeräte, Bügeleisen, Ventilatoren,
+Tauchsieder, welche elektrische Teile
+enthalten oder direkt mit elektrischen
+Teilen in Berührung kommen oder
+Normen in Bezug auf Flammhemmung erfüllen müssen, mit einem
+Gehalt von weniger als 10 Massenprozent des Teils;
+Polyurethanschaum zur Isolierung
+von Gebäuden.
+
 Dieldrin*
 CAS-Nr.: 60-57-1
 
-Produktion
-Verwendung
-
 keine
 bei landwirtschaftlichen Massnahmen
+
+Produktion
+Verwendung
 
 Technisches Endosul- Produktion
 fan* (CAS-Nr.: 11529-7) und EndosulVerwendung
@@ -1567,11 +1592,23 @@ Teil VI dieser Anlage
 Endrin*
 CAS-Nr.: 72-20-8
 
+keine
+keine
+
+28
+
 Produktion
 Verwendung
 
-keine
-keine
+0.814.03
+
+POP-Konvention
+
+Chemikalie
+
+Tätigkeit
+
+Spezifische Ausnahmeregelung
 
 Heptachlor*
 CAS-Nr.: 76-44-8
@@ -1608,26 +1645,12 @@ Hexabromdiphenyl- Produktion
 ether* und HepVerwendung
 tabromdiphenylether*
 
-28
-
 keine
 Produkte und Erzeugnisse nach
 Massgabe von Teil IV dieser Anlage
 
-0.814.03
-
-POP-Konvention
-
-Chemikalie
-
-Tätigkeit
-
-Spezifische Ausnahmeregelung
-
 Hexachlorbenzol
 CAS-Nr.: 118-74-1
-
-Produktion
 
 zugelassen für die in das Register
 aufgenommenen Vertragsparteien
@@ -1635,18 +1658,38 @@ Zwischenprodukt
 Lösungsmittel in Pflanzenschutz- und
 Schädlingsbekämpfungsmitteln
 Zwischenprodukt in geschlossenen
-Systemen an bestimmten Standorten8
+Systemen an bestimmten Standorten7
 
+Produktion
 Verwendung
 
 Hexachlorbutadien
 CAS-Nr.: 87-68-3
+
+7
 
 Produktion
 Verwendung
 
 keine
 keine
+
+Obwohl die spezifische Ausnahmeregelung für die Verwendung von Hexachlorbenzol
+als Zwischenprodukt in geschlossenen Systemen an bestimmten Standorten erloschen ist,
+ist dieser Verwendungszweck in Übereinstimmung mit Anmerkung iii von Teil I dieser
+Anlage nach wie vor möglich.
+
+29
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+Chemikalie
+
+Tätigkeit
+
+Spezifische Ausnahmeregelung
 
 Lindan*
 CAS Nr: 58-89-9
@@ -1661,11 +1704,50 @@ Mirex*
 CAS-Nr.: 2385-85-5
 
 Produktion
-Verwendung
 
 zugelassen für die in das Register
 aufgenommenen Vertragsparteien
 Termitenvernichtungsmittel
+
+Verwendung
+Produktion
+Kurzkettige Chlorparaffine
+(C10–13-Chloralkane)+: Verwendung
+unverzweigte chlorierte Kohlenwasserstoffe mit Kettenlängen von C10 bis C13
+und einem Chlorgehalt von über
+48 Massenprozent
+Kurzkettige Chlorparaffine können
+beispielsweise in
+den Stoffen mit den
+nachstehenden CASNummern enthalten
+sein:
+CAS-Nr.: 85535-84-8
+CAS-Nr.: 68920-70-7
+CAS-Nr.: 71011-12-6
+CAS-Nr.: 85536-22-7
+CAS-Nr.: 85681-73-8
+CAS-Nr.: 108171-26-2
+
+zugelassen für die in das Register
+aufgenommenen Vertragsparteien
+Additive bei der Herstellung von
+Übertragungsriemen in der Naturund Synthesekautschukindustrie
+Ersatzteile für Förderbänder aus
+Kautschuk in der Bergbau- und
+Forstindustrie
+Lederindustrie, insbesondere beim
+Fetten von Leder
+Schmiermittelzusätze, insbesondere
+für Fahrzeugmotoren, Stromgeneratoren und Windkraftanlagen sowie
+für Bohrungen zur Erdgas- und
+Erdölexploration und in Erdölraffinerien bei der Herstellung von Diesel
+Schläuche für Dekorationsglühlampen für den Aussenbereich
+imprägnierende und flammhemmende Anstriche
+Klebstoffe
+Metallverarbeitung
+sekundäre Weichmacher in weichen
+Polyvinylchloriden, mit Ausnahme
+von Spielzeugen und Kinderprodukten
 
 Pentachlorbenzol*
 CAS-Nr.: 608-93-5
@@ -1686,38 +1768,32 @@ zugelassen für die in das Register
 aufgenommenen Vertragsparteien,
 nach Massgabe von Teil VIII dieser
 Anlage
+
+30
+
+0.814.03
+
+POP-Konvention
+
+Chemikalie
+
+Tätigkeit
+
+Spezifische Ausnahmeregelung
+
+Verwendung
+
 Pentachlorphenol zur Behandlung
 von Strommasten und deren Querträger nach Massgabe von Teil VIII
 dieser Anlage
-
-Verwendung
 
 Polychlorierte Biphe- Produktion
 nyle
 Verwendung
 (PCB)*
 
-8
-
 keine
 nach Teil II dieser Anlage verwendete Produkte und Erzeugnisse
-
-Obwohl die spezifische Ausnahmeregelung für die Verwendung von Hexachlorbenzol
-als Zwischenprodukt in geschlossenen Systemen an bestimmten Standorten erloschen ist,
-ist dieser Verwendungszweck in Übereinstimmung mit Anmerkung iii von Teil I dieser
-Anlage nach wie vor möglich.
-
-29
-
-0.814.03
-
-Chemikalie
-
-Schutz des ökologischen Gleichgewichts
-
-Tätigkeit
-
-Spezifische Ausnahmeregelung
 
 Polychlorierte Naph- Produktion
 thaline, namentlich
@@ -1772,17 +1848,17 @@ Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat
 iii) Diese Anmerkung, die nicht für Chemikalien gilt, deren Name in der Spalte
 «Chemikalie» in Teil I dieser Anlage mit einem Sternchen versehen ist, gilt
 nicht als produktions- und verwendungsspezifische Ausnahmeregelung im
-Sinne des Artikels 3 Absatz 2. Da im Verlauf der Produktion und Verwendung eines auf geschlossene Systeme an bestimmten Standorten begrenzten
+Sinne des Artikels 3 Absatz 2. Da im Verlauf der Produktion und Verwen31
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+dung eines auf geschlossene Systeme an bestimmten Standorten begrenzten
 Zwischenprodukts keine beträchtlichen Mengen der Chemikalie den Menschen und die Umwelt erreichen dürften, kann eine Vertragspartei nach Notifikation an das Sekretariat die Produktion und Verwendung von Mengen
 einer Chemikalie gestatten, welche in diese Anlage als auf geschlossene Systeme an bestimmten Standorten begrenzte Zwischenprodukte aufgenommen
 wurde, die im Verlauf der Herstellung anderer Chemikalien chemisch umgewandelt wird, welche unter Berücksichtigung der Kriterien der Anlage D
 Absatz 1 nicht die Eigenschaften von persistenten organischen Schadstoffen
-30
-
-POP-Konvention
-
-0.814.03
-
 aufweisen. Diese Notifikation enthält Angaben zum Gesamtumfang von
 Produktion und Verwendung dieser Chemikalie oder eine realistische Schätzung dieser Daten sowie Angaben zur Art des auf geschlossene Systeme an
 bestimmten Standorten begrenzten Verfahrens, darunter auch zum Umfang
@@ -1808,6 +1884,16 @@ vi) Pentachlorphenol (CAS-Nr. 87-86-5), Natriumpentachlorphenat (CAS-Nr.
 (CAS-Nr. 3772-94-9) sowie ihr Umwandlungsprodukt Pentachloranisol
 (CAS-Nr. 1825-21-4) wurden als persistente organische Schadstoffe identifiziert.
 
+32
+
+POP-Konvention
+
+0.814.03
+
+vii) Die Anmerkung (i) gilt nicht für Mengen von Chemikalien, deren Name in
+der Spalte «Chemikalie» in Teil I dieser Anlage mit dem Zeichen «+» versehen ist und deren Konzentration in Mischungen 1 Massenprozent oder mehr
+beträgt.
+
 Teil II
 Polychlorierte Biphenyle
 Jede Vertragspartei ist verpflichtet:
@@ -1816,12 +1902,6 @@ a.
 im Hinblick auf die bis 2025 vorgesehene Einstellung der Verwendung polychlorierter Biphenyle in technischen Einrichtungen (z.B. Transformatoren,
 Kondensatoren oder sonstigen Behältnissen, die Flüssigkeiten enthalten),
 vorbehaltlich der Überprüfung durch die Konferenz der Vertragsparteien,
-31
-
-0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
 nach Massgabe der folgenden Prioritäten Massnahmen zu ergreifen und dabei:
 i) entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die mehr als 10 v.H. polychlorierte Biphenyle und mehr als
 5 Liter enthalten, festzustellen, zu kennzeichnen und aus dem Verkehr
@@ -1831,8 +1911,6 @@ ii) entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die
 zu ziehen,
 iii) sich zu bemühen, technische Einrichtungen, die mehr als 0,005 v.H. polychlorierte Biphenyle und mehr als 0,05 Liter enthalten, festzustellen
 und aus dem Verkehr zu ziehen;
-
-32
 
 b.
 
@@ -1849,8 +1927,14 @@ Einrichtungen auf Undichtigkeiten;
 c.
 
 unbeschadet Artikel 3 Absatz 2 sicherzustellen, dass technische Einrichtungen, die polychlorierte Biphenyle wie in Buchstabe a beschrieben enthalten,
-nur zum Zweck einer umweltgerechten Abfallbehandlung aus- oder eingeführt werden;
 
+33
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+nur zum Zweck einer umweltgerechten Abfallbehandlung aus- oder eingeführt werden;
 d.
 
 die Wiedergewinnung von Flüssigkeiten mit einem Gehalt von mehr als
@@ -1866,10 +1950,6 @@ von Flüssigkeiten zu unternehmen, die polychlorierte Biphenyle enthalten,
 sowie von technischen Einrichtungen, die mit polychlorierten Biphenylen
 verunreinigt sind, wenn der Gehalt polychlorierter Biphenyle über 0,005
 v.H. liegt;
-
-POP-Konvention
-
-0.814.03
 
 f.
 
@@ -1890,6 +1970,9 @@ gegebenenfalls anderen Zeitabständen.
 Teil III
 Begriffsbestimmungen
 Im Sinne dieser Anlage:
+
+34
+
 a.
 
 bedeutet «Hexabromdiphenylether» und «Heptabromdiphenylether»
@@ -1905,7 +1988,11 @@ bedeutet «Tetrabromdiphenylether» und «Pentabromdiphenylether»
 2,2',4,4'-Tetrabromdiphenylether (BDE-47, CAS-Nr. 5436-43-1) und
 2,2',4,4',5-Pentabromdiphenylether (BDE-99, CAS-Nr. 60348-60-9) und andere in handelsüblichem Pentabromdiphenylether enthaltene Tetra- und Pentabromdiphenylether;
 
+POP-Konvention
+
 c.
+
+0.814.03
 
 bedeutet «Hexabromcyclododecan» Hexabromcyclododecan (CAS-Nr.
 25637-99-4), 1,2,5,6,9,10-Hexabromcyclododecan (CAS-Nr. 3194-55-6)
@@ -1916,16 +2003,9 @@ Teil IV
 Hexabromdiphenylether und Heptabromdiphenylether
 1 Eine Vertragspartei kann die Verwertung von Hexabromdiphenylether und Heptabromdiphenylether enthaltenden oder möglicherweise enthaltenden Produkten und
 Erzeugnissen sowie die Verwendung und endgültige Entsorgung von Produkten und
-Erzeugnissen, die aus Hexabromdiphenylether und Heptabromdiphenylether enthal-
-
-33
-
-0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
-tenden oder möglicherweise enthaltenden verwerteten Materialien hergestellt sind,
+Erzeugnissen, die aus Hexabromdiphenylether und Heptabromdiphenylether enthaltenden oder möglicherweise enthaltenden verwerteten Materialien hergestellt sind,
 gestatten, sofern:
+
 a.
 
 die Verwertung und endgültige Entsorgung auf umweltgerechte Weise erfolgt und nicht zu einer Wiedergewinnung von Hexabromdiphenylether und
@@ -1956,6 +2036,13 @@ tabromdiphenylether enthaltenden oder möglicherweise enthaltenden Produkten und
 Erzeugnissen sowie die Verwendung und endgültige Entsorgung von Produkten und
 Erzeugnissen, die aus Tetrabromdiphenylether und Pentabromdiphenylether enthaltenden oder möglicherweise enthaltenden verwerteten Materialien hergestellt sind,
 gestatten, sofern:
+
+35
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 die Verwertung und endgültige Entsorgung auf umweltgerechte Weise erfolgt und nicht zu einer Wiedergewinnung von Tetrabromdiphenylether und
@@ -1976,13 +2063,7 @@ Ausnahmeregelung Gebrauch zu machen.
 
 danach bewertet die Konferenz der Vertragsparteien die von den Vertragsparteien
 erzielten Fortschritte bei der Erreichung ihres endgültigen Ziels eines Verzichts auf
-in Produkten und Erzeugnissen enthaltenem Tetrabromdiphenylether und Penta34
-
-0.814.03
-
-POP-Konvention
-
-bromdiphenylether und überprüft das Erfordernis einer Fortsetzung dieser spezifischen Ausnahmeregelung. Diese Ausnahmeregelung erlischt in jedem Fall spätestens 2030.
+in Produkten und Erzeugnissen enthaltenem Tetrabromdiphenylether und Pentabromdiphenylether und überprüft das Erfordernis einer Fortsetzung dieser spezifischen Ausnahmeregelung. Diese Ausnahmeregelung erlischt in jedem Fall spätestens 2030.
 
 Teil VI
 Technisches Endosulfan und seine Isomere (Endosulfan)
@@ -2020,6 +2101,16 @@ Blattläuse, Baumwoll-Kapseleule, Zwergzikaden,
 Baumwollroller, Roter Baumwollkapselwurm, Thripse,
 Weisse Fliegen
 
+36
+
+0.814.03
+
+POP-Konvention
+
+Kultur
+
+Schädling
+
 Aubergine, Okra
 
 Blattläuse, Kohlschabe, Zwergzikaden, Trieb- und
@@ -2049,16 +2140,6 @@ Blattläuse, Gallmücken
 Reis
 
 Gallmücken, Asiatisches Reisigelkäferchen, Reishalmbohrer, Weisse Zwergzikade
-
-35
-
-0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
-Kultur
-
-Schädling
 
 Tee
 
@@ -2093,18 +2174,83 @@ Alle Parteien, die eine Ausnahmeregelung nach Artikel 4 für die Produktion und
 Verwendung von Pentachlorphenol zur Behandlung von Strommasten und deren
 Querträger haben registrieren lassen, ergreifen die erforderlichen Massnahmen,
 damit Strommasten und deren Querträger, die mit Pentachlorphenol behandelt
+37
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
 wurden, durch ihre Etikettierung oder auf andere Weise während ihrer gesamten
 Lebensdauer leicht identifiziert werden können. Mit Pentachlorphenol behandelte
 Gegenstände dürfen nicht für andere Zwecke wiederverwendet werden als für jene,
 für die eine Ausnahmeregelung gilt.
 
-36
+Teil IX
 
-0.814.03
+Decabromdiphenylether
+
+1 Die Produktion und die Verwendung von Decabromdiphenylether werden einge-
+
+stellt, vorbehaltlich für diejenigen Vertragsparteien, die dem Sekretariat ihre Absicht
+notifiziert haben, die Produktion und/oder die Verwendung von Decabromdiphenylether im Sinne von Artikel 4 des Übereinkommens zu gestatten.
+2 Im Hinblick auf Fahrzeugteile können für die Produktion und die Verwendung von
+
+kommerziellem Decabromdiphenylether spezifische Ausnahmeregelungen gestattet
+werden, die auf folgende Bereiche beschränkt sind:
+
+38
+
+a)
+
+Ersatzteile für Fahrzeuge alter Modellreihen, die nicht mehr serienmässig
+hergestellt werden und deren Ersatzteile einer oder mehreren der folgenden
+Kategorien zuzuordnen sind:
+i) Antriebsstrang und Ausstattungen unter der Motorhaube wie Batteriemassekabel oder Batterieverbindungskabel, Schlauchleitungen für mobile Klimaanlagen, Antriebsstrang, Auspuffkrümmer, Motorhaubenisolierung, Verkabelung und Kabelbaum unter der Motorhaube
+(Motorverkabelung usw.), Geschwindigkeitssensoren, Schläuche, Ventilarmodule und Klopfsensoren;
+ii) Treibstoffversorgungssysteme wie Treibstoffschläuche, -tanks und Unterboden-Treibstofftanks;
+iii) pyrotechnische Vorrichtungen und damit verbundene Elemente wie
+Airbag-Auslösungskabel, Sitzbezüge/-stoffe (nur falls für Airbags von
+Belang) und Airbags (Front- und Seitenairbags);
+iv) Aufhängung und Teile im Fahrzeuginnern wie Auskleidungen, akustische Materialien und Sicherheitsgurte.
+
+b)
+
+Fahrzeugteile nach den Absätzen 2 (a) (i) bis (iv) oben sowie solche, die einer oder mehreren der folgenden Kategorien zuzuordnen sind:
+i) verstärkter Kunststoff (Armaturenbretter und Innenverkleidungen);
+ii) Ausstattungen unter der Motorhaube oder dem Armaturenbrett (Anschluss-/Sicherungsleisten, Drähte für höhere Stromstärken und Kabelummantelungen [Kerzenkabel]);
+iii) elektrische und elektronische Geräte (Batteriegehäuse und -halterungen,
+elektrische Verbindungen der Motorsteuerung, Teile von Autoradios
+mit CD-Player, Satellitennavigationssysteme, Geolokalisierungssysteme und Informatiksysteme);
+iv) Textilien enthaltende Teile wie Hutablagen, Polsterungen, Dachverkleidungen, Autositze, Kopfstützen, Sonnenblenden, Verkleidungen,
+Teppiche.
 
 POP-Konvention
 
-Anlage B9
+0.814.03
+
+3 Die
+
+spezifischen Ausnahmeregelungen für die in Absatz 2 (a) oben genannten
+Teile erlöschen mit dem Ende der Nutzungsdauer der Fahrzeuge alter Modellreihen,
+spätestens aber 2036.
+
+4 Die
+
+spezifischen Ausnahmeregelungen für die in Absatz 2 (b) oben genannten
+Teile erlöschen mit dem Ende der Nutzungsdauer der Fahrzeuge, spätestens aber
+2036.
+
+5 Die spezifischen Ausnahmeregelungen für Ersatzteile für Luftfahrzeuge, für die
+eine Typengenehmigung vor Dezember 2018 beantragt und vor 2022 erteilt wurde,
+erlöschen mit dem Ende der Nutzungsdauer dieser Luftfahrzeuge.
+
+39
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+Anlage B8
 
 Beschränkung
 Teil I
@@ -2112,7 +2258,7 @@ Chemikalie
 
 Tätigkeit
 
-Akzeptabler Zweck oder spezifische Ausnahmeregelung10
+Akzeptabler Zweck oder spezifische Ausnahmeregelung9
 
 DDT
 
@@ -2136,9 +2282,11 @@ Spezifische Ausnahmeregelungen:
 Produktion von Dicofol
 Zwischenprodukt
 
+8
+
 9
 
-10
+40
 
 Bereinigt gemäss den Beschlüssen Nr. SC-4/10 bis SC-4/18 der Konferenz der Vertragsparteien vom 8. Mai 2009 (AS 2011 4405).
 Die Änd. sind für alle Vertragsparteien am 26. Aug. 2010 in Kraft getreten, gemäss Bst. c
@@ -2151,17 +2299,15 @@ Am 17. Mai 2009 war keine einzige Vertragspartei für die in Anlage B aufgeführ
 spezifische Ausnahmeregelung für DDT registriert. Gemäss Art. 4 Abs. 9 des Übereink.
 sind somit keine neuen Registrierungen für diese Ausnahmeregelung mehr zulässig, welche in der Tabelle in kursiver Schrift gedruckt ist.
 
-37
-
 0.814.03
 
-Schutz des ökologischen Gleichgewichts
+POP-Konvention
 
 Chemikalie
 
 Tätigkeit
 
-Akzeptabler Zweck oder spezifische Ausnahmeregelung10
+Akzeptabler Zweck oder spezifische Ausnahmeregelung9
 
 Perfluoroctansulfonsäure
 (CAS-Nr.: 1763-23-1),
@@ -2177,6 +2323,7 @@ nachstehenden Verwendungen verwendet werden dürfen.
 Produktion für die nachstehend aufgeführten Verwendungen.
 
 a Z.B.:
+
 KaliumPerfluoroctansulfonat
 (CAS-Nr.: 2795-39-3);
 LithiumPerfluoroctansulfonat
@@ -2189,8 +2336,6 @@ Tetraethyl-ammoniumPerfluoroctansulfonat
 (CAS-Nr.: 56773-42-3);
 Didecyl-DimethylAmmoniumPerfluoroctansulfonat
 (CAS-Nr.: 251099-16-8)
-
-38
 
 Spezifische Ausnahmeregelung:
 Zugelassen für die in das Register
@@ -2216,15 +2361,17 @@ und CCD-Farbfilter)
 – Insektenköder zur Bekämpfung von
 Blattschneiderameisen der Gattungen Atta spp. und Acromyrmex spp
 
-0.814.03
+41
 
-POP-Konvention
+0.814.03
 
 Chemikalie
 
+Schutz des ökologischen Gleichgewichts
+
 Tätigkeit
 
-Akzeptabler Zweck oder spezifische Ausnahmeregelung10
+Akzeptabler Zweck oder spezifische Ausnahmeregelung9
 
 Spezifische Ausnahmeregelung:
 Für die folgenden spezifischen Verwendungen oder als Zwischenprodukt
@@ -2246,6 +2393,9 @@ Roten Feuerameisen und Termiten
 – Beschichtungen und Beschichtungsadditive
 – Gummi und Kunststoffe
 Anmerkungen:
+
+42
+
 i)
 
 Sofern in diesem Übereinkommen nichts anderes festgelegt ist, gelten Mengen von Chemikalien, die als unbeabsichtigte Spurenverunreinigungen in
@@ -2258,11 +2408,9 @@ an dem Tag hergestellt oder verwendet wurden, an dem die betreffende Verpflichtu
 als in diese Anlage aufgenommen, sofern die jeweilige Vertragspartei dem
 Sekretariat notifiziert hat, dass ein bestimmter Typ eines Produkts oder Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat macht derartige Notifikationen bekannt.
 
-39
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 iii) Diese Anmerkung gilt nicht als produktions- und verwendungsspezifische
 Ausnahmeregelung im Sinne des Artikels 3 Absatz 2. Da im Verlauf der
@@ -2294,11 +2442,11 @@ sind Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, es zu
 produzieren und/oder zu verwenden. Hiermit wird ein DDT-Register eingerichtet,
 das für die Öffentlichkeit zugänglich ist. Geführt wird das DDT-Register vom Sekretariat.
 
-40
-
-POP-Konvention
+43
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
 
 2 Jede Vertragspartei, die DDT produziert und/oder verwendet, beschränkt diese
 
@@ -2319,6 +2467,9 @@ Verfügung.
 5 Mit dem Ziel der Verringerung und der vollständigen Einstellung der Verwendung
 
 von DDT ermutigt die Konferenz der Vertragsparteien
+
+44
+
 a.
 
 jede Vertragspartei, die DDT verwendet, zur Erarbeitung und Durchführung
@@ -2341,11 +2492,9 @@ DDT stellen eine geringere Gesundheits- und Umweltgefährdung dar, sind
 auf der Grundlage der bei den betreffenden Vertragsparteien herrschenden
 Bedingungen für die Krankheitsbekämpfung geeignet und von Überwachungsdaten untermauert.
 
-41
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 6 Erstmals auf ihrer ersten Tagung und danach mindestens alle drei Jahre prüft die
 
@@ -2392,11 +2541,11 @@ und/oder produziert, über die erzielten Fortschritte beim Verzicht auf PFOS, ih
 Salze und PFOSF und legt der Konferenz der Vertragsparteien Informationen über
 diese Fortschritte nach Massgabe und im Rahmen der Berichterstattung nach Artikel 15 des Übereinkommens vor.
 
-42
-
-POP-Konvention
+45
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
 
 4 Mit dem Ziel der Verringerung und der vollständigen Einstellung der Produktion
 
@@ -2454,13 +2603,12 @@ ermutigt, das Sekretariat so bald wie möglich darüber zu informieren.
 ihren Namen aus dem Register der akzeptablen Zwecke streichen lassen. Die Streichung wird an dem in der Notifikation genannten Tag wirksam.
 9 Anlage B Teil I Anmerkung iii) findet keine Anwendung auf diese Chemikalien.
 
-43
+46
+
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
-Anlage C11
+Anlage C10
 
 Unerwünschte Nebenprodukte
 Teil I
@@ -2472,6 +2620,7 @@ werden:
 Chemikalie
 
 Hexachlorbenzol (HCB) (CAS-Nr.: 118-74-1)
+Hexachlorbutadien (CAS-Nr.: 87-68-3)
 
 Pentachlorbenzol (PeCB) CAS-Nr.: 608-93-5
 Polychlorierte Biphenyle (PCB)
@@ -2481,20 +2630,14 @@ Tetrachlornaphthaline, Pentachlornaphthaline, Hexachlornaphthaline, Heptachlorna
 
 Teil II
 Quellkategorien
-Hexachlorbenzol, Pentachlorbenzol polychlorierte Biphenyle und polychlorierte
-Dibenzo-p-dioxine und Dibenzofurane, polychlorierte Naphthaline, namentlich
-Dichlornaphthaline, Trichlornaphthaline, Tetrachlornaphthaline, Pentachlornaphthaline, Hexachlornaphthaline, Heptachlornaphthaline, Octachlornaphthalin, werden
-unbeabsichtigt bei thermischen Prozessen unter Beteiligung von organischen Stoffen
-und Chlor infolge unvollständiger Verbrennungsvorgänge oder chemischer Reaktionen gebildet und freigesetzt. Folgende industrielle Quellkategorien weisen das
-Potential für eine vergleichsweise starke Bildung dieser Chemikalien und deren
-Freisetzung in die Umwelt auf:
+Hexachlorbenzol, Hexachlorbutadien, Pentachlorbenzol polychlorierte Biphenyle
+und polychlorierte Dibenzo-p-dioxine und Dibenzofurane, polychlorierte Naphthaline, namentlich Dichlornaphthaline, Trichlornaphthaline, Tetrachlornaphthaline,
+Pentachlornaphthaline, Hexachlornaphthaline, Heptachlornaphthaline, Octachlornaphthalin, werden unbeabsichtigt bei thermischen Prozessen unter Beteiligung
+von organischen Stoffen und Chlor infolge unvollständiger Verbrennungsvorgänge
+oder chemischer Reaktionen gebildet und freigesetzt. Folgende industrielle Quellkategorien weisen das Potential für eine vergleichsweise starke Bildung dieser Chemikalien und deren Freisetzung in die Umwelt auf:
+10
 
-11
-
-44
-
-Fassung gemäss den Beschlüssen Nr. SC-7/12 und SC-7/14 der Konferenz der Vertragsparteien vom 15. Mai 2015, in Kraft getreten für die Schweiz am 15. Dez. 2016
-(AS 2017 725).
+Fassung gemäss den Beschlüssen Nr. SC-7/12 und SC-7/14 der Konferenz der Vertragsparteien vom 15. Mai 2015 (AS 2017 725). Bereinigt gemäss den Beschlüssen Nr. SC8/10, SC-8/11 und SC-8/12 der Vertragsparteienkonferenz vom 5. Mai 2017, in Kraft getreten für die Schweiz am 18. Dez. 2018 (AS 2019 603).
 Die Änd. sind für alle Vertragsparteien am 26. Aug. 2010 in Kraft getreten, gemäss Bst. c
 Abs. 3 des Art. 22 des Übereink. Ausgenommen davon sind Kanada und Spanien, für
 welche die Änderungen am 4. April 2011 und 14. Nov. 2011, gemäss Abs. 4 des Art. 22
@@ -2502,9 +2645,11 @@ des Übereink., in Kraft treten. Neuseeland hat beim Depositar eine Notifikation
 Bst. b und c Abs. 3 und 4 des Art. 22 des Übereink. hinterlegt. Die Änderungen sind für
 diese Vertragspartei nicht in Kraft getreten.
 
-POP-Konvention
+47
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -2530,10 +2675,10 @@ iv) Sekundärzinkproduktion.
 
 Teil III
 Quellkategorien
-Hexachlorbenzol, Pentachlorbenzol polychlorierte Biphenyle und polychlorierte
-Dibenzo-p-dioxine und Dibenzofurane, polychlorierte Naphthaline, namentlich
-Dichlornapthaline, Trichlornaphthaline, Tetrachlornaphthaline, Pentachlornaphthaline, Hexachlornaphthaline, Heptachlornaphthaline, Octachlornaphthalin, können
-unbeabsichtigt auch bei folgenden Quellkategorien gebildet und freigesetzt werden:
+Hexachlorbenzol, Hexachlorbutadien, Pentachlorbenzol polychlorierte Biphenyle
+und polychlorierte Dibenzo-p-dioxine und Dibenzofurane, polychlorierte Naphthaline, namentlich Dichlornapthaline, Trichlornaphthaline, Tetrachlornaphthaline,
+Pentachlornaphthaline, Hexachlornaphthaline, Heptachlornaphthaline, Octachlornaphthalin, können unbeabsichtigt auch bei folgenden Quellkategorien gebildet
+und freigesetzt werden:
 a.
 
 offene Verbrennung von Abfall, einschliesslich Verbrennung auf Deponien;
@@ -2586,12 +2731,11 @@ l.
 Kupferkabelverschwelung;
 
 m. Altölaufbereitungsanlagen.
+48
 
-45
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 Teil IV:
 Begriffsbestimmungen
@@ -2630,9 +2774,6 @@ verfügbaren Techniken und der besten Umweltschutzpraktiken
 Vorrangig sollen Konzepte zur Verhinderung der Bildung und Freisetzung der in
 Teil I aufgenommenen Chemikalien in Betracht gezogen werden. Als zweckmässige
 Massnahmen kommen in Frage:
-
-46
-
 a.
 
 die Verwendung Abfall vermeidender Technologien;
@@ -2645,12 +2786,12 @@ c.
 
 die Förderung der Wiedergewinnung und Verwertung von Abfall und von
 Stoffen, die in einem Prozess gewonnen und verwendet werden;
-
-POP-Konvention
-
-d.
+49
 
 0.814.03
+d.
+
+Schutz des ökologischen Gleichgewichts
 
 der Ersatz von Einsatzmaterialien, bei denen es sich um persistente organische Schadstoffe handelt oder bei denen eine direkte Verbindung zwischen
 den Materialien und der Freisetzung persistenter organischer Schadstoffe aus
@@ -2683,6 +2824,8 @@ voraussichtlichen Nutzens einer Massnahme sowie der Überlegungen zur Vorsorge
 und Vermeidung:
 a.
 
+50
+
 allgemeine Überlegungen:
 i) Art, Auswirkungen und Umfang der betreffenden Freisetzungen: Die
 Techniken können in Abhängigkeit von der Quellgrösse variieren,
@@ -2694,11 +2837,9 @@ Gesamteintrags der Freisetzungen in die Umwelt und der damit verbundenen Risiken
 vi) Notwendigkeit der Verhütung von Unfällen und der Minimierung ihrer
 Folgen für die Umwelt,
 
-47
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 vii) Notwendigkeit der Sicherstellung von Gesundheit und Sicherheit am
 Arbeitsplatz,
@@ -2727,11 +2868,12 @@ Chemikalien zu verhindern.
 C. Beste Umweltschutzpraktiken
 Die Konferenz der Vertragsparteien kann Leitlinien zu besten Umweltschutzpraktiken erarbeiten.
 
-48
-
-POP-Konvention
+51
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage D
 
 Erforderliche Informationen und Prüfkriterien
@@ -2739,6 +2881,9 @@ Erforderliche Informationen und Prüfkriterien
 
 Anlagen A, B und/oder C vorlegt, beschreibt die Chemikalie in der unter Buchstabe a dargestellten Weise und stellt die Informationen zu der Chemikalie und
 gegebenenfalls zu deren Umwandlungsprodukten in Bezug auf die unter den Buchstaben b bis e festgelegten Prüfkriterien zur Verfügung:
+
+52
+
 a.
 
 chemische Identität
@@ -2773,11 +2918,9 @@ ii) Überwachungsdaten, aus denen hervorgeht, dass in der Umwelt ein
 weiträumiger Transport der Chemikalie über die Luft, durch das Wasser
 oder über wandernde Arten in ein aufnehmendes Kompartiment stattgefunden haben könnte, oder
 
-49
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 iii) Eigenschaften hinsichtlich des Verhaltens in der Umwelt und/oder Modell-Ergebnisse, die belegen, dass die Chemikalie das Potential zum
 weiträumigen Transport in der Umwelt über die Luft, durch das Wasser
@@ -2808,11 +2951,12 @@ Berücksichtigung ihrer Kapazitäten zusätzliche Informationen zur Überprüfun
 in Artikel 8 Absatz 6 genannten Vorschlags zur Verfügung. Bei der Erarbeitung
 eines derartigen Vorschlags kann eine Vertragspartei auf den technischen Sachverstand jeglicher Herkunft zurückgreifen.
 
-50
-
-POP-Konvention
+53
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage E
 
 Erforderliche Informationen für das Risikoprofil
@@ -2821,6 +2965,9 @@ weiträumigen Transports in der Umwelt mit so erheblichen schädlichen Auswirkun
 weltweite Massnahmen gerechtfertigt sind. Zu diesem Zweck ist ein Risikoprofil zu
 entwickeln, bei dem die Informationen in Anlage D weiter ausgeführt und bewertet
 werden und das so weit wie möglich folgende Arten von Angaben enthält:
+
+54
+
 a.
 
 Quellen, darunter gegebenenfalls auch
@@ -2862,12 +3009,9 @@ g.
 
 Status der Chemikalie im Rahmen völkerrechtlicher Übereinkünfte.
 
-51
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
 Anlage F
 
 Informationen zu sozioökonomischen Überlegungen
@@ -2877,9 +3021,6 @@ und Verhinderung. Zu diesem Zweck sollen einschlägige Informationen zu sozioök
 Kontrollmassnahmen in Zusammenhang stehen, damit von der Konferenz der Vertragsparteien eine Entscheidung getroffen werden kann. Diese Informationen sollen
 die unterschiedlichen Möglichkeiten und Bedingungen der Vertragsparteien angemessen widerspiegeln und die folgende, als Hinweis dienende Liste von Punkten
 berücksichtigen:
-
-52
-
 a.
 
 Wirksamkeit und Effizienz möglicher Kontrollmassnahmen bei der Erreichung von Risikominderungszielen:
@@ -2906,9 +3047,13 @@ iv) wirtschaftliche Aspekte;
 v) Bewegung hin zu einer nachhaltigen Entwicklung und
 vi) soziale Kosten;
 
-POP-Konvention
+55
 
 0.814.03
+
+56
+
+Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -2929,13 +3074,10 @@ g.
 
 etwaige nationale oder regionale Kontrollmassnahmen, darunter Informationen zu Alternativen, und sonstige einschlägige Informationen zum Risikomanagement.
 
-53
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
-Anlage G12
+Anlage G11
 
 Beilegung von Streitigkeiten
 I. Schiedsverfahren
@@ -2962,16 +3104,16 @@ besetzt.
 5. Ergibt sich zwischen den Parteien vor der Ernennung des Vorsitzenden des
 Schiedsgerichts keine Einigung über den Streitgegenstand, so wird der Streitgegenstand durch das Schiedsgericht festgelegt.
 
-12
-
-54
+11
 
 Eingefügt durch Beschluss Nr. SC-1/2 der Vertragsparteienkonferenz vom 6. Mai 2005,
 in Kraft getreten für die Schweiz am 27. März 2007 (AS 2007 3715).
 
-POP-Konvention
+57
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
 
 Art. 3
 1. Hat eine der Streitparteien nicht binnen zwei Monaten, nachdem die Gegenpartei
@@ -3002,11 +3144,11 @@ Sofern das Schiedsgericht nicht wegen der besonderen Umstände des Einzelfalls
 etwas anderes beschliesst, werden die Kosten des Gerichts von den Streitparteien zu
 gleichen Teilen getragen. Das Gericht verzeichnet alle seine Kosten und legt den
 Streitparteien eine Schlussabrechnung vor.
-55
+58
+
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 Art. 10
 Hat eine Vertragspartei ein rechtliches Interesse an dem Streitgegenstand, das durch
@@ -3040,11 +3182,11 @@ auf Interessen bezieht, derentwegen sich die betreffenden Vertragsparteien am
 Verfahren beteiligt haben. Der Schiedsspruch ist unanfechtbar, es sei denn, die
 Streitparteien haben sich vorgängig auf ein Berufungsverfahren geeinigt.
 
-56
-
-POP-Konvention
+59
 
 0.814.03
+
+Schutz des ökologischen Gleichgewichts
 
 Art. 17
 Streitigkeiten zwischen den gemäss Artikel 16 an den Schiedsspruch gebundenen
@@ -3077,11 +3219,11 @@ binnen einer weiteren Frist von zwei Monaten.
 Art. 5
 1. Sofern die Streitparteien nichts anderes vereinbaren, legt die Vergleichskommission ihre Verfahrensordnung selbst fest.
 
-57
+60
+
+POP-Konvention
 
 0.814.03
-
-Schutz des ökologischen Gleichgewichts
 
 2. Die Streitparteien und Mitglieder der Vergleichskommission sind verpflichtet,
 vertrauliche Informationen, von denen sie im Laufe des Vergleichsverfahrens
@@ -3099,13 +3241,13 @@ Die Kosten der Vergleichskommission werden von den Streitparteien zu zwischen
 ihnen vereinbarten Teilen getragen. Die Kommission verzeichnet alle ihre Kosten
 und legt den Streitparteien eine Schlussabrechnung vor.
 
-58
+61
 
 0.814.03
 
-POP-Konvention
+Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 3. Juni 201413
+Geltungsbereich am 3. Juni 201412
 Vertragsstaaten
 
 Ratifikation
@@ -3153,7 +3295,9 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-13
+12
+
+62
 
 20. Februar
 2013 B
@@ -3304,13 +3448,11 @@ AS 2004 2797 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299,
 2012 435 und 2014 1427. Eine aktualisierte Fassung des Geltungsbereiches findet sich
 auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-59
-
 0.814.03
 
-Vertragsstaaten
+POP-Konvention
 
-Schutz des ökologischen Gleichgewichts
+Vertragsstaaten
 
 Ratifikation
 
@@ -3362,7 +3504,6 @@ Korea (Nord-)
 Korea (Süd-)*
 Kroatien
 Kuba
-60
 
 7. Juni
 2004
@@ -3520,12 +3661,13 @@ Kuba
 2007
 20. März
 2008
+63
 
 0.814.03
 
-POP-Konvention
-
 Vertragsstaaten
+
+Schutz des ökologischen Gleichgewichts
 
 Ratifikation
 
@@ -3577,6 +3719,7 @@ Palau
 Panama
 Papua-Neuguinea
 Paraguay
+64
 
 12. Juni
 2006
@@ -3739,13 +3882,12 @@ Paraguay
 2004
 30. Juni
 2004
-61
 
 0.814.03
 
-Vertragsstaaten
+POP-Konvention
 
-Schutz des ökologischen Gleichgewichts
+Vertragsstaaten
 
 Ratifikation
 
@@ -3797,7 +3939,6 @@ Tschechische Republik
 Tunesien
 Türkei
 Tuvalu
-62
 
 14. September 2005
 27. Februar
@@ -3961,12 +4102,13 @@ Tuvalu
 2010
 17. Mai
 2004
+65
 
 0.814.03
 
-POP-Konvention
-
 Vertragsstaaten
+
+Schutz des ökologischen Gleichgewichts
 
 Ratifikation
 
@@ -3985,6 +4127,13 @@ Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
+* Vorbehalte und Erklärungen.
+
+a
+b
+c
+
+66
 
 20. Juli
 2004 B
@@ -4028,23 +4177,9 @@ Zypern
 5. Juni
 2005
 
-* Vorbehalte und Erklärungen.
-
-a
-b
-c
-
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-63
-
-0.814.03
-
-64
-
-Schutz des ökologischen Gleichgewichts
