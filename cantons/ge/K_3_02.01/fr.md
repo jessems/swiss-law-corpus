@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/178738/fr"
+version: "2018-12-19"
+source: "https://www.lexfind.ch/tolv/190719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -98,13 +98,13 @@ Art. 6 Service de garde
 un service de garde :
 – médecin;
 – médecin-dentiste;
+
 – chiropraticien;
 – pharmacien;
 – vétérinaire;
 – infirmier;
 – sage-femme.
 2 Les modalités d’organisation et d’application des services de garde sont soumises, pour approbation, par les associations professionnelles concernées, à la direction générale de la
-
 santé.
 3 Seuls peuvent se prévaloir de la tenue de cette garde les professionnels de la santé inclus dans le plan de garde arrêté par les associations professionnelles concernées.
 Art. 7 Formation continue
@@ -170,9 +170,13 @@ c) de prescrire tous médicaments;
 d) d’exécuter toute opération chirurgicale;
 e) de pratiquer l’obstétrique;
 f) de pratiquer la médecine préventive.
+Art. 19A(1) Devoirs
+Tout médecin autorisé à pratiquer à la charge de l'assurance obligatoire des soins doit l'indiquer sur un support figurant dans son cabinet et visible par les patients ainsi que sur son
+tampon signature.
 
 Chapitre II Médecins-dentistes
 Art. 20 Titre
+
 1 Toute personne qui veut exercer la profession de médecin-dentiste sous sa propre responsabilité professionnelle doit être titulaire du diplôme fédéral de médecin-dentiste ou d'un titre
 reconnu en vertu du droit fédéral.
 2 Toute personne qui ne possède pas les titres mentionnés à l'alinéa 1 ne peut exercer que sous surveillance professionnelle. Elle doit être inscrite au registre des professions
@@ -186,7 +190,6 @@ registre de sa profession.
 
 Chapitre III Pharmaciens
 Art. 22 Titre
-
 1 Toute personne qui veut exercer la profession de pharmacien sous sa propre responsabilité doit être titulaire du diplôme fédéral de pharmacien et du titre postgrade correspondant ou
 des titres reconnus en vertu du droit fédéral.
 2 Toute personne qui veut exercer la profession de pharmacien sous surveillance professionnelle avec un droit de remplacement doit être titulaire du diplôme fédéral correspondant ou
@@ -225,8 +228,8 @@ Les vétérinaires sont tenus de signaler immédiatement au médecin cantonal to
 
 Chapitre V Chiropraticiens
 Art. 28 Titre
-1 Toute personne qui veut exercer la profession de chiropraticien sous sa propre responsabilité professionnelle doit être titulaire du diplôme fédéral de chiropraticien ou d'un titre
-reconnu en vertu du droit fédéral.
+1 Toute personne qui veut exercer la profession de chiropraticien sous sa propre responsabilité professionnelle doit être titulaire du diplôme fédéral de chiropraticien et du titre
+postgrade correspondant ou d'un titre reconnu en vertu du droit fédéral.(1)
 2 Toute personne qui ne possède pas les titres mentionnés à l'alinéa 1 ne peut exercer la profession de chiropraticien que sous surveillance professionnelle. Elle doit être inscrite au
 registre des professions médicales universitaires visé à l'article 51 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.
 Art. 29 Droits
@@ -256,6 +259,7 @@ a) d’un master en psychologie;
 b) d’une licence en psychologie;
 c) d’un diplôme en psychologie;
 d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
+
 2 Elle doit également être titulaire, au choix :
 a) d’un titre postgrade fédéral en psychothérapie;
 b) d’un titre postgrade étranger en psychothérapie reconnu en vertu du droit fédéral.
@@ -277,7 +281,6 @@ a) d’un titre postgrade fédéral en psychologie clinique;
 b) d’un titre postgrade étranger en psychologie clinique reconnu en vertu du droit fédéral.
 3 Toute personne qui veut exercer la psychologie clinique à titre dépendant, sous la responsabilité d’un psychologue visé à l’alinéa 1, doit être titulaire, au choix :
 a) d’un master en psychologie;
-
 b) d’une licence en psychologie;
 c) d’un diplôme en psychologie;
 d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
@@ -340,6 +343,7 @@ c) de traiter les affections épidermiques et unguéales ne présentant pas de s
 4 Les assistants en podologie n’ont pas le droit :
 a) de fournir des prestations pour des personnes appartenant à des groupes à risques;
 b) d’établir des plans de traitements complexes;
+
 c) d’interpréter des ordonnances et des diagnostics médicaux complexes.
 
 Chapitre IV Assistants en soins et santé communautaire
@@ -362,7 +366,6 @@ Chapitre VI Diététiciens
 Art. 45 Titre
 L’exercice de la profession de diététicien est réservé aux titulaires des diplômes de diététicien délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale compétente.
 Art. 46 Droits
-
 1 Les diététiciens inscrits ont le droit de prendre en charge d’un point de vue nutritionnel des individus ou des groupes et de contribuer ainsi à la prévention des maladies, à
 l’amélioration de l’état de santé et à l’éducation à la santé.
 2 En cas de prescription médicale, les diététiciens déterminent par leurs propres évaluations les méthodes et moyens de traitement.
@@ -420,6 +423,7 @@ Chapitre X Infirmiers
 Art. 56 Titre
 L’exercice de la profession d’infirmier est réservé aux titulaires des diplômes d’infirmier délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale compétente.
 Art. 57 Droits
+
 1 Sous réserve des dispositions de la loi et de ses règlements, les infirmiers inscrits ont le droit :
 a) de donner professionnellement des soins aux malades;
 b) de contribuer à la prévention des maladies et à l’amélioration de la santé;
@@ -447,7 +451,6 @@ Chapitre XII Opticiens et optométristes
 Art. 62 Titre
 1 L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu par l'autorité fédérale;
-
 b) pour les opticiens du groupe b, aux titulaires du certificat fédéral de capacité d'opticien ou d'un titre étranger reconnu par l'autorité fédérale.
 2 L'exercice de la profession d'optométriste est réservé aux titulaires du bachelor of science HES en optométrie ou d'un titre étranger reconnu par l'autorité fédérale.
 Art. 63 Droits
@@ -503,6 +506,7 @@ patient :
 a) en veillant à l’intégrité du pied;
 b) en traitant par leurs soins les affections épidermiques et unguéales qui nuisent à une déambulation physiologique et à un chaussage indolore;
 c) en palliant les complications de certaines pathologies d’origine systémique;
+
 d) en confectionnant des supports plantaires et d’orthoplastie sur mesure;
 e) en pratiquant dans un but de confort les massages et la gymnastique du pied;
 f) en donnant au patient les moyens d’une prise en charge personnelle efficace.
@@ -539,7 +543,6 @@ f) de faire une tocolyse et utiliser les ocytociques en cours de travail sans pr
 Art. 73 Devoirs
 1 Toute anomalie de la grossesse, de l’accouchement ou des suites de couches oblige les sages-femmes à faire immédiatement appel à un médecin. Les cas d’extrême urgence et
 l’assistance à personne en danger sont réservés.
-
 2 Les sages-femmes doivent déclarer toute naissance à l’officier de l’état civil, conformément à l’ordonnance fédérale sur l’état civil, du 28 avril 2004, lorsque le détenteur de l’autorité
 parentale ne veut pas accomplir lui-même cette démarche ou en est empêché.
 
@@ -587,6 +590,7 @@ et les traitements dans les meilleures conditions possibles.
 Chapitre XX Thérapeutes en psychomotricité
 Art. 80 Titre
 L’exercice de la profession de thérapeute en psychomotricité est réservé aux titulaires des diplômes de thérapeute en psychomotricité délivrés par une école suisse ou étrangère,
+
 reconnus par la Conférence suisse des directeurs cantonaux de l'instruction publique.
 Art. 81 Droits
 1 Les thérapeutes en psychomotricité ont le droit :
@@ -626,10 +630,17 @@ K 3 02.01
 
 R sur les professions de la santé
 
-Modification : néant
-
 Date d'adoption
-30.05.2018
 
 Entrée en vigueur
+
+30.05.2018
+
 06.06.2018
+
+12.12.2018
+
+19.12.2018
+
+Modifications :
+1. n. : 19A; n.t. : 28/1
