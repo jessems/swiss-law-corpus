@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179894/fr"
+version: "2018-12-19"
+source: "https://www.lexfind.ch/tolv/179895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -83,16 +83,16 @@ Section 1 Normes IPSAS et dérogations
 Art. 6 Normes IPSAS
 Normes applicables
 
-1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2017, à savoir les normes IPSAS 1 à 5, 9 à 14 et 16 à 38. (6)
+1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2018, à savoir les normes IPSAS 1 à 5, 9 à 14, 16 à 24 et 26 à 39. (8)
 Normes non applicables par anticipation
 
-2 Les normes IPSAS 39 et 40 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation. (6)
+2 Les normes IPSAS 40 et 41 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation. (8)
 Liste
 
 3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le régime qui leur est applicable.
 Art. 7 Dérogations aux normes IPSAS
 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
-a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi ne sont pas comptabilisés selon la norme IPSAS 25; (2)
+a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi ne sont pas comptabilisés selon la norme IPSAS 39; (8)
 b) une provision est comptabilisée dans la mesure de la capacité financière de l'Etat afin de couvrir le risque que les taux prévus par la lettre c, alinéa 2, des dispositions
 transitoires de la modification du 17 décembre 2010 (Financement des institutions de prévoyance de corporations de droit public) de la loi fédérale sur la prévoyance
 professionnelle vieillesse, survivants et invalidité, du 25 juin 1982, ne soient pas atteints (IPSAS 19); (1)
@@ -102,7 +102,7 @@ e) les moins-values réalisées lors d'aliénations d'immeubles au titre d'appor
 une loi sont amorties sur la durée appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(6)
 Art. 7A (2) Information financière liée aux dérogations
 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
-a) l'incidence de la dérogation à la norme IPSAS 25 en se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert).
+a) l'incidence de la dérogation à la norme IPSAS 39 se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert). (8)
 Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se
 
 fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
@@ -220,43 +220,74 @@ Méthode de consolidation
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
+
 Intégration globale
+
 2 Hôpitaux universitaires de Genève (HUG)
+
 Intégration globale
+
 3 Aéroport international de Genève (AIG)
+
 Intégration globale
+
 4 Transports publics genevois (TPG)
+
 Intégration globale
+
 5 Université de Genève (UNIGE)
+
 Intégration globale
+
 6 Hospice général (HG)
+
 Intégration globale
+
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
+
 Intégration globale
+
 Fondations de droit public
 8 Fondation des parkings (FdP)
+
 Intégration globale
+
 9 Fondation pour les terrains industriels de Genève (FTI)
+
 Intégration globale
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-Intégration globale
+
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) Intégration globale
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
+
 Intégration globale
+
 12 Fondation HBM Emma Kammacher
+
 Intégration globale
+
 13 Fondation HBM Jean Dutoit
+
 Intégration globale
+
 14 Fondation HBM Emile Dupont
+
 Intégration globale
+
 15 Fondation René et Kate Block
+
 Intégration globale
+
 Fondation de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
+
 Mise en équivalence
+
 Sociétés anonymes(3)
 17 Palexpo SA
+
 Intégration globale
+
 18 Ports Francs et Entrepôts de Genève SA
 
 Intégration globale(3)
@@ -269,95 +300,156 @@ N°
 
 Libellé
 
-Statut au 01.01.2017 (6)
+Statut au 01.01.2018 (8)
 
 1 Présentation des états financiers
+
 Publiée, en vigueur
+
 2 Tableau des flux de trésorerie
+
 Publiée, en vigueur
 
 3 Méthodes comptables, changements d'estimations comptables et erreurs
+
 Publiée, en vigueur
+
 4 Effets des variations des cours des monnaies étrangères
+
 Publiée, en vigueur
+
 5 Coûts d'emprunts
+
 Publiée, en vigueur
+
 6 (6)
 7 (6)
 8 (6)
 9 Produit des opérations avec contrepartie directe
+
 Publiée, en vigueur
+
 10 Information financière dans les économies hyperinflationnistes
+
 Publiée, en vigueur
+
 11 Contrats de construction
+
 Publiée, en vigueur
+
 12 Stocks
+
 Publiée, en vigueur
+
 13 Contrats de location
+
 Publiée, en vigueur
+
 14 Evénements postérieurs à la date de reporting
+
 Publiée, en vigueur
+
 15 –
+
 –
+
 16 Immeubles de placement
+
 Publiée, en vigueur
+
 17 Immobilisations corporelles
+
 Publiée, en vigueur
+
 18 Information sectorielle
+
 Publiée, en vigueur
+
 19 Provisions, passifs éventuels et actifs éventuels
+
 Publiée, en vigueur
+
 20 Information relative aux parties liées
+
 Publiée, en vigueur
+
 21 Dépréciation d'actifs non générateurs de trésorerie
+
 Publiée, en vigueur
-22 Présentation d'informations financières sur le secteur des administrations publiques
-Publiée, en vigueur
+
+22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
+
 Publiée, en vigueur
+
 24 Présentation de l'information budgétaire dans les états financiers
+
 Publiée, en vigueur
-25 Avantages au personnel
-Publiée, en vigueur
+
+25(8)
 26 Dépréciation d'actifs générateurs de trésorerie
+
 Publiée, en vigueur
+
 27 Agriculture
+
 Publiée, en vigueur
+
 28 Instruments financiers : présentation
+
 Publiée, en vigueur
+
 29 Instruments financiers : comptabilisation et évaluation
+
 Publiée, en vigueur
+
 30 Instruments financiers : information à fournir
+
 Publiée, en vigueur
+
 31 Immobilisations incorporelles
+
 Publiée, en vigueur
+
 32 Accords de concession de services : concédant
+
 Publiée, en vigueur
+
 33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
 
 Publiée, en vigueur (6)
 
 34 Etats financiers individuels
+
 Publiée, en vigueur (6)
+
 35 Etats financiers consolidés
 
 Publiée, en vigueur (6)
 
 36 Participations dans les sociétés associées et les entreprises conjointes
+
+Publiée, en vigueur (6)
+
 37 Accords conjoints
 
 Publiée, en vigueur (6)
-Publiée, en vigueur (6)
 
 38 Informations à fournir sur les participations dans d'autres entités
-39 Avantages du personnel
 
 Publiée, en vigueur (6)
-Publiée, non en vigueur (non applicable par anticipation) (3)
+
+39 Avantages du personnel
+
+Publiée, en vigueur (8)
 
 40 Regroupements d'entreprises dans le secteur public
 
 Publiée, non en vigueur (non applicable par anticipation) (6)
+
+41 Instruments financiers
+
+Publiée, non en vigueur (non applicable par anticipation) (8)
 
 Annexe III Référentiels comptables applicables aux entités
 N°
@@ -368,38 +460,64 @@ Référentiel comptable
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
+
 IFRS
+
 2 Hôpitaux universitaires de Genève (HUG)
+
 IPSAS*
+
 3 Aéroport international de Genève (AIG)
+
 IFRS
+
 4 Transports publics genevois (TPG)
+
 IPSAS*
+
 5 Université de Genève (UNIGE)
+
 IPSAS*
 
 6 Hospice général (HG)
+
 IPSAS*
+
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
+
 IPSAS*
+
 Fondations de droit public
 8 Fondation des parkings (FdP)
+
 IPSAS*
+
 9 Fondation pour les terrains industriels de Genève (FTI)
+
 IFRS
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-IPSAS*
+
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
+
 IPSAS*
+
 12 Fondation HBM Emma Kammacher
+
 IPSAS*
+
 13 Fondation HBM Jean Dutoit
+
 IPSAS*
+
 14 Fondation HBM Emile Dupont
+
 IPSAS*
+
 15 Fondation René et Kate Block
+
 IPSAS*
+
 Fondations de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
 
@@ -407,7 +525,9 @@ IPSAS*(6)
 
 Sociétés anonymes(2)
 17 Palexpo SA
+
 IPSAS*
+
 18 Ports Francs et Entrepôts de Genève SA
 
 IFRS pour les PME (2)
@@ -471,12 +591,11 @@ d’énergie (LFDER), du 20 novembre 1998(4)
 passagère, totale ou partielle de travail – PCM
 
 J 2 20
+Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
 
 10 Fonds de mise en œuvre LTVTC
 
 H 1 31
-
-Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
 Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC), du 13 octobre 2016 (5)
 
 RSG
@@ -521,8 +640,10 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 06.12.2017
 
 04.09.2018
+12.12.2018
 
 04.09.2018
+19.12.2018
 
 Modifications :
 
@@ -536,3 +657,6 @@ a. : 18/3
 n.t. : 1, 2, 3, 4, 6/1, 6/2, 9, 11, 13, 14/1a, annexe II (intitulé, barre de titre, ch. 33, 34, 35, 36, 37, 38), annexe III (ch. 16, légende);
 a. : 7/1d (d. : 7/1e-f >> 7/1d-e), 7/2, 7A/b ( d. : 7A/c-d >> 7A/b-c), 12, 13B phr. 2, annexe II (ch. 6, 7, 8)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/3, 13C/2, 17, 18/2, 20/1, 21/2 phr. 1)
+8. n. : annexe II (ch. 41);
+n.t. : 6/1, 6/2, 7/a, 7A/a phr. 1, annexe II (barre de titre, ch. 39);
+a. : annexe II (ch. 25)
