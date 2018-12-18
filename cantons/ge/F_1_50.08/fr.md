@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172372/fr"
+version: "2018-12-19"
+source: "https://www.lexfind.ch/tolv/172373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -68,7 +68,9 @@ b) les personnes condamnées à une ou plusieurs peines privatives de liberté d
 mois après imputation de la détention subie avant jugement, s'il n'y a pas lieu de craindre qu'elles ne s'enfuient ou ne commettent de nouvelles infractions.
 Formes d'exécution
 
-2 Ils pratiquent l'exécution sous la forme du travail externe, du travail et logement externes ainsi que de la semi-détention.
+2 Les personnes condamnées exécutent leur peine sous la forme du milieu ouvert, du travail externe, du travail et logement externes, ainsi que de la semi-détention. (11)
+3 L’établissement ouvert Le Vallon sert également de lieu d’exécution des arrêts en tant que sanction disciplinaire en ce qui concerne les personnes soumises au droit pénal militaire, si
+l'exécution a lieu en dehors du service et qu’elle se déroule sous la forme de la semi-détention.(11)
 Art. 4 (8)
 Art. 5 La Brenaz
 Affectation
@@ -99,9 +101,9 @@ Art. 10 Informations à l'autorité de placement
 1 Le directeur de l'établissement porte à la connaissance du service placeur les informations et pièces susceptibles d'être transmises au Ministère public pour requérir une décision du
 Tribunal d'application des peines et des mesures ou pouvant justifier une modification de la forme d'exécution.(2)
 2 Le directeur de l'établissement informe également les autorités de placement des autres cantons des faits pouvant aboutir à des décisions postérieures au jugement.
+
 Art. 11(8) Titre de détention et liste des personnes détenues
 1 Nul ne peut être incarcéré s'il ne fait l'objet d'une décision exécutoire émanant d'une autorité judiciaire ou administrative compétente.
-
 2 L’établissement tient à jour la liste des personnes détenues sous forme électronique et en assure la conservation.
 3 Lors de l'entrée d'une personne détenue dans l'établissement, ainsi qu'au cours de son incarcération, le titre de détention doit se trouver en possession de l'établissement.
 4 L’établissement enregistre le titre de détention dans le dossier informatique de la personne détenue.
@@ -176,9 +178,9 @@ Art. 25 Frais médicaux
 droit fédéral, ceux-ci sont pris en charge par le service placeur.
 
 Chapitre V Assistance spirituelle et sociale
+
 Art. 26 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée philosophique, librement et sans témoin. L'interlocuteur retenu doit être
-
 agréé par le chef du département de la sécurité (10) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire fixé par le directeur de l'établissement.
 Art. 27 Assistance sociale
@@ -254,10 +256,10 @@ a) d'introduire dans l'établissement, de détenir ou de consommer de l'alcool, 
 réservé;(8)
 b) d'introduire dans l'établissement ou de détenir des armes ou autres objets dangereux;
 c) d'introduire dans l'établissement ou de détenir d'autres objets ou animaux que ceux autorisés par le directeur;
+
 d) de faire des inscriptions ou de fixer des images ailleurs qu'à l'emplacement prévu à cet effet, sans autorisation préalable du directeur ou du personnel;
 e) de jeter par les fenêtres un objet quelconque;
 f) de sortir des locaux de travail des outils, des ustensiles, des matériaux ou des marchandises, sans autorisation préalable du personnel;
-
 g) de sortir de l'établissement des matériaux ou des marchandises appartenant à ce dernier;
 h) d'exercer une violence physique ou verbale à l'égard du personnel, des autres personnes détenues et des tiers;
 i) de troubler l'ordre ou la tranquillité dans l'établissement ou les environs immédiats;
@@ -345,6 +347,7 @@ Art. 51 Libération conditionnelle
 1 Si la personne détenue veut solliciter sa libération conditionnelle, elle en informe le directeur de l'établissement.
 2 Le directeur veille à ce que toute personne détenue qui remplit les conditions légales soit en mesure de présenter sa demande à l'autorité compétente. A cet effet, un fonctionnaire du
 service placeur s'entretient, en principe, avec la personne détenue et prépare le dossier nécessaire à l'examen du cas.
+
 3 Le directeur signale à l'autorité de placement tout cas qui ne serait pas examiné dans le délai prescrit par le code pénal suisse.
 
 Titre V Partenaires concordataires et autres cantons
@@ -406,9 +409,11 @@ Entrée en vigueur
 
 13.12.2017
 04.09.2018
+12.12.2018
 
 01.01.2018
 04.09.2018
+19.12.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
@@ -426,3 +431,4 @@ n.t. : 1, 2/1 phr. 1, 3 (note), 3/1 phr. 1, 5/1, 5/3b, 9/3, 11, 12, 16/1, 21/1, 
 a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53 (d. : 54‑56 >> 53-55)
 9. n.t. : 2/4a
 10. n.t. : rectification selon 7C/1, B 2 05 (26/1)
+11. n. : 3/3; n.t. : 3/2
