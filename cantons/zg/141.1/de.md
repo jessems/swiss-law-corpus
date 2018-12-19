@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110469/de"
+version: "2018-12-20"
+source: "https://www.lexfind.ch/tolv/110475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Kantonsratsbeschluss über die Geschäftsordnung des
 Kantonsrats
 (GO KR)
-Vom 28. August 2014 (Stand 1. Januar 2017)
+Vom 28. August 2014 (Stand 20. Dezember 2018)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 38–44 der Kantonsverfassung1),
@@ -127,6 +127,9 @@ kommen.»
 Wer den Eid ablegt, spricht stehend und mit erhobenen Schwurfingern die
 Worte: «Ich schwöre es.» Wer das Gelöbnis ablegt, spricht stehend die
 Worte: «Ich gelobe es.»
+4
+Aus besonderen Gründen kann der Eid oder das Gelöbnis in anderer Form
+abgelegt werden. *
 
 2. Organisation des Kantonsrats
 2.1. Büro, Präsidium und Stimmenzählende
@@ -153,7 +156,6 @@ werden;
 3.
 sorgt rechtlich, organisatorisch und planerisch für einen reibungslosen
 Ratsbetrieb;
-
 3
 
 141.1
@@ -227,8 +229,8 @@ der nächsten Sitzung;
 zeichnet mit der Landschreiberin oder dem Landschreiber alle öffent­
 lichen Akten des Kantonsrats;
 8.
-repräsentiert den Kantonsrat gegen aussen, wofür ihr oder ihm ein an­
-gemessener Budgetbetrag zur Verfügung steht;
+repräsentiert den Kantonsrat gegen aussen, wofür ihr oder ihm ein
+angemessener Budgetbetrag zur Verfügung steht;
 9.
 überwacht die Protokolle und die Register des Kantonsrats;
 10. gewährt endgültig Beiträge an die Weiterbildungskosten von Ratsmit­
@@ -384,10 +386,8 @@ Konkordatskommission;
 Kommission für Hochbau;
 6.
 Kommission für Tiefbau und Gewässer;
-7.
-Kommission für Raumplanung und Umwelt;
-8.
-Kommission für den öffentlichen Verkehr;
+7. * Kommission für Raum, Umwelt und Verkehr;
+8. * …
 9.
 Kommission für Gesundheit und Soziales;
 10. Bildungskommission.
@@ -662,7 +662,7 @@ Die Fraktionen sind in den Kommissionen und bei den Kommissionspräsi­
 dien proportional zur Anzahl ihrer Parlamentssitze vertreten. Die Zuteilung
 erfolgt auf Antrag der Konferenz der Fraktionsvorsitzenden in sinngemässer
 Anwendung der Bestimmungen über die Mandatsverteilung im Gesetz über
-die Wahlen und Abstimmungen vom 28. September 20061).
+die Wahlen und Abstimmungen vom 28. September 20062).
 3
 Sofern sich während der Amtsdauer die Fraktionsstärke verändert, bleibt
 die Zuteilung bei den ständigen Kommissionen und bei den neu zu wählen­
@@ -699,7 +699,7 @@ Kantonsrats.
 In Abweichung davon nimmt die Präsidentin oder der Präsident der Kom­
 mission an Abstimmungen teil. Bei Stimmengleichheit fällt sie oder er den
 Stichentscheid.
-1)
+2)
 
 BGS 131.1; vgl. §§ 46 und 47 WAG
 
@@ -912,7 +912,7 @@ Kantonsratssaals.
 Teilnahme der Mitglieder des Kantonsrats
 1
 Um gültig verhandeln und beschliessen zu können, ist die Anwesenheit
-von mindestens 41 Mitgliedern nötig (§ 44 Satz 1 der Kantonsverfassung1)).
+von mindestens 41 Mitgliedern nötig (§ 44 Satz 1 der Kantonsverfassung2)).
 2
 Die Ratsmitglieder nehmen während der ganzen Sitzung teil. Entschuldi­
 gungen sind der Staatskanzlei zuhanden der Präsidentin oder des Präsiden­
@@ -946,7 +946,7 @@ Kantonsrats die Präsidentin oder den Präsidenten des Obergerichts und des
 Verwaltungsgerichts zur Vernehmlassung oder zu den Verhandlungen ein­
 laden. Diese haben beratende Stimme und können Anträge stellen.
 
-1)
+2)
 
 18
 
@@ -1905,49 +1905,90 @@ hat. Vorbehalten bleibt die gerichtliche Anfechtung.
 141.1
 
 Änderungstabelle ­ Nach Beschluss
+
+38
+
 Beschluss
 28.08.2014
 27.10.2016
-
-38
+25.10.2018
 
 Inkrafttreten
 18.12.2014
 01.01.2017
+20.12.2018
+
+25.10.2018
+
+20.12.2018
+
+08.11.2018
+
+20.12.2018
 
 Element
 Erlass
 § 84 Abs. 3
+§ 16 Abs. 1,
+7.
+§ 16 Abs. 1,
+8.
+§ 6 Abs. 4
 
 Änderung
 Erstfassung
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2014/050
 GS 2017/001
+GS 2018/042
+
+aufgehoben
+
+GS 2018/042
+
+eingefügt
+
+GS 2018/043
 
 141.1
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 6 Abs. 4
+§ 16 Abs. 1, 7.
+§ 16 Abs. 1, 8.
 § 84 Abs. 3
 
 Beschluss
 28.08.2014
+08.11.2018
+25.10.2018
+25.10.2018
 27.10.2016
 
 Inkrafttreten
 18.12.2014
+20.12.2018
+20.12.2018
+20.12.2018
 01.01.2017
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 2014/050
+GS 2018/043
+GS 2018/042
+GS 2018/042
 GS 2017/001
 
 39
