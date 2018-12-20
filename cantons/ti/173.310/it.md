@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2018-11-09"
-source: "https://www.lexfind.ch/tolv/115305/it"
+version: "2018-12-21"
+source: "https://www.lexfind.ch/tolv/115310/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -139,11 +139,28 @@ Giurista redattore/trice I
 Giurista redattore/trice II
 Segretario/a I
 Segretario/a II
+CENTRO DI COMPETENZA IN MATERIA DI COMMESSE PUBBLICHE
+Consulente in materia di Commesse pubbliche
+Giurista I
+Giurista II
 
 Classe
 
 FD
 FD
+
+16
+12
+10
+9
+5
+4
+
+FD
+
+13
+10
+9
 
 DIPARTIMENTO DELLE ISTITUZIONI
 Direzione
@@ -204,20 +221,8 @@ Consulente telefonico/a
 Operaio/a
 Sezione della popolazione
 Ufficio della migrazione
-Ufficio dello stato civile
-Capo sezione II
-Capo ufficio III
-Giurista sostituto/a capo ufficio
-Collaboratore/trice scientifico/a I
 
 2
-
-16
-12
-10
-9
-5
-4
 
 Contratto speciale
 6
@@ -282,16 +287,13 @@ FD
 3
 2
 
-FD
-FD
-
-14
-12
-11
-10
-
 173.310
 Dipartimenti / Funzioni
+Ufficio dello stato civile
+Capo sezione II
+Capo ufficio III
+Giurista sostituto/a capo ufficio
+Collaboratore/trice scientifico/a I
 Giurista I
 Collaboratore/trice scientifico/a II
 Giurista II
@@ -359,12 +361,15 @@ Capo ufficio V
 Esattore/trice I
 Segretario/a II
 Esattore/trice II
-Strutture carcerarie
-Direttore/trice Strutture carcerarie
-Aggiunto/a e sostituto/a direttore
-Collaboratore/trice scientifico/a I
 
 Classe
+FD
+FD
+
+14
+12
+11
+10
 10
 9
 9
@@ -445,17 +450,14 @@ FD
 4
 3
 
-FD
-FD
-
-15
-12
-10
-
 3
 
 173.310
 Dipartimenti / Funzioni
+Strutture carcerarie
+Direttore/trice Strutture carcerarie
+Aggiunto/a e sostituto/a direttore
+Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo servizio I
 Formatore/trice
@@ -467,6 +469,7 @@ Responsabile logistica
 Capo arte
 Sostituto/a capo gruppo agenti
 Agente di custodia con specializzazione
+Tecnico/a informatico/a
 Agente di custodia
 Segretario/a II
 Capo cuochi/e
@@ -525,16 +528,17 @@ Capo gruppo agenti
 Ispettore/trice amministrativo/a
 Assistente ispettore/trice
 Capo materiale
-Agente di custodia armato
-Segretario/a I
-Tecnico/a delle telecomunicazioni
-Caporale
-Appuntato
-Assistente di polizia I
 
 4
 
 Classe
+
+FD
+FD
+
+15
+12
+10
 9
 8
 8
@@ -546,6 +550,7 @@ Classe
 5
 5
 5
+5
 4
 4
 3
@@ -554,6 +559,7 @@ Classe
 2
 Salario annuo
 Salario annuo
+
 FD
 
 12
@@ -607,12 +613,6 @@ FD
 5
 5
 5
-5
-5
-5
-5
-5
-4
 
 FD
 FD
@@ -620,6 +620,12 @@ FD
 
 173.310
 Dipartimenti / Funzioni
+Agente di custodia armato
+Segretario/a I
+Tecnico/a delle telecomunicazioni
+Caporale
+Appuntato
+Assistente di polizia I
 Gendarme
 Segretario/a II
 Assistente di polizia II
@@ -687,14 +693,14 @@ Consulente informatico/a IV
 Addetto/a agli assicurati o agli affiliati I
 Addetto/a agli assicurati o agli affiliati II
 Addetto/a agli assicurati o agli affiliati III
-DIVISIONE DELLA SALUTE PUBBLICA
-Direttore/trice Divisione della salute pubblica
-Aggiunto/a al direttore II
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Segretario/a II
 
 Classe
+5
+5
+5
+5
+5
+4
 4
 4
 3
@@ -773,18 +779,16 @@ FD
 
 FD
 
-FD
-
-18
-12
-10
-9
-4
-
 5
 
 173.310
 Dipartimenti / Funzioni
+DIVISIONE DELLA SALUTE PUBBLICA
+Direttore/trice Divisione della salute pubblica
+Aggiunto/a al direttore II
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
+Segretario/a II
 Ufficio del medico cantonale
 Medico cantonale
 Medico cantonale aggiunto/a
@@ -852,17 +856,17 @@ Operatore/trice sociale II
 Capo cuochi/e
 Segretario/a II
 Infermiere/a
-Cuoco responsabile
-Assistente geriatrico/a
-Operatore/trice socioassistenziale
-Operaio/a specialista
-Cuoco/a
-Operaio/a
-Ausiliario/a d’ospedale
 
 6
 
 Classe
+FD
+
+18
+12
+10
+9
+4
 
 FD
 
@@ -943,16 +947,16 @@ Contratto speciale
 4
 4
 4
-3
-3
-3
-3
-2
-2
-2
 
 173.310
 Dipartimenti / Funzioni
+Cuoco responsabile
+Assistente geriatrico/a
+Operatore/trice socioassistenziale
+Operaio/a specialista
+Cuoco/a
+Operaio/a
+Ausiliario/a d’ospedale
 Capo gruppo personale ai servizi generali
 Personale ai servizi generali
 Laboratorio cantonale
@@ -1017,12 +1021,15 @@ Collaboratore/trice scientifico/a I
 Capo équipe II
 Collaboratore/trice scientifico/a II
 Capo servizio I
-Curatore/trice
-Operatore/trice sociale I
-Operatore/trice sociale II
-Segretario/a II
 
 Classe
+3
+3
+3
+3
+2
+2
+2
 2
 1
 FD
@@ -1100,6 +1107,17 @@ Contratto speciale
 9
 9
 8
+
+7
+
+173.310
+Dipartimenti / Funzioni
+Curatore/trice
+Operatore/trice sociale I
+Operatore/trice sociale II
+Segretario/a II
+
+Classe
 7
 6
 5
@@ -1107,17 +1125,11 @@ Contratto speciale
 
 Sezione del sostegno sociale
 Ufficio del sostegno sociale e dell’inserimento
-
-7
-
-173.310
-Dipartimenti / Funzioni
 Ufficio dei richiedenti l’asilo e dei rifugiati
 
 Capo sezione II
 Capo ufficio III
 
-Classe
 FD
 FD
 
@@ -1189,12 +1201,6 @@ FD
 10
 9
 9
-7
-6
-6
-6
-5
-5
 
 Responsabile di settore
 Giurista I
@@ -1260,17 +1266,17 @@ Collaboratore/trice scientifico/a I
 Giurista I
 Collaboratore/trice scientifico/a II
 Giurista II
+
+8
+
+173.310
+Dipartimenti / Funzioni
 Capo servizio II
 Consulente per l’alimentazione I
 Capo servizio III
 Consulente in organizzazioni sportive
 Consulente per l’alimentazione II
 Responsabile (casa dello studente)
-
-8
-
-173.310
-Dipartimenti / Funzioni
 Tecnico/a assistente
 Assistente (casa dello studente)
 Segretario/a II
@@ -1339,14 +1345,14 @@ Direttore/trice SME
 Aggiunto/a al capo sezione II
 Capo gruppo sostegno pedagogico
 Esperto/a di scuola media
-Consulente didattico/a
-Vicedirettore/trice SME
-Docente SME
-Docente di sostegno pedagogico SME
-Bibliotecario/a I
-Educatore/trice (con diploma)
 
 Classe
+7
+6
+6
+6
+5
+5
 5
 4
 4
@@ -1422,17 +1428,17 @@ FD
 11
 11
 10
-10
-9
-8
-8
-6
-6
 
 9
 
 173.310
 Dipartimenti / Funzioni
+Consulente didattico/a
+Vicedirettore/trice SME
+Docente SME
+Docente di sostegno pedagogico SME
+Bibliotecario/a I
+Educatore/trice (con diploma)
 Operatore/trice della differenziazione curricolare
 Segretario/a II
 Custode
@@ -1500,15 +1506,16 @@ Ispettore/trice di formazione senza titolo
 Ispettore/trice del tirocinio (docente)
 Bibliotecario/a I
 Bibliotecario/a II
-Segretario/a II
-Custode
-Sezione della formazione industriale, agraria, artigianale e artistica
-Scuole specializzate superiori d’arte applicata
-Scuole specializzate superiori tecniche
 
 10
 
 Classe
+10
+9
+8
+8
+6
+6
 6
 4
 3
@@ -1580,13 +1587,16 @@ Secondo funzione di
 nomina
 6
 5
-4
-3
 
 FD
 
 173.310
 Dipartimenti / Funzioni
+Segretario/a II
+Custode
+Sezione della formazione industriale, agraria, artigianale e artistica
+Scuole specializzate superiori d’arte applicata
+Scuole specializzate superiori tecniche
 Scuola d’arte applicata
 Scuole d’arti e mestieri tecniche e di sartoria
 Liceo artistico
@@ -1657,12 +1667,10 @@ Bibliotecario/a I
 Segretario/a II
 Custode
 Gestore dell’informazione e della documentazione
-DIVISIONE DELLA CULTURA E DEGLI STUDI UNIVERSITARI
-Direttore/trice Divisione della cultura e degli studi universitari
-Aggiunto/a al direttore II
-Responsabile di settore
 
 Classe
+4
+3
 
 FD
 FD
@@ -1728,17 +1736,18 @@ FD
 4
 3
 2
-
-FD
-
-17
-12
-11
 
 11
 
 173.310
 Dipartimenti / Funzioni
+
+Classe
+
+DIVISIONE DELLA CULTURA E DEGLI STUDI UNIVERSITARI
+Direttore/trice Divisione della cultura e degli studi universitari
+Aggiunto/a al direttore II
+Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo servizio II
@@ -1805,20 +1814,20 @@ Capo ufficio IV
 Responsabile di settore
 Capo progetto I
 Collaboratore/trice scientifico/a I
-Delegato/a cantonale per la protezione antincendio I
-Capo progetto II
-Collaboratore/trice scientifico/a II
-Delegato/a cantonale per la protezione antincendio II
-Capo campo
 
 12
 
-Classe
+FD
+
+17
+12
+11
 10
 9
 7
 5
 4
+
 FD
 
 12
@@ -1888,14 +1897,14 @@ FD
 11
 10
 10
-10
-9
-9
-9
-9
 
 173.310
 Dipartimenti / Funzioni
+Delegato/a cantonale per la protezione antincendio I
+Capo progetto II
+Collaboratore/trice scientifico/a II
+Delegato/a cantonale per la protezione antincendio II
+Capo campo
 Collaboratore/trice tecnico/a
 Capo servizio I
 Collaboratore/trice tecnico-amministrativo
@@ -1965,11 +1974,13 @@ Tecnico/a assistente
 Collaudatore/trice d’impianti
 Capo laboratorista
 Segretario/a II
-Laboratorista
-Operaio/a specialista
-Operaio/a
 
 Classe
+10
+9
+9
+9
+9
 9
 8
 7
@@ -2046,16 +2057,15 @@ FD
 5
 5
 4
-4
-3
-2
-
-Sezione forestale
 
 13
 
 173.310
 Dipartimenti / Funzioni
+Laboratorista
+Operaio/a specialista
+Operaio/a
+Sezione forestale
 Ufficio dei pericoli naturali, degli incendi e dei progetti
 Ufficio delle misure promozionali e del vivaio
 Ufficio della pianificazione e della conservazione
@@ -2124,15 +2134,13 @@ Direttore/trice Divisione delle costruzioni
 Capo progetto Piano Trasporti Luganese
 Aggiunto/a al direttore II
 Capo ufficio III
-Capo ufficio V
-Aggiunto/a capo progetto Piano Trasporti Luganese
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico/a
 
 14
 
 Classe
+4
+3
+2
 
 FD
 FD
@@ -2199,20 +2207,19 @@ FD
 FD
 FD
 FD
-FD
 
 18
 14
 12
 12
-10
-11
-10
-9
-9
 
 173.310
 Dipartimenti / Funzioni
+Capo ufficio V
+Aggiunto/a capo progetto Piano Trasporti Luganese
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
+Collaboratore/trice tecnico/a
 Capo servizio II
 Collaboratore/trice tecnico-amministrativo
 Capo assistente
@@ -2281,15 +2288,15 @@ Tecnico/a disegnatore/trice
 Segretario/a II
 Assistente
 Disegnatore/trice
-Area dell’esercizio e della manutenzione
-Ufficio della gestione tecnico-amministrativa
-Ufficio dei servizi elettromeccanici
-Ufficio dei servizi di manutenzione stradale
-Capo area II
-Capo ufficio II
-Capo centro manutenzione principale
+
+FD
 
 Classe
+10
+11
+10
+9
+9
 7
 7
 6
@@ -2363,18 +2370,18 @@ FD
 4
 3
 
-FD
-FD
-FD
-
-14
-13
-12
+Area dell’esercizio e della manutenzione
+Ufficio della gestione tecnico-amministrativa
 
 15
 
 173.310
 Dipartimenti / Funzioni
+Ufficio dei servizi elettromeccanici
+Ufficio dei servizi di manutenzione stradale
+Capo area II
+Capo ufficio II
+Capo centro manutenzione principale
 Capo ufficio III
 Capo ufficio V
 Collaboratore/trice scientifico/a I
@@ -2441,18 +2448,20 @@ Segretario/a I
 Centro dei sistemi informativi CSI
 Area della gestione amministrativa
 Area IT Governance
-Area di sviluppo e dell’integrazione applicativa
-Area della produzione e dell’erogazione dei servizi centrali
-Area dei sistemi e del supporto all’utente
-Direttore/trice Centro Sistemi Informativi
-Capo area II
 
 16
 
+Classe
+
+FD
+FD
+FD
 FD
 FD
 
-Classe
+14
+13
+12
 12
 10
 10
@@ -2525,14 +2534,13 @@ FD
 6
 5
 
-FD
-FD
-
-16
-14
-
 173.310
 Dipartimenti / Funzioni
+Area di sviluppo e dell’integrazione applicativa
+Area della produzione e dell’erogazione dei servizi centrali
+Area dei sistemi e del supporto all’utente
+Direttore/trice Centro Sistemi Informativi
+Capo area II
 Capo area III
 Relationship manager senior
 Informatico capo gruppo
@@ -2604,23 +2612,15 @@ Capo sezione I
 Capo area III
 Capo progetto I
 Collaboratore/trice scientifico/a I
-Pianificatore/trice in logistica I
-Capo progetto II
-Collaboratore/trice scientifico/a II
-Pianificatore/trice in logistica II
-Direttore/trice dei lavori
-
-FD
-
-FD
-FD
-FD
-FD
-
-FD
-FD
 
 Classe
+
+FD
+FD
+FD
+
+16
+14
 13
 11
 11
@@ -2657,6 +2657,9 @@ Classe
 4
 3
 
+FD
+FD
+
 15
 16
 16
@@ -2679,20 +2682,26 @@ Classe
 5
 4
 
+FD
+FD
+
+FD
+FD
+
 15
 13
 10
 10
-10
-9
-9
-9
-9
 
 17
 
 173.310
 Dipartimenti / Funzioni
+Pianificatore/trice in logistica I
+Capo progetto II
+Collaboratore/trice scientifico/a II
+Pianificatore/trice in logistica II
+Direttore/trice dei lavori
 Specialista in sicurezza
 Collaboratore/trice tecnico/a
 Gestore immobiliare
@@ -2762,15 +2771,15 @@ Segretario/a I
 Segretario/a II
 Ufficio dell’amministrazione e del controlling
 Capo ufficio III
-Economista I
-Economista II
-Collaboratore/trice tecnico-amministrativo
-Ispettore/trice amministrazione e controlling
-Segretario/a II
 
 18
 
 Classe
+10
+9
+9
+9
+9
 9
 9
 8
@@ -2843,14 +2852,14 @@ FD
 FD
 
 12
-10
-9
-7
-6
-4
 
 173.310
 Dipartimenti / Funzioni
+Economista I
+Economista II
+Collaboratore/trice tecnico-amministrativo
+Ispettore/trice amministrazione e controlling
+Segretario/a II
 Ufficio per la sorveglianza del mercato del lavoro
 Capo ufficio III
 Collaboratore/trice scientifico/a I
@@ -2919,12 +2928,13 @@ Aggiunto/a al capo ufficio III
 Collaboratore/trice tecnico-amministrativo
 Capo servizio II
 Capo gruppo consulenti del personale
-Consulente del personale
-Ispettore/trice cantonale del lavoro II
-Tecnico/a informatico/a
-Segretario/a II
 
 Classe
+10
+9
+7
+6
+4
 FD
 
 12
@@ -3000,15 +3010,15 @@ FD
 7
 7
 7
-6
-6
-5
-4
 
 19
 
 173.310
 Dipartimenti / Funzioni
+Consulente del personale
+Ispettore/trice cantonale del lavoro II
+Tecnico/a informatico/a
+Segretario/a II
 CONTROLLO CANTONALE DELLE FINANZE DEL CANTONE TICINO
 Direttore/trice Controllo Cantonale delle Finanze
 Capo settore e aggiunto/a di direzione
@@ -3030,6 +3040,11 @@ Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
 Classe
+6
+6
+5
+4
+
 FD
 
 16
@@ -3140,11 +3155,6 @@ Mendrisio-Nord
 Mendrisio-Sud
 Lugano
 Locarno-Città
-Locarno-Campagna
-Bellinzona
-Vallemaggia
-Riviera
-Blenio
 
 20
 
@@ -3152,6 +3162,11 @@ Blenio
 2
 
 173.310
+Locarno-Campagna
+Bellinzona
+Vallemaggia
+Riviera
+Blenio
 Leventina
 Segretario/a assessore I
 Giurista I
@@ -3205,6 +3220,7 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 253.
-Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220 e 265; BU 2018, 409.
+Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220 e 265; BU 2018, 409 e
+471.
 
 21
