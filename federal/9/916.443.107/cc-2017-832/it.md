@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181204-it-pdf-a.pdf"
+version: "2018-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 4 dicembre 2018)
+del 18 dicembre 2017 (Stato 22 dicembre 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -80,7 +80,10 @@ Produzione agricola
 3 Essa disciplina il transito di cinghiali in libertà e l’esportazione di tali animali negli
 
 Stati membri dell’Unione europea, in Islanda e in Norvegia.7
-Art. 28 Divieto di importazione
+Divieto di importazione
+
+Art. 28
+
 1 L’importazione di animali vivi e prodotti di origine animale di cui all’articolo 1
 
 capoverso 2 provenienti dalle seguenti zone degli Stati membri interessati è vietata:
@@ -96,7 +99,10 @@ direttiva 2002/60/CE10.
 2 L’importazione di cinghiali vivi provenienti dall’intero territorio degli Stati mem-
 
 bri dell’UE, dell’Islanda e della Norvegia è vietata.11
-Art. 312 Stati membri e zone interessati
+Art. 312
+
+Stati membri e zone interessati
+
 Gli Stati membri interessati sono stabiliti nell’allegato. Nell’allegato sono inoltre
 inseriti i rimandi agli atti normativi UE in cui sono stabilite le zone secondo l’articolo 2 capoverso 1 lettere a e b.
 Art. 4
@@ -157,12 +163,18 @@ b.
 
 l’autorità competente dello Stato membro interessato ha autorizzato l’esportazione.
 
-Art. 515 Importazione dalle zone infette
+Art. 515
+
+Importazione dalle zone infette
+
 In deroga all’articolo 2 capoverso 1 lettera b, l’importazione di prodotti di origine
 animale dalle zone infette ubicate al di fuori delle zone disciplinate nella decisione
 di esecuzione 2014/709/UE16 è ammessa se i prodotti possono lasciare la zona
 infetta secondo la direttiva 2002/60/CE17 a fini di scambi intracomunitari.
-Art. 618 Importazione dalle zone di protezione e dalle zone di sorveglianza
+Art. 618
+
+Importazione dalle zone di protezione e dalle zone di sorveglianza
+
 In deroga all’articolo 2 capoverso 1 lettera b, l’importazione di prodotti di origine
 animale dalle zone di protezione e dalle zone di sorveglianza ubicate al di fuori delle
 zone disciplinate nella decisione di esecuzione 2014/709/UE19 è ammessa se i prodotti possono lasciare la zona di protezione oppure la zona di sorveglianza secondo
@@ -234,8 +246,8 @@ Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2018/1856,
-GU L 302 del 28.11.2018, pag. 78.
+modificata da ultimo dalla decisione di esecuzione (UE) 2018/2015,
+GU L 322 del 18.12.2018, pag. 57.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -265,8 +277,7 @@ Repubblica Ceca
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 30 nov. 2018, in vigore dal 4 dic. 2018
-(RU 2018 4299).
+Nuovo testo giusta il n. I dell’O dell’USAV del 30 nov. 2018 (RU 2018 4299). Aggiornato dal n. I dell’O dell’USAV del 21 dic. 2018, in vigore dal 22 dic. 2018 (RU 2018 5773).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
