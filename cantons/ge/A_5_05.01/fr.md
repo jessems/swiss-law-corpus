@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/172988/fr"
+version: "2018-12-22"
+source: "https://www.lexfind.ch/tolv/172989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -515,16 +515,18 @@ Contrôle des initiatives et référendums fédéraux (art. 84A, al. 3, de la lo
 5 Le service procède au contrôle des signatures à l’appui des initiatives et référendums fédéraux pour le compte des communes pour un tarif de 0,80 franc par signature contrôlée.
 Dépouillement centralisé relatif aux élections communales (art. 83A, al. 2, de la loi)
 
-6 La facturation aux communes de l'intégralité des frais du dépouillement centralisé relatif aux élections communales est calculée au prorata des votants de chacune d'entre elles. (29)
+6 La facturation aux communes des frais du dépouillement centralisé relatif aux élections communales est calculée au prorata des votants (hors vote électronique) de chacune d'entre
+elles. Cette facturation repose sur l'intégralité des coûts du dépouillement centralisé, à l'exclusion des coûts relatifs au développement des applications informatiques.(30)
+7 Les communes sont informées des montants prévisionnels au plus tard à la fin du mois de janvier de l'année qui précède les élections générales. (30)
 Dépouillement et/ou organisation d'élections spéciales (art. 83A, al. 1, de la loi) (29)
 
-7 Pour les dépouillements et/ou l'organisation d'élections spéciales effectués par le service pour le compte de tiers, les tarifs sont les suivants :
+8 Pour les dépouillements et/ou l'organisation d'élections spéciales effectués par le service pour le compte de tiers, les tarifs sont les suivants :
 a) pour une votation ou élection au système majoritaire jusqu’à 500 électeurs inscrits et par tranche de 500 électeurs :
 1° 1 000 francs par tranche pour la production du matériel électoral et l'affranchissement,
 2° 300 francs par tranche pour le matériel de dépouillement et le dépouillement;
 b) pour une élection au système proportionnel jusqu’à 500 électeurs inscrits et par tranche de 500 électeurs :
 1° 1 500 francs par tranche pour la production du matériel électoral et l'affranchissement,
-2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement. (29)
+2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement. (30)
 
 Chapitre XIII Dispositions finales et transitoires
 Art. 34 Clause abrogatoire
@@ -1604,6 +1606,10 @@ R d’application de la loi sur l’exercice des droits politiques
 31.01.2018
 05.05.2018
 
+19.12.2018
+
+22.12.2018
+
 Modifications :
 1. n.t. : 8
 2. n.t. : 7/1, 20/3, 21/1
@@ -1649,6 +1655,7 @@ a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 28. n.t. : annexe 5
 29. n. : (d. : 33/6 >> 33/7) 33/6;
 n.t. : 33/7 (sous-note)
+30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
