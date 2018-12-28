@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.200"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.200/versions/1755/show_as_json"
+version: "2018-12-29"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.200/versions/2662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/220"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzkontrolle
 
 (GFK)
 
-Vom 11.01.2005 (Stand 01.08.2013)
+Vom 11.01.2005 (Stand 29.12.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 <sup>1</sup> Die Finanzkontrolle ist das oberste Fachorgan der Finanzaufsicht.
 
-<sup>2</sup> Sie ist fachlich unabhängig und in ihrer Tätigkeit nur Verfassung und Gesetz verpflichtet; administrativ ist sie dem Finanzdepartement[^1] beigeordnet.
+<sup>2</sup> Sie ist fachlich unabhängig und in ihrer Tätigkeit nur Verfassung und Gesetz verpflichtet; administrativ ist sie dem für die Finanzen zuständigen Departement beigeordnet. \*
 
-<sup>3</sup> Sie legt ihr jährliches Kontrollprogramm selbständig und unabhängig fest.
+<sup>3</sup> Sie sorgt für eine geeignete Organisation und legt ihr jährliches Kontrollprogramm selbständig und unabhängig fest. \*
 
 ###### § 3 Leitung
 
@@ -51,90 +51,105 @@ beschliesst:
 
 ###### § 5 Revisionsstelle
 
-<sup>1</sup> Der Regierungsrat beauftragt, nach Anhörung des Ausschusses der für die Finanzkontrolle zuständigen Kommission des Grossen Rats, eine externe Revisionsstelle mit der Prüfung des Jahresberichts und mit der periodischen Qualitätskontrolle und Leistungsbeurteilung der Finanzkontrolle.
+<sup>1</sup> Der Regierungsrat beauftragt, nach Anhörung des Ausschusses der für die Finanzkontrolle zuständigen Kommission des Grossen Rats, ein Revisionsunternehmen mit der Prüfung des Jahresberichts mit Jahresrechnung sowie mit der jährlichen Qualitätskontrolle und Leistungsbeurteilung der Finanzkontrolle. \*
 
 # 2. Aufgaben der Finanzkontrolle
 
 ###### § 6 Grundsatz der Prüfung
 
-<sup>1</sup> Die Finanzkontrolle prüft die Ordnungsmässigkeit der Rechnungsführung und Rechnungslegung sowie die Einhaltung der Grundsätze der Aufgabenerfüllung nach anerkannten Revisionsgrundsätzen.
+<sup>1</sup> Die Finanzkontrolle nimmt die Aufgaben der Abschlussprüfung und der Finanzaufsicht (Rechtmässigkeit, Ordnungsmässigkeit, Wirksamkeit, Sparsamkeit und Wirtschaftlichkeit) nach anerkannten Prüfungsstandards vor. Bei der Bestimmung des Prüfungsumfangs und der Prüfungstiefe orientiert sie sich an der Risikolage. \*
 
 ###### § 7 Kontrollbereiche
 
 <sup>1</sup> Der Prüfung der Finanzkontrolle unterliegen:
 
-- a) das Rechnungswesen des Grossen Rats und des Regierungsrats;
+- a) \* die Rechnungsführung und Rechnungslegung des Grossen Rats und des Regierungsrats;
 - b) der Parlamentsdienst;
 - c) die kantonale Verwaltung;
 - d) die Gerichte;
 - e) Personen und Organisationen, denen der Kanton öffentliche Aufgaben übertragen hat;
-- f) Personen und Organisationen, die für die Erfüllung von Aufgaben im öffentlichen Interesse kantonale Geldleistungen empfangen (Subventionen);
-- g) Personen und Organisationen, soweit die Finanzkontrolle durch Gesetz oder Dekret als Revisionsstelle beauftragt ist.
+- f) \* Personen und Organisationen, die für die Erfüllung von Aufgaben im öffentlichen Interesse finanzielle Mittel vom Kanton ausgerichtet erhalten;
+- g) \* Personen und Organisationen, soweit die Finanzkontrolle durch Gesetz oder Dekret als Revisionsstelle beauftragt ist;
+- h) \* Personen und Organisationen, bei denen die Finanzkontrolle als Revisionsstelle beauftragt ist.
 
 ###### § 8 Ständige Aufgaben
 
 <sup>1</sup> Die ständigen Aufgaben der Finanzkontrolle umfassen:
 
-- a) die Prüfung der dem Grossen Rat unterbreiteten Jahresberichte;
+- a) \* die Prüfung der dem Grossen Rat unterbreiteten Jahresberichte und Jahresrechnungen gemäss § 19 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^1];
 - b) die Prüfung der internen Kontrollsysteme;
-- c) die Vornahme von System- und Projektprüfungen;
+- c) \* die Vornahme von Schwerpunktprüfungen (System-, Programm- und Projektprüfungen u.ä.);
 - d) die Prüfungen im Auftrag des Bundes.
 
 <sup>2</sup> Durch Gesetz oder Dekret können der Finanzkontrolle weitere Aufsichtsfunktionen zugewiesen werden.
 
-###### § 9 Sonderprüfungen und Beratungen
+###### § 9 weitere Aufgaben \*
 
 <sup>1</sup> Die Finanzkontrolle nimmt folgende Sonderprüfungen und Beratungen vor:
 
-- a) ohne Auftrag: Prüfung der Verwendung von Staatsbeiträgen;
-- b) \* im Auftrag von parlamentarischen Untersuchungskommissionen, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats, des Büros des Grossen Rats, des Regierungsrats oder der Justizleitung;
+- a) \* ohne Auftrag: Prüfung der Verwendung der vom Kanton ausgerichteten finanziellen Mittel;
+- b) \* im Auftrag von parlamentarischen Untersuchungskommissionen, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats oder deren Ausschusses gemäss § 12 Abs. 1, der übrigen ständigen Kommissionen und des Büros des Grossen Rats, des Regierungsrats oder der Justizleitung;
 - c) im Auftrag der Departemente oder der Staatskanzlei.
 
-<sup>2</sup> Die Finanzkontrolle kann Aufträge im Sinne von Absatz 1 ablehnen, wenn diese die Erfüllung der ständigen Aufgaben gefährden.
+<sup>2</sup> Die Finanzkontrolle kann Sonderprüfungs- und Beratungsaufträge ablehnen, wenn diese die Erfüllung der ständigen Aufgaben gefährden. \*
 
 # 3. Geschäftsverkehr
 
 ###### § 10 Grundsatz
 
-<sup>1</sup> Die Finanzkontrolle verkehrt direkt mit den von ihr kontrollierten Personen oder Behörden ihres Kontrollbereichs.
+<sup>1</sup> Die Finanzkontrolle verkehrt direkt mit den von ihr kontrollierten Personen oder Behörden ihrer Kontrollbereiche. \*
 
-###### § 11 Mitwirkungspflicht und Amtsgeheimnis
+###### § 11 Mitwirkungspflicht, Amtsgeheimnis und Datenschutz \*
 
-<sup>1</sup> Die kontrollierten Personen oder Behörden zeigen der Finanzkontrolle festgestellte Mängel an und gewähren jede zur Kontrolle notwendige Unterstützung. Sie können ihre Mitwirkung nicht auf Grund gesetzlicher Geheimhaltungspflichten verweigern.
+<sup>1</sup> Die Finanzkontrolle ist berechtigt, Auskunft zu verlangen und insbesondere in die Akten Einsicht zu nehmen und Kopien zu erhalten. Die kontrollierten Personen oder Behörden zeigen ihr festgestellte Mängel an und gewähren jede zur Kontrolle notwendige Unterstützung. Sie können ihre Mitwirkung nicht auf Grund gesetzlicher Geheimhaltungspflichten verweigern. \*
 
 <sup>2</sup> Die kontrollierten Stellen überprüfen selbst die Einhaltung der Grundsätze der Aufgabenerfüllung.
 
 <sup>3</sup> Die Staatskanzlei übermittelt der Finanzkontrolle die Beschlüsse des Grossen Rats und des Regierungsrats, die finanzielle Auswirkungen haben oder in anderer Weise den Finanzhaushalt des Kantons betreffen.
 
-<sup>4</sup> Die übrigen Organe der Finanzaufsicht stellen der Finanzkontrolle ihre Revisionsberichte zu.
+<sup>4</sup> Die Departemente, die Staatskanzlei, die Justizleitung und die beauftragte Person für Öffentlichkeit und Datenschutz stellen der Finanzkontrolle die ihnen von Dritten erstatteten Revisionsberichte zu. \*
+
+<sup>5</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten, einschliesslich besonders schützenswerte Personendaten, aus den entsprechenden Datensammlungen und Informatikanwendungen bei allen Behörden, Personen und Organisationen ihrer Kontrollbereiche abzurufen. Für die Dauer der Prüfung ist einer von der Finanzkontrolle bestimmten Person ein temporärer Zugriff einzurichten. \*
+
+<sup>6</sup> Daten, welche die Finanzkontrolle von den kontrollierten Behörden, Personen oder Organisationen im Rahmen der Einsicht erhalten oder selbst abgerufen hat, werden von den übrigen Daten getrennt gespeichert und der Zugriff darauf protokolliert. Innert drei Jahren nach Abschluss der Prüfung vernichtet die Finanzkontrolle diese Daten. Vorbehalten bleiben die Bestimmungen über die Archivierung. \*
 
 ###### § 12 Geschäftsverkehr mit dem Grossen Rat, dem Regierungsrat und den Gerichten
 
-<sup>1</sup> Die Leiterin oder der Leiter der Finanzkontrolle verkehrt direkt mit dem Büro des Grossen Rats, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats beziehungsweise mit deren Ausschuss, mit dem Regierungsrat sowie der Justizleitung. \*
+<sup>1</sup> Die Leiterin oder der Leiter der Finanzkontrolle verkehrt direkt mit dem Büro des Grossen Rats, der für die Finanzkontrolle zuständigen Kommission des Grossen Rats beziehungsweise mit deren Ausschuss, mit dem Regierungsrat, der Justizleitung und der beauftragten Person für Öffentlichkeit und Datenschutz. \*
 
-<sup>2</sup> Die Behörden gemäss Absatz 1 laden die Leiterin beziehungsweise den Leiter der Finanzkontrolle periodisch zu einer Aussprache ein.
+<sup>2</sup> Die Finanzkontrolle führt mit den Behörden gemäss Absatz 1 jährlich eine Aussprache durch. \*
 
-<sup>3</sup> Der in Absatz 1 genannte Ausschuss bildet zusammen mit der Vorsteherin oder dem Vorsteher des Finanzdepartements[^2] und der Leiterin oder dem Leiter der Finanzkontrolle die Finanzkontrolldelegation.
+<sup>3</sup> Der in Absatz 1 genannte Ausschuss bildet zusammen mit der Vorsteherin oder dem Vorsteher des für die Finanzen zuständigen Departements und der Leiterin oder dem Leiter der Finanzkontrolle die Finanzkontrolldelegation. \*
 
 <sup>4</sup> Die Finanzkontrolldelegation behandelt unter Vorsitz der Präsidentin oder des Präsidenten des Ausschusses die Prüfungsergebnisse der Finanzkontrolle.
 
-<sup>5</sup> Die Finanzkontrolle erstattet dem Grossen Rat und dem Regierungsrat gleichzeitig mit den Jahresberichten einen ausführlichen Bericht über ihre Tätigkeit und die wichtigsten Ergebnisse.
+<sup>5</sup> Die Finanzkontrolle erstattet dem Grossen Rat und dem Regierungsrat gleichzeitig mit ihrem Jahresbericht mit Jahresrechnung gemäss § 19 GAF einen ausführlichen Bericht über ihre Tätigkeit und die wichtigsten Ergebnisse. \*
 
 # 4. Mitteilung der Prüfungsergebnisse, Beanstandungen und Mängelbehebungen
 
 ###### § 13 Mitteilung der Prüfungsergebnisse
 
-<sup>1</sup> Die Finanzkontrolle teilt der geprüften Stelle, deren unmittelbaren Aufsichtsstellen sowie nach erfolgter Stellungnahme dem Ausschuss der für die Finanzkontrolle zuständigen Kommission des Grossen Rats die Ergebnisse ihrer Prüfung schriftlich mit. Bei geringfügigen Beanstandungen, welche die geprüfte Stelle während der Prüfung behebt, kann die Finanzkontrolle auf die schriftliche Bekanntgabe der Beanstandung verzichten.
+<sup>1</sup> Die Finanzkontrolle teilt die Ergebnisse ihrer Prüfung folgenden Stellen schriftlich oder elektronisch mit: \*
 
-<sup>2</sup> Bei Prüfungen von Jahresberichten, die dem Grossen Rat eingereicht werden, teilt sie die Prüfungsergebnisse zusätzlich der für den Aufgabenbereich zuständigen Kommission des Grossen Rats und dem Regierungsrat mit.
+- a) \* der geprüften Stelle,
+- b) \* den unmittelbaren Aufsichtsstellen beziehungsweise dem Departement,
+- c) \* nach erfolgter Stellungnahme: der Finanzkontrolldelegation.
+
+<sup>1<sup>bis</sup></sup> Bei geringfügigen Beanstandungen, welche die geprüfte Stelle während der Prüfung behebt, kann die Finanzkontrolle auf die Mitteilung der Beanstandung verzichten. \*
+
+<sup>2</sup> Bei Prüfungen von Jahresberichten mit Jahresrechnung, die dem Grossen Rat eingereicht werden, teilt sie die Prüfungsergebnisse zusätzlich der für den Aufgabenbereich zuständigen Kommission des Grossen Rats und dem Regierungsrat mit. \*
+
+<sup>3</sup> Sie kann Berichte gemäss § 8 auch den ständigen Kommissionen des Grossen Rats zustellen. \*
+
+<sup>4</sup> Bei Sonderprüfungen gemäss § 9 erfolgt die Mitteilung nur an die geprüfte Stelle und die auftraggebende Stelle. \*
 
 ###### § 14 Beanstandungen
 
-<sup>1</sup> Mängel von geringer Bedeutung, die nicht während der Prüfung behoben werden konnten, sind innert einer von der Finanzkontrolle anzusetzenden Frist zu beheben.
+<sup>1</sup> Bei Mängeln, die nicht während der Prüfung behoben werden konnten, erfolgt die Behebung in Absprache zwischen der geprüften Stelle und der Finanzkontrolle. \*
 
 <sup>2</sup> Bei Mängeln von erheblicher Bedeutung weist die Finanzkontrolle die geprüfte Stelle zudem an, ihr die Mängelbehebung auf dem Dienstweg mitzuteilen.
 
-<sup>3</sup> Erhält die Finanzkontrolle Kenntnis von Handlungen, die mutmasslich strafbar sind, teilt sie dies der Stelle mit, welche die unmittelbare Aufsicht über die geprüfte Stelle wahrnimmt. Die Finanzkontrolle ist nicht verpflichtet, selbst Strafanzeige zu erstatten.
+<sup>3</sup> Erhält die Finanzkontrolle Kenntnis von Handlungen oder Unterlassungen, die mutmasslich strafbar sind, teilt sie dies der Stelle mit, welche die unmittelbare Aufsicht über die geprüfte Stelle wahrnimmt. Die Finanzkontrolle ist nicht verpflichtet, selbst Strafanzeige zu erstatten. \*
 
 ###### § 15 Laufende Verfahren und unerledigte Beanstandungen
 
@@ -144,11 +159,21 @@ beschliesst:
 
 <sup>3</sup> Ist die Finanzkontrolle mit dem Entscheid nicht einverstanden, unterbreitet sie diesen mit ihrer Stellungnahme und einem Antrag der für die Finanzkontrolle zuständigen Kommission des Grossen Rats.
 
+# 4<sup>bis</sup>. Öffentlichkeit \*
+
+###### § 15a \* Öffentlichkeit
+
+<sup>1</sup> Die Finanzkontrolle veröffentlicht ihren jährlichen Tätigkeitsbericht gemäss § 12 Abs. 5.
+
+<sup>2</sup> Sie kann weitere Prüfberichte veröffentlichen, wenn sie dies der geprüften Stelle angekündigt hat.
+
+<sup>3</sup> Sie verkehrt mit den Massenmedien direkt.
+
 # 5. Planung, Budgetierung und Haushaltsführung
 
 ###### § 16 Haushaltsführung
 
-<sup>1</sup> Die Steuerung und Haushaltsführung der Finanzkontrolle richtet sich nach den Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^3]. \*
+<sup>1</sup> Die Steuerung und Haushaltsführung der Finanzkontrolle richtet sich nach den Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^2]. \*
 
 <sup>2</sup> Die Finanzkontrolle erstellt für die in diesem Gesetz festgelegten Aufgaben den Aufgaben- und Finanzplan, den Entwurf des Budgets und den Jahresbericht.
 
@@ -156,9 +181,11 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat leitet diese unverändert dem Grossen Rat weiter; er kann Bemerkungen und abweichende Anträge formulieren.
 
-###### § 17 Gebühren
+###### § 17 Entgelte \*
 
-<sup>1</sup> Die Finanzkontrolle kann für Sonderprüfungen im Sinne von § 9 Abs. 1 lit. a und c dieses Gesetzes sowie für Beratungen im Auftrag der Departemente oder der Staatskanzlei kostendeckende Gebühren erheben.
+<sup>1</sup> Die Finanzkontrolle kann für Sonderprüfungen im Sinne von § 9 Abs. 1 lit. a und c sowie für Beratungen im Auftrag der Departemente oder der Staatskanzlei kostendeckende Entgelte verlangen. \*
+
+<sup>2</sup> Für ihre Tätigkeit als Revisionsstelle gemäss § 7 Abs. 1 lit. h hat sie kostendeckende Entgelte zu verlangen. \*
 
 # 6. Schlussbestimmungen
 
@@ -182,7 +209,7 @@ i.V. Meier
 
 *Ablauf der Referendumsfrist: 13. Juni 2005*
 
-*Inkrafttreten: 1. August 2005*[^4]
+*Inkrafttreten: 1. August 2005*[^3]
 
 2005 S. 247
 
@@ -195,18 +222,95 @@ i.V. Meier
 | 06.12.2011 | 01.01.2013 | § 12 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 15 Abs. 2 | geändert | 2012/5-02 |
 | 05.06.2012 | 01.08.2013 | § 16 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2018 | 29.12.2018 | § 2 Abs. 2 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 2 Abs. 3 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 5 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 6 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 7 Abs. 1, lit. a) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 7 Abs. 1, lit. f) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 7 Abs. 1, lit. g) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 7 Abs. 1, lit. h) | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 8 Abs. 1, lit. a) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 8 Abs. 1, lit. c) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 9 | Titel geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 9 Abs. 1, lit. a) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 9 Abs. 1, lit. b) | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 9 Abs. 2 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 10 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 11 | Titel geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 11 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 11 Abs. 4 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 11 Abs. 5 | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 11 Abs. 6 | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 12 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 12 Abs. 2 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 12 Abs. 3 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 12 Abs. 5 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 1, lit. a) | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 1, lit. b) | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 1, lit. c) | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 1<sup>bis</sup> | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 2 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 3 | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 13 Abs. 4 | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 14 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 14 Abs. 3 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | Titel 4<sup>bis</sup>. | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 15a | eingefügt | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 17 | Titel geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 17 Abs. 1 | geändert | 2018/7-04 |
+| 05.06.2018 | 29.12.2018 | § 17 Abs. 2 | eingefügt | 2018/7-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | 2005 S. 247 |
+| § 2 Abs. 2 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 2 Abs. 3 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 5 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 6 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 7 Abs. 1, lit. a) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 7 Abs. 1, lit. f) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 7 Abs. 1, lit. g) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 7 Abs. 1, lit. h) | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 8 Abs. 1, lit. a) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 8 Abs. 1, lit. c) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 9 | 05.06.2018 | 29.12.2018 | Titel geändert | 2018/7-04 |
+| § 9 Abs. 1, lit. a) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
 | § 9 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 Abs. 1, lit. b) | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 9 Abs. 2 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 10 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 11 | 05.06.2018 | 29.12.2018 | Titel geändert | 2018/7-04 |
+| § 11 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 11 Abs. 4 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 11 Abs. 5 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 11 Abs. 6 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
 | § 12 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 12 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 12 Abs. 2 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 12 Abs. 3 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 12 Abs. 5 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 13 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 13 Abs. 1, lit. a) | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 13 Abs. 1, lit. b) | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 13 Abs. 1, lit. c) | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 13 Abs. 1<sup>bis</sup> | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 13 Abs. 2 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 13 Abs. 3 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 13 Abs. 4 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 14 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 14 Abs. 3 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
 | § 15 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| Titel 4<sup>bis</sup>. | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
+| § 15a | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
 | § 16 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 17 | 05.06.2018 | 29.12.2018 | Titel geändert | 2018/7-04 |
+| § 17 Abs. 1 | 05.06.2018 | 29.12.2018 | geändert | 2018/7-04 |
+| § 17 Abs. 2 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
 
-[^1]: Heute: Departement Finanzen und Ressourcen
-[^2]: Heute: Departement Finanzen und Ressourcen
-[^3]: SAR 612.300
-[^4]: RRB vom 23. März 2005 (AGS 2005 S. 247)
+[^1]: SAR 612.300
+[^2]: SAR 612.300
+[^3]: RRB vom 23. März 2005 (AGS 2005 S. 247)
