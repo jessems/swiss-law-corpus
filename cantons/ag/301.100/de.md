@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/555/de"
+version: "2018-12-29"
+source: "https://www.lexfind.ch/tolv/556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.100
 
 Gesundheitsgesetz (GesG)
-Vom 20. Januar 2009 (Stand 1. Januar 2018)
+Vom 20. Januar 2009 (Stand 29. Dezember 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 41 der Kantonsverfassung,
@@ -31,13 +31,13 @@ Es bezweckt zudem die Schaffung von Grundlagen zur Förderung der Zusammenarbeit
 2. Organisation und Zuständigkeiten
 § 2
 Kanton
+1
 Der Regierungsrat regelt durch Verordnung die Organisation der kantonalen Gesundheitsbehörden und bestimmt deren Aufgaben, Zuständigkeiten und Kompetenzen.
 2
 Das zuständige Departement leitet und überwacht das öffentliche Gesundheitswesen. Es vollzieht die eidgenössischen und kantonalen Erlasse sowie die interkantonalen Verträge und trifft die hierzu notwendigen Anordnungen.
 3
 Der Kanton sorgt für eine ausreichende Grundlage an Gesundheitsdaten, soweit er
 diese zur Erfüllung seiner Aufgaben benötigt.
-1
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2009 S. 194
@@ -47,6 +47,7 @@ AGS 2009 S. 194
 301.100
 § 3
 Gemeinden
+1
 Die Gemeinden erfüllen allein oder zusammen mit anderen Gemeinden die ihr
 durch dieses Gesetz und seine Vollzugserlasse übertragenen Aufgaben. Sie sind
 darüber hinaus zuständig für die
@@ -59,12 +60,12 @@ c)
 Organisation und Durchführung der Pilzkontrolle unter Mithilfe des Kantons.
 2
 Den Gemeinden obliegen Anordnung und Vollzug gesundheitspolizeilicher Massnahmen.
-1
 
 3. Berufe im Gesundheitswesen
 3.1. Allgemeine Bestimmungen
 § 4
 Bewilligungspflicht zur Berufsausübung
+1
 Eine Berufsausübungsbewilligung der zuständigen Behörde benötigt, wer fachlich
 selbstständig
 a)
@@ -90,7 +91,6 @@ Haut vornimmt,
 g)
 eine Tätigkeit ausübt, die unter einem eidgenössisch anerkannten Diplom der
 Komplementärmedizin geregelt ist.
-1
 
 1)
 
@@ -159,6 +159,7 @@ SR 0.142.112.681
 301.100
 § 7
 Unselbstständige Tätigkeiten
+1
 Die fachlich unselbstständige Berufsausübung erfolgt unter der direkten Verantwortung und Aufsicht der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers.
 2
 Unselbstständig Tätige müssen über entsprechende fachliche Qualifikationen verfügen.
@@ -170,8 +171,6 @@ Unselbstständig Tätige handeln im Namen und auf Rechnung der Bewilligungsinhab
 5
 Der Regierungsrat kann festlegen, wie viele fachlich unselbstständig Tätige eine
 Bewilligungsinhaberin beziehungsweise ein Bewilligungsinhaber höchstens beschäftigen darf.
-1
-
 § 8
 
 Unselbstständige Tätigkeiten von Personen mit universitären Medizinalberufen; Bewilligungspflicht
@@ -189,6 +188,7 @@ Absatz 1 höchstens beschäftigt werden dürfen und kann Bewilligungen befristen
 § 7 gilt sinngemäss.
 § 9
 Stellvertretung
+1
 Ist eine Person mit universitärem Medizinalberuf mit Berufsausübungsbewilligung
 an der selbstständigen Berufsausübung verhindert oder vorübergehend abwesend
 oder verstorben, kann die zuständige Behörde dieser Person beziehungsweise ihren
@@ -200,7 +200,6 @@ ausgewiesene Person vertreten lassen. Vorbehalten bleibt die Bewilligungspflicht
 für Vertretungen nach Absatz 1 sowie den §§ 26 und 27.
 3
 Die Vertretung hat die Voraussetzungen gemäss § 5 zu erfüllen.
-1
 
 4
 
@@ -262,6 +261,7 @@ dem in einem Strafverfahren ausgesprochenen Berufsverbot.
 301.100
 § 12
 Veröffentlichung
+1
 Über Erteilung, Einschränkung, Entzug und Erlöschen der Bewilligung sowie das
 Verbot einer Tätigkeit können in geeigneter Art und Weise informiert werden:
 a)
@@ -269,19 +269,17 @@ die Öffentlichkeit, soweit dies zum Schutz der Gesundheit der Bevölkerung
 notwendig ist,
 b)
 andere kantonale, eidgenössische und im Rahmen des massgebenden Datenschutzrechts ausländische Behörden sowie interessierte Kreise wie insbesondere Versicherer und Berufsverbände, soweit dies zur Erfüllung einer öffentlichen Aufgabe erforderlich ist.
-1
 
 3.2. Berufsausübung
 § 13
 Geltungsbereich
+1
 Nachfolgende Bestimmungen gelten für sämtliche Berufe im Gesundheitswesen
 gemäss § 4 Abs. 1, 2 und 4 sowie § 6 unabhängig davon, ob sie selbstständig, unselbstständig oder in Vertretung gemäss den §§ 7–9 ausgeübt werden.
 2
 Art. 40 lit. a, b und e MedBG findet ergänzend Anwendung.
 3
 § 18 gilt auch für die nach diesem Gesetz bewilligungsfreien Heiltätigkeiten.
-1
-
 § 14
 Grundsatz
 1
@@ -294,6 +292,7 @@ Personen gemäss Absatz 1 haben ihren Beruf im Rahmen der erworbenen Ausund Weit
 nach diesem Gesetz bewilligungspflichtige Berufsbereiche sind untersagt.
 § 15
 Einzelne Berufspflichten
+1
 Personen, die in Berufen des Gesundheitswesens tätig sind, haben
 a)
 die Rechte der Patientinnen und Patienten gemäss § 28 zu wahren,
@@ -307,7 +306,6 @@ Haftpflichtversicherung abgedeckt sind.
 Aus medizinischen Gründen können die Patientenakten bis maximal 20 Jahre seit
 Erstellung aufbewahrt werden. Besteht ein besonderes öffentliches Interesse, können
 die Patientenakten archiviert werden, wobei die für die Patientenakten verantwortliche Person oder Institution die Zugriffsberechtigung regelt.
-1
 
 6
 
@@ -324,11 +322,10 @@ Rahmen ihrer beruflichen Kenntnisse und Fähigkeiten in dringenden Fällen Beist
 zu leisten.
 § 17
 Infrastruktur
+1
 Ausrüstung, Einrichtung und Räumlichkeiten müssen zweckentsprechend sein und
 den Anforderungen an eine sorgfältige Berufsausübung genügen. Baupolizeiliche
 Vorschriften bleiben vorbehalten.
-1
-
 § 18
 Bekanntmachungen
 1
@@ -339,14 +336,13 @@ irreführend sein.
 Der Regierungsrat kann bei geringem Gefährdungspotential Ausnahmen regeln.
 § 19
 Berufsgeheimnis
+1
 Personen, die in Berufen des Gesundheitswesens tätig sind, sowie ihre Hilfspersonen haben über Geheimnisse, die ihnen infolge ihres Berufs anvertraut worden sind,
 oder über Wahrnehmungen, die sie in Ausübung des Berufs gemacht haben, zu
 schweigen. Davon ausgenommen sind Berufe und Tätigkeiten mit beziehungsweise
 an Tieren.
 2
 Sie sind von der Schweigepflicht in den Fällen gemäss den §§ 20 und 21 befreit.
-1
-
 § 20
 Meldepflichten
 1
@@ -417,6 +413,7 @@ zu sein.
 
 § 24
 Disziplinarmassnahmen
+1
 Verletzt eine Person, die in einem Beruf des Gesundheitswesens tätig ist, die Vorschriften des dritten Titels dieses Gesetzes oder hierzu ergangene Ausführungsbestimmungen, kann die zuständige Behörde folgende Disziplinarmassnahmen anordnen:
 a)
 Verwarnung,
@@ -428,11 +425,10 @@ d)
 befristetes oder unbefristetes Berufsverbot für das ganze oder einen Teil des
 Tätigkeitsspektrums.
 
-1
-
 4. Organisationen und Betriebe im Gesundheitswesen
 § 25
 Betriebsbewilligungspflicht
+1
 Eine Betriebsbewilligung der zuständigen Behörde benötigen
 a)
 Apotheken,
@@ -445,8 +441,6 @@ Institutionen, die medizinische Forschung an Menschen betreiben, soweit sie
 nicht durch andere Bewilligungen abgedeckt sind.
 2
 Vorbehalten bleiben Betriebsbewilligungen aufgrund anderer Bestimmungen.
-1
-
 § 26
 Bewilligungsvoraussetzungen
 1
@@ -463,6 +457,7 @@ bei Abwesenheit der gesamtverantwortlichen Leitungsperson die Stellvertretung du
 2
 In Einrichtungen gemäss Art. 35 Abs. 2 lit. n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) muss jede fachlich selbstständige
 Person über eine Berufsausübungsbewilligung gemäss § 4 verfügen.
+
 1)
 
 SR 832.10
@@ -491,6 +486,7 @@ Die §§ 9–12 und 26 gelten sinngemäss.
 5. Rechte und Pflichten der Patientinnen und Patienten
 § 28
 Grundsätze
+1
 Patientinnen und Patienten haben Anspruch auf Wahrung der persönlichen Freiheit
 und der Persönlichkeitsrechte.
 2
@@ -513,8 +509,6 @@ Für die in Absatz 2 lit. d und e genannten Patientenrechte gelten die Bestimmun
 5
 Der Regierungsrat regelt im Übrigen Einzelheiten zu den Rechten und Pflichten
 der Patientinnen und Patienten.
-1
-
 § 28a * Seelsorge im Spital
 1
 Die Spitäler haben die seelsorgerische Betreuung der Patientinnen und Patienten zu
@@ -544,10 +538,7 @@ des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom
 Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur
 Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen. Art. 385 Abs. 2 und 3 ZGB
 sind sinngemäss anwendbar. *
-§ 30 *
-
-…
-
+§ 30 * …
 § 31
 Obduktion
 1
@@ -653,6 +644,7 @@ bleiben die Bestimmungen des Gastgewerbegesetzes.
 7. Versorgungssicherheit
 § 38
 Notfalldienst
+1
 Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte
 sowie Apothekerinnen und Apotheker, die im Besitz einer Berufsausübungsbewilligung sind, sowie deren Stellvertretungen sind verpflichtet, ambulanten Notfalldienst
 zu leisten.
@@ -664,8 +656,6 @@ a)
 bei Vorliegen wichtiger Gründe Personen vom ambulanten Notfalldienst befreien, sofern die ambulante Notfalldienstversorgung weiterhin sichergestellt
 ist,
 b) * von den vom ambulanten Notfalldienst befreiten Personen eine zweckgebundene Entschädigung gemäss den Absätzen 2bis und 2ter erheben.
-1
-
 1)
 
 SAR 970.100
@@ -715,16 +705,16 @@ c)
 weitere Anreizmassnahmen, die der Förderung der ärztlichen Grundversorgung dienen.
 3
 Der Regierungsrat regelt die Einzelheiten.
-
-14
-
-301.100
-
 § 40a * Elektronische Patientendossiers
 1
 Der Regierungsrat trifft im Hinblick auf die Etablierung eines elektronischen Patientendossiers geeignete Massnahmen zur Steuerung, Koordination und Förderung
 der Zusammenarbeit und Interoperabilität im Gesundheitswesen.
+
+14
+
+301.100
 2
+
 Er kann zu diesem Zweck
 a)
 Trägerschaften bilden und ausbauen,
@@ -737,6 +727,7 @@ eingehen,
 d)
 finanzielle Mittel einsetzen.
 § 40b * Ausbildungsverpflichtung
+1
 Der Regierungsrat sorgt in Zusammenarbeit mit den Verbänden für die Sicherstellung von genügend Ausbildungsplätzen und fördert die Aus- und Weiterbildung in
 den nicht-universitären Gesundheitsberufen (Gesundheitsberufe).
 2
@@ -755,8 +746,6 @@ Der Regierungsrat bezeichnet durch Verordnung die Gesundheitsberufe, die einer
 Ausbildungsverpflichtung unterstehen.
 4
 Er kann durch Verordnung die Ausbildungsverpflichtung nach Anhörung der Berufs- und Branchenverbände auf weitere Leistungserbringer mit Berufs- oder Betriebsbewilligung gemäss diesem Gesetz ausdehnen.
-1
-
 § 40c * Ausbildungspotenzial, Soll-Ausbildungsleistung und Erfüllungsmöglichkeiten
 1
 Der Regierungsrat legt das Ausbildungspotenzial im jeweiligen Gesundheitsberuf
@@ -773,19 +762,19 @@ e)
 den Vergleich mit Vorgaben anderer Kantone.
 2
 Aus versorgungspolitischen Gründen kann der Regierungsrat die Ausbildungsleistung in einzelnen Gesundheitsberufen höchstens doppelt gewichten.
-
-15
-
-301.100
 3
-
 Die zuständige kantonale Behörde legt für jeden Leistungserbringer anhand der
 Anzahl Vollzeitstellen die Soll-Ausbildungsleistung fest. Sie verfügt ohne vorherige
 Anhörung.
 4
 Jeder Leistungserbringer kann frei entscheiden, in welchen Gesundheitsberufen er
 wie viele Personen ausbildet.
+
+15
+
+301.100
 5
+
 Die Soll-Ausbildungsleistung wird im eigenen Betrieb oder von einem beauftragten Leistungserbringer im Kanton Aargau erbracht.
 § 40d * Ersatzabgabe (Malus)
 1
@@ -821,10 +810,6 @@ d)
 weitere Beiträge im Rahmen des Zwecks gemäss § 40b Abs. 1.
 2
 Der Regierungsrat legt durch Verordnung eine Prioritätenordnung fest.
-
-16
-
-301.100
 § 40f * Spezialfinanzierung Ausbildungsverpflichtung
 1
 Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1) mit der
@@ -832,7 +817,15 @@ Bezeichnung Ausbildungsverpflichtung geführt.
 2
 Erträge der Spezialfinanzierung Ausbildungsverpflichtung sind die geleisteten
 Ersatzabgaben (Malus) gemäss § 40d Abs. 1.
+1)
+
+16
+
+SAR 612.300
+
+301.100
 3
+
 Aufwände der Spezialfinanzierung Ausbildungsverpflichtung sind die Bonuszahlungen und weitere Beiträge gemäss § 40e.
 4
 Der Vollzugsaufwand wird im Rahmen der verfügbaren Mittel der Spezialfinanzierung Ausbildungsverpflichtung belastet.
@@ -855,21 +848,11 @@ trifft geeignete Massnahmen.
 1
 Gegen Entscheide der zuständigen kantonalen Behörde gemäss den §§ 40b–g kann
 innert 30 Tagen seit Zustellung Einsprache erhoben werden. Die allgemeinen Bestimmungen zum Beschwerdeverfahren gemäss §§ 41 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
-2007 2) sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2
+2007 1) sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2
 VRPG.
 2
 Einspracheentscheide können mit Beschwerde ans Verwaltungsgericht angefochten
 werden.
-
-1)
-2)
-
-SAR 612.300
-SAR 271.200
-
-17
-
-301.100
 § 40i * Selbstregulierung
 1
 Bestehen genügend Ausbildungsplätze in den Gesundheitsberufen oder treffen zur
@@ -879,7 +862,16 @@ durch Verordnung aussetzen.
 Leistungserbringer ohne Verbandsmitgliedschaft sind verpflichtet, an der Selbstregulierung teilzunehmen. Der Verband schliesst mit dem Leistungserbringer einen
 Vertrag ab und kann einen Unkostenbeitrag für den Vertragsabschluss und die
 Durchführung der Selbstregulierung erheben.
+
+1)
+
+SAR 271.200
+
+17
+
+301.100
 3
+
 Nötigenfalls verfügt die zuständige kantonale Behörde den Beitritt zur Selbstregulierung.
 4
 Bestehen nicht mehr genügend Ausbildungsplätze in den Gesundheitsberufen und
@@ -902,6 +894,7 @@ Der Regierungsrat kann mit anderen Kantonen Verträge über die Zusammenarbeit
 im Bereich des Heilmittelwesens abschliessen.
 § 42
 Bewilligungen
+1
 Soweit die Heilmittel- und Betäubungsmittelgesetzgebung des Bundes eine kantonale Bewilligung vorsieht, wird diese auf schriftliches Gesuch hin von der zuständigen Behörde erteilt.
 2
 Die Bewilligung wird erteilt, wenn die gesuchstellende Person über
@@ -913,13 +906,9 @@ c)
 ein geeignetes Qualitätssicherungssystem verfügt und dieses anwendet.
 3
 Der Regierungsrat regelt die für die einzelnen Bewilligungen erforderlichen Voraussetzungen.
-1
-
-18
-
-301.100
 § 43
 Abgabe und Anwendung von Arzneimitteln; allgemeine Grundsätze
+1
 Die Abgabe von Arzneimitteln der Abgabekategorien A–D gemäss den Bestimmungen der eidgenössischen Heilmittelgesetzgebung ist verboten
 a)
 in Form des Haustür- oder Strassenverkaufs sowie durch Verkauf auf Märkten,
@@ -929,7 +918,12 @@ c)
 in Selbstbedienung,
 d)
 in Automaten.
+
+18
+
+301.100
 2
+
 Der Regierungsrat kann durch Verordnung
 a)
 die Abgabe von Arzneimitteln der Abgabekategorie D in Selbstbedienung
@@ -939,8 +933,6 @@ im Rahmen des Bundesrechts die Abgabe von Arzneimitteln der Abgabekategorien C u
 c)
 im Rahmen des Bundesrechts Berufskategorien bezeichnen, welche zur Anwendung von Arzneimitteln der Abgabekategorien A und B berechtigt sind.
 Er bestimmt zudem die Arzneimittel, welche angewendet werden dürfen.
-1
-
 § 44
 Ärztinnen und Ärzte; Zahnärztinnen und Zahnärzte
 1
@@ -955,6 +947,7 @@ Patientinnen und Patienten dürfen bei der Ausübung ihres Rechts auf freie Wahl
 der zugelassenen Arzneimittelabgabestelle nicht beeinflusst werden.
 § 45
 Tierärztinnen und Tierärzte
+1
 Tierärztinnen und Tierärzte dürfen Tierarzneimittel anwenden und abgeben, wenn
 sie
 a)
@@ -963,18 +956,12 @@ b)
 eine Bewilligung zur Abgabe von Tierarzneimitteln besitzen.
 2
 Führen mehrere Tierärztinnen oder Tierärzte gemeinsam eine Praxis, wird die Abgabebewilligung auf eine fachverantwortliche Person und deren Stellvertretung ausgestellt.
-1
-
 § 46
 Spitäler und Heime
+1
 Die Abgabe von Arzneimitteln durch Spitäler und Heime steht unter der Verantwortung einer Apothekerin oder eines Apothekers mit Berufsausübungsbewilligung.
 Vorbehalten bleibt die Bewilligungspflicht gemäss § 25.
 
-1
-
-19
-
-301.100
 9. Bestattungswesen
 § 47
 Zuständigkeit und Grundsätze
@@ -983,7 +970,12 @@ Das Bestattungswesen ist Aufgabe der Gemeinden.
 2
 Der Regierungsrat regelt die zur Wahrung von gesundheitspolizeilichen Interessen
 erforderlichen Grundsätze.
+
+19
+
+301.100
 3
+
 Vorbehalten bleibt die Gesetzgebung über die Strafrechtspflege.
 
 10. Aufsicht und Massnahmen
@@ -997,6 +989,10 @@ b)
 Räumlichkeiten zu betreten und Einsicht in Unterlagen zu nehmen,
 c)
 Proben zu erheben und Gegenstände zu Abklärungszwecken zu beschlagnahmen.
+2
+Bezüglich der nach diesem Gesetz [vom Kanton] ausgerichteten finanziellen Mittel
+gelten die Bestimmungen betreffend die Aufsicht über die Haushaltsführung in der
+Finanzkontrollgesetzgebung. *
 § 49
 Verwaltungsmassnahmen
 1
@@ -1014,18 +1010,13 @@ c)
 unzulässige Bekanntmachungen verbieten und beseitigen sowie hierzu verwendete Mittel beschlagnahmen.
 § 50
 Kosten
+1
 Bei der Anordnung von Verwaltungs- und Disziplinarmassnahmen können der
 Adressatin oder dem Adressaten der Verfügung auch im erstinstanzlichen Verfahren
 Kosten, bestehend aus einer Gebühr und den Auslagen, auferlegt werden.
 2
 Die Gebühr beträgt Fr. 50.– bis Fr. 5'000.–, bei ausserordentlich hohem Aufwand
 bis Fr. 50'000.–.
-1
-
-20
-
-301.100
-
 § 51
 Informationspflicht anderer Behörden
 1
@@ -1035,6 +1026,10 @@ a)
 Vorfälle, welche die Berufspflichten verletzen könnten,
 b)
 Tatsachen, welche die Eignung zur Ausübung eines Berufs des Gesundheitswesens in Frage stellen.
+
+20
+
+301.100
 § 52
 Information der Öffentlichkeit
 1
@@ -1062,6 +1057,7 @@ hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuc
 zur Bezahlung der Busse verurteilt.
 § 54
 Widerhandlungen im Bereich der Tabak- und Alkoholprävention
+1
 Mit Busse bis Fr. 10'000.– wird bestraft, wer vorsätzlich oder fahrlässig Widerhandlungen begeht gegen das
 a)
 Verkaufsverbot von Tabakwaren gemäss § 37 Abs. 1 und 2,
@@ -1071,24 +1067,24 @@ Abs. 4.
 2
 Der Gemeinderat kann Bussen bis zu Fr. 2'000.– durch Strafbefehl aussprechen.
 Für das Verfahren gelten die Bestimmungen der Gemeindegesetzgebung.
+
+12. Übergangs- und Schlussbestimmungen
+§ 55
+Übergangsrecht
 1
+Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen bleiben grundsätzlich
+gültig. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, muss die Bewilligungsinhaberin beziehungsweise der Bewilligungsinhaber
+diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieses Gesetzes erfüllen.
 
 21
 
 301.100
-12. Übergangs- und Schlussbestimmungen
-§ 55
-Übergangsrecht
-Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen bleiben grundsätzlich
-gültig. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, muss die Bewilligungsinhaberin beziehungsweise der Bewilligungsinhaber
-diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieses Gesetzes erfüllen.
 2
+
 Wer eine neu der Bewilligungspflicht unterstellte Tätigkeit ausübt, hat innert einem Jahr seit Inkrafttreten dieses Gesetzes das Gesuch um Erteilung der Bewilligung einzureichen.
 3
 Die Umsetzung von § 37 Abs. 2 hat innert zwei Jahren seit Inkrafttreten dieses
 Gesetzes zu erfolgen.
-1
-
 § 56
 Schutz vor Passivrauchen
 1
@@ -1119,10 +1115,6 @@ Widerhandlungen gegen das Rauchverbot sind gemäss § 54 Abs. 1 strafbar. § 54
 Abs. 2 ist anwendbar.
 6
 Die Umsetzung des Schutzes vor Passivrauchen hat innert zwei Jahren seit Inkrafttreten dieses Gesetzes zu erfolgen.
-
-22
-
-301.100
 § 56b * Ausbildungsverpflichtung
 1
 Für das Jahr 2015 sind ⅔ der Soll-Ausbildungsleistung gemäss § 40c Abs. 3 zu
@@ -1136,7 +1128,12 @@ Pflichterfüllung im Jahr 2015: keine Durchschnittsberechnung,
 b)
 Pflichterfüllung im Jahr 2016: Zweijahresdurchschnitt der Jahre 2015 und
 2016.
+
+22
+
+301.100
 3
+
 Für Leistungserbringer nach Absatz 1 Satz 2 gilt die Übergangsregelung gemäss
 Absatz 2 sinngemäss um ein Jahr verschoben.
 4
@@ -1149,10 +1146,8 @@ Eine Rückforderung der vor dem Inkrafttreten von § 38 Abs. 2bis und
 2ter geleisteten Ersatzabgaben ist ausgeschlossen.
 § 57
 Vollzug
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
 1
-
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 § 58
 Publikation und Inkrafttreten
 1
@@ -1166,18 +1161,15 @@ MARKWALDER
 Protokollführer
 SCHMID
 
-23
-
-301.100
 Datum der Veröffentlichung: 6. April 2009
 Ablauf der Referendumsfrist: 6. Juli 2009
 Inkrafttreten: 1. Januar 2010 1)
 
 1)
 
-24
-
 RRB vom 11. November 2009
+
+23
 
 301.100
 
@@ -1211,6 +1203,9 @@ Beschluss
 23.06.2015
 27.06.2017
 27.06.2017
+05.06.2018
+
+24
 
 Inkrafttreten
 01.01.2013
@@ -1241,6 +1236,7 @@ Inkrafttreten
 01.01.2016
 01.01.2018
 01.01.2018
+29.12.2018
 
 Element
 § 21 Abs. 2, lit. c)
@@ -1271,6 +1267,7 @@ Element
 § 56a
 § 29 Abs. 2
 § 31 Abs. 4bis
+§ 48 Abs. 2
 
 Änderung
 geändert
@@ -1301,6 +1298,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2012/6-3
@@ -1331,8 +1329,7 @@ AGS 2015/6-6
 AGS 2015/6-4
 AGS 2017/9-9
 AGS 2017/9-9
-
-25
+AGS 2018/7-4
 
 301.100
 
@@ -1364,10 +1361,9 @@ Element
 § 40g
 § 40h
 § 40i
+§ 48 Abs. 2
 § 56b
 § 56a
-
-26
 
 Beschluss
 06.12.2011
@@ -1396,6 +1392,7 @@ Beschluss
 23.06.2015
 23.06.2015
 23.06.2015
+05.06.2018
 23.06.2015
 23.06.2015
 
@@ -1426,6 +1423,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+29.12.2018
 01.01.2016
 01.01.2016
 
@@ -1445,6 +1443,7 @@ eingefügt
 aufgehoben
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1486,5 +1485,8 @@ AGS 2015/6-6
 AGS 2015/6-6
 AGS 2015/6-6
 AGS 2015/6-6
+AGS 2018/7-4
 AGS 2015/6-6
 AGS 2015/6-4
+
+25
