@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2502/show_as_json"
+version: "2018-12-29"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.01.2018)
+Vom 20.01.2009 (Stand 29.12.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -630,6 +630,8 @@ beschliesst:
 - b) Räumlichkeiten zu betreten und Einsicht in Unterlagen zu nehmen,
 - c) Proben zu erheben und Gegenstände zu Abklärungszwecken zu beschlagnahmen.
 
+<sup>2</sup> Bezüglich der nach diesem Gesetz [vom Kanton] ausgerichteten finanziellen Mittel gelten die Bestimmungen betreffend die Aufsicht über die Haushaltsführung in der Finanzkontrollgesetzgebung. \*
+
 ###### § 49 Verwaltungsmassnahmen
 
 <sup>1</sup> Die zuständigen Behörden treffen die zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlichen Massnahmen.
@@ -784,6 +786,7 @@ Schmid
 | 23.06.2015 | 01.01.2016 | § 56a | eingefügt | 2015/6-04 |
 | 27.06.2017 | 01.01.2018 | § 29 Abs. 2 | geändert | 2017/9-09 |
 | 27.06.2017 | 01.01.2018 | § 31 Abs. 4<sup>bis</sup> | aufgehoben | 2017/9-09 |
+| 05.06.2018 | 29.12.2018 | § 48 Abs. 2 | eingefügt | 2018/7-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -816,6 +819,7 @@ Schmid
 | § 40g | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 40h | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 40i | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 48 Abs. 2 | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
 | § 56b | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
 | § 56a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
 
