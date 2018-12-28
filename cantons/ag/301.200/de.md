@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.200"
 title: "Pflegegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.200/versions/2163/show_as_json"
+version: "2018-12-29"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.200/versions/3633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Pflegegesetz
 
 (PflG)
 
-Vom 26.06.2007 (Stand 01.01.2016)
+Vom 26.06.2007 (Stand 29.12.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -342,6 +342,10 @@ beschliesst:
 
 <sup>3</sup> Entscheide gemäss Absatz 2 können mit Beschwerde beim Regierungsrat angefochten werden. Dessen Entscheide sind mit Beschwerde beim Verwaltungsgericht anfechtbar. Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4].
 
+###### § 19b \* Finanzkontrolle
+
+<sup>1</sup> Bezüglich der nach diesem Gesetz [vom Kanton] ausgerichteten finanziellen Mittel gelten die Bestimmungen betreffend die Aufsicht über die Haushaltsführung in der Finanzkontrollgesetzgebung.
+
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### § 20 Übergangsrecht
@@ -451,6 +455,7 @@ i.V. Ommerli
 | 28.06.2011 | 01.01.2013 | § 22a | eingefügt | 2012/7-01 |
 | 05.06.2012 | 01.08.2013 | § 20 Abs. 1 | geändert | 2013/1-09 |
 | 23.06.2015 | 01.01.2016 | § 5a | aufgehoben | 2015/6-06 |
+| 05.06.2018 | 29.12.2018 | § 19b | eingefügt | 2018/7-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -503,6 +508,7 @@ i.V. Ommerli
 | § 17 Abs. 7 | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | Titel 4. | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 19a | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
+| § 19b | 05.06.2018 | 29.12.2018 | eingefügt | 2018/7-04 |
 | § 20 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 22a | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 
