@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1162/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung<br>zum Steuergesetz
 
-vom 18.11.1994 (Stand 01.01.2017)
+vom 18.11.1994 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -49,7 +49,7 @@ als Verordnung:
 
 <sup>1</sup> Soweit Erbengemeinschaften als Ganzes besteuert werden, sind sie am Ort des letzten Wohnsitzes des Erblassers steuerpflichtig. Die einfache Steuer vom steuerbaren Einkommen beträgt 1,8 Prozent.
 
-<sup>2</sup> Die Sozialabzüge nach Art. 37 StG werden nicht gewährt.
+<sup>2</sup> Die Sozialabzüge nach Art. 37 StG und die steuerfreien Beträge nach Art. 54 StG werden nicht gewährt. \*
 
 ###### Art. 5 Steuerberechnung (Art. 16a Abs. 4) \*
 
@@ -118,7 +118,7 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 <sup>1</sup> Die Höhe der Abschreibungen richtet sich in der Regel nach den jeweils geltenden Richtlinien der Eidgenössischen Steuerverwaltung.
 
-<sup>2</sup> Für laufend zu ersetzende, abnutzbare, bewegliche Wirtschaftsgüter wie Mobiliar, Maschinen, Apparate, EDV und Fahrzeuge wird eine Sofortabschreibung bis auf den Pro-Memoria-Franken zugelassen, sofern der ausgewiesene Reingewinn gegenüber den Vorjahren dadurch nicht wesentlich vermindert wird. Als nicht laufend zu ersetzende Wirtschaftsgüter gelten alle Anschaffungen mit einem Normalabschreibungssatz von weniger als 24 Prozent vom Restwert. Ferner können keine Sofortabschreibungen auf Immobilien und auf Objekten des finanziellen Anlagevermögens (z.B. Beteiligungen) sowie auf immateriellen Werten (z.B. Goodwill) vorgenommen werden.
+<sup>2</sup> Für laufend zu ersetzende, abnutzbare, bewegliche Wirtschaftsgüter wie Mobiliar, Maschinen, Apparate, EDV und Fahrzeuge wird eine Sofortabschreibung auf den Pro-Memoria-Franken zugelassen, sofern der ausgewiesene Reingewinn gegenüber den Vorjahren dadurch nicht wesentlich vermindert wird. Als nicht laufend zu ersetzende Wirtschaftsgüter gelten alle Anschaffungen mit einem Normalabschreibungssatz von weniger als 24 Prozent des Restwerts. Ferner können keine Sofortabschreibungen auf Immobilien und auf Objekten des finanziellen Anlagevermögens (z.B. Beteiligungen) sowie auf immateriellen Werten (z.B. Goodwill) vorgenommen werden. \*
 
 ###### Art. 14 Rückstellung für Ersatzbeschaffungen (Art. 32 Abs. 2 StG)
 
@@ -372,7 +372,7 @@ Gesuche für diese Fristerstreckungen können online beantragt werden und sind k
 
 ###### Art. 49a \* d. Mahngebühren (Art. 190 Abs. 4 StG)
 
-<sup>1</sup> Für die mit eingeschriebenem Brief eröffneten Mahnungen sind den Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen.
+<sup>1</sup> Ab dem zweiten Mahnschreiben sind den Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen. \*
 
 ###### Art. 50–51 \* …
 
@@ -423,13 +423,23 @@ Gesuche für diese Fristerstreckungen können online beantragt werden und sind k
 - b. die Anwendung des falschen Tarifes;
 - c. Fehler bei der Berechnung des Steuerbetrages.
 
-## 6.6. Bezug und Sicherung der Steuern
+## 6.6. Inventar \*
+
+###### Art. 57a \* Öffentliches Inventar (Art. 233 StG)
+
+<sup>1</sup> Wird auf Verlangen (Art. 582 ZGB) oder wegen Ausschlagung (Art. 566 ZGB) der Erben ein öffentliches Inventar durch das Konkursamt erstellt, gilt dieses auch für die kantonalen Steuern. Die steuerrechtlichen Bewertungsvorschriften sind anzuwenden.
+
+## 6.7 Bezug und Sicherung der Steuern \*
 
 ###### Art. 58 Steuerrechnung (Art. 246 StG)
 
 <sup>1</sup> Die zuständige Behörde stellt den Steuerpflichtigen jeweils per Ende Mai die Steuerrechnung für die Einkommens-, Vermögens-, Aufwand-, Gewinn- und Kapitalsteuern zu. \*
 
 <sup>2</sup> Liegt zu diesem Zeitpunkt noch keine definitive Veranlagung vor, so erfolgt eine provisorische Rechnungstellung.
+
+###### Art. 58a \* Verrechnung (Art. 247 StG)
+
+<sup>1</sup> Die Bezugsbehörde kann sämtliche Forderungen und Guthaben unabhängig von Steuerperiode und Steuerart miteinander verrechnen. Die Gesetzgebung über die Verrechnungssteuer bleibt vorbehalten.
 
 ###### Art. 59 \* …
 
@@ -549,9 +559,10 @@ geändert durch
 - den Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86 und 59)
 - Nachtrag vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 37 und 47),
 - Nachtrag vom 27. Mai 2015, Botschaft und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzungen vom 23. April und 27. Mai 2015 (22.14.06), in Kraft seit 1. Januar 2016 (OGS 2015, 30 und 41),
-- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
+- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsrats vom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
-- Nachtrag zum Steuergesetz vom 14. April 2016 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 27. November 2016, OGS 2016, 68), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratsprotokolle vom 10. März und 14. April 2016 (22.15.09), Abstimmungsergebnis der Volksabstimmung vom 27. November 2016 (OGS 2016, 70 und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und 76)
+- Nachtrag zum Steuergesetz vom 14. April 2016 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 27. November 2016, OGS 2016, 68), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratsprotokolle vom 10. März und 14. April 2016 (22.15.09), Abstimmungsergebnis der Volksabstimmung vom 27. November 2016 (OGS 2016, 70 und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und 76),
+- Nachtrag zum Steuergesetz vom 5. Dezember 2018 (OGS 2018, 42), Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 2)
 
 OGS 1995, 42
 
@@ -669,6 +680,13 @@ OGS 1995, 42
 | 19.05.2016 | 01.01.2017 | Art. 55 Abs. 1 | geändert | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 60 Abs. 1 | geändert | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 60 Abs. 2 | eingefügt | OGS 2016, 35 |
+| 05.12.2018 | 01.01.2019 | Art. 4 Abs. 2 | geändert | OGS 2018, 42 |
+| 05.12.2018 | 01.01.2019 | Art. 13 Abs. 2 | geändert | OGS 2018, 42 |
+| 05.12.2018 | 01.01.2019 | Art. 49a Abs. 1 | geändert | OGS 2018, 42 |
+| 05.12.2018 | 01.01.2019 | Titel 6.6. | geändert | OGS 2018, 42 |
+| 05.12.2018 | 01.01.2019 | Art. 57a | eingefügt | OGS 2018, 42 |
+| 05.12.2018 | 01.01.2019 | Titel 6.7 | eingefügt | OGS 2018, 42 |
+| 05.12.2018 | 01.01.2019 | Art. 58a | eingefügt | OGS 2018, 42 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -679,6 +697,7 @@ OGS 1995, 42
 | Art. 4 | 21.09.2000 | 01.01.2001 | totalrevidiert | OGS 2000, 59 |
 | Art. 4 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
 | Art. 4 | 04.12.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 105 |
+| Art. 4 Abs. 2 | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
 | Art. 5 | 27.05.2015 | 01.01.2016 | Titel geändert | OGS 2015, 30 |
 | Art. 5 Abs. 1 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 5 Abs. 1, a. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
@@ -693,6 +712,7 @@ OGS 1995, 42
 | Art. 10 Abs. 4 | 26.10.2006 | 01.01.2007 | geändert | OGS 2006, 69 |
 | Art. 10 Abs. 4 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
 | Art. 13 | 28.10.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 65 |
+| Art. 13 Abs. 2 | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
 | Art. 15 Abs. 4 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 15 Abs. 5 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 105 |
 | Art. 19 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
@@ -747,6 +767,7 @@ OGS 1995, 42
 | Art. 49 Abs. 1 | 05.09.1996 | 01.01.1997 | geändert | OGS 1997, 27 |
 | Art. 49 Abs. 2 | 05.09.1996 | 01.01.1997 | geändert | OGS 1997, 27 |
 | Art. 49a | 02.12.2004 | 01.03.2005 | eingefügt | OGS 2004, 73 |
+| Art. 49a Abs. 1 | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
 | Art. 50 | 05.09.1996 | 01.01.1997 | totalrevidiert | OGS 1997, 27 |
 | Art. 50 | 25.06.1999 | 01.01.2001 | aufgehoben | OGS 1999, 88 |
 | Art. 51 | 25.06.1999 | 01.01.2001 | aufgehoben | OGS 1999, 88 |
@@ -756,8 +777,12 @@ OGS 1995, 42
 | Art. 52 Abs. 2, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 55 Abs. 1 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
 | Art. 55 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Titel 6.6. | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
+| Art. 57a | 05.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 42 |
+| Titel 6.7 | 05.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 42 |
 | Art. 58 Abs. 1 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 58 Abs. 1 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
+| Art. 58a | 05.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 42 |
 | Art. 59 | 25.06.1999 | 01.01.2001 | aufgehoben | OGS 1999, 88 |
 | Art. 60 | 25.06.1999 | 01.01.2001 | Titel geändert | OGS 1999, 88 |
 | Art. 60 Abs. 1 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
