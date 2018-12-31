@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/112789/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/112791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
 Amt für Wald und Wild
-Vom 21. Dezember 2011 (Stand 1. Januar 2018)
+Vom 21. Dezember 2011 (Stand 1. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -66,8 +66,7 @@ f) * § 3 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Wald
 chung von Rodungsgesuchen im Amtsblatt und Auflage zur Einsicht­
 nahme während 20 Tagen;
 g) * § 6 Abs. 4 EG Waldgesetz betreffend Zustimmung für den forstlichen
-Wasserbau. Ausgenommen sind Bauprojekte, bei welchen das Amt für
-Wald und Wild als Bauherr zuständig ist;
+Wasserbau;
 h) * § 28 Abs. 1 Bst. e EG Waldgesetz betreffend Zusicherung von
 Kantonsbeiträgen an bauliche Massnahmen zum Schutz von Men­
 schen oder erheblichen Sachwerten vor Naturereignissen, sofern der
@@ -183,6 +182,10 @@ Inkrafttreten
 
 01.01.2018
 
+14.12.2018
+
+01.01.2019
+
 Element
 Erlass
 Ziff. 1 Abs.
@@ -212,6 +215,8 @@ Ziff. 1 Abs.
 1, m)
 Ziff. 1 Abs.
 1, n)
+Ziff. 1 Abs.
+1, g)
 
 Änderung
 Erstfassung
@@ -271,6 +276,10 @@ eingefügt
 
 GS 2017/082
 
+geändert
+
+GS 2018/064
+
 153.714
 
 Änderungstabelle ­ Nach Artikel
@@ -281,6 +290,7 @@ Ziff. 1 Abs. 1, a)
 Ziff. 1 Abs. 1, b)
 Ziff. 1 Abs. 1, e)
 Ziff. 1 Abs. 1, f)
+Ziff. 1 Abs. 1, g)
 Ziff. 1 Abs. 1, g)
 Ziff. 1 Abs. 1, h)
 Ziff. 1 Abs. 1, i)
@@ -299,6 +309,7 @@ Beschluss
 20.12.2017
 20.12.2017
 20.12.2017
+14.12.2018
 20.12.2017
 20.12.2017
 20.12.2017
@@ -316,6 +327,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -327,6 +339,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -350,6 +363,7 @@ GS 2017/082
 GS 2017/082
 GS 2017/082
 GS 2017/082
+GS 2018/064
 GS 2017/082
 GS 2017/082
 GS 2017/082
