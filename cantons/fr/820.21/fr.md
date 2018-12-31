@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.21"
 title: "Reglement über die sozialmedizinischen Leistungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.21/versions/5791/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.21/versions/5792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6682"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les prestations médico-sociales
 
 (RPMS)
 
-du 23.01.2018 (version entrée en vigueur le 01.01.2018)
+du 23.01.2018 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -217,9 +217,11 @@ Arrête:
 
 <sup>2</sup> Le coût des prestations de soins fournies à domicile est déterminé par la législation d'application relative au nouveau régime de financement des soins.
 
-###### Art. 25 Soins et accompagnement en EMS (art. 14 al. 2 let. a et b et al. 3 LPMS)[^1]
+###### Art. 25 Soins et accompagnement en EMS (art. 14 al. 2 let. a et b et al. 3 LPMS)
 
 <sup>1</sup> Le coût des prestations de soins et des prestations d'accompagnement fournies en EMS correspond aux charges du personnel de soins et d'accompagnement liées à la dotation définie par le Conseil d'Etat, additionnées des autres charges de soins fixées par la Direction.
+
+<sup>2</sup> Les prix des soins et de l'accompagnement sont fixés de manière forfaitaire sur la base des budgets des EMS.
 
 <sup>3</sup> La différence entre le prix facturé et le coût des soins et de l'accompagnement subventionné fait l'objet d'un correctif annuel.
 
@@ -402,11 +404,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.01.2018 | Acte | acte de base | 01.01.2018 | 2018_006 |
+| 23.01.2018 | Art. 25 al. 2 | introduit | 01.01.2019 | 2018_006 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.01.2018 | 01.01.2018 | 2018_006 |
-
-[^1]: Entrée en vigueur de l'art. 25 al. 2: 1<sup>er</sup> janvier 2019 (cf. art. 46).
+| Art. 25 al. 2 | introduit | 23.01.2018 | 01.01.2019 | 2018_006 |
