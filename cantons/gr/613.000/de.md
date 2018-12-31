@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/44009/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/44011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Polizeigesetz des Kantons Graubünden (PolG)
-Vom 20. Oktober 2004 (Stand 1. Juli 2018)
+Vom 20. Oktober 2004 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 79 der Kantonsverfassung1),
@@ -56,27 +56,35 @@ Seite 859
 
 613.000
 e)
-f)
-g)
-h)
 
 Sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder anderweitig in Not sind;
+f)
 Sie stellt die Einsatzleitung sicher, wenn ein Unfall oder Notfallereignis den
 Einsatz von Polizei, Feuerwehr und weiteren Organisationen erfordert;
-Sie gewährt polizeiliche Unterstützung bei Grossanlässen;
+g) * Sie gewährt polizeiliche Unterstützung bei Grossanlässen; sie kann die Einsatzleitung übernehmen;
+h)
 Sie erfüllt andere ihr durch die Gesetzgebung übertragene Aufgaben.
-
 Art. 3
 
 Gemeinden
 1. Aufgaben *
 1
-Die Gemeinden erfüllen die ihr durch die Gesetzgebung übertragenen polizeilichen
-Aufgaben. Sie können für die Aufgaben, die Ausbildung und Ausrüstung der
-Gemeindepolizei eigene Vorschriften erlassen.
+Die Gemeinden erfüllen auf ihrem Gebiet diejenigen polizeilichen Aufgaben, für
+die nicht der Kanton zuständig ist. *
+1bis
+Sie sind insbesondere zuständig für: *
+a)
+die Aufrechterhaltung von Ruhe, Ordnung und Sicherheit;
+b)
+die Überwachung des ruhenden Verkehrs;
+c)
+die Erfüllung weiterer ihnen durch die Gesetzgebung übertragener polizeilicher Aufgaben.
+1ter
+Zur Aufrechterhaltung von Ruhe, Ordnung und Sicherheit können polizeilich ausgebildete Gemeindeorgane eine Person anhalten. Die weiteren Massnahmen dieses
+Gesetzes stehen den Gemeinden nicht zu. *
 2
-Erfüllt die Gemeindepolizei ihre Aufgaben in Uniform oder bewaffnet, ist eine
-angemessene polizeiliche Ausbildung erforderlich.
+Die Gemeinden können für die Aufgaben, die Ausbildung und die Ausrüstung der
+Gemeindepolizei eigene Vorschriften erlassen. Erfüllt die Gemeindepolizei ihre Aufgaben in Uniform oder bewaffnet, ist eine angemessene polizeiliche Ausbildung erforderlich. *
 Art. 3a *
 2. Benützung des öffentlichen Grundes
 1
@@ -86,7 +94,7 @@ Die Gemeinden sind verpflichtet, vor Erteilung einer Bewilligung mit der Kantons
 3
 Die Bewilligung kann mit Bedingungen und Auflagen versehen werden.
 Art. 4
-Zusammenarbeit mit Bund, Kantonen und Ausland
+Zusammenarbeit mit Bund, Kantonen, Ausland und Gemeinden *
 1
 Die Regierung ist befugt, mit dem Bund und den Kantonen sowie dem benachbarten Ausland Verwaltungsvereinbarungen über die polizeiliche Zusammenarbeit zu
 schliessen.
@@ -97,23 +105,25 @@ nicht zu erfüllen vermag.
 3
 Sie kann auf Ersuchen des Bundes, der Kantone oder des benachbarten Auslandes
 polizeiliche Unterstützung gewähren.
+
+2
+
+613.000
 4
+
 Sie kann die Kompetenzen von Absatz 2 und 3 an die Polizeikommandantin oder
 den Polizeikommandanten delegieren.
 5
 Die Kantonspolizei arbeitet mit den Polizeiorganen und Sicherheitsbehörden der
 Kantone, des Bundes und des Auslandes unmittelbar zusammen.
+6
+Die Kantonspolizei und die Gemeinden arbeiten zusammen. *
 Art. 5
-Zusammenarbeit mit den Gemeinden
+Aufgabenübertragung *
 1
 Die Kantonspolizei kann bei ordnungs- und sicherheitspolizeilichen Aufgaben unter Ersatz der Kosten die Mithilfe der Gemeindepolizeiorgane auf ihrem Territorium
 verlangen.
-
 2
-
-613.000
-2
-
 Eine Gemeinde kann die Kantonspolizei unter Ersatz der Kosten um Unterstützung
 ersuchen, wenn sie ihre polizeilichen Aufgaben nicht mehr oder nicht rechtzeitig erfüllen kann. Artikel 4 Absätze 3 und 4 gelten sinngemäss.
 3
@@ -124,6 +134,16 @@ vertraglich regeln.
 Sie kann mit einer Gemeinde die Übertragung von Aufgaben der Kantonspolizei an
 die Gemeindepolizei gegen Entschädigung vertraglich vereinbaren, soweit dies sachlich sinnvoll erscheint und die organisatorischen und personellen Voraussetzungen
 erfüllt sind.
+Art. 5a *
+Ersatzvornahme
+1
+Erfüllt eine Gemeinde eine ihr obliegende sicherheitspolizeiliche Aufgabe nicht,
+kann die Kantonspolizei diese Aufgabe anstelle der Gemeinde erfüllen.
+2
+Sofern keine Gefahr in Verzug ist, droht die Kantonspolizei der säumigen Gemeinde die Ersatzvornahme unter Einräumung einer angemessenen Frist an.
+3
+Die der Kantonspolizei durch die Ersatzvornahme entstandenen Kosten trägt die
+säumige Gemeinde.
 
 2. Grundsätze des polizeilichen Handelns
 Art. 6
@@ -138,6 +158,10 @@ beeinträchtigen.
 3
 Eine Massnahme darf nicht zu einem Nachteil führen, der zum angestrebten Erfolg
 in einem erkennbaren Missverhältnis steht.
+
+3
+
+613.000
 Art. 7
 Polizeiliche Generalklausel
 1
@@ -159,9 +183,7 @@ b)
 Massnahmen gegen Störende nicht rechtzeitig möglich oder nicht Erfolg ver sprechend sind und
 c)
 es den betroffenen Personen zumutbar ist.
-3
 
-613.000
 3. Polizeiliche Massnahmen
 Art. 9
 Anhaltung, Identitätsfeststellung
@@ -184,7 +206,11 @@ Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen
 2
 Sie kann Personen unter Hinweis auf den Gegenstand für Befragungen vorladen.
 Der Gegenstand der Befragung ist auf der Vorladung anzugeben.
+4
+
+613.000
 3
+
 Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge, kann
 die Kantonspolizei sie nach vorgängigem schriftlichen Hinweis vorführen.
 Art. 11
@@ -207,10 +233,6 @@ die sich in Auslieferungshaft befindet oder gegen die ein Einreiseverbot besteht
 Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale,
 Messungen, fotografische Aufnahmen, Handschriften- und Stimmproben sowie
 DNA-Proben nach den Vorschriften des Bundes.
-
-4
-
-613.000
 Art. 12
 Wegweisung und Fernhaltung
 1
@@ -240,13 +262,20 @@ sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
 Massnahme entzieht;
 d)
 sie vermisst wird;
+
+5
+
+613.000
 e)
+
 begründeter Verdacht besteht, sie werde ein schweres Verbrechen begehen
 oder bereite ein solches vor;
 f)
 ihr amtliche Dokumente zugestellt werden müssen.
 2
 Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
+3
+Personen und Sachen können zwecks verdeckter Registrierung im Sinne von Artikel 33 und Artikel 34 der Bundesverordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro1) ausgeschrieben werden. *
 Art. 14 *
 Zuführung Minderjähriger
 1
@@ -269,11 +298,7 @@ sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
 Massnahme durch Flucht entzogen hat oder entziehen will;
 d)
 dies zur Sicherstellung des Vollzugs einer durch die zuständige Behörde ange ordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist.
-5
-
-613.000
 2
-
 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
 Kenntnis zu setzen, und es ist ihr, sofern die Umstände es erlauben, die Gelegenheit
 zu geben, eine Person ihres Vertrauens zu benachrichtigen.
@@ -284,12 +309,22 @@ Art. 16 *
 Eingreifen bei häuslicher Gewalt
 1
 Die Kantonspolizei kann die sofortige Ausweisung gemäss Artikel 28b Absatz 4
-ZGB für längstens zehn Tage verfügen. Die Verfügung ist mit einer Rechtsmittelbelehrung zu versehen und: *
+ZGB2) für längstens 14 Tage verfügen. Die Verfügung ist mit einer Rechtsmittelbelehrung zu versehen und: *
 a)
 der ausgewiesenen Person und dem Opfer spätestens nach dem Einschreiten
 schriftlich abzugeben;
+
+1)
+2)
+
+6
+
+SR 362.0
+SR 210
+
+613.000
 b) * der Einzelrichterin oder dem Einzelrichter am Regionalgericht und, sofern
-Kinder betroffen sind, der Kindesschutzbehörde innert 24 Stunden zu übermitteln;
+Minderjährige betroffen sind oder Massnahmen des Kindes- und Erwachsenenschutzes in Betracht kommen, der Kindes- und Erwachsenenschutzbehörde innert 24 Stunden zu übermitteln;
 c)
 der Beratungsstelle für Gewalt ausübende Personen mit allenfalls weiteren
 notwendigen Unterlagen zu übermitteln.
@@ -322,9 +357,6 @@ der Identität erforderlich ist.
 2
 Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei
 denn, die Massnahme ertrage keinen Aufschub.
-6
-
-613.000
 Art. 18
 Durchsuchen von Sachen
 1
@@ -336,7 +368,12 @@ Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
 festgehalten wird oder die in Gewahrsam zu nehmen ist;
 c)
 Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustellen ist.
+
+7
+
+613.000
 2
+
 Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, welche
 die Sachherrschaft ausübt. Erfolgt die Massnahme in Abwesenheit dieser Person,
 wird ein Protokoll erstellt.
@@ -378,22 +415,177 @@ Kantonspolizei die Sachen an die berechtigte Person herauszugeben.
 Werden diese Sachen trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt
 niemand Anspruch auf die Sachen oder sind sie schneller Wertverminderung ausgesetzt, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet
 werden.
+Art. 21a *
 
-7
+Präventive Überwachungsmassnahmen
+1. Allgemeine Bestimmungen
+1
+Zur Abwehr erheblicher Gefahren sowie zur Erkennung und Verhinderung von
+Straftaten kann die Kantonspolizei nach dem Grundsatz der Verhältnismässigkeit bereits vor der Aufnahme von gerichtspolizeilichen Ermittlungen den Einsatz anordnen
+von:
+a)
+präventiven Observationen;
+b)
+präventiven verdeckten Fahndungen;
+
+8
 
 613.000
-Art. 22
-Einsatz technischer Mittel
-1
-Zur Abwehr erheblicher Gefahren kann die Kantonspolizei nach dem Grundsatz
-der Verhältnismässigkeit zur Erfüllung ihrer Aufgaben technische Mittel einsetzen
-und den Geheimbereich tangieren.
+c)
+
+verdeckten Vorermittlungen, soweit es um die Erkennung und Verhinderung
+von Straftaten im Sinne von Artikel 286 Absatz 2 der Strafprozessordnung
+geht;
+d)
+präventiven technischen Überwachungsgeräten, soweit es um die Erkennung
+und Verhinderung von Straftaten im Sinne von Artikel 269 Absatz 2 der Strafprozessordnung geht.
 2
-Sofern keine spezialgesetzlichen Vorschriften bestehen, stellt die Kantonspolizei
-beim kantonalen Zwangsmassnahmengericht Antrag auf Genehmigung eines Eingriffs in den Geheimbereich. *
+Die Kantonspolizei teilt der von einer präventiven Überwachungsmassnahme direkt betroffenen Person den Grund, die Art und die Dauer der Massnahme mit, sobald der mit der Massnahme verfolgte Zweck es zulässt.
 3
-Die Kantonspolizei kann Teilnehmerinnen und Teilnehmer öffentlicher Veranstaltungen und im Strassenverkehr zur Identifikation bildmässig aufnehmen, sofern die
-konkrete Gefahr besteht, dass Straftaten begangen werden.
+Die Mitteilung gemäss Absatz 2 unterbleibt, wenn dies zum Schutz überwiegender
+öffentlicher oder privater Interessen notwendig ist. Vorbehalten ist die Zustimmung
+des kantonalen Zwangsmassnahmengerichts in den Fällen von Artikel 21a Absatz 1 Litera c und Litera d.
+4
+Der Entscheid über die Mitteilung wird der Staatsanwaltschaft überlassen, wenn
+die Erkenntnisse aus den präventiven Überwachungsmassnahmen zur Eröffnung eines Strafverfahrens geführt haben.
+5
+Soweit dieses Gesetz auf die Bestimmungen der Strafprozessordnung über die ge heimen Überwachungsmassnahmen verweist, kommen der Polizeikommandantin
+oder dem Polizeikommandanten die Aufgaben und Befugnisse der Staatsanwaltschaft zu.
+Art. 21b *
+2. Präventive Observation
+1
+Eine präventive Observation liegt vor, wenn Personen und Sachen an allgemein zugänglichen Orten verdeckt beobachtet und dabei Bild- oder Tonaufzeichnungen gemacht werden. Zu diesem Zweck können technische Instrumente zur Standortermitt lung eingesetzt werden.
+2
+Präventive Observationen ordnet eine Polizeioffizierin oder ein Polizeioffizier an.
+3
+Dauern sie länger als einen Monat, entscheidet die Polizeikommandantin oder der
+Polizeikommandant über ihre Fortsetzung.
+Art. 21c *
+3. Präventive verdeckte Fahndung
+1
+Auf den Begriff der präventiven verdeckten Fahndung ist Artikel 298a der Strafprozessordnung sinngemäss anwendbar.
+2
+Präventive verdeckte Fahndungen ordnet eine Polizeioffizierin oder ein Polizeioffizier an.
+3
+Dauern sie länger als einen Monat, entscheidet die Polizeikommandantin oder der
+Polizeikommandant über ihre Fortsetzung.
+4
+Auf die Durchführung sind Artikel 298c und Artikel 298d Absätze 1 und 3 der
+Strafprozessordnung sinngemäss anwendbar.
+
+9
+
+613.000
+Art. 21d *
+4. Verdeckte Vorermittlung
+1
+Auf den Begriff der verdeckten Vorermittlung ist Artikel 285a der Strafprozessordnung sinngemäss anwendbar.
+2
+Die Einsätze von verdeckten Ermittlerinnen und Ermittlern ordnet die Polizeikommandantin oder der Polizeikommandant an.
+3
+Die Anordnung bedarf der Genehmigung durch das kantonale Zwangsmassnahmengericht. Auf das Genehmigungsverfahren ist Artikel 289 der Strafprozessordnung sinngemäss anwendbar.
+4
+Auf die Durchführung sind Artikel 287, Artikel 288 und die Artikel 290 bis 297 der
+Strafprozessordnung sinngemäss anwendbar.
+Art. 21e *
+5. Präventive technische Überwachung
+1
+Eine präventive technische Überwachung liegt vor, wenn zur Beobachtung, Abhörung oder Aufzeichnung von Vorgängen an nicht öffentlichen oder nicht allgemein
+zugänglichen Orten technische Überwachungsgeräte eingesetzt werden.
+2
+Die Einsätze präventiver technischer Überwachungsgeräte ordnet die Polizeikommandantin oder der Polizeikommandant an.
+3
+Die Anordnung bedarf der Genehmigung durch das kantonale Zwangsmassnahmengericht. Auf das Genehmigungsverfahren ist Artikel 274 der Strafprozessordnung sinngemäss anwendbar.
+4
+Auf die Durchführung sind die Artikel 275 bis 278 der Strafprozessordnung sinngemäss anwendbar.
+Art. 21f *
+Vorbereitende Legendierung
+1
+Die Polizeikommandantin oder der Polizeikommandant kann zur Vorbereitung einer verdeckten Vorermittlung nach Artikel 21a Absatz 1 Litera c dieses Gesetzes
+oder einer verdeckten Ermittlung nach Artikel 286 der Strafprozessordnung Ermittlerinnen oder Ermittler und ihre Führungspersonen mit einer Legende ausstatten, die
+ihre wahre Identität verschleiert.
+2
+Zum Aufbau oder zur Aufrechterhaltung der Legende können Urkunden hergestellt
+oder verändert werden.
+3
+Von der Legende darf erst Gebrauch gemacht werden, wenn die Genehmigung für
+den Einsatz nach Artikel 21d Absatz 3 dieses Gesetzes oder nach Artikel 289 der
+Strafprozessordnung vorliegt.
+Art. 21g *
+Informantinnen und Informanten, Vertrauenspersonen
+1
+Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben Informantinnen und Informanten oder Vertrauenspersonen einsetzen. Sie kann ihnen Vertraulichkeit zusichern
+und sie angemessen entschädigen.
+2
+Informantinnen oder Informanten geben der Kantonspolizei aus eigenem Antrieb
+Informationen weiter.
+10
+
+613.000
+3
+
+Vertrauenspersonen beschaffen auf Anordnung der Kantonspolizei Informationen.
+
+Art. 22 *
+
+…
+
+Art. 22a *
+Verdeckte Überwachung allgemein zugänglicher Orte
+1
+Sofern die konkrete Gefahr besteht, dass Straftaten begangen werden, kann die
+Kantonspolizei allgemein zugängliche Orte verdeckt überwachen und Personendaten
+bild- und tonmässig aufzeichnen.
+2
+Zur Personen- und Sachfahndung ist der automatisierte Abgleich mit Datenbanken
+zulässig.
+3
+Aufgezeichnete Personendaten sind nach 30 Tagen zu löschen, soweit sie nicht in
+einem Strafverfahren oder zur Gefahrenabwehr benötigt werden.
+4
+Die verdeckte Überwachung allgemein zugänglicher Orte ordnet die Polizeikommandantin oder der Polizeikommandant an.
+Art. 22b *
+Verkehrsüberwachung
+1
+Die Kantonspolizei kann im Strassenverkehr Kontrollschilder von Fahrzeugen automatisiert aufzeichnen und mit Datenbanken abgleichen.
+2
+Der automatisierte Datenabgleich ist zulässig:
+a)
+mit polizeilichen Personen- und Sachfahndungsregistern;
+b)
+mit Listen von Kontrollschildern von Fahrzeugen, deren Halterinnen und Haltern der Führerausweis entzogen oder verweigert worden ist; und
+c)
+mit Fahndungsaufträgen der Kantonspolizei.
+3
+Automatisch erfasste Daten sind in Fällen ohne Übereinstimmung mit einer Datenbank sofort zu löschen. Andernfalls sind sie gemäss den Bestimmungen des Verwaltungs- oder Strafverfahrens zu löschen.
+Art. 22c *
+Einsatzbezogene Informationsbeschaffung und Überwachung
+1
+Die Kantonspolizei kann bei polizeilichen Einsätzen mobile Übermittlungs- und
+Aufzeichnungsgeräte zur bild- und tonmässigen Informationsbeschaffung einsetzen,
+um ihre Angehörigen sowie Dritte vor einer erheblichen Gefahr zu schützen.
+2
+Sie kann allgemein zugängliche Orte mit körpernah getragenen Bild- und Tonaufzeichnungsgeräten überwachen, um Straftaten zu verhindern.
+3
+Werden Personendaten erhoben, richtet sich ihre Bearbeitung nach Artikel 22a.
+Art. 22d *
+Überwachung des Post- und Fernmeldeverkehrs
+1
+Die Kantonspolizei ordnet die Überwachung des Post- und Fernmeldeverkehrs für
+eine Notsuche und für die Fahndung nach verurteilten Personen nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs 1) an.
+1)
+
+SR 780.1
+
+11
+
+613.000
+2
+
+Die Einzelrichterin oder der Einzelrichter des kantonalen Zwangsmassnahmenge richts genehmigt diese Anordnung und trifft die für die Wahrung des Berufsgeheimnisses erforderlichen Massnahmen.
+3
+Richterliche Entscheide können mit Beschwerde beim Kantonsgericht angefochten
+werden. Für das Verfahren gelten die Bestimmungen über die strafrechtliche Beschwerde sinngemäss.
 
 4. Polizeilicher Zwang
 Art. 23
@@ -430,12 +622,7 @@ Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen
 versuchen;
 d)
 zur Befreiung von Geiseln;
-
-8
-
-613.000
 e)
-
 zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder
 schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres
 Schadenpotentials eine besondere Gefahr darstellen.
@@ -443,6 +630,9 @@ Schadenpotentials eine besondere Gefahr darstellen.
 Dem Einsatz einer Schusswaffe hat eine deutliche Warnung voranzugehen, wenn
 dies die Umstände zulassen.
 
+12
+
+613.000
 5. Orientierung der Öffentlichkeit
 Art. 26
 Information
@@ -450,18 +640,34 @@ Information
 Die Kantonspolizei informiert die Öffentlichkeit über Ereignisse, die von öffentli chem Interesse sind, soweit keine übergeordneten Interessen entgegenstehen.
 2
 Die Information über Strafverfahren richtet sich nach der Strafprozessordnung. *
+Art. 26a *
+Ausnahme vom Öffentlichkeitsprinzip
+1
+Das kantonale Öffentlichkeitsgesetz gilt nicht für den Zugang zu amtlichen Dokumenten der Kantonspolizei, die Rückschlüsse auf ihre Mittel, Fähigkeiten und Dispositionen zulassen.
 
 6. Bearbeiten von Personendaten
 Art. 27
 Datenbearbeitung
 1
 Zur Erfüllung ihrer gesetzlichen Aufgaben darf die Kantonspolizei Daten bearbeiten und geeignete Datenbearbeitungssysteme betreiben.
+1bis
+Die Datenbearbeitung umfasst auch die besonders schützenswerten Personendaten und Persönlichkeitsprofile. *
 2
-Vorbehältlich spezieller Normen dürfen Personendaten nur solange aufbewahrt
-werden, als dies notwendig ist.
+…*
 3
 Daten, welche im Zusammenhang mit den gerichtspolizeilichen Aufgaben stehen,
 sind von den übrigen Daten getrennt zu bearbeiten.
+Art. 27a *
+Datenbeschaffung
+1
+Die Kantonspolizei kann zur Erfüllung ihres gesetzlichen Auftrags Informationen
+und Daten aus öffentlich zugänglichen, privaten und amtlichen Quellen erheben und
+entgegennehmen.
+2
+Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
+3
+Öffentliche Organe oder Behörden sowie Private geben der Kantonspolizei Daten
+bekannt, soweit dies zur Erfüllung der polizeilichen Aufgabe notwendig ist. Sie kön nen ihr die Daten im Abrufverfahren zugänglich machen.
 Art. 28
 Daten über gewaltbereite Personen
 1
@@ -469,18 +675,37 @@ Die Kantonspolizei ist ermächtigt, Daten über gewaltbereite Personen zu bearbe
 2
 Behörden, Ämter und Einzelpersonen sind berechtigt, der Kantonspolizei über
 gewaltbereite Personen Meldung zu erstatten und Auskünfte zu erteilen.
+
+13
+
+613.000
 Art. 29
-Datenübermittlung
+Datenbekanntgabe *
 1
-Die Kantonspolizei kann Personendaten an Dritte weiterleiten, soweit dies gesetzlich vorgesehen oder unerlässlich ist für
+Die Kantonspolizei kann Daten an Dritte weiterleiten, soweit dies gesetzlich vorge sehen oder unerlässlich ist für: *
 a)
 die Erfüllung polizeilicher Aufgaben oder
 b)
 die Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung.
-
-9
-
-613.000
+2
+Die Datenbekanntgabe gegenüber anderen kantonalen sowie den eidgenössischen
+Polizei- und Strafverfolgungsbehörden kann auch automatisiert erfolgen. *
+3
+Die Kantonspolizei kann Gemeinden Zugriff auf polizeiliche Datenbestände
+gewähren, soweit dies für die Erfüllung von delegierten polizeilichen Aufgaben notwendig ist. *
+Art. 29a *
+Datenvernichtung
+1
+Die Daten sind innerhalb von fünf Jahren zu vernichten.
+2
+Sie werden nicht vernichtet, wenn:
+a)
+die Gesetzgebung etwas anderes bestimmt;
+b)
+eine längere Aufbewahrungsdauer im Interesse der Betroffenen liegt; oder
+c)
+überwiegende gerichts- oder sicherheitspolizeiliche Interessen eine längere
+Aufbewahrungsdauer erfordern.
 Art. 30
 Einzelheiten
 1
@@ -500,7 +725,15 @@ Art. 32
 Personalrecht
 1
 Soweit dieses Gesetz und die dazugehörigen Ausführungsbestimmungen 1) keine besonderen Bestimmungen enthalten, gilt für Polizistinnen und Polizisten das kantona le Personalrecht.
+1)
+
+14
+
+BR 613.100
+
+613.000
 2
+
 Für Polizistinnen und Polizisten besteht eine Wohnsitz- und Versetzungspflicht.
 Die Regierung regelt die Einzelheiten und Ausnahmen.
 3
@@ -521,15 +754,7 @@ muss sich von demjenigen der Kantons- und Gemeindepolizei deutlich unterscheiden
 2
 Die Aufgabenübertragung ist mit den damit verbundenen Rechten und Pflichten in
 einem öffentlich-rechtlichen Vertrag zu regeln.
-1)
-
-10
-
-BR 613.100
-
-613.000
 3
-
 Die Gemeinden melden der Kantonspolizei die Übertragung polizeilicher Aufga ben an Dritte.
 
 9. Kosten- und Schadenersatz
@@ -548,7 +773,12 @@ Schadenersatz
 1
 Kanton und Gemeinden haften nach den Grundsätzen des Verantwortlichkeitsgesetzes für Schäden, welche die Polizeiorgane in Ausübung ihrer amtlichen Tätigkeit
 verursachen.
+
+15
+
+613.000
 2
+
 Der Kanton oder die Gemeinden ersetzen Personen, die den Polizeiorganen bei der
 Erfüllung ihrer Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung erleiden.
 3
@@ -574,12 +804,7 @@ wird mit Busse bestraft, wer:
 a)
 Diebeswerkzeug in Gewahrsam hat oder von einer anderen Person verwahren
 lässt;
-
-11
-
-613.000
 b)
-
 Diebeswerkzeug einer anderen Person überlässt, obwohl sie oder er weiss
 oder damit rechnen muss, dass das Werkzeug zur Verwendung bei Diebstahl,
 Raub oder Tötung bestimmt ist.
@@ -601,6 +826,10 @@ Ungehorsam gegen die Polizei
 1
 Wer vorsätzlich der Anordnung oder Aufforderung nicht nachkommt, die eine Polizistin oder ein Polizist innerhalb ihrer oder seiner Befugnisse erlässt, wird mit Busse
 bestraft.
+
+16
+
+613.000
 Art. 36e *
 Auskunftsverweigerung
 1
@@ -620,10 +849,6 @@ Art. 36g *
 Unanständiges Benehmen, Ruhestörung
 1
 Wer öffentlich Sitte und Anstand in grober Weise verletzt oder unnötigen Lärm verursacht, wird mit Busse bestraft.
-
-12
-
-613.000
 Art. 36h *
 Verunreinigung fremden Eigentums
 1
@@ -639,12 +864,22 @@ vornimmt, um ein wirkliches oder vermeintliches Recht durchzusetzen, wird auf An
 Art. 36j *
 Betteln
 1
-Wer aus Arbeitsscheu oder Liederlichkeit bettelt oder Kinder oder Personen, die
-von ihr oder ihm abhängig sind, zum Betteln anhält, wird mit Busse bestraft.
+Wer durch aufdringliches Betteln Personen belästigt oder Kinder oder Personen,
+die von ihr oder ihm abhängig sind, zum Betteln anhält, wird mit Busse bestraft. *
 Art. 36k *
 Ordnungsbussenverfahren
 1
-Verstösse gegen Artikel 36c, 36g, 36h und 36j können von den Gemeinden im Ordnungsbussenverfahren geahndet werden.
+Die Gemeinden sind auf ihrem Gebiet befugt, Verstösse gegen Artikel 36c, Artikel 36g, Artikel 36h und Artikel 36j mit Busse bis 10 000 Franken zu ahnden. *
+2
+Die Widerhandlungen können im Ordnungsbussenverfahren nach kantonalem
+Recht geahndet werden. *
+1)
+
+SR 311.0
+
+17
+
+613.000
 Art. 36l *
 
 Hanfanbau
@@ -675,13 +910,7 @@ Art. 36n *
 1
 Personen, die der Meldepflicht gemäss Artikel 36l nicht nachkommen, werden mit
 einer Busse bis zu 10 000 Franken bestraft.
-1)
 
-SR 311.0
-
-13
-
-613.000
 11. Schlussbestimmungen *
 Art. 37
 
@@ -702,12 +931,11 @@ Referendum und In-Kraft-Treten
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 3) dieses Gesetzes.
-
 1)
 2)
 3)
 
-14
+18
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 BR 613.100
@@ -747,6 +975,38 @@ Beschluss
 02.09.2016
 17.10.2017
 17.10.2017
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
 
 Inkrafttreten
 01.07.2005
@@ -778,6 +1038,38 @@ Inkrafttreten
 01.01.2018
 01.07.2018
 01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -809,6 +1101,38 @@ Art. 36m
 Art. 36n
 Art. 3
 Art. 3a
+Art. 2 Abs. 1, g)
+Art. 3 Abs. 1
+Art. 3 Abs. 1bis
+Art. 3 Abs. 1ter
+Art. 3 Abs. 2
+Art. 4
+Art. 4 Abs. 6
+Art. 5
+Art. 5a
+Art. 13 Abs. 3
+Art. 16 Abs. 1
+Art. 16 Abs. 1, b)
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Art. 21f
+Art. 21g
+Art. 22
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 26a
+Art. 27 Abs. 1bis
+Art. 27 Abs. 2
+Art. 27a
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
 
 Änderung
 Erstfassung
@@ -840,6 +1164,38 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2010, 2491
@@ -867,8 +1223,73 @@ AGS Fundstelle
 2017-023
 2018-002
 2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
 
-15
+19
+
+613.000
+Beschluss
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+
+20
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 29a
+Art. 36j Abs. 1
+Art. 36k Abs. 1
+Art. 36k Abs. 2
+
+Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+2018-023
+2018-023
+2018-023
+2018-023
 
 613.000
 
@@ -876,17 +1297,50 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 3
+Art. 2 Abs. 1, g)
 Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1bis
+Art. 3 Abs. 1ter
+Art. 3 Abs. 2
 Art. 3a
+Art. 4
+Art. 4 Abs. 6
+Art. 5
+Art. 5a
+Art. 13 Abs. 3
 Art. 14
 Art. 16
 Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1, b)
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 2
 Art. 16 Abs. 2
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Art. 21f
+Art. 21g
+Art. 22
 Art. 22 Abs. 2
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
 Art. 26 Abs. 2
+Art. 26a
+Art. 27 Abs. 1bis
+Art. 27 Abs. 2
+Art. 27a
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29a
 Titel 10.
 Art. 36a
 Art. 36b
@@ -898,129 +1352,289 @@ Art. 36g
 Art. 36h
 Art. 36i
 Art. 36j
+Art. 36j Abs. 1
 Art. 36k
+Art. 36k Abs. 1
+Art. 36k Abs. 2
+
+Beschluss
+20.10.2004
+16.10.2010
+31.08.2018
+17.10.2017
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+17.10.2017
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+07.12.2011
+27.08.2009
+02.02.2016
+31.08.2018
+07.12.2011
+02.02.2016
+31.08.2018
+16.06.2010
+02.02.2016
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+16.06.2010
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+16.06.2010
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+31.08.2018
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+31.08.2018
+16.06.2010
+31.08.2018
+31.08.2018
+
+Inkrafttreten
+01.07.2005
+01.01.2011
+01.01.2019
+01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.01.2010
+01.01.2017
+01.01.2019
+01.01.2013
+01.01.2017
+01.01.2019
+01.01.2011
+01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+2010, 2407
+2018-023
+2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2016-001
+2018-023
+2016-001
+2018-023
+2010, 2491
+2016-001
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2010, 2407
+2018-023
+2018-023
+2018-023
+2018-023
+2010, 2407
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2010, 2407
+2018-023
+2010, 2407
+2018-023
+2018-023
+
+21
+
+613.000
+Element
 Art. 36l
 Art. 36m
 Art. 36n
 Titel 11.
 
-16
+22
 
 Beschluss
-20.10.2004
-16.10.2010
-17.10.2017
-17.10.2017
-07.12.2011
-27.08.2009
-02.02.2016
-07.12.2011
-02.02.2016
-16.06.2010
-02.02.2016
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
 02.09.2016
 02.09.2016
 02.09.2016
 16.06.2010
 
 Inkrafttreten
-01.07.2005
-01.01.2011
-01.07.2018
-01.07.2018
-01.01.2013
-01.01.2010
-01.01.2017
-01.01.2013
-01.01.2017
-01.01.2011
-01.01.2017
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2011
 
 Änderung
-Erstfassung
-geändert
-Titel geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
-2010, 2407
-2018-002
-2018-002
-2016-001
-2016-001
-2010, 2491
-2016-001
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
-2010, 2407
 2017-023
 2017-023
 2017-023
