@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1201/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1237/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das Baurecht
 
 (Baugesetz)
 
-vom 12.05.2003 (Stand 01.01.2018)
+vom 12.05.2003 (Stand 01.01.2019)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -139,15 +139,17 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 ###### Art. 11
 
-<sup>1</sup> Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Volkswirtschaft kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen) sowie zur Erstellung von Deponien (Deponiezonen) ausscheiden. \*
+<sup>1</sup> Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Volkswirtschaft kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen), zur Erstellung von Deponien (Deponiezonen) sowie zur Gewinnung von erneuerbaren Energien (Energiezonen) ausscheiden. \*
 
-<sup>2</sup> In kantonalen Nutzungszonen besteht Sondernutzungsplanpflicht. Die Sondernutzungspläne regeln in Abbauzonen mindestens den Abbau, die Erschliessung sowie die Grundzüge der Endgestaltung; in Deponiezonen enthalten sie mindestens Aussagen über den Deponietyp nach der technischen Verordnung über Abfälle[^8], das Deponie- oder Ablagerungsvolumen, die Etappierung, die Endgestaltung des Geländes sowie die Erschliessung.
+<sup>2</sup> In kantonalen Nutzungszonen besteht Sondernutzungsplanpflicht. Die Sondernutzungspläne regeln in Abbauzonen mindestens den Abbau, die Erschliessung sowie die Grundzüge der Endgestaltung; in Deponiezonen enthalten sie mindestens Aussagen über den Deponietyp nach der Abfallverordnung[^8], das Deponie- oder Ablagerungsvolumen, die Etappierung, die Endgestaltung des Geländes sowie die Erschliessung; in Energiezonen enthalten sie mindestens Aussagen über die Art, Lage und Dimensionierung der Anlagen, die Bau- und Installationsbereiche, die Erschliessung sowie die Mindestabstände. \*
 
 <sup>3</sup> In Abbauzonen sind der Abbau von Rohmaterialien wie Steinen, Kies, Lehm, Sand und dergleichen sowie die dafür notwendigen Bauten und Anlagen zulässig.
 
 <sup>4</sup> In Deponiezonen sind Deponien, Zwischenlager und dergleichen sowie die dafür notwendigen Bauten und Anlagen zulässig.
 
 <sup>5</sup> Recycling- und Brechanlagen sind in Deponie- und Abbauzonen nur mit einer zeitlichen Beschränkung zugelassen, welche sich an der Geltungsdauer der Betriebsbewilligung orientiert.
+
+<sup>6</sup> In Energiezonen sind die für die Gewinnung von erneuerbaren Energien notwendigen Bauten und Anlagen zulässig. \*
 
 ### (2.2.3.) III. Erlass und Änderung der kantonalen Pläne
 
@@ -187,7 +189,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 <sup>2</sup> Es beinhaltet allgemeine Bauvorschriften für das ganze Gemeindegebiet sowie spezielle Bau- und Nutzungsvorschriften für die einzelnen Zonen. Insbesondere werden Vorschriften erlassen über:
 
-- a) Art und Intensität der baulichen und betrieblichen Nutzung;
+- a) \* Art sowie minimale und maximale Intensität der baulichen und betrieblichen Nutzung;
 - b) Bauweise;
 - c) Bauhöhe und Geschosszahl;
 - d) Grenzabstände und Gebäudeabstände;
@@ -236,6 +238,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 - a) die längerfristige Abgrenzung und Nutzung des Baugebiets;
 - b) die darauf abgestimmte Ausgestaltung der Erschliessung, des Verkehrsnetzes, der Ver- und Entsorgungsanlagen;
+- b<sup>bis</sup>) \* die Innenentwicklungsstrategie;
 - c) die öffentlichen Bauten und Anlagen;
 - d) die Landwirtschaftsgebiete;
 - e) die Schutzgebiete und die schützenswerten Einzelobjekte;
@@ -267,20 +270,22 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 - g) Zone für öffentliche Bauten und Anlagen (OE);
 - h) Intensiverholungszonen (IE);
 - i) Grünzonen im Baugebiet (GRi);
-- j) Weilerzonen (WZ);
-- k) Verkehrsflächen (VF).
+- j) \* …
+- k) \* Verkehrsflächen im Baugebiet (VFi).
 
 <sup>2</sup> Durch den Zonenplan können folgende Arten von Nichtbauzonen ausgeschieden werden:
 
 - a) Landwirtschaftszonen (L);
 - b) Speziallandwirtschaftszonen (SL);
-- c) Übriges Gemeindegebiet (ÜG).
+- c) Übriges Gemeindegebiet (ÜG);
+- d) \* Weilerzonen (WZ);
+- e) \* Verkehrsflächen im Nichtbaugebiet (VFa).
 
 <sup>3</sup> Diese Grundnutzungszonen können durch folgende Zonenarten überlagert werden:
 
 - a) Schutzzonen der Gemeinde;
 - b) Zonen für Wintersport (WS);
-- c) Zonen mit Quartierplanpflicht;
+- c) \* Zonen mit Sondernutzungsplanpflicht;
 - d) Gefahrenzonen;
 - e) Grünzonen im Nichtbaugebiet (GRa).
 
@@ -357,21 +362,19 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>5</sup> Wo es der Zweck der Zone erfordert, sind weitergehende Schutzmassnahmen nach Art. 79 ff. zu erlassen. Werden Grünzonen zur Sicherung von Grundwasserschutzzonen und -arealen ausgeschieden, sind gleichzeitig die Schutzmassnahmen nach der Gesetzgebung über den Gewässerschutz zu treffen.
 
-<sup>6</sup> Die Zulässigkeit von Bauten und Anlagen in Grünzonen im Nichtbaugebiet richtet sich im Übrigen nach Art. 31 sowie nach Art. 24 ff. RPG.
+<sup>6</sup> Die Zulässigkeit von Bauten und Anlagen in Grünzonen im Nichtbaugebiet richtet sich im Übrigen nach Art. 31. \*
 
-###### Art. 29 Weilerzonen
-
-<sup>1</sup> Weilerzonen dienen der Erhaltung bestehender Kleinsiedlungen ausserhalb der übrigen Bauzonen. Sie lassen eine massvolle Entwicklung zu, sofern die Erschliessung und die Übernahme der Erschliessungskosten durch die Grundeigentümerinnen und Grundeigentümer gewährleistet sind. Sie umfassen vom Hauptsiedlungsgebiet klar abgetrennte Kleinsiedlungen, bestehend aus mindestens fünf bewohnten Gebäuden in enger räumlicher Beziehung.
-
-<sup>2</sup> Der kantonale Richtplan weist die möglichen Gebiete für Weilerzonen aus. Das Baureglement legt die zulässigen Nutzungen entsprechend den jeweiligen Bedürfnissen fest.
+###### Art. 29 \* …
 
 ###### Art. 30 Verkehrsflächen
 
-<sup>1</sup> Strassen, dazugehörige Trottoirs, Plätze, öffentliche Parkierungsanlagen, Bushaltestellen, Bahnanlagen mit Umladeeinrichtungen und Bahnstationen ohne Fremdnutzungen werden als Verkehrsflächen bezeichnet, sofern sie als separate Grundstücke ausgeschieden sind.
+<sup>1</sup> Strassen, dazugehörige Trottoirs, Plätze, öffentliche Parkierungsanlagen, Bushaltestellen, Bahnanlagen mit Umladeeinrichtungen und Bahnstationen ohne Fremdnutzungen werden als Verkehrsflächen bezeichnet. \*
 
 <sup>2</sup> Innerhalb der Bauzonen gelegene oder längs an Bauzonen angrenzende Verkehrsflächen zählen zum Baugebiet. Bauten und Anlagen sind zulässig, soweit sie der Strassenraumgestaltung oder -nutzung dienen. Das Über- oder Unterbauen von Verkehrsanlagen bedarf der Zustimmung der zuständigen Strassenbaubehörde. Die Bewilligung kann mit einem Mehrwertrevers verbunden werden. Die Bestandesgarantie von Art. 94 findet Anwendung.
 
 <sup>3</sup> Der Regierungsrat regelt die Anrechenbarkeit von Verkehrsflächen in Zusammenhang mit der Ausnützungsberechnung auf dem Verordnungswege.
+
+<sup>4</sup> Die Zulässigkeit von Bauten und Anlagen auf Verkehrsflächen im Nichtbaugebiet richtet sich im Übrigen nach Art. 31. \*
 
 ###### Art. 31 Landwirtschaftszonen
 
@@ -379,7 +382,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Als Landwirtschaftszonen sind Gebiete auszuscheiden, die sich für die landwirtschaftliche Bewirtschaftung oder den produzierenden Gartenbau eignen und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft benötigt werden oder im Gesamtinteresse landwirtschaftlich bewirtschaftet werden sollen.
 
-<sup>3</sup> Die Zulässigkeit von Bauten und Anlagen richtet sich nach Art. 16a RPG.
+<sup>3</sup> Die Zulässigkeit von Bauten und Anlagen richtet sich nach der Bundesgesetzgebung[^11]. \*
 
 ###### Art. 32 Speziallandwirtschaftszonen
 
@@ -409,8 +412,18 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Bauten und Anlagen sind zulässig, wenn
 
-- a) die Voraussetzungen nach Art. 31 oder nach Art. 24 ff. RPG erfüllt sind und
+- a) \* die Voraussetzungen nach Art. 31 erfüllt sind und
 - b) eine spätere bauliche Entwicklung der Gemeinde nicht beeinträchtigt wird.
+
+###### Art. 33a \* Weilerzonen
+
+<sup>1</sup> Weilerzonen dienen der Erhaltung der traditionell entstandenen Siedlungsstruktur und der massvollen Nutzung der bestehenden Bauvolumen[^12]. Sie umfassen vom Hauptsiedlungsgebiet klar abgetrennte Kleinsiedlungen, bestehend aus mindestens fünf bewohnten Gebäuden in enger räumlicher Beziehung.
+
+<sup>2</sup> In Weilerzonen können bestehende Gebäude zu Wohnzwecken oder zu mässig störenden Betrieben umgenutzt werden. Neubauten sind nicht zulässig. Sofern innerhalb des Volumens keine geeigneten Raumreserven vorhanden sind, können Erweiterungen im Umfang von maximal 30 % der bestehenden Bruttogeschossfläche zugelassen werden. Im Übrigen gilt Art. 31.
+
+<sup>3</sup> Der kantonale Richtplan weist die möglichen Gebiete für Weilerzonen aus.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
 ###### Art. 34 Zonen für Wintersport
 
@@ -418,15 +431,11 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Bauten und Anlagen sind zulässig, soweit sie dem Zweck der Zone nicht entgegen stehen.
 
-###### Art. 35 Zonen mit Quartierplanpflicht
+###### Art. 35 Zonen mit Sondernutzungsplanpflicht \*
 
-<sup>1</sup> Als Zone mit Quartierplanpflicht können zusammenhängende Teilgebiete ausgeschieden werden, deren Überbauung und Erschliessung der Landschaft oder Siedlung besonders angepasst werden sollen oder für die Ortsentwicklung besonders bedeutsam sind (z.B. Hanglagen, Kuppen, Ortskerne, grössere Neubaugebiete).
+<sup>1</sup> Als Zonen mit Sondernutzungsplanpflicht können zusammenhängende Teilgebiete ausgeschieden werden, deren Erschliessung, Überbauung oder Erneuerung für die Entwicklung der Gemeinde besonders bedeutsam sind. Die Gemeinde legt im Zonenplan den Zweck des Sondernutzungsplans fest. \*
 
-<sup>2</sup> Die Erstellung von Bauten und Anlagen in Zonen mit Quartierplanpflicht setzt einen rechtskräftigen Quartier- oder Gestaltungsplan voraus, welcher mindestens Angaben macht über:
-
-- a) die Erschliessung sowie die einzuhaltenden Abstände von Bauten zu Erschliessungsanlagen;
-- b) die Baubereiche und die Freiräume;
-- c) die Bauweise (offen oder geschlossen).
+<sup>2</sup> Die Erstellung von Bauten und Anlagen in Zonen mit Sondernutzungsplanpflicht setzt einen rechtskräftigen Sondernutzungsplan voraus. \*
 
 ###### Art. 36 Gefahrenzonen
 
@@ -438,23 +447,21 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 37 Allgemeines
 
-<sup>1</sup> Sondernutzungspläne regeln die Überbaubarkeit von Teilgebieten der Gemeinde in Ergänzung oder Verfeinerung der ortsplanerischen Grundordnung.
+<sup>1</sup> Sondernutzungspläne regeln die Erschliessung, die Überbauung oder die Erneuerung von zusammenhängenden Teilgebieten. \*
 
 <sup>2</sup> Als Sondernutzungspläne gelten:
 
 - a) Baulinienpläne;
-- b) Quartierpläne;
-- c) Gestaltungspläne.
+- b) \* Überbauungspläne;
+- c) \* Erneuerungspläne.
 
-<sup>3</sup> In Sondernutzungsplänen kann auch die Grenzbereinigung oder die Landumlegung vorgesehen werden.
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Sondernutzungspläne können Kostenregelungen, insbesondere über Perimeterbeiträge für Gemeinschaftsanlagen, beinhalten.
-
-<sup>5</sup> Werden Quartier- und Gestaltungspläne nicht innert zehn Jahren verwirklicht, so ordnet der Gemeinderat deren Überprüfung und, falls notwendig, eine Anpassung an geänderte Verhältnisse an. Der Gemeinderat kann eine Anpassung bestehender Quartier- und Gestaltungspläne verlangen oder selber durchführen, wenn sich die planerischen Voraussetzungen wesentlich geändert haben.
+<sup>5</sup> Sondernutzungspläne sind vom Gemeinderat nach zehn Jahren zu überprüfen und, falls notwendig, an geänderte Verhältnisse anzupassen. \*
 
 <sup>6</sup> Rechtskräftige Sondernutzungspläne können im Grundbuch angemerkt werden.
 
-###### Art. 38 Baulinien und Höhenangaben
+###### Art. 38 Baulinienplan \*
 
 <sup>1</sup> Durch den Baulinienplan wird die Erschliessung bestimmter Teilgebiete geregelt und ihre Überbaubarkeit mit Hilfe von Baulinien, Höhenangaben und Richtungspunkten begrenzt.
 
@@ -474,13 +481,13 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>5</sup> Zwischen Richtungspunkten kann dergestalt Raum freigehalten werden, dass eine möglichst direkte Verkehrsverbindung möglich ist.
 
-###### Art. 39 Zweck, Form und Inhalt des Quartierplans
+###### Art. 39 Überbauungsplan \*
 
-<sup>1</sup> Der Quartierplan regelt die Erschliessung und die besondere Bauweise eines Teilgebietes mit Sonderbauvorschriften.
+<sup>1</sup> Der Überbauungsplan regelt die Überbauung eines Teilgebiets mit Sonderbauvorschriften. \*
 
-<sup>2</sup> Der Quartierplan besteht aus einem Plan, allfälligen Beilagenplänen, den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele sowie die Schritte zur Realisierung der Sondernutzungsplanung auf. Art. 47 RPV gilt sinngemäss.
+<sup>2</sup> Der Überbauungsplan besteht aus einem Plan, allfälligen Beilageplänen, den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele und die Schritte zur Realisierung des Überbauungsplans auf. \*
 
-<sup>3</sup> Durch Sonderbauvorschriften können insbesondere geregelt werden:
+<sup>3</sup> Die Sonderbauvorschriften präzisieren die in der jeweiligen Zone geltenden Vorschriften. Durch Sonderbauvorschriften können insbesondere geregelt werden: \*
 
 - a) Bauweise (offen, geschlossen);
 - b) Anordnung und Gliederung der Bauten;
@@ -490,37 +497,42 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 - f) Ausstattung mit Gemeinschaftsanlagen, Parkplätzen und Kinderspielplätzen;
 - g) Anordnung, Gestaltung und Bepflanzung der Freiräume;
 - h) Freihaltung von Aussichtspunkten und -lagen;
-- i) Nutzungsintensität, soweit nicht in den Zonenvorschriften festgelegt.
+- i) \* Nutzungsintensität;
+- j) \* Versorgung und Entsorgung;
+- k) \* Landumlegung und Grenzbereinigung;
+- l) \* Kostenregelungen, insbesondere Perimeterbeiträge für Gemeinschaftsanlagen;
+- m) \* Festlegung gemeinsamer Energieversorgungsanlagen und Anschluss an Energieverteilnetze.
 
-<sup>4</sup> Der Quartierplan kann gemeinsame Zivilschutzräume und Gemeinschafts-Antennenanlagen sowie das Verbot von Einzelantennen vorsehen. Im Rahmen des wirtschaftlich Zumutbaren können ferner gemeinsame Energieversorgungsanlagen und der Anschluss an Energieverteilnetze vorgeschrieben werden. Die Baubewilligungsbehörde kann Ausnahmen im Einzelfall gewähren.
+<sup>4</sup> … \*
 
-###### Art. 40 Zweck, Form und Inhalt des Gestaltungsplans
+###### Art. 40 Erneuerungsplan \*
 
-<sup>1</sup> Der Gestaltungsplan bezweckt eine architektonisch besonders gute Gesamtüberbauung.
+<sup>1</sup> Der Erneuerungsplan regelt die Erneuerung eines weitgehend überbauten Teilgebiets mit Sonderbauvorschriften. Das betreffende Teilgebiet muss im Zonenplan als Zone mit Sondernutzungsplanpflicht zum Zweck der Erneuerung ausgeschieden sein. \*
 
-<sup>2</sup> Er besteht aus einem Plan, allfälligen Beilagenplänen, den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele sowie die Schritte zur Realisierung der Sondernutzungsplanung auf. Art. 47 RPV gilt sinngemäss.
+<sup>2</sup> Der Erneuerungsplan besteht aus einem Plan, allfälligen Beilageplänen, den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele und die Schritte zur Realisierung des Erneuerungsplans auf. \*
 
-<sup>3</sup> Er bestimmt die Überbauung einer oder mehrerer Parzellen bis ins projektmässige Detail; er kann insbesondere Anzahl, Art, Situation, äussere Abmessung und weitere Einzelheiten wie Fassadengestaltung, Freiraumgestaltung usw. der zu erstellenden Bauten und Anlagen festlegen.
+<sup>3</sup> Die Sonderbauvorschriften präzisieren die in der jeweiligen Zone geltenden Vorschriften. Der Inhalt der Sonderbauvorschriften richtet sich nach Art. 39 Abs. 3. \*
 
-###### Art. 41 Verhältnis von Quartier- und Gestaltungsplänen zur Zonenordnung
+###### Art. 41 Verhältnis der Sonderbauvorschriften zu den in der jeweiligen Zone geltenden Vorschriften \*
 
-<sup>1</sup> Die Sonderbauvorschriften dürfen dem Zweck der jeweiligen Zone nicht widersprechen. Im Übrigen sind einzelfallweise Abweichungen von den in der betroffenen Zone geltenden Bauvorschriften unter Beachtung der nachfolgenden Einschränkungen zulässig:
+<sup>1</sup> Die Sonderbauvorschriften dürfen dem Zweck der jeweiligen Zone nicht widersprechen. Abweichungen von den in der jeweiligen Zone geltenden Vorschriften sind unter Beachtung der nachfolgenden Einschränkungen zulässig: \*
 
-- a) Die Geschosszahl darf in der Regel höchstens um ein Vollgeschoss von der Nutzungsplanung abweichen.
-- b) Eine Mehrausnützung von bis zu 10 % kann gewährt werden, wenn mit dem Projekt in Bezug auf die architektonische Gestaltung, die Wohnhygiene sowie die Eingliederung in die bauliche und landschaftliche Umgebung gegenüber der zonengemässen Überbauung eine wesentliche Qualitätssteigerung verbunden ist.
+- a) \* Mittels Überbauungsplan darf bei der Geschosszahl höchstens um ein Vollgeschoss und bei der Intensität der Nutzung höchstens um 10 % abgewichen werden.
+- b) \* Mittels Erneuerungsplan darf bei der Geschosszahl höchstens um ein Vollgeschoss abgewichen werden.
 
-<sup>2</sup> Beide Abweichungen gemäss Abs. 1 dürfen nur gewährt werden, wenn
+<sup>2</sup> Abweichungen bei der Geschosszahl und bei der Intensität der Nutzung dürfen nur gewährt werden, wenn \*
 
-- a) die Anordnung und Gliederung der Bauten in der Planung enthalten sind und
-- b) die Grösse des Grundstückes die Abweichungen von der Regelbauordnung rechtfertigt und die Interessen der Nachbarn nicht erheblich beeinträchtigt werden.
+- a) \* die Anordnung und Gliederung der Bauten in der Planung enthalten sind,
+- b) \* die Grösse des Grundstückes die Abweichungen rechtfertigt und die Interessen der Nachbarn nicht erheblich beeinträchtigt werden und
+- c) \* in Bezug auf die architektonische Gestaltung, die Wohnhygiene sowie auf die Eingliederung in die bauliche und landschaftliche Umgebung eine wesentliche Qualitätssteigerung nachgewiesen ist.
+
+<sup>3</sup> Wird mittels Überbauungs- oder Erneuerungsplan bei der Geschosszahl oder bei der Intensität der Nutzung von den in der jeweiligen Zone geltenden Vorschriften abgewichen, so ist in der öffentlichen Auflage ausdrücklich darauf hinzuweisen. Die Abweichungen sind in geeigneter Weise mit Plänen oder Modellen darzustellen. Der Gemeinderat kann zusätzlich die Visierung anordnen. \*
 
 ###### Art. 42 Ausarbeitung der Sondernutzungspläne
 
 <sup>1</sup> Der Gemeinderat erarbeitet und erlässt Sondernutzungspläne von Amtes wegen oder auf Begehren der Mehrheit von Grundeigentümerinnen und Grundeigentümern, denen zugleich mehr als die Hälfte des einzubeziehenden Gebiets gehört.
 
-<sup>2</sup> Der Gestaltungsplan bedarf der schriftlichen Zustimmung von mindestens zwei Dritteln der betroffenen Grundeigentümerinnen und Grundeigentümer, denen auch mindestens zwei Drittel der einzubeziehenden Fläche gehören.
-
-<sup>3</sup> Verlangen Grundeigentümerinnen oder Grundeigentümer in quartierplanpflichtigen Nutzungszonen schriftlich einen Quartierplan, muss dieser in Übereinstimmung mit dem Erschliessungsprogramm innert angemessener Frist aufgelegt werden.
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Antragsberechtigte Grundeigentümerinnen oder Grundeigentümer können dem Gemeinderat eigene, unverbindliche Planentwürfe zur Beschlussfassung vorlegen. Sie haben den Gemeinderat vorgängig über die Inangriffnahme der Planung in Kenntnis zu setzen. Der Gemeinderat orientiert nach Absprache mit weiteren betroffenen Behörden über diejenigen Rahmenbedingungen, welche ihn im konkreten Fall bei der Prüfung des Plans leiten werden.
 
@@ -528,7 +540,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 43 Erlass des Gemeinderichtplans
 
-<sup>1</sup> Der Gemeinderichtplan wird vom Gemeinderat erlassen und bedarf der Genehmigung durch den Regierungsrat.
+<sup>1</sup> Der Gemeinderichtplan wird vom Gemeinderat erlassen und bedarf der Genehmigung durch den Regierungsrat. Er ist vorgängig dem Departement Bau und Volkswirtschaft zur Vorprüfung einzureichen. \*
 
 <sup>2</sup> Der Gemeinderat bestimmt nach vorliegender Genehmigung des Regierungsrates über den Zeitpunkt des gesamthaften Inkrafttretens des Gemeinderichtplans.
 
@@ -536,7 +548,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Der Gemeinderichtplan ist in der Regel 10 Jahre nach Inkrafttreten gesamthaft zu überprüfen und wenn nötig zu überarbeiten. Das Verfahren entspricht demjenigen zum Erlass des Plans.
 
-<sup>2</sup> Zur Vornahme von Einzelanpassungen als förmliche Planänderungen ist der Gemeinderat zuständig. Er teilt solche Anpassungen dem Departement Bau und Volkswirtschaft mit. \*
+<sup>2</sup> Zur Vornahme von Einzelanpassungen als förmliche Planänderungen ist der Gemeinderat zuständig. Solche Anpassungen sind dem Amt für Raum und Wald zur Vorprüfung einzureichen und bedürfen der Genehmigung des Departements Bau und Volkswirtschaft. \*
 
 <sup>3</sup> Änderungen, welche sich im Rahmen der bestehenden Richtplananweisungen bewegen, gelten als Fortschreibungen. Die damit verbundenen technischen Nachträge werden vom Gemeinderat vorgenommen. Diese Nachträge werden jährlich öffentlich bekannt gemacht.
 
@@ -550,6 +562,8 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Nutzungspläne und Zonenvorschriften des Baureglements sind während 30 Tagen öffentlich aufzulegen.
 
+<sup>1<sup>bis</sup></sup> Bei der Auflage von Sondernutzungsplänen sind die Grundeigentümerinnen und Grundeigentümer, deren Grundstücke im Plangebiet oder nicht mehr als 30 m vom Plangebiet entfernt liegen, schriftlich zu benachrichtigen. \*
+
 <sup>2</sup> Die Auflage ist öffentlich bekannt zu machen. Innerhalb der Auflagefrist können schriftliche Einsprachen mit bestimmten Begehren und begründet beim Gemeinderat eingereicht werden.
 
 <sup>3</sup> Die Legitimation zur Einsprache richtet sich nach Art. 111.
@@ -558,27 +572,29 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Erfüllt die Einsprache die formellen Voraussetzungen, so versucht der Gemeinderat, sich mit der Einsprecherin oder dem Einsprecher zu verständigen. Falls die Verständigung wesentliche Änderungen zur Folge hat, ist die öffentliche Auflage zu wiederholen.
 
-<sup>2</sup> Kann die Einsprache nicht gütlich erledigt werden, entscheidet der Gemeinderat darüber gleichzeitig mit seinem Beschluss zum Erlass des Plans bzw. des Reglements. Er eröffnet der Einsprecherin oder dem Einsprecher seinen begründeten Einspracheentscheid unter Einräumung einer Frist von 20 Tagen ab Erhalt des Einspracheentscheids, innert welcher beim Regierungsrat, respektive in Bezug auf Sondernutzungspläne beim Departement Bau und Volkswirtschaft, Rekurs angemeldet werden kann. \*
+<sup>2</sup> Kann die Einsprache nicht gütlich erledigt werden, entscheidet der Gemeinderat darüber gleichzeitig mit seinem Beschluss zum Erlass des Nutzungsplans bzw. der Zonenvorschriften des Baureglements. Er eröffnet der Einsprecherin oder dem Einsprecher seinen begründeten Einspracheentscheid unter Einräumung einer Frist von 20 Tagen ab Erhalt des Einspracheentscheids, innert welcher bei Zonenplänen und Zonenvorschriften des Baureglements beim Regierungsrat bzw. bei Sondernutzungsplänen beim Departement Bau und Volkswirtschaft Rekurs angemeldet werden kann. \*
 
 <sup>3</sup> Mit der Rekursanmeldung sind Anträge zu stellen.
 
 ###### Art. 48 Erlass des Plans oder des Baureglements
 
-<sup>1</sup> Zonenpläne und Baureglemente werden durch den Gemeinderat erlassen und unterstehen dem obligatorischen Referendum[^11].
+<sup>1</sup> Nutzungspläne und Baureglemente werden durch den Gemeinderat erlassen und unterstehen dem fakultativen Referendum. \*
 
-<sup>2</sup> Die Annahme der Sondernutzungspläne kann durch das Baureglement in die Zuständigkeit des Gemeinderates gelegt werden.
+<sup>2</sup> … \*
 
 ###### Art. 49 Rechtsschutz und Genehmigung
 
-<sup>1</sup> Der Regierungsrat, bzw. bei Sondernutzungsplänen das Departement Bau und Volkswirtschaft, setzen nach Art. 47 Rekurrierenden eine angemessene Frist zur Begründung des angemeldeten Rekurses. Die Rekursinstanz entscheidet über den Rekurs zusammen mit dem Beschluss über die Genehmigung. Zum Rekurs ist nur legitimiert, wer am Einspracheverfahren teilgenommen hat. \*
+<sup>1</sup> Die Rekursinstanz nach Art. 47 setzt den Rekurrierenden eine angemessene Frist zur Begründung des angemeldeten Rekurses. Sie entscheidet über den Rekurs zusammen mit dem Beschluss über die Genehmigung. Zum Rekurs ist nur legitimiert, wer am Einspracheverfahren teilgenommen hat. \*
 
 <sup>2</sup> Baureglemente und Zonenpläne sind dem Regierungsrat, Sondernutzungspläne dem Departement Bau und Volkswirtschaft zur Genehmigung zu unterbreiten. Diese wird erteilt, wenn der Plan bzw. das Reglement den gesetzlichen Vorschriften und der übergeordneten Planung entspricht und nicht als unzweckmässig erscheint. \*
+
+<sup>3</sup> Werden nur einzelne Teile des Zonenplans und der Zonenvorschriften des Baureglements mit Rekurs angefochten, kann der Regierungsrat auf Antrag des Gemeinderates die unangefochtenen Teile genehmigen, soweit sich diese nicht auf bestrittene Teile auswirken. \*
 
 ###### Art. 50 Inkrafttreten
 
 <sup>1</sup> Nutzungspläne und Baureglemente treten nach Eintritt der Rechtskraft des Genehmigungsentscheides in Kraft.
 
-<sup>2</sup> Werden nur einzelne Teile von Zonenplänen mit Rekurs angefochten, kann der Regierungsrat auf Antrag des Gemeinderates und nach Absprache mit dem Obergericht die unangefochtenen Teile in Kraft setzen, soweit sich diese nicht auf bestrittene Bereiche auswirken.
+<sup>2</sup> … \*
 
 ###### Art. 51 Überprüfung und Änderungen
 
@@ -588,15 +604,15 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 52 Geringfügige Änderungen an Nutzungsplänen
 
-<sup>1</sup> Geringfügige Änderungen können an Zonenplänen und Sondernutzungsplänen ohne öffentliche Auflage vorgenommen werden, wenn die von ihnen direkt betroffenen Grundeigentümerinnen und Grundeigentümer und die Mehrheit der Eigentümerinnen und Eigentümer der angrenzenden Grundstücke sich mit ihnen einverstanden erklärt haben. Nicht zustimmende Grundeigentümerinnen und Grundeigentümer werden unter Ansetzung der Einsprachefrist von 30 Tagen angeschrieben.
+<sup>1</sup> … \*
 
-<sup>2</sup> Geringfügige Änderungen an Nutzungsplänen werden durch den Gemeinderat erlassen. Sie unterstehen weder dem fakultativen noch dem obligatorischen Referendum und bedürfen der Genehmigung des Departements Bau und Volkswirtschaft. \*
+<sup>2</sup> Geringfügige Änderungen an Nutzungsplänen unterstehen nicht dem Referendum. Sie sind vor der öffentlichen Auflage dem Amt für Raum und Wald zur Vorprüfung einzureichen und bedürfen der Genehmigung des Departements Bau und Volkswirtschaft. \*
 
 <sup>3</sup> Änderungen an Nutzungsplänen gelten als geringfügig, wenn
 
-- a) damit keine öffentlichen Interessen verletzt werden,
+- a) \* damit keine wesentlichen öffentlichen und nachbarlichen Interessen verletzt werden,
 - b) damit keine Änderung des dem Nutzungsplan zugrunde liegenden Konzepts einhergeht und
-- c) bei Zonenplänen davon eine kleine Fläche betroffen ist (in der Regel höchstens 3000 m²).
+- c) \* davon eine kleine Fläche betroffen ist.
 
 ## (2.4.) 4. Abschnitt: Regionale Zusammenarbeit
 
@@ -606,7 +622,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Insbesondere können Gemeinden im Rahmen regionaler Bausekretariate die Administration im Baubewilligungsverfahren zusammenlegen.
 
-<sup>3</sup> Die Genehmigungspflicht für Statuten, Vereinbarungen und Pläne sowie die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindegesetzes[^12].
+<sup>3</sup> Die Genehmigungspflicht für Statuten, Vereinbarungen und Pläne sowie die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindegesetzes[^13].
 
 # (3.) 3. Kapitel: Weitere raumwirksame Instrumente
 
@@ -629,7 +645,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>3</sup> Der Erlass von Planungszonen ist öffentlich bekannt zu machen und der betroffenen Grundeigentümerschaft schriftlich mitzuteilen. Gleichzeitig ist eine Einsprachefrist von 30 Tagen anzusetzen.
 
-<sup>4</sup> Planungszonen treten mit ihrer Bekanntgabe in Kraft. Über Einsprachen entscheidet die erlassende Behörde. Gegen den Einspracheentscheid kann innert 20 Tagen Rekurs beim Regierungsrat erhoben werden. Gegen Planungszonen erhobene Einsprachen und Rechtsmittel haben keine aufschiebende Wirkung.
+<sup>4</sup> Planungszonen treten mit ihrer Bekanntgabe in Kraft. Über Einsprachen entscheidet die erlassende Behörde. Gegen den Einspracheentscheid kann bei kommunalen Planungszonen beim Departement Bau und Volkswirtschaft bzw. bei kantonalen Planungszonen beim Regierungsrat innert 20 Tagen Rekurs erhoben werden. Gegen Planungszonen erhobene Einsprachen und Rechtsmittel haben keine aufschiebende Wirkung. \*
 
 <sup>5</sup> Planungszonen sind im Grundbuch anzumerken. Sie sind bei Rechtskraft der zu sichernden Planung mit öffentlicher Anzeige aufzuheben und beim Grundbuchamt zur Löschung anzumelden.
 
@@ -637,17 +653,87 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 56
 
-<sup>1</sup> Zum Zeitpunkt des Inkrafttretens dieses Gesetzes eingezontes, noch unüberbautes Bauland ist innert 10 Jahren ab Inkrafttreten zu überbauen. Für spätere Neueinzonungen beginnt diese Frist mit der Rechtskraft der Zonenplanänderung zu laufen. Das Departement Bau und Volkswirtschaft kann auf Antrag des Gemeinderates diese Frist in begründeten Fällen verlängern. \*
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die Bauzonen durch geeignete Massnahmen ihrer Bestimmung zugeführt werden. \*
 
-<sup>2</sup> Das jeweilige Datum des Inkrafttretens der Einzonungen ist im Zonenplan anzugeben. Die Gemeinde ist für die entsprechende Nachführung besorgt und orientiert das Departement Bau und Volkswirtschaft zu Ende jedes Kalenderjahres über Parzellen, bei welchen die Frist abgelaufen ist, ohne dass überbaut worden wäre. \*
+<sup>2</sup> Sie können insbesondere Verträge mit den Grundeigentümern abschliessen, Einzonungen an Bedingungen knüpfen, sich ein Kaufs-, Vorkaufs- oder Rückkaufsrecht an Bauland einräumen lassen oder die entschädigungslose Planänderung vereinbaren. \*
 
-<sup>3</sup> Bauland gilt im Sinne dieser Bestimmung als überbaut, wenn es innerhalb der gesetzten Frist vollständig erschlossen ist und vor Ablauf der in Abs. 1 genannten Frist mit den Bauarbeiten zur Überbauung begonnen wird.
+<sup>3</sup> Wenn das öffentliche Interesse es rechtfertigt, kann der Gemeinderat eine angemessene Frist für die bestimmungsgemässe Überbauung setzen. Verstreicht die Frist für diese Bauverpflichtung ungenutzt, steht der Gemeinde ein gesetzliches Kaufsrecht zum Verkehrswert zu. \*
 
-<sup>4</sup> Werden die vorstehenden Bedingungen nicht eingehalten, so gilt das betreffende Areal ohne Entschädigungsfolgen als ausgezont. Der Gemeinderat teilt dies den Betroffenen nach deren Anhörung in einem Feststellungsbeschluss mit. Bauten und Anlagen bedürfen in jedem Fall einer Bewilligung nach Art. 24 ff. RPG.
+<sup>4</sup> Die Bauverpflichtung und andere öffentlich-rechtliche Eigentumsbeschränkungen sind im Grundbuch anzumerken. \*
 
-<sup>5</sup> Die zwangsweise Auszonung fällt dahin, falls das Land der öffentlichen Hand verkauft wird.
+<sup>5–6</sup> … \*
 
-<sup>6</sup> Der Gemeinderat kann mit Eigentümerinnen und Eigentümern betroffener Grundstücke verwaltungsrechtliche Verträge abschliessen, welche auch weitergehende Bedingungen vorsehen können.
+## (3.2a.) 2a. Abschnitt: Mehrwertausgleich \*
+
+###### Art. 56a \* Mehrwertabgabe
+
+<sup>1</sup> Die Mehrwertabgabe dient dem angemessenen Ausgleich von erheblichen Vorteilen, die durch Planungsmassnahmen entstehen.
+
+<sup>2</sup> Sie wird erhoben, wenn der entstandene Mehrwert mindestens Fr. 20 000.– beträgt.
+
+###### Art. 56b \* Abgabetatbestand
+
+<sup>1</sup> Der Mehrwertabgabe unterliegen die Vorteile, die durch die Zuweisung eines Grundstücks aus einer Nichtbauzone in eine Bauzone (Einzonung) entstehen.
+
+<sup>2</sup> Die Vorteile, die durch die Ausscheidung einer kantonalen Nutzungszone gemäss Art. 11 entstehen, unterliegen nicht der Mehrwertabgabe.
+
+###### Art. 56c \* Bemessung des Mehrwerts
+
+<sup>1</sup> Der Mehrwert eines Grundstücks entspricht der Differenz seines Bodenwertes mit und ohne Planungsmassnahme.
+
+<sup>2</sup> Massgeblich für die Entstehung der Mehrwertabgabeforderung und die Bemessung des Mehrwerts ist der Zeitpunkt des Eintritts der Rechtskraft der Planungsmassnahme.
+
+<sup>3</sup> Die massgeblichen Bodenwerte werden von der Grundstückschätzungsbehörde nach anerkannten Schätzungsmethoden ermittelt.
+
+<sup>4</sup> Der bei einer Einzonung entstandene Mehrwert ist um den Betrag zu kürzen, der innert fünf Jahren zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
+
+###### Art. 56d \* Höhe der Abgabe
+
+<sup>1</sup> Die Höhe der Mehrwertabgabe beträgt 20 % des Mehrwerts.
+
+###### Art. 56e \* Abgabepflicht
+
+<sup>1</sup> Abgabepflichtig ist die Grundeigentümerin oder der Grundeigentümer zum Zeitpunkt des Eintritts der Rechtskraft der Planungsmassnahme.
+
+<sup>2</sup> Von der Abgabepflicht befreit sind der Kanton und die Gemeinden.
+
+###### Art. 56f \* Festsetzung der Abgabe
+
+<sup>1</sup> Nach dem Eintritt der Rechtskraft der Planungsmassnahme setzt der Gemeinderat die Mehrwertabgabe fest und lässt sie im Grundbuch anmerken.
+
+<sup>2</sup> Für die Mehrwertabgabe besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs[^14]).
+
+###### Art. 56g \* Fälligkeit der Abgabe
+
+<sup>1</sup> Die Mehrwertabgabe wird mit der Überbauung oder der Veräusserung des Grundstücks fällig.
+
+<sup>2</sup> Bei der Überbauung tritt die Fälligkeit der Mehrwertabgabe mit dem Beginn der Bauarbeiten ein.
+
+<sup>3</sup> Bei der Veräusserung tritt die Fälligkeit der Mehrwertabgabe mit dem Übergang des Eigentums auf einen neuen Rechtsträger ein. Als Veräusserung gelten Eigentumswechsel und Rechtsgeschäfte, die wirtschaftlich einem Eigentumswechsel gleichkommen. Ausgenommen sind Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung sowie unter Ehegatten zur Abgeltung von güter- und scheidungsrechtlichen Ansprüchen.
+
+<sup>4</sup> Bei der Veräusserung eines Teils des Grundstücks wird die Mehrwertabgabe anteilig fällig.
+
+###### Art. 56h \* Meldepflicht
+
+<sup>1</sup> Die Gemeindebaubehörde teilt dem Gemeinderat den Beginn der Bauarbeiten mit.
+
+<sup>2</sup> Das Grundbuchamt meldet dem Gemeinderat jede öffentliche Beurkundung eines auf die Übereignung eines Grundstücks gerichteten Vertrags und jede Handänderung, sofern eine festgesetzte Mehrwertabgabe angemerkt ist.
+
+###### Art. 56i \* Bezug der Abgabe
+
+<sup>1</sup> Nach dem Eintritt der Fälligkeit verfügt der Gemeinderat den Bezug der Mehrwertabgabe und stellt Rechnung.
+
+<sup>2</sup> Die Zahlungsfrist beträgt 60 Tage ab Rechnungsstellung. Auf dem Abgabebetrag wird nach Ablauf der Zahlungsfrist, ungeachtet eines allfälligen Rechtsmittelverfahrens, ein Verzugszins geschuldet. Die Höhe des Verzugszinses entspricht dem Verzugszinssatz für Staats- und Gemeindesteuern.
+
+<sup>3</sup> Die Abgabeforderung verjährt 10 Jahre nach Eintritt der Fälligkeit.
+
+###### Art. 56j \* Kantonaler Mehrwertabgabefonds
+
+<sup>1</sup> Die Mehrwertabgabe fliesst in einen kantonalen Fonds, aus dem zweckgebundene Beiträge an die Gemeinden ausgerichtet werden. Der Fonds ist Bestandteil der Staatsrechnung.
+
+<sup>2</sup> Beitragsberechtigt sind Gemeinden, die nach den Vorgaben des kantonalen Richtplans zur Zuweisung eines Grundstücks aus einer Bauzone in eine Nichtbauzone (Auszonung) verpflichtet sind und dafür aufgrund eines rechtskräftigen Urteils oder einer vom Departement Bau und Volkswirtschaft genehmigten Vereinbarung eine Entschädigung nach Art. 76 Abs. 2 zu leisten haben.
+
+<sup>3</sup> Nach Massgabe der zur Verfügung stehenden Fondsmittel können weitere Massnahmen im Sinne von Art. 5 Abs. 1<sup>ter</sup> RPG unterstützt werden, sofern sie im kantonalen Richtplan vorgesehen sind. Das Nähere regelt der Regierungsrat.
 
 ## (3.3.) 3. Abschnitt: Erschliessung
 
@@ -736,9 +822,9 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>4</sup> Nach Ablauf der im Erschliessungsprogramm vorgesehenen Fristen steht betroffenen Grundeigentümerinnen und Grundeigentümern nach Massgabe von Art. 19 Abs. 3 RPG ein Anspruch auf Selbsterschliessung zu.
 
-###### Art. 66 Mitbenützung bestehender Erschliessungsanlagen
+###### Art. 66 Benützung bestehender Erschliessungsanlagen \*
 
-<sup>1</sup> Hinterliegende und Nachbarinnen oder Nachbarn können vom Gemeinderat ermächtigt werden, eine bestehende private Erschliessungsanlage mitzubenutzen, wenn:
+<sup>1</sup> Hinterliegende und Nachbarinnen oder Nachbarn können vom Gemeinderat ermächtigt werden, eine bestehende private Erschliessungsanlage zu benutzen, wenn: \*
 
 - a) dies raumplanerisch zweckmässig ist;
 - b) die Erschliessung des betreffenden Grundstücks auf anderem Wege nicht zumutbar und zweckmässig ist;
@@ -822,17 +908,17 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Zur Erreichung des gesetzlichen Schutzzwecks in genehmigten Schutzzonen sowie an geschützten Einzelobjekten können Kanton und Gemeinden das Eigentum und Dienstbarkeiten an Grundstücken durch Enteignung erwerben.
 
-<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über die Zwangsabtretung[^13], insbesondere auch hinsichtlich der Festsetzung von Entschädigungen.
+<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über die Zwangsabtretung[^15], insbesondere auch hinsichtlich der Festsetzung von Entschädigungen.
 
 <sup>4</sup> Die Gemeinde kann die Ausübung der Enteignung an Dritte einschliesslich Private übertragen. Im Streitfall entscheidet der Regierungsrat.
 
 ###### Art. 74 Ansprüche der Grundeigentümerinnen und Grundeigentümer
 
-<sup>1</sup> Eigentümerinnen und Eigentümer von Boden in Zonen für öffentliche Bauten und Anlagen oder in Grünzonen können verlangen, dass dort, wo der Boden vor der Umzonung rechtlich überbaubar war, für den Entzug der Baufreiheit bis zur Übernahme durch die Gemeinde Schadenersatz geleistet, oder dass der Boden sofort von der Gemeinde übernommen werde. Sind die Voraussetzungen von Art. 5 des Gesetzes über die Zwangsabtretung[^14] erfüllt, können sie die Übernahme des ganzen Grundstücks verlangen.
+<sup>1</sup> Eigentümerinnen und Eigentümer von Boden in Zonen für öffentliche Bauten und Anlagen oder in Grünzonen können verlangen, dass dort, wo der Boden vor der Umzonung rechtlich überbaubar war, für den Entzug der Baufreiheit bis zur Übernahme durch die Gemeinde Schadenersatz geleistet, oder dass der Boden sofort von der Gemeinde übernommen werde. Sind die Voraussetzungen von Art. 5 des Gesetzes über die Zwangsabtretung[^16] erfüllt, können sie die Übernahme des ganzen Grundstücks verlangen.
 
 <sup>2</sup> Der als Strassenareal ausgeschiedene Boden braucht nicht expropriiert zu werden, bevor die Strasse gebaut wird. Nach Ablauf von zehn Jahren kann die Grundeigentümerin oder der Grundeigentümer jedoch verlangen, dass, wenn der Boden weiterhin für den Bau der Strassen reserviert bleiben muss, die Expropriation durchgeführt oder für den weiteren Entzug der Baufreiheit Schadenersatz geleistet werde.
 
-<sup>3</sup> Der Schadenersatz und der Übernahmepreis werden im Schätzungsverfahren gemäss dem Gesetz über die Zwangsabtretung[^15] festgelegt.
+<sup>3</sup> Der Schadenersatz und der Übernahmepreis werden im Schätzungsverfahren gemäss dem Gesetz über die Zwangsabtretung[^17] festgelegt.
 
 <sup>4</sup> Schadenersatz und Entschädigungen im Sinne dieser Bestimmung gelten als gebundene Ausgaben.
 
@@ -850,13 +936,13 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 77 Entschädigungspflichtige
 
-<sup>1</sup> Allfällige Entschädigungen sind vom Gemeinwesen zu leisten, das die Eigentumsbeschränkung erlassen hat. Vorbehalten bleiben die Art. 20 und 21 des Bundesgesetzes über den Schutz der Gewässer[^16] betreffend die Ausscheidung von Grundwasserschutzzonen und -arealen.
+<sup>1</sup> Allfällige Entschädigungen sind vom Gemeinwesen zu leisten, das die Eigentumsbeschränkung erlassen hat. Vorbehalten bleiben die Art. 20 und 21 des Bundesgesetzes über den Schutz der Gewässer[^18] betreffend die Ausscheidung von Grundwasserschutzzonen und -arealen.
 
 <sup>2</sup> Liegt eine vom Kanton verfügte Eigentumsbeschränkung vorwiegend im Interesse einer Gemeinde, hat sich diese angemessen an allfälligen Entschädigungsleistungen zu beteiligen.
 
 ###### Art. 78 Verfahren
 
-<sup>1</sup> Das Verfahren um Festsetzung der Entschädigung kann erst nach Abschluss des Verfahrens um Erlass der entschädigungsbegründenden Massnahme in Gang gesetzt werden. Über die Höhe der Entschädigung entscheidet das Obergericht im Klageverfahren.
+<sup>1</sup> Über Entschädigungsansprüche entscheidet auf verwaltungsgerichtliche Klage hin das Obergericht. \*
 
 <sup>2</sup> Für die Bemessung der Entschädigung gilt der Zeitpunkt des Inkrafttretens der eigentumsbeschränkenden Massnahme; die Verzinsung läuft von der schriftlichen Geltendmachung des Anspruchs aus materieller Enteignung an.
 
@@ -985,9 +1071,10 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 <sup>1</sup> Der Regierungsrat regelt durch Verordnung:
 
 - a) Inhalt und Form der in Art. 80 aufgeführten Schutzinstrumente;
-- b) das Feststellungsverfahren nach Art. 14 Abs. 5 der Verordnung über den Natur- und Heimatschutz[^17];
+- b) das Feststellungsverfahren nach Art. 14 Abs. 5 der Verordnung über den Natur- und Heimatschutz[^19];
 - c) die Zuständigkeiten im Bereich des Natur- und Heimatschutzes;
-- d) die Fachstellen gemäss Art. 26 Abs. 1 NHV.
+- d) die Fachstellen gemäss Art. 26 Abs. 1 NHV;
+- e) \* das Verfahren für die Erstellung von Solaranlagen nach Art. 18a RPG.
 
 ## (3.7.) 7. Abschnitt: Kostentragung und Fördermassnahmen
 
@@ -1028,10 +1115,10 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>3</sup> Beiträge der Gemeinden an Unterhalt und Instandstellung gemäss Abs. 1 lit. a und b gelten als gebundene Ausgaben.
 
-<sup>4</sup> Beiträge an Natur- und Heimatschutzmassnahmen können grundsätzlich nur soweit mit anderen Beiträgen auf dieselbe Fläche und für denselben Zweck kumuliert werden, bis die Höhe des vereinbarten Beitrages gedeckt ist. Beiträge im Anwendungsbereich der Verordnung über die Direktzahlungen an die Landwirtschaft[^18] werden, sofern die Voraussetzungen erfüllt sind, mit folgender Auszahlungspriorität ausgerichtet:
+<sup>4</sup> Beiträge an Natur- und Heimatschutzmassnahmen können grundsätzlich nur soweit mit anderen Beiträgen auf dieselbe Fläche und für denselben Zweck kumuliert werden, bis die Höhe des vereinbarten Beitrages gedeckt ist. Beiträge im Anwendungsbereich der Verordnung über die Direktzahlungen an die Landwirtschaft[^20] werden, sofern die Voraussetzungen erfüllt sind, mit folgender Auszahlungspriorität ausgerichtet:
 
 - 1. Sockelbeiträge nach der Direktzahlungsverordnung (Grundbeitrag);
-- 2. Zusatzbeitrag nach Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft[^19];
+- 2. Zusatzbeitrag nach Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft[^21];
 - 3. Bonusbeitrag für zusätzliche Leistungen oder Erschwernisse nach der kantonsrätlichen Beitragsverordnung (Beitrag für Bewirtschaftungserschwernisse).
 
 Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeiträge und Beiträge für Bewirtschaftungserschwernisse nach der kantonsrätlichen Beitragsverordnung ausgerichtet.
@@ -1079,19 +1166,19 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>3</sup> Ein Grundstück gilt als im Sinne dieser Bestimmung erschlossen, wenn folgende Erschliessungsanlagen bestehen oder diese gleichzeitig mit dem Neubau erstellt werden:
 
-- a) eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte, auch den Bestimmungen des Gesetzes über die Staatsstrassen[^20] genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
+- a) eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte, auch den Bestimmungen des Gesetzes über die Staatsstrassen[^22] genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
 - b) ein gut begehbarer, direkter Zugang;
 - c) die erforderlichen Wasser-, Energie- und Abwasserleitungen (vorhanden bzw. so nahe heranführend, dass ein Anschluss ohne erheblichen Aufwand möglich ist).
 
 <sup>4</sup> Ausserhalb der Bauzone richtet sich das Erfordernis der Baureife, insbesondere der Erschliessung, im Einzelnen nach der vorgesehenen Nutzung sowie hinsichtlich der Anschlusspflicht an das Ver- und Entsorgungsnetz nach der Spezialgesetzgebung.
 
-###### Art. 96 Quartierplanpflicht
+###### Art. 96 Sondernutzungsplanpflicht \*
 
-<sup>1</sup> Grössere und noch weitgehend unüberbaute Grundstücke dürfen nur bebaut werden, wenn ein rechtskräftiger Baulinien- oder Quartierplan vorliegt.
+<sup>1</sup> Grössere und noch weitgehend unüberbaute Grundstücke dürfen nur bebaut werden, wenn ein rechtskräftiger Baulinien- oder Überbauungsplan vorliegt. \*
 
-<sup>2</sup> Für Bauten und Anlagen mit erheblichen Auswirkungen auf Nutzungs- und Erschliessungsordnung, Umwelt oder Orts- und Landschaftsbild oder mit ausserordentlichen Gefahren für Benützerinnen und Benützer und Nachbarschaft gehört zur Baureife ein Quartierplan.
+<sup>2</sup> Für Bauten und Anlagen mit erheblichen Auswirkungen auf die Nutzungs- und Erschliessungsordnung, die Umwelt oder das Orts- und Landschaftsbild oder mit ausserordentlichen Gefahren für die Benützerinnen und Benützer sowie die Nachbarschaft gehört zur Baureife ein Sondernutzungsplan. \*
 
-<sup>3</sup> Der Mindestinhalt der in Anwendung dieser Bestimmung zu erstellenden Quartierpläne bestimmt sich nach Art. 35.
+<sup>3</sup> … \*
 
 ## (4.2.) 2. Abschnitt: Formelle Bauvorschriften
 
@@ -1204,7 +1291,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 - c) ein Beseitigungsrevers, wenn eine Ausnahmebewilligung nur für eine bestimmte Zeitdauer oder unter Vorbehalt des jederzeitigen Widerrufs erteilt wird und die Baute entschädigungslos zu entfernen sein wird;
 - d) ein Zweckentfremdungsverbot, wenn eine Bewilligung nur für einen bestimmten Zweck erteilt werden kann;
 - e) ein Abparzellierungsverbot, wenn eine Bewilligung nur unter der Voraussetzung der betrieblichen Einheit erteilt werden kann;
-- f) ein Quartierplanrevers, wenn eine Bewilligung nur unter der Voraussetzung erteilt werden kann, dass sich die Eigentümerin oder der Eigentümer an einem künftigen Quartierplan beteiligt;
+- f) \* ein Sondernutzungsplanrevers, wenn eine Bewilligung nur unter der Voraussetzung erteilt werden kann, dass sich die Eigentümerin oder der Eigentümer an einem künftigen Sondernutzungsplan beteiligt;
 - g) eine Kautionsverpflichtung oder ein Finanzierungsnachweis für Pflichten, die mit der Bewilligung verbunden sind.
 
 <sup>3</sup> Die Bewilligungsbehörde kann Auflagen und Bedingungen im Grundbuch anmerken lassen.
@@ -1221,15 +1308,19 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 ###### Art. 108 Entfernung vorschriftswidriger Bauten
 
-<sup>1</sup> Werden Bauten oder Anlagen ohne Baubewilligung, in Abweichung von einer Baubewilligung oder sonst rechtswidrig erstellt, verfügt diejenige Behörde die Baueinstellung, deren Verfügung missachtet wurde. Die Zuständigkeit liegt bei der Gemeindebaubehörde, falls noch keine Bewilligung erteilt wurde.
+<sup>1</sup> Werden Bauten oder Anlagen ohne Baubewilligung, in Abweichung von einer Baubewilligung oder sonst rechtswidrig erstellt, verfügt die Gemeindebaubehörde die Baueinstellung und setzt eine angemessene Frist zur Einreichung eines nachträglichen Baugesuchs an. \*
 
-<sup>2</sup> Sofern die ausgeführten Bauten oder Bauteile nicht nachträglich bewilligt werden können, verfügt die nach Abs. 1 zuständige Behörde die Entfernung oder Abänderung sowie die Wiederherstellung des ursprünglichen, rechtmässigen Zustands und setzt dafür eine angemessene Frist. Sie beachtet dabei die Grundsätze der Verhältnismässigkeit und des Gutglaubensschutzes.
+<sup>2</sup> Wird innert angesetzter Frist kein Baugesuch eingereicht, verfügt die Gemeindebaubehörde die Entfernung oder Abänderung sowie die Wiederherstellung des ursprünglichen, rechtmässigen Zustands und setzt dafür eine angemessene Frist an. \*
 
-<sup>3</sup> Wurden mehrere Verfügungen missachtet, erfolgt die Koordination durch das gemäss Art. 100 zuständige Koordinationsorgan.
+<sup>2<sup>bis</sup></sup> Können die erstellten Bauten oder Anlagen nicht nachträglich bewilligt werden, verfügt die zuständige Baubewilligungsbehörde die Entfernung oder Abänderung sowie die Wiederherstellung des ursprünglichen, rechtmässigen Zustands und setzt dafür eine angemessene Frist an. Sind mehrere Baubewilligungsbehörden zuständig, erfolgt die Koordination durch das gemäss Art. 100 zuständige Koordinationsorgan. \*
 
-<sup>4</sup> Wird eine Wiederherstellungsanordnung nicht befolgt, kann die nach Abs. 1 zuständige Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme verfügen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB. \*
+<sup>3</sup> Die verfügende Behörde beachtet die Grundsätze der Verhältnismässigkeit und des Gutglaubensschutzes. \*
+
+<sup>4</sup> Wird eine Wiederherstellungsverfügung nicht befolgt, kann die verfügende Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme anordnen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs[^23]). \*
 
 <sup>5</sup> Diese Bestimmung ist sinngemäss auch anwendbar auf Bauruinen, welche die Sicherheit der Bevölkerung gefährden oder das Orts- und Landschaftsbild stören.
+
+<sup>6</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
 
 ### (4.2.3.) III. Behandlungsdauer (Ordnungsfristen)
 
@@ -1253,7 +1344,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>2</sup> Gegen Anordnungen in Richtplänen kann erst im Rahmen der Nutzungsplanung rekurriert werden.
 
-<sup>3</sup> Im Anwendungsbereich dieses Gesetzes kommen die Regeln über den Fristenstillstand nicht zur Anwendung[^21]. In der Rechtsmittelbelehrung ist auf diese Vorschrift hinzuweisen.
+<sup>3</sup> Im Anwendungsbereich dieses Gesetzes kommen die Regeln über den Fristenstillstand nicht zur Anwendung[^24]. In der Rechtsmittelbelehrung ist auf diese Vorschrift hinzuweisen.
 
 ###### Art. 111 Legitimation
 
@@ -1283,11 +1374,11 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>1</sup> Bauten und Anlagen haben gegenüber Waldrändern und Waldgrundstücken einen Abstand von 20 m einzuhalten.
 
-<sup>2</sup> Wo es die Interessen des Waldes zulassen, kann mit Zustimmung des Amtes für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand bewilligt werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. \*
+<sup>2</sup> Wo es die Interessen des Waldes zulassen, kann das Amt für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und unterirdische Anlagen einen reduzierten Abstand bewilligen. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. \*
 
 <sup>3</sup> Die Bestandesgarantie bleibt im Umfang von Art. 94 und Art. 118 sinngemäss gewährleistet.
 
-<sup>4</sup> Die Gemeinden können in Zonen- oder Sondernutzungsplänen den Waldabstand bis auf 12 m verringern, wenn dies die örtlichen Verhältnisse zulassen und weder Interessen des Waldes noch andere öffentliche Interessen entgegenstehen.
+<sup>4</sup> Die Gemeinden können in Nutzungsplänen den Waldabstand mit Zustimmung des Amtes für Raum und Wald bis auf 12 m verringern, wenn dies die örtlichen Verhältnisse zulassen und weder Interessen des Waldes noch andere öffentliche Interessen entgegenstehen. \*
 
 <sup>5</sup> Die Waldabstandsfläche soll in der Regel nicht in die ausnützungsfähige Bauzone eingeschlossen werden.
 
@@ -1295,7 +1386,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>1</sup> Der Raum entlang den öffentlichen Gewässern steht primär zur Gewährleistung des Hochwasserschutzes und der natürlichen Funktionen des Gewässers zur Verfügung. Andere Nutzungen sind zulässig, sofern sie gewässerverträglich ausgeübt werden. Die Zugänglichkeit für Unterhaltszwecke muss gewährleistet sein.
 
-<sup>2</sup> Bauten und Anlagen haben, soweit das Tiefbauamt aufgrund besonderer Gefahrensituationen oder grosser Gewässerbreiten keinen grösseren Abstand vorschreibt, gegenüber offenen öffentlichen Gewässern einen Abstand von mindestens sechs Metern einzuhalten; ausgenommen sind Querungen durch Erschliessungsanlagen und standortgebundene Bauten und Anlagen. Der Abstand bemisst sich ab jener Linie, bis zu welcher der Boden regelmässig überflutet wird (Art. 199 Abs. 4 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^22]). Das kantonale Tiefbauamt kann Ausnahmen bewilligen.
+<sup>2</sup> Bauten und Anlagen haben, soweit das Tiefbauamt aufgrund besonderer Gefahrensituationen oder grosser Gewässerbreiten keinen grösseren Abstand vorschreibt, gegenüber offenen öffentlichen Gewässern einen Abstand von mindestens sechs Metern einzuhalten; ausgenommen sind Querungen durch Erschliessungsanlagen und standortgebundene Bauten und Anlagen. Der Abstand bemisst sich ab jener Linie, bis zu welcher der Boden regelmässig überflutet wird (Art. 199 Abs. 4 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^25]). Das kantonale Tiefbauamt kann Ausnahmen bewilligen.
 
 <sup>3</sup> Den Gewässerabstand gegenüber eingedolten Gewässern bestimmt das kantonale Tiefbauamt im Einzelfall.
 
@@ -1349,13 +1440,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>1</sup> Die Zulässigkeit von baubewilligungspflichtigen, zonenwidrigen Bauvorhaben und Vorkehren ausserhalb der Bauzonen bestimmt sich nach den Vorschriften des RPG.
 
-###### Art. 120 Landwirtschaftsfremde Wohnnutzungen in landwirtschaftlichen Wohnbauten
-
-<sup>1</sup> Landwirtschaftsfremde Wohnnutzungen sind in landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, nach Massgabe von Art. 24d RPG zulässig.
-
-###### Art. 121 Vollständige Zweckänderung als schützenswert anerkannter Bauten und Anlagen
-
-<sup>1</sup> Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen ist nach Massgabe von Art. 24d RPG zulässig.
+###### Art. 120–121 \* …
 
 # (5.) 5. Kapitel: Schluss- und Übergangsbestimmungen
 
@@ -1365,7 +1450,13 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>2</sup> Die Bezahlung der Busse entbindet nicht von der behördlich angeordneten Beseitigung der widerrechtlich erstellten Bauten oder Bauteile oder der Wiederherstellung des ursprünglichen Zustandes.
 
-<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^23]. \*
+<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^26]. \*
+
+###### Art. 122a \* Ersatzvornahme
+
+<sup>1</sup> Kommt eine Gemeinde ihrer Pflicht zur Zuweisung eines Grundstücks aus einer Bauzone in eine Nichtbauzone (Auszonung) aufgrund der Vorgaben des kantonalen Richtplans trotz Aufforderung nicht innert angemessener Frist nach, kann der Regierungsrat das Verfahren zum Erlass bzw. zur Änderung des Zonenplans an Stelle und auf Kosten der Gemeinde durchführen.
+
+<sup>2</sup> Er entscheidet über allfällige Einsprachen zusammen mit dem Beschluss über die Planänderung.
 
 ###### Art. 123 Anpassung von Plänen und Reglementen ans neue Recht
 
@@ -1373,29 +1464,29 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>2</sup> Richt-, Schutz- und Nutzungspläne, die vor Inkrafttreten dieses Gesetzes genehmigt worden sind, bleiben bis zu ihrer Anpassung in Kraft.
 
+<sup>3</sup> Altrechtliche Weilerzonen gelten als Weilerzonen gemäss Art. 33a. \*
+
+<sup>4</sup> Altrechtliche Quartier- und Gestaltungspläne gelten als Überbauungspläne gemäss Art. 39. \*
+
 ###### Art. 124 Übergangsbestimmungen für laufende Verfahren
 
-<sup>1</sup> Auf laufende Verfahren sind die neuen Bestimmungen anwendbar.
+<sup>1</sup> Auf laufende Verfahren sind die neuen Bestimmungen anzuwenden. \*
 
 ###### Art. 125 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die Raumplanung (EG zum RPG)[^24] wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die Raumplanung (EG zum RPG)[^27] wird aufgehoben.
 
-<sup>2</sup> Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)[^25] wird aufgehoben.
+<sup>2</sup> Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)[^28] wird aufgehoben.
 
-<sup>3</sup> Die Art. 99 bis 106 des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches[^26] werden aufgehoben.
+<sup>3</sup> Die Art. 99 bis 106 des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches[^29] werden aufgehoben.
 
-###### Art. 126 Vollzugsvorschriften
-
-<sup>1</sup> Der Kantonsrat kann das Gesetz neuem Bundesrecht anpassen.
-
-<sup>2</sup> Der Regierungsrat bestellt ein kantonales Planungsamt, welches die Fachstelle für Raumplanung im Sinne von Art. 31 RPG führt.
+###### Art. 126 \* …
 
 ###### Art. 127 Referendum und Inkrafttreten
 
-<sup>1</sup> Das Gesetz untersteht dem obligatorischen Referendum.[^27]
+<sup>1</sup> Das Gesetz untersteht dem obligatorischen Referendum.[^30]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^28]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^31]
 
 Lf. Nr. / Abl. 841
 
@@ -1441,6 +1532,116 @@ Lf. Nr. / Abl. 841
 | 31.10.2016 | 13.01.2017 | Art. 91a | eingefügt | 1323 / 2016, S. 1477 |
 | 31.10.2016 | 13.01.2017 | Art. 91b | eingefügt | 1323 / 2016, S. 1477 |
 | 20.03.2017 | 01.01.2018 | Art. 108 Abs. 4 | geändert | 1334 / 2017, S. 325 |
+| 11.06.2018 | 01.01.2019 | Art. 11 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 11 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 11 Abs. 6 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 15 Abs. 2, a) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 17 Abs. 2, b<sup>bis</sup>) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 19 Abs. 1, j) | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 19 Abs. 1, k) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 19 Abs. 2, d) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 19 Abs. 2, e) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 19 Abs. 3, c) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 28 Abs. 6 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 29 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 30 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 30 Abs. 4 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 31 Abs. 3 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 33 Abs. 2, a) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 33a | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 35 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 35 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 35 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 35 Abs. 2, a) | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 35 Abs. 2, b) | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 35 Abs. 2, c) | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 37 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 37 Abs. 2, b) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 37 Abs. 2, c) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 37 Abs. 3 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 37 Abs. 4 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 37 Abs. 5 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 38 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 3 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 3, i) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 3, j) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 3, k) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 3, l) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 3, m) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 39 Abs. 4 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 40 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 40 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 40 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 40 Abs. 3 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 1, a) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 1, b) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 2, a) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 2, b) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 2, c) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 41 Abs. 3 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 42 Abs. 2 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 42 Abs. 3 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 43 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 44 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 46 Abs. 1<sup>bis</sup> | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 47 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 48 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 48 Abs. 2 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 49 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 49 Abs. 3 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 50 Abs. 2 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 52 Abs. 1 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 52 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 52 Abs. 3, a) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 52 Abs. 3, c) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 55 Abs. 4 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56 Abs. 3 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56 Abs. 4 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56 Abs. 5 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56 Abs. 6 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Titel 3.2a. | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56a | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56b | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56c | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56d | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56e | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56f | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56g | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56h | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56i | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 56j | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 66 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 66 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 78 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 89 Abs. 1, e) | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 96 | Titel geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 96 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 96 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 96 Abs. 3 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 106 Abs. 2, f) | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 108 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 108 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 108 Abs. 2<sup>bis</sup> | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 108 Abs. 3 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 108 Abs. 4 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 108 Abs. 6 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 113 Abs. 2 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 113 Abs. 4 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 120 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 121 | aufgehoben | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 122a | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 123 Abs. 3 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 123 Abs. 4 | eingefügt | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 124 Abs. 1 | geändert | 1360 / 2018, S. 872 |
+| 11.06.2018 | 01.01.2019 | Art. 126 | aufgehoben | 1360 / 2018, S. 872 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1451,39 +1652,149 @@ Lf. Nr. / Abl. 841
 | Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10a | 26.10.2009 | 01.02.2010 | eingefügt | 1132 / 2009, S. 1426 |
 | Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 11 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 11 Abs. 6 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 13 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 14 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 14 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 2, a) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 17 Abs. 2, b<sup>bis</sup>) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 19 Abs. 1, j) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 19 Abs. 1, k) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 19 Abs. 2, d) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 19 Abs. 2, e) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 19 Abs. 3, c) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 28 Abs. 6 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 29 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 30 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 30 Abs. 4 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 31 Abs. 3 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 33 Abs. 2, a) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 33a | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 35 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 35 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 35 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 35 Abs. 2, a) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 35 Abs. 2, b) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 35 Abs. 2, c) | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 37 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 37 Abs. 2, b) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 37 Abs. 2, c) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 37 Abs. 3 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 37 Abs. 4 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 37 Abs. 5 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 38 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 39 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 3 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 3, i) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 3, j) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 3, k) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 3, l) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 3, m) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 39 Abs. 4 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 40 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 40 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 40 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 40 Abs. 3 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 1, a) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 1, b) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 2, a) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 2, b) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 2, c) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 41 Abs. 3 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 42 Abs. 2 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 42 Abs. 3 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 43 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 44 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 44 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 45 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 45 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 46 Abs. 1<sup>bis</sup> | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 47 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 47 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 48 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 48 Abs. 2 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 49 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 49 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 49 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 49 Abs. 3 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 50 Abs. 2 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 52 Abs. 1 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 52 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 52 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 52 Abs. 3, a) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 52 Abs. 3, c) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 55 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 55 Abs. 4 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 56 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 56 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 56 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 56 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 56 Abs. 3 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 56 Abs. 4 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 56 Abs. 5 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 56 Abs. 6 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Titel 3.2a. | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56a | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56b | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56c | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56d | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56e | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56f | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56g | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56h | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56i | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 56j | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 66 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 66 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 71 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 71 Abs. 3, i) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 78 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 80 Abs. 6 | 24.09.2007 | 01.01.2008 | eingefügt | 1016 / 2007, S. 995 |
 | Art. 88 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 88 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 88 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 89 Abs. 1, e) | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 91 | 31.10.2016 | 13.01.2017 | aufgehoben | 1323 / 2016, S. 1477 |
 | Art. 91a | 31.10.2016 | 13.01.2017 | eingefügt | 1323 / 2016, S. 1477 |
 | Art. 91b | 31.10.2016 | 13.01.2017 | eingefügt | 1323 / 2016, S. 1477 |
+| Art. 96 | 11.06.2018 | 01.01.2019 | Titel geändert | 1360 / 2018, S. 872 |
+| Art. 96 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 96 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 96 Abs. 3 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 97 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 97 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 106 Abs. 2, f) | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 108 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 108 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 108 Abs. 2<sup>bis</sup> | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 108 Abs. 3 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
 | Art. 108 Abs. 4 | 20.03.2017 | 01.01.2018 | geändert | 1334 / 2017, S. 325 |
+| Art. 108 Abs. 4 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 108 Abs. 6 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
 | Art. 110 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, e) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 112 Abs. 4 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 113 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 113 Abs. 2 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 113 Abs. 4 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 120 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
+| Art. 121 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 | Art. 122 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 122a | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 123 Abs. 3 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 123 Abs. 4 | 11.06.2018 | 01.01.2019 | eingefügt | 1360 / 2018, S. 872 |
+| Art. 124 Abs. 1 | 11.06.2018 | 01.01.2019 | geändert | 1360 / 2018, S. 872 |
+| Art. 126 | 11.06.2018 | 01.01.2019 | aufgehoben | 1360 / 2018, S. 872 |
 
 [^1]: RPG (SR 700)
 [^2]: KV (bGS 111.1)
@@ -1492,24 +1803,27 @@ Lf. Nr. / Abl. 841
 [^5]: Art. 1 und 3 RPG
 [^6]: Insbesondere Art. 6 ff. RPG und Art. 4 ff. der Raumplanungsverordnung (RPV; SR 700.1)
 [^7]: MinVG (SR 725.116.2)
-[^8]: TVA (SR 814.600)
+[^8]: VVEA (SR 814.600)
 [^9]: Art. 1 und 3 RPG; Art. 1 Baugesetz
 [^10]: bGS 731.31
-[^11]: Art. 17 Abs. 2 des Gemeindegesetzes (bGS 151.11)
-[^12]: bGS 151.11
-[^13]: Enteignungsgesetz (bGS 711.1)
-[^14]: Enteignungsgesetz (bGS 711.1)
+[^11]: Art. 16a und Art. 24 ff. RPG
+[^12]: Art. 33 der Raumplanungsverordnung (RPV; SR 700.1)
+[^13]: bGS 151.11
+[^14]: ZGB (SR 210)
 [^15]: Enteignungsgesetz (bGS 711.1)
-[^16]: Gewässerschutzgesetz (GSchG; SR 814.20)
-[^17]: NHV (SR 451.1)
-[^18]: Direktzahlungsverordnung (DZV; SR 910.13)
-[^19]: ÖQV (SR 910.14)
-[^20]: Heute: Strassengesetz (StrG; bGS 731.11)
-[^21]: Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
-[^22]: EG zum ZGB (bGS 211.1)
-[^23]: Strafprozessordnung (StPO; SR 312.0)
-[^24]: bGS 721.1 (lf. Nr. 176)
-[^25]: bGS 721.1 (lf. Nr. 206)
-[^26]: bGS 211.1
-[^27]: Angenommen in der Volksabstimmung vom 19. Oktober 2003
-[^28]: 1. Januar 2004 (RRB vom 2. Dezember 2003; Abl. 2003, S. 1249)
+[^16]: Enteignungsgesetz (bGS 711.1)
+[^17]: Enteignungsgesetz (bGS 711.1)
+[^18]: Gewässerschutzgesetz (GSchG; SR 814.20)
+[^19]: NHV (SR 451.1)
+[^20]: Direktzahlungsverordnung (DZV; SR 910.13)
+[^21]: ÖQV (SR 910.14)
+[^22]: Heute: Strassengesetz (StrG; bGS 731.11)
+[^23]: ZGB (SR 210)
+[^24]: Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
+[^25]: EG zum ZGB (bGS 211.1)
+[^26]: Strafprozessordnung (StPO; SR 312.0)
+[^27]: bGS 721.1 (lf. Nr. 176)
+[^28]: bGS 721.1 (lf. Nr. 206)
+[^29]: bGS 211.1
+[^30]: Angenommen in der Volksabstimmung vom 19. Oktober 2003
+[^31]: 1. Januar 2004 (RRB vom 2. Dezember 2003; Abl. 2003, S. 1249)
