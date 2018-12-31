@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110604/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/202037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Finanz- und Lastenausgleich (FILAV)
-vom 22.08.2001 (Stand 01.01.2017)
+vom 22.08.2001 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG1)),
@@ -187,9 +187,16 @@ Art. 15
 Festsetzung des Zuschusses
 1
 Massgebend für einen Zuschuss sind folgende Faktoren: *
-a * der Anteil an Arbeitslosen an der Wohnbevölkerung,
-b * der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
-c * der Anteil an EL-Bezügerinnen und -bezügern an der Wohnbevölkerung
+a*
+b*
+c*
+d*
+
+der Anteil an Arbeitslosen an der Wohnbevölkerung,
+der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
+der Anteil an EL-Bezügerinnen und -bezügern an der Wohnbevölkerung,
+der Anteil an anerkannten Flüchtlingen und vorläufig Aufgenommenen an
+der Wohnbevölkerung.
 2
 Die Faktoren gemäss Absatz 1 werden in einem Soziallastenindex abgebildet,
 der periodisch aktualisiert wird. *
@@ -202,21 +209,21 @@ für die Anzahl der Arbeitslosen die Arbeitslosenstatistik des Staatssekretariat
 b
 für die Anzahl der Ausländerinnen und Ausländer die Daten der ständigen
 Wohnbevölkerung des Bundesamtes für Statistik,
-c
-für die Anzahl der EL-Bezügerinnen und -bezüger die Daten der Ausgleichskasse des Kantons Bern.
+c * für die Anzahl der EL-Bezügerinnen und -bezüger die Daten der Ausgleichskasse des Kantons Bern,
+d * für die Anzahl der anerkannten Flüchtlinge und vorläufig Aufgenommenen
+die Daten des Staatssekretariats für Migration.
 4
 Die für die Berechnung massgebende Wohnbevölkerung bestimmt sich nach
 Artikel 5. *
 5
 
 Die Berechnung des Zuschusses erfolgt gemäss der im Anhang wiedergegebenen Formel C. *
-6
-
-Die Finanzverwaltung verfügt die Zuschüsse jährlich bis Ende September. *
 
 5
+6
 
 631.111
+Die Finanzverwaltung verfügt die Zuschüsse jährlich bis Ende September. *
 
 4 Lastenausgleich
 4.1 Allgemeines *
@@ -254,9 +261,6 @@ des Jahres, in dem das abzurechnende Schuljahr zu Ende geht. 1) *
 
 Das Amt für Sozialversicherungen verfügt die Gemeindeanteile für die Lastenausgleiche Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige
 bis spätestens Ende Mai des Folgejahres. *
-4
-
-Das Sozialamt verfügt die Gemeindeanteile für den Lastenausgleich Sozialhilfe bis spätestens Ende Mai des Folgejahres. *
 
 1)
 
@@ -266,6 +270,9 @@ In Kraft am 1.8.2012
 
 6
 
+4
+
+Das Sozialamt verfügt die Gemeindeanteile für den Lastenausgleich Sozialhilfe bis spätestens Ende Mai des Folgejahres. *
 5
 
 Die Finanzverwaltung verfügt die Gemeindeanteile für den Lastenausgleich
@@ -307,7 +314,7 @@ die Strassenlänge pro Einwohner,
 die Anzahl Schülerinnen und Schüler pro Einwohner,
 die Anzahl Schülerinnen und Schüler pro Fläche.
 2
-Er wird mithilfe anerkannter statistischer Methoden alle fünf Jahre neu berechnet.
+…*
 3
 
 Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel E.
@@ -317,7 +324,6 @@ Art. 17c * 3. Schulsozialindex
 Der Schulsozialindex entspricht demjenigen nach Anhang 3 der Verordnung
 vom 19. September 2007 über die besonderen Massnahmen im Kindergarten
 und in der Volksschule (BMV1)).
-
 1)
 
 BSG 432.271.1
@@ -399,15 +405,7 @@ Der geografisch-topografische Zuschuss wird ab einem HEI von 140 bis zu einem HE
 2
 
 Die Berechnung des Kürzungsfaktors erfolgt gemäss der im Anhang wiedergegebenen Formel G. *
-Art. 21 *
-
-…
-
-Art. 22 *
-
-…
-
-Art. 23 *
+Art. 21–23 *
 
 …
 
@@ -536,11 +534,11 @@ Folgende Erlasse werden geändert:
 3.
 4.
 
-Verordnung vom 29. Juni 1983 über See- und Flussufer2):
-Wasserbauverordnung vom 15. November 19893):
+Verordnung vom 29. Juni 1983 über See- und Flussufer1):
+Wasserbauverordnung vom 15. November 19892):
 Verordnung vom 23. August 1995 über die Beiträge der Gemeinden an
-die Kosten des öffentlichen Verkehrs4):
-Kantonale Gewässerschutzverordnung vom 24. März 1999 5):
+die Kosten des öffentlichen Verkehrs3):
+Kantonale Gewässerschutzverordnung vom 24. März 19994):
 
 Art. 32
 Aufhebung eines Erlasses
@@ -558,10 +556,10 @@ Art. T1-1 *
 Zur Umstellung der Abrechnungsperiode auf das Schuljahr erstellt das Amt für
 zentrale Dienste der Erziehungsdirektion für den Lastenausgleich Lehrergehälter eine zusätzliche Abrechnung per 31. Juli 2012.
 
+1)
 2)
 3)
 4)
-5)
 
 BSG 704.111
 BSG 751.111.1
@@ -1077,23 +1075,53 @@ BAG-Fundstelle
 Beschluss
 26.10.2016
 26.10.2016
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
 
 631.111
 Inkrafttreten
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. T3-1
+Anhang 1
+Art. 15 Abs. 1, c
+Art. 15 Abs. 1, d
+Art. 15 Abs. 3, c
+Art. 15 Abs. 3, d
+Art. 17b Abs. 2
 Anhang 1
 
 Änderung
 eingefügt
 Inhalt geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+Inhalt geändert
 
 BAG-Fundstelle
 16-067
 16-067
+18-071
+18-071
+18-071
+18-071
+18-071
+18-071
 
 631.111
 
@@ -1129,8 +1157,12 @@ Art. 15 Abs. 1
 Art. 15 Abs. 1, a
 Art. 15 Abs. 1, b
 Art. 15 Abs. 1, c
+Art. 15 Abs. 1, c
+Art. 15 Abs. 1, d
 Art. 15 Abs. 2
 Art. 15 Abs. 3
+Art. 15 Abs. 3, c
+Art. 15 Abs. 3, d
 Art. 15 Abs. 4
 Art. 15 Abs. 5
 Art. 15 Abs. 6
@@ -1139,10 +1171,6 @@ Titel 4.1
 Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 2, a
-Art. 16 Abs. 2, b
-Art. 16 Abs. 2, c
 
 Beschluss
 22.08.2001
@@ -1173,8 +1201,12 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
+24.10.2018
+24.10.2018
 26.10.2011
 26.10.2011
+24.10.2018
+24.10.2018
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1183,10 +1215,6 @@ Beschluss
 27.11.2002
 26.10.2011
 29.10.2014
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
 
 Inkrafttreten
 01.10.2001
@@ -1217,8 +1245,12 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2019
+01.01.2019
 01.01.2012
 01.01.2012
+01.01.2019
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1227,10 +1259,6 @@ Inkrafttreten
 01.01.2003
 01.01.2012
 01.01.2015
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
 Erstfassung
@@ -1261,7 +1289,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1271,10 +1303,6 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 01-60
@@ -1305,8 +1333,12 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+18-071
+18-071
 11-123 | 12-12
 11-123 | 12-12
+18-071
+18-071
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1315,13 +1347,13 @@ BAG-Fundstelle
 03-5
 11-129
 14-100
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 
 17
 Element
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 16 Abs. 2, c
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2, d
 Art. 17 Abs. 1
@@ -1335,6 +1367,7 @@ Art. 17 Abs. 5
 Titel 4.2
 Art. 17a
 Art. 17b
+Art. 17b Abs. 2
 Art. 17c
 Art. 17d
 Art. 18 Abs. 1
@@ -1362,14 +1395,13 @@ Art. 26 Abs. 1
 Art. 28 Abs. 3
 Titel T1
 Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-Anhang 1
 
 631.111
 Beschluss
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
 29.10.2014
 26.10.2011
 26.10.2011
@@ -1383,6 +1415,7 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
+24.10.2018
 26.10.2011
 26.10.2011
 27.11.2002
@@ -1409,14 +1442,13 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
-26.10.2011
-02.04.2014
-02.04.2014
-26.10.2016
-26.10.2016
 26.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2015
 01.01.2012
 01.01.2012
@@ -1430,6 +1462,7 @@ Inkrafttreten
 01.01.2012
 01.08.2012
 01.08.2012
+01.01.2019
 01.08.2012
 01.08.2012
 01.01.2003
@@ -1456,16 +1489,15 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
 01.01.2012
 
 Änderung
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1477,6 +1509,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -1504,13 +1537,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 14-100
 11-123 | 12-12
 11-123 | 12-12
@@ -1524,6 +1556,7 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+18-071
 11-123 | 12-12
 11-123 | 12-12
 03-5
@@ -1551,62 +1584,83 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
-14-37
-14-37
-16-067
-16-067
-11-123 | 12-12
 
 631.111
 Element
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 
 18
 Beschluss
+02.04.2014
+02.04.2014
+26.10.2016
+26.10.2016
+26.10.2011
 26.10.2011
 26.10.2016
+24.10.2018
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2012
 01.08.2012
 01.01.2017
+01.01.2019
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-37
+14-37
+16-067
+16-067
+11-123 | 12-12
 11-123 | 12-12
 16-067
+18-071
 
 1
 
 631.111-A1
 
 Anhang 1
-(Stand 01.01.2017)
+(Stand 01.01.2019)
 
 A Zuschuss Fläche (Art. 12)
 Schlüsselzahl
-SZ = [FlE − (
+SZ  [FlE  (
 
-MFlE × 80
-)] × WB
+MFlE  80
+)]  WB
 100
 
 Wobei
 SZ
-
 = Schlüsselzahl der Gemeinde
-
-FlE
-= Fläche pro Einwohner
+FlE = Fläche pro Einwohner
 MFlE = Median Fläche pro Einwohner aller Gemeinden
-WB
-= Wohnbevölkerung
+WB = Wohnbevölkerung
 
 Masszahl
-MZ =
+MZ 
 
 SMFl
 SSZ
@@ -1617,7 +1671,7 @@ SMFl = Gesamtsumme der für den Zuschuss Fläche zur Verfügung stehenden Mittel
 SSZ = Gesamtsumme aller Schlüsselzahlen
 
 Zuschuss
-Z = SZ × MZ
+Z  SZ  MZ
 
 Wobei
 Z
@@ -1634,10 +1688,10 @@ MZ
 
 B Zuschuss Strassenlänge (Art. 13)
 Schlüsselzahl
-SZ = [StrE − (
+SZ  [StrE  (
 
-MStrE × 80
-)] × WB
+MStrE  80
+)]  WB
 100
 
 Wobei
@@ -1652,7 +1706,7 @@ WB
 = Wohnbevölkerung
 
 Masszahl
-MZ =
+MZ 
 
 SMStr
 SSZ
@@ -1665,7 +1719,7 @@ SSZ
 = Gesamtsumme aller Schlüsselzahlen
 
 Zuschuss
-Z = SZ × MZ
+Z  SZ  MZ
 
 Wobei
 Z
@@ -1676,29 +1730,29 @@ MZ
 = Schlüsselzahl der Gemeinde
 = Masszahl
 
-C Zuschuss sozio-demografische Lasten (Art. 15)
-Regressionsgleichung zur Berechnung der abgeltungsberechtigten
-Kosten
-yg = 1223 x (AAusg) + 13546 x (AArbg) + 3416 x (AELg) + 233
-Bevg x (ỹg – ỹMin)
-Index Zg =
-N
-∑ 1 Bevg x (ỹg – ỹMin)
-
 3
 
 631.111-A1
 
+C Zuschuss sozio-demografische Lasten (Art. 15)
+Regressionsgleichung zur Berechnung der abgeltungsberechtigten
+Kosten
+yg = 937 x (AAusg) + 19371 x (AArbg) + 4880 x (AELg) + 10727 x (AFlg) - 173
+Bevg x (ỹg – ỹMin)
+Index Zg =
+N
+ 1 Bevg x (ỹg – ỹMin)
 Wobei
-ỹMin = Min(ỹg) für 1 ≤ g ≤ N
+ỹMin = Min(ỹg) für 1  g  N
 K
 
-ỹg = ∑ βjxj gegeben xj ist eine abgeltungsberechtigte Variable
+ỹg =  jxj gegeben xj ist eine abgeltungsberechtigte Variable
 j
 
 AAusg
 AArbg
 AELg
+AFlg
 Bevg
 yg
 Index Zg
@@ -1706,6 +1760,7 @@ Index Zg
 Anteil Ausländer der Gemeinde g
 Anteil Arbeitslose der Gemeinde g
 Anteil EL-Bezüger der Gemeinde g
+Anteil anerkannte Flüchtlinge und vorläufig Aufgenommene der Gemeinde g
 Bevölkerung der Gemeinde g
 abgeltungsberechtigte Kosten der Gemeinde g
 Soziallastenindex (absolut) der Gemeinde g
@@ -1713,7 +1768,7 @@ Soziallastenindex (absolut) der Gemeinde g
 Zuschuss
 Zusg = (Index Zg) x ZusT
 N
-∑ 1 Indexg
+ 1 Indexg
 
 Wobei
 Index Zg
@@ -1731,17 +1786,21 @@ Bg = Schg x MZBasis
 MZBasis = 20% x SPK x Basis
 SSch
 Wobei
+
+4
 Schg
 MZBasis
 SPK
 Basis
 SSch
 
+631.111-A1
 Anzahl Schüler mit gesetzlichem Wohnsitz in der Gemeinde g
 Masszahl für den Basisanteil
 Summe aller Aufwendungen gemäss Art. 24 Abs. 1 FILAG
 Nicht indexierter Teil des Kostenanteils nach Schülerzahl in %
-Gesamtsumme aller Schüler mit gesetzlichem Wohnsitz in den Gemeinden
+Gesamtsumme aller Schüler mit gesetzlichem Wohnsitz in den
+Gemeinden
 
 Indexierter Anteil
 Ig = SchIndex g x MZIndex
@@ -1752,12 +1811,7 @@ MZIndex =
 20% x SPK x Variabel
 SSCHIndex
 
-4
-
-631.111-A1
-
 Wobei
-
 SchIndex g
 MZIndex
 SPK
@@ -1780,8 +1834,8 @@ Wert des Schullastenindex der Gemeinde g
 
 Kostenanteil nach Schülerzahl
 KaSchg = Bg + Ig
-Wobei
 
+Wobei
 KaSchg
 Bg
 Ig
@@ -1789,6 +1843,10 @@ Ig
 Kostenanteil nach Schülerzahl der Gemeinde g in CHF
 Basisanteil der Gemeinde g in CHF
 Indexierter Anteil der Gemeinde g in CHF
+
+5
+
+631.111-A1
 
 E Schullastenindex (Art. 17b)
 Regressionsgleichung zur Berechnung der abgeltungsberechtigten
@@ -1801,29 +1859,25 @@ MKg
 SBnormg
 
 Wobei
-ỹMin = Min(ỹg) für 1 ≤ g ≤ N
+ỹMin = Min(ỹg) für 1  g  N
 K
 
-ỹg = ∑ βjxj gegeben xj ist eine abgeltungsberechtigte Variable
+ỹg =  jxj gegeben xj ist eine abgeltungsberechtigte Variable
 j
 
 SLIg
 MKg
 SF
 SBnormg
-
-Wert des Schullastenindexes der Gemeinde g (Zuschlagsfaktor)
-Mehrkosten der Gemeinde g (im Vergleich zu den minimalen Kosten)
-Skalierungsfaktor für Unterschied Wohnort-/Standortschüler
-Schülerbeiträge in der Gemeinde g (Basis Normkosten)
-
-5
 Schg
 StrEg
 SchEg
 SchFg
 
-631.111-A1
+Wert des Schullastenindexes der Gemeinde g (Zuschlagsfaktor)
+Mehrkosten der Gemeinde g (im Vergleich zu den minimalen Kosten)
+Skalierungsfaktor für Unterschied Wohnort-/Standortschüler
+Schülerbeiträge in der Gemeinde g (Basis Normkosten)
 Anzahl Schüler mit gesetzlichem Wohnsitz in der Gemeinde g
 Strassenlänge pro Einwohner der Gemeinde g
 Anzahl Schüler pro Einwohner der Gemeinde g
@@ -1851,6 +1905,10 @@ BSKg =
 massgebendes Eigenkapital
 Wohnbevölkerung
 
+6
+
+631.111-A1
+
 Wobei
 ZBAg
 NZBg
@@ -1861,10 +1919,6 @@ Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
 Kennzahl „Nettozinsbelastungsanteil“ der Gemeinde g
 Kennzahl „Bruttoverschuldungsanteil“ der Gemeinde g
 Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde g
-
-6
-
-631.111-A1
 
 Laufender Ertrag
 Rubrik
@@ -1960,8 +2014,6 @@ Beteiligungsertrag Finanzvermögen
 
 442
 
-34
-
 Liegenschaftsertrag Finanzvermögen
 
 -
@@ -1977,6 +2029,12 @@ Wertberichtigungen Anlagen Finanzvermögen
 Finanzaufwand netto
 
 =
+
+34
+
+7
+
+631.111-A1
 
 Nettozinsaufwand
 Rubrik
@@ -1996,10 +2054,6 @@ Zinsertrag
 Nettozinsaufwand
 
 =
-
-7
-
-631.111-A1
 
 Direkter Steuerertrag
 Rubrik
@@ -2037,6 +2091,10 @@ Vorfinanzierung (Werterhalt) Wasserversorgung
 
 -
 
+290
+
+-
+
 29301
 
 Vorfinanzierung (Werterhalt) Abwasserentsorgung
@@ -2051,7 +2109,6 @@ massgebendes Eigenkapital
 
 Konten
 29
-290
 
 Standardisierung der Kennzahlen
 ZBVAg =
@@ -2081,47 +2138,20 @@ BSK
 Wobei
 BVAg
 NZBg
+
+Kennzahl „Bruttoverschuldungsanteil“ der Gemeinde g
+Kennzahl „Nettozinsbelastungsanteil“ der Gemeinde g
+
+8
 ZBAg
 BSKg
-������
+̅̅̅̅̅̅
 BVA
 NZB
 ZBA
 BSK
-
-Kennzahl „Bruttoverschuldungsanteil“ der Gemeinde g
-Kennzahl „Nettozinsbelastungsanteil“ der Gemeinde g
-Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
-Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde g
-Mittelwert der Kennzahlen „Bruttoverschuldungsanteil“
-der Gemeinden
-Mittelwert der Kennzahlen „Nettozinsbelastungsanteil“ der Gemeinden
-Mittelwert der Kennzahlen „Zinsbelastungsanteil“ der Gemeinden
-Mittelwert der Kennzahlen „Bilanzsituation pro Kopf“ der Gemeinden
-
-8
-
-631.111-A1
-
 S
-
-Standardabweichung der Kennzahlen „Bruttoverschuldungsanteil“
-der Gemeinden
-Standardabweichung der Kennzahlen „Nettozinsbelastungsanteil“
-der Gemeinden
-Standardabweichung der Kennzahlen „Zinsbelastungsanteil“ der
-Gemeinden
-Standardabweichung der Kennzahlen „Bilanzsituation pro Kopf“
-der Gemeinden
-Standardisierte Kennzahl „Bruttoverschuldungsanteil“
-der Gemeinde g
-Standardisierte Kennzahl „Nettozinsbelastungsanteil“
-der Gemeinde g
-Standardisierte Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
-Standardisierte Kennzahl „Bilanzsituation pro Kopf“der Gemeinde g
-
 BVA
-
 S
 
 NZB
@@ -2138,6 +2168,29 @@ ZBVAg
 ZNZBg
 ZZBAg
 ZBSKg
+
+631.111-A1
+Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
+Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde g
+Mittelwert der Kennzahlen „Bruttoverschuldungsanteil“
+der Gemeinden
+Mittelwert der Kennzahlen „Nettozinsbelastungsanteil“ der Gemeinden
+Mittelwert der Kennzahlen „Zinsbelastungsanteil“ der Gemeinden
+Mittelwert der Kennzahlen „Bilanzsituation pro Kopf“ der Gemeinden
+Standardabweichung der Kennzahlen „Bruttoverschuldungsanteil“
+der Gemeinden
+Standardabweichung der Kennzahlen „Nettozinsbelastungsanteil“
+der Gemeinden
+Standardabweichung der Kennzahlen „Zinsbelastungsanteil“ der
+Gemeinden
+Standardabweichung der Kennzahlen „Bilanzsituation pro Kopf“
+der Gemeinden
+Standardisierte Kennzahl „Bruttoverschuldungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Nettozinsbelastungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
+Standardisierte Kennzahl „Bilanzsituation pro Kopf“der Gemeinde g
 
 Kennzahlenmix
 KMixg =
@@ -2162,6 +2215,10 @@ der Gemeinde g
 Standardisierte Kennzahl „Bilanzsituation pro Kopf“
 der Gemeinde g
 
+9
+
+631.111-A1
+
 Kürzungsfaktor
 KFakg = (KMixg – UBbw) ×
 
@@ -2178,10 +2235,6 @@ Kennzahlenmix der Gemeinde g
 Oberer Bandbreitenwert des Kennzahlenmix
 Unterer Bandbreitenwert des Kennzahlenmix
 Kürzungsfaktor der Gemeinde g in Prozent
-
-9
-
-631.111-A1
 
 G Kürzungsfaktor beim geografisch-topografischen
 Zuschuss (Art. 20)
