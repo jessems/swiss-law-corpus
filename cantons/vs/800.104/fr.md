@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/96450/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/96452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 sur les frais relatifs à l'application de la loi sur
 la santé
-du 18.12.2013 (état 01.01.2017)
+du 18.12.2013 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les professions médicales universitaires du 23 juin
@@ -72,31 +72,40 @@ Lors de la délivrance d'une autorisation de pratique pour les professions
 médicales au sens de la loi fédérale sur les professions médicales universitaires 23 juin 2006, les émoluments suivants sont perçus:
 1
 
-a)
+a) * médecin autorisé à titre indépendant (comprenant le cours de formation obligatoire sur la
+connaissance du système de santé valaisan organisé par le service de la santé publique)
+Fr. 700
+a )*
+pharmacien, dentiste et chiropraticien autorisé à
+titre indépendant
+Fr. 600
 b)
-c)
-
-médecin, pharmacien, dentiste et chiropraticien
-autorisé à titre indépendant
 médecin, pharmacien, dentiste et chiropraticien
 autorisé à titre dépendant
-médecin-assistant et chiropraticien-assistant
-
 Fr. 600
-Fr. 600
-Fr. 200
+bis
 
 2
 
 800.104
-d)
+c)
 
-e)
+médecin-assistant
+
+et
+
+chiropraticien-assistant
+
+d)
 
 transformation d'une autorisation de médecin
 dentiste assistant délivré sous l'ancien droit pour
 une durée déterminée en autorisation à titre dépendant à durée indéterminée
 prolongation d'une autorisation
+
+Fr. 200
+
+e)
 
 Fr. 200
 Fr. 150
@@ -161,7 +170,6 @@ Fr. 1'500 à 3'000
 Fr. 1'500
 Fr. 500 à 1'500
 Fr. 1'000
-
 3
 
 800.104
@@ -467,18 +475,28 @@ Acte législatif
 BO/Abl. 52/2013
 
 19.10.2016
+21.11.2018
+21.11.2018
 
 01.01.2017
+01.01.2019
+01.01.2019
 
 Art. 5a
+Art. 3 al. 1, a)
+Art. 3 al. 1, a bis)
 
 première
 version
+introduit
+modifié
 introduit
 
 8
 
 BO/Abl. 44/2016
+RO/AGS 2018-067
+RO/AGS 2018-067
 
 800.104
 
@@ -495,10 +513,16 @@ Entrée en
 vigueur
 01.01.2014
 
+Art. 3 al. 1, a)
+Art. 3 al. 1, a bis)
 Art. 5a
 
+21.11.2018
+21.11.2018
 19.10.2016
 
+01.01.2019
+01.01.2019
 01.01.2017
 
 Modification
@@ -507,9 +531,13 @@ Source publication
 
 première
 version
+modifié
+introduit
 introduit
 
 BO/Abl. 52/2013
+RO/AGS 2018-067
+RO/AGS 2018-067
 BO/Abl. 44/2016
 
 9
