@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.206"
 title: "Verordnung zur Förderung ambulanter Behandlungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/813.206-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/813.206-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24055"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,7 +24,7 @@ verfügt:
 
 Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und Behandlungen nur bei Vorliegen besonderer Umstände nach § 19 a Abs. 2 SPFG[^3] an den Kosten der stationären Durchführung.
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | 1. Augen |  |
 | 1.1 Katarakt |  |
@@ -69,7 +69,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z80.44 | Durchtrennung von Gelenkskapsel, Ligament oder Knorpel an Hand und Finger |
 | Z80.44.0 | Detail der Subkategorie 80.44 |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z80.44.99 | Durchtrennung von Gelenkskapsel, Ligament oder Knorpel an Hand und Finger, sonstige |
 | Z80.74 | Synovektomie an Hand und Finger |
@@ -94,7 +94,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z80.93.0 | Detail der Subkategorie 80.93 |
 | Z80.93.00 | Sonstige Exzision am Handgelenk, n.n.bez. |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z80.93.10 | Arthroskopische Exzision am Handgelenk |
 | Z80.93.11 | Entnahme eines Knorpeltransplantates am Handgelenk |
@@ -119,7 +119,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z77.89.0 | Detail der Subkategorie 77.89 |
 | Z77.89.40 | Sonstige partielle Knochenresektion an Phalangen des Fusses |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z77.99 | Totale Knochenresektionen an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen |
 | Z77.99.0 | Detail der Subkategorie 77.99 |
@@ -139,7 +139,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z78.63 | Knochenimplantatentfernung an Radius und Ulna |
 | Z78.63.00 | Knochenimplantatentfernung an Radius und Ulna, n.n.bez. |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z78.63.01 | Knochenimplantatentfernung an Radius und Ulna, (intramedullärer) Draht, Schraube, Zuggurtung/Cerclage, (winkelstabile) Platte, Winkelplatte/Kondylenplatte, Marknagel, Verriegelungs-nagel, Transfixationsnagel, Fixateur externe, Ringfixateur, (Blount-)Klammern |
 | Z78.63.05 | Knochenimplantatentfernung an Radius und Ulna, Entfernung eines Knochen(teil)ersatzes an Radius und Ulna |
@@ -158,7 +158,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z78.66.99 | Knochenimplantatentfernung an der Patella, sonstige |
 | Z78.67 | Knochenimplantatentfernung an Tibia und Fibula |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z78.67.00 | Knochenimplantatentfernung an Tibia und Fibula, n.n.bez. |
 | Z78.67.01 | Knochenimplantatentfernung an Tibia und Fibula, (intramedullärer) Draht, Schraube, Zuggurtung/Cerclage, Fixateur externe, Ringfixateur, (Blount-)Klammern |
@@ -177,7 +177,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z78.69 | Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen |
 | Z78.69.00 | Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen, n.n.bez. |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z78.69.11 | Knochenimplantatentfernung an Phalangen der Hand, (intramedullärer) Draht, Schraube, Zuggurtung/Cerclage, (winkelstabile) Platte, Fixateur externe, (Blount-)Klammern |
 | Z78.69.15 | Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen, Entfernung eines Knochen(teil)ersatzes an Phalangen der Hand |
@@ -197,7 +197,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z80.26.99 | Arthroskopie des Knies, sonstige |
 | Z80.6 | Meniskektomie am Knie |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z80.6X | Meniskektomie am Knie |
 | Z80.6X.0 | Detail der Subkategorie 80.6X |
@@ -223,7 +223,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z37.20.22 | Herz Testen bei implantiertem Kardioverter/Defibrillator (ICD) mit der Möglichkeit der Fernüberwachung |
 | Z37.20.99 | Nicht-invasive programmierte elektrische Stimulation (NIPS), sonstige |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z37.21 | Rechtsherzkatheter |
 | Z37.22 | Linksherzkatheter |
@@ -249,7 +249,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z37.8A.21 | Implantation eines Zweikammer-Schrittmachers, ohne antitachy-karde Stimulation |
 | Z37.8A.22 | Implantation eines Zweikammer-Schrittmachers, mit antitachy-karder Stimulation |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z37.8A.3 | Implantation eines Resynchronisationsherzschrittmachers (CRT-P) |
 | Z37.8A.31 | Implantation eines Resynchronisationsherzschrittmachers (CRT-P) |
@@ -269,7 +269,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z38.59.21 exkl. beidseitiger Eingriff<sup>1</sup> | Crossektomie und Stripping, V. saphena magna |
 | Z38.59.22 exkl. beidseitiger Eingriff<sup>1</sup> | Crossektomie und Stripping, V. saphena parva |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z38.59.23 exkl. beidseitiger Eingriff<sup>1</sup> | Crossektomie und Stripping, Vv. saphenae magna et parva |
 | Z38.59.30 exkl. beidseitiger Eingriff<sup>1</sup> | (Isolierte) Crossektomie, n.n.bez. |
@@ -284,10 +284,10 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z38.59.99 | Ligatur und Stripping von Varizen der unteren Extremität, sonstige |
 | Z38.6 | Sonstige Exzision von Gefässen |
 | Z38.69 | Sonstige Exzision von Venen der unteren Extremität |
-| 4.2 Perkutane transluminale Angioplastik inkl. Ballondilatation |  |
+| 4.2 Perkutane transluminale Angioplastik inkl. Ballondilatation, i. d. R. exkl. Zugang mittels einer Schleuse grösser als 6F<sup>[^4]</sup> |  |
 | Z39.5 | Sonstige plastische Rekonstruktion von Gefässen |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z39.50 | Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herz-kranzgefäss(en) |
 | Z39.50.0 | Detail der Subkategorie 39.50 |
@@ -300,18 +300,16 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z39.50.19 | Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herz-kranzgefäss(en) mit sonstiger Ballon |
 | Z39.50.20 | Angioplastik Blade- Laserangioplastie an sonstigem(n) Nicht-Herzkranzgefäss(en) |
 | Z39.50.99 | Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herz-kranzgefäss(en), sonstige |
-
-# 5. Chirurgie 5.1 Hämorrhoiden
-
+| 5. Chirurgie |  |
+| 5.1 Hämorrhoiden |  |
 | Z49.4 | Eingriffe an Hämorrhoiden |
-|---|---|
 | Z49.41 | Reposition von Hämorrhoiden |
 | Z49.42 | Injektion in Hämorrhoiden |
 | Z49.43 | Kauterisierung von Hämorrhoiden |
 | Z49.44 | Destruktion von Hämorrhoiden durch Kryotherapie |
 | Z49.45 | Ligatur von Hämorrhoiden |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z49.46 | Exzision von Hämorrhoiden |
 | Z49.46.0 | Detail der Subkategorie 49.46 |
@@ -338,7 +336,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z53.07 | Operation einer Inguinalhernie, laparoskopisch<sup>2</sup> |
 | Z53.07.0 | Detail der Subkategorie 53.07<sup>2</sup> |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z53.07.11 | Operation einer Inguinalhernie, laparoskopisch, ohne Implantation von Membranen oder Netzen<sup>2</sup> |
 | Z53.07.21 | Operation einer Inguinalhernie, laparoskopisch, mit Implantation von Membranen und Netzen<sup>2</sup> |
@@ -362,7 +360,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z67.34 | Destruktion von Läsion oder Gewebe an der Zervix durch Elektro-koagulation |
 | Z67.35 | Destruktion von Läsion oder Gewebe an der Zervix durch Laser-koagulation |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z67.39 | Sonstige Exzision oder Destruktion von Läsion oder Gewebe an der Zervix, sonstige |
 | 6.2 Eingriffe am Uterus |  |
@@ -385,7 +383,7 @@ Der Kanton beteiligt sich bei den nachfolgend aufgeführten Untersuchungen und B
 | Z69.02 | Dilatation und Curettage im Anschluss an Geburt oder Abort |
 | Z69.09 | Dilatation und Curettage am Uterus, sonstige |
 
-| Kategorie/ CHOP 2018 | Bezeichnung |
+| Kategorie/ CHOP 2019 | Bezeichnung |
 |---|---|
 | Z69.5 | Aspirationscurettage am Uterus |
 | Z69.51 | Aspirationscurettage am Uterus zur Beendigung einer Schwangerschaft |
@@ -413,4 +411,5 @@ Die grau unterlegten CHOP-Codes sind Titel und dürfen nicht codiert werden.
 
 [^1]: OS 72, 664; Begründung siehe ABl 2017-11-03.
 [^2]: Inkrafttreten: 1. Januar 2018.
-[^3]: LS 813.20. Kodierung mit ICD-Kode für Seitigkeit. Gilt nicht, falls die Behandlung nicht auf der definitiven Liste des Bundes (BAG) aufgeführt sein wird.
+[^3]: LS 813.20.
+[^4]: Fassung gemäss Vfg. vom 24. Oktober 2018 (OS 73, 596; ABl 2018-11-09). In Kraft seit 1. Januar 2019. Kodierung mit ICD-Kode für Seitigkeit. Gilt nicht, falls die Behandlung nicht auf der definitiven Liste des Bundes (BAG) aufgeführt sein wird.
