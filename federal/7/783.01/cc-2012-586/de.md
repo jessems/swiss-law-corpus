@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Postverordnung vom 29. August 2012 (VPG)"
 short: "VPG"
 lang: "de"
-version: "2015-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20150728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20150728-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Postverordnung
 783.01
 
 (VPG)
-vom 29. August 2012 (Stand am 28. Juli 2015)
+vom 29. August 2012 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 2, 6 Absatz 5, 7 Absatz 5, 9 Absatz 2, 10,
@@ -790,30 +790,30 @@ netz.
 schen Nutzungsbedürfnissen der Bevölkerung und der Wirtschaft.
 4 Das Poststellen- und Postagenturennetz muss gewährleisten, dass 90 Prozent der
 
-ständigen Wohnbevölkerung zu Fuss oder mit öffentlichen Verkehrsmitteln eine
-Poststelle oder Postagentur innerhalb von 20 Minuten erreichen können. Bietet die
-Post einen Hausservice an, so gelten für die betroffenen Haushalte 30 Minuten.
+ständigen Wohnbevölkerung eines Kantons zu Fuss oder mit öffentlichen Verkehrsmitteln eine Poststelle oder Postagentur innerhalb von 20 Minuten erreichen
+können. Bietet die Post einen Hausservice an, so gelten für die betroffenen Haushalte 30 Minuten.8
 5 Als Hausservice gilt die Annahme von Postsendungen nach Artikel 29 Absatz 1
 
 Buchstabe a und Absatz 2 Buchstabe a bei der Absenderin oder beim Absender.
+5bis In
+
+städtischen Gebieten und Agglomerationen gemäss Bundesstatistik muss
+mindestens ein bedienter Zugangspunkt gewährleistet sein. Wird die Schwelle von
+jeweils 15 000 Einwohnerinnen und Einwohnern oder Beschäftigten überschritten,
+so ist ein weiterer bedienter Zugangspunkt zu betreiben.9
 6 Die Methode zur Messung der Erreichbarkeit muss wissenschaftlich anerkannt und
 
 von einer unabhängigen Fachstelle zertifiziert sein. Sie berücksichtigt den Stand der
 Technik.
 7 Die PostCom genehmigt die Methode und die Messinstrumente.
 
-Art. 34
+8
+9
 
-Verfahren bei einer Schliessung oder Verlegung einer Poststelle
-oder Postagentur
-
-1 Vor der Schliessung oder Verlegung einer Poststelle oder Postagentur hört die Post
-
-die Behörden der betroffenen Gemeinden an. Sie strebt eine einvernehmliche
-Lösung an.
-2 Die Post informiert die zuständige kantonale Stelle über die Gesprächsaufnahme
-
-und das Ergebnis.
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
 
 11
 
@@ -821,13 +821,34 @@ und das Ergebnis.
 
 Post
 
+8 Die Post und die Kantone stehen zur Planung und Koordination des Poststellen-
+
+und Postagenturennetzes in ihrem Gebiet regelmässig im Dialog. Die Kantone
+stellen die Kommunikation mit ihren Gemeinden sicher.10
+9 Die Post stellt im Internet ein interaktives System mit Suchfunktion und Karte zur
+Verfügung, das über die Standorte der Zugangspunkte Auskunft gibt.11
+
+Art. 34
+
+Verfahren bei einer Schliessung oder Verlegung einer Poststelle
+oder Postagentur
+
+1 Mindestens sechs Monate vor der Schliessung oder Verlegung einer Poststelle oder
+
+Postagentur hört die Post die Behörden der betroffenen Gemeinden an. Sie strebt
+eine einvernehmliche Lösung an.12
+2 Die Post informiert die zuständige kantonale Stelle über die Gesprächsaufnahme
+
+und das Ergebnis.
 3 Kommt
 
 keine einvernehmliche Lösung zustande, so können die Behörden der
 betroffenen Gemeinden innerhalb von 30 Tagen nach Bekanntgabe des Entscheids
 der Post die PostCom anrufen.
 
-4 Die PostCom kann die betroffenen Stellen zu einer Verhandlung einladen.
+4 Die PostCom führt ein Schlichtungsverfahren zwischen der Post und den Behörden
+
+der beteiligten Gemeinden durch. Sie kann die betroffenen Stellen zu einer Verhandlung einladen und den betroffenen Kantonen Gelegenheit zur Stellungnahme geben.13
 5 Nach der Anrufung gibt die PostCom innerhalb von sechs Monaten eine Empfeh-
 
 lung zuhanden der Post ab. Dabei prüft sie, ob:
@@ -835,10 +856,8 @@ a.
 
 die Post die Vorgaben nach Absatz 1 eingehalten hat;
 
-b.
-
-die Vorgaben zur Erreichbarkeit nach Artikel 33 eingehalten bleiben; und
-
+b.14 die Vorgaben zur Erreichbarkeit nach den Artikeln 33 und 44 eingehalten
+bleiben; und
 c.
 
 der Entscheid der Post die regionalen Gegebenheiten berücksichtigt.
@@ -850,6 +869,30 @@ gültig über die Schliessung oder Verlegung der betreffenden Poststelle oder Po
 8 Vor der Eröffnung der Empfehlung der PostCom darf die Post die betreffende
 
 Poststelle oder Postagentur weder schliessen noch verlegen.
+
+10
+11
+12
+13
+14
+
+12
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+
+783.01
+
+Postverordnung
+
 Art. 35
 
 Ausschluss von der Beförderung
@@ -886,9 +929,6 @@ Zeitungen und Zeitschriften mit Anspruch auf Zustellermässigung
 Erhaltung einer vielfältigen Regional- und Lokalpresse werden Zustellermässigungen gewährt. Anspruch auf Zustellermässigung haben Tages- und
 Wochenzeitungen nach Artikel 16 Absatz 4 Buchstabe a PG. Als Regional- und
 Lokalpresse gelten Tages- und Wochenzeitungen, die:
-
-12
-
 a.
 
 abonniert sind;
@@ -900,10 +940,6 @@ der Post zur Tageszustellung übergeben werden;
 c.
 
 vorwiegend in der Schweiz verbreitet werden;
-
-Postverordnung
-
-783.01
 
 d.
 
@@ -944,6 +980,12 @@ l.
 zu keinem Kopfblattverbund mit einer Gesamtauflage von durchschnittlich
 mehr als 100 000 Exemplaren pro Ausgabe gehören, wobei sich die Gesamtauflage durch Addition der beglaubigten Auflagen der Kopfblätter und der
 Hauptzeitung pro Ausgabe ergibt und von einer unabhängigen und anerkannten Prüfstelle beglaubigt sein muss; und
+
+13
+
+783.01
+
+Post
 
 m. mit den Beilagen höchstens 1 kg wiegen.
 2 Nicht als Kopfblatt nach Absatz 1 Buchstabe l gilt eine Tages- oder Wochenzei-
@@ -990,12 +1032,6 @@ g.
 
 einen redaktionellen Anteil von mindestens 50 Prozent aufweisen;
 
-13
-
-783.01
-
-Post
-
 h.
 
 eine Auflage von durchschnittlich mindestens 1000 und höchstens 300 000
@@ -1035,6 +1071,12 @@ das BAKOM das Gesuch gut, so hat die Gesuchstellerin oder der
 Gesuchsteller ab dem ersten Tag des Monats, nach dem das Gesuch eingereicht
 wurde, Anspruch auf Zustellermässigung.
 
+14
+
+783.01
+
+Postverordnung
+
 3 Die Anspruchsberechtigten haben dem BAKOM jährlich eine Selbstdeklaration
 
 einzureichen.
@@ -1048,7 +1090,7 @@ schriftlich zu melden. Die Anspruchsberechtigung endet am letzten Tag des Monats
 in dem die Bedingungen nicht mehr erfüllt werden.
 6 Im Übrigen gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober
 
-19908.
+199015.
 
 3. Abschnitt:
 Sondermarken mit und ohne Zuschlag auf den Verkaufspreis
@@ -1058,17 +1100,6 @@ Grundsatz
 
 Die Post kann Sondermarken mit oder ohne Zuschlag auf den Verkaufspreis
 (Zuschlag) herausgeben.
-
-8
-
-14
-
-SR 616.1
-
-783.01
-
-Postverordnung
-
 Art. 39
 
 Herausgabe von Sondermarken mit Zuschlag
@@ -1097,6 +1128,17 @@ Herausgabe von Sondermarken mit Zuschlag
 für besondere Veranstaltungen
 
 Die Post kann für besondere Veranstaltungen, insbesondere nationale oder internationale Ausstellungen über Philatelie, Sondermarken mit Zuschlag herausgeben.
+
+15
+
+SR 616.1
+
+15
+
+783.01
+
+Post
+
 Art. 42
 
 Herausgabe von Sondermarken ohne Zuschlag
@@ -1137,13 +1179,6 @@ Angebote
 
 Dienstleistungen des Zahlungsverkehrs in Schweizer Franken für natürliche und
 juristische Personen mit Wohnsitz, Sitz oder Niederlassung in der Schweiz:
-
-15
-
-783.01
-
-Post
-
 a.
 
 das Eröffnen und Führen eines Zahlungsverkehrskontos;
@@ -1176,14 +1211,33 @@ Zugang zu den Dienstleistungen des Zahlungsverkehrs
 
 1 Der Zugang zu den Dienstleistungen des Zahlungsverkehrs ist angemessen, wenn
 
-für 90 Prozent der ständigen Wohnbevölkerung die Dienstleistungen nach Artikel 43
-Absatz 1 Buchstaben c–e zu Fuss oder mit öffentlichen Verkehrsmitteln innerhalb
-von 30 Minuten zugänglich sind.
+für 90 Prozent der ständigen Wohnbevölkerung eines Kantons die Dienstleistungen
+nach Artikel 43 Absatz 1 Buchstaben c-e zu Fuss oder mit öffentlichen Verkehrsmitteln innerhalb von 20 Minuten zugänglich sind.16
+16
+
+16
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+
+783.01
+
+Postverordnung
+
+1bis In Gebieten, in denen nur eine Postagentur vorhanden ist, bietet die Post die
+Bareinzahlung an der Wohnadresse der Kundin oder des Kunden oder in anderer
+geeigneter Weise an.17
 2 Die Methode zur Messung des Zugangs muss wissenschaftlich anerkannt und von
 
 einer unabhängigen Fachstelle zertifiziert sein. Sie berücksichtigt den Stand der
 Technik.
 3 Das BAKOM genehmigt die Methode und die Messinstrumente.
+4 Die Post und die Kantone stehen zur Planung und Koordination des Poststellen-
+
+und Postagenturennetzes in ihrem Gebiet regelmässig im Dialog. Die Kantone
+stellen die Kommunikation mit ihren Gemeinden sicher.18
+5 Die Post stellt im Internet ein interaktives System mit Suchfunktion und Karte zur
+Verfügung, das über die Standorte der Zugangspunkte Auskunft gibt.19
 
 Art. 45
 
@@ -1214,13 +1268,6 @@ Art. 46
 Grundsatz
 
 Die Grundversorgung wird mit den Umsatzerlösen der Post und der Postkonzerngesellschaften finanziert.
-
-16
-
-783.01
-
-Postverordnung
-
 Art. 47
 
 Preisgestaltung
@@ -1229,6 +1276,23 @@ Preisgestaltung
 
 nach wirtschaftlichen Grundsätzen unter Berücksichtigung der Finanzierung der
 Grundversorgung fest.
+17
+18
+19
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4675).
+
+17
+
+783.01
+
+Post
+
 2 Die Post legt die Preise für Postsendungen nach Artikel 29 Absatz 1 Buchstabe a
 
 distanzunabhängig sowie nach einheitlichen Grundsätzen fest. Die PostCom kontrolliert periodisch, ob die Preise distanzunabhängig festgelegt sind.
@@ -1284,18 +1348,17 @@ Grundsatz zur Berechnung der Nettokosten
 1 Die Nettokosten der Verpflichtung zur Grundversorgung ergeben sich aus dem
 
 Vergleich zwischen dem Ergebnis, das die Post und die Postkonzerngesellschaften
-
-17
-
-783.01
-
-Post
-
 mit dieser Verpflichtung erzielen, und dem Ergebnis, das sie ohne diese Verpflichtung erzielen würden.
 2 Zur Bestimmung der Nettokosten unterbreitet die Post der PostCom das Szenario
 
 ohne die Verpflichtung zur Grundversorgung. Die PostCom ist zuständig für die
 Genehmigung des Szenarios.
+18
+
+783.01
+
+Postverordnung
+
 Art. 50
 
 Einzelheiten zur Berechnung der Nettokosten
@@ -1352,16 +1415,17 @@ Rechnungswesen
 
 nungswesen die Jahresrechnungen nach anerkannten Grundsätzen ordnungsgemässer Rechnungslegung. Die Post erstellt die Konzernrechnung nach anerkannten
 internationalen Rechnungslegungsstandards.
-18
-
-783.01
-
-Postverordnung
-
 2 Die von der PostCom bezeichneten Postkonzerngesellschaften weisen in ihrem
 
 betrieblichen Rechnungswesen die Umsatzerlöse und die Kosten ihrer Dienstleistungen aus. Die Kostenzuordnung erfolgt über ein Stufenmodell, das sämtliche
 Kosten auf alle betroffenen Dienstleistungen verteilt und auf objektiv zu rechtfertigenden Kostenrechnungsgrundsätzen beruht.
+
+19
+
+783.01
+
+Post
+
 3 Der Umsatzerlös entspricht dem Betriebsertrag gemäss dem finanziellen Rech-
 
 nungswesen ohne den betriebsfremden Ertrag und unter der Berücksichtigung eines
@@ -1370,7 +1434,7 @@ allfälligen Nettokostenausgleichs.
 
 Kosten entsprechen dem Betriebsaufwand gemäss dem finanziellen Rechnungswesen ohne den betriebsfremden Aufwand und unter Berücksichtigung der
 kalkulatorischen Abschreibungs- und Kapitalkosten sowie eines allfälligen Nettokostenausgleichs. Die Kapitalkosten berechnen sich mit Hilfe des gewichteten
-durchschnittlichen Kapitalkostensatzes (WACC9-Methode) auf der Basis der Kapitalstruktur vergleichbarer Unternehmen und risikogerechter Zinsen.
+durchschnittlichen Kapitalkostensatzes (WACC20-Methode) auf der Basis der Kapitalstruktur vergleichbarer Unternehmen und risikogerechter Zinsen.
 
 5 Grundlage für die Berechnung der Nettokosten nach den Artikeln 49 und 50 sind
 
@@ -1403,16 +1467,6 @@ Vorgaben zum Zugang zu den Dienstleistungen des Zahlungsverkehrs nach Artikel 44
 2 Sie erstattet dem BAKOM jährlich bis 31. März Bericht.
 3 Das BAKOM prüft die Resultate und veröffentlicht das Ergebnis der Prüfung.
 
-9
-
-Weighted Average Cost of Capital
-
-19
-
-783.01
-
-Post
-
 Art. 55
 
 Überprüfung der Einhaltung des Quersubventionierungsverbots
@@ -1421,6 +1475,17 @@ Art. 55
 
 der PostCom die Zuweisung jährlich bis 31. Januar für das laufende Jahr ein.
 2 Die PostCom prüft und genehmigt die Zuweisung innerhalb von einem Monat.
+
+20
+
+20
+
+Weighted Average Cost of Capital
+
+783.01
+
+Postverordnung
+
 3 Die Post ordnet die Kosten und Umsatzerlöse basierend auf der Zuweisung nach
 
 Absatz 1 den einzelnen Dienstleistungen zu und weist jährlich bis 31. März für das
@@ -1449,7 +1514,7 @@ Art. 57
 
 Unabhängige Prüfung
 
-Die Post beauftragt ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200510, das zuhanden der
+Die Post beauftragt ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200521, das zuhanden der
 PostCom prüft:
 a.
 
@@ -1471,18 +1536,17 @@ Administrative Vorschriften
 
 Die PostCom kann administrative Vorschriften zur Prüfung der Berechnung der
 Nettokosten nach den Artikeln 49 und 50 und zum Nachweis der Einhaltung des
+Quersubventionierungsverbots im Einzelfall nach Artikel 55 Absätze 4 und 5 erlassen.
 
-10
-
-20
+21
 
 SR 221.302
 
+21
+
 783.01
 
-Postverordnung
-
-Quersubventionierungsverbots im Einzelfall nach Artikel 55 Absätze 4 und 5 erlassen.
+Post
 
 2. Abschnitt:
 Auskunftspflichten gegenüber der PostCom und Aufgaben
@@ -1554,12 +1618,7 @@ d.
 
 die Anzahl Häuser nach Artikel 31 Absatz 2 ohne Verpflichtung zur Hauszustellung anzugeben.
 
-21
-
-783.01
 Art. 61
-
-Post
 
 Ermittlung der branchenüblichen Arbeitsbedingungen
 und Festlegung von Mindeststandards
@@ -1567,6 +1626,13 @@ und Festlegung von Mindeststandards
 1 Die PostCom ermittelt periodisch die branchenüblichen Arbeitsbedingungen insbe-
 
 sondere aufgrund folgender Kriterien:
+
+22
+
+783.01
+
+Postverordnung
+
 a.
 
 Entlöhnung, einschliesslich Lohnzuschläge und -fortzahlungen bei verhinderter Arbeitsleistung;
@@ -1623,9 +1689,6 @@ Auskunftspflichten gegenüber dem BAKOM
 1 Die Post reicht dem BAKOM jährlich bis 31. März einen Bericht über die Einhal-
 
 tung der Verpflichtung zur Grundversorgung mit Dienstleistungen des Zahlungsverkehrs ein. Sie hat darin insbesondere:
-
-22
-
 a.
 
 die Entwicklung der Arbeitsplätze zu beschreiben;
@@ -1634,13 +1697,15 @@ b.
 
 die Entwicklung der Grundversorgung mit Dienstleistungen des Zahlungsverkehrs zu beschreiben;
 
-783.01
-
-Postverordnung
-
 c.
 
 Reklamationen zur Grundversorgung mit Dienstleistungen des Zahlungsverkehrs anzugeben.
+
+23
+
+783.01
+
+Post
 
 2 Sie reicht dem BAKOM im Hinblick auf die Genehmigung durch den Bundesrat
 
@@ -1655,7 +1720,7 @@ Ernennung
 1 Die PostCom ernennt die Schlichtungsstelle für eine bestimmte Dauer. Sie kann
 
 eine öffentliche Ausschreibung durchführen. Diese untersteht nicht den Artikeln
-3239 der Verordnung vom 11. Dezember 199511 über das öffentliche Beschaffungswesen.
+3239 der Verordnung vom 11. Dezember 199522 über das öffentliche Beschaffungswesen.
 2 Sie muss die Ernennung der für die Schlichtungsstelle verantwortlichen natürlichen
 
 Personen genehmigen.
@@ -1702,20 +1767,20 @@ Com zur Genehmigung vor. Das Schlichtungsverfahren muss für die Kundinnen und
 Kunden fair und rasch sein.
 2 Ein Schlichtungsbegehren ist nur zulässig, wenn:
 
-11
-
-SR 172.056.11
-
-23
-
-783.01
-
-Post
-
 a.
+
+22
+
+24
 
 die einreichende Partei zuvor versucht hat, sich mit der anderen Streitpartei
 zu einigen;
+
+SR 172.056.11
+
+783.01
+
+Postverordnung
 
 b.
 
@@ -1770,7 +1835,7 @@ soweit dies für die Erfüllung ihrer Aufgabe nötig ist. Sie bewahrt diese Date
 Abschluss des Schlichtungsverfahrens höchstens fünf Jahre lang auf.
 2 Personen, die für die Schlichtungsstelle eine Aufgabe erfüllen, sind an das Amts-
 
-geheimnis nach Artikel 320 des Strafgesetzbuches12 gebunden. Die PostCom kann
+geheimnis nach Artikel 320 des Strafgesetzbuches23 gebunden. Die PostCom kann
 die betreffende Person vom Amtsgeheimnis entbinden, soweit dies zur Streitschlichtung erforderlich ist.
 3 Die Schlichtungsstelle kann ihre Schlichtungsvorschläge in anonymisierter Form
 
@@ -1778,17 +1843,17 @@ veröffentlichen.
 4 Ernennt die PostCom eine neue Schlichtungsstelle, so muss die bisherige Schlich-
 
 tungsstelle die Daten der Verfahren, die zum Zeitpunkt der Einstellung der Schlichtungstätigkeit hängig sind, der neuen Schlichtungsstelle unentgeltlich übermitteln.
-12
 
-24
+23
 
 SR 311.0
 
+25
+
 783.01
-
-Postverordnung
-
 Art. 71
+
+Post
 
 Verfahrens- und Behandlungsgebühren
 
@@ -1846,11 +1911,11 @@ frei zugängliche Briefkastenanlage einrichten.
 
 Ablagefach. Die Mindestmasse sind in Anhang 1 festgelegt.
 
-25
+26
 
 783.01
 
-Post
+Postverordnung
 
 3 Der Briefkasten ist mit vollständiger und gut lesbarer Anschrift der Wohnungsbe-
 
@@ -1903,8 +1968,6 @@ Verwaltungsgebühren
 
 1 Die PostCom erhebt für ihre Tätigkeit Gebühren, insbesondere für:
 
-26
-
 a.
 
 die Registrierung der Meldung der Anbieterinnen und die Prüfung der dafür
@@ -1915,10 +1978,11 @@ b.
 Dienstleistungen und Verfügungen im Zusammenhang mit dem Zugang zu
 Postfachanlagen, dem Austausch von Datensätzen und der Aufsicht über die
 Grundversorgung mit Postdiensten;
+27
 
 783.01
 
-Postverordnung
+Post
 
 c.
 
@@ -1939,7 +2003,7 @@ Gebührenreglement. Darin regelt sie auch die Behandlungs- und Verfahrensgebühr
 
 4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200413.
+8. September 200424.
 Art. 78
 
 Aufsichtsabgaben
@@ -1974,24 +2038,24 @@ Rechnungsstellung, Fälligkeit, Stundung und Verjährung
 PostCom eine Verfügung.
 3 Fälligkeit, Stundung und Verjährung richten sich nach den Bestimmungen der
 
-Allgemeinen Gebührenverordnung vom 8. September 200414.
+Allgemeinen Gebührenverordnung vom 8. September 200425.
 
 9. Kapitel: Internationales
 Art. 81
 1 Das UVEK kann internationale Vereinbarungen technischen und administrativen
 
 Inhalts abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.
-13
-14
+24
+25
+
+28
 
 SR 172.041.1
 SR 172.041.1
-
-27
 
 783.01
 
-Post
+Postverordnung
 
 2 Das BAKOM bereitet die Beschlüsse des Bundesrates über den Abschluss interna-
 
@@ -2012,7 +2076,7 @@ Art. 83
 
 1 Bis zum Zeitpunkt der Umwandlung nach Artikel 13 Absatz 2 POG gelten die
 
-Vorschriften dieser Verordnung für die Schweizerische Post nach dem Postorganisationsgesetz vom 30. April 199715.
+Vorschriften dieser Verordnung für die Schweizerische Post nach dem Postorganisationsgesetz vom 30. April 199726.
 2 Anbieterinnen nach Artikel 3 Absatz 1 und 8 Absatz 1 dieser Verordnung haben
 
 sich innerhalb von zwei Monaten nach Inkrafttreten dieser Verordnung bei der
@@ -2020,7 +2084,7 @@ PostCom zu melden. Dies gilt auch für Anbieterinnen, die über eine Konzession
 nach bisherigem Recht verfügen oder nach bisherigem Recht gemeldet sind.
 3 Ein Gesuch um Aufhebung einer gestützt auf Artikel 5 des Postgesetzes vom
 
-30. April 199716 erteilten Konzession ist innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung beim UVEK einzureichen. Das Gesuch wird kostenlos
+30. April 199727 erteilten Konzession ist innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung beim UVEK einzureichen. Das Gesuch wird kostenlos
 behandelt.
 4 Gesuche um Gewährung einer Ermässigung für die Zustellung von Zeitungen und
 
@@ -2040,18 +2104,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-15
-16
-
-28
+26
+27
 
 [AS 1997 2465, 2000 2355 Anhang Ziff. 22, 2001 707 Art. 31 Ziff. 3, 2003 3385,
 2007 4703. AS 2012 5043 Anhang Ziff. I]
 [AS 1997 2452, 2003 4297]
 
+29
+
 783.01
 
-Postverordnung
+Post
 
 Anhang 1
 (Art. 73 Abs. 2)
@@ -2117,12 +2181,11 @@ Tiefe
 
 * Bei kombiniertem, stehendem Brief-/Ablagefach 8 cm
 
-29
+30
+
+Postverordnung
 
 783.01
-
-Post
-
 Anhang 2
 (Art. 82)
 
@@ -2131,22 +2194,28 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Postverordnung vom 26. November 200317
+Postverordnung vom 26. November 200328
 
 2.
 
-Verordnung des UVEK vom 18. März 199818 zur Postverordnung
+Verordnung des UVEK vom 18. März 199829 zur Postverordnung
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…19
+…30
 
-17
-18
-19
-
+28
+29
 30
 
 [AS 2003 4753, 2006 3 4705 Ziff. II 78, 2007 5649, 2009 1665, 2011 5227 Ziff. I 7.1]
 [AS 1998 1609]
 Die Änderungen können unter AS 2012 5009 konsultiert werden.
+
+31
+
+783.01
+
+32
+
+Post
