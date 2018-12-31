@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/101343/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 cantonale sur l'agriculture (LCAB)
-du 16.06.1997 (état au 01.01.2018)
+du 16.06.1997 (état au 01.01.2019)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 118 de la loi fédérale du 3 octobre 1951 sur l'amélioration de l'agri culture et le maintien de la population paysanne 1), l'article 56 de la loi fédérale
@@ -173,9 +173,9 @@ Le canton peut encourager différentes formes de coopération entre exploitation
 
 4
 
-2.2 Production animale
+2.2 Production animale *
 Art. 10
-Elevage, vente et commerce de bétail
+Elevage et vente de bétail *
 1
 Le canton peut
 a
@@ -190,7 +190,11 @@ soutenir les formes de production servant les intérêts de la vente du bétail
 et conçues pour le partage du travail entre la montagne et la plaine ainsi
 que les organisations de commercialisation.
 2
-Le commerce de bétail de rente est régi par les dispositions des traités inter cantonaux.
+…*
+3
+
+Par mesure de protection de l'apiculture, le Conseil-exécutif peut limiter par
+voie d'ordonnance le peuplement des ruchers dans certaines zones. *
 Art. 11
 
 Santé des animaux
@@ -205,10 +209,18 @@ Conseil-exécutif peut conclure avec d'autres cantons, institutions et organisat
 a
 b*
 
+1)
+
 l'organisation et la gestion de services régionaux chargés de garantir la
 qualité irréprochable de la production animale, ainsi que sur
 l'élimination des sous-produits animaux de catégorie 1 au sens de l'ordonnance fédérale du 25 mai 2011 concernant l'élimination des sous-produits
 animaux (OESPA)1), dans le respect des règles de la lutte contre les épizooties.
+
+RS 916.441.22
+
+5
+
+910.1
 
 Art. 12
 2. Caisse des épizooties
@@ -217,23 +229,12 @@ Pour financer la mise en œuvre de la législation sur la lutte contre les épiz
 les moyens peuvent être utilisés notamment pour
 a
 
-b*
-1)
-
 le versement de subventions à la réparation des dégâts dus aux épizooties devant obligatoirement être déclarées et aux mesures ordonnées par
 les autorités pour les combattre (pertes d'animaux et frais d'assainissement);
-les dépenses liées à l'obtention de documents d'accompagnement;
-
-RS 916.441.22
-
-5
-
-910.1
-
+b * les dépenses liées à l'obtention de documents d'accompagnement;
 c
-d
-
 les frais liés à l'exercice de la police des épizooties;
+d
 les frais des vaccins, de la vaccination préventive, des médicaments, des
 analyses en laboratoire, du suivi des troupeaux par un ou une vétérinaire,
 de l'examen de l'environnement et du service sanitaire des animaux;
@@ -272,26 +273,26 @@ des animaux.
 L'organisation faîtière des organisations bernoises de protection des animaux
 a qualité pour former recours contre les décisions et décisions sur recours
 concernant la protection des animaux.
-3
-
-Le Conseil-exécutif désigne une organisation ou une personne en tant qu’autorité au sens de l’article 104, alinéa 2 du code de procédure pénale suisse du
-5 octobre 2007 (CPP)2), à laquelle est reconnue la qualité de partie, avec tous
-les droits, dans les procédures pénales concernant des infractions aux prescriptions relatives à la protection des animaux. *
-4
-
-Elle ne peut exercer les droits définis au 2e et 3e alinéa lorsqu'il est question
-d'expérimentation animale.
 
 1)
-2)
 
 RS 916.40
-RS 312.0; FF2007 6583
 
 910.1
 
 6
 
+3
+
+Le Conseil-exécutif désigne le service compétent de la Direction de l'économie publique, une organisation ou une personne en tant qu’autorité au sens de
+l’article 104, alinéa 2 du code de procédure pénale suisse du 5 octobre 2007
+(CPP)2), à laquelle est reconnue la qualité de partie, avec tous les droits, dans
+les procédures pénales concernant des infractions aux prescriptions relatives à
+la protection des animaux. *
+4
+
+Elle ne peut exercer les droits définis au 2e et 3e alinéa lorsqu'il est question
+d'expérimentation animale.
 5
 
 Le Conseil-exécutif désigne une commission de la protection des animaux et
@@ -328,8 +329,14 @@ Protection du sol
 1
 Le canton prend les mesures nécessaires au maintien et à l'amélioration de la
 fertilité du sol et des qualités naturelles des terres cultivables.
+2)
+
+RS 312.0
+
+7
 2
 
+910.1
 Il peut encourager les méthodes d'exploitation propres à ménager le sol.
 
 3
@@ -341,11 +348,6 @@ Protection de l'air et des eaux
 1
 Le canton peut prendre ou soutenir des mesures propres à réduire la pollution
 de l'air et des eaux due aux émissions de l'agriculture.
-
-7
-
-910.1
-
 2
 
 Il peut prendre des mesures propres à favoriser l'entreposage et l'emploi des
@@ -383,6 +385,11 @@ Le canton peut encourager les mesures propres à combattre les conséquences ind
 
 Dans les régions de montagne et les zones préalpines des collines, il peut notamment encourager l'exploitation des prairies en pente et en forte pente et
 l'estivage de gros et de petit bétail conformément aux bases de la production.
+
+910.1
+
+8
+
 Art. 24
 Combinaison des sources de revenu
 1
@@ -391,11 +398,6 @@ Dans les régions de montagne et dans la zone préalpine des collines, le canton
 
 Il encourage notamment la formation agricole des personnes qui exercent
 une activité agricole à titre accessoire.
-
-910.1
-
-8
-
 Art. 25
 Dommages dus à des événements naturels
 1
@@ -442,13 +444,14 @@ ou organisations des accords pour la vulgarisation dans le domaine de l’agricu
 
 Il peut déléguer cette compétence à la Direction de l'économie publique par
 voie d'ordonnance.
-3
-
-Les compétences ordinaires en matière d'autorisation de dépenses sont réservées en ce qui concerne la participation à des projets de construction.
 
 9
 
 910.1
+
+3
+
+Les compétences ordinaires en matière d'autorisation de dépenses sont réservées en ce qui concerne la participation à des projets de construction.
 
 4a … *
 Art. 29a * Taxes *
@@ -494,14 +497,14 @@ protection de la nature, des eaux, des animaux, de l'environnement, du paysage e
 3
 
 Elles doivent être ajustées à la planification générale, en particulier à l'aménagement du territoire.
-4
-
-Toute décision sur l'encouragement de projets d'amélioration foncière doit tenir compte de la disponibilité de crédits suffisants permettant de réaliser le projet en temps utile.
 
 910.1
 
 10
 
+4
+
+Toute décision sur l'encouragement de projets d'amélioration foncière doit tenir compte de la disponibilité de crédits suffisants permettant de réaliser le projet en temps utile.
 Art. 32
 
 Définitions
@@ -548,14 +551,15 @@ Art. 34
 Aides aux exploitations paysannes
 1
 Le canton peut prendre ses propres mesures d'aides aux exploitations paysannes pour compléter la mesure d'accompagnement sociale de la Confédération.
-Art. 35
-Sécurité sociale
-1
-Le canton peut prendre des mesures pour garantir la sécurité sociale des personnes travaillant dans l'agriculture.
 
 11
 
 910.1
+
+Art. 35
+Sécurité sociale
+1
+Le canton peut prendre des mesures pour garantir la sécurité sociale des personnes travaillant dans l'agriculture.
 
 7 Subventions cantonales
 Art. 36
@@ -596,6 +600,11 @@ La subvention ordinaire versée pour l’amélioration des structures ne dépass
 pas 40 pour cent des frais liés à la réalisation ou 80 pour cent de ces frais dans
 le cadre de la mise en œuvre de conventions-programmes passées avec la
 Confédération. Des subventions plus élevées peuvent être versées si la Confédération verse des contributions supplémentaires ainsi que dans les cas de rigueur. *
+
+910.1
+
+12
+
 4
 
 Les subventions destinées au lancement de produits innovants ne dépassent
@@ -603,10 +612,6 @@ pas 50 pour cent des frais déterminants.
 5
 
 Le délai de remboursement d'un emprunt est de 20 ans au maximum.
-
-910.1
-
-12
 
 Art. 39
 2. Indemnités
@@ -650,19 +655,15 @@ Les dispositions de la loi sur les subventions cantonales s'appliquent à l'obli
 
 Si la législation fédérale prévoit une obligation de rembourser plus étendue,
 elle est appliquée par analogie aux subventions du canton.
-3
-
-Il existe, en faveur du canton et de la commune, une hypothèque légale au
-sens des articles 109, lettre f et 109a, lettre f de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)1) pour garantir le remboursement des subventions versées pour les améliorations structurelles. *
-
-1)
-
-RSB 211.1
 
 13
 
 910.1
 
+3
+
+Il existe, en faveur du canton et de la commune, une hypothèque légale au
+sens des articles 109, lettre f et 109a, lettre f de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)1) pour garantir le remboursement des subventions versées pour les améliorations structurelles. *
 4
 
 Si le fait entraînant l'obligation de rembourser se produit dans le cours d'un
@@ -700,6 +701,14 @@ La Direction de l'économie publique peut, dans le cadre de l'exécution de la
 législation sur l'agriculture, déléguer des tâches d'exécution à des tiers au
 moyen de contrats de prestation.
 
+1)
+
+RSB 211.1
+
+910.1
+
+14
+
 9 Voies de droit
 Art. 46
 Opposition
@@ -711,11 +720,6 @@ Recours
 1
 Les décisions et décisions sur opposition fondées sur la législation agricole
 peuvent être contestées par voie de recours auprès de la Direction de l'économie publique.
-
-910.1
-
-14
-
 2
 
 L'exclusion des voies de droit au sens de l'article 48 et les compétences
@@ -734,20 +738,28 @@ Art. 49 *
 Amende
 1
 Quiconque contrevient intentionnellement aux dispositions de la présente loi
-ou à ses dispositions d'exécution sera puni d'une amende de 20 000 francs au
-plus, sous réserve du 3e alinéa, lorsque ces dispositions concernent
-a
+ou à ses dispositions d'exécution sera puni d'une amende de 20'000 francs au
+plus, sous réserve du 3e alinéa, lorsque ces dispositions concernent *
+a * le maintien de la santé des animaux et la lutte contre les épizooties,
+a1 * la protection de l'apiculture,
 b
-c
-
-le maintien de la santé des animaux et la lutte contre les épizooties,
 la protection des cultures contre les organismes nuisibles,
+c
 l'obligation de verser les redevances prescrites.
 2
 La tentative et la complicité sont punissables.
 3
 
 Les dispositions du présent article s'appliquent uniquement si la poursuite pénale de l'acte punissable n'est pas prévue dans d'autres dispositions légales.
+
+1)
+
+RSB 155.21
+
+15
+
+910.1
+
 Art. 50
 Responsabilité des sociétés commerciales
 1
@@ -761,15 +773,6 @@ Art. 51
 Dispositions d'exécution et droit complémentaire
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
-
-1)
-
-RSB 155.21
-
-15
-
-910.1
-
 2
 
 Il peut édicter par voie d'ordonnance des prescriptions complémentaires
@@ -810,6 +813,11 @@ plus soumise au régime de l'approbation obligatoire, sous réserve du 2e aliné
 
 Les caisses existantes peuvent reprendre d'autres caisses ou fusionner avec
 elles. Les caisses ainsi modifiées sont également considérées comme des corporations de droit public. L'approbation des statuts par la Direction de l'économie publique leur confère la qualité de personne morale.
+
+910.1
+
+16
+
 3
 
 Le Conseil-exécutif règle par voie d'ordonnance les détails de droit transitoire,
@@ -824,11 +832,6 @@ la Caisse des épizooties.
 Les avoirs des caisses d'assurance du bétail dissoutes qui ont été déposés à
 la Banque cantonale bernoise sont attribués à la Caisse des épizooties dix ans
 après la décision de dissolution, sous réserve du 3e alinéa.
-
-910.1
-
-16
-
 3
 
 La Direction de l'économie publique peut dans les dix ans qui suivent la décision de dissolution d'une caisse d'assurance du bétail en attribuer les avoirs à
@@ -855,7 +858,9 @@ Les actes législatifs suivants sont abrogés:
 6.
 7.
 8.
-9.
+
+1)
+2)
 
 loi du 25 septembre 1960 portant introduction de la loi sur l'agriculture,
 loi du 27 août 1981 instituant des contributions à l'exploitation,
@@ -868,6 +873,15 @@ décret du 14 septembre 1989 sur l'octroi de contributions en faveur de la
 conversion d'exploitations agricoles à l'agriculture biologique,
 décret du 8 février 1982 concernant les subventions cantonales destinées
 à la propagation des races reconnues de chevaux, bovins et de menu bétail,
+RSB 916.141.1
+RSB 215.124.1
+
+17
+
+910.1
+
+9.
+
 arrêté du Grand Conseil du 14 septembre 1942 portant création d'une fondation «Aide aux paysans bernois».
 
 Art. 57
@@ -877,23 +891,14 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
 Berne, le 16 juin 1997
 
-1)
-2)
-
-RSB 916.141.1
-RSB 215.124.1
-
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
 
-17
 ACE n° 2684 du 19 novembre 1997:
 entrée en vigueur le 1er janvier 1998
 Approuvée par le Département fédéral de justice et police le 21 novembre
 1997
-
-910.1
 
 910.1
 
@@ -934,6 +939,14 @@ Décision
 23.11.2011
 23.11.2011
 22.03.2017
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 
 Entrée en vigueur
 01.01.1998
@@ -969,6 +982,14 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -1009,6 +1030,14 @@ Art. 14
 Art. 36 al. 3
 Art. 38 al. 3
 Art. 11 al. 2, b
+Titre 2.2
+Art. 10
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 13 al. 3
+Art. 49 al. 1
+Art. 49 al. 1, a
+Art. 49 al. 1, a1
 
 première version
 titre modifié
@@ -1043,6 +1072,14 @@ modifié
 introduit
 modifié
 modifié
+modifié
+titre modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
 
 97-126
 01-43
@@ -1077,6 +1114,14 @@ modifié
 12-29
 12-29
 17-049
+18-088
+18-088
+18-088
+18-088
+18-088
+18-088
+18-088
+18-088
 
 19
 
@@ -1089,11 +1134,16 @@ Décision
 
 Texte législatif
 Art. 4 al. 1
+Titre 2.2
+Art. 10
+Art. 10 al. 2
+Art. 10 al. 3
 Art. 11 al. 2, b
 Art. 12 al. 1, b
 Art. 12 al. 2, b
 Art. 12 al. 2, c
 Art. 12 al. 3
+Art. 13 al. 3
 Art. 13 al. 3
 Art. 14
 Titre 4
@@ -1117,18 +1167,26 @@ Art. 38 al. 3
 Art. 42 al. 3
 Art. 47 al. 3
 Art. 49
+Art. 49 al. 1
+Art. 49 al. 1, a
+Art. 49 al. 1, a1
 Art. 51 al. 2
 Art. 51 al. 2, b
 Art. 51 al. 2, c
 
 16.06.1997
 14.06.2005
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 22.03.2017
 23.11.2011
 23.11.2011
 23.11.2011
 23.11.2011
 11.06.2009
+06.06.2018
 23.11.2011
 14.06.2005
 14.06.2005
@@ -1151,6 +1209,9 @@ Art. 51 al. 2, c
 16.06.2011
 10.04.2008
 14.12.2004
+06.06.2018
+06.06.2018
+06.06.2018
 14.06.2005
 14.06.2005
 14.06.2005
@@ -1158,12 +1219,17 @@ Art. 51 al. 2, c
 Entrée en vigueur
 01.01.1998
 01.01.2006
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2011
+01.01.2019
 01.01.2013
 01.01.2006
 01.01.2006
@@ -1186,6 +1252,9 @@ Entrée en vigueur
 01.01.2012
 01.01.2009
 01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1197,8 +1266,13 @@ Référence ROB
 première version
 modifié
 modifié
+titre modifié
+abrogé
+introduit
+modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1224,18 +1298,26 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 abrogé
 
 97-126
 05-142
+18-088
+18-088
+18-088
+18-088
 17-049
 12-29
 12-29
 12-29
 12-29
 09-148, 10-44
+18-088
 12-29
 05-142
 05-142
@@ -1258,6 +1340,13 @@ abrogé
 11-116
 08-109
 06-129
+18-088
+18-088
+18-088
 05-142
 05-142
 05-142
+
+910.1
+
+20
