@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/59961/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/59962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11350"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 740
 Gesetz
 über den Feuerschutz
 (FSG)
-vom 5. November 1957 (Stand 1. Juni 2013)
+vom 5. November 1957 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 auf den Vorschlag des Regierungsrates1 und den Bericht einer Kommission,
@@ -838,8 +838,7 @@ Wasserbezugsorten geschützt werden.
 
 Eigentümer von besonders feuergefährlichen Betrieben und von grösseren Bauten wie
 Fabriken, Hotels, Anstalten können durch die Gemeinde oder die Gebäudeversicherung
-verpflichtet werden, auf eigene Kosten für die zur ersten Bekämpfung eines Brandes
-nötigen Rettungs- und Löscheinrichtungen zu sorgen.
+verpflichtet werden, auf eigene Kosten für die zur ersten Bekämpfung eines Brandes nötigen Rettungs- und Löscheinrichtungen zu sorgen.
 
 § 96
 
@@ -975,7 +974,7 @@ Gegen den Entscheid der Feuerwehrkommission gemäss § 101a kann Verwaltungsbesc
 § 104 *
 
 Ersatzabgabe
-Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 400 Franken, unabhängig vom Einkommen jedoch mindestens 30 Franken beträgt.
+Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 500 Franken, unabhängig vom Einkommen jedoch mindestens 50 Franken beträgt. *
 1
 
 2
@@ -994,8 +993,9 @@ Nr. 740
 § 105 *
 
 Bemessung der Ersatzabgabe
-Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter
-eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. *
+Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 zwischen 1,5 und 6 Promille des im
+Kanton Luzern steuerbaren Einkommens. Die Abgabe von in ungetrennter Ehe oder in
+ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. *
 1
 
 2
@@ -1004,8 +1004,8 @@ Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaf
 lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. *
 3
 
-Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um
-höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
+Die Einwohnergemeinde legt den Ansatz gemäss Absatz 1 fest. *
+
 4
 
 Ergänzend sind die Vorschriften des Steuergesetzes über die Staatssteuern sinngemäss
@@ -1014,17 +1014,43 @@ anzuwenden. *
 
 Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden.
 
+§ 105a *
+
+Ersatzabgabe quellensteuerpflichtiger Personen
+Quellensteuerpflichtigen natürlichen Personen mit steuerrechtlichem Wohnsitz oder
+Aufenthalt im Kanton Luzern wird als Ersatzabgabe an der Quelle eine Pauschale in der
+Höhe von 100 Franken pro Jahr abgezogen. Personen, die nachträglich ordentlich veranlagt werden, entrichten die Ersatzabgabe nach den §§ 104 und 105. Die an der Quelle erhobene Ersatzabgabe wird angerechnet.
+1
+
+2
+
+Ist die Person mit dem vorgenommenen Abzug der Ersatzabgabe an der Quelle nicht
+einverstanden, kann sie unter Verwirkungsfolge bis Ende März des folgenden Kalenderjahres bei der Gemeinde eine ordentliche Veranlagung der Ersatzabgabe verlangen. Hat
+die Gemeinde Kenntnis von einer fehlenden Abgabepflicht, erstattet sie die an der Quelle erhobene Ersatzabgabe im folgenden Kalenderjahr von Amtes wegen zurück.
+3
+
+Im Übrigen gelten die Bestimmungen des Steuergesetzes 10 sinngemäss.
+
 § 106 *
 
 Befreiung von der Ersatzabgabe
 Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen
 oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton
-Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt.
+Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt. Bei quellensteuerpflichtigen Personen wird das massgebende steuerbare Jahreseinkommen aufgrund einer nachträglichen ordentlichen Veranlagung ermittelt. *
 1
 
 2
 
 Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien.
+
+10
+
+SRL Nr. 620
+
+18
+
+Nr. 740
+
 3
 
 Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung
@@ -1033,20 +1059,12 @@ von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde
 
 Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und
 Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger
-der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 198110, im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich
+der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 198111, im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich
 sind.
 5
 
 Werden die erforderlichen Beweismittel nach Absatz 3 nicht eingereicht oder die erforderlichen Ermächtigungen nach Absatz 4 nicht erteilt, ist der Anspruch auf Befreiung
 von der Ersatzabgabe verwirkt. Die Veranlagungsbehörde hat auf die eintretende Verwirkung des Anspruchs hinzuweisen.
-
-10
-
-SR 832.20
-
-18
-
-Nr. 740
 
 § 107
 
@@ -1058,7 +1076,7 @@ Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. *
 2
 
 Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung
-des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 11 steht
+des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 12 steht
 auch die Ermessenskontrolle zu. *
 
 § 108 *
@@ -1084,8 +1102,18 @@ In jeder Gemeinde sind alljährlich die erforderlichen Feuerwehrübungen durchzu
 1
 
 § 111 *
+11
+12
 
 …
+
+SR 832.20
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+Nr. 740
+
+19
 
 9.4 Feuerwehrinspektorat
 § 112 *
@@ -1103,15 +1131,6 @@ Zur einheitlichen Durchführung des Feuerwehrdienstes unterhält die Gebäudever
 Inspektion
 Bei der periodischen Inspektion der Feuerwehren durch das kantonale Feuerwehrinspektorat ist das gesamte Feuerwehr- und Löschwesen eingehend zu überprüfen.
 1
-
-11
-
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-
-Nr. 740
-
-19
 
 § 114
 
@@ -1147,6 +1166,10 @@ Hilfe zu leisten. *
 
 Weiter gehende Vereinbarungen zwischen Nachbarfeuerwehren bedürfen der Bewilligung der Gebäudeversicherung.
 
+20
+
+Nr. 740
+
 § 117 *
 
 Einsatzleiter
@@ -1166,16 +1189,11 @@ Bei besondern Ereignissen oder bei Katastrophen fordert die Person, die das Komm
 
 Den Gemeinden werden zur Führung und Unterstützung ihres Führungsorgans Katastropheneinsatzleiter zur Verfügung gestellt. *
 
-20
-
-Nr. 740
-
 § 118
 
 Transportmittel
 Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im
-Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die
-Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den
+Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den
 Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
 1
 
@@ -1206,15 +1224,15 @@ Einsatzbericht
 ein ausführlicher Einsatzbericht zu erstatten.
 1
 
+Nr. 740
+
+21
+
 10 Rechtsmittel
 § 123 *
 1
 
 Die in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege angefochten werden.
-
-Nr. 740
-
-21
 
 11 Straf- und Disziplinarbestimmungen
 § 124
@@ -1241,48 +1259,51 @@ einem Verweis oder mit einer Ordnungsbusse bis zu Fr. 50.– bestrafen.
 
 Vollstreckbarkeit
 Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren
-gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs12 gleich.
+gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs13 gleich.
 1
 
 12 Übergangs- und Schlussbestimmungen
 § 128
 1
 
+13
+14
+
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1958 in Kraft.13
+Das Gesetz tritt am 1. Januar 1958 in Kraft.14
+
+SR 281.1
+Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die
+Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
+
+22
+
+Nr. 740
 
 § 129
 
 Aufhebung von Gesetz und Erlassen
 Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei
-vom 4. Dezember 190314 sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons
-Luzern vom 25. Mai 193115 aufgehoben.
+vom 4. Dezember 190315 sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons
+Luzern vom 25. Mai 193116 aufgehoben.
 1
 
 § 130
 1
 
-12
-13
-
-14
-15
-
 Vollzug
 Das Gesetz ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
-SR 281.1
-Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die
-Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
-G VIII 380
-G XI 296
 
-22
 2
 
-Nr. 740
-
 Soweit neue Verordnungen zu diesem Gesetz noch nicht erlassen sind, gelten die bisherigen Vorschriften, wenn sie diesem Gesetz nicht widersprechen.
+
+15
+16
+
+G VIII 380
+G XI 296
 
 Nr. 740
 
@@ -1641,11 +1662,16 @@ Titel 7.5
 § 102 Abs. 2
 § 103
 § 104
+§ 104 Abs. 1
 § 105
 § 105 Abs. 1
+§ 105 Abs. 1
 § 105 Abs. 2
+§ 105 Abs. 3
 § 105 Abs. 4
+§ 105a
 § 106
+§ 106 Abs. 1
 § 107 Abs. 1
 § 107 Abs. 2
 § 108
@@ -1661,11 +1687,6 @@ Titel 9.5
 § 117
 § 117 Abs. 4
 § 119
-§ 121
-§ 122
-§ 123
-§ 124 Abs. 1
-§ 124 Abs. 1
 
 Nr. 740
 Beschlussdatum
@@ -1709,11 +1730,16 @@ Beschlussdatum
 19.03.2007
 20.10.1992
 20.10.1992
+10.09.2018
 20.10.1992
 19.03.2007
+10.09.2018
 11.09.2006
+10.09.2018
 22.11.1999
+10.09.2018
 13.02.2006
+10.09.2018
 04.12.1984
 20.10.1992
 20.10.1992
@@ -1729,11 +1755,6 @@ Beschlussdatum
 20.10.1992
 19.06.2007
 20.10.1992
-20.10.1992
-20.10.1992
-16.06.2008
-11.09.2006
-11.09.2006
 
 Inkrafttreten
 01.07.2006
@@ -1776,11 +1797,16 @@ Inkrafttreten
 01.01.2008
 01.01.1993
 01.01.1993
+01.01.2019
 01.01.1993
 01.01.2008
+01.01.2019
 01.01.2007
+01.01.2019
 01.01.2001
+01.01.2019
 01.07.2006
+01.01.2019
 01.01.1985
 01.01.1993
 01.01.1993
@@ -1796,11 +1822,6 @@ Inkrafttreten
 01.01.1993
 01.01.2008
 01.01.1993
-01.01.1993
-01.01.1993
-01.01.2009
-01.01.2007
-01.01.2007
 
 Änderung
 aufgehoben
@@ -1850,6 +1871,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1862,11 +1888,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 Fundstelle G
@@ -1910,11 +1931,16 @@ G 2006 156
 G 2007 108
 G 1993 8
 G 1993 8
+G 2018-062
 G 1993 8
 G 2007 108
+G 2018-062
 G 2006 316
+G 2018-062
 G 2000 1
+G 2018-062
 G 2006 156
+G 2018-062
 G 1985 1
 G 1993 8
 G 1993 8
@@ -1930,27 +1956,47 @@ G 1993 8
 G 1993 8
 G 2007 271
 G 1993 8
+
+Nr. 740
+Element
+§ 121
+§ 122
+§ 123
+§ 124 Abs. 1
+§ 124 Abs. 1
+§ 125
+
+25
+Beschlussdatum
+20.10.1992
+20.10.1992
+16.06.2008
+11.09.2006
+11.09.2006
+13.02.2006
+
+Inkrafttreten
+01.01.1993
+01.01.1993
+01.01.2009
+01.01.2007
+01.01.2007
+01.07.2006
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Fundstelle G
 G 1993 8
 G 1993 8
 G 2008 333
 G 2006 277
 G 2006 277
-
-Nr. 740
-Element
-§ 125
-
-25
-Beschlussdatum
-13.02.2006
-
-Inkrafttreten
-01.07.2006
-
-Änderung
-aufgehoben
-
-Fundstelle G
 G 2006 156
 
 26
@@ -2608,16 +2654,41 @@ G 2008 333
 28
 Beschlussdatum
 16.06.2008
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 
 Nr. 740
 Inkrafttreten
 01.01.2009
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 123
+§ 104 Abs. 1
+§ 105 Abs. 1
+§ 105 Abs. 3
+§ 105a
+§ 106 Abs. 1
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 
 Fundstelle G
 G 2008 333
+G 2018-062
+G 2018-062
+G 2018-062
+G 2018-062
+G 2018-062
