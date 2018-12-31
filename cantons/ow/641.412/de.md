@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/66972/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/66973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den steuerlichen Abzug von Berufskosten
 bei unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 (Stand 1. Januar 2017)
+vom 3. Januar 1995 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz (VV
 zum StG) vom 18. November 19941),
@@ -120,7 +120,8 @@ abgezogen werden. Vorbehalten bleiben der Nachweis höherer Kosten
 (Art. 9 dieser Ausführungsbestimmungen) sowie der Abzug der Weiterbildungs- und Umschulungskosten (Art. 6 dieser Ausführungsbestimmungen).
 2
 
-Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
+Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres
+oder als Teilzeitarbeit ausgeübt wird.
 Art. 6 *
 
 …
@@ -193,7 +194,9 @@ Geändert durch:
 - Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS
 2015, 66),
 - Nachtrag vom 18. Oktober 2016, in Kraft seit 1. Januar 2017 (OGS
-2016, 57)
+2016, 57),
+- Nachtrag vom 18. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS
+2018, 56)
 
 4
 
@@ -215,16 +218,19 @@ Fundstelle
 01.12.2015
 01.12.2015
 18.10.2016
+18.12.2018
 
 01.01.1995
 01.01.1997
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2019
 
 Erlass
 Art. 3 Abs. 4
 Art. 6
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -233,12 +239,14 @@ geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
 OGS 2015, 66
 OGS 2015, 66
 OGS 2016, 57
+OGS 2018, 56
 
 5
 
@@ -260,22 +268,26 @@ Art. 3 Abs. 4
 Art. 6
 Anhang 1
 Anhang 1
+Anhang 1
 
 03.01.1995
 10.12.1996
 01.12.2015
 01.12.2015
 18.10.2016
+18.12.2018
 
 01.01.1995
 01.01.1997
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2019
 
 Erstfassung
 geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -284,6 +296,7 @@ OGS 1997, 46
 OGS 2015, 66
 OGS 2015, 66
 OGS 2016, 57
+OGS 2018, 56
 
 6
 
@@ -293,9 +306,9 @@ Anhang
 zu den Ausführungsbestimmungen über den
 steuerlichen Abzug von Berufskosten bei
 unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 1
+vom 3. Januar 19951
 Die Pauschalansätze für Berufskosten je Bemessungsjahr betragen:
-1. 2 Fahrkosten privater Fahrzeuge (Art. 3 Abs. 3 AB)
+1.2 Fahrkosten privater Fahrzeuge (Art. 3 Abs. 3 AB)
 Fahrräder, Motorfahrräder, Kleinmotorräder bis 50 cm³ Hubraum
 (gelbes Kontrollschild)
 
@@ -357,7 +370,7 @@ Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015
 
 641.412
 
-2. 3 Mehrkosten für Verpflegung
+2.3 Mehrkosten für Verpflegung
 a.
 
 b.
@@ -402,12 +415,14 @@ im Jahr
 22.50
 4 800.–
 
-3. 4 Übrige Berufskosten (Art. 5 Abs. 1 AB)
-9% des Nettolohns 5
+3.4 Übrige Berufskosten (Art. 5 Abs. 1 AB)
+3% des Nettolohns5
 
+mindestens im Jahr
 höchstens im Jahr
 
-4 100.–
+2 000.–
+4 000.–
 
 4. 6 Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt
 (Art. 7 AB)
@@ -434,7 +449,7 @@ höchstens im Jahr
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002
+2000, Nachtrag vom 26. November 2002, Nachtrag vom 18. Dezember 2018
 Geändert durch Nachtrag vom 18. Oktober 2016
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002 und Nachtrag vom 18. Oktober 2011
