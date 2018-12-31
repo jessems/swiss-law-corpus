@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° gennaio 2018)
+del 18 settembre 2003 (Stato 1° gennaio 2019)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -440,19 +440,19 @@ Stipendio
 1 Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo
 
 stipendio minimo e quello massimo della categoria cui appartiene il professore.
-2 Gli stipendi minimi e massimi ammontano (stato 2018):
+2 Gli stipendi minimi e massimi ammontano (stato 2019):
 
 a.
 
-per i professori ordinari rispettivamente a 211 793 e 278 673 franchi;
+per i professori ordinari rispettivamente a 213 487 e 280 903 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 181 150 e 248 030 franchi;
+per i professori straordinari rispettivamente a 182 599 e 250 015 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 150 471 e 217 351 franchi.18
+per i professori assistenti rispettivamente a 151 675 e 219 091 franchi.18
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -478,8 +478,8 @@ degli stipendi minimi e massimi previsti dall’articolo 16 capoverso 2 lettere 
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 14 dic. 2017, approvata dal CF
-il 21 mar. 2018, in vigore dal 1° gen. 2018 (RU 2018 1265).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 12 dic. 2018, approvata dal CF
+il 10 apr. 2019, in vigore dal 1° gen. 2019 (RU 2019 1321).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
@@ -729,9 +729,9 @@ Art. 31a29
 
 Prestazioni che integrano l’assegno familiare
 
-1 I professori hanno diritto a prestazioni che integrano l’assegno familiare, sempre
+1 I professori hanno diritto a prestazioni che integrano l’assegno familiare, nella
 
-che questo sia inferiore a:
+misura in cui questo è inferiore a:
 
 25
 26
@@ -741,11 +741,11 @@ che questo sia inferiore a:
 
 a.
 
-4462 franchi all’anno per il primo figlio che ha diritto all’assegno;
+4497 franchi all’anno per il primo figlio che ha diritto all’assegno;
 
 b.
 
-2881 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
+2904 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno;
 
 RS 832.20
 Nuovo testo giusta il n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal
@@ -763,7 +763,7 @@ c.
 
 Consiglio federale e Amministrazione federale
 
-3256 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
+3282 franchi all’anno per ogni ulteriore figlio che ha diritto all’assegno, ha
 compiuto il 16° anno d’età e segue una formazione o presenta un’incapacità
 al guadagno.30
 
@@ -821,8 +821,8 @@ b.
 
 i prelievi anticipati secondo l’ordinanza del 3 ottobre 199435 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale;
 
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 14 dic. 2017, approvata dal CF
-il 21 mar. 2018, in vigore dal 1° gen. 2018 (RU 2018 1265).
+Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 12 dic. 2018, approvata dal CF
+il 10 apr. 2019, in vigore dal 1° gen. 2019 (RU 2019 1321).
 RS 836.2
 Introdotto dal n. III dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF
 il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
