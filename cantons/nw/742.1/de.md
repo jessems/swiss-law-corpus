@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64220/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/64222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ zum Bundesgesetz über die Krankenversicherung
 (Krankenversicherungsgesetz, kKVG)11
 vom 25. Oktober 20061
 
-D e r La ndrat v o n N i dwa ld en ,
+Der L a n dr a t v o n Ni d w a ld e n,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
 Bundesgesetzes vom 18. März 1994 über die Krankenversicherung
 (KVG)2,
-beschliess t:
+bes c h l ies s t:
+
 I.
 Art. 1
 
@@ -40,7 +41,7 @@ gewähren.
 Angabe der Personendaten nach Art. 105g der Verordnung über die
 Krankenversicherung (KVV)18.17
 
-Stand: 1. Januar 2017
+Stand: 1. Januar 2019
 
 1
 
@@ -53,6 +54,7 @@ Subsidiäres Recht
 
 Soweit dieses Gesetz keine Regelung enthält, finden die Vorschriften
 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)3 sinngemäss Anwendung.
+
 II.
 Art. 4
 
@@ -91,7 +93,9 @@ Die Direktion ist zuständig für:
 Krankenversicherungsgesetz, kKVG
 
 2.
+
 3.
+
 4.
 
 742.1
@@ -120,10 +124,9 @@ die Kontrolle der Einhaltung der Versicherungspflicht sowie die
 Zuweisung von versicherungspflichtigen Personen an einen Versicherer (Art. 6 und 6a KVG2);
 2. die Bewilligung von Ausnahmen von der Versicherungspflicht
 (Art. 3 Abs. 2 KVG);
-3.17 die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 41 und
-49a in Verbindung mit Art. 79a KVG2);
-15
-3a. die Vergütung der Anteile an den Forderungen aus Verlustscheinen an die Versicherer (Art. 64a Abs. 4 KVG);
+3.21 die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 25a,
+Art. 41 und 49a in Verbindung mit Art. 79a KVG);
+3a.15 die Vergütung der Anteile an den Forderungen aus Verlustscheinen an die Versicherer (Art. 64a Abs. 4 KVG);
 4. den Vollzug der Prämienverbilligung (Art. 65 ff. KVG);
 5. die Information der Bevölkerung über die Versicherungspflicht und
 die Prämienverbilligung in der Krankenversicherung.
@@ -133,7 +136,7 @@ die Prämienverbilligung in der Krankenversicherung.
 
 2 Die Ausgleichskasse kann zur Erfüllung dieser Aufgaben die AHVZweigstellen beiziehen.
 
-Stand: 1. Januar 2017
+Stand: 1. Januar 2019
 
 3
 
@@ -233,7 +236,7 @@ Die Prämien werden im Rahmen der Richtprämien vollumfänglich vergütet für P
 2. die Hilfe für den Lebensunterhalt erhalten, insbesondere gemäss
 dem Sozialhilfegesetz4;
 
-Stand: 1. Januar 2017
+Stand: 1. Januar 2019
 
 5
 
@@ -256,9 +259,7 @@ Art. 15
 
 3. junge Erwachsene in Ausbildung
 
-Die Prämien werden im Rahmen der Richtprämien für junge Erwachsene in Ausbildung zur Hälfte vergütet.
-1
-
+1 Die Prämien werden im Rahmen der Richtprämien für junge Erwachsene in Ausbildung zur Hälfte vergütet.
 2 Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird dieser Betrag ausgerichtet.
 3 Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die Familienzulagen5. Übersteigt das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen
 AHV-Altersrente, entfällt die Berechtigung.
@@ -330,7 +331,7 @@ Information
 2 Aus der Zustellung oder der Unterlassung der Meldung entstehen
 keine Rechtsansprüche.
 
-Stand: 1. Januar 2017
+Stand: 1. Januar 2019
 
 7
 
@@ -432,9 +433,10 @@ Art. 28b
 
 Koordination
 
-Alle an der Aufgabenerfüllung Beteiligten haben den Vollzug der Bestimmungen betreffend die Pflegefinanzierung, die Ergänzungsleistungen und die Hilflosenentschädigung zu koordinieren.
+Alle an der Aufgabenerfüllung Beteiligten haben den Vollzug der Bestimmungen betreffend die Pflegefinanzierung, die Ergänzungsleistungen
+und die Hilflosenentschädigung zu koordinieren.
 
-Stand: 1. Januar 2017
+Stand: 1. Januar 2019
 
 9
 
@@ -476,8 +478,9 @@ vom Bundesrat festgelegten Pflegebeitrages zu tragen;
 höchsten vom Bundesrat festgelegten Pflegebeitrages zu tragen.
 4 Der Kanton übernimmt die verbleibenden Restkosten. Sie berechnen
 sich anhand der Pflegetaxe nach Bedarfsstufe beziehungsweise nach
-Art der Leistung abzüglich der Beiträge des Krankenversicherers und
-der versicherten Person.
+Art der Leistung und der Taxen für zuschlagsberechtigte Leistungen
+abzüglich der Beiträge des Krankenversicherers und der versicherten
+Person.21
 
 Art. 28e
 
@@ -487,32 +490,61 @@ Interkantonale Verhältnisse
 erbracht werden, berechnen sich gestützt auf die Pflegetaxe des Kantons Nidwalden.
 2 Der Kanton kann gestützt auf interkantonale Vereinbarungen unter
 Vorbehalt der Genehmigung des Landrates die Restkosten der Pflegeleistungen für Personen mit ausserkantonalem Wohnsitz übernehmen.
-Die Restkosten berechnen sich gestützt auf die Pflegetaxe des Kantons
-Nidwalden.
 
 10
 
 Krankenversicherungsgesetz, kKVG
 
-Art. 28f
-
 742.1
+
+Die Restkosten berechnen sich gestützt auf die Pflegetaxe des Kantons
+Nidwalden.
+3 Kann der versicherten Person zum Zeitpunkt des Heimeintritts kein
+Pflegeheimplatz im Kanton Nidwalden zur Verfügung gestellt werden, so
+wird die Restfinanzierung nach den Regeln des Standortkantons des
+Leistungserbringers übernommen.21
+4 Zusätzlich kann der Kanton bei ausserkantonaler Leistungserbringung Pflegekosten, welche die Pflegetaxe des Kantons Nidwalden übersteigen, übernehmen:
+1. wenn die versicherte Person auf ein bestimmtes Pflegeangebot angewiesen ist und dieses im Kanton nicht zur Verfügung steht; oder
+
+2.
+
+für die palliative Pflege in spezialisierten Einrichtungen.21
+
+Art. 28f
 
 Taxe für Pflegeleistungen
 1. Festlegung
 
-1 Der Regierungsrat legt je Kalenderjahr eine für alle als Leistungserbringer anerkannten Pflegeheime, Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause verbindliche Taxe für Pflegeleistungen bei Krankheit (Pflegetaxe) fest.
-2 Die Pflegetaxe deckt die Kosten für die erbrachten Pflegeleistungen,
-die durch die KLV12 anerkannt sind.
+1 Der Regierungsrat legt je Kalenderjahr eine für alle als Leistungserbringer anerkannten Pflegeheime, Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause verbindliche Taxe fest:
+1. für Pflegeleistungen bei Krankheit (Pflegetaxen);
+2. für bestimmte ambulante Pflegeleistungen bei Krankheit, die mit
+einem erheblichen Mehraufwand verbunden sind (Zuschläge). Der
+Regierungsrat legt die zuschlagsberechtigten Leistungen und Leistungserbringer in einer Verordnung fest.21
+2 Die Pflegetaxe und die Zuschläge decken die Kosten für die erbrachten Pflegeleistungen, die durch die KLV22 anerkannt sind.21
 
 Der Regierungsrat bestimmt:
 bei Pflegeleistungen der Pflegeheime für jede Pflegebedarfsstufe
-gemäss Art. 7a Abs. 3 KLV eine Taxe je Tag und Person;
-2. bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Taxe. Die gestützt auf
-die Taxe zu verrechnende Vergütung richtet sich nach dem Zeitaufwand.
-3
+gemäss Art. 7a Abs. 3 KLV eine Pflegetaxe und zusätzlich für Pflegebedürftige mit einem besonders hohen Pflegebedarf mindestens
+eine Pflegetaxe. Die Pflegetaxen werden je Tag und Person festgelegt;
+2. bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Pflegetaxe. Die Vergütung richtet sich nach dem Zeitaufwand;
+3. bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, für
+jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Pflege3
 
 1.
+
+Stand: 1. Januar 2019
+
+11
+
+742.1
+
+4.
+
+Krankenversicherungsgesetz, kKVG
+
+taxe, die nicht höher als 90 Prozent derjenigen gemäss Ziff. 2 sein
+darf. Die Vergütung richtet sich nach Zeitaufwand;
+bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede zuschlagsberechtigte Leistung eine Taxe.21
 
 4 Die Leistungserbringer dürfen für Pflegeleistungen keine die Taxe
 übersteigenden Vergütungen in Rechnung stellen.
@@ -523,31 +555,24 @@ Art. 28g
 
 1 Für die Höhe der Taxen sind die Kosten massgebend, die bei wirksamer, zweckmässiger und wirtschaftlicher Leistungserbringung in der
 notwendigen Qualität anfallen.
-2 Die Daten der Führungsinstrumente gemäss Art. 28k und des Controllings gemäss Art. 28l bilden die Grundlagen für die Festlegung der
-Pflegetaxe.
+2 Die Daten der Führungsinstrumente gemäss Art. 28k und des Controllings gemäss Art. 28l bilden die Grundlage für die Festlegung der
+Taxen.21
 
 Art. 28h
 
 3. Verfahren
 
 1 Die Leistungserbringer haben jeweils für das Kalenderjahr spätestens
-fünf Monate vor dessen Beginn bei der Direktion einen Antrag zur Höhe
-der Pflegetaxe einzureichen.
+bis 15. Juni vor dessen Beginn bei der Direktion einen Antrag zur Höhe
+der Pflegetaxe einzureichen.21
 2 Der Regierungsrat legt jeweils für das Kalenderjahr spätestens drei
-Monate vor dessen Beginn die Höhe der Pflegetaxe mittels Verfügung
-fest.
+Monate vor dessen Beginn die Höhe der Pflegetaxe und der Zuschläge
+mittels Verfügung fest.21
 3 Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören.13
-
-Stand: 1. Januar 2017
-
-11
-
-742.1
-
-Krankenversicherungsgesetz, kKVG
-
 4 Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe
-haben keine aufschiebende Wirkung, sofern diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird.13
+und der Zuschläge haben keine aufschiebende Wirkung, sofern diese
+durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt
+wird.21
 
 Art. 28i
 
@@ -557,7 +582,13 @@ Beiträge an Pflegeleistungen
 1 Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen Antrag zu stellen.
 2 Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des ATSG3.
 
+12
+
+Krankenversicherungsgesetz, kKVG
+
 Art. 28j
+
+742.1
 
 2. Verfahren
 
@@ -583,19 +614,10 @@ Art. 28l
 
 Controlling
 
-Die Direktion hat die Einhaltung der bei der Leistungserbringung zu
+1 Die Direktion hat die Einhaltung der bei der Leistungserbringung zu
 beachtenden Grundsätze gemäss Art. 28g Abs. 1 zu überwachen und
 die Wirtschaftlichkeit der Pflegeleistungen zu ermitteln.
-1
-
 2 Sie kann Überprüfungen selber vornehmen oder durch Dritte ausführen lassen.
-
-12
-
-Krankenversicherungsgesetz, kKVG
-
-742.1
-
 3 Die Leistungserbringer sind verpflichtet, der Direktion alle für das
 Controlling erforderlichen Unterlagen gemäss Art. 28k zur Einsicht vorzulegen. Die Direktion bestimmt diese in einer Richtlinie.
 
@@ -614,7 +636,14 @@ gemäss Art. 4 Ziff. 3 festgelegten Anteil an die Abgeltung der Akut- und
 
 Der Regierungsrat regelt das Verfahren in einer Verordnung.
 
+Stand: 1. Januar 2019
+
+13
+
+742.1
 VI.
+
+Krankenversicherungsgesetz, kKVG
 
 RECHTSSCHUTZ UND SCHIEDSGERICHT11
 
@@ -640,16 +669,9 @@ Art. 31
 Schiedsgericht20
 
 Die Zusammensetzung des Schiedsgerichts gemäss Art. 89 KVG2 sowie das Verfahren richten sich nach dem Sozialversicherungsrechtspflegegesetz7.
-
-Stand: 1. Januar 2017
-
-13
-
-742.1
 Art. 32
-VII.
 
-Krankenversicherungsgesetz, kKVG
+VII.
 
 …20
 
@@ -675,7 +697,13 @@ Gesetzes gehen zu Lasten des Kantons.
 2 Die Kosten für die Mitwirkung der Gemeinden tragen die politischen
 Gemeinden.
 
+14
+
+Krankenversicherungsgesetz, kKVG
+
 Art. 35a
+
+742.1
 
 4. Verlustscheine15
 
@@ -685,6 +713,7 @@ Abs. 4 KVG2 übernimmt der Kanton.
 Art. 64a Abs. 4 KVG bezahlt hat, gehen zu Gunsten des Kantons.
 
 Art. 36
+
 VIII.
 
 …14
@@ -703,17 +732,7 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1. das Einführungsgesetz vom 28. April 1996 zum Bundesgesetz über
 die Krankenversicherung (Krankenversicherungsgesetz)9;
-
-14
-
-Krankenversicherungsgesetz, kKVG
-
-2.
-
-742.1
-
-die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsverordnung)10.
-
+2. die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsverordnung)10.
 Art. 38a
 
 Übergangsbestimmung zur Änderung
@@ -735,16 +754,25 @@ Es tritt auf den 1. Januar 2007 in Kraft.
 
 1
 
-A 2006, 1761, A 2007, 5
+A 2006, 1761; A 2007, 5
 SR 832.10
+3
 SR 830.1
 4
 NG 761.1
+2
+
+Stand: 1. Januar 2019
+
+15
+
+742.1
 5
+
+Krankenversicherungsgesetz, kKVG
+
 NG 762.1
-6
 NG 521.1
-7
 NG 264.1
 8
 NG 161.3
@@ -764,7 +792,7 @@ Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft
 Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1357; A 2012, 100;
 in Kraft seit 31. Dezember 2011
 15
-Fassung gemäss Landratsbeschluss vom 27. Juni 2012, A 2012, 1047; 1602, in Kraft
+Fassung gemäss Landratsbeschluss vom 27. Juni 2012, A 2012, 1047, 1602, in Kraft
 seit 1. Januar 2012
 16
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2012, A 2012, 1644; A 2013, 981,
@@ -775,14 +803,17 @@ Kraft seit 1. Januar 2014
 18
 SR 832.102
 19
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1873, A 2015, 52;
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1873; A 2015, 52;
 in Kraft seit 1. Januar 2015
 20
 Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1169, 1604; in Kraft
 seit 1. Januar 2017
-2
-3
+21
+Fassung gemäss Landratsbeschluss vom 13. Dezember 2017, A 2017, 2183; 2018,
+584; in Kraft seit 1. Januar 2019
+22
+SR 832.112.31
+6
+7
 
-Stand: 1. Januar 2017
-
-15
+16
