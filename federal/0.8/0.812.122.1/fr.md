@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2018)
+(Etat le 1er janvier 2019)
 
 Préambule
 Les Etats membres du Conseil de l’Europe,
@@ -564,8 +564,10 @@ substances et méthodes interdites en permanence
 
 4
 
-Cette annexe n’est pas publiée au RO (RO 2018 33). Elle peut être obtenue auprès de
-l’Office fédéral du sport, 2532 Macolin.
+Cette annexe n’est pas publiée au RO (RO 2018 5419).
+La «liste des interdictions 2018/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)» peut être gratuitement consultée en français
+et en allemand sur le site de l’Antidoping Suisse: www.antidoping.ch/, autorité compétente pour les mesures de lutte contre le dopage, conformément à l’art. 19 de la loi du
+17 juin 2011 sur l’encouragement du sport (RS 415.0).
 
 11
 
