@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/941.11/versions/2154/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/941.11/versions/2375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Altersbetreuungs- und Pflegeverordnung
 
 (APV)
 
-Vom 20.03.2018 (Stand 01.01.2018)
+Vom 20.03.2018 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 9 Datenlieferung
 
-<sup>1</sup> Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der Direktion jährlich unmittelbar nach Beschlussfassung durch das zuständige Organ, spätestens aber bis Ende Mai, den Geschäftsbericht in elektronischer Form einzureichen. Dieser umfasst insbesondere:
+<sup>1</sup> Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der Direktion jährlich unmittelbar nach Beschlussfassung durch das zuständige Organ, spätestens aber bis Ende Juni, den Geschäftsbericht in elektronischer Form einzureichen. Dieser umfasst insbesondere: \*
 
 - a. die Jahresrechnung, bestehend aus Bilanz, Erfolgsrechnung und Anhang;
 - b. den Jahresbericht.
@@ -119,9 +119,15 @@ beschliesst:
 
 <sup>1</sup> Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständigen Behörde jährlich bis zum vorgegebenen Termin die Daten der für sie zutreffenden Statistiken des Bundes in der geforderten Form einzureichen.
 
+###### § 10a \* Kostenrechnung und Leistungsstatistik
+
+<sup>1</sup> Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung und die Leistungsstatistik gemäss den Ziff. 7–10 und 12 der Erfassungsmethodik der Fachgruppe Monitoring vom Dezember 2018[^6].
+
+<sup>2</sup> Sie lassen sich die Einhaltung der Erfassungsmethodik durch die Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, ein.
+
 ###### § 11 Verspätete oder unvollständige Einreichung
 
-<sup>1</sup> Die Direktion kann für ihren Aufwand aufgrund verspätet oder unvollständig eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung vom 15. Dezember 2015[^6] über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich erheben.
+<sup>1</sup> Die Direktion kann für ihren Aufwand aufgrund verspätet oder unvollständig eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung vom 15. Dezember 2015[^7] über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich erheben.
 
 # 3 Beiträge an Projekte für betreutes Wohnen und integrierte Versorgung
 
@@ -179,15 +185,15 @@ beschliesst:
 
 ###### § 18 Übergangsbestimmung betreffend Betriebsbewilligungen
 
-<sup>1</sup> Betriebsbewilligungen, welche vor dem Inkrafttreten des Altersbetreuungs- und Pflegegesetzes[^7] erteilt wurden, bleiben bis zum Ablauf ihrer Befristung gültig.
+<sup>1</sup> Betriebsbewilligungen, welche vor dem Inkrafttreten des Altersbetreuungs- und Pflegegesetzes[^8] erteilt wurden, bleiben bis zum Ablauf ihrer Befristung gültig.
 
-<sup>2</sup> Institutionen, welche ihren Betrieb vor dem Inkrafttreten des Altersbetreuungs- und Pflegegesetzes[^8] aufgenommen haben und neu einer Betriebsbewilligung bedürfen, sind verpflichtet, innerhalb 1 Jahres ab diesem Zeitpunkt eine Betriebsbewilligung einzuholen.
+<sup>2</sup> Institutionen, welche ihren Betrieb vor dem Inkrafttreten des Altersbetreuungs- und Pflegegesetzes[^9] aufgenommen haben und neu einer Betriebsbewilligung bedürfen, sind verpflichtet, innerhalb 1 Jahres ab diesem Zeitpunkt eine Betriebsbewilligung einzuholen.
 
 ###### § 19 Übergangsbestimmung betreffend Investitionsbeiträge
 
-<sup>1</sup> Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes[^9] gelten die §§ 3-9 der Verordnung vom 5. Dezember 2006[^10] zum Gesetz über die Betreuung und Pflege im Alter in der Fassung vom 1. Januar 2017.
+<sup>1</sup> Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes[^10] gelten die §§ 3-9 der Verordnung vom 5. Dezember 2006[^11] zum Gesetz über die Betreuung und Pflege im Alter in der Fassung vom 1. Januar 2017.
 
-<sup>2</sup> Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach §§ 17-21 des Gesetzes vom 20. Oktober 2005[^11] über die Betreuung und Pflege im Alter oder § 47 des Altersbetreuungs- und Pflegegesetzes[^12] mitfinanziert worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
+<sup>2</sup> Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach §§ 17-21 des Gesetzes vom 20. Oktober 2005[^12] über die Betreuung und Pflege im Alter oder § 47 des Altersbetreuungs- und Pflegegesetzes[^13] mitfinanziert worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
 
 GS 2018.020
 
@@ -196,22 +202,27 @@ GS 2018.020
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 20.03.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.020 |
+| 06.02.2019 | 01.01.2019 | § 9 Abs. 1 | geändert | GS 2019.007 |
+| 06.02.2019 | 01.01.2019 | § 10a | eingefügt | GS 2019.007 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 20.03.2018 | 01.01.2018 | Erstfassung | GS 2018.020 |
+| § 9 Abs. 1 | 06.02.2019 | 01.01.2019 | geändert | GS 2019.007 |
+| § 10a | 06.02.2019 | 01.01.2019 | eingefügt | GS 2019.007 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 2018.005, SGS 941
 [^3]: GS 2018.005, SGS 941
 [^4]: GS 2018.005, SGS 941
 [^5]: GS 2018.005, SGS 941
-[^6]: GS 2015.088, SGS 143.51
-[^7]: GS 2018.005, SGS 941
+[^6]: https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-gesundheit/alter/pflegefinanzierung/pflegefinanzierung-dateien/2018_12_Erfassungsmethodik-APH_definitiv.pdf
+[^7]: GS 2015.088, SGS 143.51
 [^8]: GS 2018.005, SGS 941
 [^9]: GS 2018.005, SGS 941
-[^10]: GS 35.1064, SGS 941.11
-[^11]: GS 35.0828
-[^12]: GS 2018.005, SGS 941
+[^10]: GS 2018.005, SGS 941
+[^11]: GS 35.1064, SGS 941.11
+[^12]: GS 35.0828
+[^13]: GS 2018.005, SGS 941
