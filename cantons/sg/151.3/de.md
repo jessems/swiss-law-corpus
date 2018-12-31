@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.3"
 title: "Gemeindevereinigungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.3/versions/1441/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.3/versions/2439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16734"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindevereinigungsgesetz
 
 (GvG)
 
-vom 17.04.2007 (Stand 01.01.2013)
+vom 17.04.2007 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -89,7 +89,7 @@ als Gesetz:[^3]
 - c) informiert die Öffentlichkeit über das Vereinigungsverfahren;
 - d) legt der Bürgerschaft der vereinigten Gemeinde vor:
   -  die Gemeindeordnung;
-  -  den Voranschlag für das erste Rechnungsjahr;
+  -  das Budget für das erste Rechnungsjahr;
 - e) führt die Wahl von Rat und Geschäftsprüfungskommission oder von Rat und Gemeindeparlament der vereinigten Gemeinde durch.
 
 ###### Art. 9 Gemeindeordnung a) für eine Gemeinde mit Bürgerversammlung
@@ -186,7 +186,9 @@ als Gesetz:[^3]
 
 <sup>2</sup> Bei der Bemessung werden insbesondere die Steuerkraft und die Vermögenslage berücksichtigt. Wird gleichzeitig eine Einheitsgemeinde gebildet, wird bei der Bemessung die Vermögenslage der Schulgemeinde mitberücksichtigt.
 
-<sup>3</sup> Die beteiligte Gemeinde verwendet den Entschuldungsbeitrag für zusätzliche Abschreibungen auf dem Verwaltungsvermögen.
+<sup>3</sup> …\*
+
+<sup>4</sup> Der Entschuldungsbeitrag wird in der ersten Stufe der Erfolgsrechnung vereinnahmt. Er wird für den im Finanzausgleich massgebenden Nettoaufwand der ersten Stufe der Erfolgsrechnung nicht berücksichtigt.\*
 
 ###### Art. 22 e) Beitrag an vereinigungsbedingten Mehraufwand
 
@@ -198,7 +200,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der vereinigten Gemeinde kann ein Startbeitrag ausgerichtet werden.
 
-<sup>2</sup> Er ist insbesondere für Steuerfussreduktionen und für zusätzliche Abschreibungen auf dem Verwaltungsvermögen zu verwenden.
+<sup>2</sup> Die vereinigte Gemeinde legt den Startbeitrag über die zweite Stufe der Erfolgsrechnung in eine Reserve Startbeitrag im Eigenkapital ein. Die Reserve Startbeitrag wird innert fünf Jahren über die zweite Stufe der Erfolgsrechnung aufgelöst.\*
+
+<sup>3</sup> Der Startbeitrag wird in der ersten Stufe der Erfolgsrechnung vereinnahmt. Er wird für den im Finanzausgleich massgebenden Nettoaufwand der ersten Stufe der Erfolgsrechnung nicht berücksichtigt.\*
 
 ###### Art. 24 Vereinigung von Schulgemeinden
 
@@ -318,7 +322,7 @@ als Gesetz:[^3]
 - c) informiert die Öffentlichkeit über das Gründungsverfahren;
 - d) legt der Bürgerschaft der neuen Gemeinde vor:
   -  die Gemeindeordnung;
-  -  den Voranschlag für das erste Rechnungsjahr;
+  -  das Budget für das erste Rechnungsjahr;
 - e) führt die Wahl von Rat und Geschäftsprüfungskommission oder von Rat und Gemeindeparlament durch.
 
 ###### Art. 39 Gemeindeordnung a) für eine Gemeinde mit Bürgerversammlung
@@ -550,6 +554,12 @@ nGS 42–60
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42–60 | 17.04.2007 | 01.07.2007 |
+| Art. 8, Abs. 1, d), 2. | geändert | 2018-099 | 28.06.2016 | 01.01.2019 |
+| Art. 21, Abs. 3 | aufgehoben | 2018-099 | 28.06.2016 | 01.01.2019 |
+| Art. 21, Abs. 4 | eingefügt | 2018-099 | 28.06.2016 | 01.01.2019 |
+| Art. 23, Abs. 2 | geändert | 2018-099 | 28.06.2016 | 01.01.2019 |
+| Art. 23, Abs. 3 | eingefügt | 2018-099 | 28.06.2016 | 01.01.2019 |
+| Art. 38, Abs. 1, d), 2. | geändert | 2018-099 | 28.06.2016 | 01.01.2019 |
 | Art. 49a | eingefügt | 48–75 | 29.01.2013 | 01.01.2013 |
 | Art. 56a | eingefügt | 48–75 | 29.01.2013 | 01.01.2013 |
 | Art. 59a | eingefügt | 48–75 | 29.01.2013 | 01.01.2013 |
@@ -562,6 +572,12 @@ nGS 42–60
 | 29.01.2013 | 01.01.2013 | Art. 49a | eingefügt | 48–75 |
 | 29.01.2013 | 01.01.2013 | Art. 56a | eingefügt | 48–75 |
 | 29.01.2013 | 01.01.2013 | Art. 59a | eingefügt | 48–75 |
+| 28.06.2016 | 01.01.2019 | Art. 8, Abs. 1, d), 2. | geändert | 2018-099 |
+| 28.06.2016 | 01.01.2019 | Art. 21, Abs. 3 | aufgehoben | 2018-099 |
+| 28.06.2016 | 01.01.2019 | Art. 21, Abs. 4 | eingefügt | 2018-099 |
+| 28.06.2016 | 01.01.2019 | Art. 23, Abs. 2 | geändert | 2018-099 |
+| 28.06.2016 | 01.01.2019 | Art. 23, Abs. 3 | eingefügt | 2018-099 |
+| 28.06.2016 | 01.01.2019 | Art. 38, Abs. 1, d), 2. | geändert | 2018-099 |
 
 [^1]: ABl 2006, 1965 ff.
 [^2]: sGS 111.1.
