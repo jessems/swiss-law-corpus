@@ -4,493 +4,226 @@ sr: "366.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/466"
 title: "Ordinanza del 21 giugno 2013 sull'Ufficio centrale nazionale Interpol Berna (Ordinanza Interpol)"
 lang: "it"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20161201-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2013-466-20190101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’Ufficio centrale nazionale Interpol Berna
-
 366.1
+
+Ordinanza<br>sull’Ufficio centrale nazionale Interpol Berna
 
 (Ordinanza Interpol)
-del 21 giugno 2013 (Stato 1° dicembre 2016)
+
+del 21 giugno 2013 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
-visti gli articoli 350–353 del Codice penale1,
+
+visti gli articoli 350–353 del Codice penale[^1],
+
 ordina:
 
-Sezione 1: Organizzazione e compiti
-Art. 1
+# Sezione 1: Organizzazione e compiti
 
-Organizzazione
+###### Art. 1 Organizzazione
 
-L’Ufficio federale di polizia (fedpol) dirige l’Ufficio centrale nazionale (UCN) a
-tenore dell’articolo 32 dello Statuto dell’Organizzazione internazionale di polizia
-criminale2 (Interpol).
-Art. 2
+L’Ufficio federale di polizia (fedpol) dirige l’Ufficio centrale nazionale (UCN) a tenore dell’articolo 32 dello Statuto dell’Organizzazione internazionale di polizia criminale[^2] (Interpol).
 
-Compiti dell’UCN
+###### Art. 2 Compiti dell’UCN
 
-1 L’UCN cura i contatti con:
+<sup>1</sup>
 
-a.
+L’UCN cura i contatti con:
 
-le autorità svizzere competenti;
+- a. le autorità svizzere competenti;
+- b. gli uffici centrali nazionali degli altri Paesi;
+- c. il Segretariato generale di Interpol.
 
-b.
+<sup>2</sup>
 
-gli uffici centrali nazionali degli altri Paesi;
+Adempie inoltre i seguenti compiti:
 
-c.
+- a. coadiuva la prevenzione e la repressione di reati nonché l’esecuzione di pene e di misure curando lo scambio di informazioni di polizia giudiziaria tra gli UCN degli altri Stati e il Segretariato generale di Interpol da un lato e le autorità svizzere di perseguimento penale dall’altro;
+- b. può trattare e scambiare informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti;
+- c. assicura un servizio di permanenza 24 ore su 24 per ricevere tutte le domande di Interpol e trasmetterle ai servizi competenti di fedpol da una parte e per trattare e coordinare gli affari urgenti di polizia giudiziaria dall’altra;
+- d. assicura l’accesso al sistema d’informazione di polizia di Interpol;
+- e. coordina e coadiuva la collaborazione nell’ambito dell’attività operativa di Interpol;
+- f. assicura la trasmissione delle domande di assistenza giudiziaria internazionale ricevute e trasmesse tramite il canale di Interpol che rientrano nell’ambito di competenza dell’Ufficio federale di giustizia;
+- g. partecipa ai lavori strategici e operativi di Interpol e rappresenta la Svizzera nei relativi comitati;
+- h. delega uno o più addetti di polizia presso il Segretariato generale di Interpol.
 
-il Segretariato generale di Interpol.
+<sup>3</sup> Allo scambio di informazioni di polizia tra l’UCN da un lato e il Segretariato generale di Interpol e gli UCN degli altri Stati dall’altro si applicano lo Statuto dell’Organizzazione internazionale di polizia criminale[^3] e il Regolamento sul trattamento dei dati[^4] (Regolamento Interpol), per quanto siano compatibili con il diritto svizzero.
 
-2 Adempie inoltre i seguenti compiti:
+<sup>4</sup> Nella sua attività l’UCN è responsabile dell’osservanza del diritto svizzero e adotta, se necessario, i relativi provvedimenti.
 
-a.
+###### Art. 3 Scambio di informazioni tramite il sistema d’informazione di polizia di Interpol
 
-coadiuva la prevenzione e la repressione di reati nonché l’esecuzione di pene
-e di misure curando lo scambio di informazioni di polizia giudiziaria tra gli
-UCN degli altri Stati e il Segretariato generale di Interpol da un lato e le
-autorità svizzere di perseguimento penale dall’altro;
+<sup>1</sup> L’UCN può effettuare lo scambio di informazioni con il Segretariato generale di Interpol e con gli UCN degli altri Stati tramite il sistema d’informazione di polizia di Interpol e all’uopo può anche consultare e registrare i dati del sistema d’informazione del Segretariato generale.
 
-b.
+<sup>2</sup> Può rendere accessibili i dati concernenti gli oggetti e le persone tramite una procedura di richiamo e registrarli direttamente nel sistema d’informazione di polizia di Interpol.
 
-può trattare e scambiare informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti;
+###### Art. 4 Diritti d’accesso
 
-c.
+<sup>1</sup>
 
-assicura un servizio di permanenza 24 ore su 24 per ricevere tutte le domande di Interpol e trasmetterle ai servizi competenti di fedpol da una parte e per
-trattare e coordinare gli affari urgenti di polizia giudiziaria dall’altra;
+Le autorità seguenti possono accedere ai dati del sistema d’informazione di polizia di Interpol tramite una procedura di richiamo:
 
-d.
+- a. i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla legge federale del 7 ottobre 1994[^5] sugli Uffici centrali di polizia giudiziaria della Confederazione, dal Codice di procedura penale[^6], dalla legge federale del 23 dicembre 2011[^7] sulla protezione extraprocessuale dei testimoni, dalla legge federale del 20 marzo 1981[^8] sull’assistenza internazionale in materia penale e dall’ordinanza del 17 novembre 1999[^9] sull’organizzazione del Dipartimento federale di giustizia e polizia;
+- b. i servizi competenti dell’Ufficio federale di giustizia, per adempiere i compiti loro assegnati dalla legge federale del 20 marzo 1981 sull’assistenza internazionale in materia penale e dall’ordinanza del 17 novembre 1999 sull’organizzazione del Dipartimento federale di giustizia e polizia;
+- c. le autorità cantonali di polizia, per adempiere i compiti loro assegnati dal Codice di procedura penale e dalle leggi cantonali in materia di polizia;
+- d. le autorità doganali e di confine della Confederazione, per adempiere i compiti loro assegnati dalla legge del 18 marzo 2005[^10] sulle dogane, nonché le autorità doganali e di confine dei Cantoni, nell’ambito dei compiti loro assegnati dalla legge;
+- e. le polizie cantonali degli stranieri, per quanto adempiano compiti di polizia giudiziaria e di sicurezza conformemente al diritto cantonale;
+- f. il consulente per la protezione dei dati e delle informazioni presso fedpol, per adempiere i suoi compiti di controllo;
+- g. i servizi incaricati della manutenzione informatica, per adempiere i loro compiti.
 
-assicura l’accesso al sistema d’informazione di polizia di Interpol;
+<sup>2</sup> Fedpol emana un regolamento sul trattamento dei dati.
 
-RU 2013 2201
-1
-RS 311.0
-2
-Statuto dell’Organizzazione internazionale di polizia criminale, entrato in vigore il
-13 giugno 1956, nella versione del 7 ottobre 2008 entrata in vigore il 5 dicembre 2008.
-Lo Statuto è disponibile gratuitamente presso l’Ufficio federale di polizia (fedpol),
-Nussbaumstrasse 29, 3003 Berna, e può essere consultato sul sito Internet
-www.fedpol.admin.ch.
+###### Art. 5 Scambio di informazioni con le autorità estere di perseguimento penale
 
-1
+<sup>1</sup> L’UCN comunica alle autorità estere di perseguimento penale informazioni utili alla prevenzione e al perseguimento di reati ovvero all’esecuzione di pene e misure.
 
-366.1
+<sup>2</sup> Se non è in grado di rispondere a una domanda la trasmette alle autorità svizzere di perseguimento penale che ritiene competenti. Queste forniscono all’UCN l’informazione richiesta.
 
-Coordinamento e prestazioni di servizio della polizia
+###### Art. 6 Scambio di informazioni con le autorità di perseguimento penale dei Cantoni
 
-e.
+<sup>1</sup> L’autorità cantonale di perseguimento penale che, per la prevenzione o il perseguimento di reati o per l’esecuzione di pene o misure, abbisogni d’informazioni da un’autorità estera di perseguimento penale può chiedere all’UCN di trasmettere la sua domanda agli UCN di altri Paesi o al Segretariato generale di Interpol.
 
-coordina e coadiuva la collaborazione nell’ambito dell’attività operativa di
-Interpol;
+<sup>2</sup> È fatta salva la facoltà delle autorità cantonali di polizia di corrispondere direttamente con le autorità estere di polizia nei casi di cui all’articolo 35 capoverso 2 dell’ordinanza del 24 febbraio 1982[^11] sull’assistenza internazionale in materia penale.
 
-f.
+###### Art. 7 Collaborazione con le autorità federali
 
-assicura la trasmissione delle domande di assistenza giudiziaria internazionale ricevute e trasmesse tramite il canale di Interpol che rientrano
-nell’ambito di competenza dell’Ufficio federale di giustizia;
+Per procedimenti penali giusta il Codice di procedura penale[^12] nonché per la prevenzione di reati sottoposti alla giurisdizione federale, il Ministero pubblico della Confederazione può chiedere informazioni ad altri Paesi per il tramite dell’UCN.
 
-g.
+###### Art. 8 Collaborazione con i privati
 
-partecipa ai lavori strategici e operativi di Interpol e rappresenta la Svizzera
-nei relativi comitati;
+<sup>1</sup>
 
-h.
+L’UCN può, per la prevenzione e il chiarimento di reati, ragguagliare persone giuridiche se:
 
-delega uno o più addetti di polizia presso il Segretariato generale di Interpol.
+- a. si tratta di prevenire un pericolo imminente;
+- b. la comunicazione è nell’interesse delle persone in causa e queste vi hanno acconsentito o, secondo le circostanze, il loro consenso può essere presunto.
 
-3 Allo scambio di informazioni di polizia tra l’UCN da un lato e il Segretariato
+<sup>2</sup> Allo scopo di prevenire e chiarire furti e sottrazioni di veicoli, l’UCN può chiedere informazioni a persone giuridiche se è adempiuto uno dei requisiti di cui al capoverso 1. La presentazione di una denuncia equivale in ogni caso a un’approvazione.[^13]
 
-generale di Interpol e gli UCN degli altri Stati dall’altro si applicano lo Statuto
-dell’Organizzazione internazionale di polizia criminale3 e il Regolamento sul trattamento dei dati4 (Regolamento Interpol), per quanto siano compatibili con il diritto
-svizzero.
-4 Nella
+###### Art. 9 Sistema d’informazione VOSTRA sul casellario giudiziale
 
-sua attività l’UCN è responsabile dell’osservanza del diritto svizzero e
-adotta, se necessario, i relativi provvedimenti.
-Art. 3
+L’UCN fornisce ad altre autorità informazioni tratte dal sistema d’informazione VOSTRA sul casellario giudiziale nei limiti delle norme concernenti il casellario giudiziale.
 
-Scambio di informazioni tramite il sistema d’informazione di polizia
-di Interpol
+###### Art. 10 Sistema d’informazione sull’ammissione alla circolazione (SIAC)[^14]
 
-1 L’UCN può effettuare lo scambio di informazioni con il Segretariato generale di
+<sup>1</sup>
 
-Interpol e con gli UCN degli altri Stati tramite il sistema d’informazione di polizia di
-Interpol e all’uopo può anche consultare e registrare i dati del sistema d’informazione del Segretariato generale.
-2 Può rendere accessibili i dati concernenti gli oggetti e le persone tramite una pro-
+Per procedere a confronti con gli avvisi di ricerca, l’UCN può consultare i seguenti dati del SIAC:[^15]
 
-cedura di richiamo e registrarli direttamente nel sistema d’informazione di polizia di
-Interpol.
-Art. 4
+- a. marca, numero di telaio e pertinente contrassegno;
+- b. osservazioni complementari (denuncia di furto);
+- c. ultimo detentore noto, con cognome, nomi, data di nascita e indirizzo.
 
-Diritti d’accesso
+<sup>2</sup> Se accerta che un veicolo rubato all’estero è immatricolato in Svizzera, l’UCN lo comunica alle autorità estere di perseguimento penale che hanno segnalato la ricerca.
 
-1 Le autorità seguenti possono accedere ai dati del sistema d’informazione di polizia
+# Sezione 2: Trattamento delle informazioni di polizia
 
-di Interpol tramite una procedura di richiamo:
-a.
+###### Art. 11 Modalità dello scambio di informazioni
 
-3
-4
+<sup>1</sup> Lo scambio di informazioni si limita alle informazioni di polizia ai sensi dell’articolo 1 capoverso 2 del Regolamento Interpol[^16].
 
-5
-6
-7
-8
+<sup>2</sup> Il destinatario delle informazioni può trattare le stesse soltanto ai fini per i quali gli sono state comunicate. A ogni comunicazione di dati, deve essere avvertito in merito a questa restrizione del trattamento e al fatto che l’UCN si riserva il diritto di esigere informazioni sul trattamento di questi dati.
 
-2
+<sup>3</sup>
 
-i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla
-legge federale del 7 ottobre 19945 sugli Uffici centrali di polizia giudiziaria
-della Confederazione, dal Codice di procedura penale6, dalla legge federale
-del 23 dicembre 20117 sulla protezione extraprocessuale dei testimoni, dalla
-legge federale del 20 marzo 19818 sull’assistenza internazionale in materia
+Inoltre, a ogni comunicazione di dati o per determinate categorie di dati, l’UCN informa preventivamente il Segretariato generale di Interpol e gli UCN degli altri Stati, mediante una comunicazione generale:
 
-Cfr. nota all’art. 1.
-Regolamento del 2 novembre 2011 sul trattamento dei dati, entrato in vigore il
-1° luglio 2012. Il regolamento è disponibile gratuitamente presso l’Ufficio federale
-di polizia (fedpol), Nussbaumstrasse 29, 3003 Berna e può essere consultato sul sito
-Internet www.fedpol.admin.ch.
-RS 360
-RS 312.0
-RS 312.2
-RS 351.1
+- a. che la trasmissione di dati ad altre autorità diverse dalle autorità estere con compiti di perseguimento penale e di polizia è autorizzata nel singolo caso solo con l’approvazione esplicita dell’UCN;
+- b. di tutte le altre restrizioni di trattamento, imposte all’UCN conformemente alla legislazione federale o cantonale.
 
-366.1
+<sup>4</sup> L’autorizzazione ai sensi del capoverso 3 lettera a avviene conformemente al diritto svizzero. È competente il capo dell’UCN. Il consulente per la protezione dei dati e delle informazioni presso fedpol deve essere previamente consultato.
 
-O Interpol
+<sup>5</sup> Se l’UCN intende comunicare al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3 dell’11 agosto 1999[^17] sull’asilo.
 
-penale e dall’ordinanza del 17 novembre 19999 sull’organizzazione del
-Dipartimento federale di giustizia e polizia;
-b.
+###### Art. 12 Richieste del Segretariato generale di Interpol
 
-i servizi competenti dell’Ufficio federale di giustizia, per adempiere i compiti loro assegnati dalla legge federale del 20 marzo 1981 sull’assistenza
-internazionale in materia penale e dall’ordinanza del 17 novembre 1999
-sull’organizzazione del Dipartimento federale di giustizia e polizia;
+<sup>1</sup>
 
-c.
+L’UCN risponde alle domande del Segretariato generale di Interpol conformemente al diritto svizzero. Ciò vale in particolare per le domande concernenti:
 
-le autorità cantonali di polizia, per adempiere i compiti loro assegnati dal
-Codice di procedura penale e dalle leggi cantonali in materia di polizia;
+- a. la trasmissione di dati della Svizzera, registrati presso il Segretariato generale, a uffici esterni secondo l’articolo 27 del Regolamento Interpol[^18];
+- b. l’accesso da parte di nuovi uffici a dati della Svizzera registrati presso il Segretariato generale;
+- c. la consultazione e la registrazione, da parte di nuovi uffici, di dati della Svizzera registrati presso il Segretariato generale.
 
-d.
+<sup>2</sup> La decisione concernente richieste ai sensi del capoverso 1 lettere b e c necessita dell’autorizzazione del capo dell’UCN. Il consulente per la protezione dei dati e delle informazioni presso fedpol deve essere previamente consultato.
 
-le autorità doganali e di confine della Confederazione, per adempiere i compiti loro assegnati dalla legge del 18 marzo 200510 sulle dogane, nonché le
-autorità doganali e di confine dei Cantoni, nell’ambito dei compiti loro assegnati dalla legge;
+<sup>3</sup> L’accesso a dati della Svizzera registrati presso il Segretariato generale, o la loro consultazione, è permesso a un ufficio solo se anche la trasmissione dei dati ad esso sarebbe ammessa.
 
-e.
+###### Art. 13 Esattezza delle informazioni
 
-le polizie cantonali degli stranieri, per quanto adempiano compiti di polizia
-giudiziaria e di sicurezza conformemente al diritto cantonale;
+L’UCN garantisce l’esattezza e l’attualità delle informazioni di polizia da esso trasmesse.
 
-f.
+###### Art. 14 Cancellazione di dati del sistema d’informazione di polizia di Interpol
 
-il consulente per la protezione dei dati e delle informazioni presso fedpol,
-per adempiere i suoi compiti di controllo;
+<sup>1</sup> I dati del sistema d’informazione di polizia di Interpol sono cancellati non appena non sono più necessari.
 
-g.
+<sup>2</sup> I dati penalmente rilevanti di cui agli articoli 95–99 del Codice di procedura penale[^19] sono conservati al massimo fino allo scadere del termine di prescrizione dell’azione penale e della pena.
 
-i servizi incaricati della manutenzione informatica, per adempiere i loro
-compiti.
+<sup>3</sup> Il servizio di controllo di fedpol è responsabile della cancellazione dei dati.
 
-2 Fedpol emana un regolamento sul trattamento dei dati.
+###### Art. 15 Archiviazione dei dati dell’UCN
 
-Art. 5
+Tutti i dati di cui l’UCN non ha più bisogno sono offerti all’Archivio federale per l’archiviazione, conformemente alla legge del 26 giugno 1998[^20] sull’archiviazione.
 
-Scambio di informazioni con le autorità estere di perseguimento
-penale
+# Sezione 3: Diritto di informazione, di rettifica e di cancellazione
 
-1 L’UCN comunica alle autorità estere di perseguimento penale informazioni utili
+###### Art. 16
 
-alla prevenzione e al perseguimento di reati ovvero all’esecuzione di pene e misure.
-2 Se non è in grado di rispondere a una domanda la trasmette alle autorità svizzere di
+<sup>1</sup> Chi intende richiedere informazioni su dati che la concernono, farli rettificare o cancellare, deve comprovare la propria identità (copia del passaporto o della carta d’identità) e presentare una richiesta scritta al consulente per la protezione dei dati e delle informazioni di fedpol.
 
-perseguimento penale che ritiene competenti. Queste forniscono all’UCN l’informazione richiesta.
-Art. 6
+<sup>2</sup> Le informazioni sono fornite giusta il diritto dell’ente pubblico (Stato estero, Confederazione, Cantone) le cui autorità stanno istruendo o hanno istruito la causa penale. Fedpol inoltra la richiesta per decisione all’autorità competente.
 
-Scambio di informazioni con le autorità di perseguimento penale dei
-Cantoni
+<sup>3</sup> Fedpol decide sulla richiesta se ha condotto il procedimento senza delegarlo a un Cantone.
 
-1 L’autorità cantonale di perseguimento penale che, per la prevenzione o il perse-
+<sup>4</sup> La richiesta può essere rifiutata per quanto lo richiedano gli interessi del procedimento penale, dell’esecuzione della pena o la prevenzione della criminalità da parte della polizia.
 
-guimento di reati o per l’esecuzione di pene o misure, abbisogni d’informazioni da
-un’autorità estera di perseguimento penale può chiedere all’UCN di trasmettere la
-sua domanda agli UCN di altri Paesi o al Segretariato generale di Interpol.
-2 È fatta salva la facoltà delle autorità cantonali di polizia di corrispondere diretta-
+<sup>5</sup> Le informazioni circa i dati segnaletici sono fornite conformemente all’ordinanza RIPOL del 15 ottobre 2008[^21].
 
-mente con le autorità estere di polizia nei casi di cui all’articolo 35 capoverso 2
-dell’ordinanza del 24 febbraio 198211 sull’assistenza internazionale in materia
-penale.
-9
-10
-11
+<sup>6</sup> Le informazioni circa i dati di autorità di altri Stati sono fornite conformemente all’articolo 18 del Regolamento Interpol[^22].
 
-RS 172.213.1
-RS 631.0
-RS 351.11
+# Sezione 4: Vigilanza e sicurezza dei dati
 
-3
+###### Art. 17
 
-366.1
+<sup>1</sup> Il consulente per la protezione dei dati e delle informazioni presso fedpol vigila sul trattamento dei dati personali presso l’UCN.
 
-Coordinamento e prestazioni di servizio della polizia
+<sup>2</sup> Fedpol disciplina il diritto di disporre e di accedere ai dati in un regolamento sul trattamento dei dati e provvede affinché i locali di lavoro siano inaccessibili alle persone non autorizzate.
 
-Art. 7
+# Sezione 5: Disposizioni finali
 
-Collaborazione con le autorità federali
+###### Art. 18 Diritto previgente: abrogazione
 
-Per procedimenti penali giusta il Codice di procedura penale12 nonché per la prevenzione di reati sottoposti alla giurisdizione federale, il Ministero pubblico della Confederazione può chiedere informazioni ad altri Paesi per il tramite dell’UCN.
-Art. 8
+L’ordinanza Interpol del 1° dicembre 1986<sup>[^23]</sup> è abrogata.
 
-Collaborazione con i privati
-
-1 L’UCN può, per la prevenzione e il chiarimento di reati, ragguagliare persone
-
-giuridiche se:
-a.
-
-si tratta di prevenire un pericolo imminente;
-
-b.
-
-la comunicazione è nell’interesse delle persone in causa e queste vi hanno
-acconsentito o, secondo le circostanze, il loro consenso può essere presunto.
-
-2 Allo scopo di prevenire e chiarire furti e sottrazioni di veicoli, l’UCN può chiedere
-
-informazioni a persone giuridiche se è adempiuto uno dei requisiti di cui al capoverso 1. La presentazione di una denuncia equivale in ogni caso a
-un’approvazione.13
-Art. 9
-
-Sistema d’informazione VOSTRA sul casellario giudiziale
-
-L’UCN fornisce ad altre autorità informazioni tratte dal sistema d’informazione
-VOSTRA sul casellario giudiziale nei limiti delle norme concernenti il casellario
-giudiziale.
-Art. 10
-
-Sistema d’informazione sui veicoli a motore MOFIS
-
-1 Per procedere a confronti con gli avvisi di ricerca, l’UCN può chiedere al sistema
-
-d’informazione sui veicoli a motore MOFIS i dati seguenti:
-a.
-
-marca, numero di telaio e pertinente contrassegno;
-
-b.
-
-osservazioni complementari (denuncia di furto);
-
-c.
-
-ultimo detentore noto, con cognome, nomi, data di nascita e indirizzo.
-
-2 Se accerta che un veicolo rubato all’estero è immatricolato in Svizzera, l’UCN lo
-
-comunica alle autorità estere di perseguimento penale che hanno segnalato la
-ricerca.
-
-12
-13
-
-4
-
-RS 312.0
-Introdotto dal n. II dell’all. 2 all’O RIPOL del 26 ott. 2016, in vigore dal 1° dic. 2016
-(RU 2016 3931).
-
-366.1
-
-O Interpol
-
-Sezione 2: Trattamento delle informazioni di polizia
-Art. 11
-
-Modalità dello scambio di informazioni
-
-1 Lo scambio di informazioni si limita alle informazioni di polizia ai sensi dell’arti-
-
-colo 1 capoverso 2 del Regolamento Interpol14.
-2 Il destinatario delle informazioni può trattare le stesse soltanto ai fini per i quali gli
-sono state comunicate. A ogni comunicazione di dati, deve essere avvertito in merito
-a questa restrizione del trattamento e al fatto che l’UCN si riserva il diritto di esigere
-informazioni sul trattamento di questi dati.
-3 Inoltre, a ogni comunicazione di dati o per determinate categorie di dati, l’UCN
-
-informa preventivamente il Segretariato generale di Interpol e gli UCN degli altri
-Stati, mediante una comunicazione generale:
-a.
-
-che la trasmissione di dati ad altre autorità diverse dalle autorità estere con
-compiti di perseguimento penale e di polizia è autorizzata nel singolo caso
-solo con l’approvazione esplicita dell’UCN;
-
-b.
-
-di tutte le altre restrizioni di trattamento, imposte all’UCN conformemente
-alla legislazione federale o cantonale.
-
-4 L’autorizzazione
-
-ai sensi del capoverso 3 lettera a avviene conformemente al
-diritto svizzero. È competente il capo dell’UCN. Il consulente per la protezione dei
-dati e delle informazioni presso fedpol deve essere previamente consultato.
-
-5 Se l’UCN intende comunicare al Paese d’origine o di provenienza dati di richie-
-
-denti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano
-in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3
-dell’11 agosto 199915 sull’asilo.
-Art. 12
-
-Richieste del Segretariato generale di Interpol
-
-1 L’UCN risponde alle domande del Segretariato generale di Interpol conforme-
-
-mente al diritto svizzero. Ciò vale in particolare per le domande concernenti:
-a.
-
-la trasmissione di dati della Svizzera, registrati presso il Segretariato generale, a uffici esterni secondo l’articolo 27 del Regolamento Interpol16;
-
-b.
-
-l’accesso da parte di nuovi uffici a dati della Svizzera registrati presso il
-Segretariato generale;
-
-c.
-
-la consultazione e la registrazione, da parte di nuovi uffici, di dati della
-Svizzera registrati presso il Segretariato generale.
-
-2 La decisione concernente richieste ai sensi del capoverso 1 lettere b e c necessita
-
-dell’autorizzazione del capo dell’UCN. Il consulente per la protezione dei dati e
-delle informazioni presso fedpol deve essere previamente consultato.
-
-14
-15
-16
-
-Cfr. nota all’art. 2 cpv. 3.
-RS 142.314
-Cfr. nota all’art. 2 cpv. 3.
-
-5
-
-366.1
-
-Coordinamento e prestazioni di servizio della polizia
-
-3 L’accesso a dati della Svizzera registrati presso il Segretariato generale, o la loro
-
-consultazione, è permesso a un ufficio solo se anche la trasmissione dei dati ad esso
-sarebbe ammessa.
-Art. 13
-
-Esattezza delle informazioni
-
-L’UCN garantisce l’esattezza e l’attualità delle informazioni di polizia da esso
-trasmesse.
-Art. 14
-
-Cancellazione di dati del sistema d’informazione di polizia di
-Interpol
-
-1 I dati del sistema d’informazione di polizia di Interpol sono cancellati non appena
-non sono più necessari.
-2 I dati penalmente rilevanti di cui agli articoli 95–99 del Codice di procedura
-penale17 sono conservati al massimo fino allo scadere del termine di prescrizione
-dell’azione penale e della pena.
-3 Il servizio di controllo di fedpol è responsabile della cancellazione dei dati.
-
-Art. 15
-
-Archiviazione dei dati dell’UCN
-
-Tutti i dati di cui l’UCN non ha più bisogno sono offerti all’Archivio federale per
-l’archiviazione, conformemente alla legge del 26 giugno 199818 sull’archiviazione.
-
-Sezione 3: Diritto di informazione, di rettifica e di cancellazione
-Art. 16
-1 Chi intende richiedere informazioni su dati che la concernono, farli rettificare o
-
-cancellare, deve comprovare la propria identità (copia del passaporto o della carta
-d’identità) e presentare una richiesta scritta al consulente per la protezione dei dati e
-delle informazioni di fedpol.
-2 Le
-
-informazioni sono fornite giusta il diritto dell’ente pubblico (Stato estero,
-Confederazione, Cantone) le cui autorità stanno istruendo o hanno istruito la causa
-penale. Fedpol inoltra la richiesta per decisione all’autorità competente.
-
-3 Fedpol decide sulla richiesta se ha condotto il procedimento senza delegarlo a un
-
-Cantone.
-4 La richiesta può essere rifiutata per quanto lo richiedano gli interessi del procedi-
-
-mento penale, dell’esecuzione della pena o la prevenzione della criminalità da parte
-della polizia.
-
-17
-18
-
-6
-
-RS 312.0
-RS 152.1
-
-366.1
-
-O Interpol
-
-5 Le informazioni circa i dati segnaletici sono fornite conformemente all’ordinanza
-
-RIPOL del 15 ottobre 200819.
-6 Le informazioni circa i dati di autorità di altri Stati sono fornite conformemente
-
-all’articolo 18 del Regolamento Interpol20.
-
-Sezione 4: Vigilanza e sicurezza dei dati
-Art. 17
-1 Il consulente per la protezione dei dati e delle informazioni presso fedpol vigila sul
-
-trattamento dei dati personali presso l’UCN.
-2 Fedpol disciplina il diritto di disporre e di accedere ai dati in un regolamento sul
-
-trattamento dei dati e provvede affinché i locali di lavoro siano inaccessibili alle
-persone non autorizzate.
-
-Sezione 5: Disposizioni finali
-Art. 18
-
-Diritto previgente: abrogazione
-
-L’ordinanza Interpol del 1° dicembre 198621 è abrogata.
-Art. 19
-
-Entrata in vigore
+###### Art. 19 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2013.
 
-19
-20
-21
-
-RS 361.0
-Cfr. nota all’art. 2 cpv. 3.
-[RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097,
-1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6]
-
-7
-
-366.1
-
-8
-
-Coordinamento e prestazioni di servizio della polizia
+[^1]: RS 311.0
+[^2]: Statuto dell’Organizzazione internazionale di polizia criminale, entrato in vigore il 13 giugno 1956, nella versione del 7 ottobre 2008 entrata in vigore il 5 dicembre 2008. Lo Statuto è disponibile gratuitamente presso l’Ufficio federale di polizia (fedpol), Nussbaumstrasse 29, 3003 Berna, e può essere consultato sul sito Internet www.fedpol.admin.ch.
+[^3]: Cfr. nota all’art. 1.
+[^4]: Regolamento del 2 novembre 2011 sul trattamento dei dati, entrato in vigore il 1° luglio 2012. Il regolamento è disponibile gratuitamente presso l’Ufficio federale di polizia (fedpol), Nussbaumstrasse 29, 3003 Berna e può essere consultato sul sito Internet www.fedpol.admin.ch.
+[^5]: RS 360
+[^6]: RS 312.0
+[^7]: RS 312.2
+[^8]: RS 351.1
+[^9]: RS 172.213.1
+[^10]: RS 631.0
+[^11]: RS 351.11
+[^12]: RS 312.0
+[^13]: Introdotto dal n. II dell’all. 2 all’O RIPOL del 26 ott. 2016, in vigore dal 1° dic. 2016 (RU 2016 3931).
+[^14]: Nuovo testo giusta il n. II 4 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^15]: Nuovo testo giusta il n. II 4 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^16]: Cfr. nota all’art. 2 cpv. 3.
+[^17]: RS 142.314
+[^18]: Cfr. nota all’art. 2 cpv. 3.
+[^19]: RS 312.0
+[^20]: RS 152.1
+[^21]: RS 361.0
+[^22]: Cfr. nota all’art. 2 cpv. 3.
+[^23]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6]
