@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/7756/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/244168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das Baurecht
 (Baugesetz)
-vom 12. Mai 2003 (Stand 1. Januar 2018)
+vom 12. Mai 2003 (Stand 1. Januar 2019)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) sowie Art. 31 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -98,7 +98,7 @@ Generelle Zuständigkeiten
 1
 
 Dem Regierungsrat obliegt die Oberaufsicht über die Raumplanung und
-die Anwendung des öffentlichen Baurechts1).
+die Anwendung des öffentlichen Baurechts3).
 2
 
 Das Departement Bau und Volkswirtschaft fördert und überwacht den
@@ -115,7 +115,7 @@ Die Gemeinden erfüllen die Funktion der örtlichen Planungs-, Baubewilligungs- 
 Die Zuständigkeit von Gemeindeparlamenten gemäss den Reglementen
 der Gemeinden bleibt vorbehalten.
 
-1)
+3)
 
 2
 
@@ -136,7 +136,7 @@ Der Gemeinderat kann seine Befugnisse als Baubewilligungs- und Baukontrollbehör
 
 Für den Vollzug können die zuständigen Behörden öffentlich-rechtliche
 Körperschaften, Private oder private Organisationen beiziehen und diesen
-namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft periodisch deren Tätigkeit. Die Ausstandsregeln finden Anwendung1).
+namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft periodisch deren Tätigkeit. Die Ausstandsregeln finden Anwendung4).
 
 2. Kapitel: Planungsrecht
 1. Abschnitt: Allgemeines
@@ -151,15 +151,15 @@ Grundsätze der Planung
 1
 
 Die mit Planungsaufgaben betrauten Behörden richten sich nach den
-Grundsätzen des RPG2) und sorgen insbesondere dafür, dass
+Grundsätzen des RPG5) und sorgen insbesondere dafür, dass
 a)
 b)
 
 c)
 d)
 
-1)
-2)
+4)
+5)
 
 der Landwirtschaft das gut geeignete Kulturland erhalten bleibt. Die
 wirtschaftliche, rationelle Nutzung muss gewährleistet bleiben,
@@ -171,8 +171,8 @@ Tiere und Pflanzen sowie durch die Revitalisierung und die Wiederinstandstellung
 und der Verhältnismässigkeit,
 die traditionellen Streusiedlungen, der appenzellische Haustyp sowie
 schützenswerte Ortsbilder und Kulturobjekte erhalten bleiben,
-ein angemessenes Angebot an gut geeignetem Bauland, insbesondere
-durch zeitgerechte Erschliessung und eine aktive Bodenpolitik, sichergestellt wird und
+ein angemessenes Angebot an gut geeignetem Bauland, insbesondere durch zeitgerechte Erschliessung und eine aktive Bodenpolitik,
+sichergestellt wird und
 
 Art. 8 des Gesetzes über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
 Art. 1 und 3 RPG
@@ -257,13 +257,11 @@ f)
 
 721.1
 
-diejenigen Gebiete, die sich für die Landwirtschaft eignen, sowie jene,
-die besonders schön, wertvoll oder für die Erholung oder als natürliche
-Lebensgrundlage bedeutsam sind;
+diejenigen Gebiete, die sich für die Landwirtschaft eignen, sowie jene, die besonders schön, wertvoll oder für die Erholung oder als natürliche Lebensgrundlage bedeutsam sind;
 diejenigen Gebiete, die durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind;
 den Stand und die anzustrebende Entwicklung der Besiedlung, des
-Verkehrs, der Ver- und Entsorgung sowie der öffentlichen Bauten und
-Anlagen;
+Verkehrs, der Ver- und Entsorgung sowie der öffentlichen Bauten
+und Anlagen;
 den Raumbedarf der Gewässer bezüglich der Sicherstellung des
 Hochwasserschutzes und der ökologischen Funktionen;
 Aufwertungsgebiete mit Defiziten im Bereich des Natur- und Landschaftsschutzes und mit einem hohen Aufwertungspotenzial.
@@ -282,7 +280,7 @@ Inhalt und Wirkung
 
 1
 
-Inhalt und Form des Richtplans richten sich nach der Bundesgesetzgebung1).
+Inhalt und Form des Richtplans richten sich nach der Bundesgesetzgebung6).
 2
 
 Der Richtplan ist für die Behörden des Kantons und der Gemeinden verbindlich. Er ist insbesondere bei der Überarbeitung bestehender und der Erarbeitung neuer Gemeinderichtplanungen, Nutzungs- sowie Sondernutzungspläne zu beachten.
@@ -294,7 +292,7 @@ Erfolgskontrolle
 
 Das Departement Bau und Volkswirtschaft überprüft die im Richtplan vorgesehenen Massnahmen und Prozesse regelmässig in Hinsicht auf ihre zeitliche und inhaltliche Verwirklichung. *
 
-1)
+6)
 
 Insbesondere Art. 6 ff. RPG und Art. 4 ff. der Raumplanungsverordnung (RPV; SR
 700.1)
@@ -308,8 +306,7 @@ Ausserrhodische Gesetzessammlung
 Art. 10a * Verkehrsinfrastrukturen in Agglomerationen
 1
 
-Der Kanton kann einer kantonsübergreifenden beitragsberechtigten Trägerschaft für die vom Bund mitfinanzierten Verkehrsinfrastrukturen in Agglomerationen gemäss Art. 17a–17d des Bundesgesetzes über die Verwendung
-der zweckgebundenen Mineralölsteuer1) beitreten.
+Der Kanton kann einer kantonsübergreifenden beitragsberechtigten Trägerschaft für die vom Bund mitfinanzierten Verkehrsinfrastrukturen in Agglomerationen gemäss Art. 17a–17d des Bundesgesetzes über die Verwendung der zweckgebundenen Mineralölsteuer7) beitreten.
 2
 
 Der Regierungsrat schliesst zu diesem Zweck mit anderen Kantonen und
@@ -322,15 +319,17 @@ II. Nutzungsplanung des Kantons
 Art. 11
 1
 
-Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Volkswirtschaft kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen) sowie
-zur Erstellung von Deponien (Deponiezonen) ausscheiden. *
+Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Volkswirtschaft kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen), zur
+Erstellung von Deponien (Deponiezonen) sowie zur Gewinnung von erneuerbaren Energien (Energiezonen) ausscheiden. *
 2
 
 In kantonalen Nutzungszonen besteht Sondernutzungsplanpflicht. Die
 Sondernutzungspläne regeln in Abbauzonen mindestens den Abbau, die
 Erschliessung sowie die Grundzüge der Endgestaltung; in Deponiezonen
-enthalten sie mindestens Aussagen über den Deponietyp nach der technischen Verordnung über Abfälle2), das Deponie- oder Ablagerungsvolumen,
-die Etappierung, die Endgestaltung des Geländes sowie die Erschliessung.
+enthalten sie mindestens Aussagen über den Deponietyp nach der Abfallverordnung8), das Deponie- oder Ablagerungsvolumen, die Etappierung, die
+Endgestaltung des Geländes sowie die Erschliessung; in Energiezonen enthalten sie mindestens Aussagen über die Art, Lage und Dimensionierung
+der Anlagen, die Bau- und Installationsbereiche, die Erschliessung sowie die
+Mindestabstände. *
 3
 
 In Abbauzonen sind der Abbau von Rohmaterialien wie Steinen, Kies,
@@ -343,19 +342,22 @@ dafür notwendigen Bauten und Anlagen zulässig.
 
 Recycling- und Brechanlagen sind in Deponie- und Abbauzonen nur mit einer zeitlichen Beschränkung zugelassen, welche sich an der Geltungsdauer
 der Betriebsbewilligung orientiert.
-
-1)
-2)
+7)
+8)
 
 6
 
 MinVG (SR 725.116.2)
-TVA (SR 814.600)
+VVEA (SR 814.600)
 
 Ausserrhodische Gesetzessammlung
 
 721.1
 
+6
+
+In Energiezonen sind die für die Gewinnung von erneuerbaren Energien
+notwendigen Bauten und Anlagen zulässig. *
 III. Erlass und Änderung der kantonalen Pläne
 Art. 12
 
@@ -397,17 +399,18 @@ Die kantonalen Nutzungspläne werden nach Anhörung des Gemeinderates
 der betroffenen Gemeinde durch das Departement Bau und Volkswirtschaft
 erlassen. Sie sind nach dem Beschluss während 30 Tagen in der betreffenden Gemeinde öffentlich aufzulegen. Die Auflage ist im kantonalen Amtsblatt
 bekannt zu machen. *
-2
 
-Innerhalb der Auflagefrist können Berechtigte gemäss Art. 111 sowie der
-Gemeinderat beim Departement Bau und Volkswirtschaft Einsprache erheben. Die Einsprachen werden vom Departement Bau und Volkswirtschaft soweit als möglich auf dem Wege der Verständigung erledigt. Über unerledigt
-gebliebene Einsprachen entscheidet das Departement Bau und Volkswirtschaft. *
 7
 
 721.1
 
 Ausserrhodische Gesetzessammlung
 
+2
+
+Innerhalb der Auflagefrist können Berechtigte gemäss Art. 111 sowie der
+Gemeinderat beim Departement Bau und Volkswirtschaft Einsprache erheben. Die Einsprachen werden vom Departement Bau und Volkswirtschaft soweit als möglich auf dem Wege der Verständigung erledigt. Über unerledigt
+gebliebene Einsprachen entscheidet das Departement Bau und Volkswirtschaft. *
 3
 
 Die kantonalen Nutzungspläne sind vom Regierungsrat zu genehmigen.
@@ -428,43 +431,47 @@ Zweck und Inhalt
 
 1
 
-Das Baureglement stellt in Ergänzung zur übergeordneten Baugesetzgebung Normen zur Verwirklichung der Ziele der Raumplanung 1) und der Gefahrenabwehr bei der Errichtung, der Änderung, dem Abbruch, dem Bestand
+Das Baureglement stellt in Ergänzung zur übergeordneten Baugesetzgebung Normen zur Verwirklichung der Ziele der Raumplanung 9) und der Gefahrenabwehr bei der Errichtung, der Änderung, dem Abbruch, dem Bestand
 und der Nutzung von Bauten und Anlagen auf.
 2
 
 Es beinhaltet allgemeine Bauvorschriften für das ganze Gemeindegebiet
 sowie spezielle Bau- und Nutzungsvorschriften für die einzelnen Zonen. Insbesondere werden Vorschriften erlassen über:
-a)
+a) *
 b)
 c)
 d)
 e)
+
+9)
+
+8
+
+Art sowie minimale und maximale Intensität der baulichen und
+betrieblichen Nutzung;
+Bauweise;
+Bauhöhe und Geschosszahl;
+Grenzabstände und Gebäudeabstände;
+Anforderungen an die architektonische Gestaltung von Bauten und
+Anlagen innerhalb der Bauzone;
+
+Art. 1 und 3 RPG; Art. 1 Baugesetz
+
+Ausserrhodische Gesetzessammlung
+
 f)
 g)
 h)
 i)
 j)
 
-1)
+721.1
 
-8
-
-Art und Intensität der baulichen und betrieblichen Nutzung;
-Bauweise;
-Bauhöhe und Geschosszahl;
-Grenzabstände und Gebäudeabstände;
-Anforderungen an die architektonische Gestaltung von Bauten und Anlagen innerhalb der Bauzone;
 Anforderungen an die Umgebungsgestaltung und Bepflanzung;
 Rahmenbedingungen bei Bauarbeiten;
 kommunale Schutzvorschriften;
 kommunale Erschliessungsvorschriften;
 Gebühren, Beiträge und Ersatzabgaben insbesondere für Autoabstellplätze.
-
-Art. 1 und 3 RPG; Art. 1 Baugesetz
-
-Ausserrhodische Gesetzessammlung
-
-721.1
 
 3
 
@@ -516,10 +523,6 @@ Tiefbauten.
 
 Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche
 Messweisen auf dem Verordnungswege fest.
-2
-
-Die kantonal geregelten Begriffe gehen nach Ablauf von fünf Jahren ab Inkrafttreten der regierungsrätlichen Verordnung den als dann noch bestehenden kommunalen Begriffsbestimmungen vor. Bis zu jenem Zeitpunkt bzw.
-bis zum Inkrafttreten neuer kommunaler Bestimmungen gelten die bisherigen Begriffsdefinitionen sowie Berechnungs- und Messweisen.
 
 9
 
@@ -527,6 +530,10 @@ bis zum Inkrafttreten neuer kommunaler Bestimmungen gelten die bisherigen Begrif
 
 Ausserrhodische Gesetzessammlung
 
+2
+
+Die kantonal geregelten Begriffe gehen nach Ablauf von fünf Jahren ab Inkrafttreten der regierungsrätlichen Verordnung den als dann noch bestehenden kommunalen Begriffsbestimmungen vor. Bis zu jenem Zeitpunkt bzw.
+bis zum Inkrafttreten neuer kommunaler Bestimmungen gelten die bisherigen Begriffsdefinitionen sowie Berechnungs- und Messweisen.
 II. Richtplanung der Gemeinden
 
 (2.3.2.)
@@ -542,36 +549,46 @@ Er äussert sich zur zeitlichen Abfolge und zu den einzusetzenden Mitteln
 zur Erreichung dieses Ziels. Er zeigt mindestens:
 a)
 b)
-c)
-d)
-e)
-f)
-g)
 
 die längerfristige Abgrenzung und Nutzung des Baugebiets;
 die darauf abgestimmte Ausgestaltung der Erschliessung, des Verkehrsnetzes, der Ver- und Entsorgungsanlagen;
+bis
+b ) * die Innenentwicklungsstrategie;
+c)
 die öffentlichen Bauten und Anlagen;
+d)
 die Landwirtschaftsgebiete;
+e)
 die Schutzgebiete und die schützenswerten Einzelobjekte;
+f)
 die provisorischen und definitiven Grundwasserschutzzonen;
+g)
 die Fuss- und Wanderwege gemäss den separaten Richtplänen nach
-der Verordnung über die Einführung des Bundesgesetzes über Fussund Wanderwege1).
-
+der Verordnung über die Einführung des Bundesgesetzes über Fussund Wanderwege10).
 3
 
 Der Gemeinderichtplan ist behördenverbindlich. Er ist insbesondere bei der
 Überarbeitung bestehender und der Erarbeitung neuer Schutz-, Nutzungssowie Sondernutzungspläne zu beachten.
 III. Nutzungsplanung der Gemeinden
 Art. 18
+1
 
 (2.3.3.)
 
 Inhalt und Bezug zum kantonalen Recht
 
-1
-
 Der Zonenplan bestimmt die Art und das zulässige Mass der Nutzung des
 Bodens im gesamten Gemeindegebiet.
+10)
+
+bGS 731.31
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 2
 
 Er unterscheidet wenigstens Bauzonen und Landwirtschaftszonen. Innerhalb der Bauzonen können auch Schutzzonen gemäss den Art. 79 ff. bezeichnet werden.
@@ -579,18 +596,7 @@ Er unterscheidet wenigstens Bauzonen und Landwirtschaftszonen. Innerhalb der Bau
 
 Kantonale Nutzungszonen sowie Schutzzonen und -vorschriften, einschliesslich Grundwasserschutzzonen, gehen den Nutzungsplänen der
 Gemeinden vor. Widersprechende Pläne sind anzupassen.
-
-1)
-
-10
-
-bGS 731.31
-
-Ausserrhodische Gesetzessammlung
-
 Art. 19
-
-721.1
 
 Zonenarten
 
@@ -606,8 +612,8 @@ f)
 g)
 h)
 i)
-j)
-k)
+j) *
+k) *
 
 Kernzonen (K);
 Wohnzonen (W);
@@ -618,8 +624,8 @@ Kurzonen (KU);
 Zone für öffentliche Bauten und Anlagen (OE);
 Intensiverholungszonen (IE);
 Grünzonen im Baugebiet (GRi);
-Weilerzonen (WZ);
-Verkehrsflächen (VF).
+…
+Verkehrsflächen im Baugebiet (VFi).
 
 2
 
@@ -627,10 +633,14 @@ Durch den Zonenplan können folgende Arten von Nichtbauzonen ausgeschieden werde
 a)
 b)
 c)
+d) *
+e) *
 
 Landwirtschaftszonen (L);
 Speziallandwirtschaftszonen (SL);
-Übriges Gemeindegebiet (ÜG).
+Übriges Gemeindegebiet (ÜG);
+Weilerzonen (WZ);
+Verkehrsflächen im Nichtbaugebiet (VFa).
 
 3
 
@@ -638,14 +648,20 @@ Diese Grundnutzungszonen können durch folgende Zonenarten überlagert
 werden:
 a)
 b)
-c)
+c) *
 d)
-e)
 
 Schutzzonen der Gemeinde;
 Zonen für Wintersport (WS);
-Zonen mit Quartierplanpflicht;
+Zonen mit Sondernutzungsplanpflicht;
 Gefahrenzonen;
+11
+
+721.1
+e)
+
+Ausserrhodische Gesetzessammlung
+
 Grünzonen im Nichtbaugebiet (GRa).
 
 Art. 20
@@ -661,12 +677,6 @@ geben.
 
 Neben Wohnbauten sind öffentliche Bauten und mässig störende Betriebe
 mit zentrumsbildender Funktion zulässig.
-11
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Im Baureglement kann ein Mindestanteil an Wohnnutzungen festgelegt
@@ -708,7 +718,14 @@ planerischen oder infrastrukturellen Gründen ausgeschlossen werden.
 
 Wohnungen sind nur für Betriebsinhabende und betrieblich an den
 Standort gebundene Angestellte zulässig.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
 Art. 24
+
+721.1
 
 Industriezonen
 
@@ -723,21 +740,13 @@ planerischen oder infrastrukturellen Gründen ausgeschlossen werden.
 
 Wohnungen sind nur für Betriebsinhabende und betrieblich an den
 Standort gebundene Angestellte zulässig.
-
-12
-
-Ausserrhodische Gesetzessammlung
-
 Art. 25
-
-721.1
 
 Kurzonen
 
 1
 
-In den Kurzonen sind nur Bauten und Anlagen zulässig, die dem Kurbetrieb
-und der Erholung dienen.
+In den Kurzonen sind nur Bauten und Anlagen zulässig, die dem Kurbetrieb und der Erholung dienen.
 2
 
 Das Baureglement kann weitere Bauten wie Wohnbauten, Hotels, Ferienwohnungen, Ladengeschäfte, Kliniken usw. zulassen.
@@ -771,7 +780,12 @@ Campingplätze sowie für Bauten und Anlagen von Jugend- und Freizeitorganisatio
 
 Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
 
+13
+
+721.1
 Art. 28
+
+Ausserrhodische Gesetzessammlung
 
 Grünzonen
 
@@ -795,12 +809,6 @@ Sicherung von Grundwasserschutzzonen und -arealen.
 
 Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
 
-13
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Kleinbauten und Anlagen wie Gartenhäuser, Schrebergärten und dergleichen sind zulässig, soweit sie dem festgelegten Zweck der Zone nicht entgegenstehen.
@@ -817,29 +825,20 @@ treffen.
 6
 
 Die Zulässigkeit von Bauten und Anlagen in Grünzonen im Nichtbaugebiet
-richtet sich im Übrigen nach Art. 31 sowie nach Art. 24 ff. RPG.
-Art. 29
+richtet sich im Übrigen nach Art. 31. *
+Art. 29 *
 
-Weilerzonen
+…
 
-1
-
-Weilerzonen dienen der Erhaltung bestehender Kleinsiedlungen ausserhalb der übrigen Bauzonen. Sie lassen eine massvolle Entwicklung zu, sofern die Erschliessung und die Übernahme der Erschliessungskosten durch
-die Grundeigentümerinnen und Grundeigentümer gewährleistet sind. Sie
-umfassen vom Hauptsiedlungsgebiet klar abgetrennte Kleinsiedlungen, bestehend aus mindestens fünf bewohnten Gebäuden in enger räumlicher Beziehung.
-2
-
-Der kantonale Richtplan weist die möglichen Gebiete für Weilerzonen aus.
-Das Baureglement legt die zulässigen Nutzungen entsprechend den jeweiligen Bedürfnissen fest.
 Art. 30
-1
 
 Verkehrsflächen
 
+1
+
 Strassen, dazugehörige Trottoirs, Plätze, öffentliche Parkierungsanlagen,
 Bushaltestellen, Bahnanlagen mit Umladeeinrichtungen und Bahnstationen
-ohne Fremdnutzungen werden als Verkehrsflächen bezeichnet, sofern sie
-als separate Grundstücke ausgeschieden sind.
+ohne Fremdnutzungen werden als Verkehrsflächen bezeichnet. *
 
 14
 
@@ -856,6 +855,9 @@ verbunden werden. Die Bestandesgarantie von Art. 94 findet Anwendung.
 3
 
 Der Regierungsrat regelt die Anrechenbarkeit von Verkehrsflächen in Zusammenhang mit der Ausnützungsberechnung auf dem Verordnungswege.
+4
+
+Die Zulässigkeit von Bauten und Anlagen auf Verkehrsflächen im Nichtbaugebiet richtet sich im Übrigen nach Art. 31. *
 Art. 31
 
 Landwirtschaftszonen
@@ -869,8 +871,7 @@ Als Landwirtschaftszonen sind Gebiete auszuscheiden, die sich für die
 landwirtschaftliche Bewirtschaftung oder den produzierenden Gartenbau eignen und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft benötigt werden oder im Gesamtinteresse landwirtschaftlich bewirtschaftet werden sollen.
 3
 
-Die Zulässigkeit von Bauten und Anlagen richtet sich nach Art. 16a RPG.
-
+Die Zulässigkeit von Bauten und Anlagen richtet sich nach der Bundesgesetzgebung11). *
 Art. 32
 
 Speziallandwirtschaftszonen
@@ -888,19 +889,22 @@ a)
 
 b)
 c)
-d)
+11)
 
-in Schutzgebieten nach Bundesrecht sowie in Gebieten mit kantonalen
-und kommunalen Schutzfestlegungen, sofern sie mit deren Zielsetzungen nicht vereinbar ist;
+in Schutzgebieten nach Bundesrecht sowie in Gebieten mit kantonalen und kommunalen Schutzfestlegungen, sofern sie mit deren Zielsetzungen nicht vereinbar ist;
 in Fruchtfolgeflächen;
 in Gefahrengebieten;
-im Falle möglicher Gefährdung des Grundwassers.
+
+Art. 16a und Art. 24 ff. RPG
 
 15
 
 721.1
+d)
 
 Ausserrhodische Gesetzessammlung
+
+im Falle möglicher Gefährdung des Grundwassers.
 
 3
 
@@ -916,8 +920,7 @@ die gestalterische Einordnung der Bauten und Anlagen in die Landschaft;
 der Immissionsschutz hinsichtlich nachbarschaftlicher Nutzungen;
 die Ausrichtung auf bestehende Infrastrukturanlagen wie Strassen,
 Versorgungs- und Entsorgungseinrichtungen usw.;
-der Anschluss an bestehende Hofgruppen oder Siedlungsteile, soweit
-dies zumutbar ist.
+der Anschluss an bestehende Hofgruppen oder Siedlungsteile, soweit dies zumutbar ist.
 
 4
 
@@ -938,13 +941,39 @@ Das übrige Gemeindegebiet umfasst dasjenige Gebiet ausserhalb der Bauund Landwi
 
 Bauten und Anlagen sind zulässig, wenn
 
-a)
+a) *
 b)
 
-die Voraussetzungen nach Art. 31 oder nach Art. 24 ff. RPG erfüllt sind
-und
+die Voraussetzungen nach Art. 31 erfüllt sind und
 eine spätere bauliche Entwicklung der Gemeinde nicht beeinträchtigt
 wird.
+
+Art. 33a * Weilerzonen
+1
+
+Weilerzonen dienen der Erhaltung der traditionell entstandenen Siedlungsstruktur und der massvollen Nutzung der bestehenden Bauvolumen 12). Sie
+umfassen vom Hauptsiedlungsgebiet klar abgetrennte Kleinsiedlungen, bestehend aus mindestens fünf bewohnten Gebäuden in enger räumlicher Beziehung.
+12)
+
+Art. 33 der Raumplanungsverordnung (RPV; SR 700.1)
+
+16
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
+2
+
+In Weilerzonen können bestehende Gebäude zu Wohnzwecken oder zu
+mässig störenden Betrieben umgenutzt werden. Neubauten sind nicht zulässig. Sofern innerhalb des Volumens keine geeigneten Raumreserven vorhanden sind, können Erweiterungen im Umfang von maximal 30 % der bestehenden Bruttogeschossfläche zugelassen werden. Im Übrigen gilt Art. 31.
+3
+
+Der kantonale Richtplan weist die möglichen Gebiete für Weilerzonen aus.
+
+4
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
 Art. 34
 
@@ -958,35 +987,20 @@ sowie Schlittenbahnen können Zonen für Wintersport ausgeschieden werden.
 
 Bauten und Anlagen sind zulässig, soweit sie dem Zweck der Zone nicht
 entgegen stehen.
-
-16
-
-Ausserrhodische Gesetzessammlung
-
 Art. 35
 
-721.1
-
-Zonen mit Quartierplanpflicht
+Zonen mit Sondernutzungsplanpflicht *
 
 1
 
-Als Zone mit Quartierplanpflicht können zusammenhängende Teilgebiete
-ausgeschieden werden, deren Überbauung und Erschliessung der Landschaft oder Siedlung besonders angepasst werden sollen oder für die Ortsentwicklung besonders bedeutsam sind (z.B. Hanglagen, Kuppen, Ortskerne, grössere Neubaugebiete).
+Als Zonen mit Sondernutzungsplanpflicht können zusammenhängende
+Teilgebiete ausgeschieden werden, deren Erschliessung, Überbauung oder
+Erneuerung für die Entwicklung der Gemeinde besonders bedeutsam sind.
+Die Gemeinde legt im Zonenplan den Zweck des Sondernutzungsplans
+fest. *
 2
 
-Die Erstellung von Bauten und Anlagen in Zonen mit Quartierplanpflicht
-setzt einen rechtskräftigen Quartier- oder Gestaltungsplan voraus, welcher
-mindestens Angaben macht über:
-a)
-b)
-c)
-
-die Erschliessung sowie die einzuhaltenden Abstände von Bauten zu
-Erschliessungsanlagen;
-die Baubereiche und die Freiräume;
-die Bauweise (offen oder geschlossen).
-
+Die Erstellung von Bauten und Anlagen in Zonen mit Sondernutzungsplanpflicht setzt einen rechtskräftigen Sondernutzungsplan voraus. *
 Art. 36
 
 Gefahrenzonen
@@ -1000,6 +1014,13 @@ sichernden Massnahmen überbaut werden dürfen.
 
 In Gefahrenzonen können generelle Bauverbote erlassen und Auflagen
 verfügt werden.
+
+17
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 IV. Sondernutzungsplanung der Gemeinden
 Art. 37
 
@@ -1009,47 +1030,33 @@ Allgemeines
 
 1
 
-Sondernutzungspläne regeln die Überbaubarkeit von Teilgebieten der
-Gemeinde in Ergänzung oder Verfeinerung der ortsplanerischen Grundordnung.
+Sondernutzungspläne regeln die Erschliessung, die Überbauung oder die
+Erneuerung von zusammenhängenden Teilgebieten. *
 2
 
 Als Sondernutzungspläne gelten:
 
 a)
-b)
-c)
+b) *
+c) *
+3–4
 
 Baulinienpläne;
-Quartierpläne;
-Gestaltungspläne.
+Überbauungspläne;
+Erneuerungspläne.
 
-3
+…*
 
-In Sondernutzungsplänen kann auch die Grenzbereinigung oder die
-Landumlegung vorgesehen werden.
-
-17
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
-4
-
-Sondernutzungspläne können Kostenregelungen, insbesondere über Perimeterbeiträge für Gemeinschaftsanlagen, beinhalten.
 5
 
-Werden Quartier- und Gestaltungspläne nicht innert zehn Jahren verwirklicht, so ordnet der Gemeinderat deren Überprüfung und, falls notwendig,
-eine Anpassung an geänderte Verhältnisse an. Der Gemeinderat kann eine
-Anpassung bestehender Quartier- und Gestaltungspläne verlangen oder selber durchführen, wenn sich die planerischen Voraussetzungen wesentlich
-geändert haben.
+Sondernutzungspläne sind vom Gemeinderat nach zehn Jahren zu überprüfen und, falls notwendig, an geänderte Verhältnisse anzupassen. *
 6
 
 Rechtskräftige Sondernutzungspläne können im Grundbuch angemerkt
 werden.
 Art. 38
 
-Baulinien und Höhenangaben
+Baulinienplan *
 
 1
 
@@ -1071,6 +1078,8 @@ e)
 f)
 g)
 
+18
+
 zur Sicherung des Raumes bestehender oder geplanter Verkehrs-,
 Versorgungs- und Entsorgungsanlagen;
 zur Begründung von Freiräumen innerhalb des Baugebietes;
@@ -1079,6 +1088,10 @@ zur Sicherung des Raumes bei Arkaden, Durchgängen und dergleichen;
 zur Bestimmung der Lage von Bauten und Anlagen (Pflichtbaulinien);
 zur Gestaltung von Ortsbildern, Quartieren und Aussenräumen;
 zur Abgrenzung des überbaubaren Gebietes zu Gewässern und Wäldern.
+
+Ausserrhodische Gesetzessammlung
+
+721.1
 
 4
 
@@ -1089,28 +1102,22 @@ und Anlagen bezeichnet werden.
 
 Zwischen Richtungspunkten kann dergestalt Raum freigehalten werden,
 dass eine möglichst direkte Verkehrsverbindung möglich ist.
-18
-
-Ausserrhodische Gesetzessammlung
-
 Art. 39
 
-721.1
-
-Zweck, Form und Inhalt des Quartierplans
+Überbauungsplan *
 
 1
 
-Der Quartierplan regelt die Erschliessung und die besondere Bauweise eines Teilgebietes mit Sonderbauvorschriften.
+Der Überbauungsplan regelt die Überbauung eines Teilgebiets mit Sonderbauvorschriften. *
 2
 
-Der Quartierplan besteht aus einem Plan, allfälligen Beilagenplänen, den
-Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht
-zeigt mindestens die Ziele sowie die Schritte zur Realisierung der Sondernutzungsplanung auf. Art. 47 RPV gilt sinngemäss.
+Der Überbauungsplan besteht aus einem Plan, allfälligen Beilageplänen,
+den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele und die Schritte zur Realisierung des Überbauungsplans auf. *
 3
 
-Durch Sonderbauvorschriften können insbesondere geregelt werden:
-
+Die Sonderbauvorschriften präzisieren die in der jeweiligen Zone geltenden
+Vorschriften. Durch Sonderbauvorschriften können insbesondere geregelt
+werden: *
 a)
 b)
 c)
@@ -1119,7 +1126,12 @@ e)
 f)
 g)
 h)
-i)
+i) *
+j) *
+k) *
+l) *
+m) *
+4
 
 Bauweise (offen, geschlossen);
 Anordnung und Gliederung der Bauten;
@@ -1129,61 +1141,83 @@ Materialwahl und Fassadengestaltung;
 Ausstattung mit Gemeinschaftsanlagen, Parkplätzen und Kinderspielplätzen;
 Anordnung, Gestaltung und Bepflanzung der Freiräume;
 Freihaltung von Aussichtspunkten und -lagen;
-Nutzungsintensität, soweit nicht in den Zonenvorschriften festgelegt.
+Nutzungsintensität;
+Versorgung und Entsorgung;
+Landumlegung und Grenzbereinigung;
+Kostenregelungen, insbesondere Perimeterbeiträge für
+Gemeinschaftsanlagen;
+Festlegung gemeinsamer Energieversorgungsanlagen und Anschluss an Energieverteilnetze.
 
-4
-
-Der Quartierplan kann gemeinsame Zivilschutzräume und GemeinschaftsAntennenanlagen sowie das Verbot von Einzelantennen vorsehen. Im Rahmen des wirtschaftlich Zumutbaren können ferner gemeinsame Energieversorgungsanlagen und der Anschluss an Energieverteilnetze vorgeschrieben
-werden. Die Baubewilligungsbehörde kann Ausnahmen im Einzelfall gewähren.
-Art. 40
-
-Zweck, Form und Inhalt des Gestaltungsplans
-
-1
-
-Der Gestaltungsplan bezweckt eine architektonisch besonders gute Gesamtüberbauung.
-2
-
-Er besteht aus einem Plan, allfälligen Beilagenplänen, den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele sowie die Schritte zur Realisierung der Sondernutzungsplanung auf. Art. 47 RPV gilt sinngemäss.
+…*
 
 19
 
 721.1
+Art. 40
 
 Ausserrhodische Gesetzessammlung
 
-3
-
-Er bestimmt die Überbauung einer oder mehrerer Parzellen bis ins projektmässige Detail; er kann insbesondere Anzahl, Art, Situation, äussere Abmessung und weitere Einzelheiten wie Fassadengestaltung, Freiraumgestaltung usw. der zu erstellenden Bauten und Anlagen festlegen.
-Art. 41
-
-Verhältnis von Quartier- und Gestaltungsplänen zur Zonenordnung
+Erneuerungsplan *
 
 1
 
-Die Sonderbauvorschriften dürfen dem Zweck der jeweiligen Zone nicht widersprechen. Im Übrigen sind einzelfallweise Abweichungen von den in der
-betroffenen Zone geltenden Bauvorschriften unter Beachtung der nachfolgenden Einschränkungen zulässig:
-a)
-b)
+Der Erneuerungsplan regelt die Erneuerung eines weitgehend überbauten
+Teilgebiets mit Sonderbauvorschriften. Das betreffende Teilgebiet muss im
+Zonenplan als Zone mit Sondernutzungsplanpflicht zum Zweck der Erneuerung ausgeschieden sein. *
+2
+
+Der Erneuerungsplan besteht aus einem Plan, allfälligen Beilageplänen,
+den Sonderbauvorschriften sowie einem Planungsbericht. Der Planungsbericht zeigt mindestens die Ziele und die Schritte zur Realisierung des Erneuerungsplans auf. *
+3
+
+Die Sonderbauvorschriften präzisieren die in der jeweiligen Zone geltenden
+Vorschriften. Der Inhalt der Sonderbauvorschriften richtet sich nach Art. 39
+Abs. 3. *
+Art. 41
+
+Verhältnis der Sonderbauvorschriften zu den in der jeweiligen
+Zone geltenden Vorschriften *
+
+1
+
+Die Sonderbauvorschriften dürfen dem Zweck der jeweiligen Zone nicht widersprechen. Abweichungen von den in der jeweiligen Zone geltenden Vorschriften sind unter Beachtung der nachfolgenden Einschränkungen zulässig: *
+a) *
+
+b) *
+
+Mittels Überbauungsplan darf bei der Geschosszahl höchstens um
+ein Vollgeschoss und bei der Intensität der Nutzung höchstens um 10
+% abgewichen werden.
+Mittels Erneuerungsplan darf bei der Geschosszahl höchstens um ein
+Vollgeschoss abgewichen werden.
 
 2
 
-Die Geschosszahl darf in der Regel höchstens um ein Vollgeschoss
-von der Nutzungsplanung abweichen.
-Eine Mehrausnützung von bis zu 10 % kann gewährt werden, wenn
-mit dem Projekt in Bezug auf die architektonische Gestaltung, die
-Wohnhygiene sowie die Eingliederung in die bauliche und landschaftliche Umgebung gegenüber der zonengemässen Überbauung eine wesentliche Qualitätssteigerung verbunden ist.
+Abweichungen bei der Geschosszahl und bei der Intensität der Nutzung
+dürfen nur gewährt werden, wenn *
+a) *
+b) *
+c) *
 
-Beide Abweichungen gemäss Abs. 1 dürfen nur gewährt werden, wenn
-
-a)
-b)
+20
 
 die Anordnung und Gliederung der Bauten in der Planung enthalten
-sind und
-die Grösse des Grundstückes die Abweichungen von der Regelbauordnung rechtfertigt und die Interessen der Nachbarn nicht erheblich
-beeinträchtigt werden.
+sind,
+die Grösse des Grundstückes die Abweichungen rechtfertigt und die
+Interessen der Nachbarn nicht erheblich beeinträchtigt werden und
+in Bezug auf die architektonische Gestaltung, die Wohnhygiene sowie auf die Eingliederung in die bauliche und landschaftliche Umgebung eine wesentliche Qualitätssteigerung nachgewiesen ist.
 
+Ausserrhodische Gesetzessammlung
+
+721.1
+
+3
+
+Wird mittels Überbauungs- oder Erneuerungsplan bei der Geschosszahl
+oder bei der Intensität der Nutzung von den in der jeweiligen Zone geltenden
+Vorschriften abgewichen, so ist in der öffentlichen Auflage ausdrücklich darauf hinzuweisen. Die Abweichungen sind in geeigneter Weise mit Plänen
+oder Modellen darzustellen. Der Gemeinderat kann zusätzlich die Visierung
+anordnen. *
 Art. 42
 
 Ausarbeitung der Sondernutzungspläne
@@ -1193,21 +1227,9 @@ Ausarbeitung der Sondernutzungspläne
 Der Gemeinderat erarbeitet und erlässt Sondernutzungspläne von Amtes
 wegen oder auf Begehren der Mehrheit von Grundeigentümerinnen und
 Grundeigentümern, denen zugleich mehr als die Hälfte des einzubeziehenden Gebiets gehört.
-2
+2–3
 
-Der Gestaltungsplan bedarf der schriftlichen Zustimmung von mindestens
-zwei Dritteln der betroffenen Grundeigentümerinnen und Grundeigentümer,
-denen auch mindestens zwei Drittel der einzubeziehenden Fläche gehören.
-3
-
-Verlangen Grundeigentümerinnen oder Grundeigentümer in quartierplanpflichtigen Nutzungszonen schriftlich einen Quartierplan, muss dieser in
-Übereinstimmung mit dem Erschliessungsprogramm innert angemessener
-Frist aufgelegt werden.
-20
-
-Ausserrhodische Gesetzessammlung
-
-721.1
+…*
 
 4
 
@@ -1223,7 +1245,8 @@ Erlass des Gemeinderichtplans
 1
 
 Der Gemeinderichtplan wird vom Gemeinderat erlassen und bedarf der
-Genehmigung durch den Regierungsrat.
+Genehmigung durch den Regierungsrat. Er ist vorgängig dem Departement
+Bau und Volkswirtschaft zur Vorprüfung einzureichen. *
 2
 
 Der Gemeinderat bestimmt nach vorliegender Genehmigung des Regierungsrates über den Zeitpunkt des gesamthaften Inkrafttretens des Gemeinderichtplans.
@@ -1233,13 +1256,20 @@ Anpassung und Fortschreibung des Gemeinderichtplans
 
 1
 
-Der Gemeinderichtplan ist in der Regel 10 Jahre nach Inkrafttreten gesamthaft zu überprüfen und wenn nötig zu überarbeiten. Das Verfahren entspricht
-demjenigen zum Erlass des Plans.
+Der Gemeinderichtplan ist in der Regel 10 Jahre nach Inkrafttreten gesamthaft zu überprüfen und wenn nötig zu überarbeiten. Das Verfahren entspricht demjenigen zum Erlass des Plans.
+
+21
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Zur Vornahme von Einzelanpassungen als förmliche Planänderungen ist
-der Gemeinderat zuständig. Er teilt solche Anpassungen dem Departement
-Bau und Volkswirtschaft mit. *
+der Gemeinderat zuständig. Solche Anpassungen sind dem Amt für Raum
+und Wald zur Vorprüfung einzureichen und bedürfen der Genehmigung des
+Departements Bau und Volkswirtschaft. *
 3
 
 Änderungen, welche sich im Rahmen der bestehenden Richtplananweisungen bewegen, gelten als Fortschreibungen. Die damit verbundenen technischen Nachträge werden vom Gemeinderat vorgenommen. Diese Nachträge werden jährlich öffentlich bekannt gemacht.
@@ -1254,12 +1284,7 @@ Vorprüfung
 
 Baureglemente und Zonenpläne sind dem Departement Bau und Umwelt,
 Sondernutzungspläne dem Amt für Raum und Wald vor der öffentlichen Auflage zur Vorprüfung einzureichen. *
-21
-
-721.1
 Art. 46
-
-Ausserrhodische Gesetzessammlung
 
 Öffentliche Auflage
 
@@ -1267,6 +1292,10 @@ Ausserrhodische Gesetzessammlung
 
 Nutzungspläne und Zonenvorschriften des Baureglements sind während
 30 Tagen öffentlich aufzulegen.
+1bis
+
+Bei der Auflage von Sondernutzungsplänen sind die Grundeigentümerinnen und Grundeigentümer, deren Grundstücke im Plangebiet oder nicht
+mehr als 30 m vom Plangebiet entfernt liegen, schriftlich zu benachrichtigen. *
 2
 
 Die Auflage ist öffentlich bekannt zu machen. Innerhalb der Auflagefrist
@@ -1277,21 +1306,27 @@ beim Gemeinderat eingereicht werden.
 Die Legitimation zur Einsprache richtet sich nach Art. 111.
 
 Art. 47
+1
 
 Einspracheverfahren
-
-1
 
 Erfüllt die Einsprache die formellen Voraussetzungen, so versucht der
 Gemeinderat, sich mit der Einsprecherin oder dem Einsprecher zu verständigen. Falls die Verständigung wesentliche Änderungen zur Folge hat, ist die
 öffentliche Auflage zu wiederholen.
+
+22
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 2
 
 Kann die Einsprache nicht gütlich erledigt werden, entscheidet der
-Gemeinderat darüber gleichzeitig mit seinem Beschluss zum Erlass des
-Plans bzw. des Reglements. Er eröffnet der Einsprecherin oder dem Einsprecher seinen begründeten Einspracheentscheid unter Einräumung einer
-Frist von 20 Tagen ab Erhalt des Einspracheentscheids, innert welcher beim
-Regierungsrat, respektive in Bezug auf Sondernutzungspläne beim Departement Bau und Volkswirtschaft, Rekurs angemeldet werden kann. *
+Gemeinderat darüber gleichzeitig mit seinem Beschluss zum Erlass des Nutzungsplans bzw. der Zonenvorschriften des Baureglements. Er eröffnet der
+Einsprecherin oder dem Einsprecher seinen begründeten Einspracheentscheid unter Einräumung einer Frist von 20 Tagen ab Erhalt des Einspracheentscheids, innert welcher bei Zonenplänen und Zonenvorschriften des
+Baureglements beim Regierungsrat bzw. bei Sondernutzungsplänen beim
+Departement Bau und Volkswirtschaft Rekurs angemeldet werden kann. *
 3
 
 Mit der Rekursanmeldung sind Anträge zu stellen.
@@ -1302,36 +1337,28 @@ Erlass des Plans oder des Baureglements
 
 1
 
-Zonenpläne und Baureglemente werden durch den Gemeinderat erlassen
-und unterstehen dem obligatorischen Referendum1).
+Nutzungspläne und Baureglemente werden durch den Gemeinderat erlassen und unterstehen dem fakultativen Referendum. *
 2
 
-Die Annahme der Sondernutzungspläne kann durch das Baureglement in
-die Zuständigkeit des Gemeinderates gelegt werden.
-
-1)
-
-22
-
-Art. 17 Abs. 2 des Gemeindegesetzes (bGS 151.11)
-
-Ausserrhodische Gesetzessammlung
+…*
 
 Art. 49
-
-721.1
 
 Rechtsschutz und Genehmigung
 
 1
 
-Der Regierungsrat, bzw. bei Sondernutzungsplänen das Departement Bau
-und Volkswirtschaft, setzen nach Art. 47 Rekurrierenden eine angemessene
-Frist zur Begründung des angemeldeten Rekurses. Die Rekursinstanz entscheidet über den Rekurs zusammen mit dem Beschluss über die Genehmigung. Zum Rekurs ist nur legitimiert, wer am Einspracheverfahren teilgenommen hat. *
+Die Rekursinstanz nach Art. 47 setzt den Rekurrierenden eine angemessene Frist zur Begründung des angemeldeten Rekurses. Sie entscheidet über
+den Rekurs zusammen mit dem Beschluss über die Genehmigung. Zum Rekurs ist nur legitimiert, wer am Einspracheverfahren teilgenommen hat. *
 2
 
 Baureglemente und Zonenpläne sind dem Regierungsrat, Sondernutzungspläne dem Departement Bau und Volkswirtschaft zur Genehmigung zu unterbreiten. Diese wird erteilt, wenn der Plan bzw. das Reglement den gesetzlichen Vorschriften und der übergeordneten Planung entspricht und nicht als
 unzweckmässig erscheint. *
+3
+
+Werden nur einzelne Teile des Zonenplans und der Zonenvorschriften des
+Baureglements mit Rekurs angefochten, kann der Regierungsrat auf Antrag
+des Gemeinderates die unangefochtenen Teile genehmigen, soweit sich diese nicht auf bestrittene Teile auswirken. *
 Art. 50
 
 Inkrafttreten
@@ -1342,10 +1369,14 @@ Nutzungspläne und Baureglemente treten nach Eintritt der Rechtskraft des
 Genehmigungsentscheides in Kraft.
 2
 
-Werden nur einzelne Teile von Zonenplänen mit Rekurs angefochten, kann
-der Regierungsrat auf Antrag des Gemeinderates und nach Absprache mit
-dem Obergericht die unangefochtenen Teile in Kraft setzen, soweit sich diese nicht auf bestrittene Bereiche auswirken.
+…*
+
+23
+
+721.1
 Art. 51
+
+Ausserrhodische Gesetzessammlung
 
 Überprüfung und Änderungen
 
@@ -1358,39 +1389,29 @@ Baureglemente und Nutzungspläne sind zu überprüfen und allenfalls zu revidier
 Für Änderungen an Nutzungsplänen und Baureglementen ist das gleiche
 Verfahren durchzuführen wie für deren Erlass.
 Art. 52
+1
 
 Geringfügige Änderungen an Nutzungsplänen
 
-1
-
-Geringfügige Änderungen können an Zonenplänen und Sondernutzungsplänen ohne öffentliche Auflage vorgenommen werden, wenn die von ihnen
-direkt betroffenen Grundeigentümerinnen und Grundeigentümer und die
-Mehrheit der Eigentümerinnen und Eigentümer der angrenzenden Grundstücke sich mit ihnen einverstanden erklärt haben. Nicht zustimmende
-Grundeigentümerinnen und Grundeigentümer werden unter Ansetzung der
-Einsprachefrist von 30 Tagen angeschrieben.
-23
-
-721.1
-
-Ausserrhodische Gesetzessammlung
+…*
 
 2
 
-Geringfügige Änderungen an Nutzungsplänen werden durch den Gemeinderat erlassen. Sie unterstehen weder dem fakultativen noch dem obligatorischen Referendum und bedürfen der Genehmigung des Departements Bau
-und Volkswirtschaft. *
+Geringfügige Änderungen an Nutzungsplänen unterstehen nicht dem Referendum. Sie sind vor der öffentlichen Auflage dem Amt für Raum und Wald
+zur Vorprüfung einzureichen und bedürfen der Genehmigung des Departements Bau und Volkswirtschaft. *
 3
 
 Änderungen an Nutzungsplänen gelten als geringfügig, wenn
 
-a)
+a) *
 b)
-c)
+c) *
 
-damit keine öffentlichen Interessen verletzt werden,
+damit keine wesentlichen öffentlichen und nachbarlichen Interessen
+verletzt werden,
 damit keine Änderung des dem Nutzungsplan zugrunde liegenden
 Konzepts einhergeht und
-bei Zonenplänen davon eine kleine Fläche betroffen ist (in der Regel
-höchstens 3000 m²).
+davon eine kleine Fläche betroffen ist.
 
 4. Abschnitt: Regionale Zusammenarbeit
 
@@ -1408,7 +1429,17 @@ die Administration im Baubewilligungsverfahren zusammenlegen.
 3
 
 Die Genehmigungspflicht für Statuten, Vereinbarungen und Pläne sowie
-die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindegesetzes1).
+die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindegesetzes13).
+
+13)
+
+bGS 151.11
+
+24
+
+Ausserrhodische Gesetzessammlung
+
+721.1
 
 3. Kapitel: Weitere raumwirksame Instrumente
 
@@ -1419,23 +1450,14 @@ die Pflicht zur Zusammenarbeit richten sich nach den Art. 28 ff. des Gemeindeges
 (3.1.)
 
 Art. 54
-1
 
 Zweck und Wirkung von Planungszonen
+
+1
 
 Innerhalb der Planungszonen darf nichts unternommen werden, was die
 Planung erschweren könnte; insbesondere kann die Behandlung der Baugesuche sistiert werden. Der Beschluss über die Planungszonen umschreibt im
 Einzelnen, welche baubewilligungspflichtigen Vorkehren während der Geltungsdauer der Planungszone zu unterlassen sind.
-1)
-
-24
-
-bGS 151.11
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 2
 
 Planungszonen können für das ganze Gemeindegebiet, Teile davon oder
@@ -1450,11 +1472,13 @@ Verfahren zum Erlass von Planungszonen
 Zuständig für den Erlass von Planungszonen ist:
 
 a)
+b) *
 
 der Gemeinderat, wenn die Planungszone aufgrund der kommunalen
 Planung erforderlich ist;
-b) * das Departement Bau und Volkswirtschaft, wenn die Planungszone
+das Departement Bau und Volkswirtschaft, wenn die Planungszone
 aufgrund der kantonalen Planung erforderlich ist.
+
 2
 
 Planungszonen werden für die Dauer von höchstens drei Jahren erlassen.
@@ -1463,18 +1487,7 @@ oder Reglemente nach Art. 54 Abs. 1 während der Geltungsdauer der Planungszone 
 3
 
 Der Erlass von Planungszonen ist öffentlich bekannt zu machen und der
-betroffenen Grundeigentümerschaft schriftlich mitzuteilen. Gleichzeitig ist
-eine Einsprachefrist von 30 Tagen anzusetzen.
-4
-
-Planungszonen treten mit ihrer Bekanntgabe in Kraft. Über Einsprachen
-entscheidet die erlassende Behörde. Gegen den Einspracheentscheid kann
-innert 20 Tagen Rekurs beim Regierungsrat erhoben werden. Gegen Planungszonen erhobene Einsprachen und Rechtsmittel haben keine aufschiebende Wirkung.
-5
-
-Planungszonen sind im Grundbuch anzumerken. Sie sind bei Rechtskraft
-der zu sichernden Planung mit öffentlicher Anzeige aufzuheben und beim
-Grundbuchamt zur Löschung anzumelden.
+betroffenen Grundeigentümerschaft schriftlich mitzuteilen. Gleichzeitig ist eine Einsprachefrist von 30 Tagen anzusetzen.
 
 25
 
@@ -1482,6 +1495,19 @@ Grundbuchamt zur Löschung anzumelden.
 
 Ausserrhodische Gesetzessammlung
 
+4
+
+Planungszonen treten mit ihrer Bekanntgabe in Kraft. Über Einsprachen
+entscheidet die erlassende Behörde. Gegen den Einspracheentscheid kann
+bei kommunalen Planungszonen beim Departement Bau und Volkswirtschaft
+bzw. bei kantonalen Planungszonen beim Regierungsrat innert 20 Tagen
+Rekurs erhoben werden. Gegen Planungszonen erhobene Einsprachen und
+Rechtsmittel haben keine aufschiebende Wirkung. *
+5
+
+Planungszonen sind im Grundbuch anzumerken. Sie sind bei Rechtskraft
+der zu sichernden Planung mit öffentlicher Anzeige aufzuheben und beim
+Grundbuchamt zur Löschung anzumelden.
 2. Abschnitt: Förderung der Überbauung (Baulandbeschaffung)
 
 (3.2.)
@@ -1489,32 +1515,185 @@ Ausserrhodische Gesetzessammlung
 Art. 56
 1
 
-Zum Zeitpunkt des Inkrafttretens dieses Gesetzes eingezontes, noch unüberbautes Bauland ist innert 10 Jahren ab Inkrafttreten zu überbauen. Für
-spätere Neueinzonungen beginnt diese Frist mit der Rechtskraft der Zonenplanänderung zu laufen. Das Departement Bau und Volkswirtschaft kann auf
-Antrag des Gemeinderates diese Frist in begründeten Fällen verlängern. *
+Die Gemeinden sorgen dafür, dass die Bauzonen durch geeignete Massnahmen ihrer Bestimmung zugeführt werden. *
 2
 
-Das jeweilige Datum des Inkrafttretens der Einzonungen ist im Zonenplan
-anzugeben. Die Gemeinde ist für die entsprechende Nachführung besorgt
-und orientiert das Departement Bau und Volkswirtschaft zu Ende jedes Kalenderjahres über Parzellen, bei welchen die Frist abgelaufen ist, ohne dass
-überbaut worden wäre. *
+Sie können insbesondere Verträge mit den Grundeigentümern abschliessen, Einzonungen an Bedingungen knüpfen, sich ein Kaufs-, Vorkaufs- oder
+Rückkaufsrecht an Bauland einräumen lassen oder die entschädigungslose
+Planänderung vereinbaren. *
 3
 
-Bauland gilt im Sinne dieser Bestimmung als überbaut, wenn es innerhalb
-der gesetzten Frist vollständig erschlossen ist und vor Ablauf der in Abs. 1
-genannten Frist mit den Bauarbeiten zur Überbauung begonnen wird.
+Wenn das öffentliche Interesse es rechtfertigt, kann der Gemeinderat eine
+angemessene Frist für die bestimmungsgemässe Überbauung setzen. Verstreicht die Frist für diese Bauverpflichtung ungenutzt, steht der Gemeinde
+ein gesetzliches Kaufsrecht zum Verkehrswert zu. *
 4
 
-Werden die vorstehenden Bedingungen nicht eingehalten, so gilt das
-betreffende Areal ohne Entschädigungsfolgen als ausgezont. Der Gemeinderat teilt dies den Betroffenen nach deren Anhörung in einem Feststellungsbeschluss mit. Bauten und Anlagen bedürfen in jedem Fall einer Bewilligung nach Art. 24 ff. RPG.
-5
+Die Bauverpflichtung und andere öffentlich-rechtliche Eigentumsbeschränkungen sind im Grundbuch anzumerken. *
+5–6
 
-Die zwangsweise Auszonung fällt dahin, falls das Land der öffentlichen
-Hand verkauft wird.
-6
+…*
 
-Der Gemeinderat kann mit Eigentümerinnen und Eigentümern betroffener
-Grundstücke verwaltungsrechtliche Verträge abschliessen, welche auch weitergehende Bedingungen vorsehen können.
+2a. Abschnitt: Mehrwertausgleich *
+
+(3.2a.)
+
+Art. 56a * Mehrwertabgabe
+1
+
+Die Mehrwertabgabe dient dem angemessenen Ausgleich von erheblichen
+Vorteilen, die durch Planungsmassnahmen entstehen.
+2
+
+Sie wird erhoben,
+Fr. 20 000.– beträgt.
+
+26
+
+wenn
+
+der
+
+entstandene
+
+Mehrwert
+
+mindestens
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
+Art. 56b * Abgabetatbestand
+1
+
+Der Mehrwertabgabe unterliegen die Vorteile, die durch die Zuweisung eines Grundstücks aus einer Nichtbauzone in eine Bauzone (Einzonung) entstehen.
+2
+
+Die Vorteile, die durch die Ausscheidung einer kantonalen Nutzungszone
+gemäss Art. 11 entstehen, unterliegen nicht der Mehrwertabgabe.
+Art. 56c * Bemessung des Mehrwerts
+1
+
+Der Mehrwert eines Grundstücks entspricht der Differenz seines Bodenwertes mit und ohne Planungsmassnahme.
+2
+
+Massgeblich für die Entstehung der Mehrwertabgabeforderung und die Bemessung des Mehrwerts ist der Zeitpunkt des Eintritts der Rechtskraft der
+Planungsmassnahme.
+3
+
+Die massgeblichen Bodenwerte werden von der Grundstückschätzungsbehörde nach anerkannten Schätzungsmethoden ermittelt.
+4
+
+Der bei einer Einzonung entstandene Mehrwert ist um den Betrag zu kürzen, der innert fünf Jahren zur Beschaffung einer landwirtschaftlichen
+Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
+Art. 56d * Höhe der Abgabe
+1
+
+Die Höhe der Mehrwertabgabe beträgt 20 % des Mehrwerts.
+
+Art. 56e * Abgabepflicht
+1
+
+Abgabepflichtig ist die Grundeigentümerin oder der Grundeigentümer zum
+Zeitpunkt des Eintritts der Rechtskraft der Planungsmassnahme.
+2
+
+Von der Abgabepflicht befreit sind der Kanton und die Gemeinden.
+
+Art. 56f *
+
+Festsetzung der Abgabe
+
+1
+
+Nach dem Eintritt der Rechtskraft der Planungsmassnahme setzt der
+Gemeinderat die Mehrwertabgabe fest und lässt sie im Grundbuch anmerken.
+
+27
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Für die Mehrwertabgabe besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch.
+Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des
+Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen
+Zivilgesetzbuchs14)).
+Art. 56g * Fälligkeit der Abgabe
+1
+
+Die Mehrwertabgabe wird mit der Überbauung oder der Veräusserung des
+Grundstücks fällig.
+2
+
+Bei der Überbauung tritt die Fälligkeit der Mehrwertabgabe mit dem Beginn
+der Bauarbeiten ein.
+3
+
+Bei der Veräusserung tritt die Fälligkeit der Mehrwertabgabe mit dem Übergang des Eigentums auf einen neuen Rechtsträger ein. Als Veräusserung
+gelten Eigentumswechsel und Rechtsgeschäfte, die wirtschaftlich einem
+Eigentumswechsel gleichkommen. Ausgenommen sind Eigentumswechsel
+durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder
+Schenkung sowie unter Ehegatten zur Abgeltung von güter- und scheidungsrechtlichen Ansprüchen.
+4
+
+Bei der Veräusserung eines Teils des Grundstücks wird die Mehrwertabgabe anteilig fällig.
+Art. 56h * Meldepflicht
+1
+
+Die Gemeindebaubehörde teilt dem Gemeinderat den Beginn der Bauarbeiten mit.
+2
+
+Das Grundbuchamt meldet dem Gemeinderat jede öffentliche Beurkundung eines auf die Übereignung eines Grundstücks gerichteten Vertrags und
+jede Handänderung, sofern eine festgesetzte Mehrwertabgabe angemerkt
+ist.
+Art. 56i *
+
+Bezug der Abgabe
+
+1
+
+Nach dem Eintritt der Fälligkeit verfügt der Gemeinderat den Bezug der
+Mehrwertabgabe und stellt Rechnung.
+
+14)
+
+ZGB (SR 210)
+
+28
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
+2
+
+Die Zahlungsfrist beträgt 60 Tage ab Rechnungsstellung. Auf dem Abgabebetrag wird nach Ablauf der Zahlungsfrist, ungeachtet eines allfälligen
+Rechtsmittelverfahrens, ein Verzugszins geschuldet. Die Höhe des Verzugszinses entspricht dem Verzugszinssatz für Staats- und Gemeindesteuern.
+3
+
+Die Abgabeforderung verjährt 10 Jahre nach Eintritt der Fälligkeit.
+
+Art. 56j *
+
+Kantonaler Mehrwertabgabefonds
+
+1
+
+Die Mehrwertabgabe fliesst in einen kantonalen Fonds, aus dem zweckgebundene Beiträge an die Gemeinden ausgerichtet werden. Der Fonds ist Bestandteil der Staatsrechnung.
+2
+
+Beitragsberechtigt sind Gemeinden, die nach den Vorgaben des kantonalen Richtplans zur Zuweisung eines Grundstücks aus einer Bauzone in eine
+Nichtbauzone (Auszonung) verpflichtet sind und dafür aufgrund eines
+rechtskräftigen Urteils oder einer vom Departement Bau und Volkswirtschaft
+genehmigten Vereinbarung eine Entschädigung nach Art. 76 Abs. 2 zu leisten haben.
+3
+
+Nach Massgabe der zur Verfügung stehenden Fondsmittel können weitere
+Massnahmen im Sinne von Art. 5 Abs. 1 ter RPG unterstützt werden, sofern
+sie im kantonalen Richtplan vorgesehen sind. Das Nähere regelt der Regierungsrat.
 3. Abschnitt: Erschliessung
 Art. 57
 
@@ -1531,17 +1710,17 @@ Erschliessungsanlagen verantwortlich.
 
 Die Erschliessungspflicht der Gemeinden umfasst mindestens die Verkehrsanlagen und die Werkleitungen für die Wasser- und Energieversorgung
 sowie für die Abwasseranlagen.
-26
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 3
 
 Die Gemeinden können Erschliessungsaufgaben an öffentlich-rechtliche
 oder privatrechtliche Versorgungswerke, wie Flurgenossenschaften, abtreten. In diesem Fall obliegen die Erschliessungspflichten dem Versorgungswerk.
+
+29
+
+721.1
 Art. 58
+
+Ausserrhodische Gesetzessammlung
 
 Erschliessungsübersicht
 
@@ -1587,19 +1766,18 @@ Erschliessungsreglement
 
 Die Gemeinden erlassen ein Erschliessungsreglement. Soweit nicht Spezialreglemente wie Strassen-, Wasser- oder Abwasserreglemente die entsprechenden Bestimmungen enthalten, regeln sie darin mindestens:
 a)
-
-die Bemessungsgrundlagen und die Tarife für die Grundeigentümerbeiträge an Erschliessungsanlagen;
-
-27
-
-721.1
 b)
 c)
 
-Ausserrhodische Gesetzessammlung
+30
 
+die Bemessungsgrundlagen und die Tarife für die Grundeigentümerbeiträge an Erschliessungsanlagen;
 die Modalitäten der Erhebung der Grundeigentümerbeiträge (Schuldpflicht, Fälligkeit, Stundung usw.);
 die Voraussetzungen für die Übernahme privater Erschliessungsanlagen durch die Gemeinde.
+
+Ausserrhodische Gesetzessammlung
+
+721.1
 
 2
 
@@ -1637,19 +1815,13 @@ Die Erschliessungsbeiträge sind im Verhältnis zu den Vorteilen zu bemessen. Si
 Einzelheiten regeln die Gemeinden im Reglement. Zu beachten ist die
 Spezialgesetzgebung für einzelne Erschliessungsanlagen.
 Art. 63
-1
 
 Perimeterplan
 
+1
+
 Der Gemeinderat erstellt für jedes Erschliessungsprojekt einen Perimeterplan, in welchem die beitragspflichtigen Grundeigentümerinnen und Grundeigentümer sowie deren Beitrag bezeichnet werden. Bei Erschliessungsprojekten, welche die Beitragspflicht von weniger als sechs Grundstücken zur
 Folge haben, kann darauf verzichtet werden.
-
-28
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 2
 
 Der Perimeterplan ist während 30 Tagen öffentlich aufzulegen. Die Auflageist öffentlich bekannt zu machen. Die beitagspflichtigen Grundeigentümerinnen und Grundeigentümer sind anzuschreiben. Innert der Auflagefrist
@@ -1657,6 +1829,13 @@ kann beim Gemeinderat Einsprache erhoben werden.
 3
 
 Der rechtskräftige Perimeterplan hat die Wirkung eines vollstreckbaren gerichtlichen Urteils.
+
+31
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Vorbehalten bleibt die Spezialgesetzgebung für einzelne Erschliessungsanlagen.
@@ -1704,12 +1883,6 @@ keine wesentlichen Interessen entgegenstehen.
 
 Planung und Bau der Erschliessungsanlagen stehen unter der Aufsicht der
 Gemeinde.
-29
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Betreffend die Regelung der Finanzierung der durch Grundeigentümerinnen oder Grundeigentümer projektierten und erstellten Erschliessungsanlagen ist Art. 64 anwendbar.
@@ -1718,13 +1891,19 @@ Betreffend die Regelung der Finanzierung der durch Grundeigentümerinnen oder Gr
 Nach Ablauf der im Erschliessungsprogramm vorgesehenen Fristen steht
 betroffenen Grundeigentümerinnen und Grundeigentümern nach Massgabe
 von Art. 19 Abs. 3 RPG ein Anspruch auf Selbsterschliessung zu.
+32
+
+Ausserrhodische Gesetzessammlung
+
 Art. 66
 
-Mitbenützung bestehender Erschliessungsanlagen
+721.1
+
+Benützung bestehender Erschliessungsanlagen *
 
 1
 
-Hinterliegende und Nachbarinnen oder Nachbarn können vom Gemeinderat ermächtigt werden, eine bestehende private Erschliessungsanlage mitzubenutzen, wenn:
+Hinterliegende und Nachbarinnen oder Nachbarn können vom Gemeinderat ermächtigt werden, eine bestehende private Erschliessungsanlage zu benutzen, wenn: *
 a)
 b)
 c)
@@ -1749,21 +1928,16 @@ Neuerschliessung über benachbarte Grundstücke
 1
 
 Unter den in Art. 66 aufgeführten Voraussetzungen kann der Gemeinderat
-Grundeigentümerinnen und Grundeigentümern ein Enteignungsrecht zur
-Beanspruchung benachbarter Grundstücke für eigene Erschliessungsanlagen einräumen. Das Recht kann nur für Erschliessungsanlagen beansprucht
+Grundeigentümerinnen und Grundeigentümern ein Enteignungsrecht zur Beanspruchung benachbarter Grundstücke für eigene Erschliessungsanlagen
+einräumen. Das Recht kann nur für Erschliessungsanlagen beansprucht
 werden, die zur Erlangung der Baureife unabdingbar sind.
 2
 
-30
-
 Das Verfahren richtet sich nach Art. 66.
-
-Ausserrhodische Gesetzessammlung
 
 4. Abschnitt: Landumlegung und Grenzbereinigung
 Art. 68
 
-721.1
 (3.4.)
 
 Zweck
@@ -1780,13 +1954,18 @@ Insbesondere dient die Baulandumlegung:
 a)
 b)
 c)
-d)
 
 der optimalen Umsetzung der rechtskräftigen Nutzungsplanung;
 als Begleitmassnahme zur Nutzungsplanung;
 der Erschliessung von Bauzonen;
-der Ausscheidung von Land für Bauten und Anlagen, die zur Erfüllung
-öffentlicher Aufgaben erstellt werden sollen.
+33
+
+721.1
+d)
+
+Ausserrhodische Gesetzessammlung
+
+der Ausscheidung von Land für Bauten und Anlagen, die zur Erfüllung öffentlicher Aufgaben erstellt werden sollen.
 
 Art. 69
 
@@ -1818,13 +1997,7 @@ der Gemeinderat dies als zweckmässig erachtet.
 
 Der Beschluss, eine Baulandumlegung einzuleiten, kann nur zusammen
 mit dem Umlegungsperimeter angefochten werden.
-
-31
-
-721.1
 Art. 71
-
-Ausserrhodische Gesetzessammlung
 
 Verfahren
 
@@ -1845,6 +2018,14 @@ Der Regierungsrat regelt auf dem Verordnungswege die Einzelheiten der
 Durchführung der Baulandumlegung. Er regelt dabei mindestens die folgenden Gegenstände:
 a)
 b)
+
+34
+
+Vollzugsorgan;
+Massnahmen zur Sicherung der Baulandumlegung;
+
+Ausserrhodische Gesetzessammlung
+
 c)
 d)
 e)
@@ -1855,8 +2036,8 @@ i) *
 j)
 k)
 
-Vollzugsorgan;
-Massnahmen zur Sicherung der Baulandumlegung;
+721.1
+
 Modalitäten der Neuzuteilung;
 Wertausgleich;
 Flächen für den Gemeinbedarf;
@@ -1879,12 +2060,6 @@ die zweckmässige Überbauung oder eine andere Nutzung eines Grundstücks, nimmt
 2
 
 Die Grenze wird dabei unter bestmöglicher Wahrung der Flächen der einbezogenen Grundstücke angepasst.
-32
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 3
 
 Im Übrigen sind die Bestimmungen über die Landumlegung sinngemäss
@@ -1905,10 +2080,17 @@ Enteignungsbefugnis
 
 Mit der Genehmigung der Nutzungspläne erhält die Gemeinde das Enteignungsrecht für:
 a)
+
 b)
 
-das innerhalb genehmigter Baulinien für Verkehrs- und Erschliessungsanlagen, Freiflächen und öffentliche Anlagen erforderliche Land;
+das innerhalb genehmigter Baulinien für Verkehrs- und Erschliessungsanlagen, Freiflächen und öffentliche Anlagen erforderliche
+Land;
 Land, welches in genehmigten Zonen für öffentliche Bauten und Anlagen liegt.
+35
+
+721.1
+
+Ausserrhodische Gesetzessammlung
 
 2
 
@@ -1916,7 +2098,7 @@ Zur Erreichung des gesetzlichen Schutzzwecks in genehmigten Schutzzonen sowie an
 das Eigentum und Dienstbarkeiten an Grundstücken durch Enteignung erwerben.
 3
 
-Das Verfahren richtet sich nach dem Gesetz über die Zwangsabtretung 1),
+Das Verfahren richtet sich nach dem Gesetz über die Zwangsabtretung 15),
 insbesondere auch hinsichtlich der Festsetzung von Entschädigungen.
 4
 
@@ -1931,21 +2113,8 @@ Ansprüche der Grundeigentümerinnen und Grundeigentümer
 Eigentümerinnen und Eigentümer von Boden in Zonen für öffentliche Bauten und Anlagen oder in Grünzonen können verlangen, dass dort, wo der
 Boden vor der Umzonung rechtlich überbaubar war, für den Entzug der
 Baufreiheit bis zur Übernahme durch die Gemeinde Schadenersatz geleistet, oder dass der Boden sofort von der Gemeinde übernommen werde. Sind
-die Voraussetzungen von Art. 5 des Gesetzes über die Zwangsabtretung2)
+die Voraussetzungen von Art. 5 des Gesetzes über die Zwangsabtretung16)
 erfüllt, können sie die Übernahme des ganzen Grundstücks verlangen.
-
-1)
-2)
-
-Enteignungsgesetz (bGS 711.1)
-Enteignungsgesetz (bGS 711.1)
-
-33
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Der als Strassenareal ausgeschiedene Boden braucht nicht expropriiert zu
@@ -1956,7 +2125,7 @@ die Expropriation durchgeführt oder für den weiteren Entzug der Baufreiheit
 Schadenersatz geleistet werde.
 3
 
-Der Schadenersatz und der Übernahmepreis werden im Schätzungsverfahren gemäss dem Gesetz über die Zwangsabtretung1) festgelegt.
+Der Schadenersatz und der Übernahmepreis werden im Schätzungsverfahren gemäss dem Gesetz über die Zwangsabtretung17) festgelegt.
 4
 
 Schadenersatz und Entschädigungen im Sinne dieser Bestimmung gelten
@@ -1970,9 +2139,23 @@ Vorherige Inanspruchnahme des Bodens
 Die Gemeinden oder andere Erschliessungsträger sind berechtigt, schon
 vor dem Bau einer Strasse Leitungen in die künftige Strassenfläche zwischen den Baulinien einzulegen, ohne zum Ersatz des Schadens, ausser
 dem verursachten Sach- und Kulturschaden, verpflichtet zu sein.
+
+15)
+16)
+17)
+
+Enteignungsgesetz (bGS 711.1)
+Enteignungsgesetz (bGS 711.1)
+Enteignungsgesetz (bGS 711.1)
+
+36
+
+Ausserrhodische Gesetzessammlung
+
 II. Materielle Enteignung
 Art. 76
 
+721.1
 (3.5.2.)
 
 Voraussetzungen
@@ -1994,20 +2177,8 @@ Entschädigungspflichtige
 
 Allfällige Entschädigungen sind vom Gemeinwesen zu leisten, das die
 Eigentumsbeschränkung erlassen hat. Vorbehalten bleiben die Art. 20 und
-21 des Bundesgesetzes über den Schutz der Gewässer2) betreffend die Ausscheidung von Grundwasserschutzzonen und -arealen.
-
-1)
-2)
-
-34
-
-Enteignungsgesetz (bGS 711.1)
-Gewässerschutzgesetz (GSchG; SR 814.20)
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
+21 des Bundesgesetzes über den Schutz der Gewässer 18) betreffend die
+Ausscheidung von Grundwasserschutzzonen und -arealen.
 2
 
 Liegt eine vom Kanton verfügte Eigentumsbeschränkung vorwiegend im Interesse einer Gemeinde, hat sich diese angemessen an allfälligen Entschädigungsleistungen zu beteiligen.
@@ -2017,7 +2188,8 @@ Verfahren
 
 1
 
-Das Verfahren um Festsetzung der Entschädigung kann erst nach Abschluss des Verfahrens um Erlass der entschädigungsbegründenden Massnahme in Gang gesetzt werden. Über die Höhe der Entschädigung entscheidet das Obergericht im Klageverfahren.
+Über Entschädigungsansprüche entscheidet auf verwaltungsgerichtliche
+Klage hin das Obergericht. *
 2
 
 Für die Bemessung der Entschädigung gilt der Zeitpunkt des Inkrafttretens
@@ -2026,6 +2198,17 @@ schriftlichen Geltendmachung des Anspruchs aus materieller Enteignung an.
 3
 
 Entschädigungsansprüche aus materieller Enteignung verjähren nach Ablauf von fünf Jahren seit Rechtskraft der Eigentumsbeschränkung. Entschädigungspflichtige können geleistete Entschädigungszahlungen im Grundbuch anmerken lassen.
+
+18)
+
+Gewässerschutzgesetz (GSchG; SR 814.20)
+
+37
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 6. Abschnitt: Natur-, Landschafts-, Kulturobjekt- und Ortsbildschutz
 (3.6.)
 
@@ -2046,24 +2229,16 @@ e)
 
 f)
 g)
+h)
 
-besonders schöne oder naturkundlich und kulturgeschichtlich wertvolle
-Landschaften;
+besonders schöne oder naturkundlich und kulturgeschichtlich wertvolle Landschaften;
 Lebensräume für schutzwürdige Tiere und Pflanzen;
 Aufwertungs- und Pufferflächen;
-kulturgeschichtlich wertvolle Ortsbilder, Baugruppen, Einzelbauten und
--anlagen;
+kulturgeschichtlich wertvolle Ortsbilder, Baugruppen, Einzelbauten
+und -anlagen;
 ökologisch oder naturgeschichtlich bedeutsame Standorte von Baumgruppen, Hecken, Feld- und Ufergehölze sowie markanten Einzelbäumen;
 stehende und fliessende Gewässer inklusive ihrem Uferbereich;
 Findlinge und Geotope;
-
-35
-
-721.1
-h)
-
-Ausserrhodische Gesetzessammlung
-
 Kulturdenkmäler sowie historisch oder künstlerisch wertvolle Einzelbauten, Baugruppen, Bauteile und deren Umgebung sowie Anlagen
 wie Wege, Trockensteinmauern und dergleichen.
 
@@ -2086,12 +2261,19 @@ den Schutz der Ortsbilder von nationaler Bedeutung innerhalb der Bauzonen.
 Dafür stehen dem Kanton folgende Instrumente zur Verfügung:
 
 a)
+38
+
+kantonaler Richtplan;
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 d)
 e)
 
-kantonaler Richtplan;
+721.1
+
 kantonaler Schutzzonenplan;
 kantonale Schutzverordnungen;
 Einzelverfügungen;
@@ -2112,7 +2294,6 @@ c)
 d)
 e)
 f)
-5
 
 Gemeinderichtplan;
 Zonenplan;
@@ -2121,15 +2302,10 @@ kommunale Schutzverordnungen;
 Einzelverfügungen;
 Vereinbarungen.
 
+5
+
 Die regierungsrätliche Verordnung regelt Inhalt und Form der kantonalen
 und kommunalen Instrumente.
-
-36
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 6
 
 Der Regierungsrat vereinbart mit dem Bund mehrjährige Programmvereinbarungen in den Bereichen des Naturschutzes sowie des Kulturobjekt- und
@@ -2154,6 +2330,12 @@ oder kulturgeschichtlich wertvolle Landschaften.
 2
 
 In Ergänzung zu den Gestaltungsbestimmungen von Art. 112 haben Bauten, Anlagen und landschaftsverändernde Massnahmen erhöhten Anforderungen in Bezug auf die Gestaltung, Farbgebung und Einpassung ins Landschaftsbild zu genügen.
+39
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Neubauten, Umbauten und Renovationen haben sich der herkömmlichen
@@ -2173,13 +2355,6 @@ Naturschutzzonen
 Naturschutzzonen umfassen Lebensräume für schutzwürdige Tiere und
 Pflanzen sowie Gebiete, die vor zusätzlichen Beeinträchtigungen und
 Einwirkungen geschützt werden oder als Aufwertungsgebiete, dem ökologischen Ausgleich, der Vernetzung oder der Pufferung bestehender Naturschutzzonen dienen sollen.
-
-37
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Naturschutzzonen können differenziert werden, insbesondere in Zonen für
@@ -2198,12 +2373,18 @@ Bauten und Anlagen dürfen in den Naturschutzzonen nur bewilligt werden,
 soweit sie für die land- und forstwirtschaftliche Nutzung erforderlich sind,
 den natürlichen Wert des Gebietes nicht beeinträchtigen und nicht ausserhalb der Schutzzonen erstellt werden können.
 Art. 84
+1
 
 Ortsbildschutzzonen nationaler Bedeutung
 
-1
-
 Ortsbildschutzzonen dienen dem Schutz besonders schöner, kulturgeschichtlich wertvoller Ortsbilder.
+
+40
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 2
 
 Die Proportionen und der ursprüngliche Charakter der wertvollen Bauten,
@@ -2218,19 +2399,13 @@ die Farbgebung und die Art der Materialien anzupassen. Abweichende Lösungen dü
 Abbrüche werden nur bewilligt, wenn die Erhaltung der vorhandenen Bausubstanz nicht möglich oder in Abwägung des künstlerischen oder historischen Wertes nicht sinnvoll ist und wenn die entstehende Lücke im Ortsbild
 nicht stört oder die Ausführung eines bewilligten Neubaus gesichert ist.
 Art. 85
-1
 
 Häusergruppen und Weiler
 
+1
+
 Als «Häusergruppe, Weiler» werden besonders schöne, kulturgeschichtlich
 und historisch wertvolle Ansammlungen von Bauten bezeichnet.
-
-38
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 2
 
 Der ursprüngliche Charakter der Bauten, Häusergruppen und ihrer Umgebung soll gewahrt, verbessert oder wiederhergestellt werden.
@@ -2258,6 +2433,12 @@ Wege, Trockensteinmauern und dergleichen zu bezeichnen.
 3
 
 Die geschützten Natur- und Kulturobjekte sind in ihrem Charakter und in ihrer schutzwürdigen Substanz langfristig zu erhalten. Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet, sie dem Schutzzweck entsprechend zu pflegen und zu unterhalten.
+41
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Die Schutzwürdigkeit der Natur- und Kulturobjekte ist durch die verfügende
@@ -2275,13 +2456,6 @@ Instand- und Wiederherstellung
 
 Ist der Weiterbestand eines Schutzobjekts wegen Vernachlässigung der
 Unterhaltspflicht gefährdet, so kann die zuständige Behörde nach vorangegangener Mahnung den Bau auf Kosten der Eigentümerin oder des Eigentümers soweit instandstellen lassen, dass sein Weiterbestand gesichert ist.
-
-39
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Werden Schutzobjekte zerstört oder beeinträchtigt, kann in sinngemässer
@@ -2311,8 +2485,17 @@ Die Schutzzonenpläne und -verordnungen werden mit ihrer Auflage rechtswirksam. 
 
 Zuständig zum Erlass von Einzelverfügungen und dem Abschluss von Vereinbarungen gemäss Art. 80 sind der Gemeinderat bzw. das Departement
 Bau und Volkswirtschaft. *
+
+42
+
+Ausserrhodische Gesetzessammlung
+
 Art. 89
 1
+
+721.1
+
+Ausführungsbestimmungen
 
 Der Regierungsrat regelt durch Verordnung:
 
@@ -2320,30 +2503,20 @@ a)
 b)
 c)
 d)
-
-1)
-
-40
-
-Ausführungsbestimmungen
+e) *
 
 Inhalt und Form der in Art. 80 aufgeführten Schutzinstrumente;
 das Feststellungsverfahren nach Art. 14 Abs. 5 der Verordnung über
-den Natur- und Heimatschutz1);
+den Natur- und Heimatschutz19);
 die Zuständigkeiten im Bereich des Natur- und Heimatschutzes;
-die Fachstellen gemäss Art. 26 Abs. 1 NHV.
-
-NHV (SR 451.1)
-
-Ausserrhodische Gesetzessammlung
-
-721.1
+die Fachstellen gemäss Art. 26 Abs. 1 NHV;
+das Verfahren für die Erstellung von Solaranlagen nach Art. 18a
+RPG.
 
 7. Abschnitt: Kostentragung und Fördermassnahmen
+Art. 90
 
 (3.7.)
-
-Art. 90
 
 Grundsätze der Kostentragung
 
@@ -2369,7 +2542,17 @@ Der Regierungsrat koordiniert das Beitragswesen in den Bereichen Denkmalpflege, 
 Raumplanung und Umwelt. Er kann zu diesem Zweck sowie zum Zusammenspiel der Beitragsgewährung mit dem Baubewilligungsverfahren Richtlinien erlassen.
 Art. 91 *
 
+19)
+
 …
+
+NHV (SR 451.1)
+
+43
+
+721.1
+
+Ausserrhodische Gesetzessammlung
 
 Art. 91a * Förderung von Arealentwicklungen
 1
@@ -2383,13 +2566,7 @@ Zur Förderung der Sanierung von Altbauten können Kanton und Gemeinden die Anal
 2
 
 Der Unterstützungsbeitrag des Kantons beträgt maximal ein Drittel der anfallenden Kosten, höchstens aber 3‘000 Franken.
-
-41
-
-721.1
 Art. 92
-
-Ausserrhodische Gesetzessammlung
 
 Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen
 
@@ -2403,7 +2580,8 @@ b)
 c)
 d)
 
-Unterhalt, Instandstellung und Erwerb von Kulturobjekten sowie Massnahmen im Interesse der Erhaltung geschützter Orts- und Landschaftsbilder;
+Unterhalt, Instandstellung und Erwerb von Kulturobjekten sowie
+Massnahmen im Interesse der Erhaltung geschützter Orts- und Landschaftsbilder;
 Unterhalt, Instandstellung und Erwerb von Grundstücken in Naturschutzzonen sowie von Naturobjekten und anderen Flächen mit erheblichem naturschützerischem Interesse;
 Massnahmen im Interesse des ökologischen Ausgleichs;
 Erhaltung bedrohter Tier- und Pflanzenarten.
@@ -2416,36 +2594,31 @@ werden. Ferner werden ausgewiesene land- und forstwirtschaftliche Ertragsausfäl
 
 Beiträge der Gemeinden an Unterhalt und Instandstellung gemäss
 Abs. 1 lit. a und b gelten als gebundene Ausgaben.
+
+44
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 4
 
 Beiträge an Natur- und Heimatschutzmassnahmen können grundsätzlich
 nur soweit mit anderen Beiträgen auf dieselbe Fläche und für denselben
 Zweck kumuliert werden, bis die Höhe des vereinbarten Beitrages gedeckt
-ist. Beiträge im Anwendungsbereich der Verordnung über die Direktzahlungen an die Landwirtschaft1) werden, sofern die Voraussetzungen erfüllt sind,
+ist. Beiträge im Anwendungsbereich der Verordnung über die Direktzahlungen an die Landwirtschaft20) werden, sofern die Voraussetzungen erfüllt sind,
 mit folgender Auszahlungspriorität ausgerichtet:
 1.
 2.
 
-1)
-2)
-
-42
-
-Sockelbeiträge nach der Direktzahlungsverordnung (Grundbeitrag);
-Zusatzbeitrag nach Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der
-Landwirtschaft2);
-
-Direktzahlungsverordnung (DZV; SR 910.13)
-ÖQV (SR 910.14)
-
-Ausserrhodische Gesetzessammlung
-
 3.
 
-721.1
-
-Bonusbeitrag für zusätzliche Leistungen oder Erschwernisse nach der
-kantonsrätlichen Beitragsverordnung (Beitrag für Bewirtschaftungserschwernisse).
+Sockelbeiträge nach der Direktzahlungsverordnung (Grundbeitrag);
+Zusatzbeitrag nach Verordnung über die regionale Förderung der
+Qualität und der Vernetzung von ökologischen Ausgleichsflächen in
+der Landwirtschaft21);
+Bonusbeitrag für zusätzliche Leistungen oder Erschwernisse nach
+der kantonsrätlichen Beitragsverordnung (Beitrag für Bewirtschaftungserschwernisse).
 
 Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden
 Grundbeiträge und Beiträge für Bewirtschaftungserschwernisse nach der
@@ -2472,8 +2645,20 @@ a)
 
 b)
 
+20)
+21)
+
 die Erstellung, die wesentliche Änderung (einschliesslich der wesentlichen Zweckänderung) und den Abbruch von Gebäuden, Gebäudeteilen und sonstigen Bauten und Anlagen;
 wesentliche Terrainveränderungen.
+
+Direktzahlungsverordnung (DZV; SR 910.13)
+ÖQV (SR 910.14)
+
+45
+
+721.1
+
+Ausserrhodische Gesetzessammlung
 
 2
 
@@ -2487,16 +2672,12 @@ e)
 
 Bauvorhaben, die nach der Gesetzgebung des Bundes nicht der
 kantonalen Bauhoheit unterliegen;
-Bauvorhaben, die durch andere Gesetze umfassend geregelt sind, soweit in diesen Verfahren sichergestellt ist, dass die Bestimmungen dieses Gesetzes und der kantonalen und kommunalen Ausführungserlasse eingehalten werden;
+Bauvorhaben, die durch andere Gesetze umfassend geregelt sind,
+soweit in diesen Verfahren sichergestellt ist, dass die Bestimmungen
+dieses Gesetzes und der kantonalen und kommunalen Ausführungserlasse eingehalten werden;
 Unterhaltsarbeiten;
 geringfügige Bauvorhaben;
 für eine kurze Dauer erstellte Bauten und Anlagen.
-
-43
-
-721.1
-
-Ausserrhodische Gesetzessammlung
 
 Art. 94
 
@@ -2514,7 +2695,8 @@ b)
 c)
 
 die Bauten ursprünglich rechtmässig erstellt wurden;
-der Widerspruch zum geltenden Recht nicht wesentlich verstärkt wird;
+der Widerspruch zum geltenden Recht nicht wesentlich verstärkt
+wird;
 keine wesentlichen öffentlichen Interessen verletzt werden.
 
 3
@@ -2527,12 +2709,18 @@ denselben Bedingungen zulässig ist der freiwillige Abbruch und Wiederaufbau.
 
 Vorkehren nach Massgabe dieser Bestimmung bedürfen in jedem Fall einer Baubewilligung.
 Art. 95
+1
 
 Baureife
 
-1
-
 Bauten und Anlagen dürfen nur auf baureifen Grundstücken erstellt werden.
+
+46
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 2
 
 Die Baureife setzt voraus, dass sich die Lage, Form und Beschaffenheit
@@ -2546,24 +2734,12 @@ Neubau erstellt werden:
 a)
 
 b)
-1)
-
-44
-
-eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte,
-auch den Bestimmungen des Gesetzes über die Staatsstrassen1) genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
-ein gut begehbarer, direkter Zugang;
-
-Heute: Strassengesetz (StrG; bGS 731.11)
-
-Ausserrhodische Gesetzessammlung
-
 c)
 
-721.1
-
-die erforderlichen Wasser-, Energie- und Abwasserleitungen (vorhanden bzw. so nahe heranführend, dass ein Anschluss ohne erheblichen
-Aufwand möglich ist).
+eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte,
+auch den Bestimmungen des Gesetzes über die Staatsstrassen22) genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
+ein gut begehbarer, direkter Zugang;
+die erforderlichen Wasser-, Energie- und Abwasserleitungen (vorhanden bzw. so nahe heranführend, dass ein Anschluss ohne erheblichen Aufwand möglich ist).
 
 4
 
@@ -2572,20 +2748,30 @@ sowie hinsichtlich der Anschlusspflicht an das Ver- und Entsorgungsnetz
 nach der Spezialgesetzgebung.
 Art. 96
 
-Quartierplanpflicht
+Sondernutzungsplanpflicht *
 
 1
 
-Grössere und noch weitgehend unüberbaute Grundstücke dürfen nur bebaut werden, wenn ein rechtskräftiger Baulinien- oder Quartierplan vorliegt.
+Grössere und noch weitgehend unüberbaute Grundstücke dürfen nur bebaut werden, wenn ein rechtskräftiger Baulinien- oder Überbauungsplan vorliegt. *
 2
 
-Für Bauten und Anlagen mit erheblichen Auswirkungen auf Nutzungs- und
-Erschliessungsordnung, Umwelt oder Orts- und Landschaftsbild oder mit
-ausserordentlichen Gefahren für Benützerinnen und Benützer und Nachbarschaft gehört zur Baureife ein Quartierplan.
+Für Bauten und Anlagen mit erheblichen Auswirkungen auf die Nutzungsund Erschliessungsordnung, die Umwelt oder das Orts- und Landschaftsbild
+oder mit ausserordentlichen Gefahren für die Benützerinnen und Benützer
+sowie die Nachbarschaft gehört zur Baureife ein Sondernutzungsplan. *
 3
 
-Der Mindestinhalt der in Anwendung dieser Bestimmung zu erstellenden
-Quartierpläne bestimmt sich nach Art. 35.
+…*
+
+22)
+
+Heute: Strassengesetz (StrG; bGS 731.11)
+
+47
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 2. Abschnitt: Formelle Bauvorschriften
 I. Baubewilligungsverfahren
 Art. 97
@@ -2615,13 +2801,6 @@ Bei Bauvorhaben, die unter Abs. 2 fallen, überprüft das Amt für Raum und
 Wald die grundsätzliche raumplanerische Zulässigkeit und die Einhaltung
 der kantonalen Schutzvorschriften. Die Gemeinde kontrolliert in jedem Fall
 die Einhaltung der kommunalen Baupolizeivorschriften. *
-
-45
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 4
 
 Zuständigkeiten für weitere, besondere Bewilligungen bestimmen sich
@@ -2644,12 +2823,17 @@ Nicht der Koordinationspflicht gemäss Abs. 1 unterstehen Rechtsakte, die
 
 a)
 
+48
+
+in Zusammenhang mit einem Bauprojekt stehen, aber keinen direkten und gegen aussen verbindlichen Einfluss auf die Ausgestaltung
+des geplanten Bauvorhabens haben, wie etwa Subventionsverfügungen, oder
+
+Ausserrhodische Gesetzessammlung
+
 b)
 
-in Zusammenhang mit einem Bauprojekt stehen, aber keinen direkten
-und gegen aussen verbindlichen Einfluss auf die Ausgestaltung des
-geplanten Bauvorhabens haben, wie etwa Subventionsverfügungen,
-oder
+721.1
+
 die aus sachlichen Gründen erst nach der Errichtung bzw. der Änderung der betreffenden Baute oder Anlage erlassen werden können.
 
 Art. 99
@@ -2670,20 +2854,12 @@ In folgenden Fällen ist der Baukoordinationsdienst Koordinationsorgan:
 
 a)
 b)
-
-46
+2
 
 Zuständigkeiten der Koordinationsorgane
 
 sofern durch ein Bauvorhaben das Hoheitsgebiet mehrerer Gemeinden betroffen ist;
-sofern der Schwerpunkt der Baugesuchs- und Einsprachebehandlung
-bei kantonalen Behörden liegt.
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-721.1
+sofern der Schwerpunkt der Baugesuchs- und Einsprachebehandlung bei kantonalen Behörden liegt.
 
 Koordinationsorgan ist in folgenden Fällen die Gemeindebaubehörde:
 
@@ -2691,8 +2867,7 @@ a)
 b)
 
 sofern nur kommunale Bewilligungen zu erteilen sind;
-sofern der Schwerpunkt der Baugesuchs- und Einsprachebehandlung
-bei der Gemeinde liegt.
+sofern der Schwerpunkt der Baugesuchs- und Einsprachebehandlung bei der Gemeinde liegt.
 
 3
 
@@ -2712,6 +2887,13 @@ Abklärung der gestellten Fragen nötig sind.
 
 Der Entscheid über das Bauermittlungsgesuch ist in der Regel nicht anfechtbar. Steht die grundsätzliche planungsrechtliche Zulässigkeit eines Vorhabens zur Diskussion, kann die zuständige Behörde die Möglichkeit zum
 Weiterzug des Vorentscheides einräumen.
+
+49
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Wird das Baugesuch innert eines Jahres nach Vorliegen des Entscheids
@@ -2742,13 +2924,6 @@ Sind zur Ausführung des Vorhabens kantonale Bewilligungen erforderlich
 oder sind noch weitere Gemeinden vom Vorhaben betroffen, leitet die
 Gemeindebaubehörde die erforderliche Anzahl an Gesuchssätzen an den
 Baukoordinationsdienst weiter.
-
-47
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 4
 
 Baugesuche, die offensichtlich gegen zwingende öffentlich-rechtliche Vorschriften verstossen, kann die Gemeindebaubehörde mit Zustimmung des
@@ -2777,11 +2952,16 @@ nach Art. 100 das Koordinationsorgan ist.
 
 Die Legitimation zur Einsprache richtet sich nach Art. 111.
 
+50
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 5
 
-Einsprachen sind möglichst auf dem Wege der Verständigung zu erledigen.
-Über unerledigte Einsprachen befinden diejenigen Behörden in ihrem Entscheid über das Baugesuch, deren Zuständigkeit durch Einsprachepunkte
-berührt wird.
+Einsprachen sind möglichst auf dem Wege der Verständigung zu erledigen. Über unerledigte Einsprachen befinden diejenigen Behörden in ihrem
+Entscheid über das Baugesuch, deren Zuständigkeit durch Einsprachepunkte berührt wird.
 6
 
 Im Einspracheverfahren werden keine Gebühren erhoben.
@@ -2797,16 +2977,11 @@ Bewilligungsverfahren abgewickelt werden, sofern keine wesentlichen öffentliche
 2
 
 Beim vereinfachten Verfahren entfällt die Pflicht zur öffentlichen Auflage
-und zur Aufstellung von Visieren. Schriftlich zu benachrichtigen sind Anstossende sowie Grundeigentümerinnen und Grundeigentümer deren Grundstücke nicht mehr als 30 m von der geplanten Baute oder Anlage entfernt liegen. Einsprachen können innert 20 Tagen erhoben werden.
+und zur Aufstellung von Visieren. Schriftlich zu benachrichtigen sind Anstossende sowie Grundeigentümerinnen und Grundeigentümer deren Grundstücke nicht mehr als 30 m von der geplanten Baute oder Anlage entfernt
+liegen. Einsprachen können innert 20 Tagen erhoben werden.
 3
 
 Enthält ein Baugesuch oder eine Projektänderung im vereinfachten Verfahren die Unterschriften sämtlicher gemäss Abs. 2 zu benachrichtigenden Personen, entfallen die Anzeigepflicht und das Einspracheverfahren.
-48
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 4
 
 Geringfügige Bauvorhaben, welche keine Auswirkungen auf Dritte haben,
@@ -2834,7 +3009,12 @@ Auflagen und Bedingungen
 
 Bewilligungsentscheide können mit Auflagen und Bedingungen versehen
 werden.
+51
+
+721.1
 2
+
+Ausserrhodische Gesetzessammlung
 
 Insbesondere sind zulässig:
 
@@ -2846,27 +3026,25 @@ c)
 
 d)
 e)
-f)
+f) *
 
-Auflagen und Bedingungen, welche geringfügige Verstösse gegen das
-materielle Bauordnungsrecht zu korrigieren vermögen, soweit dadurch
-nicht die Rechte allfälliger Einspracheberechtigter geschmälert werden;
+g)
+
+Auflagen und Bedingungen, welche geringfügige Verstösse gegen
+das materielle Bauordnungsrecht zu korrigieren vermögen, soweit
+dadurch nicht die Rechte allfälliger Einspracheberechtigter geschmälert werden;
 ein Mehrwertrevers, wenn für eine als Ausnahme bewilligte wertvermehrende Aufwendung im Enteignungsfall keine Entschädigung geschuldet wird;
 ein Beseitigungsrevers, wenn eine Ausnahmebewilligung nur für eine
-bestimmte Zeitdauer oder unter Vorbehalt des jederzeitigen Widerrufs
-erteilt wird und die Baute entschädigungslos zu entfernen sein wird;
+bestimmte Zeitdauer oder unter Vorbehalt des jederzeitigen Widerrufs erteilt wird und die Baute entschädigungslos zu entfernen sein
+wird;
 ein Zweckentfremdungsverbot, wenn eine Bewilligung nur für einen
 bestimmten Zweck erteilt werden kann;
 ein Abparzellierungsverbot, wenn eine Bewilligung nur unter der Voraussetzung der betrieblichen Einheit erteilt werden kann;
-ein Quartierplanrevers, wenn eine Bewilligung nur unter der Voraussetzung erteilt werden kann, dass sich die Eigentümerin oder der Eigentümer an einem künftigen Quartierplan beteiligt;
-49
-
-721.1
-g)
-
-Ausserrhodische Gesetzessammlung
-
-eine Kautionsverpflichtung oder ein Finanzierungsnachweis für Pflichten, die mit der Bewilligung verbunden sind.
+ein Sondernutzungsplanrevers, wenn eine Bewilligung nur unter der
+Voraussetzung erteilt werden kann, dass sich die Eigentümerin oder
+der Eigentümer an einem künftigen Sondernutzungsplan beteiligt;
+eine Kautionsverpflichtung oder ein Finanzierungsnachweis für
+Pflichten, die mit der Bewilligung verbunden sind.
 
 3
 
@@ -2893,43 +3071,50 @@ verlängert werden.
 
 Bei provisorischen Bauten kann die Geltung von Baubewilligungen befristet
 werden.
+52
+
+Ausserrhodische Gesetzessammlung
+
 Art. 108
+
+721.1
 
 Entfernung vorschriftswidriger Bauten
 
 1
 
-Werden Bauten oder Anlagen ohne Baubewilligung, in Abweichung von einer Baubewilligung oder sonst rechtswidrig erstellt, verfügt diejenige Behörde die Baueinstellung, deren Verfügung missachtet wurde. Die Zuständigkeit
-liegt bei der Gemeindebaubehörde, falls noch keine Bewilligung erteilt wurde.
+Werden Bauten oder Anlagen ohne Baubewilligung, in Abweichung von einer Baubewilligung oder sonst rechtswidrig erstellt, verfügt die Gemeindebaubehörde die Baueinstellung und setzt eine angemessene Frist zur Einreichung eines nachträglichen Baugesuchs an. *
 2
 
-Sofern die ausgeführten Bauten oder Bauteile nicht nachträglich bewilligt
-werden können, verfügt die nach Abs. 1 zuständige Behörde die Entfernung
-oder Abänderung sowie die Wiederherstellung des ursprünglichen, rechtmässigen Zustands und setzt dafür eine angemessene Frist. Sie beachtet
-dabei die Grundsätze der Verhältnismässigkeit und des Gutglaubensschutzes.
+Wird innert angesetzter Frist kein Baugesuch eingereicht, verfügt die
+Gemeindebaubehörde die Entfernung oder Abänderung sowie die Wiederherstellung des ursprünglichen, rechtmässigen Zustands und setzt dafür eine angemessene Frist an. *
+2bis
+
+Können die erstellten Bauten oder Anlagen nicht nachträglich bewilligt
+werden, verfügt die zuständige Baubewilligungsbehörde die Entfernung oder
+Abänderung sowie die Wiederherstellung des ursprünglichen, rechtmässigen Zustands und setzt dafür eine angemessene Frist an. Sind mehrere
+Baubewilligungsbehörden zuständig, erfolgt die Koordination durch das gemäss Art. 100 zuständige Koordinationsorgan. *
 3
 
-Wurden mehrere Verfügungen missachtet, erfolgt die Koordination durch
-das gemäss Art. 100 zuständige Koordinationsorgan.
-
-50
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
+Die verfügende Behörde beachtet die Grundsätze der Verhältnismässigkeit
+und des Gutglaubensschutzes. *
 4
 
-Wird eine Wiederherstellungsanordnung nicht befolgt, kann die nach Abs. 1
-zuständige Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme
-verfügen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im
-Grundbuch. Pfandrechte im Betrag von über 1'000 Franken stehen unter
-dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2
-ZGB. *
+Wird eine Wiederherstellungsverfügung nicht befolgt, kann die verfügende
+Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme anordnen.
+Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen
+Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch.
+Pfandrechte im Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des
+Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen
+Zivilgesetzbuchs23)). *
 5
 
 Diese Bestimmung ist sinngemäss auch anwendbar auf Bauruinen, welche
 die Sicherheit der Bevölkerung gefährden oder das Orts- und Landschaftsbild stören.
+6
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
+
 III. Behandlungsdauer (Ordnungsfristen)
 
 (4.2.3.)
@@ -2938,6 +3123,16 @@ Art. 109
 1
 
 Der Regierungsrat legt auf dem Verordnungsweg Fristen für die Behandlung von Gesuchen und Rechtsmitteln durch kantonale und kommunale Behörden fest.
+23)
+
+ZGB (SR 210)
+
+53
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Behörden, die diese Fristen nicht einhalten können, haben dies vor Ablauf
@@ -2957,35 +3152,45 @@ und der Ausführungserlasse ergehen, kann innert 20 Tagen wie folgt Rekurs
 erhoben werden:
 a)
 
-gegen Verfügungen der Gemeindebaubehörden an den Gemeinderat,
-sofern mit dem kommunalen Entscheid nicht gleichzeitig kantonale
-Verfügungen zu eröffnen sind;
-b) * gegen Verfügungen der Gemeindebaubehörden an das Departement
+b) *
+
+c) *
+d) *
+
+e) *
+
+gegen Verfügungen der Gemeindebaubehörden an den Gemeinderat, sofern mit dem kommunalen Entscheid nicht gleichzeitig kantonale Verfügungen zu eröffnen sind;
+gegen Verfügungen der Gemeindebaubehörden an das Departement
 Bau und Volkswirtschaft, sofern mit dem kommunalen Entscheid
 gleichzeitig mindestens eine kantonale Verfügung zu eröffnen ist;
-c) * gegen Beschlüsse der Gemeinderäte an das Departement Bau und
+gegen Beschlüsse der Gemeinderäte an das Departement Bau und
 Volkswirtschaft;
-
-51
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
-d) * gegen Verfügungen von Ämtern und Fachstellen des Departements
+gegen Verfügungen von Ämtern und Fachstellen des Departements
 Bau und Volkswirtschaft an das Departement Bau und Volkswirtschaft;
-e) * gegen Verfügungen von nicht dem Departement Bau und Volkswirtschaft unterstehenden kantonalen Ämtern an das Departement Bau
+gegen Verfügungen von nicht dem Departement Bau und Volkswirtschaft unterstehenden kantonalen Ämtern an das Departement Bau
 und Volkswirtschaft, sofern die angefochtenen Verfügungen im Sinne
 von Art. 98 koordinationspflichtig sind.
+
 2
 
 Gegen Anordnungen in Richtplänen kann erst im Rahmen der Nutzungsplanung rekurriert werden.
 3
 
 Im Anwendungsbereich dieses Gesetzes kommen die Regeln über den
-Fristenstillstand nicht zur Anwendung1). In der Rechtsmittelbelehrung ist auf
+Fristenstillstand nicht zur Anwendung24). In der Rechtsmittelbelehrung ist auf
 diese Vorschrift hinzuweisen.
+
+24)
+
+Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
+
+54
+
+Ausserrhodische Gesetzessammlung
+
 Art. 111
+
+721.1
 
 Legitimation
 
@@ -3006,20 +3211,10 @@ Zu Eingaben mit blosser Bedeutung von kritischen Hinweisen oder Verbesserungsvor
 
 Die Rekursbehörde überprüft die angefochtenen Verfügungen oder Beschlüsse auf ihre Rechtmässigkeit, Angemessenheit und raumplanerische
 Zweckmässigkeit.
-
-1)
-
-52
-
-Art. 7 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
-
-Ausserrhodische Gesetzessammlung
-
 3. Abschnitt: Materielle Bauvorschriften
 I. Lage, Gestaltung und Dimensionierung der Bauten
 Art. 112
 
-721.1
 (4.3.)
 
 (4.3.1.)
@@ -3040,6 +3235,13 @@ damit das traditionelle Erscheinungsbild der Baute erhalten bleibt.
 Bauten und Anlagen ausserhalb der Bauzone, die von ihrem Zweck her anbestimmte Formen, Materialien oder Abmessungen gebunden sind, haben
 sich möglichst gut ins Landschaftsbild einzuordnen, insbesondere durch
 sorgfältige Standortwahl, Farbgebung und Bepflanzung.
+
+55
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Ausserhalb der Bauzone obliegt die Anwendung dieser Schutzvorschriften
@@ -3054,37 +3256,37 @@ Verhältnis zum Wald
 Bauten und Anlagen haben gegenüber Waldrändern und Waldgrundstücken einen Abstand von 20 m einzuhalten.
 2
 
-Wo es die Interessen des Waldes zulassen, kann mit Zustimmung
-des Amtes für Raum und Wald für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und unterirdische Anlagen ein reduzierter Abstand
-bewilligt werden. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis auf 12 m reduziert werden. *
+Wo es die Interessen des Waldes zulassen, kann das Amt für Raum und
+Wald für unbewohnbare Bauten und Anlagen sowie für Strassen, Wege und
+unterirdische Anlagen einen reduzierten Abstand bewilligen. Unter den gleichen Voraussetzungen kann der Waldabstand für bewohnbare Bauten bis
+auf 12 m reduziert werden. *
 3
 
 Die Bestandesgarantie bleibt im Umfang von Art. 94 und Art. 118 sinngemäss gewährleistet.
-
-53
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 4
 
-Die Gemeinden können in Zonen- oder Sondernutzungsplänen den
-Waldabstand bis auf 12 m verringern, wenn dies die örtlichen Verhältnisse
-zulassen und weder Interessen des Waldes noch andere öffentliche Interessen entgegenstehen.
+Die Gemeinden können in Nutzungsplänen den Waldabstand mit Zustimmung des Amtes für Raum und Wald bis auf 12 m verringern, wenn dies die
+örtlichen Verhältnisse zulassen und weder Interessen des Waldes noch
+andere öffentliche Interessen entgegenstehen. *
 5
 
 Die Waldabstandsfläche soll in der Regel nicht in die ausnützungsfähige
 Bauzone eingeschlossen werden.
 Art. 114
+1
 
 Verhältnis zu Gewässern
-
-1
 
 Der Raum entlang den öffentlichen Gewässern steht primär zur Gewährleistung des Hochwasserschutzes und der natürlichen Funktionen des
 Gewässers zur Verfügung. Andere Nutzungen sind zulässig, sofern sie
 gewässerverträglich ausgeübt werden. Die Zugänglichkeit für Unterhaltszwecke muss gewährleistet sein.
+
+56
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 2
 
 Bauten und Anlagen haben, soweit das Tiefbauamt aufgrund besonderer
@@ -3092,7 +3294,7 @@ Gefahrensituationen oder grosser Gewässerbreiten keinen grösseren Abstand vors
 von mindestens sechs Metern einzuhalten; ausgenommen sind Querungen
 durch Erschliessungsanlagen und standortgebundene Bauten und Anlagen.
 Der Abstand bemisst sich ab jener Linie, bis zu welcher der Boden regelmässig überflutet wird (Art. 199 Abs. 4 des Gesetzes über die Einführung
-des Schweizerischen Zivilgesetzbuches1)). Das kantonale Tiefbauamt kann
+des Schweizerischen Zivilgesetzbuches25)). Das kantonale Tiefbauamt kann
 Ausnahmen bewilligen.
 3
 
@@ -3113,22 +3315,13 @@ a)
 b)
 c)
 
-1)
-
-54
-
 Grabungen zur Gewinnung von Bodenbestandteilen;
 Ablagerungen und Aufschichtungen;
 Abfall- und Düngergruben.
 
-EG zum ZGB (bGS 211.1)
-
-Ausserrhodische Gesetzessammlung
-
 II. Technische Ausgestaltung
 Art. 116
 
-721.1
 (4.3.2.)
 
 Sicherheit und Gesundheit
@@ -3149,6 +3342,16 @@ Vorkehren für Personen mit Behinderungen
 Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind
 so zu gestalten, dass ihre Benützung auch Personen mit Behinderungen
 möglich ist.
+25)
+
+EG zum ZGB (bGS 211.1)
+
+57
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Bei Umbauten und Nutzungsänderungen kann auf eine behindertengerechte Bauweise verzichtet werden, wenn der Aufwand und die Mehrkosten unverhältnismässig wären oder denkmalpflegerische Gründe dagegen sprechen.
@@ -3165,13 +3368,6 @@ enthalten, gilt Abs. 3 sinngemäss.
 5
 
 Wo es die Verkehrsverhältnisse erfordern, sind bei Parkplätzen von öffentlichen Gebäuden und Gebäuden mit erheblichem Publikumsverkehr ausreichend Parkfelder für Rollstuhlbenutzende in der Nähe der Eingänge vorzusehen und deutlich zu kennzeichnen.
-
-55
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 III. Ausnahmen von der Einhaltung der materiellen Bauvorschriften
 (4.3.3.)
 
@@ -3185,6 +3381,8 @@ b)
 
 c)
 
+2
+
 die durch den Zweck bestimmte besondere Form oder Stellung eines
 Bauwerkes dies nötig macht und öffentliche Interessen dadurch nicht
 verletzt werden;
@@ -3192,12 +3390,18 @@ unter den gegebenen Verhältnissen die Einhaltung der bestehenden
 Vorschriften die Bauherrschaft in unzumutbarer Weise benachteiligen
 würde und öffentliche Interessen der Ausnahmebewilligung nicht entgegenstehen;
 eine den öffentlichen Interessen, namentlich den Anforderungen des
-Verkehrs, der Hygiene, der Feuersicherheit, der architektonischen und
-ortsplanerischen Gestaltung bedeutend besser entsprechende Überbauung erzielt werden kann.
-
-2
+Verkehrs, der Hygiene, der Feuersicherheit, der architektonischen
+und ortsplanerischen Gestaltung bedeutend besser entsprechende
+Überbauung erzielt werden kann.
 
 In allen Fällen darf die Ausnahme nur bewilligt werden, wenn keine Nachbarin oder kein Nachbar dadurch in seiner aus der bestehenden Bauordnungsich ergebenden Stellung wesentlich beeinträchtigt wird.
+
+58
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 3
 
 Die privaten Rechte der Nachbarinnen und Nachbarn bleiben auch gegenüber jeder Ausnahmebewilligung vorbehalten.
@@ -3211,29 +3415,7 @@ Grundsatz
 1
 
 Die Zulässigkeit von baubewilligungspflichtigen, zonenwidrigen Bauvorhaben und Vorkehren ausserhalb der Bauzonen bestimmt sich nach den Vorschriften des RPG.
-Art. 120
-1
-
-Landwirtschaftsfremde Wohnnutzungen in landwirtschaftlichen
-Wohnbauten
-
-Landwirtschaftsfremde Wohnnutzungen sind in landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, nach Massgabe von Art. 24d
-RPG zulässig.
-
-56
-
-Ausserrhodische Gesetzessammlung
-
-Art. 121
-
-721.1
-
-Vollständige Zweckänderung als schützenswert anerkannter
-Bauten und Anlagen
-
-1
-
-Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen ist nach Massgabe von Art. 24d RPG zulässig.
+Art. 120–121 * …
 
 5. Kapitel: Schluss- und Übergangsbestimmungen
 Art. 122
@@ -3253,7 +3435,29 @@ Die Bezahlung der Busse entbindet nicht von der behördlich angeordneten
 Beseitigung der widerrechtlich erstellten Bauten oder Bauteile oder der Wiederherstellung des ursprünglichen Zustandes.
 3
 
-Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung1). *
+Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung26). *
+
+26)
+
+Strafprozessordnung (StPO; SR 312.0)
+
+59
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
+Art. 122a * Ersatzvornahme
+1
+
+Kommt eine Gemeinde ihrer Pflicht zur Zuweisung eines Grundstücks aus
+einer Bauzone in eine Nichtbauzone (Auszonung) aufgrund der Vorgaben
+des kantonalen Richtplans trotz Aufforderung nicht innert angemessener
+Frist nach, kann der Regierungsrat das Verfahren zum Erlass bzw. zur Änderung des Zonenplans an Stelle und auf Kosten der Gemeinde durchführen.
+2
+
+Er entscheidet über allfällige Einsprachen zusammen mit dem Beschluss
+über die Planänderung.
 Art. 123
 
 Anpassung von Plänen und Reglementen ans neue Recht
@@ -3265,77 +3469,73 @@ Mit dem Inkrafttreten dieses Gesetzes sind widersprechende Bestimmungen in kommu
 
 Richt-, Schutz- und Nutzungspläne, die vor Inkrafttreten dieses Gesetzes
 genehmigt worden sind, bleiben bis zu ihrer Anpassung in Kraft.
+3
+
+Altrechtliche Weilerzonen gelten als Weilerzonen gemäss Art. 33a. *
+
+4
+
+Altrechtliche Quartier- und Gestaltungspläne gelten als Überbauungspläne
+gemäss Art. 39. *
 Art. 124
+1
 
 Übergangsbestimmungen für laufende Verfahren
 
-1
+Auf laufende Verfahren sind die neuen Bestimmungen anzuwenden. *
 
-Auf laufende Verfahren sind die neuen Bestimmungen anwendbar.
-
-1)
-
-Strafprozessordnung (StPO; SR 312.0)
-
-57
-
-721.1
 Art. 125
-
-Ausserrhodische Gesetzessammlung
 
 Aufhebung bisherigen Rechts
 
 1
 
-Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die Raumplanung (EG zum RPG)1) wird aufgehoben.
+Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die Raumplanung (EG zum RPG)27) wird aufgehoben.
 2
 
-Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und
--verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)2) wird aufgehoben.
+Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)28) wird aufgehoben.
 3
 
 Die Art. 99 bis 106 des Gesetzes vom 27. April 1969 über die Einführung
-des Schweizerischen Zivilgesetzbuches3) werden aufgehoben.
-Art. 126
-1
+des Schweizerischen Zivilgesetzbuches29) werden aufgehoben.
+27)
+28)
+29)
 
-Vollzugsvorschriften
+bGS 721.1 (lf. Nr. 176)
+bGS 721.1 (lf. Nr. 206)
+bGS 211.1
 
-Der Kantonsrat kann das Gesetz neuem Bundesrecht anpassen.
+60
 
-2
+Ausserrhodische Gesetzessammlung
 
-Der Regierungsrat bestellt ein kantonales Planungsamt, welches die Fachstelle für Raumplanung im Sinne von Art. 31 RPG führt.
+721.1
+
+Art. 126 * …
 Art. 127
 
 Referendum und Inkrafttreten
 
 1
 
-Das Gesetz untersteht dem obligatorischen Referendum.4)
+Das Gesetz untersteht dem obligatorischen Referendum.30)
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.5)
+Der Regierungsrat bestimmt das Inkrafttreten.31)
 
-1)
+30)
+31)
 
-bGS 721.1 (lf. Nr. 176)
-bGS 721.1 (lf. Nr. 206)
-3)
-bGS 211.1
-4)
 Angenommen in der Volksabstimmung vom 19. Oktober 2003
-5)
 1. Januar 2004 (RRB vom 2. Dezember 2003; Abl. 2003, S. 1249)
-2)
 
-58
-
-Ausserrhodische Gesetzessammlung
+61
 
 721.1
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -3376,6 +3576,20 @@ Beschluss
 31.10.2016
 31.10.2016
 20.03.2017
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+
+62
 
 Inkrafttreten
 01.01.2008
@@ -3415,6 +3629,18 @@ Inkrafttreten
 13.01.2017
 13.01.2017
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 80 Abs. 6
@@ -3454,6 +3680,18 @@ Art. 91
 Art. 91a
 Art. 91b
 Art. 108 Abs. 4
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 6
+Art. 15 Abs. 2, a)
+Art. 17 Abs. 2, bbis)
+Art. 19 Abs. 1, j)
+Art. 19 Abs. 1, k)
+Art. 19 Abs. 2, d)
+Art. 19 Abs. 2, e)
+Art. 19 Abs. 3, c)
+Art. 28 Abs. 6
+Art. 29
 
 Änderung
 eingefügt
@@ -3493,6 +3731,18 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1016 / 2007, S. 995
@@ -3532,12 +3782,542 @@ Lf. Nr. / Abl.
 1323 / 2016, S. 1477
 1323 / 2016, S. 1477
 1334 / 2017, S. 325
-
-59
-
-721.1
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 
 Ausserrhodische Gesetzessammlung
+
+Beschluss
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 30 Abs. 1
+Art. 30 Abs. 4
+Art. 31 Abs. 3
+Art. 33 Abs. 2, a)
+Art. 33a
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 2, a)
+Art. 35 Abs. 2, b)
+Art. 35 Abs. 2, c)
+Art. 37 Abs. 1
+Art. 37 Abs. 2, b)
+Art. 37 Abs. 2, c)
+Art. 37 Abs. 3
+Art. 37 Abs. 4
+Art. 37 Abs. 5
+Art. 38
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39 Abs. 3, i)
+Art. 39 Abs. 3, j)
+Art. 39 Abs. 3, k)
+Art. 39 Abs. 3, l)
+Art. 39 Abs. 3, m)
+Art. 39 Abs. 4
+Art. 40
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 3
+Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 1, a)
+Art. 41 Abs. 1, b)
+Art. 41 Abs. 2
+Art. 41 Abs. 2, a)
+Art. 41 Abs. 2, b)
+Art. 41 Abs. 2, c)
+Art. 41 Abs. 3
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 43 Abs. 1
+Art. 44 Abs. 2
+Art. 46 Abs. 1bis
+Art. 47 Abs. 2
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 49 Abs. 1
+Art. 49 Abs. 3
+Art. 50 Abs. 2
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+
+721.1
+Lf. Nr. / Abl.
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+
+63
+
+721.1
+Beschluss
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+
+64
+
+Ausserrhodische Gesetzessammlung
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 52 Abs. 3, a)
+Art. 52 Abs. 3, c)
+Art. 55 Abs. 4
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 56 Abs. 5
+Art. 56 Abs. 6
+Titel 3.2a.
+Art. 56a
+Art. 56b
+Art. 56c
+Art. 56d
+Art. 56e
+Art. 56f
+Art. 56g
+Art. 56h
+Art. 56i
+Art. 56j
+Art. 66
+Art. 66 Abs. 1
+Art. 78 Abs. 1
+Art. 89 Abs. 1, e)
+Art. 96
+Art. 96 Abs. 1
+Art. 96 Abs. 2
+Art. 96 Abs. 3
+Art. 106 Abs. 2, f)
+Art. 108 Abs. 1
+Art. 108 Abs. 2
+Art. 108 Abs. 2bis
+Art. 108 Abs. 3
+Art. 108 Abs. 4
+Art. 108 Abs. 6
+Art. 113 Abs. 2
+Art. 113 Abs. 4
+Art. 120
+Art. 121
+Art. 122a
+Art. 123 Abs. 3
+Art. 123 Abs. 4
+Art. 124 Abs. 1
+Art. 126
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+Lf. Nr. / Abl.
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+
+Ausserrhodische Gesetzessammlung
+
+721.1
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3545,119 +4325,153 @@ Art. 3 Abs. 2
 Art. 10 Abs. 1
 Art. 10a
 Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 6
 Art. 13 Abs. 3
 Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 3
-Art. 44 Abs. 2
-Art. 45 Abs. 1
-Art. 45 Abs. 1
-Art. 47 Abs. 2
-Art. 49 Abs. 1
-Art. 49 Abs. 2
-Art. 52 Abs. 2
-Art. 55 Abs. 1, b)
-Art. 56 Abs. 1
-Art. 56 Abs. 2
-Art. 71 Abs. 1
-Art. 71 Abs. 3, i)
-Art. 80 Abs. 6
-Art. 88 Abs. 1
-Art. 88 Abs. 2
-Art. 88 Abs. 4
-Art. 91
-Art. 91a
-Art. 91b
-Art. 97 Abs. 2
-Art. 97 Abs. 3
-Art. 108 Abs. 4
-Art. 110 Abs. 1, b)
-Art. 110 Abs. 1, c)
-Art. 110 Abs. 1, d)
-Art. 110 Abs. 1, e)
-Art. 112 Abs. 4
-Art. 113 Abs. 2
-Art. 122 Abs. 3
-
-60
+Art. 15 Abs. 2, a)
+Art. 17 Abs. 2, bbis)
+Art. 19 Abs. 1, j)
+Art. 19 Abs. 1, k)
+Art. 19 Abs. 2, d)
+Art. 19 Abs. 2, e)
+Art. 19 Abs. 3, c)
+Art. 28 Abs. 6
+Art. 29
+Art. 30 Abs. 1
+Art. 30 Abs. 4
+Art. 31 Abs. 3
+Art. 33 Abs. 2, a)
+Art. 33a
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 2, a)
+Art. 35 Abs. 2, b)
+Art. 35 Abs. 2, c)
+Art. 37 Abs. 1
+Art. 37 Abs. 2, b)
+Art. 37 Abs. 2, c)
+Art. 37 Abs. 3
+Art. 37 Abs. 4
+Art. 37 Abs. 5
+Art. 38
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39 Abs. 3, i)
+Art. 39 Abs. 3, j)
+Art. 39 Abs. 3, k)
+Art. 39 Abs. 3, l)
+Art. 39 Abs. 3, m)
+Art. 39 Abs. 4
+Art. 40
 
 Beschluss
 11.05.2015
 11.05.2015
 26.10.2009
 11.05.2015
+11.06.2018
+11.06.2018
+11.06.2018
 11.05.2015
 11.05.2015
 11.05.2015
 11.05.2015
-11.05.2015
-11.05.2015
-27.09.2016
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-24.09.2007
-11.05.2015
-11.05.2015
-11.05.2015
-31.10.2016
-31.10.2016
-31.10.2016
-27.09.2016
-27.09.2016
-20.03.2017
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-27.09.2016
-27.09.2016
-13.09.2010
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
 
 Inkrafttreten
 01.01.2016
 01.01.2016
 01.02.2010
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-30.09.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2008
-01.01.2016
-01.01.2016
-01.01.2016
-13.01.2017
-13.01.2017
-13.01.2017
-30.09.2016
-30.09.2016
-01.01.2018
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-30.09.2016
-30.09.2016
-01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 geändert
@@ -3666,15 +4480,291 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1132 / 2009, S. 1426
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+
+65
+
+721.1
+Element
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 3
+Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 1, a)
+Art. 41 Abs. 1, b)
+Art. 41 Abs. 2
+Art. 41 Abs. 2, a)
+Art. 41 Abs. 2, b)
+Art. 41 Abs. 2, c)
+Art. 41 Abs. 3
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 43 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 2
+Art. 45 Abs. 1
+Art. 45 Abs. 1
+Art. 46 Abs. 1bis
+Art. 47 Abs. 2
+Art. 47 Abs. 2
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 49 Abs. 1
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 50 Abs. 2
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 2
+Art. 52 Abs. 3, a)
+Art. 52 Abs. 3, c)
+Art. 55 Abs. 1, b)
+Art. 55 Abs. 4
+Art. 56 Abs. 1
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 56 Abs. 5
+Art. 56 Abs. 6
+Titel 3.2a.
+Art. 56a
+Art. 56b
+Art. 56c
+Art. 56d
+Art. 56e
+Art. 56f
+Art. 56g
+Art. 56h
+Art. 56i
+
+66
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.05.2015
+11.06.2018
+11.05.2015
+27.09.2016
+11.06.2018
+11.05.2015
+11.06.2018
+11.06.2018
+11.06.2018
+11.05.2015
+11.06.2018
+11.05.2015
+11.06.2018
+11.06.2018
+11.06.2018
+11.05.2015
+11.06.2018
+11.06.2018
+11.06.2018
+11.05.2015
+11.06.2018
+11.05.2015
+11.06.2018
+11.05.2015
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+30.09.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Änderung
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -3685,54 +4775,324 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Lf. Nr. / Abl.
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 1287 / 2015, S. 588
-1287 / 2015, S. 588
-1132 / 2009, S. 1426
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
+1360 / 2018, S. 872
 1287 / 2015, S. 588
 1321 / 2016, S. 1332
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1287 / 2015, S. 588
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 56j
+Art. 66
+Art. 66 Abs. 1
+Art. 71 Abs. 1
+Art. 71 Abs. 3, i)
+Art. 78 Abs. 1
+Art. 80 Abs. 6
+Art. 88 Abs. 1
+Art. 88 Abs. 2
+Art. 88 Abs. 4
+Art. 89 Abs. 1, e)
+Art. 91
+Art. 91a
+Art. 91b
+Art. 96
+Art. 96 Abs. 1
+Art. 96 Abs. 2
+Art. 96 Abs. 3
+Art. 97 Abs. 2
+Art. 97 Abs. 3
+Art. 106 Abs. 2, f)
+Art. 108 Abs. 1
+Art. 108 Abs. 2
+Art. 108 Abs. 2bis
+Art. 108 Abs. 3
+Art. 108 Abs. 4
+Art. 108 Abs. 4
+Art. 108 Abs. 6
+Art. 110 Abs. 1, b)
+Art. 110 Abs. 1, c)
+Art. 110 Abs. 1, d)
+Art. 110 Abs. 1, e)
+Art. 112 Abs. 4
+Art. 113 Abs. 2
+Art. 113 Abs. 2
+Art. 113 Abs. 4
+Art. 120
+Art. 121
+Art. 122 Abs. 3
+Art. 122a
+Art. 123 Abs. 3
+Art. 123 Abs. 4
+Art. 124 Abs. 1
+Art. 126
+
+Beschluss
+11.06.2018
+11.06.2018
+11.06.2018
+11.05.2015
+11.05.2015
+11.06.2018
+24.09.2007
+11.05.2015
+11.05.2015
+11.05.2015
+11.06.2018
+31.10.2016
+31.10.2016
+31.10.2016
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+27.09.2016
+27.09.2016
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+20.03.2017
+11.06.2018
+11.06.2018
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+27.09.2016
+27.09.2016
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+13.09.2010
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2016
+01.01.2019
+01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2019
+13.01.2017
+13.01.2017
+13.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+30.09.2016
+30.09.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+30.09.2016
+30.09.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+721.1
+Lf. Nr. / Abl.
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 1287 / 2015, S. 588
 1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
+1360 / 2018, S. 872
 1016 / 2007, S. 995
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1360 / 2018, S. 872
 1323 / 2016, S. 1477
 1323 / 2016, S. 1477
 1323 / 2016, S. 1477
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 1334 / 2017, S. 325
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
 1173 / 2010, S. 1124
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+1360 / 2018, S. 872
+
+67
