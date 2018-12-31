@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20181201-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er décembre 2018)
+du 4 avril 2007 (Etat le 1er janvier 2019)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -804,7 +804,8 @@ Mise à jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 
 (RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
 (RO 2016 4035), du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
 (RO 2017 6665), de la DGD du 23 août 2018 (RO 2018 3139 3141), du 24 oct. 2018
-(RO 2018 3813) et du 22 nov. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4331).
+(RO 2018 3813), du 22 nov. 2018 (RO 2018 4331) et du 4 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4947).
 
 11
 
@@ -2738,18 +2739,15 @@ Glucose, à l’état solide, chimiquement pur ou non
 
 pour usages techniques
 
-––.20
+––.80
+
+Sirop de glucose
 
 utilisé comme substance
-nutritive pour les
-bactéries lors de la fabrication de produits pharmaceutiques
-Grains de céréales, concassés et prépa- pour la fabrication de
-rés
-corn flakes et produits
-similaires
-Remarque:
+nutritive pour les bactéries lors de la fabrication
+de produits pharmaceutiques
 
-exempt
+––.10
 
 1701.
 
@@ -2773,7 +2771,11 @@ exempt
 
 Emploi
 
-Sirop de glucose
+Grains de céréales, concassés et prépa- pour la fabrication de
+rés
+corn flakes et produits
+similaires
+Remarque:
 
 Taux du droit
 Fr. par 100 kg
@@ -2811,7 +2813,6 @@ partenaires de libre-échange (ordonnance du 27 juin 1995 sur le libreéchange 2
 70 10
 70 90
 80 00
-99 11
 
 Cornichons, en récipients excédant
 10 kg
@@ -2868,6 +2869,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+99 11
 99 96
 2008.
 
@@ -2918,6 +2920,8 @@ brut
 29 44
 30 10
 
+Aloe vera
+
 —.10
 
 pour la fabrication de
@@ -2938,8 +2942,10 @@ non additionnés de sucre ou d’autres de produits du numéro du
 tarif 2007
 Jus de fruits tropicaux, non addition- pour la mise en œuvre
 nés de sucre ou d’autres édulcorants industrielle
-pour la mise en œuvre
 Sauce de soja
+pour la mise en œuvre
+
+10.—
 
 10.—
 
@@ -2955,8 +2961,8 @@ pour l’alimentation
 Concentrat de protéines de soja
 des animaux
 Hydrolysats de protéines et autolysats pour la mise en œuvre
-de levure
-(préparation de condiments pour potages, etc.)
+(préparation de condide levure
+ments pour potages, etc.)
 Préparations alimentaires
 pour la fabrication de
 gommes à mâcher
@@ -2979,9 +2985,6 @@ humaine
 
 70.—
 
-Aloe vera
-
-10.—
 15.—
 
 —.10
@@ -3569,8 +3572,6 @@ Désignation de la marchandise
 
 6006.
 
-—.10
-
 21 00
 29 00
 
@@ -3618,8 +3619,6 @@ ration des métaux précieux
 Articles de bijouterie ou de joaillerie
 et leurs parties, en argent
 
-8.—
-
 11 90
 
 Articles de bijouterie ou de joaillerie
@@ -3627,17 +3626,6 @@ et leurs parties, en autres métaux
 précieux
 Articles d’orfèvrerie et leurs parties,
 en argent
-
-pour la fonte et la récupération des métaux précieux
-pour la fonte et la récupération des métaux précieux
-
-pour la fonte et la récupération des métaux précieux
-Articles d’orfèvrerie et leurs parties, pour la fonte et la récupération des méen autres métaux précieux
-taux précieux
-Autres ouvrages en argent, même doré pour la fonte et la récupéou platiné
-ration des métaux précieux
-
-8.—
 
 6210.
 6307.
@@ -3679,6 +3667,8 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+—.10
+
 40.—
 40.—
 40.—
@@ -3688,6 +3678,19 @@ brut
 8.—
 8.—
 8.—
+8.—
+
+pour la fonte et la récupération des métaux précieux
+pour la fonte et la récupération des métaux précieux
+
+8.—
+
+pour la fonte et la récupération des métaux précieux
+Articles d’orfèvrerie et leurs parties, pour la fonte et la récupération des méen autres métaux précieux
+taux précieux
+Autres ouvrages en argent, même doré pour la fonte et la récupéou platiné
+ration des métaux précieux
+
 8.—
 
 8.—

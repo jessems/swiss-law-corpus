@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20181201-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Dezember 2018)
+vom 4. April 2007 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -770,7 +770,8 @@ gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 201
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
 (AS 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017
 (AS 2017 6665), der OZD vom 23. Aug. 2018 (AS 2018 3139 3141), vom 24. Okt. 2018,
-(AS 2018 3813) und vom 22. Nov. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4331).
+(AS 2018 3813), vom 22. Nov. 2018 (AS 2018 4331) und vom 4. Dez. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 4947).
 
 631.012
 
@@ -1027,8 +1028,8 @@ Warenbezeichnung
 
 1001.
 
-zur Herstellung von
 Hartweizen
+zur Herstellung von
 Futtermittelenzymen
 Bemerkung:
 Die Zollbegünstigung wird gewährt,
@@ -2622,17 +2623,14 @@ und Gluconsäure
 30 29
 30 38
 
-Verwendung
-
 Rohzucker, fest, unbearbeitet, ohne
 Zusatz von Aroma- oder Farbstoffen
 
+Verwendung
+
 zur Raffinierung
 
-Glukose, fest, chemisch rein oder
-nicht
-
-zu technischen Zwecken
+Glukose, fest, chemisch rein oder nicht zu technischen Zwecken
 
 Zollansatz
 Fr. je 100 kg
@@ -2642,7 +2640,7 @@ frei
 
 frei
 
-––.20
+––.80
 
 25
 
@@ -2664,6 +2662,46 @@ als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer Produkte
 zur Herstellung von
 Cornflakes und dergleichen
+
+––.10
+
+Cornichons, in Behältnissen von
+mehr als 10 kg
+Silberzwiebeln, in Behältnissen von
+mehr als 50 kg
+Peperoncini (capsicum annuum L.),
+in Behältnissen von mehr als 50 kg
+Hülsenfrüchte, ausgelöst, vorgekocht
+oder gedämpft, getrocknet,
+in Behältnissen von mehr als 5 kg
+
+zur industriellen Weiterverarbeitung
+zur industriellen Weiterverarbeitung
+zur industriellen Weiterverarbeitung
+zur Herstellung von kochoder tafelfertigen Suppen
+und Saucen
+
+3.––
+
+Pulpen
+
+zur industriellen Weiterverarbeitung
+
+—.10
+
+Pulpen
+
+zur Herstellung von
+Produkten der Tarifnummer 2007
+
+—.10
+
+Aloe Vera
+
+zur Herstellung von
+Grundstoffen zur Weiterverarbeitung
+
+10.—
 
 1904.
 
@@ -2718,54 +2756,15 @@ Zollansatz für Waren aus der Europäischen Union (EU) und der Europäischen Fre
 (Freihandelsverordnung 1 vom 18. Juni 200816) und aus anderen Freihandelspartnern (Freihandelsverordnung 2
 vom 27. Juni 199517): Fr. 4.80.
 
+SR 632.421.0
+SR 632.319
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
-frei
-
 6.––
 
-Cornichons, in Behältnissen von
-mehr als 10 kg
-Silberzwiebeln, in Behältnissen von
-mehr als 50 kg
-Peperoncini (capsicum annuum L.),
-in Behältnissen von mehr als 50 kg
-Hülsenfrüchte, ausgelöst, vorgekocht
-oder gedämpft, getrocknet,
-in Behältnissen von mehr als 5 kg
-
-zur industriellen Weiterverarbeitung
-zur industriellen Weiterverarbeitung
-zur industriellen Weiterverarbeitung
-zur Herstellung von kochoder tafelfertigen Suppen
-und Saucen
-
-Pulpen
-
-zur industriellen Weiterverarbeitung
-
-—.10
-
-Pulpen
-
-zur Herstellung von
-Produkten der Tarifnummer 2007
-
-—.10
-
-Aloe Vera
-
-zur Herstellung von
-Grundstoffen zur Weiterverarbeitung
-
-10.—
-
-SR 632.421.0
-SR 632.319
-
-3.––
 3.—
 3.—
 4.50
