@@ -5,806 +5,326 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-153-20190101-fr-xml-2.xml"
+format: "akn"
 ---
 
 0.747.208
 
+RO **2011** 1015; FF **2010** 857
+
 Texte original
 
-Accord européen
-relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures
+Accord européen<br>relatif au transport international des marchandises dangereuses par voies de navigation intérieures
+
 (ADN)
+
 Conclu à Genève le 26 mai 2000
-Approuvé par l’Assemblée fédérale le 1er octobre 20101
+
+Approuvé par l’Assemblée fédérale le 1<sup>er</sup> octobre 2010[^1]
+
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
+
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 1er juin 2017)
+(Etat le 1<sup>er</sup> janvier 2019)
 
 Les Parties Contractantes,
-désireuses d’établir d’un commun accord des principes et des règles uniformes aux
-fins:
-a)
 
-d’accroître la sécurité des transports internationaux des marchandises dangereuses par voies de navigation intérieures;
+désireuses d’établir d’un commun accord des principes et des règles uniformes aux fins:
 
-b)
+- a) d’accroître la sécurité des transports internationaux des marchandises dangereuses par voies de navigation intérieures;
+- b) de contribuer de manière efficace à la protection de l’environnement, par la prévention de la pollution qui pourrait résulter d’accidents et d’incidents au cours de ces transports, et
+- c) de faciliter les opérations de transport et de promouvoir le commerce international,
 
-de contribuer de manière efficace à la protection de l’environnement, par la
-prévention de la pollution qui pourrait résulter d’accidents et d’incidents au
-cours de ces transports, et
+considérant que le meilleur moyen d’atteindre ce but est de conclure un accord destiné à remplacer les «Prescriptions européennes relatives au transport international des marchandises dangereuses par voies de navigation intérieures» annexées à la résolution N<sup>o</sup> 223 du Comité des transports intérieurs de la Commission économique pour l’Europe, telles que modifiées,
 
-c)
-
-de faciliter les opérations de transport et de promouvoir le commerce international,
-
-considérant que le meilleur moyen d’atteindre ce but est de conclure un accord
-destiné à remplacer les «Prescriptions européennes relatives au transport international des marchandises dangereuses par voies de navigation intérieures» annexées à la
-résolution No 223 du Comité des transports intérieurs de la Commission économique
-pour l’Europe, telles que modifiées,
 sont convenues de ce qui suit:
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Dispositions générales
-Champ d’application
+###### Art. 1 Champ d’application
 
-(1) Le présent Accord s’applique au transport international des marchandises dangereuses par bateaux sur les voies de navigation intérieures.
-(2) Le présent Accord ne s’applique pas au transport de marchandises dangereuses
-par navires de mer sur les voies de navigation maritime comprises dans les voies de
-navigation intérieures.
+<sup>(1)</sup> Le présent Accord s’applique au transport international des marchandises dangereuses par bateaux sur les voies de navigation intérieures.
 
-RO 2011 1015; FF 2010 857
-1
-Art. 1 al. 1 de l’AF du 1er oct. 2010 (RO 2011 1013)
+<sup>(2)</sup> Le présent Accord ne s’applique pas au transport de marchandises dangereuses par navires de mer sur les voies de navigation maritime comprises dans les voies de navigation intérieures.
 
-1
+<sup>(3)</sup> Le présent Accord ne s’applique pas au transport de marchandises dangereuses effectué par des bateaux de guerre ou bateaux de guerre auxiliaires ni aux autres bateaux appartenant à un Etat ou exploités par cet Etat tant que celui-ci les utilise exclusivement à des fins gouvernementales et non commerciales. Cependant, chaque Partie doit s’assurer, en prenant des mesures appropriées qui ne compromettent pas les opérations ou la capacité opérationnelle des bateaux de ce type lui appartenant ou exploités par elle, que ceux-ci agissent d’une manière compatible avec le présent Accord, pour autant que cela soit raisonnable dans la pratique.
 
-0.747.208
+###### Art. 2 Règlement annexé à l’Accord
 
-Navigation
+<sup>(1)</sup> Le Règlement[^2] annexé au présent Accord fait partie intégrante dudit accord. Toute référence au présent Accord implique en même temps une référence au Règlement annexé.
 
-(3) Le présent Accord ne s’applique pas au transport de marchandises dangereuses
-effectué par des bateaux de guerre ou bateaux de guerre auxiliaires ni aux autres
-bateaux appartenant à un Etat ou exploités par cet Etat tant que celui-ci les utilise
-exclusivement à des fins gouvernementales et non commerciales. Cependant, chaque
-Partie doit s’assurer, en prenant des mesures appropriées qui ne compromettent pas
-les opérations ou la capacité opérationnelle des bateaux de ce type lui appartenant ou
-exploités par elle, que ceux-ci agissent d’une manière compatible avec le présent
-Accord, pour autant que cela soit raisonnable dans la pratique.
-Art. 2
+<sup>(2)</sup>
 
-Règlement annexé à l’Accord
+Le Règlement annexé comprend:
 
-(1) Le Règlement2 annexé au présent Accord fait partie intégrante dudit accord.
-Toute référence au présent Accord implique en même temps une référence au
-Règlement annexé.
-(2) Le Règlement annexé comprend:
-a)
+- a) des prescriptions relatives au transport international des marchandises dangereuses par voies de navigation intérieures;
+- b) des prescriptions et procédures relatives aux visites, à l’établissement de certificats d’agrément, à l’agrément des sociétés de classification, aux dérogations, aux autorisations spéciales, aux contrôles, à la formation et à l’examen des experts;
+- c) des dispositions transitoires générales;
+- d) des dispositions transitoires supplémentaires applicables sur des voies de navigation intérieures spécifiques.
 
-des prescriptions relatives au transport international des marchandises dangereuses par voies de navigation intérieures;
-
-b)
-
-des prescriptions et procédures relatives aux visites, à l’établissement de certificats d’agrément, à l’agrément des sociétés de classification, aux dérogations, aux autorisations spéciales, aux contrôles, à la formation et à l’examen
-des experts;
-
-c)
-
-des dispositions transitoires générales;
-
-d)
-
-des dispositions transitoires supplémentaires applicables sur des voies de
-navigation intérieures spécifiques.
-
-Art. 3
-
-Définitions
+###### Art. 3 Définitions
 
 Aux fins du présent Accord, on entend:
 
-2
+- a) par *«**bateau»*, un bateau de navigation intérieure ou un navire de mer;
+- b) par *«**marchandises dangereuses»*, les matières et objets dont le Règlement annexé interdit le transport international ou ne l’autorise que sous certaines conditions;
+- c) par *«**transport international de marchandises dangere**u**ses**»,*tout transport de marchandises dangereuses effectué par un bateau sur des voies de navigation intérieures sur le territoire d’au moins deux Parties contractantes;
+- d) par *«**voies de navigation intérieures»**,* l’ensemble des voies navigables intérieures y compris les voies de navigation maritime sur le territoire d’une Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du droit national;
+- e) par *«voies de navigation maritime»*, les voies de navigation intérieures reliées à la mer, servant essentiellement au trafic des navires de mer et désignées comme telles en vertu du droit national;
+- f) par *«société de classification agréée»,* une société de classification conforme aux critères fixés au Règlement annexé et agréée, conformément audit Règlement annexé, par l’autorité compétente de la Partie contractante où est délivré le certificat d’agrément;
+- g) par *«autorité compétente»*, une autorité ou un organisme désigné ou reconnu comme tel dans chaque Partie contractante et pour chaque cas en liaison avec les prescriptions du présent Accord;
+- h) par *«organisme de visite»*, un organisme nommé ou reconnu par la Partie contractante aux fins de l’inspection des bateaux conformément aux procédures prévues au Règlement annexé.
 
-2
+# Chapitre II Dispositions d’ordre technique
 
-a)
+###### Art. 4 Interdictions de transport, conditions de transport, contrôles
 
-par «bateau», un bateau de navigation intérieure ou un navire de mer;
+<sup>(1)</sup> Sous réserve des dispositions des art. 7 et 8, les marchandises dangereuses dont le Règlement annexé exclut le transport ne doivent pas faire l’objet d’un transport international.
 
-b)
+<sup>(2)</sup> Sans préjudice des dispositions de l’art. 6, les transports internationaux des autres marchandises dangereuses sont autorisés s’il est satisfait aux conditions du Règlement annexé.
 
-par «marchandises dangereuses», les matières et objets dont le Règlement
-annexé interdit le transport international ou ne l’autorise que sous certaines
-conditions;
+<sup>(3)</sup> L’observation des interdictions de transport et des conditions mentionnées aux par. 1 et 2 ci­dessus doit être contrôlée par les Parties contractantes en conformité avec les dispositions du Règlement annexé.
 
-Le texte de ce R n’est pas publié au RO. Il a été modifié par les D du Secrétaire général
-de l’ONU du 2 oct. 2012 (RO 2012 7483), du 2 oct. 2014 (RO 2014 4709) et du 7. oct.
-2016 en application de l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2017 (RO 2016
-3865). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations applicables
-du 19 août 2016 au 31 déc. 2019 (RO 2016 3097), du 10 nov. 2016 au 31 déc. 2017 (RO
-2016 5301) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303). La Suisse, l’Allemagne,
-le Luxembourg et les Pays-Bas sont convenues de dérogations appliquables du 1er juin
-2017 au 31 déc. 2018 (RO 2017 3537).
-Le texte du R n’est pas publié au RO. Consultation gratuite: Office fédéral des transports,
-Mühlestrasse 6, 3063 Ittigen; téléchargement: www.oft.admin.ch > Droit > Autres bases
-légales et prescriptions > Conventions internationales > Navigation > ADN 2015 et
-www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and
-Recommendations > ADN > (en français, anglais et en russe); commande: Office fédéral
-des constructions et de la logistique, Vente des publications fédérales, 3003 Berne
-(www.publicationsfederales.admin.ch).
+###### Art. 5 Exemptions
 
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
+Le présent Accord ne s’applique pas au transport de marchandises dangereuses dans la mesure où ce transport est exempté conformément au Règlement annexé. Des exemptions ne peuvent être prévues que lorsqu’en raison de la quantité des marchandises exemptées ou de la nature des transports exemptés ou de l’emballage la sécurité du transport est garantie.
 
-0.747.208
+###### Art. 6 Droit des Etats
 
-c)
+Chaque Partie contractante conserve le droit de réglementer ou d’interdire l’entrée sur son territoire de marchandises dangereuses pour des raisons autres que la sécurité au cours du transport.
 
-par «transport international de marchandises dangereuses», tout transport
-de marchandises dangereuses effectué par un bateau sur des voies de navigation intérieures sur le territoire d’au moins deux Parties contractantes;
+###### Art. 7 Règles spéciales, dérogations
 
-d)
+<sup>(1)</sup> Les Parties contractantes conservent le droit de convenir, pour une période limitée fixée au Règlement annexé, par accords particuliers bilatéraux ou multilatéraux, et sous réserve que la sécurité ne soit pas compromise,
 
-par «voies de navigation intérieures», l’ensemble des voies navigables intérieures y compris les voies de navigation maritime sur le territoire d’une
-Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du
-droit national;
+- a) que les marchandises dangereuses dont le présent Accord interdit le transport international pourront, sous certaines conditions, faire l’objet de transports internationaux sur leurs voies de navigation intérieures, ou
+- b) que les marchandises dangereuses dont le présent Accord n’autorise le transport international qu’à des conditions déterminées pourront faire alternativement l’objet, sur leurs voies de navigation intérieures, de transports internationaux à des conditions différentes de celles imposées par le Règlement annexé.
 
-e)
+Les accords particuliers, bilatéraux ou multilatéraux, visés par le présent paragraphe, seront communiqués immédiatement au Secrétaire exécutif de la Commission économique pour l’Europe qui les communiquera aux Parties contractantes non signataires de ces accords.
 
-par «voies de navigation maritime», les voies de navigation intérieures
-reliées à la mer, servant essentiellement au trafic des navires de mer et désignées comme telles en vertu du droit national;
+<sup>(2)</sup> Chaque Partie contractante conserve le droit de délivrer des autorisations spéciales pour le transport international en bateaux-citernes de marchandises dangereuses dont le transport en bateaux-citernes n’est pas autorisé selon les prescriptions relatives au transport du Règlement annexé, sous réserve du respect des procédures relatives aux autorisations spéciales du Règlement annexé.
 
-f)
+<sup>(3)</sup>
 
-par «société de classification agréée», une société de classification conforme
-aux critères fixés au Règlement annexé et agréée, conformément audit
-Règlement annexé, par l’autorité compétente de la Partie contractante où est
-délivré le certificat d’agrément;
+Les Parties contractantes conservent le droit d’autoriser, dans les cas suivants, les transports internationaux de marchandises dangereuses à bord d’un bateau qui ne satisfait pas aux conditions fixées au Règlement annexé sous réserve que la procédure fixée au Règlement annexé soit respectée:
 
-g)
+- a) l’utilisation à bord d’un bateau de matériaux, installations ou équipements, ou l’application à bord d’un bateau de certaines mesures concernant la construction ou de certaines dispositions autres que celles prescrites au Règlement annexé;
+- b) un bateau présentant des innovations techniques dérogeant aux dispositions du Règlement annexé.[^3]
 
-par «autorité compétente», une autorité ou un organisme désigné ou reconnu
-comme tel dans chaque Partie contractante et pour chaque cas en liaison
-avec les prescriptions du présent Accord;
+###### Art. 8 Dispositions transitoires
 
-h)
+<sup>(1)</sup> Les certificats d’agrément et autres documents établis en vertu des prescriptions du Règlement pour le transport de matières dangereuses sur le Rhin (ADNR), du Règlement pour le transport de matières dangereuses sur le Danube (ADN-D) ou de règlements nationaux reprenant les prescriptions européennes relatives au transport des marchandises dangereuses par voies de navigation intérieures, telles qu’annexées à la Résolution N<sup>o</sup> 223 du Comité des transports intérieurs de la Commission économique pour l’Europe, ou telles que modifiées, applicables à la date d’application du Règlement annexé prévue au par. 1 de l’art. 11, demeurent valables jusqu’à leur expiration, dans les mêmes conditions, notamment en ce qui concerne leur reconnaissance par d’autres Etats, que celles qui prévalaient jusqu’à cette date d’application. En outre, ces certificats demeureront valables durant une période de un an à partir de la date d’application du Règlement annexé s’ils arrivent à expiration durant cette période. Toutefois, la durée de validité ne pourra en aucun cas dépasser cinq ans au­delà de la date d’application du Règlement annexé.
 
-par «organisme de visite», un organisme nommé ou reconnu par la Partie
-contractante aux fins de l’inspection des bateaux conformément aux procédures prévues au Règlement annexé.
+<sup>(2)</sup> Les bateaux qui, à la date d’application du Règlement annexé prévue au par. 1 de l’art. 11, sont agréés pour le transport de marchandises dangereuses sur le territoire d’une Partie contractante et qui satisfont aux prescriptions du Règlement annexé, compte tenu, le cas échéant, de ses dispositions transitoires générales, peuvent obtenir un certificat d’agrément ADN suivant la procédure prévue par le Règlement annexé.
 
-Chapitre II
-Art. 4
+<sup>(3)</sup> Pour les bateaux visés au par. 2 destinés exclusivement au transport sur des voies de navigation intérieures où l’ADNR n’était pas applicable en vertu du droit national avant la date d’application du Règlement annexé prévue au par. 1 de l’art. 11, les dispositions transitoires supplémentaires applicables sur des voies de navigation intérieures spécifiques peuvent être appliquées en plus des dispositions transitoires générales. Ces bateaux obtiennent un certificat d’agrément ADN limité aux voies de navigation intérieures susmentionnées ou à une partie de celles­ci.
 
-Dispositions d’ordre technique
-Interdictions de transport, conditions de transport, contrôles
+<sup>(4)</sup> Si de nouvelles dispositions sont ajoutées dans le Règlement annexé, les Parties contractantes peuvent prévoir de nouvelles dispositions transitoires générales. Ces dispositions transitoires indiquent les bateaux visés et la période pour laquelle elles sont valables.
 
-(1) Sous réserve des dispositions des art. 7 et 8, les marchandises dangereuses dont
-le Règlement annexé exclut le transport ne doivent pas faire l’objet d’un transport
-international.
-(2) Sans préjudice des dispositions de l’art. 6, les transports internationaux des
-autres marchandises dangereuses sont autorisés s’il est satisfait aux conditions du
-Règlement annexé.
-(3) L’observation des interdictions de transport et des conditions mentionnées aux
-par. 1 et 2 ci-dessus doit être contrôlée par les Parties contractantes en conformité
-avec les dispositions du Règlement annexé.
-Art. 5
+###### Art. 9 Applicabilité d’autres règlements
 
-Exemptions
+Les transports couverts par le présent Accord restent soumis aux prescriptions locales, régionales ou internationales applicables, de façon générale, aux transports de marchandises par voies de navigation intérieures.
 
-Le présent Accord ne s’applique pas au transport de marchandises dangereuses dans
-la mesure où ce transport est exempté conformément au Règlement annexé. Des
-exemptions ne peuvent être prévues que lorsqu’en raison de la quantité des marchandises exemptées ou de la nature des transports exemptés ou de l’emballage
-la sécurité du transport est garantie.
+# Chapitre III Dispositions finales
 
-3
+###### Art. 10 Parties contractantes
 
-0.747.208
-Art. 6
+<sup>(1)</sup>
 
-Navigation
+Les Etats membres de la Commission économique pour l’Europe sur le territoire desquels se trouvent des voies navigables, autres que celles formant un parcours côtier, qui font partie du réseau de voies navigables d’importance internationale tel que défini dans l’Accord européen sur les grandes voies navigables d’importance internationale (AGN)[^4] peuvent devenir Parties contractantes au présent Accord:
 
-Droit des Etats
-
-Chaque Partie contractante conserve le droit de réglementer ou d’interdire l’entrée
-sur son territoire de marchandises dangereuses pour des raisons autres que la sécurité au cours du transport.
-Art. 7
+- a) en le signant définitivement;
+- b) en déposant un instrument de ratification, d’acceptation ou d’approbation après l’avoir signé sous réserve de ratification, d’acceptation ou d’approbation;
+- c) en déposant un instrument d’adhésion.
 
-Règles spéciales, dérogations
+<sup>(2)</sup> L’Accord sera ouvert à la signature jusqu’au 31 mai 2001 au Bureau du Secrétaire exécutif de la Commission économique pour l’Europe à Genève. Après cette date, il sera ouvert à l’adhésion.
 
-(1) Les Parties contractantes conservent le droit de convenir, pour une période
-limitée fixée au Règlement annexé, par accords particuliers bilatéraux ou multilatéraux, et sous réserve que la sécurité ne soit pas compromise,
-a)
+<sup>(3)</sup> Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
-que les marchandises dangereuses dont le présent Accord interdit le transport international pourront, sous certaines conditions, faire l’objet de transports internationaux sur leurs voies de navigation intérieures, ou
+###### Art. 11 Entrée en vigueur
 
-b)
+<sup>(1)</sup> Le présent Accord entrera en vigueur un mois après la date à laquelle le nombre des Etats mentionnés au par. 1 de l’art. 10 qui l’auront signé définitivement ou auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion aura été porté à sept.
 
-que les marchandises dangereuses dont le présent Accord n’autorise le
-transport international qu’à des conditions déterminées pourront faire alternativement l’objet, sur leurs voies de navigation intérieures, de transports
-internationaux à des conditions différentes de celles imposées par le Règlement annexé.
+Toutefois, le Règlement annexé, sauf les dispositions relatives à l’agrément des sociétés de classification, ne s’appliquera que douze mois après l’entrée en vigueur de l’Accord.
 
-Les accords particuliers, bilatéraux ou multilatéraux, visés par le présent paragraphe,
-seront communiqués immédiatement au Secrétaire exécutif de la Commission économique pour l’Europe qui les communiquera aux Parties contractantes non signataires de ces accords.
-(2) Chaque Partie contractante conserve le droit de délivrer des autorisations spéciales pour le transport international en bateaux-citernes de marchandises dangereuses dont le transport en bateaux-citernes n’est pas autorisé selon les prescriptions
-relatives au transport du Règlement annexé, sous réserve du respect des procédures
-relatives aux autorisations spéciales du Règlement annexé.
-(3) Les Parties contractantes conservent le droit d’autoriser, dans les cas suivants,
-les transports internationaux de marchandises dangereuses à bord d’un bateau qui ne
-satisfait pas aux conditions fixées au Règlement annexé sous réserve que la procédure fixée au Règlement annexé soit respectée:
-a)
+<sup>(2)</sup> Pour chaque Etat qui signera définitivement le présent Accord ou le ratifiera, l’acceptera, l’approuvera ou y adhérera après que sept des Etats mentionnés au par. 1 de l’art. 10 l’auront signé définitivement ou auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, le présent Accord entrera en vigueur un mois après la signature définitive par ledit Etat ou le dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion dudit Etat.
 
-l’utilisation à bord d’un bateau de matériaux, installations ou équipements,
-ou l’application à bord d’un bateau de certaines mesures concernant la construction ou de certaines dispositions autres que celles prescrites au Règlement annexé;
+Le Règlement annexé sera applicable à cette même date. Dans le cas où le délai prévu au par. 1 pour l’application du Règlement annexé n’est pas encore écoulé, la date de son application sera celle qui est fixée au par. 1.
 
-b)
+###### Art. 12 Dénonciation
 
-un bateau présentant des innovations techniques dérogeant aux dispositions
-du Règlement annexé.3
+<sup>(1)</sup> Chaque Partie contractante pourra dénoncer le présent Accord par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
 
-Art. 8
+<sup>(2)</sup> La dénonciation prendra effet douze mois après la date à laquelle le Secrétaire général en aura reçu notification écrite.
 
-Dispositions transitoires
-
-(1) Les certificats d’agrément et autres documents établis en vertu des prescriptions
-du Règlement pour le transport de matières dangereuses sur le Rhin (ADNR), du
-Règlement pour le transport de matières dangereuses sur le Danube (ADN-D) ou de
-3
+###### Art. 13 Extinction
 
-4
+<sup>(1)</sup> Si après l’entrée en vigueur du présent Accord le nombre des Parties contractantes se trouve ramené à moins de cinq pendant une période de douze mois consécutifs, le présent Accord cessera de produire ses effets à partir de la fin de ladite période de douze mois.
 
-Voir note à l’art. 2 al. 1.
+<sup>(2)</sup> Dans le cas où un accord mondial portant réglementation du transport multimodal des marchandises dangereuses viendrait à être conclu, toute disposition du présent Accord, à l’exception de celles relevant exclusivement de la navigation intérieure, de la construction et de l’équipement des bateaux, du transport en vrac ou en bateaux-citernes, qui serait en contradiction avec l’une quelconque des dispositions de cet accord mondial serait, dans les rapports entre les Parties au présent Accord devenues Parties à l’accord mondial, et à dater du jour de l’entrée en vigueur de celui‑ci, automatiquement abolie et remplacée *ipso facto* par la disposition y relative de l’accord mondial.
 
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
+###### Art. 14 Déclarations
 
-0.747.208
+<sup>(1)</sup> Tout Etat pourra, lorsqu’il signera définitivement le présent Accord ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion ou à tout moment ultérieur, déclarer, par une notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, que le présent Accord sera applicable à tout ou partie des territoires qu’il représente sur le plan international. L’Accord sera applicable au territoire ou aux territoires mentionnés dans la notification un mois après la réception de cette notification par le Secrétaire général.
 
-règlements nationaux reprenant les prescriptions européennes relatives au transport
-des marchandises dangereuses par voies de navigation intérieures, telles
-qu’annexées à la Résolution No 223 du Comité des transports intérieurs de la Commission économique pour l’Europe, ou telles que modifiées, applicables à la date
-d’application du Règlement annexé prévue au par. 1 de l’art. 11, demeurent valables
-jusqu’à leur expiration, dans les mêmes conditions, notamment en ce qui concerne
-leur reconnaissance par d’autres Etats, que celles qui prévalaient jusqu’à cette date
-d’application. En outre, ces certificats demeureront valables durant une période de
-un an à partir de la date d’application du Règlement annexé s’ils arrivent à expiration durant cette période. Toutefois, la durée de validité ne pourra en aucun cas
-dépasser cinq ans au-delà de la date d’application du Règlement annexé.
-(2) Les bateaux qui, à la date d’application du Règlement annexé prévue au par. 1
-de l’art. 11, sont agréés pour le transport de marchandises dangereuses sur le territoire d’une Partie contractante et qui satisfont aux prescriptions du Règlement
-annexé, compte tenu, le cas échéant, de ses dispositions transitoires générales, peuvent obtenir un certificat d’agrément ADN suivant la procédure prévue par le
-Règlement annexé.
-(3) Pour les bateaux visés au par. 2 destinés exclusivement au transport sur des
-voies de navigation intérieures où l’ADNR n’était pas applicable en vertu du droit
-national avant la date d’application du Règlement annexé prévue au par. 1 de
-l’art. 11, les dispositions transitoires supplémentaires applicables sur des voies de
-navigation intérieures spécifiques peuvent être appliquées en plus des dispositions
-transitoires générales. Ces bateaux obtiennent un certificat d’agrément ADN limité
-aux voies de navigation intérieures susmentionnées ou à une partie de celles-ci.
-(4) Si de nouvelles dispositions sont ajoutées dans le Règlement annexé, les Parties
-contractantes peuvent prévoir de nouvelles dispositions transitoires générales. Ces
-dispositions transitoires indiquent les bateaux visés et la période pour laquelle elles
-sont valables.
-Art. 9
+<sup>(2)</sup> Tout Etat qui aura fait, conformément au par. 1 du présent article, une déclaration ayant pour effet de rendre le présent Accord applicable à un territoire qu’il représente sur le plan international pourra, conformément à l’art. 12, dénoncer l’Accord en ce qui concerne ledit territoire.
 
-Applicabilité d’autres règlements
+- (3) a) En outre, tout Etat pourra, lorsqu’il signera définitivement le présent Accord ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion ou à tout moment ultérieur, déclarer, par une notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, que le présent Accord ne sera pas applicable sur certaines voies de navigation intérieures de son territoire, à condition que les voies en question ne fassent pas partie du réseau de voies navigables d’importance internationale tel que défini dans l’AGN. Si cette déclaration est effectuée à un moment ultérieur à celui où l’Etat a signé définitivement le présent Accord ou a déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, l’Accord cessera de produire ses effets sur les voies de navigation intérieures en question un mois après la réception de cette notification par le Secrétaire général.
+- b) Toutefois, tout Etat sur le territoire duquel se trouvent des voies de navigation intérieures relevant de l’AGN, soumises à la date d’adoption du présent Accord à un régime de droit international obligatoire portant sur le transport de marchandises dangereuses, pourra déclarer que l’application du présent Accord sur ces voies sera subordonnée à l’accomplissement des procédures prévues par le statut de ce régime. Une telle déclaration devra être faite lors de la signature définitive du présent Accord ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-Les transports couverts par le présent Accord restent soumis aux prescriptions
-locales, régionales ou internationales applicables, de façon générale, aux transports
-de marchandises par voies de navigation intérieures.
+<sup>(4)</sup> Tout Etat qui aura fait une déclaration conformément aux par. 3*a* ou 3*b* du présent article pourra ultérieurement déclarer par une notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies que le présent Accord sera applicable à tout ou partie des voies de navigation intérieures visées par la déclaration faite selon les par. 3*a* ou 3*b*. L’Accord sera applicable aux voies de navigation intérieures mentionnées dans la notification un mois après la réception de cette notification par le Secrétaire général.
 
-Chapitre III
-Art. 10
-
-Dispositions finales
-Parties contractantes
-
-(1) Les Etats membres de la Commission économique pour l’Europe sur le territoire
-desquels se trouvent des voies navigables, autres que celles formant un parcours
-côtier, qui font partie du réseau de voies navigables d’importance internationale tel
-
-5
-
-0.747.208
-
-Navigation
-
-que défini dans l’Accord européen sur les grandes voies navigables d’importance
-internationale (AGN)4 peuvent devenir Parties contractantes au présent Accord:
-a)
-
-en le signant définitivement;
-
-b)
-
-en déposant un instrument de ratification, d’acceptation ou d’approbation
-après l’avoir signé sous réserve de ratification, d’acceptation ou d’approbation;
-
-c)
-
-en déposant un instrument d’adhésion.
-
-(2) L’Accord sera ouvert à la signature jusqu’au 31 mai 2001 au Bureau du Secrétaire exécutif de la Commission économique pour l’Europe à Genève. Après cette
-date, il sera ouvert à l’adhésion.
-(3) Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
-seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
-Art. 11
-
-Entrée en vigueur
-
-(1) Le présent Accord entrera en vigueur un mois après la date à laquelle le nombre
-des Etats mentionnés au par. 1 de l’art. 10 qui l’auront signé définitivement ou
-auront déposé leur instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion aura été porté à sept.
-Toutefois, le Règlement annexé, sauf les dispositions relatives à l’agrément des
-sociétés de classification, ne s’appliquera que douze mois après l’entrée en vigueur
-de l’Accord.
-(2) Pour chaque Etat qui signera définitivement le présent Accord ou le ratifiera,
-l’acceptera, l’approuvera ou y adhérera après que sept des Etats mentionnés au par. 1
-de l’art. 10 l’auront signé définitivement ou auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, le présent Accord entrera en
-vigueur un mois après la signature définitive par ledit Etat ou le dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion dudit Etat.
-Le Règlement annexé sera applicable à cette même date. Dans le cas où le délai
-prévu au par. 1 pour l’application du Règlement annexé n’est pas encore écoulé, la
-date de son application sera celle qui est fixée au par. 1.
-Art. 12
-
-Dénonciation
-
-(1) Chaque Partie contractante pourra dénoncer le présent Accord par notification
-écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
-(2) La dénonciation prendra effet douze mois après la date à laquelle le Secrétaire
-général en aura reçu notification écrite.
-
-4
-
-6
-
-RS 0.747.207
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
-Art. 13
-
-0.747.208
-
-Extinction
-
-(1) Si après l’entrée en vigueur du présent Accord le nombre des Parties contractantes se trouve ramené à moins de cinq pendant une période de douze mois consécutifs, le présent Accord cessera de produire ses effets à partir de la fin de ladite
-période de douze mois.
-(2) Dans le cas où un accord mondial portant réglementation du transport multimodal des marchandises dangereuses viendrait à être conclu, toute disposition du présent Accord, à l’exception de celles relevant exclusivement de la navigation intérieure, de la construction et de l’équipement des bateaux, du transport en vrac ou en
-bateaux-citernes, qui serait en contradiction avec l’une quelconque des dispositions
-de cet accord mondial serait, dans les rapports entre les Parties au présent Accord
-devenues Parties à l’accord mondial, et à dater du jour de l’entrée en vigueur de
-celui-ci, automatiquement abolie et remplacée ipso facto par la disposition y relative
-de l’accord mondial.
-Art. 14
-
-Déclarations
-
-(1) Tout Etat pourra, lorsqu’il signera définitivement le présent Accord ou lors du
-dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion
-ou à tout moment ultérieur, déclarer, par une notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, que le présent Accord sera applicable à tout ou partie des territoires qu’il représente sur le plan international.
-L’Accord sera applicable au territoire ou aux territoires mentionnés dans la notification un mois après la réception de cette notification par le Secrétaire général.
-(2) Tout Etat qui aura fait, conformément au par. 1 du présent article, une déclaration ayant pour effet de rendre le présent Accord applicable à un territoire qu’il
-représente sur le plan international pourra, conformément à l’art. 12, dénoncer
-l’Accord en ce qui concerne ledit territoire.
-(3) a) En outre, tout Etat pourra, lorsqu’il signera définitivement le présent Accord
-ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion ou à tout moment ultérieur, déclarer, par une notification
-écrite adressée au Secrétaire général de l’Organisation des Nations Unies,
-que le présent Accord ne sera pas applicable sur certaines voies de navigation intérieures de son territoire, à condition que les voies en question ne fassent pas partie du réseau de voies navigables d’importance internationale tel
-que défini dans l’AGN. Si cette déclaration est effectuée à un moment ultérieur à celui où l’Etat a signé définitivement le présent Accord ou a déposé
-son instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
-l’Accord cessera de produire ses effets sur les voies de navigation intérieures
-en question un mois après la réception de cette notification par le Secrétaire
-général.
-b)
-
-Toutefois, tout Etat sur le territoire duquel se trouvent des voies de navigation intérieures relevant de l’AGN, soumises à la date d’adoption du présent
-Accord à un régime de droit international obligatoire portant sur le transport
-de marchandises dangereuses, pourra déclarer que l’application du présent
-7
-
-0.747.208
-
-Navigation
-
-Accord sur ces voies sera subordonnée à l’accomplissement des procédures
-prévues par le statut de ce régime. Une telle déclaration devra être faite lors
-de la signature définitive du présent Accord ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-(4) Tout Etat qui aura fait une déclaration conformément aux par. 3a ou 3b du
-présent article pourra ultérieurement déclarer par une notification écrite adressée au
-Secrétaire général de l’Organisation des Nations Unies que le présent Accord sera
-applicable à tout ou partie des voies de navigation intérieures visées par la déclaration faite selon les par. 3a ou 3b. L’Accord sera applicable aux voies de navigation
-intérieures mentionnées dans la notification un mois après la réception de cette
-notification par le Secrétaire général.
-Art. 15
-
-Différends
-
-(1) Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application du présent Accord sera, autant que possible, réglé par voie de
-négociation entre les Parties en litige.
-(2) Tout différend qui n’est pas réglé par voie de négociation directe peut être porté
-par les Parties contractantes en litige devant le Comité d’administration qui
-l’examine et fait des recommandations en vue de son règlement.
-(3) Tout différend qui n’aura pas été réglé conformément au par. 1 ou 2 sera soumis
-à l’arbitrage si l’une quelconque des Parties contractantes en litige le demande et
-sera, en conséquence, renvoyé à un ou plusieurs arbitres choisis d’un commun
-accord entre les Parties en litige. Si, dans les trois mois à dater de la demande
-d’arbitrage, les Parties en litige n’arrivent pas à s’entendre sur le choix d’un arbitre
-ou des arbitres, l’une quelconque de ces Parties pourra demander au Secrétaire
-général de l’Organisation des Nations Unies de désigner un arbitre unique devant
-lequel le différend sera renvoyé pour décision.
-(4) La sentence de l’arbitre ou des arbitres désignés conformément au par. 3 du
-présent article sera obligatoire pour les Parties contractantes en litige.
-Art. 16
-
-Réserves
-
-(1) Tout Etat pourra, lorsqu’il signera définitivement le présent Accord ou lors du
-dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
-déclarer qu’il ne se considère pas lié par l’art. 15. Les autres Parties contractantes ne
-seront pas liées par l’art. 15 envers toute Partie contractante qui aura formulé une
-telle réserve.
-(2) Tout Etat contractant qui aura formulé une réserve conformément au par. 1 du
-présent article pourra à tout moment lever cette réserve par une notification écrite
-adressée au Secrétaire général de l’Organisation des Nations Unies.
-(3) Les réserves autres que celles prévues par le présent Accord ne sont pas
-admises.
-
-8
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
-Art. 17
-
-0.747.208
-
-Comité d’administration
-
-(1) Un Comité d’administration est créé pour examiner la mise en application du
-présent Accord, étudier tout amendement proposé à ce titre et étudier des mesures
-destinées à assurer une interprétation et une application uniformes dudit Accord.
-(2) Les Parties contractantes sont membres du Comité d’administration. Le Comité
-peut décider que les Etats visés au par. 1 de l’art. 10 du présent Accord qui ne sont
-pas Parties contractantes, tout autre Etat membre de la Commission économique
-pour l’Europe ou de l’Organisation des Nations Unies ou des représentants d’organisations internationales intergouvernementales ou non gouvernementales peuvent,
-pour les questions qui les intéressent, assister à ses sessions en qualité d’observateurs.
-(3) Le Secrétaire général de l’Organisation des Nations Unies et le Secrétaire général de la Commission centrale pour la navigation du Rhin fournissent au Comité
-d’administration des services de secrétariat.
-(4) Le Comité d’administration procède, à la première session de l’année, à l’élection de son (sa) Président(e) et de son (sa) Vice-Président(e).
-(5) Le Secrétaire exécutif de la Commission économique pour l’Europe convoque le
-Comité d’administration tous les ans ou à une autre fréquence décidée par le Comité,
-ainsi que sur la demande d’au moins cinq Parties contractantes.
-(6) Un quorum d’au moins la moitié des Parties contractantes est nécessaire pour
-prendre les décisions.
-(7) Les propositions sont mises aux voix. Chaque Partie contractante représentée à
-la session dispose d’une voix. Les règles suivantes s’appliquent:
-a)
-
-les propositions d’amendements au présent Accord et les décisions y relatives sont adoptées conformément aux dispositions de l’art. 19, par. 2;
-
-b)
-
-les propositions d’amendements au Règlement annexé et les décisions y
-relatives sont adoptées conformément aux dispositions de l’art. 20, par. 4;
-
-c)
-
-les propositions relatives à la recommandation d’agrément des sociétés de
-classification ou du retrait de cette recommandation et les décisions y relatives sont adoptées conformément à la procédure des dispositions de
-l’art. 20, par. 4;
-
-d)
-
-toute proposition ou décision autre que celles visées aux let. a) à c) est adoptée à la majorité des suffrages exprimés par les membres du Comité
-d’administration présents et votants.
-
-(8) Le Comité d’administration peut instituer les groupes de travail qu’il juge nécessaires pour l’aider dans l’accomplissement de ses fonctions.
-(9) En l’absence de dispositions pertinentes dans le présent Accord, le Règlement
-intérieur de la Commission économique pour l’Europe est applicable sauf si le
-Comité d’administration en décide autrement.
-
-9
-
-0.747.208
-Art. 18
-
-Navigation
-
-Comité de sécurité
-
-Il est institué un Comité de sécurité chargé d’examiner toutes les propositions relatives à la modification du Règlement annexé, notamment celles concernant la sécurité de la navigation, la construction, l’équipement et les équipages des bateaux. Le
-Comité fonctionnera dans le cadre des activités des organes de la Commission
-économique pour l’Europe, de la Commission centrale pour la navigation du Rhin et
-de la Commission du Danube qui sont compétents en matière de transport de marchandises dangereuses par voies de navigation intérieures.
-Art. 19
-
-Procédure d’amendement de l’Accord à l’exclusion
-du Règlement annexé
-
-(1) Le présent Accord, à l’exclusion du Règlement annexé, pourra être modifié sur
-proposition d’une Partie contractante suivant la procédure prévue dans le présent
-article.
-(2) Tout amendement proposé au présent Accord, à l’exclusion du Règlement
-annexé, sera examiné par le Comité d’administration. Tout amendement de cette
-nature examiné ou élaboré au cours de la réunion du Comité d’administration et
-adopté par le Comité d’administration à la majorité des deux tiers de ses membres
-présents et votants sera communiqué par le Secrétaire général de l’Organisation des
-Nations Unies aux Parties contractantes pour acceptation.
-(3) Tout amendement communiqué pour acceptation en application des dispositions
-du par. 2 entrera en vigueur pour toutes les Parties contractantes six mois après
-l’expiration d’une période de vingt-quatre mois suivant la date à laquelle la communication a été faite, si pendant cette période aucune objection à l’amendement en
-question n’a été notifiée par écrit au Secrétaire général de l’Organisation des Nations
-Unies par une Partie contractante.
-Art. 20
-
-Procédure d’amendement du Règlement annexé
-
-(1) Le Règlement annexé pourra être modifié sur proposition d’une Partie contractante.
-Le Secrétaire général de l’Organisation des Nations Unies pourra également proposer des amendements visant à obtenir la concordance du Règlement annexé avec les
-autres accords internationaux relatifs au transport des marchandises dangereuses ou
-les Recommandations de l’Organisation des Nations Unies relatives au transport des
-marchandises dangereuses ainsi que des amendements proposés par un organe
-subsidiaire de la Commission économique pour l’Europe compétent dans le domaine
-du transport des marchandises dangereuses.
-(2) Toute proposition d’amendement au Règlement annexé sera, en principe, soumise au Comité de sécurité qui soumettra au Comité d’administration les amendements provisoires qu’il aura adoptés.
-(3) A la demande expresse d’une Partie contractante, ou si le secrétariat du Comité
-d’administration le juge approprié, les propositions d’amendement peuvent également être soumises directement au Comité d’administration. De telles propositions
-10
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
-0.747.208
-
-seront examinées à une première session et, si elles sont jugées acceptables, elles
-seront réexaminées à la session suivante du Comité en même temps que toute autre
-proposition s’y rapportant, à moins que le Comité n’en décide autrement.
-(4) Les décisions relatives aux amendements provisoires et aux propositions
-d’amendements soumis au Comité d’administration selon les par. 2 et 3 sont prises à
-la majorité des membres présents et votants. Cependant, un amendement n’est pas
-réputé adopté si, immédiatement après le vote, cinq membres présents déclarent leur
-objection à cet amendement. Les amendements adoptés seront communiqués pour
-acceptation aux Parties contractantes par le Secrétaire général de l’Organisation des
-Nations Unies.
-(5) Tout projet d’amendement au Règlement annexé communiqué pour acceptation
-conformément au par. 4 sera réputé accepté à moins que, dans le délai de trois mois
-à compter de la date à laquelle le Secrétaire général l’a transmis, le tiers au moins
-des Parties contractantes, ou cinq d’entre elles si le tiers est supérieur à ce chiffre,
-n’aient notifié par écrit au Secrétaire général leur opposition à l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de trois mois, sauf dans
-les cas ci-après:
-a)
-
-au cas où des amendements analogues apportés à d’autres accords internationaux relatifs au transport des marchandises dangereuses sont déjà entrés
-en vigueur ou entreront en vigueur à une date différente, le Secrétaire général peut décider, sur demande écrite du Secrétaire exécutif de la Commission
-économique pour l’Europe, que l’amendement entre en vigueur à l’expiration d’un délai différent de façon à permettre l’entrée en vigueur simultanée
-dudit amendement et de ceux qui seront apportés à ces autres accords ou, si
-cela n’est pas possible, l’entrée en vigueur la plus rapide dudit amendement
-après celle des amendements apportés aux autres accords; le délai ne pourra,
-toutefois, être inférieur à un mois;
-
-b)
-
-le Comité d’administration pourra spécifier, lorsqu’il adopte un projet
-d’amendement, un délai d’une durée supérieure à trois mois pour l’entrée en
-vigueur de l’amendement au cas où il serait accepté.
-
-Art. 21
-
-Demandes, communications et objections
-
-Le Secrétaire général de l’Organisation des Nations Unies informera toutes les
-Parties contractantes et tous les Etats visés au par. 1 de l’art. 10 du présent Accord
-de toute demande, communication ou objection faite en vertu des art. 19 et 20
-ci-dessus, de l’acceptation et de la date d’entrée en vigueur des amendements.
-Art. 22
-
-Conférence de révision
-
-(1) Indépendamment de la procédure visée aux art. 19 et 20, une Partie contractante
-pourra, par notification écrite adressée au Secrétaire général de l’Organisation des
-Nations Unies, demander la convocation d’une conférence à l’effet de réviser le
-présent Accord.
-11
-
-0.747.208
-
-Navigation
-
-Une conférence de révision, à laquelle seront invités toutes les Parties contractantes
-et tous les Etats visés au par. 1 de l’art. 10, sera convoquée par le Secrétaire exécutif
-de la Commission économique pour l’Europe si, dans un délai de six mois à compter
-de la date à laquelle le Secrétaire général de l’Organisation des Nations Unies aura
-communiqué la notification, un quart au moins des Parties contractantes lui signifient leur assentiment à la demande.
-(2) Indépendamment de la procédure visée aux art. 19 et 20, une conférence de
-révision à laquelle seront invités toutes les Parties contractantes et tous les Etats
-visés au par. 1 de l’art. 10 sera convoquée également par le Secrétaire exécutif de la
-Commission économique pour l’Europe dès notification écrite d’une requête à cet
-effet du Comité d’administration. Le Comité d’administration décidera s’il y a lieu
-de formuler une telle requête à la majorité de ses membres présents et votants dans
-le Comité.
-(3) Si une conférence est convoquée en application des dispositions des par. 1 ou 2
-du présent article, le Secrétaire exécutif de la Commission économique pour
-l’Europe invitera les Parties contractantes à soumettre, dans un délai de trois mois,
-les propositions qu’elles voudraient voir examinées par la conférence.
-(4) Le Secrétaire exécutif de la Commission économique pour l’Europe fera tenir à
-toutes les Parties contractantes et à tous les Etats visés au par. 1 de l’art. 10 l’ordre
-du jour provisoire de la conférence et les textes de ces propositions six mois au
-moins avant la date d’ouverture de la conférence.
-Art. 23
-
-Dépositaire
-
-Le Secrétaire général de l’Organisation des Nations Unies est le dépositaire du
-présent Accord.
-En foi de quoi les soussignés, à ce dûment autorisés, ont signé le présent Accord.
-Fait à Genève, le vingt-six mai deux mille, en un seul exemplaire, en langues allemande, anglaise, française et russe pour le texte de l’Accord proprement dit et en
-langue française pour le Règlement annexé, les quatre textes faisant également foi
-pour l’Accord proprement dit.
-Le Secrétaire général de l’Organisation des Nations Unies est invité à établir une
-traduction du Règlement annexé en langues anglaise et russe.
-Le Secrétaire général de la Commission centrale pour la navigation du Rhin est
-invité à établir une traduction du Règlement annexé en langue allemande.
+###### Art. 15 Différends
+
+<sup>(1)</sup> Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application du présent Accord sera, autant que possible, réglé par voie de négociation entre les Parties en litige.
+
+<sup>(2)</sup> Tout différend qui n’est pas réglé par voie de négociation directe peut être porté par les Parties contractantes en litige devant le Comité d’administration qui l’examine et fait des recommandations en vue de son règlement.
+
+<sup>(3)</sup> Tout différend qui n’aura pas été réglé conformément au par. 1 ou 2 sera soumis à l’arbitrage si l’une quelconque des Parties contractantes en litige le demande et sera, en conséquence, renvoyé à un ou plusieurs arbitres choisis d’un commun accord entre les Parties en litige. Si, dans les trois mois à dater de la demande d’arbitrage, les Parties en litige n’arrivent pas à s’entendre sur le choix d’un arbitre ou des arbitres, l’une quelconque de ces Parties pourra demander au Secrétaire général de l’Organisation des Nations Unies de désigner un arbitre unique devant lequel le différend sera renvoyé pour décision.
+
+<sup>(4)</sup> La sentence de l’arbitre ou des arbitres désignés conformément au par. 3 du présent article sera obligatoire pour les Parties contractantes en litige.
+
+###### Art. 16 Réserves
+
+<sup>(1)</sup> Tout Etat pourra, lorsqu’il signera définitivement le présent Accord ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il ne se considère pas lié par l’art. 15. Les autres Parties contractantes ne seront pas liées par l’art. 15 envers toute Partie contractante qui aura formulé une telle réserve.
+
+<sup>(2)</sup> Tout Etat contractant qui aura formulé une réserve conformément au par. 1 du présent article pourra à tout moment lever cette réserve par une notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
+
+<sup>(3)</sup> Les réserves autres que celles prévues par le présent Accord ne sont pas admises.
+
+###### Art. 17 Comité d’administration
+
+<sup>(1)</sup> Un Comité d’administration est créé pour examiner la mise en application du présent Accord, étudier tout amendement proposé à ce titre et étudier des mesures destinées à assurer une interprétation et une application uniformes dudit Accord.
+
+<sup>(2)</sup> Les Parties contractantes sont membres du Comité d’administration. Le Comité peut décider que les Etats visés au par. 1 de l’art. 10 du présent Accord qui ne sont pas Parties contractantes, tout autre Etat membre de la Commission économique pour l’Europe ou de l’Organisation des Nations Unies ou des représentants d’organisations internationales intergouvernementales ou non gouvernementales peuvent, pour les questions qui les intéressent, assister à ses sessions en qualité d’observateurs.
+
+<sup>(3)</sup> Le Secrétaire général de l’Organisation des Nations Unies et le Secrétaire général de la Commission centrale pour la navigation du Rhin fournissent au Comité d’administration des services de secrétariat.
+
+<sup>(4)</sup> Le Comité d’administration procède, à la première session de l’année, à l’élection de son (sa) Président(e) et de son (sa) Vice‑Président(e).
+
+<sup>(5)</sup> Le Secrétaire exécutif de la Commission économique pour l’Europe convoque le Comité d’administration tous les ans ou à une autre fréquence décidée par le Comité, ainsi que sur la demande d’au moins cinq Parties contractantes.
+
+<sup>(6)</sup> Un quorum d’au moins la moitié des Parties contractantes est nécessaire pour prendre les décisions.
+
+<sup>(7)</sup>
+
+Les propositions sont mises aux voix. Chaque Partie contractante représentée à la session dispose d’une voix. Les règles suivantes s’appliquent:
+
+- a) les propositions d’amendements au présent Accord et les décisions y relatives sont adoptées conformément aux dispositions de l’art. 19, par. 2;
+- b) les propositions d’amendements au Règlement annexé et les décisions y relatives sont adoptées conformément aux dispositions de l’art. 20, par. 4;
+- c) les propositions relatives à la recommandation d’agrément des sociétés de classification ou du retrait de cette recommandation et les décisions y relatives sont adoptées conformément à la procédure des dispositions de l’art. 20, par. 4;
+- d) toute proposition ou décision autre que celles visées aux let. a) à c) est adoptée à la majorité des suffrages exprimés par les membres du Comité d’administration présents et votants.
+
+<sup>(8)</sup> Le Comité d’administration peut instituer les groupes de travail qu’il juge nécessaires pour l’aider dans l’accomplissement de ses fonctions.
+
+<sup>(9)</sup> En l’absence de dispositions pertinentes dans le présent Accord, le Règlement intérieur de la Commission économique pour l’Europe est applicable sauf si le Comité d’administration en décide autrement.
+
+###### Art. 18 Comité de sécurité
+
+Il est institué un Comité de sécurité chargé d’examiner toutes les propositions relatives à la modification du Règlement annexé, notamment celles concernant la sécurité de la navigation, la construction, l’équipement et les équipages des bateaux. Le Comité fonctionnera dans le cadre des activités des organes de la Commission économique pour l’Europe, de la Commission centrale pour la navigation du Rhin et de la Commission du Danube qui sont compétents en matière de transport de marchandises dangereuses par voies de navigation intérieures.
+
+###### Art. 19 Procédure d’amendement de l’Accord à l’exclusion du Règlement annexé
+
+<sup>(1)</sup> Le présent Accord, à l’exclusion du Règlement annexé, pourra être modifié sur proposition d’une Partie contractante suivant la procédure prévue dans le présent article.
+
+<sup>(2)</sup> Tout amendement proposé au présent Accord, à l’exclusion du Règlement annexé, sera examiné par le Comité d’administration. Tout amendement de cette nature examiné ou élaboré au cours de la réunion du Comité d’administration et adopté par le Comité d’administration à la majorité des deux tiers de ses membres présents et votants sera communiqué par le Secrétaire général de l’Organisation des Nations Unies aux Parties contractantes pour acceptation.
+
+<sup>(3)</sup> Tout amendement communiqué pour acceptation en application des dispositions du par. 2 entrera en vigueur pour toutes les Parties contractantes six mois après l’expiration d’une période de vingt­quatre mois suivant la date à laquelle la communication a été faite, si pendant cette période aucune objection à l’amendement en question n’a été notifiée par écrit au Secrétaire général de l’Organisation des Nations Unies par une Partie contractante.
+
+###### Art. 20 Procédure d’amendement du Règlement annexé
+
+<sup>(1)</sup> Le Règlement annexé pourra être modifié sur proposition d’une Partie contractante.
+
+Le Secrétaire général de l’Organisation des Nations Unies pourra également proposer des amendements visant à obtenir la concordance du Règlement annexé avec les autres accords internationaux relatifs au transport des marchandises dangereuses ou les Recommandations de l’Organisation des Nations Unies relatives au transport des marchandises dangereuses ainsi que des amendements proposés par un organe subsidiaire de la Commission économique pour l’Europe compétent dans le domaine du transport des marchandises dangereuses.
+
+<sup>(2)</sup> Toute proposition d’amendement au Règlement annexé sera, en principe, soumise au Comité de sécurité qui soumettra au Comité d’administration les amendements provisoires qu’il aura adoptés.
+
+<sup>(3)</sup> A la demande expresse d’une Partie contractante, ou si le secrétariat du Comité d’administration le juge approprié, les propositions d’amendement peuvent également être soumises directement au Comité d’administration. De telles propositions seront examinées à une première session et, si elles sont jugées acceptables, elles seront réexaminées à la session suivante du Comité en même temps que toute autre proposition s’y rapportant, à moins que le Comité n’en décide autrement.
+
+<sup>(4)</sup> Les décisions relatives aux amendements provisoires et aux propositions d’amendements soumis au Comité d’administration selon les par. 2 et 3 sont prises à la majorité des membres présents et votants. Cependant, un amendement n’est pas réputé adopté si, immédiatement après le vote, cinq membres présents déclarent leur objection à cet amendement. Les amendements adoptés seront communiqués pour acceptation aux Parties contractantes par le Secrétaire général de l’Organisation des Nations Unies.
+
+<sup>(5)</sup>
+
+Tout projet d’amendement au Règlement annexé communiqué pour acceptation conformément au par. 4 sera réputé accepté à moins que, dans le délai de trois mois à compter de la date à laquelle le Secrétaire général l’a transmis, le tiers au moins des Parties contractantes, ou cinq d’entre elles si le tiers est supérieur à ce chiffre, n’aient notifié par écrit au Secrétaire général leur opposition à l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de trois mois, sauf dans les cas ci­après:
+
+- a) au cas où des amendements analogues apportés à d’autres accords internationaux relatifs au transport des marchandises dangereuses sont déjà entrés en vigueur ou entreront en vigueur à une date différente, le Secrétaire général peut décider, sur demande écrite du Secrétaire exécutif de la Commission économique pour l’Europe, que l’amendement entre en vigueur à l’expiration d’un délai différent de façon à permettre l’entrée en vigueur simultanée dudit amendement et de ceux qui seront apportés à ces autres accords ou, si cela n’est pas possible, l’entrée en vigueur la plus rapide dudit amendement après celle des amendements apportés aux autres accords; le délai ne pourra, toutefois, être inférieur à un mois;
+- b) le Comité d’administration pourra spécifier, lorsqu’il adopte un projet d’amendement, un délai d’une durée supérieure à trois mois pour l’entrée en vigueur de l’amendement au cas où il serait accepté.
+
+###### Art. 21 Demandes, communications et objections
+
+Le Secrétaire général de l’Organisation des Nations Unies informera toutes les Parties contractantes et tous les Etats visés au par. 1 de l’art. 10 du présent Accord de toute demande, communication ou objection faite en vertu des art. 19 et 20 ci‑dessus, de l’acceptation et de la date d’entrée en vigueur des amendements.
+
+###### Art. 22 Conférence de révision
+
+<sup>(1)</sup> Indépendamment de la procédure visée aux art. 19 et 20, une Partie contractante pourra, par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, demander la convocation d’une conférence à l’effet de réviser le présent Accord.
+
+Une conférence de révision, à laquelle seront invités toutes les Parties contractantes et tous les Etats visés au par. 1 de l’art. 10, sera convoquée par le Secrétaire exécutif de la Commission économique pour l’Europe si, dans un délai de six mois à compter de la date à laquelle le Secrétaire général de l’Organisation des Nations Unies aura communiqué la notification, un quart au moins des Parties contractantes lui signifient leur assentiment à la demande.
+
+<sup>(2)</sup> Indépendamment de la procédure visée aux art. 19 et 20, une conférence de révision à laquelle seront invités toutes les Parties contractantes et tous les Etats visés au par. 1 de l’art. 10 sera convoquée également par le Secrétaire exécutif de la Commission économique pour l’Europe dès notification écrite d’une requête à cet effet du Comité d’administration. Le Comité d’administration décidera s’il y a lieu de formuler une telle requête à la majorité de ses membres présents et votants dans le Comité.
+
+<sup>(3)</sup> Si une conférence est convoquée en application des dispositions des par. 1 ou 2 du présent article, le Secrétaire exécutif de la Commission économique pour l’Europe invitera les Parties contractantes à soumettre, dans un délai de trois mois, les propositions qu’elles voudraient voir examinées par la conférence.
+
+<sup>(4)</sup> Le Secrétaire exécutif de la Commission économique pour l’Europe fera tenir à toutes les Parties contractantes et à tous les Etats visés au par. 1 de l’art. 10 l’ordre du jour provisoire de la conférence et les textes de ces propositions six mois au moins avant la date d’ouverture de la conférence.
+
+###### Art. 23 Dépositaire
+
+Le Secrétaire général de l’Organisation des Nations Unies est le dépositaire du présent Accord.
+
+*En foi de quoi* les soussignés, à ce dûment autorisés, ont signé le présent Accord.
+
+Fait à Genève, le vingt-six mai deux mille, en un seul exemplaire, en langues allemande, anglaise, française et russe pour le texte de l’Accord proprement dit et en langue française pour le Règlement annexé, les quatre textes faisant également foi pour l’Accord proprement dit.
+
+Le Secrétaire général de l’Organisation des Nations Unies est invité à établir une traduction du Règlement annexé en langues anglaise et russe.
+
+Le Secrétaire général de la Commission centrale pour la navigation du Rhin est invité à établir une traduction du Règlement annexé en langue allemande.
+
 (Suivent les signatures)
 
-12
+Champ d’application le 12 juillet 2016
 
-0.747.208
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
-Champ d’application le 12 juillet 20165
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Allemagne*
-Autriche*
-Belgique*
-Bulgarie
-Croatie
-France*
-Hongrie
-Luxembourg*
-Moldova
-Pays-Bas*
-Pologne
-République tchèque
-Roumanie
-Russie
-Serbie
-Slovaquie
-Suisse*
-Ukraine*
-
-31 janvier
-9 novembre
-17 juin
-7 mars
-4 mars
-3 avril
-4 mai
-24 mai
-19 février
-30 avril
-25 juin
-21 septembre
-3 décembre
-10 octobre
-6 janvier
-20 octobre
-8 février
-28 janvier
-
-Entrée en vigueur
-
-2008
-2004 A
-2014 A
-2006
-2009
-2008
-2004 A
-2007
-2008
-2003
-2010 A
-2011
-2008 A
-2002 A
-2011 A
-2009
-2011 A
-2010 A
-
-29 février
-29 février
-17 juillet
-29 février
-4 avril
-3 mai
-29 février
-29 février
-19 mars
-29 février
-25 juillet
-21 octobre
-3 janvier
-29 février
-6 février
-20 novembre
-8 mars
-28 février
-
-2008
-2008
-2014
-2008
-2009
-2008
-2008
-2008
-2008
-2008
-2010
-2011
-2009
-2008
-2011
-2009
-2011
-2010
-
-* Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
-Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
-Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
-
-5
-
-RO 2011 1015, 2014 315, 2016 2775.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-13
-
-0.747.208
-
-Navigation
+| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Allemagne<sup>*</sup> | 31 janvier | 2008 | 29 février | 2008 |
+| Autriche<sup>*</sup> | 9 novembre | 2004 A | 29 février | 2008 |
+| Belgique<sup>*</sup> | 17 juin | 2014 A | 17 juillet | 2014 |
+| Bulgarie | 7 mars | 2006 | 29 février | 2008 |
+| Croatie | 4 mars | 2009 | 4 avril | 2009 |
+| France<sup>*</sup> | 3 avril | 2008 | 3 mai | 2008 |
+| Hongrie | 4 mai | 2004 A | 29 février | 2008 |
+| Luxembourg<sup>*</sup> | 24 mai | 2007 | 29 février | 2008 |
+| Moldova | 19 février | 2008 | 19 mars | 2008 |
+| Pays-Bas<sup>*</sup> | 30 avril | 2003 | 29 février | 2008 |
+| Pologne | 25 juin | 2010 A | 25 juillet | 2010 |
+| République tchèque | 21 septembre | 2011 | 21 octobre | 2011 |
+| Roumanie | 3 décembre | 2008 A | 3 janvier | 2009 |
+| Russie | 10 octobre | 2002 A | 29 février | 2008 |
+| Serbie | 6 janvier | 2011 A | 6 février | 2011 |
+| Slovaquie | 20 octobre | 2009 | 20 novembre | 2009 |
+| Suisse<sup>*</sup> | 8 février | 2011 A | 8 mars | 2011 |
+| Ukraine<sup>*</sup> | 28 janvier | 2010 A | 28 février | 2010 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations
-Suisse6
+
+**Suisse**[^5]
+
 Art. 14, par. 3, let. a
+
 La Suisse déclare que ledit accord n’est pas applicable:
-a.
 
-au Rhin en amont du pont routier de Rheinfelden;
-
-b.
-
-aux lacs de Constance, Léman, Majeur et de Lugano.
+- a. au Rhin en amont du pont routier de Rheinfelden;
+- b. aux lacs de Constance, Léman, Majeur et de Lugano.
 
 Art. 14, par. 3, let. b
-La Suisse déclare que l’application dudit accord sur le Rhin en aval du pont
-«Mittlere Rheinbrücke» à Bâle est subordonnée à l’accomplissement des procédures
-prévues par le statut de la Commission Centrale pour la Navigation du Rhin. Par
-conséquent, les dispositions de l’Accord et de ses annexes ainsi que les modifications ad hoc doivent être mises en oeuvre conformément à la Convention révisée
-pour la navigation du Rhin, signée à Mannheim le 17 octobre 1868, entre le GrandDuché de Bade, la Bavière, la France, le Grand-Duché de Hesse, les Pays-Bas et la
-Prusse7.
 
-6
-7
+La Suisse déclare que l’application dudit accord sur le Rhin en aval du pont «Mittlere Rheinbrücke» à Bâle est subordonnée à l’accomplissement des procédures prévues par le statut de la Commission Centrale pour la Navigation du Rhin. Par conséquent, les dispositions de l’Accord et de ses annexes ainsi que les modifications ad hoc doivent être mises en oeuvre conformément à la Convention révisée pour la navigation du Rhin, signée à Mannheim le 17 octobre 1868, entre le Grand-Duché de Bade, la Bavière, la France, le Grand-Duché de Hesse, les Pays-Bas et la Prusse[^6].
 
-14
-
-Art. 1 al. 3 de l’AF du 1er oct. 2010 (RO 2011 1013)
-RS 0.747.224.101
+[^1]: Art. 1 al. 1 de l’AF du 1er oct. 2010 (RO 2011 1013)
+[^2]: Le texte de ce R n’est pas publié au RO. Il a été modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012 7483), du 2 oct. 2014 (RO 2014 4709), du 7 oct. 2016 (RO 2016 3865) et du 15 oct. 2018 en application de l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2019 (RO 2018 5393). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations applicables du 19 août 2016 au 31 déc. 2019 (RO 2016 3097) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303). La Suisse, l’Allemagne, le Luxembourg et les Pays-Bas sont convenues de dérogations appliquables du 1er juin 2017 au 31 déc. 2018 (RO 2017 3537). Le texte du R peut être consulté gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen ou téléchargé sur le site www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Conventions internationales > Navigation > Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2019) ou www.ccr-zkr.org > Documents > Conventions, accords et Règlement intérieur > Autres conventions intéressant la CCNR > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) [2019]. Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne.
+[^3]: Voir note à l’art. 2 al. 1.
+[^4]: RS 0.747.207
+[^5]: Art. 1 al. 3 de l’AF du 1er oct. 2010 (RO 2011 1013)
+[^6]: RS 0.747.224.101
