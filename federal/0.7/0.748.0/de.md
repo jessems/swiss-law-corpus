@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2018-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20181108/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20181108-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 8. November 2018)
+(Stand am 18. Juni 2019)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -51,9 +51,9 @@ Hoheitsgebiet
 Für die Zwecke dieses Übereinkommens gelten als Hoheitsgebiet eines Staates die
 Landgebiete und angrenzenden Hoheitsgewässer, die unter der Staatshoheit, der
 Oberhoheit, dem Schutze oder der Mandatsverwaltung dieses Staates stehen.
-AS 1971 1305; BBl 1946 III 608
+BS 13 615; BBl 1946 III 608
 1
-Die vorliegende deutsche Übersetzung des Übereinkommens ersetzt diejenige in BS 13 615.
+Konsolidierte Version (AS 1971 1301).
 
 1
 
@@ -86,7 +86,7 @@ d)
 Die Vertragsstaaten verpflichten sich, beim Erlassen von Vorschriften für
 ihre Staatsluftfahrzeuge auf die Sicherheit des Verkehrs der Privatluftfahrzeuge gebührend Rücksicht zu nehmen.
 
-Art. 3bis2
+Art. 3bis 2
 
 2
 3
@@ -1476,7 +1476,7 @@ Registrierung neuer Vereinbarungen
 
 Vorbehaltlich der Bestimmungen des vorhergehenden Artikels kann jeder Vertragsstaat Vereinbarungen treffen, die nicht mit den Bestimmungen dieses Übereinkommens unvereinbar sind. Jede derartige Vereinbarung ist unverzüglich beim
 Rat zu registrieren, der sie so bald wie möglich zu veröffentlichen hat.
-Art. 83bis12
+Art. 83bis 12
 
 Übertragung bestimmter Funktionen und Aufgaben
 
@@ -1748,19 +1748,20 @@ Internationale Zivilluftfahrt. Übereink.
 0.748.0
 
 Anhänge16
-1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale Zivilluftfahrt sind in Kraft:
+1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale
+Zivilluftfahrt sind in Kraft:
 Anhang 1
 
 Lizenzierung von Luftfahrtpersonal
 
 Zwölfte Auflage, Juli 2018, anwendbar seit 8. November 2018
-Letzte Änderung: –
+Letzte Änderung: Nr. –
 Anhang 2
 
 Verkehrsregeln
 
 Zehnte Auflage, Juli 2005
-Letzte Änderung: Nr. 45, anwendbar seit 10. November 2016
+Letzte Änderung: Nr. 46, anwendbar seit 8. November 2018
 Anhang 3
 
 Meteorologische Dienste
@@ -1774,7 +1775,7 @@ Anhang 4
 Luftfahrtkarten
 
 Elfte Auflage, Juli 2009
-Letzte Änderung: Nr. 59, anwendbar seit 10. November 2016
+Letzte Änderung: Nr. 60, anwendbar seit 8. November 2018
 Anhang 5
 
 Masseinheiten zur Verwendung in der Luft- und Bodenoperationen
@@ -1788,13 +1789,13 @@ Betrieb von Luftfahrzeugen
 Teil I: Internationaler kommerzieller Lufttransport – Flugzeug
 Elfte Auflage, Juli 2018, anwendbar seit 8. November 2018
 Letzte Änderung: –
+Teil II: Internationale allgemeine Luftfahrt – Flugzeug
+Zehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
+Letzte Änderung: –
 
 16
 
-Die Anhänge sind in der AS nicht veröffentlicht (AS 2017 6503, 2018 5395). Die Texte
-dieser Anhänge und der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch,
-in französischer oder englischer Sprache publiziert oder können bei der ICAO (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999 RobertBourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig
-bezogen werden.
+Die Anhänge sind weder in der AS noch in der SR veröffentlicht (AS 2019 3433).
 
 31
 
@@ -1802,9 +1803,6 @@ bezogen werden.
 
 Luftfahrt
 
-Teil II: Internationale allgemeine Luftfahrt – Flugzeug
-Zehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
-Letzte Änderung: –
 Teil III: Internationale Flüge von Helikoptern
 Neunte Auflage, Juli 2018, anwendbar seit 8. November 2018
 Letzte Änderung: –
@@ -1835,29 +1833,29 @@ Siebte Auflage, Juli 2018, anwendbar seit 8. November 2018
 Letzte Änderung: –
 Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicherungsverfahren
 Siebte Auflage, Juli 2016, anwendbar seit 10. November 2016
-Letzte Änderung: –
+Letzte Änderung: Nr. 91, anwendbar seit 8. November 2018
 Volume III: Kommunikationssysteme (Teil 1 – Kommunikationssysteme digitaler
 Daten; Teil 2 – Sprachgestützte Kommunikationssysteme)
 Zweite Auflage, Juli 2007
 Letzte Änderung: Nr. 90, anwendbar seit 10. November 2016
 Volume IV: Überwachungs- und Antikollisionssysteme
 Fünfte Auflage, Juli 2014, anwendbar seit 13. November 2014
+Letzte Änderung: Nr. 90, anwendbar seit 8. November 2018
+Volume V: Anwendungsspektrum aeronautischer Frequenzen
+Dritte Auflage, Juli 2013, anwendbar seit 14. November 2013
 Letzte Änderung: –
 
 32
 
 Internationale Zivilluftfahrt. Übereink.
 
-0.748.0
-
-Volume V: Anwendungsspektrum aeronautischer Frequenzen
-Dritte Auflage, Juli 2013, anwendbar seit 14. November 2013
-Letzte Änderung: –
 Anhang 11
+
+0.748.0
 
 Luftverkehrsdienste (ATC, Luftraumüberwachung)
 
-Vierzehnte Auflage, Juli 2016, anwendbar seit 10. November 2016
+Fünfzehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
 Letzte Änderung: –
 Anhang 12
 
@@ -1876,16 +1874,16 @@ Anhang 14
 Flugplätze
 
 Volume I: Konzeption und technischer Betrieb von Flugplätzen
-Siebte Auflage, Juli 2016, anwendbar seit 10. November 2016
+Achte Auflage, Juli 2018, anwendbar seit 8. November 2018
 Letzte Änderung: –
 Volume II: Helikopterlandeplätze
 Vierte Auflage, Juli 2013
-Letzte Änderung: Nr. 7, anwendbar seit 10. November 2016
+Letzte Änderung: Nr. 8, anwendbar seit 8. November 2018
 Anhang 15
 
 Flugverkehrsinformationsdienste
 
-Fünfzehnte Auflage, Juli 2016, anwendbar seit 10. November 2016
+Sechszehnte Auflage, Juli 2018, anwendbar seit 8. November 2018
 Letzte Änderung: –
 Anhang 16
 
@@ -1897,6 +1895,9 @@ Letzte Änderung: –
 Volume II: Triebwerk-Emissionen
 Vierte Auflage, Juli 2017, anwendbar seit 1. Januar 2018
 Letzte Änderung: –
+Volume III: CO2-Emissionen der Flugzeugen
+Erste Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Letzte Änderung: –
 
 33
 
@@ -1904,15 +1905,15 @@ Letzte Änderung: –
 
 Luftfahrt
 
-Volume III: CO2-Emissionen der Flugzeugen
-Erste Auflage, Juli 2017, anwendbar seit 1. Januar 2018
+Volume IV: CORSIA
+Erste Auflage, Oktober 2018, anwendbar seit 1. Januar 2019
 Letzte Änderung: –
 Anhang 17
 
 Luftsicherheit
 
 Zehnte Auflage, April 2017, anwendbar seit 3. August 2017
-Letzte Änderung: –
+Letzte Änderung: Nr. 16, anwendbar seit 16. November 2018
 Anhang 18
 
 Lufttransport gefährlicher Güter
@@ -1930,15 +1931,19 @@ Bundesrechts veröffentlicht und werden nicht in die Landessprachen übersetzt. 
 Ausnahme bildet das Französische, welches eine offizielle Sprache der Internationalen Zivilluftfahrtorganisation (ICAO) ist.
 3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL)
 publiziert. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation
-(ICAO) kostenpflichtig bezogen werden.
+(ICAO)17 kostenpflichtig bezogen werden.
+
+17
 
 34
+
+www.bazl.admin.ch
 
 0.748.0
 
 Internationale Zivilluftfahrt. Übereink.
 
-Geltungsbereich am 12. August 201417
+Geltungsbereich am 18. Juni 201918
 Vertragsstaaten
 
 Ratifikation
@@ -1978,7 +1983,7 @@ Burkina Faso
 Burundi
 Chile
 China*
-Hong-Kong a *
+Hongkong a *
 Macau b *
 Cook-Inseln
 Costa Rica
@@ -2133,11 +2138,12 @@ Deutschland
 8. Juni
 1956
 
-17
+18
 
 AS 1971 1305, 1973 1616, 1975 1552, 1976 496, 1977 1299, 1978 190, 1980 418,
-1981 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647 und
-2014 2613. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1981 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647,
+2014 2613, 2019 2371. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 35
 
@@ -2152,12 +2158,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
 Eritrea
 Estland
+Eswatini
 Fidschi
 Finnland
 Frankreich
@@ -2195,9 +2203,9 @@ Kenia
 Kirgisistan
 Kiribati
 Kolumbien
-Komoren
-Kongo (Brazzaville)
 
+14. März
+2019 B
 25. Januar
 1946
 30. Juni
@@ -2209,6 +2217,8 @@ Kongo (Brazzaville)
 17. September 1993 B
 24. Januar
 1992 B
+14. Februar
+1973 B
 5. März
 1973 B
 30. März
@@ -2280,11 +2290,9 @@ Kongo (Brazzaville)
 1981 B
 31. Oktober
 1947
-15. Januar
-1985 B
-26. April
-1962 B
 
+13. April
+2019
 4. April
 1947
 30. Juli
@@ -2296,6 +2304,8 @@ Kongo (Brazzaville)
 1993
 23. Februar
 1992
+16. März
+1973
 4. April
 1973
 29. April
@@ -2365,10 +2375,6 @@ Kongo (Brazzaville)
 14. Mai
 1981
 30. November 1947
-14. Februar
-1985
-26. Mai
-1962
 
 36
 
@@ -2383,6 +2389,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
@@ -2407,7 +2415,6 @@ Marokko
 Marshallinseln
 Mauretanien
 Mauritius
-Mazedonien
 Mexiko
 Mikronesien
 Moldau
@@ -2427,8 +2434,11 @@ Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
-Niger
 
+15. Januar
+1985 B
+26. April
+1962 B
 27. Juli
 1961 B
 16. August
@@ -2473,7 +2483,6 @@ Niger
 1962 B
 30. Januar
 1970 B
-10. Dezember 1992 B
 25. Juni
 1946
 27. September 1988 B
@@ -2504,6 +2513,10 @@ Niger
 1. Oktober
 2010
 
+14. Februar
+1985
+26. Mai
+1962
 26. August
 1961
 15. September 1977
@@ -2548,8 +2561,6 @@ Niger
 1962
 1. März
 1970
-9. Januar
-1993
 4. April
 1947
 27. Oktober
@@ -2584,19 +2595,15 @@ Niger
 
 1. Oktober
 1. Oktober
-29. Mai
 
 1. Oktober
 1. Oktober
-28. Juni
 
 2010
 2010
-1961 B
 
 2010
 2010
-1961
 37
 
 0.748.0
@@ -2610,7 +2617,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niger
 Nigeria
+Nordmazedonien
 Norwegen
 Oman
 Österreich
@@ -2652,11 +2661,12 @@ Südafrika
 Sudan
 Südsudan
 Suriname
-Swasiland
 Syrien
-Tadschikistan
 
+29. Mai
+1961 B
 14. November 1960 B
+10. Dezember 1992 B
 5. Mai
 1947
 24. Januar
@@ -2730,12 +2740,13 @@ Tadschikistan
 2011 B
 5. März
 1976 B
-14. Februar
-1973 B
 21. Dezember 1949
-3. September 1993 B
 
+28. Juni
+1961
 14. Dezember 1960
+9. Januar
+1993
 4. Juni
 1947
 23. Februar
@@ -2807,12 +2818,8 @@ Tadschikistan
 10. November 2011
 4. April
 1976
-16. März
-1973
 20. Januar
 1950
-3. Oktober
-1993
 
 38
 
@@ -2827,6 +2834,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tadschikistan
 Tansania
 Thailand
 Timor-Leste
@@ -2838,6 +2846,7 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -2852,6 +2861,7 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+3. September 1993 B
 23. April
 1962 B
 4. April
@@ -2871,6 +2881,8 @@ Zypern
 20. Dezember 1945
 15. März
 1993 B
+19. Oktober
+2017 B
 10. April
 1967 B
 10. August
@@ -2897,6 +2909,8 @@ Zypern
 17. Januar
 1961 B
 
+3. Oktober
+1993
 23. Mai
 1962
 4. Mai
@@ -2916,6 +2930,7 @@ Zypern
 1947
 14. April
 1993
+18. November 2017
 10. Mai
 1967
 9. September 1992
@@ -2942,13 +2957,14 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für dieses Übereink.: www.state.gov/s/l/c9841.htm eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+jener der Schweiz. Die englischen Texte können auf der Internetseite der
+Vereinigten Staaten: www.state.gov > Policy Issues > Treaties and International Agreements > Offices of Treaty Affairs > Agreement Texts eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit
-zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
-1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli
-1997 auch in der SAR Hongkong anwendbar.
+zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
 b 1. März 1947: Inkrafttreten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999 ist
 das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
 
@@ -2964,10 +2980,10 @@ Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die Schweiz
 die folgende Erklärung ab:
 Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerischen Behörden mit den Behörden des Fürstentums Liechtenstein vereinbart haben,
 dass das Abkommen ebenfalls auf das Fürstentum Liechtenstein Anwendung findet,
-solange der Vertrag vom 29. März 192318 über den Anschluss des Fürstentums
+solange der Vertrag vom 29. März 192319 über den Anschluss des Fürstentums
 Liechtenstein an das schweizerische Zollgebiet in Kraft steht.
 
-18
+19
 
 40
 
