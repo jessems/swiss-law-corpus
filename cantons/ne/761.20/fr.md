@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/56086/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/56088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des bateaux (LTVRB)1)
 
 Etat au
 er
-1 janvier 2018
+1 janvier 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -661,7 +661,7 @@ CO2 (g/km)
 
 01. Voiture de tourisme
 
-205.00 Valeur négative = 0
+220.00 Valeur négative = 0
 
 Age du
 véhicule
@@ -792,13 +792,11 @@ Aucun
 
 er
 
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 janvier 2018, A du 22
 er
-
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014, modifié
+décembre 2017 (FO 2017 N° 52) avec effet au 1 janvier 2018 et A du 14 novembre 2018
 er
-par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 janvier 2018 et A du 22
-er
-décembre 2017 (FO 2017 N° 52) avec effet au 1 janvier 2018
+(FO 2018 N° 46) avec effet au 1 janvier 2019
 
 761.20
 50. Machine de travail
