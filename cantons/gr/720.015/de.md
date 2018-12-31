@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/43141/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/43143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zur Steuergesetzgebung
 (ABzStG)
-Vom 27. November 2007 (Stand 1. Januar 2018)
+Vom 27. November 2007 (Stand 1. Januar 2019)
 
 Gestützt auf Art. 182 Abs. 4 des Bundesgesetzes über die direkte Bundessteuer vom
 14. Dezember 1990 (DBG)1) sowie Art. 72 Abs. 3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember
@@ -24,21 +24,12 @@ Verordnung zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen
 vom 2. Oktober 19965) sowie Art. 45 Abs. 1 der Verfassung des Kantons Graubünden vom 18. Mai 2003 / 14. September 20036)
 von der Regierung erlassen am 27. November 2007
 
-1. Die Steuern der natürlichen Personen
-1.1. STEUERPFLICHT
-Art. 1
-1. Steuerfaktoren des Kindes (Art. 10 Abs. 6 StG)
-1
-Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge werden die
-Steuerfaktoren des Kindes im Sinne von Artikel 10 Absatz 5 StG7) dem Elternteil zugerechnet, welchem die Entlastung gemäss Artikel 39 Absatz 3 StG gewährt wird.
-
 1)
 2)
 3)
 4)
 5)
 6)
-7)
 
 SR 642.11
 SR 642.14
@@ -46,23 +37,34 @@ SR 642.21
 SR 672.201
 SR 672.933.61
 BR 110.100
-BR 720.000
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 720.015
-Art. 2
-2. Personengemeinschaften
+1. Die Steuern der natürlichen Personen
+1.1. STEUERPFLICHT
+Art. 1
+1. Steuerfaktoren des Kindes (Art. 10 Abs. 6 StG)
 1
-Personengemeinschaften ohne juristische Persönlichkeit, die nach Artikel 11 Absatz 2 StG1) als Ganzes besteuert werden, sind am Orte des Sitzes, der tatsächlichen
+Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge werden die
+Steuerfaktoren des Kindes im Sinne von Artikel 10 Absatz 5 StG1) dem Elternteil zugerechnet, welchem die Entlastung gemäss Artikel 39 Absatz 3 StG gewährt wird.
+Art. 1a *
+2. Maklerprovisionen (Art. 7 Abs. 1 lit. d StG)
+1
+Die Vermittlung von im Kanton gelegenen Grundstücken führt zu einer beschränkten Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit, wenn die vermittelnde natürliche Person keinen steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+hat.
+Art. 2
+3. Personengemeinschaften *
+1
+Personengemeinschaften ohne juristische Persönlichkeit, die nach Artikel 11 Absatz 2 StG2) als Ganzes besteuert werden, sind am Orte des Sitzes, der tatsächlichen
 Verwaltung oder des letzten Wohnsitzes des Erblassers steuerpflichtig.
 Art. 2a *
 Besteuerung nach dem Aufwand (Art. 15 Abs. 1 lit. a StG)
 1
 Der Mindestbetrag gemäss Artikel 15 Absatz 1 Litera a StG entspricht jenem von
-Artikel 14 Absatz 3 Litera a DBG2).
+Artikel 14 Absatz 3 Litera a DBG3).
 
 1.2. EINKOMMENSSTEUER
 Art. 3
@@ -77,6 +79,19 @@ Abschreibungen.
 Wurde der Einkommenssteuerwert früher im Zuge einer Sanierung herabgesetzt,
 kann er für die Berechnung des Kapitalgewinnes in dem Umfange erhöht werden,
 als der frühere Sanierungsverlust vom Steuerpflichtigen getragen wurde.
+
+1)
+2)
+3)
+
+2
+
+BR 720.000
+BR 720.000
+SR 642.11 Die Bestimmung von Art. 14 DBG tritt per 1. Januar 2016 in Kraft; vgl. BBl
+2012 8251
+
+720.015
 Art. 4 *
 
 …
@@ -101,18 +116,7 @@ b) Berechtigte Personen
 1
 Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen gewährt werden,
 die ungewollt über eine zu grosse Liegenschaft verfügen.
-1)
-2)
-
 2
-
-BR 720.000
-SR 642.11 Die Bestimmung von Art. 14 DBG tritt per 1. Januar 2016 in Kraft; vgl. BBl
-2012 8251
-
-720.015
-2
-
 Wer eine Liegenschaft mit einer Vielzahl von Zimmern erwirbt und diese allein
 oder mit seinem Partner bewohnt, kann den Unternutzungsabzug nicht beanspruchen.
 3
@@ -136,7 +140,11 @@ Der Unternutzungsabzug ist auf dem Mietwert der Wohnräume ohne Garage zu berech
 3
 Der Unternutzungsabzug kann nur gewährt werden, wenn der Eigenmietwert effektiv besteuert wird. Wird der Eigenmietwert durch den Abzug von Schuldzinsen und
 Unterhaltskosten neutralisiert, kann ein Unternutzungsabzug nicht beansprucht werden.
+3
+
+720.015
 4
+
 In der Regel soll der Unternutzungsabzug nach der folgenden Formel berechnet
 werden:
 Abzug = (Mietwert ohne Garage x Anzahl nicht genutzter Räume) / (Anzahl Zimmer
@@ -154,10 +162,6 @@ Art. 10 *
 3. Reduktion Eigenmietwert (Art. 22 Abs. 4 StG)
 1
 Bei einem steuerbaren Vermögen von weniger als 600 000 Franken darf der steuerbare Eigenmietwert höchstens 30 Prozent der Bareinkünfte betragen.
-
-3
-
-720.015
 Art. 10a *
 
 4. Mehrkosten für Verpflegung und Unterkunft (Art. 31 Abs. 1 lit. b
@@ -181,8 +185,35 @@ b)
 Als notwendige Mehrkosten für die auswärtige Unterkunft können die ortsüblichen
 Auslagen für ein Zimmer abgezogen werden. Der Abzug beträgt maximal 9600
 Franken pro Jahr.
+
+4
+
+720.015
+Art. 10b *
+5. Geldspiele (Art. 30 Abs. 1 lit. m und n, Art. 36 Abs. 1 lit. n StG)
+1
+Steuerfrei sind:
+a)
+die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die
+nach dem Bundesgesetz über Geldspiele (Geldspielgesetz, BGS) vom 29. September 20171) zugelassen sind, sofern diese Gewinne nicht aus selbständiger
+Erwerbstätigkeit stammen;
+b)
+die einzelnen Gewinne bis zu einem Betrag von 1 Million Franken aus der
+Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der
+Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+c)
+die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+d)
+die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem
+nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten
+wird.
+2
+Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach
+Absatz 1 steuerfrei sind, werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an
+Spielbankenspielen nach Absatz 1 Buchstabe b werden die vom Online-Spielerkonto
+abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken abgezogen.
 Art. 11
-5. Sitzungsgelder (Art. 31 Abs. 2 StG) *
+6. Sitzungsgelder (Art. 31 Abs. 2 StG) *
 1
 Für nebenamtliche Tätigkeiten im Interesse der Öffentlichkeit gilt ab der Steuerperiode 2008 folgende Regelung:
 a)
@@ -191,19 +222,24 @@ b)
 Für darüber hinausgehende Beträge gelten 50 Prozent, höchstens aber 1000
 Franken als pauschale Gewinnungskosten. Höhere effektive Gewinnungskosten sind insgesamt nachzuweisen.
 Art. 11a *
-6. Abschreibungen und Rückstellungen
+7. Abschreibungen und Rückstellungen *
 1
 Die Abschreibungen gemäss Artikel 32 Absatz 1 Litera a beziehungsweise Artikel 81 Absatz 1 Litera b StG und die Rückstellungen gemäss Artikel 32 Absatz 1 Litera b beziehungsweise Artikel 81 Absatz 1 Litera c StG werden in den Anhängen
 dieses Erlasses geregelt.
-
-4
-
-720.015
 Art. 12
 
-7. Rücklagen für Forschungs- und Entwicklungskosten
+1)
+
+8. Rücklagen für Forschungs- und Entwicklungskosten
 a) Grundsatz *
+
+SR 935.51
+
+5
+
+720.015
 1
+
 Rücklagen für Forschung und Entwicklung im Sinne von Artikel 32 Absatz 1 Litera c beziehungsweise Artikel 81 Absatz 1 Litera d StG1) können nur bezogen auf
 konkrete Projekte oder Produkte gebildet werden. Die Unternehmung hat zu belegen, dass die entsprechenden Ausgaben in einem Zeitraum von rund fünf Jahren anfallen werden.
 Art. 13
@@ -220,7 +256,7 @@ Zeitraumes keine Aufwendungen für Forschung und Entwicklung getätigt werden.
 Forschungs- und Entwicklungskosten für Produkte oder Projekte, für die eine Rücklage gebildet wurde, sind zulasten der Rücklage zu verbuchen und dürfen nicht
 dem Aufwand belastet werden.
 Art. 15
-8. Ersatzbeschaffungen *
+9. Ersatzbeschaffungen *
 1
 Die zweijährige Frist für die Abschreibung auf dem Ersatzobjekt im Sinne von Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG2) kann auf begründetes
 Gesuch hin um ein weiteres Jahr erstreckt werden. Die Veranlagungsbehörde hat
@@ -230,7 +266,7 @@ Gesuche, denen nicht entsprochen wird, hemmen den Lauf der zweijährigen Frist
 nach Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG nicht.
 Art. 16
 
-9. Liegenschaftenunterhalt (Art. 35 Abs. 2 StG)
+10. Liegenschaftenunterhalt (Art. 35 Abs. 2 StG)
 a) Pauschalabzug *
 1
 Für den Abzug von Verwaltungs- und Unterhaltskosten von überbauten Privatliegenschaften beträgt der Pauschalabzug:
@@ -239,28 +275,27 @@ a)
 das Gebäude bis 10 Jahre alt ist oder
 b)
 20 Prozent des Bruttomietertrages beziehungsweise Eigenmietwertes für ältere Gebäude.
-
-1)
-2)
-
-BR 720.000
-BR 720.000
-
-5
-
-720.015
 Art. 17
 b) Unternutzung
 1
 Bei Unternutzung ist die Unterhaltspauschale von dem um den Unternutzungsabzug gekürzten Eigenmietwert zu berechnen.
+1)
+2)
+
+6
+
+BR 720.000
+BR 720.000
+
+720.015
 Art. 18 *
-10. Kinderabzug: Konkubinat (Art. 38 Abs. 1 lit. d StG) *
+11. Kinderabzug: Konkubinat (Art. 38 Abs. 1 lit. d StG) *
 1
 In Konkubinatsverhältnissen mit gemeinsamen Kindern wird vermutet, dass der
 Konkubinatspartner mit dem höheren Reineinkommen den Unterhalt der Kinder zur
 Hauptsache bestreitet.
 Art. 19
-11. Verheiratetentarif *
+12. Verheiratetentarif *
 1
 Lebt das Kind abwechslungsweise im Haushalt der Mutter beziehungsweise des
 Vaters und kann kein Elternteil Kinderalimente in Abzug bringen, wird die Entlastung im Sinne von Artikel 39 Absatz 3 StG1) in der Regel dem Elternteil mit dem höheren Reineinkommen gewährt. *
@@ -279,15 +314,6 @@ Anwendung. Andernfalls gilt das Entgelt als Erwerbspreis.
 3
 Der Besitzesdauerabzug bemisst sich nach der mittleren Eigentumsdauer unter Berücksichtigung der Anlagewerte.
 
-1)
-2)
-
-6
-
-BR 720.000
-BR 720.000
-
-720.015
 1.4. ZEITLICHE BEMESSUNG
 Art. 22
 
@@ -301,6 +327,15 @@ Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf zwölf Monate
 umgerechnet werden.
 2
 Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
+1)
+2)
+
+BR 720.000
+BR 720.000
+
+7
+
+720.015
 Art. 23
 2. Verschiebung des Geschäftsabschlusses
 1
@@ -308,8 +343,13 @@ Der Zeitpunkt des Geschäftsabschlusses darf nicht aus überwiegend steuerlichen
 Gründen verschoben werden.
 
 2. Die Steuern der juristischen Personen
+Art. 23a *
+1. Maklerprovisionen (Art. 75 Abs. 1 lit. e StG)
+1
+Die Vermittlung von im Kanton gelegenen Grundstücken führt zu einer beschränkten Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit, wenn sich der Sitz und
+die tatsächliche Verwaltung der vermittelnden juristischen Person im Ausland befinden.
 Art. 24
-1. Gesellschaften mit Passiveinkünften *
+2. Gesellschaften mit Passiveinkünften *
 1
 Als Passiveinkünfte im Sinne von Artikel 87 Absatz 3 StG1) gelten insbesondere
 Kapitalerträge, Lizenz- und Patentabgaben, Pachtzinsen sowie Prämien aus Rückversicherung.
@@ -317,15 +357,8 @@ Kapitalerträge, Lizenz- und Patentabgaben, Pachtzinsen sowie Prämien aus Rück
 Die Quote der Auslanderträge wird nach dem Umfang und der Bedeutung der Ver waltungstätigkeit in der Schweiz von der Steuerverwaltung bestimmt.
 Art. 24a *
 
-1)
-
 …
 
-BR 720.000
-
-7
-
-720.015
 3. Quellensteuern (Art. 105e StG)
 3.1. ARBEITNEHMERINNEN UND ARBEITNEHMER *
 Art. 25
@@ -343,7 +376,15 @@ d)
 Tarifcode D:
 1.
 Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte;
+1)
+
+8
+
+BR 720.000
+
+720.015
 2.
+
 Personen, die vom Versicherer Ersatzeinkünfte nach Artikel 27 beziehen, für diese Einkünfte;
 e)
 Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach den
@@ -371,17 +412,7 @@ die Voraussetzungen für den Tarifcode B erfüllen;
 j)
 Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche
 die Voraussetzungen für den Tarifcode C erfüllen;
-1)
-2)
-
-8
-
-SR 0.642.045.43
-SR 0.672.913.62
-
-720.015
 k)
-
 Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche
 die Voraussetzungen für den Tarifcode D erfüllen;
 l)
@@ -397,6 +428,16 @@ wobei die Kantonale Steuerverwaltung das Ehegatteneinkommen plafoniert. *
 Auf Gesuch von Steuerpflichtigen mit dem Tarifcode A, B, C, F oder H, die Unter haltsbeiträge leisten, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife dem Schuldner der steuerbaren Leistung gestatten, Kinderabzüge bis maximal zur Höhe der Unterhaltsbeiträge zu gewähren. Im
 Folgejahr wird die effektive Steuerschuld im Rahmen einer Tarifkorrektur von
 Amtes wegen ermittelt. *
+
+1)
+2)
+
+SR 0.642.045.43
+SR 0.672.913.62
+
+9
+
+720.015
 Art. 26
 2. Ermittlung des Steuerabzuges
 1
@@ -413,10 +454,6 @@ nicht erreicht, ist der Stundenansatz für die betreffenden Zahltagsperioden in 
 Bei Akkordlohn wird der Steuersatz in der Regel auf der Grundlage des Durchschnittsverdienstes des Steuerpflichtigen oder aber aufgrund des 180fachen branchenüblichen Stundenansatzes ermittelt.
 5
 Bei Ersatzeinkünften, welche vom Arbeitgeber direkt an den Steuerpflichtigen ausbezahlt werden, sind zur Bestimmung des Steuerabzuges die rückwirkend ausbezahlten Einkünfte auf die entsprechenden Monate aufzuteilen.
-
-9
-
-720.015
 Art. 27
 3. Nebenerwerbstarif
 1
@@ -441,6 +478,10 @@ Art. 28
 Eine nachträgliche ordentliche Veranlagung im Sinne von Artikel 105a StG wird
 durchgeführt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120 000 Franken
 übersteigen.
+
+10
+
+720.015
 Art. 29
 2. Wechsel zwischen Quellensteuer und ordentlicher Veranlagung *
 1
@@ -458,10 +499,6 @@ Art. 30
 1
 Erhält der Steuerpflichtige die Vergütungen von einem Leistungsschuldner im Ausland, und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung
 in der Schweiz getragen, so wird er im ordentlichen Verfahren veranlagt.
-
-10
-
-720.015
 Art. 31
 4. Tarifkorrektur *
 1
@@ -477,6 +514,9 @@ Keine Tarifkorrektur wird vorgenommen für Steuerpflichtige mit einer nachträgl
 4
 Für das Verfahren gilt im Übrigen Artikel 42 sinngemäss. *
 
+11
+
+720.015
 3.3. NATÜRLICHE UND JURISTISCHE PERSONEN OHNE
 STEUERRECHTLICHEN WOHNSITZ ODER AUFENTHALT IN
 DER SCHWEIZ *
@@ -496,10 +536,6 @@ Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder nur schwe
 zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Bruttoeinkommen pro Kopf berechnet.
 2
 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent der Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
-
-11
-
-720.015
 Art. 35
 4. Renten
 1
@@ -519,6 +555,14 @@ stellt und
 b)
 dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung
 Kenntnis hat.
+
+1)
+
+12
+
+BR 720.000
+
+720.015
 Art. 37
 6. Bezugsminima
 1
@@ -542,24 +586,14 @@ Art. 39
 2. Leistungen an Dritte
 1
 Der Quellensteuer unterliegen auch Leistungen, die nicht dem Steuerpflichtigen,
-sondern einer Drittperson zufliessen (Artikel 8 Absatz 2 StG)2).
-
-1)
-2)
-
-12
-
-BR 720.000
-BR 720.000
-
-720.015
+sondern einer Drittperson zufliessen (Artikel 8 Absatz 2 StG)1).
 Art. 40 *
 
 3. Verfahren
 a) Allgemeine Verfahrenspflichten
 1
 Der Steuerpflichtige und der Schuldner der steuerbaren Leistung müssen der
-Kantonalen Steuerverwaltung auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse Auskunft erteilen. Die Artikel 104 sowie Artikel 127 -132 StG3) gelten sinngemäss.
+Kantonalen Steuerverwaltung auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse Auskunft erteilen. Die Artikel 104 sowie Artikel 127 -132 StG2) gelten sinngemäss.
 Art. 41
 b) Besondere Verfahrenspflichten des Schuldners
 1
@@ -575,7 +609,17 @@ c) * …
 Dem Schuldner der steuerbaren Leistung obliegt die Prüfung, ob der Tarif mit oder
 ohne Kirchensteuer anwendbar ist. Weist sich der Steuerpflichtige in dieser Hinsicht
 nicht zuverlässig über seine persönlichen Verhältnisse aus, gelangt der Tarif mit Kirchensteuer zur Anwendung.
+1)
+2)
+
+BR 720.000
+BR 720.000
+
+13
+
+720.015
 3
+
 Die Abrechnung der Quellensteuer ist durch den Schuldner der steuerbaren Leistung quartalsweise vorzunehmen. Die Kantonale Steuerverwaltung kann auf Antrag
 des Schuldners der steuerbaren Leistung in Ausnahmefällen halbjährliche Abrechnungsperioden gewähren. Die Abrechnungen müssen innert eines Monats nach Ablauf der Abrechnungsperiode eingehen. Die elektronische Übermittlung der Abrechnungen erfolgt monatlich. *
 4
@@ -589,14 +633,6 @@ Sind der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem
 Steuerabzug nicht einverstanden, so können sie bis Ende März des auf die Fälligkeit
 der Leistung folgenden Kalenderjahres von der Kantonalen Steuerverwaltung eine
 Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
-
-3)
-
-BR 720.000
-
-13
-
-720.015
 Art. 43
 d) Nachforderung und Rückerstattung
 1
@@ -620,12 +656,21 @@ Art. 45
 Die Steuerverwaltung prüft die Abrechnung und erlässt eine Rechnung beziehungsweise bei Abweichungen zur Abrechnung eine Verfügung und Rechnung. *
 2
 Die Zahlungsfrist beträgt 30 Tage seit Rechnungstellung. *
+1)
+
+14
+
+BR 720.000
+
+720.015
 3
+
 Innert 60 Tagen nach Ende der Abrechnungsperiode ergeht eine Rechnung. *
-4
 Für verspätete Zahlungen ist ein Verzugszins gemäss Artikel 153 StG geschuldet. *
 5
 …*
+4
+
 Art. 45a *
 5. Vereinfachtes Abrechnungsverfahren (Art. 99a StG) *
 1
@@ -644,14 +689,6 @@ Art. 45b *
 1
 Für Quellensteuerpflichtige gemäss Tarif A - C und F - P erfolgt die Zuweisung an
 die Kirchen nach Massgabe der Kirchenzugehörigkeit des Quellensteuerpflichtigen.
-
-1)
-
-14
-
-BR 720.000
-
-720.015
 Art. 46
 7. Weisungen *
 1
@@ -670,6 +707,9 @@ Stellung der Ehegatten (Art. 123a Abs. 2 StG)
 Die Frist zur Unterzeichnung der Steuererklärung durch den zweiten Ehegatten
 wird grundsätzlich durch Publikation im Kantonsamtsblatt und lediglich in besonderen Fällen mittels schriftlicher Aufforderung an den betroffenen Ehegatten einge räumt.
 
+15
+
+720.015
 4.2. VERANLAGUNGSVERFAHREN
 Art. 48
 
@@ -693,11 +733,7 @@ Die erste Rate der Einkommens- und Vermögenssteuer für das jeweilige Steuerjah
 ist Ende Februar des dem Steuerjahr folgenden Jahres zu bezahlen.
 2
 Die zweite Rate der Einkommens- und Vermögenssteuer für das jeweilige Steuerjahr ist Ende April des dem Steuerjahr folgenden Jahres zu bezahlen.
-15
-
-720.015
 3
-
 Mittlerer Verfall der Einkommens- und Vermögenssteuer des jeweiligen Steuerjahres ist der 31. März des dem Steuerjahr folgenden Jahres.
 4
 Die Steuerverwaltung kann bei tiefen Beträgen darauf verzichten, eine provisorische Steuerrechnung zu stellen.
@@ -721,6 +757,9 @@ StG) *
 Die Gebühr für die zweite Mahnung beträgt 30 Franken.
 2
 Die Betreibungsgebühr beträgt 100 Franken. *
+16
+
+720.015
 Art. 51
 5. Nullveranlagung (Art. 156a StG) *
 1
@@ -734,15 +773,6 @@ Differenz zwischen dem Steuerwert von Liegenschaften und deren Verkehrswert gem�
 3
 Mit dem Antrag gemäss Absatz 1 verzichtet der Steuerpflichtige auf die Geltendmachung seines Verrechnungssteueranspruchs.
 
-1)
-2)
-
-16
-
-SR 831.30
-BR 546.250
-
-720.015
 4.4. BEHÖRDEN
 Art. 52
 Kantonale Steuerverwaltung (Art. 104 Abs. 4 DBG) *
@@ -767,6 +797,18 @@ das Steuerregister nach den Weisungen der kantonalen Steuerverwaltung zu
 erstellen;
 c) * die Steuerakten nach den Weisungen der kantonalen Steuerverwaltung aufzubewahren;
 d) * einzelne Steuererklärungsformulare zu versenden.
+
+1)
+2)
+3)
+
+SR 831.30
+BR 546.250
+SR 642.11
+
+17
+
+720.015
 Art. 54
 2. Mindestanforderungen für die Veranlagung (Art. 170 Abs. 1 StG)
 1
@@ -784,14 +826,6 @@ Kantonalen Steuerverwaltung bis Ende April des laufenden Jahres für das nächst
 Jahr schriftlich eingereicht werden. *
 2
 Die Steuerverwaltung kann in fachlich begründeten Fällen eine höhere Quote bewilligen, wenn die Arbeitsabläufe dadurch nicht erschwert werden.
-
-3)
-
-SR 642.11
-
-17
-
-720.015
 Art. 56
 4. Mitarbeit bei der Veranlagung (Art. 170 Abs. 1 StG)
 1
@@ -821,7 +855,11 @@ Die mitveranlagenden Gemeinden sind verpflichtet, alle Daten sämtlicher in der
 Gemeinde eingehender Steuererklärungen vorzuerfassen. Nicht mitveranlagende
 Gemeinden können die Vorerfassung übernehmen, wenn sie an das elektronische
 Veranlagungssystem (EVA) angeschlossen sind. *
+18
+
+720.015
 2
+
 Für die manuelle Vorerfassung erhält die Gemeinde sieben Franken pro Fall. Die
 Entschädigung wird nicht zusätzlich zur Veranlagungsentschädigung ausgerichtet.
 3
@@ -843,12 +881,7 @@ e)
 2
 Die prozentuale Quote ist zu berechnen vom Total der Steuerpflichtigen abzüglich
 der Selbständigerwerbenden.
-
-18
-
-720.015
 3
-
 Übersteigen die nach Absatz 1 auszurichtenden Entschädigungen den nach Artikel 171 Absatz 1 StG1) zur Verfügung stehenden Betrag, sind die Ansätze nach Absatz 1 prozentual zu kürzen.
 4
 Die Kantonale Steuerverwaltung kann eine Kürzung der Entschädigung vornehmen, wenn die veranlagende Person nicht über die geforderte Aus- und Weiterbildung im Steuerrecht verfügt oder die Arbeitsqualität nicht den verlangten Anforderungen entspricht. *
@@ -872,6 +905,13 @@ Für die Veranlagung der nach dem Aufwand besteuerten natürlichen Personen beza
 Für das Scannen und die elektronische Archivierung der Steuerakten durch die
 kantonale Steuerverwaltung entrichten die Gemeinden eine Entschädigung von
 2 Franken pro Steuerpflichtigen. *
+1)
+
+BR 720.000
+
+19
+
+720.015
 Art. 61
 2. Grundstückgewinnsteuer (Art. 30 Abs. 1 GKStG)
 1
@@ -880,17 +920,7 @@ und den Bezug der Grundstückgewinnsteuer mit einer Fallpauschale von 90 Franken
 2
 Die Fallpauschale ist auch bei einer Nullveranlagung und bei einer Ersatzbeschaffung zu bezahlen.
 3
-Eine Nachforderung im Sinne von Artikel 52 Absatz 2 StG2) löst keine Entschädigung aus.
-
-1)
-2)
-
-BR 720.000
-BR 720.000
-
-19
-
-720.015
+Eine Nachforderung im Sinne von Artikel 52 Absatz 2 StG1) löst keine Entschädigung aus.
 Art. 61a *
 3. Quellensteuer (Art. 165a Abs. 1 lit. f StG)
 1
@@ -908,7 +938,7 @@ der Gewinn- und Kapitalsteuer für die Gemeinden sowie der Kultussteuer eine Geb
 
 5. Verrechnungssteuer, pauschale Steueranrechnung,
 Rückerstattung und Verrechnung des zusätzlichen
-Steuerrückbehalts USA1)
+Steuerrückbehalts USA2)
 Art. 62
 
 1. Rückerstattung
@@ -920,25 +950,30 @@ Art. 63
 b) Entscheid
 1
 Die kantonale Steuerverwaltung prüft die bei ihr eingegangenen Rückerstattungsanträge, untersucht den Sachverhalt, trifft alle zur richtigen Ermittlung des Rückerstattungsanspruchs erforderlichen Massnahmen und fällt einen Entscheid.
+
+1)
+2)
+
+20
+
+BR 720.000
+Vgl. Art. 73 Abs. 1 VStG (SR 642.21), Art. 15 ff. der Verordnung über die pauschale Steueranrechnung (SR 672.201) sowie Art. 11 ff. der Verordnung zum schweizerisch amerikanischen Doppelbesteuerungsabkommen (SR 672.933.61)
+
+720.015
 2
+
 Die kantonale Steuerverwaltung kann bei der Verrechnungssteuer eine provisorische Rückerstattung vornehmen. Der entsprechende Entscheid ist nicht zu begründen und nicht anfechtbar.
 Art. 64
 2. Rückerstattung oder Verrechnung (Art. 72 StG)
 1
 Die Rückerstattung der anrechenbaren Beträge (pauschale Steueranrechnung) sowie des zusätzlichen Steuerrückbehalts USA erfolgt nach Massgabe des kantonalen
 Steuergesetzes.
-
-1)
-
-20
-
-Vgl. Art. 73 Abs. 1 VStG (SR 642.21), Art. 15 ff. der Verordnung über die pauschale Steueranrechnung (SR 672.201) sowie Art. 11 ff. der Verordnung zum schweizerisch amerikanischen Doppelbesteuerungsabkommen (SR 672.933.61)
-
-720.015
 Art. 65
 3. Belastung von Kanton und Gemeinden
 1
-Der dem Bund gemäss Artikel 20 der bundesrätlichen Verordnung über die pauschale Steueranrechnung1) nicht zu belastende Teilbetrag der pauschalen Steueranrechnung wird zwischen Kanton und Wohnsitzgemeinde des Antragstellers zu gleichen Teilen aufgeteilt.
+Der dem Bund gemäss Artikel 20 der bundesrätlichen Verordnung über die
+pauschale Steueranrechnung1) nicht zu belastende Teilbetrag der pauschalen Steueranrechnung wird zwischen Kanton und Wohnsitzgemeinde des Antragstellers zu
+gleichen Teilen aufgeteilt.
 
 6. … *
 Art. 66 *
@@ -965,6 +1000,14 @@ Art. 69a *
 b) Kommunale Grundstückgewinnsteuer (Art. 6 Abs. 4 GKStG)
 1
 Veranlagung und Bezug der kommunalen Grundstückgewinnsteuer, deren steuerbegründender Tatbestand vor dem 1. Januar 2009 eingetreten ist, erfolgen durch die zuständige Gemeinde. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide.
+
+1)
+
+SR 672.201
+
+21
+
+720.015
 Art. 69b *
 c) Liegenschaftensteuer (Art. 19 Abs. 1 GKStG)
 1
@@ -975,16 +1018,7 @@ Art. 70
 2. Inkrafttreten
 1
 Diese Ausführungsbestimmungen treten auf den 1. Januar 2008 in Kraft.
-
-1)
-
-SR 672.201
-
-21
-
-720.015
 2
-
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen vom 13. Februar 20012) unter Vorbehalt von Artikel 69 aufgehoben.
 
 2)
@@ -1288,6 +1322,18 @@ Beschluss
 15.02.2016
 15.02.2016
 26.09.2017
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
 
 24
 
@@ -1325,6 +1371,18 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 61a
@@ -1360,6 +1418,18 @@ Art. 61b
 Anhang 1
 Anhang 2
 Art. 51 Abs. 2
+Art. 1a
+Art. 2
+Art. 10b
+Art. 11
+Art. 11a
+Art. 12
+Art. 15
+Art. 16
+Art. 18
+Art. 19
+Art. 23a
+Art. 24
 
 Änderung
 eingefügt
@@ -1395,6 +1465,18 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
 
 AGS Fundstelle
 2014-019
@@ -1429,26 +1511,50 @@ AGS Fundstelle
 2016-002
 2016-002
 2017-035
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
 
 720.015
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1a
+Art. 2
 Art. 2a
 Art. 4
 Art. 10
 Art. 10a
+Art. 10b
+Art. 11
 Art. 11
 Art. 11a
+Art. 11a
+Art. 12
 Art. 12
 Art. 15
+Art. 15
+Art. 16
 Art. 16
 Art. 18
 Art. 18
+Art. 18
+Art. 19
 Art. 19
 Art. 19 Abs. 1
 Art. 20
+Art. 23a
+Art. 24
 Art. 24
 Art. 24a
 Titel 3.1.
@@ -1483,6 +1589,228 @@ Art. 45 Abs. 2
 Art. 45 Abs. 3
 Art. 45 Abs. 4
 Art. 45 Abs. 5
+
+Beschluss
+27.11.2007
+11.12.2018
+11.12.2018
+23.09.2014
+01.03.2011
+15.10.2013
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+18.12.2012
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+15.10.2013
+11.12.2018
+22.12.2009
+11.12.2018
+01.03.2011
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.02.2016
+15.02.2016
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+18.12.2012
+15.02.2016
+18.12.2012
+01.03.2011
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+
+Inkrafttreten
+01.01.2008
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2011
+01.01.2014
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2013
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2014
+01.01.2019
+01.01.2010
+01.01.2019
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+Erstfassung
+eingefügt
+Titel geändert
+eingefügt
+aufgehoben
+totalrevidiert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+totalrevidiert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2018-019
+2018-019
+2014-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2018-019
+2016-002
+2016-002
+2016-002
+-
+
+25
+
+720.015
+Element
 Art. 45 Abs. 5
 Art. 45a
 Art. 45a
@@ -1495,221 +1823,6 @@ Art. 48a Abs. 1
 Art. 48a Abs. 2
 Art. 49a
 Art. 49b
-
-Beschluss
-27.11.2007
-23.09.2014
-01.03.2011
-15.10.2013
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-18.12.2012
-15.02.2016
-15.02.2016
-15.02.2016
-15.10.2013
-22.12.2009
-01.03.2011
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.02.2016
-15.02.2016
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-18.12.2012
-15.02.2016
-18.12.2012
-01.03.2011
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.02.2016
-15.10.2013
-15.02.2016
-15.10.2013
-15.10.2013
-15.02.2016
-18.12.2012
-18.12.2012
-15.02.2016
-15.02.2016
-18.12.2012
-18.12.2012
-
-Inkrafttreten
-01.01.2008
-01.01.2016
-01.01.2011
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2010
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2016
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2014
-01.01.2016
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2013
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2013
-01.01.2013
-
-Änderung
-Erstfassung
-eingefügt
-aufgehoben
-totalrevidiert
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-totalrevidiert
-Titel geändert
-Titel geändert
-geändert
-aufgehoben
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-
-AGS Fundstelle
-2014-019
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
--
-
-25
-
-720.015
-Element
 Art. 50
 Art. 50 Abs. 2
 Art. 51
@@ -1747,6 +1860,18 @@ Anhang 2
 26
 
 Beschluss
+15.02.2016
+15.10.2013
+15.02.2016
+15.10.2013
+15.10.2013
+15.02.2016
+18.12.2012
+18.12.2012
+15.02.2016
+15.02.2016
+18.12.2012
+18.12.2012
 18.12.2012
 15.02.2016
 18.12.2012
@@ -1782,6 +1907,18 @@ Beschluss
 15.02.2016
 
 Inkrafttreten
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2013
 01.01.2013
 01.07.2016
 01.01.2013
@@ -1817,6 +1954,18 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
 Titel geändert
 geändert
 Titel geändert
@@ -1852,6 +2001,11 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
 2016-002
 2017-035
 2016-002
