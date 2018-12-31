@@ -1,274 +1,313 @@
 ---
 jurisdiction: "SZ"
 number: "681.211"
-title: "Verordnung über den Fonds zur Förderung des Sports"
+title: "Verordnung über die Förderung des Sports"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/84040/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/188183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17014"
 format: "pdf"
 ---
 
 681.211
-Verordnung über den Fonds zur Förderung des Sports
-
-1
-
-(Vom 29. November 1994)
+Verordnung über die Förderung des Sports (SFV) 1
+(Vom 18. Dezember 2018)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom
-20. November 2013 (FHG) 2, 3
+20. November 2013 (FHG)2 und das Bundesgesetz über die Förderung von Sport
+und Bewegung vom 17. Juni 20113,
 
 beschliesst:
-§14
+
+I. Allgemeines
+§1
 
 1. Zweck
 
-Es besteht ein „Fonds zur Förderung des Sports“ als Spezialfonds im Sinne
-von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
+Diese Verordnung regelt Zuständigkeit, Aufsicht und Unterstützung in der
+Sport- und Bewegungsförderung.
 2
-Die Mittel des Fonds sind zur Förderung des freiwilligen Breitensports zu verwenden.
+Es besteht ein „Fonds zur Förderung des Sports“ als Spezialfonds im Sinne
+von Art. 44 FHG.
 3
-Die Mittel des Fonds können zur Talent- und Nachwuchsförderung verwendet
-werden. Es sind auch persönliche Beiträge möglich.
+Die Mittel des Fonds sind zur Förderung des Breitensports und zur Nachwuchsund Leistungssportförderung zu verwenden.
 1
 
-§25
+§2
 
-2. Einlagen
+2. Zuständigkeiten
+a) Aufsicht
+
+Der Regierungsrat erlässt ein kantonales Sportförderkonzept. Er wählt eine
+„Jugend+Sport“-Kommission von höchstens elf Mitgliedern, in der interessierte
+Verbände und Institutionen vertreten sind und die beratend tätig ist.
+2
+Der Erziehungsrat erlässt im Schulbereich die für den Vollzug der Bundesgesetzgebung über die Förderung von Sport und Bewegung erforderlichen Weisungen.
+3
+Das Bildungsdepartement führt die Aufsicht über den Bewegungs- und Sportunterricht in den Schulen und über das Programm „Jugend+Sport“. Es erlässt
+Richtlinien über den Geschäftsgang und den Aufgabenbereich der „Jugend+Sport“-Kommission.
+1
+
+§3
+
+b) Bereich Jugend+Sport
+
+Die Durchführung des Programms „Jugend+Sport“ sowie die Leitung der „Jugend+Sport“-Kommission obliegen dem Amt für Volksschulen und Sport.
+2
+Lagerung, Wartung und Versand des „Jugend+Sport“-Materials besorgt die
+Retablierungsstelle des Amtes für Militär, Feuer- und Zivilschutz. Sie kontrolliert
+auch den Rückschub.
+1
+
+SRSZ 1.2.2019
+
+1
+
+681.211
+II. Fondsverwaltung
+§4
+
+1. Einlagen
 
 In den Fonds werden eingelegt:
-a) die Swisslos-/Sport-Toto-Anteile;
+a) die Swisslos-Reingewinnanteile;
 b) freiwillige Zuwendungen;
 c) der Zinsertrag.
-§36
+§5
 
-3. Beiträge
+2. Beiträge
 a) Arten
 
 Aus dem Fonds werden Beiträge ausgerichtet:
 a) an den Sportbetrieb von Sportorganisationen;
-b) an die Beschaffung von Material und Sportgeräten sowie die Miete von
-Sportanlagen;
-c) an den Bau von Sportanlagen.
-d) zur Unterstützung von Sporttalenten.
-§47
-
-b) Beitragsempfänger
-
-Beiträge können ausgerichtet werden an:
-a) Verbände, die von Swiss Olympic anerkannt sind und dem Sportverband des
-Kantons Schwyz angehören;
-b) Sportorganisationen im Kanton Schwyz, die Mitglieder der Verbände nach
-Buchstabe a sind;
-c) Bezirke und Gemeinden für Sportanlagen, die sie nicht aus gesetzlichem
-Auftrag erstellen oder finanzieren und die von Sportorganisationen benützt
-werden können;
-
-SRSZ 1.2.2016
-
-1
-
-681.211
-d) weitere Träger des Sportbetriebes, die vom Regierungsrat anerkannt werden.
-e) Talente, die Inhaber einer Swiss Olympic Card sind.
-§5
-
-c) Sportbetrieb
-
-Beitragsberechtigt sind Sportkurse, Jugendlager und Sportanlässe sowie die
-Verbandsarbeit von Verbänden nach § 4 Buchstabe a.
+b) an Projekte und Anlässe zur Sport- und Bewegungsförderung;
+c) an den Bau von Sportinfrastruktur;
+d) an den Betrieb von Leistungszentren und Stützpunkten;
+e) zur Unterstützung von Sporttalenten;
+f) für Auszeichnungen.
 2
-Nicht beitragsberechtigt sind obligatorische Kurse der beruflichen Aus- und
-Weiterbildung, Löhne, touristische Veranstaltungen und die Sanierung von Verbandskassen.
+Persönliche Beiträge in der Nachwuchs- und Leistungssportförderung sind
+möglich.
+3
+Die Swisslos-Reingewinnanteile, welche in der Nachwuchs- und Leistungssportförderung eingesetzt werden, dürfen nicht mehr als 50% der jährlichen
+Gewinnanteile betragen.
 1
 
 §6
 
-d) Sportgeräte, Material und Mieten
+b) Beitragsempfänger
 
-Beitragsberechtigt sind MateriaI, Sportgeräte und Mietauslagen von Sportorganisationen, die unmittelbar für die Sportausübung erforderlich sind.
+Beiträge können ausgerichtet werden an:
+a) Verbände und Vereine, die dem Sportverband des Kantons Schwyz angehören;
+b) Sportorganisationen im Kanton Schwyz, die Mitglieder der Verbände nach
+Bst. a sind;
+c) Bezirke und Gemeinden für Sportinfrastruktur, die sie nicht aus gesetzlichem Auftrag erstellen oder finanzieren und den Sportorganisationen zur
+Verfügung gestellt wird;
+d) Organisatoren von Projekten oder Anlässen, welche der Sport- und Bewegungsförderung im Kanton Schwyz dienen;
+e) weitere Träger des Sportbetriebes, die vom Regierungsrat anerkannt werden;
+f) Inhaber einer Swiss Olympic Card;
+g) private Träger von Sportanlagen;
+h) Dach- und überregionale Sportverbände von Swiss Olympic eingestuften
+Sportarten.
 2
-Nicht beitragsberechtigt sind persönliche Ausrüstungsgegenstände, Verbrauchsmaterial, Propaganda- und Verwaltungsmaterial sowie Rettungsmaterial.
+In Ausnahmefällen können auch Beiträge an andere Trägerschaften und Einzelpersonen, die der Zwecksetzung des Fonds entsprechen, ausgerichtet werden.
 1
 
 §7
 
-e) Sportanlagen
+c) Beitragsberechtigung
+aa) Sportbetrieb
 
-Beitragsberechtigt sind der Bau, die Erweiterung und die Ersatzinvestitionen
-von Sportanlagen, die dem Breitensport dienen.
-2
-Nicht beitragsberechtigt sind Sportanlagen, die aus gesetzlichem Auftrag bereitzustellen sind, die kommerziellen Zwecken dienen sowie die Unterhaltsarbeiten während der normalen Nutzungsdauer von Sportanlagen.
+Beitragsberechtigt sind die Aufwendungen für den Sportbetrieb sowie die
+Vereins- oder Verbandsarbeit von Sportorganisationen nach § 6 Bst. a und b.
+
 1
 
-§88
-
-f) Beitragsleistung
-
-Der Beitragssatz beträgt höchstens 20 Prozent der nachgewiesenen Kosten.
 2
-Anstelle von Prozentbeiträgen können auch Pauschalbeiträge ausgerichtet
-werden.
+
+681.211
+Vorbehalten sind ausserordentliche Aufwendungen oder Arbeiten, welche nicht
+der direkten Ausübung der Sportart dienen.
+2
+Die Vereins- und Verbandsarbeit wird mit jährlichen Pauschalbeiträgen unterstützt. Darin ist der Anteil für die Nachwuchsförderung von Sportorganisationen
+enthalten.
 3
-Beiträge an J+S-Kurse sind möglich, falls diese in spezielle Projekte der Bewegungs-, Gesundheits- und Sportnetzförderung mit einbezogen sind.
+Regionale und überregionale Beitragssysteme für Sportorganisationen können
+berücksichtigt werden.
 4
-Pauschalbeiträge werden ausgerichtet an Talente, die im Besitze einer Swiss
-Olympic Card sind und im Kanton Schwyz Wohnsitz haben.
-5
-Die Sport-Toto-Kommission legt Kriterien für die Ausrichtung von persönlichen
-Beiträgen an die Sporttalente fest.
+Nicht beitragsberechtigt sind:
+a) touristische Veranstaltungen;
+b) Anlässe, welche der Ethik-Charta von Swiss Olympic widersprechen oder
+hohe gesundheitliche Risiken beinhalten;
+c) die Sanierung von Verbands- und Vereinskassen.
+§8
+
+bb) Sportinfrastruktur
+
+Bei Sportinfrastruktur, die dem Breiten- und Leistungssport dient, sind deren
+Bau oder Erweiterung sowie Ersatzinvestitionen beitragsberechtigt.
+2
+Nicht beitragsberechtigt sind:
+a) Sportinfrastruktur, die aus gesetzlichem Auftrag bereitzustellen ist;
+b) Sportinfrastruktur, die kommerziellen Zwecken dient;
+c) Unterhaltsarbeiten während der normalen Nutzungsdauer von Sportinfrastruktur.
 1
 
-§99
+§9
 
-g) Verteilung
-
-Mindestens zwei Drittel der jährlichen Swisslos-/Sport-Toto-Anteile werden direkt
-gemäss § 3 Bst. a und b verwendet.
-§ 10
-
-h) Ermessen
+d) Beitragszusicherung und -ausrichtung
 
 Die Zusicherung der Beiträge richtet sich nach den verfügbaren Mitteln des
 Fonds.
 2
-Die Auszahlung der Beiträge an Sportanlagen kann in Raten erfolgen.
+Die Beiträge werden in der Regel als Pauschalbeiträge ausgerichtet. Die Auszahlung der Beiträge an die Sportinfrastruktur kann in Raten erfolgen.
+3
+Das Bildungsdepartement legt die Einzelheiten zur Beitragsausrichtung in
+Richtlinien fest.
 1
 
-2
+§ 10
 
-681.211
-§ 11 10
-
-4. Organe
+3. Fondsorgane
 a) Regierungsrat
 
-Der Regierungsrat wählt eine Sport-Toto-Kommission.
-Er sichert auf Antrag der Sport-Toto-Kommission Beiträge zu, die den Betrag
-von Fr. 20 000.-- übersteigen.
+Der Regierungsrat wählt eine Sportfonds-Kommission.
+Er sichert Beiträge zu, die den Betrag von Fr. 20 000.-- übersteigen.
 3
-Er entscheidet über Ehrengaben an erfolgreiche Sportlerinnen, Sportler sowie
-Sportvereine.
+Er kann Leistungsvereinbarungen mit Sportorganisationen über die Wahrnehmung von Sportförderaufgaben abschliessen.
 1
 2
 
-§ 12 11
+§ 11
 
-b) Sport-Toto-Kommission
+b) Sportfonds-Kommission
+aa) Organisation
 
-Die Sport-Toto-Kommission besteht aus drei Vertretern des Kantons und sieben
-Vertretern der Verbände nach § 4 Buchstabe a. Sie konstituiert sich selbst.
-2
-Die Sport-Toto-Kommission prüft die Beitragsgesuche nach Bedürfnis, technischer Eignung und Wirtschaftlichkeit der Vorhaben. Sie nimmt Beitragszusicherungen bis zum Betrag von Fr. 5 000.-- vor und stellt dem Bildungsdepartement
-bzw. dem Regierungsrat Antrag für höhere Beitragsleistungen.
-3
-Die Abteilung Sport ist die Geschäftsstelle der Sport-Toto-Kommission.
+Die Sportfonds-Kommission besteht aus:
+a) zwei Vertretern des Kantons;
+b) acht Vertretern der Verbände nach § 6 Bst. a;
+c) einem Vertreter des Sportverbands Kanton Schwyz (SKS).
+
 1
 
-§ 13 12
+SRSZ 1.2.2019
+
+3
+
+681.211
+Die Mitgliedschaft beschränkt sich auf acht Jahre, ausser bei den Vertretern
+des Kantons.
+3
+Die Sportfonds-Kommission konstituiert sich selber.
+2
+
+§ 12
+
+bb) Aufgaben
+
+Die Sportfonds-Kommission:
+a) prüft die Beitragsgesuche nach Bedürfnis, technischer Eignung und Wirtschaftlichkeit der Vorhaben;
+b) nimmt Beitragszusicherungen bis zum Betrag von Fr. 10 000.-- vor;
+c) stellt dem Bildungsdepartement bzw. dem Regierungsrat Antrag für Beitragsleistungen über Fr. 10 000.--.
+d) berichtet dem Bildungsdepartement jährlich über ihre Tätigkeit.
+2
+Der Aufwand der Sportfonds-Kommission wird dem Fonds belastet.
+1
+
+§ 13
 
 c) Bildungsdepartement
 
-Das Bildungsdepartement übt die Aufsicht über die Sport-Toto-Kommission
+Das Bildungsdepartement übt die Aufsicht über die Sportfonds-Kommission
 aus.
 2
-Es sichert auf Antrag der Sport-Toto-Kommission Beiträge zwischen Fr. 5 000.-und Fr. 20 000.-- zu.
+Es nimmt insbesondere folgende Aufgaben wahr:
+a) es sichert Beiträge zwischen Fr. 10 000.-- und Fr. 20 000.-- zu;
+b) es kann im Rahmen seiner finanziellen Zuständigkeit Vereinbarungen mit
+Sportorganisationen über Sportförderaufgaben eingehen;
+c) es entscheidet über Auszeichnungen an erfolgreiche Sportlerinnen und
+Sportler sowie Sportvereine.
+3
+Das Amt für Volksschulen und Sport führt die Geschäftsstelle der SportfondsKommission und verwaltet den Fonds.
 1
 
 § 14
 
-d) Aufwand
-
-Der Aufwand der Sport-Toto-Kommission wird dem Fonds belastet.
-§ 15 13
-
-5. Verfahren
+4. Beitragsverfahren
 a) Gesuchseingabe
 
-Beitragsgesuche sind der Abteilung Sport einzureichen:
-a) bis spätestens 31. Mai des Folgejahres für wiederkehrende Beiträge;
-b) laufend vor der Durchführung eines Anlasses oder dem Baubeginn einer
-Sportanlage für einmalige Beiträge.
-§ 16
+Beitragsgesuche sind dem Amt für Volksschulen und Sport einzureichen.
+Die Einzelheiten zum Verfahren werden in den Richtlinien zur Beitragsausrichtung geregelt.
 
-b) Sportanlagen
-
-Den Gesuchseingaben für den Bau, die Erweiterung und die Ersatzinvestitionen
-von Sportanlagen sind die Pläne, der Kostenvoranschlag, der Finanzierungsnachweis und die Dokumente über die Eigentumsverhältnisse und Nutzungsrechte der Grundstücke beizulegen.
+1
 2
-Mit den Bauarbeiten darf erst nach der Beitragszusicherung begonnen werden,
-andernfalls entfällt der Beitrag. Die Sport-Toto-Kommission kann dem vorzeitigen Baubeginn zustimmen, wenn keine Einwände gegen das Projekt bestehen.
+
+§ 15
+
+b) ausserordentliche Gesuche, Realisierung
+
+Gesuche für Anschaffungen, Investitionen oder Sportinfrastruktur von Sportorganisationen, welche die Kosten von Fr. 100 000.-- übersteigen, müssen als
+ausserordentliches Gesuch beim Amt für Volksschulen und Sport eingereicht
+werden.
+2
+Anschaffungen und Investitionen dürfen erst realisiert bzw. mit den Bauarbeiten von Sportinfrastruktur darf erst begonnen werden, wenn die Beitragszusicherung vorliegt, andernfalls entfällt der Beitrag. Das zuständige Fondsorgan kann
+der vorzeitigen Realisierung zustimmen, wenn keine Einwände gegen das Projekt
+vorliegen.
 1
 
-SRSZ 1.2.2016
-
-3
+4
 
 681.211
-Beiträge an Sportanlagen sind mit der Auflage zu versehen, dass sie den Sportorganisationen kostengünstig zur Verfügung gestellt werden.
+Beiträge an Sportinfrastruktur sind mit der Auflage zu versehen, dass die Sportinfrastruktur den Sportorganisationen kostengünstig zur Verfügung gestellt wird.
 
 3
 
+§ 16
+
+c) Kontrolle und Sanktionen
+
+Das Bildungsdepartement erstattet dem Regierungsrat einmal pro Jahr Bericht
+über den Vollzug dieser Verordnung. Die Finanzkontrolle prüft die Fondsrechnung jährlich. Der Bericht des Bildungsdepartements und der Prüfbericht der
+Finanzkontrolle sind dem Regierungsrat gleichzeitig zu unterbreiten.
+2
+Die Sportfonds-Kommission kann zur Kontrolle von den Beitragsempfängern
+die Vorlage von Abrechnungen und Rechnungsbelegen verlangen.
+3
+Wer im Beitragsverfahren seiner Wahrheitspflicht nicht nachkommt, kann vom
+Bildungsdepartement bis zu drei Jahre vom Bezug von Beiträgen aus dem Fonds
+zur Förderung des Sports ausgeschlossen werden.
+1
+
+III. Schlussbestimmungen
 § 17
 
-c) Kontrolle
+Aufhebung bisherigen Rechts und Inkrafttreten
 
-Die Sport-Toto-Kommission darf zur Kontrolle die Vorlage von Abrechnungen und
-Rechnungsbelegen verlangen.
-§ 18 14
-
-6. Schlussbestimmungen
-
-Das Reglement über die Verwendung der Sport-Toto-Gewinnanteile vom 22.
-Mai 1978 15 wird aufgehoben.
+1
+Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+a) Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung
+über Turnen und Sport vom 4. August 19754;
+b) Verordnung über den Fonds zur Förderung des Sports vom 29. November
+19945.
 2
-Dieser Erlass tritt am 1. Januar 1995 in Kraft. 16
+Diese Verordnung wird im Amtsblatt publiziert und nach Inkrafttreten in die
+Gesetzsammlung aufgenommen.
 3
-Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-1
+Sie tritt am 1. Januar 2019 in Kraft.
 
 1
 
-GS 18-489 mit Änderungen vom 22. Juni 1999 (GS 19-397), vom 17. Juni 2008 (GS 22-15),
-vom 18. Dezember 2012 (GS 23-65), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60b).
-2
+GS 24-40.
 SRSZ 144.110.
 3
-Ingress in der Fassung vom 9. Dezember 2015.
+SR 415.0.
 4
-Abs. 3 neu eingefügt am 18. Dezember 2012; Abs. 1 in der Fassung vom 9. Dezember 2015.
+GS 16-689.
 5
-Bst. a in der Fassung vom 17. Juni 2008.
-6
+GS 18-489.
+2
 
-Bst. d neu eingefügt am 18. Dezember 2012.
-Bst. a in der Fassung vom 17. Juni 2008; Bst. e neu eingefügt am 18. Dezember 2012.
-8
-Abs. 3 in der Fassung vom 17. Juni 2008; Abs. 4 und 5 neu eingefügt am 18. Dezember 2012.
-9
-Fassung vom 17. Juni 2008.
-10
-Abs. 2 und Abs. 3 (neu) in der Fassung vom 22. Juni 1999.
-11
-Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
-12
-Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008; Abs. 2 neu eingefügt am 22. Juni
-1999.
-13
-Einleitung in der Fassung vom 17. Juni 2008.
-14
-Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-7
+SRSZ 1.2.2019
 
-15
-
-GS 17-37.
-Änderungen vom 22. Juni 1999 am 1. Juli 1999, vom 17. Juni 2008 am 1. Juli 2008 (Abl
-2008 1329), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2932), vom 17. Dezember
-2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl
-2015 2849) in Kraft getreten.
-16
-
-4
+5
