@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2018-05-19"
-source: "https://www.lexfind.ch/tolv/175917/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/175918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -920,12 +920,12 @@ Sous-section 2 Hypothèques légales
 Art. 147 Enumération
 1 Sont au bénéfice d'une hypothèque légale au sens de l'article 836 CC :
 a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
-b) les droits de timbre et d'enregistrement;
+b) les droits d’enregistrement;(12)
 c) les droits de succession;
 d) les créances résultant, au profit de l'Etat, des communes et des particuliers :
 1° de la loi sur les routes, du 28 avril 1967 (art. 91),
-2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126),
 
+2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126),
 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21),
 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8),
 5° de la loi sur les eaux, du 5 juillet 1961 (art. 129),
@@ -1011,8 +1011,8 @@ Art. 158 Réquisitions et actes authentiques
 foncier.
 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
 4 Les actes authentiques relatifs aux droits réels sur les immeubles sis dans le canton ne peuvent être instrumentés que par un notaire du canton.
-Art. 159 Communications et transactions électroniques
 
+Art. 159 Communications et transactions électroniques
 1 Le registre foncier (5) est autorisé à communiquer et à conduire des transactions par voie électronique. Le Conseil d'Etat règle les modalités de communication et de transaction. A cet
 effet, il est habilité à faire usage de toutes les facultés réservées aux cantons par le droit fédéral.
 2 Les notaires du canton sont autorisés à établir des expéditions électroniques des actes qu'ils instrumentent. Ils sont par ailleurs habilités à légaliser des signatures et à authentifier des
@@ -1094,8 +1094,8 @@ du 18 novembre 1992) sous la haute surveillance de la Direction fédérale des m
 5 La direction (5) établit et met à jour les produits et les prestations cartographiques liés aux données de la mensuration officielle.
 6 La direction (5) participe à l'établissement et à la mise à jour de données de références et de produits cartographiques relatifs à l'agglomération franco-valdo-genevoise.
 7 La direction (5) peut mandater des spécialistes en mensuration pour l'exécution de tout ou partie des tâches qui lui incombent.
-8 La direction (5) est l'organe responsable du cadastre des restrictions de droit public à la propriété foncière (au sens de l'art. 17, al. 2, de l'ordonnance fédérale sur le cadastre des
 
+8 La direction (5) est l'organe responsable du cadastre des restrictions de droit public à la propriété foncière (au sens de l'art. 17, al. 2, de l'ordonnance fédérale sur le cadastre des
 restrictions de droit public à la propriété foncière, du 2 septembre 2009).
 Art. 171 (3) Géomètre cantonal
 1 Le géomètre cantonal est le directeur de la mensuration officielle (5) au sens de l’article 42, alinéa 1, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992. Il
@@ -1173,9 +1173,9 @@ d) les points fixes ou signaux de mensuration.
 Art. 184 (3) Amende
 1 Est puni de l'amende celui qui supprime, dégrade, détruit ou déplace les points fixes de la mensuration et les repères de nivellement placés par les soins des autorités fédérales ou
 cantonales dans le territoire du canton, les bornes frontières, les repères des points fixes, les signes de démarcation entre les propriétés privées et les domaines publics (bornes,
+
 chevilles, croix) et, d’une manière générale, tous les repères et signes de démarcation tant publics que privés, même provisoires, servant à la mensuration officielle, à l'abornement et à
 la détermination des frontières du canton.
-
 2 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
 
 Sous-section 5(3) Dispositions spéciales
@@ -1252,9 +1252,9 @@ d) l'indication des lots avec, cas échéant, la réserve d'une vente en bloc;
 e) le montant des mises à prix;
 f) les lieu, jour et heure de l'adjudication, qui ne peut avoir lieu à moins de 30 jours dès la date du cahier des charges.
 Art. 215 Sommation aux parties
+
 Dans les 5 jours dès la date du cahier des charges, il est fait sommation aux parties de venir en prendre connaissance dans les 10 jours, en l'étude du notaire. Par le même acte, les
 lieux, jour et heure de l'adjudication leur sont signifiés, avec avertissement qu'il sera procédé à la vente, tant en leur absence qu'en leur présence.
-
 Art. 216 Contestation
 Toute contestation qui s'élève au sujet du cahier des charges est portée devant le juge qui a autorisé ou ordonné la vente, dans les 30 jours dès la date du cahier des charges. Elle est
 jugée par voie de procédure sommaire et à huis clos.
@@ -1332,9 +1332,9 @@ Art. 234 Conseil d'Etat
 1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
 a) autorisation de changer de nom (art. 30 CC);
 b) autorisation de pratiquer le prêt sur gages (art. 907 CC);
+
 c) autorisation pour la célébration du mariage d'un étranger (art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987).
 2 La chambre civile de la Cour de justice est compétente pour connaître des recours contre les décisions visées à l'alinéa 1.
-
 3 Le Conseil d'Etat désigne l'autorité chargée d'autoriser et de surveiller l'activité professionnelle de mandataire en matière de conclusion d'un mariage ou d'établissement d'un
 partenariat pour des personnes venant de l'étranger (art. 406c, al. 1, du code des obligations).
 4 Le Conseil d'Etat édicte un règlement applicable à cette activité.
@@ -1414,8 +1414,8 @@ Sont abrogées :
 a) la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;
 b) la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006;
 c) la loi sur les repères de la mensuration cadastrale, du 16 mars 1912; (3)
-d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
 
+d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
 Art. 252 (6) Dispositions transitoires(10)
 1 Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière
 civile, du 28 novembre 2010, mentionnés à l’article 230, alinéa 2, lettre f, de la constitution de la République et canton de Genève, du 14 octobre 2012. Toute modification de ceux-ci est
@@ -1474,3 +1474,5 @@ a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap
 11. n. : 5/1x, ( d. : 5/3c-s >> 5/3f-u) 5/3c, 5/3d, 5/3e;
 01.03.2018 19.05.2018
 n.t. : 38/c, 231
+12. n.t. : 147/1b
+27.04.2018 01.01.2019
