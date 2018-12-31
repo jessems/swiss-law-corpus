@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2014-11-09"
-source: "https://www.lexfind.ch/tolv/19792/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/19794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 9. November 2014)
+Vom 22. Mai 2012 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März 2012 1),
 beschliesst:
@@ -70,21 +70,22 @@ Finanzordnung
 Vorprüfung von Vorlagen auf finanzielle Auswirkungen
 
 Der Vorprüfung auf finanzielle und wirtschaftliche Tragweite unterliegen Berichte zur Ausgabenbewilligung durch den Regierungsrat
-und Grossen Rat, Gesetze, Verordnungen, Verträge, Tarife, Leitbilder
-und Berichte betreffend Reorganisationen und Planungen sowie
+und Grossen Rat, Gesetze, Verordnungen, Verträge, Tarife, Leitbilder und Berichte betreffend Reorganisationen und Planungen sowie
 andere Vorlagen, die finanzielle Folgen auslösen können. Nicht der
 Vorprüfung unterliegen Nachtragskredite, Kreditüberschreitungen,
 Kreditübertragungen, Nutzungspläne, schriftliche Anfragen, Interpellationen und Lotteriefondsentnahmen.
 2
 Zuständig für die Vorprüfung ist das Finanzdepartement. Ausnahmen können vom Regierungsrat beschlossen werden. Die Vorprüfung
-erfolgt in der Regel innert 30 Tagen. Vorlagen, die in eine externe Vernehmlassung gehen, werden vor der Vernehmlassung vorgeprüft.
+erfolgt in der Regel innert 30 Tagen. Vorlagen, die in eine externe
+Vernehmlassung gehen, werden vor der Vernehmlassung vorgeprüft.
 3
 Vorlagen müssen mit der Bestätigung der erfolgten Vorprüfung vorgelegt werden. Bestehen Differenzen zwischen dem Fachdepartement
 und dem zuständigen Departement, stellt das für die Vorprüfung zuständige Departement den Grund seines Vorbehalts dem Regierungsrat im Bestätigungsformular der erfolgten Prüfung transparent dar.
 4
 Gebundene Investitionsvorhaben sind zusammen mit einem Bericht
-zur Ausgabenbewilligung beim Antrag auf Aufnahme ins Investitionsprogramm zur Vorprüfung vorzulegen. Sie werden nach erfolgter Vorprüfung in der Regel vom Finanzdepartement mit einem Sammelbericht an den Regierungsrat weitergeleitet. In Ausnahmefällen können
-gebundene Investitionen nach erfolgter Vorprüfung direkt dem Regierungsrat vorgelegt werden.
+zur Ausgabenbewilligung beim Antrag auf Aufnahme ins Investitionsprogramm zur Vorprüfung vorzulegen. Sie werden nach erfolgter
+Vorprüfung in der Regel vom Finanzdepartement mit einem Sammelbericht an den Regierungsrat weitergeleitet. In Ausnahmefällen können gebundene Investitionen nach erfolgter Vorprüfung direkt dem
+Regierungsrat vorgelegt werden.
 1
 
 § 5
@@ -120,8 +121,7 @@ Budgetierung.
 
 Budgetentwurf des Regierungsrates
 
-Der Regierungsrat beschliesst, gestützt auf die Berichte der Departemente und auf Antrag des Finanzdepartements, jährlich die Vorgaben
-für die Erstellung des Budgets.
+Der Regierungsrat beschliesst, gestützt auf die Berichte der Departemente und auf Antrag des Finanzdepartements, jährlich die Vorgaben für die Erstellung des Budgets.
 2
 Das Finanzdepartement koordiniert die Erstellung des Budgetberichts und integriert die Budgets der direkt dem Grossen Rat unterstellten und zugeordneten Behörden und Abteilungen.
 3
@@ -157,8 +157,7 @@ a)
 Personalausgaben für die bestehenden Anstellungen und für
 die Wiederbesetzung vakanter Stellen,
 b)
-Ausgaben, für die eine Kreditüberschreitung bewilligt werden
-könnte,
+Ausgaben, für die eine Kreditüberschreitung bewilligt werden könnte,
 c)
 Ausgaben für bewilligte Vorhaben,
 d)
@@ -169,8 +168,7 @@ Grundsatz von Treu und Glauben verstossen würde.
 
 2)
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
--buchstaben.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder buchstaben.
 
 3
 
@@ -189,7 +187,9 @@ grossen Investitionsbeiträgen.
 2
 Der nicht zweckgebundene Aufwand und Ertrag ist von der Dienststellensteuerung ausgenommen.
 3
-Das Betriebsergebnis vor Abschreibungen und ohne nicht zweckgebundene Erträge oder Aufwände der Departemente wird verwaltungsintern in Pauschalbereiche und Einzelposten unterteilt. Vom Regierungsrat festgelegte Einzelposten beinhalten Positionen eines Departements,
+Das Betriebsergebnis vor Abschreibungen und ohne nicht zweckgebundene Erträge oder Aufwände der Departemente wird verwaltungsintern in Pauschalbereiche und Einzelposten unterteilt. Vom
+Regierungsrat festgelegte Einzelposten beinhalten Positionen eines
+Departements,
 a)
 die aufgrund externer Faktoren schwer zu beeinflussen sind,
 b)
@@ -281,7 +281,8 @@ kann nicht auf das nächste Jahr übertragen werden.
 4
 Die Departemente melden die Kreditübertragungen dem Finanzdepartement, welches dem Regierungsrat Antrag stellt.
 5
-Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut eine Kreditübertragung zu beantragen.
+Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut eine
+Kreditübertragung zu beantragen.
 6
 Kreditübertragungen dürfen für ein bestimmtes Vorhaben maximal
 drei Mal in Folge beantragt werden.
@@ -298,8 +299,8 @@ vollumfänglich über Entgelte, Tarife, Gebühren oder Abgeltungen finanziert we
 2
 Die Basis für die Rücklagenbildung ist der Gewinn nach Abschreibungen auf Grossinvestitionen im Verwaltungsvermögen.
 3
-Der Gesamtbestand an Rücklagen pro Bereich einer Dienststelle soll
-in der Regel 25% seines jährlichen Aufwands nicht übersteigen.
+Der Gesamtbestand an Rücklagen pro Bereich einer Dienststelle
+soll in der Regel 25% seines jährlichen Aufwands nicht übersteigen.
 4
 Die Departemente unterbreiten dem Finanzdepartement Begehren
 auf Bildung von Rücklagen in ihrem Zuständigkeitsbereich.
@@ -378,9 +379,9 @@ Finanzhaushaltverordnung
 610.110
 
 Die Departemente, Gerichte und die dem Grossen Rat direkt unterstellten und zugeordneten Behörden und Abteilungen sind in ihrem
-Aufgabenbereich für die Eindämmung der Risiken verantwortlich. Sie
-ergreifen im Rahmen ihrer Zuständigkeit geeignete Massnahmen und
-sorgen für deren Finanzierung.
+Aufgabenbereich für die Eindämmung der Risiken verantwortlich.
+Sie ergreifen im Rahmen ihrer Zuständigkeit geeignete Massnahmen
+und sorgen für deren Finanzierung.
 3
 Die Departemente führen für alle wesentlichen Beteiligungen und
 unter Einbezug der Kantonsvertretungen eine Risikobeurteilung gemäss den Vorgaben des Regierungsrates durch. Sie stellen des Weiteren sicher, dass die ihnen zugeordneten verselbständigten Einheiten
@@ -447,7 +448,8 @@ Ausgabenbewilligung
 
 Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
 2
-Neue und gebundene Ausgaben für das gleiche Vorhaben werden getrennt ausgewiesen, aber durch einen Beschluss über die Gesamtausgabe bewilligt.
+Neue und gebundene Ausgaben für das gleiche Vorhaben werden
+getrennt ausgewiesen, aber durch einen Beschluss über die Gesamtausgabe bewilligt.
 3
 Der Regierungsrat legt unter Berücksichtigung der aktuellen Bundesgerichtsentscheide Kriterien für die Unterscheidung von neuen
 und gebundenen Ausgaben fest.
@@ -478,8 +480,7 @@ a)
 neue einmalige oder neue wiederkehrende Ausgaben bis
 200'000 Franken,
 b)
-neue einmalige Ausgaben für Planungen und Projektierungen
-von Hochbauvorhaben bis 50'000 Franken,
+neue einmalige Ausgaben für Planungen und Projektierungen von Hochbauvorhaben bis 50'000 Franken,
 c)
 gebundene einmalige Ausgaben bis 300'000 Franken,
 d)
@@ -487,7 +488,8 @@ Staatsbeiträge bis jährlich 50'000 Franken,
 e)
 gebundene wiederkehrende Ausgaben.
 2
-Bei Kleininvestitionen ist der jährliche Abschreibungsbetrag massgebend.
+Bei Kleininvestitionen ist der jährliche Abschreibungsbetrag
+massgebend.
 3
 Die Departemente können ihre Kompetenzen an die Dienststellen
 delegieren.
@@ -497,7 +499,8 @@ delegieren.
 
 Formen der Ausgabenbewilligungen
 
-Ausgaben in der Kompetenz der Departemente werden bei Auftragserteilung durch die berechtigte Person gemäss der Kompetenzordnung des jeweiligen Departements bewilligt. Die Departemente erlassen dazu die entsprechenden Weisungen.
+Ausgaben in der Kompetenz der Departemente werden bei Auftragserteilung durch die berechtigte Person gemäss der Kompetenzordnung des jeweiligen Departements bewilligt. Die Departemente
+erlassen dazu die entsprechenden Weisungen.
 1
 
 8
@@ -603,8 +606,7 @@ die Anwendung von Swiss GAAP FER 16 für Vorsorgeverpflichtungen,
 c)
 die Festlegung von Ausnahmen von der Konsolidierungspflicht für beherrschte Organisationen,
 d)
-der Verzicht auf die Offenlegung eines vollständigen Anhangs
-in der konsolidierten Rechnung,
+der Verzicht auf die Offenlegung eines vollständigen Anhangs in der konsolidierten Rechnung,
 e)
 die Art der Offenlegung der erhaltenen Investitionsbeiträge,
 f)
@@ -648,7 +650,8 @@ Finanzhaushaltverordnung
 Investitionsrechnung
 
 Die Ausgaben und Einnahmen der Investitionsrechnung setzen sich
-aus den Zu- und Abgängen von Vermögenswerten im Verwaltungsvermögen mit mehrjähriger Nutzung exklusiv der buchmässigen Wertberichtigungen zusammen.
+aus den Zu- und Abgängen von Vermögenswerten im Verwaltungsvermögen mit mehrjähriger Nutzung exklusiv der buchmässigen
+Wertberichtigungen zusammen.
 2
 Die Ausgaben und Einnahmen sind getrennt darzustellen, sie dürfen
 nicht miteinander verrechnet werden.
@@ -763,8 +766,7 @@ Eventualforderungen und -verbindlichkeiten
 Die Departemente sind verantwortlich für das Registrieren und
 Überwachen aller in ihrem Bereich bestehenden Eventualforderungen und -verbindlichkeiten.
 2
-Sie melden dem Finanzdepartement ihre Eventualforderungen und
--verbindlichkeiten im Rahmen der Erstellung des Jahresberichts.
+Sie melden dem Finanzdepartement ihre Eventualforderungen und verbindlichkeiten im Rahmen der Erstellung des Jahresberichts.
 1
 
 § 43
@@ -781,7 +783,8 @@ wesentliche Annahmen und Schätzungen,
 c)
 Angaben über das finanzielle Risikomanagement,
 d)
-Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
+Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des
+Eigenkapitalnachweises,
 e)
 Anlage- und Beteiligungsspiegel,
 f)
@@ -842,7 +845,8 @@ Der Anhang der konsolidierten Rechnung umfasst insbesondere:
 a)
 die Auflistung der konsolidierten Organisationen,
 b)
-im Vergleich mit der Jahresrechnung ergänzende oder anderslautende Bilanzierungs- und Bewertungsgrundsätze,
+im Vergleich mit der Jahresrechnung ergänzende oder
+anderslautende Bilanzierungs- und Bewertungsgrundsätze,
 c)
 wesentliche Finanzrisikofaktoren aus Sicht Konzern,
 d)
@@ -852,7 +856,8 @@ weitere Informationen, die im Vergleich mit der Jahresrechnung wesentliche Zusat
 
 Konsolidierungsmethode und Bewertung der Beteiligungen
 
-Für die Konsolidierung wird die Methode der Vollkonsolidierung gemäss Regelwerk angewendet.
+Für die Konsolidierung wird die Methode der Vollkonsolidierung
+gemäss Regelwerk angewendet.
 2
 Wesentliche nicht konsolidierte Beteiligungen mit Beteiligungsanteil
 grösser 20% werden mit dem anteiligen Eigenkapital bewertet.
@@ -922,8 +927,7 @@ Finanzdepartement
 Das Finanzdepartement stellt sicher, dass die Bestimmungen des Finanzhaushaltgesetzes eingehalten werden, soweit die Verantwortung
 nicht den Departementen und diesen untergeordneten oder angegliederten Organisationseinheiten übertragen ist.
 2
-Soweit die Kompetenzen nicht dem Grossen Rat, dem Regierungsrat
-oder einer anderen organisatorischen Einheit übertragen sind, entscheidet und handelt das Finanzdepartement.
+Soweit die Kompetenzen nicht dem Grossen Rat, dem Regierungsrat oder einer anderen organisatorischen Einheit übertragen sind, entscheidet und handelt das Finanzdepartement.
 1
 
 14
@@ -986,8 +990,7 @@ Der Finanzverwaltung obliegen folgende Hauptaufgaben:
 a)
 Koordination und Erstellung des gesamtstaatlichen Budgetund Jahresberichts,
 b)
-Koordination des staatlichen Rechnungswesens, insbesondere
-Schaffung der Voraussetzungen für eine kantonsweite, einheitliche Rechnungsdarstellung und eine entsprechende Buchungspraxis auf sämtlichen Ebenen der kantonalen Verwaltung,
+Koordination des staatlichen Rechnungswesens, insbesondere Schaffung der Voraussetzungen für eine kantonsweite, einheitliche Rechnungsdarstellung und eine entsprechende Buchungspraxis auf sämtlichen Ebenen der kantonalen Verwaltung,
 c)
 Festlegung der Buchungskreise und des Kontenplans,
 
@@ -1012,7 +1015,8 @@ i)
 Kompetenzzentrum für die Weiterentwicklung und den softwaremässigen Betrieb und Unterhalt der gesamtstaatlichen
 Rechnungswesen- und Controlling-Systeme,
 j)
-Kompetenzzentrum für betriebswirtschaftliche Fragen auf gesamtstaatlicher Ebene,
+Kompetenzzentrum für betriebswirtschaftliche Fragen auf
+gesamtstaatlicher Ebene,
 k)
 Durchführung des gesamtkantonalen Risikomanagements
 und Abwicklung aller Versicherungsangelegenheiten des
@@ -1039,9 +1043,8 @@ Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer gem
 Gesetz über die direkten Steuern (Steuerverordnung) vom
 14. November 2000.
 2
-Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge
-zur Vermögensverwaltung von Institutionen und Organisationen mit
-öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung
+Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge zur Vermögensverwaltung von Institutionen und Organisationen
+mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung
 mindestens der Vollkosten zu übernehmen.
 § 56
 
@@ -1092,7 +1095,8 @@ Grossen Rat im 2013.
 
 Publikation und Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz)
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das
+Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz)
 wirksam. 4) Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
 1
 
@@ -1108,85 +1112,60 @@ Anhang
 
 610.110
 
-Anhang
-Liste der massgeblichen Standards und Abweichungen
-
+Liste der massgeblichen Standards und Abweichungen1)
 Standard
 
-Bezeichnung 1)
+Bezeichnung2)
 
-Stand
+Stand3)
 
 Abweichung
 
-Begründung
+Erklärung
+
+Für die politischen Gremien ist die Stammhausrechnung die „Hauptrechnung“, daher wird diese
+mit einem vollständigen Anhang erstellt.
 
 IPSAS 1
 
 Presentation of Financial Statements
 (Darstellung des Abschlusses)
 
-2010
+2017
 
-Generelle Abweichung: Die
-konsolidierte Rechnung des
-Kantons Basel-Stadt ist nach
-den Grundsätzen der IPSAS
-erstellt, enthält im Anhang
-jedoch eine Auswahl der verlangten Offenlegungen.
-
-Für die politischen Gremien ist die
-Stammhausrechnung die „Hauptrechnung“, daher wird diese nach
-IPSAS erstellt.
+Generelle Abweichung: Die konsolidierte
+Rechnung des Kantons Basel-Stadt ist nach
+den Grundsätzen der IPSAS erstellt, enthält
+im Anhang jedoch nur eine Auswahl der
+verlangten Offenlegungen.
 
 IPSAS 2
 
 Cash Flow Statements
 (Geldflussrechnung)
 
-2010
+2016
 
 keine
 
-1)
-
-Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter
-http://www.ifac.org/public-sector eingesehen werden.
-1
-
-Anhang
-
-610.110
-
-Finanzordnung
-
-Standard
-
-Bezeichnung 1)
-
-Stand
-
-Abweichung
-
 IPSAS 3
 
-Net Surplus or Deficit for the
-Period, Fundamental Errors and
-Changes in Accounting Policies
-(Jahresergebnis, grundlegende
-Fehler, Änderungen der Bilanzierungs- und Bewertungsmethoden)
+Accounting Policies, Changes in Accounting Estimates and Errors
+(Bilanzierungs- und Bewertungsmethoden, Änderungen der Schätzgrundlagen
+und wesentliche Fehler)
 
-2010
+2016
 
 keine
 
 IPSAS 4
 
-The Effects of Changes in Foreign Exchange Rates
-(Auswirkungen von Änderungen
-der Wechselkurse)
+The Effects of Changes in Foreign
+Exchange Rates
+(Auswirkungen von Änderungen der
+Wechselkurse)
 
-2010
+2016
 
 keine
 
@@ -1195,117 +1174,137 @@ IPSAS 5
 Borrowing Costs
 (Fremdkapitalkosten)
 
-2000
+2016
 
 keine
 
-2
+IPSAS 6
 
-Begründung
+Consolidated and Separate Financial
+Statements
+
+2010
+
+Abweichung zu IPSAS 6.20: Die zu konsolidierenden Einheiten werden nach dem
+
+Ein Ausschluss von der Konsolidierung kann
+beispielsweise angezeigt sein, wenn der Einbezug
+
+1)
+
+Anhang in der Fassung des RRB vom 27. 11. 2018 (in Kraft seit 1. 1. 2019)
+Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ipsasb.org eingesehen werden. Die gegenüber der Finanzhaushaltverordnung Stand 9. 11. 2014 angepassten Bezeichnungen entsprechen dem gegenwärtigen Stand zum Zeitpunkt der letzten Überarbeitung der Verordnung.
+3)
+Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum („Effective Date“).
+2)
+
+1
 
 Finanzhaushaltverordnung
 
 Standard
 
-Bezeichnung 1)
+Bezeichnung2)
 
 Anhang
 
-Stand
+Stand3)
+
+(Konzern- und Einzelabschlüsse)
 
 610.110
 
 Abweichung
 
-Begründung
-Ein Ausschluss von der Konsolidierung kann beispielsweise angezeigt
-sein, wenn der Einbezug infolge
-immenser Grössenunterschiede die
-Transparenz der konsolidierten
-Rechnung in Frage stellen würde
-(mögliches Beispiel: Basler Kantonalbank) oder im Gegenteil die Beteiligung völlig unwesentlich wäre
-und gleichzeitig zu umfassende organisatorische Massnahmen notwendig würden (mögliches Beispiel:
-Rimas Insurance-Broker AG).
+Erklärung
 
-IPSAS 6
+Control-Principle gemäss IPSAS festgelegt,
+der Regierungsrat kann aber einzelne Einheiten von der Konsolidierung ausschliessen.
 
-Consolidated Financial Statements and Accounting for
-Controlled Entities
-(Konzernrechnung und Einbezug
-von beherrschten Einheiten)
+infolge immenser Grössenunterschiede die
+Transparenz der konsolidierten Rechnung in
+Frage stellen würde (mögliches Beispiel: Basler
+Kantonalbank) oder im Gegenteil die Beteiligung völlig unwesentlich wäre und gleichzeitig
+zu umfassende organisatorische Massnahmen
+notwendig würden (mögliches Beispiel: Rimas
+Insurance-Broker AG).
+IPSAS 6 wurde ersetzt durch IPSAS 34,
+IPSAS 35 und IPSAS 38. Da IPSAS 35 und
+IPSAS 38 noch nicht angewendet werden, bleibt
+IPSAS 6 für die in IPSAS 35 und IPSAS 38 geregelten Bereiche bis zu deren Anwendung weiterhin gültig.
 
-2010
+keine
 
-Abweichung zu IPSAS 6.20:
-Die zu konsolidierenden Einheiten werden nach dem
-Control-Principle gemäss
-IPSAS festgelegt, der Regierungsrat kann aber einzelne
-Einheiten von der Konsolidierung ausschliessen.
-
-IPSAS 7
-
-Accounting for Investments in
-Associates
-(Rechnungslegung von Anteilen
-an assoziierten Organisationen)
+IPSAS 7 wurde ersetzt durch IPSAS 36 und
+IPSAS 38. Da IPSAS 38 noch nicht angewendet
+wird, bleibt IPSAS 7 für den in IPSAS 38 geregelten Bereich bis zu dessen Anwendung weiterhin gültig.
 
 2010
 
 keine
 
-IPSAS 8
-
-Financial Reporting of Interests
-in Joint Ventures
-(Rechnungslegung von Beteiligungen an Gemeinschaftsunternehmen (Joint Ventures))
-
-2010
-
-keine
-
-3
-
-Anhang
-
-610.110
-
-Finanzordnung
-
-Standard
-
-Bezeichnung 1)
-
-Stand
-
-Abweichung
+IPSAS 8 wurde ersetzt durch IPSAS 36,
+IPSAS 37 und IPSAS 38. Da IPSAS 38 noch
+nicht angewendet wird, bleibt IPSAS 8 für den in
+IPSAS 38 geregelten Bereich bis zu dessen Anwendung weiterhin gültig.
 
 IPSAS 9
 
 Revenue from Exchange Transactions
-(Ertrag aus Transaktionen mit
-zurechenbarer Gegenleistung
-(Lieferungen und Leistungen)
+(Ertrag aus Transaktionen mit zurechenbarer Gegenleistung (Lieferungen
+und Leistungen))
 
-2010
+2016
 
 keine
 
 IPSAS 10
 
-Financial Reporting in Hyperinflationary Economies
-(Rechnungslegung in hyperinflationären Volkswirtschaften)
+Financial Reporting in Hyperinflationa-
+
+2017
+
+Keine, respektive derzeit nicht relevant.
+
+IPSAS 7
+
+Investments in Associates
+(Anteile an assoziierten Einheiten)
+
+IPSAS 8
+
+Interests in Joint Ventures
+(Anteile an Gemeinschaftsunternehmen
+(Joint Ventures))
 
 2010
 
-Keine, respektive derzeit nicht
-relevant.
+2
 
+Finanzhaushaltverordnung
+
+Standard
+
+Bezeichnung2)
+
+Anhang
+
+Stand3)
+
+Abweichung
+
+610.110
+
+Erklärung
+
+ry Economies
+(Rechnungslegung in hyperinflationären Volkswirtschaften)
 IPSAS 11
 
 Construction Contracts
 (Bau- und Fertigungsaufträge)
 
-2010
+2016
 
 keine
 
@@ -1314,7 +1313,7 @@ IPSAS 12
 Inventories
 (Vorräte)
 
-2010
+2016
 
 keine
 
@@ -1323,7 +1322,7 @@ IPSAS 13
 Leases
 (Leasing)
 
-2010
+2016
 
 keine
 
@@ -1332,236 +1331,189 @@ IPSAS 14
 Events after the Reporting Date
 (Ereignisse nach dem Bilanzstichtag)
 
-2010
+2017
 
 keine
-
-4
-
-Begründung
-
-Finanzhaushaltverordnung
-
-Anhang
-
-610.110
-
-Standard
-
-Bezeichnung 1)
-
-Stand
-
-Abweichung
 
 IPSAS 15
 
-Financial Instruments: Disclosure and Presentation
-(Finanzinstrumente: Offenlegung
-und Darstellung)
+Financial Instruments: Disclosure and
+Presentation
+(Finanzinstrumente: Offenlegung und
+Darstellung)
 
 2010
 
 keine
 
-2010
+IPSAS 15 wurde ersetzt durch IPSAS 28 bis 30.
+IPSAS 15 ist nicht mehr anwendbar und wurde
+entfernt.
 
-Abweichung zu IPSAS 16.27
-und 16.42: Die Verbuchung
-der erhaltenen Investitionsbeiträge als Minusaktivposition
-ist nicht IPSAS-konform, weil
-die Aktiv- und Passivseite
-nicht korrekt bewertet ist.
+2017
 
-Ein Ausweis als Passivposition würde sich auf die Schuldenbremse auswirken; eine Anpassung der Schuldenbremse wäre notwendig.
-Der Beitrag soll an der gleichen
-Position wie bei der Anlage ausgewiesen werden.
-Der Komponentenansatz wurde nicht
-angewendet, weil der Verzicht keinen wesentlichen Einfluss auf die
-Bewertung der Tiefbauten hat, der
-Aufwand für die Umsetzung jedoch
-sehr hoch wäre.
-Der Beitrag soll an der gleichen
-Position wie bei der Anlage ausgewiesen werden.
+Abweichung zu IPSAS 16.27 und 16.42: Die
+Verbuchung der erhaltenen Investitionsbeiträge als Minusaktivposition bei den entsprechenden Sachanlagen ist nicht IPSASkonform.
+
+Ein Ausweis als Passivposition würde sich auf
+die Schuldenbremse auswirken; eine Anpassung
+der Schuldenbremse wäre notwendig.
+
+2017
+
+Abweichung zu IPSAS 17.59 f: Bei den
+Tiefbauten wird der Komponentenansatz
+nicht angewendet.
+Abweichung zu IPSAS 17.26 f: Die Verbuchung der erhaltenen Investitionsbeiträge als
+
+Der Komponentenansatz wird nicht angewendet,
+weil der Verzicht keinen wesentlichen Einfluss
+auf die Bewertung der Tiefbauten hat, der Aufwand für die Umsetzung jedoch sehr hoch wäre.
 
 IPSAS 16
+
+IPSAS 17
 
 Investment Property
 (Renditeliegenschaften)
 
-IPSAS 17
-
 Property, Plant and Equipment
 (Sachanlagen)
 
-2010
+3
 
-Bei den Tiefbauten wird der
-Komponentenansatz nicht
-angewendet.
-Die Verbuchung der erhaltenen Investitionsbeiträge als
-Minusaktivposition ist nicht
-IPSAS-konform, weil die Aktiv und Passivseite nicht korrekt bewertet ist.
+Finanzhaushaltverordnung
 
+Standard
+
+Bezeichnung2)
+
+Anhang
+
+Stand3)
+
+Abweichung
+
+610.110
+
+Erklärung
+
+Minusaktivposition bei den entsprechenden
+Sachanlagen ist nicht IPSAS-konform.
 IPSAS 18
 
 Segment Reporting
 (Segmentberichterstattung)
 
-2010
+2017
 
 keine
-5
-
-Begründung
-
-Anhang
-
-610.110
-
-Finanzordnung
-
-Standard
-
-Bezeichnung 1)
-
-Stand
-
-Abweichung
 
 IPSAS 19
 
-Provisions, Contingent Liabilities and Contingent Assets
+Provisions, Contingent Liabilities and
+Contingent Assets
 (Rückstellungen, Eventualverbindlichkeiten und Eventualaktiven)
 
-2006
+2017
 
 keine
 
 IPSAS 20
 
 Related Party Disclosures
-(Nahe stehende Personen und
-Einheiten)
+(Nahe stehende Personen und Einheiten)
 
-2010
+2016
 
 keine
 
 IPSAS 21
 
-Impairment of Non-Cash- Generating Assets
-(Dauernde Wertminderung von
-nicht Einnahmen generierenden
-Vermögenswerten)
+Impairment of Non-Cash-Generating
+Assets
+(Dauernde Wertminderung von nicht
+Einnahmen generierenden Vermögenswerten)
 
-2010
+2017
 
 keine
 
 IPSAS 22
 
-Disclosure of Financial Information about the General Government Sector
-(Ausweis von Finanzinformationen über den allgemeinen Regierungssektor)
+Disclosure of Financial Information
+about the General Government Sector
+(Ausweis von Finanzinformationen
+über den allgemeinen Regierungssektor)
 
-2006
+2016
 
-Keine Anwendung vorgesehen. Anwendung nicht bindend.
+Keine Anwendung vorgesehen. Anwendung
+nicht bindend
 
-6
+IPSAS 23
 
-Begründung
+Revenue from Non-Exchange Transactions (Taxes and Transfers)
+(Erlöse, denen kein Austauschvorgang
+zugrundeliegt (Steuern und Transferzahlungen))
+
+2017
+
+Abweichung zu IPSAS 23.22: Der Steuerertrag wird nicht gemäss dem Eintritt des steuerbaren Ereignisses verbucht.
+
+Die periodischen Steuererträge werden nach
+Fälligkeit verbucht, d.h. erst im dem Steuerjahr
+folgenden Jahr. Bei Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr nach Eintritt
+des steuerbaren Ereignisses (Steuerperiode). Aus
+
+4
 
 Finanzhaushaltverordnung
 
 Standard
 
-Bezeichnung 1)
+Bezeichnung2)
 
 Anhang
 
-Stand
-
-610.110
+Stand3)
 
 Abweichung
 
-Begründung
-Die periodischen Steuererträge werden nach Fälligkeit verbucht, d.h.
-erst im dem Steuerjahr folgenden
-Jahr. Bei Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr
-nach Eintritt des steuerbaren Ereignisses (Steuerperiode). Aus diesem
-Grund werden die Steuererträge erst
-im dem Steuerjahr folgenden Jahr
-fällig. Diese Methode wird konsequent auf alle periodischen Steuern
-angewandt. Die im Rahmen der Abgrenzungen geschätzten Beträge
-basieren auf objektiven Faktoren.
-Der Schätzungsalgorithmus ist dokumentiert.
+610.110
 
-IPSAS 23
-
-Revenue from Non-ExchangeTransactions (Taxes and Transfers)
-(Erlöse, denen kein Austauschvorgang zugrund liegt (Steuern
-und Transferzahlungen)
-
-2010
-
-Abweichung zu IPSAS 23.22:
-Der Steuerertrag wird nicht
-gemäss dem Eintritt des steuerbaren Ereignisses verbucht.
+Erklärung
+diesem Grund werden die Steuererträge erst im
+dem Steuerjahr folgenden Jahr fällig. Diese Methode wird konsequent auf alle periodischen
+Steuern angewandt. Die im Rahmen der Abgrenzungen geschätzten Beträge basieren auf objektiven Faktoren. Der Schätzungsalgorithmus ist
+dokumentiert.
 
 IPSAS 24
 
-Presentation of Budget Information in Financial Statements
-(Darstellung von Budget Informationen in Jahresabschlüssen)
+Presentation of Budget Information in
+Financial Statements
+(Darstellung von Budget Informationen
+in Jahresabschlüssen)
 
-2006
+2016
 
 keine
 
-7
+IPSAS 25
 
-Anhang
-
-610.110
-
-Standard
-
-Bezeichnung 1)
-
-Finanzordnung
-
-Stand
-
-Abweichung
-
-Begründung
-Die Pensionskasse legt eine FERkonforme Rechnung ab. Die Zahlen
-in der Bilanz des Kantons stimmen
-somit mit den Zahlen der Pensionskasse überein, da beide in diesem
-Bereich FER anwenden (die gleiche
-Über- oder Unterdeckung wird
-kommuniziert).
-Keine Rückstellungen auf Basis von
-dynamischen Berechnungen vorgenommen, da der Aufwand den Nutzen nicht gerechtfertigt.
-
-Employee Benefits (Leistungen
-an Arbeitnehmer)
+Employee Benefits
+(Leistungen an Arbeitnehmer)
 
 2010
 
-IPSAS 25 wird nicht angewendet, Abbildung Personalvorsorge gem. Swiss GAAP
-FER 16.
-Die anwartschaftlichen Dienstaltersgeschenke werden nach
-statischer Methode ermittelt.
+keine
 
 IPSAS 26
 
-Impairment of Cash-Generating
-Assets
+Impairment of Cash-Generating Assets
 (Wertminderung zahlungsmittelgenerierender Vermögenswerte)
 
-2010
+2017
 
 keine
 
@@ -1570,7 +1522,7 @@ IPSAS 27
 Agriculture
 (Landwirtschaft)
 
-2009
+2017
 
 keine
 
@@ -1579,62 +1531,216 @@ IPSAS 28
 Financial Instruments: Presentation
 (Finanzinstrumente: Definition)
 
-2010
+2016
 
 keine
 
-IPSAS 25
-
-8
-
-Finanzhaushaltverordnung
-
-Anhang
-
-610.110
-
-Standard
-
-Bezeichnung 1)
-
-Stand
-
-Abweichung
+IPSAS 28 – 30 haben IPSAS 15 ersetzt.
 
 IPSAS 29
 
-Financial Instruments: Recognition and Measurement
-(Finanzinstrumente: Bilanzierung und Bewertung)
+Financial Instruments: Recognition and
+Measurement
+(Finanzinstrumente: Bilanzierung und
+Bewertung)
 
-2010
+2017
 
 keine
+
+IPSAS 28 – 30 haben IPSAS 15 ersetzt.
+
+IPSAS 25 wurde ersetzt durch IPSAS 39.
+IPSAS 25 ist nicht mehr anwendbar und wurde
+entfernt.
+
+5
+
+Finanzhaushaltverordnung
+
+Standard
+
+Bezeichnung2)
 
 IPSAS 30
 
 Financial Instruments: Disclosures
 (Finanzinstrumente: Offenlegung)
 
-2010
+IPSAS 31
+
+Anhang
+
+Stand3)
+
+610.110
+
+Abweichung
+
+Erklärung
+
+2016
 
 keine
 
-IPSAS 31
+IPSAS 28 – 30 haben IPSAS 15 ersetzt.
 
 Intangible Assets
 (immaterielle Vermögenswerte)
 
-2010
+2017
 
 keine
 
-Swiss GAAP
+IPSAS 32
+
+Service Concession Arrangements:
+Grantor
+(Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber)
+
+2016
+
+Derzeit noch keine Anwendung.
+
+IPSAS 33
+
+First-time Adoption of Accrual Basis
+IPSASs
+(erstmalige Anwendung der auf periodengerechter Abgrenzung basierenden
+IPSAS)
+
+2017
+
+keine
+
+IPSAS 34
+
+Separate Financial Statements
+(separate Abschlüsse)
+
+2016
+
+keine
+
+IPSAS 34 hat IPSAS 6 teilweise ersetzt.
+
+IPSAS 35
+
+Consolidated Financial Statements
+(Konzernabschlüsse)
+
+2017
+
+Derzeit noch keine Anwendung.
+
+IPSAS 35 ersetzt teilweise IPSAS 6.
+Die Evaluation des Anwendungsbereichs und der
+Auswirkungen des Standards auf die Rechnung
+des Kantons ist noch im Gang.
+
+IPSAS 36
+
+Investements in Associates and Joint
+Ventures
+(Anteile an assoziierten Unternehmen
+und Gemeinschaftsunternehmen (Joint
+Ventures))
+
+2017
+
+keine
+
+IPSAS 36 hat IPSAS 7 und IPSAS 8 teilweise
+ersetzt.
+
+IPSAS 37
+
+Joint Arrangements
+
+2017
+
+keine
+
+IPSAS 37 hat IPSAS 8 teilweise ersetzt.
+
+Die Evaluation des Anwendungsbereichs und der
+Auswirkungen des Standards auf die Rechnung
+des Kantons ist noch im Gang.
+
+6
+
+Finanzhaushaltverordnung
+
+Standard
+
+Bezeichnung2)
+
+Anhang
+
+Stand3)
+
+610.110
+
+Abweichung
+
+Erklärung
+
+Derzeit noch keine Anwendung.
+
+IPSAS 38 ersetzt teilweise IPSAS 6 - 8.
+Die Evaluation des Anwendungsbereichs und der
+Auswirkungen des Standards auf die Rechnung
+des Kantons ist noch im Gang.
+
+(gemeinsame Vereinbarungen)
+
+IPSAS 38
+
+IPSAS 39
+
+Disclosure of Interests in Other Entities
+(Angaben zu Beteiligungen an anderen
+Unternehmungen)
+
+Employee Benefits
+(Leistungen an Arbeitnehmer)
+
+2016
+
+2016
+
+IPSAS 39 wird nicht angewendet. Die Abbildung der Personalvorsorgeverpflichtungen erfolgt gemäss Swiss GAAP FER 16.
+Die anwartschaftlichen Dienstaltersgeschenke werden nach statischer Methode ermittelt.
+
+IPSAS 40
+
+Public Sector Combinations
+(Zusammenschlüsse im öffentlichen
+Sektor)
+
+2017
+
+keine
+
+Swiss
+GAAP
 FER 16
 
 Vorsorgeverpflichtungen
 
+2010
+
 keine
 
-9
+IPSAS 39 hat IPSAS 25 ersetzt.
+Die Pensionskasse (PKBS) legt eine Swiss
+GAAP FER-konforme Rechnung vor. Die Zahlen
+in der Bilanz des Kantons stimmen somit mit den
+Zahlen der Pensionskasse überein, da beide in
+diesem Bereich Swiss GAAP FER anwenden (die
+gleiche Über- oder Unterdeckung wird kommuniziert).
+Es werden keine Rückstellungen auf Basis von
+dynamischen Berechnungen vorgenommen, da
+der Aufwand den Nutzen nicht rechtfertigt.
 
-Begründung
+7
