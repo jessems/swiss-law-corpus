@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "369.11"
 title: "Verordnung über den Swisslos Sportfonds"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/9377/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2607"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Swisslos Sportfonds *
-Vom 20. Januar 2009 (Stand 1. Juni 2015)
+Vom 20. Januar 2009 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 der Kantonsverfassung vom 17. Mai 19841),
@@ -23,17 +23,16 @@ beschliesst:
 § 1*
 Ziel
 1
-Die Mittel des Swisslos Sportfonds werden zur Förderung sportlicher Tätigkeiten und zur Schaffung günstiger Voraussetzungen für sportliche Aktivitäten verwendet.
+Die Mittel des Swisslos Sportfonds werden zur Förderung sportlicher Tätigkeiten und zur Schaffung günstiger Voraussetzungen für sportliche Aktivitäten
+verwendet.
 § 2*
 Mittel
 1
 Dem Swisslos Sportfonds werden jährlich 25% des dem Kanton zufallenden
 Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie sowie fallweise anderweitige Zuwendungen zugewiesen.
 1bis
-In Abweichung zum in Absatz 1 festgelegten Prozentsatz werden dem
-Swisslos Sportfonds für die Jahre 2014 bis und mit 2018 jährlich 29% des dem
-Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale
-Landeslotterie zugewiesen. *
+In Abweichung zum in Abs. 1 festgelegten Prozentsatz werden dem Swisslos Sportfonds für die Jahre 2019 und 2020 jährlich 30 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie
+zugewiesen. *
 2
 Nicht beanspruchte Mittel dienen als Rückstellung für grössere Vorhaben.
 § 2a *
@@ -61,9 +60,8 @@ GS 36.0917
 
 2
 
-Es veröffentlicht regelmässig im Amtsblatt und auf der Homepage
-www.bl.ch/swisslos, in der Regel im 1. Quartal, eine Zusammenstellung sämtlicher gesprochener Beiträge und informiert umfassend und transparent über die
-Beitragszuweisungen.
+Es veröffentlicht regelmässig im Amtsblatt und auf der Homepage www.bl.ch/
+swisslos, in der Regel im 1. Quartal, eine Zusammenstellung sämtlicher gesprochener Beiträge und informiert umfassend und transparent über die Beitragszuweisungen.
 § 4
 Kompetenzen
 1
@@ -223,7 +221,7 @@ Sportveranstaltungen mit rein kommerziellem Charakter.
 § 12
 Gesuche
 1
-Gesuche sind mit den offiziellen Gesuchsformularen an das Sportamt zu richten.
+Gesuche sind mit den offiziellen Gesuchsformularen an das Sportamt zu rich ten.
 2
 Neu gegründete Verbände und Vereine haben den Gesuchsunterlagen Statuten, Gründungsprotokoll, Vorstands- und Mitgliederlisten beizulegen.
 3
@@ -270,7 +268,7 @@ Nutzerinnen und Nutzer (qualitativ und quantitativ)
 Baurechtsvertrag oder Nutzungsvereinbarung
 4
 Den Beitragsgesuchen für Sportanlagen und Bauten sowie für Gebäude und
-Anlagen, die dem Sport im weitesten Sinne dienen, mit einem Unterstützungsbeitrag von weniger als CHF 20'000.00 sind das Gesuch, der Projektbeschrieb,
+Anlagen, die dem Sport im weitesten Sinne dienen, mit einem Unterstützungs beitrag von weniger als CHF 20'000.00 sind das Gesuch, der Projektbeschrieb,
 das Budget sowie das Finanzierungskonzept beizulegen. *
 § 13
 Termine
@@ -279,13 +277,11 @@ Das Sportamt legt die Termine für die Gesuchseinreichung und für die Abrechnun
 2
 Werden diese Termine nicht eingehalten, werden keine Beiträge ausgerichtet.
 3
-Die Beitragszusicherung für Sportanlagen und Sportbauten sowie für Gebäude und Anlagen, die dem Sport im weitesten Sinn dienen verliert ihre Gültigkeit,
-sofern der Baubeginn nicht innert 12 Monaten ab Datum der Verfügung über
-die Beitragsgewährung erfolgt ist.
+Die Beitragszusicherung für Sportanlagen und Sportbauten sowie für Gebäude und Anlagen, die dem Sport im weitesten Sinn dienen verliert ihre Gültigkeit, sofern der Baubeginn nicht innert 12 Monaten ab Datum der Verfügung
+über die Beitragsgewährung erfolgt ist.
 § 13a * Promotion von Swisslos Sportfonds
 1
-Es werden jährlich finanzielle Mittel, maximal CHF 50'000.--, für die Promotion
-und Kommunikation vom Swisslos Sportfonds vorgesehen.
+Es werden jährlich finanzielle Mittel, maximal CHF 50'000.--, für die Promotion und Kommunikation vom Swisslos Sportfonds vorgesehen.
 § 13b * Verwendung von Logos, Inseraten und Banden
 1
 Die kantonalen und regionalen Sportverbände, die Sportorganisationen und
@@ -525,6 +521,16 @@ geändert
 
 GS 2015.029
 
+28.08.2018
+
+01.01.2019
+
+§ 2 Abs. 1bis
+
+geändert
+
+GS 2018.092
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0917
@@ -593,6 +599,16 @@ GS 37.398
 eingefügt
 
 GS 2014.065
+
+§ 2 Abs. 1bis
+
+28.08.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.092
 
 § 2a
 
