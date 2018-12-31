@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "114.11"
 title: "Verordnung zum Integrationsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/114.11/versions/2237/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/114.11/versions/2243/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Integrationsgesetz
 
 (Integrationsverordnung)
 
-Vom 18.12.2007 (Stand 01.03.2013)
+Vom 18.12.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -56,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Die Verpflichtung zur Absolvierung eines Sprach- oder Integrationskurses hat die Befähigung zur Teilnahme am wirtschaftlichen, sozialen und kulturellen Leben (Art. 4 Absatz 2 AuG) und die Herstellung der Chancengleichheit (§ 1 Absatz 3 zweiter Satz IntegrG) zum Ziel.
 
-<sup>2</sup> Das Amt für Migration kann Integrationsvereinbarungen abschliessen mit Ausländerinnen und Ausländern:
+<sup>2</sup> Das Amt für Migration und Bürgerrecht kann Integrationsvereinbarungen abschliessen mit Ausländerinnen und Ausländern: \*
 
 - a. die in den Kanton zuziehen und die aufgrund mangelnder Sprachkenntnisse nicht in der Lage sind, selbständig in den Angelegenheiten des täglichen Lebens zu handeln, oder
 - b. deren Aufenthaltsbewilligung zu erneuern oder zu verlängern ist und bei denen erhebliche Defizite der Integration im Sinne von § 1 dieser Verordnung vorliegen, insbesondere wenn sie nicht in der Lage sind, selbständig in den Angelegenheiten des täglichen Lebens zu handeln.
@@ -110,6 +110,7 @@ GS 36.0491
 | 15.01.2013 | 01.03.2013 | § 8 | totalrevidiert | wg. GS 38.12 |
 | 15.01.2013 | 01.03.2013 | § 9 Abs. 1 | geändert | wg. GS 38.12 |
 | 15.01.2013 | 01.03.2013 | § 10 | totalrevidiert | wg. GS 38.12 |
+| 05.06.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | GS 2018.040 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -119,6 +120,7 @@ GS 36.0491
 | § 2 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 3 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 5 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
+| § 6 Abs. 2 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
 | § 7 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 8 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 9 Abs. 1 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
