@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3169/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2018)
+vom 12.12.2000 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -75,13 +75,24 @@ beschliesst:
 
 <sup>1</sup> Für die Festlegung des steuerbaren Einkommens wird die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer sinngemäss angewendet.
 
-<sup>2</sup> Das steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den in § 21 Absatz 3 StG erwähnten Vermögenswerten ergibt.
+<sup>2</sup> Das steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den in § 21 Absatz 5 StG erwähnten Vermögenswerten ergibt. \*
 
 ### 1.2.2 Einkommenssteuer
 
 ###### § 8 Salärnachgenuss
 
 <sup>1</sup> Leistungen, die der Arbeitgeber oder die Arbeitgeberin einer unselbständigerwerbenden Person nach deren Tod noch erbringt (Gehalt usw.), sind bei der Person, die diese Leistungen erhält, als steuerpflichtiges Einkommen zu erfassen.
+
+###### § 8a \* Geldspielgewinne
+
+<sup>1</sup> Steuerfrei sind nur
+
+- a. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017[^5] (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
+- b. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
+- c. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
+- d. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
+
+<sup>2</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Absatz 1b–d steuerfrei sind, werden fünf Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Absatz 1b werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken, abgezogen.
 
 ###### § 9 Unterhaltsbeiträge
 
@@ -102,7 +113,7 @@ beschliesst:
 
 ###### § 11 Berufskosten
 
-<sup>1</sup> Für den Abzug der Berufskosten gelten die Bestimmungen der Verordnung über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer und der Expatriates-Verordnung[^5] sinngemäss.
+<sup>1</sup> Für den Abzug der Berufskosten gelten die Bestimmungen der Verordnung über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer und der Expatriates-Verordnung[^6] sinngemäss.
 
 <sup>2</sup> Das Finanzdepartement berücksichtigt bei der Festlegung der Pauschalansätze die Pauschalansätze der direkten Bundessteuer.
 
@@ -124,7 +135,7 @@ beschliesst:
 
 ###### § 12a \* Behinderungsbedingte Kosten
 
-<sup>1</sup> Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes[^6] entstehen, soweit sie nicht durch Dritte getragen werden.
+<sup>1</sup> Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes[^7] entstehen, soweit sie nicht durch Dritte getragen werden.
 
 <sup>2</sup> Das Finanzdepartement erlässt Richtlinien zu den behinderungsbedingten Kosten unter Berücksichtigung der entsprechenden Vollzugsbestimmungen des Bundesrechts.
 
@@ -146,9 +157,7 @@ beschliesst:
 
 <sup>1</sup> Die Abzüge nach § 40 Absätze 1g und k StG werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
 
-###### § 14a \* Teilung des Versicherungsabzugs für Kinder, des Kinderabzugs und des Steuerfreibetrages für Kinder
-
-<sup>1</sup> Bei getrennter Besteuerung der Eltern werden der Versicherungsabzug für Kinder nach § 40 Absatz 1g StG, der Kinderabzug nach § 42 Absatz 1a StG und der steuerfreie Betrag nach § 52 Absatz 1c StG hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c StG für das Kind geltend gemacht werden.
+###### § 14a \* …
 
 ###### § 14b \* Kosten für die Drittbetreuung von Kindern \*
 
@@ -279,7 +288,7 @@ beschliesst:
 
 ###### § 32
 
-<sup>1</sup> Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^7] sinngemäss.
+<sup>1</sup> Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^8] sinngemäss.
 
 ## 1.6 Bezug
 
@@ -307,7 +316,7 @@ beschliesst:
 
 ###### § 36a \* Akontorechnungen
 
-<sup>1</sup> Akontorechnungen werden unter Berücksichtigung der bis zum 15. Mai des Steuerjahres der Dienststelle Steuern des Kantons gemeldeten Steuereinheiten erstellt. Liegt bis zu diesem Zeitpunkt keine Meldung vor, erfolgt die Rechnungsstellung mit den Steuereinheiten des letzten Steuerjahres.
+<sup>1</sup> Akontorechnungen werden unter Berücksichtigung der bis zum 30. April des Steuerjahres der Dienststelle Steuern des Kantons gemeldeten Steuereinheiten erstellt. Liegt bis zu diesem Zeitpunkt keine Meldung vor, erfolgt die Rechnungsstellung mit den Steuereinheiten des letzten Steuerjahres. \*
 
 ###### § 37 Rückerstattung bezahlter Beträge
 
@@ -348,7 +357,7 @@ beschliesst:
 
 ###### § 42 Erlassentscheid
 
-<sup>1</sup> Bei Behandlung von Erlassgesuchen ist die Verordnung über die Behandlung von Erlassgesuchen für die direkte Bundessteuer sinngemäss anzuwenden.
+<sup>1</sup> Bei Behandlung von Erlassgesuchen sind das Bundesgesetz über die direkte Bundessteuer (DBG)[^9] und die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)[^10] sinngemäss anzuwenden. \*
 
 <sup>2</sup> Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusprechen.
 
@@ -428,27 +437,27 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^8],
-- b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^9],
-- c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^10],
-- d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^11],
-- e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^12],
-- f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom 9. September 1986[^13],
-- g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[^14].
+- a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^11],
+- b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^12],
+- c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^13],
+- d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^14],
+- e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^15],
+- f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom 9. September 1986[^16],
+- g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[^17].
 
 ###### § 53 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^15] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^18] geändert:
 
-- a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^16],
-- b. Verordnung zum Stipendiengesetz vom 4. September 1992[^17],
-- c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^18],
-- d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^19],
-- e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^20],
-- f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^21],
-- g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^22],
-- h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^23],
-- i. Sozialhilfeverordnung vom 13. Juli 1990[^24].
+- a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^19],
+- b. Verordnung zum Stipendiengesetz vom 4. September 1992[^20],
+- c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^21],
+- d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^22],
+- e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^23],
+- f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^24],
+- g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^25],
+- h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^26],
+- i. Sozialhilfeverordnung vom 13. Juli 1990[^27].
 
 ## 3.2 … \*
 
@@ -471,6 +480,8 @@ G 2000 430
 | § 1 Abs. 3 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
 | § 4 Abs. 2 | 18.11.2008 | 01.01.2009 | geändert | G 2008 409 |
 | § 5 | 18.11.2008 | 01.01.2009 | aufgehoben | G 2008 409 |
+| § 7 Abs. 2 | 18.12.2018 | 01.01.2019 | geändert | G 2018-103 |
+| § 8a | 18.12.2018 | 01.01.2019 | eingefügt | G 2018-103 |
 | § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | G 2012 321 |
 | § 10 Abs. 4 | 27.11.2012 | 01.01.2013 | geändert | G 2012 321 |
 | § 12 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
@@ -483,6 +494,7 @@ G 2000 430
 | § 12d | 14.03.2017 | 01.01.2018 | aufgehoben | G 2017-051 |
 | § 13 Abs. 3 | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
 | § 14a | 08.06.2010 | 01.01.2011 | eingefügt | G 2010 101 |
+| § 14a | 18.12.2018 | 01.01.2019 | aufgehoben | G 2018-103 |
 | § 14b | 08.06.2010 | 01.01.2011 | eingefügt | G 2010 101 |
 | § 14b | 14.03.2017 | 01.01.2018 | Titel geändert | G 2017-051 |
 | § 14b Abs. 1 | 14.03.2017 | 01.01.2018 | geändert | G 2017-051 |
@@ -504,9 +516,11 @@ G 2000 430
 | § 33 Abs. 2 | 15.11.2016 | 01.01.2017 | geändert | G 2016-51 |
 | § 33 Abs. 3 | 15.11.2016 | 01.01.2017 | aufgehoben | G 2016-51 |
 | § 36a | 30.04.2013 | 01.07.2013 | eingefügt | G 2013 169 |
+| § 36a Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | G 2018-103 |
 | § 37 Abs. 3 | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
 | § 41 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | § 41 Abs. 5 | 03.03.2015 | 01.01.2016 | aufgehoben | G 2015 89 |
+| § 42 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | G 2018-103 |
 | § 43 Abs. 3 | 30.04.2013 | 01.07.2013 | aufgehoben | G 2013 169 |
 | § 49 Abs. 2 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | § 50 Abs. 1 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
@@ -567,28 +581,36 @@ G 2000 430
 | 14.03.2017 | 01.01.2018 | § 12d | aufgehoben | G 2017-051 |
 | 14.03.2017 | 01.01.2018 | § 14b | Titel geändert | G 2017-051 |
 | 14.03.2017 | 01.01.2018 | § 14b Abs. 1 | geändert | G 2017-051 |
+| 18.12.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 8a | eingefügt | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 14a | aufgehoben | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 36a Abs. 1 | geändert | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 42 Abs. 1 | geändert | G 2018-103 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
 [^3]: SRL Nr. 647
 [^4]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 25, 26, 31 und 41 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-[^5]: SR 642.118.3
-[^6]: SR 151.3
-[^7]: SR 642.113
-[^8]: G 1986 161 (SRL Nr. 620a)
-[^9]: G 1990 508 (SRL Nr. 620b)
-[^10]: G 1992 298 (SRL Nr. 620c)
-[^11]: G 1975 58 (SRL Nr. 621)
-[^12]: V XVI 140 (SRL Nr. 623)
-[^13]: G 1986 154 (SRL Nr. 647a)
-[^14]: V XIV 900 (SRL Nr. 661)
-[^15]: Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
-[^16]: SRL Nr. 210
-[^17]: SRL Nr. 575a
-[^18]: SRL Nr. 627
-[^19]: SRL Nr. 631
-[^20]: SRL Nr. 665
-[^21]: SRL Nr. 688
-[^22]: SRL Nr. 866a
-[^23]: SRL Nr. 875
-[^24]: SRL Nr. 892a
+[^5]: SR 935.51; BBl 2017 6245
+[^6]: SR 642.118.3
+[^7]: SR 151.3
+[^8]: SR 642.113
+[^9]: SR 642.11
+[^10]: SR 642.121
+[^11]: G 1986 161 (SRL Nr. 620a)
+[^12]: G 1990 508 (SRL Nr. 620b)
+[^13]: G 1992 298 (SRL Nr. 620c)
+[^14]: G 1975 58 (SRL Nr. 621)
+[^15]: V XVI 140 (SRL Nr. 623)
+[^16]: G 1986 154 (SRL Nr. 647a)
+[^17]: V XIV 900 (SRL Nr. 661)
+[^18]: Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
+[^19]: SRL Nr. 210
+[^20]: SRL Nr. 575a
+[^21]: SRL Nr. 627
+[^22]: SRL Nr. 631
+[^23]: SRL Nr. 665
+[^24]: SRL Nr. 688
+[^25]: SRL Nr. 866a
+[^26]: SRL Nr. 875
+[^27]: SRL Nr. 892a
