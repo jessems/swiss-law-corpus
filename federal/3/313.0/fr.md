@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)"
 short: "DPA"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20161001-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit pénal administratif
 313.0
 
 (DPA)
-du 22 mars 1974 (Etat le 1er octobre 2016)
+du 22 mars 1974 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64bis, 106 et 114 de la constitution1,2
@@ -87,8 +87,7 @@ Sont punissables l’instigation et la complicité en matière de contraventions
 III. Infractions
 commises dans
 une entreprise,
-par un
-mandataire etc.
+par un mandataire etc.
 1. Règle
 
 1 Lorsqu’une infraction est commise dans la gestion d’une personne
@@ -165,25 +164,22 @@ de l’amende
 Art. 10
 vertit en arrêts ou, s’il s’agit d’un adolescent, en détention. L’amende
 pour inobservation de prescriptions d’ordre ne peut être convertie.
-2 Le juge peut suspendre l’exécution de la peine infligée en conversion
+2 Le juge peut exclure la conversion de l’amende lorsque le condamné
 
-de l’amende, si les conditions prévues par l’art. 41 du code pénal
-suisse7 il sont réalisées, ou exclure la conversion lorsque le condamné
 apporte la preuve qu’il est, sans sa faute, dans l’impossibilité de payer.
-Il ne peut cependant exclure la conversion ou octroyer le sursis en cas
-d’infraction intentionnelle si, en outre, dans les cinq ans qui ont précédé l’infraction, le condamné a déjà été puni pour infraction à la
-même loi administrative, à moins qu’il ne se soit agi d’une inobservation de prescriptions d’ordre.
+Il ne peut cependant exclure la conversion en cas d’infraction intentionnelle si, en outre, dans les cinq ans qui ont précédé l’infraction, le
+condamné a déjà été puni pour infraction à la même loi administrative,
+à moins qu’il ne se soit agi d’une inobservation de prescriptions
+d’ordre.7
 3 En cas de conversion, un jour d’arrêts ou de détention sera compté
 
 pour 30 francs d’amende, mais la durée de la peine ne pourra dépasser
 trois mois. Lorsque des acomptes ont été versés, le juge réduit la peine
 proportionnellement.
-4 Lorsque
+4 Lorsque l’amende est payée après avoir été convertie, la peine de-
 
-l’amende est payée après avoir été convertie, la peine
-devient caduque dans la mesure où elle n’a pas encore été exécutée.
+vient caduque dans la mesure où elle n’a pas encore été exécutée.
 Art. 11
-
 VI. Prescription
 
 1 En matière de contraventions, l’action pénale se prescrit par deux
@@ -199,7 +195,9 @@ en tout cas acquise lorsque le délai sera dépassé de moitié.
 7
 
 RS 311.0. Actuellement: l’art. 49.
-RS 311.0. Actuellement: l’art. 42.
+Nouvelle teneur selon l’annexe ch. II 6 de la LF du 15 juin 2018 sur les établissements
+financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
+FF 2015 8101).
 
 3
 
@@ -277,9 +275,9 @@ Droit pénal administratif. LF
 
 313.0
 
-Chapitre deuxième: Dispositions spéciales8
+Chapitre deuxième: Dispositions spéciales
 Art. 14
-A. Infractions
+A. Infractions8
 I. Escroquerie en
 matière de
 prestations et de
@@ -318,7 +316,7 @@ liberté, une peine pécuniaire est également prononcée.10
 9
 10
 
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
+À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
 la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
 LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. III de la LF du 17 juin 1994, en vigueur depuis le
@@ -440,8 +438,7 @@ une maison.
 4 La
 
 personne arrêtée provisoirement sera amenée immédiatement
-devant le fonctionnaire enquêteur de l’administration; les objets
-séquestrés seront remis sans délai.
+devant le fonctionnaire enquêteur de l’administration; les objets séquestrés seront remis sans délai.
 Art. 20
 
 II. Enquête
@@ -494,14 +491,6 @@ Art. 22
 2. Compétence à
 raison du lieu
 
-1 Le tribunal compétent est celui qui est désigné aux art. 31 à 37 du
-
-code de procédure pénale du 5 octobre 200716 ou celui du domicile du
-prévenu.17 Le choix entre ces juridictions appartient à l’administration.
-2 L’art. 40, al. 2 du CPP18 est applicable par analogie.19 Le Tribunal
-pénal fédéral20 rend sa décision sans être lié par le choix de
-l’administration.
-
 12
 13
 14
@@ -510,27 +499,34 @@ l’administration.
 
 16
 17
-18
 
 8
+
+1 Le tribunal compétent est celui qui est désigné aux art. 31 à 37 du
+
+code de procédure pénale du 5 octobre 200716 ou celui du domicile du
+prévenu.17 Le choix entre ces juridictions appartient à l’administration.
 
 Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000
 (RO 2000 2141; FF 1998 1253).
 RS 311.0
-Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 20 mars 2015 (Mise en œuvre de
-l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
-1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en
-vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte
-de cette mod. dans tout le texte.
+Nouvelle teneur selon l’annexe ch. 6 de la LF du 20 mars 2015 (Mise en œuvre de
+l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis
+le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte de cette
+mod. dans tout le texte.
 RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Actuellement: l’art. 345.
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 Droit pénal administratif. LF
 
 313.0
+
+2 L’art. 40, al. 2 du CPP18 est applicable par analogie.19 Le Tribunal
+pénal fédéral20 rend sa décision sans être lié par le choix de
+l’administration.
 
 Art. 23
 IV. Procédure
@@ -559,19 +555,7 @@ V. Ministère
 public de la
 Confédération
 
-Le Ministère public de la Confédération peut intervenir dans toute
-procédure judiciaire.
-Art. 25
-
-VI. Cour des
-plaintes26
-
-1 La cour des plaintes du Tribunal pénal fédéral connaît des plaintes et
-
-contestations qui lui sont soumises en vertu de la présente loi.
-2 S’il en est besoin pour sa décision, la cour des plaintes ordonne
-
-l’administration de preuves; elle peut requérir à cet effet les services de
+18
 19
 20
 21
@@ -581,26 +565,26 @@ l’administration de preuves; elle peut requérir à cet effet les services de
 24
 
 25
-26
 
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en
-vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+Le Ministère public de la Confédération peut intervenir dans toute
+procédure judiciaire.
+
+Actuellement: l’art. 345.
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
 Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003, en
 vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 RS 312.1
-Nouvelle teneur selon le ch. 2 de l’annexe à la Procédure pénale applicable aux mineurs du
+Nouvelle teneur selon l’annexe ch. 2 de la Procédure pénale applicable aux mineurs du
 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
 2008 2759).
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 19 déc. 2008 (Protection de
-l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+Nouvelle teneur selon l’annexe ch. 15 de la LF du 19 déc. 2008 (Protection de l’adulte,
+droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
 (RO 2011 725; FF 2006 6635).
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle expression selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en
-vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte
-de cette mod. dans tout le texte.
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 9
 
@@ -608,6 +592,16 @@ de cette mod. dans tout le texte.
 
 Droit pénal administratif
 
+Art. 25
+VI. Cour des
+plaintes26
+
+1 La cour des plaintes du Tribunal pénal fédéral connaît des plaintes et
+
+contestations qui lui sont soumises en vertu de la présente loi.
+2 S’il en est besoin pour sa décision, la cour des plaintes ordonne
+
+l’administration de preuves; elle peut requérir à cet effet les services de
 l’administration ou du juge d’instruction fédéral de la région linguistique intéressée.
 3 Lorsque
 
@@ -623,7 +617,7 @@ Art. 26
 B. Plainte au
 sujet des actes
 d’enquête
-I. A l’occasion
+I. À l’occasion
 de mesures de
 contrainte
 
@@ -653,10 +647,29 @@ Art. 27
 II. Autres actes
 d’enquête
 
+26
+
+27
+28
+
+10
+
 1 Les actes et les omissions du fonctionnaire enquêteur peuvent, si
 
 l’art. 26 n’est pas applicable, être l’objet d’une plainte adressée au
 directeur ou chef de l’administration.
+
+Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte de cette
+mod. dans tout le texte.
+RS 173.71
+Nouvelle teneur selon l’annexe ch. II 9 de la loi du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+Droit pénal administratif. LF
+
+313.0
+
 2 La décision rendue sur plainte est notifiée par écrit au plaignant; elle
 
 doit indiquer les voies de recours.
@@ -667,26 +680,13 @@ l’excès ou l’abus du pouvoir d’appréciation.
 4 Les al. 1, 2 et 3 sont applicables par analogie aux plaintes relatives
 
 aux actes d’enquête et aux omissions qui sont le fait de personnes agissant pour des organisations chargées de tâches de droit public par la
-27
-28
-
-10
-
-RS 173.71
-Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-Droit pénal administratif. LF
-
-313.0
-
 Confédération; toutefois, l’autorité qui statue en première instance est
 le département dont relève l’organisation.
 Art. 28
 III. Dispositions
 communes
 
-1 A qualité pour déposer plainte quiconque est atteint par l’acte d’en-
+1 À qualité pour déposer plainte quiconque est atteint par l’acte d’en-
 
 quête qu’il attaque, l’omission qu’il dénonce ou la décision sur plainte
 (art. 27, al. 2) et a un intérêt digne de protection à ce qu’il y ait annulation ou modification; le directeur ou chef de l’administration a aussi
@@ -729,25 +729,16 @@ a.
 
 s’ils ont un intérêt personnel à l’affaire;
 
-b.29
-
-s’ils sont le conjoint ou le partenaire enregistré de l’inculpé ou
-mènent de fait une vie de couple avec lui;
-
-bbis.30 s’ils sont parents ou alliés de l’inculpé en ligne directe ou en
-ligne collatérale jusqu’au troisième degré;
-
-29
-
-Nouvelle teneur selon le ch. 21 de l’annexe à la L du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-
 11
 
 313.0
 
 Droit pénal administratif
 
+b.29 s’ils sont le conjoint ou le partenaire enregistré de l’inculpé ou
+mènent de fait une vie de couple avec lui;
+bbis.30 s’ils sont parents ou alliés de l’inculpé en ligne directe ou en
+ligne collatérale jusqu’au troisième degré;
 c.
 
 s’il existe des circonstances de nature à leur donner l’apparence de prévention dans l’affaire.
@@ -789,10 +780,7 @@ que les autorités.
 5 Les contestations entre autorités fédérales sont tranchées par le Con-
 
 seil fédéral, les contestations entre Confédération et cantons ou entre
-cantons le sont par la cour des plaintes du Tribunal pénal fédéral. Les
-mesures de sûreté ordonnées sont maintenues jusqu’au moment où la
-contestation est tranchée.
-
+29
 30
 31
 32
@@ -800,18 +788,23 @@ contestation est tranchée.
 
 12
 
-Introduite par le ch. 21 de l’annexe à la L du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Introduite par l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis
+le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 RS 312.0
-Nouvelle teneur de la phrase selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en
-vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur de la phrase selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 Droit pénal administratif. LF
 
 313.0
 
+cantons le sont par la cour des plaintes du Tribunal pénal fédéral. Les
+mesures de sûreté ordonnées sont maintenues jusqu’au moment où la
+contestation est tranchée.
 Art. 31
 III. Délais
 
@@ -822,6 +815,52 @@ délais, à leur prolongation et à leur restitution.
 2 Dans la procédure judiciaire, les délais se déterminent conformément
 
 au CPP35.36
+Art. 31a37
+IV. Forme des
+communications
+et des notifications
+
+1 Les communications sont effectuées par écrit, sauf disposition con-
+
+traire de la loi.
+2 La notification a lieu par envoi recommandé ou d’une autre manière
+
+contre accusé de réception.
+3 La communication est réputée notifiée lorsqu’elle a été remise au
+
+destinataire, à un de ses employés ou à une personne de seize ans au
+moins vivant dans le même ménage. L’ordre de notifier la communication personnellement au destinataire est réservé.
+4 Elle est en outre réputée notifiée:
+
+34
+35
+36
+37
+
+a.
+
+en cas d’envoi recommandé, si celui-ci n’a pas été retiré: à
+l’expiration d’un délai de sept jours à compter de l’échec de la
+tentative de notification, si le destinataire devait s’attendre à
+une notification;
+
+b.
+
+si le destinataire à qui l’envoi doit être remis personnellement
+refuse de le réceptionner et que le refus est constaté par le porteur: le jour du refus de réceptionner.
+
+RS 172.021
+RS 312.0
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Introduit par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur
+depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+
+13
+
+313.0
+
+Droit pénal administratif
 
 Chapitre deuxième:
 Enquêtes et décisions pénales de l’administration
@@ -855,10 +894,6 @@ Art. 33
 II. Défenseur
 d’office
 
-34
-35
-36
-
 1 Lorsque l’inculpé n’est pas assisté d’une autre manière, l’administra-
 
 tion lui désigne d’office, en tenant compte de ses voeux dans la mesure
@@ -873,17 +908,6 @@ b.
 pour la durée de la détention préventive, si elle est maintenue
 au-delà de trois jours.
 
-RS 172.021
-RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-13
-
-313.0
-
-Droit pénal administratif
-
 2 Si, en raison de son indigence, l’inculpé ne peut se pourvoir d’un
 
 défenseur, il lui en est aussi désigné un d’office, à sa demande. Sont
@@ -892,26 +916,57 @@ exceptés les cas où n’entre en ligne de compte qu’une amende inférieure �
 
 cour des plaintes du Tribunal pénal fédéral (art. 25, al. 1), par l’administration, sur la base d’un tarif qu’établira le Conseil fédéral, l’indemnité étant comprise dans les frais de procédure; l’inculpé qui doit
 supporter les frais est tenu de la rembourser à la Confédération, dans
-les cas mentionnés à l’al. 1, lorsque son revenu ou sa fortune lui
-auraient permis de se faire assister par un défenseur.
-Art. 34
-B. Election de
-domicile
+les cas mentionnés à l’al. 1, lorsque son revenu ou sa fortune lui auraient permis de se faire assister par un défenseur.
 
-1 S’il n’est pas domicilié en Suisse, l’inculpé peut élire domicile dans
+14
 
-ce pays.
-2 Lorsque l’inculpé absent du pays a un domicile connu dans un Etat
+Droit pénal administratif. LF
 
-dont l’assistance judiciaire ne peut être requise, l’ouverture de la procédure pénale lui est notifiée par lettre recommandée, à moins que des
-motifs spéciaux ne s’y opposent; il est en même temps informé que,
-s’il veut exercer ses droits de partie dans la procédure, il doit élire
-domicile en Suisse. Faute de réponse à cette invitation dans les trente
-jours, la procédure est poursuivie comme s’il s’agissait d’un inculpé
-sans domicile connu.
-3 Ces dispositions sont applicables par analogie aux personnes tou-
+313.0
 
-chées par la confiscation.
+Art. 3438
+B. Notification
+I. Élection
+de domicile
+
+1 Les communications sont notifiées au domicile, au lieu de résidence
+
+habituel ou au siège des destinataires.
+2 Si l’inculpé a son domicile, son lieu de séjour habituel ou son siège à
+
+l’étranger, il doit élire en Suisse un domicile de notification. Les traités
+internationaux permettant la notification directe sont réservés.
+3 Les communications aux parties assistées d’un conseil juridique sont
+
+notifiées valablement à celui-ci.
+4 Ces dispositions sont applicables par analogie aux personnes concer-
+
+nées par la confiscation.
+Art. 34a39
+II. Notification
+par publication
+
+1 La notification a lieu par publication dans la Feuille fédérale:
+
+a.
+
+lorsque le lieu de séjour du destinataire est inconnu et n’a pu
+être déterminé en dépit des recherches qui peuvent raisonnablement être exigées;
+
+b.
+
+lorsqu’une notification n’est pas possible ou présente des difficultés extraordinaires;
+
+c.
+
+lorsque la partie ou son conseil juridique qui a son domicile,
+son lieu de séjour habituel ou son siège à l’étranger n’a pas élu
+de domicile de notification en Suisse.
+
+2 La communication est réputée notifiée le jour de la publication.
+3 Seul le dispositif de la décision finale est publié.
+4 Le procès-verbal final est réputé notifié même s’il n’a pas été publié.
+
 Art. 35
 C. Participation à 1 Le fonctionnaire enquêteur autorise l’inculpé et son défenseur à parl’administration
 ticiper à l’administration des preuves, à condition que la loi n’exclue
@@ -924,25 +979,30 @@ s’y oppose.
 
 seur de participer à l’administration des preuves lorsque leur présence
 entrave l’instruction.
+
+38
+39
+
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers,
+en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+Introduit par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur
+depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+
+15
+
+313.0
+
+Droit pénal administratif
+
 Art. 36
 D. Consultation
 des pièces
 
-37
-
-14
-
-Les art. 26 à 28 de la loi fédérale du 20 décembre 1968 sur la procédure administrative37 sont applicables par analogie.
-
-RS 172.021
-
-Droit pénal administratif. LF
-
-313.0
+Les art. 26 à 28 de la loi fédérale du 20 décembre 1968 sur la procédure administrative40 sont applicables par analogie.
 
 Sous-chapitre II: Enquête
 Art. 37
-A. Etendue
+A. Étendue
 
 1 Le fonctionnaire enquêteur de l’administration constate les faits et
 
@@ -980,27 +1040,28 @@ C. Auditions;
 informations
 I. Inculpé
 
+40
+
+16
+
 1 L’inculpé est d’abord invité à décliner son nom, son âge, sa profes-
 
 sion, son lieu d’origine et son domicile.
-2 Le fonctionnaire enquêteur donne connaissance à l’inculpé du fait
 
-qui lui est imputé. Il l’invite à s’expliquer sur l’inculpation et à énoncer les faits et les preuves à sa décharge.
-3 S’il
+RS 172.021
 
-ne s’agit pas de son premier interrogatoire, l’inculpé peut
-demander que son défenseur y assiste; celui-ci a le droit de poser des
-questions complémentaires par l’intermédiaire du fonctionnaire
-enquêteur.
-
-4 Si l’inculpé refuse de répondre, mention en est faite au dossier.
-
-15
+Droit pénal administratif. LF
 
 313.0
 
-Droit pénal administratif
+2 Le fonctionnaire enquêteur donne connaissance à l’inculpé du fait
 
+qui lui est imputé. Il l’invite à s’expliquer sur l’inculpation et à énoncer les faits et les preuves à sa décharge.
+3 S’il ne s’agit pas de son premier interrogatoire, l’inculpé peut de-
+
+mander que son défenseur y assiste; celui-ci a le droit de poser des
+questions complémentaires par l’intermédiaire du fonctionnaire enquêteur.
+4 Si l’inculpé refuse de répondre, mention en est faite au dossier.
 5 Le fonctionnaire enquêteur ne doit se permettre aucune contrainte,
 
 menace ou promesse, aucune indication contraire à la vérité, ni aucune
@@ -1019,48 +1080,49 @@ III. Témoins
 
 Art. 41
 manière, des témoins peuvent être entendus.
-2 Les art. 163 à 166 et 168 à 176 CPP38 et l’art. 48 de la loi fédérale du
+2 Les art. 163 à 166 et 168 à 176 CPP41 et l’art. 48 de la loi fédérale du
 
-4 décembre 1947 de procédure civile fédérale39 s’appliquent par analogie à l’audition et à l’indemnisation des témoins; si un témoin refuse,
+4 décembre 1947 de procédure civile fédérale42 s’appliquent par analogie à l’audition et à l’indemnisation des témoins; si un témoin refuse,
 sans motif légitime, de faire une déposition qui lui a été demandée par
-référence à l’art. 292 du code pénal40 et sous la menace des peines qui
+référence à l’art. 292 du code pénal43 et sous la menace des peines qui
 y sont prévues, il sera déféré au juge pénal pour insoumission à cette
-décision. 41
+décision. 44
 3 L’inculpé et son défenseur ont le droit d’assister à l’audition des
 
 témoins et de poser des questions complémentaires par l’intermédiaire
 du fonctionnaire enquêteur.
+
+41
+42
+43
+44
+
+RS 312.0
+RS 273
+RS 311.0
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+
+17
+
+313.0
+
+Droit pénal administratif
+
 Art. 42
+1 En règle générale, les inculpés et les témoins sont cités par écrit à
 IV. Citation et
 mandat d’amener
 
-1 En règle générale, les inculpés et les témoins sont cités par écrit à
-
 comparaître. Ils doivent être informés des conséquences légales du
 défaut.
+
 2 Si une personne régulièrement citée fait défaut sans excuse suffi-
 
 sante, elle peut être amenée par la police. Le fonctionnaire enquêteur
 décerne le mandat d’amener par écrit.
 3 Les frais résultant du défaut peuvent être mis à la charge de celui qui
 a fait défaut sans excuse.
-
-38
-39
-40
-41
-
-16
-
-RS 312.0
-RS 273
-RS 311.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-Droit pénal administratif. LF
-
-313.0
 
 Art. 43
 D. Expertise
@@ -1070,10 +1132,10 @@ D. Expertise
 de faits exigent des connaissances spéciales.
 2 L’occasion doit être offerte à l’inculpé de s’exprimer sur le choix des
 
-experts et sur les questions à leur poser.42 Au surplus, les art. 183 à
-185, 187, 189 et 191 CPP43 et l’art. 61 de la loi fédérale du 4 décembre
-1947 de procédure civile fédérale44 s’appliquent par analogie à la
-désignation des experts, ainsi qu’à leurs droits et devoirs.45
+experts et sur les questions à leur poser.45 Au surplus, les art. 183 à
+185, 187, 189 et 191 CPP46 et l’art. 61 de la loi fédérale du 4 décembre
+1947 de procédure civile fédérale47 s’appliquent par analogie à la
+désignation des experts, ainsi qu’à leurs droits et devoirs.48
 Art. 44
 E. Inspection
 locale
@@ -1098,6 +1160,25 @@ propriété.
 2 Des mesures de contrainte ne peuvent être prises en cas d’inobser-
 
 vation de prescriptions d’ordre.
+
+45
+46
+47
+48
+
+18
+
+Nouvelle teneur selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+RS 312.0
+RS 273
+Nouvelle teneur de la phrase selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+
+Droit pénal administratif. LF
+
+313.0
+
 Art. 46
 II. Séquestre
 1. Objet
@@ -1114,35 +1195,17 @@ les objets et autres valeurs qui seront vraisemblablement confisqués;
 
 c.
 
-les dons et autres avantages qui seront dévolus à l’Etat.
+les dons et autres avantages qui seront dévolus à l’État.
 
 2 Les autres objets et valeurs qui ont servi à commettre l’infraction ou
 
 qui en sont le produit peuvent être séquestrés, lorsque cela paraît
 nécessaire pour empêcher de nouvelles infractions ou pour garantir un
 droit de gage légal.
-42
-43
-44
-45
-
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
-depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-RS 312.0
-RS 273
-Nouvelle teneur de la phrase selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en
-vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-17
-
-313.0
-
-Droit pénal administratif
-
 3 Il est interdit de séquestrer les objets et les documents concernant des
 contacts entre une personne et son avocat si celui-ci est autorisé à
 pratiquer la représentation en justice en vertu de la loi du 23 juin 2000
-sur les avocats46 et n’a pas le statut de prévenu dans la même affaire.47
+sur les avocats49 et n’a pas le statut de prévenu dans la même affaire.50
 
 Art. 47
 2. Procédure
@@ -1176,8 +1239,25 @@ objets ou valeurs soumis au séquestre ou des traces de l’infraction.
 une personne du même sexe ou par un médecin.
 3 La perquisition a lieu en vertu d’un mandat écrit du directeur ou chef
 
-de l’administration ou, si l’enquête est de son ressort, du directeur
-d’arrondissement des douanes.48
+de l’administration.51
+49
+50
+
+51
+
+RS 935.61
+Introduit par le ch. I 7 de la LF du 28 sept. 2012 sur l’adaptation de dispositions de
+procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013
+(RO 2013 847; FF 2011 7509).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4587).
+
+19
+
+313.0
+
+Droit pénal administratif
+
 4 S’il y a péril en la demeure et qu’un mandat de perquisition ne puisse
 
 être obtenu à temps, le fonctionnaire enquêteur peut lui-même ordonner une perquisition ou y procéder. Cette mesure doit être motivée
@@ -1191,24 +1271,6 @@ de sa qualité.
 2 L’occupant des locaux doit être informé du motif de la perquisition et
 
 appelé à y assister s’il est présent; s’il est absent, il est fait appel à un
-46
-47
-
-48
-
-18
-
-RS 935.61
-Introduit par le ch. I 7 de la LF du 28 sept. 2012 sur l’adaptation de dispositions de
-procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013
-(RO 2013 847; FF 2011 7509).
-Nouvelle teneur selon le ch. 8 de l’appendice à la L du 30 avr. 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
-
-Droit pénal administratif. LF
-
-313.0
-
 parent ou à une personne du ménage. Est en outre appelé à assister à la
 perquisition l’officier public désigné par l’autorité cantonale compétente ou, si le fonctionnaire enquêteur perquisitionne de son propre
 chef, un membre de l’autorité communale ou un fonctionnaire du
@@ -1245,6 +1307,13 @@ en vertu de leur ministère ou de leur profession.
 cela est possible, mis en mesure d’en indiquer le contenu. S’il s’oppose à la perquisition, les papiers sont mis sous scellés et déposés en
 lieu sûr; la cour des plaintes du Tribunal pénal fédéral statue sur
 l’admissibilité de la perquisition (art. 25, al. 1).
+
+20
+
+Droit pénal administratif. LF
+
+313.0
+
 Art. 51
 V. Arrestation
 provisoire et
@@ -1262,13 +1331,7 @@ l’occasion lui sera donnée de s’expliquer sur les présomptions existantes 
 3 S’il subsiste apparemment une cause d’arrestation, la personne arrê-
 
 tée provisoirement est amenée immédiatement devant l’autorité judiciaire cantonale compétente pour décerner des mandats d’arrêt. Si
-l’arrestation provisoire a été faite dans un endroit écarté ou difficile19
-
-313.0
-
-Droit pénal administratif
-
-ment accessible ou si l’autorité judiciaire ne peut être atteinte immédiatement, la présentation a lieu dans les quarante-huit heures.
+l’arrestation provisoire a été faite dans un endroit écarté ou difficilement accessible ou si l’autorité judiciaire ne peut être atteinte immédiatement, la présentation a lieu dans les quarante-huit heures.
 4 L’autorité judiciaire examine s’il existe une cause d’arrestation; le
 
 fonctionnaire enquêteur et la personne arrêtée provisoirement sont
@@ -1295,7 +1358,7 @@ déterminées font présumer:
 a.
 
 qu’il se soustraira à la poursuite pénale ou à l’exécution de la
-peine; ou
+peine, ou
 
 b.
 
@@ -1308,8 +1371,14 @@ autre façon le résultat de l’enquête.
 
 mandat d’arrêt ne peut être décerné lorsque l’importance de
 l’affaire ne le justifie pas.
-Art. 53
 
+21
+
+313.0
+
+Droit pénal administratif
+
+Art. 53
 2. Mandat d’arrêt 1 Le fonctionnaire enquêteur peut proposer qu’un mandat d’arrêt soit
 a. Compétence;
 décerné.
@@ -1329,15 +1398,9 @@ dans tous les autres cas: l’autorité judiciaire cantonale compétente selon l
 3 Le mandat d’arrêt est décerné par écrit et doit indiquer: l’identité de
 l’inculpé et le fait qui lui est imputé; les dispositions pénales applicables; la cause de l’arrestation; le lieu où l’inculpé doit être incarcéré
 préventivement; il doit en outre mentionner les voies de droit, les
-
-20
-
-Droit pénal administratif. LF
-
-313.0
-
 droits des parties, les conditions de la mise en liberté sous caution et le
 droit d’avertir les proches.
+
 Art. 54
 b. Exécution;
 recherche de
@@ -1372,16 +1435,22 @@ Art. 56
 3. Avis aux
 proches
 
+22
+
 Si les exigences de l’enquête le permettent, le détenu a le droit
 d’avertir immédiatement ses proches parents de son arrestation par
 l’entremise du fonctionnaire enquêteur.
 
+Droit pénal administratif. LF
+
+313.0
+
+Art. 57
 4. Durée de la
 détention
 
 1 Si la détention est maintenue, l’enquête doit être accélérée dans toute
 
-Art. 57
 la mesure possible. La détention ne doit en tous cas pas excéder la
 durée probable d’une peine privative de liberté ou d’une peine infligée
 en conversion d’amende.
@@ -1398,13 +1467,6 @@ la détention
 régulièrement. Le détenu ne doit pas être entravé dans sa liberté plus
 que ne l’exigent le but de la détention et le maintien de l’ordre dans la
 prison.
-
-21
-
-313.0
-
-Droit pénal administratif
-
 2 Le détenu peut communiquer oralement ou par écrit avec son défen-
 
 seur s’il y est autorisé par le fonctionnaire enquêteur; celui-ci ne peut
@@ -1415,7 +1477,7 @@ mandat d’arrêt; cette approbation ne peut être accordée chaque fois
 que pour dix jours au plus.
 3 Au surplus, l’exécution de la détention est régie par les art. 234 à 236
 
-CPP49.50
+CPP52.53
 Art. 59
 6. Mise en
 liberté
@@ -1435,47 +1497,37 @@ Art. 60
 liberté sous
 caution
 
+52
+53
+
 1 L’inculpé
 
 qui devrait être arrêté ou qui a été arrêté en vertu de
 l’art. 52, al. 1, let. a, peut, à sa demande, être mis en liberté sous
 caution.
 
-2 Les art. 238 à 240 CPP51 sont applicables par analogie à la mise en
-liberté sous caution.52 Toutefois, les sûretés doivent être fournies au
-Département fédéral des finances53; les sûretés sont également échues
+RS 312.0
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+
+23
+
+313.0
+
+Droit pénal administratif
+
+2 Les art. 238 à 240 CPP54 sont applicables par analogie à la mise en
+liberté sous caution.55 Toutefois, les sûretés doivent être fournies au
+Département fédéral des finances56; les sûretés sont également échues
 si l’inculpé se soustrait au paiement de l’amende prononcée, un éventuel reliquat étant alors dévolu à la Confédération.
 
 Art. 61
 G. Procès-verbal
 final
 
-49
-50
-51
-52
-53
-
-22
-
 1 Si le fonctionnaire enquêteur considère que l’enquête est complète et
 
 s’il estime qu’une infraction a été commise, il dresse un procès-verbal
-
-RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié).
-
-Droit pénal administratif. LF
-
-313.0
-
 final; le procès-verbal énonce l’identité de l’inculpé et décrit les éléments constitutifs de l’infraction.
 2 Le fonctionnaire enquêteur notifie le procès-verbal final à l’inculpé
 
@@ -1492,19 +1544,41 @@ valables et si la demande en est faite avant l’expiration du délai.
 final et son contenu. Le rejet d’une requête en complément d’enquête
 ne peut être attaqué que conjointement à l’opposition au mandat de
 répression.
-5 Lorsqu’un inculpé n’a pas de représentant ou de domicile élu en
-
-Suisse et que son lieu de séjour est inconnu ou que son domicile ou
-lieu de séjour se trouve à l’étranger, il n’est pas nécessaire de lui notifier le procès-verbal final ni les communications prescrites à l’al. 2.
+5 ...57
 
 Sous-chapitre III: Décisions de l’administration
 Art. 62
-1 L’administration décerne un mandat de répression ou sus pend l’enA. Genres de
+A. Genres de
 décisions
-quête; le renvoi de l’affaire au tribunal est réservé (art. 21, al. 1 et 3).
 I. Dans la
-procédure pénale 2
-Le non-lieu est communiqué à toutes les personnes inculpées dans la
+procédure pénale
+
+54
+55
+56
+
+57
+
+24
+
+1 L’administration décerne un mandat de répression ou sus pend l’en-
+
+quête; le renvoi de l’affaire au tribunal est réservé (art. 21, al. 1 et 3).
+
+RS 312.0
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation
+des dispositions du droit fédéral aux nouvelles dénominations des départements et des
+offices (non publié).
+Abrogé par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, avec effet
+au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+
+Droit pénal administratif. LF
+
+313.0
+
+2 Le non-lieu est communiqué à toutes les personnes inculpées dans la
 
 procédure. Le non-lieu communiqué oralement sera, sur demande,
 confirmé par écrit.
@@ -1525,13 +1599,6 @@ règles de compétence et de procédure fixées par la loi spéciale applicable.
 prestation ou à une restitution, sa décision peut être rendue avec le
 mandat de répression; toutefois, la décision ne peut être attaquée que
 par les moyens prévus dans la loi spéciale, moyens qui seront mentionnés expressément.
-
-23
-
-313.0
-
-Droit pénal administratif
-
 3 Lorsque le mandat de répression se fonde sur une décision d’assu-
 
 jettissement à une prestation ou à une restitution et que cette décision,
@@ -1578,11 +1645,19 @@ les voies de droit.
 
 verbal final au détriment de l’inculpé, les divergences doivent être
 mentionnées et brièvement motivées.
-3 Le mandat de répression est notifié à l’inculpé par lettre recomman-
+3 ...58
 
-dée ou lui est délivré contre récépissé; il peut être notifié par publication dans la Feuille fédérale lorsque l’inculpé n’a pas de représentant
-ou de domicile élu en Suisse et que son lieu de séjour est inconnu.
-L’art. 34, al. 2, est applicable.
+58
+
+Abrogé par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, avec effet
+au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+
+25
+
+313.0
+
+Droit pénal administratif
+
 Art. 65
 II. Procédure
 simplifiée
@@ -1592,24 +1667,12 @@ simplifiée
 2000 francs et si l’inculpé renonce expressément à tout recours, après
 avoir pris connaissance du montant de l’amende et de l’assujettissement à la prestation ou à la restitution, le mandat de répression peut
 être décerné sans qu’un procès-verbal final ait été préalablement
-dressé.54
+dressé.59
 2 Le mandat de répression signé par l’inculpé et par le fonctionnaire
 
 enquêteur en procédure simplifiée est assimilé à un jugement passé en
 force; si l’inculpé refuse de signer, le mandat de répression décerné
 conformément à l’al. 1 devient caduc.
-
-54
-
-24
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la L du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-
-Droit pénal administratif. LF
-
-313.0
-
 Art. 66
 III. Ordonnance
 spéciale de
@@ -1619,7 +1682,7 @@ confiscation
 
 ou au renvoi de l’inculpé devant le tribunal, mais que, d’après la loi,
 des objets ou valeurs doivent être confisqués, des dons ou autres
-avantages dévolus à l’Etat, ou qu’il y a lieu de statuer sur une créance
+avantages dévolus à l’État, ou qu’il y a lieu de statuer sur une créance
 compensatrice à substituer à une telle mesure, une ordonnance spéciale
 de confiscation est rendue.
 2 Une telle ordonnance est également rendue lorsque la mesure frappe
@@ -1651,6 +1714,17 @@ mandat ou l’ordonnance attaqués.
 
 motivent; les moyens de preuve doivent être indiqués et, autant que
 possible, joints au mémoire.
+59
+
+26
+
+Nouvelle teneur selon l’annexe ch. 3 de la L du 18 mars 2005 sur les douanes, en vigueur
+depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+
+Droit pénal administratif. LF
+
+313.0
+
 3 Si l’opposition ne satisfait pas aux conditions posées à l’al. 2 ou si
 
 son objet ou ses motifs ne sont pas énoncés avec la clarté nécessaire et
@@ -1671,12 +1745,6 @@ ordonner un débat oral et compléter l’enquête.
 2 Lorsque le mandat ou l’ordonnance se fonde sur une décision d’assu-
 
 jettissement à une prestation ou à une restitution et que cette décision
-25
-
-313.0
-
-Droit pénal administratif
-
 est attaquée, la procédure d’opposition est suspendue jusqu’à droit
 connu sur la décision.
 Art. 70
@@ -1702,7 +1770,7 @@ traitée comme
 demande de
 jugement
 
-A la requête ou avec l’assentiment de l’opposant, l’administration peut
+À la requête ou avec l’assentiment de l’opposant, l’administration peut
 traiter l’opposition comme demande de jugement par le tribunal.
 
 D. Demande de
@@ -1716,6 +1784,13 @@ confiscation peut, dans les dix jours suivant la notification, demander à
 2 La demande doit être adressée par écrit à l’administration qui a rendu
 
 le prononcé pénal ou le prononcé de confiscation.
+
+27
+
+313.0
+
+Droit pénal administratif
+
 3 Si le jugement par le tribunal n’est pas demandé dans le délai légal,
 
 le prononcé pénal ou le prononcé de confiscation est assimilé à un
@@ -1729,33 +1804,22 @@ tribunaux
 cantonaux
 I. Ouverture
 
-55
-
-26
-
-RS 311.0
-
 1 Si le jugement par le tribunal a été demandé ou si le département
 
 auquel l’administration est subordonnée estime que les conditions
 requises pour infliger une peine ou une mesure privative de liberté ou
-une expulsion au sens de l’art. 66a ou 66abis du code pénal55 sont
+une expulsion au sens de l’art. 66a ou 66abis du code pénal60 sont
 remplies, l’administration concernée transmet le dossier au ministère
-
-Droit pénal administratif. LF
-
-313.0
-
-public cantonal à l’intention du tribunal compétent.56 Le renvoi pour
+public cantonal à l’intention du tribunal compétent.61 Le renvoi pour
 jugement n’a pas lieu tant que la prestation ou la restitution sur laquelle se fonde la procédure pénale n’a pas été l’objet d’une décision
 entrée en force ou n’a pas été reconnue par un paiement sans réserve.
 2 Le renvoi pour jugement tient lieu d’accusation. Il doit contenir un
 
 exposé des faits et indiquer les dispositions pénales applicables ou se
 référer au prononcé pénal.
-3 Il n’y a pas d’instruction selon le CPP57; la faculté du tribunal de
+3 Il n’y a pas d’instruction selon le CPP62; la faculté du tribunal de
 compléter ou de faire compléter le dossier, conformément à l’art. 75,
-al. 2, est réservée. 58
+al. 2, est réservée. 63
 
 Art. 74
 II. Parties
@@ -1763,7 +1827,7 @@ II. Parties
 1 Ont qualité de parties dans la procédure judiciaire: le prévenu, le
 
 ministère public du canton concerné ou de la Confédération de même
-que l’administration. 59
+que l’administration. 64
 2 Celui qui est touché par la confiscation a les mêmes droits que l’in-
 
 culpé et peut user des mêmes voies de droit.
@@ -1771,9 +1835,33 @@ Art. 75
 III. Préparation
 des débats
 
+60
+61
+
+62
+63
+64
+
+28
+
 1 Le tribunal informe les parties du dépôt du dossier. Il examine si le
 
 jugement par le tribunal a été demandé en temps utile.
+
+RS 311.0
+Nouvelle teneur selon l’annexe ch. 6 de la LF du 20 mars 2015 (Mise en œuvre de l’art.
+121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct.
+2016 (RO 2016 2329; FF 2013 5373).
+RS 312.0
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+
+Droit pénal administratif. LF
+
+313.0
+
 2 Le tribunal peut, d’office ou à la requête d’une partie, compléter ou
 
 faire compléter le dossier avant les débats.
@@ -1787,31 +1875,9 @@ Art. 76
 IV. Jugement
 par défaut
 
-56
-
-57
-58
-59
-
 1 Les débats peuvent avoir lieu même en l’absence de l’inculpé lors-
 
 qu’il a été régulièrement cité et que son absence n’est pas suffisamment justifiée. Un défenseur y est toutefois admis.
-
-Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 20 mars 2015 (Mise en œuvre de
-l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le
-1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-27
-
-313.0
-
-Droit pénal administratif
-
 2 Le condamné par défaut peut, dans les dix jours suivant celui où il a
 
 eu connaissance du jugement, demander à être relevé des suites de son
@@ -1845,12 +1911,19 @@ sujettissement à une prestation ou à une restitution; s’il s’agit d’une
 décision de l’administration et que le tribunal considère qu’elle est
 fondée sur une violation manifeste de la loi ou sur un abus du pouvoir
 d’appréciation, il renvoie les débats et retourne le dossier à l’administration pour nouvelle décision. L’art. 63, al. 3, est applicable par analogie.
+
+29
+
+313.0
+
+Droit pénal administratif
+
 Art. 78
 1 L’administration peut, avec l’assentiment du Ministère public de la
 VI. Révocation
 du prononcé
 Confédération, révoquer le prononcé pénal ou le prononcé de confiscapénal ou retrait
-de la demande de tion, tant que le jugement de première instance n’a pas été notifié. 60
+de la demande de tion, tant que le jugement de première instance n’a pas été notifié.65
 jugement
 2 Jusqu’à ce moment, l’inculpé peut aussi retirer sa demande de juge-
 
@@ -1859,18 +1932,6 @@ ment.
 4 Les frais de la procédure judiciaire sont mis à la charge de la partie
 
 qui a demandé la révocation ou le retrait.
-
-60
-
-28
-
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-Droit pénal administratif. LF
-
-313.0
-
 Art. 79
 VII. Contenu du
 jugement
@@ -1909,14 +1970,30 @@ la décision touchant les objets séquestrés.
 2 Le jugement, avec l’essentiel des considérants, est notifié par écrit
 
 aux parties; il indique les délais et autorités de recours.
-Art. 8061
+Art. 8066
 VIII. Voies de
 recours
 
 1 Les prononcés des tribunaux cantonaux peuvent être attaqués par les
 
-voies de recours prévues par le CPP62.
+voies de recours prévues par le CPP67.
 2 Le Ministère public de la Confédération et l’administration concernée peuvent aussi recourir de façon indépendante.
+
+65
+66
+67
+
+30
+
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+RS 312.0
+
+Droit pénal administratif. LF
+
+313.0
 
 Art. 81
 B. Procédure
@@ -1926,36 +2003,15 @@ pénales
 
 Les dispositions réglant la procédure judiciaire sont aussi applicables
 par analogie à la procédure devant la cour des affaires pénales.
-Art. 8263
+Art. 8268
 
 C. Dispositions
 complémentaires
 
 Sauf dispositions contraires des art. 73 à 81, la procédure devant les
 tribunaux cantonaux et la procédure devant le Tribunal pénal fédéral
-sont régies par les dispositions pertinentes du CPP64.
-Art. 8365
-
-61
-62
-63
-64
-65
-
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-RS 312.0
-Abrogé par le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, avec effet au 1er janv. 2011
-(RO 2010 1881; FF 2006 1057).
-
-29
-
-313.0
-
-Droit pénal administratif
+sont régies par les dispositions pertinentes du CPP69.
+Art. 8370
 
 Chapitre quatrième: Révision
 Art. 84
@@ -1986,11 +2042,28 @@ La prescription de la poursuite pénale intervenue après l’entrée en
 force de la décision contestée ne met pas obstacle à une nouvelle condamnation.
 3 La révision au détriment de l’inculpé n’est admissible qu’en vertu de
 
-al. 1, let. a et c, et tant que l’action pénale n’est pas prescrite. La prescription commence à courir au moment ou l’infraction est commise; la
+al. 1, let. a et c, et tant que l’action pénale n’est pas prescrite. La prescription commence à courir au moment où l’infraction est commise; la
 décision antérieure ne l’interrompt pas.
 4 Les dispositions des art. 84 à 88 sont applicables par analogie à
 
 l’ordonnance et au prononcé de confiscation.
+
+68
+69
+70
+
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+RS 312.0
+Abrogé par l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011
+(RO 2010 1881; FF 2006 1057).
+
+31
+
+313.0
+
+Droit pénal administratif
+
 Art. 85
 II. Ouverture de
 la procédure
@@ -1999,7 +2072,7 @@ la procédure
 1 La révision peut être demandée par le condamné et, s’il est décédé,
 
 par son conjoint, son partenaire enregistré, ses parents en ligne directe
-et ses frères et sœurs.66
+et ses frères et sœurs.71
 2 La demande en revision doit être déposée par écrit, avec indication
 
 des motifs et preuves à l’appui, auprès de l’administration qui a rendu
@@ -2011,18 +2084,6 @@ lorsque des sûretés sont fournies ou prendre d’autres mesures conservatoires
 4 L’administration peut compléter l’enquête et ordonner des débats
 
 oraux.
-
-66
-
-30
-
-Nouvelle teneur selon le ch. 21 de l’annexe à la L du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-
-Droit pénal administratif. LF
-
-313.0
-
 Art. 86
 2. D’office
 
@@ -2062,6 +2123,17 @@ dans une décision.
 2 Lorsque la demande en revision est rejetée, les frais de procédure
 
 peuvent être mis à la charge du requérant.
+71
+
+32
+
+Nouvelle teneur selon l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+
+Droit pénal administratif. LF
+
+313.0
+
 3 La décision doit être motivée et elle est notifiée par lettre recomman-
 
 dée à ceux qui ont participé à la procédure de revision.
@@ -2070,25 +2142,12 @@ dée à ceux qui ont participé à la procédure de revision.
 suivant la notification, par la voie de la plainte à la cour des plaintes du
 Tribunal pénal fédéral (art. 25, al. 1); les dispositions de procédure de
 l’art. 28, al. 2 à 5, sont applicables par analogie.
-Art. 8967
+Art. 8972
 B. Jugements des
 tribunaux pénaux
 
-67
-68
-
 La révision des jugements exécutoires rendus par les tribunaux cantonaux ou par le Tribunal pénal fédéral est régie par les art. 379 à 392 et
-410 à 415 CPP68.
-
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-RS 312.0
-
-31
-
-313.0
-
-Droit pénal administratif
+410 à 415 CPP73.
 
 Chapitre cinquième: Exécution
 Art. 90
@@ -2120,12 +2179,25 @@ réalisation
 
 1 Les objets et valeurs séquestrés qui n’ont été ni confisqués ni dévolus
 
-à l’Etat et qui ne sont pas grevés d’un droit de gage légal sont restitués
+à l’État et qui ne sont pas grevés d’un droit de gage légal sont restitués
 à l’ayant droit. Si celui-ci est inconnu et que la valeur des objets le
 justifie, il est procédé à une publication officielle.
 2 Si aucun ayant droit ne s’annonce dans les trente jours, l’administra-
 
-tion peut faire vendre les objets aux enchères. Si l’ayant droit s’annonce après la réalisation, le produit de celle-ci lui est remis sous
+tion peut faire vendre les objets aux enchères. Si l’ayant droit s’an72
+73
+
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+RS 312.0
+
+33
+
+313.0
+
+Droit pénal administratif
+
+nonce après la réalisation, le produit de celle-ci lui est remis sous
 déduction des frais.
 3 Le droit à la restitution de la chose ou à la remise du produit s’éteint
 
@@ -2142,17 +2214,11 @@ confisquées, etc. autres avantages confisqués, les versements en espèces impo
 titre de mesure spéciale et le produit des objets confisqués ou réalisés
 conformément à l’art. 92 sont dévolus à la Confédération.
 
-32
-
-Droit pénal administratif. LF
-
-313.0
-
 2 Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59,
 
-ch. 1, al. 2, du code pénal69 au produit de la réalisation d’un objet ou
+ch. 1, al. 2, du code pénal74 au produit de la réalisation d’un objet ou
 d’une valeur confisqués, elle rend une décision en application de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative70.71
+fédérale du 20 décembre 1968 sur la procédure administrative75.76
 
 Chapitre sixième:
 Frais, indemnité et recours contre un tiers
@@ -2181,6 +2247,21 @@ mis à la charge du condamné; pour des motifs d’équité, ils peuvent lui
 
 en partie, à la charge de l’inculpé qui a provoqué l’instruction par sa
 faute ou qui a, sans raison, entravé ou prolongé sensiblement la procédure.
+74
+75
+76
+
+34
+
+RS 311.0. Actuellement: l’art. 70 al. 2.
+RS 172.021
+Nouvelle teneur selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+
+Droit pénal administratif. LF
+
+313.0
+
 3 S’il y a plusieurs inculpés, ils répondent solidairement des frais, à
 
 moins que le mandat de répression ou le prononcé pénal n’en dispose
@@ -2199,21 +2280,6 @@ al. 1); les dispositions de procédure de l’art. 28, al. 2 à 5, sont applicab
 2 Si la plainte est rejetée ou si aucune plainte n’est présentée dans le
 
 délai légal, la décision sur les frais est assimilée à un jugement.
-69
-70
-71
-
-RS 311.0. Actuellement: l’art. 70 al. 2.
-RS 172.021
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
-depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-
-33
-
-313.0
-
-Droit pénal administratif
-
 Art. 97
 II. Dans la
 procédure
@@ -2221,7 +2287,7 @@ judiciaire
 
 1 Sous réserve de l’art. 78, al. 4, les frais de procédure judiciaire et la
 
-mise à la charge de ceux-ci sont régis par les art. 417 à 428 CPP72.73
+mise à la charge de ceux-ci sont régis par les art. 417 à 428 CPP77.78
 2 Les frais de la procédure administrative peuvent être fixés dans le
 
 jugement comme ceux de la procédure judiciaire.
@@ -2237,11 +2303,28 @@ les traitements et indemnités journalières des fonctionnaires, ainsi que
 les émoluments et les droits de timbre.
 1bis Lorsque des frais extraordinaires sont occasionnés par la jonction
 des procédures ordonnée en vertu de l’art. 20, al. 3, la Confédération
-peut, sur requête des cantons, les rembourser en tout ou en partie.74
+peut, sur requête des cantons, les rembourser en tout ou en partie.79
 2 La cour des plaintes du Tribunal pénal fédéral statue sur les diffé-
 
 rends entre la Confédération et le canton relatifs au remboursement des
 frais (art. 25, al. 1).
+
+77
+78
+79
+
+RS 312.0
+Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le
+1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000
+(RO 2000 2141; FF 1998 1253).
+
+35
+
+313.0
+
+Droit pénal administratif
+
 Art. 99
 B. Indemnité
 I. Dans la
@@ -2269,23 +2352,6 @@ Art. 100
 
 le délai d’une année après la notification du non-lieu ou après l’entrée
 en force de la décision.
-
-72
-73
-74
-
-34
-
-RS 312.0
-Nouvelle teneur selon le ch. II 11 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000
-(RO 2000 2141; FF 1998 1253).
-
-Droit pénal administratif. LF
-
-313.0
-
 2 Le droit à une indemnité selon l’art. 99, al. 2, s’éteint si l’intéressé ne
 
 le fait pas valoir dans le délai d’une année dès la perquisition ou, en
@@ -2321,6 +2387,13 @@ contre un tiers
 être astreint à rembourser à la Confédération, en tout ou en partie, les
 indemnités qui doivent être versées conformément aux art. 99 ou 101.
 2 L’administration statue sur le droit de recours contre un tiers.
+
+36
+
+Droit pénal administratif. LF
+
+313.0
+
 3 Dans les trente jours suivant la notification, la décision peut être atta-
 
 quée par la voie de la plainte à la cour des plaintes du Tribunal pénal
@@ -2337,13 +2410,6 @@ Art. 103
 1 Lorsque l’inculpé n’a pas de domicile élu en Suisse et que le lieu où
 
 il séjourne est inconnu, l’administration et les tribunaux peuvent poursuivre la procédure en son absence. L’art. 34, al. 2, est applicable.
-
-35
-
-313.0
-
-Droit pénal administratif
-
 2 L’inculpé qui se présente ou qui est appréhendé peut, dans les trente
 
 jours après qu’il a eu connaissance du mandat de répression, du prononcé pénal ou du jugement, demander le relief à l’autorité qui s’est
@@ -2363,48 +2429,40 @@ duites dans l’annexe, qui fait partie intégrante de la présente loi.
 
 2 Le Conseil fédéral est chargé d’adapter le règlement d’exécution du
 
-27 novembre 1934 concernant un impôt fédéral sur les boissons75 à la
+27 novembre 1934 concernant un impôt fédéral sur les boissons80 à la
 présente loi.
 Art. 105
 B. Nouvelle
 compétence
 
+80
+
 Dans toute cause où l’ancien droit attribue au Conseil fédéral la compétence de prendre des décisions pénales, cette compétence passe aux
+
+[RS 6 285; RO 1974 1955, 2007 1469 annexe 4 ch. 27. RO 2007 2909 art. 23 ch. 1]. Voir
+actuellement l’O du 15 juin 2007 sur l’imposition de la bière (RS 641.411.1).
+
+37
+
+313.0
+
+Droit pénal administratif
+
 départements; le Conseil fédéral peut la déléguer aux services qui leur
 sont directement subordonnés.
-
+Art. 106
 C. Dispositions
 transitoires
 
 1 Seront poursuivies selon l’ancien droit les procédures dans lesquelles
 
-Art. 106
-le prononcé de l’administration aura été rendu, avant l’entrée en
-vigueur des dispositions nouvelles, en application des art. 293 ou 324
-de la loi fédérale du 15 juin 1934 sur la procédure pénale76.
+le prononcé de l’administration aura été rendu, avant l’entrée en vigueur des dispositions nouvelles, en application des art. 293 ou 324 de
+la loi fédérale du 15 juin 1934 sur la procédure pénale81.
 2 Sont régies exclusivement par l’ancien droit la punissabilité et la co-
 
 responsabilité du représenté, du mandant ou du chef d’entreprise en
 raison d’infractions commises avant l’entrée en vigueur de la présente
 loi.
-75
-76
-
-36
-
-[RS 6 285; RO 1974 1955, 2007 1469 annexe 4 ch. 27. RO 2007 2909 art. 23 ch. 1]. Voir
-actuellement l’O du 15 juin 2007 sur l’imposition de la bière (RS 641.411.1).
-[RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979
-1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7,
-2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2
-3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
-annexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3,
-2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I1]
-
-Droit pénal administratif. LF
-
-313.0
-
 Art. 107
 D. Exécution.
 Entrée en
@@ -2413,25 +2471,39 @@ vigueur
 1 Le Conseil fédéral arrête les dispositions d’exécution nécessaires.
 2 Il fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1er janvier 197577
+Date de l’entrée en vigueur: 1er janvier 197582
 
-77
+81
 
+82
+
+38
+
+[RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4,
+1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice
+ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096
+annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19,
+2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463
+annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I1]
 ACF du 25 nov. 1974
 
-37
+Droit pénal administratif. LF
 
 313.0
-
-Droit pénal administratif
 
 Annexe
 
 Modification d’actes législatifs
-...78
+...83
 
-78
-
-38
+83
 
 Les mod. peuvent être consultées au RO 1974 1857.
+
+39
+
+313.0
+
+40
+
+Droit pénal administratif
