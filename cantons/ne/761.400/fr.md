@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.400"
 title: "Loi sur le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63821/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/63822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12192"
 format: "pdf"
 ---
@@ -15,16 +15,16 @@ juin
 2008
 
 Loi
-sur le service cantonal des automobiles et
-de la navigation (LSCAN)
+sur le service cantonal des automobiles et de la
+navigation (LSCAN)
 
 Etat au
 er
-1 janvier 2009
+1 décembre 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l’article 5, alinéa 1, lettre b, de la Constitution de la République et Canton de
-Neuchâtel, du 24 septembre 20001);
+Neuchâtel (Cst.NE), du 24 septembre 20001);
 sur la proposition du Conseil d'Etat, du 13 février 2008,
 décrète:
 
@@ -48,7 +48,6 @@ Le Conseil d’Etat exerce la haute surveillance sur le service.
 
 Il désigne le département compétent pour l’exécution de cette tâche (ci-après:
 le département).
-
 3
 
 Le service est rattaché administrativement au département.
@@ -89,7 +88,8 @@ a) d’exécuter les tâches qui lui sont confiées par la législation sur la c
 routière;
 b) d’exécuter les tâches qui lui sont confiées par la législation sur la navigation
 intérieure;
-
+c) de percevoir les taxes et redevances auxquelles sont assujettis les
+véhicules et les bateaux.
 o
 
 FO 2008 N 33
@@ -101,8 +101,6 @@ RSN 150.10
 1
 
 761.400
-c) de percevoir les taxes et redevances auxquelles sont assujettis les
-véhicules et les bateaux.
 2
 
 Le service peut fournir, sur une base contractuelle, des services qui sont en
@@ -131,17 +129,14 @@ Le Conseil d’administration se compose de sept membres.
 
 Le chef du département en fait partie d’office en tant que membre, mais non
 pas en tant que président.
-
 3
 
 Les six autres personnes, dont un membre du personnel, sont nommées par
 le Conseil d’Etat.
-
 4
 
 Le Conseil d’administration désigne en son sein son président et son viceprésident. Il désigne également son secrétaire qui ne doit pas nécessairement
 être membre du Conseil.
-
 b) Attributions
 
 Art. 9 1Le Conseil d’administration est l’organe supérieur du service. Il répond
@@ -168,24 +163,22 @@ j) préaviser les objets de la compétence du Conseil d’Etat qui concernent le
 service.
 c) Réunions
 
-2
-
 Art. 10 1Le Conseil d’administration se réunit aussi souvent que les affaires
 du service l’exigent, mais au moins deux fois par an.
-
-761.400
 2
 
 Il est convoqué par son président ou son vice-président. Chaque membre du
 Conseil peut exiger, en indiquant par écrit les motifs, la convocation immédiate
 d’une séance du Conseil d’administration.
+2
+
+761.400
 3
 
 La convocation du Conseil d’administration doit intervenir en principe au
 moins cinq jours ouvrables avant le jour de séance. Le jour, l’heure et le lieu de
 séance ainsi que les objets portés à l’ordre du jour doivent être communiqués
 dans la convocation.
-
 d) Décisions
 
 Art. 11 1Le Conseil d’administration est habilité à décider lorsque la majorité
@@ -195,13 +188,11 @@ absolue de ses membres sont présents.
 Il prend ses décisions et procède aux nominations à la majorité des voix
 émises. En cas d’égalité des voix, celle du président est prépondérante et, en
 cas de nomination, il est procédé par tirage au sort.
-
 3
 
 A la requête du président ou du vice-président, les décisions du Conseil
 d’administration peuvent aussi être prises par voie de circulation, à moins que
 des délibérations orales ne soient demandées par l’un de ses membres.
-
 e) Procès-verbal
 
 Art. 12 1Les délibérations, les décisions et les nominations du Conseil
@@ -210,7 +201,6 @@ d’administration sont consignées dans un procès-verbal.
 
 Il mentionne les membres présents et est signé par le président et le
 secrétaire.
-
 f) Droit aux
 Art. 13 1Chaque membre du Conseil d’administration a le droit d’obtenir des
 renseignements renseignements sur toutes les affaires du service.
@@ -225,7 +215,6 @@ des renseignements des autres membres ainsi que du directeur.
 En dehors des séances, chaque membre du Conseil d’administration peut
 exiger du directeur des renseignements sur la marche du service et, avec
 l’autorisation du président, sur des affaires déterminées.
-
 g) Indemnité
 
 Art. 14 Pour leur activité, les membres du Conseil d’administration ont droit à
@@ -262,23 +251,23 @@ moins que ses intérêts personnels ne soient en jeu.
 
 Ses attributions et compétences sont précisées dans un règlement qui est
 adopté par le Conseil d’administration et sanctionné par le Conseil d’Etat.
-3
-
-761.400
-Organe de révision Art. 17
-a) Désignation
-
 1
 
 Le Conseil d’Etat désigne un organe de révision, pour une durée de
 deux ans.
+
+Organe de révision Art. 17
+a) Désignation
+
+3
+
+761.400
 2
 
 L’organe de révision doit satisfaire aux exigences de qualifications applicables
 à l’expert-réviseur agréé, au sens de la loi fédérale sur l'agrément et la
 surveillance des réviseurs (loi sur la surveillance de la révision, LSR), du 16
 décembre 20053).
-
 3
 
 L’organe de révision est rétribué par le service.
@@ -315,7 +304,6 @@ personnes participant à la révision. Si l’organe de révision est une socié
 personnes ou une personne morale, ces dispositions s’appliquent également
 aux membres de l’organe supérieur de direction ou d’administration et aux
 autres personnes qui exercent des fonctions décisionnelles.
-
 c) Attributions
 
 Art. 19 L’organe de révision vérifie:
@@ -335,13 +323,6 @@ contrôle.
 L’organe de révision établit en outre un rapport qui résume le résultat de la
 révision et qui est joint aux comptes annuels.
 
-3)
-
-4
-
-RS 221.302
-
-761.400
 CHAPITRE 3
 Personnel
 Statut
@@ -356,6 +337,13 @@ Les collaborateurs ont un statut de droit public.
 
 Le service peut engager du personnel par contrat de droit privé pour faire face
 à des pointes de travail non récurrentes.
+3)
+
+4
+
+RS 221.302
+
+761.400
 Droit
 complémentaire
 
@@ -392,7 +380,6 @@ Le service est autonome dans son organisation et sa gestion.
 
 Il tient sa propre comptabilité. Le Conseil d’administration en fixe les principes
 et choisit le cadre de référence.
-
 3
 
 Le service est géré selon les principes de l’économie d’entreprise.
@@ -407,22 +394,22 @@ résultats.
 
 Le mandat de prestations est adopté par le Conseil d’Etat, sur le préavis du
 service.
-
 3
 
 A la demande du Conseil d’Etat ou du service, il peut être modifié en cours de
 période si des circonstances extraordinaires le justifient.
-
 4
 
 L’Etat veille à ce que les émoluments et les prix des prestations ne dépassent
 pas la moyenne de ceux des services des automobiles cantonaux.
+1
+
+Le service présente annuellement au Conseil d’Etat, pour être
+soumis au Grand Conseil:
 
 Rapports et
-Art. 26 1Le service présente
-contrôle de gestion soumis au Grand Conseil:
-
-annuellement au Conseil d’Etat, pour être
+Art. 26
+contrôle de gestion
 
 a) les comptes et le rapport de gestion;
 b) un rapport sur l’exécution du mandat de prestations.
@@ -432,14 +419,6 @@ Le Conseil d’Etat charge une entité indépendante de contrôler périodiqueme
 l’exécution du mandat de prestations. Celle-ci consigne ses constatations et
 son opinion dans un rapport transmis au Conseil d’Etat à l’intention du Grand
 Conseil.
-
-4)
-
-RSN 152.510
-
-5
-
-761.400
 Relations
 financières avec
 l’Etat
@@ -459,7 +438,15 @@ Le service est exonéré de tout impôt cantonal et communal.
 Il conserve le produit des prestations fournies aux usagers. Les taxes et
 redevances auxquelles sont assujettis les véhicules et les bateaux sont en
 revanche acquises à l’Etat.
+4)
+
+RSN 152.510
+
+5
+
+761.400
 4
+
 Le service verse à l’Etat une contribution annuelle dont le montant est fixé
 dans le mandat de prestations. En aucun cas, cette contribution annuelle ne
 peut dépasser 10% du bénéfice net annuel, abstraction faite de tout
@@ -472,7 +459,6 @@ Les prestations que le service fournit à l’Etat, notamment la perception des
 taxes et redevances auxquelles sont assujettis les véhicules et les bateaux, de
 même que les prestations fournies par l’Etat au service sont facturées au prix
 coûtant.
-
 Emoluments et
 prix
 
@@ -510,9 +496,7 @@ Art. 30 1Le service reprend, en qualité d’employeur, les rapports de service
 des collaborateurs de l’Etat qui occupent une fonction au sein du service lors
 de l’entrée en vigueur de la présente loi.
 2
-
 Le traitement que ces collaborateurs recevaient de l’Etat leur est garanti.
-
 3
 
 L’article 44 LSt n’est pas applicable au transfert de ces rapports de travail.
@@ -534,33 +518,46 @@ Promulgation
 
 Art. 33
 
-6
-
 1
 
 La présente loi est soumise au référendum facultatif.
 
-761.400
 2
 
 Le Conseil d’Etat pourvoit, s’il y a lieu, à la promulgation et à l’exécution de la
 présente loi.
-
 3
 
 Il fixe la date d’entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 22 décembre 2008.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
+6
+
+761.400
 
 Modification temporaire selon la loi du 2 décembre 20095)
 L'application des articles 25, alinéa 4, 27, alinéa 5, et 28, alinéa 1, LSCAN est
 suspendue pour les années 2009 et 2010.
 
+Modification temporaire selon la loi du 2 octobre 20186)
+1
+
+Pour les années 2018 et 2019, le Conseil d’État prélève exceptionnellement et
+par voie d’arrêté, dans la réserve générale du service une contribution
+annuelle en remplacement de celle visée à l’article 27, alinéa 4, à hauteur du
+bénéfice opérationnel du service.
+2
+
+Le prélèvement minimum est fixé à 300'000 francs.
+
 5)
+6)
 
 er
 
 Introduit par L du 2 décembre 2009 (FO 2009 N° 49) avec effet rétroactif au 1 janvier 2009
+er
+Introduit par L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 décembre 2018
 
 7
