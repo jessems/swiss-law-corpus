@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2017-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20170115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20170115-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di veicoli stradali
 741.511
 
 (OATV)
-del 19 giugno 1995 (Stato 15 gennaio 2017)
+del 19 giugno 1995 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 103, 104d capoverso 5 e 106 della legge federale del
@@ -307,28 +307,7 @@ Rifiuto dell’approvazione del tipo
 L’Ufficio federale rifiuta l’approvazione del tipo qualora l’oggetto non corrisponda
 alle prescrizioni svizzere oppure non dia tutte le garanzie di sicurezza
 Art. 1127
-
-Comunicazione dei dati
-
-1 L’Ufficio federale gestisce un registro dei tipi di veicoli (TARGA) che contiene
-
-per ogni tipo i dati per l’immatricolazione e la verifica del veicolo nonché il nome e
-l’indirizzo del titolare dell’approvazione del tipo.28
-2 L’Ufficio federale comunica i dati riportati nell’approvazione del tipo, nonché
-nome e indirizzo del titolare dell’approvazione del tipo, ai servizi competenti in
-materia di ammissione ed esame dei veicoli. Può rendere accessibili questi dati
-mediante un sistema di consultazione.
-3 Su richiesta e qualora esistano motivi sufficienti, l’Ufficio federale può permettere
-
-la comunicazione di dati ad autorità se gli stessi sono stati rilevati nell’ambito della
-procedura d’approvazione del tipo e già non figurino in tale approvazione.
-4 Su richiesta, l’Ufficio federale comunica i valori concernenti i gas di scarico, il
-
-livello sonoro nonché quelli del consumo di carburante.
-5 Su richiesta e se sussiste un interesse pubblico, l’Ufficio federale può comunicare
-
-anche ad altri servizi i dati figuranti nell’approvazione del tipo.
-Art. 1229
+Art. 1228
 
 Modificazioni della serie
 
@@ -337,29 +316,16 @@ Modificazioni della serie
 del tipo approvato devono essere preventivamente comunicate
 all’Ufficio federale.
 
+2 Quest’ultimo, sulla base degli elementi distintivi rilevanti e della classificazione
+per il sistema d’informazione sull’ammissione alla circolazione e per le licenze di
+circolazione, decide:29
+
 25
 26
 27
 28
 29
 
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3310).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3310).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-
-5
-
-741.511
-
-Circolazione stradale
-
-2 Quest’ultimo, sulla base degli elementi distintivi e della classificazione determi-
-
-nante per il registro dei veicoli e per le licenze di circolazione, decide:
 a.
 
 se occorre modificare l’approvazione del tipo o rilasciarne una nuova;
@@ -371,6 +337,19 @@ se è necessario un nuovo esame; oppure
 c.
 
 se è necessaria una nuova o ampliata approvazione straniera del tipo.
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3310).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Abrogato dal n. II 9 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, con effetto dal 1° gen. 2019 (RU 2018 4997).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+
+5
+
+741.511
+
+Circolazione stradale
 
 Sezione 2: Rilascio dell’approvazione del tipo30
 Art. 13
@@ -410,16 +389,25 @@ b.35 il fabbricante esegue all’interno dell’azienda un controllo sistematico
 qualità (ad es. comprova di certificazione ISO 9001 risp. EN 29001);
 c.
 
+l’Ufficio federale ha accesso ai dati e ai risultati d’esame.
+
+Art. 15
+
+Approvazioni secondo il diritto straniero o internazionale
+
+Le approvazioni rilasciate da Stati esteri secondo il diritto nazionale o internazionale
+sono riconosciute ove le prescrizioni applicate siano di valore equivalente a quelle
+svizzere36. Il richiedente deve fornire la prova contemporaneamente all’iscrizione.
+
 30
 31
 32
 33
 34
 35
+36
 
 6
-
-l’Ufficio federale ha accesso ai dati e ai risultati d’esame.
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2291).
@@ -430,19 +418,15 @@ Introdotto dal n. I dell’O del 6 set. 2000 , in vigore dal 1° ott. 2000 (RU 2
 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
 (RU 1998 2501).
+OETV del 19 giu. 1995 (RS 741.41), OETV 1 del 19 giu. 1995 (RS 741.412), OETV 2
+del 19 giu. 1995 (RS 741.413), OETV 3 del 2 set. 1998 (RS 741.414). Vedi RU 1998
+2501.
 
 Approvazione del tipo di veicoli stradali. O
 
-Art. 15
+Art. 16
 
 741.511
-
-Approvazioni secondo il diritto straniero o internazionale
-
-Le approvazioni rilasciate da Stati esteri secondo il diritto nazionale o internazionale
-sono riconosciute ove le prescrizioni applicate siano di valore equivalente a quelle
-svizzere36. Il richiedente deve fornire la prova contemporaneamente all’iscrizione.
-Art. 16
 
 Domanda37
 
@@ -469,32 +453,6 @@ Conservazione dei documenti
 I documenti sono conservati dall’Ufficio federale per almeno 15 anni dal rilascio
 dell’approvazione del tipo.
 
-36
-
-37
-38
-39
-40
-41
-42
-
-OETV del 19 giu. 1995 (RS 741.41), OETV 1 del 19 giu. 1995 (RS 741.412), OETV 2
-del 19 giu. 1995 (RS 741.413), OETV 3 del 2 set. 1998 (RS 741.414).
-Vedi RU 1998 2501.
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Introdotto dal n. I dell’O del 6 set. 2000 (RU 2000 2291). Nuovo testo giusta il n. I dell’O
-del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-
-7
-
-741.511
-
-Circolazione stradale
-
 Sezione 3: Esame tecnico43
 Art. 1744
 
@@ -507,7 +465,40 @@ esami tecnici.
 3 I servizi d’esame devono dimostrare la loro competenza sulla base di norme inter-
 
 nazionali.47
+
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Introdotto dal n. I dell’O del 6 set. 2000 (RU 2000 2291). Nuovo testo giusta il n. I dell’O
+del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+
+7
+
+741.511
 Art. 1848
+
+Circolazione stradale
 
 Esame
 
@@ -536,37 +527,7 @@ sicuro dell’oggetto esaminato e, ove lo esiga il modulo d’iscrizione, anche 
 3 Veicoli, telai e sistemi di veicoli devono essere presentati da una persona che sia in
 
 grado di fornire informazioni sugli aspetti tecnici e sull’equipaggiamento dell’oggetto. ...51
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-
-8
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-RS 741.41
-Per. abrogato dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
-
-Approvazione del tipo di veicoli stradali. O
-
 Art. 2152
-
-741.511
 
 Luogo dell’esame tecnico
 
@@ -580,6 +541,29 @@ d’equipaggiamento e dispositivi di protezione
 
 1 In occasione degli esami tecnici di parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione, il servizio d’esame può trattenere un modello di
 costruzione come prova o oggetto di confronto.
+
+48
+49
+50
+51
+52
+53
+
+8
+
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+RS 741.41
+Per. abrogato dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+Abrogato dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
+
+Approvazione del tipo di veicoli stradali. O
+
+741.511
+
 2 Per gli oggetti distrutti o resi inutilizzabili in conseguenza dell’esame tecnico non è
 
 data pretesa a risarcimento. Ove lo esiga il richiedente, gli oggetti gli sono restituiti.
@@ -604,22 +588,6 @@ tutti gli oggetti approvati che entrano in circolazione.
 tivi di protezione devono garantire che l’approvazione del tipo è stata rilasciata,
 anche se gli oggetti pertinenti sono muniti del contrassegno di conformità.54
 
-52
-53
-54
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-Abrogato dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
-(RU 1998 2501).
-
-9
-
-741.511
-
-Circolazione stradale
-
 Capitolo 3: Esame della conformità
 Art. 26
 
@@ -636,7 +604,28 @@ tipo straniera i costi sono a carico dell’importatore.57
 4 Possono essere disposti esami della conformità anche per oggetti immatricolati
 sulla base di una scheda tecnica, di una valutazione della conformità o di una certificazione della conformità.58
 
+54
+55
+56
+57
+58
+
+Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
+(RU 1998 2501).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
+(RU 1998 2501).
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+
+9
+
+741.511
 Art. 27
+
+Circolazione stradale
 
 Procedura del primo sondaggio per campione
 
@@ -669,32 +658,6 @@ chiede un controllo per campione definitivo ai sensi dell’articolo 30.60
 2 Si procede analogamente anche in caso di esito negativo di un esame straniero
 
 della conformità.
-
-55
-56
-57
-58
-59
-60
-
-10
-
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
-(RU 1998 2501).
-Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-
-Approvazione del tipo di veicoli stradali. O
-
-741.511
-
 Art. 2961
 Art. 30
 
@@ -718,8 +681,28 @@ Art. 31
 Revoca dell’approvazione del tipo
 
 1 L’Ufficio federale revoca al titolare l’approvazione del tipo se:
+59
+60
+61
+62
+63
+
+10
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Abrogato dal n. 1 dell’O del 14 ott. 2009, con effetto dal 1° apr. 2010 (RU 2009 5805).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+
+Approvazione del tipo di veicoli stradali. O
 
 a.
+
+741.511
 
 le prove, informazioni o oggetti richiesti non sono esibiti entro un termine
 adeguato; oppure
@@ -743,28 +726,6 @@ del tipo rilasciata sulla base di un’approvazione straniera (ad
 esempio di un’approvazione generale CE) può essere revocata a tutti i titolari, senza
 procedura secondo gli articoli 27 a 30, se l’approvazione straniera è stata revocata
 sulla base di un esame straniero della conformità.
-
-61
-62
-63
-64
-65
-66
-
-Abrogato dal n. 1 dell’O del 14 ott. 2009, con effetto dal 1° apr. 2010 (RU 2009 5805).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
-
-11
-
-741.511
-
-Circolazione stradale
 
 5 L’Ufficio federale abroga la decisione di revoca qualora venga a cadere il motivo
 
@@ -792,7 +753,29 @@ richiamati, controllati e riparati entro il termine fissato.
 
 2 L’Ufficio federale può informare l’opinione pubblica sul divieto di vendita.
 
+64
+65
+66
+67
+68
+69
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5805).
+
+11
+
+741.511
 Art. 31b70
+
+Circolazione stradale
 
 Richiamo
 
@@ -816,26 +799,6 @@ Garanzie di sicurezza insufficienti
 
 Se l’Ufficio federale constata che un tipo approvato non dà tutte le garanzie di
 sicurezza, può ordinare un richiamo o, in casi gravi, un divieto di vendita.
-
-67
-68
-69
-70
-71
-
-12
-
-Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5805).
-Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
-Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
-
-Approvazione del tipo di veicoli stradali. O
-
-741.511
 
 Capitolo 4: Emolumenti
 Art. 3272
@@ -864,7 +827,25 @@ Art. 35
 Preventivo
 
 L’Ufficio federale informa preventivamente quanti sono tenuti a versare gli emolumenti sull’ammontare degli stessi qualora si tratti di atti ufficiali onerosi.
+
+70
+71
+72
+73
+
+12
+
+Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+
+Approvazione del tipo di veicoli stradali. O
+
 Art. 36
+
+741.511
 
 Anticipo
 
@@ -883,27 +864,7 @@ c.
 il trattamento amministrativo dei giustificativi richiede un impiego straordinario di tempo;
 
 d.76 ...
-
-72
-73
-74
-75
-76
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3310).
-Abrogata dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
-Abrogata dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
-
-13
-
-741.511
 Art. 38
-
-Circolazione stradale
 
 Esborsi
 
@@ -950,7 +911,24 @@ Decisione
 
 Su richiesta della persona tenuta a versare gli emolumenti, questi sono oggetto di
 una decisione formale.
+74
+75
+76
+77
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3310).
+Abrogata dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
+Abrogata dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+
+13
+
+741.511
 Art. 41
+
+Circolazione stradale
 
 Esigibilità
 
@@ -976,17 +954,6 @@ Prescrizione
 
 è fatto valere presso la persona tenuta a versarlo.
 
-77
-
-14
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-
-Approvazione del tipo di veicoli stradali. O
-
-741.511
-
 Capitolo 5: Disposizioni penali78
 Art. 4379
 Art. 44
@@ -1007,6 +974,34 @@ tipo è stato approvato;
 c.82 chiunque immette in circolazione un numero di veicoli o telai che superi
 quello fissato dall’articolo 4 capoverso 3.
 
+78
+
+79
+
+80
+
+81
+82
+
+14
+
+Nuovo testo giusta il n. II 65 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 65 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. II 65 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
+
+Approvazione del tipo di veicoli stradali. O
+
+741.511
+
 Capitolo 6: Disposizioni finali
 Art. 45
 
@@ -1023,40 +1018,7 @@ Art. 46
 Diritto previgente: abrogazione
 
 Sono abrogati gli articoli 98 a 104 dell’ordinanza del 27 ottobre 197684 sull’ammissione alla circolazione di persone e veicoli alla circolazione (OAC).
-
-78
-
-79
-
-80
-
-81
-82
-83
-84
-
-Nuovo testo giusta il n. II 65 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogato dal n. II 65 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-Abrogata dal n. II 65 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
-in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
-(RU 2000 2291).
-RS 741.51
-
-15
-
-741.511
 Art. 47
-
-Circolazione stradale
 
 Disposizioni transitorie
 
@@ -1070,11 +1032,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-16
+83
+84
+
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
+RS 741.51
+
+15
 
 741.511
 
-Approvazione del tipo di veicoli stradali. O
+Circolazione stradale
 
 Appendice 185
 (art. 3)
@@ -1121,6 +1090,8 @@ regolamentazione ECE e la Svizzera ha ratificato il corrispondente regolamento.
 86
 87
 
+16
+
 Luci e accessori:
 – dispositivi d’illuminazione e di segnalazione ottica obbligatori e facoltativi;
 – dispositivi automatici di accensione e commutazione delle luci;
@@ -1136,19 +1107,16 @@ dell’O del 15 apr. 2015 (RU 2015 1335) e dal n. I dell’O del 16 nov. 2016, i
 RS 510.710
 RS 741.41
 
-17
-
-741.511
-
-Circolazione stradale
+Approvazione del tipo di veicoli stradali. O
 
 –
+–
+
+741.511
 
 dispositivi di protezione contro l’abbagliamento e di modificazione
 dell’effetto luminoso;
 catarifrangenti prescritti.
-
-–
 
 Fanno eccezione:
 – luci, dinamo e catarifrangenti dei velocipedi;
@@ -1188,23 +1156,13 @@ dati giusta l’articolo 102 OETV;
 il funzionamento del veicolo;
 – dispositivi antisdrucciolevoli riconosciuti come catene per la neve;
 
-18
-
-Approvazione del tipo di veicoli stradali. O
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-88
+17
 
 741.511
+
+Circolazione stradale
+
+–
 
 dispositivi di sicurezza per fanciulli giusta l’articolo 3a capoverso 4
 dell'ordinanza del 13 novembre 196288 sulle norme della circolazione
@@ -1220,14 +1178,24 @@ impianti di radiocomunicazione;
 componenti elettroniche che influiscono sulle caratteristiche concernenti i gas di scarico, il livello sonoro o le prestazioni del veicolo e che non
 corrispondono al modello approvato per il tipo di veicolo.
 
+–
+–
+–
+–
+–
+–
+–
+–
+
+88
+
+18
+
 RS 741.11
 
-19
+Approvazione del tipo di veicoli stradali. O
 
 741.511
-
-Circolazione stradale
-
 Appendice 289
 (art. 17, 18 e 21)
 
@@ -1293,16 +1261,16 @@ liquidi pericolosi in cisterne
 
 90
 
-20
-
 Nuovo testo giusta il n. II cpv. 2 dell’O del 14 ott. 2009 (RU 2009 5805). Aggiornato
 dal n. I 4 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal
 1° gen. 2013 (RU 2012 7065).
 RS 741.41
 
-Approvazione del tipo di veicoli stradali. O
+19
 
 741.511
+
+Circolazione stradale
 
 Servizio d’esame
 
@@ -1361,11 +1329,11 @@ Grundstrasse 2
 Esame elettrotecnico di veicoli elettrici, a
 energia solare, ibridi, ecc.
 
-21
+20
 
 741.511
 
-Circolazione stradale
+Approvazione del tipo di veicoli stradali. O
 
 Appendice 391
 (art. 32)
@@ -1440,17 +1408,21 @@ doganale.
 
 92
 
-22
-
 Aggiornata dal n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2 dell’O
 del 6 sett. 2000 (RU 2000 2291), dal n. II dell’O del 21 ago. 2002 (RU 2002 3310), dal n.
-II dell’O del 10 giu. 2005 (RU 2005 4193) e dal n. II cpv. 1 delle O del 29 nov. 2006 (RU
-2007 95) e del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+II dell’O del 10 giu. 2005 (RU 2005 4193), dal n. II cpv. 1 delle O del 29 nov. 2006 (RU
+2007 95), del 14 ott. 2009 (RU 2009 5805) e dal n. II 10 dell’all. 4 all’O del 30 nov. 2018
+concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal
+1° gen. 2019 (RU 2018 4997).
 RS 741.51
+
+21
 
 741.511
 
-Approvazione del tipo di veicoli stradali. O
+Circolazione stradale
+
+Fr.
 
 4
 
@@ -1458,8 +1430,6 @@ Emolumenti per le approvazioni del tipo di parti staccate di
 veicoli, sistemi di veicoli, accessori d’equipaggiamento e
 dispositivi di protezione
 L’emolumento ammonta a:
-
-Fr.
 
 4.1
 
@@ -1496,8 +1466,6 @@ prestazioni che non corrispondono al volume ordinario dell’esame.
 Emolumenti per l’esame della conformità
 L’emolumento ammonta a:
 
-Fr.
-
 6.1
 
 Forfait per esami della conformità della durata fino a 4 ore
@@ -1509,8 +1477,10 @@ Forfait per esami della conformità della durata fino a 4 ore
 8
 
 Altri emolumenti
-L’emolumento ammonta a:
 
+500.–
+
+L’emolumento ammonta a:
 8.1
 
 …
@@ -1519,61 +1489,74 @@ L’emolumento ammonta a:
 
 Consegna di dati d’emissione e di consumo di carburante
 su lista o supporto informatico
+Per lista o supporto di dati, in funzione del loro volume
 
-500.–
+da 20.– a 100.–
 
-Fr.
-
-Per lista o supporto di dati, in funzione del loro volume da 20.– a 100.–
 8.3
 Emolumento di base per l’allestimento di una banca dati In funzione del
 specifica del cliente
 tempo impiegato
+
+22
+
 Emolumento di base per CD (inclusi al massimo tre
-moduli di banche dati), in funzione del volume dei dati da 120.– a 180.–
+moduli di banche dati), in funzione del volume dei dati
+
+da 120.– a 180.–
+
 Per ogni ulteriore modulo di banca dati, in funzione del
 volume dei dati
+
 da 40.– a 60.–
 
-23
+Approvazione del tipo di veicoli stradali. O
 
 741.511
+Fr.
 
 8.4
+
 8.5
 
-24
-
-Basi di dati del TARGA completo su CD-ROM
-all’autorità cantonale, per anno (compr. 6 up-date)
+Consegna a un’autorità cantonale di dati relativi ai tipi
+di veicoli messi in commercio in Svizzera, per anno
+(incl. 6 aggiornamenti)
 Elaborazioni speciali su liste o supporti di dati
-
-Circolazione stradale
 
 150.–
 In funzione del
 tempo impiegato
 
-Approvazione del tipo di veicoli stradali. O
-
-741.511
-Appendice 493
-
-93
-
-Abrogata dal n. II cpv. 3 dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 95).
-
-25
+23
 
 741.511
 
 Circolazione stradale
 
+Appendice 493
+
+93
+
+24
+
+Abrogata dal n. II cpv. 3 dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 95).
+
+741.511
+
+Approvazione del tipo di veicoli stradali. O
+
 Appendice 594
 
 94
 
-26
-
 Abrogata dal n. II cpv. 3 dell’O del 6 set. 2000, con effetto dal 1° ott. 2000
 (RU 2000 2291).
+
+25
+
+741.511
+
+26
+
+Circolazione stradale
