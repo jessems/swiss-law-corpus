@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/125159/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/125171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.10.2018)
+du 22.02.1995 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1294,9 +1294,9 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
-01.01.2001
 01.01.2002
+01.01.2001
+01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1609,8 +1609,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 abrogé
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2542,6 +2542,11 @@ Décision
 17.01.2018
 25.04.2018
 22.08.2018
+24.10.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 154.21
 Entrée en vigueur
@@ -2581,6 +2586,11 @@ Entrée en vigueur
 29.01.2018
 01.06.2018
 01.10.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -2624,7 +2634,17 @@ Annexe 03
 Annexe 03
 Annexe 05B
 Annexe 07
+Annexe 03
+Annexe 09
+Annexe 02B
+Annexe 04A
+Annexe 03
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2698,6 +2718,11 @@ Contenu modifié
 18-010
 18-036
 18-059
+18-073
+18-078
+18-079
+18-081
+18-086
 
 154.21
 
@@ -3306,6 +3331,7 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
+Annexe 02B
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3319,7 +3345,6 @@ Annexe 02C
 Annexe 02C
 Annexe 02C
 Annexe 02C
-Annexe 02D
 Annexe 02D
 Annexe 02D
 Annexe 02D
@@ -3351,6 +3376,7 @@ Annexe 02D
 21.10.2015
 21.10.2015
 04.11.2015
+14.11.2018
 20.09.1995
 23.10.1996
 26.11.1997
@@ -3367,7 +3393,6 @@ Annexe 02D
 26.11.1997
 21.10.1998
 22.10.2003
-22.10.2003
 
 Entrée en vigueur
 01.08.1999
@@ -3375,8 +3400,8 @@ Entrée en vigueur
 01.08.2000
 01.01.2001
 01.01.2002
-01.01.2001
 01.08.2001
+01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3397,6 +3422,7 @@ Entrée en vigueur
 01.03.2016
 01.01.2016
 01.01.2016
+01.01.2019
 01.01.1996
 01.01.1997
 01.02.1998
@@ -3412,7 +3438,6 @@ Entrée en vigueur
 01.01.2016
 01.02.1998
 01.01.1999
-01.01.2004
 01.01.2004
 
 Modification
@@ -3459,10 +3484,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 abrogé
-Contenu modifié
 
 99-53
 99-92
@@ -3491,6 +3516,7 @@ Contenu modifié
 15-81
 15-82
 15-91
+18-079
 95-63
 96-97
 98-2
@@ -3507,7 +3533,6 @@ Contenu modifié
 98-2
 98-75
 03-96
-03-96
 
 154.21
 
@@ -3517,6 +3542,7 @@ Elément
 
 Décision
 
+Annexe 02D
 Annexe 02E
 Annexe 02E
 Annexe 02E
@@ -3557,11 +3583,11 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 04A
-Annexe 04A
-Annexe 04A
+Annexe 03
+Annexe 03
 Annexe 04A
 
+22.10.2003
 23.10.1996
 26.11.1997
 25.10.2000
@@ -3602,12 +3628,12 @@ Annexe 04A
 04.11.2015
 13.12.2017
 17.01.2018
+24.10.2018
+14.11.2018
 25.10.1995
-20.10.1999
-25.10.2000
-18.09.2002
 
 Entrée en vigueur
+01.01.2004
 01.01.1997
 01.02.1998
 01.01.2001
@@ -3648,10 +3674,9 @@ Entrée en vigueur
 01.01.2016
 01.01.2018
 29.01.2018
+01.01.2019
+01.01.2019
 01.01.1996
-01.01.2000
-01.01.2001
-22.08.2002
 
 Modification
 
@@ -3702,6 +3727,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+03-96
 96-97
 98-2
 00-114
@@ -3742,10 +3768,9 @@ Contenu modifié
 15-91
 17-071
 18-010
+18-073
+18-086
 95-102
-99-90
-00-110
-02-58
 
 31
 
@@ -3763,6 +3788,10 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -3786,10 +3815,6 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -3800,6 +3825,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 
+20.10.1999
+25.10.2000
+18.09.2002
 25.06.2003
 17.09.2008
 24.06.2009
@@ -3808,6 +3836,7 @@ Annexe 05B
 26.10.2011
 09.11.2011
 08.02.2017
+14.11.2018
 29.08.2007
 14.10.2009
 09.11.2011
@@ -3840,12 +3869,11 @@ Annexe 05B
 26.02.2003
 20.10.2004
 17.05.2006
-25.10.2006
-20.08.2008
-12.08.2009
-11.01.2012
 
 Entrée en vigueur
+01.01.2000
+01.01.2001
+22.08.2002
 01.09.2003
 01.01.2009
 01.09.2009
@@ -3854,6 +3882,7 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.04.2017
+01.01.2019
 01.11.2007
 01.01.2010
 01.01.2012
@@ -3886,10 +3915,6 @@ Entrée en vigueur
 01.05.2003
 01.01.2005
 01.01.2007
-01.11.2006
-01.11.2008
-01.11.2009
-01.04.2012
 
 Modification
 
@@ -3940,6 +3965,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+99-90
+00-110
+02-58
 03-70
 08-107
 09-71
@@ -3948,6 +3976,7 @@ Contenu modifié
 11-129
 11-134
 17-006
+18-081
 07-93
 09-119
 11-134
@@ -3980,10 +4009,6 @@ Contenu modifié
 03-31
 04-84
 06-66
-06-114
-08-94
-09-91
-12-15
 
 154.21
 
@@ -3997,6 +4022,10 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4032,12 +4061,12 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
-Annexe 08
-Annexe 08
-Annexe 08
 Annexe 08
 
+25.10.2006
+20.08.2008
+12.08.2009
+11.01.2012
 19.02.2014
 03.12.2014
 10.02.2016
@@ -4078,12 +4107,12 @@ Annexe 08
 20.09.2017
 22.08.2018
 17.09.1997
-21.01.1998
-24.06.1998
-14.10.1998
-17.03.2004
 
 Entrée en vigueur
+01.11.2006
+01.11.2008
+01.11.2009
+01.04.2012
 01.05.2014
 01.02.2015
 01.04.2016
@@ -4124,15 +4153,15 @@ Entrée en vigueur
 01.02.2018
 01.10.2018
 01.01.1998
-01.04.1998
-01.10.1998
-28.12.1998
-01.07.2004
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4173,11 +4202,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+06-114
+08-94
+09-91
+12-15
 14-29
 15-4
 16-016
@@ -4218,10 +4247,6 @@ Contenu modifié
 17-044
 18-059
 97-75
-98-7
-98-45
-98-74
-04-24
 
 33
 
@@ -4254,6 +4279,11 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 08
+Annexe 09
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4268,6 +4298,10 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+21.01.1998
+24.06.1998
+14.10.1998
+17.03.2004
 20.10.2004
 26.01.2005
 24.08.2005
@@ -4302,10 +4336,15 @@ Annexe 10
 05.12.2012
 05.12.2012
 08.02.2017
+14.11.2018
 24.10.2012
 15.02.2017
 
 Entrée en vigueur
+01.04.1998
+01.10.1998
+28.12.1998
+01.07.2004
 01.01.2005
 01.04.2005
 01.11.2005
@@ -4340,6 +4379,7 @@ Entrée en vigueur
 01.04.2013
 01.04.2013
 01.04.2017
+01.01.2019
 01.01.2013
 01.04.2017
 
@@ -4347,6 +4387,10 @@ Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4381,9 +4425,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 
+98-7
+98-45
+98-74
+04-24
 04-86
 05-11
 05-104
@@ -4418,6 +4467,7 @@ Contenu modifié
 13-7
 13-7
 17-006
+18-078
 12-97
 17-011
 
@@ -4713,7 +4763,7 @@ selon le temps requis
 154.21-A2B
 
 Annexe 2B: Emoluments de l'Office de l'agriculture et de la nature (OAN)
-(état au 01.03.2016)
+(état au 01.01.2019)
 
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
@@ -4848,7 +4898,7 @@ Emoluments pour l'inspection du bétail de boucherie et des viandes
 Emoluments pour l'inspection du bétail de boucherie et des viandes
 dans les grands établissements, dans le cadre de l'article 63, alinéa 2
 de l'ordonnance fédérale du 23 novembre 2005 concernant l'abattage
-d'animaux et le contrôle des viandes (OAbCV) 1
+d'animaux et le contrôle des viandes (OAbCV)1
 Emoluments pour l'inspection du bétail de boucherie et des viandes
 dans les établissements de faible capacité, par animal de boucherie
 a Animaux de l'espèce bovine âgés de plus de 6 semaines
@@ -5017,7 +5067,8 @@ gratuit
 Points
 
 f Reconnaissance d'autorisations extracantonales d'exercer la profession selon les dispositions de la loi fédérale du 6 octobre 1995 sur le
-marché intérieur (LMI) 1
+1
+marché intérieur (LMI)
 3.17
 Décision de suspension de la livraison du lait
 4.
@@ -5077,8 +5128,8 @@ dans la mesure où aucune réglementation particulière n'a été définie
 sous les chiffres précédents.
 9.1
 Vulgarisation de groupe
-Cours de perfectionnement, séminaires, groupes d'échange d'expériences, groupes d'intérêts, ateliers, etc.; selon les coûts et l'intérêt
-9.1.1
+Cours de perfectionnement, séminaires, groupes d'échange d'expé9.1.1
+riences, groupes d'intérêts, ateliers, etc.; selon les coûts et l'intérêt
 public pour l'offre de formation, par leçon/heure.
 Les taxes de cours peuvent être augmentées jusqu'à 30 points par
 leçon/heure,
@@ -5352,6 +5403,8 @@ selon le temps requis
 12.4
 12.4.1
 12.4.2
+13.
+13.1
 
 1
 
@@ -5362,7 +5415,8 @@ Autorisations en faveur d'organisations privées pour la protection de la
 nature ou à des fins scientifiques
 Demandes d’intervention dans des surfaces de promotion de la biodiversité au sens de l’article 57 et de l’annexe 4 de l’ordonnance fédérale
 du 23 octobre 2013 sur les paiements directs versés dans l’agriculture
-(ordonnance sur les paiements directs, OPD) 1
+1
+(ordonnance sur les paiements directs, OPD)
 Demandes de contributions à l’investissement dans le cadre des contributions à la qualité du paysage au sens de l’article 63 OPD
 Mesures de contrôle dans le domaine de la protection de l'environnement
 Vérification/contrôle conformément à la législation fédérale sur la réduction des risques liés à l'utilisation de substances, de préparations et
@@ -5378,6 +5432,9 @@ nature privées
 Autres travaux
 Rapports étendus et travaux analogues
 Etablissement de dossiers de demandes à partir de données électroniques
+Apiculture
+Traitement des demandes d’établissement des zones de protection
+autour de stations de fécondation
 
 RS 910.13
 
@@ -5399,6 +5456,8 @@ gratuit
 
 selon le temps requis
 selon le temps requis
+
+gratuit
 
 1
 
@@ -6051,7 +6110,7 @@ selon les charges
 
 Annexe 3: Emoluments de la Direction de la santé publique et de la
 prévoyance sociale
-(état au 29.01.2018)
+(état au 01.01.2019)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -6156,10 +6215,12 @@ Points
 3.7.3
 4.
 4.1
+4.2
 5.
 5.1
 5.2
 5.3
+
 5.4
 5.5
 5.6
@@ -6174,8 +6235,6 @@ Points
 6.5.1
 à
 6.5.6
-6.6 à
-6.6.3
 
 1
 2
@@ -6190,17 +6249,21 @@ d Drogueries
 Inspections extraordinaires
 Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de
 l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le
-secteur sanitaire (ordonnance sur la santé publique, OSP) 1, forfait
+1
+secteur sanitaire (ordonnance sur la santé publique, OSP) , forfait
 Office des hôpitaux
 Autorisation d'exploiter délivrée aux fournisseurs de soins hospitaliers et aux
 fournisseurs de prestations de sauvetage
+Autorisation délivrée aux ménages privés prenant en charge et soignant des
+toxicomanes
 Office des affaires sociales
 Autorisation d'exploiter délivrée aux foyers
-Autorisation d'exploiter délivrée aux ménages privés prenant en charge et soignant des toxicomanes
+…
 Renseignements fournis aux autorités sociales, aux institutions sociales publiques et privées et aux particuliers dans les domaines relevant de la législation
 sur l'aide sociale
-Décision concernant les demandes d'aide matérielle au sens de l'article 3, alinéa
-4 de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) 2
+Procédures en vue de l’octroi de l'aide à plus long terme, de l’indemnisation et de
+la réparation morale au sens de l'article 30, alinéa 1 de la loi fédérale du 23 mars
+2007 sur l'aide aux victimes d'infractions (LAVI)2
 Décompte des dépenses de l'aide sociale admises à la compensation des
 charges
 Admission des frais de traitement à la compensation des charges
@@ -6209,12 +6272,11 @@ Contrôles en application de la loi fédérale du 7 octobre 1983 sur la protecti
 l'environnement (loi sur la protection de l'environnement, LPE) 3 et contestations
 relevant de la législation fédérale sur les produits chimiques et de l'ordonnance
 du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable (ordonnance sur les
-conseillers à la sécurité, OCS) 4
+conseillers à la sécurité, OCS)4
 Les émoluments perçus pour le contrôle des denrées alimentaires sont régis par
 la législation fédérale sur les denrées alimentaires.
 ...
 …
-...
 ...
 
 RSB 811.111
@@ -6230,10 +6292,12 @@ selon le temps requis
 200
 
 300 à 3000
+100 à 300
 
 200 à 2000
-250
+
 gratuit
+
 gratuit
 gratuit
 gratuit
@@ -6245,51 +6309,14 @@ selon le temps requis
 154.21-A3
 Points
 
+6.6 à
+6.6.3
 6.7
-
-Emolument de contrôle pour le contrôle du commerce des vins des vigneronsencaveurs et des vigneronnes-encaveuses
-
 6.7.1
-
-Contrôle ordinaire
-
 6.7.2
 6.7.3
 6.7.4
 7.
-
-Emolument supplémentaire en cas de contrôle extraordinaire
-Contrôle supplémentaire suite à la constatation de défauts
-...
-Office juridique
-Attestation d'entrée en force délivrée aux particuliers prenant des décisions dans
-gratuit
-l'exécution des tâches cantonales qui leur sont confiées
-Divers
-Corapports et expertises du Collège de santé ou des commissions spécialisées
-100 à 10’000
-Autorisations, contrôles et autres mesures prises dans le domaine de la protec50 à 1000
-tion de l'environnement
-Corapports et expertises dans le domaine de la protection de l'environnement
-100 à 10’000
-Autorisations, mesures de contrôle et autres dispositions de la Commission
-200 à 10’000
-cantonale d'éthique de la recherche
-Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institugratuit
-1
-tionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc] )
-Dispositions communes
-Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
-gratuit
-dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) 2
-Les émoluments perçus pour le renouvellement ou la modification d'autorisations
-se situent dans les mêmes limites que celles de leur octroi.
-Révocation et retrait d'autorisations
-selon le temps requis
-Les émoluments perçus pour les inspections prescrites par la législation spéciale
-sont à la charge de la personne ou de l'établissement inspecté. Ils sont fonction
-du temps et du travail investis et peuvent être forfaitaires.
-
 7.1
 8.
 8.1
@@ -6306,12 +6333,46 @@ du temps et du travail investis et peuvent être forfaitaires.
 1
 2
 
+...
+...
+...
+...
+...
+...
+Office juridique
+Attestation d'entrée en force délivrée aux particuliers prenant des décisions dans
+l'exécution des tâches cantonales qui leur sont confiées
+Divers
+Corapports et expertises du Collège de santé ou des commissions spécialisées
+Autorisations, contrôles et autres mesures prises dans le domaine de la protection de l'environnement
+Corapports et expertises dans le domaine de la protection de l'environnement
+Autorisations, mesures de contrôle et autres dispositions de la Commission
+cantonale d'éthique de la recherche
+Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institu1
+tionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc])
+Dispositions communes
+Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
+dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) 2
+Les émoluments perçus pour le renouvellement ou la modification d'autorisations
+se situent dans les mêmes limites que celles de leur octroi.
+Révocation et retrait d'autorisations
+Les émoluments perçus pour les inspections prescrites par la législation spéciale
+sont à la charge de la personne ou de l'établissement inspecté. Ils sont fonction
+du temps et du travail investis et peuvent être forfaitaires.
+
 RSB 860.1
 RS 943.02
 
-100 plus 1 centime
-par litre de vin encavé (max. CHF 800.–)
-100
+gratuit
+
+100 à 10’000
+50 à 1000
+100 à 10’000
+200 à 10’000
+gratuit
+
+gratuit
+
 selon le temps requis
 
 1
@@ -6321,7 +6382,7 @@ selon le temps requis
 Annexe 4A: Emoluments de la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques (à l'exception des bureaux du
 registre foncier)
-(état au 01.04.2017)
+(état au 01.01.2019)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -6535,6 +6596,17 @@ Assujettissement à l'obligation de s'assurer
 Les ayants droit à la réduction des primes sont exonérés des émoluments
 4.4.5
 figurant sous chiffres 4.4.1 à 4.4.4.
+Compensation des charges entre les caisses de compensation pour alloca4.5
+tions familiales
+4.5.1
+Rappel concernant l’annonce des chiffres au sens de l’article 16f LCAFam 1
+Décision en matière de part des charges au sens de l’article 16d, alinéa 2
+4.5.2
+LCAFam
+
+1
+
+RSB 832.71
 
 350 à 500
 300 à 500
@@ -6543,6 +6615,9 @@ figurant sous chiffres 4.4.1 à 4.4.4.
 100
 100
 100
+
+25
+60
 
 1
 
@@ -9235,7 +9310,7 @@ Décisions concernant l'utilisation de voies d'eau publiques
 154.21-A9
 
 Annexe 9: Emoluments des préfectures
-(état au 01.04.2017)
+(état au 01.01.2019)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -9283,17 +9358,12 @@ héréditaire (art. 602, 3e al. CCS), par personne
 Concours de l'autorité au partage de la succession (art. 609 CCS)
 Autorisation d'un appel aux créanciers indépendamment de tout inven4.7
 taire officiel
-Décision ordonnant un inventaire fiscal (ordonnance du 18 octobre 2000
-4.8
-sur l'établissement d'inventaires3) pour une fortune brute
 
 1
 2
-3
 
 RSB 215.126.1
 RS 210
-RSB 214.431.1
 
 50 à 100
 
@@ -9315,6 +9385,10 @@ gratuit
 
 2
 
+154.21-A9
+
+4.8
+
 4.9
 
 4.10
@@ -9326,8 +9400,13 @@ gratuit
 
 5.2
 5.3
+5.4
 
-154.21-A9
+1
+
+Décision ordonnant un inventaire fiscal (ordonnance du 18 octobre 2000
+1
+sur l'établissement d'inventaires ) pour une fortune brute
 de plus de CHF 25’000 à 200’000
 de plus de CHF 200’000 à 500’000
 de plus de CHF 500’000 à 1’000’000
@@ -9366,18 +9445,9 @@ En présence d'oppositions non vidées, il convient de facturer un émolument ca
 en vertu du chiffre 5.1.
 Emolument perçu pour statuer sur les demandes de dérogation, par
 demande
-
-5.4
-
 Décisions de police des constructions
 
-5.5
-
-Autorisation de commencer à construire de façon anticipée
-
-6.
-
-Hôtellerie et restauration
+RSB 214.431.1
 
 100
 150
@@ -9409,36 +9479,19 @@ selon le temps requis,
 100 au minimum
 selon le temps requis,
 300 au minimum
-selon le temps requis,
-300 au minimum
 
 3
 
 154.21-A9
 
-7.
+5.5
 
-8.
-8.1
+Autorisation de commencer à construire de façon anticipée
 
-8.2
-8.3
-8.3.1
-8.3.2
-8.3.3
-8.4
-9.
-9.1
+6.
 
-9.2
-
-10.
-
-1
-2
-
-Emoluments couvrant les frais des opérations accomplies par les préer
-fets et les préfètes (art. 36, 1 al. de la loi sur l'hôtellerie et la restaura1
+Hôtellerie et restauration
+Emoluments couvrant les frais des opérations accomplies par les préfets et les préfètes (art. 36, 1er al. de la loi sur l'hôtellerie et la restaura1
 tion )
 ...
 Emoluments couvrant les frais des opérations accomplies par les préer
@@ -9475,13 +9528,31 @@ de plus de CHF 600’000 à 700’000
 de plus de CHF 700’000 à 800’000
 de plus de CHF 800’000 à 900’000
 de plus de CHF 900’000 à 1’000’000
-Un équivalent de 150 points est en outre dû par tranche supplémentaire
-d'un million de francs, mais au maximum de 1500 points, toute fraction
-supérieure à CHF 500’000 étant comptée pour un million de francs.
-Divers
+
+7.
+
+8.
+8.1
+
+8.2
+8.3
+8.3.1
+8.3.2
+8.3.3
+8.4
+9.
+9.1
+
+9.2
+
+1
+2
 
 RSB 935.11
 RSB 935.52
+
+selon le temps requis,
+300 au minimum
 
 selon le temps requis
 
@@ -9508,6 +9579,17 @@ gratuit
 540
 
 4
+
+9a.
+
+154.21-A9
+Un équivalent de 150 points est en outre dû par tranche supplémentaire
+d'un million de francs, mais au maximum de 1500 points, toute fraction
+supérieure à CHF 500’000 étant comptée pour un million de francs.
+Expulsions
+Emolument pour les opérations des préfectures
+
+10.
 10.1
 10.2
 10.3
@@ -9515,7 +9597,7 @@ gratuit
 10.5
 10.6
 
-154.21-A9
+Divers
 ...
 Autorisation de transport de cadavre
 Octroi de renseignements et mise à disposition de dossiers en faveur de
@@ -9523,6 +9605,9 @@ sociétés d'assurance
 ...
 ...
 ...
+
+selon le temps requis,
+300 au minimum
 
 40
 40
