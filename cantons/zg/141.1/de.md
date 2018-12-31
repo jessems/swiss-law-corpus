@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2018-12-20"
-source: "https://www.lexfind.ch/tolv/110475/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/110479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Kantonsratsbeschluss über die Geschäftsordnung des
 Kantonsrats
 (GO KR)
-Vom 28. August 2014 (Stand 20. Dezember 2018)
+Vom 28. August 2014 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 38–44 der Kantonsverfassung1),
@@ -423,7 +423,8 @@ mäss Abs. 3 Ziff. 1–4 sowie Abs. 5 und 8 aus 15 Mitgliedern.
 Die Staatswirtschaftskommission übt die Oberaufsicht über den Regie­
 rungsrat, die Verwaltung und die kantonalen Anstalten aus. Sie übt zudem
 in finanziellen Belangen die Oberaufsicht (äusserer Geschäftsgang) über
-alle Gerichte, die Datenschutzstelle und die Ombudsstelle aus.
+alle Gerichte, die Kindes­ und Erwachsenenschutzbehörde, die Daten­
+schutzstelle und die Ombudsstelle aus. *
 3
 Die Staatswirtschaftskommission übt die Oberaufsicht insbesondere in fol­
 genden Bereichen aus:
@@ -522,10 +523,11 @@ Abs. 2 dieser Geschäftsordnung bezüglich Amtsgeheimnis und Ent­
 bindung davon.
 4
 Die erweiterte Justizprüfungskommission visitiert im Rahmen der Ober­
-aufsicht (äusserer Geschäftsgang) alle kantonalen Stellen gemäss Abs. 2.
-Sie entscheidet über die Kadenz der Visitationen. Die vorgesetzten Stellen
-werden vorher orientiert. Im Übrigen gelten wie bei den anderen Kommis­
-sionen die §§ 28–30 dieser Geschäftsordnung.
+aufsicht (äusserer Geschäftsgang) alle kantonalen Stellen gemäss Abs. 2 so­
+wie die Kindes­ und Erwachsenenschutzbehörde. Sie entscheidet über die
+Kadenz der Visitationen. Die vorgesetzten Stellen werden vorher orientiert.
+Im Übrigen gelten wie bei den anderen Kommissionen die §§ 28–30 dieser
+Geschäftsordnung. *
 5
 Die erweiterte Justizprüfungskommission behandelt die Gesetzgebung im
 Bereich der Justiz.
@@ -1911,11 +1913,15 @@ hat. Vorbehalten bleibt die gerichtliche Anfechtung.
 Beschluss
 28.08.2014
 27.10.2016
+06.09.2018
+06.09.2018
 25.10.2018
 
 Inkrafttreten
 18.12.2014
 01.01.2017
+01.01.2019
+01.01.2019
 20.12.2018
 
 25.10.2018
@@ -1929,6 +1935,8 @@ Inkrafttreten
 Element
 Erlass
 § 84 Abs. 3
+§ 18 Abs. 2
+§ 19 Abs. 4
 § 16 Abs. 1,
 7.
 § 16 Abs. 1,
@@ -1939,10 +1947,14 @@ Erlass
 Erstfassung
 eingefügt
 geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2014/050
 GS 2017/001
+GS 2018/044
+GS 2018/044
 GS 2018/042
 
 aufgehoben
@@ -1961,6 +1973,8 @@ Erlass
 § 6 Abs. 4
 § 16 Abs. 1, 7.
 § 16 Abs. 1, 8.
+§ 18 Abs. 2
+§ 19 Abs. 4
 § 84 Abs. 3
 
 Beschluss
@@ -1968,6 +1982,8 @@ Beschluss
 08.11.2018
 25.10.2018
 25.10.2018
+06.09.2018
+06.09.2018
 27.10.2016
 
 Inkrafttreten
@@ -1975,6 +1991,8 @@ Inkrafttreten
 20.12.2018
 20.12.2018
 20.12.2018
+01.01.2019
+01.01.2019
 01.01.2017
 
 Änderung
@@ -1982,6 +2000,8 @@ Erstfassung
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
 eingefügt
 
 GS Fundstelle
@@ -1989,6 +2009,8 @@ GS 2014/050
 GS 2018/043
 GS 2018/042
 GS 2018/042
+GS 2018/044
+GS 2018/044
 GS 2017/001
 
 39
