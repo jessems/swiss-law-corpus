@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht (VStrR)"
 short: "VStrR"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20161001-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 313.0
 
 (VStrR)
-vom 22. März 1974 (Stand am 1. Oktober 2016)
+vom 22. März 1974 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64bis, 106 und 114 der Bundesverfassung1,2
@@ -74,8 +74,8 @@ I. Jugendliche
 
 Begeht ein Jugendlicher vor Vollendung des 15. Altersjahres eine mit
 Strafe bedrohte Tat, so wird er nicht strafrechtlich verfolgt.
-Art. 5
 
+Art. 5
 II. Teilnahme
 
 Anstiftung und Gehilfenschaft zu einer Übertretung, ausgenommen zu
@@ -147,13 +147,14 @@ der Busse
 Art. 10
 Richter in Haft, bei Jugendlichen in Einschliessung umgewandelt. Die
 Busse wegen einer Ordnungswidrigkeit unterliegt der Umwandlung nicht.
-2 Der Richter kann für die Umwandlungsstrafe unter den Vorausset-
+2 Der Richter kann die Umwandlung ausschliessen, sofern der Ver-
 
-zungen von Artikel 41 des Strafgesetzbuches7 den bedingten Strafvollzug gewähren oder, sofern der Verurteilte nachweist, dass er schuldlos
-ausserstande ist, die Busse zu bezahlen, die Umwandlung ausschliessen. Der Ausschluss der Umwandlung oder die Gewährung des bedingten Strafvollzuges sind jedoch nicht zulässig, wenn der Verurteilte
-die Widerhandlung vorsätzlich begangen hat und wenn zur Zeit der
-Tat noch nicht fünf Jahre vergangen sind, seit er wegen einer Widerhandlung gegen das gleiche Verwaltungsgesetz, die nicht eine blosse
-Ordnungswidrigkeit war, verurteilt worden ist.
+urteilte nachweist, dass er schuldlos ausserstande ist, die Busse zu
+bezahlen. Der Ausschluss der Umwandlung ist jedoch nicht zulässig,
+wenn der Verurteilte die Widerhandlung vorsätzlich begangen hat und
+wenn zur Zeit der Tat noch nicht fünf Jahre vergangen sind, seit er
+wegen einer Widerhandlung gegen das gleiche Verwaltungsgesetz, die
+nicht eine blosse Ordnungswidrigkeit war, verurteilt worden ist.7
 3 Im Falle der Umwandlung werden 30 Franken einem Tag Haft oder
 
 Einschliessung gleichgesetzt, jedoch darf die Umwandlungsstrafe die
@@ -169,12 +170,15 @@ VI. Verjährung
 2 Besteht jedoch die Übertretung in einer Hinterziehung oder Gefähr-
 
 dung von Abgaben oder im unrechtmässigen Erlangen einer Rückerstattung, Ermässigung oder eines Erlasses von Abgaben, so beträgt
+die Verjährungsfrist fünf Jahre; sie kann durch Unterbrechung nicht
+um mehr als die Hälfte hinausgeschoben werden.
 
 6
 7
 
 SR 311.0. Heute: von Art. 49.
-SR 311.0. Heute: von Art. 42.
+Fassung gemäss Anhang Ziff. II 6 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft
+seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 
 3
 
@@ -182,8 +186,6 @@ SR 311.0. Heute: von Art. 42.
 
 Verwaltungsstrafrecht
 
-die Verjährungsfrist fünf Jahre; sie kann durch Unterbrechung nicht
-um mehr als die Hälfte hinausgeschoben werden.
 3 Die Verjährung ruht bei Vergehen und Übertretungen während der
 
 Dauer eines Einsprache-, Beschwerde- oder gerichtlichen Verfahrens
@@ -295,7 +297,7 @@ schädigen, eine Urkunde fälscht oder verfälscht oder die echte Unterschrift o
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1797) zu interpretieren beziehungsweise umzurechnen.
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Ziff. III des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2290; BBl 1991 II 969).
 Eingefügt durch Ziff. I 2 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
@@ -766,6 +768,34 @@ kel 20–24 des Verwaltungsverfahrensgesetzes vom 20. Dezember
 Fristen im gerichtlichen Verfahren richten sich nach der
 StPO34.35
 
+Art. 31a36
+1 Mitteilungen erfolgen in Schriftform, soweit dieses Gesetz nichts
+IV. Form der
+Mitteilungen und
+Abweichendes bestimmt.
+der Zustellung
+2 Die Zustellung erfolgt durch eingeschriebene Postsendung oder auf
+
+andere Weise gegen Empfangsbestätigung.
+3 Sie gilt als erfolgt, wenn die Sendung vom Adressaten oder von
+
+einer angestellten oder einer im gleichen Haushalt lebenden, mindestens 16 Jahre alten Person entgegengenommen wurde. Vorbehalten
+bleiben Anweisungen, eine Mitteilung dem Adressaten persönlich
+zuzustellen.
+4 Sie gilt zudem als erfolgt:
+
+a.
+
+bei einer eingeschriebenen Postsendung, die nicht abgeholt
+worden ist: am siebten Tag nach dem erfolglosen Zustellungsversuch, sofern der Adressat mit einer Zustellung rechnen
+musste;
+
+b.
+
+bei persönlicher Zustellung, wenn der Adressat die Annahme
+verweigert und dies vom Überbringer festgehalten wird: am
+Tag der Weigerung.
+
 Zweiter Abschnitt:
 Untersuchung und Strafverfügung der Verwaltung
 Erster Unterabschnitt: Allgemeine Bestimmungen
@@ -781,8 +811,26 @@ ger bestellen.
 zugelassen:
 a.
 
+33
+34
+35
+36
+
 die ihren Beruf in einem Kanton ausübenden patentierten
 Rechtsanwälte;
+
+SR 172.021
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Eingefügt durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in
+Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+
+13
+
+313.0
+
+Verwaltungsstrafrecht
 
 b.
 
@@ -819,22 +867,6 @@ von drei Tagen aufrechterhalten wird.
 2 Kann der Beschuldigte wegen Bedürftigkeit keinen Verteidiger bei-
 
 ziehen, so wird auf sein Verlangen ebenfalls ein amtlicher Verteidiger
-
-33
-34
-35
-
-SR 172.021
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-13
-
-313.0
-
-Verwaltungsstrafrecht
-
 bestellt. Ausgenommen sind Fälle, bei denen nur eine Busse unter
 2000 Franken in Betracht fällt.
 3 Die Entschädigung des amtlichen Verteidigers wird auf Grund eines
@@ -844,26 +876,61 @@ Abs. 1), durch die beteiligte Verwaltung festgesetzt und gehört zu den
 Verfahrenskosten; der Beschuldigte, dem Kosten auferlegt werden, hat
 dem Bund diese Entschädigung in den Fällen von Absatz 1 zurückzuerstatten, wenn ihm nach seinem Einkommen oder Vermögen der
 Beizug eines Verteidigers zumutbar gewesen wäre.
-Art. 34
-B. Zustellungsdomizil
+Art. 3437
+B. Zustellung
+I. Zustellungsdomizil
 
-1 Der Beschuldigte, der nicht in der Schweiz wohnt, kann hier ein
+1 Mitteilungen sind den Adressaten an ihren Wohnsitz, ihren gewöhn-
 
-Zustellungsdomizil bezeichnen.
-2 Hat
+lichen Aufenthaltsort oder an ihren Sitz zuzustellen.
+2 Beschuldigte mit Wohnsitz, gewöhnlichem Aufenthaltsort oder Sitz
 
-der landesabwesende Beschuldigte in einem Staate, dessen
-Rechtshilfe nicht in Anspruch genommen werden kann, ein bekanntes
-Domizil, so ist ihm, wenn nicht besondere Gründe entgegenstehen, die
-Eröffnung des Strafverfahrens durch eingeschriebenen Brief bekannt
-zu geben und gleichzeitig mitzuteilen, dass er, sofern er im Verfahren
-Parteirechte ausüben will, in der Schweiz ein Zustellungsdomizil zu
-verzeigen habe. Wird dieser Einladung innert 30 Tagen nicht entsprochen, so ist das Verfahren in gleicher Weise durchzuführen wie gegen
-einen Beschuldigten mit unbekanntem Aufenthalt.
+im Ausland haben in der Schweiz ein Zustellungsdomizil zu bezeichnen. Vorbehalten bleiben staatsvertragliche Vereinbarungen, wonach
+Mitteilungen direkt zugestellt werden können.
+3 Mitteilungen an Parteien, die einen Rechtsbeistand bestellt haben,
 
-3 Für den von der Einziehung Betroffenen gelten diese Vorschriften
+werden rechtsgültig an diesen zugestellt.
+
+37
+
+14
+
+Fassung gemäss Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in
+Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
+4 Für den von der Einziehung Betroffenen gelten diese Vorschriften
 
 sinngemäss.
+Art. 34a38
+II. Zustellung
+durch Veröffentlichung
+
+1 Die
+
+Zustellung erfolgt durch Veröffentlichung im Bundesblatt,
+
+wenn:
+a.
+
+der Aufenthaltsort des Empfängers unbekannt ist und trotz zumutbarer Nachforschungen nicht ermittelt werden kann;
+
+b.
+
+eine Zustellung unmöglich ist oder mit ausserordentlichen
+Umtrieben verbunden wäre;
+
+c.
+
+eine Partei oder ihr Rechtsbeistand mit Wohnsitz, gewöhnlichem Aufenthaltsort oder Sitz im Ausland kein Zustellungsdomizil in der Schweiz bezeichnet hat.
+
+2 Die Zustellung gilt am Tag der Veröffentlichung als erfolgt.
+3 Von Endentscheiden wird nur das Dispositiv veröffentlicht.
+4 Schlussprotokolle gelten auch ohne Veröffentlichung als zugestellt.
+
 Art. 35
 C. Teilnahme an
 Beweisaufnahmen
@@ -880,17 +947,7 @@ ihre Anwesenheit die Untersuchung beeinträchtigt.
 Art. 36
 D. Akteneinsicht
 
-36
-
-14
-
-Die Artikel 26–28 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196836 gelten sinngemäss.
-
-SR 172.021
-
-Verwaltungsstrafrecht. BG
-
-313.0
+Die Artikel 26–28 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196839 gelten sinngemäss.
 
 Zweiter Unterabschnitt: Untersuchung
 Art. 37
@@ -899,6 +956,20 @@ A. Umfang
 1 Der untersuchende Beamte der beteiligten Verwaltung erforscht den
 
 Sachverhalt und sichert den Beweis.
+
+38
+39
+
+Eingefügt durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in
+Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+SR 172.021
+
+15
+
+313.0
+
+Verwaltungsstrafrecht
+
 2 Der Beschuldigte kann jederzeit die Vornahme bestimmter Unter-
 
 suchungshandlungen beantragen.
@@ -948,12 +1019,6 @@ auszusprechen und Tatsachen und Beweismittel zu seiner Verteidigung anzuführen.
 mung handelt, verlangen, dass der Verteidiger zugegen sei; dieser hat
 das Recht, über den untersuchenden Beamten Ergänzungsfragen zu
 stellen.
-15
-
-313.0
-
-Verwaltungsstrafrecht
-
 4 Weigert sich der Beschuldigte auszusagen, so ist das aktenkundig zu
 
 machen.
@@ -961,25 +1026,31 @@ machen.
 
 liche Fragen oder ähnliche Mittel sind dem untersuchenden Beamten
 untersagt.
+16
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 Art. 40
 II. Auskünfte
 
 Der untersuchende Beamte kann mündliche oder schriftliche Auskünfte einholen oder Auskunftspersonen einvernehmen; wer auf
 Grund des Zeugnisverweigerungsrechts die Aussage verweigern kann,
 ist vorher darauf aufmerksam zu machen.
+Art. 41
 
 III. Zeugen
 
 1 Lässt sich der Sachverhalt auf andere Weise nicht hinreichend abklä-
 
-Art. 41
 ren, so können Zeugen einvernommen werden.
 2 Auf die Vernehmung und die Entschädigung der Zeugen sind die
 
-Artikel 163–166 und 168–176 StPO37 und Artikel 48 des Bundesgesetzes vom 4. Dezember 194738 über den Bundeszivilprozess sinngemäss anwendbar; verweigert ein Zeuge ohne gesetzlichen Grund die
-Aussage, zu der er unter Hinweis auf Artikel 292 des Strafgesetzbuches39 und dessen Strafdrohung aufgefordert worden ist, so ist er
+Artikel 163–166 und 168–176 StPO40 und Artikel 48 des Bundesgesetzes vom 4. Dezember 194741 über den Bundeszivilprozess sinngemäss anwendbar; verweigert ein Zeuge ohne gesetzlichen Grund die
+Aussage, zu der er unter Hinweis auf Artikel 292 des Strafgesetzbuches42 und dessen Strafdrohung aufgefordert worden ist, so ist er
 wegen Ungehorsams gegen diese Verfügung an den Strafrichter zu
-überweisen.40
+überweisen.43
 3 Der Beschuldigte und sein Verteidiger haben Anspruch darauf, den
 
 Zeugeneinvernahmen beizuwohnen und über den untersuchenden
@@ -997,13 +1068,18 @@ wird vom untersuchenden Beamten schriftlich erteilt.
 3 Dem unentschuldigt Ausgebliebenen können die Kosten auferlegt
 
 werden, die durch sein Ausbleiben entstanden sind.
+Art. 43
+D. Sachverständige
 
-37
-38
-39
 40
+41
+42
+43
 
-16
+1 Setzt
+
+die Feststellung oder Beurteilung von Tatsachen besondere
+Fachkenntnisse voraus, so können Sachverständige beigezogen werden.
 
 SR 312.0
 SR 273
@@ -1011,24 +1087,18 @@ SR 311.0
 Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 
-Verwaltungsstrafrecht. BG
+17
 
 313.0
 
-Art. 43
-D. Sachverständige
-
-1 Setzt
-
-die Feststellung oder Beurteilung von Tatsachen besondere
-Fachkenntnisse voraus, so können Sachverständige beigezogen werden.
+Verwaltungsstrafrecht
 
 2 Dem Beschuldigten ist Gelegenheit zu geben, sich zur Wahl und zu
 
-den vorzulegenden Fragen zu äussern.41 Im Übrigen gelten für die
+den vorzulegenden Fragen zu äussern.44 Im Übrigen gelten für die
 Ernennung der Sachverständigen sowie für ihre Rechte und Pflichten
-die Artikel 183–185, 187, 189 sowie 191 StPO42 und Artikel 61 des
-Bundesgesetzes vom 4. Dezember 194743 über den Bundeszivilprozess sinngemäss.44
+die Artikel 183–185, 187, 189 sowie 191 StPO45 und Artikel 61 des
+Bundesgesetzes vom 4. Dezember 194746 über den Bundeszivilprozess sinngemäss.47
 Art. 44
 E. Augenschein
 
@@ -1057,11 +1127,6 @@ Art. 46
 II. Beschlagnahme
 1. Gegenstand
 
-41
-42
-43
-44
-
 1 Vom untersuchenden Beamten sind mit Beschlag zu belegen:
 
 a.
@@ -1077,6 +1142,18 @@ c.
 
 die dem Staate verfallenden Geschenke und anderen Zuwendungen.
 
+2 Andere Gegenstände und Vermögenswerte, die zur Begehung der
+
+Widerhandlung gedient haben oder durch die Widerhandlung hervorgebracht worden sind, können beschlagnahmt werden, wenn es zur
+Verhinderung neuer Widerhandlungen oder zur Sicherung eines
+gesetzlichen Pfandrechtes als erforderlich erscheint.
+44
+45
+46
+47
+
+18
+
 Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
 SR 312.0
@@ -1084,23 +1161,16 @@ SR 273
 Fassung zweiter Satz gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom
 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 
-17
+Verwaltungsstrafrecht. BG
 
 313.0
 
-Verwaltungsstrafrecht
-
-2 Andere Gegenstände und Vermögenswerte, die zur Begehung der
-
-Widerhandlung gedient haben oder durch die Widerhandlung hervorgebracht worden sind, können beschlagnahmt werden, wenn es zur
-Verhinderung neuer Widerhandlungen oder zur Sicherung eines
-gesetzlichen Pfandrechtes als erforderlich erscheint.
 3 Gegenstände
 
 und Unterlagen aus dem Verkehr einer Person mit
 ihrem Anwalt dürfen nicht beschlagnahmt werden, sofern dieser nach
-dem Anwaltsgesetz vom 23. Juni 200045 zur Vertretung vor schweizerischen Gerichten berechtigt ist und im gleichen Sachzusammenhang
-nicht selber beschuldigt ist.46
+dem Anwaltsgesetz vom 23. Juni 200048 zur Vertretung vor schweizerischen Gerichten berechtigt ist und im gleichen Sachzusammenhang
+nicht selber beschuldigt ist.49
 
 Art. 47
 2. Verfahren
@@ -1132,39 +1202,38 @@ befinden.
 
 suchung ist von einer Person des gleichen Geschlechts oder von einem
 Arzt vorzunehmen.
-3 Die Durchsuchung erfolgt auf Grund eines schriftlichen Befehls des
+3 Die Durchsuchung erfolgt aufgrund eines schriftlichen Befehls des
 
-Direktors oder Chefs der beteiligten Verwaltung oder, soweit die
-Untersuchung zu einem Dienstbereich gehört, des Zollkreisdirektors.47
+Direktors oder Chefs der beteiligten Verwaltung.50
 4 Ist
 
 Gefahr im Verzuge und kann ein Durchsuchungsbefehl nicht
 rechtzeitig eingeholt werden, so darf der untersuchende Beamte von
-
-45
-46
-
-47
-
-18
-
-SR 935.61
-Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013
-(AS 2013 847; BBl 2011 8181).
-Fassung gemäss Anhang Ziff. 8 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 sich aus eine Durchsuchung anordnen oder vornehmen. Die Massnahme ist in den Akten zu begründen.
 Art. 49
+
 2. Durchführung
 
 1 Vor Beginn der Durchsuchung hat sich der untersuchende Beamte
 
 auszuweisen.
+48
+49
+
+50
+
+SR 935.61
+Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013
+(AS 2013 847; BBl 2011 8181).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4587).
+
+19
+
+313.0
+
+Verwaltungsstrafrecht
+
 2 Der anwesende Inhaber der Räume ist über den Grund ihrer Durch-
 
 suchung zu unterrichten und zu dieser beizuziehen; anstelle des abwesenden Inhabers ist ein Verwandter oder Hausgenosse beizuziehen. Im
@@ -1209,12 +1278,6 @@ den Richter
 1 Der untersuchende Beamte kann den einer Widerhandlung dringend
 
 Verdächtigen vorläufig festnehmen, wenn ein Haftgrund nach Artikel 52 angenommen werden muss und Gefahr im Verzuge ist.
-19
-
-313.0
-
-Verwaltungsstrafrecht
-
 2 Der Festgenommene oder der nach Artikel 19 Absatz 4 Zugeführte
 
 ist unverzüglich einzuvernehmen; dabei ist ihm Gelegenheit zu geben,
@@ -1222,6 +1285,12 @@ den bestehenden Verdacht und die Gründe der Festnahme zu entkräften.
 3 Muss nach wie vor ein Haftgrund angenommen werden, so ist der
 
 Festgenommene unverzüglich der zur Ausstellung von Haftbefehlen
+20
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 ermächtigten kantonalen Gerichtsbehörde zuzuführen. Ist die Festnahme in abgelegenem oder unwegsamem Gebiet erfolgt oder ist die
 zuständige kantonale Gerichtsbehörde nicht sogleich erreichbar, so hat
 die Zuführung innert 48 Stunden zu erfolgen.
@@ -1270,16 +1339,10 @@ Form
 
 a.
 
-20
-
 wenn der Beschuldigte vorläufig festgenommen ist: die am
 Orte der Festnahme zuständige kantonale Gerichtsbehörde;
 
-Verwaltungsstrafrecht. BG
-
 b.
-
-313.0
 
 in allen andern Fällen: die nach Artikel 22 zuständige kantonale Gerichtsbehörde.
 
@@ -1287,7 +1350,13 @@ in allen andern Fällen: die nach Artikel 22 zuständige kantonale Gerichtsbehö
 
 Personalien des Beschuldigten und die Tat, deren er beschuldigt wird;
 die Strafbestimmungen; den Haftgrund; das Untersuchungsgefängnis,
-in das der Verhaftete einzuliefern ist; eine Belehrung über die Rechtsmittel, die Parteirechte, die Freilassung gegen Sicherheitsleistung und
+in das der Verhaftete einzuliefern ist; eine Belehrung über die Rechts21
+
+313.0
+
+Verwaltungsstrafrecht
+
+mittel, die Parteirechte, die Freilassung gegen Sicherheitsleistung und
 über das Recht zur Benachrichtigung der Angehörigen.
 Art. 54
 b. Vollzug;
@@ -1338,13 +1407,6 @@ Dauer einer Freiheits- oder Umwandlungsstrafe nicht übersteigen.
 2 Eine nach Artikel 52 Absatz 1 Buchstabe b verfügte Untersuchungs-
 
 haft darf nur mit besonderer Bewilligung der Behörde, die den Haftbefehl ausstellte, länger als 14 Tage aufrecht erhalten werden.
-
-21
-
-313.0
-
-Verwaltungsstrafrecht
-
 Art. 58
 5. Durchführung
 der Haft
@@ -1356,12 +1418,18 @@ werden, als es der Zweck der Haft und die Ordnung im Untersuchungsgefängnis erf
 2 Der mündliche oder schriftliche Verkehr des Verhafteten mit seinem
 
 Verteidiger bedarf der Bewilligung des untersuchenden Beamten, der
+22
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 ihn nur beschränken oder ausschliessen kann, wenn es der Zweck der
 Untersuchung erfordert. Eine Beschränkung oder ein Ausschluss dieses Verkehrs für mehr als drei Tage bedarf der Zustimmung der Behörde, die den Haftbefehl ausstellte; diese Zustimmung darf jeweils
 höchstens für zehn Tage erteilt werden.
 3 Der Vollzug der Haft richtet sich im Übrigen nach den Artikeln 234–
 
-236 StPO48.49
+236 StPO51.52
 Art. 59
 6. Haftentlassung
 
@@ -1384,30 +1452,10 @@ gegen Sicherheitsleistung
 stabe a zu verhaften wäre oder verhaftet ist, kann auf sein Verlangen
 gegen Sicherheitsleistung in Freiheit gelassen werden.
 2 Für die Freilassung gegen Sicherheitsleistung gelten die Artikel 238–
-240 StPO50 sinngemäss.51 Die Sicherheit ist jedoch beim Eidgenössischen Finanzdepartement52 zu leisten; sie verfällt auch, wenn sich der
+240 StPO53 sinngemäss.54 Die Sicherheit ist jedoch beim Eidgenössischen Finanzdepartement55 zu leisten; sie verfällt auch, wenn sich der
 Beschuldigte der Vollstreckung der ausgesprochenen Busse entzieht,
 wobei der Überschuss bei Verwendung der verfallenen Sicherheit dem
 Bunde zufällt.
-
-48
-49
-50
-51
-52
-
-22
-
-SR 312.0
-Eingefügt durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-Verwaltungsstrafrecht. BG
-
-313.0
 
 Art. 61
 G. Schlussprotokoll
@@ -1418,7 +1466,27 @@ und liegt nach seiner Ansicht eine Widerhandlung vor, so nimmt er
 ein Schlussprotokoll auf; dieses enthält die Personalien des Beschuldigten und umschreibt den Tatbestand der Widerhandlung.
 2 Der untersuchende Beamte eröffnet das Schlussprotokoll dem Be-
 
-schuldigten und gibt ihm Gelegenheit, sich sogleich dazu auszusprechen, die Akten einzusehen und eine Ergänzung der Untersuchung zu
+schuldigten und gibt ihm Gelegenheit, sich sogleich dazu auszuspre51
+52
+53
+54
+55
+
+SR 312.0
+Eingefügt durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+
+23
+
+313.0
+
+Verwaltungsstrafrecht
+
+chen, die Akten einzusehen und eine Ergänzung der Untersuchung zu
 beantragen.
 3 Ist der Beschuldigte bei Aufnahme des Schlussprotokolls nicht zu-
 
@@ -1431,10 +1499,7 @@ erstreckt werden, wenn zureichende Gründe vorliegen und das Erstreckungsgesuch 
 4 Gegen die Eröffnung des Schlussprotokolls und seinen Inhalt ist kei-
 
 ne Beschwerde zulässig. Die Ablehnung eines Antrages auf Ergänzung der Untersuchung kann nur in Verbindung mit dem Strafbescheid angefochten werden.
-5 Einem Beschuldigten, der, ohne in der Schweiz einen Vertreter oder
-
-ein Zustellungsdomizil zu haben, unbekannten Aufenthaltes ist oder
-im Ausland Wohnsitz oder Aufenthalt hat, müssen das Schlussprotokoll und die nach Absatz 2 gebotenen Mitteilungen nicht eröffnet werden.
+5 …56
 
 Dritter Unterabschnitt: Entscheid der Verwaltung
 Art. 62
@@ -1451,13 +1516,6 @@ ein; vorbehalten bleibt die Überweisung zur gerichtlichen Beurteilung
 Beschuldigte am bisherigen Verfahren teilgenommen haben. Eine
 mündlich mitgeteilte Einstellung ist auf Verlangen schriftlich zu
 bestätigen.
-
-23
-
-313.0
-
-Verwaltungsstrafrecht
-
 Art. 63
 II. Über die
 Leistungs- oder
@@ -1472,6 +1530,17 @@ den Zuständigkeits- und Verfahrensvorschriften des betreffenden Verwaltungsgese
 pflicht zu entscheiden, so kann sie ihren Entscheid mit dem Strafbescheid verbinden; der Entscheid unterliegt aber in jedem Falle der
 Überprüfung nur in dem Verfahren, welches das betreffende Verwaltungsgesetz für seine Anfechtung vorsieht, und hat die entsprechende
 Rechtsmittelbelehrung zu enthalten.
+56
+
+24
+
+Aufgehoben durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018,
+mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 3 Fusst ein Strafbescheid auf einem Entscheid über die Leistungs- oder
 
 Rückleistungspflicht und wird lediglich dieser nach Absatz 2 angefochten und in der Folge geändert oder aufgehoben, so entscheidet die
@@ -1515,30 +1584,16 @@ das Rechtsmittel.
 
 lich vom Schlussprotokoll ab, so sind diese Abweichungen anzugeben
 und kurz zu begründen.
-3 Der
+3 …57
 
-Strafbescheid ist dem Beschuldigten durch eingeschriebenen
-Brief zu eröffnen oder gegen Empfangsbescheinigung auszuhändigen;
-er kann durch Publikation im Bundesblatt eröffnet werden, wenn der
-Beschuldigte, ohne in der Schweiz einen Vertreter oder ein Zustellungsdomizil zu haben, unbekannten Aufenthaltes ist. Artikel 34
-Absatz 2 ist anwendbar.
 Art. 65
-
 II. Im abgekürzten Verfahren
-
-24
 
 1 Ist die Widerhandlung offenkundig, beträgt die Busse nicht mehr als
 
 2000 Franken und verzichtet der Beschuldigte nach Bekanntgabe der
-Höhe der Busse und der Leistungs- oder Rückleistungspflicht aus-
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
-drücklich auf jedes Rechtsmittel, so kann der Strafbescheid ohne
-vorherige Aufnahme eines Schlussprotokolls erlassen werden.53
+Höhe der Busse und der Leistungs- oder Rückleistungspflicht ausdrücklich auf jedes Rechtsmittel, so kann der Strafbescheid ohne
+vorherige Aufnahme eines Schlussprotokolls erlassen werden.58
 2 Der vom Beschuldigten und dem untersuchenden Beamten unter-
 
 zeichnete Strafbescheid im abgekürzten Verfahren steht einem rechtskräftigen Urteil gleich; verweigert der Beschuldigte die Unterzeichnung, so fällt der gemäss Absatz 1 erlassene Strafbescheid dahin.
@@ -1546,11 +1601,27 @@ Art. 66
 III. Selbständige
 Einziehung
 
+57
+58
+
 1 Führt das Strafverfahren nicht zu einem Strafbescheid oder zur Über-
 
 weisung des Beschuldigten an das Strafgericht, sind aber nach Gesetz
 Gegenstände oder Vermögenswerte einzuziehen, Geschenke oder
-andere Zuwendungen verfallen zu erklären oder ist an Stelle einer solchen Massnahme auf eine Ersatzforderung zu erkennen, so wird ein
+andere Zuwendungen verfallen zu erklären oder ist an Stelle einer sol-
+
+Aufgehoben durch Anhang Ziff. 2 des Finanzdienstleistungsgesetzes vom 15. Juni 2018,
+mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+Fassung gemäss Anhang Ziff. 3 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+
+25
+
+313.0
+
+Verwaltungsstrafrecht
+
+chen Massnahme auf eine Ersatzforderung zu erkennen, so wird ein
 selbständiger Einziehungsbescheid erlassen.
 2 Ein solcher Bescheid wird auch dann erlassen, wenn die Massnahme
 
@@ -1588,18 +1659,6 @@ eine kurze Nachfrist zur Verbesserung eingeräumt.
 4 Die Verwaltung verbindet diese Nachfrist mit der Androhung, nach
 
 unbenutztem Fristablauf auf Grund der Akten zu entscheiden oder,
-
-53
-
-Fassung gemäss Anhang Ziff. 3 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-
-25
-
-313.0
-
-Verwaltungsstrafrecht
-
 wenn Begehren, Begründung oder Unterschrift fehlen, auf die Einsprache nicht einzutreten.
 Art. 69
 III. Verfahren
@@ -1613,6 +1672,13 @@ ergänzen.
 
 tungs- oder Rückleistungspflicht und ist dieser angefochten worden,
 so wird, bis darüber rechtskräftig entschieden ist, das Einspracheverfahren ausgesetzt.
+
+26
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 Art. 70
 IV. Strafverfügung
 
@@ -1650,12 +1716,6 @@ getroffen hat.
 gericht nicht verlangt, so steht die Straf- oder Einziehungsverfügung
 einem rechtskräftigen Urteil gleich.
 
-26
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 Dritter Abschnitt: Gerichtliches Verfahren
 Art. 73
 A. Verfahren vor 1 Ist die gerichtliche Beurteilung verlangt worden oder hält das überden kantonalen
@@ -1663,17 +1723,31 @@ geordnete Departement die Voraussetzungen einer Freiheitsstrafe,
 Gerichten
 I. Einleitung
 einer freiheitsentziehenden Massnahme oder einer Landesverweisung
-nach Artikel 66a oder 66abis des Strafgesetzbuchs54 für gegeben, so
+nach Artikel 66a oder 66abis des Strafgesetzbuchs59 für gegeben, so
 
-überweist die beteiligte Verwaltung die Akten der kantonalen Staatsanwaltschaft zuhanden des zuständigen Strafgerichts.55 Solange über
+überweist die beteiligte Verwaltung die Akten der kantonalen Staatsanwaltschaft zuhanden des zuständigen Strafgerichts.60 Solange über
 die Leistungs- oder Rückleistungspflicht, die dem Strafverfahren
+59
+60
+
+SR 311.0
+Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 2015 (Umsetzung von Art. 121
+Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft
+seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+
+27
+
+313.0
+
+Verwaltungsstrafrecht
+
 zugrunde liegt, nicht rechtskräftig entschieden oder sie nicht durch
 vorbehaltlose Zahlung anerkannt ist, unterbleibt die Überweisung.
 2 Die Überweisung gilt als Anklage. Sie hat den Sachverhalt und die
 
 anwendbaren Strafbestimmungen zu enthalten oder auf die Strafverfügung zu verweisen.
-3 Eine Untersuchung gemäss StPO56 findet nicht statt; vorbehalten
-bleibt die Ergänzung der Akten gemäss Artikel 75 Absatz 2.57
+3 Eine Untersuchung gemäss StPO61 findet nicht statt; vorbehalten
+bleibt die Ergänzung der Akten gemäss Artikel 75 Absatz 2.62
 
 Art. 74
 II. Parteien
@@ -1682,7 +1756,7 @@ II. Parteien
 
 im gerichtlichen Verfahren sind der Beschuldigte, die
 Staatsanwaltschaft des betreffenden Kantons oder des Bundes und die
-beteiligte Verwaltung.58
+beteiligte Verwaltung.63
 
 2 Dem von der Einziehung Betroffenen stehen die gleichen Partei-
 
@@ -1700,33 +1774,9 @@ Akten vor der Hauptverhandlung ergänzen oder ergänzen lassen.
 3 Die Parteien sind rechtzeitig von der Hauptverhandlung zu benach-
 
 richtigen.
-
-54
-55
-
-56
-57
-58
-
-SR 311.0
-Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 2015 (Umsetzung von Art. 121
-Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft
-seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-27
-
-313.0
-
-Verwaltungsstrafrecht
-
 4 Die Vertreter der Staatsanwaltschaft des Bundes und der Verwaltung
 
-müssen nicht persönlich erscheinen.59
+müssen nicht persönlich erscheinen.64
 5 Der Beschuldigte kann auf sein Ersuchen vom Erscheinen befreit
 
 werden.
@@ -1741,6 +1791,25 @@ nicht erschienen ist. Ein Verteidiger ist zuzulassen.
 
 das Urteil zur Kenntnis gelangt ist, die Wiedereinsetzung anbegehren,
 wenn er durch ein unverschuldetes Hindernis abgehalten worden ist,
+61
+62
+63
+64
+
+28
+
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 zur Hauptverhandlung zu erscheinen. Wird das Gesuch bewilligt, so
 findet eine neue Hauptverhandlung statt.
 3 Das Gesuch um Wiedereinsetzung hemmt den Vollzug des Urteils
@@ -1768,18 +1837,6 @@ pflicht ist für das Gericht verbindlich; handelt es sich um einen Entscheid der
 so setzt es die Hauptverhandlung aus und weist die Akten zum neuen
 Entscheid an die beteiligte Verwaltung zurück. Artikel 63 Absatz 3
 gilt sinngemäss.
-
-59
-
-28
-
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 Art. 78
 VI. Rückzug der
 Strafverfügung
@@ -1792,7 +1849,7 @@ Beurteilung
 
 Verwaltung kann die Straf- oder Einziehungsverfügung mit
 Zustimmung der Staatsanwaltschaft des Bundes zurückziehen, solange
-das Urteil erster Instanz nicht eröffnet ist.60
+das Urteil erster Instanz nicht eröffnet ist.65
 
 2 Bis zu diesem Zeitpunkte kann auch der Beschuldigte das Begehren
 
@@ -1801,6 +1858,18 @@ um gerichtliche Beurteilung zurückziehen.
 4 Die Kosten des gerichtlichen Verfahrens trägt die Partei, die den
 
 Rückzug erklärt.
+
+65
+
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+29
+
+313.0
+
+Verwaltungsstrafrecht
+
 Art. 79
 VII. Inhalt
 des Urteils
@@ -1839,12 +1908,12 @@ die Verfügung über beschlagnahmte Gegenstände.
 2 Das Urteil ist mit den wesentlichen Entscheidungsgründen den Par-
 
 teien schriftlich zu eröffnen, unter Angabe der Fristen für die Rechtsmittel und der Behörden, an die es weitergezogen werden kann.
-Art. 8061
+Art. 8066
 VIII. Rechtsmittel
 
 1 Gegen Entscheide der kantonalen Gerichte können die Rechtsmittel
 
-der StPO62 ergriffen werden.
+der StPO67 ergriffen werden.
 2 Auch die Staatsanwaltschaft des Bundes und die beteiligte Verwal-
 
 tung können diese Rechtsmittel je selbstständig ergreifen.
@@ -1852,33 +1921,38 @@ Art. 81
 B. Verfahren vor
 dem Bundesstrafgericht
 
-60
-61
-62
-
 Die Bestimmungen über das gerichtliche Verfahren gelten sinngemäss
 auch für das Verfahren vor dem Bundesstrafgericht.
+Art. 8268
 
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-
-29
-
-313.0
-
-Verwaltungsstrafrecht
-
-Art. 8263
 C. Ergänzende
 Vorschriften
 
 Soweit die Artikel 73–81 nichts anderes bestimmen, gelten für das
 Verfahren vor den kantonalen Gerichten und das Verfahren vor dem
-Bundesstrafgericht die entsprechenden Vorschriften der StPO64.
-Art. 8365
+Bundesstrafgericht die entsprechenden Vorschriften der StPO69.
+Art. 8370
+
+66
+67
+68
+69
+70
+
+30
+
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 312.0
+Aufgehoben durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+Verwaltungsstrafrecht. BG
+
+313.0
 
 Vierter Abschnitt: Revision
 Art. 84
@@ -1923,28 +1997,11 @@ II. Einleitung
 des Verfahrens
 1. Auf Antrag
 
-63
-64
-65
-
-30
-
 1 Die Revision können nachsuchen der Beschuldigte und, wenn er
 
 verstorben ist, sein Ehegatte, seine eingetragene Partnerin oder sein
-
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-Aufgehoben durch Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 eingetragener Partner, seine Verwandten in gerader Linie und seine
-Geschwister.66
+Geschwister.71
 2 Das Revisionsgesuch ist schriftlich und unter Angabe der Gründe
 
 und Beweismittel bei der Verwaltung einzureichen, die den beanstandeten Entscheid getroffen hat.
@@ -1954,6 +2011,17 @@ wenn die Verwaltung es verfügt; sie kann den Vollzug gegen Sicherheitsleistung 
 4 Die Verwaltung kann die Untersuchung ergänzen und eine münd-
 
 liche Verhandlung anordnen.
+71
+
+Fassung gemäss Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+31
+
+313.0
+
+Verwaltungsstrafrecht
+
 Art. 86
 2. Von
 Amtes wegen
@@ -1962,6 +2030,7 @@ Leitet die Verwaltung die Revision von Amtes wegen ein, so kann sie
 die Untersuchung wieder eröffnen; den Betroffenen ist Gelegenheit zu
 geben, sich zum Revisionsgrund und zu der in Aussicht genommenen
 Änderung des Entscheides zu äussern.
+Art. 87
 
 III. Entscheid
 1. Aufhebung
@@ -1970,7 +2039,6 @@ Entscheides
 
 1 Liegt ein Revisionsgrund vor, so hebt die Verwaltung den früheren
 
-Art. 87
 Entscheid auf und trifft eine Einstellungs-, Straf- oder Einziehungsverfügung; sie entscheidet gleichzeitig über die Rückleistung von Bussen,
 Kosten und eingezogenen Vermögenswerten. Vorbehalten bleibt die
 Überweisung zur gerichtlichen Beurteilung (Art. 21 Abs. 1 und 3).
@@ -1999,29 +2067,31 @@ Abweisung eines Revisionsgesuches können die Verfahrenskosten dem Gesuchsteller
 Entscheid ist zu begründen und den am Revisionsverfahren
 Beteiligten durch eingeschriebenen Brief zu eröffnen.
 
-66
-
-Fassung gemäss Anhang Ziff. 21 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-31
-
-313.0
-
-Verwaltungsstrafrecht
-
 4 Der
 
 Gesuchsteller kann gegen den abweisenden Entscheid innert
 30 Tagen seit der Eröffnung bei der Beschwerdekammer des Bundesstrafgerichts Beschwerde führen (Art. 25 Abs. 1); die Verfahrensvorschriften von Artikel 28 Absätze 2–5 gelten sinngemäss.
-Art. 8967
+Art. 8972
 
 B. Urteile der
 Strafgerichte
 
+72
+73
+
+32
+
 Für die Revision rechtskräftiger Urteile kantonaler Gerichte oder des
 Bundesstrafgerichts gelten die Artikel 379–392 sowie die Artikel 410–
-415 StPO68.
+415 StPO73.
+
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 312.0
+
+Verwaltungsstrafrecht. BG
+
+313.0
 
 Fünfter Abschnitt: Vollzug
 Art. 90
@@ -2059,20 +2129,6 @@ rechtfertigt, erfolgt eine öffentliche Ausschreibung.
 2 Meldet sich innert 30 Tagen kein Berechtigter, so kann die Verwal-
 
 tung die Gegenstände öffentlich versteigern lassen. Meldet sich der
-
-67
-68
-
-32
-
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 Berechtigte nach der Verwertung, so wird ihm der Verwertungserlös
 unter Abzug der Verwertungskosten ausgehändigt.
 3 Der Anspruch auf Rückgabe der Gegenstände oder Aushändigung
@@ -2096,12 +2152,18 @@ eingezogene Gegenstände, Vermögenswerte, Geschenke und andere
 Zuwendungen, als Massnahme auferlegte Geldzahlungen sowie der
 Erlös aus den eingezogenen oder nach Artikel 92 verwerteten Gegenständen dem Bunde zu.
 
+33
+
+313.0
+
+Verwaltungsstrafrecht
+
 2 Lehnt
 
 die beteiligte Verwaltung einen nach Artikel 59 Ziffer 1
-Absatz 2 des Strafgesetzbuches69 beanspruchten Anteil am Verwertungserlös eines eingezogenen Gegenstandes oder Vermögenswertes
+Absatz 2 des Strafgesetzbuches74 beanspruchten Anteil am Verwertungserlös eines eingezogenen Gegenstandes oder Vermögenswertes
 ab, so erlässt sie eine Verfügung nach dem Bundesgesetz vom
-20. Dezember 196870 über das Verwaltungsverfahren.71
+20. Dezember 196875 über das Verwaltungsverfahren.76
 
 Sechster Abschnitt: Kosten, Entschädigung und Rückgriff
 Art. 94
@@ -2127,22 +2189,6 @@ ganz oder teilweise befreit werden.
 2 Wird das Verfahren eingestellt, so können dem Beschuldigten Kos-
 
 ten ganz oder teilweise auferlegt werden, wenn er die Untersuchung
-
-69
-70
-71
-
-SR 311.0. Heute: nach Art. 70 Abs. 1.
-SR 172.021
-Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-
-33
-
-313.0
-
-Verwaltungsstrafrecht
-
 schuldhaft verursacht oder das Verfahren mutwillig wesentlich erschwert oder verlängert hat.
 3 Mehrere Beschuldigte haften solidarisch für die Kosten, wenn der
 
@@ -2161,13 +2207,29 @@ Artikel 28 Absätze 2–5 gelten sinngemäss.
 
 eine Beschwerde abgewiesen, so steht das Kostenerkenntnis einem
 gerichtlichen Urteil gleich.
+
+74
+75
+76
+
+34
+
+SR 311.0. Heute: nach Art. 70 Abs. 1.
+SR 172.021
+Fassung gemäss Anhang Ziff. 10 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+
+Verwaltungsstrafrecht. BG
+
+313.0
+
 Art. 97
 II. Im gerichtlichen Verfahren
 
 1 Die
 
 Kosten des gerichtlichen Verfahrens und deren Verlegung
-bestimmen sich, vorbehältlich Artikel 78 Absatz 4, nach den Artikeln 417–428 StPO72.73
+bestimmen sich, vorbehältlich Artikel 78 Absatz 4, nach den Artikeln 417–428 StPO77.78
 
 2 Im Urteil können die Kosten des Verfahrens der Verwaltung gleich
 
@@ -2182,27 +2244,10 @@ zugskosten fordern, zu denen der Beschuldigte nicht verurteilt worden
 ist oder die der Verurteilte nicht bezahlen kann. Besoldungen und
 Taggelder von Beamten sowie Gebühren und Stempel sind ausgenommen.
 1bis Sind durch die Übertragung von Verfahren nach Artikel 20 Absatz 3 ausserordentliche Kosten entstanden, so kann der Bund sie den
-Kantonen auf Gesuch hin ganz oder teilweise vergüten.74
+Kantonen auf Gesuch hin ganz oder teilweise vergüten.79
 2 Anstände zwischen dem Bund und einem Kanton über die Vergü-
 
 tung der Kosten entscheidet die Beschwerdekammer des Bundesstrafgerichts (Art. 25 Abs. 1).
-
-72
-73
-74
-
-34
-
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Eingefügt durch Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Okt. 2000
-(AS 2000 2141; BBl 1998 1529).
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 Art. 99
 B. Entschädigung
 I. Im Verfahren
@@ -2225,11 +2270,27 @@ unverschuldet einen Nachteil erlitten hat.
 Art. 100
 2. Geltendmachung
 
+77
+78
+79
+
 1 Der
 
 Entschädigungsanspruch des Beschuldigten erlischt, wenn er
 nicht innert eines Jahres nach Eröffnung der Einstellung oder nach
 Eintritt der Rechtskraft des Entscheides geltend gemacht wird.
+
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 11 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Eingefügt durch Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Okt. 2000
+(AS 2000 2141; BBl 1998 1529).
+
+35
+
+313.0
+
+Verwaltungsstrafrecht
 
 2 Der
 
@@ -2257,13 +2318,6 @@ vor der Verwaltung.
 
 Verwaltung Gelegenheit zu geben, sich zum Anspruch und seiner
 Höhe zu äussern und Anträge zu stellen.
-
-35
-
-313.0
-
-Verwaltungsstrafrecht
-
 Art. 102
 III. Rückgriffsanspruch
 
@@ -2281,6 +2335,12 @@ nicht Beschwerde erhoben, so steht der Entscheid einem rechtskräftigen Urteil g
 4 Der Rückgriffsanspruch erlischt, wenn er nicht innert drei Monaten
 
 seit Rechtskraft des Entscheids oder Urteils über den Entschädigungsanspruch geltend gemacht wird.
+
+36
+
+Verwaltungsstrafrecht. BG
+
+313.0
 
 Siebenter Abschnitt: Abwesenheitsverfahren
 Art. 103
@@ -2304,15 +2364,9 @@ Bundeserlassen
 
 Bestandteil dieses Gesetzes ist.
 
-36
-
-Verwaltungsstrafrecht. BG
-
-313.0
-
 2 Der Bundesrat wird ermächtigt, die Vollziehungsverordnung vom
 
-27. November 193475 zum Bundesratsbeschluss vom 4. August 1934
+27. November 193480 zum Bundesratsbeschluss vom 4. August 1934
 über die eidgenössische Getränkesteuer diesem Gesetz anzupassen.
 Art. 105
 B. Neue
@@ -2324,10 +2378,22 @@ Art. 106
 
 C. Übergangsbestimmungen
 
+80
+
 1 Strafverfahren, in denen die Strafverfügung der Verwaltung nach
 
 Artikel 293 oder 324 des Bundesstrafrechtspflegegesetzes vom
-15. Juni 193476 vor dem Inkrafttreten der neuen Vorschriften getroffen
+
+[BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27. AS 2007 2909 Art. 23 Ziff. 1].
+Siehe heute: die Biersteuerverordnung vom 15. Juni 2007 (SR 641.411.1).
+
+37
+
+313.0
+
+Verwaltungsstrafrecht
+
+15. Juni 193481 vor dem Inkrafttreten der neuen Vorschriften getroffen
 worden ist, werden nach bisherigem Recht fortgesetzt.
 2 Strafbarkeit
 
@@ -2343,15 +2409,14 @@ Inkrafttreten
 1 Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
 2 Er bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 197577
+Datum des Inkrafttretens: 1. Januar 197582
 
-75
-76
+81
 
-77
+82
 
-[BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27. AS 2007 2909 Art. 23 Ziff. 1].
-Siehe heute: die Biersteuerverordnung vom 15. Juni 2007 (SR 641.411.1).
+38
+
 [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4,
 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465
 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071
@@ -2361,20 +2426,22 @@ Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3.
 AS 2010 1881 Anhang 1 Ziff. I 1]
 BRB vom 25. Nov. 1974
 
-37
+Bundesgesetz
 
 313.0
-
-Verwaltungsstrafrecht
-
 Anhang
 
 Änderung von Bundeserlassen
+…83
 
-…78
+83
 
-78
+Die Änd. können unter AS 1974 1857 konsultiert werden.
 
-38
+39
 
-Die Änderungen können unter AS 1974 1857 konsultiert werden.
+313.0
+
+40
+
+Verwaltungsstrafrecht
