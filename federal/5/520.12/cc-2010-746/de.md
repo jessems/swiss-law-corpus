@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Verordnung vom 18. August 2010 über die Warnung, Alarmierung und das Sicherheitsfunknetz der Schweiz (Alarmierungs- und Sicherheitsfunkverordnung, VWAS)"
 short: "VWAS"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20170301-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Sicherheitsfunknetz der Schweiz
 520.12
 
 (Alarmierungs- und Sicherheitsfunkverordnung, VWAS)1
-vom 18. August 2010 (Stand am 1. März 2017)
+vom 18. August 2010 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20022 über
@@ -171,11 +171,14 @@ b.
 
 im Falle bewaffneter Konflikte: von den zuständigen zivilen Führungsorganen.
 
-3 Treten aus einer Kernanlage radioaktive Stoffe innert weniger als einer Stunde aus,
-sodass vorsorgliche Schutzmassnahmen für die Bevölkerung der Zone 1 erforderlich
-sind (schneller Störfall), so erteilt der Betreiber der Kernanlage die Aufträge zur
-Alarmierung und zur Verbreitung von Verhaltensanweisungen und informiert unverzüglich die zuständigen Stellen des Bundes und der Kantone.
+3 Treten aus einer Kernanlage innerhalb von weniger als einer Stunde nach Eintreten
 
+des Störfalls radioaktive Stoffe aus, sodass vorsorgliche Schutzmassnahmen für die
+Bevölkerung der Notfallschutzzone 1 zu treffen sind (schneller Störfall), so erteilt
+der Betreiber der Kernanlage die Aufträge zur Alarmierung und zur Verbreitung von
+Verhaltensanweisungen und informiert unverzüglich die zuständigen Stellen des
+Bundes und der Kantone. Ist die NAZ bereits im Einsatz, so erteilt sie allfällige
+Aufträge zur Alarmierung der Bevölkerung mit Anordnungen von Schutzmassnahmen direkt.5
 Art. 6
 
 Information bei Sirenenalarmen
@@ -202,6 +205,10 @@ Kennzeichnung
 
 Behördliche Warnungen und Verhaltensanweisungen staatlicher Stellen sind als
 solche zu kennzeichnen.
+5
+
+Fassung gemäss Anhang 5 Ziff. II 1 der Notfallschutzverordnung vom 14. Nov. 2018, in
+Kraft seit 1. Jan. 2019 (AS 2018 4953).
 
 3
 
@@ -345,17 +352,17 @@ a.
 
 der zuständigen Stelle des Standortkantons;
 
-b.5 …
+b.6 …
 c.
 
 dem Bundesamt für Energie.
 
 3 Die zuständige Stelle des Standortkantons und das Bundesamt für Energie benach-
 
-richtigen unverzüglich die NAZ.6
+richtigen unverzüglich die NAZ.7
 
-5
 6
+7
 
 Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 4475).
@@ -427,7 +434,7 @@ Alarmierungs- und Sicherheitsfunkverordnung
 
 520.12
 
-2 Es erlässt Bestimmungen über die Durchführung von Sirenen- und Systemtests.7
+2 Es erlässt Bestimmungen über die Durchführung von Sirenen- und Systemtests.8
 3 Das Bundesamt für Bevölkerungsschutz (BABS) nimmt die folgenden Aufgaben
 
 wahr:
@@ -443,7 +450,7 @@ Es sorgt für den Unterhalt und die ständige Betriebsbereitschaft der zentralen
 c.
 
 Es erteilt die Zulassungen für die Sirenen und legt die Mittel zur Verbreitung
-von Warnungen und Verhaltensanweisungen fest.8
+von Warnungen und Verhaltensanweisungen fest.9
 
 Art. 17
 
@@ -458,30 +465,30 @@ die technischen Systeme zur Warnung der Behörden;
 
 b.
 
-die Sirenen.9
+die Sirenen.10
 
 2bis Sie sorgen für den Unterhalt und durch periodische Kontrollen für die ständige
 Betriebsbereitschaft der technischen Systeme zur Warnung der Behörden, der dezentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung
-sowie der Sirenen.10
+sowie der Sirenen.11
 2ter Sie stellen die notwendigen externen Notstromsysteme bereit und unterhalten
 
-diese.11
+diese.12
 3 Sie legen die Massnahmen für die rechtzeitige Warnung der Behörden und die
 
 Alarmierung der Bevölkerung fest.
 4 Sie sorgen dafür, dass sie jederzeit in der Lage sind, Meldungen und Aufträge
 
 entgegenzunehmen und diese an die zuständigen Stellen weiterzuleiten.
-5 Sie stellen sicher, dass die Sirenen in den Zonen 1 und 2 von Kernanlagen über die
+5 Sie stellen sicher, dass die Sirenen in den Notfallschutzzonen 1 und 2 von Kern-
 
-Fernsteuerung gesamthaft und in der Zone 2 sektorweise zentral ausgelöst werden
-können.
+anlagen über die Fernsteuerung gesamthaft und in der Notfallschutzzone 2 sektorweise zentral ausgelöst werden können.13
 
-7
 8
 9
 10
 11
+12
+13
 
 Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
 (AS 2017 605).
@@ -493,6 +500,8 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4475).
 Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4475).
+Fassung gemäss Anhang 5 Ziff. II 1 der Notfallschutzverordnung vom 14. Nov. 2018, in
+Kraft seit 1. Jan. 2019 (AS 2018 4953).
 
 7
 
@@ -503,7 +512,7 @@ Bevölkerungs- und Zivilschutz
 6 Sie informieren die Bevölkerung im Überflutungsgebiet (Nahzone und Fernzone)
 
 von Stauanlagen mit Merkblättern und Informationsschriften vorsorglich über das
-Verhalten bei Gefahr.12
+Verhalten bei Gefahr.14
 7 Sie regeln die Unterstützung der Betreiber von Stauanlagen mit Alarmierungs-
 
 personal.
@@ -544,7 +553,7 @@ Betreiber von Stauanlagen
 
 Betreiber von Stauanlagen legen in einem Notfallreglement insbesondere
 
-fest:13
+fest:15
 a.
 
 die technischen Kriterien für die Auslösung der Warnung und der Alarmierung;
@@ -560,16 +569,16 @@ die Meldewege nach aussen.
 2 Das Notfallreglement bedarf der Genehmigung durch das Bundesamt für Energie.
 3 Die Betreiber von Stauanlagen sorgen für den Unterhalt und die ständige Betriebs-
 
-bereitschaft der dezentralen Komponenten des Wasseralarmsystems.14
+bereitschaft der dezentralen Komponenten des Wasseralarmsystems.16
 4 Sie
 
 stellen die notwendigen externen Notstromsysteme bereit und unterhalten
-diese.15
+diese.17
 
-12
-13
 14
 15
+16
+17
 
 8
 
@@ -586,7 +595,7 @@ Alarmierungs- und Sicherheitsfunkverordnung
 
 520.12
 
-6a. Abschnitt:16 Sicherheitsfunknetz
+6a. Abschnitt:18 Sicherheitsfunknetz
 Art. 20a
 1 Bund und Kantone errichten und betreiben ein Sicherheitsfunknetz für die inter-
 
@@ -651,7 +660,7 @@ m. Sicherstellung der Notstromversorgung.
 Kantone sind für die kantonalen Komponenten des Sicherheitsfunknetzes
 zuständig. Zu den Aufgaben gehören:
 
-16
+18
 
 a.
 
@@ -692,10 +701,10 @@ g.
 Sicherstellung der Notstromversorgung.
 
 7. Abschnitt: Kostentragung
-Art. 2117
+Art. 2119
 
 Kostentragung für die technischen Systeme zur Alarmierung
-der Bevölkerung18
+der Bevölkerung20
 
 1 Der Bund trägt die Kosten für:
 
@@ -725,15 +734,15 @@ dezentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung
 der Beträge fest und verrechnet diese den Kantonen weiter. Die Beträge können
 pauschal festgelegt werden. Sie werden regelmässig angepasst, insbesondere an den
 Landesindex der Konsumentenpreise oder an technisch bedingte neue Anforderungen.
-Art. 21a19
+Art. 21a21
 
 Kostentragung für das Sicherheitsfunknetz
 
 1 Der Bund trägt die Kosten für:
 
-17
-18
 19
+20
+21
 
 10
 
@@ -787,7 +796,7 @@ die Bereitstellung der Endgeräte und die Anbindung der Leitstellen der Behörde
 tenbeteiligung für die Mitbenutzung von Sendeanlagen der betroffenen Teilnetzbetreiber fest.
 4 Die Betreiber von kritischen Infrastrukturen tragen die Kosten ihrer Endgeräte.
 
-8. Abschnitt:20 Eigentumsbeschränkungen und Haftung
+8. Abschnitt:22 Eigentumsbeschränkungen und Haftung
 Art. 22
 1 Eigentümer und Eigentümerinnen sowie Mieter und Mieterinnen müssen auf ihren
 
@@ -800,10 +809,10 @@ Einrichtung verantwortlich ist. Wird der Schaden durch vorsätzliches oder grobf
 dieser oder diese dafür.
 3 Eigentumsbeschränkungen und Haftung für Infrastrukturen des Sicherheitsfunk-
 
-netzes richten sich nach dem Fernmeldegesetz vom 30. April 199721.
+netzes richten sich nach dem Fernmeldegesetz vom 30. April 199723.
 
-20
-21
+22
+23
 
 Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
 (AS 2017 605).
@@ -820,8 +829,8 @@ Art. 23
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Alarmierungsverordnung vom 5. Dezember 200322 wird aufgehoben.
-2 …23
+1 Die Alarmierungsverordnung vom 5. Dezember 200324 wird aufgehoben.
+2 …25
 
 Art. 24
 
@@ -829,7 +838,7 @@ Art. 24
 
 Bis die NAZ ihre Aufgaben gemäss Artikel 9 Absatz 3 zweiter Satz wahrnehmen
 kann, nimmt MeteoSchweiz diese wahr, längstens jedoch bis zum 31. Dezember 2011.
-Art. 24a24
+Art. 24a26
 
 Übergangsbestimmungen zur Änderung vom 15. Februar 2017
 
@@ -846,9 +855,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-22
-23
 24
+25
+26
 
 12
 

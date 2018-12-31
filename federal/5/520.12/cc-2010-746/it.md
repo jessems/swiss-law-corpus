@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Ordinanza del 18 agosto 2010 sull'allerta, l'allarme e la rete radio nazionale di sicurezza (Ordinanza sull'allarme e sulla rete radio di sicurezza, OARS)"
 short: "OARS"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20170301-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di sicurezza
 520.12
 
 (Ordinanza sull’allarme e sulla rete radio di sicurezza, OARS)1
-del 18 agosto 2010 (Stato 1° marzo 2017)
+del 18 agosto 2010 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022
@@ -171,12 +171,14 @@ b.
 
 in caso di conflitto armato, da parte degli organi di condotta civili competenti.
 
-3 In caso di fuga rapida (in un lasso di tempo inferiore ad un’ora) di sostanze radioat-
+3 In caso di fuga rapida (in un lasso di tempo inferiore ad un'ora dall’incidente) di
 
-tive da un impianto nucleare che richiede l’adozione di misure preventive per proteggere la popolazione residente nella zona 1 attorno all’impianto (incidente con
-decorso rapido), il gestore dell’impianto assegna gli incarichi relativi all’allarme e
-alla diffusione delle istruzioni di comportamento e informa senza indugio gli organi
-federali e cantonali competenti.
+sostanze radioattive da un impianto nucleare che richiede l'adozione di misure
+preventive per proteggere la popolazione residente nella zona di protezione d’emergenza 1 (incidente con decorso rapido), il gestore dell'impianto assegna gli incarichi
+relativi all'allarme e alla diffusione delle istruzioni di comportamento e informa
+senza indugio gli organi federali e cantonali competenti. Se è già attiva, la CENAL
+assegna direttamente gli eventuali incarichi relativi alla messa in allarme della
+popolazione e alla predisposizione di provvedimenti di protezione.5
 Art. 6
 
 Informazione in caso di allarme diffuso dalle sirene
@@ -203,6 +205,10 @@ Caratterizzazione
 
 L’allerta ufficiale e le istruzioni di comportamento ufficiali degli organi statali
 devono essere contraddistinte come tali.
+5
+
+Nuovo testo giusta il n. II 1 dell’all. 5 all’O del 14 nov. 2018 sulla protezione
+d’emergenza, in vigore dal 1° gen. 2019 (RU 2018 4953).
 
 3
 
@@ -287,20 +293,15 @@ Livello 4
 
 pericolo forte
 
-Livello 5
-
-pericolo molto forte.5
-
-5
-
 4
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
 
 O sull’allarme e sulla rete radio di sicurezza
 
+Livello 5
+
 520.12
+
+pericolo molto forte.6
 
 2 Gli organi specializzati della Confederazione fissano, d’intesa con gli organi can-
 
@@ -352,18 +353,24 @@ a.
 
 organo competente del Cantone di ubicazione;
 
-b.6 ...
+b.7
+
+...
+
 c.
 
 Ufficio federale dell’energia.
 
 3 L’organo competente del Cantone di ubicazione e l’Ufficio federale dell’energia
 
-informano tempestivamente la CENAL.7
+informano tempestivamente la CENAL.8
 
 6
 7
+8
 
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
 Abrogata dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4475).
 Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
 
@@ -434,7 +441,7 @@ O sull’allarme e sulla rete radio di sicurezza
 2 Emana
 
 disposizioni sullo svolgimento di prove delle sirene e dei sistemi
-d’allarme.8
+d’allarme.9
 
 3 L’Ufficio federale della protezione della popolazione (UFPP) svolge i compiti
 
@@ -451,7 +458,7 @@ garantisce la manutenzione e la prontezza operativa permanente delle componenti 
 c.
 
 rilascia l’omologazione per le sirene e stabilisce i mezzi per la diffusione di
-comunicati d’allerta e istruzioni di comportamento.9
+comunicati d’allerta e istruzioni di comportamento.10
 
 Art. 17
 
@@ -466,32 +473,31 @@ i sistemi tecnici per allertare le autorità;
 
 b.
 
-le sirene.10
+le sirene.11
 
 2bis Garantiscono la manutenzione e, grazie a controlli periodici, la prontezza operativa permanente dei sistemi tecnici per allertare le autorità, delle componenti
-decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione e delle sirene.11
+decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione e delle sirene.12
 2ter Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e
 
-provvedono alla loro manutenzione.12
+provvedono alla loro manutenzione.13
 3 Definiscono le misure da adottare per allertare le autorità e allarmare la popola-
 
 zione in tempo utile.
 4 Assicurano la loro disponibilità a ricevere in ogni momento messaggi o mandati e a
 
 trasmetterli agli organi competenti.
-5 Garantiscono che le sirene ubicate nelle zone 1 e 2 attorno agli impianti nucleari
+5 Garantiscono che, tramite il telecomando a distanza, le sirene ubicate nelle zone di
 
-possano essere attivate, in blocco e nei singoli settori della zona 2, tramite il telecomando centralizzato.
-6 Informano la popolazione che risiede nella regione a rischio d’inondazione (zona
+protezione d’emergenza 1 e 2 attorno agli impianti nucleari possano essere attivate
+in blocco e quelle ubicate nella zona di protezione d’emergenza 2 possano essere
+attivate per settore.14
 
-contigua e zona discosta) presso gli impianti d’accumulazione sul comportamento da
-adottare in caso di pericolo tramite promemoria e bollettini.13
-8
 9
 10
 11
 12
 13
+14
 
 Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
 (RU 2017 605).
@@ -501,8 +507,8 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 201
 (RU 2013 4475).
 Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
 Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
-Nuovo testo giusta l’art. 20 n. 2 dell’O del 20 ott. 2010 sulla protezione d’emergenza, in
-vigore dal 1° gen. 2011 (RU 2010 5191).
+Nuovo testo giusta il n. II 1 dell’all. 5 all’O del 14 nov. 2018 sulla protezione
+d’emergenza, in vigore dal 1° gen. 2019 (RU 2018 4953).
 
 7
 
@@ -510,6 +516,10 @@ vigore dal 1° gen. 2011 (RU 2010 5191).
 
 Protezione della popolazione e protezione civile
 
+6 Informano la popolazione che risiede nella regione a rischio d’inondazione (zona
+
+contigua e zona discosta) presso gli impianti d’accumulazione sul comportamento da
+adottare in caso di pericolo tramite promemoria e bollettini.15
 7 Disciplinano l’impiego di personale addetto all’allarme per assistere i gestori di
 
 impianti di accumulazione.
@@ -550,7 +560,7 @@ Gestori di impianti d’accumulazione
 
 1 I gestori di impianti d’accumulazione definiscono in un regolamento d’emergenza
 
-in particolare i punti seguenti:14
+in particolare i punti seguenti:16
 a.
 
 i criteri tecnici per dare l’allerta e l’allarme;
@@ -568,15 +578,17 @@ i canali di comunicazione con l’esterno.
 gia.
 3 I gestori di impianti d’accumulazione garantiscono la manutenzione e la prontezza
 
-operativa permanente delle componenti decentralizzate del loro dispositivo d’allarme acqua.15
-4 Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e provvedono alla loro manutenzione.16
-
-14
+operativa permanente delle componenti decentralizzate del loro dispositivo d’allarme acqua.17
+4 Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e provvedono alla loro manutenzione.18
 15
 16
+17
+18
 
 8
 
+Nuovo testo giusta l’art. 20 n. 2 dell’O del 20 ott. 2010 sulla protezione d’emergenza, in
+vigore dal 1° gen. 2011 (RU 2010 5191).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4475).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
@@ -587,7 +599,7 @@ O sull’allarme e sulla rete radio di sicurezza
 
 520.12
 
-Sezione 6a:17 Rete radio nazionale di sicurezza
+Sezione 6a:19 Rete radio nazionale di sicurezza
 Art. 20a
 1 La Confederazione e i Cantoni allestiscono e gestiscono una rete radio nazionale di
 
@@ -652,7 +664,7 @@ m. la garanzia dell’alimentazione elettrica d’emergenza.
 
 di sicurezza. I compiti comprendono:
 
-17
+19
 
 a.
 
@@ -669,11 +681,6 @@ c.
 
 la garanzia di collegamenti intercantonali ridondanti;
 
-d.
-
-la garanzia dell’esercizio, della manutenzione e della salvaguardia del valore
-delle centrali operative e del Management Center;
-
 Introdotta dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 605).
 
 9
@@ -681,6 +688,11 @@ Introdotta dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2
 520.12
 
 Protezione della popolazione e protezione civile
+
+d.
+
+la garanzia dell’esercizio, della manutenzione e della salvaguardia del valore
+delle centrali operative e del Management Center;
 
 e.
 
@@ -696,10 +708,10 @@ g.
 la garanzia dell’alimentazione elettrica d’emergenza.
 
 Sezione 7: Assunzione dei costi
-Art. 2118
+Art. 2120
 
 Assunzione dei costi dei sistemi tecnici destinati a dare l’allarme
-alla popolazione19
+alla popolazione21
 
 1 La Confederazione si assume i costi per:
 
@@ -727,27 +739,22 @@ componenti decentralizzate dei sistemi tecnici per dare l’allarme alla popolaz
 cui al capoverso 2 e del sistema di allarme acqua di cui al capoverso 3. Esso determina gli importi e li fattura ai Cantoni. Gli importi possono essere fissati a titolo
 forfettario. Essi vengono adeguati regolarmente, in particolare all’indice nazionale
 dei prezzi al consumo o a nuove esigenze di carattere tecnico.
-Art. 21a20
+Art. 21a22
 
 Assunzione dei costi della rete radio nazionale di sicurezza
 
 1 La Confederazione si assume i costi per:
 
-18
-19
+a.
+
 20
+21
+22
 
 10
 
-a.
-
 l’approntamento, l’esercizio e la salvaguardia del valore delle componenti
 nazionali della rete radio di sicurezza;
-
-b.
-
-l’approntamento, l’esercizio e la salvaguardia del valore di ubicazioni della
-rete radio nazionale di sicurezza della Confederazione e delle loro infrastrutture;
 
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4475).
@@ -757,6 +764,11 @@ Introdotto dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2
 O sull’allarme e sulla rete radio di sicurezza
 
 520.12
+
+b.
+
+l’approntamento, l’esercizio e la salvaguardia del valore di ubicazioni della
+rete radio nazionale di sicurezza della Confederazione e delle loro infrastrutture;
 
 c.
 
@@ -794,7 +806,7 @@ costi derivanti dalla coutenza degli impianti di trasmissione per i gestori di s
 interessati.
 4 I gestori di infrastrutture critiche si assumono i costi dei propri terminali.
 
-Sezione 8:21 Restrizioni della proprietà e responsabilità
+Sezione 8:23 Restrizioni della proprietà e responsabilità
 Art. 22
 1 I proprietari e i locatari sono tenuti a tollerare sui loro fondi le infrastrutture per
 
@@ -804,10 +816,10 @@ l’allerta e l’allarme. L’eventuale deprezzamento è equamente risarcito.
 to su un fondo privato, la responsabilità ricade su chi è incaricato della manutenzione del dispositivo in questione. Se il danno è imputabile a premeditazione o negligenza grave del proprietario, questi risponde del danno.
 3 Le restrizioni della proprietà e la responsabilità per infrastrutture della rete radio
 
-nazionale di sicurezza sono disciplinate dalla legge del 30 aprile 199722 sulle telecomunicazioni.
+nazionale di sicurezza sono disciplinate dalla legge del 30 aprile 199724 sulle telecomunicazioni.
 
-21
-22
+23
+24
 
 Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
 (RU 2017 605).
@@ -824,8 +836,8 @@ Art. 23
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 5 dicembre 200323 sull’allarme è abrogata.
-2 ...24
+1 L’ordinanza del 5 dicembre 200325 sull’allarme è abrogata.
+2 ...26
 
 Art. 24
 
@@ -833,7 +845,7 @@ Disposizioni transitorie
 
 Finché la CENAL non può assumere i compiti previsti dall’articolo 9 capoverso 3
 seconda frase se ne occupa MeteoSvizzera, ma al più tardi fino al 31 dicembre 2011.
-Art. 24a25
+Art. 24a27
 
 Disposizioni transitorie della modifica del 15 febbraio 2017
 
@@ -853,9 +865,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-23
-24
 25
+26
+27
 
 12
 
