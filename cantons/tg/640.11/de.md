@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1465/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
-vom 10.11.1992 (Stand 01.01.2018)
+(StV)
+
+vom 10.11.1992 (Stand 01.01.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -70,27 +72,7 @@ vom 10.11.1992 (Stand 01.01.2018)
 
 <sup>3</sup> Grundlage bildet der durch den Liegenschaftenschätzer ermittelte Mietwert, welcher jährlich zu indexieren ist. \*
 
-###### § 2a \* Lotterie und lotterieähnliche Veranstaltung
-
-<sup>1</sup> Als Lotterie oder lotterieähnliche Veranstaltung im Sinne von § 25 Absatz 1 Ziffer 4 beziehungsweise § 26 Absatz 1 Ziffer 13 des Gesetzes gilt jede Veranstaltung, bei der gegen Leistung eines finanziellen Einsatzes oder bei Abschluss eines Rechtsgeschäftes ein vermögensrechtlicher Vorteil als Gewinn in Aussicht gestellt wird, über dessen Erwerb, Grösse oder Beschaffenheit planmässig durch Ziehung von Losen oder Nummern oder durch ein ähnliches auf Zufall gestelltes Mittel entschieden wird.
-
-###### § 2b \* Gewinne aus Gratiswettbewerben
-
-<sup>1</sup> Gewinne aus Gratiswettbewerben gelten nicht als lotterieähnliche Veranstaltungen im Sinne von § 25 Absatz 1 Ziffer 4 beziehungsweise § 26 Absatz 1 Ziffer 13 des Gesetzes und sind uneingeschränkt steuerbar.
-
-<sup>2</sup> Als Gratiswettbewerbe gelten solche, an denen ohne finanzielle Leistung eines Einsatzes an der Verlosung der ausgesetzten Gewinne teilgenommen werden kann.
-
-<sup>3</sup> Der pauschale Abzug von Einsatzkosten nach § 34 Absatz 1 Ziffer 15 des Gesetzes ist für Gewinne aus Gratiswettbewerben ausgeschlossen.
-
-###### § 2c \* Gewinne aus Glücksspielen
-
-<sup>1</sup> Gewinne aus Glücksspielen sind steuerbar, soweit sie in § 26 Absatz 1 Ziffer 11 des Gesetzes nicht ausdrücklich von der Besteuerung ausgenommen sind. Glücksspiele sind solche, bei welchen insgesamt oder in wesentlichen Spielelementen gegen Leistung eines Einsatzes ein Geldgewinn oder ein anderer vermögensrechtlicher Vorteil in Aussicht gestellt wird, der ganz oder überwiegend vom Zufall abhängt.
-
-<sup>2</sup> Gewinne aus Glücksspielen in ausländischen Spielbanken sind vollumfänglich steuerbar.
-
-<sup>3</sup> Der pauschale Abzug von Einsatzkosten nach § 34 Absatz 1 Ziffer 15 des Gesetzes ist für Gewinne aus Glücksspielen ausgeschlossen.
-
-###### § 3 \* …
+###### § 2a–3 \* …
 
 ###### § 3a \* Überführung Geschäftsgrundstück ins Privatvermögen
 
@@ -262,6 +244,8 @@ vom 10.11.1992 (Stand 01.01.2018)
 ###### § 21 Kapitalsteuer für Kapitalgesellschaften und Genossenschaften
 
 <sup>1</sup> Steuerbar ist mindestens das einbezahlte Grund- oder Stammkapital.
+
+<sup>2</sup> Reserven aus Kapitaleinlagen sind einbezahltem Grund- oder Stammkapital gleichgestellt. \*
 
 ###### § 21a \* Kapitalsteuer von gemischten Gesellschaften
 
@@ -769,11 +753,7 @@ vom 10.11.1992 (Stand 01.01.2018)
 
 <sup>2</sup> Der Sozialabzug nach § 36 Absatz 2 Ziffer 5 des Gesetzes findet keine Anwendung mehr.
 
-###### § 63c \* Rückkaufsfähige Rentenversicherungen
-
-<sup>1</sup> Rentenversicherungen unterliegen der Vermögenssteuer mit ihrem Rückkaufswert.
-
-<sup>2</sup> Die Bestimmung betreffend Rentenversicherungen nach § 48 des Gesetzes findet keine Anwendung mehr.
+###### § 63c \* …
 
 ###### § 64 Inkrafttreten
 
@@ -807,8 +787,11 @@ ABl. 51/1992
 | Titel 2.2. | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 2 Abs. 3 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 2a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 2a | 11.12.2018 | 01.01.2019 | aufgehoben | ABl. 50/2018 |
 | § 2b | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 2b | 11.12.2018 | 01.01.2019 | aufgehoben | ABl. 50/2018 |
 | § 2c | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 2c | 11.12.2018 | 01.01.2019 | aufgehoben | ABl. 50/2018 |
 | § 3 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
 | § 3a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 3a | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
@@ -857,6 +840,7 @@ ABl. 51/1992
 | § 19 | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 19 Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
 | § 20 | 18.08.1998 | 01.01.1999 | aufgehoben | ABl. 33/1998 |
+| § 21 Abs. 2 | 11.12.2018 | 01.01.2019 | eingefügt | ABl. 50/2018 |
 | § 21a | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | Titel 4.1. | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 22 | 18.10.1994 | 01.01.1995 | geändert | ABl. 42/1994 |
@@ -997,6 +981,7 @@ ABl. 51/1992
 | § 63c | 05.12.2006 | 01.01.2007 | eingefügt | ABl. 49/2006 |
 | § 63c | 04.12.2007 | 01.01.2008 | aufgehoben | ABl. 49/2007 |
 | § 63c | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
+| § 63c | 11.12.2018 | 01.01.2019 | aufgehoben | ABl. 50/2018 |
 
 [^1]: SR 642.114
 [^2]: SR 831.40
