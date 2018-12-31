@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/127579/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/127587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé publique et de
 la prévoyance sociale (Ordonnance d'organisation SAP, OO SAP)
-du 29.11.2000 (état au 01.03.2018)
+du 29.11.2000 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -130,15 +130,14 @@ Commission cantonale pour le service médical scolaire,
 h * Commission cantonale de promotion de la santé et de lutte contre les dépendances,
 i
 Commission des soins psychiatriques,
-k
-Commission des soins préhospitaliers,
+k* …
 l * Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la famille,
 m Collège de santé,
 n
 Commission des soins hospitaliers,
 o * Commission cantonale pour l’intégration de la population étrangère,
 p* …
-q * Conseil transitoire des Services psychiatriques universitaires de Berne,
+q* …
 r * Comité consultatif sur les innovations médicales.
 2
 Le Conseil-exécutif et la Direction de la santé publique et de la prévoyance
@@ -306,6 +305,8 @@ Office juridique (OJ SAP)
 L'Office juridique traite les aspects juridiques des affaires de la Direction.
 2
 
+Il est en particulier compétent pour3) *
+
 a
 b
 c
@@ -314,7 +315,7 @@ d
 e
 f
 g
-h
+h*
 
 1)
 2)
@@ -322,7 +323,6 @@ h
 4)
 5)
 
-Il est en particulier compétent pour3) *
 conseiller le directeur ou la directrice, le secrétariat général et les offices
 de la Direction de la santé publique et de la prévoyance sociale ainsi que
 les unités administratives assimilées sur les questions juridiques;
@@ -339,7 +339,7 @@ législatifs fédéraux et cantonaux avec la coopération des Offices et du Secr
 veiller à l'application uniforme du droit au sein de la Direction; 4)
 traiter les questions en matière de protection des données au sein de la
 Direction et il est l’interlocuteur du Secrétariat général, des offices et des
-unités administratives assimilées pour les demandes y relatives. 5)
+unités administratives assimilées pour les demandes y relatives, 5)
 
 Abrogée par O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB 812.112
 Ancienne lettre d
@@ -350,6 +350,11 @@ Ancienne lettre f
 7
 
 152.221.121
+
+i*
+
+instruire la procédure et élaborer les décisions de retrait du droit d'enseigner pour les personnes chargées de l'enseignement, du suivi, de la surveillance et des tâches de direction ou d'encadrement dans les écoles
+spécialisées cantonales ou autorisées par le canton.
 
 Art. 11
 Office des personnes âgées et handicapées (OPAH)
@@ -391,21 +396,22 @@ k * les conseils et l’information des fournisseurs de prestations sur des ques
 personnel,
 l* …
 m * la garantie de la disponibilité des places nécessaires à l’exécution du placement à des fins d’assistance dans des institutions et foyers appropriés.
-3
-L'Office des personnes âgées et handicapées traite les différentes affaires
-concernant les institutions pédagogiques et socio-pédagogiques de la Direction
-de la santé publique et de la prévoyance sociale, sous réserve des compétences attribuées à ces unités elles-mêmes et au Secrétariat général. *
 
 152.221.121
 
 8
 
+3
+
+L'Office des personnes âgées et handicapées traite les différentes affaires
+concernant les institutions pédagogiques et socio-pédagogiques de la Direction
+de la santé publique et de la prévoyance sociale, sous réserve des compétences attribuées à ces unités elles-mêmes et au Secrétariat général. *
 Art. 12
 Office des affaires sociales (OAS)
 1
 L'Office des affaires sociales exécute les tâches incombant au canton dans le
 cadre de l'aide sociale individuelle et institutionnelle, exception faite de l'aide
-aux personnes âgées et handicapées.
+aux personnes âgées, handicapées ou dépendantes et du domaine de la promotion de la santé et de la prévention. *
 2
 
 Il est en particulier compétent pour *
@@ -416,19 +422,16 @@ c
 d*
 e*
 
-f
+f*
 g
 
 h*
 i
 k
-l*
 
 1)
 2)
 3)
-4)
-5)
 
 la conception et la mise en œuvre de stratégies d'assistance et l'élaboration de planifications,
 la mise en place d'un système de financement efficace et économique,
@@ -438,32 +441,31 @@ l’octroi de subventions de construction et d’exploitation aux fournisseurs
 de prestations d’aide sociale institutionnelle et le contrôle de l’utilisation
 de ces subventions sur le plan de la légalité et de l’économicité,
 la conclusion de contrats de prestations avec des fournisseurs de prestations et l’octroi aux communes d’autorisations d’admission à la compensation des charges des dépenses découlant des prestations de l’aide sociale institutionnelle,
-les questions de toxicomanie et de promotion de la santé, à l'exception
-des aspects médicaux,1)
+…
 les mesures et structures favorisant l'insertion sociale et professionnelle
 (en particulier les institutions de prévention et de soutien à la famille, les
-structures d'accueil de la petite enfance, les maisons pour femmes en détresse et les mesures d'occupation),2)
+structures d'accueil de la petite enfance, les maisons pour femmes en détresse et les mesures d'occupation),1)
 l’élaboration d’une politique d’intégration cantonale ainsi que l’exécution
 de la législation cantonale sur l’intégration,
-l'exécution de l'aide sociale cantonale, intercantonale et internationale, 3)
+l'exécution de l'aide sociale cantonale, intercantonale et internationale, 2)
 l’aide aux victimes d’infractions, y compris le traitement des demandes
 ainsi que la représentation de la Direction auprès des autorités de justice
-administrative et des tribunaux aux niveaux cantonal et fédéral, 4)
-le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges, l’exécution de la compensation des
-charges, les paiements compensatoires découlant de la loi du 1er février
-2012 sur la protection de l’enfant et de l’adulte (LPEA) 5) et la fixation des
-contributions des biens de bourgeoisie,
+administrative et des tribunaux aux niveaux cantonal et fédéral, 3)
 
-Ancienne lettre e
 Ancienne lettre f
 Ancienne lettre h
 Ancienne lettre i
-RSB 213.316
 
 9
 
 152.221.121
 
+l*
+
+le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges, l’exécution de la compensation des
+charges, les paiements compensatoires découlant de la loi du 1er février
+2012 sur la protection de l’enfant et de l’adulte (LPEA) 1) et la fixation des
+contributions des biens de bourgeoisie,
 m * l’octroi d’autorisations et la surveillance des fournisseurs de prestations
 de l’aide sociale institutionnelle,
 n * l'exécution de la législation fédérale sur l'assurance-maladie,
@@ -472,59 +474,72 @@ des prestations réciproques,
 p* …
 q
 les conseils et l'information, dans son domaine, aux organes et au personnel des services sociaux et des institutions spécialisées, notamment en
-matière de formation continue et de perfectionnement. 1)
+matière de formation continue et de perfectionnement. 2)
 Art. 13
 Office des hôpitaux (ODH)
 1
-L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la
-législation sur les hôpitaux et de la législation sur la santé publique, pour autant
-qu'elles ne relèvent pas d'un autre office.
+L'Office des hôpitaux exécute les tâches incombant au canton en ce qui
+concerne la couverture en soins hospitaliers et en prestations de sauvetage, la
+mise à disposition de personnel soignant qualifié ainsi que dans les domaines
+de l'aide aux personnes dépendantes, de la promotion de la santé et de la prévention. *
 2
 
-Dans le cadre de l’exécution de la législation sur les soins hospitaliers relative
-à la médecine somatique, au sauvetage et à la psychiatrie, il est en particulier
-compétent pour *
-a
+Il est en particulier compétent pour *
+
+a*
 b
 c
 d*
 e*
-f
+f*
 g
-h
+h*
 i*
 k
 l*
+1)
+2)
 
 la conception et la mise en œuvre de la planification des soins, incluant
-les prestations de formation et de perfectionnement,
+les prestations de formation, de perfectionnement et de sauvetage,
 l'élaboration des contrats conclus avec les fournisseurs de prestations,
 l'examen et le suivi des projets d'investissement,
 la fixation du montant des rétributions des prestations convenues et des
 investissements lors des décomptes finaux,
 le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
-l'élaboration des décisions tarifaires dans le domaine sanitaire (Service de
-tarification),
+l'élaboration des décisions tarifaires dans le domaine sanitaire,
 la surveillance des fournisseurs de prestations,
-l'exécution de la loi fédérale sur l'assurance-maladie,
+l'exécution de la législation fédérale sur l'assurance-maladie,
 les autorisations,
 la préparation et l'exécution, dans son domaine de spécialité, des accords
 intercantonaux sur la rétribution des prestations réciproques,
-les conseils et l'information aux fournisseurs de prestations.
+les conseils et l'information aux fournisseurs de prestations,
 
+RSB 213.316
+Ancienne lettre p
+
+152.221.121
+
+10
+
+m * la mise en place d'un système de financement efficace et économique
+dans les domaines non réglés par la législation fédérale,
+n * l'élaboration des bases de données nécessaires au pilotage et à la planification ainsi que la gestion d'un système de controlling,
+o * la préparation des décisions relatives à la liste des hôpitaux et le contrôle
+du respect des directives correspondantes,
+p * la mise en œuvre de l'obligation de formation et de perfectionnement pour
+les institutions du domaine de la santé,
+q * l’octroi de subventions de construction et d’exploitation aux fournisseurs
+de prestations d’aide sociale institutionnelle (aide aux personnes dépendantes, promotion de la santé et prévention) et le contrôle de l’utilisation
+de ces subventions sur le plan de la légalité et de l’économicité,
+r * la conclusion de contrats de prestations avec des fournisseurs de prestations et l’octroi aux communes d’autorisations d’admission à la compensation des charges des dépenses découlant des prestations de l’aide sociale institutionnelle (aide aux personnes dépendantes, promotion de la
+santé et prévention).
 Art. 14
 Office du pharmacien cantonal (OPHC)
 1
 L'Office du pharmacien cantonal traite les affaires qui lui sont attribuées par la
 législation et participe à celles qui font appel à sa compétence d'expert.
-1)
-
-Ancienne lettre p
-
-152.221.121
 2
-
-10
 
 Il est en particulier compétent pour
 
@@ -541,12 +556,17 @@ la surveillance des professions pharmaceutiques et des professions pharmaceutiqu
 f * la surveillance des pharmacies, drogueries et autres établissements de
 fabrication et de vente de produits thérapeutiques, pour autant qu’elle ne
 ressortisse pas à d’autres institutions ou autorités;
-g
-l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie,
+g * l'exécution, dans son domaine de spécialité, de la législation fédérale sur
+l'assurance-maladie,
 h
 les autorisations relevant de son domaine.
 3
 Pour les tâches de surveillance, le Conseil-exécutif peut nommer des inspecteurs ou des inspectrices exerçant à titre accessoire.
+
+11
+
+152.221.121
+
 4
 
 Le pharmacien cantonal ou la pharmacienne cantonale doit être titulaire du diplôme fédéral de pharmacie.
@@ -559,33 +579,27 @@ L'Office du médecin cantonal traite les affaires qui lui sont attribuées par l
 Il est en particulier compétent pour
 
 a
-b
+b*
 c
 d*
 e
-f
-g*
-h
 
 l'aspect médical de la prévention et de la promotion de la santé,
-la lutte contre les maladies transmissibles de l'homme,
+la lutte contre les maladies transmissibles de l'homme et la prévention,
 la police sanitaire, pour autant qu'elle ne ressortisse pas à un autre office,
 les questions médicales ayant trait aux hôpitaux et aux foyers,
 la surveillance des professions de la santé, à l'exception des professions
 pharmaceutiques et des professions soignantes,
+f
 la surveillance du service médical scolaire,
-les tâches qui lui sont conférées par la législation sur la protection de la
+g * les tâches qui lui sont conférées par la législation sur la protection de la
 population, en particulier le service sanitaire coordonné et la direction des
 états-majors spéciaux au sein de l’organe de conduite cantonal (OCCant),
+h
 l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, en particulier de son article 41, alinéa 3 (prise en charge
 des frais),
-
-11
-
-152.221.121
-
-la réception des annonces au sens de l'article 44, alinéa 2 LAMal 1),
-l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA) 2) et l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale délivrant les autorisations,
+i * la réception des annonces au sens de l'article 44, alinéa 2 LAMal 1),
+k * l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA) 2) et l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale délivrant les autorisations,
 l * la reconnaissance de la formation de logopédiste au sens de l'article 50
 de l'ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)3),
 m * les autorisations dans son domaine,
@@ -593,13 +607,28 @@ n * l’exécution de l’article 119 du Code pénal suisse du 21 décembre 1937
 (CP)4),
 o * la libération du secret professionnel au sens de l'article 8, alinéa 2 et du
 devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP)5),
-p * la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
-la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) 6).
+1)
+2)
+3)
+4)
+5)
+
+RS 832.10
+RS 814.90
+RS 832.102
+RS 311.0
+RSB 811.01
+
+152.221.121
+
+12
+
+p*
+
+la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
+la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) 1).
 3
 …*
-i*
-k*
-
 4
 
 La personne exerçant la fonction de médecin cantonal doit être titulaire du diplôme fédéral de médecine ou d’un diplôme de médecine reconnu par la
@@ -611,104 +640,65 @@ Le Laboratoire cantonal traite les affaires qui lui sont attribuées par la lég
 2
 
 Service spécialisé pour la sécurité biologique au sens de l'article 42 de la loi
-fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE)7), il coordonne l'exécution des dispositions y
+fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE)2), il coordonne l'exécution des dispositions y
 relatives. *
 3
 
 Il est en particulier compétent pour
 
 a*
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
-d'origine animale et de l'abattage,
-
-RS 832.10
-RS 814.90
-RS 832.102
-RS 311.0
-RSB 811.01
-RS 211.111.1
-RS 814.01
-
-152.221.121
 b*
 c*
 d*
 
 e*
-f*
-
-g*
-
-h*
 
 1)
+2)
+3)
+4)
+5)
 
-l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)1),
-le contrôle de l'hygiène de l'eau conformément à l'ordonnance du 12 janvier 1985 concernant les bains et les piscines2),
+l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
+d'origine animale et de l'abattage,
+l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)3),
+…
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
 contre les accidents majeurs (ordonnance sur les accidents majeurs,
-OPAM)3) conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)4),
+OPAM)4) conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)5),
 l'exécution de la législation fédérale sur la radioprotection, pour autant
 qu'elle ne relève pas de la Confédération,
-l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
-pour boissons (OEB)5), de l’ordonnance fédérale du 15 juin 2001 sur les
-conseillers à la sécurité pour le transport de marchandises dangereuses
-par route, par rail ou par voie navigable (ordonnance sur les conseillers à
-la sécurité, OCS)6), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
-des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
-OUC)7) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)8),
-l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
-déclaration de produits agricoles issus de modes de production interdits
-en Suisse (ordonnance agricole sur la déclaration, OAgrD) 9) ainsi que
-pour le contrôle du commerce des vins des vignerons-encaveurs et des
-vigneronnes-encaveuses conformément aux dispositions de l'ordonnance
-du 29 mai 1996 sur la viticulture (OVit)10),
-l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
-du 10 janvier 2001 sur la mise en circulation des engrais (ordonnance sur
-les engrais, OEng)11),
 
+RS 211.111.1
+RS 814.01
 RSB 813.151
-RSB 815.171
-3)
 RS 814.012
-4)
 RSB 820.131
-5)
-RS 814.621
-6)
-RS 741.622
-7)
-RS 814.912
-8)
-RS 814.911
-9)
-RS 916.51
-10)
-RSB 916.141.111
-11)
-RS 916.171
-2)
-
-12
 
 13
 
 152.221.121
 
+f*
+
+l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
+pour boissons (OEB)1), de l’ordonnance fédérale du 15 juin 2001 sur les
+conseillers à la sécurité pour le transport de marchandises dangereuses
+par route, par rail ou par voie navigable (ordonnance sur les conseillers à
+la sécurité, OCS)2), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
+des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
+OUC)3) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)4),
+g * l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
+déclaration de produits agricoles issus de modes de production interdits
+en Suisse (ordonnance agricole sur la déclaration, OAgrD) 5),
+h * l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
+du 10 janvier 2001 sur la mise en circulation des engrais (ordonnance sur
+les engrais, OEng)6),
 i* …
 k
-les autorisations relevant de son domaine.1)
+les autorisations relevant de son domaine.7)
 4
-Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme fédéral de chimiste pour l'analyse des denrées alimentaires.2)
+Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme fédéral de chimiste pour l'analyse des denrées alimentaires.8)
 5
 
 Les collaborateurs et les collaboratrices du Laboratoire cantonal chargés du
@@ -728,11 +718,32 @@ Institutions pédagogiques et socio-pédagogiques *
 Les institutions pédagogiques et socio-pédagogiques de la Direction de la
 santé publique et de la prévoyance sociale *
 a
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+remplissent le mandat de prestations qui leur a été attribué;
+RS 814.621
+RS 741.622
+RS 814.912
+RS 814.911
+RS 916.51
+RS 916.171
+Ancienne lettre i
+Ancien alinéa 3
+
+152.221.121
 b
 
 c*
 
-remplissent le mandat de prestations qui leur a été attribué;
+14
+
 fixent leur organisation et les domaines de compétence de leurs secteurs,
 groupes et services dans un règlement interne et un organigramme devant être approuvés par le directeur ou la directrice de la santé publique
 et de la prévoyance sociale;
@@ -749,22 +760,12 @@ b*
 un secrétaire général ou une secrétaire générale,
 deux suppléants ou suppléantes du secrétaire général ou de la secrétaire
 générale,
-c
-sept chefs ou cheffes d'office,
+c * sept chefs ou cheffes d'office,
 d* …
 e * un directeur ou une directrice pour chacune des institutions pédagogiques
 et socio-pédagogiques.
 2
 Le règlement désigne les autres postes de cadres.
-1)
-2)
-
-Ancienne lettre i
-Ancien alinéa 3
-
-152.221.121
-
-14
 
 6 Dispositions finales
 Art. 21
@@ -1265,6 +1266,31 @@ Décision
 15.11.2017
 15.11.2017
 24.01.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
 
 152.221.121
 Entrée en vigueur
@@ -1287,6 +1313,31 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.03.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -1313,6 +1364,31 @@ Art. 16 al. 5
 Art. 4 al. 1, b
 Art. 4 al. 1, c
 Art. 8 al. 1, d
+Art. 4 al. 1, k
+Art. 4 al. 1, q
+Art. 10 al. 2, h
+Art. 10 al. 2, i
+Art. 12 al. 1
+Art. 12 al. 2, f
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 2, a
+Art. 13 al. 2, f
+Art. 13 al. 2, h
+Art. 13 al. 2, l
+Art. 13 al. 2, m
+Art. 13 al. 2, n
+Art. 13 al. 2, o
+Art. 13 al. 2, p
+Art. 13 al. 2, q
+Art. 13 al. 2, r
+Art. 14 al. 2, g
+Art. 15 al. 2, b
+Art. 16 al. 3, c
+Art. 19 al. 1, c
+Art. 20 al. 1, b
+Art. 20 al. 1, c
+Art. 20 al. 1, e
 
 modifié
 introduit
@@ -1332,6 +1408,31 @@ modifié
 introduit
 abrogé
 abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 
 15-69
@@ -1353,10 +1454,60 @@ modifié
 18-009
 18-009
 18-012
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
 
 152.221.121
+Décision
+24.10.2018
+14.11.2018
 
 18
+Entrée en vigueur
+01.01.2019
+01.01.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Annexe 1
+Art. 16 al. 3, g
+
+Contenu modifié
+modifié
+
+18-073
+18-086
+
+19
+
+152.221.121
 
 Tableau des modifications par disposition
 Elément
@@ -1376,9 +1527,11 @@ Art. 4 al. 1, c
 Art. 4 al. 1, e
 Art. 4 al. 1, f
 Art. 4 al. 1, h
+Art. 4 al. 1, k
 Art. 4 al. 1, l
 Art. 4 al. 1, o
 Art. 4 al. 1, p
+Art. 4 al. 1, q
 Art. 4 al. 1, q
 Art. 4 al. 1, q
 Art. 4 al. 1, r
@@ -1396,14 +1549,12 @@ Art. 9 al. 1, b
 Art. 9 al. 1, c
 Art. 9 al. 1, d
 Art. 10 al. 2
+Art. 10 al. 2, h
+Art. 10 al. 2, i
 Art. 11 al. 2
 Art. 11 al. 2, a
 Art. 11 al. 2, k
 Art. 11 al. 2, l
-Art. 11 al. 2, m
-Art. 11 al. 3
-Art. 12 al. 2
-Art. 12 al. 2, a
 
 29.11.2000
 26.10.2005
@@ -1418,11 +1569,13 @@ Art. 12 al. 2, a
 01.06.2011
 20.08.2014
 19.12.2007
+24.10.2018
 29.10.2014
 19.12.2007
 29.10.2014
 18.12.2013
 16.09.2015
+24.10.2018
 16.09.2015
 22.11.2006
 22.11.2006
@@ -1438,13 +1591,11 @@ Art. 12 al. 2, a
 19.12.2007
 30.11.2005
 01.06.2011
+24.10.2018
+24.10.2018
 01.06.2011
 22.11.2006
 26.10.2016
-01.06.2011
-24.10.2012
-01.06.2011
-01.06.2011
 01.06.2011
 
 Entrée en vigueur
@@ -1461,11 +1612,13 @@ Entrée en vigueur
 01.07.2011
 01.09.2014
 01.01.2008
+01.01.2019
 01.01.2015
 01.01.2008
 01.01.2015
 01.01.2014
 01.12.2015
+01.01.2019
 01.12.2015
 01.02.2007
 01.02.2007
@@ -1481,13 +1634,11 @@ Entrée en vigueur
 01.01.2008
 01.01.2006
 01.07.2011
+01.01.2019
+01.01.2019
 01.07.2011
 01.02.2007
 01.01.2017
-01.07.2011
-01.01.2013
-01.07.2011
-01.07.2011
 01.07.2011
 
 Modification
@@ -1507,34 +1658,34 @@ abrogé
 modifié
 abrogé
 modifié
+abrogé
 modifié
 introduit
 abrogé
 introduit
 modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
 introduit
 modifié
 modifié
+abrogé
 modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
 
 01-1
 05-123
@@ -1549,11 +1700,13 @@ modifié
 11-56
 14-75
 08-6
+18-073
 14-107
 08-6
 14-107
 14-16
 15-69
+18-073
 15-69
 07-11
 07-11
@@ -1569,16 +1722,252 @@ modifié
 08-6
 06-10
 11-56
+18-073
+18-073
 11-56
 07-11
 16-070
 11-56
+
+152.221.121
+
+20
+
+Elément
+
+Décision
+
+Art. 11 al. 2, m
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 2, a
+Art. 12 al. 2, b
+Art. 12 al. 2, d
+Art. 12 al. 2, e
+Art. 12 al. 2, f
+Art. 12 al. 2, h
+Art. 12 al. 2, l
+Art. 12 al. 2, m
+Art. 12 al. 2, n
+Art. 12 al. 2, o
+Art. 12 al. 2, p
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 2
+Art. 13 al. 2, a
+Art. 13 al. 2, d
+Art. 13 al. 2, e
+Art. 13 al. 2, f
+Art. 13 al. 2, h
+Art. 13 al. 2, i
+Art. 13 al. 2, l
+Art. 13 al. 2, l
+Art. 13 al. 2, m
+Art. 13 al. 2, n
+Art. 13 al. 2, o
+Art. 13 al. 2, p
+Art. 13 al. 2, q
+Art. 13 al. 2, r
+Art. 14 al. 2, b
+Art. 14 al. 2, c
+Art. 14 al. 2, d
+Art. 14 al. 2, f
+Art. 14 al. 2, g
+Art. 15 al. 2, b
+Art. 15 al. 2, d
+Art. 15 al. 2, g
+Art. 15 al. 2, i
+Art. 15 al. 2, k
+Art. 15 al. 2, l
+Art. 15 al. 2, m
+
+24.10.2012
+01.06.2011
+24.10.2018
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+24.10.2018
+22.10.2014
+24.10.2012
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
+24.10.2018
+01.06.2011
+01.06.2011
+24.10.2018
+24.10.2018
+01.06.2011
+01.06.2011
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+03.08.2005
+03.08.2005
+03.08.2005
+21.09.2011
+24.10.2018
+24.10.2018
+01.06.2011
+01.06.2011
+24.10.2001
+24.10.2001
+24.10.2001
+01.06.2011
+
+Entrée en vigueur
+01.01.2013
+01.07.2011
+01.01.2019
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2019
+01.01.2015
+01.01.2013
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.01.2019
+01.07.2011
+01.07.2011
+01.01.2019
+01.01.2019
+01.07.2011
+01.07.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.07.2005
+01.07.2005
+01.07.2005
+01.01.2012
+01.01.2019
+01.01.2019
+01.07.2011
+01.07.2011
+01.01.2002
+01.01.2002
+01.01.2002
+01.07.2011
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+12-97
+11-56
+18-073
+11-56
+11-56
+11-56
+11-56
+11-56
+18-073
+14-95
 12-97
 11-56
 11-56
 11-56
+11-56
+18-073
+11-56
+18-073
+18-073
+11-56
+11-56
+18-073
+18-073
+11-56
+11-56
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+05-71
+05-71
+05-71
+11-111
+18-073
+18-073
+11-56
+11-56
+01-76
+01-76
+01-76
+11-56
 
-19
+21
 
 152.221.121
 
@@ -1586,30 +1975,6 @@ Elément
 
 Décision
 
-Art. 12 al. 2, b
-Art. 12 al. 2, d
-Art. 12 al. 2, e
-Art. 12 al. 2, h
-Art. 12 al. 2, l
-Art. 12 al. 2, m
-Art. 12 al. 2, n
-Art. 12 al. 2, o
-Art. 12 al. 2, p
-Art. 13 al. 2
-Art. 13 al. 2, d
-Art. 13 al. 2, e
-Art. 13 al. 2, i
-Art. 13 al. 2, l
-Art. 14 al. 2, b
-Art. 14 al. 2, c
-Art. 14 al. 2, d
-Art. 14 al. 2, f
-Art. 15 al. 2, d
-Art. 15 al. 2, g
-Art. 15 al. 2, i
-Art. 15 al. 2, k
-Art. 15 al. 2, l
-Art. 15 al. 2, m
 Art. 15 al. 2, n
 Art. 15 al. 2, o
 Art. 15 al. 2, p
@@ -1622,6 +1987,7 @@ Art. 16 al. 3, a
 Art. 16 al. 3, b
 Art. 16 al. 3, b
 Art. 16 al. 3, c
+Art. 16 al. 3, c
 Art. 16 al. 3, d
 Art. 16 al. 3, d
 Art. 16 al. 3, e
@@ -1629,201 +1995,8 @@ Art. 16 al. 3, f
 Art. 16 al. 3, f
 Art. 16 al. 3, g
 Art. 16 al. 3, g
+Art. 16 al. 3, g
 Art. 16 al. 3, h
-
-01.06.2011
-01.06.2011
-01.06.2011
-22.10.2014
-24.10.2012
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-03.08.2005
-03.08.2005
-03.08.2005
-21.09.2011
-01.06.2011
-01.06.2011
-24.10.2001
-24.10.2001
-24.10.2001
-01.06.2011
-01.06.2011
-24.10.2001
-03.08.2005
-20.01.2010
-01.06.2011
-24.10.2001
-22.11.2006
-04.11.2015
-26.04.2017
-22.11.2006
-26.04.2017
-23.10.2002
-22.11.2006
-26.04.2017
-26.04.2017
-01.06.2011
-26.04.2017
-22.11.2006
-26.04.2017
-23.10.2002
-
-Entrée en vigueur
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2015
-01.01.2013
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2005
-01.07.2005
-01.07.2005
-01.01.2012
-01.07.2011
-01.07.2011
-01.01.2002
-01.01.2002
-01.01.2002
-01.07.2011
-01.07.2011
-01.01.2002
-01.07.2005
-01.01.2010
-01.07.2011
-01.01.2002
-01.02.2007
-01.01.2016
-01.05.2017
-01.02.2007
-01.05.2017
-01.01.2003
-01.02.2007
-01.05.2017
-01.05.2017
-01.07.2011
-01.05.2017
-01.02.2007
-01.05.2017
-01.01.2003
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-11-56
-11-56
-11-56
-14-95
-12-97
-11-56
-11-56
-11-56
-11-56
-11-56
-11-56
-11-56
-11-56
-11-56
-05-71
-05-71
-05-71
-11-111
-11-56
-11-56
-01-76
-01-76
-01-76
-11-56
-11-56
-01-76
-05-71
-10-19
-11-56
-01-76
-07-11
-15-91
-17-019
-07-11
-17-019
-02-75
-07-11
-17-019
-17-019
-11-56
-17-019
-07-11
-17-019
-02-75
-
-152.221.121
-
-20
-
-Elément
-
-Décision
-
 Art. 16 al. 3, h
 Art. 16 al. 3, i
 Art. 16 al. 5
@@ -1838,12 +2011,37 @@ Art. 18
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 1, c
+Art. 19 al. 1, c
 Art. 20 al. 1, b
+Art. 20 al. 1, b
+Art. 20 al. 1, c
 Art. 20 al. 1, d
 Art. 20 al. 1, d
 Art. 20 al. 1, e
-Annexe 1
+Art. 20 al. 1, e
 
+01.06.2011
+24.10.2001
+03.08.2005
+20.01.2010
+01.06.2011
+24.10.2001
+22.11.2006
+04.11.2015
+26.04.2017
+22.11.2006
+26.04.2017
+23.10.2002
+24.10.2018
+22.11.2006
+26.04.2017
+26.04.2017
+01.06.2011
+26.04.2017
+22.11.2006
+26.04.2017
+14.11.2018
+23.10.2002
 26.04.2017
 22.11.2006
 26.04.2017
@@ -1858,13 +2056,38 @@ Annexe 1
 01.06.2011
 01.06.2011
 22.11.2006
+24.10.2018
 26.10.2005
+24.10.2018
+24.10.2018
 22.11.2006
 26.10.2016
 01.06.2011
-01.06.2011
+24.10.2018
 
 Entrée en vigueur
+01.07.2011
+01.01.2002
+01.07.2005
+01.01.2010
+01.07.2011
+01.01.2002
+01.02.2007
+01.01.2016
+01.05.2017
+01.02.2007
+01.05.2017
+01.01.2003
+01.01.2019
+01.02.2007
+01.05.2017
+01.05.2017
+01.07.2011
+01.05.2017
+01.02.2007
+01.05.2017
+01.01.2019
+01.01.2003
 01.05.2017
 01.02.2007
 01.05.2017
@@ -1879,16 +2102,41 @@ Entrée en vigueur
 01.07.2011
 01.07.2011
 01.02.2007
+01.01.2019
 01.01.2006
+01.01.2019
+01.01.2019
 01.02.2007
 01.01.2017
 01.07.2011
-01.07.2011
+01.01.2019
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 introduit
@@ -1905,10 +2153,35 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
-Contenu modifié
+modifié
 
+11-56
+01-76
+05-71
+10-19
+11-56
+01-76
+07-11
+15-91
+17-019
+07-11
+17-019
+02-75
+18-073
+07-11
+17-019
+17-019
+11-56
+17-019
+07-11
+17-019
+18-086
+02-75
 17-019
 07-11
 17-019
@@ -1923,14 +2196,45 @@ Contenu modifié
 11-56
 11-56
 07-11
+18-073
 05-123
+18-073
+18-073
 07-11
 16-070
 11-56
+18-073
+
+152.221.121
+
+22
+
+Elément
+
+Décision
+
+Annexe 1
+Annexe 1
+
+01.06.2011
+24.10.2018
+
+Entrée en vigueur
+01.07.2011
+01.01.2019
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+
 11-56
+18-073
 
 1
-Annexe 1 à l‘article 2
-(état au 01.07.2011)
+Annexe 1 à l’article 2
+(état au 01.01.2019)
 
 152.221.121-A1
