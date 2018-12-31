@@ -3,25 +3,29 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2219/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2478/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "lexwork"
 ---
 
 923.100
 
-Ordonnance<br>sur l'exercice de la pêche
+Ordonnance<br>sur l'exercice de la pêche \*
 
-du 19.11.2008 (état 01.01.2014)
+(OcPê)
+
+du 19.11.2008 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 
 vu la loi fédérale sur la pêche du 21 juin 1991;
 
+vu l'ordonnance relative à la loi fédérale sur la pêche du 24 novembre 1993 (OLFP);
+
 vu les articles 32 alinéa 1 et 69 de la loi cantonale sur la pêche du 15 novembre 1996;
 
-sur la proposition du Département des finances, des institutions et de la sécurité,
+sur la proposition du Département en charge de la pêche, \*
 
 ordonne:
 
@@ -29,11 +33,11 @@ ordonne:
 
 ###### Art. 1 Modes de pêche
 
-<sup>1</sup> La pêche s'exerce par le porteur d'un permis selon un mode actif ou passif au sens des alinéas 2 à 4 ci-après. Elle ne se confond pas avec la participation active à la pêche au sens de l'article 19 de la loi cantonale.
+<sup>1</sup> La pêche s'exerce par la porteuse ou le porteur d'un permis selon un mode actif ou passif au sens des alinéas 2 à 4 ci-après. Elle ne se confond pas avec la participation active à la pêche au sens de l'article 19 de la loi cantonale. \*
 
-<sup>2</sup> Par pêche active, il faut entendre celle où le pêcheur manipule l'engin lors du processus de capture.
+<sup>2</sup> Par pêche active, il faut entendre celle où la pêcheuse ou le pêcheur manipule l'engin lors du processus de capture. \*
 
-<sup>3</sup> Par pêche passive, il faut entendre celle où le pêcheur n'intervient que pour tendre ou relever l'engin, mais ne manipule pas celui-ci lors du processus de capture proprement dit.
+<sup>3</sup> Par pêche passive, il faut entendre celle où la pêcheuse ou le pêcheur n'intervient que pour tendre ou relever l'engin, mais ne manipule pas celui-ci lors du processus de capture proprement dit. \*
 
 <sup>4</sup> Tout engin tiré par un bateau est considéré comme engin traînant.
 
@@ -70,7 +74,7 @@ ordonne:
 
 ###### Art. 6 Capture du poisson
 
-<sup>1</sup> Le titulaire du permis de pêche a le droit de capturer le poisson au moyen d'une seule ligne munie d'un hameçon simple dont l'ouverture doit être au minimum de 8mm, ou de l'un des engins suivants:
+<sup>1</sup> Les titulaires du permis de pêche ont le droit de capturer le poisson au moyen d'une seule ligne munie d'un hameçon simple dont l'ouverture doit être au minimum de 8mm, ou de l'un des engins suivants: \*
 
 - a) la cuillère ou tout autre type de leurre tournant avec un seul hameçon simple, double ou triple;
 - b) la mouche avec, au maximum, trois hameçons simples. Les mesures d'ouverture de l'hameçon ne sont pas applicables pour la pêche à la mouche artificielle;
@@ -79,11 +83,11 @@ ordonne:
 
 <sup>2</sup> Pour la pêche dans les lacs et les gouilles, sont autorisés, outre une seule ligne, les engins suivants: la nasse, la bouteille à vairons ou gobe-mouche, la filoche ou épuisette, le carrelet et le cadre à treillis.
 
-<sup>3</sup> Dans les gouilles, la pêche à la carpe est autorisée avec trois cannes, de manière à exclure la capture des autres espèces. Dans ces mêmes plans d'eau, le pêcheur peut utiliser une deuxième canne pour la capture des espèces admises comme appâts. Pour la capture des appâts dans les gouilles, l'ouverture minimale des hameçons n'est pas applicable. \*
+<sup>3</sup> Dans les gouilles, la pêche à la carpe est autorisée avec trois cannes, de manière à exclure la capture des autres espèces. Dans ces mêmes plans d'eau, une deuxième canne peut être utilisée pour la capture des espèces admises comme appâts. Pour la capture des appâts dans les gouilles, l'ouverture minimale des hameçons n'est pas applicable. \*
 
 ###### Art. 7 Capture de l'écrevisse
 
-<sup>1</sup> La capture de l'écrevisse est réglée par l'Arrêté quinquennal sur l'exercice de la pêche.
+<sup>1</sup> La capture de l'écrevisse est réglée par l'Arrêté quinquennal sur l'exercice de la pêche en Valais. \*
 
 ###### Art. 8 Méthodes et moyens de pêche prohibés
 
@@ -92,21 +96,21 @@ ordonne:
 - a) de capturer, d'attirer, d'étourdir ou de tuer des organismes aquatiques au moyen du courant électrique, d'explosifs ou de substances chimiques, ou au moyen de sources lumineuses artificielles;
 - b) de modifier les conditions d'écoulement de cours d'eau dans le but de capturer des organismes aquatiques;
 - c) d'empêcher la migration ou le déplacement de poissons, notamment en plaçant des obstacles tels que des grilles;
-- d) d'utiliser des moyens acoustiques ou chimiques servant à attirer des organismes aquatiques;
-- e) d'attirer les poissons ou les écrevisses au moyen de substances dispersées dans l'eau;
+- d) \* d'utiliser des moyens acoustiques ou chimiques servant à attirer des organismes aquatiques;
+- e) \* d'attirer les poissons ou les écrevisses au moyen de substances dispersées dans l'eau;
 - f) de pratiquer la pêche en plongée;
-- g) de capturer intentionnellement le poisson au moyen d'une ligne par une partie du corps autre que la bouche;
+- g) \* de capturer intentionnellement le poisson au moyen d'une ligne par une partie du corps autre que la bouche;
 - h) de capturer à la main;
-- i) de transporter sur un bateau, en même temps que des engins de pêche, des appareils permettant de localiser le poisson;
+- i) \* de transporter sur une embarcation (engins de plage inclus), en même temps que des engins de pêche, des appareils permettant de localiser le poisson;
 - j) d'utiliser toutes sortes d'hameçons avec ardillons, les pêcheurs qui disposent de connaissances suffisantes selon l'article 10 alinéa 2 de la présente ordonnance, peuvent utiliser des hameçons avec ardillons dans les gouilles de plaine du Rhône.
 
 ###### Art. 9 Appâts
 
-<sup>1</sup> La pêche avec des poissons vivants est interdite dans tout le canton, à l'exception des gouilles de la plaine du Rhône jusqu'au pont de Massaboden. Seules sont autorisées les espèces indigènes selon annexe 1 de l'OFLP. Les salmonidés, carpes, perches et brochets ainsi que leurs oeufs sont interdits. La pêche avec des poissons vivants est autorisée seulement pour les pêcheurs qui disposent de connaissances suffisantes selon l'article 10 alinéa 2 de la présente ordonnance.
+<sup>1</sup> La pêche avec des poissons vivants est interdite dans tout le canton, à l'exception des gouilles de la plaine du Rhône jusqu'au pont sur le Rhône à Massaboden. Seules sont autorisées les espèces indigènes selon annexe 1 de l'OFLP. Les salmonidés, carpes, perches et brochets ainsi que leurs oeufs sont interdits. La pêche avec des poissons vivants est autorisée seulement pour les pêcheuses ou pêcheurs qui disposent de connaissances suffisantes selon l'article 10 alinéa 2 de la présente ordonnance. \*
 
-<sup>2</sup> Pour son usage personnel, le porteur du permis peut capturer les poissons autorisés au moyen d'un seul engin de prise à raison de 50 pièces par jour au maximum.
+<sup>2</sup> Pour son usage personnel, la ou le titulaire du permis peut capturer les poissons autorisés au moyen d'un seul engin de prise à raison de 50 pièces par jour au maximum. \*
 
-<sup>3</sup> Pour le surplus, la capture d'appâts est soumise au régime de la pêche dans le plan d'eau considéré.
+<sup>3</sup> La capture d'appâts reste soumise au régime de la pêche dans le plan d'eau considéré. \*
 
 # 3 Exercice de la pêche
 
@@ -114,51 +118,51 @@ ordonne:
 
 <sup>1</sup> Il existe quatre types de permis, soit le permis annuel, mi-mensuel (15 jours consécutifs), le permis journalier et le permis deux jours, lesquels sont délivrés: \*
 
-- a) par le service, pour le permis annuel et mi-mensuel;
-- b) \* par des particuliers, sur mandat du service, pour les autres permis ou via le site internet du SCPF;
-- c) par le fermier pour les eaux affermées.
+- a) \* par le service de la pêche (service);
+- b) \* par des particuliers, sur mandat du service;
+- c) \* par les fermières ou fermiers pour les eaux affermées.
 
-<sup>2</sup> Celui qui désire prendre un permis de pêche de plus d'un mois dans le canton doit prouver lors de l'acquisition du permis qu'il dispose de connaissances suffisantes selon l'article 5a de l'ordonnance de la loi fédérale sur la pêche de la manière suivante:
+<sup>2</sup> Quiconque désire prendre un permis de pêche de plus d'un mois dans le canton doit prouver lors de l'acquisition du permis qu'elle ou il dispose de connaissances suffisantes selon l'article 5a de l'ordonnance de la loi fédérale sur la pêche de la manière suivante: \*
 
 - a) \* …
 - b) ou être titulaire du Brevet Suisse du pêcheur sportif;
 - c) ou être titulaire de l'attestation de compétence (SaNa).
 
-<sup>3</sup> Pour l'obtention du premier permis annuel il est requis, en sus de la justification de connaissances suffisantes, une pièce d'identité et une photographie de format passeport; en outre, un permis de séjour ou d'établissement est exigé du requérant étranger domicilié en Valais.
+<sup>3</sup> Pour l'obtention du premier permis annuel il est requis, en sus de la justification de connaissances suffisantes, une copie de la pièce d'identité; en outre, un permis de séjour ou d'établissement est exigé des requérant-e-s étrangères ou étrangers domicilié-e-s en Valais pour chaque demande. \*
 
-<sup>4</sup> Pour l'obtention du permis mi-mensuel il est requis une pièce d'identité et une photographie de format passeport; en outre, un permis de séjour ou d'établissement est exigé du requérant étranger domicilié en Valais.
+<sup>4</sup> Pour l'obtention du permis mi-mensuel il est requis une copie de la pièce d'identité; en outre, un permis de séjour ou d'établissement est exigé des requérant-e-s étrangères ou étrangers domicilié-e-s en Valais pour chaque demande. \*
 
-<sup>5</sup> Pour l'obtention du permis journalier ou de deux jours, seule une pièce d'identité est requise. \*
+<sup>5</sup> Pour l'obtention du permis journalier ou de deux jours, seule une copie de la pièce d'identité est requise. \*
 
-<sup>6</sup> Les permis journaliers, deux jours, et mi-mensuels ne sont pas délivrés avant le dimanche qui suit l'ouverture. \*
+<sup>6</sup> Les permis journaliers, deux jours, et mi-mensuels ne sont pas délivrés avant le dimanche qui suit l'ouverture des eaux correspondantes au dit permis. \*
 
-<sup>7</sup> Les preneurs d'un permis de moins d'un mois recevront, en plus de la législation cantonale, le dépliant de l'office fédéral de l'environnement relatif à la pratique de la pêche conforme à la protection des animaux.
+<sup>7</sup> Celles et ceux qui prennent un permis de moins d'un mois recevront, en plus de la législation cantonale, le dépliant de l'office fédéral de l'environnement relatif à la pratique de la pêche conforme à la protection des animaux. \*
 
 ###### Art. 11 Formation pour l'attestation de compétence (attestation SaNa)
 
-<sup>1</sup> Le service organise, en collaboration avec la fédération cantonale des pêcheurs, les cours de formation. Ceux-ci seront approuvés par le service et donnés par des instructeurs proposés par la fédération et reconnus par le canton.
+<sup>1</sup> Le service organise, en collaboration avec la Fédération Cantonale Valaisanne des Pêcheurs Amateurs (FCVPA), les cours de formation. Ceux-ci seront approuvés par le service et donnés par des instructrices et instructeurs proposé-e-s par la FCVPA et reconnu-e-s par le canton. \*
 
 <sup>2</sup> La formation comprend le cours ainsi que le test d'aptitude standard correspondant aux exigences minimales de l'attestation SaNa. \*
 
-<sup>3</sup> Les dates des cours seront publiées par le service, la fédération de pêche, le bulletin officiel et par le réseau de formation des pêcheurs.
+<sup>3</sup> Les dates des cours seront publiées par le service, la FCVPA et par le réseau de formation des pêcheurs. \*
 
 <sup>4</sup> La délivrance de l'attestation SaNa ainsi que la gestion des données y relatives seront effectuées par le réseau de formation des pêcheurs.
 
 <sup>5</sup> Les coûts pour le cours de l'attestation SaNa ainsi que pour sa délivrance et son envoi se montent à 50 francs. Cette taxe doit être payée lors du cours.
 
-<sup>6</sup> Le service fixe les modalités d'exécution requises et en informe les intéressés.
+<sup>6</sup> Le service fixe les modalités d'exécution requises et en informe les intéressé-e-s. \*
 
 ###### Art. 12 Carnet de contrôle
 
-<sup>1</sup> Le titulaire du permis annuel et mi-mensuel ne peut pêcher sans être porteur du carnet de contrôle.
+<sup>1</sup> Les titulaires du permis annuel et mi-mensuel ne peuvent pêcher sans être porteuses ou porteurs du carnet de contrôle. \*
 
 <sup>2</sup> Toutes les prises doivent y être inscrites immédiatement, correctement, lisiblement, avec tous les détails demandés et de manière indélébile. Une seule prise doit être notée par ligne.
 
-<sup>3</sup> Le document de contrôle doit être présenté en tout temps et à leur requête aux agents chargés de la surveillance de la faune aquatique.
+<sup>3</sup> Le document de contrôle doit être présenté en tout temps et à sa requête à la surveillance de la faune aquatique. \*
 
-<sup>4</sup> Le porteur d'un permis journalier ou de deux jours inscrit immédiatement sa prise sur le permis, à l'endroit prévu à cet effet et avec toutes les indications requises, au moyen d'un stylo indélébile. \*
+<sup>4</sup> Les titulaires d'un permis journalier ou de deux jours inscrivent immédiatement leur prise sur le permis, à l'endroit prévu à cet effet et avec toutes les indications requises, au moyen d'un stylo indélébile. \*
 
-<sup>5</sup> A la fin de la saison, le pêcheur remplit la page de récapitulation des prises qui est nécessaire pour l'élaboration de la statistique.
+<sup>5</sup> A la fin de la saison, la pêcheuse ou le pêcheur remplit la page de récapitulation des prises qui est nécessaire pour l'élaboration de la statistique. \*
 
 ###### Art. 13 Restitution
 
@@ -182,15 +186,13 @@ ordonne:
 
 <sup>2</sup> S'il est impossible de retirer l'hameçon sans blesser le poisson, le bas de ligne doit être coupé. Si le poisson n'est plus viable, il devra être tué avant sa remise à l'eau.
 
-###### Art. 16 Responsabilité spéciale du fermier
+###### Art. 16 \* …
 
-<sup>1</sup> L'assurance responsabilité civile du fermier est réputée suffisante au sens de l'article 46 de la loi, lorsqu'elle est couverte par un contrat d'un montant minimal de 2 millions.
+###### Art. 17 Autorisation de pêche pour plans d'eau affermés \*
 
-###### Art. 17 Autorisation de pêche pour plans d'eau affermés.
+<sup>1</sup> Si la bailleresse ou le bailleur délivre des permis de pêche d'une validité de plus d'un mois, les titulaires des permis de pêche doivent justifier de connaissances suffisantes au sens de l'art. 5a de l'ordonnance de la loi fédérale sur la pêche, et de l'article 10 alinéa 2 de la présente ordonnance. La bailleresse ou le bailleur est responsable de la vérification de cette exigence. \*
 
-<sup>1</sup> Si le bailleur délivre un permis de pêche d'une validité de plus d'un mois, le détenteur du permis de pêche doit justifier de connaissances suffisantes au sens de l'art. 5a de l'ordonnance de la loi fédérale sur la pêche, et de l'article 10 alinéa 2 de la présente ordonnance. Le bailleur est responsable de la vérification de cette exigence.
-
-<sup>2</sup> Lors de la délivrance d'un permis de pêche de moins d'un mois de validité, le bailleur est responsable d'informer le pêcheur sur les prescriptions cantonales en vigueur ainsi que sur l'ordonnance fédérale relative à la pratique de la pêche conforme à la protection des animaux.
+<sup>2</sup> Lors de la délivrance d'un permis de pêche de moins d'un mois de validité, la bailleresse ou le bailleur est responsable d'informer la pêcheuse ou le pêcheur sur les prescriptions cantonales en vigueur ainsi que sur l'ordonnance fédérale relative à la pratique de la pêche conforme à la protection des animaux. \*
 
 # 4 Mesures de protection
 
@@ -198,20 +200,20 @@ ordonne:
 
 <sup>1</sup> Lorsque l'existence de poissons ou d'écrevisses est mise en péril par la pollution des eaux, par des modifications de leur régime ou par tout autre phénomène, le service prend les mesures nécessaires pour les protéger, en mettant les frais d'intervention à la charge de celui qui les a provoqués.
 
-<sup>2</sup> Les poissons ainsi prélevés doivent être remis à l'eau, sauf s'il est exclu qu'ils survivent.
+<sup>2</sup> Les poissons ainsi prélevés doivent être remis à l'eau, sauf s'il est exclu qu'ils survivent. \*
 
-<sup>3</sup> Les titulaires d'un droit de pêche ne peuvent prendre eux-mêmes de telles mesures qu'avec l'autorisation du service.
+<sup>3</sup> Les titulaires d'un droit de pêche ne peuvent prendre de telles mesures qu'avec l'autorisation du service. \*
 
 ###### Art. 19 Périodes d'ouverture
 
 <sup>1</sup> L'ouverture de la pêche intervient comme il suit:
 
-- a) le premier dimanche de mars pour:
+- a) \* le premier dimanche de mars pour:
   -  le Rhône, du Léman au pont de Massaboden,
   -  les rivières de plaine,
   -  les canaux,
   -  les gouilles;
-- b) le premier dimanche de juin pour les autres eaux soumises à la régale.
+- b) \* le premier dimanche de juin pour les autres eaux soumises à la régale.
 
 <sup>2</sup> La capture des appâts est autorisée une semaine avant les dates d'ouverture mentionnées au premier alinéa.
 
@@ -225,7 +227,7 @@ ordonne:
 
 ###### Art. 21 Jours de trêve
 
-<sup>1</sup> Les mardis et vendredis sont jours de trêve pour toutes les rivières, le haut Rhône et ses affluents, ainsi que les canaux. Si ces jours coïncident avec une fête chômée en Valais, ils ne seront pas assimilés à des jours de trêve. Il en va de même pour le Vendredi Saint.
+<sup>1</sup> Les mardis et vendredis sont jours de trêve pour toutes les rivières, le haut Rhône et ses affluents, ainsi que les canaux. Si ces jours coïncident avec un jour férié officiel en Valais, ils ne seront pas assimilés à des jours de trêve. Le Vendredi Saint n'est pas considéré comme un jour de trêve. \*
 
 ###### Art. 22 Heures de pêche
 
@@ -272,21 +274,101 @@ RCV RO/GS 2008 f 284 | d 294
 | 27.11.2013 | 01.01.2014 | Art. 13 al. 3 | modifié | BO/Abl. 49/2013 |
 | 27.11.2013 | 01.01.2014 | Art. 23 al. 1, d) | modifié | BO/Abl. 49/2013 |
 | 27.11.2013 | 01.01.2014 | Art. 23 al. 1, e) | introduit | BO/Abl. 49/2013 |
+| 28.11.2018 | 01.01.2019 | Titre de l'acte législatif | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Préambule | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 1 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 1 al. 2 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 1 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 6 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 6 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 7 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 8 al. 1, d) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 8 al. 1, e) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 8 al. 1, g) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 8 al. 1, i) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 9 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 9 al. 2 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 9 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 1, a) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 1, b) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 1, c) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 2 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 4 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 5 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 6 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 10 al. 7 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 11 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 11 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 11 al. 6 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 12 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 12 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 12 al. 4 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 12 al. 5 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 16 | abrogé | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 17 | titre modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 17 al. 1 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 17 al. 2 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 18 al. 2 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 18 al. 3 | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 19 al. 1, a) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 19 al. 1, b) | modifié | RO/AGS 2018-074 |
+| 28.11.2018 | 01.01.2019 | Art. 21 al. 1 | modifié | RO/AGS 2018-074 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 19.11.2008 | 01.01.2009 | première version | RO/GS 2008 f 284 \| d 294 |
+| Titre de l'acte législatif | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Préambule | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 1 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 1 al. 2 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 1 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 6 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 6 al. 3 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 6 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 7 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 8 al. 1, d) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 8 al. 1, e) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 8 al. 1, g) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 8 al. 1, i) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 9 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 9 al. 2 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 9 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 10 al. 1 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 10 al. 1, a) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 10 al. 1, b) | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 10 al. 1, b) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 10 al. 1, c) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 10 al. 2 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 10 al. 2, a) | 27.11.2013 | 01.01.2014 | abrogé | BO/Abl. 49/2013 |
+| Art. 10 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 10 al. 4 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 10 al. 5 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 10 al. 5 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 10 al. 6 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 10 al. 6 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 10 al. 7 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 11 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 11 al. 2 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 11 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 11 al. 6 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 12 al. 4 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 12 al. 4 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 5 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 13 al. 2 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 13 al. 3 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
+| Art. 16 | 28.11.2018 | 01.01.2019 | abrogé | RO/AGS 2018-074 |
+| Art. 17 | 28.11.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-074 |
+| Art. 17 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 17 al. 2 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 18 al. 2 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 18 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 19 al. 1, a) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 19 al. 1, b) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 21 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 23 al. 1, d) | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 23 al. 1, e) | 27.11.2013 | 01.01.2014 | introduit | BO/Abl. 49/2013 |
