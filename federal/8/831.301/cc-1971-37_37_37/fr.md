@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20130101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur les prestations complémentaires
 831.301
 
 (OPC-AVS/AI)1 2
-du 15 janvier 1971 (Etat le 1er janvier 2013)
+du 15 janvier 1971 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -26,10 +26,10 @@ vu les art. 9, al. 5, 14, al. 4, et 33 de la loi du 6 octobre 2006 sur les prest
 complémentaires (LPC)4,5
 arrête:
 
-Chapitre 1 Les prestations complémentaires6
+Chapitre I Les prestations complémentaires6
 A. Le droit aux prestations complémentaires et les bases de calcul
-I. Addition des dépenses reconnues, des revenus déterminants
-et de la fortune des membres de la famille7
+I. Addition des dépenses reconnues, des revenus déterminants et de la
+fortune des membres de la famille7
 Art. 1
 
 Epoux vivant séparés
@@ -74,11 +74,10 @@ Nouvelle teneur selon le ch. II 3 de l’O du 28 sept. 2007, en vigueur depuis l
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-2 Les époux qui n’ont droit ni à une rente ni au versement d’une rente complémentai-
+2 Les époux qui n’ont droit ni à une rente ni au versement d’une rente complémen-
 
-re de l’assurance-vieillesse et survivants ne peuvent, lors de la séparation, prétendre
-l’octroi de prestations complémentaires.10
-3 ...11
+taire de l’assurance-vieillesse et survivants ne peuvent, lors de la séparation, prétendre l’octroi de prestations complémentaires.10
+3 …11
 4 Les époux sont considérés comme vivant séparés au sens des al. 1 et 2:12
 
 a.
@@ -145,8 +144,8 @@ Nouvelle teneur selon le ch. II 3 de l’O du 28 sept. 2007, en vigueur depuis l
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
 Nouvelle teneur selon le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 1238). Voir aussi la let. b des disp. fin. de cette mod. à la fin du texte.
-Introduit par le ch. I de l’O du 21 oct. 1981 (RO 1981 1696). Nouvelle teneur selon
-le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+Introduit par le ch. I de l’O du 21 oct. 1981 (RO 1981 1696). Nouvelle teneur selon le
+ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 Voir aussi la disp. trans. de cette mod. à la fin du texte.
 Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
@@ -155,7 +154,7 @@ financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 c.
 
@@ -295,7 +294,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 Art. 931
 
@@ -325,7 +324,7 @@ vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligat
 payer des cotisations prévue par la LAVS33, la valeur de la nourriture et du logement
 est égale à la moitié des taux prévus à l’art. 11 du règlement du 31 octobre 1947 sur
 l’assurance-vieillesse et survivants (RAVS)34.35
-2 ...36
+2 …36
 
 Art. 11a37
 
@@ -401,16 +400,8 @@ montant effectivement obtenu par l’assuré dans la période déterminante.
 2 Pour les invalides âgés de moins de 60 ans, le revenu de l’activité lucrative à pren-
 
 dre en compte correspond au moins:
-a.41 au montant maximum destiné à la couverture des besoins vitaux des personnes seules selon l’art. 10, al. 1, let. a, ch. 1, LPC, augmenté d’un tiers, pour
-un taux d’invalidité de 40 à moins de 50 %;
-
-39
-40
-41
-42
-
-6
-
+a.41 au montant maximum destiné à la couverture des besoins vitaux des personnes seules selon l’art. 10, al. 1, let. a, ch. 1, LPC, augmenté d’un tiers,
+pour un taux d’invalidité de 40 à moins de 50 %;
 b.
 
 au montant maximum destiné à la couverture des besoins selon la let. a, pour
@@ -418,8 +409,22 @@ un taux d’invalidité de 50 à moins de 60 %;
 
 c.
 
-aux deux tiers du montant maximum destiné à la couverture des besoins
-vitaux selon la let. a, pour un taux d’invalidité de 60 à moins de 70 %.42
+aux deux tiers du montant maximum destiné à la couverture des besoins vitaux selon la let. a, pour un taux d’invalidité de 60 à moins de 70 %.42
+
+3 L’al. 2 n’est pas applicable si:
+
+a.
+
+39
+40
+41
+42
+43
+
+6
+
+l’invalidité de personnes sans activité lucrative a été établie conformément à
+l’art. 27 du règlement du 17 janvier 1961 sur l’assurance-invalidité43, ou si
 
 Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec
 effet au 1er janv. 2008 (RO 2007 5823).
@@ -429,22 +434,15 @@ Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péré
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3877).
+RS 831.201
 
-Prestations complémentaires. O
-
-831.301
-
-3 L’al. 2 n’est pas applicable si:
-
-a.
-
-l’invalidité de personnes sans activité lucrative a été établie conformément à
-l’art. 27 du règlement du 17 janvier 1961 sur l’assurance-invalidité43, ou si
+Prestations complémentaires à l’AVS et l’AI. O
 
 b.
 
-l’invalide travaille dans un atelier au sens de l’art. 3, al. 1, let. a, de la loi
-fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir
+831.301
+
+l’invalide travaille dans un atelier au sens de l’art. 3, al. 1, let. a, de la loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir
 l’intégration des personnes invalides (LIPPI)44.45
 
 Art. 14b46
@@ -463,8 +461,7 @@ let. a, entre la 41e et la 50e année;
 
 c.
 
-aux deux tiers du montant maximum destiné à la couverture des besoins
-vitaux selon la let. a, entre la 51e et la 60e année.
+aux deux tiers du montant maximum destiné à la couverture des besoins vitaux selon la let. a, entre la 51e et la 60e année.
 
 Art. 15
 
@@ -481,36 +478,40 @@ prestations en espèces et en nature que ce dernier lui verse sont prises en com
 comme revenu d’une activité lucrative dans la mesure où l’assuré remplace un autre
 salarié.
 
-43
-44
-45
-46
-47
-48
-
-RS 831.201
-RS 831.26
-Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797). Nouvelle teneur selon le
-ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-
-7
-
-831.301
 Art. 15a49
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Anticipation de la rente
 
 En cas d’anticipation de la rente au sens de l’art. 40 LAVS50, le montant de la rente
 réduite est pris en compte comme revenu dans le calcul de la prestation complémentaire annuelle.
+
+44
+45
+46
+47
+48
+49
+50
+
+RS 831.26
+Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797). Nouvelle teneur selon le ch. I
+de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 695). Nouvelle teneur selon le ch. I
+de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+RS 831.10
+
+7
+
+831.301
 Art. 15b51
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Prise en compte de l’allocation pour impotent
 
@@ -547,34 +548,7 @@ prévoyance professionnelle vieillesse, survivants et invalidité54, une contrib
 destinée à résorber un découvert est prélevée auprès des bénéficiaires de rente, la
 rente diminuée du montant de la contribution est prise en compte en tant que revenu
 pour le calcul de la prestation complémentaire annuelle.
-
-49
-50
-51
-
-52
-53
-54
-
-8
-
-Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 695). Nouvelle teneur selon le
-ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-RS 831.10
-Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Nouvelle teneur selon le
-ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis
-le 1er janv. 2008 (RO 2007 5823).
-Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1998 2582).
-Introduit par le ch. 1 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-RS 831.40
-
-Prestations complémentaires. O
-
 Art. 1655
-
-831.301
 
 Frais d’entretien des bâtiments56
 
@@ -584,7 +558,35 @@ domicile s’applique aux frais d’entretien des bâtiments.
 2 Lorsque la législation fiscale cantonale ne prévoit pas de déduction forfaitaire,
 
 celle de l’impôt fédéral direct est déterminante.
+
+51
+
+52
+53
+54
+55
+56
+
+8
+
+Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Nouvelle teneur selon le
+ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5823).
+Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1998 2582).
+Introduit par le ch. 1 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+RS 831.40
+Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2119).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
+
+Prestations complémentaires à l’AVS et l’AI. O
+
 Art. 16a57
+
+831.301
 
 Forfait pour frais accessoires
 
@@ -619,19 +621,27 @@ ne sont pas prises en compte lors du calcul de la prestation complémentaire ann
 2 En principe, le montant du loyer est réparti à parts égales entre toutes les person-
 
 nes.
+Art. 1762
 
-55
-56
+Evaluation de la fortune
+
+1 La fortune prise en compte doit être évaluée selon les règles de la législation sur
+
+l’impôt cantonal direct du canton du domicile.
+2 et 3…63
+4 Lorsque des immeubles ne servent pas d’habitation au requérant ou à une personne
+
+comprise dans le calcul de la prestation complémentaire, ils seront pris en compte à
+la valeur vénale.
+
 57
 58
 59
 60
 61
+62
+63
 
-Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2119).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
 Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
@@ -641,24 +651,16 @@ Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 
 RS 220
 Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
+Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2119).
+Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2582).
 
 9
 
 831.301
-Art. 1762
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Evaluation de la fortune
-
-1 La fortune prise en compte doit être évaluée selon les règles de la législation sur
-
-l’impôt cantonal direct du canton du domicile.
-2 et 3...63
-4 Lorsque des immeubles ne servent pas d’habitation au requérant ou à une personne
-
-comprise dans le calcul de la prestation complémentaire, ils seront pris en compte à
-la valeur vénale.
 5 En cas de dessaisissement d’un immeuble, à titre onéreux ou gratuit, est détermi-
 
 nante la valeur vénale pour savoir s’il y a renonciation à des parts de fortune au sens
@@ -683,8 +685,14 @@ chaque année.
 réduit de la fortune au 1er janvier de l’année pour laquelle la prestation est servie.69
 4 …70
 
-62
-63
+Art. 1871
+
+Succession indivise
+
+Tant que le conjoint survivant n’a pas fait usage de son droit d’option sur la succession de son conjoint décédé avant le 1er janvier 1988, un quart de la succession est
+considéré comme fortune du conjoint survivant et les trois quarts répartis en parts
+égales entre les enfants.
+
 64
 65
 66
@@ -692,12 +700,10 @@ réduit de la fortune au 1er janvier de l’année pour laquelle la prestation e
 68
 69
 70
+71
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2119).
-Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999 (RO 1998 2582).
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 Introduit par le ch. I de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999
@@ -711,18 +717,12 @@ financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
 Abrogé par le ch. I de l’O du 26 sept. 1994, avec effet au 1er janv. 1995 (RO 1994 2174).
-
-Prestations complémentaires. O
-
-Art. 1871
+Nouvelle teneur selon le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 1238).
 
 831.301
 
-Succession indivise
-
-Tant que le conjoint survivant n’a pas fait usage de son droit d’option sur la succession de son conjoint décédé avant le 1er janvier 1988, un quart de la succession est
-considéré comme fortune du conjoint survivant et les trois quarts répartis en parts
-égales entre les enfants.
+Prestations complémentaires à l’AVS et l’AI. O
 
 III. Remboursement de frais de maladie et d’invalidité72
 Art. 1973
@@ -743,40 +743,6 @@ l’AI ou de l’assurance-accidents, le montant fixé à l’art. 14, al. 3, le
 est augmenté comme suit dans la mesure où les frais de soins et d’assistance ne sont
 pas couverts par l’allocation pour impotent et la contribution d’assistance de l’AVS
 ou de l’AI:77
-
-71
-72
-73
-74
-
-75
-
-76
-77
-
-Nouvelle teneur selon le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 1238).
-Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
-Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec
-effet au 1er janv. 2008 (RO 2007 5823).
-Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Abrogé par le ch. I 18 de
-l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008
-(RO 2007 5823).
-Introduit par le ch. I de l’O du 21 mai 2003 (RO 2003 3877). Nouvelle teneur selon le ch.
-I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le
-1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le 1er
-janv. 2012 (RO 2011 5679).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le 1er
-janv. 2012 (RO 2011 5679).
-
-11
-
-831.301
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 Nombre de personnes
 
 Degré d’impotence
@@ -796,12 +762,12 @@ moyen tous deux
 120 000 francs
 
 un conjoint
-un conjoint
 
 grave,
-moyen
 
-150 000 francs
+un conjoint
+
+moyen
 
 un seul conjoint
 
@@ -814,6 +780,38 @@ un seul conjoint
 moyen
 
 85 000 francs
+
+72
+73
+74
+
+75
+
+76
+77
+
+150 000 francs
+
+Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
+Abrogé par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec
+effet au 1er janv. 2008 (RO 2007 5823).
+Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Abrogé par le ch. I 18 de
+l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008
+(RO 2007 5823).
+Introduit par le ch. I de l’O du 21 mai 2003 (RO 2003 3877). Nouvelle teneur selon le
+ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis
+le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5679).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5679).
+
+11
+
+831.301
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 IV.78 Dispositions diverses
 Art. 2079
@@ -843,12 +841,26 @@ montant total de la prestation complémentaire en mains de l’un d’eux seulem
 chaque conjoint peut en tout temps exiger à nouveau un versement séparé.
 3 Les décisions contraires du juge civil sont réservées.
 
+Art. 22
+
+Paiement d’arriérés
+
+1 Si la demande d’une prestation complémentaire annuelle est faite dans les six mois
+
+à compter de la notification d’une décision de rente de l’AVS ou de l’AI, le droit
+prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente.84
+2 L’alinéa précédent est applicable lorsqu’une rente en cours de l’assurance-vieil-
+
+lesse et survivants ou de l’assurance-invalidité est modifiée par une décision.85
+
 78
 79
 80
 81
 82
 83
+84
+85
 
 12
 
@@ -862,22 +874,15 @@ Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 
 (RO 1996 695).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 2928).
 
-Prestations complémentaires. O
-
-Art. 22
+Prestations complémentaires à l’AVS et l’AI. O
 
 831.301
 
-Paiement d’arriérés
-
-1 Si la demande d’une prestation complémentaire annuelle est faite dans les six mois
-
-à compter de la notification d’une décision de rente de l’AVS ou de l’AI, le droit
-prend naissance le mois au cours duquel la formule de demande de rente a été déposée, mais au plus tôt dès le début du droit à la rente.84
-2 L’alinéa précédent est applicable lorsqu’une rente en cours de l’assurance-vieil-
-
-lesse et survivants ou de l’assurance-invalidité est modifiée par une décision.85
 3 Le droit à des prestations complémentaires déjà octroyées mais n’ayant pu être ver-
 
 sées au destinataire s’éteint si le paiement n’est pas requis dans le délai d’une année.
@@ -888,8 +893,7 @@ l’autorité en question peut être directement remboursée au moment du versem
 prestations complémentaires accordées rétroactivement.86
 5 Si un canton a accordé des réductions de primes dans l’assurance-maladie et qu’il
 
-alloue des prestations complémentaires avec effet rétroactif pour cette même
-période, il peut compenser le versement rétroactif avec les réductions de primes déjà
+alloue des prestations complémentaires avec effet rétroactif pour cette même période, il peut compenser le versement rétroactif avec les réductions de primes déjà
 versées.87
 Art. 22a88
 Art. 2389
@@ -904,33 +908,6 @@ servie.
 
 sens de la LPC peuvent être établis à l’aide d’une taxation fiscale, les organes cantonaux d’exécution sont autorisés à retenir, comme période de calcul, celle sur laquelle
 se fonde la dernière taxation fiscale, si aucune modification de la situation économique de l’assuré n’est intervenue entre-temps.
-
-84
-85
-86
-87
-88
-89
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
-Nouvelle teneur selon le ch. I de l’O du 27 sept. 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 2928).
-Introduit par le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990
-(RO 1989 1238).
-Introduit par le ch. II 1 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 3527).
-Introduit par le ch. I de l’O du 16 sept. 1998 (RO 1998 2582). Abrogé par le ch. I de l’O
-du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
-
-13
-
-831.301
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 3 La prestation complémentaire annuelle doit toujours être calculée compte tenu des
 rentes, pensions et autres prestations périodiques en cours (art. 11, al. 1, let. d,
 LPC).90
@@ -942,7 +919,30 @@ au cours de la période servant de base de calcul conformément à l’al. 1 ou 
 sont les revenus déterminants probables, convertis en revenu annuel, et la fortune
 existant à la date à laquelle le droit à la prestation complémentaire annuelle prend
 naissance, qui sont déterminants.
+
+86
+87
+88
+89
+90
+
+Introduit par le ch. I de l’O du 12 juin 1989, en vigueur depuis le 1er janv. 1990
+(RO 1989 1238).
+Introduit par le ch. II 1 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 3527).
+Introduit par le ch. I de l’O du 16 sept. 1998 (RO 1998 2582). Abrogé par le ch. I de l’O
+du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
+Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+
+13
+
+831.301
 Art. 24
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Obligation de renseigner
 
@@ -969,17 +969,28 @@ nouveaux et durables, convertis sur une année, ainsi que la fortune existant à
 la date à laquelle le changement intervient; on peut renoncer à adapter la
 prestation complémentaire annuelle, lorsque la modification est inférieure à
 120 francs par an;
-90
+d.96 lors d’un contrôle périodique, si l’on constate un changement des dépenses
+reconnues, des revenus déterminants et de la fortune; on pourra renoncer à
+rectifier la prestation complémentaire annuelle, lorsque la modification est
+inférieure à 120 francs par an.
+2 La nouvelle décision doit porter effet dès la date suivante:
+
+a.
+
 91
 92
 93
 94
 95
+96
 
 14
 
-Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+dans les cas prévus par l’al. 1, let. a et b, en cas de changement au sein d’une
+communauté de personnes, sans effet sur la rente, dès le début du mois qui
+suit celui au cours duquel le changement est survenu; lors d’une modification de la rente, dès le début du mois au cours duquel la nouvelle rente a pris
+naissance ou au cours duquel le droit à la rente s’éteint;
+
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 RO 1978 420).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
@@ -990,27 +1001,15 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1e
 (RO 1997 2961).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2961).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 831.301
 
-d.96 lors d’un contrôle périodique, si l’on constate un changement des dépenses
-reconnues, des revenus déterminants et de la fortune; on pourra renoncer à
-rectifier la prestation complémentaire annuelle, lorsque la modification est
-inférieure à 120 francs par an.
-2 La nouvelle décision doit porter effet dès la date suivante:
-
-a.
-
-dans les cas prévus par l’al. 1, let. a et b, en cas de changement au sein d’une
-communauté de personnes, sans effet sur la rente, dès le début du mois qui
-suit celui au cours duquel le changement est survenu; lors d’une modification de la rente, dès le début du mois au cours duquel la nouvelle rente a pris
-naissance ou au cours duquel le droit à la rente s’éteint;
-
 b.97 dans les cas prévus par l’al. 1, let. c, lors d’une augmentation de l’excédent
-des dépenses, dès le début du mois au cours duquel le changement a été
-annoncé, mais au plus tôt à partir du mois dans lequel celui-ci est survenu;
+des dépenses, dès le début du mois au cours duquel le changement a été annoncé, mais au plus tôt à partir du mois dans lequel celui-ci est survenu;
 c.98 dans les cas prévus par l’al. 1, let. c, lors d’une diminution de l’excédent des
 dépenses, au plus tard dès le début du mois qui suit celui au cours duquel la
 nouvelle décision a été rendue; la créance en restitution est réservée lorsque
@@ -1033,36 +1032,41 @@ Définition du home
 1 Est considérée comme home toute institution qui est reconnue comme telle par un
 
 canton ou qui dispose d’une autorisation cantonale d’exploiter.
-96
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
-97
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2961).
-98
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3726).
-99
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3726).
-100 Introduit par le ch. I de l’O du 16 juin 1986 (RO 1986 1204). Nouvelle teneur selon le
-ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
-101 Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797).
-102 Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-
-15
-
-831.301
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 2 Si, dans le cadre de l’octroi d’une allocation pour impotent, l’office AI considère
 
 un assuré comme personne séjournant dans un home au sens de l’art. 42ter, al. 2, de
 la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)103, il importe également de le considérer comme telle dans le cadre du droit aux prestations complémentaires.104
+
+97
+98
+99
+100
+101
+102
+103
+104
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2961).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3726).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3726).
+Introduit par le ch. I de l’O du 16 juin 1986 (RO 1986 1204). Nouvelle teneur selon le
+ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
+Introduit par le ch. I de l’O du 7 déc. 1987 (RO 1987 1797).
+Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+RS 831.20
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5679).
+
+15
+
+831.301
 Art. 26105
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Montant minimum de la prestation complémentaire annuelle
 
@@ -1081,7 +1085,7 @@ montants mensuels de la prestation complémentaire annuelle doivent être
 arrondis au franc supérieur; ils seront arrondis à 10 francs s’ils sont inférieurs à cette
 somme.
 
-2 ...108
+2 …108
 
 Art. 27109
 
@@ -1094,8 +1098,12 @@ Art. 27a110
 Litiges concernant la communication de données111
 
 L’art. 209bis RAVS112 est applicable par analogie.
-103
-104
+Art. 27b113
+
+Frais de communication et de publication de données
+
+L’art. 209ter RAVS114 est applicable par analogie.
+
 105
 106
 
@@ -1105,12 +1113,11 @@ L’art. 209bis RAVS112 est applicable par analogie.
 110
 111
 112
+113
+114
 
 16
 
-RS 831.20
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le 1er
-janv. 2012 (RO 2011 5679).
 Abrogé par le ch. II 2 de l’O du 5 avril 1978 (RO 1978 420). Nouvelle teneur selon le
 ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2961).
 Introduit par le ch. I de l’O du 26 nov. 1997 (RO 1997 2961). Abrogé par le ch. I 18 de
@@ -1127,17 +1134,15 @@ Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2908).
 RS 831.101
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2908).
+RS 831.101
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
-Art. 27b113
+Art. 27c115
 
 831.301
-
-Frais de communication et de publication de données
-
-L’art. 209ter RAVS114 est applicable par analogie.
-Art. 27c115
 
 Prestation transitoire
 
@@ -1178,31 +1183,7 @@ communiqués à l’Office fédéral des assurances sociales (office fédéral).
 2 L’Office fédéral fixe, par voie de directives, les modalités utiles, en particulier le
 
 moment déterminant et les indications nécessaires.
-
-113
-114
-115
-116
-117
-118
-
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2908).
-RS 831.101
-Introduit par le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5679).
-RS 831.20
-Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-
-17
-
-831.301
 Art. 29
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Dossiers
 
@@ -1212,6 +1193,22 @@ les conditions personnelles et économiques de l’ayant droit et sur le calcul 
 2 La réglementation de l’assurance-vieillesse et survivants relative à la conservation
 
 des dossiers est applicable par analogie.
+115
+
+Introduit par le ch. 1 de l’annexe à l’O du 16 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5679).
+116 RS 831.20
+117 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+118 Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+
+17
+
+831.301
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 3 Les cantons et communes qui, outre les prestations complémentaires, versent leurs
 
 propres prestations d’assurance ou d’aide doivent faire figurer celles-ci séparément
@@ -1220,7 +1217,8 @@ complémentaires versées indûment qui ont fait l’objet d’un ordre de resti
 d’une remise ou qui ont dû être déclarées irrécouvrables.119
 Art. 30
 
-Examen des conditions économiques des bénéficiaires d’une prestation complémentaire annuelle120
+Examen des conditions économiques des bénéficiaires d’une
+prestation complémentaire annuelle120
 
 Les services chargés de fixer et de verser les prestations complémentaires doivent
 réexaminer périodiquement, mais tous les quatre ans au moins, les conditions économiques des bénéficiaires.
@@ -1229,15 +1227,15 @@ Art. 32
 
 Frais d’administration
 
-1 ...122
+1 …122
 2 Lorsqu’un canton charge sa caisse de compensation de fixer et de verser les pres-
 
 tations complémentaires, il doit lui rembourser les frais d’administration qui en
 résultent. La réglementation relative au remboursement de ces frais doit être approuvée par l’Office fédéral des assurances sociales (office fédéral).123
 Art. 32a124
 
-Registre des prestations complémentaires sans rente
-de l’assurance-vieillesse, survivants et invalidité
+Registre des prestations complémentaires sans rente de
+l’assurance-vieillesse, survivants et invalidité
 
 La Centrale de compensation gère un registre de tous les bénéficiaires de prestations
 complémentaires qui ne touchent pas de rente de l’assurance-vieillesse et survivants,
@@ -1264,7 +1262,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 695).
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 831.301
 
@@ -1355,45 +1353,55 @@ Calcul de la part fédérale
 1 L’office fédéral fixe annuellement, pour chaque canton, la part fédérale en pour-
 
 cent. La part est arrondie selon des règles mathématiques à un chiffre après la virgule.
-2 Sont déterminants pour la fixation de la part fédérale les cas en cours pour le
+2 Sont déterminants pour la fixation de la part fédérale en pour-cent les cas en cours
 
-paiement principal du mois de décembre de l’année précédente.
-3 Les éléments de calcul des cas visés à l’al. 2 doivent être communiqués à l’office
+au mois de mai de l’année où les prestations sont dues.135
+3 Les éléments de calcul des cas visés à l’al. 2 doivent être communiqués à la Cen-
 
-fédéral dans le mois suivant le paiement principal. L’office fédéral fixe les modalités
-de l’annonce par voie de directives.
+trale de compensation jusqu’au 10 juin de l’année où les prestations sont dues.
+L’office fédéral fixe les modalités de l’annonce.136
 4 La Confédération ne participe pas, dans le cadre des prestations complémentaires,
 
 au financement du montant forfaitaire pour l’assurance obligatoire des soins visée à
 l’art. 10, al. 3, let. d, LPC.
-Art. 39a135
+Art. 39a137
 
 Revenus en rapport direct avec le séjour dans un home ou
 dans un hôpital
 
 Sont considérés comme revenus en rapport direct avec le séjour en home ou à
 l’hôpital au sens de l’art. 13, al. 2, LPC:
-a.
 
 132
-
-les contributions de l’assurance-maladie et de l’assurance-accidents aux frais
-d’hôtellerie, de soins et d’assistance dans un home ou dans un hôpital;
-
-Nouvelle teneur selon le ch. II 93 de l’O du 8 nov. 2006 (Révision totale de la procédure
-fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-133 Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-134 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-135 Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+133
+134
+135
+136
+137
 
 20
 
-Prestations complémentaires. O
+Nouvelle teneur selon le ch. II 93 de l’O du 8 nov. 2006 (Révision totale de la procédure
+fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4683).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4683).
+Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+
+Prestations complémentaires à l’AVS et l’AI. O
 
 831.301
+
+a.
+
+les contributions de l’assurance-maladie et de l’assurance-accidents aux frais
+d’hôtellerie, de soins et d’assistance dans un home ou dans un hôpital;
 
 b.
 
@@ -1407,9 +1415,9 @@ LPC.
 
 Art. 40
 
-Compte136
+Compte138
 
-1 Les cantons établissent un compte des prestations complémentaires annuelles.137
+1 Les cantons établissent un compte des prestations complémentaires annuelles.139
 2 On comptabilisera séparément:
 
 a.
@@ -1418,18 +1426,18 @@ les prestations complémentaires servies aux personnes qui y ont droit en vertu 
 
 b.
 
-les prestations complémentaires servies aux personnes qui y ont droit en vertu de l’art. 4, al. 1, let. c ou d, LPC (PC à l’AI).138
+les prestations complémentaires servies aux personnes qui y ont droit en vertu de l’art. 4, al. 1, let. c ou d, LPC (PC à l’AI).140
 
 2bis Le compte doit notamment fournir des renseignements sur les prestations versées. L’office fédéral règle les détails, par voie de directives, et peut prescrire
-l’usage de formules obligatoires.139
+l’usage de formules obligatoires.141
 3 Les cantons qui laissent aux communes le soin de fixer et de verser les prestations
 
 complémentaires contrôleront les comptes des communes et en établiront un résumé
 à l’intention de l’office fédéral conformément à ses instructions.
 4 Le compte porte sur l’année civile; il doit être présenté à l’office fédéral d’ici au
-31 décembre de l’année courante.140
+31 décembre de l’année courante.142
 
-Art. 40a141
+Art. 40a143
 
 Fixation
 
@@ -1443,12 +1451,12 @@ Versement et avances
 
 après avoir reçu le compte.
 
-136
-137
 138
 139
 140
 141
+142
+143
 
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
@@ -1469,17 +1477,18 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-2 L’office fédéral accorde aux cantons, pour l’année en cours, des avances trimes-
+2 Il accorde aux cantons, pour l’année en cours, une avance chaque trimestre. La
 
-trielles dont le montant n’excède pas, en règle générale 80 % des subventions probables.142
-Art. 42143
+somme des avances n’excède pas, en règle générale, 80 % des subventions annuelles
+probables pour le canton.144
+Art. 42145
 
 Restitution
 
 Les subventions versées à tort doivent être restituées conformément à l’art. 28 de la
-loi du 5 octobre 1990 sur les subventions144.
+loi du 5 octobre 1990 sur les subventions146.
 
-II.145 Aux frais administratifs
+II.147 Aux frais administratifs
 Art. 42a
 
 Montant des forfaits par cas
@@ -1506,9 +1515,9 @@ Art. 42b
 Détermination du nombre de cas
 
 1 L’office fédéral détermine, pour chaque canton, le nombre de cas.
-2 Sont déterminants les cas en cours pour le paiement principal du mois de décembre
+2 Sont déterminants les cas en cours au mois de mai de l’année où les prestations
 
-de l’année précédente.
+sont dues.148
 3 Chaque cas de calcul séparé est considéré comme un cas.
 
 Art. 42c
@@ -1516,59 +1525,66 @@ Art. 42c
 Fixation et versement
 
 1 L’office fédéral fixe les montants.
-2 Le versement est effectué, au cours de l’année où les prestations sont dues, en trois
+2 Il accorde aux cantons, pour l’année en cours, une avance chaque trimestre. La
 
-tranches, au 31 mai, au 15 août et au 15 novembre.
-3 La moitié de la subvention fédérale est versée avec la première tranche, puis res-
-
-pectivement un quart avec chacune des tranches restantes.
-
-142
-
-Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-143 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-144 RS 616.1
-145 Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+somme des avances n’excède pas, en règle générale, 80 % des subventions annuelles
+probables pour le canton. Leur calcul se base sur le nombre de cas de l’année précédente.149
+144
+145
+146
+147
+148
+149
 
 22
 
-Prestations complémentaires. O
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4683).
+Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+RS 616.1
+Introduit par le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4683).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4683).
 
-Art. 42d
+Prestations complémentaires à l’AVS et l’AI. O
 
 831.301
+
+3 Le versement du solde est effectué jusqu’à la mi-décembre de l’année où les pres-
+
+tations sont dues.150
+Art. 42d
 
 Restitution
 
 Pour la restitution, l’art. 42 est applicable par analogie.
 
 Chapitre II Les prestations des institutions d’utilité publique
-I. Subventions de l’assurance-vieillesse, survivants et invalidité146
+I. Subventions de l’assurance-vieillesse, survivants et invalidité151
 Art. 43
 
 Fixation et versement
 
 1 L’office fédéral fixe le montant des subventions annuelles dans les limites de
 
-l’art. 10, al. 1, LPC147 et en verse la moitié au début de janvier et le reste au plus tard
+l’art. 10, al. 1, LPC152 et en verse la moitié au début de janvier et le reste au plus tard
 en juillet à la fondation Pro Senectute, à l’association Pro Infirmis et à la fondation
 Pro Juventute.
 2 Les institutions d’utilité publique géreront séparément les subventions reçues. Elles
 
 établiront annuellement un budget pour l’utilisation des subventions fédérales et
 tiendront une comptabilité séparée des subventions et des prestations financées par
-celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.148
+celles-ci. D’éventuels intérêts seront affectés aux mêmes buts que les subventions.153
 3 Les subventions peuvent être utilisées jusqu’à concurrence de 10 % pour couvrir
 les frais d’application dont l’existence est prouvée, à condition que ces frais ne
 soient pas déjà couverts par un contrat de prestations passé avec l’AVS ou l’AI. Pour
 celles qui dépassent le montant de 2 millions de francs, le taux maximum est de 5 %.
-Sont réputés frais d’application les salaires et les charges sociales, les frais de
-locaux, de secrétariat et de transport. L’office fédéral peut déterminer les frais à
-prendre en considération et autoriser une participation aux frais plus élevée lorsque
-les preuves correspondantes sont apportées.149
+Sont réputés frais d’application les salaires et les charges sociales, les frais de locaux, de secrétariat et de transport. L’office fédéral peut déterminer les frais à prendre en considération et autoriser une participation aux frais plus élevée lorsque les
+preuves correspondantes sont apportées.154
 4 L’art. 42 est applicable par analogie.
 
 Art. 44
@@ -1577,32 +1593,25 @@ Répartition
 
 1 Sur le montant de la subvention allouée à la fondation Pro Senectute, conformé-
 
-ment à l’art. 10, al. 1, LPC150, cinq sixièmes sont attribués aux organes cantonaux.
-L’affectation du solde est décidée par le comité de direction après entente avec
-l’office fédéral.151
-2 La
+ment à l’art. 10, al. 1, LPC155, cinq sixièmes sont attribués aux organes cantonaux.
 
-subvention allouée à l’association Pro Infirmis est destinée, pour les trois
-quarts, aux organes que cette institution a désignés dans les cantons et pour un quart
-au secrétariat général.
-
-146
-147
-148
-149
 150
 151
+152
+153
+154
+155
 
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4683).
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
-Actuellement " art. 17 al. 1 LPC".
+Actuellement: art. 17 al. 1 LPC.
 Nouvelle teneur selon le ch. V de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973
 (RO 1972 2560).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5637).
-Actuellement " art. 17 al. 1 LPC".
-Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1204).
+Actuellement: art. 17 al. 1 LPC.
 
 23
 
@@ -1610,10 +1619,18 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1e
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+L’affectation du solde est décidée par le comité de direction après entente avec
+l’office fédéral.156
+2 La
+
+subvention allouée à l’association Pro Infirmis est destinée, pour les trois
+quarts, aux organes que cette institution a désignés dans les cantons et pour un quart
+au secrétariat général.
+
 3 La subvention allouée à la fondation Pro Juventute est destinée à être utilisée pour
 
 un quart dans les cantons; les trois autres quarts sont à la disposition du secrétariat
-général.152
+général.157
 4 Les fonds mis à la disposition des organes centraux des institutions d’utilité publi-
 
 que, s’ils ne sont pas destinés à des prestations particulières, seront attribués à leurs
@@ -1627,16 +1644,16 @@ Art. 45
 
 Champ d’activité des institutions
 
-Les prestations, au sens de l’art. 18 LPC, sont accordées:153
-a.154 par la fondation Pro Senectute aux hommes de plus de 65 ans et aux femmes
+Les prestations, au sens de l’art. 18 LPC, sont accordées:158
+a.159 par la fondation Pro Senectute aux hommes de plus de 65 ans et aux femmes
 de plus de 64 ans;
 b.
 
 par l’association Pro Infirmis aux invalides qui ne font pas partie de la catégorie de personnes définie sous let. a;
 
-c.155 par la fondation Pro Juventute aux veuves âgées de moins de 64 ans et aux
+c.160 par la fondation Pro Juventute aux veuves âgées de moins de 64 ans et aux
 orphelins, si ces personnes ne sont pas invalides.
-Art. 46156
+Art. 46161
 
 Prestations à des invalides dans le besoin
 
@@ -1644,15 +1661,17 @@ Des prestations en espèce peuvent aussi être versées aux invalides dans le be
 ne reçoivent aucune rente ou allocation pour impotent de l’assurance-invalidité et
 qui bénéficieront vraisemblablement d’une prestation de cette assurance ou auxquels, en raison d’une réadaptation ou d’une diminution du taux d’invalidité, une
 telle prestation ne peut plus être accordée.
-
-152
-153
-154
-155
 156
+157
+158
+159
+160
+161
 
 24
 
+Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
+(RO 1986 1204).
 Nouvelle teneur selon le ch. II 2 de l’O du 5 avril 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
@@ -1664,7 +1683,7 @@ financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3877).
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 Art. 47
 
@@ -1676,17 +1695,17 @@ Dispositions générales sur l’octroi des prestations
 
 fournir aux organes des institutions d’utilité publique les renseignements nécessaires
 à l’examen de sa situation. Les institutions d’utilité publique vérifient la véracité des
-renseignements fournis. La décision sera communiquée par écrit au requérant.157
+renseignements fournis. La décision sera communiquée par écrit au requérant.162
 2 Les prestations en espèces seront versées par la poste, par une banque ou en mains
 
-propres contre quittance.158
+propres contre quittance.163
 Art. 48
 
 Directives
 
 Les directives de la fondation Pro Senectute, de l’association Pro Infirmis et de la
 fondation Pro Juventute doivent contenir des dispositions concernant:
-a.159 la répartition des subventions entre les organes dans les cantons;
+a.164 la répartition des subventions entre les organes dans les cantons;
 b.
 
 les conditions qui doivent être remplies pour bénéficier des prestations;
@@ -1711,7 +1730,7 @@ g.
 
 la restitution des prestations touchées indûment;
 
-h.160 la compétence de l’organe central de donner aux organes, dans les cantons,
+h.165 la compétence de l’organe central de donner aux organes, dans les cantons,
 des instructions sur l’application des directives en général et dans des cas
 particuliers.
 
@@ -1727,12 +1746,12 @@ sujet un rapport particulier.
 2 Les institutions d’utilité publique feront contrôler périodiquement l’emploi des
 
 fonds par leurs organes dans les cantons. Les rapports de contrôle seront adressés
-aux organes centraux des institutions d’utilité publique et à l’office fédéral.161
-157
-158
-159
-160
-161
+aux organes centraux des institutions d’utilité publique et à l’office fédéral.166
+162
+163
+164
+165
+166
 
 Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1204).
@@ -1787,28 +1806,28 @@ Entre les services des cantons
 d’entre eux, de prestations complémentaires annuelles à double. La subvention
 fédérale n’est accordée que pour une seule prestation complémentaire durant la
 même période. L’office fédéral peut en outre exiger des cantons qu’ils prennent des
-mesures pour déceler et éviter des versements à double.162
-2 …163
+mesures pour déceler et éviter des versements à double.167
+2 …168
 
 Art. 53
 
 Entre les services des cantons et les institutions d’utilité publique
 
-1 et 2 …164
+1 et 2 …169
 3 Les cantons peuvent passer des accords avec les institutions d’utilité publique en
 
 vue de coordonner l’activité de ces dernières à celle de leurs propres services chargés de l’octroi des prestations complémentaires.
 
-162
+167
 
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-163 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
-164 Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+168 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
+169 Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
 
 26
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 Art. 54
 
@@ -1816,23 +1835,23 @@ Art. 54
 
 Entre les caisses de compensation et les autres organes
 
-1 …165
+1 …170
 2 L’office fédéral peut exiger que les caisses de compensation annoncent aux orga-
 
 nes d’exécution, au fur et à mesure, les modifications du droit à la rente de personnes qu’elles savent bénéficiaires de prestations complémentaires.
-Art. 54a166
+Art. 54a171
 
 Coordination avec la réduction des primes dans l’assurance-maladie
 
 1 Les cantons ne peuvent pas reporter au décompte relatif aux prestations complé-
 
 mentaires les montants forfaitaires annuels pour l’assurance obligatoire des soins
-visés à l’art. 10, al. 3, let. d, LPC.167
-2 …168
+visés à l’art. 10, al. 3, let. d, LPC.172
+2 …173
 3 Le Département fédéral de l’intérieur fixe les montants forfaitaires annuels pour
 
 l’assurance obligatoire des soins, visées à l’art. 10, al. 3, let. d, LPC, au plus tard à
-fin octobre pour l’année suivante.169
+fin octobre pour l’année suivante.174
 4 En cas de changement de domicile du bénéficiaire de prestations complémentaires,
 
 le canton compétent pour verser la prestation complémentaire – montant forfaitaire
@@ -1848,21 +1867,21 @@ le nouveau canton de domicile, à compter du début du droit à la prestation
 complémentaire mensuelle.
 
 5 L’organe cantonal d’exécution communique au service désigné à l’art. 106b, al. 1,
-de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)170 les données
+de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)175 les données
 dont celui-ci a besoin dans le cadre de la procédure d’annonce avec les assureurs.
 Les données qui ne sont pas nécessaires pour cette procédure d’annonce, comme les
 particularités du calcul de la prestation complémentaire annuelle, ne peuvent pas être
-communiquées.171
-6 Les art. 106b à 106e OAMal s’appliquent par analogie.172
+communiquées.176
+6 Les art. 106b à 106e OAMal s’appliquent par analogie.177
 
-165
-166
-167
-168
-169
 170
 171
 172
+173
+174
+175
+176
+177
 
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3726).
 Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1er janv. 1998
@@ -1886,31 +1905,31 @@ Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv.
 Assurance-vieillesse et survivants, assurance-invalidité
 
 II. Surveillance de la Confédération
-Art. 55173
+Art. 55178
 
 Office fédéral des assurances sociales
 
 La surveillance prévue à l’art. 28 LPC est exercée par l’office fédéral qui veille à
-l’application uniforme des prescriptions légales;174 il peut, à cet effet, et sous réserve
+l’application uniforme des prescriptions légales;179 il peut, à cet effet, et sous réserve
 de la jurisprudence, donner aux organes d’exécution des instructions sur l’application des dispositions en général et dans des cas d’espèce.
-Art. 56175
+Art. 56180
 Art. 57
 
 Approbation de prescriptions
 
 1 Les dispositions cantonales d’exécution visées à l’art. 29, al. 1, LPC doivent être
 
-remises à la Chancellerie fédérale pour approbation.176
+remises à la Chancellerie fédérale pour approbation.181
 2 Les institutions d’utilité publique soumettront leurs directives à l’approbation de
 
-l’office fédéral.177
+l’office fédéral.182
 3 Toutes autres prescriptions relatives aux prestations complémentaires, notamment
 
 des instructions et directives, ainsi que des accords au sens de l’art. 53, al. 3, seront
 portés à la connaissance de l’office fédéral.
 
 Chapitre IV Dispositions transitoires et finales
-Art. 58178
+Art. 58183
 
 Dispositions transitoires
 
@@ -1922,12 +1941,12 @@ paiement principal pour le mois de décembre 2008.
 pour l’année 2008, ce sont les cas en cours du paiement principal pour le mois de
 décembre 2008 qui sont déterminants.
 
-173
-174
-175
-176
-177
 178
+179
+180
+181
+182
+183
 
 28
 
@@ -1943,7 +1962,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 1986, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I 18 de l’O du 7 nov. 2007 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
 
-Prestations complémentaires. O
+Prestations complémentaires à l’AVS et l’AI. O
 
 Art. 59
 
@@ -1953,23 +1972,23 @@ Entrée en vigueur et exécution
 
 1 La présente ordonnance prend effet le 1er janvier 1971. L’ordonnance du 6 décem-
 
-bre 1965 relative à la loi fédérale sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité179 est abrogée à la même date.
+bre 1965 relative à la loi fédérale sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité184 est abrogée à la même date.
 2 Le département est chargé de l’exécution.
 
-Dispositions finales de la modification du 12 juin 1989180
+Dispositions finales de la modification du 12 juin 1989185
 a. Mise en œuvre du nouvel art. 17a (Dessaisissement de fortune)
 1 Si la renonciation à des parts de fortune est antérieure à l’entrée en vigueur de
 
 l’art. 17a, les parts de fortune seront soumises à la réduction annuelle dès le 1er janvier 1990 au plus tôt.
-2 …181
+2 …186
 
-b. …182
+b. …187
 
-Disposition finale de la modification du 29 novembre 1995183
-En présence d’une rente de vieillesse en cours pour couple versée en vertu des dispositions transitoires de la dixième révision de l’AVS184, chaque époux a droit à des
+Disposition finale de la modification du 29 novembre 1995188
+En présence d’une rente de vieillesse en cours pour couple versée en vertu des dispositions transitoires de la dixième révision de l’AVS189, chaque époux a droit à des
 prestations complémentaires s’il vit séparé de son conjoint.
 
-Dispositions finales de la modification du 26 novembre 1997185
+Dispositions finales de la modification du 26 novembre 1997190
 a. Modification de l’art. 1a OPC
 1 La prestation complémentaire annuelle revenant à des couples ayant droit à une
 
@@ -1978,13 +1997,13 @@ en vigueur – versée mensuellement lors du mois précédant l’entrée en vig
 3e révision PC sera, à partir de l’entrée en vigueur de la 3e révision PC, calculée
 selon le nouveau droit.
 
-179
-180
-181
-182
-183
 184
 185
+186
+187
+188
+189
+190
 
 [RO 1965 1057, 1969 81 ch. II let. B ch. 6, 1969 135 ch. V let. a]
 RO 1989 1238
@@ -2006,9 +2025,9 @@ Assurance-vieillesse et survivants, assurance-invalidité
 n’est pas applicable au conjoint. En lieu et place, la prestation complémentaire
 annuelle dudit conjoint est soumise aux limites prévues par l’art. 3a, al. 2, LPC.
 
-b. …186
+b. …191
 
-Dispositions finales de la modification du 28 septembre 2007187
+Dispositions finales de la modification du 28 septembre 2007192
 1 La prestation complémentaire annuelle de l’enfant qui ouvre droit à une rente pour
 
 enfant de l’AI et qui, au 31 décembre 2007, fait ménage commun avec le parent
@@ -2024,18 +2043,17 @@ l’enfant ne fait plus ménage commun avec le parent concerné;
 
 b.
 
-les parents séparés reprennent la vie commune, ou le parent divorcé avec
-lequel l’enfant fait ménage commun se remarie.
+les parents séparés reprennent la vie commune, ou le parent divorcé avec lequel l’enfant fait ménage commun se remarie.
 
 3 Le canton qui, jusqu’au 31 décembre 2007, versait la prestation complémentaire au
 parent ayant perdu son droit aux prestations en raison de la 5e révision de l’AI a la
 compétence de fixer et de verser la prestation. Les règles générales de compétence
 sont applicables en cas de changement du canton de domicile.
 
-186
+191
 
 Abrogée par le ch. IV 46 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-187 RO 2007 6037
+192 RO 2007 6037
 
 30
