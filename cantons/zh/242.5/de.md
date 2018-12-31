@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.5"
 title: "Beschluss des Kantonsrates über die Notariatskreise und den Sitz der Notariate"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/124648/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/124656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22373"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Dübendorf
 Eglisau
 Elgg4, 7
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 Politische Gemeinden/Stadtquartiere:
 Aeugst a. A., Affoltern a. A., Hausen a. A.,
@@ -93,16 +93,16 @@ Aesch, Birmensdorf, Bonstetten, Schlieren, Stallikon, Uitikon, Urdorf, Wettswil
 a. A.
 Stäfa
 Hombrechtikon, Stäfa
-Stammheim
-Oberstammheim, Truttikon, Unterstammheim, Waltalingen
+Stammheim9
+Stammheim, Truttikon
 Thalwil
 Adliswil, Kilchberg, Langnau a. A., Rüschlikon, Thalwil
 Turbenthal
 Turbenthal, Wila, Wildberg, Zell
 Uster
 Egg, Greifensee, Maur, Mönchaltorf, Uster
-Wädenswil
-Hütten, Richterswil, Schönenberg, Wädenswil
+Wädenswil10
+Richterswil, Wädenswil
 Wald
 Dürnten, Fischenthal, Rüti, Wald
 Wallisellen
@@ -116,13 +116,12 @@ und Seen, sowie Altikon, Dinhard, Ellikon a. d. Th., Rickenbach, Wiesendangen
 Wülflingen-Winterthur
 Winterthur, Quartiere Wülflingen, Veltheim und Töss, sowie Brütten, Dägerlen,
 Dättlikon, Hettlingen, Neftenbach, Pfungen, Seuzach
-Zürich (Altstadt)
-Zürich, Stadtkreis 1
 
 2
 
 Notariatskreise und Sitz der Notariate
 
+Zürich (Altstadt)
 Altstetten-Zürich
 Aussersihl-Zürich
 Enge-Zürich
@@ -137,6 +136,7 @@ Wiedikon-Zürich
 
 242.5
 
+Zürich, Stadtkreis 1
 Zürich, Stadtkreis 9
 Zürich, Stadtkreise 4 und 5
 Zürich, Stadtkreis 2
@@ -151,12 +151,13 @@ Zürich, Stadtkreis 3
 
 II. 1 Das Notariat hat seinen Sitz in jener Gemeinde, nach der es
 benannt wird.
-2 Der Sitz des Notariates Stammheim befindet sich in Oberstammheim.
+2 . . .9
 3 Der Sitz der Notariate in den Städten Zürich und Winterthur wird
 durch das Obergericht bestimmt.
 III. Dieser Beschluss tritt mit dem Notariatsgesetz vom 9. Juni
 1985 in Kraft2.
 IV. Veröffentlichung in der Gesetzessammlung.
+
 1
 
 OS 50, 531.
@@ -167,11 +168,25 @@ Kraft seit 1. Januar 2014.
 5 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 6 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
 Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-7 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-8 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
-Horgen auf 1. Januar 2018 aus der Liste entfernt.
 2
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 3
+
+242.5
+
+7
+
+Notariatskreise und Sitz der Notariate
+
+Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+8 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
+Horgen auf 1. Januar 2018 aus der Liste entfernt.
+9 Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden
+nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
+2019 aus der Liste entfernt und durch die Gemeinde Stammheim ersetzt.
+10 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
+mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+
+4
