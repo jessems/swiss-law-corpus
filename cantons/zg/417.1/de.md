@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.1"
 title: "Sportgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/113389/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/113393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20950"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 417.1
 
 Sportgesetz
-Vom 29. August 2002 (Stand 1. Januar 2018)
+Vom 29. August 2002 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1) und in Ausführung der
@@ -156,14 +156,14 @@ bänden, Vereinen und Institutionen.
 Änderung bisherigen Rechts
 1
 Das Schulgesetz vom 27. September 19902) wird wie folgt geändert:3)
+
 1)
 
 2)
 3)
 
-Delegation an die Direktion für Bildung und Kultur für die Wahl der Sportkommission
-(§ 12 Abs. 1 Ziff. 2 Bst. a der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3).
+Delegation an die Gesundheitsdirektion für die Wahl der Sportkommission (§ 12 Abs. 1
+Ziff. 4 Bst. d der Delegationsverordnung [DelV] vom 28. November 2017, BGS 153.3).
 GS 23, 693 (BGS 412.11)
 Die Änderung wurde im entsprechenden Erlass publiziert.
 
@@ -186,17 +186,20 @@ Beschluss
 02.06.2005
 02.06.2005
 28.11.2017
+18.12.2018
 
 Inkrafttreten
 01.01.2003
 01.08.2006
 01.08.2006
 01.01.2018
+01.01.2019
 
 Element
 Erlass
 § 4 Abs. 2
 § 4 Abs. 3
+§ 11 Abs. 1
 § 11 Abs. 1
 
 Änderung
@@ -204,12 +207,14 @@ Erstfassung
 geändert
 aufgehoben
 geändert
+geändert
 
 GS Fundstelle
 GS 27, 547
 GS 28, 415
 GS 28, 415
 GS 2017/075
+GS 2018/065
 
 5
 
@@ -221,6 +226,7 @@ Erlass
 § 4 Abs. 2
 § 4 Abs. 3
 § 11 Abs. 1
+§ 11 Abs. 1
 
 6
 
@@ -229,17 +235,20 @@ Beschluss
 02.06.2005
 02.06.2005
 28.11.2017
+18.12.2018
 
 Inkrafttreten
 01.01.2003
 01.08.2006
 01.08.2006
 01.01.2018
+01.01.2019
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
+geändert
 geändert
 
 GS Fundstelle
@@ -247,3 +256,4 @@ GS 27, 547
 GS 28, 415
 GS 28, 415
 GS 2017/075
+GS 2018/065
