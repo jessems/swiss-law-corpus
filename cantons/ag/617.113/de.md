@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "617.113"
-title: "Verordnung über den Finanzhaushalt der Gemeinden und Gemeindeverbände"
+title: "Verordnung über den Finanzhaushalt der Gemeinden, Gemeindeverbände und Gemeindeanstalten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6381/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/6382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1695"
 format: "pdf"
 ---
@@ -12,18 +12,19 @@ format: "pdf"
 617.113
 
 Verordnung
-über den Finanzhaushalt der Gemeinden und
-Gemeindeverbände (Finanzverordnung, FiV)
-Vom 19. September 2012 (Stand 1. Januar 2016)
+über den Finanzhaushalt der Gemeinden,
+Gemeindeverbände und Gemeindeanstalten *
+(Finanzverordnung, FiV)
+Vom 19. September 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 94e und 118 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1) und § 19 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 2),
+gestützt auf die §§ 94e und 118 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978 1) und § 19 des Gesetzes über die Ortsbürgergemeinden (Ortsbürgergemeindegesetz, OBGG) vom 19. Dezember 1978 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
-Diese Verordnung gilt für die Einwohner- und Ortsbürgergemeinden sowie sinngemäss für Gemeindeverbände.
+Diese Verordnung gilt für die Einwohner- und Ortsbürgergemeinden sowie sinngemäss für Gemeindeverbände und selbstständige öffentlich-rechtliche Gemeindeanstalten. *
 1
 
 § 2
@@ -46,7 +47,6 @@ AGS 2013/7-3
 1
 
 617.113
-
 § 3
 Grundstücke des Finanz- und Verwaltungsvermögens
 Zum Finanzvermögen gehören
@@ -131,7 +131,8 @@ Fr. 100'000.–
 2
 Die Wesentlichkeitsgrenze für Rückstellungen beträgt die Hälfte der für die Gemeinden jeweils geltenden Aktivierungsgrenze.
 3
-Für Gemeindeverbände sind die kumulierten Einwohnerzahlen der beteiligten Gemeinden massgebend.
+Für Gemeindeverbände und interkommunale selbstständige öffentlich-rechtliche
+Gemeindeanstalten sind die kumulierten Einwohnerzahlen der beteiligten Gemeinden massgebend. *
 1
 
 § 6
@@ -166,22 +167,23 @@ die Entwicklung der Kennzahlen der Nettoschuld I je Einwohner, des Eigenkapitald
 Bewertungsgrundsätze des Finanzvermögens
 Der Verkehrswert von Liegenschaften wird mit dem Ertragswert ermittelt. Der
 Ertragswert entspricht dem Jahres-Soll-Mietertrag der Liegenschaft exklusive Nebenkosten, multipliziert mit einem Kapitalisierungszinssatz. Der Kapitalisierungszinssatz wird durch das DVI festgelegt,
-2
-Für unüberbaute Grundstücke innerhalb des Baugebiets gilt der durchschnittliche
-Basispreis je m², der in der Gemeinde in den vergangenen 24 Monaten vor dem
-Bilanzstichtag gehandelt wurde, multipliziert mit einem Faktor zwischen 0,8 und
-1,2. Der Faktor wird für jedes Grundstück aufgrund der Lage und der Überbaubarkeit festgelegt,
 1
 
 3
 
 617.113
-3
+2
 
+Für unüberbaute Grundstücke innerhalb des Baugebiets gilt der durchschnittliche
+Basispreis je m², der in der Gemeinde in den vergangenen 24 Monaten vor dem
+Bilanzstichtag gehandelt wurde, multipliziert mit einem Faktor zwischen 0,8 und
+1,2. Der Faktor wird für jedes Grundstück aufgrund der Lage und der Überbaubarkeit festgelegt,
+3
 Der Verkehrswert von im Baurecht genutzten Grundstücken ergibt sich aus dem
 Basiswert, der im entsprechenden Baurechtsvertrag festgelegt ist,
 4
-Grundstücke in der Landwirtschaftszone sind nach den Bewertungskriterien und ansätzen zu bewerten, welche die Landwirtschaft Aargau des DFR periodisch ermittelt,
+Grundstücke in der Landwirtschaftszone sind nach den Bewertungskriterien und
+-ansätzen zu bewerten, welche die Landwirtschaft Aargau des DFR periodisch ermittelt,
 5
 Grundstücke innerhalb und ausserhalb des Baugebiets, die sich wegen ihrer geringen Grösse, ihrer Beschaffenheit oder ihrer Lage nicht wirtschaftlich nutzen lassen,
 werden mit einem Franken bewertet.
@@ -191,26 +193,21 @@ ein Grundstück eine plausible externe Verkehrswertschätzung vor, kann er diese
 Wert in die Bilanz übernehmen.
 7
 Bei Vorliegen ausserordentlicher Verhältnisse in einer Gemeinde erfolgt eine spezifische Bewertung mit Zustimmung des DVI.
-§ 9
-Mindestkapitalisierung
-Das Eigenkapital muss mindestens 30 % des Aufwands des vorangehenden Rechnungsjahres betragen.
-2
-Das relevante Eigenkapital setzt sich zusammen aus der Aufwertungs- und Neubewertungsreserve sowie dem Bilanzüberschuss beziehungsweise -fehlbetrag.
-3
-Als Aufwand gilt der operative Aufwand der Gemeinde ohne Spezialfinanzierungen.
-1
+§ 9*
+
+…
 
 § 10
 Bilanz
-1
 In der Bilanz werden die Aktiven und Passiven einander gegenübergestellt.
 2
 Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
 3
 Die Passiven werden in Fremd- und Eigenkapital gegliedert.
+1
+
 § 11
 Erfolgsausweis
-1
 Der Erfolgsausweis wird wie folgt gegliedert:
 a)
 operatives Ergebnis bestehend aus betrieblicher Tätigkeit und Finanzierung,
@@ -221,6 +218,8 @@ Gesamtergebnis.
 2
 Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner Art und
 Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören.
+1
+
 § 12
 Investitionsrechnung
 1
@@ -240,6 +239,7 @@ Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), aus Inv
 
 § 14
 Anhang
+1
 Der Anhang zur Jahresrechnung
 a)
 enthält den Eigenkapitalnachweis,
@@ -255,18 +255,18 @@ f)
 enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und
 Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung
 sind.
-
-1
-
+2
+Im Anhang ist ein Vermerk anzubringen, wenn eines der in Absatz 1 genannten
+Elemente aufgrund fehlender Geschäftsfälle nicht vorhanden ist. *
 § 15
 Rechnung
+1
 Die Rechnungen sind bis 15. März dem Gemeinderat abgeschlossen zu übergeben.
 Bis spätestens 15. April sind die Rechnungen der Finanzkommission zur Prüfung zu
 unterbreiten.
 2
-Die Finanzkommission prüft die Rechnungen und erstattet dem Gemeinderat zuhanden des für die Genehmigung zuständigen Organs rechtzeitig schriftlichen Bericht über das Ergebnis ihrer Feststellungen. Sie bereinigt vorgängig Fragen formeller und materieller Art mit der Verwaltung und dem Gemeinderat.
-1
-
+Die Finanzkommission erstattet dem Gemeinderat zuhanden des für die Genehmigung der Rechnung zuständigen Organs rechtzeitig schriftlichen Bericht. Sie bereinigt vorgängig Fragen formeller und materieller Art mit der Verwaltung und dem
+Gemeinderat. *
 § 16
 Externe Bilanzprüfung
 1
@@ -389,7 +389,7 @@ sind in der Anlagebuchhaltung auszuweisen.
 617.113
 § 23
 Aufbewahrung
-Die Unterlagen und Akten der Rechnungsführung wie Rechungsbelege, Geldbelege, Kontrollen, Bücher, Listen und Journale sind ab Abschluss des Genehmigungsverfahrens mindestens zehn Jahre lang aufzubewahren.
+Die Unterlagen und Akten der Rechnungsführung wie Rechnungsbelege, Geldbelege, Kontrollen, Bücher, Listen und Journale sind ab Abschluss des Genehmigungsverfahrens mindestens zehn Jahre lang aufzubewahren. *
 2
 Die elektronische Aufbewahrung ist möglich, wenn die Lesbarkeit der Daten während zehn Jahren gewährleistet ist.
 3
@@ -414,7 +414,7 @@ Zusatzdaten je Objekt, wie etwa Inventar- und Stammdaten.
 Ausgehend von den Werten der Anlagegüter werden Abschreibungen berechnet,
 die als Aufwand in die Erfolgsrechnung einfliessen.
 
-6. Statistik
+6. Statistik und Meldepflichten *
 § 26
 Finanzkennzahlen
 1
@@ -426,8 +426,7 @@ b)
 Nettoverschuldungsquotient,
 c)
 Zinsbelastungsanteil,
-d)
-Eigenkapitaldeckungsgrad,
+d) * …
 e)
 Selbstfinanzierungsanteil,
 f)
@@ -450,6 +449,62 @@ für die Kantone und Gemeinden HRM2
 Die Datensätze zum Budget sind bis 31. Dezember vor dem entsprechenden Rechnungsjahr an das DVI zu übermitteln.
 2
 Die Datensätze zum Rechnungsabschluss sind bis 20. März nach Ablauf des Rechnungsjahres dem DVI zu übermitteln.
+1
+
+§ 27a * Übermittlung von Prüfberichten
+1
+Die Gemeinden übermitteln dem DVI zusammen mit den Unterlagen zur Jahresrechnung die Prüfberichte folgender Stellen in elektronischer Form:
+a)
+Eidgenössische Steuerverwaltung (Prüfberichte der Mehrwertsteuerrevisionen),
+b)
+Kantonale Sozialversicherungsanstalt (Prüfberichte der Arbeitgeberkontrollen),
+c)
+Schweizerische Unfallversicherung (Prüfberichte der Arbeitgeberkontrollen),
+d)
+Kantonales Steueramt (Prüfbericht über den Steuerbezug).
+
+6bis. Spezielle Bestimmungen *
+§ 27b * Branchenorganisationen
+1
+Branchenspezifische Rechnungslegungsvorschriften gemäss § 95a Abs. 2 lit. a des
+Gesetzes sind:
+a)
+im Bereich des Alters-, Kranken- und Pflegeheims das Handbuch Anlagebuchhaltung der Koordinationsgruppe Langzeitpflege Schweiz (KGL) und das
+Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegheime,
+b)
+im Bereich der Elektrizitätsversorgung das Handbuch für das betriebliche
+Rechnungswesen des Verbands Schweizerischer Elektrizitätsunternehmen
+(VSE).
+2
+Die angewendeten branchenspezifischen Rechnungslegungsvorschriften sind im
+Anhang offen zu legen.
+§ 27c * Rechnungsprüfung durch das DVI
+1
+Das DVI prüft die Rechnungen der Gemeinden, Gemeindeverbände und selbstständigen öffentlich-rechtlichen Gemeindeanstalten auf Basis der Statistikdaten und
+der Prüfberichte.
+2
+Es besucht die Gemeinden bei Bedarf oder in einem Mehrjahresturnus und prüft
+den Finanzhaushalt auf seine recht- und ordnungsmässige Führung.
+3
+Es erstellt auf Basis der Rechnungsabschlüsse, des Budgets und der Aufgaben- und
+Finanzplanung ein System zur Früherkennung von Fehlentwicklungen bei den Finanzhaushalten der Einwohnergemeinden.
+
+9
+
+617.113
+§ 27d * Pflicht zur Konsolidierung
+Gemeindeverbände, selbstständige öffentlich-rechtliche Gemeindeanstalten und
+privatrechtliche Organisationen sind zu konsolidieren, wenn
+a)
+sie eine öffentliche Kernaufgabe der Gemeinde erfüllen,
+b)
+die öffentliche Aufgabe mehrheitlich durch Steuergelder finanziert wird, und
+c)
+die Gemeinde die Organisation wesentlich beeinflussen kann.
+2
+Die Konsolidierung erfolgt nach dem Grundsatz der Vollkonsolidierung.
+3
+Eine allfällige Konsolidierungspflicht ist mit dem DVI zu klären.
 1
 
 7. Übergangs- und Schlussbestimmungen
@@ -481,50 +536,210 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-9
+10
 
 617.113
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 01.07.2015
-
-10
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
 
 Inkrafttreten
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
+Anhang 01
+Erlasstitel
+Ingress
+§ 1 Abs. 1
+§ 5 Abs. 3
+§9
+§ 14 Abs. 2
+§ 15 Abs. 2
+§ 23 Abs. 1
+Titel 6.
+§ 26 Abs. 1, lit. d)
+§ 27a
+Titel 6bis.
+§ 27b
+§ 27c
+§ 27d
 Anhang 01
 
 Änderung
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2015/5-2
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+
+11
 
 617.113
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlasstitel
+Ingress
+§ 1 Abs. 1
+§ 5 Abs. 3
+§9
+§ 14 Abs. 2
+§ 15 Abs. 2
+§ 23 Abs. 1
+Titel 6.
+§ 26 Abs. 1, lit. d)
+§ 27a
+Titel 6bis.
+§ 27b
+§ 27c
+§ 27d
+Anhang 01
 Anhang 01
 
+12
+
 Beschluss
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
 01.07.2015
+05.09.2018
 
 Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2016
+01.01.2019
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
+AGS 2018/6-8
 AGS 2015/5-2
-
-11
+AGS 2018/6-8
 
 617.113
-Anhang 1 1 (Stand 1. Januar 2016)
+Anhang 1 1 (Stand 1. Januar 2019)
 
 Anlagekategorien und Abschreibungsdauer (§ 20 Abs. 1 FiV)
 Kategorie
@@ -568,10 +783,10 @@ Abfallanlagen (Installationen, Einbauten) 40
 
 7
 
-Mobilien, Ausstattungen, allgemeine
-Fahrzeuge
+Mobilien, Maschinen, Ausstattungen,
+allgemeine Fahrzeuge
 
-5
+5–10
 
 8
 
@@ -624,13 +839,11 @@ keine planmässige Abschreibung
 
 1
 
-Spezial- und nicht in vorstehende
-Kategorien einzuordnende Fälle
+Abweichungen zu den vorgenannten
+Mit Zustimmung des Departements
+Kategorien und/oder Abschreibungsdauer Volkswirtschaft und Inneres
 
-Festlegung durch Departement
-Volkswirtschaft und Inneres
-
-Anhang 1 zur Verordnung über den Finanzhaushalt der Gemeinden und Gemeindeverbände
-(Finanzverordnung, FiV) vom 19. September 2012 (SAR 617.113)
+Anhang 1 zur Verordnung über den Finanzhaushalt der Gemeinden, Gemeindeverbände
+und Gemeindeanstalten (Finanzverordnung, FiV) vom 19. September 2012 (SAR 617.113)
 
 1
