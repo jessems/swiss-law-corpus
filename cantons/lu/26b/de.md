@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/2931/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/3349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatiksicherheit und über die Nutzung von Informati
 
 (Informatiksicherheitsverordnung)
 
-vom 22.11.2016 (Stand 01.01.2017)
+vom 22.11.2016 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte. Soweit die Sicherheit, die Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die Behördenmitglieder. Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.
+<sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte. Soweit die Sicherheit, die Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die Behördenmitglieder. Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern, die Universität und die Hochschule Luzern. \*
 
 <sup>2</sup> Sie gilt jedoch auch für die gemäss Absatz 1 ausgenommenen sowie für weitere Stellen, Körperschaften, Organe und Anwenderinnen und Anwender, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
@@ -389,12 +389,14 @@ G 2016-54
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.11.2016 | 01.01.2017 | Erstfassung | G 2016-54 |
+| § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-072 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-54 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-072 |
 
 [^1]: SRL Nr. 26
 [^2]: SRL Nr. 38
