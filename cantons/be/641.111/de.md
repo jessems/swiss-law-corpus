@@ -3,438 +3,168 @@ jurisdiction: "BE"
 number: "641.111"
 title: "Staatsbeitragsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/109778/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/253629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20586"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-641.111
-
 Staatsbeitragsverordnung (StBV)
-vom 23.03.1994 (Stand 01.01.2017)
+
+vom 23.03.1994 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 30 des Staatsbeitragsgesetzes vom 16. September 1992
-(StBG)1),
-auf Antrag der Finanzdirektion, *
+
+gestützt auf Artikel 30 des Staatsbeitragsgesetzes vom 16. September 1992 (StBG)[^1],
+
+auf Antrag der Finanzdirektion, \*
+
 beschliesst:
 
-1 Grundsätze für die Rechtsetzung
-Art. 1 *
+# 1 Grundsätze für die Rechtsetzung
 
-…
+###### Art. 1 \*…
 
-Art. 2
-Nachweis
-1
-In Vorträgen zu Erlassen, nach denen Staatsbeiträge gewährt werden können, ist die Übereinstimmung mit den Grundsätzen für die Rechtsetzung des
-Staatsbeitragsgesetzes (Artikel 4 bis 6 StBG) nachzuweisen. Abweichungen
-sind zu begründen. *
+###### Art. 2 Nachweis
 
-2 Bestimmungen für die Gewährung von Staatsbeiträgen
-Art. 2a *
-Gewährleistung der Lohngleichheit
-1
-Das Selbstdeklarationsblatt ist mit dem Staatsbeitragsgesuch einzureichen
-und an die Fachstelle für die Gleichstellung von Frauen und Männern (FGS)
-weiterzuleiten.
-2
+<sup>1</sup> In Vorträgen zu Erlassen, nach denen Staatsbeiträge gewährt werden können, ist die Übereinstimmung mit den Grundsätzen für die Rechtsetzung des Staatsbeitragsgesetzes (Artikel 4 bis 6 StBG) nachzuweisen. Abweichungen sind zu begründen. \*
 
-Die FGS überprüft die Gewährleistung der Lohngleichheit aufgrund der
-Selbstdeklaration risikobasiert und stichprobenweise und erlässt hierzu Richtlinien.
-3
+# 2 Bestimmungen für die Gewährung von Staatsbeiträgen
 
-Das Risiko gilt insbesondere bei folgenden Empfängerinnen und Empfängern
-von Staatsbeiträgen als gering, weshalb die FGS auf eine stichprobenweise
-Überprüfung verzichtet:
-a
-b
+###### Art. 2a \* Gewährleistung der Lohngleichheit
 
-1)
+<sup>1</sup> Das Selbstdeklarationsblatt ist mit dem Staatsbeitragsgesuch einzureichen und an die Fachstelle für die Gleichstellung von Frauen und Männern (FGS) weiterzuleiten.
 
-öffentlich-rechtliche Körperschaften und Zusammenschlüsse solcher,
-öffentliche Unternehmen, die ein eidgenössisches, interkantonales oder
-kantonales Personalrecht anwenden,
+<sup>2</sup> Die FGS überprüft die Gewährleistung der Lohngleichheit aufgrund der Selbstdeklaration risikobasiert und stichprobenweise und erlässt hierzu Richtlinien.
 
-BSG 641.1
-* Änderungstabellen am Schluss des Erlasses
-94-32
+<sup>3</sup> Das Risiko gilt insbesondere bei folgenden Empfängerinnen und Empfängern von Staatsbeiträgen als gering, weshalb die FGS auf eine stichprobenweise Überprüfung verzichtet:
 
-641.111
+- a öffentlich-rechtliche Körperschaften und Zusammenschlüsse solcher,
+- b öffentliche Unternehmen, die ein eidgenössisches, interkantonales oder kantonales Personalrecht anwenden,
+- c Betriebe, die weniger als 50 Mitarbeiterinnen und Mitarbeiter beschäftigen und
+- d Betriebe, die einmalige Staatsbeiträge von weniger als 250'000 Franken erhalten.
 
-2
+<sup>4</sup> Staatsbeitragsempfängerinnen und -empfänger, die gemäss Absatz 3 nicht unter die stichprobenweise Überprüfung fallen, haben keine Selbstdeklaration zur Gewährleistung der Lohngleichheit einzureichen.
 
-c
+###### Art. 3 Mitwirkungs- und Auskunftspflicht 1. Entschädigung, Daten- und Informationsschutz \*
 
-Betriebe, die weniger als 50 Mitarbeiterinnen und Mitarbeiter beschäftigen
-und
-d
-Betriebe, die einmalige Staatsbeiträge von weniger als 250'000 Franken
-erhalten.
-4
-Staatsbeitragsempfängerinnen und -empfänger, die gemäss Absatz 3 nicht
-unter die stichprobenweise Überprüfung fallen, haben keine Selbstdeklaration
-zur Gewährleistung der Lohngleichheit einzureichen.
-Art. 3
+<sup>1</sup> Die Mitwirkungs- und Auskunftspflichten gemäss Artikel 8 des Staatsbeitragsgesetzes sind ohne Entschädigung zu erbringen.
 
-Mitwirkungs- und Auskunftspflicht 1. Entschädigung, Daten- und
-Informationsschutz *
-1
-Die Mitwirkungs- und Auskunftspflichten gemäss Artikel 8 des Staatsbeitragsgesetzes sind ohne Entschädigung zu erbringen.
-2
+<sup>2</sup> Für das Bearbeiten von Personendaten gilt das Datenschutzgesetz.
 
-Für das Bearbeiten von Personendaten gilt das Datenschutzgesetz.
+<sup>3</sup> Stehen Informationen bei der mitwirkungs- oder auskunftspflichtigen Person unter dem Schutz des Amts- oder Berufsgeheimnisses oder der beruflichen Schweigepflicht, so darf die zuständige Behörde sich diese Informationen nur soweit offen legen lassen, wie dies zur Handhabung des Staatsbeitragsgesetzes notwendig ist.
 
-3
+###### Art. 3a \* 2. Vergütungsberichte
 
-Stehen Informationen bei der mitwirkungs- oder auskunftspflichtigen Person
-unter dem Schutz des Amts- oder Berufsgeheimnisses oder der beruflichen
-Schweigepflicht, so darf die zuständige Behörde sich diese Informationen nur
-soweit offen legen lassen, wie dies zur Handhabung des Staatsbeitragsgesetzes notwendig ist.
-Art. 3a *
-2. Vergütungsberichte
-1
-Die Vergütungsberichte gemäss Artikel 8 Absatz 4 StBG sind der jeweils für
-die Ausrichtung der Staatsbeiträge zuständigen Behörde einzureichen.
-2
+<sup>1</sup> Die Vergütungsberichte gemäss Artikel 8 Absatz 4 des Staatsbeitragsgesetzes weisen Doppelmandate von Mitgliedern des strategischen Führungsorgans und Mitgliedern der Geschäftsleitung separat aus. \*
 
-Folgende Betriebe haben keinen Vergütungsbericht gemäss Artikel 8 Absatz 4
-StBG zu erstellen:
-a
-b
+<sup>1a</sup> Sie sind der jeweils für die Ausrichtung der Staatsbeiträge zuständigen Behörde einzureichen. \*
 
-öffentlich-rechtliche Körperschaften und Zusammenschlüsse solcher,
-Betriebe, die weniger als 50 Mitarbeiterinnen und Mitarbeiter beschäftigen.
-c
-Institutionen im Alters- und Behindertenbereich im Sinne der Artikel 67
-und 68 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe
-(Sozialhilfegesetz, SHG)1).
-3
-Öffentliche Vergütungsberichte müssen nicht eingereicht werden.
-4
+<sup>2</sup> Folgende Betriebe haben keinen Vergütungsbericht gemäss Artikel 8 Absatz 4 des Staatsbeitragsgesetzes zu erstellen: \*
 
-Das Recht zur Einsicht in nicht öffentliche Vergütungsberichte richtet sich
-nach der Informationsgesetzgebung.
+- a öffentlich-rechtliche Körperschaften und Zusammenschlüsse solcher,
+- b Betriebe, die weniger als 50 Mitarbeiterinnen und Mitarbeiter beschäftigen.
+- c \*…
 
-1)
+<sup>3</sup> Öffentliche Vergütungsberichte müssen nicht eingereicht werden.
 
-BSG 860.1
+<sup>4</sup> Das Recht zur Einsicht in nicht öffentliche Vergütungsberichte richtet sich nach der Informationsgesetzgebung.
 
-3
+###### Art. 4 Öffentliches Beschaffungsrecht \*
 
-641.111
+<sup>1</sup> Untersteht die Empfängerinnen und Empfänger von Staatsbeiträgen für das mit dem Beitrag unterstützte Objekt oder die unterstützte Leistung dem öffentlichen Beschaffungsrecht (Art. 2 Abs. 1 des Gesetzes vom 11. Juni 2002 über das öffentliche Beschaffungswesen, [ÖBG][^2]), verbindet die zuständige Behörde den Beitrag mit der Auflage, das öffentliche Beschaffungsrecht einzuhalten. \*
 
-Art. 4
-Öffentliches Beschaffungsrecht *
-1
-Untersteht die Empfängerinnen und Empfänger von Staatsbeiträgen für das
-mit dem Beitrag unterstützte Objekt oder die unterstützte Leistung dem öffentlichen Beschaffungsrecht (Art. 2 Abs. 1 des Gesetzes vom 11. Juni 2002 über
-das öffentliche Beschaffungswesen, [ÖBG]2)), verbindet die zuständige Behörde den Beitrag mit der Auflage, das öffentliche Beschaffungsrecht einzuhalten. *
-Art. 5
-1
-…*
-2
+###### Art. 5 Betriebsbeiträge
 
-…*
+<sup>1–3</sup> … \*
 
-3
+<sup>4</sup> Die Gewährung von Betriebsbeiträgen kann von der Führung einer Kostenrechnung abhängig gemacht werden.
 
-…*
+# 3 Prioritätenordnungen
 
-Betriebsbeiträge
+###### Art. 6
 
-4
+<sup>1</sup> Die Prioritätenordnungen gemäss Artikel 16 des Staatsbeitragsgesetzes sind nach den Zielsetzungen des besonderen Staatsbeitragsrechts zu erstellen.
 
-Die Gewährung von Betriebsbeiträgen kann von der Führung einer Kostenrechnung abhängig gemacht werden.
+<sup>2</sup> Sie sind nicht selbständig anfechtbar.
 
-3 Prioritätenordnungen
-Art. 6
-1
-Die Prioritätenordnungen gemäss Artikel 16 des Staatsbeitragsgesetzes sind
-nach den Zielsetzungen des besonderen Staatsbeitragsrechts zu erstellen.
-2
+# 4 Überprüfung des Staatsbeitragsrechts \*
 
-Sie sind nicht selbständig anfechtbar.
+###### Art. 7 \*…
 
-4 Überprüfung des Staatsbeitragsrechts *
-Art. 7 *
+# 5 … \*
 
-…
+###### Art. 8–12 \*…
 
-5…*
-Art. 8 *
+# 6 Schlussbestimmungen
 
-…
+###### Art. 13 Weisungen
 
-Art. 9 *
+<sup>1</sup> Der Regierungsrat kann verwaltungsinterne Weisungen betreffend die Abwicklung von Staatsbeitragsgeschäften erlassen.
 
-…
+###### Art. 14 Inkrafttreten
 
-Art. 10 *
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 1994 in Kraft.
 
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-2)
-
-BSG 731.2
-
-641.111
-
-4
-
-6 Schlussbestimmungen
-Art. 13
-Weisungen
-1
-Der Regierungsrat kann verwaltungsinterne Weisungen betreffend die Abwicklung von Staatsbeitragsgeschäften erlassen.
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Juni 1994 in Kraft.
-
-Bern, 23. März 1994
-
-Im Namen des Regierungsrates
-Der Präsident: Fehr
-Der Staatsschreiber: Nuspliger
-
-5
-
-641.111
+Bern, 23. März 1994 Im Namen des Regierungsrates Der Präsident: Fehr Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-23.03.1994
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
 
-Inkrafttreten
-01.06.1994
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Element
-Erlass
-Titel 4
-Titel 5
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Ingress
-Art. 1
-Art. 2 Abs. 1
-Art. 2a
-Art. 3
-Art. 3a
-Art. 4
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 7
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-94-32
-04-98
-04-98
-04-98
-04-98
-04-98
-04-98
-04-98
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-
-641.111
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 23.03.1994 | 01.06.1994 | Erlass | Erstfassung | 94-32 |
+| 03.11.2004 | 01.01.2005 | Titel 4 | geändert | 04-98 |
+| 03.11.2004 | 01.01.2005 | Titel 5 | aufgehoben | 04-98 |
+| 03.11.2004 | 01.01.2005 | Art. 8 | aufgehoben | 04-98 |
+| 03.11.2004 | 01.01.2005 | Art. 9 | aufgehoben | 04-98 |
+| 03.11.2004 | 01.01.2005 | Art. 10 | aufgehoben | 04-98 |
+| 03.11.2004 | 01.01.2005 | Art. 11 | aufgehoben | 04-98 |
+| 03.11.2004 | 01.01.2005 | Art. 12 | aufgehoben | 04-98 |
+| 09.11.2016 | 01.01.2017 | Ingress | geändert | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 1 | aufgehoben | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 2 Abs. 1 | geändert | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 2a | eingefügt | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 3 | Titel geändert | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 3a | eingefügt | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 4 | Titel geändert | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 4 Abs. 1 | geändert | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 5 Abs. 1 | aufgehoben | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 5 Abs. 2 | aufgehoben | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 5 Abs. 3 | aufgehoben | 16-078 |
+| 09.11.2016 | 01.01.2017 | Art. 7 | aufgehoben | 16-078 |
+| 24.10.2018 | 01.01.2019 | Art. 3a Abs. 1 | geändert | 18-072 |
+| 24.10.2018 | 01.01.2019 | Art. 3a Abs. 1a | eingefügt | 18-072 |
+| 24.10.2018 | 01.01.2019 | Art. 3a Abs. 2 | geändert | 18-072 |
+| 24.10.2018 | 01.01.2019 | Art. 3a Abs. 2, c | aufgehoben | 18-072 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Ingress
-Art. 1
-Art. 2 Abs. 1
-Art. 2a
-Art. 3
-Art. 3a
-Art. 4
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Titel 4
-Art. 7
-Titel 5
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
 
-Beschluss
-23.03.1994
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-03.11.2004
-09.11.2016
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.03.1994 | 01.06.1994 | Erstfassung | 94-32 |
+| Ingress | 09.11.2016 | 01.01.2017 | geändert | 16-078 |
+| Art. 1 | 09.11.2016 | 01.01.2017 | aufgehoben | 16-078 |
+| Art. 2 Abs. 1 | 09.11.2016 | 01.01.2017 | geändert | 16-078 |
+| Art. 2a | 09.11.2016 | 01.01.2017 | eingefügt | 16-078 |
+| Art. 3 | 09.11.2016 | 01.01.2017 | Titel geändert | 16-078 |
+| Art. 3a | 09.11.2016 | 01.01.2017 | eingefügt | 16-078 |
+| Art. 3a Abs. 1 | 24.10.2018 | 01.01.2019 | geändert | 18-072 |
+| Art. 3a Abs. 1a | 24.10.2018 | 01.01.2019 | eingefügt | 18-072 |
+| Art. 3a Abs. 2 | 24.10.2018 | 01.01.2019 | geändert | 18-072 |
+| Art. 3a Abs. 2, c | 24.10.2018 | 01.01.2019 | aufgehoben | 18-072 |
+| Art. 4 | 09.11.2016 | 01.01.2017 | Titel geändert | 16-078 |
+| Art. 4 Abs. 1 | 09.11.2016 | 01.01.2017 | geändert | 16-078 |
+| Art. 5 Abs. 1 | 09.11.2016 | 01.01.2017 | aufgehoben | 16-078 |
+| Art. 5 Abs. 2 | 09.11.2016 | 01.01.2017 | aufgehoben | 16-078 |
+| Art. 5 Abs. 3 | 09.11.2016 | 01.01.2017 | aufgehoben | 16-078 |
+| Titel 4 | 03.11.2004 | 01.01.2005 | geändert | 04-98 |
+| Art. 7 | 09.11.2016 | 01.01.2017 | aufgehoben | 16-078 |
+| Titel 5 | 03.11.2004 | 01.01.2005 | aufgehoben | 04-98 |
+| Art. 8 | 03.11.2004 | 01.01.2005 | aufgehoben | 04-98 |
+| Art. 9 | 03.11.2004 | 01.01.2005 | aufgehoben | 04-98 |
+| Art. 10 | 03.11.2004 | 01.01.2005 | aufgehoben | 04-98 |
+| Art. 11 | 03.11.2004 | 01.01.2005 | aufgehoben | 04-98 |
+| Art. 12 | 03.11.2004 | 01.01.2005 | aufgehoben | 04-98 |
 
-Inkrafttreten
-01.06.1994
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2005
-01.01.2017
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-94-32
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-16-078
-04-98
-16-078
-04-98
-04-98
-04-98
-04-98
-04-98
-04-98
+[^1]: BSG 641.1
+[^2]: BSG 731.2
