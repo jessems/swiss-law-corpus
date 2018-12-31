@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.611.1"
 title: "Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/132649/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23626"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur le calcul de l'aide sociale pour les personnes relevant du domaine de
 l'asile
-du 29.04.2010 (état au 01.01.2018)
+du 29.04.2010 (état au 01.01.2019)
 
 La Direction de la police et des affaires militaires du canton de Berne,
 vu l’article 5 de la loi du 20 janvier 2009 portant introduction de la loi fédérale
@@ -96,8 +96,8 @@ Art. 3a *
 Durée de la prise en charge de l'aide d'urgence
 1
 L'OPM prend en charge les coûts de l'aide d'urgence pour les personnes nécessiteuses à compter du jour où la demande relative à l'aide d'urgence a été
-acceptée, ou, pour les nouveaunés de personnes assignées, à compter de la
-naissance.
+acceptée, ou, pour les nouveau-nés de personnes assignées, à compter de la
+naissance. *
 2
 
 a
@@ -208,8 +208,7 @@ b
 Le forfait global pour les personnes en seconde phase peut être réduit de
 20 pour cent au maximum et modulé en fonction de la commune de séjour de la personne concernée.
 5a
-L'OPM alloue un montant de base aux services d'aide sociale en matière
-d'asile pour l'exploitation des hébergements collectifs lorsque le taux d'occupation est inférieur à un seuil qu'il a préalablement fixé. *
+…*
 6
 
 Le forfait global permet aux services d'aide sociale en matière d'asile de couvrir l'ensemble des dépenses calculées au plus juste, si aucune autre indemnisation n'est prévue.
@@ -226,7 +225,9 @@ Art. 9a *
 Forfait global d'aide d'urgence
 1
 L'OPM verse aux services d'aide sociale en matière d'asile un forfait global
-d'aide d'urgence par jour et par personne concernée.
+d'aide d'urgence par jour et par personne concernée, jusqu'au jour inclus où
+l'obligation de quitter le logement géré par le service d'aide sociale en matière
+d'asile est exécutoire. *
 2
 
 La composition du forfait global d'aide d'urgence est analogue à celle du forfait global visé à l'article 9; la part relative à l'aide sociale est toutefois dans
@@ -234,10 +235,9 @@ tous les cas soumise au taux minimal selon l'annexe 1. *
 Art. 9b *
 Adaptation du forfait global
 1
-À l'issue de la publication annuelle de l'adaptation des taux forfaitaires par le
-Secrétariat d'État aux migrations, l'OPM informe immédiatement par écrit les
-services d'aide sociale en matière d'asile quant au montant des forfaits globaux
-et au seuil selon l'article 9, alinéa 5a. *
+A l'issue de la publication annuelle de l'adaptation des taux forfaitaires par le
+Secrétariat d'Etat aux migrations, l'OPM informe immédiatement par écrit les
+services d'aide sociale en matière d'asile quant au montant des forfaits globaux. *
 2
 
 En cas de variation des forfaits fédéraux, l'OPM informe les services d'aide
@@ -269,15 +269,15 @@ peuvent uniquement bénéficier du forfait diminué selon l'alinéa 2, lettre c.
 
 Le montant prévu aux alinéas 1 et 2 sert à couvrir l'ensemble des dépenses
 des personnes concernées en matière de nourriture, de vêtements et de produits d'hygiène.
-5
-
-Avec la différence entre la part du forfait global fédéral prévue pour l'aide sociale et le versement en espèces selon l'alinéa 1, les services d'aide sociale en
-matière d'asile financent des prestations selon les circonstances pour l'ensemble des personnes relevant du droit de l'asile qui leur sont attribuées.
 
 860.611.1
 
 6
 
+5
+
+Avec la différence entre la part du forfait global fédéral prévue pour l'aide sociale et le versement en espèces selon l'alinéa 1, les services d'aide sociale en
+matière d'asile financent des prestations selon les circonstances pour l'ensemble des personnes relevant du droit de l'asile qui leur sont attribuées.
 6
 
 Le montant prévu à l'alinéa 1 ne doit pas être inférieur au forfait diminué, sous
@@ -322,7 +322,6 @@ b
 c
 d
 e
-f
 
 La part pour les autres frais comprend
 les frais de chauffage et les charges relevant du droit de bail et les autres
@@ -331,11 +330,14 @@ les dépenses pour l'entretien ordinaire et extraordinaire du bâtiment,
 les frais de remise en état après la fin de la location,
 les dépenses pour les travaux d'adaptation du bâtiment,
 les dépenses pour l'équipement initial du logement ainsi que pour son entretien et son remplacement,
-tous les autres frais liés au bâtiment et à l'équipement résultant de la location et de l'utilisation des locaux.
 
 7
 
 860.611.1
+
+f
+
+tous les autres frais liés au bâtiment et à l'équipement résultant de la location et de l'utilisation des locaux.
 
 Art. 16 *
 
@@ -376,6 +378,15 @@ Lorsque les personnes deviennent financièrement autonomes ou qu’un autre
 service leur verse l’aide sociale, les délais habituels de résiliation de l’assurance-maladie s’appliquent conformément à la loi fédérale du 18 mars 1994 sur
 l’assurance-maladie (LAMal)1). L'OPM prend en charge les coûts au plus tard
 jusqu’à la fin du mois concerné. *
+
+1)
+
+RS 832.10
+
+860.611.1
+
+8
+
 Art. 21
 Soins médicaux spéciaux
 1
@@ -384,22 +395,15 @@ d’assumer ce genre de frais, l'OPM rembourse les frais effectifs uniquement
 pour *
 a
 b
-1)
 
 les prestations médicalement indispensables,
 l’enseignement spécialisé pour mineurs qui, du fait de leur invalidité, ne
 peuvent suivre l’école obligatoire,
-RS 832.10
-
-860.611.1
-c
-
-8
-
 l’encadrement de mineurs impotents (de manière similaire à l’allocation
 pour impotent), et
 les soins dentaires nécessaires et les honoraires des médecins-dentistesconseils.
 
+c
 d
 
 Art. 22
@@ -433,6 +437,15 @@ pas couverts par l’assurance obligatoire des soins ou par d’autres assureurs
 
 Les frais relatifs aux soins dentaires ne sont financés qu’à la condition que le
 traitement soit simple, efficient et approprié.
+
+1)
+
+RS 832.112.31
+
+9
+
+860.611.1
+
 3
 
 Si les frais dépassent le montant de 500 francs par an, une demande de garantie de prise en charge doit être adressée au préalable à l'OPM. *
@@ -442,19 +455,11 @@ Art. 24 *
 Décompte
 1
 Le décompte entre l'OPM et les services d'aide sociale en matière d'asile s'effectue une fois par année.
-1)
-
-RS 832.112.31
-
-9
-
-860.611.1
-
 Art. 25
 Révision
 1
 L'OPM peut soumettre en tout temps les décomptes contrôlés sur le plan matériel à une révision, sous réserve du délai de prescription prévu par la loi du
-16 septembre 1992 sur les subventions cantonales (LCSu)2). *
+16 septembre 1992 sur les subventions cantonales (LCSu)1). *
 Art. 26
 Obligation de renseigner
 1
@@ -479,6 +484,14 @@ A1 Annexe 1: relative aux articles 9a, alinéa 2 et 10, alinéa 1 *
 Art. A1-1 *
 1
 Les personnes en première phase reçoivent des versements selon le tarif cidessous:
+1)
+
+RSB 641.1
+
+860.611.1
+
+10
+
 Taille du
 ménage
 (personnes)
@@ -548,42 +561,6 @@ ménage
 9.50
 
 28.50
-
-2)
-
-RSB 641.1
-
-860.611.1
-
-10
-
-Taille du
-ménage
-(personnes)
-
-Forfait diminué par
-personne
-(CHF)
-
-Forfait diminué par
-ménage
-(CHF)
-
-Forfait ordinaire par
-personne
-(CHF)
-
-Forfait ordinaire par
-ménage
-(CHF)
-
-Forfait majoré par
-personne
-(CHF)
-
-Forfait majoré par
-ménage
-(CHF)
 
 4
 
@@ -785,6 +762,38 @@ ménage
 
 50.00
 
+11
+
+860.611.1
+
+Taille du
+ménage
+(personnes)
+
+Forfait diminué par
+personne
+(CHF)
+
+Forfait diminué par
+ménage
+(CHF)
+
+Forfait ordinaire par
+personne
+(CHF)
+
+Forfait ordinaire par
+ménage
+(CHF)
+
+Forfait majoré par
+personne
+(CHF)
+
+Forfait majoré par
+ménage
+(CHF)
+
 6
 
 7.00
@@ -826,38 +835,6 @@ ménage
 8.50
 
 68.00
-
-11
-
-860.611.1
-
-Taille du
-ménage
-(personnes)
-
-Forfait diminué par
-personne
-(CHF)
-
-Forfait diminué par
-ménage
-(CHF)
-
-Forfait ordinaire par
-personne
-(CHF)
-
-Forfait ordinaire par
-ménage
-(CHF)
-
-Forfait majoré par
-personne
-(CHF)
-
-Forfait majoré par
-ménage
-(CHF)
 
 9
 
@@ -937,6 +914,7 @@ Décision
 22.11.2017
 22.11.2017
 22.11.2017
+21.11.2018
 
 Entrée en vigueur
 01.07.2010
@@ -979,6 +957,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Elément
 
@@ -1026,6 +1005,7 @@ Art. A2-1
 Art. 9 al. 5a
 Art. 9a al. 2
 Art. 9b al. 1
+Art. 3a al. 1
 
 première version
 modifié
@@ -1065,6 +1045,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 
@@ -1108,10 +1089,41 @@ modifié
 17-061
 17-061
 17-061
+18-093
 
 13
+Décision
+21.11.2018
+21.11.2018
+21.11.2018
 
 860.611.1
+Entrée en vigueur
+01.01.2019
+01.01.2019
+01.01.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 9 al. 5a
+Art. 9a al. 1
+Art. 9b al. 1
+
+abrogé
+modifié
+modifié
+
+18-093
+18-093
+18-093
+
+860.611.1
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -1121,15 +1133,19 @@ Décision
 Texte législatif
 Art. 3
 Art. 3a
+Art. 3a al. 1
 Art. 6 al. 1
 Art. 6 al. 2, a
 Art. 8
 Titre 2.1
 Art. 9
 Art. 9 al. 5a
+Art. 9 al. 5a
 Art. 9a
+Art. 9a al. 1
 Art. 9a al. 2
 Art. 9b
+Art. 9b al. 1
 Art. 9b al. 1
 Art. 10
 Art. 11
@@ -1155,26 +1171,24 @@ Art. 24
 Art. 25 al. 1
 Art. 27 al. 2
 Titre A1
-Art. A1-1
-Titre A2
-Art. A2-1
 
 29.04.2010
 05.12.2014
 05.12.2014
+21.11.2018
 05.12.2014
 05.12.2014
 05.12.2014
 05.12.2014
 05.12.2014
 22.11.2017
+21.11.2018
 05.12.2014
+21.11.2018
 22.11.2017
 05.12.2014
 22.11.2017
-05.12.2014
-05.12.2014
-05.12.2014
+21.11.2018
 05.12.2014
 05.12.2014
 05.12.2014
@@ -1204,19 +1218,20 @@ Entrée en vigueur
 01.07.2010
 01.01.2015
 01.01.2015
+01.01.2019
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2019
 01.01.2015
+01.01.2019
 01.01.2018
 01.01.2015
 01.01.2018
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2019
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1252,17 +1267,21 @@ introduit
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 introduit
+abrogé
 introduit
 modifié
+modifié
 introduit
 modifié
 modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1271,9 +1290,6 @@ abrogé
 abrogé
 abrogé
 abrogé
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1290,16 +1306,20 @@ modifié
 10-40
 15-6
 15-6
+18-093
 15-6
 15-6
 15-6
 15-6
 15-6
 17-061
+18-093
 15-6
+18-093
 17-061
 15-6
 17-061
+18-093
 15-6
 15-6
 15-6
@@ -1324,10 +1344,36 @@ modifié
 15-6
 15-6
 15-6
-15-6
-15-6
-15-6
+
+15
 
 860.611.1
 
-14
+Elément
+
+Décision
+
+Art. A1-1
+Titre A2
+Art. A2-1
+
+05.12.2014
+05.12.2014
+05.12.2014
+
+Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+
+15-6
+15-6
+15-6
