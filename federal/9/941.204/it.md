@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/607"
 title: "Ordinanza del 5 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (Ordinanza sulle indicazioni di quantità, OIQ)"
 short: "OIQ"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20130101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di merce sfusa e sugli imballaggi preconfezionati
 941.204
 
 (Ordinanza sulle indicazioni di quantità, OIQ)
-del 5 settembre 2012 (Stato 1° gennaio 2013)
+del 5 settembre 2012 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13 capoverso 3, 14 capoversi 2–4, 18 capoverso 2 e 19
@@ -53,12 +53,10 @@ a.
 agli imballaggi preconfezionati la cui quantità nominale è inferiore a 5 g o
 a 5 ml;
 
-b.
-
-agli imballaggi preconfezionati di medicamenti delle categorie di vendita A,
-B e C secondo gli articoli 23–25 dell’ordinanza del 17 ottobre 20013 sui
-medicamenti;
-
+b.3 agli imballaggi preconfezionati di medicamenti delle categorie di vendita A
+e B secondo gli articoli 41 e 42 dell’ordinanza del 21 settembre 20184 sui
+medicamenti, come anche della categoria di vendita C secondo l’articolo 25
+dell’ordinanza del 17 ottobre 20015 sui medicamenti;
 c.
 
 alla merce distribuita gratuitamente o in aggiunta alla prestazione vera e
@@ -74,14 +72,19 @@ RS 941.20
 2
 RS 946.51
 3
+Nuovo testo giusta il n. II 5 dell’all. 8 all’O del 14 nov. 2018 sull’autorizzazione dei
+medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+4
 RS 812.212.21
+5
+RU 2001 3420
 
 1
 
 941.204
 Art. 2
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Definizioni
 
@@ -122,8 +125,7 @@ tipo;
 
 h.
 
-peso sgocciolato: peso di una merce solida una volta scolato il liquido di
-copertura.
+peso sgocciolato: peso di una merce solida una volta scolato il liquido di copertura.
 
 Art. 3
 
@@ -155,15 +157,13 @@ statica.
 
 a.
 
-sia determinante una quantità diversa da quella netta, in particolare se lo
-richiede il tipo di imballaggio usuale di una merce;
+sia determinante una quantità diversa da quella netta, in particolare se lo richiede il tipo di imballaggio usuale di una merce;
 
 b.
 
-sia determinante per la merce surgelata e congelata un’altra temperatura
-rispetto a quella di cui al capoverso 2.
+sia determinante per la merce surgelata e congelata un’altra temperatura rispetto a quella di cui al capoverso 2.
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 Art. 4
 
@@ -173,7 +173,7 @@ Indicazione della quantità
 
 1 La quantità deve essere indicata in unità legali secondo l’ordinanza del 23 novem-
 
-bre 19944 sulle unità o in base al numero di pezzi.
+bre 19946 sulle unità o in base al numero di pezzi.
 2 L’indicazione della quantità deve essere precisa. Non è consentito indicare margini
 
 di oscillazione o utilizzare espressioni come «circa».
@@ -192,7 +192,7 @@ Misurazione della quantità
 1 Nella vendita di merce sfusa la quantità è misurata in presenza del consumatore o
 
 dal consumatore stesso mediante strumenti di misurazione conformi ai requisiti
-dell’ordinanza del 15 febbraio 20065 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP.
+dell’ordinanza del 15 febbraio 20067 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP.
 2 Il DFGP può prevedere eccezioni, in particolare per la merce solitamente venduta
 
 al pezzo.
@@ -203,7 +203,7 @@ imballata
 
 Chi offre merce parzialmente imballata, confezionata in assenza del consumatore,
 deve mettere a disposizione del consumatore nel punto di vendita uno strumento di
-misura idoneo, conforme ai requisiti dell’ordinanza del 15 febbraio 20066 sugli
+misura idoneo, conforme ai requisiti dell’ordinanza del 15 febbraio 20068 sugli
 strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP, affinché
 possa controllare o far controllare la quantità.
 Art. 7
@@ -221,9 +221,9 @@ di manifestazioni pubbliche
 esercizi di ristorazione, take-away e simili, nonché in occasione di manifestazioni pubbliche, le bevande vendute in contenitori aperti possono essere servite
 soltanto in misure per lo spaccio conformi ai requisiti dell’ordinanza del 15 feb-
 
-4
-5
 6
+7
+8
 
 RS 941.202
 RS 941.210
@@ -233,9 +233,9 @@ RS 941.210
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-braio 20067 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive
+braio 20069 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive
 del DFGP. Fanno eccezione le bevande calde, i cocktail e le bevande preparate con
 acqua o servite con ghiaccio.
 2 L’indicazione di quantità non è richiesta per i cibi serviti od offerti in self service,
@@ -253,7 +253,8 @@ Indicazioni di quantità ai distributori automatici
 1 I distributori automatici devono indicare la quantità fornita.
 2 Trattandosi di distributori automatici, le misure per lo spaccio o i distributori
 
-devono essere conformi ai requisiti dell’ordinanza del 15 febbraio 20068 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP.
+devono essere conformi ai requisiti dell’ordinanza del 15 febbraio 200610 sugli
+strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP.
 3 I capoversi 1 e 2 non si applicano alle bevande preparate nel distributore con
 
 acqua, come il caffè.
@@ -280,21 +281,21 @@ specificare le merci per le quali è possibile di norma indicare il numero di pe
 4 Il DFGP può specificare le derrate alimentari per le quali la quantità nominale può
 
 essere indicata in numero di pezzi.
-7
-8
+9
+10
 
 4
 
 RS 941.210
 RS 941.210
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 941.204
 
-5 Se la quantità nominale è indicata più volte, ad esempio in base al peso e al
+5 Se la quantità nominale è indicata più volte, ad esempio in base al peso e al volu-
 
-volume, ogni indicazione deve adempiere i requisiti della presente ordinanza.
+me, ogni indicazione deve adempiere i requisiti della presente ordinanza.
 Art. 11
 
 Scritte
@@ -317,7 +318,7 @@ il fabbricante o l’importatore responsabili.
 2 Per gli imballaggi preconfezionati con indicazione della quantità in base al peso o
 
 al volume la quantità nominale deve essere espressa in chilogrammi o grammi, litri,
-decilitri o millilitri, seguita dalla sigla o dal nome dell’unità. La scritta deve avere le
+centilitri o millilitri, seguita dalla sigla o dal nome dell’unità. La scritta deve avere le
 seguenti dimensioni:
 a.
 
@@ -350,9 +351,9 @@ Marchio di conformità
 
 Il marchio di conformità europeo previsto all’allegato 1 può essere apposto sugli
 imballaggi preconfezionati della stessa quantità nominale che adempiono i requisiti
-della direttiva 76/211/CEE9.
+della direttiva 76/211/CEE11.
 
-9
+11
 
 Direttiva del Consiglio, del 20 gen. 1976, per il ravvicinamento delle legislazioni degli
 Stati Membri relative al precondizionamento in massa o in volume di alcuni prodotti in
@@ -364,7 +365,7 @@ l’ultima volta dalla direttiva 2007/45/CE del Parlamento europeo e del Consigl
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 2:
 Requisiti applicabili alle indicazioni di quantità e alle scritte in casi
@@ -419,9 +420,9 @@ Art. 15
 Imballaggi preconfezionati di vino o bevande spiritose
 
 La quantità nominale di imballaggi preconfezionati di vino e bevande spiritose è
-retta dalla direttiva 2007/45/CE10, se questi imballaggi preconfezionati:
+retta dalla direttiva 2007/45/CE12, se questi imballaggi preconfezionati:
 
-10
+12
 
 6
 
@@ -437,7 +438,7 @@ Direttiva 2007/45/CE del Parlamento europeo e del Consiglio, del 5 set. 2007, ch
 reca disposizioni sulle quantità nominali dei prodotti preconfezionati, abroga le direttive 75/106/CEE e 80/232/CEE del Consiglio e modifica la direttiva 76/211/CEE del
 Consiglio, GU L 247 del 21.9.2007, pag. 17.
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 Art. 16
 
@@ -488,8 +489,7 @@ contenenti la medesima quantità nominale e contrassegnati in base al peso o al
 volume devono adempiere i seguenti requisiti:
 a.
 
-in media il contenuto effettivo degli imballaggi preconfezionati non può
-essere inferiore alla quantità nominale;
+in media il contenuto effettivo degli imballaggi preconfezionati non può essere inferiore alla quantità nominale;
 
 b.
 
@@ -505,7 +505,7 @@ per difetto tollerato secondo il capoverso 3.
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 2 Gli imballaggi preconfezionati con uno scarto per difetto che supera più del doppio
 
@@ -567,13 +567,11 @@ momento della prima immissione in commercio non può essere inferiore alla quant
 devono adempiere i seguenti requisiti:
 a.
 
-per una lunghezza non superiore a 5 m, non è tollerato alcuno scarto per
-difetto;
+per una lunghezza non superiore a 5 m, non è tollerato alcuno scarto per difetto;
 
 b.
 
-per una lunghezza superiore a 5 m, è tollerato uno scarto per difetto non
-superiore al 2 per cento.
+per una lunghezza superiore a 5 m, è tollerato uno scarto per difetto non superiore al 2 per cento.
 
 3 Per gli imballaggi preconfezionati il cui contenuto è indicato in base alla superficie
 
@@ -595,10 +593,9 @@ effettivo non può essere inferiore alla quantità nominale;
 b.
 
 negli imballaggi preconfezionati contenenti più di 50 pezzi:
-1. il contenuto effettivo medio non può essere inferiore alla quantità
-nominale, e
+1. il contenuto effettivo medio non può essere inferiore alla quantità nominale, e
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 2.
 
@@ -616,13 +613,11 @@ nuto effettivo è indicato in base al peso sgocciolato devono, al momento della 
 immissione in commercio, adempiere i seguenti requisiti:
 a.
 
-il peso sgocciolato effettivo non può essere inferiore al peso sgocciolato
-indicato;
+il peso sgocciolato effettivo non può essere inferiore al peso sgocciolato indicato;
 
 b.
 
-affinché in caso di controllo ufficiale secondo l’articolo 35 non più di un
-imballaggio preconfezionato superi di oltre il doppio lo scarto per difetto tollerato di cui all’articolo 19 capoverso 3, la quota degli imballaggi preconfezionati che presentano uno scarto per difetto deve essere limitata;
+affinché in caso di controllo ufficiale secondo l’articolo 35 non più di un imballaggio preconfezionato superi di oltre il doppio lo scarto per difetto tollerato di cui all’articolo 19 capoverso 3, la quota degli imballaggi preconfezionati che presentano uno scarto per difetto deve essere limitata;
 
 c.
 
@@ -641,8 +636,7 @@ la procedura volta a definire il peso sgocciolato;
 
 b.
 
-il periodo durante il quale devono essere adempiti i requisiti secondo il
-capoverso 1.
+il periodo durante il quale devono essere adempiti i requisiti secondo il capoverso 1.
 
 Art. 23
 
@@ -659,18 +653,16 @@ con calo naturale di peso
 naturali devono adempiere i requisiti posti alla quantità nominale:
 a.
 
-al momento della prima immissione in commercio in uno Stato membro
-dello Spazio economico europeo, se recano il marchio di cui all’articolo 3
-della direttiva 76/211/CEE11;
+al momento della prima immissione in commercio in uno Stato membro dello Spazio economico europeo, se recano il marchio di cui all’articolo 3 della
+direttiva 76/211/CEE13;
 
 b.
 
-al momento della prima immissione in commercio in Svizzera negli altri
-casi.
+al momento della prima immissione in commercio in Svizzera negli altri casi.
 
 2 Il DFGP disciplina come tenere conto del calo naturale di peso.
 
-11
+13
 
 Cfr. nota a piè di pagina relativa all’art. 12.
 
@@ -679,12 +671,11 @@ Cfr. nota a piè di pagina relativa all’art. 12.
 941.204
 Art. 25
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Contenuto effettivo di imballaggi preconfezionati di aerosol
 
-Il contenuto effettivo di imballaggi preconfezionati di aerosol è definito dalla
-sostanza attiva e dal gas propellente.
+Il contenuto effettivo di imballaggi preconfezionati di aerosol è definito dalla sostanza attiva e dal gas propellente.
 Art. 26
 
 Contenuto effettivo di bombole per gas liquidi
@@ -750,7 +741,7 @@ sono chiuse o concepite per essere chiuse, e destinate al deposito, al trasporto
 
 941.204
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 c.
 
@@ -818,18 +809,19 @@ in % della capacità nominale in ml
 3 Alla capacità rasobordo si applicano gli errori massimi uguali alla capacità nominale corrispondente.
 4 Non è ammesso sfruttare in modo sistematico l’errore massimo tollerato.
 
-11
-
-941.204
 Art. 31
-
-Commercio
 
 Scritte
 
 1 Ogni bottiglia impiegata come recipiente di misura deve recare, chiaramente visi-
 
 bili, leggibili e indelebili, le seguenti scritte:
+11
+
+941.204
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 a.
 
 sulla superficie laterale, sulla superficie di raccordo tra la superficie laterale
@@ -892,7 +884,7 @@ in commercio in Svizzera,
 2. l’importatore, se l’imballaggio preconfezionato o la bottiglia impiegata
 come recipiente di misura sono fabbricati in uno Stato terzo.
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 Art. 33
 
@@ -906,7 +898,7 @@ laggio preconfezionato sia esatto.
 2 Qualora i fabbricanti in Svizzera effettuino il controllo con strumenti di misura-
 
 zione, questi devono essere appropriati allo scopo e conformi ai requisiti
-dell’ordinanza del 15 febbraio 200612 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP.
+dell’ordinanza del 15 febbraio 200614 sugli strumenti di misurazione e delle pertinenti disposizioni esecutive del DFGP.
 3 Il controllo può essere effettuato per campionamento.
 4 Qualora il contenuto effettivo non venga misurato, il fabbricante deve provvedere
 
@@ -955,7 +947,7 @@ misura in cui il DFGP lo preveda nell’ambito del programma di cui al capoverso
 
 3 L’Istituto federale di metrologia sorveglia l’attività di controllo dei Cantoni.
 
-12
+14
 
 RS 941.210
 
@@ -963,7 +955,7 @@ RS 941.210
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 4 Il DFGP elabora annualmente un programma con i punti fondamentali su cui
 
@@ -1017,8 +1009,7 @@ non sono conformi alle disposizioni della presente ordinanza, l’autorità comp
 propone all’interessato uno dei seguenti provvedimenti:
 a.
 
-rendere conformi gli imballaggi preconfezionati o le bottiglie impiegate
-come strumenti di misura e immetterli in commercio;
+rendere conformi gli imballaggi preconfezionati o le bottiglie impiegate come strumenti di misura e immetterli in commercio;
 
 b.
 
@@ -1035,7 +1026,7 @@ decisione.
 
 14
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 Art. 36
 
@@ -1050,29 +1041,28 @@ la vendita di merce sfusa sia conforme alle disposizioni della presente ordinanz
 
 b.
 
-gli imballaggi preconfezionati e le bottiglie impiegate come recipienti di
-misura rechino le scritte previste dalla presente ordinanza.
+gli imballaggi preconfezionati e le bottiglie impiegate come recipienti di misura rechino le scritte previste dalla presente ordinanza.
 
-Art. 3713
+Art. 3715
 
 Emolumenti
 
 La riscossione degli emolumenti per i controlli di cui agli articoli 35 e 36 è retta
-dall’ordinanza del 23 novembre 200514 sugli emolumenti di verificazione e
-dall’ordinanza del 5 luglio 200615 sugli emolumenti dell’Istituto federale di metrologia.
+dall’ordinanza del 23 novembre 200516 sugli emolumenti di verificazione e
+dall’ordinanza del 5 luglio 200617 sugli emolumenti dell’Istituto federale di metrologia.
 
 Capitolo 7: Disposizioni finali
 Art. 38
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’8 giugno 199816 sulle dichiarazioni è abrogata.
+L’ordinanza dell’8 giugno 199818 sulle dichiarazioni è abrogata.
 Art. 39
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-…17
+…19
 Art. 40
 
 Disposizioni transitorie
@@ -1088,11 +1078,11 @@ fino al 31 dicembre 2017.
 
 essere immessi in commercio fino al 31 dicembre 2014.
 
-13
-14
 15
 16
 17
+18
+19
 
 Nuovo testo giusta il n. II dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7245).
@@ -1106,7 +1096,7 @@ Le mod. possono essere consultate alla RU 2012 5275.
 941.204
 Art. 41
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Entrata in vigore
 
@@ -1114,18 +1104,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2013.
 
 16
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 941.204
 Allegato 1
 (art. 12)
 
 Marchio di conformità
-Il seguente marchio di conformità è definito nell’articolo 3 e nell’allegato I numero 3.3 della direttiva 76/211/CEE18 e nell’allegato II della direttiva 2009/34/CE19.
+Il seguente marchio di conformità è definito nell’articolo 3 e nell’allegato I numero 3.3 della direttiva 76/211/CEE20 e nell’allegato II della direttiva 2009/34/CE21.
 L’illustrazione è puramente informativa.
 
-18
-19
+20
+21
 
 Cfr. nota a piè di pagina relativa all’art. 12.
 Direttiva 2009/34/CE del Parlamento europeo e del Consiglio, del 23 apr. 2009, per il
@@ -1137,20 +1127,20 @@ strumenti di misura ed ai metodi di controllo metrologico (rifusione), GU L 106 
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 2
 (art. 31)
 
 Carattere speciale per le bottiglie impiegate come recipienti
 di misura
-Il seguente carattere speciale è definito nell’articolo 2 della direttiva 75/107/CEE20 e
-nell’allegato I numero 3.3 della direttiva 2009/34/CE21. L’illustrazione è puramente
+Il seguente carattere speciale è definito nell’articolo 2 della direttiva 75/107/CEE22 e
+nell’allegato I numero 3.3 della direttiva 2009/34/CE23. L’illustrazione è puramente
 informativa.
 
-20
+22
 
-21
+23
 
 18
 
@@ -1158,7 +1148,7 @@ Direttiva 75/107/CEE del Consiglio, del 19 dic. 1974, per il ravvicinamento dell
 del 15.2.1975, pag. 14.
 Cfr. nota a piè di pagina relativa all’all. 1.
 
-Ordinanza sulle indicazioni di quantità
+O sulle indicazioni di quantità
 
 941.204
 Allegato 3
@@ -1229,17 +1219,17 @@ contenenti la stessa quantità nominale e dello stesso tipo che sono stati fabbr
 313
 
 In occasione del controllo, il fabbricante e le altre persone presso cui si
-svolge il controllo devono mostrare spontaneamente al verificatore tutti i
-locali dove sono fabbricati o immagazzinati gli imballaggi preconfezionati
+svolge il controllo devono mostrare spontaneamente al verificatore tutti i locali dove sono fabbricati o immagazzinati gli imballaggi preconfezionati da
+controllare. In caso di accatastamento compatto, devono presentare un piano
+
 19
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-da controllare. In caso di accatastamento compatto, devono presentare un
-piano di accatastamento per garantire che il campionamento avvenga
-secondo il principio della scelta a caso.
+di accatastamento per garantire che il campionamento avvenga secondo il
+principio della scelta a caso.
 32
 
 Numero di unità della partita
@@ -1251,8 +1241,7 @@ partita coincide con la produzione oraria massima della catena di produzione.
 
 322
 
-Negli altri casi, il numero di unità della partita è al massimo di 10 000
-imballaggi preconfezionati.
+Negli altri casi, il numero di unità della partita è al massimo di 10 000 imballaggi preconfezionati.
 
 4
 
@@ -1302,35 +1291,33 @@ In occasione del controllo, se necessario, il fabbricante e le altre persone
 presso cui si svolge il controllo forniscono al verificatore assistenza tecnica.
 
 5
-51
-
-20
 
 Determinazione del contenuto effettivo
+
+51
+
 Al fine di determinare il contenuto effettivo degli imballaggi preconfezionati
 distruggendone il meno possibile, il verificatore procede, se possibile, partendo dal peso lordo. A tale scopo, può utilizzare la tara soltanto se è adempiuta una delle condizioni seguenti:
 a. la tara del primo campione misurato non è superiore al 30 per cento del
 valore T; in tal caso la tara determinante corrisponde a questo valore
 unico;
-
-Ordinanza sulle indicazioni di quantità
-
-b.
-
-52
-
-6
-
-941.204
-
-la differenza fra il valore più piccolo e più grande della tara dei primi
+b. la differenza fra il valore più piccolo e più grande della tara dei primi
 5 campioni misurati non è superiore al 40 per cento del valore T; in tal
 caso la tara determinante corrisponde alla media dei primi 5 campioni.
 
+20
+
+O sulle indicazioni di quantità
+
+941.204
+
+52
+
 Se non può procedere partendo dal peso lordo, il verificatore misura:
 a. il peso netto, se il contenuto effettivo è indicato in peso;
-b. il peso netto o il volume netto, se il contenuto effettivo è indicato in
-volume.
+b. il peso netto o il volume netto, se il contenuto effettivo è indicato in volume.
+
+6
 
 Svolgimento del controllo
 
@@ -1343,8 +1330,7 @@ concernenti la partita sul documento allestito dall’Istituto federale di metro
 
 Numerazione degli imballaggi preconfezionati: il verificatore numera
 nell’ordine di prelievo gli imballaggi preconfezionati del campionamento.
-Per le partite con più di 100 unità, gli imballaggi preconfezionati con i
-numeri 7 e 17 sono i campioni di riserva
+Per le partite con più di 100 unità, gli imballaggi preconfezionati con i numeri 7 e 17 sono i campioni di riserva
 
 63
 
@@ -1359,8 +1345,7 @@ DFGP definisce l’ordine in cui vengono misurati gli imballaggi preconfezionati
 
 632
 
-Il verificatore misura la tara del primo imballaggio preconfezionato e stabilisce se la condizione di cui al numero 51 lettera a è adempiuta; in caso
-affermativo, prosegue il controllo misurando il peso lordo.
+Il verificatore misura la tara del primo imballaggio preconfezionato e stabilisce se la condizione di cui al numero 51 lettera a è adempiuta; in caso affermativo, prosegue il controllo misurando il peso lordo.
 
 633
 
@@ -1381,12 +1366,6 @@ Il controllo è interrotto non appena dà un risultato positivo o negativo.
 
 Altri controlli: il verificatore controlla inoltre che gli imballaggi preconfezionati rechino le scritte previste dalla presente ordinanza.
 
-21
-
-941.204
-
-Commercio
-
 7
 
 Risultato del controllo e procedura in caso di
@@ -1402,6 +1381,11 @@ Una partita con un numero di unità superiore a 100 è considerata conforme
 se il risultato del controllo è positivo, vale a dire se il punto che rappresenta
 la somma SF/T si trova al disopra della retta AD o sulla stessa, D compreso,
 sulla rappresentazione grafica nel documento secondo il numero 61 e se nessuna delle condizioni di cui al numero 721 è adempiuta.
+21
+
+941.204
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 712
 
@@ -1419,6 +1403,8 @@ Non conformità della partita
 Una partita con un numero di unità superiore a 100 è considerata non conforme se il risultato del controllo è negativo, vale a dire se:
 a. in funzione di n, il numero di imballaggi preconfezionati che presentano uno scarto per difetto superiore allo scarto T supera il numero
 massimo cT(n) indicato nella tabella seguente:
+
+b.
 
 22
 
@@ -1498,20 +1484,6 @@ N+(n)
 5
 6
 
-941.204
-
-Ordinanza sulle indicazioni di quantità
-
-b.
-c.
-
-Numero di imballaggi precon
-fezionati già controllati n
-
-cT(n)
-
-N+(n)
-
 23
 24
 25
@@ -1527,6 +1499,13 @@ N+(n)
 il numero di imballaggi preconfezionati che presentano un contenuto
 effettivo superiore o pari alla quantità nominale è inferiore al numero
 minimo N+(n) indicato nella tabella precedente; oppure
+
+O sulle indicazioni di quantità
+
+c.
+
+941.204
+
 il punto che rappresenta sul grafico la somma SF/T si trova al di sotto
 della retta BCD o sulla stessa, D escluso, sulla rappresentazione grafica
 nel documento secondo il numero 61.
@@ -1539,8 +1518,7 @@ a. il punto che rappresenta sul grafico la somma SF/T si trova al di sotto
 della retta BCD o sulla stessa, D escluso, sulla rappresentazione grafica
 nel documento secondo il numero 61; oppure
 b. il controllo è ultimato soltanto al 13esimo imballaggio preconfezionato
-e il numero degli imballaggi che presentano uno scarto F positivo è
-inferiore a quattro.
+e il numero degli imballaggi che presentano uno scarto F positivo è inferiore a quattro.
 
 723
 
@@ -1587,7 +1565,7 @@ risultato negativo secondo i numeri 741 e 742 contro il fabbricante controllato 
 
 941.204
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 4
 (art. 35)
@@ -1618,10 +1596,8 @@ Il numero di bottiglie recipienti-misura che costituiscono il campione è
 di 35.
 
 2
-
-Misurazione del volume delle bottiglie recipienti-misura
-del campione
-
+Misurazione del volume delle bottiglie recipienti-misura del
+campione
 21
 
 Le bottiglie recipienti-misura sono dapprima pesate vuote.
@@ -1638,7 +1614,7 @@ Le bottiglie-recipienti sono nuovamente pesate.
 24
 
 Il controllo è effettuato servendosi di uno strumento di misura adatto che
-adempie i requisiti dell’ordinanza del 15 febbraio 200622 sugli strumenti di
+adempie i requisiti dell’ordinanza del 15 febbraio 200624 sugli strumenti di
 misurazione e delle pertinenti disposizioni esecutive del DFGP.
 
 25
@@ -1646,48 +1622,51 @@ misurazione e delle pertinenti disposizioni esecutive del DFGP.
 L’errore nella misura del volume non deve superare 1/5 dell’errore massimo
 tollerato corrispondente al volume nominale della bottiglia recipientemisura.
 
-22
+3
+
+Elaborazione dei risultati
+
+31
+
+Si calcola:
+a. la media ̅ secondo la seguente formula, tenendo conto che
+sono i
+volumi misurati delle 35 bottiglie recipienti-misura del campione:
+
+̅=
+24
 
 24
 
 RS 941.210
 
-Ordinanza sulle indicazioni di quantità
-
-3
-31
-
-Elaborazione dei risultati
-Si calcola:
-a. la media 𝑥̅ secondo la seguente formula, tenendo conto che 𝑥𝑖 sono i
-volumi misurati delle 35 bottiglie recipienti-misura del campione:
-
-𝑥̅ =
-b.
-
-c.
-
 1
 35
 
 ∑35
-𝑖=1 𝑥𝑖
+=1
+
+941.204
+
+O sulle indicazioni di quantità
+
+b.
 
 lo scarto tipo s dei volumi misurati del campione, secondo la seguente
 formula:
 
-𝑠=
+=
+c.
 
 32
-
-941.204
 
 1
 34
 
-2
 ∗ ∑35
-𝑖=1(𝑥𝑖 − 𝑥̅ )
+=1(
+
+− ̅ )2
 
 il limite superiore caratteristico TO (somma del volume indicato e
 dell’errore massimo tollerato su tale volume) e il limite inferiore caratteristico TU (differenza tra il volume nominale e l’errore massimo tollerato su tale volume).
@@ -1695,9 +1674,9 @@ dell’errore massimo tollerato su tale volume) e il limite inferiore caratteris
 La partita è dichiarata conforme se i valori della media e dello scarto tipo
 soddisfano contemporaneamente le tre seguenti disequazioni:
 
-𝑥̅ + 1.57 ∗ 𝑠 ≤ TO
-𝑥̅ − 1.57 ∗ 𝑠 ≥ TU
-𝑠 ≤ 0.266 ∗ (TO − TU )
+̅ + 1.57 ∗ ≤ TO
+̅ − 1.57 ∗ ≥ TU
+≤ 0.266 ∗ (TO − TU )
 
 25
 
@@ -1705,4 +1684,4 @@ soddisfano contemporaneamente le tre seguenti disequazioni:
 
 26
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
