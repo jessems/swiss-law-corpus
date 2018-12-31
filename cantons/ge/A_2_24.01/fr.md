@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2018-08-29"
-source: "https://www.lexfind.ch/tolv/180529/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/180530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -309,11 +309,10 @@ Conseil de direction
 
 1 La rémunération annuelle, toutes indemnités comprises, versée en 13 mensualités, des membres du conseil de direction de la Haute école spécialisée de Suisse occidentale –
 Genève est fixée comme suit :
-a) directeur général 240 000 francs
-b) directeurs d’école 220 000 francs
-Les modalités de versement du 13 e salaire figurant dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et
-des établissements hospitaliers, du 21 décembre 1973, sont applicables par analogie. La rémunération est adaptée chaque année à l’évolution du coût de la vie sur la base des mêmes
-critères que ceux arrêtés par le Conseil d’Etat pour les membres du personnel de l’administration cantonale.
+a) directeur général 250 000 francs
+b) directeurs d’école 230 000 francs
+Les modalités de versement du 13 e salaire et celles relatives à l'adaptation au coût de la vie prévues dans la loi concernant le traitement et les diverses prestations alloués aux
+membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont applicables.(2)
 2 Il n’y a pas d’indemnités forfaitaires pour frais.
 Conseil d’orientation stratégique
 
@@ -537,8 +536,11 @@ R sur l’organisation des institutions de droit public
 01.06.2018
 
 22.08.2018
+14.11.2018
 
 29.08.2018
+01.01.2019
 
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 34/c, 36
+2. n.t. : 15/1
