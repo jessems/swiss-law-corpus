@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2018)
+du 10 novembre 1993 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -643,7 +643,7 @@ l’indemnité journalière ou de la rente d’invalidité
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
 compte pour le calcul de l’indemnité journalière et, selon l’art. 40, al. 3, de la loi,
-pour le calcul de la rente d’invalidité s’élève à 152 276 francs.54
+pour le calcul de la rente d’invalidité s’élève à 154 256 francs.54
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -677,8 +677,8 @@ Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’as
 en vigueur depuis le 1er janv. 1996 (RO 1995 3867).
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 4393).
-Nouvelle teneur selon l’art. 5 de l’O AM du 9 nov. 2016 sur l’adaptation, en vigueur
-depuis le 1er janv. 2017 (RO 2016 4417).
+Nouvelle teneur selon l’art. 5 de l’O AM du 31 oct. 2018 sur l’adaptation, en vigueur
+depuis le 1er janv. 2019 (RO 2018 4147).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -978,7 +978,7 @@ Art. 28a
 
 Primes pour les prestations en cas de maladie
 
-1 La prime mensuelle pour les prestations en cas de maladie est de 340 francs.
+1 La prime mensuelle pour les prestations en cas de maladie est de 346 francs.74
 2 La prime est réduite comme suit pour les assurés à titre professionnel dont le
 
 salaire se situe dans l’une des fourchettes suivantes:
@@ -997,7 +997,7 @@ si leur salaire dépasse le montant maximal selon la let. b et est égal ou inf�
 
 3 Le salaire défini à l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la
 
-Confédération (OPers)74, y compris la prime de fonction, l’allocation spéciale et
+Confédération (OPers)75, y compris la prime de fonction, l’allocation spéciale et
 celle liée au marché de l’emploi selon les art. 46, 48 et 50 OPers, est déterminant
 pour la réduction.
 4 La partie des primes afférente au risque de maladie des assurés à titre professionnel
@@ -1010,6 +1010,7 @@ engagés à plein temps.
 72
 73
 74
+75
 
 14
 
@@ -1021,20 +1022,22 @@ Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1e
 (RO 2005 2885).
 Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6345).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4145).
 RS 172.220.111.3
 
 Assurance militaire. O
 
-Art. 28b
+Art. 28b76
 
 833.11
 
-Prime pour les prestations en cas d’accident des assurés auprès
-de l’assurance de base facultative
+Prime pour les prestations en cas d’accident des assurés
+auprès de l’assurance de base facultative
 
 Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif),
 le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime
-pour les prestations en cas de maladie, s’élève à 24 francs par mois.
+pour les prestations en cas de maladie, s’élève à 30 francs par mois.
 Art. 28c
 
 Prélèvement des primes des assurés à titre professionnel
@@ -1061,6 +1064,9 @@ Adaptation de la prime et du supplément
 d’accidents (CNA) présente chaque année avant la fin du mois de juillet à l’Office
 fédéral de la santé publique (OFSP) une proposition d’adaptation des primes pour
 l’année suivante. La proposition se fonde sur un récapitulatif commenté concernant:
+
+76
+
 a.
 
 les coûts déterminants des maladies des assurés à titre professionnel et des
@@ -1093,16 +1099,18 @@ f.
 le nombre d’assurés qui bénéficient d’une réduction de prime ainsi que le
 total de réductions de primes accordées;
 
-g.
-
-le nombre d’assurés à titre professionnel et d’assurés auprès de l’assurance
-de base facultative.
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4145).
 
 15
 
 833.11
+g.
 
 Assurance militaire
+
+le nombre d’assurés à titre professionnel et d’assurés auprès de l’assurance
+de base facultative.
 
 2 Les informations selon l’al. 1 sont fournies séparément pour l’année précédente,
 
@@ -1128,7 +1136,7 @@ Section 3
 
 Relations avec des tiers
 
-Art. 2975
+Art. 2977
 
 Coordination en général
 
@@ -1155,13 +1163,10 @@ Coordination avec l’assurance-accidents
 1 Est réputé directement tenu de verser les prestations, en vertu de l’art. 76 de la loi,
 
 l’assureur qui doit allouer des prestations en raison de l’aggravation effective de
-l’affection.76
-2 Tant qu’il est tenu de verser les prestations pour l’aggravation effective de l’affec-
+l’affection.78
 
-tion, l’assureur doit également allouer des prestations pour les séquelles tardives et
-
-75
-76
+77
+78
 
 16
 
@@ -1174,6 +1179,9 @@ Assurance militaire. O
 
 833.11
 
+2 Tant qu’il est tenu de verser les prestations pour l’aggravation effective de l’affec-
+
+tion, l’assureur doit également allouer des prestations pour les séquelles tardives et
 les rechutes résultant d’un accident antérieur. Les prestations seront ensuite allouées
 par l’assureur qui était tenu de verser les prestations pour l’accident antérieur.
 3 Lorsque le bénéficiaire d’une rente allouée par suite d’un premier accident est vic-
@@ -1192,17 +1200,17 @@ pour les suites de celui-ci.
 5 Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire,
 
 l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
-6 …77
+6 …79
 
-Art. 3278
+Art. 3280
 
 Imputation des prestations de l’AVS, de l’AI ou de l’AA
 
 1 En cas de cumul d’une rente de l’assurance militaire avec une rente de l’assurance-
 
 vieillesse et survivants, de l’assurance-invalidité ou de l’assurance-accidents, sont
-entièrement pris en considération, sous réserve des al. 2 et 3:79
-a.80 les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité
+entièrement pris en considération, sous réserve des al. 2 et 3:81
+a.82 les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité
 ainsi que de l’assurance-accidents lorsqu’elles sont en concours avec les
 rentes de l’assurance militaire; les rentes de veuves ou de veufs et
 d’orphelins sont cumulées;
@@ -1216,11 +1224,10 @@ les revenus d’une activité lucrative que le bénéficiaire d’une rente de l
 
 2 Est déterminant pour le calcul de la réduction, le gain annuel qui sert de base à la
 
-rente de l’assurance militaire ou qui lui servirait de base si la limite de gain supérieure prévue par l’art. 28, al. 4, de la loi n’était pas prise en considération. Cette
-77
-78
-79
+rente de l’assurance militaire ou qui lui servirait de base si la limite de gain supé79
 80
+81
+82
 
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3937).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
@@ -1236,6 +1243,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 
 Assurance militaire
 
+rieure prévue par l’art. 28, al. 4, de la loi n’était pas prise en considération. Cette
 limite de réduction est soumise aux adaptations prescrites à l’art. 43, al. 3, de la loi,
 et ne peut être révisée seule.
 3 Les dispositions relatives à la réduction de la rente sont applicables par analogie à
@@ -1243,9 +1251,9 @@ l’indemnité journalière.
 
 Section 4
 
-Procédure administrative et voies de droit81
+Procédure administrative et voies de droit83
 
-Art. 32a82
+Art. 32a84
 
 Préavis
 
@@ -1258,7 +1266,7 @@ Assistance juridique gratuite dans la procédure administrative
 
 1 Le droit à l’assistance juridique gratuite dans la procédure administrative naît à
 
-condition que:83
+condition que:85
 a.
 
 le requérant soit dans le besoin et ne connaisse pas le droit;
@@ -1273,20 +1281,20 @@ le cas d’assurance soit de grande portée pour le requérant et concerne des
 questions de droit ou de fait difficiles.
 
 1bis Lorsque l’assurance militaire communique un préavis en vertu de l’art. 32a, le
-droit à l’assistance gratuite naît à partir de l’envoi de ce préavis.84
+droit à l’assistance gratuite naît à partir de l’envoi de ce préavis.86
 2 L’assurance militaire se prononce sur les demandes d’assistance juridique gratuite
 
 par décision incidente.
 3 Si la demande est acceptée, l’assuré a le libre choix de l’avocat. S’il n’en fait pas
 
 usage, l’assurance militaire engage un avocat de son choix.
-4 …85
+4 …87
 
-81
-82
 83
 84
 85
+86
+87
 
 18
 
@@ -1303,7 +1311,7 @@ Abrogé par le ch. 3 de l’annexe à l’O du 9 nov. 2016, avec effet au 1er ja
 
 Assurance militaire. O
 
-Art. 3486
+Art. 3488
 
 833.11
 
@@ -1312,12 +1320,12 @@ Recours formé par l’OFSP
 1 Les tribunaux arbitraux cantonaux prévus à l’art. 27 de la loi et les tribunaux can-
 
 tonaux des assurances prévus à l’art. 57 LPGA doivent communiquer leurs décisions
-à l’OFSP.87
+à l’OFSP.89
 2 L’OFSP a qualité pour former un recours devant le Tribunal fédéral contre les
 
 décisions visées à l’al. 1.
 
-Section 4a88 Communication de données
+Section 4a90 Communication de données
 Art. 34a
 
 Frais de communication et de publication de données
@@ -1327,7 +1335,7 @@ Frais de communication et de publication de données
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative89.
+procédure administrative91.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -1336,16 +1344,16 @@ l’art. 95a, al. 4, de la loi.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 pour d’autres justes motifs.
 
-Art. 34b90
-Art. 3591
+Art. 34b92
+Art. 3593
 
-86
-
-87
 88
+
 89
 90
 91
+92
+93
 
 Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant
 adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le
@@ -1363,13 +1371,13 @@ Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au le 1er janv. 2001
 
 833.11
 
-Section 592
+Section 594
 
 Assurance militaire
 
-Gestion de l’assurance militaire93
+Gestion de l’assurance militaire95
 
-Art. 35a94
+Art. 35a96
 1 La Caisse nationale suisse d’assurance en cas d’accidents (CNA) gère l’assurance
 
 militaire en tant qu’assurance sociale à part entière selon la convention passée entre
@@ -1380,13 +1388,13 @@ personnel.
 3 En cas de demandes en dommages et intérêts pour des affections causées à des
 
 civils et dont répond la Confédération conformément à la loi fédérale du 3 février
-1995 sur l’armée et l’administration militaire95, l’assurance militaire élucide les faits
+1995 sur l’armée et l’administration militaire97, l’assurance militaire élucide les faits
 pour le compte du Centre de dommages du Département fédéral de la défense, de la
 protection de la population et des sports et, le cas échéant, procède à l’appréciation
 médicale.
-Art. 35b96
+Art. 35b98
 
-Section 697
+Section 699
 
 Dispositions finales
 
@@ -1394,30 +1402,29 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 1964 sur l’assurance militaire98 et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire99 sont abrogés.
-Art. 37100
+L’ordonnance du 20 mars 1964 sur l’assurance militaire100 et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire101 sont
+abrogés.
+Art. 37102
 
-92
+94
 
 Introduit par le ch. I de l’O du 6 juin 1994, en vigueur depuis le 1er juil. 1994
 (RO 1994 1400).
-93
-Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
-(RO 2005 2885).
-94
-Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
-(RO 2005 2885).
 95
-RS 510.10
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
+(RO 2005 2885).
 96
-Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
+(RO 2005 2885).
 97
-Anciennement section 5.
+RS 510.10
 98
-[RO 1964 258, 1971 994, 1983 1826, 1992 2100]
+Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
 99
-[RO 1968 630, 1979 14]
-100 Abrogé par le ch. IV 54 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+Anciennement section 5.
+100 [RO 1964 258, 1971 994, 1983 1826, 1992 2100]
+101 [RO 1968 630, 1979 14]
+102 Abrogé par le ch. IV 54 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 20
@@ -1426,14 +1433,14 @@ Assurance militaire. O
 
 833.11
 
-Art. 38101
+Art. 38103
 Art. 39
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-101
+103
 
 Abrogé par le ch. I de l’O du 19 nov. 1997, avec effet au 1er janv. 1998 (RO 1997 2751).
 
