@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/5248/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/5832/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté relatif à la conservation du patrimoine architectural alpestre
 
-du 10.04.1990 (version entrée en vigueur le 01.01.2018)
+du 10.04.1990 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -106,7 +106,7 @@ D = Sans qualification particulière – Construction sans caractère significat
 
 Pour les immeubles en faveur desquels une subvention fédérale est allouée, le taux de subvention est fixé à 20 %
 
-<sup>3<sup>bis</sup></sup> En cas d'épuisement des moyens fédéraux de la convention programme 2016–2020, le taux cantonal pour les couvertures en bardeaux ou tavillons traditionnels peut être augmenté à 20 % pour les demandes qui remplissent les conditions d'octroi de subvention fédérale et qui ont été déposées avant le 31 décembre 2018. Passé ce délai, l'alinéa 3 est applicable.
+<sup>3<sup>bis</sup></sup> En cas d'épuisement des moyens fédéraux de la convention programme, le taux cantonal pour les couvertures en bardeaux ou tavillons traditionnels peut être augmenté à 20 % pour les demandes remplissant les conditions d'octroi de subvention fédérale déposées avant le 31 décembre 2023. Passé ce délai, l'alinéa 3 est applicable.
 
 <sup>4</sup> Sur demande, le Service des biens culturels renseigne les propriétaires sur les démarches éventuelles à entreprendre en vue de l'octroi de subventions par d'autres autorités ou institutions.
 
@@ -180,6 +180,7 @@ BL/AGS 1990 f 117 / d 118
 | 28.08.2012 | Art. 10 | modifié | 01.09.2012 | 2012_069 |
 | 28.08.2012 | Art. 11 | modifié | 01.09.2012 | 2012_069 |
 | 19.12.2017 | Art. 8 | modifié | 01.01.2018 | 2017_120 |
+| 20.11.2018 | Art. 8 al. 3<sup>bis</sup> | modifié | 01.01.2019 | 2018_107 |
 
 # Tableau des modifications – Par article
 
@@ -199,6 +200,7 @@ BL/AGS 1990 f 117 / d 118
 | Art. 8 | modifié | 07.12.2004 | 01.01.2005 | 2004_151 |
 | Art. 8 | modifié | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 8 | modifié | 19.12.2017 | 01.01.2018 | 2017_120 |
+| Art. 8 al. 3<sup>bis</sup> | modifié | 20.11.2018 | 01.01.2019 | 2018_107 |
 | Art. 10 | modifié | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 11 | modifié | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 15 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
