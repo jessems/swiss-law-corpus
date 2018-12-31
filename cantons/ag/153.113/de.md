@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/6350/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/6352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrats
 (Delegationsverordnung, DelV)
-Vom 10. April 2013 (Stand 1. November 2018)
+Vom 10. April 2013 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
@@ -31,6 +31,7 @@ die Genehmigung der Gemeindeordnungen,
 b)
 die Genehmigung der Satzungen und der Auflösung von Gemeindeverbänden
 mit Zustimmung des Fachdepartements sowie die Kenntnisnahme des nachträglichen oder teilweisen Beitritts einer Gemeinde zu einem Gemeindeverband,
+bbis) * die Genehmigung des Erlasses beziehungsweise der Änderung der Anstaltsordnungen von selbstständigen öffentlich-rechtlichen Gemeindeanstalten,
 c)
 die Genehmigung und die Inkraftsetzung der Grundbücher,
 d)
@@ -41,7 +42,6 @@ die Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke, in
 Absprache mit der Staatskanzlei,
 g)
 die Aufsicht über die Grundbuchämter,
-
 1)
 2)
 
@@ -75,9 +75,9 @@ Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der
 IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 o) * die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Hightech Zentrum Aargau AG, der innovAARE AG und der
 VIACAR AG.
-
 § 2
 Zuständigkeit des Departements Bildung, Kultur und Sport
+1
 Das Departement Bildung, Kultur und Sport ist zuständig für
 a)
 den Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und Einrichtungen sozialer Art,
@@ -89,15 +89,14 @@ c)
 die Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule
 für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung
 der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-1
+d)
+die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
 
 2
 
 153.113
-d)
-
-die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
 e)
+
 den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum
 an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz
 (VKG) vom 4. November 2009 1) sowie den Entscheid über die Anfertigung
@@ -116,7 +115,6 @@ b)
 die Genehmigung von Projektkostenabrechnungen von Bauprojekten im Bereich Hochbau.
 § 4
 Zuständigkeit des Departements Gesundheit und Soziales
-1
 Das Departement Gesundheit und Soziales ist zuständig für
 a)
 die Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG und der
@@ -125,6 +123,8 @@ b)
 die Genehmigung von Tarifverträgen gemäss Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 3); dagegen
 kann Beschwerde beim Bundesverwaltungsgericht geführt werden (Art. 53
 KVG). Vorbehalten bleibt die Zuständigkeit des Regierungsrats für die übrigen, vom KVG der Genehmigungsbehörde übertragenen Aufgaben.
+1
+
 § 5
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 1
@@ -136,6 +136,7 @@ Entscheide gemäss § 8 des Gesetzes über den Hochwasserschutz, die Entwässeru
 c)
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und
 Landschaftsschutz (NLD) vom 26. Februar 1985 5),
+
 1)
 2)
 3)
@@ -233,7 +234,6 @@ Soweit die Departemente nachfolgend erstinstanzlich zuständig sind, verzichtet 
 Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz.
 § 10
 Zuständigkeit des Departements Volkswirtschaft und Inneres
-1
 Das Departement Volkswirtschaft und Inneres ist zuständig für
 a)
 Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die
@@ -246,6 +246,7 @@ Beschwerden gegen Verfügungen der Grundbuchämter,
 d)
 Beschwerden gegen Verfügungen des Strassenverkehrsamts,
 e) * …
+1
 
 1)
 2)
@@ -317,9 +318,9 @@ h) * Beschwerden gegen Entscheide letztinstanzlicher kommunaler Behörden, der
 Wirteprüfungskommission und des Amts für Verbraucherschutz (AVS) im
 Vollzugsbereich der kantonalen Gesetzgebung über das Gastgewerbe und den
 Kleinhandel mit alkoholhaltigen Getränken.
+
 § 13
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
-1
 Das Departement Bau, Verkehr und Umwelt ist zuständig für
 a)
 Beschwerden gegen Entscheide der Gemeinderäte
@@ -347,6 +348,8 @@ Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer
 Bewilligung,
 2.
 Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
+1
+
 § 14
 Instruktion und Entscheidfällung in nicht delegierten Bereichen
 1
@@ -398,7 +401,6 @@ Rechtsmittelverfahren geschützt hat.
 § 15 Abs. 1 gilt sinngemäss.
 § 16a * Verfahrensbeteiligung
 Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
-
 1
 
 4. Übergangs- und Schlussbestimmungen
@@ -450,6 +452,7 @@ Beschluss
 17.01.2018
 17.01.2018
 29.08.2018
+05.09.2018
 
 10
 
@@ -473,6 +476,7 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.11.2018
+01.01.2019
 
 Element
 § 2 Abs. 1, lit. g)
@@ -494,6 +498,7 @@ Element
 § 12 Abs. 1, lit. g)
 § 12 Abs. 1, lit. h)
 § 5 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. bbis)
 
 Änderung
 eingefügt
@@ -515,6 +520,7 @@ aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2013/7-6
@@ -536,11 +542,13 @@ AGS 2018/1-11
 AGS 2018/1-11
 AGS 2018/1-11
 AGS 2018/6-6
+AGS 2018/6-8
 
 153.113
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1, lit. bbis)
 § 1 Abs. 1, lit. e)
 § 1 Abs. 1, lit. o)
 § 2 Abs. 1, lit. g)
@@ -562,6 +570,7 @@ Element
 § 16a
 
 Beschluss
+05.09.2018
 27.09.2017
 29.04.2015
 10.04.2013
@@ -583,6 +592,7 @@ Beschluss
 15.03.2017
 
 Inkrafttreten
+01.01.2019
 01.01.2018
 01.07.2015
 01.01.2014
@@ -604,6 +614,7 @@ Inkrafttreten
 01.05.2017
 
 Änderung
+eingefügt
 aufgehoben
 geändert
 eingefügt
@@ -625,6 +636,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2018/6-8
 AGS 2017/9-15
 AGS 2015/3-12
 AGS 2013/7-6
