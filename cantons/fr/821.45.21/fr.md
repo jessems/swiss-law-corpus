@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen das Humane Papillomavirus"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/5528/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/5858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la vaccination contre le papillomavirus humain
 
-du 08.07.2008 (version entrée en vigueur le 01.01.2018)
+du 08.07.2008 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,9 +37,11 @@ Arrête:
 
 ###### Art. 2 Champ d'application
 
-<sup>1</sup> Le programme cantonal de vaccination contre le HPV s'applique aux filles de 11 à 14 ans, conformément aux recommandations de l'Office fédéral de la santé publique (OFSP) et de la Commission fédérale pour les vaccinations (CFV). Pour la phase de transition allant jusqu'au 30 juin 2018, il s'applique également aux filles et jeunes femmes de 15 à 26 ans.
+<sup>1</sup> Le programme cantonal de vaccination contre le HPV s'applique aux filles et jeunes femmes de 11 à 27 ans révolus, conformément aux recommandations de l'Office fédéral de la santé publique (OFSP) et de la Commission fédérale pour les vaccinations (CFV).
 
-<sup>1<sup>bis</sup></sup> Le programme s'applique également aux garçons et jeunes hommes âgés de 11 à 26 ans.
+<sup>1<sup>bis</sup></sup> Le programme s'applique également aux garçons et jeunes hommes de 11 à 27 ans révolus.
+
+<sup>1<sup>ter</sup></sup> La prise en charge du vaccin nonavalent est limitée au 31 décembre 2022.
 
 <sup>2</sup> Dans la mesure du possible, les vaccinations se font au cycle d'orientation (CO), dans le cadre des programmes de vaccination scolaires. Les filles et les garçons plus jeunes ne sont vaccinés avant le CO qu'en cas d'exception. Le cas échéant, ils sont vaccinés en cabinet privé, tout comme les personnes ayant terminé le CO.
 
@@ -132,6 +134,9 @@ Arrête:
 | 30.05.2016 | Art. 2 | modifié | 01.07.2016 | 2016_078 |
 | 30.05.2016 | Art. 6 | modifié | 01.07.2016 | 2016_078 |
 | 22.08.2017 | Art. 2 | modifié | 01.01.2018 | 2017_071 |
+| 18.12.2018 | Art. 2 al. 1 | modifié | 01.01.2019 | 2018_128 |
+| 18.12.2018 | Art. 2 al. 1<sup>bis</sup> | modifié | 01.01.2019 | 2018_128 |
+| 18.12.2018 | Art. 2 al. 1<sup>ter</sup> | introduit | 01.01.2019 | 2018_128 |
 
 # Tableau des modifications – Par article
 
@@ -144,6 +149,9 @@ Arrête:
 | Art. 2 | modifié | 21.08.2012 | 01.09.2012 | 2012_067 |
 | Art. 2 | modifié | 30.05.2016 | 01.07.2016 | 2016_078 |
 | Art. 2 | modifié | 22.08.2017 | 01.01.2018 | 2017_071 |
+| Art. 2 al. 1 | modifié | 18.12.2018 | 01.01.2019 | 2018_128 |
+| Art. 2 al. 1<sup>bis</sup> | modifié | 18.12.2018 | 01.01.2019 | 2018_128 |
+| Art. 2 al. 1<sup>ter</sup> | introduit | 18.12.2018 | 01.01.2019 | 2018_128 |
 | Art. 3 | modifié | 06.07.2010 | 01.07.2010 | 2010_081 |
 | Art. 4 | modifié | 30.06.2009 | 01.07.2009 | 2009_078 |
 | Art. 4 | modifié | 06.07.2010 | 01.07.2010 | 2010_081 |

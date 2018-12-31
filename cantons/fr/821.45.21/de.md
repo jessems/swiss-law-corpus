@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen das Humane Papillomavirus"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/5528/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/5858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Impfung gegen das Humane Papillomavirus
 
-vom 08.07.2008 (Fassung in Kraft getreten am 01.01.2018)
+vom 08.07.2008 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,9 +37,11 @@ beschliesst:
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Das kantonale HPV-Impfprogramm wird gemäss den Empfehlungen des Bundesamtes für Gesundheit (BAG) und der Eidgenössischen Kommission für Impffragen (EKIF) für Mädchen im Alter von 11 bis 14 Jahren durchgeführt. In der Übergangsphase bis 30. Juni 2018 werden auch Mädchen und junge Frauen im Alter von 15 bis 26 Jahren geimpft.
+<sup>1</sup> Das kantonale HPV-Impfprogramm wird gemäss den Empfehlungen des Bundesamtes für Gesundheit (BAG) und der Eidgenössischen Kommission für Impffragen (EKIF) für Mädchen und junge Frauen zwischen dem 11. und dem vollendeten 27. Altersjahr durchgeführt.
 
-<sup>1<sup>bis</sup></sup> Das Programm wird auch für Knaben und junge Männer im Alter von 11 bis 26 Jahren durchgeführt.
+<sup>1<sup>bis</sup></sup> Das Programm richtet sich auch an Knaben und junge Männer zwischen dem 11. und dem vollendeten 27. Altersjahr.
+
+<sup>1<sup>ter</sup></sup> Die Übernahme der Kosten für den nonavalenten Impfstoff ist bis 31. Dezember 2022 befristet.
 
 <sup>2</sup> So weit wie möglich werden die Impfungen im Rahmen der schulischen Impfprogramme auf der Orientierungsstufe (OS) durchgeführt. Nur in Ausnahmefällen werden jüngere Mädchen und Knaben vor der OS geimpft. In diesem Fall werden sie in privatärztlichen Praxen geimpft; das gilt auch für Mädchen und Knaben, die die OS beendet haben.
 
@@ -132,6 +134,9 @@ beschliesst:
 | 30.05.2016 | Art. 2 | geändert | 01.07.2016 | 2016_078 |
 | 30.05.2016 | Art. 6 | geändert | 01.07.2016 | 2016_078 |
 | 22.08.2017 | Art. 2 | geändert | 01.01.2018 | 2017_071 |
+| 18.12.2018 | Art. 2 Abs. 1 | geändert | 01.01.2019 | 2018_128 |
+| 18.12.2018 | Art. 2 Abs. 1<sup>bis</sup> | geändert | 01.01.2019 | 2018_128 |
+| 18.12.2018 | Art. 2 Abs. 1<sup>ter</sup> | eingefügt | 01.01.2019 | 2018_128 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -144,6 +149,9 @@ beschliesst:
 | Art. 2 | geändert | 21.08.2012 | 01.09.2012 | 2012_067 |
 | Art. 2 | geändert | 30.05.2016 | 01.07.2016 | 2016_078 |
 | Art. 2 | geändert | 22.08.2017 | 01.01.2018 | 2017_071 |
+| Art. 2 Abs. 1 | geändert | 18.12.2018 | 01.01.2019 | 2018_128 |
+| Art. 2 Abs. 1<sup>bis</sup> | geändert | 18.12.2018 | 01.01.2019 | 2018_128 |
+| Art. 2 Abs. 1<sup>ter</sup> | eingefügt | 18.12.2018 | 01.01.2019 | 2018_128 |
 | Art. 3 | geändert | 06.07.2010 | 01.07.2010 | 2010_081 |
 | Art. 4 | geändert | 30.06.2009 | 01.07.2009 | 2009_078 |
 | Art. 4 | geändert | 06.07.2010 | 01.07.2010 | 2010_081 |
