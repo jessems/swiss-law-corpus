@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.1"
 title: "Gesetz über die Veröffentlichung der Erlasse"
 lang: "de"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.1/versions/8575/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.1/versions/8576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5579"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Veröffentlichung der Erlasse
 
 (VEG)
 
-vom 16.10.2001 (Fassung in Kraft getreten am 01.01.2007)
+vom 16.10.2001 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -50,14 +50,25 @@ beschliesst:
 <sup>1</sup> Die Erlasse werden in folgenden amtlichen Publikationsorganen veröffentlicht:
 
 - a) Amtliche Sammlung des Kantons Freiburg;
-- b) Systematische Gesetzessammlung des Kantons Freiburg;
-- c) elektronische Publikationen.
+- b) Systematische Gesetzessammlung des Kantons Freiburg.
+- c) …
 
 <sup>2</sup> Die Bestimmungen über die ausserordentliche Veröffentlichung (Art. 15) bleiben vorbehalten.
 
-<sup>3</sup> Die wichtigsten Erlasse werden auch als Sonderdruck aus der Systematischen oder der Amtlichen Sammlung herausgegeben.
+<sup>3</sup> Die Liste der in der Amtlichen Sammlung veröffentlichten Erlasse und die ergänzenden Angaben gemäss Artikel 6 Abs. 2 werden im Amtsblatt veröffentlicht.
 
-<sup>4</sup> Im Amtsblatt wird das Inhaltsverzeichnis der Lieferungen der Amtlichen Sammlung abgedruckt.
+<sup>4</sup> Die beiden Sammlungen werden in elektronischer Form in einer gemeinsamen Datenbank veröffentlicht. Der Staatsrat kann zudem bestimmen, dass eine dieser Sammlungen oder beide zum Verkauf oder aus Gründen der Aufbewahrung und Sicherheit gedruckt werden.
+
+###### Art. 3a Interkantonales Recht
+
+<sup>1</sup> Der Staatsrat kann die Verwaltung der Veröffentlichung des interkantonalen Rechts unter folgenden Voraussetzungen einem Dritten übertragen:
+
+- a) Diese Verwaltung erfolgt gemeinsam mit mindestens drei weiteren Kantonen.
+- b) Der betreffende Dritte bietet dieselben Sicherheiten wie diejenigen gemäss Artikel 8a Abs. 2.
+- c) Die Auslagerung des Hostings und der Wartung erfüllt die Anforderungen nach Artikel 8b.
+- d) Die Erlasse werden in den Sammlungen des kantonalen Rechts in beschränkter Form veröffentlicht (Art. 13) und sind dort für die Öffentlichkeit zugänglich.
+
+<sup>2</sup> Der Staatsrat regelt die Einzelheiten in einer Verordnung.
 
 ###### Art. 4 Aufnahme nicht rechtsetzender Erlasse
 
@@ -73,31 +84,51 @@ beschliesst:
 
 <sup>1</sup> Die Amtliche Sammlung des Kantons Freiburg (Amtliche Sammlung, ASF) ist das Organ zur laufenden Veröffentlichung der Erlasse.
 
-<sup>2</sup> Sie besteht aus zwei nach Amtssprachen getrennten Sammlungen, deren Lieferungen wöchentlich erscheinen.
+<sup>2</sup> Sie enthält auch die Angaben über die formelle Gültigkeit der veröffentlichten Erlasse, insbesondere diejenigen über die Ausübung der Volksrechte, das Inkrafttreten und eine allfällige Genehmigung durch den Bund.
 
-<sup>3</sup> Das Inhaltsverzeichnis der Lieferungen enthält die Angaben über die formelle Gültigkeit der veröffentlichten Erlasse, insbesondere diejenigen über die Ausübung der Volksrechte, das Inkrafttreten und eine allfällige Genehmigung durch den Bund.
+<sup>3</sup> …
 
 ## 2.3 Systematische Gesetzessammlung
 
 ###### Art. 7
 
-<sup>1</sup> Die Systematische Gesetzessammlung des Kantons Freiburg (Systematische Gesetzessammlung, SGF) ist eine nach Sachgebieten geordnete Loseblattsammlung der Erlasse, die an einem bestimmten Stichtag in Kraft sind. Sie erscheint in zwei nach Amtssprachen getrennten Sammlungen.
+<sup>1</sup> Die Systematische Gesetzessammlung des Kantons Freiburg (Systematische Gesetzessammlung, SGF) ist eine nach Sachgebieten geordnete Sammlung der kantonalen Erlasse.
 
-<sup>2</sup> Die Stichtage der Nachführungen werden vom Staatsrat festgesetzt.
+<sup>2</sup> Die Erlasse, die in der Amtlichen Sammlung in beschränkter Form veröffentlicht werden (Art. 13), werden in der Regel in der Systematischen Gesetzessammlung auf dieselbe Weise veröffentlicht.
 
-<sup>3</sup> Die Veröffentlichung bestimmter Erlasse kann auf einen Verweis auf die Amtliche Sammlung beschränkt werden, insbesondere bei einer Geltungsdauer, die nur wenig über den Stichtag hinausgeht.
+<sup>3</sup> …
 
-<sup>4</sup> Die Erlasse, die in der Amtlichen Sammlung in beschränkter Form veröffentlicht werden (Art. 13), werden in der Regel in der Systematischen Gesetzessammlung auf dieselbe Weise veröffentlicht.
+<sup>4</sup> …
 
-## 2.4 Elektronische Publikationen
+## 2.4 Datenbank
 
-###### Art. 8
+###### Art. 8 Inhalt
 
-<sup>1</sup> Die Erlasse werden in elektronischer Form verbreitet, insbesondere um den Zugang zur geltenden Gesetzgebung und zu den erst vor kurzem veröffentlichten Erlassen zu erleichtern.
+<sup>1</sup> Die Amtliche Sammlung und die Systematische Gesetzessammlung werden in elektronischer Form in der Datenbank der freiburgischen Gesetzgebung (Datenbank, BDLF) veröffentlicht.
 
-<sup>2</sup> Die Daten müssen in Formaten verarbeitet werden, die ihre Aufbewahrung und Nutzung langfristig sicherstellen.
+<sup>2</sup> Die Datenbank muss eine einfache Einsichtnahme in die Rechtsetzungsdaten ermöglichen und dafür Suchhilfen anbieten; es muss möglich sein, rasch von einer Amtssprache zur anderen zu wechseln.
 
-<sup>3</sup> Erlaubt es die Entwicklung der Technik, die Authentizität und die Integrität der Daten zu gewährleisten, so kann der Staatsrat auch Erlassen und amtlichen Publikationen, die elektronisch veröffentlicht werden, Rechtskraft verleihen.
+<sup>3</sup> Der Staatsrat legt wenn nötig den Inhalt der Datenbank fest. Er kann insbesondere vorsehen, dass weitere Texte oder Angaben, die mit der Gesetzgebung zusammenhängen, in der Datenbank veröffentlicht werden, und die Suchhilfen festlegen, über welche die Datenbank verfügen muss.
+
+###### Art. 8a Praktische Anforderungen
+
+<sup>1</sup> Die Datenbank wird im Internet veröffentlicht und ist für die Öffentlichkeit direkt von der Website des Staates aus zugänglich.
+
+<sup>2</sup> Vollständigkeit, Echtheit und Verfügbarkeit der in der Datenbank veröffentlichten Texte sowie die langfristige Aufbewahrung und Bewirtschaftung müssen mit angemessenen organisatorischen und technischen Massnahmen, die dem Stand der Technik entsprechen, gewährleistet werden.
+
+###### Art. 8b Auslagerung
+
+<sup>1</sup> Das Hosting der Daten und der Software, mit der die Daten bewirtschaftet werden, die Wartung der Software und die Betreuung der Personen, die den Unterhalt gewährleisten, können Dritten übertragen werden.
+
+<sup>2</sup> Die betreffenden Dritten müssen die Anforderungen nach Artikel 8a Abs. 2 erfüllen.
+
+<sup>3</sup> Es müssen Massnahmen getroffen werden, damit der Staat die Kontrolle über seine Daten behält. Im Übrigen bleibt Artikel 21a vorbehalten.
+
+###### Art. 8c Gedruckte Texte
+
+<sup>1</sup> Einzelne Exemplare von Texten aus der Datenbank können in gedruckter Form bezogen werden.
+
+<sup>2</sup> Nach Bedarf kann ein Verkaufspreis gemäss Artikel 11 Abs. 1 festgelegt werden.
 
 ## 2.5 Amtsblatt
 
@@ -113,13 +144,13 @@ beschliesst:
 
 ###### Art. 10 Einsichtnahme
 
-<sup>1</sup> Jede Person kann die amtlichen Publikationsorgane sowie die Dokumente, auf die eine veröffentlichte Bestimmung verweist, bei der Staatskanzlei oder einer anderen dafür bezeichneten Verwaltungsstelle kostenlos einsehen.
+<sup>1</sup> Der Zugang zur Datenbank über das Internet ist gratis.
 
-<sup>2</sup> Die im laufenden Jahr und im Vorjahr erschienenen Ausgaben des Amtsblatts und der Amtlichen Sammlung können zudem auf den Oberämtern und den Gemeindeschreibereien kostenlos eingesehen werden.
+<sup>2</sup> Jede und jeder kann zudem die Datenbank und das Amtsblatt bei der Staatskanzlei, den Oberämtern und den Gemeindeschreibereien unentgeltlich einsehen. Diese können für die Einsichtnahme eine Vorankündigung verlangen und bestimmte Zeiten festlegen.
 
-<sup>3</sup> Für die Einsichtnahme in Gesetzesdaten, die über die Websites des Staates zugänglich gemacht werden, werden keine Gebühren erhoben.
+<sup>3</sup> …
 
-<sup>4</sup> Der Staatsrat regelt die Einsichtnahme in das Bundesrecht, die von der Bundesgesetzgebung vorgesehen ist.
+<sup>4</sup> …
 
 ###### Art. 11 Verkauf
 
@@ -135,7 +166,7 @@ beschliesst:
 
 <sup>1</sup> Die Erlasse werden sogleich nach ihrer Verabschiedung in der Amtlichen Sammlung veröffentlicht.
 
-<sup>2</sup> Die geltenden Bestimmungen werden zudem in die Systematische Gesetzessammlung und in die elektronischen Publikationen aufgenommen.
+<sup>2</sup> …
 
 ###### Art. 13 Beschränkte Veröffentlichung – Fälle
 
@@ -149,7 +180,7 @@ beschliesst:
 
 <sup>1</sup> Die geltende Fassung der Dokumente, auf die verwiesen wird, muss bei einer dafür bezeichneten Verwaltungsstelle kostenlos eingesehen werden können.
 
-<sup>2</sup> Bei Verweisen auf Dokumente, die nicht in kantonalen, eidgenössischen oder internationalen amtlichen Publikationsorganen veröffentlicht sind, wird ein Exemplar dieser Dokumente mit einer Kopie des Erlasses, der auf sie verweist, sogleich dem Staatsarchiv abgeliefert.
+<sup>2</sup> Bei Verweisen auf Dokumente, die nicht in kantonalen, interkantonalen, eidgenössischen oder internationalen amtlichen Publikationsorganen veröffentlicht sind, wird ein Exemplar dieser Dokumente mit einer Kopie des Erlasses, der auf sie verweist, sogleich dem Staatsarchiv abgeliefert.
 
 <sup>3</sup> Bei jeder Neufassung eines Dokuments, auf das verwiesen wird, wird gleich verfahren.
 
@@ -189,7 +220,7 @@ beschliesst:
 
 <sup>3</sup> Das Datum, an dem ein Erlass in Kraft tritt, muss ausdrücklich bestimmt werden und in der Regel auf einen späteren Zeitpunkt fallen als die voraussichtliche Veröffentlichung in der Amtlichen Sammlung.
 
-<sup>4</sup> Der Zeitpunkt des Inkrafttretens muss, soweit möglich, mit einem der Stichtage der Systematischen Gesetzessammlung zusammenfallen.
+<sup>4</sup> …
 
 ###### Art. 20 Massgebender Text – Sprache
 
@@ -200,11 +231,20 @@ beschliesst:
 - a) die genehmigungspflichtigen oder für den Beitritt bestimmten Erlasse, deren Original es nur in einer Sprache gibt;
 - b) die Vereinbarungen, bei denen das interkantonale oder das internationale Recht die massgebende Fassung bestimmt.
 
-###### Art. 21 Massgebender Text – Publikationen
+###### Art. 21 Massgebender Text – Veröffentlichungen
 
-<sup>1</sup> Weichen amtliche Publikationsorgane voneinander ab, so ist die in der Amtlichen Sammlung veröffentlichte Fassung massgebend, es sei denn, eine Berichtigung oder Anpassung nach den Artikeln 22–25 sei vorgenommen worden.
+<sup>1</sup> Die Erlasse und die Angaben über ihre formelle Gültigkeit und ihre Berichtigungen, wie sie in der Amtlichen Sammlung und in der Systematischen Gesetzessammlung veröffentlicht werden, sind für ihren Inhalt verbindlich. Folgende Bestimmungen bleiben vorbehalten:
 
-<sup>2</sup> Weichen die gedruckte und die elektronische Fassung desselben Publikationsorgans voneinander ab, so geht die gedruckte Fassung vor.
+- a) Weicht die Fassung der Amtlichen Sammlung von derjenigen der Systematischen Gesetzessammlung ab, so ist die Fassung der Amtlichen Sammlung massgebend, es sei denn, eine Berichtigung oder Anpassung nach den Artikeln 22–25 sei vorgenommen worden.
+- b) Weichen die gedruckte und die elektronische Fassung desselben Publikationsorgans voneinander ab, so geht die elektronische Fassung vor.
+
+<sup>2</sup> Diese Bestimmungen gelten nicht für interkantonale oder internationale Verträge.
+
+###### Art. 21a Archivierung
+
+<sup>1</sup> Die in der Datenbank veröffentlichten Gesetzessammlungen müssen beim Staatsarchiv in regelmässigen Abständen und in einem elektronischen Format, das ihre langfristige Aufbewahrung gewährleistet, abgelegt werden.
+
+<sup>2</sup> Bei Bedarf legt der Staatsrat den Umfang dieser Anforderung genauer fest und bestimmt die Modalitäten der Ablage.
 
 # 5 Verfahren zur Berichtigung und Anpassung
 
@@ -227,13 +267,17 @@ beschliesst:
 
 ###### Art. 24 Terminologische Anpassung
 
-<sup>1</sup> Bei einer Änderung der Bezeichnung einer Behörde, einer Verwaltungseinheit oder eines Erlasses sowie in ähnlichen Fällen können die Vollzugsorgane für die amtlichen Publikationen selbst eine terminologische Anpassung der systematischen Publikationen und der Einzelausgaben vornehmen.
+<sup>1</sup> Bei einer Änderung der Bezeichnung einer Behörde, einer Verwaltungseinheit oder eines Erlasses sowie in ähnlichen Fällen können die Vollzugsorgane für die amtlichen Publikationen selbst eine terminologische Anpassung der systematischen Publikationen vornehmen.
 
 <sup>2</sup> Sie informieren zuvor die federführende Direktion. Zudem wird in der Amtlichen Sammlung ein entsprechender Hinweis veröffentlicht.
 
+###### Art. 24a Anpassung der Präsentation
+
+<sup>1</sup> Die Organe, die für die amtliche Veröffentlichung zuständig sind, dürfen die Struktur und die formale Präsentation der Erlasse, die in der Amtlichen Sammlung und in der Systematischen Gesetzessammlung veröffentlicht werden, an die Erfordernisse der Datenbank und an das elektronische Format der Daten anpassen, sofern der Sinn der Erlasse nicht verändert wird.
+
 ###### Art. 25 Für ungültig erklärte Erlasse
 
-<sup>1</sup> Hebt das Bundesgericht oder eine andere zuständige Behörde einen Erlass ganz oder teilweise auf, so nimmt der Staatsrat dies zur Kenntnis und lässt in der Amtlichen Sammlung einen Hinweis darauf veröffentlichen. Die aufgehobenen Bestimmungen werden bei der nächsten Nachführung aus den systematischen Publikationen entfernt.
+<sup>1</sup> Hebt das Bundesgericht oder eine andere zuständige Behörde einen Erlass ganz oder teilweise auf, so nimmt der Staatsrat dies zur Kenntnis und lässt in der Amtlichen Sammlung einen Hinweis darauf veröffentlichen. Die aufgehobenen Bestimmungen werden aus den systematischen Publikationen entfernt.
 
 <sup>2</sup> Sind neue Regeln, für die der Grosse Rat zuständig ist, erforderlich, so kann der Staatsrat eine vorläufige Regelung erlassen.
 
@@ -300,6 +344,41 @@ BL/AGS 2001 f 461 / d 468
 | 16.10.2001 | Erlass | Grunderlass | 01.01.2002 | BL/AGS 2001 f 461 / d 468 |
 | 06.09.2006 | Art. 1 | geändert | 01.01.2007 | 2006_099 |
 | 06.09.2006 | Art. 5 | geändert | 01.01.2007 | 2006_099 |
+| 03.11.2016 | Art. 3 Abs. 1, b) | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3 Abs. 1, c) | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3 Abs. 3 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3 Abs. 4 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3a | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 6 Abs. 2 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 6 Abs. 3 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 Abs. 1 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 Abs. 2 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 Abs. 3 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 Abs. 4 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Abschnitt 2.4 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 | Titel geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 Abs. 1 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 Abs. 2 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 Abs. 3 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8a | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8b | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8c | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 Abs. 1 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 Abs. 2 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 Abs. 3 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 Abs. 4 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 12 Abs. 2 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 14 Abs. 2 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 19 Abs. 4 | aufgehoben | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 | Titel geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 Abs. 1 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 Abs. 1, a) | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 Abs. 1, b) | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 Abs. 2 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21a | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 24 Abs. 1 | geändert | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 24a | eingefügt | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 25 Abs. 1 | geändert | 01.01.2019 | 2016_142 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -307,6 +386,41 @@ BL/AGS 2001 f 461 / d 468
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.10.2001 | 01.01.2002 | BL/AGS 2001 f 461 / d 468 |
 | Art. 1 | geändert | 06.09.2006 | 01.01.2007 | 2006_099 |
+| Art. 3 Abs. 1, b) | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3 Abs. 1, c) | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3 Abs. 3 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3 Abs. 4 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3a | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
 | Art. 5 | geändert | 06.09.2006 | 01.01.2007 | 2006_099 |
+| Art. 6 Abs. 2 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 6 Abs. 3 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 Abs. 2 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 Abs. 3 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 Abs. 4 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Abschnitt 2.4 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 | Titel geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 Abs. 2 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 Abs. 3 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8a | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8b | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8c | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 Abs. 2 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 Abs. 3 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 Abs. 4 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 12 Abs. 2 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 14 Abs. 2 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 19 Abs. 4 | aufgehoben | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 | Titel geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 Abs. 1, a) | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 Abs. 1, b) | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 Abs. 2 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21a | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 24 Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 24a | eingefügt | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 25 Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
 
 [^1]: Datum des Inkrafttretens: 1. Januar 2002 (StRB 04.12.2001).
