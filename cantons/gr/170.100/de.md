@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50261/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/50262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -1137,9 +1137,9 @@ AGS Fundstelle
 170.100-A1
 
 Anhang 1: Art. 1 Abs. 2
-(Stand 1. Januar 2018)
+(Stand 1. Januar 2019)
 
-Die Gemeinden sind wie folgt den Wahlkreisen zugeordnet 1:
+Die Gemeinden sind wie folgt den Wahlkreisen zugeordnet1:
 Wahlkreis
 Alvaschein
 Avers
@@ -1225,7 +1225,7 @@ Val Müstair
 
 Samnaun, Valsot
 Bonaduz, Domat/Ems, Rhäzüns
-Hinterrhein, Nufenen, Splügen, Sufers
+Rheinwald, Sufers
 Cama, Grono, Roveredo, San Vittore
 Breil/Brigels
 Safiental
