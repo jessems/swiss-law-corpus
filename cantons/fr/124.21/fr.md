@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/31197/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/31198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "pdf"
 ---
 
 124.21
 Ordonnance concernant la Feuille officielle
-du 21.12.2010 (version entrée en vigueur le 01.01.2016)
+du 21.12.2010 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 9 al. 3 de la loi du 16 octobre 2001 sur la publication des actes
@@ -62,6 +62,45 @@ Art. 4a
 Parution
 1
 La Feuille officielle paraît hebdomadairement, en principe le vendredi.
+Art. 4b
+Prix de vente
+1
+Les prix pour la Feuille officielle sont les suivants:
+a) Abonnement annuel papier: Fr. 87
+b) Abonnement annuel numérique (version électronique + version e-paper): Fr. 78
+c) Abonnement annuel combiné (papier + numérique): Fr. 97
+d) Vente au numéro individuel de la version papier: Fr. 2
+2
+Le prix à payer pour les insertions dans la Feuille officielle est fixé en ac cord avec la Chancellerie d'Etat.
+3
+Le prix de vente des autres publications officielles est fixé par la Chancellerie d'Etat. Pour le Bulletin officiel des séances du Grand Conseil, il l'est
+sur la proposition du Secrétariat du Grand Conseil.
+Art. 4c
+Gratuité
+1
+Obtiennent d'office un abonnement gratuit à la Feuille officielle:
+a) les communes du canton ainsi que l'Association des communes fribourgeoises;
+b) les préfectures et l'Autorité cantonale de la transparence et de la protection des données;
+c) les autorités judiciaires du canton.
+2
+Obtiennent, sur demande, un abonnement gratuit à la Feuille officielle:
+a) les membres du Conseil d'Etat et du Grand Conseil;
+b) le Secrétariat du Grand Conseil;
+c) les personnes du canton élues aux Chambres fédérales;
+d) les associations de communes et les agglomérations;
+
+2
+
+124.21
+e)
+
+la Chancellerie fédérale, les tribunaux fédéraux et les offices fédéraux
+intéressés;
+f)
+les universités suisses.
+3
+Les Directions et leurs unités administratives reçoivent, sur demande, un
+abonnement numérique gratuit.
 Art. 5
 Modification
 1
@@ -73,7 +112,7 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1 er janvier 2011.
 
-2
+3
 
 124.21
 Tableau des modifications – Par date d'adoption
@@ -83,19 +122,27 @@ Elément touché
 
 21.12.2010
 30.11.2015
+27.11.2018
+27.11.2018
 
 Acte
 Art. 4a
+Art. 4b
+Art. 4c
 
 Type de
 modification
 acte de base
+introduit
+introduit
 introduit
 
 Entrée en
 vigueur
 01.01.2011
 01.01.2016
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -103,27 +150,39 @@ Entrée en
 vigueur
 01.01.2011
 01.01.2016
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
 2010_163
 2015_124
+2018_110
+2018_110
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4a
+Art. 4b
+Art. 4c
 
 Type de
 modification
 acte de base
 introduit
+introduit
+introduit
 
 Adoption
 21.12.2010
 30.11.2015
+27.11.2018
+27.11.2018
 
-3
+4
 
 2010_163
 2015_124
+2018_110
+2018_110

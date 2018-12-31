@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/31197/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/31198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "pdf"
 ---
 
 124.21
 Verordnung über das Amtsblatt
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2016)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 9 Abs. 3 des Gesetzes vom 16. Oktober 2001 über die
@@ -56,6 +56,46 @@ Art. 4a
 Erscheinungsweise
 1
 Das Amtsblatt erscheint wöchentlich, grundsätzlich am Freitag.
+Art. 4b
+Verkaufspreis
+1
+Die Preise für das Amtsblatt sind:
+a) Jahresabonnement Papier: 87 Franken
+b) Jahresabonnement digital (elektronische Version + E-Paper): 78 Franken
+c) kombiniertes Jahresabonnement (Papier + digital): 97 Franken
+d) Einzelnummer Papier: 2 Franken
+2
+Der Preis für die Veröffentlichung von Texten im Amtsblatt wird mit der
+Zustimmung der Staatskanzlei festgelegt.
+3
+Die Staatskanzlei legt den Preis der übrigen amtlichen Veröffentlichungen
+fest. Für das Amtliche Tagblatt der Sitzungen des Grossen Rates wird er auf
+Antrag des Sekretariats des Grossen Rates festgelegt.
+Art. 4c
+Unentgeltlichkeit
+1
+Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
+a) die Gemeinden des Kantons und der Freiburger Gemeindeverband;
+b) die Oberämter und die Behörde für Öffentlichkeit und Datenschutz;
+c) die Gerichtsbehörden des Kantons.
+2
+Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
+a) die Mitglieder des Staatsrats und des Grossen Rates;
+b) das Sekretariat des Grossen Rates;
+c) die freiburgischen National- und Ständerätinnen und -räte;
+d) die Gemeindeverbände und die Agglomerationen;
+e) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten
+Bundesämter;
+f)
+die schweizerischen Universitäten.
+
+2
+
+124.21
+3
+
+Die Direktionen und ihre Verwaltungseinheiten erhalten auf Verlangen ein
+kostenloses digitales Jahresabonnement.
 Art. 5
 Änderung bisherigen Rechts
 1
@@ -66,45 +106,69 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-2
+3
 
 124.21
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 21.12.2010
 30.11.2015
+27.11.2018
+27.11.2018
 
 Berührtes Element
 Erlass
 Art. 4a
+Art. 4b
+Art. 4c
 
 Änderungstyp
 Grunderlass
 eingefügt
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2011
-2010_163
 01.01.2016
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2010_163
 2015_124
+2018_110
+2018_110
+
+Inkrafttreten
+01.01.2011
+01.01.2016
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2010_163
+2015_124
+2018_110
+2018_110
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 4a
+Art. 4b
+Art. 4c
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 eingefügt
 
 Beschluss
 21.12.2010
 30.11.2015
+27.11.2018
+27.11.2018
 
-3
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2011
-2010_163
-01.01.2016
-2015_124
+4
