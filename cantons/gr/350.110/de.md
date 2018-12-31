@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/52249/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/52252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Januar 2017)
+Vom 21. Dezember 2010 (Stand 1. Januar 2019)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
@@ -144,6 +144,8 @@ Soweit das Inkasso der Finanzverwaltung obliegt, sind ihr die Entscheide im Disp
 Entscheide, in denen unentgeltliche Rechtspflege gewährt wird, sind der Steuerverwaltung im Dispositiv mitzuteilen.
 5
 Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzu teilen, für deren Vollzug es zuständig ist. *
+6
+Der Kantonspolizei sind Verurteilungen, Freisprüche, Einstellungen und Nichtanhandnahmeverfügungen mitzuteilen. *
 Art. 7
 
 Meldung von Strafverfahren und Urteilen an Behörden
@@ -163,10 +165,7 @@ e)
 andere disziplinar- oder aufsichtsrechtliche Massnahmen;
 f)
 der Entzug einer ausländerrechtlichen Bewilligung oder andere ausländerrechtliche Massnahmen.
-2
-Die Meldepflicht setzt einen sachlichen Zusammenhang zwischen strafbarem Verhalten und ausserstrafrechtlicher Massnahme voraus. Die Staatsanwaltschaft und die
-jeweilige Aufsichtsbehörde verständigen sich über die entsprechenden Sachverhalte
-sowie die Form und den Umfang der Meldung.
+
 1)
 2)
 3)
@@ -178,12 +177,15 @@ Art. 29 EGzStPO, BR 350.100
 3
 
 350.110
+2
+
+Die Meldepflicht setzt einen sachlichen Zusammenhang zwischen strafbarem Verhalten und ausserstrafrechtlicher Massnahme voraus. Die Staatsanwaltschaft und die
+jeweilige Aufsichtsbehörde verständigen sich über die entsprechenden Sachverhalte
+sowie die Form und den Umfang der Meldung.
 3
-4
-
 Die Meldung erfolgt in der Regel an die jeweilige Aufsichtsbehörde.
+4
 Spezialgesetzliche Meldepflichten bleiben vorbehalten.
-
 Art. 8
 2. Anwendungsbereiche
 1
@@ -234,10 +236,6 @@ a)
 als rechtsmedizinisches Institut: die Abteilung für Rechtsmedizin des Kantonsspitals Graubünden;
 b)
 als Institution für Kinder- und Jugendpsychiatrie: die Stiftung Kinder- und Jugendpsychiatrie Graubünden;
-c)
-als Institution für Kindesschutz: die Kindesschutzgruppe des Kantonsspitals
-Graubünden.
-
 1)
 2)
 
@@ -247,6 +245,11 @@ SR 312.0
 Art. 34 EGzStPO, BR 350.100
 
 350.110
+c)
+
+als Institution für Kindesschutz: die Kindesschutzgruppe des Kantonsspitals
+Graubünden.
+
 Art. 10
 2. Fachbereiche
 1
@@ -302,7 +305,12 @@ Fr. 50.– bis 500.–
 b)
 Untersuchung und Entscheid im Strafbefehlsverfahren bei Übertretungen
 Fr. 100.– bis 1000.–
+
+5
+
+350.110
 c)
+
 Untersuchung und Entscheid in anderen Strafbefehlsverfahren
 Fr. 100.– bis
 2000.–
@@ -311,12 +319,7 @@ Untersuchung durch die Staatsanwaltschaft
 Fr. 200.– bis 20 000.–
 e)
 Erlass von nachträglichen und selbstständigen Entscheiden Fr. 50.– bis 2000.–
-
-5
-
-350.110
 2
-
 In Strafverfahren nach der Jugendstrafprozessordnung 1) ist der Gebührenrahmen
 um die Hälfte zu reduzieren.
 3
@@ -352,7 +355,6 @@ Die im Untersuchungsverfahren entstandenen Auslagen werden von der Staatsanwalts
 Sicherheitsleistungen und Beschlagnahmen zur Kostendeckung sind unverzüglich
 der Finanzverwaltung zu überweisen. Nach Schluss der Untersuchungen macht ihr
 die Staatsanwaltschaft Mitteilung über die weitere Verwendung.
-
 1)
 2)
 
@@ -450,6 +452,7 @@ Beschluss
 24.05.2016
 24.05.2016
 20.09.2016
+18.12.2018
 
 Inkrafttreten
 01.01.2011
@@ -460,6 +463,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.10.2016
+01.01.2019
 
 Element
 Erlass
@@ -470,6 +474,7 @@ Art. 15 Abs. 1
 Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 6 Abs. 5
+Art. 6 Abs. 6
 
 Änderung
 Erstfassung
@@ -480,6 +485,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-019
@@ -488,6 +494,7 @@ AGS Fundstelle
 2016-010
 2016-010
 2016-021
+2018-024
 
 9
 
@@ -498,6 +505,7 @@ Element
 Erlass
 Art. 2 Abs. 2
 Art. 6 Abs. 5
+Art. 6 Abs. 6
 Art. 10 Abs. 1, a)
 Art. 15
 Art. 15 Abs. 1
@@ -510,6 +518,7 @@ Beschluss
 21.12.2010
 26.11.2013
 20.09.2016
+18.12.2018
 23.06.2015
 24.05.2016
 24.05.2016
@@ -520,6 +529,7 @@ Inkrafttreten
 01.01.2011
 01.01.2014
 01.10.2016
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2017
@@ -530,6 +540,7 @@ Inkrafttreten
 Erstfassung
 geändert
 eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -538,6 +549,7 @@ geändert
 
 AGS Fundstelle
 2016-021
+2018-024
 2015-019
 2016-010
 2016-010
