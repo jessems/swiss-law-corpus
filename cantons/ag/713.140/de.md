@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2018-12-29"
-source: "https://www.lexfind.ch/tolv/5889/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/5891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 29. Dezember 2018)
+Vom 20. September 2011 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
@@ -105,6 +105,7 @@ Beschluss
 27.06.2017
 07.11.2017
 12.12.2017
+09.01.2018
 04.09.2018
 
 Inkrafttreten
@@ -140,11 +141,13 @@ Inkrafttreten
 28.08.2017
 26.02.2018
 26.02.2018
+01.01.2019
 29.12.2018
 
 Element
 Anhang 01
 Anhang 01
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -211,6 +214,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/1-2
@@ -222,21 +226,21 @@ AGS 2013/1-15
 AGS 2013/1-16
 AGS 2013/3-5
 AGS 2013/3-13
-AGS 2013/6-7
 AGS 2013/6-6
-AGS 2013/7-9
+AGS 2013/6-7
 AGS 2013/7-10
+AGS 2013/7-9
 AGS 2013/7-13
 AGS 2013/7-14
-AGS 2014/3-10
 AGS 2014/3-11
+AGS 2014/3-10
 AGS 2015/3-10
-AGS 2015/6-17
 AGS 2015/6-16
+AGS 2015/6-17
 AGS 2016/1-8
 AGS 2017/1-3
-AGS 2017/1-7
 AGS 2017/1-8
+AGS 2017/1-7
 AGS 2017/5-18
 AGS 2017/5-25
 AGS 2017/5-27
@@ -245,6 +249,7 @@ AGS 2017/6-3
 AGS 2017/6-4
 AGS 2018/1-7
 AGS 2018/1-9
+AGS 2018/7-2
 AGS 2018/7-6
 
 3
@@ -255,6 +260,7 @@ AGS 2018/7-6
 Element
 Anhang 01
 Anhang 01
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -322,6 +328,7 @@ Beschluss
 27.06.2017
 07.11.2017
 12.12.2017
+09.01.2018
 04.09.2018
 
 Inkrafttreten
@@ -357,12 +364,14 @@ Inkrafttreten
 28.08.2017
 26.02.2018
 26.02.2018
+01.01.2019
 29.12.2018
 
 Änderung
 eingefügt
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -404,21 +413,21 @@ AGS 2013/1-15
 AGS 2013/1-16
 AGS 2013/3-5
 AGS 2013/3-13
-AGS 2013/6-7
 AGS 2013/6-6
-AGS 2013/7-9
+AGS 2013/6-7
 AGS 2013/7-10
+AGS 2013/7-9
 AGS 2013/7-13
 AGS 2013/7-14
-AGS 2014/3-10
 AGS 2014/3-11
+AGS 2014/3-10
 AGS 2015/3-10
-AGS 2015/6-17
 AGS 2015/6-16
+AGS 2015/6-17
 AGS 2016/1-8
 AGS 2017/1-3
-AGS 2017/1-7
 AGS 2017/1-8
+AGS 2017/1-7
 AGS 2017/5-18
 AGS 2017/5-25
 AGS 2017/5-27
@@ -427,10 +436,11 @@ AGS 2017/6-3
 AGS 2017/6-4
 AGS 2018/1-7
 AGS 2018/1-9
+AGS 2018/7-2
 AGS 2018/7-6
 
 713.140
-Anhang 1) (Stand 29. Dezember 2018)
+Anhang 1) (Stand 1. Januar 2019)
 
 Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
@@ -467,6 +477,7 @@ AGS 2017/6-4
 AGS 2018/1-7
 AGS 2018/1-9
 AGS 2018/7-6
+AGS 2018/7-2
 
 Anhang zum Grossratsbeschluss über den kantonalen Richtplan vom 20. September 2011
 (SAR 713.140)
