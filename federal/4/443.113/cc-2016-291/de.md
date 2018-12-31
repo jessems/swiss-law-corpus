@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Verordnung des EDI vom 21. April 2016 über die Filmförderung (FiFV)"
 short: "FiFV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-291-20160701-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-291-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 443.113
 
 (FiFV)
-vom 21. April 2016 (Stand am 1. Juli 2016)
+vom 21. April 2016 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8 Absatz 2, 11 Absatz 1, 12 Absatz 3 und 26 Absatz 2
@@ -223,10 +223,9 @@ Art. 8
 
 Förderbare Filme: Ursprung
 
-1 Es
+1 Es werden nur Schweizer Filme und anerkannte schweizerisch-ausländische Ko-
 
-werden nur Schweizer Filme und anerkannte schweizerisch-ausländische
-Koproduktionen gefördert.
+produktionen gefördert.
 
 3
 
@@ -508,8 +507,7 @@ Restaurierung von Schweizer Filmen;
 
 c.
 
-Zusammenarbeit mit weiteren Institutionen im In- und Ausland, die zur
-Erhaltung des audiovisuellen Erbes beitragen.
+Zusammenarbeit mit weiteren Institutionen im In- und Ausland, die zur Erhaltung des audiovisuellen Erbes beitragen.
 
 2 Der Umfang der Aufgaben, die Entschädigung sowie die Art und Weise der Zu-
 
@@ -571,10 +569,8 @@ Filmprojekt im Rahmen der jeweils anwendbaren Höchstbeiträge kumuliert werden.
 anwendbaren Höchstbeiträge mit Förderungsinstrumenten nach der IPFiV5 kumuliert werden:
 a.
 
-Finanzhilfen der selektiven Filmförderung und Reinvestitionen von
-Gutschriften der erfolgsabhängigen Filmförderung nach dieser Verordnung
-mit Finanzhilfen der selektiven Projektentwicklungsförderung nach der
-IPFiV;
+Finanzhilfen der selektiven Filmförderung und Reinvestitionen von Gutschriften der erfolgsabhängigen Filmförderung nach dieser Verordnung mit
+Finanzhilfen der selektiven Projektentwicklungsförderung nach der IPFiV;
 
 b.
 
@@ -590,6 +586,15 @@ Verfahren bei Gesuchen mit unzulässiger Kumulierung
 reicht, die nicht kumulierbar sind, oder ist das Förderungsinstrument oder der Förderungsbereich im Gesuch nicht bezeichnet, so bestimmt das BAK das Förderungsinstrument beziehungsweise den Förderungsbereich.
 2 Es gibt der gesuchstellenden Person Gelegenheit zur Ergänzung oder Berichtigung.
 
+3. Titel: Bemessungsgrundsätze
+1. Kapitel: Bemessung der Finanzhilfen
+Art. 23
+
+Verteilplan
+
+1 Das BAK weist die zur Verfügung stehenden Förderungsmittel jährlich den einzel-
+
+nen Förderungsbereichen und -instrumenten zu. Es erstellt dazu einen Verteilplan.
 5
 
 8
@@ -600,15 +605,6 @@ Filmförderung. V des EDI
 
 443.113
 
-3. Titel: Bemessungsgrundsätze
-1. Kapitel: Bemessung der Finanzhilfen
-Art. 23
-
-Verteilplan
-
-1 Das BAK weist die zur Verfügung stehenden Förderungsmittel jährlich den einzel-
-
-nen Förderungsbereichen und -instrumenten zu. Es erstellt dazu einen Verteilplan.
 2 Es publiziert jährlich die Höchstbeiträge, die in den einzelnen Förderungsbereichen
 
 und -instrumenten bewilligt werden können.
@@ -733,13 +729,13 @@ d.
 für die Herstellung: die Vorkosten, die Honorare, Löhne und Auslagen, die
 für Vorbereitung und Durchführung der Dreharbeiten notwendig sind, die
 Kosten für den Rohschnitt sowie die künstlerische und technische Nachbearbeitung und Fertigstellung bis und mit der Kopie der Endfassung in den
+vorgesehenen Originalsprachen sowie der Kopie für die Hinterlegung bei der
+Stiftung «Cinémathèque Suisse»;
 
 Filmförderung. V des EDI
 
 443.113
 
-vorgesehenen Originalsprachen sowie der Kopie für die Hinterlegung bei der
-Stiftung «Cinémathèque Suisse»;
 e.
 
 für die Postproduktion: die Kosten ab Rohschnitt, die für die technische Fertigstellung durch Dritte noch notwendig sind;
@@ -816,6 +812,7 @@ e.
 
 allgemeine Infrastruktur und Verwaltung (Handlungsunkosten), Reserven
 für Unvorhergesehenes und sonstige Pauschalen.
+
 11
 
 443.113
@@ -877,17 +874,17 @@ b.
 
 die Förderkriterien;
 
-Filmförderung. V des EDI
-
 c.
 
 die Frist für die Gesuchseinreichung;
 
+Filmförderung. V des EDI
+
 d.
 
-weitere Angaben zum Verfahren und zum Zeitplan.
-
 443.113
+
+weitere Angaben zum Verfahren und zum Zeitplan.
 
 3 Finanzhilfen zur Förderung von Vielfalt und Qualität des Filmangebots, Filmkultur
 
@@ -936,19 +933,19 @@ am Eingabetermin beim BAK eingereicht oder zu dessen Handen der schweizerischen 
 
 ben werden. Ein Exemplar des gesamten Gesuchsdossiers ist dem BAK per Post
 zuzustellen.
+
+13
+
+443.113
 Art. 38
+
+Filmwesen
 
 Kommunikationsmittel bei elektronischer Einreichung
 
 1 Wird ein Gesuch elektronisch eingereicht, so kommuniziert das BAK mit den
 
 gesuchstellenden Personen via angegebener E-Mail-Adresse.
-13
-
-443.113
-
-Filmwesen
-
 2 Verfügungen werden den gesuchstellenden Personen immer schriftlich zugestellt.
 
 Art. 39
@@ -1056,8 +1053,7 @@ wegen eines Angestelltenverhältnisses oder aufgrund einer Organ- oder Leitungsf
 
 e.
 
-in einer besonders nahen Beziehung zu einer Person stehen, die eine der
-Voraussetzungen nach den Buchstaben a–c erfüllt.
+in einer besonders nahen Beziehung zu einer Person stehen, die eine der Voraussetzungen nach den Buchstaben a–c erfüllt.
 
 3 Expertinnen und Experten, die in Bezug auf ein bestimmtes Gesuch als befangen
 
@@ -1177,10 +1173,9 @@ Art. 46
 
 Einzelexpertisen
 
-1 Gesuche um selektive Finanzhilfen für die Postproduktion von Filmen und für die
+1 Gesuche um selektive Finanzhilfen für die Entwicklung transmedialer Projekte, für
 
-Entwicklung transmedialer Projekte werden von Einzelexpertinnen oder -experten
-begutachtet.
+die Herstellung von Koproduktionen ohne verantwortliches Schweizer Produktionsunternehmen sowie für die Postproduktion von Filmen werden von Einzelexpertinnen oder -experten begutachtet.7
 2 Einzelexpertinnen und -experten müssen über Fachkompetenzen und Erfahrung in
 
 den Bereichen der Regie, Produktion, Technik und Auswertung des jeweiligen
@@ -1188,6 +1183,13 @@ Filmgenres und über die erforderliche Sprachkompetenz verfügen.
 3 Das BAK holt bei der beauftragen Expertin oder dem beauftragten Experten einen
 
 schriftlichen Bericht mit den Empfehlungen ein.
+Art. 46a8
+
+Umschreibung des Begutachtungsauftrags
+
+Das BAK kann für einzelne Förderungsbereiche oder Projektarten ein Vorgehensraster oder ein Punktesystem vorgeben, um die Bewertung der Projekte, die Gewichtung der massgeblichen Kriterien und die Vorgehensweise bei der Begutachtung zu
+standardisieren. Bestehen solche Vorgaben, so sind sie in der Ausschreibung zu
+nennen.
 
 4. Abschnitt: Entscheid
 Art. 47
@@ -1209,6 +1211,20 @@ Absichtserklärung
 
 so gibt das BAK eine Absichtserklärung ab, in der es die Finanzhilfe in Aussicht
 stellt und die Bedingungen nennt.
+7
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4323).
+Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4323).
+
+17
+
+443.113
+
+Filmwesen
+
 2 Die Gültigkeit der Absichtserklärung ist befristet. Werden die in der Absichtserklä-
 
 rung genannten Bedingungen nicht innert der Frist erfüllt, so verfällt der Anspruch
@@ -1226,12 +1242,7 @@ länger gebunden bleiben, so verweigert das BAK die Fristerstreckung.
 5 Wird für dasselbe Vorhaben erneut um eine Finanzhilfe ersucht, so kann das BAK
 
 die Zusage von einer neuen Begutachtung abhängig machen.
-17
-
-443.113
 Art. 49
-
-Filmwesen
 
 Auszahlungsgesuch
 
@@ -1274,12 +1285,22 @@ Form des Entscheids
 
 1 Ein befürwortender Entscheid ergeht in Form einer Verfügung. Ist die Gutheissung
 
-des Gesuchs an keine Bedingungen und Auflagen gebunden, so wird gemäss Artikel 35 Absatz 3 VwVG7 auf die Begründung und Rechtsmittelbelehrung verzichtet.
+des Gesuchs an keine Bedingungen und Auflagen gebunden, so wird gemäss Artikel 35 Absatz 3 VwVG9 auf die Begründung und Rechtsmittelbelehrung verzichtet.
 2 Heisst das BAK das Gesuch nur teilweise gut oder lehnt es dieses ab, so kann die
 
 gesuchstellende Person innert 30 Tagen ab Erhalt der Mitteilung den Erlass einer
 Verfügung verlangen.
+9
+
+18
+
+SR 172.021
+
+Filmförderung. V des EDI
+
 Art. 52
+
+443.113
 
 Leistungsvereinbarungen
 
@@ -1294,17 +1315,6 @@ zur Berichterstattung und Rechnungsablage sowie die Höhe und Modalitäten der
 vom Bund zu entrichtenden Strukturbeiträge fest. Sie können Bestimmungen über
 die Zusammenarbeit der geförderten Institutionen und Unternehmen mit anderen
 Institutionen enthalten.
-
-7
-
-18
-
-SR 172.021
-
-Filmförderung. V des EDI
-
-443.113
-
 3 Die Budgetkompetenz der eidgenössischen Räte bleibt vorbehalten.
 
 Art. 53
@@ -1321,9 +1331,13 @@ Art. 54
 
 Information der Öffentlichkeit
 
-Das BAK informiert die Öffentlichkeit periodisch darüber, welchen Personen für
+1 Das BAK informiert die Öffentlichkeit periodisch darüber, welchen Personen für
+
 welche Projekte, Tätigkeiten und Aufgaben Finanzhilfen des Bundes in Aussicht
-gestellt oderausgezahlt wurden.
+gestellt oder ausgezahlt wurden.
+2 Ist die dem Entscheid des BAK zugrundeliegende Begutachtung anhand eines
+
+Punktesystems (Art. 46a) erfolgt, so sind die von den geförderten Projekten, Tätigkeiten und Aufgaben erzielten Punkte zu veröffentlichen.10
 
 5. Abschnitt: Nachträgliche Änderungen
 Art. 55
@@ -1334,6 +1348,18 @@ Genehmigungs- und Meldepflicht
 
 Änderungen vorgenommen, die sich negativ auf die Qualität auswirken, die Realisierung oder Durchführung gefährden oder Mehrkosten nach sich ziehen können, so
 müssen die Änderungen dem BAK vorgängig zur Genehmigung vorgelegt werden.
+
+10
+
+Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4323).
+
+19
+
+443.113
+
+Filmwesen
+
 2 Ist eine vorgängige Genehmigung nicht möglich oder nicht zumutbar, so sind die
 
 Änderungen dem BAK nach ihrer Durchführung unverzüglich zur Genehmigung zu
@@ -1357,12 +1383,6 @@ stellt bei Zustimmung eine neue Verfügung aus.
 
 nehmen nicht mindestens gleich gut geeignet sind, die professionelle Realisierung
 des Projekts oder die Durchführung der Aufgabe zu gewährleisten, oder wenn rechtliche Hindernisse entgegenstehen.
-19
-
-443.113
-
-Filmwesen
-
 3 Dem Gesuch um Bewilligung der Abtretung oder Übertragung sind die Verträge
 
 zwischen den beteiligten Personen oder Unternehmen sowie allfällige Zwischenabrechnungen beizulegen.
@@ -1393,6 +1413,12 @@ Darlehen
 
 Wird die Finanzhilfe in Form eines Darlehens gewährt, so werden die Darlehensbedingungen, insbesondere die Voraussetzungen für die Rückzahlbarkeit, in der Verfügung oder Leistungsvereinbarung festgelegt.
 
+20
+
+Filmförderung. V des EDI
+
+443.113
+
 7. Abschnitt: Auflagen
 Art. 60
 
@@ -1412,19 +1438,12 @@ nach den Artikeln 63–65, sind anrechenbar.
 zu ihrer Erfüllung anfallenden Kosten in offensichtlichem Missverhältnis zur Höhe
 der zugesicherten Finanzhilfe stehen.
 Art. 61
-1 Werden
 
 Nichterfüllung von Auflagen
 
-Auflagen nicht erfüllt, so verweigert das BAK die Auszahlung der
-Finanzhilfe.
+1 Werden Auflagen nicht erfüllt, so verweigert das BAK die Auszahlung der Fi-
 
-20
-
-Filmförderung. V des EDI
-
-443.113
-
+nanzhilfe.
 2 Es kann eine bereits ausbezahlte Finanzhilfe ganz oder teilweise zurückfordern.
 
 Art. 62
@@ -1460,7 +1479,13 @@ Ausbildungsplatz für einen oder eine Stagiaire anzubieten.
 2 Bei Filmen, die mit mehr als 500 000 Franken gefördert werden, sind mindestens
 
 zwei Ausbildungsplätze anzubieten.
+
+21
+
+443.113
 Art. 65
+
+Filmwesen
 
 Verfügbarkeit und Zugang
 
@@ -1490,12 +1515,6 @@ b.
 
 lange Spielfilme, die vom Bund mit mehr als 300 000 Franken gefördert
 wurden.
-
-21
-
-443.113
-
-Filmwesen
 
 8. Abschnitt: Rechnungslegung und Berichterstattung
 Art. 66
@@ -1530,10 +1549,16 @@ Prüfung der Abrechnung
 2 Stellt es Unstimmigkeiten fest, so kann es eine vollständige Revision der Abrech-
 
 nung veranlassen.
+22
+
+Filmförderung. V des EDI
+
+443.113
+
 3 Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhän-
 
 gigen und als Revisorin nach dem Revisionsaufsichtsgesetz vom 16. Dezember
-20058 zugelassenen Person oder Treuhandfirma geprüfte Abrechnung einzureichen.
+200511 zugelassenen Person oder Treuhandfirma geprüfte Abrechnung einzureichen.
 Art. 69
 
 Anpassung der Finanzhilfe aufgrund der Abrechnung
@@ -1552,17 +1577,7 @@ der bereits ausbezahlte Teil der Finanzhilfe ganz oder teilweise zurückgeforder
 
 2 Eine nachträgliche Erhöhung der Finanzhilfe ist ausgeschlossen.
 
-8
-
-22
-
-SR 221.302
-
-Filmförderung. V des EDI
-
 Art. 70
-
-443.113
 
 Berichterstattung
 
@@ -1590,6 +1605,8 @@ Referenzfilme
 und anerkannte schweizerisch-ausländische Koproduktionen zugelassen.
 2 Nicht zugelassen sind:
 
+11
+
 a.
 
 Kurzfilme;
@@ -1599,7 +1616,14 @@ b.
 Koproduktionen, die keine dem finanziellen Beitrag des Schweizer Produktionsunternehmens entsprechenden künstlerischen oder technischen Beiträge
 aus der Schweiz aufweisen.
 
+SR 221.302
+
+23
+
+443.113
 Art. 72
+
+Filmwesen
 
 Berechtigte Personen
 
@@ -1638,11 +1662,6 @@ Referenzeintritte
 
 Gutschriften aus der Kinoauswertung berechnen sich aufgrund der in der
 Schweiz für einen Referenzfilm erfassten Referenzeintritte.
-23
-
-443.113
-
-Filmwesen
 
 2 Als
 
@@ -1677,7 +1696,14 @@ werden doppelt gezählt.
 2 Für Spielfilme werden höchstens 120 000 Referenzeintritte und für Dokumentar-
 
 filme höchstens 40 000 Referenzeintritte pro Sprachregion angerechnet.
+
+24
+
+Filmförderung. V des EDI
+
 Art. 76
+
+443.113
 
 Mindestanzahl an Referenzeintritten
 
@@ -1712,13 +1738,6 @@ Art. 77
 Dokumentar- und Spielfilme
 
 Für die Einteilung eines Films als Dokumentarfilm oder als Spielfilm sind im Rahmen der erfolgsabhängigen Filmförderung folgende Angaben massgeblich:
-
-24
-
-Filmförderung. V des EDI
-
-443.113
-
 a.
 
 bei Filmprojekten, die mit einem Herstellungsbeitrag des Bundes gefördert
@@ -1756,7 +1775,14 @@ Besondere Bestimmungen: Gutschriften für den Verleih
 1 Bei der Berechnung der Gutschriften für den Verleih entfällt die sprachregionale
 
 Gewichtung, sobald die Mindestanzahl an Referenzeintritten erreicht wird.
-2 Filme, für die Gutschriften nach Artikel 52 IPFiV9 angerechnet werden, sind bei
+
+25
+
+443.113
+
+Filmwesen
+
+2 Filme, für die Gutschriften nach Artikel 52 IPFiV12 angerechnet werden, sind bei
 
 der Berechnung von Gutschriften für den Verleih nach der vorliegenden Verordnung
 nicht als Referenzfilme zugelassen.
@@ -1783,25 +1809,13 @@ Referenzfilme
 
 Festival oder an einem Wettbewerb um einen internationalen Preis sind folgende
 Filmezugelassen:
-
-9
-
-SR 443.122
-
-25
-
-443.113
-
-Filmwesen
-
 a.
 
 Schweizer Filme;
 
 b.
 
-anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer
-Regie, die von einem Schweizer Produktionsunternehmen verantwortet werden.
+anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie, die von einem Schweizer Produktionsunternehmen verantwortet werden.
 
 2 Es sind sowohl lange Filme als auch Kurzfilme zugelassen.
 
@@ -1836,6 +1850,16 @@ bewerb um einen internationalen Preis verbundenen künstlerischen Erfolg eines
 Films werden Festivalpunkte gutgeschrieben.
 2 Die Festivalpunkte sind wie folgt abgestuft:
 
+12
+
+26
+
+SR 443.122
+
+Filmförderung. V des EDI
+
+443.113
+
 a.
 
 20 000 Punkte für Teilnahmen in den wichtigsten Sektionen erstrangiger internationaler Festivals oder in vergleichbaren Wettbewerben um die wichtigsten internationalen Preise;
@@ -1856,12 +1880,6 @@ für die Teilnahme.
 
 Wettbewerbe angibt, zu welcher der Kategorien nach Absatz 2 sie aufgrund ihrer
 internationalen Bedeutung gehören.
-
-26
-
-Filmförderung. V des EDI
-
-443.113
 
 3. Abschnitt: Anmeldung der Referenzfilme
 Art. 84
@@ -1910,6 +1928,12 @@ für die erfolgsabhängige Filmförderung angemeldet.
 2 Fehlen dem BAK einzelne Angaben, so fordert es das Produktionsunternehmen zur
 
 Ergänzung auf.
+27
+
+443.113
+
+Filmwesen
+
 3 Treffen die Ergänzungen trotz Mahnung nicht beim BAK ein, so wird das Produk-
 
 tionsunternehmen für diesen Film von der erfolgsabhängigen Filmförderung ausgeschlossen.
@@ -1928,13 +1952,7 @@ zu Gutschriften berechtigte Person angemeldet werden.
 
 men angemeldet, so gilt die Anmeldung nur für die Gutschriften der anmeldenden
 Person.
-
-27
-
-443.113
 Art. 87
-
-Filmwesen
 
 Anmeldefrist
 
@@ -1961,6 +1979,9 @@ Gutgeschriebene Beträge
 1 Ist die Mindestanzahl an Referenzeintritten nach Artikel 76 erreicht, so werden den
 
 berechtigten Personen für jeden Referenzeintritt und für jeden Festivalpunkt folgende Beträge gutgeschrieben:
+
+28
+
 a.
 
 70 Rappen für das Drehbuch, maximal 100 000 Franken pro Film;
@@ -1981,6 +2002,10 @@ e.
 
 3.50 Franken für die Vorführung, maximal 6000 Franken pro Vorführunternehmen, Film und Kinoregion, insgesamt maximal 125 000 Franken pro
 Jahr und Vorführunternehmen.
+
+Filmförderung. V des EDI
+
+443.113
 
 2 Bei
 
@@ -2007,14 +2032,7 @@ bei Dokumentarfilmen: 50 000 Referenzeintritte und Festivalpunkte.
 2 Ist eine Person sowohl für das Drehbuch als auch für die Regie zu Gutschriften
 
 berechtigt, so beträgt der Höchstbeitrag pro Film für diese Person 150 000 Franken.
-
-28
-
-Filmförderung. V des EDI
-
 Art. 91
-
-443.113
 
 Aufteilung der Gutschriften
 
@@ -2059,6 +2077,12 @@ Mindestbeträge
 1 Beträge von unter 2500 Franken pro berechtigte Person werden nicht gutgeschrie-
 
 ben.
+29
+
+443.113
+
+Filmwesen
+
 2 Die Gutschriften für Vorführunternehmen werden direkt ausbezahlt; Gutschriften
 
 unter 500 Franken pro Vorführunternehmen werden nicht ausbezahlt.
@@ -2072,12 +2096,6 @@ Personen in die Entwicklung eines neuen Filmprojekts oder in die Herstellung, in
 den Verleih oder in die Promotion eines neuen Schweizer Films oder einer neuen
 anerkannten Koproduktion zu reinvestieren.
 2 Artikel 94 Absatz 2 bleibt vorbehalten.
-
-29
-
-443.113
-
-Filmwesen
 
 5. Abschnitt: Reinvestition der Gutschriften
 Art. 96
@@ -2127,15 +2145,19 @@ beim BAK vor der Gesuchsreinreichung anmelden.
 2 Die Anmeldung umfasst Angaben über die Produktions- beziehungsweise Kopro-
 
 duktionsstruktur, die Höhe des voraussichtlich beantragten Beitrags und die voraussichtliche Zusammensetzung der anrechenbaren Kosten.
+
+30
+
+Filmförderung. V des EDI
+
 Art. 99
+
+443.113
 
 Gesuch
 
 Im Gesuch um eine Finanzhilfe der Standortförderung muss die die gesuchstellende
 Person glaubhaft machen und soweit möglich belegen, dass:
-
-30
-
 a.
 
 das zu fördernde Projekt die Zulassungsvoraussetzungen erfüllt;
@@ -2149,11 +2171,7 @@ c.
 
 75 Prozent der Gesamtfinanzierung des Films zugesichert ist.
 
-Filmförderung. V des EDI
-
 Art. 100
-
-443.113
 
 Absichtserklärung
 
@@ -2206,9 +2224,16 @@ aufgeführt sein.
 2 Der Anteil der anrechenbaren Kosten, für die der höhere Beitragssatz nach Arti-
 
 kel 26 Absatz 2 gilt, ist gesondert auszuweisen.
+
+31
+
+443.113
+
+Filmwesen
+
 3 Die Richtigkeit der Abrechnung muss von einer unabhängigen und nach dem
 
-Revisionsaufsichtsgesetz vom 16. Dezember 200510 als Revisorin zugelassenen
+Revisionsaufsichtsgesetz vom 16. Dezember 200513 als Revisorin zugelassenen
 Person oder Treuhandfirma bestätigt werden.
 Art. 103
 
@@ -2218,19 +2243,9 @@ Korrektur und Widerruf aufgrund der Abrechnung
 
 die tatsächlichen anrechenbaren Kosten unter den im Gesuch geltend
 gemachten, so korrigiert das BAK gestützt auf die geprüfte Abrechnung den Beitrag
-
-10
-
-SR 221.302
-
-31
-
-443.113
-
-Filmwesen
-
 der Standortförderung, passt die letzte Rate entsprechend an und fordert den zu viel
 ausbezahlten Teil gegebenenfalls zurück.
+
 2 Liegen die tatsächlichen anrechenbaren Kosten unter den Mindestbeträgen nach
 
 Artikel 14 Absätze 3 und 4 oder erfüllt der fertiggestellte Film die Voraussetzungen
@@ -2267,7 +2282,18 @@ wenn mindestens die Regisseurin oder der Regisseur des Films das Schweizer Bürg
 2 Als Autorinnen und Autoren nach Artikel 2 Absatz 2 Buchstabe a FiG gelten auch
 
 Drehbuchautorinnen und -autoren sowie Musikkomponistinnen und -komponisten.
+
+13
+
+32
+
+SR 221.302
+
+Filmförderung. V des EDI
+
 Art. 107
+
+443.113
 
 Schweizer Produzentin oder Produzent
 
@@ -2283,12 +2309,6 @@ Betriebe aus der Schweiz
 1 Ein Film gilt im Sinne von Artikel 2 Absatz 2 Buchstabe c FiG als soweit als
 
 möglich von künstlerischen und technischen Mitarbeitenden schweizerischer Nationalität oder mit Wohnsitz in der Schweiz und durch filmtechnischen Betriebe in der
-32
-
-Filmförderung. V des EDI
-
-443.113
-
 Schweiz hergestellt, wenn deren jeweiliger Anteil mindestens 50 Prozent der mitwirkenden Personen beziehungsweise Betriebe beträgt.
 2 Das BAK kann in begründeten Einzelfällen Ausnahmen zulassen, insbesondere
 
@@ -2343,6 +2363,12 @@ b.
 
 eine Abrechnung über die Herstellungskosten;
 
+33
+
+443.113
+
+Filmwesen
+
 c.
 
 eine Aufstellung der Finanzierungstruktur;
@@ -2362,12 +2388,6 @@ mit.
 2 Die gesuchstellende Person kann innert 30 Tagen ab Erhalt der Mitteilung eine
 
 Verfügung verlangen.
-
-33
-
-443.113
-
-Filmwesen
 
 2. Kapitel:
 Anerkennung von schweizerisch-ausländischen Koproduktionen
@@ -2402,7 +2422,14 @@ Koproduktionsabkommen.
 3 Das BAK kann zusätzliche Auskünfte oder Belege verlangen, wenn dies für die
 
 Prüfung des Gesuchs notwendig ist.
+
+34
+
+Filmförderung. V des EDI
+
 Art. 113
+
+443.113
 
 Provisorische und definitive Anerkennung
 
@@ -2421,13 +2448,6 @@ Verweigerung der Anerkennung
 
 Koproduktion nicht erfüllt oder wird der Koproduktion der Zugang zu nationalen
 Förderungsmassnahmen aufgrund des anwendbaren Abkommens eingeschränkt oder
-
-34
-
-Filmförderung. V des EDI
-
-443.113
-
 verweigert, so teilt das BAK dies der gesuchstellenden Person und den zuständigen
 ausländischen Behörden mit.
 2 Die gesuchstellende Person kann innert 30 Tagen ab Erhalt der Mitteilung eine
@@ -2444,7 +2464,7 @@ Art. 116
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 20. Dezember 200211 über die Filmförderung wird
+Die Verordnung des EDI vom 20. Dezember 200214 über die Filmförderung wird
 aufgehoben.
 Art. 117
 
@@ -2464,7 +2484,7 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 2 Die Anhänge gelten bis zum 31. Dezember 2020.
 
-11
+14
 
 [AS 2003 305, 2006 2643, 2008 5071, 2011 6431, 2013 3543 4357, 2015 2939]
 
@@ -2565,8 +2585,7 @@ in einem ausgewogenen Verhältnis zu den eingereichten Gesuchen stehen.
 
 Indikatoren für die Erreichung der Ziele nach Ziffer 1.2.3 sind:
 a. Anzahl Eintritte und Vorstellungen in Kinos sowie Anzahl über andere
-Auswertungskanäle verkaufte Filmtitel von Schweizer Filmen und
-Koproduktionen in den verschiedenen Sprachregionen der Schweiz;
+Auswertungskanäle verkaufte Filmtitel von Schweizer Filmen und Koproduktionen in den verschiedenen Sprachregionen der Schweiz;
 b. Anzahl Schweizer Filme mit Audiodeskription;
 c. Präsenz und Auszeichnungen von Schweizer Filmen und Koproduktionen mit Schweizer Regie an wichtigen Filmfestivals;
 d. steigende Anzahl geförderter Koproduktionen mit Schweizer Regie;
@@ -2861,8 +2880,7 @@ massgeblich:
 a. künstlerische Qualität des Rohschnitts;
 b. Anteil der technischen Fertigstellung in der Schweiz im Verhältnis zu
 den Ausgaben des Gesamtprojekts;
-c. Qualität und Kohärenz des Auswertungskonzeptes unter Einschluss
-aller möglichen Auswertungsformen (Kino, Festival, Video, usw.);
+c. Qualität und Kohärenz des Auswertungskonzeptes unter Einschluss aller möglichen Auswertungsformen (Kino, Festival, Video, usw.);
 d. Beitrag des Verleihunternehmens oder Vertriebs;
 e. Erfahrung des Verleihunternehmens mit Filmen dieser Art;
 f. Potenzial für eine sprachraumübergreifende Auswertung;
@@ -2917,7 +2935,7 @@ Patronate (Art. 13 Abs. 2 FiG).
 Filmpreis
 Das BAK richtet Finanzhilfen für Filme aus, die für den Filmpreis nominiert
 werden. Das Verfahren richtet sich nach den Bestimmungen der Verordnung
-des EDI vom 30. September 200412 über den Schweizer Filmpreis.
+des EDI vom 30. September 200415 über den Schweizer Filmpreis.
 
 2.2
 
@@ -2929,7 +2947,7 @@ erfolgsabhängigen Filmförderung
 Gutschriften der erfolgsabhängigen Filmförderung sind innerhalb ihrer
 Verfallsfrist von den berechtigten Personen und Unternehmen in neue Filmprojekte zu reinvestieren. Bei der Reinvestition von Gutschriften sind insbesondere folgende Kriterien massgeblich:
 
-12
+15
 
 44
 
@@ -3169,7 +3187,7 @@ Promotion und der Auswertung von langen Filmen aus peripheren Ländern
 für den Kinostart in der Schweiz beantragen. Anrechenbar sind Kosten für
 die Bereitstellung der Filme für die Kinoauswertung und für Promotionsmassnahmen. Gefördert werden nur Filme, die mit einem Produktionsbudget
 unter 10 Millionen Franken hergestellt wurden und die nicht zu den Förderungsprogrammen des Europarats oder den MEDIA-Ersatzmassnahmen
-nach der IPFiV13 zugelassen sind. Zugelassen sind Verleihunternehmen,
+nach der IPFiV16 zugelassen sind. Zugelassen sind Verleihunternehmen,
 welche mehrheitlich Filme unter 10 Millionen Franken Produktionsbudget
 verleihen.
 2.1.2.2 Promotionsmassnahmen für eine sprachraumübergreifende Auswertung und
@@ -3177,7 +3195,7 @@ Filme, die Audiodeskription aufweisen, können mit einem erhöhten Beitrag
 gefördert werden. Die Auszahlung der Finanzhilfe erfolgt nach Abschluss
 der Kinoauswertung und nach Prüfung der Abrechnung. Sie wird aufgrund
 der anrechenbaren Vorstellungen nach einem degressiven Schlüssel im Verhältnis zu den erzielten Kinoeintritten berechnet. Um anrechenbar zu sein,
-muss eine Kinovorstellung durchschnittlich zehn Zuschauerinnen und Zu13
+muss eine Kinovorstellung durchschnittlich zehn Zuschauerinnen und Zu16
 
 48
 
@@ -3253,7 +3271,7 @@ wie Beratung, Empfehlungen oder Patronate (Art. 13 Abs. 2 FiG).
 
 Filmpreis
 Das BAK fördert die Auszeichnung von Abschlussfilmen und richtet Finanzhilfen an Filmschaffende aus, deren Abschlussfilm für den Filmpreis
-nominiert ist. Das Verfahren richtet sich nach den Bestimmungen der Verordnung des EDI vom 30. September 200414 über den Schweizer Filmpreis.
+nominiert ist. Das Verfahren richtet sich nach den Bestimmungen der Verordnung des EDI vom 30. September 200417 über den Schweizer Filmpreis.
 
 2.3
 
@@ -3271,7 +3289,7 @@ a. Professionalität und Qualität des Weiterbildungsangebots durch Evaluation u
 b. Vielfalt und Kontinuität des Weiterbildungsangebots unter Berücksichtigung aller künstlerischer und technischen Filmberufe;
 c. Berücksichtigung von Gender-Aspekten bei der Konzeption von Weiterbildungen mit dem Ziel, die Präsenz von Frauen im Schweizer Filmschaffen zu stärken;
 
-14
+17
 
 50
 
