@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49161/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/49164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.350
 
 Notariatsverordnung * (NotV)
-Vom 26. April 2005 (Stand 1. Januar 2016)
+Vom 26. April 2005 (Stand 1. Januar 2019)
 
 Gestützt auf Art. 50 des Notariatsgesetzes1)
 von der Regierung erlassen am 26. April 2005
@@ -24,7 +24,8 @@ Prüfungsausschreibung
 Die Notariatskommission führt jährlich eine Notariatsprüfung durch. Die Prüfung
 wird von der Notariatskommission im Kantonsamtsblatt angekündigt.
 2
-Das Gesuch um Zulassung zur Prüfung ist der Notariatskommission innert der angekündigten Frist und unter Beilage des Bündner Fähigkeitsausweises für Rechtsanwältinnen und Rechtsanwälte zum Entscheid über die Zulassung einzureichen.
+Das Gesuch um Zulassung zur Prüfung ist der Notariatskommission innert der
+angekündigten Frist und unter Beilage des Bündner Fähigkeitsausweises für Rechtsanwältinnen und Rechtsanwälte zum Entscheid über die Zulassung einzureichen.
 Art. 2
 Prüfungsablauf
 1
@@ -282,9 +283,10 @@ Gebühren für Inspektionen
 Die Notariatskommission stellt den Notarinnen und Notaren die Inspektionen nach
 Aufwand in Rechnung.
 2
-Der Aufwand der inspizierenden Person wird mit 150 Franken pro Stunde in Rechnung gestellt.
+Die Inspektionsarbeiten sind nach Zeitaufwand zu einem Stundenansatz von 200
+Franken zu entschädigen. *
 3
-Hinzu kommen allfällige Barauslagen sowie die Spesen der inspizierenden Person.
+…*
 Art. 21a *
 Gebühren für Amtshandlungen und Verfügungen
 1
@@ -295,17 +297,19 @@ Die maximale Gebührenhöhe richtet sich nach dem Notariatsgesetz.
 Art. 22
 Entschädigung und Spesen
 1
-Die Mitglieder der Notariatskommission erhalten ein Taggeld von 300 Franken.
+Die Mitglieder der Notariatskommission erhalten ein Taggeld von 500 Franken.
 Dauert die Inanspruchnahme einschliesslich Reisezeit weniger als vier Stunden,
-wird nur das halbe Taggeld ausgerichtet.
+wird nur das halbe Taggeld ausgerichtet. *
 2
 Die Regierung kann dem Präsidenten der Notariatskommission nach dessen Aufwand eine Präsidialzulage ausrichten.
 
 6
 
 210.350
-3
+2bis
 
+Die Tätigkeit des Notariatsinspektors wird zu einem Stundenansatz von 150 Franken entschädigt. *
+3
 Im Übrigen gelten die Bestimmungen der Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden1) sinngemäss. *
 
 8. Schlussbestimmungen
@@ -350,6 +354,10 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
 
 8
 
@@ -370,6 +378,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -388,6 +400,10 @@ Art. 8 Abs. 3
 Art. 16
 Art. 16 Abs. 1
 Art. 22 Abs. 3
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 22 Abs. 1
+Art. 22 Abs. 2bis
 
 Änderung
 Erstfassung
@@ -406,6 +422,10 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 2015-044
@@ -422,6 +442,10 @@ AGS Fundstelle
 2015-044
 2015-044
 2015-044
+2018-017
+2018-017
+2018-017
+2018-017
 
 210.350
 
@@ -441,7 +465,11 @@ Art. 8 Abs. 2
 Art. 8 Abs. 3
 Art. 16
 Art. 16 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
 Art. 21a
+Art. 22 Abs. 1
+Art. 22 Abs. 2bis
 Art. 22 Abs. 3
 
 Beschluss
@@ -459,7 +487,11 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
+06.11.2018
+06.11.2018
 12.12.2006
+06.11.2018
+06.11.2018
 01.12.2015
 
 Inkrafttreten
@@ -477,7 +509,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
 01.01.2007
+01.01.2019
+01.01.2019
 01.01.2016
 
 Änderung
@@ -494,6 +530,10 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 eingefügt
 geändert
@@ -512,6 +552,10 @@ AGS Fundstelle
 2015-044
 2015-044
 2015-044
+2018-017
+2018-017
+2018-017
+2018-017
 2015-044
 
 9

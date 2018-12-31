@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49161/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/49164/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.350
 
 Ordinanza sul notariato * (ONot)
-del 26 aprile 2005 (stato 1 gennaio 2016)
+del 26 aprile 2005 (stato 1 gennaio 2019)
 
 emanata dal Governo il 26 aprile 2005
 visto l'art. 50 della legge sul notariato1)
@@ -24,7 +24,9 @@ Annuncio dell'esame
 La Commissione notarile svolge ogni anno un esame di notariato. L'esame viene
 annunciato dalla Commissione notarile nel Foglio ufficiale cantonale.
 2
-La domanda di ammissione all'esame deve essere presentata alla Commissione notarile per la decisione sull'ammissione entro il termine annunciato, corredata del certificato grigionese di capacità per avvocati.
+La domanda di ammissione all'esame deve essere presentata alla Commissione
+notarile per la decisione sull'ammissione entro il termine annunciato, corredata del
+certificato grigionese di capacità per avvocati.
 Art. 2
 Svolgimento dell'esame
 1
@@ -32,7 +34,8 @@ Viene prima sostenuto l'esame scritto. Esso dura una giornata intera e consiste
 nell'elaborazione di compiti (di regola nella stesura di atti). La Commissione notarile
 comunica i mezzi ausiliari ammessi.
 2
-L'esame orale dura almeno un'ora. Esso consiste nel rispondere a domande sul diritto notarile generale di Confederazione e Cantone, sul Codice civile svizzero con
+L'esame orale dura almeno un'ora. Esso consiste nel rispondere a domande sul
+diritto notarile generale di Confederazione e Cantone, sul Codice civile svizzero con
 atti normativi affini e sul Codice svizzero delle obbligazioni. Non sono ammessi
 mezzi ausiliari.
 Art. 3
@@ -57,7 +60,8 @@ CSC 210.300
 3
 
 Per la valutazione globale finale viene attribuito lo stesso peso ai voti medi
-dell'esame scritto e ai voti dell'esame orale. Supera l'esame di notariato chi raggiun ge un voto medio di almeno 4 in entrambi gli esami.
+dell'esame scritto e ai voti dell'esame orale. Supera l'esame di notariato chi
+raggiunge un voto medio di almeno 4 in entrambi gli esami.
 
 1a. Condizioni per la nomina di notai regionali *
 Art. 3a *
@@ -81,7 +85,8 @@ Idoneità professionale
 L'idoneità professionale dei notai regionali sussiste se questi ultimi dispongono di
 un diploma riconosciuto in diritto o in ambito fiduciario.
 2
-In casi eccezionali motivati è possibile derogare al requisito di un diploma riconosciuto, se è dimostrata una pluriennale attività pratica nel settore del notariato.
+In casi eccezionali motivati è possibile derogare al requisito di un diploma
+riconosciuto, se è dimostrata una pluriennale attività pratica nel settore del notariato.
 
 2. Assunzione della funzione
 Art. 4
@@ -128,19 +133,23 @@ Timbro e sigillo
 Ogni notaio riceve un timbro con il proprio nome e un sigillo. Le spese sono a suo
 carico.
 2
-Il timbro e il sigillo sono confezionati secondo le direttive della Commissione notarile. Il fabbricante è tenuto a rivolgersi esclusivamente alla Commissione notarile
-per incarichi e consegne.
+Il timbro e il sigillo sono confezionati secondo le direttive della Commissione
+notarile. Il fabbricante è tenuto a rivolgersi esclusivamente alla Commissione
+notarile per incarichi e consegne.
 Art. 8
 Assicurazione di responsabilità civile
 1
 La somma garantita ammonta per ogni notaio ad almeno 10 000 000 di franchi per
-sinistro. Per i notai degli uffici del registro fondiario, la somma garantita è da intendersi per circondario del registro fondiario e sinistro. *
+sinistro. Per i notai degli uffici del registro fondiario, la somma garantita è da
+intendersi per circondario del registro fondiario e sinistro. *
 2
-Nei limiti del contratto stipulato dal Cantone i notai possono scegliere un'assicurazione con una somma garantita più elevata. Una somma garantita più elevata va
-scelta in ogni caso, se il campo d'attività del notaio presenta un elevato potenziale di
-danno. *
+Nei limiti del contratto stipulato dal Cantone i notai possono scegliere
+un'assicurazione con una somma garantita più elevata. Una somma garantita più
+elevata va scelta in ogni caso, se il campo d'attività del notaio presenta un elevato
+potenziale di danno. *
 3
-I notai con patente, i notai regionali, nonché i circondari del registro fondiario devono sostenere autonomamente e in misura proporzionale la loro quota delle spese
+I notai con patente, i notai regionali, nonché i circondari del registro fondiario
+devono sostenere autonomamente e in misura proporzionale la loro quota delle spese
 per l'assicurazione stipulata dal Cantone. La fatturazione annuale viene effettuata
 dall'Amministrazione delle finanze. *
 
@@ -148,12 +157,15 @@ dall'Amministrazione delle finanze. *
 Art. 9
 Strumenti
 1
-Ogni notaio tiene un libro verbali A per legalizzazioni e un libro verbali B per do cumentazioni pubbliche.
+Ogni notaio tiene un libro verbali A per legalizzazioni e un libro verbali B per
+documentazioni pubbliche.
 2
 Entrambi i libri verbali vengono allestiti secondo le direttive della Commissione
-notarile. Essi devono essere richiesti dal notaio a proprie spese alla Centrale cantonale stampati e materiale d’ufficio.
+notarile. Essi devono essere richiesti dal notaio a proprie spese alla Centrale
+cantonale stampati e materiale d’ufficio.
 3
-La Commissione notarile può ammettere registrazioni elettroniche al posto di tenute di libri ed emanare relative direttive.
+La Commissione notarile può ammettere registrazioni elettroniche al posto di
+tenute di libri ed emanare relative direttive.
 Art. 10
 Libro verbali A
 1
@@ -172,7 +184,8 @@ e)
 data della legalizzazione (anno, mese, giorno);
 cognome, nome e domicilio del richiedente;
 oggetto della legalizzazione;
-in caso di legalizzazione della firma: cognome, nome e domicilio della persona interessata;
+in caso di legalizzazione della firma: cognome, nome e domicilio della
+persona interessata;
 f)
 tassa di legalizzazione.
 2
@@ -181,7 +194,8 @@ del libro, dell'annata e del numero.
 Art. 11
 Libro verbali B
 1
-Nel libro verbali B vengono subito iscritte tutte le documentazioni pubbliche effettuate in ordine cronologico con:
+Nel libro verbali B vengono subito iscritte tutte le documentazioni pubbliche
+effettuate in ordine cronologico con:
 a)
 numero di registro progressivo;
 b)
@@ -212,7 +226,8 @@ ad esso attaccati.
 Art. 13
 Documenti giustificativi
 1
-Il notaio deve prendere in consegna e custodire ordinatamente gli originali e le copie dei documenti giustificativi.
+Il notaio deve prendere in consegna e custodire ordinatamente gli originali e le
+copie dei documenti giustificativi.
 2
 Sono considerati documenti giustificativi i documenti che sono stati presentati per
 singole documentazioni pubbliche e che non sono allegati (ad es. procure, estratti del
@@ -232,11 +247,13 @@ il sigillo. Essi rientrano nel segreto professionale.
 Art. 15
 Notai con patente
 1
-Il notaio o i suoi eredi devono depositare, in presenza di un membro della Commissione notarile, tutto il materiale soggetto all'obbligo di custodia presso l'Archivio di
-Stato dei Grigioni.
+Il notaio o i suoi eredi devono depositare, in presenza di un membro della
+Commissione notarile, tutto il materiale soggetto all'obbligo di custodia presso
+l'Archivio di Stato dei Grigioni.
 2
 La Commissione notarile può dispensare il notaio o i suoi eredi da questo obbligo,
-se un altro notaio con patente riprende tutto il materiale soggetto all'obbligo di deposito per custodirlo nella propria sede.
+se un altro notaio con patente riprende tutto il materiale soggetto all'obbligo di
+deposito per custodirlo nella propria sede.
 3
 In ogni caso deve essere redatto un verbale di consegna e inviato alla Commissione
 notarile.
@@ -260,8 +277,9 @@ Art. 18
 Modifiche e correzioni dell'atto in occasione della documentazione
 pubblica
 1
-Se le parti intendono apportare modifiche o correzioni all'atto loro sottoposto, queste devono essere effettuate in modo ben leggibile e incluse nella documentazione
-pubblica.
+Se le parti intendono apportare modifiche o correzioni all'atto loro sottoposto,
+queste devono essere effettuate in modo ben leggibile e incluse nella
+documentazione pubblica.
 2
 Il notaio deve munire ogni modifica del suo timbro, della firma e della data.
 
@@ -271,8 +289,12 @@ Il notaio deve munire ogni modifica del suo timbro, della firma e della data.
 Art. 19
 Eliminazione di vizi non concernenti elementi essenziali dell'atto
 1
-Se una volta eseguita la documentazione pubblica mancano indicazioni che secondo le prescrizioni del Codice civile svizzero non costituiscono né requisiti di validità
-né elementi essenziali, oppure tali indicazioni si rivelano inesatte, l'aggiunta o la modifica necessitano di una dichiarazione scritta della parte interessata, nella quale dichiari di averne preso atto e, nella misura in cui sia necessaria l'iscrizione in un regi stro, di aver acconsentito a questa nonostante la nuova situazione di fatto.
+Se una volta eseguita la documentazione pubblica mancano indicazioni che
+secondo le prescrizioni del Codice civile svizzero non costituiscono né requisiti di
+validità né elementi essenziali, oppure tali indicazioni si rivelano inesatte, l'aggiunta
+o la modifica necessitano di una dichiarazione scritta della parte interessata, nella
+quale dichiari di averne preso atto e, nella misura in cui sia necessaria l'iscrizione in
+un registro, di aver acconsentito a questa nonostante la nuova situazione di fatto.
 2
 Le aggiunte o le modifiche devono essere comunicate a tutte le parti.
 Art. 20
@@ -281,8 +303,9 @@ Eliminazione di vizi di tecnica dei registri
 Se una volta eseguita la documentazione pubblica mancano indicazioni aventi
 esclusivamente carattere di tecnica dei registri, come le indicazioni concernenti il
 comune d'origine o la data di nascita o la designazione del titolo d'acquisto, oppure
-tali indicazioni si rivelano inesatte, il notaio può apportare di propria iniziativa le relative aggiunte o correzioni sull'atto pubblico e attestarne l'esecuzione con il timbro,
-la firma e la data.
+tali indicazioni si rivelano inesatte, il notaio può apportare di propria iniziativa le
+relative aggiunte o correzioni sull'atto pubblico e attestarne l'esecuzione con il
+timbro, la firma e la data.
 
 7. Tasse e indennità della Commissione notarile
 Art. 21
@@ -290,33 +313,38 @@ Tasse per ispezioni
 1
 La Commissione notarile fattura ai notai le ispezioni a seconda del dispendio.
 2
-Il dispendio fatturato della persona incaricata dell'ispezione ammonta a 150 franchi
-all'ora.
+I lavori di ispezione devono essere indennizzati secondo il tempo impiegato sulla
+base di una tariffa oraria di 200 franchi. *
 3
-Vi si aggiungono eventuali spese in contanti e spese della persona incaricata
-dell'ispezione.
+…*
 Art. 21a *
 Tasse per atti d'ufficio e decisioni
 1
 Per quanto la presente ordinanza non contenga una regolamentazione delle tasse, le
-spese di procedura per atti ufficiali e decisioni della Commissione notarile si conformano alle disposizioni generali vigenti per le autorità amministrative cantonali.
+spese di procedura per atti ufficiali e decisioni della Commissione notarile si
+conformano alle disposizioni generali vigenti per le autorità amministrative
+cantonali.
 2
 L'importo massimo delle tasse si conforma alla legge sul notariato.
 Art. 22
 Indennità e spese
 1
-I membri della Commissione notarile ricevono una diaria di 300 franchi. Se l'impegno compreso il tempo di trasferta dura meno di quattro ore, viene versata soltanto
-metà della diaria.
+I membri della Commissione notarile ricevono una diaria di 500 franchi. Se
+l'impegno compreso il tempo di trasferta dura meno di quattro ore, viene versata
+soltanto metà della diaria. *
 2
 Il Governo può versare al presidente della Commissione notarile un'indennità di
 presidenza a seconda della spesa di quest'ultimo.
-
+2bis
+L'attività dell'ispettore notarile viene indennizzata sulla base di una tariffa oraria
+di 150 franchi. *
 6
 
 210.350
 3
 
-Per il resto si applicano per analogia le disposizioni dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni 1). *
+Per il resto si applicano per analogia le disposizioni dell'ordinanza per i
+collaboratori a titolo accessorio del Cantone dei Grigioni 1). *
 
 8. Disposizioni finali
 Art. 23
@@ -328,7 +356,8 @@ Abrogazione del diritto previgente, entrata in vigore
 1
 La presente ordinanza è posta in vigore 3) dal Governo.
 2
-A questa data vengono abrogate le disposizioni di attuazione dell'ordinanza sul notariato del 3 aprile 1959.
+A questa data vengono abrogate le disposizioni di attuazione dell'ordinanza sul
+notariato del 3 aprile 1959.
 
 1)
 2)
@@ -360,6 +389,10 @@ Decisione
 01.12.2015
 01.12.2015
 01.12.2015
+06.11.2018
+06.11.2018
+06.11.2018
+06.11.2018
 
 8
 
@@ -380,6 +413,10 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elemento
 atto normativo
@@ -398,6 +435,10 @@ Art. 8 cpv. 3
 Art. 16
 Art. 16 cpv. 1
 Art. 22 cpv. 3
+Art. 21 cpv. 2
+Art. 21 cpv. 3
+Art. 22 cpv. 1
+Art. 22 cpv. 2bis
 
 Cambiamento
 prima versione
@@ -416,6 +457,10 @@ modifica
 modifica titolo
 modifica
 modifica
+modifica
+abrogazione
+modifica
+introduzione
 
 Rimando AGS
 2015-044
@@ -432,6 +477,10 @@ Rimando AGS
 2015-044
 2015-044
 2015-044
+2018-017
+2018-017
+2018-017
+2018-017
 
 210.350
 
@@ -451,7 +500,11 @@ Art. 8 cpv. 2
 Art. 8 cpv. 3
 Art. 16
 Art. 16 cpv. 1
+Art. 21 cpv. 2
+Art. 21 cpv. 3
 Art. 21a
+Art. 22 cpv. 1
+Art. 22 cpv. 2bis
 Art. 22 cpv. 3
 
 Decisione
@@ -469,7 +522,11 @@ Decisione
 01.12.2015
 01.12.2015
 01.12.2015
+06.11.2018
+06.11.2018
 12.12.2006
+06.11.2018
+06.11.2018
 01.12.2015
 
 Entrata in vigore
@@ -487,7 +544,11 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
 01.01.2007
+01.01.2019
+01.01.2019
 01.01.2016
 
 Cambiamento
@@ -504,6 +565,10 @@ modifica
 modifica
 modifica
 modifica titolo
+modifica
+modifica
+abrogazione
+introduzione
 modifica
 introduzione
 modifica
@@ -522,6 +587,10 @@ Rimando AGS
 2015-044
 2015-044
 2015-044
+2018-017
+2018-017
+2018-017
+2018-017
 2015-044
 
 9
