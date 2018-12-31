@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.26"
 title: "Reglement der römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/182.26-055.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/182.26-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23372"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,7 +64,7 @@ Für Bauvorhaben hat die Kirchgemeinde, soweit nach innerkirchlichem Recht (Code
 - d. Finanzierungsplan,
 - e. Nachweis der Einhaltung der kantonalen Submissionsverordnung[^3].
 
-###### § 7 Prüfung durch die Zentralkommission
+###### § 7 Prüfung durch Zentralkommission
 
 <sup>1</sup> Die Zentralkommission prüft das Bauvorhaben und entscheidet grundsätzlich über die Beitragsberechtigung.
 
@@ -74,7 +74,7 @@ Für Bauvorhaben hat die Kirchgemeinde, soweit nach innerkirchlichem Recht (Code
 
 <sup>4</sup> Die nicht beitragsberechtigten Kosten werden – soweit bereits bei der Gesuchstellung bekannt – ausgeschieden.
 
-<sup>5</sup> Der Entscheid wird der Kirchgemeinde unter Angabe der anrechenbaren Baukosten und des approximativen Baukostenbeitrages sowie allfälliger gemäss § 38 des Finanzreglementes für die Ermittlung des Normaufwandes nicht anrechenbarer Baukosten mitgeteilt.
+<sup>5</sup> Der Entscheid wird der Kirchgemeinde unter Angabe der anrechenbaren Baukosten und des approximativen Baukostenbeitrages sowie allfälliger gemäss § 100 der Finanzordnung[^4] für die Ermittlung des Normaufwandes nicht anrechenbarer Baukosten mitgeteilt.[^5]
 
 ###### § 8 Ablehnung des Beitragsgesuches
 
@@ -84,7 +84,7 @@ Besteht für ein Bauvorhaben kein ausreichendes Bedürfnis oder sind die Kosten 
 
 <sup>1</sup> Lehnt die Zentralkommission ein Beitragsgesuch ab, kann die Kirchgemeinde das Bauvorhaben dennoch ausführen, hat es jedoch aus eigenen Mitteln zu finanzieren.
 
-<sup>2</sup> Die Bau- und Kapitalkosten sind in diesem Fall für die Ermittlung des Normaufwands der Kirchgemeinde gemäss § 38 des Finanzreglements nicht anrechenbar.
+<sup>2</sup> Die Bau- und Kapitalkosten sind in diesem Fall für die Ermittlung des Normaufwandes der Kirchgemeinde gemäss § 100 der Finanzordnung[^4] nicht anrechenbar.[^5]
 
 ###### § 10 Änderungen und Kostenüberschreitungen
 
@@ -126,11 +126,11 @@ Die Zentralkommission kann auf Gesuch hin und nach Massgabe der entstandenen Kos
 
 Für die Berechnung des Beitrages fallen ausser Betracht:
 
-- a. Erwerb von Land, soweit es nicht für beitragsberechtigte Bauten benützt wird;
-- b. Räumlichkeiten, die nicht für Zwecke der betreffenden Kirchgemeinde bestimmt sind und anteilmässig Land-, Erschliessungs- und Installationskosten;
-- c. Räumlichkeiten, Einrichtungen und Ausstattungen, die keinem dringlichen Bedürfnis entsprechen, sowie künstlerische Ausschmückungen, Bepflanzungen und Aussenanlagen, die über das übliche Mass hinausgehen;
-- d. Land- und Bauzinsen;
-- e. Sitzungsgelder und Reisespesen, Ausgaben für Grundsteinlegung, Aufrichte und Einweihung, Anwalts- und Prozesskosten, Inserate und Abstimmungsweisungen;
+- a. Erwerb von Land, soweit es nicht für beitragsberechtigte Bauten benützt wird,
+- b. Räumlichkeiten, die nicht für Zwecke der betreffenden Kirchgemeinde bestimmt sind und anteilmässig Land-, Erschliessungs- und Installationskosten,
+- c. Räumlichkeiten, Einrichtungen und Ausstattungen, die keinem dringlichen Bedürfnis entsprechen, sowie künstlerische Ausschmückungen, Bepflanzungen und Aussenanlagen, die über das übliche Mass hinausgehen,
+- d. Land- und Bauzinsen,
+- e. Sitzungsgelder und Reisespesen, Ausgaben für Grundsteinlegung, Aufrichte und Einweihung, Anwalts- und Prozesskosten, Inserate und Abstimmungsweisungen,
 - f. Nicht im Verhältnis zum Kirchenbau stehende Orgelbauten und Glockengeläute.
 
 ###### § 17 Abzüge
@@ -191,14 +191,16 @@ Im Übrigen sind die Beiträge an den Erwerb oder den Abtausch von Gebäuden und
 
 ###### § 25 Änderung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Reglements werden die §§ 13– 35 des Reglements über den Finanzausgleich der römisch-katholischen Körperschaft des Kantons Zürich vom 25. September 1986[^4] aufgehoben.
+Mit dem Inkrafttreten dieses Reglements werden die §§ 13– 35 des Reglements über den Finanzausgleich der römisch-katholischen Körperschaft des Kantons Zürich vom 25. September 1986[^6] aufgehoben.
 
 ###### § 26 Inkrafttreten
 
-Die Zentralkommission bestimmt den Zeitpunkt des Inkrafttretens[^5].
+Die Zentralkommission bestimmt den Zeitpunkt des Inkrafttretens[^7].
 
 [^1]: OS 61, 517.
 [^2]: LS 182.12.
 [^3]: LS 720.11.
-[^4]: LS 182.21.
-[^5]: In Kraft seit 1. Januar 2007.
+[^4]: LS 182.25.
+[^5]: Fassung gemäss B vom 12. April 2018 (OS 73, 429; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
+[^6]: LS 182.21.
+[^7]: In Kraft seit 1. Januar 2007.
