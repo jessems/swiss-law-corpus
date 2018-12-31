@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/52270/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/52271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 575a
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung)
-vom 20. Mai 2014 (Stand 1. April 2018)
+vom 20. Mai 2014 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
@@ -130,7 +130,7 @@ Für die Erstausbildung auf der Tertiärstufe beträgt der Stipendienanteil bis 
 Fehlbetrag von 16 000 Franken mindestens zwei Drittel.
 3
 
-Für vorbereitende und ergänzende Bildungsangebote richtet sich die Form der Gewährung der Ausbildungsbeiträge nach der angestrebten Ausbildung.
+Für vorbereitende und ergänzende Bildungsangebote richtet sich die Form der Gewährung der Ausbildungsbeiträge nach der Zuordnung dieser Angebote entweder zur Sekundarstufe II oder zur Tertiärstufe. *
 
 3.2 Private Ausbildungsdarlehen
 § 8
@@ -516,9 +516,8 @@ Laufbahnentwurf zu enthalten.
 
 2
 
-Das Gesuch ist spätestens drei Monate nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu
-erneuern. Für alle übrigen Ausbildungen und für Weiterbildungen ist keine Erneuerung
-notwendig. *
+Das Gesuch ist für jedes Ausbildungsjahr spätestens drei Monate nach dessen Beginn
+einzureichen. *
 
 § 30
 
@@ -529,10 +528,10 @@ Ausbildung ihren Laufbahnentwurf und die Rückzahlung des Darlehens.
 1
 
 § 31
+1
 
 Beitragsgewährung und Beitragsauszahlung
-Bei Erstausbildungen werden nur für das laufende Ausbildungsjahr Ausbildungsbeiträge gewährt. Bei allen übrigen Ausbildungen und bei Weiterbildungen wird der Ausbildungsbeitrag für die gesamte Dauer gewährt.
-1
+Ausbildungsbeiträge werden nur für das laufende Ausbildungsjahr gewährt. *
 
 2
 
@@ -549,21 +548,13 @@ Ausbildungsbeiträge werden in der Regel jährlich und nur in der Schweiz ausbez
 § 32
 1
 
+Aufhebung eines Erlasses
+
 Die Verordnung zum Stipendiengesetz vom 25. März 20032 wird aufgehoben.
 
 § 32a *
 
-2
-
-Aufhebung eines Erlasses
-
 …
-
-G 2003 46 (SRL Nr. 575a)
-
-Nr. 575a
-
-11
 
 § 32b *
 
@@ -571,6 +562,16 @@ Nr. 575a
 Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in
 der Fassung vom 1. Januar 20173.
 1
+
+2
+3
+
+G 2003 46 (SRL Nr. 575a)
+SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
+
+Nr. 575a
+
+11
 
 § 33
 
@@ -598,18 +599,15 @@ e.
 4 Personen
 jede weitere Person
 
-§ A1-2
-
 Fr. 11 832.– pro Jahr
 Fr. 18 108.– pro Jahr
 Fr. 22 008.– pro Jahr
 Fr. 25 320.– pro Jahr
 + Fr. 3 312.– pro Jahr
 
+§ A1-2
+
 Wohnkosten nach Haushaltsgrösse (§ 14)
-
-1
-
 Region 1:
 a.
 1 Person
@@ -624,6 +622,8 @@ d.
 jede weitere Person
 + Fr. 600.– pro Jahr
 Zur Region 1 gehören die Luzerner Gemeinden Ebikon, Emmen, Horw, Kriens, Luzern.
+1
+
 2
 
 Region 2:
@@ -645,14 +645,6 @@ Ruswil, Schenkon, Sempach, Sursee, Udligenswil, Werthenstein, Wolhusen und alle
 Gemeinden ausserhalb des Kantons Luzern.
 3
 
-SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
-
-12
-
-Nr. 575a
-
-3
-
 Region 3:
 a.
 1 Person
@@ -668,6 +660,10 @@ Fr. 13 800.– pro Jahr
 Fr. 19 200.– pro Jahr
 Fr. 20 400.– pro Jahr
 + Fr. 600.– pro Jahr
+
+12
+
+Nr. 575a
 
 § A1-3
 
@@ -688,6 +684,10 @@ Ausbildungskosten (§ 23)
 a.
 b.
 c.
+d.
+e.
+f.
+g.
 
 Brückenangebote
 Fr. 1000.– pro Jahr
@@ -703,11 +703,6 @@ Fr. 3500.– pro Jahr
 Tertiärstufe B und Weiterbildungen
 effektive Kosten
 ausserordentliche Ausbildungskosten (§ 23 Abs. 4) maximal Fr. 1000.– pro Jahr
-
-d.
-e.
-f.
-g.
 
 § A1-5
 
@@ -730,19 +725,8 @@ Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie
 
 1
 
-a. *
-4
-
-Grundbedarf
-
-SRL Nr. 866a
-
+a. * Grundbedarf
 Fr. 9060.– pro Jahr
-
-Nr. 575a
-
-13
-
 b.
 Wohnkosten
 Fr. 7800.– pro Jahr
@@ -750,9 +734,16 @@ Fr. 7800.– pro Jahr
 Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und
 Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
+4
+
+SRL Nr. 866a
+
+Nr. 575a
+
 § A1-7
 1
 
+13
 Lebenshaltungskosten bei eigenem Haushalt mit eigener Familie
 (§§ 20 Abs. 2 und 25 Abs. 3 und 4)
 
@@ -785,21 +776,25 @@ Nr. 575a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 7 Abs. 3
 § 17 Abs. 2
 § 17 Abs. 2
 
 Beschlussdatum
 20.05.2014
+13.11.2018
 20.12.2016
 27.06.2017
 
 Inkrafttreten
 19.05.2014
+01.01.2019
 01.01.2017
 01.07.2017
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 
@@ -839,6 +834,8 @@ geändert
 § 26 Abs. 1
 § 27 Abs. 1
 § 29 Abs. 2
+§ 29 Abs. 2
+§ 31 Abs. 1
 § 32a
 § 32a
 § 32b
@@ -847,6 +844,8 @@ geändert
 08.03.2016
 08.03.2016
 08.03.2016
+13.11.2018
+13.11.2018
 20.12.2016
 13.03.2018
 27.06.2017
@@ -855,11 +854,15 @@ geändert
 01.04.2016
 01.04.2016
 01.04.2016
+01.01.2019
+01.01.2019
 01.01.2017
 01.04.2018
 01.07.2017
 
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -885,6 +888,7 @@ eingefügt
 
 Fundstelle G
 G 2014 227
+G 2018-069
 G 2016-71
 K 2017 1877 | G 2017078
 G 2018-022
@@ -896,6 +900,8 @@ G 2016 18
 G 2016 18
 G 2016 18
 G 2016 18
+G 2018-069
+G 2018-069
 G 2016-71
 G 2018-022
 K 2017 1877 | G 2017078
@@ -995,18 +1001,30 @@ eingefügt
 13.03.2018
 13.03.2018
 13.03.2018
+13.11.2018
+13.11.2018
+13.11.2018
 
 01.04.2018
 01.04.2018
 01.04.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 § 17 Abs. 2
 § 17 Abs. 3
 § 32a
+§ 7 Abs. 3
+§ 29 Abs. 2
+§ 31 Abs. 1
 
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2014 227
@@ -1027,3 +1045,6 @@ K 2017 1877 | G 2017078
 G 2018-022
 G 2018-022
 G 2018-022
+G 2018-069
+G 2018-069
+G 2018-069
