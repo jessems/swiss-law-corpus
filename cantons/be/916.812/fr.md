@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Verordnung über den Tierschutz und die Hunde"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/100729/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/100731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection des animaux et les chiens * (OPAC)
-du 21.01.2009 (état au 01.07.2018)
+du 21.01.2009 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 42 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)1), les articles 13, 45 et 51 de la loi cantonale du 16 juin 1997 sur
@@ -73,28 +73,29 @@ Art. 4a *
 Autorité compétente pour la procédure pénale
 1. Désignation
 1
-L’Association faîtière des organisations bernoises de protection des animaux
-(DBT) est désignée comme l’autorité cantonale à laquelle reviennent les droits
-de partie dans les procédures pénales concernant les délits contre la protection
-des animaux.
+Le Service vétérinaire est désigné comme l’autorité cantonale à laquelle reviennent les droits de partie dans les procédures pénales concernant les délits
+contre la protection des animaux. *
 2
 
-Elle est placée dans ce domaine sous la surveillance de la Direction de l’économie publique et elle rédige un rapport annuel sur son activité.
+…*
+
 3
 
-Les modalités de l’exécution des tâches et de la surveillance sont réglées par
-une convention conclue entre la DBT et la Direction de l’économie publique.
+…*
+
 Art. 4b *
 2. Droits de partie
 1
 Dans le cadre des procédures pénales relevant du droit de la protection des
-animaux, la DBT a tous les droits de partie au sens du Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) 1). Toute
-contestation d’une décision quant à la sanction qu’elle prononce est exclue.
+animaux, le Service vétérinaire a tous les droits de partie au sens du Code de
+procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale,
+CPP)1). Toute contestation d’une décision quant à la sanction qu’elle prononce
+est exclue. *
 2
 
-La DBT peut en tout temps déclarer par écrit ou par oral qu’elle renonce à
-user des droits de partie qui lui reviennent; la déclaration orale est consignée
-au procès-verbal. La renonciation est définitive.
+Le Service vétérinaire peut en tout temps déclarer par écrit ou par oral qu’il
+renonce à user des droits de partie qui lui reviennent; la déclaration orale est
+consignée au procès-verbal. La renonciation est définitive. *
 
 3 Collaboration avec des tiers
 Art. 5
@@ -105,27 +106,24 @@ contrôle, à d’autres autorités, notamment
 a
 b
 c
+d
+e
 1)
 
 aux communes,
 aux préfets ou préfètes,
 aux organes de la police des épizooties,
+aux organes chargés du contrôle de la viande et des denrées alimentaires,
+à l’Inspection de la chasse et aux gardes-faune,
 RS 312.0
 
 3
-
-916.812
-
-d
-
-aux organes chargés du contrôle de la viande et des denrées alimentaires,
-à l’Inspection de la chasse et aux gardes-faune,
-à l’Inspection de la pêche et aux gardes-pêche,
-à l’Inspection de la protection de la nature.
-
-e
 f
 g
+
+916.812
+à l’Inspection de la pêche et aux gardes-pêche,
+à l’Inspection de la protection de la nature.
 
 Art. 6
 Recours à des particuliers
@@ -164,23 +162,23 @@ partie:
 a
 b
 c
+d
+e
+f
 
 des représentants ou représentantes des organisations de protection des
 animaux (au moins deux),
 des médecins,
 des vétérinaires,
+des pharmaciens ou pharmaciennes,
+des biologistes,
+des éthologistes,
 
 916.812
-d
-e
-f
 g
 
 4
 
-des pharmaciens ou pharmaciennes,
-des biologistes,
-des éthologistes,
 des scientifiques de l’enseignement supérieur ou de l’industrie réalisant
 des expériences sur animaux.
 
@@ -230,23 +228,8 @@ des expériences sur
 la Commission
 animaux
 
-1)
-
-RSB 152.256
-
-Points
-
 200 par demi-journée,
 350 par journée complète
-
-5
-
-916.812
-Prestation
-
-réalisée par
-
-Points
 
 c
 
@@ -259,17 +242,32 @@ des animaux destinés
 200 par demi-journée,
 350 par journée complète
 
+1)
+
+RSB 152.256
+
+Points
+
+5
+
 d
+
+916.812
+Prestation
+
+réalisée par
+
+Points
 
 Clarifications relatives
 aux demandes d’autorisation d’expériences
 sur animaux, correspondance, rapports,
 etc
 
-90 par heure
-
 tous les membres de
 la Commission
+
+90 par heure
 
 4.2 Commission cantonale pour la protection des animaux
 Art. 12
@@ -305,16 +303,16 @@ des communes.
 Le ou la vétérinaire cantonal(e) fait partie d’office de la Commission. Il ou elle
 peut être représenté(e) par un collaborateur ou une collaboratrice du Service
 vétérinaire.
-
-916.812
-
-6
-
 Art. 14
 Nomination
 1
 Le président ou la présidente et les membres de la Commission sont nommés
 par le Conseil-exécutif pour une durée de quatre ans, sur proposition de la Direction de l’économie publique.
+
+916.812
+
+6
+
 2
 
 Les organisations intéressées peuvent proposer des candidats ou des candidates à la Direction de l’économie publique en vue de la nomination.
@@ -359,10 +357,6 @@ est présente.
 
 Elles prennent leurs décisions à la majorité simple des suffrages exprimés.
 
-7
-
-916.812
-
 3
 
 Le président ou la présidente participe aux votes et départage les voix en cas
@@ -371,6 +365,11 @@ Art. 20
 Rédaction des procès-verbaux et des rapports
 1
 Les commissions rédigent un procès-verbal de chaque séance. Celui-ci comporte au moins les décisions et les principaux considérants.
+
+7
+
+916.812
+
 2
 
 Les commissions présentent un rapport d’activité annuel à la Direction de
@@ -409,16 +408,15 @@ Recours à des tiers
 Les autorités et les particuliers dont les services ont été requis annoncent au
 Service vétérinaire les infractions à la législation sur la protection des animaux
 qu’ils constatent dans le cadre de leurs tâches.
-
-916.812
-
-8
-
 2
 
 Pour les personnes ou les organisations dont les services ont été requis en
 vertu d’une convention de prestations, cette dernière peut fixer une obligation
 restreinte d’informer.
+
+916.812
+
+8
 
 5.3 Communication des données
 Art. 24
@@ -681,14 +679,6 @@ Professions de la pêche
 1
 L’Inspection de la pêche décide quelles formations et quelle expérience pratique sont équivalentes aux formations sanctionnées par le brevet fédéral.
 
-1)
-
-RS 923.01
-
-916.812
-
-14
-
 9 Voies de droit
 Art. 40
 1
@@ -696,12 +686,24 @@ Les décisions rendues sur la base de la présente ordonnance peuvent faire
 l’objet d’un recours à la Direction de l’économie publique.
 2
 
-La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)1).
+La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)2).
 Art. 41
 Modification d’un acte législatif
 1
 L’ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo)2) est modifiée comme suit:
+cantonale (ordonnance sur les émoluments; OEmo)3) est modifiée comme suit:
+1)
+2)
+3)
+
+RS 923.01
+RSB 155.21
+RSB 154.21
+
+916.812
+
+14
+
 Art. 42
 Abrogation d’actes législatifs
 1
@@ -730,23 +732,15 @@ alinéa 1, lettres c et e à mener des chiens en groupe continuent d'y être aut
 Les personnes qui se sont inscrites avant le 1 er juillet 2017 à une formation conformément à l'article 32b, alinéa 1, lettre c sont autorisées à mener des
 chiens en groupe après avoir achevé cette formation.
 
-1)
-2)
-
-RSB 155.21
-RSB 154.21
-
-15
 Berne, le 21 janvier 2009
 
-916.812
 Au nom du Conseil-exécutif,
 le vice-président: Käser
 le chancelier: Nuspliger
 
-916.812
+15
 
-16
+916.812
 
 Tableau des modifications par date de décision
 Décision
@@ -790,6 +784,11 @@ Entrée en vigueur
 17.05.2017
 17.05.2017
 23.05.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 01.01.2013
 01.01.2013
@@ -820,6 +819,11 @@ Entrée en vigueur
 01.07.2017
 01.07.2017
 01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -860,6 +864,11 @@ Art. 32b al. 1b
 Titre T1
 Art. T1-1
 Art. 14 al. 3
+Art. 4a al. 1
+Art. 4a al. 2
+Art. 4a al. 3
+Art. 4b al. 1
+Art. 4b al. 2
 
 première version
 introduit
@@ -900,6 +909,11 @@ introduit
 introduit
 introduit
 introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
 
 12-92
 12-92
@@ -930,10 +944,15 @@ introduit
 17-025
 17-025
 18-043
-
-17
+18-077
+18-077
+18-077
+18-077
+18-077
 
 916.812
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -957,7 +976,12 @@ Préambule
 Art. 1
 Art. 2 al. 2
 Art. 4a
+Art. 4a al. 1
+Art. 4a al. 2
+Art. 4a al. 3
 Art. 4b
+Art. 4b al. 1
+Art. 4b al. 2
 Art. 6 al. 2
 Art. 14 al. 3
 Art. 27 al. 2
@@ -995,7 +1019,12 @@ modifié
 19.09.2012
 17.05.2017
 27.10.2010
+14.11.2018
+14.11.2018
+14.11.2018
 27.10.2010
+14.11.2018
+14.11.2018
 19.09.2012
 23.05.2018
 19.09.2012
@@ -1027,7 +1056,12 @@ modifié
 01.01.2013
 01.07.2017
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
 01.01.2013
 01.07.2018
 01.01.2013
@@ -1059,7 +1093,12 @@ modifié
 modifié
 modifié
 introduit
+modifié
+abrogé
+abrogé
 introduit
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -1091,7 +1130,12 @@ introduit
 12-92
 17-025
 10-102
+18-077
+18-077
+18-077
 10-102
+18-077
+18-077
 12-92
 18-043
 12-92
