@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/390"
 title: "Verordnung vom 3. Juni 2015 der Eidgenössischen Finanzmarktaufsicht über die Bekämpfung von Geldwäscherei und Terrorismusfinanzierung im Finanzsektor (Geldwäschereiverordnung-FINMA, GwV-FINMA)"
 short: "GwV-FINMA"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-390-20160101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-390-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Terrorismusfinanzierung im Finanzsektor
 955.033.0
 
 (Geldwäschereiverordnung-FINMA, GwV-FINMA)
-vom 3. Juni 2015 (Stand am 1. Januar 2016)
+vom 3. Juni 2015 (Stand am 1. Januar 2019)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 17 und 18 Absatz 1 Buchstabe e des Geldwäschereigesetzes
@@ -74,23 +74,20 @@ Zweck nicht hauptsächlich in der Verwaltung von Vermögen Dritter
 besteht (Holding- und Subholdinggesellschaften). Dabei muss die Holding- oder Subholdinggesellschaft ihre Leitungs- und Kontrollmöglichkeiten auch tatsächlich ausüben;
 
 2
+3
 
 2
 
 b.
 
 Kassageschäfte: alle Bargeschäfte, insbesondere der Geldwechsel, der Kauf
-und der Verkauf von Edelmetallen, der Verkauf von Reiseschecks, die
-Barliberierung von Inhaberpapieren, Kassa- und Anleihensobligationen und
-das Bareinlösen von Checks, sofern mit diesen Geschäften keine dauernde
-Geschäftsbeziehung verbunden ist;
+und der Verkauf von Edelmetallen, der Verkauf von Reiseschecks, die Barliberierung von Inhaberpapieren, Kassa- und Anleihensobligationen und das
+Bareinlösen von Checks, sofern mit diesen Geschäften keine dauernde Geschäftsbeziehung verbunden ist;
 
 c.
 
-Geld- und Wertübertragung: der Transfer von Vermögenswerten durch Entgegennahme von Bargeld, Edelmetallen, virtuellen Währungen, Schecks
-oder sonstigen Zahlungsmitteln in der Schweiz und Auszahlung einer entsprechenden Summe in Bargeld, Edelmetallen, virtuellen Währungen oder
-durch bargeldlose Übertragung, Überweisung oder sonstige Verwendung
-eines Zahlungs- oder Abrechnungssystems im Ausland, oder auf dem umgekehrten Weg, sofern mit diesen Geschäften keine dauernde Geschäftsbeziehung verbunden ist;
+Geld- und Wertübertragung: der Transfer von Vermögenswerten durch Entgegennahme von Bargeld, Edelmetallen, virtuellen Währungen, Schecks oder sonstigen Zahlungsmitteln in der Schweiz und Auszahlung einer entsprechenden Summe in Bargeld, Edelmetallen, virtuellen Währungen oder
+durch bargeldlose Übertragung, Überweisung oder sonstige Verwendung eines Zahlungs- oder Abrechnungssystems im Ausland, oder auf dem umgekehrten Weg, sofern mit diesen Geschäften keine dauernde Geschäftsbeziehung verbunden ist;
 
 d.
 
@@ -104,8 +101,7 @@ und damit einen wesentlichen Umsatz oder Ertrag erzielen;
 
 f.
 
-Kontrollinhaberin oder -inhaber: natürliche Personen, die über Stimmen
-oder Kapital mit mindestens 25 Prozent direkt oder indirekt, allein oder in
+Kontrollinhaberin oder -inhaber: natürliche Personen, die über Stimmen oder Kapital mit mindestens 25 Prozent direkt oder indirekt, allein oder in
 gemeinsamer Absprache mit Dritten oder auf andere Weise die Kontrolle
 über eine operativ tätige juristische Person oder Personengesellschaft ausüben und als wirtschaftlich Berechtigte an diesen von ihnen kontrollierten
 operativ tätigen Unternehmen gelten, oder ersatzweise die geschäftsführende
@@ -113,7 +109,7 @@ Person eines solchen Unternehmens;
 
 g.
 
-KAG-Investmentgesellschaften: Investmentgesellschaften nach dem Kollektivanlagengesetz vom 23. Juni 20062 (KAG), d. h. Investesmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften für kollektive Kapitalanlagen (KGK) sowie Investmentgesellschaften mit festem
+KAG-Investmentgesellschaften: Investmentgesellschaften nach dem Kollektivanlagengesetz vom 23. Juni 20062 (KAG), d. h. Investesmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften für kollektive Kapitalanlagen (KGK)3 sowie Investmentgesellschaften mit festem
 Kapitel (SICAF) im Sinne von Artikel 2 Absatz 2 Buchstabe bbis GwG.
 
 h.
@@ -122,6 +118,7 @@ KAG-Vermögensverwalter: Vermögensverwalter kollektiver Kapitalanlagen
 nach dem KAG im Sinne von Artikel 2 Absatz 2 Buchstabe bbis GwG.
 
 SR 951.31
+Seit dem 1. Juli 2016: KmGK.
 
 Geldwäschereiverordnung-FINMA
 
@@ -153,10 +150,11 @@ Art. 4
 
 Inländische Gruppengesellschaften
 
-1 Für DUFI, die eine inländische Gruppengesellschaft eines Finanzintermediärs nach
+1 Für DUFI und Personen nach Artikel 1b des Bankengesetzes vom 8. November
 
-Artikel 3 Absatz 1 Buchstabe a sind, kann die FINMA vorsehen, dass die Einhaltung
-des GwG und dieser Verordnung im Prüfbericht der Gruppe nachgewiesen wird.
+19344 (BankG), die eine inländische Gruppengesellschaft eines Finanzintermediärs
+nach Artikel 3 Absatz 1 Buchstabe a sind, kann die FINMA vorsehen, dass die
+Einhaltung des GwG und dieser Verordnung im Prüfbericht der Gruppe nachgewiesen wird.5
 2 Die FINMA veröffentlicht eine Liste der von ihr nach Absatz 1 überwachten
 
 Gruppengesellschaften.
@@ -168,6 +166,10 @@ Zweigniederlassungen und Gruppengesellschaften im Ausland
 
 Finanz- oder Versicherungsbereich tätigen Gruppengesellschaften im Ausland die
 folgenden Prinzipien des GwG und dieser Verordnung einhalten:
+
+4
+5
+
 a.
 
 die Grundsätze nach den Artikeln 7 und 8;
@@ -189,6 +191,16 @@ e.
 
 die besonderen Abklärungspflichten bei erhöhten Risiken.
 
+SR 952.0
+Fassung gemäss Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
+
+3
+
+955.033.0
+
+Geldwäscherei
+
 2 Dies gilt insbesondere auch für Tochtergesellschaften und Zweigniederlassungen,
 
 die sich in Ländern befinden, die auf internationaler Ebene als mit erhöhten Risiken
@@ -197,13 +209,6 @@ verbunden gelten.
 
 folgung der grundlegenden Prinzipien dieser Verordnung entgegenstehen oder ihm
 daraus ein ernsthafter Wettbewerbsnachteil entsteht.
-
-3
-
-955.033.0
-
-Geldwäscherei
-
 4 Die Meldung verdächtiger Transaktionen oder Geschäftsbeziehungen und allen-
 
 falls eine Vermögenssperre richten sich nach den Vorschriften des Gastlandes.
@@ -228,8 +233,7 @@ Person auf Gruppenebene oder ein zentraler Zugang der internen Überwachungsorga
 b.
 
 die Gruppengesellschaften den zuständigen Organen der Gruppe die für die
-globale Überwachung der Rechts- und Reputationsrisiken wesentlichen
-Informationen zur Verfügung stellen.
+globale Überwachung der Rechts- und Reputationsrisiken wesentlichen Informationen zur Verfügung stellen.
 
 3 Stellt ein Finanzintermediär fest, dass der Zugang zu Informationen über Vertrags-
 
@@ -252,17 +256,17 @@ Verbotene Vermögenswerte
 
 weiss oder annehmen muss, dass sie aus einem Verbrechen oder einem qualifizierten
 Steuervergehen herrühren, auch wenn das Verbrechen oder das Vergehen im Ausland begangen wurde.
-2 Die fahrlässige Entgegennahme von Vermögenswerten, die aus einem Verbrechen
-
-oder einem qualifizierten Steuervergehen herrühren, kann die vom Finanzintermediär geforderte Gewähr für eine einwandfreie Geschäftstätigkeit in Frage stellen.
 
 4
 
 Geldwäschereiverordnung-FINMA
 
-Art. 8
-
 955.033.0
+
+2 Die fahrlässige Entgegennahme von Vermögenswerten, die aus einem Verbrechen
+
+oder einem qualifizierten Steuervergehen herrühren, kann die vom Finanzintermediär geforderte Gewähr für eine einwandfreie Geschäftstätigkeit in Frage stellen.
+Art. 8
 
 Verbotene Geschäftsbeziehung
 
@@ -270,8 +274,7 @@ Der Finanzintermediär darf keine Geschäftsbeziehungen führen:
 a.
 
 mit Unternehmen und Personen, von denen er weiss oder annehmen muss,
-dass sie den Terrorismus finanzieren oder eine kriminelle Organisation bilden, einer solchen Organisation angehören oder eine solche Organisation
-unterstützen;
+dass sie den Terrorismus finanzieren oder eine kriminelle Organisation bilden, einer solchen Organisation angehören oder eine solche Organisation unterstützen;
 
 b.
 
@@ -288,7 +291,7 @@ anerkannten Selbstregulierung kann die vom Finanzintermediär geforderte Gewähr
 für eine einwandfreie Geschäftstätigkeit in Frage stellen.
 2 Schwere Verletzungen können ein Berufsverbot nach Artikel 33 des Finanzmarkt-
 
-aufsichtsgesetzes vom 22. Juni 20073 (FINMAG) und die Einziehung des durch
+aufsichtsgesetzes vom 22. Juni 20076 (FINMAG) und die Einziehung des durch
 diese Verletzungen erzielten Gewinns nach Artikel 35 FINMAG zur Folge haben.
 
 4. Kapitel: Allgemeine Sorgfaltspflichten
@@ -309,14 +312,8 @@ werden.
 Kontonummer oder einer transaktionsbezogenen Referenznummer beschränken,
 sofern er die übrigen Angaben zur Auftraggeberin, zum Auftraggeber dem Finanzintermediär der begünstigten Person und den zuständigen schweizerischen Behörden
 auf dessen oder deren Anfrage hin innert drei Werktagen übermitteln kann.
-3 Bei Zahlungsaufträgen im Inland, die dem Bezahlen von Waren und Dienstleistun-
 
-gen dienen, darf er gemäss Absatz 2 vorgehen, wenn die Einhaltung von Absatz 1
-aus technischen Gründen nicht möglich ist.
-4 Der Finanzintermediär informiert die Auftraggeberin oder den Auftraggeber in
-
-angemessener Weise über die Weitergabe ihrer oder seiner Angaben im Zahlungsverkehr.
-3
+6
 
 SR 956.1
 
@@ -326,6 +323,13 @@ SR 956.1
 
 Geldwäscherei
 
+3 Bei Zahlungsaufträgen im Inland, die dem Bezahlen von Waren und Dienstleistun-
+
+gen dienen, darf er gemäss Absatz 2 vorgehen, wenn die Einhaltung von Absatz 1
+aus technischen Gründen nicht möglich ist.
+4 Der Finanzintermediär informiert die Auftraggeberin oder den Auftraggeber in
+
+angemessener Weise über die Weitergabe ihrer oder seiner Angaben im Zahlungsverkehr.
 5 Der Finanzintermediär der begünstigten Person legt fest, wie er vorgeht, wenn er
 
 Zahlungsaufträge erhält, die unvollständige Angaben zur Auftraggeberin oder zum
@@ -352,15 +356,12 @@ b.
 Es können nicht mehr als 5000 Franken pro Monat und 25 000 Franken pro
 Kalenderjahr und Vertragspartei an Händler in der Schweiz bezahlt werden
 wobei Ladungen ausschliesslich zulasten und allfällige Rückzahlungen des
-Zahlungsmittels ausschliesslich zugunsten eines auf den Namen der Vertragspartei lautenden Kontos bei einer in der Schweiz bewilligten Bank
-erfolgen.
+Zahlungsmittels ausschliesslich zugunsten eines auf den Namen der Vertragspartei lautenden Kontos bei einer in der Schweiz bewilligten Bank erfolgen.
 
 c.
 
 Die Zahlungsmittel können nur innerhalb eines bestimmten Netzes von
-Dienstleistern oder Warenanbietern verwendet werden und der Umsatz
-beträgt nicht mehr als 5000 Franken pro Monat und 25 000 Franken pro
-Kalenderjahr und Vertragspartei.
+Dienstleistern oder Warenanbietern verwendet werden und der Umsatz beträgt nicht mehr als 5000 Franken pro Monat und 25 000 Franken pro Kalenderjahr und Vertragspartei.
 
 d.
 
@@ -374,26 +375,24 @@ nicht ausschliesslich dem bargeldlosen Bezahlen von Waren und Dienstleistungen
 dienen, auf die Einhaltung der Sorgfaltspflichten verzichten, wenn pro Zahlungsmittel nicht mehr als 200 Franken pro Monat verfügbar gemacht werden können und
 Zahlungen ausschliesslich zulasten und allfällige Rückzahlungen des Zahlungsmittels ausschliesslich zugunsten eines auf den Namen der Vertragspartei lautenden
 Kontos bei einer in der Schweiz bewilligten Bank erfolgen.
+6
+
+Geldwäschereiverordnung-FINMA
+
+955.033.0
+
 3 Der Finanzintermediär kann bei nicht wiederaufladbaren Zahlungsmitteln auf die
 
 Einhaltung der Sorgfaltspflichten verzichten, wenn:
-
-6
-
 a.
 
-das Guthaben ausschliesslich dazu dient, dass die Vertragspartei damit
-erworbene Waren und Dienstleistungen elektronisch bezahlen kann;
+das Guthaben ausschliesslich dazu dient, dass die Vertragspartei damit erworbene Waren und Dienstleistungen elektronisch bezahlen kann;
 
 b.
 
 pro Datenträger nicht mehr als 250 Franken verfügbar gemacht werden; und
 
-Geldwäschereiverordnung-FINMA
-
 c.
-
-955.033.0
 
 pro Geschäft und pro Vertragspartei nicht mehr als 1500 Franken verfügbar
 gemacht werden.
@@ -423,16 +422,13 @@ abgeschlossen hat, die Folgendes vorsieht:
 a.
 
 Die Bank gibt der Herausgeberin oder dem Herausgeber des Zahlungsmittels
-die Angaben über die Identität der Vertragspartei, der Kontrollinhaberin
-oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich
-berechtigten Person bekannt.
+die Angaben über die Identität der Vertragspartei, der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person bekannt.
 
 b.
 
 Die Bank teilt der Herausgeberin oder dem Herausgeber des Zahlungsmittels
 mit, ob es sich bei der Vertragspartei, bei der Kontrollinhaberin oder dem
-Kontrollinhaber oder bei der an den Vermögenswerten wirtschaftlich
-berechtigten Person um eine politisch exponierte Person handelt.
+Kontrollinhaber oder bei der an den Vermögenswerten wirtschaftlich berechtigten Person um eine politisch exponierte Person handelt.
 
 c.
 
@@ -444,19 +440,17 @@ Im Fall eines Auskunftsersuchens der zuständigen schweizerischen Behörde
 an die Herausgeberin oder den Herausgeber des Zahlungsmittels beantwortet
 diese oder dieser die Anfrage und verweist die Behörde für eine allfällige
 Herausgabe von Dokumenten an die betreffende Bank.
-
-2 Die Herausgeberin oder der Herausgeber von Zahlungsmitteln muss für direkt
-
-abgeschlossene und auf dem Korrespondenzweg eröffnete Geschäftsbeziehungen
-keine Echtheitsbestätigung für Kopien von Identifikationsdokumenten einholen,
-sofern:
-
 7
 
 955.033.0
 
 Geldwäscherei
 
+2 Die Herausgeberin oder der Herausgeber von Zahlungsmitteln muss für direkt
+
+abgeschlossene und auf dem Korrespondenzweg eröffnete Geschäftsbeziehungen
+keine Echtheitsbestätigung für Kopien von Identifikationsdokumenten einholen,
+sofern:
 a.
 
 mit Zahlungsmitteln zum bargeldlosen Bezahlen von Waren und Dienstleistungen und zum Bargeldbezug, bei denen ein elektronisch gespeichertes
@@ -515,6 +509,10 @@ c.
 
 Fehlen eines persönlichen Kontakts zur Vertragspartei sowie zur wirtschaftlich berechtigten Person;
 
+Geldwäschereiverordnung-FINMA
+
+955.033.0
+
 d.
 
 Art der verlangten Dienstleistungen oder Produkte;
@@ -526,10 +524,6 @@ Höhe der eingebrachten Vermögenswerte;
 f.
 
 Höhe der Zu- und Abflüsse von Vermögenswerten;
-
-Geldwäschereiverordnung-FINMA
-
-955.033.0
 
 g.
 
@@ -552,8 +546,7 @@ Sinne von Artikel 2a Absatz 2 GwG nahestehen;
 
 c.
 
-Geschäftsbeziehungen mit ausländischen Banken, für die ein Schweizer
-Finanzintermediär Korrespondenzbankgeschäfte abwickelt.
+Geschäftsbeziehungen mit ausländischen Banken, für die ein Schweizer Finanzintermediär Korrespondenzbankgeschäfte abwickelt.
 
 4 Als
 
@@ -615,6 +608,12 @@ erhöhten Risiken.
 2 Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbe-
 
 sondere in Frage:
+9
+
+955.033.0
+
+Geldwäscherei
+
 a.
 
 die Höhe der Zu- und Abflüsse von Vermögenswerten;
@@ -623,12 +622,7 @@ b.
 
 erhebliche Abweichungen gegenüber den in der Geschäftsbeziehung üblichen Transaktionsarten, -volumina und -frequenzen;
 
-9
-
-955.033.0
 c.
-
-Geldwäscherei
 
 erhebliche Abweichungen gegenüber den in vergleichbaren Geschäftsbeziehungen üblichen Transaktionsarten, -volumina und -frequenzen.
 
@@ -690,8 +684,7 @@ Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftl
 
 b.
 
-Besuche am Ort der Geschäftstätigkeit der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich
-berechtigten Person;
+Besuche am Ort der Geschäftstätigkeit der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person;
 
 c.
 
@@ -704,7 +697,6 @@ gegebenenfalls Erkundigungen bei vertrauenswürdigen Personen.
 2 Der Finanzintermediär überprüft die Ergebnisse der Abklärungen auf ihre Plausibi-
 
 lität hin und dokumentiert sie.
-
 10
 
 Geldwäschereiverordnung-FINMA
@@ -715,8 +707,7 @@ Art. 17
 
 Zeitpunkt der zusätzlichen Abklärungen
 
-Werden bei einer Geschäftsbeziehung erhöhte Risiken erkennbar, so leitet der
-Finanzintermediär die zusätzlichen Abklärungen unverzüglich in die Wege und führt
+Werden bei einer Geschäftsbeziehung erhöhte Risiken erkennbar, so leitet der Finanzintermediär die zusätzlichen Abklärungen unverzüglich in die Wege und führt
 sie so rasch als möglich durch.
 Art. 18
 
@@ -769,7 +760,7 @@ wirtschaftlich berechtigter Personen oder Transaktionen können auf ein informat
 
 5 Die FINMA kann von einer Versicherungseinrichtung, einer Fondsleitung, einer
 
-KAG-Investmentgesellschaft, einem KAG-Vermögensverwalter oder einem DUFI
+KAG-Investmentgesellschaft, einem KAG-Vermögensverwalter, einem DUFI oder
 
 11
 
@@ -777,7 +768,8 @@ KAG-Investmentgesellschaft, einem KAG-Vermögensverwalter oder einem DUFI
 
 Geldwäscherei
 
-die Einführung eines informatikgestützten Transaktionsüberwachungssystems verlangen, wenn dies zur wirksamen Überwachung notwendig ist.
+einer Person nach Artikel 1b BankG7 die Einführung eines informatikgestützten
+Transaktionsüberwachungssystems verlangen, wenn dies zur wirksamen Überwachung notwendig ist.8
 Art. 21
 
 Qualifiziertes Steuervergehen
@@ -785,7 +777,7 @@ Qualifiziertes Steuervergehen
 Bei der Entwicklung von Kriterien, die in Zusammenhang mit dem qualifizierten
 Steuervergehen auf neue und bestehende Geschäftsbeziehungen mit erhöhten Risiken hinweisen, sowie bei der Ermittlung und der Kennzeichnung solcher Geschäftsbeziehungen dürfen Finanzintermediäre auf den Maximalsteuersatz des Landes des
 Steuerdomizils der Kundin oder des Kunden abstellen, um abzuschätzen, ob die
-hinterzogenen Steuern die in Artikel 305bis Ziffer 1bis des Strafgesetzbuches4 (StGB)
+hinterzogenen Steuern die in Artikel 305bis Ziffer 1bis des Strafgesetzbuches9 (StGB)
 festgelegte Schwelle von 300 000 Franken erreichen. Sie müssen die individuellen
 Steuerfaktoren für die Geschäftsbeziehung nicht ermitteln.
 
@@ -803,7 +795,7 @@ die FINMA;
 b.
 
 eine von ihr beigezogene Prüfungsbeauftragte oder ein von ihr beigezogener
-Prüfungsbeauftragter nach Artikel 25 FINMAG5;
+Prüfungsbeauftragter nach Artikel 25 FINMAG10;
 
 c.
 
@@ -817,19 +809,16 @@ eine von der Revisionsaufsichtsbehörde zugelassene Prüfgesellschaft.
 
 und Beschlagnahmebegehren der Strafverfolgungsbehörden oder anderer berechtigter Stellen innert angemessener Frist unter Beilage der nötigen Dokumente nachkommen kann.
 
-7. Kapitel: Organisatorische Massnahmen
-Art. 23
-
-Neue Produkte, Geschäftspraktiken und Technologien
-
-Der Finanzintermediär stellt sicher, dass die Geldwäscherei- und Terrorismusfinanzierungsrisiken, die von der Entwicklung neuer Produkte oder Geschäftspraktiken
-oder von der Verwendung neuer oder weiterentwickelter Technologien ausgehen, im
-
-4
-5
+7
+8
+9
+10
 
 12
 
+SR 952.0
+Fassung gemäss Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
 SR 311.0
 SR 956.1
 
@@ -837,6 +826,13 @@ Geldwäschereiverordnung-FINMA
 
 955.033.0
 
+7. Kapitel: Organisatorische Massnahmen
+Art. 23
+
+Neue Produkte, Geschäftspraktiken und Technologien
+
+Der Finanzintermediär stellt sicher, dass die Geldwäscherei- und Terrorismusfinanzierungsrisiken, die von der Entwicklung neuer Produkte oder Geschäftspraktiken
+oder von der Verwendung neuer oder weiterentwickelter Technologien ausgehen, im
 Voraus eingeschätzt und im Rahmen des Risikomanagements angemessen erfasst,
 begrenzt und überwacht werden.
 Art. 24
@@ -887,11 +883,16 @@ seinen Entscheid über die Aufnahme oder Weiterführung von Geschäftsbeziehunge
 
 2 Des Weiteren erstellt die Geldwäschereifachstelle oder eine andere unabhängige
 
-Stelle unter Berücksichtigung des Tätigkeitsgebiets und der Art der geführten
-Geschäftsbeziehungen des Finanzintermediärs eine Risikoanalyse unter den Aspekten der Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung und
-berücksichtigt dabei insbesondere den Sitz oder den Wohnsitz der Kundin oder des
-Kunden, das Kundensegment sowie die angebotenen Produkte und Dienstleistungen.
-Die Risikoanalyse ist durch den Verwaltungsrat oder das oberste Geschäftsführungsorgan zu verabschieden und periodisch zu aktualisieren.
+Stelle unter Berücksichtigung des Tätigkeitsgebiets und der Art der geführten Geschäftsbeziehungen des Finanzintermediärs eine Risikoanalyse unter den Aspekten
+der Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung und berücksichtigt dabei insbesondere den Sitz oder den Wohnsitz der Kundin oder des Kunden, das Kundensegment sowie die angebotenen Produkte und Dienstleistungen. Die
+
+13
+
+955.033.0
+
+Geldwäscherei
+
+Risikoanalyse ist durch den Verwaltungsrat oder das oberste Geschäftsführungsorgan zu verabschieden und periodisch zu aktualisieren.
 3 Eine für die Überwachung im Sinne von Absatz 1 zuständige interne Person darf
 
 keine Geschäftsbeziehung kontrollieren, für die sie direkt geschäftsverantwortlich
@@ -899,12 +900,6 @@ ist.
 4 Der Finanzintermediär kann unter seiner Verantwortung auch fachkundige externe
 
 Personen als Geldwäschereifachstelle bezeichnen, wenn:
-13
-
-955.033.0
-
-Geldwäscherei
-
 a.
 
 er von seiner Grösse oder Organisation her nicht in der Lage ist, eine eigene
@@ -959,8 +954,7 @@ die Zuständigkeit für Meldungen an die Meldestelle für Geldwäscherei;
 
 h.
 
-die Modalitäten, nach denen der Finanzintermediär die erhöhten Risiken
-erfasst, begrenzt und überwacht;
+die Modalitäten, nach denen der Finanzintermediär die erhöhten Risiken erfasst, begrenzt und überwacht;
 
 i.
 
@@ -984,16 +978,16 @@ Integrität und Ausbildung
 1 Die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung erfordert ein
 
 integeres und angemessen ausgebildetes Personal.
-2 Der Finanzintermediär sorgt für die sorgfältige Auswahl des Personals und die
-
-regelmässige Ausbildung aller betroffenen Mitarbeiterinnen und Mitarbeiter hinsichtlich der für sie wesentlichen Aspekte der Bekämpfung der Geldwäscherei und
-der Terrorismusfinanzierung.
-
 14
 
 Geldwäschereiverordnung-FINMA
 
 955.033.0
+
+2 Der Finanzintermediär sorgt für die sorgfältige Auswahl des Personals und die
+
+regelmässige Ausbildung aller betroffenen Mitarbeiterinnen und Mitarbeiter hinsichtlich der für sie wesentlichen Aspekte der Bekämpfung der Geldwäscherei und
+der Terrorismusfinanzierung.
 
 8. Kapitel: Beizug Dritter
 Art. 28
@@ -1085,15 +1079,13 @@ erhält;
 
 c.
 
-er nach erfolgter Meldung nach Artikel 305ter Absatz 2 StGB6 eine Mitteilung der Meldestelle für Geldwäscherei erhält, wonach die Meldung nicht an
+er nach erfolgter Meldung nach Artikel 305ter Absatz 2 StGB11 eine Mitteilung der Meldestelle für Geldwäscherei erhält, wonach die Meldung nicht an
 die Strafverfolgungsbehörden weitergeleitet wird; oder
 
 d.
 
 er nach einer durch die Strafverfolgungsbehörde gestützt auf eine Meldung
-nach Artikel 9 GwG beziehungsweise nach Artikel 305ter Absatz 2 StGB
-angeordneten Sperre über deren Aufhebung informiert wird, vorbehalten
-anderer Mitteilungen der Strafverfolgungsbehörden.
+nach Artikel 9 GwG beziehungsweise nach Artikel 305ter Absatz 2 StGB angeordneten Sperre über deren Aufhebung informiert wird, vorbehalten anderer Mitteilungen der Strafverfolgungsbehörden.
 
 2 Der Finanzintermediär, der die Geschäftsbeziehung nicht weiterführen will, darf
 
@@ -1108,15 +1100,15 @@ Zweifelhafte Geschäftsbeziehungen und Melderecht
 Buchstabe a GwG oder keinen Grund nach Artikel 9 Absatz 1 Buchstabe c GwG, hat
 er aber Wahrnehmungen gemacht, die darauf schliessen lassen, dass Vermögenswerte aus einem Verbrechen oder einem qualifizierten Steuervergehen herrühren oder
 der Terrorismusfinanzierung dienen, so kann er diese gestützt auf das Melderecht
-von Artikel 305ter Absatz 2 StGB7 der Meldestelle für Geldwäscherei melden.
+von Artikel 305ter Absatz 2 StGB12 der Meldestelle für Geldwäscherei melden.
 2 Übt er bei zweifelhaften Geschäftsbeziehungen mit bedeutenden Vermögenswerten
 
 sein Melderecht nicht aus, so dokumentiert er die Gründe.
 3 Führt er eine zweifelhafte Geschäftsbeziehung weiter, so hat er sie genau zu über-
 
 wachen und auf Anhaltspunkte, die auf Geldwäscherei oder Terrorismusfinanzierung hinweisen, zu überprüfen.
-6
-7
+11
+12
 
 16
 
@@ -1144,7 +1136,7 @@ noch den Abzug bedeutender Vermögenswerte zulassen, wenn konkrete Anzeichen
 bestehen, dass behördliche Sicherstellungsmassnahmen unmittelbar bevorstehen.
 3 Sind die Voraussetzungen für eine Meldung im Sinne von Artikel 9 GwG an die
 
-Meldestelle für Geldwäscherei erfüllt oder nimmt der Finanzintermediär das Melderecht im Sinne von Artikel 305ter Absatz 2 StGB8 in Anspruch, so darf die Geschäftsbeziehung mit der Vertragspartei nicht abgebrochen werden.
+Meldestelle für Geldwäscherei erfüllt oder nimmt der Finanzintermediär das Melderecht im Sinne von Artikel 305ter Absatz 2 StGB13 in Anspruch, so darf die Geschäftsbeziehung mit der Vertragspartei nicht abgebrochen werden.
 Art. 33
 
 Ausführung von Kundenaufträgen
@@ -1170,12 +1162,12 @@ Art. 35
 
 Pflicht zur Identifizierung der Vertragspartei und zur Feststellung
 der Kontrollinhaberin oder des Kontrollinhabers und
-der an Vermögenswertenwirtschaftlich berechtigten Person
+der an Vermögenswerten wirtschaftlich berechtigten Person
 
-Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und Effektenhändler die Bestimmungen der Vereinbarung vom 1. Juni 20159 über die Standesregeln zur Sorgfaltspflicht der Banken
+Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und Effektenhändler die Bestimmungen der Vereinbarung vom 1. Juni 201514 über die Standesregeln zur Sorgfaltspflicht der Banken
 (VSB 16).
-8
-9
+13
+14
 
 SR 311.0
 Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen
@@ -1228,8 +1220,7 @@ Art. 38
 
 Kriterien für Transaktionen mit erhöhten Risiken
 
-Als Transaktionen mit erhöhten Risiken gelten neben solchen nach Artikel 14
-zusätzlich Transaktionen, die Anhaltspunkte für Geldwäscherei (Anhang) aufweisen.
+Als Transaktionen mit erhöhten Risiken gelten neben solchen nach Artikel 14 zusätzlich Transaktionen, die Anhaltspunkte für Geldwäscherei (Anhang) aufweisen.
 Art. 39
 
 Dokumentationspflicht
@@ -1275,14 +1266,14 @@ prudenziellen Aufsicht und einer in Bezug auf die Bekämpfung der Geldwäscherei
 und der Terrorismusfinanzierung angemessenen Regelung untersteht.
 3 Betrauen Fondsleitungen, SICAV oder SICAF die Depotbank oder betraut die
 
-KGK eine in der Schweiz bewilligte Bank mit der Erfüllung der Sorgfalts- und
+KGK15 eine in der Schweiz bewilligte Bank mit der Erfüllung der Sorgfalts- und
 Dokumentationspflichten, so müssen sie die Voraussetzungen nach Artikel 28
 Absatz 3 und die Modalitäten nach Artikel 29 Absatz 2 nicht einhalten. Die Depotbank beziehungsweise die Bank darf Subdelegatare nur dann beiziehen, wenn sie die
 Voraussetzungen nach Artikel 28 Absatz 1 oder 2 und die Modalitäten nach Artikel 29 Absätze 2 und 3 einhalten. Die Fondsleitung und die KAG-Investmentgesellschaften bleiben aufsichtsrechtlich für die Einhaltung dieser Pflichten verantwortlich.
 4 Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der
 
 Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten
-der Fondsleitung gilt die VSB 1610.
+der Fondsleitung gilt die VSB 1616.
 Art. 41
 
 KAG-Vermögensverwalter von ausländischen kollektiven
@@ -1293,8 +1284,10 @@ Kapitalanlagen
 von nicht börsenkotierten ausländischen kollektiven
 Kapitalanlagen müssen den Zeichner identifizieren sowie die Kontrollinhaberin, den
 
-10
+15
+16
 
+Seit dem 1. Juli 2016: KmGK.
 Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen
 werden unter www.swissbanking.org.
 
@@ -1330,7 +1323,7 @@ Geldwäscherei und der Terrorismusfinanzierung untersteht.
 3 Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der
 
 Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten
-des Vermögensverwalters gilt die VSB 1611.
+des Vermögensverwalters gilt die VSB 1617.
 
 4. Titel: Besondere Bestimmungen für Versicherungseinrichtungen
 Art. 42
@@ -1340,7 +1333,7 @@ Versicherungsverbandes zur Bekämpfung der Geldwäscherei
 
 1 Für
 
-die Sorgfaltspflichten von Versicherungseinrichtungen gelten die Bestimmungen des Reglements vom 12. Juni 201512 der Selbstregulierungsorganisation des
+die Sorgfaltspflichten von Versicherungseinrichtungen gelten die Bestimmungen des Reglements vom 12. Juni 201518 der Selbstregulierungsorganisation des
 Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei.
 2 Vorbehalten sind die Artikel 6 und 20 Absatz 5.
 
@@ -1351,8 +1344,8 @@ Ausnahmen
 Nicht den Sorgfaltspflichten nach GwG unterliegen die Versicherungsverträge der
 Säulen 2 und 3a sowie die reinen Risikoversicherungen.
 
-11
-12
+17
+18
 
 20
 
@@ -1364,8 +1357,16 @@ Geldwäschereiverordnung-FINMA
 
 955.033.0
 
-5. Titel: Besondere Bestimmungen für DUFI
+5. Titel:
+Besondere Bestimmungen für DUFI und Personen nach Artikel 1b
+BankG19
 1. Kapitel: Identifizierung der Vertragspartei (Art. 3 GwG)
+Art. 43a20
+
+Personen nach Artikel 1b BankG
+
+Die besonderen Bestimmungen für DUFI finden auch Anwendung auf die Personen
+nach Artikel 1b BankG21, sofern keine besondere Regelung besteht.
 Art. 44
 
 Erforderliche Angaben
@@ -1402,6 +1403,23 @@ nimmt.
 
 der DUFI zusätzlich die Wohnsitzadresse durch Postzustellung oder auf andere
 gleichwertige Weise und nimmt eine echtheitsbestätigte Kopie des Identifizierungsdokuments zu seinen Akten.
+
+19
+20
+21
+
+Fassung gemäss Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
+Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
+SR 952.0
+
+21
+
+955.033.0
+
+Geldwäscherei
+
 3 Alle Identifizierungsdokumente, die mit einer Fotografie versehen sind und von
 
 einer schweizerischen oder ausländischen Behörde ausgestellt werden, sind zulässig.
@@ -1423,12 +1441,7 @@ Personen, die gegenüber dem DUFI zeichnungsberechtigt sind.
 
 2 Artikel 45 Absätze 2 und 3 finden sinngemäss Anwendung.
 
-21
-
-955.033.0
 Art. 47
-
-Geldwäscherei
 
 Juristische Personen, Personengesellschaften und Behörden
 
@@ -1438,8 +1451,7 @@ gister oder in einem gleichwertigen ausländischen Register eingetragenen jurist
 anhand eines der folgenden Dokumente:
 a.
 
-eines durch die Registerführerin oder den Registerführer ausgestellten
-Registerauszugs;
+eines durch die Registerführerin oder den Registerführer ausgestellten Registerauszugs;
 
 b.
 
@@ -1448,8 +1460,7 @@ Datenbank;
 
 c.
 
-eines schriftlichen Auszugs aus privat verwalteten Verzeichnissen und
-Datenbanken, sofern diese vertrauenswürdig sind.
+eines schriftlichen Auszugs aus privat verwalteten Verzeichnissen und Datenbanken, sofern diese vertrauenswürdig sind.
 
 2 Nicht im schweizerischen Handelsregister oder einem gleichwertigen ausländi-
 
@@ -1462,8 +1473,7 @@ Tätigkeit oder eines gleichwertigen Dokuments;
 
 b.
 
-eines schriftlichen Auszugs aus privat verwalteten Verzeichnissen und
-Datenbanken, sofern diese vertrauenswürdig sind.
+eines schriftlichen Auszugs aus privat verwalteten Verzeichnissen und Datenbanken, sofern diese vertrauenswürdig sind.
 
 3 Behörden sind anhand eines geeigneten Statuts oder Beschlusses oder anhand von
 
@@ -1479,6 +1489,13 @@ Form und Behandlung der Dokumente
 1 Der DUFI lässt sich die Identifizierungsdokumente im Original oder in echtheits-
 
 bestätigter Kopie vorlegen.
+
+22
+
+Geldwäschereiverordnung-FINMA
+
+955.033.0
+
 2 Er nimmt die echtheitsbestätigte Kopie zu seinen Akten oder erstellt eine Kopie
 
 des ihm vorgelegten Dokuments, bestätigt darauf, das Original oder die echtheitsbestätigte Kopie eingesehen zu haben, und unterzeichnet und datiert die Kopie.
@@ -1491,9 +1508,6 @@ Echtheitsbestätigung
 1 Die Bestätigung der Echtheit der Kopie des Identifizierungsdokuments kann aus-
 
 gestellt werden durch:
-
-22
-
 a.
 
 eine Notarin oder einen Notar oder eine öffentliche Stelle, die solche
@@ -1503,10 +1517,6 @@ b.
 
 einen Finanzintermediär nach Artikel 2 Absatz 2 oder 3 GwG mit Wohnsitz
 oder Sitz in der Schweiz;
-
-Geldwäschereiverordnung-FINMA
-
-955.033.0
 
 c.
 
@@ -1520,7 +1530,7 @@ einen Finanzintermediär mit Wohnsitz oder Sitz im Ausland, der eine Tätigkeit 
 2 Als gültige Echtheitsbestätigung gilt ebenfalls das Einholen einer Ausweiskopie
 
 von der Datenbank eines anerkannten Anbieters von Zertifizierungsdienstleistungen
-nach dem Bundesgesetz vom 19. Dezember 200313 über die elektronische Signatur
+nach dem Bundesgesetz vom 19. Dezember 200322 über die elektronische Signatur
 in Kombination mit einer elektronischen Authentifizierung durch die Vertragspartei
 in diesem Zusammenhang. Diese Ausweiskopie muss im Rahmen der Ausstellung
 eines qualifizierten Zertifikats eingeholt worden sein.
@@ -1545,10 +1555,17 @@ Kassageschäfte
 tionen, die miteinander verbunden erscheinen, folgenden Betrag erreichen oder
 übersteigen:
 a.
+22
 
 5000 Franken bei Geldwechselgeschäften;
+SR 943.03
 
+23
+
+955.033.0
 b.
+
+Geldwäscherei
 
 25 000 Franken bei allen anderen Kassageschäften.
 
@@ -1567,17 +1584,6 @@ Geld- und Wertübertragungen
 1 Bei Geld- und Wertübertragungen von der Schweiz ins Ausland ist die Vertrags-
 
 partei in jedem Fall zu identifizieren.
-
-13
-
-SR 943.03
-
-23
-
-955.033.0
-
-Geldwäscherei
-
 2 Bei Geld- und Wertübertragungen vom Ausland in die Schweiz ist die Zahlungs-
 
 empfängerin oder der Zahlungsempfänger zu identifizieren, wenn eine oder mehrere
@@ -1596,7 +1602,7 @@ ist. Die allgemeine Bekanntheit liegt insbesondere dann vor, wenn die Vertragspa
 eine Publikumsgesellschaft oder mit einer solchen direkt oder indirekt verbunden ist.
 2 Verzichtet der DUFI auf eine Identifizierung, so gibt er die Gründe im Dossier an.
 
-Art. 5414
+Art. 5423
 
 Identifikationspflichten der börsenkotierten
 Investmentgesellschaften
@@ -1604,7 +1610,7 @@ Investmentgesellschaften
 Die börsenkotierte Investmentgesellschaft muss die Erwerberin oder den Erwerber
 von Beteiligungen identifizieren, falls diese oder dieser damit den meldepflichtigen
 Grenzwert von drei Prozent gemäss Finanzmarktinfrastrukturgesetz vom 19. Juni
-201515 erreicht. Auf das Einholen einer Echtheitsbestätigung kann verzichtet werden.
+201524 erreicht. Auf das Einholen einer Echtheitsbestätigung kann verzichtet werden.
 Art. 55
 
 Scheitern der Identifizierung der Vertragspartei
@@ -1612,13 +1618,9 @@ Scheitern der Identifizierung der Vertragspartei
 1 Alle zur Identifizierung der Vertragspartei erforderlichen Dokumente und Angaben
 
 müssen vollständig vorliegen, bevor im Rahmen einer Geschäftsbeziehung Transaktionen ausgeführt werden.
-2 Kann die Vertragspartei nicht identifiziert werden, so lehnt der DUFI die Aufnah-
 
-me der Geschäftsbeziehung ab oder bricht sie nach den Bestimmungen des
-9. Kapitels des 1. Titels ab.
-
-14
-15
+23
+24
 
 24
 
@@ -1629,6 +1631,11 @@ SR 958.1
 Geldwäschereiverordnung-FINMA
 
 955.033.0
+
+2 Kann die Vertragspartei nicht identifiziert werden, so lehnt der DUFI die Aufnah-
+
+me der Geschäftsbeziehung ab oder bricht sie nach den Bestimmungen des
+9. Kapitels des 1. Titels ab.
 
 2. Kapitel:
 Feststellung der an Unternehmen und Vermögenswerten wirtschaftlich
@@ -1675,6 +1682,12 @@ Ausnahmen von der Feststellungspflicht
 
 Der DUFI muss keine schriftliche Erklärung über die Kontrollinhaberin oder den
 Kontrollinhaber einholen, sofern es sich um Vertragsparteien wie folgt handelt:
+25
+
+955.033.0
+
+Geldwäscherei
+
 a.
 
 Gesellschaften, die an einer Börse kotiert sind, oder eine von einer solchen
@@ -1684,12 +1697,6 @@ b.
 
 Behörden;
 
-25
-
-955.033.0
-
-Geldwäscherei
-
 c.
 
 Banken, Effektenhändler, Fondsleitungen, KAG-Investmentgesellschaften,
@@ -1698,15 +1705,12 @@ KAG-Vermögensverwalter, Lebensversicherungsgesellschaften sowie steuerbefreite 
 d.
 
 Banken, Effektenhändler, Fondsleitungen, KAG-Investmentgesellschaften,
-KAG-Vermögensverwalter, Lebensversicherungsgesellschaften mit Sitz
-oder Wohnsitz im Ausland, sofern sie einer dem schweizerischen Recht
+KAG-Vermögensverwalter, Lebensversicherungsgesellschaften mit Sitz oder Wohnsitz im Ausland, sofern sie einer dem schweizerischen Recht
 gleichwertigen Aufsicht unterstehen;
 
 e.
 
-weitere Finanzintermediäre mit Sitz oder Wohnsitz im Ausland, wenn sie
-einer angemessenen prudenziellen Aufsicht und Regelung in Bezug auf die
-Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung unterstehen;
+weitere Finanzintermediäre mit Sitz oder Wohnsitz im Ausland, wenn sie einer angemessenen prudenziellen Aufsicht und Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung unterstehen;
 
 f.
 
@@ -1751,17 +1755,18 @@ juristische Person oder Personengesellschaft die Vermögenswerte für eine Dritt
 
 finanzierung, so muss der DUFI von der Vertragspartei eine schriftliche Erklärung
 über die Identität der an Vermögenswerten wirtschaftlich berechtigten Person verlangen.
-4 Hat der DUFI keine Zweifel darüber, dass die Vertragspartei auch die an Ver-
 
-mögenswerten wirtschaftlich berechtigte Person ist, so hat er dies in geeigneter
-Form zu dokumentieren.
 26
 
 Geldwäschereiverordnung-FINMA
 
-Art. 60
-
 955.033.0
+
+4 Hat der DUFI keine Zweifel darüber, dass die Vertragspartei auch die an Ver-
+
+mögenswerten wirtschaftlich berechtigte Person ist, so hat er dies in geeigneter
+Form zu dokumentieren.
+Art. 60
 
 Erforderliche Angaben
 
@@ -1772,8 +1777,7 @@ Geburtsdatum, Wohnsitzadresse und Staatsangehörigkeit.
 2 Die Erklärung kann von der Vertragspartei oder von einer von ihr bevollmächtig-
 
 ten Person unterzeichnet werden. Bei juristischen Personen ist die Erklärung von
-einer Person zu unterzeichnen, die nach der Gesellschaftsdokumentation dazu
-berechtigt ist.
+einer Person zu unterzeichnen, die nach der Gesellschaftsdokumentation dazu berechtigt ist.
 3 Stammt eine wirtschaftlich berechtigte Person aus einem Land, in dem Geburts-
 
 daten oder Wohnsitzadressen nicht verwendet werden, so entfallen diese Angaben.
@@ -1819,8 +1823,12 @@ a.
 
 Fehlen eigener Geschäftsräume, wie es namentlich der Fall ist, wenn eine
 c/o-Adresse, Sitz bei einer Anwältin oder einem Anwalt, bei einer Treuhandgesellschaft oder bei einer Bank angegeben wird; oder
+27
 
+955.033.0
 b.
+
+Geldwäscherei
 
 Fehlen von eigenem Personal.
 
@@ -1828,12 +1836,6 @@ Fehlen von eigenem Personal.
 
 haltspunkte nach Absatz 2 nicht als Sitzgesellschaft, so hält er den Grund dafür
 schriftlich fest.
-27
-
-955.033.0
-
-Geldwäscherei
-
 4 Börsenkotierte
 
 Sitzgesellschaften und von solchen Gesellschaften mehrheitlich
@@ -1893,6 +1895,9 @@ Einrichtung der beruflichen Vorsorge als Vertragspartei
 1 Keine Erklärung über die wirtschaftlich berechtigte Person muss eingeholt werden,
 
 wenn die Vertragspartei:
+
+28
+
 a.
 
 ein Finanzintermediär im Sinne von Artikel 2 Absatz 2 GwG mit Wohnsitz
@@ -1900,27 +1905,22 @@ oder Sitz in der Schweiz ist;
 
 b.
 
-ein Finanzintermediär mit Wohnsitz oder Sitz im Ausland ist, der eine
-Tätigkeit nach Artikel 2 Absatz 2 GwG ausübt und einer gleichwertigen
-Aufsicht und Regelung untersteht;
+ein Finanzintermediär mit Wohnsitz oder Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 GwG ausübt und einer gleichwertigen Aufsicht und Regelung untersteht;
 
 c.
 
-eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2
-Absatz 4 Buchstabe b GwG ist.
+eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2 Absatz 4 Buchstabe b GwG ist.
+
+Geldwäschereiverordnung-FINMA
+
+955.033.0
 
 2 Eine Erklärung der Vertragspartei über die wirtschaftlich berechtigte Person muss
 
 immer verlangt werden, wenn:
 a.
 
-28
-
 Verdachtsmomente für eine mögliche Geldwäscherei oder Terrorismusfinanzierung bestehen;
-
-Geldwäschereiverordnung-FINMA
-
-955.033.0
 
 b.
 
@@ -1970,6 +1970,12 @@ Wahrung der Interessen ihrer Mitglieder oder ihrer Begünstigten in gemeinsamer
 Selbsthilfe bezweckt oder politische, religiöse, wissenschaftliche, künstlerische,
 gemeinnützige, gesellige oder ähnliche Zwecke verfolgt, mehr als vier Gesellschafter umfasst und keinen Bezug zu Ländern mit erhöhten Risiken aufweist.
 
+29
+
+955.033.0
+
+Geldwäscherei
+
 3. Abschnitt:
 Scheitern der Feststellung der wirtschaftlich berechtigten Person
 Art. 68
@@ -1977,15 +1983,9 @@ Art. 68
 
 zur Feststellung der Kontrollinhaberin, des Kontrollinhabers oder der an
 Vermögenwerten wirtschaftlich berechtigten Person erforderlichen Dokumente und
-
-29
-
-955.033.0
-
-Geldwäscherei
-
 Angaben müssen vollständig vorliegen, bevor im Rahmen einer Geschäftsbeziehung
 Transaktionen ausgeführt werden.
+
 2 Bleiben Zweifel an der Richtigkeit der Erklärung der Vertragspartei bestehen und
 
 können diese nicht durch weitere Abklärungen beseitigt werden, so lehnt der DUFI
@@ -2007,8 +2007,7 @@ Person muss im Laufe der Geschäftsbeziehung wiederholt werden, wenn Zweifel
 aufkommen, ob:
 a.
 
-die Angaben über die Identität der Vertragspartei, der Kontrollinhaberin
-oder des Kontrollinhabers zutreffen;
+die Angaben über die Identität der Vertragspartei, der Kontrollinhaberin oder des Kontrollinhabers zutreffen;
 
 b.
 
@@ -2025,6 +2024,9 @@ Abbruch der Geschäftsbeziehung
 
 Der DUFI bricht die Geschäftsbeziehung nach den Bestimmungen des 9. Kapitels
 des 1. Titels so rasch als möglich ab, wenn:
+
+30
+
 a.
 
 die Zweifel an den Angaben der Vertragspartei, der Kontrollinhaberin oder
@@ -2037,7 +2039,11 @@ die Identität der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers
 oder der an Vermögenswerten wirtschaftlich berechtigten Person gemacht
 wurden.
 
+Geldwäschereiverordnung-FINMA
+
 Art. 71
+
+955.033.0
 
 Identifizierung der Vertragspartei und Feststellung
 der Kontrollinhaberin, des Kontrollinhabers und der an
@@ -2046,12 +2052,6 @@ Vermögenswerten wirtschaftlich berechtigten Person im Konzern
 1 Ist die Vertragspartei im Rahmen des Konzerns, dem der DUFI angehört, bereits in
 
 einer mit den Bestimmungen dieser Verordnung gleichwertigen Weise identifiziert
-30
-
-Geldwäschereiverordnung-FINMA
-
-955.033.0
-
 worden, so braucht sie nach den Bestimmungen des 8. Kapitels des 1. Titels nicht
 erneut identifiziert zu werden.
 2 Das Gleiche gilt, wenn im Rahmen des Konzerns bereits eine Erklärung über die
@@ -2065,9 +2065,13 @@ Art. 72
 
 Kriterien für Geschäftsbeziehungen mit erhöhten Risiken
 
-Der DUFI, der bis zu 20 dauernde Geschäftsbeziehungen unterhält, muss keine
+1 Der DUFI, der bis zu 20 dauernde Geschäftsbeziehungen unterhält, muss keine
+
 Kriterien nach Artikel 13 festlegen, die auf Geschäftsbeziehungen mit erhöhtem
 Risiko hinweisen.
+2 Personen nach Artikel 1b BankG25 legen in jedem Fall Kriterien nach Artikel 13
+fest.26
+
 Art. 73
 
 Geld- und Wertübertragung
@@ -2090,25 +2094,31 @@ und der Agenten von Systembetreibern.
 Selbstregulierungsorganisation nach Artikel 24 GwG angeschlossenen Finanzintermediären handelt, darf dies im Geld- und Wertübertragungsgeschäft nur für einen
 einzigen Finanzintermediär tun.
 
-5. Kapitel: Dokumentationspflicht und Aufbewahrung der Belege
-Art. 74
-1 Der DUFI muss insbesondere folgende Dokumente aufbewahren:
+25
+26
 
-a.
-
-eine Kopie der Dokumente, die zur Identifizierung der Vertragspartei
-gedient haben;
-
-b.
-
-in den Fällen nach dem 2. Kapitel dieses Titels, die schriftliche Erklärung
-der Vertragspartei über die Identität der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person;
+SR 952.0
+Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
 
 31
 
 955.033.0
 
 Geldwäscherei
+
+5. Kapitel: Dokumentationspflicht und Aufbewahrung der Belege
+Art. 74
+1 Der DUFI muss insbesondere folgende Dokumente aufbewahren:
+
+a.
+
+eine Kopie der Dokumente, die zur Identifizierung der Vertragspartei gedient haben;
+
+b.
+
+in den Fällen nach dem 2. Kapitel dieses Titels, die schriftliche Erklärung
+der Vertragspartei über die Identität der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person;
 
 c.
 
@@ -2126,7 +2136,7 @@ die Unterlagen zu den getätigten Transaktionen;
 f.
 
 eine Kopie der Meldungen nach Artikel 9 Absatz 1 GwG und nach Artikel
-305ter Absatz 2 StGB16;
+305ter Absatz 2 StGB27;
 
 g.
 
@@ -2139,14 +2149,14 @@ in der Schweiz aufbewahrt werden.
 4 Die
 
 elektronische Aufbewahrung von Dokumenten muss die Voraussetzungen
-nach den Artikeln 9 und 10 der Geschäftsbücherverordnung vom 24. April 200217
+nach den Artikeln 9 und 10 der Geschäftsbücherverordnung vom 24. April 200228
 erfüllen. Befindet sich der verwendete Server nicht in der Schweiz, so muss der
 DUFI über aktuelle physische oder elektronische Kopien der massgeblichen Dokumente in der Schweiz verfügen.
 
 6. Kapitel: Organisatorische Massnahmen
 Art. 75
 
-Geldwäschereifachstelle
+Geldwäschereifachstelle für DUFI29
 
 1 Die Geldwäschereifachstelle eines DUFI, der bis zu 20 Personen beschäftigt, die
 
@@ -2154,7 +2164,37 @@ eine dem GwG unterstellte Tätigkeit ausüben, muss nur die Aufgaben nach Artike
 2 Die FINMA kann von einem DUFI, der bis zu 20 Personen beschäftigt, die eine
 
 dem GwG unterstellte Tätigkeit ausüben, verlangen, dass die Geldwäschereifachstelle auch die Aufgaben nach Artikel 25 erfüllt, wenn dies zur Überwachung der
+27
+28
+29
+
+32
+
+SR 311.0
+SR 221.431
+Fassung gemäss Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
+
+Geldwäschereiverordnung-FINMA
+
+955.033.0
+
 Einhaltung der Pflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung notwendig ist.
+Art. 75a30
+
+Geldwäschereifachstelle für Personen nach Artikel 1b BankG
+
+1 Bei Personen nach Artikel 1b BankG31, welche die Voraussetzungen für Erleichte-
+
+rungen hinsichtlich Risikomanagement und Compliance nach Artikel 14e Absatz 5
+der Bankenverordnung vom 30. April 201432 erfüllen, muss die Geldwäschereifachstelle nur die Aufgaben nach Artikel 24 erfüllen. Diese Aufgaben können dann auch
+durch die Geschäftsleitung oder durch ein Geschäftsleitungsmitglied erfüllt werden.
+Die zu kontrollierenden Tätigkeiten können nicht von einer Person kontrolliert
+werden, die für diese Geschäftsbeziehung direkt verantwortlich ist.
+2 Die FINMA kann in jedem Fall die Erfüllung der Aufgaben nach Artikel 25 ver-
+
+langen, wenn dies zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung
+notwendig ist.
 Art. 76
 
 Interne Weisungen
@@ -2166,33 +2206,45 @@ Tätigkeit ausüben, braucht keine interne Weisung nach Artikel 26 zu erstellen.
 
 dem GwG unterstellte Tätigkeit ausüben, verlangen, dass er interne Weisungen nach
 Artikel 26 erstellt, wenn dies für eine angemessene betriebliche Organisation notwendig ist.
+3 Personen nach Artikel 1b BankG33 erstellen unabhängig von der Anzahl der be-
 
-16
-17
-
-32
-
-SR 311.0
-SR 221.431
-
-Geldwäschereiverordnung-FINMA
-
-955.033.0
+schäftigten Personen interne Weisungen nach Artikel 26.34
 
 6. Titel: Schluss- und Übergangsbestimmungen
 Art. 77
 
 Aufhebung eines anderen Erlasses
 
-Die Geldwäschereiverordnung-FINMA vom 8. Dezember 201018 wird aufgehoben.
+Die Geldwäschereiverordnung-FINMA vom 8. Dezember 201035 wird aufgehoben.
 Art. 78
 
 Übergangsbestimmungen
 
-1 Der
+1 Der Finanzintermediär muss die neuen Anforderungen nach den Artikeln 26 Ab-
 
-Finanzintermediär muss die neuen Anforderungen nach den Artikeln 26
-Absatz 2 Buchstabe k und 73 Absatz 1 spätestens ab dem 1. Januar 2017 umsetzen.
+satz 2 Buchstabe k und 73 Absatz 1 spätestens ab dem 1. Januar 2017 umsetzen.
+
+30
+31
+32
+33
+34
+35
+
+Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
+SR 952.0
+SR 952.02
+SR 952.0
+Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5333).
+[AS 2010 6295]
+
+33
+
+955.033.0
+
+Geldwäscherei
 
 2 Herausgeberinnen und Herausgeber von Zahlungsmitteln müssen das Vertragspar-
 
@@ -2210,16 +2262,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-18
+34
 
-[AS 2010 6295]
-
-33
+Geldwäschereiverordnung-FINMA
 
 955.033.0
-
-Geldwäscherei
-
 Anhang
 (Art. 38)
 
@@ -2258,15 +2305,12 @@ unsinnig erscheinen;
 
 2.1.2
 
-bei denen Vermögenswerte kurz nach ihrem Eingang beim Finanzintermediär wieder abgezogen werden (Durchlaufkonti), sofern sich aus der
-Geschäftstätigkeit der Kundin oder des Kunden kein plausibler Grund für
-diesen sofortigen Abzug ergibt;
+bei denen Vermögenswerte kurz nach ihrem Eingang beim Finanzintermediär wieder abgezogen werden (Durchlaufkonti), sofern sich aus der Geschäftstätigkeit der Kundin oder des Kunden kein plausibler Grund für diesen sofortigen Abzug ergibt;
 
 2.1.3
 
 bei denen es unerfindlich ist, warum die Kundin oder der Kunde gerade
-diesen Finanzintermediär oder diese Geschäftsstelle für ihre oder seine
-Geschäfte ausgewählt hat;
+diesen Finanzintermediär oder diese Geschäftsstelle für ihre oder seine Geschäfte ausgewählt hat;
 
 2.1.4
 
@@ -2286,17 +2330,16 @@ der dem Finanzintermediär falsche oder irreführende Auskünfte erteilt oder
 ihm ohne plausiblen Grund für die Geschäftsbeziehung notwendige und für
 die betreffende Tätigkeit übliche Auskünfte und Unterlagen verweigert.
 
-34
-
-Geldwäschereiverordnung-FINMA
+35
 
 955.033.0
+
+Geldwäscherei
 
 2.3
 
 Einen Verdachtsgrund kann bilden, wenn eine Kundin oder ein Kunde
-regelmässig Überweisungen erhält, die von einer Bank ausgehen, die in
-einem von der Financial Action Task Force (FATF) als «High Risk» oder
+regelmässig Überweisungen erhält, die von einer Bank ausgehen, die in einem von der Financial Action Task Force (FATF) als «High Risk» oder
 nicht kooperativ betrachteten Land ansässig ist, oder wenn eine Kundin oder
 ein Kunde wiederholt Überweisungen in ein solches Land veranlasst.
 
@@ -2371,18 +2414,18 @@ nicht oder nur wenig benützt werden;
 wirtschaftlich unsinnige Struktur der Geschäftsbeziehungen einer Kundin
 oder eines Kunden zur Bank (grosse Anzahl Konti beim gleichen Institut,
 häufige Verschiebungen zwischen verschiedenen Konti, übertriebene Liquiditäten usw.);
-35
+
+36
+
+Geldwäschereiverordnung-FINMA
 
 955.033.0
-
-Geldwäscherei
 
 3.2.5
 
 Stellung von Sicherheiten (Pfänder, Bürgschaften) durch Dritte, die der
 Bank unbekannt sind, die in keiner erkennbar engen Beziehung zur Kundin
-oder zum Kunden stehen und für deren Stellung kein plausibler Grund
-ersichtlich ist;
+oder zum Kunden stehen und für deren Stellung kein plausibler Grund ersichtlich ist;
 
 3.2.6
 
@@ -2391,8 +2434,7 @@ Empfängers;
 
 3.2.7
 
-Annahme von Geldüberweisungen anderer Banken ohne Angabe des
-Namens oder der Nummer des Kontos der begünstigten Person oder der auftraggebenden Vertragspartei;
+Annahme von Geldüberweisungen anderer Banken ohne Angabe des Namens oder der Nummer des Kontos der begünstigten Person oder der auftraggebenden Vertragspartei;
 
 3.2.8
 
@@ -2438,11 +2480,11 @@ Versuch der Kundin oder des Kunden, den vom Finanzintermediär angestrebten pers
 Aufforderung zur Herausgabe von Informationen nach Artikel 11a Absatz 2
 GwG durch die Meldestelle für Geldwäscherei.
 
-36
-
-Geldwäschereiverordnung-FINMA
+37
 
 955.033.0
+
+Geldwäscherei
 
 4
 
@@ -2480,10 +2522,4 @@ auszuweisen, die der wirtschaftlichen Realität nicht entsprechen, oder treuhän
 Strafverfahren gegen die Kundin oder den Kunden des Finanzintermediärs
 wegen Verbrechen, Korruption, Missbrauchs öffentlicher Gelder oder qualifizierten Steuervergehens.
 
-37
-
-955.033.0
-
 38
-
-Geldwäscherei
