@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 640.100"
 title: "Steuerordnung der Gemeinde Bettingen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/22199/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/240875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5063"
 format: "pdf"
 ---
@@ -13,12 +13,14 @@ BeE 640.100
 
 Steuerordnung
 
-Steuerordnung der Gemeinde Bettingen 1)
-Vom 7. Dezember 1999 (Stand 1. Januar 2018)
+Steuerordnung der Gemeinde Bettingen
+
+1)
+
+Vom 7. Dezember 1999 (Stand 1. Januar 2019)
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
-gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und
-auf § 12 der Gemeindeordnung der Einwohnergemeinde Bettingen
-vom 26. April 2016 3), 4)
+gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und auf § 12 der Gemeindeordnung
+der Einwohnergemeinde Bettingen vom 26. April 2016 3), *
 beschliesst:
 
 1. Teil: Die einzelnen Steuern
@@ -27,8 +29,8 @@ I. Abschnitt: Allgemeines
 
 Zweck
 
-Zur Erfüllung ihrer Aufgaben erhebt die Einwohnergemeinde Bettingen, gestützt auf das Gesetz über die direkten Steuern des Kantons
-Basel-Stadt, Steuern von den in der Gemeinde steuerpflichtigen Personen.
+Zur Erfüllung ihrer Aufgaben erhebt die Einwohnergemeinde Bettingen, gestützt auf das Gesetz über
+die direkten Steuern des Kantons Basel-Stadt, Steuern von den in der Gemeinde steuerpflichtigen Personen.
 1
 
 § 2
@@ -39,123 +41,100 @@ Soweit diese Steuerordnung keine Regelung enthält, ist das kantonale Steuergese
 1
 
 § 3
+1
 
 Steuerarten
 
-Im Einzelnen erhebt die Gemeinde von den natürlichen Personen
-folgende Steuern:
+Im Einzelnen erhebt die Gemeinde von den natürlichen Personen folgende Steuern:
 a)
 eine Einkommenssteuer aufgrund der einjährigen Gegenwartsbemessung;
-b) 5) eine Vermögenssteuer aufgrund der einjährigen Gegenwartsbemessung;
+b) *
+eine Vermögenssteuer aufgrund der einjährigen Gegenwartsbemessung;
 c)
 eine Grundstückgewinnsteuer.
-1
 
-Vom Regierungsrat genehmigt am 18. 1. 2000.
-SG 170.100
-BeE 111.100
-4)
-Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
-5)
-§ 3 lit. b in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, publiziert am 3. 12. 2008); dadurch wurde die bisherige lit. b zu lit. c.
-1)
-2)
-3)
-
-1
-
-BeE 640.100
-
-Bettingen: Einwohnergemeinde
-
-II. Abschnitt: Die Einkommenssteuer, die Vermögenssteuer und
-die Grundstückgewinnsteuer der natürlichen Personen 6)
+II. Abschnitt: Die Einkommenssteuer, die Vermögenssteuer und die Grundstückgewinnsteuer der
+natürlichen Personen *
 § 4
 
 Steuerpflicht und Bemessungsgrundlagen
 
 Die Steuerpflicht richtet sich nach dem kantonalen Steuergesetz.
-Den Gemeindesteuern unterliegen das steuerbare Einkommen, das
-steuerbare Vermögen und der steuerbare Grundstückgewinn nach
-Massgabe des kantonalen Steuergesetzes. 7)
+Den Gemeindesteuern unterliegen das steuerbare Einkommen, das steuerbare Vermögen und der
+steuerbare Grundstückgewinn nach Massgabe des kantonalen Steuergesetzes. *
 1
 2
 
 § 5
 
-Steuergrundlage und Steuerfuss 8)
+Steuergrundlage und Steuerfuss *
 
-Die kommunalen Steuern nach § 3 werden in Prozenten (Steuerfuss)
-der nach dem kantonalen Steuergesetz berechneten Steuern festgesetzt. 9)
+Die kommunalen Steuern nach § 3 werden in Prozenten (Steuerfuss) der nach dem kantonalen Steuergesetz berechneten Steuern festgesetzt. *
 2
-Die Gemeindeversammlung setzt alljährlich bei der Beratung
-des Budgets den Steuerfuss für die verschiedenen Steuerarten fest. 10)
+Die Gemeindeversammlung setzt alljährlich bei der Beratung des Budgets den Steuerfuss für die verschiedenen Steuerarten fest. *
 1
 
-2. Teil: Organisation, Verfahren und Steuerbezug
-§ 6
+1)
+2)
+3)
+
+Vom Regierungsrat genehmigt am 18. 1. 2000.
+SG 170.100
+BeE 111.100
+
 1
-
-Behörden
-
-Für den Vollzug der Steuerordnung ist der Gemeinderat zuständig.
-
-§ 7
-
-Steuererhebung
-
-Der Bezug der Gemeindesteuer erfolgt durch die Gemeinde mittels
-definitiver oder provisorischer Steuerrechnung.
-2
-Für die Berechnung der Gemeindesteuern ist die rechtskräftige Veranlagung der kantonalen Steuer verbindlich.
-3
-Rechtskräftige definitive oder provisorische Steuerrechnungen und
-Entscheide sind vollstreckbaren Urteilen im Sinne von Art. 80 Abs. 2
-des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
-1
-
-Abschnittstitel II in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1.
-2008, publiziert am 3. 12. 2008).
-7)
-§ 4 Abs. 2 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
-publiziert am 3. 12. 2008).
-8)
-§ 5 Titel in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, pu bliziert am 3. 12. 2008).
-9)
-§ 5 Abs. 1 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
-publiziert am 3. 12. 2008).
-10)
-Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
-6)
-
-2
 
 BeE 640.100
 
 Steuerordnung
 
-§ 8
+2. Teil: Organisation, Verfahren und Steuerbezug
+§ 6
 
-Provisorischer Bezug der Einkommens- und Vermögenssteuer 11)
+Behörden
 
-Soweit die Veranlagung der kantonalen Steuer im Zeitpunkt der Fälligkeit der Steuer noch nicht vorliegt, findet ein provisorischer Bezug
-statt.
-2
-Der provisorische Bezug erfolgt aufgrund der Steuerrechnung des
-Vorjahres oder aufgrund des voraussichtlichen Steuerbetrags.
-3
-Der provisorische Bezug wird nach Vorliegen der Veranlagung der
-kantonalen Steuer mit definitiver Steuerrechnung berichtigt.
+Für den Vollzug der Steuerordnung ist der Gemeinderat zuständig.
+Der Gemeinderat kann folgende Befugnisse durch die kantonale Steuerverwaltung ausführen lassen: *
+a)
+die Veranlagung der kommunalen Steuern;
+b)
+die Entscheidung über Rechtsmittel gegen die Veranlagung der kommunalen Steuern;
+c)
+der Bezug der kommunalen Steuern gemeinsam mit den kantonalen Steuern, inklusive
+Verlustscheinbewirtschaftung;
+d)
+die Entscheidung über den Erlass der kommunalen Steuern.
 1
+2
+
+Der Vollzug der Befugnisse gemäss Abs. 2 erfolgt in analoger Anwendung der für die kantonalen
+Steuern geltenden Grundsätze. Er kann gemeinsam mit den kantonalen Steuern erfolgen. *
+3
+
+§ 7
+
+Steuererhebung
+
+Der Bezug der Gemeindesteuer erfolgt mittels definitiver oder provisorischer Steuerrechnung. *
+Für die Berechnung der Gemeindesteuern ist die rechtskräftige Veranlagung der kantonalen Steuer
+verbindlich.
+3
+Rechtskräftige definitive oder provisorische Steuerrechnungen und Entscheide sind vollstreckbaren
+Urteilen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+1
+2
+
+§ 8*
+
+…
 
 § 9
 
 Fälligkeit
 
-Die Einkommens- und Vermögenssteuer ist am 31. August des Steuerjahres fällig. 12)
+Die Einkommens- und Vermögenssteuer ist am 31. Mai des auf die Steuerperiode folgenden Kalenderjahres fällig. *
 2
-Die Grundstückgewinnsteuer wird 90 Tage nach Entstehung der
-Steuer fällig.
+Die Grundstückgewinnsteuer wird 90 Tage nach Entstehung der Steuer fällig.
 1
 
 § 10
@@ -163,58 +142,47 @@ Steuer fällig.
 Zinsausgleich
 
 Bei der Steuerzahlung erfolgt ein Zinsausgleich auf den Fälligkeitstermin.
-2
-Der Gemeinderat legt den Vergütungs- und Verzugszinssatz fest. 13)
+Beschliesst der Gemeinderat den Bezug der Gemeindesteuern durch die Gemeinde, legt er den Ver gütungs- und Verzugszinssatz fest. 4) *
 3
-Einzelheiten legt der Gemeinderat nach Massgabe des kantonalen
-Steuergesetzes fest.
+In diesem Fall legt der Gemeinderat die Einzelheiten nach Massgabe des kantonalen Steuergesetzes
+fest. *
 1
+2
 
 § 11
 
 Einsprache
 
-Gegen die Steuerrechnung oder eine sonstige Verfügung der
-Gemeinde im Zusammenhang mit dem Vollzug dieser Ordnung kann
-die betroffene Person innert 30 Tagen bei der Gemeindeverwaltung
-Einsprache erheben. 14)
+Beschliesst der Gemeinderat den Vollzug der Befugnisse gemäss § 6 durch die Gemeinde, kann die
+betroffene Person gegen die Steuerrechnung oder eine sonstige Verfügung der Gemeinde im Zusammenhang mit dem Vollzug dieser Ordnung innert 30 Tagen bei der Gemeindeverwaltung Einsprache
+erheben. *
 2
-Einsprache kann auch gegen eine provisorische Steuerrechnung erhoben werden, wenn glaubhaft gemacht wird, dass die voraussichtliche Steuerforderung tiefer ist als der in Rechnung gestellte Betrag.
+…*
 3
-Die Bemessungsgrundlage (§ 4 Abs. 2 und § 7 Abs. 2) ist im Rahmen
-des kantonalen Veranlagungsverfahrens anzufechten.
+Die Bemessungsgrundlage (§ 4 Abs. 2 und § 7 Abs. 2) ist im Rahmen des kantonalen Veranlagungsverfahrens anzufechten.
 4
-Im Übrigen gelten für das Einspracheverfahren die §§ 160-163 des
-kantonalen Steuergesetzes sinngemäss. 15)
+Im Übrigen gelten für das Einspracheverfahren die §§ 160-163 des kantonalen Steuergesetzes sinngemäss. *
 1
 
-§ 8 Titel in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, pu bliziert am 3. 12. 2008).
-§ 9 Abs. 1 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
-publiziert am 3. 12. 2008).
-13)
+4)
+
 § 10 Abs. 2: Zinssätze siehe Anhang.
-14)
-Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
-15)
-Eingefügt am 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
-11)
 
-12)
-
-3
+2
 
 BeE 640.100
+
+Steuerordnung
+
 § 12
 
-Bettingen: Einwohnergemeinde
+Rekurs *
 
-Rekurs 16)
-
-Gegen den Entscheid der Gemeindeverwaltung kann innert 30 Tagen schriftlich Rekurs an die kantonale Steuerrekurskommission gemäss den §§ 164-170 des kantonalen Steuergesetzes erhoben werden. 17)
+Beschliesst der Gemeinderat den Vollzug der Befugnisse gemäss § 6 durch die Gemeinde, kann gegen Einspracheentscheide der Gemeindeverwaltung innert 30 Tagen schriftlich Rekurs an die kantonale Steuerrekurskommission gemäss den §§ 164-170 des kantonalen Steuergesetzes erhoben werden. *
 2
-… 18)
+…*
 3
-Der weitere Rekurs an das Verwaltungsgericht innert 30 Tagen richtet sich nach § 171 des kantonalen Steuergesetzes. 19)
+Der weitere Rekurs an das Verwaltungsgericht innert 30 Tagen richtet sich nach § 171 des kantonalen Steuergesetzes. *
 1
 
 3. Teil: Schlussbestimmungen
@@ -222,28 +190,37 @@ Der weitere Rekurs an das Verwaltungsgericht innert 30 Tagen richtet sich nach �
 
 Übergangsbestimmungen
 
-Für die Steuerperiode 2001 wird die Einkommenssteuer der natürlichen Personen nach neuem Recht veranlagt.
+Für die Steuerperiode 2001 wird die Einkommenssteuer der natürlichen Personen nach neuem Recht
+veranlagt.
 2
-Ausserordentliche Einkünfte, die im Kalenderjahr 2000 oder in einem Geschäftsjahr erzielt werden, das im Jahr 2000 endet, unterliegen
-einer vollen Jahressteuer nach altem Recht zu dem Steuersatz, der
+Ausserordentliche Einkünfte, die im Kalenderjahr 2000 oder in einem Geschäftsjahr erzielt werden,
+das im Jahr 2000 endet, unterliegen einer vollen Jahressteuer nach altem Recht zu dem Steuersatz, der
 sich für diese Einkünfte allein ergibt.
 3
-Als ausserordentliche Einkünfte gelten insbesondere Kapitalgewinne auf geschäftlichen Vermögenswerten, Aufwertungen, aperiodische
-Vermögenserträge, Kapitalabfindungen sowie Gewinne, die auf die
-Auflösung von Rückstellungen sowie auf die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen zurückzuführen sind.
+Als ausserordentliche Einkünfte gelten insbesondere Kapitalgewinne auf geschäftlichen Vermögenswerten, Aufwertungen, aperiodische Vermögenserträge, Kapitalabfindungen sowie Gewinne, die auf
+die Auflösung von Rückstellungen sowie auf die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen zurückzuführen sind.
 4
-Die im Kalenderjahr 2000 angefallenen ausserordentlichen Aufwendungen können im Steuerjahr 2001 zusätzlich abgezogen werden.
+Die im Kalenderjahr 2000 angefallenen ausserordentlichen Aufwendungen können im Steuerjahr
+2001 zusätzlich abgezogen werden.
 5
 Als ausserordentliche Aufwendungen gelten
 a)
-Unterhaltskosten für Liegenschaften des Geschäfts- und Privatvermögens, soweit diese den Pauschalabzug übersteigen;
+Unterhaltskosten für Liegenschaften des Geschäfts- und Privatvermögens, soweit diese
+den Pauschalabzug übersteigen;
 b)
-Beiträge an Einrichtungen der beruflichen Vorsorge für den
-Einkauf von Beitragsjahren;
+Beiträge an Einrichtungen der beruflichen Vorsorge für den Einkauf von Beitragsjahren;
 c)
-Aufwendungen, die mit der Erzielung der ausserordentlichen
-Einkünfte gemäss Abs. 2 unmittelbar zusammenhängen, sind
-ausschliesslich mit den in dieser Steuerperiode erzielten Einkünften verrechenbar.
+Aufwendungen, die mit der Erzielung der ausserordentlichen Einkünfte gemäss Abs. 2
+unmittelbar zusammenhängen, sind ausschliesslich mit den in dieser Steuerperiode erzielten Einkünften verrechenbar.
+1
+
+§ 13a *
+
+Übergangsbestimmung zur Änderung vom 11. Dezember 2018
+
+Die Änderungen und Ergänzungen gemäss Beschluss der Einwohnergemeindeversammlung vom 11.
+Dezember 2018 finden (mit Ausnahme von Nachsteuern, ausserordentlichen Rechtsmitteln und Ver lustscheinen, welche auch Vorperioden betreffen können) erstmals Anwendung auf die Steuern der
+Steuerperiode 2019.
 1
 
 § 14
@@ -251,43 +228,593 @@ ausschliesslich mit den in dieser Steuerperiode erzielten Einkünften verrechenb
 Inkraftsetzung
 
 Die Steuerordnung ist zu publizieren; sie unterliegt der Genehmigung durch den Regierungsrat.
-2
-Die Steuerordnung wird nach Eintritt der Rechtskraft am 1. Januar
-2001 wirksam.
+Die Steuerordnung wird nach Eintritt der Rechtskraft am 1. Januar 2001 wirksam.
+3
+Sie ersetzt alle bisherigen Steuerordnungen der Gemeinde Bettingen vom 23. September 1986.
 1
+2
 
-§ 12 in der Fassung des GVB vom 11. 12. 2001 (wirksam seit 1. 1. 2001, publi ziert am 13. 2. 2002);
-Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
-18)
-§ 12 Abs. 2 aufgehoben durch GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
-publiziert am 3. 12. 2008).
-19)
-Eingefügt am 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
-16)
-
-17)
-
-4
-
-Steuerordnung
+3
 
 BeE 640.100
 
-Sie ersetzt alle bisherigen Steuerordnungen der Gemeinde Bettingen
-vom 23. September 1986.
-3
+Steuerordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+07.12.1999
+
+01.01.2001
+
+Erlass
+
+Erstfassung
+
+KB 26.01.2000
+
+11.12.2001
+
+01.01.2001
+
+§ 12
+
+Titel geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 3 Abs. 1, lit. b)
+
+geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+Titel II. Abschnitt:
+
+geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 4 Abs. 2
+
+geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§5
+
+Titel geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 5 Abs. 1
+
+geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 9 Abs. 1
+
+geändert
+
+-
+
+04.12.2007
+
+01.01.2008
+
+§ 12 Abs. 2
+
+aufgehoben
+
+-
+
+13.12.2016
+
+01.05.2017
+
+Ingress
+
+geändert
+
+KB 07.01.2017
+
+13.12.2016
+
+01.05.2017
+
+§ 5 Abs. 2
+
+geändert
+
+KB 07.01.2017
+
+13.12.2016
+
+01.05.2017
+
+§ 11 Abs. 1
+
+geändert
+
+KB 07.01.2017
+
+13.12.2016
+
+01.05.2017
+
+§ 11 Abs. 4
+
+eingefügt
+
+KB 07.01.2017
+
+13.12.2016
+
+01.05.2017
+
+§ 12 Abs. 1
+
+geändert
+
+KB 07.01.2017
+
+13.12.2016
+
+01.05.2017
+
+§ 12 Abs. 3
+
+eingefügt
+
+KB 07.01.2017
+
+16.10.2017
+
+01.01.2018
+
+Anhang BeE-640.100
+
+Inhalt geändert
+
+KB 28.10.2017
+
+11.12.2018
+
+01.01.2019
+
+§ 6 Abs. 2
+
+eingefügt
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 6 Abs. 3
+
+eingefügt
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 7 Abs. 1
+
+geändert
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§8
+
+aufgehoben
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 9 Abs. 1
+
+geändert
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 10 Abs. 2
+
+geändert
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 10 Abs. 3
+
+geändert
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 11 Abs. 1
+
+geändert
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 11 Abs. 2
+
+aufgehoben
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 12 Abs. 1
+
+geändert
+
+KB 12.01.2019
+
+11.12.2018
+
+01.01.2019
+
+§ 13a
+
+eingefügt
+
+KB 12.01.2019
+
+4
+
+BeE 640.100
+
+Steuerordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+07.12.1999
+
+01.01.2001
+
+Erstfassung
+
+KB 26.01.2000
+
+Ingress
+
+13.12.2016
+
+01.05.2017
+
+geändert
+
+KB 07.01.2017
+
+§ 3 Abs. 1, lit. b)
+
+04.12.2007
+
+01.01.2008
+
+geändert
+
+-
+
+Titel II. Abschnitt:
+
+04.12.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 4 Abs. 2
+
+04.12.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§5
+
+04.12.2007
+
+01.01.2008
+
+Titel geändert
+
+-
+
+§ 5 Abs. 1
+
+04.12.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 5 Abs. 2
+
+13.12.2016
+
+01.05.2017
+
+geändert
+
+KB 07.01.2017
+
+§ 6 Abs. 2
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 12.01.2019
+
+§ 6 Abs. 3
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 12.01.2019
+
+§ 7 Abs. 1
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 12.01.2019
+
+§8
+
+11.12.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 12.01.2019
+
+§ 9 Abs. 1
+
+04.12.2007
+
+01.01.2008
+
+geändert
+
+-
+
+§ 9 Abs. 1
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 12.01.2019
+
+§ 10 Abs. 2
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 12.01.2019
+
+§ 10 Abs. 3
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 12.01.2019
+
+§ 11 Abs. 1
+
+13.12.2016
+
+01.05.2017
+
+geändert
+
+KB 07.01.2017
+
+§ 11 Abs. 1
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 12.01.2019
+
+§ 11 Abs. 2
+
+11.12.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 12.01.2019
+
+§ 11 Abs. 4
+
+13.12.2016
+
+01.05.2017
+
+eingefügt
+
+KB 07.01.2017
+
+§ 12
+
+11.12.2001
+
+01.01.2001
+
+Titel geändert
+
+-
+
+§ 12 Abs. 1
+
+13.12.2016
+
+01.05.2017
+
+geändert
+
+KB 07.01.2017
+
+§ 12 Abs. 1
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+KB 12.01.2019
+
+§ 12 Abs. 2
+
+04.12.2007
+
+01.01.2008
+
+aufgehoben
+
+-
+
+§ 12 Abs. 3
+
+13.12.2016
+
+01.05.2017
+
+eingefügt
+
+KB 07.01.2017
+
+§ 13a
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+KB 12.01.2019
+
+Anhang BeE-640.100
+
+16.10.2017
+
+01.01.2018
+
+Inhalt geändert
+
+KB 28.10.2017
 
 5
 
 Steuerordnung
 
-Anhang
+Anhang BeE 640.100
 
-BeE 640.100
-
-Anhang
-zu § 10 Abs. 2
-
+Anhang zu § 10 Abs. 2
 Vergütungs- und Verzugszins für Steuerzahlungen:
 Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
 - Vergütungszins vom 1. 1. - 31. 8. 2016 auf Vorauszahlungen: 1 %,
