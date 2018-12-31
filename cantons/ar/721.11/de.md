@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/8953/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/8954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 2. Dezember 2003 (Stand 1. Januar 2018)
+vom 2. Dezember 2003 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf das Gesetz vom 12. Mai 2003 über die Raumplanung und das
@@ -432,31 +432,42 @@ Grabungen zur Gewinnung von Bodenbestandteilen
 Bei der Anlage von Gruben zur Gewinnung von Steinen, Sand, Kies und
 anderen Materialien beträgt der Grenzabstand mindestens 3 m.
 Art. 19
+1
 
 Ablagerungen und Aufschichtungen
 
-1
-
 Die gleiche Vorschrift wie für die unterirdischen Bauten gilt auch für Ablagerungen und Aufschichtungen von Baumaterialien, Heu, Streue, Holz und dergleichen bis zu einer Höhe von 1,20 m; überschreiten sie diese Höhe, vergrössert sich der Abstand um die Mehrhöhe.
-
-2. Kapitel: Landumlegung und Grenzbereinigung
-Art. 20
-1
-
-(2.)
-
-Vorprüfung des Umlegungsperimeters
-
-Der Umlegungsperimeter ist zur Vorprüfung dem Amt für Raum und
-Wald einzureichen. *
 
 8
 
 Ausserrhodische Gesetzessammlung
 
-Art. 21
+3. Abschnitt: Weilerzonen *
 
 721.11
+(1.3.)
+
+Art. 19a * Bestehende Bruttogeschossfläche
+1
+
+Die Berechnung der bestehenden Bruttogeschossfläche richtet sich nach
+der Bundesgesetzgebung1).
+2
+
+Der massgebliche Vergleichszustand für die Beurteilung des Erweiterungspotenzials ist die bestehende Bruttogeschossfläche des Gebäudes im Zeitpunkt des Inkrafttretens dieser Bestimmung.
+
+2. Kapitel: Landumlegung und Grenzbereinigung
+Art. 20
+
+(2.)
+
+Vorprüfung des Umlegungsperimeters
+
+1
+
+Der Umlegungsperimeter ist zur Vorprüfung dem Amt für Raum und
+Wald einzureichen. *
+Art. 21
 
 Vollzugsorgan
 
@@ -468,13 +479,26 @@ die Kommission fassen ihre Beschlüsse nach der Mehrheit der Stimmenden.
 2
 
 Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können
-sie eine Baulandumlegung nach Vereinbarung1) durchführen.
+sie eine Baulandumlegung nach Vereinbarung2) durchführen.
 3
 
 Kommt nach dem Einleitungsbeschluss weder eine Umlegung nach Vereinbarung noch die Bestellung eines Vollzugsorgans gemäss Abs. 1 zustande,
 so kann der Gemeinderat die Durchführung von Amtes wegen anordnen. Er
 beauftragt in diesem Falle eine oder mehrere Personen mit den Aufgaben
 des Vollzugsorgans. Die beteiligten Grundeigentümerinnen und Grundeigentümer sind dazu anzuhören.
+
+1)
+2)
+
+Art. 42 der Raumplanungsverordnung (RPV; SR 700.1)
+Art. 30
+
+9
+
+721.11
+
+Ausserrhodische Gesetzessammlung
+
 Art. 22
 
 Massnahmen zur Sicherung der Baulandumlegung
@@ -504,17 +528,7 @@ ihren Anspruch, der nach Lage und Wert dem eingebrachten Land annähernd entspri
 3
 
 Der Abzug an benötigten Flächen für den Gemeinbedarf erfolgt im Verhältnis der eingebrachten Fläche oder des eingebrachten Wertes.
-
-1)
-
-Art. 30
-
-9
-
-721.11
 4
-
-Ausserrhodische Gesetzessammlung
 
 Massgebend für die Neuzuteilung sind:
 
@@ -540,6 +554,13 @@ auszugleichen.
 
 Dinglich Berechtigten, welchen aus der Baulandumlegung ein besonderer
 Nutzen erwächst, kann ein angemessener Vorteilsausgleich auferlegt werden. Erwächst ihnen ein besonderer Nachteil, werden sie entsprechend entschädigt.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+721.11
+
 3
 
 Grundeigentümerinnen und Grundeigentümer, deren Anteil an der Verteilungsfläche nicht ausreicht, um ein Grundstück zu bilden, welches sich zur
@@ -571,17 +592,7 @@ Grundpfandverhältnisse finden die vom ZGB für die Güterzusammenlegungen aufge
 
 Die Bereinigung der Rechte und Lasten ist Bestandteil der Neuzuteilung.
 
-1)
-
-Art. 802 ff. des Schweizerischen Zivilgesetzbuches (SR 210).
-
-10
-
-Ausserrhodische Gesetzessammlung
-
 Art. 27
-
-721.11
 
 Erstellung und Auflage des Neuzuteilungsplans
 
@@ -598,6 +609,17 @@ mit den Bewertungsentscheiden der Vollzugskommission während 30 Tagen
 hingewiesen. Gegen den Neuzuteilungsplan kann während der Auflagefrist
 bei der Vollzugskommission Einsprache erhoben werden. Über unerledigte
 Einsprachen entscheidet der Gemeinderat. *
+
+1)
+
+Art. 802 ff. des Schweizerischen Zivilgesetzbuches (SR 210).
+
+11
+
+721.11
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Mit schriftlicher Zustimmung aller beteiligten Grundeigentümerinnen und
@@ -623,13 +645,6 @@ nicht berührt wird. *
 4
 
 Der genehmigte, rechtskräftige Neuzuteilungsplan bildet den Rechtsgrundausweis für die Eintragung des neuen Besitzstandes ins Grundbuch.
-
-11
-
-721.11
-
-Ausserrhodische Gesetzessammlung
-
 Art. 29
 
 Ausgleichszahlungen und Umlegungskosten
@@ -647,6 +662,13 @@ und Entschädigungen) sowie über die Verteilung der Umlegungskosten.
 Die Kosten für die Baulandumlegung tragen die beteiligten Grundeigentümerinnen und Grundeigentümer nach Massgabe der erhaltenen Vorteile. Die
 Gemeinde hat sich darüber hinaus an den Umlegungskosten zu beteiligen,
 wenn die Umlegung einem überwiegenden öffentlichen Interesse dient.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+721.11
+
 4
 
 Für die Umlegungskosten und die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Gemeinschaft der beteiligten Grundeigentümerinnen und Grundeigentümer ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorgeht. Dieses Pfandrecht kann an eine andere
@@ -668,17 +690,6 @@ Baulandumlegungen können auch durch privatrechtliche Vereinbarung eingeleitet u
 Die beteiligten Grundeigentümerinnen und Grundeigentümer teilen den
 Umlegungsperimeter dem Gemeinderat und dem Departement Bau und
 Volkswirtschaft mit. Diese geben ihnen die im öffentlichen Interesse einzuhaltenden Rahmenbedingungen bekannt. *
-
-1)
-
-12
-
-SR 210
-
-Ausserrhodische Gesetzessammlung
-
-721.11
-
 3
 
 Es sind die öffentlich-rechtlichen Vorschriften über die Erstellung des Neuzuteilungsplans, die Ausscheidung der Flächen für den Gemeinbedarf, die
@@ -696,6 +707,16 @@ unterzeichnet haben und dieser öffentlich beurkundet ist.
 Kommt die Baulandumlegung nach Vereinbarung nicht zum Abschluss, so
 wird das Verfahren auf Antrag mindestens einer oder eines Beteiligten durch
 Beschluss des Gemeinderates in das öffentlich-rechtliche Verfahren umgewandelt. Das Verfahren beginnt entweder neu oder setzt beim letzten Verfahrensschritt ein, der auf dem Vereinbarungswege durchgeführt wurde.
+
+1)
+
+SR 210
+
+13
+
+721.11
+
+Ausserrhodische Gesetzessammlung
 
 3. Kapitel: Natur-, Landschafts-, Kulturobjekt- und
 Ortsbildschutz
@@ -717,13 +738,7 @@ Aufwertung der Schutzgegenstände notwendigen Schutzmassnahmen bezeichnet. Dies 
 Der Schutzzonenplan legt die Schutzzonen flächenmässig fest und bezeichnet die einzelnen schützenswerten Natur- und Kulturobjekte. Der
 Schutzumfang und das Schutzziel der Schutzzonen sowie der Natur- und
 Kulturobjekte können durch besondere Vorschriften präzisiert werden.
-
-13
-
-721.11
 Art. 32
-
-Ausserrhodische Gesetzessammlung
 
 Kommunale Schutzzonenplanung
 
@@ -744,15 +759,20 @@ Schutzgegenstand mittels Schutzverordnungen präzisiert werden.
 Die Schutzverordnung besteht aus Karte und besonderen Bestimmungen.
 
 Art. 34
+1
 
 Einzelverfügungen und Vereinbarungen
 
-1
-
 Natur- und Kulturobjekte können auch durch Einzelverfügung oder durch
 Vereinbarung mit der Grundeigentümerschaft unter Schutz gestellt werden.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 2. Abschnitt: Biotopschutz: Feststellungsverfahren
 
+721.11
 (3.2.)
 
 Art. 35
@@ -776,19 +796,7 @@ Fachstellen
 
 Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur
 und Landschaft2). *
-1)
-2)
-
-14
-
-Art. 14 der V über den Natur- und Heimatschutz (NHV; SR 451.1)
-Art. 26 Abs. 1 NHV
-
-Ausserrhodische Gesetzessammlung
-
 Art. 37
-
-721.11
 
 Zuständigkeiten
 
@@ -802,6 +810,18 @@ Die Fachstelle gemäss Art. 36 ist zur Entscheidung über die Ausrichtung
 von Beiträgen des Kantons gemäss Art. 92 Abs. 1 Baugesetz zuständig. Sie
 unterstützt ausserdem die Baubewilligungsbehörden sowie die Instanzen
 gemäss Abs. 1 in fachlicher Hinsicht.
+
+1)
+2)
+
+Art. 14 der V über den Natur- und Heimatschutz (NHV; SR 451.1)
+Art. 26 Abs. 1 NHV
+
+15
+
+721.11
+
+Ausserrhodische Gesetzessammlung
 
 4. Kapitel: Formelles Bauordnungsrecht
 1. Abschnitt: Baubewilligungspflicht
@@ -827,6 +847,13 @@ f)
 
 g)
 h)
+i)
+
+k)
+l)
+m)
+
+16
 
 Hochbauten, einschliesslich Vor-, An- und Aufbauten jeglicher Art;
 Tiefbauten wie Strassen, Wege, Plätze aller Art, Sport- und Freizeitanlagen, unterirdische Bauten, Schwimmbassins;
@@ -839,23 +866,15 @@ Verarbeitung von feuer- und explosionsgefährlichen sowie umweltgefährdenden St
 die Umwelt belastende Anlagen wie Deponien, Feuerungs- und Tankanlagen, abwasserproduzierende Einrichtungen, Erdsonden und Erdkollektoren, Sondier- und Probebohrungen, Sendeanlagen, Lichtanlagen mit erheblichen Auswirkungen;
 die Umwelt belastende Produktionsanlagen;
 die Umwelt entlastende Anlagen wie Gewässerschutz- und Kanalisationsanlagen, Lärmschutzanlagen u.ä.;
-
-15
-
-721.11
-i)
-
-k)
-l)
-m)
-
-Ausserrhodische Gesetzessammlung
-
 Nutzungsänderungen innerhalb der Bauzonen, welche Auswirkungen
 auf die Umgebung oder eine wesentliche Vergrösserung des Benutzendenkreises haben;
 Nutzungsänderungen ausserhalb der Bauzonen;
 Abbruch von Bauten und Anlagen;
 Neuanlagen und Erweiterungen von Flugfeldern und Helikopterlandeplätzen.
+
+Ausserrhodische Gesetzessammlung
+
+721.11
 
 2
 
@@ -892,36 +911,34 @@ d)
 ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
 e) * Mauern und geschlossene Einfriedungen, welche eine Höhe von
 1,20 m nicht überschreiten, ausserhalb der Bauzone nur Natursteinmauern aus kleinformatigen Steinen bis 1,20 m Höhe;
+f)
+ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis
+zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 200 m²
+innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
+g)
+das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen:
+1.
+auf bestehenden, rechtmässig erstellten Abstellflächen während
+der Nichtbetriebszeit, sofern ausreichend Abstellplätze für
+Motorfahrzeuge verbleiben;
 
 1)
 
-16
-
 Art. 85 Baugesetz
+
+17
+
+721.11
 
 Ausserrhodische Gesetzessammlung
 
-f)
-
-g)
-
+2.
 h)
 
 i)
 
 j)
 
-721.11
-
-ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis
-zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 200 m²
-innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
-das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen:
-1.
-auf bestehenden, rechtmässig erstellten Abstellflächen während
-der Nichtbetriebszeit, sofern ausreichend Abstellplätze für
-Motorfahrzeuge verbleiben;
-2.
 ausserhalb bewilligter Campingplätze und bestehender, rechtmässig erstellter Abstellflächen für weniger als 20 Tage;
 ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung:
 1.
@@ -948,15 +965,7 @@ künstlerische Plastiken.
 Zusätzlich bedürfen in den Bauzonen keiner Bewilligung und keiner Meldung, ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung:
 a) * mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und
 Pergolas bis 25 m² Grundfläche;
-
-17
-
-721.11
-
-Ausserrhodische Gesetzessammlung
-
 b)
-
 Bauten und Anlagen, die nicht länger als sechs Monate am gleichen
 Ort aufgestellt bleiben (Festhütten, Zirkuszelte, Tribünen usw.), zu beachten ist dabei Art. 15;
 c)
@@ -965,10 +974,19 @@ Tierhaltung, usw.) von höchstens 2,50 m Gesamthöhe und einer
 Grundfläche von höchstens 6 m²;
 d) * Dachflächenfenster (maximal eines je Dachfläche von höchstens
 1,50 m² aussen gemessener Fläche);
+
+18
+
+Ausserrhodische Gesetzessammlung
+
 e)
-Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren Veränderungen verbunden sind;
-f) * in Dachflächen integrierte, nicht reflektierende Anlagen zur Nutzung
-von Sonnenenergie bis maximal 30 m².
+f) *
+
+721.11
+
+Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren Veränderungen verbunden sind.
+…
+
 4
 
 Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet
@@ -997,18 +1015,36 @@ Staatsstrassen1) sowie eine allfällige Zustimmung für die Inanspruchnahme
 3
 
 Die Baubehörden können im Rahmen des Baubewilligungsverfahrens verlangen, dass ein Bauinstallationsplan zur Genehmigung eingereicht wird.
+Art. 40a * Solaranlagen
+1
+
+Solaranlagen auf Gebäuden in Gewerbezonen (GE) und Industriezonen (I)
+sind baubewilligungsfrei, auch wenn sie die Dachfläche im rechten Winkel
+um mehr als 20 cm überragen.
+2
+
+Solaranlagen auf Gebäuden in kommunalen Ortsbildschutzzonen und Ortsbildschutzzonen nationaler Bedeutung unterstehen der Baubewilligungspflicht.
 
 1)
 
-18
-
 heute: Strassengesetz (StrG; bGS 731.11)
+
+19
+
+721.11
 
 Ausserrhodische Gesetzessammlung
 
-Art. 41
+3
 
-721.11
+Baubewilligungsfreie Solaranlagen sind vor der Ausführung der Baubewilligungsbehörde mit einem kantonalen Formular zu melden. Der Meldung sind
+ein Situationsplan, eine Dachaufsicht, ein Dachschnitt sowie ein Anlagenbeschrieb beizulegen.
+4
+
+Baubewilligungsfreie Solaranlagen dürfen ausgeführt werden, wenn die
+Baubewilligungsbehörde innert 30 Tagen nach Eingang der Meldung keine
+Einwände erhebt.
+Art. 41
 
 Projektänderungen
 
@@ -1037,15 +1073,21 @@ ersucht werden. Die Beratung bezieht sich namentlich auf wichtige Fragen
 zur Zulässigkeit des Vorhabens, zu den Gesuchsunterlagen und Verfahrensabläufen.
 II. Anwendbares Verfahren
 Art. 43
+1
 
 (4.2.2.)
 
 Verfahrensarten
 
-1
-
 Die gemäss Art. 38 bewilligungspflichtigen Vorhaben werden im ordentlichen Baubewilligungsverfahren, im vereinfachten Baubewilligungsverfahren
 oder im Meldeverfahren abgewickelt.
+
+20
+
+Ausserrhodische Gesetzessammlung
+
+721.11
+
 2
 
 Sofern ein Gesuch gemäss Art. 44 oder 45 nicht im vereinfachten Verfahren oder im Meldeverfahren behandelt werden kann, ist das ordentliche Verfahren gemäss Art. 46–55 durchzuführen.
@@ -1053,13 +1095,7 @@ Sofern ein Gesuch gemäss Art. 44 oder 45 nicht im vereinfachten Verfahren oder 
 
 Bewilligungszuständigkeiten aus anderen Erlassen und Rechtsgebieten
 bleiben für bewilligungsfreie und meldepflichtige Vorhaben vorbehalten.
-
-19
-
-721.11
 Art. 44
-
-Ausserrhodische Gesetzessammlung
 
 Anwendung des vereinfachten Verfahrens
 
@@ -1103,24 +1139,25 @@ a)
 b)
 c)
 d)
-e)
-f)
-
-20
 
 Fassaden- und anderen baulichen Änderungen innerhalb der Bauzonen, welche nach aussen nur unwesentlich in Erscheinung treten (Einbau von Türen, Fenstern, Zweckänderung von Räumen usw.);
 Änderung der Raumaufteilung von bestehenden Wohnbauten;
 Einbau von Bädern, WC, Küchen, soweit damit nicht eine Wohnraumerweiterung verbunden ist;
 Abbrucharbeiten;
-Werkleitungen und Abwasseranschlüsse für Einzelliegenschaften ausserhalb von Naturschutz- und Grundwasserschutzzonen;
-provisorischen Bauten gemäss Art. 15, soweit nicht bewilligungsfrei.
+21
+
+721.11
+e)
+f)
 
 Ausserrhodische Gesetzessammlung
+
+Werkleitungen und Abwasseranschlüsse für Einzelliegenschaften ausserhalb von Naturschutz- und Grundwasserschutzzonen;
+provisorischen Bauten gemäss Art. 15, soweit nicht bewilligungsfrei.
 
 III. Allgemeiner Verfahrensablauf
 Art. 46
 
-721.11
 (4.2.3.)
 
 Grundsatz der Gesuchseinreichung
@@ -1145,6 +1182,8 @@ b)
 
 c)
 
+22
+
 Gesuchsformular unter Beilage der im Einzelnen erforderlichen rechnerischen Nachweise (Ausnützungsziffer usw.);
 Situationsplan, aus dem die genaue Lage des Grundstückes sowie
 Lage und Masse des Vorhabens und der Erschliessungs- und Entsorgungsanlagen ersichtlich sind. Ein Exemplar ist auf einer beglaubigten
@@ -1153,9 +1192,8 @@ Grundrissplan aller Geschosse in der Regel im Massstab 1:100 mit Angabe der tech
 Hauptaussenmasse; in einem Plan ist die Umgebungsgestaltung einschliesslich Terrainveränderungen, Mauern, Parkplätze, Wege, Spielplätze, Freizeitanlagen usw. darzustellen; der Umgebungsplan hat sich
 innerhalb der Bauzone auf das ganze Baugrundstück zu erstrecken;
 
-21
+Ausserrhodische Gesetzessammlung
 
-721.11
 d)
 
 e)
@@ -1166,7 +1204,7 @@ h)
 
 i)
 
-Ausserrhodische Gesetzessammlung
+721.11
 
 Schnitt- und Fassadenpläne in der Regel im Massstab 1:100 mit Angabe der Höhenkoten, des gewachsenen und gestalteten Terrains bis an
 die Grundstücksgrenzen sowie des massgeblichen Höhenbezugspunktes (in Meereshöhe oder Höhendifferenz zu gesichertem Fixpunkt). In Ortsbildschutzzonen sind die Nachbarbauten in den Fassadenplänen ebenfalls darzustellen;
@@ -1199,19 +1237,23 @@ Das Vorhaben ist farblich wie folgt darzustellen:
 
 a)
 b)
-22
 
 Bestehend = schwarz
 Neu = rot
+23
+
+721.11
+c)
 
 Ausserrhodische Gesetzessammlung
 
-c)
-
-721.11
-
 Abbruch = gelb
 
+7
+
+Falls es zur Feststellung des ursprünglichen, rechtmässigen Zustands bei
+der Entfernung vorschriftswidriger Bauten im Sinne von Art. 108 des Baugesetzes notwendig ist, kann die zuständige Baubewilligungsbehörde die dafür
+erforderlichen Pläne und Unterlagen auf Kosten der oder des Fehlbaren anfertigen lassen. *
 Art. 48
 
 Visierung
@@ -1250,20 +1292,20 @@ Durchführung der Koordination
 
 Das Koordinationsorgan sorgt für die Einholung der notwendigen Entscheide und stellt sicher, dass die Entscheide widerspruchsfrei getroffen und mit
 einheitlicher Rechtsmittelbelehrung im Sinne von Art. 33 Abs. 4 des Bundesgesetzes über die Raumplanung1) versehen werden.
-2
-
-Stellt das Koordinationsorgan Widersprüche fest, versucht sie, diese im direkten Kontakt mit den betroffenen Bewilligungsbehörden zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Behörden
-zu einem Einigungsgespräch ein und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
 1)
 
 RPG (SR 700)
 
-23
-
-721.11
+24
 
 Ausserrhodische Gesetzessammlung
 
+721.11
+
+2
+
+Stellt das Koordinationsorgan Widersprüche fest, versucht sie, diese im direkten Kontakt mit den betroffenen Bewilligungsbehörden zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Behörden
+zu einem Einigungsgespräch ein und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
 3
 
 Lassen sich Widersprüche nicht bereinigen, entscheidet das Koordinationsorgan.
@@ -1302,20 +1344,20 @@ Die Bewilligungsinstanzen können für unbestrittene Bestandteile des Baugesuche
 In den Bewilligungen kann als Bedingung vorgesehen werden, dass der
 Baubeginn einer vorgängigen Baufreigabe durch die entsprechende Behörde bedarf, namentlich, wenn vor Baubeginn bestimmte Nachweise (z.B.
 Energienachweis) zu erbringen sind.
+
+25
+
+721.11
 Art. 54
-1
-
-Baukontrolle
-
-Die Gemeindebaubehörde prüft die Ausführung des Vorhabens auf Übereinstimmung mit den Bewilligungen und den genehmigten Plänen. Sie kann
-Dritte mit den erforderlichen Kontrollen beauftragen.
-
-24
 
 Ausserrhodische Gesetzessammlung
 
-721.11
+Baukontrolle
 
+1
+
+Die Gemeindebaubehörde prüft die Ausführung des Vorhabens auf Übereinstimmung mit den Bewilligungen und den genehmigten Plänen. Sie kann
+Dritte mit den erforderlichen Kontrollen beauftragen.
 2
 
 Wo kantonale Bewilligungen überwacht werden müssen, leitet die Gemeinde die Meldung des Baubeginns sowie die bei Kontrollen festgestellten Abweichungen an den Baukoordinationsdienst weiter, soweit diese nicht direkt
@@ -1356,12 +1398,11 @@ Die Kontrollen erfolgen so kurzfristig, dass der Bauablauf nicht verzögert
 wird. Nach Behebung gerügter Mängel ist für die Nachkontrolle erneut Anzeige zu machen.
 IV. Besonderer Verfahrensablauf
 Art. 56
+1
 
 (4.2.4.)
 
 Durchführung des vereinfachten Verfahrens
-
-1
 
 Für das vereinfachte Baubewilligungsverfahren gelten die Erleichterungen
 gemäss Art. 104 Abs. 2 und 3 des Baugesetzes. Im Übrigen gelangen die
@@ -1371,12 +1412,13 @@ allgemeinen Verfahrensbestimmungen zur Anwendung1).
 
 Art. 47 ff.
 
-25
-
-721.11
-Art. 57
+26
 
 Ausserrhodische Gesetzessammlung
+
+Art. 57
+
+721.11
 
 Durchführung des Meldeverfahrens
 
@@ -1423,20 +1465,20 @@ zu fassen.
 Die Gemeindebaubehörde kann unbegründete Einsprachen mit Zustimmung des Koordinationsorgans ohne Durchführung von Schriftenwechsel
 und Einigungsverhandlung abweisen.
 Art. 59
-1
 
 Sammeleinsprachen
+
+1
 
 Auf Sammeleinsprachen und wortgleiche Einzeleinsprachen treten die zuständigen Behörden nur ein, wenn nach Fristansetzung angegeben wird,
 wer die Einsprechendengruppe rechtsverbindlich zu vertreten befugt ist.
 
-26
-
-Ausserrhodische Gesetzessammlung
-
-Art. 60
+27
 
 721.11
+Art. 60
+
+Ausserrhodische Gesetzessammlung
 
 Privatrechtliche Einsprachepunkte
 
@@ -1482,11 +1524,11 @@ Wochen.
 
 Die maximale Behandlungsdauer für Bewilligungen der einzelnen kantonalen Amtsstellen beträgt vier Wochen. Der Baukoordinationsdienst kann einzelfallweise kürzere Fristen festsetzen.
 
-27
-
-721.11
+28
 
 Ausserrhodische Gesetzessammlung
+
+721.11
 
 4
 
@@ -1535,11 +1577,11 @@ bGS 721.11 (If. Nr. 206)
 
 2)
 
-28
-
-Ausserrhodische Gesetzessammlung
+29
 
 721.11
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1569,6 +1611,11 @@ Inkrafttreten
 27.09.2016
 27.09.2016
 12.12.2017
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 01.08.2011
 01.08.2011
@@ -1585,6 +1632,13 @@ Inkrafttreten
 30.09.2016
 30.09.2016
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+30
 
 Element
 Art. 1 Abs. 2
@@ -1607,6 +1661,11 @@ Art. 20 Abs. 1
 Art. 27 Abs. 2
 Art. 36 Abs. 1
 Art. 29 Abs. 4
+Titel 1.3.
+Art. 19a
+Art. 39 Abs. 3, f)
+Art. 40a
+Art. 47 Abs. 7
 
 Änderung
 geändert
@@ -1635,6 +1694,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 1193/2011, 804
 1193/2011, 804
@@ -1651,17 +1715,22 @@ geändert
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1349 / 2017, S. 1544
-
-29
-
-721.11
+1372 / 2018, S. 1754
+1372 / 2018, S. 1754
+1372 / 2018, S. 1754
+1372 / 2018, S. 1754
+1372 / 2018, S. 1754
 
 Ausserrhodische Gesetzessammlung
+
+721.11
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 1 Abs. 2
 Art. 2 Abs. 3
+Titel 1.3.
+Art. 19a
 Art. 20 Abs. 1
 Art. 27 Abs. 2
 Art. 28 Abs. 1
@@ -1678,14 +1747,17 @@ Art. 39 Abs. 2, h),
 Art. 39 Abs. 3, a)
 Art. 39 Abs. 3, d)
 Art. 39 Abs. 3, f)
+Art. 39 Abs. 3, f)
+Art. 40a
 Art. 46 Abs. 2
+Art. 47 Abs. 7
 Art. 61 Abs. 1
-
-30
 
 Beschluss
 05.07.2011
 05.07.2011
+18.12.2018
+18.12.2018
 27.09.2016
 27.09.2016
 11.05.2015
@@ -1702,6 +1774,8 @@ Beschluss
 Inkrafttreten
 01.08.2011
 01.08.2011
+01.01.2019
+01.01.2019
 30.09.2016
 30.09.2016
 01.01.2016
@@ -1718,6 +1792,8 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1734,6 +1810,8 @@ geändert
 Lf. Nr. / Abl.
 1193/2011, 804
 1193/2011, 804
+1372 / 2018, S. 1754
+1372 / 2018, S. 1754
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1287 / 2015, S. 588
@@ -1750,26 +1828,40 @@ Lf. Nr. / Abl.
 05.07.2011
 05.07.2011
 05.07.2011
+18.12.2018
+18.12.2018
 11.05.2015
+18.12.2018
 11.05.2015
 
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2019
+01.01.2019
 01.01.2016
+01.01.2019
 01.01.2016
 
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
 geändert
+eingefügt
 geändert
 
 1193/2011, 804
 1193/2011, 804
 1193/2011, 804
+1372 / 2018, S. 1754
+1372 / 2018, S. 1754
 1287 / 2015, S. 588
+1372 / 2018, S. 1754
 1287 / 2015, S. 588
+
+31
 
 1
 
