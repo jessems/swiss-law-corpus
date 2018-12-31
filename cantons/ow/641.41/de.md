@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/66477/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/66478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 641.41
 Vollziehungsverordnung
 zum Steuergesetz
-vom 18. November 1994 (Stand 1. Januar 2017)
+vom 18. November 1994 (Stand 1. Januar 2019)
 Der Kantonsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 294 des Steuergesetzes vom 30. Oktober 1994 1),
 als Verordnung:
@@ -72,8 +72,8 @@ Ort des letzten Wohnsitzes des Erblassers steuerpflichtig. Die einfache
 Steuer vom steuerbaren Einkommen beträgt 1,8 Prozent.
 2
 
-Die Sozialabzüge nach Art. 37 StG werden nicht gewährt.
-
+Die Sozialabzüge nach Art. 37 StG und die steuerfreien Beträge nach
+Art. 54 StG werden nicht gewährt. *
 Art. 5
 
 Steuerberechnung (Art. 16a Abs. 4) *
@@ -216,10 +216,12 @@ geltenden Richtlinien der Eidgenössischen Steuerverwaltung.
 2
 
 Für laufend zu ersetzende, abnutzbare, bewegliche Wirtschaftsgüter wie
-Mobiliar, Maschinen, Apparate, EDV und Fahrzeuge wird eine Sofortabschreibung bis auf den Pro-Memoria-Franken zugelassen, sofern der ausgewiesene Reingewinn gegenüber den Vorjahren dadurch nicht wesentlich vermindert wird. Als nicht laufend zu ersetzende Wirtschaftsgüter gelten alle Anschaffungen mit einem Normalabschreibungssatz von weniger
-als 24 Prozent vom Restwert. Ferner können keine Sofortabschreibungen
+Mobiliar, Maschinen, Apparate, EDV und Fahrzeuge wird eine Sofortabschreibung auf den Pro-Memoria-Franken zugelassen, sofern der ausgewiesene Reingewinn gegenüber den Vorjahren dadurch nicht wesentlich
+vermindert wird. Als nicht laufend zu ersetzende Wirtschaftsgüter gelten
+alle Anschaffungen mit einem Normalabschreibungssatz von weniger als
+24 Prozent des Restwerts. Ferner können keine Sofortabschreibungen
 auf Immobilien und auf Objekten des finanziellen Anlagevermögens (z.B.
-Beteiligungen) sowie auf immateriellen Werten (z.B. Goodwill) vorgenommen werden.
+Beteiligungen) sowie auf immateriellen Werten (z.B. Goodwill) vorgenommen werden. *
 Art. 14
 
 Rückstellung für Ersatzbeschaffungen (Art. 32 Abs. 2 StG)
@@ -757,8 +759,8 @@ d. Mahngebühren (Art. 190 Abs. 4 StG)
 
 1
 
-Für die mit eingeschriebenem Brief eröffneten Mahnungen sind den
-Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen.
+Ab dem zweiten Mahnschreiben sind den Steuerpflichtigen je Fr. 30.–
+als Mahngebühr in Rechnung zu stellen. *
 Art. 50 *
 
 …
@@ -862,7 +864,21 @@ b.
 die Anwendung des falschen Tarifes;
 c.
 Fehler bei der Berechnung des Steuerbetrages.
-6.6. Bezug und Sicherung der Steuern
+6.6. Inventar *
+Art. 57a *
+
+Öffentliches Inventar (Art. 233 StG)
+
+1
+
+Wird auf Verlangen (Art. 582 ZGB) oder wegen Ausschlagung (Art.
+566 ZGB) der Erben ein öffentliches Inventar durch das Konkursamt erstellt, gilt dieses auch für die kantonalen Steuern. Die steuerrechtlichen
+Bewertungsvorschriften sind anzuwenden.
+
+17
+
+641.41
+6.7 Bezug und Sicherung der Steuern *
 Art. 58
 
 Steuerrechnung (Art. 246 StG)
@@ -875,13 +891,17 @@ Gewinn- und Kapitalsteuern zu. *
 2
 
 Liegt zu diesem Zeitpunkt noch keine definitive Veranlagung vor, so erfolgt eine provisorische Rechnungstellung.
+Art. 58a *
+
+Verrechnung (Art. 247 StG)
+
+1
+
+Die Bezugsbehörde kann sämtliche Forderungen und Guthaben unabhängig von Steuerperiode und Steuerart miteinander verrechnen. Die Gesetzgebung über die Verrechnungssteuer bleibt vorbehalten.
 Art. 59 *
 
 …
 
-17
-
-641.41
 Art. 60
 
 Mahngebühren (Art. 249 StG) *
@@ -915,6 +935,10 @@ Steuerforderung bekanntzugeben.
 Für Rechtsmittel gegen Entscheide über das Steuerpfandrecht gelten
 die Bestimmungen über das Rechtsmittelverfahren bei Veranlagungen
 sinngemäss.
+
+18
+
+641.41
 Art. 62 *
 
 Kaufverträge (Art. 261 und 262 StG)
@@ -937,10 +961,6 @@ Strafuntersuchungsbehörde Anzeige.
 
 Vor jedem rechtskräftigen Strafurteil gestützt auf Art. 289 oder 290 StG
 ist dem zuständigen Departement eine Kopie zuzustellen. *
-
-18
-
-641.41
 8. Schlussbestimmungen
 8.1. Kostentragung und zuständige Behörden *
 Art. 64
@@ -964,6 +984,10 @@ Der Regierungsrat bestimmt die zuständige Amtsstelle, die für den Steuerbezug 
 2
 
 Den Einwohnergemeinden werden ihre Steueranteile durch die zuständige Behörde abgeliefert. *
+
+19
+
+641.41
 Art. 66
 
 Haftung und Überweisung
@@ -979,13 +1003,6 @@ Steuern den anspruchsberechtigten Gemeinden zu überweisen. Bei verspäteter Abl
 3
 
 Der Regierungsrat kann Richtlinien erlassen über die einheitliche Abrechnung.
-
-4)
-
-GDB 130.3
-19
-
-641.41
 Art. 67 *
 
 Prüfung der Steuerbuchhaltung
@@ -1011,12 +1028,19 @@ Ist für Steueranrechnungen und Steuerrückstellungen im internationalen
 Verhältnis die Mitwirkung kantonaler Behörden vorgesehen, so bezeichnet der Regierungsrat die zuständigen Behörden und erlässt die nach
 Bundesrecht erforderlichen Ausführungsbestimmungen.
 Art. 69
+1
 
 Ausführungsbestimmungen
 
-1
-
 Der Regierungsrat erlässt die zum Vollzug dieser Vollziehungsverordnung erforderlichen Ausführungsbestimmungen.
+
+4)
+
+20
+
+GDB 130.3
+
+641.41
 Art. 70
 
 Aufhebung bisherigen Rechts
@@ -1032,14 +1056,6 @@ Inkrafttreten
 1
 
 Diese Verordnung tritt gleichzeitig mit dem Steuergesetz auf den 1. Januar 1995 in Kraft.
-
-5)
-
-20
-
-OGS, 1980, 29, OGS 1986, 18, OGS 1986, 127, OGS 1989, 5, OGS 1989, 116
-
-641.41
 8.4. Schluss- und Übergangsbestimmungen zum Nachtrag vom 25.
 Juni 1999 *
 Art. 72 *
@@ -1071,6 +1087,9 @@ Anwendung des neuen Rechts
 Das geänderte Recht findet erstmals Anwendung auf die am 1. Januar
 2006 beginnende Steuerperiode.
 
+5)
+
+OGS, 1980, 29, OGS 1986, 18, OGS 1986, 127, OGS 1989, 5, OGS 1989, 116
 21
 
 641.41
@@ -1108,7 +1127,7 @@ und 47),
 vom 3. Februar 2015, Kantonsratssitzungen vom 23. April und 27. Mai
 2015 (22.14.06), in Kraft seit 1. Januar 2016 (OGS 2015, 30 und 41),
 - Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April
-2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom
+2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsrats vom
 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April
 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30.
 November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015,
@@ -1125,7 +1144,10 @@ und 44),
 2015, Kantonsratsprotokolle vom 10. März und 14. April 2016 (22.15.09),
 Abstimmungsergebnis der Volksabstimmung vom 27. November 2016
 (OGS 2016, 70 und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und
-76)
+76),
+- Nachtrag zum Steuergesetz vom 5. Dezember 2018 (OGS 2018, 42),
+Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in
+Kraft seit 1. Januar 2019 (OGS 2019, 2)
 
 23
 
@@ -1716,6 +1738,7 @@ OGS 2015, 30
 19.05.2016
 19.05.2016
 19.05.2016
+05.12.2018
 
 01.01.2016
 01.01.2017
@@ -1723,6 +1746,7 @@ OGS 2015, 30
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
 
 Art. 52 Abs. 2,
 d.
@@ -1764,6 +1788,7 @@ Art. 34
 Art. 55 Abs. 1
 Art. 60 Abs. 1
 Art. 60 Abs. 2
+Art. 4 Abs. 2
 
 eingefügt
 aufgehoben
@@ -1771,6 +1796,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 
 OGS 2015, 30
 OGS 2016, 68
@@ -1778,8 +1804,58 @@ OGS 2016, 68
 OGS 2016, 35
 OGS 2016, 35
 OGS 2016, 35
+OGS 2018, 42
 
 26
+
+641.41
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+05.12.2018
+05.12.2018
+05.12.2018
+05.12.2018
+05.12.2018
+05.12.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 13 Abs. 2
+Art. 49a Abs. 1
+Titel 6.6.
+Art. 57a
+Titel 6.7
+Art. 58a
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
+
+27
 
 641.41
 
@@ -1799,6 +1875,7 @@ Art. 1
 Art. 4
 Art. 4
 Art. 4
+Art. 4 Abs. 2
 Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 1, a.
@@ -1813,6 +1890,7 @@ Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10 Abs. 4
 Art. 13
+Art. 13 Abs. 2
 Art. 15 Abs. 4
 Art. 15 Abs. 5
 Art. 19
@@ -1830,14 +1908,13 @@ Titel 1.4.
 Art. 25
 Art. 28
 Art. 28
-Art. 29 Abs. 2
-Art. 30 Abs. 1
 
 18.11.1994
 04.12.2008
 21.09.2000
 14.10.2005
 04.12.2008
+05.12.2018
 27.05.2015
 27.05.2015
 27.05.2015
@@ -1852,6 +1929,7 @@ Art. 30 Abs. 1
 26.10.2006
 16.04.2014
 28.10.2010
+05.12.2018
 21.09.2000
 04.12.2008
 14.10.2005
@@ -1869,14 +1947,13 @@ Art. 30 Abs. 1
 25.06.1999
 25.06.1999
 21.09.2000
-21.09.2000
-21.09.2000
 
 01.01.1995
 01.01.2009
 01.01.2001
 01.01.2006
 01.01.2009
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1891,6 +1968,7 @@ Art. 30 Abs. 1
 01.01.2007
 01.01.2017
 01.01.2011
+01.01.2019
 01.01.2001
 01.01.2009
 01.01.2006
@@ -1908,14 +1986,13 @@ Art. 30 Abs. 1
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
 
 Erstfassung
 totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1932,6 +2009,7 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 aufgehoben
 Titel geändert
@@ -1947,14 +2025,13 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-aufgehoben
-geändert
 
 OGS 1995, 42
 OGS 2008, 105
 OGS 2000, 59
 OGS 2005, 92
 OGS 2008, 105
+OGS 2018, 42
 OGS 2015, 30
 OGS 2015, 30
 OGS 2015, 30
@@ -1969,6 +2046,7 @@ OGS 2014, 50
 OGS 2006, 69
 OGS 2014, 50
 OGS 2010, 65
+OGS 2018, 42
 OGS 2000, 59
 OGS 2008, 105
 OGS 2005, 92
@@ -1986,9 +2064,8 @@ OGS 1999, 88
 OGS 1999, 88
 OGS 1999, 88
 OGS 2000, 59
-OGS 2000, 59
-OGS 2000, 59
-27
+
+28
 
 641.41
 
@@ -2002,6 +2079,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 29 Abs. 2
+Art. 30 Abs. 1
 Art. 30 Abs. 3
 Art. 30 Abs. 4
 Art. 31
@@ -2041,9 +2120,9 @@ Art. 48 Abs. 2
 Art. 49
 Art. 49 Abs. 1
 Art. 49 Abs. 2
-Art. 49a
-Art. 50
 
+21.09.2000
+21.09.2000
 21.09.2000
 21.09.2000
 21.09.2000
@@ -2058,6 +2137,8 @@ Art. 50
 01.01.2001
 01.01.2001
 01.01.2001
+01.01.2001
+01.01.2001
 01.01.2012
 01.01.2017
 01.01.2017
@@ -2066,6 +2147,8 @@ Art. 50
 01.01.2001
 01.01.1997
 
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2077,6 +2160,8 @@ eingefügt
 Titel geändert
 geändert
 
+OGS 2000, 59
+OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
@@ -2173,8 +2258,6 @@ OGS 2015, 30
 25.06.1999
 05.09.1996
 05.09.1996
-02.12.2004
-05.09.1996
 
 01.03.2005
 01.01.2009
@@ -2185,8 +2268,6 @@ OGS 2015, 30
 01.01.2001
 01.01.1997
 01.01.1997
-01.03.2005
-01.01.1997
 
 geändert
 geändert
@@ -2197,8 +2278,6 @@ geändert
 totalrevidiert
 geändert
 geändert
-eingefügt
-totalrevidiert
 
 OGS 2004, 73
 OGS 2008, 105
@@ -2209,10 +2288,7 @@ OGS 1999, 88
 OGS 1999, 88
 OGS 1997, 27
 OGS 1997, 27
-OGS 2004, 73
-OGS 1997, 27
-
-28
+29
 
 641.41
 
@@ -2226,6 +2302,9 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 49a
+Art. 49a Abs. 1
+Art. 50
 Art. 50
 Art. 51
 Art. 52 Abs. 2,
@@ -2238,8 +2317,12 @@ Art. 52 Abs. 2,
 d.
 Art. 55 Abs. 1
 Art. 55 Abs. 1
+Titel 6.6.
+Art. 57a
+Titel 6.7
 Art. 58 Abs. 1
 Art. 58 Abs. 1
+Art. 58a
 Art. 59
 Art. 60
 Art. 60 Abs. 1
@@ -2260,25 +2343,31 @@ Art. 66 Abs. 2
 Art. 67
 Titel 8.3.
 Titel 8.4.
-Art. 72
-Art. 72
-Titel 8.5.
-Art. 73
-Titel 8.6.
-Art. 74
 
+02.12.2004
+05.12.2018
+05.09.1996
 25.06.1999
 25.06.1999
 21.09.2000
 
+01.03.2005
+01.01.2019
+01.01.1997
 01.01.2001
 01.01.2001
 01.01.2001
 
+eingefügt
+geändert
+totalrevidiert
 aufgehoben
 aufgehoben
 geändert
 
+OGS 2004, 73
+OGS 2018, 42
+OGS 1997, 27
 OGS 1999, 88
 OGS 1999, 88
 OGS 2000, 59
@@ -2309,8 +2398,12 @@ OGS 2015, 30
 
 02.12.2004
 19.05.2016
+05.12.2018
+05.12.2018
+05.12.2018
 25.06.1999
 21.09.2000
+05.12.2018
 25.06.1999
 25.06.1999
 02.12.2004
@@ -2331,17 +2424,15 @@ OGS 2015, 30
 25.06.1999
 21.09.2000
 21.09.2000
-25.06.1999
-21.09.2000
-21.09.2000
-21.09.2000
-14.10.2005
-14.10.2005
 
 01.03.2005
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2001
 01.01.2001
+01.01.2019
 01.01.2001
 01.01.2001
 01.03.2005
@@ -2362,17 +2453,15 @@ OGS 2015, 30
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.2006
 
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -2393,17 +2482,15 @@ geändert
 totalrevidiert
 geändert
 geändert
-totalrevidiert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 OGS 2004, 73
 OGS 2016, 35
+OGS 2018, 42
+OGS 2018, 42
+OGS 2018, 42
 OGS 1999, 88
 OGS 2000, 59
+OGS 2018, 42
 OGS 1999, 88
 OGS 1999, 88
 OGS 2004, 73
@@ -2424,6 +2511,49 @@ OGS 1999, 88
 OGS 1999, 88
 OGS 2000, 59
 OGS 2000, 59
+
+30
+
+641.41
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 72
+Art. 72
+Titel 8.5.
+Art. 73
+Titel 8.6.
+Art. 74
+
+25.06.1999
+21.09.2000
+21.09.2000
+21.09.2000
+14.10.2005
+14.10.2005
+
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2006
+01.01.2006
+
+totalrevidiert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
 OGS 1999, 88
 OGS 2000, 59
 OGS 2000, 59
@@ -2431,4 +2561,4 @@ OGS 2000, 59
 OGS 2005, 92
 OGS 2005, 92
 
-29
+31
