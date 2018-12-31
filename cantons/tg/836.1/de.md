@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.1/versions/603/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.1/versions/1558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17874"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Familienzulagen
 
-vom 10.09.2008 (Stand 01.01.2013)
+vom 10.09.2008 (Stand 01.01.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -25,7 +25,7 @@ vom 10.09.2008 (Stand 01.01.2013)
 
 <sup>1</sup> Berufliche und zwischenberufliche Familienausgleichskassen werden anerkannt, wenn ihnen mindestens fünf Arbeitgeber angehören, welche insgesamt mindestens 1 000 Arbeitnehmerinnen oder Arbeitnehmer beschäftigen.
 
-<sup>2</sup> Das Departement für Inneres und Volkswirtschaft ist für die Anerkennung zuständig.
+<sup>2</sup> Das Departement für Finanzen und Soziales ist für die Anerkennung zuständig. \*
 
 ###### § 3 Widerruf der Anerkennung
 
@@ -105,9 +105,9 @@ vom 10.09.2008 (Stand 01.01.2013)
 
 ###### § 15 Finanzierung
 
-<sup>1</sup> Nichterwerbstätige haben einen Anteil von 20 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] übersteigen.
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von höchstens 50 Prozent ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] übersteigen. \*
 
-<sup>2</sup> Der Regierungsrat kann den Anteil der Beiträge der Nichterwerbstätigen reduzieren, wenn ein tieferer Ansatz ausreicht. \*
+<sup>2</sup> Der Regierungsrat legt den Beitragssatz fest. \*
 
 <sup>3</sup> Der Kanton trägt allfällige weitere Kosten. \*
 
@@ -132,11 +132,14 @@ ABl. 38/2008
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 10.09.2008 | 01.01.2009 | Erstfassung | ABl. 38/2008 |
+| § 2 Abs. 2 | 06.12.2017 | 01.01.2019 | geändert | 50/2017 |
 | § 5 Abs. 2, 2. | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
 | Titel 2. | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
 | § 11 | 29.06.2012 | 01.01.2013 | geändert | 36/2012 |
 | § 14a | 29.06.2011 | 01.07.2011 | eingefügt | 27/2011 |
+| § 15 Abs. 1 | 06.12.2017 | 01.01.2019 | geändert | 50/2017 |
 | § 15 Abs. 2 | 29.06.2011 | 01.07.2011 | geändert | 27/2011 |
+| § 15 Abs. 2 | 06.12.2017 | 01.01.2019 | geändert | 50/2017 |
 | § 15 Abs. 3 | 29.06.2011 | 01.07.2011 | geändert | 27/2011 |
 
 [^1]: SR 836.2
