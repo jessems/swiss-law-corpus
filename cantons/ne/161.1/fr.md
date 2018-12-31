@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.1"
 title: "Loi d'organisation judiciaire neuchâteloise"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/59985/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/59986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11353"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation judiciaire neuchâteloise (OJN)
 
 Etat au
 er
-1 janvier 2018
+1 janvier 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 29 et 83 de la Constitution de la République et Canton de
@@ -302,8 +302,13 @@ Art. 23 Le juge des mineurs est l'autorité d'instruction.
 peines et
 mesures
 
-Art. 24 Le juge des mineurs est compétent pour l'exécution des peines et des
-mesures.
+Art. 2414) 1Le juge des mineurs est compétent pour l'exécution des peines et
+des mesures.
+2
+
+Le juge des mineurs rend également les décisions judiciaires ultérieures qui
+incombent à une autorité judiciaire en vertu de la loi régissant la condition
+pénale des mineurs.
 
 Section 6: Tribunal de police
 Composition
@@ -313,7 +318,7 @@ Art. 25 Le Tribunal de police siège à juge unique.
 Compétences
 1. Générales
 
-Art. 2614) 1Le Tribunal de police connaît en première instance de toutes les
+Art. 2615) 1Le Tribunal de police connaît en première instance de toutes les
 infractions qui ne relèvent pas de la compétence d'autres autorités.
 2
 
@@ -322,12 +327,6 @@ Il connaît notamment:
 a) des contraventions;
 b) des crimes et des délits, à l'exception de ceux qui relèvent de la
 compétence exclusive du Tribunal criminel.
-3
-
-Il peut prononcer toutes les peines et mesures prévues par la loi, à l'exclusion
-d'une peine privative de liberté supérieure à deux ans, d'un internement au
-sens de l'article 64 du code pénal suisse, d'un traitement au sens de l'article
-
 11)
 
 er
@@ -341,11 +340,20 @@ er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 14)
 er
+Teneur selon L du 5 décembre 2018 (RSN 323.11; FO 2018 N° 50) avec effet au 1 janvier
+2019
+15)
+er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 4
 
 161.1
+3
+
+Il peut prononcer toutes les peines et mesures prévues par la loi, à l'exclusion
+d'une peine privative de liberté supérieure à deux ans, d'un internement au
+sens de l'article 64 du code pénal suisse, d'un traitement au sens de l'article
 59, alinéa 3, du code pénal suisse ou d'une privation de liberté de plus de deux
 ans lors de la révocation d'un sursis.
 4
@@ -358,7 +366,7 @@ mesures
 
 Art. 27 1Le Tribunal de police est compétent pour prendre toutes les
 décisions postérieures à l'entrée en force des jugements et des ordonnances
-pénales attribuées au juge par le code pénal suisse, du 21 décembre 193715),
+pénales attribuées au juge par le code pénal suisse, du 21 décembre 193716),
 et par d’autres lois.
 2
 
@@ -414,16 +422,15 @@ b) ordonner ou autoriser d'autres mesures de contrainte.
 2
 
 Il exerce les autres compétences qui lui sont attribuées par le code de
-procédure pénale suisse (CPP), du 5 octobre 200716), par les lois régissant la
+procédure pénale suisse (CPP), du 5 octobre 200717), par les lois régissant la
 condition pénale des mineurs et la procédure pénale applicable aux mineurs,
 et par d'autres lois.
 3
 
 Il exerce les compétences attribuées à l'autorité judiciaire par la législation sur
 les étrangers.
-
-15)
 16)
+17)
 
 RS 311.0
 RS 312.0
@@ -501,13 +508,10 @@ matière civile.
 
 Elle est l'autorité supérieure de surveillance ainsi que l'autorité d'appel et de
 recours au sens de la législation sur la poursuite pour dettes et la faillite.
-Instance cantonale Art. 41
+Instance cantonale Art. 41 1La Cour civile connaît en instance unique des actions directes et des
 unique
-
-1
-
-La Cour civile connaît en instance unique des actions directes et des
 litiges pour lesquels le CPC ou d'autres lois prévoient une juridiction cantonale
+
 unique.
 2
 
@@ -522,7 +526,6 @@ d'arbitrage.
 
 Elle est compétente pour recevoir la sentence arbitrale en dépôt et attester
 son caractère exécutoire.
-
 6
 
 161.1
@@ -537,7 +540,7 @@ et de l'adulte.
 
 Elle est l'instance de recours et la juridiction d'appel en matière de droit pénal
 des mineurs.
-Instance cantonale Art. 43a17) La Cour des mesures de protection de l'enfant et de l'adulte
+Instance cantonale Art. 43a18) La Cour des mesures de protection de l'enfant et de l'adulte
 unique
 connaît en instance unique des demandes en matière d'enlèvement
 
@@ -545,7 +548,7 @@ international d'enfants.
 Autorité de
 surveillance
 
-Art. 4418)
+Art. 4419)
 
 Section 4: Autorité de recours en matière pénale
 Instance de
@@ -593,8 +596,8 @@ Ressort
 
 Art. 49 Le ressort du ministère public s’étend au canton.
 
-17)
 18)
+19)
 
 er
 
@@ -685,7 +688,7 @@ CHAPITRE PREMIER
 Généralités
 Composition
 
-Art. 5719) Le personnel judiciaire est composé:
+Art. 5720) Le personnel judiciaire est composé:
 a)
 abis)
 b)
@@ -696,7 +699,7 @@ de greffières et de greffiers rédacteurs;
 de procureures et de procureurs assistants;
 de greffières et de greffiers ainsi que du personnel administratif.
 
-Art. 5820) 1La commission administrative des autorités judiciaires (ci-après: la
+Art. 5821) 1La commission administrative des autorités judiciaires (ci-après: la
 commission administrative) nomme le personnel judiciaire.
 2
 
@@ -706,18 +709,18 @@ assistant.
 Effectif et
 classification
 
-Art. 58a21) Sur proposition du secrétaire général et après consultation du
+Art. 58a22) Sur proposition du secrétaire général et après consultation du
 Conseil d'Etat, la commission administrative fixe l'effectif du personnel
 judiciaire et arrête la classification de chaque fonction.
 
 Statut
 
 Art. 59 Le personnel judiciaire est soumis à la loi sur le statut de la fonction
-publique (LSt), du 28 juin 199522) et à sa réglementation d'exécution.
+publique (LSt), du 28 juin 199523) et à sa réglementation d'exécution.
 
 Compétences
 
-Art. 59a23) 1La commission administrative est compétente pour rendre les
+Art. 59a24) 1La commission administrative est compétente pour rendre les
 décisions que la législation en matière de statut de la fonction publique attribue
 au Conseil d'Etat, au chef du département ou à l'autorité de nomination.
 2
@@ -730,7 +733,7 @@ compétence aux personnes responsables du greffe d'une autorité judiciaire.
 Les décisions de la commission administrative et du secrétaire général ou de
 ses délégataires peuvent faire l'objet d'un recours au Tribunal cantonal
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197924).
+du 27 juin 197925).
 4
 
 Dans l'exercice de leurs compétences, la commission administrative et le
@@ -738,34 +741,34 @@ secrétaire général ainsi que ses délégataires tiennent compte, de manière
 appropriée aux besoins des autorités judiciaires, de la politique menée par le
 Conseil d'Etat pour le personnel de l'administration cantonale.
 
-19)
+20)
 
 er
 
 Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
 er
 Teneur selon L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-21)
-er
-Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
 22)
-RSN 152.510
-23)
 er
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+23)
+RSN 152.510
 24)
+er
+Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+25)
 RSN 152.130
-20)
+21)
 
 9
 
 161.1
 CHAPITRE 2
 Greffières et greffiers rédacteurs, procureures et procureurs
-assistants25)
+assistants26)
 Assermentation
 
-Art. 6026) 1Lors de leur entrée en fonction, les greffières et les greffiers
+Art. 6027) 1Lors de leur entrée en fonction, les greffières et les greffiers
 rédacteurs prêtent serment devant le Conseil de la magistrature, les
 procureures et les procureurs assistants prêtent serment devant le Grand
 Conseil.
@@ -782,7 +785,7 @@ procureure ou procureur assistant lève la main et dit:
 "Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
 Tâches
 
-Art. 6127) 1Les greffières et les greffiers rédacteurs ainsi que les procureures
+Art. 6128) 1Les greffières et les greffiers rédacteurs ainsi que les procureures
 et les procureurs assistants participent à l'instruction et au jugement des
 affaires.
 2
@@ -818,27 +821,27 @@ Autonomie
 administrative et
 financière
 
-Art. 6328) 1Dans les limites de la présente loi, les autorités judiciaires sont
+Art. 6329) 1Dans les limites de la présente loi, les autorités judiciaires sont
 autonomes en matière administrative et financière.
 2
 
 Elles sont soumises aux procédures applicables aux entités de l'Etat,
 notamment en matière financière, de personnel, de locaux et informatique.
-25)
+26)
 
 er
 
 Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-27)
 er
 Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
 28)
+er
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+29)
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 er
 et L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-26)
+27)
 
 10
 
@@ -974,14 +977,14 @@ Grand Conseil
 Art. 74 La commission administrative établit chaque année à l'intention du
 Grand Conseil un rapport sur l'activité des autorités judiciaires.
 
-Budget et comptes Art. 74a29) Les règles applicables à l'administration dans le domaine de la
+Budget et comptes Art. 74a30) Les règles applicables à l'administration dans le domaine de la
 1. Principe
 gestion financière et de la procédure budgétaire valent par analogie pour les
 
 autorités judiciaires et leur administration, sous réserve de la présente loi.
 2. Généralités
 
-Art. 74b30) 1Les autorités judiciaires disposent pour leurs propres besoins et
+Art. 74b31) 1Les autorités judiciaires disposent pour leurs propres besoins et
 ceux de leur administration des ressources financières inscrites à leur budget.
 2
 
@@ -989,24 +992,24 @@ Les centres de charge des autorités judiciaires forment un chapitre du budget
 et des comptes de l'Etat.
 3. Elaboration
 
-Art. 7531) 1La commission administrative prépare, dans le cadre de celui de
+Art. 7532) 1La commission administrative prépare, dans le cadre de celui de
 l'Etat, le projet de budget des autorités judiciaires et de leur administration.
 2
 
 Elle présente, dans le cadre de ceux de l'Etat, les comptes des autorités
 judiciaires et de leur administration.
-29)
+30)
 
 er
 
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
 er
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-31)
+32)
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 er
 et L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-30)
+31)
 
 12
 
@@ -1022,7 +1025,7 @@ Abrogé.
 4. Sort des
 propositions
 
-Art. 75a32) 1Le projet de budget et les comptes des autorités judiciaires et de
+Art. 75a33) 1Le projet de budget et les comptes des autorités judiciaires et de
 leur administration sont incorporés sans modification au budget et aux
 comptes de l'Etat.
 2
@@ -1036,7 +1039,7 @@ secrétaire général, défend le budget et présente les comptes des autorités
 judiciaires et de leur administration devant le Grand Conseil.
 5. Amendements
 
-Art. 75b33) 1La commission des finances du Grand Conseil peut proposer au
+Art. 75b34) 1La commission des finances du Grand Conseil peut proposer au
 Grand Conseil des amendements au projet de budget.
 2
 
@@ -1045,7 +1048,7 @@ Conseil d'Etat qu'à l'attention de la commission des finances.
 6. Dépassement
 de crédits
 
-Art. 75c34) 1La commission administrative peut autoriser un dépassement de
+Art. 75c35) 1La commission administrative peut autoriser un dépassement de
 crédit jusqu'à un montant de 330.000 francs par rubrique budgétaire
 concernée. Les dépassements de crédits sont dans toute la mesure du
 possible compensés.
@@ -1074,7 +1077,7 @@ dépassement de crédit en même temps qu'elle présente les comptes des
 autorités judiciaires et de leur administration.
 7. Crédits supplémentaires
 
-Art. 75d35) 1Si un crédit budgétaire se révèle insuffisant et que la commission
+Art. 75d36) 1Si un crédit budgétaire se révèle insuffisant et que la commission
 administrative n'est pas compétente pour autoriser son dépassement, elle
 adresse une demande de crédit supplémentaire au Grand Conseil.
 2
@@ -1083,21 +1086,21 @@ Le rapport à l'appui de la demande de crédit supplémentaire est traité par l
 Grand Conseil et ses organes comme un rapport du Conseil d'Etat,
 conformément à la législation en matière d'organisation du Grand Conseil.
 
-32)
+33)
 
 er
 
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-er
-Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-34)
 er
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
 35)
+er
+Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+36)
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) et (FO 2015 N° 15) avec effet rétroactif au
 er
 1 janvier 2015
-33)
+34)
 
 13
 
@@ -1110,7 +1113,7 @@ sommes nécessaires à disposition des autorités judiciaires ou de leur
 administration à première réquisition de la commission administrative.
 8. Crédits urgents
 
-Art. 75e36) 1La commission administrative peut, avant même l'octroi du crédit,
+Art. 75e37) 1La commission administrative peut, avant même l'octroi du crédit,
 engager une dépense urgente et imprévisible qui dépasse ses compétences
 financières moyennant l'accord préalable de la commission des finances du
 Grand Conseil.
@@ -1128,7 +1131,7 @@ gestion et la
 commission des
 finances
 
-Art. 7637) 1Le président de la commission administrative, accompagné au
+Art. 7638) 1Le président de la commission administrative, accompagné au
 besoin du secrétaire général, peut participer aux séances de la commission de
 gestion et aux séances de la commission des finances du Grand Conseil,
 lorsque celle-ci traite des affaires de la justice.
@@ -1150,7 +1153,7 @@ Le secrétaire général est nommé par la commission administrative.
 2
 
 Il est soumis à la loi sur le statut de la fonction publique (LSt), du 28 juin
-199538) et à sa réglementation d'exécution.
+199539) et à sa réglementation d'exécution.
 Compétences
 
 Art. 78 1Le secrétaire général dirige l’administration des autorités judiciaires
@@ -1169,7 +1172,7 @@ Il gère les finances des autorités judiciaires.
 
 Autorité centrale
 
-Art. 78a39) Le secrétariat général des autorités judiciaires assume les tâches
+Art. 78a40) Le secrétariat général des autorités judiciaires assume les tâches
 d'exécution des conventions internationales d'entraide en matière de
 procédure ("Autorité centrale"), sauf disposition contraire de la législation
 cantonale.
@@ -1179,18 +1182,18 @@ Voix consultative
 Art. 79 Le secrétaire général participe aux séances de la commission
 administrative avec voix consultative.
 
-36)
+37)
 
 er
 
 Introduit par L du 21 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-38)
-RSN 152.510
 39)
+RSN 152.510
+40)
 er
 Introduit par L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-37)
+38)
 
 14
 
@@ -1200,7 +1203,7 @@ Conférence judiciaire
 Conférence
 judiciaire
 
-Art. 8040) 1Les membres de la magistrature de l'ordre judiciaire, à l'exception
+Art. 8041) 1Les membres de la magistrature de l'ordre judiciaire, à l'exception
 des suppléants extraordinaires, se réunissent en conférence judiciaire pour:
 a) délibérer de toute question intéressant l’ensemble des autorités judiciaires;
 b) désigner leurs représentants au Conseil de la magistrature.
@@ -1248,7 +1251,7 @@ judiciaire
 Art. 85 L'ancienne organisation judiciaire subsiste dans la mesure nécessaire
 à l'application du droit fédéral.
 
-Bénéfice d'élection Art. 8641) 1Les membres de la magistrature de l'ordre judiciaire en place à
+Bénéfice d'élection Art. 8642) 1Les membres de la magistrature de l'ordre judiciaire en place à
 et traitement
 l'entrée en vigueur de la présente loi gardent le bénéfice de leur élection en
 
@@ -1257,8 +1260,8 @@ tant que magistrates ou magistrats et de leur traitement.
 
 Abrogé.
 
-40)
 41)
+42)
 
 er
 
@@ -1296,7 +1299,7 @@ Art. 89 Les juges d'instruction sont affectés au ministère public.
 4. de la présidente Art. 90 La présidente du Tribunal fiscal est affectée au Tribunal cantonal.
 du Tribunal
 fiscal
-5. des assesseurs Art. 90a42) Les assesseurs sont rattachés au Tribunal d'instance et exercent
+5. des assesseurs Art. 90a43) Les assesseurs sont rattachés au Tribunal d'instance et exercent
 de l'autorité
 la fonction d'assesseur de l'autorité de protection de l'enfant et de l'adulte.
 tutélaire
@@ -1351,7 +1354,7 @@ Elle est chargée notamment:
 a) de fournir l'appui nécessaire au Conseil de la magistrature dans
 l'organisation de la mobilité et du temps partiel dans le cadre de l'élection
 des nouveaux membres de la magistrature de l'ordre judiciaire;
-42)
+43)
 
 16
 
@@ -1396,23 +1399,23 @@ Secrétaire général
 Art. 98 La commission administrative provisoire nomme le secrétaire général,
 qui entre en fonction dès le 1er octobre 2010.
 
-CHAPITRE 2A43)
+CHAPITRE 2A44)
 Juridictions de première instance
 Tribunaux
 régionaux
 
-Art. 98a44) Tant que la loi spéciale prévue à l'article 8, alinéa 1, de la présente
+Art. 98a45) Tant que la loi spéciale prévue à l'article 8, alinéa 1, de la présente
 loi n'est pas entrée en vigueur, il subsiste deux juridictions de première
 instance distinctes, l'une pour les régions électorales du Littoral et du Val-deTravers et l'autre pour les régions électorales des Montagnes et du Val-deRuz, au sens de l'article 44a de la loi sur les droits politiques (LDP), du 17
-octobre 198445).
+octobre 198446).
 
 Siège et dotation
 
-Art. 98b46) 1Le Tribunal régional du Littoral et du Val-de-Travers a son siège à
+Art. 98b47) 1Le Tribunal régional du Littoral et du Val-de-Travers a son siège à
 Neuchâtel. Il comprend deux sites, l'un à Neuchâtel, l'autre à Boudry et est
 doté globalement de douze postes de juges.
 
-43)
+44)
 
 er
 
@@ -1421,12 +1424,12 @@ er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et modifié
 er
 par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1 janvier 2018
-45)
-RSN 141
 46)
+RSN 141
+47)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-44)
+45)
 
 17
 
@@ -1445,7 +1448,7 @@ Rapports entre les
 sites d'une même
 juridiction
 
-Art. 98c47) 1Une action adressée à l'un des sites d'une juridiction peut être
+Art. 98c48) 1Une action adressée à l'un des sites d'une juridiction peut être
 transmise d'office et sans indication de motifs à un autre site.
 2
 
@@ -1458,7 +1461,7 @@ parties répondent d'éventuels désagréments dus à leur inadvertance.
 Répartition du
 travail
 
-Art. 98d48) 1Chaque tribunal régional veille à ce que la charge de travail soit
+Art. 98d49) 1Chaque tribunal régional veille à ce que la charge de travail soit
 équitablement répartie entre tous ses sites.
 2
 
@@ -1468,7 +1471,7 @@ commission administrative des autorités judiciaires peut édicter des directive
 Renvoi à d'autres
 dispositions
 
-Art. 98e49) 1Pour le surplus, les dispositions prévues pour le Tribunal
+Art. 98e50) 1Pour le surplus, les dispositions prévues pour le Tribunal
 d'instance s'appliquent aux tribunaux régionaux.
 2
 
@@ -1491,36 +1494,36 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197950);
+a) loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197951);
 b) loi sur la nomination et la juridiction des prud'hommes (LJPH), du 23 mai
-195151);
+195152);
 c) loi portant révision de la loi sur la nomination et la juridiction des
-prud'hommes, du 21 décembre 195952);
+prud'hommes, du 21 décembre 195953);
 
-47)
+48)
 
 er
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+50)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 49)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-48)
 
-50)
+51)
 
 RLN VII 342
 RLN II 289
-52)
+53)
 RLN II 816
-51)
+52)
 
 18
 
 161.1
-d) loi concernant le tarif des frais de justice, du 8 mars 192653).
+d) loi concernant le tarif des frais de justice, du 8 mars 192654).
 Rapport
 
 Art. 101 1La commission administrative des autorités judiciaires établit à
@@ -1541,11 +1544,11 @@ Le rapport contient des conclusions et, le cas échéant, des propositions.
 Il porte sur une période de deux ans échéant le 31 décembre 2012. Il est
 remis au Grand Conseil jusqu’au 30 juin 2013.
 
-Entrée en vigueur: 1er janvier 201154).
+Entrée en vigueur: 1er janvier 201155).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-53)
 54)
+55)
 
 RLN I 574
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
