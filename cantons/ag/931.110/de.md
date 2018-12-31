@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.110"
 title: "Dekret zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2003-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.110/versions/1397/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.110/versions/2681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Waldgesetz des Kantons Aargau
 
 (Walddekret, AWaD)
 
-Vom 03.11.1998 (Stand 01.01.2003)
+Vom 03.11.1998 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -46,7 +46,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann für die Anrechnung der Kosten Pauschalansätze festlegen.
 
-<sup>3</sup> Das Finanzdepartement[^2] schliesst die entsprechenden Vereinbarungen ab. Es berücksichtigt dabei fachliche Kriterien und kantonale Konzepte. Vereinbarungen über langfristigen Nutzungsverzicht werden in der Regel auf 50 Jahre, diejenigen über Pflegemassnahmen auf 1 bis 15 Jahre abgeschlossen.
+<sup>3</sup> Das zuständige Departement schliesst die entsprechenden Vereinbarungen ab. Es berücksichtigt dabei fachliche Kriterien und kantonale Konzepte. Vereinbarungen über langfristigen Nutzungsverzicht werden in der Regel auf 50 Jahre, diejenigen über Pflegemassnahmen auf 1 bis 15 Jahre abgeschlossen. \*
 
 ###### § 3 Beiträge an die Verhütung und Behebung von Waldschäden
 
@@ -58,10 +58,14 @@ beschliesst:
 
 ###### § 4 Beiträge an die Leistungen der Forstreviere
 
-<sup>1</sup> Die Beiträge an die Aufwendungen für Aufsichts-, Vollzugs- und Kontrollaufgaben der Revierförsterinnen und Revierförster werden jährlich ausgerichtet und betragen
+<sup>1</sup> Die Beiträge an die Aufwendungen für Aufsichts-, Vollzugs- und Kontrollaufgaben der Revierförsterinnen und Revierförster werden jährlich ausgerichtet und berechnen sich wie folgt: \*
 
-- a) 10 Franken pro Hektare für Waldungen, die gemäss § 27 AWaG zwingend zu einem von einer Försterin oder einem Förster geleiteten Betrieb gehören;
-- b) 15 Franken pro Hektare für die übrigen Waldungen.
+- a) \* für Aufsichts- und Vollzugsaufgaben gemäss den §§ 4–7, 10–15 und 22 AWaG Fr. 20.– pro Hektare für Waldungen, die gemäss § 27 AWaG zwingend zu einem von einer Revierförsterin oder einem Revierförster geleiteten Betrieb gehören, Fr. 25.– pro Hektare für die übrigen Waldungen,
+- b) \* für die Überwachung der Holznutzung gemäss den §§ 17–19 AWaG Fr. 1.50 pro Festmeter Hiebsatz gemäss rechtsgültigem Betriebsplan für die Waldflächen, die gemäss § 27 AWaG zwingend zu einem von einer Revierförsterin oder einem Revierförster geleiteten Betrieb gehören,
+- c) \* für die Privatwaldbetreuung gemäss den §§ 17 und 23 AWaG Fr. 22.– pro Waldeigentümerin oder -eigentümer im kleinflächigen Waldeigentum,
+- d) \* für die Öffentlichkeitsarbeit gemäss § 23 AWaG Fr. 2.– pro Einwohnerin und Einwohner in Gemeinden, in denen die Revierförsterin oder der Revierförster für die Betreuung des kleinflächigen Waldeigentums gewählt ist, maximal Fr. 10'000.– pro Forstrevier.
+
+<sup>1<sup>bis</sup></sup> Nehmen die Revierförsterinnen und Revierförster ihre Aufgaben nicht oder nur ungenügend wahr, können die Beiträge gestrichen werden. \*
 
 <sup>2</sup> Der Regierungsrat kann die Beiträge der Teuerung anpassen.
 
@@ -79,7 +83,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-<sup>3</sup> § 14a des Dekrets über den Natur- und Landschaftsschutz vom 26. Februar 1985[^3] wird aufgehoben.
+<sup>3</sup> § 14a des Dekrets über den Natur- und Landschaftsschutz vom 26. Februar 1985[^2] wird aufgehoben.
 
 Aarau, 3. November 1998
 
@@ -91,7 +95,7 @@ Staatsschreiber
 
 i.V. Meier
 
-*Inkrafttreten: 1. März 1999*[^4]
+*Inkrafttreten: 1. März 1999*[^3]
 
 1999 S. 16
 
@@ -102,6 +106,13 @@ i.V. Meier
 | 03.11.1998 | 01.03.1999 | Erlass | Erstfassung | 1999 S. 16 |
 | 02.07.2002 | 01.01.2003 | Ingress | geändert | 2002 S. 398 |
 | 02.07.2002 | 01.01.2003 | § 6 | aufgehoben | 2002 S. 398 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 3 | geändert | 2018/7-21 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | 2018/7-21 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1, lit. a) | geändert | 2018/7-21 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1, lit. b) | geändert | 2018/7-21 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1, lit. c) | eingefügt | 2018/7-21 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1, lit. d) | eingefügt | 2018/7-21 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1<sup>bis</sup> | eingefügt | 2018/7-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -109,9 +120,15 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 03.11.1998 | 01.03.1999 | Erstfassung | 1999 S. 16 |
 | Ingress | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 398 |
+| § 2 Abs. 3 | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
+| § 4 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
+| § 4 Abs. 1, lit. a) | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
+| § 4 Abs. 1, lit. b) | 20.11.2018 | 01.01.2019 | geändert | 2018/7-21 |
+| § 4 Abs. 1, lit. c) | 20.11.2018 | 01.01.2019 | eingefügt | 2018/7-21 |
+| § 4 Abs. 1, lit. d) | 20.11.2018 | 01.01.2019 | eingefügt | 2018/7-21 |
+| § 4 Abs. 1<sup>bis</sup> | 20.11.2018 | 01.01.2019 | eingefügt | 2018/7-21 |
 | § 6 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 398 |
 
 [^1]: SAR 931.100
-[^2]: Heute: Departement Bau, Verkehr und Umwelt
-[^3]: AGS Bd. 11 S. 457; Bd. 12 S. 643; Bd. 13 S. 268; Bd. 14 S. 698; 1996 S. 62 (SAR 785.110)
-[^4]: RRB vom 16. Dezember 1998 (AGS 1999 S. 18).
+[^2]: AGS Bd. 11 S. 457; Bd. 12 S. 643; Bd. 13 S. 268; Bd. 14 S. 698; 1996 S. 62 (SAR 785.110)
+[^3]: RRB vom 16. Dezember 1998 (AGS 1999 S. 18).
