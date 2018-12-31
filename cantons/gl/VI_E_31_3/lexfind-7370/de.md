@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/31/3"
 title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/3/versions/1850/show_as_json"
+version: "2019-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/3/versions/2052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7370"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI E/31/3
 
 Verordnung über den Vollzug der Fischereigesetzgebung
 
-Vom 25.11.2014 (Stand 01.01.2016)
+Vom 25.11.2014 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -60,9 +60,11 @@ verordnet:
 
 ###### Art. 5 Eisfischen
 
-<sup>1</sup> Das Eisfischen ist nur auf dem vorderen, am Ufer von der SN-Enegie AG markierten Teil des Stausees Garichte zwischen dem 15. Januar und dem 28. (29.) Februar gestattet.
+<sup>1</sup> Das Eisfischen ist nur auf dem Stausee Garichti und dem Oberblegisee zwischen dem 15. Januar und dem 28. (29.) Februar gestattet. \*
 
-<sup>2</sup> Das Betreten der Eisfläche erfolgt immer auf eigene Gefahr. Die SN-Energie AG als Seebewirtschafterin kann das Betreten der Eisfläche und somit auch die Eisfischerei einschränken oder verbieten.
+<sup>2</sup> Das Betreten der Eisfläche erfolgt immer auf eigene Gefahr. \*
+
+<sup>3</sup> Im Stausee Garichti kann die SN-Energie AG als Seebewirtschafterin das Betreten der Eisfläche und somit auch die Eisfischerei einschränken oder verbieten. \*
 
 ## 2.2. Fanggerätschaften
 
@@ -80,17 +82,21 @@ verordnet:
 
 <sup>4</sup> Bei Verwendung von natürlichen Ködern oder von Lebensmitteln darf nur ein Einfachhaken ohne Widerhaken pro Anbissstelle verwendet werden, ausgenommen bei Verwendung von toten Köderfischen für die Schleppangelfischerei nach Artikel 8 Absätze 1 und 2.
 
+<sup>5</sup> Schuhe mit Filzsohlen sind zur Ausübung der Fischerei verboten. \*
+
 ###### Art. 7 Hegenenfischerei
 
 <sup>1</sup> Die Hegenenfischerei ist nur in stehenden Gewässern mit einfachen Angeln ohne Widerhaken an den Seitenschnüren gestattet. Nur im Klöntalersee ist die Hegenenfischerei auch vom Boot aus und mit Widerhaken erlaubt.
 
 ###### Art. 8 Schleppangelfischerei auf dem Klöntalersee
 
-<sup>1</sup> Bei der Schleppangelfischerei (Fischen vom fahrenden Boot aus) mit dem Zusatzpatent «Motorkraft» sind je Boot insgesamt höchstens fünf Anbissstellen mit einfachen Angelhaken mit oder ohne Widerhaken oder mehrendigen Angelhaken mit oder ohne Widerhaken erlaubt.
+<sup>1</sup> Bei der Schleppangelfischerei (Fischen vom fahrenden Boot aus) sind je Inhaber des Zusatzpatentes «Schleppangelfischerei» insgesamt höchstens fünf Anbissstellen mit einfachen Angelhaken mit oder ohne Widerhaken oder mehrendigen Angelhaken mit oder ohne Widerhaken erlaubt. \*
 
-<sup>2</sup> Bei der Schleppangelfischerei ohne das Zusatzpatent «Motorkraft» sind höchstens zwei Anbissstellen mit einfachem oder mehrendigen Angelhaken ohne Widerhaken erlaubt.
+<sup>2</sup> Bei der Schleppangelfischerei ohne das Zusatzpatent «Schleppangelfischerei» sind höchstens zwei Anbissstellen mit einfachem oder mehrendigem Angelhaken ohne Widerhaken erlaubt. \*
 
 <sup>3</sup> Bei der Schleppangelfischerei ist das Boot mit einem weissen Ball zu kennzeichnen. Der Ball muss einen Durchmesser von mindestens 30 cm aufweisen und von allen Seiten her sichtbar sein.
+
+<sup>4</sup> Bei der Schleppangelfischerei darf bei der Verwendung eines einseitigen Auslegers dessen seitlicher Abstand zum Boot maximal 25 Meter betragen. Bei der Verwendung von beidseitigen Auslegern dürfen diese maximal 25 Meter auseinander liegen \*
 
 ###### Art. 9 Weitere Bestimmungen
 
@@ -110,7 +116,7 @@ verordnet:
 
 <sup>1</sup> Der Köderfischfang ist nur unter Wahrung der Schutzbestimmungen (Art. 12 bis 18) gestattet.
 
-<sup>2</sup> Der Köderfischfang ist nur in stehenden Gewässern gestattet. Zum Fang darf auch eine Köderflasche verwendet werden.
+<sup>2</sup> Der Köderfischfang ist nur in stehenden Gewässern gestattet. Zum Fang darf auch eine Köderflasche oder Köderreuse verwendet werden. In den Tankgräben (Näfels) sind Köderflaschen und Köderreusen verboten. \*
 
 <sup>3</sup> Der Köderfischfang von Groppen ist auch in Fliessgewässern mit einem Köderfeumer gestattet.
 
@@ -131,8 +137,8 @@ verordnet:
 <sup>1</sup> In nachstehenden Gewässern sind die Ausübung jeglicher Fischerei und des Köderfischfangs während des ganzen Jahres verboten:
 
 - a. im Mettlenseeli in Netstal, inklusive beider Ausläufe bis zur nördlichen Grenze des Mettlengutes und Fohrenbach (Gebiet der kantonalen Fischbrutanstalt);
-- b. im Quellbach in Oberurnen, vom Ursprung bis zur Verbotstafel;
-- c. im Rosenbordgraben in Niederurnen, vom Ursprung bis zur Einmündung in die Rauti;
+- b. \* …
+- c. \* im Rosenbordgraben in Niederurnen, vom Ursprung bis nach seiner Unterquerung der Fronalpstrasse;
 - d. im Allmeindbach in Leuggelbach, vom sogenannten Ruebstein bis zur Einmündung in den Vorbach;
 - e. im Holensteinweiher in Glarus;
 - f. in künstlichen Fischaufstiegs- und Fischabstiegshilfen (z.B. Fischtreppen, Umgehungsgerinne u.ä.).
@@ -159,11 +165,11 @@ verordnet:
 
 <sup>1</sup> Es gelten unter Beachtung örtlicher oder zeitlicher Einschränkungen folgende Fangzeiten:
 
-- a. 15. Januar bis 28. (29.) Februar: Stausee Garichte (Eisfischen);
+- a. \* 15. Januar bis 28. (29.) Februar: Stausee Garichti, Oberblegisee;
 - b. 1. April bis 30. September: in allen unter Buchstaben c–f nicht aufgeführten Gewässern und Gewässerabschnitten;
 - c. 1. April bis 31. Dezember: Klöntalersee;
 - d. 1. Mai bis 30. September: alle Bergseen inklusive allen Zuflüssen, Meerenbach, Mürtschenbach, Sulzbach, Brändenbach (Schwändital), Klön (mit allen Zuflüssen), Niedernbach, Stauweiher des EW Schwanden, Auernbach, Übelbach, Mühlebach (Engi), Krauchbach, Fätschbach (ohne Staubecken Urnerboden), Brummbach und Sandbach mit Zuflüssen;
-- e. 1. Mai bis 31. Dezember: Obersee, Oberblegisee und Talalpsee;
+- e. \* 1. Mai bis 31. Dezember: Obersee, Talalpsee;
 - f. 15. Mai bis 30. September: Rauti, ab dem Wasserkraftwerk der Spinnerei Oberurnen bis oberhalb der Brücke der Espenstrasse in Niederurnen (letzte Autobrücke vor dem Jenny-Weiher).
 
 ###### Art. 16 Schonzeiten
@@ -225,12 +231,36 @@ SBE 2015 01/08
 |---|---|---|---|---|
 | 25.11.2014 | 28.01.2015 | Erlass | Erstfassung | SBE 2015 01/08 |
 | 22.12.2015 | 01.01.2016 | Art. 19 Abs. 6 | geändert | SBE 2015 59 |
+| 23.10.2018 | 01.01.2019 | Art. 5 Abs. 1 | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 5 Abs. 2 | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 5 Abs. 3 | eingefügt | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 6 Abs. 5 | eingefügt | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 8 Abs. 2 | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 8 Abs. 4 | eingefügt | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 11 Abs. 2 | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 13 Abs. 1, b. | aufgehoben | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 13 Abs. 1, c. | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 15 Abs. 1, a. | geändert | SBE 2018 34 |
+| 23.10.2018 | 01.01.2019 | Art. 15 Abs. 1, e. | geändert | SBE 2018 34 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 28.01.2015 | Erstfassung | SBE 2015 01/08 |
+| Art. 5 Abs. 1 | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 5 Abs. 2 | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 5 Abs. 3 | 23.10.2018 | 01.01.2019 | eingefügt | SBE 2018 34 |
+| Art. 6 Abs. 5 | 23.10.2018 | 01.01.2019 | eingefügt | SBE 2018 34 |
+| Art. 8 Abs. 1 | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 8 Abs. 2 | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 8 Abs. 4 | 23.10.2018 | 01.01.2019 | eingefügt | SBE 2018 34 |
+| Art. 11 Abs. 2 | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 13 Abs. 1, b. | 23.10.2018 | 01.01.2019 | aufgehoben | SBE 2018 34 |
+| Art. 13 Abs. 1, c. | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 15 Abs. 1, a. | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
+| Art. 15 Abs. 1, e. | 23.10.2018 | 01.01.2019 | geändert | SBE 2018 34 |
 | Art. 19 Abs. 6 | 22.12.2015 | 01.01.2016 | geändert | SBE 2015 59 |
 
 [^1]: GS VI E/31/1
