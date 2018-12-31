@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50261/rm"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/50262/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -1286,9 +1286,9 @@ Publicaziun en la CUL
 170.100-A1
 
 Agiunta 1: Art. 1 al. 2
-(versiun dal 1. da schaner 2018)
+(versiun dal 1. da schaner 2019)
 
-Las vischnancas èn attribuidas als circuls electorals sco suonda 1:
+Las vischnancas èn attribuidas als circuls electorals sco suonda1:
 Circul electoral
 Alvaschagn
 Avras
@@ -1374,7 +1374,7 @@ Val Müstair
 
 Samignun, Valsot
 Domat, Panaduz, Razén
-Nufenen, Spleia, Sufers, Valragn
+Sufers, Valragn
 Cama, Grono, Roveredo, San Vittore
 Breil
 Val Stussavgia
