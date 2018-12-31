@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.100"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht im Kanton Schaffhausen"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/74308/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/74311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14709"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Mitwirkung der Bevölkerung.
 Amtsblatt 1998, S. 1579.
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2019
 
 1
 
@@ -70,9 +70,6 @@ B.
 
 I. Richtplanung
 
-II. Zone für
-Abfallanlagen
-
 2
 
 Kantonale Planung
@@ -81,25 +78,22 @@ Art. 4
 1 Der Regierungsrat erstellt die erforderlichen Grundlagen für die
 Richtplanung. Dabei arbeitet er mit den Gemeinden, den Nachbarkantonen, dem benachbarten Ausland sowie weiteren Trägern
 raumwirksamer Aufgaben zusammen.
-2 Der Regierungsrat erlässt, nach Anhörung der betroffenen Verwaltungsstellen, der Gemeinden und der anderen Träger raumwirksamer Aufgaben, den kantonalen Richtplan. Dieser Bedarf der
+1bis Die Mindestinhalte des Richtplanes bestimmen sich nach Bundesrecht. Im Richtplan wird insbesondere die Siedlungsfläche im
+Rahmen der bundesrechtlichen Vorgaben nach Rücksprache mit
+den Gemeinden festgelegt. 22)
+1ter Der Regierungsrat setzt den Gemeinden eine angemessene
+Frist zur Anpassung von Nutzungsplänen. Kommt eine Gemeinde
+ihrer Pflicht zur Änderung von Nutzungsplänen nicht nach, so erarbeitet der Regierungsrat ersatzweise auf deren Kosten die notwendigen Pläne und legt sie öffentlich auf. Gegen vom Regierungsrat ersatzweise angeordnete Änderungen von Nutzungsplänen kann Verwaltungsgerichtsbeschwerde an das Obergericht erhoben werden. Im Übrigen gelten sinngemäss die Vorschriften
+über das Verfahren bei der kommunalen Nutzungsplanung. 22)
+2
+Der Regierungsrat erlässt, nach Anhörung der betroffenen Verwaltungsstellen, der Gemeinden und der anderen Träger raumwirksamer Aufgaben, den kantonalen Richtplan. Dieser Bedarf der
 Genehmigung des Kantonsrates 7) .
-3
-Der Regierungsrat kann kleine Änderungen des Richtplanes in
+3 Der Regierungsrat kann kleine Änderungen des Richtplanes in
 eigener Kompetenz vornehmen. Sie sind dem Kantonsrat 7) und
 den betreffenden Gemeinden zur Kenntnis zu bringen.
-4
-Standorte von verkehrsintensiven Einrichtungen sind im Richtplan
+4 Standorte von verkehrsintensiven Einrichtungen sind im Richtplan
 zu bezeichnen. Als verkehrsintensive Einrichtungen gelten Bauten
 und Anlagen, bei denen wegen ihrer Grösse oder Bedeutung zu
-erwarten ist, dass sie erhebliche Auswirkungen auf die Siedlungs-,
-Verkehrs- oder Versorgungsstrukturen haben oder erhebliche
-Umweltbelastungen mit sich bringen. 16)
-Art. 5
-Der Regierungsrat bestimmt im Rahmen der Abfallplanung die
-Standorte der erforderlichen Deponien und anderen Entsorgungsanlagen in Übereinstimmung mit dem kantonalen Richtplan. Für
-die vorgesehenen Abfallanlagen kann das Baudepartement in Zusammenarbeit mit der Anlagenbetreiberin oder dem Anlagenbetreiber Nutzungszonen erlassen. Es sind nur Bauten und Anlagen
-zulässig, die dem Betrieb der Abfallanlagen dienen.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -107,8 +101,16 @@ Baugesetz
 
 700.100
 
-2
-Das Baudepartement erlässt die erforderlichen Nutzungsvorschriften. Diese regeln insbesondere Zweck, Lage, Grösse, Erschliessung und Gestaltung der Bauten und Anlagen. Im Rahmen
+erwarten ist, dass sie erhebliche Auswirkungen auf die Siedlungs-,
+Verkehrs- oder Versorgungsstrukturen haben oder erhebliche
+Umweltbelastungen mit sich bringen. 16)
+Art. 5
+Der Regierungsrat bestimmt im Rahmen der Abfallplanung die II. Zone für
+Abfallanlagen
+Standorte der erforderlichen Deponien und anderen Entsorgungsanlagen in Übereinstimmung mit dem kantonalen Richtplan. Für
+die vorgesehenen Abfallanlagen kann das Baudepartement in Zusammenarbeit mit der Anlagenbetreiberin oder dem Anlagenbetreiber Nutzungszonen erlassen. Es sind nur Bauten und Anlagen
+zulässig, die dem Betrieb der Abfallanlagen dienen.
+2 Das Baudepartement erlässt die erforderlichen Nutzungsvorschriften. Diese regeln insbesondere Zweck, Lage, Grösse, Erschliessung und Gestaltung der Bauten und Anlagen. Im Rahmen
 eines Gesamtkonzeptes enthalten die Nutzungsvorschriften zudem
 Angaben über den Betrieb der Abfallanlagen, die allfällige Wiederherstellung und Nachnutzung des Geländes sowie weitere, für die
 Beurteilung der Umweltverträglichkeit erforderliche Informationen.
@@ -119,6 +121,7 @@ Die Planfestsetzung kann mit der Erteilung einer Baubewilligung
 verbunden werden, sofern dabei die Vorschriften des Bewilligungsverfahrens eingehalten werden.
 4 Mit der Genehmigung der Zone für Abfallanlagen durch den Regierungsrat sind die kommunalen Bauvorschriften und Planungen
 für das betreffende Gebiet aufgehoben.
+1
 
 C.
 
@@ -127,26 +130,30 @@ Vorschriften und Planungen der Gemeinden
 Art. 6
 1 Die Gemeinden ordnen die Nutzung ihres Gebietes im Rahmen I. Nutzungsder übergeordneten Vorschriften und Planungsgrundsätze durch planung
 den Erlass von Bauordnungen, Zonenplänen, Baulinien-, Quartierund Landumlegungsplänen.
-2 Die Bauordnungen und Zonenpläne der Gemeinden bedürfen zu
+2
+Die Bauordnungen und Zonenpläne der Gemeinden bedürfen zu
 ihrer Verbindlichkeit der Genehmigung des Regierungsrates, dem
 volle Überprüfungsbefugnis zukommt. Sie sind vor dem Beschluss
 durch die Gemeinde dem Baudepartement zur Vorprüfung einzureichen.
-Art. 7
-1 Unter Vorbehalt der Baubegriffe und Messweisen gemäss An- II. Bauordnung
-hang zum Baugesetz und soweit es ein überwiegendes öffentliches Interesse erfordert, können die Gemeinden in den Bauordnungen Vorschriften aufstellen über: 14)
-1. die Information und Mitwirkung der Bevölkerung bei kommunalen Planungsvorhaben;
-2. Richtpläne des Gemeinderates über die angestrebte Siedlungs- und Landschaftsentwicklung;
-3. die Gesamthöhen und Geschosszahlen sowie die Gebäudelängen und Gebäudebreiten; 14)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2019
 
 3
 
 700.100
 
+II. Bauordnung
+
+4
+
 Baugesetz
+Art. 7
+Unter Vorbehalt der Baubegriffe und Messweisen gemäss Anhang zum Baugesetz und soweit es ein überwiegendes öffentliches Interesse erfordert, können die Gemeinden in den Bauordnungen Vorschriften aufstellen über: 14)
+1. die Information und Mitwirkung der Bevölkerung bei kommunalen Planungsvorhaben;
+2. Richtpläne des Gemeinderates über die angestrebte Siedlungs- und Landschaftsentwicklung;
+3. die Gesamthöhen und Geschosszahlen sowie die Gebäudelängen und Gebäudebreiten; 14)
 4. die Abstände zu anderen Gebäuden sowie zu den Grenzen privaten Grundeigentums;
 5. die Höchst- und Mindestausnützung des Baugrundes, die Stellung der Bauten sowie Grundstücksparzellierungen und Nutzungsübertragungen innerhalb der Bauzonen, wobei bei der
 Berechnung der Ausnützungsziffern die Wandquerschnitte der
@@ -168,15 +175,7 @@ in ausreichendem Masse bereitgestellt werden können oder
 dürfen (Art. 36) - zum Einkauf in öffentliche und private Parkierungsanlagen oder zur Leistung einer zweckgebundenen Ablösungszahlung;
 13. die Anlegung oder Beibehaltung geeigneter Kinderspielplätze,
 die Errichtung von grösseren Gemeinschaftsanlagen oder den
-Einkauf in bereits bestehende oder künftige öffentliche Kinderspielplätze;
-14. die Anlegung von Abstellplätzen für Abfuhrgut und Kehrichtbehälter auf privatem Grund;
-15. die Sicherung angemessener Wohnflächenanteile;
-16. behindertengerechtes Bauen;
-17. die Baukontrolle sowie die Voraussetzungen und das Verfahren
-zum Bezug neuer Wohnungen und Arbeitsräume.
-2 Ausserdem erlassen die Gemeinden die Ausführungsbestimmungen, für die sie aufgrund ausdrücklicher Gesetzesvorschrift zuständig sind.
-
-4
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -184,31 +183,58 @@ Baugesetz
 
 700.100
 
+Einkauf in bereits bestehende oder künftige öffentliche Kinderspielplätze;
+14. die Anlegung von Abstellplätzen für Abfuhrgut und Kehrichtbehälter auf privatem Grund;
+15. die Sicherung angemessener Wohnflächenanteile;
+16. behindertengerechtes Bauen;
+17. die Baukontrolle sowie die Voraussetzungen und das Verfahren
+zum Bezug neuer Wohnungen und Arbeitsräume.
+2 Ausserdem erlassen die Gemeinden die Ausführungsbestimmungen, für die sie aufgrund ausdrücklicher Gesetzesvorschrift zuständig sind.
 Art. 8
 1 Mit dem Zonenplan unterteilen die Gemeinden ihr Gebiet durch III. Zonenplan
 das Ausscheiden von Bauzonen und Landwirtschaftszonen in 1. Allgemeines
 Baugebiet und Nichtbaugebiet und legen die erforderlichen
 Schutzzonen fest.
 2 Neben diesen und den nachstehend umschriebenen Zonen können weitere Nutzungszonen festgelegt werden.
-3 Für jede Zone sind die entsprechenden Bau- und Nutzungsvorschriften zu erlassen.
+3 Für jede Zone sind die entsprechenden Bau- und Nutzungsvorschriften zu erlassen. Zur Realisierung von Grossprojekten sind
+bedingte Einzonungen und Umzonungen zulässig, wenn sie auf
+die besondere Eignung des Standorts angewiesen sind. Die bedingten Einzonungen und Umzonungen fallen entschädigungslos
+dahin, wenn die Ausführung der Bauarbeiten nicht innert der festgelegten Frist begonnen und ohne erhebliche Unterbrechungen
+fertiggestellt wird. Der Gemeinderat kann die Sicherstellung der
+Kosten für die Wiederherstellung des ursprünglichen Zustands verlangen. Der Gemeinderat erlässt einen Feststellungsentscheid
+über das Dahinfallen der Zonenplanänderung und publiziert diesen. 23)
 4 Die Gemeinden sind verpflichtet, die Geodaten im Planungsbereich digital so zu führen, dass sie den durch den Kanton vorgegebenen Daten- und Darstellungsmodellen entsprechen. Die Gemeinden können Erweiterungen vorsehen. 13)
 5 Die Geodaten im Planungsbereich sind stets digital verfügbar zu
 halten und rechtsgültige Änderungen sind unverzüglich nachzuführen. 13)
 Art. 8a 13)
-Kanton übernimmt für die Gemeinden die Erstellung und 1a. Gefahrenkarten
+1 Der Kanton übernimmt für die Gemeinden die Erstellung und 1a. Gefahrenkarten
 Nachführung der Gefahrenkarten gemäss der Gesetzgebung des
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+5
+
+700.100
+
+Baugesetz
 Bundes über die Naturgefahren. Die Gemeinden haben bei der Erarbeitung und Nachführung ein Mitspracherecht.
 2 Die Kosten für die Nachführung der Gefahrenkarten werden vom
 Kanton und den Gemeinden je zur Hälfte getragen. Die Gemeinden sind verpflichtet, gestützt auf die Gefahrenkarten die erforderlichen Gefahrenzonen und entsprechenden Schutzbestimmungen
 festzulegen.
-1 Der
+
+2. Zone für
+öffentliche
+Bauten, Anlagen und
+Grünflächen
+
+3. Materialabbauzone
+
+6
 
 Art. 9
-1 Für öffentliche Bauten und Anlagen wie Schulhäuser, Verwal- 2. Zone für
-öffentliche
-tungsgebäude, Kirchen, Friedhöfe oder Spiel- und Sportplätze soBauten, Anwie Grünflächen und Parkanlagen kann eine Zone für öffentliche
-lagen und
-Grünflächen
+1 Für öffentliche Bauten und Anlagen wie Schulhäuser, Verwaltungsgebäude, Kirchen, Friedhöfe oder Spiel- und Sportplätze sowie Grünflächen und Parkanlagen kann eine Zone für öffentliche
 Bauten, Anlagen und Grünflächen ausgeschieden werden.
 2 Private Bauten und Anlagen sind zulässig, wenn sie im Dienste
 der Öffentlichkeit stehen.
@@ -217,30 +243,10 @@ der Öffentlichkeit stehen.
 können durch schriftliche Bekanntgabe ihres Angebotes vom Tage
 der Genehmigung des Zonenplanes an die Übernahme des Landes durch das interessierte Gemeinwesen verlangen. Dasselbe
 Recht steht dem Gemeinwesen zu.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2012
-
-5
-
-700.100
-
-Baugesetz
 5
 Kommt zwischen den Grundeigentümerinnen und Grundeigentümern und dem Gemeinwesen keine Einigung zustande, ist die
 Enteignung nach dem Enteignungsgesetz durchzuführen. Das
 Enteignungsverfahren beschränkt sich auf die Behandlung der angemeldeten Forderungen.
-
-3. Materialabbauzone
-
-4. Zonen für
-Mobilfunk
-
-5. Verfahren 14)
-
-6
-
 Art. 10
 1 Gemeinden, die über nutzbare Bodenschätze wie Stein, Kies,
 Sand, Lehm oder Ton verfügen, können nach Vorgabe des kantonalen Richtplans Materialabbauzonen ausscheiden. Die Nutzungsvorschriften haben der beabsichtigten Folgenutzung Rechnung zu
@@ -250,23 +256,6 @@ Schutzes vor Immissionen das Interesse am Materialabbau überwiegen.
 3 In den Abbauzonen im Nichtbaugebiet sind Bauten und Anlagen
 zulässig, die der Gewinnung und Aufbereitung der Bodenschätze
 dienen.
-Art. 10a 13)
-1 Die Gemeinden können im Zonenplan Gebiete ausscheiden, in
-welchen Mobilfunkanlagen grundsätzlich zulässig oder unzulässig
-sind (Positiv- oder Negativplanung) oder nur der Quartierversorgung dienen dürfen.
-2 Vorbehalten bleiben Ausnahmebewilligungen aufgrund überwiegender Interesse an der Versorgung mit Mobilfunkdiensten im
-Rahmen des Bundesrechts, wenn diese auf andere Weise nicht
-sichergestellt werden kann.
-Art. 11
-Bei Änderungen des Zonenplanes sind die entsprechenden Planunterlagen samt den dazugehörigen Vorschriften während 30 Tagen öffentlich aufzulegen. Die Auflage ist im Amtsblatt bekanntzumachen.
-2 Jedermann kann innerhalb der Auflagefrist beim Gemeinderat
-Einwendungen erheben. Einwendungen und Stellungnahmen sind
-in einem kurzen Planungsbericht zusammenzufassen.
-3
-Nach Vorliegen des Planungsberichtes entscheidet das zuständige Organ über die Änderungen. Der Beschluss ist im Amtsblatt
-auszuschreiben und während 20 Tagen mit den Unterlagen und
-dem Planungsbericht öffentlich aufzulegen.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -274,12 +263,31 @@ Baugesetz
 
 700.100
 
+Art. 10a 13)
+1 Die Gemeinden können im Zonenplan Gebiete ausscheiden, in 4. Zonen für
+Mobilfunk
+welchen Mobilfunkanlagen grundsätzlich zulässig oder unzulässig
+sind (Positiv- oder Negativplanung) oder nur der Quartierversorgung dienen dürfen.
+2 Vorbehalten bleiben Ausnahmebewilligungen aufgrund überwiegender Interesse an der Versorgung mit Mobilfunkdiensten im
+Rahmen des Bundesrechts, wenn diese auf andere Weise nicht
+sichergestellt werden kann.
+Art. 11
+Bei Änderungen des Zonenplanes sind die entsprechenden 5. Verfahren 14)
+Planunterlagen samt den dazugehörigen Vorschriften während 30
+Tagen öffentlich aufzulegen. Die Auflage ist im Amtsblatt bekanntzumachen.
+2 Jedermann kann innerhalb der Auflagefrist beim Gemeinderat
+Einwendungen erheben. Einwendungen und Stellungnahmen sind
+in einem kurzen Planungsbericht zusammenzufassen.
+3 Nach Vorliegen des Planungsberichtes entscheidet das zuständige Organ über die Änderungen. Der Beschluss ist im Amtsblatt
+auszuschreiben und während 20 Tagen mit den Unterlagen und
+dem Planungsbericht öffentlich aufzulegen.
 4
 Die Gemeinden können in ihren Bauordnungen für kleine Änderungen des Zonenplanes ein vereinfachtes Verfahren vorsehen
 und den Gemeinderat zur Beschlussfassung für zuständig erklären.
 5
 Gegen die Änderung von Zonenplänen kann Rekurs beim Regierungsrat erheben, wer davon berührt ist und ein schutzwürdiges Interesse an der Aufhebung oder Änderung des Beschlusses dartut.
 Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen.
+1
 
 Art. 12
 1 Der Gemeinderat stellt nach Bedarf Baulinienpläne auf.
@@ -294,12 +302,31 @@ sowie der baulichen Gestaltung. 17)
 3 Baulinien können auch zur Erfüllung gestalterischer, ästhetischer,
 natur- oder landschaftsschützender Aufgaben erlassen werden.
 Insbesondere können Stellung und Grundriss von Gebäuden in
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+7
+
+700.100
+
+Baugesetz
 schutzwürdigen Gebieten durch Baulinien verbindlich festgelegt
 werden.
-4 Der Gemeinderat ist ausserdem befugt, unter Angabe des besonderen Zwecks, andere Baulinien wie Innenbaulinien, Sekundärbaulinien oder Katastrophenbaulinien festzulegen.
+4
+Der Gemeinderat ist ausserdem befugt, unter Angabe des besonderen Zwecks, andere Baulinien wie Innenbaulinien, Sekundärbaulinien oder Katastrophenbaulinien festzulegen.
+
+2. Inhalt
+
+3. Verfahren
+
+4. Planänderungen
+
+8
+
 Art. 13
-1
-In den Baulinienplänen sind ausser den festgelegten Baulinien 2. Inhalt
+1 In den Baulinienplänen sind ausser den festgelegten Baulinien
 mit Zweckangabe der Verlauf der bestehenden Verkehrs- und Versorgungsanlagen oder des Waldes einzutragen. 17)
 2 Der Gemeinderat kann weitere zweckdienliche Eintragungen wie
 den künftigen Verlauf und die Gestaltung von Verkehrs- und Versorgungsanlagen, Niveaulinien, Park- und Abstellflächen entlang
@@ -307,19 +334,9 @@ von Strassen sowie Ausgänge und Ausfahrten von Privatgrundstücken auf öffentl
 3 In besonderen Fällen kann der Gemeinderat den Geltungsbereich
 der Baulinien in Luftraum und Erdreich festlegen.
 Art. 14
-1 Die Baulinienpläne sind mit den notwendigen Erläuterungen im 3. Verfahren
-Amtsblatt auszuschreiben und während 20 Tagen zur Einsicht auf-
-
-Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-7
-
-700.100
-
-Baugesetz
-zulegen. Die betroffenen Grundeigentümerinnen und Grundeigentümer sind davon mit eingeschriebenem Brief in Kenntnis zu setzen.
+1
+Die Baulinienpläne sind mit den notwendigen Erläuterungen im
+Amtsblatt auszuschreiben und während 20 Tagen zur Einsicht aufzulegen. Die betroffenen Grundeigentümerinnen und Grundeigentümer sind davon mit eingeschriebenem Brief in Kenntnis zu setzen.
 2
 Innerhalb der Auflagefrist können gegen die Baulinienpläne beim
 Gemeinderat schriftlich Einsprachen erhoben werden.
@@ -331,23 +348,22 @@ Verwaltungssachen.
 Baulinienpläne verbindlich. Sind Rekurse gegen den Baulinienplan
 beim Regierungsrat hängig, entscheidet der Regierungsrat über
 den Rekurs und die Genehmigung in einem Entscheid. 14)
-
-4. Planänderungen
-
-5. Wirkungen
-
-8
-
 Art. 15
 Bei der Änderung oder Aufhebung von Baulinienplänen ist das in
 Art. 14 vorgeschriebene Verfahren durchzuführen.
-2 Bei kleinen Änderungen kann mit Zustimmung der von der Änderung Betroffenen und mit Genehmigung des Baudepartementes
+2
+Bei kleinen Änderungen kann mit Zustimmung der von der Änderung Betroffenen und mit Genehmigung des Baudepartementes
 auf die öffentliche Planauflage verzichtet werden.
 1
 
+Schaffhauser Rechtsbuch 1997
+
+Baugesetz
+
+700.100
+
 Art. 16
-1
-Bauten und Anlagen sind an die Baulinie zu stellen, soweit der
+1 Bauten und Anlagen sind an die Baulinie zu stellen, soweit der 5. Wirkungen
 Zweck der Baulinie dies erfordert.
 2 Wo die Baulinie mit den Grenzen öffentlicher Verkehrsanlagen
 zusammenfällt und wo keine Trottoirs vorhanden sind, müssen
@@ -357,44 +373,53 @@ mehr als 1,50 m über die Baulinie hinausragen. Wo Trottoirs vorhanden sind, mü
 2,50 m über der Niveaulinie liegen. 14)
 3 Wo die Baulinie hinter den Grenzen der öffentlichen Verkehrsanlagen oder des Waldes liegt, sind ausser den in Abs. 2 erwähnten
 vorspringenden Gebäudeteilen auch kleinere Vorsprünge im Erdgeschoss wie Treppen, Terrassen, Veranden und dergleichen zulässig, sofern sie den Luft- und Lichtzutritt nicht zum Nachteil der
-Nachbarschaft hindern. Ausserdem können Garten-, Treibhäuschen und dergleichen oder Unterniveaubauten wie Lichtschächte
-und Garageneinfahrten gestattet werden, sofern keine überwiegenden Interessen entgegenstehen. 17)
+Nachbarschaft hindern. Ausserdem können Garten-, Treibhäuschen, Carports und dergleichen oder Unterniveaubauten wie Lichtschächte und Garageneinfahrten gestattet werden, sofern keine
+überwiegenden Interessen entgegenstehen. 23)
 4 Wird die Strasse oder der Platz nachträglich erweitert, sind Bauten gemäss Abs. 3 ohne Anspruch auf Entschädigung zu entfernen. Die Beseitigungspflicht ist vom Gemeinderat auf Kosten der
-Schaffhauser Rechtsbuch 1997
-
-Baugesetz
-
-700.100
-
 Grundeigentümerin oder des Grundeigentümers im Grundbuch
 anmerken zu lassen.
 Art. 17
-1
-Der Gemeinderat legt mit dem Quartierplan die Erschliessung V. Quartierplan
+1 Der Gemeinderat legt mit dem Quartierplan die Erschliessung V. Quartierplan
 Grundsatz
 oder Gestaltung eines Teilgebietes der Gemeinde fest. Der haus- 1. und
 Zweck
 hälterischen Nutzung des Bodens, dem umweltschonenden, energiesparenden sowie architektonisch und ästhetisch guten Bauen
 und der Gestaltung der Fussgänger- und Fahrradverbindungen ist
 besondere Aufmerksamkeit zu schenken.
-2 Auch für überbaute Gebiete können Quartierpläne und besondere
+2
+Auch für überbaute Gebiete können Quartierpläne und besondere
 Vorschriften erlassen werden.
-3 In Neubauquartieren und bei Überbauungen, die raumplanerisch
+3
+In Neubauquartieren und bei Überbauungen, die raumplanerisch
 besonders bedeutsam sind, ist vor Erteilung einer Baubewilligung
 ein Quartierplanverfahren anzuordnen, in dem auch die Möglichkeiten der Erschliessung mit öffentlichen Verkehrsmitteln aufzuzeigen sind.
-4 Wenn in einer Materialabbauzone die Bodenschätze durch mehr
+4
+Wenn in einer Materialabbauzone die Bodenschätze durch mehr
 als ein Unternehmen abgebaut werden sollen, erlässt der Gemeinderat einen Quartierplan, der die Abbauetappen sowie allfällige
 weitere Vorschriften für Erschliessung, Abbau und Wiederherstellung enthält.
-Art. 18
-1
-Im Quartierplan können die Bau-, Schutz-, Gestaltungs- und Nut- 2. Besonderer
-und
-zungsvorschriften der Bauordnung geändert, ergänzt oder ausser Inhalt
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+9
+
+700.100
+
+2. Besonderer
+Inhalt und
 Verfahren
+
+VI. Landumlegung
+1. Grundsätze
+
+10
+
+Baugesetz
+Art. 18
+Im Quartierplan können die Bau-, Schutz-, Gestaltungs- und Nutzungsvorschriften der Bauordnung geändert, ergänzt oder ausser
 Kraft gesetzt werden. Vom Zweck der Zone darf nicht abgewichen
 werden.
-2
-Die zulässigen Abweichungen von Vorschriften über Gebäudemasse, Abstände und die Ausnützung des Baugrundes (Art. 7 Abs.
+2 Die zulässigen Abweichungen von Vorschriften über Gebäudemasse, Abstände und die Ausnützung des Baugrundes (Art. 7 Abs.
 1 Ziff. 3 - 5) sind in der Bauordnung festzulegen.
 3 Weiter können Vorschriften erlassen werden über die Energiestandards der Gebäude, die Art der zur Wärmeerzeugung in
 Haushalten zugelassenen Energieträger und die Pflicht zur Einrichtung und zum Betrieb gemeinsamer Energieversorgungsanlagen
@@ -404,100 +429,77 @@ Wärmeerzeugungsanlagen. 14)
 Quartierplans können von den beteiligten Grundeigentümerinnen
 und Grundeigentümern in der Regel im Verhältnis der Flächen ihrer Grundstücke eingefordert werden. Besondere Verhältnisse sind
 zu berücksichtigen.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2012
-
-9
-
-700.100
-
-Baugesetz
-5
-Im übrigen finden die Verfahrensbestimmungen über den Baulinienplan auf das Quartierplanverfahren sinngemäss Anwendung.
-
-VI. Landumlegung
-1. Grundsätze
-
-2. Verfahren
-
-3. Kostenverteiler
-
-10
+5 Im übrigen finden die Verfahrensbestimmungen über den Baulinienplan auf das Quartierplanverfahren sinngemäss Anwendung.
+1
 
 Art. 19
 1
 Der Gemeinderat kann eine Landumlegung anordnen, wenn die
 Durchführung einer Planung oder die zweckmässige Nutzung oder
 Erschliessung eines Gebiets gemäss Bauordnung, Zonen-, Baulinien- oder Quartierplan erschwert sind.
-2 Zusammen mit der Landumlegung ist in der Regel ein Quartierplan zu erlassen.
+2
+Zusammen mit der Landumlegung ist in der Regel ein Quartierplan zu erlassen.
 3 Von jedem eingeworfenen Grundstück ist ein nach Massgabe
 seiner Fläche festzulegender Anteil für Verkehrsanlagen, Grünflächen und Gemeinschaftsanlagen abzutreten, welche zu gemeinschaftlichem Eigentum zugeteilt werden können.
 4 Die neuen Parzellen sind in der Weise zuzuteilen, dass alle Beteiligten im Verhältnis des jeweils eingeworfenen Teiles zum Ganzen einen dem bisherigen möglichst gleichartigen und wertgleichen Anteil wieder erhalten. Eine Entschädigung in Geld kann erfolgen, wenn Realersatz aus besonderen Gründen nicht zweckmässig ist. Sie ist von jenen Grundeigentümerinnen und Grundeigentümern zu entrichten, die bei der Neuzuteilung der Grundstücke besondere Vorteile erlangen.
-Art. 20
-1
-Die Anordnung der Landumlegung, die über die Ausdehnung des
-in die Umlegung einbezogenen Gebiets Auskunft gibt, ist als rekursfähige Verfügung im Amtsblatt auszuschreiben und den betroffenen Grundeigentümerinnen und Grundeigentümern und dinglich Berechtigten schriftlich anzuzeigen.
-2
-Im übrigen richtet sich das Verfahren über den Landumlegungsplan nach den Vorschriften über die Baulinienpläne (Art. 14). Nach
-der Genehmigung durch das Baudepartement setzt der Gemeinderat den Zeitpunkt des Vollzuges der Landumlegung fest und meldet die sich aus dem Umlegungsplan ergebenden Eintragungen
-beim Grundbuch an.
-Art. 21
-1 Ist der Landumlegungsplan rechtskräftig, beschliesst der Gemeinderat den Verteiler, in dem die Kosten und allfällige Entschädigungen auf die Grundstücke verteilt werden.
-2 Die Kosten der Landumlegung sind von den Grundeigentümerinnen und Grundeigentümern im Verhältnis ihres Vorteils an der Umlegung zu tragen.
+
 Schaffhauser Rechtsbuch 1997
 
 Baugesetz
 
 700.100
 
-3
-Nach Durchführung des Einspracheverfahrens kann gegen den
+Art. 20
+1 Die Anordnung der Landumlegung, die über die Ausdehnung des 2. Verfahren
+in die Umlegung einbezogenen Gebiets Auskunft gibt, ist als rekursfähige Verfügung im Amtsblatt auszuschreiben und den betroffenen Grundeigentümerinnen und Grundeigentümern und dinglich Berechtigten schriftlich anzuzeigen.
+2 Im übrigen richtet sich das Verfahren über den Landumlegungsplan nach den Vorschriften über die Baulinienpläne (Art. 14). Nach
+der Genehmigung durch das Baudepartement setzt der Gemeinderat den Zeitpunkt des Vollzuges der Landumlegung fest und meldet die sich aus dem Umlegungsplan ergebenden Eintragungen
+beim Grundbuch an.
+Art. 21
+1 Ist der Landumlegungsplan rechtskräftig, beschliesst der Ge- 3. Kostenvermeinderat den Verteiler, in dem die Kosten und allfällige Entschä- teiler
+digungen auf die Grundstücke verteilt werden.
+2 Die Kosten der Landumlegung sind von den Grundeigentümerinnen und Grundeigentümern im Verhältnis ihres Vorteils an der Umlegung zu tragen.
+3 Nach Durchführung des Einspracheverfahrens kann gegen den
 Entscheid des Gemeinderates innert 30 Tagen die Kommission für
 Enteignungen, Gebäudeversicherung und Brandschutz angerufen
 werden. Das Verfahren richtet sich nach den Bestimmungen des
 kantonalen Enteignungsgesetzes 11). 12)
-
 Art. 22
 Kosten und Entschädigungen werden fällig, nachdem der Kos- 4. Fälligkeit
 tenverteiler in Rechtskraft erwachsen ist. Die Entschädigungen
 dürfen nur mit Zustimmung der Grundpfandgläubigerinnen und
 Grundpfandgläubiger ausbezahlt werden.
-2 Für die Kosten sowie für die Entschädigungen hat die Gemeinde
+2
+Für die Kosten sowie für die Entschädigungen hat die Gemeinde
 ein gesetzliches Pfandrecht im Sinne von Art. 836 ZGB und Art.
 119 EG zum ZGB, das spätestens sechs Monate nach Eintritt der
 Fälligkeit im Grundbuch zu Lasten desjenigen Grundstückes einzutragen ist, für welches die Kosten und Entschädigungen geschuldet sind.
 1
 
 Art. 23
-1 Behindert der ungünstige Verlauf der Grenze zwischen zwei oder VII. Grenzbereinigung
+1
+Behindert der ungünstige Verlauf der Grenze zwischen zwei oder VII. Grenzbereinigung
 mehreren Liegenschaften die zweckmässige Überbauung der
-Grundstücke, kann der Gemeinderat auf Antrag einer Grundeigentümerin oder eines Grundeigentümers die Grenzen verlegen, sofern den Nachbargrundstücken daraus keine nennenswerten
-Nachteile entstehen.
-2 Die aus einer Grenzbereinigung entstehenden Vor- und Nachteile
-sind auszugleichen.
-3
-Die Verfahrensgrundsätze der Landumlegung sind sinngemäss
-anwendbar.
-Art. 24
-Verlangt die Mehrheit der Grundeigentümerinnen und Grundeigen- VIII. Planungen
-aus privater
-tümer eines Planungsgebietes oder verlangen mehrere GrundeiInitiative
-gentümerinnen und Grundeigentümer, denen mehr als die Hälfte
-des in Betracht fallenden Bodens gehört, die Durchführung oder
-Änderung einer Baulinien-, Quartier- oder Landumlegungsplanung,
-hat der Gemeinderat einen rekursfähigen Beschluss über die Einleitung oder Nichteinleitung eines entsprechenden Verfahrens zu
-fällen. Der Einleitungsbeschluss ist im Amtsblatt auszuschreiben
-und den betroffenen Grundeigentümerinnen und Grundeigentümern schriftlich mitzuteilen.
+Grundstücke, kann der Gemeinderat auf Antrag einer Grundeigentümerin oder eines Grundeigentümers die Grenzen verlegen, soSchaffhauser Rechtsbuch 1997
 
-Schaffhauser Rechtsbuch 1997
-
-1/2012
+1/2019
 
 11
 
 700.100
+
+Baugesetz
+fern den Nachbargrundstücken daraus keine nennenswerten
+Nachteile entstehen.
+2
+Die aus einer Grenzbereinigung entstehenden Vor- und Nachteile
+sind auszugleichen.
+3 Die Verfahrensgrundsätze der Landumlegung sind sinngemäss
+anwendbar.
+
+VIII. Planungen
+aus privater
+Initiative
 
 IX. Planungszone (Bausperre)
 1. durch den
@@ -508,9 +510,15 @@ Baudepartement
 
 12
 
-Baugesetz
+Art. 24
+Verlangt die Mehrheit der Grundeigentümerinnen und Grundeigentümer eines Planungsgebietes oder verlangen mehrere Grundeigentümerinnen und Grundeigentümer, denen mehr als die Hälfte
+des in Betracht fallenden Bodens gehört, die Durchführung oder
+Änderung einer Baulinien-, Quartier- oder Landumlegungsplanung,
+hat der Gemeinderat einen rekursfähigen Beschluss über die Einleitung oder Nichteinleitung eines entsprechenden Verfahrens zu
+fällen. Der Einleitungsbeschluss ist im Amtsblatt auszuschreiben
+und den betroffenen Grundeigentümerinnen und Grundeigentümern schriftlich mitzuteilen.
 Art. 25
-Müssen Nutzungspläne und Bauvorschriften gemäss Art. 6 angepasst werden oder liegen noch keine vor, kann der Gemeinderat
+1 Müssen Nutzungspläne und Bauvorschriften gemäss Art. 6 angepasst werden oder liegen noch keine vor, kann der Gemeinderat
 für genau bezeichnete Gebiete eine Planungszone für die Dauer
 von längstens drei Jahren verfügen. Innerhalb der Planungszone
 darf nichts unternommen werden, was die gesetzgeberischen oder
@@ -521,35 +529,32 @@ Gemeinde aufzulegen. Sind nur einzelne Grundeigentümerinnen
 und Grundeigentümer durch die Planungszone betroffen, ist sie
 ihnen schriftlich mitzuteilen. Auf eine Ausschreibung im Amtsblatt
 kann in solchen Fällen verzichtet werden. 14)
-3 In begründeten Fällen kann das Baudepartement auf Gesuch hin
+3
+In begründeten Fällen kann das Baudepartement auf Gesuch hin
 die Wirkung der Planungszone um höchstens zwei Jahre verlängern.
 4 Den Rekursen gegen die Verfügung einer Planungszone kommt
 nur aufschiebende Wirkung zu, wenn die Rekursinstanz sie gewährt.
-1
-
 Art. 26
 1 Das Baudepartement kann zur Sicherung kantonaler Planungen
 und Schutzvorhaben eine Planungszone verfügen. Der Planungszone kommen die Wirkungen gemäss Art. 25 Abs. 1 zu.
-2 Ist eine Gemeinde mit dem Erlass oder der Anpassung der Nutzungspläne im Rückstand, kann das Baudepartement zur Durchsetzung wichtiger Anliegen der Raumplanung ersatzweise eine
-Planungszone verfügen, welcher die Wirkungen gemäss Art. 25
-Abs. 1 zukommen.
-3
-Die Planungszone ist vom Baudepartement aufzuheben, sobald
-kantonale oder kommunale Bestimmungen vorliegen, die dem
-Planungsziel entsprechen. Die Dauer der Planungszone beträgt
-längstens drei Jahre; sie kann in begründeten Fällen um höchstens zwei Jahre verlängert werden. Danach ist das Baudepartement nötigenfalls zur Ersatzvornahme auf Kosten der Gemeinde
-berechtigt.
-4 Vor der Erteilung einer Bewilligung, welche den Zustand der Planungszone dauernd verändert, ist die Stellungnahme des Baudepartementes einzuholen.
-5 Gegen den Entscheid des Gemeinderates kann das Baudepartement nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen Rekurs beim Regierungsrat erheben.
-
 Schaffhauser Rechtsbuch 1997
 
 Baugesetz
 
 700.100
 
-6
-Den Rekursen gegen die Verfügung einer Planungszone kommt
+2
+Ist eine Gemeinde mit dem Erlass oder der Anpassung der Nutzungspläne im Rückstand, kann das Baudepartement zur Durchsetzung wichtiger Anliegen der Raumplanung ersatzweise eine
+Planungszone verfügen, welcher die Wirkungen gemäss Art. 25
+Abs. 1 zukommen.
+3 Die Planungszone ist vom Baudepartement aufzuheben, sobald
+kantonale oder kommunale Bestimmungen vorliegen, die dem
+Planungsziel entsprechen. Die Dauer der Planungszone beträgt
+längstens drei Jahre; sie kann in begründeten Fällen um höchstens zwei Jahre verlängert werden. Danach ist das Baudepartement nötigenfalls zur Ersatzvornahme auf Kosten der Gemeinde
+berechtigt.
+4 Vor der Erteilung einer Bewilligung, welche den Zustand der Planungszone dauernd verändert, ist die Stellungnahme des Baudepartementes einzuholen.
+5 Gegen den Entscheid des Gemeinderates kann das Baudepartement nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen Rekurs beim Regierungsrat erheben.
+6 Den Rekursen gegen die Verfügung einer Planungszone kommt
 nur aufschiebende Wirkung zu, wenn die Rekursinstanz sie gewährt.
 
 D.
@@ -561,68 +566,114 @@ Für Bauten und Anlagen gelten die Baubegriffe und Messweisen Ia. Baubegriffe
 und Messgemäss Anhang zum Baugesetz.
 weisen
 Art. 27a 13)
-1 Bauten und Anlagen dürfen nur bewilligt werden, wenn:
+1
 Ib. Baureife und
+Bauten und Anlagen dürfen nur bewilligt werden, wenn:
 Erschliesa) das Grundstück sich nach Lage, Form und Grösse für die gesung
 plante Überbauung eignet und die erforderlichen Planungen im 1. Grundsatz
 Sinne von Art. 6 bestehen;
 b) eine hinreichende, rechtlich gesicherte Zufahrt, eine ausreichende Versorgung mit Energie, Trink- und Löschwasser sowie
 eine einwandfreie Abwasser- und Abfallbeseitigung gewährleistet sind.
 2 Erschliessungsanlagen sind so zu planen, dass eine zweckmässige und haushälterische Nutzung des Bodens und der Energie erzielt werden kann.
-3 Die Anforderungen an Erschliessungsanlagen und Erschliessungsplanungen werden in einer Verordnung des Regierungsrates
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+13
+
+700.100
+
+Baugesetz
+3
+Die Anforderungen an Erschliessungsanlagen und Erschliessungsplanungen werden in einer Verordnung des Regierungsrates
 näher umschrieben.
-Art. 28
-1
-Die Gemeinden erlassen Richtpläne über die technische, finanzi- 2. Aufgaben der
+
+2. Aufgaben der
 Gemeinden
-elle und zeitliche Durchführung der Erschliessung.
-2
-Die Erschliessung eines Quartiers wird vom Gemeinderat nach
+
+3. Private
+Erschliessung
+
+Ic. Bauverpflichtung und Kaufrecht
+1. Vertragliche
+Bauverpflichtung
+
+14
+
+Art. 28
+1 Die Gemeinden erlassen Richtpläne über die technische, finanzielle und zeitliche Durchführung der Erschliessung.
+2 Die Erschliessung eines Quartiers wird vom Gemeinderat nach
 Bedarf durch eine Landumlegung oder durch die öffentliche Auflage von Baulinien- oder Quartierplänen in die Wege geleitet.
 3 Bei ihren Erschliessungsplanungen berücksichtigen die Gemeinden die Möglichkeiten der Erschliessung durch öffentliche Verkehrsmittel.
 4 Erfüllen die Gemeinden ihre Erschliessungsaufgaben nicht zeitgerecht, setzt das Baudepartement Fristen, eingezontes Land baureif zu erschliessen. Im Säumnisfalle erlässt das Baudepartement
 die notwendigen Pläne und Vorschriften. Es kann die Erstellung
 der Erschliessungsanlagen auf Kosten der Gemeinde Privaten
 übertragen.
-
+Art. 29
+1 Die Grundeigentümerinnen und Grundeigentümer können mit
+Bewilligung des Gemeinderates die geplanten Erschliessungsanlagen nach den Vorschriften der Gemeinde auf eigene Kosten erstellen.
+2
+Die Gemeinde übernimmt die Erschliessungsanlagen in der Regel spätestens im Zeitpunkt, in dem sie nach der Erschliessungsplanung hätten erstellt werden müssen. Der Gemeinderat hat unmittelbar nach Erteilung der Bewilligung zur vorzeitigen Erschliessung einen Kostenverteiler nach Massgabe der Beitragsordnung
+der Gemeinde aufzustellen.
+3 Der Regierungsrat regelt die Einzelheiten, insbesondere die Fälligkeit der Kostenanteile der Gemeinde und der übrigen Grundeigentümerinnen und Grundeigentümer, durch Verordnung.
+Art. 29a 22)
+1 Zur Steigerung der Baulandverfügbarkeit kann die Gemeinde mit
+den Grundeigentümern und den Grundeigentümerinnen verwaltungsrechtliche Verträge abschliessen, welche ein übertragbares
+Kaufrecht zugunsten der Gemeinde vorsehen. Bei Neueinzonungen ist die Frist von Art. 29b Abs. 1 zu beachten.
+2
+In Ausübung des Kaufrechts erworbene Grundstücke führt die
+Gemeinde so bald als möglich einer Überbauung zu.
 Schaffhauser Rechtsbuch 1997
 
-1/2014
-
-13
+Baugesetz
 
 700.100
 
-3. Private
-Erschliessung
-
-II. Abstandsvorschriften
-1. Gegenüber
-öffentlichem
-Grund, Landesgrenze
-und
-Gewässern
-
-2. Ausnahmen
-
-Baugesetz
-Art. 29
-Die Grundeigentümerinnen und Grundeigentümer können mit
-Bewilligung des Gemeinderates die geplanten Erschliessungsanlagen nach den Vorschriften der Gemeinde auf eigene Kosten erstellen.
-2 Die Gemeinde übernimmt die Erschliessungsanlagen in der Regel spätestens im Zeitpunkt, in dem sie nach der Erschliessungsplanung hätten erstellt werden müssen. Der Gemeinderat hat unmittelbar nach Erteilung der Bewilligung zur vorzeitigen Erschliessung einen Kostenverteiler nach Massgabe der Beitragsordnung
-der Gemeinde aufzustellen.
-3 Der Regierungsrat regelt die Einzelheiten, insbesondere die Fälligkeit der Kostenanteile der Gemeinde und der übrigen Grundeigentümerinnen und Grundeigentümer, durch Verordnung.
-1
-
+Art. 29b 22)
+1 Bei Neueinzonungen sind die der Bauzone zugewiesenen Grund2. Überbaustücke innerhalb von sieben Jahren nach realisierter Erschliessung ungsverpflichtung und gezu überbauen.
+setzliches Kauf2
+Bei bestehenden Bauzonen kann der Gemeinderat, wenn ein recht der Geüberwiegendes öffentliches Interesse es rechtfertigt, den Grundei- meinden
+gentümerinnen und Grundeigentümern eine Frist von fünf bis zehn
+Jahren für die Überbauung eines baulich nicht genutzten oder wesentlich unternutzten Grundstückes setzen. Ein öffentliches Interesse an einer Überbauungspflicht besteht namentlich dann, wenn
+im betreffenden Gebiet das Angebot an verfügbarem Bauland ungenügend ist.
+3 Die Überbauungsverpflichtung ist im Grundbuch einzutragen.
+4 Bei denkmalpflegerisch geschützten Ensembles ist eine Überbauungsverpflichtung ausgeschlossen.
+5 Werden die Grundstücke innerhalb der Fristen gemäss Abs. 1
+und Abs. 2 nicht überbaut, so steht der Gemeinde innert zwei Jahren ein auch zugunsten Dritter ausübbares Kaufrecht zum Verkehrswert zu. Will die Gemeinde das Kaufrecht ausüben, so erlässt sie eine entsprechende Verfügung mit dem zum Zeitpunkt der
+Verfügung amtlich geschätzten Verkehrswert. So erworbene
+Grundstücke sind innert nützlicher Frist der Überbauung zuzuführen.
 Art. 30
-1 Wo keine Baulinien bestehen, haben Bauten und Anlagen mindestens folgende Abstände einzuhalten:
-a) 5 m vom öffentlichen Grund bei offener Bauweise; an Kantonsstrassen ausserhalb des Baugebietes 15 m;
+1 Wo keine Baulinien bestehen, haben Bauten und Anlagen min- II. Abstandsvorschriften
+destens folgende Abstände einzuhalten (ab äusserstem Bau- 1. Gegenüber
+teil) 23):
+öffentlichem
+Grund, Lana) 2,5 m vom öffentlichen Grund bei Rad- und Gehwegen; in den
+desgrenze
+übrigen Fällen 5 m vom öffentlichen Grund bei offener Bauweiund
+23)
+Gewässern
+se; an Kantonsstrassen ausserhalb des Baugebietes 15 m
 b) 20 m von der schweizerischen Landesgrenze, soweit sie Zollgrenze ist, mit Ausnahme der Zolldienstgebäude;
 c) … 18)
-2 … 18)
+2
+Die Gemeinden können gegen Entschädigung ihre schriftliche
+Zustimmung zu einer Unterschreitung des Abstandes nach Abs.
+1 lit. a gegenüber öffentlichem Grund geben, sofern es sich nicht
+um eine Verkehrsfläche handelt. 23)
 Art. 31 19)
-Die Bewilligungsbehörde kann Ausnahmen gewähren, allenfalls
+Die Bewilligungsbehörde kann Ausnahmen gewähren, allenfalls 2. Ausnahmen
 mit Bedingungen und Auflagen gemäss Art. 71,
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+15
+
+700.100
+
+Baugesetz
 a) gegenüber dem öffentlichen Grund und dem Wald für vorspringende Gebäudeteile und kleinere Bauten im Sinne von Art. 16
 Abs. 2 und 3,
 b) gegenüber dem Wald für Bauten und Anlagen, deren Zweckbestimmung einen Standort innerhalb des Waldbereiches erfordert, wie Erschliessungswege usw.
@@ -634,11 +685,35 @@ a) Grundsatz
 
 Der Grenzabstand ist die Entfernung zwischen der projizierten
 Fassadenlinie und der Parzellengrenze. 14)
-3
-Bauten und Anlagen dürfen mit ihrem äussersten Bauteil die im
+3 Bauten und Anlagen dürfen mit ihrem äussersten Bauteil die im
 Abstand von 2,5 m parallel zur Grenze verlaufende Linie nicht
+überschreiten, sofern der Gemeinderat und die Nachbarin oder der
+Nachbar nicht ihre schriftliche Zustimmung geben. 14)
+4 Aus Gründen des Ortsbildschutzes und der Erhaltung der Bausubstanz können die Gemeinden in ihrer Bauordnung geringere
+Grenzabstände vorsehen. 14)
+5
+Stützmauern bis zu einer Höhe von 1,5 m können an die Grenze
+gestellt werden. Sie dürfen bis zu einer Höhe von 1,0 m hinterfüllt
+oder freigelegt werden. Höhere Stützmauern haben einen Abstand
+von der Hälfte der Höhe über 1,5 m einzuhalten. Den Grenzabstand von Stützmauern entlang von öffentlichen Anlagen bestimmt
+der Gemeinderat. 13)
+6 Die Gemeinden können in ihren Bauordnungen unterirdische Anlagen, Tiefbauten, Unterniveaubauten und unterirdische Bauten,
+die das massgebende Terrain um nicht mehr als 50 cm überragen
+und keine schädlichen oder lästigen Einwirkungen verursachen,
+gesondert behandeln. 23)
 
-14
+b) Anbaurecht
+und verdichtete
+Siedlungsformen
+
+16
+
+Art. 33
+1 Bei geschlossener Bauweise muss in der Regel an die Seitenmauer der Nachbarbaute angebaut werden.
+2 Wurde bei offener Bauweise eine Baute an die Grenze gestellt,
+hat die Nachbarin oder der Nachbar das Recht, an die dem eigenen Grundstück zugewandte Seite im gleichen Ausmass anzubauen. Dies gilt nicht bei bestehenden Bauten in gestaffelter Bauweise.
+3 In der eigenen, an der Grenze stehenden Umfassungsmauer dürfen gegen den Willen der Nachbarin oder des Nachbarn keine
+Fenster und Türen angebracht werden.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -646,52 +721,52 @@ Baugesetz
 
 700.100
 
-überschreiten, sofern der Gemeinderat und die Nachbarin oder der
-Nachbar nicht ihre schriftliche Zustimmung geben. 14)
 4
-Aus Gründen des Ortsbildschutzes und der Erhaltung der Bausubstanz können die Gemeinden in ihrer Bauordnung geringere
-Grenzabstände vorsehen. 14)
-5 Stützmauern bis zu einer Höhe von 1,5 m können an die Grenze
-gestellt werden. Sie dürfen bis zu einer Höhe von 1,0 m hinterfüllt
-oder freigelegt werden. Höhere Stützmauern haben einen Abstand
-von der Hälfte der Höhe über 1,5 m einzuhalten. Den Grenzabstand von Stützmauern entlang von öffentlichen Anlagen bestimmt
-der Gemeinderat. 13)
-6 Die Gemeinden können in ihren Bauordnungen unterirdische Anlagen und Tiefbauten, die das gewachsene Terrain um nicht mehr
-als 50 cm überragen und keine schädlichen oder lästigen Einwirkungen verursachen, gesondert behandeln. 13)
-Art. 33
-1 Bei geschlossener Bauweise muss in der Regel an die Seiten- b) Anbaurecht
-und vermauer der Nachbarbaute angebaut werden.
-dichtete
-2
-SiedlungsWurde bei offener Bauweise eine Baute an die Grenze gestellt,
-formen
-hat die Nachbarin oder der Nachbar das Recht, an die dem eigenen Grundstück zugewandte Seite im gleichen Ausmass anzubauen. Dies gilt nicht bei bestehenden Bauten in gestaffelter Bauweise.
-3
-In der eigenen, an der Grenze stehenden Umfassungsmauer dürfen gegen den Willen der Nachbarin oder des Nachbarn keine
-Fenster und Türen angebracht werden.
-4 Bei geschlossener oder verdichteter Bauweise und bei zusammengebauten Häusern können kleinere Dachaufbauten, Dachfenster und Dacheinschnitte sowie an der Fassade angebrachte Bauteile wie Balkone, überdachte Hauszugänge und dergleichen in einem Abstand von weniger als 2,5 m von der Grenze erstellt werden, wenn sie für das Nachbargrundstück keine nachteiligen Auswirkungen zur Folge haben.
-Art. 34
-Dach- und Untergeschoss dürfen bei im Zeitpunkt des Inkrafttre- III. Nutzung von
-Dach- und
-tens dieses Gesetzes bestehenden Bauten für Wohn- und ArbeitsUntergezwecke ausgebaut und genutzt werden. Solche Ausbauten im
-schossen
-Rahmen des bestehenden Bauvolumens haben den Anforderungen der Wohn- und Arbeitshygiene zu genügen sowie den Vorschriften über die Gestaltung der Bauten zu entsprechen.
+Bei geschlossener oder verdichteter Bauweise und bei zusammengebauten Häusern können kleinere Dachaufbauten, Dachfenster und Dacheinschnitte sowie an der Fassade angebrachte Bauteile wie Balkone, überdachte Hauszugänge und dergleichen in einem Abstand von weniger als 2,5 m von der Grenze erstellt werden, wenn sie für das Nachbargrundstück keine nachteiligen Auswirkungen zur Folge haben.
 
+Art. 34 23)
+Dach- und Untergeschosse von bei Inkrafttreten dieser Bestim- III. Nutzung von
+Dach- und
+mung bestehenden Bauten dürfen für Wohn- und Arbeitszwecke
+Untergeunter Einhaltung der massgeblichen Höhenmasse ohne Anrechschossen
+nung an die Ausnützungsziffer ausgebaut und genutzt werden.
+Art. 35
+1 Bauten, Anlagen und Umschwung sind für sich und in ihrem Zu- IV. Gestaltung
+Bauten
+sammenhang mit der baulichen und landschaftlichen Umgebung 1. der
+Grundsatz
+im Ganzen und in ihren einzelnen Teilen so zu gestalten und zu
+unterhalten, dass eine befriedigende Gesamtwirkung erreicht wird.
+Die Gemeinden können in ihren Bauordnungen eine gute Gesamtwirkung vorsehen. 23)
+2 Besondere Sorgfalt ist geboten im Bereich empfindlicher Ortsund Strassenbilder, Landschaften, Flussufer und Erholungsgebiete. Kulturell wertvolle Bausubstanz ist nach Möglichkeit zu erhalten.
+3 Im Baubewilligungsverfahren sind die erforderlichen Bedingungen
+und Auflagen zu verfügen.
+4
+An die Baubewilligung kann die Auflage geknüpft werden, dass
+Bäume bestehen bleiben oder neue Bäume und Sträucher gepflanzt und Grünflächen erhalten oder geschaffen werden.
+Art. 36
+Die Gemeinden können in der Bauordnung oder durch besondere 2. Besondere
+GestaltungsBauvorschriften bestimmen, dass
+vorschriften
+a)
+Abstellplätze
+a) in bestimmten Gebieten keine oder nur beschränkte Parkierungsmöglichkeiten geschaffen werden dürfen oder dass sie
+ausserhalb dieser Gebiete vorzusehen sind, wenn öffentliche
+Interessen jene an der Erstellung von Abstellplätzen überwiegen;
+b) die vorgesehenen Abstellplätze zum Schutze der Nachbarschaft unterirdisch angelegt oder überdeckt werden müssen,
+falls die Verhältnisse es gestatten und die Kosten zumutbar
+sind;
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-15
+17
 
 700.100
 
-IV. Gestaltung
-der Bauten
-1. Grundsatz
-
-2. Besondere
-Gestaltungsvorschriften
-a) Abstellplätze
+Baugesetz
+c) die Abstellplätze für ein bestimmtes Gebiet in einer Gemeinschaftsanlage zusammengefasst werden;
+d) dieselben Abstellplätze für zeitlich auseinanderliegende Parkbedürfnisse den Bedarf mehrerer Benützerkreise abdecken.
 
 b) Spielplätze,
 Grün- und
@@ -700,76 +775,54 @@ Ruheflächen
 c) Rücksicht auf
 Behinderte
 
-16
+V. Weitere Anforderungen
+an Bauten
+und Anlagen
+1. Bauliche
+Sicherheit
+und Schutz
+der
+Gesundheit
 
-Baugesetz
-Art. 35
-Bauten, Anlagen und Umschwung sind für sich und in ihrem Zusammenhang mit der baulichen und landschaftlichen Umgebung
-im Ganzen und in ihren einzelnen Teilen so zu gestalten und zu
-unterhalten, dass eine gute Gesamtwirkung erreicht wird.
-2 Besondere Sorgfalt ist geboten im Bereich empfindlicher Ortsund Strassenbilder, Landschaften, Flussufer und Erholungsgebiete. Kulturell wertvolle Bausubstanz ist nach Möglichkeit zu erhalten.
-3 Im Baubewilligungsverfahren sind die erforderlichen Bedingungen
-und Auflagen zu verfügen.
-4 An die Baubewilligung kann die Auflage geknüpft werden, dass
-Bäume bestehen bleiben oder neue Bäume und Sträucher gepflanzt und Grünflächen erhalten oder geschaffen werden.
-1
+18
 
-Art. 36
-Die Gemeinden können in der Bauordnung oder durch besondere
-Bauvorschriften bestimmen, dass
-a) in bestimmten Gebieten keine oder nur beschränkte Parkierungsmöglichkeiten geschaffen werden dürfen oder dass sie
-ausserhalb dieser Gebiete vorzusehen sind, wenn öffentliche
-Interessen jene an der Erstellung von Abstellplätzen überwiegen;
-b) die vorgesehenen Abstellplätze zum Schutze der Nachbarschaft unterirdisch angelegt oder überdeckt werden müssen,
-falls die Verhältnisse es gestatten und die Kosten zumutbar
-sind;
-c) die Abstellplätze für ein bestimmtes Gebiet in einer Gemeinschaftsanlage zusammengefasst werden;
-d) dieselben Abstellplätze für zeitlich auseinanderliegende Parkbedürfnisse den Bedarf mehrerer Benützerkreise abdecken.
 Art. 37
 Bei der Erstellung oder Erweiterung von Mehrfamilien-, Geschäftsund Schulhäusern, Spitälern und anderen Anlagen sind je nach
 Zweckbestimmung der Baute oder Anlage in angemessenem Umfang verkehrssichere Spielplätze oder Grün- und Ruheflächen zu
 schaffen.
-Art. 38
-1 Die öffentlichen Bauten und Anlagen sowie die privaten mit grossem Besucherkreis sind derart zu gestalten, dass sie auch von
-Behinderten und gebrechlichen Personen benützt werden können.
+Art. 38 23)
+1 Öffentlich zugängliche Bauten und Anlagen sowie öffentlich zugängliche Einrichtungen des öffentlichen Verkehrs sind bei deren
+Bau und umfassenden Sanierung oder Erweiterung hindernisfrei
+zu gestalten.
+2 Beim Bau und bei einer umfassenden Sanierung oder Erweiterung von Wohnsiedlungen und Gebäuden mit mindestens acht
+Wohneinheiten sowie von Gebäuden mit mehr als 50 Arbeitsplätzen ist der Zugang zu den Wohnungen und den Gebäuden hindernisfrei zu gestalten.
+3 Beim Bau und bei einer umfassenden Sanierung oder Erweiterung von Wohnsiedlungen und Gebäuden mit mindestens acht
+Wohneinheiten kann die Bewilligungsbehörde vorschreiben, dass
+einzelne Wohnungen so erstellt und eingerichtet werden, dass sie
+im Bedarfsfall auf Bedürfnisse Behinderter anpassbar sind.
+Art. 39
+Bauten und Anlagen müssen nach Fundation, Konstruktion, Material und Energiehaushalt den anerkannten Regeln der Baukunde
+entsprechen. Sie dürfen weder bei ihrer Erstellung noch während
+ihres Bestandes die Sicherheit und Gesundheit von Personen oder
+Sachen gefährden.
+2 Bauten und Anlagen haben nach aussen wie im Innern den Anforderungen der Wohn- und Arbeitshygiene, der Unfallverhütung
+sowie des Brandschutzes zu genügen. 14)
+3
+Der Regierungsrat erlässt Vorschriften über den baulichen und
+betrieblichen Brandschutz sowie über die Unfallverhütung bei Bauten.
+1
+
 Schaffhauser Rechtsbuch 1997
 
 Baugesetz
 
 700.100
 
-2
-Beim Bau und bei einer umfassenden Sanierung oder Erweiterung von Wohngebäuden mit mindestens acht Wohneinheiten sowie von Gebäuden mit mehr als 50 Arbeitsplätzen ist der Zugang
-zu den Wohnungen und zum Gebäude behindertengerecht zu gestalten. 5)
-3 Beim Bau und bei einer umfassenden Sanierung oder Erweiterung von Wohnsiedlungen und Wohngebäuden mit mindestens acht Wohneinheiten kann die Bewilligungsbehörde vorschreiben, dass einzelne Wohnungen so erstellt und eingerichtet
-werden, dass sie sich für Behinderte und gebrechliche Personen
-eignen. 5)
-
-Art. 39
-Bauten und Anlagen müssen nach Fundation, Konstruktion, Ma- V. Weitere Anforderungen
-terial und Energiehaushalt den anerkannten Regeln der Baukunde
-an Bauten
-entsprechen. Sie dürfen weder bei ihrer Erstellung noch während
-und Anlagen
-ihres Bestandes die Sicherheit und Gesundheit von Personen oder 1. Bauliche
-Sicherheit
-Sachen gefährden.
-und Schutz
-2 Bauten und Anlagen haben nach aussen wie im Innern den Ander
-Gesundheit
-forderungen der Wohn- und Arbeitshygiene, der Unfallverhütung
-14)
-sowie des Brandschutzes zu genügen.
-3 Der Regierungsrat erlässt Vorschriften über den baulichen und
-betrieblichen Brandschutz sowie über die Unfallverhütung bei Bauten.
-1
-
 Art. 40
 1 Ausmündungen und Ausgänge aller Art auf öffentliche Verkehrs- 2. Ausmündungen und Gaanlagen sind so zu gestalten, dass gute Sichtverhältnisse gewährragevorplätze
 leistet sind und der Fahr- und Fussgängerverkehr nicht behindert
 oder gefährdet wird.
-2
-Ausfahrtsrampen dürfen in einem Abstand von mindestens 2 m
+2 Ausfahrtsrampen dürfen in einem Abstand von mindestens 2 m
 von der bestehenden oder künftigen Verkehrsanlage an keine Neigung über 3 % und hernach höchstens eine solche von 12 % aufweisen.
 3 Garagevorplätze und Besucherparkplätze sind so anzulegen,
 dass die öffentliche Verkehrsanlage nicht in Anspruch genommen
@@ -778,66 +831,64 @@ wird.
 Art. 41
 1 Bauten und Anlagen sind unzulässig, wenn aus ihrer bestim- 3. Einwirkungen
 mungsgemässen Benützung schädliche oder lästige Einwirkungen
-wie Lärm, Erschütterungen, Geruch, Abgase, Rauch, Russ, DünsSchaffhauser Rechtsbuch 1997
-
-1/2014
-
-17
-
-700.100
-
-Baugesetz
-te, Staub oder Strahlen auf die Umgebung zu erwarten sind, die
+wie Lärm, Erschütterungen, Geruch, Abgase, Rauch, Russ, Dünste, Staub oder Strahlen auf die Umgebung zu erwarten sind, die
 mit der Zonenordnung und dem Charakter der Umgebung nicht
 vereinbar sind.
 2
 Vorbehalten bleiben weitere öffentlich-rechtliche Vorschriften und
 die Bestimmungen des Privatrechts über den Schutz vor übermässigen Einwirkungen.
-
-4. Energiehaushalt
-a) Allgemeines 8)
-
-b) Erweiterte
-Anforderungen an Neubauten 14)
-
-18
-
 Art. 42
-1 Bei Bauten und Anlagen, welche geheizt oder gekühlt werden
-können, sind alle notwendigen Vorkehren zu treffen, damit niedrige, dem jeweiligen Stand der Technik entsprechende Energiebedarfswerte sowie entsprechend niedrige Verluste an Wärme und
+1
+Bei Bauten und Anlagen, welche geheizt oder gekühlt werden 4. Energiekönnen, sind alle notwendigen Vorkehren zu treffen, damit niedri- a) haushalt
+Allgemeines 8)
+ge, dem jeweiligen Stand der Technik entsprechende Energiebedarfswerte sowie entsprechend niedrige Verluste an Wärme und
 Kälte erreicht werden. Auf die wirtschaftliche Tragbarkeit ist Rücksicht zu nehmen; überwiegende öffentliche Interessen sind zu
 wahren. Diese Anforderungen sind zu beachten:
 a) bei Neubauten und bewilligungspflichtigen Änderungen bestehender Bauten und Anlagen, die sich wesentlich auf den Energiehaushalt des Gebäudes auswirken;
 b) bei Neuinstallationen sowie bei Ersatz und wesentlichen Änderungen haustechnischer Anlagen oder Anlagen im Freien wie
 Heizungs-, Wassererwärmungs-, Lüftungs-, Klima- und Kühlanlagen.
 2 Sofern kein Baubewilligungsverfahren erforderlich ist, sorgt die
-Eigentümerin bzw. der Eigentümer oder die bzw. der Nutzungsberechtigte selbst für die Einhaltung der energierechtlichen Vorschriften.
+Eigentümerin bzw. der Eigentümer oder die bzw. der Nutzungsbe-
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+19
+
+700.100
+
+Baugesetz
+rechtigte selbst für die Einhaltung der energierechtlichen Vorschriften.
 3
 Bei bestehenden Bauten sind durch Wärmedämm-Massnahmen
-bedingte Abweichungen von Grenzabstand, Baulinie, Ausnützungsziffer und Gebäudeabmessung zulässig.
-4
-Der Regierungsrat erlässt die näheren Vorschriften und legt die
+bedingte Abweichungen von Grenzabstand, Baulinie, Ausnützungsziffer und Gebäudeabmessung zulässig. Bei beheizten neuen Gebäuden, welche mindestens den Minergie-, MuKEn-Standard
+oder einen vergleichbaren Baustandard erreichen, wird die Überschreitung von maximal 20 cm für die Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energien bei
+der Berechnung insbesondere der Gebäudehöhe, der Gebäude-,
+Grenz-, Gewässer-, Strassen- oder Parkplatzabstände und bei den
+Baulinien nicht mitgezählt. 23)
+4 Der Regierungsrat erlässt die näheren Vorschriften und legt die
 zulässigen Energiebedarfswerte sowie die Wärme- und Kälteverluste fest. Die Einhaltung dieser Vorschriften kann der privaten
 Kontrolle unterstellt werden. Das Baudepartement unterstützt die
 Gemeinden beim Vollzug.
+
+b) Erweiterte
+Anforderungen an Neubauten 14)
+
 Art. 42a 14)
 1 Neubauten und Erweiterungen von bestehenden Bauten (Aufstockungen, Anbauten etc.) sind so zu bauen und auszurüsten, dass
 höchstens 80 % des zulässigen Wärmebedarfs für Heizung und
 Warmwasser mit nicht erneuerbaren Energien gedeckt werden.
 2 Der Regierungsrat regelt die Berechnung des Standard-Wärmebedarfs und die Ausnahmen.
 
-Schaffhauser Rechtsbuch 1997
-
-Baugesetz
-
-700.100
-
 Art. 42b 9)
-1 In zentral beheizten Neubauten mit mindestens fünf Wärme- c) Verbrauchsabhängige
-bezügern sind die Kosten des Wärmeverbrauchs für Heizung und
+1
+c) VerbrauchsIn zentral beheizten Neubauten mit mindestens fünf Wärmeabhängige
+bezügern
+sind die Kosten des Wärmeverbrauchs für Heizung und
 Heiz- und
 Warmwasser zu mindestens 60 Prozent nach dem tatsächlichen
-WarmwasserkostenVerbrauch abzurechnen.
+Warmwasserkosten- Verbrauch abzurechnen.
 abrechnung
 2 Bestehende Gebäude mit zentraler Wärmeversorgung für fünf
 oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des
@@ -847,8 +898,18 @@ sind pro Gebäude mit den Geräten zur Erfassung des Wärmeverbrauchs für Heizu
 Gebäuden die Gebäudehülle zu über 75 % saniert wird. 14)
 4 Die Gebäudeeigentümer haben die notwendigen Geräte zur Erfassung und Regulierung des individuellen Wärmeverbrauchs für
 Heizung und Warmwasser zu installieren und zu unterhalten. 14)
-5 Der Regierungsrat regelt die Einzelheiten und die Ausnahmen
+20
+
+Schaffhauser Rechtsbuch 1997
+
+Baugesetz
+
+700.100
+
+5
+Der Regierungsrat regelt die Einzelheiten und die Ausnahmen
 durch eine Verordnung. 14)
+
 Art. 42c 14)
 1 Die Erstellung von Elektrizitätserzeugungsanlagen mit fossilen d) ElektrizitätserzeugungsBrennstoffen ist zulässig, wenn die im Betrieb entstehende Wärme
 anlagen 14)
@@ -858,35 +919,17 @@ Wärme fachgerecht und weitgehend genutzt wird.
 3 Ausgenommen von der Wärmenutzung sind Elektrizitätserzeugungsanlagen, die keine Verbindung zum öffentlichen Elektrizitätsverteilnetz haben, die Notstrom erzeugen oder die für Probeläufe
 von höchstens 50 Stunden pro Jahr betrieben werden.
 Art. 42d 9)
-1 Die Abnahme und die Vergütung der von unabhängigen Pro- e) Anschlussbedingungen für
+Die Abnahme und die Vergütung der von unabhängigen Pro- e) Anschlussbedingungen für
 duzenten angebotenen Überschussenergie sowie die Anschlussunabhängige
 bedingungen für unabhängige Produzenten richten sich nach BunProduzenten
 desrecht.
 2 In Streitfällen setzt der Regierungsrat die Anschlussbedingungen
 für unabhängige Produzenten fest.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-19
-
-700.100
-
-Baugesetz
-
-f) Förderprogramm
-Energie
-
-1 Der Kanton erstellt ein Förderprogramm Energie, welches perio-
+1
 
 Art. 42e 9)
-
-g) Ortsfeste
-elektrische
-Widerstandsheizungen
-
-disch dem Stand der Technik und neuen Entwicklungen angepasst
+1 Der Kanton erstellt ein Förderprogramm Energie, welches perio- f) Förderdisch dem Stand der Technik und neuen Entwicklungen angepasst programm
+Energie
 wird.
 2 Beiträge werden für Projekte und Aktionen geleistet, die der rationellen Energienutzung, der Nutzung erneuerbarer Energien und
 der Nutzung von Umgebungs-, Erd- und Abwärme dienen. In der
@@ -897,8 +940,40 @@ zinsloses Darlehen gewährt werden.
 4 Der Gesamtbetrag der jährlich zu vergebenden Beiträge und Darlehen hängt von der Ausgabenbewilligung durch den Kantonsrat
 auf dem Budgetweg ab. Er beträgt im Minimum Fr. 200'000.--. Auf
 Beiträge oder Darlehen besteht kein Rechtsanspruch.
-Art. 42f 13)
+
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+21
+
+700.100
+
+Baugesetz
+
+g) Ortsfeste
+elektrische
+Widerstandsheizungen
+
 1 Die Neuinstallation ortsfester elektrischer Widerstandsheizungen
+
+Art. 42f 13)
+
+h) Kühlung und
+Befeuchtung
+
+i) Grenzwerte
+für
+Elektrizitätsbedarf
+
+j) Beheizte
+Freibäder
+
+k) Heizungen im
+Freien
+
+22
+
 zur Gebäudebeheizung ist nicht zulässig. Notheizungen sind in
 begrenztem Umfang zulässig.
 2 Der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit
@@ -908,26 +983,23 @@ Wasserverteilsystem sind innert 10 Jahre durch Anlagen mit dem
 Stand der Technik zu ersetzen.
 4 Eine ortsfeste elektrische Widerstandsheizung darf nicht als Zusatzheizung eingesetzt werden.
 Art. 42g 13)
-
-h) Kühlung und
-Befeuchtung
-
 1 Für Neuanlagen und beim Ersatz für bestehende Anlagen für die
-
-i) Grenzwerte
-für
-Elektrizitätsbedarf
-
-Art. 42h 13)
-Neubauten und Umnutzungen, welche Geschossflächen von insgesamt mehr als 1'000 m2 für Dienstleistungen, gewerbliche oder
-öffentliche Nutzungen enthalten, haben für diese Flächen die vom
-Regierungsrat für verbindlich erklärten Grenzwerte für den spezifi-
-
-20
-
 Kühlung, Be- und Entfeuchtung von Räumen sind besonders effiziente Anlagen einzusetzen oder diese sind mit erneuerbarer
 Energie zu betreiben.
 2 Der Regierungsrat regelt die Einzelheiten.
+Art. 42h 13)
+Neubauten und Umnutzungen, welche Geschossflächen von insgesamt mehr als 1'000 m2 für Dienstleistungen, gewerbliche oder
+öffentliche Nutzungen enthalten, haben für diese Flächen die vom
+Regierungsrat für verbindlich erklärten Grenzwerte für den spezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und Kälte einzuhalten.
+Art. 42i 13)
+1 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn
+sie mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer
+Abwärme betrieben werden.
+2 Elektrische Wärmepumpen dürfen zur Beheizung eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+Art. 42j 13)
+Der Bau neuer und die Sanierung bestehender ortsfester Heizungen im Freien sind nur zulässig, wenn sie mit erneuerbarer
+
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -935,23 +1007,9 @@ Baugesetz
 
 700.100
 
-schen Elektrizitätsbedarf für Beleuchtung, Lüftung und Kälte einzuhalten.
-Art. 42i 13)
-1 Der Bau neuer und die Sanierung bestehender beheizter Freiluft- j) Beheizte
-Freibäder
-bäder sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn
-sie mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer
-Abwärme betrieben werden.
-2 Elektrische Wärmepumpen dürfen zur Beheizung eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
-Art. 42j 13)
-Der Bau neuer und die Sanierung bestehender ortsfester Hei- k) Heizungen im
-Freien
-zungen im Freien sind nur zulässig, wenn sie mit erneuerbarer
 Energie oder mit nicht anderweitig nutzbarer Abwärme betrieben
 werden.
 2 Ausnahmen können bewilligt werden, wenn:
-1
-
 a) die Sicherheit von Personen und Sachen oder der Schutz technischer
 Einrichtungen den Betrieb einer Heizung im Freien erfordert und
 
@@ -964,21 +1022,25 @@ verbrauch von mehr als einer halben Gigawattstunde können Grossverbraudurch die
 Energieverbrauch zu analysieren und zumutbare Massnahmen zur
 Verbrauchsoptimierung zu realisieren.
 2 Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe von der zuständigen kantonalen Behörde vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie die zuständige kantonale Behörde von der Einhaltung näher zu bezeichnender energetischer Vorschriften entbinden.
+Art. 42l 13)
+Wird in Gerichts- oder Verwaltungsverfahren auf einen Energie- m) Gebäudeenergieausweis für Gebäude abgestellt, ist der vom zuständigen Deparausweis
+tement bezeichnete kantonale Gebäudeenergieausweis zu verwenden.
+Art. 42m 13)
+1 Fossile Feuerungsanlagen, welche älter als 15 Jahre sind und n) CO2
+Reduktion
+eine Feuerungsleistung von mehr als 500kW aufweisen, haben bei
+fossiler
+Feuerungen
+einem Ersatz der Anlage die CO2 – Emissionen deutlich zu reduzieren.
+2 Der Regierungsrat regelt die Einzelheiten und Ausnahmen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-21
+23
 
 700.100
-
-m) Gebäudeenergieausweis
-
-n) CO2
-Reduktion
-fossiler
-Feuerungen
 
 VI. Besondere
 Bestimmungen
@@ -990,29 +1052,28 @@ b) Abbaubewilligung
 
 2. Campingplätze
 
-22
+3. Parzellierung
+und Grenzverlegung
+
+4. Wiederaufbaupflicht
+
+24
 
 Baugesetz
-Art. 42l 13)
-Wird in Gerichts- oder Verwaltungsverfahren auf einen Energieausweis für Gebäude abgestellt, ist der vom zuständigen Departement bezeichnete kantonale Gebäudeenergieausweis zu verwenden.
-Art. 42m 13)
-1 Fossile Feuerungsanlagen, welche älter als 15 Jahre sind und
-eine Feuerungsleistung von mehr als 500kW aufweisen, haben bei
-einem Ersatz der Anlage die CO2 – Emissionen deutlich zu reduzieren.
-2 Der Regierungsrat regelt die Einzelheiten und Ausnahmen.
 Art. 43
-1 Der Materialabbau hat nach einem von der Gesuchstellerin oder
+Der Materialabbau hat nach einem von der Gesuchstellerin oder
 vom Gesuchsteller zu erarbeitenden und von der Bewilligungsbehörde zu genehmigenden Abbau- und Wiederherstellungsplan
 nach Vorgabe des Quartierplanes gemäss Art. 17 Abs. 4 zu erfolgen.
 2 Der Abbau- und Wiederherstellungsplan hat über Fläche, Volumen, Zeitraum und Etappierung des Abbaus sowie über die Erschliessung, die Transportwege und -mittel Auskunft zu geben. Er
 hat auch Angaben über die vorgesehene Wiederherstellung für die
 Folgenutzung zu enthalten.
+1
+
 Art. 44
 1 Die Abbaubewilligung ist zu befristen. Sie kann auf begründetes
 Gesuch hin verlängert werden. Bauten und Anlagen hat die Inhaberin oder der Inhaber nach Beendigung des Abbaus auf eigene
 Kosten zu entfernen.
-2
-Die Einhaltung der im Abbau- und Wiederherstellungsplan sowie
+2 Die Einhaltung der im Abbau- und Wiederherstellungsplan sowie
 in der Abbaubewilligung enthaltenen Bedingungen und Auflagen
 ist mit der Erteilung der Bewilligung durch eine von der Behörde
 festzusetzende Garantieleistung sicherzustellen.
@@ -1020,6 +1081,19 @@ Art. 45
 Über längere Zeit betriebene Zelt- und Campingplätze dürfen nur
 auf erschlossenen Grundstücken in den dafür ausgeschiedenen
 Zonen bewilligt werden.
+Art. 46
+1
+Begehren auf Unterteilung von Grundstücken und Grenzverlegungen in Baugebieten sind vom kantonalen Amt für Geoinformation 20) von Amtes wegen dem zuständigen Gemeinderat bekanntzugeben. Dieser hat darüber zu entscheiden.
+2
+Der Gemeinderat hat allfällige sich aus der Grundstücksteilung
+oder Grenzverlegung ergebende Nutzungsbeschränkungen auf
+Kosten der Grundeigentümerin oder des Grundeigentümers im
+Grundbuch anmerken zu lassen.
+Art. 47
+1
+Wird ein Gebäude, das zu einer Bauflucht der geschlossenen
+Bauweise gehört oder aus anderen Gründen für das Ortsbild von
+hervorragender Bedeutung ist, abgebrochen, durch eine Feuers-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1027,22 +1101,10 @@ Baugesetz
 
 700.100
 
-Art. 46
-1 Begehren auf Unterteilung von Grundstücken und Grenzverle- 3. Parzellierung
-und Grenzgungen in Baugebieten sind vom kantonalen Amt für Geoinformaverlegung
-20)
-tion
-von Amtes wegen dem zuständigen Gemeinderat bekanntzugeben. Dieser hat darüber zu entscheiden.
-2 Der Gemeinderat hat allfällige sich aus der Grundstücksteilung
-oder Grenzverlegung ergebende Nutzungsbeschränkungen auf
-Kosten der Grundeigentümerin oder des Grundeigentümers im
-Grundbuch anmerken zu lassen.
-Art. 47
-1 Wird ein Gebäude, das zu einer Bauflucht der geschlossenen 4. Wiederaufbaupflicht
-Bauweise gehört oder aus anderen Gründen für das Ortsbild von
-hervorragender Bedeutung ist, abgebrochen, durch eine Feuersbrunst oder auf andere Weise zerstört, muss es wieder aufgebaut
+brunst oder auf andere Weise zerstört, muss es wieder aufgebaut
 werden, wenn Gründe der Siedlungsgestaltung dies gebieten.
-2 Hat die Eigentümerin oder der Eigentümer innert fünf Jahren seit
+2
+Hat die Eigentümerin oder der Eigentümer innert fünf Jahren seit
 dem Abbruch oder der Zerstörung kein Bauprojekt eingereicht oder
 trotz erteilter Baubewilligung mit dem Bau nicht begonnen, kann
 die Gemeinde nach einer letzten befristeten Mahnung das Grundstück enteignen und es zum Zwecke des Wiederaufbaus veräussern oder den Wiederaufbau selbst vornehmen.
@@ -1059,32 +1121,39 @@ Altrechtliche Bauten und Anlagen,
 Ausnahmebewilligungen
 
 Art. 48
-1 Bestehende Bauten und Anlagen, die den neuen Vorschriften I.
-Besitzstandsnicht entsprechen, sind im Rahmen der nachfolgenden Bestim- 1. garantie
+1
+Bestehende Bauten und Anlagen, die den neuen Vorschriften I. Besitzstandsnicht entsprechen, sind im Rahmen der nachfolgenden Bestim- 1. garantie
 Grundsatz
 mungen in ihrem Bestand garantiert.
-Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-23
-
-700.100
-
-Baugesetz
 2
 Sie dürfen erneuert oder teilweise geändert werden, wenn der
 bisherige Zustand hinsichtlich Form, Stellung, Gestaltung, Umfang
 und Nutzung im wesentlichen erhalten bleibt.
-3
-Unter den gleichen Voraussetzungen können sie innert fünf Jahren wieder aufgebaut werden, wenn ihre Zerstörung auf einen von
-der Eigentümerin oder vom Eigentümer nicht verschuldeten Schadenfall zurückzuführen ist und der Wiederaufbau nicht wichtigen
-Anliegen der Raumplanung widerspricht.
+3 Unter den gleichen Voraussetzungen können sie innert fünf Jahren wieder aufgebaut werden, wenn der Wiederaufbau nicht wichtigen Anliegen der Raumplanung widerspricht, die Rechtswidrigkeit
+nicht verstärkt und eine gute Gesamtwirkung erreicht wird. 23)
 4 Soweit Bauten und Anlagen ausserhalb der Bauzonen nicht mehr
 zonenkonform sind, gelten für sie die Vorschriften des Bundesrechts. 6)
+Art. 49
+Bestehende altrechtliche Bauten und Anlagen dürfen erweitert 2. Erweiterung
+und Zweckoder in ihrer Zweckbestimmung geändert werden, wenn die
+änderung
+1
 
-2. Erweiterung
-und Zweckänderung
+Schaffhauser Rechtsbuch 1997
+
+1/2019
+
+25
+
+700.100
+
+Baugesetz
+Rechtswidrigkeit dadurch nicht wesentlich verstärkt wird und keine
+überwiegenden privaten oder öffentlichen Interessen entgegenstehen. 23)
+2
+Zonenfremde gewerbliche oder industrielle Betriebe innerhalb der
+Bauzonen dürfen erweitert werden, wenn dadurch insgesamt eine
+Verbesserung eintritt.
 
 II. Anpassungspflicht
 
@@ -1097,16 +1166,12 @@ Bauzonen
 a) Neubau und
 Zweckänderung
 
-24
-
-Art. 49
-Bestehende altrechtliche Bauten und Anlagen dürfen erweitert
-oder in ihrer Zweckbestimmung geändert werden, wenn die
-Rechtswidrigkeit dadurch nicht verstärkt wird und keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen.
-2 Zonenfremde gewerbliche oder industrielle Betriebe innerhalb der
-Bauzonen dürfen erweitert werden, wenn dadurch insgesamt eine
-Verbesserung eintritt.
-1
+b) Landwirtschaftliche
+Wohnbauten
+und unter
+Schutzgestellte
+Bauten und
+Anlagen
 
 Art. 50
 Mit der Bewilligung sind die erforderlichen Anpassungen an das
@@ -1118,6 +1183,28 @@ Die Errichtung oder Zweckänderung zonenfremder Bauten und Anlagen ausserhalb de
 a) der Zweck der Bauten und Anlagen einen Standort ausserhalb
 der Bauzonen erfordert und
 b) keine überwiegenden Interessen entgegenstehen.
+Art. 53 5)
+1
+Landwirtschaftliche Wohnbauten ausserhalb der Bauzonen dürfen im Rahmen des Bundesrechts zu landwirtschaftsfremden
+Wohnzwecken genutzt werden.
+2
+Unter Schutz gestellte Bauten und Anlagen ausserhalb der
+Bauzonen dürfen im Rahmen des Bundesrechts in ihrem Zweck
+geändert werden.
+
+F.
+
+I. Bewilligungspflicht
+
+26
+
+Bewilligungsverfahren
+
+Art. 54
+1 Bauten und Anlagen bedürfen der behördlichen Bewilligung.
+2 Dies gilt für alle Vorkehren, durch welche nachbarliche oder öffentliche Interessen berührt werden könnten, insbesondere für:
+a) die Errichtung neuer und die Erneuerung, Änderung und Erweiterung bestehender Hoch- und Tiefbauten, inkl. kulturhistorisch
+sowie gesundheits- oder baupolizeilich und energetisch be-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1125,31 +1212,9 @@ Baugesetz
 
 700.100
 
-Art. 53 5)
-1 Landwirtschaftliche Wohnbauten ausserhalb der Bauzonen dür- b) Landwirtschaftliche
-fen im Rahmen des Bundesrechts zu landwirtschaftsfremden
-Wohnbauten
-Wohnzwecken genutzt werden.
-und unter
-Schutz2
-Unter Schutz gestellte Bauten und Anlagen ausserhalb der
-gestellte
-Bauzonen dürfen im Rahmen des Bundesrechts in ihrem Zweck
-Bauten und
-Anlagen
-geändert werden.
-
-F.
-
-Bewilligungsverfahren
-
-Art. 54
-1 Bauten und Anlagen bedürfen der behördlichen Bewilligung.
-I. Bewilligungspflicht
-2 Dies gilt für alle Vorkehren, durch welche nachbarliche oder öffentliche Interessen berührt werden könnten, insbesondere für:
-a) die Errichtung neuer und die Erneuerung, Änderung und Erweiterung bestehender Hoch- und Tiefbauten, inkl. kulturhistorisch
-sowie gesundheits- oder baupolizeilich und energetisch bedeutsame bauliche Massnahmen im Freien und im Inneren bestehender Bauten;
-b) die Änderung der Zweckbestimmung von Bauten und Anlagen;
+deutsame bauliche Massnahmen im Freien, an der Aussenhülle und im Innern bestehender Bauten; 23)
+b) die Änderung der Zweckbestimmung von Bauten und Anlagen
+oder Teilen hiervon; 23)
 c) den Abbruch oder die Wiederherstellung einer Baute oder eines Teils davon;
 d) die Errichtung von Jauchegruben sowie von Mauern und Einfriedungen, wenn sie die Höhe von 1,50 m übersteigen; 5)
 e) die Einrichtung von Abstellflächen für Motorfahrzeuge, Lagerungsplätzen, Ablagerungs- und Materialentnahmestellen, Zeltund Campingplätzen;
@@ -1161,23 +1226,28 @@ umfassen; 5)
 h) provisorische Bauten und Fahrnisbauten, welche über längere
 Zeiträume abgestellt oder ortsfest verwendet werden, wie
 Wohnwagen und Treibhäuser.
-3 Bei öffentlichen Bauten gilt das in diesem Abschnitt geregelte
+3
+Bei öffentlichen Bauten gilt das in diesem Abschnitt geregelte
 Verfahren nur soweit, als die einschlägigen Gesetze nichts anderes vorschreiben.
-4 Nach technischen Normen geprüfte Anlagen zur Nutzung von
-Sonnenenergie auf Dächern in Bauzonen bedürfen, soweit sie 35
-m2 nicht überschreiten und eine zusammenhängende, die übrige
-Dachfläche um höchstens 20 cm überragende Fläche bilden, keiner behördlichen Bewilligung. In Ortsbildschutzzonen sowie auf
+4
+In Bau- und in Landwirtschaftszonen bedürfen auf Dächern genügend angepasste Solaranlagen keiner Baubewilligung. Solche
+Vorhaben sind der zuständigen Behörde zu melden. Solaranlagen
+auf Kultur- und Naturdenkmälern von kantonaler oder nationaler
+Bedeutung bedürfen stets einer Baubewilligung. Sie dürfen solche
+Denkmäler nicht wesentlich beeinträchtigen. Die Gemeinden können für Solaranlagen bestimmte, ästhetisch wenig empfindliche
+Typen von Bauzonen festlegen, in denen auch Solaranlagen, die
+nicht auf Dächern angebracht werden, ohne Baubewilligung erstellt
+werden können. Grundsätzlich gehen die Interessen an der Nutzung der Solarenergie auf bestehenden oder neuen Bauten den
+ästhetischen Anliegen vor. 23)
+5 Mit Ausnahme von Abs. 4 richtet sich die Bewilligungspflicht ausschliesslich nach kantonalem Recht. Bauliche Massnahmen geringfügiger Bedeutung sind durch Verordnung von der Bewilligungspflicht zu befreien. Von der Bewilligungspflicht befreite Massnahmen haben keine Grenzabstandsvorschriften und keinen Baulinienabstand einzuhalten. Wird eine Strasse oder ein Platz nachträglich erweitert, sind von der Baubewilligungspflicht befreite bauliche Massnahmen ohne Anspruch auf Entschädigung zu entfernen. 22)
+
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
-25
+27
 
 700.100
-
-Baugesetz
-wertvollen denkmalgeschützten oder -inventarisierten Gebäuden
-sind solche Anlagen bewilligungspflichtig. Der Regierungsrat bezeichnet die entsprechenden technischen Normen. 13)
 
 II. Bewilligungsvoraussetzungen
 
@@ -1187,14 +1257,23 @@ Behörde
 
 2. Baudepartement
 
-26
+IV. Verfahren
+1. Gesuchsunterlagen und
+Einreichung
+des Gesuchs
 
+28
+
+Baugesetz
 Art. 55
-1 Bauten und Anlagen werden bewilligt, wenn sie den Vorschriften
+Bauten und Anlagen werden bewilligt, wenn sie den Vorschriften
 und Planungen von Bund, Kanton und Gemeinde genügen.
-2 Der Abbruch von Bauten und Anlagen wird bewilligt, wenn nicht
+2
+Der Abbruch von Bauten und Anlagen wird bewilligt, wenn nicht
 überwiegende Interessen des Ortsbildschutzes oder der Erhaltung
 kulturell wertvoller Bausubstanz entgegenstehen.
+1
+
 Art. 56
 1 Zuständig für die Erteilung der Bewilligung ist mit Ausnahme der
 in Art. 57 aufgeführten Vorhaben der Gemeinderat.
@@ -1202,23 +1281,24 @@ in Art. 57 aufgeführten Vorhaben der Gemeinderat.
 zu behandeln sind, ist der Gemeinderat zuständig. Er kann ein Referat oder Amt als zuständig erklären, ebenso für die Vorprüfung
 des Baugesuches.
 Art. 57
-1
-Das Baudepartement ist zuständig für die Erteilung von Ausnahmebewilligungen sowie von Bewilligungen für:
+1 Das Baudepartement ist zuständig für die Erteilung von Ausnahmebewilligungen sowie von Bewilligungen für:
 a) sämtliche Bauvorhaben ausserhalb der Bauzonen; 14)
 b) Materialabbaustellen und Deponieplätze;
 c) industrielle und gewerbliche Bauvorhaben;
-d) Bauten und Anlagen mit grosser Personenbelegung wie Spitäler, Heime, Schulhäuser, Theater, Konzerträume, Kirchen, Versammlungslokale, Sportstadien, Mehrzweckhallen und Vergnügungslokale;
-e) landwirtschaftliche Bauvorhaben;
-f) Einstellhallen für Motorfahrzeuge, Tiefgaragen und Garagen für
-gewerbliche Zwecke;
-g) die Schaffung von Räumen zum Lagern feuergefährlicher und
-explosiver Stoffe;
+d) Spitäler, Heime, Schulbauten, Theater, Konzerträume, Kirchen,
+Versammlungslokale, Sportstadien, Mehrzweckhallen, Vergnügungslokale sowie Bauten mit Räumen für eine Personenbelegung von mehr als 300 Personen; 23)
+e) der Landwirtschaft dienende Bauvorhaben; 23)
+f) Einstellhallen für Motorfahrzeuge, Tiefgaragen und Garagen
+(Parkings) mit einer Grundfläche von mehr als 600 m2; 23)
+g) Räume, in welchen feuergefährliche und explosive Stoffe gelagert werden; 23)
 h) Abwasserreinigungsanlagen, Regenbecken, Pumpwerke, Wasserreservoirs usw;
 i) Gebäude mit einer Höhe von mehr als 30 m (Hochhäuser). 21)
 2 Auf Antrag der Gemeinde kann der Regierungsrat zur Erteilung
 von Bewilligungen für Bauvorhaben gemäss Abs. 1 lit. c - f den
 Gemeinderat solcher Gemeinden als zuständig erklären, die eine
 fachlich qualifizierte Beurteilung gewährleisten.
+Art. 58
+1 Das Baugesuch hat in doppelter, in den Fällen von Art. 57 in dreifacher Ausführung, die zur Beurteilung des Gesuchs erforderli-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1226,13 +1306,7 @@ Baugesetz
 
 700.100
 
-Art. 58
-1 Das Baugesuch hat in doppelter, in den Fällen von Art. 57 in drei- IV. Verfahren
-Gesuchsunfacher Ausführung, die zur Beurteilung des Gesuchs erforderli- 1. terlagen
-und
-chen, von der Bauherrschaft oder ihrer bevollmächtigten VertreEinreichung
-des Gesuchs
-tung unterzeichneten Unterlagen zu enthalten, insbesondere:
+chen, von der Bauherrschaft oder ihrer bevollmächtigten Vertretung unterzeichneten Unterlagen zu enthalten, insbesondere:
 a) Angaben über die Zweckbestimmung der Baute oder Anlage
 sowie den Baubeschrieb, nötigenfalls mit detaillierter Berechnung der Ausnützung;
 b) einen aktuellen Situationsplan und allenfalls den Grundbuchauszug sowie die Bevollmächtigung zur Einreichung des Baugesuches; 14)
@@ -1263,30 +1337,28 @@ die Gesuchsunterlagen umgehend zur Vorprüfung an die Koordinationsstelle weiter
 abzugebende Weisung des Baudepartementes umschreibt die
 Einzelheiten.
 
+Art. 59
+1 Mit der Einreichung des Baugesuches ist auf dem Baugrundstück 2. Aussteckung
+eine Aussteckung vorzunehmen, aus der bei darstellbaren Vorhaben die Anordnung und der Verlauf von Tiefbauten, die künftige
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-27
+29
 
 700.100
 
-2. Aussteckung
+Baugesetz
+Gestalt von Hochbauten mit der Höhe des Dachgesimses und der
+Dachneigung sowie eine ins Gewicht fallende Umgebungsgestaltung ersichtlich sind.
+2
+Die Aussteckung muss bestehen bleiben, bis über das Baugesuch rechtskräftig entschieden ist.
 
 3. Vorprüfung
 
 4. Bekanntmachung
 
-28
-
-Baugesetz
-Art. 59
-Mit der Einreichung des Baugesuches ist auf dem Baugrundstück
-eine Aussteckung vorzunehmen, aus der bei darstellbaren Vorhaben die Anordnung und der Verlauf von Tiefbauten, die künftige
-Gestalt von Hochbauten mit der Höhe des Dachgesimses und der
-Dachneigung sowie eine ins Gewicht fallende Umgebungsgestaltung ersichtlich sind.
-2 Die Aussteckung muss bestehen bleiben, bis über das Baugesuch rechtskräftig entschieden ist.
-1
+30
 
 Art. 60
 1 Die örtliche Baubehörde prüft umgehend, ob die Unterlagen gemäss Art. 58 und die Aussteckung den Vorschriften entsprechen
@@ -1297,10 +1369,11 @@ Aussteckung kann insbesondere bei Zuständigkeit anderer Behörden auch noch sp�
 Art. 61
 1 Die örtliche Baubehörde schreibt Bau- und Ausnahmegesuche
 nach der Vorprüfung unverzüglich im Amtsblatt aus und zeigt sie
-den Anstösserinnen und Anstössern des Baugrundstückes - soweit
-bekannt - schriftlich an. Bedarf das Vorhaben weitere Bewilligungen nach kantonalem oder eidgenössischem Recht, sind die entsprechenden Gesuche nach Möglichkeit mit dem Baugesuch bekanntzumachen und öffentlich aufzulegen.
-2
-Die Bekanntmachung hat die nötigen Angaben über Ort und Art
+den Anstösserinnen und Anstössern des Baugrundstückes – soweit bekannt – schriftlich an. Bei Stockwerkeigentum genügt die
+Anzeige an den Verwalter. Bedarf das Vorhaben weitere Bewilligungen nach kantonalem oder eidgenössischem Recht, sind die
+entsprechenden Gesuche nach Möglichkeit mit dem Baugesuch
+bekanntzumachen und öffentlich aufzulegen. 23)
+2 Die Bekanntmachung hat die nötigen Angaben über Ort und Art
 des Vorhabens sowie über die Gesuchstellerin oder den Gesuchsteller zu enthalten.
 3
 Gleichzeitig mit der Bekanntmachung sind die Gesuchsunterlagen während 30 Tagen öffentlich aufzulegen. 5)
@@ -1354,9 +1427,9 @@ Zuständigkeit bei anderen Departementen liegt, holt es deren Bericht und Zustim
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-29
+31
 
 700.100
 
@@ -1368,7 +1441,7 @@ der Entscheide
 
 4. Entscheid
 
-30
+32
 
 Baugesetz
 Art. 66
@@ -1445,9 +1518,9 @@ und Anstösser im vereinfachten Verfahren ohne Auflage, Aussteckung und öffentl
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-31
+33
 
 700.100
 
@@ -1463,7 +1536,7 @@ IX. Verwirkung
 X. Änderung
 der Pläne
 
-32
+34
 
 Art. 71
 1
@@ -1543,9 +1616,9 @@ Entsorgungsanlagen ausserdem Anschlussgebühren und wieder-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-33
+35
 
 700.100
 
@@ -1561,7 +1634,7 @@ Beiträgen 14)
 3. Fälligkeit und
 Stundung 14)
 
-34
+36
 
 Art. 77
 1 Der Gemeinderat hat über die im Perimeterplan eingetragenen
@@ -1636,9 +1709,9 @@ nach dem Gesetz über den Rechtsschutz in Verwaltungssachen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-35
+37
 
 700.100
 
@@ -1682,7 +1755,7 @@ Widerrechtliche Gewinne sind einzuziehen. Dabei sind die Bestimmungen des StGB s
 3. Wiederherstellung des
 rechtmässigen Zustandes
 
-36
+38
 
 Art. 87
 1
@@ -1740,9 +1813,9 @@ Art. 96
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2019
 
-37
+39
 
 700.100
 
@@ -1785,7 +1858,7 @@ Art. 4 Abs. 2
 durch die Gemeinde im Amtsblatt auszuschreiben und,
 wenn möglich mit den übrigen Gesuchsunterlagen des
 Werkes, für das gerodet werden soll, während 30 Tagen öffentlich aufzulegen.
-38
+40
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1811,7 +1884,6 @@ Art. 92
 1 Dieses Gesetz tritt nach seiner Annahme durch das Volk auf ei- 4. Inkrafttreten
 nen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft 2).
 2 Es ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-
 Fussnoten:
 1) Berichtigung durch das Büro des Kantonsrates infolge eines sinnstörenden Versehens (analog Art. 28 Abs. 3 des Gesetzes über den
 Kantonsrat).
@@ -1829,17 +1901,18 @@ Kantonsrat).
 11) SHR 711.100.
 12) Fassung gemäss G vom 9. November 2009, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
+13) Eingefügt durch G vom 6. September 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1303, S. 1816).
+
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
-39
+41
 
 700.100
 
 Baugesetz
-13) Eingefügt durch G vom 6. September 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1303, S. 1816).
 14) Fassung gemäss G vom 6. September 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1303, S. 1816).
 15) Fassung gemäss G vom 6. September 2010, in Kraft getreten am
@@ -1876,8 +1949,12 @@ eidgenössischen Gewässerschutzgesetzgebung.
 1. Januar 2014 (Amtsblatt 2013, S. 1801).
 21) Eingefügt durch G vom 31. Oktober 2016, in Kraft getreten am
 1. März 2017 (Amtsblatt 2016 S. 1743, Amtsblatt 2017 S. 282).
+22) Eingefügt durch G vom 2. Juli 2018, in Kraft getreten am 1. Januar
+2019 (Amtsblatt 2018, S. 1141, S. 2122).
+23) Fassung gemäss G vom 2. Juli 2018, in Kraft getreten am 1. Januar
+2019 (Amtsblatt 2018, S. 1141, S. 2122).
 
-40
+42
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1934,9 +2011,9 @@ Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2019
 
-41
+43
 
 700.100
 
@@ -1992,7 +2069,7 @@ Rückspringende Gebäudeteile
 Rückspringende Gebäudeteile sind gegenüber der Hauptfassade
 zurückversetzt.
 
-42
+44
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2055,9 +2132,9 @@ Balkenlage bestimmt wird.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2019
 
-43
+45
 
 700.100
 
@@ -2116,7 +2193,7 @@ Gebäudeabstand
 Der Gebäudeabstand ist die Entfernung zwischen den projizierten
 Fassadenlinien zweier Gebäude.
 
-44
+46
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2176,9 +2253,9 @@ Schaffhauser Rechtsbuch 1997
 GFZ = ΣGF_
 aGSF
 
-1/2011
+1/2019
 
-45
+47
 
 700.100
 
@@ -2233,7 +2310,7 @@ Als anrechenbare Grünfläche gelten natürliche und/oder bepflanzte Bodenfläch
 die nicht als Abstellflächen dienen.
 Grünflächenziffer =
 
-46
+48
 
 anrechenbare Grünfläche
 _
