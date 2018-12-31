@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20130101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.111
 
 (OAF)1
-del 26 maggio 1961 (Stato 1° gennaio 2013)
+del 26 maggio 1961 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -44,6 +44,10 @@ Competenze delle rappresentanze svizzere
 Le rappresentanze svizzere sostengono l’applicazione dell’assicurazione facoltativa.
 Se necessario fanno da tramite tra gli assicurati e la Cassa di compensazione e possono essere consultate segnatamente per trattare gli affari della loro circoscrizione
 consolare menzionati qui di seguito:
+a.
+
+fornire informazioni sull’assicurazione facoltativa;
+
 RU 1961 439
 1
 Nuovo testo del tit. giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
@@ -71,10 +75,6 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 831.111
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-a.
-
-fornire informazioni sull’assicurazione facoltativa;
 
 b.
 
@@ -143,7 +143,7 @@ Introdotto dal n. I dell’O del 7 apr. 2004 (RU 2004 2027). Abrogato dal n. II 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001
 (RU 2000 2828).
 
-Assicurazione facoltativa degli Svizzeri dell’estero
+Assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità. O
 
 831.111
 
@@ -273,11 +273,11 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5633).
 
-831.111
-
-Assicurazione facoltativa degli Svizzeri dell’estero
+Assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità. O
 
 Art. 13b28
+
+831.111
 
 Aliquota di contribuzione per l’AVS/AI
 
@@ -285,33 +285,33 @@ Aliquota di contribuzione per l’AVS/AI
 
 contributi degli assicurati che esercitano un’attività lucrativa ammontano al
 9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il
-contributo minimo di 914 franchi annui.
+contributo minimo di 922 franchi annui.
 
-2 Gli assicurati che non esercitano un’attività lucrativa pagano un contributo sulla
+2 Gli assicurati che non esercitano un’attività lucrativa pagano un contributo, com-
 
-base della loro sostanza e del reddito conseguito in forma di rendita. Il contributo è
-compreso tra 914 e 22 850 franchi annui. È calcolato come segue:
-Sostanza o reddito annuo
-conseguito in forma di rendita
-moltiplicato per 20
+preso tra 922 e 23 050 franchi annui, sulla base della loro sostanza e del reddito
+conseguito in forma di rendita. Il contributo è calcolato come segue:
+Sostanza o reddito annuo conseguito in forma
+di rendita moltiplicato per 20
 
 Contributo annuo
 (AVS+AI)
-
-Franchi
-
-Franchi
 
 Supplemento per ogni 50 000 franchi
 ulteriori di sostanza o di reddito
 conseguito in forma di rendita
 moltiplicato per 20
+
 Franchi
 
-914
+Franchi
+
+Franchi
+
+922
 980
 3 332
-22 850
+23 050
 
 –
 98
@@ -355,7 +355,7 @@ Durante l’anno contributivo gli assicurati possono versare periodicamente acco
 31
 
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I
-dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6337).
+dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3531).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
 RS 831.101
@@ -432,7 +432,7 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 (RU 2007 1359).
 Abrogato dal n. I dell’O del 7 lug. 1982, con effetto dal 1° gen. 1983 (RU 1982 1282).
 
-Assicurazione facoltativa degli Svizzeri dell’estero
+Assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità. O
 
 831.111
 
@@ -553,7 +553,7 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
 Abrogati dal n. I dell’O del 18 ott. 2000, con effetto dal 1° gen. 2001 (RU 2000 2828).
 
-Assicurazione facoltativa degli Svizzeri dell’estero
+Assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità. O
 
 831.111
 
@@ -592,7 +592,11 @@ pensionamento.
 
 uno Stato membro della Comunità europea a uno Stato non membro rimangono
 assicurati facoltativamente oltre tale data.
+4 Sino al 31 dicembre 2001, le persone assicurate facoltativamente che adempiono i
 
+requisiti di cui all’articolo 1 capoverso 4 lettera c LAVS sono trasferite, su semplice
+domanda, all’assicurazione obbligatoria e quindi alla Cassa di compensazione del
+coniuge.
 52
 53
 54
@@ -617,12 +621,6 @@ RU 2000 2828
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-4 Sino al 31 dicembre 2001, le persone assicurate facoltativamente che adempiono i
-
-requisiti di cui all’articolo 1 capoverso 4 lettera c LAVS sono trasferite, su semplice
-domanda, all’assicurazione obbligatoria e quindi alla Cassa di compensazione del
-coniuge.
-
 Disposizioni finali della modifica del 16 marzo 200758
 1 I contributi per gli anni che precedono l’entrata in vigore della presente modifica
 
@@ -638,7 +636,7 @@ verso 2 finora in vigore sono applicabili ai servizi AVS/AI ancora in attività 
 
 RU 2007 1359. Vedi anche all.
 
-Assicurazione facoltativa degli Svizzeri dell’estero
+Assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità. O
 
 831.111
 Allegato59
@@ -663,7 +661,10 @@ b.
 
 la tenuta di un registro delle persone assicurate facoltativamente;
 
-c.62 la determinazione dei contributi;
+c.62
+
+la determinazione dei contributi;
+
 d.
 
 la riscossione dei contributi, in quanto non siano pagati direttamente alla
@@ -692,6 +693,7 @@ Cassa di compensazione.66
 1bis La Cassa di compensazione rimborsa nel loro importo effettivo al Dipartimento
 federale degli affari esteri le spese per il personale e per il materiale dei servizi
 AVS/AI.67
+
 59
 60
 61
@@ -724,10 +726,7 @@ a destinazione dell’Ufficio federale delle assicurazioni sociali e della Cassa
 rappresentanze svizzere.68
 2bis L’ispezione dei servizi AVS/AI è affidata alla Cassa di compensazione.69
 
-Art. 570
-
-Obbligo di fornire informazioni
-
+Art. 570 Obbligo di fornire informazioni
 Gli assicurati sono tenuti a fornire alla rappresentanza svizzera, al servizio AVS/AI,
 alla Cassa di compensazione e all’Ufficio AI per gli assicurati residenti all’estero
 tutte le informazioni necessarie all’applicazione dell’assicurazione facoltativa e, a
@@ -753,7 +752,11 @@ dalla Cassa di compensazione in franchi svizzeri ad un rappresentante designato 
 Svizzera. Se ciò appare sufficientemente sicuro, la Cassa di compensazione può
 autorizzare il pagamento su un conto postale o bancario, in Svizzera o nel Paese di
 residenza dell’avente diritto.74
+Art. 21 cpv. 2
+2 I certificati devono essere di regola attestati dalle competenti autorità del Paese di
 
+domicilio. Su richiesta dell’avente diritto o della Cassa di compensazione, sono
+attestati dalla rappresentanza svizzera o dal servizio AVS/AI.75
 68
 69
 70
@@ -761,6 +764,7 @@ residenza dell’avente diritto.74
 72
 73
 74
+75
 
 12
 
@@ -771,25 +775,4 @@ RU 2000 2828
 RU 1999 2685
 RU 1999 2685
 RU 1996 686, 1982 1282
-
-Assicurazione facoltativa degli Svizzeri dell’estero
-
-831.111
-
-Art. 21 cpv. 2
-2 I certificati devono essere di regola attestati dalle competenti autorità del Paese di
-
-domicilio. Su richiesta dell’avente diritto o della Cassa di compensazione, sono
-attestati dalla rappresentanza svizzera o dal servizio AVS/AI.75
-
-75
-
 RU 1999 2685
-
-13
-
-831.111
-
-14
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20130101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.111
 
 (VFV)1
-vom 26. Mai 1961 (Stand am 1. Januar 2013)
+vom 26. Mai 1961 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -39,7 +39,8 @@ Art. 38
 Aufgaben der Auslandsvertretungen
 
 Die Auslandsvertretungen unterstützen die Durchführung der freiwilligen Versicherung. Bei Bedarf vermitteln sie zwischen den Versicherten und der Ausgleichskasse
-
+und können namentlich für die Erfüllung folgender Aufgaben ihres Konsularbezirks
+herangezogen werden:
 AS 1961 419
 1
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
@@ -69,8 +70,6 @@ Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-und können namentlich für die Erfüllung folgender Aufgaben ihres Konsularbezirks
-herangezogen werden:
 a.
 
 Information über die freiwillige Versicherung;
@@ -115,11 +114,19 @@ die für einen Teil ihres Einkommens der obligatorischen Versicherung unterstell
 sind.
 2 …13
 
+Art. 814
+
+Fristen und Modalitäten
+
+1 Die Beitrittserklärung muss schriftlich bei der Ausgleichskasse oder subsidiär bei
+
+der zuständigen Auslandsvertretung innerhalb eines Jahres ab dem Zeitpunkt des
 9
 10
 11
 12
 13
+14
 
 2
 
@@ -133,18 +140,13 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001
 (AS 2000 2828).
 Eingefügt durch Ziff. I der V vom 7. April 2004 (AS 2004 2027). Aufgehoben durch
 Ziff. II 1 der V vom 2. Nov. 2005, mit Wirkung seit 1. April 2006 (AS 2006 923).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001
+(AS 2000 2828).
 
-Freiwillige AHV/IV
-
-Art. 814
+Freiwillige AHV/IV. V
 
 831.111
 
-Fristen und Modalitäten
-
-1 Die Beitrittserklärung muss schriftlich bei der Ausgleichskasse oder subsidiär bei
-
-der zuständigen Auslandsvertretung innerhalb eines Jahres ab dem Zeitpunkt des
 Ausscheidens aus der obligatorischen Versicherung eingereicht werden. Nach Ablauf dieser Frist ist ein Beitritt zur freiwilligen Versicherung nicht mehr möglich.15
 2 Die Versicherung beginnt mit dem Ausscheiden aus der obligatorischen Versiche-
 
@@ -171,9 +173,6 @@ Ausschluss
 
 1 Die Versicherten werden aus der freiwilligen Versicherung ausgeschlossen:
 
-a.
-
-14
 15
 16
 17
@@ -181,11 +180,16 @@ a.
 19
 20
 
+a.
+
 wenn sie die für das Beitragsjahr (Art. 14 Abs. 1) geschuldeten Beiträge bis
 zum 31. Dezember des folgenden Kalenderjahres nicht vollständig bezahlen;
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. April 2001
-(AS 2000 2828).
+b.
+
+wenn sie die Verzugszinsen (Art. 18) nicht bis zum 31. Dezember des Jahres
+bezahlen, das auf dasjenige folgt, in dem diese Verzugszinsen mit einer Verfügung rechtskräftig festgesetzt wurden;
+
 Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 1359).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1995, mit Wirkung seit 1. Jan. 1997
@@ -202,18 +206,11 @@ Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964
 3
 
 831.111
+c.
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-b.
-
-wenn sie die Verzugszinsen (Art. 18) nicht bis zum 31. Dezember des Jahres
-bezahlen, das auf dasjenige folgt, in dem diese Verzugszinsen mit einer Verfügung rechtskräftig festgesetzt wurden;
-
-c.
-
-wenn sie der Ausgleichskasse die verlangten Belege nicht bis zum
-31. Dezember des Jahres einreichen, das auf das Beitragsjahr folgt.21
+wenn sie der Ausgleichskasse die verlangten Belege nicht bis zum 31. Dezember des Jahres einreichen, das auf das Beitragsjahr folgt.21
 
 2 Vor Ablauf der Frist stellt die Ausgleichskasse den Versicherten eine eingeschrie-
 
@@ -238,12 +235,10 @@ Beitragspflichtige Personen
 
 des 17. Altersjahres; die Beitragspflicht endet am Ende des Monats, in welchem
 Frauen das 64. und Männer das 65. Altersjahr vollenden.26
-2 Nichterwerbstätige
+2 Nichterwerbstätige Versicherte sind beitragspflichtig ab dem 1. Januar nach Voll-
 
-Versicherte sind beitragspflichtig ab dem 1. Januar nach
-Vollendung des 20. Altersjahres; die Beitragspflicht endet am Ende des Monats, in
+endung des 20. Altersjahres; die Beitragspflicht endet am Ende des Monats, in
 welchem Frauen das 64. und Männer das 65. Altersjahr vollenden.27
-
 3 Die eigenen Beiträge gelten als bezahlt, sofern der Ehegatte Beiträge von mindes-
 
 tens der doppelten Höhe des Mindestbeitrages von Artikel 13b bezahlt hat, bei:
@@ -283,7 +278,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 831.111
 
-Freiwillige AHV/IV
+Freiwillige AHV/IV. V
 
 Art. 13b28
 
@@ -291,36 +286,39 @@ Beitragssatz für die AHV/IV
 
 1 Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 9,8 Prozent des
 
-massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 914 Franken im Jahr entrichten.
-2 Nichterwerbstätige Versicherte bezahlen einen Beitrag auf der Grundlage ihres
+massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 922 Franken im Jahr entrichten.
+2 Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und
 
-Vermögens und ihres Renteneinkommens. Der Beitrag liegt zwischen 914 und
-22 850 Franken im Jahr. Er berechnet sich wie folgt:
-Vermögen bzw. mit
-20 multipliziertes jährliches
+ihres Renteneinkommens einen Beitrag zwischen 922 und 23 050 Franken im Jahr.
+Der Beitrag berechnet sich wie folgt:
+Vermögen bzw.
+mit 20 multipliziertes jährliches
 Renteneinkommen
-Franken
 
 Jahresbeitrag
 (AHV+IV)
-Franken
 
 Zuschlag für je weitere 50 000 Franken
 Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
+
 Franken
 
-weniger als
+Franken
 
-914
+Franken
+
+922
 980
 3 332
-22 850
+23 050
 
 –
 98
 147
 –
+
+weniger als
 
 Art. 1429
 
@@ -349,14 +347,13 @@ Akontozahlungen
 
 Während des Beitragsjahres können die Versicherten periodisch Akontozahlungen
 leisten.
-
 28
 29
 30
 31
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I
-der V vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6337).
+der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3531).
 Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 1359).
 SR 831.101
@@ -434,7 +431,7 @@ Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008
 Aufgehoben durch Ziff. I der V vom 7. Juli 1982, mit Wirkung seit 1. Jan. 1983
 (AS 1982 1282).
 
-Freiwillige AHV/IV
+Freiwillige AHV/IV. V
 
 Art. 17
 
@@ -563,7 +560,7 @@ Aufgehoben durch Ziff. I der V vom 18. Okt. 2000, mit Wirkung seit 1. Jan. 2001
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2000, mit Wirkung seit 1. Jan. 2001
 (AS 2000 2828).
 
-Freiwillige AHV/IV
+Freiwillige AHV/IV. V
 
 831.111
 
@@ -591,7 +588,7 @@ nenversicherung für Auslandschweizer wird aufgehoben.
 kann ergänzende Vorschriften erlassen.
 
 Schlussbestimmung der Änderung vom 29. November 199556
-Schlussbestimmung der Änderung vom 18. Oktober 200057
+Übergangsbestimmungen der Änderung vom 18. Oktober 200057
 1 Auslandschweizer mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemein-
 
 schaft können der freiwilligen Versicherung bis spätestens am 31. März 2001 beitreten. Danach ist ein Beitritt nicht mehr möglich.
@@ -646,7 +643,7 @@ bestehen. Der Text dieser Artikel findet sich im Anhang.
 
 AS 2007 1359
 
-Freiwillige AHV/IV
+Freiwillige AHV/IV. V
 
 831.111
 Anhang59
@@ -670,7 +667,10 @@ b.
 
 Führung einer Kontrolle der freiwillig Versicherten;
 
-c.62 Festsetzung der Beiträge;
+c.62
+
+Festsetzung der Beiträge;
+
 d.
 
 Bezug der Beiträge, soweit diese nicht direkt an die Ausgleichskasse entrichtet werden;
@@ -695,7 +695,8 @@ Kostenvergütung und Inspektionsberichte
 welche dem Eidgenössischen Departement für auswärtige Angelegenheiten aus der
 Erfüllung der in Artikel 3 Absatz 1 genannten Obliegenheiten erwachsen, werden
 diesem zu Lasten der Ausgleichskasse pauschal vergütet.66
-
+1bis Die Ausgleichskasse erstattet dem Eidgenössischen Departement für auswärtige
+Angelegenheiten die Personal- und Sachausgaben der AHV/IV-Dienste in ihrer tatsächlichen Höhe.67
 59
 60
 61
@@ -704,6 +705,7 @@ diesem zu Lasten der Ausgleichskasse pauschal vergütet.66
 64
 65
 66
+67
 
 Eingefügt durch Ziff. III der V vom 16. März 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 1359).
@@ -714,6 +716,7 @@ AS 2000 2828
 AS 2000 2828
 AS 1999 2685
 AS 1999 2685
+AS 1999 2685
 
 11
 
@@ -721,17 +724,12 @@ AS 1999 2685
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-1bis Die Ausgleichskasse erstattet dem Eidgenössischen Departement für auswärtige
-Angelegenheiten die Personal- und Sachausgaben der AHV/IV-Dienste in ihrer tatsächlichen Höhe.67
 2 In den Inspektionsberichten an das Eidgenössische Departement für auswärtige
 
 Angelegenheiten ist über die Geschäftsführung der Auslandsvertretungen bei Durchführung der freiwilligen Versicherung zuhanden des Bundesamtes für Sozialversicherung und der Ausgleichskasse Aufschluss zu geben.68
 2bis Die Inspektion der AHV/IV-Dienste wird der Ausgleichskasse übertragen.69
 
-Art. 570
-
-Auskunftspflicht
-
+Art. 570 Auskunftspflicht
 Die Versicherten sind gehalten, der Auslandsvertretung, dem AHV/IV-Dienst, der
 Ausgleichskasse und der IV-Stelle für Versicherte im Ausland alle zur Durchführung der freiwilligen Versicherung benötigten Angaben zu machen und auf Verlangen deren Richtigkeit zu belegen.
 Art. 13 Abs. 1
@@ -751,8 +749,12 @@ gleichskasse, die Auslandsvertretung oder den AHV/IV-Dienst in der Währung des
 Wohnsitzstaates ausgerichtet.73 Auf Verlangen sind sie von der Ausgleichskasse in
 Schweizerfranken an einen in der Schweiz bestellten Vertreter zu bezahlen. Sofern
 genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Postoder Bankkonto in der Schweiz oder im Wohnsitzstaat des Berechtigten zulassen.74
+Art. 21 Abs. 2
+2 Die Bescheinigungen sind in der Regel von den zuständigen Behörden des Wohn-
 
-67
+sitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der
+Ausgleichskasse werden sie von der Auslandsvertretung oder dem AHV/IV-Dienst
+bestätigt.75
 68
 69
 70
@@ -760,10 +762,10 @@ genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Po
 72
 73
 74
+75
 
 12
 
-AS 1999 2685
 AS 2000 2828
 AS 1999 2685
 AS 2000 2828
@@ -771,26 +773,4 @@ AS 2000 2828
 AS 1999 2685
 AS 1999 2685
 AS 1982 1282, 1996 686
-
-Freiwillige AHV/IV
-
-831.111
-
-Art. 21 Abs. 2
-2 Die Bescheinigungen sind in der Regel von den zuständigen Behörden des Wohn-
-
-sitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der
-Ausgleichskasse werden sie von der Auslandsvertretung oder dem AHV/IV-Dienst
-bestätigt.75
-
-75
-
 AS 1999 2685
-
-13
-
-831.111
-
-14
-
-Alters-, Hinterlassenen- und Invalidenversicherung
