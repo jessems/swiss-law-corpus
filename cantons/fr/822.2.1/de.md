@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.2.1"
 title: "Gesetz über die Organisation der Pflege im Bereich psychische Gesundheit"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.2.1/versions/5542/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.2.1/versions/5867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5027"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation der Pflege im Bereich psychische Gesundheit
 
 (PGG)
 
-vom 05.10.2006 (Fassung in Kraft getreten am 01.01.2012)
+vom 05.10.2006 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -114,19 +114,35 @@ beschliesst:
 
 ###### Art. 11 Beziehungen – Zusammensetzung
 
-<sup>1</sup> Der Verwaltungsrat besteht aus sieben bis neun Mitgliedern.
+<sup>1</sup> Der Verwaltungsrat besteht aus sieben Mitgliedern.
 
 <sup>2</sup> Die Mitglieder des Verwaltungsrats werden nach ihren Kompetenzen und ihrer Erfahrung im Management oder auf dem Gebiet der psychischen Gesundheit gewählt.
 
-<sup>3</sup> Zu den Mitgliedern zählt die Vorsteherin oder der Vorsteher der für das Gesundheitswesen zuständigen Direktion des Staatsrats. Die Vorsteherin oder der Vorsteher des für die Gesundheit zuständigen Amtes[^2] nimmt mit beratender Stimme an den Verwaltungsratssitzungen teil.
+<sup>3</sup> Zu den Verwaltungsratsmitgliedern zählt ein Mitglied des Staatsrats.
 
 ###### Art. 12 Beziehungen – Ernennung, Dauer des Mandats und Entschädigung
 
-<sup>1</sup> Der Staatsrat ernennt die Mitglieder des Verwaltungsrats.
+<sup>1</sup> Drei Mitglieder werden vom Grossen Rat, drei vom Staatsrat und eines vom Verwaltungsrat selbst ernannt. Der Staatsrat und der Grosse Rat ernennen ihre Mitglieder auf Vorschlag des Wahlausschusses nach den Artikeln 12a und 12b dieses Gesetzes.
 
-<sup>2</sup> Die Präsidentin oder der Präsident des Verwaltungsrats wird vom Staatsrat auf Antrag des Verwaltungsrats ernannt.
+<sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
 
 <sup>3</sup> Die Dauer des Mandats und die Wiederwählbarkeit richten sich nach dem Gesetz betreffend die Dauer der öffentlichen Ämter; die Entschädigung der Verwaltungsratsmitglieder wird vom Staatsrat festgesetzt.
+
+###### Art. 12a Verwaltungsrat – Wahlausschuss
+
+<sup>1</sup> Es wird ein Wahlausschuss eingesetzt, der die Aufgabe hat, dem Grossen Rat und dem Staatsrat Kandidatinnen und Kandidaten für den Verwaltungsrat vorzuschlagen. Dem Wahlausschuss gehören sieben Mitglieder an, und zwar fünf Mitglieder des Grossen Rates und zwei Mitglieder des Staatsrats, worunter die Vorsteherin oder der Vorsteher der für das Gesundheitswesen zuständigen Direktion des Staatsrats. Die Präsidentin oder der Präsident des Verwaltungsrats der Einrichtung oder, in deren oder dessen Abwesenheit, ein anderes Mitglied des Verwaltungsrats gehört dem Wahlausschuss mit beratender Stimme an.
+
+<sup>2</sup> Den Vorsitz des Wahlausschusses hat ein Mitglied des Staatsrats. Im Übrigen richten sich die Organisation und die Arbeitsweise des Wahlausschusses nach den Regeln über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+
+<sup>3</sup> Die fünf Mitglieder, die den Grossen Rat vertreten, werden vom Büro des Grossen Rates ernannt. Ihre Vergütungen richten sich nach den Regeln über die Entschädigung der Mitglieder der Kommissionen des Staates.
+
+###### Art. 12b Verwaltungsrat – Wahlverfahren
+
+<sup>1</sup> Bei einer Vakanz im Verwaltungsrat oder einer Gesamterneuerung des Verwaltungsrats prüft der Wahlausschuss die Kandidaturen auf die Fachkenntnisse und die Erfahrung der Kandidatinnen und Kandidaten.
+
+<sup>2</sup> Er übermittelt der Ernennungsbehörde seinen Vorschlag mit je einer Kandidatin oder einem Kandidaten pro Vakanz.
+
+<sup>3</sup> Lehnt die Ernennungsbehörde den unterbreiteten Vorschlag ab, so schlägt ihr der Wahlausschuss eine neue Kandidatin oder einen neuen Kandidaten vor, die oder der die Anforderungen erfüllt.
 
 ###### Art. 13 Beziehungen – Stellung und Befugnisse
 
@@ -158,7 +174,7 @@ beschliesst:
 
 <sup>4</sup> Die Beschlüsse werden mit der Mehrheit der anwesenden Stimmen gefasst. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
 
-###### Art. 15 Beziehungen – Teilnahme an den Sitzungen
+###### Art. 15 Verwaltungsrat – Teilnahme mit beratender Stimme
 
 <sup>1</sup> Vertreterinnen oder Vertreter der Direktion und des Personals des FPN nehmen mit beratender Stimme an den Sitzungen des Verwaltungsrats teil.
 
@@ -166,7 +182,7 @@ beschliesst:
 
 - a) die Generaldirektorin oder den Generaldirektor;
 - b) eine oder einer der medizinischen Direktorinnen und Direktoren der Sektoren;
-- c) zwei Vertreterinnen und Vertreter der Krankenpflege, beziehungsweise der Sozialdienste, der psychologischen, erzieherischen und pädagogischen Dienste.
+- c) eine Person als Vertretung des Personals.
 
 <sup>3</sup> Der Verwaltungsrat bestimmt im Einvernehmen mit den medizinischen Direktorinnen und Direktoren der Sektoren und den vom Personal gebildeten Organisationen die Art und Weise, nach der die Personen nach Absatz 2 Bst. c gewählt werden.
 
@@ -331,7 +347,7 @@ beschliesst:
 
 ###### Art. 47 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^3]
+<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^2]
 
 2006_116
 
@@ -348,6 +364,14 @@ beschliesst:
 | 04.11.2011 | Art. 32 | aufgehoben | 01.01.2012 | 2011_122 |
 | 04.11.2011 | Art. 39 | geändert | 01.01.2012 | 2011_122 |
 | 04.11.2011 | Art. 42 | geändert | 01.01.2012 | 2011_122 |
+| 09.11.2018 | Art. 11 Abs. 1 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11 Abs. 3 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12 Abs. 1 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12 Abs. 2 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12a | eingefügt | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12b | eingefügt | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 15 | Titel geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 15 Abs. 2, c) | geändert | 01.01.2019 | 2018_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -356,7 +380,15 @@ beschliesst:
 | Erlass | Grunderlass | 05.10.2006 | 01.01.2008 | 2006_116 |
 | Art. 7 | geändert | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 11 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Art. 11 Abs. 1 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11 Abs. 3 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12 Abs. 1 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12 Abs. 2 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12a | eingefügt | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12b | eingefügt | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 13 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Art. 15 | Titel geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 15 Abs. 2, c) | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 25 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 26-30 | aufgehoben | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 32 | aufgehoben | 04.11.2011 | 01.01.2012 | 2011_122 |
@@ -364,5 +396,4 @@ beschliesst:
 | Art. 42 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
-[^2]: Heute: Amt für Gesundheit.
-[^3]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 28.11.2006).
+[^2]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 28.11.2006).
