@@ -4,111 +4,93 @@ sr: "742.140.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/694"
 title: "Ordinanza del DFF del 22 novembre 2016 concernente il calcolo dei conferimenti al Fondo per l'infrastruttura ferroviaria"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/694/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-694-20160101-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/694/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2016-694-20190101-it-xml-1.xml"
+format: "akn"
 ---
-
-Ordinanza del DFF
-concernente il calcolo dei conferimenti al
-Fondo per l’infrastruttura ferroviaria
 
 742.140.01
 
-del 22 novembre 2016 (Stato 1° gennaio 2016)
+Ordinanza del DFF<br>concernente il calcolo dei conferimenti al <br>Fondo per l’infrastruttura ferroviaria
 
-Il Dipartimento federale delle finanze (DFF), d’intesa con il Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e delle comunicazioni,
-visto l’articolo 3 capoverso 2 della legge del 21 giugno 20131 sul
-Fondo per l’infrastruttura ferroviaria (LFIF),
+del 22 novembre 2016 (Stato 1° gennaio 2019)
+
+Il Dipartimento federale delle finanze (DFF), d’intesa con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni,
+
+visto l’articolo 3 capoverso 2 della legge del 21 giugno 2013[^1] sul Fondo per l’infrastruttura ferroviaria (LFIF);<br>visto l’articolo 57 capoverso 1<sup>bis</sup> della legge federale del 20 dicembre 1957[^2] sulle <br>ferrovie (Lferr),[^3]
+
 ordina:
 
-Art. 1
+###### Art. 1[^4] Calcolo degli importi e del conferimento
 
-Calcolo degli importi
+<sup>1</sup> L’entità degli importi di cui all’articolo 3 capoverso 2 LFIF è calcolata secondo il metodo riportato nell’allegato 1.
 
-1 L’entità degli importi di cui all’articolo 3 capoverso 2 LFIF è calcolata secondo il
+<sup>2</sup> L’entità del conferimento di cui all’articolo 57 capoverso 1<sup>bis</sup> Lferr è calcolata secondo il metodo riportato nell’allegato 2.
 
-metodo riportato nell’allegato.
-2 Se a fine esercizio vengono riveduti i parametri sui quali si basa il calcolo, si
+<sup>3</sup> Se a fine esercizio vengono riveduti i parametri sui quali si basa il calcolo, si rinuncia a una correzione a posteriori degli importi.
 
-rinuncia a una correzione a posteriori degli importi.
-Art. 2
-
-Entrata in vigore
+###### Art. 2 Entrata in vigore
 
 La presente ordinanza entra retroattivamente in vigore il 1° gennaio 2016.
 
-RU 2016 4167
-1
-RS 742.140
+Allegato 1
 
-1
+(art. 1 cpv. 1)
 
-742.140.01
+# Metodo di calcolo degli importi secondo la LFIF
 
-Ferrovie
+1. Gli importi nell’anno t sono calcolati come segue:
 
-Allegato
-(art. 1)
-
-Metodo di calcolo degli importi indicizzati
-1. L’importo nell’anno t è calcolato come segue:
-
-=
-
-∗
-
-t
+[Bild]
 
 Per cui:
-VI:
 
-valore iniziale corrispondente agli importi di cui agli articoli 87a
-capoverso 2 lettera d e 196 numero 3 capoverso 2 della Costituzione
-federale2;
+- VI: valore iniziale corrispondente agli importi di cui agli articoli 87*a* capoverso 2 lettera d e 196 numero 3 capoverso 2 della Costituzione federale[^5];
+- Indice LFIF<sub>t</sub>: stato dell’indice secondo l’articolo 3 capoverso 2 LFIF nell’anno t, calcolato conformemente al numero 2.
 
-Indice FIFt:
+2. L’indice LFIF<sub>t</sub> si ottiene moltiplicando i due indici parziali nell’anno t esposti qui appresso ed è arrotondato a tre decimali:
 
-stato dell’indice del Fondo per l’infrastruttura ferroviaria nell’anno t
-calcolato conformemente al numero 2 riportato qui di seguito.
+- a. Indice parziale del prodotto interno lordo reale (rPIL) nell’anno t:
 
-2. L’indice FIF si ottiene moltiplicando i due indici parziali per l’anno t esposti qui
-appresso ed è arrotondato a tre decimali:
-a.
+[Bild]
 
-Indice parziale del prodotto interno lordo reale (rPIL) nell’anno t:
+- Le fonti sono gli aggregati trimestrali (T = trimestre) non rettificati del prodotto interno lordo reale pubblicati dalla Segreteria di Stato dell’economia. Lo stato dell’indice parziale è arrotondato a tre cifre decimali.
+- b. Indice parziale di rincaro delle opere ferroviarie (IRF) nell’anno t:
 
-=
+[Bild]
 
-T3 t-1 +
-T1 2014 +
+- La fonte è l’indice di rincaro delle opere ferroviarie pubblicato dall’Ufficio federale di statistica. Lo stato dell’indice parziale è arrotondato a tre decimali.
 
-T4 t-1 +
-T2 2014 +
+Allegato 2
 
-T1 t +
-T3 2014 +
+(art. 1 cpv. 2)
 
-T2 t
-T4 2014
+# Metodo di calcolo del conferimento secondo la LFerr
 
-Le fonti sono gli aggregati trimestrali (T = trimestre) reali non rettificati del
-prodotto interno lordo pubblicati dalla Segreteria di Stato dell’economia. Lo
-stato dell’indice parziale è arrotondato a tre cifre decimali.
-b.
+1. Il conferimento nell’anno t è calcolato come segue:
 
-Indice parziale di rincaro delle opere ferroviarie (IRF) nell’anno t:
+[Bild]
 
-=
+Per cui:
 
-2014
+- VI: valore iniziale corrispondente a 500 milioni di franchi secondo l’articolo 57 capoverso 1 LFerr;
+- Indice LFerr<sub>t</sub>: stato dell’indice secondo l’articolo 57 capoverso 1<sup>bis</sup> LFerr nell’anno t, calcolato conformemente al numero 2.
 
-La fonte è l’indice di rincaro delle opere ferroviarie pubblicato dall’Ufficio
-federale di statistica. Lo stato dell’indice parziale è arrotondato a tre decimali.
+2. L’indice LFerr<sub>t</sub> si ottiene moltiplicando i due indici parziali nell’anno t esposti qui appresso ed è arrotondato a tre decimali:
 
-2
+- a. Indice parziale del prodotto interno lordo reale (rPIL) nell’anno t:
 
-2
+[Bild]
 
-RS 101
+- Le fonti sono gli aggregati trimestrali (T = trimestre) non rettificati del prodotto interno lordo reale pubblicati dalla Segreteria di Stato dell’economia. Lo stato dell’indice parziale è arrotondato a tre cifre decimali.
+- b. Indice parziale di rincaro delle opere ferroviarie (IRF) nell’anno t:
+
+[Bild]
+
+- La fonte è l’indice di rincaro delle opere ferroviarie pubblicato dall’Ufficio federale di statistica. Lo stato dell’indice parziale è arrotondato a tre decimali.
+
+[^1]: RS 742.140
+[^2]: RS 742.101
+[^3]: Nuovo testo giusta il n. I dell’O del DFF del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4053).
+[^4]: Nuovo testo giusta il n. I dell’O del DFF del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4053).
+[^5]: RS 101
