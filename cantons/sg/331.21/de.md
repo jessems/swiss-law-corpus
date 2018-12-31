@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/83756/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/185328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Juli 2018)
+vom 14. Dezember 2010 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 in Ausführung des vom Kantonsrat am 1. Dezember 2010 erlassenen Gesetzes
 über die Pflegefinanzierung vom 13. Februar 20111
-als Verordnung: 2
+als Verordnung:2
 
 I. Stationäre Pflege
 Art. 1
@@ -46,48 +46,44 @@ Die Höchstansätze der Pflegekosten betragen: 4
 
 Pflegestufe
 
-Pflegebedarf
-in Minuten
-
+1
+2
+3
+4
+5
 1
 2
 3
 4
 5
 
-bis 20
-21–40
-41–60
-61–80
-81–100
-
-1
-2
-3
-4
-5
-
-Franken je Tag Produkte auf
-der MiGeL 5 in
+Pflegebedarf in Franken je Tag Produkte auf
+Minuten
+der MiGeL5 in
 Franken je
 Tag*
-12.–
+bis 20
+13.–*
 1.–
-34.–
+21–40
+38.–*
 1.–
-56.–
+41–60
+63.–*
 1.–
-78.–
+61–80
+88.–*
 1.50
-100.–
+81–100
+113.–*
 1.50
 
 Gesamt Franken je Tag*
-13.–
-35.–
-57.–
-79.50
-101.50
+14.–*
+39.–*
+64.–*
+89.50*
+114.50*
 
 sGS 331.2.
 Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
@@ -100,9 +96,6 @@ nGS 46–8
 331.21
 Pflegestufe
 
-Pflegebedarf
-in Minuten
-
 6
 7
 8
@@ -111,52 +104,52 @@ in Minuten
 11
 12
 
-101–120
-121–140
-141–160
-161–180
-181–200
-201–220
-über 220
-
-Franken je Tag Produkte auf
+Pflegebedarf in Franken je Tag Produkte auf
+Minuten
 der MiGeL in
 Franken je
 Tag*
-122.–
+101–120
+138.–*
 1.50
-144.–
+121–140
+163.–*
 2.50
-166.–
+141–160
+188.–*
 2.50
-188.–
+161–180
+213.–*
 2.50
-210.–
+181–200
+238.–*
 2.50
-232.–
+201–220
+263.–*
 2.50
-254.–
+über 220
+288.–*
 2.50
 
 Gesamt Franken je Tag*
-123.50
-146.50
-168.50
-190.50
-212.50
-234.50
-256.50
+139.50*
+165.50*
+190.50*
+215.50*
+240.50*
+265.50*
+290.50*
 
 Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für
-Einrichtungen, die auf der Pflegeheimliste 6 als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.*
+Einrichtungen, die auf der Pflegeheimliste6 als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.*
 2
 
 Art. 3
 
 b) Bedarfsermittlungssysteme
 
-Die zugelassenen Leistungserbringer wenden zur Erfassung des Pflegebedarfs
-die Bedarfsermittlungssysteme BESA oder RAI/RUG an.
+Die zugelassenen Leistungserbringer wenden zur Erfassung des Pflegebedarfs die
+Bedarfsermittlungssysteme BESA oder RAI/RUG an.
 1
 
 Art. 4
@@ -181,8 +174,8 @@ a) Heimeintritt
 Der Leistungserbringer verlangt bei erstmaligem Heimeintritt einer versicherten
 Person die Einreichung der:
 a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20117; oder
-b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7
-des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011 8.
+b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des
+Gesetzes über die Pflegefinanzierung vom 13. Februar 2011 8.
 1
 
 6
@@ -205,7 +198,7 @@ Die versicherte Person reicht der Sozialversicherungsanstalt den Antrag auf
 Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20119 ein.
 1
 
-Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leis tungserbringer die Unterlagen nach Art. 4 a dieses Erlasses einholen.*
+Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leistungserbringer die Unterlagen nach Art. 4 a dieses Erlasses einholen.*
 2
 
 Art. 5a*
@@ -213,9 +206,9 @@ Art. 5a*
 ater) Mitteilungspflicht der Sozialversicherungsanstalt
 1. Angaben über die versicherte Person
 
-Die Sozialversicherungsanstalt teilt der politischen Gemeinde bei Feststellung
-der Zuständigkeit nach Art. 10b Abs. 2 des Gesetzes über die Pflegefinanzierung
-vom 13. Februar 201110 folgende Angaben über die versicherte Person mit:
+Die Sozialversicherungsanstalt teilt der politischen Gemeinde bei Feststellung der
+Zuständigkeit nach Art. 10b Abs. 2 des Gesetzes über die Pflegefinanzierung vom
+13. Februar 201110 folgende Angaben über die versicherte Person mit:
 a) Name, Vorname und Geburtsdatum;
 b) Datum des Heimeintritts;
 c) zivilrechtlicher Wohnsitz vor Heimeintritt;
@@ -226,7 +219,9 @@ Art. 5b*
 
 2. Angaben über die zuständige politische Gemeinde
 
-Die Sozialversicherungsanstalt teilt der versicherten Person bei der Rückerstat tung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 201111 die bei Erstellung der Abrechnung als zuständig geltende politische Gemeinde mit.
+Die Sozialversicherungsanstalt teilt der versicherten Person bei der Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung
+vom 13. Februar 201111 die bei Erstellung der Abrechnung als zuständig geltende
+politische Gemeinde mit.
 1
 
 Art. 6
@@ -263,9 +258,8 @@ sGS 331.2.
 3
 
 331.21
-Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar des Folgejahres die Jahresabrechnung über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten ein. Die Jahresabrechnung enthält
-wenigstens folgende Angaben über die tatsächlich an die versicherten Personen
-zurückerstatteten Pflegekosten:*
+Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
+des Folgejahres die Jahresabrechnung über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten:*
 a)* Summe je politische Gemeinde, die für die Kostentragung im Zeitpunkt der
 Abrechnung als zuständig gilt;
 b)* Übersicht je versicherte Person mit Angabe der Beträge und Rückerstattungsperiode.
@@ -286,17 +280,19 @@ Durchführung der Pflegefinanzierung entstehenden Verwaltungsaufwand.
 1
 
 Die politischen Gemeinden beteiligen sich am Verwaltungsaufwand mit einem
-Beitrag von insgesamt Fr. 350 000.–. Der Beitrag je politische Gemeinde je Jahr
-bemisst sich nach der Zahl der versicherten Personen, für die eine politische
+Beitrag von insgesamt Fr. 350 000.–. Der Beitrag je politische Gemeinde je Jahr bemisst sich nach der Zahl der versicherten Personen, für die eine politische
 Gemeinde zur Kostentragung zuständig ist.*
 1bis
 
 Das Departement des Innern:*
 a)* leistet der Sozialversicherungsanstalt quartalsweise Akontozahlungen;
-b)* stellt den politischen Gemeinden ihren Kostenanteil am Verwaltungsaufwand in Rechnung.
+b)* stellt den politischen Gemeinden ihren Kostenanteil am Verwaltungsaufwand
+in Rechnung.
 2
 
-Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsauf wands ein.*
+Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
+des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands
+ein.*
 3
 
 Art. 8a*
@@ -319,7 +315,7 @@ Die Leistungserbringer weisen die Pflegekosten jährlich aufgrund einer Kostenre
 4
 
 331.21
-Sie wenden für die Führung und den Ausweis der Kostenrechnung die Richtli nien im Handbuch «Kostenrechnung und Leistungsstatistik für Alters- und Pfle geheime» der Koordinationsgruppe Langzeitpflege Schweiz (KGL) an.
+Sie wenden für die Führung und den Ausweis der Kostenrechnung die Richtlinien im Handbuch «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime» der Koordinationsgruppe Langzeitpflege Schweiz (KGL) an.
 2
 
 Leistungserbringer, die pflegerelevante Anlagekosten geltend machen, wenden
@@ -366,7 +362,7 @@ Franken je Pflegestunde
 
 b) Bedarfsermittlungssystem
 
-Organisationen der Hilfe und Pflege zu Hause wenden das Bedarfsermittlungs system RAI-Home-Care an.
+Organisationen der Hilfe und Pflege zu Hause wenden das Bedarfsermittlungssystem RAI-Home-Care an.
 1
 
 Ausgenommen sind Organisationen der Hilfe und Pflege zu Hause, die auf ein
@@ -425,10 +421,224 @@ nGS 45–72 (sGS 331.20).
 Bestimmung
 Erlass
 Art. 2, Abs. 1, Tabelle,
-"Produkte auf der MiGeL
-in Franken je Tag"
+"1" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"Produkte auf der MiGeL in Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
 "Gesamt Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"1" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"2" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"2" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"3" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"3" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"4" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"4" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"5" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"5" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"6" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"6" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"7" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"7" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"8" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"8" / "Gesamt Franken je
+Tag"
+
+Änderungstyp
+Grunderlass
+geändert
+
+nGS-Fundstelle
+46–8
+2018-041
+
+Erlassdatum Vollzugsbeginn
+14.12.2010
+01.01.2011
+03.04.2018
+01.01.2019
+
+eingefügt
+
+2018-020
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+
+2018-020
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+7
+
+331.21
+Bestimmung
+Art. 2, Abs. 1, Tabelle,
+"9" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"9" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"10" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"10" / "Gesamt Franken
+je Tag"
+Art. 2, Abs. 1, Tabelle,
+"11" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"11" / "Gesamt Franken
+je Tag"
+Art. 2, Abs. 1, Tabelle,
+"12" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"12" / "Gesamt Franken
+je Tag"
 Art. 2, Abs. 2
 Art. 4a
 Art. 5
@@ -448,26 +658,70 @@ Art. 8, Abs. 3
 Art. 8a
 
 Änderungstyp
-Grunderlass
-eingefügt
+geändert
 
 nGS-Fundstelle
-46–8
-2018-020
+2018-041
 
 Erlassdatum Vollzugsbeginn
-14.12.2010
-01.01.2011
-19.12.2017
-01.01.2018
+03.04.2018
+01.01.2019
 
-eingefügt
+geändert
 
-2018-020
+2018-041
 
-19.12.2017
+03.04.2018
 
-01.01.2018
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
 
 eingefügt
 eingefügt
@@ -547,47 +801,40 @@ eingefügt
 01.01.2014
 01.01.2014
 
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+14.12.2010
+01.01.2011
+Erlass
+17.12.2013
+01.01.2014
+Art. 4a
+
+8
+
 Änderungstyp
 Grunderlass
-eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 eingefügt
 
 nGS-Fundstelle
 46–8
 2014–029
-2014–029
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-14.12.2010
+331.21
+Erlassdatum Vollzugsbeginn Bestimmung
 17.12.2013
-17.12.2013
-
-Vollzugsbeginn
-01.01.2011
 01.01.2014
-01.01.2014
-
-Bestimmung
-Erlass
-Art. 4a
 Art. 5
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
 
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -603,23 +850,6 @@ Art. 7, Abs. 2
 Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
 Art. 7, Abs. 3
-
-2014–029
-2014–029
-2014–029
-2014–029
-2014–029
-2014–029
-2014–029
-
-7
-
-331.21
-Erlassdatum Vollzugsbeginn
-17.12.2013
-01.01.2014
-
-Bestimmung
 Art. 8
 
 17.12.2013
@@ -644,7 +874,43 @@ Art. 8
 
 03.04.2018
 
-01.07.2018
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
+
+03.04.2018
+
+01.01.2019
 
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
@@ -653,17 +919,44 @@ Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
 Art. 8a
 Art. 2, Abs. 1, Tabelle,
-"Produkte auf der MiGeL
-in Franken je Tag"
+"Produkte auf der MiGeL in Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
-eingefügt
 "Gesamt Franken je Tag"
-Art. 2, Abs. 2
-eingefügt
-
-8
+Art. 2, Abs. 1, Tabelle,
+"1" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"1" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"2" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"2" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"3" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"3" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"4" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"4" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"5" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"5" / "Gesamt Franken je
+Tag"
 
 Änderungstyp
+Artikeltitel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 Artikeltitel geändert
 eingefügt
 geändert
@@ -675,6 +968,59 @@ eingefügt
 
 nGS-Fundstelle
 2014–029
+
+eingefügt
+
+2018-020
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+2014–029
+2014–029
+2014–029
+2014–029
+2014–029
+2014–029
+2014–029
+2014–029
 2014–029
 2014–029
 2014–029
@@ -682,5 +1028,138 @@ nGS-Fundstelle
 2014–029
 2014–029
 2018-020
-2018-020
+
+9
+
+331.21
+Erlassdatum Vollzugsbeginn Bestimmung
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"6" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"6" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"7" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"7" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"8" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"8" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"9" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"9" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"10" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"10" / "Gesamt Franken
+je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"11" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"11" / "Gesamt Franken
+je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"12" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"12" / "Gesamt Franken
+je Tag"
+03.04.2018
+01.07.2018
+Art. 2, Abs. 2
+
+10
+
+Änderungstyp
+geändert
+
+nGS-Fundstelle
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+eingefügt
+
 2018-041
