@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2018-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20180816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20180816-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung, FinfraV)
-vom 25. November 2015 (Stand am 16. August 2018)
+vom 25. November 2015 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzmarktinfrastrukturgesetz vom 19. Juni 20151 (FinfraG),
@@ -3882,23 +3882,23 @@ Meldung an ein Transaktionsregister
 
 1 Die Pflicht zur Meldung an ein Transaktionsregister nach Artikel 104 FinfraG
 
-muss, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA, spätestens erfüllt werden:
+muss spätestens erfüllt werden:
 a.
 
-nach 6 Monaten: für zu diesem Zeitpunkt offene Derivatgeschäfte, wenn die
-zur Meldung verpflichtete Person keine kleine Finanzielle Gegenpartei oder
-eine zentrale Gegenpartei ist;
+nach 6 Monaten, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA: für zu diesem Zeitpunkt offene
+Derivatgeschäfte, wenn die zur Meldung verpflichtete Person keine kleine
+Finanzielle Gegenpartei oder eine zentrale Gegenpartei ist;
 
 b.
 
-nach 9 Monaten: für zu diesem Zeitpunkt offene Derivatgeschäfte, wenn die
-zur Meldung verpflichtete Person eine kleine Finanzielle Gegenpartei oder
-eine Nichtfinanzielle Gegenpartei ist, die nicht klein ist;
+nach 9 Monaten, gerechnet ab der ersten Bewilligung oder Anerkennung eines Transaktionsregisters durch die FINMA: für zu diesem Zeitpunkt offene
+Derivatgeschäfte, wenn die zur Meldung verpflichtete Person eine kleine Finanzielle Gegenpartei oder eine Nichtfinanzielle Gegenpartei ist, die nicht
+klein ist;
 
 c.
 
-nach 12 Monaten für: zu diesem Zeitpunkt offene Derivatgeschäfte in allen
-übrigen Fällen.
+ab dem 1. Januar 2024: für zu diesem Zeitpunkt offene Derivatgeschäfte in
+allen übrigen Fällen.36
 
 2 Für die Meldung von Derivatgeschäften, die über Handelsplätze oder den Betreiber
 
@@ -3927,19 +3927,16 @@ nach 18 Monaten: für alle übrigen zu diesem Zeitpunkt offenen Derivatgeschäft
 gerechnet ab Inkrafttreten dieser Verordnung nach 12 Monaten für zu diesem Zeitpunkt offene Derivatgeschäfte.
 3 Die Pflicht zum Austausch von Sicherheiten nach Artikel 110 FinfraG gilt nur für
 
-Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5bis abgeschlossen werden.36
+Derivatgeschäfte, die nach Entstehen der Pflichten nach den Absätzen 4–5bis abgeschlossen werden.37
 4 Die Pflicht zum Austausch von Nachschusszahlungen gilt:
-
-36
 
 a.
 
-ab dem 1. September 2016: für Gegenparteien, deren aggregierte Monatsend-Durchschnittsbruttoposition der nicht zentral abgerechneten OTC-Derivate auf Stufe Finanz- oder Versicherungsgruppe oder Konzern für die Monate März, April und Mai 2016 jeweils grösser ist als 3000 Milliarden Franken;
+36
+37
 
-b.
-
-ab dem 1. September 2017: für alle anderen Gegenparteien.
-
+ab dem 1. September 2016: für Gegenparteien, deren aggregierte Monatsend-Durchschnittsbruttoposition der nicht zentral abgerechneten OTC-DeriFassung gemäss Ziff. I der V vom 14. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3377).
 Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
 
@@ -3948,6 +3945,11 @@ Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 958.11
 
 Finanzmarktinfrastrukturen
+
+vate auf Stufe Finanz- oder Versicherungsgruppe oder Konzern für die Monate März, April und Mai 2016 jeweils grösser ist als 3000 Milliarden Franken;
+b.
+
+ab dem 1. September 2017: für alle anderen Gegenparteien.
 
 5 Die Pflicht zum Austausch der Ersteinschusszahlung gilt für Gegenparteien, deren
 
@@ -3972,11 +3974,11 @@ für die Monate März, April und Mai 2019 jeweils grösser ist als 750 Milliarde
 e.
 
 für die Monate März, April und Mai 2020 jeweils grösser ist als 8 Milliarden
-Franken: ab dem 1. September 2020.37
+Franken: ab dem 1. September 2020.38
 
 5bis Die Pflicht zum Austausch von Sicherheiten für nicht zentral abgerechnete OTCDerivatgeschäfte, bei denen es sich um Optionen auf einzelne Aktien, Indexoptionen
 oder ähnliche Aktienderivate wie Derivate auf Aktienkörbe handelt, gilt ab dem
-4. Januar 2020.38
+4. Januar 2020.39
 6 Die FINMA kann die Fristen nach diesem Artikel erstrecken, um anerkannten
 
 internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu
@@ -3987,19 +3989,14 @@ Prüfung
 
 Die Pflicht nach Artikel 114 zur Prüfung durch die Revisionsstellen gilt nach
 12 Monaten gerechnet ab dem Inkrafttreten dieser Verordnung.
-Art. 13339
+Art. 13340
 
 Vorsorgeeinrichtungen und Anlagestiftungen
 
 1 Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60a des
 
-Bundesgesetzes vom 25. Juni 198240 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
-31. August 2019 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
-Reduzierung von Risiken eingehen.41
-2 Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstre-
+Bundesgesetzes vom 25. Juni 198241 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
 
-cken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
-37
 38
 39
 40
@@ -4014,14 +4011,17 @@ Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
 SR 831.40
-Fassung gemäss Ziff. I der V des EDI vom 26. Juli 2018, in Kraft seit 16. Aug. 2018
-(AS 2018 2995).
 
 Finanzmarktinfrastrukturverordnung
 
-Art. 134
-
 958.11
+
+31. August 2019 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
+Reduzierung von Risiken eingehen.42
+2 Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstre-
+
+cken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
+Art. 134
 
 Änderung anderer Erlasse
 
@@ -4031,6 +4031,11 @@ Art. 135
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
+
+42
+
+Fassung gemäss Ziff. I der V des EDI vom 26. Juli 2018, in Kraft seit 16. Aug. 2018
+(AS 2018 2995).
 
 57
 
@@ -4043,9 +4048,9 @@ Anhang 1
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…42
+…43
 
-42
+43
 
 58
 
@@ -4060,8 +4065,8 @@ Anhang 2
 
 Transaktionsregistern zu meldende Angaben
 Legende für Kolonne «Validierung für T / P / B»:
-T: Meldung einer einzelnen Transaktion43
-P: Meldung einer Position44
+T: Meldung einer einzelnen Transaktion44
+P: Meldung einer Position45
 B: Meldung einer Bewertung
 N:
 Feld
@@ -4128,8 +4133,8 @@ Wenn weder LEI noch BIC verfügbar:
 Interne Kennziffer bestehend aus maximal
 50 Zeichen
 
-43
 44
+45
 
 Feld «Ebene der Meldung» weist den Wert «T» auf
 Feld «Ebene der Meldung» weist den Wert «P» auf
@@ -4201,21 +4206,21 @@ N
 Für Finanzielle Gegenparteien:
 – A = Banken nach Artikel 1 Absatz 1
 des Bankengesetzes vom 8. November
-193445
+193446
 – B = Effektenhändler nach Artikel 2
 Buchstabe d des Börsengesetzes vom
-24. März 199546
+24. März 199547
 – C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember
-200447
+200448
 – D = Konzernobergesellschaften einer
 Finanz- oder Versicherungsgruppe oder
 eines Finanz- oder Versicherungskonglomerats
 – E = Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen
 nach Artikel 13 Absatz 2 Buchstaben a
 
-45
 46
 47
+48
 
 SR 952.0
 SR 954.1
@@ -4239,11 +4244,11 @@ für T / P / B
 Erlaubte Werte
 
 und f des Kollektivanlagengesetzes
-vom 23. Juni 200648
+vom 23. Juni 200649
 – F = kollektive Kapitalanlagen nach
 dem Kollektivanlagengesetz
 – G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des
-Bundesgesetzes vom 25. Juni 198249
+Bundesgesetzes vom 25. Juni 198250
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für Nichtfinanzielle Gegenparteien:
 – H = Erdöl & Erdgas
@@ -4262,8 +4267,8 @@ etc.)
 Für zentrale Gegenparteien:
 – Q = Zentrale Gegenpartei
 
-48
 49
+50
 
 61
 
@@ -6142,14 +6147,14 @@ Marktwerte aller Geschäfte gemäss Artikel 109 FinfraG und Artikel 99 FinfraV m
 
 Finanzmarktinfrastrukturverordnung
 
-Anhang 450
+Anhang 451
 (Art. 105 Abs. 1)
 
 Wertabschläge auf Sicherheiten
 Ratingklasse
 gemäss
 Anhängen 2–4
-ERV51
+ERV52
 
 Restlaufzeit
 
@@ -6266,8 +6271,8 @@ und
 Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV fallen würden,
 sind generell nicht als Sicherheiten anerkannt.
 
-50
 51
+52
 
 Fassung gemäss Ziff. II der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
