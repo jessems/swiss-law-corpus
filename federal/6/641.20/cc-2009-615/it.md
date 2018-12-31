@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’imposta sul valore aggiunto
 641.20
 
 (Legge sull’IVA, LIVA)
-del 12 giugno 2009 (Stato 1° gennaio 2018)
+del 12 giugno 2009 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 130 della Costituzione federale1;
@@ -167,13 +167,12 @@ e ciò anche in caso di indicazione della ditta o del logo del donatore,
 2. se si tratta di contributi di membri passivi e di benefattori ad associazioni o a organizzazioni di utilità pubblica; i contributi di benefattori
 sono considerati doni anche quando nei limiti dei fini previsti negli statuti le organizzazioni di utilità pubblica concedono volontariamente
 vantaggi ai propri benefattori comunicando loro nel contempo che non
-può essere fatta valere alcuna pretesa;o a organizzazioni di utilità pubblica sono equiparati ai doni;
+può essere fatta valere alcuna pretesa;
 
 j.
 
 organizzazione di utilità pubblica: organizzazione che soddisfa le condizioni
-previste nell’articolo 56 lettera g della legge federale del 14 dicembre 19908
-sull’imposta federale diretta (LIFD);
+previste nell’articolo 56 lettera g LIFD;
 
 k.
 
@@ -187,29 +186,29 @@ Samnaun e Sampuoir
 1 Finché le valli di Samnaun e di Sampuoir sono escluse dal territorio doganale
 
 svizzero, in queste due valli la presente legge si applica soltanto alle prestazioni di
-servizi.9
+servizi.8
 2 Le perdite di imposta che il capoverso 1 comporta per la Confederazione devono
 
-essere compensate dai Comuni di Samnaun e di Valsot.10
+essere compensate dai Comuni di Samnaun e di Valsot.9
 3 Il Consiglio federale disciplina i dettagli d’intesa con i Comuni di Samnaun e di
 
-Valsot. Tiene debitamente conto del risparmio dovuto alle minori spese di riscossione.11
+Valsot. Tiene debitamente conto del risparmio dovuto alle minori spese di riscossione.10
 Art. 5
 
 Indicizzazione
 
 Il Consiglio federale decide in merito all’adeguamento degli importi espressi in
 franchi negli articoli 31 capoverso 2 lettera c, 37 capoverso 1, 38 capoverso 1 e 45
+capoverso 2 lettera b allorquando l’indice nazionale dei prezzi al consumo è aumentato di oltre il 30 per cento dall’ultimo adeguamento.
+
 7
 8
-9
 
+9
 10
-11
 
 Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
-RS 642.11
 In quanto successore nel diritto del Comune di Tschlin, a partire dal 1° gen. 2013 Valsot
 deve versare alla Confederazione la compensazione per le forniture esonerate
 effettuate sulla sua parte del territorio delle enclavi doganali (RU 2012 3551).
@@ -221,11 +220,9 @@ Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 3
 
 641.20
+Art. 6
 
 Imposte
-
-capoverso 2 lettera b allorquando l’indice nazionale dei prezzi al consumo è aumentato di oltre il 30 per cento dall’ultimo adeguamento.
-Art. 6
 
 Trasferimento dell’imposta
 
@@ -254,7 +251,7 @@ dell’acquirente o, su suo ordine, a destinazione di un terzo.
 
 la rete di distribuzione del gas naturale e di teleriscaldamento quello in cui il destinatario ha la sede della sua attività economica o uno stabilimento d’impresa per cui
 viene effettuata la fornitura, oppure, in assenza di tale sede o stabilimento, il luogo
-nel quale l’energia elettrica, il gas o il teleriscaldamento sono effettivamente utilizzati o consumati.12
+nel quale l’energia elettrica, il gas o il teleriscaldamento sono effettivamente utilizzati o consumati.11
 3 In caso di fornitura di un bene dall’estero in territorio svizzero, il luogo della
 
 fornitura è considerato sito in territorio svizzero, sempre che il fornitore della prestazione:
@@ -263,7 +260,10 @@ a.
 disponga di un’autorizzazione dell’Amministrazione federale delle contribuzioni (AFC) a importare i beni a proprio nome (dichiarazione d’adesione) e
 al momento dell’importazione non vi rinunci; oppure
 
-b.13 …14
+b.
+
+esegua forniture di cui al capoverso 1 lettera b con beni che, ai sensi dell’articolo 53 capoverso 1 lettera a, in ragione dell’ammontare d’imposta irrilevante sono esenti dall’imposta sull’importazione, e realizzi con tali forniture una cifra d’affari di almeno 100 000 franchi all’anno.12
+
 Art. 8
 
 Luogo della prestazione di servizi
@@ -275,36 +275,33 @@ d’impresa per i quali viene effettuata la prestazione di servizi, oppure, in a
 simili sede o stabilimento, il suo domicilio o il luogo nel quale ha la dimora abituale.
 2 È considerato luogo della prestazione di servizi:
 
+a.
+
+11
 12
-13
-14
 
 4
 
-Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
+per prestazioni di servizi di norma fornite direttamente a persone fisiche presenti, anche se eccezionalmente fornite a distanza: il luogo in cui il prestatoNuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
-Entra in vigore il 1° gennaio 2019.
-Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575;
-FF 2015 2161).
+Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018, la lett. b entra in 1°
+gen. 2019 (RU 2017 3575; FF 2015 2161).
 
 641.20
 
 L sull’IVA
 
-a.
-
-per prestazioni di servizi di norma fornite direttamente a persone fisiche presenti, anche se eccezionalmente fornite a distanza: il luogo in cui il prestatore ha la sede della sua attività economica o uno stabilimento d’impresa, oppure, in assenza di simili sede o stabilimento, il suo domicilio o il luogo dal
+re ha la sede della sua attività economica o uno stabilimento d’impresa, oppure, in assenza di simili sede o stabilimento, il suo domicilio o il luogo dal
 quale svolge la sua attività; sono segnatamente considerate tali le seguenti
 prestazioni di servizi: i trattamenti e terapie, le prestazioni di cura, la cura
 del corpo, la consulenza coniugale, familiare e personale, le prestazioni sociali e di aiuto sociale nonché l’assistenza all’infanzia e alla gioventù;
-
 b.
 
 per prestazioni di servizi di agenzie di viaggio e di organizzatori di manifestazioni: il luogo in cui il prestatore ha la sede della sua attività economica o
 uno stabilimento d’impresa, oppure, in assenza di simili sede o stabilimento,
 il suo domicilio o il luogo dal quale svolge la sua attività;
 
-c.15 per prestazioni culturali, artistiche, sportive, scientifiche, didattiche, di intrattenimento e analoghe, comprese le prestazioni del promotore e le eventuali prestazioni connesse: il luogo in cui tali attività sono effettivamente
+c.13 per prestazioni culturali, artistiche, sportive, scientifiche, didattiche, di intrattenimento e analoghe, comprese le prestazioni del promotore e le eventuali prestazioni connesse: il luogo in cui tali attività sono effettivamente
 svolte;
 d.
 
@@ -340,7 +337,7 @@ di imposizione nell’ambito delle prestazioni transfrontaliere, il Consiglio fe
 può disciplinare la delimitazione tra fornitura e prestazione di servizi in deroga
 all’articolo 3 nonché definire il luogo della prestazione in deroga agli articoli 7 e 8.
 
-15
+13
 
 RU 2011 2423
 
@@ -351,7 +348,7 @@ RU 2011 2423
 Imposte
 
 Titolo secondo:
-Imposta sulle prestazioni eseguite sul territorio svizzero16
+Imposta sulle prestazioni eseguite sul territorio svizzero14
 Capitolo 1: Soggetto fiscale
 Art. 10
 
@@ -366,7 +363,7 @@ con questa impresa esegue prestazioni sul territorio svizzero; o
 
 b.
 
-ha sede, domicilio o stabilimento d’impresa sul territorio svizzero.17
+ha sede, domicilio o stabilimento d’impresa sul territorio svizzero.15
 
 1bis Esercita un’impresa chiunque:
 
@@ -376,17 +373,17 @@ svolge un’attività indipendente, professionale o commerciale, diretta al cons
 
 b.
 
-agisce in nome proprio nei confronti di terzi.18
+agisce in nome proprio nei confronti di terzi.16
 
 1ter L’acquisto, la detenzione e l’alienazione di partecipazioni secondo l’articolo 29
 
-capoversi 2 e 3 costituiscono un’attività imprenditoriale.19
+capoversi 2 e 3 costituiscono un’attività imprenditoriale.17
 2 È esentato dall’assoggettamento chi:
 
+14
+15
 16
 17
-18
-19
 
 6
 
@@ -419,10 +416,10 @@ FF 2015 2161).
 
 L sull’IVA
 
-prestazioni che non sono escluse dall’imposta secondo l’articolo 21 capoverso 2.20
+prestazioni che non sono escluse dall’imposta secondo l’articolo 21 capoverso 2.18
 2bis La cifra d’affari è calcolata secondo le controprestazioni convenute, esclusa
 
-l’imposta.21
+l’imposta.19
 3 La sede in territorio svizzero nonché tutti gli stabilimenti d’impresa in territorio
 
 svizzero costituiscono insieme un soggetto fiscale.
@@ -453,7 +450,7 @@ periodo fiscale.
 soggetto fiscale di una collettività pubblica è esentato dall’assoggettamento
 finché la sua cifra d’affari proveniente da prestazioni imponibili rese a terzi che non
 sono collettività pubbliche è inferiore a 100 000 franchi annui. La cifra d’affari è
-calcolata secondo le controprestazioni convenute, esclusa l’imposta.22
+calcolata secondo le controprestazioni convenute, esclusa l’imposta.20
 
 4 Il Consiglio federale determina quali prestazioni delle collettività pubbliche sono
 
@@ -470,9 +467,9 @@ persone fisiche.
 
 periodo fiscale. Può esservi posto termine per la fine di un periodo fiscale.
 
+18
+19
 20
-21
-22
 
 Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
@@ -500,7 +497,7 @@ svizzero, nel momento in cui viene avviata l’attività imprenditoriale;
 
 b.
 
-per tutte le altre imprese, nel momento in cui esse eseguono per la prima volta una prestazione sul territorio svizzero.23
+per tutte le altre imprese, nel momento in cui esse eseguono per la prima volta una prestazione sul territorio svizzero.21
 
 2 L’assoggettamento termina:
 
@@ -514,7 +511,7 @@ svizzero:
 b.
 
 per tutte le altre imprese, alla fine dell’anno civile in cui esse eseguono per
-l’ultima volta una prestazione sul territorio svizzero.24
+l’ultima volta una prestazione sul territorio svizzero.22
 
 3 L’esenzione dall’assoggettamento termina appena la cifra d’affari totale conseguita
 
@@ -536,8 +533,8 @@ Responsabilità solidale
 
 1 Sono solidalmente responsabili con il contribuente:
 
-23
-24
+21
+22
 
 8
 
@@ -558,7 +555,7 @@ Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 
 L sull’IVA
 
-c.25 ogni persona o società di persone appartenente a un gruppo d’imposizione
+c.23 ogni persona o società di persone appartenente a un gruppo d’imposizione
 (art. 13), ad eccezione degli istituti di previdenza, per tutte le imposte dovute
 dal gruppo; se una persona o una società di persone esce dal gruppo, essa risponde soltanto per i crediti fiscali risultanti dalle proprie attività imprenditoriali;
 d.
@@ -583,12 +580,12 @@ del patrimonio netto della persona giuridica.
 crediti di imposta, degli interessi e delle spese sorti o scaduti durante la loro gestione; la loro responsabilità non è in causa se comprovano d’aver fatto tutto il possibile
 per accertare e adempiere il credito fiscale.
 3 È fatta salva la responsabilità di cui all’articolo 12 capoverso 3 della legge federale
-del 22 marzo 197426 sul diritto penale amministrativo (DPA).
+del 22 marzo 197424 sul diritto penale amministrativo (DPA).
 4 Qualora il contribuente ceda crediti della sua impresa a terzi, questi rispondono
 
 sussidiariamente con lui per l’imposta sul valore aggiunto ceduta con i crediti se al
 momento della cessione il debito fiscale nei confronti dell’AFC non è ancora sorto
-ed è stato rilasciato un attestato di carenza di beni.27
+ed è stato rilasciato un attestato di carenza di beni.25
 5 La persona solidalmente responsabile ha i medesimi diritti e doveri procedurali del
 
 contribuente.
@@ -607,9 +604,9 @@ Art. 17
 Sostituzione fiscale
 
 L’adempimento degli obblighi fiscali delle società commerciali estere e delle comunità di persone estere senza personalità giuridica incombe anche ai loro soci.
+23
+24
 25
-26
-27
 
 Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
@@ -742,12 +739,12 @@ Prestazioni escluse dall’imposta
 imposizione secondo l’articolo 22.
 2 Sono esclusi dall’imposta:
 
-28
+26
 
 1.
 
 il trasporto di beni che sottostanno ai servizi riservati secondo l’articolo 3
-della legge del 30 aprile 199728 sulle poste;
+della legge del 30 aprile 199726 sulle poste;
 
 2.
 
@@ -770,7 +767,7 @@ poste (RS 783.0).
 
 Imposte
 
-i servizi disponga della relativa autorizzazione; il Consiglio federale disciplina i dettagli.29 La fornitura di protesi e di apparecchi ortopedici fabbricati
+i servizi disponga della relativa autorizzazione; il Consiglio federale disciplina i dettagli.27 La fornitura di protesi e di apparecchi ortopedici fabbricati
 in proprio o acquistati è considerata fornitura imponibile;
 4.
 
@@ -792,7 +789,7 @@ l’immediato esercizio della propria attività;
 
 il trasporto di persone malate, ferite o disabili in mezzi di trasporto appositamente attrezzati;
 
-8.30 le prestazioni delle istituzioni di aiuto e sicurezza sociali, delle organizzazioni di utilità pubblica di cure ai malati e di aiuto a domicilio (Spitex) e delle case per anziani, case di riposo e case di cura;
+8.28 le prestazioni delle istituzioni di aiuto e sicurezza sociali, delle organizzazioni di utilità pubblica di cure ai malati e di aiuto a domicilio (Spitex) e delle case per anziani, case di riposo e case di cura;
 9.
 
 le prestazioni di assistenza all’infanzia e alla gioventù fornite da istituzioni
@@ -801,7 +798,7 @@ appositamente attrezzate;
 10. le prestazioni strettamente vincolate al promovimento della cultura e della
 formazione dei giovani fornite da istituzioni di utilità pubblica nell’ambito di
 scambi di giovani; sono giovani ai sensi di questa disposizione tutte le persone sino al compimento dei 25 anni di età;
-11. le seguenti prestazioni nell’ambito dell’educazione e della formazione:31
+11. le seguenti prestazioni nell’ambito dell’educazione e della formazione:29
 a. le prestazioni nell’ambito dell’educazione dell’infanzia e della gioventù, dell’insegnamento, della formazione, del perfezionamento e della riqualificazione professionale, compreso l’insegnamento impartito da insegnanti privati e scuole private,
 b. i corsi, le conferenze e le altre manifestazioni di natura scientifica o
 istruttiva; l’attività di conferenziere non sottostà all’imposta, indipendentemente dal fatto che l’onorario sia versato al conferenziere o al suo
@@ -810,9 +807,9 @@ c. gli esami nell’ambito della formazione,
 d. le prestazioni di servizi di natura organizzativa (comprese le relative
 prestazioni accessorie) in favore di un’istituzione le cui prestazioni sono escluse dall’imposta in virtù delle lettere a–c, sempre che siano fornite da membri dell’istituzione,
 
+27
+28
 29
-30
-31
 
 12
 
@@ -839,12 +836,12 @@ nonché per il culto, la beneficenza e scopi di utilità pubblica;
 che perseguono obiettivi di natura politica, sindacale, economica, religiosa,
 patriottica, filosofica, filantropica, ecologica, sportiva, culturale o civica;
 14. le prestazioni di servizi culturali rese direttamente al pubblico o, se non rese
-direttamente, da quest’ultimo fruibili direttamente nei seguenti settori:32
+direttamente, da quest’ultimo fruibili direttamente nei seguenti settori:30
 a. rappresentazioni teatrali, musicali e coreografiche, nonché proiezioni
 cinematografiche,
 b. spettacoli di attori, musicisti, ballerini e altri artisti esecutori, prestazioni di persone che partecipano sul piano artistico a tali spettacoli,
 nonché prestazioni di baracconisti, compresi i giochi d’abilità che essi
-propongono,33
+propongono,31
 c. visite di musei, gallerie, monumenti, luoghi storici, nonché di giardini
 botanici e zoologici,
 d. prestazioni di servizi da parte di biblioteche, archivi e altri centri di documentazione, segnatamente la consultazione di testi, registrazioni di
@@ -853,14 +850,14 @@ di beni (compresa la messa a disposizione) di simili istituzioni;
 15. le controprestazioni richieste in caso di manifestazioni sportive, compresi i
 diritti di partecipazione a dette manifestazioni (p. es. la tassa di iscrizione) e
 le prestazioni accessorie;
-16.34le prestazioni di servizi culturali e la fornitura di opere d’arte di natura culturale da parte degli autori, come scrittori, compositori, cineasti, pittori e scultori, nonché le prestazioni di servizi degli editori e delle società di riscossione per la diffusione di queste opere; questa disposizione si applica anche
+16.32le prestazioni di servizi culturali e la fornitura di opere d’arte di natura culturale da parte degli autori, come scrittori, compositori, cineasti, pittori e scultori, nonché le prestazioni di servizi degli editori e delle società di riscossione per la diffusione di queste opere; questa disposizione si applica anche
 alle opere di seconda mano di cui all’articolo 3 della legge del 9 ottobre
-199235 sul diritto d’autore che sono di natura culturale;
+199233 sul diritto d’autore che sono di natura culturale;
 
+30
+31
 32
 33
-34
-35
 
 Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
@@ -876,13 +873,13 @@ RS 231.1
 
 Imposte
 
-17.36le prestazioni in caso di manifestazioni come vendite di beneficenza, mercatini dell’usato e tombole effettuate da istituzioni che svolgono attività escluse dall’imposta nel settore dello sport e della cultura senza scopo lucrativo,
+17.34le prestazioni in caso di manifestazioni come vendite di beneficenza, mercatini dell’usato e tombole effettuate da istituzioni che svolgono attività escluse dall’imposta nel settore dello sport e della cultura senza scopo lucrativo,
 nei settori della cura ai malati, dell’aiuto e della sicurezza sociali, dell’assistenza all’infanzia e alla gioventù, da organizzazioni di utilità pubblica di
 cure ai malati e di aiuto a domicilio (Spitex) e da case per anziani, case di riposo e case di cura, purché tali manifestazioni siano intese a procurare un
 aiuto finanziario a dette istituzioni e siano effettuate a loro esclusivo profitto;
 le prestazioni eseguite a loro esclusivo profitto in negozi di seconda mano da
 istituzioni di aiuto e sicurezza sociali;
-18.37nel settore assicurativo:
+18.35nel settore assicurativo:
 a. le prestazioni di assicurazione e di riassicurazione,
 b. le prestazioni delle assicurazioni sociali,
 c. le seguenti prestazioni nell’ambito delle assicurazioni sociali e della
@@ -907,8 +904,8 @@ e. le operazioni (operazioni in contanti e operazioni a termine), compresa
 la mediazione, relative a cartevalori, diritti-valore e derivati, nonché a
 quote di società e di altre associazioni; sono invece imponibili la custo-
 
-36
-37
+34
+35
 
 14
 
@@ -923,8 +920,8 @@ L sull’IVA
 
 dia e la gestione di cartevalori, diritti-valore e derivati nonché di quote
 (depositi ecc.), compresi i collocamenti fiduciari,
-f.38 la distribuzione di quote a investimenti collettivi di capitale ai sensi
-dell’articolo 3 capoverso 1 della legge del 23 giugno 200639 sugli investimenti collettivi (LICol), le attività di cui all’articolo 3 capoverso 2
+f.36 la distribuzione di quote a investimenti collettivi di capitale ai sensi
+dell’articolo 3 capoverso 1 della legge del 23 giugno 200637 sugli investimenti collettivi (LICol), le attività di cui all’articolo 3 capoverso 2
 LICol e la gestione di investimenti collettivi di capitale ai sensi della
 LICol da parte di persone che li gestiscono o li custodiscono, nonché da
 parte delle direzioni dei fondi, delle banche depositarie e dei loro mandatari; si considerano mandatari tutte le persone fisiche o giuridiche alle
@@ -939,7 +936,7 @@ di calore e di beni simili;
 a. la locazione d’appartamenti e camere per l’alloggio di ospiti, nonché la
 locazione di sale nel settore alberghiero e della ristorazione,
 b. la locazione di aree di campeggio,
-c.40 la locazione, per il parcheggio di veicoli, di aree non destinate all’uso
+c.38 la locazione, per il parcheggio di veicoli, di aree non destinate all’uso
 comune, salvo se si tratta di una prestazione accessoria a una locazione
 di immobili esclusa dall’imposta,
 d. la locazione e l’affitto di attrezzature e macchine installate durevolmente e facenti parte di un impianto, non però di impianti sportivi,
@@ -947,10 +944,10 @@ e. la locazione di cassette di sicurezza,
 f. la locazione di stand di esposizione e di singoli locali in edifici espositivi e congressuali;
 22. le forniture, al massimo al loro valore facciale, di francobolli valevoli per
 l’affrancatura sul territorio svizzero e di altri valori di bollo ufficiali;
-23. le operazioni concernenti scommesse, lotterie e altri giochi d’azzardo con
-poste di denaro, purché siano assoggettate a un’imposta speciale o ad altre
-tasse;
-24. le forniture di beni mobili usati, che sono stati utilizzati unicamente per prestazioni escluse dall’imposta secondo il presente articolo;
+23.39le operazioni concernenti giochi in denaro, purché il prodotto lordo dei giochi sia assoggettato alla tassa sulle case da gioco secondo l’articolo 119 della
+legge federale del 29 settembre 201740 sui giochi in denaro (LGD) o l’utile
+36
+37
 38
 39
 40
@@ -959,6 +956,9 @@ Nuovo testo giusta il n. 2 dell’all. alla LF del 28 set. 2012, in vigore dal 1
 (RU 2013 585; FF 2012 3229).
 RS 951.31
 RU 2009 7129
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in
+vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+RS 935.51
 
 15
 
@@ -966,7 +966,10 @@ RU 2009 7129
 
 Imposte
 
-25.41...
+netto realizzato sia destinato interamente a scopi d’utilità pubblica ai sensi
+dell’articolo 125 LGD;
+24. le forniture di beni mobili usati, che sono stati utilizzati unicamente per prestazioni escluse dall’imposta secondo il presente articolo;
+25.41…
 26. la vendita, da parte degli agricoltori, dei selvicoltori e degli orticoltori, di
 prodotti agricoli, forestali e orticoli della propria azienda, la vendita di bestiame da parte dei commercianti di bestiame e la vendita di latte alle aziende di trasformazione da parte dei centri di raccolta del latte;
 27. le prestazioni di organizzazioni di utilità pubblica volte a promuovere
@@ -991,12 +994,6 @@ prescindere da chi la fornisce o la riceve.
 
 caratteristiche del suo fornitore o destinatario, l’esclusione si applica soltanto alle
 prestazioni fornite o ricevute da persone che presentano tali caratteristiche.45
-5 Il Consiglio federale definisce in dettaglio le prestazioni escluse dall’imposta; a tal
-
-proposito osserva il principio della neutralità concorrenziale.
-6 Le unità organizzative di una collettività pubblica secondo il capoverso 2 numero
-
-28 sono i suoi servizi, le sue società di diritto privato o pubblico, purché non vi
 41
 42
 
@@ -1022,6 +1019,12 @@ RU 2009 7129
 
 L sull’IVA
 
+5 Il Consiglio federale definisce in dettaglio le prestazioni escluse dall’imposta; a tal
+
+proposito osserva il principio della neutralità concorrenziale.
+6 Le unità organizzative di una collettività pubblica secondo il capoverso 2 numero
+
+28 sono i suoi servizi, le sue società di diritto privato o pubblico, purché non vi
 partecipino né altre collettività pubbliche né altri terzi, nonché i suoi istituti e le sue
 fondazioni, purché la collettività pubblica li abbia fondati senza la partecipazione di
 altre collettività pubbliche o di altri terzi.46
@@ -1063,10 +1066,7 @@ messa a disposizione degli stessi per l’uso o il godimento;
 utilizzi i beni prevalentemente all’estero;
 3.51 la fornitura di beni per i quali è comprovato che sono rimasti sotto vigilanza
 doganale sul territorio svizzero nell’ambito del regime di transito (art. 49
-LD52), del regime di deposito doganale (art. 50–57 LD), del regime di ammissione temporanea (art. 58 LD) o del regime del perfezionamento attivo
-(art. 59 LD), purché il regime sia concluso regolarmente o con autorizzazione successiva dell’Amministrazione federale delle dogane (AFD);
-
-46
+LD52), del regime di deposito doganale (art. 50–57 LD), del regime di am46
 47
 48
 49
@@ -1094,6 +1094,8 @@ RS 631.0
 
 Imposte
 
+missione temporanea (art. 58 LD) o del regime del perfezionamento attivo
+(art. 59 LD), purché il regime sia concluso regolarmente o con autorizzazione successiva dell’Amministrazione federale delle dogane (AFD);
 3bis.53 la fornitura di beni per i quali è comprovato che sono rimasti sotto vigilanza doganale sul territorio svizzero a causa del loro immagazzinamento in un
 deposito franco doganale (art. 62–66 LD) e che non hanno perso questo statuto doganale con effetto retroattivo;
 4.54 il trasferimento di beni all’estero, da sé o tramite terzi, purché non sia in relazione con una fornitura;
@@ -1514,7 +1516,8 @@ l’articolo 22.75
 2 In deroga al capoverso 1, vi è diritto alla deduzione dell’imposta precedente,
 
 nell’ambito dell’attività imprenditoriale che vi dà diritto, per l’acquisto, la detenzione e l’alienazione di partecipazioni nonché per le ristrutturazioni ai sensi degli
-articoli 19 o 61 LIFD76.
+articoli 19 o 61 della legge federale del 14 dicembre 199076 sull’imposta federale
+diretta (LIFD).
 3 Sono partecipazioni le quote del capitale di altre imprese, che sono detenute a
 
 titolo d’investimento durevole e che procurano un’influenza determinante. Quote
@@ -2150,9 +2153,9 @@ la stessa abbia acquistato i beni nell’ambito di una fornitura prima dell’im
 Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
 RS 631.0
-Nuovo testo giusta il n. I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
-zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
-1921).
+Nuovo testo giusta il n. I 2 della LF del 17 dic. 2010 sull’acquisto di merci nei
+negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743;
+FF 2010 1921).
 Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018
 (RU 2017 3575; FF 2015 2161).
 RS 631.0
@@ -2273,10 +2276,10 @@ bene viene scaricato sul territorio svizzero dopo la nascita del debito fiscale.
 RS 631.0
 RU 2010 1469
 RU 2010 1469
-La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il
-10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
-114 La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il
-10 mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
+La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10
+mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
+114 La correzione della Commissione di redazione dell’AF del 28 apr. 2016, pubblicata il 10
+mag. 2016, concerne soltanto il testo francese (RU 2016 1357).
 
 35
 
@@ -2392,7 +2395,7 @@ lett. b, 58 e 59 LD) previa conclusione del regime doganale:
 cbis.120in caso di beni tassati con obbligo di pagamento condizionato, al momento
 dell’accettazione della dichiarazione doganale l’importatore era registrato
 come contribuente sul territorio svizzero;
-d.121 ...
+d.121 …
 e.
 
 Art. 59
@@ -3439,7 +3442,7 @@ diritto dell’esecuzione forzata.
 una decisione. La collocazione definitiva non si opera finché non esista una decisione passata in giudicato.161
 3 L’opposizione del contribuente comporta l’apertura della procedura di rigetto.
 L’AFC è competente per l’eliminazione dell’opposizione.
-4 ...162
+4 …162
 5 L’AFC deve indicare i crediti fiscali negli inventari pubblici o insinuarli in caso di
 
 diffida pubblica ai creditori.163
@@ -3547,7 +3550,7 @@ imposte accertate con decisione passata in giudicato.
 5 La procedura di condono dell’imposta è gratuita. Le spese possono tuttavia essere
 
 addossate in tutto o in parte al richiedente se ha presentato una domanda manifestamente infondata.
-6 ...167
+6 …167
 
 Capitolo 7: Garanzia dell’imposta
 Art. 93
@@ -3934,7 +3937,7 @@ due anni dal passaggio in giudicato del corrispondente credito fiscale,
 3. per i delitti secondo l’articolo 97 capoverso 2 e per i delitti secondo gli
 articoli 14–17 DPA178, in sette anni dalla fine del periodo fiscale interessato;
 c.179 nell’ambito dell’imposta sull’importazione: per tutti i delitti e le contravvenzioni secondo gli articoli 96, 97 capoverso 2 e 99 nonché per i delitti secondo gli articoli 1417 DPA, in sette anni;
-d. ed e.180 ...
+d. ed e.180 …
 176
 177
 
@@ -4188,7 +4191,7 @@ Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 20
 5059; FF 2015 2161).
 190 Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009
 (FF 2009 3789).
-191 L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (gisuta 2011 4737).
+191 L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
 192 RU 2011 1167; FF 2008 6761. Priva d’oggetto giusta l’art. 21 cpv. 2 n. 28 lett. c qui
 avanti, con effetto dal 1° gen. 2018.
 
