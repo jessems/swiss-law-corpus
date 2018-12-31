@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/103640/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/103643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.04.2018)
+du 16.09.2009 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -109,13 +109,13 @@ place de la liste des hôpitaux et établissements médico-sociaux du canton de
 Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
 de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 161.40
+CHF 162.60
 b * Degré de soins 1:
-CHF 163.15
+CHF 164.50
 c * Degré de soins 2:
-CHF 175.65
-d * Degré de soins 3 à 12:
-CHF 183.00
+CHF 177.30
+d * Degrés de soins 3 à 12:
+CHF 184.20
 2
 Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
 en degrés de soins et de décompte des prestations concernant les résidants])
@@ -1103,6 +1103,10 @@ Décision
 13.12.2017
 13.12.2017
 13.12.2017
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 841.311
 Entrée en vigueur
@@ -1140,6 +1144,10 @@ Entrée en vigueur
 01.04.2018
 01.04.2018
 01.04.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -1181,6 +1189,10 @@ Art. 15 al. 2
 Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15 al. 3
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 
 introduit
 modifié
@@ -1216,6 +1228,10 @@ modifié
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
 
 15-78
 16-064
@@ -1251,6 +1267,10 @@ modifié
 17-071
 17-071
 17-071
+18-084
+18-084
+18-084
+18-084
 
 841.311
 
@@ -1272,12 +1292,16 @@ Art. 3 al. 1
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1298,10 +1322,6 @@ Art. 10 al. 1
 Art. 10 al. 2
 Art. 14
 Art. 14 al. 3
-Art. 15 al. 2
-Art. 15 al. 2, a
-Art. 15 al. 2, b
-Art. 15 al. 3
 
 16.09.2009
 26.10.2011
@@ -1314,15 +1334,19 @@ Art. 15 al. 3
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 17.09.2014
 08.11.2017
 08.11.2017
@@ -1340,10 +1364,6 @@ Art. 15 al. 3
 08.11.2017
 04.12.2013
 04.12.2013
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
 
 Entrée en vigueur
 01.01.2010
@@ -1357,15 +1377,19 @@ Entrée en vigueur
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2015
 01.01.2018
 01.01.2018
@@ -1383,10 +1407,6 @@ Entrée en vigueur
 01.01.2018
 01.01.2014
 01.01.2014
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
 
 Modification
 
@@ -1415,6 +1435,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1428,10 +1452,6 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
-modifié
-introduit
-introduit
 modifié
 
 09-108
@@ -1445,15 +1465,19 @@ modifié
 15-78
 16-064
 17-067
+18-084
 15-78
 16-064
 17-067
+18-084
 15-78
 16-064
 17-067
+18-084
 15-78
 16-064
 17-067
+18-084
 14-84
 17-055
 17-055
@@ -1471,10 +1495,6 @@ modifié
 17-055
 14-9
 14-9
-17-071
-17-071
-17-071
-17-071
 
 21
 
@@ -1484,6 +1504,10 @@ Elément
 
 Décision
 
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 3
 Art. 16
 Art. 16 al. 2, b
 Art. 16 al. 2, b
@@ -1519,6 +1543,10 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 17.10.2012
 12.03.2014
 16.09.2015
@@ -1555,6 +1583,10 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
 01.01.2013
 01.04.2014
 01.01.2016
@@ -1595,6 +1627,10 @@ Modification
 Référence ROB
 
 modifié
+introduit
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1629,6 +1665,10 @@ introduit
 introduit
 Contenu modifié
 
+17-071
+17-071
+17-071
+17-071
 12-87
 14-35
 15-78
