@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)"
 short: "VVEA"
 lang: "de"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20181101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+Verordnung über die Vermeidung und die
+Entsorgung von Abfällen
+
 814.600
-Verordnung
-über die Vermeidung und die Entsorgung von Abfällen
+
 (Abfallverordnung, VVEA)
-vom 4. Dezember 2015 (Stand am 1. November 2018)
+vom 4. Dezember 2015 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30a Buchstabe c, 30b Absatz 1, 30c Absatz 3, 30d
@@ -389,10 +391,10 @@ ist Phosphor zurückzugewinnen und stofflich zu verwerten.
 2 In Tier- und Knochenmehl enthaltener Phosphor ist stofflich zu verwerten, soweit
 
 das Tier- und Knochenmehl nicht als Futtermittel verwendet wird.
-3 Soll der phosphorhaltige Rückstand als Dünger verwendet werden, so sind bei der
+3 Bei der Rückgewinnung von Phosphor aus Abfällen nach Absatz 1 oder 2 sind die
 
-Rückgewinnung des Phosphors Schadstoffe so weit zu entfernen, dass der Dünger
-die Anforderungen von Anhang 2.6 Ziffer 2.2 ChemRRV9 erfüllt.10
+in diesen Abfällen enthaltenen Schadstoffe nach dem Stand der Technik zu entfernen. Wird der zurückgewonnene Phosphor für die Herstellung eines Düngers verwendet, so müssen zudem die Anforderungen Anhang 2.6 Ziffer 2.2.4 ChemRRV9
+erfüllt sein.10
 Art. 16
 
 Angaben zur Entsorgung von Bauabfällen
@@ -402,24 +404,24 @@ Angaben zur Entsorgung von Bauabfällen
 Behörde im Rahmen des Baubewilligungsgesuchs Angaben über die Art, Qualität
 und Menge der anfallenden Abfälle und über die vorgesehene Entsorgung machen,
 wenn:
-a.
-
 9
 10
 
 6
 
-voraussichtlich mehr als 200 m3 Bauabfälle anfallen; oder
-
 SR 814.81
-Fassung gemäss Ziff. II 1 der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 5963).
+Fassung gemäss Anhang Ziff. 1 der V vom vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4205).
 
 Abfallverordnung
 
-b.
-
 814.600
+
+a.
+
+voraussichtlich mehr als 200 m3 Bauabfälle anfallen; oder
+
+b.
 
 Bauabfälle mit umwelt- oder gesundheitsgefährdenden Stoffen wie polychlorierte Biphenyle (PCB), polycyclische aromatische Kohlenwasserstoffe
 (PAK), Blei oder Asbest zu erwarten sind.
@@ -491,7 +493,6 @@ weder Fremdstoffe noch invasive gebietsfremde Organismen enthält.
 2 Bei der Verwertung ist mit dem Ober- und Unterboden gemäss den Artikeln 6 und
 
 7 VBBo umzugehen.
-
 11
 12
 
@@ -1424,7 +1425,7 @@ Andere bestehende Abfallanlagen
 
 Abfallanlagen als Deponien und Kompartimente, die vor Inkrafttreten
 dieser Verordnung in Betrieb genommen wurden, müssen diejenigen Anforderungen
-dieser Verordnung, die bauliche Anpassungen erfordern, spätestens bis zum
+dieser Verordnung, die bauliche Anpassungen erfordern, spätestens bis zum 31. De-
 
 25
 26
@@ -1441,8 +1442,8 @@ Abfallverordnung
 
 814.600
 
-31. Dezember 2020 erfüllen. Die übrigen Anforderungen gelten ab Inkrafttreten
-dieser Verordnung. Vorbehalten bleiben die Absätze 2 und 3.
+zember 2020 erfüllen. Die übrigen Anforderungen gelten ab Inkrafttreten dieser
+Verordnung. Vorbehalten bleiben die Absätze 2 und 3.
 2 Die Pflicht nach Artikel 32 Absatz 2 Buchstabe a zur Nutzung von mindestens
 
 55 Prozent des Energiegehalts von Siedlungsabfällen und Abfällen vergleichbarer
@@ -1622,8 +1623,7 @@ Andere nach VeVA nicht kontrollpflichtige mineralische Abfälle
 5204
 5301
 
-Klasse 5: Anlagen, Maschinen, Fahrzeuge und Zubehör sowie Elekro- und
-Elektronikgeräte
+Klasse 5: Anlagen, Maschinen, Fahrzeuge und Zubehör sowie Elektround Elektronikgeräte
 Bleibatterien und Bleiakkumulatoren
 Andere Batterien und Akkumulatoren
 PCB-haltige Bestandteile aus Elektro-/Elektronikgeräten
@@ -2285,8 +2285,8 @@ Stoff
 
 Grenzwert in mg/kg
 
-Arsen
 Antimon
+Arsen
 Blei
 Cadmium
 Chrom gesamt
@@ -2358,8 +2358,8 @@ Stoff
 
 Grenzwert in mg/kg
 
-Arsen
 Antimon
+Arsen
 Blei
 Cadmium
 Chrom gesamt
@@ -2373,8 +2373,8 @@ Zinn
 Polychlorierte Biphenyle (PCB)*
 Halogenierte organische Stoffe, als Chlorid
 
-30
 300
+30
 500
 5
 500
@@ -2414,8 +2414,8 @@ Stoff
 
 Grenzwert in mg/kg
 
-Arsen
 Antimon
+Arsen
 Blei
 Cadmium
 Chrom gesamt
@@ -2615,7 +2615,7 @@ Arsen
 Blei
 Cadmium
 Chrom gesamt
-Chrom VI
+Chrom (VI)
 Kupfer
 Nickel
 Quecksilber
@@ -2792,7 +2792,7 @@ Ammoniak/Ammonium
 5,0 mg N/L
 Cyanid (frei)
 0,1 mg CN-/L
-Chrom-(VI)
+Chrom (VI)
 0,1 mg/L
 Fluoride
 10,0 mg/L
@@ -2827,8 +2827,8 @@ Leichtflüchtige Chlorkohlenwasserstoffe (LCKW)*
 1
 Polychlorierte Biphenyle (PCB)**
 1
-10
 Aliphatische Kohlenwasserstoffe C5–C10***
+10
 Aliphatische Kohlenwasserstoffe C10–C40
 500
 Monocyclische aromatische Kohlenwasserstoffe
