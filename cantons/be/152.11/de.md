@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/128025/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/128028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation des Regierungsrates (Organisationsverordnung
 RR; OrV RR)
-vom 18.10.1995 (Stand 01.03.2018)
+vom 18.10.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 50 Buchstabe a des Gesetzes vom 20. Juni 1995 über die
@@ -90,13 +90,13 @@ Entscheidet der Regierungsrat über Beschwerden, tritt das Mitglied des Regierun
 Art. 6
 Traktandenliste der Sitzungen
 1
-Jede Direktion stellt der Staatskanzlei bis spätestens am Freitagmorgen die
-Liste der Beschlussentwürfe zu, die für die Sitzung der nächsten Woche traktandiert werden sollen. Die vollständigen Dossiers sind beizulegen.
+Jede Direktion stellt der Staatskanzlei bis spätestens am Donnerstag die vollständigen Regierungsratsgeschäfte zu, die für die Sitzung der nächsten Woche
+traktandiert werden sollen. *
 2
 
-1)
+Die Zusammenstellung aller Regierungsratsgeschäfte bildet die Traktandenliste der Sitzung. *
 
-Die Zusammenstellung dieser Listen bildet die Traktandenliste der Sitzung.
+1)
 
 Aufgehoben durch Personalgesetz vom 16. 9. 2004, BSG 153.01; jetzt Personalverordnung
 vom 18. 5. 2005; BSG 153.011.1
@@ -109,13 +109,14 @@ Art. 7
 Beratung der Geschäfte
 1
 Die Geschäfte werden auf der Grundlage des Antrags (Begleitblatt) und der
-relevanten Unterlagen wie Beschlussentwürfe oder Vorträge beraten. Das Begleitblatt wird von der Antrag stellenden Direktorin oder dem Antrag stellenden
-Direktor bzw. von der Staatsschreiberin oder vom Staatsschreiber handschriftlich oder digital unterzeichnet. *
+relevanten Unterlagen wie Beschlussentwürfe oder Vorträge beraten. Das Begleitblatt wird von der Antrag stellenden Direktorin oder vom Antrag stellenden
+Direktor bzw. von der Staatsschreiberin oder vom Staatsschreiber digital freigegeben. Als «Geheim» klassifizierte Dokumente und Regierungsratsgeschäfte
+sind handschriftlich freizugeben. *
 2
 
 Für Geschäfte, die gemeinsam behandelt werden können (Blockgeschäfte),
-brauchen keine Vorträge erstellt zu werden. Im übrigen können auch Geschäfte
-traktandiert werden, die der Aussprache dienen und zu keinem Beschluss führen.
+brauchen keine Vorträge erstellt zu werden. Im Übrigen können auch Geschäfte traktandiert werden, die der Aussprache dienen und zu keinem Beschluss
+führen. *
 Art. 8
 Mitberichte
 1
@@ -140,19 +141,22 @@ Nach Abschluss der Verhandlungen werden die Geschäfte mit den nötigen
 Anweisungen der Staatsschreiberin oder des Staatsschreibers, einer Vizestaatsschreiberin oder eines Vizestaatsschreibers an die Staatskanzlei überwiesen.
 3
 
-Die Staatskanzlei führt eine Geschäftsliste, welche die Namen der Anwesenden, die Titel der Geschäfte sowie allfällige Bemerkungen zu deren Behandlung enthält.
+Die Staatskanzlei erstellt ein Beschlussprotokoll, das folgende Angaben enthält: *
+a * Namen der Anwesenden,
+b * Titel der Geschäfte,
+c * allfällige Bemerkungen zu deren Behandlung,
+d * Beschlüsse des Regierungsrates.
 4
-
-Die Sammlung aller verabschiedeten Regierungsratsbeschlüsse gilt als Beschlussprotokoll.
-Art. 10 *
-Unterzeichnung der Beschlüsse
-1
-Beschlüsse des Regierungsrates werden nur unterzeichnet, wenn sie in Briefform erlassen werden.
+…*
 
 152.11
 
 4
 
+Art. 10 *
+Unterzeichnung der Beschlüsse
+1
+Beschlüsse des Regierungsrates werden nur unterzeichnet, wenn sie in Briefform erlassen werden.
 2
 
 Die in Briefform erlassenen Beschlüsse werden grundsätzlich von der Regierungspräsidentin oder vom Regierungspräsidenten und von der Staatsschreiberin oder vom Staatsschreiber unterzeichnet.
@@ -190,19 +194,19 @@ Art. 14
 Unbestrittene Geschäfte
 1
 Wenn ein Geschäft unbestritten ist, gilt der Antrag als angenommen.
-Art. 15
-Bestrittene Geschäfte
-1
-Bestrittene Geschäfte werden zur Abstimmung gebracht. Die Reihenfolge der
-Abstimmungen richtet sich sinngemäss nach den entsprechenden Bestimmungen der Geschäftsordnung für den Grossen Rat.
 
 5
 
 152.11
 
+Art. 15
+Bestrittene Geschäfte
+1
+Bestrittene Geschäfte werden zur Abstimmung gebracht. Die Reihenfolge der
+Abstimmungen richtet sich sinngemäss nach den entsprechenden Bestimmungen der Geschäftsordnung für den Grossen Rat.
 2
 
-Jedes Mitglied des Regierungsrates ist berechtigt, in der Geschäftsliste vermerken zu lassen, dass es sich gegen einen Beschluss ausgesprochen hat.
+Jedes Mitglied des Regierungsrates ist berechtigt, im Beschlussprotokoll vermerken zu lassen, dass es sich gegen einen Beschluss ausgesprochen hat. *
 
 5 Ernennungen
 Art. 16
@@ -234,11 +238,6 @@ Ausschüsse können Personen aus der Verwaltung sowie aussenstehende Dritte zur 
 2
 
 Die Ausschüsse bereiten die Dossiers vor, die dem Kollegium zur Beschlussfassung vorgelegt werden. Sie verfügen über keine eigene Entscheidungsbefugnis.
-3
-
-Die Protokolle und Arbeitsunterlagen der Ausschüsse stehen allen Mitgliedern
-des Regierungsrates sowie der Staatsschreiberin oder dem Staatsschreiber
-zur Verfügung.
 
 1)
 
@@ -247,6 +246,12 @@ BSG 152.01
 152.11
 
 6
+
+3
+
+Die Protokolle und Arbeitsunterlagen der Ausschüsse stehen allen Mitgliedern
+des Regierungsrates sowie der Staatsschreiberin oder dem Staatsschreiber
+zur Verfügung.
 
 7 Beziehungen zu den Direktionen
 Art. 20
@@ -284,18 +289,16 @@ a*
 b*
 c*
 d*
+e*
+f*
+1)
 
 die Generalsekretärenkonferenz (GSK),
 den Strategischen ICT-Ausschuss (SIA),
 die Kantonale Beschaffungskonferenz (KBK),
 die Konferenz der Personalverantwortlichen der Direktionen, der Staatskanzlei, der Justiz und der Hochschulen (PEKO),
-e * die Finanz- und Controllingkonferenz (FICON),
-f * die Statistikkonferenz.
-2
-Er regelt ihren Tätigkeitsbereich und ihre Organisation durch Verordnung oder
-durch Reglement näher. *
-
-1)
+die Finanz- und Controllingkonferenz (FICON),
+die Statistikkonferenz.
 
 BSG 152.01
 
@@ -303,6 +306,10 @@ BSG 152.01
 
 152.11
 
+2
+
+Er regelt ihren Tätigkeitsbereich und ihre Organisation durch Verordnung oder
+durch Reglement näher. *
 Art. 23
 Vorlagenplanung
 1
@@ -366,6 +373,17 @@ Beschluss
 24.01.2018
 24.01.2018
 24.01.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 Inkrafttreten
 01.01.1996
@@ -384,6 +402,17 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -402,6 +431,17 @@ Art. 22 Abs. 1, d
 Art. 22 Abs. 1, e
 Art. 22 Abs. 1, f
 Art. 22 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 3, a
+Art. 9 Abs. 3, b
+Art. 9 Abs. 3, c
+Art. 9 Abs. 3, d
+Art. 9 Abs. 4
+Art. 15 Abs. 2
 
 Änderung
 Erstfassung
@@ -419,6 +459,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -438,6 +489,17 @@ BAG-Fundstelle
 18-012
 18-012
 18-012
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
 
 9
 
@@ -447,11 +509,22 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 Art. 8 Abs. 1
+Art. 9 Abs. 3
+Art. 9 Abs. 3, a
+Art. 9 Abs. 3, b
+Art. 9 Abs. 3, c
+Art. 9 Abs. 3, d
+Art. 9 Abs. 4
 Art. 10
 Art. 10a
 Art. 11 Abs. 2
+Art. 15 Abs. 2
 Art. 22 Abs. 1
 Art. 22 Abs. 1, a
 Art. 22 Abs. 1, b
@@ -465,11 +538,22 @@ Art. 24
 Beschluss
 18.10.1995
 29.10.2008
+21.11.2018
+21.11.2018
 13.03.2013
+21.11.2018
+21.11.2018
 02.12.2009
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 13.03.2013
 13.03.2013
 02.07.2008
+21.11.2018
 24.01.2018
 24.01.2018
 24.01.2018
@@ -483,11 +567,22 @@ Beschluss
 Inkrafttreten
 01.01.1996
 01.01.2009
+01.01.2019
+01.01.2019
 01.10.2013
+01.01.2019
+01.01.2019
 01.02.2010
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.10.2013
 01.10.2013
 01.08.2008
+01.01.2019
 01.03.2018
 01.03.2018
 01.03.2018
@@ -504,7 +599,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -519,11 +625,22 @@ geändert
 BAG-Fundstelle
 95-82
 08-122
+18-094
+18-094
 13-19
+18-094
+18-094
 10-1
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
 13-19
 13-19
 08-73
+18-094
 18-012
 18-012
 18-012
