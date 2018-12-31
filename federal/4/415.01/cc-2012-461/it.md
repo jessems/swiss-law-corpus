@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordinanza del 23 maggio 2012 sulla promozione dello sport e dell'attività fisica (Ordinanza sulla promozione dello sport, OPSpo)"
 short: "OPSpo"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.01
 
 (Ordinanza sulla promozione dello sport, OPSpo)
-del 23 maggio 2012 (Stato 1° gennaio 2018)
+del 23 maggio 2012 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 17 giugno 20111 sulla promozione dello sport e
@@ -52,7 +52,7 @@ c.
 
 sostenere lo sviluppo e la realizzazione dei giovani sotto gli aspetti pedagogico, sociale e della salute;
 
-d.3 ...
+d.3 …
 RU 2012 3967
 1
 RS 415.0
@@ -140,8 +140,7 @@ sviluppo globale dei bambini e dei giovani.
 
 a.
 
-considerare la salute e la sicurezza dei partecipanti nonché le questioni
-ambientali;
+considerare la salute e la sicurezza dei partecipanti nonché le questioni ambientali;
 
 b.
 
@@ -152,7 +151,7 @@ etici riconosciuti.
 
 sport (DDPS) stabilisce le discipline sportive G+S. L’UFSPO può definirle più
 precisamente, designando le varie specialità che le compongono.
-4 ...4
+4 …4
 
 Art. 7
 
@@ -228,10 +227,9 @@ un gruppo stabile;
 e.
 
 le offerte G+S del GU 5 sono offerte proposte dalle scuole al di fuori del
-programma scolastico obbligatorio in cui, sotto forma di corsi e campi, si
-allenano e praticano con bambini o giovani, in seno a un gruppo stabile, una
-o più discipline sportive G+S in modo regolare, mirato e guidato. I campi
-G+S possono essere organizzati anche durante l’orario scolastico;
+programma scolastico obbligatorio in cui, sotto forma di corsi e campi, si allenano e praticano con bambini o giovani, in seno a un gruppo stabile, una o
+più discipline sportive G+S in modo regolare, mirato e guidato. I campi G+S
+possono essere organizzati anche durante l’orario scolastico;
 
 f.
 
@@ -240,8 +238,8 @@ le offerte G+S del GU 6 sono le offerte proposte da Cantoni, Comuni, federazioni
 scarsa importanza,
 2. per misure di incentivazione particolari secondo l’articolo 22 capoverso 4;
 
-g.9 ...
-2 ...10
+g.9 …
+2 …10
 
 Art. 9
 
@@ -365,7 +363,7 @@ b.
 
 coach G+S;
 
-c.14 ...
+c.14 …
 d.
 
 esperto G+S.
@@ -392,7 +390,6 @@ quale quadro.
 2 L’UFSPO definisce la struttura della formazione e del perfezionamento e mette a
 
 disposizione programmi quadro di formazione per le singole offerte della formazione dei quadri.
-3 Esso può:
 
 11
 12
@@ -414,6 +411,8 @@ Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (R
 O sulla promozione dello sport
 
 415.01
+
+3 Esso può:
 
 a.
 
@@ -547,15 +546,16 @@ l’UFSPO stabilisce i contributi nel singolo caso.
 4 In occasione di manifestazioni particolari, come competizioni internazionali per
 
 l’assegnazione di un titolo, l’UFSPO può concedere contributi straordinari a determinate offerte di sport per bambini e giovani anche se esse non soddisfano le condizioni specifiche di cui all’articolo 8 capoversi 1 e 2.
-5 Gli organi che accordano l’autorizzazione sono:
 
 8
 
 O sulla promozione dello sport
 
-a.
-
 415.01
+
+5 Gli organi che accordano l’autorizzazione sono:
+
+a.
 
 per le offerte dei GU 1, 2, 3 e 5 e per le offerte dei Comuni nel GU 4:
 l’autorità cantonale competente per l’attuazione di G+S del Cantone in cui
@@ -586,7 +586,7 @@ c.
 dal gruppo di utenti;
 
 cbis.19 dalla disciplina sportiva;
-d.20 ...
+d.20 …
 2 Per le discipline sportive soggette a particolari disposizioni di sicurezza o in cui si
 
 devono impiegare monitori particolarmente qualificati possono essere versati contributi supplementari. Il DDPS stabilisce tali discipline.
@@ -600,7 +600,7 @@ b.
 
 offerte G+S con la partecipazione di bambini e giovani disabili.
 
-4 ...21
+4 …21
 5 Il DDPS stabilisce l’entità dei contributi e li adegua periodicamente al rincaro.
 
 Art. 24
@@ -612,9 +612,8 @@ Entità dei contributi per i coach G+S
 G+S e ammontano al massimo al 10 per cento della somma complessiva.
 2 Contributi supplementari ai sensi dell’articolo 23 capoversi 2 e 3 non sono consi-
 
-derati nel calcolo della somma complessiva. ...22
+derati nel calcolo della somma complessiva. …22
 3 Il DDPS stabilisce l’entità dei contributi.
-
 18
 19
 20
@@ -663,8 +662,7 @@ Riduzione e rifiuto dei contributi
 
 a.
 
-l’organizzatore, i suoi organi o i quadri G+S violano gli obblighi sanciti
-dalla legge, dalla presente ordinanza e delle disposizioni di attuazione che si
+l’organizzatore, i suoi organi o i quadri G+S violano gli obblighi sanciti dalla legge, dalla presente ordinanza e delle disposizioni di attuazione che si
 fondano su di esse;
 
 b.
@@ -706,7 +704,7 @@ formazione dei quadri e offrire prestazioni in natura.
 4 Può concedere ai partecipanti ai corsi di formazione e perfezionamento agevola-
 
 zioni di viaggio con i mezzi di trasporto pubblici.
-5 ...23
+5 …23
 
 Sezione 8: Ulteriori disposizioni organizzative
 Art. 29
@@ -896,10 +894,9 @@ Sport e attività fisica
 
 lavoro, nel tempo libero e in età avanzata. Può sostenere organizzazioni pubbliche o
 private che operano in conformità agli obiettivi dell’articolo 1 LPSpo.
-2 Per
+2 Per compiti particolari può mettere collaboratori a disposizione di Cantoni, Comu-
 
-compiti particolari può mettere collaboratori a disposizione di Cantoni,
-Comuni, federazioni sportive od organizzatori di manifestazioni sportive.
+ni, federazioni sportive od organizzatori di manifestazioni sportive.
 
 Capitolo 4: Federazioni sportive nazionali
 Art. 41
@@ -964,19 +961,19 @@ le esigenze delle federazioni sportive nazionali in termini di impianti per le
 attività di allenamento e le competizioni, quali risultano dai rispettivi piani
 direttivi;
 
-d.
-
-le priorità nella realizzazione e le conseguenze in termini di finanze;
-
 Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6589).
 
 O sulla promozione dello sport
 
+d.
+
+le priorità nella realizzazione e le conseguenze in termini di finanze;
+
 e.
 
-415.01
-
 stadio della realizzazione.
+
+415.01
 
 3 Le eventuali risorse per la concessione di aiuti finanziari sono richieste al Parla-
 
@@ -1003,18 +1000,16 @@ fissi esistenti. Essi ammontano al massimo al 40 per cento dei costi computabili
 
 mobili se questi soddisfano meglio degli impianti fissi le specifiche esigenze della
 rispettiva federazione sportiva nazionale.
-3 Per
+3 Per la concessione di aiuti finanziari devono essere soddisfatte le condizioni se-
 
-la concessione di aiuti finanziari devono essere soddisfatte le condizioni
-seguenti:
+guenti:
 a.
 
 l’impianto soddisfa le condizioni di cui all’articolo 43;
 
 b.
 
-è assicurato il finanziamento della costruzione e dell’esercizio a lungo
-termine;
+è assicurato il finanziamento della costruzione e dell’esercizio a lungo termine;
 
 c.
 
@@ -1132,8 +1127,8 @@ generale e in materie professionali specifiche: almeno 40 lezioni di educazione 
 
 b.
 
-se l’insegnamento scolastico prevede 520 o più lezioni l’anno di cultura
-generale e in materie professionali specifiche: almeno 80 lezioni di educazione fisica oltre a detto insegnamento.
+se l’insegnamento scolastico prevede 520 o più lezioni l’anno di cultura generale e in materie professionali specifiche: almeno 80 lezioni di educazione
+fisica oltre a detto insegnamento.
 
 2 Per
 
@@ -1242,15 +1237,18 @@ di diritto pubblico e se ne conclude uno secondo il Codice delle obbligazioni.
 5 Gli studenti possono organizzarsi in un’associazione studentesca e designarla come
 
 loro interlocutore comune nei confronti della SUFSM.
-Art. 57
-
-Insegnamento
-
-1 La SUFSM offre i seguenti cicli di studi e di formazione:
 
 18
 
 O sulla promozione dello sport
+
+Art. 57
+
+415.01
+
+Insegnamento
+
+1 La SUFSM offre i seguenti cicli di studi e di formazione:
 
 a.
 
@@ -1259,8 +1257,6 @@ cicli di studi di bachelor e di master nel campo dello sport;
 b.
 
 cicli di formazione per allenatori.
-
-415.01
 
 2 In particolare essa può offrire i cicli di formazione e i corsi seguenti:
 
@@ -1411,8 +1407,7 @@ Ordinamento disciplinare alla SUFSM
 
 a.
 
-ostacolano gli organi o i membri dell’istituzione nell’esecuzione del loro
-lavoro oppure altri studenti nello studio;
+ostacolano gli organi o i membri dell’istituzione nell’esecuzione del loro lavoro oppure altri studenti nello studio;
 
 b.
 
@@ -1574,8 +1569,7 @@ la manifestazione è particolarmente rilevante per la piazza svizzera;
 
 b.
 
-si tratta di un evento di importanza europea o mondiale che non si tiene
-regolarmente in Svizzera;
+si tratta di un evento di importanza europea o mondiale che non si tiene regolarmente in Svizzera;
 
 c.
 
@@ -1628,7 +1622,8 @@ analogia i capoversi 1 lettere a e b nonché 2 e 3.
 
 Sport e attività fisica
 
-Titolo 4: Doping
+Titolo 4: Correttezza e sicurezza34
+Capitolo 1: Doping35
 Art. 73
 
 Agenzia nazionale antidoping
@@ -1646,11 +1641,9 @@ compiti. Disciplina inoltre gli aiuti finanziari per l’attività di controllo.
 4 Non rientrano nel mandato i compiti legislativi o la rappresentanza della Confede-
 
 razione Svizzera in seno a organizzazioni internazionali.
-5 L’UFSPO
+5 L’UFSPO sorveglia l’istituzione nell’adempimento dei compiti che le sono asse-
 
-sorveglia l’istituzione nell’adempimento dei compiti che le sono
-assegnati. In caso di controversie in merito al contratto di prestazione emana una
-decisione.
+gnati. In caso di controversie in merito al contratto di prestazione emana una decisione.
 Art. 74
 
 Prodotti e metodi proibiti
@@ -1689,24 +1682,31 @@ controlli.
 
 2 Sono considerate competizioni sportive tutte le manifestazioni sportive:
 
-24
-
 a.
+
+34
+35
+
+24
 
 organizzate dall’associazione mantello dello sport svizzero, dalle federazioni
 ad essa affiliate e dalle loro federazioni locali e società sportive; o
 
-b.
-
-conformemente ai regolamenti di una federazione sportiva internazionale o
-nazionale.
+Nuovo testo giusta il n. II 1 dell’all. 2 all’O del 7 nov. 2018 sui giochi in denaro, in vigore
+dal 1° gen. 2019 (RU 2018 5155).
+Introdotto dal n. II 1 dell’all. 2 all’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal
+1° gen. 2019 (RU 2018 5155).
 
 O sulla promozione dello sport
+
+b.
 
 Art. 76
 
 415.01
 
+conformemente ai regolamenti di una federazione sportiva internazionale o
+nazionale.
 Requisiti per i controlli antidoping
 
 1 L’agenzia nazionale antidoping allestisce ogni anno un piano dei controlli nel
@@ -1718,8 +1718,7 @@ il numero dei controlli da effettuare;
 
 b.
 
-una ripartizione dei controlli efficace e in funzione dei rischi propri alle
-differenti discipline sportive;
+una ripartizione dei controlli efficace e in funzione dei rischi propri alle differenti discipline sportive;
 
 c.
 
@@ -1769,6 +1768,12 @@ b.
 all’autorità di perseguimento penale competente, facendole pervenire l’intera
 documentazione.
 
+25
+
+415.01
+
+Sport e attività fisica
+
 Art. 78
 
 Informazione delle autorità giudiziarie e di perseguimento penale
@@ -1777,13 +1782,6 @@ Informazione delle autorità giudiziarie e di perseguimento penale
 
 norme di cui all’articolo 22 LPSpo trasmettono all’agenzia nazionale antidoping le
 seguenti informazioni:
-
-25
-
-415.01
-
-Sport e attività fisica
-
 a.
 
 le generalità (nome, cognome, indirizzo, data di nascita, nazionalità) della
@@ -1795,8 +1793,7 @@ la disciplina sportiva e la specialità;
 
 c.
 
-le generalità (nome, indirizzo, data di nascita, nazionalità) di allenatori,
-medici, accompagnatori della persona incolpata;
+le generalità (nome, indirizzo, data di nascita, nazionalità) di allenatori, medici, accompagnatori della persona incolpata;
 
 d.
 
@@ -1823,8 +1820,7 @@ complete di motivazione;
 
 i.
 
-ulteriori indicazioni idonee a lottare contro ulteriori abusi in materia di
-doping
+ulteriori indicazioni idonee a lottare contro ulteriori abusi in materia di doping
 
 2 Le autorità giudiziarie e di perseguimento penale possono trasmettere le informa-
 
@@ -1837,42 +1833,87 @@ b.
 
 non si compromette lo scopo dell’inchiesta penale.
 
+Capitolo 2:36 Manipolazione delle competizioni nello sport
+Art. 78a
+1 L’UFSPO partecipa al coordinamento delle misure per combattere la manipola-
+
+zione di competizioni sportive.
+2 Adotta le misure necessarie nel suo settore di competenza, in particolare in materia
+
+di formazione, prevenzione e consulenza.
+
+36
+
+26
+
+Introdotto dal n. II 1 dell’all. 2 all’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
+1° gen. 2019 (RU 2018 5155).
+
+O sulla promozione dello sport
+
+415.01
+
+3 Concede aiuti finanziari soltanto a organizzazioni sportive che nel loro ambito
+
+dispongono di regole e procedure adeguate ai rischi che consentono di lottare contro
+la manipolazione di competizioni sportive. L’organizzazione sportiva deve in particolare:
+a.
+
+vietare ai suoi membri di:
+1. concludere scommesse sportive sulle proprie competizioni,
+2. impiegare abusivamente o divulgare informazioni privilegiate;
+
+b.
+
+sensibilizzare i suoi membri sul rischio di una manipolazione delle competizioni sportive mediante formazione, consulenza, documentazione e informazione;
+
+c.
+
+provvedere affinché i giudici e gli arbitri previsti per una competizione siano
+nominati il più tardi possibile.
+
+4 L’UFSPO può sopprimere o ridurre gli aiuti finanziari alle organizzazioni sportive
+
+qualora queste ultime violino gli obblighi di comunicazione secondo l’articolo 64
+capoverso 2 della legge federale del 29 settembre 201737 sui giochi in denaro.
+
 Titolo 5 : Esecuzione
 Art. 79
 
 Procedura per il versamento degli aiuti finanziari
 
 Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le disposizioni
-derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199034 sugli aiuti finanziari e
+derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199038 sugli aiuti finanziari e
 le indennità.
 Art. 80
 
 Emolumenti e prezzi per le prestazioni dell’UFSPO
 
-1 ...35
+1 …39
 2 Per i cicli di perfezionamento di cui all’articolo 63 sono riscossi emolumenti
 
 calcolati in modo da coprire le spese.
 3 L’UFSPO pubblica i listini dei prezzi delle prestazioni commerciali fornite rego-
 
 larmente.
+4 In caso di ritardi nel pagamento di emolumenti l’UFSPO è autorizzato a rifiutare ai
 
-34
-35
+debitori ulteriori prestazioni fino all’avvenuto completo pagamento.
 
-26
+37
+38
+39
 
+RS 935.51
 RS 616.1
 Abrogato dall’art. 10 dell’O del 15 nov. 2017 sugli emolumenti dell’Ufficio federale dello
 sport, con effetto dal 1° gen. 2018 (RU 2017 6601).
 
-O sulla promozione dello sport
+27
 
 415.01
 
-4 In caso di ritardi nel pagamento di emolumenti l’UFSPO è autorizzato a rifiutare ai
-
-debitori ulteriori prestazioni fino all’avvenuto completo pagamento.
+Sport e attività fisica
 
 Titolo 6: Disposizioni finali
 Art. 81
@@ -1882,27 +1923,27 @@ Diritto previgente: abrogazione
 Sono abrogate le seguenti ordinanze:
 1.
 
-ordinanza del 21 ottobre 198736 sul promovimento della ginnastica e dello
+ordinanza del 21 ottobre 198740 sul promovimento della ginnastica e dello
 sport;
 
 2.
 
-ordinanza del 14 giugno 197637 sull’educazione fisica nelle scuole professionali;
+ordinanza del 14 giugno 197641 sull’educazione fisica nelle scuole professionali;
 
 3.
 
-ordinanza del 21 ottobre 198738 sulla preparazione dei maestri di ginnastica
+ordinanza del 21 ottobre 198742 sulla preparazione dei maestri di ginnastica
 e sport nelle università;
 
 4.
 
-ordinanza del 17 ottobre 200139 sui requisiti minimi per l’esecuzione di controlli antidoping.
+ordinanza del 17 ottobre 200143 sui requisiti minimi per l’esecuzione di controlli antidoping.
 
 Art. 82
 
 Modifica del diritto vigente
 
-…40
+…44
 Art. 83
 
 Disposizioni transitorie
@@ -1915,19 +1956,28 @@ ordinanza vengono portate a termine e conteggiate secondo il diritto anteriore.
 
 ordinanza vengono svolte secondo le nuove disposizioni. L’UFSPO può stipulare
 con gli organizzatori accordi per un sostegno forfettario. Questi accordi sono validi
-fino al 30 settembre 2014 al più tardi.41
+fino al 30 settembre 2014 al più tardi.45
 3 Il programma quadro d’insegnamento secondo l’articolo 53 deve essere emanato
 
 entro due anni dall’entrata in vigore della presente ordinanza. I programmi d’insegnamento dell’educazione fisica devono essere emanati entro due anni dall’entrata
 in vigore del programma quadro.
+Art. 83a46
 
-36
+Disposizione transitoria della modifica del 20 agosto 2014
 
-37
-38
-39
+Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2015 al
+più tardi.
+
 40
+
 41
+42
+43
+44
+45
+46
+
+28
 
 [RU 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
 2002 723 all. 2 n. 2 4003, 2004 4593, 2005 257, 2006 4705 n. II 28, 2007 4297 5823 n. I
@@ -1937,19 +1987,13 @@ in vigore del programma quadro.
 [RU 2001 2971, 2007 1469 all. 4 n. 6]
 Le mod. possono essere consultate alla RU 2012 3967.
 Vedi anche l’art 83a.
+Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
 
-27
+O sulla promozione dello sport
+
+Art. 83b47
 
 415.01
-Art. 83a42
-
-Sport e attività fisica
-
-Disposizione transitoria della modifica del 20 agosto 2014
-
-Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2015 al
-più tardi.
-Art. 83b43
 
 Disposizione transitoria della modifica dell’11 settembre 2015
 
@@ -1961,17 +2005,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-42
-43
+47
 
-28
-
-Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
 Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (RU 2015 3701).
 
-O sulla promozione dello sport
+29
 
 415.01
+
+Sport e attività fisica
+
 Allegato
 (art. 74)
 
@@ -1984,26 +2027,23 @@ uso veterinario.
 
 2. Agenti anabolizzanti e altre sostanze ad azione anabolizzante
 a) Steroidi anabolizzanti androgeni esogeni
-1-Androstendiolo (5-androst-1-en-3β,17β-diol), 1-Androstendione (5-androst1-en-3,17-dion), Bolandiolo (estr-4-ene-3β,17β-diol), Bolasterone, Boldenone,
-Boldione (androsta-1,4-dien-3,17-dion), Calusterone, Clostebolo, Danazolo (17etinil-17β-idrossiandrost-4-eno[2,3-d]isossazolo), Deidroclormetiltestosterone (4cloro-17β-idrossi-17-metilandrosta-1,4-dien-3-on),
+1-Androstendiolo (5-androst-1-en-3,17-diol), 1-Androstendione (5-androst-1en-3,17-dion), Bolandiolo (estr-4-ene-3,17-diol), Bolasterone, Boldenone,
+Boldione (androsta-1,4-dien-3,17-dion), Calusterone, Clostebolo, Danazolo (17etinil-17-idrossiandrost-4-eno[2,3-d]isossazolo), Deidroclormetiltestosterone (4cloro-17-idrossi-17-metilandrosta-1,4-dien-3-on),
 Desossimetiltestosterone
-(17-metil-5-androst-2-en-17β-ol), Drostanolone, Etilestrenolo (19-nor-17pregn-4-en-17-ol), Fluossimesterone, Formebolone, Furazabolo (17β-idrossi-17metil-5-androstano[2,3-c]-furazano), Gestrinone, 4-Idrossitestosterone (4,17βdiidrossi-androst-4-en-3-on), Mestanolone, Mesterolone, Metenolone, Metandienone (17β-idrossi-17-metilandrosta-1,4-dien-3-on), Metandriolo, Metasterone
-(2,17-dimetil-5-androstan-3-on-17β-ol), Metildienolone (17β-idrossi-17metilestra-4,9-dien-3-on), Metil-1-testosterone (17β-idrossi-17-metil-5-androst1-en-3-on), Metilnortestosterone, (17β-idrossi-17-metilestr-4-en-3-on), Metiltestosterone, Metribolone (Metiltrienolone 17β-idrossi-17-metilestra-4,9,11-trien3-on), Mibolerone, Nandrolone, 19-Norandrostendione (estr-4-en-3,17-dion),
-Norboletone, Norclostebolo, Noretandrolone, Ossabolone, Ossandrolone, Ossimesterone,
-Ossimetolone,
-Prostanozolo
-(17β-idrossi-5α-androstano[3,2c]pyrazol), Quinbolone, Stanozololo, Stenbolone, 1-Testosterone (17β-idrossi-5androst-1-en-3-on), Tetraidrogestrinone(18a-homo-pregna-4,9,11-trien-17β-ol-3on), Trenbolone.
+(17-metil-5-androst-2-en-17-ol), Drostanolone, Etilestrenolo (19-nor-17pregn-4-en-17-ol), Fluossimesterone, Formebolone, Furazabolo (17-idrossi17-metil-5-androstano[2,3-c]-furazano), Gestrinone, 4-Idrossitestosterone
+(4,17-diidrossi-androst-4-en-3-on), Mestanolone, Mesterolone, Metenolone,
+Metandienone (17-idrossi-17-metilandrosta-1,4-dien-3-on), Metandriolo, Metasterone (2,17-dimetil-5-androstan-3-on-17-ol), Metildienolone (17idrossi-17-metilestra-4,9-dien-3-on), Metil-1-testosterone (17-idrossi-17-metil5-androst-1-en-3-on), Metilnortestosterone, (17-idrossi-17-metilestr-4-en-3on), Metiltestosterone, Metribolone (Metiltrienolone 17-idrossi-17-metilestra4,9,11-trien-3-on), Mibolerone, Nandrolone, 19-Norandrostendione (estr-4-en3,17-dion), Norboletone, Norclostebolo, Noretandrolone, Ossabolone, Ossandrolone, Ossimesterone, Ossimetolone, Prostanozolo (17-idrossi-5-androstano[3,2c]pyrazol), Quinbolone, Stanozololo, Stenbolone, 1-Testosterone (17-idrossi-5androst-1-en-3-on), Tetraidrogestrinone(18a-homo-pregna-4,9,11-trien-17-ol-3on), Trenbolone.
 b. Steroidi anabolizzanti androgeni endogeni
-Androstendiolo (androst-5-en-3,17-diol), Androstendione (androst-4-en-3,17dion), Diidrotestosterone (17β-idrossi-5-androstan-3-on), Prasterone (Deidroepiandrosterone, DHEA), Testosterone.
+Androstendiolo (androst-5-en-3,17-diol), Androstendione (androst-4-en-3,17dion), Diidrotestosterone (17-idrossi-5-androstan-3-on), Prasterone (Deidroepiandrosterone, DHEA), Testosterone.
 c. Altre sostanze ad azione anabolizzante
 Clenbuterolo, modulatori selettivi del recettore degli androgeni (SARMs), tibolone,
 zeranolo, zilpaterolo.
 
-29
+30
+
+O sulla promozione dello sport
 
 415.01
-
-Sport e attività fisica
 
 3. Sostanze che stimolano l’eritropoiesi
 Le seguenti sostanze e i loro fattori di rilascio:
@@ -2043,11 +2083,11 @@ Clomifene, ciclofenil, fulvestrant
 11. Inibitori della miostatina
 Stamulumab
 
-30
-
-O sulla promozione dello sport
+31
 
 415.01
+
+Sport e attività fisica
 
 12. Modulatori metabolici
 Agonisti (ad es. GW 1516) del recettore d attivato dal proliferatore del perossisoma
@@ -2071,10 +2111,4 @@ validità di un campione prelevato durante un controllo antidoping.
 Trasferimento di acidi nucleici o sequenze di acido nucleico e/o utilizzo di cellule
 normali o geneticamente modificate.
 
-31
-
-415.01
-
 32
-
-Sport e attività fisica
