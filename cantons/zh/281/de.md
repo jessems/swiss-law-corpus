@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/281-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/281-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -238,11 +238,11 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Bonstetten, Hedingen, Stallikon, Wettswil a. A.
 - Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten und Rifferswil
 
-## Bezirk Horgen[^14]
+## Bezirk Horgen[^14][^15]
 
 - Adliswil, Langnau a. A.
 - Horgen, Oberrieden
-- Hütten, Richterswil, Schönenberg, Wädenswil
+- Richterswil, Wädenswil
 - Kilchberg, Rüschlikon, Thalwil
 
 ## Bezirk Meilen
@@ -265,13 +265,13 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Fällanden, Maur, Schwerzenbach
 - Volketswil
 
-## Bezirk Pfäffikon[^15][^16]
+## Bezirk Pfäffikon[^16][^17]
 
 - Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
 - Illnau-Effretikon, Lindau
 - Bauma, Wila, Wildberg
 
-## Bezirk Winterthur[^17][^18]
+## Bezirk Winterthur[^18][^19]
 
 - Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
 - Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Rickenbach, Schlatt, Wiesendangen
@@ -280,9 +280,9 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
 - Turbenthal, Zell
 
-## Bezirk Andelfingen
+## Bezirk Andelfingen[^20]
 
-- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Oberstammheim, Ossingen, Thalheim a. d. Th., Truttikon, Unterstammheim, Volken, Waltalingen
+- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
 - Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Marthalen, Rheinau, Trüllikon
 
 ## Bezirk Bülach
@@ -325,11 +325,13 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 [^12]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^13]: SR 272.
 [^14]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
-[^15]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^16]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-[^17]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^18]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^19]: LS 131.1.
-[^20]: Vom Bund genehmigt am 18. Januar 2008.
-[^21]: Text siehe OS 63, 553.
-[^22]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
+[^15]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^16]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^17]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+[^18]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^19]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^20]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^21]: LS 131.1.
+[^22]: Vom Bund genehmigt am 18. Januar 2008.
+[^23]: Text siehe OS 63, 553.
+[^24]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
