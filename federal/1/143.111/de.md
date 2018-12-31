@@ -4,1231 +4,403 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2014-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20141231/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20141231-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2010-96-20190101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung des EJPD
-über die Ausweise für Schweizer Staatsangehörige
-
 143.111
 
-vom 16. Februar 2010 (Stand am 31. Dezember 2014)
+Verordnung des EJPD <br>über die Ausweise für Schweizer Staatsangehörige
+
+vom 16. Februar 2010 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf die Artikel 4, 9 Absatz 2 und 58 Absatz 1 der Ausweisverordnung
-vom 20. September 20021 (VAwG),
+
+gestützt auf die Artikel 4, 9 Absatz 2 und 58 Absatz 1 der Ausweisverordnung <br>vom 20. September 2002[^1] (VAwG),
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung gilt für alle Ausweise nach Artikel 1 VAwG.
-2 Die Bestimmungen der Verordnung des EDA vom 13. November 20022 zur Aus-
+<sup>1</sup> Diese Verordnung gilt für alle Ausweise nach Artikel 1 VAwG.
 
-weisverordnung bleiben vorbehalten.
-Art. 2
+<sup>2</sup> Die Bestimmungen der Verordnung des EDA vom 13. November 2002[^2] zur Ausweisverordnung bleiben vorbehalten.
 
-Sonderfall der örtlichen Zuständigkeit
+###### Art. 2[^3]
 
-Für Schweizer Staatsangehörige mit Wohnsitz im Fürstentum Liechtenstein sind die
-vom Kanton St. Gallen bezeichneten Stellen die zuständigen ausstellenden Behörden.
+# 2. Kapitel: Form und Inhalt
 
-2. Kapitel: Form und Inhalt
-1. Abschnitt: Wesen der Ausweisarten
-Art. 3
+## 1. Abschnitt: Wesen der Ausweisarten
 
-Erscheinungsform
+###### Art. 3 Erscheinungsform
 
-1 Der ordentliche und provisorische Pass werden in Form eines Büchleins3 ausge-
+<sup>1</sup> Der ordentliche und provisorische Pass werden in Form eines Büchleins[^4] ausgestellt.
 
-stellt.
-2 Die Identitätskarte (IDK) wird in Kreditkartenformat4 ausgestellt.
+<sup>2</sup> Die Identitätskarte (IDK) wird in Kreditkartenformat[^5] ausgestellt.
 
-AS 2010 607
-1
-SR 143.11
-2
-SR 143.116
-3
-ISO/IEC 7810; ID-3-Format; ICAO 9303
-4
-ISO/IEC 7810; ID-1-Format; ICAO 9303
+## 2. Abschnitt: Inhalt des Ausweises
 
-1
+###### Art. 4 Name
 
-143.111
+<sup>1</sup> Der amtliche Name wird gemäss Infostar, Einwohnerkontrollregister, Heimatschein, Familienregister oder dem Informationssystem Ausweisschriften (ISA) eingetragen.
 
-Ausweisschriften
+<sup>2</sup> Bei der Ausstellung eines Passes oder im Falle einer gleichzeitigen Beantragung eines Passes und einer Identitätskarte (Kombiangebot) stehen für den Namen inklusive Leerzeichen maximal 45 Zeichen zur Verfügung. Für die Ausstellung einer Identitätskarte stehen für den Namen maximal 45 Zeichen inklusive Leerzeichen zur Verfügung.
 
-2. Abschnitt: Inhalt des Ausweises
-Art. 4
+<sup>3</sup> Ist der meistverwendete Name innerhalb der verfügbaren Zeilenlänge nicht enthalten, so wird er in Absprache mit der antragstellenden Person vorgezogen und als letzter Name eingetragen. Gekürzte Namen sind im Pass in der Rubrik amtliche Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen.
 
-Name
+<sup>4</sup> …[^6]
 
-1 Der
+###### Art. 4a[^7] Allianzname
 
-amtliche Name wird gemäss Infostar, Einwohnerkontrollregister, Heimatschein, Familienregister oder dem Informationssystem Ausweisschriften (ISA)
-eingetragen.
+<sup>1</sup> Der Allianzname im Sinne dieser Verordnung zeigt die Verbindung von zwei verheirateten oder in eingetragener Partnerschaft lebenden Personen auf. Er kann auf Verlangen der antragstellenden Person als Name im Pass und auf der Identitätskarte oder als amtliche Ergänzung im Pass eingetragen werden.
 
-2 Bei der Ausstellung eines Passes oder im Falle einer gleichzeitigen Beantragung
+<sup>2</sup>
 
-eines Passes und einer Identitätskarte (Kombiangebot) stehen für den Namen inklusive Leerzeichen maximal 45 Zeichen zur Verfügung. Für die Ausstellung einer
-Identitätskarte stehen für den Namen maximal 45 Zeichen inklusive Leerzeichen zur
-Verfügung.
-3 Ist der meistverwendete Name innerhalb der verfügbaren Zeilenlänge nicht ent-
+Als erster Teil des Allianznamens steht der aktuelle amtliche Name der antragstellenden Person. Mit einem Bindestrich kann diesem angehängt werden:
 
-halten, so wird er in Absprache mit der antragstellenden Person vorgezogen und als
-letzter Name eingetragen. Gekürzte Namen sind im Pass in der Rubrik amtliche
-Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen.
-4 …5
+- a. bei gemeinsamer Namensführung: der unmittelbar vor der Ehe oder eingetragenen Partnerschaft geführte amtliche Name oder Ledigname des nichtnamensgebenden Ehegatten respektive Partners oder der nichtnamensgebenden Ehegattin respektive Partnerin;
+- b. bei unterschiedlicher Namensführung: der amtliche Name oder Ledigname des Ehegatten respektive Partners oder der Ehegattin respektive Partnerin.
 
-Art. 4a6
+<sup>3</sup> Ein bereits verwendeter Allianzname kann nach Auflösung der Ehe oder der Partnerschaft weiterverwendet werden, wenn der amtliche Name bei der Auflösung nicht geändert wurde.
 
-Allianzname
+###### Art. 5 Vorname
 
-1 Der Allianzname im Sinne dieser Verordnung zeigt die Verbindung von zwei
+<sup>1</sup> Der Vorname wird gemäss Reihenfolge im Infostar, Einwohnerkontrollregister, Heimatschein, Familienregister oder ISA eingetragen. Der Rufname wird nicht gekennzeichnet.
 
-verheirateten oder in eingetragener Partnerschaft lebenden Personen auf. Er kann auf
-Verlangen der antragstellenden Person als Name im Pass und auf der Identitätskarte
-oder als amtliche Ergänzung im Pass eingetragen werden.
-2 Als erster Teil des Allianznamens steht der aktuelle amtliche Name der antragstellenden Person. Mit einem Bindestrich kann diesem angehängt werden:
+<sup>2</sup> Bei der Ausstellung eines Passes stehen für den Vornamen maximal 45 Zeichen inklusive Leerzeichen zur Verfügung. Für die Ausstellung einer Identitätskarte oder im Falle eines Kombiangebotes stehen für den Vornamen inklusive Leerzeichen maximal 30 Zeichen zur Verfügung.
 
-a.
+<sup>3</sup> Ist der Rufname innerhalb der verfügbaren Zeilenlänge nicht enthalten, so wird er in Absprache mit der antragstellenden Person vorgezogen und als letzter ungekürzter Vorname eingetragen. Gekürzte Vornamen sind im Pass in der Rubrik amtliche Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen. Im Pass kann der Rufname auf Verlangen der antragstellenden Person in der Rubrik amtliche Ergänzungen eingetragen werden.
 
-bei gemeinsamer Namensführung: der unmittelbar vor der Ehe oder eingetragenen Partnerschaft geführte amtliche Name oder Ledigname des nichtnamensgebenden Ehegatten respektive Partners oder der nichtnamensgebenden Ehegattin respektive Partnerin;
+<sup>4</sup> Hat die antragstellende Person keinen Vornamen, so werden drei Sterne (***) eingetragen.
 
-b.
+###### Art. 6 Geburtsdatum
 
-bei unterschiedlicher Namensführung: der amtliche Name oder Ledigname
-des Ehegatten respektive Partners oder der Ehegattin respektive Partnerin.
+<sup>1</sup> Das Geburtsdatum ist in der Reihenfolge Tag, Monat, Jahr mit 8 Ziffern und zwei Zwischenpunkten (TT.MM.JJJJ) anzugeben.
 
-3 Ein bereits verwendeter Allianzname kann nach Auflösung der Ehe oder der Part-
+<sup>2</sup> Führt Infostar nur das Geburtsjahr, so können der genaue Tag und der Geburtsmonat von bestehenden amtlichen Dokumenten übernommen werden. Bestehen keine amtlichen Dokumente mit genauem Tag und Geburtsmonat, kann der 01.01. eingetragen werden.[^8]
 
-nerschaft weiterverwendet werden, wenn der amtliche Name bei der Auflösung nicht
-geändert wurde.
-Art. 5
+###### Art. 7 Geschlecht
 
-Vorname
+Das Geschlecht wird in abgekürzter Form (F = Frau; M = Mann) auf dem Ausweis eingetragen.
 
-1 Der Vorname wird gemäss Reihenfolge im Infostar, Einwohnerkontrollregister,
+###### Art. 8 Grösse
 
-Heimatschein, Familienregister oder ISA eingetragen. Der Rufname wird nicht
-gekennzeichnet.
-5
-6
+Die Grösse wird in Zentimeter (cm) eingetragen. Wenn die Grösse nach Artikel 14 Absatz 4 VAwG weggelassen wird, werden im Ausweis drei Sterne (***) eingetragen.
 
-2
+###### Art. 9 Heimatort
 
-Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
-1. März 2014 (AS 2014 459).
-Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
+Die Schreibweise des Heimatortes richtet sich nach dem amtlichen Gemeindeverzeichnis der Schweiz des Bundesamtes für Statistik, gefolgt von der offiziellen Abkürzung des betreffenden Kantons.
 
-Ausweise für Schweizer Staatsangehörige. V des EJPD
+###### Art. 10 Amtliche Ergänzungen im Pass
 
-143.111
+<sup>1</sup> Die Rubrik amtliche Ergänzungen steht nur im Pass zur Verfügung und umfasst maximal 380 Zeichen inklusive Leerzeichen.
 
-2 Bei der Ausstellung eines Passes stehen für den Vornamen maximal 45 Zeichen
+<sup>2</sup> Auf Gesuch der antragstellenden Person können amtliche Ergänzungen in einer schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden, wenn damit das Reisen für die antragstellende Person erleichtert wird. Es sind nur Zeichen gemäss Zeichensatztabelle im Anhang erlaubt.
 
-inklusive Leerzeichen zur Verfügung. Für die Ausstellung einer Identitätskarte oder
-im Falle eines Kombiangebotes stehen für den Vornamen inklusive Leerzeichen
-maximal 30 Zeichen zur Verfügung.
-3 Ist der Rufname innerhalb der verfügbaren Zeilenlänge nicht enthalten, so wird er
+<sup>3</sup> Einschränkungen des Geltungsbereiches des Passes sind als amtliche Ergänzungen einzutragen.
 
-in Absprache mit der antragstellenden Person vorgezogen und als letzter ungekürzter
-Vorname eingetragen. Gekürzte Vornamen sind im Pass in der Rubrik amtliche
-Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen. Im Pass
-kann der Rufname auf Verlangen der antragstellenden Person in der Rubrik amtliche
-Ergänzungen eingetragen werden.
-4 Hat die antragstellende Person keinen Vornamen, so werden drei Sterne (***)
+<sup>4</sup> Der nachträgliche Eintrag einer amtlichen Ergänzung oder deren Streichung ist bei der zuständigen ausstellenden Behörde zu beantragen und von dieser zu dokumentieren. Der Pass ist bei der persönlichen Vorsprache mitzubringen.
 
-eingetragen.
-Art. 6
+###### Art. 11 Unterschrift
 
-Geburtsdatum
+<sup>1</sup> Die antragstellende Person hat den Pass nach Erhalt unverzüglich zu unterschreiben.
 
-1 Das Geburtsdatum ist in der Reihenfolge Tag, Monat, Jahr mit 8 Ziffern und zwei
+<sup>2</sup> Bei der Identitätskarte wird die Unterschrift direkt auf dem Ausweis so wiedergegeben, wie sie anlässlich der persönlichen Vorsprache zur Bestätigung der Richtigkeit der Personendaten erfasst worden ist. Bei nicht schreibfähigen antragstellenden Personen sowie bei Kindern unter 7 Jahren werden für die Ausstellung einer Identitätskarte anstelle der Unterschrift drei Sterne (***) eingetragen.
 
-Zwischenpunkten (TT.MM.JJJJ) anzugeben.
-2 Ist der genaue Tag oder der Geburtsmonat unbekannt oder sind beide unbekannt,
+<sup>3</sup> Ausweise dürfen nicht stellvertretend unterschrieben werden.
 
-so werden die unbekannten Ziffern durch Nullen ersetzt. Das Geburtsjahr ist immer
-anzugeben.
-Art. 7
+###### Art. 12 Fotografie
 
-Geschlecht
+<sup>1</sup> Sofern die ausstellende Behörde das Mitbringen von Fotos zulässt, muss dieses auf einem unverschlüsselten und nicht gegen Zugriff geschützten USB-Stick (Filesystem FAT 32) in einem separaten Verzeichnis gespeichert sein. Die ausstellenden Behörden haften nicht für allfällige Datenverluste auf dem USB-Stick.
 
-Das Geschlecht wird in abgekürzter Form (F = Frau; M = Mann) auf dem Ausweis
-eingetragen.
-Art. 8
+<sup>2</sup> Die Fotografie muss als Graustufenbild (8 Bit/Pixel) im Format JPEG[^9] mit Kompression mit hoher Qualität (Dateigrösse ca. 700 kB) und Baseline (Standard)-Format beigebracht werden. Sie darf nicht retouchiert sein.
 
-Grösse
+<sup>3</sup> Mit Ausnahme der Anforderungen betreffend Format müssen die Vorgaben der Fotomustertafel nach Artikel 13 eingehalten werden.
 
-Die Grösse wird in Zentimeter (cm) eingetragen. Wenn die Grösse nach Artikel 14
-Absatz 4 VAwG weggelassen wird, werden im Ausweis drei Sterne (***) eingetragen.
-Art. 9
+<sup>4</sup>
 
-Heimatort
+Es gelten folgende Anforderungen bezüglich Format:
 
-Die Schreibweise des Heimatortes richtet sich nach dem amtlichen Gemeindeverzeichnis der Schweiz des Bundesamtes für Statistik, gefolgt von der offiziellen
-Abkürzung des betreffenden Kantons.
-Art. 10
+- a. Die Grösse des Bildes muss 1980 × 1440 Pixel (Höhe × Breite) betragen;
+- b. Der Augenabstand (Pupille zu Pupille) muss zwischen 15 und 20 Prozent der Bildbreite betragen;
+- c.[^10] Die Augen müssen im Bereich von 50–60 Prozent der Bildhöhe, gemessen vom unteren Bildrand, liegen.
 
-Amtliche Ergänzungen im Pass
+<sup>5</sup> Die mitgebrachte Fotografie wird mit einem vor Ort erfassten Bild verifiziert und im System nachbearbeitet. Es besteht kein Anspruch auf Verwendung der Fotografie, wenn diese nicht alle Anforderungen erfüllt.
 
-1 Die Rubrik amtliche Ergänzungen steht nur im Pass zur Verfügung und umfasst
+<sup>6</sup> Das Mitbringen einer Fotografie hat keine Gebührenreduktion zu Folge. Der antragstellenden Person wird kein Ersatz für ihre Auslagen erstattet.
 
-maximal 380 Zeichen inklusive Leerzeichen.
-2 Auf Gesuch der antragstellenden Person können amtliche Ergänzungen in einer
+###### Art. 13 Fotomustertafel
 
-schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden,
-wenn damit das Reisen für die antragstellende Person erleichtert wird. Es sind nur
-Zeichen gemäss Zeichensatztabelle im Anhang erlaubt.
+Die Fotomustertafel wird nach Artikel 5 des Publikationsgesetzes vom 18. Juni 2004[^11] nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in elektronischer Form[^12] zugänglich und kann unentgeltlich bei den ausstellenden Behörden eingesehen werden.
 
-3
+###### Art. 14 Fingerabdrücke
 
-143.111
+Können von einer Hand keine Fingerabdrücke genommen werden, müssen zwei Fingerabdrücke der anderen Hand erfasst werden.
 
-Ausweisschriften
+###### Art. 15 Datum der Ausstellung und Gültigkeitsdauer
 
-3 Einschränkungen des Geltungsbereiches des Passes sind als amtliche Ergänzungen
+<sup>1</sup> Das Datum der Ausstellung eines Ausweises entspricht dem Produktionsdatum und dient als Grundlage zur Berechnung des Gültigkeitsdatums.
 
-einzutragen.
-4 Der nachträgliche Eintrag einer amtlichen Ergänzung oder deren Streichung ist bei
+<sup>2</sup> Massgebend für die Berechnung der Gültigkeitsdauer ist das Alter der antragstellenden Person im Zeitpunkt der persönlichen Vorsprache. Die Verkürzung der Gültigkeitsdauer nach Artikel 5 Absatz 3 und Artikel 13 Absatz 4 VAwG bleibt vorbehalten.
 
-der zuständigen ausstellenden Behörde zu beantragen und von dieser zu dokumentieren. Der Pass ist bei der persönlichen Vorsprache mitzubringen.
-Art. 11
+###### Art. 16 Ausweisnummer
 
-Unterschrift
+Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer zugewiesen. Beim Pass wird sie zudem zufällig generiert.
 
-1 Die antragstellende Person hat den Pass nach Erhalt unverzüglich zu unterschrei-
+## 3. Abschnitt: Erfassung weiterer Daten im ISA
 
-ben.
-2 Bei der Identitätskarte wird die Unterschrift direkt auf dem Ausweis so wiederge-
+###### Art. 17 Geburtsort
 
-geben, wie sie anlässlich der persönlichen Vorsprache zur Bestätigung der Richtigkeit der Personendaten erfasst worden ist. Bei nicht schreibfähigen antragstellenden
-Personen sowie bei Kindern unter 7 Jahren werden für die Ausstellung einer Identitätskarte anstelle der Unterschrift drei Sterne (***) eingetragen.
-3 Ausweise dürfen nicht stellvertretend unterschrieben werden.
+<sup>1</sup> Die Schreibweise des Geburtsortes in der Schweiz richtet sich nach dem amtlichen Gemeindeverzeichnis der Schweiz des Bundesamtes für Statistik, gefolgt von der offiziellen Abkürzung des betreffenden Kantons.
 
-Art. 12
+<sup>2</sup> Die Schreibweise eines Geburtsortes im Ausland richtet sich nach dem Eintrag im Infostar, dem Heimatschein oder dem Familienregister.
 
-Fotografie
+<sup>3</sup> Ist der Geburtsort unbekannt, so werden drei Sterne (***) eingetragen.
 
-1 Sofern die ausstellende Behörde das Mitbringen von Fotos zulässt, muss dieses auf
+###### Art. 18 Namen und Vornamen der Eltern
 
-einem unverschlüsselten und nicht gegen Zugriff geschützten USB-Stick (Filesystem FAT 32) in einem separaten Verzeichnis gespeichert sein. Die ausstellenden
-Behörden haften nicht für allfällige Datenverluste auf dem USB-Stick.
-2 Die Fotografie muss als Graustufenbild (8 Bit/Pixel) im Format JPEG7 mit Kom-
+<sup>1</sup> Die amtlichen Namen und Vornamen der Eltern bei Entstehung des Kindsverhältnisses sind zu erfassen.
 
-pression mit hoher Qualität (Dateigrösse ca. 700 kB) und Baseline (Standard)Format beigebracht werden. Sie darf nicht retouchiert sein.
-3 Mit Ausnahme der Anforderungen betreffend Format müssen die Vorgaben der
+<sup>2</sup> Hat die Mutter oder der Vater keinen Namen oder Vornamen, bestehen Unsicherheiten über Namen oder Vornamen oder sind entweder der Name oder der Vorname oder beide unbekannt, so werden drei Sterne (***) eingetragen.
 
-Fotomustertafel nach Artikel 13 eingehalten werden.
-4 Es gelten folgende Anforderungen bezüglich Format:
-
-a.
-
-Die Grösse des Bildes muss 1980 × 1440 Pixel (Höhe × Breite) betragen;
-
-b.
-
-Der Augenabstand (Pupille zu Pupille) muss zwischen 15 und 20 Prozent der
-Bildbreite betragen;
-
-c.8 Die Augen müssen im Bereich von 50–60 Prozent der Bildhöhe, gemessen
-vom unteren Bildrand, liegen.
-5 Die mitgebrachte Fotografie wird mit einem vor Ort erfassten Bild verifiziert und
-
-im System nachbearbeitet. Es besteht kein Anspruch auf Verwendung der Fotografie, wenn diese nicht alle Anforderungen erfüllt.
-6 Das
-
-Mitbringen einer Fotografie hat keine Gebührenreduktion zu Folge. Der
-antragstellenden Person wird kein Ersatz für ihre Auslagen erstattet.
-
-7
-8
-
-4
-
-ISO/IEC IS 10918-1.
-Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
-Art. 13
-
-143.111
-
-Fotomustertafel
-
-Die Fotomustertafel wird nach Artikel 5 des Publikationsgesetzes vom 18. Juni
-20049 nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in
-elektronischer Form10 zugänglich und kann unentgeltlich bei den ausstellenden
-Behörden eingesehen werden.
-Art. 14
-
-Fingerabdrücke
-
-Können von einer Hand keine Fingerabdrücke genommen werden, müssen zwei
-Fingerabdrücke der anderen Hand erfasst werden.
-Art. 15
-
-Datum der Ausstellung und Gültigkeitsdauer
-
-1 Das Datum der Ausstellung eines Ausweises entspricht dem Produktionsdatum
-
-und dient als Grundlage zur Berechnung des Gültigkeitsdatums.
-2 Massgebend für die Berechnung der Gültigkeitsdauer ist das Alter der antragstel-
-
-lenden Person im Zeitpunkt der persönlichen Vorsprache. Die Verkürzung der
-Gültigkeitsdauer nach Artikel 5 Absatz 3 und Artikel 13 Absatz 4 VAwG bleibt
-vorbehalten.
-Art. 16
-
-Ausweisnummer
-
-Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer
-zugewiesen. Beim Pass wird sie zudem zufällig generiert.
-
-3. Abschnitt: Erfassung weiterer Daten im ISA
-Art. 17
-
-Geburtsort
-
-1 Die Schreibweise des Geburtsortes in der Schweiz richtet sich nach dem amtlichen
-
-Gemeindeverzeichnis der Schweiz des Bundesamtes für Statistik, gefolgt von der
-offiziellen Abkürzung des betreffenden Kantons.
-2 Die Schreibweise eines Geburtsortes im Ausland richtet sich nach dem Eintrag im
-
-Infostar, dem Heimatschein oder dem Familienregister.
-3 Ist der Geburtsort unbekannt, so werden drei Sterne (***) eingetragen.
-
-Art. 18
-
-Namen und Vornamen der Eltern
-
-1 Die amtlichen Namen und Vornamen der Eltern bei Entstehung des Kindsverhält-
-
-nisses sind zu erfassen.
-
-9
-10
-
-SR 170.512
-www.schweizerpass.ch
-
-5
-
-143.111
-
-Ausweisschriften
-
-2 Hat die Mutter oder der Vater keinen Namen oder Vornamen, bestehen Unsicher-
-
-heiten über Namen oder Vornamen oder sind entweder der Name oder der Vorname
-oder beide unbekannt, so werden drei Sterne (***) eingetragen.
-Art. 1911
-
-Vormundschaft oder umfassende Beistandschaft
+###### Art. 19[^13] Vormundschaft oder umfassende Beistandschaft
 
 Besteht für die antragstellende Person eine Vormundschaft oder umfassende Beistandschaft, so werden zusätzlich folgende Daten erfasst:
-a.
 
-bei minderjährigen Personen der amtliche Name und Vorname des Vormunds;
+- a. bei minderjährigen Personen der amtliche Name und Vorname des Vormunds;
+- b. bei volljährigen Personen der amtliche Name und Vorname des Beistands oder der Beiständin.
 
-b.
+###### Art. 20 Beilagen
 
-bei volljährigen Personen der amtliche Name und Vorname des Beistands
-oder der Beiständin.
+<sup>1</sup>
 
-Art. 20
+Bei der Antragstellung können namentlich folgende Dokumente von der antragstellenden Person verlangt und im ISA erfasst werden:
 
-Beilagen
+- – Personenstandsausweis;
+- – Niederlassungsausweis;
+- – Zivilstandsamtliches Dokument;
+- – Nachweis der gesetzlichen Vertretung;
+- – Entscheid über die Zusprechung der elterlichen Sorge;
+- – Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 2001[^14] (AwG) und Artikel 14 Absatz 5 VAwG;
+- – Abgelaufene oder gültige Ausweise, die entwertet werden müssen;
+- – Begründung für Austauschpass nach Artikel 20 VAwG;
+- – Dokumente im Zusammenhang mit Ausweisverlusten nach Artikel 25.
 
-1 Bei der Antragstellung können namentlich folgende Dokumente von der antrag-
+<sup>2</sup> Der antragstellenden Person wird kein Ersatz für die Beschaffung der Unterlagen nach Absatz 1 erstattet.
 
-stellenden Person verlangt und im ISA erfasst werden:
-–
+###### Art. 21 Eintragungen im ISA für Personen, für die noch kein Ausweis nach AwG ausgestellt wurde
 
-Personenstandsausweis;
+In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG[^15] und Artikel 29 VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort sowie Geschlecht und Elternnamen erfasst.
 
-–
+# 3. Kapitel: Antrag, Ausstellung und Verlust
 
-Niederlassungsausweis;
+## 1. Abschnitt: Antrags- und Ausstellungsverfahren
 
-–
+###### Art. 22 Zeichensatztabelle
 
-Zivilstandsamtliches Dokument;
+Zur Erfassung der Antragsdaten sind nur Zeichen gemäss Zeichensatztabelle im Anhang zulässig.
 
-–
+###### Art. 23 Zustimmung der gesetzlichen Vertretung
 
-Nachweis der gesetzlichen Vertretung;
+<sup>1</sup> Die gesetzliche Vertretung hat grundsätzlich zusammen mit der antragstellenden Person persönlich bei der zuständigen ausstellenden Behörde vorzusprechen.
 
-–
+<sup>2</sup> Von der persönlichen Vorsprache der gesetzlichen Vertretung kann abgesehen werden, wenn eine separate schriftliche Einwilligung vorliegt und diese in geeigneter Form rückbestätigt werden kann.
 
-Entscheid über die Zusprechung der elterlichen Sorge;
+<sup>3</sup> Wird nach Artikel 11 Absatz 2 VAwG die Zustimmung des anderen Elternteil verlangt, so kann diese persönlich beigebracht oder in geeigneter Form mit der nach den Umständen gebotenen Sorgfalt rückbestätigt werden.
 
-–
+<sup>4</sup> Die zuständige ausstellende Behörde erfasst die separate Einwilligung des gesetzlichen Vertreters im ISA.
 
-Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 200112 (AwG) und Artikel 14 Absatz 5 VAwG;
+###### Art. 24 Berichtigung von Daten im ISA nach Artikel 35 Absatz 1 VAwG
 
-–
+Die zuständige ausstellende Behörde darf, abgesehen von der Rubrik amtliche Ergänzungen im Pass, nur diejenigen Daten berichtigen, die nicht direkt auf dem Ausweis wiedergegeben oder im Datenchip gespeichert werden. In allen anderen Fällen muss ein neuer Ausweis mit entsprechender Korrektur im ISA beantragt werden.
 
-Abgelaufene oder gültige Ausweise, die entwertet werden müssen;
+###### Art. 25 Verlust des Ausweises
 
-–
+<sup>1</sup>
 
-Begründung für Austauschpass nach Artikel 20 VAwG;
+Bei häufigen Ausweisverlusten nach Artikel 5 Absatz 3 VAwG verlangt die zuständige ausstellende Behörde von der antragstellenden Person:
 
-–
+- a. eine polizeiliche Verlustmeldung;
+- b. eine ausführliche schriftliche Darstellung aller Verluste; und
+- c. eine Bestätigung, dass diese Darstellung in allen Teilen der Wahrheit entspricht.
 
-Dokumente im Zusammenhang mit Ausweisverlusten nach Artikel 25.
+<sup>2</sup> Lässt sich ein Ausweismissbrauch nicht ausschliessen, meldet die zuständige ausstellende Behörde den Fall mit Bericht über die Umstände und angeordneten Massnahmen dem Bundesamt für Polizei (Bundesamt).
 
-2 Der antragstellenden Person wird kein Ersatz für die Beschaffung der Unterlagen
+###### Art. 26 Entwertung oder Vernichtung des Ausweises
 
-nach Absatz 1 erstattet.
-Art. 21
+<sup>1</sup> Abgelaufene, nicht mehr benötigte oder bei der ausstellenden Behörde verbleibende Ausweise sind durch diese zu entwerten oder fachgerecht zu vernichten und im ISA entsprechend zu kennzeichnen.
 
-Eintragungen im ISA für Personen, für die noch kein Ausweis nach
-AwG ausgestellt wurde
+<sup>2</sup> Befinden sich im zum entwertenden Pass noch gültige Visa oder noch benötigte Ein- und Ausreisestempel, kann auf Wunsch der Ausweisinhaberin oder des Ausweisinhabers auf eine Entwertung der entsprechenden Seiten verzichtet werden. Die maschinenlesbare Zone ist zwingend zu entwerten.
 
-In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG13 und Artikel 29
-VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort
-sowie Geschlecht und Elternnamen erfasst.
+## 2. Abschnitt: Besondere Fälle
 
-11
-12
-13
+###### Art. 27 Austauschpass
 
-6
+<sup>1</sup> Ist die antragstellende Person im Besitz eines Diplomaten- oder Dienstpasses, so ist das EDA durch die zuständige ausstellende Behörde vorgängig über die Ausstellung des Austauschpasses nach Artikel 20 VAwG zu informieren.
 
-Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-SR 143.1
-SR 143.1
+<sup>2</sup> Die Abgabe des einen Ausweises erfolgt grundsätzlich gegen Rückgabe des anderen Passes. In Ausnahmefällen kann der Austauschpass für die Einholung von Visa dem vertrauenswürdigen Arbeitgeber der Passinhaberin oder des Passinhabers oder anderen vertrauenswürdigen Personen ausgehändigt werden. Sobald der Austauschpass nicht mehr benötigt wird, ist er unaufgefordert bei der zuständigen ausstellenden Behörde abzugeben.
 
-Ausweise für Schweizer Staatsangehörige. V des EJPD
+###### Art. 28 Ausstellung von Ausweisen bei Heirat
 
-143.111
+<sup>1</sup> Zukünftige Eheleute können maximal 60 Arbeitstage vor der Trauung einen Ausweis mit den nach der Trauung gültigen Personendaten beantragen. Der Ausweis kann der antragstellenden Person anlässlich der Trauung durch den Zivilstandsbeamten übergeben werden. Im Ausland wird der Ausweis nach der Trauung durch die diplomatische oder konsularische Vertretung ausgehändigt.
 
-3. Kapitel: Antrag, Ausstellung und Verlust
-1. Abschnitt: Antrags- und Ausstellungsverfahren
-Art. 22
+<sup>2</sup> Zur Einholung von Visa kann der neue Ausweis höchstens 30 Arbeitstage vor der Trauung gegen Rückgabe des alten Ausweises ausgehändigt werden. Wird der alte Ausweis während dieser Zeit noch benötigt, kann der neue Ausweis gegen schriftliche Rückgabeverpflichtung überlassen werden. Erhält ihn die Inhaberin oder der Inhaber vor der Trauung wieder zurück, muss der Ausweis bei einer Behörde bis zur Trauung deponiert werden.
 
-Zeichensatztabelle
+<sup>3</sup> Die zuständige ausstellende Behörde ist dafür verantwortlich, dass die Inhaberin oder der Inhaber nicht gleichzeitig im Besitz beider Ausweise ist. Der neue Ausweis darf nur abgegeben werden, wenn die Personalien mit der Heiratsurkunde übereinstimmen. Der alte Ausweis ist bei Aushändigung des neuen einzuziehen und an die zuständige ausstellende Behörde zu retournieren, die ihn entwertet oder vernichtet.
 
-Zur Erfassung der Antragsdaten sind nur Zeichen gemäss Zeichensatztabelle im
-Anhang zulässig.
-Art. 23
+<sup>4</sup> Die Personendaten für eine Ausweisausstellung bei Heirat müssen einem amtlichen Dokument entnommen werden, das die Zivilstandsbeamtin oder der Zivilstandsbeamte oder die zuständige diplomatische oder konsularische Vertretung im Hinblick auf die vorzunehmende Eheschliessung erstellt hat.
 
-Zustimmung der gesetzlichen Vertretung
+###### Art. 29 Fälschungen und Verfälschungen
 
-1 Die gesetzliche Vertretung hat grundsätzlich zusammen mit der antragstellenden
+Stellen ausstellende Behörden Fälschungen und Verfälschungen oder den Versuch der Erschleichung von Ausweisen fest oder liegen Verdachtsgründe vor, so ist das Bundesamt unverzüglich zu informieren.
 
-Person persönlich bei der zuständigen ausstellenden Behörde vorzusprechen.
-2 Von der persönlichen Vorsprache der gesetzlichen Vertretung kann abgesehen
+# 4. Kapitel: Provisorischer Pass
 
-werden, wenn eine separate schriftliche Einwilligung vorliegt und diese in geeigneter Form rückbestätigt werden kann.
-3 Wird nach Artikel 11 Absatz 2 VAwG die Zustimmung des anderen Elternteil
+###### Art. 30 Aufbewahrung von Blankopässen
 
-verlangt, so kann diese persönlich beigebracht oder in geeigneter Form mit der nach
-den Umständen gebotenen Sorgfalt rückbestätigt werden.
-4 Die zuständige ausstellende Behörde erfasst die separate Einwilligung des gesetz-
+<sup>1</sup> Noch nicht personalisierte provisorische Pässe (Blankopässe) sind von den ausstellenden Behörden unter Zuzug von angemessenen Sicherheitsmassnahmen bei der Ausfertigungsstelle abzuholen.
 
-lichen Vertreters im ISA.
-Art. 24
+<sup>2</sup> Blankopässe sind von den ausstellenden Behörden sicher und in dokumentierter Form zu verwalten bzw. aufzubewahren.
 
-Berichtigung von Daten im ISA nach Artikel 35 Absatz 1 VAwG
+<sup>3</sup> Der Diebstahl von Blankopässen ist unverzüglich der Polizei und dem Bundesamt zu melden. Die entsprechenden Ausweisnummern sind im automatisierten Fahndungsystem RIPOL auszuschreiben und im ISA zu sperren.
 
-Die zuständige ausstellende Behörde darf, abgesehen von der Rubrik amtliche
-Ergänzungen im Pass, nur diejenigen Daten berichtigen, die nicht direkt auf dem
-Ausweis wiedergegeben oder im Datenchip gespeichert werden. In allen anderen
-Fällen muss ein neuer Ausweis mit entsprechender Korrektur im ISA beantragt
-werden.
-Art. 25
+###### Art. 31 Besondere Fälle
 
-Verlust des Ausweises
+Beantragt eine Person wiederholt provisorische Pässe und liegen Verdachtsgründe vor, dass die provisorischen Pässen zu missbräuchlichen Zwecken verwendet wurden, ist dies durch die ausstellende Behörde mit Bericht über die Umstände, insbesondere die Dringlichkeit der Ausstellung und angeordneten Massnahmen, dem Bundesamt zu melden.
 
-1 Bei
+# 5. Kapitel: Laissez-passer
 
-häufigen Ausweisverlusten nach Artikel 5 Absatz 3 VAwG verlangt die
-zuständige ausstellende Behörde von der antragstellenden Person:
-a.
+###### Art. 32 Zweck und Inhalt
 
-eine polizeiliche Verlustmeldung;
+<sup>1</sup> Laissez-passer dürfen von den diplomatischen und konsularischen Vertretungen abgegeben werden. Diese Dokumente dienen als Ausweisersatz für schriftenlose Schweizer Staatsangehörige, die sich zurück in die Schweiz begeben wollen.
 
-b.
+<sup>2</sup> Sie haben mindestens die Personalien, die Gültigkeitsdauer und eine Fotografie zu enthalten.
 
-eine ausführliche schriftliche Darstellung aller Verluste; und
+###### Art. 33 Gültigkeitsdauer und Geltungsbereich
 
-c.
+<sup>1</sup> Die Gültigkeitsdauer wird auf das absolute Minimum beschränkt.
 
-eine Bestätigung, dass diese Darstellung in allen Teilen der Wahrheit entspricht.
+<sup>2</sup> Der Geltungsbereich wird auf die direkte Rückreise in die Schweiz beschränkt. Der Text des Laissez-passer ist neben mindestens einer schweizerischen Landessprache auch in der Sprache aufzuführen, die im Staat, in dem die ausstellende Behörde tätig ist, verstanden wird.
 
-2 Lässt
+# 6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden[^16]
 
-sich ein Ausweismissbrauch nicht ausschliessen, meldet die zuständige
-ausstellende Behörde den Fall mit Bericht über die Umstände und angeordneten
-Massnahmen dem Bundesamt für Polizei (Bundesamt).
-
-7
-
-143.111
-Art. 26
-
-Ausweisschriften
-
-Entwertung oder Vernichtung des Ausweises
-
-1 Abgelaufene, nicht mehr benötigte oder bei der ausstellenden Behörde verblei-
-
-bende Ausweise sind durch diese zu entwerten oder fachgerecht zu vernichten und
-im ISA entsprechend zu kennzeichnen.
-2 Befinden sich im zum entwertenden Pass noch gültige Visa oder noch benötigte
-
-Ein- und Ausreisestempel, kann auf Wunsch der Ausweisinhaberin oder des Ausweisinhabers auf eine Entwertung der entsprechenden Seiten verzichtet werden. Die
-maschinenlesbare Zone ist zwingend zu entwerten.
-
-2. Abschnitt: Besondere Fälle
-Art. 27
-
-Austauschpass
-
-1 Ist die antragstellende Person im Besitz eines Diplomaten- oder Dienstpasses, so
-
-ist das EDA durch die zuständige ausstellende Behörde vorgängig über die Ausstellung des Austauschpasses nach Artikel 20 VAwG zu informieren.
-2 Die Abgabe des einen Ausweises erfolgt grundsätzlich gegen Rückgabe des ande-
-
-ren Passes. In Ausnahmefällen kann der Austauschpass für die Einholung von Visa
-dem vertrauenswürdigen Arbeitgeber der Passinhaberin oder des Passinhabers oder
-anderen vertrauenswürdigen Personen ausgehändigt werden. Sobald der Austauschpass nicht mehr benötigt wird, ist er unaufgefordert bei der zuständigen ausstellenden Behörde abzugeben.
-Art. 28
-
-Ausstellung von Ausweisen bei Heirat
-
-1 Zukünftige Eheleute können maximal 60 Arbeitstage vor der Trauung einen Aus-
-
-weis mit den nach der Trauung gültigen Personendaten beantragen. Der Ausweis
-kann der antragstellenden Person anlässlich der Trauung durch den Zivilstandsbeamten übergeben werden. Im Ausland wird der Ausweis nach der Trauung durch die
-diplomatische oder konsularische Vertretung ausgehändigt.
-2 Zur Einholung von Visa kann der neue Ausweis höchstens 30 Arbeitstage vor der
-
-Trauung gegen Rückgabe des alten Ausweises ausgehändigt werden. Wird der alte
-Ausweis während dieser Zeit noch benötigt, kann der neue Ausweis gegen schriftliche Rückgabeverpflichtung überlassen werden. Erhält ihn die Inhaberin oder der
-Inhaber vor der Trauung wieder zurück, muss der Ausweis bei einer Behörde bis zur
-Trauung deponiert werden.
-3 Die zuständige ausstellende Behörde ist dafür verantwortlich, dass die Inhaberin
-
-oder der Inhaber nicht gleichzeitig im Besitz beider Ausweise ist. Der neue Ausweis
-darf nur abgegeben werden, wenn die Personalien mit der Heiratsurkunde übereinstimmen. Der alte Ausweis ist bei Aushändigung des neuen einzuziehen und an die
-zuständige ausstellende Behörde zu retournieren, die ihn entwertet oder vernichtet.
-4 Die Personendaten für eine Ausweisausstellung bei Heirat müssen einem amtlichen
-
-Dokument entnommen werden, das die Zivilstandsbeamtin oder der Zivilstands-
-
-8
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
-143.111
-
-beamte oder die zuständige diplomatische oder konsularische Vertretung im Hinblick auf die vorzunehmende Eheschliessung erstellt hat.
-Art. 29
-
-Fälschungen und Verfälschungen
-
-Stellen ausstellende Behörden Fälschungen und Verfälschungen oder den Versuch
-der Erschleichung von Ausweisen fest oder liegen Verdachtsgründe vor, so ist das
-Bundesamt unverzüglich zu informieren.
-
-4. Kapitel: Provisorischer Pass
-Art. 30
-
-Aufbewahrung von Blankopässen
-
-1 Noch nicht personalisierte provisorische Pässe (Blankopässe) sind von den aus-
-
-stellenden Behörden unter Zuzug von angemessenen Sicherheitsmassnahmen bei der
-Ausfertigungsstelle abzuholen.
-2 Blankopässe sind von den ausstellenden Behörden sicher und in dokumentierter
-
-Form zu verwalten bzw. aufzubewahren.
-3 Der Diebstahl von Blankopässen ist unverzüglich der Polizei und dem Bundesamt
-
-zu melden. Die entsprechenden Ausweisnummern sind im automatisierten Fahndungsystem RIPOL auszuschreiben und im ISA zu sperren.
-Art. 31
-
-Besondere Fälle
-
-Beantragt eine Person wiederholt provisorische Pässe und liegen Verdachtsgründe
-vor, dass die provisorischen Pässen zu missbräuchlichen Zwecken verwendet wurden, ist dies durch die ausstellende Behörde mit Bericht über die Umstände, insbesondere die Dringlichkeit der Ausstellung und angeordneten Massnahmen, dem
-Bundesamt zu melden.
-
-5. Kapitel: Laissez-passer
-Art. 32
-
-Zweck und Inhalt
-
-1 Laissez-passer dürfen von den diplomatischen und konsularischen Vertretungen
-
-abgegeben werden. Diese Dokumente dienen als Ausweisersatz für schriftenlose
-Schweizer Staatsangehörige, die sich zurück in die Schweiz begeben wollen.
-2 Sie haben mindestens die Personalien, die Gültigkeitsdauer und eine Fotografie zu
-
-enthalten.
-
-9
-
-143.111
-Art. 33
-
-Ausweisschriften
-
-Gültigkeitsdauer und Geltungsbereich
-
-1 Die Gültigkeitsdauer wird auf das absolute Minimum beschränkt.
-2 Der Geltungsbereich wird auf die direkte Rückreise in die Schweiz beschränkt. Der
-
-Text des Laissez-passer ist neben mindestens einer schweizerischen Landessprache
-auch in der Sprache aufzuführen, die im Staat, in dem die ausstellende Behörde tätig
-ist, verstanden wird.
-
-6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden14
-Art. 34
-
-Analoge Anwendbarkeit
+###### Art. 34 Analoge Anwendbarkeit
 
 Wo dieses Kapitel nicht etwas anderes bestimmt, sind die Bestimmungen der vorangehenden Kapitel analog anwendbar.
-Art. 3515
-Art. 35a16
 
-Anforderungen an Hard- und Software
+###### Art. 35[^17]
 
-1 Die von der Wohnsitzgemeinde eingesetzte Hardware muss folgende Mindestan-
+###### Art. 35a[^18] Anforderungen an Hard- und Software
 
-forderungen erfüllen:
-a.
+<sup>1</sup>
 
-Handelsüblicher Rechner mit 500 MB freiem Speicherplatz und 1 GB
-Arbeitsspeicher und einem Internetzugang;
+Die von der Wohnsitzgemeinde eingesetzte Hardware muss folgende Mindestanforderungen erfüllen:
 
-b.
+- a. Handelsüblicher Rechner mit 500 MB freiem Speicherplatz und 1 GB Arbeitsspeicher und einem Internetzugang;
+- b. Scanner: vom Arbeitsplatz via Twain- oder WIA-Treiber ansprechbar mit einer auf 600 dpi konfigurierbaren Auflösung und 8 Bit Graustufen;
+- c. digitale Fotokamera mit einer Mindestauflösung von 1980×1440 Pixel im JPEG-Format.
 
-Scanner: vom Arbeitsplatz via Twain- oder WIA-Treiber ansprechbar mit
-einer auf 600 dpi konfigurierbaren Auflösung und 8 Bit Graustufen;
+<sup>2</sup>
 
-c.
+Die von der Wohnsitzgemeinde eingesetzte Software muss folgende Mindestanforderungen erfüllen:
 
-digitale Fotokamera mit einer Mindestauflösung von 1980×1440 Pixel im
-JPEG-Format.
+- a. Betriebssystem: Windows 7 oder höher;
+- b. Terminalserver: Citrix Xenapp 6.5 mit Windows 2008 R2 oder höher;
+- c. aktueller Virenscanner;
+- d. aktuelle JAVA-Version;
+- e. durchgängige 32-Bit oder 64-Bit Architektur.
 
-2 Die von der Wohnsitzgemeinde eingesetzte Software muss folgende Mindestan-
+###### Art. 36 Datum der Antragstellung
 
-forderungen erfüllen:
+<sup>1</sup> Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als Antragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach Artikel 5 Absatz 1 VAwG.[^19]
 
-14
-15
-16
+<sup>2</sup> …[^20]
 
-10
-
-a.
-
-Betriebssystem: Windows 7 oder höher;
-
-b.
-
-Terminalserver: Citrix Xenapp 6.5 mit Windows 2008 R2 oder höher;
-
-c.
-
-aktueller Virenscanner;
-
-d.
-
-aktuelle JAVA-Version;
-
-e.
-
-durchgängige 32-Bit oder 64-Bit Architektur.
-
-Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
-31. Dez. 2014 (AS 2014 459).
-Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
-Art. 36
-
-143.111
-
-Datum der Antragstellung
-
-1 Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als An-
-
-tragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach
-Artikel 5 Absatz 1 VAwG.17
-2 …18
-
-Art. 37
-
-Fotografie
+###### Art. 37 Fotografie
 
 Die Anforderungen an die mitzubringende Fotografie richten sich nach der Fotomustertafel (Art. 13).
-Art. 38 und 3919
 
-7. Kapitel: Inkrafttreten
-Art. 40
+###### Art. 38 und 39[^21]
+
+# 7. Kapitel: Inkrafttreten
+
+###### Art. 40
+
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-17
-18
-19
-
-Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
-31. Dez. 2014 (AS 2014 459).
-Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
-31. Dez. 2014 (AS 2014 459).
-
-11
-
-143.111
-
-Ausweisschriften
-
 Anhang
+
 (Art. 10 Abs. 2 und Art. 22)
 
-Zeichensatztabelle
-ECMA-94 Latin 1 – ISO 8859/1 (True Type Schrift Arial)
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30 31
+# Zeichensatztabelle<br>ECMA-94 Latin 1 – ISO 8859/1 (True Type Schrift Arial)
 
-12
+| 0 |  | 32 | Space | 64 | @ | 96 | ` | 128 | € | 160 |  | 192 | À | 224 | à |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 |  | 33 | ! | 65 | A | 97 | a | 129 |  | 161 | ¡ | 193 | Á | 225 | á |
+| 2 |  | 34 | " | 66 | B | 98 | b | 130 | ‚ | 162 | ¢ | 194 | Â | 226 | â |
+| 3 |  | 35 | # | 67 | C | 99 | c | 131 | ƒ | 163 | £ | 195 | Ã | 227 | ã |
+| 4 |  | 36 | $ | 68 | D | 100 | d | 132 | „ | 164 | ¤ | 196 | Ä | 228 | ä |
+| 5 |  | 37 | % | 69 | E | 101 | e | 133 | … | 165 | ¥ | 197 | Å | 229 | å |
+| 6 |  | 38 | & | 70 | F | 102 | f | 134 | † | 166 | ¦ | 198 | Æ | 230 | æ |
+| 7 |  | 39 | ' | 71 | G | 103 | g | 135 | ‡ | 167 | § | 199 | Ç | 231 | ç |
+| 8 |  | 40 | ( | 72 | H | 104 | h | 136 | ˆ | 168 | ¨ | 200 | È | 232 | è |
+| 9 |  | 41 | ) | 73 | I | 105 | i | 137 | ‰ | 169 | © | 201 | É | 233 | é |
+| 10 |  | 42 | * | 74 | J | 106 | j | 138 | Š | 170 | ª | 202 | Ê | 234 | ê |
+| 11 |  | 43 | + | 75 | K | 107 | k | 139 | ‹ | 171 | « | 203 | Ë | 235 | ë |
+| 12 |  | 44 | , | 76 | L | 108 | l | 140 | Œ | 172 | ¬ | 204 | Ì | 236 | ì |
+| 13 |  | 45 | - | 77 | M | 109 | m | 141 |  | 173 | ­ | 205 | Í | 237 | í |
+| 14 |  | 46 | . | 78 | N | 110 | n | 142 | Ž | 174 | ® | 206 | Î | 238 | î |
+| 15 |  | 47 | / | 79 | O | 111 | o | 143 |  | 175 | ¯ | 207 | Ï | 239 | ï |
+| 16 |  | 48 | 0 | 80 | P | 112 | p | 144 |  | 176 | ° | 208 | Ð | 240 | ð |
+| 17 |  | 49 | 1 | 81 | Q | 113 | q | 145 | ‘ | 177 | ± | 209 | Ñ | 241 | ñ |
+| 18 |  | 50 | 2 | 82 | R | 114 | r | 146 | ’ | 178 | ² | 210 | Ò | 242 | ò |
+| 19 |  | 51 | 3 | 83 | S | 115 | s | 147 | “ | 179 | ³ | 211 | Ó | 243 | ó |
+| 20 |  | 52 | 4 | 84 | T | 116 | t | 148 | ” | 180 | ´ | 212 | Ô | 244 | ô |
+| 21 |  | 53 | 5 | 85 | U | 117 | u | 149 | • | 181 | µ | 213 | Õ | 245 | õ |
+| 22 |  | 54 | 6 | 86 | V | 118 | v | 150 | – | 182 | ¶ | 214 | Ö | 246 | ö |
+| 23 |  | 55 | 7 | 87 | W | 119 | w | 151 | — | 183 | · | 215 | × | 247 | ÷ |
+| 24 |  | 56 | 8 | 88 | X | 120 | x | 152 | ˜ | 184 | ¸ | 216 | Ø | 248 | ø |
+| 25 |  | 57 | 9 | 89 | Y | 121 | y | 153 | ™ | 185 | ¹ | 217 | Ù | 249 | ù |
+| 26 |  | 58 | : | 90 | Z | 122 | z | 154 | š | 186 | º | 218 | Ú | 250 | ú |
+| 27 |  | 59 | ; | 91 | [ | 123 | { | 155 | › | 187 | » | 219 | Û | 251 | û |
+| 28 |  | 60 | < | 92 | \ | 124 | \| | 156 | œ | 188 | ¼ | 220 | Ü | 252 | ü |
+| 29 |  | 61 | = | 93 | ] | 125 | } | 157 |  | 189 | ½ | 221 | Ý | 253 | ý |
+| 30 | ‑ | 62 | > | 94 | ^ | 126 | ~ | 158 | ž | 190 | ¾ | 222 | Þ | 254 | þ |
+| 31 |  | 63 | ? | 95 | _ | 127 |  | 159 | Ÿ | 191 | ¿ | 223 | ß | 255 | ÿ |
 
-32 Space 64
-33
-!
-65
-34
-"
-66
-35
-#
-67
-36
-$
-68
-37
-%
-69
-38
-&
-70
-39
-'
-71
-40
-(
-72
-41
-)
-73
-42
-*
-74
-43
-+
-75
-44
-,
-76
-45
-77
-46
-.
-78
-47
-/
-79
-48
-0
-80
-49
-1
-81
-50
-2
-82
-51
-3
-83
-52
-4
-84
-53
-5
-85
-54
-6
-86
-55
-7
-87
-56
-8
-88
-57
-9
-89
-58
-:
-90
-59
-;
-91
-60
-<
-92
-61
-=
-93
-62
->
-94
-63
-?
-95
+## Umsetzung (nur für die Phonetik-Tabellen)
 
-@
-A
-B
-C
-D
-E
-F
-G
-H
-I
-J
-K
-L
-M
-N
-O
-P
-Q
-R
-S
-T
-U
-V
-W
-X
-Y
-Z
-[
-\
-]
-^
-_
+| 138: S | 156: oe | 208: D | 230: ae |
+|---|---|---|---|
+| 140: Oe | 158: z | 216: OE | 240: d |
+| 142: Z | 159: Y | 222: TH | 248: oe |
+| 154: s | 198: Ae | 223: ss | 254: th |
 
-96
-97
-98
-99
-100
-101
-102
-103
-104
-105
-106
-107
-108
-109
-110
-111
-112
-113
-114
-115
-116
-117
-118
-119
-120
-121
-122
-123
-124
-125
-126
-127
+## Bemerkung
 
-`
-a
-b
-c
-d
-e
-f
-g
-h
-i
-j
-k
-l
-m
-n
-o
-p
-q
-r
-s
-t
-u
-v
-w
-x
-y
-z
-{
-|
-}
-~
+Im Namen und Vornamen dürfen nur die grau hinterlegten Zeichen gebraucht werden. Die dunkelgrauen Zeichen sind zusätzlich bei den amtlichen Ergänzungen zugelassen.
 
-128
-129
-130
-131
-132
-133
-134
-135
-136
-137
-138
-139
-140
-141
-142
-143
-144
-145
-146
-147
-148
-149
-150
-151
-152
-153
-154
-155
-156
-157
-158
-159
-
-€
-‚
-ƒ
-„
-…
-†
-‡
-ˆ
-‰
-Š
-‹
-Œ
-Ž
-
-‘
-’
-“
-”
-•
-–
-—
-˜
-™
-š
-›
-œ
-ž
-Ÿ
-
-160
-161
-162
-163
-164
-165
-166
-167
-168
-169
-170
-171
-172
-173
-174
-175
-176
-177
-178
-179
-180
-181
-182
-183
-184
-185
-186
-187
-188
-189
-190
-191
-
-¡
-¢
-£
-¤
-¥
-¦
-§
-¨
-©
-ª
-«
-¬
-®
-¯
-°
-±
-²
-³
-´
-µ
-¶
-·
-¸
-¹
-º
-»
-¼
-½
-¾
-¿
-
-192
-193
-194
-195
-196
-197
-198
-199
-200
-201
-202
-203
-204
-205
-206
-207
-208
-209
-210
-211
-212
-213
-214
-215
-216
-217
-218
-219
-220
-221
-222
-223
-
-À
-Á
-Â
-Ã
-Ä
-Å
-Æ
-Ç
-È
-É
-Ê
-Ë
-Ì
-Í
-Î
-Ï
-Ð
-Ñ
-Ò
-Ó
-Ô
-Õ
-Ö
-×
-Ø
-Ù
-Ú
-Û
-Ü
-Ý
-Þ
-ß
-
-224
-225
-226
-227
-228
-229
-230
-231
-232
-233
-234
-235
-236
-237
-238
-239
-240
-241
-242
-243
-244
-245
-246
-247
-248
-249
-250
-251
-252
-253
-254
-255
-
-à
-á
-â
-ã
-ä
-å
-æ
-ç
-è
-é
-ê
-ë
-ì
-í
-î
-ï
-ð
-ñ
-ò
-ó
-ô
-õ
-ö
-÷
-ø
-ù
-ú
-û
-ü
-ý
-þ
-ÿ
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
-143.111
-
-Umsetzung (nur für die Phonetik-Tabellen)
-138: S
-140: Oe
-142: Z
-154: s
-
-156: oe
-158: z
-159: Y
-198: Ae
-
-208: D
-216: OE
-222: TH
-223: ss
-
-230: ae
-240: d
-248: oe
-254: th
-
-Bemerkung
-Im Namen und Vornamen dürfen nur die grau hinterlegten Zeichen gebraucht werden. Die dunkelgrauen Zeichen sind zusätzlich bei den amtlichen Ergänzungen
-zugelassen.
-
-13
-
-143.111
-
-14
-
-Ausweisschriften
+[^1]: SR 143.11
+[^2]: SR 143.116
+[^3]: Aufgehoben durch Ziff. I der V des EJPD vom 20. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4711).
+[^4]: ISO/IEC 7810; ID-3-Format; ICAO 9303
+[^5]: ISO/IEC 7810; ID-1-Format; ICAO 9303
+[^6]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 1. März 2014 (AS 2014 459).
+[^7]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^8]: Fassung gemäss Ziff. I der V des EJPD vom 20. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4711).
+[^9]: ISO/IEC IS 10918-1.
+[^10]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^11]: SR 170.512
+[^12]: www.schweizerpass.ch
+[^13]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^14]: SR 143.1
+[^15]: SR 143.1
+[^16]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^17]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^18]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^19]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^20]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^21]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
