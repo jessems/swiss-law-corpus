@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über das Förderungskonzept für die Unterstützung
 von Museen, Sammlungen und Netzwerken Dritter
 zur Bewahrung des kulturellen Erbes
-vom 29. November 2016 (Stand am 1. Januar 2017)
+vom 29. November 2016 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes
@@ -150,7 +150,7 @@ Art. 5
 
 Betriebsbeiträge für Netzwerke Dritter
 
-1 Einen Betriebsbeitrag erhalten ausschliesslich und in bisheriger Höhe:
+1 Einen Betriebsbeitrag erhalten:5
 
 a.
 
@@ -161,21 +161,22 @@ b.
 der Verein zur Erhaltung des audiovisuellen Kulturgutes der Schweiz –
 Memoriav;
 
-c.
-
-die Stiftung Schweizer Tanzarchiv;
-
+c.6 die Stiftung SAPA, Schweizer Archiv der Darstellenden Künste;
 d.
 
 der Verein Verband der Museen der Schweiz;
 
 e.
 
-die Stiftung Schweizer Museumspass.
+die Stiftung Schweizer Museumspass;
+
+f.7
+
+die Stiftung Schweizerisches Alpines Museum.
 
 2 In den Jahren 2017–2019 erhält zusätzlich die Stiftung Schweizerisches Institut in
 
-Rom einen Betriebsbeitrag in bisheriger Höhe.
+Rom einen Betriebsbeitrag.8
 Art. 6
 
 Fördervoraussetzungen für Projektbeiträge
@@ -195,8 +196,28 @@ Förderkriterien für Betriebsbeiträge an Museen und Sammlungen
 Für Betriebsbeiträge an Museen und Sammlungen gelten folgende Förderkriterien:
 a.
 
+5
+6
+7
+8
+
 Ausstrahlung und Qualität der Institution, namentlich gemessen an der Anzahl Eintritte, der Anzahl Nutzerinnen und Nutzer des Online-Angebots, den
 wissenschaftlichen Publikationen, den Kooperationen auf nationaler und internationaler Ebene und der Beachtung in den Medien;
+
+Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3573).
+Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3573).
+Eingefügt durch Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3573).
+Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3573).
+
+3
+
+442.121.1
+
+Kulturförderung
 
 b.
 
@@ -216,11 +237,6 @@ Für Projektbeiträge gelten folgende Förderkriterien:
 a.
 
 Ansehen und Bedeutung der Institution;
-3
-
-442.121.1
-
-Kulturförderung
 
 b.
 
@@ -271,6 +287,9 @@ Art. 11
 Höchst- und Mindestansätze der Beiträge
 
 Die ausgerichteten Finanzhilfen betragen:
+
+4
+
 a.
 
 bei Betriebsbeiträgen an Museen und Sammlungen: höchstens 30 Prozent
@@ -287,7 +306,12 @@ bei Beiträgen an Versicherungsprämien: höchstens 50 Prozent der gesamten
 Versicherungsprämien einer Ausstellung, höchstens jedoch 150 000 Franken
 pro Ausstellung und mindestens 20 000 Franken pro Ausstellung.
 
+Förderungskonzept für die Unterstützung von Museen, Sammlungen und
+Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
+
 Art. 12
+
+442.121.1
 
 Höchstzahl der unterstützten Vorhaben und Ausstellungen
 
@@ -297,13 +321,6 @@ jektbeiträgen unterstützt.
 2 Es werden pro Jahr höchstens für sechs Ausstellungen Beiträge an Versicherungs-
 
 prämien ausgerichtet.
-
-4
-
-Förderungskonzept für die Unterstützung von Museen, Sammlungen und
-Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
-
-442.121.1
 
 6. Abschnitt: Verfahren und weitere Bestimmungen
 Art. 13
@@ -353,6 +370,13 @@ tung von Beiträgen an Versicherungsprämien.
 2 Gesuche um Ausrichtung von Beiträgen an Versicherungsprämien sind dem BAK
 
 jeweils bis zum 31. Oktober einzureichen.
+
+5
+
+442.121.1
+
+Kulturförderung
+
 3 Die Gesuche haben alle notwendigen Angaben in Bezug auf die Förderkriterien zu
 
 enthalten.
@@ -360,13 +384,7 @@ enthalten.
 
 die im Vorjahr einen Beitrag an Versicherungsprämien erhalten
 haben, können im Folgejahr nicht erneut unterstützt werden.
-
-5
-
-442.121.1
 Art. 16
-
-Kulturförderung
 
 Vorrangregel
 
@@ -407,7 +425,7 @@ Art. 18
 
 1 Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind,
 
-gilt die Verordnung des EDI vom 25. November 20155 über das Förderungskonzept
+gilt die Verordnung des EDI vom 25. November 20159 über das Förderungskonzept
 2016–2017 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter
 zur Bewahrung des kulturellen Erbes.
 2 Museen und Sammlungen, die für die Jahre 2016 und 2017 einen Betriebsbeitrag
@@ -415,6 +433,11 @@ zur Bewahrung des kulturellen Erbes.
 erhalten haben und ab dem Jahr 2018 nicht mehr oder mit einem im Vergleich zum
 Jahr 2017 um mindestens 30 Prozent tieferen Beitrag unterstützt werden, können
 einen einmaligen Überbrückungsbeitrag für das Jahr 2018 erhalten. Das BAK entscheidet auf Gesuch hin über die Ausrichtung des Überbrückungsbeitrags insbesondere unter Berücksichtigung:
+
+9
+
+6
+
 a.
 
 der bisherigen Höhe der Finanzhilfe;
@@ -422,6 +445,13 @@ der bisherigen Höhe der Finanzhilfe;
 b.
 
 der Finanzsituation der Institution;
+
+AS 2015 5591
+
+Förderungskonzept für die Unterstützung von Museen, Sammlungen und
+Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
+
+442.121.1
 
 c.
 
@@ -435,19 +465,7 @@ Jahr 2018.
 3 Gesuche
 
 um einen Überbrückungsbeitrag sind bis zum 31. März 2017 einzureichen. Sie müssen alle notwendigen Angaben nach Absatz 2 enthalten.
-
-5
-
-6
-
-AS 2015 5591
-
-Förderungskonzept für die Unterstützung von Museen, Sammlungen und
-Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
-
 Art. 19
-
-442.121.1
 
 Inkrafttreten
 
