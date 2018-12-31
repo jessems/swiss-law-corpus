@@ -1,143 +1,288 @@
 ---
 jurisdiction: "FR"
 number: "834.1.2"
-title: "Gesetz für Hilfe an Sonderheime für Behinderte oder Schwererziehbare"
+title: "Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.2/versions/5558/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.2/versions/5808/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5974"
 format: "lexwork"
 ---
 
 834.1.2
 
-Gesetz für Hilfe an Sonderheime für Behinderte oder Schwererziehbare
+Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien
 
-vom 20.05.1986 (Fassung in Kraft getreten am 01.01.2011)
+(SIPG)
+
+vom 16.11.2017 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
-gestützt auf die Botschaft des Staatsrates vom 10. September 1985;
+gestützt auf die Artikel 112b Abs. 2 und 123 der Bundesverfassung vom 18. April 1999;
+
+gestützt auf das Bundesgesetz vom 5. Oktober 1984 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug;
+
+gestützt auf das Bundesgesetz vom 6. Oktober 2006 über die Institutionen zur Förderung der Eingliederung von invaliden Personen;
+
+nach Einsicht in die Botschaft 2017-DSAS-29 des Staatsrats vom 13. Juni 2017;
 
 auf Antrag dieser Behörde,
 
 beschliesst:
 
-###### Art. 1 Geltungsbereich
+# 1 Allgemeines
 
-<sup>1</sup> Dieses Gesetz gilt für die Sonderheime für Behinderte und Schwererziehbare und die Institutionen, die Minderjährige für erzieherische Massnahmen beherbergen, sowie für die professionellen Pflegefamilien.
+###### Art. 1 Zweck und Gegenstand
 
-###### Art. 2 Begriffe – Sonderheime
+<sup>1</sup> Mit diesem Gesetz soll die Angemessenheit und Qualität der von den sonder- und sozialpädagogischen Institutionen und professionellen Pflegefamilien angebotenen Leistungen sichergestellt werden.
 
-<sup>1</sup> Das Sonderheim ist eine Institution, die dank ihrer zweckmässigen Organisation und Struktur in der Lage ist, Behinderten, Schwererziehbaren oder für erzieherische Massnahmen Beherbergten Erziehung, Unterricht, berufliche Ausbildung oder eine ihrem allgemeinen Zustand angepasste Beschäftigung und, bei Bedarf, geeignete Unterkunft zu gewährleisten.
+<sup>2</sup> Zu diesem Zweck werden mit ihm:
 
-###### Art. 3 Begriffe – Behinderte Person
+- a) die Bedingungen, zu denen die Leistungen der Institutionen angeboten werden können, festgesetzt;
+- b) die Beziehungen zwischen dem Staat und den Institutionen sowie den professionellen Pflegefamilien festgelegt;
+- c) die Bedingungen für die Finanzierung der Leistungen von Institutionen und professionellen Pflegefamilien durch die öffentliche Hand bestimmt.
 
-<sup>1</sup> Eine behinderte Person ist die, deren Zustand wegen physischer, geistiger oder psychischer Behinderung besondere Eingliederungsmassnahmen, die nicht medizinisch sind, verlangt.
+# 2 Sonder- und sozialpädagogische Institutionen
 
-###### Art. 4 Begriffe – Schwererziehbare Person
+## 2.1 Gemeinsame Bestimmungen
 
-<sup>1</sup> Eine schwererziehbare Person ist die, deren Verhalten Störungen aufweist, die besonderer erzieherischer Massnahmen bedürfen.
+###### Art. 2 Begriffsbestimmung
 
-###### Art. 5 Begriffe – Erzieherische Massnahmen
+<sup>1</sup> Sonder- und sozialpädagogische Institutionen sind Einrichtungen, die für Menschen mit Behinderungen, für Suchtkranke und Personen mit sozialpädagogischem Betreuungsbedarf stationäre Leistungen in den Bereichen der Unterbringung, des Schulunterrichts, der Ausbildung, der Beschäftigung oder der Arbeit anbieten.
 
-<sup>1</sup> Erzieherische Massnahmen gelten für Minderjährige, die wegen erzieherischen Mängeln auf Antrag einer zuständigen Amtsstelle einer Institution anvertraut werden müssen.
+<sup>2</sup> Sie können auch ambulante Leistungen erbringen.
 
-<sup>2</sup> Ausnahmsweise können erzieherische Massnahmen auf junge Erwachsene angewendet werden, insbesondere wenn es sich um eine junge Mutter handelt, die mit ihrem Kind untergebracht wird. Die Ausführungsbestimmungen werden von der Direktion, die für die Institutionen des Gesundheitswesens zuständig ist[^1] (die Direktion), festgesetzt.
+###### Art. 3 Planung
 
-###### Art. 6 Schaffung von Sonderheimen
+<sup>1</sup> Die Bedarfsplanung für das institutionelle Angebot stützt sich auf eine Bedarfsanalyse und berücksichtigt die inner- und ausserhalb des Kantons zur Verfügung stehenden Leistungen.
 
-<sup>1</sup> Bei Bedarf kann der Kanton die Schaffung von Sonderheimen fördern.
+<sup>2</sup> Sie wird vom Staatsrat verabschiedet.
 
-###### Art. 7 Beitrag der öffentlichen Hand
+###### Art. 4 Koordination
 
-<sup>1</sup> Der Kanton und die Gemeinden gewährleisten an die Betriebskosten der Sonderheime einen Beitrag, indem sie den Betriebskostenüberschuss übernehmen.
+<sup>1</sup> Der Staat sorgt für die Koordination der Leistungen zwischen den Institutionen und anderen Anbietenden.
 
-<sup>2</sup> Die Ausführungsverordnung bestimmt die Berechnungsweise des Betriebskostenüberschusses.
+<sup>2</sup> Er stellt den Übergang innerhalb des Institutionsbereichs sowie zwischen den Institutionen und dem familiären, schulischen und beruflichen Umfeld der Person sicher.
 
-###### Art. 8 Aufenthalt ausserhalb des Kantons
+<sup>3</sup> Der Staatsrat ernennt eine Kommission, die:
 
-<sup>1</sup> Wenn der Aufenthalt einer unter Artikel 2 erwähnten Person in einer Institution ausserhalb des Kantons notwendig ist, umfasst der Beitrag der öffentlichen Hand, nach Abzug des Anteils der direkt Beteiligten, die gesamthaft verursachten Kosten.
+- a) zu den Entwürfen der Bedarfsplanung zuhanden des Staatsrats Stellung nimmt;
+- b) Vorschläge zur Verbesserung der Koordination im Institutionsbereich erarbeitet.
 
-<sup>2</sup> Der Aufenthalt in Institutionen ausserhalb des Kantons muss dabei von der Direktion bewilligt sein.
+<sup>4</sup> Der Kommission gehören Vertreterinnen und Vertreter der zuständigen Direktionen des Staatsrats, der Gemeinden sowie der Institutionen und weiterer Leistungserbringer an.
 
-###### Art. 9 Beitragsübernahme der öffentlichen Hand
+###### Art. 5 Betriebsbewilligung
 
-<sup>1</sup> Der Beitrag der öffentlichen Hand an die Betriebskosten der Sonderheime wird zu 45 % vom Kanton und zu 55 % von den Gemeinden übernommen.
+<sup>1</sup> Für den Betrieb einer sonder- und sozialpädagogischen Institution mit einer Aufnahmekapazität von mehr als fünf Personen ist eine Betriebsbewilligung erforderlich.
 
-<sup>2</sup> Die Aufteilung der Kostenübernahme durch die Gemeinden erfolgt im Verhältnis zu ihrer zivilrechtlichen Bevölkerungszahl, die aufgrund der letzten vom Staatsrat erlassenen Zahlen bestimmt wird.
+<sup>2</sup> Die Betriebsbewilligung wird erteilt, wenn die Institution:
 
-###### Art. 10 Bedingungen für den Beitrag der öffentlichen Hand
+- a) über Räumlichkeiten und eine Ausstattung, die den Anforderungen an Hygiene und Sicherheit gemäss den Bedürfnissen der aufgenommenen Bevölkerungsgruppe entsprechen, verfügt;
+- b) über ein Betreuungskonzept verfügt und eine entsprechende Organisation aufweist;
+- c) die vom Staatsrat festgelegten Qualitätskriterien erfüllt;
+- d) von Personen, die über eine entsprechende Ausbildung und über ausreichende Erfahrung verfügen und Gewähr für eine einwandfreie Berufsausübung bieten, geleitet wird.
 
-<sup>1</sup> Der Beitrag der öffentlichen Hand an die Betriebskosten der Sonderheime hängt von folgenden Bedingungen ab:
+<sup>3</sup> Der Staatsrat bezeichnet die zuständige Behörde und setzt das Verfahren fest.
 
-- a) die Institution muss anerkannt sein;
-- b) sie muss jedes Jahr Jahresvoranschlag und Jahresrechnung der Direktion zur Genehmigung unterbreiten;
-- c) sie ist im Besitz einer von der Direktion erteilten Betriebsbewilligung;
-- d) sie muss alle ihre Rechte geltend machen, um die gesetzlich vorgesehenen Beiträge zu erhalten;
-- e) sie erhebt bei allen betreuten Personen oder deren gesetzlichen Vertretern den vom Staatsrat festgelegten Kostenbeitrag;
-- f) soweit Plätze vorhanden sind, nimmt sie alle im Kanton wohnhaften Personen auf, für deren Betreuung sie sich in Anbetracht der Behinderung und aufgrund von vorhandenem Personal und Ausrüstung eignet.
+###### Art. 6 Anerkennung
 
-###### Art. 11 Anerkennung
+<sup>1</sup> Für Beitragsleistungen der öffentlichen Hand muss die sonder- und sozialpädagogische Institution über eine Betriebsbewilligung nach Artikel 5 und eine Anerkennung verfügen.
 
-<sup>1</sup> Um anerkannt zu werden, muss die Institution einem Bedarf entsprechen und die Bedingungen der Bundesgesetzgebung für den Anspruch auf den Beitrag erfüllen, auf den sie gesetzlich Anrecht hat.
+<sup>2</sup> Die Anerkennung wird für fünf Jahre erteilt, wenn die Leistungen der Institution:
 
-<sup>2</sup> Die Direktion ist die zuständige Behörde für die Anerkennung oder für den Anerkennungsentzug.
+- a) den vom Staatsrat festgelegten Kriterien bei der Qualität, der Ausbildung und der Geschäftsführung entsprechen;
+- b) den Grundsatz der Wirtschaftlichkeit einhalten;
+- c) der Bedarfsplanung des Kantons entsprechen;
+- d) in einer Rahmenvereinbarung präzisiert wurden, welche die Art der Zusammenarbeit zwischen Staat und Institution festhält.
 
-<sup>3</sup> Die Ausführungsverordnung bestimmt das Vorgehen für das Anerkennungsgesuch und für den Anerkennungsentzugsantrag.
+###### Art. 7 Subventionierung der anerkannten sonder- und sozialpädagogischen Institutionen
 
-###### Art. 12 Aufsicht
+<sup>1</sup> Die öffentliche Hand übernimmt das vom Staat anerkannte Betriebsdefizit.
 
-<sup>1</sup> Die Direktion übt die Aufsicht über die Sonderheime aus. Die Aufsicht erstreckt sich auf die Tätigkeit und Betriebsführung der Institutionen.
+<sup>2</sup> Sie beteiligt sich an der Finanzierung der Investitionskosten, indem sie den Zinsaufwand und die Abschreibungen in der Erfolgsrechnung der Institution berücksichtigt.
 
-<sup>2</sup> Die Direktion, die für die obligatorische Schule zuständig ist[^2], hat die Aufsicht über die Sonderschulung.
+<sup>3</sup> Sie trägt je nach den finanziellen Mitteln der Institutionen zur Finanzierung der Immobilieninvestitionen bei.
 
-###### Art. 13 Beschwerde
+<sup>4</sup> Die Subventionen der öffentlichen Hand und die Modalitäten für ihre Gewährung werden jährlich in einem Leistungsvertrag festgehalten.
 
-<sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+<sup>5</sup> Interkantonale Vereinbarungen bleiben vorbehalten.
 
-<sup>2</sup> Gegen einen definitiven Entscheid, welcher einer im Kanton wohnhaften, behinderten oder schwererziehbaren Person die Aufnahme in eine anerkannte Institution verweigert, kann vorgängig bei der Direktion Beschwerde erhoben werden. Ausgenommen davon ist ein Entscheid, der in den Geltungsbereich des Gesetzes über den Sonderschulunterricht fällt.
+###### Art. 8 Beteiligung der Leistungsempfängerinnen und –empfänger
 
-###### Art. 14 Durchführung Inkrafttreten
+<sup>1</sup> Die Leistungsempfängerinnen und –empfänger oder die zu ihrem Unterhalt verpflichteten Personen beteiligen sich an den Betreuungskosten.
 
-<sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt; er bestimmt den Zeitpunkt seines Inkrafttretens.[^3]
+<sup>2</sup> Der Staatsrat legt die Modalitäten dieser Beteiligung fest.
 
-BL/AGS 1986 f 161 / d 163
+###### Art. 9 Aufteilung der Beitragsleistung der öffentlichen Hand
+
+<sup>1</sup> Die Beitragsleistung der öffentlichen Hand geht zu 45 % zulasten des Staates und zu 55 % zulasten der Gemeinden.
+
+<sup>2</sup> Die Aufteilung unter den Gemeinden erfolgt entsprechend ihrer zivilrechtlichen Bevölkerung aufgrund der letzten vom Staatsrat verabschiedeten Zahlen.
+
+###### Art. 10 Dachorganisation
+
+<sup>1</sup> Die für den Sozialbereich zuständige Direktion[^1] (die Direktion) kann die Dachorganisation der sonder- und sozialpädagogischen Institutionen mit bestimmten Aufgaben betrauen, die einem Bedürfnis sämtlicher Institutionen entsprechen.
+
+## 2.2 Anerkannte sonder- und sozialpädagogische Institutionen für Erwachsene mit Behinderung
+
+###### Art. 11 Leistungsempfängerinnen und –empfänger
+
+<sup>1</sup> Zugang zu Leistungen der Institutionen für Erwachsene mit Behinderungen haben Personen, die gemäss der Bedarfsabklärung solche Leistungen benötigen.
+
+<sup>2</sup> Die Person muss entweder Bezügerin oder Bezüger einer Invalidenrente sein oder als invalid im Sinne der Bundesgesetzgebung gelten, oder sie muss über eine Bewilligung verfügen, solche Leistungen in Anspruch zu nehmen (Art. 12).
+
+<sup>3</sup> Falls es aufgrund der persönlichen und medizinischen Situation nötig ist, kann die Direktion Menschen mit Behinderungen, die auf den Zuspruch einer Invalidenrente warten, vorübergehend Leistungen einer Institution zukommen lassen.
+
+<sup>4</sup> Personen, die weder den Anforderungen nach Absatz 2 noch denjenigen nach Absatz 3 entsprechen, müssen vorgängig bei der Direktion gemeldet werden und für die Leistungen über eine Kostenübernahmegarantie verfügen.
+
+###### Art. 12 Bewilligung für die Inanspruchnahme von Leistungen der Institutionen
+
+<sup>1</sup> Wenn folgende Bedingungen erfüllt sind, kann die Direktion Menschen mit Behinderungen die Inanspruchnahme von Leistungen der Institutionen bewilligen:
+
+- a) rechtskräftige Verfügung über die Ablehnung einer Invalidenrente;
+- b) Bescheinigung einer bedeutsamen, andauernden Beeinträchtigung der Gesundheit durch eine Vertrauensärztin oder einen Vertrauensarzt;
+- c) Vollendung des 30. Lebensjahres.
+
+<sup>2</sup> Die Bewilligung zur Inanspruchnahme einer Beschäftigungsleistung einer Institution kann nur Personen, die während zehn Jahren materielle Sozialhilfe im Kanton Freiburg bezogen haben, davon die letzten fünf Jahre vor Einreichen des Gesuchs, und auf Vorschlag der Interinstitutionellen Zusammenarbeit, erteilt werden.
+
+###### Art. 13 Bedarfsabklärung
+
+<sup>1</sup> Jede Person mit Behinderung, die Leistungen einer anerkannten sonder- und sozialpädagogischen Institution beziehen möchte, beantragt eine individuelle Bedarfsabklärung, um einen Leistungsvorschlag zu erhalten.
+
+<sup>2</sup> Die Person liefert dafür die nötigen Informationen und willigt ein, dass diese Daten zur Genehmigung des Leistungsvorschlags dem für Erwachsene mit Behinderungen zuständigen Amt[^2] (das Amt) übermittelt werden. Ausser mit Zustimmung der Person oder ihrer gesetzlichen Vertretung dürfen die Daten nicht zu anderen Zwecken verwendet werden.
+
+<sup>3</sup> Die individuelle Bedarfsabklärung wird von den anerkannten sonder- und sozialpädagogischen Institutionen, den Spitalnetzen, den vom Staat beauftragten Stellen und dem Amt durchgeführt.
+
+<sup>4</sup> Sie erfolgt mit einem vom Staatsrat festgelegten Instrument und aufgrund eines Verfahrens, welche insbesondere die von der Person geäusserten Erwartungen berücksichtigen.
+
+###### Art. 14 Genehmigung des Leistungsvorschlags
+
+<sup>1</sup> Jeder Leistungsvorschlag muss vom Amt genehmigt werden.
+
+<sup>2</sup> Die individuelle Bedarfsabklärung und der Leistungsvorschlag werden dem Amt über ein Abrufverfahren zur Verfügung gestellt.
+
+<sup>3</sup> Mit dem Genehmigungsentscheid wird bestätigt, dass überprüft wurde, ob die vorgeschlagene Leistung den individuellen Bedarf und die Kosten angemessen berücksichtigt.
+
+<sup>4</sup> Mit der Genehmigung verpflichtet sich die öffentliche Hand zur Kostenübernahme.
+
+###### Art. 15 Förderplanung
+
+<sup>1</sup> In Zusammenarbeit mit der Person und gestützt auf die Bedarfsabklärung legt die Institution die allgemeinen Ziele und die Modalitäten der Betreuung vertraglich fest.
+
+###### Art. 16 Schlichtungsverfahren
+
+<sup>1</sup> Streitigkeiten zwischen Menschen mit Behinderungen und Institutionen können in einem Schlichtungsverfahren bei der Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte geklärt werden.
+
+<sup>2</sup> Zeigt sich beim Schlichtungsverfahren, dass die Voraussetzungen für die Betriebsbewilligung oder die Anerkennung allenfalls nicht mehr erfüllt sind, so richtet die Kommission eine Stellungnahme an die Direktion.
+
+###### Art. 17 Planungskommission
+
+<sup>1</sup> Der Staatsrat ernennt eine Kommission für die Ausarbeitung der Bedarfsplanung.
+
+<sup>2</sup> Der Kommission gehören Vertreterinnen und Vertreter der erwachsenen Menschen mit Behinderungen, der Institutionen und weiterer Leistungserbringenden sowie der Spitalkreise und der kantonalen Verwaltung an.
+
+<sup>3</sup> Zuhanden der Direktion nimmt sie Stellung zu den Vorschlägen für die Umsetzung neuer Projekte und die Schaffung neuer Plätze, die ihr vom Amt unterbreitet werden.
+
+## 2.3 Anerkannte sonder- und sozialpädagogische Institutionen für Minderjährige
+
+###### Art. 18 Leistungsempfängerinnen und –empfänger
+
+<sup>1</sup> Zugang zu Leistungen der Institutionen für Minderjährige mit Behinderungen haben Personen, die gemäss der Bedarfsabklärung solche Leistungen benötigen.
+
+###### Art. 19 Sonderschulunterricht
+
+<sup>1</sup> Die spezifischen Bestimmungen zum Sonderschulunterricht bleiben vorbehalten.
+
+## 2.4 Anerkannte sonder- und sozialpädagogische Institutionen für Suchtkranke
+
+###### Art. 20 Leistungsempfängerinnen und –empfänger
+
+<sup>1</sup> Zugang zu Leistungen der Institutionen für Suchtkranke haben Personen, die gemäss der Bedarfsabklärung solche Leistungen benötigen.
+
+###### Art. 21 Bedarfsabklärung
+
+<sup>1</sup> Die Bedarfsabklärung erfolgt mit einem vom Staatsrat festgelegten Instrument und aufgrund eines Verfahrens, welche insbesondere die von der Person geäusserten Erwartungen berücksichtigen.
+
+<sup>2</sup> Das Verfahren zur individuellen Bedarfsabklärung wird von der oder dem kantonalen Suchtbeauftragten sichergestellt.
+
+###### Art. 22 Planungs- und Koordinationskommission
+
+<sup>1</sup> Der Staatsrat ernennt eine Kommission für die Bedarfsplanung und die Koordination der Leistungen für Suchtkranke.
+
+## 2.5 Anerkannte sozialpädagogische Institutionen für Minderjährige und junge Erwachsene
+
+###### Art. 23 Leistungsempfängerinnen und –empfänger
+
+<sup>1</sup> Zugang zu den Leistungen einer anerkannten sozialpädagogischen Institution haben Minderjährige sowie junge Erwachsene bis zum Höchstalter von 25 Jahren, die aufgrund einer Schutzmassnahme eine Unterbringung ausserhalb des Familienumfelds oder eine ambulante sozialpädagogische Betreuungsmassnahme benötigen.
+
+<sup>2</sup> Unterbringungen ohne Auftrag einer Gerichtsbehörde werden für eine begrenzte Zeit und zu den vom Staatsrat festgesetzten Bedingungen bewilligt.
+
+<sup>3</sup> Ausnahmsweise kann die Direktion eine Unterbringung über das Alter von 25 Jahren hinaus, höchstens aber bis zum Alter von 30 Jahren, bewilligen, wenn sie aufgrund schwerer Erziehungsdefizite und erheblicher psychischer Störungen nötig ist.
+
+<sup>4</sup> Minderjährige oder junge Erwachsene bis zum Höchstalter von 25 Jahren mit Suchterkrankungen können Leistungen der sozialpädagogischen Institutionen in Anspruch nehmen, sofern sie gemäss der Bedarfsabklärung eine sozialpädagogische Betreuung benötigen.
+
+###### Art. 24 Planungskommission
+
+<sup>1</sup> Der Staatsrat setzt eine Kommission ein, die für die Bedarfsplanung der sozialpädagogischen Institutionen zuständig ist und der Vertreterinnen und Vertreter der betroffenen Institutionen, der Gerichtsbehörden, der öffentlichen Spitäler und der kantonalen Verwaltung angehören.
+
+# 3 Professionelle Pflegefamilien
+
+###### Art. 25 Begriffsbestimmung
+
+<sup>1</sup> Als professionelle Pflegefamilien gelten Familien:
+
+- a) die Minderjährige oder junge Erwachsene bis zum Alter von 25 Jahren, die aufgrund einer Schutzmassnahme eine Unterbringung ausserhalb des Familienumfelds brauchen, aufnehmen und
+- b) in denen eine Person des betreuenden Elternpaars über eine Ausbildung im sozialpädagogischen Bereich oder über eine gleichwertige Berufsausbildung verfügt.
+
+<sup>2</sup> Eine professionelle Pflegefamilie kann nicht mehr als fünf Minderjährige oder junge Erwachsene aufnehmen.
+
+###### Art. 26 Anerkennung
+
+<sup>1</sup> Die Direktion kann professionelle Pflegefamilien anerkennen, die:
+
+- a) den Anforderungen nach den Artikeln 5 Abs. 2 Bst. a–c und 6 Abs. 2 Bst. a und b entsprechen und
+- b) der geltenden Bedarfsplanung für die sozialpädagogischen Institutionen entsprechen.
+
+###### Art. 27 Sinngemässe Anwendung der Vorschriften über die sonder- und sozialpädagogischen Institutionen
+
+<sup>1</sup> Die Vorschriften über die Subventionierung der sonder- und sozialpädagogischen Institutionen (Art. 7 Abs. 1, 4 und 5), über die Beteiligung der Leistungsempfängerinnen und –empfänger (Art. 8) und über die Aufteilung der Beitragsleistung zwischen Staat und Gemeinden (Art. 9) gelten sinngemäss für die anerkannten professionellen Pflegefamilien.
+
+# 4 Aufsicht
+
+###### Art. 28
+
+<sup>1</sup> Die Direktion übt die Aufsicht über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien aus; ausgenommen sind die Sonderschulen für Minderjährige.
+
+<sup>2</sup> Die für das Erziehungswesen zuständige Direktion[^3] übt die Aufsicht über die Sonderschulen für Minderjährige aus.
+
+# 5 Schlussbestimmungen
+
+###### Art. 29 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 20. Mai 1986 für Hilfe an Sonderheime für Behinderte oder Schwererziehbare (SGF 834.1.2) wird aufgehoben.
+
+###### Art. 30 Inkrafttreten und Referendum
+
+<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes[^4].
+
+<sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
+
+2017_099
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 20.05.1986 | Erlass | Grunderlass | 01.01.1988 | BL/AGS 1986 f 161 / d 163 |
-| 25.09.1991 | Art. 13 | geändert | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
-| 22.09.1994 | Art. 13 | geändert | 01.09.1995 | BL/AGS 1994 f 454 / d 458 |
-| 16.11.1999 | Art. 10 | geändert | 01.01.2001 | BL/AGS 1999 f 430 / d 439 |
-| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 12 | geändert | 01.01.2003 | 2002_120 |
-| 04.05.2004 | Art. 1 | geändert | 01.07.2004 | 2004_050 |
-| 12.10.2004 | Art. 9 | geändert | 01.01.2005 | 2004_120 |
-| 11.10.2005 | Art. 5 | geändert | 01.01.2006 | 2005_103 |
-| 11.10.2005 | Art. 8 | geändert | 01.01.2006 | 2005_103 |
-| 16.11.2009 | Art. 9 | geändert | 01.01.2011 | 2009_123 |
+| 16.11.2017 | Erlass | Grunderlass | 01.01.2019 | 2017_099 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 20.05.1986 | 01.01.1988 | BL/AGS 1986 f 161 / d 163 |
-| Art. 1 | geändert | 04.05.2004 | 01.07.2004 | 2004_050 |
-| Art. 5 | geändert | 11.10.2005 | 01.01.2006 | 2005_103 |
-| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 8 | geändert | 11.10.2005 | 01.01.2006 | 2005_103 |
-| Art. 9 | geändert | 12.10.2004 | 01.01.2005 | 2004_120 |
-| Art. 9 | geändert | 16.11.2009 | 01.01.2011 | 2009_123 |
-| Art. 10 | geändert | 16.11.1999 | 01.01.2001 | BL/AGS 1999 f 430 / d 439 |
-| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 12 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 13 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
-| Art. 13 | geändert | 22.09.1994 | 01.09.1995 | BL/AGS 1994 f 454 / d 458 |
+| Erlass | Grunderlass | 16.11.2017 | 01.01.2019 | 2017_099 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
-[^2]: Heute: Direktion für Erziehung, Kultur und Sport.
-[^3]: Datum des Inkrafttretens: 1. Januar 1988 (StRB 02.09.1986).
+[^2]: Heute: Sozialvorsorgeamt.
+[^3]: Direktion für Erziehung, Kultur und Sport.
+[^4]: Datum des Inkrafttretens: 1. Januar 2019 (StRB 09.01.2018).
