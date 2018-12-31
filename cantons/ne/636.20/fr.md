@@ -1,174 +1,207 @@
 ---
 jurisdiction: "NE"
 number: "636.20"
-title: "Loi sur la taxe et la police des chiens"
+title: "Loi sur les chiens"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60272/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/182389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11404"
 format: "pdf"
 ---
 
 636.20
-11
-février
-1997
+3
+septembre
+2019
 
 Loi
-sur la taxe et la police des chiens (LTPC)1)
+sur les chiens (LChiens)
 
-Etat au
-er
-1 janvier 2011
+État au
+1er janvier 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 14 août 1996,
-décrète:
+sur la proposition du Conseil d'État, du 6 mars 2019,
+décrète :
 
 CHAPITRE PREMIER
-Taxe
-Principe
+Dispositions générales
+Objet
 
-Article premier2) 1Pour chaque chien détenu sur leur territoire, les
-communes perçoivent auprès du détenteur de l'animal une taxe annuelle dont
-le montant ne peut excéder 120 francs, y compris la part de la taxe due à l'Etat
-ainsi que les frais d'enregistrement et de marque au collier.
-2
+Article premier La présente loi a pour but de :
+a) réglementer la perception de la taxe des chiens et sa répartition ;
+b) pourvoir à l'application des dispositions
+d'identification et d'enregistrement des chiens ;
 
-Les communes tiennent un registre des chiens et rétrocèdent à l'Etat
-annuellement 30 francs par chien.
-3
+fédérales
 
-Sur les 30 francs rétrocédés à l'Etat, 5 francs sont affectés au
-subventionnement, aux conditions arrêtées par le Conseil d'Etat, des
-institutions mettant des refuges pour chiens à disposition du public et des
-organes communaux et cantonaux.
-Exonération du
-paiement de la
-taxe
+en
 
-Art. 23)
+matière
+
+c) protéger les personnes et les animaux des agressions canines par des
+mesures préventives et répressives ;
+d) définir les autres mesures de police.
+Organisation
+
+Art. 2
 
 1
 
-Sont exonérés de toute taxe:
+Le Conseil d'État arrête les dispositions d'exécution.
 
-a) les chiens détenus sur le territoire communal depuis moins de trois mois;
-b) les chiens âgés de moins de six mois;
-c) les chiens utilisés par des infirmes;
-d) les chiens de police dont le détenteur est un membre de la police
-neuchâteloise;
-e) les chiens reconnus aptes au service militaire par le Département militaire
-fédéral;
-f) les chiens de catastrophe reconnus.
 2
 
-Les communes peuvent soumettre à une taxe réduite ou forfaitaire ou
-exonérer les catégories de chiens suivantes:
-a) les chiens de garde des habitations isolées;
-b) les chiens dont le détenteur est une personne qui s'occupe à titre
-professionnel de la garde, de l'élevage ou du commerce de chiens.
-
-1)
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-o
-FO 1997 N 15
-2)
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
-3)
-er
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-
-1
-
-636.20
+Le service placé sous la responsabilité du vétérinaire cantonal ou de la
+vétérinaire cantonale (ci-après : le service) est chargé de l'exécution des
+tâches découlant de la législation en matière de chiens.
 3
 
-Pour les chiens mentionnés au deuxième alinéa, le montant annuel défini à
-l'article premier, alinéa 2, reste dû à l'Etat.
-Calcul de la taxe
-
-Art. 3 1La taxe est annuelle et indivisible; elle est calculée sur la base de la
-situation existant au moment où les conditions d'assujettissement sont
-remplies.
-2
-
-La taxe est toutefois réduite de moitié lorsque:
-
-1. le chien a péri ou a été abattu au cours du premier semestre;
-2. les conditions d'assujettissement sont réalisées au cours du second
-semestre.
-3
-
-En cas de transfert d'un chien du territoire d'une commune à une autre, la
-seconde commune ne peut percevoir la taxe pour l'année en cours que si
-l'animal a été exonéré dans la première commune en vertu d'une des causes
-prévues à l'article 2 et que cette cause d'exonération a cessé ou n'est pas
-reconnue par la seconde commune.
-Conséquences du
-non-paiement de
-la taxe
-
-Art. 4 1Si la taxe n'est pas payée dans le délai imparti par la commune, le
-chien peut, après avertissement écrit adressé au détenteur, être saisi par la
-commune, qui statue sur son sort et peut le confier à la SPA ou le faire abattre
-si nécessaire.
-2
-
-L'animal ou son prix de vente n'est restitué au détenteur que moyennant
-paiement des frais et de la taxe ou de l'amende éventuelle.
+Les communes accomplissent les tâches confiées par la présente loi.
 
 CHAPITRE 2
-Identification
-Identification
+Taxes
+Assujettissement
+1. principe
 
-Art. 5 1Tout chien âgé de plus de cinq mois et détenu sur le territoire
-cantonal depuis plus de trois mois doit être muni d'une marque d'identification
-indélébile autorisée par le Conseil d'Etat.
+Art. 3 1Pour chaque chien détenu sur leur territoire, les communes
+perçoivent auprès du détenteur ou de la détentrice de l'animal une taxe
+annuelle dont le montant ne peut excéder 120 francs, y compris la part de
+la taxe due à l’État, conformément à l’article 7.
 2
 
-Les frais relatifs aux marques d'identification sont à la charge du détenteur de
-l'animal.
-3
+Le Conseil d’État peut adapter le montant maximal de la taxe en fonction
+de l’évolution de l’indice suisse des prix à la consommation.
+2. exonération
 
-Les communes sont autorisées à exiger que les chiens portent un collier muni
-d'une médaille de contrôle délivrée par elles-mêmes ou, à défaut, d'une plaque
-indiquant le nom et le domicile du détenteur.
-4
+Art. 4
 
-Tout chien dont le détenteur ne respecte pas les dispositions du présent
-article est saisi et mis en fourrière. Il est traité conformément à l'article 4 si son
-détenteur ne le réclame pas dans les trois jours.
-Registre des
-chiens
+1
 
-Art. 6 1Quiconque munit les chiens d'une marque d'identification indélébile au
-sens de l'article 5 de la présente loi doit communiquer les numéros
-d'identification au service vétérinaire cantonal au moyen des formules prévues
-à cet effet et selon les directives émises par ce service.
-2
+Sont exonérés de toute taxe :
 
-Le numéro d'identification sera porté sur le carnet de vaccination du chien.
+a) les chiens âgés de moins de trois mois ;
+b) les chiens d’assistance ou d’alerte pour personnes en situation de handicap
+ou atteintes de maladies chroniques ;
+FO 2019 No 38
 
-3
-
-Le service vétérinaire tient un registre des numéros d'identification et
-communique chaque année aux communes la liste des chiens détenus sur
-leur territoire.
-
-2
+1
 
 636.20
-CHAPITRE 3
-Mesures de police
-Obligations du
-détenteur
-a) errance
+c) les chiens de police dont le détenteur ou la détentrice est membre d’un
+corps de police reconnu ;
+d) les chiens reconnus aptes au service militaire par la Confédération ;
+e) les chiens en fonction dans le programme cantonal de prévention des
+accidents par morsure de chien ;
+f) les chiens détenus dans un refuge pour chiens ;
+g) les chiens de travail des garde-frontières ;
+h) les chiens de protection des troupeaux subventionnés par la Confédération ;
+i) les chiens de catastrophe reconnus ;
+j) les chiens utilisés à des fins thérapeutiques par des zoothérapeutes
+certifiés.
+2
 
-Art. 7
+Les communes peuvent soumettre à une taxe communale réduite ou
+forfaitaire ou exonérer de cette taxe les chiens de garde des habitations
+isolées.
+Calcul
+
+Art. 5
+
+1
+
+La taxe est annuelle et indivisible.
+
+2
+
+La taxe est toutefois réduite de moitié lorsque le chien est mort au cours du
+premier semestre.
+3
+
+Aucune taxe n’est due si les conditions d’assujettissement sont réalisées au
+cours du second semestre.
+4
+
+En cas de transfert d'un chien du territoire d'une commune à une autre,
+la seconde commune ne peut percevoir la taxe pour l'année en cours,
+que si l'animal a été exonéré dans la première commune en vertu d'une
+des causes prévues à l'article 4 et que cette cause d'exonération a cessé
+ou n'est pas reconnue par la seconde commune.
+Affectation
+1. communes
+
+Art. 6 Le revenu de la taxe revient aux communes, sous réserve de l’article 7.
+
+2. État
+
+Art. 7 1Un montant de 30 francs par chien inscrit à la banque de
+données centrale mentionnée à l'article 11, à l'exception des chiens exonérés
+en vertu de l'article 4, alinéa 1, est dû annuellement à l'État. Lorsqu'il
+adapte le montant maximal de la taxe conformément à l’article 3, alinéa 2, le
+Conseil d’État adapte le montant dû à l’État en fonction de l’évolution de
+l’indice suisse des prix à la consommation.
+2
+
+Le service facture aux communes une fois l’an la part de la taxe due à l’État
+en prenant en compte le nombre de chiens enregistrés dans la banque de
+données centrale mentionnée à l’article 11, arrêté au 1er juillet de l’année de
+facturation.
+3
+
+Des 30 francs dus à l'État, 5 francs par chien sont affectés au
+subventionnement, sous forme d'indemnités et aux conditions arrêtées par
+le Conseil d'État, des institutions mettant des refuges pour chiens à
+disposition du public et des organes communaux et cantonaux.
+Sanction
+administrative
+
+2
+
+Art. 8 1Le détenteur ou la détentrice qui ne paie pas la taxe annuelle
+devra s'acquitter d'une amende administrative pouvant atteindre le double
+de la taxe éludée.
+
+636.20
+2
+
+Les communes sont compétentes pour prononcer la sanction.
+
+CHAPITRE 3
+Identification et enregistrement
+Frais
+
+Art. 9 Les frais relatifs à l'identification et à l'enregistrement des chiens
+au sens de la législation fédérale sur les épizooties sont à la charge du
+détenteur de l'animal.
+
+Non-respect de la
+législation sur les
+épizooties
+
+Art. 10 Tout chien dont le détenteur ne respecte pas les dispositions de
+la législation fédérale sur les épizooties peut être saisi et mis en refuge aux
+frais du détenteur ou de la détentrice.
+
+Registre
+
+Art. 11 1Le service peut déléguer à une institution externe la gestion de la
+banque de données centrale des chiens au sens de l’article 30 de la loi
+fédérale sur les épizooties, du 1er juillet 19661).
+Il permet aux communes d’accéder à la banque de données centrale.
+
+2
+3
+
+Les communes tiennent à jour les données de la banque de données
+centrale pour les chiens détenus sur leur territoire. Sont réservées les
+obligations des détenteurs de chiens et des vétérinaires découlant de la
+législation fédérale sur les épizooties.
+
+CHAPITRE 4
+Mesures relatives à la détention de chiens
+Errance
+
+Art. 12
 
 1
 
@@ -176,129 +209,153 @@ Il est interdit de laisser errer un chien.
 
 2
 
-Tout détenteur d'un chien doit être en mesure de le maîtriser à tout moment
-par la voix ou le geste. A défaut, le chien doit être tenu en laisse.
+Tout détenteur ou toute détentrice d'un chien doit être en mesure de le
+maîtriser à tout moment par la voix ou le geste. À défaut, le chien doit être
+tenu en laisse.
 3
 
-Tout chien errant est saisi et mis en fourrière; il peut être abattu
+Tout chien errant est saisi et placé en refuge ; il peut être abattu
 immédiatement si la saisie présente un sérieux danger.
-b) chiens
-hargneux
-
-Art. 8 Les chiens hargneux doivent être tenus en laisse ou munis d'une
-muselière.
-
-c) rut
-
-Art. 9 Pendant le temps du rut, les chiennes doivent être enfermées ou
-tenues en laisse.
-
-d) aboiements
-
-Art. 10 Lorsque les aboiements d'un chien incommodent les voisins, son
-détenteur est invité à prendre les mesures nécessaires pour les faire cesser.
-
-e) souillures
-
-Art. 11 1Tout détenteur d'un chien veillera à ce que celui-ci ne souille pas le
-domaine public.
-2
-
-A défaut, il prendra toutes les mesures utiles pour rendre l'endroit propre.
-
-Violation des
-obligations
-
-Art. 12 1Les chiens pour lesquels les détenteurs n'ont pas respecté les
-dispositions des articles 7 à 10 de la présente loi sont saisis et mis en
-fourrière. L'article 4 est applicable par analogie.
-2
-
-Le Conseil d'Etat arrête les dispositions nécessaires à l'application des
-mesures de police.
-Mesures en cas
-d'agression
-
-Art. 12a4) 1L’autorité communale, la police neuchâteloise et le service
-vétérinaire peuvent intervenir immédiatement en cas d’agression d’un chien
-sur une personne. Ils peuvent séquestrer l’animal préventivement et le placer
-en fourrière. Les intervenants s’informent mutuellement et immédiatement de
-leurs interventions respectives.
-2
-
-Compte tenu des circonstances de l'agression, le service vétérinaire peut
-également ordonner la mise à mort de l'animal.
-3
-
-Dans les cas graves, le service vétérinaire peut en outre interdire la détention
-de chiens aux personnes dont le ou les chiens ont fait l'objet d'au moins une
-des mesures mentionnées dans le présent article.
 4
 
-Les frais découlant des mesures susmentionnées sont à la charge du
-détenteur.
+Les coûts de capture, de transport et de pension du chien sont à la charge
+du détenteur ou de la détentrice de l’animal.
+Aboiements
 
-4)
+Art. 13 Lorsque les aboiements d'un chien incommodent le voisinage, son
+détenteur ou sa détentrice doit prendre les mesures nécessaires pour les
+faire cesser.
 
-er
+Souillures
 
-Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1 septembre
-er
-2001 et modifié par L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
+Art. 14 1Tout détenteur ou toute détentrice d'un chien veille à ce que
+celui-ci ne souille pas le domaine public, ainsi que les prés et les pâturages.
+2
+
+À défaut, il prend toutes les mesures utiles pour rendre l'endroit propre.
+
+3
+
+Les communes mettent à la disposition des détenteurs et des détentrices
+de chiens les moyens nécessaires au ramassage des déjections de leurs
+animaux.
+
+1)
+
+RS 916.401
 
 3
 
 636.20
-Annonce de
-morsures
+Espaces
 
-5)
-
-1
-
-Art. 12b
-Les médecins constatant une blessure due à une morsure de
-chien dans le cadre de leur activité professionnelle sont tenus de l'annoncer au
-moyen du formulaire officiel et sans délai au service vétérinaire.
-2
-
-Après examen des annonces, le service vétérinaire peut prendre des
-mesures à l'encontre du détenteur et du chien concernés, des éventuels
-détenteurs précédents et de l'éleveur du chien. En cas d'agression, il procède
-conformément à l'article 12a.
-
-CHAPITRE 4
-Voies de droit
-6)
-
-Dispositions
-pénales
-
-Art. 13 Toute infraction à la présente loi et aux dispositions d'exécution
-édictées par le Conseil d'Etat est passible de l'amende.
-
-Recours
-
-Art. 147) 1Les décisions des communes et des services cantonaux chargés
-de l'application de la présente loi peuvent faire l'objet d'un recours auprès du
-département désigné par le Conseil d'Etat, puis au Tribunal cantonal.
-2
-
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-8)
-administratives (LPJA), du 27 juin 1979 .
+Art. 15 1Les communes veillent à ce que soient disponibles des espaces
+permettant aux chiens de s'ébattre librement conformément à la législation
+sur la protection des animaux.
 
 CHAPITRE 5
+Sécurité
+Intervention en cas Art. 16 1L'autorité communale, la police neuchâteloise et le service
+d’agression ou
+peuvent intervenir immédiatement en cas d'agression d'un chien sur une
+d’annonce
+
+personne ou un animal. Ils peuvent séquestrer l'animal et le placer en
+refuge. Les intervenants s'informent mutuellement et immédiatement de leurs
+interventions respectives.
+2
+
+Le vétérinaire cantonal ou la vétérinaire cantonale peut requérir l'aide de
+la police neuchâteloise.
+3
+
+Le service procède à l'examen des annonces de morsures sur une
+personne ou sur un animal ou des annonces de chiens agressifs.
+Mesures
+
+Art. 17 1Compte tenu des circonstances, le service peut prendre toute
+mesure propre à assurer la sécurité publique à l'encontre du chien concerné,
+de son détenteur ou sa détentrice, des éventuels détenteurs ou détentrices
+précédents et de l'éleveur ou de l’éleveuse du chien.
+2
+
+Le service peut notamment ordonner la tenue en laisse, le port de la
+muselière, la saisie, la confiscation ou l'euthanasie de l'animal ou soumettre
+à autorisation tout changement de détenteur ou de détentrice. Il peut
+également ordonner des aménagements et des constructions visant à
+cloisonner l'animal. Il peut désigner la ou les personnes qui peuvent
+emmener le chien hors du lieu de détention.
+3
+
+Le service peut ordonner une expertise comportementale afin d'évaluer la
+dangerosité de l'animal, notamment lorsque des doutes sur les circonstances
+de l'incident persistent.
+4
+
+Dans les cas graves ou de récidive ou lorsque le détenteur ou la
+détentrice est manifestement incompétent, le service peut en outre interdire
+la détention de chiens aux personnes dont le ou les chiens ont fait l'objet
+d'une ou plusieurs mesures au sens de l'alinéa 2 ou dont le ou les chiens
+ont compromis la sécurité publique sans qu'il ait été possible ou
+nécessaire de prononcer une mesure.
+5
+
+Les frais découlant des mesures susmentionnées sont à la charge du
+détenteur ou de la détentrice ou de l'éleveur ou de l’éleveuse.
+Obligation
+d’annonce
+
+Art. 18 Outre les personnes tenues à annonce en vertu de la législation
+fédérale sur la protection des animaux, le ministère public et la police
+neuchâteloise sont tenus d'annoncer au service les accidents causés par
+un chien qui a gravement blessé un être humain ou un animal et les
+chiens qui présentent un comportement d'agression supérieur à la norme.
+
+Prévention
+
+Art. 19 1Le service est chargé de fournir des informations au sujet du
+comportement à adopter à l'égard des chiens, notamment des chiens
+agressifs, aux détenteurs et aux détentrices de chiens, aux écoles, aux
+
+4
+
+636.20
+communes, à la police ainsi qu'à toute personne souhaitant obtenir de telles
+informations.
+2
+
+Les nouveaux propriétaires de chiens doivent suivre un cours obligatoire. Le
+Conseil d’État en fixe les modalités.
+
+CHAPITRE 6
+Disposition pénale et voies de droit
+Disposition pénale
+
+Art. 20 Toute infraction à la présente loi et aux dispositions d'exécution
+édictées par le Conseil d'État est passible d'une amende.
+
+Voies de droit
+
+Art. 21 1Les décisions des communes et du service peuvent faire l'objet
+d'un recours auprès du département désigné par le Conseil d'État, puis au
+Tribunal cantonal.
+2
+
+La procédure de recours est régie par la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19792).
+
+CHAPITRE 7
 Dispositions finales
-Abrogation du
-droit antérieur
+Abrogation
 
-Art. 15 La loi sur la taxe et la police des chiens, du 3 février 19599), est
-abrogée.
+Art. 22 La loi sur la taxe et la police des chiens (LTPC), du 11 février
+19973), est abrogée.
 
-Promulgation
+Référendum,
+promulgation et
+exécution
 
-Art. 16
+Art. 23
 
 1
 
@@ -306,29 +363,20 @@ La présente loi est soumise au référendum facultatif.
 
 2
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+Le Conseil d'État pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 3
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 29 octobre 1997.
-L'entrée en vigueur est fixée le 1er janvier 1998.
+Loi promulguée par le Conseil d'État le 20 novembre 2019.
+L’entrée en vigueur est fixée avec effet au 1er janvier 2020, à l’exception de
+l’article 19, alinéa 2, qui entrera en vigueur au 1er janvier 2021.
 
-5)
-6)
-7)
-8)
-9)
+2)
+3)
 
-4
-
-er
-
-Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1 septembre
-2001
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
-RLN II 754
+FO 1997 N° 15
+
+5
