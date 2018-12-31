@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.113"
 title: "Verordnung über die Vergütung von Dienstleistungen im Steuerverfahren"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/109753/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/109756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20582"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Vergütung von Dienstleistungen im Steuerverfahren (DStV)
-vom 28.10.2009 (Stand 01.07.2011)
+vom 28.10.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 150 Absatz 3 des Steuergesetzes vom 21. Mai 2000 (StG 1)),
@@ -86,7 +86,7 @@ Art. 5
 Bezug
 1
 Die Gemeinden Bern, Biel und Thun erhalten für den Steuerbezug vom
-Kanton pro steuerpflichtige juristische oder natürliche Person 28 Franken.
+Kanton pro steuerpflichtige juristische oder natürliche Person 13.50 Franken. *
 Art. 6
 Erlass
 1
@@ -99,22 +99,17 @@ Registerführung
 1
 Jede Gemeinde erhält für die Registerführung vom Kanton pro quellenbesteuerte Person, welche in der Vergütungsperiode in ihrer Gemeinde steuerpflichtig
 gewesen ist, 3 Franken.
-Art. 8
-Betreuung des Schuldners der steuerbaren Leistung
-1
-Die Gemeinden Bern, Biel und Thun erhalten vom Kanton pro Schuldner der
-steuerbaren Leistung, welcher durch die Gemeinde betreut wird, 5 Franken.
+Art. 8 *
+
+…
+
+Art. 9 *
+
+…
 
 3
 
 661.113
-
-Art. 9
-Abrechnungstätigkeit
-1
-Die Gemeinden Bern, Biel und Thun erhalten vom Kanton pro abgerechnete
-Position 6.25 Franken. Als Position gilt die Quellensteuerabrechnung einer
-quellenbesteuerten Person pro Monat.
 
 4 Vergütungen im amtlichen Bewertungsverfahren *
 Art. 10 *
@@ -163,20 +158,6 @@ Neubau
 
 3
 
-1)
-
-BSG 661.113
-
-661.113
-
-4
-
-Code
-
-Mutationsgrund
-
-Ansätze
-
 02
 
 Umbau
@@ -194,6 +175,20 @@ Anbau
 Anbau/Umbau
 
 3
+
+1)
+
+BSG 661.113
+
+661.113
+
+4
+
+Code
+
+Mutationsgrund
+
+Ansätze
 
 05
 
@@ -290,16 +285,6 @@ StG
 Vereinigung von Gebäudenum- 0
 mern
 
-5
-
-661.113
-
-Code
-
-Mutationsgrund
-
-Ansätze
-
 23
 
 Änderung des Art-Codes
@@ -317,6 +302,16 @@ Ansätze
 Neuaufnahme der Gebäudenummer
 
 0
+
+5
+
+661.113
+
+Code
+
+Mutationsgrund
+
+Ansätze
 
 26
 
@@ -405,16 +400,6 @@ Parzellierung
 
 1
 
-661.113
-
-6
-
-Code
-
-Mutationsgrund
-
-Ansätze
-
 42
 
 Löschen der Gebäudenummer
@@ -432,10 +417,22 @@ Löschen der Gebäudenummer
 Bewertungsänderung nach Art. 3
 58 Abs. 2 StG
 
+661.113
+
+6
+
+Code
+
+Mutationsgrund
+
+Ansätze
+
 45
 
 Handänderung interner Anteile
 (kein Einspracherecht)
+
+1
 
 46
 
@@ -497,6 +494,20 @@ nachbewertet
 
 1
 
+61 *
+
+Allgemeine Neubewertung
+noch ausstehend
+
+0
+
+66 *
+
+Allgemeine Neubewertung
+2020
+
+0
+
 70
 
 Hauptrevision
@@ -508,11 +519,15 @@ Hauptrevision
 Gemeindefusion (kein Einspra- 0
 cherecht)
 
+72 *
+
+Generelle Mietwertanpassung
+
+0
+
 76
 
 Grundstück-Neuzugang
-
-1
 
 3
 
@@ -618,15 +633,25 @@ Erfassen/Löschen Code vermietet
 
 0
 
+T1 Übergangsbestimmung der Änderung vom 19.09.2018 *
+Art. T1-1 *
+1
+Artikel 5 Absatz 1 ist ab dem 1. Januar 2020 anwendbar.
+2
+
+Die Artikel 8 und 9 sind bis am 31. Dezember 2019 anwendbar.
+
+661.113
 Bern, 28. Oktober 2009
 
+8
 Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
 
-661.113
+9
 
-8
+661.113
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -636,6 +661,10 @@ Beschluss
 06.04.2011
 06.04.2011
 06.04.2011
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 
 Inkrafttreten
 01.01.2010
@@ -644,6 +673,24 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+19.09.2018
+
+01.01.2019
+
+19.09.2018
+
+01.01.2019
+
+19.09.2018
+19.09.2018
+
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -652,6 +699,17 @@ Titel 4
 Art. 10
 Titel 4a
 Art. 10a
+Art. 5 Abs. 1
+Art. 8
+Art. 9
+Art. A1-1 Abs. 1,
+Tabelle, "61"
+Art. A1-1 Abs. 1,
+Tabelle, "66"
+Art. A1-1 Abs. 1,
+Tabelle, "72"
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -659,6 +717,10 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 
 BAG-Fundstelle
@@ -668,48 +730,121 @@ BAG-Fundstelle
 11-38
 11-38
 11-38
+18-068
+18-068
+18-068
+18-068
 
-9
+eingefügt
+
+18-068
+
+eingefügt
+
+18-068
+
+eingefügt
+eingefügt
+
+18-068
+18-068
 
 661.113
+
+10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 1 Abs. 4
+Art. 5 Abs. 1
+Art. 8
+Art. 9
 Titel 4
 Art. 10
 Titel 4a
 Art. 10a
+Art. A1-1 Abs. 1,
+Tabelle, "61"
+Art. A1-1 Abs. 1,
+Tabelle, "66"
+Art. A1-1 Abs. 1,
+Tabelle, "72"
+Titel T1
+Art. T1-1
 
 Beschluss
 28.10.2009
 22.12.2010
+19.09.2018
+19.09.2018
+19.09.2018
 06.04.2011
 06.04.2011
 06.04.2011
 06.04.2011
+19.09.2018
 
 Inkrafttreten
 01.01.2010
 01.01.2010
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2019
 
 Änderung
 Erstfassung
 geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
 09-132
 11-9
+18-068
+18-068
+18-068
 11-38
 11-38
 11-38
 11-38
+18-068
+
+19.09.2018
+
+01.01.2019
+
+eingefügt
+
+18-068
+
+19.09.2018
+
+01.01.2019
+
+eingefügt
+
+18-068
+
+19.09.2018
+19.09.2018
+
+01.01.2019
+01.01.2019
+
+eingefügt
+eingefügt
+
+18-068
+18-068
