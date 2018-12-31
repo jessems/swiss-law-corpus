@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/56520/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/56523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les émoluments perçus par le service cantonal
 des automobiles et de la navigation
 
 Etat au
-er
-1 janvier 2018
+1er janvier 2019
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
@@ -49,8 +48,8 @@ Etude de la demande
 30.- toutes catégories ..........................................................................
 Examen théorique de base des catégories,
 sous-catégories et catégories spéciales
-- A-A1-B-B1-F-G ................................................................
-40.Etablissement du permis d'élève, duplicata, changement
+- A-A1-B-B1-F-G-M ............................................................
+35.Etablissement du permis d'élève, duplicata, changement
 de nom
 40.- toutes catégories .............................................................
 Examen théorique complémentaire
@@ -60,7 +59,7 @@ Examen théorique complémentaire
 120.- M .....................................................................................
 70.Examen pratique, catégories
 -A
-100.-
+90.-
 
 1.2.
 
@@ -71,31 +70,17 @@ Examen théorique complémentaire
 
 1.6.
 
-o
-
-FO 2010 N 26
-1)
-er
-RS 741.01 ; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier 2018
-2)
-er
-RS 747.201; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier
+FO 2010 No 26
+1) RS 741.01 ; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier 2018
+2) RS 747.201; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier
 2018
-3)
-er
-RSN 766.10; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier
+3) RSN 766.10; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier
 2018
-4)
-er
-RSN 761.400; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 janvier
+4) RSN 761.400; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier
 2018
-5)
-er
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015, A du
-er
-16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016 et A du 4 octobre 2017
-er
-(FO 2017 N° 40) avec effet au 1 janvier 2018
+5) Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016, A du 4
+octobre 2017 (FO 2017 N° 40) avec effet au 1er janvier 2018 et A du 12 décembre 2018 (FO
+2018 N° 50) avec effet au 1er janvier 2019
 
 1
 
@@ -106,29 +91,34 @@ er
 
 Dispositions concernant les conducteurs
 
-2.1.
+2.1
 
 Permis de conduire (PCC) format carte de crédit:
 
-80.120.180.240.240.-
+2.2.
+2.3.
+
+90.120.180.240.-
 
 - Établissement, ajout, suppression de catégorie ...............
 
 55.-
 
-- Duplicata, changement de nom, ajout-suppression
-de code ou de date d'échéance .......................................
+- Duplicata, changement de nom ou de date d'échéance ...
 
-45.-
+40.-
+
+- Ajout-suppression de code ..............................................
+
+20.-
 
 Echange d'un permis de conduire étranger contre un
 permis de conduire suisse, sans examen ..........................
-
-120.-
-
 Adjonction de catégorie(s) supplémentaire(s) sur un
 permis de conduire au vu d'un permis étranger ou
 militaire ..............................................................................
+
+110.-
 
 55.-
 
@@ -136,13 +126,13 @@ militaire ......................................................................
 
 Permis de conduire international valable 3 ans ..................
 
-45.-
+40.-
 
 2.5.
 
 Autorisation de passer le permis dans un autre canton ......
 
-50.-
+25.-
 
 2.6.
 
@@ -164,10 +154,6 @@ Délivrance d'une carte de tachygraphe numérique (part
 cantonale facturée par l'Office fédéral des routes) .............
 
 30.-
-
-2.2.
-
-2.3.
 
 2.7.
 2.8.
@@ -231,16 +217,16 @@ cyclomoteurs
 - B-B1-BE-D1-F-G-TPP .....................................................
 - C-CE-C1-C1E-D1-D1E ....................................................
 - D-Trolleybus ....................................................................
-- D-Trolleybus ....................................................................
+- abrogé .............................................................................
 Les examens supplémentaires lors d’échec théorique ou
 pratique sont facturés selon ch. 1.2 à 1.6
 
-65.40.20.-
+65.-
 
 761.43
 
-plaques interchangeables, etc.........................................
-- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.4.2.
+plaques interchangeables, etc. ........................................
+40.- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.4.2.
 
 4.3.
 
@@ -268,20 +254,18 @@ Contrôle des véhicules
 Voitures automobiles légères d'un poids total qui
 n'excède pas 3500 kg ........................................................
 
-40.à 200.20.-
-
 70.-
-
-5.2.
 
 Voitures automobiles lourdes d'un poids total qui excède
 3500 kg ..............................................................................
+
+180.-
 
 5.3.
 
 Remorques de transport ou de travail jusqu'à 750 kg ........
 
-180.50.-
+50.-
 
 5.4.
 
@@ -316,6 +300,8 @@ agricoles)
 - jusqu'à 3500 kg ...............................................................
 - plus de 3500 kg ...............................................................
 
+5.2.
+
 5.9.
 
 Cyclomoteurs
@@ -347,7 +333,9 @@ techniques diverses et/ou de mutations.
 
 5.16.
 
-70.à 500.50.-
+20.-
+
+80.110.40.70.à 500.50.-
 
 d'adjonctions
 
@@ -355,7 +343,7 @@ Contrôle ou visa pour authentification de documents
 (divers rapports d'expertises, etc.) ....................................
 5.15.
 
-80.110.40.-
+40.à 200.-
 
 Attribution de plaques professionnelles
 - Nouveau dossier..............................................................
@@ -371,7 +359,18 @@ temps consacré, recherches effectuées et appareils
 utilisés (frais de déplacement non compris) par heure .......
 5.17.
 
-50.-à 300.-
+Dispense de présenter les véhicules neufs au contrôle:
+- enquête, formation et délivrance de la dispense ou
+modification ou mutation .................................................
+
+5.18
+
+Remorques dont la vitesse est égale ou inférieure à
+45 km/h:
+- jusqu'à 3500 kg...............................................................
+- plus de 3500 kg...............................................................
+
+70.90.-
 
 6.
 
@@ -400,14 +399,15 @@ Plaque pour cyclomoteur ...................................................
 
 Reprise des plaques
 - après dépôt temporaire....................................................
+- après dépôt temporaire, avec changement de véhicule ...
 
-30.-
+30.20.-
 
 6.5.
 
 Prolongation du stockage des plaques, par année.............
 
-30.-
+20.-
 
 6.6
 
@@ -476,9 +476,7 @@ conduite pour bateaux
 
 4
 
-Dispense de présenter les véhicules neufs au contrôle:
-- enquête, formation et délivrance de la dispense ou
-modification ou mutation .................................................
+50.-à 300.-
 
 8.
 
@@ -488,25 +486,25 @@ conduire les bateaux et les examens
 8.1.
 
 Etude de la demande
-- toutes catégories .............................................................
 
 30.-
 
+761.43
+- toutes catégories .............................................................
 8.2.
 
-Examen théorie, toutes catégories .....................................
+Examen théorique navigation, toutes catégories ................
 
-50.-
+40.-
 
 8.3.
 
 Examen pratique, catégories
 - A et D ..............................................................................
-
-120.-
-
-761.43
 - B, C et E ..........................................................................
+
+120.240.-
+
 8.4.
 
 Les examens supplémentaires lors d’échec théorique ou
@@ -527,8 +525,6 @@ Etablissement d'un permis de navigation
 - duplicata, changement de nom ou raison sociale,
 changement de moteur, changement de lieu de
 stationnement, etc. sans inspection ................................
-
-240.-
 
 60.-
 
@@ -561,13 +557,16 @@ d'admission
 
 ou
 
-9.5
-
 Bateaux de sport et de plaisance
 L’émolument du contrôle est calculé selon deux critères:
+- part fixe pour la gestion administrative du contrôle et le
+déplacement de l’inspecteur ..............................................
 - part variable facturée selon temps du contrôle par heure
 - part fixe pour la gestion administrative du contrôle et le
-déplacement de l’inspecteur............................................
+déplacement de l’inspecteur..................................................
+
+9.5
+
 Supprimé ...........................................................................
 
 9.6.
@@ -586,7 +585,7 @@ construction particulière
 Selon temps consacré et appareils utilisés. Frais de
 déplacement en sus ...........................................................
 
-15.-
+180.15.-
 
 100.- à
 1.000.-
@@ -616,13 +615,19 @@ détenteur .....................................................................
 100.-
 
 Autorisation pour bateau ayant son port d'attache à
-l'étranger (assurance non comprise) ..................................
 
 70.-
 
 9.12.
 
 9.13.
+
+180.-
+
+5
+
+761.43
+l'étranger (assurance non comprise) ..................................
 10
 
 Dispositions concernant le louage de bateaux et les
@@ -637,11 +642,6 @@ Autorisation d'exploiter une entreprise de louage ...............
 Contrôle périodique des bateaux de location, par bateau ..
 minimum ............................................................................
 
-180.-
-
-300.30.60.5
-
-761.43
 11.
 
 Dispositions concernant les mesures administratives
@@ -667,7 +667,9 @@ conduire ou d’interdiction provisoire de conduire.............
 d’élève ............................................................................
 - Prolongation d’un délai d’attente ......................................
 
-200.150.200.150.50.200.150.-
+30.60.-
+
+120.200.150.200.150.50.200.150.-
 
 - Supplément pour l’obtention de la sentence pénale .........
 
@@ -695,7 +697,7 @@ de faux renseignements ..................................................
 
 6
 
-120.-
+300.-
 
 11.2.
 
@@ -726,8 +728,13 @@ Utilisation industrielle d'un véhicule agricole
 Véhicule dépourvu de plaques, mais couvert en
 assurance RC affecté au trafic interne d'une entreprise,
 ou véhicule sans plaques sur les chantiers (articles 32 et
-33 OAV)
 
+300.50.- à 300.-
+
+50.- à 300.-
+
+761.43
+33 OAV)
 12.4.
 
 Transfert ou emploi de véhicules spéciaux immatriculés
@@ -739,11 +746,6 @@ Transports spéciaux avec poids ou dimensions
 dépassant les limites légales sans excéder les normes
 fixées par l'article 79 OCR
 
-300.50.- à 300.-
-
-50.- à 300.-
-
-761.43
 12.6.
 
 Transports exceptionnels dont les poids et dimensions
@@ -881,8 +883,18 @@ compris, assurance non comprise)
 14.1.
 
 Pour véhicules automobiles légers et remorques
+7
+
+761.43
 qui peuvent y être attelés, permis à court terme
 compris
+
+14.2.
+
+14.3.
+
+15.
+
 24 h
 
 70.-
@@ -894,16 +906,6 @@ compris
 72 h
 
 110.-
-
-7
-
-761.43
-
-14.2.
-
-14.3.
-
-15.
 
 96 h
 
@@ -1006,19 +1008,18 @@ Ventes d'imprimés, publications officielles et fournitures .... selon tarif fix
 
 Contrôles médicaux subséquents, frais de rappel ..............
 
+par l'autorité
+compétente ou
+l'éditeur
+
 30.-
 
+761.43
 16.7.
 
 Carte de parcage pour personnes handicapées:
 - établissement, modification, prolongation........................
 - délivrance d'un duplicata………………..……...................
-
-40.20.-
-
-par l'autorité
-compétente ou
-l'éditeur
 
 16.8.
 
@@ -1029,9 +1030,6 @@ Carte de dispense du port de la ceinture de sécurité .........
 Certificat de capacité (carte 95) pour chauffeur
 professionnel .....................................................................
 
-40.35.-
-
-761.43
 16.10. Facturation – Frais de rappel .............................................
 16.11 Travaux de balisage des plans d'eau ou autres activités
 avec un bateau du SCAN
@@ -1040,10 +1038,16 @@ Facturation à l’heure selon les tarifs suivants :
 - bateau sans grue, par heure............................................
 - pilote, par heure ..............................................................
 - aide-pilote, par heure ......................................................
+16.12 Rappel de véhicules sur demande d’un constructeur ou
+d’un importateur:
+- par véhicule en circulation (l’émolument comprend le
+blocage des véhicules du même type qui sont horscirculation) .....................................................................
 
-20.- à 50.-
+40.20.40.35.20.- à 50.-
 
 70.40.180.100.-
+
+60.-
 
 Art. 26) 1La décision de séquestre des plaques, signes distinctifs, permis de
 circulation ou de navigation est assujettie à un émolument de 50 francs.
@@ -1057,10 +1061,10 @@ francs.
 L'émolument est dû dès que l'ordre de séquestre a été remis à la police,
 même s'il peut être révoqué avant son exécution, l'intéressé ayant entre-temps
 satisfait à ses obligations.
-4
-
 Lorsqu’un séquestre n’a pu être exécuté, l’annonce dans le système de
 recherche informatisé de police RIPOL est facturé 50 francs.
+4
+
 5
 
 La notification d'une décision de retrait du permis de conduire par la police est
@@ -1084,6 +1088,13 @@ compter du dépôt.
 procédé visant à éluder les principes de la mise aux enchères des
 plaques de contrôle dont les numéros ne sont pas utilisés (par exemple
 immatriculation fictive d'un véhicule avec un numéro particulier pour une très
+6)
+
+Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1er janvier 2012
+
+9
+
+761.43
 courte période avec dépôt subséquent) est nul. Après avertissement au
 détenteur recourant à un tel procédé, la plaque de contrôle est retirée et mise
 aux enchères.
@@ -1095,19 +1106,15 @@ réclamés d’avance, comptant ou contre remboursement.
 Art. 57) 1Le délai de paiement des factures est de 30 jours. Des frais sont
 prélevés pour les rappels. Les frais de poursuite sont à la charge de
 l’administré.
-6)
-
-er
-
-Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1 janvier 2012
-
-9
-
-761.43
 2
 
 Des frais de 10 francs à 30 francs sont facturés en cas de paiement
 échelonné.
+3
+
+Les frais de recherches facturés au service suite à un paiement comprenant
+des informations erronées ou insuffisantes peuvent être mis à la charge de
+l'administré.
 Art. 6 Les décisions fondées sur le présent arrêté sont assimilées à un
 jugement exécutoire conformément à l’article 80 de la loi fédérale sur la
 poursuite pour dettes et faillite.
@@ -1128,6 +1135,18 @@ de l'émolument y relatif.
 Art. 11 Une avance de frais est exigée des clients ayant des dettes vis-à-vis
 du SCAN.
 Art. 12 Sont abrogés:
+
+7)
+
+8)
+
+10
+
+Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 er janvier 2012 et A du
+12 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
+
+761.43
 - l'arrêté concernant les émoluments perçus par le service cantonal des
 automobiles et de la navigation, du 2 avril 20039);
 - toutes autres dispositions contraires.
@@ -1139,20 +1158,12 @@ septembre 2010.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-
-er
-
-Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 janvier 2012
-er
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
 9)
-FO 2003 N° 28
 10)
+
+FO 2003 N° 28
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-8)
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
-10
+11
