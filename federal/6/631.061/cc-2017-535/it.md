@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordinanza del 23 agosto 2017 sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)"
 short: "OTDD"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sul trattamento dei dati personali nell’Amministrazione
 federale delle dogane
 (Ordinanza sul trattamento dei dati nell’AFD, OTDD)
-del 23 agosto 2017 (Stato 1° gennaio 2018)
+del 23 agosto 2017 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 110 capoverso 3 e 112 capoverso 5 della legge
@@ -3576,7 +3576,7 @@ RS 814.018
 
 Ordinamento generale delle dogane
 
-Allegato 67
+Allegato 6727
 
 Sistema d’informazione relativo alla tassa sul traffico pesante
 commisurata alle prestazioni e alla tassa forfettaria sul traffico
@@ -3610,7 +3610,7 @@ la gestione degli apparecchi di rilevazione TTPCP consegnati;
 1.6
 
 in caso di informazioni fornite ai sensi dell’articolo 36a dell’ordinanza del
-6 marzo 200027 sul traffico pesante (OTTP): la registrazione, la gestione e il
+6 marzo 200028 sul traffico pesante (OTTP): la registrazione, la gestione e il
 controllo dei dati personali delle persone solidalmente responsabili;
 
 1.7
@@ -3644,21 +3644,26 @@ sul traffico pesante;
 
 numeri degli apparecchi di rilevazione TTPCP;
 
-2.6
-
-imposizioni e fatture relative al veicolo;
-
 27
+
+28
 
 80
 
+Aggiornato dal n. II 6 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema
+d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019
+(RU 2018 4997).
 RS 641.811
 
 O sul trattamento dei dati nell’AFD
 
-2.7
-
 631.061
+
+2.6
+
+imposizioni e fatture relative al veicolo;
+
+2.7
 
 dati personali della parte contraente nel quadro di richieste relative alla
 responsabilità solidale ai sensi dell’articolo 36a OTTP.
@@ -3671,8 +3676,8 @@ La ripresa di dati dai sistemi d’informazione per le finanze e la contabilità
 
 3.2
 
-La ripresa dei dati necessari per la riscossione della TTPCP dal registro dei
-veicoli e dei detentori (MOFIS) è ammessa.
+La ripresa dei dati necessari per la riscossione della TTPCP dal sistema
+d’informazione sull’ammissione alla circolazione è ammessa.
 
 3.3
 

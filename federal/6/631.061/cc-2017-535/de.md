@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Verordnung vom 23. August 2017 über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (Datenbearbeitungsverordnung für das BAZG, DBZV)"
 short: "DBZV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Eidgenössischen Zollverwaltung
 631.061
 
 (Datenbearbeitungsverordnung für die EZV, DBZV)
-vom 23. August 2017 (Stand am 1. Januar 2018)
+vom 23. August 2017 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 110 Absatz 3 und 112 Absatz 5 des Zollgesetzes
@@ -3529,7 +3529,7 @@ SR 814.018
 
 Zollordnung im Allgemeinen
 
-Anhang 67
+Anhang 6727
 
 Informationssystem für die leistungsabhängige
 Schwerverkehrsabgabe und die pauschal erhobene
@@ -3558,7 +3558,7 @@ Verwaltung der abgegebenen LSVA-Erfassungsgeräte;
 
 1.6
 
-bei einer Auskunftserteilung nach Artikel 36a der Schwerverkehrsabgabeverordnung vom 6. März 200027 (SVAV): Registrierung, Verwaltung und
+bei einer Auskunftserteilung nach Artikel 36a der Schwerverkehrsabgabeverordnung vom 6. März 200028 (SVAV): Registrierung, Verwaltung und
 Kontrolle der Personalien der solidarisch haftbaren Personen;
 
 1.7
@@ -3598,9 +3598,11 @@ Personalien der Vertragspartei im Rahmen von Solidarhaftungsanfragen
 nach Artikel 36a SVAV.
 
 27
+28
 
 80
 
+Bereinigt gemäss Anhang 4 Ziff. II 6 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 SR 641.811
 
 Datenbearbeitungsverordnung für die EZV
@@ -3616,7 +3618,7 @@ Rechnungswesen (Anhang 5) ist zulässig.
 3.2
 
 Die Übernahme der für die Erhebung der LSVA erforderlichen Daten aus
-dem Fahrzeug- und Fahrzeughalterregister (MOFIS) ist zulässig.
+dem Informationssystem Verkehrszulassung ist zulässig.
 
 3.3
 
