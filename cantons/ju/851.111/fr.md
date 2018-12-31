@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.111"
 title: "Arrêté portant adaptation des limites de revenu et de fortune ainsi que du montant maximal des avances en matière d'avance et de versement provisionnel de contributions d'entretien"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/45270/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/45271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8436"
 format: "pdf"
 ---
@@ -48,12 +48,12 @@ c) dès le cinquième enfant, par enfant
  limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
 2 127 francs;
-3 203 francs5);
-840 francs5);
-560 francs5);
-280 francs5);
+3 215 francs5);
+847 francs5);
+565 francs5);
+282 francs5);
 744 francs;
-2 477 francs5);
+2 491 francs5);
 319 francs;
 31 898 francs;
 10 633 francs.
@@ -70,10 +70,10 @@ b) pour les deux premiers enfants, par enfant
 c) pour les troisième et quatrième enfants, par enfant
 d) dès le cinquième enfant, par enfant
 
-804 francs5);
-840 francs5);
-560 francs5);
-280 francs5).
+810 francs5);
+847 francs5);
+565 francs5);
+282 francs5).
 
 3 La part des montants n'entrant pas en compte pour l'adaptation en fonction
 
@@ -115,8 +115,9 @@ selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1 er jan
 Nouvelle teneur selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur depuis le
 1er janvier 2009. Nouvelle teneur selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur
 depuis le 1er janvier 2011. Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012,
-en vigueur depuis le 1er janvier 2013. Nouvelle teneur selon le ch. 1 de l’arrêté du 9
-décembre 2014, en vigueur depuis le 1er janvier 2015.
+en vigueur depuis le 1er janvier 2013. Nouvelle teneur selon le ch. I de l’arrêté du 9
+décembre 2014, en vigueur depuis le 1er janvier 2015. Nouvelle teneur selon le ch. I de
+l’arrêté du 29 janvier 2019, en vigueur depuis le 1er janvier 2019.
 Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le
 1er janvier 2013
 
