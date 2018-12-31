@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/2344/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/2490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.01.2018)
+vom 12.12.1995 (Stand 01.01.2019)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -194,7 +194,7 @@ als Verordnung:[^2]
 
 ###### Art. 14\* c) Kinderabzug
 
-<sup>1</sup> Für jedes in der Schweiz wohnhafte Kind, für das eine Familienzulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^19] oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^20] bezogen wird, vermindert sich das massgebende Einkommen um Fr. 7000.–.\*
+<sup>1</sup> Für jedes in der Schweiz wohnhafte Kind, für das eine Familienzulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^19] oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^20] bezogen wird, vermindert sich das massgebende Einkommen um Fr. 4000.–.\*
 
 <sup>2</sup> …\*
 
@@ -202,7 +202,7 @@ als Verordnung:[^2]
 
 <sup>3</sup> …\*
 
-<sup>4</sup> Für jedes in der Schweiz obligatorisch krankenversicherte nicht schulpflichtige oder in schulischer oder beruflicher Ausbildung stehende Kind bis zum vollendeten 25. Altersjahr einer Grenzgängerin oder eines Grenzgängers mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, für das in der Schweiz oder in einem Mitgliedstaat der Europäischen Union Familienzulagen bezogen werden, vermindert sich das massgebende Einkommen um Fr. 7000.–.\*
+<sup>4</sup> Für jedes in der Schweiz obligatorisch krankenversicherte nicht schulpflichtige oder in schulischer oder beruflicher Ausbildung stehende Kind bis zum vollendeten 25. Altersjahr einer Grenzgängerin oder eines Grenzgängers mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, für das in der Schweiz oder in einem Mitgliedstaat der Europäischen Union Familienzulagen bezogen werden, vermindert sich das massgebende Einkommen um Fr. 4000.–.\*
 
 ###### Art. 15\* …
 
@@ -494,12 +494,14 @@ nGS 31–8
 | Art. 14, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 14, Abs. 1 | geändert | 2014-015 | 01.10.2013 | 01.01.2014 |
 | Art. 14, Abs. 1 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
+| Art. 14, Abs. 1 | geändert | 2019-007 | 11.12.2018 | 01.01.2019 |
 | Art. 14, Abs. 2 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 14, Abs. 2<sup>bis</sup> | eingefügt | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 14, Abs. 3 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 14, Abs. 4 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 14, Abs. 4 | geändert | 2014-015 | 01.10.2013 | 01.01.2014 |
 | Art. 14, Abs. 4 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
+| Art. 14, Abs. 4 | geändert | 2019-007 | 11.12.2018 | 01.01.2019 |
 | Art. 15 | aufgehoben | 41-9 | 13.12.2005 | *keine Angabe* |
 | Art. 16 | aufgehoben | 37-8 | 04.12.2001 | *keine Angabe* |
 | Art. 17 | geändert | 41-9 | 13.12.2005 | *keine Angabe* |
@@ -701,6 +703,8 @@ nGS 31–8
 | 20.06.2017 | 01.01.2018 | Art. 12, Abs. 2, 5<sup>quater</sup>. | aufgehoben | 2017-062 |
 | 05.12.2017 | 01.01.2018 | Art. 32<sup>ter</sup>, Abs. 1, c) | geändert | 2018-007 |
 | 05.12.2017 | 01.01.2018 | Art. 32<sup>ter</sup>, Abs. 1, d) | eingefügt | 2018-007 |
+| 11.12.2018 | 01.01.2019 | Art. 14, Abs. 1 | geändert | 2019-007 |
+| 11.12.2018 | 01.01.2019 | Art. 14, Abs. 4 | geändert | 2019-007 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
