@@ -3,496 +3,299 @@ jurisdiction: "NW"
 number: "311.21"
 title: "Statut der Bildungsdirektoren-Konferenz Zentralschweiz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/68532/de"
+version: "2019-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.21/versions/554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13369"
-format: "pdf"
+format: "lexwork"
 ---
 
 311.21
-Statut
-der Bildungsdirektoren-Konferenz Zentralschweiz
+
+Statut<br>der Bildungsdirektoren-Konferenz Zentralschweiz
+
 (BKZ-Statut)
-vom 29. September 20061
 
-Di e Bildungs dire ktor en -Konfe renz Z entr al sch weiz
-gibt sich, gestützt auf Art. 6 des Konkordats über die Schulkoordination
-vom 29. Oktober 19702 und in Anwendung der Grundsätze der Zusammenarbeit in der Innerschweizer Regierungskonferenz vom 17. November 1994,
-in der Absicht
-- mit den Kantonen Luzern, Uri, Schwyz, Obwalden, Nidwalden und
-Zug die Bildungsregion Zentralschweiz zu bilden;
-- die einzelnen Partnerkantone bei der Erfüllung ihres Bildungsauftrages zu unterstützen;
-- die Zusammenarbeit unter den Kantonen zu fördern und
-- die regionale Identität zu stärken,
-fo lg ende s Statut:
+vom 29.09.2006 (Stand 01.01.2019)
 
-I.
+Die Bildungsdirektoren-Konferenz Zentralschweiz
 
-ALLGEMEINE BESTIMMUNGEN
+gibt sich, gestützt auf Art. 6 des Konkordats über die Schulkoordination vom 29. Oktober 1970[^1] und in Anwendung der Grundsätze der Zusammenarbeit in der Innerschweizer Regierungskonferenz vom 17. November 1994,
 
-Art. 1
+in der Absicht mit den Kantonen Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug die Bildungsregion Zentralschweiz zu bilden, die einzelnen Partnerkantone bei der Erfüllung ihres Bildungsauftrages zu unterstützen, die Zusammenarbeit unter den Kantonen zu fördern und die regionale Identität zu stärken,
 
-Zusammensetzung, Sitz
+folgendes Statut:
 
-Die für die Bildung zuständigen Mitglieder der Kantonsregierungen
-der Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug bilden
-die Bildungsdirektoren-Konferenz Zentralschweiz (BKZ).
-1
+# 1 Allgemeine Bestimmungen
 
-2
+###### Art. 1 Zusammensetzung, Sitz
 
-Die BKZ hat ihren Sitz in Luzern.
+<sup>1</sup> Die für die Bildung zuständigen Mitglieder der Kantonsregierungen der Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug bilden die Bildungsdirektoren-Konferenz Zentralschweiz (BKZ).
 
-Art. 2
+<sup>2</sup> Die BKZ hat ihren Sitz in Luzern.
 
-Aufgaben
+###### Art. 2 Aufgaben
 
-Die Bildungsdirektorenkonferenz Zentralschweiz trägt durch regionale Zusammenarbeit dazu bei, dass die Regionskantone ihren Bildungsauftrag bestmöglich erfüllen können. Sie nutzt Synergien im Bildungsund Kulturbereich und fördert den wirksamen Einsatz der in der Region
-vorhandenen Mittel. Sie erhält in der Zentralschweiz ein möglichst brei1
+<sup>1</sup> Die Bildungsdirektorenkonferenz Zentralschweiz trägt durch regionale Zusammenarbeit dazu bei, dass die Regionskantone ihren Bildungsauftrag bestmöglich erfüllen können. Sie nutzt Synergien im Bildungs- und Kulturbereich und fördert den wirksamen Einsatz der in der Region vorhandenen Mittel. Sie erhält in der Zentralschweiz ein möglichst breites und benutzerfreundliches Bildungsangebot und entwickelt dieses weiter.
 
-Stand: 1. Januar 2011
+<sup>2</sup> Die Konferenz bearbeitet dazu jene regionalen Koordinationsaufgaben, die in die Zuständigkeit der Bildungs- und Kulturdepartemente fallen oder die ihr durch die Zentralschweizer Regierungskonferenz zugewiesen werden.
 
-1
+<sup>3</sup> Als Regionalkonferenz gemäss Art. 6 des Konkordates über die Schulkoordination berät die Konferenz die Geschäfte der Schweizerischen Konferenz der Kantonalen Erziehungsdirektoren (EDK) vor und vertritt die bildungs- und kulturpolitischen Interessen der Zentralschweiz gegenüber EDK, Bund und anderen öffentlichen wie privaten Institutionen.
 
-311.21
+<sup>4</sup> Sie fördert in Zusammenarbeit mit der Nordwestschweizer Erziehungsdirektorenkonferenz (NW EDK) und der Erziehungsdirektoren-Konferenz der Ostschweizer Kantone und des Fürstentums Liechtenstein (EDK-Ost) die Koordination und Harmonisierung des Bildungswesens in der deutschsprachigen Schweiz. \*
 
-BKZ-Statut
+# 2 Organisation
 
-tes und benutzerfreundliches Bildungsangebot und entwickelt dieses
-weiter.
-Die Konferenz bearbeitet dazu jene regionalen Koordinationsaufgaben, die in die Zuständigkeit der Bildungs- und Kulturdepartemente fallen oder die ihr durch die Zentralschweizer Regierungskonferenz zugewiesen werden.
-2
+###### Art. 3 \* Organe
 
-Als Regionalkonferenz gemäss Art. 6 des Konkordates über die
-Schulkoordination berät die Konferenz die Geschäfte der Schweizerischen Konferenz der Kantonalen Erziehungsdirektoren (EDK) vor und
-vertritt die bildungs- und kulturpolitischen Interessen der Zentralschweiz
-gegenüber EDK, Bund und anderen öffentlichen wie privaten Institutionen.
-3
+<sup>1</sup> Die Organe der Bildungsdirektoren-Konferenz Zentralschweiz sind:
 
-Sie fördert in Zusammenarbeit mit der Nordwestschweizer Erziehungsdirektorenkonferenz (NW EDK) und der ErziehungsdirektorenKonferenz der Ostschweizer Kantone und des Fürstentums Liechtenstein (EDK-Ost) die Koordination und Harmonisierung des Bildungswesens in der deutschsprachigen Schweiz. Zu diesem Zweck schliesst sie
-sich mit der NW EDK und der EDK-Ost zur Deutschschweizer Erziehungsdirektoren-Konferenz (D-EDK) zusammen.4
-4
+- a) die Plenarversammlung;
+- b) die Konferenz der Departementssekretäre, DSKZ;
+- c) die Bereichskonferenzen.
 
-II.
-Art. 3
+## 2.1 Plenarversammlung
 
-ORGANISATION
-Organe4
+###### Art. 4 Zusammensetzung
 
-Die Organe der Bildungsdirektoren-Konferenz Zentralschweiz sind:
-a) die Plenarversammlung;
-b) die Konferenz der Departementssekretäre, DSKZ;
-c) die Bereichskonferenzen.
-A.
-Art. 4
+<sup>1</sup> Die Plenarversammlung ist die Versammlung aller Mitglieder der BKZ.
 
-Plenarversammlung
-Zusammensetzung
+<sup>2</sup> Die Mitglieder üben ihr Amt persönlich aus. Sie können sich ausnahmsweise vertreten oder begleiten lassen. Vertreterinnen und Vertreter sind stimmberechtigt.
 
-Die Plenarversammlung ist die Versammlung aller Mitglieder der
-BKZ.
-1
+<sup>3</sup> Der Regionalsekretär nimmt an den Plenarversammlungen mit beratender Stimme teil.
 
-Die Mitglieder üben ihr Amt persönlich aus. Sie können sich ausnahmsweise vertreten oder begleiten lassen. Vertreterinnen und Vertreter sind stimmberechtigt.
-2
+###### Art. 5 Aufgaben
 
-2
+<sup>1</sup> Die Plenarversammlung ist das oberste Organ der Bildungsdirektoren-Konferenz Zentralschweiz. Ihr obliegen alle wichtigen Konferenzgeschäfte mit Entscheid- oder Richtliniencharakter.
 
-311.21
+<sup>2</sup> Sie ist namentlich zuständig für:
 
-BKZ-Statut
+- a) die Wahl der Präsidentin / des Präsidenten, der Vizepräsidentin / des Vizepräsidenten und der Regionalsekretärin/des Regionalsekretärs;
+- b) die Verabschiedung der Aufgaben- und Finanzplanung zuhanden der Kantonsregierungen;
+- c) den Beschluss über den Voranschlag;
+- d) die Genehmigung von Jahresbericht und Jahresrechnung;
+- e) den Erlass von Empfehlungen zur Koordination des Bildungswesens in der Region;
+- f) die Bereinigung von interkantonalen Vereinbarungen zuhanden der für die Genehmigung zuständigen kantonalen Organe;
+- g) \* die Beschlussfassung über die Durchführung regionaler Projekte sowie über Anstösse zu regionalen Projekten, soweit über deren Durchführungen die Kantonsregierungen zu beschliessen haben;
+- h) die Beschlussfassung über sämtliche Angelegenheiten, sofern nicht gemäss Statut oder durch Beschluss der Konferenz eine anderweitige Zuständigkeit festgelegt ist.
 
-Der Regionalsekretär nimmt an den Plenarversammlungen mit beratender Stimme teil.
-3
+<sup>3</sup> Die Plenarversammlung informiert regelmässig die Öffentlichkeit über die Tätigkeit der BKZ.
 
-Art. 5
+###### Art. 6 Beschlussfassung
 
-Aufgaben
+<sup>1</sup> Die Plenarversammlung ist beschlussfähig, wenn mindestens fünf stimmberechtigte Mitglieder anwesend sind.
 
-Die Plenarversammlung ist das oberste Organ der Bildungsdirektoren-Konferenz Zentralschweiz. Ihr obliegen alle wichtigen Konferenzgeschäfte mit Entscheid- oder Richtliniencharakter.
-1
+<sup>2</sup> Die Mitglieder sind, einschliesslich des Vorsitzenden, zur Stimmabgabe verpflichtet; bei Stimmengleichheit gibt der Vorsitzende den Stichentscheid.
 
-Sie ist namentlich zuständig für:
-a) die Wahl der Präsidentin / des Präsidenten, der Vizepräsidentin /
-des Vizepräsidenten und der Regionalsekretärin/des Regionalsekretärs;
-b) die Verabschiedung der Aufgaben- und Finanzplanung zuhanden
-der Kantonsregierungen;
-c) den Beschluss über den Voranschlag;
-d) die Genehmigung von Jahresbericht und Jahresrechnung;
-e) den Erlass von Empfehlungen zur Koordination des Bildungswesens in der Region;
-f)
-die Bereinigung von interkantonalen Vereinbarungen zuhanden der
-für die Genehmigung zuständigen kantonalen Organe;
-4
-g) die Beschlussfassung über die Durchführung regionaler Projekte
-sowie über Anstösse zu regionalen Projekten, soweit über deren
-Durchführungen die Kantonsregierungen zu beschliessen haben;
-h) die Beschlussfassung über sämtliche Angelegenheiten, sofern
-nicht gemäss Statut oder durch Beschluss der Konferenz eine anderweitige Zuständigkeit festgelegt ist.
-2
+<sup>3</sup> Bei der Beschlussfassung wird Einstimmigkeit angestrebt. Im Fall von Abstimmungen gilt das einfache Mehr.
 
-Die Plenarversammlung informiert regelmässig die Öffentlichkeit über
-die Tätigkeit der BKZ.
-3
+<sup>4</sup> Beschlüsse, mit denen finanzielle Verpflichtungen eingegangen werden, bedürfen der Zustimmung durch die zuständigen Organe aller beteiligten Kantone.
 
-Art. 6
+<sup>5</sup> Beschlüsse nach Art. 5 Abs. 2 e (Empfehlungen) und f (Vereinbarungen) bedürfen der Zustimmung von fünf Mitgliedern.
 
-Beschlussfassung
+<sup>6</sup> Beschlüsse können in dringenden Fällen auf dem Zirkulationsweg gefasst werden.
 
-Die Plenarversammlung ist beschlussfähig, wenn mindestens fünf
-stimmberechtigte Mitglieder anwesend sind.
-1
+###### Art. 7 Präsidium
 
-Die Mitglieder sind, einschliesslich des Vorsitzenden, zur Stimmabgabe verpflichtet; bei Stimmengleichheit gibt der Vorsitzende den Stichentscheid.
-2
+<sup>1</sup> Die Plenarversammlung wählt aus ihrer Mitte eine Präsidentin oder einen Präsidenten sowie eine Vizepräsidentin oder einen Vizepräsidenten auf eine Amtsdauer von zwei Jahren.
 
-Bei der Beschlussfassung wird Einstimmigkeit angestrebt. Im Fall von
-Abstimmungen gilt das einfache Mehr.
-3
+<sup>2</sup> Die Präsidentin oder der Präsident vertritt die BKZ nach aussen und leitet die Plenarversammlung. In Absprache mit der Regionalsekretärin bzw. dem Regionalsekretär und der Präsidentin bzw. dem Präsidenten der DSKZ steuert sie / er die Abläufe und legt die Tagesordnung.
 
-Stand: 1. Januar 2011
+###### Art. 8 \* Geschäftsordnung
 
-3
+<sup>1</sup> In einer Geschäftsordnung regelt die Plenarversammlung
 
-311.21
+- a) die Organisation ihrer Sitzungen;
+- b) die Zuständigkeiten von DSKZ und Bereichskonferenzen sowie deren Zusammenarbeit mit der BKZ und der Regionalsekretärin / dem Regionalsekretär.
+- c) \* die Organisation der Geschäftsstelle.
 
-BKZ-Statut
+###### Art. 9 \* Regionalsekretärin / Regionalsekretär
 
-Beschlüsse, mit denen finanzielle Verpflichtungen eingegangen werden, bedürfen der Zustimmung durch die zuständigen Organe aller beteiligten Kantone.
-4
+<sup>1</sup> Die Regionalsekretärin / der Regionalsekretär überwacht die Abwicklung der Geschäfte und koordiniert die Tätigkeit der Organe und der Gremien. Sie / er überwacht im Auftrag der BKZ die Tätigkeiten der Geschäftsstelle. Sie / er unterstützt die BKZ in der Weiterentwicklung des Bildungswesens und in der Bearbeitung pädagogischer Fragen. \*
 
-Beschlüsse nach Art. 5 Abs. 2 lit. e (Empfehlungen) und f (Vereinbarungen) bedürfen der Zustimmung von fünf Mitgliedern.
-5
+<sup>2</sup> Die Regionalsekretärin / der Regionalsekretär ist der Präsidentin / dem Präsidenten der BKZ unterstellt.
 
-Beschlüsse können in dringenden Fällen auf dem Zirkulationsweg
-gefasst werden.
-6
+<sup>3</sup> Die Regionalsekretärin / der Regionalsekretär ist Informationsbeauftragter der BKZ.
 
-Art. 7
+<sup>4</sup> Sie / er arbeitet mit den Organen der EDK zusammen.
 
-Präsidium
+<sup>5</sup> Die Plenarversammlung kann der Regionalsekretärin / dem Regionalsekretär weitere Aufgaben übertragen.
 
-Die Plenarversammlung wählt aus ihrer Mitte eine Präsidentin oder
-einen Präsidenten sowie eine Vizepräsidentin oder einen Vizepräsidenten auf eine Amtsdauer von zwei Jahren.
-1
+###### Art. 10 \* Geschäftsstelle
 
-Die Präsidentin oder der Präsident vertritt die BKZ nach aussen und
-leitet die Plenarversammlung. In Absprache mit der Regionalsekretärin
-bzw. dem Regionalsekretär und der Präsidentin bzw. dem Präsidenten
-der DSKZ steuert sie / er die Abläufe und legt die Tagesordnung.
-2
+<sup>1</sup> Die BKZ führt eine Geschäftsstelle. \*
 
-Geschäftsordnung4
+<sup>2</sup> Die Geschäftsstelle erledigt insbesondere folgenden Aufgaben: \*
 
-Art. 8
+- a) Administration und Planung, namentlich
+  -  die Geschäftsführung der Organe der BKZ;
+  -  die Erarbeitung und Aufbereitung von Planungs- und Entscheidungsgrundlagen, soweit diese Arbeiten nicht an Dritte vergeben werden können;
+  -  Information und Öffentlichkeitsarbeit;
+  -  die Administration der regionalen Schulabkommen;
+  -  die Führung des Rechnungswesens BKZ;
+  -  die Führung des Archivs;
+- b) die Führung von regionalen Koordinationsgremien und Netzwerken;
+- c) das Controlling regionaler Projekte;
+- d) die Abwicklung von Projektaufträgen, sofern diese nicht an Dritte vergeben werden.
+- e) \* Geschäftsführung für weitere Auftraggeber aus dem Bildungsbereich gestützt auf Leistungsvereinbarungen mit der BKZ.
 
-In einer Geschäftsordnung regelt die Plenarversammlung
-a) die Organisation ihrer Sitzungen;
-b) die Zuständigkeiten von DSKZ und Bereichskonferenzen sowie
-deren Zusammenarbeit mit der BKZ und der Regionalsekretärin /
-dem Regionalsekretär.
-…4
+<sup>3</sup> Die Geschäftsstelle unterstützt die DSKZ und die Bereichskonferenzen bei der Erfüllung ihrer Aufgaben.
 
-B.
-Art. 9
+<sup>4</sup> Die Geschäftsführerin / der Geschäftsführer leitet die Geschäftsstelle. Sie / er untersteht den Weisungen der Regionalsekretärin / des Regionalsekretärs. \*
 
-Regionalsekretärin / Regionalsekretär4
+###### Art. 11 \* …
 
-Die Regionalsekretärin / der Regionalsekretär überwacht die Abwicklung der Geschäfte und koordiniert die Tätigkeit der Organe, der Gremien und der Geschäftsstelle. Sie / er unterstützt die BKZ in der Weiterentwicklung des Bildungswesens und in der Bearbeitung pädagogischer
-Fragen.
-1
+## 2.2 Konferenzen und Arbeitsgruppen \*
 
-Die Regionalsekretärin / der Regionalsekretär ist der Präsidentin /
-dem Präsidenten der BKZ unterstellt.
-2
+###### Art. 12 Konferenz der Departementssekretäre, DSKZ
 
-Die Regionalsekretärin / der Regionalsekretär ist Informationsbeauftragter der BKZ.
-3
+<sup>1</sup> Die Konferenz der Departementssekretäre (DSKZ) setzt sich zusammen aus den Departementssekretärinnen und ‑sekretären der für die Bildung zuständigen Departemente der BKZ-Kantone. Für einzelne Sachfragen können weitere Mitarbeiterinnen und Mitarbeiter aus den Departementen der Regionskantone mit beratender Stimme beigezogen werden. \*
 
-4
+<sup>2</sup> Sie konstituiert sich selbst.
 
-4
+<sup>3</sup> Die DSKZ bearbeitet alle ihr von der Plenarversammlung übertragenen Aufgaben; insbesondere bereitet sie die Geschäfte der Plenarversammlung vor, stellt Antrag an die Plenarversammlung oder nimmt zu Anträgen der Bereichskonferenzen Stellung.
 
-Sie / er arbeitet mit den Organen der EDK zusammen.
+<sup>4</sup> Die Plenarversammlung kann der DSKZ Geschäfte zur abschliessenden Erledigung übertragen.
 
-311.21
+###### Art. 13 Bereichskonferenzen
 
-BKZ-Statut
+<sup>1</sup> Zur Koordination von Fachbereichen und zur Förderung der operativen Zusammenarbeit in diesen Fachbereichen setzt die Plenarversammlung Bereichskonferenzen ein. Bereichskonferenzen setzen sich in der Regel zusammen aus den Vorsteherinnen und Vorstehern der für die Fachbereiche zuständigen Ämtern der Regionskantone.
 
-Die Plenarversammlung kann der Regionalsekretärin / dem Regionalsekretär weitere Aufgaben übertragen.
-5
+<sup>2</sup> Ziele, Aufgaben, Kompetenzen und Organisation einer Bereichskonferenz werden durch die Plenarversammlung in einem Mandat geregelt.
 
-Art. 10
+<sup>3</sup> Die Bereichskonferenzen sind der Plenarversammlung direkt verantwortlich und können ihr direkt Antrag stellen.
 
-Geschäftsstelle4
+###### Art. 14 Sachbearbeiterkonferenzen und Arbeitsgruppen
 
-Die Führung der Geschäfte der BKZ wird der Geschäftsstelle der
-Deutschschweizer Erziehungsdirektoren-Konferenz (D-EDK) übertragen. Die Arbeiten der Geschäftsstelle für die BKZ stehen unter der fachlichen Leitung der Regionalsekretärin / des Regionalsekretärs.
-1
+<sup>1</sup> Zur Bearbeitung von Sachfragen können Sachbearbeiterkonferenzen beigezogen oder Arbeitsgruppen ad hoc gebildet werden.
 
-Der Geschäftsstelle werden insbesondere die folgenden Aufgaben
-übertragen:
-a) Administration und Planung, namentlich
-–
-die Geschäftsführung der Organe der BKZ;
-–
-die Erarbeitung und Aufbereitung von Planungs- und Entscheidungsgrundlagen, soweit diese Arbeiten nicht an Dritte
-vergeben werden können;
-–
-Information und Öffentlichkeitsarbeit;
-–
-die Administration der regionalen Schulabkommen;
-–
-die Führung des Rechnungswesens BKZ;
-–
-die Führung des Archivs;
-b) die Führung von regionalen Koordinationsgremien und Netzwerken;
-c) das Controlling regionaler Projekte;
-d) die Abwicklung von Projektaufträgen, sofern diese nicht an Dritte
-vergeben werden.
-2
+<sup>2</sup> Diese bearbeiten ihre Sachgebiete gemäss dem vom zuständigen Organ festgelegten Mandat und erstatten der DSKZ oder der für sie zuständigen Bereichskonferenz zuhanden der Plenarversammlung Bericht.
 
-Die Geschäftsstelle unterstützt die DSKZ und die Bereichskonferenzen bei der Erfüllung ihrer Aufgaben.
-3
+###### Art. 15 Information
 
-Die Einzelheiten werden zwischen der D-EDK und der BKZ in einer
-Leistungsvereinbarung geregelt.
-4
+<sup>1</sup> Bereichskonferenzen, Sachbearbeiterkonferenzen und Arbeitsgruppen sind verpflichtet, der Plenarversammlung, den einzelnen Bildungsdirektorinnen und ‑direktoren, der Regionalsekretärin / dem Regionalsekretär und der DSKZ Auskunft zu erteilen. \*
 
-Art. 11
-B.
+<sup>2</sup> Über Auskünfte gegenüber Dritten und der Öffentlichkeit beschliesst die Plenarversammlung oder per Delegation die DSKZ.
 
-…4
+# 3 Finanzielle Bestimmungen
 
-Konferenzen und Arbeitsgruppen
+###### Art. 16 Aufgaben- und Finanzplanung
 
-Art. 12
+<sup>1</sup> Die Aufgaben- und Finanzplanung ist das mittelfristige Planungsinstrument der BKZ mit einem Planungshorizont von drei bis vier Jahren.
 
-Konferenz der Departementssekretäre, DSKZ
+<sup>2</sup> In der Aufgaben- und Finanzplanung werden die Ziele, Aufgaben und Projekte der regionalen Zusammenarbeit im Bildungswesen ausgewiesen und mit einer mehrjährigen Finanzplanung verbunden.
 
-Die Konferenz der Departementssekretäre (DSKZ) setzt sich zusammen aus den Departementssekretärinnen und -sekretären der für
-die Bildung zuständigen Departemente der BKZ-Kantone. Für einzelne
-Sachfragen können weitere Mitarbeiterinnen und Mitarbeiter aus den
-1
+<sup>3</sup> Die Aufgaben- und Finanzplanung wird jährlich nachgeführt.
 
-Stand: 1. Januar 2011
+###### Art. 17 Voranschlag
 
-5
+<sup>1</sup> Gestützt auf die Aufgaben- und Finanzplanung beschliesst die BKZ den jährlichen Voranschlag.
 
-311.21
+###### Art. 18 \* Kosten- und Leistungsrechnung
 
-BKZ-Statut
+<sup>1</sup> Die Geschäftsstelle führt eine Kosten- und Leistungsrechnung.
 
-Departementen der Regionskantone mit beratender Stimme beigezogen
-werden.4
-2
+###### Art. 19 Kostenverteiler
 
-Sie konstituiert sich selbst.
+<sup>1</sup> Der Personalaufwand für den Regionalsekretär bzw. die Regionalsekretärin sowie die Administration der Plenarversammlung und der Konferenz der Departementssekretäre wird von den Regionskantonen zur Hälfte zu gleichen Teilen, zur anderen Hälfte nach Massgabe der Einwohnerzahl getragen.
 
-Die DSKZ bearbeitet alle ihr von der Plenarversammlung übertragenen Aufgaben; insbesondere bereitet sie die Geschäfte der Plenarversammlung vor, stellt Antrag an die Plenarversammlung oder nimmt zu
-Anträgen der Bereichskonferenzen Stellung.
-3
+<sup>2</sup> Der übrige Nettoaufwand für die Konferenztätigkeit, die Geschäftsstelle (Infrastruktur, Rechnungswesen, Personal) sowie für die regionalen Projekte wird von den Regionskantonen nach Massgabe ihrer Einwohnerzahl auf der Basis der Statistik des Bundes getragen. \*
 
-Die Plenarversammlung kann der DSKZ Geschäfte zur abschliessenden Erledigung übertragen.
-4
+<sup>3</sup> Im Auftrag ausgeführte Leistungen werden den Auftraggebern kostendeckend in Rechnung gestellt.
 
-Art. 13
+<sup>4</sup> Im Projektbeschluss kann die Finanzierung eines Projekts im Einzelfall abweichend von Absatz 2 geregelt werden, insbesondere, wenn sich nicht alle Regionskantone beteiligen oder spezielle Rahmenbedingungen einen anderen Kostenteiler erfordern.
 
-Bereichskonferenzen
+###### Art. 20 Finanzierung
 
-Zur Koordination von Fachbereichen und zur Förderung der operativen Zusammenarbeit in diesen Fachbereichen setzt die Plenarversammlung Bereichskonferenzen ein. Bereichskonferenzen setzen sich
-in der Regel zusammen aus den Vorsteherinnen und Vorstehern der für
-die Fachbereiche zuständigen Ämtern der Regionskantone.
-1
+<sup>1</sup> Der Sitzkanton bevorschusst nach Bedarf die laufenden Kosten der BKZ mit monatlichen Teilzahlungen. \*
 
-Ziele, Aufgaben, Kompetenzen und Organisation einer Bereichskonferenz werden durch die Plenarversammlung in einem Mandat geregelt.
-2
+<sup>2</sup> Die Vereinbarungskantone überweisen per 1. März die budgetierten Jahresbeiträge. \*
 
-Die Bereichskonferenzen sind der Plenarversammlung direkt verantwortlich und können ihr direkt Antrag stellen.
-3
+<sup>3</sup> Die BKZ beschliesst mit der Genehmigung der Jahresrechnung über die Verrechnung allfälliger Ertragsüberschüsse oder die Nachfinanzierung von Fehlbeträgen.
 
-Art. 14
+###### Art. 21 Kontrollstelle
 
-Sachbearbeiterkonferenzen und Arbeitsgruppen
+<sup>1</sup> Als Kontrollstelle über das Finanz- und Rechnungswesen amtet eine von der Plenarversammlung bestimmte kantonale Finanzkontrolle.
 
-Zur Bearbeitung von Sachfragen können Sachbearbeiterkonferenzen
-beigezogen oder Arbeitsgruppen ad hoc gebildet werden.
-1
+###### Art. 22 Zusätzliche Leistungen des Sitzkantons
 
-Diese bearbeiten ihre Sachgebiete gemäss dem vom zuständigen
-Organ festgelegten Mandat und erstatten der DSKZ oder der für sie
-zuständigen Bereichskonferenz zuhanden der Plenarversammlung Bericht.
-2
+<sup>1</sup> Der Sitzkanton gewährleistet und trägt – zusätzlich zu seinem Betriebskostenanteil gemäss Art. 19 Abs. 1 – die Besoldungsadministration und ‑auszahlung.
 
-Art. 15
+# 4 Übergangs- und Schlussbestimmungen
 
-Information
+###### Art. 23 Inkrafttreten
 
-Bereichskonferenzen, Sachbearbeiterkonferenzen und Arbeitsgruppen sind verpflichtet, der Plenarversammlung, den einzelnen Bildungsdirektorinnen und -direktoren, der Regionalsekretärin / dem Regionalsekretär und der DSKZ Auskunft zu erteilen.4
-1
+<sup>1</sup> Das Statut tritt mit Genehmigung aller Kantonsregierungen per 1. Januar 2007 in Kraft[^2].
 
-Über Auskünfte gegenüber Dritten und der Öffentlichkeit beschliesst
-die Plenarversammlung oder per Delegation die DSKZ.
-2
+###### Art. 24 Kündigung
 
-6
+<sup>1</sup> Dieses Statut gilt auf unbestimmte Zeit und kann von jeder Partei unter Einhaltung einer einjährigen Frist auf das Ende eines Kalenderjahres gekündigt werden.
 
-311.21
+<sup>2</sup> Die Kündigung bewirkt das Ausserkrafttreten dieses Statuts.
 
-BKZ-Statut
+###### Art. 25 Rechtsnachfolge
 
-III.
+<sup>1</sup> Die Bildungsdirektoren-Konferenz Zentralschweiz übernimmt mit dem Inkrafttreten dieses Statuts die Rechtsnachfolge der Bildungsplanung Zentralschweiz. Sie übernimmt alle deren vertraglichen Rechte und Pflichten.
 
-FINANZIELLE BESTIMMUNGEN
+<sup>2</sup> Mit dem Inkrafttreten dieses Statuts tritt das Statut der Bildungsplanung Zentralschweiz vom 23. Februar 2000[^3] ausser Kraft.
 
-Art. 16
+###### Art. 26 Schlussbestimmung
 
-Aufgaben- und Finanzplanung
-
-Die Aufgaben- und Finanzplanung ist das mittelfristige Planungsinstrument der BKZ mit einem Planungshorizont von drei bis vier Jahren.
-1
-
-In der Aufgaben- und Finanzplanung werden die Ziele, Aufgaben und
-Projekte der regionalen Zusammenarbeit im Bildungswesen ausgewiesen und mit einer mehrjährigen Finanzplanung verbunden.
-2
-
-3
-
-Die Aufgaben- und Finanzplanung wird jährlich nachgeführt.
-
-Art. 17
-
-Voranschlag
-
-Gestützt auf die Aufgaben- und Finanzplanung beschliesst die BKZ den
-jährlichen Voranschlag.
-Art. 18
-
-Kosten- und Leistungsrechnung4
-
-Die Geschäftsstelle führt eine Kosten- und Leistungsrechnung.
-Art. 19
-
-Kostenverteiler
-
-Der Personalaufwand für den Regionalsekretär bzw. die Regionalsekretärin sowie die Administration der Plenarversammlung und der
-Konferenz der Departementssekretäre wird von den Regionskantonen
-zur Hälfte zu gleichen Teilen, zur anderen Hälfte nach Massgabe der
-Einwohnerzahl getragen.
-1
-
-Der übrige Nettoaufwand für die Konferenztätigkeit, die Geschäftsstelle (Infrastruktur, Rechnungswesen, Personal) sowie für die regionalen Projekte wird von den Regionskantonen nach Massgabe ihrer Einwohnerzahl auf der Basis der Statistik des Bundes getragen.4
-2
-
-Im Auftrag ausgeführte Leistungen werden den Auftraggebern kostendeckend in Rechnung gestellt.
-3
-
-Im Projektbeschluss kann die Finanzierung eines Projekts im Einzelfall abweichend von Absatz 2 geregelt werden, insbesondere, wenn sich
-nicht alle Regionskantone beteiligen oder spezielle Rahmenbedingungen einen anderen Kostenteiler erfordern.
-4
-
-Art. 20
-
-Finanzierung
-
-Der Sitzkanton bevorschusst nach Bedarf die laufenden Kosten der
-BKZ mit monatlichen Teilzahlungen.4
-1
-
-Stand: 1. Januar 2011
-
-7
-
-311.21
-
-BKZ-Statut
-
-Die Vereinbarungskantone überweisen per 1. März die budgetierten
-Jahresbeiträge.4
-2
-
-Die BKZ beschliesst mit der Genehmigung der Jahresrechnung über
-die Verrechnung allfälliger Ertragsüberschüsse oder die Nachfinanzierung von Fehlbeträgen.
-3
-
-Art. 21
-
-Kontrollstelle
-
-Als Kontrollstelle über das Finanz- und Rechnungswesen amtet eine
-von der Plenarversammlung bestimmte kantonale Finanzkontrolle.
-Art. 22
-
-Zusätzliche Leistungen des Sitzkantons
-
-Der Sitzkanton gewährleistet und trägt - zusätzlich zu seinem Betriebskostenanteil gemäss Art. 19 Abs. 1 - die Besoldungsadministration und
--auszahlung.
-
-IV.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 23
-
-Inkrafttreten
-
-Das Statut tritt mit Genehmigung aller Kantonsregierungen per 1. Januar 2007 in Kraft.
-Art. 24
-
-Kündigung
-
-Dieses Statut gilt auf unbestimmte Zeit und kann von jeder Partei unter Einhaltung einer einjährigen Frist auf das Ende eines Kalenderjahres
-gekündigt werden.
-1
-
-2
-
-Die Kündigung bewirkt das Ausserkrafttreten dieses Statuts.
-
-Art. 25
-
-Rechtsnachfolge
-
-Die Bildungsdirektoren-Konferenz Zentralschweiz übernimmt mit dem
-Inkrafttreten dieses Statuts die Rechtsnachfolge der Bildungsplanung
-Zentralschweiz. Sie übernimmt alle deren vertraglichen Rechte und
-Pflichten.
-1
-
-Mit dem Inkrafttreten dieses Statuts tritt das Statut der Bildungsplanung Zentralschweiz vom 23. Februar 20003 ausser Kraft.
-2
-
-8
-
-311.21
-
-BKZ-Statut
-
-Art. 26
-
-Schlussbestimmung
-
-Das vorliegende Statut ersetzt jenes vom 21. September 2001.
-
-Das Statut wurde genehmigt durch:
-Regierungsrat des Kantons Luzern am 14. November 2006
-Regierungsrat des Kantons Uri am 07. November 2006
-Regierungsrat des Kantons Schwyz am 21. November 2006
-Regierungsrat des Kantons Obwalden am 28. November 2006
-Regierungsrat des Kantons Nidwalden am 14. November 2006
-Regierungsrat des Kantons Zug am 28. November 2006
-
-1
+<sup>1</sup> Das vorliegende Statut ersetzt jenes vom 21. September 2001.
 
 A 2006, 2139
-NG 311.2
-3
-A 2000, 1375
-4
-Fassung gemäss Beschluss der Bildungsdirektoren-Konferenz Zentralschweiz vom
-26. November 2010, A 2011, 505; in Kraft seit 1. Januar 2011
-2
 
-Stand: 1. Januar 2011
+# Änderungstabelle - Nach Beschluss
 
-9
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.09.2006 | 01.01.2007 | Erlass | Erstfassung | A 2006, 2139 |
+| 26.11.2010 | 01.01.2011 | Art. 3 | totalrevidiert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 5 Abs. 2, g) | geändert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 8 | totalrevidiert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 9 | totalrevidiert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 10 | totalrevidiert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 11 | aufgehoben | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Titel 2.2 | geändert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 12 Abs. 1 | geändert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 15 Abs. 1 | geändert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 18 | totalrevidiert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 19 Abs. 2 | geändert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 20 Abs. 1 | geändert | A 2011, 505 |
+| 26.11.2010 | 01.01.2011 | Art. 20 Abs. 2 | geändert | A 2011, 505 |
+| 07.12.2018 | 01.01.2019 | Art. 2 Abs. 4 | geändert | A 2019, 227 |
+| 07.12.2018 | 01.01.2019 | Art. 8 Abs. 1, c) | geändert | A 2019, 227 |
+| 07.12.2018 | 01.01.2019 | Art. 9 Abs. 1 | geändert | A 2019, 227 |
+| 07.12.2018 | 01.01.2019 | Art. 10 Abs. 1 | geändert | A 2019, 227 |
+| 07.12.2018 | 01.01.2019 | Art. 10 Abs. 2 | geändert | A 2019, 227 |
+| 07.12.2018 | 01.01.2019 | Art. 10 Abs. 2, e) | geändert | A 2019, 227 |
+| 07.12.2018 | 01.01.2019 | Art. 10 Abs. 4 | geändert | A 2019, 227 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.09.2006 | 01.01.2007 | Erstfassung | A 2006, 2139 |
+| Art. 2 Abs. 4 | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 3 | 26.11.2010 | 01.01.2011 | totalrevidiert | A 2011, 505 |
+| Art. 5 Abs. 2, g) | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+| Art. 8 | 26.11.2010 | 01.01.2011 | totalrevidiert | A 2011, 505 |
+| Art. 8 Abs. 1, c) | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 9 | 26.11.2010 | 01.01.2011 | totalrevidiert | A 2011, 505 |
+| Art. 9 Abs. 1 | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 10 | 26.11.2010 | 01.01.2011 | totalrevidiert | A 2011, 505 |
+| Art. 10 Abs. 1 | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 10 Abs. 2 | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 10 Abs. 2, e) | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 10 Abs. 4 | 07.12.2018 | 01.01.2019 | geändert | A 2019, 227 |
+| Art. 11 | 26.11.2010 | 01.01.2011 | aufgehoben | A 2011, 505 |
+| Titel 2.2 | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+| Art. 12 Abs. 1 | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+| Art. 15 Abs. 1 | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+| Art. 18 | 26.11.2010 | 01.01.2011 | totalrevidiert | A 2011, 505 |
+| Art. 19 Abs. 2 | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+| Art. 20 Abs. 1 | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+| Art. 20 Abs. 2 | 26.11.2010 | 01.01.2011 | geändert | A 2011, 505 |
+
+[^1]: NG 311.2
+[^2]: Das Statut wurde genehmigt durch den Regierungsrat des Kantons Luzern am 14. November 2006, den Regierungsrat des Kantons Uri am 7. November 2006, den Regierungsrat des Kantons Schwyz am 21. November 2006, den Regierungsrat des Kantons Obwalden am 28. November 2006, den Regierungsrat des Kantons Nidwalden am 14. November 2006 und den Regierungsrat des Kantons Zug am 28. November 2006.
+[^3]: A 2000, 1375
