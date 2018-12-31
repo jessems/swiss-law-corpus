@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.311/versions/1121/show_as_json"
+version: "2019-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.311/versions/1618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss zur Personalverordnung \*
 
 (StKB PeV)
 
-vom 13.04.1999 (Stand 01.01.2018)
+vom 13.04.1999 (Stand 01.01.2019)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>4</sup> Für juristische Praktikanten mit einem Masterabschluss gelten bei Facheinsätzen auf dem Gericht, bei der Staatsanwaltschaft oder in der Verwaltung die Lohnbestimmungen für den Kanton St.Gallen. Der Anteil für das 13. Monatsgehalt ist in den festgelegten monatlichen Ansätzen enthalten.
 
-###### Art. 5 \* Teilzeit-angestellte
+###### Art. 5 \* Teilzeitangestellte
 
 <sup>1</sup> Teilzeitangestellte sind den Vollzeitangestellten grundsätzlich gleichgestellt.
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>2</sup> Das Personalamt kann bei bestimmten Funktionen von den Bewerbenden einen aktuellen Auszug aus dem Strafregister oder dem Betreibungsregister verlangen. \*
 
-###### Art. 8 \* Bewerbungs-gespräche
+###### Art. 8 \* Bewerbungsgespräche
 
 <sup>1</sup> Die Bewerbungsgespräche werden im Regelfall unter Beizug des Personalamtes durchgeführt.
 
@@ -203,7 +203,7 @@ beschliesst:
 
 ## IV.B. Lohnfestsetzung
 
-###### Art. 25 Lohnverein-barung bei der Anstellung
+###### Art. 25 Lohnvereinbarung bei der Anstellung
 
 <sup>1</sup> Bei der Anstellung wird der Lohn aufgrund der Funktionsstufe, der Ausbildung, der Erfahrung und des Arbeitsmarktes vereinbart.
 
@@ -265,9 +265,9 @@ beschliesst:
 
 <sup>1</sup> Bei Ein- oder Austritt während des Jahres sowie bei unbezahltem Urlaub wird der 13. Monatslohn pro rata temporis ausgerichtet.
 
-<sup>2</sup> Während der Lohnfortzahlung infolge Krankheit, Unfall, Schwangerschaft oder Militärdienst erfolgt keine pro-rata-Kürzung des 13. Monatslohnes.
+<sup>2</sup> Während der Lohnfortzahlung infolge Krankheit, Unfall, Schwangerschaft oder Militärdienst erfolgt keine Pro-rata-Kürzung des 13. Monatslohnes.
 
-<sup>3</sup> Bei einem Austritt während der Probezeit entfällt der Anspruch auf eine pro-rata-Zahlung des 13. Monatslohnes.
+<sup>3</sup> Bei einem Austritt während der Probezeit entfällt der Anspruch auf eine Pro-rata-Zahlung des 13. Monatslohnes.
 
 ###### Art. 33a \* Stundenlohn
 
@@ -699,7 +699,7 @@ beschliesst:
 
 <sup>1</sup> Abweichende Regelungen gemäss Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei gehen diesem Beschluss vor.
 
-<sup>2</sup> Für das Personal des Bürgerheims gehen die Personalregelungen für das Kantonale Spital und Pflegeheim vor.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für das Personal des Altersheims Torfnest kann das Gesundheits- und Sozialdepartement abweichende Bestimmungen zur Arbeitszeit erlassen.
 
@@ -880,6 +880,7 @@ cGS -
 | 21.11.2017 | 01.01.2018 | Art. 69 | aufgehoben | - |
 | 21.11.2017 | 01.01.2018 | Titel X. | geändert | - |
 | 21.11.2017 | 01.01.2018 | Anhang 1 | aufgehoben | - |
+| 18.12.2018 | 01.01.2019 | Art. 70 Abs. 2 | aufgehoben | -- |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1031,6 +1032,7 @@ cGS -
 | Titel X. | 21.11.2017 | 01.01.2018 | geändert | - |
 | Art. 70 | 02.02.2010 | 01.01.2010 | eingefügt | - |
 | Art. 70 | 06.12.2016 | 01.01.2017 | geändert | - |
+| Art. 70 Abs. 2 | 18.12.2018 | 01.01.2019 | aufgehoben | -- |
 | Art. 71 | 02.02.2010 | 01.01.2010 | eingefügt | - |
 | Art. 71 | 06.12.2016 | 01.01.2017 | aufgehoben | - |
 | Art. 72 | 06.12.2016 | 01.01.2017 | aufgehoben | - |
