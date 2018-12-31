@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29625/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/29626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "pdf"
 ---
 
 122.0.21
 Règlement sur l'élaboration des actes législatifs (REAL)
-du 24.05.2005 (version entrée en vigueur le 01.01.2011)
+du 24.05.2005 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA), notamment ses articles 4, 5 et 51 al. 3;
@@ -56,9 +56,9 @@ e) l'accompagnement technique durant la procédure d'adoption;
 Elaboration des actes législatifs – R
 
 f)
-
 la mise au point des textes.
-
+2
+Les textes sont saisis dans la Banque de données de la législation fribour geoise au plus tard lors de leur mise en consultation.
 1.2
 
 Répartition des compétences
@@ -73,6 +73,9 @@ Directions
 1
 Les Directions assument l'élaboration de la législation dans les domaines
 relevant de leurs attributions et prennent les mesures d'organisation nécessaires à cet effet.
+1a
+Elles saisissent leurs données législatives dans l'application informatique
+prévue à cet effet aux différentes étapes de leur élaboration.
 2
 Elles veillent à l'actualité de la législation qu'elles sont chargées d'appliquer, notamment en suivant l'évolution du droit supérieur et en proposant
 les dispositions d'application nécessaires.
@@ -85,26 +88,31 @@ Chancellerie d'Etat – Attributions générales
 La Chancellerie d'Etat a notamment les attributions suivantes:
 a) elle veille, à l'occasion de l'exécution des opérations qui lui in combent, au respect par les Directions de leurs obligations;
 b) elle établit les modèles de présentation des textes dans le domaine législatif ainsi que les directives y relatives;
-c) elle gère un système commun de suivi des processus législatifs et
-donne aux Directions les instructions qui s'y rapportent;
-d) …
-e) elle vérifie la correction linguistique des projets qui lui sont transmis
-en vue d'adoption par le Conseil d'Etat ou de publication officielle.
-Art. 6
-Chancellerie d'Etat – Attributions du Service de législation
-1
-Le Service de législation a, dans le domaine de l'élaboration de la législa tion, les attributions suivantes:
-a) il veille, de façon générale , à l'unité et à la qualité de la législation;
-
+c) elle met à la disposition des Directions et du Secrétariat du Grand
+Conseil une application informatique permettant de gérer le processus
+d'élaboration des actes, les données relatives à ces derniers et, dans la
+mesure du possible, les échanges avec les systèmes de traduction assistée par ordinateur;
+c1) elle organise les échanges de données entre cette application informatique et l'application de gestion informatisée des affaires du Conseil
+d'Etat et du Grand Conseil;
 2
 
 122.0.21
 
 Elaboration des actes législatifs – R
 
-b)
+d)
+e)
 
-il concourt avec les Directions à l'élaboration de la législation qui relève de leurs attributions, notamment en examinant leurs projets
+…
+elle vérifie la correction linguistique des projets qui lui sont transmis
+en vue d'adoption par le Conseil d'Etat ou de publication officielle.
+
+Art. 6
+Chancellerie d'Etat – Attributions du Service de législation
+1
+Le Service de législation a, dans le domaine de l'élaboration de la législa tion, les attributions suivantes:
+a) il veille, de façon générale , à l'unité et à la qualité de la législation;
+b) il concourt avec les Directions à l'élaboration de la législation qui relève de leurs attributions, notamment en examinant leurs projets
 d'actes;
 c) il prépare les textes relevant de la législation générale ainsi que les
 actes législatifs de la Chancellerie d'Etat;
@@ -114,6 +122,33 @@ e) il édicte des directives de technique législative.
 2
 Il exerce en outre les attributions que lui octroie la législation spéciale, no tamment dans le domaine des publications officielles, et celles qui résultent
 de son statut de service central.
+1.2a
+
+Forme des actes législatifs
+
+Art. 6a
+Actes du Grand Conseil
+1
+La forme des actes du Grand Conseil est fixée par la Constitution canto nale et par les articles 87 et 88 de la loi du 6 septembre 2006 sur le Grand
+Conseil.
+Art. 6b
+Actes des autorités administratives
+1
+Les actes législatifs du Conseil d'Etat, des Directions et des autres autori tés administratives revêtent la forme d'une ordonnance.
+2
+Les actes du Conseil d'Etat peuvent toutefois revêtir la forme d'un règle ment, notamment lorsqu'ils groupent les dispositions d'exécution d'une loi.
+Art. 6c
+Actes des autorités judiciaires
+1
+Les actes législatifs des autorités judiciaires revêtent, en principe, la forme
+d'un règlement.
+
+3
+
+122.0.21
+
+Elaboration des actes législatifs – R
+
 1.3
 
 Information
@@ -147,14 +182,7 @@ notamment par la procédure de coordination (art. 63 LOCEA).
 Elles s'assurent de la conformité du projet au droit supérieur ainsi que de
 son insertion harmonieuse dans la législation existante. Elles examinent
 l'eurocompatibilité du projet.
-
 3
-
-122.0.21
-
-Elaboration des actes législatifs – R
-3
-
 Elles évaluent les conséquences financières et en personnel des solutions
 envisagées. Elles examinent, le cas échéant, les influences sur d'autres domaines comme la répartition des tâches Etat-communes, la famille, la santé,
 l'environnement ou l'énergie.
@@ -167,7 +195,14 @@ Rédaction
 Le texte est rédigé de manière claire et concise. En principe, la matière est
 répartie selon une structure type précisée dans les directives de technique
 législative.
+
+4
+
+122.0.21
+
+Elaboration des actes législatifs – R
 2
+
 La terminologie utilisée est cohérente tant entre les dispositions d'un
 même acte qu'entre cet acte et le reste de la législation, en particulier dans
 le même domaine.
@@ -197,14 +232,7 @@ Art. 12
 Consultation et préavis
 1
 Les projets sont soumis à une procédure de consultation, externe ou interne, aux conditions et selon les modalités fixées par les articles 22 et suivants.
-
-4
-
-122.0.21
-
-Elaboration des actes législatifs – R
 2
-
 Les préavis et les autres modes particuliers de consultation prévus par la
 législation spéciale demeurent réservés.
 Art. 13
@@ -219,8 +247,18 @@ les éléments suivants:
 a) l'origine et la nécessité du projet;
 b) les principales opérations réalisées;
 c) les principales propositions;
-d) les conséquences financières et en personnel;
-e) la conformité au droit supérieur.
+5
+
+122.0.21
+
+Elaboration des actes législatifs – R
+
+d)
+e)
+
+les conséquences financières et en personnel;
+la conformité au droit supérieur.
+
 2.2
 
 Soumission pour vérification
@@ -246,13 +284,6 @@ saisie, d'orthographe, de syntaxe ou de présentation formelle;
 c) elle propose à la Direction, avant l'examen du projet par le Conseil
 d'Etat, les modifications de formulation qu'elle estime appropriées;
 d) elle vérifie la concordance entre les versions linguistiques.
-
-5
-
-122.0.21
-
-Elaboration des actes législatifs – R
-
 Art. 16
 Services centraux
 1
@@ -268,6 +299,13 @@ Procédure
 Le traitement des propositions des Directions par le Conseil d'Etat, notam ment l'inscription à l'ordre du jour, l'expédition des textes aux membres du
 Conseil d'Etat, le corapport et le déroulement des délibérations, est régi par
 les dispositions d'exécution de la LOCEA y relatives.
+
+6
+
+122.0.21
+
+Elaboration des actes législatifs – R
+
 Art. 18
 Accompagnement technique
 1
@@ -296,12 +334,6 @@ b) l'examen des propositions de la commission, en particulier de leur répercuss
 d'Etat à leur sujet;
 c) le suivi des débats devant le plenum du Grand Conseil et l'éventuelle
 collaboration avec la commission de rédaction.
-6
-
-122.0.21
-
-Elaboration des actes législatifs – R
-
 2.5
 
 Mise au point des textes
@@ -314,10 +346,17 @@ Conseil d'Etat est faite par la Chancellerie d'Etat; cette dernière remet à la
 Direction une copie électronique du texte modifié.
 2
 La mise au point du texte des actes adoptés par le Grand Conseil relève de
-son secrétariat.
+son secrétariat. Dans la mesure du possible, celui-ci introduit les données y
+relatives directement dans l'application informatique mentionnée à l'ar ticle 5 al. 1 let. c.
 3
 La rectification d'incorrections manifestes ou d'autres erreurs (art. 22 et 23
 LPAL) est réservée.
+7
+
+122.0.21
+
+Elaboration des actes législatifs – R
+
 3
 
 Procédure de consultation
@@ -349,14 +388,7 @@ Le dossier de consultation est adressé aux milieux directement concernés
 par le projet, notamment aux organisations œuvrant au niveau cantonal dans
 le domaine concerné, et aux destinataires des consultations internes (art. 32
 al. 2).
-
-7
-
-122.0.21
-
-Elaboration des actes législatifs – R
 2
-
 Les projets de dispositions constitutionnelles et les autres projets qui pourraient avoir un impact important pour de nombreux milieux sont en outre
 adressés:
 a) aux partis politiques représentés au Grand Conseil ou au Conseil
@@ -369,6 +401,13 @@ Les projets qui pourraient avoir un impact important pour un cercle déterminé 
 4
 La Chancellerie d'Etat gère un répertoire des destinataires ordinaires des
 consultations.
+
+8
+
+122.0.21
+
+Elaboration des actes législatifs – R
+
 Art. 24
 Autres intéressés
 1
@@ -381,8 +420,7 @@ par le projet.
 Art. 25
 Dossier de consultation
 1
-Le dossier de consultation est établi dans les deux langues officielles, sous
-forme imprimée et sous forme électronique.
+Le dossier de consultation est établi dans les deux langues officielles.
 2
 Il comprend d'ordinaire:
 a) un courrier d'accompagnement, mentionnant notamment le délai de
@@ -391,26 +429,19 @@ b) le projet mis en consultation;
 c) un rapport explicatif;
 d) la liste des destinataires.
 3
-Si le dossier est volumineux, la Direction peut limiter le nombre d'exem plaires distribués ou ne diffuser certains documents que sous forme électro nique.
+La consultation a lieu, autant que possible, par voie électronique. Les documents sont toutefois envoyés sous forme imprimée aux destinataires qui
+le demandent.
 Art. 26
 Annonce
 1
 La Chancellerie d'Etat annonce dans la Feuille officielle et sur l'Internet
 les consultations autorisées par le Conseil d'Etat.
-8
-
-122.0.21
-
-Elaboration des actes législatifs – R
 2
-
 …
-
 Art. 27
 Forme des réponses
 1
-Les réponses sont fournies sous forme imprimée et signées; elles sont, si
-possible, également fournies sous forme électronique.
+Dans la mesure du possible, les réponses sont envoyées sous forme électronique.
 2
 L'administration cantonale fournit d'ordinaire ses réponses uniquement par
 voie électronique. Les Directions se conforment en outre aux exigences de
@@ -422,7 +453,13 @@ Art. 28
 Délai de réponse
 1
 Le délai de réponse est de trois mois à compter de la date d'envoi des do cuments.
+9
+
+122.0.21
+
+Elaboration des actes législatifs – R
 2
+
 La durée du délai peut être différente en cas d'urgence, ou en raison de la
 teneur ou de l'ampleur du projet. En outre, il est tenu compte de manière ap propriée des périodes usuelles de vacances.
 3
@@ -447,13 +484,6 @@ Le dossier de consultation est disponible sur l'Internet dès l'envoi des do cum
 La publicité des avis exprimés lors de la consultation est en outre garantie
 après l'expiration du délai de consultation, conformément à la législation sur
 l'information et l'accès aux documents.
-
-9
-
-122.0.21
-
-Elaboration des actes législatifs – R
-
 Art. 31
 Consultation restreinte
 1
@@ -469,6 +499,13 @@ réponses). La publication du dossier de consultation sur l'Internet est facul t
 4
 Les consultations restreintes sont, dans la mesure du possible, mentionnées
 dans la liste prévisionnelle des consultations.
+
+10
+
+122.0.21
+
+Elaboration des actes législatifs – R
+
 3.2
 
 Consultation interne
@@ -495,17 +532,11 @@ Modalités
 La durée de la consultation est, d'ordinaire, de quatre semaines. Au surplus, l'article 28 est applicable par analogie.
 2
 Le dossier de consultation est constitué conformément à l'article 25 al. 2.
-La consultation a lieu, autant que possible, par voie électronique.
+La consultation a lieu uniquement par voie électronique.
 3
 Les Directions fournissent la liste des unités ou organismes dont elles ont
 pris l'avis pour rédiger leur réponse.
-10
-
-122.0.21
-
-Elaboration des actes législatifs – R
 4
-
 La Direction évalue les résultats de la consultation et décide de la suite à
 donner au projet. Si l'ampleur des réponses ou la portée de l'objet le justifie,
 elle établit un bref rapport de synthèse qu'elle met à la disposition des desti nataires de la consultation.
@@ -519,6 +550,15 @@ Les projets d'actes qui doivent ou peuvent faire l'objet d'une publication
 officielle conformément à la législation sur la publication des actes législatifs sont soumis à la Chancellerie d'Etat et aux services centraux concernés
 suffisamment tôt avant leur adoption pour assurer l'application des articles
 15 et 16.
+
+11
+
+122.0.21
+
+Elaboration des actes législatifs – R
+2
+
+La saisie des textes dans la Banque des données de la législation fribourgeoise incombe à la Direction dont relève l'autorité en question.
 5
 
 Dispositions finales
@@ -548,33 +588,22 @@ Modifications – Subventions
 Le règlement du 22 août 2000 sur les subventions (RSub; RSF 616.11) est
 modifié comme il suit:
 ...
-
-11
-
-122.0.21
-
-Elaboration des actes législatifs – R
-
 Art. 39
 Droit transitoire
 1
-La Chancellerie d'Etat et les Directions disposent d'un délai d'une année
-pour mettre en œuvre les règles concernant l'annonce et la publicité des
-consultations externes (art. 26 al. 1 et 30).
+Pendant la période de transition qui suit l'entrée en vigueur de la modifica tion du 27 novembre 2018 du présent règlement, la Chancellerie d'Etat assure la reprise des textes dans l'application informatique mentionnée à l'article 5 al. 1 let. c et, au besoin, les échanges de données entre cette application et l'application de gestion informatisée des affaires du Conseil d'Etat et
+du Grand Conseil.
 2
-Au surplus, les règles relatives à la consultation ne sont obligatoires que
-pour les procédures de consultation dont l'ouverture a été décidée après l'en trée en vigueur du présent règlement.
+…
 Art. 40
 Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er janvier 2006.
-
 12
 
 122.0.21
 
 Elaboration des actes législatifs – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -587,6 +616,22 @@ Elément touché
 14.12.2010
 14.12.2010
 14.12.2010
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
 
 Acte
 Art. 26
@@ -595,6 +640,22 @@ Art. 5
 Art. 6
 Art. 30
 Art. 32
+Art. 2 al. 2
+Art. 4 al. 1a
+Art. 5 al. 1, c)
+Art. 5 al. 1, c1)
+Section 1.2a
+Art. 6a
+Art. 6b
+Art. 6c
+Art. 21 al. 2
+Art. 25 al. 1
+Art. 25 al. 3
+Art. 27 al. 1
+Art. 33 al. 2
+Art. 34 al. 2
+Art. 39 al. 1
+Art. 39 al. 2
 
 Type de
 modification
@@ -605,6 +666,22 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
 
 Entrée en
 vigueur
@@ -615,17 +692,44 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2006
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2008
+01.01.2019
 01.07.2008
-01.01.2011
 01.01.2011
 
 Source (ROF depuis 2002)
@@ -637,20 +741,58 @@ Source (ROF depuis 2002)
 2010_138
 2010_144
 2010_144
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 2
+Art. 4 al. 1a
 Art. 5
+Art. 5 al. 1, c)
+Art. 5 al. 1, c1)
 Art. 6
+Section 1.2a
+Art. 6a
+Art. 6b
+Art. 6c
+Art. 21 al. 2
+Art. 25 al. 1
+Art. 25 al. 3
 Art. 26
+Art. 27 al. 1
 Art. 28
 Art. 30
-Art. 32
 
 Type de
 modification
 acte de base
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -660,19 +802,83 @@ modifié
 
 Adoption
 24.05.2005
+27.11.2018
+27.11.2018
 14.12.2010
+27.11.2018
+27.11.2018
 14.12.2010
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
 16.06.2008
+27.11.2018
 16.06.2008
-14.12.2010
 14.12.2010
 
 13
 
 2005_053
+2018_110
+2018_110
 2010_138
+2018_110
+2018_110
 2010_138
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
+2018_110
 2008_062
+2018_110
 2008_062
 2010_144
+
+122.0.21
+
+Elaboration des actes législatifs – R
+Elément touché
+Art. 32
+Art. 33 al. 2
+Art. 34 al. 2
+Art. 39 al. 1
+Art. 39 al. 2
+
+Type de
+modification
+modifié
+modifié
+introduit
+modifié
+abrogé
+
+Adoption
+14.12.2010
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+
+14
+
+Entrée en
+vigueur
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Source (ROF depuis 2002)
 2010_144
+2018_110
+2018_110
+2018_110
+2018_110
