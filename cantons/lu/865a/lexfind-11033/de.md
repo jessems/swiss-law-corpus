@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865a/versions/2413/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865a/versions/3367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11033"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 22.05.2012 (Stand 01.01.2015)
+vom 22.05.2012 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 - b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG,
 - c. die Dienststelle Gesundheit und Sport[^4],
 - d. das Amt für Migration,
-- e. die Ausgleichskasse Luzern.
+- e. \* das Sozialversicherungszentrum.
 
 <sup>2</sup> Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine Einsicht in die Liste notwendig machen können. Der Stelle für ausstehende Prämien und Kostenbeteiligungen sind Name, Vorname, Funktion und Adresse dieser Personen am Arbeitsplatz anzugeben. Die Leistungserbringer gemäss Absatz 1b haben zudem ihre Zahlstellennummer mitzuteilen.
 
@@ -87,6 +87,7 @@ K 2012 1606 | G 2012 125
 |---|---|---|---|---|
 | Erlass | 22.05.2012 | 01.10.2012 | Erstfassung | K 2012 1606 \| G 2012 125 |
 | § 2 Abs. 1 | 11.06.2013 | 01.07.2013 | eingefügt | G 2013 275 |
+| § 2 Abs. 1, e. | 20.11.2018 | 01.01.2019 | geändert | G 2018-087 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -94,6 +95,7 @@ K 2012 1606 | G 2012 125
 |---|---|---|---|---|
 | 22.05.2012 | 01.10.2012 | Erlass | Erstfassung | K 2012 1606 \| G 2012 125 |
 | 11.06.2013 | 01.07.2013 | § 2 Abs. 1 | eingefügt | G 2013 275 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1, e. | geändert | G 2018-087 |
 
 [^1]: SRL Nr. 865
 [^2]: SR 832.10
