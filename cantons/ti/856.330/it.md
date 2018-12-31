@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.330"
 title: "Decreto esecutivo concernente la determinazione dell’aliquota contributiva, incluse le spese amministrative, a carico delle salariate e dei salariati il cui datore di lavoro non sottostà all’obbligo contributivo affiliati alla Cassa cantonale per gli assegni familiari"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/102942/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/102944/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19892"
 format: "pdf"
 ---
@@ -16,20 +16,20 @@ concernente la determinazione dell’aliquota contributiva, incluse
 le spese amministrative, a carico delle salariate e dei salariati
 il cui datore di lavoro non sottostà all’obbligo contributivo affiliati alla Cassa
 cantonale per gli assegni familiari
-(del 7 dicembre 2017)
+(del 12 dicembre 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti gli art. 30 e 31 lett. b) della legge sugli assegni di famiglia del 18 dicembre 2008 e gli art. 11
 cpv. 1 lett. b, 12 e 16 della legge federale sugli assegni familiari del 24 marzo 2006 (LAFam);
 decreta:
 Art. 1
-Per l’anno 2018 l’aliquota contributiva, incluse le spese amministrative, corrisponde al
-2.2% del reddito determinante ai fini dell’AVS.
-1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi.
+Per l’anno 2019 l’aliquota contributiva, incluse le spese amministrative, corrisponde al
+2,05% del reddito determinante ai fini dell’AVS.
+1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi.
 Art. 2
-2Esso entra in vigore con effetto al 1° gennaio 2018 e mantiene la sua validità fino al
-31 dicembre 2018.
+2Esso entra in vigore con effetto al 1° gennaio 2019 e mantiene la sua validità fino al 31 dicembre
+2019.
 
-Pubblicato nel BU 2017, 435.
+Pubblicato nel BU 2018, 449.
 
 1
