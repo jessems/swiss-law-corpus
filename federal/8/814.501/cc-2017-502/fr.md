@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Ordonnance du 26 avril 2017 sur la radioprotection (ORaP)"
 short: "ORaP"
 lang: "fr"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180605-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radioprotection
 814.501
 
 (ORaP)
-du 26 avril 2017 (Etat le 5 juin 2018)
+du 26 avril 2017 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 22 mars 1991 sur la radioprotection (LRaP)1 et l’art. 83 de la loi fédérale
@@ -1031,7 +1031,7 @@ directives en matière de prescription qui sont basées sur des directives ou de
 
 14
 
-www.bag.admin.ch/ksr-cpr
+www.ksr-cpr.ch
 
 Radioprotection. O
 
@@ -1575,16 +1575,24 @@ Commission des produits radiopharmaceutiques
 
 consultative permanente au sens de l’art. 8a, al. 2, de l’ordonnance du 25 novembre
 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)25.
-2 Elle conseille l’Institut suisse des produits thérapeutiques et l’OFSP en matière de
+2 Elle conseille le Département fédéral de l’intérieur (DFI), l’Institut suisse des
+produits thérapeutiques et l’OFSP en matière de radiopharmacie. Il lui incombe
+notamment:
 
-radiopharmacie. Elle établit des expertises concernant:
 a.
 
-les demandes d’autorisation de mise sur le marché de produits radiopharmaceutiques;
+d’établir des expertises concernant les demandes d’autorisation de mise sur
+le marché de produits radiopharmaceutiques;
 
 b.
 
-les problèmes liés à la sécurité en rapport avec des produits radiopharmaceutiques.
+d’établir des expertises concernant des problèmes liés à la sécurité en rapport
+avec des produits radiopharmaceutiques;
+
+c.
+
+de conseiller le DFI sur l’adaptation de l’annexe 1 de l’ordonnance du
+21 septembre 2018 sur les médicaments26.27
 
 3 Elle est composée d’experts scientifiques en médecine nucléaire, en pharmacie, en
 
@@ -1613,28 +1621,34 @@ médicaux.
 
 naire, les événements radiologiques médicaux qui sont survenus et prendre les
 mesures opérationnelles afin d’éviter des événements de même nature.
-3 Il doit notifier dans les 30 jours à l’autorité de surveillance les événements radiolo-
-
-giques médicaux suivants:
-a.
-
 23
 24
 25
+26
+27
 
 22
 
-les expositions imprévues qui ont causé ou auraient pu causer chez un patient un dommage modéré à un organe, une atteinte fonctionnelle modérée
-ou des dommages sévères;
 Ces recommandations peuvent être consultées gratuitement en anglais sur le site Internet
 de l’EANM à l’adresse www.eanm.org.
 Ces recommandations peuvent être consultées gratuitement sur le site Internet de la
 SSRCR à l’adresse www.sgrrc.ch.
 RS 172.010.1
+RS 821.212.21
+Nouvelle teneur selon le ch. II 4 de l’annexe 6 à l’O du 21 sept. 2018 sur les
+médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
 
 Radioprotection. O
 
 814.501
+
+3 Il doit notifier dans les 30 jours à l’autorité de surveillance les événements radiolo-
+
+giques médicaux suivants:
+a.
+
+les expositions imprévues qui ont causé ou auraient pu causer chez un patient un dommage modéré à un organe, une atteinte fonctionnelle modérée
+ou des dommages sévères;
 
 b.
 
@@ -1702,6 +1716,11 @@ des limites de dose qui leur sont applicables;
 c.
 
 des dangers pour la santé que leur activité comporte;
+23
+
+814.501
+
+Protection de l’équilibre écologique
 
 d.
 
@@ -1711,12 +1730,7 @@ e.
 
 des risques d’une exposition pour les enfants à naître.
 
-23
-
-814.501
 Art. 52
-
-Protection de l’équilibre écologique
 
 Catégories
 
@@ -1776,9 +1790,6 @@ professionnellement exposées aux radiations.
 3 Depuis le moment où la grossesse est connue jusqu’à son terme, l’exposition aux
 
 rayonnements de la femme enceinte doit être déterminée chaque mois.
-4 Le DFI, en accord avec l’IFSN, fixe quand les femmes enceintes doivent être
-
-munies d’un dosimètre individuel actif supplémentaire.
 
 24
 
@@ -1786,6 +1797,9 @@ Radioprotection. O
 
 814.501
 
+4 Le DFI, en accord avec l’IFSN, fixe quand les femmes enceintes doivent être
+
+munies d’un dosimètre individuel actif supplémentaire.
 5 Les femmes enceintes doivent à leur demande être dispensées des activités sui-
 
 vantes:
@@ -1817,7 +1831,7 @@ Surveillance médicale
 1 Le titulaire de l’autorisation doit faire réaliser des investigations médicales con-
 
 formément à l’art. 11a de l’ordonnance du 19 décembre 1983 sur la prévention des
-accidents (OPA)26.
+accidents (OPA)28.
 2 La CNA peut assujettir des employés aux prescriptions sur la prévention dans le
 
 domaine de la médecine du travail visées aux art. 70 à 89 OPA.
@@ -1840,6 +1854,8 @@ autant que la dose cumulée au cours des cinq dernières années, y compris l’
 cours, soit inférieure à 100 mSv.
 3 Les limites de dose équivalente suivantes s’appliquent à ces personnes:
 
+28
+
 a.
 
 pour le cristallin: 20 mSv par année civile ou 100 mSv pour la somme des
@@ -1850,20 +1866,19 @@ b.
 
 pour la peau, les mains et les pieds: 500 mSv par année civile.
 
-4 Les personnes professionnellement exposées aux radiations venant de l’étranger ne
-
-doivent pas accumuler une dose efficace de plus de 20 mSv par année civile en
-Suisse, déduction faite de la dose déjà reçue durant l’année civile en cours.
-26
-
 RS 832.30
 
 25
 
 814.501
-Art. 57
 
 Protection de l’équilibre écologique
+
+4 Les personnes professionnellement exposées aux radiations venant de l’étranger ne
+
+doivent pas accumuler une dose efficace de plus de 20 mSv par année civile en
+Suisse, déduction faite de la dose déjà reçue durant l’année civile en cours.
+Art. 57
 
 Limite de dose pour les personnes jeunes et les femmes enceintes
 
@@ -1925,16 +1940,17 @@ les données relatives à la dosimétrie biologique.
 4 S’il s’agit d’un employé, le médecin communique les données aussi à la CNA.
 5 La CNA ou, pour les personnes qui ne sont pas sous contrat de travail, l’autorité de
 
-surveillance prend les mesures nécessaires. Elle peut décréter une exclusion temporaire ou définitive de travaux effectués en tant que personne professionnellement
-exposée aux radiations.
+surveillance prend les mesures nécessaires. Elle peut décréter une exclusion tempo-
 
 26
 
 Radioprotection. O
 
-Art. 60
-
 814.501
+
+raire ou définitive de travaux effectués en tant que personne professionnellement
+exposée aux radiations.
+Art. 60
 
 Contraintes de dose
 
@@ -1991,10 +2007,6 @@ l’autorisation, de la dose de rayonnements par calcul.
 2 Le DFI, en accord avec l’IFSN, édicte des dispositions pour la détermination par
 
 calcul des doses de rayonnements.
-3 Dans le cas du personnel navigant, une détermination de la dose de rayonnements
-
-par calcul peut être effectuée par l’exploitant de la compagnie aérienne lui-même. Le
-logiciel utilisé à cet effet doit correspondre à l’état de la technique.
 
 27
 
@@ -2002,6 +2014,10 @@ logiciel utilisé à cet effet doit correspondre à l’état de la technique.
 
 Protection de l’équilibre écologique
 
+3 Dans le cas du personnel navigant, une détermination de la dose de rayonnements
+
+par calcul peut être effectuée par l’exploitant de la compagnie aérienne lui-même. Le
+logiciel utilisé à cet effet doit correspondre à l’état de la technique.
 Art. 63
 
 Seuil de notification par période de surveillance
@@ -2330,7 +2346,7 @@ date de naissance;
 c.
 
 numéro AVS au sens de l’art. 50c de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants27;
+l’assurance-vieillesse et survivants29;
 
 d.
 
@@ -2390,7 +2406,7 @@ Rapport
 
 dosimétrie individuelle.
 
-27
+29
 
 32
 
@@ -2409,7 +2425,7 @@ Utilisation des données à des fins de recherche
 
 1 L’OFSP peut utiliser les données personnelles consignées dans le registre dosimé-
 
-trique central à des fins de recherche sur les effets des rayonnements et sur la radioprotection ou les mettre, sur demande, à la disposition de tiers à cette fin. Les dispositions de la LRH28 sont applicables.
+trique central à des fins de recherche sur les effets des rayonnements et sur la radioprotection ou les mettre, sur demande, à la disposition de tiers à cette fin. Les dispositions de la LRH30 sont applicables.
 2 L’OFSP fournit les données personnelles uniquement sous une forme anonymisée,
 
 sauf si le requérant démontre que:
@@ -2460,7 +2476,7 @@ pour la limitation et le contrôle de l’exposition aux rayonnements.
 travaux avec des matières radioactives dont l’activité excède la limite
 d’autorisation, à l’exception des sources radioactives scellées, doivent être exécutés
 
-28
+30
 
 RS 810.30
 
@@ -2791,7 +2807,7 @@ Exigences concernant les instruments de mesure des rayonnements
 ionisants
 
 Les instruments de mesure des rayonnements ionisants sont soumis à l’ordonnance
-du 15 février 2006 sur les instruments de mesure29 et à ses dispositions d’exécution
+du 15 février 2006 sur les instruments de mesure31 et à ses dispositions d’exécution
 édictées par le Département fédéral de justice et police (DFJP) en accord avec le
 DFI et le Département fédéral de l’environnement, des transports, de l’énergie et de
 la communication (DETEC).
@@ -2802,7 +2818,7 @@ des rayonnements ionisants
 
 Le DFI, en accord avec l’IFSN, réglemente:
 
-29
+31
 
 38
 
@@ -2864,7 +2880,7 @@ récipient.
 3 Le marquage doit indiquer ou permettre de déterminer le radionucléide, l’activité,
 
 la date de construction, la date de la mesure et, le cas échéant, la classification selon
-la norme ISO 291930.
+la norme ISO 291932.
 4 L’autorité de surveillance peut admettre des exceptions aux al. 1 à 3 lorsqu’il n’est
 
 pas possible d’apposer un marquage ou lorsque l’on emploie un récipient réutilisable.
@@ -2874,7 +2890,7 @@ Exigences complémentaires pour la mise sur le marché
 
 1 Toute source radioactive scellée doit être soumise, avant sa mise sur le marché, à
 
-un contrôle d’étanchéité et d’absence de contamination. Ce contrôle doit être effec30
+un contrôle d’étanchéité et d’absence de contamination. Ce contrôle doit être effec32
 
 ISO 2919, édition 2012-02-15, Radioprotection – Sources radioactives scellées –
 Exigences générales et classification. Les normes techniques ISO citées dans la présente
@@ -2891,7 +2907,7 @@ Protection de l’équilibre écologique
 tué par un service accrédité pour cette tâche ou reconnu par l’autorité de surveillance.
 2 L’enveloppe des sources radioactives scellées dont l’activité excède le centuple de
 
-la limite d’autorisation doit répondre aux exigences de la norme ISO 291931 correspondant à l’application envisagée et être classifiée en conséquence.
+la limite d’autorisation doit répondre aux exigences de la norme ISO 291933 correspondant à l’application envisagée et être classifiée en conséquence.
 3 Lorsque les circonstances le justifient, l’autorité de surveillance peut admettre des
 
 exceptions aux al. 1 et 2 ou exiger des contrôles de qualité supplémentaires.
@@ -2952,7 +2968,7 @@ chacune des sources radioactives scellées de haute activité, et le cas échéa
 récipient de protection, se trouve dans un bon état et effectivement à l’endroit où elle
 est utilisée ou stockée. Il notifie le résultat du contrôle à l’autorité délivrant les
 autorisations.
-31
+33
 
 40
 
@@ -3075,7 +3091,7 @@ trois nucléides présentant la limite d’autorisation la plus faible);
 
 c.
 
-l’activité totale par radionucléide en Bq32;
+l’activité totale par radionucléide en Bq34;
 
 d.
 
@@ -3101,7 +3117,7 @@ contrôler selon une procédure adéquate, dans le cadre de leur exploitation ou
 préparation à l’exportation, l’éventuelle présence de telles matières radioactives et,
 le cas échéant, de les placer en sécurité dans un lieu adéquat. Ceci s’applique notamment:
 
-32
+34
 
 42
 
@@ -3141,7 +3157,7 @@ art. 111 à 116;
 
 b.
 
-de matières qui ont été libérées ou rejetées dans l’environnement conformément à l’ordonnance du 22 juin 1994 sur la radioprotection33;
+de matières qui ont été libérées ou rejetées dans l’environnement conformément à l’ordonnance du 22 juin 1994 sur la radioprotection35;
 
 c.
 
@@ -3180,7 +3196,7 @@ respectée.
 3 Pour effectuer une moyenne des valeurs mesurées conformément aux al. 1 et 2 en
 
 vue de s’assurer que la limite de libération n’est pas dépassée ou que les valeurs
-33
+35
 
 [RO 1994 1947, 1995 4959 ch. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 ch. II 7,
 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153
@@ -3430,7 +3446,7 @@ Incinération avec l’accord de l’autorité délivrant les autorisations
 1 Les
 
 déchets radioactifs combustibles peuvent être incinérés, avec l’accord de
-l’autorité délivrant les autorisations, dans des installations pour le traitement thermique des déchets conformément à l’ordonnance du 4 décembre 2015 sur les déchets (OLED)34 lorsque:
+l’autorité délivrant les autorisations, dans des installations pour le traitement thermique des déchets conformément à l’ordonnance du 4 décembre 2015 sur les déchets (OLED)36 lorsque:
 a.
 
 le respect de la limite de libération est démontré par une surveillance de la
@@ -3474,7 +3490,7 @@ disponible. Ils doivent être séparés de ceux qui ne remplissent pas cette con
 
 a.
 
-34
+36
 
 emballés et entreposés de manière à empêcher le rejet incontrôlé de substances radioactives et à minimiser le risque d’incendie;
 RS 814.600
@@ -3804,7 +3820,7 @@ de surveillance transmet aux autorités concernées les informations
 concernant les défaillances qui sont nécessaires à l’exécution de leurs tâches.
 
 3 L’IFSN notifie à l’AIEA le classement de la défaillance à partir du niveau 2 sur
-l’échelle internationale des événements nucléaires (INES)35.
+l’échelle internationale des événements nucléaires (INES)37.
 
 Art. 129
 
@@ -3855,7 +3871,7 @@ avec augmentation de la radioactivité qui exige des mesures immédiates afin
 d’atténuer ou d’éviter des conséquences négatives graves pour la santé humaine et la
 sécurité, pour les conditions de vie et pour l’environnement.
 
-35
+37
 
 52
 
@@ -3879,7 +3895,7 @@ mière année est applicable au public.
 fonction de la situation, l’État-major fédéral Protection de la population
 (EMFP), compétent en cas d’événement de portée nationale concernant la protection
 de la population conformément à l’art. 2, al. 1, de l’ordonnance du 2 mars 2018 sur
-l’État-major fédéral Protection de la population (OEMFP)36, peut proposer au Conseil fédéral une baisse du niveau de référence.37
+l’État-major fédéral Protection de la population (OEMFP)38, peut proposer au Conseil fédéral une baisse du niveau de référence.39
 Art. 134
 
 Niveaux de référence pour les personnes astreintes
@@ -3887,7 +3903,7 @@ Niveaux de référence pour les personnes astreintes
 1 Dans les situations d’exposition d’urgence, un niveau de référence de 50 mSv par
 
 an s’applique aux personnes astreintes dans le cadre de leur engagement.
-2 En fonction de la situation l’EMFP38 peut proposer au Conseil fédéral des niveaux
+2 En fonction de la situation l’EMFP40 peut proposer au Conseil fédéral des niveaux
 
 de référence plus bas pour certaines activités des personnes astreintes.
 3 Un niveau de référence de 250 mSv par année est applicable pour sauver des vies
@@ -3915,13 +3931,13 @@ des centrales nucléaires.
 3 L’OFPP veille, en collaboration avec l’OFSP, aux préparatifs de l’organisation de
 
 prélèvement d’échantillons et de mesure conformément à l’art. 4a de l’ordonnance
-du 17 octobre 2007 sur la Centrale nationale d’alarme (OCENAL)39.
+du 17 octobre 2007 sur la Centrale nationale d’alarme (OCENAL)41.
 
-36
-37
 38
-
 39
+40
+
+41
 
 RS 520.17
 Nouvelle teneur selon le ch. II 4 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major
@@ -3939,7 +3955,7 @@ Protection de l’équilibre écologique
 
 4 L’OFSP est responsable de la préparation des mesures requises pour la protection
 de la santé de la population. La préparation des mesures de protection durant la
-phase aiguë au sens de l’OEMFP40 demeure réservée.
+phase aiguë au sens de l’OEMFP42 demeure réservée.
 5 L’OFSP veille au maintien des connaissances concernant le traitement des personnes fortement irradiées.
 6 L’OFSP et l’IFSN fixent, en collaboration avec la CENAL, les méthodes et les
 
@@ -3958,8 +3974,8 @@ ou prendre elles-mêmes de telles dispositions.
 
 pour la préparation des mesures de protection d’urgence et les informe des mesures
 prises.
-3 L’ordonnance du 20 octobre 2010 sur la protection d’urgence41 et l’ordonnance du
-18 août 2010 sur l’alarme42 s’appliquent à l’alerte et à l’alarme ainsi qu’à la préparation et à l’exécution des mesures de protection dans le cas d’une augmentation de la
+3 L’ordonnance du 20 octobre 2010 sur la protection d’urgence43 et l’ordonnance du
+18 août 2010 sur l’alarme44 s’appliquent à l’alerte et à l’alarme ainsi qu’à la préparation et à l’exécution des mesures de protection dans le cas d’une augmentation de la
 radioactivité au voisinage des installations nucléaires.
 
 Chapitre 3
@@ -3971,7 +3987,7 @@ Art. 137
 Obligation de notification
 
 L’OFSP notifie tout cas d’urgence à l’Organisation mondiale de la santé (OMS)
-conformément au Règlement sanitaire international (2005) du 23 mai 200543.
+conformément au Règlement sanitaire international (2005) du 23 mai 200545.
 Art. 138
 
 Obligation d’information
@@ -3979,11 +3995,11 @@ Obligation d’information
 L’autorité de surveillance veille à ce que les personnes concernées dans l’entreprise,
 le public et les cantons concernés soient informés à temps des situations d’urgence.
 
-40
-
-41
 42
+
 43
+44
+45
 
 54
 
@@ -4004,7 +4020,7 @@ Détermination des doses de rayonnements
 
 1 L’OFSP est responsable du calcul, du bilan et de la vérification des doses de
 
-rayonnements reçues par le public. Durant la phase aiguë, cette responsabilité incombe à la CENAL conformément à l’OEMPF44.
+rayonnements reçues par le public. Durant la phase aiguë, cette responsabilité incombe à la CENAL conformément à l’OEMPF46.
 2 Les coefficients de dose indiqués aux annexes 5 et 6 sont applicables au calcul
 
 simplifié des doses.
@@ -4014,9 +4030,9 @@ Conduite dans les situations d’exposition d’urgence
 
 1 L’EMFP est chargé de la conduite dans les situations d’exposition d’urgence selon
 
-l’OEMPF45. Il prend en compte la mise en œuvre de la prévention des situations
+l’OEMPF47. Il prend en compte la mise en œuvre de la prévention des situations
 d’urgence indiquée à l’art. 135.
-2 En cas d’événement, la CENAL engage l’organisation de prélèvement d’échantillons et de mesure conformément à l’art. 4a OCENAL46.
+2 En cas d’événement, la CENAL engage l’organisation de prélèvement d’échantillons et de mesure conformément à l’art. 4a OCENAL48.
 3 L’OFSP apporte son soutien à la CENAL dans l’élaboration des programmes de
 
 mesure.
@@ -4042,9 +4058,9 @@ Groupes de personnes
 
 mentionnées à l’art. 20, al. 2, let. b, LRaP:
 
-44
-45
 46
+47
+48
 
 a.
 
@@ -4167,7 +4183,7 @@ contre les accidents et la maladie.
 2 Si l’assurance obligatoire en cas d’accidents et les assurances privées n’offrent pas
 
 une couverture suffisante, la Confédération garantit l’octroi des prestations selon les
-dispositions de la loi fédérale du 19 juin 1992 sur l’assurance militaire47. On peut au
+dispositions de la loi fédérale du 19 juin 1992 sur l’assurance militaire49. On peut au
 besoin faire appel à l’assurance militaire pour l’exécution.
 3 Les personnes et les entreprises astreintes qui, du fait de leur activité, doivent
 
@@ -4205,7 +4221,7 @@ ainsi que la valeur de seuil visée à l’art. 156.
 pouvant aller jusqu’à 20 mSv par année civile, notamment lorsque les mesures
 visées à l’art. 171 l’exigent.
 
-47
+49
 
 RS 833.1
 
@@ -4491,7 +4507,7 @@ préventives de protection contre le radon et lors des assainissements.
 2 L’OFSP tient une liste sur laquelle les consultants en radon actifs en Suisse et au
 
 bénéfice d’une formation et d’une formation continue conformément à l’art. 183,
-let. c, sont inscrits sur demande. Il publie la liste48 et l’actualise régulièrement.
+let. c, sont inscrits sur demande. Il publie la liste50 et l’actualise régulièrement.
 Art. 162
 
 Base de données du radon
@@ -4505,13 +4521,12 @@ radon et des assainissements et pour effectuer des études statistiques et scien
 pour chaque bâtiment:
 a.
 
-48
+50
 
 localisation (coordonnées, numéro de parcelle);
 
 La liste peut être consultée gratuitement sur les pages Internet de l’OFSP à l’adresse
-www.bag.admin.ch > Thèmes > Santé humaine > Rayonnement, radioactivité & son >
-Radon > Conseil par des spécialistes en radon.
+www.ch-radon.ch > Conseil par des spécialistes en radon.
 
 61
 
@@ -4522,7 +4537,7 @@ Protection de l’équilibre écologique
 b.
 
 numéro de bâtiment (EGID) et numéro de logement (EWID) au sens de
-l’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements49;
+l’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements51;
 
 c.
 
@@ -4591,7 +4606,7 @@ bâtiments et les bâtiments transformés, l’autorité délivrant les autorisa
 construction, le maître d’ouvrage, aux exigences de la présente ordonnance concernant la protection contre le radon, pour autant que cela soit judicieux.
 2 Le propriétaire du bâtiment ou, dans le cas d’une nouvelle construction, le maître
 
-d’ouvrage, doit veiller à ce que des mesures de construction préventives correspon49
+d’ouvrage, doit veiller à ce que des mesures de construction préventives correspon51
 
 62
 
@@ -5294,7 +5309,7 @@ les installations nucléaires;
 
 b.
 
-les études géologiques visées à l’art. 35 de la LENu50;
+les études géologiques visées à l’art. 35 de la LENu52;
 
 c.
 
@@ -5306,7 +5321,7 @@ destination d’installations nucléaires.
 
 doute concernant la compétence. A cet effet elles se rencontrent régulièrement.
 
-50
+52
 
 RS 732.1
 
@@ -5323,7 +5338,7 @@ surveillance
 1 L’archivage de la documentation concernant l’octroi des autorisations, les adapta-
 
 tions de celles-ci et la surveillance se fonde sur la loi fédérale du 26 juin 1998 sur
-l’archivage51.
+l’archivage53.
 2 Les autorités de surveillance mettent à la disposition des autorités délivrant les
 
 autorisations, sur demande et en tout temps, la documentation dont ces dernières ont
@@ -5375,7 +5390,7 @@ Recours à des tiers
 L’OFSP peut confier l’exécution de contrôles à des tiers, notamment:
 a.
 
-51
+53
 
 72
 
@@ -5506,10 +5521,10 @@ cadre de la surveillance.
 
 mesures visé à l’art. 193, l’OFSP évalue la situation radiologique. Il calcule et
 contrôle les doses accumulées par la population. Sont réservées les dispositions de
-l’OEMPF52 applicables dans les situations d’exposition d’urgence.
+l’OEMPF54 applicables dans les situations d’exposition d’urgence.
 3 L’OFSP détermine l’exposition du public sur la base des annexes 3 et 6.
 
-52
+54
 
 74
 
@@ -5565,14 +5580,14 @@ Commission fédérale de radioprotection
 Art. 198
 1 La CPR est une commission consultative permanente au sens de l’art. 8a, al. 2,
 
-OLOGA53.
+OLOGA55.
 2 Elle tient lieu d’organe consultatif du Conseil fédéral, du DFI, du DETEC, du
 
 DDPS, de l’IFSN, des offices intéressés et de la CNA pour les questions liées à la
 radioprotection. Dans ce cadre elle assume les tâches suivantes:
 a.
 
-53
+55
 
 elle informe régulièrement la population sur la situation de la radioprotection
 en Suisse;
@@ -5596,7 +5611,7 @@ l’interprétation de ces résultats et les doses de rayonnements qui en résul
 
 c.
 
-elle élabore, en collaboration avec les associations professionnelles concernées, des recommandations visant à la justification des procédures diagnostiques ou thérapeutiques visées à l’art. 28, al. 1 et 2, et les publie54;
+elle élabore, en collaboration avec les associations professionnelles concernées, des recommandations visant à la justification des procédures diagnostiques ou thérapeutiques visées à l’art. 28, al. 1 et 2, et les publie56;
 
 d.
 
@@ -5645,11 +5660,11 @@ l’art. 103, ne déclare pas des marchandises radioactives ou fait intentionnel
 
 n’assume pas les tâches qui lui ont été assignées en vertu de l’art. 20, al. 2, let. b,
 LRaP.
-54
+56
 
 76
 
-www.bag.admin.ch/ksr-cpr
+www.ksr-cpr.ch
 
 Radioprotection. O
 
@@ -5663,7 +5678,7 @@ Abrogation d’un autre acte
 
 814.501
 
-L’ordonnance du 22 juin 1994 sur la radioprotection55 est abrogée.
+L’ordonnance du 22 juin 1994 sur la radioprotection57 est abrogée.
 Art. 201
 
 Modification d’autres actes
@@ -5711,7 +5726,7 @@ l’activité en question.
 
 al. 2, au moment de l’entrée en vigueur de la présente ordonnance peuvent être
 entreposés durant 30 ans supplémentaires au maximum sur la base d’une nouvelle
-55
+57
 
 [RO 1994 1947, 1995 4959 ch. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 ch. II 7,
 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153
@@ -5872,7 +5887,7 @@ K-40
 
 Protection de l’équilibre écologique
 
-Annexe 356
+Annexe 358
 (art. 2, al. 1, let. j, l et m, ainsi que 194, al. 3)
 
 Données pour la radioprotection opérationnelle, limites de libération, limites d’autorisation et valeurs directrices
@@ -6056,7 +6071,7 @@ N-13
 O-15
 F-18
 Na-22
-56
+58
 
 82
 
@@ -19433,10 +19448,10 @@ correspond à la valeur maximale obtenue pour les différents types (ou vitesses
 5 μm.
 N.B. Pour 12 radionucléides [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140,
 Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209], les valeurs de
-einh ne sont données ni dans les BSS IAEA ni dans le CD1 ICRP. Les valeurs pour ces radionucléides, dans l’ORaP du 22 juin 199457, étaient extraites du rapport NRPB-R245 de 1991; vu l’ancienneté de la source et
+einh ne sont données ni dans les BSS IAEA ni dans le CD1 ICRP. Les valeurs pour ces radionucléides, dans l’ORaP du 22 juin 199459, étaient extraites du rapport NRPB-R245 de 1991; vu l’ancienneté de la source et
 comme ces radionucléides sont de faible importance, il a été décidé de re-
 
-57
+59
 
 [RO 1994 1947, 1995 4959 ch. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 ch. II 7,
 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153
@@ -20074,7 +20089,6 @@ Seins
 Gonades
 Vessie
 Foie
-Œsophage
 
 0,12
 0,12
@@ -20082,7 +20096,6 @@ Foie
 0,12
 0,12
 0,08
-0,04
 0,04
 0,04
 123
@@ -20095,6 +20108,7 @@ Organe ou tissu
 
 Facteur de pondération des tissus, wT
 
+Œsophage
 Thyroïde
 Cerveau
 Peau
@@ -20102,6 +20116,7 @@ Surface des os
 Glande salivaire
 Autres
 
+0,04
 0,04
 0,01
 0,01
@@ -20152,7 +20167,6 @@ Equivalent de dose individuel Hp(d) (personal dose equivalent)
 individuel. L’unité de l’équivalent de dose individuel est le joule par kilogramme (J/kg) et porte le nom spécial sievert (Sv).
 1.11.2 L’équivalent de dose individuel en profondeur Hp(10) sert d’estimation de la
 dose efficace. L’équivalent de dose individuel en surface Hp(0.07) sert
-
 124
 
 Radioprotection. O
@@ -20288,14 +20302,9 @@ Radioprotection. O
 814.501
 
 2.3.4. La dose efficace est réputée égale à la somme:
-a.
-
-de l’équivalent de dose individuel en profondeur Hp(10) ou de l’équivalent
-de dose ambiant H*(10), et
-
-b.
-
-de la dose efficace engagée E50.
+a. de l’équivalent de dose individuel en profondeur Hp(10) ou de
+l’équivalent de dose ambiant H*(10), et
+b. de la dose efficace engagée E50.
 
 2.4
 
@@ -22229,7 +22238,7 @@ KH
 KH
 KH
 
-eing
+eing:
 
 Dose efficace engagée; temps d’intégration: 50 ans pour les adultes, 70 ans pour les enfants.
 Coefficients de dose tirés de: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann.
@@ -22242,7 +22251,7 @@ Coefficients de dose tirés de: ICRP Database of Dose Coefficients: Workers and 
 Downloads (AMAD = 1m)
 Tritium lié organiquement
 
-hing, organe
+hing, organe:
 
 [2]
 
@@ -22582,7 +22591,7 @@ Pu-241
 Am-241
 Cm-242
 Cm-244
-eimm
+eimm:
 
 Irradiation externe due au
 rayonnement des nuages
@@ -22642,12 +22651,12 @@ esol
 2.4E-12
 2.1E-12
 
-Coefficients de dose pour l’irradiation externe due à un
-nuage de grande étendue de forme hémisphérique
-esol
-Coefficients de dose pour l’irradiation externe due à un
-dépôt étendu sur une grande surface de sol
-valeurs nulles 0.0E+00 est indiqué pour des valeurs inférieures à
+Coefficients de dose pour l’irradiation externe due à
+un nuage de grande étendue de forme hémisphérique
+Coefficients de dose pour l’irradiation externe due à
+esol:
+un dépôt étendu sur une grande surface de sol
+valeurs nulles: 0.0E+00 est indiqué pour des valeurs inférieures à
 4.0E-19.
 
 814.501
@@ -22678,7 +22687,7 @@ Adulte
 
 HTO
 2,2E+03
-C-14 (org.58)
+C-14 (org.60)
 6,8E+01
 Na-22
 2,7E+01
@@ -22696,7 +22705,7 @@ Sr-90/Y-90
 1,1E+00
 Tc-99m
 1,4E+03
-I-131 (el.59)
+I-131 (el.61)
 2,0E+00
 Cs-137/Ba-137m 8,5E+00
 Pu-239
@@ -22768,8 +22777,8 @@ l’inhalation pour les enfants en bas âge, les enfants de 10 ans et les adulte
 eimm [(mSv/h)/(Bq/m3)] le cofficient d’immersion (indépendant de l’âge).
 Les coefficients d’inhalation et d’immersion proviennent des annexes 5 et 6.
 
-58
-59
+60
+61
 
 136
 
@@ -22946,7 +22955,7 @@ LIeau1, LIeau 2, … LIeau n: limites d’immission dans l’eau pour les radion
 
 Radioprotection. O
 
-Annexe 860
+Annexe 862
 (art. 46, al. 4, let. b, 80, al. 5, et 85, al. 5)
 
 Signalisation des secteurs contrôlés et surveillés
@@ -23004,7 +23013,7 @@ le signe de danger.
 
 3. Installations (p. ex., installations à rayons X, accélérateurs):
 
-60
+62
 
 a.
 
@@ -23049,7 +23058,7 @@ Valeurs d’activité pour la définition des sources radioactives
 scellées de haute activité
 Pour les radionucléides qui ne figurent pas dans le tableau ci-dessous, on utilisera la
 valeur D de la publication AIEA «Dangerous quantities of radioactive material (D
-values)» (Quantités dangereuses de matière radioactive (valeurs D)) (EPR-DVALUES 2006)61.
+values)» (Quantités dangereuses de matière radioactive (valeurs D)) (EPR-DVALUES 2006)63.
 Radionucléide
 
 Activité (TBq)
@@ -23064,7 +23073,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be62
+Pu-239/Be64
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -23088,9 +23097,9 @@ Yb-169
 2×101
 3×10-1
 
-61
+63
 
-62
+64
 
 Les publications de l’AIEA citées dans la présente ordonnance peuvent être consultées
 gratuitement en anglais sur le site Internet de l’AIEA à l’adresse: www.iaea.org > Publications.
@@ -23117,7 +23126,7 @@ IV
 
 Contamination de surface Csurf
 
-< 1.CS63
+< 1.CS65
 
 Csurf
 Csurf < 1.CS
@@ -23127,7 +23136,7 @@ Csurf ≥ 100.CS
 
 Contamination de l’air Cair
 
-Cair < 0,05.CA64
+Cair < 0,05.CA66
 0,05.CA ≤ Cair < 0,1.CA
 0,05.CA ≤ Cair < 0,1.CA
 0,1.CA ≤ Cair < 10.CA
@@ -23154,14 +23163,14 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-63
+65
 
 Valeur directrice (Bq/cm2) pour la contamination de surface selon l’annexe 3, colonne 12,
 ORaP, moyenne sur 100 cm2.
 Valeur directrice (Bq/m3) de l’activité durable dans l’air selon l’annexe 3, colonne 11,
 ORaP.
 
-64
+66
 
 142
 
@@ -23173,9 +23182,9 @@ Annexe 11
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…65
+…67
 
-65
+67
 
 Les mod. peuvent être consultées au RO 2017 4261.
 
