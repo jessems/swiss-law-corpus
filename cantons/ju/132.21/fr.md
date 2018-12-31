@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "132.21"
 title: "Loi concernant la circonscription de la République et Canton du Jura en trois districts"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45257/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/45259/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8435"
 format: "pdf"
 ---
@@ -22,15 +22,13 @@ arrête :
 
 Article premier Pour le service administratif de district, le territoire de la
 République et Canton du Jura est divisé en trois districts, à savoir2) :
-1.3)4)
-
-Le district de Delémont, ayant pour chef-lieu Delémont et
+1.3)4)5) Le district de Delémont, ayant pour chef-lieu Delémont et
 comprenant les communes suivantes :
 1. Commune municipale
 2. Commune municipale
 3. Commune municipale
 4. Commune mixte
-5. Commune municipale
+5. Commune mixte
 6. Commune mixte
 7. Commune mixte
 8. Commune municipale
@@ -43,11 +41,8 @@ comprenant les communes suivantes :
 15. Commune mixte
 16. Commune mixte
 17. Commune mixte
-18. Commune mixte
-19. Commune municipale
-20. Commune mixte
-21. Commune mixte
-
+18. Commune municipale
+19. Commune mixte
 2.2)
 
 de Boécourt
@@ -65,12 +60,10 @@ de Mervelier
 de Mettembert
 de Movelier
 de Pleigne
-de Rebeuvelier
 de Rossemaison
 de Saulcy
 de Soyhières
 de Val Terbi
-de Vellerat
 
 Le district des Franches-Montagnes, ayant pour chef-lieu
 Saignelégier et comprenant les communes suivantes :
@@ -80,6 +73,8 @@ Saignelégier et comprenant les communes suivantes :
 4. Commune mixte
 5. Commune municipale
 6. Commune mixte
+7. Commune municipale
+8. Commune mixte
 
 du Bémont
 des Bois
@@ -87,19 +82,17 @@ des Breuleux
 de la Chaux-des-Breuleux
 des Enfers
 des Genevez
+de Lajoux
+de Montfaucon
 1
 
 132.21
-7. Commune municipale
-8. Commune mixte
 9. Commune mixte
 10. Commune municipale
 11. Commune mixte
 12. Commune municipale
 13. Commune municipale
 
-de Lajoux
-de Montfaucon
 de Muriaux
 du Noirmont
 de Saignelégier
@@ -168,8 +161,7 @@ Delémont, le 11 septembre 1996
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Hubert Ackermann
-Le vice-chancelier : Jean-Claude
-Montavon
+Le vice-chancelier : Jean-Claude Montavon
 
 1)
 2)
@@ -178,6 +170,8 @@ Montavon
 
 4)
 
+5)
+
 RSJU 101
 Nouvelle teneur selon le ch. l de la loi du 17 septembre 2008, en vigueur depuis le
 1er janvier 2009
@@ -185,6 +179,8 @@ Nouvelle teneur selon le ch. l de la loi du 5 septembre 2012, en vigueur depuis 
 1er janvier 2013
 Nouvelle teneur selon le ch. I de la loi du 6 septembre 2017, en vigueur depuis le
 1er janvier 2018
+Nouvelle teneur selon le ch. I de la loi du 5 septembre 2018, en vigueur depuis le
+1er janvier 2019
 
 3
 
