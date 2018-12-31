@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37a"
 title: "Verordnung über die Zuordnung der Anstalten zu den Departementen"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37a/versions/2248/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37a/versions/3352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10197"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuordnung der Anstalten zu den Departementen
 
-vom 04.12.2012 (Stand 01.08.2013)
+vom 04.12.2012 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,6 +39,7 @@ beschliesst:
 - d. Gesundheits- und Sozialdepartement
   -  Luzerner Kantonsspital
   -  Luzerner Psychiatrie
+  -  Sozialversicherungszentrum
   -  Ausgleichskasse Luzern
   -  IV-Stelle Luzern
   -  Familienausgleichskasse des Kantons Luzern
@@ -63,6 +64,7 @@ G 2012 345
 |---|---|---|---|---|
 | Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | G 2012 345 |
 | § 1 Abs. 1, b. | 21.05.2013 | 01.08.2013 | geändert | G 2013 266 \| G 2015 213 |
+| § 1 Abs. 1, d., 2<sup>bis</sup> | 20.11.2018 | 01.01.2019 | eingefügt | G 2018-076 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -70,6 +72,7 @@ G 2012 345
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | G 2012 345 |
 | 21.05.2013 | 01.08.2013 | § 1 Abs. 1, b. | geändert | G 2013 266 \| G 2015 213 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, d., 2<sup>bis</sup> | eingefügt | G 2018-076 |
 
 [^1]: SRL Nr. 20
 [^2]: G 2003 135 (SRL Nr. 37a)
