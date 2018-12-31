@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.40"
 title: "Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "2018-08-25"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.40/versions/1534/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.40/versions/2548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ostschweizer Spitalvereinbarung
 
-vom 17.08.2011 (Stand 25.08.2018)
+vom 17.08.2011 (Stand 01.01.2019)
 
 von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK–Ost (AI, AR, GL, GR, SG, SH, TG und ZH) beschlossen[^1]
 
@@ -24,7 +24,7 @@ von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK�
 - a. die Spitalplanungen der Kantone der GDK-Ost (Vereinbarungskantone) zu koordinieren;
 - b. die Aufnahme von Angeboten ausserkantonaler Spitäler der Vereinbarungskantone auf die Spitalliste zu regeln;
 - c. den Standortkantonen von Universitäts- und Zentrumsspitälern einen Kostenbeitrag an ihre im überregionalem Interesse stehenden Aufwendungen für die universitäre Lehre und die Forschung zu leisten;
-- d. das Kostengutspracheverfahren für medizinisch indizierte ausserkantonale Hospitalisationen in Spitälern der Vereinbarungskantone im Sinne von Artikel 41 Absatz 3 KVG[^2] zu regeln.
+- d. das Kostengutspracheverfahren für medizinisch indizierte ausserkantonale Hospitalisationen in Spitälern der Vereinbarungskantone im Sinne von Art. 41 Abs. 3 KVG[^2] zu regeln.
 
 ###### Art. 2 Koordination der Spitalplanung
 
@@ -47,39 +47,13 @@ von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK�
 
 <sup>3</sup> Das Recht der Vereinbarungskantone auf Konzentration der Anzahl Leistungsaufträge pro Leistungsgruppe zur Optimierung der Gesamtversorgung, insbesondere für mengenmässig kleine und kostenintensive Leistungsbereiche, nach den Kriterien von Wirtschaftlichkeit und Qualität sowie das Recht zur Neuevaluation der Leistungserbringer, welche auf der Spitalliste einen Leistungsauftrag erhalten sollen, bleiben vorbehalten.
 
-<sup>4</sup> Innerhalb der nach Artikel 3 Absatz 2 zu erteilenden Leistungsaufträge können mengenmässig bedeutsame, klar definierte CHOP-, ICD- oder DRG-Einzelleistungen innerhalb einer Leistungsgruppe vom Wohnkanton in Absprache mit dem ausserkantonalen Spital vom Leistungsauftrag ausgenommen werden.
+<sup>4</sup> Innerhalb der nach Art. 3 Abs. 2 zu erteilenden Leistungsaufträge können mengenmässig bedeutsame, klar definierte CHOP-, ICD- oder DRG-Einzelleistungen innerhalb einer Leistungsgruppe vom Wohnkanton in Absprache mit dem ausserkantonalen Spital vom Leistungsauftrag ausgenommen werden.
 
-<sup>5</sup> Bei Leistungsgruppen, für die kein Leistungsauftrag nach Artikel 3 Absatz 2 erteilt wird, kann der Wohnkanton einem ausserkantonalen Spital einen Leistungsauftrag für spezifische, vertraglich vereinbarte Fälle erteilen, wenn diese Fälle wegen deren Komplexität innerkantonal nicht behandelt werden können.
+<sup>5</sup> Bei Leistungsgruppen, für die kein Leistungsauftrag nach Art. 3 Abs. 2 erteilt wird, kann der Wohnkanton einem ausserkantonalen Spital einen Leistungsauftrag für spezifische, vertraglich vereinbarte Fälle erteilen, wenn diese Fälle wegen deren Komplexität innerkantonal nicht behandelt werden können.
 
-<sup>6</sup> Der Wohnkanton bezahlt die Behandlung nach Artikel 3 Absatz 5, wenn er eine Kostengutsprache gemäss Artikel 5 erteilt hat.
+<sup>6</sup> Der Wohnkanton bezahlt die Behandlung nach Art. 3 Abs. 5, wenn er eine Kostengutsprache gemäss Art. 5 erteilt hat.
 
-###### Art. 4 Abgeltung der Kosten 2012 für universitäre Lehre und Forschung
-
-<sup>1</sup> Die Vereinbarungskantone leisten dem Kanton Zürich an seine Aufwendungen für die universitäre Lehre und die Forschung der drei Universitätsspitäler (USZ, Kinderspital Zürich, Balgrist) nach folgendem Rechnungsmodell Beiträge:
-
-- a. Pauschalbeitrag Fr. 3.– pro Einwohnerin bzw. Einwohner;
-- b. Beiträge in Abhängigkeit von den im Jahr 2009 beanspruchten Leistungen in der Höhe von Fr. 600.– pro gewichteten anrechenbaren Fall.
-
-<sup>2</sup> Die Wohnkantone leisten für die zugewiesenen Patientinnen und Patienten den Standortkantonen der Zentrumsspitäler (Kantonsspitäler Graubünden, Frauenfeld, Münsterlingen, St. Gallen, Schaffhausen und Winterthur, Ostschweizer Kinderspital sowie Stadtspital Triemli) Beitragsleistungen an ihre Aufwendungen für die universitären Lehre und die Forschung analog Artikel 4 Absatz 1 litera b in der Höhe von Fr. 200.– pro gewichteten anrechenbaren Fall.
-
-<sup>3</sup> Die anrechenbaren Fälle ergeben sich aufgrund der medizinisch notwendigen Behandlungen im KVG-Leistungsbereich mit gewichteter Fallschwere gemäss AP-DRG. Beim Kinderspital Zürich und beim Ostschweizer Kinderspital werden zusätzlich auch die Fälle im Bereich der IV, UV, MV angerechnet, unter Annahme desselben durchschnittlichen medizinisch indizierten Prozentanteils wie im KVG-Bereich.
-
-<sup>4</sup> Aufgrund der im Jahr 2009 erbrachten anrechenbaren Leistungen, der Bevölkerungszahlen und der Beiträge gemäss Artikel 4 Absatz 1 und 2 ergeben sich für die einzelnen Kantone die folgenden Ansprüche und Verpflichtungen (Beträge in Fr. 1 000.– gerundet):
-
-| Kantone | Fallbezogene Beiträge für Unispitäler | Einwohnerbezogene Beiträge für Unispitäler | Beiträge für ausserkantonale Zentrumsspitäler | Beiträge für eigene Zentrumsspitäler | Beiträge netto |
-|---|---|---|---|---|---|
-| AR | 80 | 159 | 268 | – | 507 |
-| AI | 6 | 47 | 91 | – | 145 |
-| GL | 234 | 115 | 53 | – | 402 |
-| GR | 480 | 576 | 85 | - 105 | 1 036 |
-| SG | 1 453 | 1 424 | 106 | - 614 | 2 369 |
-| SH | 529 | 227 | 70 | - 393 | 433 |
-| TG | 615 | 734 | 223 | - 72 | 1 500 |
-| ZH | - 3 397 | - 3 282 | 406 | - 119 | - 6 391 |
-
-<sup>.</sup>
-
-<sup>5</sup> Die Vereinbarungskantone überweisen dem Kanton Zürich die Netto-Beiträge hälftig per 30. Juni und per 31. Dezember 2012.
+###### Art. 4 \* …
 
 ###### Art. 5 Kostengutspracheverfahren
 
@@ -100,21 +74,13 @@ von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK�
 
 <sup>7</sup> Die Vereinbarungskantone halten ihre Spitäler an, Kostengutsprachegesuche den Wohnkantonen über die e-KoGu-Plattform (elektronische Kostengutsprache) einzureichen.
 
-###### Art. 6 Tarifzuschläge
-
-<sup>1</sup> Die Vereinbarungskantone halten ihre Universitäts- und/oder Zentrumsspitäler an, zur Mitfinanzierung ihrer Aufwendungen für die universitäre Lehre und die Forschung pro gewichteten Fall Tarifzuschläge von mindestens Fr. 1 200.– (Universitätsspitäler) und von mindestens Fr. 200.– (Zentrumsspitäler) wie folgt zu erheben:
-
-- a. bei medizinisch bedingten Hospitalisationen von Personen aus Nichtvereinbarungskantonen von den Wohnkantonen;
-- b. bei nicht medizinisch bedingten Hospitalisationen von Personen aus Nichtvereinbarungskantonen von den Wohnkantonen beziehungsweise von den Patienten beziehungsweise deren Versicherern;
-- c. bei nicht medizinisch bedingten ausserkantonalen Hospitalisationen von Personen aus Vereinbarungskantonen von den Patienten beziehungsweise deren Versicherern.
-
-<sup>2</sup> Bei Patienten aus Kantonen, die sich im Rahmen anderweitiger Vereinbarungen angemessen an den Kosten für universitäre Lehre und Forschung beteiligen, können die Spitäler auf die Erhebung der Zuschläge gemäss Absatz 1 litera a verzichten.
+###### Art. 6 \* …
 
 ###### Art. 7 Inkrafttreten / Dauer
 
 <sup>1</sup> Die Vereinbarung tritt per 1. Januar 2012 in Kraft sofern ihr alle Kantone der GDK–Ost beigetreten sind. Sie ersetzt die Ostschweizer Krankenhausvereinbarung vom 20. November 1995 beziehungsweise 8. November 1999.
 
-<sup>2</sup> Artikel 4 und 6 sind bis am 31. Dezember 2012 befristet[^3]. Die Vereinbarungskantone verpflichten sich, im ersten Quartal 2012 Verhandlungen über eine Anschlussregelung aufzunehmen.
+<sup>2</sup> Art. 4 und Art. 6 sind bis am 31. Dezember 2012 befristet[^3]. Die Vereinbarungskantone verpflichten sich, im ersten Quartal 2012 Verhandlungen über eine Anschlussregelung aufzunehmen. \*
 
 <sup>3</sup> Die Vereinbarung kann von jedem Vereinbarungskanton mit einer Kündigungsfrist von 6 Monaten jeweils auf das Jahresende gekündigt werden, jedoch frühestens auf den 31. Dezember 2014. Kündigt ein Kanton die Vereinbarung, so können die übrigen Vereinbarungskantone innert 60 Tagen eine Anschlusskündigung einreichen.
 
@@ -125,7 +91,10 @@ von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK�
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 17.08.2011 | 13.09.2011 | Erstfassung | 43/2011 |
+| Art. 4 | 14.08.2018 | 01.01.2019 | aufgehoben | 34/2018 (2) |
+| Art. 6 | 14.08.2018 | 01.01.2019 | aufgehoben | 34/2018 (2) |
+| Art. 7 Abs. 2 | 14.08.2018 | 01.01.2019 | geändert | 34/2018 (2) |
 
 [^1]: Beitritt des Kantons Thurgau mit RRB vom 13. September 2011.
-[^2]: SR 832.1
-[^3]: Mit RRB vom 14. August 2018 wurde die Geltungsdauer der Artikel 4 und 6 bis am 31. Dezember 2018 verlängert.
+[^2]: SR 832.10
+[^3]: Art. 4 und Art. 6 wurden durch Art. 3 der Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung vom 26. April 2018 (RB 832.50) aufgehoben.
