@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "642.21_Anhang"
 title: "Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang)"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/181387/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32148"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Konditionen EWN
 
 ANHANG1
 PREISKONDITIONEN - EINSPEISUNG
-Vergütungstarif - Tarif R 2018
+Vergütungstarif - Tarif R 2019
 
 Vergütungshöhe Wirkenergie
 exkl. MWST
@@ -32,7 +32,9 @@ Einfachtarif (Rp./kWh)
 16.0
 BFE
 
-PREISKONDITIONEN 2018 - ENERGIE
+PREISKONDITIONEN 2019 - ENERGIE
+Energie
+
 Tarif N
 
 Tarif L
@@ -49,21 +51,19 @@ Abgabe in Niederspannung 0.4 kV
 Einfachtarif
 Einfachtarif (Rp./kWh)
 
-7.70
+7.20
 
-7.70
+7.20
 
 Doppeltarif
 Hochtarif (Rp./kWh)
 Niedertarif (Rp./kWh)
 
-7.70
+7.20
 6.50
 
-7.70
+7.20
 6.50
-
-Energie
 
 6.90
 6.90
@@ -77,13 +77,15 @@ Niedertarif (Rp./kWh)
 6.90
 
 Ersatzenergie3
-Hochtarif (Rp./kWh)
-Niedertarif (Rp./kWh)
+Hoch- und Niedertarif vom 01.01.2019 – 31.03.2019 (Rp./kWh)
+Hoch- und Niedertarif vom 01.04.2019 – 30.09.2019 (Rp./kWh)
+Hoch- und Niedertarif vom 01.10.2019 – 31.12.2019 (Rp./kWh)
 
-7.50
-7.50
+9.00
+7.00
+9.00
 
-KONDITIONEN 2018 - NETZNUTZUNG
+KONDITIONEN 2019 - NETZNUTZUNG
 Netznutzung
 Abgabe in Niederspannung 0.4 kV
 Einfach- /Doppeltarif und Leistung
@@ -92,7 +94,8 @@ Arbeitspreis Hochtarif (Rp./kWh)
 Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
 Grundpreis Einfachtarif (CHF/Monat)
-Grundpreis Doppeltarif (CHF/Monat)
+
+Stand: 1. April 2019
 
 Tarif N
 
@@ -107,33 +110,36 @@ exkl. MWST
 exkl. MWST
 
 8.90
-6.90
+6.60
 5.00
 
 8.90
-6.90
+6.60
 5.00
 
-7.50
-10.50
+7.00
 
-7.50
-10.50
+7.00
 
-3.60
+3.40
 3.00
 4.80
-*69.00
-
-*davon CHF 48.10 Lastgangmessung
-*Telefonleitung vorausgesetzt
-Stand: 1. Januar 2018
 
 9
 
 642.21 Anhang
+Grundpreis Doppeltarif (CHF/Monat)
 
 Konditionen EWN
+
+10.50
+
+10.50
+
+*69.00
+
+*davon CHF 48.10 Lastgangmessung
+*Telefonleitung vorausgesetzt
 
 Abgabe in Mittelspannung 30 kV
 Doppeltarif und Leistung
@@ -172,36 +178,36 @@ Zuschlag ökologische Sanierungen
 Wasserkraft (Rp./kWh)
 Blindenergie (Rp./kVarh)
 
-1.00
-0.32
-2.20
-0.10
-
-1.00
-0.32
-2.20
-0.10
-
-1.00
-0.32
-2.20
-0.10
-
-4.50
-
-4.50
-
-4.50
-
-________________________
 1
 
-Fassung gemäss Verwaltungsratsbeschluss vom 17. August 2017, A 2017, 2053, in Kraft seit
-1. Januar 2018 bzw. ab der Dezemberablesung 2017
+1.00
+0.24
+2.20
+0.10
+
+1.00
+0.24
+2.20
+0.10
+
+1.00
+0.24
+2.20
+0.10
+
+4.50
+
+4.50
+
+4.50
+
+Fassung gemäss Verwaltungsratsbeschluss vom 20. August 2018, A 2019, 396, in Kraft
+seit 1. Januar 2019 beziehungsweise ab der Dezemberablesung 2018
 2
 BFE, Bundesamt für Energie, quartalsweise Veröffentlichung der Marktpreise
 3
-Falls die Energielieferung durch den Drittlieferanten nicht oder nicht umfassend abgewickelt
-wird, kommen die Preise für Ersatzenergielieferung für den Endkunden zur Anwendung
+Falls die Energielieferung durch den Drittlieferanten nicht oder nicht umfassend
+abgewickelt wird, kommen die Preise für Ersatzenergielieferung für den Endkunden
+zur Anwendung
 
 10
