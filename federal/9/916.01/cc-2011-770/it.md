@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20181201-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° dicembre 2018)
+del 26 ottobre 2011 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -98,8 +98,9 @@ Aliquote di dazio sullo zucchero
 lite dall’UFAG.7
 2 L’UFAG verifica mensilmente le aliquote di dazio e le stabilisce in modo che i
 prezzi dello zucchero importato, compresi le aliquote di dazio e il contributo al
-fondo di garanzia (art. 10 della L dell’8 ott. 19828 sull’approvvigionamento del
-Paese; LAP), corrispondano ai prezzi di mercato praticati nell’Unione europea.9
+fondo di garanzia (art. 16 della legge del 17 giugno 20168 sull’approvvigionamento
+del Paese; LAP), corrispondano ai prezzi di mercato praticati nell’Unione europea,
+ma ammontino almeno a 7 franchi al quintale.9
 3 Se i prezzi, compresi le aliquote di dazio e il contributo al fondo di garanzia, varia-
 
 no all’interno di una determinata fascia di fluttuazione, non è necessario adeguare le
@@ -115,7 +116,6 @@ tassati, dei prezzi pubblicati dalla Commissione europea e delle informazioni ra
 6
 7
 8
-
 9
 
 2
@@ -125,11 +125,9 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 RS 632.10
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3931).
-[RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439,
-2006 2197 all. n. 48, 2010 1881 all. n. II 18, 2012 3655. RU 2017 3097 all. 2 n. I]. Vedi
-ora la LF del 17 giu. 2016 (RS 531).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3931).
+RS 531
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 al
+30 set. 2021 (RU 2018 4693).
 
 O sulle importazioni agricole
 
@@ -546,14 +544,11 @@ buite in funzione dell’ordine di accettazione della dichiarazione doganale.
 2bis Il contingente doganale n. 01 (Animali della specie equina) è scaglionato in due
 
 parti e liberato secondo scadenze. Le parti sono liberate come segue:
-a.
-
-1° gennaio–31 dicembre (1a parte): 3000 animali più il numero di animali
-stabilito in base a un eventuale aumento del contingente doganale conformemente all’allegato 1 numero 1;
-
+a.25 1° gennaio–31 dicembre (1a parte): 3000 animali più il numero di animali
+stabilito in base a un eventuale aumento del contingente doganale conformemente all’allegato 3 numero 1;
 b.
 
-1° ottobre–31 dicembre (2a parte): 822 animali.25
+1° ottobre–31 dicembre (2a parte): 822 animali.26
 
 3 I puledri accompagnati dalla giumenta (fino all’età di sei mesi) possono essere
 
@@ -566,7 +561,7 @@ temporanea; o
 b.
 
 il passaporto per equide di cui all’articolo 15c dell’ordinanza del 27 giugno
-199526 sulle epizoozie attesta che il puledro accompagna la madre.
+199527 sulle epizoozie attesta che il puledro accompagna la madre.
 
 Sezione 2:
 Importazione di cereali, alimenti per animali, paglia e merci dalla cui
@@ -577,22 +572,19 @@ Determinazione delle aliquote di dazio
 
 1 L’UFAG calcola le aliquote di dazio per i prodotti di cui all’allegato 2 come segue:
 
+a.
+
 25
 26
 27
-
-a.
+28
 
 per le merci con prezzo soglia è determinante la differenza tra il prezzo soglia o il valore indicativo d’importazione da un lato e la somma tra il prezzo
 della merce franco dogana svizzera, non tassato, e il contributo al fondo di
-garanzia (art. 10 LAP27) dall’altro;
+garanzia (art. 10 LAP28) dall’altro;
 
-b.
-
-per le merci dalla cui trasformazione si ottengono alimenti per animali,
-l’aliquota di dazio di cui alla lettera a deve essere moltiplicata per la quota,
-in percentuale, di alimenti per animali prodotta.
-
+Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4191).
 Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
 RS 916.401
 RS 531
@@ -600,16 +592,21 @@ RS 531
 9
 
 916.01
+b.
 
 Produzione agricola
 
+per le merci dalla cui trasformazione si ottengono alimenti per animali,
+l’aliquota di dazio di cui alla lettera a deve essere moltiplicata per la quota,
+in percentuale, di alimenti per animali prodotta.
+
 2 Contemporaneamente all’adeguamento delle aliquote di dazio di cui al capoverso
 
-1, la Direzione generale delle dogane adegua le aliquote di dazio di cui all’articolo 14 capoverso 3 della legge federale del 18 marzo 200528 sulle dogane.
+1, la Direzione generale delle dogane adegua le aliquote di dazio di cui all’articolo 14 capoverso 3 della legge federale del 18 marzo 200529 sulle dogane.
 3 Per
 
 i prodotti agricoli e i prodotti trasformati, il Dipartimento federale
-dell’economia, della formazione e della ricerca (DEFR)29 può stabilire valori di resa
+dell’economia, della formazione e della ricerca (DEFR)30 può stabilire valori di resa
 sulla base della loro composizione.
 
 4 Per i miscugli di foraggi delle voci di tariffa 2309.9011, 2309.9081, 2309.9082 e
@@ -631,12 +628,12 @@ umana) non è disciplinata.
 
 utilizzati per l’alimentazione umana nella misura di almeno il 15 per cento nel caso
 dell’avena commestibile e dell’orzo commestibile e di almeno il 45 per cento nel
-caso del granoturco commestibile.30
+caso del granoturco commestibile.31
 3 Chi
 
 importa cereali grezzi secondo il capoverso 2 sottostà alle disposizioni
 sull’impegno d’impiego di cui agli articoli 51–54 dell’ordinanza del 1° novembre
-200631 sulle dogane.32
+200632 sulle dogane.33
 
 Art. 30
 
@@ -649,16 +646,9 @@ all’ADC deve essere utilizzato per fabbricare prodotti della macinazione. Ques
 ultimi devono essere utilizzati come semolino da cucina per l’alimentazione umana
 oppure come friscello per produrre paste alimentari; nella media di un trimestre
 civile almeno il 96 per cento del friscello deve essere utilizzato a questo scopo.
-3 Chi
-
-importa grano duro secondo il capoverso 2 sottostà alle disposizioni
-sull’impegno d’impiego di cui agli articoli 51–54 dell’ordinanza del 1° novembre
-200633 sulle dogane.34
-
-28
 29
-
 30
+
 31
 32
 33
@@ -674,13 +664,18 @@ Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 201
 RS 631.01
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4545).
-RS 631.01
 
 O sulle importazioni agricole
 
-Art. 31
-
 916.01
+
+3 Chi
+
+importa grano duro secondo il capoverso 2 sottostà alle disposizioni
+sull’impegno d’impiego di cui agli articoli 51–54 dell’ordinanza del 1° novembre
+200634 sulle dogane.35
+
+Art. 31
 
 Contingente doganale di cereali panificabili
 
@@ -708,7 +703,7 @@ va versata posticipatamente l’aliquota di dazio determinante.
 articoli 29 capoverso 2 e 30 capoverso 2 o non utilizza i prodotti della macinazione
 conformemente all’articolo 30 capoverso 2, sulla differenza è percepita posticipatamente l’aliquota di dazio fuori contingente (ADFC) applicabile nel momento in cui
 sorge l’obbligazione doganale. Se tale momento non può essere determinato, si
-applica l’aliquota di dazio più elevata valida nel trimestre in oggetto.35
+applica l’aliquota di dazio più elevata valida nel trimestre in oggetto.36
 3 Se un’azienda di trasformazione non rispetta, per motivi qualitativi, i valori minimi
 
 di resa di cui all’articolo 30 capoverso 2, sulla differenza è percepita posticipatamente l’aliquota di dazio della voce di tariffa 1101.0059 applicabile nel momento in cui
@@ -726,7 +721,9 @@ funzione del minor valore dell’alimento per animali.
 
 34
 35
+36
 
+RS 631.01
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4545).
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
@@ -760,7 +757,7 @@ Attribuzione delle quote del contingente doganale parziale
 
 1 Le quote del contingente doganale parziale n. 07.1 sono attribuite agli aventi diritto
 
-a una quota di contingente conformemente al regolamento del 22 dicembre 193336
+a una quota di contingente conformemente al regolamento del 22 dicembre 193337
 concernente le importazioni in Svizzera dei prodotti delle zone franche.
 2 Il contingente doganale parziale n. 07.2 è messo all’asta in due parti; la prima, pari
 
@@ -769,7 +766,7 @@ seconda, pari a 200 tonnellate, da importare durante il secondo semestre del per
 di contingentamento.
 3 Le quote del contingente doganale parziale n. 07.3 sono attribuite in funzione
 
-dell’ordine di entrata delle domande.37
+dell’ordine di entrata delle domande.38
 4 Il contingente doganale parziale n. 07.4, pari a 100 tonnellate, è messo all’asta.
 
 Nell’ambito del contingente doganale parziale n. 07.4 il burro può essere importato
@@ -780,7 +777,7 @@ dell’ordine di accettazione della dichiarazione doganale.
 6 La ripartizione del contingente doganale parziale n. 07.6 non è disciplinata.
 7 La ripartizione del contingente doganale n. 08 non è disciplinata.
 
-Art. 35a38
+Art. 35a39
 
 Importazione di merci del contingente doganale parziale n. 07.3
 
@@ -796,9 +793,9 @@ hanno importato per proprio conto merci del contingente doganale parziale n. 07.
 con un peso lordo di almeno 100 chilogrammi all’ADFC o all’ADC. Sono considerate prove le copie delle dichiarazioni doganali nelle quali il richiedente è indicato
 quale importatore.
 
-36
 37
 38
+39
 
 12
 
@@ -827,7 +824,7 @@ In caso di insufficiente approvvigionamento del mercato indigeno, l’UFAG può
 aumentare temporaneamente i contingenti doganali parziali n. 07.2 e n. 07.4 dopo
 aver sentito le cerchie interessate.
 
-Sezione 4:39 Importazione di patate e prodotti a base di patate
+Sezione 4:40 Importazione di patate e prodotti a base di patate
 Art. 37
 
 Categorie di merce del contingente doganale parziale n. 14.4
@@ -870,7 +867,7 @@ Aumento dei contingenti doganali parziali
 In caso di insufficiente approvvigionamento del mercato indigeno, l’UFAG può
 aumentare temporaneamente i contingenti doganali parziali n. 14.1 a 14.4 dopo aver
 sentito le cerchie interessate.
-39
+40
 
 Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017, gli art. 40
 cpv. 3, 4, 5 e 41 cpv. 1 lett. c entrano in vigore il 1° gen. 2018 (RU 2016 4083).
@@ -962,18 +959,18 @@ Abrogato
 Capitolo 5:
 Deroghe all’obbligo del permesso d’importazione, margini di tolleranza
 Sezione 1: Prodotti agricoli senza contingente doganale
-Art. 4440
+Art. 4441
 
 Deroghe nel traffico commerciale
 
 I prodotti agricoli per i quali non esiste un contingente doganale secondo l’allegato 3
 possono essere importati senza PGI fino a 20 chilogrammi lordi.
-Art. 4541
+Art. 4542
 
 Deroghe nel traffico turistico
 
 Le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del
-18 marzo 200542 sulle dogane possono essere importate senza PGI.
+18 marzo 200543 sulle dogane possono essere importate senza PGI.
 
 Sezione 2: Prodotti agricoli con contingente doganale
 Art. 46
@@ -999,9 +996,9 @@ autorizzare l’importazione all’ADC.
 3 Le importazioni di cui al capoverso 2 non sono computate sul contingente doga-
 
 nale da ripartire.
-40
 41
 42
+43
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6107).
@@ -1018,18 +1015,18 @@ Produzione agricola
 4 D’intesa con l’AFD, l’UFAG può delegare agli uffici doganali, interamente o
 
 parzialmente, la competenza di concedere permessi secondo il capoverso 2.
-Art. 4743
+Art. 4744
 
 Deroghe nel traffico turistico
 
 1 I prodotti agricoli per i quali esiste un contingente doganale di cui all’allegato 3
 
 possono essere importati senza PGI se si tratta di merci del traffico turistico ai sensi
-dell’articolo 16 capoverso 2 della legge del 18 marzo 200544 sulle dogane.
+dell’articolo 16 capoverso 2 della legge del 18 marzo 200545 sulle dogane.
 2 Le importazioni secondo il capoverso 1 non sono computate sul contingente doga-
 
 nale da ripartire.
-Art. 4845
+Art. 4846
 
 Capitolo 6:
 Rilevazione dei dati, tasse e provvedimenti di salvaguardia
@@ -1047,13 +1044,12 @@ alla situazione del mercato.
 2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed
 essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
-Art. 50
+Art. 5047
 
 Obbligo di versare le tasse e aliquote delle tasse
 
-L’attribuzione e l’amministrazione di quote di contingenti doganali per importazioni
-con PGI sottostanno al versamento di una tassa per ogni lotto che è stato sottoposto a
-imposizione. Le aliquote delle tasse sono disciplinate nell’allegato 6.
+Le importazioni con PGI sottostanno al versamento di una tassa. Si applicano le
+aliquote delle tasse di cui all’allegato 6.
 Art. 51
 
 Provvedimenti di salvaguardia
@@ -1065,10 +1061,10 @@ clausole di salvaguardia previste da accordi internazionali nel settore agricolo
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
 
 federale, il DEFR decide dell’applicazione.
-
-43
 44
 45
+46
+47
 
 16
 
@@ -1076,6 +1072,8 @@ Nuovo testo giusta l’all. all’O del 2 apr. 2014, in vigore dal 1° lug. 2014
 (RU 2014 979).
 RS 631.0
 Abrogato dall’all. all’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4693).
 
 O sulle importazioni agricole
 
@@ -1105,7 +1103,7 @@ Art. 53
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 7 dicembre 199846 sulle importazioni agricole è abrogata.
+1 L’ordinanza del 7 dicembre 199848 sulle importazioni agricole è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 7.
 
 Art. 54
@@ -1114,7 +1112,7 @@ Disposizione transitoria
 
 Nel 2012 l’attribuzione delle quote di contingente secondo l’articolo 24 avviene
 conformemente al diritto anteriore.
-Art. 54a47
+Art. 54a49
 
 Disposizione transitoria della modifica del 26 ottobre 2016
 
@@ -1126,9 +1124,9 @@ Disposizione transitoria della modifica del 26 ottobre 2016
 tavola) secondo l’articolo 40 capoversi 3 lettera b e 4 per il periodo di contingentamento 2018 viene utilizzata soltanto la quantità importata nel periodo dal 1° gennaio
 al 30 giugno 2017.
 
-46
+48
 
-47
+49
 
 [RU 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 all. n. 14 2583, 2002 1482
 1789 2506 3486, 2003 529 all. n. 6 5397, 2004 3055, 2005 503 all. n. 5, 2006 867 all. n. 5
@@ -1140,7 +1138,7 @@ Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2
 17
 
 916.01
-Art. 54b48
+Art. 54b50
 
 Produzione agricola
 
@@ -1154,10 +1152,10 @@ Art. 55
 Entrata in vigore e scadenza
 
 1 La presente ordinanza entra in vigore il 1° gennaio 2012.
-2 L’articolo 36 ha effetto sino al 31 dicembre 2018.49
+2 L’articolo 36 ha effetto sino al 31 dicembre 2018.51
 
-48
-49
+50
+51
 
 18
 
@@ -1169,7 +1167,7 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 201
 
 O sulle importazioni agricole
 
-Allegato 150
+Allegato 152
 (art. 1 cpv. 1, 4, 5 cpv. 1, 7, 10, 13 cpv. 2, 27 cpv. 1, 32 cpv. 1, 34 e 37 cpv. 3)
 
 Elenco delle aliquote di dazio applicabili all’importazione di
@@ -1202,7 +1200,7 @@ Voce di tariffa
 0101.9093
 0101.9099
 
-50
+52
 
 Aliquota di dazio
 per capo
@@ -1224,9 +1222,9 @@ apr. 2014 (RU 2014 979 1201), dal n. II dell’O del 29 ott. 2014 (RU 2014 4001)
 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale (RU 2016
 2445), dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3319), dal n. II dell’O del 26
 ott. 2016 (RU 2016 4083), dal n. I dell’O dell’UFAG del 19 mag. 2017 (RU 2017 3235),
-dal n. I dell’O del DEFR del 9 giu. 2017 (RU 2017 3499), dal n. II dell’O del 18 ott. 2017
-(RU 2017 6107) e dal n. I dell’O dell’UFAG del 20 ago. 2018, in vigore dal 1° set. 2018
-(RU 2018 3045).
+dal n. I dell’O del DEFR del 9 giu. 2017 (RU 2017 3499), dai n. II delle O del 18 ott.
+2017 (RU 2017 6107), del 31 ott. 2018 (RU 2018 4191) e del 30 nov. 2018, in vigore dal
+1° gen. 2019 (RU 2018 4693).
 
 19
 
@@ -1240,9 +1238,11 @@ Per l’importazione degli animali di seguito elencati e di sperma di bovini è 
 31 ottobre 2012 sull’allevamento di animali (OAlle; RS 916.310).
 Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione dei
 contingenti doganali sono contenute nell’OAlle.
-[1]Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella
-tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote
-di dazio applicabili.
+[1]
+
+Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
+
 Voce di tariffa
 
 Aliquota di dazio
@@ -1272,7 +1272,7 @@ per capo:
 0104.1010
 0104.2010
 
-2500.00
+1500.00
 1500.00
 
 1500.00
@@ -7918,15 +7918,15 @@ Informazioni complementari
 18.70
 18.70
 0.00
-0.50
-0.60
-1.30
-5.20
-1.30
+1.60
+2.10
+4.50
+5.60
+4.50
 0.00
 0.00
 0.00
-0.60
+2.10
 18.70
 18.70
 0.00
@@ -8123,7 +8123,7 @@ necessario un PGI
 
 O sulle importazioni agricole
 
-Allegato 251
+Allegato 253
 (art. 4 e 28)
 
 Aliquote di dazio dei disciplinamenti di mercato:
@@ -8172,7 +8172,7 @@ tariffa
 1103.1993
 1104.1220
 1104.1929
-51
+53
 
 Aliquota di Voce di
 dazio per tariffa
@@ -9166,8 +9166,8 @@ sono contrassegnate con «*».
 
 Produzione agricola
 
-Allegato 352
-(art. 10)
+Allegato 354
+(art. 10 e 27 cpv. 2bis lett. a)
 
 Contingenti doganali interi e parziali
 1. Disciplinamento del mercato: animali della specie equina
@@ -9176,20 +9176,17 @@ doganale n.
 [1]
 
 Prodotto
+[1]
 
 01
 
 Animali della specie equina
-Aumento temporaneo del contingente doganale per il
-201253
 
-[1]
-
-Volume del contingente doganale (capi)
+Volume del contingente
+doganale (capi)
 [1]
 
 3822
-400
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale.
 
@@ -9241,9 +9238,7 @@ Sperma di toro (dosi/unità di applicazione)
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
-52
-
-53
+54
 
 64
 
@@ -9251,9 +9246,9 @@ Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
 (RU 2015 1759), dal n. II dell’O del 26 ott. 2016 (RU 2016 4083), dal n. I cpv. 1
 dell’O del 9 dic. 2016 (RU 2016 4947), dai n. I delle O dell’UFAG del 12 dic. 2016
 (RU 2016 4951), del 27 mar. 2017 (RU 2017 2245), dal n. I dell’O del 18 ott. 2017
-(RU 2017 6113), dal n. II dell’O del 18 ott. 2017 (RU 2017 6107) e dal n. I dell’O
-dell’UFAG del 12 ott. 2018, in vigore dal 1° nov. 2018 (RU 2018 3541).
-Con effetto dal 1° lug. 2012.
+(RU 2017 6113), dal n. II dell’O del 18 ott. 2017 (RU 2017 6107), dal n. I dell’O
+dell’UFAG del 12 ott. 2018 (RU 2018 3541) e dal n. II dell’O del 31 ott. 2018, in vigore
+dal 1° gen. 2019 (RU 2018 4191).
 
 O sulle importazioni agricole
 
@@ -9822,7 +9817,7 @@ Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono comp
 
 Produzione agricola
 
-Allegato 454
+Allegato 455
 (art. 31 cpv.2)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9845,7 +9840,7 @@ contingente
 4 settembre – 31 dicembre
 6 novembre – 31 dicembre
 
-54
+55
 
 72
 
@@ -9855,9 +9850,9 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 6 nov. 2017, in vigore dal 1
 O sulle importazioni agricole
 
 916.01
-Allegato 555
+Allegato 556
 
-55
+56
 
 Abrogato dall’all. all’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
 
@@ -9910,9 +9905,9 @@ Allegato 7
 (art. 53)
 
 Modifica del diritto vigente
-…56
+…57
 
-56
+57
 
 Le mod. possono essere consultate alla RU 2011 5325.
 
