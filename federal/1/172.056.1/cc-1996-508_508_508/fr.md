@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er janvier 2018)
+du 16 décembre 1994 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -68,6 +68,8 @@ c.
 
 les écoles polytechniques fédérales et leurs établissements de recherche;
 
+d.5 les services postaux et les services des automobiles de la Poste Suisse, pour
+autant que leurs activités ne concurrencent pas celles de tiers non soumis au
 RO 1996 508
 1
 RS 101
@@ -78,6 +80,9 @@ FF 1994 IV 995
 4
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er avr. 2015 (RO 2015 773; FF 2013 4861 4877).
+5
+Nouvelle teneur selon le ch. 3 de l’app. à la LF du 30 avr. 1997 sur l’organisation de la
+Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 1
 
@@ -85,8 +90,6 @@ Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 
 Conseil fédéral et administration fédérale
 
-d.5 les services postaux et les services des automobiles de la Poste Suisse, pour
-autant que leurs activités ne concurrencent pas celles de tiers non soumis au
 GPA6. En outre, les services des automobiles de la Poste Suisse ne sont
 soumis à la loi que pour les marchés qu’ils passent dans le cadre de l’activité
 qu’ils exercent en Suisse dans le domaine du transport de personnes;
@@ -95,7 +98,9 @@ f.8
 
 le Musée national suisse;
 
-g.9 l’Institut fédéral de métrologie.
+g.9 l’Institut fédéral de métrologie;
+h.10 l’établissement au sens de la loi du 16 juin 2017 sur les fonds de compensation11, à l’exception de l’administration de la fortune visée à l’art. 3 de ladite
+loi.
 2 Le Conseil fédéral désigne les organisations de droit public ou de droit privé opé-
 
 rant en Suisse dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications qui, ce faisant, tombent également sous le coup de cette loi selon le
@@ -110,12 +115,13 @@ Exceptions
 
 1 La présente loi n’est pas applicable:
 
-5
 6
 
 7
 8
 9
+10
+11
 
 2
 
@@ -137,25 +143,26 @@ d.
 aux marchés passés avec une organisation internationale sur la base d’une
 procédure spéciale;
 
-e.
-
-à l’acquisition d’armes, de munitions ou de matériel de guerre et à la réalisation d’infrastructures de combat et de commandement pour la défense générale et l’armée.
-
-Nouvelle teneur selon le ch. 3 de l’app. à LF du 30 avr. 1997 sur l’organisation de la
-Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 Nouvelle expression selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er avr. 2015 (RO 2015 773; FF 2013 4861 4877). Il a été tenu compte de cette mod. dans
 tout le texte.
-Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l’IFSN, en vigueur depuis le
-1er janv. 2009 (RO 2007 5635; FF 2006 8383).
-Introduite par l’art. 27 de la LF du 12 juin 2009 sur les musées et les collections, en
-vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
-Introduite par l’art. 26 ch. 1 de la LF de l’Ass. féd. du 17 juin 2011 sur l’Institut fédéral de
-métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
+Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l’IFSN, en vigueur depuis
+le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
+Introduite par l’art. 27 de la LF du 12 juin 2009 sur les musées et les collections,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
+Introduite par l’art. 26 ch. 1 de la LF de l’Ass. féd. du 17 juin 2011 sur l’Institut fédéral
+de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
+Introduite par le ch. II 1 de l’annexe à la L du 16 juin 2017 sur les fonds de compensation,
+en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+RS 830.2
 
 Marchés publics. LF
 
+e.
+
 172.056.1
+
+à l’acquisition d’armes, de munitions ou de matériel de guerre et à la réalisation d’infrastructures de combat et de commandement pour la défense générale et l’armée.
 
 2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions de la pré-
 
@@ -202,7 +209,7 @@ d’achat, de crédit-bail (leasing), de bail à loyer, de bail à ferme ou de l
 b.
 
 marché de services: un contrat entre un adjudicateur et un soumissionnaire
-concernant la fourniture d’une prestation selon l’appendice 1, annexe 4, deu
+concernant la fourniture d’une prestation selon l’appendice 1, annexe 4, du
 GPA;
 
 c.
@@ -228,6 +235,11 @@ a.
 b.
 
 230 000 francs pour les services;
+3
+
+172.056.1
+
+Conseil fédéral et administration fédérale
 
 c.
 
@@ -236,25 +248,14 @@ c.
 d.
 
 700 000 francs pour:
-
-3
-
-172.056.1
-
-Conseil fédéral et administration fédérale
-
-1.
-
-les fournitures et les services qui se rapportent à un adjudicateur désigné à l’art. 2, al. 2, LMP,
-les marchés que les services des automobiles de La Poste Suisse passent
+1. les fournitures et les services qui se rapportent à un adjudicateur désigné à l’art. 2, al. 2, LMP,
+2. les marchés que les services des automobiles de La Poste Suisse passent
 dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du
-transport de personnes.10
-
-2.
+transport de personnes.12
 
 2 Après entente avec le Département fédéral des finances (DFF), le Département
 
-fédéral de l’économie, de la formation et de la recherche11 adapte périodiquement
+fédéral de l’économie, de la formation et de la recherche13 adapte périodiquement
 ces valeurs seuils aux dispositions du GPA.
 Art. 7
 
@@ -298,22 +299,16 @@ Principes
 
 principes ci-après doivent être observés lors de la passation de marchés
 publics:
+a.
 
-10
+12
 
-11
+13
 
 4
 
-a.
-
 l’adjudicateur veille à l’égalité de traitement des soumissionnaires suisses et
 étrangers dans toutes les phases de la procédure;
-
-b.
-
-pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travail-
-
 Mis à jour selon l’art. 1 de l’O du DEFR du 22 nov. 2017 sur l’adaptation des valeurs
 seuils des marchés publics pour les années 2018 et 2019, en vigueur du 1er janv. 2018 au
 31 déc. 2019 (RO 2017 7267).
@@ -323,8 +318,11 @@ Marchés publics. LF
 
 172.056.1
 
-leurs et les conditions de travail. Les prescriptions en vigueur au lieu où la
+b.
+
+pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travailleurs et les conditions de travail. Les prescriptions en vigueur au lieu où la
 prestation est fournie sont déterminantes;
+
 c.
 
 il n’adjuge le marché qu’à un soumissionnaire garantissant à ses salariés
@@ -392,16 +390,17 @@ e.
 ils ont conclu des accords qui restreignent sensiblement ou qui suppriment
 toute concurrence efficace;
 
+5
+
+172.056.1
+
+Conseil fédéral et administration fédérale
+
 f.
 
 ils font l’objet d’une procédure de faillite.
 
-5
-
-172.056.1
 Art. 12
-
-Conseil fédéral et administration fédérale
 
 Spécifications techniques
 
@@ -478,7 +477,7 @@ l’objet d’un appel d’offres séparé.
 Poste Suisse, pour les marchés qu’ils passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes, peuvent rassembler dans
 une seule publication les marchés prévus durant une certaine période. Ils peuvent
 également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
-contrôle prévus à l’art. 10.12
+contrôle prévus à l’art. 10.14
 Art. 19
 
 Prescriptions de forme
@@ -519,13 +518,13 @@ Critères d’adjudication
 le délai de livraison, la qualité, le prix, la rentabilité, les coûts d’exploitation, le
 service après-vente, l’adéquation de la prestation, le caractère esthétique, le caractère
 écologique, la valeur technique et la formation de personnes en formation professionnelle initiale. Ce dernier critère ne peut être pris en considération que pour les
-marchés qui ne sont pas soumis à des accords internationaux.13
+marchés qui ne sont pas soumis à des accords internationaux.15
 
-12
-13
+14
+15
 
-Nouvelle teneur selon le ch. 3 de l’appendice à la LF du 30 avr. 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
+Nouvelle teneur selon le ch. 3 de l’appendice à la LF du 30 avr. 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er avr. 2015 (RO 2015 773; FF 2013 4861 4877).
 
@@ -537,14 +536,14 @@ Conseil fédéral et administration fédérale
 
 1bis Si l’adjudicateur a divisé en lots les prestations à acquérir, il peut décider qu’un
 soumissionnaire ne peut obtenir qu’un nombre limité de lots. Il le précise dans
-l’appel d’offres.14
+l’appel d’offres.16
 2 Les critères d’adjudication doivent figurer par ordre d’importance dans les docu-
 
 ments concernant l’appel d’offres.
 3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
 
 selon le critère du prix le plus bas.
-Art. 2215
+Art. 2217
 
 Conclusion du contrat
 
@@ -605,14 +604,15 @@ Publications
 
 1 Les publications paraîtront dans un organe désigné par le Conseil fédéral.
 
-14
-15
+16
+17
 
 8
 
 Introduit par le ch. 1 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, premier
 volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Marchés publics. LF
 
@@ -649,9 +649,9 @@ Droit applicable
 fédérale, à moins que la présente loi n’en dispose autrement.
 2 Les art. 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative16 ne sont pas applicables à la procédure de décision selon
+procédure administrative18 ne sont pas applicables à la procédure de décision selon
 la section 4.
-Art. 2717
+Art. 2719
 
 Recours
 
@@ -665,7 +665,7 @@ Art. 28
 Effet suspensif
 
 1 Le recours n’a pas effet suspensif.
-2 Sur demande, le Tribunal administratif fédéral peut accorder l’effet suspensif.18
+2 Sur demande, le Tribunal administratif fédéral peut accorder l’effet suspensif.20
 
 Art. 29
 
@@ -673,14 +673,16 @@ Décisions sujettes à recours
 
 Sont réputées décisions sujettes à recours:
 a.
-16
-17
 18
+19
+20
 
 l’adjudication ou l’interruption d’une procédure d’adjudication;
 RS 172.021
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 9
 
@@ -716,7 +718,7 @@ Art. 31
 Motifs de recours
 
 Le grief de l’inopportunité ne peut être invoqué dans la procédure de recours.
-Art. 3219
+Art. 3221
 
 Décision sur recours
 
@@ -727,7 +729,7 @@ des instructions impératives.
 
 naire, le tribunal se limite à constater dans quelle mesure la décision attaquée viole
 le droit fédéral.
-Art. 3320
+Art. 3322
 
 Révision
 
@@ -743,7 +745,7 @@ répondent du dommage qu’ils ont causé en prenant une décision dont la non-c
 2 La responsabilité selon l’al. 1 se limite aux dépenses nécessaires engagées par le
 
 soumissionnaire en relation avec les procédures d’adjudication et de recours.
-3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité21 est applicable.
+3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité23 est applicable.
 
 Art. 35
 
@@ -752,14 +754,16 @@ Demande de dommages-intérêts et délais
 1 Le soumissionnaire dépose sa demande de dommages-intérêts auprès de l’adju-
 
 dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
-19
-20
 21
+22
+23
 
 10
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 170.32
 
 Marchés publics. LF
@@ -768,7 +772,7 @@ Marchés publics. LF
 
 2 Un recours peut être déposé auprès du Tribunal administratif fédéral contre la
 
-décision de cet organe.22
+décision de cet organe.24
 3 La demande de dommages-intérêts doit être présentée au plus tard dans les douze
 
 mois qui suivent la constatation de la non-conformité au droit lors de la procédure
@@ -782,7 +786,7 @@ Art. 36
 
 Modification du droit en vigueur
 
-…23
+…25
 Art. 37
 
 Dispositions transitoires
@@ -799,13 +803,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199624
+Date de l’entrée en vigueur: 1er janvier 199626
 
-22
-23
 24
+25
+26
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 La mod. peut être consultée au RO 1996 508.
 ACF du 11 déc. 1995
 

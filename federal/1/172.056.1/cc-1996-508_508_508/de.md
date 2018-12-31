@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Januar 2018)
+vom 16. Dezember 1994 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -91,7 +91,8 @@ f.8
 
 das Schweizerische Nationalmuseum;
 
-g.9 das Eidgenössische Institut für Metrologie.
+g.9 das Eidgenössische Institut für Metrologie;
+h.10 die Anstalt nach dem Ausgleichsfondsgesetz vom 16. Juni 201711, mit Ausnahme der Vermögensverwaltung nach Artikel 3 des genannten Gesetzes.
 2 Der
 
 Bundesrat bezeichnet die öffentlich-rechtlichen und die privatrechtlichen
@@ -118,6 +119,8 @@ Ausnahmen
 7
 8
 9
+10
+11
 
 2
 
@@ -132,12 +135,6 @@ Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen erteilt werd
 c.
 
 Aufträge, die aufgrund eines völkerrechtlichen Vertrages zwischen den Vertragsstaaten des GPA oder der Schweiz und anderen Staaten über ein gemeinsam zu verwirklichendes und zu tragendes Objekt vergeben werden;
-
-d.
-
-Aufträge, die aufgrund eines besonderen Verfahrens einer internationalen
-Organisation vergeben werden;
-
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 Ausdruck gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015
@@ -148,12 +145,20 @@ Eingefügt durch Art. 27 des Museums- und Sammlungsgesetzes vom 12. Juni 2009, i
 Kraft seit 1. Jan. 2010 (AS 2009 5113 6427; BBl 2007 6829).
 Eingefügt durch Art. 26 Ziff. 1 des BG vom 17. Juni 2011 über das Eidgenössische
 Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2011 6515; BBl 2010 8013).
+Eingefügt durch Anhang Ziff. II 1 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in
+Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+SR 830.2
 
 Öffentliches Beschaffungswesen. BG
 
-e.
-
 172.056.1
+
+d.
+
+Aufträge, die aufgrund eines besonderen Verfahrens einer internationalen
+Organisation vergeben werden;
+
+e.
 
 die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 
@@ -221,6 +226,13 @@ Umfang des Auftrags
 1 Dieses Gesetz ist nur anwendbar, wenn der geschätzte Wert des zu vergebenden
 
 öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:
+
+3
+
+172.056.1
+
+Bundesrat und Bundesverwaltung
+
 a.
 
 230 000 Franken für Lieferungen;
@@ -228,11 +240,6 @@ a.
 b.
 
 230 000 Franken für Dienstleistungen;
-3
-
-172.056.1
-
-Bundesrat und Bundesverwaltung
 
 c.
 
@@ -245,9 +252,9 @@ d.
 nach Artikel 2 Absatz 2 BöB,
 2. Aufträge, welche die Automobildienste der Schweizerischen Post zur
 Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des
-Personentransports vergeben.10
+Personentransports vergeben.12
 
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)13
 passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch den Vorgaben des GPA an.
 
 Art. 7
@@ -282,15 +289,12 @@ Verfahrensgrundsätze
 
 1 Bei der Vergabe von öffentlichen Aufträgen sind folgende Grundsätze zu beachten:
 
-a.
+12
 
-10
-
-11
+13
 
 4
 
-Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
 Bereinigt gemäss Art. 1 der V des WBF vom 22. Nov. 2017 über die Anpassung der
 Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2018 und 2019, in Kraft
 vom 1. Jan. 2018 bis 31. Dez. 2019 (AS 2017 7267).
@@ -300,6 +304,10 @@ Kraft seit 1. Jan. 2013 (AS 2012 3655).
 Öffentliches Beschaffungswesen. BG
 
 172.056.1
+
+a.
+
+Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
 
 b.
 
@@ -366,16 +374,15 @@ der Auftraggeberin falsche Auskünfte erteilt haben;
 c.
 
 Steuern oder Sozialabgaben nicht bezahlt haben;
-
-d.
-
-den Verpflichtungen aus Artikel 8 nicht nachkommen;
-
 5
 
 172.056.1
 
 Bundesrat und Bundesverwaltung
+
+d.
+
+den Verpflichtungen aus Artikel 8 nicht nachkommen;
 
 e.
 
@@ -458,7 +465,7 @@ wird, muss einzeln ausgeschrieben werden.
 
 zerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
-Prüfungssystems nach Artikel 10 ausschreiben.12
+Prüfungssystems nach Artikel 10 ausschreiben.14
 Art. 19
 
 Formvorschriften
@@ -498,9 +505,9 @@ wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird ermittelt,
 indem verschiedene Kriterien berücksichtigt werden, insbesondere Termin, Qualität,
 Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert, Ausbildung von Lernenden
 in der beruflichen Grundbildung. Dieses letzte Kriterium kann nur ausserhalb des
-Staatsvertragsbereichs berücksichtigt werden.13
-12
-13
+Staatsvertragsbereichs berücksichtigt werden.15
+14
+15
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
@@ -516,14 +523,14 @@ Bundesrat und Bundesverwaltung
 1bis Teilt die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
 (Lose) auf, so kann sie festlegen, dass ein einzelner Anbieter oder eine einzelne
 Anbieterin nur eine beschränkte Anzahl Lose erhalten kann. Sie kündigt dies in der
-Ausschreibung an.14
+Ausschreibung an.16
 2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
 
 ihrer Bedeutung aufzuführen.
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
-Art. 2215
+Art. 2217
 
 Vertragsschluss
 
@@ -569,8 +576,8 @@ die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn
 dadurch:
 
-14
-15
+16
+17
 
 8
 
@@ -624,9 +631,9 @@ Anwendbares Recht
 verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
 2 Für das Verfügungsverfahren nach dem 4. Abschnitt sind zudem die Artikel 22a,
 
-24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196816 über das
+24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196818 über das
 Verwaltungsverfahren nicht anwendbar.
-Art. 2717
+Art. 2719
 
 Beschwerde
 
@@ -643,10 +650,10 @@ Aufschiebende Wirkung
 1 Die Beschwerde hat keine aufschiebende Wirkung.
 2 Das Bundesverwaltungsgericht kann die aufschiebende Wirkung auf Gesuch hin
 
-erteilen.18
-16
-17
+erteilen.20
 18
+19
+20
 
 SR 172.021
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -697,7 +704,7 @@ Art. 31
 Beschwerdegründe
 
 Im Beschwerdeverfahren kann die Unangemessenheit nicht gerügt werden.
-Art. 3219
+Art. 3221
 
 Beschwerdeentscheid
 
@@ -707,7 +714,7 @@ verbindlichen Weisungen an die Auftraggeberin zurück.
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem Anbieter
 
 oder der Anbieterin bereits abgeschlossen worden, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die angefochtene Verfügung Bundesrecht verletzt.
-Art. 3320
+Art. 3322
 
 Revision
 
@@ -722,8 +729,8 @@ Schadenersatz
 tung haften für einen Schaden, den sie durch eine Verfügung verursacht haben,
 deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 festgestellt worden ist.
 
-19
-20
+21
+22
 
 10
 
@@ -739,7 +746,7 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
 
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195821 anwendbar.
+3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195823 anwendbar.
 
 Art. 35
 
@@ -751,7 +758,7 @@ traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Ste
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
-zulässig.22
+zulässig.24
 
 3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
@@ -762,7 +769,7 @@ Art. 36
 
 Änderung bisherigen Rechts
 
-…23
+…25
 Art. 37
 
 Übergangsbestimmungen
@@ -778,12 +785,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199624
+Datum des Inkrafttretens: 1. Januar 199626
 
-21
-22
 23
 24
+25
+26
 
 SR 170.32
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
