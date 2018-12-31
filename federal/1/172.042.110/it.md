@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20180201-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti in materia di stato civile
 172.042.110
 
 (OESC)
-del 27 ottobre 1999 (Stato 1° febbraio 2018)
+del 27 ottobre 1999 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 del Codice civile1 (CC);2
@@ -404,11 +404,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 
 Le mod. possono essere consultate alla RU 1999 3480.
 
+172.042.110
+
 Emolumenti in materia di stato civile. O
 
-172.042.110
 Allegato 128
-(art. 4 lett. a)
+(art. 4 cpv. 1 lett. a)
 
 Prestazioni degli uffici dello stato civile
 Il trasferimento dei dati personali dal registro delle famiglie al registro dello stato
@@ -477,21 +478,17 @@ concernenti il titolare e i suoi genitori
 
 2.2
 
-2.3
-
-Allestimento di una copia o di una fotocopia compresa
-l’autenticazione (art. 47 cpv. 2 lett. b OSC):
-
 28
+
+29
 
 Nuovo testo giusta il n. II dell’O del 4 giu. 2010 (RU 2010 3037). Aggiornato dal n. II
 dell’O del 7 nov. 2012 (RU 2012 6451), dal n. I dell’O del 14 mag. 2014 (RU 2014
-1325), dal n. II dell’O del 26 ott. 2016 (RU 2016 3919 5109) e dal n. II 1 dell’all. all’O
-dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in
-vigore dal 1° feb. 2018 (RU 2018 89).
+1325), dal n. II dell’O del 26 ott. 2016 (RU 2016 3919 5109), dal n. II 1 dell’all. all’O
+dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica
+(RU 2018 89) e dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018
+4303).
 RS 211.112.2
-
-29
 
 7
 
@@ -501,14 +498,14 @@ Consiglio federale e Amministrazione federale
 
 Fr.
 
-–
-–
-–
+2.3
 
-di un foglio nel registro delle famiglie, se non va allestito un atto
-di famiglia
-di un’iscrizione nel registro delle nascite, delle morti o dei matrimoni, se non va allestito un atto di nascita, di morte o di matrimonio
-di un’iscrizione nel registro delle legittimazioni o dei riconoscimenti
+Allestimento di una copia o di una fotocopia compresa
+l’autenticazione (art. 47 cpv. 2 lett. b OSC):
+– di un foglio nel registro delle famiglie, se non va allestito un atto di
+famiglia
+– di un’iscrizione nel registro delle nascite, delle morti o dei matrimoni, se non va allestito un atto di nascita, di morte o di matrimonio
+– di un’iscrizione nel registro delle legittimazioni o dei riconoscimenti
 
 50
 40
@@ -571,23 +568,13 @@ matrimonio (art. 13 OSC)
 
 75
 
-4.3
-
 Dichiarazione concernente l’assoggettamento del cognome al diritto
 nazionale, se essa non è trasmessa contemporaneamente con la notificazione della nascita oppure prima della chiusura della procedura preparatoria al matrimonio o della procedura preliminare alla registrazione dell’unione domestica (art. 14 cpv. 1 OSC)
 
 75
 
-4.4
-
-Dichiarazione concernente il cognome prima della registrazione
-dell’unione domestica (art. 12a OSC), fatta al di fuori della procedura
-preliminare:
-– se la dichiarazione è fatta congiuntamente
-
-75
-
 4.2
+4.3
 
 8
 
@@ -597,8 +584,15 @@ Emolumenti in materia di stato civile. O
 
 Fr.
 
+4.4
+
+Dichiarazione concernente il cognome prima della registrazione
+dell’unione domestica (art. 12a OSC), fatta al di fuori della procedura
+preliminare:
+– se la dichiarazione è fatta congiuntamente
 – se la dichiarazione è fatta singolarmente, per dichiarante
 
+75
 60
 
 4.5
@@ -620,6 +614,13 @@ momento della notificazione della nascita (art. 37, 37a OSC)
 Dichiarazione concernente il cognome di cui all’art. 14a OSC
 
 75
+
+4.8
+
+Comunicazione della venuta al mondo di un infante privo di vita e
+rilascio di una conferma
+
+30
 
 5.
 
@@ -679,7 +680,17 @@ le condizioni e gli effetti giuridici del matrimonio o dell’unione domestica r
 Procedura preparatoria del matrimonio e procedura preliminare alla
 costituzione dell’unione domestica registrata
 
+9
+
+172.042.110
+
+Consiglio federale e Amministrazione federale
+
+Fr.
+
 9.1
+
+9.2
 
 Esame della domanda di esecuzione della procedura preparatoria del
 matrimonio (art. 63 cpv. 1 OSC), ricevimento delle dichiarazioni
@@ -689,26 +700,9 @@ oppure 14 cpv. 1 OSC), nonché comunicazione concernente la
 chiusura della procedura (art. 67 cpv. 2 OSC):
 – se l’ufficio dello stato civile a cui è stata presentata la domanda, riceve ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni
-
-150
-
-9
-
-172.042.110
-
-Consiglio federale e Amministrazione federale
-
-Fr.
-
-–
-–
-
-9.2
-
-se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 69 cpv. 1 o 2 OSC)
-se ambedue le dichiarazioni concernenti l’adempimento delle condizioni sono presentate assieme ad una domanda scritta (art. 69
+– se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 69 cpv. 1 o 2 OSC)
+– se ambedue le dichiarazioni concernenti l’adempimento delle condizioni sono presentate assieme ad una domanda scritta (art. 69
 cpv. 2 OSC)
-
 Esame della domanda per l’esecuzione della procedura preliminare
 alla costituzione dell’unione domestica registrata (art. 75b cpv. 1
 OSC), ricevimento delle dichiarazioni concernenti l’adempimento
@@ -721,6 +715,7 @@ riceve ambedue le dichiarazioni concernenti l’adempimento delle
 condizioni
 – se è stata presentata una soltanto delle due dichiarazioni concernenti l’adempimento delle condizioni (art. 75h cpv. 1 o 2 OSC)
 
+150
 125
 100
 
@@ -729,22 +724,22 @@ condizioni
 
 –
 
-9.3
-
-10.
-
 se ambedue le dichiarazioni concernenti l’adempimento delle condizioni sono presentate assieme ad una domanda scritta (art. 75h
 cpv. 2 OSC)
+
+9.3
 
 Esame della domanda di abbreviare il termine previsto nell’articolo
 100 capoverso 2 CC e di celebrare immediatamente il matrimonio
 (matrimonio di necessità)
 
+10.
+
+Autorizzazione per la celebrazione del matrimonio o per la costituzione dell’unione domestica registrata
+
 100
 
 75
-
-Autorizzazione per la celebrazione del matrimonio o per la costituzione dell’unione domestica registrata
 
 10.1 Autorizzazione per la celebrazione del matrimonio (art. 70 cpv. 3
 OSC)
@@ -760,25 +755,7 @@ OSC)
 
 30
 
-10.4 Annullamento della celebrazione del matrimonio o della costituzione
-dell’unione domestica registrata o rinvio della data da parte dei fidanzati o dei partner meno di due giorni lavorativi prima della data convenuta
-
-100
-
-11.
-
 10
-
-Celebrazione del matrimonio o costituzione dell’unione domestica
-registrata (art. 70 cpv. 1 e art. 75i cpv. 1 OSC):
-– emolumento di base
-– supplemento per l’esecuzione basato sull’autorizzazione
-dell’ufficio dello stato civile che ha eseguito la procedura preparatoria (art. 70 cpv. 3 OSC) oppure la procedura preliminare (art. 75i
-cpv. 3 OSC)
-
-75
-
-50
 
 Emolumenti in materia di stato civile. O
 
@@ -786,16 +763,22 @@ Emolumenti in materia di stato civile. O
 
 Fr.
 
-–
-–
-–
+10.4 Annullamento della celebrazione del matrimonio o della costituzione
+dell’unione domestica registrata o rinvio della data da parte dei fidanzati o dei partner meno di due giorni lavorativi prima della data convenuta
+11.
 
-supplemento per l’esecuzione in una lingua diversa dalla lingua
+Celebrazione del matrimonio o costituzione dell’unione domestica
+registrata (art. 70 cpv. 1 e art. 75i cpv. 1 OSC):
+– emolumento di base
+– supplemento per l’esecuzione basato sull’autorizzazione
+dell’ufficio dello stato civile che ha eseguito la procedura preparatoria (art. 70 cpv. 3 OSC) oppure la procedura preliminare (art. 75i
+cpv. 3 OSC)
+– supplemento per l’esecuzione in una lingua diversa dalla lingua
 ufficiale del circondario dello stato civile senza ricorrere a un
 interprete (art. 3 cpv. 1 OSC)
-supplemento in caso di celebrazione del matrimonio o di costituzione dell’unione domestica registrata in un locale diverso da
+– supplemento in caso di celebrazione del matrimonio o di costituzione dell’unione domestica registrata in un locale diverso da
 quello ufficiale
-supplemento in caso di assenza dei testimoni scelti dai fidanzati,
+– supplemento in caso di assenza dei testimoni scelti dai fidanzati,
 per testimone messo a disposizione
 
 IV.
@@ -809,6 +792,11 @@ cpv. 1 e 43 CC; art. 29 cpv. 1 e 30 cpv. 1 OSC) sotto la responsabilità
 dell’ufficiale dello stato civile o su ordine dell’autorità di vigilanza o
 del giudice, se dovuti a colpa dell’interessato, per mezz’ora
 
+100
+
+75
+
+50
 50
 50
 50
@@ -826,10 +814,14 @@ emolumento, per mezz’ora
 
 50
 
+14.
+
 Esame di casi in cui il cognome è o potrebbe essere retto dal diritto
 estero, per mezz’ora e per dossier
 
 75
+
+15.
 
 Esame di documenti esteri, se l’onere di lavoro è superiore a un quarto
 d’ora, per mezz’ora e per dossier
@@ -849,14 +841,25 @@ della Svizzera (art. 3 cpv. 4 OSC)
 
 20
 
-18.
-
 Messa a disposizione di un’interprete comprese le istruzioni e il
 conferimento del mandato
 
 20
 
+18.
+
+11
+
+172.042.110
+
+Consiglio federale e Amministrazione federale
+
+Fr.
+
 19.
+
+20.
+21.
 
 Audizione di una persona o della coppia al fine di accertare fatti che
 indicano che l’interessato manifestamente non intende costituire
@@ -866,19 +869,10 @@ diritto, per mezz’ora
 
 75
 
-20.
-
 Trasmissione di una copia per fax o per e-mail, oltre all’emolumento e
 ai disborsi per l’allestimento e per la trasmissione del documento
 
 20
-
-14.
-15.
-
-21.
-
-22.
 
 Allestimento di una copia o trascrizione di un documento su
 richiesta:
@@ -889,25 +883,21 @@ l’art. 47 cpv. 2 lett. c OSC)
 2
 30
 
+22.
+
 Allestimento di una copia di un documento di identità ad uso amministrativo (p.es. passaporto, carta d’identità, libretto per stranieri)
 gratuito
-11
-
-172.042.110
-
-Consiglio federale e Amministrazione federale
-
-Fr.
 
 23.
-
-VI.
 
 Mandato precauzionale (art. 23a OSC):
 – Iscrizione della costituzione di un mandato precauzionale e del
 luogo in cui lo stesso è depositato
 – modifica dell’iscrizione
 – cancellazione dell’iscrizione
+
+VI.
+
 Prestazioni fornite in base a una delega di competenza
 dell’autorità cantonale di vigilanza in materia di stato civile
 Gli emolumenti riscossi per le prestazioni fornite in base a una delega
