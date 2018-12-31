@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/106875/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/106880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches für den Kanton Zug *
 (EG ZGB)
-Vom 17. August 1911 (Stand 1. Januar 2018)
+Vom 17. August 1911 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 in Vollziehung des Art. 52 der Übergangsbestimmungen zum Schweizeri­
@@ -76,9 +76,9 @@ Gegen Schätzungsentscheide kann bei der Schätzungskommission Ein­
 sprache erhoben werden; Einspracheentscheide unterliegen der Beschwerde
 an das Verwaltungsgericht.
 4
-Das Grundbuch­ und Vermessungsamt und die Gebäudeversicherung stel­
-len der Schätzungskommission alle für die Beurteilung eines Verkehrs­ oder
-Ertragswertes notwendigen Unterlagen zur Verfügung. *
+Das Amt für Grundbuch und Geoinformation (AGG) und die Gebäudever­
+sicherung stellen der Schätzungskommission alle für die Beurteilung eines
+Verkehrs­ oder Ertragswertes notwendigen Unterlagen zur Verfügung. *
 5
 Schätzungsergebnisse werden elektronisch verwaltet. Zugriff auf die elek­
 tronischen Daten haben die Präsidentin oder der Präsident, die Mitglieder
@@ -140,10 +140,10 @@ Recht zuweisen.
 …
 
 § 7*
-Grundbuch­ und Vermessungsamt *
+Amt für Grundbuch und Geoinformation (AGG) *
 1
-Das Grundbuch­ und Vermessungsamt ist die zuständige Amtsstelle für
-Massnahmen gemäss: *
+Das Amt für Grundbuch und Geoinformation (AGG) ist die zuständige
+Amtsstelle für Massnahmen gemäss: *
 a) * Art. 743 Abs 2 und 3 ZGB (Teilung eines Grundstücks),
 b) * Art. 833 und 834 ZGB (Zerstückelung und Anzeige der Schuldüber­
 nahme),
@@ -1066,19 +1066,9 @@ Die durch Anspülen oder Zurücktreten öffentlicher Gewässer erfolgte Er­
 weiterung des Ufers wächst, mit Vorbehalt wasserpolizeilicher Bestimmun­
 gen, dem anstossenden Grundeigentum zu.
 § 89 *
-Bergwerkregal
-1
-Das Hoheitsrecht des Staates erstreckt sich auf alle gewerblich verwertba­
-ren Mineralien, die unter der Erdoberfläche gewonnen werden.
-2
-Das Aufsuchen und die Ausbeutung durch Dritte sind von einer Konzessi­
-on abhängig, die vom Regierungsrat erteilt wird.
-3
-Die Konzession bezeichnet den Gegenstand, den Umfang und die Zeitdau­
-er des Aufsuchens oder der Ausbeutung und regelt das Heimfallsrecht.
-4
-Für die Konzession ist eine Gebühr zu entrichten, die nach der nutzbaren
-Förderung und der örtlichen und zeitlichen Ausdehnung bemessen wird.
+
+…
+
 § 90 *
 Konzessionsgesetz
 1
@@ -1097,12 +1087,7 @@ nen Gebäude und Wasserwerke, Brunnen­ und Wasserleitungen, Gas­ und
 elektrische Leitungen, sowie die noch mit dem Grundstück natürlich ver­
 bundenen Pflanzen bis zu deren Einheimsung. Bezüglich Leitungen wird
 Art. 676 ZGB vorbehalten.
-
-22
-
-211.1
 2
-
 Zum Bestand eines Gebäudes wird gerechnet alles, was mit demselben
 niet­ und nagelfest verbunden ist und ohne Beschädigung oder Verwüstung
 der Sache nicht weggenommen werden kann, wie z. B. eingezimmerte Kas­
@@ -1112,6 +1097,10 @@ selben zudienenden Sachen und Vorrichtungen, wie Türen, Fenster, Vor­
 fenster, Ventilatoren, Fensterladen, Vorhangstangen, Kellerlager, Trott­ und
 Presswerke, Brennerei­, Seifensiederei­ und Käsereieinrichtungen, Turbi­
 nen, Motoren, Transmissionen, Aufzüge und dergleichen.
+
+22
+
+211.1
 § 92
 Zugehör – Art. 644
 1
@@ -1135,10 +1124,6 @@ oder mit der Feuermauer in feste Verbindung gebrachte Öfen, Herde
 und Heizeinrichtungen vorhanden sind, Bade­ und Wascheinrichtun­
 gen, sowie Trott­ und Pressvorrichtungen, welche nicht niet­ und na­
 gelfest sind.
-
-23
-
-211.1
 § 93
 Zugehör in Gewerbebetrieben1)
 1
@@ -1157,7 +1142,14 @@ Sofern bei einer Verpfändung Hotelmobiliar im Sinne von Art. 805 Abs. 2
 ZGB im Grundbuch angemerkt wird, soll dies auf Grund einer vom Betrei­
 bungsamt unter Zuzug von Sachverständigen vorzunehmenden Schätzung
 geschehen.
+1)
 
+Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
+fehlt (SH III, 13).
+
+23
+
+211.1
 2.5.3. Beschränkung des Grundeigentums
 § 94 *
 
@@ -1188,14 +1180,6 @@ geschehen.
 
 …
 
-1)
-
-24
-
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
-
-211.1
 § 101
 Abgrabungen – Art. 685/686
 1
@@ -1219,7 +1203,12 @@ Meter. *
 Bis zu einem Grenzabstand von 0,9 Meter gilt für lebendige Einfriedun­
 gen eine maximale Höhe von 1,8 Meter, danach gilt die Höhenbeschrän­
 kung gemäss Abs. 1. *
+
+24
+
+211.1
 2
+
 Bei Anlage neuer Waldungen auf nicht bereits bestehendem Waldboden
 ist, sofern das nachbarliche Grundstück unbewaldet ist, ein Mindestabstand
 von 12,0 Meter einzuhalten. *
@@ -1242,10 +1231,6 @@ ode Rücksicht zu nehmen ist.
 2
 Das Recht auf Wiederherstellung des rechtmässigen Zustands besteht auch
 bei toten Einfriedungen, die keinen baurechtlichen Vorschriften unterliegen.
-
-25
-
-211.1
 § 102c * Abweichende Vereinbarungen
 1
 Sind Abweichungen von Abstandsvorschriften vereinbart worden, kann le­
@@ -1274,6 +1259,9 @@ barkeit im Grundbuch eingetragen sind.
 
 …
 
+25
+
+211.1
 § 108 *
 
 …
@@ -1303,11 +1291,7 @@ Unterhalt von Einfriedungen, Bauten und Anlagen ist der nachbarlichen
 Grundeigentümerschaft oder einer von ihr beauftragten Person gestattet. Die
 Grundeigentümerschaft ist zum Ersatz des dadurch verursachten Schadens
 verpflichtet. *
-26
-
-211.1
 2
-
 In dringenden Fällen kann die nachbarliche Grundeigentümerin oder der
 nachbarliche Grundeigentümer auf eine vorgängige Benachrichtigung der
 betroffenen Grundeigentümerschaft verzichten. *
@@ -1320,6 +1304,9 @@ mung die Maximalhöhe gemäss § 102 Abs. 1 überschreiten, bleiben in ih­
 rem Bestand geschützt, wenn sie fünf Jahre vor Inkrafttreten dieser Bestim­
 mung gepflanzt worden sind.
 
+26
+
+211.1
 2.5.3.2. Öffentlich­rechtliche Beschränkungen des Grundeigentums
 § 112
 Heimatschutz – Art. 702
@@ -1337,30 +1324,47 @@ Die Einwohnergemeinden sind bis zum Erlass eines Spezialgesetzes er­
 mächtigt, über die Wohnungsverhältnisse im Gebiet ihrer Gemeinde mit
 Genehmigung des Regierungsrates Reglemente und Strafbestimmungen
 aufzustellen.
-
-1)
-
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
-
-27
-
-211.1
 § 114
 Art. 702
 1
-Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen1),
-Baugesetz der Stadt Zug2), Gesetz über das Forstwesen3), Jagd­ und Fische­
-reigesetz4), Gesetz betreffend Stacheldrahtzäune5), Wasserbaupolizeigesetz6)
+Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen2),
+Baugesetz der Stadt Zug3), Gesetz über das Forstwesen4), Jagd­ und Fische­
+reigesetz5), Gesetz betreffend Stacheldrahtzäune6), Wasserbaupolizeigesetz7)
 und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen
 des Grundeigentums bleiben vorbehalten.
 § 115
-Dahinfallen der Beschränkungen7)
+Dahinfallen der Beschränkungen8)
 1
 Die Beschränkungen in der freien Verfügung über das Grundeigentum
 durch Eintragung von projektierten Strassenzügen und Plätzen in den Be­
 bauungsplänen fallen dahin, wenn die Projekte nicht innert zehn Jahren aus­
 geführt werden.
+
+1)
+
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
+fehlt (SH III, 13).
+BGS 751.14
+obsolet
+BGS 931.1
+BGS 932.1
+obsolet
+SR 721.10
+Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai
+1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21)
+fehlt.
+
+27
+
+211.1
 § 116 *
 
 …
@@ -1373,43 +1377,18 @@ ist, zunächst auf denjenigen Liegenschaften, welche unmittelbar an jenes
 Gewässer anstossen.
 2
 Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an
-der Reuss.8)
+der Reuss.1)
 3
 An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzu­
-lösen. Das Nähere bestimmt ein Spezialgesetz. 9)
+lösen. Das Nähere bestimmt ein Spezialgesetz. 2)
 4
 Bis zum Erlass eines Spezialgesetzes ist bei Flüssen und Bächen, die an
 ihren Ufern die Liegenschaften verschiedener Eigentümer bespülen, jeder
 Ufereigentümer, vorbehältlich § 86 Abs. 2, berechtigt, für gewerbliche
 Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht
 wohlerworbene Rechte eine andere Verteilung bedingen.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
 
-8)
-9)
-
-28
-
-BGS 751.14
-obsolet
-BGS 931.1
-BGS 932.1
-obsolet
-SR 721.10
-Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai
-1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt.
-BGS 731.1
-BGS 731.1
-
-211.1
-2.5.4. Grunddienstbarkeiten1)
+2.5.4. Grunddienstbarkeiten3)
 2.5.4.1. Wegrechte
 § 118
 Fusswegrecht – Art. 740
@@ -1427,6 +1406,17 @@ Gebahnter Weg
 Gebahnter Wege durch offenes Feld und Wald darf sich, wenn kein beson­
 deres Verbot entgegensteht, jeder Fussgänger bedienen; jedoch ist daraus
 nicht ohne weiteres auf die Existenz einer Dienstbarkeit zu schliessen.
+1)
+2)
+3)
+
+28
+
+BGS 731.1
+BGS 731.1
+Vgl. Art. 21 SchlT ZGB.
+
+211.1
 § 120
 Viehfahrweg
 1
@@ -1452,13 +1442,6 @@ Wo nicht vertragliche Bestimmungen, feste Vorrichtungen oder langjähri­
 ge Übung entgegenstehen, beträgt die Breite des Fahrweges 2,6 Meter. Der
 Luftraum soll in der angegebenen Breite auf 3,5 Meter Höhe freigehalten
 werden.
-1)
-
-Vgl. Art. 21 SchlT ZGB.
-
-29
-
-211.1
 § 122
 Winterwege
 1
@@ -1482,6 +1465,9 @@ benutzen.
 sind nach Massgabe der Übergangsbestimmungen durch die Gemeinderäte
 festzustellen und ins Grundbuch eintragen zu lassen.
 
+29
+
+211.1
 2.5.4.2. … *
 § 126 *
 
@@ -1506,14 +1492,6 @@ Ableitung von Quellen – Art. 705
 1
 In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz
 vom 27. Oktober 19041).
-1)
-
-30
-
-G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgeho­
-ben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
-
-211.1
 § 131
 Benützung der Bäche
 1
@@ -1535,7 +1513,16 @@ Besitzer älterer Wasserwerke an privaten Bächen können gegen die Er­
 richtung eines neuen Wasserwerks an dem nämlichen Gewässer Einsprache
 erheben, wenn sie durch jenes an der bisherigen Benutzung des Wassers
 verhindert oder in erheblichem Masse benachteiligt würden.
+1)
+
+30
+
+G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgeho­
+ben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
+
+211.1
 2
+
 Zum Schaden vorhandener Etablissemente darf das Wasser oberhalb nicht
 abgeleitet oder zurückgehalten und unterhalb nicht durch neue Vorrichtun­
 gen gestaut werden; auch sind ältere Wasserwerke bei ihren hergebrachten
@@ -1556,10 +1543,6 @@ zen, wenn und soweit durch diese Veränderungen eine rationellere Ausnüt­
 zung der Gewässer oder eine Entwässerung von Grundstücken möglich
 wird; in diesem Falle haben die benachteiligten Mitberechtigten Anspruch
 auf Ersatz des Schadens bzw. auf entsprechenden Mitgenuss an der Anlage.
-
-31
-
-211.1
 § 134
 Wasserwerkanlagen an öffentlichen Gewässern
 1
@@ -1586,6 +1569,9 @@ lich vorgesehenen Fällen. *
 a) * …
 b) * …
 c) * …
+31
+
+211.1
 d) * …
 e) * …
 2
@@ -1606,11 +1592,7 @@ Das gesetzliche Grundpfandrecht entsteht mit der Eintragung im Grund­
 buch. *
 a) * …
 b) * …
-32
-
-211.1
 2
-
 Gesetzliche Grundpfandrechte gehen allen privatrechtlichen Belastungen
 vor und stehen unter sich im gleichen Rang. *
 § 138a * Öffentlich­rechtliche Grundlasten – Art. 784
@@ -1634,9 +1616,11 @@ Schätzungskosten
 1
 Die Schätzungskosten sind vom Grundeigentümer zu tragen.
 § 141 *
+32
 
 …
 
+211.1
 § 142 *
 
 …
@@ -1657,19 +1641,10 @@ ners oder am früheren Wohnsitz des Gläubigers zu hinterlegen. *
 1
 Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Be­
 stimmungen des Archivgesetzes1) archiviert. *
-
-1)
-
-BGS 152.4
-
-33
-
-211.1
 2
-
-Entkräftete neurechtliche Pfandtitel werden vom Grundbuch­ und Vermes­
-sungsamt vernichtet, sofern eine Aufbewahrung mit den Grundbuchbelegen
-rechtlich nicht erforderlich ist. *
+Entkräftete neurechtliche Pfandtitel werden vom Amt für Grundbuch und
+Geoinformation (AGG) vernichtet, sofern eine Aufbewahrung mit den
+Grundbuchbelegen rechtlich nicht erforderlich ist. *
 § 144ter * Löschung von Grundpfandverschreibungen
 1
 Die Löschung von angeblich nicht mehr zu Recht bestehenden Grund­
@@ -1679,7 +1654,7 @@ gerichtspräsidenten nach vorausgegangener Auskündigung verfügt. *
 
 2.5.7. Fahrnispfandrecht
 § 145
-Viehverschreibung – Art. 8851)
+Viehverschreibung – Art. 8852)
 1
 Die Geldinstitute und Genossenschaften, welche das Recht zum Abschluss
 von Viehverschreibungen erhalten, werden vom Regierungsrat bezeichnet.
@@ -1689,6 +1664,16 @@ Genehmigung des Regierungsrates.
 3
 Für den ganzen Kanton wird ein Verschreibungsprotokoll durch das Kon­
 kursamt geführt.
+
+1)
+2)
+
+BGS 152.4
+Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
+
+33
+
+211.1
 § 146
 Pfandleihgewerbe – Art. 907
 1
@@ -1711,17 +1696,9 @@ stimmungen aufstellen.
 Grundbuchführung *
 1
 Der Kanton bildet einen einheitlichen Grundbuchkreis. *
-1)
-
-34
-
-Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
-
-211.1
 2
-
-Die Führung des Grundbuches obliegt dem Grundbuch­ und Vermessungs­
-amt. *
+Die Führung des Grundbuches obliegt dem Amt für Grundbuch und Geo­
+information (AGG). *
 § 149a * Veröffentlichung und Sperrung von Personendaten
 1
 Die nach Art. 970 Abs. 2 ZGB1) und Art. 26 Abs. 1 Bst. a GBV2) ohne In­
@@ -1743,9 +1720,24 @@ Grundbuchbereinigung *
 Die Anlage und Inkraftsetzung des Grundbuches erfolgt gebietsweise
 (Los). *
 2
-Das Grundbuch­ und Vermessungsamt legt das Gebiet (Los) fest und
-macht der zuständigen Direktion Mitteilung. *
+Das Amt für Grundbuch und Geoinformation (AGG) legt das Gebiet (Los)
+fest und macht der zuständigen Direktion Mitteilung. *
+
+1)
+2)
+3)
+
+34
+
+SR 210
+SR 211.432.1
+Delegation an die Direktion des Innern für den Entscheid über den Antrag zur Sperrung der
+Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung (§ 4 Abs. 1
+Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+
+211.1
 3
+
 Der Regierungsrat erlässt die für die Bereinigung der dinglichen Rechte
 und die Einführung des Grundbuches erforderlichen Vorschriften auf dem
 Verordnungsweg. *
@@ -1759,31 +1751,16 @@ Der Regierungsrat regelt die Einzelheiten in einer Verordnung. *
 § 151a * Elektronischer Geschäftsverkehr
 1
 Der Regierungsrat kann durch Verordnung den elektronischen Geschäfts­
-verkehr mit dem Grundbuch­ und Vermessungsamt einführen.
+verkehr mit dem Amt für Grundbuch und Geoinformation (AGG) einfüh­
+ren. *
 2
 Er erlässt die erforderlichen Ausführungsbestimmungen.
 § 152
-
-1)
-2)
-3)
-
 Rechtsschutz – Art. 956a *
-
-SR 210
-SR 211.432.1
-Delegation an die Direktion des Innern für den Entscheid über den Antrag zur Sperrung der
-Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung (§ 4 Abs. 1
-Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-
-35
-
-211.1
 1
-
-Gegen eine vom Grundbuch­ und Vermessungsamt erlassene Verfügung
-oder das unrechtmässige Verweigern oder Verzögern einer Amtshandlung
-kann beim Regierungsrat Beschwerde geführt werden. *
+Gegen eine vom Amt für Grundbuch und Geoinformation (AGG) erlasse­
+ne Verfügung oder das unrechtmässige Verweigern oder Verzögern einer
+Amtshandlung kann beim Regierungsrat Beschwerde geführt werden. *
 § 153 *
 Grundstücke von Kanton und Gemeinden – Art. 944 *
 1
@@ -1806,10 +1783,15 @@ be, die sie verfügt hat.
 1
 Die Kosten der Bereinigung zur Einführung des Grundbuches sowie des
 öffentlichen Bereinigungsverfahrens (§ 153c ff.) trägt der Kanton.
+35
+
+211.1
 2
-Erbringt das Grundbuch­ und Vermessungsamt im Rahmen einer Bereini­
-gung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche
-Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif1).
+
+Erbringt das Amt für Grundbuch und Geoinformation (AGG) im Rahmen
+einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers
+zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebüh­
+rentarif1). *
 3
 Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen
 Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher
@@ -1820,21 +1802,13 @@ aufzuerlegen.
 1
 Die Bereinigung von Dienstbarkeiten, Vor­ oder Anmerkungen in einem
 bestimmten Gebiet, die ganz oder weitgehend hinfällig geworden sind oder
-deren Lage nicht mehr bestimmbar ist, wird vom Grundbuch­ und Vermes­
-sungsamt angeordnet und durchgeführt.
-
-1)
-
-36
-
-BGS 215.35
-
-211.1
+deren Lage nicht mehr bestimmbar ist, wird vom Amt für Grundbuch und
+Geoinformation (AGG) angeordnet und durchgeführt. *
 2
-
 Erstreckt sich die Bereinigung auf eine grössere Zahl von Dienstbarkeiten
-oder Grundstücken, teilt das Grundbuch­ und Vermessungsamt der zustän­
-digen Direktion den örtlichen und sachlichen Umfang der Bereinigung mit.
+oder Grundstücken, teilt das Amt für Grundbuch und Geoinformation
+(AGG) der zuständigen Direktion den örtlichen und sachlichen Umfang der
+Bereinigung mit. *
 3
 Die Anordnung der Bereinigung ist im Amtsblatt zu veröffentlichen.
 § 153d * Durchführung der Bereinigung
@@ -1843,18 +1817,27 @@ Die Durchführung des öffentlichen Bereinigungsverfahrens ist auf allen
 Grundstücken im betroffenen Gebiet nach erfolgter Publikation im Amts­
 blatt im Grundbuch anzumerken.
 2
-Das Grundbuch­ und Vermessungsamt überprüft die Dienstbarkeiten, Vor­
-und Anmerkungen auf ihre aktuelle rechtliche und tatsächliche Bedeutung.
+Das Amt für Grundbuch und Geoinformation (AGG) überprüft die Dienst­
+barkeiten, Vor­ und Anmerkungen auf ihre aktuelle rechtliche und tatsächli­
+che Bedeutung. *
 3
 Es kann die örtliche Lage einer Last und eines Rechts in einem Plan für
 das Grundbuch eintragen. Der Plan wird Bestandteil der Last und des
 Rechts.
+
+1)
+
+36
+
+BGS 215.35
+
+211.1
 § 153e * Mitwirkungspflicht
 1
 Die Grundeigentümerinnen und Grundeigentümer und andere von der Be­
-reinigung Betroffene haben dem Grundbuch­ und Vermessungsamt auf Ver­
-langen Auskunft zu erteilen und ihm sämtliche zweckdienlichen Dokumente
-vorzulegen.
+reinigung Betroffene haben dem Amt für Grundbuch und Geoinformation
+(AGG) auf Verlangen Auskunft zu erteilen und ihm sämtliche zweckdienli­
+chen Dokumente vorzulegen. *
 § 153f * Eröffnung des Bereinigungsvorschlags
 1
 Der Bereinigungsvorschlag ist den Berechtigten, soweit er von diesen
@@ -1864,21 +1847,16 @@ Ist eine schriftliche Eröffnung nicht möglich, ist die Verfügung im Amts­
 blatt zu publizieren.
 § 153g * Rechtsschutz
 1
-Gegen die Verfügung kann Einsprache beim Grundbuch­ und Vermes­
-sungsamt erhoben werden.
+Gegen die Verfügung kann Einsprache beim Amt für Grundbuch und Geo­
+information (AGG) erhoben werden. *
 2
-Gegen den Einspracheentscheid des Grundbuch­ und Vermessungsamtes
-kann Beschwerde beim Regierungsrat erhoben werden.
+Gegen den Einspracheentscheid des Amts für Grundbuch und Geoinfor­
+mation (AGG) kann Beschwerde beim Regierungsrat erhoben werden. *
 § 153h * Vollzug des Bereinigungsergebnisses
 1
-Rechtskräftige Änderungen sind vom Grundbuch­ und Vermessungsamt
-von Amtes wegen im Grundbuch zu vollziehen.
-
-37
-
-211.1
+Rechtskräftige Änderungen sind vom Amt für Grundbuch und Geoinfor­
+mation (AGG) von Amtes wegen im Grundbuch zu vollziehen. *
 2
-
 Nach dem grundbuchlichen Vollzug der Änderungen ist die Anmerkung
 des öffentlichen Bereinigungsverfahrens auf den betroffenen Grundstücken
 zu löschen.
@@ -1887,9 +1865,6 @@ Der gebietsweise Abschluss des öffentlichen Bereinigungsverfahrens ist
 im Amtsblatt zu publizieren.
 
 2.5.9. Amtliche Vermessung
-
-38
-
 § 154 *
 
 …
@@ -1905,7 +1880,9 @@ im Amtsblatt zu publizieren.
 § 157 *
 
 …
+37
 
+211.1
 § 158 *
 
 …
@@ -1946,7 +1923,6 @@ im Amtsblatt zu publizieren.
 
 …
 
-211.1
 § 168 *
 
 …
@@ -1961,6 +1937,10 @@ Gesuche und Beschwerden, die vor Inkrafttreten der Änderungen vom
 Recht zuständigen Behörde nach bisherigem Recht beurteilt, soweit dies
 nicht im Widerspruch zu den Änderungen des Zivilgesetzbuches vom
 26. Juni 1998 steht.
+
+38
+
+211.1
 § 170 *
 Einsicht ins Güterrechtsregister
 1
@@ -1990,9 +1970,7 @@ nehmen, bleibt gewahrt.
 § 175 *
 
 …
-39
 
-211.1
 § 176
 
 1)
@@ -2009,6 +1987,18 @@ Gebühren3)
 
 …
 
+1)
+2)
+3)
+
+Gegenstandslose UeB.
+Gegenstandslose UeB.
+Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im
+Grundbuchwesen (BGS 215.35).
+
+39
+
+211.1
 3.4.2. Grundbuch
 § 180 *
 
@@ -2054,24 +2044,15 @@ Gebühren3)
 
 …
 
-1)
-2)
-3)
-
-40
-
-Gegenstandslose UeB.
-Gegenstandslose UeB.
-Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im
-Grundbuchwesen (BGS 215.35).
-
-211.1
 3.4.3. Amtliche Vermessung *
 § 190bis
 1
 Für den Abschluss der Nachführungsverträge mit Dritten gilt eine Über­
 gangsfrist bis spätestens 31. Dezember 2009.
 § 190ter * …
+
+40
+
 § 190quater *
 
 …
@@ -2080,6 +2061,7 @@ gangsfrist bis spätestens 31. Dezember 2009.
 
 …
 
+211.1
 § 190a * Untergang nicht eingetragener Rechte – 44 Abs. 2 SchlT ZGB
 1
 Alle im Grundbuch nicht eingetragenen dinglichen Rechte gehen nach Ab­
@@ -2111,9 +2093,6 @@ c) * …
 
 …
 
-41
-
-211.1
 § 194
 Schlussbestimmung1)
 1
@@ -2123,9 +2102,9 @@ tragt.
 
 1)
 
-42
-
 Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21) fehlt.
+
+41
 
 211.1
 
@@ -2167,6 +2146,8 @@ Beschluss
 11.05.1978
 11.05.1978
 11.05.1978
+
+42
 
 Inkrafttreten
 01.01.1912
@@ -2320,8 +2301,6 @@ GS 21, 131
 GS 21, 131
 GS 21, 131
 
-43
-
 211.1
 Beschluss
 11.05.1978
@@ -2363,8 +2342,6 @@ Beschluss
 30.08.2001
 30.08.2001
 30.08.2001
-
-44
 
 Inkrafttreten
 01.08.1978
@@ -2530,6 +2507,8 @@ GS 27, 203
 GS 27, 203
 GS 27, 203
 
+43
+
 211.1
 Beschluss
 30.08.2001
@@ -2571,6 +2550,8 @@ Beschluss
 30.08.2001
 30.08.2001
 30.08.2001
+
+44
 
 Inkrafttreten
 17.11.2001
@@ -2736,8 +2717,6 @@ GS 27, 203
 GS 27, 203
 GS 27, 203
 
-45
-
 211.1
 Beschluss
 30.08.2001
@@ -2779,8 +2758,6 @@ Beschluss
 16.12.2004
 16.12.2004
 16.12.2004
-
-46
 
 Inkrafttreten
 17.11.2001
@@ -2946,6 +2923,8 @@ GS 28, 303
 GS 28, 303
 GS 28, 303
 
+45
+
 211.1
 Beschluss
 16.12.2004
@@ -2987,6 +2966,8 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
+
+46
 
 Inkrafttreten
 26.02.2005
@@ -3140,6 +3121,212 @@ GS 28, 779
 GS 29, 331
 GS 30, 619
 GS 30, 619
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+
+211.1
+Beschluss
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+§ 7 Abs. 1, j)
+§ 7 Abs. 1, k)
+§ 11 Abs. 1
+§ 78 Abs. 2
+§ 111 Abs. 1
+§ 123
+§ 124
+Titel 2.5.4.2.
+§ 126
+§ 127
+§ 128
+§ 136
+§ 137
+§ 137 Abs. 1
+§ 137 Abs. 1, a)
+§ 137 Abs. 1, d)
+§ 137 Abs. 1, e)
+§ 137 Abs. 2
+§ 138
+§ 138 Abs. 1
+§ 138 Abs. 1, a)
+§ 138 Abs. 1, b)
+§ 138 Abs. 2
+§ 138a
+§ 139
+§ 139 Abs. 1
+§ 139 Abs. 2
+§ 139 Abs. 3
+§ 141
+§ 142
+§ 144
+§ 144 Abs. 1
+§ 144bis Abs. 1
+§ 144bis Abs. 2
+§ 147
+§ 148
+§ 149
+§ 149 Abs. 1
+§ 149 Abs. 2
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
@@ -3191,10 +3378,10 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
 
 48
 
@@ -3234,212 +3421,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Element
-§ 7 Abs. 1, j)
-§ 7 Abs. 1, k)
-§ 11 Abs. 1
-§ 78 Abs. 2
-§ 111 Abs. 1
-§ 123
-§ 124
-Titel 2.5.4.2.
-§ 126
-§ 127
-§ 128
-§ 136
-§ 137
-§ 137 Abs. 1
-§ 137 Abs. 1, a)
-§ 137 Abs. 1, d)
-§ 137 Abs. 1, e)
-§ 137 Abs. 2
-§ 138
-§ 138 Abs. 1
-§ 138 Abs. 1, a)
-§ 138 Abs. 1, b)
-§ 138 Abs. 2
-§ 138a
-§ 139
-§ 139 Abs. 1
-§ 139 Abs. 2
-§ 139 Abs. 3
-§ 141
-§ 142
-§ 144
-§ 144 Abs. 1
-§ 144bis Abs. 1
-§ 144bis Abs. 2
-§ 147
-§ 148
-§ 149
-§ 149 Abs. 1
-§ 149 Abs. 2
-
-Änderung
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-
-211.1
-Beschluss
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3568,8 +3549,6 @@ GS 31, 441
 GS 31, 441
 GS 31, 441
 
-49
-
 211.1
 Beschluss
 26.01.2012
@@ -3611,6 +3590,214 @@ Beschluss
 26.01.2012
 26.01.2012
 26.01.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 8 Abs. 1
+§ 8 Abs. 1, 1.
+§ 8 Abs. 1, 2.
+§ 8 Abs. 1, 3.
+§ 8 Abs. 1, 4.
+§ 8 Abs. 1, 5.
+§ 8 Abs. 2
+§ 9 Abs. 1
+§ 9 Abs. 1, 1.
+§ 12 Abs. 1
+§ 12 Abs. 1, 1.
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 3.
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 30a
+Titel 2.3.
+Titel 2.3.1.
+§ 32
+§ 33
+§ 34
+§ 35
+§ 36
+§ 37
+§ 37bis
+§ 38
+§ 39
+§ 40
+§ 41
+§ 42
+§ 43
+§ 44
+§ 45
+Titel 2.3.2.
+§ 46
+§ 47
+§ 48
+Titel 2.3.3.
+Titel 2.3.3.1.
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+
+49
+
+211.1
+Beschluss
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+11.12.2014
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
 
 50
 
@@ -3647,212 +3834,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-§ 8 Abs. 1
-§ 8 Abs. 1, 1.
-§ 8 Abs. 1, 2.
-§ 8 Abs. 1, 3.
-§ 8 Abs. 1, 4.
-§ 8 Abs. 1, 5.
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 1, 1.
-§ 12 Abs. 1
-§ 12 Abs. 1, 1.
-§ 12 Abs. 1, 2.
-§ 12 Abs. 1, 3.
-§ 12 Abs. 2
-§ 12 Abs. 3
-§ 30a
-Titel 2.3.
-Titel 2.3.1.
-§ 32
-§ 33
-§ 34
-§ 35
-§ 36
-§ 37
-§ 37bis
-§ 38
-§ 39
-§ 40
-§ 41
-§ 42
-§ 43
-§ 44
-§ 45
-Titel 2.3.2.
-§ 46
-§ 47
-§ 48
-Titel 2.3.3.
-Titel 2.3.3.1.
-
-Änderung
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-GS 31, 441
-
-211.1
-Beschluss
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-26.01.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-29.03.2012
-11.12.2014
-31.03.2016
-31.03.2016
-31.03.2016
-31.03.2016
-31.03.2016
-31.03.2016
-
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 01.04.2015
 11.06.2016
 11.06.2016
@@ -3984,8 +3965,6 @@ GS 2016/018
 GS 2016/018
 GS 2016/018
 
-51
-
 211.1
 Beschluss
 31.03.2016
@@ -4014,11 +3993,19 @@ Beschluss
 31.03.2016
 31.03.2016
 31.03.2016
+15.12.2016
 28.11.2017
 28.11.2017
 28.11.2017
-
-52
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
 
 Inkrafttreten
 11.06.2016
@@ -4047,9 +4034,19 @@ Inkrafttreten
 11.06.2016
 11.06.2016
 11.06.2016
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 101 Abs. 2
@@ -4078,9 +4075,19 @@ Element
 § 111 Abs. 2
 Titel 2.5.3.1a
 § 111a
+§ 89
 Erlasstitel
 § 5 Abs. 1, 8.
 § 149a Abs. 2
+§ 3 Abs. 4
+§7
+§ 7 Abs. 1
+§ 144bis Abs. 2
+§ 149 Abs. 2
+§ 150 Abs. 2
+§ 151a Abs. 1
+§ 152 Abs. 1
+§ 153b Abs. 2
 
 Änderung
 geändert
@@ -4109,6 +4116,16 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4140,9 +4157,69 @@ GS 2016/018
 GS 2016/018
 GS 2016/018
 GS 2016/018
+GS 2018/053
 GS 2017/075
 GS 2017/075
 GS 2017/075
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+
+51
+
+211.1
+Beschluss
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+02.10.2018
+
+52
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+§ 153c Abs. 1
+§ 153c Abs. 2
+§ 153d Abs. 2
+§ 153e Abs. 1
+§ 153g Abs. 1
+§ 153g Abs. 2
+§ 153h Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
+GS 2018/060
 
 211.1
 
@@ -4158,6 +4235,7 @@ Titel 1.1.
 §3
 § 3 Abs. 1
 § 3 Abs. 4
+§ 3 Abs. 4
 §4
 § 4 Abs. 1, 1.
 § 4 Abs. 1, 1.
@@ -4172,6 +4250,8 @@ Titel 1.1.
 §6
 §7
 §7
+§7
+§ 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1, a)
@@ -4181,9 +4261,6 @@ Titel 1.1.
 § 7 Abs. 1, e)
 § 7 Abs. 1, f)
 § 7 Abs. 1, g)
-§ 7 Abs. 1, h)
-§ 7 Abs. 1, i)
-§ 7 Abs. 1, j)
 
 Beschluss
 17.08.1911
@@ -4196,6 +4273,7 @@ Beschluss
 30.08.2001
 27.10.2011
 29.08.2006
+02.10.2018
 30.08.2001
 11.05.1978
 26.01.2012
@@ -4210,11 +4288,10 @@ Beschluss
 19.04.2004
 30.08.2001
 29.08.2006
+02.10.2018
 29.08.2006
 27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
+02.10.2018
 27.10.2011
 27.10.2011
 27.10.2011
@@ -4234,6 +4311,7 @@ Inkrafttreten
 17.11.2001
 01.01.2012
 01.01.2007
+01.01.2019
 17.11.2001
 01.08.1978
 01.01.2013
@@ -4248,11 +4326,10 @@ Inkrafttreten
 01.01.2006
 17.11.2001
 01.01.2007
+01.01.2019
 01.01.2007
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -4272,6 +4349,7 @@ totalrevidiert
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -4286,11 +4364,10 @@ eingefügt
 aufgehoben
 totalrevidiert
 Titel geändert
+Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4310,6 +4387,7 @@ GS 27, 203
 GS 27, 203
 GS 31, 377
 GS 28, 779
+GS 2018/060
 GS 27, 203
 GS 21, 131
 GS 31, 441
@@ -4324,11 +4402,10 @@ GS 31, 441
 GS 28, 421
 GS 27, 203
 GS 28, 779
+GS 2018/060
 GS 28, 779
 GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
+GS 2018/060
 GS 31, 377
 GS 31, 377
 GS 31, 377
@@ -4341,6 +4418,9 @@ GS 31, 377
 
 211.1
 Element
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, i)
+§ 7 Abs. 1, j)
 § 7 Abs. 1, k)
 §8
 § 8 Abs. 1
@@ -4377,14 +4457,14 @@ Element
 § 22 Abs. 2
 § 23
 § 24
-§ 25
-§ 26
-§ 27
 
 54
 
 Beschluss
 27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
 30.08.2001
 26.01.2012
 26.01.2012
@@ -4417,15 +4497,15 @@ Beschluss
 11.05.1978
 03.06.1946
 03.06.1946
-30.08.2001
-30.08.2001
-30.08.2001
 30.08.2001
 30.08.2001
 30.08.2001
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 17.11.2001
 01.01.2013
 01.01.2013
@@ -4461,12 +4541,12 @@ Inkrafttreten
 17.11.2001
 17.11.2001
 17.11.2001
-17.11.2001
-17.11.2001
-17.11.2001
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 geändert
 eingefügt
@@ -4500,14 +4580,14 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 
 GS Fundstelle
 GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
 GS 27, 203
 GS 31, 441
 GS 31, 441
@@ -4540,15 +4620,15 @@ GS 27, 203
 GS 21, 131
 GS 15, 387
 GS 15, 387
-GS 27, 203
-GS 27, 203
-GS 27, 203
 GS 27, 203
 GS 27, 203
 GS 27, 203
 
 211.1
 Element
+§ 25
+§ 26
+§ 27
 § 28
 § 29
 § 30
@@ -4585,37 +4665,29 @@ Titel 2.3.1.
 § 41
 § 41
 § 42
-§ 42
-§ 43
-§ 43
 
 Beschluss
 30.08.2001
 30.08.2001
 30.08.2001
-26.01.2012
+30.08.2001
+30.08.2001
 30.08.2001
 26.01.2012
-26.01.2012
 30.08.2001
 26.01.2012
-11.05.1978
-30.08.2001
-11.05.1978
-30.08.2001
-11.05.1978
-30.08.2001
-30.08.2001
 26.01.2012
 30.08.2001
 26.01.2012
 11.05.1978
-26.01.2012
+30.08.2001
+11.05.1978
+30.08.2001
+11.05.1978
+30.08.2001
 30.08.2001
 26.01.2012
-11.05.1978
-26.01.2012
-11.05.1978
+30.08.2001
 26.01.2012
 11.05.1978
 26.01.2012
@@ -4629,34 +4701,34 @@ Beschluss
 26.01.2012
 30.08.2001
 26.01.2012
+11.05.1978
+26.01.2012
+11.05.1978
+26.01.2012
+11.05.1978
 
 Inkrafttreten
 17.11.2001
 17.11.2001
 17.11.2001
-01.01.2013
+17.11.2001
+17.11.2001
 17.11.2001
 01.01.2013
-01.01.2013
 17.11.2001
 01.01.2013
-01.08.1978
-17.11.2001
-01.08.1978
-17.11.2001
-01.08.1978
-17.11.2001
-17.11.2001
 01.01.2013
 17.11.2001
 01.01.2013
 01.08.1978
-01.01.2013
+17.11.2001
+01.08.1978
+17.11.2001
+01.08.1978
+17.11.2001
 17.11.2001
 01.01.2013
-01.08.1978
-01.01.2013
-01.08.1978
+17.11.2001
 01.01.2013
 01.08.1978
 01.01.2013
@@ -4670,8 +4742,16 @@ Inkrafttreten
 01.01.2013
 17.11.2001
 01.01.2013
+01.08.1978
+01.01.2013
+01.08.1978
+01.01.2013
+01.08.1978
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -4708,37 +4788,29 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 GS Fundstelle
 GS 27, 203
 GS 27, 203
 GS 27, 203
-GS 31, 441
+GS 27, 203
+GS 27, 203
 GS 27, 203
 GS 31, 441
-GS 31, 441
 GS 27, 203
 GS 31, 441
-GS 21, 131
-GS 27, 203
-GS 21, 131
-GS 27, 203
-GS 21, 131
-GS 27, 203
-GS 27, 203
 GS 31, 441
 GS 27, 203
 GS 31, 441
 GS 21, 131
-GS 31, 441
+GS 27, 203
+GS 21, 131
+GS 27, 203
+GS 21, 131
+GS 27, 203
 GS 27, 203
 GS 31, 441
-GS 21, 131
-GS 31, 441
-GS 21, 131
+GS 27, 203
 GS 31, 441
 GS 21, 131
 GS 31, 441
@@ -4752,11 +4824,19 @@ GS 21, 131
 GS 31, 441
 GS 27, 203
 GS 31, 441
+GS 21, 131
+GS 31, 441
+GS 21, 131
+GS 31, 441
+GS 21, 131
 
 55
 
 211.1
 Element
+§ 42
+§ 43
+§ 43
 § 44
 § 44
 § 45
@@ -4793,13 +4873,13 @@ Titel 2.3.5.
 § 57
 § 57
 § 58
-§ 58
-§ 59
-§ 59
 
 56
 
 Beschluss
+26.01.2012
+30.08.2001
+26.01.2012
 30.08.2001
 26.01.2012
 30.08.2001
@@ -4836,11 +4916,11 @@ Beschluss
 11.05.1978
 26.01.2012
 30.08.2001
-26.01.2012
-11.05.1978
-26.01.2012
 
 Inkrafttreten
+01.01.2013
+17.11.2001
+01.01.2013
 17.11.2001
 01.01.2013
 17.11.2001
@@ -4877,11 +4957,11 @@ Inkrafttreten
 01.08.1978
 01.01.2013
 17.11.2001
-01.01.2013
-01.08.1978
-01.01.2013
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -4918,11 +4998,11 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 GS Fundstelle
+GS 31, 441
+GS 27, 203
+GS 31, 441
 GS 27, 203
 GS 31, 441
 GS 27, 203
@@ -4959,12 +5039,12 @@ GS 31, 441
 GS 21, 131
 GS 31, 441
 GS 27, 203
-GS 31, 441
-GS 21, 131
-GS 31, 441
 
 211.1
 Element
+§ 58
+§ 59
+§ 59
 § 60
 § 61
 § 62
@@ -4997,15 +5077,15 @@ Element
 § 85bis
 § 87
 § 89
+§ 89
 § 90
 § 94
 § 95
-§ 95 Abs. 1
-§ 96
-§ 97
-§ 98
 
 Beschluss
+26.01.2012
+11.05.1978
+26.01.2012
 11.05.1978
 11.05.1978
 30.08.2001
@@ -5038,15 +5118,15 @@ Beschluss
 30.08.2001
 22.12.1969
 08.10.1942
+15.12.2016
 08.10.1942
 31.03.2016
 31.03.2016
-18.05.1967
-18.05.1967
-31.03.2016
-18.05.1967
 
 Inkrafttreten
+01.01.2013
+01.08.1978
+01.01.2013
 01.08.1978
 01.08.1978
 17.11.2001
@@ -5079,15 +5159,15 @@ Inkrafttreten
 17.11.2001
 01.01.1970
 08.10.1942
+01.01.2019
 08.10.1942
 11.06.2016
 11.06.2016
-01.01.1968
-01.01.1968
-11.06.2016
-01.01.1968
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -5120,15 +5200,15 @@ totalrevidiert
 totalrevidiert
 aufgehoben
 totalrevidiert
+aufgehoben
 totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
 aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 31, 441
+GS 21, 131
+GS 31, 441
 GS 21, 131
 GS 21, 131
 GS 27, 203
@@ -5161,18 +5241,19 @@ GS 27, 203
 GS 27, 203
 GS 19, 637
 GS 14, 555
+GS 2018/053
 GS 14, 555
 GS 2016/018
 GS 2016/018
-GS 19, 349
-GS 19, 349
-GS 2016/018
-GS 19, 349
 
 57
 
 211.1
 Element
+§ 95 Abs. 1
+§ 96
+§ 97
+§ 98
 § 99
 § 100
 § 101 Abs. 1
@@ -5208,14 +5289,14 @@ Titel 2.5.3.1a
 § 124
 Titel 2.5.4.2.
 § 126
-§ 127
-§ 128
-§ 129
-§ 135
 
 58
 
 Beschluss
+18.05.1967
+18.05.1967
+31.03.2016
+18.05.1967
 31.03.2016
 31.03.2016
 31.03.2016
@@ -5251,12 +5332,12 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
-27.10.2011
-27.10.2011
-26.08.2010
-26.08.1993
 
 Inkrafttreten
+01.01.1968
+01.01.1968
+11.06.2016
+01.01.1968
 11.06.2016
 11.06.2016
 11.06.2016
@@ -5292,12 +5373,12 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.1994
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5328,10 +5409,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5339,6 +5416,10 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 19, 349
+GS 19, 349
+GS 2016/018
+GS 19, 349
 GS 2016/018
 GS 2016/018
 GS 2016/018
@@ -5374,13 +5455,13 @@ GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 30, 619
-GS 24, 301
 
 211.1
 Element
+§ 127
+§ 128
+§ 129
+§ 135
 § 136
 § 137
 § 137 Abs. 1
@@ -5416,12 +5497,12 @@ Element
 § 144bis
 § 144bis Abs. 1
 § 144bis Abs. 2
-§ 144bis Abs. 2
-§ 144ter
-§ 144ter Abs. 1
-§ 147
 
 Beschluss
+27.10.2011
+27.10.2011
+26.08.2010
+26.08.1993
 27.10.2011
 27.10.2011
 27.10.2011
@@ -5457,12 +5538,12 @@ Beschluss
 29.01.2004
 27.10.2011
 29.08.2006
-27.10.2011
-26.08.1993
-16.12.1999
-27.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2011
+01.01.1994
 01.01.2012
 01.01.2012
 01.01.2012
@@ -5498,13 +5579,13 @@ Inkrafttreten
 09.04.2004
 01.01.2012
 01.01.2007
-01.01.2012
-01.01.1994
-01.01.2000
-01.01.2012
 
 Änderung
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 Titel geändert
 geändert
 aufgehoben
@@ -5539,12 +5620,12 @@ eingefügt
 totalrevidiert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-aufgehoben
 
 GS Fundstelle
+GS 31, 377
+GS 31, 377
+GS 30, 619
+GS 24, 301
 GS 31, 377
 GS 31, 377
 GS 31, 377
@@ -5580,18 +5661,20 @@ GS 24, 301
 GS 28, 55
 GS 31, 377
 GS 28, 779
-GS 31, 377
-GS 24, 301
-GS 26, 549
-GS 31, 377
 
 59
 
 211.1
 Element
+§ 144bis Abs. 2
+§ 144bis Abs. 2
+§ 144ter
+§ 144ter Abs. 1
+§ 147
 § 148
 § 149
 § 149 Abs. 1
+§ 149 Abs. 2
 § 149 Abs. 2
 § 149a
 § 149a Abs. 2
@@ -5600,12 +5683,15 @@ Element
 § 150 Abs. 1
 § 150 Abs. 1
 § 150 Abs. 2
+§ 150 Abs. 2
 § 150 Abs. 3
 § 151
 § 151 Abs. 1
 § 151 Abs. 2
 § 151a
+§ 151a Abs. 1
 § 152
+§ 152 Abs. 1
 § 152 Abs. 1
 § 152 Abs. 1
 § 153
@@ -5614,28 +5700,25 @@ Element
 § 153 Abs. 1
 § 153a
 § 153b
+§ 153b Abs. 2
 Titel 2.5.8a.
 § 153c
-§ 153d
-§ 153e
-§ 153f
-§ 153g
-§ 153h
-§ 154
-§ 154
-§ 154
-§ 155
-§ 155
-§ 155 Abs. 1, f)
-§ 156
+§ 153c Abs. 1
+§ 153c Abs. 2
 
 60
 
 Beschluss
 27.10.2011
+02.10.2018
+26.08.1993
+16.12.1999
 27.10.2011
 27.10.2011
 27.10.2011
+27.10.2011
+27.10.2011
+02.10.2018
 29.03.2012
 28.11.2017
 29.08.2006
@@ -5643,40 +5726,40 @@ Beschluss
 29.08.2006
 27.10.2011
 27.10.2011
+02.10.2018
 27.10.2011
 27.10.2011
 27.10.2011
 27.10.2011
 11.12.2014
+02.10.2018
 27.10.2011
 29.08.2006
 27.10.2011
+02.10.2018
 03.06.1946
 16.12.2004
 27.10.2011
 27.10.2011
 27.10.2011
 27.10.2011
+02.10.2018
 27.10.2011
 27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-07.03.1940
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-05.07.2007
-07.03.1940
+02.10.2018
+02.10.2018
 
 Inkrafttreten
 01.01.2012
+01.01.2019
+01.01.1994
+01.01.2000
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2019
 01.01.2013
 01.01.2018
 01.01.2007
@@ -5684,44 +5767,45 @@ Inkrafttreten
 01.01.2007
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 01.04.2015
+01.01.2019
 01.01.2012
 01.01.2007
 01.01.2012
+01.01.2019
 01.01.1947
 26.02.2005
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-07.03.1940
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-01.01.2008
-07.03.1940
+01.01.2019
+01.01.2019
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 aufgehoben
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 Titel geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -5730,7 +5814,9 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -5739,26 +5825,23 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
 geändert
-aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 377
+GS 2018/060
+GS 24, 301
+GS 26, 549
 GS 31, 377
 GS 31, 377
 GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 2018/060
 GS 31, 507
 GS 2017/075
 GS 28, 779
@@ -5766,37 +5849,48 @@ GS 31, 377
 GS 28, 779
 GS 31, 377
 GS 31, 377
+GS 2018/060
 GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 2015/006
+GS 2018/060
 GS 31, 377
 GS 28, 779
 GS 31, 377
+GS 2018/060
 GS 15, 387
 GS 28, 303
 GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
+GS 2018/060
 GS 31, 377
 GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 14, 145
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 29, 331
-GS 14, 145
+GS 2018/060
+GS 2018/060
 
 211.1
 Element
+§ 153d
+§ 153d Abs. 2
+§ 153e
+§ 153e Abs. 1
+§ 153f
+§ 153g
+§ 153g Abs. 1
+§ 153g Abs. 2
+§ 153h
+§ 153h Abs. 1
+§ 154
+§ 154
+§ 154
+§ 155
+§ 155
+§ 155 Abs. 1, f)
+§ 156
 § 156
 § 156
 § 156 Abs. 1
@@ -5819,6 +5913,175 @@ Element
 § 164
 § 165
 § 165
+
+Beschluss
+27.10.2011
+02.10.2018
+27.10.2011
+02.10.2018
+27.10.2011
+27.10.2011
+02.10.2018
+02.10.2018
+27.10.2011
+02.10.2018
+07.03.1940
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+05.07.2007
+07.03.1940
+16.12.2004
+29.03.2012
+29.08.2006
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+29.08.2006
+16.12.2004
+29.03.2012
+16.12.2004
+29.03.2012
+
+Inkrafttreten
+01.01.2012
+01.01.2019
+01.01.2012
+01.01.2019
+01.01.2012
+01.01.2012
+01.01.2019
+01.01.2019
+01.01.2012
+01.01.2019
+07.03.1940
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+01.01.2008
+07.03.1940
+26.02.2005
+01.01.2013
+01.01.2007
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+01.01.2007
+26.02.2005
+01.01.2013
+26.02.2005
+01.01.2013
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+
+GS Fundstelle
+GS 31, 377
+GS 2018/060
+GS 31, 377
+GS 2018/060
+GS 31, 377
+GS 31, 377
+GS 2018/060
+GS 2018/060
+GS 31, 377
+GS 2018/060
+GS 14, 145
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 29, 331
+GS 14, 145
+GS 28, 303
+GS 31, 507
+GS 28, 779
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 28, 779
+GS 28, 303
+GS 31, 507
+GS 28, 303
+GS 31, 507
+
+61
+
+211.1
+Element
 § 166
 § 166
 § 167
@@ -5836,175 +6099,6 @@ Titel 3.
 § 179 Abs. 2
 § 180
 § 181
-
-Beschluss
-16.12.2004
-29.03.2012
-29.08.2006
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-29.08.2006
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-16.12.2004
-29.03.2012
-30.06.1938
-30.06.1938
-30.08.2001
-29.03.2012
-30.08.2001
-30.08.2001
-30.08.2001
-30.08.2001
-27.10.2011
-27.10.2011
-27.04.1989
-27.10.2011
-29.08.2006
-07.03.1940
-07.03.1940
-
-Inkrafttreten
-26.02.2005
-01.01.2013
-01.01.2007
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-01.01.2007
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-26.02.2005
-01.01.2013
-30.06.1938
-30.06.1938
-17.11.2001
-01.01.2013
-17.11.2001
-17.11.2001
-17.11.2001
-17.11.2001
-01.01.2012
-01.01.2012
-22.09.1989
-01.01.2012
-01.01.2007
-07.03.1940
-07.03.1940
-
-Änderung
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 28, 303
-GS 31, 507
-GS 28, 779
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 779
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 28, 303
-GS 31, 507
-GS 13, 577
-GS 13. 577
-GS 27, 203
-GS 31, 507
-GS 27, 203
-GS 27, 203
-GS 27, 203
-GS 27, 203
-GS 31, 377
-GS 31, 377
-GS 23, 353
-GS 31, 377
-GS 28, 779
-GS 14, 145
-GS 14, 145
-
-61
-
-211.1
-Element
 § 182
 § 183
 § 184
@@ -6027,17 +6121,27 @@ Titel 3.4.3.
 § 191 Abs. 1
 § 191 Abs. 1, a)
 § 191 Abs. 1, b)
-§ 191 Abs. 1, c)
-§ 191 Abs. 2
-§ 191 Abs. 3
-§ 191 Abs. 3
-§ 191 Abs. 4
-§ 192
-§ 193
 
 62
 
 Beschluss
+16.12.2004
+29.03.2012
+30.06.1938
+30.06.1938
+30.08.2001
+29.03.2012
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+27.10.2011
+27.10.2011
+27.04.1989
+27.10.2011
+29.08.2006
+07.03.1940
+07.03.1940
 07.03.1940
 07.03.1940
 07.03.1940
@@ -6060,15 +6164,25 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
-27.10.2011
-27.10.2011
-29.08.2006
-27.10.2011
-27.10.2011
-07.03.1940
-16.12.2004
 
 Inkrafttreten
+26.02.2005
+01.01.2013
+30.06.1938
+30.06.1938
+17.11.2001
+01.01.2013
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+01.01.2012
+01.01.2012
+22.09.1989
+01.01.2012
+01.01.2007
+07.03.1940
+07.03.1940
 07.03.1940
 07.03.1940
 07.03.1940
@@ -6091,15 +6205,25 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2007
-01.01.2012
-01.01.2012
-07.03.1940
-26.02.2005
 
 Änderung
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6122,15 +6246,25 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 GS Fundstelle
+GS 28, 303
+GS 31, 507
+GS 13, 577
+GS 13. 577
+GS 27, 203
+GS 31, 507
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 31, 377
+GS 31, 377
+GS 23, 353
+GS 31, 377
+GS 28, 779
+GS 14, 145
+GS 14, 145
 GS 14, 145
 GS 14, 145
 GS 14, 145
@@ -6153,6 +6287,45 @@ GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
+
+211.1
+Element
+§ 191 Abs. 1, c)
+§ 191 Abs. 2
+§ 191 Abs. 3
+§ 191 Abs. 3
+§ 191 Abs. 4
+§ 192
+§ 193
+
+Beschluss
+27.10.2011
+27.10.2011
+29.08.2006
+27.10.2011
+27.10.2011
+07.03.1940
+16.12.2004
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2007
+01.01.2012
+01.01.2012
+07.03.1940
+26.02.2005
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
 GS 31, 377
 GS 31, 377
 GS 28, 779
@@ -6160,3 +6333,5 @@ GS 31, 377
 GS 31, 377
 GS 14, 145
 GS 28, 303
+
+63
