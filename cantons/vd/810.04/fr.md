@@ -3,100 +3,184 @@ jurisdiction: "VD"
 number: "810.04"
 title: "LOI sur le financement résiduel des soins de longue durée en EMS"
 lang: "fr"
-version: "2012-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d69bb724-7a3a-48c2-93b4-443da54e31c3/html"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/234711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24286"
-format: "portal-html"
+format: "pdf"
 ---
 
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
+Document généré le : 10.01.2024
+
 LOI
-
+810.04
 sur le financement résiduel des soins de longue durée en EMS
-
 (LFR-EMS)
-
 du 24 avril 2012
-
 LE GRAND CONSEIL DU CANTON DE VAUD
-
-vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)[^1]
-
-vu la loi fédérale du 13 juin 2008 sur le nouveau régime de financement des soins[^2]
-
+vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [A]
+vu la loi fédérale du 13 juin 2008 sur le nouveau régime de financement des soins [B]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
+[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[B] RO 2009 3517
 
-###### Art. 1 But[^3]
+Art. 1
 
-<sup>1</sup> La présente loi a pour but de régler la prise en charge du financement résiduel des soins de résidents domiciliés dans le Canton de Vaud, qu'ils soient hébergés dans un établissement médico-social situé dans ou hors du Canton de Vaud.
+But 1
 
-<sup>2</sup> Sont réservées les législations sur la planification et le financement des établissements sanitaires d'intérêt public et sur les mesures d'aide aux personnes recourant à l'action médico-sociale, ainsi que les conventions intercantonales conclues par le Conseil d'Etat.
+1 La présente loi a pour but de régler la prise en charge du financement résiduel des soins de résidents
 
-###### Art. 2 Terminologie
+hébergés dans un établissement médico-social et domiciliés dans le Canton de Vaud avant leur
+hébergement.
 
-<sup>1</sup> Les désignations de personnes contenues dans la présente loi s'appliquent indifféremment aux femmes et aux hommes.
+2 Sont réservées les législations sur la planification et le financement des établissements sanitaires
 
-###### Art. 3 Définitions[^4]
+d'intérêt public[C] et sur les mesures d'aide aux personnes recourant à l'action médico-sociale, ainsi que
+les conventions intercantonales conclues par le Conseil d'Etat.
+[C] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
-<sup>1</sup> Au sens de la présente loi on entend par :
+public et des réseaux de soins (BLV 810.01)
 
-- a. financement résiduel : la part du coût des soins à charge de l'Etat et des régimes sociaux déterminée conformément à la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public (ci-après : LPFES) ;
-- b. établissement médico-social (ci-après : EMS ou établissement) : tout établissement médico-social pouvant prétendre au financement résiduel, conformément à la LPFES ;
-- c. domicile : le lieu où la personne résidait avant l'entrée en EMS.
+Art. 2
 
-###### Art. 4 Champ d'application
+Terminologie
 
-<sup>1</sup> Peuvent bénéficier du financement résiduel des soins les établissements médico-sociaux au sens de l'article 3, alinéa 1, lettre b, de la présente loi.
+1 Les désignations de personnes contenues dans la présente loi s'appliquent indifféremment aux
 
-###### Art. 5 Tarifs[^5]
+femmes et aux hommes.
 
-<sup>1</sup> Les tarifs sont fixés conformément à l'arrêté du Conseil d'Etat[^6] fixant les montants journaliers versés aux établissements médico-sociaux destinés à couvrir la part du coût des soins non pris en charge par l'assurance-maladie. Les conventions particulières sont réservées.
+Art. 3
 
-<sup>2</sup> Pour les résidents domiciliés dans le Canton de Vaud et hébergés dans un établissement situé hors du Canton de Vaud, la part cantonale se calcule conformément à l'alinéa 1.
+Définitions 1
 
-<sup>3</sup> L'Etat ne prend pas en charge le financement résiduel pour des personnes non domiciliées dans le Canton de Vaud.
+1 Au sens de la présente loi, on entend par :
 
-###### Art. 6 Procédure
+a.
 
-<sup>1</sup> La demande de versement de la part cantonale est adressée par l'établissement à l'autorité cantonale compétente.
+1
 
-###### Art. 7 Autorité compétente et surveillance
+financement résiduel : la part du coût des soins pris en charge par l'Etat et par les régimes sociaux.
+Le montant est déterminé selon la législation sur la planification et le financement des
+établissements sanitaires d'intérêt public[C] ;
 
-<sup>1</sup> Le département en charge de l'action sociale (ci-après : le département) , par le service compétent, est l'autorité chargée de l'exécution et de la surveillance de l'application de la présente loi.
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
 
-<sup>2</sup> Le département peut édicter des directives d'application de la présente loi.
+1
 
-###### Art. 8 Répartition des dépenses et revenus
+b.
 
-<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu de la présente loi s'effectue selon les principes établis dans la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale[^7] .
+établissement médico-social (ci-après : EMS ou établissement) : tout établissement figurant sur les
+listes LAMal cantonales, au sens de l'article 39 LAMa[A]l ;
 
-###### Art. 9 Sanctions
+c.
 
-<sup>1</sup> Celui qui, pour se procurer ou procurer à un tiers un avantage illicite, aura sciemment contrevenu aux dispositions de la présente loi, sera puni d'une amende d'un montant de dix mille francs au plus. La poursuite a lieu conformément à la loi du 19 mai 2009 sur les contraventions[^8] .
+domicile : le lieu où la personne résidait avant l'entrée en EMS. Le séjour en EMS ne fonde pas de
+nouveau domicile ;
 
-###### Art. 10 Réclamation et recours
+d.
 
-<sup>1</sup> Les décisions du service peuvent faire l'objet d'une réclamation.
+proximité : est considéré de proximité l'EMS se situant sur territoire vaudois et permettant à la
+personne de demeurer dans la région de son choix.
+[A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[C] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
-<sup>2</sup> Les décisions rendues sur réclamation peuvent faire l'objet d'un recours au Tribunal cantonal.
+public et des réseaux de soins (BLV 810.01)
 
-<sup>3</sup> La loi sur la procédure administrative[^9] est applicable.
+Art. 4
 
-###### Art. 11 Entrée en vigueur et exécution
+Champ d'application
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+1 Peuvent bénéficier du financement résiduel des soins les établissements médico-sociaux au sens de
 
-[^1]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^2]: RO 2009 3517
-[^3]: Historique: Modif. 1 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 3, Al. 1, d; entrée en vigueur au 01.01.2019; Introduction Art. 5, Al. 4; entrée en vigueur au 01.01.2019)
-[^4]: Historique: Modif. 1 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019; Modification Al. 1, a-c; entrée en vigueur au 01.01.2019; Introduction Al. 1, d; entrée en vigueur au 01.01.2019; Introduction Art. 5, Al. 4; entrée en vigueur au 01.01.2019)
-[^5]: Historique: Modif. 1 du 11.12.2018 (Introduction Art. 3, Al. 1, d; entrée en vigueur au 01.01.2019; Modification Al. 2; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Introduction Al. 4; entrée en vigueur au 01.01.2019)
-[^6]: Arrêté du 23.02.2011 fixant pour 2011 les tarifs socio-hôteliers mis à la charge des résidents et des régimessociaux, lors d'hébergement dans les établissements médico-sociaux et les lits pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation reconnus d'intérêt public, ainsi que lors d'hébergement dans les homesnon médicalisés (RI 810.00.230211.1)
-[^7]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^8]: Loi du 18.11.1969 sur les contraventions (RSV 312.11)
-[^9]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^10]: Arrêté du 21.06.2023 fixant pour 2023 les modalités du financement résiduel des coûts des soins de l'assurance-maladie, ainsi que la part des coûts des soins à la charge du résident, lors de séjours au sein d'établissements médico-sociaux ou de structures de soins de jour ou de nuit (BLV 832.00.210623.1)
-[^11]: Loi du 18.11.1969 sur les contraventions (BLV 312.11)
-[^12]: Voir l'organigramme de l'Etat de Vaud
-[^13]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+l'article 3, alinéa 1, lettre b, de la présente loi.
+
+Art. 5
+
+Tarifs 1
+
+1 Les tarifs sont fixés conformément à l'arrêté du Conseil d'Etat[D] fixant les montants journaliers versés
+
+aux établissements médico-sociaux destinés à couvrir la part du coût des soins non pris en charge par
+l'assurance-maladie. Les conventions particulières sont réservées.
+2 En cas d'hébergement extra-cantonal, la part cantonale du financement résiduel s'élève au maximum
+
+au montant fixé conformément à l'alinéa 1, sous réserve de l'alinéa 4.
+3 ...
+
+4 Lorsqu'au moment de l'admission en EMS aucune place ne peut être mise à disposition du résident
+
+dans un EMS de proximité au sens de l'article 3, alinéa 1, lettre d), le canton de Vaud prend en charge le
+financement résiduel selon les règles du canton où se situe l'EMS.
+[D] Arrêté du 21.06.2023 fixant pour 2023 les modalités du financement résiduel des coûts des
+
+soins de l'assurance-maladie, ainsi que la part des coûts des soins à la charge du résident, lors de
+séjours au sein d'établissements médico-sociaux ou de structures de soins de jour ou de nuit
+(BLV 832.00.210623.1)
+
+Art. 6
+
+Procédure
+
+1 La demande de versement de la part cantonale est adressée par l'établissement à l'autorité cantonale
+
+compétente.
+
+Art. 7
+
+Autorité compétente et surveillance
+
+1 Le département en charge de l'action sociale (ci-après : le département)[E] , par le service compétent,
+
+est l'autorité chargée de l'exécution et de la surveillance de l'application de la présente loi.
+2 Le département peut édicter des directives d'application de la présente loi.
+
+1
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+
+2
+
+[E] Voir l'organigramme de l'Etat de Vaud
+
+Art. 8
+
+Répartition des dépenses et revenus
+
+1 La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu de la présente
+
+loi s'effectue selon les principes établis dans la loi du 24 novembre 2003 sur l'organisation et le
+financement de la politique sociale [F] .
+
+[F] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+
+Art. 9
+
+Sanctions
+
+1 Celui qui, pour se procurer ou procurer à un tiers un avantage illicite, aura sciemment contrevenu aux
+
+dispositions de la présente loi, sera puni d'une amende d'un montant de dix mille francs au plus. La
+poursuite a lieu conformément à la loi du 19 mai 2009 sur les contraventions [G] .
+[G] Loi du 18.11.1969 sur les contraventions (BLV 312.11)
+
+Art. 10
+
+Réclamation et recours
+
+1 Les décisions du service peuvent faire l'objet d'une réclamation.
+2 Les décisions rendues sur réclamation peuvent faire l'objet d'un recours au Tribunal cantonal.
+3 La loi sur la procédure administrative [H] est applicable.
+
+[H] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Art. 11
+
+Entrée en vigueur et exécution
+
+1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
+
+l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
+en vigueur.
+
+3
