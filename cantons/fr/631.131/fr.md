@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/5290/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/5853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DFIN relative à la perception des créances fiscales
 
-du 07.11.2014 (version entrée en vigueur le 01.01.2018)
+du 07.11.2014 (version entrée en vigueur le 01.01.2019)
 
 La Direction des finances
 
@@ -39,7 +39,7 @@ Ordonne:
 
 ###### Art. 2 Intérêt rémunératoire sur les acomptes
 
-<sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière anticipée est fixé à 0,05 %.
+<sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière anticipée est fixé à 0 %.
 
 <sup>2</sup> Pour les acomptes, les taux sont appliqués à partir des dates des échéances moyennes.
 
@@ -84,6 +84,7 @@ Ordonne:
 | 07.11.2014 | Acte | acte de base | 01.01.2015 | 2014_082 |
 | 14.12.2016 | Art. 2 | modifié | 01.01.2017 | 2016_168 |
 | 15.12.2017 | Art. 2 | modifié | 01.01.2018 | 2017_115 |
+| 12.12.2018 | Art. 2 al. 1 | modifié | 01.01.2019 | 2018_120 |
 
 # Tableau des modifications – Par article
 
@@ -92,3 +93,4 @@ Ordonne:
 | Acte | acte de base | 07.11.2014 | 01.01.2015 | 2014_082 |
 | Art. 2 | modifié | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | modifié | 15.12.2017 | 01.01.2018 | 2017_115 |
+| Art. 2 al. 1 | modifié | 12.12.2018 | 01.01.2019 | 2018_120 |
