@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/28114/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/28119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2018)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -251,6 +251,24 @@ Raumplanungs- und Baugesetz – R
 Geringfügige Änderungen, insbesondere Aktualisierungen und formelle
 Anpassungen an eine neue Gesetzgebung, werden vom Staatsrat ohne öffentliche Vernehmlassung angenommen. Sie werden dem Bundesrat nicht
 zur Genehmigung unterbreitet, ihm jedoch nach deren Annahme übermittelt.
+Art. 14a Besonderes Verfahren für Projektblätter
+1
+Die Änderung des Richtplans, welche die Erstellung oder Änderung eines
+Projektblatts über ein Vorhaben mit gewichtigen Auswirkungen auf Raum
+und Umwelt (Art. 8 Abs. 2 des Bundesgesetzes vom 22. Juni 1979 über die
+Raumplanung) bezweckt, ist während eines Monats Gegenstand einer öffentlichen Vernehmlassung. Die Mitteilung wird im Amtsblatt veröffent licht. Der Änderungsentwurf wird beim BRPA sowie bei den betroffenen
+Oberämtern und Gemeinden eingereicht.
+2
+Während der Vernehmlassungsfrist können die vom Vorhaben betroffenen
+Gemeinden und die betroffenen regionalen Instanzen, die angrenzenden
+Gemeinden und die interessierten Kreise bei der Direktion schriftlich Bemerkungen und begründete Vorschläge einreichen. Die Artikel 12 und 13
+gelten sinngemäss.
+3
+Die neuen Projektblätter gemäss Absatz 1 sind Gegenstand eines Berichts,
+der dem Grossen Rat zur Information vorgelegt wird.
+4
+Wenn die Ausarbeitung eines neuen Projektblatts über ein Vorhaben gemäss Absatz 1 eine Änderung der Ziele oder Grundsätze laut dem kantona len Richtplan erfordert, folgt diese dem ordentlichen Verfahren nach den
+Artikeln 10–14.
 2.1.2
 
 Kantonale Nutzungspläne (Art. 20 ff. RPBG)
@@ -267,6 +285,13 @@ Nach der Publikation der Genehmigungsverfügung wird das Dossier beim
 BRPA hinterlegt und kann dort eingesehen werden.
 4
 Im Übrigen gelten die Artikel 30–33 und 36 Abs. 1 und 2 sinngemäss.
+
+6
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 16
 Wirkungen
 1
@@ -290,13 +315,7 @@ Das Arbeitsprogramm dient dazu, den Gegenstand der Arbeiten des regionalen Richt
 die Ausführungsart der Grundlagen (Etappen, Kosten, Information und Mitwirkung der Bevölkerung).
 2
 Das Arbeitsprogramm wird spätestens vor Beginn der Erstellung des regionalen Richtplans ausgearbeitet.
-6
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 3
-
 Das Programm wird dem BRPA übermittelt, das dazu die betroffenen
 Amtsstellen konsultiert. Das BRPA übermittelt dem regionalen Organ, das
 nach den Statuten zur Ausarbeitung des regionalen Richtplans zuständig ist,
@@ -311,6 +330,13 @@ wahrgenommen. Das regionale Organ führt auch das Vernehmlassungsverfahren durch
 2
 Die Direktion publiziert den Genehmigungsbeschluss des Staatsrats zum
 regionalen Richtplan im Amtsblatt.
+
+7
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 2.3
 
 Ortsplanung (Art. 35 ff. RPBG)
@@ -334,14 +360,7 @@ Art. 22
 1
 Die Übersicht gibt Aufschluss über die bebauten Zonen und den Stand der
 Erschliessung in den unbebauten Zonen. Sie berücksichtigt das Erschliessungsprogramm.
-
-7
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 2
-
 Die Übersicht zeigt auf, welche Teile der Bauzone unter Berücksichtigung
 der vorgenommenen Planung und Erschliessung sofort bebaubar sind und
 welche in fünf Jahren oder zu einem späteren Zeitpunkt bebaubar sein werden.
@@ -359,9 +378,20 @@ quantitativen Bewirtschaftung der Parkplätze. Das Parkplatzkonzept wird
 ausgearbeitet unter Berücksichtigung:
 a) der Planungsziele;
 b) der zulässigen Auswirkungen auf die Umwelt;
-c) des Schutzes der unbeweglichen Kulturgüter;
-d) der zulässigen Verkehrsbelastung auf dem Strassennetz;
-e) der Versorgung mit öffentlichen Verkehrsmitteln und des Langsamverkehrs;
+
+8
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+c)
+d)
+e)
+
+des Schutzes der unbeweglichen Kulturgüter;
+der zulässigen Verkehrsbelastung auf dem Strassennetz;
+der Versorgung mit öffentlichen Verkehrsmitteln und des Langsamverkehrs;
 f)
 der möglichen Mehrfachnutzung der Parkfelder.
 2
@@ -379,14 +409,7 @@ Wenn eine Gemeinde einen Widerrufsentscheid gemäss Artikel 47 Abs. 2
 RPBG fällt, veröffentlicht sie diesen im Amtsblatt und räumt den betroffe nen Personen eine Frist von 30 Tagen ein, damit sie eine Stellungnahme
 einreichen können. Nach dieser Frist übermittelt sie der Direktion die angepassten Pläne, einen zusätzlichen erläuternden Bericht und die allfälligen
 Stellungnahmen.
-
-8
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 2
-
 Die Direktion genehmigt die Wiederherstellung der ursprünglichen Nutzung der Grundstücke, wenn diese den rechtlichen Anforderungen und den
 übergeordneten Planungen entspricht und angemessen ist. Sie veröffentlicht
 ihren Entscheid innert zehn Tagen ab dem Datum der Genehmigung im
@@ -404,6 +427,12 @@ e) die Bauweise und die Ausmasse der Bauten;
 f)
 die Abstände;
 g) andere Bestimmungen über Standort und Volumen der Gebäude;
+9
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 h) Vorschriften zum architektonischen Charakter;
 i)
 die Dimensionierung und Bewirtschaftung der Parkplätze.
@@ -424,13 +453,6 @@ muss sie ihre Wahl im erläuternden Bericht nach Artikel 21 begründen.
 Die nach Artikel 24 betroffenen Gemeinden bestimmen auf der Grundlage
 des Parkplatzkonzepts die Mindest- und Höchstzahl der Parkplätze sowie
 deren Nutzung und Bewirtschaftung.
-
-9
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 27a
 
 Gemeindereglement (Art. 60 RPBG) – Rahmendetailbebauungsplan (Art. 63a RPBG)
@@ -450,7 +472,14 @@ c) Sportzentren von regionalem Interesse;
 d) Häfen, die der Umweltverträglichkeitsprüfung unterstehen;
 e) Camping- und Wohnwagenplätze mit einer Fläche von 5000 m² und
 mehr.
+
+10
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 2
+
 Ausserdem kann die Direktion oder die Gemeinde die Erstellung eines Detailbebauungsplans verlangen, wenn im Rahmen des Bauverfahrens die
 Konflikte, die sich in Anbetracht der örtlichen Verhältnisse aus der Anwendung der Spezialgesetzgebung ergeben, nicht durch das Gemeindebaureglement gelöst werden können. Die betroffenen Amtsstellen werden vorgängig
 angehört. Artikel 66 Abs. 2 und 3 RPBG bleibt vorbehalten.
@@ -462,13 +491,6 @@ Dossier enthalten sein muss.
 2
 Soweit ein Ortsplanungs- oder Detailbebauungsplansdossier den Anforderungen, die in den Richtlinien festgelegt werden, nicht genügt, schickt das
 BRPA dieses der Gemeinde zurück, damit sie die erforderlichen Korrekturen und Ergänzungen vornimmt.
-
-10
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 2.3.2
 
 Verfahren für Pläne und Vorschriften (Art. 77 ff. RPBG)
@@ -495,6 +517,13 @@ Am Schluss der Vernehmlassung hört der Gemeinderat oder eine Delegation des Gem
 Nach Anhörung der Intervenienten nimmt der Gemeinderat zum Ergebnis
 der Vernehmlassung Stellung. Diese Stellungnahme wird dem Dossier zu
 Handen der Direktion beigefügt.
+
+11
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 32
 Behandlung der Einsprachen (Art. 83 RPBG)
 1
@@ -512,13 +541,6 @@ Zahl erhoben werden und mithin einer Popularbeschwerde gleichgesetzt werden kön
 b) die Einsprache offensichtlich unzulässig ist (Verspätung, mangelnde
 Legitimation usw.), oder
 c) die Einsprecherin oder der Einsprecher rechtsmissbräuchlich handelt.
-
-11
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 33
 
 Einsprache- und Beschwerdebefugnis der Vereine (Art. 84 Abs.
@@ -540,7 +562,13 @@ Rechtliches Gehör (Art. 86 Abs. 2 RPBG)
 Im Falle von Artikel 86 Abs. 2 RPBG veröffentlicht die Direktion die Elemente, die sie nicht zu genehmigen oder neu in ihren Entscheid aufzuneh men beabsichtigt, im Amtsblatt und macht eine Mitteilung an die betroffene
 Gemeinde. Sie räumt der Gemeinde und den betroffenen Personen eine Frist
 von 30 Tagen ein, ihre allfällige Stellungnahme einzureichen.
+12
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 2
+
 Während diesem Zeitraum wird das Dossier mit den Gutachten der angehörten Amtsstellen und Organen und mit dem Gesamtgutachten beim BRPA
 hinterlegt und kann dort eingesehen werden.
 Art. 35
@@ -552,13 +580,6 @@ von höchstens sechs Monaten seit Abschluss der öffentlichen Auflage an.
 2
 Sofern die Dossiers keine Besonderheiten aufweisen (negative Stellungnahme, Beschwerde, Ausübung des rechtlichen Gehörs gemäss Artikel 34),
 genehmigt die Direktion die Pläne und ihre Vorschriften innert zwei Monaten ab dem Zeitpunkt, in welchem das BRPA über sämtliche Stellungnahmen der angehörten Amtsstellen und Organe sowie über gegebenenfalls zusätzlich verlangte Studien verfügt.
-
-12
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 36
 Veröffentlichung (Art. 86 Abs. 4 RPBG)
 1
@@ -584,6 +605,13 @@ Projekt wird der Direktion zur Genehmigung unterbreitet.
 2
 Der Gemeinderat übergibt das Vorprojekt zur Umlegung der Oberamtsperson. Diese leitet es an das BRPA weiter, das nach Anhören der zuständigen
 Amtsstellen seine Stellungnahme abgibt.
+
+13
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 38
 Information der Eigentümerschaft
 1
@@ -601,14 +629,9 @@ Gründung einer Genossenschaft (Art. 107 Abs. 3 RPBG)
 1
 In der Versammlung führt ein Mitglied des Gemeinderats oder, wenn die
 Umlegung mehrere Gemeinden betrifft, die Oberamtsperson den Vorsitz.
-13
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 2
-
 Die Stimmabgabe auf dem Korrespondenzweg ist zulässig.
+3
 Die Bestimmung von Artikel 107 Abs. 3 Satz 3 RPBG ist auf die Eigentü merinnen und Eigentümer, die durch die Einladung nicht erreicht werden
 konnten, nicht anwendbar.
 4
@@ -616,8 +639,6 @@ Mit- und Gesamteigentum werden als Einzeleigentum betrachtet.
 5
 Sobald die Umlegung beschlossen ist, sind alle Massnahmen, die den Wert
 der Grundstücke oder deren Zweckbestimmung verändern oder die Ausführung der Arbeiten erschweren könnten, ohne Zustimmung der Direktion untersagt.
-3
-
 Art. 40
 
 Organisation der Genossenschaft – Im Allgemeinen (Art. 107
@@ -634,7 +655,13 @@ Sie fasst die Beschlüsse mit der Mehrheit der anwesenden Mitglieder.
 Sie wählt die Präsidentin oder den Präsidenten, die Mitglieder des Vorstands, die Sekretärin oder den Sekretär, die Kassierin oder den Kassier sowie die Rechnungsrevisorinnen oder Rechnungsrevisoren. Sie ernennt die
 Schätzungskommission und die Fachpersonen. Die Fachpersonen sind mit
 der Ausarbeitung der Projekte befasst und beaufsichtigen deren Ausführung.
+14
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 5
+
 Die Statuten regeln die Tätigkeitsbereiche der verschiedenen Genossenschaftsorgane, namentlich die Aufgaben, die Organisation und die Vertretungsart, die Befugnisse der Generalversammlung und des Vorstandes sowie
 die Finanzierungsart der Verwaltungs- und Ausführungskosten.
 6
@@ -648,14 +675,7 @@ mit der Eigentümerschaft stehen.
 2
 Die Ernennung der Schätzungskommission bedarf der Bestätigung der
 Gemeinde und der Direktion.
-
-14
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 3
-
 Die Schätzungskommission hat namentlich die Aufgabe, den endgültigen
 Perimeter festzulegen, den Wert der Grundstücke zu schätzen und die neuen
 Parzellen im Einvernehmen mit dem Vorstand und den Fachpersonen zuzuteilen. Sie verteilt überdies die der Eigentümerschaft zufallenden Kosten der
@@ -679,6 +699,13 @@ Den Fachpersonen kommt in der Schätzungskommission nur eine beratende Stimme zu
 3
 Die Eigentümerschaft und Personen mit Interessenverbindungen zur
 Eigentümerschaft können nicht als Fachpersonen bezeichnet werden.
+
+15
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 43
 
 Organisation der Genossenschaft – Leitung und Aufsicht des
@@ -696,13 +723,7 @@ Die Genehmigung der Statuten durch den Staatsrat verleiht der Genossenschaft die
 2
 Der Genossenschaft kommt für die Verwirklichung von gemeinnützigen
 Arbeiten das Enteignungsrecht zu.
-15
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 3
-
 Die Gemeinde verlangt von Amtes wegen die Anmerkung des Unternehmens im Grundbuch auf allen im Perimeter befindlichen Grundstücken.
 Art. 45
 Landabtretung für die Erschliessung (Art. 108 Abs. 1 RPBG)
@@ -729,7 +750,13 @@ ist.
 Den Betroffenen wird rechtzeitig die Möglichkeit geboten, bezüglich der
 Neuzuteilung ihre Wünsche anzubringen, ohne dass sie eine Zuteilung an
 derselben Stelle verlangen könnten.
+16
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 4
+
 Besteht zwischen dem eingebrachten und dem zugeteilten Land ein erheb licher Wertunterschied, so wird eine Schätzung und anschliessend eine Zu teilung aufgrund dieser Schätzung vorgenommen.
 Art. 47
 Barausgleich, Entschädigung
@@ -738,13 +765,6 @@ Erlaubt die Umlegung keinen Realersatz, so werden die Mehr- oder Minderzuteilung
 2
 Erhält das öffentliche Gemeinwesen für seine öffentlichen Bauten und Anlagen mehr Land, als ihm nach seiner Einlage zugeteilt werden könnte, so
 muss es diesen Zuschlag nach den Bestimmungen über die Enteignung ent schädigen.
-
-16
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 48
 Kosten
 1
@@ -778,6 +798,13 @@ Das genehmigte Übergangskataster wird mit dem Antrag, den neuen Zustand einzutr
 Der Grundbuchverwalter oder die Grundbuchverwalterin überträgt nach
 Artikel 802 ZGB die Pfandrechte, welche die alten Grundstücke belasten,
 auf die neuen Parzellen.
+
+17
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 51
 Angeordnete Umlegung (Art. 110 RPBG)
 1
@@ -786,13 +813,6 @@ Die Organisation der angeordneten Umlegung wird durch das vom Staats rat genehmi
 Der Gemeinderat ernennt die Schätzungskommission und die Fachpersonen gemäss den Artikeln 41 und 42.
 3
 Diese Ernennungen werden der Direktion zur Genehmigung unterbreitet.
-
-17
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 2.5
 
 Kantonaler Mehrwertfonds
@@ -810,8 +830,8 @@ Ab diesem Zeitpunkt werden die neu dem Fonds zugewiesenen Beträge
 wie folgt verteilt:
 a) 60 % für die Finanzierung der geschuldeten Entschädigungen wegen
 materieller Enteignung;
-b) 20 % für die Finanzierung der Studien gemäss Artikel 113c Abs. 2 Bst.
-b RPBG;
+b) 20 % für die Finanzierung der regionalen Richtpläne oder deren Revision, der Agglomerationsprogramme und der Studien gemäss Artikel
+113c Abs. 2 Bst. b RPBG;
 c) 10 % für die Finanzierung der Infrastrukturen gemäss Artikel 113c
 Abs. 2 Bst. c RPBG;
 d) 10 % für die Finanzierung der weiteren Raumplanungsmassnahmen
@@ -823,6 +843,13 @@ a) die gemäss Artikel 113a Abs. 1 und 2 RPBG erhobenen Abgaben;
 b) die Rückerstattungen und -zahlungen der zugewiesenen finanziellen
 Unterstützungen gemäss Artikel 51h;
 c) den Ertrag des Fondsvermögens.
+
+18
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 51c Administrative Verwaltung und Kontrolle des Fonds
 1
 Die Direktion trifft alle Entscheide gemäss den Bestimmungen dieses
@@ -833,16 +860,7 @@ a) stellt es die Überwachung des Fonds sicher, so dass dieser regelmässig
 gespiesen wird, namentlich indem es die Einzahlung der Beiträge
 überprüft;
 b) führt es eine eigene Buchführung des Fonds;
-
-18
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-c)
-
-tätigt es keine Ausgabe, die nicht durch die Mittel des Fonds gedeckt
+c) tätigt es keine Ausgabe, die nicht durch die Mittel des Fonds gedeckt
 ist;
 d) schätzt es jedes Jahr die Ausgaben, die künftig für die Finanzierung
 der Entschädigungen gemäss Artikel 113c Abs. 2 Bst. a RPBG eingesetzt werden können;
@@ -873,7 +891,14 @@ Die den Gemeinden auferlegten Ausgaben im Rahmen der Verfahren für
 materielle Enteignung können nur vom Fonds finanziert werden, wenn den
 zu leistenden Beträgen ein rechtskräftiger definitiver Entscheid zugrunde
 liegt.
+
+19
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 2
+
 Die Gemeinde richtet das Finanzierungsgesuch schriftlich an das BRPA,
 sobald sie Kenntnis vom Gesuch um Entschädigung wegen materieller Enteignung hat.
 3
@@ -884,13 +909,7 @@ Zeitpunkts der Rechtskraft der Entscheide nach Absatz 1 finanziert.
 4
 Beträge für Gesuche, die aufgrund einer ungenügenden Speisung des
 Fonds nicht finanziert werden können, werden bezahlt, sobald die verfügbaren Beträge es ermöglichen. Es wird kein Zins gezahlt.
-19
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 5
-
 Das Recht auf Bezahlung des Betrags, der vom Fonds an die Gemeinde
 geleistet werden muss, verjährt, zehn Jahre nachdem der Entscheid nach
 Absatz 1 rechtskräftig geworden ist.
@@ -900,7 +919,9 @@ Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
 Grundsätze
 1
 Durch den Fonds können finanziert werden:
-a) Studien nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 50'000 Franken;
+a) Objekte nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 300'000 Franken für die Agglomerationsprogramme, 150'000 Franken für die regionalen Richtpläne oder
+deren Revision und 50'000 Franken für die anderen regionalen und
+kommunalen Studien;
 b) Infrastrukturen nach Artikel 113c Abs. 2 Bst. c RPBG, bis zu 10 % der
 eingesetzten Kosten, aber höchstens 100'000 Franken;
 c) weitere Massnahmen nach Artikel 113c Abs. 2 Bst. d RPBG, bis zu
@@ -918,21 +939,20 @@ Die Gesuche um Finanzierung der Objekte nach Artikel 51e müssen jedes
 Jahr vor Ende des ersten Quartals von der Gemeinde oder vom regionalen
 Organ zusammen mit einer Offerte und allen zusätzlichen erforderlichen
 Dokumenten dem BRPA übermittelt werden. Nach dieser Frist gestellte Gesuche werden im folgenden Jahr behandelt.
+20
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 2
+
 Das BRPA informiert das betroffene regionale Organ oder die betroffene
 Gemeinde, wenn ein Objekt im Verlauf des Jahres, in dem das Gesuch gestellt worden ist, aufgrund der gesetzlichen Prioritätenordnung und der bereits getätigten Ausgaben nicht vom Fonds finanziert werden kann. Das regionale Organ oder die Gemeinde teilt dem BRPA mit, ob das Gesuch zurückgezogen wird oder im folgenden Jahr behandelt werden soll.
 3
 Wenn das Finanzierungsgesuch die Anforderung nach Absatz 1 erfüllt,
 übermittelt das BRPA dieses der Direktion, damit sie über den Betrag, der
 im Rahmen des verfügbaren Anteils gemäss Artikel 51a Abs. 2 und 3 ausbezahlt werden kann, entscheidet.
-
-20
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 4
-
 Die Direktion entscheidet über das Gesuch und teilt ihren Entscheid dem
 regionalen Organ oder der Gemeinde mit. Der Entscheid legt die Modalitä ten der Überwachung der Arbeiten und die allenfalls einzuhaltenden Bedin gungen fest.
 Art. 51g
@@ -966,7 +986,13 @@ Anwendbare Vorschriften und technische Normen
 1
 Die baubewilligungspflichtigen Vorhaben werden in baulicher Hinsicht
 durch das vorliegende Reglement geregelt.
+21
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 2
+
 Im Übrigen wird auf die technischen Normen der folgenden Fachorganisationen verwiesen:
 a) Schweizerischer Ingenieur- und Architektenverein (SIA);
 b) Schweizerische Normen-Vereinigung (SNV);
@@ -974,14 +1000,7 @@ c) Verband Schweizer Abwasser- und Gewässerschutzfachleute (VSA);
 d) Vereinigung Schweizerischer Strassenfachleute (VSS).
 3
 Für geschützte Objekte gelten die Bauvorschriften; die Wirkungen der Unterschutzstellung bleiben vorbehalten.
-
-21
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 4
-
 Vorbehalten bleibt die Anwendung der Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
 Art. 53
 Änderung der Grenzen und Teilung einer Parzelle
@@ -1009,12 +1028,6 @@ Geschlossene Bauweise (Art. 124 Abs. 2 RPBG)
 Die geschlossene Bauweise wird auf Schemas des Anhangs 1 illustriert.
 Auf diesen sind verschiedene Vorschriften angegeben, die im Reglement
 zum Zonennutzungsplan oder in einem Detailbebauungsplan festgelegt werden können.
-Art. 55
-Wohnhausarten – Freistehende Einzelwohnhäuser
-1
-Als freistehende Einzelwohnhäuser gelten Bauten mit höchstens drei Wohnungen.
-2
-Diese Wohnungen können übereinander oder nebeneinander in zwei (Doppelhäuser) oder in drei Einheiten stehen. Die Nebenräume können gemeinsam angeordnet sein.
 
 22
 
@@ -1022,6 +1035,12 @@ Diese Wohnungen können übereinander oder nebeneinander in zwei (Doppelhäuser)
 
 Raumplanungs- und Baugesetz – R
 
+Art. 55
+Wohnhausarten – Freistehende Einzelwohnhäuser
+1
+Als freistehende Einzelwohnhäuser gelten Bauten mit höchstens drei Wohnungen.
+2
+Diese Wohnungen können übereinander oder nebeneinander in zwei (Doppelhäuser) oder in drei Einheiten stehen. Die Nebenräume können gemeinsam angeordnet sein.
 Art. 56
 Wohnhausarten – Zusammengebaute Einzelwohnhäuser
 1
@@ -1054,6 +1073,13 @@ Allgemein sind nur geringfügige Änderungen an der Topographie des natürlichen
 Nachbarparzellen harmonieren.
 2
 Das Gemeindereglement kann besondere Vorschriften vorsehen.
+
+23
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 59
 Böschungen
 1
@@ -1062,14 +1088,7 @@ steht, nicht überschreiten (Anhang 2, Abbildung 1). Diese wird gezogen ab
 Grundstücksrand, und zwar vom natürlichen Gelände oder von der Krone
 der Stützmauer für steigende Böschungen bzw. ab Mauersockel für abfallende Böschungen (Anhang 2, Abbildungen 2 und 3). Die Bestimmungen
 der Strassengesetzgebung über die Nachbargrundstücke bleiben vorbehalten.
-
-23
-
-710.11
-
-Raumplanungs- und Baugesetz – R
 2
-
 Wenn Privatpersonen Massnahmen zur Stabilisierung der Böschung treffen, können sie schriftlich Abweichungen von dieser Bestimmung vereinbaren.
 Art. 60
 Mauern
@@ -1099,19 +1118,19 @@ Jedes Gebäude muss über Parkplätze verfügen, deren Anzahl und Zuteilung an d
 2
 Parkplätze für Projekte nach Artikel 63 Abs. 2 RPBG müssen derart angeordnet werden, dass diese mit einer zweckmässigen und haushälterischen
 Bodennutzung im Einklang stehen.
-3
-Parkplätze für Einkaufszentren müssen grundsätzlich im Untergeschoss
-eingerichtet oder in den Hauptgebäuden integriert werden. Ausnahmen sind
-nur möglich, soweit die vorgesehene, hinreichend begründete Lösung einer
-hochwertigen Planung genügt und es erlaubt, die Parkplätze ebenfalls der
-Öffentlichkeit zugänglich zu machen.
 
 24
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+3
 
+Parkplätze für Einkaufszentren müssen grundsätzlich im Untergeschoss
+eingerichtet oder in den Hauptgebäuden integriert werden. Ausnahmen sind
+nur möglich, soweit die vorgesehene, hinreichend begründete Lösung einer
+hochwertigen Planung genügt und es erlaubt, die Parkplätze ebenfalls der
+Öffentlichkeit zugänglich zu machen.
 Art. 63
 Spiel- und Erholungsplätze
 1
@@ -1149,15 +1168,15 @@ Art. 67
 Treppen, Geländer
 1
 Die Treppen müssen nach den geltenden technischen Vorschriften beschaffen sein.
-2
-Öffnungen, die ins Leere führen, wie Fenstertüren, Balkone, Treppen, Terrassen, müssen mit einem Geländer gemäss den geltenden technischen Vorschriften versehen sein.
 
 25
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+2
 
+Öffnungen, die ins Leere führen, wie Fenstertüren, Balkone, Treppen, Terrassen, müssen mit einem Geländer gemäss den geltenden technischen Vorschriften versehen sein.
 Art. 68
 Bewohnbare Räume
 1
@@ -1197,19 +1216,19 @@ In den folgenden Fällen kann von den Vorschriften der Absätze 2 - 4 abge wiche
 a) bei Einzelwohnhäusern;
 b) bei Umbauten an Gebäuden, bei denen der Zustand es rechtfertigt;
 c) bei gewissen zeitlich beschränkten Wohnungsarten.
-Art. 70
-Stockwerkhöhe
-1
-Die Stockwerkhöhe im Sinne von Ziff. 5.4 des Anhangs der interkantona len Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) darf
-nicht kleiner als 2,40 m sein.
 
 26
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-2
 
+Art. 70
+Stockwerkhöhe
+1
+Die Stockwerkhöhe im Sinne von Ziff. 5.4 des Anhangs der interkantona len Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) darf
+nicht kleiner als 2,40 m sein.
+2
 Folgt die Decke der Dachneigung, muss die minimale Stockwerkhöhe wenigstens auf der Hälfte der Fläche jedes Raumes eingehalten werden.
 3
 Für Einzelwohnhäuser nach Artikel 55 können Ausnahmen zu den Bestimmungen in den Absätzen 1 und 2 gestattet werden, sofern die Belichtung
@@ -2079,6 +2098,10 @@ Beschluss
 11.12.2017
 11.12.2017
 11.12.2017
+04.12.2018
+04.12.2018
+04.12.2018
+04.12.2018
 
 Berührtes Element
 Erlass
@@ -2127,6 +2150,10 @@ Art. 81
 Art. 83
 Art. 83a
 Art. 85
+Art. 14a
+Art. 51a Abs. 3, b)
+Art. 51e Abs. 1
+Art. 51e Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -2174,6 +2201,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
 geändert
 
 45
@@ -2225,6 +2256,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Quelle (ASF seit 2002)
 2009_133
@@ -2273,6 +2308,10 @@ Quelle (ASF seit 2002)
 2017_114
 2017_114
 2017_114
+2018_113
+2018_113
+2018_113
+2018_113
 
 710.11
 
@@ -2283,15 +2322,19 @@ Erlass
 Art. 2
 Art. 3
 Art. 6
+Art. 14a
 Art. 25
 Art. 27a
 Art. 36
 Abschnitt 2.5
 Art. 51a
+Art. 51a Abs. 3, b)
 Art. 51b
 Art. 51c
 Art. 51d
 Art. 51e
+Art. 51e Abs. 1
+Art. 51e Abs. 1, a)
 Art. 51f
 Art. 51g
 Art. 51h
@@ -2331,15 +2374,19 @@ Grunderlass
 geändert
 geändert
 geändert
-geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2379,15 +2426,19 @@ Beschluss
 10.12.2014
 27.05.2014
 11.12.2017
+04.12.2018
 11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
+04.12.2018
 11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
+04.12.2018
+04.12.2018
 11.12.2017
 11.12.2017
 11.12.2017
@@ -2429,15 +2480,19 @@ Inkrafttreten
 01.01.2015
 01.07.2014
 01.01.2018
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2477,15 +2532,19 @@ Quelle (ASF seit 2002)
 2014_100
 2014_052
 2017_114
+2018_113
 2017_114
 2017_114
 2017_114
 2017_114
 2017_114
+2018_113
 2017_114
 2017_114
 2017_114
 2017_114
+2018_113
+2018_113
 2017_114
 2017_114
 2017_114
@@ -2519,6 +2578,12 @@ Quelle (ASF seit 2002)
 2014_100
 2014_052
 2017_054
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+47
 
 710.11
 
