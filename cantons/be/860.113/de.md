@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/102663/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/102677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.01.2018)
+vom 02.11.2011 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -626,8 +626,8 @@ Anrechenbar sind die Normkosten für die gemäss Ermächtigung zugelassenen und 
 
 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal
 neun Stunden pro Tag und 240 Tagen pro Jahr *
-a * in Kindertagesstätten 12.15 Franken und
-b * in Tagesfamilien 9.34 Franken.
+a * in Kindertagesstätten 12.24 Franken und
+b * in Tagesfamilien 9.41 Franken.
 3
 Die vollen Normkosten können nur geltend gemacht werden, sofern das
 Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
@@ -880,7 +880,7 @@ Höchstbetrag der anrechenbaren Beiträge
 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus *
 a*
 
-einem Grundbetrag von 78.98 Franken multipliziert mit der Anzahl Kinder
+einem Grundbetrag von 79.53 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
 b
 einem Zusatzbetrag gemäss Soziallastenindex und
@@ -895,24 +895,9 @@ Der Grundbetrag wird um einen Franken pro Altersjahr gekürzt, für das in einem
 
 Die GEF kann den Grundbetrag gemäss Absatz 1 Buchstabe a jeweils auf
 Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
-Art. 60
-Weitere anrechenbare Beiträge
-1
-Der tatsächliche Gehaltsaufwand für Praktikantinnen und Praktikanten einer
-anerkannten Fachausbildung können dem Lastenausgleich zusätzlich und unabhängig vom ermächtigten Betrag zugeführt werden.
-2
+Art. 60 *
 
-Für die Bemessung dieser Gehaltskosten gelten die Ansätze der Verordnung
-vom 3. September 2008 über das Arbeitsverhältnis der Praktikantinnen und
-Praktikanten (Praktikantenverordnung, PAV)1) als Obergrenze.
-
-1)
-
-BSG 153.012.1
-
-860.113
-
-18
+…
 
 3.4 Verfahren
 Art. 61
@@ -923,6 +908,10 @@ März des der Vierjahresperiode vorangehenden Jahres beim SOA einzureichen.
 
 Gesuche, die nach der Frist gemäss Absatz 1 eingereicht werden, müssen bis
 spätestens am 31. März des Folgejahres eingereicht werden und die entsprechende Ermächtigung erfolgt ab dem darauffolgenden Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode.
+
+860.113
+
+18
 
 4 Übergangsbestimmungen
 Art. 62
@@ -962,10 +951,6 @@ Die Verordnung vom 4. Mai 2005 über die Angebote zur sozialen Integration
 
 Die Artikel 35 bis 49 treten am 1. August 2012 ausser Kraft.
 
-19
-
-860.113
-
 Art. 65
 Inkrafttreten
 1
@@ -979,6 +964,14 @@ Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+1)
+
+BSG 103.1
+
+19
+
+860.113
 
 T1 Übergangsbestimmungen der Änderung vom 16.11.2016 *
 Art. T1-1 *
@@ -996,10 +989,6 @@ Art. T3-1 *
 Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2018 anwendbar.
 
 Bern, 2. November 2011
-
-1)
-
-BSG 103.1
 
 Im Namen des Regierungsrates
 Der Präsident: Pulver
@@ -1244,6 +1233,7 @@ Beschluss
 06.02.2017
 06.02.2017
 21.06.2017
+13.12.2017
 09.02.2018
 09.02.2018
 09.02.2018
@@ -1255,6 +1245,9 @@ Beschluss
 09.02.2018
 09.02.2018
 09.02.2018
+08.02.2019
+08.02.2019
+08.02.2019
 
 860.113
 Inkrafttreten
@@ -1270,6 +1263,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.08.2017
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1281,6 +1275,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 25 Abs. 1, a
@@ -1295,6 +1292,7 @@ Art. 59 Abs. 1, a
 Titel T2
 Art. T2-1
 Art. 19a Abs. 1
+Art. 60
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, c
@@ -1306,6 +1304,9 @@ Art. 37 Abs. 2, b
 Art. 59 Abs. 1, a
 Titel T3
 Art. T3-1
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
+Art. 59 Abs. 1, a
 
 Änderung
 geändert
@@ -1320,6 +1321,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1331,6 +1333,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 17-014
@@ -1345,6 +1350,7 @@ BAG-Fundstelle
 17-014
 17-014
 17-030
+17-071
 18-017
 18-017
 18-017
@@ -1356,6 +1362,9 @@ BAG-Fundstelle
 18-017
 18-017
 18-017
+19-005
+19-005
+19-005
 
 860.113
 
@@ -1592,6 +1601,8 @@ Art. 37 Abs. 2
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
@@ -1601,6 +1612,8 @@ Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
+Art. 59 Abs. 1, a
+Art. 60
 Titel T1
 Art. T1-1
 Titel T2
@@ -1618,15 +1631,19 @@ Beschluss
 25.01.2016
 06.02.2017
 09.02.2018
+08.02.2019
 25.01.2016
 06.02.2017
 09.02.2018
+08.02.2019
 16.11.2016
 03.03.2014
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+08.02.2019
+13.12.2017
 16.11.2016
 16.11.2016
 06.02.2017
@@ -1643,15 +1660,19 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2017
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1677,6 +1698,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1693,15 +1718,19 @@ BAG-Fundstelle
 16-010
 17-014
 18-017
+19-005
 16-010
 17-014
 18-017
+19-005
 16-083
 14-33
 15-38
 16-010
 17-014
 18-017
+19-005
+17-071
 16-083
 16-083
 17-014
