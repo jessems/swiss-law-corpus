@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.414"
 title: "Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/65215/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/65217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12617"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Quellensteuern von natürlichen und
 juristischen Personen
-vom 16. Januar 1995 (Stand 1. Januar 2014)
+vom 16. Januar 1995 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 33 der Vollziehungsverordnung zum Steuergesetz (VV
 zum StG) vom 18. November 19941),
@@ -116,9 +116,10 @@ Tarifkorrekturen
 
 1
 
-Begehren um Verfügung eines andern Tarifs oder einer andern Tarifstufe sind von Arbeitgeber- oder Arbeitnehmerseite oder der Versicherung
-(IV, UV, ALV, KUV, BVG usw.) bei der kantonalen Steuerverwaltung bis
-Ende März des Folgejahres einzureichen. *
+Begehren um Verfügung eines andern Tarifs oder einer andern Tarifstufe
+sind von Arbeitgeber- oder Arbeitnehmerseite oder der Versicherung (IV,
+UV, ALV, KUV, BVG usw.) bei der kantonalen Steuerverwaltung bis Ende
+März des Folgejahres einzureichen. *
 2
 
 Im Säumnisfall verliert der Arbeitnehmer oder die Arbeitnehmerin einen
@@ -132,8 +133,7 @@ Durchführung
 1
 
 Zuständig für die Durchführung der Quellenbesteuerung der natürlichen
-und juristischen Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz ist die kantonale Steuerverwaltung, und zwar in
-Zusammenarbeit mit den Steuerpflichtigen und den Gemeinden, in denen:
+und juristischen Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz ist die kantonale Steuerverwaltung, und zwar in Zusammenarbeit mit den Steuerpflichtigen und den Gemeinden, in denen:
 a.
 der Schuldner oder die Schuldnerin der steuerbaren Leistungen von
 Arbeitnehmern oder Arbeitnehmerinnen ohne steuerrechtlichen
@@ -254,6 +254,10 @@ GDB 641.41
 5
 
 641.414
+4
+
+Übermittelt der Schuldner oder die Schuldnerin der steuerbaren Leistung
+die Abrechnung elektronisch, so können diese Meldungen mittels monatlicher Abrechnung vorgenommen werden. *
 Art. 18 *
 
 Abrechnungsfrist
@@ -289,7 +293,7 @@ Bezugsprovision
 1
 
 Verletzen der Schuldner oder die Schuldnerin der steuerbaren Leistung
-Verfahrenspflichten, so kann die kantonale Steuerverwaltung die Bezugsprovision von zwei Prozent herabsetzen. *
+Verfahrenspflichten, so kann die kantonale Steuerverwaltung die Bezugsprovision von einem Prozent herabsetzen. *
 2
 
 Muss mangels rechtzeitiger Einreichung einer Abrechnung durch die
@@ -340,7 +344,9 @@ geändert durch:
 für den Staatshaushalt vom 11. Januar 2005, in Kraft seit 1. März 2005
 (OGS 2005, 7),
 - Nachtrag vom 15. Oktober 2013, in Kraft seit 1.Januar 2014 (OGS 2013,
-44)
+44),
+- Nachtrag vom 30. April 2019, in Kraft rückwirkend seit 1. Januar 2019
+(OGs 2019, 23)
 
 6)
 7)
@@ -381,6 +387,8 @@ Fundstelle
 15.10.2013
 15.10.2013
 15.10.2013
+30.04.2019
+30.04.2019
 
 01.01.1995
 01.01.2001
@@ -401,6 +409,8 @@ Fundstelle
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2019
+01.01.2019
 
 Erlass
 Art. 2
@@ -421,6 +431,8 @@ Art. 5 Abs. 1
 Art. 8 Abs. 1
 Art. 18 Abs. 1
 Art. 19 Abs. 1
+Art. 17 Abs. 4
+Art. 21 Abs. 1
 
 Erstfassung
 totalrevidiert
@@ -440,6 +452,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 OGS 1995, 60
@@ -461,6 +475,8 @@ OGS 2013, 44
 OGS 2013, 44
 OGS 2013, 44
 OGS 2013, 44
+OGS 2019, 23
+OGS 2019, 23
 
 8
 
@@ -491,10 +507,12 @@ Art. 5
 Art. 5 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1
+Art. 17 Abs. 4
 Art. 18
 Art. 18 Abs. 1
 Art. 19
 Art. 19 Abs. 1
+Art. 21 Abs. 1
 Art. 21 Abs. 1
 
 16.01.1995
@@ -511,11 +529,13 @@ Art. 21 Abs. 1
 15.10.2013
 20.03.2001
 15.10.2013
+30.04.2019
 20.03.2001
 15.10.2013
 20.03.2001
 15.10.2013
 11.01.2005
+30.04.2019
 
 01.01.1995
 01.01.2001
@@ -531,11 +551,13 @@ Art. 21 Abs. 1
 01.01.2014
 01.01.2001
 01.01.2014
+01.01.2019
 01.01.2001
 01.01.2014
 01.01.2001
 01.01.2014
 01.03.2005
+01.01.2019
 
 Erstfassung
 totalrevidiert
@@ -551,9 +573,11 @@ Titel geändert
 geändert
 geändert
 geändert
+eingefügt
 totalrevidiert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 
@@ -571,10 +595,12 @@ OGS 2013, 44
 OGS 2013, 44
 OGS 2001, 30
 OGS 2013, 44
+OGS 2019, 23
 OGS 2001, 30
 OGS 2013, 44
 OGS 2001, 30
 OGS 2013, 44
 OGS 2005, 7
+OGS 2019, 23
 
 9
