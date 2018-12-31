@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/40/versions/3121/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/40/versions/3316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 03.07.1972 (Stand 01.09.2017)
+vom 03.07.1972 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1583,7 +1583,11 @@ beschliesst:
 
 <sup>2</sup> Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu. \*
 
-<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^13]. \*
+<sup>3</sup> Die amtlichen Kosten und die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten des Gemeinwesens. \*
+
+<sup>4</sup> Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde, ist zur Nachzahlung der Kosten gemäss Absatz 3 verpflichtet, sobald sie dazu in der Lage ist. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^13]. \*
+
+<sup>5</sup> Der Anspruch des Gemeinwesens auf Nachzahlung verjährt zehn Jahre nach Abschluss des Verfahrens. \*
 
 ###### § 205 10. Kostenerlass
 
@@ -1824,6 +1828,9 @@ G XVIII 193
 | § 201 Abs. 1 | 16.03.2015 | 01.09.2015 | geändert | G 2015 197 |
 | § 204 Abs. 2 | 04.03.2002 | 01.06.2002 | geändert | G 2002 129 |
 | § 204 Abs. 3 | 14.09.2009 | 01.01.2010 | geändert | G 2009 362 |
+| § 204 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
+| § 204 Abs. 4 | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-063 |
+| § 204 Abs. 5 | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-063 |
 | § 205a | 02.05.2005 | 01.01.2006 | eingefügt | G 2005 205 |
 | § 209 Abs. 3 | 17.06.2013 | 01.07.2014 | geändert | G 2014 41 |
 | § 211 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
@@ -1959,6 +1966,9 @@ G XVIII 193
 | 16.03.2015 | 01.09.2015 | § 198 Abs. 3 | geändert | G 2015 197 |
 | 16.03.2015 | 01.09.2015 | § 201 Abs. 1 | geändert | G 2015 197 |
 | 15.05.2017 | 01.09.2017 | § 183 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2017-085 |
+| 10.09.2018 | 01.01.2019 | § 204 Abs. 3 | geändert | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 204 Abs. 4 | eingefügt | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 204 Abs. 5 | eingefügt | G 2018-063 |
 
 [^1]: GR 1972 179
 [^2]: Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
