@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/129359/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/129364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Steuerzahlenden mit der absoluten Steuerkraft der jeweiligen Gruppe
 multipliziert; die Summe dieser Produkte wird durch die Summe der
 absoluten Steuerkraft der Gruppen geteilt. Massgebend ist die Formel 7 im Anhang zu dieser Verordnung.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 1
 
@@ -134,7 +134,7 @@ wirken.
 § 13. 1 Das ARE ermittelt die Fläche der Gemeinden (Gemeinde- ARE an Statisgebiet) und das Neigungsgebiet der Gemeinden gemäss §§ 24 und 25. tisches Amt
 2 Das ARE meldet die entsprechenden Werte bis 31. März dem Statistischen Amt.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 3
 
@@ -201,8 +201,8 @@ b.
 c.
 d.
 
-F. Ausgabenkompetenzen und Verfahren9
-§ 15 a.8 Das Gemeindeamt entscheidet im Rahmen der Ausgaben- Ausgabenkompetenzen
+F. Ausgabenkompetenzen und Verfahren10
+§ 15 a.9 Das Gemeindeamt entscheidet im Rahmen der Ausgaben- Ausgabenkompetenzen
 kompetenz des Regierungsrates endgültig über Beiträge aus dem
 a. Ressourcenausgleich,
 b. demografischen Sonderlastenausgleich,
@@ -219,7 +219,7 @@ Schüler gemäss § 14 Abs. 1 lit. o.
 mittelfrist die Ausgleichsfaktoren gemäss § 16 Abs. 1 umgehend elektronisch auf seiner Website. Es gibt an, welche der Ausgleichsfaktoren
 strittig sind.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 5
 
@@ -289,12 +289,12 @@ c. Jugend, Kinder- und Jugendheime, Kinderkrippen.
 Schulgemeinden den Beitrag unverzüglich aus.
 
 C. Geografisch-topografischer Sonderlastenausgleich
-§ 24. 1 Als Bevölkerungsdichte gemäss § 21 Abs. 1 lit. a FAG gilt Bevölkerungsdie Zahl der Einwohnerinnen und Einwohner pro Quadratkilometer dichte
-Produktivfläche der politischen Gemeinde gemäss der Arealstatistik
-des Bundesamtes für Statistik (BFS) am Ende des Bemessungsjahres.
+§ 24.11 1 Als Bevölkerungsdichte gemäss § 21 Abs. 1 lit. a FAG gilt Bevölkerungsdie Zahl der Einwohnerinnen und Einwohner pro Quadratkilometer dichte
+Produktivfläche der politischen Gemeinde gemäss den Informationen
+der Bodenbedeckung der amtlichen Vermessung am Ende des Bemessungsjahres.
 2 Die Produktivfläche entspricht dem Gebiet der politischen Gemeinde in Quadratkilometern (Gemeindegebiet) abzüglich der Fläche
-für stehende und fliessende Gewässer und der weiteren unproduktiven
-Fläche gemäss Arealstatistik des BFS.
+für Gewässer und der vegetationslosen Flächen ohne Abbau und Deponie gemäss Technischer Verordnung des VBS vom 10. Juni 1994 über
+die amtliche Vermessung8.
 3 Massgebend ist die Formel 12 im Anhang zu dieser Verordnung.
 § 25. 1 Als Steigungsindex gemäss § 21 Abs. 1 lit. b FAG gilt der Steigungsindex
 Quotient zwischen dem Anteil des Gemeindegebiets mit einer Hangneigung über 35% (Neigungsgebiet) und dem gesamten Gemeindegebiet ohne Seeflächen.
@@ -303,7 +303,7 @@ des Bundesamtes für Landestopografie swisstopo unter Anwendung des
 geglätteten 25-Meter-Rasters.
 3 Massgebend ist die Formel 13 im Anhang zu dieser Verordnung.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 7
 
@@ -388,7 +388,7 @@ Beitrags
 3 Die endgültige Festlegung des Beitrags erfolgt bis spätestens Ende
 Oktober des Nachjahres.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 9
 
@@ -485,7 +485,7 @@ Vorjahres dem Gemeindeamt ein. Sie legen die Budgetentwürfe und Festlegung des
 Vorjahresrechnungen von politischer Gemeinde und Schulgemeinden Beitrags
 mit allen weiteren zur Prüfung erforderlichen Unterlagen bei.
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 11
 
@@ -576,13 +576,16 @@ Inkrafttreten: 1. Januar 2012.
 5 LS 614.
 6 LS 631.1.
 7 LS 722.1.
-8 Eingefügt durch RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In
+8 SR 211.432.21.
+9 Eingefügt durch RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In
 Kraft seit 1. August 2017.
-9 Fassung gemäss RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In
+10 Fassung gemäss RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In
 Kraft seit 1. August 2017.
+11 Fassung gemäss RRB vom 29. August 2018 (OS 73, 395; ABl 2018-09-07). In
+Kraft seit 1. Januar 2019.
 2
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 13
 
@@ -680,7 +683,7 @@ Ei;t–2
 SKAi;t–2
 SKRi;t–2
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 = SKAi;t–2 / Ei;t–2
 
@@ -753,7 +756,7 @@ Ni,35+;t–2
 
 Si;t–2
 
-1. 10. 17 - 98
+1. 1. 19 - 103
 
 = (Ni,35+,i,t–2 / ARi;t–2)
 
