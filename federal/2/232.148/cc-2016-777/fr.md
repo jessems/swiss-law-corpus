@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordonnance de l'IPI du 14 juin 2016 sur les taxes (OTa-IPI)"
 short: "OTa-IPI"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-777-20170101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-777-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,8 @@ sur les taxes
 232.148
 
 (OTa-IPI)
-du 14 juin 2016
+du 14 juin 2016 (Etat le 1er janvier 2019)
 Approuvée par le Conseil fédéral le 2 décembre 2016
-
-(Etat le 1er janvier 2017)
 
 L’Institut Fédéral de la Propriété Intellectuelle (IPI),
 vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut
@@ -52,7 +50,9 @@ loi du 20 mars 2009 sur les conseils en brevets (LCBr)8 ainsi qu’en vertu des 
 
 des prestations de services. Il en fixe le montant en fonction du temps de travail
 effectif et des débours. Le taux horaire est défini dans l’annexe au ch. 7.
+3 Le Conseil de l’Institut peut adapter les taxes, pour le début d’un exercice de l’IPI,
 
+à l’augmentation de l’indice suisse des prix à la consommation lorsque cette
 RO 2016 4845
 1
 RS 172.010.31
@@ -77,9 +77,6 @@ RS 935.62
 
 Propriété industrielle
 
-3 Le Conseil de l’Institut peut adapter les taxes, pour le début d’un exercice de l’IPI,
-
-à l’augmentation de l’indice suisse des prix à la consommation lorsque cette
 augmentation est d’au moins 5 % depuis le 1er janvier 2017 ou depuis la dernière
 adaptation.
 Art. 4
@@ -141,14 +138,14 @@ d’un compte de l’IPI.
 
 ment, de rembourser en totalité ou en partie la taxe au prestataire de services financiers, le paiement est réputé non effectué. Si l’IPI accorde à la personne débitrice un
 nouveau délai pour procéder au paiement de la taxe, il peut demander une taxe
+supplémentaire pour travaux administratifs; cette dernière s’élève à 10 % du montant
+dû, mais à 50 francs au moins.
 2
 
 232.148
 
 Taxes. O de l’IPI
 
-supplémentaire pour travaux administratifs; cette dernière s’élève à 10 % du montant
-dû, mais à 50 francs au moins.
 4 L’IPI peut exiger que les autorisations de débit soient envoyées par voie électro-
 
 nique. Il publie les modalités techniques de manière appropriée.
@@ -208,7 +205,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2017.
 
 Propriété industrielle
 
-Annexe
+Annexe10
 (art. 3, al. 1 et 2, et 6, al. 1)
 
 Tarif des taxes
@@ -224,8 +221,8 @@ Fr.
 Art. 28, al. 3
 Art. 18, al. 1
 
-LPM10
-OPM11
+LPM11
+OPM12
 
 Taxe de dépôt
 
@@ -314,7 +311,7 @@ Art. 45, al. 2
 Art. 8, al. 7
 
 LPM
-PM12
+PM13
 
 Taxe individuelle pour la désignation
 de la Suisse
@@ -344,7 +341,7 @@ Art. 14
 LPM
 Taxes liées au registre des indications
 O sur les géographiques:
-AOP/IGP13
+AOP/IGP14
 – Taxe d’enregistrement
 – Taxe d’opposition
 – Taxe pour modification du cahier
@@ -354,19 +351,22 @@ des charges
 11
 12
 13
+14
 
 4
-
-RS 232.11
-RS 232.111
-RS 0.232.112.4
-RS 232.112.2
 
 Taxe de radiation
 
 1900 4000.–
 1930 2000.–
 1960 800.–
+
+Mise à jour selon le ch. I de l’O de l’IPI du 13 juin 2018, approuvé par le CF le
+21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3569).
+RS 232.11
+RS 232.111
+RS 0.232.112.4
+RS 232.112.2
 
 232.148
 
@@ -381,7 +381,7 @@ Code
 
 Art. 17, al. 1
 
-ODes14
+ODes15
 
 Taxe d’enregistrement
 
@@ -389,7 +389,7 @@ Art. 19, al. 2
 Art. 17, al. 2,
 let. a
 
-LDes15
+LDes16
 ODes
 
 – Taxe de base pour la première période
@@ -470,8 +470,8 @@ Taxe de poursuite de la procédure
 
 100.–
 
-14
 15
+16
 
 RS 232.121
 RS 232.12
@@ -497,8 +497,8 @@ Art. 49, al. 1
 Art. 118, al. 1, let. a
 Art. 124, al. 1, let. c
 
-LBI16 Taxe de dépôt
-OBI17
+LBI17 Taxe de dépôt
+OBI18
 OBI
 OBI
 OBI
@@ -517,9 +517,8 @@ OBI
 OBI
 OBI
 
-Taxe de revendication pour
-chaque revendication à partir
-de la onzième
+Taxe de revendication pour chaque
+revendication à partir de la onzième
 
 2030
 
@@ -562,9 +561,49 @@ accélérée
 
 200.–
 
+Art. 73, al. 2
+
+OBI
+
+Taxe d’opposition
+
 2200
 
 800.–
+
+Art. 17a, al. 1, let. e
+Art. 18
+Art. 18a, al. 3
+Art. 118, al. 2
+Art. 118a
+
+OBI
+OBI
+OBI
+OBI
+OBI
+
+Annuités
+– pour la 4e année à compter
+du dépôt
+– pour la 5e année à compter
+du dépôt
+– pour la 6e année à compter
+du dépôt
+– pour la 7e année à compter
+du dépôt
+– pour la 8e année à compter
+du dépôt
+– pour la 9e année à compter
+du dépôt
+– pour la 10e année à compter
+du dépôt
+– pour la 11e année à compter
+du dépôt
+– pour la 12e année à compter
+du dépôt
+– pour la 13e année à compter
+du dépôt
 
 2340
 
@@ -606,48 +645,8 @@ accélérée
 
 550.–
 
-Art. 73, al. 2
-
-OBI
-
-Taxe d’opposition
-
-Art. 17a, al. 1, let. e
-Art. 18
-Art. 18a, al. 3
-Art. 118, al. 2
-Art. 118a
-
-OBI
-OBI
-OBI
-OBI
-OBI
-
-Annuités
-– pour la 4e année à compter
-du dépôt
-– pour la 5e année à compter
-du dépôt
-– pour la 6e année à compter
-du dépôt
-– pour la 7e année à compter
-du dépôt
-– pour la 8e année à compter
-du dépôt
-– pour la 9e année à compter
-du dépôt
-– pour la 10e année à compter
-du dépôt
-– pour la 11e année à compter
-du dépôt
-– pour la 12e année à compter
-du dépôt
-– pour la 13e année à compter
-du dépôt
-
-16
 17
+18
 
 6
 
@@ -763,27 +762,49 @@ Taxe de transmission
 100.–
 
 Art. 140h, al. 1
+Art. 140z
 
 LBI
+LBI
 
-Taxe de dépôt pour les certificats
-complémentaires de protection
+Taxe de dépôt pour le certificat
+complémentaire de protection
 
-2900 2500.–
+2900
 
-Art. 140h, al. 1
-Art. 127l
+2500.–
+
+Art. 140q
+Art. 127b, al. 3
 
 LBI
 OBI
 
-Annuités pour les certificats
-complémentaires de protection
+Taxe pour la demande de prolongation de la durée de protection
+du certificat complémentaire
+de protection
+
+2905 1500.–
+
+Art. 140h, al. 1
+Art. 140z
+Art. 140q
+Art. 127l
+
+LBI
+LBI
+LBI
+OBI
+OBI
+
+Annuités pour le certificat
+complémentaire de protection
 – pour la 1re année
 – pour la 2e année
 – pour la 3e année
 – pour la 4e année
 – pour la 5e année
+– pour la 6e année
 
 2910
 
@@ -791,8 +812,21 @@ Surtaxe
 
 2950
 
-Art. 127l, al. 3
+50.–
 
+Demande de révocation de la prolongation de la durée de protection
+du certificat complémentaire
+de protection
+
+2960
+
+800.–
+
+Art. 127l, al. 5
+Art. 140r, al. 2
+Art. 127n, al. 3
+
+LBI
 OBI
 
 950.–
@@ -800,16 +834,39 @@ OBI
 1050.–
 1100.–
 1150.–
-50.–
+1200.–
+
+7
+
+232.148
+
+Propriété industrielle
+
+Article
+
+Art. 140w
+Art. 127v, al. 2
+
+LBI
+OBI
+
+Description de la taxe
+
+Code
+
+Fr.
+
+Taxe pour le certificat complémentaire de protection pédiatrique
+
+2970 3000.–
 
 4. Taxes perçues en vertu de la loi sur les conseils en brevets
 Article
 
 Art. 12, al. 1
 Art. 19, al. 1
-18
 
-LCBr18
+LCBr19
 LCBr
 
 Description de la taxe
@@ -824,14 +881,6 @@ des conseils en brevets
 5000
 
 200.–
-
-RS 935.62
-
-7
-
-232.148
-
-Propriété industrielle
 
 5. Taxes perçues en matière de droit d’auteur
 Article
@@ -878,7 +927,19 @@ Article
 
 Art. 14, al. 2
 
-LTo19
+19
+20
+
+8
+
+RS 935.62
+RS 231.2
+
+LTo20
+
+232.148
+
+Taxes. O de l’IPI
 
 7. Diverses taxes de chancellerie
 Description de la taxe
@@ -910,8 +971,10 @@ jusqu’à concurrence
 de 50 % de la taxe due
 initialement
 
-19
+9
 
-8
+232.148
 
-RS 231.2
+10
+
+Propriété industrielle
