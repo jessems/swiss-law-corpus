@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/4670/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/4749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.01.2018)
+Vom 31.01.2007 (Stand 01.01.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -329,6 +329,8 @@ beschliesst:
 <sup>3</sup> Die beauftragende Stelle überprüft, ob die Vorgaben eingehalten werden.
 
 <sup>4</sup> Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen oder aufzulösen. Vorbehalten bleiben vertraglich festgelegte Sanktionen.
+
+<sup>5</sup> Der Einwohnergemeindeverband kann in den kommunalen Leistungsfeldern mit Branchenorganisationen Rahmenvereinbarungen aushandeln und deren Anwendung für Leistungsvereinbarungen zwischen Einwohnergemeinden und Dritten empfehlen. Kommt eine Rahmenvereinbarung in zwei Drittel der Einwohnergemeinden zur Anwendung, kann der Regierungsrat diese nach Konsultation des Einwohnergemeindeverbandes und der betreffenden Branchenorganisation für alle Einwohnergemeinden zum verbindlichen Standard erklären.\*
 
 ###### § 24 Statistik
 
@@ -669,7 +671,7 @@ beschliesst:
 - d) Arbeitslosenhilfe, soweit sie nicht über die Arbeitslosenversicherung finanziert werden;
 - e) Suchthilfe;
 - f)\* Sozialhilfe;
-- g)\* Pflegekostenbeiträge nach § 144<sup>bis</sup> und § 144<sup>ter</sup>.
+- g)\* Pflegekostenbeiträge nach § 144<sup>ter</sup>.
 - h)\* Betreuungsbeiträge nach § 143<sup>bis</sup> und § 143<sup>ter</sup>.
 
 <sup>2</sup> Der Lastenausgleich umfasst alle Geldleistungen und Rückerstattungen beziehungsweise nicht eingebrachten Forderungen, einschliesslich der mit dem Inkasso verbundenen Betreibungs- und Prozesskosten.
@@ -1539,9 +1541,21 @@ beschliesst:
 - a)\* Kosten der nicht-pflegerischen Leistungen (gemeinwirtschaftliche Leistungen der Leistungserbringenden, Betreuungskosten, Leistungen nach § 143 Abs. 1 Bst. b und Abs. 2 Bst. a-e sowie Aus- und Weiterbildungskosten gemäss § 22<sup>bis</sup>);
 - b) Pflegekosten.
 
-<sup>2</sup> Die Pflegekosten gelten durch die Beiträge der Krankenversicherung sowie der Patientenbeteiligung von höchstens 20% nach Artikel 25a Absatz 5 KVG grundsätzlich als gedeckt.
+<sup>2</sup> Die Pflegekosten setzen sich zusammen aus:\*
+
+- a)\* Beiträgen der Krankenversicherungen im Rahmen von 40-60%;
+- b)\* Patientenbeteiligung der versicherten Person von höchstens 20% nach Artikel 25a Absatz 5 KVG[^61];
+- c)\* Pflegekostenbeiträgen als Restfinanzierung der Einwohnergemeinden am zivilrechtlichen Wohnsitz der versicherten Person.
 
 <sup>3</sup> Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen Wohnsitz der versicherten Person getragen.
+
+<sup>4</sup> Die häusliche Pflege wird nach den Grundsätzen von § 51 bis § 53 finanziert. Die Einwohnergemeinden handeln dazu mit den Dienstleistern ihrer Wahl das Angebot gemäss § 143 aus und einigen sich im Rahmen der geltenden Höchsttaxen auf eine Taxordnung für den vereinbarten Leistungskatalog. Erbringen sie das Angebot selbst, erlassen sie eine Taxordnung zum geltenden Leistungskatalog.\*
+
+<sup>5</sup> Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel "vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG[^62] eingeschlossen.\*
+
+<sup>6</sup> Die Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag berechnen sich analog Absatz 5 mit einer Kürzung auf den Rechnungsbetrag um maximal 40%.\*
+
+<sup>7</sup> Erbringt ein ambulanter Dienstleister für eine Person während eines Aufenthaltes ausserhalb des zivilrechtlichen Wohnsitzes Pflegeleistungen, ist von der Einwohnergemeinde derjenige Pflegekostenbeitrag zu leisten, der für den ambulanten Dienstleister am Aufenthaltsort von der öffentlichen Hand übernommen würde.\*
 
 ###### § 144<sup>ter</sup>\* Regelung der Restfinanzierung der Pflegeleistungen für die stationäre Pflege nach Artikel 25a KVG
 
@@ -1561,9 +1575,27 @@ beschliesst:
 
 ###### § 144<sup>quater</sup>\* Festlegung der Finanzierungsanteile
 
-<sup>1</sup> Der Regierungsrat legt die jeweiligen Anteile der Patientenbeteiligung, der Pflegekosten und der Betreuungskosten fest.
+<sup>1</sup> Der Regierungsrat legt bei der stationären Pflege die jeweiligen Anteile der Patientenbeteiligung, der Pflegekosten und der Betreuungskosten fest.\*
 
-<sup>2</sup> Das Departement erlässt Vorschriften über die Ausstellung der Pflegekostenausweise und die Rechnungsstellung.
+<sup>2</sup> Der Regierungsrat legt bei der häuslichen Pflege Höchsttaxen für Leistungen der Grundversorgung, die Patientenbeteiligung, den Taxzuschlag für die Ausbildungspflicht und die Wegkosten sowie den Prozentsatz der Kürzung gemäss § 144<sup>bis</sup> Absatz 6 fest.\*
+
+<sup>3</sup> Der Regierungsrat hört die Einwohnergemeinden und die Branchenorganisationen der Heime und der ambulanten Dienstleister vor dem Festsetzen an.\*
+
+<sup>4</sup> Ambulante Dienstleister und Heime legen zur Ermittlung der Finanzierungsanteile dem Departement nach Aufforderung die Kostenrechnung und die dazugehörigen Details offen.\*
+
+<sup>5</sup> Das Departement erlässt Vorschriften über die Ausstellung der Pflegekostenausweise und die Rechnungsstellung.\*
+
+###### § 144<sup>quinquies</sup>\* Kontrolle und Auszahlung der Beiträge
+
+<sup>1</sup> Die ambulanten Dienstleister stellen dem Departement regelmässig eine Abrechnung über die erbrachten Leistungen zu. Sie legen dabei offen, bei welchen Personen welche Leistungen erbracht worden sind.
+
+<sup>2</sup> Das Departement kontrolliert die Abrechnungen und zahlt die Beiträge im Auftrag der zuständigen Einwohnergemeinde aus.
+
+<sup>3</sup> Wird von einem ambulanten Dienstleister ein Aufenthalt mit Pflegeversorgung ausserhalb des zivilrechtlichen Wohnsitzes für eine Person organisiert, ist dies der Einwohnergemeinde und dem Departement unverzüglich mitzuteilen. Die Einwohnergemeinde kann Ferienaufenthalte auf 6 Wochen pro Kalenderjahr beschränken.
+
+<sup>4</sup> Der Regierungsrat regelt in einer Verordnung, welche Daten ambulante Dienstleister bei den Abrechnungen und bei Mitteilungen über Aufenthalte mit Pflegeversorgung ausserhalb des zivilrechtlichen Wohnsitzes offenzulegen haben.
+
+<sup>5</sup> Die Einwohnergemeinden leisten dem Departement Vorschusszahlungen zur Deckung der Beiträge an die ambulante Pflege. Sie vergüten dem Kanton die Vollzugsaufwendungen in Abhängigkeit der Anzahl Personen, die ambulante Pflegeleistungen bezogen haben.
 
 ## 4.9. Bestattung
 
@@ -1665,7 +1697,7 @@ beschliesst:
 
 ###### § 156 Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung
 
-<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^61]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
+<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^63]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
 
 <sup>2</sup> Der Kanton vergütet die Aufwendungen der Einwohnergemeinden und entrichtet ihnen einen Pauschalbeitrag an die Verwaltungskosten.
 
@@ -1685,7 +1717,7 @@ beschliesst:
 
 ###### § 159 Rechtsmittel im Allgemeinen
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^62] und dem Verwaltungsrechtspflegegesetz[^63], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^64] und dem Verwaltungsrechtspflegegesetz[^65], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
 
@@ -1695,15 +1727,15 @@ beschliesst:
 
 ###### § 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^64] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^66] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 
-<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^65] sinngemäss anwendbar.
+<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^67] sinngemäss anwendbar.
 
 <sup>3</sup> Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
 
 ###### § 161 Schiedsgerichte
 
-<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^66] Artikel 89 KVG[^67], Artikel 57 UVG[^68] und Artikel 27 MVG[^69] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
+<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^68] Artikel 89 KVG[^69], Artikel 57 UVG[^70] und Artikel 27 MVG[^71] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 
 ###### § 162\* …
 
@@ -1772,7 +1804,7 @@ beschliesst:
 
 ###### § 171 Strafbestimmungen nach Bundesrecht
 
-<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^70] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
+<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^72] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
 
 # 8. Schlussbestimmungen
 
@@ -1780,11 +1812,11 @@ beschliesst:
 
 <sup>1</sup> Der prozentuale Verteilschlüssel für die Kosten der Ergänzungsleistungen (EL) zwischen Kanton und der Gesamtheit der Einwohnergemeinden wird aufgrund des Durchschnittsergebnisses der zwei seit dem Inkrafttreten dieses Gesetzes vorausgehenden Jahresabrechnungen von Bund und Kanton wie folgt festgelegt:
 
-- a) Der EL-Anteil des Kantons und der Gesamtheit der Einwohnergemeinden wird nach den revidierten und vom Regierungsrat genehmigten Ausgleichsrechnungen nach dem Gesetz über die Aufgabenreform "soziale Sicherheit" vom 7. Juni 1998[^71] berechnet.
+- a) Der EL-Anteil des Kantons und der Gesamtheit der Einwohnergemeinden wird nach den revidierten und vom Regierungsrat genehmigten Ausgleichsrechnungen nach dem Gesetz über die Aufgabenreform "soziale Sicherheit" vom 7. Juni 1998[^73] berechnet.
 - b) Das Ergebnis nach Buchstabe a wird korrigiert, indem
   -  Die vom Regierungsrat festgelegten Verwaltungskosten, welche die Einwohnergemeinden dem Kanton bisher für den Lastenausgleich Sozialhilfe, die Alimentenbevorschussung und das Alimenteninkasso sowie den Vollzug der Prämienverbilligung bezahlten, vom EL-Anteil des Kantons abgezogen und dem Anteil der Einwohnergemeinden zugeschlagen werden.
   -  Die bisher von den Einwohnergemeinden über die Sozialhilfe bezahlten und neu vom Kanton zu tragenden Kosten für strafrechtliche Massnahmen nach § 151 dieses Gesetzes vom EL-Anteil des Kantons abgezogen und dem EL-Anteil der Einwohnergemeinden zugeschlagen werden.
-  -  Die bisherigen Beiträge des Bundes zur Förderung der Altershilfe nach Artikel 101<sup>bis</sup> des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^72] an die Pflege zu Hause mit Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgaben zwischen Bund und Kantonen (NFA) vom EL-Anteil der Einwohnergemeinden abgezogen und dem EL-Anteil des Kantons zugeschlagen werden.
+  -  Die bisherigen Beiträge des Bundes zur Förderung der Altershilfe nach Artikel 101<sup>bis</sup> des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^74] an die Pflege zu Hause mit Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgaben zwischen Bund und Kantonen (NFA) vom EL-Anteil der Einwohnergemeinden abgezogen und dem EL-Anteil des Kantons zugeschlagen werden.
   -  Die Auswirkungen der Heimfinanzierung nach § 82 Absatz 2 Buchstabe b zwischen dem Kanton und der Gesamtheit der Einwohnergemeinden kostenneutral berücksichtigt werden.
   -  Die Auswirkungen der Ergänzungsleistungen für Familien nach §§ 85<sup>bis</sup> ff. für die Gesamtheit der Einwohnergemeinden kostenneutral berücksichtigt werden.
 
@@ -1804,20 +1836,20 @@ beschliesst:
 
 <sup>1</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere
 
-- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^73];
-- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^74];
-- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^75];
-- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^76];
-- e) die Verordnung zur Einführung des Opferhilfegesetzes[^77]
-- f) das Kinderzulagengesetz[^78]
-- g) das Gesetz über die öffentliche Sozialhilfe[^79];
-- h) das Alters- und Pflegeheimgesetz[^80]
-- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^81];
-- j) das Suchthilfegesetz[^82];
-- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^83];
-- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^84].
+- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^75];
+- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^76];
+- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^77];
+- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^78];
+- e) die Verordnung zur Einführung des Opferhilfegesetzes[^79]
+- f) das Kinderzulagengesetz[^80]
+- g) das Gesetz über die öffentliche Sozialhilfe[^81];
+- h) das Alters- und Pflegeheimgesetz[^82]
+- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^83];
+- j) das Suchthilfegesetz[^84];
+- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^85];
+- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^86].
 
-<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^85] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
+<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^87] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
 
 ###### § 177 Inkrafttreten
 
@@ -1836,6 +1868,12 @@ beschliesst:
 <sup>1</sup> Die Pflegekostenbeiträge an die stationäre Pflege werden vom Kanton und der Gesamtheit der Einwohnergemeinden je zur Hälfte getragen, bis der Verteilschlüssel nach Absatz 2 neu festgelegt wird.
 
 <sup>2</sup> Die in § 54 Absatz 4 vorgesehene Frist von vier Jahren wird auf fünf Jahre erstreckt. Der prozentuale Verteilschlüssel der Ergänzungsleistungen und Verwaltungskosten wird im Jahre 2013 vom Kantonsrat unter Berücksichtigung der Pflegekostenbeiträge neu festgelegt.
+
+###### § 180\* Übergangsbestimmung zu den Änderungen vom 8. Mai 2018
+
+<sup>1</sup> Einwohnergemeinden und ambulante Dienstleister müssen innert dreier Jahre ab Inkrafttreten der Gesetzesbestimmungen auf die in § 144 ff. verankerte Subjektfinanzierung umgestellt haben.
+
+<sup>2</sup> Während der Übergangsfrist gibt der Regierungsrat für die Höchsttaxen betreffend die Leistungen für die Grundversorgung nur eine unverbindliche Empfehlung ab. Diese ist jedoch für die Berechnung der Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag unter Berücksichtigung einer Kürzung um 40% gemäss § 144<sup>bis</sup> Absatz 6 verbindlich, so lange in der einzelnen Einwohnergemeinde noch keine Umstellung auf die Subjektfinanzierung erfolgt ist.
 
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
@@ -1981,6 +2019,23 @@ GS 102, 14
 | 05.07.2017 | 01.01.2018 | § 144<sup>bis</sup> Abs. 1, a) | geändert | GS 2017, 35 |
 | 05.07.2017 | 01.01.2018 | § 159 Abs. 4 | eingefügt | GS 2017, 35 |
 | 05.07.2017 | 01.01.2018 | § 168<sup>bis</sup> | eingefügt | GS 2017, 35 |
+| 08.05.2018 | 01.01.2019 | § 23 Abs. 5 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 55 Abs. 1, g) | geändert | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 2 | geändert | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 2, a) | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 2, b) | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 2, c) | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 4 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 5 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 6 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>bis</sup> Abs. 7 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>quater</sup> Abs. 1 | geändert | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>quater</sup> Abs. 2 | geändert | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>quater</sup> Abs. 3 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>quater</sup> Abs. 4 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>quater</sup> Abs. 5 | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 144<sup>quinquies</sup> | eingefügt | GS 2018, 11 |
+| 08.05.2018 | 01.01.2019 | § 180 | eingefügt | GS 2018, 11 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2002,6 +2057,7 @@ GS 102, 14
 | § 22 Abs. 2, g) | 05.07.2017 | 01.01.2018 | aufgehoben | GS 2017, 35 |
 | § 22<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
 | § 22<sup>ter</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
+| § 23 Abs. 5 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 | § 25 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 27 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 28 Abs. 1, a) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
@@ -2032,6 +2088,7 @@ GS 102, 14
 | § 42 Abs. 2, c) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 55 Abs. 1, f) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 29 |
 | § 55 Abs. 1, g) | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 55 Abs. 1, g) | 08.05.2018 | 01.01.2019 | geändert | GS 2018, 11 |
 | § 55 Abs. 1, h) | 16.11.2016 | 01.01.2018 | eingefügt | GS 2016, 42 |
 | § 56 Abs. 1, c) | 27.06.2007 | 15.10.2007 | eingefügt | - |
 | § 64<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
@@ -2091,8 +2148,22 @@ GS 102, 14
 | § 143<sup>ter</sup> | 16.11.2016 | 01.01.2018 | eingefügt | GS 2016, 42 |
 | § 144<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
 | § 144<sup>bis</sup> Abs. 1, a) | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 35 |
+| § 144<sup>bis</sup> Abs. 2 | 08.05.2018 | 01.01.2019 | geändert | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 2, a) | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 2, b) | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 2, c) | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 4 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 5 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 6 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>bis</sup> Abs. 7 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 | § 144<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
 | § 144<sup>quater</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 144<sup>quater</sup> Abs. 1 | 08.05.2018 | 01.01.2019 | geändert | GS 2018, 11 |
+| § 144<sup>quater</sup> Abs. 2 | 08.05.2018 | 01.01.2019 | geändert | GS 2018, 11 |
+| § 144<sup>quater</sup> Abs. 3 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>quater</sup> Abs. 4 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>quater</sup> Abs. 5 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 144<sup>quinquies</sup> | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 | § 151 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 151 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 154 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
@@ -2106,6 +2177,7 @@ GS 102, 14
 | § 172 Abs. 1, b), 5. | 17.05.2009 | 01.01.2009 | eingefügt | - |
 | § 178 | 27.08.2008 | 01.01.2009 | eingefügt | - |
 | § 179 | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 180 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 
 [^1]: BGS 111.1.
 [^2]: SR 142.31.
@@ -2167,28 +2239,30 @@ GS 102, 14
 [^58]: SR 151.3.
 [^59]: BGS 413.111.
 [^60]: SR 831.20.
-[^61]: SR 142.31.
-[^62]: BGS 125.12.
-[^63]: BGS 124.11.
-[^64]: SR 830.1.
-[^65]: SR 830.1.
-[^66]: SR 831.20.
-[^67]: SR 832.10.
-[^68]: SR 832.20.
-[^69]: SR 833.1.
-[^70]: SR 311.0.
-[^71]: BGS 131.81.
-[^72]: SR 831.10.
-[^73]: GS 94, 473 (BGS 131.81).
-[^74]: GS 93, 930 (BGS 832.13).
-[^75]: GS 92, 904 (BGS 831.11).
-[^76]: GS 94, 983 (BGS 831.31).
-[^77]: GS 92, 730 (BGS 321.2).
-[^78]: GS 88, 85 (BGS 833.11).
-[^79]: GS 91, 388 (BGS 835.221).
-[^80]: GS 91, 847 (BGS 838.11).
-[^81]: GS 88, 461 (BGS 212.222).
-[^82]: GS 92, 895 (BGS 835.41).
-[^83]: GS 89, 628 (BGS 835.31).
-[^84]: GS 99, 260 (BGS 834.11).
-[^85]: GS 85, 197 (BGS 837.11).
+[^61]: SR 832.10.
+[^62]: SR 832.10.
+[^63]: SR 142.31.
+[^64]: BGS 125.12.
+[^65]: BGS 124.11.
+[^66]: SR 830.1.
+[^67]: SR 830.1.
+[^68]: SR 831.20.
+[^69]: SR 832.10.
+[^70]: SR 832.20.
+[^71]: SR 833.1.
+[^72]: SR 311.0.
+[^73]: BGS 131.81.
+[^74]: SR 831.10.
+[^75]: GS 94, 473 (BGS 131.81).
+[^76]: GS 93, 930 (BGS 832.13).
+[^77]: GS 92, 904 (BGS 831.11).
+[^78]: GS 94, 983 (BGS 831.31).
+[^79]: GS 92, 730 (BGS 321.2).
+[^80]: GS 88, 85 (BGS 833.11).
+[^81]: GS 91, 388 (BGS 835.221).
+[^82]: GS 91, 847 (BGS 838.11).
+[^83]: GS 88, 461 (BGS 212.222).
+[^84]: GS 92, 895 (BGS 835.41).
+[^85]: GS 89, 628 (BGS 835.31).
+[^86]: GS 99, 260 (BGS 834.11).
+[^87]: GS 85, 197 (BGS 837.11).
