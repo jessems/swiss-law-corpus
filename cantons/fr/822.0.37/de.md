@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/5651/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/5851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Referenztarife der Spitäler und Geburtshäuser
 
-vom 26.06.2018 (Fassung in Kraft getreten am 01.07.2018)
+vom 10.12.2018 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -23,7 +23,9 @@ in Erwägung:
 
 Nach Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, müssen der Versicherer und der Wohnkanton bei stationärer Behandlung aus persönlichen Gründen in einem ausserkantonalen Listenspital die Vergütung anteilsmässig gemäss Artikel 49a höchstens nach dem Tarif übernehmen, der in einem Listenspital des Wohnkantons für die betreffende Behandlung gilt.
 
-Deshalb müssen Referenztarife festgelegt werden. Aufgrund der Anpassung der Tarife, auf denen die Berechnung der Referenztarife beruht, wurden sowohl der Referenztarif für Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch derjenige für die Rehabilitation von Paraplegikern angepasst.
+Deshalb müssen Referenztarife festgelegt werden.
+
+Aufgrund der Anpassung der Tarife, auf denen die Berechnung der Referenztarife beruht, wurde der Referenztarif für Leistungen, die in der Psychiatrie erbracht werden, angepasst. Die Verordnung trägt auch den Anpassungen der Abrechnungsregeln gemäss SwissDRG im Bereich der Kinder- und Jugendpsychiatrie und der Palliativpflege Rechnung.
 
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
@@ -46,17 +48,12 @@ beschliesst:
 - d) Rehabilitation von Paraplegikern: Fr. 1364
 - e) intensive Neurorehabilitation: Fr. 763
 - f) andere Formen der Rehabilitation: Fr. 675
-- g) Palliativpflege: Fr. 675
 
 ###### Art. 3
 
 <sup>1</sup> Der Referenztarif (Base Rate) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
 
-- a) Base Rate Psychiatrie: Fr. 710
-
-<sup>2</sup> Erfolgt die Verrechnung im Bereich der Kinder- und Jugendpsychiatrie nicht nach der Tarifstruktur TARPSY, so wird die geltende Tagespauschale wie folgt festgesetzt:
-
-- a) Kinder- und Jugendpsychiatrie: Fr. 715
+- a) Base Rate Psychiatrie: Fr. 700
 
 ###### Art. 4
 
@@ -68,22 +65,22 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Die Verordnung vom 16. Januar 2018 über die Referenztarife der Spitäler und Geburtshäuser (ASF 2018_004) wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 26. Juni 2018 über die Referenztarife der Spitäler und Geburtshäuser (SGF 822.0.37) wird aufgehoben.
 
 ###### Art. 7
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2018 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
-2018_050
+2018_115
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 26.06.2018 | Erlass | Grunderlass | 01.07.2018 | 2018_050 |
+| 10.12.2018 | Erlass | Grunderlass | 01.01.2019 | 2018_115 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 26.06.2018 | 01.07.2018 | 2018_050 |
+| Erlass | Grunderlass | 10.12.2018 | 01.01.2019 | 2018_115 |
