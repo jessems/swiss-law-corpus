@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/73906/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/185446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 1. Juli 2017)
+vom 17. September 2002 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,7 +33,7 @@ Art. 1
 
 Aufsicht
 
-Das Volkswirtschaftsdepartement übt die Aufsicht über den Vollzug der Landwirtschaftsgesetzgebung 3 aus.
+Das Volkswirtschaftsdepartement übt die Aufsicht über den Vollzug der Landwirtschaftsgesetzgebung3 aus.
 1
 
 Art. 2
@@ -42,7 +42,7 @@ Vollzug
 a) Landwirtschaftsamt
 
 Das Landwirtschaftsamt:
-a)* vollzieht die Landwirtschaftsgesetzgebung4, soweit die kantonale Gesetzgebung5 nichts anderes bestimmt;
+a)* vollzieht die Landwirtschaftsgesetzgebung 4, soweit die kantonale Gesetzgebung5 nichts anderes bestimmt;
 b)* sorgt für eine rationelle Abwicklung der gesetzlich vorgeschriebenen Kontrollen und koordiniert die Zusammenarbeit mit anderen Stellen.
 1
 
@@ -72,8 +72,8 @@ a) Beiträge an:
 1. landwirtschaftliche Gebäude;7
 2. die Unterstützung von Projekten zur regionalen Entwicklung sowie zur
 Förderung von einheimischen und regionalen Produkten; 8
-3. Bauten gewerblicher Kleinbetriebe im Berggebiet;9
-b) Kredite für Strukturverbesserungen; 10
+3. Bauten gewerblicher Kleinbetriebe im Berggebiet; 9
+b) Kredite für Strukturverbesserungen;10
 c) Betriebshilfe.11
 1
 
@@ -113,7 +113,9 @@ vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Str
 Art. 87 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1; eidgV vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung), SR 913.1.
 Art. 78 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1; eidgV vom 26. November 2003 über die Betriebshilfe als soziale Begleitmassnahme in der Landwirtschaft
 (Betriebshilfeverordnung), SR 914.11.
-eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse (GUB/ GGAVerordnung) vom 28. Mai 1997, SR 910.12.
+eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für
+landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse (GUB/
+GGA-Verordnung) vom 28. Mai 1997, SR 910.12.
 eidgV über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter
 Erzeugnisse und Lebensmittel (Bio-Verordnung) vom 22. September 1997, SR 910.18.
 eidgV über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung)
@@ -138,14 +140,13 @@ Art. 4b*
 Beitragssätze18
 a) Vernetzungsbeitrag
 
-Der Vernetzungsbeitrag je Jahr beträgt 19:
+Der Vernetzungsbeitrag je Jahr beträgt19:
 a) je Hektare extensive Weide und Waldweide Fr. 500.00;
 b) je Hektare der Flächen nach Ziff. 3.1.1 Ziff. 1 bis 3, Ziff. 5 bis 11 und Ziff. 15
 von Anhang 7 zur eidgenössischen Verordnung über die Direktzahlungen an
 die Landwirtschaft vom 23. Oktober 201320 Fr. 1000.00;
 c) je Baum nach Ziff. 3.1.1 Ziff. 13 und 14 von Anhang 7 zur eidgenössischen
-Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober
-201321 Fr. 5.00.
+Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 201321 Fr. 5.00.
 1
 
 Art. 4c*
@@ -158,6 +159,10 @@ a) je Hektare landwirtschaftliche Nutzfläche von Betrieben mit vertraglichen
 Vereinbarungen Fr. 360.00;
 b) je Normalstoss des Normalbesatzes auf Sömmerungs- oder Gemeinschaftsweidebetrieben mit vertraglichen Vereinbarungen Fr. 240.00.
 1
+
+Die Summe aller Landschaftsqualitätsbeiträge zu Gunsten eines Landschaftsqualitätsprojekts beträgt je Jahr höchstens23:
+a) je Hektare landwirtschaftliche Nutzfläche im Projektperimeter Fr. 133.33;
+2
 
 16
 17
@@ -181,11 +186,7 @@ Vgl. Ziff. 4.1 von Anhang 7 der eidgV über die Direktzahlungen an die Landwirts
 3
 
 610.11
-Die Summe aller Landschaftsqualitätsbeiträge zu Gunsten eines Landschaftsqualitätsprojekts beträgt je Jahr höchstens23:
-a) je Hektare landwirtschaftliche Nutzfläche im Projektperimeter Fr. 133.33;
 b) je Normalstoss des Normalbesatzes auf Sömmerungs- und Gemeinschaftsweiden im Projektperimeter Fr. 88.89.
-2
-
 3
 
 Das Umsetzungskonzept24 im Anhang C zu diesem Erlass regelt Einzelheiten.
@@ -328,10 +329,10 @@ Art. 10
 Weitergabe
 
 Das Landwirtschaftsamt gewährt amtlichen Stellen Zugang zu den Betriebsdaten,
-soweit dies für den Vollzug der Gesetzgebung über die Landwirtschaft 30, den Tierschutz31, die Raumplanung32, den Umweltschutz33, den Gewässerschutz 34, die Tierseuchen35 sowie den Natur- und Heimatschutz 36 notwendig ist.
+soweit dies für den Vollzug der Gesetzgebung über die Landwirtschaft 30, den Tierschutz31, die Raumplanung32, den Umweltschutz33, den Gewässerschutz34, die Tierseuchen35 sowie den Natur- und Heimatschutz36 notwendig ist.
 1
 
-4. Kantonale Betriebe und Produktionsstätten 37*
+4. Kantonale Betriebe und Produktionsstätten37*
 Art. 11
 
 (1.4.)
@@ -452,18 +453,19 @@ Art. 17
 Beiträge zur Registrierung40
 
 Mit Beiträgen unterstützt wird die Registrierung von Ursprungsbezeichnungen
-und geographischen Angaben nach dem Bundesrecht.41
+und geographischen Angaben nach dem Bundesrecht. 41
 1
 
 Anrechenbar sind die Kosten für die Ausarbeitung von Unterlagen, die für die
-Registrierung notwendig sind. 42
+Registrierung notwendig sind.42
 2
 
 Art. 18
 
 Beiträge zur Qualitätssicherung43
 
-Beiträge zur Förderung von Massnahmen im Bereich der Qualitätssicherung werden im Einzelfall für regionale Produktprogramme ausgerichtet.
+Beiträge zur Förderung von Massnahmen im Bereich der Qualitätssicherung
+werden im Einzelfall für regionale Produktprogramme ausgerichtet.
 1
 
 Anrechenbar sind die Kosten für:
@@ -482,6 +484,15 @@ a) zwei Drittel der erwarteten Wertschöpfung im Kanton St.Gallen realisiert;
 b) zur Hälfte mit landwirtschaftlichen Rohstoffen aus dem Kanton St.Gallen umgesetzt wird.
 1
 
+Art. 20
+
+b) Anrechenbare Kosten
+
+Anrechenbar sind höchstens die innerhalb der ersten vier Jahre notwendigen
+Kosten für Marketingmassnahmen, namentlich für:
+a) Marketingkonzepte;
+1
+
 40
 41
 42
@@ -491,27 +502,26 @@ b) zur Hälfte mit landwirtschaftlichen Rohstoffen aus dem Kanton St.Gallen umge
 8
 
 Art. 3 Abs. 1 Bst. a und Art. 3 Abs. 2 LaG, sGS 610.1.
-eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse vom 28. Mai
-1997, SR 910.12.
+eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für
+landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse vom
+28. Mai 1997, SR 910.12.
 Art. 5 ff. der eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse
 vom 28. Mai 1997, SR 910.12.
 Art. 3 Abs. 1 Bst. b und Art. 3 Abs. 2 LaG, sGS 610.1.
 Art. 3 Abs. 1 Bst. c und Art. 3 Abs. 2 LaG, sGS 610.1.
 
 610.11
-Art. 20
+b)
+c)
+d)
+e)
+f)
 
-b) Anrechenbare Kosten
-
-Anrechenbar sind höchstens die innerhalb der ersten vier Jahre notwendigen
-Kosten für Marketingmassnahmen, namentlich für:
-a) Marketingkonzepte;
-b) Marktforschung;
-c) Produktegestaltung;
-d) Kommunikation;
-e) Aufbau einer Distribution;
-f) Projektkoordination.
-1
+Marktforschung;
+Produktegestaltung;
+Kommunikation;
+Aufbau einer Distribution;
+Projektkoordination.
 
 Art. 21
 
@@ -530,7 +540,7 @@ a) Beitragsvoraussetzungen45
 
 Viehschauen werden mit Beiträgen unterstützt, wenn sie:
 a) einen Vergleich der züchterischen Qualität ermöglichen;
-b) von anerkannten Zuchtorganisationen46 durchgeführt werden;
+b) von anerkannten Zuchtorganisationen 46 durchgeführt werden;
 c) eine fachlich anerkannte Beurteilung beinhalten.
 1
 
@@ -556,6 +566,16 @@ Mehrere politische Gemeinden können einen gemeinsamen Schauort festlegen.
 Sie beteiligen sich anteilmässig an den Kosten.
 2
 
+Art. 25
+
+Regionale Viehmärkte
+a) Beitragsvoraussetzungen
+
+Mit Beiträgen werden unterstützt:
+a) Kleinviehmärkte für Zucht- und Nutztiere;
+b) Rindviehauktionen;
+1
+
 45
 46
 47
@@ -567,16 +587,9 @@ Art. 23 Abs. 1 Bst. b LaG, sGS 610.1.
 9
 
 610.11
-Art. 25
+c)
 
-Regionale Viehmärkte
-a) Beitragsvoraussetzungen
-
-Mit Beiträgen werden unterstützt:
-a) Kleinviehmärkte für Zucht- und Nutztiere;
-b) Rindviehauktionen;
-c) Infrastruktureinrichtungen von Viehmärkten.
-1
+Infrastruktureinrichtungen von Viehmärkten.
 
 Die Märkte nach Abs. 1 dieser Bestimmung sind öffentlich und von wenigstens
 regionaler Bedeutung.
@@ -604,8 +617,8 @@ Beiträge an umweltschonende Pflanzenschutzmassnahmen werden ausgerichtet,
 wenn diese:
 a) überbetrieblich zur Anwendung gelangen;
 b) durch die landwirtschaftliche Beratungsstelle begleitet werden;
-c) gegenüber den herkömmlichen Massnahmen zu erheblichen Mehrkosten oder
-Mindererträgen führen.
+c) gegenüber den herkömmlichen Massnahmen zu erheblichen Mehrkosten
+oder Mindererträgen führen.
 1
 
 Pflanzenschutzmassnahmen sind umweltschonend, wenn sie zu einer geringeren
@@ -620,6 +633,16 @@ Anrechenbare Kosten
 Anrechenbar sind die gegenüber den herkömmlichen Pflanzenschutzmassnahmen anfallenden Mehrkosten und Mindererträge.
 1
 
+Art. 29
+
+Beitragshöhe in besonderen Fällen
+
+Beiträge in Höhe von mehr als 50 Prozent der anrechenbaren Kosten können
+ausgerichtet werden, wenn der Einsatz einer umweltschonenden Massnahme:
+a) ökologisch besonders wertvoll ist;
+b) einen besonderen Erfolg verspricht.
+1
+
 48
 
 10
@@ -627,14 +650,6 @@ Anrechenbar sind die gegenüber den herkömmlichen Pflanzenschutzmassnahmen anfa
 Art. 7 Abs. 1 LaG, sGS 610.1.
 
 610.11
-Art. 29
-
-Beitragshöhe in besonderen Fällen
-
-Beiträge in Höhe von mehr als 50 Prozent der anrechenbaren Kosten können ausgerichtet werden, wenn der Einsatz einer umweltschonenden Massnahme:
-a) ökologisch besonders wertvoll ist;
-b) einen besonderen Erfolg verspricht.
-1
 
 III. Weinbau
 
@@ -679,6 +694,14 @@ b) Erneuerung von Rebflächen54
 
 Die Meldung einer Erneuerung erfolgt bis 30. Juni des Pflanzjahres.
 
+Sie enthält folgende Angaben:
+a) die Weinbaugemeinde;
+b) die Parzellen-Nummer;
+c) die Rebfläche;
+d) die Rebsorte;
+e) das Pflanzjahr.
+2
+
 49
 50
 51
@@ -698,14 +721,6 @@ Weinverordnung vom 14. November 2007, SR 916.140.
 11
 
 610.11
-Sie enthält folgende Angaben:
-a) die Weinbaugemeinde;
-b) die Parzellen-Nummer;
-c) die Rebfläche;
-d) die Rebsorte;
-e) das Pflanzjahr.
-2
-
 Die Erneuerung nach Art. 3 Abs. 3 der eidgenössischen Weinverordnung vom
 14. November 200755 ist nicht meldepflichtig.
 3
@@ -754,24 +769,6 @@ AOC-Wein besteht aus den vom Landwirtschaftsamt bezeichneten zugelassenen
 Rebsorten.
 1
 
-55
-56
-57
-58
-59
-60
-
-12
-
-SR 916.140.
-Art. 4 der eidg Weinverordnung vom 14. November 2007, SR 916.140.
-SR 916.140.
-Art. 21 Abs. 2 Bst. a der eidg Weinverordnung vom 14. November 2007, SR 916.140.
-Art. 13 Abs. 2 und Abs. 3 Bst. a der Verordnung des EDI über alkoholische Getränke vom
-23. November 2005, SR 817.022.110.
-Art. 21 Abs. 2 Bst. b der eidg Weinverordnung vom 14. November 2007, SR 916.140.
-
-610.11
 Art. 37*
 
 c) zugelassene Anbaumethoden61
@@ -782,6 +779,26 @@ b) Drahtbau im Direktzug;
 c) Drahtbau in Querterrassenanlagen.
 1
 
+55
+56
+57
+58
+59
+60
+61
+
+12
+
+SR 916.140.
+Art. 4 der eidg Weinverordnung vom 14. November 2007, SR 916.140.
+SR 916.140.
+Art. 21 Abs. 2 Bst. a der eidg Weinverordnung vom 14. November 2007, SR 916.140.
+Art. 13 Abs. 2 und Abs. 3 Bst. a der Verordnung des EDI über alkoholische Getränke vom
+23. November 2005, SR 817.022.110.
+Art. 21 Abs. 2 Bst. b der eidg Weinverordnung vom 14. November 2007, SR 916.140.
+Art. 21 Abs. 2 Bst. c der eidg Weinverordnung vom 14. November 2007, SR 916.140.
+
+610.11
 Art. 38*
 
 d) natürlicher Mindestzuckergehalt und Höchstertrag62
@@ -792,7 +809,7 @@ Höchstertrag je Flächeneinheit und Rebsorte nach Anhang A dieses Erlasses auf.
 
 Art. 39*
 
-e) zulässiges Verfahren der Weinherstellung 63
+e) zulässiges Verfahren der Weinherstellung63
 
 AOC-Wein wird in einem zulässigen önologischen Verfahren nach Anhang 2 der
 Verordnung des EDI über alkoholische Getränke vom 29. November 201364 und
@@ -826,14 +843,23 @@ Art. 41*
 Der Kantonschemiker66 erlässt die für die analytische und organoleptische Prüfung des verkaufsfertigen Weins notwendigen Weisungen.
 1
 
-61
+Art. 41a*
+
+Geografische Bezeichnung
+
+AOC-Wein kann neben der Bezeichnung «Kontrollierte Ursprungsbezeichnung
+St.Gallen» oder «AOC St.Gallen» folgende geografischen Bezeichnungen tragen:
+a) des Produktionsgebiets, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu 100 Prozent aus dem Produktionsgebiet stammt:
+b) der politischen Gemeinde, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu wenigstens 60 Prozent aus der politischen Gemeinde
+und der Rest vollständig aus dem Produktionsgebiet stammt;
+1
+
 62
 63
 64
 65
 66
 
-Art. 21 Abs. 2 Bst. c der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 21 Abs. 2 Bst. d und e der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 21 Abs. 2 Bst. f der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 SR 817.022.110.
@@ -844,22 +870,12 @@ Art. 4 Bst. a LaV, sGS 610.11.
 13
 
 610.11
-Art. 41a*
+c)
 
-Geografische Bezeichnung
-
-AOC-Wein kann neben der Bezeichnung «Kontrollierte Ursprungsbezeichnung
-St.Gallen» oder «AOC St.Gallen» folgende geografischen Bezeichnungen tragen:
-a) des Produktionsgebiets, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu 100 Prozent aus dem Produktionsgebiet stammt:
-b) der politischen Gemeinde, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu wenigstens 60 Prozent aus der politischen Gemeinde
-und der Rest vollständig aus dem Produktionsgebiet stammt;
-c) des mit einem eigenen Namen bezeichneten Ortsteils einer politischen
+des mit einem eigenen Namen bezeichneten Ortsteils einer politischen
 Gemeinde, wenn der Ortsteil wenigstens zwei Drittel der Rebfläche der politischen Gemeinde umfasst und der nach Art. 35 dieses Erlasses vorgeschriebene
 Traubenanteil zu wenigstens 60 Prozent aus dem Ortsteil und der Rest vollständig aus dem Produktionsgebiet stammt;
-d) der Lage, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil
-zu 100 Prozent aus der Lage stammt.
-1
-
+d) der Lage, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil zu 100 Prozent aus der Lage stammt.
 Produktionsgebiete tragen die Bezeichnung:
 1. «St.Galler Rheintal» mit den politischen Gemeinden Mörschwil, Goldach,
 Steinach, Berg, Tübach, Untereggen, Eggersriet, Rorschacherberg, Rorschach,
@@ -885,13 +901,6 @@ Anhang 1 der eidgenössischen Weinverordnung vom 14. November 200767 sowie
 Anhang B zu diesem Erlass.
 1
 
-67
-
-14
-
-SR 916.140.
-
-610.11
 Art. 42*
 
 …
@@ -904,10 +913,17 @@ a) Bestand
 Der AOC-Degustationskommission gehören an:
 a) die Leiterin oder der Leiter der Fachstelle für Weinbau als Vorsitzende oder
 Vorsitzender;
-b) vier weitere Mitglieder, die vom Kantonschemiker 68 auf eine Amtsdauer von
-vier Jahren ernannt werden.
 1
 
+67
+
+14
+
+SR 916.140.
+
+610.11
+b) vier weitere Mitglieder, die vom Kantonschemiker 68 auf eine Amtsdauer von
+vier Jahren ernannt werden.
 Art. 42b*
 
 b) Aufgaben
@@ -918,13 +934,14 @@ Erlasses durch.
 
 2
 
-Sie erstattet dem Kantonschemiker69 Bericht über das Prüfungsergebnis.
+Sie erstattet dem Kantonschemiker 69 Bericht über das Prüfungsergebnis.
 
 Art. 42c*
 
 c) Beschlussfassung
 
-Die AOC-Degustationskommission ist beschlussfähig, wenn wenigstens drei Mitglieder anwesend sind.
+Die AOC-Degustationskommission ist beschlussfähig, wenn wenigstens drei
+Mitglieder anwesend sind.
 1
 
 Sie beschliesst mit einfachem Mehr der Stimmenden. Die oder der Vorsitzende
@@ -951,19 +968,6 @@ Statuten der Landwirtschaftlichen Kreditgenossenschaft des Kantons St.Gallen
 und Wahl der Geschäftsführerin oder des Geschäftsführers bedürfen der Genehmigung der Regierung.
 2
 
-68
-69
-70
-
-Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
-Art. 4 Bst. a LaV, sGS 610.11.
-Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
-Art. 4 Bst. a LaV, sGS 610.11.
-Art. 31 Bst. c LaG, sGS 610.1.
-
-15
-
-610.11
 Art. 44*
 
 Haftung und Verantwortlichkeit71
@@ -973,6 +977,23 @@ St.Gallen und die Verantwortlichkeit ihrer Organe und Angestellten richten sich
 im Bereich der übertragenen hoheitlichen Aufgaben nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.72
 1
 
+68
+69
+70
+71
+72
+
+Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
+Art. 4 Bst. a LaV, sGS 610.11.
+Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
+Art. 4 Bst. a LaV, sGS 610.11.
+Art. 31 Bst. c LaG, sGS 610.1.
+Art. 31 Bst. c LaG, sGS 610.1.
+sGS 161.1.
+
+15
+
+610.11
 2. Ausserordentliche Strukturverbesserungsbeiträge
 Art. 45
 
@@ -991,21 +1012,30 @@ Existenzsicherung76 erfüllt sind.
 1
 
 V. Landwirtschaftliche Pacht
-Art. 46
+Art. 46*
+
+…
+
+Art. 47*
+
+…
+
+VI. Entschädigung für kantonale Dienstleistungen im privaten
+Interesse77*
+Art. 48
 
 (5.)
 
-Sömmerungsweiden
-a) Pachtzinszuschlag77
+(6.)
 
-Zum Pachtzins für Sömmerungsweiden nach Art. 11 der eidgenössischen Pachtzinsverordnung vom 11. Februar 198778 kann ein Zuschlag vereinbart werden,
-wenn die Alpeigentümerin oder der Alpeigentümer:
-a) die Kosten der Infrastruktur trägt;
-b) die notwendigen Alpverbesserungen vornimmt.
+Bemessung78
+
+Die Höhe der Entschädigung für Beratung und andere kantonale Dienstleistungen, die im privaten Interesse liegen, richtet sich nach dem Sach- und Zeitauf wand.*
 1
 
-71
-72
+Der Ansatz für die Entschädigung des Zeitaufwandes entspricht dem durchschnittlichen Besoldungsaufwand zuzüglich einem Gemeinkostenzuschlag von einem Drittel.
+2
+
 73
 74
 75
@@ -1015,48 +1045,17 @@ b) die notwendigen Alpverbesserungen vornimmt.
 
 16
 
-Art. 31 Bst. c LaG, sGS 610.1.
-sGS 161.1.
 Art. 13 LaG, sGS 610.1.
 SR 455 und SR 814.2.
 Art. 89 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1; eidg Strukturverbesserungsverordnung vom 7. Dezember 1998, SR 913.1.
 Art. 89 Abs. 1 Bst. a des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 22 LaG, sGS 610.1.
-SR 221.213.221.
+Art. 28 LaG, sGS 610.1.
+Art. 31 Bst. d LaG, sGS 610.1.
 
 610.11
-Art. 47
-
-b) Zuschlagshöhe
-
-Der Pachtzinszuschlag beträgt höchstens ein Viertel der Sömmerungsbeiträge
-nach der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 201379.*
-a)* …
-b)* …
-c)* …
-1
-
-Er beträgt höchstens die Hälfte der Ansätze nach Abs. 1 dieser Bestimmung,
-wenn der Pachtgegenstand nur den Boden oder nur die Gebäude umfasst.
-2
-
-VI. Entschädigung für kantonale Dienstleistungen im privaten
-Interesse80*
-Art. 48
-
-(6.)
-
-Bemessung81
-
-Die Höhe der Entschädigung für Beratung und andere kantonale Dienstleistungen, die im privaten Interesse liegen, richtet sich nach dem Sach- und Zeitaufwand.*
-1
-
-Der Ansatz für die Entschädigung des Zeitaufwandes entspricht dem durchschnittlichen Besoldungsaufwand zuzüglich einem Gemeinkostenzuschlag von einem Drittel.
-2
-
 Art. 49
 
-Ausnahmen von der Entschädigungspflicht82
+Ausnahmen von der Entschädigungspflicht79
 
 Auf eine Entschädigung kann ganz oder teilweise verzichtet werden, wenn besondere Umstände es rechtfertigen.
 1
@@ -1068,32 +1067,18 @@ b) wenn die Bezahlung der Entschädigung für die Leistungsempfängerin oder
 den Leistungsempfänger eine grosse Härte bedeuten würde.
 2
 
-79
-80
-81
-82
-
-SR 910.13, insbesondere Art. 47 ff. und Ziff. 1.6 von Anhang 7.
-Art. 28 LaG, sGS 610.1.
-Art. 31 Bst. d LaG, sGS 610.1.
-Art. 31 Bst. d LaG, sGS 610.1.
-
-17
-
-610.11
-
 VII. Schlussbestimmungen
 Art. 50
 
-83
+80
 
 Art. 51
 
-84
+81
 
 Art. 52
 
-85
+82
 
 Art. 53
 
@@ -1103,35 +1088,28 @@ Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
 a) die Verordnung zur Bundesgesetzgebung über wirtschaftliche Massnahmen
-zugunsten der Landwirtschaft vom 19. April 1983;86
+zugunsten der Landwirtschaft vom 19. April 1983;83
 b) die Vollzugsverordnung zu den Vorschriften über Investitionskredite und
-Betriebshilfe in der Landwirtschaft vom 15. Januar 1963;87
-c) die Verordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht vom 1. März 1994;88
+Betriebshilfe in der Landwirtschaft vom 15. Januar 1963;84
+c) die Verordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht vom 1. März 1994;85
 d) die Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht
-vom 1. Juli 1986;89
-e) die Weinbauverordnung vom 15. Dezember 1958;90
-f) der Beschluss über das Rebsortenverzeichnis vom 9. Juli 1992.91
+vom 1. Juli 1986;86
+e) die Weinbauverordnung vom 15. Dezember 1958;87
+f) der Beschluss über das Rebsortenverzeichnis vom 9. Juli 1992.88
 1
 
-Art. 54
-1
-
-Vollzugsbeginn
-
-Diese Verordnung wird ab 1. Oktober 2002 angewendet.
-
+79
+80
+81
+82
 83
 84
 85
 86
 87
 88
-89
-90
-91
 
-18
-
+Art. 31 Bst. d LaG, sGS 610.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1141,6 +1119,18 @@ sGS 613.11.
 sGS 613.21.
 sGS 631.31.
 sGS 631.311.
+
+17
+
+610.11
+Art. 54
+1
+
+Vollzugsbeginn
+
+Diese Verordnung wird ab 1. Oktober 2002 angewendet.
+
+18
 
 610.11
 
@@ -1184,6 +1174,7 @@ Art. 38
 Art. 39
 Art. 39, Abs. 1
 Art. 40
+Art. 41
 
 Änderungstyp
 Grunderlass
@@ -1216,6 +1207,7 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1289,6 +1281,7 @@ keine Angabe
 45–94
 2016-013
 45–94
+45–94
 
 09.12.2014
 16.05.2017
@@ -1317,6 +1310,7 @@ keine Angabe
 17.08.2010
 17.08.2010
 10.11.2015
+17.08.2010
 17.08.2010
 
 01.01.2015
@@ -1347,12 +1341,12 @@ keine Angabe
 keine Angabe
 01.01.2016
 keine Angabe
+keine Angabe
 
 19
 
 610.11
 Bestimmung
-Art. 41
 Art. 41a
 Art. 41b
 Art. 42
@@ -1363,6 +1357,8 @@ Gliederungstitel 4.1.
 Art. 43
 Art. 43, Abs. 1
 Art. 44
+Art. 46
+Art. 47
 Art. 47, Abs. 1
 Art. 47, Abs. 1, a)
 Art. 47, Abs. 1, b)
@@ -1374,7 +1370,6 @@ Anhang Bbis
 Anhang C
 
 Änderungstyp
-geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1385,6 +1380,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1404,9 +1401,10 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
-45–94
 2015-041
 45–94
+2019-013
+2019-013
 2015-041
 2015-041
 2015-041
@@ -1426,9 +1424,10 @@ Erlassdatum
 17.08.2010
 17.08.2010
 17.08.2010
-17.08.2010
 09.12.2014
 17.08.2010
+20.11.2018
+20.11.2018
 09.12.2014
 09.12.2014
 09.12.2014
@@ -1448,9 +1447,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 01.01.2015
 keine Angabe
+01.01.2019
+01.01.2019
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1689,10 +1689,16 @@ Anhang Bbis
 Art. 4a
 
 16.05.2017
+20.11.2018
+20.11.2018
 
 01.07.2017
+01.01.2019
+01.01.2019
 
 Art. 4a, Abs. 1
+Art. 46
+Art. 47
 
 Änderungstyp
 eingefügt
@@ -1735,6 +1741,8 @@ Inhalt geändert
 eingefügt
 Artikeltitel geändert
 geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 45–94
@@ -1777,8 +1785,14 @@ nGS-Fundstelle
 2016-013
 2017-043
 2017-043
+2019-013
+2019-013
 
 21
+
+610.11
+
+22
 
 610.11
 Anhang A1
