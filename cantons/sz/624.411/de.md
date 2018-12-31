@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.411"
 title: "Reglement über die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/84017/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/84021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17010"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Reglement über die Aufnahme in die Fachmittelschulen
 
 (Vom 3. Juli 2002)
 
-Der Erziehungsrat des Kantons Schwyz, 3
-gestützt auf § 13 des Mittelschulgesetzes vom 20. Mai 2009, 4
+Der Erziehungsrat des Kantons Schwyz,3
+gestützt auf § 13 des Mittelschulgesetzes vom 20. Mai 2009,4
 
 beschliesst:
 
@@ -70,7 +70,7 @@ Semester der dritten Klasse der Sekundarstufe I statt. Ausserordentliche Termine
 
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
@@ -79,7 +79,7 @@ Die ordentliche Aufnahmeprüfung gemäss §§ 9 - 10 findet an allen Fachmittels
 3
 Für eine ausserordentliche Aufnahmeprüfung und in Fällen, wo sich jemand
 während der Prüfung zurückzieht oder nach derselben auf den Schuleintritt
-verzichtet, wird gemäss § 9 Abs. 3 der Vollzugsverordnung zum Mittelschulgesetz 11 eine Gebühr von Fr. 100.-- erhoben.
+verzichtet, wird gemäss § 9 Abs. 3 der Vollzugsverordnung zum Mittelschulgesetz11 eine Gebühr von Fr. 100.-- erhoben.
 2
 
 § 6 12
@@ -144,8 +144,8 @@ und Französisch)
 −
 
 Mathematik
-Mensch + Umwelt (Durchschnitt aus Naturlehre, Geschichte und
-Geografie).
+Natur, Mensch, Gesellschaft (Durchschnitt aus
+"Natur und Technik" und "Räume, Zeiten, Gesellschaften").
 Massgebend ist das letzte vor der Aufnahmeprüfung ausgestellte Zeugnis. Bei Noten der kooperativen Sekundarstufe I aus Niveau-Fächern B
 wird je 1 Punkt in Abzug gebracht. Der Mittelwert wird auf zwei Dezimalen ausgerechnet. Diese Note wird dreifach gezählt.
 Teilpunktzahl max. 18
@@ -221,7 +221,7 @@ Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernäch
 1
 2
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 3
 
@@ -271,32 +271,31 @@ IV. Schlussbestimmungen
 
 Rechtsmittel
 
-1
 Entscheide, die auf Grund dieses Reglements gefällt werden, können nach den
 Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
+2
+Die Bewerber sind mit der Mitteilung über den Prüfungsausgang auf die Beschwerdemöglichkeit aufmerksam zu machen.
+1
 
 4
 
 624.411
-Die Bewerber sind mit der Mitteilung über den Prüfungsausgang auf die Beschwerdemöglichkeit aufmerksam zu machen.
-
-2
-
 § 19
 
 Inkraftsetzung
 
-Dieses Reglement tritt am 1. August 2002 25 in Kraft und findet erstmals Anwendung für die Eintritte im Schuljahr 2003/04. Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Dieses Reglement tritt am 1. August 200225 in Kraft und findet erstmals Anwendung für die Eintritte im Schuljahr 2003/04. Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-Übergangsbestimmung zur Änderung vom15. Juni 2016 26
+Übergangsbestimmung zur Änderung vom15. Juni 201626
 Die Änderung vom 15. Juni 2016 findet erstmals Anwendung für die Aufnahme
 der Schülerinnen und Schüler, die im Schuljahr 2017/2018 in eine Fachmittelschule eintreten wollen.
+
 1
 GS 20-249 mit Änderungen vom 22. Mai 2003 (Weisungen über Schülerbeurteilung, Promotion
 und Übertritte an der Volksschule; GS 20-409), vom 11. September 2009 (Änderung regierungsrätliche Weisungen, GS 22-75c), vom 14. November 2013 (GS 23-84), vom 12. Dezember 2013
-(ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 15. Juni 2016 (GS 24-75) und
-vom 1. Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und
-die gymnasialen Maturitätsschulen, GS 25-17a).
+(ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 15. Juni 2016 (GS 24-75), vom 1.
+Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und die
+gymnasialen Maturitätsschulen, GS 25-17a) und vom 27. September 2018 (GS 25-33).
 2
 Titel in der Fassung vom 11. September 2009.
 3
@@ -325,7 +324,7 @@ Neu eingefügt am 11. September 2009.
 14
 Fassung vom 12. Dezember 2013.
 15
-Fassung vom 15. Juni 2016.
+Bst. b in der Fassung vom 15. Juni 2016; Bst. a in der Fassung vom 27. September 2018.
 16
 Abs. 1 und 2 in der Fassung vom 15. Juni 2016.
 17
@@ -350,11 +349,11 @@ Abs. 1 in der Fassung vom 11. September 2009.
 Abl 2002 1286; Änderungen vom 22. Mai 2003 am 1. August 2003 (Abl 2003 975), vom 11.
 September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 14. November 2013 am 1. Januar
 2014 (Abl 2013 2741), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 15.
-Juni 2016 am 1. Januar 2017 (Abl 2016 1640) und vom 1. Dezember 2017 am 1. Januar 2018
-(Abl 2018 16) in Kraft getreten.
+Juni 2016 am 1. Januar 2017 (Abl 2016 1640), vom 1. Dezember 2017 am 1. Januar 2018 (Abl
+2018 16) und vom 27. September 2018 am 1. Januar 2019 (Abl 2018 2532) in Kraft getreten.
 26
 Neu eingefügt am 15. Juni 2016.
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 5
