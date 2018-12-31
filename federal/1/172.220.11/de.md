@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20171001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20171001-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. Oktober 2017)
+vom 20. Dezember 2000 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
@@ -46,6 +46,7 @@ ETH-Rat Arbeitgeber.
 und arbeitsrechtlichen Mindeststandards in Ausführungsbestimmungen. Er kann die
 Regelung von Einzelheiten den Leitungen der ETH und der Forschungsanstalten
 übertragen.
+3 …7
 
 AS 2001 912
 1
@@ -65,6 +66,9 @@ Fassung gemäss Ziff. II der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
 6
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4289).
+7
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1511).
 
 1
 
@@ -72,7 +76,6 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 
 Bundesrat und Bundesverwaltung
 
-3 …7
 4 Der
 
 ETH-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
@@ -110,7 +113,6 @@ nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit mögli
 
 Kassenkommission festgelegt.
 
-7
 8
 
 9
@@ -122,8 +124,6 @@ Kassenkommission festgelegt.
 
 2
 
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1511).
 Eingefügt durch Anhang Ziff. 2 der EHB-Verordnung vom 14. Sept. 2005
 (AS 2005 4607). Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das
 paritätische Organ des Vorsorgewerks Bund, in Kraft seit 1. Mai 2007 (AS 2007 2235).
@@ -207,6 +207,8 @@ die im Personalbereich geplanten und die tatsächlich eingetretenen Veränderung
 Eidgenössische Finanzdepartement (EFD) kann weitere personalpolitische
 Kenndaten verlangen.
 
+4 Bericht erstatten:
+
 14
 
 Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
@@ -217,8 +219,6 @@ Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
 172.220.11
 
 Bundesrat und Bundesverwaltung
-
-4 Bericht erstatten:
 
 a.15 die Schweizerischen Bundesbahnen (SBB) dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK);
 b.
@@ -255,6 +255,8 @@ ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht19 unters
 dem Obligationenrecht unterstehende Personal mit den Personalverbänden. Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in seinen
 Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting richtet
 sich nach Artikel 4.21
+3bis Die SBB können insbesondere das folgende Personal dem Obligationenrecht
+unterstellen:22
 
 15
 16
@@ -264,6 +266,7 @@ sich nach Artikel 4.21
 19
 20
 21
+22
 
 4
 
@@ -279,13 +282,12 @@ Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1511).
 Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
 Kraft seit 1. Dez. 2012 (AS 2012 6089).
+Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
 
 Rahmenverordnung BPG
 
 172.220.11
-
-3bis Die SBB können insbesondere das folgende Personal dem Obligationenrecht
-unterstellen:22
 
 a.
 
@@ -335,7 +337,12 @@ abis.28 die Assistentinnen und Assistenten der Militärakademie (MILAK) an der
 ETH Zürich; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
 b.
 
-22
+die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
+Projekten, die mit Drittmitteln finanziert werden;
+
+bbis.29 die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert
+werden;
+
 23
 24
 25
@@ -343,11 +350,8 @@ b.
 27
 28
 
-die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
-Projekten, die mit Drittmitteln finanziert werden;
+29
 
-Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
-Kraft seit 1. Dez. 2012 (AS 2012 6089).
 Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240). Fassung gemäss Ziff. I
 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
@@ -359,6 +363,7 @@ Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 20
 Eingefügt durch Art. 15 Abs. 2 der V vom 6. Sept. 2017 über die Militärakademie an der
 ETH Zürich und über die Ausbildung der Berufsoffiziere, in Kraft seit 1. Okt. 2017
 (AS 2017 4877).
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 
 5
 
@@ -366,8 +371,6 @@ ETH Zürich und über die Ausbildung der Berufsoffiziere, in Kraft seit 1. Okt. 
 
 Bundesrat und Bundesverwaltung
 
-bbis.29 die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert
-werden;
 c.30 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
 d.31 die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
 e.32 die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das
@@ -375,9 +378,8 @@ befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren
 verlängert werden;
 f.33 das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen
 im Ausland eingesetzt wird; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-g.34 das im Ausland eingesetzte Personal des Eidgenössischen Departements für
-auswärtige Angelegenheiten (EDA); das befristete Arbeitsverhältnis kann
-bis zu einer Maximaldauer von fünf Jahren verlängert werden.
+g.34 das übrige im Ausland eingesetzte Personal der Departemente und der Bundeskanzlei; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer
+von fünf Jahren verlängert werden.
 2 Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie
 
 erstatten über die Arbeitsverhältnisse nach Absatz 1 Bericht nach Artikel 4.
@@ -408,7 +410,6 @@ Ferien
 
 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts36.
 
-29
 30
 31
 32
@@ -419,13 +420,13 @@ Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obliga
 
 6
 
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 2819).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+Eingefügt durch Ziff. I der V vom 1. Mai 2013 (AS 2013 1511). Fassung gemäss Ziff. I
+der V vom 24. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4007).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 SR 220
 

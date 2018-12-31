@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20171001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20171001-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° ottobre 2017)
+del 20 dicembre 2000 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
@@ -398,9 +398,9 @@ f.33 al personale impiegato per la promozione civile della pace, il rafforzament
 dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere
 all’estero; il rapporto di lavoro di durata determinata può essere prorogato
 fino ad un massimo di dieci anni;
-g.34 al personale del Dipartimento federale degli affari esteri impiegato all’estero;
-il rapporto di lavoro di durata determinata può essere prorogato fino ad un
-massimo di cinque anni.
+g.34 al rimanente personale dei dipartimenti e della Cancelleria federale impiegato
+all’estero; il rapporto di lavoro di durata determinata può essere prorogato
+fino a un massimo di cinque anni.
 2 I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1.
 
 Essi rendono conto di detti rapporti di lavoro secondo l’articolo 4.
@@ -428,6 +428,29 @@ Vacanze
 (art. 17a LPers)
 
 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO36.
+
+31
+32
+33
+34
+35
+36
+
+6
+
+Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+Introdotta dal n. I dell’O del 1° mag. 2013 (RU 2013 1511). Nuovo testo giusta il n. I dell’O
+del 24 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4007).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1511).
+RS 220
+
+172.220.11
+
+O quadro LPers
+
 Art. 937
 
 Congedo parentale38
@@ -436,35 +459,6 @@ Congedo parentale38
 1 Alla nascita del figlio, l’impiegata beneficia di un congedo pagato o parzialmente
 
 pagato di:
-31
-32
-33
-34
-35
-36
-37
-
-38
-
-6
-
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1511).
-RS 220
-Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
-dell’indennità di maternità nella legislazione sul personale federale, in vigore dal
-1° lug. 2005 (RU 2005 2479).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1511).
-
-172.220.11
-
-O quadro LPers
-
 a.
 
 almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo
@@ -515,19 +509,21 @@ sedicesimo anno d’età e segue una formazione.
 4 Il diritto alle prestazioni integrative cessa con l’estinzione del diritto all’assegno
 
 familiare.
-Art. 11
 
-Entrata in vigore
-(art. 42 LPers)
+37
 
-La presente ordinanza entra in vigore il 1° gennaio 2001.
-
+38
 39
 40
 41
 42
 43
 
+Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
+dell’indennità di maternità nella legislazione sul personale federale, in vigore dal
+1° lug. 2005 (RU 2005 2479).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1511).
 RS 834.1
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
@@ -538,7 +534,13 @@ RS 836.2
 7
 
 172.220.11
-
-8
+Art. 11
 
 Consiglio federale e Amministrazione federale
+
+Entrata in vigore
+(art. 42 LPers)
+
+La presente ordinanza entra in vigore il 1° gennaio 2001.
+
+8
