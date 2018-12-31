@@ -3,550 +3,229 @@ jurisdiction: "BE"
 number: "916.141.111.1"
 title: "Direktionsverordnung über den Rebbau"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/130563/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/253748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23197"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance de Direction sur la viticulture (ODVit)
 
-916.141.111.1
-
-Ordonnance de Direction
-sur la viticulture (ODVit)
-du 29.05.1996 (état au 01.03.2014)
+du 29.05.1996 (état au 01.01.2019)
 
 La Direction de l'économie publique,
-vu les articles 20 et 24, 2e alinéa de la loi du 13 septembre 1995 sur la
-viticulture (LVit)1) ainsi que l'article 8 de l'ordonnance du 29 mai 1996 sur la
-viticulture (OVit)2),
+
+vu les articles 20 et 24, 2<sup>e</sup> alinéa de la loi du 13 septembre 1995 sur la viticulture (LVit)[^1] ainsi que l'article 8 de l'ordonnance du 29 mai 1996 sur la viticulture (OVit)[^2],
+
 arrête:
 
-1 Inventaire des surfaces
-Art. 1 *
-Cadastre viticole *
-1
-Le Service de la viticulture tient le cadastre viticole au sens de l'ordonnance
-fédérale du 14 novembre 2007 sur la viticulture et l'importation de vin
-(ordonnance sur le vin)3). *
-2
+# 1 Inventaire des surfaces
 
-Le cadastre viticole mentionne
+###### Art. 1 \* Cadastre viticole \*
 
-a
-b*
-c
-d*
-e*
-f
-g
-h
-i*
-j*
-k*
+<sup>1</sup> Le Service de la viticulture tient le cadastre viticole au sens de l'ordonnance fédérale du 14 novembre 2007 sur la viticulture et l'importation de vin (ordonnance sur le vin)[^3]. \*
 
-1)
+<sup>2</sup> Le cadastre viticole mentionne
 
-le nom de l'exploitant ou de l'exploitante;
-…
-la commune dans laquelle la parcelle est située;
-la référence GeoID de l’unité d’exploitation;
-le lieudit;
-la surface viticole en m²;
-la ou les variétés de cépages, y compris la surface d'encépagement
-occupée par chaque variété;
-les appellations autorisées pour la désignation du vin issu de la surface
-viticole en question;
-la surface viticole destinée à la production de raisins de table;
-…
-les terrains en pente ou en terrasse conformément aux catégories
-définies dans la législation sur les paiements directs.
+- a le nom de l'exploitant ou de l'exploitante;
+- b \*…
+- c la commune dans laquelle la parcelle est située;
+- d \* la référence GeoID de l’unité d’exploitation;
+- e \* le lieudit;
+- f la surface viticole en m²;
+- g la ou les variétés de cépages, y compris la surface d'encépagement occupée par chaque variété;
+- h les appellations autorisées pour la désignation du vin issu de la surface viticole en question;
+- i \* la surface viticole destinée à la production de raisins de table;
+- j \*…
+- k \* les terrains en pente ou en terrasse conformément aux catégories définies dans la législation sur les paiements directs.
 
-RSB 916.141.1
-RSB 916.141.111
-3)
-RS 916.140
-* Tableaux des modifications à la fin du document
-96-48
-2)
+<sup>3</sup> Ne sont pas consignées dans le cadastre viticole les surfaces viticoles d'une étendue de 400 m² au plus et dont les produits sont exclusivement destinés aux besoins privés de l'exploitant ou de l'exploitante.
 
-916.141.111.1
+###### Art. 2 \* Passeport viticole \*
 
-2
+<sup>1</sup> Le passeport viticole sert de support au contrôle des vendanges.
 
-3
+<sup>2</sup> Aucun passeport n'est établi pour les surfaces viticoles d’une étendue de 400 m² au plus destinées exclusivement aux besoins privés de l’exploitant ou de l’exploitante. \*
 
-Ne sont pas consignées dans le cadastre viticole les surfaces viticoles d'une
-étendue de 400 m² au plus et dont les produits sont exclusivement destinés
-aux besoins privés de l'exploitant ou de l'exploitante.
-Art. 2 *
-Passeport viticole et déclaration obligatoire *
-1
-Le passeport viticole sert de support au contrôle des vendanges.
-2
+<sup>3</sup> Pour chaque exploitant ou exploitante, le passeport viticole mentionne la quantité maximale à respecter par commune, cépage et référence GeoID d'une unité d'exploitation pour la classe de vin indiquée dans le système de données agricoles GELAN. \*
 
-Il est établi par le Service de la viticulture en fonction des surfaces exploitées,
-des cépages qui y sont cultivés ainsi que de la teneur minimale en sucre et des
-quantités maximales définies. Un passeport n’est en revanche pas établi pour
-les surfaces viticoles d’une étendue de 400 m2 au plus, destinées aux besoins
-privés de l’exploitant ou de l’exploitante reconnus par la loi.
-3
+<sup>4</sup> … \*
 
-Les exploitants et exploitantes sont tenus d’actualiser annuellement, dans le
-cadre du recensement des données agricoles, les indications prévues dans
-l’article 1, alinéa 2 conformément aux réalités de l’exploitation.
-4
+###### Art. 2a \* Attestation de contrôle
 
-Les fédérations de vignerons communiquent au Service de la viticulture avant
-la mi-juin la teneur minimale en sucre exprimée en degrés Brix et les quantités
-maximales par mètres carrés à respecter pour la production de vins AOC.
+<sup>1</sup> L'attestation de contrôle contient les mêmes indications que le passeport viticole. L'exploitant ou l'exploitante doit y ajouter la date de la récolte.
 
-2 Contrôle
-Art. 3
-Mesure de la teneur en sucre *
-1
-Toute personne qui traite du raisin est tenue de mesurer sa teneur en sucre.
-2
+###### Art. 2b \* Obligations
 
-Un apport de vendange non mesuré ou le moût qui en est extrait ne peut être
-mélangé avec un apport de vendange déjà mesuré ou le moût qui en a été
-extrait.
-3
+<sup>1</sup> Le passeport viticole et l'attestation de contrôle, mis à la disposition des exploitants et exploitantes par le canton via le système de données agricoles GELAN, servent de documents officiels d'accompagnement du raisin dans l'entreprise d'encavage.
 
-La mesure est effectuée au moyen du réfractomètre.
+<sup>2</sup> Les exploitants et exploitantes sont tenus d’actualiser annuellement, dans le cadre du recensement des données agricoles, les indications prescrites à l’article 1, alinéa 2 conformément aux réalités de l’exploitation.
 
-4
+<sup>3</sup> Les fédérations de vignerons communiquent au Service de la viticulture pour la fin du mois de mars la teneur minimale en sucre exprimée en degrés Brix ou Oechsle et les quantités maximales par mètre carré à respecter pour la production de vins AOC.
 
-La personne tenue de procéder à la mesure est responsable de son
-exactitude.
-5
+# 2 Contrôle
 
-Les contrôleurs et contrôleuses désignés par le Service de la viticulture
-procèdent à des contrôles par sondage en fonction des risques. Ils effectuent
-pour ce faire des mesures au moyen d’un réfractomètre numérique. *
-Art. 4 *
-Mode de calcul
-1
-La teneur minimale en sucre est établie sur la base de la valeur mesurée par
-apport de vendange transformé.
-Art. 5 *
+###### Art. 3 Mesure de la teneur en sucre \*
 
-…
+<sup>1</sup> Toute personne qui traite du raisin est tenue de mesurer sa teneur en sucre en degrés Brix ou Oechsle. \*
 
-3
+<sup>2</sup> Un apport de vendange non mesuré ou le moût qui en est extrait ne peut être mélangé avec un apport de vendange déjà mesuré ou le moût qui en a été extrait.
 
-916.141.111.1
+<sup>3</sup> La mesure est effectuée au moyen du réfractomètre.
 
-Art. 6 *
+<sup>4</sup> La personne tenue de procéder à la mesure est responsable de son exactitude.
 
-…
+<sup>5</sup> Les contrôleurs et contrôleuses désignés par le Service de la viticulture procèdent à des contrôles par sondage en fonction des risques. Ils effectuent pour ce faire des mesures au moyen d’un réfractomètre numérique. \*
 
-Art. 7 *
+###### Art. 4 \* Mode de calcul
 
-…
+<sup>1</sup> La teneur minimale en sucre est établie sur la base de la valeur mesurée par apport de vendange transformé.
 
-Art. 8
-Pesée du raisin
-1
-Le poids du raisin doit être calculé en principe au moyen d'une balance.
-2
+###### Art. 5–7 \*…
 
-A défaut de balance, le poids est calculé sur la base des valeurs moyennes
-généralement admises.
-3
+###### Art. 8 Pesée du raisin
 
-Les producteurs et productrices sont tenus, dans ce cas, de remplir les
-récipients de manière à éviter autant que possible des écarts entre le poids
-calculé selon le 2e alinéa et le poids effectif.
-4
+<sup>1</sup> Le poids du raisin est calculé en kilogrammes au moyen d'une balance. \*
 
-L'organe du contrôle officiel est habilité à ordonner une pesée s'il existe des
-motifs de présumer que le principe énoncé au 3e alinéa n'a pas été observé.
-Art. 9
-Attestation de contrôle *
-1
-Les données prévues par la loi doivent être inscrites dans l’attestation de
-contrôle officielle. *
-2
+<sup>2–4</sup> … \*
 
-L’attestation de contrôle dûment remplie doit être datée et signée par les
-producteurs et productrices. *
-3
+###### Art. 9 Saisie des quantités de raisin encavé \*
 
-…*
+<sup>1</sup> Les entreprises d'encavage indiquent la quantité de raisin récolté et la teneur en sucre dans l'attestation de contrôle qu'elles remettent ensuite dûment signée au fournisseur ou à la fournisseuse du raisin. \*
 
-4
+<sup>2</sup> Elles se basent sur les données de cette attestation de contrôle pour saisir dans le système de données agricoles GELAN leurs propres apports de vendange et tous les apports achetés. Cette procédure vaut aussi pour les entreprises extracantonales encavant du raisin bernois. \*
 
-L’attestation de contrôle doit avoir été remise au Service de la viticulture le 31
-octobre au plus tard, sauf avis contraire. *
-Art. 10
-Obligation de coopérer
-1
-Les producteurs et productrices sont tenus de prêter leur concours aux
-organes du contrôle officiel dans l'exercice de leur activité.
+<sup>3</sup> … \*
 
-3 Organisations professionnelles
-Art. 11 *
-1
-L’exercice des droits et obligations légaux des organisations professionnelles
-incombe, pour la région de production du lac de Bienne, à la Fédération des
-vignerons du lac de Bienne et, pour celles du lac de Thoune et du reste du
-territoire cantonal, à la Fédération des vignerons du lac de Thoune-Berne.
+<sup>4</sup> Les entreprises d'encavage saisissent les données prescrites à l'alinéa 2 le 31 octobre au plus tard, sauf autre indication du Service de la viticulture. Les apports de vendange non saisis dans ce délai ne seront pas pris en compte pour le contrôle des vendanges. \*
 
-916.141.111.1
+###### Art. 9a \* Fiche de cave
 
-4
+<sup>1</sup> A l'échéance du délai prescrit à l'article 9, alinéa 4, le Service de la viticulture remet une fiche de cave à toutes les entreprises d'encavage de raisin bernois.
 
-4 Entrée en vigueur
-Art. 12
-1
-La présente ordonnance de Direction entre en vigueur 1) à la même date que
-la loi sur la viticulture.
+<sup>2</sup> Cette fiche contient toutes les données permettant à la Fondation « Contrôle suisse du commerce des vins » de procéder à des contrôles. Elle mentionne notamment le numéro d'identification des entreprises (IDE) ou celui d’identification du registre des entreprises et des exploitations (REE) de l'entreprise d'encavage.
 
-Berne, le 29 mai 1996
+###### Art. 10 Obligation de coopérer
 
-1)
+<sup>1</sup> Les producteurs et productrices sont tenus de prêter leur concours aux organes du contrôle officiel dans l'exercice de leur activité.
 
-1. 8. 1996
+# 3 Organisations professionnelles
 
-La directrice de l'économie publique: Zölch
+###### Art. 11 \*
 
-5
+<sup>1</sup> L’exercice des droits et obligations légaux des organisations professionnelles incombe, pour la région de production du lac de Bienne, à la Fédération des vignerons du lac de Bienne et, pour celles du lac de Thoune et du reste du territoire cantonal, à la Fédération des vignerons du lac de Thoune-Berne.
 
-916.141.111.1
+# 4 Entrée en vigueur
+
+###### Art. 12
+
+<sup>1</sup> La présente ordonnance de Direction entre en vigueur[^4] à la même date que la loi sur la viticulture.
+
+Berne, le 29 mai 1996 La directrice de l'économie publique: Zölch
 
 Tableau des modifications par date de décision
-Décision
-29.05.1996
-27.01.1999
-27.01.1999
-27.01.1999
-27.01.1999
-27.01.1999
-28.01.2008
-28.01.2008
-28.01.2008
-28.01.2008
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-16.01.2014
 
-Entrée en
-vigueur
-01.08.1996
-01.04.1999
-01.04.1999
-01.04.1999
-01.04.1999
-01.04.1999
-01.04.2008
-01.04.2008
-01.04.2008
-01.04.2008
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 1
-Art. 1
-Art. 2
-Art. 9 al. 2
-Art. 9 al. 4
-Art. 1 al. 1
-Art. 9 al. 2
-Art. 9 al. 4
-Art. 11
-Art. 1 al. 2, b
-Art. 1 al. 2, d
-Art. 1 al. 2, e
-Art. 1 al. 2, i
-Art. 1 al. 2, j
-Art. 1 al. 2, k
-Art. 2
-Art. 3
-Art. 3 al. 5
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 9 al. 4
-Art. 11
-Art. 2
-
-première version
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-
-96-48
-99-23
-99-23
-99-23
-99-23
-99-23
-08-19
-08-19
-08-19
-08-19
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-
-916.141.111.1
-
-6
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 29.05.1996 |  | 01.08.1996 |  | Texte législatif |  | première version |  | 96-48 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 1 |  | modifié |  | 99-23 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 1 |  | titre modifié |  | 99-23 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 2 |  | titre modifié |  | 99-23 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 9 al. 2 |  | modifié |  | 99-23 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 9 al. 4 |  | modifié |  | 99-23 |  |
+| 28.01.2008 |  | 01.04.2008 |  | Art. 1 al. 1 |  | modifié |  | 08-19 |  |
+| 28.01.2008 |  | 01.04.2008 |  | Art. 9 al. 2 |  | modifié |  | 08-19 |  |
+| 28.01.2008 |  | 01.04.2008 |  | Art. 9 al. 4 |  | modifié |  | 08-19 |  |
+| 28.01.2008 |  | 01.04.2008 |  | Art. 11 |  | modifié |  | 08-19 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 1 al. 2, b |  | abrogé |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 1 al. 2, d |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 1 al. 2, e |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 1 al. 2, i |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 1 al. 2, j |  | abrogé |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 1 al. 2, k |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 2 |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 3 |  | titre modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 3 al. 5 |  | introduit |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 4 |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 5 |  | abrogé |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 6 |  | abrogé |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 7 |  | abrogé |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 9 |  | titre modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 9 al. 1 |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 9 al. 2 |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 9 al. 3 |  | abrogé |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 9 al. 4 |  | modifié |  | 14-20 |  |
+| 13.01.2014 |  | 01.03.2014 |  | Art. 11 |  | modifié |  | 14-20 |  |
+| 16.01.2014 |  | 01.03.2014 |  | Art. 2 |  | titre modifié |  | 14-20 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 2 |  | titre modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 2 al. 2 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 2 al. 3 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 2 al. 4 |  | abrogé |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 2a |  | introduit |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 2b |  | introduit |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 3 al. 1 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 8 al. 1 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 8 al. 2 |  | abrogé |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 8 al. 3 |  | abrogé |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 8 al. 4 |  | abrogé |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 9 |  | titre modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 9 al. 1 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 9 al. 2 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 9 al. 4 |  | modifié |  | 18-092 |  |
+| 05.11.2018 |  | 01.01.2019 |  | Art. 9a |  | introduit |  | 18-092 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 29.05.1996 |  | 01.08.1996 |  | première version |  | 96-48 |  |
+| Art. 1 |  | 27.01.1999 |  | 01.04.1999 |  | modifié |  | 99-23 |  |
+| Art. 1 |  | 27.01.1999 |  | 01.04.1999 |  | titre modifié |  | 99-23 |  |
+| Art. 1 al. 1 |  | 28.01.2008 |  | 01.04.2008 |  | modifié |  | 08-19 |  |
+| Art. 1 al. 2, b |  | 13.01.2014 |  | 01.03.2014 |  | abrogé |  | 14-20 |  |
+| Art. 1 al. 2, d |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 1 al. 2, e |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 1 al. 2, i |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 1 al. 2, j |  | 13.01.2014 |  | 01.03.2014 |  | abrogé |  | 14-20 |  |
+| Art. 1 al. 2, k |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 2 |  | 27.01.1999 |  | 01.04.1999 |  | titre modifié |  | 99-23 |  |
+| Art. 2 |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 2 |  | 16.01.2014 |  | 01.03.2014 |  | titre modifié |  | 14-20 |  |
+| Art. 2 |  | 05.11.2018 |  | 01.01.2019 |  | titre modifié |  | 18-092 |  |
+| Art. 2 al. 2 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 2 al. 3 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 2 al. 4 |  | 05.11.2018 |  | 01.01.2019 |  | abrogé |  | 18-092 |  |
+| Art. 2a |  | 05.11.2018 |  | 01.01.2019 |  | introduit |  | 18-092 |  |
+| Art. 2b |  | 05.11.2018 |  | 01.01.2019 |  | introduit |  | 18-092 |  |
+| Art. 3 |  | 13.01.2014 |  | 01.03.2014 |  | titre modifié |  | 14-20 |  |
+| Art. 3 al. 1 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 3 al. 5 |  | 13.01.2014 |  | 01.03.2014 |  | introduit |  | 14-20 |  |
+| Art. 4 |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 5 |  | 13.01.2014 |  | 01.03.2014 |  | abrogé |  | 14-20 |  |
+| Art. 6 |  | 13.01.2014 |  | 01.03.2014 |  | abrogé |  | 14-20 |  |
+| Art. 7 |  | 13.01.2014 |  | 01.03.2014 |  | abrogé |  | 14-20 |  |
+| Art. 8 al. 1 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 8 al. 2 |  | 05.11.2018 |  | 01.01.2019 |  | abrogé |  | 18-092 |  |
+| Art. 8 al. 3 |  | 05.11.2018 |  | 01.01.2019 |  | abrogé |  | 18-092 |  |
+| Art. 8 al. 4 |  | 05.11.2018 |  | 01.01.2019 |  | abrogé |  | 18-092 |  |
+| Art. 9 |  | 13.01.2014 |  | 01.03.2014 |  | titre modifié |  | 14-20 |  |
+| Art. 9 |  | 05.11.2018 |  | 01.01.2019 |  | titre modifié |  | 18-092 |  |
+| Art. 9 al. 1 |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 9 al. 1 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 9 al. 2 |  | 27.01.1999 |  | 01.04.1999 |  | modifié |  | 99-23 |  |
+| Art. 9 al. 2 |  | 28.01.2008 |  | 01.04.2008 |  | modifié |  | 08-19 |  |
+| Art. 9 al. 2 |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 9 al. 2 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 9 al. 3 |  | 13.01.2014 |  | 01.03.2014 |  | abrogé |  | 14-20 |  |
+| Art. 9 al. 4 |  | 27.01.1999 |  | 01.04.1999 |  | modifié |  | 99-23 |  |
+| Art. 9 al. 4 |  | 28.01.2008 |  | 01.04.2008 |  | modifié |  | 08-19 |  |
+| Art. 9 al. 4 |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
+| Art. 9 al. 4 |  | 05.11.2018 |  | 01.01.2019 |  | modifié |  | 18-092 |  |
+| Art. 9a |  | 05.11.2018 |  | 01.01.2019 |  | introduit |  | 18-092 |  |
+| Art. 11 |  | 28.01.2008 |  | 01.04.2008 |  | modifié |  | 08-19 |  |
+| Art. 11 |  | 13.01.2014 |  | 01.03.2014 |  | modifié |  | 14-20 |  |
 
-Texte législatif
-Art. 1
-Art. 1
-Art. 1 al. 1
-Art. 1 al. 2, b
-Art. 1 al. 2, d
-Art. 1 al. 2, e
-Art. 1 al. 2, i
-Art. 1 al. 2, j
-Art. 1 al. 2, k
-Art. 2
-Art. 2
-Art. 2
-Art. 3
-Art. 3 al. 5
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 9 al. 4
-Art. 9 al. 4
-Art. 9 al. 4
-Art. 11
-Art. 11
-
-29.05.1996
-27.01.1999
-27.01.1999
-28.01.2008
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-27.01.1999
-13.01.2014
-16.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-13.01.2014
-27.01.1999
-28.01.2008
-13.01.2014
-13.01.2014
-27.01.1999
-28.01.2008
-13.01.2014
-28.01.2008
-13.01.2014
-
-Entrée en
-vigueur
-01.08.1996
-01.04.1999
-01.04.1999
-01.04.2008
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.04.1999
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.04.1999
-01.04.2008
-01.03.2014
-01.03.2014
-01.04.1999
-01.04.2008
-01.03.2014
-01.04.2008
-01.03.2014
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-modifié
-titre modifié
-titre modifié
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-
-96-48
-99-23
-99-23
-08-19
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-99-23
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-14-20
-99-23
-08-19
-14-20
-14-20
-99-23
-08-19
-14-20
-08-19
-14-20
+[^1]: RSB 916.141.1
+[^2]: RSB 916.141.111
+[^3]: RS 916.140
+[^4]: 1. 8. 1996
