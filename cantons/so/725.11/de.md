@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "725.11"
 title: "Strassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/725.11/versions/3468/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/725.11/versions/4814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Strassengesetz
 
-Vom 24.09.2000 (Stand 01.01.2008)
+Vom 24.09.2000 (Stand 01.01.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -194,13 +194,13 @@ beschliesst:
 
 ###### § 23 Beiträge der Gemeinden
 
-<sup>1</sup> Die Gemeinden beteiligen sich an den Kosten für Planung, Projektierung und Bau von Kantonsstrassen und Radwegen, die auf ihrem Gemeindegebiet liegen, mit einem Beitrag von 5-50%. Das Gleiche gilt für die Kosten bei Schallschutzmassnahmen an bestehenden Gebäuden.
+<sup>1</sup> Die Gemeinden beteiligen sich an den Kosten für Planung, Projektierung und Bau von Kantonsstrassen und Radwegen auf ihrem Gemeindegebiet mit einem Beitrag von 5-50%, sofern mit dem Projekt Verkehrsbeziehungen neu geschaffen oder wesentlich verändert werden.\*
 
 <sup>2</sup> Die Höhe des Beitrags richtet sich nach einem durch Verordnung des Regierungsrates festgesetzten Schlüssel, der die Funktion der Strasse, das Interesse der Gemeinde und deren Einwohnerzahl berücksichtigt.
 
 <sup>3</sup> Bei ausserordentlich hohen Kosten für Kunstbauten wie Hangsicherungen, Brücken, Unterführungen u.a. kann der Regierungsrat den Beitragssatz der Gemeinde für diese Aufwendungen maximal auf die Hälfte reduzieren.
 
-<sup>4</sup> Verlangt die Gemeinde ausserordentliche bauliche oder gestalterische Massnahmen, welche über die Anforderungen von § 7 Absatz 2 des Gesetzes hinausgehen und welche vorab in ihrem Interesse liegen, so kann der Regierungsrat den Beitragssatz angemessen erhöhen.
+<sup>4</sup> …\*
 
 <sup>5</sup> Der Regierungsrat kann ausnahmsweise auch dann eine vom Schlüssel nach Absatz 2 abweichende Kostenbeteiligung festsetzen, wenn ein Sonderbauwerk auf dem Gebiet mehrerer Gemeinden liegt und die Anwendung des Schlüssels zu offensichtlich stossenden Ergebnissen führt.
 
@@ -309,6 +309,8 @@ GS 95, 258
 | 28.08.2007 | 01.01.2008 | § 3 Abs. 2 | aufgehoben | - |
 | 29.08.2007 | 01.01.2008 | § 2 Abs. 2 | geändert | - |
 | 29.08.2007 | 01.01.2008 | § 2<sup>bis</sup> | eingefügt | - |
+| 12.12.2018 | 01.01.2019 | § 23 Abs. 1 | geändert | GS 2018, 33 |
+| 12.12.2018 | 01.01.2019 | § 23 Abs. 4 | aufgehoben | GS 2018, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -318,6 +320,8 @@ GS 95, 258
 | § 2 Abs. 2 | 29.08.2007 | 01.01.2008 | geändert | - |
 | § 2<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
 | § 3 Abs. 2 | 28.08.2007 | 01.01.2008 | aufgehoben | - |
+| § 23 Abs. 1 | 12.12.2018 | 01.01.2019 | geändert | GS 2018, 33 |
+| § 23 Abs. 4 | 12.12.2018 | 01.01.2019 | aufgehoben | GS 2018, 33 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 711.1.
