@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2015-03-11"
-source: "https://www.lexfind.ch/tolv/133125/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/133127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ eine professionelle künstlerische Nutzung bestimmt ist.
 – Im Stammhaus treten regelmässig ein eigenes professionelles
 Ensemble oder international anerkannte ausländische Ensembles
 auf.
-1. 7. 15 - 89
+1. 1. 19 - 103
 
 1
 
@@ -131,7 +131,7 @@ die Kultureinrichtung der vorangegangenen zehn Jahre. Die Abschreibung und Verzi
 jeweils ab einer neuen Abgeltungsperiode anzurechnen.
 6 Die Standortkantone haben über die anzurechnenden Investitionen und ihre Abschreibung anhand einer Anlagebuchhaltung Aufschluss
 zu geben.
-1. 7. 15 - 89
+1. 1. 19 - 103
 
 3
 
@@ -214,7 +214,7 @@ Kultur- und Kongresszentrum Luzern (KKL)
 Luzerner Theater
 Luzerner Sinfonieorchester
 
-1. 7. 15 - 89
+1. 1. 19 - 103
 
 5
 
@@ -230,12 +230,13 @@ Zug hat der Kanton Zug nur für 60% der vorgesehenen 80% (= 100%)
 des kulturellen Angebotes des KKL mit überregionaler Ausstrahlung
 Abgeltungen zu leisten.
 
-Anhang 34
+Anhang 37
 Zusatzprotokoll der Kantone Zürich und Aargau
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
 1 Aufgrund des vielfältigen Kulturangebots des Kantons Aargau,
-das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Aargauer Abgeltung um 12%.
-2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
+das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Aargauer
+Abgeltung um 16%.
+2 Nach Abschluss der 5. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
 Reduktion neu verhandelt.
 
 6
@@ -260,7 +261,7 @@ Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutz
 2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
 Reduktion neu verhandelt.
 
-1. 7. 15 - 89
+1. 1. 19 - 103
 
 7
 
@@ -286,6 +287,7 @@ ABl 2004, 595.
 4 Fassung gemäss RRB vom 11. März 2015 (OS 70, 102).
 5 Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
 6 Fassung gemäss RRB vom 11. März 2015 (OS 70, 104).
+7 Fassung gemäss RRB vom 26. September 2018 (OS 73, 582).
 2
 
 8
