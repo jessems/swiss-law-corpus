@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/80348/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/80350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 811.11
 
 Steuerverordnung
-vom 20. Oktober 1998 (Stand 1. Januar 2016)
+vom 20. Oktober 1998 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,36 +26,29 @@ Art. 1
 
 (1.)
 
-Kirchgemeinden und Konfessionsteile (Art. 3 StG)
-a) Grundsatz
+Als öffentlich-rechtliche Körperschaft anerkannte Religionsgemeinschaften (Art. 3 StG)
+a) Grundsatz*
 
 Die natürlichen Personen entrichten die Einkommens- und Vermögenssteuern
-der Kirchgemeinde ihrer Konfession.
+gemäss ihrer Religionszugehörigkeit der entsprechenden Kirchgemeinde oder der
+Jüdischen Gemeinde.*
 1
 
-Bei Austritt aus der Kirche erlischt die Steuerpflicht mit der rechtsgültig abgegebenen Austrittserklärung.
+Bei Austritt aus der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaft erlischt die Steuerpflicht mit der rechtsgültig abgegebenen Austrittserklärung.*
 2
 
 Art. 2
 
 b) Bei gemischter Ehe
 
-Die Einkommens- und Vermögenssteuern werden bei gemischter Ehe je zur
-Hälfte den Kirchgemeinden entrichtet, denen die Ehegatten angehören.
+Die Einkommens- und Vermögenssteuern werden bei gemischter Ehe gemäss
+Religionszugehörigkeit der Ehegatten je zur Hälfte den entsprechenden Kirchgemeinden oder der Jüdischen Gemeinde entrichtet.*
 1
 
 Jeder Ehegatte kann verlangen, dass die Einkommens- und Vermögenssteuern
-nach dem Verhältnis der Kirchenzugehörigkeit aller Familienglieder erhoben werden.
+nach dem Verhältnis der Religionszugehörigkeit aller Familienglieder erhoben
+werden.*
 2
-
-Art. 3*
-
-Ausscheidung der Gemeindeanteile (Art. 8 StG)
-a) Ausscheidungsregeln
-
-Eine Ausscheidung der Gemeindeanteile am Zuschlag zu den Gewinn- und Kapitalsteuern sowie zu den Grundstückgewinnsteuern erfolgt für die politischen
-Gemeinden, zu denen eine steuerrechtliche Zugehörigkeit besteht.
-1
 
 1
 2
@@ -66,6 +59,15 @@ Abgekürzt StV. nGS 33–117; nGS 36–92; nGS 42–24. In Vollzug ab 1. Januar 
 nGS 33–117
 
 811.11
+Art. 3*
+
+Ausscheidung der Gemeindeanteile (Art. 8 StG)
+a) Ausscheidungsregeln
+
+Eine Ausscheidung der Gemeindeanteile am Zuschlag zu den Gewinn- und Kapitalsteuern sowie zu den Grundstückgewinnsteuern erfolgt für die politischen
+Gemeinden, zu denen eine steuerrechtliche Zugehörigkeit besteht.
+1
+
 Die Ausscheidung richtet sich nach den Grundsätzen der Bundesgesetzgebung
 über die Steuerharmonisierung und der bundesgerichtlichen Rechtsprechung zum
 Doppelbesteuerungsverbot, soweit diese Verordnung nichts anderes bestimmt.
@@ -81,8 +83,7 @@ Art. 4*
 b) Anteil des katholischen Konfessionsteils an den Gemeindeanteilen
 der politischen Gemeinde St.Gallen
 
-Angemessene Anteile des katholischen Konfessionsteils an den Gemeindeanteilen
-der politischen Gemeinde St.Gallen nach Art. 8 Abs. 2 des Steuergesetzes sind:
+Angemessene Anteile des katholischen Konfessionsteils an den Gemeindeanteilen der politischen Gemeinde St.Gallen nach Art. 8 Abs. 2 des Steuergesetzes sind:
 a) 14 Prozent für die Führung einer Sekundarschule;
 b) 7 Prozent für die Führung einer Realschule.
 1
@@ -94,7 +95,8 @@ Art. 5
 
 c) Anteile thurgauischer Schulgemeinden
 
-Die Schulgemeindeanteile der thurgauischen Schulgemeinden nach der Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons Thurgau vom 1. September 19874 betragen die Hälfte der Gemeindeanteile nach
+Die Schulgemeindeanteile der thurgauischen Schulgemeinden nach der Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons
+Thurgau vom 1. September 19874 betragen die Hälfte der Gemeindeanteile nach
 Art. 8 Abs. 1 und 2 des Steuergesetzes.
 1
 
@@ -129,8 +131,7 @@ Art. 7
 Wirtschaftliche Zugehörigkeit (Art. 14 Abs. 3 StG)
 
 Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten,
-Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere Stätten
-der Ausbeutung von Bodenschätzen sowie Bau- oder Montagestellen von wenigstens 12 Monaten Dauer.
+Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen sowie Bau- oder Montagestellen von wenigstens 12 Monaten Dauer.
 1
 
 Art. 8
@@ -161,11 +162,11 @@ Art. 10
 Steuerbares Einkommen
 a) Bewertung der Naturalbezüge (Art. 29 Abs. 2 StG)
 
-Die Naturalbezüge der Unselbständigerwerbenden werden zum Marktwert bemessen. Sie werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Die Naturalbezüge der Unselbständigerwerbenden werden zum Marktwert bemessen. Sie werden in der Regel nach den für die eidgenössische Alters- und Hin terlassenenversicherung geltenden Ansätzen bewertet.
 1
 
-Die Entnahmen von Waren und Dienstleistungen aus der eigenen Unternehmung
-für den Steuerpflichtigen, die von ihm unterhaltenen Personen und die Arbeitnehmer werden zu den Selbstkosten angerechnet.
+Die Entnahmen von Waren und Dienstleistungen aus der eigenen Unternehmung für den Steuerpflichtigen, die von ihm unterhaltenen Personen und die
+Arbeitnehmer werden zu den Selbstkosten angerechnet.
 2
 
 5
@@ -183,7 +184,7 @@ Art. 11
 b) Einkünfte aus selbständiger Erwerbstätigkeit
 1. Kapitalgewinne (Art. 31 Abs. 2 StG)
 
-Bei kaufmännischer Buchführung7 gilt als Kapitalgewinn der den Einkommenssteuerwert übersteigende Erlös.
+Bei kaufmännischer Buchführung 7 gilt als Kapitalgewinn der den Einkommenssteuerwert übersteigende Erlös.
 1
 
 Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn nach
@@ -237,10 +238,11 @@ d) Mietwert von selbst genutzten Grundstücken (Art. 34 Abs. 2, 3 und
 4 StG)*
 
 Der Mietwert nach Art. 34 Abs. 1 Bst. b des Steuergesetzes vom 9. April 1998
-wird im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 20008 ermittelt. Er wird ohne Neubeurteilung der Schätzung im Sinn des Gesetzes über die Durchführung der Grundstückschätzung vom
-9. November 20009 an die Entwicklung der Marktpreise angepasst, wenn sich diese
-im Vergleich zum Stand im Zeitpunkt der letzten Mietwertermittlung um mehr als
-10 Prozent verändert haben.
+wird im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 20008 ermittelt. Er wird ohne Neubeurteilung der
+Schätzung im Sinn des Gesetzes über die Durchführung der Grundstückschätzung
+vom 9. November 20009 an die Entwicklung der Marktpreise angepasst, wenn sich
+diese im Vergleich zum Stand im Zeitpunkt der letzten Mietwertermittlung um
+mehr als 10 Prozent verändert haben.
 1
 
 Der Mietwert nach Art. 34 Abs. 3 des Steuergesetzes wird reduziert, wenn:*
@@ -254,7 +256,8 @@ Sind die Voraussetzungen nach Abs. 2 dieser Bestimmung erfüllt, wird der Mietwe
 
 Art. 15
 
-e) Unterhaltsbeiträge bei Scheidung oder Trennung (Art. 36 Bst. f StG)
+e) Unterhaltsbeiträge bei Scheidung oder Trennung (Art. 36 Bst. f
+StG)
 
 Als Unterhaltsbeiträge, die ein Ehegatte bei geschiedener oder getrennter Ehe an
 den Unterhalt des andern ausrichtet, gelten ausschliesslich die laufenden Beiträge.
@@ -290,7 +293,6 @@ oder dessen Benützung nicht zumutbar ist.
 9
 
 …*
-
 sGS 814.1.
 sGS 814.1.
 
@@ -304,14 +306,6 @@ Die Kosten des privaten Fahrzeugs nach Abs. 1bis Bst. b dieser Bestimmung werden
 
 …*
 
-10
-
-6
-
-Vgl. Anhang zur V über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
-bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
-
-811.11
 Art. 19
 
 b) Mehrkosten für Verpflegung (Art. 39 Abs. 1 Bst. b StG)
@@ -324,12 +318,12 @@ Hause einnehmen kann;
 b) bei durchgehender Schicht- oder Nachtarbeit.
 1
 
-Nur der halbe Abzug ist zulässig, wenn die Verpflegung in einem Personalrestaurant des Arbeitgebers eingenommen werden kann oder durch einen angemessenen
-Beitrag des Arbeitgebers verbilligt wird.
+Nur der halbe Abzug ist zulässig, wenn die Verpflegung in einem Personalrestaurant des Arbeitgebers eingenommen werden kann oder durch einen angemessenen Beitrag des Arbeitgebers verbilligt wird.
 2
 
 Der Schichtarbeit ist die gestaffelte oder unregelmässige Arbeitszeit gleichgestellt,
-wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
+wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen
+werden können.
 3
 
 Art. 20
@@ -352,6 +346,19 @@ für ein Zimmer.
 Für den Abzug der notwendigen Fahrkosten zwischen Arbeitsort und steuerrechtlichem Wohnsitz wird Art. 18 dieser Verordnung sachgemäss angewendet.
 4
 
+10
+11
+12
+
+6
+
+Vgl. Anhang zur V über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
+bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
+Vgl. Anhang zur eidgV über den Abzug von Berufskosten der unselbständigen Erwerbstätig keit bei der direkten Bundessteuer vom 10.Februar 1993, SR 642.118.1.
+Vgl. Anhang zur V über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
+bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
+
+811.11
 Art. 21
 
 d) Übrige Berufskosten (Art. 39 Abs. 1 Bst. c StG)
@@ -367,16 +374,6 @@ Die Nettoeinkünfte umfassen die Bruttoeinkünfte abzüglich Prämien und Beitr�
 
 Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
 
-11
-12
-
-Vgl. Anhang zur eidgV über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer vom 10.Februar 1993, SR 642.118.1.
-Vgl. Anhang zur V über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
-bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
-
-7
-
-811.11
 Art. 22*
 
 e) Unselbständige Nebenerwerbstätigkeit (Art. 39 Abs. 1 Bst. a bis c
@@ -405,39 +402,37 @@ soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen
 werden.
 1
 
-Die Höhe der Abschreibungen richtet sich nach dem Anlagewert (Anschaffungsoder Herstellungskosten) und dem Endwert des abzuschreibenden Vermögenswerts. Die Abschreibungen entsprechen der Entwertung der einzelnen Vermögenswerte im Geschäftsjahr oder werden nach der voraussichtlichen Gebrauchsdauer
-angemessen verteilt.
+Die Höhe der Abschreibungen richtet sich nach dem Anlagewert (Anschaffungsoder Herstellungskosten) und dem Endwert des abzuschreibenden Vermögenswerts. Die Abschreibungen entsprechen der Entwertung der einzelnen Vermögenswerte im Geschäftsjahr oder werden nach der voraussichtlichen Gebrauchsdauer angemessen verteilt.
 2
 
 Die Höherbewertung von Aktiven kann den Ausgangswert für die Abschreibungen erhöhen, soweit sie den Geschäftsertrag vermehrt oder zum Ausgleich von
 Verlusten dient, die nach Art. 42 des Steuergesetzes verrechenbar sind. Vorbehalten bleiben die handelsrechtlichen Vorschriften des Obligationenrechts. 14
 3
 
-Weitergehende Abschreibungen werden unter der Voraussetzung zugelassen, dass
-die Steuervorteile, die dem Steuerpflichtigen aus der zeitlichen Vorverschiebung
-der Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Einkommen ausgeglichen werden.
+13
+14
+
+Vgl. Anhang zur eidgV über den Abzug von Berufskosten der unselbständigen Erwerbstätig keit bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
+Vgl. Art. 662 ff., 764 Abs. 2, Art. 805 und 858 Abs. 2 sowie Art. 960 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom
+
+7
+
+811.11
+Weitergehende Abschreibungen werden unter der Voraussetzung zugelassen,
+dass die Steuervorteile, die dem Steuerpflichtigen aus der zeitlichen Vorverschiebung der Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum
+steuerbaren Einkommen ausgeglichen werden.
 4
 
 Art. 24
 1
 
-Für nur vorübergehende Wertveränderungen sind Wertberichtigungen zulässig.
-
-13
-14
-
-8
-
 b) Wertberichtigungen (Art. 41 Abs. 1 Bst. b StG)
 
-Vgl. Anhang zur eidgV über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer vom 10. Februar 1993, SR 642.118.1.
-Vgl. Art. 662 ff., 764 Abs. 2, Art. 805 und 858 Abs. 2 sowie Art. 960 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom
-30. März 1911, SR 220.
+Für nur vorübergehende Wertveränderungen sind Wertberichtigungen zulässig.
 
-811.11
 Wertberichtigungen sind Korrekturposten auf Aktiven für bereits eingetretene
-Entwertung oder in unmittelbarer Zukunft zu erwartende Vermögenseinbussen. In
-begründeten Fällen sind auch Korrekturposten zu Passiven möglich.
+Entwertung oder in unmittelbarer Zukunft zu erwartende Vermögenseinbussen.
+In begründeten Fällen sind auch Korrekturposten zu Passiven möglich.
 2
 
 Zu den Wertberichtigungen auf Aktiven gehören insbesondere das Delkredere,
@@ -466,24 +461,24 @@ Art. 27
 
 e) Ersatzbeschaffungen (Art. 43 Abs. 2 StG)
 
-Die für eine Ersatzbeschaffung gebildete Rückstellung kann innert drei Jahren zur
-Abschreibung auf dem Ersatzobjekt verwendet werden. Die Frist wird erstreckt,
-wenn die Verzögerung durch Umstände bedingt ist, die nicht im Einflussbereich
-des Steuerpflichtigen liegen.
+Die für eine Ersatzbeschaffung gebildete Rückstellung kann innert drei Jahren
+zur Abschreibung auf dem Ersatzobjekt verwendet werden. Die Frist wird erstreckt, wenn die Verzögerung durch Umstände bedingt ist, die nicht im Einfluss bereich des Steuerpflichtigen liegen.
 1
 
 Zulässig ist auch die Übertragung stiller Reserven auf ein Ersatzobjekt, dessen Erwerb bereits im vorangegangenen Geschäftsjahr erfolgte.
 2
 
+30. März 1911, SR 220.
+
+8
+
+811.11
 Die stillen Reserven eines veräusserten Anlageobjekts können nur soweit auf ein
 Ersatzobjekt übertragen werden, als dadurch der Einkommenssteuerwert des Ersatzobjekts nicht unter den bisherigen Einkommenssteuerwert des veräusserten
 Anlageobjekts fällt. Auf dem verbleibenden Einkommenssteuerwert können die
 ordentlichen Abschreibungen vorgenommen werden.
 3
 
-9
-
-811.11
 Art. 28
 
 Abzüge bei Nutzung von Liegenschaften des Privatvermögens
@@ -496,8 +491,7 @@ in den Reparatur- und Erneuerungsfonds von Stockwerkeigentümergemeinschaften, s
 Gemeinschaftsanlagen verwendet werden und sie dem Steuerpflichtigen unwiderruflich entzogen sind;
 b) bei Eigengebrauch die Betriebskosten, soweit sie nicht unmittelbar durch die
 Nutzung bedingt sind, wie Unterhaltsperimeter und Grundsteuern;
-c) bei Vermietung oder Verpachtung die Betriebskosten, die nicht auf den Mieter
-oder Pächter überwälzt werden.
+c) bei Vermietung oder Verpachtung die Betriebskosten, die nicht auf den Mieter oder Pächter überwälzt werden.
 1
 
 Zu den abziehbaren Versicherungsprämien gehören die Prämien für Sach- und
@@ -527,6 +521,23 @@ Art. 29ter*
 …
 
 Art. 29quater* …
+
+9
+
+811.11
+Art. 29quinquies* Abzug von Einsatzkosten bei Geldspielgewinnen
+Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht nach
+Art. 7 Abs. 4 Bst. l bis m des Bundesgesetzes vom 14. Dezember 1990 über die
+Harmonisierung der direkten Steuern der Kantone und Gemeinden 15 steuerfrei
+sind, werden 5 Prozent, jedoch höchstens Fr. 5'000.–, als Einsatzkosten abgezogen.
+1
+
+Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen
+nach Art. 7 Abs. 4 Bst. lbis des Bundesgesetzes vom 14. Dezember 1990 über die
+Harmonisierung der direkten Steuern der Kantone und Gemeinden 16 werden die
+vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25'000.–, abgezogen.
+2
+
 Art. 30*
 
 Sozialabzüge beim Einkommen (Art. 48 Abs. 1 Bst. a StG)
@@ -534,24 +545,21 @@ Sozialabzüge beim Einkommen (Art. 48 Abs. 1 Bst. a StG)
 Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
 1
 
-10
-
-811.11
 Art. 30a*
 
 Liquidationsgewinne (Art. 52bis StG)
 
 Für die Besteuerung der Liquidationsgewinne mit Vorsorgecharakter wird die
-eidgenössische Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit vom 17. Februar 201015 sachgemäss angewendet.
+eidgenössische Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbständigen Erwerbstätigkeit vom 17. Februar 201017 sachgemäss angewendet.
 1
 
 Art. 30bis*
 
 Verkehrs- und Ertragswert (Art. 57 Abs. 1 und Art. 58 StG)
 
-Der Verkehrswert und der Ertragswert nach Art. 57 Abs. 1 und Art. 58 des Steuergesetzes vom 9. April 199816 werden im Verfahren nach dem Gesetz über die
-Durchführung der Grundstückschätzung vom 9. November 200017 ermittelt. Sie
-werden ohne Neubeurteilung der Schätzung im Sinn des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 200018 an die Entwicklung
+Der Verkehrswert und der Ertragswert nach Art. 57 Abs. 1 und Art. 58 des Steuergesetzes vom 9. April 199818 werden im Verfahren nach dem Gesetz über die
+Durchführung der Grundstückschätzung vom 9. November 200019 ermittelt. Sie
+werden ohne Neubeurteilung der Schätzung im Sinn des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 200020 an die Entwicklung
 der Marktpreise angepasst, wenn sich diese im Vergleich zum Stand der letzten
 Wertermittlung um mehr als 10 Prozent verändert haben.
 1
@@ -561,42 +569,43 @@ Bestimmung besteht, erfolgt ein Zuschlag zur geltenden Schätzung in der Höhe
 von 80 Prozent der Neu-, Um- und Anbaukosten.
 2
 
+15
+16
+17
+18
+19
+20
+
+10
+
+SR 642.14.
+SR 642.14.
+SR 642.114.
+sGS 811.1.
+sGS 814.1.
+sGS 814.1.
+
+811.11
 Art. 31
 
 Steuerfreies Vermögen (Art. 63 Bst. a StG)
 
-Zum Hausrat gehören die Gegenstände, die zur üblichen Einrichtung einer Wohnung gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel, Teppiche,
-Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unterhaltungselektronik.
+Zum Hausrat gehören die Gegenstände, die zur üblichen Einrichtung einer Wohnung gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel, Teppiche, Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unterhaltungselektronik.
 1
 
 Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
 2
 
-Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen namentlich Motorfahrzeuge, Boote, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich
-übersteigt, oder die geeignet sind, zum Anknüpfungspunkt erheblicher Wertzuwachsgewinne zu werden.
+Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen namentlich Motorfahrzeuge, Boote, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt, oder die geeignet sind, zum Anknüpfungspunkt erheblicher Wertzuwachsgewinne zu werden.
 3
 
 Art. 32
 
 Sozialabzüge bei der ergänzenden Vermögenssteuer (Art. 61 StG)
 
-Bei der Berechnung der ergänzenden Vermögenssteuer werden keine steuerfreien
-Beträge abgezogen.
+Bei der Berechnung der ergänzenden Vermögenssteuer werden keine steuerfreien Beträge abgezogen.
 1
 
-15
-16
-17
-18
-
-SR 642.114.
-sGS 811.1.
-sGS 814.1.
-sGS 814.1.
-
-11
-
-811.11
 Art. 32bis*
 
 Bemessung des Einkommens bei selbständiger Erwerbstätigkeit
@@ -617,6 +626,10 @@ Fr. 50 000.– beträgt.
 1
 
 Art. 32quater* …
+
+11
+
+811.11
 Zweiter Abschnitt: Gewinn- und Kapitalsteuern
 Art. 33
 
@@ -627,7 +640,8 @@ Ausländische juristische Personen, Handelsgesellschaften und Personengesamtheit
 Die Vorschriften über die Besteuerung der juristischen Personen werden sachgemäss angewendet.
 1
 
-Zulasten der Erfolgsrechnung verbuchte Lohn- oder Spesenzahlungen an Gesellschafter oder diesen nahestehende Personen werden dem steuerbaren Gewinn hinzugerechnet, soweit sie nicht geschäftsmässig begründet sind oder einem Drittvergleich nicht standhalten.
+Zulasten der Erfolgsrechnung verbuchte Lohn- oder Spesenzahlungen an Gesellschafter oder diesen nahestehende Personen werden dem steuerbaren Gewinn
+hinzugerechnet, soweit sie nicht geschäftsmässig begründet sind oder einem Drittvergleich nicht standhalten.
 2
 
 Zulasten der Erfolgsrechnung verbuchte Steuern sind abzugsfähig, soweit es sich
@@ -640,24 +654,16 @@ Art. 34
 
 Wirtschaftliche Zugehörigkeit (Art. 72 Abs. 3 StG)
 
-Die Vorschrift der Einkommenssteuer über die Qualifikation als Betriebsstätte 19
+Die Vorschrift der Einkommenssteuer über die Qualifikation als Betriebsstätte 21
 wird sachgemäss angewendet.
 1
 
-19
-
-12
-
-Siehe Art. 7 dieser V.
-
-811.11
 Art. 35*
 
 Umfang der Steuerpflicht (Art. 73 Abs. 1 zweiter Satz StG)
 
-Die Voraussetzungen für das Vorliegen einer ausländischen Betriebsstätte werden
-nach den Bruttoumsätzen bestimmt. Sie müssen für jede Steuerperiode erfüllt sein,
-für die eine Steuerausscheidung geltend gemacht wird.
+Die Voraussetzungen für das Vorliegen einer ausländischen Betriebsstätte werden nach den Bruttoumsätzen bestimmt. Sie müssen für jede Steuerperiode erfüllt
+sein, für die eine Steuerausscheidung geltend gemacht wird.
 1
 
 Sind im Zeitpunkt des erstmaligen Vorliegens einer ausländischen Betriebsstätte
@@ -669,15 +675,23 @@ Für die Steuerausscheidung wird Art. 74 des Steuergesetzes sachgemäss angewend
 
 Art. 36*
 
+21
+
+12
+
 …
 
+Siehe Art. 7 dieser V.
+
+811.11
 Art. 37
 
 Steuernachfolge (Art. 78 StG)
 
-Verluste und Verlustvorträge von aufgelösten juristischen Personen können nicht
-übernommen werden, wenn die Fusion, Vereinigung oder Übernahme zum Zweck
-der Steuerumgehung erfolgt, namentlich bei der Übernahme wirtschaftlich liquidierter oder nur noch aus einem Aktienmantel bestehender Gesellschaften.
+Verluste und Verlustvorträge von aufgelösten juristischen Personen können
+nicht übernommen werden, wenn die Fusion, Vereinigung oder Übernahme zum
+Zweck der Steuerumgehung erfolgt, namentlich bei der Übernahme wirtschaftlich
+liquidierter oder nur noch aus einem Aktienmantel bestehender Gesellschaften.
 1
 
 Art. 38*
@@ -687,8 +701,8 @@ Ausnahmen von der Steuerpflicht (Art. 80 Abs. 1 Bst. g StG)
 Juristische Personen, deren Gewinn und Kapital auf die Dauer teilweise ausschliesslich öffentlichen oder gemeinnützigen Zwecken dienen, können die Steuerfreiheit für die entsprechenden Teile des Gewinns und des Kapitals beanspruchen.
 1
 
-Von der Steuerpflicht befreit sind Zweckverbände von Gemeinden und öffentlichrechtliche Korporationen, die ausschliesslich öffentliche Aufgaben erfüllen wie
-Kehricht- oder Kadaververwertung, Abwasserreinigung und Wasserversorgung.
+Von der Steuerpflicht befreit sind Zweckverbände von Gemeinden und öffentlich-rechtliche Korporationen, die ausschliesslich öffentliche Aufgaben erfüllen
+wie Kehricht- oder Kadaververwertung, Abwasserreinigung und Wasserversorgung.
 2
 
 Art. 39
@@ -697,7 +711,8 @@ Berechnung des Reingewinns
 a) Leistungen zwischen nahestehenden Personen
 (Art. 82 Abs. 1 Bst. b Ziff. 5 StG)
 
-Leistungen werden auch zwischen nahestehenden Personen zum Marktwert angerechnet.
+Leistungen werden auch zwischen nahestehenden Personen zum Marktwert
+angerechnet.
 1
 
 Der Marktwert ergibt sich aus dem jeweiligen Marktpreis, den jeweiligen Gestehungskosten zuzüglich eines angemessenen Aufschlags oder dem jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge.
@@ -706,13 +721,10 @@ Der Marktwert ergibt sich aus dem jeweiligen Marktpreis, den jeweiligen Gestehun
 Den beteiligten Personen steht der Nachweis der Richtigkeit einer anderen Bewertung aufgrund besonderer Umstände offen.
 3
 
-13
-
-811.11
 Art. 40*
 
-b) Kollektive Kapitalanlagen mit direktem Grundbesitz (Art. 82 Abs. 3
-StG)
+b) Kollektive Kapitalanlagen mit direktem Grundbesitz
+(Art. 82 Abs. 3 StG)
 
 Zum steuerbaren Gewinn kollektiver Kapitalanlagen gehören auch die Gewinne
 aus der Veräusserung von direktem Grundbesitz.
@@ -725,6 +737,9 @@ c) Freiwillige Zuwendungen (Art. 84 Abs. 2 Bst. c StG)
 Freiwillige Zuwendungen sind nicht geschäftsmässig begründet, soweit sie vorwiegend im Interesse von Personen geleistet werden, die der zuwendenden juristischen Person nahestehen.
 1
 
+13
+
+811.11
 Art. 42*
 
 d) Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen (Art. 85 und 87 StG)
@@ -744,7 +759,7 @@ e) Verluste (Art. 86 Abs. 2 StG)
 Als Unterbilanz gilt der Betrag, der zur Deckung des Grundkapitals und der gesetzlichen Reserven fehlt.
 1
 
-Ein qualifizierter Fehlbetrag nach Art. 670 OR20 ist nicht Voraussetzung für die
+Ein qualifizierter Fehlbetrag nach Art. 670 OR22 ist nicht Voraussetzung für die
 Verrechnung von Verlusten mit Sanierungsleistungen.
 2
 
@@ -764,21 +779,21 @@ Entsteht durch die Übernahme von Aktiven und Passiven einer Kapitalgesellschaft
 abgezogen werden, in dem diese Beteiligungsrechte handelsrechtlich hätten abgeschrieben werden müssen (echter Fusionsverlust).
 1
 
-20
-
-14
-
-BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-
-811.11
 Ein Fusionsgewinn gilt als Beteiligungsertrag, soweit die Gestehungskosten den
 Gewinnsteuerwert nicht übersteigen.
 2
 
 Art. 47*
 
+22
+
+14
+
 …
 
+BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligatio nenrecht) vom 30. März 1911, SR 220.
+
+811.11
 Art. 48
 
 5. Festhalten von stillen Reserven (Art. 88 Abs. 5 StG)*
@@ -793,8 +808,8 @@ Art. 49*
 
 Art. 50
 
-b) Ermässigungen für gemischte Beteiligungsgesellschaften (Art. 90 und
-Art. 284 StG)
+b) Ermässigungen für gemischte Beteiligungsgesellschaften (Art. 90
+und Art. 284 StG)
 
 Als Ertrag aus Beteiligungen gelten alle ordentlichen und ausserordentlichen
 Gewinnausschüttungen an den Inhaber des Beteiligungsrechts, soweit sie als Ertrag verbucht und dem steuerbaren Reingewinn zugerechnet worden sind.
@@ -812,8 +827,7 @@ Art. 51*
 
 c) Kapitalgewinne auf Beteiligungen (Art. 91 Abs. 2 Bst. b StG)
 
-Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe in einem
-Geschäftsjahr zusammengerechnet werden.
+Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet werden.
 1
 
 Art. 52
@@ -824,9 +838,6 @@ Art. 93 Abs. 1 StG)
 Als zulässige Verwaltungstätigkeit in der Schweiz gelten die Beteiligungsverwaltung einer Holdinggesellschaft, die reine Vermögensverwaltung sowie die Ausübung von Hilfsfunktionen für Konzerngesellschaften.
 1
 
-15
-
-811.11
 Als Beteiligungsverwaltung einer Holdinggesellschaft gelten die Tätigkeiten, welche die Verwaltung der eigenen Beteiligungen unmittelbar betreffen. Sie umfasst
 die Wahrnehmung der gesellschaftsrechtlichen Aufgaben, nicht jedoch Management-Funktionen. Der An- und Verkauf von Beteiligungen einschliesslich der
 dazu notwendigen Finanzierung gelten als Beteiligungsverwaltung, soweit nicht
@@ -834,18 +845,20 @@ aufgrund der Häufigkeit oder der Art der Finanzierung der getätigten Geschäft
 auf eine Handelstätigkeit zu schliessen ist.
 2
 
-Eine reine Vermögensverwaltung liegt vor, soweit Vermögenswerte verwaltet werden, die ausschliesslich mit Eigenkapital finanziert sind. Zum Eigenkapital zählen
-auch Darlehen von Beteiligungsinhabern.
+15
+
+811.11
+Eine reine Vermögensverwaltung liegt vor, soweit Vermögenswerte verwaltet
+werden, die ausschliesslich mit Eigenkapital finanziert sind. Zum Eigenkapital
+zählen auch Darlehen von Beteiligungsinhabern.
 3
 
 Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der
-Konzerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere Inkasso, Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen
-und wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten
-innerhalb des Konzerns sowie die konzerninterne Finanzierung einschliesslich des
-Cash-Managements.
+Konzerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere Inkasso, Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen und wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten innerhalb des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash-Managements.
 4
 
-Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung von Geschäften.
+Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung von
+Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung von Geschäften.
 5
 
 Art. 52bis*
@@ -871,11 +884,8 @@ Kanton
 (2.3.1.)
 Art. 53bis*
 
-16
-
 …
 
-811.11
 Art. 54
 
 Steuerbare Leistungen (Art. 106 StG)
@@ -883,6 +893,9 @@ Steuerbare Leistungen (Art. 106 StG)
 Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 1
 
+16
+
+811.11
 Art. 55*
 
 Steuerabzug
@@ -911,7 +924,8 @@ Härtefällen bei der Anwendung der Tarife nach Abs. 1 Bst. a bis c dieser Besti
 3
 
 Wurden die Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 3 dieser
-Bestimmung berücksichtigt, wird im Folgejahr die effektive Steuerschuld von Amtes wegen nachberechnet.*
+Bestimmung berücksichtigt, wird im Folgejahr die effektive Steuerschuld von
+Amtes wegen nachberechnet.*
 4
 
 Art. 56*
@@ -921,13 +935,13 @@ b) Ausgestaltung (Art. 108 Abs. 1 und 2 StG)
 Die Tarife werden für jede Steuerperiode nach den geltenden Steuersätzen, Abzügen und Sozialabzügen erstellt.
 1
 
-17
-
-811.11
 Die Höhe des Staatssteueranteils bestimmt sich nach dem Steuerfuss der Steuerperiode. Für die Ermittlung der Gemeindesteueranteile wird auf das mutmassliche
 gewogene Mittel der Gemeindesteuern der Vorperiode abgestellt.
 2
 
+17
+
+811.11
 Der Steuerabzug nach den Tarifen nach Art. 55 Abs. 1 Bst. a bis c dieser Verordnung umfasst auch die Feuerwehrabgabe. Deren Höhe wird nach dem Feuerschutzreglement der Stadt St.Gallen bestimmt..
 3
 
@@ -945,8 +959,8 @@ Art. 57
 
 c) Nachträgliche Gewährung von Abzügen (Art. 108 Abs. 3 StG)
 
-Stellen ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton ein Begehren um nachträgliche Gewährung von Abzügen, die nicht
-in den Tarifen berücksichtigt sind, wird eine nachträgliche ordentliche Veranlagung nach Art. 112 des Steuergesetzes durchgeführt.*
+Stellen ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton ein Begehren um nachträgliche Gewährung von Abzügen, die
+nicht in den Tarifen berücksichtigt sind, wird eine nachträgliche ordentliche Veranlagung nach Art. 112 des Steuergesetzes durchgeführt.*
 1
 
 2
@@ -972,9 +986,6 @@ Ergänzende ordentliche Veranlagung (Art. 111 StG)
 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt werden.*
 1
 
-18
-
-811.11
 Art. 59
 
 Nachträgliche ordentliche Veranlagung (Art. 112 StG)
@@ -983,6 +994,9 @@ Die nachträgliche ordentliche Veranlagung nach Art. 112 Abs. 1 des Steuergesetz
 Fr. 120 000.– übersteigen.
 1
 
+18
+
+811.11
 In Fällen, in denen eine nachträgliche ordentliche Veranlagung durchgeführt
 wird, kann auf die Erhebung der Quellensteuer verzichtet werden, wenn der
 Arbeitgeber hinreichende Sicherheit leistet.
@@ -1029,14 +1043,14 @@ Mindesteinkommen (Art. 120 StG)
 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Einkünfte weniger
 betragen als:
 a) Fr. 300.– insgesamt bei Künstlern, Sportlern und Referenten;
+b)* Fr. 300.– im Kalenderjahr bei Organen juristischer Personen, Empfängern
+von Mitarbeiterbeteiligungen und Hypothekargläubigern;
+c) Fr. 1000.– im Kalenderjahr bei Empfängern von Vorsorgeleistungen.
 1
 
 19
 
 811.11
-b)* Fr. 300.– im Kalenderjahr bei Organen juristischer Personen, Empfängern von
-Mitarbeiterbeteiligungen und Hypothekargläubigern;
-c) Fr. 1000.– im Kalenderjahr bei Empfängern von Vorsorgeleistungen.
 Bbis. Natürliche Personen mit kleinen Arbeitsentgelten aus unselbständiger
 Erwerbstätigkeit*
 (2.3.2bis.)
@@ -1122,19 +1136,19 @@ Der Verkaufserlös kann innert drei Jahren nach Veräusserung zum Erwerb eines
 Ersatzgrundstücks verwendet werden. Die Frist wird erstreckt, wenn die Verzögerung durch Umstände bedingt ist, die nicht im Einflussbereich des Steuerpflichtigen liegen.
 1
 
-Zulässig ist auch der Erwerb des Ersatzgrundstücks innerhalb eines Jahres vor der
-Veräusserung des zu ersetzenden Grundstücks.
+Zulässig ist auch der Erwerb des Ersatzgrundstücks innerhalb eines Jahres vor
+der Veräusserung des zu ersetzenden Grundstücks.
 2
 
 Art. 67
 
 Inkonvenienzentschädigungen (Art. 135 Abs. 3 StG)
 
-Als Inkonvenienzen gelten die durch eine Veräusserung verursachten Vermögenseinbussen, für die der Veräusserer über den vollen Wert des Grundstücks hinaus
-besonders entschädigt wird.
+Als Inkonvenienzen gelten die durch eine Veräusserung verursachten Vermögenseinbussen, für die der Veräusserer über den vollen Wert des Grundstücks hinaus besonders entschädigt wird.
 1
 
-Zu den Inkonvenienzen zählen insbesondere die mit der Veräusserung verbundenen Kosten für Anpassungsarbeiten, Betriebsverlegung, Umzug sowie allfällige Erwerbsausfälle.
+Zu den Inkonvenienzen zählen insbesondere die mit der Veräusserung verbundenen Kosten für Anpassungsarbeiten, Betriebsverlegung, Umzug sowie allfällige
+Erwerbsausfälle.
 2
 
 Minderwerte verbleibender Grundstücke können nicht als Inkonvenienz geltend
@@ -1160,7 +1174,7 @@ Art. 69
 Grundsätze der Steuerberechnung (Art. 154 StG)
 
 Die Steuer wird nach den Quoten berechnet, auf die der Erbe oder Bedachte nach
-den Bestimmungen des Erbrechts21 oder aufgrund einer Verfügung von Todes wegen Anspruch hat.
+den Bestimmungen des Erbrechts 23 oder aufgrund einer Verfügung von Todes wegen Anspruch hat.
 1
 
 Sechster Abschnitt: Organisation und Verfahren
@@ -1183,11 +1197,10 @@ Art. 71
 Gemeindesteueramt (Art. 160 StG)
 a) Vorbereitung und Vollzug von Veranlagungen
 
-Die Veranlagungen der Einkommens- und Vermögenssteuern werden vorbereitet
-und vollzogen:
-a) für die im Kanton unbeschränkt Steuerpflichtigen22 durch das Steueramt der
+Die Veranlagungen der Einkommens- und Vermögenssteuern werden vorbereitet und vollzogen:
+a) für die im Kanton unbeschränkt Steuerpflichtigen 24 durch das Steueramt der
 Gemeinde, in der die Steuerpflicht kraft persönlicher Zugehörigkeit besteht;
-b) für die in einer Gemeinde beschränkt Steuerpflichtigen 23 durch das Steueramt
+b) für die in einer Gemeinde beschränkt Steuerpflichtigen 25 durch das Steueramt
 der Gemeinde, in der die Steuerpflicht kraft wirtschaftlicher Zugehörigkeit besteht;
 c) für die in mehreren Gemeinden beschränkt Steuerpflichtigen durch das Steueramt der Gemeinde, in der die Steuerpflicht kraft wirtschaftlicher Zugehörigkeit mit dem grössten Steueranteil besteht;
 d) für die Steuerpflichtigen, die der ergänzenden ordentlichen Veranlagung nach
@@ -1205,9 +1218,9 @@ b) Ausarbeitung von Veranlagungsvorschlägen
 Das kantonale Steueramt bezeichnet die Fälle, für welche die Veranlagungsvorschläge durch das Gemeindesteueramt ausgearbeitet werden können.
 1
 
-21
-22
 23
+24
+25
 
 22
 
@@ -1235,7 +1248,9 @@ Der Amtsverkehr mit den Behörden anderer Kantone ist Sache des kantonalen
 Steueramtes, soweit dieses nicht ausdrücklich das Gemeindesteueramt hiezu ermächtigt.
 1
 
-Auskünfte von Verwaltungsstellen des Bundes oder anderer Kantone und von Organen der Rechtspflege holt das Gemeindesteueramt durch Vermittlung des kantonalen Steueramtes ein.
+Auskünfte von Verwaltungsstellen des Bundes oder anderer Kantone und von
+Organen der Rechtspflege holt das Gemeindesteueramt durch Vermittlung des
+kantonalen Steueramtes ein.
 2
 
 Art. 75*
@@ -1339,8 +1354,8 @@ Gemeindesteueramt und, soweit für den Bezug der Quellensteuern notwendig, an da
 b) die Bestattungsämter am letzten Wohnsitz jeden Todesfall an das Gemeindesteueramt und an das kantonale Steueramt;
 c) die Grundbuchämter jede Handänderung von Grundstücken unter Beilage
 des Kauf- oder Übernahmevertrags an das kantonale Steueramt und das
-Gemeindesteueramt sowie alle Tatsachen, die für eine Schätzung nach den Bestimmungen des Gesetzes über die Durchführung der Grundstückschätzung 24
-massgebend sind, an das kantonale Steueramt;
+Gemeindesteueramt sowie alle Tatsachen, die für eine Schätzung nach den
+Bestimmungen des Gesetzes über die Durchführung der Grundstückschätzung26 massgebend sind, an das kantonale Steueramt;
 d) das Handelsregisteramt jede Eintragung und Löschung im Handelsregister an
 das kantonale Steueramt;
 e) das Migrationsamt und das Amt für Wirtschaft und Arbeit alle Bewilligungen,
@@ -1348,7 +1363,9 @@ die ausländischen Staatsangehörigen erteilt werden, an das kantonale Steueramt
 f) die zuständigen Amtsstellen von Staat und Gemeinden alle Bewilligungen, die
 sie für die Ausübung einer Erwerbstätigkeit, deren Abgeltung einem Steuerabzug an der Quelle unterliegt, erteilen oder bearbeiten, an das kantonale Steueramt;
 g) die Amtsnotariate die Verfügungen von Todes wegen, soweit diese für die Erhebung der Erbschaftssteuern notwendig sind, an das kantonale Steueramt;
-h) alle Amtsstellen von Staat und Gemeinden Tatsachen, die Anlass für die Einleitung eines Nachsteuerverfahrens sein können, an das kantonale Steueramt.
+h)* alle Amtsstellen von Staat und Gemeinden Tatsachen, die Anlass für die Einleitung eines Nachsteuerverfahrens sein können, an das kantonale Steueramt;
+i)* die Einwohnerämter jede Lebensbescheinigung unter Beilage einer Kopie der
+Bescheinigung an das Gemeindesteueramt.
 1
 
 Art. 79
@@ -1361,11 +1378,11 @@ Wohnsitz oder Sitz in der Schweiz, die zum Empfang aller Mitteilungen, Verfügun
 
 Bezeichnet der Steuerpflichtige trotz Aufforderung keinen Zustellungsempfänger
 in der Schweiz, werden die Mitteilungen sowie der Rechtsspruch von Verfügungen
-und Entscheiden im kantonalen Amtsblatt25 veröffentlicht.
+und Entscheiden im kantonalen Amtsblatt27 veröffentlicht.
 2
 
-24
-25
+26
+27
 
 sGS 814.1.
 Vgl. Art. 7 Abs. 1 GGA, sGS 0.1.
@@ -1382,7 +1399,7 @@ Art. 79b*
 Meldepflicht Dritter (Art. 174 Bst. d StG)
 
 Die Meldepflicht der Arbeitgeber über Mitarbeiterbeteiligungen richtet sich nach
-der eidgenössischen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen vom 27. Juni 201226.
+der eidgenössischen Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen vom 27. Juni 201228.
 1
 
 Art. 79bis*
@@ -1394,7 +1411,7 @@ Die besondere Verfügung über die Grundstückwerte weist die für die nachfolge
 
 Die Ermittlung und die Verfügung der Grundstückwerte sind kostenfrei. Art. 12
 des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November
-200027 bleibt vorbehalten.
+200029 bleibt vorbehalten.
 2
 
 Art. 79ter*
@@ -1406,9 +1423,7 @@ Art. 80
 
 Verfahrenspflichten der Erben (Art. 192 StG)
 
-Die Erben müssen das Erbeninventar als Steuererklärung sowie die Teilungsakten
-dem kantonalen Steueramt einreichen, auch wenn keine Erbschaftssteuerpflicht
-besteht.
+Die Erben müssen das Erbeninventar als Steuererklärung sowie die Teilungsakten dem kantonalen Steueramt einreichen, auch wenn keine Erbschaftssteuerpflicht besteht.
 1
 
 Art. 80bis*
@@ -1416,7 +1431,7 @@ Art. 80bis*
 Nachsteuern
 a) Zins (Art. 199 Abs. 1 StG)
 
-Auf der Nachsteuer werden ab dem Verfalltag der nicht erhobenen Steuer Ausgleichszinsen28 geschuldet.
+Auf der Nachsteuer werden ab dem Verfalltag der nicht erhobenen Steuer Ausgleichszinsen30 geschuldet.
 1
 
 Art. 81*
@@ -1424,13 +1439,13 @@ Art. 81*
 b) Einleitung des Verfahrens (Art. 201 Abs. 1 StG)
 
 Das kantonale Steueramt leitet das Nachsteuerverfahren ein, wenn begründeter
-Verdacht besteht, dass die Voraussetzungen für ein entsprechendes Verfahren nach
-Art. 199 des Steuergesetzes erfüllt sind.
+Verdacht besteht, dass die Voraussetzungen für ein entsprechendes Verfahren
+nach Art. 199 des Steuergesetzes erfüllt sind.
 1
 
-26
-27
 28
+29
+30
 
 26
 
@@ -1492,11 +1507,12 @@ Art. 86*
 Verfalltag (Art. 212 Abs. 2 StG)
 a) Für Gewinn- und Kapitalsteuern
 
-Für die Gewinn- und Kapitalsteuern gilt als Verfalltag der 270. Tag nach Ende des
-Geschäftsjahres.
+Für die Gewinn- und Kapitalsteuern gilt als Verfalltag der 270. Tag nach Ende
+des Geschäftsjahres.
 1
 
-Ist der ordentliche Verfalltag nach Abs. 1 dieser Bestimmung noch nicht eingetreten, bestimmt sich in folgenden Fällen der Verfalltag durch Zustellung der Schlussrechnung zuzüglich dreissig Tage:
+Ist der ordentliche Verfalltag nach Abs. 1 dieser Bestimmung noch nicht eingetreten, bestimmt sich in folgenden Fällen der Verfalltag durch Zustellung der
+Schlussrechnung zuzüglich dreissig Tage:
 a) bei Ende der Steuerpflicht in der Schweiz;
 2
 
@@ -1521,7 +1537,8 @@ Art. 87*
 Ratenzahlung und Rückerstattung ohne Schlussrechnung (Art. 214
 StG)
 
-Periodische Einkommens- und Vermögenssteuern mit Verfalltag am 31. Juli können in der Steuerperiode in Raten bezahlt werden.
+Periodische Einkommens- und Vermögenssteuern mit Verfalltag am 31. Juli
+können in der Steuerperiode in Raten bezahlt werden.
 1
 
 Wird keine Veranlagung und Schlussrechnung vorgenommen, werden die aufgrund einer vorläufigen Steuerrechnung bezahlten Beträge mit Zins zurückerstattet, soweit keine Verrechnung erfolgt.
@@ -1546,27 +1563,27 @@ Zahlung (Art. 212 Abs. 1 Bst. a StG)
 Als Zahlung gilt auch die Verrechnungsanzeige der Steuerbehörde und die Überweisung eines andern Kantons.
 1
 
-DRITTER TEIL: GEMEINDESTEUERN
-
 28
+
+811.11
+
+DRITTER TEIL: GEMEINDESTEUERN
+Art. 89*
 
 (3.)
 
-811.11
-Art. 89*
-
-Steuerausscheidung für Einkommens- und Vermögenssteuern (Art. 234
-und 235 StG)
+Steuerausscheidung für Einkommens- und Vermögenssteuern
+(Art. 234 und 235 StG)
 a) Ausscheidungsregeln
 
 Die Steuerausscheidung der Einkommens- und Vermögenssteuern zwischen den
-politischen Gemeinden und den Kirchgemeinden richtet sich, unter Vorbehalt von
-Abs. 2 dieser Bestimmung, nach den Grundsätzen der Bundesgesetzgebung über
-die Steuerharmonisierung29 und der bundesgerichtlichen Rechtsprechung zum
-Doppelbesteuerungsverbot 30. Sie gilt sachgemäss auch für Nachsteuern.
+politischen Gemeinden und den Kirchgemeinden richtet sich, unter Vorbehalt
+von Abs. 2 dieser Bestimmung, nach den Grundsätzen der Bundesgesetzgebung
+über die Steuerharmonisierung 31 und der bundesgerichtlichen Rechtsprechung
+zum Doppelbesteuerungsverbot 32. Sie gilt sachgemäss auch für Nachsteuern.
 1
 
-Inhaber von Einzelunternehmen und in der Geschäftsführung mitwirkende Gesellschafter von Kollektiv- und Kommanditgesellschaften sowie von einfachen Gesellschaften versteuern in der Gemeinde, in der sie kraft persönlicher Zugehörigkeit unbeschränkt steuerpflichtig31 sind, die Hälfte der Einkünfte aus selbständiger
+Inhaber von Einzelunternehmen und in der Geschäftsführung mitwirkende Gesellschafter von Kollektiv- und Kommanditgesellschaften sowie von einfachen Gesellschaften versteuern in der Gemeinde, in der sie kraft persönlicher Zugehörigkeit unbeschränkt steuerpflichtig 33 sind, die Hälfte der Einkünfte aus selbständiger
 Erwerbstätigkeit.
 2
 
@@ -1597,27 +1614,25 @@ treffen.
 Die Ausscheidungsvereinbarungen erfolgen schriftlich und bedürfen der Zustimmung des kantonalen Steueramtes.
 2
 
-Art. 92*
-
-Entschädigung für Steuerbezug (Art. 236 StG)
-
-In Streitfällen über die Höhe der Entschädigungen für den Steuerbezug entscheidet das Verwaltungsgericht im Klageverfahren.32
-1
-
-29
-30
 31
 32
+33
 
-BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990, SR 642.14.
+BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom
+14. Dezember 1990, SR 642.14.
 Vgl. Art. 127 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18.
 April 1999, SR 101.
 Vgl. Art. 15 Abs. 1 StG, sGS 811.1.
-Vgl. Art. 79 ff. VRP, sGS 951.1.
 
 29
 
 811.11
+Art. 92*
+
+Entschädigung für Steuerbezug (Art. 236 StG)
+
+In Streitfällen über die Höhe der Entschädigungen für den Steuerbezug entscheidet das Verwaltungsgericht im Klageverfahren. 34
+1
 
 VIERTER TEIL: STEUERSTRAFRECHT
 Art. 93
@@ -1626,20 +1641,21 @@ Art. 93
 
 Verfahren, Strafanzeige (Art. 255 ff. und 274 StG)*
 
-Für die Steuerstrafen werden Art. 81 und 82 dieser Verordnung sachgemäss angewendet.
+Für die Steuerstrafen werden Art. 81 und 82 dieser Verordnung sachgemäss
+angewendet.
 1
 
-Besteht ein begründeter Verdacht, dass ein Steuervergehen 33 begangen wurde, erhebt das kantonale Steueramt bei der zuständigen Strafverfolgungsbehörde 34 Strafanzeige.*
+Besteht ein begründeter Verdacht, dass ein Steuervergehen 35 begangen wurde, erhebt das kantonale Steueramt bei der zuständigen Strafverfolgungsbehörde 36 Strafanzeige.*
 2
 
 FÜNFTER TEIL: SCHLUSSBESTIMMUNGEN
 Art. 94
 
-35
+37
 
 Art. 95
 
-36
+38
 
 Art. 96
 
@@ -1647,24 +1663,9 @@ Aufhebung bisherigen Rechts
 
 (5.)
 
-Die Vollzugsverordnung zum Steuergesetz vom 10. November 197037 wird aufgehoben.
+Die Vollzugsverordnung zum Steuergesetz vom 10. November 197039 wird aufgehoben.
 1
 
-33
-34
-35
-36
-37
-
-30
-
-Vgl. Art. 272 f. StG.
-Vgl. Art. 12 ff. StPO, SR 312.0.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 29–72 (sGS 811.11).
-
-811.11
 Art. 97*
 
 ...
@@ -1673,16 +1674,32 @@ Art. 98*
 
 ...
 
+34
+35
+36
+37
+38
+39
+
+30
+
+Vgl. Art. 79 ff. VRP, sGS 951.1.
+Vgl. Art. 272 f. StG.
+Vgl. Art. 12 ff. StPO, SR 312.0.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 29–72 (sGS 811.11).
+
+811.11
 Art. 98bis*
 
 b) altrechtliche Schätzungswerte
 
 Als Mietwert, Verkehrswert und Ertragswert nach Art. 34 Abs. 1 Bst. b, Art. 57
-Abs. 1, Art. 58 und Art. 100 Abs. 1 des Steuergesetzes vom 9. April 199838 gelten,
-solange diese Werte noch nicht im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 200039 ermittelt wurden, in der
-Regel die letztmals nach den Bestimmungen der Verordnung über die amtlichen
-Grundstückschätzungen vom 19. Februar 196240 ermittelten Werte. Art. 14 zweiter
-Satz und Art. 30bis Abs. 1 zweiter Satz dieser Verordnung werden sachgemäss angewendet.*
+Abs. 1, Art. 58 und Art. 100 Abs. 1 des Steuergesetzes vom 9. April 199840 gelten,
+solange diese Werte noch nicht im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 200041 ermittelt wurden, in
+der Regel die letztmals nach den Bestimmungen der Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar 196242 ermittelten Werte. Art.
+14 zweiter Satz und Art. 30bis Abs. 1 zweiter Satz dieser Verordnung werden sachgemäss angewendet.*
 1
 
 Art. 98ter*
@@ -1697,19 +1714,20 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 1999 angewendet.
 
-Übergangsbestimmung des VIII. Nachtrags vom 23. Dezember 200841
+Übergangsbestimmung des VIII. Nachtrags vom 23. Dezember 200843
 II.
 Endet das Geschäftsjahr nach dem 31. Dezember 2008, gilt für Kapitalsteuern, die
 nach bisherigem Recht im Jahr 2008 verfallen sind, der Verfalltag nach Art. 86 dieses Erlasses.
-Übergangsbestimmung des IX. Nachtrags vom 13. Dezember 201142
+Übergangsbestimmung des IX. Nachtrags vom 13. Dezember 201144
 II.
-Für Personen, die bei Vollzugsbeginn dieses Nachtrags nach dem Aufwand besteuert werden, wird noch während drei Jahren Art. 9 dieser Verordnung in der Fassung vor Erlass dieses Nachtrags angewendet.
+Für Personen, die bei Vollzugsbeginn dieses Nachtrags nach dem Aufwand besteuert werden, wird noch während drei Jahren Art. 9 dieser Verordnung in der
+Fassung vor Erlass dieses Nachtrags angewendet.
 
-38
-39
 40
 41
 42
+43
+44
 
 sGS 811.1.
 sGS 814.1.
@@ -1724,6 +1742,11 @@ nGS 47–25.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1
+Art. 1, Abs. 1
+Art. 1, Abs. 2
+Art. 2, Abs. 1
+Art. 2, Abs. 2
 Art. 3
 Art. 3, Abs. 3
 Art. 4
@@ -1751,20 +1774,20 @@ Art. 29
 Art. 29bis
 Art. 29ter
 Art. 29quater
+Art. 29quinquies
 Art. 30
 Art. 30a
 Art. 30bis
-Art. 32bis
-Art. 32ter
-Art. 32quater
-Art. 35
-Art. 36
-Art. 38
 
 32
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -1792,18 +1815,25 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
 
 nGS-Fundstelle
 33–117
+2019-014
+
+Erlassdatum Vollzugsbeginn
+20.10.1998
+01.01.1999
+04.12.2018
+01.01.2019
+
+2019-014
+2019-014
+2019-014
+2019-014
 44–27
 2015-043
 47–25
@@ -1817,8 +1847,10 @@ nGS-Fundstelle
 42–23
 2016-034
 
-Erlassdatum
-20.10.1998
+04.12.2018
+04.12.2018
+04.12.2018
+04.12.2018
 23.12.2008
 16.12.2014
 13.12.2011
@@ -1832,8 +1864,10 @@ Erlassdatum
 12.12.2006
 15.12.2015
 
-Vollzugsbeginn
-01.01.1999
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 keine Angabe
 01.01.2015
 keine Angabe
@@ -1875,15 +1909,10 @@ keine Angabe
 42–23
 42–23
 42–23
+2019-015
 48–41
 47–25
 36–23
-36–20
-36–20
-44–27
-42–23
-48–41
-44–27
 
 15.12.2015
 15.12.2015
@@ -1895,15 +1924,10 @@ keine Angabe
 12.12.2006
 12.12.2006
 12.12.2006
+04.12.2018
 04.12.2012
 13.12.2011
 05.12.2000
-12.12.2000
-12.12.2000
-23.12.2008
-12.12.2006
-04.12.2012
-23.12.2008
 
 01.01.2016
 01.01.2016
@@ -1915,18 +1939,19 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
 01.01.2013
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
 keine Angabe
 
 811.11
 Bestimmung
+Art. 32bis
+Art. 32ter
+Art. 32quater
+Art. 35
+Art. 36
+Art. 38
 Art. 40
 Art. 41
 Art. 42
@@ -1964,13 +1989,14 @@ Art. 61quater
 Art. 63
 Art. 65bis
 Art. 75
-Art. 77a
-Art. 77b
-Art. 77c
-Art. 78
-Art. 78
 
 Änderungstyp
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2008,13 +2034,14 @@ aufgehoben
 geändert
 aufgehoben
 geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
+36–20
+36–20
+44–27
+42–23
+48–41
+44–27
 44–27
 42–23
 42–23
@@ -2024,6 +2051,12 @@ nGS-Fundstelle
 2016-034
 
 Erlassdatum
+12.12.2000
+12.12.2000
+23.12.2008
+12.12.2006
+04.12.2012
+23.12.2008
 23.12.2008
 12.12.2006
 12.12.2006
@@ -2033,6 +2066,12 @@ Erlassdatum
 15.12.2015
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2071,11 +2110,6 @@ keine Angabe
 48–41
 44–27
 47–25
-2016-034
-2016-034
-2016-034
-46–60
-48–60
 
 12.12.2006
 04.12.2012
@@ -2107,11 +2141,6 @@ keine Angabe
 04.12.2012
 23.12.2008
 13.12.2011
-15.12.2015
-15.12.2015
-15.12.2015
-11.01.2011
-22.01.2013
 
 keine Angabe
 01.01.2013
@@ -2143,16 +2172,18 @@ keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
-01.01.2016
-01.01.2016
-01.01.2016
-keine Angabe
-01.01.2013
 
 33
 
 811.11
 Bestimmung
+Art. 77a
+Art. 77b
+Art. 77c
+Art. 78
+Art. 78
+Art. 78, Abs. 1, h)
+Art. 78, Abs. 1, i)
 Art. 79a
 Art. 79b
 Art. 79bis
@@ -2180,6 +2211,13 @@ Art. 98ter
 Art. 99
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -2207,6 +2245,13 @@ aufgehoben
 geändert
 
 nGS-Fundstelle
+2016-034
+2016-034
+2016-034
+46–60
+48–60
+2019-014
+2019-014
 44–27
 48–41
 36–23
@@ -2227,6 +2272,13 @@ nGS-Fundstelle
 48–41
 
 Erlassdatum
+15.12.2015
+15.12.2015
+15.12.2015
+11.01.2011
+22.01.2013
+04.12.2018
+04.12.2018
 23.12.2008
 04.12.2012
 05.12.2000
@@ -2247,6 +2299,13 @@ Erlassdatum
 04.12.2012
 
 Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
+keine Angabe
+01.01.2013
+01.01.2019
+01.01.2019
 keine Angabe
 01.01.2013
 keine Angabe
@@ -2297,24 +2356,12 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
 33–117
 36–23
 36–23
 36–23
-36–20
-36–20
-36–20
-36–20
-36–20
-36–20
 36–20
 36–20
 
@@ -2326,23 +2373,11 @@ Erlassdatum
 05.12.2000
 12.12.2000
 12.12.2000
-12.12.2000
-12.12.2000
-12.12.2000
-12.12.2000
-12.12.2000
-12.12.2000
 
 34
 
 Vollzugsbeginn
 01.01.1999
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2356,15 +2391,15 @@ Art. 79bis
 Art. 98bis
 Art. 17
 Art. 32bis
-Art. 32ter
-Art. 59bis
-Art. 80bis
-Art. 81
-Art. 82
-Art. 86bis
 
 811.11
 Erlassdatum
+12.12.2000
+12.12.2000
+12.12.2000
+12.12.2000
+12.12.2000
+12.12.2000
 12.12.2000
 12.12.2000
 12.12.2000
@@ -2402,12 +2437,6 @@ Erlassdatum
 23.12.2008
 23.12.2008
 23.12.2008
-11.01.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
 
 Vollzugsbeginn
 keine Angabe
@@ -2455,6 +2484,12 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 32ter
+Art. 59bis
+Art. 80bis
+Art. 81
+Art. 82
+Art. 86bis
 Art. 88
 Art. 88bis
 Art. 92
@@ -2492,14 +2527,14 @@ Art. 79a
 Art. 79ter
 Art. 79quater
 Art. 86
-Art. 78
-Art. 4
-Art. 9
-Art. 22
-Art. 30a
-Art. 75
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2536,15 +2571,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
+36–20
+36–20
+36–20
+36–20
+36–20
+36–20
 36–20
 36–20
 36–20
@@ -2582,17 +2617,17 @@ nGS-Fundstelle
 44–27
 44–27
 44–27
-46–60
-47–25
-47–25
-47–25
-47–25
-47–25
 
 35
 
 811.11
 Erlassdatum
+11.01.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
 04.12.2012
 04.12.2012
 04.12.2012
@@ -2606,6 +2641,12 @@ Erlassdatum
 04.12.2012
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2619,6 +2660,12 @@ Vollzugsbeginn
 01.01.2013
 
 Bestimmung
+Art. 78
+Art. 4
+Art. 9
+Art. 22
+Art. 30a
+Art. 75
 Art. 13
 Art. 16
 Art. 29
@@ -2707,27 +2754,21 @@ Art. 14, Abs. 3
 Art. 18
 
 15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
-15.12.2015
 
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 
 Art. 18, Abs. 1
-Art. 18, Abs. 1bis
-Art. 18, Abs. 2
-Art. 18, Abs. 3
-Art. 18, Abs. 4
 
 36
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2761,13 +2802,15 @@ Artikeltitel geändert
 eingefügt
 eingefügt
 Artikeltitel geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
 aufgehoben
 
 nGS-Fundstelle
+46–60
+47–25
+47–25
+47–25
+47–25
+47–25
 48–41
 48–41
 48–41
@@ -2803,17 +2846,27 @@ nGS-Fundstelle
 2016-034
 2016-034
 2016-034
-2016-034
-2016-034
-2016-034
-2016-034
 
 811.11
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+
+Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2016
 
 Bestimmung
+Art. 18, Abs. 1bis
+Art. 18, Abs. 2
+Art. 18, Abs. 3
+Art. 18, Abs. 4
 Art. 48
 
 15.12.2015
@@ -2825,6 +2878,18 @@ Art. 48
 15.12.2015
 15.12.2015
 15.12.2015
+04.12.2018
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2019
 
 Art. 57, Abs. 1
 Art. 57, Abs. 2
@@ -2835,18 +2900,37 @@ Art. 58, Abs. 1
 Art. 77a
 Art. 77b
 Art. 77c
+Art. 1
 
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+04.12.2018
+04.12.2018
+04.12.2018
+04.12.2018
+04.12.2018
+04.12.2018
+04.12.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 1, Abs. 1
+Art. 1, Abs. 2
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 29quinquies
+Art. 78, Abs. 1, h)
+Art. 78, Abs. 1, i)
 
 Änderungstyp
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 Artikeltitel geändert
 geändert
 aufgehoben
@@ -2856,6 +2940,14 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -2869,5 +2961,17 @@ nGS-Fundstelle
 2016-034
 2016-034
 2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2019-014
+2019-014
+2019-014
+2019-014
+2019-014
+2019-015
+2019-014
+2019-014
 
 37
