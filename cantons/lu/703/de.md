@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/61066/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/61067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11550"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Einführungsgesetz zum Bundesgesetz über den
 Schutz der Gewässer
 (Kantonale Gewässerschutzverordnung, KGSchV)
-vom 23. September 1997 (Stand 1. Februar 2018)
+vom 23. September 1997 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz
@@ -236,10 +236,6 @@ nötig den baulichen Gegebenheiten an, soweit der Schutz vor Hochwasser gewährl
 ist.
 1
 
-2
-
-Als dicht überbaute Gebiete gelten in der Regel weitgehend überbaute Bauzonen im
-engeren Siedlungsgebiet.
 8
 
 Eingefügt durch Änderung vom 10. Februar 2012, in Kraft seit dem 1. März 2012 (G 2012 64).
@@ -247,6 +243,21 @@ Eingefügt durch Änderung vom 10. Februar 2012, in Kraft seit dem 1. März 2012
 Nr. 703
 
 5
+
+2
+
+Als dicht überbaute Gebiete gelten insbesondere Gebiete, in denen im Sinn von Artikel 1 Absatz 2 abis des Bundesgesetzes über die Raumplanung vom 22. Juni 19799 die
+Siedlungsentwicklung nach innen gelenkt werden soll. *
+
+§ 11bbis *
+
+Gewässerraum bei grossen Fliessgewässern
+Ausserhalb der Bauzone kann der Gewässerraum bei Fliessgewässern mit einer natürlichen Gerinnesohlenbreite von über 15 m zur Differenzierung der zulässigen Bewirtschaftung gemäss § 11e aufgeteilt werden in einen inneren Korridor, in dem das Gewässer verläuft, und beidseitig je einen äusseren Korridor.
+1
+
+2
+
+Die Breite des inneren Korridors hat mindestens die aktuelle Gerinnesohlenbreite zuzüglich 30 m (beidseitiger Uferstreifen von je 15 m ab Uferlinie) zu betragen. Bei Vorliegen wichtiger Gründe ist der innere Korridor angemessen zu verbreitern.
 
 § 11c *
 
@@ -273,7 +284,7 @@ Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerab
 
 Bauten und Anlagen im Gewässerraum
 
-Die Dienststelle Raum und Wirtschaft 9 ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV.
+Die Dienststelle Raum und Wirtschaft 10 ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV.
 1
 
 2
@@ -281,6 +292,51 @@ Die Dienststelle Raum und Wirtschaft 9 ist zuständig für die Erteilung von Aus
 Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen,
 ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme
 der Dienststelle Raum und Wirtschaft einzuholen.
+
+§ 11e *
+
+Bewirtschaftung des Gewässerraums
+Die zulässige Bewirtschaftung des Gewässerraums richtet sich nach den Bestimmungen von Artikel 41c GSchV.
+1
+
+9
+10
+
+SR 700
+Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde
+die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch
+«Dienststelle Raum und Wirtschaft» ersetzt.
+
+6
+
+Nr. 703
+
+2
+
+Im inneren Korridor des Gewässerraums grosser Fliessgewässer ist einzig eine extensive Bewirtschaftung gemäss den Bestimmungen von Artikel 41c Absätze 3 und 4 GSchV
+zulässig. In den beiden äusseren Korridoren kann die zuständige Behörde Ausnahmen
+von den Vorgaben der extensiven Bewirtschaftung gemäss Artikel 41c Absätze 3 und 4
+GSchV bewilligen, wenn gewährleistet ist, dass keine Dünger oder Pflanzenschutzmittel
+ins Gewässer gelangen können, und keine überwiegenden Interessen insbesondere des
+Natur- und Landschaftsschutzes entgegenstehen.
+3
+
+Die Ausnahmebewilligung für die äusseren Korridore kann von der zuständigen Behörde entzogen oder angepasst werden, wenn
+a.
+sich die Gerinnesohlenbreite insbesondere infolge Hochwassers, Erosion oder eines Wasserbau- oder Revitalisierungsprojektes geändert hat,
+b.
+nicht mehr gewährleistet ist, dass weder Dünger noch Pflanzenschutzmittel ins
+Gewässer gelangen können,
+c.
+andere wichtige Gründe vorliegen.
+4
+Zuständig für die Erteilung, den Entzug und die Anpassung von Ausnahmebewilligungen gemäss Absatz 2 und für die Bewilligung von Ausnahmen gemäss Artikel 41c Absatz 4bis GSchV ist die Dienststelle Umwelt und Energie. Sind die Bewilligungen zusammen mit der Genehmigung einer Nutzungsplanung oder der Bewilligung eines Wasserbauprojekts zu erteilen, zu entziehen oder anzupassen, ist der Regierungsrat zuständig.
+5
+
+Erwächst die Festlegung des Gewässerraums in der Nutzungsplanung zwischen dem
+1. Januar und dem 31. Juli eines Jahres in Rechtskraft, sind die Vorgaben zur Bewirtschaftung ab dem 1. Mai des nächsten Jahres einzuhalten. Tritt die Rechtskraft zwischen
+dem 1. August und dem 31. Dezember eines Jahres ein, sind die Vorgaben ab dem
+1. Mai des übernächsten Jahres einzuhalten.
 
 § 12 *
 
@@ -309,22 +365,16 @@ bei oberflächlichen Versickerungen und Versickerungen über die belebte
 Humusschicht (Versickerungsmulden): die Gemeinde,
 1
 
-9
-
-Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde
-die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch
-«Dienststelle Raum und Wirtschaft» ersetzt.
-
-6
-
 Nr. 703
+
+7
+
 2.
 
 bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die
 Dienststelle Umwelt und Energie,
-3.
-bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und
-Arbeit10,
+3. * bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: das Geschäftsfeld Wirtschaft
+und Arbeit des Sozialversicherungszentrums,
 4.
 in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 2
@@ -368,23 +418,16 @@ nicht verschmutztem Abwasser.
 
 …
 
-10
-
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel»
-durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-
-Nr. 703
-
-7
-
 5 Grundwasserschutz
 § 23
 
 Gewässerschutzbereiche
 Die Dienststelle Umwelt und Energie teilt das Kantonsgebiet in Gewässerschutzbereiche ein und erstellt die Gewässerschutzkarten.
 1
+
+8
+
+Nr. 703
 
 2
 
@@ -433,11 +476,6 @@ der Auflagefrist hinzuweisen.
 
 Den betroffenen Grundeigentümern und Bewirtschaftern sind der Plan des Schutzareals
 und die Nutzungsbeschränkungen mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
-
-8
-
-Nr. 703
-
 3
 
 Einsprachen gegen die Ausscheidung des Schutzareals sind während der Auflagefrist
@@ -445,6 +483,10 @@ mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen
 4
 
 Der Regierungsrat scheidet das Grundwasserschutzareal aus, legt die notwendigen Nutzungsbeschränkungen fest und entscheidet über allfällige Einsprachen.
+
+Nr. 703
+
+9
 
 § 27
 
@@ -496,15 +538,14 @@ die Regelung des Baus, des Betriebs und des Unterhalts der Abwasseranlagen und
 der Abwasserreinigungsanlagen,
 c.
 das Verfahren zur Erteilung von Anschlussbewilligungen,
+d.
+eine Liste der Stoffe, die nicht in die Kanalisation eingeleitet werden dürfen,
+e.
+die Regelung der Finanzierung der Siedlungsentwässerung nach dem Verursacherprinzip durch Erhebung von Gebühren und Beiträgen.
+
+10
 
 Nr. 703
-d.
-e.
-
-9
-
-eine Liste der Stoffe, die nicht in die Kanalisation eingeleitet werden dürfen,
-die Regelung der Finanzierung der Siedlungsentwässerung nach dem Verursacherprinzip durch Erhebung von Gebühren und Beiträgen.
 
 § 31 *
 
@@ -546,16 +587,6 @@ e.
 von Abwasser aus Industrie und Gewerbe.
 1
 
-11
-12
-
-SRL Nr. 735
-SRL Nr. 736
-
-10
-
-Nr. 703
-
 7 Gewässerschutz in der Landwirtschaft,
 Bodenschutz
 § 33 *
@@ -568,10 +599,22 @@ b.
 entscheidet über die Zulassung von Abfalldünger,
 c.
 stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
+1
+
+11
+12
+
+SRL Nr. 735
+SRL Nr. 736
+
+Nr. 703
+
+11
+
 2
+
 Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug.
 Sie hört dabei die Dienststelle Landwirtschaft und Wald sowie weitere interessierte Kreise an.
-1
 
 § 34 *
 
@@ -607,21 +650,11 @@ l.
 erlässt Sanierungsverfügungen,
 m.
 stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
-1
-
-13
-
-SR 910.91
-
-Nr. 703
-
-11
-
 2
-
 Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug.
 Sie hört dabei die Dienststelle Umwelt und Energie sowie weitere interessierte Kreise
 an.
+1
 
 § 35
 
@@ -632,6 +665,19 @@ Die Dienststelle Umwelt und Energie vollzieht die Vorschriften über die Bodenbe
 Vorbehalten bleiben die Tätigkeiten der Dienststelle Landwirtschaft und Wald 14 nach
 § 34.
 2
+
+13
+14
+
+SR 910.91
+Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
+2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft
+und Wald» ersetzt.
+
+12
+
+Nr. 703
 
 8 Schadendienste und Gewässerschutzpolizei
 § 36
@@ -661,17 +707,6 @@ Die Dienststelle Umwelt und Energie organisiert die Gewässerschutzpolizei.
 
 Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgaben gemäss den Artikeln 22 und 23 GSchG.
 
-14
-
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft
-und Wald» ersetzt.
-
-12
-
-Nr. 703
-
 10 Finanzierung
 10.1 Siedlungsentwässerung
 § 39
@@ -691,7 +726,13 @@ c.
 die Zinsen,
 d.
 der geplante Investitionsbedarf für Unterhalt, Sanierung und Ersatz sowie für Anpassungen an gesetzliche Anforderungen oder für betriebliche Optimierungen.
+
+Nr. 703
+
+13
+
 3
+
 Die Rückstellungen sind gemäss der vom Regierungsrat erlassenen Richtlinie zu bilden
 und ihre Bildung ist im Rahmen der Aufsicht gemäss § 102 Absatz 2 des Gemeindegesetzes15 periodisch zu prüfen. *
 
@@ -728,14 +769,6 @@ Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.40. *
 
 …*
 
-15
-
-SRL Nr. 150
-
-Nr. 703
-
-13
-
 4
 
 Übersteigen die für die Finanzierung der Abwasserentsorgung erforderlichen Gebühren
@@ -749,6 +782,14 @@ Die Dienststelle Landwirtschaft und Wald ermittelt aufgrund des landwirtschaftli
 Datenpools die Betriebe mit Nutztierhaltung, welche Überbestände aufweisen. Liegen
 über einen meldepflichtigen Betrieb keine Betriebsstrukturdaten vor, sorgt die Dienststelle für deren Erhebung.
 1
+
+15
+
+SRL Nr. 150
+
+14
+
+Nr. 703
 
 § 43 *
 
@@ -774,18 +815,11 @@ Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschu
 1
 
 § 45
-1
-
-16
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 1998 in Kraft. Sie ist zu veröffentlichen.
 
-G 1975 187 (SRL Nr. 703)
-
-14
-
-Nr. 703
+1
 
 Anhang 1: Tabelle für die Umrechnung der
 Entwässerungsobjekte in Einwohnergleichwerte zur
@@ -798,14 +832,32 @@ Entwässerungsobjekte
 
 pro
 
+Anzahl Einwohnergleichwerte
+
 Wohnhäuser
-1 Zimmer
 Schulhäuser
-4 Schüler/-innen
-Verwaltungsgebäude, Ge3 Beschäftigte
-schäftshäuser, Fabriken
+Verwaltungsgebäude, Geschäftshäuser, Fabriken
 (ohne Industrieabwasser),
 ohne Kantine
+
+1 Zimmer
+4 Schüler/-innen
+3 Beschäftigte
+
+1 EGW
+1 EGW
+1 EGW
+
+16
+
+G 1975 187 (SRL Nr. 703)
+
+Nr. 703
+Entwässerungsobjekte
+
+15
+pro
+
 Verwaltungsgebäude, Ge2 Beschäftigte
 schäftshäuser, Fabriken
 (ohne Industrieabwasser),
@@ -824,10 +876,6 @@ heime
 Anzahl Einwohnergleichwerte
 
 1 EGW
-1 EGW
-1 EGW
-
-1 EGW
 
 1 EGW
 1 EGW
@@ -835,9 +883,9 @@ Anzahl Einwohnergleichwerte
 1 EGW
 2 EGW
 
-Nr. 703
+16
 
-15
+Nr. 703
 
 Änderungstabelle - nach Paragraf
 Element
@@ -855,11 +903,15 @@ Erlass
 § 11a
 § 11a Abs. 2
 § 11b
+§ 11b Abs. 2
+§ 11bbis
 § 11c
 § 11c Abs. 1, a.
 § 11c Abs. 1bis
 § 11d
+§ 11e
 § 12
+§ 13 Abs. 1, b., 3.
 Titel 4
 § 14
 § 15
@@ -912,11 +964,15 @@ Beschlussdatum
 06.09.2011
 10.02.2012
 06.09.2011
+11.12.2018
+11.12.2018
 06.09.2011
 04.07.2017
 04.07.2017
 06.09.2011
+11.12.2018
 23.03.2004
+20.11.2018
 10.06.2003
 10.06.2003
 10.06.2003
@@ -969,11 +1025,15 @@ Inkrafttreten
 01.10.2011
 01.03.2012
 01.10.2011
+01.01.2019
+01.01.2019
 01.10.2011
 01.08.2017
 01.08.2017
 01.10.2011
+01.01.2019
 01.04.2004
+01.01.2019
 01.07.2003
 01.07.2003
 01.07.2003
@@ -1026,10 +1086,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1083,11 +1147,15 @@ G 2004 166
 G 2011 267
 G 2012 64
 G 2011 267
+G 2018-100
+G 2018-100
 G 2011 267
 G 2017-082
 G 2017-082
 G 2011 267
+G 2018-100
 G 2004 166
+G 2018-078
 G 2003 231
 G 2003 231
 G 2003 231
@@ -1125,9 +1193,9 @@ G 2015 226
 G 2004 166
 G 2004 166
 
-16
-
 Nr. 703
+
+17
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1186,6 +1254,10 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 09.01.2018
+20.11.2018
+11.12.2018
+11.12.2018
+11.12.2018
 
 Inkrafttreten
 01.01.1998
@@ -1243,6 +1315,10 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -1300,6 +1376,10 @@ Titel 4
 § 31 Abs. 1, a.
 § 31 Abs. 1, b.
 § 31 Abs. 2
+§ 13 Abs. 1, b., 3.
+§ 11b Abs. 2
+§ 11bbis
+§ 11e
 
 Änderung
 Erstfassung
@@ -1357,6 +1437,10 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 1997 311
@@ -1414,3 +1498,11 @@ G 2018-006
 G 2018-006
 G 2018-006
 G 2018-006
+G 2018-078
+G 2018-100
+G 2018-100
+G 2018-100
+
+18
+
+Nr. 703
