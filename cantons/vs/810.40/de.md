@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.40"
 title: "Verordnung über das Walliser Gesundheitsobservatorium"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2263/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Walliser Gesundheitsobservatorium
 
-vom 01.10.2014 (Stand 01.01.2017)
+vom 01.10.2014 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -172,7 +172,7 @@ verordnet:[^1]
 
 ###### Art. 12a \* Andere Aufgaben
 
-<sup>1</sup> Unter Vorbehalt von Interessenkonflikten kann das WGO mit Dritten oder mit dem Kanton Abkommen abschliessen, die sich auf der Erbringung von Leistungen im Bereich des Gesundheitswesens oder der Gesundheitsökonomie beziehen.
+<sup>1</sup> Unter Vorbehalt von Interessenkonflikten kann das WGO mit Dritten oder mit dem Kanton Abkommen abschliessen, die sich auf der Erbringung von Leistungen im Bereich des Gesundheitswesens oder der Gesundheitsökonomie beziehen. Diese Vereinbarungen bedürfen der vorherigen Genehmigung durch die Dienststelle für Gesundheitswesen. \*
 
 <sup>2</sup> Das WGO lädt prinzipiell alljährlich die Akteure des Walliser Gesundheitswesens an einer Informations- und Austauschtagung über seine Aktivitäten ein.
 
@@ -202,11 +202,15 @@ verordnet:[^1]
 
 <sup>1</sup> Das Departement gewährt Sicherheiten bis maximal in der Höhe von 30 Prozent des Jahresbudgets des WGO.
 
-###### Art. 16 Eigenkapital
+###### Art. 16 Eigenkapital und Ergebnis \*
 
-<sup>1</sup> Ausserhalb der staatlichen Finanzierung erwirtschafteter Einnahmenüberschuss wird dem Eigenkapital des WGO zugewiesen, bis maximal in der Höhe von 20 Prozent des jährlichen Betriebsbudgets.
+<sup>1</sup> Die Ertragsüberschüsse werden dem Eigenkapital des WGO zugewiesen, bis maximal in der Höhe von 10 Prozent des jährlichen Betriebsbudgets. \*
 
-<sup>2</sup> Das Eigenkapital kann für die in Artikel 3 aufgeführten Zwecke benutzt werden.
+<sup>2</sup> Erbrachte Dienstleistungen für Institutionen, die direkt oder indirekt von der Walliser öffentlichen Hand subventioniert werden, werden grundsätzlich zum Selbstkostenpreis verrechnet. Allfällige Ertragsüberschüsse werden von den Subventionen des Kantons abgezogen. \*
+
+<sup>3</sup> Die Zuweisung des Ergebnisses des WGO muss vorab vom Departement genehmigt werden. \*
+
+<sup>4</sup> Die Verwendung des Ergebnisvortrages des WGO wird dem Departement im Rahmen des Budgetverfahrens des Kantons unterbreitet. \*
 
 ###### Art. 17 Geschäftsbericht und Jahresrechnung
 
@@ -342,6 +346,12 @@ CSW BO/Abl. 39/2014, 41/2014
 | 07.12.2016 | 01.01.2017 | Art. 14 Abs. 1, g) | geändert | BO/Abl. 51/2016 |
 | 07.12.2016 | 01.01.2017 | Art. 14 Abs. 2 | aufgehoben | BO/Abl. 51/2016 |
 | 07.12.2016 | 01.01.2017 | Art. 17 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 13.02.2019 | 01.01.2019 | Art. 12a Abs. 1 | geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 | Titel geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 1 | geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 2 | geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 3 | eingefügt | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2019-016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -390,6 +400,7 @@ CSW BO/Abl. 39/2014, 41/2014
 | Art. 12 Abs. 3 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
 | Art. 12 Abs. 4 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
 | Art. 12a | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 12a Abs. 1 | 13.02.2019 | 01.01.2019 | geändert | RO/AGS 2019-016 |
 | Titel 5 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
 | Art. 13 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
 | Art. 14 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
@@ -398,6 +409,11 @@ CSW BO/Abl. 39/2014, 41/2014
 | Art. 14 Abs. 1, f) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
 | Art. 14 Abs. 1, g) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
 | Art. 14 Abs. 2 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 16 | 13.02.2019 | 01.01.2019 | Titel geändert | RO/AGS 2019-016 |
+| Art. 16 Abs. 1 | 13.02.2019 | 01.01.2019 | geändert | RO/AGS 2019-016 |
+| Art. 16 Abs. 2 | 13.02.2019 | 01.01.2019 | geändert | RO/AGS 2019-016 |
+| Art. 16 Abs. 3 | 13.02.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-016 |
+| Art. 16 Abs. 4 | 13.02.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-016 |
 | Art. 17 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
