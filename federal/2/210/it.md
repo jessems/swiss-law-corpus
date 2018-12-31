@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Codice civile svizzero
 
 210
 
-del 10 dicembre 1907 (Stato 1° gennaio 2018)
+del 10 dicembre 1907 (Stato 1° gennaio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 della Costituzione federale1 (Cost.);2
@@ -53,16 +53,13 @@ dei propri diritti come nell’adempimento dei propri obblighi.
 
 Art. 3
 una persona, la buona fede si presume.
-2 Nessuno può invocare la propria buona fede quando questa sia in-
+2 Nessuno può invocare la propria buona fede quando questa sia incompatibile con l’attenzione che le circostanze permettevano di esigere da lui.
 
-compatibile con l’attenzione che le circostanze permettevano di esigere da lui.
 Art. 4
-III.
-Apprezzamento
-del giudice
+III. Apprezzamento del
+giudice
 
 1 Il giudice è tenuto a decidere secondo il diritto e l’equità quando la
-
 legge si rimette al suo prudente criterio o fa dipendere la decisione
 dall’apprezzamento delle circostanze, o da motivi gravi.
 
@@ -182,7 +179,7 @@ b. Maggiore età
 È maggiorenne chi ha compiuto gli anni 18.
 Art. 156
 
-c. …
+c. ...
 
 Art. 167
 d. Capacità di
@@ -251,8 +248,8 @@ legale
 legale può essere espresso o tacito oppure consistere in una ratifica a
 posteriori.
 2 L’altra parte è liberata se la ratifica non interviene entro un congruo
-
 termine che può fissare essa stessa o far fissare dal giudice.
+
 Art. 19b14
 c. Difetto di
 ratifica
@@ -311,16 +308,13 @@ strettamente
 personali
 
 1 Le persone capaci di discernimento che non hanno l’esercizio dei
-
 diritti civili esercitano in piena autonomia i diritti strettamente personali; sono fatti salvi i casi nei quali la legge prevede il consenso del
 rappresentante legale.
 2 Il rappresentante legale agisce in nome delle persone incapaci di
 
 discernimento, sempre che un diritto non sia tanto strettamente connesso con la personalità da escludere ogni rappresentanza.
 Art. 19d16
-IIIbis.
-Limitazione
-dell’esercizio
+IIIbis. Limitazione dell’esercizio
 dei diritti civili
 
 L’esercizio dei diritti civili può essere limitato da una misura di protezione degli adulti.
@@ -388,9 +382,7 @@ l’intenzione di stabilirvisi durevolmente; la dimora a scopo di formazione o i
 cura, in un ospedale o in un penitenziario non costituisce di per sé
 domicilio.19
 
-2 Nessuno può avere contemporaneamente il suo domicilio in più luo-
-
-ghi.
+2 Nessuno può avere contemporaneamente il suo domicilio in più luoghi.
 3 Questa disposizione non si applica al domicilio d’affari.
 
 Art. 24
@@ -459,13 +451,11 @@ impegni
 eccessivi
 
 1 Nessuno può rinunciare, neppure in parte, alla capacità civile.
-2 Nessuno
-
-può alienare la propria libertà, né assoggettarsi nell’uso
+2 Nessuno può alienare la propria libertà, né assoggettarsi nell’uso
 della medesima ad una limitazione incompatibile col diritto o con la
 morale.
-Art. 2824
 
+Art. 2824
 II. Contro lesioni 1 Chi è illecitamente leso nella sua personalità può, a sua tutela, chieillecite
 dere l’intervento del giudice contro chiunque partecipi all’offesa.
 1. Principio
@@ -551,9 +541,8 @@ scritto o per via elettronica, o importunarlo in altro modo.
 l’attore può chiedere al giudice di farlo allontanare dall’abitazione per
 un periodo determinato. Questo periodo può essere prolungato una
 volta per motivi gravi.
-3 Il giudice può, per quanto appaia giustificato considerate tutte le cir-
+3 Il giudice può, per quanto appaia giustificato considerate tutte le circostanze:
 
-costanze:
 1.
 
 obbligare l’attore a versare un’indennità adeguata all’autore
@@ -569,7 +558,7 @@ gli obblighi derivanti dal contratto di locazione.
 immediato dell’autore della lesione dall’abitazione comune in caso di
 crisi e disciplinano la procedura.
 Art. 28c a 28f28
-3. …
+3. ...
 
 Art. 28g29
 4. Diritto
@@ -628,13 +617,12 @@ c. Procedura
 responsabile del mezzo di comunicazione entro venti giorni dal momento in cui ha preso conoscenza dell’esposizione dei fatti contestata,
 ma in ogni caso entro tre mesi dalla divulgazione.
 2 L’impresa comunica senza indugio all’interessato quando diffonderà
-
 la risposta o perché la rifiuta.
+
 Art. 28k33
 d. Diffusione
 
 1 La risposta dev’essere diffusa al più presto e in modo da raggiungere
-
 la stessa cerchia di persone cui era diretta l’esposizione di fatti contestata.
 2 La risposta deve essere designata come tale; l’impresa responsabile
 
@@ -650,7 +638,7 @@ del giudice
 
 l’esercizio del diritto di risposta, rifiuta la risposta o non la diffonde
 correttamente, l’interessato può rivolgersi al giudice.
-2 …35
+2 ...35
 
 31
 32
@@ -761,9 +749,8 @@ prova
 
 sia morta, o sia vissuta in un certo momento, o sia sopravvissuta ad
 un’altra persona, deve fornirne la prova.
-2 Se non può essere fornita la prova che di più persone una sia soprav-
+2 Se non può essere fornita la prova che di più persone una sia sopravvissuta all’altra, si ritengono morte simultaneamente.
 
-vissuta all’altra, si ritengono morte simultaneamente.
 Art. 33
 2. Mezzi
 di prova
@@ -793,20 +780,18 @@ Art. 35
 pericolo imminente di morte o perché è da lungo tempo assente senza
 che se ne abbiano notizie, il giudice può dichiararne la scomparsa, ad
 istanza di chiunque invochi un diritto desumibile dalla sua morte.
-2 …41
+2 ...41
 
 Art. 36
 2. Procedura
 
 1 L’istanza può essere fatta dopo un anno almeno dalla sparizione in
-
 pericolo di morte, o dopo cinque anni dall’ultima notizia.
 2 Il giudice deve diffidare con adeguate pubblicazioni tutti coloro che
 
 potessero dar notizie intorno alla persona sparita od assente ad annunciarsi entro un dato termine.
-3 Questo termine dev’essere di almeno un anno dalla prima pubblica-
+3 Questo termine dev’essere di almeno un anno dalla prima pubblicazione.
 
-zione.
 Art. 37
 3. Caducità
 della istanza
@@ -840,24 +825,23 @@ pericolo di morte o dell’ultima notizia.
 3 La dichiarazione della scomparsa scioglie il matrimonio.42
 
 Capo secondo:43 Degli atti dello stato civile
-Art. 39
-A. Registri
+Art. 3944
+A. Registro
 I. In genere
 
-1 Per la documentazione dello stato civile si tengono appositi registri
-
-elettronici.44
+1 Lo stato civile è documentato in un registro elettronico (registro dello
+stato civile).
 2 Lo stato civile comprende in particolare i dati seguenti:
 
 1.
 
-i fatti dello stato civile che toccano direttamente una persona,
-quali nascita, matrimonio, morte;
+i fatti dello stato civile come nascita, matrimonio, registrazione
+di un’unione domestica, morte;
 
 2.
 
-lo statuto personale e familiare di una persona, come maggiore
-età, filiazione e vincolo coniugale;
+lo statuto personale e familiare come maggiore età, filiazione,
+vincolo coniugale, unione domestica registrata;
 
 3.
 
@@ -881,7 +865,7 @@ care i dati necessari alla documentazione dello stato civile.
 2 Esso può prescrivere che per le infrazioni all’obbligo di notificazione
 
 sia comminata una multa.
-3 …46
+3 ...46
 
 42
 43
@@ -895,8 +879,8 @@ Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU
 FF 1996 I 1).
 Nuovo testo giusta il n. I 1 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118; FF 1996 I 1).
-Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello
-stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro
+fondiario), in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
 Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello
 stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
 Abrogato dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato
@@ -923,8 +907,7 @@ obbligo di dire la verità e lo avverte delle conseguenze penali di una
 falsa dichiarazione.
 Art. 42
 
-IV.
-Rettificazione
+IV. Rettificazione
 1. Da parte
 del giudice
 
@@ -935,8 +918,8 @@ controversi, nonché la rettificazione o la radiazione di un’iscrizione. Il
 giudice sente le autorità cantonali di vigilanza interessate e notifica
 loro la sentenza.
 2 Sono del pari legittimate a promuovere azione le autorità cantonali di
-vigilanza.
 
+vigilanza.
 Art. 43
 2. Da parte delle
 autorità dello
@@ -944,7 +927,6 @@ stato civile
 
 Le autorità dello stato civile rettificano d’ufficio errori che dipendono
 da sbaglio o disattenzione manifesti.
-Art. 43a47
 
 V. Protezione
 e divulgazione
@@ -952,10 +934,10 @@ dei dati
 
 1 Il
 
+Art. 43a47
 Consiglio federale provvede, nell’ambito della documentazione
 dello stato civile, alla tutela della personalità e dei diritti fondamentali
 delle persone i cui dati sono oggetto di elaborazione.
-
 2 Disciplina la divulgazione di dati a privati che possono dimostrare un
 
 interesse diretto degno di protezione.
@@ -1006,11 +988,58 @@ il servizio federale competente per la ricerca di persone scomparse53;
 
 5.54 il Servizio delle attività informative della Confederazione per
 individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera
-a della legge federale del 25 settembre 201555 sulle attività
-informative.
+a della legge federale del 25 settembre 201555 sulle attività informative;
+6.56 le autorità competenti per la tenuta dei registri cantonali e comunali degli abitanti ai sensi della legge del 23 giugno 200657
+sull’armonizzazione dei registri;
+7.58 il servizio federale competente per la tenuta del registro centrale degli assicurati di cui all’articolo 71 capoverso 4 lettera a
+della legge federale del 20 dicembre 194659 sull’assicurazione
+per la vecchiaia e per i superstiti;
+8.60 i servizi federali competenti per la gestione del registro degli
+Svizzeri all’estero di cui all’articolo 4 capoverso 1 della legge
+federale del 24 marzo 200061 sul trattamento di dati personali
+in seno al Dipartimento federale degli affari esteri.
+
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+
+14
+
+RS 143.1
+Nuovo testo giusta il n. 4 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
+polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+RS 361
+Vedi ora l’art. 365.
+Attualmente l’Ufficio federale di polizia.
+Introdotto dal n. II 4 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore
+dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+RS 121
+Introdotto dal n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario),
+in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+RS 431.02
+Introdotto dal n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario),
+in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+RS 831.10
+Introdotto dal n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario),
+in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+RS 235.2
+
+210
+
+Codice civile svizzero
+
 Art. 44
-B.
-Organizzazione
+B. Organizzazione
 I. Autorità dello
 stato civile
 1. Ufficiali dello
@@ -1043,32 +1072,8 @@ Art. 45
 2. Autorità
 di vigilanza
 
-49
-50
-51
-52
-53
-54
-55
-
-14
-
 1 Ogni Cantone designa l’autorità di vigilanza.
 2 Questa autorità ha in particolare le seguenti incombenze:
-
-RS 143.1
-Nuovo testo giusta il n. 4 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
-polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-RS 361
-Vedi ora l’art. 365.
-Attualmente l’Ufficio federale di polizia.
-Introdotto dal n. II 4 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore
-dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-RS 121
-
-210
-
-Codice civile svizzero
 
 1.
 
@@ -1087,42 +1092,82 @@ del matrimonio;
 
 decide circa il riconoscimento e la trascrizione dei fatti concernenti lo stato civile avvenuti all’estero, nonché delle decisioni relative allo stato civile prese da autorità estere;
 
-5.56 assicura la formazione e la formazione continua delle persone
+5.62 assicura la formazione e la formazione continua delle persone
 operanti nell’ambito dello stato civile.
 3 La Confederazione esercita l’alta vigilanza. Può impugnare le deci-
 
-sioni degli ufficiali dello stato civile e delle autorità di vigilanza mediante i rimedi giuridici cantonali.57
-Art. 45a58
-Ia. Banca dati
+sioni degli ufficiali dello stato civile e delle autorità di vigilanza mediante i rimedi giuridici cantonali.63
+Art. 45a64
+Ia. Sistema
 centrale
+d’informazione
+sulle persone
 
-1 La Confederazione gestisce per i Cantoni una banca dati centrale.
-2 La banca dati è finanziata dai Cantoni. I costi sono ripartiti in base al
+62
+63
+64
 
-numero di abitanti.
-3 Nei limiti della legge e con la partecipazione dei Cantoni, il Consi-
+1 La Confederazione gestisce e sviluppa un sistema centrale d’infor-
 
-glio federale disciplina:
+mazione sulle persone per la tenuta del registro dello stato civile.
+2 La Confederazione si assume i costi di gestione e sviluppo.
+
+Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello
+stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato
+civile (RU 2004 2911; FF 2001 1417). Nuovo testo giusta il n. I 1 della LF del 15 dic.
+2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 (RU 2018
+4017; FF 2014 3059).
+
+15
+
+210
+
+Codice civile svizzero
+
+3 I Cantoni versano alla Confederazione un emolumento annuo per
+
+l’uso del sistema a scopi inerenti allo stato civile.
+4 La Confederazione coinvolge i Cantoni nello sviluppo del sistema.
+
+Fornisce loro il sostegno tecnico per l’uso del sistema.
+5 Con la partecipazione dei Cantoni, il Consiglio federale disciplina:
+
 1.
 
-la procedura di collaborazione;
+i dettagli relativi al coinvolgimento dei Cantoni nello sviluppo
+del sistema;
 
 2.
 
-i diritti di accesso delle autorità dello stato civile;
+l’ammontare dell’emolumento versato dai Cantoni per l’uso
+del sistema;
 
 3.
 
-le misure organizzative e tecniche necessarie per garantire la
-protezione e la sicurezza dei dati;
+i diritti di accesso delle autorità dello stato civile e degli altri
+servizi aventi accesso al sistema;
 
 4.
 
-l’archiviazione.
+la collaborazione operativa tra la Confederazione e i Cantoni;
 
+5.
+
+le misure tecniche e organizzative necessarie per garantire la
+protezione e la sicurezza dei dati;
+
+6.
+
+l’archiviazione dei dati.
+
+6 Il Consiglio federale può prescrivere che i costi delle prestazioni
+
+fornite a terzi per scopi non inerenti allo stato civile siano loro addebitati.
 Art. 46
-II.
-Responsabilità
+II. Responsabilità
 
 1 Chi è stato illecitamente danneggiato da persone operanti nell’ambito
 
@@ -1133,27 +1178,9 @@ giustifichi, la riparazione morale.
 
 persone che hanno causato il danno intenzionalmente o per grave
 negligenza.
-
-56
-57
-58
-
-Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
-vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-Nuovo testo giusta il n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello
-stato civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
-Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato
-civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
-
-15
-
-210
-
-Codice civile svizzero
-
 3 Alle persone impiegate dalla Confederazione si applica la legge del
 
-14 marzo 1958 sulla responsabilità59.
+14 marzo 1958 sulla responsabilità65.
 Art. 47
 III. Misure
 disciplinari
@@ -1164,9 +1191,18 @@ cantonale di vigilanza reprime disciplinarmente le trasgressioni intenzionali o 
 dalle persone operanti negli uffici dello stato civile.
 
 2 Le sanzioni disciplinari consistono nell’ammonimento, nella multa
-
 fino a franchi 1 000 oppure, in casi gravi, nella destituzione.
 3 È fatta salva l’azione penale.
+
+65
+
+16
+
+RS 170.32
+
+210
+
+Codice civile svizzero
 
 Art. 48
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
@@ -1180,7 +1216,7 @@ i registri da tenere e i dati da registrare;
 
 2.
 
-l’utilizzazione del numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 194660 sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai fini
+l’utilizzazione del numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 194666 sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai fini
 dello scambio elettronico di dati tra i registri ufficiali di persone;
 
 3.
@@ -1189,26 +1225,18 @@ la tenuta dei registri;
 
 4.
 
-la vigilanza.61
+la vigilanza.67
 
 3 Per garantire un’esecuzione tecnicamente corretta il Consiglio fede-
 
 rale può stabilire esigenze minime per la formazione e la formazione
 continua delle persone operanti nell’ambito dello stato civile, nonché
-per il tasso d’occupazione degli ufficiali dello stato civile.62
+per il tasso d’occupazione degli ufficiali dello stato civile.68
 4 Stabilisce gli emolumenti da riscuotere in materia di stato civile.
 5 Determina a quali condizioni è possibile procedere per via elettro-
 
 nica:
 1.
-
-59
-60
-61
-62
-63
-
-16
 
 alla notificazione di fatti dello stato civile;
 
@@ -1219,20 +1247,7 @@ al rilascio di dichiarazioni concernenti lo stato civile;
 3.
 
 alla notificazione di comunicazioni e al rilascio di estratti dei
-registri.63
-
-RS 170.32
-RS 831.10
-Nuovo testo giusta il n. 2 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
-Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
-vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato
-civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
-
-Codice civile svizzero
-
-210
+registri.69
 
 Art. 49
 II. Diritto
@@ -1247,6 +1262,24 @@ d’esecuzione.
 persone operanti nell’ambito dello stato civile, devono essere approvate dalla Confederazione.
 Art. 50 e 51
 Abrogati
+66
+67
+68
+69
+
+RS 831.10
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
+Nuovo testo giusta il n. 8 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato
+civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
+
+17
+
+210
+
+Codice civile svizzero
 
 Titolo secondo: Delle persone giuridiche
 Capo primo: Disposizioni generali
@@ -1258,7 +1291,7 @@ A. Personalità
 nomi e destinati ad un fine particolare conseguono il diritto alla personalità mediante l’iscrizione nel registro di commercio.
 2 Le corporazioni, gli istituti di diritto pubblico e le associazioni che
 
-non si prefiggono uno scopo economico non abbisognano dell’iscrizione.64
+non si prefiggono uno scopo economico non abbisognano dell’iscrizione.70
 3 Le unioni di persone e gli istituti che si propongono uno scopo illeci-
 
 to od immorale non possono ottenere la personalità.
@@ -1274,27 +1307,15 @@ C. Esercizio
 dei diritti civili
 I. Condizioni
 
-64
-
 Le persone giuridiche hanno l’esercizio dei diritti civili tosto che siano
 costituiti gli organi a ciò necessari conformemente alla legge ed agli
 statuti.
 
-Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle
-Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
-1° gen. 2016 (RU 2015 1389; FF 2014 563).
-
-17
-
-210
-
-Codice civile svizzero
-
-Art. 55
 II. Modo
 
 1 Gli organi della persona giuridica sono chiamati ad esprimerne la
 
+Art. 55
 volontà.
 2 Essi obbligano la persona giuridica così nella conclusione dei negozi
 
@@ -1302,12 +1323,30 @@ giuridici, come per effetto di altri atti od omissioni.
 3 Le persone che agiscono sono inoltre responsabili personalmente per
 
 la loro colpa.
-Art. 5665
+Art. 5671
 D. Sede
 
-La sede delle persone giuridiche, salvo diversa disposizione degli statuti, è nel luogo dove si tiene la loro amministrazione.
-Art. 57
+70
 
+71
+
+18
+
+La sede delle persone giuridiche, salvo diversa disposizione degli statuti, è nel luogo dove si tiene la loro amministrazione.
+
+Nuovo testo giusta il n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle
+Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
+1° gen. 2016 (RU 2015 1389; FF 2014 563).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+
+Codice civile svizzero
+
+210
+
+Art. 57
 E. Cessazione
 della personalità
 I. Devoluzione
@@ -1317,14 +1356,11 @@ del patrimonio
 
 enti pubblici (Confederazione, Cantone, Comune) ai quali è appartenuta secondo la sua destinazione, salvo che sia altrimenti disposto
 dalla legge, dagli statuti, dall’atto di fondazione o dai suoi organi competenti.
-2 Il
-
-patrimonio dev’essere applicato a uno scopo quanto possibile
-affine a quello precedentemente seguito.66
-
+2 Il patrimonio dev’essere applicato a uno scopo quanto possibile
+affine a quello precedentemente seguito.72
 3 Qualora una persona giuridica venga sciolta perché si propone un
 
-fine immorale o illecito, il patrimonio decade a favore degli enti pubblici nonostante ogni contraria disposizione.67
+fine immorale o illecito, il patrimonio decade a favore degli enti pubblici nonostante ogni contraria disposizione.73
 Art. 58
 II. Liquidazione
 
@@ -1342,36 +1378,14 @@ Art. 59
 ecclesiastico sono riservate le disposizioni di diritto pubblico della
 Confederazione e dei Cantoni.
 2 Le unioni di persone che hanno un fine economico soggiacciono alle
-
 disposizioni del diritto federale circa le società e le cooperative.
-65
-
-66
-67
-
-18
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-
-210
-
-Codice civile svizzero
-
 3 I patriziati e simili corporazioni rimangono soggetti alle disposizioni
 
 del diritto cantonale.
 
 Capo secondo: Delle associazioni
 Art. 60
-A. Loro
-costituzione
+A. Loro costituzione
 I. Unioni
 corporative
 
@@ -1382,14 +1396,27 @@ conseguono la personalità tosto che la volontà di costruire una corporazione r
 2 Gli statuti devono essere stesi in forma scritta e contenere le neces-
 
 sarie disposizioni circa il fine, i mezzi e gli organi dell’associazione.
+
+72
+73
+
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+
+19
+
+210
+
+Codice civile svizzero
+
 Art. 61
 II. Iscrizione
 nel registro di
 commercio
 
-1 Approvati gli statuti e costituita la direzione, l’associazione è auto-
-
-rizzata a farsi iscrivere nel registro di commercio.
+1 Approvati gli statuti e costituita la direzione, l’associazione è autorizzata a farsi iscrivere nel registro di commercio.
 2 L’iscrizione è obbligatoria se l’associazione:
 
 1.
@@ -1399,7 +1426,7 @@ commerciale;
 
 2.
 
-sottostà all’obbligo di revisione.68
+sottostà all’obbligo di revisione.74
 
 3 Per ottenere l’iscrizione devono essere deposti gli statuti ed indicati i
 
@@ -1421,23 +1448,8 @@ l’associazione e i suoi membri, si applicano le disposizioni che seguono.
 2 Gli statuti non possono derogare a quelle disposizioni la cui osser-
 
 vanza è prescritta per legge.
-
-68
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-
-19
-
-210
-
-Codice civile svizzero
-
 Art. 64
-B. Loro
-organizzazione
+B. Loro organizzazione
 I. Assemblea
 sociale
 1. Funzioni e
@@ -1461,16 +1473,29 @@ organi dell’associazione.
 può sempre revocare, impregiudicate le ragioni che loro competessero
 per contratto.
 3 Il diritto di revoca esiste per legge nei casi in cui sia giustificato da
-
 gravi motivi.
+74
+
+20
+
+Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+
+Codice civile svizzero
+
+210
+
 Art. 66
 3. Risoluzioni
 sociali
 a. Forma
 
 1 Le risoluzioni sociali sono prese dall’assemblea.
-2 L’annuenza scritta di tutti i soci ad una proposta è parificata alla risoluzione sociale, quand’anche non sia stata tenuta un’assemblea.
+2 L’annuenza scritta di tutti i soci ad una proposta è parificata alla riso-
 
+luzione sociale, quand’anche non sia stata tenuta un’assemblea.
 Art. 67
 b. Diritto di voto
 e maggioranza
@@ -1486,33 +1511,50 @@ Art. 68
 c. Esclusione dal
 diritto di voto
 
-20
-
 Nelle risoluzioni sociali concernenti un interesse privato od una controversia giuridica fra la società da una parte ed un socio, il suo coniuge od un suo parente in linea retta dall’altra parte, il socio è escluso per
 legge dal diritto di voto.
+Art. 69
+
+II. Direzione
+1. Diritti e doveri
+in generale75
+
+La direzione ha il diritto e il dovere di curare gli interessi dell’associazione e di rappresentarla secondo le facoltà concesse dagli statuti.
+Art. 69a76
+
+2. Contabilità
+
+75
+
+76
+
+77
+
+La direzione tiene i libri di commercio dell’associazione. Le disposizioni del Codice delle obbligazioni77 concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
+
+Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali (RU 2007 4791; FF 2002
+2841, 2004 3545). Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011 (Diritto
+contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+RS 220
+
+21
 
 210
 
 Codice civile svizzero
 
-Art. 69
-II. Direzione
-1. Diritti e doveri
-in generale69
-
-La direzione ha il diritto e il dovere di curare gli interessi dell’associazione e di rappresentarla secondo le facoltà concesse dagli statuti.
-Art. 69a70
-
-2. Contabilità
-
-La direzione tiene i libri di commercio dell’associazione. Le disposizioni del Codice delle obbligazioni71 concernenti la contabilità commerciale e la presentazione dei conti si applicano per analogia.
-
+Art. 69b78
 III. Ufficio di
 revisione
 
 1 L’associazione deve far verificare la sua contabilità mediante revi-
 
-Art. 69b72
 sione ordinaria, effettuata da un ufficio di revisione, se due dei valori
 seguenti sono oltrepassati per due esercizi consecutivi:
 1.
@@ -1531,48 +1573,13 @@ cifra d’affari di 20 milioni di franchi;
 
 sione limitata, effettuata da un ufficio di revisione, se un socio personalmente responsabile o tenuto ad eseguire versamenti suppletivi lo
 chiede.
-3 Le disposizioni del Codice delle obbligazioni73 sull’ufficio di revi-
+3 Le disposizioni del Codice delle obbligazioni79 sull’ufficio di revi-
 
 sione nell’ambito della società anonima si applicano per analogia.
-4 Negli altri casi, gli statuti e l’assemblea sociale74 possono discipli-
+4 Negli altri casi, gli statuti e l’assemblea sociale80 possono discipli-
 
 nare liberamente la revisione.
-
-69
-
-70
-
-71
-72
-
-73
-74
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali (RU 2007 4791; FF 2002
-2841, 2004 3545). Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011 (Diritto
-contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
-RS 220
-Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-RS 220
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL;
-RS 171.10).
-
-21
-
-210
-
-Codice civile svizzero
-
-Art. 69c75
+Art. 69c81
 IV. Lacune nell’organizzazione
 
 1 Se l’associazione è priva di uno degli organi prescritti, un socio o un
@@ -1594,15 +1601,39 @@ doveri dei soci
 I. Ammissione
 e dimissione
 
+78
+
+79
+80
+81
+
+22
+
 1 L’ammissione di nuovi soci può avvenire in ogni tempo.
 2 Il diritto di dimettersi è garantito per legge, purché la dimissione ne
-
 sia annunciata almeno sei mesi prima della fine dell’anno solare, o se è
+
+Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+RS 220
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL;
+RS 171.10).
+Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+
+Codice civile svizzero
+
+210
+
 previsto un periodo amministrativo, sei mesi prima dell’anno della fine
 di questo.
 3 La qualità di socio non si può alienare né trasmettere per successione.
 
-Art. 7176
+Art. 7182
 II. Contributi
 
 Se gli statuti lo prevedono, i soci possono essere tenuti a versare contributi.
@@ -1611,7 +1642,6 @@ Art. 72
 III. Esclusione
 
 1 Gli statuti possono stabilire i motivi per i quali un socio può essere
-
 escluso, come possono permetterne l’esclusione anche senza indicazione del motivo.
 2 In questi casi il motivo dell’esclusione non può essere contestato in
 
@@ -1623,27 +1653,10 @@ Art. 73
 IV. Effetti della
 dimissione e
 dell’esclusione
-75
-
-76
-
-22
 
 1 I soci che si sono dimessi o che sono stati esclusi non hanno alcun
 
 diritto sul patrimonio sociale.
-
-Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
-Nuovo testo giusta il n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei
-membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
-
-Codice civile svizzero
-
-210
-
 2 Essi sono tenuti alle contribuzioni per il tempo durante il quale hanno
 
 fatto parte dell’associazione.
@@ -1660,19 +1673,31 @@ soci
 
 Ogni socio ha, per legge, il diritto di contestare davanti al giudice le
 risoluzioni contrarie alla legge od agli statuti ch’egli non abbia consentite, entro un mese da quando ne ha avuto conoscenza.
-Art. 75a77
+Art. 75a83
 
-Cbis.
-Responsabilità
+Cbis. Responsabilità
+
+82
+83
 
 Il patrimonio sociale risponde delle obbligazioni dell’associazione.
 Salvo disposizione contraria degli statuti, tale responsabilità è esclusiva.
-Art. 76
 
+Nuovo testo giusta il n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei
+membri di associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
+Introdotto dal n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di
+associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
+
+23
+
+210
+
+Codice civile svizzero
+
+Art. 76
 D. Scioglimento
 I. Modi
-1. Per
-risoluzione
+1. Per risoluzione
 
 Lo scioglimento dell’associazione può in ogni tempo essere pronunciato dall’assemblea.
 Art. 77
@@ -1693,20 +1718,9 @@ Art. 79
 II. Cancellazione
 dal registro
 
-77
-
 Se l’associazione è iscritta nel registro di commercio, la direzione od il
 giudice devono comunicare lo scioglimento all’ufficiale del registro
 per la cancellazione.
-
-Introdotto dal n. I della LF del 17 dic. 2004 (Determinazione dei contributi dei membri di
-associazioni), in vigore dal 1° giu. 2005 (RU 2005 2117; FF 2004 4277 4285).
-
-23
-
-210
-
-Codice civile svizzero
 
 Capo terzo: Delle fondazioni
 Art. 80
@@ -1720,48 +1734,74 @@ Art. 81
 II. Forma
 
 1 La fondazione è costituita per atto pubblico o per disposizione a
-
 causa di morte.
 2 L’iscrizione nel registro di commercio si eseguisce secondo l’atto di
 
-fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.78
+fondazione od, occorrendo, secondo le istruzioni dell’autorità di vigilanza; indica inoltre i nomi dei membri dell’amministrazione.84
 3 L’autorità che procede alla pubblicazione della disposizione a causa
+di morte comunica all’ufficiale del registro di commercio la costituzione della fondazione.85
 
-di morte comunica all’ufficiale del registro di commercio la costituzione della fondazione.79
-Art. 82
-III.
-Contestazione
-
-La fondazione può essere contestata dagli eredi o creditori del fondatore al pari di una donazione.
-Art. 8380
-
-B.
-Organizzazione
-I. In genere
-
-Gli organi della fondazione ed il modo di amministrarla sono determinati dall’atto di fondazione.
-Art. 83a81
-
-II. Contabilità
-
-78
-79
-80
-
-81
-
-82
+84
+85
 
 24
-
-L’organo superiore della fondazione tiene i libri di commercio della
-fondazione. Le disposizioni del Codice delle obbligazioni82 concernenti la contabilità commerciale e la presentazione dei conti si applicano
-per analogia.
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore
 dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
 Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+
+Codice civile svizzero
+
+210
+
+Art. 82
+III. Contestazione
+
+La fondazione può essere contestata dagli eredi o creditori del fondatore al pari di una donazione.
+Art. 8386
+
+B. Organizzazione
+I. In genere
+
+Gli organi della fondazione ed il modo di amministrarla sono determinati dall’atto di fondazione.
+Art. 83a87
+
+II. Contabilità
+
+L’organo superiore della fondazione tiene i libri di commercio della
+fondazione. Le disposizioni del Codice delle obbligazioni88 concernenti la contabilità commerciale e la presentazione dei conti si applicano
+per analogia.
+Art. 83b89
+
+III. Ufficio
+di revisione
+1. Obbligo
+di revisione
+e diritto applicabile
+
+1 L’organo superiore della fondazione designa un ufficio di revisione.
+2 L’autorità di vigilanza può liberare la fondazione dall’obbligo di
+designare un ufficio di revisione. Il Consiglio federale ne definisce le
+condizioni.
+3 Salvo disposizioni particolari vigenti per le fondazioni, si applicano
+
+per analogia le disposizioni del Codice delle obbligazioni90 sull’ufficio
+di revisione nell’ambito della società anonima.
+4 Se
+
+la fondazione è tenuta a far effettuare una revisione limitata,
+l’autorità di vigilanza può imporle di procedere a una revisione ordinaria se necessario per valutarne affidabilmente la situazione patrimoniale e reddituale.
+
+86
+
+87
+
+88
+89
+
+90
+
 Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
 garanzia limitata; adeguamento del diritto della società anonima, della società
 cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
@@ -1770,36 +1810,20 @@ Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni) (RU 2
 FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 23 dic. 2011
 (Diritto contabile), in vigore dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 RS 220
+Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545;
+FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto
+della società a garanzia limitata; adeguamento del diritto della società anonima, della
+società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+RS 220
+
+25
 
 210
 
 Codice civile svizzero
 
-Art. 83b83
-III. Ufficio
-di revisione
-1. Obbligo
-di revisione
-e diritto
-applicabile
-
-1 L’organo superiore della fondazione designa un ufficio di revisione.
-2 L’autorità
-
-di vigilanza può liberare la fondazione dall’obbligo di
-designare un ufficio di revisione. Il Consiglio federale ne definisce le
-condizioni.
-
-3 Salvo disposizioni particolari vigenti per le fondazioni, si applicano
-
-per analogia le disposizioni del Codice delle obbligazioni84 sull’ufficio
-di revisione nell’ambito della società anonima.
-4 Se
-
-la fondazione è tenuta a far effettuare una revisione limitata,
-l’autorità di vigilanza può imporle di procedere a una revisione ordinaria se necessario per valutarne affidabilmente la situazione patrimoniale e reddituale.
-Art. 83c85
-
+Art. 83c91
 2. Rapporto
 con l’autorità
 di vigilanza
@@ -1807,12 +1831,12 @@ di vigilanza
 L’ufficio di revisione trasmette all’autorità di vigilanza una copia della
 relazione di revisione e di tutte le comunicazioni importanti destinate
 alla fondazione.
-Art. 83d86
 
 IV. Lacune nell’organizzazione
 
 1 Se l’organizzazione prevista non è sufficiente, se la fondazione è
 
+Art. 83d92
 priva di uno degli organi prescritti o se uno di tali organi non è composto conformemente alle prescrizioni, l’autorità di vigilanza prende le
 misure necessarie. Essa può in particolare:
 1.
@@ -1826,35 +1850,6 @@ nominare l’organo mancante o un commissario.
 2 Se non è possibile organizzare la fondazione conformemente al suo
 
 fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.
-
-83
-
-84
-85
-
-86
-
-Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545;
-FF 2003 7053 7093). Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto
-della società a garanzia limitata; adeguamento del diritto della società anonima, della
-società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-RS 220
-Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
-Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
-limitata; adeguamento del diritto della società anonima, della società cooperativa,
-del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
-(RU 2007 4791; FF 2002 2841, 2004 3545).
-
-25
-
-210
-
-Codice civile svizzero
-
 3 La fondazione si assume le spese di queste misure. L’autorità di
 
 vigilanza può obbligarla a versare un anticipo alle persone nominate.
@@ -1870,11 +1865,35 @@ fondazioni sono sottoposte alla vigilanza degli enti pubblici
 (Confederazione, Cantone o Comune) a cui appartengono per la loro
 destinazione.
 
-1bis I Cantoni possono sottoporre alla vigilanza della competente autorità cantonale le fondazioni di pertinenza comunale.87
-2 L’autorità di vigilanza provvede affinché i beni siano impiegati con-
+1bis I Cantoni possono sottoporre alla vigilanza della competente auto-
 
-formemente al fine della fondazione.
-Art. 84a88
+rità cantonale le fondazioni di pertinenza comunale.93
+2 L’autorità di vigilanza provvede affinché i beni siano impiegati conformemente al fine della fondazione.
+
+91
+
+92
+
+93
+
+26
+
+Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa,
+del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791; FF 2002 2841, 2004 3545).
+Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+
+Codice civile svizzero
+
+210
+
+Art. 84a94
 Cbis. Misure
 in caso di
 eccedenza
@@ -1903,39 +1922,44 @@ l’autorità di vigilanza prende essa stessa le misure occorrenti.
 di esecuzione forzata; le disposizioni del diritto della società anonima
 concernenti la dichiarazione o il differimento del fallimento sono
 applicabili per analogia.
-
-87
-88
-
-26
-
-Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-
-Codice civile svizzero
-
-210
-
-Art. 84b89
-Art. 8590
-D.
-Modificazione
+Art. 84b95
+Art. 8596
+D. Modificazione
 I. Dell’organizzazione
+
+94
+95
+
+96
 
 L’autorità federale o cantonale competente può, su proposta dell’autorità di vigilanza e sentito l’organo superiore della fondazione, modificare l’organizzazione della fondazione quando ciò sia urgentemente
 richiesto per la conservazione del patrimonio o per il mantenimento
 del fine.
-Art. 86
 
+Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545;
+FF 2003 7053 7093). Abrogato dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della
+società a garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore
+dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+
+27
+
+210
+
+Codice civile svizzero
+
+Art. 86
 II. Del fine
 1. Su proposta
 dell’autorità di
 vigilanza o
 dell’organo
 superiore della
-fondazione91
+fondazione97
 
 1 L’autorità federale o cantonale competente può, su proposta dell’au-
 
@@ -1943,11 +1967,11 @@ torità di vigilanza o dell’organo superiore della fondazione, modificare
 il fine della fondazione se questo ha assunto un carattere o sortito un
 effetto affatto diverso da quello che aveva in origine, cosicché la
 fondazione manifestamente più non corrisponda all’intenzione del
-fondatore.92
+fondatore.98
 2 Nelle stesse circostanze possono essere tolti o modificati gli oneri o
 
 le condizioni della fondazione che ne pregiudicano il fine.
-Art. 86a93
+Art. 86a99
 2. Su richiesta
 del fondatore o
 in virtù di una
@@ -1963,61 +1987,48 @@ a causa di morte se tale possibilità è stata prevista nell’atto di fondazion
 2 Se la fondazione persegue uno scopo pubblico o di utilità pubblica
 
 secondo l’articolo 56 lettera g della legge federale del 14 dicembre
-199094 sull’imposta federale diretta, anche il nuovo fine dev’essere
+1990100 sull’imposta federale diretta, anche il nuovo fine dev’essere
 pubblico o di utilità pubblica.
-
-89
-
-90
-91
-92
-93
-94
-
-Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni (RU 2005 4545;
-FF 2003 7053 7093). Abrogato dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della
-società a garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore
-dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore
-dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore
-dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-RS 642.11
-
-27
-
-210
-
-Codice civile svizzero
-
 3 Il diritto di esigere la modifica del fine non si può cedere e non si
 
 trasmette per successione. Se il fondatore è una persona giuridica, esso si
 estingue al più tardi dopo venti anni dalla costituzione della fondazione.
-4 Se
-
-la fondazione è stata costituita da più persone, esse possono
+4 Se la fondazione è stata costituita da più persone, esse possono
 chiedere la modifica del fine soltanto congiuntamente.
-
 5 L’autorità che procede alla pubblicazione della disposizione a causa
-
 di morte comunica all’autorità di vigilanza competente la prevista
 modifica del fine della fondazione.
-Art. 86b95
+
+Art. 86b101
 III. Modifiche
 accessorie
 dell’atto di
 fondazione
 
+97
+
 L’autorità di vigilanza può, sentito l’organo superiore della fondazione, apportare modifiche accessorie all’atto di fondazione, sempreché
 esse siano richieste da motivi oggettivamente fondati e non pregiudichino i diritti di terzi.
-Art. 87
 
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore
+dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+98
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore
+dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+99
+Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+100 RS 642.11
+101 Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+
+28
+
+210
+
+Codice civile svizzero
+
+Art. 87
 E. Fondazioni
 di famiglia ed
 ecclesiastiche
@@ -2026,10 +2037,10 @@ ecclesiastiche
 
 e le fondazioni ecclesiastiche riservate le prescrizioni del diritto pubblico.
 1bis Le fondazioni di famiglia e le fondazioni ecclesiastiche non sono
-tenute a designare un ufficio di revisione.96
+tenute a designare un ufficio di revisione.102
 2 Le controversie di diritto privato sono di competenza del giudice.
 
-Art. 8897
+Art. 88103
 F. Soppressione
 e cancellazione
 dal registro
@@ -2039,8 +2050,8 @@ dell’autorità
 competente
 
 1 L’autorità federale o cantonale competente pronuncia la soppressione
-
 della fondazione, su richiesta o d’ufficio, se:
+
 1.
 
 il fine non può più essere conseguito e la fondazione non può
@@ -2054,79 +2065,39 @@ il fine è diventato illecito o immorale.
 
 soppressione delle fondazioni di famiglia e delle fondazioni
 ecclesiastiche è pronunciata dal giudice.
-
-95
-96
-97
-
-28
-
-Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
-1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore
-dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
-
-Codice civile svizzero
-
-210
-
-Art. 8998
-II.
-Legittimazione
-attiva,
+Art. 89104
+II. Legittimazione attiva,
 cancellazione
 dal registro
 
 1 La richiesta o azione di soppressione della fondazione può essere
-
 proposta da chiunque vi abbia un interesse.
 2 La soppressione è notificata all’ufficiale del registro di commercio
-
 affinché proceda alla cancellazione dell’iscrizione.
-Art. 89a99
+
+Art. 89a105
 G. Fondazioni
 di previdenza
 a favore del
-personale100
+personale106
 
-1 Per le istituzioni di previdenza a favore del personale, costituite in
-
-forma di fondazioni in virtù dell’articolo 331 del Codice delle obbligazioni101 si applicano inoltre le disposizioni seguenti.102
-2 Gli organi della fondazione devono dare ai beneficiari tutte le infor-
-
-mazioni necessarie su l’ordinamento, l’attività e lo stato finanziario
-della fondazione.
-3I
-
-lavoratori che pagano contributi alla fondazione partecipano
-all’amministrazione almeno in ragione dei medesimi. Essi eleggono tra
-sé, a misura del possibile, i loro rappresentanti.
-
-4 …103
-5 I beneficiari possono esigere giudizialmente prestazioni della fon-
-
-dazione, se hanno pagato contributi oppure se un tale diritto è loro
-conferito nell’ordinamento della medesima.
-6 Per le fondazioni di previdenza a favore del personale che operano
-
-nel campo della previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità e soggiacciono alla legge del 17 dicembre 1993104 sul
-libero passaggio (LFLP) si applicano inoltre le seguenti disposizioni
-della legge federale del 25 giugno 1982105 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) concernenti:106
-
-98
-99
-
-100
-101
 102
 103
 104
 105
-106
 
+106
+107
+108
+
+1 Per le istituzioni di previdenza a favore del personale, costituite in
+
+forma di fondazioni in virtù dell’articolo 331 del Codice delle obbligazioni107 si applicano inoltre le disposizioni seguenti.108
+
+Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal
+1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
+Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore
+dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
 Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore
 dal 1° gen. 2006 (RU 2005 4545; FF 2003 7053 7093).
 Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 (RU 1958 393).
@@ -2137,12 +2108,6 @@ Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal
 RS 220
 Nuovo testo giusta il n. II art. 2 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972
 (RU 1971 1461; FF 1968 II 177).
-Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067;
-FF 1996 I 493 509).
-RS 831.42
-RS 831.40
-Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del
-personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
 
 29
 
@@ -2150,68 +2115,54 @@ personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
 
 Codice civile svizzero
 
-1.107 la definizione e i principi della previdenza professionale e del
+2 Gli organi della fondazione devono dare ai beneficiari tutte le infor-
+
+mazioni necessarie su l’ordinamento, l’attività e lo stato finanziario
+della fondazione.
+3 I lavoratori che pagano contributi alla fondazione partecipano
+all’amministrazione almeno in ragione dei medesimi. Essi eleggono tra
+sé, a misura del possibile, i loro rappresentanti.
+4 ...109
+5 I beneficiari possono esigere giudizialmente prestazioni della fondazione, se hanno pagato contributi oppure se un tale diritto è loro
+conferito nell’ordinamento della medesima.
+6 Per le fondazioni di previdenza a favore del personale che operano
+
+nel campo della previdenza professionale per la vecchiaia, i superstiti e
+l’invalidità e soggiacciono alla legge del 17 dicembre 1993110 sul
+libero passaggio (LFLP) si applicano inoltre le seguenti disposizioni
+della legge federale del 25 giugno 1982111 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) concernenti:112
+1.113 la definizione e i principi della previdenza professionale e del
 salario o reddito assicurabile (art. 1, 33a e 33b),
-2.108 l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
+2.114 l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
 3.
 
 i beneficiari di prestazioni per i superstiti (art. 20a),
 
-3a.109 l’adeguamento della rendita d’invalidità dopo il conguaglio
+3a.115 l’adeguamento della rendita d’invalidità dopo il conguaglio
 della previdenza professionale (art. 24 cpv. 5),
-3b.110 la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione invalidità (art. 26a),
-4.111 l’adeguamento delle prestazioni regolamentari all’evoluzione
+3b.116 la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’assicurazione invalidità (art. 26a),
+4.117 l’adeguamento delle prestazioni regolamentari all’evoluzione
 dei prezzi (art. 36 cpv. 2–4),
-4a.112 il consenso alla liquidazione in capitale (art. 37a),
-5.
-
-la prescrizione dei diritti e la conservazione di documenti
-(art. 41),
-
-5a.113 l’utilizzazione, il trattamento e la comunicazione del numero
-d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48
-cpv. 4, 85a lett. f e 86a cpv. 2 lett. bbis),
-6.
-
-la responsabilità (art. 52),
-
-7.114 l’abilitazione
-
-e
-
-i
-
-compiti
-
-degli
-
-organi
-
-di
-
-controllo
-
-(art. 52a-52e),
-8.115 l’integrità e la lealtà dei responsabili, i negozi giuridici con
-persone vicine e i conflitti d’interesse (art. 51b, 51c e 53a),
-9.
-
-107
-
-108
 109
-
 110
 111
 112
 113
+
 114
 115
 
+116
+117
+
 30
 
-la liquidazione parziale o totale (art. 53b–53d),
-
+Abrogato dal n. III della LF del 21 giu. 1996, con effetto dal 1° gen. 1997 (RU 1996 3067;
+FF 1996 I 493 509).
+RS 831.42
+RS 831.40
+Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del
+personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
 Nuovo testo giusta giugoil n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la
 partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011
 (RU 2010 4427; FF 2007 5199).
@@ -2225,25 +2176,51 @@ Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza profe
 caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 Nuovo testo giusta il n. 1 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635; FF 2003 5557).
-Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
-caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal
-1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal
-1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 
 210
 
 Codice civile svizzero
 
-10.116 lo scioglimento dei contratti (art. 53e e 53f),
+4a.118 il consenso alla liquidazione in capitale (art. 37a),
+5.
+
+la prescrizione dei diritti e la conservazione di documenti
+(art. 41),
+
+5a.119 l’utilizzazione, il trattamento e la comunicazione del numero
+d’assicurato dell’assicurazione vecchiaia e superstiti (art. 48
+cpv. 4, 85a lett. f e 86a cpv. 2 lett. bbis),
+6.
+
+la responsabilità (art. 52),
+
+7.120 l’abilitazione e
+(art. 52a-52e),
+
+i
+
+compiti
+
+degli
+
+organi
+
+di
+
+controllo
+
+8.121 l’integrità e la lealtà dei responsabili, i negozi giuridici con
+persone vicine e i conflitti d’interesse (art. 51b, 51c e 53a),
+9.
+
+la liquidazione parziale o totale (art. 53b–53d),
+
+10.122 lo scioglimento dei contratti (art. 53e e 53f),
 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56a, 57
 e 59),
-12.117 la vigilanza e l’alta vigilanza (art. 61–62a e 64–64c),
-13.118 ...
-14.119 la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67
+12.123 la vigilanza e l’alta vigilanza (art. 61–62a e 64–64c),
+13.124 ...
+14.125 la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67
 e 72a–72g),
 15. la trasparenza (art. 65a),
 16. le riserve (art. 65b),
@@ -2252,34 +2229,23 @@ d’assicurazione (art. 68 cpv. 3 e 4),
 18. l’amministrazione del patrimonio (art. 71),
 19. il contenzioso (art. 73 e 74),
 20. le disposizioni penali (art. 75–79),
-21. il riscatto (art. 79b),
-22. il salario assicurabile e il reddito assicurabile (art. 79c),
-23. l’informazione degli assicurati (art. 86b).120
-7 Per le fondazioni di previdenza a favore del personale che operano
-
-nel campo della previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità, ma non soggiacciono alla LFLP, come i cosiddetti fondi
-padronali di previdenza con prestazioni discrezionali e le fondazioni di
-finanziamento, si applicano soltanto le seguenti disposizioni della LPP
-concernenti:
-
-116
-117
 118
 119
-
 120
+121
+122
+123
+124
+125
 
-1.
-
-l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
-
-2.
-
-l’utilizzazione, il trattamento e la comunicazione del numero
-d’assicurato dell’AVS (art. 48 cpv. 4, 85a lett. f e 86a cpv. 2
-lett. bbis);
-
+Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
+caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+Introdotto dal n.1 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal
+1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal
+1° gen. 2012 (RU 2011 3393; FF 2007 5199).
 Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di
 previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
 Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal
@@ -2289,18 +2255,32 @@ Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effett
 Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di
 previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385;
 FF 2008 7339).
-Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il
-n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad
-eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13,
-14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006
-(RU 2004 1677; FF 2000 2431).
 
 31
 
 210
 
 Codice civile svizzero
+
+21. il riscatto (art. 79b),
+22. il salario assicurabile e il reddito assicurabile (art. 79c),
+23. l’informazione degli assicurati (art. 86b).126
+7 Per le fondazioni di previdenza a favore del personale che operano
+
+nel campo della previdenza professionale per la vecchiaia, i superstiti e
+l’invalidità, ma non soggiacciono alla LFLP, come i cosiddetti fondi
+padronali di previdenza con prestazioni discrezionali e le fondazioni di
+finanziamento, si applicano soltanto le seguenti disposizioni della LPP
+concernenti:
+1.
+
+l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
+
+2.
+
+l’utilizzazione, il trattamento e la comunicazione del numero
+d’assicurato dell’AVS (art. 48 cpv. 4, 85a lett. f e 86a cpv. 2
+lett. bbis);
 
 3.
 
@@ -2332,10 +2312,13 @@ il contenzioso (art. 73 e 74);
 
 le disposizioni penali (art. 75–79);
 
-10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).121
+10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).127
 8 Per le fondazioni di previdenza a favore del personale di cui al capo-
 
 verso 7 si applicano inoltre le disposizioni seguenti:
+
+126
+
 1.
 
 esse amministrano il loro patrimonio in modo da garantire la
@@ -2347,37 +2330,14 @@ liquidità necessarie all’adempimento dei propri compiti;
 l’autorità di vigilanza decide, su richiesta del consiglio di fondazione, in merito a fatti concernenti la liquidazione parziale di
 fondi padronali di previdenza con prestazioni discrezionali;
 
-3.
-
-esse tengono conto, per analogia, dei principi della parità di
-trattamento e di adeguatezza.122
-
-Titolo secondobis:123 Delle collette pubbliche
-Art. 89b
-A. Difetto di
-amministrazione
-
-1 Qualora non sia provveduto all’amministrazione o all’utilizzazione di
-
-beni raccolti mediante collette pubbliche per scopi di utilità pubblica,
-l’autorità competente ordina i provvedimenti necessari.
-2 Essa può nominare un commissario o devolvere i beni a un’asso-
-
-ciazione o fondazione avente uno scopo quanto possibile affine a
-quello per il quale sono stati raccolti.
-3 Le disposizioni sulla protezione degli adulti relative alle curatele si
-
-applicano per analogia al commissario.
-121
-
-Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del
+Introdotto dal n. I dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la
+vecchiaia, i superstiti e l’invalidità (RU 1983 797; FF 1976 I 113). Nuovo testo giusta il
+n.1 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP); n. 6, 7, 10 a 12, 14 (ad
+eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13,
+14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006
+(RU 2004 1677; FF 2000 2416).
+127 Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del
 personale), in vigore dal 1° apr. 2016 (RU 2016 935; FF 2014 5295 5673).
-122 Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del
-personale), in vigore dal 1° apr. 2015 (RU 2016 935; FF 2014 5295 5673).
-123 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL;
-RS 171.10). Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti,
-diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
 
 32
 
@@ -2385,11 +2345,30 @@ Codice civile svizzero
 
 210
 
+3.
+
+esse tengono conto, per analogia, dei principi della parità di
+trattamento e di adeguatezza.128
+
+Titolo secondobis:129 Delle collette pubbliche
+Art. 89b
+A. Difetto di
+amministrazione
+
+1 Qualora non sia provveduto all’amministrazione o all’utilizzazione di
+beni raccolti mediante collette pubbliche per scopi di utilità pubblica,
+l’autorità competente ordina i provvedimenti necessari.
+2 Essa può nominare un commissario o devolvere i beni a un’asso-
+
+ciazione o fondazione avente uno scopo quanto possibile affine a
+quello per il quale sono stati raccolti.
+3 Le disposizioni sulla protezione degli adulti relative alle curatele si
+applicano per analogia al commissario.
+
 Art. 89c
 B. Competenza
 
 1 È competente il Cantone nel quale è stata amministrata la maggior
-
 parte dei beni raccolti.
 2 Salvo che il Cantone disponga altrimenti, è competente l’autorità
 
@@ -2397,7 +2376,7 @@ incaricata di vigilare sulle fondazioni.
 
 Libro secondo: Del diritto di famiglia
 Parte prima: Del diritto matrimoniale
-Titolo terzo:124 Del matrimonio
+Titolo terzo:130 Del matrimonio
 Capo primo: Del fidanzamento
 Art. 90
 A. Promessa
@@ -2406,7 +2385,27 @@ nuziale
 1 Il fidanzamento è costituito dalla promessa nuziale.
 2 I minorenni non sono vincolati da una promessa nuziale fatta senza il
 
-consenso del loro rappresentante legale.125
+consenso del loro rappresentante legale.131
+128
+
+Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del
+personale), in vigore dal 1° apr. 2015 (RU 2016 935; FF 2014 5295 5673).
+129 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL;
+RS 171.10). Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti,
+diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+130 Nuovo testo giusta il n. I 2 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+(RU 1999 1118; FF 1996 I 1).
+131 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+33
+
+210
+
+Codice civile svizzero
+
 3 Il fidanzamento non dà azione per la celebrazione del matrimonio.
 
 Art. 91
@@ -2434,43 +2433,42 @@ III. Prescrizione
 Le azioni derivanti dal fidanzamento si prescrivono in un anno dalla
 rottura del medesimo.
 
-124
-
-Nuovo testo giusta il n. I 2 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-125 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-33
-
-210
-
-Codice civile svizzero
-
 Capo secondo: Dei requisiti del matrimonio
 Art. 94
 A. Capacità al
 matrimonio
 
-1 Per contrarre matrimonio, gli sposi devono aver compiuto il diciotte-
-
-simo anno d’età ed essere capaci di discernimento.
-2 ...126
+1 Per contrarre matrimonio, gli sposi devono aver compiuto il diciottesimo anno d’età ed essere capaci di discernimento.
+2 ...132
 
 Art. 95
 B. Impedimenti
 al matrimonio
-I. Parentela127
+I. Parentela133
 
 1 È proibito contrarre matrimonio tra parenti in linea retta nonché tra
 
 fratelli o sorelle germani, consanguinei o uterini, senza distinzione di
-parentela per discendenza o adozione.128
+parentela per discendenza o adozione.134
 2 L’adozione non annulla l’impedimento della parentela esistente fra
-
 l’adottato e i suoi discendenti, da un lato, e la sua famiglia del sangue
 dall’altro.
+
+132
+
+Abrogato dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
+e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+133 Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
+134 Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
+
+34
+
+Codice civile svizzero
+
+210
+
 Art. 96
 II. Matrimonio
 antecedente
@@ -2493,35 +2491,20 @@ fidanzati.
 3 La cerimonia religiosa non può avvenire prima della celebrazione del
 
 matrimonio civile.
-
-126
-
-Abrogato dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
-e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-127 Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
-128 Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
-
-34
-
-210
-
-Codice civile svizzero
-
-Art. 97a129
+Art. 97a135
 Abis. Elusione
 del diritto in
 materia di
 stranieri
 
 1 L’ufficiale dello stato civile si rifiuta di procedere se il fidanzato o la
+
 fidanzata manifestamente non intende creare l’unione coniugale bensì
 eludere le disposizioni relative all’ammissione e al soggiorno degli
 stranieri.
 2 Egli sente i fidanzati e può sollecitare informazioni da altre autorità o
-
 terzi.
+
 Art. 98
 B. Procedura
 preparatoria
@@ -2540,7 +2523,20 @@ rano personalmente all’ufficio dello stato civile di adempiere i requisiti
 del matrimonio; producono inoltre i necessari consensi.
 4 I fidanzati che non hanno la cittadinanza svizzera devono provare la
 
-legalità del loro soggiorno in Svizzera durante la procedura preparatoria.130
+legalità del loro soggiorno in Svizzera durante la procedura preparatoria.136
+135
+
+Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+136 Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso
+di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+
+35
+
+210
+
+Codice civile svizzero
+
 Art. 99
 II. Esecuzione e
 chiusura della
@@ -2557,47 +2553,25 @@ la domanda sia stata depositata regolarmente;
 
 l’identità dei fidanzati sia accertata;
 
-3.131 siano soddisfatti i requisiti del matrimonio, in particolare se
+3.137 siano soddisfatti i requisiti del matrimonio, in particolare se
 non sussistano circostanze secondo cui la domanda manifestamente non corrisponde alla libera volontà dei fidanzati.
 2 Se tale è il caso, l’ufficio dello stato civile comunica ai fidanzati la
 
-conclusione della procedura preparatoria nonché i termini legali per la
-celebrazione del matrimonio.
+conclusione della procedura preparatoria nonché il termine legale per
+la celebrazione del matrimonio.138
 3 L’ufficio dello stato civile fissa d’intesa con i fidanzati, nel quadro
-
 delle disposizioni cantonali, il momento della celebrazione del matrimonio oppure, se ne è richiesto, autorizza la celebrazione in un altro
 circondario dello stato civile.
-
-129
-
-Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-130 Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso
-di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-131 Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni
-forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-
-35
-
-210
-
-Codice civile svizzero
-
 4 L’ufficio dello stato civile comunica all’autorità competente l’iden-
 
 tità dei fidanzati che non hanno fornito la prova della legalità del loro
-soggiorno in Svizzera.132
-Art. 100
-III. Termini
+soggiorno in Svizzera.139
+Art. 100140
+III. Termine
 
-1 Il matrimonio può essere celebrato al più presto dieci giorni e al più
-tardi tre mesi dopo la comunicazione della chiusura della procedura
-preparatoria.
-2 Quando uno dei fidanzati è in pericolo di morte e vi è da temere che
-
-l’osservanza del termine di dieci giorni non sia più possibile, l’ufficiale dello stato civile può, dietro presentazione di un attestato medico,
-abbreviare il termine o celebrare immediatamente il matrimonio.
+Il matrimonio può essere celebrato al più tardi tre mesi dopo la comunicazione della chiusura della procedura preparatoria.
 Art. 101
+
 C. Celebrazione
 del matrimonio
 I. Luogo
@@ -2613,6 +2587,24 @@ il matrimonio.
 
 dimostrano che manifestamente non si può esigere da loro che si
 rechino nel locale dei matrimoni.
+
+137
+
+Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni
+forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+138 Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3813; FF 2017 5777).
+139 Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso
+di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
+140 Nuovo testo giusta il n. I della LF del 28 set. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3813; FF 2017 5777).
+
+36
+
+210
+
+Codice civile svizzero
+
 Art. 102
 II. Forma
 
@@ -2631,19 +2623,8 @@ Art. 103
 D. Disposizioni
 d’esecuzione
 
-132
-
-36
-
 Il Consiglio federale e, nell’ambito della loro competenza, i Cantoni
 emanano le disposizioni d’esecuzione necessarie.
-
-Introdotto dal n. I della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in caso
-di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145 2159).
-
-210
-
-Codice civile svizzero
 
 Capo quarto: Della nullità del matrimonio
 Art. 104
@@ -2668,42 +2649,21 @@ al momento della celebrazione uno degli sposi non era capace
 di discernimento e da allora non ha riacquistato la capacità di
 discernimento;
 
-3.133 la celebrazione era vietata per parentela;
-4.134 uno degli sposi non intendeva creare l’unione coniugale bensì
+3.141 la celebrazione era vietata per parentela;
+4.142 uno degli sposi non intendeva creare l’unione coniugale bensì
 eludere le disposizioni relative all’ammissione e al soggiorno
 degli stranieri;
-5.135 uno degli sposi ha contratto matrimonio senza che ciò corrispondesse alla sua libera volontà;136
-6.137 uno degli sposi è minorenne, salvo che interessi preponderanti
-dello stesso impongano il proseguimento del matrimonio.
-Art. 106
-II. Azione
-
-1 L’azione è promossa d’ufficio dall’autorità cantonale competente al
-
-domicilio dei coniugi; la può inoltre proporre qualsiasi interessato.
-Compatibilmente con i loro compiti, le autorità della Confederazione e
-dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne
-informano l’autorità competente per promuovere l’azione.138
-
-133
-134
-135
-136
-137
-138
+5.143 uno degli sposi ha contratto matrimonio senza che ciò corrispondesse alla sua libera volontà;144
+141
 
 Nuovo testo giusta il n. 8 dell’all. alla LF del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2006 (RU 2005 5685; FF 2003 1165).
-Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
+142 Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
 dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
+143 Introdotto dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
 vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+144 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
-Introdotto dal n. I 3 della LF del 15 mag. 2013 sulle misure contro i matrimoni forzati, in
-vigore dal 1° lug. 2013 (RU 2013 1035 FF 2011 1987; FF 2011 1987).
-Per. introdotto dal n. I 3 della LF del 15 mag. 2012 sulle misure contro i matrimoni forzati,
-in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 
 37
 
@@ -2711,8 +2671,17 @@ in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 
 Codice civile svizzero
 
-2 Dopo lo scioglimento del matrimonio l’azione di nullità non è più
+6.145 uno degli sposi è minorenne, salvo che interessi preponderanti
+dello stesso impongano il proseguimento del matrimonio.
+Art. 106
+II. Azione
 
+1 L’azione è promossa d’ufficio dall’autorità cantonale competente al
+domicilio dei coniugi; la può inoltre proporre qualsiasi interessato.
+Compatibilmente con i loro compiti, le autorità della Confederazione e
+dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne
+informano l’autorità competente per promuovere l’azione.146
+2 Dopo lo scioglimento del matrimonio l’azione di nullità non è più
 proponibile d’ufficio; ogni interessato può nondimeno proporla.
 3 L’azione è proponibile in ogni tempo.
 
@@ -2738,7 +2707,7 @@ un’altra persona;
 aveva contratto matrimonio perché intenzionalmente indotto in
 errore su qualità personali essenziali dell’altro;
 
-4.139 ...
+4.147 ...
 Art. 108
 II. Azione
 
@@ -2750,6 +2719,22 @@ effetti della minaccia, ma in ogni caso entro cinque anni dalla celebrazione del
 
 erede può tuttavia proseguire l’azione già promossa al momento del
 decesso.
+
+145
+
+Introdotto dal n. I 3 della LF del 15 mag. 2013 sulle misure contro i matrimoni forzati, in
+vigore dal 1° lug. 2013 (RU 2013 1035 FF 2011 1987; FF 2011 1987).
+146 Per. introdotto dal n. I 3 della LF del 15 mag. 2012 sulle misure contro i matrimoni forzati,
+in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+147 Abrogato dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, con
+effetto dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+
+38
+
+Codice civile svizzero
+
+210
+
 Art. 109
 D. Effetti della
 sentenza
@@ -2765,24 +2750,10 @@ effetti della sentenza di nullità sui coniugi e sui figli.
 3 La presunzione di paternità del marito decade se il matrimonio è
 
 dichiarato nullo perché contratto allo scopo di eludere le prescrizioni
-relative all’ammissione e al soggiorno degli stranieri.140
+relative all’ammissione e al soggiorno degli stranieri.148
+Art. 110149
 
-139
-
-Abrogato dal n. I 3 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, con
-effetto dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-140 Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-
-38
-
-Codice civile svizzero
-
-210
-
-Art. 110141
-
-Titolo quarto:142 Del divorzio e della separazione coniugale
+Titolo quarto:150 Del divorzio e della separazione coniugale
 Capo primo: Delle condizioni del divorzio
 
 A. Divorzio su
@@ -2790,7 +2761,7 @@ richiesta comune
 I. Accordo
 completo
 
-Art. 111143
+Art. 111151
 1 Se i coniugi domandano il divorzio mediante richiesta comune e producono una convenzione completa sugli effetti del divorzio, corredata
 dei documenti necessari e di conclusioni comuni relative ai figli, il
 giudice li sente separatamente e insieme. L’audizione può svolgersi in
@@ -2809,21 +2780,19 @@ dichiarare che il tribunale decida su quelle conseguenze accessorie in
 merito alle quali sussiste disaccordo.
 2 I coniugi sono sentiti, come nel caso di accordo completo, sulla loro
 
-richiesta, sulle conseguenze del divorzio in merito alle quali sono pervenuti ad un accordo e sulla loro dichiarazione di demandare al giudice
-la decisione sulle altre conseguenze.
-3 …144
+richiesta, sulle conseguenze del divorzio in merito alle quali sono per-
 
-141
+148
 
-Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+Introdotto dal n. II 4 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+149 Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-142 Nuovo testo giusta il n. I 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+150 Nuovo testo giusta il n. I 3 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118; FF 1996 I 1).
-143 Nuovo testo giusta il n. I della LF del 25 set. 2009 (Periodo di riflessione nella procedura
+151 Nuovo testo giusta il n. I della LF del 25 set. 2009 (Periodo di riflessione nella procedura
 di divorzio su richiesta comune), in vigore dal 1° feb. 2010 (RU 2010 281;
 FF 2008 1667 1683).
-144 Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 39
 
@@ -2831,8 +2800,12 @@ dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Codice civile svizzero
 
-Art. 113145
-Art. 114146
+venuti ad un accordo e sulla loro dichiarazione di demandare al giudice
+la decisione sulle altre conseguenze.
+3 ...152
+
+Art. 113153
+Art. 114154
 B. Divorzio
 su azione di
 un coniuge
@@ -2844,7 +2817,7 @@ comune
 Un coniuge può domandare il divorzio se al momento della litispendenza o il giorno della sostituzione della richiesta comune con
 un’azione unilaterale i coniugi vivono separati da almeno due anni.
 
-Art. 115147
+Art. 115155
 II. Rottura
 del vincolo
 coniugale
@@ -2852,7 +2825,7 @@ coniugale
 Un coniuge può domandare il divorzio prima della scadenza del termine di due anni quando per motivi gravi che non gli sono imputabili non
 si possa ragionevolmente esigere da lui la continuazione dell’unione
 coniugale.
-Art. 116148
+Art. 116156
 
 Capo secondo: Della separazione coniugale
 Art. 117
@@ -2860,31 +2833,22 @@ A. Condizioni
 e procedura
 
 1 Alle stesse condizioni del divorzio, i coniugi possono chiedere la
-
 separazione.
-2 … 149
+2 ... 157
 3 Il diritto di domandare il divorzio non è toccato dalla sentenza di
-
 separazione.
-Art. 118
-B. Effetti della
-separazione
 
-1 Con la separazione personale subentra per legge la separazione dei
-
-beni.
-2 Per il rimanente si applicano per analogia le disposizioni sulle misure
-
-a tutela dell’unione coniugale.
-
-145
-146
-147
-148
-149
+152
+153
+154
+155
+156
+157
 
 40
 
+Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del
@@ -2900,8 +2864,19 @@ Codice civile svizzero
 
 210
 
+Art. 118
+B. Effetti della
+separazione
+
+1 Con la separazione personale subentra per legge la separazione dei
+
+beni.
+2 Per il rimanente si applicano per analogia le disposizioni sulle misure
+
+a tutela dell’unione coniugale.
+
 Capo terzo: Degli effetti del divorzio
-Art. 119150
+Art. 119158
 A. Cognome
 
 Il coniuge che ha cambiato cognome in occasione del matrimonio
@@ -2911,11 +2886,9 @@ Art. 120
 
 B. Regime
 matrimoniale
-e diritto
-successorio
+e diritto successorio
 
 1 La liquidazione del regime dei beni è retta dalle disposizioni del
-
 diritto sul regime dei beni matrimoniali.
 2 I coniugi divorziati cessano di essere eredi legittimi l’uno dell’altro e
 
@@ -2930,7 +2903,6 @@ giudice può attribuire a uno soltanto dei coniugi i diritti e gli obblighi
 risultanti da un contratto di locazione relativo all’abitazione familiare,
 purché si possa ragionevolmente esigerlo dall’altro coniuge.
 2 Il coniuge ex locatario risponde solidalmente della pigione fino al
-
 momento in cui il rapporto di locazione cessa o può essere sciolto per
 contratto o per legge, ma in ogni caso durante due anni al massimo;
 ove fosse citato in giudizio per il canone di locazione, egli può compensare l’importo versato con il contributo di mantenimento dovuto
@@ -2940,22 +2912,11 @@ all’altro coniuge, mediante rate equivalenti al canone mensile.
 alle medesime condizioni, attribuire all’altro un diritto d’abitazione,
 per una durata limitata e contro adeguata indennità o imputazione sul
 contributo di mantenimento. Il diritto d’abitazione è limitato o soppresso ove lo esigano fatti nuovi rilevanti.
-Art. 122151
-D. Previdenza
-professionale
-I. Principio
 
-Le pretese di previdenza professionale acquisite durante il matrimonio
-fino al promovimento della procedura di divorzio sono oggetto di
-conguaglio.
-
-150
+158
 
 Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-151 Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza
-professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
 
 41
 
@@ -2963,23 +2924,29 @@ FF 2013 4151).
 
 Codice civile svizzero
 
-Art. 123152
+Art. 122159
+D. Previdenza
+professionale
+I. Principio
+
+Le pretese di previdenza professionale acquisite durante il matrimonio
+fino al promovimento della procedura di divorzio sono oggetto di
+conguaglio.
+Art. 123160
+
 II. Conguaglio
 delle prestazioni
 d’uscita
 
-1 Le prestazioni d’uscita acquisite, compresi gli averi di libero passag-
-
-gio e i prelievi anticipati per la proprietà di un’abitazione, sono divisi
+1 Le prestazioni d’uscita acquisite, compresi gli averi di libero passaggio e i prelievi anticipati per la proprietà di un’abitazione, sono divisi
 per metà.
 2 Il capoverso 1 non si applica ai versamenti unici di beni propri per
-
 legge.
 3 Le prestazioni d’uscita da dividere sono calcolate conformemente
 
-agli articoli 15–17 e 22a o 22b della legge del 17 dicembre 1993153 sul
+agli articoli 15–17 e 22a o 22b della legge del 17 dicembre 1993161 sul
 libero passaggio.
-Art. 124154
+Art. 124162
 III. Conguaglio
 delle rendite
 d’invalidità
@@ -2994,7 +2961,7 @@ regolamento
 coniuge percepisce una rendita d’invalidità e non ha ancora raggiunto
 l’età di pensionamento stabilita dal regolamento, l’importo che gli
 spetterebbe conformemente all’articolo 2 capoverso 1ter della legge del
-17 dicembre 1993155 sul libero passaggio in caso di soppressione della
+17 dicembre 1993163 sul libero passaggio in caso di soppressione della
 rendita d’invalidità vale come prestazione d’uscita.
 2 Le disposizioni sul conguaglio delle prestazioni d’uscita si applicano
 
@@ -3002,12 +2969,39 @@ per analogia.
 3 Il Consiglio federale stabilisce in quali casi, in seguito alla riduzione
 
 della rendita d’invalidità per sovraindennizzo, l’importo di cui al capoverso 1 non può essere utilizzato per il conguaglio.
-Art. 124a156
+
+159
+
+160
+
+161
+162
+
+163
+
+42
+
+Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza
+professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
+FF 2013 4151).
+Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza
+professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
+FF 2013 4151).
+RS 831.42
+Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza
+professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
+FF 2013 4151).
+RS 831.42
+
+210
+
+Codice civile svizzero
+
+Art. 124a164
 IV. Conguaglio
 delle rendite
 d’invalidità
-versate
-dopo l’età di
+versate dopo l’età di
 pensionamento
 stabilita dal
 regolamento
@@ -3023,32 +3017,6 @@ rendita. A tal fine, tiene conto in particolare della durata del matrimonio e de
 
 rendita vitalizia. Quest’ultima gli è versata dall’istituto di previdenza
 del coniuge debitore o è trasferita nella sua previdenza.
-
-152
-
-153
-154
-
-155
-156
-
-42
-
-Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza
-professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
-RS 831.42
-Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza
-professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313;
-FF 2013 4151).
-RS 831.42
-Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
-caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-
-210
-
-Codice civile svizzero
-
 3 Il Consiglio federale disciplina:
 
 1.
@@ -3061,7 +3029,7 @@ vitalizia;
 il modo di procedere in caso di differimento della prestazione
 di vecchiaia o di riduzione della rendita d’invalidità per sovraindennizzo.
 
-Art. 124b157
+Art. 124b165
 V. Eccezioni
 
 1 In una convenzione sugli effetti del divorzio i coniugi possono dero-
@@ -3086,27 +3054,12 @@ dei bisogni previdenziali dei coniugi, in particolare tenuto conto della loro di
 
 coniuge creditore che provvede alla cura dei figli comuni dopo il
 divorzio, se la previdenza per la vecchiaia e per l’invalidità del coniuge debitore rimane adeguata.
-Art. 124c158
-VI.
-Compensazione
-di pretese
-reciproche
 
-1 Le pretese reciproche dei coniugi su prestazioni d’uscita o su parti di
-
-rendite sono compensate. La compensazione delle pretese su una rendita è compiuta prima di convertire la parte di rendita assegnata al
-coniuge creditore in una rendita vitalizia.
-2 Le
-
-prestazioni d’uscita possono essere compensate con parti di
-rendite soltanto se i coniugi e i loro istituti di previdenza professionale
-vi acconsentono.
-
-157
+164
 
 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
 caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-158 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
+165 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
 caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 43
@@ -3115,9 +3068,20 @@ caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
 Codice civile svizzero
 
-Art. 124d159
-VII.
-Conguaglio non
+Art. 124c166
+VI. Compensazione di pretese
+reciproche
+
+1 Le pretese reciproche dei coniugi su prestazioni d’uscita o su parti di
+
+rendite sono compensate. La compensazione delle pretese su una rendita è compiuta prima di convertire la parte di rendita assegnata al
+coniuge creditore in una rendita vitalizia.
+2 Le prestazioni d’uscita possono essere compensate con parti di
+rendite soltanto se i coniugi e i loro istituti di previdenza professionale
+vi acconsentono.
+
+Art. 124d167
+VII. Conguaglio non
 ragionevolmente
 esigibile
 
@@ -3125,7 +3089,7 @@ Se la ponderazione dei bisogni previdenziali dei due coniugi rivela che
 il conguaglio dei fondi della previdenza professionale non può essere
 ragionevolmente preteso, il coniuge debitore deve al coniuge creditore
 una liquidazione in capitale.
-Art. 124e160
+Art. 124e168
 
 VIII. Conguaglio 1 Se il conguaglio dei fondi della previdenza professionale è impossiimpossibile
 
@@ -3149,13 +3113,12 @@ da sé al proprio debito mantenimento, inclusa un’adeguata previdenza
 per la vecchiaia, l’altro coniuge gli deve un adeguato contributo di
 mantenimento.
 2 Per decidere dell’erogazione del contributo e se del caso per fissarne
-
 l’importo e la durata, il giudice tiene conto in particolare dei seguenti
 elementi:
 
-159
-
 1.
+
+166
 
 ripartizione dei compiti durante il matrimonio;
 
@@ -3166,6 +3129,19 @@ durata del matrimonio;
 3.
 
 tenore di vita dei coniugi durante il matrimonio;
+
+Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
+caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+167 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
+caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+168 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
+caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+
+44
+
+210
+
+Codice civile svizzero
 
 4.
 
@@ -3190,17 +3166,6 @@ beneficiario del mantenimento;
 aspettative dell’assicurazione per la vecchiaia e i superstiti e
 della previdenza professionale o di altre forme di previdenza
 privata o pubblica, incluso il risultato prevedibile della divisione delle prestazioni d’uscita.
-
-Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
-caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-160 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
-caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-
-44
-
-210
-
-Codice civile svizzero
 
 3 Un contributo può eccezionalmente essere rifiutato o ridotto, ove sia
 
@@ -3256,22 +3221,20 @@ sentenza
 1 Se la situazione muta in maniera rilevante e durevole, la rendita può
 
 Art. 129
-essere ridotta, soppressa o temporaneamente sospesa; un miglioramento della situazione dell’avente diritto deve essere preso in considerazione soltanto se nella sentenza di divorzio si è potuto fissare una
-rendita sufficiente a coprire il suo debito mantenimento.
-2 L’avente diritto può esigere per il futuro un adattamento della rendita
-
-al rincaro allorché i redditi dell’obbligato aumentino in maniera imprevista dopo il divorzio.
-3 Entro un termine di cinque anni dal divorzio l’avente diritto può esi-
-
-gere che sia fissata una rendita oppure che essa sia aumentata, qualora
-nella sentenza di divorzio sia stata constatata l’impossibilità di fissare
-una rendita sufficiente a coprire un debito mantenimento, ma la situazione economica dell’obbligato sia nel frattempo migliorata.
-
-45
+essere ridotta, soppressa o temporaneamente sospesa; un miglioramento della situazione dell’avente diritto deve essere preso in conside45
 
 210
 
 Codice civile svizzero
+
+razione soltanto se nella sentenza di divorzio si è potuto fissare una
+rendita sufficiente a coprire il suo debito mantenimento.
+2 L’avente diritto può esigere per il futuro un adattamento della rendita
+
+al rincaro allorché i redditi dell’obbligato aumentino in maniera imprevista dopo il divorzio.
+3 Entro un termine di cinque anni dal divorzio l’avente diritto può esigere che sia fissata una rendita oppure che essa sia aumentata, qualora
+nella sentenza di divorzio sia stata constatata l’impossibilità di fissare
+una rendita sufficiente a coprire un debito mantenimento, ma la situazione economica dell’obbligato sia nel frattempo migliorata.
 
 Art. 130
 4. Estinzione
@@ -3283,7 +3246,7 @@ o dell’obbligato.
 2 Fatte salve convenzioni contrarie, esso si estingue anche se l’avente
 
 diritto passa a nuove nozze.
-Art. 131161
+Art. 131169
 IV. Esecuzione
 1. Aiuto
 all’incasso
@@ -3295,7 +3258,7 @@ regola gratuitamente l’avente diritto che ne faccia richiesta a ottenere
 l’esecuzione della pretesa di mantenimento.
 2 Il Consiglio federale definisce le prestazioni di aiuto all’incasso.
 
-Art. 131a162
+Art. 131a170
 2. Anticipi
 
 1 È fatta salva la competenza del diritto pubblico di disciplinare l’ero-
@@ -3307,23 +3270,37 @@ l’ente pubblico nella misura in cui quest’ultimo assuma il mantenimento dell
 Art. 132
 3. Diffida ai
 debitori e
-garanzia163
+garanzia171
+
+169
 
 1 Quando l’obbligato trascura l’obbligo di mantenimento, il giudice
 
 può prescrivere ai suoi debitori di effettuare totalmente o in parte i loro
 pagamenti all’avente diritto.
+
+Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
+dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+170 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
+1° gen. 2017 (RU 2015 4299; FF 2014 489).
+171 Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
+dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+
+46
+
+210
+
+Codice civile svizzero
+
 2 Se persiste nel negligere l’obbligo di mantenimento o se si presume
 
 che prepari la fuga, dilapidi la sostanza o la faccia scomparire, il giudice può obbligarlo a prestare adeguate garanzie per i contributi di
 mantenimento futuri.
-Art. 133164
+Art. 133172
 F. Figli
 I. Diritti e
 doveri dei
 genitori
-
-161
 
 1 Il giudice disciplina i diritti e i doveri dei genitori secondo le disposi-
 
@@ -3331,21 +3308,6 @@ zioni che reggono gli effetti della filiazione. In particolare disciplina:
 1.
 
 l’autorità parentale;
-
-Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
-dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-162 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
-1° gen. 2017 (RU 2015 4299; FF 2014 489).
-163 Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
-dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-164 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
-1° lug. 2014 (RU 2014 357; FF 2011 8025).
-
-46
-
-210
-
-Codice civile svizzero
 
 2.
 
@@ -3368,9 +3330,7 @@ quanto possibile, il parere del figlio.
 
 va oltre la maggiore età del figlio.
 Art. 134
-II.
-Modificazione
-delle circostanze
+II. Modificazione delle circostanze
 
 1 A istanza di un genitore, del figlio o dell’autorità di protezione dei
 
@@ -3378,31 +3338,24 @@ minori, il giudice modifica l’attribuzione dell’autorità parentale se fatti
 nuovi importanti lo esigono per il bene del figlio.
 2 Le condizioni per la modifica degli altri diritti e doveri dei genitori
 
-sono rette dalle disposizioni sugli effetti della filiazione.165
+sono rette dalle disposizioni sugli effetti della filiazione.173
 3 Se i genitori hanno raggiunto un accordo, l’autorità di protezione dei
-
 minori è competente per un nuovo disciplinamento dell’autorità parentale e della custodia nonché per l’approvazione di un contratto di
-mantenimento. Negli altri casi decide il giudice cui compete la modifica della sentenza di divorzio.166
+mantenimento. Negli altri casi decide il giudice cui compete la modifica della sentenza di divorzio.174
 4 Se deve decidere sulla modifica dell’autorità parentale, della custodia
 
 o del contributo di mantenimento di un figlio minorenne, il giudice
 modifica se del caso anche le relazioni personali o la partecipazione di
-ciascun genitore alla cura del figlio; negli altri casi l’autorità di protezione dei minori decide circa la modifica delle relazioni personali o
-della partecipazione alla cura del figlio.167
-Art. 135 a 149168
-Art. 150 a 158
-Abrogati
+ciascun genitore alla cura del figlio; negli altri casi l’autorità di prote-
 
-165
+172
 
 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-166 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+173 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-167 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+174 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-168 Abrogati dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 47
 
@@ -3410,7 +3363,13 @@ dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Codice civile svizzero
 
-Titolo quinto169: Degli effetti del matrimonio in generale
+zione dei minori decide circa la modifica delle relazioni personali o
+della partecipazione alla cura del figlio.175
+Art. 135 a 149176
+Art. 150 a 158
+Abrogati
+
+Titolo quinto177: Degli effetti del matrimonio in generale
 Art. 159
 A. Unione
 coniugale;
@@ -3419,28 +3378,51 @@ dei coniugi
 
 1 La celebrazione del matrimonio crea l’unione coniugale.
 2 I coniugi si obbligano a cooperare alla prosperità dell’unione ed a
-
 provvedere in comune ai bisogni della prole.
 3 Essi si devono reciproca assistenza e fedeltà.
 
-Art. 160170
+Art. 160178
 B. Cognome
 
 1 Ciascun coniuge conserva il proprio cognome.
 2 Gli sposi possono tuttavia dichiarare all’ufficiale dello stato civile di
-
 voler assumere un cognome coniugale; possono scegliere tra il cognome da nubile o celibe della sposa o dello sposo.
 3 Se mantengono ciascuno il proprio cognome, gli sposi determinano il
-
 cognome dei figli, scegliendolo tra i loro cognomi da celibe o nubile.
 In casi motivati, l’ufficiale dello stato civile può liberarli da quest’obbligo.
-Art. 161171
+
+Art. 161179
 C. Cittadinanza
+
+175
+176
+177
+
+178
+179
+
+48
 
 Ciascun coniuge conserva la propria cittadinanza cantonale e attinenza
 comunale.
-Art. 162
 
+Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+1° lug. 2014 (RU 2014 357; FF 2011 8025).
+Abrogati dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal
+1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8b
+del titolo finale, qui di seguito.
+Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+210
+
+Codice civile svizzero
+
+Art. 162
 D. Abitazione
 coniugale
 
@@ -3455,39 +3437,21 @@ I. In genere
 
 prestazioni pecuniarie, il governo della casa, la cura della prole o l’assistenza nella professione o nell’impresa dell’altro.
 3 In tale ambito, tengono conto dei bisogni dell’unione coniugale e
-
 della loro situazione personale.
-
-169
-
-Nuovo testo del titolo quinto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal
-1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 8–8b
-del titolo finale, qui di seguito.
-170 Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
-1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-171 Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
-1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-
-48
-
-210
-
-Codice civile svizzero
 
 Art. 164
 II. Somma
-a libera
-disposizione
+a libera disposizione
 
 1 Il coniuge che provvede al governo della casa o alla cura della prole
 
 o assiste l’altro nella sua professione od impresa ha diritto di ricevere
 regolarmente da costui una congrua somma di cui possa disporre liberamente.
 2 Tale somma va determinata tenendo conto degli introiti propri del
-
 coniuge avente diritto nonché di quanto, nella consapevolezza delle
 proprie responsabilità, l’altro coniuge impiega per la previdenza in
 favore della famiglia, della professione od impresa.
+
 Art. 165
 III. Contributi
 straordinari di
@@ -3498,7 +3462,6 @@ un coniuge
 tro in misura notevolmente superiore al contributo che gli incombe per
 il mantenimento della famiglia ha diritto a un’equa indennità.
 2 Lo stesso vale per il coniuge che, con il suo reddito o la sua sostanza,
-
 ha contribuito al mantenimento della famiglia in misura notevolmente
 superiore a quanto era tenuto.
 3 Tuttavia, l’indennità non può essere pretesa se i contributi straordi-
@@ -3506,9 +3469,7 @@ superiore a quanto era tenuto.
 nari sono stati prestati in base a un contratto di lavoro, di mutuo o di
 società o in base a un altro rapporto giuridico.
 Art. 166
-F.
-Rappresentanza
-dell’unione
+F. Rappresentanza dell’unione
 coniugale
 
 1 Durante la vita comune, ciascun coniuge rappresenta l’unione coniu-
@@ -3520,6 +3481,12 @@ tanto se:
 1.
 
 è stato autorizzato dall’altro o dal giudice;
+
+49
+
+210
+
+Codice civile svizzero
 
 2.
 
@@ -3536,14 +3503,8 @@ coniugi
 
 Nella scelta e nell’esercizio della propria professione od impresa ciascun coniuge usa riguardo nei confronti dell’altro e tiene conto del
 bene dell’unione coniugale.
-
-49
-
-210
-
-Codice civile svizzero
-
 Art. 168
+
 H. Negozi
 giuridici
 dei coniugi
@@ -3551,18 +3512,18 @@ I. In genere
 
 Salvo diverso disposto della legge, ciascun coniuge può liberamente
 concludere negozi giuridici con l’altro o con terzi.
-Art. 169
 
 II. Abitazione
 familiare
 
 1 Un coniuge non può, senza l’esplicito consenso dell’altro, disdire un
 
+Art. 169
 contratto di locazione, alienare la casa o l’appartamento familiare o
 limitare con altri negozi giuridici i diritti inerenti all’abitazione familiare.
 2 Il coniuge che non può procurarsi questo consenso, o cui il consenso
-
 è negato senza valido motivo, può ricorrere al giudice.
+
 Art. 170
 J. Obbligo
 d’informazione
@@ -3593,7 +3554,15 @@ giudiziarie
 1 I coniugi possono, insieme o separatamente, chiedere la mediazione
 
 Art. 172
+
+50
+
 del giudice qualora uno di loro si dimostri dimentico dei suoi doveri
+
+Codice civile svizzero
+
+210
+
 familiari od essi siano in disaccordo in un affare importante per
 l’unione coniugale.
 2 Il giudice richiama i coniugi ai loro doveri e cerca di conciliarli; con
@@ -3604,19 +3573,7 @@ matrimoniale o familiare.
 
 previste dalla legge. La disposizione relativa alla protezione della
 personalità in caso di violenze, minacce o insidie è applicabile per
-analogia.172
-172
-
-50
-
-Per. introdotto dal n. I della LF del 23 giu. 2006 (Protezione della personalità in caso
-di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137; FF 2005 6127
-6151).
-
-210
-
-Codice civile svizzero
-
+analogia.180
 Art. 173
 2. Durante la
 convivenza
@@ -3630,17 +3587,12 @@ per il mantenimento della famiglia.
 
 nata a quello che provvede al governo della casa o alla cura della prole
 o assiste l’altro nella sua professione od impresa.
-3 Le prestazioni possono essere pretese per il futuro e per l’anno pre-
+3 Le prestazioni possono essere pretese per il futuro e per l’anno precedente l’istanza.
 
-cedente l’istanza.
 Art. 174
-b.
-Privazione della
-rappresentanza
+b. Privazione della rappresentanza
 
-1 Se un coniuge eccede il suo potere di rappresentare l’unione coniu-
-
-gale o se ne dimostra incapace, il giudice, ad istanza dell’altro, può
+1 Se un coniuge eccede il suo potere di rappresentare l’unione coniugale o se ne dimostra incapace, il giudice, ad istanza dell’altro, può
 privarlo in tutto od in parte della rappresentanza.
 2 Il coniuge istante può comunicare la privazione a terzi soltanto con
 
@@ -3657,16 +3609,28 @@ a. Motivi
 Un coniuge è autorizzato a sospendere la comunione domestica sintanto che la convivenza pone in grave pericolo la sua personalità, la
 sua sicurezza economica o il bene della famiglia.
 
-b.
-Organizzazione
-della vita
+b. Organizzazione della vita
 separata
 
 1 Ove sia giustificata la sospensione della comunione domestica, il
 
 Art. 176
+
+180
+
 giudice, ad istanza di uno dei coniugi:
-1.173 stabilisce i contributi di mantenimento destinati ai figli e al coniuge;
+
+Per. introdotto dal n. I della LF del 23 giu. 2006 (Protezione della personalità in caso
+di violenza, minacce o insidie), in vigore dal 1° lug. 2007 (RU 2007 137; FF 2005 6127
+6151).
+
+51
+
+210
+
+Codice civile svizzero
+
+1.181 stabilisce i contributi di mantenimento destinati ai figli e al coniuge;
 2.
 
 prende le misure riguardanti l’abitazione e le suppellettili domestiche;
@@ -3682,19 +3646,7 @@ motivo.
 3 Se i coniugi hanno figli minorenni, il giudice prende le misure neces-
 
 sarie secondo le disposizioni sugli effetti della filiazione.
-
-173
-
-Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
-dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-
-51
-
-210
-
-Codice civile svizzero
-
-Art. 176a174
+Art. 176a182
 4. Esecuzione
 a. Aiuto
 all’incasso
@@ -3704,7 +3656,7 @@ Sono applicabili le disposizioni relative all’aiuto all’incasso e agli antic
 Art. 177
 
 b. Diffida
-ai debitori175
+ai debitori183
 
 Se un coniuge non adempie il suo obbligo di mantenimento, il giudice
 può ordinare ai suoi debitori che facciano i loro pagamenti, in tutto o
@@ -3721,47 +3673,42 @@ adempire un obbligo patrimoniale derivante dall’unione coniugale, il
 giudice, ad istanza di un coniuge, può subordinare al consenso di questo la disposizione di determinati beni da parte dell’altro.
 2 Il giudice prende le appropriate misure conservative.
 3 Se vieta a un coniuge di disporre di un fondo, ne ordina d’ufficio la
-menzione nel registro fondiario.
 
-Art. 179176
+menzione nel registro fondiario.
+Art. 179184
 6. Modificazione
 delle circostanze
+
+181
 
 1 Il giudice, ad istanza di un coniuge, adatta le misure alle nuove
 
 circostanze e se non sono più giustificate le revoca. Le disposizioni
+
+Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
+dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+182 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
+1° gen. 2017 (RU 2015 4299; FF 2014 489).
+183 Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
+dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+184 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+(RU 1999 1118; FF 1996 I 1).
+
+52
+
+Codice civile svizzero
+
+210
+
 sulla modificazione delle circostanze in caso di divorzio si applicano
-per analogia.177
+per analogia.185
 2 Se i coniugi tornano a convivere, le misure ordinate per la vita sepa-
 
 rata decadono, eccetto la separazione dei beni e le misure di protezione
 del figlio.
-Art. 180178
+Art. 180186
 
-174
-175
-176
-177
-178
-
-52
-
-Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
-1° gen. 2017 (RU 2015 4299; FF 2014 489).
-Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
-dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
-1° lug. 2014 (RU 2014 357; FF 2011 8025).
-Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
-(RU 2000 2355; FF 1999 2427).
-
-210
-
-Codice civile svizzero
-
-Titolo sesto:179 Del regime dei beni fra i coniugi
+Titolo sesto:187 Del regime dei beni fra i coniugi
 Capo primo: Disposizioni generali
 Art. 181
 A. Regime
@@ -3795,13 +3742,32 @@ capace di discernimento.
 2 I minorenni e i maggiorenni sotto curatela comprendente la stipula-
 
 zione di una convenzione matrimoniale abbisognano del consenso del
-loro rappresentante legale.180
+loro rappresentante legale.188
 Art. 184
 III. Forma
 
 La convenzione matrimoniale si fa per atto pubblico firmato dalle persone contraenti e, se del caso, dal rappresentante legale.
-Art. 185
 
+185
+
+Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+1° lug. 2014 (RU 2014 357; FF 2011 8025).
+186 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+(RU 2000 2355; FF 1999 2427).
+187 Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal
+1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11a
+del titolo finale, qui di seguito.
+188 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+53
+
+210
+
+Codice civile svizzero
+
+Art. 185
 C. Regime
 straordinario
 I. Ad istanza
@@ -3826,21 +3792,6 @@ l’altro coniuge mette in pericolo gli interessi dell’istante o della comunio
 l’altro coniuge rifiuta senza giusto motivo il consenso richiesto
 per disporre di beni comuni;
 
-179
-
-Nuovo testo del titolo sesto giusta il n. I 1 della LF del 5 ott. 1984, in vigore dal
-1° gen. 1988 (RU 1986 122 153 art. 1; FF 1979 II 1119). Vedi anche gli art. 9–11a
-del titolo finale, qui di seguito.
-180 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-53
-
-210
-
-Codice civile svizzero
-
 4.
 
 l’altro coniuge rifiuta di informare l’istante sui suoi redditi,
@@ -3853,8 +3804,8 @@ l’altro coniuge è durevolmente incapace di discernimento.
 3 L’istanza di separazione dei beni per durevole incapacità di discer-
 
 nimento può essere proposta anche dal rappresentante legale del coniuge incapace.
-Art. 186181
-2. …
+Art. 186189
+2. ...
 
 Art. 187
 3. Revoca
@@ -3865,8 +3816,8 @@ convenzione matrimoniale, i coniugi possono in ogni tempo
 ripristinare il precedente regime dei beni o adottarne uno nuovo.
 
 2 Caduto il motivo della separazione dei beni, il giudice, ad istanza di
-
 un coniuge, può ordinare il ripristino del precedente regime.
+
 Art. 188
 II. In caso di
 esecuzione
@@ -3880,16 +3831,26 @@ Art. 189
 2. Pignoramento
 a. Pronuncia
 
+189
+
+54
+
 Se i coniugi vivono in comunione di beni ed uno di loro sia escusso
 per un proprio debito con pignoramento della sua quota di beni comuni, l’autorità di vigilanza in materia di esecuzione può chiedere al
 giudice di pronunciare la separazione dei beni.
 
-b.182 Istanza
+Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+(RU 2000 2355; FF 1999 2427).
 
-1 L’istanza è diretta contro ambo i coniugi.
+Codice civile svizzero
+
+210
 
 Art. 190
-2 …183
+b.190 Istanza
+
+1 L’istanza è diretta contro ambo i coniugi.
+2 ...191
 
 Art. 191
 3. Cessazione
@@ -3897,22 +3858,6 @@ Art. 191
 1 Tacitati i creditori, il giudice, ad istanza di un coniuge, può ordinare
 
 il ripristino della comunione dei beni.
-
-181
-
-Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
-(RU 2000 2355; FF 1999 2427).
-182 Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-183 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
-(RU 2000 2355; FF 1999 2427).
-
-54
-
-Codice civile svizzero
-
-210
-
 2 Per convenzione matrimoniale, i coniugi possono adottare la parte-
 
 cipazione agli acquisti.
@@ -3934,35 +3879,33 @@ Art. 193
 fra i coniugi non possono sottrarre all’azione dei creditori di un coniuge o della comunione quei beni sui quali i creditori stessi avevano
 diritto di essere soddisfatti.
 2 Se tali beni sono passati in proprietà di uno dei coniugi, questi è
-
 tenuto al pagamento dei debiti, ma può limitare questa responsabilità
 in quanto provi che i beni ricevuti non bastano per il pagamento integrale.
-Art. 194184
-E. …
+
+Art. 194192
+E. ...
 
 Art. 195
-1 Quando un coniuge abbia espressamente o tacitamente affidato
-F.
-Amministrazione
-della sostanza di all’altro l’amministrazione della sua sostanza, s’applicano, salvo patto
-un coniuge da
+F. Amministrazione della
+sostanza di un
+coniuge da parte
+dell’altro
+
+1 Quando
+
+un coniuge abbia espressamente o tacitamente affidato
+all’altro l’amministrazione della sua sostanza, s’applicano, salvo patto
 diverso, le disposizioni sul mandato.
-parte dell’altro
+
 2 Sono salve le disposizioni sull’estinzione dei debiti fra coniugi.
 
-Art. 195a
-G. Inventario
+190
 
-1 Ciascun coniuge può in ogni tempo chiedere all’altro di concorrere
-
-alla compilazione per atto pubblico di un inventario dei loro beni.
-2 Questo inventario si presume esatto se compilato entro un anno dal
-
-conferimento dei beni.
-
-184
-
-Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+191 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+(RU 2000 2355; FF 1999 2427).
+192 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
 (RU 2000 2355; FF 1999 2427).
 
 55
@@ -3970,6 +3913,14 @@ Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 
 210
 
 Codice civile svizzero
+
+Art. 195a
+G. Inventario
+
+1 Ciascun coniuge può in ogni tempo chiedere all’altro di concorrere
+alla compilazione per atto pubblico di un inventario dei loro beni.
+2 Questo inventario si presume esatto se compilato entro un anno dal
+conferimento dei beni.
 
 Capo secondo:
 Del regime ordinario della partecipazione agli acquisti
@@ -3985,7 +3936,6 @@ Art. 197
 II. Acquisti
 
 1 Sono acquisti i beni acquisiti da un coniuge a titolo oneroso durante
-
 il regime.
 2 Gli acquisti di un coniuge comprendono segnatamente:
 
@@ -4031,31 +3981,27 @@ le pretese di riparazione morale;
 i beni acquisiti in sostituzione dei beni propri.
 
 Art. 199
-2. Per
-convenzione
-matrimoniale
+2. Per convenzione matrimoniale
+
+56
 
 1 Per
 
 convenzione matrimoniale, i coniugi possono dichiarare beni
 propri acquisti destinati all’esercizio di una professione od impresa.
 
-2 Per convenzione matrimoniale, possono inoltre escludere redditi dei
-
-beni propri dagli acquisti.
-Art. 200
-IV. Prova
-
-1 Chiunque affermi che un bene sia di proprietà dell’uno o dell’altro
-
-coniuge deve fornirne la prova.
-
-56
-
 Codice civile svizzero
 
 210
 
+2 Per convenzione matrimoniale, possono inoltre escludere redditi dei
+beni propri dagli acquisti.
+
+Art. 200
+IV. Prova
+
+1 Chiunque affermi che un bene sia di proprietà dell’uno o dell’altro
+coniuge deve fornirne la prova.
 2 Mancando tale prova, si presume che il bene sia di comproprietà dei
 
 coniugi.
@@ -4071,9 +4017,7 @@ e disposizione
 
 patto contrario, disporre della sua quota senza il consenso dell’altro.
 Art. 202
-C.
-Responsabilità
-verso i terzi
+C. Responsabilità verso i terzi
 
 Ciascun coniuge risponde per i propri debiti con tutta la sua sostanza.
 
@@ -4110,17 +4054,16 @@ dei debiti
 1 Ciascun coniuge riprende i suoi beni che si trovano in possesso del-
 
 l’altro.
-2 Se un bene è in comproprietà, il coniuge che provi d’avere un inte-
-
-resse preponderante può, oltre alle altre misure legali, chiedere che tale
-bene gli sia attribuito per intero contro compenso all’altro coniuge.
-3 I coniugi regolano i loro debiti reciproci.
 
 57
 
 210
 
 Codice civile svizzero
+
+2 Se un bene è in comproprietà, il coniuge che provi d’avere un interesse preponderante può, oltre alle altre misure legali, chiedere che tale
+bene gli sia attribuito per intero contro compenso all’altro coniuge.
+3 I coniugi regolano i loro debiti reciproci.
 
 Art. 206
 2. Partecipazione 1 Se
@@ -4136,8 +4079,8 @@ dei beni; se ne risulta un deprezzamento, il credito equivale al contributo pres
 calcolato secondo il ricavo ottenuto al momento dell’alienazione ed è
 immediatamente esigibile.
 3 I coniugi possono escludere o modificare per convenzione scritta la
-
 partecipazione al plusvalore.
+
 Art. 207
 III. Calcolo
 degli aumenti
@@ -4146,14 +4089,12 @@ degli acquisti e
 dei beni propri
 
 1 Gli acquisti e i beni propri di ogni coniuge sono disgiunti secondo il
+loro stato al momento dello scioglimento del regime dei beni.
 
-2.
-Reintegrazione
-negli acquisti
+2. Reintegrazione negli acquisti
 
 1 Sono reintegrate negli acquisti:
 
-loro stato al momento dello scioglimento del regime dei beni.
 2 Il capitale ricevuto da un coniuge da un’istituzione di previdenza o
 
 per impedimento al lavoro è ascritto ai beni propri fino a concorrenza
@@ -4169,26 +4110,21 @@ dello scioglimento del regime dei beni senza il consenso dell’altro, eccettuat
 le alienazioni fatte da un coniuge durante il regime dei beni
 con l’intenzione di sminuire la partecipazione dell’altro.
 
-2 …185
+2 ...193
 
 Art. 209
 3. Compensi
 tra acquisti e
 beni propri
 
+193
+
+58
+
 1 In caso di liquidazione, vi è diritto al compenso tra acquisti e beni
 
 propri di uno stesso coniuge qualora debiti gravanti gli uni siano stati
 pagati con gli altri.
-2 Un debito grava la massa patrimoniale cui è materialmente connesso,
-
-ma nel dubbio gli acquisti.
-3 Se una massa patrimoniale ha contribuito all’acquisto, al migliora-
-
-mento o alla conservazione di beni dell’altra e ne è derivato un plusvalore o un deprezzamento, il diritto al compenso è proporzionale al
-185
-
-58
 
 Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
@@ -4197,6 +4133,11 @@ Codice civile svizzero
 
 210
 
+2 Un debito grava la massa patrimoniale cui è materialmente connesso,
+ma nel dubbio gli acquisti.
+3 Se una massa patrimoniale ha contribuito all’acquisto, al migliora-
+
+mento o alla conservazione di beni dell’altra e ne è derivato un plusvalore o un deprezzamento, il diritto al compenso è proporzionale al
 contributo prestato ed è calcolato secondo il valore dei beni al momento della liquidazione o dell’alienazione.
 Art. 210
 4. Aumento
@@ -4207,9 +4148,7 @@ tegrati ed i compensi e dedotti i debiti che li gravano.
 2 Non è tenuto conto delle diminuzioni.
 
 Art. 211
-IV.
-Determinazione
-del valore
+IV. Determinazione del valore
 1. Valore venale
 
 In caso di liquidazione, i beni sono stimati secondo il valore venale.
@@ -4231,15 +4170,13 @@ opporre all’altro coniuge, a titolo di quota di plusvalore o di credito di
 partecipazione, soltanto l’importo che avrebbero ricevuto in caso di
 imputazione dell’azienda secondo il valore venale.
 3 Le disposizioni successorie sulla stima e sulla partecipazione dei
-
 coeredi all’utile si applicano per analogia.
+
 Art. 213
 b. Circostanze
 speciali
 
-1 Il valore d’imputazione può essere adeguatamente aumentato se cir-
-
-costanze speciali lo giustificano.
+1 Il valore d’imputazione può essere adeguatamente aumentato se circostanze speciali lo giustificano.
 2 Sono circostanze speciali segnatamente i bisogni di sostentamento
 
 del coniuge superstite, il prezzo d’acquisto dell’azienda agricola, con
@@ -4252,34 +4189,30 @@ determinante
 1 Per il valore degli acquisti esistenti allo scioglimento del regime dei
 
 beni, è determinante il momento della liquidazione.
-2 Per i beni reintegrati negli acquisti, è determinante il momento in cui
-
-furono alienati.
-
 59
 
 210
 
 Codice civile svizzero
 
+2 Per i beni reintegrati negli acquisti, è determinante il momento in cui
+
+furono alienati.
 Art. 215
-V.
-Partecipazione
-all’aumento
+V. Partecipazione all’aumento
 1. Per legge
 
 1 A ciascun coniuge od ai suoi eredi spetta la metà dell’aumento con-
-
-2. Per
-convenzione
-a. In genere
-
-1 Per convenzione matrimoniale può essere stabilita una diversa par-
 
 seguito dall’altro.
 2 I crediti sono compensati.
 
 Art. 216
+2. Per convenzione
+a. In genere
+
+1 Per convenzione matrimoniale può essere stabilita una diversa par-
+
 tecipazione all’aumento.
 2 Tali convenzioni non devono pregiudicare i diritti alla legittima dei
 
@@ -4331,16 +4264,17 @@ delle suppellettili domestiche.
 
 d’abitazione può essergli attribuita, ad istanza sua o degli altri eredi
 legittimi del defunto, la proprietà della casa o dell’appartamento.
-4 Questi diritti del coniuge superstite non si estendono ai locali di cui
 
-un discendente ha bisogno per continuare la professione od impresa
-esercitatavi dal defunto; sono salve le disposizioni del diritto successorio rurale.
 60
 
 Codice civile svizzero
 
 210
 
+4 Questi diritti del coniuge superstite non si estendono ai locali di cui
+
+un discendente ha bisogno per continuare la professione od impresa
+esercitatavi dal defunto; sono salve le disposizioni del diritto successorio rurale.
 Art. 220
 3. Azione
 contro i terzi
@@ -4352,14 +4286,11 @@ o i suoi eredi possono esigere dai terzi beneficati la restituzione, fino a
 concorrenza dell’importo scoperto, delle liberalità reintegrabili negli
 acquisti.
 2 L’azione dev’essere proposta entro un anno dal momento in cui il
-
 coniuge creditore o i suoi eredi hanno avuto conoscenza della lesione
 dei loro diritti, in ogni caso però entro dieci anni dallo scioglimento
 del regime dei beni.
-3 Per
-
-altro, si applicano per analogia le disposizioni sull’azione di
-riduzione ereditaria.186
+3 Per altro, si applicano per analogia le disposizioni sull’azione di
+riduzione ereditaria.194
 
 Capo terzo: Della comunione dei beni
 Art. 221
@@ -4387,25 +4318,12 @@ limitate
 a. Comunione
 d’acquisti
 
+194
+
 1 Per convenzione matrimoniale, i coniugi possono limitare la comu-
-
-b. Altre
-comunioni
-
-1 Per
 
 nione agli acquisti.
 2 I redditi dei beni propri entrano nei beni comuni.
-
-Art. 224
-convenzione matrimoniale, i coniugi possono escludere dalla
-comunione determinati beni o categorie di beni, come i fondi, il reddito lavorativo di un coniuge o i beni che gli servono per esercitare una
-professione o un’impresa.
-
-2 Salvo patto contrario, i redditi di questi beni non entrano nei beni
-
-comuni.
-186
 
 Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
@@ -4415,6 +4333,18 @@ Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigo
 210
 
 Codice civile svizzero
+
+Art. 224
+b. Altre comunioni
+
+1 Per
+
+convenzione matrimoniale, i coniugi possono escludere dalla
+comunione determinati beni o categorie di beni, come i fondi, il reddito lavorativo di un coniuge o i beni che gli servono per esercitare una
+professione o un’impresa.
+
+2 Salvo patto contrario, i redditi di questi beni non entrano nei beni
+comuni.
 
 Art. 225
 III. Beni propri
@@ -4428,8 +4358,8 @@ beni propri per legge le cose che servono esclusivamente
 all’uso personale di uno dei coniugi e le pretese di riparazione morale.
 
 3 I beni spettanti a un coniuge a titolo di legittima non possono essergli
-
 devoluti a titolo di beni propri per liberalità dei suoi parenti se, secondo la convenzione matrimoniale, fanno parte dei beni comuni.
+
 Art. 226
 IV. Prova
 
@@ -4437,28 +4367,25 @@ Sono considerati comuni tutti i beni di cui non sia provato che siano
 beni propri di un coniuge.
 Art. 227
 
-1 I coniugi amministrano i beni comuni nell’interesse dell’unione
-B.
-Amministrazione
-coniugale.
-e disposizione
+B. Amministrazione e disposizione
 I. Beni comuni
+1. Amministrazione ordinaria
+
+1I
+
+coniugi amministrano i beni comuni nell’interesse dell’unione
+coniugale.
+
 2 Nei limiti dell’amministrazione ordinaria, ciascun coniuge può
-1.
-Amministrazione obbligare la comunione e disporre dei beni comuni.
-ordinaria
+obbligare la comunione e disporre dei beni comuni.
 
 Art. 228
+2. Amministrazione straordinaria
+
 1 Al di là dell’amministrazione ordinaria, i coniugi possono obbligare
-2.
-Amministrazione
 la comunione e disporre dei beni comuni soltanto congiuntamente o
-straordinaria
-
 con il consenso reciproco.
-
 2 I terzi possono presumere il consenso sempreché non sappiano o non
-
 debbano sapere che manca.
 3 Sono salve le disposizioni sulla rappresentanza dell’unione coniu-
 
@@ -4467,28 +4394,26 @@ Art. 229
 3. Professione od
 impresa comune
 
+62
+
 Il coniuge che, con il consenso dell’altro, eserciti da solo una professione od impresa attingendo ai beni comuni può compiere tutti gli atti
 giuridici connessi con tale esercizio.
 
+210
+
+Codice civile svizzero
+
+Art. 230
 4. Rinuncia e
 accettazione
 di eredità
 
 1 Un coniuge non può, senza il consenso dell’altro, rinunciare a un’ere-
 
-Art. 230
-
-62
-
 dità che entrerebbe nei beni comuni o accettare un’eredità oberata.
-
-210
-
-Codice civile svizzero
-
 2 Il coniuge che non può procurarsi questo consenso, o cui il consenso
+è negato senza valido motivo, può ricorrere al giudice.195
 
-è negato senza valido motivo, può ricorrere al giudice.187
 Art. 231
 5. Responsabilità 1 Allo scioglimento del regime dei beni, ciascun coniuge
 e spese dell’amdegli atti concernenti i beni comuni al pari di un mandatario.
@@ -4508,9 +4433,7 @@ e ne dispone.
 
 spese.
 Art. 233
-C.
-Responsabilità
-verso i terzi
+C. Responsabilità verso i terzi
 I. Debiti integrali
 
 Ciascun coniuge risponde con i suoi beni propri e con i beni comuni:
@@ -4540,17 +4463,7 @@ II. Debiti propri
 beni propri e con la metà del valore dei beni comuni.
 2 Sono salve le pretese per arricchimento della comunione.
 
-Art. 235
-D. Debiti tra
-coniugi
-
-1 Il regime dei beni non influisce sulla scadenza dei debiti fra i co-
-
-niugi.
-2 Il coniuge debitore può tuttavia chiedere dilazioni qualora il paga-
-
-mento di debiti pecuniari o la restituzione di cose gli arrecasse serie
-187
+195
 
 Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
@@ -4561,6 +4474,14 @@ in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Codice civile svizzero
 
+Art. 235
+D. Debiti tra
+coniugi
+
+1 Il regime dei beni non influisce sulla scadenza dei debiti fra i coniugi.
+2 Il coniuge debitore può tuttavia chiedere dilazioni qualora il paga-
+
+mento di debiti pecuniari o la restituzione di cose gli arrecasse serie
 difficoltà tali da mettere in pericolo l’unione coniugale; se le circostanze lo giustificano, dovrà fornire garanzie.
 Art. 236
 E. Scioglimento 1 Il regime dei beni è sciolto alla morte di un coniuge o allorquando sia
@@ -4574,9 +4495,8 @@ scioglimento
 dei beni giudiziale, lo scioglimento si ha per avvenuto il giorno della
 presentazione dell’istanza.
 
-3 Per lo stato dei beni comuni e dei beni propri è determinante il mo-
+3 Per lo stato dei beni comuni e dei beni propri è determinante il momento dello scioglimento del regime dei beni.
 
-mento dello scioglimento del regime dei beni.
 Art. 237
 II. Attribuzione
 ai beni propri
@@ -4584,19 +4504,18 @@ ai beni propri
 Il capitale ricevuto da un coniuge da un’istituzione di previdenza o per
 impedimento al lavoro e divenuto bene comune è ascritto ai beni propri fino a concorrenza del valore capitalizzato della rendita che gli
 sarebbe spettata allo scioglimento del regime dei beni.
+Art. 238
 
 III. Compensi
 tra beni comuni
 e beni propri
 
 1 In caso di liquidazione, vi è diritto al compenso tra beni comuni e
-
-Art. 238
 beni propri di un coniuge qualora debiti gravanti gli uni siano stati
 pagati con gli altri.
 2 Un debito grava la massa patrimoniale cui è materialmente connesso,
-
 ma nel dubbio i beni comuni.
+
 Art. 239
 IV. Partecipazione al plusvalore
 
@@ -4606,13 +4525,18 @@ un’altra massa patrimoniale, s’applicano per analogia le disposizioni
 sulla partecipazione al plusvalore previste nel regime della partecipazione agli acquisti.
 Art. 240
 
-V.
-Determinazione
-del valore
+V. Determinazione del valore
+
+64
 
 Per il valore dei beni comuni esistenti allo scioglimento del regime dei
 beni è determinante il momento della liquidazione.
 
+Codice civile svizzero
+
+210
+
+Art. 241
 VI. Ripartizione
 1. In caso di
 morte o di
@@ -4622,17 +4546,8 @@ dei beni
 
 1 In caso di scioglimento della comunione per la morte di un coniuge o
 
-Art. 241
-
-64
-
 per pattuizione di un altro regime, a ciascun coniuge od ai suoi eredi
 spetta la metà dei beni comuni.
-
-Codice civile svizzero
-
-210
-
 2 Per convenzione matrimoniale può essere stabilito un altro modo di
 
 ripartizione.
@@ -4674,27 +4589,27 @@ quota.
 gli attribuito, ad istanza sua o degli altri eredi legittimi del defunto,
 l’usufrutto o un diritto d’abitazione.
 3 Se lo scioglimento della comunione non è dovuto alla morte di un
-
 coniuge, l’istanza può essere proposta dal coniuge che provi di avere
 un interesse preponderante.
+
 Art. 245
 3. Altri beni
 
 Il coniuge che provi di avere un interesse preponderante può chiedere
 anche l’attribuzione di altri beni, imputandoli sulla sua quota.
-Art. 246
-
-4. Altre norme di
-ripartizione
-
-Per altro, s’applicano per analogia le disposizioni sulla ripartizione
-della comproprietà e sull’esecuzione della divisione dell’eredità.
 
 65
 
 210
 
 Codice civile svizzero
+
+Art. 246
+4. Altre norme di
+ripartizione
+
+Per altro, s’applicano per analogia le disposizioni sulla ripartizione
+della comproprietà e sull’esecuzione della divisione dell’eredità.
 
 Capo quarto: Della separazione dei beni
 Art. 247
@@ -4709,15 +4624,12 @@ Art. 248
 II. Prova
 
 1 Chiunque affermi che un bene sia di proprietà dell’uno o dell’altro
-
 coniuge deve fornirne la prova.
 2 Mancando tale prova, si presume che il bene sia di comproprietà dei
 
 coniugi.
 Art. 249
-B.
-Responsabilità
-verso i terzi
+B. Responsabilità verso i terzi
 
 Ciascun coniuge risponde per i propri debiti con tutta la sua sostanza.
 
@@ -4749,9 +4661,9 @@ Codice civile svizzero
 210
 
 Parte seconda: Della parentela
-Titolo settimo: Del sorgere della filiazione188
-Capo primo: Disposizioni generali189
-Art. 252190
+Titolo settimo: Del sorgere della filiazione196
+Capo primo: Disposizioni generali197
+Art. 252198
 A. Sorgere della
 filiazione in
 genere
@@ -4762,13 +4674,13 @@ genere
 bilito per riconoscimento o per sentenza del giudice.
 3 Inoltre, il rapporto di filiazione sorge con l’adozione.
 
-Art. 253191
-B. …
+Art. 253199
+B. ...
 
-Art. 254192
+Art. 254200
 
-Capo secondo: Della paternità del marito193
-Art. 255194
+Capo secondo: Della paternità del marito201
+Art. 255202
 A. Presunzione
 
 1 Il marito è presunto essere il padre del figlio nato durante il matri-
@@ -4783,13 +4695,13 @@ trecento giorni dalla sua morte oppure, in caso di nascita più tardiva, se
 figlio nato entro trecento giorni dal momento del pericolo di morte o
 dell’ultima notizia.
 
-188
-189
-190
-191
-192
-193
-194
+196
+197
+198
+199
+200
+201
+202
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
@@ -4812,7 +4724,7 @@ Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2
 
 Codice civile svizzero
 
-Art. 256195
+Art. 256203
 B. Contestazione
 I. Diritto
 all’azione
@@ -4828,14 +4740,12 @@ dal marito;
 dal figlio, se la comunione domestica dei coniugi è cessata durante la sua minore età.
 
 2 L’azione del marito è diretta contro il figlio e la madre, quella del
-
 figlio contro il marito e la madre.
-3 L’azione è improponibile per il marito che ha consentito al concepi-
+3 L’azione è improponibile per il marito che ha consentito al concepimento da parte di un terzo. Riguardo il diritto di contestazione del
+figlio è fatta salva la legge del 18 dicembre 1998204 sulla medicina
+della procreazione.205
 
-mento da parte di un terzo. Riguardo il diritto di contestazione del
-figlio è fatta salva la legge del 18 dicembre 1998196 sulla medicina
-della procreazione.197
-Art. 256a198
+Art. 256a206
 II. Motivo
 1. Concepimento
 nel matrimonio
@@ -4845,8 +4755,8 @@ nel matrimonio
 dimostrare che il marito non è il padre.
 2 Si presume concepito durante il matrimonio il figlio nato non prima
 
-di centottanta giorni dalla celebrazione del matrimonio e non oltre trecento giorni dallo scioglimento di quest’ultimo per causa di morte.199
-Art. 256b200
+di centottanta giorni dalla celebrazione del matrimonio e non oltre trecento giorni dallo scioglimento di quest’ultimo per causa di morte.207
+Art. 256b208
 2. Concepimento
 prima del
 matrimonio
@@ -4857,26 +4767,24 @@ domestica
 
 1 Se il figlio è stato concepito prima della celebrazione del matrimonio
 
+o in un momento in cui la comunione domestica era sospesa, la contestazione non dev’essere ulteriormente motivata.
+2 La paternità del marito è tuttavia presunta anche in questo caso
+quando sia reso verosimile ch’egli abbia avuto concubito con la madre
+al tempo del concepimento.
+
+Art. 256c209
 III. Termine
 
 1 Il marito può proporre l’azione entro un anno dacché ebbe notizia
 
-o in un momento in cui la comunione domestica era sospesa, la contestazione non dev’essere ulteriormente motivata.
-2 La
-
-paternità del marito è tuttavia presunta anche in questo caso
-quando sia reso verosimile ch’egli abbia avuto concubito con la madre
-al tempo del concepimento.
-Art. 256c201
 della nascita e dell’esclusa sua paternità, o del concubito di un terzo
-
-195
-196
-197
-198
-199
-200
-201
+203
+204
+205
+206
+207
+208
+209
 
 68
 
@@ -4900,22 +4808,21 @@ Codice civile svizzero
 
 con la madre al tempo del concepimento, in ogni caso però entro cinque anni dalla nascita.
 2 L’azione del figlio può essere proposta al più tardi un anno dopo la
-
 raggiunta maggiore età.
 3 Scaduto il termine, la contestazione è ammessa se il ritardo è scusato
 
 da gravi motivi.
-Art. 257202
+Art. 257210
 C. Duplice
 presunzione
 
 1 Se il figlio è nato nei trecento giorni successivi allo scioglimento del
 
 matrimonio per causa di morte e la madre è nel frattempo passata a
-nuove nozze, il presunto padre è il secondo marito.203
+nuove nozze, il presunto padre è il secondo marito.211
 2 Se questa presunzione è infirmata, si ha per padre il primo marito.
 
-Art. 258204
+Art. 258212
 D. Azione
 dei genitori
 
@@ -4926,13 +4833,12 @@ madre del marito morto o divenuto incapace di discernimento prima
 della scadenza del termine per proporla.
 
 2 Le disposizioni sulla contestazione da parte del marito si applicano
-
 per analogia.
 3 Il termine annuale per proporre l’azione decorre al più presto dal
 
 momento in cui si è avuto conoscenza della morte o dell’incapacità di
 discernimento del marito.
-Art. 259205
+Art. 259213
 E. Matrimonio
 dei genitori
 
@@ -4953,15 +4859,15 @@ dal figlio o, dopo la sua morte, dai suoi discendenti, se la comunione domestica
 età o il riconoscimento è stato pronunciato soltanto dopo il
 compimento del suo dodicesimo anno d’età;
 
-202
+210
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-203 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+211 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118; FF 1996 I 1).
-204 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+212 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-205 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+213 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
 
 69
@@ -4983,50 +4889,44 @@ dal marito.
 cabili per analogia.
 
 Capo terzo:
-Del riconoscimento e della sentenza di paternità206
-Art. 260207
-A.
-Riconoscimento
+Del riconoscimento e della sentenza di paternità214
+Art. 260215
+A. Riconoscimento
 I. Condizioni e
 forma
 
 1 Se il rapporto di filiazione esiste soltanto nei confronti della madre, il
-
 padre può riconoscere il figlio.
 2 Se l’autore del riconoscimento è minorenne o sotto curatela generale
 
-o se l’autorità di protezione degli adulti l’ha ordinato, occorre il consenso del rappresentante legale.208
+o se l’autorità di protezione degli adulti l’ha ordinato, occorre il consenso del rappresentante legale.216
 3 Il riconoscimento avviene mediante dichiarazione davanti all’uffi-
 
 ciale di stato civile o per testamento o, se è pendente un’azione d’accertamento della paternità, davanti al giudice.
-Art. 260a209
+Art. 260a217
 II. Contestazione
 1. Diritto
 all’azione
 
 1 Il riconoscimento può essere contestato davanti al giudice da ogni
-
 interessato, segnatamente dalla madre, dal figlio e, dopo la sua morte,
 dai suoi discendenti, nonché dal Comune di origine o di domicilio dell’autore del riconoscimento.
 2 L’autore del riconoscimento può proporre l’azione soltanto se ha
-
 riconosciuto il figlio sotto l’influsso di una minaccia di grave ed imminente pericolo per la vita, la salute, l’onore o il patrimonio proprio o di
 una persona a lui intimamente legata ovvero trovandosi in errore circa
 la sua paternità.
-3 L’azione è diretta contro l’autore del riconoscimento e il figlio, sem-
+3 L’azione è diretta contro l’autore del riconoscimento e il figlio, sempreché essi non siano attori.
 
-preché essi non siano attori.
-
-206
+214
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-207 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+215 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-208 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+216 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
 persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006
 6391).
-209 Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
+217 Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
 FF 1974 II 1).
 
 70
@@ -5035,7 +4935,7 @@ Codice civile svizzero
 
 210
 
-Art. 260b210
+Art. 260b218
 2. Motivo
 
 1 L’attore deve dimostrare che l’autore del riconoscimento non è il
@@ -5045,12 +4945,10 @@ padre.
 
 tore del riconoscimento rende verosimile di aver avuto concubito con
 la madre al tempo del concepimento.
-Art. 260c211
+Art. 260c219
 3. Termine
 
-1 L’attore deve proporre l’azione entro un anno da quando ebbe cono-
-
-scenza del riconoscimento e del fatto che l’autore di esso non è il padre
+1 L’attore deve proporre l’azione entro un anno da quando ebbe conoscenza del riconoscimento e del fatto che l’autore di esso non è il padre
 o che un terzo ha avuto concubito con la madre al tempo del concepimento, ovvero dalla scoperta dell’errore o dalla cessazione della minaccia, in ogni caso però entro cinque anni dal riconoscimento.
 2 Tuttavia, l’azione del figlio può essere proposta fino a un anno dopo
 
@@ -5058,7 +4956,7 @@ la raggiunta maggiore età.
 3 Scaduto il termine, la contestazione è ammessa se il ritardo è giusti-
 
 ficato da gravi motivi.
-Art. 261212
+Art. 261220
 B. Azione di
 paternità
 I. Diritto
@@ -5074,7 +4972,7 @@ se questi mancano, contro l’autorità competente del suo ultimo domicilio.
 3 Se il padre è morto, sua moglie, a salvaguardia dei propri interessi, è
 
 informata dal giudice che l’azione è stata proposta.
-Art. 262213
+Art. 262221
 II. Presunzione
 
 1 La paternità è presunta quando il convenuto ha avuto concubito con
@@ -5084,15 +4982,15 @@ della nascita.
 2 Questa presunzione vale anche se il figlio è stato concepito innanzi il
 
 trecentesimo giorno o dopo il centottantesimo giorno prima della
-210
+218
 
 Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
 FF 1974 II 1).
-211 Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
+219 Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
 FF 1974 II 1).
-212 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+220 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-213 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+221 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
 
 71
@@ -5104,9 +5002,9 @@ Codice civile svizzero
 nascita e il convenuto ha avuto concubito con la madre al tempo del
 concepimento.
 3 La presunzione cade se il convenuto dimostra che la sua paternità è
-
 esclusa o meno verosimile di quella altrui.
-Art. 263214
+
+Art. 263222
 III. Termine
 
 1 L’azione può essere proposta prima o dopo il parto, ma al più tardi:
@@ -5127,8 +5025,8 @@ tale rapporto.
 
 motivi.
 
-Capo quarto215: Dell’adozione216
-Art. 264217
+Capo quarto223: Dell’adozione224
+Art. 264225
 A. Adozione
 di minorenni
 I. Condizioni
@@ -5140,25 +5038,23 @@ abbiano provveduto alla sua cura ed educazione durante almeno un
 anno e l’insieme delle circostanze consenta di prevedere che il vincolo
 di filiazione servirà al suo bene, senza pregiudicare, in modo non equo,
 altri figli degli aspiranti all’adozione.
-2 Un’adozione è possibile soltanto se, considerata la loro età e situa-
-
-zione personale, gli aspiranti all’adozione sono in grado di provvedere
+2 Un’adozione è possibile soltanto se, considerata la loro età e situazione personale, gli aspiranti all’adozione sono in grado di provvedere
 ai bisogni del minorenne presumibilmente sino al raggiungimento
 della maggiore età.
-Art. 264a218
+
+Art. 264a226
 II. Adozione
 congiunta
 
-214
-215
-216
-217
-218
+222
+223
+224
+225
+226
 
 72
 
 1 I coniugi possono adottare congiuntamente un minorenne se vivono
-
 in comunione domestica da almeno tre anni e se entrambi hanno
 almeno 28 anni.
 
@@ -5178,10 +5074,10 @@ testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen
 Codice civile svizzero
 
 2 È possibile derogare all’età minima se è necessario per tutelare il
-
 bene del minorenne. I coniugi devono motivare la richiesta di una
 deroga.
-Art. 264b219
+
+Art. 264b227
 III. Adozione
 singola
 
@@ -5193,14 +5089,13 @@ registrata può adottare da sola un minorenne se ha almeno 28 anni.
 minorenne se il coniuge è durevolmente incapace di discernimento o è,
 da oltre due anni, assente con ignota dimora, oppure se vi è separazione giudiziale pronunciata da oltre tre anni.
 3 Una persona di almeno 28 anni vincolata da un’unione domestica
-
 registrata può adottare da sola un minorenne se il partner registrato è
 durevolmente incapace di discernimento o è, da oltre due anni, assente
 con ignota dimora.
 4 È possibile derogare all’età minima se è necessario per tutelare il
-
 bene del minorenne. L’aspirante all’adozione deve motivare la richiesta di una deroga.
-Art. 264c220
+
+Art. 264c228
 IV. Adozione del 1 Una persona può adottare il figlio del:
 figliastro
 
@@ -5220,7 +5115,7 @@ convivente di fatto.
 3 I conviventi di fatto non possono essere né coniugati né vincolati da
 
 un’unione domestica registrata.
-Art. 264d221
+Art. 264d229
 V. Differenza
 d’età
 
@@ -5232,14 +5127,14 @@ può essere né inferiore a 16 anni né superiore a 45 anni.
 possibili deroghe se è necessario per tutelare il bene dell’adottando. Gli aspiranti all’adozione devono motivare la richiesta di
 una deroga.
 
-219
+227
 
 Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo
 giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
-220 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
+228 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
-221 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
+229 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
 
 73
@@ -5248,7 +5143,7 @@ giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 
 Codice civile svizzero
 
-Art. 265222
+Art. 265230
 VI. Consenso
 dell’adottando e
 dell’autorità di
@@ -5261,9 +5156,9 @@ rio perché possa essere adottato.
 2 Se è sotto tutela o curatela, è necessario il consenso dell’autorità di
 
 protezione dei minori, quand’anche l’adottando sia capace di discernimento.
-Art. 265a223
+Art. 265a231
 VII. Consenso
-dei genitori224
+dei genitori232
 1. Forma
 
 1 Per l’adozione è richiesto il consenso del padre e della madre del-
@@ -5271,32 +5166,31 @@ dei genitori224
 l’adottando.
 2 Il consenso dev’essere dato, oralmente o per scritto, all’autorità di
 
-protezione dei minori225 del domicilio o della dimora dei genitori o
+protezione dei minori233 del domicilio o della dimora dei genitori o
 dell’adottando e registrato a verbale.
 3 È valido anche ove non indicasse gli aspiranti all’adozione o questi
+non fossero ancora designati.234
 
-non fossero ancora designati.226
-Art. 265b227
+Art. 265b235
 2. Termini
 
 1 Il consenso non può essere dato prima di sei settimane dalla nascita
-
 dell’adottando.
 2 Può essere revocato entro sei settimane dalla ricezione.
 3 Se rinnovato dopo la revoca è definitivo.
 
-Art. 265c228
+Art. 265c236
 3. Astrazione
 a. Condizioni
 
-222
-223
-224
-225
+230
+231
+232
+233
 
-226
-227
-228
+234
+235
+236
 
 74
 
@@ -5324,7 +5218,7 @@ giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 
 Codice civile svizzero
 
-Art. 265d229
+Art. 265d237
 b. Decisione
 
 1 Se il minorenne è affidato in vista dell’adozione agli aspiranti al-
@@ -5333,11 +5227,11 @@ l’adozione e fa difetto il consenso di uno dei genitori, l’autorità di
 protezione dei minori del domicilio del minorenne decide, a richiesta
 del tutore o del curatore, di un ufficio per il collocamento oppure degli
 aspiranti all’adozione e, di regola, prima dell’affidamento, se si possa
-prescindere da tale consenso.230
+prescindere da tale consenso.238
 2 Negli altri casi, la decisione è presa al momento dell’adozione.
-3 ...231
+3 ...239
 
-Art. 266232
+Art. 266240
 B. Adozione di
 maggiorenni
 
@@ -5361,9 +5255,9 @@ esistono altri motivi gravi ed essa ha vissuto, per almeno un
 anno, in comunione domestica con gli aspiranti all’adozione.
 
 2 Per altro si applicano per analogia le disposizioni sull’adozione dei
-
 minorenni; è eccettuata la disposizione sul consenso dei genitori.
-Art. 267233
+
+Art. 267241
 C. Effetti
 I. In generale
 
@@ -5371,11 +5265,11 @@ I. In generale
 2 I vincoli di filiazione anteriori sono sciolti.
 3 Il vincolo di filiazione non è sciolto nei riguardi del:
 
-229
-230
-231
-232
-233
+237
+238
+239
+240
+241
 
 1.
 
@@ -5406,11 +5300,10 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal
 
 Codice civile svizzero
 
-Art. 267a234
+Art. 267a242
 II. Nome
 
 1 In caso di adozione congiunta o di adozione singola può essere dato
-
 all’adottato minorenne, per motivi degni di rispetto, un nuovo prenome. Prima del cambiamento del prenome, il minorenne è sentito personalmente e appropriatamente dall’autorità competente o da un terzo
 incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano.
 Se il minorenne ha almeno 12 anni è necessario il suo consenso.
@@ -5426,7 +5319,7 @@ un adottando maggiorenne a conservare il cognome precedente.
 ripercussioni sul cognome di terzi che derivi dal cognome precedente
 dell’adottando, a meno che essi acconsentano espressamente a un
 cambiamento del cognome.
-Art. 267b235
+Art. 267b243
 III. Cittadinanza
 
 La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli
@@ -5437,24 +5330,23 @@ I. In generale
 
 1 L’adozione
 
-Art. 268236
+Art. 268244
 è pronunciata dall’autorità cantonale competente del
 domicilio dei genitori adottivi.
 
 2 Le condizioni di adozione devono essere adempiute già al momento
-
-della presentazione della domanda.237
+della presentazione della domanda.245
 3 Presentata la domanda, il sopravvenire della morte o dell’incapacità
 
 di discernimento dell’adottante non è di ostacolo all’adozione, purché
-siano ancora adempiute le altre condizioni.238
+siano ancora adempiute le altre condizioni.246
 
-234
+242
 
-235
-236
-237
-238
+243
+244
+245
+246
 
 76
 
@@ -5474,15 +5366,12 @@ Codice civile svizzero
 
 210
 
-4 Se
-
-l’adottando diventa maggiorenne dopo la presentazione della
-domanda, rimangono applicabili le disposizioni sull’adozione di minorenni se le pertinenti condizioni erano precedentemente adempiute.239
-
+4 Se l’adottando diventa maggiorenne dopo la presentazione della
+domanda, rimangono applicabili le disposizioni sull’adozione di minorenni se le pertinenti condizioni erano precedentemente adempiute.247
 5 La decisione di adozione contiene tutte le indicazioni necessarie per
 
-l’iscrizione del prenome, del cognome e della cittadinanza dell’adottato nel registro dello stato civile.240
-Art. 268a241
+l’iscrizione del prenome, del cognome e della cittadinanza dell’adottato nel registro dello stato civile.248
+Art. 268a249
 II. Istruttoria
 
 1 L’adozione può essere pronunciata solo dopo istruttoria sulle circo-
@@ -5493,10 +5382,11 @@ stanze essenziali, eventualmente con la collaborazione di periti.
 specialmente indagare sulla personalità e la salute degli
 aspiranti all’adozione e dell’adottando, la compatibilità dei soggetti,
 l’idoneità ad educare il figlio, la situazione economica, i motivi e le
-condizioni familiari degli aspiranti all’adozione, come pure sul decorso dei rapporti d’assistenza.242
-3 ...243
+condizioni familiari degli aspiranti all’adozione, come pure sul decorso dei rapporti d’assistenza.250
 
-Art. 268abis 244
+3 ...251
+
+Art. 268abis 252
 III. Audizione
 dell’adottando
 
@@ -5505,22 +5395,20 @@ dell’adottando
 cantonale cui compete la procedura d’adozione o da un terzo incaricato, eccetto che la sua età o altri motivi gravi vi si oppongano.
 2 L’audizione è messa a verbale.
 3 L’adottando capace di discernimento può interporre reclamo contro
-
 la negata audizione.
-Art. 268ater 245
+
+Art. 268ater 253
 IV. Rappresentanza dell’adottando
 
-239
-240
-241
-242
-243
-244
-245
+247
+248
+249
+250
+251
+252
+253
 
-1 Se necessario, l’autorità cantonale cui compete la procedura d’ado-
-
-zione ordina che l’adottando sia rappresentato da un esperto in questioni assistenziali e giuridiche.
+1 Se necessario, l’autorità cantonale cui compete la procedura d’adozione ordina che l’adottando sia rappresentato da un esperto in questioni assistenziali e giuridiche.
 
 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
@@ -5549,7 +5437,7 @@ discernimento la chiede.
 3 L’adottando capace di discernimento può interporre reclamo contro il
 
 diniego di istituire la rappresentanza.
-Art. 268aquater 246
+Art. 268aquater 254
 V. Considerazione dell’atteggiamento dei
 congiunti
 
@@ -5574,23 +5462,21 @@ dei discendenti dell’adottando, eccetto che la loro età o altri
 motivi gravi vi si oppongano.
 
 3 La decisione di adozione è, per quanto possibile, comunicata a tali
-
 persone.
-Art. 268b247
+
+Art. 268b255
 Dbis. Segreto
 dell’adozione
 
 1 L’adottato e i genitori adottivi hanno diritto al rispetto del segreto
-
 dell’adozione.
 2 Le informazioni atte a identificare il minorenne adottato o i suoi
-
 genitori adottivi possono essere rese note ai genitori biologici soltanto
 se l’adottato è capace di discernimento e se i genitori adottivi e l’adottato vi hanno acconsentito.
 3 Le informazioni atte a identificare l’adottato maggiorenne possono
-
 essere rese note ai genitori biologici e ai loro discendenti diretti soltanto se l’adottato vi ha acconsentito.
-Art. 268c248
+
+Art. 268c256
 Dter. Informa-
 
 1 I genitori adottivi informano l’adottato circa la sua adozione tenendo
@@ -5599,17 +5485,16 @@ conto della sua età e del suo grado di maturità.
 l’adozione, i
 genitori biologici
 2 L’adottato minorenne ha diritto di essere informato sui suoi genitori
-e i loro
-discendenti
+e i loro discendenti
 biologici, purché le informazioni non permettano di identificarli. Gli
-246
+254
 
 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
-247 Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo
+255 Introdotto dal n. I 1 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo
 giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017
 3699; FF 2015 793).
-248 Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia
+256 Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia
 sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali
 (RU 2002 3988; FF 1999 4799). Nuovo testo giusta il n. I della LF del 17 giu. 2016
 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
@@ -5627,7 +5512,7 @@ interesse degno di protezione.
 rese note l’identità dei suoi genitori biologici e altre informazioni su di
 essi. Può inoltre chiedere che gli siano fornite informazioni sui discendenti diretti dei suoi genitori biologici, se questi sono maggiorenni e vi
 hanno acconsentito.
-Art. 268d 249
+Art. 268d 257
 Dquater. Servizio
 
 cantonale
@@ -5654,7 +5539,7 @@ della personalità delle persone oggetto della domanda d’informazione.
 4 I Cantoni designano un ufficio incaricato di consigliare i genitori
 
 biologici, i loro discendenti diretti o l’adottato che ne facciano richiesta.
-Art. 268e250
+Art. 268e258
 Dquinquies.
 
 Relazioni
@@ -5677,11 +5562,11 @@ tuazione della convenzione, decide l’autorità di protezione dei minori.
 
 gici. Contro la sua volontà i genitori adottivi non possono neppure
 fornire informazioni ai genitori biologici.
-249
+257
 
 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
-250 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
+258 Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
 
 79
@@ -5690,7 +5575,7 @@ Introdotto dal n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen.
 
 Codice civile svizzero
 
-Art. 269251
+Art. 269259
 E. Contestazione
 I. Motivi
 1. Mancanza
@@ -5703,7 +5588,7 @@ risulti seriamente compromesso.
 2 L’azione non è data ai genitori, qualora possano ricorrere al Tribu-
 
 nale federale contro la decisione.
-Art. 269a252
+Art. 269a260
 2. Altri vizi
 
 1 L’adozione inficiata d’altri vizi gravi può essere contestata da ogni
@@ -5712,39 +5597,35 @@ interessato, specialmente dal Comune d’origine o di domicilio.
 2 L’azione è tuttavia esclusa, se il vizio è stato nel frattempo eliminato,
 
 oppure se concerne soltanto prescrizioni di procedura.
-Art. 269b253
+Art. 269b261
 II. Termine
 
 L’azione deve essere proposta entro sei mesi dal momento in cui fu
 conosciuto il motivo della contestazione e, in ogni caso, entro due anni
 dall’adozione.
-Art. 269c254
+Art. 269c262
 
 F. Collocamento
 in vista
 d’adozione
 
-1 La Confederazione esercita la vigilanza sul collocamento degli adot-
-
-tandi.
+1 La Confederazione esercita la vigilanza sul collocamento degli adottandi.
 2 Chi si occupa di questi collocamenti a titolo professionale o in rela-
 
 zione alla sua professione deve avere un’autorizzazione; è fatto salvo il
-collocamento da parte dell’autorità di protezione dei minori.255
-3 Il Consiglio federale emana le norme esecutive e disciplina il concor-
-
-so dell’autorità cantonale competente in materia di collocamento in
+collocamento da parte dell’autorità di protezione dei minori.263
+3 Il Consiglio federale emana le norme esecutive e disciplina il concorso dell’autorità cantonale competente in materia di collocamento in
 vista d’adozione, nell’accertamento delle condizioni per l’autorizzazione e nella vigilanza.
-4 …256
+4 ...264
 
-251
-252
-253
-254
+259
+260
+261
+262
 
-255
+263
 
-256
+264
 
 80
 
@@ -5768,9 +5649,9 @@ Codice civile svizzero
 
 210
 
-Titolo ottavo: Degli effetti della filiazione257
-Capo primo: Della comunione dei figli coi genitori258
-Art. 270259
+Titolo ottavo: Degli effetti della filiazione265
+Capo primo: Della comunione dei figli coi genitori266
+Art. 270267
 A. Cognome
 I. Figlio
 di genitori
@@ -5787,7 +5668,7 @@ dell’altro genitore.
 3 Se i genitori portano un cognome coniugale, il figlio assume tale
 
 cognome.
-Art. 270a260
+Art. 270a268
 II. Figlio di
 genitori non
 coniugati
@@ -5798,7 +5679,6 @@ cognome da nubile o da celibe. Se l’autorità parentale è esercitata
 congiuntamente, i genitori stabiliscono se il figlio porterà il cognome
 da nubile della madre o il cognome da celibe del padre.
 2 Se l’autorità parentale congiunta è istituita dopo la nascita del primo
-
 figlio, entro un anno dalla sua istituzione i genitori possono dichiarare
 all’ufficiale dello stato civile che il figlio porterà il cognome da nubile
 o da celibe dell’altro genitore. La dichiarazione vale per tutti i figli
@@ -5810,17 +5690,16 @@ assume il cognome da nubile della madre.
 
 modifiche dell’attribuzione dell’autorità parentale non hanno
 ripercussioni sul cognome. Sono fatte salve le disposizioni sul cambiamento del nome.
-Art. 270b261
-
+Art. 270b269
 III. Consenso
 del figlio
 
-257
-258
-259
-260
+265
+266
+267
+268
 
-261
+269
 
 Il cognome del figlio che ha compiuto il dodicesimo anno di età può
 essere cambiato soltanto con il suo consenso.
@@ -5843,7 +5722,7 @@ Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigor
 
 Codice civile svizzero
 
-Art. 271262
+Art. 271270
 B. Cittadinanza
 
 1 Il figlio acquista la cittadinanza cantonale e l’attinenza comunale del
@@ -5854,14 +5733,13 @@ genitore di cui porta il cognome.
 assume il cognome dell’altro genitore, il figlio minorenne ne
 acquista anche la cittadinanza cantonale e l’attinenza comunale, in
 luogo e vece di quelle anteriori.
-Art. 272263
-
+Art. 272271
 C. Doveri
 vicendevoli
 
 I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e
 il rispetto che il bene della comunione richiede.
-Art. 273264
+Art. 273272
 
 D. Relazioni
 personali
@@ -5869,9 +5747,7 @@ I. Genitori
 e figlio
 1. Principio
 
-1 I genitori che non sono detentori dell’autorità parentale o della custo-
-
-dia nonché il figlio minorenne hanno reciprocamente il diritto di
+1 I genitori che non sono detentori dell’autorità parentale o della custodia nonché il figlio minorenne hanno reciprocamente il diritto di
 conservare le relazioni personali indicate dalle circostanze.
 2 Se l’esercizio o il mancato esercizio delle relazioni personali è pre-
 
@@ -5879,9 +5755,9 @@ giudizievole al figlio, oppure altri motivi lo esigono, l’autorità di
 protezione dei minori può richiamare ai loro doveri i genitori, gli
 affilianti o il figlio e dare loro istruzioni.
 3 Il padre o la madre può esigere che il suo diritto all’esercizio delle
-
 relazioni personali sia regolato.
-Art. 274265
+
+Art. 274273
 2. Limiti
 
 1 Padre e madre devono astenersi da tutto ciò che alteri i rapporti del
@@ -5896,15 +5772,15 @@ altri gravi motivi.
 
 prescindere da tale consenso, il diritto alle relazioni personali si estingue appena il figlio sia collocato in vista d’adozione.
 
-262
+270
 
 Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-263 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+271 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-264 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+272 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118; FF 1996 I 1).
-265 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+273 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
 
 82
@@ -5913,17 +5789,14 @@ Codice civile svizzero
 
 210
 
-Art. 274a266
+Art. 274a274
 II. Terzi
 
-1 In
-
-circostanze straordinarie, il diritto alle relazioni personali può
+1 In circostanze straordinarie, il diritto alle relazioni personali può
 essere conferito anche a altre persone, segnatamente a parenti, in quanto ciò serva al bene del figlio.
-
 2 I limiti del diritto di visita posti ai genitori vigono per analogia.
 
-Art. 275267
+Art. 275275
 III. Competenza
 
 1 L’autorità di protezione dei minori del domicilio del figlio è compe-
@@ -5932,21 +5805,18 @@ tente per le misure in merito alle relazioni personali; è pure competente
 l’autorità di protezione dei minori del luogo di dimora del figlio se
 quest’ultima ha già preso o prende misure a protezione del figlio.
 2 Se decide in merito all’autorità parentale, alla custodia o al contributo di mantenimento secondo le disposizioni sul divorzio e a tutela
-dell’unione coniugale, il giudice disciplina anche le relazioni personali.268
+dell’unione coniugale, il giudice disciplina anche le relazioni personali.276
 3 Se non sono state ancora prese misure circa il diritto del padre e della
-
 madre, le relazioni personali non possono essere esercitate contro la
 volontà della persona cui compete l’autorità parentale o la custodia.
-Art. 275a269
+
+Art. 275a277
 E. Informazione
 e schiarimenti
 
-1I
-
-genitori senza autorità parentale devono essere informati sugli
+1 I genitori senza autorità parentale devono essere informati sugli
 avvenimenti particolari sopraggiunti nella vita del figlio e devono
 essere sentiti prima di decisioni importanti per lo sviluppo del figlio.
-
 2 Essi, alla stregua del detentore dell’autorità parentale, possono chie-
 
 dere ai terzi che partecipano alle cure del figlio, segnatamente ai
@@ -5955,15 +5825,15 @@ docenti e ai medici, informazioni sullo stato e sullo sviluppo di costui.
 
 competenza si applicano per analogia.
 
-266
+274
 
 Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
 FF 1974 II 1).
-267 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+275 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118; FF 1996 I 1).
-268 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+276 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-269 Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118;
+277 Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118;
 FF 1996 I 1).
 
 83
@@ -5972,25 +5842,24 @@ FF 1996 I 1).
 
 Codice civile svizzero
 
-Capo secondo: Del mantenimento da parte dei genitori270
-Art. 276271
+Capo secondo: Del mantenimento da parte dei genitori278
+Art. 276279
 A. In genere
 I. Oggetto e
-estensione272
+estensione280
 
 1 Il mantenimento consiste nella cura, nell’educazione e in prestazioni
-
-pecuniarie.273
+pecuniarie.281
 2 I genitori provvedono in comune, ciascuno nella misura delle sue
 
 forze, al debito mantenimento del figlio e assumono in particolare le
 spese di cura, di educazione, di formazione e delle misure prese a sua
-tutela.274
+tutela.282
 3 I genitori sono liberati dall’obbligo di mantenimento nella misura in
 
 cui si possa ragionevolmente pretendere che il figlio vi provveda da sé
 con il provento del suo lavoro o con altri mezzi.
-Art. 276a275
+Art. 276a283
 II. Priorità
 dell’obbligo di
 mantenimento
@@ -6003,23 +5872,23 @@ vale sugli altri obblighi di mantenimento del diritto di famiglia.
 2 In casi motivati, il giudice può derogare a questa regola, in partico-
 
 lare per non penalizzare il figlio maggiorenne avente diritto al mantenimento.
-Art. 277276
+Art. 277284
 B. Durata
 
 1 L’obbligo di mantenimento dura fino alla maggiore età del figlio.
 2 Se, raggiunta la maggiore età, il figlio non ha ancora una formazione
 
 appropriata, i genitori, per quanto si possa ragionevolmente pretendere
-da loro dato l’insieme delle circostanze, devono continuare a provvedere al suo mantenimento fino al momento in cui una simile formazione possa normalmente concludersi.277
+da loro dato l’insieme delle circostanze, devono continuare a provvedere al suo mantenimento fino al momento in cui una simile formazione possa normalmente concludersi.285
 
-270
-271
-272
-273
-274
-275
-276
-277
+278
+279
+280
+281
+282
+283
+284
+285
 
 84
 
@@ -6044,7 +5913,7 @@ Codice civile svizzero
 
 210
 
-Art. 278278
+Art. 278286
 C. Genitori
 coniugati
 
@@ -6054,23 +5923,21 @@ mento del figlio secondo le disposizioni del diritto matrimoniale.
 2 I coniugi si devono vicendevolmente adeguata assistenza nell’adem-
 
 pimento dell’obbligo verso i figli nati prima del matrimonio.
-Art. 279279
-D.280 Azione
+Art. 279287
+D.288 Azione
 I. Diritto
 
 1 Il figlio può proporre azione contro il padre o la madre o contro
-
 ambedue per chiedere il mantenimento futuro e quello per l’anno
 precedente l’azione.
-2 e 3 ...281
+2 e 3 ...289
 
-Art. 280 a 284282
-II e III …
+Art. 280 a 284290
+II e III ...
 
-Art. 285283
-IV.
-Commisurazione
-del contributo di
+Art. 285291
+IV. Commisurazione del
+contributo di
 mantenimento
 1. Contributo
 dei genitori
@@ -6085,10 +5952,8 @@ figlio da parte dei genitori o di terzi.
 3 Il contributo è pagato anticipatamente. Il giudice fissa le scadenze del
 
 pagamento.
-Art. 285a284
-2. Altre
-prestazioni
-destinate al
+Art. 285a292
+2. Altre prestazioni destinate al
 mantenimento
 del figlio
 
@@ -6099,13 +5964,13 @@ pagati in aggiunta al contributo di mantenimento.
 
 sociali e analoghe prestazioni destinate al mantenimento del figlio,
 
-278
-279
-280
-281
-282
-283
-284
+286
+287
+288
+289
+290
+291
+292
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
@@ -6130,31 +5995,27 @@ Codice civile svizzero
 
 spettanti al genitore tenuto al mantenimento, sono pagate in aggiunta
 al contributo di mantenimento.
-3 Il genitore tenuto al mantenimento che, per motivi d’età o d’inva-
-
-lidità, riceva successivamente rendite delle assicurazioni sociali o
+3 Il genitore tenuto al mantenimento che, per motivi d’età o d’invalidità, riceva successivamente rendite delle assicurazioni sociali o
 analoghe prestazioni destinate al mantenimento del figlio, che sostituiscono il reddito di un’attività lucrativa, deve pagare tali importi al
 figlio; il precedente contributo di mantenimento va diminuito per legge
 dell’importo di tali nuove prestazioni.
-Art. 286285
-V.
-Modificazione
-delle circostanze
-1. In genere286
+
+Art. 286293
+V. Modificazione delle circostanze
+1. In genere294
 
 1 Il
 
 giudice può ordinare che il contributo di mantenimento sia
 senz’altro aumentato o ridotto in caso di determinate modificazioni dei
-bisogni del figlio, delle possibilità dei genitori o del costo della vita.287
+bisogni del figlio, delle possibilità dei genitori o del costo della vita.295
 
 2 Se le circostanze siano notevolmente mutate, il giudice, ad istanza di
-
 un genitore o del figlio, modifica o toglie il contributo.
 3 Il giudice può obbligare i genitori a versare un contributo speciale
+allorché lo richiedano bisogni straordinari e imprevisti del figlio.296
 
-allorché lo richiedano bisogni straordinari e imprevisti del figlio.288
-Art. 286a289
+Art. 286a297
 2. Casi di
 ammanco
 
@@ -6165,18 +6026,16 @@ assicurare il debito mantenimento del figlio e se la situazione del
 genitore tenuto al mantenimento è da allora migliorata in modo straordinario, il figlio ha il diritto di esigere che tale genitore versi gli importi mancanti per coprire il debito mantenimento degli ultimi cinque anni
 nei quali il contributo di mantenimento era dovuto.
 2 Tale diritto deve essere fatto valere entro un anno dal momento in cui
-
 si viene a conoscenza del miglioramento straordinario della situazione
 del genitore tenuto al mantenimento.
 3 Tale diritto passa, con i diritti ad esso connessi, all’altro genitore o
-
 all’ente pubblico, in quanto abbia provveduto a versare l’importo mancante per coprire il debito mantenimento del figlio.
 
-285
-286
-287
-288
-289
+293
+294
+295
+296
+297
 
 86
 
@@ -6195,7 +6054,7 @@ Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigo
 
 Codice civile svizzero
 
-Art. 287290
+Art. 287298
 E. Contratti
 circa l’obbligo
 di mantenimento
@@ -6209,12 +6068,11 @@ se approvati dall’autorità di protezione dei minori.
 
 contributi di mantenimento contrattualmente stabiliti possono
 essere modificati, salvo stipulazione contraria approvata dall’autorità
-di protezione dei minori.291
-
+di protezione dei minori.299
 3 Se il contratto è concluso in una procedura giudiziaria, l’approva-
 
 zione è di competenza del giudice.
-Art. 287a292
+Art. 287a300
 II. Contenuto
 del contratto di
 mantenimento
@@ -6238,22 +6096,18 @@ d.
 
 se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
 
-Art. 288293
-III.
-Tacitazione294
+Art. 288301
+III. Tacitazione302
 
-1 La
-
-tacitazione della pretesa di mantenimento con un versamento
+1 La tacitazione della pretesa di mantenimento con un versamento
 unico può essere convenuta se l’interesse del figlio la giustifica.
-
 2 Tale convenzione vincola il figlio soltanto se:
 
-290
-291
-292
-293
-294
+298
+299
+300
+301
+302
 
 1.
 
@@ -6281,18 +6135,18 @@ dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 Codice civile svizzero
 
-Art. 289295
+Art. 289303
 F. Adempimento
 I. Creditore
 
 1 Salvo diversa disposizione del giudice, i contributi di mantenimento
 
 spettano al figlio e, per la durata della minore età, sono versati al suo
-rappresentante legale oppure al detentore della custodia.296
+rappresentante legale oppure al detentore della custodia.304
 2 Tuttavia, la pretesa si trasmette con tutti i diritti all’ente pubblico che
 
 provveda al mantenimento.
-Art. 290297
+Art. 290305
 II. Esecuzione
 1. Aiuto
 all’incasso
@@ -6303,39 +6157,37 @@ ufficio specializzato designato dal diritto cantonale aiuta in maniera
 adeguata e gratuitamente il figlio o l’altro genitore che ne faccia richiesta a ottenere l’esecuzione della pretesa di mantenimento.
 2 Il Consiglio federale definisce le prestazioni di aiuto all’incasso..
 
-Art. 291298
+Art. 291306
 2. Diffida
 ai debitori
 
 Se i genitori trascurano i propri doveri verso il figlio, il giudice può
 ordinare ai loro debitori che facciano i pagamenti del tutto o in parte
 nelle mani del rappresentante legale del figlio.
-Art. 292299
+Art. 292307
 
 III. Garanzie
 
 Se i genitori trascurano ostinatamente il loro obbligo di mantenimento
 o se vi è motivo di credere ch’essi facciano preparativi di fuga, dissipino o dissimulino il proprio patrimonio, il giudice può obbligarli a
 fornire adeguate garanzie per i contributi futuri.
-Art. 293300
+Art. 293308
 
 G. Diritto
 pubblico
 
-1 Il diritto pubblico stabilisce chi debba sopportare le spese del man-
-
-tenimento in quanto eccedano i mezzi dei genitori e dei figli, riservato
+1 Il diritto pubblico stabilisce chi debba sopportare le spese del mantenimento in quanto eccedano i mezzi dei genitori e dei figli, riservato
 l’obbligo di assistenza tra i parenti.
 2 Inoltre, il diritto pubblico disciplina il pagamento di anticipazioni
 
 quando i genitori non soddisfacciano al loro obbligo di mantenimento
 del figlio.
-295
-296
-297
-298
-299
-300
+303
+304
+305
+306
+307
+308
 
 88
 
@@ -6356,7 +6208,7 @@ Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1
 
 Codice civile svizzero
 
-Art. 294301
+Art. 294309
 H. Genitori
 affilianti
 
@@ -6366,13 +6218,13 @@ prestate, salvo deroghe convenute o risultanti con chiarezza dalle circostanze.
 2 La gratuità è presunta ove trattasi di figli di stretti parenti o di figli
 
 accolti in vista d’adozione.
-Art. 295302
+Art. 295310
 J. Azione della
 donna nubile
 
 1 La madre può, entro un anno dalla nascita del figlio, convenirne il
 
-padre o i suoi eredi chiedendo la rifusione:303
+padre o i suoi eredi chiedendo la rifusione:311
 1.
 
 delle spese di parto;
@@ -6393,8 +6245,8 @@ di equità, accordare in tutto o in parte la rifusione delle spese corrispondent
 
 sono da imputare in quanto le circostanze lo giustifichino.
 
-Capo terzo: Dell’autorità parentale304
-Art. 296305
+Capo terzo: Dell’autorità parentale312
+Art. 296313
 A. Principi
 
 1 L’autorità parentale è volta a garantire il bene del figlio.
@@ -6407,11 +6259,11 @@ rentale. Raggiunta la maggiore età, ottengono l’autorità parentale. Se
 viene revocata la curatela generale, l’autorità di protezione dei minori
 decide in merito all’attribuzione dell’autorità parentale conformemente
 al bene del figlio.
-301
-302
-303
-304
-305
+309
+310
+311
+312
+313
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
@@ -6430,18 +6282,17 @@ Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in v
 
 Codice civile svizzero
 
-Art. 297306
+Art. 297314
 Abis. Morte di
 un genitore
 
 1 Se era esercitata congiuntamente, alla morte di un genitore l’autorità
-
 parentale spetta al genitore superstite.
 2 Se muore il genitore che deteneva l’autorità parentale esclusiva, l’au-
 
 torità di protezione dei minori trasferisce l’autorità parentale al genitore superstite oppure nomina un tutore, scegliendo la soluzione più
 adatta a tutelare il bene del figlio.
-Art. 298307
+Art. 298315
 Ater. Divorzio e
 altre procedure
 matrimoniali
@@ -6453,18 +6304,17 @@ dell’unione coniugale il giudice attribuisce l’autorità parentale esclusiva
 
 la partecipazione di ciascun genitore alla cura del figlio, se non vi sono
 prospettive di un accordo in merito tra i genitori.
-2bis Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, il giudice tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.308
+2bis Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, il giudice tiene conto del diritto del figlio a intrattenere regolarmente relazioni personali con entrambi i genitori.316
 2ter In caso di esercizio congiunto dell’autorità parentale, ad istanza di
 
 uno dei genitori o del figlio il giudice valuta se, per il bene del figlio,
-sia opportuno disporre la custodia alternata.309
+sia opportuno disporre la custodia alternata.317
 3 Invita l’autorità di protezione dei minori a nominare un tutore se né
-
 la madre né il padre sono idonei ad assumere l’autorità parentale.
-Art. 298a310
-Aquater.
-Riconoscimento
-e sentenza di
+
+Art. 298a318
+Aquater. Riconoscimento e
+sentenza di
 paternità
 I. Dichiarazione
 comune dei
@@ -6478,11 +6328,11 @@ dichiarazione comune dei genitori.
 2 In tale dichiarazione i genitori confermano di:
 
 1.
-306
-307
-308
-309
-310
+314
+315
+316
+317
+318
 
 90
 
@@ -6522,7 +6372,7 @@ minori del domicilio del figlio.
 5 Fintanto che non sia stata presentata la dichiarazione, l’autorità pa-
 
 rentale spetta esclusivamente alla madre.
-Art. 298b311
+Art. 298b319
 II. Decisione
 dell’autorità
 di protezione
@@ -6542,28 +6392,26 @@ padre.
 protezione dei minori disciplina anche le altre questioni litigiose. È
 fatta salva l’azione di mantenimento dinanzi al giudice competente; in
 tal caso il giudice decide anche in merito all’autorità parentale e alle
-altre questioni riguardanti i figli.312
+altre questioni riguardanti i figli.320
 3bis Per decidere sulla custodia, sulle relazioni personali o sulla partecipazione alla cura, l’autorità di protezione dei minori tiene conto del
 diritto del figlio a intrattenere regolarmente relazioni personali con
-entrambi i genitori.313
+entrambi i genitori.321
 3ter In caso di esercizio congiunto dell’autorità parentale, ad istanza di
 
 uno dei genitori o del figlio l’autorità di protezione dei minori valuta
-se, per il bene del figlio, sia opportuno disporre la custodia alternata.314
-4 Se
-
-la madre è minorenne o sotto curatela generale, l’autorità di
+se, per il bene del figlio, sia opportuno disporre la custodia alternata.322
+4 Se la madre è minorenne o sotto curatela generale, l’autorità di
 protezione dei minori trasferisce l’autorità parentale al padre o nomina
 
-311
+319
 
 Introdotto dal n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal 1° lug. 2014
 (RU 2014 357; FF 2011 8025).
-312 Nuovo testo del secondo per. giusta il n. I della LF del 20 mar. 2015 (Mantenimento del
+320 Nuovo testo del secondo per. giusta il n. I della LF del 20 mar. 2015 (Mantenimento del
 figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-313 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
+321 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-314 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
+322 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 
 91
@@ -6574,19 +6422,17 @@ Codice civile svizzero
 
 un tutore, scegliendo la soluzione più adatta a tutelare il bene del
 figlio.
-Art. 298c315
+Art. 298c323
 III. Azione
 di paternità
 
 Se accoglie un’azione di paternità, il giudice dispone l’autorità parentale congiunta sempreché, per tutelare il bene del figlio, non si imponga di mantenere l’autorità parentale esclusiva della madre o di trasferirla al padre.
 
-IV.
-Modificazione
-delle circostanze
+IV. Modificazione delle circostanze
 
 1 A istanza di un genitore, del figlio o d’ufficio, l’autorità di protezione
 
-Art. 298d316
+Art. 298d324
 dei minori modifica l’attribuzione dell’autorità parentale se fatti nuovi
 importanti lo esigono per tutelare il bene del figlio.
 2 Può anche limitarsi a disciplinare la custodia, le relazioni personali o
@@ -6594,8 +6440,8 @@ importanti lo esigono per tutelare il bene del figlio.
 la partecipazione di ciascun genitore alla cura del figlio.
 3 È fatta salva l’azione di modifica del contributo di mantenimento
 
-dinanzi al giudice competente; in tal caso il giudice decide se necessario anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.317
-Art. 298e318
+dinanzi al giudice competente; in tal caso il giudice decide se necessario anche in merito all’autorità parentale e alle altre questioni riguardanti i figli.325
+Art. 298e326
 Aquinquies.
 
 Modificazione
@@ -6607,17 +6453,17 @@ fatto
 
 Se una persona ha adottato il figlio del convivente di fatto e si verificano fatti nuovi importanti, si applica per analogia la disposizione
 sulla modificazione delle circostanze in caso di riconoscimento e sentenza di paternità.
-Art. 299319
+Art. 299327
 
 Asexies. Patrigno
-e matrigna320
+e matrigna328
 
-315
-316
-317
-318
-319
-320
+323
+324
+325
+326
+327
+328
 
 92
 
@@ -6641,9 +6487,9 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal
 
 Codice civile svizzero
 
-Art. 300321
+Art. 300329
 Asepties. Genitori
-affilianti322
+affilianti330
 
 1 I terzi cui è affidata la cura di un figlio rappresentano i genitori nel-
 
@@ -6652,7 +6498,7 @@ debito adempimento del loro compito e riservate misure diverse.
 2 I genitori affilianti devono essere uditi prima di ogni decisione im-
 
 portante.
-Art. 301323
+Art. 301331
 B. Contenuto
 I. In genere
 
@@ -6668,22 +6514,22 @@ si tratta di affari quotidiani o urgenti;
 
 2.
 
-il dispendio richiesto per raggiungere l’altro genitore non risulta ragionevole.324
+il dispendio richiesto per raggiungere l’altro genitore non risulta ragionevole.332
 
 2 Il figlio deve obbedienza ai genitori; i genitori consentono al figlio,
 
 corrispondentemente alla sua maturità, di organizzare liberamente la
 sua vita e, in affari importanti, tengono quanto possibile conto della
 sua opinione.
-3 Il figlio non può abbandonare la comunione domestica senza il consenso dei genitori; non può nemmeno esser loro tolto senza causa
+3 Il figlio non può abbandonare la comunione domestica senza il con-
+
+senso dei genitori; non può nemmeno esser loro tolto senza causa
 legittima.
 4 I genitori scelgono il prenome del figlio.
 
-Art. 301a325
-II.
-Determinazione
-del luogo di
-dimora
+Art. 301a333
+II. Determinazione del luogo
+di dimora
 
 1 L’autorità parentale include il diritto di determinare il luogo di dimo-
 
@@ -6692,11 +6538,11 @@ ra del figlio.
 
 tore può modificare il luogo di dimora del figlio soltanto con il consenso dell’altro genitore oppure per decisione del giudice o dell’autorità di protezione dei minori, qualora:
 a.
-321
-322
-323
-324
-325
+329
+330
+331
+332
+333
 
 il nuovo luogo di dimora si trovi all’estero; o
 
@@ -6723,12 +6569,9 @@ la modifica del luogo di dimora abbia ripercussioni rilevanti
 sull’esercizio dell’autorità parentale da parte dell’altro genitore
 e sulle relazioni personali.
 
-3 Il genitore che detiene l’autorità parentale esclusiva informa tempe-
-
-stivamente l’altro genitore se intende modificare il luogo di dimora del
+3 Il genitore che detiene l’autorità parentale esclusiva informa tempestivamente l’altro genitore se intende modificare il luogo di dimora del
 figlio.
 4 Il genitore che intende cambiare il proprio domicilio ha lo stesso
-
 obbligo di informazione.
 5 Se necessario, i genitori si accordano, conformemente al bene del
 
@@ -6736,9 +6579,8 @@ figlio, in merito a una modifica dell’autorità parentale, della custodia,
 delle relazioni personali e del contributo di mantenimento. Se non
 raggiungono un accordo, decide il giudice o l’autorità di protezione dei
 minori.
-Art. 302326
-III.
-Educazione327
+Art. 302334
+III. Educazione335
 
 1 I genitori devono educare il figlio secondo la loro condizione, pro-
 
@@ -6747,28 +6589,27 @@ muovendone e proteggendone lo sviluppo fisico, intellettuale e morale.
 
 o di mente, un’appropriata istruzione generale e professionale, conforme quanto possibile alle sue attitudini e inclinazioni.
 3 A tal fine, essi devono cooperare appropriatamente con la scuola e,
-
 ove le circostanze lo richiedano, con le istituzioni pubbliche e d’utilità
 pubblica per l’aiuto alla gioventù.
-Art. 303328
+
+Art. 303336
 IV. Educazione
-religiosa329
+religiosa337
 
 1 I genitori dispongono dell’educazione religiosa.
 2 Ogni convenzione che limiti questo diritto è nulla.
 3 Il figlio che ha compiuto il sedicesimo anno di età decide liberamente
-
 circa la propria confessione religiosa.
 
-326
+334
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-327 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+335 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
-328 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+336 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-329 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
+337 Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in vigore dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
 
 94
@@ -6777,58 +6618,54 @@ Codice civile svizzero
 
 210
 
-Art. 304330
-V.
-Rappresentanza
+Art. 304338
+V. Rappresentanza
 1. Verso i terzi
-a. In genere331
+a. In genere339
 
 1 I genitori rappresentano per legge il figlio verso i terzi, nella misura
 
 dell’autorità parentale che loro compete.
 2 Se ambedue i genitori sono detentori dell’autorità parentale, i terzi di
 
-buona fede possono presumere che ciascun genitore agisca con il consenso dell’altro.332
-3 I genitori non possono, in rappresentanza del figlio, contrarre fideius-
+buona fede possono presumere che ciascun genitore agisca con il consenso dell’altro.340
+3 I genitori non possono, in rappresentanza del figlio, contrarre fideiussioni, costituire fondazioni né fare donazioni, fatti salvi i regali
+d’uso.341
 
-sioni, costituire fondazioni né fare donazioni, fatti salvi i regali
-d’uso.333
-Art. 305334
+Art. 305342
 b. Stato giuridico 1 Il figlio capace di discernimento e sotto autorità parentale può, nei
-del figlio335
+del figlio343
 
-limiti posti dal diritto delle persone, acquistare diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti strettamente personali.336
-
+limiti posti dal diritto delle persone, acquistare diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti strettamente personali.344
 2 La
 
 sostanza del figlio risponde per le costui obbligazioni senza
 riguardo ai diritti dei genitori sulla medesima.
-Art. 306337
+Art. 306345
 
 2. Nei rapporti
 interni della
 comunione
 
 1 Il figlio sotto l’autorità parentale e capace di discernimento può agire
-
 per la comunione domestica col consenso dei genitori, e in tal caso non
 obbliga se stesso, ma i genitori.
 2 Se i genitori sono impediti di agire o i loro interessi in un affare sono
+
 in collisione con quelli del figlio, l’autorità di protezione dei minori
-nomina un curatore o provvede essa stessa all’affare.338
-
-330
-331
-332
-333
-
-334
-335
-
-336
-
-337
+nomina un curatore o provvede essa stessa all’affare.346
 338
+339
+340
+341
+
+342
+343
+
+344
+
+345
+346
 
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
@@ -6861,8 +6698,8 @@ Codice civile svizzero
 
 3 In caso di collisione di interessi, i poteri dei genitori decadono per
 
-legge nell’affare di cui si tratta.339
-Art. 307340
+legge nell’affare di cui si tratta.347
+Art. 307348
 C. Protezione
 del figlio
 I. Misure
@@ -6873,16 +6710,15 @@ opportune
 sono in grado di rimediarvi, l’autorità di protezione dei minori ordina
 le misure opportune per la protezione del figlio.
 2 L’autorità di protezione dei minori vi è parimenti tenuta riguardo ai
-
 figli collocati presso genitori affilianti o viventi altrimenti fuori della
 comunione domestica dei genitori.
 3 L’autorità di protezione dei minori può segnatamente ammonire i
-
 genitori, gli affilianti od il figlio, impartire loro istruzioni per la cura,
 l’educazione o l’istruzione e designare una persona o un ufficio idoneo
 che abbia diritto di controllo e informazione.
-Art. 308341
-II. Curatela342
+
+Art. 308349
+II. Curatela350
 
 1 Se le circostanze lo richiedono, l’autorità di protezione dei minori
 
@@ -6892,14 +6728,14 @@ cura del figlio.
 
 poteri, segnatamente la rappresentanza del figlio per l’accertamento
 della paternità, per salvaguardarne il diritto al mantenimento o diritti
-d’altra natura e la vigilanza delle relazioni personali.343
+d’altra natura e la vigilanza delle relazioni personali.351
 3 L’autorità parentale può essere corrispondentemente limitata.
 
-339
-340
-341
-342
-343
+347
+348
+349
+350
+351
 
 96
 
@@ -6918,16 +6754,15 @@ Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in v
 
 Codice civile svizzero
 
-Art. 309344
-Art. 310345
+Art. 309352
+Art. 310353
 III. Privazione
 del diritto di
 determinare
 il luogo di
-dimora346
+dimora354
 
 1 Quando il figlio non possa essere altrimenti sottratto al pericolo,
-
 l’autorità di protezione dei minori deve toglierlo alla custodia dei
 genitori, o dei terzi presso cui egli si trova, e ricoverarlo convenientemente.
 2 L’autorità di protezione dei minori, ad istanza dei genitori o del
@@ -6936,21 +6771,20 @@ figlio, prende la stessa misura nel caso in cui le relazioni siano così
 gravemente turbate che non si possa più esigere ragionevolmente la
 convivenza ulteriore e, secondo le circostanze, non si possa rimediare
 altrimenti.
-3 L’autorità di protezione dei minori può vietare ai genitori di riprende-
-
-re il figlio vissuto per lungo tempo presso genitori affilianti qualora il
+3 L’autorità di protezione dei minori può vietare ai genitori di riprendere il figlio vissuto per lungo tempo presso genitori affilianti qualora il
 suo sviluppo possa esserne seriamente pregiudicato.
-Art. 311347
+
+Art. 311355
 IV. Privazione
 dell’autorità
 parentale
-1. D’ufficio348
+1. D’ufficio356
 
 1 Se altre misure per la protezione del figlio sono rimaste infruttuose o
 
 sembrano a priori insufficienti, l’autorità di protezione dei minori priva
-i genitori dell’autorità parentale:349
-1.350 quando per inesperienza, malattia, infermità, assenza, violenza
+i genitori dell’autorità parentale:357
+1.358 quando per inesperienza, malattia, infermità, assenza, violenza
 o analoghi motivi non sono in grado di esercitarla debitamente;
 2.
 
@@ -6965,14 +6799,14 @@ alla nomina di un tutore.
 esplicita disposizione contraria, la privazione dell’autorità
 parentale vale anche riguardo ai figli nascituri.
 
-344
-345
-346
-347
-348
+352
+353
+354
+355
+356
 
-349
-350
+357
+358
 
 Abrogato dal n. I della LF del 21 giu. 2013 (Autorità parentale), con effetto dal
 1° lug. 2014 (RU 2014 357; FF 2011 8025).
@@ -6996,11 +6830,11 @@ Nuovo testo giusta il n. I della LF del 21 giu. 2013 (Autorità parentale), in v
 
 Codice civile svizzero
 
-Art. 312351
+Art. 312359
 2. Col consenso
-dei genitori352
+dei genitori360
 
-L’autorità di protezione dei minori priva i genitori dell’autorità parentale:353
+L’autorità di protezione dei minori priva i genitori dell’autorità parentale:361
 1.
 
 quando ne facciano richiesta per motivi gravi;
@@ -7009,18 +6843,16 @@ quando ne facciano richiesta per motivi gravi;
 
 quando abbiano dato il consenso ad un’adozione futura del figlio da parte di terzi non designati.
 
-Art. 313354
-V.
-Modificazione
-delle circostanze
+Art. 313362
+V. Modificazione delle circostanze
 
 1 In caso di modificazione delle circostanze, le misure prese per pro-
 
 teggere il figlio sono adattate alla nuova situazione.
 2 In nessun caso può farsi luogo al ripristino dell’autorità parentale
 
-prima d’un anno dalla privazione.355
-Art. 314356
+prima d’un anno dalla privazione.363
+Art. 314364
 VI. Procedura
 1. In genere
 
@@ -7028,27 +6860,26 @@ VI. Procedura
 
 disposizioni sulla procedura davanti all’autorità di protezione
 degli adulti si applicano per analogia.
-
 2 Nei casi idonei l’autorità di protezione dei minori può ingiungere ai
 
 genitori di tentare una mediazione.
 3 Se istituisce una curatela, l’autorità di protezione dei minori stabi-
 
 lisce nel dispositivo della decisione i compiti del curatore e le eventuali restrizioni dell’autorità parentale.
-Art. 314a357
+Art. 314a365
 2. Audizione
 del figlio
 
-351
-352
+359
+360
 
-353
+361
 
-354
-355
-356
+362
+363
+364
 
-357
+365
 
 98
 
@@ -7080,26 +6911,21 @@ diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 639
 
 Codice civile svizzero
 
-2 Nel
-
-verbale dell’audizione sono registrate soltanto le risultanze
+2 Nel verbale dell’audizione sono registrate soltanto le risultanze
 essenziali per la decisione. I genitori vengono informati su tali risultanze.
-
 3 Il figlio capace di discernimento può interporre reclamo contro la
-negata audizione.
 
-Art. 314abis358
-3.
-Rappresentanza
-del figlio
+negata audizione.
+Art. 314abis366
+3. Rappresentanza del figlio
 
 1 Se necessario, l’autorità di protezione dei minori ordina che il figlio
 
 sia rappresentato da un curatore, esperto in questioni assistenziali e
 giuridiche.
 2 L’autorità di protezione dei minori esamina se occorra disporre una
-
 rappresentanza in particolare nei seguenti casi:
+
 1.
 
 il procedimento concerne il ricovero del figlio;
@@ -7112,7 +6938,7 @@ all’autorità parentale o a questioni importanti concernenti le relazioni pers
 3 Il curatore del figlio può proporre conclusioni e presentare impugna-
 
 zioni.
-Art. 314b359
+Art. 314b367
 4. Ricovero in un 1 Nel caso in cui il figlio debba essere ricoverato in un istituto chiuso o
 istituto chiuso o
 in una clinica psichiatrica, si applicano per analogia le disposizioni
@@ -7121,33 +6947,29 @@ psichiatrica
 sulla protezione degli adulti relative al ricovero a scopo di assistenza.
 2 Se è capace di discernimento, il figlio può adire da sé il giudice.
 
-Art. 315360
-VII. Competenza 1 Le misure per la protezione del figlio sono ordinate dall’autorità di
-1. In genere361
-protezione dei minori del domicilio del figlio.362
-2 Se
+Art. 314c368
+5. Diritti di
+avviso
 
-il figlio vive presso genitori affilianti o altrimenti fuori dalla
-comunione domestica dei genitori, ovvero se vi è pericolo nel ritardo,
-sono pure competenti le autorità del luogo di dimora del figlio.
+1 Quando l’integrità fisica, psichica o sessuale di un minorenne pare
 
-358
-359
-360
-361
-362
+minacciata, chiunque può avvisarne l’autorità di protezione dei minori.
+2 Se l’avviso è nell’interesse del minorenne, anche le persone vincolate
+
+dal segreto professionale secondo il Codice penale369 possono avvisare
+l’autorità di protezione dei minori. La presente disposizione non si
+applica agli ausiliari vincolati dal segreto professionale secondo il
+Codice penale.
+
+366
 
 Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
 e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
+367 Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
 e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
+368 Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal
+1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+369 RS 311.0
 
 99
 
@@ -7155,24 +6977,92 @@ FF 2006 6391).
 
 Codice civile svizzero
 
+Art. 314d370
+6. Obblighi di
+avviso
+
+1 Salvo che siano vincolate dal segreto professionale secondo il Codice
+penale371, le seguenti persone sono tenute ad avvisare l’autorità di
+protezione dei minori se vi sono indizi concreti che l’integrità fisica,
+psichica o sessuale di un minorenne è minacciata ed esse non possono
+rimediarvi nell’ambito della loro attività:
+
+1.
+
+i professionisti dei settori della medicina, della psicologia, delle cure, dell’accudimento, dell’educazione, della formazione,
+della consulenza sociale, della religione e dello sport che nella
+loro attività professionale sono regolarmente in contatto con
+minorenni;
+
+2.
+
+le persone che apprendono nello svolgimento di un’attività ufficiale che un minorenne versa in tali condizioni.
+
+2 Adempie l’obbligo di avviso pure chi avvisa il proprio superiore.
+3 I Cantoni possono prevedere ulteriori obblighi di avviso.
+
+Art. 314e372
+7. Collaborazione e assistenza amministrativa
+
+1 Le persone che partecipano al procedimento e i terzi sono tenuti a
+
+collaborare all’accertamento dei fatti. L’autorità di protezione dei
+minori prende le disposizioni necessarie per la salvaguardia di interessi
+degni di protezione. Se necessario, ordina l’esecuzione coattiva dell’obbligo di collaborare.
+2 Le persone vincolate dal segreto professionale secondo il Codice
+
+penale373 possono collaborare senza farsi previamente liberare dal
+segreto professionale. La presente disposizione non si applica agli
+ausiliari vincolati dal segreto professionale secondo il Codice penale.
+3 Le persone vincolate dal segreto professionale secondo il Codice penale sono tenute a collaborare se sono state autorizzate a farlo dal titolare del segreto o se, su richiesta dell’autorità di protezione dei minori,
+l’autorità superiore o l’autorità di vigilanza le ha liberate dal segreto
+professionale. È fatto salvo l’articolo 13 della legge del 23 giugno
+2000374 sugli avvocati.
+4 Le autorità amministrative e giudiziarie consegnano gli atti necessari,
+
+fanno rapporto e forniscono informazioni, sempre che non vi si oppongano interessi degni di protezione.
+
+370
+371
+372
+373
+374
+
+100
+
+Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal
+1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+RS 311.0
+Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal
+1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+RS 311.0
+RS 935.61
+
+210
+
+Codice civile svizzero
+
+Art. 315375
+VII. Competenza 1 Le misure per la protezione del figlio sono ordinate dall’autorità di
+1. In genere376
+protezione dei minori del domicilio del figlio.377
+2 Se il figlio vive presso genitori affilianti o altrimenti fuori dalla
+comunione domestica dei genitori, ovvero se vi è pericolo nel ritardo,
+sono pure competenti le autorità del luogo di dimora del figlio.
 3 L’autorità del luogo di dimora che ordina una misura per la prote-
 
 zione del figlio ne informa l’autorità del domicilio.
-Art. 315a363
-2. Nella
-procedura
-matrimoniale
-a. Competenza
+Art. 315a378
+2. Nella procedu- 1 Se è chiamato a decidere sulle relazioni personali dei genitori con i
+ra matrimoniale
+figli, il giudice competente per il divorzio o la tutela dell’unione coa. Competenza
 del giudice
-
-1 Se è chiamato a decidere sulle relazioni personali dei genitori con i
-
-figli, il giudice competente per il divorzio o la tutela dell’unione coniugale prende anche le misure necessarie per proteggere il figlio e ne
-affida l’esecuzione all’autorità di protezione dei minori.364
+niugale prende anche le misure necessarie per proteggere il figlio e ne
+affida l’esecuzione all’autorità di protezione dei minori.379
 2 Il giudice può anche adeguare alle nuove circostanze le misure di
 
 protezione del figlio che sono già state prese.
-3 Spetta tuttavia all’autorità di protezione dei minori:365
+3 Spetta tuttavia all’autorità di protezione dei minori:380
 
 1.
 
@@ -7185,7 +7075,7 @@ ordinare le misure immediatamente necessarie alla protezione
 del figlio, quando sia prevedibile che il giudice non possa
 prenderle tempestivamente.
 
-Art. 315b366
+Art. 315b381
 b. Modifica
 di misure
 giudiziarie
@@ -7195,31 +7085,27 @@ giudiziarie
 all’attribuzione e alla protezione del figlio:
 1.
 
+375
+376
+377
+
+378
+
+379
+
+380
+
+381
+
 durante la procedura di divorzio;
 
-2.
-
-nella procedura di modifica della sentenza di divorzio, secondo
-le norme disciplinanti il divorzio;
-
-3.
-
-nella procedura di modifica delle misure a tutela dell’unione
-coniugale; le disposizioni sul divorzio sono applicabili per analogia.
-
-2 Negli altri casi è competente l’autorità di protezione dei minori.367
-
-363
-
-364
-
-365
-
-366
-367
-
-100
-
+Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+(RU 1999 1118; FF 1996 I 1).
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
 Introdotto dal n. I 1 della LF del 25 giu. 1976 (RU 1977 237; FF 1974 II 1). Nuovo testo
 giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 (RU 1999 1118;
 FF 1996 I 1).
@@ -7231,15 +7117,26 @@ delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 
 FF 2006 6391).
 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118; FF 1996 I 1).
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
 
-Codice civile svizzero
+101
 
 210
 
-Art. 316368
+Codice civile svizzero
+
+2.
+
+nella procedura di modifica della sentenza di divorzio, secondo
+le norme disciplinanti il divorzio;
+
+3.
+
+nella procedura di modifica delle misure a tutela dell’unione
+coniugale; le disposizioni sul divorzio sono applicabili per analogia.
+
+2 Negli altri casi è competente l’autorità di protezione dei minori.382
+
+Art. 316383
 VIII. Vigilanza
 sugli affiliati
 
@@ -7247,47 +7144,39 @@ sugli affiliati
 
 ne dei minori o di un altro ufficio del suo domicilio designato dal
 diritto cantonale e soggiace alla loro vigilanza.
-1bis Se un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.369
+1bis Se un affiliando viene accolto a scopo di futura adozione, è competente un’unica autorità cantonale.384
 2 Il Consiglio federale emana norme esecutive.
 
-Art. 317370
-IX.
-Cooperazione
-dell’aiuto alla
+Art. 317385
+IX. Cooperazione dell’aiuto alla
 gioventù
 
 I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra autorità ed uffici nel campo della protezione dell’infanzia
 secondo il diritto civile, in quello del diritto penale per gli adolescenti
 ed in genere dell’aiuto alla gioventù.
 
-Capo quarto: Della sostanza del figlio371
-Art. 318372
+Capo quarto: Della sostanza del figlio386
+Art. 318387
+A. Amministrazione
+
+382
+
+383
+384
+
+385
+386
+387
+
+102
+
 1 I genitori hanno il diritto e il dovere di amministrare la sostanza del
-A.
-Amministrazione
 
 figlio finché è soggetto alla loro autorità.
 
-2 Se muore uno dei genitori, il genitore superstite deve consegnare
-
-all’autorità di protezione dei minori un inventario della sostanza del
-figlio.373
-3 L’autorità di protezione dei minori, se lo ritiene opportuno visti il
-
-genere e l’importanza della sostanza del figlio e le condizioni personali
-dei genitori, ordina la compilazione di un inventario o la consegna
-periodica di conti e rapporti.374
-
-368
-369
-
-370
-371
-372
-373
-
-374
-
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
 Introdotto dal n. 2 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia
@@ -7299,29 +7188,31 @@ Introdotto dal n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU
 FF 1974 II 1).
 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-101
-
-210
 
 Codice civile svizzero
 
-Art. 319375
+210
+
+2 Se muore uno dei genitori, il genitore superstite deve consegnare
+
+all’autorità di protezione dei minori un inventario della sostanza del
+figlio.388
+3 L’autorità di protezione dei minori, se lo ritiene opportuno visti il
+genere e l’importanza della sostanza del figlio e le condizioni personali
+dei genitori, ordina la compilazione di un inventario o la consegna
+periodica di conti e rapporti.389
+
+Art. 319390
 B. Impiego
 dei redditi
 
 1 I genitori possono impiegare i redditi della sostanza del figlio per il
+
 suo mantenimento, la sua educazione e istruzione e, in quanto l’equità
 lo richieda, anche per i bisogni dell’economia domestica.
 2 L’avanzo spetta alla sostanza del figlio.
 
-Art. 320376
+Art. 320391
 C. Prelevamento
 sulla sostanza
 del figlio
@@ -7334,7 +7225,7 @@ ai bisogni correnti.
 
 o istruzione, l’autorità di protezione dei minori può permettere ai
 genitori di attingere in misura determinata anche alla rimanente sostanza del figlio.
-Art. 321377
+Art. 321392
 D. Beni liberi
 I. Liberalità
 
@@ -7343,54 +7234,56 @@ I. Liberalità
 ha ricevuto sotto questa espressa condizione o che gli fu data perché
 frutti interesse a suo favore, o come libretto di risparmio.
 2 L’amministrazione di questi beni da parte dei genitori può essere
-
 esclusa soltanto se espressamente stabilito all’atto della liberalità.
-Art. 322378
+
+388
+
+389
+
+390
+391
+392
+
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+
+103
+
+210
+
+Codice civile svizzero
+
+Art. 322393
 II. Porzione
 legittima
 
 1 Per disposizione a causa di morte, anche la porzione legittima del
-
 figlio può essere esclusa dall’amministrazione parentale.
 2 Se il disponente affida l’amministrazione a un terzo, l’autorità di
 
 protezione dei minori può esigere rendiconti e rapporti periodici.
-Art. 323379
+Art. 323394
 III. Provento del
 lavoro, assegno
 professionale
 
-375
-376
-377
-378
-379
-
-102
-
 1 Il figlio ha l’amministrazione e il godimento di ciò che guadagna col
 proprio lavoro e di quanto gli anticipano i genitori sulla sua sostanza
 per l’esercizio del mestiere o della professione.
-
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-
-Codice civile svizzero
-
-210
-
 2 I genitori possono esigere dal figlio che vive con essi in economia
 
 domestica un adeguato contributo per il suo mantenimento.
-Art. 324380
+Art. 324395
 E. Protezione
 della sostanza
 del figlio
@@ -7402,14 +7295,15 @@ opportune
 la diligente amministrazione non è sufficientemente garantita,
 l’autorità di protezione dei minori ordina le misure opportune per la
 protezione della sostanza del figlio.
+
 2 Essa può segnatamente dare istruzioni per l’amministrazione e, se i
 
 rapporti e i rendiconti periodici non bastano, ordinare il deposito o la
 prestazione di garanzie.
 3 Le disposizioni sulla protezione del figlio s’applicano per analogia
-
 alla procedura e alla competenza.
-Art. 325381
+
+Art. 325396
 II. Privazione
 dell’amministraz
 ione
@@ -7418,50 +7312,45 @@ ione
 
 pericolo, l’autorità di protezione dei minori ne affida l’amministrazione a un curatore.
 2 L’autorità di protezione dei minori prende la stessa misura anche in
-
 caso di pericolo per la sostanza del figlio non amministrata dai genitori.
 3 Se v’è da temere che i redditi o le parti della sostanza del figlio
 
 destinate all’uso o liberate non saranno impiegate conformemente alla
 destinazione, l’autorità di protezione dei minori può parimenti affidarne l’amministrazione a un curatore.
-Art. 326382
+393
+
+Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+394 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+395 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+396 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+
+104
+
+Codice civile svizzero
+
+210
+
+Art. 326397
 F. Fine dell’amministrazione
 I. Restituzione
 
 Cessando l’autorità o l’amministrazione parentale, i genitori devono
 consegnare la sostanza al figlio divenuto maggiorenne o al suo rappresentante legale sulla scorta di un rendiconto.
-Art. 327383
+Art. 327398
 
-II.
-Responsabilità
+II. Responsabilità
 
 1 I genitori sono responsabili per la restituzione come un mandatario.
-2 Di quanto fu da loro alienato in buona fede devono restituire il prez-
-
-zo ricavato.
-380
-
-Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-381 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-382 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-383 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
-(RU 1977 237; FF 1974 II 1).
-
-103
-
-210
-
-Codice civile svizzero
-
+2 Di quanto fu da loro alienato in buona fede devono restituire il prezzo ricavato.
 3 Non devono alcun risarcimento per ciò che avessero consumato per il
 
 figlio o l’economia domestica nei limiti dei loro diritti.
 
-Capo quinto:384 Dei minorenni sotto tutela
+Capo quinto:399 Dei minorenni sotto tutela
 Art. 327a
 A. Principio
 
@@ -7489,9 +7378,25 @@ adulti.
 clinica psichiatrica, sono applicabili per analogia le disposizioni sulla
 protezione degli adulti relative al ricovero a scopo di assistenza.
 
+397
+
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+398 Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
+(RU 1977 237; FF 1974 II 1).
+399 Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
+e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+105
+
+210
+
+Codice civile svizzero
+
 Titolo nono: Della comunione di famiglia
 Capo primo: Dell’assistenza tra i parenti
-Art. 328385
+Art. 328400
 A. Persone
 obbligate
 
@@ -7500,27 +7405,11 @@ obbligate
 ascendente e discendente quando senza di ciò essi cadessero nel bisogno.
 2 È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge o
 
-del partner registrato.386
-
-384
-
-Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
-e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-385 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
-386 Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-
-104
-
-Codice civile svizzero
-
-210
-
+del partner registrato.401
 Art. 329
 B. Oggetto
 e modo
-dell’azione387
+dell’azione402
 
 1 L’azione di assistenza è proposta contro gli obbligati, secondo l’or-
 
@@ -7529,13 +7418,13 @@ al mantenimento dell’istante, compatibilmente con le condizioni
 dell’obbligato.
 1bis L’azione di assistenza non può essere proposta se la situazione di
 bisogno è dovuta a una limitazione dell’attività lucrativa al fine di
-prendersi cura dei propri figli.388
+prendersi cura dei propri figli.403
 2 Se, per circostanze speciali, appaia iniquo esigere le prestazioni dal-
 
-l’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.389
+l’obbligato, il giudice può limitare o togliere l’obbligo assistenziale.404
 3 Le disposizioni sull’azione di mantenimento del figlio e sulla tra-
 
-smissione del suo diritto all’ente pubblico si applicano per analogia.390
+smissione del suo diritto all’ente pubblico si applicano per analogia.405
 Art. 330
 C. Assistenza
 di trovatelli
@@ -7547,25 +7436,19 @@ ripetere il rimborso delle spese cagionate dal mantenimento contro i
 parenti obbligati, ed in ultima linea contro l’ente pubblico tenuto
 all’assistenza.
 
-Capo secondo: Della potestà domestica
-Art. 331
-A. Condizioni
+400
+401
+402
+403
+404
+405
 
-1 Quando le persone che in virtù di legge o di contratto o di consue-
+106
 
-tudine vivono in comunione domestica abbiano un capo, questo esercita la potestà domestica.
-2 La potestà domestica si estende su tutte le persone che prendono
-
-parte all’economia comune quali parenti od affini, oppure in virtù di
-un rapporto di lavoro quali lavoratori od in qualità analoga391.392
-
-387
-388
-389
-390
-391
-392
-
+Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+(RU 1999 1118; FF 1996 I 1).
+Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
@@ -7574,16 +7457,20 @@ Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1
 (RU 1977 237; FF 1974 II 1).
 Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
-RU 1973 642
-Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973
-(RU 1972 2653; FF 1971 II 85).
-
-105
-
-210
 
 Codice civile svizzero
 
+210
+
+Capo secondo: Della potestà domestica
+Art. 331
+A. Condizioni
+
+1 Quando le persone che in virtù di legge o di contratto o di consuetudine vivono in comunione domestica abbiano un capo, questo esercita la potestà domestica.
+2 La potestà domestica si estende su tutte le persone che prendono
+
+parte all’economia comune quali parenti od affini, oppure in virtù di
+un rapporto di lavoro quali lavoratori od in qualità analoga406.407
 Art. 332
 B. Effetti
 I. Ordine interno
@@ -7600,66 +7487,62 @@ la loro educazione, per l’esercizio della professione e per l’adempimento de
 cose apportate dai membri della comunione con quella cura che usa
 nelle cose proprie.
 Art. 333
-II.
-Responsabilità
+II. Responsabilità
 
 1 Il capo di famiglia è responsabile del danno cagionato da un membro
 
 della comunione minorenne o affetto da disabilità mentale o turba
 psichica o sotto curatela generale, in quanto non possa dimostrare di
 avere adoperato nella vigilanza la diligenza ordinaria e richiesta dalle
-circostanze.393
+circostanze.408
 2 Il capo di famiglia deve provvedere affinché un membro della comu-
 
 nione affetto da disabilità mentale o da turba psichica non esponga sé
-stesso o altri a pericolo o danno.394
+stesso o altri a pericolo o danno.409
 3 Ove occorra, si rivolgerà all’autorità competente per i provvedimenti
-
 necessari.
-Art. 334395
+
+406
+407
+
+RU 1973 642
+Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973
+(RU 1972 2653; FF 1971 II 85).
+408 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+409 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+107
+
+210
+
+Codice civile svizzero
+
+Art. 334410
 III. Credito
 dei figli e
 degli abiatici
 1. Condizioni
 
 1 I figli maggiorenni o gli abiatici che, convivendo coi genitori o con
-
 gli avi, hanno conferito alla comunione il loro lavoro od i loro guadagni, possono chiedere un’equa indennità.
 2 In caso di contestazione, il giudice decide circa l’ammontare e la
 
 garanzia dell’indennità, il genere e il modo del pagamento.
-Art. 334bis 396
+Art. 334bis 411
 2. Procedura
 
 1 L’indennità spettante ai figli o agli abiatici può essere fatta valere alla
 
 morte del debitore.
-
-393
-
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-394 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-395 Nuovo testo giusta il n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973
-(RU 1973 99; FF 1970 I 601, 1971 I 543).
-396 Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99;
-FF 1970 I 601, 1971 I 543).
-
-106
-
-Codice civile svizzero
-
-210
-
 2 Può essere fatta valere vivente il debitore se contro questo è eseguito
 
 un pignoramento o dichiarato il fallimento, se è sciolta la comunione o
 se l’azienda passa in altre mani.
 3 L’indennità non è soggetta a prescrizioni ma dev’essere fatta valere
-
 al più tardi al momento della divisione dell’eredità del debitore.
 
 Capo terzo: Dei beni di famiglia
@@ -7668,7 +7551,6 @@ A. Fondazioni
 di famiglia
 
 1 Possono essere erette delle fondazioni di famiglia secondo le norme
-
 del diritto delle persone o del diritto successorio, nel senso che si possono dedicare dei beni a beneficio di una famiglia per le spese di educazione, dotazione od assistenza dei suoi membri o per altro simile
 fine.
 2 L’erezione di fedecommessi di famiglia non è più permessa.
@@ -7685,14 +7567,27 @@ Art. 337
 
 2. Forma
 
+410
+
 Il contratto per costituire un’indivisione richiede per la sua validità
 l’atto pubblico firmato da tutti i membri o dai loro rappresentanti.
 
+Nuovo testo giusta il n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973
+(RU 1973 99; FF 1970 I 601, 1971 I 543).
+411 Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99;
+FF 1970 I 601, 1971 I 543).
+
+108
+
+Codice civile svizzero
+
+210
+
+Art. 338
 II. Durata
 
 1 L’indivisione può essere stipulata a tempo determinato o indetermi-
 
-Art. 338
 nato.
 2 Se conchiusa a tempo indeterminato, ognuno dei partecipanti può
 
@@ -7712,12 +7607,6 @@ mica.
 3 Durante l’indivisione essi non possono domandare la divisione della
 
 sostanza comune né disporre delle loro parti.
-107
-
-210
-
-Codice civile svizzero
-
 Art. 340
 2. Direzione e
 rappresentanza
@@ -7753,6 +7642,13 @@ di tutti i partecipanti.
 3 Salvo patto contrario, è proprietà riservata di ogni partecipante ciò
 
 che egli possedeva all’infuori dei beni comuni e ciò che acquista privatamente durante l’indivisione, per eredità o per altro titolo gratuito.
+
+109
+
+210
+
+Codice civile svizzero
+
 Art. 343
 IV. Scioglimento
 1. Cause
@@ -7784,17 +7680,10 @@ Art. 344
 insolvenza,
 matrimonio
 
-108
-
 1 Nei casi di disdetta o di fallimento di un partecipante o di realizza-
 
 zione della sua quota a seguito di pignoramento, gli altri partecipanti
 possono continuare la comunione tacitando il sortente o i suoi creditori.
-
-Codice civile svizzero
-
-210
-
 2 In caso di matrimonio, un partecipante può chiedere la liquidazione
 
 dei suoi diritti anche senza disdetta.
@@ -7830,6 +7719,13 @@ quota annua del guadagno netto.
 
 rendita media dei beni comuni per un sufficiente periodo di tempo,
 avuto riguardo alle prestazioni dell’assuntore.
+
+110
+
+Codice civile svizzero
+
+210
+
 Art. 348
 2. Speciali
 motivi di
@@ -7839,23 +7735,16 @@ scioglimento
 
 sue prestazioni verso i partecipanti, l’indivisione può essere disciolta.
 2 Qualunque partecipante può, per gravi motivi, chiedere al giudice di
-
 essere ammesso nell’azienda insieme con l’assuntore, avuto riguardo
 alle prescrizioni relative alle divisioni ereditarie.
 3 Del resto la compartecipazione è soggetta alle regole generali della
 
 indivisione.
+Art. 349 a 358412
+Art. 359413
 
-109
-
-210
-
-Codice civile svizzero
-
-Art. 349 a 358397
-Art. 359398
-
-Parte terza:399 Della protezione degli adulti
+Parte terza:414
+Della protezione degli adulti
 Titolo decimo:
 Delle misure precauzionali personali e delle misure
 applicabili per legge
@@ -7865,7 +7754,6 @@ Art. 360
 A. Principio
 
 1 Chi ha l’esercizio dei diritti civili può incaricare una persona fisica o
-
 giuridica di provvedere alla cura della propria persona o dei propri
 interessi patrimoniali o di rappresentarlo nelle relazioni giuridiche, nel
 caso in cui divenga incapace di discernimento.
@@ -7875,7 +7763,25 @@ definisce i compiti attribuiti al mandatario e può impartire
 istruzioni sull’adempimento degli stessi.
 
 3 Può prendere disposizioni alternative per il caso in cui il mandatario
+
 non sia idoneo a svolgere il compito, non accetti il mandato o lo disdica.
+
+412
+
+Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118;
+FF 1996 I 1).
+413 Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991
+(RU 1991 362; FF 1988 II 1149).
+414 Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+111
+
+210
+
+Codice civile svizzero
 
 Art. 361
 B. Costituzione
@@ -7893,24 +7799,6 @@ mano dal mandante.
 trale la costituzione del mandato e il luogo in cui lo stesso è depositato.
 Il Consiglio federale emana le disposizioni necessarie, segnatamente
 sull’accesso ai dati.
-
-397
-
-Abrogati dal n. I 4 della LF del 26 giu. 1998, con effetto dal 1° gen. 2000 (RU 1999 1118;
-FF 1996 I 1).
-398 Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991
-(RU 1991 362; FF 1988 II 1149).
-399 Nuovo testo giusta il n. I 1 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-110
-
-210
-
-Codice civile svizzero
-
 Art. 362
 II. Revoca
 
@@ -7918,18 +7806,14 @@ II. Revoca
 
 rispettando una delle forme prescritte per la sua costituzione.
 2 Egli può revocare il mandato anche distruggendo il documento.
-3 Un
-
-nuovo mandato sostituisce il precedente, anche senza revoca
+3 Un nuovo mandato sostituisce il precedente, anche senza revoca
 espressa, eccetto che se ne riveli un indubbio complemento.
-Art. 363
 
+Art. 363
 C. Convalida
 e accettazione
 
-1 Quando apprende che una persona è divenuta incapace di discerni-
-
-mento e ignora se sussiste un mandato precauzionale, l’autorità di
+1 Quando apprende che una persona è divenuta incapace di discernimento e ignora se sussiste un mandato precauzionale, l’autorità di
 protezione degli adulti si informa presso l’ufficio dello stato civile.
 2 Qualora
 
@@ -7953,24 +7837,32 @@ sono necessarie ulteriori misure di protezione degli adulti.
 
 3 Se il mandatario accetta il mandato, l’autorità lo rende attento agli
 
-obblighi derivanti dalle disposizioni del Codice delle obbligazioni400
+obblighi derivanti dalle disposizioni del Codice delle obbligazioni415
 sul mandato e gli consegna un documento che attesta i poteri conferitigli.
 Art. 364
-D.
-Interpretazione e
-completamento
+D. Interpretazione e completamento
+
+415
+
+112
+
+RS 220
 
 Il mandatario può chiedere all’autorità di protezione degli adulti di
 interpretare il mandato e di completarlo per quanto concerne punti
 secondari.
-Art. 365
 
+Codice civile svizzero
+
+210
+
+Art. 365
 E. Adempimento
 
 1 Il mandatario rappresenta il mandante nei limiti del mandato conferi-
 
 togli e adempie i suoi compiti con diligenza e conformemente alle
-disposizioni del Codice delle obbligazioni401 sul mandato.
+disposizioni del Codice delle obbligazioni416 sul mandato.
 2 Se devono essere compiuti atti o negozi non contemplati dal mandato
 
 o se in un determinato affare gli interessi del mandatario sono in
@@ -7979,19 +7871,6 @@ indugio l’autorità di protezione degli adulti.
 3 In caso di collisione di interessi, i poteri del mandatario decadono per
 
 legge.
-
-400
-401
-
-RS 220
-RS 220
-
-111
-
-210
-
-Codice civile svizzero
-
 Art. 366
 F. Compenso
 e spese
@@ -8002,7 +7881,6 @@ il mandato precauzionale non contenga disposizioni sul
 compenso del mandatario, l’autorità di protezione degli adulti stabilisce un compenso adeguato, se ciò appare giustificato dall’estensione
 dei compiti o se le prestazioni del mandatario sono abitualmente
 fornite a titolo oneroso.
-
 2 Il compenso e le spese necessarie sono a carico del mandante.
 
 Art. 367
@@ -8012,9 +7890,8 @@ G. Disdetta
 
 mediante comunicazione scritta all’autorità di protezione degli adulti e
 preavviso di due mesi.
-2 Per motivi gravi il mandatario può disdire il mandato senza preav-
+2 Per motivi gravi il mandatario può disdire il mandato senza preavviso.
 
-viso.
 Art. 368
 H. Intervento
 dell’autorità
@@ -8022,21 +7899,31 @@ di protezione
 degli adulti
 
 1 Se gli interessi del mandante sono esposti a pericolo o non sono più
-
 salvaguardati, l’autorità di protezione degli adulti prende le misure
 necessarie, d’ufficio o su domanda di una persona vicina al mandante.
 2 Essa può in particolare impartire istruzioni al mandatario, obbligarlo
-
 a compilare un inventario, a presentare periodicamente i conti e a fare
 rapporto oppure può privarlo in tutto o in parte dei poteri.
+
 Art. 369
 I. Ricupero della
 capacità di
 discernimento
 
+416
+
 1 Se il mandante ricupera la capacità di discernimento, il mandato
 
 precauzionale si estingue per legge.
+
+RS 220
+
+113
+
+210
+
+Codice civile svizzero
+
 2 Se l’estinzione del mandato espone a pericolo gli interessi del man-
 
 dante, il mandatario continua a svolgere i compiti assegnatigli fino a
@@ -8056,12 +7943,6 @@ caso in cui divenga incapace di discernimento.
 2 Egli può anche designare una persona fisica che discuta i provvedi-
 
 menti medici con il medico curante e decida in suo nome nel caso in
-112
-
-210
-
-Codice civile svizzero
-
 cui divenga incapace di discernimento. Può impartire istruzioni alla
 persona designata.
 3 Può prendere disposizioni alternative per il caso in cui la persona
@@ -8077,16 +7958,13 @@ e revoca
 direttive del paziente sono costituite in forma scritta, nonché
 datate e firmate.
 
-2 L’autore
-
-delle direttive può farne registrare la costituzione sulla
+2 L’autore delle direttive può farne registrare la costituzione sulla
 tessera di assicurato con la menzione del luogo dove sono depositate.
 Il Consiglio federale emana le disposizioni necessarie, segnatamente
 sull’accesso ai dati.
-
 3 La disposizione sulla revoca del mandato precauzionale si applica per
-
 analogia.
+
 Art. 372
 1 Se il paziente è incapace di discernimento e non è noto se sussistono
 C. Verificarsi
@@ -8103,6 +7981,13 @@ volontà libera o presumibile del paziente.
 3 Il medico iscrive nel fascicolo del paziente le ragioni per le quali non
 
 ha ottemperato alle direttive di costui.
+
+114
+
+210
+
+Codice civile svizzero
+
 Art. 373
 D. Intervento
 dell’autorità
@@ -8129,12 +8014,6 @@ le direttive del paziente non esprimono la sua libera volontà.
 
 in caso di mandato precauzionale si applica per analogia.
 
-113
-
-210
-
-Codice civile svizzero
-
 Capo secondo:
 Delle misure applicabili per legge alle persone incapaci di
 discernimento
@@ -8148,7 +8027,6 @@ del diritto di
 rappresentanza
 
 1 Il coniuge o partner registrato che vive in comunione domestica con
-
 una persona che diviene incapace di discernimento o le presta di
 persona regolare assistenza ha per legge un diritto di rappresentanza se
 non sussiste un mandato precauzionale né una corrispondente curatela.
@@ -8166,8 +8044,9 @@ l’amministrazione ordinaria del reddito e dei rimanenti beni; e
 
 se necessario, il potere di aprire e sbrigare la corrispondenza.
 
-3 Per gli atti giuridici inerenti all’amministrazione straordinaria dei
+3 Per gli atti giuridici
 
+inerenti all’amministrazione straordinaria dei
 beni il coniuge o il partner registrato deve ottenere il consenso
 dell’autorità di protezione degli adulti.
 Art. 375
@@ -8175,35 +8054,34 @@ B. Esercizio
 del diritto di
 rappresentanza
 
-Le disposizioni del Codice delle obbligazioni402 sul mandato si applicano per analogia all’esercizio del diritto di rappresentanza.
+Le disposizioni del Codice delle obbligazioni417 sul mandato si applicano per analogia all’esercizio del diritto di rappresentanza.
 Art. 376
 
 C. Intervento
 dell’autorità
 di protezione
 degli adulti
+417
 
 1 Se sussistono dubbi sull’adempimento delle condizioni per la rappre-
 
 sentanza, l’autorità di protezione degli adulti pronuncia in merito e, se
-del caso, consegna al coniuge o al partner registrato un documento che
-ne attesta i poteri.
-2 Se gli interessi della persona incapace di discernimento sono esposti
-
-a pericolo o non sono più salvaguardati, l’autorità di protezione degli
-adulti, su domanda di una persona vicina o d’ufficio, revoca in tutto o
-in parte i poteri di rappresentanza del coniuge o del partner registrato
-oppure istituisce una curatela.
-
-402
-
-114
 
 RS 220
+
+115
 
 210
 
 Codice civile svizzero
+
+del caso, consegna al coniuge o al partner registrato un documento che
+ne attesta i poteri.
+2 Se gli interessi della persona incapace di discernimento sono esposti
+a pericolo o non sono più salvaguardati, l’autorità di protezione degli
+adulti, su domanda di una persona vicina o d’ufficio, revoca in tutto o
+in parte i poteri di rappresentanza del coniuge o del partner registrato
+oppure istituisce una curatela.
 
 Sezione seconda:
 Della rappresentanza in caso di provvedimenti medici
@@ -8223,9 +8101,7 @@ circostanze essenziali riguardo ai provvedimenti medici previsti, in
 particolare sui motivi, l’obiettivo, il genere, le modalità, i rischi, gli
 effetti secondari e i costi dei provvedimenti, sulle conseguenze di un
 mancato trattamento nonché su eventuali trattamenti alternativi.
-3 Per quanto possibile, la persona incapace di discernimento è coin-
-
-volta nel processo decisionale.
+3 Per quanto possibile, la persona incapace di discernimento è coinvolta nel processo decisionale.
 4 Il piano terapeutico è adeguato in funzione degli sviluppi della situa-
 
 zione.
@@ -8233,6 +8109,8 @@ Art. 378
 B. Persone
 con diritto di
 rappresentanza
+
+116
 
 1 Le seguenti persone hanno diritto, nell’ordine, di rappresentare la
 
@@ -8257,6 +8135,10 @@ persona regolare assistenza;
 la persona che vive in comunione domestica con la persona
 incapace di discernimento e le presta di persona regolare assistenza;
 
+Codice civile svizzero
+
+210
+
 5.
 
 i discendenti, se prestano di persona regolare assistenza alla
@@ -8270,12 +8152,6 @@ i genitori, se prestano di persona regolare assistenza alla persona incapace di 
 
 i fratelli e le sorelle, se prestano di persona regolare assistenza
 alla persona incapace di discernimento.
-
-115
-
-210
-
-Codice civile svizzero
 
 2 Se più persone hanno diritto di rappresentanza, il medico di buona
 
@@ -8311,8 +8187,8 @@ Art. 381
 sentanza se non vi è una persona con diritto di rappresentanza o se la
 stessa non vuole esercitare il suo diritto.
 2 L’autorità di protezione degli adulti designa la persona con diritto di
-
 rappresentanza o istituisce una curatela di rappresentanza se:
+
 1.
 
 è incerto a chi spetti la rappresentanza;
@@ -8331,13 +8207,17 @@ esposti a pericolo o non sono più salvaguardati.
 
 co, di un’altra persona vicina o d’ufficio.
 
+117
+
+210
+
+Codice civile svizzero
+
 Sezione terza:
 Del soggiorno in un istituto di accoglienza o di cura
 Art. 382
 A. Contratto
 d’assistenza
-
-116
 
 1 Se
 
@@ -8345,10 +8225,6 @@ per un lungo periodo una persona incapace di discernimento
 riceve assistenza in un istituto di accoglienza o di cura, un contratto di
 assistenza scritto deve stabilire quali siano le prestazioni fornite
 dall’istituto e quale ne sia il prezzo.
-
-210
-
-Codice civile svizzero
 
 2 Per la determinazione delle prestazioni fornite dall’istituto si conside-
 
@@ -8364,10 +8240,9 @@ della libertà di
 movimento
 I. Condizioni
 
-1 L’istituto di accoglienza o di cura può restringere la libertà di movi-
-
-mento soltanto se misure meno incisive sono o appaiono a priori
+1 L’istituto di accoglienza o di cura può restringere la libertà di movimento soltanto se misure meno incisive sono o appaiono a priori
 insufficienti e se la misura serve a:
+
 1.
 
 evitare di esporre a grave pericolo la vita o l’integrità fisica
@@ -8387,9 +8262,7 @@ salve le situazioni d’urgenza.
 possibile e in ogni caso la sua legittimità è riesaminata a intervalli
 regolari.
 Art. 384
-II.
-Verbalizzazione
-e informazione
+II. Verbalizzazione e informazione
 
 1 È steso verbale riguardo a ciascuna misura restrittiva della libertà di
 
@@ -8401,6 +8274,13 @@ può consultare il verbale in ogni tempo.
 3 Il diritto di consultare il verbale spetta anche alle persone preposte
 
 alla vigilanza sull’istituto di accoglienza o di cura.
+
+118
+
+210
+
+Codice civile svizzero
+
 Art. 385
 III. Intervento
 dell’autorità
@@ -8416,23 +8296,14 @@ di protezione degli adulti del luogo in cui ha sede l’istituto.
 l’autorità di protezione degli adulti la modifica o la revoca oppure
 ordina una misura ufficiale di protezione degli adulti. Se necessario
 informa l’autorità preposta alla vigilanza sull’istituto.
-
-117
-
-210
-
-Codice civile svizzero
-
 3 Ogni domanda che solleciti una decisione dell’autorità di protezione
-
 degli adulti deve esserle trasmessa senza indugio.
+
 Art. 386
 C. Protezione
 della personalità
 
-1 L’istituto di accoglienza o di cura protegge la personalità della per-
-
-sona incapace di discernimento e ne incoraggia per quanto possibile i
+1 L’istituto di accoglienza o di cura protegge la personalità della persona incapace di discernimento e ne incoraggia per quanto possibile i
 contatti con persone fuori dell’istituto.
 2 Se nessuno fuori dell’istituto si cura dell’interessato, l’istituto informa l’autorità di protezione degli adulti.
 3 La libera scelta del medico è garantita, eccetto che motivi gravi vi si
@@ -8469,6 +8340,12 @@ il sostegno fornito dalla famiglia, da altre persone vicine alla
 persona bisognosa di aiuto o da servizi privati o pubblici è o
 appare a priori insufficiente;
 
+119
+
+210
+
+Codice civile svizzero
+
 2.
 
 la persona bisognosa di aiuto è incapace di discernimento, non
@@ -8477,20 +8354,14 @@ adottate di sufficienti, e le misure applicabili per legge sono insufficienti.
 
 2 Ogni misura ufficiale deve essere necessaria e idonea.
 
-118
-
-210
-
-Codice civile svizzero
-
 Capo secondo: Delle curatele
 Sezione prima: Disposizioni generali
 Art. 390
 A. Condizioni
 
 1 L’autorità di protezione degli adulti istituisce una curatela se una
-
 persona maggiorenne:
+
 1.
 
 non è in grado di provvedere ai propri interessi, o lo è solo in
@@ -8525,6 +8396,8 @@ Art. 392
 C. Rinuncia a
 una curatela
 
+120
+
 Se l’istituzione di una curatela appare manifestamente sproporzionata
 rispetto all’estensione dei compiti, l’autorità di protezione degli adulti
 può:
@@ -8538,23 +8411,19 @@ dando il consenso a un negozio giuridico;
 conferire a un terzo l’incarico di provvedere a singoli compiti;
 oppure
 
+Codice civile svizzero
+
+210
+
 3.
 
 designare una persona o un servizio idonei con diritto di controllo e informazione in determinati ambiti.
 
-119
-
-210
-
-Codice civile svizzero
-
 Sezione seconda: Dei generi di curatela
 Art. 393
-1 Se la persona bisognosa di aiuto necessita di un sostegno per provveA.
-Amministrazione
-dere a determinati affari, con il suo consenso è istituita un’ammidi sostegno
+1 Se la persona bisognosa di aiuto necessita di un sostegno per provveA. Amministrazione di sostegno
 
-nistrazione di sostegno.
+dere a determinati affari, con il suo consenso è istituita un’amministrazione di sostegno.
 
 2 L’amministrazione di sostegno non limita l’esercizio dei diritti civili
 
@@ -8568,36 +8437,27 @@ I. In genere
 
 affari e deve pertanto essere rappresentata, è istituita una curatela di
 rappresentanza.
-2 L’autorità
-
-di protezione degli adulti può limitare di conseguenza
+2 L’autorità di protezione degli adulti può limitare di conseguenza
 l’esercizio dei diritti civili dell’interessato.
+3 Anche se non sono posti limiti
 
-3 Anche se non sono posti limiti al
-
-suo esercizio dei diritti civili,
+al suo esercizio dei diritti civili,
 l’interessato è obbligato dagli atti del curatore.
 Art. 395
 
-1 Se istituisce una curatela di rappresentanza per l’amministrazione dei
-II.
-Amministrazione
-beni, l’autorità di protezione degli adulti designa i beni che devono
-dei beni
+II. Amministrazione dei beni
 
+1 Se istituisce una curatela di rappresentanza per l’amministrazione dei
+
+beni, l’autorità di protezione degli adulti designa i beni che devono
 essere amministrati dal curatore. Può porre sotto amministrazione del
 curatore determinati elementi del reddito o del patrimonio, l’intero
 reddito o l’intero patrimonio o l’insieme di reddito e patrimonio.
-
 2 Salvo che l’autorità di protezione degli adulti disponga altrimenti, i
-
 poteri d’amministrazione del curatore si estendono anche ai risparmi
 realizzati sul reddito o alle rendite maturate sul patrimonio.
-3 L’autorità
-
-di protezione degli adulti può privare l’interessato
+3 L’autorità di protezione degli adulti può privare l’interessato
 dell’accesso a dati beni senza limitarne l’esercizio dei diritti civili.
-
 4 Se vieta all’interessato di disporre di un fondo, ne ordina la menzione
 
 nel registro fondiario.
@@ -8609,19 +8469,18 @@ cooperazione
 
 acconsenta a determinati atti della persona bisognosa d’aiuto, per
 proteggerla.
-2 L’esercizio dei diritti civili dell’interessato è limitato di conseguenza
-per legge.
 
-120
-
-Codice civile svizzero
+121
 
 210
 
+Codice civile svizzero
+
+2 L’esercizio dei diritti civili dell’interessato è limitato di conseguenza
+
+per legge.
 Art. 397
-D.
-Combinazione
-di curatele
+D. Combinazione di curatele
 
 L’amministrazione di sostegno e le curatele di rappresentanza e di
 cooperazione possono essere combinate.
@@ -8652,19 +8511,26 @@ A. Nomina
 I. Condizioni
 generali
 
-1 L’autorità
-
-di protezione degli adulti nomina quale curatore una
+1 L’autorità di protezione degli adulti nomina quale curatore una
 persona fisica che sia idonea, dal profilo personale e delle competenze,
 ad adempiere i compiti previsti, disponga del tempo necessario e
 svolga personalmente i suoi compiti. In circostanze particolari possono
 essere nominati più curatori.
-
-2 La persona nominata deve investirsi della curatela, salvo che motivi
-gravi vi si oppongano.
+2 Può essere nominato curatore soltanto chi vi abbia acconsentito.418
 3 L’autorità di protezione degli adulti si adopera affinché siano forniti
-
 al curatore l’istruzione, la consulenza e il sostegno necessari.
+
+418
+
+122
+
+Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° gen. 2019
+(RU 2018 2801; FF 2017 1565 2815).
+
+Codice civile svizzero
+
+210
+
 Art. 401
 II. Desideri
 dell’interessato
@@ -8676,23 +8542,14 @@ a lui vicine
 l’interessato propone quale curatore una persona di sua
 fiducia, l’autorità di protezione degli adulti vi acconsente se la persona
 proposta è idonea e disposta a investirsi della curatela.
-
 2 Per quanto possibile, l’autorità tiene conto dei desideri dei congiunti
 
 o di altre persone vicine all’interessato.
-121
-
-210
-
-Codice civile svizzero
-
 3 Se l’interessato non gradisce quale curatore una data persona, per
 
 quanto possibile l’autorità gli dà soddisfazione.
 Art. 402
-III.
-Conferimento
-dell’ufficio a
+III. Conferimento dell’ufficio a
 più persone
 
 1 Quando conferisce la curatela a più persone, l’autorità di protezione
@@ -8724,9 +8581,7 @@ e spese
 
 spese necessarie, pagati con i beni dell’interessato. In caso di curatore
 professionale i relativi importi sono corrisposti al datore di lavoro.
-2 L’autorità di protezione degli adulti stabilisce l’importo del com-
-
-penso. A tal fine tiene conto in particolare dell’estensione e della
+2 L’autorità di protezione degli adulti stabilisce l’importo del compenso. A tal fine tiene conto in particolare dell’estensione e della
 complessità dei compiti conferiti al curatore.
 3I
 
@@ -8742,6 +8597,13 @@ dell’ufficio
 1 Il curatore acquisisce le informazioni necessarie all’adempimento dei
 
 suoi compiti e prende contatto di persona con l’interessato.
+
+123
+
+210
+
+Codice civile svizzero
+
 2 Quando la curatela comprende l’amministrazione dei beni, il cura-
 
 tore, in collaborazione con l’autorità di protezione degli adulti, compila senza indugio l’inventario dei beni da amministrare.
@@ -8750,13 +8612,6 @@ tore, in collaborazione con l’autorità di protezione degli adulti, compila se
 può ordinare la compilazione di un inventario pubblico. Per i creditori
 questo inventario ha gli stessi effetti del beneficio d’inventario in
 materia di successione.
-
-122
-
-210
-
-Codice civile svizzero
-
 4 I terzi devono fornire tutte le informazioni necessarie alla compila-
 
 zione dell’inventario.
@@ -8780,14 +8635,14 @@ Anche se privato dell’esercizio dei diritti civili, l’interessato capace di
 discernimento può, nei limiti posti dal diritto delle persone, acquistare
 diritti e contrarre obbligazioni con atti propri, nonché esercitare diritti
 strettamente personali.
-Art. 408
+
+D. Amministrazione dei beni
+I. Compiti
 
 1 Il curatore amministra i beni con diligenza e procede a tutti i negozi
-D.
-Amministrazione
+
+Art. 408
 giuridici connessi con l’amministrazione.
-dei beni
-I. Compiti
 2 Il curatore può in particolare:
 
 1.
@@ -8808,30 +8663,28 @@ se necessario, rappresentare l’interessato per i bisogni correnti.
 dia dei beni.
 Art. 409
 II. Importi
-a libera
-disposizione
+a libera disposizione
+
+124
 
 Il curatore mette a libera disposizione dell’interessato importi adeguati
 prelevati dai beni di costui.
 
+Codice civile svizzero
+
+210
+
+Art. 410
 III. Contabilità
 
 1 Il
 
-Art. 410
 curatore tiene la contabilità e la presenta per approvazione
 all’autorità di protezione degli adulti alle scadenze da essa fissate, ma
 almeno ogni due anni.
 
 2 Il curatore spiega la contabilità all’interessato e su richiesta gliene
-
 fornisce una copia.
-
-123
-
-210
-
-Codice civile svizzero
 
 Art. 411
 E. Rapporto
@@ -8839,9 +8692,8 @@ E. Rapporto
 1 Ogniqualvolta sia necessario, ma almeno ogni due anni, il curatore
 
 rimette all’autorità di protezione degli adulti un rapporto sulla situazione dell’interessato e sull’esercizio della curatela.
-2 Per quanto possibile, il curatore coinvolge l’interessato nell’allesti-
+2 Per quanto possibile, il curatore coinvolge l’interessato nell’allestimento del rapporto e su richiesta gliene fornisce una copia.
 
-mento del rapporto e su richiesta gliene fornisce una copia.
 Art. 412
 F. Negozi
 particolari
@@ -8852,18 +8704,20 @@ rappresentanza dell’interessato, il curatore non può contrarre
 fideiussioni, costituire fondazioni né fare donazioni, fatti salvi i regali
 d’uso.
 
-2 Gli elementi del patrimonio che hanno un valore particolare per
+2 Gli
+
+elementi del patrimonio che hanno un valore particolare per
 l’interessato o la sua famiglia non possono, per quanto possibile,
 essere alienati.
-
 Art. 413
+
 G. Obbligo di
 diligenza e di
 discrezione
 
 1 Il curatore adempie i suoi compiti con la stessa diligenza cui è tenuto
 
-il mandatario secondo le disposizioni del Codice delle obbligazioni403.
+il mandatario secondo le disposizioni del Codice delle obbligazioni419.
 2 Il curatore è tenuto alla discrezione, eccetto che interessi preponde-
 
 ranti vi si oppongano.
@@ -8872,13 +8726,20 @@ ranti vi si oppongano.
 terzi sono informati sulla curatela per quanto sia necessario al
 debito adempimento dei compiti del curatore.
 Art. 414
+H. Modificazione delle circostanze
 
-H.
-Modificazione
-delle circostanze
+419
 
 Il curatore informa senza indugio l’autorità di protezione degli adulti
 sulle circostanze che richiedono una modifica della misura o consentono la revoca della curatela.
+
+RS 220
+
+125
+
+210
+
+Codice civile svizzero
 
 Sezione sesta:
 Del concorso dell’autorità di protezione degli adulti
@@ -8887,21 +8748,12 @@ A. Esame della
 contabilità e del
 rapporto
 
-1 L’autorità di protezione degli adulti verifica la contabilità, approvandola o rifiutandola; se necessario ne chiede la rettifica.
+1 L’autorità di protezione degli adulti verifica la contabilità, approvan-
+
+dola o rifiutandola; se necessario ne chiede la rettifica.
 2 Essa esamina il rapporto e, se necessario, chiede che sia completato.
 3 Se del caso, adotta misure adeguate per salvaguardare gli interessi
-
 dell’interessato.
-
-403
-
-124
-
-RS 220
-
-210
-
-Codice civile svizzero
 
 Art. 416
 B. Atti e negozi
@@ -8910,9 +8762,9 @@ consenso
 I. Per legge
 
 1 Il curatore abbisogna del consenso dell’autorità di protezione degli
-
 adulti per compiere in rappresentanza dell’interessato gli atti e negozi
 seguenti:
+
 1.
 
 liquidazione dell’economia domestica, disdetta del contratto
@@ -8960,9 +8812,17 @@ provvedimenti provvisori adottati dal curatore in casi urgenti.
 2 Se l’interessato capace di discernimento dà il suo assenso e se la
 
 curatela non ne limita l’esercizio dei diritti civili, non occorre il consenso dell’autorità di protezione degli adulti.
-3 Il consenso dell’autorità di protezione degli adulti è sempre necessario per i contratti stipulati tra il curatore e l’interessato, salvo che
-questi conferisca un mandato gratuito.
 
+126
+
+Codice civile svizzero
+
+210
+
+3 Il consenso dell’autorità di protezione degli adulti è sempre neces-
+
+sario per i contratti stipulati tra il curatore e l’interessato, salvo che
+questi conferisca un mandato gratuito.
 Art. 417
 II. Su ordine
 dell’autorità
@@ -8976,12 +8836,6 @@ del consenso
 
 L’atto o negozio compiuto senza il necessario consenso dell’autorità di
 protezione degli adulti ha per l’interessato soltanto gli effetti previsti
-125
-
-210
-
-Codice civile svizzero
-
 dalle disposizioni del diritto delle persone allorquando manca il consenso del rappresentante legale.
 
 Sezione settima:
@@ -9002,6 +8856,12 @@ genitori, un discendente, un fratello o una sorella oppure il convivente
 di fatto dell’interessato, qualora siano nominati curatori, dagli obblighi
 di compilare un inventario, di presentare periodicamente un rapporto e
 i conti e di ottenere il consenso per determinati atti o negozi.
+
+127
+
+210
+
+Codice civile svizzero
 
 Sezione nona: Della fine dell’ufficio di curatore
 Art. 421
@@ -9036,12 +8896,6 @@ del curatore
 tato il suo ufficio per almeno quattro anni.
 2 Per motivi gravi può chiedere di essere dimesso prima.
 
-126
-
-210
-
-Codice civile svizzero
-
 Art. 423
 II. Altri casi
 
@@ -9056,8 +8910,8 @@ non è più idoneo ai compiti conferitigli;
 sussiste un altro motivo grave.
 
 2 La dimissione può essere chiesta dall’interessato o da una persona a
-
 lui vicina.
+
 Art. 424
 C. Atti e negozi
 indifferibili
@@ -9065,13 +8919,13 @@ indifferibili
 Salvo che l’autorità di protezione degli adulti disponga altrimenti, il
 curatore compie gli atti e negozi indifferibili finché non subentri il suo
 successore. La presente disposizione non si applica al curatore professionale.
+Art. 425
 
 D. Rapporto e
 conto finali
 
 1 Alla fine del suo ufficio il curatore rimette all’autorità di protezione
 
-Art. 425
 degli adulti un rapporto finale e, se del caso, consegna il conto finale.
 L’autorità di protezione degli adulti può dispensare da questo obbligo
 il curatore professionale giunto al termine del rapporto di lavoro.
@@ -9082,6 +8936,12 @@ il conto finali come fa con i rapporti e i conti periodici.
 
 e, se del caso, al nuovo curatore, facendo loro presenti le disposizioni
 sulla responsabilità.
+128
+
+210
+
+Codice civile svizzero
+
 4 Comunica loro altresì se ha dimesso il curatore o rifiutato l’appro-
 
 vazione del rapporto o del conto finali.
@@ -9107,13 +8967,6 @@ siano più adempiute.
 4 L’interessato o una persona a lui vicina può chiedere la dimissione in
 
 ogni tempo. La decisione su questa richiesta è presa senza indugio.
-
-127
-
-210
-
-Codice civile svizzero
-
 Art. 427
 II. Permanenza
 coatta di persone
@@ -9135,9 +8988,8 @@ espone a serio pericolo la vita o l’integrità fisica altrui.
 2 Salvo che sussista una decisione di ricovero esecutiva, alla scadenza
 
 del termine l’interessato può lasciare l’istituto.
-3 L’interessato è reso attento per scritto al suo diritto di adire il giu-
+3 L’interessato è reso attento per scritto al suo diritto di adire il giudice.
 
-dice.
 Art. 428
 B. Competenza
 per il ricovero e
@@ -9161,8 +9013,14 @@ Art. 429
 all’autorità di protezione degli adulti, un ricovero per una durata
 stabilita dal diritto cantonale. Questa durata non può eccedere le sei
 settimane.
-2 Il ricovero ordinato dal medico termina al più tardi alla scadenza
 
+129
+
+210
+
+Codice civile svizzero
+
+2 Il ricovero ordinato dal medico termina al più tardi alla scadenza
 della durata stabilita, sempre che non sussista una decisione di ricovero esecutiva dell’autorità di protezione degli adulti.
 3 L’istituto decide sulla dimissione.
 
@@ -9192,26 +9050,17 @@ l’indicazione dei mezzi d’impugnazione.
 
 che il medico o il giudice competente decida altrimenti,
 l’impugnazione non ha effetto sospensivo.
-
 4 All’interessato è consegnato un esemplare della decisione di ricove-
 
 ro; un altro esemplare è esibito all’istituto al momento dell’ammissione dell’interessato.
-128
-
-210
-
-Codice civile svizzero
-
 5 Per quanto possibile, il medico informa per scritto una persona vicina
-
 all’interessato sul ricovero e sul diritto di adire il giudice.
+
 Art. 431
 C. Verifica
 periodica
 
-1 Al più tardi sei mesi dopo l’inizio del ricovero, l’autorità di protezio-
-
-ne degli adulti accerta se le condizioni dello stesso sono ancora adempiute e se l’istituto è ancora idoneo.
+1 Al più tardi sei mesi dopo l’inizio del ricovero, l’autorità di protezione degli adulti accerta se le condizioni dello stesso sono ancora adempiute e se l’istituto è ancora idoneo.
 2 Nel corso dei sei mesi seguenti effettua una seconda verifica. In
 
 seguito procede alla verifica quando sia necessario, ma almeno una
@@ -9224,12 +9073,9 @@ Chi è ricoverato in un istituto può designare una persona di fiducia che
 l’assista durante il soggiorno e fino al termine di tutte le procedure
 connesse.
 
-E.
-Provvedimenti
-medici in caso
+E. Provvedimenti medici in caso
 di turba psichica
-I. Piano
-terapeutico
+I. Piano terapeutico
 
 1 Se una persona è ricoverata in un istituto per il trattamento di una
 
@@ -9239,6 +9085,12 @@ turba psichica, il medico curante allestisce per scritto un piano terapeutico in
 
 circostanze essenziali riguardo ai provvedimenti medici prospettati, in
 particolare sui motivi, l’obiettivo, il genere, le modalità, i rischi e gli
+130
+
+210
+
+Codice civile svizzero
+
 effetti secondari dei provvedimenti, sulle conseguenze di un mancato
 trattamento nonché su eventuali trattamenti alternativi.
 3 Il
@@ -9267,12 +9119,6 @@ dell’interessato o espone a serio pericolo la vita o l’integrità fisica di 
 2.
 
 l’interessato è incapace di discernimento riguardo alla necessità del trattamento; e
-
-129
-
-210
-
-Codice civile svizzero
 
 3.
 
@@ -9308,6 +9154,12 @@ cantonale
 1 I Cantoni disciplinano l’assistenza e le cure successive al ricovero.
 2 Possono prevedere misure ambulatoriali.
 
+131
+
+210
+
+Codice civile svizzero
+
 Art. 438
 F. Misure
 restrittive
@@ -9318,13 +9170,13 @@ Alle misure restrittive della libertà di movimento in seno all’istituto si
 applicano per analogia le disposizioni sulla restrizione della libertà di
 movimento negli istituti di accoglienza o di cura. È fatto salvo il
 ricorso al giudice.
+Art. 439
 
 G. Ricorso
 al giudice
 
 1 L’interessato o una persona a lui vicina può, per scritto, adire il
 
-Art. 439
 giudice competente nei seguenti casi:
 1.
 
@@ -9350,12 +9202,6 @@ misure restrittive della libertà di movimento.
 
 della decisione. Per le misure restrittive della libertà di movimento, il
 giudice può essere adito in ogni tempo.
-130
-
-Codice civile svizzero
-
-210
-
 3 La procedura è retta per analogia dalle disposizioni sulla procedura
 
 dinanzi all’autorità giudiziaria di reclamo.
@@ -9372,7 +9218,6 @@ di protezione
 degli adulti
 
 1 L’autorità di protezione degli adulti è un’autorità specializzata. Essa
-
 è designata dai Cantoni.
 2 L’autorità di protezione degli adulti decide in collegio di almeno tre
 
@@ -9384,19 +9229,23 @@ Art. 441
 B. Autorità
 di vigilanza
 
-1 I Cantoni designano le autorità di vigilanza.
+132
 
+1 I Cantoni designano le autorità di vigilanza.
+2 Il Consiglio federale può emanare disposizioni sulla vigilanza.
+
+210
+
+Codice civile svizzero
+
+Art. 442
 C. Competenza
 per territorio
 
 1È
 
-2 Il Consiglio federale può emanare disposizioni sulla vigilanza.
-
-Art. 442
 competente l’autorità di protezione degli adulti del domicilio
 dell’interessato. Se è pendente un procedimento, la competenza permane in ogni caso fino alla chiusura dello stesso.
-
 2 Se vi è pericolo nel ritardo, è pure competente l’autorità del luogo di
 
 dimora dell’interessato. Se prende una misura, essa ne informa
@@ -9405,21 +9254,13 @@ l’autorità del domicilio.
 
 pure competente l’autorità del luogo dove la maggior parte dei beni era
 amministrata o è pervenuta all’interessato.
-4 I Cantoni hanno diritto di disporre che, riguardo ai loro propri citta-
-
-dini domiciliati nel Cantone, sia competente l’autorità del luogo di
+4 I Cantoni hanno diritto di disporre che, riguardo ai loro propri cittadini domiciliati nel Cantone, sia competente l’autorità del luogo di
 origine invece di quella del domicilio, sempre che l’assistenza degli
 indigenti spetti in tutto o in parte al Comune di origine.
 5 Se una persona sottoposta a una misura cambia domicilio, l’autorità
 
 del nuovo luogo di domicilio si investe senza indugio della misura,
 salvo che motivi gravi vi si oppongano.
-
-131
-
-210
-
-Codice civile svizzero
 
 Capo secondo: Della procedura
 Sezione prima:
@@ -9430,14 +9271,14 @@ obblighi di
 avviso
 
 1 Quando una persona pare bisognosa d’aiuto, chiunque può avvisarne
-
 l’autorità di protezione degli adulti. Sono fatte salve le disposizioni sul
 segreto professionale.
 2 Chiunque, nello svolgimento di un’attività ufficiale, apprende che
-
 una persona versa in tali condizioni è tenuto ad avvisarne l’autorità di
-protezione degli adulti. I Cantoni possono prevedere ulteriori obblighi
-di avviso.
+protezione degli adulti se non può rimediarvi nell’ambito della sua
+attività. Sono fatte salve le disposizioni sul segreto professionale.420
+3 I Cantoni possono prevedere ulteriori obblighi di avviso.421
+
 Art. 444
 B. Esame della
 competenza
@@ -9452,17 +9293,27 @@ competenza.
 non si ritiene competente, essa rimette senza indugio il caso
 all’autorità che considera competente.
 
-3 Se dubita di essere competente, procede a uno scambio di opinioni
+420
 
+Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore
+dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+421 Introdotto dal n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal
+1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+
+133
+
+210
+
+Codice civile svizzero
+
+3 Se dubita di essere competente, procede a uno scambio di opinioni
 con l’autorità che potrebbe esserlo.
 4 Se lo scambio di opinioni non consente di addivenire a un’intesa,
 
 l’autorità preventivamente adita sottopone la questione della propria
 competenza all’autorità giudiziaria di reclamo.
 Art. 445
-C.
-Provvedimenti
-cautelari
+C. Provvedimenti cautelari
 
 1 L’autorità di protezione degli adulti prende, ad istanza di una persona
 
@@ -9474,23 +9325,14 @@ persone che partecipano al procedimento. Nel contempo dà loro
 l’opportunità di presentare osservazioni; in seguito prende una nuova
 decisione.
 3 Le decisioni in materia di provvedimenti cautelari possono essere
-
 impugnate con reclamo entro dieci giorni dalla loro comunicazione.
+
 Art. 446
 D. Principi
 procedurali
 
-132
-
 1 L’autorità di protezione degli adulti esamina d’ufficio i fatti.
-
-Codice civile svizzero
-
-210
-
-2 Essa raccoglie le informazioni occorrenti e assume le prove neces-
-
-sarie. Può incaricare degli accertamenti una persona o un servizio
+2 Essa raccoglie le informazioni occorrenti e assume le prove necessarie. Può incaricare degli accertamenti una persona o un servizio
 idonei. Se necessario ordina che uno specialista effettui una perizia.
 3 L’autorità di protezione degli adulti non è vincolata dalle conclusioni
 
@@ -9512,17 +9354,23 @@ collaborare e
 assistenza
 amministrativa
 
+134
+
 1 Le persone che partecipano al procedimento e i terzi sono tenuti a
 
 collaborare all’accertamento dei fatti. L’autorità di protezione degli
 adulti prende le disposizioni necessarie per la salvaguardia di interessi
 degni di protezione. Se necessario, ordina l’esecuzione coattiva
 dell’obbligo di collaborare.
-2 I medici, i dentisti, i farmacisti, le levatrici e i loro ausiliari sono
 
-tenuti a collaborare soltanto se sono stati autorizzati a farlo dal titolare
-del segreto o se, su richiesta dell’autorità di protezione degli adulti,
-l’organo loro preposto li ha liberati dal segreto professionale.
+210
+
+Codice civile svizzero
+
+2 I medici, i dentisti, i farmacisti, le levatrici, i chiropratici e gli psicologi, nonché i loro ausiliari, sono tenuti a collaborare soltanto se sono
+stati autorizzati a farlo dal titolare del segreto o se, su loro richiesta o
+su richiesta dell’autorità di protezione degli adulti, l’autorità superiore
+o l’autorità di vigilanza li ha liberati dal segreto professionale.422
 3 Non sono tenuti a collaborare gli ecclesiastici, gli avvocati, i difen-
 
 sori e i mediatori, nonché gli ex curatori che avevano patrocinato
@@ -9538,22 +9386,15 @@ per perizia
 
 guita ambulatorialmente, per effettuarla l’autorità di protezione degli
 adulti ricovera l’interessato in un istituto adeguato.
-2 Le disposizioni sulla procedura in caso di ricovero a scopo di assi-
+2 Le disposizioni sulla procedura in caso di ricovero a scopo di assistenza si applicano per analogia.
 
-stenza si applicano per analogia.
 Art. 449a
 H. Designazione
-di un
-rappresentante
+di un rappresentante
 
 Se necessario, l’autorità di protezione degli adulti ordina che l’interessato sia rappresentato da un curatore, esperto in questioni assistenziali e giuridiche.
-133
-
-210
-
-Codice civile svizzero
-
 Art. 449b
+
 I. Consultazione
 degli atti
 
@@ -9569,6 +9410,8 @@ Art. 449c
 J. Obbligo di
 comunicazione
 
+422
+
 L’autorità di protezione degli adulti comunica all’ufficio dello stato
 civile se:
 1.
@@ -9579,6 +9422,15 @@ incapacità di discernimento;
 2.
 
 per una persona durevolmente incapace di discernimento prende effetto un mandato precauzionale.
+
+Nuovo testo giusta il n. I della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore
+dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+
+135
+
+210
+
+Codice civile svizzero
 
 Sezione seconda:
 Davanti all’autorità giudiziaria di reclamo
@@ -9630,13 +9482,6 @@ l’inadeguatezza.
 2 Può essere interposto reclamo anche per denegata o ritardata giusti-
 
 zia.
-
-134
-
-Codice civile svizzero
-
-210
-
 Art. 450b
 C. Termine
 di reclamo
@@ -9666,7 +9511,15 @@ riesame
 1 L’autorità giudiziaria di reclamo dà all’autorità di protezione degli
 
 Art. 450d
+
+136
+
 adulti l’opportunità di presentare le proprie osservazioni.
+
+Codice civile svizzero
+
+210
+
 2 Invece di presentare le proprie osservazioni, l’autorità di protezione
 
 degli adulti può riesaminare la decisione impugnata.
@@ -9683,7 +9536,6 @@ assistenza non deve essere motivato.
 
 zione degli adulti o l’autorità giudiziaria di reclamo disponga altrimenti.
 3 In caso di turbe psichiche la decisione è presa sulla base della perizia
-
 di uno specialista.
 4 Di
 
@@ -9699,12 +9551,6 @@ Sezione terza: Disposizione comune
 Art. 450f
 Per il resto si applicano per analogia le disposizioni del diritto processuale civile, salvo che il diritto cantonale disponga altrimenti.
 
-135
-
-210
-
-Codice civile svizzero
-
 Sezione quarta: Dell’esecuzione
 Art. 450g
 1 L’autorità di protezione degli adulti esegue le decisioni su domanda o
@@ -9716,11 +9562,15 @@ l’autorità di protezione degli adulti o l’autorità giudiziaria di
 reclamo ha già ordinato misure di esecuzione nella decisione, la stessa
 può essere eseguita direttamente.
 
-3 Se
-
-necessario, la persona incaricata dell’esecuzione può chiedere
+3 Se necessario, la persona incaricata dell’esecuzione può chiedere
 l’intervento della polizia. Di regola, le misure coercitive dirette vanno
 previamente comminate.
+
+137
+
+210
+
+Codice civile svizzero
 
 Capo terzo:
 Dei rapporti con i terzi e dell’obbligo di collaborazione
@@ -9765,12 +9615,6 @@ ad altri un grave danno fisico, morale o materiale, l’autorità di protezione 
 collaborazione.
 2 In tal caso le persone tenute al segreto d’ufficio o al segreto professionale hanno diritto di informare l’autorità di protezione degli adulti.
 
-136
-
-Codice civile svizzero
-
-210
-
 Capo quarto: Della responsabilità
 Art. 454
 A. Principio
@@ -9781,44 +9625,54 @@ danno e, sempre che la gravità della lesione lo giustifichi, alla riparazione m
 
 adulti o l’autorità di vigilanza ha agito illecitamente negli altri settori
 della protezione degli adulti.
-3 Il Cantone è responsabile; la persona lesa non ha diritto al risarci-
 
-mento nei confronti della persona che ha cagionato il danno.
+138
+
+Codice civile svizzero
+
+210
+
+3 Il Cantone è responsabile; la persona lesa non ha diritto al risarcimento nei confronti della persona che ha cagionato il danno.
 4 Il regresso del Cantone contro la persona che ha cagionato il danno è
-
 retto dal diritto cantonale.
+
 Art. 455
 B. Prescrizione
 
 1 Il diritto al risarcimento del danno o alla riparazione morale si pre-
 
-scrive in un anno dal giorno nel quale la persona lesa ha avuto conoscenza del danno, ma in ogni caso in dieci anni dal giorno nel quale il
-fatto dannoso è stato commesso.
-2 Se il diritto al risarcimento del danno o alla riparazione morale deriva
-da un atto punibile a riguardo del quale il diritto penale prevede un
-termine di prescrizione più lungo, si applica questo termine.
+scrive secondo le disposizioni del Codice delle obbligazioni423 sugli
+atti illeciti.424
+2 Se il fatto commesso dalla persona che ha cagionato il danno costituisce un fatto punibile, il diritto al risarcimento del danno o alla riparazione morale si prescrive al più presto alla scadenza del termine di
+prescrizione dell’azione penale. Se la prescrizione dell’azione penale si
+estingue a seguito di una sentenza penale di prima istanza, esso si
+prescrive al più presto in tre anni dalla comunicazione della sentenza.425
 3 Se la lesione risulta dall’emanazione o dall’esecuzione di una misura
 
 permanente, la prescrizione del diritto nei confronti del Cantone non
 comincia prima che la misura stessa decada o sia continuata da un altro
 Cantone.
 Art. 456
-C.
-Responsabilità
-secondo le
+C. Responsabilità secondo le
 norme sul
 mandato
 
-404
-
 La responsabilità del mandatario designato con mandato precauzionale, nonché quella del coniuge o del partner registrato di una persona
 incapace di discernimento ovvero quella del rappresentante in caso di
-provvedimenti medici è retta dalle disposizioni del Codice delle obbligazioni404 sul mandato, sempre che gli stessi non siano investiti di una
+provvedimenti medici è retta dalle disposizioni del Codice delle obbligazioni426 sul mandato, sempre che gli stessi non siano investiti di una
 curatela.
 
-RS 220
+423
+424
 
-137
+RS 220
+Nuovo testo giusta il n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della
+prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+425 Nuovo testo giusta il n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della
+prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+426 RS 220
+
+139
 
 210
 
@@ -9826,7 +9680,7 @@ Codice civile svizzero
 
 Libro terzo: Del diritto successorio
 Parte prima: Degli eredi
-Titolo tredicesimo: Degli eredi legittimi405
+Titolo tredicesimo: Degli eredi legittimi427
 Art. 457
 A. Eredi parenti
 I. Discendenti
@@ -9845,11 +9699,9 @@ genitori
 della stirpe dei genitori.
 2 Il padre e la madre succedono in parti eguali.
 3 Il padre e la madre premorti sono rappresentati dai loro discendenti, i
-
 quali succedono per stirpe in ciascun grado.
-4 Se non vi sono discendenti di una linea, tutta la successione è devo-
+4 Se non vi sono discendenti di una linea, tutta la successione è devoluta agli eredi dell’altra linea.
 
-luta agli eredi dell’altra linea.
 Art. 459
 III. Stirpe
 degli avi
@@ -9868,38 +9720,37 @@ succedono per stirpe in ciascun grado.
 premorto l’avo o l’ava della linea paterna o della linea
 materna senza lasciare discendenti propri, l’intera metà è devoluta agli
 altri eredi della medesima linea.
-
 5 Se non vi sono eredi della linea paterna o materna, l’intera eredità è
 
 devoluta agli eredi dell’altra linea.
-Art. 460406
+Art. 460428
 IV. Estensione
 del diritto di
 successione
 
-405
+427
 
 Il diritto di successione dei parenti cessa con la stirpe degli avi.
 
 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-406 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
+428 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
-138
+140
 
 210
 
 Codice civile svizzero
 
-Art. 461407
-Art. 462408
+Art. 461429
+Art. 462430
 B. Coniuge
 superstite e
 partner registrato
-superstite409
+superstite431
 
-Il coniuge superstite o il partner registrato superstite riceve:410
+Il coniuge superstite o il partner registrato superstite riceve:432
 1.
 
 in concorso con i discendenti, la metà della successione;
@@ -9914,11 +9765,11 @@ successione;
 se non vi sono né discendenti né eredi della stirpe dei genitori,
 l’intera successione.
 
-Art. 463 e 464411
+Art. 463 e 464433
+Art. 465434
 C. ...
 
-Art. 465412
-Art. 466413
+Art. 466435
 D. Enti pubblici
 
 Se il defunto non lascia eredi, la successione è devoluta al Cantone in
@@ -9928,17 +9779,16 @@ di questo Cantone.
 Titolo quattordicesimo: Delle disposizioni a causa di morte
 Capo primo: Della capacità di disporre
 Art. 467
-A. Per
-testamento
+A. Per testamento
 
-407
-408
-409
-410
-411
-412
+429
+430
+431
+432
+433
+434
 
-413
+435
 
 Chi è capace di discernimento ed ha compito gli anni diciotto può, nei
 limiti e nelle forme legali, disporre dei suoi beni per atto di ultima
@@ -9960,13 +9810,13 @@ Vedi nondimeno l’art. 12a del titolo finale.
 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
-139
+141
 
 210
 
 Codice civile svizzero
 
-Art. 468414
+Art. 468436
 B. Per contratto
 successorio
 
@@ -9987,7 +9837,6 @@ inganno doloso o di una violenza o minaccia.
 
 un anno dal momento in cui ha avuto conoscenza dell’errore o dell’inganno od in cui sono cessati gli effetti della violenza o minaccia.
 3 Se la disposizione contiene un errore manifesto nella designazione di
-
 cose o di persone, essa è valida secondo la vera intenzione del disponente ove questa sia riconoscibile con certezza.
 
 Capo secondo: Della porzione disponibile
@@ -9999,11 +9848,11 @@ I. Limiti
 1 Chi muore lasciando discendenti, genitori, il coniuge o il partner
 
 registrato può disporre per causa di morte della parte dei suoi beni
-eccedente la loro porzione legittima.415
+eccedente la loro porzione legittima.437
 2 Chi non lascia eredi in questi gradi può disporre per causa di morte di
-
 tutti i suoi beni.
-Art. 471416
+
+Art. 471438
 II. Porzione
 legittima
 
@@ -10016,28 +9865,28 @@ di tre quarti della quota ereditaria per i discendenti;
 
 della metà per ciascuno dei genitori;
 
-3.417 della metà per il coniuge superstite o il partner registrato superstite.
+3.439 della metà per il coniuge superstite o il partner registrato superstite.
 
-414
+436
 
 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
 delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
-415 Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+437 Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-416 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
+438 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
 (RU 1986 122 153 art. 1; FF 1979 II 1119).
-417 Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+439 Nuovo testo giusta il n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
-140
+142
 
 Codice civile svizzero
 
 210
 
-Art. 472418
-III. …
+Art. 472440
+III. ...
 
 Art. 473
 IV. Liberalità
@@ -10047,16 +9896,16 @@ superstite
 1 Mediante disposizione a causa di morte, il disponente può lasciare al
 
 coniuge superstite, in concorso con i discendenti comuni, l’usufrutto di
-tutta la porzione che competerebbe a questi.419
+tutta la porzione che competerebbe a questi.441
 2 Questo usufrutto tien luogo della legittima del coniuge in concorso
 
 con questi discendenti. Oltre a tale usufrutto, la porzione disponibile è
-di un quarto della successione.420
+di un quarto della successione.442
 3 Passando ad altre nozze, il coniuge superstite perde l’usufrutto di
 
 quella parte della successione che, al momento dell’aperta successione,
 non avrebbe potuto essere gravata di usufrutto secondo le disposizioni
-ordinarie sulla legittima dei discendenti.421
+ordinarie sulla legittima dei discendenti.443
 Art. 474
 V. Computo
 della porzione
@@ -10087,32 +9936,31 @@ di un terzo con atto tra i vivi o con disposizione a causa di morte, e
 quelle che vivendo il disponente furono trasferite a titolo gratuito ad
 un terzo, sono computate nella successione per il valore di riscatto al
 momento della morte del disponente stesso.
-Art. 477
 
+440
+
+Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
+FF 1979 II 1119).
+441 Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002
+(RU 2002 269; FF 2001 985 1764 1855).
+442 Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002
+(RU 2002 269; FF 2001 985 1764 1855).
+443 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
+(RU 1986 122 153 art. 1; FF 1979 II 1119).
+
+143
+
+210
+
+Codice civile svizzero
+
+Art. 477
 B. Diseredazione
 I. Motivi di
 diseredazione
 
 Mediante disposizione a causa di morte, l’erede può essere privato
 della legittima:
-
-418
-
-Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
-FF 1979 II 1119).
-419 Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002
-(RU 2002 269; FF 2001 985 1764 1855).
-420 Nuovo testo giusta il n. I della LF del 5 ott. 2001, in vigore dal 1° mar. 2002
-(RU 2002 269; FF 2001 985 1764 1855).
-421 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
-(RU 1986 122 153 art. 1; FF 1979 II 1119).
-
-141
-
-210
-
-Codice civile svizzero
-
 1.
 
 quando abbia commesso un grave reato contro il disponente o
@@ -10129,7 +9977,6 @@ II. Effetti della
 diseredazione
 
 1 Il diseredato non può prender parte alla divisione della eredità né
-
 proporre l’azione di riduzione.
 2 Salvo contraria disposizione del defunto, la porzione del diseredato è
 
@@ -10154,34 +10001,30 @@ non è indicata, la disposizione vale per la parte che eccede la legittima
 del diseredato, salvo che sia la conseguenza di un manifesto errore del
 disponente circa la sussistenza della causa di diseredazione.
 Art. 480
-IV.
-Diseredazione
-di un insolvente
+IV. Diseredazione di un
+insolvente
 
 1 Il discendente contro il quale esistono dei certificati di carenza di
 
 beni può essere privato della metà della sua porzione legittima a condizione che sia lasciata ai suoi discendenti, nati e nascituri.
 2 Questa diseredazione cade, ad istanza del diseredato, se al momento
-
 dell’apertura della successione non esistono più certificati di carenza di
 beni o se il loro importo non supera il quarto della quota ereditaria.
 
-Capo terzo: Dei modi di disporre
-Art. 481
-A. In genere
-
-1 Ognuno può disporre di tutti i suoi beni, o di parte di essi, per testa-
-
-mento o per contratto successorio, nei limiti della porzione disponibile.
-2 La parte di cui il defunto non ha disposto è devoluta ai suoi eredi
-
-legittimi.
-142
+144
 
 Codice civile svizzero
 
 210
 
+Capo terzo: Dei modi di disporre
+Art. 481
+A. In genere
+
+1 Ognuno può disporre di tutti i suoi beni, o di parte di essi, per testamento o per contratto successorio, nei limiti della porzione disponibile.
+2 La parte di cui il defunto non ha disposto è devoluta ai suoi eredi
+
+legittimi.
 Art. 482
 B. Oneri e
 condizioni
@@ -10190,15 +10033,12 @@ condizioni
 
 adempimento può essere richiesto da qualsiasi interessato tosto che le
 disposizioni stesse abbiano spiegato il loro effetto.
-2 Gli oneri e le condizioni immorali od illecite rendono nulla la dispo-
-
-sizione.
+2 Gli oneri e le condizioni immorali od illecite rendono nulla la disposizione.
 3 Gli oneri e le condizioni senza senso o meramente vessatorie per i
-
 terzi si hanno per non apposti.
 4 La liberalità per disposizione a causa di morte fatta a un animale
 
-equivale all’onere di prendersi cura dell’animale in maniera appropriata.422
+equivale all’onere di prendersi cura dell’animale in maniera appropriata.444
 Art. 483
 C. Istituzione
 d’erede
@@ -10214,7 +10054,6 @@ D. Legato
 I. Oggetto
 
 1 Il disponente può assegnare, a titolo di legato, una liberalità ad una
-
 persona senza istituirla erede.
 2 Egli può assegnare al legatario una determinata cosa spettante all’ere-
 
@@ -10222,32 +10061,28 @@ dità, o l’usufrutto dell’eredità o di una sua parte, od anche imporre agli
 eredi od ai legatari di fargli una data prestazione sul valore dei beni
 ereditari, o di liberarlo da un’obbligazione.
 3 Il debitore del legato di una cosa determinata che non si trovi nella
-
 eredità non è tenuto a fornirla, salvo che dalla disposizione non risulti
 una diversa volontà del disponente.
-Art. 485
-II. Obblighi
-del debitore
 
-1 La cosa legata dev’essere consegnata al legatario, con le sue deterio-
-
-razioni e coi suoi accrescimenti, libera o gravata, nello stato e nelle
-condizioni in cui si trova all’apertura della successione.
-2 Il debitore del legato ha, circa le spese fatte per la cosa dopo l’aper-
-
-tura della successione e circa i deterioramenti sopravvenuti, i diritti e
-le obbligazioni del gestore d’affari senza mandato.
-
-422
+444
 
 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
 dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
 
-143
+145
 
 210
 
 Codice civile svizzero
+
+Art. 485
+II. Obblighi
+del debitore
+
+1 La cosa legata dev’essere consegnata al legatario, con le sue deteriorazioni e coi suoi accrescimenti, libera o gravata, nello stato e nelle
+condizioni in cui si trova all’apertura della successione.
+2 Il debitore del legato ha, circa le spese fatte per la cosa dopo l’apertura della successione e circa i deterioramenti sopravvenuti, i diritti e
+le obbligazioni del gestore d’affari senza mandato.
 
 Art. 486
 III. Rapporti con
@@ -10261,14 +10096,15 @@ può chiedere una proporzionata riduzione.
 
 siano premorti al disponente o si siano resi indegni, od abbiano rinunciato al loro diritto ereditario.
 3 L’erede legittimo od istituito può chiedere il legato disposto a suo
-
 favore ancorché rinunci all’eredità.
+
 Art. 487
 E. Sostituzione
 volgare
 
 Il disponente può designare una o più persone, a cui debbano essere
 devoluti l’eredità od il legato nel caso di premorienza o rinuncia dell’erede o del legatario.
+Art. 488
 
 F. Sostituzione
 fedecommissaria
@@ -10277,7 +10113,6 @@ del sostituito
 
 1 Il disponente può obbligare l’erede istituito a trasmettere l’eredità ad
 
-Art. 488
 un altro quale erede sostituito.
 2 Tale obbligazione non può essere imposta al sostituito.
 3 Le stesse regole valgono per i legati.
@@ -10293,51 +10128,45 @@ disposizione, alla morte dell’istituito.
 
 morte dell’istituito, l’eredità passa agli eredi di questo, contro garanzia.
 3 Se per un qualsiasi motivo quel momento non può più verificarsi,
-
 l’eredità è devoluta definitivamente agli eredi dell’istituito.
+
+146
+
+Codice civile svizzero
+
+210
+
 Art. 490
 III. Garanzia
 
 1 In ogni caso di sostituzione d’erede, l’autorità competente ordina la
 
 compilazione d’inventario.
-2 Salvo dispensa espressa da parte del disponente, la consegna dell’ere-
-
-dità all’istituito ha luogo solo contro prestazione di garanzia, la quale,
+2 Salvo dispensa espressa da parte del disponente, la consegna dell’eredità all’istituito ha luogo solo contro prestazione di garanzia, la quale,
 trattandosi di immobili, potrà consistere in un’annotazione dell’obbligo di trasmissione nel registro fondiario.
 3 Se l’istituito non è in condizione di prestare questa garanzia, o se
-
 mette in pericolo le aspettative del sostituito, dev’essere ordinata l’amministrazione d’officio.
-
-144
-
-Codice civile svizzero
-
-210
 
 Art. 491
 IV. Effetti
 1. Per l’istituito
 
 1 L’erede gravato di sostituzione acquista l’eredità come ogni altro
-
 erede istituito.
 2 Egli ne diventa proprietario coll’obbligo della trasmissione.
 
 Art. 492
-2. Per il
-sostituito
+2. Per il sostituito
 
 1 L’erede sostituito acquista l’eredità se vive al momento previsto per
 
 la trasmissione.
 2 Se egli premuore, la successione rimane all’istituito, salvo contraria
-
 disposizione del defunto.
 3 Se l’istituito premuore al disponente, se si rende indegno, o se rinun-
 
 cia all’eredità, il sostituito diventa erede diretto del disponente.
-Art. 492a423
+Art. 492a445
 V. Discendenti
 incapaci di
 discernimento
@@ -10359,6 +10188,18 @@ parte di essa ad una fondazione per uno scopo qualsiasi.
 2 La validità della fondazione è però subordinata alle disposizioni della
 
 legge.
+
+445
+
+Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
+e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+
+147
+
+210
+
+Codice civile svizzero
+
 Art. 494
 H. Contratto
 successorio
@@ -10366,34 +10207,21 @@ I. Istituzione
 d’erede e legato
 contrattuali
 
-1 Il disponente può obbligarsi, mediante contratto successorio, a lascia-
-
-re la sua successione od un legato alla controparte o ad un terzo.
+1 Il disponente può obbligarsi, mediante contratto successorio, a lasciare la sua successione od un legato alla controparte o ad un terzo.
 2 Egli conserva la libera disposizione del suo patrimonio.
 3 Le disposizioni a causa di morte e le donazioni incompatibili con le
+
 sue obbligazioni derivanti dal contratto successorio possono essere
 contestate.
-
 Art. 495
 II. Rinuncia
 d’eredità
 1. Condizioni
 
-423
-
 1 Il
 
 disponente può stipulare con un proprio erede un contratto di
 rinuncia o di fine ereditaria.
-
-Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
-e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-
-145
-
-210
-
-Codice civile svizzero
 
 2 Il rinunciante non è più considerato come erede nella devoluzione
 
@@ -10427,10 +10255,16 @@ A. Testamento
 I. Confezione
 1. In genere
 
+148
+
 Il testamento può essere fatto in forma pubblica od in forma olografa,
 od anche con una dichiarazione orale.
-Art. 499
 
+Codice civile svizzero
+
+210
+
+Art. 499
 2. Testamento
 pubblico
 a. In genere
@@ -10438,22 +10272,16 @@ a. In genere
 Il testamento pubblico si fa, con l’intervento di due testimoni, davanti
 un funzionario o notaio od altra persona officiale da designarsi dal
 diritto cantonale.
-Art. 500
 
 b. Ufficio del
 funzionario
 
 1 Il testatore comunica la sua volontà al funzionario, il quale ne redige
 
+Art. 500
 o ne fa redigere la scrittura e la dà a leggere al testatore stesso.
 2 La scrittura dev’essere firmata dal testatore.
 3 Il funzionario deve datarla ed apporvi anche la sua firma.
-
-146
-
-Codice civile svizzero
-
-210
 
 Art. 501
 c. Ufficio dei
@@ -10468,8 +10296,8 @@ contiene le sue disposizioni d’ultima volontà.
 sa, che il testatore ha pronunciato tale dichiarazione in loro presenza e
 che, a loro giudizio, egli trovavasi in istato di capacità a disporre.
 3 Non è necessario che ai testimoni sia data conoscenza del contenuto
-
 della scrittura.
+
 Art. 502
 d. Omissione
 della lettura e
@@ -10488,12 +10316,25 @@ Art. 503
 e. Persone
 cooperanti
 
+446
+
 1 Non possono cooperare alla confezione del testamento, né come fun-
 
 zionari, né come testimoni, le persone che non hanno l’esercizio della
 capacità civile, o che sono private dell’esercizio dei diritti civici a
-seguito di sentenza penale424, o che non sanno leggere o scrivere, nonché i parenti in linea retta, i fratelli e le sorelle del testatore ed i loro
-coniugi, ed il coniuge del testatore stesso.425
+seguito di sentenza penale446, o che non sanno leggere o scrivere, non-
+
+La privazione dei diritti civici pronunciata secondo il diritto penale è abolita (vedi
+RU 1971 777; FF 1965 I 474 e RU 1975 55; FF 1974 I 1385).
+
+149
+
+210
+
+Codice civile svizzero
+
+ché i parenti in linea retta, i fratelli e le sorelle del testatore ed i loro
+coniugi, ed il coniuge del testatore stesso.447
 2 Il testamento non può contenere alcuna disposizione a favore del
 
 funzionario che lo redige, né dei testimoni, né dei parenti consanguinei
@@ -10506,25 +10347,14 @@ I Cantoni devono provvedere affinché i funzionari incaricati della
 confezione di tali atti li conservino essi medesimi in originale od in
 copia o li depongano in custodia presso un ufficio pubblico.
 
-424
-
-La privazione dei diritti civici pronunciata secondo il diritto penale è abolita (vedi
-RU 1971 777; FF 1965 I 474 e RU 1975 55; FF 1974 I 1385).
-425 Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973
-(RU 1972 2653; FF 1971 II 85).
-
-147
-
-210
-
-Codice civile svizzero
-
-Art. 505
 3. Testamento
 olografo
 
-1 Il testamento olografo dev’essere scritto e firmato a mano dal testatore stesso, dal principio alla fine, compresa l’indicazione dell’anno,
-del mese e del giorno in cui fu scritto.426
+1 Il testamento olografo dev’essere scritto e firmato a mano dal testa-
+
+Art. 505
+tore stesso, dal principio alla fine, compresa l’indicazione dell’anno,
+del mese e del giorno in cui fu scritto.448
 2 I Cantoni devono provvedere a che tali disposizioni possano essere
 
 consegnate, aperte o chiuse, in custodia ad un pubblico ufficio.
@@ -10543,8 +10373,9 @@ incaricarli di procurarne la debita documentazione.
 
 pubblico.
 Art. 507
-b.
-Documentazione
+b. Documentazione
+
+447
 
 1 La disposizione orale è immediatamente redatta per iscritto da uno
 
@@ -10553,38 +10384,40 @@ avviene, è firmata da ambedue i testimoni, poscia deposta dagli stessi
 senza ritardo presso un’autorità giudiziaria, con la dichiarazione che il
 testatore ha loro manifestato tale sua ultima volontà, trovandosi in
 istato di capacità a disporre, nelle particolari circostanze da loro indicate.
-2 In luogo di ciò i due testimoni possono comunicare la disposizione
 
-ad un’autorità giudiziaria con le menzionate dichiarazioni affinché sia
-messa a protocollo.
-3 Se il testamento orale è fatto da un militare in servizio, l’autorità giudiziaria può essere surrogata da un officiale avente almeno il rango di
-capitano.
-
-Art. 508
-c. Caducità
-
-426
-
-148
-
-Il testamento orale perde ogni effetto dopo quattordici giorni dacché il
-testatore si è trovato in condizione di poter servirsi delle altre forme
-ordinarie.
-
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+Nuovo testo giusta il n. I 3 della LF del 30 giu. 1972, in vigore dal 1° apr. 1973
+(RU 1972 2653; FF 1971 II 85).
+448 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1995 4882; FF 1994 III 472, V 558).
+
+150
 
 Codice civile svizzero
 
 210
 
-Art. 509
+2 In luogo di ciò i due testimoni possono comunicare la disposizione
+
+ad un’autorità giudiziaria con le menzionate dichiarazioni affinché sia
+messa a protocollo.
+3 Se il testamento orale è fatto da un militare in servizio, l’autorità giu-
+
+diziaria può essere surrogata da un officiale avente almeno il rango di
+capitano.
+Art. 508
+c. Caducità
+
+Il testamento orale perde ogni effetto dopo quattordici giorni dacché il
+testatore si è trovato in condizione di poter servirsi delle altre forme
+ordinarie.
+
 II. Revoca e
 distruzione
 1. Revoca
 
 1 Il testamento può essere revocato in ogni tempo in una delle forme
 
+Art. 509
 prescritte per la sua confezione.
 2 La revoca può essere totale o parziale.
 
@@ -10608,23 +10441,27 @@ posteriore
 il primo, la disposizione posteriore revoca l’anteriore, in quanto non
 risulti con certezza che ne è un semplice complemento.
 2 La disposizione testamentaria circa una cosa determinata rimane pure
-
 revocata quando il testatore ne abbia successivamente disposto in una
 maniera inconciliabile con la prima.
+
 Art. 512
 B. Contratto
 successorio
 I. Forma
 
-1 Il
-
-contratto successorio richiede per la sua validità le forme del
+1 Il contratto successorio richiede per la sua validità le forme del
 testamento pubblico.
-
 2 Le parti devono dichiarare simultaneamente la loro volontà al fun-
 
 zionario e firmare l’atto alla presenza del funzionario stesso e dei due
 testimoni.
+
+151
+
+210
+
+Codice civile svizzero
+
 Art. 513
 II. Scioglimento
 1. Tra vivi
@@ -10647,21 +10484,15 @@ dal contratto
 
 Chi per effetto di un contratto successorio ha diritto di ricevere delle
 prestazioni tra vivi, può recedere dal contratto secondo il diritto delle
-
-149
-
-210
-
-Codice civile svizzero
-
 obbligazioni, qualora le prestazioni non siano debitamente adempiute
 o garantite.
-Art. 515
+
 2. Premorienza
 dell’erede
 
 1 Il contratto è sciolto se l’erede o il legatario non sopravvive al dispo-
 
+Art. 515
 nente.
 2 Se al momento della morte dell’erede il disponente si trova arricchito
 
@@ -10679,14 +10510,18 @@ Capo quinto: Degli esecutori testamentari
 Art. 517
 A. Nomina
 
-1 Il testatore può, mediante disposizione testamentaria, incaricare del-
-
-l’esecuzione della sua ultima volontà una o più persone aventi l’esercizio dei diritti civili.
+1 Il testatore può, mediante disposizione testamentaria, incaricare dell’esecuzione della sua ultima volontà una o più persone aventi l’esercizio dei diritti civili.
 2 L’incarico dev’esser loro comunicato d’officio ed esse devono pro-
 
 nunciarsi sulla accettazione entro quattordici giorni. Il silenzio vale
 accettazione.
 3 Esse hanno diritto ad un equo compenso per le loro prestazioni.
+
+152
+
+210
+
+Codice civile svizzero
 
 Art. 518
 B. Poteri
@@ -10695,20 +10530,12 @@ dell’esecutore
 1 Salvo contraria disposizione del testatore, gli esecutori testamentari
 
 hanno gli stessi diritti e doveri dell’amministratore ufficiale di una successione.
-2 Essi devono far rispettare la volontà del defunto e sono particolar-
-
-mente incaricati di amministrare la successione, di pagarne i debiti, di
+2 Essi devono far rispettare la volontà del defunto e sono particolarmente incaricati di amministrare la successione, di pagarne i debiti, di
 soddisfare i legati e di procedere alla divisione conformemente alle
 disposizioni del testatore o a tenor di legge.
 3 Se sono nominati più esecutori testamentari, essi esercitano il loro
 
 ufficio in comune, salvo contraria disposizione del testatore.
-
-150
-
-210
-
-Codice civile svizzero
 
 Capo sesto: Della nullità e della riduzione delle disposizioni
 Art. 519
@@ -10720,9 +10547,8 @@ di libera volontà.
 Causa illecita od
 immorale
 
-1 La disposizione a causa di morte può essere giudizialmente annul-
+1 La disposizione a causa di morte può essere giudizialmente annullata:
 
-lata:
 1.
 
 se al momento in cui fu fatta, il disponente non aveva la capacità di disporre;
@@ -10741,7 +10567,7 @@ dipende.
 legatario abbia interesse a far annullare la disposizione.
 Art. 520
 II. Vizi di forma
-1. In genere427
+1. In genere449
 
 1 La disposizione affetta da un vizio di forma può essere annullata giu-
 
@@ -10753,42 +10579,41 @@ congiunti, la nullità si limita a queste disposizioni.
 3 Circa il diritto all’azione, valgono le norme relative all’incapacità di
 
 disporre.
-Art. 520a428
+Art. 520a450
 2. In caso di
 testamento
 olografo
 
 Se l’indicazione dell’anno, del mese e del giorno della confezione di
 un testamento olografo manca o è inesatta, il testamento può essere
+
+449
+
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1995 4882; FF 1994 III 472, V 558).
+450 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882;
+FF 1994 III 472, V 558).
+
+153
+
+210
+
+Codice civile svizzero
+
 annullato soltanto se i dati temporali necessari non possono essere
 determinati in altro modo e se la data è necessaria per determinare la
 capacità di disporre l’ordine cronologico di più testamenti o un’altra
 questione relativa alla validità del testamento.
 Art. 521
-
 III. Prescrizione
 
 1 L’azione di nullità si prescrive in un anno dal giorno in cui l’attore ha
-
 avuto conoscenza della disposizione e della causa di nullità, ed in ogni
 caso, col decorso di dieci anni dalla pubblicazione della disposizione.
 2 Nei casi di incapacità del disponente o di disposizione illecita od
 
 immorale, l’azione contro un beneficato di mala fede si prescrive solo
 dopo trent’anni.
-427
-
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1995 4882; FF 1994 III 472, V 558).
-428 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 4882;
-FF 1994 III 472, V 558).
-
-151
-
-210
-
-Codice civile svizzero
-
 3 La nullità può sempre essere opposta in via di eccezione.
 
 Art. 522
@@ -10825,6 +10650,13 @@ non l’esercita direttamente.
 2 Questo diritto è dato anche contro una diseredazione che il diseredato
 
 non contestasse.
+
+154
+
+210
+
+Codice civile svizzero
+
 Art. 525
 II. Effetti
 1. In genere
@@ -10841,19 +10673,13 @@ Art. 526
 2. Legato di
 cosa singola
 
-152
-
 Quando sia soggetto a riduzione il legato di una cosa determinata la
 quale non possa essere divisa senza scapito, il legatario può a sua
 scelta pretendere o che gli sia consegnata la cosa dietro rimborso del
 maggior valore o che gli sia versata la somma corrispondente al valore
 della porzione disponibile.
-
-210
-
-Codice civile svizzero
-
 Art. 527
+
 3. Disposizioni
 fra vivi
 a. Casi
@@ -10896,8 +10722,13 @@ di un terzo per atto tra i vivi o per disposizione a causa di morte e
 quelle che vivendo il disponente furono trasferite a titolo gratuito ad
 un terzo, sono soggette all’azione di riduzione per il loro valore di
 riscatto.
-Art. 530
+155
 
+210
+
+Codice civile svizzero
+
+Art. 530
 5. Usufrutti
 e rendite
 
@@ -10905,28 +10736,16 @@ Ove il disponente abbia gravato la sua successione di usufrutti o di
 rendite in modo che il loro valore capitalizzato, secondo la durata presumibile, eccede la porzione disponibile, gli eredi possono chiedere
 una proporzionale riduzione delle disposizioni o di esserne liberati
 abbandonando la porzione disponibile ai beneficati.
-Art. 531429
+Art. 531451
 
 6. Sostituzione
 di eredi
 
-429
-
 La sostituzione fedecommissaria è nulla riguardo all’erede legittimario
 in quanto sia lesiva della legittima; è fatta salva la disposizione sui
 discendenti incapaci di discernimento.
-
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-153
-
-210
-
-Codice civile svizzero
-
 Art. 532
+
 III. Ordine della
 riduzione
 
@@ -10947,9 +10766,7 @@ dalla morte del disponente.
 
 lamento di una posteriore, i termini decorrono dal momento della
 dichiarazione di nullità.
-3 Il diritto alla riduzione può sempre essere opposto in via di ecce-
-
-zione.
+3 Il diritto alla riduzione può sempre essere opposto in via di eccezione.
 
 Capo settimo: Delle azioni derivanti dai contratti successori
 Art. 534
@@ -10964,9 +10781,21 @@ pubblico.
 
 in seguito acquisiti di nuovi, il contratto non si estende che ai beni
 effettivamente trasferiti, salvo contraria disposizione.
-3 Ove la consegna sia avvenuta in vita del disponente, i diritti e le
+451
 
+156
+
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+Codice civile svizzero
+
+210
+
+3 Ove la consegna sia avvenuta in vita del disponente, i diritti e le
 obbligazioni derivanti dal contratto passano, salvo disposizione contraria, agli eredi dell’istituito.
+
 Art. 535
 B. Conguagli in
 caso di rinuncia
@@ -10981,14 +10810,9 @@ erede rinunciante.
 disposizione è soggetta alla riduzione solo per l’importo che
 eccede la porzione legittima del rinunciante.
 
-3 Le prestazioni sono imputate secondo le norme prescritte per la collazione.
+3 Le prestazioni sono imputate secondo le norme prescritte per la col-
 
-154
-
-210
-
-Codice civile svizzero
-
+lazione.
 Art. 536
 II. Restituzione
 
@@ -11005,17 +10829,30 @@ dell’apertura
 
 1 La successione si apre con la morte di chi lascia l’eredità.
 2 Le liberalità e le divisioni effettuate in vita del defunto, in quanto
+
 interessano il diritto di successione, sono considerate secondo lo stato
 in cui l’eredità si trova al momento della morte.
-
 Art. 538
-B.430 Luogo
+B.452 Luogo
 della apertura
 
 1 La successione si apre per l’intiero patrimonio nel luogo di ultimo
 
 domicilio del defunto.
-2 …431
+2 ...453
+
+452
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+453 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+(RU 2000 2355; FF 1999 2427).
+
+157
+
+210
+
+Codice civile svizzero
 
 Art. 539
 C. Erede
@@ -11047,19 +10884,6 @@ cagionare la morte del defunto;
 
 chi volontariamente ed illecitamente lo ha posto in stato permanente d’incapacità di disporre;
 
-430
-
-Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-431 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
-(RU 2000 2355; FF 1999 2427).
-
-155
-
-210
-
-Codice civile svizzero
-
 3.
 
 chi mediante dolo, minaccia o violenza lo ha indotto a fare o
@@ -11081,9 +10905,7 @@ discendenti
 
 morto.
 Art. 542
-II.
-Sopravvivenza
-al defunto
+II. Sopravvivenza al defunto
 1. Per l’erede
 
 1 Per raccogliere una successione, l’erede deve vivere ed essere capace
@@ -11100,6 +10922,12 @@ succedere al momento dell’apertura della successione.
 
 tenuto a soddisfarlo, eccettoché una diversa intenzione non risulti dalla
 disposizione.
+158
+
+Codice civile svizzero
+
+210
+
 Art. 544
 3. Infante
 concepito
@@ -11108,23 +10936,8 @@ concepito
 
 condizione che nasca vivo.
 1bis Se necessario per la tutela degli interessi dell’infante concepito,
-
-l’autorità di protezione dei minori istituisce una curatela.432
-2 Se nasce morto, l’infante non è considerato erede.433
-
-432
-
-Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
-e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-433 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-156
-
-Codice civile svizzero
-
-210
+l’autorità di protezione dei minori istituisce una curatela.454
+2 Se nasce morto, l’infante non è considerato erede.455
 
 Art. 545
 4. Eredi sostituiti 1 Mediante sostituzione nell’eredità o nel legato, l’eredità, od una cosa
@@ -11148,9 +10961,7 @@ garanzie
 
 una persona scomparsa devono prima fornire garanzia per la restituzione allo scomparso medesimo o ad altri che vi abbiano un diritto
 prevalente.
-2 Nel caso di persona sparita in pericolo imminente di morte, le garan-
-
-zie saranno fornite per cinque anni; nel caso di assenza senza notizie,
+2 Nel caso di persona sparita in pericolo imminente di morte, le garanzie saranno fornite per cinque anni; nel caso di assenza senza notizie,
 per quindici anni; non mai però oltre il giorno in cui lo scomparso
 avrebbe compiuto gli anni cento.
 3 I cinque anni decorrono dall’immissione in possesso ed i quindici
@@ -11167,13 +10978,27 @@ lenti, le persone immesse in possesso sono obbligate di restituire l’eredità 
 2 Se sono in buona fede, rimangono obbligate verso i terzi che hanno
 
 diritti prevalenti, solo durante il termine per la petizione di eredità.
+
+454
+
+Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone
+e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+455 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+159
+
+210
+
+Codice civile svizzero
+
 Art. 548
 II. Successione
 devoluta allo
 scomparso
 
 1 Qualora un erede sia sparito e non si possa fornire la prova che al
-
 momento dell’aperta successione sia vivo o sia morto, la sua parte
 d’eredità è sottoposta all’amministrazione d’officio.
 2 Coloro a cui la quota dell’erede sparito sarebbe pervenuta in di lui
@@ -11181,26 +11006,19 @@ d’eredità è sottoposta all’amministrazione d’officio.
 vece, possono, un anno dopo la sua disparizione in imminente pericolo
 di morte, o cinque anni dopo la sua ultima notizia, domandare al giudice la dichiarazione della sua scomparsa e quindi l’immissione nel
 possesso della sua quota.
-3 La consegna della quota d’eredità si fa secondo le norme per la con-
+3 La consegna della quota d’eredità si fa secondo le norme per la consegna agli eredi dello scomparso.
 
-segna agli eredi dello scomparso.
 Art. 549
 III. Rapporti
 fra i due casi
 
 1 Quando gli eredi di una persona scomparsa abbiano già ottenuto la
 
-consegna dei suoi beni ed alla stessa pervenga un’eredità, i di lei coe157
-
-210
-
-Codice civile svizzero
-
-redi possono ottenere la consegna dei beni ad essa devoluti, senza
+consegna dei suoi beni ed alla stessa pervenga un’eredità, i di lei coeredi possono ottenere la consegna dei beni ad essa devoluti, senza
 nuova dichiarazione di scomparsa.
 2 Parimenti gli eredi di una persona sparita possono prevalersi della
-
 dichiarazione di scomparsa ottenuta dai suoi coeredi.
+
 Art. 550
 IV. Procedura
 d’ufficio
@@ -11214,7 +11032,6 @@ dichiarazione di scomparsa.
 
 devoluta all’ente pubblico chiamato alla successione, o se lo scomparso non ebbe mai domicilio nella Svizzera al Cantone di attinenza.
 3 Questi rimangono responsabili della restituzione verso lo scomparso
-
 o verso i terzi che hanno diritti prevalenti, come gli eredi immessi nel
 possesso.
 
@@ -11225,12 +11042,23 @@ A. In genere
 
 1 L’autorità competente deve prendere le misure necessarie a salva-
 
-guardia della devoluzione dell’eredità.434
+guardia della devoluzione dell’eredità.456
+456
+
+160
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+
+210
+
+Codice civile svizzero
+
 2 Queste misure sono particolarmente, nei casi previsti dalla legge,
 
 l’apposizione dei sigilli, l’inventario, la nomina di un amministratore e
 la pubblicazione dei testamenti.
-3 …435
+3 ...457
 
 Art. 552
 B. Apposizione
@@ -11238,28 +11066,15 @@ dei sigilli
 
 L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto
 cantonale.
-Art. 553
 
 C. Inventario
 
 1 La compilazione dell’inventario è ordinata se:
 
+Art. 553
 1.
 
-434
-
 un erede minorenne è sotto tutela o deve esservi sottoposto;
-
-Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-435 Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
-(RU 2000 2355; FF 1999 2427).
-
-158
-
-210
-
-Codice civile svizzero
 
 2.
 
@@ -11272,7 +11087,7 @@ uno degli eredi o l’autorità di protezione degli adulti la richiede;
 4.
 
 un erede maggiorenne è sotto curatela generale o deve esservi
-sottoposto.436
+sottoposto.458
 
 2 Essa si eseguisce secondo le prescrizioni del diritto cantonale e deve
 
@@ -11308,10 +11123,25 @@ nei casi particolari previsti dalla legge.
 2 Se il defunto ha nominato un esecutore testamentario l’amministra-
 
 zione dell’eredità è affidata ad esso.
+
+457
+
+Abrogato dal n. 2 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
+(RU 2000 2355; FF 1999 2427).
+458 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+161
+
+210
+
+Codice civile svizzero
+
 3 Se il defunto era sotto curatela comprendente l’amministrazione dei
 
 beni, il curatore assume anche l’amministrazione dell’eredità, salvo
-che sia disposto altrimenti.437
+che sia disposto altrimenti.459
 Art. 555
 II. Eredi ignoti
 
@@ -11321,24 +11151,8 @@ to eredi, o se tutti gli eredi le sieno conosciuti, essa deve, mediante
 sufficienti pubblicazioni, diffidare gli interessati ad annunciarsi entro il
 termine di un anno.
 2 Se entro questo termine nessun erede si annuncia e l’autorità non ne
-
 conosce alcuno, l’eredità decade a favore dell’ente pubblico chiamato
 alla successione, riservata la petizione d’eredità.
-
-436
-
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-437 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391).
-
-159
-
-210
-
-Codice civile svizzero
 
 Art. 556
 E. Pubblicazione
@@ -11348,11 +11162,9 @@ I. Obbligo di
 consegnarle
 
 1 Se alla morte di una persona si rinviene un testamento, questo deve
-
 sollecitamente essere consegnato all’autorità competente, ancorché si
 considerasse nullo.
 2 Il funzionario che ha rogato il testamento o presso il quale è deposto,
-
 ed ognuno che l’abbia ricevuto in custodia o che l’abbia trovato tra le
 cose del defunto, è tenuto ad adempiere questo obbligo, sotto sua personale responsabilità, appena gli sia nota la morte del testatore.
 3 Dopo la consegna, l’autorità deve, uditi se possibile gli interessati,
@@ -11371,9 +11183,7 @@ l’autorità.
 
 presentati all’autorità e dalla medesima pubblicati.
 Art. 558
-III.
-Comunicazione
-ai beneficati
+III. Comunicazione ai beneficati
 
 1 Tutti i partecipanti all’eredità ricevono, a spese della medesima, una
 
@@ -11381,6 +11191,18 @@ copia della disposizione pubblicata, in quanto essa li concerne.
 2 Ai beneficati di ignota dimora la comunicazione è fatta mediante
 
 pubblicazione.
+459
+
+162
+
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
+
+Codice civile svizzero
+
+210
+
 Art. 559
 IV. Consegna
 dell’eredità
@@ -11399,24 +11221,17 @@ Art. 560
 A. Acquisto
 I. Eredi
 
-160
-
 1 Gli eredi acquistano per legge l’universalità della successione dal
-
 momento della sua apertura.
-
-Codice civile svizzero
-
-210
-
 2 Salve le eccezioni previste dalla legge, i crediti, la proprietà, gli altri
+
 diritti reali ed il possesso del defunto passano senz’altro agli eredi, ed i
 debiti del medesimo diventano loro debiti personali.
 3 Per gli eredi istituiti, gli effetti dell’acquisto risalgono al momento
 
 dell’apertura della successione, e gli eredi legittimi sono tenuti a consegnar loro l’eredità secondo le regole del possesso.
-Art. 561438
-II. …
+Art. 561460
+II. ...
 
 Art. 562
 III. Legatari
@@ -11434,6 +11249,18 @@ rinunziare alla stessa.
 
 convenuti per la consegna degli oggetti legati o, qualora il legato consista nell’adempimento di un atto qualsiasi, per il risarcimento dei
 danni.
+
+460
+
+Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
+FF 1979 II 1119).
+
+163
+
+210
+
+Codice civile svizzero
+
 Art. 563
 2. Oggetto
 
@@ -11458,17 +11285,6 @@ Art. 565
 1 Gli eredi che, dopo il soddisfacimento dei legati, abbiano pagato dei
 
 debiti ereditari da loro non conosciuti prima, hanno un diritto di regresso verso i legatari nella proporzione medesima nella quale avrebbero potuto pretendere la riduzione dei legati.
-438
-
-Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
-FF 1979 II 1119).
-
-161
-
-210
-
-Codice civile svizzero
-
 2 I legatari non possono però essere costretti alla restituzione oltre alla
 
 misura del loro arricchimento al momento dell’azione di regresso.
@@ -11489,9 +11305,9 @@ Art. 567
 a. In genere
 
 1 Il termine per rinunciare è di tre mesi.
-2 Esso
+2 Esso decorre,
 
-decorre, per gli eredi legittimi, dal momento in cui ebbero
+per gli eredi legittimi, dal momento in cui ebbero
 conoscenza della morte del loro autore, a meno che provino di aver
 conosciuto più tardi l’apertura della successione; per gli eredi istituiti,
 dal momento in cui hanno ricevuto la comunicazione officiale della
@@ -11501,20 +11317,25 @@ Art. 568
 b. In caso di
 inventario
 
+164
+
 Quando l’inventario sia stato eseguito come provvedimento assicurativo, il termine decorre per ogni erede dalla comunicazione officiale
 della chiusura dell’inventario.
 
+Codice civile svizzero
+
+210
+
+Art. 569
 3. Trasmissione
 della facoltà di
 rinuncia
 
 1 Morendo un erede prima di essersi dichiarato per l’accettazione o per
 
-Art. 569
 la rinuncia dell’eredità, la facoltà di rinunciare si trasmette ai suoi
 eredi.
 2 Il termine per rinunciare decorre dal giorno in cui essi eredi hanno
-
 saputo che la successione era devoluta al loro autore e non si compie
 prima che sia spirato il termine concesso a loro medesimi per rinunciare alla successione di quest’ultimo.
 3 Se per rinuncia degli eredi la successione è devoluta ad altri eredi che
@@ -11531,12 +11352,6 @@ petente.
 2 Dev’essere senza condizioni né riserve.
 3 L’autorità tiene un registro speciale per le dichiarazioni di rinuncia.
 
-162
-
-Codice civile svizzero
-
-210
-
 Art. 571
 II. Decadenza
 dal diritto di
@@ -11546,10 +11361,10 @@ rinunciare
 
 dizionatamente l’eredità.
 2 L’erede che prima dello spirare di detto termine si è ingerito negli
-
 affari della successione, o che ha compiuto atti non richiesti dalla semplice amministrazione e continuazione degli affari in corso, o che ha
 sottratto o dissimulato oggetti appartenenti all’eredità, non può più
 rinunciare alla stessa.
+
 Art. 572
 III. Rinuncia
 di un coerede
@@ -11559,21 +11374,25 @@ di un coerede
 ed uno fra più eredi rinunci all’eredità, la parte di questo è devoluta
 come se fosse premorto.
 2 Se esistono disposizioni a causa di morte, la parte a cui l’istituito
-
 rinuncia passa ai prossimi eredi legittimi del defunto, eccettochè una
 diversa intenzione non risulti dalla disposizione.
+
 Art. 573
 IV. Rinuncia di
 tutti i prossimi
 eredi
 1. In genere
 
-1 L’eredità a cui abbiano rinunciato tutti gli eredi legittimi del prossi-
-
-mo grado è liquidata dall’ufficio dei fallimenti.
+1 L’eredità a cui abbiano rinunciato tutti gli eredi legittimi del prossimo grado è liquidata dall’ufficio dei fallimenti.
 2 Fatta la liquidazione, quanto rimane dopo il pagamento dei debiti
-
 appartiene agli aventi diritto come se non avessero rinunciato.
+
+165
+
+210
+
+Codice civile svizzero
+
 Art. 574
 2. Facoltà
 del coniuge
@@ -11581,6 +11400,7 @@ superstite
 
 La rinuncia dei discendenti dev’essere notificata dall’autorità competente al coniuge superstite, il quale avrà un termine di un mese per
 accettare l’eredità.
+Art. 575
 
 3. Rinuncia a
 favore degli
@@ -11588,8 +11408,6 @@ eredi del grado
 susseguente
 
 1 Gli eredi possono rinunciare sotto riserva che prima di ordinare la
-
-Art. 575
 liquidazione vengano interpellati gli eredi del grado susseguente.
 2 In questo caso l’autorità notifica agli eredi susseguenti la rinuncia dei
 
@@ -11600,20 +11418,13 @@ V. Proroga del
 termine
 
 Per motivi gravi, l’autorità competente può prorogare il termine o concederne uno nuovo sia agli eredi legittimi che agli istituiti.
-
-163
-
-210
-
-Codice civile svizzero
-
 Art. 577
+
 VI. Rinuncia al
 legato
 
 La rinuncia al legato fatta dal legatario profitta al debitore di esso,
 eccettochè una diversa intenzione non risulti dalla disposizione.
-Art. 578
 
 VII. Diritti dei
 creditori
@@ -11621,30 +11432,34 @@ dell’erede
 
 1 Quando un erede oberato abbia rinunciato all’eredità al fine di sot-
 
+Art. 578
 trarla ai suoi creditori, questi, o la massa del fallimento, hanno il diritto
 di contestare la rinuncia entro sei mesi, ove i loro crediti non sieno loro
 garantiti.
 2 Se la contestazione è ammessa, la successione è liquidata d’officio.
-3 L’attivo eccedente serve in prima linea a soddisfare i creditori oppo-
-
-nenti e, pagati gli altri debiti, è devoluto agli eredi a favore dei quali è
+3 L’attivo eccedente serve in prima linea a soddisfare i creditori opponenti e, pagati gli altri debiti, è devoluto agli eredi a favore dei quali è
 stata fatta la rinuncia.
-Art. 579
-1 Se gli eredi di una persona insolvente rinunciano alla eredità, essi
-VIII.
-Responsabilità in
-sono tenuti verso i creditori in quanto abbiano ricevuto dal defunto, nei
-caso di rinuncia
 
+Art. 579
+VIII. Responsabilità in caso di
+rinuncia
+
+1 Se gli eredi di una persona insolvente rinunciano alla eredità, essi
+
+sono tenuti verso i creditori in quanto abbiano ricevuto dal defunto, nei
 cinque anni precedenti alla sua morte, dei beni che sarebbero soggetti a
 collazione nella divisione ereditaria.
-
 2 Sono esclusi da questa disposizione il consueto corredo nuziale e le
-
 spese di istruzione ed educazione.
 3 Gli eredi di buona fede rispondono solo nella misura dell’attuale loro
 
 arricchimento.
+
+166
+
+Codice civile svizzero
+
+210
 
 Capo terzo: Del beneficio d’inventario
 Art. 580
@@ -11671,12 +11486,6 @@ debiti dell’eredità, con l’indicazione della stima di ogni singolo oggetto.
 
 defunto è obbligato, sotto propria responsabilità, a fornirle all’autorità
 competente che ne lo richieda.
-164
-
-210
-
-Codice civile svizzero
-
 3 In ispecie gli eredi devono comunicare all’autorità i debiti del defun-
 
 to da loro conosciuti.
@@ -11698,14 +11507,10 @@ Art. 583
 III. Inscrizione
 d’officio
 
-1 I crediti ed i debiti risultanti dai registri pubblici o dalle carte del-
-
-l’eredità devono essere inventariati d’officio.
-2 L’iscrizione
-
-nell’inventario è comunicata ai rispettivi creditori e
-
+1 I crediti ed i debiti risultanti dai registri pubblici o dalle carte dell’eredità devono essere inventariati d’officio.
+2 L’iscrizione nell’inventario è comunicata ai rispettivi creditori e
 debitori.
+
 Art. 584
 IV. Chiusura
 
@@ -11715,35 +11520,38 @@ messo per almeno un mese a disposizione degli interessati.
 2 Le spese dell’inventario sono a carico dell’eredità e, dove questa non
 
 basti, degli eredi che lo hanno richiesto.
+167
+
+210
+
+Codice civile svizzero
+
 Art. 585
-1 Durante la procedura d’inventario non si possono fare che gli atti
 C. Situazione
 degli eredi
-della necessaria amministrazione.
 durante
 l’inventario
-2 Se l’autorità permette ad un erede di continuare un’azienda del
-I.
-Amministrazione defunto, i coeredi possono chiedere garanzia.
+I. Amministrazione
 
-Art. 586
+1 Durante la procedura d’inventario non si possono fare che gli atti
+della necessaria amministrazione.
+
 II. Esecuzione,
 cause in corso,
 prescrizione
 
 1 Durante la procedura d’inventario è sospesa ogni esecuzione per i
 
+2 Se
+
+l’autorità permette ad un erede di continuare un’azienda del
+defunto, i coeredi possono chiedere garanzia.
+Art. 586
 debiti del defunto.
-2 La prescrizione non decorre.
+
+2 ...461
 3 Le cause in corso sono sospese e non se ne possono proporre di
-
 nuove, riservati i casi d’urgenza.
-
-165
-
-210
-
-Codice civile svizzero
 
 Art. 587
 D. Effetti
@@ -11751,7 +11559,6 @@ I. Termine per
 deliberare
 
 1 Chiuso l’inventario, ogni erede è invitato a dichiarare entro il termine
-
 di un mese se accetti l’eredità.
 2 Quando sia giustificato dalle circostanze, l’autorità competente può
 
@@ -11779,6 +11586,18 @@ l’inventario
 3 L’erede risponde, tanto coi beni della successione quanto coi suoi
 
 propri, per tutti i debiti risultanti dall’inventario.
+
+461
+
+168
+
+Abrogato dal n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della
+prescrizione), con effetto dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+
+Codice civile svizzero
+
+210
+
 Art. 590
 2. Responsabilità 1 I
 oltre l’inventario
@@ -11795,22 +11614,14 @@ notificazione senza loro colpa, od il cui credito fosse stato omesso nell’inve
 
 sieno garantiti da pegno sopra beni ereditari.
 Art. 591
-E.
-Responsabilità
-per le
+E. Responsabilità per le
 fideiussioni
-
-166
 
 I debiti per fideiussioni del defunto sono inscritti separatamente nell’inventario, e l’erede ne è responsabile, anche se accetta la eredità,
 soltanto per l’ammontare corrispondente al riparto che loro verrebbe
 attribuito qualora l’eredità fosse liquidata in via di fallimento.
-
-Codice civile svizzero
-
-210
-
 Art. 592
+
 F. Devoluzione
 agli enti pubblici
 
@@ -11843,13 +11654,20 @@ testamento, salvo che sieno soddisfatti od ottengano delle garanzie.
 2 I legatari possono, nelle medesime circostanze, chiedere dei provve-
 
 dimenti assicurativi a tutela dei loro diritti.
+
+169
+
+210
+
+Codice civile svizzero
+
 Art. 595
-1 La liquidazione d’officio è fatta dall’autorità competente o da uno o
 B. Procedura
-I.
-più
-amministratori da essa incaricati.
-Amministrazione
+I. Amministrazione
+
+1 La liquidazione d’officio è fatta dall’autorità competente o da uno o
+
+più amministratori da essa incaricati.
 2 Essa comincia con la compilazione dell’inventario e la pubblicazione
 
 della grida.
@@ -11870,19 +11688,12 @@ diritti e le obbligazioni, e ne realizza i beni in quanto sia necessario.
 
 incanti, e non può farsi a trattative private senza il consenso di tutti gli
 eredi.
-167
-
-210
-
-Codice civile svizzero
-
 3 Gli eredi possono domandare che già durante la liquidazione sieno
-
 loro consegnati, del tutto o in parte, le cose o il danaro non indispensabili alla medesima.
+
 Art. 597
-III.
-Liquidazione in
-via di fallimento
+III. Liquidazione in via di
+fallimento
 
 La liquidazione delle eredità oberate è fatta dall’ufficio dei fallimenti a
 norma della legislazione sul fallimento.
@@ -11895,7 +11706,7 @@ A. Condizioni
 
 prevalente a quello del possessore sopra una successione, o sopra
 oggetti alla medesima appartenenti, può far valere il suo diritto mediante la petizione d’eredità.
-2 …439
+2 ...462
 
 Art. 599
 B. Effetti
@@ -11903,6 +11714,17 @@ B. Effetti
 1 Se l’azione è confermata, il possessore deve consegnare all’attore la
 
 successione o gli oggetti della medesima, secondo le norme del possesso.
+462
+
+170
+
+Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+Codice civile svizzero
+
+210
+
 2 Il convenuto nella petizione d’eredità non può opporre la prescri-
 
 zione acquisitiva di beni della successione.
@@ -11922,19 +11744,8 @@ Art. 601
 D. Azione del
 legatario
 
-439
-
-168
-
 L’azione del legatario si prescrive in dieci anni dal giorno della comunicazione della disposizione, o dal giorno dell’esigibilità del legato, o
 da quello in cui il legato diventò posteriormente esigibile.
-
-Abrogato dal n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-Codice civile svizzero
-
-210
 
 Titolo diciassettesimo: Della divisione dell’eredità
 Capo primo: Della comunione prima della divisione
@@ -11954,20 +11765,26 @@ dell’eredità fino alla divisione.
 sione e dispongono in comune dei diritti inerenti alla medesima, sotto
 riserva delle facoltà di rappresentanza o d’amministrazione particolarmente conferite per legge o per contratto.
 3 A richiesta di un coerede l’autorità competente può nominare alla
-
 comunione ereditaria un rappresentante fino alla divisione.
+
 Art. 603
-II.
-Responsabilità
-degli eredi
+II. Responsabilità degli eredi
 
-1 Gli eredi sono solidalmente responsabili per i debiti della succes-
+1 Gli eredi sono solidalmente responsabili per i debiti della successione.
+2 L’equa indennità dovuta ai figli o agli abiatici per prestazioni conferite alla comunione domestica del defunto è computata nei debiti
+della successione, sempreché non ne derivi l’insolvenza di questa.463
 
-sione.
-2 L’equa indennità dovuta ai figli o agli abiatici per prestazioni con-
+463
 
-ferite alla comunione domestica del defunto è computata nei debiti
-della successione, sempreché non ne derivi l’insolvenza di questa.440
+Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99;
+FF 1970 I 601, 1971 I 543).
+
+171
+
+210
+
+Codice civile svizzero
+
 Art. 604
 B. Azione
 di divisione
@@ -11980,28 +11797,15 @@ rimanere in comunione.
 
 divisione della sostanza o di singoli oggetti ove l’immediata sua esecuzione possa recare un pregiudizio considerevole al valore dell’eredità.
 3 I coeredi di un erede insolvente possono domandare subito dopo
-
 l’apertura della successione dei provvedimenti conservativi a salvaguardia dei loro diritti.
+
 Art. 605
 C. Divisione
 differita
 
-440
-
 1 Allorchè nella devoluzione dell’eredità debbano essere considerati i
-
 diritti di un infante concepito, la divisione deve essere differita fino
 alla nascita.
-
-Introdotto dal n. I 1 della LF del 6 ott. 1972, in vigore dal 15 feb. 1973 (RU 1973 99;
-FF 1970 I 601, 1971 I 543).
-
-169
-
-210
-
-Codice civile svizzero
-
 2 La madre conserva intanto i suoi diritti di godimento sui beni della
 
 comunione ereditaria, in quanto ciò sia richiesto per il suo mantenimento.
@@ -12017,7 +11821,9 @@ Capo secondo: Del modo della divisione
 Art. 607
 A. In genere
 
-1 Gli eredi legittimi fra loro, od in concorso con gli eredi istituiti, dividono secondo le medesime norme.
+1 Gli eredi legittimi fra loro, od in concorso con gli eredi istituiti, divi-
+
+dono secondo le medesime norme.
 2 Salvo disposizione contraria, possono liberamente accordarsi circa il
 
 modo della divisione.
@@ -12031,9 +11837,16 @@ divisione
 I. Disposizioni
 del defunto
 
+172
+
 1 Chi lascia l’eredità può, mediante disposizione a causa di morte, pre-
 
 scrivere determinate norme di divisione o di formazione dei lotti.
+
+Codice civile svizzero
+
+210
+
 2 Tali prescrizioni sono vincolanti per gli eredi, sotto riserva del con-
 
 guaglio per il caso di una disparità delle quote che non fosse nell’intenzione del disponente.
@@ -12052,13 +11865,6 @@ stesso.
 2 È riservato al diritto cantonale di prescrivere anche per altri casi l’in-
 
 tervento dell’autorità nella divisione.
-
-170
-
-Codice civile svizzero
-
-210
-
 Art. 610
 1 Ove non debbano essere applicate altre disposizioni, tutti gli eredi
 C. Esecuzione
@@ -12071,8 +11877,8 @@ fra gli eredi
 defunto che debba essere considerato per l’eguale e giusta divisione
 della eredità.
 3 Ogni erede può chiedere che i debiti dell’eredità sieno soddisfatti o
-
 garantiti prima della divisione.
+
 Art. 611
 II. Formazione
 dei lotti
@@ -12097,22 +11903,26 @@ e vendita
 
 oggetti, che divisi perderebbero considerevolmente di valore,
 devono essere attribuiti per intiero ad uno degli eredi.
-
 2 Gli oggetti sulla cui divisione od attribuzione gli eredi non cadono
-
 d’accordo devono essere venduti per dividerne il prezzo.
+
+173
+
+210
+
+Codice civile svizzero
+
 3 Ciascun erede può chiedere che la vendita abbia luogo agli incanti,
 
 nel qual caso, in difetto di accordo, l’autorità decide se l’incanto debba
 essere pubblico o tra i soli eredi.
-Art. 612a441
+Art. 612a464
 IV. Attribuzione 1 Se la casa o l’appartamento, in cui vivevano i coniugi, o suppellettili
 dell’abitazione e
 delle suppellettili domestiche rientrano nell’eredità, il coniuge superstite può chiedere
 domestiche al
 che gliene sia attribuita la proprietà imputandoli sulla sua quota.
-coniuge
-superstite
+coniuge superstite
 2 Ove le circostanze lo giustifichino, invece della proprietà può esser-
 
 gli attribuito, ad istanza sua o degli altri eredi legittimi del defunto,
@@ -12121,18 +11931,7 @@ l’usufrutto o un diritto d’abitazione.
 
 un discendente ha bisogno per continuare la professione od impresa
 esercitatavi dal defunto; sono salve le disposizioni del diritto successorio rurale.
-441
-
-Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
-art. l; FF 1979 II 1119).
-
-171
-
-210
-
-Codice civile svizzero
-
-4 Il presente articolo si applica per analogia ai partner registrati.442
+4 Il presente articolo si applica per analogia ai partner registrati.465
 
 Art. 613
 D. Oggetti
@@ -12152,7 +11951,7 @@ sono essere alienati senza l’accordo di tutti gli eredi.
 come le dette cose debbano essere alienate od attribuite, con o senza
 imputazione, tenuto calcolo dell’uso locale, e in difetto di questo, delle
 condizioni personali degli eredi.
-Art. 613a443
+Art. 613a466
 I.bis Pertinenze
 agricole
 
@@ -12166,58 +11965,55 @@ II. Crediti del
 defunto verso
 gli eredi
 
+464
+
 I crediti del defunto verso uno degli eredi sono imputati nella sua
 quota.
-Art. 615
 
+Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
+art. l; FF 1979 II 1119).
+465 Introdotto dal n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+466 Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore
+dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+
+174
+
+Codice civile svizzero
+
+210
+
+Art. 615
 III. Oggetti
 gravati di pegno
 
 Se ad un erede è attribuito un bene ereditario gravato di pegno per
 debiti del defunto, gli è pure accollato il debito relativo.
-Art. 616444
-Art. 617445
+Art. 616467
+Art. 617468
 
 IV. Fondi
 1. Ripresa
 a. Valore
 d’imputazione
 
-442
-
 I fondi sono imputati agli eredi per il valore venale che hanno al momento della divisione.
-
-Introdotto dal n. 8 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-443 Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore
-dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-444 Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto
-dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-445 Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale,
-in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-
-172
-
-Codice civile svizzero
-
-210
-
 Art. 618
+
 b. Procedura
 di stima
 
 1 Quando gli eredi non siano d’accordo circa il valore di attribuzione,
+questo viene stimato da periti scelti dall’autorità.469
+2 ...470
 
-questo viene stimato da periti scelti dall’autorità.446
-2 …447
-
-Art. 619448
+Art. 619471
 V. Aziende e
 fondi agricoli
 
 La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla
-legge federale del 4 ottobre 1991449 sul diritto fondiario rurale.
-Art. 620 a 625450
+legge federale del 4 ottobre 1991472 sul diritto fondiario rurale.
+Art. 620 a 625473
 
 Capo terzo: Della collazione
 Art. 626
@@ -12230,6 +12026,34 @@ che il defunto ha loro dato per atto tra vivi in acconto della loro quota.
 2 È soggetto a collazione, salvo espressa disposizione contraria del
 
 defunto, tutto ciò che il medesimo ha dato ai suoi discendenti per
+467
+468
+469
+470
+471
+472
+473
+
+Abrogato dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto
+dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale,
+in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99;
+FF 1970 I 601, 1971 I 543).
+Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale,
+in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+RS 211.412.11
+Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto
+dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+
+175
+
+210
+
+Codice civile svizzero
+
 causa di nozze, corredo, cessione di beni, condono di debiti o simili
 liberalità.
 Art. 627
@@ -12250,49 +12074,24 @@ C. Modalità
 I. Conferimento
 od imputazione
 
-446
-447
-448
-449
-450
-
 1 Gli eredi hanno la scelta di conferire in natura la cosa ricevuta o
 
 d’imputarne il valore, ancorché le liberalità eccedano l’importo della
 loro quota.
-
-Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99;
-FF 1970 I 601, 1971 I 543).
-Nuovo testo giusta l’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale,
-in vigore dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-RS 211.412.11
-Abrogati dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, con effetto
-dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-
-173
-
-210
-
-Codice civile svizzero
-
 2 Sono riservate le contrarie disposizioni del defunto nonché le ragioni
-
 dei coeredi per la riduzione delle liberalità.
+
 Art. 629
 II. Liberalità
 eccedenti la
 quota ereditaria
 
-1 Se le liberalità eccedono l’importo di una quota ereditaria, ma è pro-
-
-vato che con ciò il disponente ha voluto favorire l’erede di cui si tratta,
+1 Se le liberalità eccedono l’importo di una quota ereditaria, ma è provato che con ciò il disponente ha voluto favorire l’erede di cui si tratta,
 l’eccedenza non è soggetta a collazione, riservata ai coeredi l’azione di
 riduzione.
 2 Questo favore è presunto per i corredi donati nella consueta misura ai
-
 discendenti per causa di nozze.
+
 Art. 630
 III. Computo
 della collazione
@@ -12311,14 +12110,21 @@ educazione
 
 l’istruzione e l’educazione dei singoli figli non sono soggette a collazione, se non in quanto eccedano la misura consueta.
 2 Ai figli in tenera età o colpiti da infermità deve essere concesso nella
-
 divisione un equo prelevamento.
+
 Art. 632
 E. Regali di
 occasione
 
+176
+
 I consueti regali d’occasione non devono essere conferiti.
-Art. 633451
+
+Codice civile svizzero
+
+210
+
+Art. 633474
 
 Capo quarto: Della Chiusura e degli effetti della divisione
 Art. 634
@@ -12327,21 +12133,8 @@ della divisione
 I. Contratto
 di divisione
 
-1 La divisione produce i suoi effetti tra gli eredi dal momento della for-
-
-mazione ed accettazione dei lotti o della firma del contratto di divisione.
+1 La divisione produce i suoi effetti tra gli eredi dal momento della formazione ed accettazione dei lotti o della firma del contratto di divisione.
 2 Il contratto di divisione richiede per la sua validità la forma scritta.
-
-451
-
-174
-
-Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99;
-FF 1970 I 601, 1971 I 543).
-
-Codice civile svizzero
-
-210
 
 Art. 635
 II. Convenzioni
@@ -12349,28 +12142,24 @@ circa eredità
 devolute
 
 1 I contratti di cessione delle ragioni ereditarie fra coeredi richiedono
-
-per la loro validità la forma scritta.452
+per la loro validità la forma scritta.475
 2 Se tali contratti sono stipulati da uno degli eredi con un terzo, essi
-
 non danno a questo il diritto d’intervenire nella divisione, ma solo di
 pretendere la parte che nella divisione sarà attribuita al cedente.
+
 Art. 636
 III. Convenzioni
 circa eredità non
 devolute
 
 1 Sono nulle e di nessun effetto le convenzioni stipulate a riguardo di
-
 una successione non ancora aperta dai coeredi fra loro o da alcuno
 d’essi con un terzo, senza l’intervento ed il consenso di quegli della
 cui eredità si tratta.
 2 Le prestazioni date per tali contratti sono soggette a restituzione.
 
 Art. 637
-B.
-Responsabilità
-fra coeredi
+B. Responsabilità fra coeredi
 I. Garanzia delle
 quote
 
@@ -12382,43 +12171,39 @@ per i beni della divisione come il venditore e il compratore.
 nella divisione, ed in caso d’insolvenza del debitore rispondono reciprocamente come fideiussori semplici per l’importo del valore attribuito, eccettoché trattisi di cartevalori che hanno un prezzo di borsa o
 di mercato.
 3 L’azione di garanzia si prescrive in un anno dalla chiusura della
-
 divisione o dalla scadenza dei crediti verificatasi più tardi.
+
+474
+
+Abrogato dal n. I 1 della LF del 6 ott. 1972, con effetto dal 15 feb. 1973 (RU 1973 99;
+FF 1970 I 601, 1971 I 543).
+475 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
+(RU 1986 122 153 art. l; FF 1979 II 1119).
+
+177
+
+210
+
+Codice civile svizzero
+
 Art. 638
 II. Contestazione
 della divisione
 
 L’azione di rescissione del contratto di divisione è soggetta alle norme
 dell’azione di nullità dei contratti in genere.
+Art. 639
 
-C.
-Responsabilità
-verso i terzi
+C. Responsabilità verso i terzi
 I. Solidarietà
 
-1 Gli
-
-Art. 639
-eredi rispondono solidalmente per i debiti della successione
+1 Gli eredi rispondono solidalmente per i debiti della successione
 anche dopo la divisione e con tutti i loro beni, salvo che i creditori
 abbiano espressamente o tacitamente consentito alla divisione od
 all’assunzione dei debiti.
-
 2 La responsabilità solidale si prescrive in cinque anni dalla divisione o
 
 dalla esigibilità del credito verificatasi più tardi.
-
-452
-
-Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
-(RU 1986 122 153 art. l; FF 1979 II 1119).
-
-175
-
-210
-
-Codice civile svizzero
-
 Art. 640
 II. Regresso
 fra coeredi
@@ -12428,10 +12213,8 @@ fra coeredi
 nella divisione, o che per un debito avesse pagato più di quanto si era
 assunto, ha diritto di regresso verso gli altri coeredi.
 2 L’azione di regresso si propone anzitutto contro l’erede che aveva
-
 assunto il debito.
 3 Salvo contraria disposizione, gli eredi devono del resto contribuire al
-
 pagamento dei debiti in proporzione delle loro quote.
 
 Libro quarto: Dei diritti reali
@@ -12440,7 +12223,7 @@ Titolo diciottesimo: Disposizioni generali
 Art. 641
 A. Caratteri
 della proprietà
-I.453 In generale
+I.476 In generale
 
 1 Il proprietario di una cosa ne può disporre liberamente entro i limiti
 
@@ -12448,46 +12231,43 @@ dell’ordine giuridico.
 2 Egli può rivendicarla contro chiunque la ritenga senza diritto e re-
 
 spingere qualsiasi indebita ingerenza.
-Art. 641a454
+Art. 641a477
 II. Animali
 
 1 Gli animali non sono cose.
 2 Salvo disciplinamenti particolari, le prescrizioni applicabili alle cose
-
 sono parimenti valide per gli animali.
-Art. 642
-B. Estensione
-della proprietà
-I. Parti
-costitutive
 
-1 Chi è proprietario di una cosa lo è di tutte le sue parti costitutive.
-
-II. Frutti naturali
-
-1 Chi è proprietario di una cosa lo è anche dei suoi frutti naturali.
-
-2 È parte costitutiva di una cosa tutto ciò che secondo il concetto
-
-usuale del luogo s’immedesima con essa e non ne può essere separato
-senza distruggerla, deteriorarla od alterarla.
-Art. 643
-2 I frutti naturali di una cosa sono i prodotti periodici ed i redditi che se
-
-ne ritraggono, conformemente alla sua destinazione, secondo il concetto comune.
-453
+476
 
 Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
 in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-454 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
+477 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
 dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
 
-176
+178
 
 Codice civile svizzero
 
 210
 
+Art. 642
+B. Estensione
+della proprietà
+I. Parti costitutive
+
+1 Chi è proprietario di una cosa lo è di tutte le sue parti costitutive.
+2 È parte costitutiva di una cosa tutto ciò che secondo il concetto
+usuale del luogo s’immedesima con essa e non ne può essere separato
+senza distruggerla, deteriorarla od alterarla.
+
+Art. 643
+II. Frutti naturali
+
+1 Chi è proprietario di una cosa lo è anche dei suoi frutti naturali.
+2 I frutti naturali di una cosa sono i prodotti periodici ed i redditi che se
+
+ne ritraggono, conformemente alla sua destinazione, secondo il concetto comune.
 3 Prima della loro separazione i frutti naturali sono considerati come
 
 parti costitutive della cosa.
@@ -12530,32 +12310,27 @@ eguali.
 
 proprietario; essa parte può essere da lui alienata o costituita in pegno
 o pignorata dai suoi creditori.
-Art. 647455
+
+179
+
+210
+
+Codice civile svizzero
+
+Art. 647478
 2. Regolamento
 per l’uso e l’amministrazione
 
 1 I comproprietari possono convenire un regolamento per l’uso e l’am-
 
 ministrazione derogante alle disposizioni legali e prevedervi la facoltà
-di modificarlo a maggioranza di tutti i comproprietari.456
-1bis La modifica delle disposizioni del regolamento concernenti l’attribuzione di diritti d’uso preclusivi richiede inoltre il consenso dei comproprietari direttamente interessati.457
+di modificarlo a maggioranza di tutti i comproprietari.479
+1bis La modifica delle disposizioni del regolamento concernenti l’attri-
 
-455
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
-(RU 1964 1009; FF 1962 1809).
-456 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-177
-
-210
-
-Codice civile svizzero
-
+buzione di diritti d’uso preclusivi richiede inoltre il consenso dei comproprietari direttamente interessati.480
 2 Il regolamento non può escludere né restringere la facoltà di ogni
-
 comproprietario:
+
 1.
 
 di chiedere e, se occorre, di far ordinare dal giudice l’esecuzione degli atti d’amministrazione necessari a conservare il valore della cosa e a mantenerla idonea all’uso;
@@ -12565,7 +12340,7 @@ di chiedere e, se occorre, di far ordinare dal giudice l’esecuzione degli atti
 d’attuare, a spese di tutti i comproprietari, le misure urgenti,
 necessarie a preservare la cosa da un danno imminente o maggiore.
 
-Art. 647a458
+Art. 647a481
 3. Atti
 dell’ordinaria
 amministrazione
@@ -12580,10 +12355,18 @@ tutti i comproprietari.
 
 altrimenti a maggioranza di tutti i comproprietari, salvo le disposizioni
 della legge concernenti le misure necessarie e urgenti.
-Art. 647b459
+Art. 647b482
 4. Atti di
 amministrazione
 più importanti
+
+478
+479
+480
+481
+482
+
+180
 
 1 Gli atti di amministrazione più importanti, in particolare i cambia-
 
@@ -12591,43 +12374,40 @@ menti di cultura o d’utilizzazione, la stipulazione o lo scioglimento di
 contratti di locazione, la partecipazione al miglioramento del suolo e la
 nomina d’un amministratore con facoltà eccedenti l’ordinaria amministrazione sono decisi a una maggioranza di tutti i comproprietari che
 rappresenti in pari tempo la maggior parte della cosa.
-2 Sono
 
-riservate le disposizioni concernenti i lavori di costruzione
+Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
+(RU 1964 1009; FF 1962 1809).
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+FF 1962 1809).
+Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+FF 1962 1809).
+
+Codice civile svizzero
+
+210
+
+2 Sono riservate le disposizioni concernenti i lavori di costruzione
 necessari.
-Art. 647c460
 
+Art. 647c483
 5. Lavori di
 costruzione
 a. Necessari
-
-457
 
 I lavori di manutenzione, di riparazione e di rinnovazione necessari a
 conservare il valore della cosa e a mantenerla idonea all’uso sono
 decisi a maggioranza di tutti i comproprietari, sempreché non siano atti
 d’ordinaria amministrazione che ognuno di essi può fare.
 
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-458 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
-FF 1962 1809).
-459 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
-FF 1962 1809).
-460 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
-FF 1962 1809).
-
-178
-
-Codice civile svizzero
-
-210
-
-Art. 647d461
 b. Utili
 
 1 I lavori di rinnovamento e di trasformazione diretti ad aumentare il
 
+Art. 647d484
 valore della cosa oppure a migliorare il rendimento o l’idoneità all’uso
 sono deliberati a una maggioranza di tutti i comproprietari che rappresenti in pari tempo la maggior parte della cosa.
 2 Per le modificazioni che rendano notevolmente e durevolmente più
@@ -12637,7 +12417,7 @@ stesso.
 3 Le modificazioni implicanti una spesa che non si possa ragionevol-
 
 mente imporre a un comproprietario, segnatamente perché sproporzionata al valore della sua quota, possono essere fatte senza il suo consenso, purché la sua parte di spesa che superi la somma a lui imponibile, sia assunta dagli altri comproprietari.
-Art. 647e462
+Art. 647e485
 c. Diretti
 all’abbellimento
 e alla comodità
@@ -12647,12 +12427,27 @@ e alla comodità
 migliorarne l’aspetto o a renderne più comodo l’uso, possono essere
 fatti soltanto con il consenso di tutti i comproprietari.
 2 Questi lavori possono, a una maggioranza di tutti i comproprietari
-
 che rappresenti in pari tempo la maggior parte della cosa, essere decisi
 anche contro la volontà d’un comproprietario che non ne risulti durevolmente impedito nel diritto d’uso e di godimento, qualora gli altri
 comproprietari gli risarciscano il pregiudizio temporaneo e assumano
 la sua parte di spesa.
-Art. 648463
+
+483
+
+Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+FF 1962 1809).
+484 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+FF 1962 1809).
+485 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+FF 1962 1809).
+
+181
+
+210
+
+Codice civile svizzero
+
+Art. 648486
 6. Disposizione
 
 1 Ogni comproprietario è autorizzato a rappresentare la cosa, ad usarne
@@ -12665,23 +12460,7 @@ questi abbiano unanimemente stabilito un’altra norma.
 3 I comproprietari non possono gravare la cosa di diritti di pegno o di
 
 oneri fondiari, qualora ne siano già gravate singole quote.
-
-461
-
-Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
-FF 1962 1809).
-462 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
-FF 1962 1809).
-463 Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
-(RU 1964 1009; FF 1962 1809).
-
-179
-
-210
-
-Codice civile svizzero
-
-Art. 649464
+Art. 649487
 7. Contribuzione
 alle spese ed
 oneri
@@ -12691,28 +12470,36 @@ oneri
 dalla comproprietà, o che incombono alla cosa comune, sono sopportati dai comproprietari in proporzione delle loro quote, salvo patto
 contrario.
 2 Il comproprietario che ha sopportato più della sua parte di tali spese
-
 può chiederne compenso agli altri nella stessa proporzione.
-Art. 649a465
+
+Art. 649a488
 8. Vincolatività
 di norme e
 decisioni e
 menzione
 nel registro
-fondiario466
+fondiario489
 
 1 Il regolamento per l’uso e l’amministrazione convenuto dai compro-
 
 prietari, le misure amministrative da essi decise, le sentenze e gli
 ordini del giudice sono vincolanti anche per il successore d’un comproprietario e per l’acquirente d’un diritto reale su una quota di comproprietà.
 2 Se concernono quote di comproprietà d’un fondo, possono essere
+menzionati nel registro fondiario.490
 
-menzionati nel registro fondiario.467
-Art. 649b468
+Art. 649b491
 9. Esclusione
 dalla comunione
-a.
-Comproprietari
+a. Comproprietari
+
+486
+487
+488
+489
+490
+491
+
+182
 
 1 Il comproprietario può essere escluso per sentenza del giudice dalla
 
@@ -12720,24 +12507,9 @@ comunione, se il contegno suo ovvero delle persone cui ha ceduto
 l’uso della cosa o delle quali è responsabile, violi così gravemente gli
 obblighi verso tutti gli altri comproprietari o taluni di essi, da non
 potersi ragionevolmente pretendere che continuino la comunione.
-2 Se i comproprietari sono soltanto due, l’azione spetta a ciascuno di
 
-essi; negli altri casi e salvo convenzione contraria, è necessaria l’autorizzazione della maggioranza di tutti i comproprietari meno il convenuto.
-3 Il giudice che pronuncia l’esclusione condanna il convenuto ad alie-
-
-nare la sua quota di comproprietà e, per il caso in cui l’alienazione non
-sia attuata nel termine fissato, ordina che la quota sia venduta agli
-incanti pubblici secondo le disposizioni sulla realizzazione forzata
-degli immobili, eccetto quelle concernenti lo scioglimento della comproprietà.
-
-464
-465
-466
-467
-468
-
-180
-
+Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
+(RU 1964 1009; FF 1962 1809).
 Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
 (RU 1964 1009; FF 1962 1809).
 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
@@ -12753,14 +12525,22 @@ Codice civile svizzero
 
 210
 
-Art. 649c469
+2 Se i comproprietari sono soltanto due, l’azione spetta a ciascuno di
+
+essi; negli altri casi e salvo convenzione contraria, è necessaria l’autorizzazione della maggioranza di tutti i comproprietari meno il convenuto.
+3 Il giudice che pronuncia l’esclusione condanna il convenuto ad alie-
+
+nare la sua quota di comproprietà e, per il caso in cui l’alienazione non
+sia attuata nel termine fissato, ordina che la quota sia venduta agli
+incanti pubblici secondo le disposizioni sulla realizzazione forzata
+degli immobili, eccetto quelle concernenti lo scioglimento della comproprietà.
+Art. 649c492
 b. Titolari di
 altri diritti
 
 Le disposizioni concernenti l’esclusione d’un comproprietario si applicano per analogia all’usufruttuario della quota di comproprietà e al
 titolare di altri diritti di godimento reali oppure personali annotati nel
 registro fondiario.
-Art. 650470
 
 10. Scioglimento
 a. Azione di
@@ -12768,12 +12548,13 @@ divisione
 
 1 Ogni comproprietario ha il diritto di chiedere la cessazione della
 
+Art. 650493
 comproprietà, a meno che ciò non sia escluso dal negozio giuridico,
 dalla suddivisione in proprietà per piani o dal fine a cui la cosa è
 durevolmente destinata.
 2 La divisione può essere differita fino a 50 anni mediante conven-
 
-zione; se concerne un fondo, la convenzione richiede per la sua validità l’atto pubblico e può essere annotata nel registro fondiario.471
+zione; se concerne un fondo, la convenzione richiede per la sua validità l’atto pubblico e può essere annotata nel registro fondiario.494
 3 Lo scioglimento non può essere chiesto intempestivamente.
 
 Art. 651
@@ -12789,36 +12570,33 @@ mediante cessione della cosa ad uno o più dei comproprietari compensando gli al
 sione, il giudice ordina la divisione della cosa in natura, ed ove questa
 non si possa fare senza notevole diminuzione del valore, ne ordina la
 licitazione fra i comproprietari od ai pubblici incanti.
-3 Trattandosi di divisione in natura la differenza dei lotti può essere
 
-conguagliata in denaro.
-Art. 651a472
-c. Animali
-domestici
-
-1 Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo,
-
-in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla
-parte in grado di garantire loro la sistemazione migliore dal profilo
-della protezione degli animali.
-
-469
+492
 
 Introdotto dal n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
 FF 1962 1809).
-470 Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
+493 Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
 (RU 1964 1009; FF 1962 1809).
-471 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+494 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-472 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
-dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
 
-181
+183
 
 210
 
 Codice civile svizzero
 
+3 Trattandosi di divisione in natura la differenza dei lotti può essere
+conguagliata in denaro.
+
+Art. 651a495
+c. Animali
+domestici
+
+1 Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo,
+in caso di litigio il tribunale ne attribuisce la proprietà esclusiva alla
+parte in grado di garantire loro la sistemazione migliore dal profilo
+della protezione degli animali.
 2 Il giudice può obbligare la parte a cui è attribuito l’animale a versare
 
 un adeguato indennizzo alla controparte; egli ne determina liberamente
@@ -12842,7 +12620,6 @@ ciascuna si estende a tutta la cosa.
 Art. 653
 condo le norme stabilite dalla legge o dal contratto per la relativa specie di comunione.
 2 In difetto di altre disposizioni l’esercizio della proprietà e il diritto di
-
 disporre della cosa richiedono l’unanime decisione dei proprietari.
 3 Durante
 
@@ -12858,33 +12635,33 @@ della comunione.
 2 Salvo disposizione contraria, la divisione si fa secondo le norme
 
 della comproprietà.
-Art. 654a473
-III. Proprietà
-collettiva
-di aziende e
-fondi agricoli
 
-473
+495
 
-Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è
-inoltre retta dalla legge federale del 4 ottobre 1991474 sul diritto fondiario rurale.
+184
 
-Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore
-dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-474 RS 211.412.11
-
-182
+Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
+dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
 
 210
 
 Codice civile svizzero
 
+Art. 654a496
+III. Proprietà
+collettiva
+di aziende e
+fondi agricoli
+
+Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è
+inoltre retta dalla legge federale del 4 ottobre 1991497 sul diritto fondiario rurale.
+
 Titolo diciannovesimo: Della proprietà fondiaria
 Capo primo:
 Oggetto, acquisto e perdita della proprietà fondiaria
-Art. 655475
+Art. 655498
 A. Oggetto
-I. Fondi476
+I. Fondi499
 
 1 La proprietà fondiaria ha per oggetto i fondi.
 2 Sono fondi nel senso di questa legge:
@@ -12914,11 +12691,18 @@ non è costituita né a favore di un fondo dominante né esclusivamente a favore
 
 2.
 
-è costituita per almeno 30 anni o per un tempo indeterminato.477
+è costituita per almeno 30 anni o per un tempo indeterminato.500
 
-Art. 655a478
+Art. 655a501
 II. Proprietà
 dipendente
+
+496
+497
+498
+499
+500
+501
 
 1 Un fondo può essere connesso a un altro fondo in modo che il pro-
 
@@ -12926,56 +12710,51 @@ prietario del fondo principale sia anche proprietario del fondo ad esso
 connesso. Quest’ultimo segue la sorte del fondo principale e non può
 essere alienato, costituito in pegno o gravato di un altro diritto reale
 separatamente.
-2 Se i fondi sono connessi per un fine durevole, il diritto di prelazione
 
+Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore
+dal 1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+RS 211.412.11
+Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
+(RU 1964 1009; FF 1962 1809).
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+185
+
+210
+
+Codice civile svizzero
+
+2 Se i fondi sono connessi per un fine durevole, il diritto di prelazione
 legale dei comproprietari e il diritto di chiedere lo scioglimento della
 comproprietà non possono essere fatti valere.
+
 Art. 656
 B. Acquisto
 della proprietà
 fondiaria
 I. Iscrizione
 
-1 Per l’acquisto della proprietà fondiaria occorre l’iscrizione nel regi-
-
-stro fondiario.
-
-475
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
-(RU 1964 1009; FF 1962 1809).
-476 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-477 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-478 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-183
-
-210
-
-Codice civile svizzero
-
-2 Nei casi di occupazione, successione, espropriazione, esecuzione for-
-
-zata o sentenza, l’acquirente diventa proprietario già prima dell’iscrizione, ma può disporre del fondo nel registro fondiario solo dopo che
+1 Per l’acquisto della proprietà fondiaria occorre l’iscrizione nel registro fondiario.
+2 Nei casi di occupazione, successione, espropriazione, esecuzione forzata o sentenza, l’acquirente diventa proprietario già prima dell’iscrizione, ma può disporre del fondo nel registro fondiario solo dopo che
 l’iscrizione fu eseguita.
+
 Art. 657
 II. Modi
 d’acquisto
 1. Trasmissione
 
 1 Il contratto traslativo della proprietà richiede per la sua validità l’atto
-
 pubblico.
-2 Le
-
-disposizioni a causa di morte e le convenzioni matrimoniali
+2 Le disposizioni a causa di morte e le convenzioni matrimoniali
 devono essere fatte nelle forme prescritte dal diritto successorio e
 matrimoniale.
-Art. 658
 
+Art. 658
 2. Occupazione
 
 1 L’acquisto per occupazione di un fondo intavolato nel registro fon-
@@ -12983,8 +12762,8 @@ Art. 658
 diario può solo avvenire allorquando risulti dal registro stesso che è
 cosa senza padrone.
 2 L’occupazione di un terreno non intavolato nel registro soggiace alle
-
 disposizioni circa le cose senza padrone.
+
 Art. 659
 3. Formazione
 di nuovi terreni
@@ -13000,19 +12779,15 @@ sua proprietà, le può riprendere entro un congruo termine.
 Art. 660
 4. Spostamenti
 di terreno
-a. In genere479
+a. In genere502
+
+502
+
+186
 
 1 Gli spostamenti di terreno dall’uno all’altro fondo non producono
 
 alcuna modificazione dei confini.
-2 Le porzioni di terreno ed altri materiali che per tali spostamenti pas-
-
-sano dall’uno all’altro fondo sono soggetti alle disposizioni sulle cose
-trasportate e sull’unione di cose.
-
-479
-
-184
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1993 1404; FF 1988 III 821).
@@ -13021,23 +12796,27 @@ Codice civile svizzero
 
 210
 
-Art. 660a480
+2 Le porzioni di terreno ed altri materiali che per tali spostamenti pas-
+
+sano dall’uno all’altro fondo sono soggetti alle disposizioni sulle cose
+trasportate e sull’unione di cose.
+Art. 660a503
 b. Permanenti
 
-1 Il principio secondo il quale gli spostamenti di terreno non producono alcuna modificazione dei confini non si applica ai territori interessati da spostamenti di terreno permanenti designati tali dai Cantoni.
-2 Nella designazione dei territori dev’essere presa in considerazione la
+1 Il principio secondo il quale gli spostamenti di terreno non produ-
 
+cono alcuna modificazione dei confini non si applica ai territori interessati da spostamenti di terreno permanenti designati tali dai Cantoni.
+2 Nella designazione dei territori dev’essere presa in considerazione la
 natura dei fondi interessati.
 3 L’appartenenza di un fondo a un tale territorio dev’essere comunicata
 
 in maniera adeguata agli interessati e menzionata nel registro fondiario.
-Art. 660b481
+Art. 660b504
 c. Nuova
 determinazione
 del confine
 
 1 Se in seguito a uno spostamento di terreno un confine non è più
-
 appropriato, ogni proprietario fondiario interessato può esigere che
 esso sia fissato di nuovo.
 2 Il plusvalore o il minor valore deve essere compensato.
@@ -13069,26 +12848,27 @@ era morto o dichiarato scomparso.
 
 dice, previa pubblicazione di una grida, ed è concessa solo se non vi fu
 opposizione nel termine indicato o se l’opposizione fu respinta.
-Art. 663
-c. Termini
 
-Per il computo dei termini, per l’interruzione e la sospensione della
-prescrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
-
-480
+503
 
 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
 FF 1988 III 821).
-481 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
+504 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
 FF 1988 III 821).
 
-185
+187
 
 210
 
 Codice civile svizzero
 
+Art. 663
+c. Termini
+
+Per il computo dei termini, per l’interruzione e la sospensione della
+prescrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
 Art. 664
+
 6. Cose senza
 padrone e cose
 di dominio
@@ -13110,18 +12890,17 @@ Art. 665
 III. Diritto
 all’iscrizione
 
-1 Il titolo d’acquisto conferisce all’acquirente una azione personale
+1 Il titolo d’acquisto conferisce all’acquirente
 
+una azione personale
 contro l’alienante per far eseguire la iscrizione nel registro fondiario e,
 in caso di rifiuto dell’alienante, il diritto di farsi giudizialmente riconoscere la proprietà.
-2 Nei casi di occupazione, successione, espropriazione, esecuzione for-
-
-zata e sentenza del giudice, l’acquirente può ottenere direttamente la
+2 Nei casi di occupazione, successione, espropriazione, esecuzione forzata e sentenza del giudice, l’acquirente può ottenere direttamente la
 iscrizione.
 3 Le modificazioni della proprietà fondiaria derivanti per legge dalla
 
 comunione dei beni o dal suo scioglimento sono iscritte nel registro
-fondiario su notificazione di un coniuge.482
+fondiario su notificazione di un coniuge.505
 Art. 666
 C. Perdita
 
@@ -13131,34 +12910,33 @@ o con la perdita totale del fondo.
 2 Riguardo all’espropriazione, il momento del trapasso della proprietà
 
 è determinato dalle rispettive leggi federali e cantonali.
-Art. 666a483
+Art. 666a506
 D. Misure
 giudiziarie
 I. Proprietario
 irreperibile
+505
 
 1 Se la persona iscritta nel registro fondiario quale proprietario non è
-
 identificabile o se il suo domicilio o il nome o il domicilio di uno o più
+
+Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
+(RU 1986 122 153 art. 1; FF 1979 II 1119).
+506 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+188
+
+210
+
+Codice civile svizzero
+
 dei suoi eredi è sconosciuto, il giudice può, su richiesta, ordinare le
 misure necessarie.
 2 Il giudice può in particolare nominare un rappresentante. Su richie-
 
 sta, stabilisce l’estensione del potere di rappresentanza. Se il giudice
 non dispone altrimenti, il rappresentante si limita a interventi conservativi.
-482
-
-Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
-(RU 1986 122 153 art. 1; FF 1979 II 1119).
-483 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-186
-
-210
-
-Codice civile svizzero
-
 3 Le misure possono essere chieste:
 
 1.
@@ -13173,7 +12951,7 @@ fondo.
 4 Le misure non comportano interruzione del termine di prescrizione
 
 acquisitiva straordinaria.
-Art. 666b484
+Art. 666b507
 II. Soggetti
 giuridici privi
 degli organi
@@ -13195,8 +12973,8 @@ inferiormente nella terra fin dove esiste per il proprietario un interesse
 ad esercitarla.
 
 2 Essa comprende, salvo le restrizioni legali, tutto ciò che è piantato o
-
 costrutto sul terreno ed anche le sorgenti.
+
 Art. 668
 II. Confini
 1. Modo di
@@ -13210,7 +12988,20 @@ fondo.
 confini della mappa.
 3 La presunzione non si applica ai territori con spostamenti di terreno
 
-permanenti designati tali dai Cantoni.485
+permanenti designati tali dai Cantoni.508
+507
+
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+508 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
+FF 1988 III 821).
+
+189
+
+210
+
+Codice civile svizzero
+
 Art. 669
 2. Obbligo di
 porre i termini
@@ -13218,21 +13009,8 @@ porre i termini
 Ogni proprietario di fondi è tenuto di prestarsi, a richiesta del vicino,
 all’accertamento dei rispettivi confini sia mediante rettificazione della
 mappa, sia piantando i termini.
-
-484
-
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-485 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
-FF 1988 III 821).
-
-187
-
-210
-
-Codice civile svizzero
-
 Art. 670
+
 3. Comproprietà
 delle opere
 divisorie
@@ -13257,9 +13035,9 @@ parte costitutiva del fondo.
 senso ha il diritto di rivendicarli ed esigerne la rimozione, a spese del
 proprietario del fondo, in quanto si possa fare senza un danno sproporzionato.
 3 Alle medesime condizioni il proprietario del fondo può domandare la
-
 rimozione a spese del costruttore dei materiali adoperati senza il suo
 consenso.
+
 Art. 672
 b. Risarcimento
 
@@ -13291,17 +13069,17 @@ fondo altrui
 Art. 674
 rimangono parte costitutiva del fondo da cui sporgono, se il loro proprietario ha un diritto reale alla loro esistenza.
 2 Tale diritto può essere iscritto nel registro fondiario come servitù.
-3 Qualora l’opera sporgente sia fatta senza diritto, ma il vicino danneg-
 
-giato non abbia fatto opposizione alla stessa a tempo debito, malgrado
-che fosse riconoscibile, il giudice può, se le circostanze lo esigono,
-accordare mediante equa indennità, al costruttore in buona fede il
-diritto reale sull’opera o la proprietà del terreno.
-188
+190
 
 Codice civile svizzero
 
 210
+
+3 Qualora l’opera sporgente sia fatta senza diritto, ma il vicino danneggiato non abbia fatto opposizione alla stessa a tempo debito, malgrado
+che fosse riconoscibile, il giudice può, se le circostanze lo esigono,
+accordare mediante equa indennità, al costruttore in buona fede il
+diritto reale sull’opera o la proprietà del terreno.
 
 Art. 675
 3. Diritto di
@@ -13319,14 +13097,13 @@ Art. 676
 1 Le condotte di allacciamento che si trovano fuori del fondo a cui ser-
 
 vono fanno parte dell’impianto da cui provengono o a cui conducono e
-appartengono al proprietario di questo, salvo disposizione contraria.486
+appartengono al proprietario di questo, salvo disposizione contraria.509
 2 La costituzione di tali diritti reali sui fondi altrui ha luogo a titolo di
-
 servitù, in quanto non siano applicabili le norme sui rapporti di vicinato.
 3 La servitù nasce con la costruzione della condotta se questa è ricono-
 
 scibile esteriormente. In caso contrario essa nasce con l’iscrizione nel
-registro fondiario.487
+registro fondiario.510
 Art. 677
 5. Costruzioni
 mobiliari
@@ -13346,41 +13123,36 @@ sul fondo altrui
 piante proprie nel fondo altrui, ne derivano gli stessi diritti ed obblighi
 come se si trattasse dell’impiego di materiale di costruzione o di
 costruzioni mobiliari.
-2 Una servitù analoga al diritto di superficie su singole piante e pianta-
 
-gioni può essere costituita per un minimo di dieci e un massimo di
-100 anni.488
-3 Il proprietario gravato può, prima della scadenza della durata pattuita,
-
-esigere il riscatto della servitù se ha concluso un contratto d’affitto
-sull’utilizzazione del suolo con il titolare della servitù e se tale contrat-
-
-486
+509
 
 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-487 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+510 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-488 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4121; FF 2002 4208).
 
-189
+191
 
 210
 
 Codice civile svizzero
 
-to viene sciolto. Il giudice determina le conseguenze patrimoniali
-apprezzando tutte le circostanze.489
+2 Una servitù analoga al diritto di superficie su singole piante e pianta-
+
+gioni può essere costituita per un minimo di dieci e un massimo di
+100 anni.511
+3 Il proprietario gravato può, prima della scadenza della durata pattuita,
+esigere il riscatto della servitù se ha concluso un contratto d’affitto
+sull’utilizzazione del suolo con il titolare della servitù e se tale contratto viene sciolto. Il giudice determina le conseguenze patrimoniali
+apprezzando tutte le circostanze.512
+
 Art. 679
-V.
-Responsabilità
-del proprietario
+V. Responsabilità del proprietario
 1. In caso di
 eccesso
 nell’esercizio
 del diritto di
-proprietà490
+proprietà513
 
 1 Chiunque sia danneggiato o minacciato di danno per il fatto che un
 
@@ -13391,8 +13163,8 @@ danno temuto e il risarcimento del danno.
 
 determinate qualità, le pretese di cui al capoverso 1 sussistono soltanto
 se all’atto dell’edificazione della costruzione o dell’installazione non
-sono state osservate le norme allora vigenti.491
-Art. 679a492
+sono state osservate le norme allora vigenti.514
+Art. 679a515
 
 2. In caso
 di gestione
@@ -13418,26 +13190,17 @@ per la sua validità l’atto pubblico e l’inscrizione nel registro fondiario.
 3 Le restrizioni della proprietà aventi carattere di interesse pubblico
 
 non possono essere soppresse né modificate.
-Art. 681493
-II. Limitazioni
-del diritto di
-alienare; Diritti
-di prelazione
-legali
-1. Principi
 
-489
-490
-491
-492
-493
+511
+512
+513
+514
+515
 
-190
+192
 
-1 I diritti di prelazione legali possono essere esercitati anche in caso di
-
-incanto forzato, ma soltanto in occasione dell’asta stessa e alle condizioni dell’aggiudicazione; per il resto, i diritti di prelazione legali possono essere fatti valere alle condizioni applicabili ai diritti di prelazione convenzionali.
-
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4121; FF 2002 4208).
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121;
 FF 2002 4208).
 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
@@ -13446,37 +13209,41 @@ Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registra
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1993 1404; FF 1988 III 821).
 
 Codice civile svizzero
 
 210
 
+Art. 681516
+II. Limitazioni
+del diritto di
+alienare; Diritti
+di prelazione
+legali
+1. Principi
+
+1 I diritti di prelazione legali possono essere esercitati anche in caso di
+
+incanto forzato, ma soltanto in occasione dell’asta stessa e alle condizioni dell’aggiudicazione; per il resto, i diritti di prelazione legali possono essere fatti valere alle condizioni applicabili ai diritti di prelazione convenzionali.
 2 Il diritto di prelazione decade se il fondo è alienato a una persona
 
 titolare di un diritto di prelazione dello stesso grado o di grado preferenziale.
 3 I diritti di prelazione legali non sono né trasmissibili per successione
 
 né cedibili. Essi prevalgono sui diritti di prelazione convenzionali.
-Art. 681a494
+Art. 681a517
 2. Esercizio
 
-1 Il venditore ha l’obbligo di notificare ai titolari del diritto di prela-
-
-zione la conclusione del contratto di vendita e il contenuto dello stesso.
+1 Il venditore ha l’obbligo di notificare ai titolari del diritto di prelazione la conclusione del contratto di vendita e il contenuto dello stesso.
 2 Il titolare del diritto di prelazione, se intende esercitare il suo diritto,
-
 deve farlo valere entro tre mesi dal giorno nel quale ha avuto conoscenza della conclusione del contratto e del suo contenuto, ma al più
 tardi entro due anni dall’iscrizione del nuovo proprietario nel registro
 fondiario.
 3 Entro tali termini, il titolare del diritto di prelazione può invocare il
 
 suo diritto contro qualsiasi proprietario del fondo.
-Art. 681b495
-3.
-Modificazione,
-rinuncia
+Art. 681b518
+3. Modificazione, rinuncia
 
 1 La convenzione che esclude o modifica un diritto di prelazione legale
 
@@ -13486,60 +13253,53 @@ attuale di un altro fondo.
 2 Sopravvenuto il caso di prelazione, l’avente diritto può rinunciare per
 
 scritto ad esercitare un diritto di prelazione legale.
-Art. 682496
-4. In caso di
-comproprietà
-e di diritto di
-superficie497
 
-1 I comproprietari hanno un diritto di prelazione verso qualunque terzo
+516
 
-non comproprietario che acquisti una parte del fondo. Se più comproprietari fanno valere il diritto di prelazione, la parte è attribuita loro in
-proporzione alle rispettive quote di comproprietà.498
-2 Il diritto di prelazione spetta anche al proprietario di un fondo gra-
-
-vato da un diritto di superficie per sé stante e permanente verso chiunque acquisti tale diritto, e al superficiario, nella misura in cui il fondo
-serva all’esercizio del suo diritto, verso chiunque acquisti il fondo.
-494
-495
-496
-497
-498
-
-Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
-FF 1988 III 821).
-Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
-FF 1988 III 821).
-Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
-(RU 1964 1009; FF 1962 1809).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1993 1404; FF 1988 III 821).
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1993 1404; FF 1988 III 821).
+517 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
+FF 1988 III 821).
+518 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
+FF 1988 III 821).
 
-191
+193
 
 210
 
 Codice civile svizzero
 
-3 …499
+Art. 682519
+4. In caso di
+comproprietà
+e di diritto di
+superficie520
 
-Art. 682a500
+1 I comproprietari hanno un diritto di prelazione verso qualunque terzo
+
+non comproprietario che acquisti una parte del fondo. Se più comproprietari fanno valere il diritto di prelazione, la parte è attribuita loro in
+proporzione alle rispettive quote di comproprietà.521
+2 Il diritto di prelazione spetta anche al proprietario di un fondo gra-
+
+vato da un diritto di superficie per sé stante e permanente verso chiunque acquisti tale diritto, e al superficiario, nella misura in cui il fondo
+serva all’esercizio del suo diritto, verso chiunque acquisti il fondo.
+3 ...522
+
+Art. 682a523
 5. Diritto di
 prelazione
 su aziende e
 fondi agricoli
 
 I diritti di prelazione su aziende e fondi agricoli sono inoltre retti dalla
-legge federale del 4 ottobre 1991501 sul diritto fondiario rurale.
-Art. 683502
+legge federale del 4 ottobre 1991524 sul diritto fondiario rurale.
+Art. 683525
 Art. 684
 
 III. Rapporti
 di vicinato
 1. Eccessi
-pregiudizievoli503
+pregiudizievoli526
 
 1 Usando del diritto di proprietà, e specialmente esercitando sul suo
 
@@ -13547,38 +13307,26 @@ fondo un’industria, ognuno è obbligato di astenersi da ogni eccesso
 pregiudicevole alla proprietà del vicino.
 2 Sono vietati in particolare l’inquinamento dell’aria, i cattivi odori, i
 
-rumori, i suoni, gli scotimenti, le radiazioni e la privazione di insolazione o di luce diurna che sono di danno ai vicini e non sono giustificati dalla situazione e destinazione dei fondi o dall’uso locale.504
-Art. 685
-2. Scavi e
-costruzioni
-a. Regola
+rumori, i suoni, gli scotimenti, le radiazioni e la privazione di insolazione o di luce diurna che sono di danno ai vicini e non sono giustificati dalla situazione e destinazione dei fondi o dall’uso locale.527
 
-1 Il proprietario che intraprende scavi o costruzioni deve fare in modo
+519
+520
+521
+522
+523
+524
+525
+526
+527
 
-di non danneggiare i fondi dei vicini, provocando scoscendimenti del
-loro terreno, o mettendolo in pericolo, o recando pregiudizio agli
-impianti che vi si trovano.
-2 Alle costruzioni incompatibili col diritto di vicinato si applicano le
+194
 
-disposizioni relative alle opere sporgenti sul fondo altrui.
-Art. 686
-b. Riserva del
-diritto cantonale
-
-1 I Cantoni hanno facoltà di fissare le distanze da osservarsi negli scavi
-
-e costruzioni.
-2 Essi possono emanare ulteriori norme edilizie.
-
-499
-500
-501
-502
-503
-504
-
-192
-
+Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
+(RU 1964 1009; FF 1962 1809).
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1993 1404; FF 1988 III 821).
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1993 1404; FF 1988 III 821).
 Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404;
 FF 1988 III 821).
 Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal
@@ -13595,6 +13343,27 @@ Codice civile svizzero
 
 210
 
+Art. 685
+2. Scavi e
+costruzioni
+a. Regola
+
+1 Il proprietario che intraprende scavi o costruzioni deve fare in modo
+
+di non danneggiare i fondi dei vicini, provocando scoscendimenti del
+loro terreno, o mettendolo in pericolo, o recando pregiudizio agli
+impianti che vi si trovano.
+2 Alle costruzioni incompatibili col diritto di vicinato si applicano le
+disposizioni relative alle opere sporgenti sul fondo altrui.
+
+Art. 686
+b. Riserva del
+diritto cantonale
+
+1 I Cantoni hanno facoltà di fissare le distanze da osservarsi negli scavi
+e costruzioni.
+2 Essi possono emanare ulteriori norme edilizie.
+
 Art. 687
 3. Piante
 a. Regola
@@ -13604,7 +13373,6 @@ a. Regola
 penetranti quando danneggino la sua proprietà e dietro reclamo non
 sieno tolti entro un termine conveniente.
 2 Se il proprietario tollera la sporgenza di rami sul suo suolo coltivato
-
 o fabbricato, egli ha diritto ai frutti che producono.
 3 Queste prescrizioni non sono applicabili alle selve fra loro confinanti.
 
@@ -13627,14 +13395,19 @@ Art. 689
 dal fondo superiore, particolarmente l’acqua piovana, di disgelo e
 quella delle sorgenti non raccolte.
 2 A nessuno è lecito modificare il deflusso naturale dell’acqua a danno
-
 del vicino.
 3 L’acqua defluente necessaria ad un fondo inferiore gli può esser tolta
 
 solo in quanto sia indispensabile per il fondo superiore.
+
+195
+
+210
+
+Codice civile svizzero
+
 Art. 690
-5.
-Prosciugamenti
+5. Prosciugamenti
 
 1 Il proprietario è tenuto a ricevere senza indennità le acque prove-
 
@@ -13648,23 +13421,11 @@ Art. 691
 a. Obbligo di
 tollerarle
 
-505
-
 1 Ogni proprietario è tenuto, dietro piena indennità, a tollerare nel suo
 
 fondo le linee e condutture destinate all’allacciamento di un altro
 fondo, se l’allacciamento non può essere eseguito altrimenti o può
-esserlo solo con spese eccessive.505
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-193
-
-210
-
-Codice civile svizzero
-
+esserlo solo con spese eccessive.528
 2 Queste prestazioni non possono essere richieste in virtù dei rapporti
 
 di vicinato nei casi per i quali il diritto federale o cantonale concede
@@ -13672,7 +13433,7 @@ l’espropriazione.
 3 Su richiesta dell’avente diritto o del proprietario gravato, tali con-
 
 dotte sono iscritte come servitù nel registro fondiario a spese dell’avente diritto. Il diritto di condotta è opponibile all’acquirente di
-buona fede anche senza iscrizione.506
+buona fede anche senza iscrizione.529
 Art. 692
 b. Tutela degli
 interessi dei
@@ -13700,6 +13461,20 @@ l’avente diritto.
 3 Dove ciò sia giustificato da speciali circostanze un’equa parte delle
 
 spese può però essere posta a carico del gravato.
+
+528
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+529 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+196
+
+Codice civile svizzero
+
+210
+
 Art. 694
 7. Diritti di passo 1 Il proprietario che non abbia un accesso sufficiente dal suo fondo ad
 a. Accesso
@@ -13713,30 +13488,19 @@ causa dello stato preesistente della proprietà e della viabilità, si può più
 ragionevolmente esigere la concessione del passo; in secondo luogo
 contro coloro per i quali il passaggio è di minor danno.
 3 Nella determinazione del passo necessario devesi aver riguardo agli
-
 interessi delle due parti.
+
 Art. 695
 b. Altri diritti
 di passo
 
-506
-
-194
-
 Rimane riservata ai Cantoni la facoltà di emanare ulteriori prescrizioni
 circa il diritto di servirsi del fondo del vicino per eseguire i lavori di
 coltivazione, miglioria o costruzione sul fondo proprio, circa i diritti di
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Codice civile svizzero
-
-210
-
 passaggio per arare od abbeverare, circa il transito nei fondi incolti od
 in stagione morta, la condotta del legname e simili diritti.
 Art. 696
+
 c. Iscrizione
 nel registro
 
@@ -13774,6 +13538,13 @@ Art. 699
 selvatiche, funghi e simili cose sono concessi ad ognuno, secondo
 l’uso locale, riservate le disposizioni proibitive che l’autorità competente può emanare, limitatamente a certi fondi, nell’interesse delle
 colture.
+
+197
+
+210
+
+Codice civile svizzero
+
 2 Il diritto cantonale può decretare ulteriori disposizioni circa l’accesso
 
 ai fondi altrui per l’esercizio della caccia o della pesca.
@@ -13788,8 +13559,8 @@ valanghe, o da altra forza naturale od avvenimento fortuito, nonché del
 bestiame grosso o minuto, degli sciami d’api, volatili o pesci pervenuti
 sul proprio fondo.
 2 Egli può pretendere il risarcimento del danno ed ha su dette cose il
-
 diritto di ritenzione.
+
 Art. 701
 3. Difesa da
 pericoli o danni
@@ -13797,13 +13568,6 @@ pericoli o danni
 1 Ove qualcuno non possa sottrarre sé od altri ad un danno sovrastante
 
 o ad un pericolo imminente se non violando la proprietà fondiaria di
-
-195
-
-210
-
-Codice civile svizzero
-
 un terzo, questi è tenuto di soffrire la violazione, purché il danno
 effettivo o temuto sia assai maggiore del pregiudizio che risulta per lui.
 2 Il danno che ne consegue dev’essere equamente risarcito.
@@ -13821,26 +13585,38 @@ dei segnali trigonometrici, del miglioramento e frazionamento del
 suolo, del raggruppamento dei fondi rustici e dei terreni da costruzione, della conservazione delle antichità e delle rarità naturali, delle
 deturpazioni del paesaggio, della protezione dei punti di vista e delle
 sorgenti d’acque salubri.
-Art. 703507
 
 2. Miglioramenti
 del suolo
 
 1 Quando le opere di miglioramento del suolo, come correzioni di corsi
 
+Art. 703530
+
+530
+
+198
+
 d’acqua, prosciugamenti, irrigazioni, rimboschimenti, strade, raggruppamenti di terreni e simili lavori, non possono essere compiute se non
 da una comunione di proprietari e siano consentite dalla maggioranza
 dei medesimi, rappresentanti più della metà del terreno, gli altri proprietari sono obbligati a prendervi parte. I proprietari interessati che
 non prendono parte alla decisione sono considerati consenzienti.
 L’adesione è menzionata nel registro fondiario.
-2 I Cantoni stabiliscono la procedura. Essi devono, segnatamente per i
 
+Nuovo testo giusta l’art. 121 della L del 3 ott. 1951 sull’agricoltura, in vigore dal
+1° gen. 1954 (RU 1953 1133; FF 1951 II 141 ediz. franc.).
+
+Codice civile svizzero
+
+210
+
+2 I Cantoni stabiliscono la procedura. Essi devono, segnatamente per i
 raggruppamenti, emanare prescrizioni particolareggiate.
 3 La legislazione cantonale può facilitare maggiormente l’esecuzione
 
 di tali miglioramenti del suolo ed estendere le stesse prescrizioni anche
 alle zone edificabili e ai territori interessati da spostamenti di terreno
-permanenti.508
+permanenti.531
 Art. 704
 C. Sorgenti
 e fontane
@@ -13849,25 +13625,11 @@ diritto sulle
 sorgenti
 
 1 Le sorgenti sono parti costitutive del fondo e la loro proprietà può
-
 essere acquisita soltanto col suolo dal quale esse scaturiscono.
 2 I diritti sopra le sorgenti nel suolo altrui sono costituiti quali servitù
 
 mediante iscrizione nel registro fondiario.
 3 L’acqua del sottosuolo è parificata alle sorgenti.
-
-507
-
-Nuovo testo giusta l’art. 121 della L del 3 ott. 1951 sull’agricoltura, in vigore dal
-1° gen. 1954 (RU 1953 1133; FF 1951 II 141 ediz. franc.).
-508 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1993 1404; FF 1988 III 821).
-
-196
-
-Codice civile svizzero
-
-210
 
 Art. 705
 II. Derivazione
@@ -13889,21 +13651,30 @@ tagliate
 na, od altrimenti danneggia sorgenti o fontane considerevolmente utilizzate o raccolte a scopo di utilizzazione, è tenuto al risarcimento dei
 danni verso il proprietario o l’utente delle medesime.
 2 Quando il danno non sia stato cagionato per dolo od imprudenza, o
-
 quando il danneggiato stesso sia in colpa, il giudice decide con libero
 apprezzamento se, in quale misura ed in qual modo il risarcimento sia
 dovuto.
+
 Art. 707
 2. Ripristino
 
 1 Essendo tagliate od inquinate sorgenti o fontane indispensabili per la
-
 coltivazione di un fondo, o per l’abitazione di un immobile, o per una
 condotta d’acqua potabile, può essere domandato il ripristino dello
 stato anteriore in quanto sia possibile.
-2 Negli altri casi il ripristino può solo essere domandato se è giustifi-
+2 Negli altri casi il ripristino può solo essere domandato se è giustificato da speciali circostanze.
 
-cato da speciali circostanze.
+531
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1993 1404; FF 1988 III 821).
+
+199
+
+210
+
+Codice civile svizzero
+
 Art. 708
 IV. Comunione
 di sorgenti
@@ -13917,7 +13688,6 @@ raccolte in comunione e distribuite agli aventi diritto in proporzione
 del getto anteriore.
 
 2 Le spese per l’impianto comune sono sopportate dagli aventi diritto
-
 in ragione del rispettivo interesse.
 3 Opponendosi qualcuno degli interessati, ognuno ha diritto di racco-
 
@@ -13929,30 +13699,21 @@ V. Utilizzazione
 di sorgenti
 
 È riservato al diritto cantonale lo stabilire se ed in quale misura le sorgenti, le fontane ed i rivi di proprietà privata possono essere utilizzati
-
-197
-
-210
-
-Codice civile svizzero
-
 anche dai vicini o da altre persone per attingervi acqua, per abbeverare
 o per simili usi.
-Art. 710
+
 VI. Fontana
 necessaria
 
 1 Qualora manchi ad un fondo l’acqua necessaria per la casa e le sue
 
+Art. 710
 dipendenze, e non sia possibile condurvela da altro luogo senza un
 lavoro ed una spesa sproporzionati, il proprietario può chiedere che il
 vicino gli ceda, dietro completa indennità, una parte della sorgente o
 fontana, di cui egli possa privarsi senza detrimento pei propri bisogni.
-2 Nel
-
-determinare le modalità devesi principalmente aver riguardo
+2 Nel determinare le modalità devesi principalmente aver riguardo
 all’interesse di colui che è obbligato a fornire l’acqua.
-
 3 Mutandosi le circostanze, può essere chiesta una modificazione delle
 
 disposizioni precedenti.
@@ -13970,6 +13731,13 @@ od altre imprese di pubblica utilità.
 2 L’indennità potrà consistere nella concessione di acqua dalla nuova
 
 opera.
+
+200
+
+210
+
+Codice civile svizzero
+
 Art. 712
 2. Circa il
 terreno
@@ -13978,7 +13746,7 @@ I proprietari di servizi d’acqua potabile possono domandare in via di
 espropriazione i terreni circostanti alle loro sorgenti, necessari ad
 impedire che sieno inquinate.
 
-Capo terzo:509 Della proprietà per piani
+Capo terzo:532 Della proprietà per piani
 Art. 712a
 A. Elementi
 e oggetto
@@ -13989,21 +13757,9 @@ I. Elementi
 quale è inerente il diritto esclusivo del comproprietario di godere e di
 sistemare internamente una parte determinata di un edificio.
 2 Il comproprietario ha facoltà di amministrare, godere e sistemare i
-
 suoi locali, sempreché non comprometta l’esercizio del diritto corrispondente degli altri comproprietari, non danneggi in alcun modo le
 parti edilizie, le opere e gli impianti comuni e non ne pregiudichi la
 funzione e l’aspetto esteriore.
-509
-
-198
-
-Introdotto dal n. II della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
-FF 1962 1809).
-
-210
-
-Codice civile svizzero
-
 3 Egli è tenuto a mantenere i suoi locali in modo che sia assicurato
 
 all’edificio uno stato irreprensibile e un buon aspetto.
@@ -14037,11 +13793,22 @@ le opere e gli impianti che servono anche agli altri comproprietari per l’uso 
 successiva avente la medesima forma, dichiarare comuni anche altre
 parti dell’edificio, le quali in caso diverso si presumono assoggettate al
 diritto esclusivo.
+
+532
+
+Introdotto dal n. II della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+FF 1962 1809).
+
+201
+
+210
+
+Codice civile svizzero
+
 Art. 712c
 III. Disposizione
 
 1 Il comproprietario non ha per legge il diritto di prelazione verso
-
 qualunque terzo che acquisti una quota, ma un tale diritto può essere
 stabilito nell’atto costitutivo o in una convenzione successiva ed essere
 annotato nel registro fondiario.
@@ -14050,29 +13817,17 @@ annotato nel registro fondiario.
 d’una porzione di piano, la costituzione d’usufrutto o d’un diritto
 d’abitazione sullo stesso e la sua locazione siano valide solo se gli altri
 comproprietari, con decisione della maggioranza, non facciano opposizione entro quattordici giorni dal ricevimento della comunicazione.
-3 L’opposizione dev’essere giustificata da gravi motivi.510
+3 L’opposizione dev’essere giustificata da gravi motivi.533
 
 Art. 712d
 B. Costituzione
 e cessazione
-I. Atto
-costitutivo
-
-510
+I. Atto costitutivo
 
 1 La proprietà per piani è costituita con l’iscrizione nel registro fondia-
 
 rio.
 2 L’iscrizione può essere chiesta sul fondamento di:
-
-Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-199
-
-210
-
-Codice civile svizzero
 
 1.
 
@@ -14091,13 +13846,13 @@ dal diritto successorio.
 Art. 712e
 II. Delimitazione
 e quote di
-valore511
+valore534
 
 1 L’atto costitutivo deve determinare i piani o le porzioni di piano e
 
 indicare, in frazioni aventi un denominatore comune, il valore di
 ciascuno di essi come quota del valore dell’immobile o del diritto di
-superficie.512
+superficie.535
 2 La modificazione delle quote di valore richiede per la sua validità il
 
 consenso di tutti gli interessati diretti e l’approvazione dell’assemblea
@@ -14105,6 +13860,21 @@ dei comproprietari; ogni comproprietario può tuttavia domandare la
 rettificazione della sua quota, se sia stata determinata erroneamente o
 sia divenuta inesatta per le mutate condizioni dell’edificio o delle sue
 adiacenze.
+533
+
+Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+534 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+535 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+202
+
+210
+
+Codice civile svizzero
+
 Art. 712f
 III. Estinzione
 
@@ -14127,38 +13897,22 @@ comporterebbe per lui un onere difficilmente sopportabile; o
 
 è suddiviso in proprietà per piani da oltre 50 anni e, a causa del
 cattivo stato della costruzione, non può più essere utilizzato
-conformemente alla sua destinazione.513
+conformemente alla sua destinazione.536
 
-4I
-
-comproprietari che intendono continuare la comunione possono
-evitare lo scioglimento tacitando gli altri.514
-
-511
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-512 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-513 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-200
-
-210
-
-Codice civile svizzero
+4 I comproprietari che intendono continuare la comunione possono
+evitare lo scioglimento tacitando gli altri.537
 
 Art. 712g
-1 Per la competenza a fare atti d’amministrazione e lavori di costruzioC.
-Amministrazione
-ne si applicano le norme sulla comproprietà.
-e uso
+C. Amministrazione e uso
 I. Disposizioni
-2 A tali norme, qualora non dispongano altrimenti, può essere sostituiapplicabili
+applicabili
+
+1 Per la competenza a fare atti d’amministrazione e lavori di costruzio-
+
+ne si applicano le norme sulla comproprietà.
+2 A tali norme, qualora non dispongano altrimenti, può essere sostitui-
 
 to un altro ordinamento da stabilirsi nell’atto costitutivo o per decisione unanime di tutti i comproprietari.
-
 3 Del rimanente, ogni comproprietario può chiedere che sia stabilito e
 
 menzionato nel registro fondiario un regolamento per l’amministrazione e l’uso, il quale dev’essere approvato da una maggioranza dei
@@ -14167,7 +13921,7 @@ valore della cosa; con la medesima maggioranza può essere modificato
 il regolamento, anche se esso sia stabilito nell’atto costitutivo.
 4 La modifica dell’attribuzione per regolamento di diritti d’uso preclu-
 
-sivi richiede inoltre il consenso dei comproprietari direttamente interessati.515
+sivi richiede inoltre il consenso dei comproprietari direttamente interessati.538
 Art. 712h
 II. Spese ed
 oneri comuni
@@ -14178,6 +13932,22 @@ e ripartizione
 
 dell’amministrazione comune proporzionalmente al valore delle loro
 quote.
+
+536
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+537 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+538 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+203
+
+210
+
+Codice civile svizzero
+
 2 Tali oneri e spese sono segnatamente:
 
 1.
@@ -14198,23 +13968,8 @@ i contributi di diritto pubblico e le imposte dovuti collettivamente dai comprop
 gli interessi e gli ammortamenti dovuti ai creditori garantiti da
 pegno sull’immobile o verso i quali i comproprietari sono solidalmente responsabili.
 
-3 Se si tratta di parti dell’edificio, di opere o d’impianti che non servo-
-
-no o servono minimamente a taluni comproprietari, ne deve essere
+3 Se si tratta di parti dell’edificio, di opere o d’impianti che non servono o servono minimamente a taluni comproprietari, ne deve essere
 tenuto conto nella ripartizione delle spese.
-
-514
-
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-515 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-201
-
-210
-
-Codice civile svizzero
 
 Art. 712i
 2. Garanzia
@@ -14226,13 +13981,12 @@ a. Ipoteca legale
 tre anni, la comunione ha il diritto di ottenere la costituzione di
 un’ipoteca legale sulla quota di ciascun comproprietario.
 2 L’iscrizione dell’ipoteca può essere domandata dall’amministratore
-
 o, in mancanza di questo, da ciascun comproprietario autorizzato per
 decisione della maggioranza dei comproprietari, o dal giudice, e dal
 creditore in favore del quale sia stato pignorato il credito per contributi.
 3 Del rimanente, si applicano per analogia le disposizioni concernenti
-
 la costituzione dell’ipoteca legale degli artigiani e imprenditori.
+
 Art. 712k
 b. Diritto di
 ritenzione
@@ -14241,28 +13995,35 @@ Per i crediti da contributi decorsi negli ultimi tre anni, la comunione
 ha, come un locatore, il diritto di ritenzione sulle cose mobili che si
 trovano nei locali del comproprietario e servono all’uso o al godimento
 dei medesimi.
+Art. 712l
 
 III. Esercizio dei
 diritti civili
 
 1 La comunione acquista in proprio nome i beni risultanti dalla sua
 
-Art. 712l
 amministrazione, in particolare i contributi dei comproprietari e le
 disponibilità che ne risultano, come il fondo di rinnovazione.
 2 Essa può, in proprio nome, stare in giudizio come attrice o conve-
 
-nuta, escutere o essere escussa.516
+nuta, escutere o essere escussa.539
+539
+
+204
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+
+210
+
+Codice civile svizzero
+
 Art. 712m
 D. Ordinamento
 I. Assemblea dei
 comproprietari
 1. Competenza e
 stato giuridico
-
-516
-
-202
 
 1 Oltre le competenze menzionate in altre disposizioni, spetta all’as-
 
@@ -14290,13 +14051,6 @@ delle spese fra i comproprietari;
 
 decidere la costituzione di un fondo di rinnovazione per i lavori di manutenzione e di rinnovazione;
 
-Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-
-Codice civile svizzero
-
-210
-
 6.
 
 assicurare l’edificio contro il fuoco ed altri pericoli, stipulare le
@@ -14304,16 +14058,14 @@ assicurazioni usuali di responsabilità civile e obbligare il comproprietario ch
 non ha stipulato per suo conto un’assicurazione completiva.
 
 2 Ove la legge non disponga altrimenti, all’assemblea e al comitato
-
 sono applicabili le norme sull’associazione concernenti gli organi e la
 contestazione delle risoluzioni sociali.
+
 Art. 712n
 2. Convocazione
 e presidenza
 
-1 L’assemblea dei comproprietari è convocata e presieduta dall’ammi-
-
-nistratore, salvo che essa non disponga altrimenti.
+1 L’assemblea dei comproprietari è convocata e presieduta dall’amministratore, salvo che essa non disponga altrimenti.
 2 Delle deliberazioni è steso verbale, custodito dall’amministratore o
 
 dal comproprietario che presiede all’assemblea.
@@ -14325,11 +14077,17 @@ Art. 712o
 persone, esse hanno diritto collettivamente a un voto, reso da un loro
 rappresentante.
 2 Il proprietario e l’usufruttuario di un piano o d’una porzione di piano
-
 si accordano circa l’esercizio del diritto di voto; altrimenti il voto
 spetta in tutte le questioni amministrative all’usufruttuario, salvo per i
 lavori di costruzione meramente utili oppure diretti ad abbellire o a
 rendere più comoda la cosa.
+
+205
+
+210
+
+Codice civile svizzero
+
 Art. 712p
 4. Costituzione
 dell’assemblea
@@ -14339,15 +14097,13 @@ dell’assemblea
 vento o la rappresentanza della metà degli stessi, ma di almeno due,
 che rappresentino in pari tempo almeno la metà del valore della cosa.
 2 Se l’assemblea non è in numero, è convocata una seconda, che può
-
 essere tenuta almeno dieci giorni dopo la prima.
 3 L’assemblea di seconda convocazione delibera validamente con l’in-
 
 tervento o la rappresentanza di un terzo di tutti i comproprietari, ma di
 almeno due.
 Art. 712q
-II.
-Amministratore
+II. Amministratore
 1. Nomina
 
 1 Se l’assemblea dei comproprietari non s’accorda sulla nomina del-
@@ -14356,13 +14112,6 @@ l’amministratore, ciascuno di essi può chiedere al giudice di nominarlo.
 2 Il medesimo diritto spetta a chiunque abbia un interesse legittimo,
 
 come il creditore pignoratizio e l’assicuratore.
-
-203
-
-210
-
-Codice civile svizzero
-
 Art. 712r
 2. Revoca
 
@@ -14380,9 +14129,7 @@ ufficio.
 Art. 712s
 3. Competenze
 a. Esecuzione
-delle
-disposizioni e
-decisioni su
+delle disposizioni e decisioni su
 l’amministrazione e l’uso
 
 1 L’amministratore compie tutti gli atti dell’amministrazione comune
@@ -14390,17 +14137,20 @@ l’amministrazione e l’uso
 in conformità della legge, del regolamento e delle decisioni dell’assemblea dei comproprietari, e prende direttamente tutte le misure
 urgenti a impedire o a rimuovere un danno.
 2 Egli ripartisce tra i comproprietari gli oneri e le spese comuni, ne
-
 comunica loro il conto, riscuote i loro contributi, amministra ed eroga
 il danaro disponibile agli scopi cui è destinato.
 3 Egli veglia affinché nell’esercizio dei diritti esclusivi e nell’uso delle
 parti e degli impianti comuni del fondo e dell’edificio siano osservati
 la legge, il regolamento della comunione e quello della casa.
 
+206
+
+Codice civile svizzero
+
+210
+
 Art. 712t
-b.
-Rappresentanza
-verso i terzi
+b. Rappresentanza verso i terzi
 
 1 L’amministratore rappresenta la comunione e i comproprietari in tutti
 
@@ -14419,17 +14169,11 @@ Titolo ventesimo: Della proprietà mobiliare
 Art. 713
 A. Oggetto
 
-204
-
 Sono oggetto della proprietà mobiliare le cose corporee che per loro
 natura sono mobili, nonché le forze naturali in quanto sieno suscettibili
 di diritti e non sieno considerate come fondi.
-
-Codice civile svizzero
-
-210
-
 Art. 714
+
 B. Modi
 di acquisto
 I. Trasmissione
@@ -14464,13 +14208,17 @@ Il proprietario non può chiedere la restituzione degli oggetti consegnati
 sotto riserva della proprietà se non a condizione di restituire all’acquirente gli acconti già versati, sotto deduzione di una equa mercede per il
 nolo e di un’indennità per il deprezzamento.
 
+207
+
+210
+
+Codice civile svizzero
+
+Art. 717
 3. Acquisto
 senza il possesso
 
-1 Quando in forza di uno speciale rapporto giuridico, la cosa sia rima-
-
-Art. 717
-sta presso l’alienante, il trasferimento della proprietà è inefficace di
+1 Quando in forza di uno speciale rapporto giuridico, la cosa sia rimasta presso l’alienante, il trasferimento della proprietà è inefficace di
 fronte ai terzi, se fu fatto nell’intenzione di pregiudicarli, o di eludere
 le disposizioni relative al pegno manuale.
 2 Il giudice decide in proposito con libero apprezzamento.
@@ -14490,26 +14238,17 @@ sfuggiti
 Art. 719
 libertà, ed il loro padrone non li insegue immediatamente e senza
 interruzione e non cerca di riprenderli.
-2 Gli
-
-animali addomesticati diventano senza padrone quando siano
+2 Gli animali addomesticati diventano senza padrone quando siano
 ridiventati selvatici e non ritornino più dal proprietario.
-
 3 Gli sciami d’api non diventano senza padrone per il solo fatto che si
 
 trasportino sul fondo altrui.
-205
-
-210
-
-Codice civile svizzero
-
 Art. 720
 III. Oggetti
 trovati
 1. Pubblicazione
 ed indagine
-a.517 In generale
+a.540 In generale
 
 1 Chi trova una cosa smarrita è tenuto a darne avviso al proprietario e,
 
@@ -14522,7 +14261,7 @@ stamente superiore ai dieci franchi.
 
 nato al servizio od al trasporto pubblico, deve consegnarla al padrone
 di casa, al locatario od alle persone incaricate della sorveglianza.
-Art. 720a518
+Art. 720a541
 b. Nel caso
 di animali
 
@@ -14532,14 +14271,26 @@ capoverso 3, a darne avviso al proprietario e, non conoscendolo, a
 darne avviso agli oggetti smarriti.
 2 I Cantoni designano l’ufficio a cui rivolgere l’avviso.
 
+540
+
+Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
+in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+541 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
+in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207). Il cpv. 2 entra in
+vigore il 1° apr. 2004.
+
+208
+
+Codice civile svizzero
+
+210
+
 Art. 721
 2. Custodia ed
 incanto pubblico
 
 1 Le cose trovate devono essere debitamente custodite.
-2 Esse possono essere vendute agli incanti pubblici, previa pubblica-
-
-zione, col permesso dell’autorità competente quando richiedano spese
+2 Esse possono essere vendute agli incanti pubblici, previa pubblicazione, col permesso dell’autorità competente quando richiedano spese
 di conservazione o sieno esposte a rapido deterioramento, o da più di
 un anno sieno custodite dalla polizia o da uno stabilimento pubblico.
 3 Il ricavo della vendita sostituisce la cosa.
@@ -14552,29 +14303,11 @@ riconsegna
 1 Chi ha trovato la cosa ed ha adempiuto agli obblighi che gli incom-
 
 bevano, l’acquista in sua proprietà, qualora non se ne scopra il proprietario, entro cinque anni dalla pubblicazione o dall’avviso dato.
-1bis Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.519
+1bis Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.542
 1ter Qualora la persona che trova l’animale affida quest’ultimo a un
-
 rifugio con il proposito di rinunciare definitivamente al suo possesso,
-
-517
-
-Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
-in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-518 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
-in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207). Il cpv. 2 entra in
-vigore il 1° apr. 2004.
-519 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
-dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-
-206
-
-Codice civile svizzero
-
-210
-
 il rifugio può, trascorsi due mesi dal momento in cui gli è stato affidato
-l’animale, disporne liberamente.520
+l’animale, disporne liberamente.543
 2 Se la cosa può essere riconsegnata, egli ha diritto al rimborso di tutte
 
 le spese e ad un’equa mercede.
@@ -14591,25 +14324,36 @@ Art. 723
 secondo le circostanze, ritenere con certezza che sia sotterra o nascosto
 da molto tempo e che più non abbia padrone.
 2 Il tesoro appartiene al proprietario della cosa mobile od immobile
-
 nella quale fu trovato, riservate le disposizioni sugli oggetti di pregio
 scientifico.
 3 Lo scopritore ha il diritto ad un equo compenso che però non deve
 
 eccedere la metà del valore del tesoro.
+
+542
+
+Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
+dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+543 Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
+dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+
+209
+
+210
+
+Codice civile svizzero
+
 Art. 724
 1 Le rarità naturali e le antichità senza padrone e di pregio scientifico
 5. Oggetti di
 pregio scientifico
-521
+544
 
 sono proprietà del Cantone nel cui territorio sono state scoperte.
 
-1bis Tali
-
-cose non possono essere alienate senza il consenso delle
+1bis Tali cose non possono essere alienate senza il consenso delle
 autorità cantonali competenti. Esse non possono essere acquistate né
-per usucapione né in buona fede. Il diritto alla riconsegna è imprescrittibile.522
+per usucapione né in buona fede. Il diritto alla riconsegna è imprescrittibile.545
 2 Il proprietario nel cui fondo sono scoperti è tenuto a permetterne gli
 
 scavi, mediante il risarcimento dei danni che gliene derivano.
@@ -14625,30 +14369,13 @@ sfuggiti
 1 Il detentore di cose mobili trasportate nell’altrui fondo dall’acqua, dal
 
 vento, dalle valanghe, o da altre forze naturali od avvenimenti fortuiti,
-
-520
-
-Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
-dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-521 Nuovo testo giusta l’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni
-culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-522 Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
-in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-
-207
-
-210
-
-Codice civile svizzero
-
 e il detentore di animali sfuggiti al loro padrone hanno i diritti e gli
 obblighi di chi li avesse ritrovati.
 2 Lo sciame d’api immigrato in un altrui alveare popolato appartiene al
-
 proprietario di questo, senz’obbligo d’indennità.
+
 Art. 726
-V.
-Specificazione
+V. Specificazione
 
 1 Se alcuno ha lavorato o trasformato una cosa altrui, la nuova cosa
 
@@ -14664,51 +14391,47 @@ Art. 727
 VI. Unione e
 mescolanza
 
+544
+
 1 Quando due o più cose mobili di diversi proprietari sieno siffatta-
 
 mente mescolate od incorporate da non poter più essere separate senza
 notevole deterioramento, o senza un lavoro od una spesa sproporzionati, gli interessati diventano comproprietari della nuova cosa, in proporzione del valore che le sue singole parti avevano al momento della
 loro unione o mescolanza.
-2 Quando una cosa mobile sia stata siffattamente mescolata od unita
 
-con un’altra da sembrare una parte accessoria di questa, il tutto appartiene al proprietario della parte principale.
-3 Sono riservate le disposizioni sul risarcimento del danno e sull’arric-
-
-chimento.
-Art. 728
-VII. Prescrizione
-acquisitiva
-
-1 Chi per cinque anni possiede un’altrui cosa mobile, in buona fede,
-
-pacificamente, senza interruzione ed a titolo di proprietà, ne diventa
-proprietario per prescrizione acquisitiva.
-1bis Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.523
-1ter Fatte salve le eccezioni stabilite dalla legge, il termine di prescri-
-
-zione acquisitiva per beni culturali ai sensi dell’articolo 2 capoverso 1
-della legge del 20 giugno 2003524 sul trasferimento dei beni culturali è
-di 30 anni.525
-523
-
-Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
-dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-524 RS 444.1
-525 Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
+Nuovo testo giusta l’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni
+culturali, in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+545 Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
 in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
 
-208
+210
 
 Codice civile svizzero
 
 210
 
+2 Quando una cosa mobile sia stata siffattamente mescolata od unita
+con un’altra da sembrare una parte accessoria di questa, il tutto appartiene al proprietario della parte principale.
+3 Sono riservate le disposizioni sul risarcimento del danno e sull’arricchimento.
+
+Art. 728
+VII. Prescrizione
+acquisitiva
+
+1 Chi per cinque anni possiede un’altrui cosa mobile, in buona fede,
+pacificamente, senza interruzione ed a titolo di proprietà, ne diventa
+proprietario per prescrizione acquisitiva.
+1bis Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, il termine è di due mesi.546
+1ter Fatte salve le eccezioni stabilite dalla legge, il termine di prescri-
+
+zione acquisitiva per beni culturali ai sensi dell’articolo 2 capoverso 1
+della legge del 20 giugno 2003547 sul trasferimento dei beni culturali è
+di 30 anni.548
 2 La perdita involontaria del possesso non interrompe questa prescri-
 
 zione, se il possessore ricupera la cosa nel termine di un anno o mediante azione proposta nel medesimo termine.
-3 Per il computo dei termini, l’interruzione e la sospensione della pre-
+3 Per il computo dei termini, l’interruzione e la sospensione della prescrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
 
-scrizione acquisitiva valgono le norme circa la prescrizione dei crediti.
 Art. 729
 C. Perdita della
 proprietà
@@ -14726,12 +14449,27 @@ A. Oggetto
 1 I fondi possono essere gravati da servitù l’uno a favore dell’altro nel
 
 senso che il proprietario del fondo serviente debba sopportare determinati atti del proprietario del fondo dominante, od astenersi a favore
+
+546
+
+Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore
+dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+547 RS 444.1
+548 Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
+in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+
+211
+
+210
+
+Codice civile svizzero
+
 del medesimo dall’usare di qualche diritto inerente alla sua proprietà
 immobiliare.
 2 Un obbligo di fare può essere connesso a una servitù prediale sol-
 
 tanto a titolo accessorio. Vincola l’acquirente del fondo dominante o
-del fondo serviente soltanto se risulta dall’iscrizione nel registro fondiario.526
+del fondo serviente soltanto se risulta dall’iscrizione nel registro fondiario.549
 Art. 731
 B. Costituzione
 e cessazione
@@ -14749,24 +14487,12 @@ norme relative alla proprietà.
 della servitù mediante prescrizione è possibile solo a
 riguardo di fondi la cui proprietà può essere essa medesima acquistata
 con la prescrizione.
+Art. 732550
 
-526
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-209
-
-210
-
-Codice civile svizzero
-
-Art. 732527
 2. Negozio
 giuridico
 
 1 Il negozio giuridico di costituzione di una servitù prediale richiede
-
 per la sua validità l’atto pubblico.
 2 Qualora l’esercizio della servitù sia limitato a una parte del fondo, il
 
@@ -14796,6 +14522,19 @@ può ottenerne la cancellazione.
 2 Finché la cancellazione non sia fatta, la servitù sussiste come diritto
 
 reale.
+549
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+550 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+212
+
+Codice civile svizzero
+
+210
+
 Art. 736
 3. Per sentenza
 
@@ -14815,19 +14554,7 @@ I. Estensione
 la sua conservazione e per il suo esercizio.
 2 È però tenuto ad usare del suo diritto con ogni possibile riguardo.
 3 Il proprietario del fondo serviente non può intraprendere nulla che
-
 possa impedire o rendere più difficile l’esercizio della servitù.
-
-527
-
-210
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Codice civile svizzero
-
-210
 
 Art. 738
 2. Secondo
@@ -14856,23 +14583,32 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei
 boschi aperti, le vie carreggiabili, i transiti in stagione morta e per
 condur legna, non che dei diritti di pascolo, di far legna, di abbeveratoio, d’irrigazione e simili, è regolata, in quanto non esistano speciali
 disposizioni per i singoli casi, dal diritto cantonale e dall’uso locale.
-Art. 740a528
+Art. 740a551
 
 5. Più aventi
 diritto
 
-1 Se più aventi diritto sono partecipi di un’installazione comune in
+551
 
+1 Se più aventi diritto sono partecipi di un’installazione comune in
 virtù della medesima servitù, sono applicabili per analogia le norme
 concernenti la comproprietà, salvo diversa convenzione.
-2 Il
 
-diritto di uscire dalla comunione rinunciando alla servitù può
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+213
+
+210
+
+Codice civile svizzero
+
+2 Il diritto di uscire dalla comunione rinunciando alla servitù può
 essere escluso per 30 anni al massimo mediante una convenzione
 stipulata nella forma prescritta per il contratto di costituzione della
 servitù. Tale convenzione può essere annotata nel registro fondiario.
-Art. 741
 
+Art. 741
 II. Manutenzione 1 Se per l’esercizio della servitù sono necessarie delle opere, spetta
 
 all’avente diritto il mantenerle.
@@ -14880,24 +14616,10 @@ all’avente diritto il mantenerle.
 
 tenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una
 diversa convenzione vincola l’acquirente del fondo dominante o del
-fondo serviente se risulta dai documenti giustificativi del registro fondiario.529
-
-528
-
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-529 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-211
-
-210
-
-Codice civile svizzero
-
+fondo serviente se risulta dai documenti giustificativi del registro fondiario.552
 Art. 742
 III. Spostamento
-della servitù530
+della servitù553
 
 1 Se l’uso della servitù richiede solo una parte del fondo, il proprietario
 
@@ -14906,22 +14628,42 @@ un’altra parte non meno adatta per il fondo dominante.
 2 Ciò può avvenire anche se il posto della servitù è determinato nel
 
 registro fondiario.
-3 ...531
+3 ...554
 
-Art. 743532
+Art. 743555
 IV. Divisione
 del fondo
 
 1 Se il fondo dominante o serviente è diviso, la servitù sussiste su tutte
-
 le sue parti.
-2 Se risulta dai documenti giustificativi o dalle circostanze che l’eser-
-
-cizio della servitù è limitato a talune parti, la servitù è cancellata relativamente alle parti non interessate.
+2 Se risulta dai documenti giustificativi o dalle circostanze che l’esercizio della servitù è limitato a talune parti, la servitù è cancellata relativamente alle parti non interessate.
 3 La procedura di aggiornamento è retta dalle disposizioni concernenti
 
 la cancellazione e la modifica delle iscrizioni nel registro fondiario.
-Art. 744533
+Art. 744556
+
+552
+553
+554
+555
+556
+
+214
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+Codice civile svizzero
+
+210
 
 Capo secondo: Dell’usufrutto e delle altre servitù
 Art. 745
@@ -14936,49 +14678,24 @@ un’intera sostanza.
 contraria disposizione.
 3 L’esercizio dell’usufrutto su un fondo può anche essere limitato a
 
-una determinata parte di un edificio o del fondo.534
+una determinata parte di un edificio o del fondo.557
 Art. 746
 II. Costituzione
 1. In genere
-530
-531
-532
-533
-534
 
-212
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121;
-FF 2002 4208).
-
-Codice civile svizzero
-
-210
-
-1 Per la costituzione dell’usufrutto è necessaria la tradizione all’usu-
-
-fruttuario se si tratta di mobili o crediti, e l’iscrizione nel registro fondiario se si tratta di fondi.
+1 Per la costituzione dell’usufrutto è necessaria la tradizione all’usufruttuario se si tratta di mobili o crediti, e l’iscrizione nel registro fondiario se si tratta di fondi.
 2 Per l’acquisto dell’usufrutto su cose mobili e fondi e per l’iscrizione
 
 valgono, salvo disposizione contraria, le prescrizioni circa la proprietà.
-Art. 747535
+2. ...
 
-2. …
-
+Art. 747558
 Art. 748
+
 III. Cessazione
 1. Cause
 
 1 L’usufrutto si estingue con la perdita totale della cosa ed inoltre,
-
 trattandosi di fondi, con la cancellazione dell’iscrizione, se questa era
 necessaria a costituirlo.
 2 Le altre cause di cessazione, come la decorrenza del termine o la
@@ -14999,6 +14716,19 @@ Art. 750
 3. Usufrutto sulla 1 Il proprietario non è tenuto a ristabilire la cosa perita.
 cosa sostituita
 2 Se la ristabilisce, rinasce l’usufrutto.
+557
+
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4121;
+FF 2002 4208).
+558 Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
+FF 1979 II 1119).
+
+215
+
+210
+
+Codice civile svizzero
+
 3 Quando in luogo della cosa perita ne sia fornita un’altra, come nei
 
 casi di espropriazione o d’assicurazione, l’usufrutto continua sulla
@@ -15014,18 +14744,6 @@ Art. 752
 b. Responsabilità 1 L’usufruttuario risponde per la perdita e la deteriorazione della cosa,
 
 in quanto non provi che il danno si è verificato senza sua colpa.
-
-535
-
-Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
-FF 1979 II 1119).
-
-213
-
-210
-
-Codice civile svizzero
-
 2 Egli deve sostituire le cose mancanti che in virtù dell’usufrutto non
 
 aveva diritto di consumare.
@@ -15071,27 +14789,25 @@ b. Godimento dei 1 I frutti naturali maturati durante l’usufrutto appartengono
 
 tuario.
 
-2 Chi ha fatto i lavori di coltivazione ha diritto di farsi equamente rim-
-
-borsare le spese da colui che percepisce i frutti maturi, non però oltre il
-valore di questi.
-3 Le parti costitutive, che non sono né frutti né prodotti, rimangono al
-
-proprietario della cosa.
-Art. 757
-c. Interessi
-
-214
-
-Gli interessi dei capitali usufruiti e le altre prestazioni periodiche
-appartengono all’usufruttuario dal giorno in cui comincia a quello in
-cui finisce il suo diritto, anche se scadono più tardi.
+216
 
 Codice civile svizzero
 
 210
 
+2 Chi ha fatto i lavori di coltivazione ha diritto di farsi equamente rimborsare le spese da colui che percepisce i frutti maturi, non però oltre il
+valore di questi.
+3 Le parti costitutive, che non sono né frutti né prodotti, rimangono al
+proprietario della cosa.
+
+Art. 757
+c. Interessi
+
+Gli interessi dei capitali usufruiti e le altre prestazioni periodiche
+appartengono all’usufruttuario dal giorno in cui comincia a quello in
+cui finisce il suo diritto, anche se scadono più tardi.
 Art. 758
+
 d. Cedibilità
 
 1 L’usufruttuario il cui diritto non abbia un carattere strettamente per-
@@ -15105,12 +14821,11 @@ proprietario
 a. Sorveglianza
 
 Il proprietario può fare opposizione ad ogni uso illecito o non conforme alla natura della cosa.
+Art. 760
 
 b. Garanzie
 
 1 Il proprietario può chiedere garanzia all’usufruttuario, quando provi
-
-Art. 760
 che i suoi diritti sono esposti a pericolo.
 2 Indipendentemente da questa prova, e già prima della consegna della
 
@@ -15139,8 +14854,14 @@ Quando l’usufruttuario non presti, entro un congruo termine assegnatogli, la g
 della cosa, malgrado l’opposizione del proprietario, il giudice gliene
 toglie il possesso ed ordina la nomina di un curatore fino a nuova
 disposizione.
-Art. 763
 
+217
+
+210
+
+Codice civile svizzero
+
+Art. 763
 3. Obbligo
 dell’inventario
 
@@ -15154,28 +14875,18 @@ mente le migliorie e le rinnovazioni richieste dalla manutenzione
 a. Conservazione
 della cosa
 ordinaria.
-
-215
-
-210
-
-Codice civile svizzero
-
 2 Essendo necessari dei lavori o provvedimenti più importanti per la
 
 conservazione della cosa, l’usufruttuario deve avvertirne il proprietario
 e permettergli che li intraprenda.
-3 Se
-
-questo non provvede, l’usufruttuario può prendere le misure
+3 Se questo non provvede, l’usufruttuario può prendere le misure
 opportune a spese del proprietario.
-Art. 765
 
+Art. 765
 b. Manutenzione
 ed esercizio
 
 1 Le spese di manutenzione ordinaria e di amministrazione della cosa,
-
 gli interessi dei debiti che la gravano, le imposte e le tasse, sono sopportate dall’usufruttuario, per la durata del suo usufrutto.
 2 Ove le imposte e le tasse sieno pagate dal proprietario, l’usufruttuario
 
@@ -15199,15 +14910,18 @@ d. Assicurazione
 
 Art. 767
 contro il fuoco ed altri pericoli, in quanto, secondo l’uso locale, l’assicurazione sia richiesta da un’amministrazione diligente.
-2I
-
-premi di assicurazione sono sopportati dall’usufruttuario per la
+2 I premi di assicurazione sono sopportati dall’usufruttuario per la
 durata del suo usufrutto, così in questo caso come quando riceve in
 usufrutto una cosa già assicurata.
-Art. 768
 
-V. Casi
-particolari
+218
+
+Codice civile svizzero
+
+210
+
+Art. 768
+V. Casi particolari
 1. Fondi
 a. Frutti
 
@@ -15215,22 +14929,14 @@ a. Frutti
 
 oltre la misura ordinaria.
 2 In quanto i frutti ottenuti oltrepassino questa misura, appartengono al
-
 proprietario.
+
 Art. 769
 b. Destinazione
 economica
 
-216
-
 1 L’usufruttuario non può introdurre nella destinazione economica del
-
 fondo alcun cambiamento che pregiudichi notevolmente il proprietario.
-
-Codice civile svizzero
-
-210
-
 2 L’immobile non può essere trasformato né essenzialmente modifi-
 
 cato.
@@ -15251,35 +14957,43 @@ misura corrispondente ad un sistema normale di coltivazione.
 mento avvenga secondo un piano di utilizzazione conforme ai loro
 diritti.
 3 Se per causa di bufera, neve, incendio, invasione di insetti, o per altra
-
 causa, si verifica un ricavo considerevolmente superiore all’ordinario,
 il godimento successivo sarà ridotto in modo da compensare a poco a
 poco il danno, oppure sarà adattato alle nuove circostanze il piano di
 utilizzazione; il ricavo straordinario è collocato ad interesse e serve a
 compensare la diminuzione del reddito.
+
 Art. 771
 d. Miniere
 e simili
 
 Le disposizioni circa l’usufrutto delle selve sono applicabili per analogia agli usufrutti sopra le cose, la cui utilizzazione consiste nell’estrazione di parti costitutive del suolo, come le miniere.
+Art. 772
 
 2. Cose che si
 consumano e
 cose stimate
 
-1 L’usufruttuario acquista, salvo contraria disposizione, la proprietà
+1 L’usufruttuario acquista, salvo contraria disposizione, la
 
-Art. 772
+proprietà
 delle cose delle quali non si può far uso senza consumarle, ma è tenuto
 al risarcimento fino a concorrenza del valore che avevano al principio
 dell’usufrutto.
+
+219
+
+210
+
+Codice civile svizzero
+
 2 Se altre cose mobili gli vengono consegnate dietro stima, l’usufrut-
 
 tuario può disporne liberamente, salvo patto contrario, ma disponendone si assume l’obbligo di compensarne il valore.
 3 Trattandosi di arredamenti agricoli, di mandre o greggi, fondi di
-
 negozio e simili, il compenso può consistere nel procurare oggetti
 della medesima specie e qualità.
+
 Art. 773
 3. Crediti
 a. Misura del
@@ -15290,13 +15004,6 @@ godimento
 
 devono seguire da parte dell’usufruttuario e del creditore; le disdette
 del debitore devono essere date ad entrambi.
-
-217
-
-210
-
-Codice civile svizzero
-
 3 Il creditore e l’usufruttuario hanno diritto di esigere l’uno dall’altro il
 
 consenso necessario alle misure suggerite da una diligente amministrazione, per il caso in cui un credito sia esposto a pericolo.
@@ -15326,20 +15033,25 @@ prietario per il valore di questi titoli al momento della stessa e deve
 fornire cauzione per questo importo salvo che il proprietario non
 rinunci a chiederla.
 3 Il trapasso della proprietà si verifica con la prestazione della garanzia
-
 se alla stessa non si è rinunciato.
+
 Art. 776
 B. Diritto di
 abitazione
 I. In genere
 
 1 Il diritto di abitazione consiste nella facoltà di abitare in un edificio o
-
 in una parte di esso.
 2 Non si può cedere, né si trasmette per successione.
 3 Soggiace alle disposizioni circa l’usufrutto, in quanto la legge non
 
 disponga altrimenti.
+220
+
+Codice civile svizzero
+
+210
+
 Art. 777
 II. Diritto
 dell’usuario
@@ -15351,15 +15063,8 @@ nali dell’usuario.
 
 persona, di tener presso di sè i membri della propria famiglia e le persone con lui conviventi.
 3 Quando il diritto d’abitazione sia limitato ad una parte di un edificio,
-
 l’usuario partecipa al godimento degli adattamenti fatti per l’uso
 comune.
-
-218
-
-Codice civile svizzero
-
-210
 
 Art. 778
 III. Oneri
@@ -15376,7 +15081,7 @@ superficie
 I. Oggetto e
 intavolazione
 nel registro
-fondiario536
+fondiario559
 
 1 Il proprietario può costituire una servitù a favore di alcuno, consi-
 
@@ -15387,8 +15092,8 @@ sopra o sotto la superficie del suolo.
 patto contrario.
 3 Trattandosi di un diritto di costruzione per sé stante e permanente,
 
-può essere iscritto537 nel registro come fondo.
-Art. 779a538
+può essere iscritto560 nel registro come fondo.
+Art. 779a561
 II. Negozio
 giuridico
 
@@ -15398,10 +15103,26 @@ per la sua validità l’atto pubblico.
 2 Se devono essere annotati nel registro fondiario, anche il canone del
 
 diritto di superficie e le eventuali altre disposizioni contrattuali richiedono per la loro validità l’atto pubblico.
-Art. 779b539
+
+559
+
+Nuovo testo giusta il n. 1 della LF del 19 mar. 1965, in vigore dal 1° lug. 1965
+(RU 1965 443; FF 1963 537).
+560 Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
+561 Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537).Nuovo testo
+giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+221
+
+210
+
+Codice civile svizzero
+
+Art. 779b562
 III. Effetti,
 estensione e
-annotazione540
+annotazione563
 
 1 Le disposizioni contrattuali sugli effetti e l’estensione del diritto di
 
@@ -15410,48 +15131,20 @@ destinazione delle costruzioni, come anche l’uso delle superficie non
 costruite necessarie per l’esercizio del diritto sono vincolanti per qualsiasi acquirente del diritto di superficie e del fondo gravato.
 2 Se le parti lo convengono, altre disposizioni contrattuali possono
 
-essere annotate nel registro fondiario.541
-
-536
-537
-538
-
-539
-540
-541
-
-Nuovo testo giusta il n. 1 della LF del 19 mar. 1965, in vigore dal 1° lug. 1965
-(RU 1965 443; FF 1963 537).
-Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
-Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537).Nuovo testo
-giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
-FF 1963 537).
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-219
-
-210
-
-Codice civile svizzero
-
-Art. 779c542
+essere annotate nel registro fondiario.564
+Art. 779c565
 IV. Conseguenze
 della scadenza
 1. Riversione
 
 All’estinzione del diritto di superficie, le costruzioni sono devolute al
 proprietario del fondo, di cui diventano parti costitutive.
-Art. 779d543
 
 2. Indennità
 
 1 Il proprietario del fondo deve al superficiario una equa indennità per
 
+Art. 779d566
 le costruzioni devolute; tuttavia, l’indennità garantisce i creditori, in
 favore dei quali il diritto di superficie era costituito in pegno, per il
 saldo dei loro crediti e non può essere pagata al superficiario senza il
@@ -15464,41 +15157,21 @@ dello stesso grado sia iscritta in garanzia dell’indennità dovuta.
 3 L’iscrizione deve essere effettuata entro tre mesi dalla estinzione del
 
 diritto di superficie.
-Art. 779e544
-Art. 779f545
-V. Riversione
-anticipata
-1. Condizioni
 
-Se il superficiario eccede gravemente nel suo diritto reale o viola gli
-obblighi contrattuali, il proprietario del fondo può provocare la riversione anticipata, domandando il trasferimento a sè del diritto di superficie, con tutti i diritti e gli oneri.
-Art. 779g546
+562
+563
+564
+565
+566
 
-2. Esercizio
-
-1 Il diritto di riversione può essere esercitato solo se una equa inden-
-
-nità è pagata per le costruzioni devolute al proprietario del fondo; per
-il calcolo dell’indennità, la colpa del superficiario può essere considerata motivo di riduzione.
-2 Il diritto di superficie è trasferito al proprietario del fondo solo quan-
-
-do l’indennità è pagata o garantita.
-542
-543
-544
-
-545
-546
-
-220
+222
 
 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
 FF 1963 537).
-Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
-FF 1963 537).
-Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537). Abrogato dal
-n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto
-dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
 FF 1963 537).
 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
@@ -15508,14 +15181,32 @@ Codice civile svizzero
 
 210
 
-Art. 779h547
+Art. 779e567
+Art. 779f568
+V. Riversione
+anticipata
+1. Condizioni
+
+Se il superficiario eccede gravemente nel suo diritto reale o viola gli
+obblighi contrattuali, il proprietario del fondo può provocare la riversione anticipata, domandando il trasferimento a sè del diritto di superficie, con tutti i diritti e gli oneri.
+Art. 779g569
+
+2. Esercizio
+
+1 Il diritto di riversione può essere esercitato solo se una equa inden-
+
+nità è pagata per le costruzioni devolute al proprietario del fondo; per
+il calcolo dell’indennità, la colpa del superficiario può essere considerata motivo di riduzione.
+2 Il diritto di superficie è trasferito al proprietario del fondo solo quando l’indennità è pagata o garantita.
+
+Art. 779h570
 3. Altri casi di
 applicazione
 
 Le disposizioni sull’esercizio del diritto di riversione sono applicabili a
 ogni diritto, che il proprietario del fondo si è riservato per lo scioglimento anticipato o la restituzione del diritto di superficie in caso di
 violazione di obblighi da parte del superficiario.
-Art. 779i548
+Art. 779i571
 
 VI. Garanzia
 per il canone
@@ -15527,21 +15218,43 @@ un’ipoteca
 
 garantire il canone del diritto di superficie mediante una ipoteca dell’importo massimo di tre prestazioni annue costituita sul diritto di
 superficie intavolato nel registro fondiario.
-2 Se
-
-il canone non consta di prestazioni annue uguali, l’ipoteca è
+2 Se il canone non consta di prestazioni annue uguali, l’ipoteca è
 iscritta per l’importo che, ripartendo uniformemente il canone, rappresenta tre prestazioni annue.
-Art. 779k549
 
+567
+
+568
+569
+570
+571
+
+Introdotto dal n. I della LF del 19 mar. 1965 (RU 1965 443; FF 1963 537). Abrogato dal
+n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), con effetto
+dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
+FF 1963 537).
+Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
+FF 1963 537).
+Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
+FF 1963 537).
+Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
+FF 1963 537).
+
+223
+
+210
+
+Codice civile svizzero
+
+Art. 779k572
 2. Iscrizione
 
 1 L’ipoteca può essere iscritta in ogni tempo durante l’esistenza del
-
 diritto di superficie e non è cancellata nel caso di realizzazione forzata.
 2 Nel rimanente, le disposizioni sulla costituzione dell’ipoteca degli
-
 artigiani e imprenditori sono applicabili per analogia.
-Art. 779l550
+
+Art. 779l573
 VII. Durata
 massima
 
@@ -15562,24 +15275,7 @@ la sorgente con una servitù di presa e di condotta dell’acqua sorgiva.
 2 Esso è cedibile e passa in eredità, salvo patto contrario.
 3 Trattandosi di un diritto per sé stante e permanente, può essere iscrit-
 
-to551 nel registro come fondo.
-547
-
-Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
-FF 1963 537).
-548 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
-FF 1963 537).
-549 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
-FF 1963 537).
-550 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
-FF 1963 537).
-
-221
-
-210
-
-Codice civile svizzero
-
+to574 nel registro come fondo.
 Art. 781
 E. Altre servitù
 
@@ -15593,39 +15289,51 @@ al transito.
 determina secondo i bisogni ordinari degli aventi diritto.
 3 Soggiacciono del resto alle disposizioni sulle servitù fondiarie.
 
-Art. 781a552
+Art. 781a575
 F. Misure
 giudiziarie
+
+572
 
 Ai titolari di una servitù iscritti nel registro fondiario si applicano per
 analogia le disposizioni concernenti le misure giudiziarie in caso di
 proprietario irreperibile o in caso di persona giuridica o altro soggetto
 giuridico privi degli organi prescritti.
 
+Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
+FF 1963 537).
+573 Introdotto dal n. I della LF del 19 mar. 1965, in vigore dal 1° lug. 1965 (RU 1965 443;
+FF 1963 537).
+574 Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
+575 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+224
+
+Codice civile svizzero
+
+210
+
 Capo terzo: Degli oneri fondiari
 Art. 782
 A. Oggetto
 
 1 L’onere fondiario assoggetta il proprietario attuale di un fondo ad
+
 una prestazione a favore di un avente diritto, per la quale risponde col
 solo fondo.
 2 Quale avente diritto può essere designato il proprietario di un altro
-
 fondo.
-3 Fatti salvi gli oneri di diritto pubblico, l’onere fondiario può consi-
-
-stere solo in una prestazione dipendente dalla natura economica del
+3 Fatti salvi gli oneri di diritto pubblico, l’onere fondiario può consistere solo in una prestazione dipendente dalla natura economica del
 fondo gravato o destinata ai bisogni economici del fondo a favore del
-quale è costituito.553
+quale è costituito.576
+
 Art. 783
 B. Costituzione
 ed estinzione
 I. Costituzione
 1. Iscrizione e
 modi di acquisto
-
-551
-552
 
 1 Per la costituzione dell’onere fondiario è necessaria l’iscrizione nel
 
@@ -15634,41 +15342,43 @@ registro fondiario.
 
 determinata in moneta svizzera, il quale valore, ove trattisi di prestazioni periodiche, corrisponderà, salvo patto contrario, a venti volte la
 prestazione di un anno.
-
-Nel testo tedesco «aufgenommen» e in quello francese «immatriculée», ossia «intavolato».
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-553 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-222
-
-210
-
-Codice civile svizzero
-
 3 Per l’acquisto e l’iscrizione valgono, salvo contraria disposizione, le
 
 norme sulla proprietà fondiaria.
-Art. 784554
+Art. 784577
 2. Oneri di
 diritto pubblico
 
 Le disposizioni concernenti le ipoteche legali di diritto cantonale sono
 applicabili per analogia alla costituzione degli oneri fondiari di diritto
 pubblico e ai loro effetti nei confronti dei terzi di buona fede.
-Art. 785555
+Art. 785578
 Art. 786
 
 II. Estinzione
 1. In genere
 
 1 L’onere fondiario si estingue con la cancellazione dell’iscrizione o
-
 con la perdita totale del fondo gravato.
+
+576
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+577 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+578 Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+225
+
+210
+
+Codice civile svizzero
+
 2 La rinuncia, il riscatto e le altre cause di estinzione danno un’azione
 
-al proprietario del fondo gravato per chiedere dal debitore556 che
+al proprietario del fondo gravato per chiedere dal debitore579 che
 l’iscrizione sia cancellata.
 Art. 787
 2. Riscatto
@@ -15677,8 +15387,8 @@ del creditore
 
 1 Il creditore può chiedere il riscatto dell’onere fondiario a norma del
 
-contratto e inoltre:557
-1.558 se il fondo gravato è diviso ed egli non accetta il trasferimento
+contratto e inoltre:580
+1.581 se il fondo gravato è diviso ed egli non accetta il trasferimento
 del debito sulle singole parti;
 2.
 
@@ -15691,34 +15401,10 @@ se il debitore è in arretrato delle prestazioni di tre anni.
 2 Se chiede il riscatto a causa della divisione del fondo, il creditore
 
 deve disdire l’onere fondiario, con preavviso di un anno, entro un
-mese dal giorno in cui il trasferimento del debito è divenuto definitivo.559
+mese dal giorno in cui il trasferimento del debito è divenuto definitivo.582
 Art. 788
 b. Da parte
 del debitore
-554
-555
-556
-557
-558
-559
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Nel testo tedesco «Berechtigte» e in quello francese «créancier», ossia «creditore».
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-223
-
-210
-
-Codice civile svizzero
 
 1 Il debitore può chiedere il riscatto dell’onere fondiario a norma del
 
@@ -15732,26 +15418,40 @@ se l’avente diritto non rispetta il contratto costitutivo dell’onere;
 dopo trent’anni dalla costituzione, anche se l’onere fu convenuto per una durata maggiore od in perpetuo.
 
 2 Se il riscatto ha luogo dopo trent’anni, esso deve essere preceduto in
-
 ogni caso dalla disdetta di un anno.
-3 Non può essere chiesto il riscatto quando l’onere fondiario sia colle-
+3 Non può essere chiesto il riscatto quando l’onere fondiario sia collegato con una servitù prediale non riscattabile.
 
-gato con una servitù prediale non riscattabile.
 Art. 789
 c. Prezzo
 del riscatto
 
+579
+580
+
 Il riscatto si fa per la somma iscritta nel registro come valore totale
 dell’onere fondiario, riservata la prova del minor valore effettivo.
 
+Nel testo tedesco «Berechtigte» e in quello francese «créancier», ossia «creditore».
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+581 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+582 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+226
+
+Codice civile svizzero
+
+210
+
+Art. 790
 3. Prescrizione
 
 1 Gli oneri fondiari non si prescrivono.
-
-Art. 790
 2 La singola prestazione soggiace alla prescrizione dal momento in cui
-diventa un debito personale dell’obbligato.
 
+diventa un debito personale dell’obbligato.
 Art. 791
 C. Effetti
 I. Diritto del
@@ -15774,18 +15474,7 @@ debitore dell’onere.
 2 Se il fondo è diviso, i proprietari delle singole parti diventano debi-
 
 tori dell’onere. Il debito è trasferito sulle singole parti secondo le
-disposizioni concernenti la divisione dei fondi gravati da ipoteca.560
-
-560
-
-224
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-210
-
-Codice civile svizzero
+disposizioni concernenti la divisione dei fondi gravati da ipoteca.583
 
 Titolo ventesimosecondo: Del pegno immobiliare
 Capo primo: Disposizioni generali
@@ -15793,27 +15482,33 @@ Art. 793
 A. Condizioni
 I. Specie
 
-1 Il pegno immobiliare può essere costituito come ipoteca o come car-
-
-tella ipotecaria.561
-2 Non
-
-è ammessa la costituzione di pegno immobiliare sotto altra
-
+1 Il pegno immobiliare può essere costituito come ipoteca o come cartella ipotecaria.584
+2 Non è ammessa la costituzione di pegno immobiliare sotto altra
 forma.
+
 Art. 794
 II. Forma
 1. Importo
 
 1 Nella costituzione del pegno immobiliare dev’essere in ogni caso
-
 determinato l’importo del credito in moneta svizzera.
-2 Se
-
-l’obbligazione è indeterminata, deve essere indicato l’importo
+2 Se l’obbligazione è indeterminata, deve essere indicato l’importo
 massimo della garanzia immobiliare per tutte le pretese del creditore.
-Art. 795
 
+583
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+584 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+227
+
+210
+
+Codice civile svizzero
+
+Art. 795
 2. Interesse
 
 1 Gli interessi possono essere fissati liberamente, riservate le disposi-
@@ -15844,22 +15539,11 @@ care il fondo dato in pegno.
 2 Le parti di un fondo non possono essere costituite in pegno prima che
 
 la divisione sia iscritta nel registro fondiario.
-
-561
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-225
-
-210
-
-Codice civile svizzero
-
 Art. 798
 b. Più fondi
 
 1 Il pegno immobiliare può essere costituito per il medesimo credito
+
 sopra più fondi, se questi appartengono al medesimo proprietario o
 sono proprietà di più condebitori solidali.
 2 In tutti gli altri casi, a costituire più fondi in pegno per il medesimo
@@ -15869,11 +15553,11 @@ parte.
 3 Salvo patto contrario, l’onere è ripartito in proporzione del valore di
 
 ogni fondo.
-Art. 798a562
+Art. 798a585
 3. Fondi agricoli
 
 La costituzione in pegno dei fondi agricoli è inoltre retta dalla legge
-federale del 4 ottobre 1991563 sul diritto fondiario rurale.
+federale del 4 ottobre 1991586 sul diritto fondiario rurale.
 
 B. Costituzione
 ed estinzione
@@ -15883,12 +15567,25 @@ I. Costituzione
 1 Il
 
 Art. 799
+
+585
+
 pegno immobiliare nasce coll’iscrizione nel registro fondiario,
 riservate le eccezioni stabilite dalla legge.
 
-2 Il negozio giuridico di costituzione del pegno immobiliare richiede
+Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal
+1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
+586 RS 211.412.11
 
-per la sua validità l’atto pubblico.564
+228
+
+Codice civile svizzero
+
+210
+
+2 Il negozio giuridico di costituzione del pegno immobiliare richiede
+per la sua validità l’atto pubblico.587
+
 Art. 800
 2. Proprietà
 collettiva
@@ -15908,21 +15605,6 @@ con la perdita totale del fondo.
 2 L’estinzione a seguito di espropriazione è regolata dalle relative leggi
 
 della Confederazione e dei Cantoni.
-
-562
-
-Introdotto dall’art. 92 n. 1 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal
-1° gen. 1994 (RU 1993 1410; FF 1988 III 821).
-563 RS 211.412.11
-564 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-226
-
-Codice civile svizzero
-
-210
-
 Art. 802
 III. Pegni
 immobiliari
@@ -15936,27 +15618,38 @@ pegno
 
 sorveglianza di pubbliche autorità, i diritti di pegno gravanti sui fondi
 ceduti devono essere trasferiti sopra i fondi dati in sostituzione e conservano il loro grado.
-2 Quando un fondo sia assegnato in luogo di più fondi che erano gra-
-
-vati per crediti diversi, o che non erano tutti gravati, i diritti di pegno si
+2 Quando un fondo sia assegnato in luogo di più fondi che erano gravati per crediti diversi, o che non erano tutti gravati, i diritti di pegno si
 trasferiscono su tutto il nuovo fondo, conservando possibilmente il
 loro grado originario.
+
 Art. 803
 2. Disdetta
 del debitore
 
 Il debitore può riscattare i diritti di pegno esistenti sopra i fondi compresi nel raggruppamento, all’atto della sua esecuzione, con un preavviso di tre mesi.
+Art. 804
 
 3. Indennità
 
 1 Il danaro pagato come indennità per fondi gravati da pegno, è distri-
 
-Art. 804
 buito ai creditori pignoratizi secondo il loro grado, o proporzionalmente al totale dei loro crediti, se sono nel medesimo grado.
 2 Se l’indennità supera la ventesima parte del credito pignoratizio o se
 
 il nuovo fondo non offre più una sufficiente garanzia, il denaro non
 può essere versato al debitore senza il consenso dei creditori.
+
+587
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+229
+
+210
+
+Codice civile svizzero
+
 Art. 805
 C. Effetti
 del pegno
@@ -15982,29 +15675,18 @@ II. Pigioni e fitti
 estende anche ai crediti per pigioni e fitti decorrenti dopo introdotta
 l’esecuzione per realizzazione del pegno o dopo la dichiarazione di
 fallimento del debitore, fino alla realizzazione.
-2 Tale diritto è opponibile ai locatari dal momento in cui fu loro noti-
-
-ficata l’esecuzione o fu pubblicato il fallimento.
+2 Tale diritto è opponibile ai locatari dal momento in cui fu loro notificata l’esecuzione o fu pubblicato il fallimento.
 3 Le convenzioni con cui il proprietario avesse disposto delle mercedi
 
-non ancora scadute ed i pignoramenti di queste da parte di altri credi227
-
-210
-
-Codice civile svizzero
-
-tori, non sono opponibili al creditore pignoratizio, che avesse promosso l’esecuzione in via di realizzazione del pegno, prima della scadenza
+non ancora scadute ed i pignoramenti di queste da parte di altri creditori, non sono opponibili al creditore pignoratizio, che avesse promosso l’esecuzione in via di realizzazione del pegno, prima della scadenza
 delle mercedi stesse.
 Art. 807
 III. Prescrizione
 
 I crediti garantiti da pegno immobiliare iscritto non sono soggetti a
 prescrizione.
-Art. 808
 
-IV.
-Provvedimenti
-conservativi
+IV. Provvedimenti conservativi
 1. In caso di
 deprezzamento
 a. Misure
@@ -16012,20 +15694,31 @@ di difesa
 
 1 Se il proprietario diminuisce il valore del pegno, il creditore può far-
 
+Art. 808
 gli interdire dal giudice ogni ulteriore atto pregiudicevole.
 2 Il creditore può farsi autorizzare dal giudice a prendere egli medesi-
 
 mo le misure opportune e, se c’è pericolo nel ritardo, può agire anche
 senza autorizzazione.
 3 Il creditore può pretendere dal proprietario il rimborso delle relative
-
 spese e ha per esse un diritto di pegno sul fondo. Tale diritto nasce
 senza iscrizione nel registro fondiario e prevale su ogni altro onere
-iscritto.565
-4 Se supera l’importo di 1000 franchi e non è stato iscritto entro quat-
+iscritto.588
 
-tro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai
-terzi che si riferiscono in buona fede al registro fondiario.566
+588
+
+230
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+Codice civile svizzero
+
+210
+
+4 Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai
+terzi che si riferiscono in buona fede al registro fondiario.589
+
 Art. 809
 b. Garanzia,
 ripristino dello
@@ -16042,37 +15735,20 @@ anteriore.
 
 giudice, può pretendere il pagamento di una parte del credito sufficiente a garantirlo.
 Art. 810
-2.
-Deprezzamento
-senza colpa
+2. Deprezzamento senza colpa
 
 1 I deprezzamenti che si verificano senza colpa del proprietario con-
 
 feriscono al creditore il diritto alle garanzie od al pagamento parziale,
 solo in quanto il proprietario sia risarcito del danno.
 2 Tuttavia il creditore può prendere le misure opportune per togliere o
-
 evitare il deprezzamento. Per le spese incorse a tal fine ha un diritto di
-565
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-566 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-228
-
-Codice civile svizzero
-
-210
-
 pegno sul fondo, senza responsabilità personale del proprietario. Tale
 diritto nasce senza iscrizione nel registro fondiario e prevale su ogni
-altro onere iscritto.567
-3 Se supera l’importo di 1000 franchi e non è stato iscritto entro quat-
+altro onere iscritto.590
+3 Se supera l’importo di 1000 franchi e non è stato iscritto entro quattro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai
+terzi che si riferiscono in buona fede al registro fondiario.591
 
-tro mesi dalla fine delle misure, il diritto di pegno non è opponibile ai
-terzi che si riferiscono in buona fede al registro fondiario.568
 Art. 811
 3. Alienazione
 di parcelle
@@ -16086,6 +15762,21 @@ Art. 812
 V. Oneri ulteriori 1 La rinuncia del proprietario del fondo costituito in pegno al diritto di
 
 imporre altri oneri sul medesimo, è nulla.
+589
+
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+590 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+591 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+231
+
+210
+
+Codice civile svizzero
+
 2 Se dopo il pegno viene costituito sul fondo una servitù od un onere
 
 fondiario senza il consenso del creditore, il pegno ha la precedenza sul
@@ -16117,20 +15808,6 @@ tra i posti
 
 grado, il creditore di grado posteriore non ha diritto di subentrare nel
 posto anteriore rimasto vacante per cancellazione.
-
-567
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-568 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-229
-
-210
-
-Codice civile svizzero
-
 2 Il proprietario può costituire un nuovo diritto di pegno nello stesso
 
 grado di quello estinto.
@@ -16148,9 +15825,7 @@ minore di quella iscritta, il ricavo del pegno, in caso di realizzazione, è
 attribuito ai creditori pignoratizi effettivi secondo il loro grado, senza
 riguardo ai posti rimasti vacanti.
 
-VII.
-Realizzazione
-del pegno
+VII. Realizzazione del pegno
 1. Modo
 
 1 Il creditore ha il diritto di essere pagato sul ricavo del fondo nel caso
@@ -16164,7 +15839,15 @@ decadere in proprietà del creditore, è nullo.
 
 3 Se più fondi sono costituiti in pegno per il medesimo credito, l’ese-
 
-cuzione in via di realizzazione del pegno deve essere intrapresa simultaneamente su tutti, ma la realizzazione sarà compiuta solo nella misura ritenuta necessaria dall’ufficio delle esecuzioni.
+cuzione in via di realizzazione del pegno deve essere intrapresa simul-
+
+232
+
+210
+
+Codice civile svizzero
+
+taneamente su tutti, ma la realizzazione sarà compiuta solo nella misura ritenuta necessaria dall’ufficio delle esecuzioni.
 Art. 817
 2. Riparto del
 ricavo
@@ -16189,25 +15872,14 @@ per il credito capitale;
 
 per le spese dell’esecuzione e per gli interessi di mora;
 
-3.569 per tre interessi annuali scaduti all’epoca della dichiarazione di
+3.592 per tre interessi annuali scaduti all’epoca della dichiarazione di
 fallimento o della domanda di realizzazione e per gli interessi
 decorsi dall’ultima scadenza; la cartella ipotecaria garantisce il
 creditore soltanto per gli interessi effettivamente dovuti.
-569
-
-230
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Codice civile svizzero
-
-210
-
 2 L’interesse originariamente convenuto non può essere elevato oltre il
 
 cinque per cento a pregiudizio dei creditori pignoratizi posteriori.
-Art. 819570
+Art. 819593
 4. Garanzia
 per le spese di
 conservazione
@@ -16233,6 +15905,20 @@ del suolo
 miglioramenti compiuti col concorso di pubbliche autorità, il proprietario può far iscrivere per l’importo della sua parte di spese, a favore
 dei suoi creditori, un diritto di pegno prevalente ad ogni altro onere
 iscritto.
+
+592
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+593 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+233
+
+210
+
+Codice civile svizzero
+
 2 Se il miglioramento è stato compiuto senza sussidio dello Stato, il
 
 proprietario non può far iscrivere questo credito per una somma maggiore dei due terzi della detta spesa.
@@ -16258,25 +15944,12 @@ d’assicurazione
 prietario del fondo assicurato senza il consenso di tutti i creditori
 garantiti sul fondo.
 2 Quando però sia data garanzia sufficiente, la somma deve essere
-
 rimessa al proprietario per la ricostituzione del fondo soggetto al
 pegno.
-
-570
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-231
-
-210
-
-Codice civile svizzero
-
 3 Sono riservate del resto le prescrizioni dei Cantoni sopra l’assicura-
 
 zione contro gli incendi.
-Art. 823571
+Art. 823594
 X. Creditore
 irreperibile
 
@@ -16290,7 +15963,6 @@ A. Scopo
 e carattere
 
 1 Qualsiasi credito, presente, futuro od anche solamente possibile può
-
 essere garantito con ipoteca.
 2 Non è necessario che il fondo ipotecato sia proprietà del debitore.
 
@@ -16298,13 +15970,23 @@ Art. 825
 B. Costituzione
 ed estinzione
 I. Costituzione
+594
+
+234
 
 1 L’ipoteca è costituita in un posto di pegno determinato, anche pei
 
 crediti di somma variabile od indeterminata, e conserva il suo grado,
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+Codice civile svizzero
+
+210
+
 secondo la iscrizione nel registro fondiario, malgrado qualsiasi variazione del credito.
 2 Il creditore può ottenere, a richiesta, un estratto del registro fondiario
-
 relativo all’ipoteca iscritta, il quale però vale soltanto come mezzo di
 prova e non come cartavalore.
 3 Questo mezzo di prova può essere sostituito da un certificato d’iscrizione sul contratto.
@@ -16329,17 +16011,6 @@ autorizzato all’estinzione del debito.
 
 2 Pagando il creditore, il proprietario è surrogato nei di lui diritti.
 
-571
-
-232
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Codice civile svizzero
-
-210
-
 Art. 828
 3. Purgazione
 delle ipoteche
@@ -16352,12 +16023,10 @@ sonalmente responsabile per i debiti che lo gravano, e finché non sia
 promossa un’esecuzione, a purgare il fondo stesso dalle ipoteche che
 ne sorpassano il valore, pagando ai creditori il prezzo d’acquisto, od in
 caso di acquisto a titolo gratuito, il valore ch’egli attribuisce al fondo.
-2 Egli deve notificare per iscritto ai creditori la sua offerta col preav-
-
-viso di sei mesi.
+2 Egli deve notificare per iscritto ai creditori la sua offerta col preavviso di sei mesi.
 3 Il prezzo offerto è ripartito fra i creditori secondo il grado dei loro
-
 crediti.
+
 Art. 829
 b. Incanti
 pubblici
@@ -16366,13 +16035,18 @@ pubblici
 
 l’acquirente ed anticipandone le spese, che il fondo gravato sia venduto agli incanti pubblici, i quali avranno luogo, previa pubblicazione,
 entro un altro mese dalla richiesta.
-2 Essendo raggiunto un prezzo maggiore di quello d’acquisto od offer-
-
-to, la purgazione avviene in base a questo maggior prezzo.
+2 Essendo raggiunto un prezzo maggiore di quello d’acquisto od offerto, la purgazione avviene in base a questo maggior prezzo.
 3 Le spese degli incanti pubblici sono a carico dell’acquirente se fu
 
 raggiunto un prezzo maggiore; in caso diverso, a carico dei creditori
 istanti.
+
+235
+
+210
+
+Codice civile svizzero
+
 Art. 830
 c. Stima officiale
 
@@ -16385,6 +16059,7 @@ Art. 831
 La disdetta del creditore per il pagamento non è efficace in confronto
 del proprietario del fondo ipotecato ove non sia data tanto a lui quanto
 al debitore.
+Art. 832
 
 C. Effetti
 dell’ipoteca
@@ -16396,39 +16071,27 @@ totale
 
 1 In caso di alienazione totale del fondo ipotecato, i vincoli del debito-
 
-Art. 832
+2. Frazionamento del fondo
+
+1 In caso di alienazione parziale del fondo ipotecato, o di uno tra più
+
 re e del fondo rimangono invariati, salvo convenzione contraria.
 2 Nel caso però in cui il nuovo proprietario si sia assunto di pagare il
 
 debito ipotecario, il primo debitore è liberato, se il creditore non gli
 dichiara per iscritto entro il termine di un anno di tenerlo ancora obbligato.
-
-233
-
-210
-
-Codice civile svizzero
-
 Art. 833
-2.
-Frazionamento
-del fondo
-
-1 In caso di alienazione parziale del fondo ipotecato, o di uno tra più
-
 fondi ipotecati del medesimo proprietario ed in caso di divisione, il
 vincolo dell’ipoteca, in difetto di accordo speciale, dev’essere suddiviso in modo che ogni parte rimanga gravata proporzionalmente al suo
 valore.
 2 Il creditore che non accetta questo riparto può domandare, entro un
-
 mese dal giorno in cui divenne definitivo, che il credito gli sia pagato
 entro un anno.
 3 Se gli acquirenti si sono assunti l’obbligo di pagare i debiti gravanti
-
 le loro parti, il primo debitore è liberato, ove il creditore non gli dichiari per iscritto entro il termine di un anno di tenerlo ancora obbligato.
+
 Art. 834
-3.
-Comunicazione
+3. Comunicazione
 dell’assunzione
 del debito
 
@@ -16442,10 +16105,16 @@ Art. 835
 II. Cessione
 del credito
 
+236
+
 La cessione del credito ipotecario non richiede per la sua validità
 l’iscrizione nel registro.
-Art. 836572
 
+210
+
+Codice civile svizzero
+
+Art. 836595
 D. Ipoteche
 legali
 I. Di diritto
@@ -16463,18 +16132,7 @@ buona fede al registro fondiario se non vi sono state iscritte entro quattro mes
 entro due anni dalla nascita dello stesso.
 3 Sono fatte salve le normative cantonali più restrittive.
 
-572
-
-234
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-210
-
-Codice civile svizzero
-
-Art. 837573
+Art. 837596
 II. Di diritto
 privato federale
 1. Casi
@@ -16497,21 +16155,33 @@ opere, per la demolizione delle stesse, il montaggio di impalcature, il consolid
 fondo, e ciò sopra il fondo stesso, se il debitore è il proprietario, un artigiano o un imprenditore, un conduttore, un affittuario o un altro titolare di diritti sul fondo.
 
 2 Qualora il debitore dei crediti degli artigiani o degli imprenditori sia
-
 un conduttore, un affittuario o un altro titolare di diritti sul fondo, il
 diritto di ottenere la costituzione di un’ipoteca legale sussiste soltanto
 se il proprietario del fondo ha acconsentito all’esecuzione dei lavori.
 3 Gli aventi diritto non possono rinunciare preventivamente ai diritti di
-
 ipoteca legale di cui al presente articolo.
+
 Art. 838
 2. Venditori,
 coeredi, ecc.
 
 L’iscrizione dell’ipoteca del venditore, dei coeredi o dei membri di
 un’indivisione dev’essere fatta al più tardi entro tre mesi dalla trasmissione della proprietà.
-Art. 839574
 
+595
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+596 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+237
+
+210
+
+Codice civile svizzero
+
+Art. 839597
 3. Artigiani e
 imprenditori
 a. Iscrizione
@@ -16530,19 +16200,6 @@ credito preteso.
 
 tivo e se il debito del proprietario non deriva da obblighi contrattuali,
 questi risponde verso gli artigiani o imprenditori, per i crediti riconosciuti o giudizialmente accertati, secondo le disposizioni sulla fideiussione semplice, purché il credito gli sia stato notificato per scritto nei
-573
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-574 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-235
-
-210
-
-Codice civile svizzero
-
 quattro mesi dal compimento del lavoro con esplicito richiamo alla
 fideiussione legale.
 5 Nel caso in cui sia controverso se il fondo appartenga al patrimonio
@@ -16550,26 +16207,38 @@ fideiussione legale.
 amministrativo, l’artigiano o l’imprenditore può, nei quattro mesi dal
 compimento del lavoro, chiedere l’iscrizione provvisoria della sua ipoteca nel registro fondiario.
 6 Se è accertato con sentenza che il fondo appartiene al patrimonio
-
 amministrativo, l’iscrizione provvisoria dell’ipoteca è cancellata. Questa è sostituita dalla fideiussione legale, purché siano adempiute le
 condizioni di cui al capoverso 4. Il termine è considerato osservato con
 l’iscrizione provvisoria dell’ipoteca.
+
 Art. 840
 b. Grado
 
 Essendo iscritte più ipoteche legali di artigiani ed imprenditori esse
 danno eguale diritto ai creditori di essere soddisfatti sul pegno, anche
 se le iscrizioni sieno di diversa data.
+Art. 841
 
 c. Privilegio
 
 1 Se nella realizzazione del pegno i crediti degli artigiani od imprendi-
 
-Art. 841
 tori subiscono una perdita, la differenza dovrà essere risarcita sulla
 quota del ricavo assegnata ai creditori pignoratizi anteriori, dedotto il
 valore del suolo, in quanto questi potevano riconoscere che la costituzione dei loro diritti di pegno tornava di pregiudizio agli artigiani ed
 imprenditori.
+
+597
+
+238
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+Codice civile svizzero
+
+210
+
 2 Se il creditore di grado anteriore aliena il suo titolo di pegno, egli
 
 deve compensare gli artigiani ed imprenditori di ciò che perdono per il
@@ -16579,7 +16248,7 @@ fatto dell’alienazione.
 fondiario ad istanza di un interessato, non si possono inscrivere, fino a
 decorrenza del termine, altri pegni immobiliari fuorché le ipoteche.
 
-Capo terzo:575 Della cartella ipotecaria
+Capo terzo:598 Della cartella ipotecaria
 Art. 842
 A. Disposizioni
 generali
@@ -16589,25 +16258,12 @@ credito derivante
 dal rapporto
 fondamentale
 
-575
-
-236
-
 1 La cartella ipotecaria costituisce un credito personale garantito da
-
 pegno immobiliare.
 2 Salvo diversa convenzione, il credito risultante dalla cartella ipoteca-
 
 ria sussiste, se del caso, accanto a quello da garantire derivante dal
 rapporto fondamentale tra il creditore e il debitore.
-
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Codice civile svizzero
-
-210
-
 3 Per quanto concerne il credito risultante dalla cartella ipotecaria, il
 
 debitore può opporre al creditore e ai suoi aventi causa che non siano
@@ -16633,9 +16289,20 @@ Art. 845
 IV. Alienazione,
 divisione
 
-Per le conseguenze dell’alienazione e della divisione del fondo valgono le disposizioni relative all’ipoteca.
-Art. 846
+598
 
+Per le conseguenze dell’alienazione e della divisione del fondo valgono le disposizioni relative all’ipoteca.
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+239
+
+210
+
+Codice civile svizzero
+
+Art. 846
 1 Il credito risultante dalla cartella ipotecaria non può riferirsi al rapV. Credito
 risultante dalla
 cartella ipoteca- porto fondamentale né implicare condizioni o controprestazioni.
@@ -16649,7 +16316,6 @@ Art. 847
 2. Disdetta
 
 1 Salvo diversa convenzione, il creditore o il debitore può disdire la
-
 cartella ipotecaria per la fine di un mese con preavviso di sei mesi.
 2 Una tale convenzione non può accordare al creditore un termine di
 
@@ -16661,18 +16327,12 @@ della buona fede
 Il credito risultante dalla cartella ipotecaria e il diritto di pegno sussistono a norma dell’iscrizione per chiunque in buona fede si sia riferito
 al registro fondiario.
 
-237
-
-210
-
-Codice civile svizzero
-
-Art. 849
 VII. Eccezioni
 del debitore
 
 1 Il debitore può far valere soltanto le eccezioni risultanti dall’iscri-
 
+Art. 849
 zione nel registro fondiario e quelle che gli spettano personalmente
 contro il creditore procedente nonché, per la cartella ipotecaria documentale, quelle risultanti dal titolo.
 2 Le convenzioni che prevedono clausole accessorie relative al credito
@@ -16681,17 +16341,26 @@ risultante dalla cartella ipotecaria sono opponibili all’acquirente di
 buona fede della stessa soltanto se risultano dal registro fondiario e,
 per la cartella ipotecaria documentale, anche dal titolo.
 Art. 850
-VIII. Procuratore 1 Nell’ambito della costituzione delle cartelle ipotecarie può essere
+VIII. Procuratore 1 Nell’ambito della costituzione delle
 
+cartelle ipotecarie può essere
 designato un procuratore. Questi è incaricato di fare e ricevere i pagamenti, di ricevere le notificazioni, di accordare gli svincoli del pegno
 e, in generale, di provvedere con ogni diligenza e imparzialità alla
 tutela dei diritti dei creditori, del debitore e del proprietario.
+
 2 Il nome del procuratore deve figurare nel registro fondiario e nel
 
 titolo di pegno.
 3 Se la procura cessa e gli interessati non riescono ad accordarsi, il
 
 giudice prende le misure necessarie.
+
+240
+
+210
+
+Codice civile svizzero
+
 Art. 851
 IX. Luogo di
 pagamento
@@ -16722,12 +16391,6 @@ fede della cartella ipotecaria.
 Art. 853
 XI. Pagamento
 integrale
-
-238
-
-210
-
-Codice civile svizzero
 
 Se il debito risultante dalla cartella ipotecaria è integralmente pagato, il
 debitore può esigere che il creditore:
@@ -16766,6 +16429,12 @@ Art. 856
 te i quali non sono stati chiesti gli interessi, il proprietario del fondo
 gravato può esigere che il giudice diffidi pubblicamente il creditore ad
 annunciarsi entro sei mesi.
+241
+
+210
+
+Codice civile svizzero
+
 2 Se il creditore non si annuncia entro tale termine e se dalle indagini
 
 risulta che secondo ogni probabilità il credito non sussiste più, il giudice ordina:
@@ -16796,13 +16465,6 @@ fondiario.
 
 Art. 858
 nuovo creditore nel registro fondiario, effettuata in base a una dichiarazione scritta del creditore precedente.
-
-239
-
-210
-
-Codice civile svizzero
-
 2 Il debitore può eseguire le proprie prestazioni con effetto liberatorio
 
 soltanto pagando al creditore iscritto nel registro fondiario.
@@ -16817,7 +16479,6 @@ e usufrutto
 zione del creditore pignoratizio nel registro fondiario, effettuata in
 base a una dichiarazione scritta del creditore iscritto.
 2 Il pignoramento avviene mediante iscrizione della restrizione della
-
 facoltà di disporre nel registro fondiario.
 3 L’usufrutto è costituito mediante iscrizione nel registro fondiario.
 
@@ -16837,6 +16498,13 @@ designati il portatore o una determinata persona, segnatamente il proprietario d
 3 L’iscrizione produce gli effetti della cartella ipotecaria già prima
 
 della confezione del titolo.
+
+242
+
+Codice civile svizzero
+
+210
+
 Art. 861
 2. Titolo
 di pegno
@@ -16865,25 +16533,17 @@ riferito in buona fede.
 3 Chi ha acquistato il titolo in buona fede ha tuttavia diritto al risarci-
 
 mento dei danni secondo le norme concernenti il registro fondiario.
-
-240
-
-210
-
-Codice civile svizzero
-
 Art. 863
 III. Diritti del
 creditore
 1. Esercizio
 
 1 Il credito risultante da una cartella ipotecaria documentale non può
-
 essere alienato, dato in pegno o in qualsiasi modo negoziato se non
 con il possesso del titolo.
 2 Rimane salvo il diritto di far valere il credito nei casi in cui il titolo
-
 sia stato annullato o non sia ancora stato rilasciato.
+
 Art. 864
 2. Trasmissione
 
@@ -16894,8 +16554,7 @@ documentale occorre la consegna del titolo all’acquirente.
 
 sione sul titolo, con l’indicazione dell’acquirente.
 Art. 865
-IV.
-Annullamento
+IV. Annullamento
 
 1 Qualora un titolo sia stato smarrito o sia stato distrutto senza inten-
 
@@ -16906,8 +16565,14 @@ e chiedere il pagamento o, se il credito non è ancora esigibile, il rilascio di
 mento dei titoli al portatore previa diffida a produrre il titolo entro sei
 mesi.
 3 Il debitore può, nello stesso modo, chiedere l’annullamento di un
-
 titolo pagato che è stato smarrito.
+
+243
+
+210
+
+Codice civile svizzero
+
 Art. 866 a 874
 Abrogati
 
@@ -16928,18 +16593,12 @@ mediante costituzione di un’ipoteca o di una cartella ipotecaria
 per l’intiero prestito, con designazione di un rappresentante dei
 creditori e del debitore;
 
-241
-
-210
-
-Codice civile svizzero
-
 2.
 
 mediante costituzione di un pegno immobiliare per l’intiero
 prestito a favore dell’istituto o della persona incaricata dell’emissione e la costituzione, a favore dei creditori delle obbligazioni, di un diritto di pegno sul titolo ipotecario complessivo.
 
-Art. 876 a 883576
+Art. 876 a 883599
 
 Titolo ventesimoterzo: Del pegno mobiliare
 Capo primo: Del pegno manuale e del diritto di ritenzione
@@ -16951,45 +16610,40 @@ I. Costituzione
 del creditore
 
 1 Salvo le eccezioni previste dalla legge, una cosa mobile può essere
-
 costituita in pegno soltanto col trasferimento del possesso al creditore
 pignoratizio.
 2 Chi in buona fede riceve la cosa in pegno acquista il diritto di pegno
 
 sulla stessa, riservati i diritti dei terzi derivanti da un possesso anteriore, ancorché il pignorante non ne avesse la libera disposizione.
 3 Il diritto di pegno non è costituito finché il datore del pegno conservi
-
 la cosa in suo esclusivo potere.
+
 Art. 885
 2. Pegno sul
 bestiame
 
+599
+
+244
+
 1 La costituzione di pegno sul bestiame senza trasferimento del pos-
 
 sesso può essere fatta soltanto a garanzia di crediti di istituti di prestito
-e società cooperative autorizzati a far tali operazioni dall’autorità competente del Cantone di domicilio e mediante iscrizione in un registro
-pubblico, notificata all’ufficio delle esecuzioni.
-2 La tenuta del registro è regolata dal Consiglio federale.577
-3 I Cantoni possono riscuotere tasse per le iscrizioni nel registro e per
-
-le operazioni connesse; essi designano i circondari e i funzionari
-incaricati della tenuta del registro.578
-
-576
 
 Abrogati dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-577 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1993 1404; FF 1988 III 821).
-578 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1993 1404; FF 1988 III 821).
-
-242
 
 Codice civile svizzero
 
 210
 
+e società cooperative autorizzati a far tali operazioni dall’autorità competente del Cantone di domicilio e mediante iscrizione in un registro
+pubblico, notificata all’ufficio delle esecuzioni.
+2 La tenuta del registro è regolata dal Consiglio federale.600
+3 I Cantoni possono riscuotere tasse per le iscrizioni nel registro e per
+
+le operazioni connesse; essi designano i circondari e i funzionari
+incaricati della tenuta del registro.601
 Art. 886
 3. Pegno
 posteriore
@@ -17033,10 +16687,23 @@ del creditore
 
 perdita della cosa impegnata, in quanto non provi che si è verificato
 senza sua colpa.
-
 2 Se il creditore di suo arbitrio ha alienato od ulteriormente impegnato
 
 la cosa, risponde di tutti i danni che ne derivano.
+
+600
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1993 1404; FF 1988 III 821).
+601 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1993 1404; FF 1988 III 821).
+
+245
+
+210
+
+Codice civile svizzero
+
 Art. 891
 III. Effetti
 1. Diritti del
@@ -17057,13 +16724,6 @@ della garanzia
 
 no essere consegnati dal creditore al proprietario, dal momento in cui
 cessano di essere parti costitutive della stessa.
-
-243
-
-210
-
-Codice civile svizzero
-
 3 Il pegno si estende ai frutti che al momento della realizzazione sono
 
 parti costitutive della cosa.
@@ -17109,7 +16769,13 @@ II. Eccezioni
 do la loro natura non possono essere realizzate.
 2 Il diritto di ritenzione è escluso quando sia incompatibile con una
 
-obbligazione assunta dal creditore, o con la disposizione data dal debitore prima o al momento della consegna della cosa, o coll’ordine pubblico.
+obbligazione assunta dal creditore, o con la disposizione data dal debi246
+
+Codice civile svizzero
+
+210
+
+tore prima o al momento della consegna della cosa, o coll’ordine pubblico.
 Art. 897
 III. Insolvenza
 
@@ -17121,18 +16787,10 @@ anche per i crediti non esigibili.
 la consegna della cosa, questo può far valere il diritto di ritenzione
 ancora che vi si opponga un’obbligazione precedentemente da lui
 assunta od una particolare disposizione del debitore.
-
-244
-
-Codice civile svizzero
-
-210
-
 Art. 898
 IV. Effetti
 
 1 Non adempiendo il debitore alle sue obbligazioni, il creditore può, se
-
 non è sufficientemente garantito, realizzare la cosa ritenuta, come se
 fosse un pegno manuale, previa diffidazione al debitore.
 2 Per la realizzazione di titoli di credito nominativi, l’ufficiale delle
@@ -17168,40 +16826,29 @@ pegno al debitore.
 
 scrittura di pegno, l’osservanza delle formalità prescritte per la loro
 trasmissione.
-Art. 901
-II. Per
-cartevalori
 
-1 Per la costituzione del pegno su titoli al portatore basta la loro con-
-
-segna al creditore pignoratizio.
-2 Per quella di altre cartevalori occorre la consegna del documento con
-
-la girata o la dichiarazione di cessione.
-3 La costituzione in pegno di titoli contabili è retta esclusivamente
-
-dalla legge del 3 ottobre 2008579 sui titoli contabili.580
-
-579
-580
-
-RS 957.1
-Introdotto dal n. 1 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-
-245
+247
 
 210
 
 Codice civile svizzero
 
+Art. 901
+II. Per cartevalori
+
+1 Per la costituzione del pegno su titoli al portatore basta la loro consegna al creditore pignoratizio.
+2 Per quella di altre cartevalori occorre la consegna del documento con
+
+la girata o la dichiarazione di cessione.
+3 La costituzione in pegno di titoli contabili è retta esclusivamente
+
+dalla legge del 3 ottobre 2008602 sui titoli contabili.603
 Art. 902
 III. Per titoli
 rappresentanti
 merci
 
 1 Il pegno di cartevalori che rappresentano delle merci conferisce il
-
 diritto di pegno sulle merci stesse.
 2 Se oltre alla cartavalore esiste uno speciale atto di pegno (warrant), la
 
@@ -17227,52 +16874,44 @@ solo alla prestazione corrente; il creditore non ha diritto alle prestazioni gi�
 2 Se però tali redditi accessori risultano da titoli speciali si ritengono
 
 compresi nel pegno in quanto siano formalmente impegnati essi medesimi e salvo patto contrario.
-Art. 905
-II.
-Rappresentanza
-di azioni e di
-quote sociali
-di una società a
-garanzia limitata
-costituite in
-pegno581
 
-1 Nelle assemblee generali, le azioni costituite in pegno sono rappre-
+602
+603
 
-sentate dall’azionista e non dal creditore pignoratizio.
-2 Nelle assemblee dei soci, le quote sociali di una società a garanzia
+248
 
-limitata costituite in pegno sono rappresentate dal socio e non dal
-creditore pignoratizio.582
-Art. 906
-
-1 Qualora la diligente amministrazione richieda la disdetta e la riscosIII.
-Amministrazione
-sione del credito impegnato, il creditore le può fare ed il creditore
-e riscossione
-
-pignoratizio può pretendere che le compia.
-
-2 Il debitore avvertito della costituzione del pegno, non può fare il
-
-pagamento ad uno di essi senza il consenso dell’altro.
-581
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-582 Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
-garanzia limitata; adeguamento del diritto della società anonima, della società
-cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
-1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-
-246
+RS 957.1
+Introdotto dal n. 1 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 
 Codice civile svizzero
 
 210
 
+Art. 905
+II. Rappresentanza di azioni e
+di quote sociali
+di una società a
+garanzia limitata
+costituite in
+pegno604
+
+1 Nelle assemblee generali, le azioni costituite in pegno sono rappre-
+
+III. Amministrazione e riscossione
+
+1 Qualora la diligente amministrazione richieda la disdetta e la riscos-
+
+sentate dall’azionista e non dal creditore pignoratizio.
+2 Nelle assemblee dei soci, le quote sociali di una società a garanzia
+
+limitata costituite in pegno sono rappresentate dal socio e non dal
+creditore pignoratizio.605
+Art. 906
+sione del credito impegnato, il creditore le può fare ed il creditore
+pignoratizio può pretendere che le compia.
+2 Il debitore avvertito della costituzione del pegno, non può fare il
+pagamento ad uno di essi senza il consenso dell’altro.
 3 In difetto di consenso, egli deve depositare la somma dovuta.
 
 Capo terzo: Del prestito a pegno
@@ -17280,7 +16919,8 @@ Art. 907
 1 Chi intende esercitare un istituto di prestiti a pegno deve ottenere
 A. Istituti di
 prestiti a pegno
-l’autorizzazione del governo cantonale.
+l’autorizzazione
+del governo cantonale.
 I. Autorizzazione
 2 I Cantoni possono stabilire che questa autorizzazione sia data soltan-
 
@@ -17299,6 +16939,24 @@ determinato tempo, ma può essere rinnovata.
 2 L’autorizzazione può essere in ogni tempo revocata, se l’istituto non
 
 osserva le prescrizioni a cui è sottoposto il suo esercizio.
+
+604
+
+Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+605 Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+garanzia limitata; adeguamento del diritto della società anonima, della società
+cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
+1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+
+249
+
+210
+
+Codice civile svizzero
+
 Art. 909
 B. Prestito
 a pegno
@@ -17306,6 +16964,7 @@ I. Costituzione
 
 Il pegno è costituito con la consegna dell’oggetto impegnato
 all’istituto e col distacco della relativa polizza.
+Art. 910
 
 II. Effetti
 1. Vendita
@@ -17313,7 +16972,6 @@ del pegno
 
 1 Se il pegno non è riscattato nel termine convenuto, l’istituto può far
 
-Art. 910
 vendere l’oggetto dall’autorità, dopo aver diffidato con bando pubblico
 il debitore.
 2 L’istituto non può far valere un credito personale.
@@ -17331,13 +16989,6 @@ calcolo dell’eccedenza.
 3 Il diritto sull’eccedenza si prescrive in cinque anni dalla vendita della
 
 cosa.
-
-247
-
-210
-
-Codice civile svizzero
-
 Art. 912
 III. Riscatto
 del pegno
@@ -17369,33 +17020,25 @@ Art. 914
 C. Compera a
 patto di ricupera
 
+250
+
 La compera a patto di ricupera, professionalmente esercitata, è parificata al prestito a pegno.
 
+Codice civile svizzero
+
+210
+
+Art. 915
 D. Regolamenti
 cantonali
 
 1 I Cantoni possono emanare ulteriori disposizioni circa l’esercizio del
 
-Art. 915
 prestito a pegno.
-2 …583
+2 ...606
 
-Capo quarto: …
-Art. 916 a 918584
-
-583
-
-Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991
-(RU 1991 362; FF 1988 II 1149).
-584 Abrogati dall’art. 52 cpv. 2 della L del 25 giu. 1930 sulle obbligazioni fondiarie, con
-effetto dal 1° feb. 1931 (CS 2 732; BBl 1925 III 527, FF 1925 III 547).
-
-248
-
-Codice civile svizzero
-
-210
+Capo quarto: ...
+Art. 916 a 918607
 
 Parte terza: Del possesso e del registro fondiario
 Titolo ventesimoquarto: Del possesso
@@ -17405,7 +17048,6 @@ e specie
 I. Concetto
 
 1 È possessore di una cosa colui che la tiene effettivamente in suo
-
 potere.
 2 Trattandosi di servitù prediali ed oneri fondiari, l’effettivo esercizio
 
@@ -17436,6 +17078,21 @@ I. Tra presenti
 Art. 922
 oppure col mettere a disposizione dell’acquirente i mezzi di avere la
 cosa in suo potere.
+
+606
+
+Abrogato dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991
+(RU 1991 362; FF 1988 II 1149).
+607 Abrogati dall’art. 52 cpv. 2 della L del 25 giu. 1930 sulle obbligazioni fondiarie, con
+effetto dal 1° feb. 1931 (CS 2 732; BBl 1925 III 527, FF 1925 III 547).
+
+251
+
+210
+
+Codice civile svizzero
+
 2 La consegna è adempiuta tosto che l’acquirente si trovi in condi-
 
 zione, per volontà del possessore precedente, di esercitare la potestà
@@ -17455,16 +17112,9 @@ Art. 924
 un terzo o l’alienante medesimo rimane in possesso della cosa in causa
 di uno speciale rapporto giuridico.
 2 Questa trasmissione di possesso è efficace in confronto del terzo solo
-
 allora che l’alienante ne lo ha avvertito.
 3 Il terzo può rifiutare la consegna all’acquirente per gli stessi motivi
-
 per i quali l’avrebbe potuta rifiutare all’alienante.
-249
-
-210
-
-Codice civile svizzero
 
 Art. 925
 IV. Titoli
@@ -17472,6 +17122,7 @@ rappresentanti
 merci
 
 1 Se per merci consegnate ad un vettore o ad un magazzino di deposito
+
 sono state emesse cartevalori che le rappresentino, la trasmissione di
 tali documenti vale come consegna delle merci.
 2 Tuttavia in confronto di chi ha ricevuto il titolo in buona fede, pre-
@@ -17487,8 +17138,9 @@ di difesa
 1 Ogni possessore ha il diritto di difendersi con la forza contro l’altrui
 
 illecita violenza.
-2 Se la cosa gli è tolta violentemente o clandestinamente egli può
+2 Se la cosa gli è tolta violentemente
 
+o clandestinamente egli può
 riprenderne immediatamente il possesso espellendone l’usurpatore se
 si tratta di un immobile o, se si tratta di una cosa mobile, togliendola
 all’usurpatore colto sul fatto od immediatamente inseguito.
@@ -17506,6 +17158,12 @@ restituirla, ancorché pretenda avere sulla medesima un diritto prevalente.
 
 tamente un diritto prevalente in virtù del quale egli potrebbe subito
 ritoglierla all’attore.
+252
+
+Codice civile svizzero
+
+210
+
 3 L’azione ha per oggetto la restituzione della cosa ed il risarcimento
 
 del danno.
@@ -17517,26 +17175,18 @@ manutenzione
 
 ta violenza, egli può proporre l’azione di manutenzione contro l’autore
 della turbativa anche se questi pretende di agire con diritto.
-2 L’azione ha per oggetto la cessazione della turbativa, il divieto di tur-
+2 L’azione ha per oggetto la cessazione della turbativa, il divieto di turbative ulteriori ed il risarcimento dei danni.
 
-bative ulteriori ed il risarcimento dei danni.
 Art. 929
 4. Ammissibilità
 e prescrizione
 dell’azione
-
-250
 
 1 Le azioni contro l’illecita violenza sono ammissibili solo quando il
 
 possessore abbia immediatamente reclamato la restituzione della cosa
 o la cessazione della turbativa, appena conosciuto l’atto di violenza e
 l’autore di esso.
-
-Codice civile svizzero
-
-210
-
 2 L’azione si prescrive in un anno, il quale comincia a decorrere dalla
 
 spogliazione o dalla turbativa, anche se il possessore ha avuto più tardi
@@ -17579,41 +17229,31 @@ a. Cose affidate
 Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di
 un diritto reale limitato dev’essere protetto nel suo possesso, anche se
 la cosa fosse stata affidata all’alienante senza facoltà di disporne.
-
-b. Cose smarrite
-o sottratte
-
-1 Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o
-
-Art. 934
-che ne fu altrimenti privato contro la sua volontà, la può rivendicare
-entro cinque anni da qualsiasi acquirente. È fatto salvo l’articolo 722.585
-1bis Il diritto di rivendicazione per beni culturali ai sensi dell’articolo 2
-capoverso 1 della legge del 20 giugno 2003586 sul trasferimento dei
-beni culturali, andati persi contro la volontà del proprietario, si prescrive in un anno dopo che il proprietario è venuto a conoscenza
-
-585
-
-Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
-in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
-586 RS 444.1
-
-251
+253
 
 210
 
 Codice civile svizzero
 
-dell’ubicazione e del detentore dei beni, ma al più tardi in 30 anni
-dopo la perdita dei beni.587
-2 Se la cosa è stata acquistata all’asta pubblica, in un mercato, o da un
+Art. 934
+b. Cose smarrite
+o sottratte
 
+1 Il possessore, a cui fu rubata una cosa mobile, o che l’ha smarrita, o
+che ne fu altrimenti privato contro la sua volontà, la può rivendicare
+entro cinque anni da qualsiasi acquirente. È fatto salvo l’articolo 722.608
+1bis Il diritto di rivendicazione per beni culturali ai sensi dell’articolo 2
+capoverso 1 della legge del 20 giugno 2003609 sul trasferimento dei
+beni culturali, andati persi contro la volontà del proprietario, si prescrive in un anno dopo che il proprietario è venuto a conoscenza
+dell’ubicazione e del detentore dei beni, ma al più tardi in 30 anni
+dopo la perdita dei beni.610
+2 Se la cosa è stata acquistata all’asta pubblica, in un mercato, o da un
 negoziante di cose della medesima specie, essa può del pari essere
 rivendicata contro il primo od ogni successivo acquirente di buona
 fede, ma solo dietro compenso del prezzo sborsato.
 3 Del resto la restituzione ha luogo secondo le norme relative ai diritti
-
 del possessore di buona fede.
+
 Art. 935
 c. Denaro e titoli
 al portatore
@@ -17621,29 +17261,44 @@ al portatore
 Il denaro ed i titoli al portatore non possono essere rivendicati contro il
 detentore di buona fede, anche se il precedente possessore ne sia stato
 privato contro la sua volontà.
+Art. 936
 
 d. Mala fede
 
 1 Chi ha acquistato il possesso della cosa mobile non essendo in buona
 
-Art. 936
 fede, può sempre essere costretto alla restituzione da parte del precedente possessore.
 2 Se però lo stesso possessore precedente non l’aveva acquistata in
-
 buona fede, egli non può rivendicarla da un possessore susseguente.
+
 Art. 937
 5. Presunzione
 per i fondi
 
-1 Per i fondi iscritti588 nel registro fondiario, la presunzione del diritto
+1 Per i fondi iscritti611 nel registro fondiario, la presunzione del diritto
 
 e le azioni possessorie stanno solo a favore della persona iscritta.
 2 Chi però esercita sul fondo un effettivo potere, può proporre le azioni
 
 possessorie di spoglio e di turbativa contro ogni illecita violenza.
+
+608
+
+Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),
+in vigore dal 1° apr. 2003 (RU 2003 463; FF 2002 3734 5207).
+609 RS 444.1
+610 Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
+in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
+611 Nel testo tedesco «aufgenommen» e in quello francese «immatriculés», ossia «intavolati».
+
+254
+
+Codice civile svizzero
+
+210
+
 Art. 938
-III.
-Responsabilità
+III. Responsabilità
 1. Possessore
 di buona fede
 a. Godimento
@@ -17662,20 +17317,7 @@ b. Indennità
 
 chiedere dal rivendicante un’indennità per le spese necessarie ed utili e
 rifiutare la consegna fino al pagamento della medesima.
-587
-
-Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali,
-in vigore dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
-588 Nel testo tedesco «aufgenommen» e in quello francese «immatriculés», ossia «intavolati».
-
-252
-
-Codice civile svizzero
-
-210
-
 2 Egli non può pretendere indennità per altre spese, ma ha diritto, nel
-
 caso che l’indennità non gli sia offerta, di togliere, prima di restituire
 la cosa, ciò che vi avesse aggiunto, in quanto si possa fare senza danneggiarla.
 3 I frutti percepiti dal possessore sono compensati con le spese che gli
@@ -17689,11 +17331,8 @@ di mala fede
 
 e risarcire tutti i danni cagionati dalla illecita detenzione, nonché i
 frutti che ha percepito o trascurato di percepire.
-2 Egli
-
-può farsi rimborsare solo quelle spese, che sarebbero state
+2 Egli può farsi rimborsare solo quelle spese, che sarebbero state
 necessarie anche per il rivendicante.
-
 3 Fintanto che il possessore non sa a chi deve restituire la cosa, rispon-
 
 de solo dei danni cagionati per sua colpa.
@@ -17714,29 +17353,20 @@ I. Oggetto
 2 Il registro fondiario consiste nel libro mastro cogli atti che lo com-
 
 pletano, mappa catastale, sommarione, documenti giustificativi, descrizioni degli immobili, e nel libro giornale.
-3 Il registro fondiario può essere tenuto su carta o su supporti infor-
 
-matici.589
-4 In caso di tenuta informatizzata del registro fondiario, i dati iscritti
-
-sono giuridicamente efficaci se sono correttamente registrati nel sistema e se gli apparecchi dell’ufficio del registro fondiario ne permettono
-la lettura sotto forma di cifre e di lettere mediante procedimenti tecnici
-o la loro presentazione sotto forma di piani.590
-
-589
-
-Introdotto dal n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-590 Introdotto dal n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-
-253
+255
 
 210
 
 Codice civile svizzero
 
-Art. 943591
+3 Il registro fondiario può essere tenuto su carta o su supporti informatici.612
+4 In caso di tenuta informatizzata del registro fondiario, i dati iscritti
+sono giuridicamente efficaci se sono correttamente registrati nel sistema e se gli apparecchi dell’ufficio del registro fondiario ne permettono
+la lettura sotto forma di cifre e di lettere mediante procedimenti tecnici
+o la loro presentazione sotto forma di piani.613
+
+Art. 943614
 2. Intavolazione
 a. Oggetto
 
@@ -17771,7 +17401,7 @@ reali sopra i medesimi, o se il diritto cantonale lo prescrive.
 2 Ove un fondo intavolato sia convertito in uno non soggetto all’inta-
 
 volazione, viene eliminato dal registro.
-3 …592
+3 ...615
 
 Art. 945
 3. Registri
@@ -17783,6 +17413,24 @@ proprio.
 2 Le norme da seguirsi in caso di divisione di un fondo o di riunione di
 
 più fondi, verranno stabilite con regolamento del Consiglio federale.
+
+612
+
+Introdotto dal n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+613 Introdotto dal n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+614 Nuovo testo giusta il n. III della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
+(RU 1964 1009; FF 1962 1809).
+615 Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404;
+FF 1988 III 821).
+
+256
+
+210
+
+Codice civile svizzero
+
 Art. 946
 b. Foglio
 del mastro
@@ -17804,20 +17452,6 @@ i diritti di pegno di cui il fondo è gravato.
 2 Gli accessori possono essere menzionati a richiesta del proprietario e,
 
 quando sono menzionati, non possono essere cancellati senza il consenso di tutti gli aventi diritto risultanti dal registro.
-
-591
-
-Nuovo testo giusta il n. III della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
-(RU 1964 1009; FF 1962 1809).
-592 Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° gen. 1994 (RU 1993 1404;
-FF 1988 III 821).
-
-254
-
-210
-
-Codice civile svizzero
-
 Art. 947
 c. Foglio
 collettivi
@@ -17840,7 +17474,6 @@ documenti
 
 senza indugio in un giornale nell’ordine cronologico della loro presentazione, con l’indicazione del richiedente e della relativa domanda.
 2 I documenti all’appoggio dei quali sono fatte le iscrizioni devono
-
 essere debitamente allegati e conservati.
 3 Nei Cantoni che avranno incaricato l’ufficiale del registro della cele-
 
@@ -17848,7 +17481,7 @@ brazione degli atti pubblici, i documenti potranno essere sostituiti da
 un protocollo avente i caratteri del documento pubblico.
 Art. 949
 4. Regolamenti
-a. In genere593
+a. In genere616
 
 1 Il Consiglio federale stabilisce i formulari per il registro fondiario,
 
@@ -17858,15 +17491,25 @@ ausiliari.
 
 quei diritti immobiliari che rimangono soggetti al diritto cantonale;
 esse richiedono per la loro validità l’approvazione della Confederazione.
-Art. 949a594
+
+616
+
+Nuovo testo giusta il n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
+dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+
+257
+
+210
+
+Codice civile svizzero
+
+Art. 949a617
 b. Tenuta
 informatizzata
 del registro
 fondiario
 
-1 Il Cantone che intenda tenere il registro fondiario su supporti infor-
-
-matici dev’esserne autorizzato dal Dipartimento federale di giustizia e
+1 Il Cantone che intenda tenere il registro fondiario su supporti informatici dev’esserne autorizzato dal Dipartimento federale di giustizia e
 polizia.
 2 Il Consiglio federale disciplina:
 
@@ -17877,20 +17520,6 @@ la procedura di autorizzazione;
 2.
 
 l’estensione e i dettagli tecnici della tenuta del registro informatizzato, in particolare il processo attraverso il quale le iscrizioni sono giuridicamente efficaci;
-
-593
-
-Nuovo testo giusta il n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
-dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-594 Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo
-testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-
-255
-
-210
-
-Codice civile svizzero
 
 3.
 
@@ -17915,11 +17544,58 @@ la protezione dei dati;
 
 la conservazione dei dati a lungo termine e la loro archiviazione.
 
-3 Il Dipartimento federale di giustizia e polizia e il Dipartimento fede-
-
-rale della difesa, della protezione della popolazione e dello sport
+3 Il Dipartimento federale di giustizia e polizia e il Dipartimento federale della difesa, della protezione della popolazione e dello sport
 definiscono modelli di dati e interfaccia uniformi per il registro fondiario e per la misurazione catastale.
-Art. 950595
+
+Art. 949b618
+4a. ...
+
+Art. 949c619
+4b. ...
+
+Art. 949d620
+4c. Ricorso a
+privati per l’uso
+del registro
+fondiario
+informatizzato
+617
+
+1 I Cantoni che tengono il registro fondiario su supporti informatici
+
+possono incaricare organizzazioni private di realizzare i compiti seguenti:
+
+Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo
+testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+618 Non ancora in vigore (RU 2018 4017).
+619 Non ancora in vigore (RU 2018 4017).
+620 Introdotto dal n. I 2 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario),
+in vigore dal 1° gen. 2019 (RU 2018 4017; FF 2014 3059).
+
+258
+
+Codice civile svizzero
+
+210
+
+1.
+
+garantire l’accesso ai dati del registro fondiario mediante procedura di richiamo;
+
+2.
+
+garantire l’accesso pubblico ai dati del libro mastro consultabili senza dover far valere un interesse;
+
+3.
+
+svolgere le pratiche con l’ufficio del registro fondiario per via
+elettronica.
+
+2 Le organizzazioni incaricate sottostanno alla vigilanza dei Cantoni e
+all’alta vigilanza della Confederazione.
+
+Art. 950621
 5. Misurazione
 ufficiale
 
@@ -17927,7 +17603,7 @@ ufficiale
 
 ha luogo sulla base della misurazione ufficiale, segnatamente sulla
 base di un piano per il registro fondiario.
-2 La legge del 5 ottobre 2007596 sulla geoinformazione disciplina i
+2 La legge del 5 ottobre 2007622 sulla geoinformazione disciplina i
 
 requisiti qualitativi e tecnici della misurazione ufficiale.
 Art. 951
@@ -17954,19 +17630,6 @@ fondo.
 3 Le iscrizioni in questo registro sono comunicate dall’ufficiale del
 
 registro agli altri uffici.
-
-595
-
-Nuovo testo giusta il n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-596 RS 510.62
-
-256
-
-Codice civile svizzero
-
-210
-
 Art. 953
 2. Uffici del
 registro
@@ -17976,19 +17639,33 @@ registro
 dei circondari, la nomina e la retribuzione dei funzionari nonché l’ordinamento della vigilanza spettano ai Cantoni.
 2 Le prescrizioni cantonali, eccettuate quelle sulla nomina e lo stipen-
 
-dio dei funzionari, richiedono l’approvazione della Confederazione.597
+dio dei funzionari, richiedono l’approvazione della Confederazione.623
+621
+
+Nuovo testo giusta il n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
+622 RS 510.62
+623 Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione
+di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362; FF 1988 II 1149).
+
+259
+
+210
+
+Codice civile svizzero
+
 Art. 954
 3. Tariffe
 
 1 I Cantoni possono stabilire delle tasse per le iscrizioni nel registro
-
 fondiario e per le operazioni geometriche che richiedono.
 2 Sono dispensate da ogni tassa le iscrizioni dipendenti da lavori di
 
 miglioramento del suolo o da permute a scopo di arrotondare una
 tenuta agricola.
 Art. 955
-III. Responsabilità598
+III. Responsabilità624
 
 1 I Cantoni sono responsabili di tutti i danni derivanti dalla tenuta dei
 
@@ -17998,7 +17675,7 @@ registri.
 della vigilanza immediata che fossero in colpa.
 3 Possono esigere che i funzionari e gli impiegati prestino garanzia.
 
-Art. 956599
+Art. 956625
 IV. Vigilanza
 amministrativa
 
@@ -18007,7 +17684,7 @@ amministrativa
 amministrativa dei Cantoni.
 2 La Confederazione esercita l’alta vigilanza.
 
-Art. 956a600
+Art. 956a626
 V. Tutela
 giurisdizionale
 1. Diritto
@@ -18019,24 +17696,6 @@ ricorso all’autorità designata dal Cantone; è considerato decisione
 anche l’indebito diniego o ritardo nel compimento di un’operazione
 ufficiale.
 2 Ha diritto di interporre ricorso:
-
-597
-
-Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione
-di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362; FF 1988 II 1149).
-598 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-599 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-600 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-257
-
-210
-
-Codice civile svizzero
 
 1.
 
@@ -18054,7 +17713,23 @@ l’autorità federale di alta vigilanza.
 3 Contro l’avvenuta iscrizione, modifica o cancellazione di diritti reali
 
 o annotazioni nel libro mastro non può essere interposto ricorso.
-Art. 956b601
+
+624
+
+Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+625 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+626 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+260
+
+210
+
+Codice civile svizzero
+
+Art. 956b627
 2. Procedura
 di ricorso
 
@@ -18062,7 +17737,7 @@ di ricorso
 2 Contro l’indebito diniego o ritardo nel compimento di un’operazione
 
 ufficiale può essere interposto ricorso in ogni tempo.
-Art. 957602
+Art. 957628
 Art. 958
 B. Iscrizione
 I. Diritti da
@@ -18109,25 +17784,28 @@ singoli fondi:
 
 in virtù di un ordine dell’autorità a garanzia di pretese contestate od esecutive;
 
-2.603 per effetto di un pignoramento;
-601
+2.629 per effetto di un pignoramento;
+3.630 in virtù di un negozio giuridico per il quale l’annotazione è
+prevista dalla legge, come nel caso di sostituzioni fedecommissarie.
+2 Mediante l’annotazione, le limitazioni della facoltà di disporre diventano efficaci, in confronto ai diritti posteriormente acquisiti.
+
+627
 
 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-602 Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+628 Abrogato dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 con effetto dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+629 Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+630 Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+(RU 1999 1118; FF 1996 I 1).
 
-258
+261
 
 210
 
 Codice civile svizzero
 
-3.604 in virtù di un negozio giuridico per il quale l’annotazione è
-prevista dalla legge, come nel caso di sostituzioni fedecommissarie.
-2 Mediante l’annotazione, le limitazioni della facoltà di disporre diven-
-
-tano efficaci, in confronto ai diritti posteriormente acquisiti.
 Art. 961
 c. Iscrizioni
 provvisorie
@@ -18149,15 +17827,14 @@ giudice e fanno sì che il diritto diventi efficace dal momento dell’iscrizion
 3 Il giudice decide queste domande, accorda l’iscrizione provvisoria
 
 dietro giustificazione di un interesse da parte del richiedente, ne stabilisce esattamente la durata e gli effetti e fissa, se occorre, un termine
-per far valere giudizialmente la pretesa.605
-Art. 961a606
+per far valere giudizialmente la pretesa.631
+Art. 961a632
 d. Iscrizione di
 diritti di grado
 posteriore
 
 Un’annotazione non impedisce l’iscrizione di un diritto di grado
 posteriore.
-Art. 962607
 
 II. Menzioni
 1. Di restrizioni
@@ -18167,44 +17844,35 @@ proprietà
 
 1 L’ente pubblico o un altro titolare di un compito pubblico deve far
 
+Art. 962633
 menzionare nel registro fondiario la restrizione di diritto pubblico di
 cui ha gravato un determinato fondo con decisione che limita durevolmente l’uso del fondo o la facoltà di disporne o che impone durevolmente al proprietario un obbligo inerente al fondo.
 2 Se la restrizione della proprietà decade, l’ente pubblico o il titolare di
-
 un compito pubblico deve chiedere la cancellazione della relativa
 menzione dal registro fondiario. Se la cancellazione non è chiesta,
 l’ufficio del registro fondiario può procedervi d’ufficio.
-603
-604
-605
-606
-607
+3 Il Consiglio federale determina in quali materie del diritto cantonale
+le restrizioni della proprietà devono essere menzionate nel registro
+fondiario. I Cantoni possono prevedere altre menzioni. Stabiliscono un
+elenco dei casi di specie da menzionare e lo comunicano alla Confederazione.
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1).
+631
+
 Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
+632 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
 FF 1988 III 821).
-Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+633 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-259
+262
 
 210
 
 Codice civile svizzero
 
-3 Il Consiglio federale determina in quali materie del diritto cantonale
-
-le restrizioni della proprietà devono essere menzionate nel registro
-fondiario. I Cantoni possono prevedere altre menzioni. Stabiliscono un
-elenco dei casi di specie da menzionare e lo comunicano alla Confederazione.
-Art. 962a608
-2. Di
-rappresentanti
+Art. 962a634
+2. Di rappresentanti
 
 Nel registro fondiario può essere menzionata l’identità:
 1.
@@ -18247,10 +17915,10 @@ proprietario del fondo al quale si riferisce la disposizione.
 appoggia ad una disposizione di legge, ad una sentenza esecutiva o ad
 un documento parificato ad una sentenza.
 3 I funzionari ai quali è commessa dal diritto cantonale la celebrazione
-
 degli atti pubblici, possono essere incaricati dai Cantoni di notificare
 per l’iscrizione nel registro fondiario i rapporti giuridici risultanti dai
 loro atti.
+
 Art. 964
 b. Per le
 cancellazioni
@@ -18261,29 +17929,27 @@ scritta delle persone che vi hanno diritto a norma della medesima.
 2 Quest’autorizzazione può essere data con la loro firma nel libro gior-
 
 nale.
-608
-
-260
-
-Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-
-Codice civile svizzero
-
-210
-
 Art. 965
-2.
-Legittimazione
+2. Legittimazione
 a. Prova
+
+634
 
 1 Le operazioni del registro fondiario, come le iscrizioni, le modifica-
 
 zioni, le cancellazioni, possono esser fatte solo quando il richiedente
 fornisca la prova del diritto di disporre e del titolo giuridico.
-2 La prova del diritto di disporre consiste nello stabilire che il richie-
 
-dente è quella persona che secondo i dati del registro può chiedere
+Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+263
+
+210
+
+Codice civile svizzero
+
+2 La prova del diritto di disporre consiste nello stabilire che il richiedente è quella persona che secondo i dati del registro può chiedere
 l’operazione, od è un suo procuratore.
 3 La prova del titolo giuridico consiste nella dimostrazione che sono
 state osservate le forme richieste per la sua validità.
@@ -18319,44 +17985,38 @@ Art. 968
 L’iscrizione e la cancellazione delle servitù prediali devono aver luogo
 sui fogli del fondo dominante e del fondo servente.
 
-V.
-Comunicazione
-d’officio
+V. Comunicazione d’officio
 
 1 L’ufficiale del registro deve notificare agli interessati le operazioni
 
 Art. 969
 che avvengono a loro insaputa; in particolare, comunica l’acquisto
 della proprietà da parte di un terzo alle persone il cui diritto di prelazione è annotato nel registro fondiario o è dato per legge e risulta dal
-registro fondiario.609
+registro fondiario.635
 2 I termini stabiliti per contestarle decorrono dalla notificazione.
 
-609
+635
+
+264
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1993 1404; FF 1988 III 821).
-
-261
 
 210
 
 Codice civile svizzero
 
-Art. 970610
+Art. 970636
 C. Pubblicità
 del registro
-I.
-Comunicazione
-di informazioni
+I. Comunicazione di informazioni
 e consultazione
 
 1 Chi rende verosimile un interesse ha diritto di consultare il registro
-
 fondiario o di farsene rilasciare estratti.
-2 Anche
-
-senza far valere un interesse, ognuno ha diritto di essere
+2 Anche senza far valere un interesse, ognuno ha diritto di essere
 informato sui dati seguenti del libro mastro:
+
 1.
 
 la designazione e la descrizione del fondo;
@@ -18375,16 +18035,15 @@ servitù, di oneri fondiari e di menzioni possono essere messe a disposizione de
 4 Nessuno può eccepire di non aver avuto conoscenza di un’iscrizione
 
 nel registro fondiario.
-Art. 970a611
+Art. 970a637
 II. Pubblicazioni
 
 1 I Cantoni possono prevedere la pubblicazione degli acquisti di pro-
 
 prietà fondiaria.
-2 Non possono però pubblicare la controprestazione in caso di divisio-
-
-ne ereditaria, acconto della quota ereditaria, convenzione matrimoniale
+2 Non possono però pubblicare la controprestazione in caso di divisione ereditaria, acconto della quota ereditaria, convenzione matrimoniale
 o liquidazione dei rapporti patrimoniali tra i coniugi.
+
 Art. 971
 D. Effetti
 I. Conseguenze
@@ -18392,7 +18051,6 @@ della mancata
 iscrizione
 
 1 Ove per la costituzione di un diritto reale sia prevista la iscrizione nel
-
 registro fondiario, il diritto reale esiste solo in virtù della iscrizione
 medesima.
 2 L’estensione del diritto può essere dimostrata coi documenti od in
@@ -18411,24 +18069,24 @@ mastro.
 che siano in pari tempo prodotti i documenti giustificativi prescritti
 dalla legge, o che, trattandosi di iscrizioni provvisorie, questi siano
 posteriormente prodotti in tempo utile.
-610
+636
 
 Nuovo testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore
 dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-611 Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo
+637 Introdotto giusta il n. I della LF del 4 ott. 1991 (RU 1993 1404; FF 1988 III 821). Nuovo
 testo giusta il n. 1 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1°
 gen. 2005 (RU 2004 5085; FF 2001 5109).
 
-262
-
-Codice civile svizzero
+265
 
 210
 
-3 Dove, secondo il diritto cantonale, la celebrazione degli atti pubblici
+Codice civile svizzero
 
+3 Dove, secondo il diritto cantonale, la celebrazione degli atti pubblici
 è fatta dall’ufficiale del registro mediante iscrizione in un protocollo,
 questa tiene luogo dell’iscrizione nel giornale.
+
 Art. 973
 2. Terzi di
 buona fede
@@ -18440,7 +18098,7 @@ acquisto.
 2 La presente disposizione non si applica ai confini dei fondi compresi
 
 nei territori interessati da spostamenti di terreno permanenti designati
-tali dai Cantoni.612
+tali dai Cantoni.638
 Art. 974
 3. Terzi di
 mala fede
@@ -18449,17 +18107,15 @@ mala fede
 
 conosceva o ne doveva conoscere il vizio, non può invocare l’iscrizione.
 2 È indebita l’iscrizione avvenuta senza titolo giuridico o per un atto
-
 giuridico non vincolante.
 3 Chi da una simile iscrizione è pregiudicato in un diritto reale, può
 
 opporre direttamente il vizio dell’iscrizione al terzo di mala fede.
-Art. 974a613
+Art. 974a639
 E. Cancellazione
 e modifica delle
 iscrizioni
-I.
-Aggiornamento
+I. Aggiornamento
 1. In caso di
 divisione
 del fondo
@@ -18470,30 +18126,32 @@ zioni e alle menzioni sono aggiornate per ogni sua parte.
 2 Il proprietario del fondo da dividere indica all’ufficio del registro
 
 fondiario le iscrizioni che devono essere cancellate e quelle che devono essere riportate. In caso contrario la richiesta di divisione è respinta.
-3 Se risulta dai documenti giustificativi o dalle circostanze che
+3 Se
+
+risulta dai documenti giustificativi o dalle circostanze che
 un’iscrizione non concerne una parte, l’iscrizione è cancellata relativamente a tale parte. La procedura è retta dalle disposizioni concernenti
 la cancellazione integrale delle iscrizioni.
+Art. 974b640
 
-Art. 974b614
 2. In caso
 di riunione
 di fondi
+
+638
 
 1 Più fondi appartenenti allo stesso proprietario possono essere riuniti
 
 soltanto se nessun pegno immobiliare od onere fondiario dev’essere
 trasferito sul nuovo fondo o se i creditori vi acconsentono.
 
-612
-
 Introdotto giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1993 1404;
 FF 1988 III 821).
-613 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+639 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-614 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+640 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-263
+266
 
 210
 
@@ -18509,12 +18167,12 @@ dell’onere.
 fondi, gli stessi possono essere riuniti soltanto se i proprietari dei fondi
 gravati vi acconsentono o se la riunione non comporta un aggravamento dell’onere.
 4 Le disposizioni concernenti l’aggiornamento in caso di divisione del
-
 fondo sono applicabili per analogia.
+
 Art. 975
 II. In caso
 di iscrizione
-indebita615
+indebita641
 
 1 Essendo stato indebitamente iscritto un diritto reale, od essendo stata
 
@@ -18523,10 +18181,8 @@ che ne sia pregiudicato nei propri diritti reali può chiedere che l’iscrizion
 2 Rimangono riservati i diritti reali acquisiti da terzi in buona fede in
 conseguenza dell’iscrizione, e le azioni di risarcimento.
 
-Art. 976616
-III.
-Cancellazione
-agevolata
+Art. 976642
+III. Cancellazione agevolata
 1. Di iscrizioni
 manifestamente
 irrilevanti
@@ -18551,12 +18207,10 @@ questione;
 
 concerne un fondo perito.
 
-Art. 976a617
+Art. 976a643
 2. Di altre
 iscrizioni
 a. In genere
-
-615
 
 1 Se un’iscrizione non ha con ogni probabilità valore giuridico, in par-
 
@@ -18564,24 +18218,26 @@ ticolare poiché risulta dai documenti giustificativi o dalle circostanze
 che essa non concerne il fondo in questione, chiunque ne sia gravato
 può chiederne la cancellazione.
 
+641
+
 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-616 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+642 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-617 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+643 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-264
-
-Codice civile svizzero
+267
 
 210
+
+Codice civile svizzero
 
 2 Qualora consideri giustificata la richiesta, l’ufficio del registro fon-
 
 diario comunica all’avente diritto che, se non fa opposizione entro
 30 giorni, l’iscrizione sarà cancellata.
-Art. 976b618
+Art. 976b644
 b. In caso di
 opposizione
 
@@ -18594,7 +18250,7 @@ l’opposizione, l’ufficio del registro fondiario comunica all’avente
 diritto che, se non propone entro tre mesi un’azione giudiziaria volta
 ad accertare che l’iscrizione ha valore giuridico, questa sarà cancellata
 dal libro mastro.
-Art. 976c619
+Art. 976c645
 3. Procedura di
 aggiornamento
 pubblica
@@ -18610,7 +18266,7 @@ divenuto totalmente o in gran parte privo di oggetto o l’ubicazione non
 ulteriormente l’aggiornamento o emanare disposizioni deroganti al
 diritto federale.
 Art. 977
-IV. Rettificazioni620
+IV. Rettificazioni646
 
 1 L’ufficiale del registro non può eseguire una rettificazione senza il
 
@@ -18622,20 +18278,20 @@ una nuova.
 
 di analogo regolamento da emanarsi dal Consiglio federale.
 
-618
+644
 
 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-619 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+645 Introdotto dal n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-620 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+646 Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
 reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-265
-
-210
+268
 
 Codice civile svizzero
+
+210
 
 Titolo finale:
 Dell’entrata in vigore e dell’applicazione del Codice civile
@@ -18648,7 +18304,6 @@ I. Regola della
 non retroattività
 
 1 Gli effetti giuridici di fatti anteriori all’entrata in vigore di questo
-
 codice sono regolati, anche posteriormente, dalle disposizioni del
 diritto federale e cantonale che vigevano al tempo in cui detti fatti si
 sono verificati.
@@ -18704,24 +18359,20 @@ di questo codice.
 2 Tuttavia se al momento dell’entrata in vigore della legge nuova qual-
 
 cuno avesse l’esercizio dei diritti civili secondo la legge anteriore, ma
-266
-
-Codice civile svizzero
+269
 
 210
+
+Codice civile svizzero
 
 non secondo la legge nuova, egli sarà riconosciuto capace anche
 posteriormente.
 Art. 6
 II. Scomparsa
 
-1 La
-
-dichiarazione di scomparsa è sottoposta alla legge nuova dal
+1 La dichiarazione di scomparsa è sottoposta alla legge nuova dal
 momento della sua entrata in vigore.
-
 2 La dichiarazione di morte o di assenza del diritto precedente avrà,
-
 dopo l’entrata in vigore di questo codice, gli effetti della dichiarazione
 di scomparsa della legge nuova, rimanendo però in vigore le conseguenze giuridiche verificatesi precedentemente secondo la legge anteriore,
 come la devoluzione d’eredità o lo scioglimento del matrimonio.
@@ -18729,7 +18380,7 @@ come la devoluzione d’eredità o lo scioglimento del matrimonio.
 
 civile saranno ricominciate secondo le disposizioni della legge nuova,
 tenuto calcolo del tempo già trascorso, oppure, a richiesta degli interessati, saranno proseguite secondo la legge anteriore, osservati i termini della medesima.
-Art. 6a621
+Art. 6a647
 IIa. Banca dati
 centrale dello
 stato civile
@@ -18740,10 +18391,10 @@ dei registri.
 2 La Confederazione si assume le spese d’investimento fino a 5 milioni
 
 di franchi.
-Art. 6b622
+Art. 6b648
 III. Persone
 giuridiche
-1. In genere623
+1. In genere649
 
 1 Le organizzazioni corporative, gli istituti e le fondazioni che hanno
 
@@ -18756,42 +18407,44 @@ registro pubblico, devono, entro il termine di cinque anni dall’entrata
 in vigore della medesima, ottenere questa iscrizione, anche se non era
 prescritta dal diritto anteriore; decorso questo termine senza essere
 iscritte, la loro personalità non è più riconosciuta.
-2bis Le fondazioni ecclesiastiche e le fondazioni di famiglia che al
+2bis Le
+
+fondazioni ecclesiastiche e le fondazioni di famiglia che al
 momento dell’entrata in vigore della modifica del 12 dicembre 2014
 
-621
+647
 
 Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato
 civile), in vigore dal 1° lug. 2004 (RU 2004 2911; FF 2001 1417).
-622 Originario art. 7 e art. 6a.
-623 Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
+648 Originario art. 7 e art. 6a.
+649 Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2005 (Diritto della società a
 garanzia limitata; adeguamento del diritto della società anonima, della società
 cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal
 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
 
-267
-
-210
+270
 
 Codice civile svizzero
+
+210
 
 (art. 52 cpv. 2) non sono iscritte nel registro di commercio conservano
 la personalità giuridica. Devono tuttavia farsi iscrivere nel registro di
 commercio entro cinque anni. Nello stabilire i requisiti dell’iscrizione,
 il Consiglio federale tiene conto della situazione particolare delle
-fondazioni ecclesiastiche.624
+fondazioni ecclesiastiche.650
 3 I diritti inerenti alla personalità sono determinati per tutte le persone
-
 giuridiche da questo codice, dal momento della sua entrata in vigore.
-Art. 6c625
+
+Art. 6c651
 2. Contabilità
 e ufficio di
 revisione
 
-Le disposizioni della modifica del 16 dicembre 2005626 concernenti la
+Le disposizioni della modifica del 16 dicembre 2005652 concernenti la
 contabilità e l’ufficio di revisione si applicano dal primo esercizio che
 comincia con l’entrata in vigore della presente legge o successivamente.
-Art. 7627
+Art. 7653
 
 C. Diritto
 di famiglia
@@ -18800,38 +18453,36 @@ del matrimonio
 
 1 Il matrimonio è retto dalla legge nuova dopo l’entrata in vigore della
 
-modifica del presente Codice del 26 giugno 1998628.
+modifica del presente Codice del 26 giugno 1998654.
 2 Dall’entrata in vigore della legge nuova, i matrimoni per cui il diritto
 
 anteriore prevede una causa di nullità possono essere annullati solo
 secondo le disposizioni della nuova legge, computando tuttavia nei
 termini il tempo decorso anteriormente.
-Art. 7a629
+Art. 7a655
 Ibis. Divorzio
 1. Principio
 
 1 Il divorzio è retto dalla legge nuova dopo l’entrata in vigore della
 
-modifica del presente Codice del 26 giugno 1998630.
+modifica del presente Codice del 26 giugno 1998656.
 2 I divorzi passati in giudicato secondo il diritto anteriore conservano i
 
 loro effetti; le nuove disposizioni sull’esecuzione sono applicabili alle
 rendite o alle liquidazioni in capitale statuite per sopperire alla perdita
 del diritto al mantenimento o a titolo di contributi di mantenimento.
 3 La modifica della sentenza di divorzio è retta dalla legge anteriore,
-
 fatte salve le disposizioni relative ai figli e alla procedura.
-624
 
-625
+650
 
-626
-627
-628
-629
-630
+651
 
-268
+652
+653
+654
+655
+656
 
 Introdotto dal n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle
 Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
@@ -18848,21 +18499,21 @@ Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen.
 (RU 1995 1227; FF 1991 III 1).
 RU 1999 1118; FF 1996 I 1
 
-Codice civile svizzero
+271
 
 210
 
-Art. 7b631
+Codice civile svizzero
+
+Art. 7b657
 2. Processi
 di divorzio
 pendenti
 
 1 Ai processi di divorzio pendenti al momento dell’entrata in vigore
-
-della modifica del presente Codice del 26 giugno 1998632 e che devono
+della modifica del presente Codice del 26 giugno 1998658 e che devono
 essere giudicati da un’istanza cantonale, si applica la legge nuova.
 2 Le parti possono presentare nuove conclusioni sulle questioni toccate
-
 dal cambiamento del diritto applicabile; i punti della sentenza che non
 sono stati impugnati rimangono vincolanti, a meno che siano così
 strettamente connessi con le conclusioni non ancora giudicate da giustificarsi una decisione complessiva.
@@ -18870,7 +18521,7 @@ strettamente connessi con le conclusioni non ancora giudicate da giustificarsi u
 
 impugnata è stata pronunciata prima dell’entrata in vigore della modifica del presente Codice del 26 giugno 1998; lo stesso vale anche in
 caso di rinvio all’autorità cantonale.
-Art. 7c633
+Art. 7c659
 3. Termine di
 separazione
 nei processi
@@ -18878,10 +18529,10 @@ di divorzio
 pendenti
 
 Nei processi di divorzio pendenti al momento dell’entrata in vigore
-della modifica del presente Codice del 19 dicembre 2003634 e che
+della modifica del presente Codice del 19 dicembre 2003660 e che
 devono essere giudicati da un’istanza cantonale si applica il termine di
 separazione previsto dalla legge nuova.
-Art. 7d635
+Art. 7d661
 
 4. Previdenza
 professionale
@@ -18899,11 +18550,13 @@ momento dell’entrata in vigore della modifica del presente Codice del
 impugnata è stata pronunciata prima dell’entrata in vigore della modifica del presente Codice del 19 giugno 2015; lo stesso vale anche in
 caso di rinvio all’autorità cantonale.
 
-631
-632
-633
-634
-635
+657
+658
+659
+660
+661
+
+272
 
 Introdotto dal n. 4 dell’all. alla LF del 16 dic. 1995, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -18914,19 +18567,16 @@ RU 2004 2161
 Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in
 caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
 
-269
+Codice civile svizzero
 
 210
 
-Codice civile svizzero
-
-Art. 7e636
+Art. 7e662
 5. Conversione
 di rendite in
 corso
 
 1 Se, in un divorzio pronunciato dopo che sia sopraggiunto un caso di
-
 previdenza, il giudice ha assegnato al coniuge creditore, secondo la
 legge anteriore, un’indennità sotto forma di rendita che si estingue
 soltanto con la morte del coniuge debitore o del coniuge creditore,
@@ -18936,14 +18586,13 @@ assegnargli invece una rendita vitalizia secondo l’articolo 124a, sempre che i
 già raggiunto l’età di pensionamento stabilita dal regolamento oppure
 percepisca una rendita di vecchiaia.
 2 Per quanto concerne le decisioni straniere, la competenza è regolata
-
-secondo l’articolo 64 della legge federale del 18 dicembre 1987637 sul
+secondo l’articolo 64 della legge federale del 18 dicembre 1987663 sul
 diritto internazionale privato.
 3 La
 
 rendita secondo la legge anteriore vale come parte di rendita
 assegnata.
-Art. 8638
+Art. 8664
 
 Iter. Effetti del
 matrimonio in
@@ -18952,7 +18601,7 @@ generale
 
 Gli effetti del matrimonio in generale sono retti dalla legge nuova
 dopo l’entrata in vigore della legge federale del 5 ottobre 1984.
-Art. 8a639
+Art. 8a665
 
 2. Cognome
 
@@ -18960,18 +18609,16 @@ Il coniuge che ha cambiato cognome in occasione del matrimonio
 prima dell’entrata in vigore della modifica del presente Codice del
 30 settembre 2011 può in ogni tempo dichiarare all’ufficiale dello stato
 civile di voler riprendere il proprio cognome da celibe o nubile.
-Art. 8b640
+Art. 8b666
 
 3. Cittadinanza
 
-636
-637
-638
-639
+662
+663
+664
+665
 
-640
-
-270
+666
 
 La svizzera maritatasi sotto la legge anteriore può entro un anno dall’entrata in vigore della legge nuova, dichiarare all’autorità competente
 del suo vecchio Cantone d’origine di voler riprendere la cittadinanza
@@ -18988,11 +18635,13 @@ Nuovo testo giusta il n. I della LF del 30 set. 2011 (Cognome e cittadinanza), i
 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
 
-Codice civile svizzero
+273
 
 210
 
-Art. 9641
+Codice civile svizzero
+
+Art. 9667
 II. Regime
 dei beni nei
 matrimoni
@@ -19002,7 +18651,7 @@ del 1° gennaio
 
 Gli effetti patrimoniali dei matrimoni celebrati prima del 1° gennaio
 1912 sono retti dalle disposizioni del presente codice sull’applicazione
-del vecchio e del nuovo diritto, entrate in vigore a quella data.642
+del vecchio e del nuovo diritto, entrate in vigore a quella data.668
 
 II.bis Regime
 dei beni nei
@@ -19012,16 +18661,6 @@ celebrati dopo il
 1. In genere
 
 1 Salvo diversa disposizione, i matrimoni esistenti al momento dell’en-
-
-Art. 9a643
-trata in vigore della legge federale del 5 ottobre 1984 sono sottoposti
-alla legge nuova.
-2 Gli
-
-effetti patrimoniali dei matrimoni sciolti prima dell’entrata in
-vigore della legge federale del 5 ottobre 1984 sono retti dalla legge
-anteriore.
-Art. 9b644
 
 2. Passaggio
 dall’unione
@@ -19034,6 +18673,16 @@ patrimoniali
 
 1 I coniugi che vivevano nel regime dell’unione dei beni sotto la legge
 
+Art. 9a669
+trata in vigore della legge federale del 5 ottobre 1984 sono sottoposti
+alla legge nuova.
+2 Gli
+
+effetti patrimoniali dei matrimoni sciolti prima dell’entrata in
+vigore della legge federale del 5 ottobre 1984 sono retti dalla legge
+anteriore.
+Art. 9b670
+
 anteriore sottostanno, nei loro rapporti reciproci e verso i terzi, alle
 nuove norme sulla partecipazione agli acquisti.
 2 I beni appartenenti a ciascun coniuge diventano suoi beni propri o
@@ -19043,14 +18692,16 @@ acquisti; i beni riservati costituiti per convenzione matrimoniale diventano ben
 3 La moglie ricupera la proprietà dei suoi apporti passati in proprietà
 
 del marito o ha un credito compensativo corrispondente.
-Art. 9c645
+Art. 9c671
 b. Privilegio
 
-641
-642
-643
-644
-645
+667
+668
+669
+670
+671
+
+274
 
 Le disposizioni della legge anteriore sui crediti della moglie per gli
 apporti che più non si rinvenissero in caso di fallimento del marito o di
@@ -19068,39 +18719,29 @@ art. 1; FF 1979 II 1119).
 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
 
-271
+Codice civile svizzero
 
 210
 
-Codice civile svizzero
-
-Art. 9d646
+Art. 9d672
 c. Liquidazione
 del regime dei
 beni sotto la
 legge nuova
 
-1 Dopo
-
-l’entrata in vigore della legge nuova, la liquidazione fra i
+1 Dopo l’entrata in vigore della legge nuova, la liquidazione fra i
 coniugi del regime dei beni è retta, per tutta la durata del precedente
 regime comune e del nuovo regime ordinario, dalle norme sulla partecipazione agli acquisti, salvo che i coniugi, al momento di questa
 entrata in vigore, abbiano già terminato la liquidazione secondo le
 disposizioni sull’unione dei beni.
-
-2 Prima
-
-dell’entrata in vigore della legge nuova, ogni coniuge può
+2 Prima dell’entrata in vigore della legge nuova, ogni coniuge può
 comunicare per scritto all’altro che il loro regime d’unione dei beni
 sarà sciolto secondo le disposizioni della legge anteriore.
-
-3 Se
-
-il regime dei beni è sciolto in seguito all’accoglimento di
+3 Se il regime dei beni è sciolto in seguito all’accoglimento di
 un’azione proposta prima dell’entrata in vigore della legge nuova, la
 liquidazione si fa secondo la legge anteriore.
-Art. 9e647
 
+Art. 9e673
 3. Mantenimento
 dell’unione dei
 beni
@@ -19119,7 +18760,7 @@ dovevano essere a conoscenza.
 3 I beni riservati dei coniugi sono sottoposti alle nuove norme sulla
 
 separazione dei beni.
-Art. 9f648
+Art. 9f674
 4. Mantenimento
 della separazione
 dei beni legale o
@@ -19128,31 +18769,32 @@ giudiziale
 I coniugi che vivevano nel regime della separazione dei beni legale o
 giudiziale sotto la legge anteriore sottostanno alle nuove norme sulla
 separazione dei beni.
-Art. 10649
+Art. 10675
 
 5. Convenzioni
 matrimoniali
 a. In genere
 
-646
-
 1 Se i coniugi hanno conchiuso una convenzione matrimoniale giusta
+
 le disposizioni del Codice civile svizzero del 10 dicembre 1907, tale
+
+672
 
 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
-647 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
+673 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
-648 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
+674 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
-649 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
+675 Nuovo testo giusta il n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988
 (RU 1986 122 153 art. 1; FF 1979 II 1119).
 
-272
-
-Codice civile svizzero
+275
 
 210
+
+Codice civile svizzero
 
 convenzione conserva la sua validità e, salve le disposizioni del presente titolo concernenti i beni riservati, l’efficacia verso i terzi e la
 separazione convenzionale dei beni, il loro intero regime dei beni
@@ -19164,18 +18806,16 @@ razione dei beni.
 
 diminuzioni nel regime dell’unione dei beni non devono pregiudicare i
 diritti alla legittima dei figli non comuni e dei loro discendenti.
-Art. 10a650
+Art. 10a676
 b. Efficacia
 verso i terzi
 
-1 Il regime dei beni è opponibile ai terzi soltanto se ne sono o ne dove-
-
-vano essere a conoscenza.
+1 Il regime dei beni è opponibile ai terzi soltanto se ne sono o ne dovevano essere a conoscenza.
 2 Se la convenzione matrimoniale non è giuridicamente efficace verso i
-
 terzi, rispetto a loro valgono le nuove norme sulla partecipazione agli
 acquisti.
-Art. 10b651
+
+Art. 10b677
 c. Sottoposizione 1 I coniugi che vivevano nel regime comune dell’unione dei beni sotto
 alla legge nuova
 
@@ -19185,34 +18825,34 @@ dei beni matrimoniali del loro domicilio di voler sottoporre i loro rapporti giu
 acquisti.
 
 2 In tal caso, la partecipazione convenzionale all’aumento vale per la
-
 somma totale degli aumenti della sostanza d’ambo i coniugi, salvo che
 si sia altrimenti stabilito per convenzione matrimoniale.
-Art. 10c652
+
+Art. 10c678
 d. Separazione
 convenzionale
 dei beni secondo
 la legge anteriore
 
+676
+
 I coniugi che avevano adottato la separazione dei beni sotto la legge
 anteriore sono sottoposti alle nuove norme sulla separazione dei beni.
 
-650
-
 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
-651 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
+677 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
-652 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
+678 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
 
-273
-
-210
+276
 
 Codice civile svizzero
 
-Art. 10d653
+210
+
+Art. 10d679
 e. Convenzioni
 matrimoniali
 concluse in vista
@@ -19223,18 +18863,17 @@ legge nuova
 Le convenzioni matrimoniali concluse prima dell’entrata in vigore
 della legge federale del 5 ottobre 1984 ma efficaci soltanto sotto la
 legge nuova non sottostanno all’approvazione dell’autorità tutoria.
-Art. 10e654
+Art. 10e680
 
 f. Registro
 dei beni
 matrimoniali
 
 1 Con l’entrata in vigore della legge federale del 5 ottobre 1984 non
-
 saranno più fatte nuove iscrizioni nel registro dei beni matrimoniali.
 2 Il diritto di consultare il registro rimane garantito.
 
-Art. 11655
+Art. 11681
 6. Estinzione di
 debiti in caso di
 liquidazione del
@@ -19244,7 +18883,7 @@ Il coniuge che, in una liquidazione connessa con l’entrata in vigore
 della legge nuova, deve pagare debiti pecuniari o restituire cose può,
 qualora dovesse per ciò incorrere in serie difficoltà, chiedere dilazioni;
 se le circostanze lo giustificano, dovrà fornire garanzie.
-Art. 11a656
+Art. 11a682
 
 7. Protezione
 dei creditori
@@ -19253,7 +18892,7 @@ Le norme sulla protezione dei creditori in caso di modificazione del
 regime dei beni s’applicano, quanto alla responsabilità, anche alle
 modificazioni determinate dall’entrata in vigore della legge federale
 del 5 ottobre 1984.
-Art. 12657
+Art. 12683
 
 III. Filiazione
 in genere
@@ -19266,13 +18905,11 @@ dall’entrata in vigore di questo codice; è riservato l’acquisto del cognome
 figli che secondo la stessa soggiacciono per legge all’autorità parentale, la tutela, al più tardi un anno dopo, sarà sostituita da questa salvo
 che non sia stato ordinato il contrario giusta le disposizioni sulla privazione dell’autorità parentale.
 
-653
-654
-655
-656
-657
-
-274
+679
+680
+681
+682
+683
 
 Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1988 (RU 1986 122 153
 art. 1; FF 1979 II 1119).
@@ -19285,24 +18922,24 @@ art. 1; FF 1979 II 1119).
 Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978
 (RU 1977 237; FF 1974 II 1).
 
-Codice civile svizzero
+277
 
 210
 
-3 Il trasferimento o la privazione dell’autorità parentale deciso dall’au-
+Codice civile svizzero
 
-torità secondo la legge anteriore rimane efficace anche dopo l’entrata
+3 Il trasferimento o la privazione dell’autorità parentale deciso dall’autorità secondo la legge anteriore rimane efficace anche dopo l’entrata
 in vigore della legge nuova.
-4 Se all’entrata in vigore della modifica del 21 giugno 2013 l’autorità
 
+4 Se all’entrata in vigore della modifica del 21 giugno 2013 l’autorità
 parentale spetta a un solo genitore, l’altro genitore può, entro un anno
 dall’entrata in vigore del nuovo diritto, chiedere all’autorità competente di disporre l’autorità parentale congiunta. L’articolo 298b si
-applica per analogia.658
+applica per analogia.684
 5 Il genitore che in occasione del divorzio è stato privato dell’autorità
-
 parentale può rivolgersi individualmente al giudice competente soltanto se il divorzio non risale a più di cinque anni dall’entrata in vigore
-della modifica del 21 giugno 2013.659
-Art. 12a660
+della modifica del 21 giugno 2013.685
+
+Art. 12a686
 IIIbis. Adozione
 1. Mantenimento
 del diritto
@@ -19312,23 +18949,26 @@ anteriore
 
 pronunciata prima dell’entrata in vigore delle nuove
 norme della legge federale del 30 giugno 1972 che modifica il Codice
-civile svizzero rimane sottoposta al diritto entrato in vigore il lo gennaio 1912661; i consensi dati validamente secondo tale diritto rimangono in ogni caso efficaci.
+civile svizzero rimane sottoposta al diritto entrato in vigore il lo gennaio 1912687; i consensi dati validamente secondo tale diritto rimangono in ogni caso efficaci.
+
 2 Le persone che non hanno ancora compiuto venti anni al momento
 
 dell’entrata in vigore della legge federale del 7 ottobre 1994, anche se
 sono maggiorenni, possono ancora essere adottate secondo le disposizioni applicabili ai minorenni nella misura in cui la domanda sia presentata prima del compimento del ventesimo anno d’età e nei due anni
-successivi all’entrata in vigore della legge suddetta.662
-Art. 12b663
+successivi all’entrata in vigore della legge suddetta.688
+Art. 12b689
 2. Procedure
 pendenti
 
-658
-659
-660
-661
+684
+685
+686
+687
 
-662
-663
+688
+689
+
+278
 
 Alle procedure di adozione pendenti all’entrata in vigore della modifica del 17 giugno 2016 si applica il nuovo diritto.
 
@@ -19350,13 +18990,11 @@ Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). N
 giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
 (RU 2017 3699; FF 2015 793).
 
-275
+Codice civile svizzero
 
 210
 
-Codice civile svizzero
-
-Art. 12c664
+Art. 12c690
 3. Soggezione al
 nuovo diritto
 
@@ -19364,17 +19002,15 @@ Le disposizioni della modifica del 17 giugno 2016 relative al segreto
 dell’adozione, all’informazione circa i genitori biologici e i loro discendenti nonché alla possibile convenzione sulle relazioni personali
 tra i genitori biologici e l’adottato si applicano anche alle adozioni
 pronunciate prima dell’entrata in vigore o pendenti al momento dell’entrata in vigore di dette disposizioni.
-Art. 12cbis 665
-Art. 12d666
+Art. 12cbis 691
+Art. 12d692
 
-IIIter.
-Contestazione
-della
+IIIter. Contestazione della
 legittimazione
 
 Le disposizioni della legge nuova sulla contestazione del riconoscimento dopo il matrimonio dei genitori si applicano per analogia alla
 contestazione della legittimazione avvenuta sotto la legge anteriore.
-Art. 13667
+Art. 13693
 
 IV. Azione di
 paternità
@@ -19387,7 +19023,7 @@ nuova sono giudicate secondo questa.
 2 Gli effetti fino all’entrata in vigore della legge nuova sono determi-
 
 nati secondo la legge anteriore.
-Art. 13a668
+Art. 13a694
 2. Nuove azioni
 
 1 Se l’obbligo del padre di fornire prestazioni pecuniarie è stato costi-
@@ -19401,15 +19037,13 @@ paterna secondo le nuove disposizioni.
 
 simile di quella altrui, il diritto al mantenimento futuro si estingue.
 
-664
+690
 
-665
+691
 
-666
-667
-668
-
-276
+692
+693
+694
 
 Introdotto dal n. I 3 della LF del 30 giu. 1972 (RU 1972 2653; FF 1971 II 85). Nuovo testo
 giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018
@@ -19425,13 +19059,14 @@ Nuovo testo giusta il n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1
 Introdotto dal n. I 2 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 (RU 1977 237;
 FF 1974 II 1).
 
-Codice civile svizzero
+279
 
 210
 
-Art. 13b669
-IVbis.
-Termine per
+Codice civile svizzero
+
+Art. 13b695
+IVbis. Termine per
 l’accertamento e
 la contestazione
 del rapporto di
@@ -19441,7 +19076,7 @@ Chi raggiunge la maggiore età in virtù dell’entrata in vigore della
 legge federale del 7 ottobre 1994 può in ogni caso proporre ancora
 entro un anno azione di accertamento o contestazione del rapporto di
 filiazione.
-Art. 13c670
+Art. 13c696
 
 IVter. Contributi
 di mantenimento
@@ -19454,27 +19089,24 @@ vigore della modifica del 20 marzo 2015 in un contratto di mantenimento approvat
 Se sono stati fissati unitamente ai contributi di mantenimento per il
 genitore, possono essere modificati soltanto se le circostanze sono
 notevolmente mutate.
-Art. 13cbis 671
+Art. 13cbis 697
 
 2. Procedimenti
 pendenti
 
 1 Ai procedimenti pendenti al momento dell’entrata in vigore della
-
 modifica del 20 marzo 2015 si applica il nuovo diritto.
-2 Il Tribunale federale applica il diritto anteriore se la decisione impu-
-
-gnata è stata pronunciata prima dell’entrata in vigore della modifica
+2 Il Tribunale federale applica il diritto anteriore se la decisione impugnata è stata pronunciata prima dell’entrata in vigore della modifica
 del 20 marzo 2015; lo stesso vale anche in caso di rinvio all’autorità
 cantonale.
-Art. 13d672
+
+Art. 13d698
 IVquater.
 
 Cognome
 del figlio
 
 1 Se dopo l’entrata in vigore della modifica del presente Codice del
-
 30 settembre 2011 non portano più un cognome coniugale in virtù di
 una dichiarazione secondo l’articolo 8a del presente titolo, i genitori
 possono, entro un anno dall’entrata in vigore della legge nuova, dichiarare che il figlio assume il cognome da celibe o nubile del genitore che
@@ -19485,25 +19117,25 @@ ha fatto la dichiarazione suddetta.
 2011, la dichiarazione di cui all’articolo 270a capoversi 2 e 3 può
 essere fatta entro un anno dall’entrata in vigore della legge nuova.
 3 È fatto salvo il consenso del figlio secondo l’articolo 270b.
-669
+695
 
 Introdotto dal n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 (RU 1995 1126;
 FF 1993 I 921).
-670 Introdotto dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo
+696 Introdotto dal n. I 1 della LF del 7 ott. 1994 (RU 1995 1126; FF 1993 I 921). Nuovo testo
 giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-671 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
+697 Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal
 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-672 Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+698 Introdotto dal n. I della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
-277
-
-210
+280
 
 Codice civile svizzero
 
-Art. 14673
+210
+
+Art. 14699
 V. Protezione
 degli adulti
 1. Misure
@@ -19511,7 +19143,7 @@ sussistenti
 
 1 La protezione degli adulti è retta dal nuovo diritto non appena la
 
-modifica del 19 dicembre 2008674 entra in vigore.
+modifica del 19 dicembre 2008700 entra in vigore.
 2 Con l’entrata in vigore della legge nuova, le persone interdette se-
 
 condo il diritto anteriore sono sottoposte a curatela generale. Non
@@ -19528,34 +19160,32 @@ tardi tre anni dopo l’entrata in vigore della modifica del 19 dicembre
 
 mantenute le misure di privazione della libertà a scopo
 d’assistenza che un medico ha ordinato per una durata illimitata, in
-virtù dell’articolo 397b capoverso 2 nel tenore del 1° gennaio 1981675,
+virtù dell’articolo 397b capoverso 2 nel tenore del 1° gennaio 1981701,
 per una persona affetta da malattia psichica. Al più tardi sei mesi dopo
 l’entrata in vigore della legge nuova, l’istituto comunica all’autorità di
 protezione degli adulti se considera che permangono adempite le
 condizioni del ricovero. L’autorità di protezione degli adulti procede
 agli accertamenti necessari secondo le disposizioni sulla verifica
 periodica e, se del caso, conferma la decisione di ricovero.
-Art. 14a676
+Art. 14a702
+
 2. Procedimenti
 pendenti
 
-1 Con l’entrata in vigore della modifica del 19 dicembre 2008677, i
+1 Con l’entrata in vigore della modifica del 19 dicembre 2008703, i
 
 procedimenti pendenti sono continuati dalla nuova autorità competente.
 2 Si applica il nuovo diritto di procedura.
 3 L’autorità decide se e in quale misura il procedimento di cui si tratta
-
 debba essere completato.
 
-673
+699
 
-674
-675
-676
+700
+701
+702
 
-677
-
-278
+703
 
 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto
 delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
@@ -19567,9 +19197,11 @@ giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto del
 diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
 RU 2011 725
 
-Codice civile svizzero
+281
 
 210
+
+Codice civile svizzero
 
 Art. 15
 D. Diritto
@@ -19595,7 +19227,6 @@ compiuta prima dell’entrata in vigore di questo codice, da una persona
 capace di disporre conformemente alla legge allora vigente, non può
 essere impugnata per il motivo che il disponente è morto dopo l’entrata in vigore del nuovo codice e che, secondo le disposizioni di questo, non sarebbe capace di disporre.
 2 Una disposizione d’ultima volontà non può essere impugnata per
-
 difetto di forma, quando sieno state osservate le formalità richieste al
 tempo della confezione o al tempo della morte.
 3 Quando il disponente sia morto dopo l’entrata in vigore di questo
@@ -19611,7 +19242,9 @@ I. In genere
 
 continuano a sussistere sotto riserva delle disposizioni sul registro
 fondiario.
-2 Tuttavia l’estensione della proprietà e dei diritti reali limitati è soggetta al diritto nuovo dopo l’entrata in vigore del Codice civile, in
+2 Tuttavia l’estensione della proprietà e dei diritti reali limitati è sog-
+
+getta al diritto nuovo dopo l’entrata in vigore del Codice civile, in
 quanto non sia fatta da questo una eccezione.
 3 Se
 
@@ -19633,11 +19266,11 @@ sizioni circa le giustificazioni da fornirsi per la iscrizione di tali diritti.
 3 L’estensione di un diritto reale costituito mediante atto giuridico,
 
 prima dell’entrata in vigore di questo codice, è mantenuta anche sotto
-279
-
-210
+282
 
 Codice civile svizzero
+
+210
 
 l’impero della legge nuova, in quanto non sia incompatibile con la
 stessa.
@@ -19645,12 +19278,14 @@ Art. 19
 III. Prescrizione
 acquisitiva
 
-1 La prescrizione acquisitiva è sottoposta alla nuova legge dal momento dell’entrata in vigore di questa.
+1 La prescrizione acquisitiva è sottoposta alla nuova legge dal momen-
+
+to dell’entrata in vigore di questa.
 2 Se però una prescrizione acquisitiva, ammessa anche dalla nuova
 
 legge, era già cominciata sotto la legge anteriore, il tempo trascorso
 fino all’entrata in vigore di questo codice è computato proporzionalmente nel termine della legge nuova.
-Art. 20678
+Art. 20704
 1 I preesistenti diritti di proprietà sopra gli alberi nel fondo altrui sono
 IV. Diritti di
 proprietà speciali
@@ -19659,14 +19294,14 @@ ancora riconosciuti secondo il diritto cantonale.
 2 I Cantoni sono autorizzati ad abolire od a restringere questi diritti
 
 preesistenti.
-Art. 20bis679
+Art. 20bis705
 2. Proprietà
 per piani
 a. Originaria
 
 La proprietà per piani secondo il vecchio diritto cantonale è assoggettata alle nuove disposizioni, anche se i piani o le porzioni di piano non
 siano appartamenti o locali commerciali costituenti un tutto.
-Art. 20ter680
+Art. 20ter706
 
 b. Trasformata
 
@@ -19675,32 +19310,32 @@ b. Trasformata
 prietà per piani iscritta nel registro fondiario nelle forme previste dalla
 legge entrata in vigore il 1° gennaio 1912.
 2 L’assoggettamento avrà effetto non appena l’iscrizione del registro
-
 fondiario sia stata modificata in maniera corrispondente.
-Art. 20quater681
+
+Art. 20quater707
 c. Epurazione dei
 registri fondiari
-
-678
 
 Per assoggettare alla nuova legge la proprietà per piani trasformata e
 iscrivere quella vecchia originaria, i Cantoni possono ordinare l’epurazione dei registri fondiari ed emanare a questo scopo disposizioni
 speciali di procedura.
 
+704
+
 Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
 (RU 1964 1009; FF 1962 1809).
-679 Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+705 Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
 FF 1962 1809).
-680 Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+706 Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
 FF 1962 1809).
-681 Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
+707 Introdotto dal n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 (RU 1964 1009;
 FF 1962 1809).
 
-280
-
-Codice civile svizzero
+283
 
 210
+
+Codice civile svizzero
 
 Art. 21
 V. Servitù
@@ -19712,9 +19347,9 @@ registro fondiario, ma finché non sono iscritte non sono opponibili ai
 terzi di buona fede.
 2 Gli obblighi connessi a titolo accessorio a una servitù costituiti prima
 
-dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009682 e risultanti soltanto dai documenti giustificativi del
+dell’entrata in vigore della modifica del presente Codice dell’11 dicembre 2009708 e risultanti soltanto dai documenti giustificativi del
 registro fondiario rimangono opponibili ai terzi che si riferiscono in
-buona fede al registro fondiario.683
+buona fede al registro fondiario.709
 Art. 22
 VI. Pegno
 immobiliare
@@ -19760,18 +19395,18 @@ ogni caso, dalla legge nuova.
 
 ricevuto in pegno determinati oggetti insieme con un fondo, il diritto di
 pegno sui medesimi sussiste anche se non sia conforme alle disposizioni del nuovo codice.
-682
-683
+708
+709
+
+284
 
 RU 2011 4637
 Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-281
+Codice civile svizzero
 
 210
-
-Codice civile svizzero
 
 Art. 26
 5. Diritti
@@ -19785,7 +19420,6 @@ immobiliari esistenti al momento dell’entrata in vigore del Codice
 civile, sono regolati dalla legge anteriore, in quanto trattisi di effetti
 contrattuali.
 2 Gli effetti stabiliti per legge e che non possono essere modificati
-
 mediante convenzione sono regolati da quel momento dalla legge
 nuova anche per i diritti di pegno precedentemente costituiti.
 3 Se il diritto di pegno si estende a più fondi, l’estensione del diritto
@@ -19814,7 +19448,7 @@ prescrizioni imperative del diritto nuovo.
 1 Il grado dei diritti di pegno è determinato dal diritto anteriore fino
 
 Art. 29
-alla iscrizione684 dei fondi nel registro fondiario.
+alla iscrizione710 dei fondi nel registro fondiario.
 2 Dopo l’introduzione del registro il grado dei crediti sarà determinato
 
 dalle disposizioni di questo codice.
@@ -19824,23 +19458,23 @@ Art. 30
 bentrare in un altro posto sarà regolato dalla legge nuova, dopo cinque
 anni dall’entrata in vigore del nuovo codice, o prima d’allora con l’introduzione del registro, sotto riserva dei diritti particolari garantiti al
 creditore.
-2 I Cantoni possono emanare disposizioni transitorie complementari.685
-684
+2 I Cantoni possono emanare disposizioni transitorie complementari.711
+710
 
 Nel testo tedesco «Aufnahme» e in quello francese «immatriculation», ossia
 «intavolazione».
-685 Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
+711 Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
 (RU 1991 362; FF 1988 II 1149).
 
-282
-
-Codice civile svizzero
+285
 
 210
 
-Art. 31 e 32686
-8. …
+Codice civile svizzero
+
+Art. 31 e 32712
+8. ...
 
 Art. 33
 9. Parificazione
@@ -19852,13 +19486,11 @@ forme nuove
 
 forme di pegno immobiliare previste dal diritto anteriore siano parificate in genere, o per determinati effetti, alle corrispondenti forme di
 questo codice.
-2 In questo caso le disposizioni della nuova legge diventano applica-
-
-bili, con la sua entrata in vigore, anche a tali diritti di pegno delle leggi
+2 In questo caso le disposizioni della nuova legge diventano applicabili, con la sua entrata in vigore, anche a tali diritti di pegno delle leggi
 cantonali.
-3 …687
+3 ...713
 
-Art. 33a688
+Art. 33a714
 10. Applicazione
 della legge
 anteriore alle
@@ -19874,16 +19506,13 @@ rimangono iscritte nel registro fondiario.
 virtù del diritto federale o del diritto cantonale anteriore siano trasformate in forme di pegno secondo la legge nuova. Per gli importi di
 lieve entità, può essere inoltre prevista una responsabilità personale del
 proprietario del fondo costituito in pegno.
-Art. 33b689
-11.
-Trasformazione
-del tipo di
-cartella
-ipotecaria
+Art. 33b715
+11. Trasformazione del tipo di
+cartella ipotecaria
 
 Il proprietario del fondo e gli aventi diritto sulla cartella possono, di
 comune accordo, chiedere per scritto che una cartella ipotecaria documentale iscritta prima dell’entrata in vigore della modifica del presente
-Codice dell’11 dicembre 2009690 sia trasformata in cartella ipotecaria
+Codice dell’11 dicembre 2009716 sia trasformata in cartella ipotecaria
 registrale.
 
 VII. Pegno
@@ -19894,12 +19523,14 @@ mobiliare
 
 Art. 34
 
-686
-687
+712
+713
 
-688
-689
-690
+714
+715
+716
+
+286
 
 costituire soltanto nelle forme dal medesimo previste.
 
@@ -19914,11 +19545,9 @@ Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registra
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 RU 2011 4637
 
-283
+Codice civile svizzero
 
 210
-
-Codice civile svizzero
 
 2 In quanto un pegno mobiliare fosse costituito in una forma diversa
 
@@ -19935,9 +19564,9 @@ del terzo datore del pegno e del debitore saranno determinati dalla
 legge nuova, dal momento della entrata in vigore di questo codice,
 sebbene il pegno fosse costituito anteriormente.
 2 Il patto di decadenza del pegno a favore del creditore, stipulato prima
-
 dell’entrata in vigore del nuovo codice diventa inefficace a partire da
 questo momento.
+
 Art. 36
 VIII. Diritto
 di ritenzione
@@ -19965,27 +19594,27 @@ del registro
 1 Il Consiglio federale stabilisce, sentito il parere dei Cantoni, il calen-
 
 Art. 38
-dario d’introduzione del registro fondiario. Può delegare tale competenza al dipartimento o all’ufficio competente.691
-2 …692
+dario d’introduzione del registro fondiario. Può delegare tale competenza al dipartimento o all’ufficio competente.717
+2 ...718
 
-Art. 39693
+Art. 39719
 2. Misurazione
 ufficiale
-a. …
-691
+a. ...
+717
 
 Nuovo testo giusta il n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, in vigore
 dal 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-692 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
+718 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-693 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
+719 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
 
-284
-
-Codice civile svizzero
+287
 
 210
+
+Codice civile svizzero
 
 Art. 40
 b. Relazione col 1 Di regola la misurazione del terreno deve precedere l’impianto del
@@ -19999,26 +19628,23 @@ zione della Confederazione, in quanto esistano registri d’estimo sufficienti.
 Art. 41
 c. Epoca dell’esecuzione
 
-1 …694
+1 ...720
 2 La misurazione e l’introduzione del registro fondiario possono avve-
 
 nire successivamente per i singoli distretti di un medesimo Cantone.
-Art. 42695
+Art. 42721
 Art. 43
 3. Iscrizione dei
 diritti reali
 a. Procedura
 
 1 I diritti reali preesistenti devono essere iscritti nel registro fondiario
-
 all’atto della sua introduzione.
-2 A questo fine sarà pubblicato un bando per la notificazione e la iscri-
-
-zione dei diritti reali preesistenti.
+2 A questo fine sarà pubblicato un bando per la notificazione e la iscrizione dei diritti reali preesistenti.
 3 I diritti reali già iscritti nei libri pubblici conformemente al diritto
-
 anteriore, saranno trascritti d’officio nel registro fondiario in quanto
 possano essere costituiti secondo la legge nuova.
+
 Art. 44
 b. Conseguenza
 della non
@@ -20035,37 +19661,33 @@ che si fossero affidati al registro fondiario.
 Cantoni il dichiarare perenti, dopo una certa epoca ed a seguito di un
 bando, tutti i diritti reali non ancora iscritti nel registro.
 3 Gli oneri fondiari di diritto pubblico e le ipoteche legali di diritto
-
 cantonale non iscritti ma costituiti prima dell’entrata in vigore della
-modifica del presente Codice dell’11 dicembre 2009696 rimangono
-opponibili, nei dieci anni successivi all’entrata in vigore di tale modifica, ai terzi di buona fede che si affidano al registro fondiario.697
-694
+modifica del presente Codice dell’11 dicembre 2009722 rimangono
+opponibili, nei dieci anni successivi all’entrata in vigore di tale modifica, ai terzi di buona fede che si affidano al registro fondiario.723
+720
 
 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-695 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
+721 Abrogato dal n. II dell’all. alla L del 5 ott. 2007 sulla geoinformazione, con effetto dal
 1° lug. 2008 (RU 2008 2793; FF 2006 7165).
-696 RU 2011 4637
-697 Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+722 RU 2011 4637
+723 Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
 in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
-285
-
-210
+288
 
 Codice civile svizzero
 
-Art. 45698
+210
+
+Art. 45724
 4. Diritti reali
 soppressi
 
-1I
-
-diritti reali che non potrebbero più essere costituiti secondo le
+1 I diritti reali che non potrebbero più essere costituiti secondo le
 disposizioni sul registro fondiario, come le piante nel fondo altrui, i
 diritti di anticresi e simili non vi possono essere iscritti, ma vi devono
 essere menzionati in modo opportuno.
-
 2 Estinguendosi per qualsiasi causa, questi diritti eccezionali non pos-
 
 sono più essere ristabiliti.
@@ -20107,36 +19729,35 @@ effetti del registro stesso.
 l’introduzione del registro fondiario, abbiano gli effetti di questo per la
 nascita, la trasmissione, le modificazioni e l’estinzione dei diritti reali.
 3 Per contro, fin che non sia introdotto il registro fondiario od un altro
-
 organo di pubblicità parificato al medesimo, non possono verificarsi
 gli effetti derivanti dal registro a favore dei terzi di buona fede.
-Art. 49
-F. Prescrizione
 
-1 Ove questo codice stabilisca dei termini di prescrizione di cinque o
-
-più anni, si computa anche il termine decorso di una prescrizione già
-cominciata anteriormente all’entrata in vigore del medesimo, ma in tal
-698
-
-286
+724
 
 Nuovo testo giusta il n. IV della LF del 19 dic. 1963, in vigore dal 1° gen. 1965
 (RU 1964 1009; FF 1962 1809).
 
-Codice civile svizzero
+289
 
 210
 
-caso, perché la prescrizione si compia, è necessario il decorso di
-almeno due anni da quel momento.
-2 I termini più brevi di prescrizione o di perenzione stabiliti da questa
+Codice civile svizzero
 
-legge cominciano a decorrere solo dalla entrata in vigore della legge
-nuova.
-3 Del resto la prescrizione è regolata a partire da questo punto dalle
+Art. 49725
+F. Prescrizione
 
-disposizioni della legge nuova.
+1 Se il nuovo diritto stabilisce un termine più lungo rispetto al diritto
+anteriore, si applica il nuovo diritto, purché secondo il diritto anteriore
+non sia ancora sopravvenuta la prescrizione.
+2 Se il nuovo diritto stabilisce un termine più breve, si applica il diritto
+
+anteriore.
+3 L’entrata in vigore del nuovo diritto non ha effetti sull’inizio di una
+
+prescrizione in corso, salvo che la legge disponga altrimenti.
+4 Per il resto, il nuovo diritto si applica alla prescrizione dalla sua
+
+entrata in vigore.
 Art. 50
 G. Forme dei
 contratti
@@ -20162,40 +19783,32 @@ dei Cantoni
 
 1 I Cantoni emanano le disposizioni di complemento di questo codice,
 
-in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela699 e di registro fondiario.
-2 In quanto tali disposizioni complementari siano richieste per l’ese-
-
-cuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e
-possono farlo provvisoriamente in via di regolamento.700
+in ispecie a riguardo della competenza delle autorità, dell’organizzazione degli uffici di stato civile, di tutela726 e di registro fondiario.
+2 In quanto tali disposizioni complementari siano richieste per l’esecuzione della nuova legge, i Cantoni sono obbligati ad emanarle, e
+possono farlo provvisoriamente in via di regolamento.727
 3 Le disposizioni di complemento dei Cantoni in materia di registri
+sottostanno all’approvazione della Confederazione.728
 
-sottostanno all’approvazione della Confederazione.701
-4 Le
+725
 
-altre disposizioni di complemento dei Cantoni devono essere
-comunicate all’Ufficio federale di giustizia.702
-
-699
-700
-
-Ora: le autorità di vigilanza (vedi art. 440).
-Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
+Nuovo testo giusta il n. 3 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della
+prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+726 Ora: le autorità di vigilanza (vedi art. 440).
+727 Nuovo testo giusta il n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
 (RU 1991 362; FF 1988 II 1149).
-701 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
-persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006
-6391).
-702 Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
-Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+728 Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
 persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006
 6391).
 
-287
+290
+
+Codice civile svizzero
 
 210
 
-Codice civile svizzero
+4 Le altre disposizioni di complemento dei Cantoni devono essere
+comunicate all’Ufficio federale di giustizia.729
 
 Art. 53
 II. Disposizioni
@@ -20224,56 +19837,63 @@ va, i Cantoni possono dichiarare competente una autorità dell’ordine
 amministrativo o giudiziario.
 3 Per quanto non sia applicabile il Codice di procedura civile del 19 di-
 
-cembre 2008703, la procedura è stabilita dai Cantoni.704
+cembre 2008730, la procedura è stabilita dai Cantoni.731
 Art. 55
 D. Atti pubblici
-I. In genere705
+I. In genere732
 
 1 I Cantoni possono stabilire per il loro territorio le norme relative alla
-
 celebrazione degli atti pubblici.
 2 Stabiliscono pure le norme relative alla celebrazione degli atti pub-
 
 blici in lingua straniera.
-Art. 55a706
+Art. 55a733
 II. Copie e
 certificazioni
 elettroniche
 
+729
+
+730
+731
+732
+733
+
 1 I Cantoni possono autorizzare i pubblici ufficiali rogatori a realizzare
 
 copie elettroniche degli atti pubblici da loro redatti.
-2 Possono inoltre autorizzare i pubblici ufficiali rogatori a certificare
 
+Introdotto dal n. II 21 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006
+6391).
+RS 272
+Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
+reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
+in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+
+291
+
+210
+
+Codice civile svizzero
+
+2 Possono inoltre autorizzare i pubblici ufficiali rogatori a certificare
 elettronicamente la conformità agli originali cartacei di copie da loro
 realizzate in forma elettronica nonché l’autenticità di firme.
 3 Il pubblico ufficiale rogatore deve utilizzare una firma elettronica
 
 qualificata fondata su un certificato qualificato di un prestatore di
 servizi di certificazione riconosciuto ai sensi della legge del 18 marzo
-2016707 sulla firma elettronica.708
-703
-704
-
-RS 272
-Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-705 Nuovo testo giusta il n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti
-reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-706 Introdotto dal n. I 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali),
-in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-707 RS 943.03
-
-288
-
-Codice civile svizzero
-
-210
-
+2016734 sulla firma elettronica.735
 4 Il Consiglio federale emana disposizioni di esecuzione atte a garan-
 
 tire l’interoperabilità dei sistemi informatici nonché l’integrità, l’autenticità e la sicurezza dei dati.
-Art. 56709
+Art. 56736
 E. Concessioni
 idrauliche
 
@@ -20283,41 +19903,32 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno
 trent’anni od a tempo indeterminato e non costituiscano una servitù a
 favore di un dato fondo dominante, possono essere intavolate nel
 registro fondiario come diritti reali per sé stanti e permanenti.
-Art. 57710
 
-F. a H. …
+F. a H. ...
 
-Art. 58711
+Art. 57737
+Art. 58738
+
 J. Modificazioni
 della legge sull’esecuzione e
 sul fallimento
 
-La legge federale dell’11 aprile 1889712 sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
-…713
-Art. 59714
+La legge federale dell’11 aprile 1889739 sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
+...740
 
-K. Applicazione
-del diritto
-svizzero e
-straniero
+734
+735
+736
+737
 
-708
-709
-710
+738
 
-711
+739
+740
 
-712
-713
-714
+292
 
-715
-
-1 La legge federale del 25 giugno 1891715 sui rapporti di diritto civile
-
-dei domiciliati e dei dimoranti rimane in vigore per ciò che riguarda i
-rapporti giuridici degli svizzeri all’estero e degli stranieri nella Svizzera e per i casi di conflitto di leggi cantonali.
-
+RS 943.03
 Nuovo testo giusta il n. II 3 dell’all. alla L del 18 mar. 2016 sulla firma elettronica, in
 vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
 Vedi ora l’art. 59 della LF del 22 dic. 1916 sulla utilizzazione delle forze idriche
@@ -20332,25 +19943,26 @@ FF 1905 II 1, 1909 III 747, 1911 I 695).
 RS 281.1
 Le mod. possono essere consultate alla RU 24 233. Per il testo degli art. 132bis, 141 cpv. 3
 e 258 cpv. 4 vedi RU 24 233 tit. fin. art. 60.
-Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli
-articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912
-(RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc.
-FF 1905 II 1, 1909 III 747, 1911 I 695).
-[CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776
-all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato
-(RS 291).
-
-289
-
-210
 
 Codice civile svizzero
 
-2 …716
+210
+
+Art. 59741
+K. Applicazione
+del diritto
+svizzero e
+straniero
+
+1 La legge federale del 25 giugno 1891742 sui rapporti di diritto civile
+
+dei domiciliati e dei dimoranti rimane in vigore per ciò che riguarda i
+rapporti giuridici degli svizzeri all’estero e degli stranieri nella Svizzera e per i casi di conflitto di leggi cantonali.
+2 ...743
 3 La stessa legge è completata come segue:
 
-…717
-Art. 60718
+...744
+Art. 60745
 L. Abrogazione
 di leggi federali
 
@@ -20359,10 +19971,10 @@ di leggi federali
 sizioni di diritto civile federale incompatibili colla medesima.
 2 Sono abrogate in particolare:
 
-La legge federale del 24 dicembre 1874719 sugli atti dello stato civile e
+La legge federale del 24 dicembre 1874746 sugli atti dello stato civile e
 sul matrimonio.
-La legge federale del 22 giugno 1881720 sulla capacità civile.
-Il Codice federale delle obbligazioni del 14 giugno 1881721.
+La legge federale del 22 giugno 1881747 sulla capacità civile.
+Il Codice federale delle obbligazioni del 14 giugno 1881748.
 3 Rimangono in vigore le leggi speciali sul diritto delle strade ferrate,
 
 dei battelli a vapore, delle poste, dei telefoni e dei telegrafi, sulla
@@ -20371,26 +19983,26 @@ relative al lavoro delle fabbriche e alla responsabilità civile dei padroni
 di fabbrica e di altre imprese, nonché tutte le leggi federali sopra
 materie del diritto delle obbligazioni, che furono emanate allato della
 legge federale sul diritto delle obbligazioni.
-Art. 61722
-M. Disposizioni
-finali
 
-1 La presente legge entrerà in vigore col 1° gennaio 1912.
-2 Il Consiglio federale potrà, con l’autorizzazione dell’Assemblea fe-
+741
 
-derale, anticipare l’entrata in vigore di singole disposizioni.
+742
 
-716
-717
-718
+743
+744
+745
 
-719
-720
-721
-722
+746
+747
+748
 
-290
-
+Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli
+articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912
+(RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc.
+FF 1905 II 1, 1909 III 747, 1911 I 695).
+[CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1. RU 1988 1776
+all. n. I lett. a]. Vedi ora la LF del 18 dic. 1987 sul diritto internazionale privato
+(RS 291).
 Abrogato dal n. I 2 della LF del 5 ott. 1984, con effetto dal 1° gen. 1988 (RU 1986 122;
 FF 1979 II 1119).
 Le mod. possono essere consultate alla RU 24 233
@@ -20400,16 +20012,21 @@ CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845, ediz. franc. FF 19
 [RU 1 508]
 [RU 5 556]
 [RU 5 577, 11 490; RS 221.229.1 art. 103 cpv. 1]
-Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli
-articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal
-1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845,
-ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
 
-Codice civile svizzero
+293
 
 210
 
-Testo delle disposizioni previgenti del titolo sesto723
+Codice civile svizzero
+
+Art. 61749
+M. Disposizioni
+finali
+
+1 La presente legge entrerà in vigore col 1° gennaio 1912.
+2 Il Consiglio federale potrà, con l’autorizzazione dell’Assemblea federale, anticipare l’entrata in vigore di singole disposizioni.
+
+Testo delle disposizioni previgenti del titolo sesto750
 Titolo sesto: Del regime dei beni fra i coniugi
 Capo primo: Disposizioni generali
 Art. 178
@@ -20450,9 +20067,25 @@ Art. 181
 III. Forma del
 contratto
 
+749
+
 1 Per concludere, modificare o sciogliere validamente una convenzione
 
 matrimoniale è necessario un atto pubblico firmato dalle persone contraenti e dai loro rappresentanti legali.
+
+Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli
+articoli 58 e 59 originari, giusta il n. I delle disp. trans. del CO, in vigore dal
+1° gen. 1912 (RU 27 377 e CS 2 193; ediz. ted. BBl 1905 II 1, 1909 III 725, 1911 I 845,
+ediz. franc. FF 1905 II 1, 1909 III 747, 1911 I 695).
+750 CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9a e segg.
+del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
+
+294
+
+210
+
+Codice civile svizzero
+
 2 Le convenzioni stipulate durante il matrimonio richiedono inoltre
 
 l’approvazione dell’autorità tutoria.
@@ -20465,21 +20098,9 @@ eccezionale
 I. Separazione
 legale
 
-723
-
 1 Se nel fallimento di uno dei coniugi rimangono dei creditori insoddi-
 
 sfatti, subentra per legge la separazione dei beni.
-
-CS 2 3. Tuttora applicabile come diritto transitorio in quanto previsto dagli art. 9a e segg.
-del titolo finale (revisione del diritto matrimoniale, del 5 ott. 1984).
-
-291
-
-210
-
-Codice civile svizzero
-
 2 Qualora
 
 una persona, i cui creditori possiedono dei certificati di
@@ -20543,6 +20164,13 @@ Art. 186
 dei certificati di carenza di beni, ma per i beni pervenuti ai coniugi
 dopo l’apertura del fallimento, per successione o in altro modo, ha
 effetto dal tempo dell’acquisto.
+
+295
+
+210
+
+Codice civile svizzero
+
 2 La separazione giudiziale ha effetto dal momento della presentazione
 
 dell’istanza.
@@ -20550,13 +20178,6 @@ dell’istanza.
 
 comunicata d’officio al registro dei beni matrimoniali perché vi sia
 iscritta.
-
-292
-
-Codice civile svizzero
-
-210
-
 Art. 187
 1 La separazione per causa di fallimento o di perdita in una procedura
 IV. Cessazione
@@ -20565,7 +20186,6 @@ della separazione
 di pignoramento non cessa per il solo fatto della tacitazione dei creditori.
 
 2 Tuttavia il giudice può ordinare il ripristino del regime anteriore ad
-
 istanza di ognuno dei coniugi.
 3 Il ripristino è comunicato d’officio, per la sua iscrizione, al registro
 
@@ -20610,19 +20230,19 @@ E. Beni riservati
 I. Costituzione
 1. In genere
 
+296
+
 1 I beni riservati sono costituiti per contratto matrimoniale, per libe-
 
 ralità di terzi o per legge.
-2 La porzione legittima di un coniuge nella successione di un parente
-
-non può essergli assegnata a titolo di bene riservato.
-
-293
 
 210
 
 Codice civile svizzero
 
+2 La porzione legittima di un coniuge nella successione di un parente
+
+non può essergli assegnata a titolo di bene riservato.
 Art. 191
 2. Per legge
 
@@ -20678,18 +20298,17 @@ della moglie
 mento della celebrazione del matrimonio o che le perviene per eredità
 od altro titolo gratuito durante il matrimonio, costituisce il di lei apporto e rimane di sua proprietà.
 2 Il marito è proprietario dei beni da lui apportati e di ogni sostanza
-
 coniugale che non sia apporto della moglie.
-3 Le rendite della moglie ed i frutti naturali dei di lei apporti diventano
 
-proprietà del marito dal momento della scadenza o della separazione,
-sotto riserva delle disposizioni circa i beni riservati.
+297
 
-294
+210
 
 Codice civile svizzero
 
-210
+3 Le rendite della moglie ed i frutti naturali dei di lei apporti diventano
+proprietà del marito dal momento della scadenza o della separazione,
+sotto riserva delle disposizioni circa i beni riservati.
 
 Art. 196
 III. Prova
@@ -20750,16 +20369,15 @@ II. Godimento
 1 Il marito ha il godimento della sostanza apportata dalla moglie e ne
 
 risponde come un usufruttuario.
-2 La stima degli apporti della moglie risultante dall’inventario non
 
-aggrava questa responsabilità.
-
-295
+298
 
 210
 
 Codice civile svizzero
 
+2 La stima degli apporti della moglie risultante dall’inventario non
+aggrava questa responsabilità.
 3 Il denaro contante, le altre cose fungibili ed i titoli al portatore indi-
 
 cati soltanto nella specie passano in proprietà del marito e la moglie
@@ -20805,11 +20423,12 @@ circa lo stato dei di lei apporti.
 2 La moglie può chiedere in ogni tempo che questi siano garantiti.
 3 È riservata l’azione rivocatoria secondo la legge federale dell’11 ap-
 
-rile 1889724 sulla esecuzione e sul fallimento.
+rile 1889751 sulla esecuzione e sul fallimento.
 Art. 206
-D.
-Responsabilità
+D. Responsabilità
 I. Del marito
+
+751
 
 Il marito è responsabile:
 1.
@@ -20825,24 +20444,22 @@ per quelli da esso contratti durante il matrimonio;
 per quelli contratti dalla moglie in rappresentanza dell’unione
 coniugale.
 
-Art. 207
-II. Della moglie
-1. Con tutta
-la sostanza
-724
-
-296
-
 RS 281.1
 
-1 La moglie risponde con tutta la sua sostanza senza riguardo ai diritti
-
-che il regime matrimoniale conferisce al marito:
+299
 
 210
 
 Codice civile svizzero
 
+Art. 207
+II. Della moglie
+1. Con tutta
+la sostanza
+
+1 La moglie risponde con tutta la sua sostanza senza riguardo ai diritti
+
+che il regime matrimoniale conferisce al marito:
 1.
 
 per i propri debiti anteriori al matrimonio;
@@ -20910,21 +20527,21 @@ pignoramento
 1. Credito
 della moglie
 
+300
+
 1 In caso di fallimento del marito o di pignoramento dei beni del mede-
 
 simo, la moglie può far valere un credito per i suoi beni apportati che
 più non si rinvenissero.
 2 Se esistono dei crediti del marito, sono dedotti.
-3 La moglie ricupera in proprietà gli enti patrimoniali che si rinven-
-
-gono in natura.
-
-297
-
-210
 
 Codice civile svizzero
 
+210
+
+3 La moglie ricupera in proprietà gli enti patrimoniali che si rinven-
+
+gono in natura.
 Art. 211
 2. Privilegio
 
@@ -20932,7 +20549,7 @@ Art. 211
 
 suoi apporti, la moglie consegue meno della metà degli apporti stessi,
 il di lei credito per il complemento di questa metà è privilegiato a
-norma della legge federale dell’11 aprile 1889725 sulla esecuzione e sul
+norma della legge federale dell’11 aprile 1889752 sulla esecuzione e sul
 fallimento.
 2 La cessione di questo privilegio nonché la rinuncia del medesimo a
 
@@ -20967,47 +20584,41 @@ Art. 214
 risulta un aumento, questo appartiene per un terzo alla moglie e suoi
 discendenti e per il resto al marito od a’ suoi eredi.
 2 Se risulta una diminuzione della sostanza coniugale, essa è a carico
-
 del marito o dei suoi eredi in quanto non sia provato che fu cagionata
 dalla moglie.
-3 Le
-
-convenzioni matrimoniali possono stabilire un altro modo di
+3 Le convenzioni matrimoniali possono stabilire un altro modo di
 ripartire gli aumenti e le diminuzioni.
 
 Capo terzo: Della comunione di beni
 Art. 215
 A. Comunione
 universale
-I. Beni
-matrimoniali
+I. Beni matrimoniali
+752
 
 1 La comunione universale dei beni riunisce tutti i beni e tutti i redditi
 
 del marito e della moglie in un’unica sostanza indivisa che appartiene
 ad entrambi i coniugi.
-2 Nessuno dei coniugi può disporre della sua parte.
-
-725
-
-298
 
 RS 281.1
+
+301
 
 210
 
 Codice civile svizzero
 
+2 Nessuno dei coniugi può disporre della sua parte.
 3 Se un coniuge afferma che un bene non appartiene alla comunione
-
 deve fornirne la prova.
+
 Art. 216
-1 Il marito amministra la comunione.
-II.
-Amministrazione
-e disposizione
-2 Le spese dell’amministrazione sono a carico della medesima.
+II. Amministrazione e disposizione
 1. Ordinaria
+
+1 Il marito amministra la comunione.
+2 Le spese dell’amministrazione sono a carico della medesima.
 3 Alla moglie compete l’amministrazione nella misura in cui le spetta
 
 la rappresentanza dell’unione coniugale.
@@ -21034,9 +20645,7 @@ eredità senza il consenso dell’altro.
 2 Se il consenso gli è rifiutato, può ricorrere all’autorità tutoria.
 
 Art. 219
-III.
-Responsabilità
-per i debiti
+III. Responsabilità per i debiti
 1. Debiti
 del marito
 
@@ -21061,6 +20670,8 @@ della moglie
 a. Della moglie e
 della comunione
 
+302
+
 1 A lato della comunione la moglie risponde personalmente:
 
 1.
@@ -21077,14 +20688,13 @@ tutoria;
 
 per i debiti risultanti dal normale esercizio della sua professione o del suo mestiere;
 
-4.
-
-per i debiti gravanti eredità ad essa pervenute;
-299
-
 210
 
 Codice civile svizzero
+
+4.
+
+per i debiti gravanti eredità ad essa pervenute;
 
 5.
 
@@ -21144,30 +20754,29 @@ della mogli
 
 comunione, la moglie può far valere il credito per i suoi apporti e gode
 per la metà dello stesso il privilegio previsto dalla legge federale
-dell’11 aprile 1889726 sulla esecuzione e sul fallimento.
+dell’11 aprile 1889753 sulla esecuzione e sul fallimento.
 2 La cessione del privilegio nonché la rinuncia dello stesso a favore di
 
 singoli creditori sono nulle.
+
+753
+
+RS 281.1
+
+303
+
+210
+
+Codice civile svizzero
+
 Art. 225
 V. Scioglimento
 della comunione
 1. Divisione
 a. Per legge
 
-726
-
-300
-
-RS 281.1
-
 1 Alla morte di uno dei coniugi la metà della sostanza comune passa al
-
 coniuge superstite.
-
-Codice civile svizzero
-
-210
-
 2 L’altra metà passa agli eredi del defunto, riservati i diritti ereditari
 
 del coniuge superstite.
@@ -21205,7 +20814,6 @@ degli apporti
 Il coniuge superstite può domandare che nella divisione i beni da esso
 apportati nella comunione gli sieno attribuiti imputandoli alla sua
 quota.
-Art. 229
 
 B. Comunione
 prorogata
@@ -21213,6 +20821,7 @@ I. Condizioni
 
 1 Il coniuge superstite può continuare la comunione coi figli nati dallo
 
+Art. 229
 stesso matrimonio.
 2 Se
 
@@ -21222,6 +20831,13 @@ tutoria.
 3 Continuando la comunione, l’esercizio dei diritti ereditari è sospeso
 
 fino allo scioglimento.
+
+304
+
+210
+
+Codice civile svizzero
+
 Art. 230
 II. Oggetto
 
@@ -21235,20 +20851,15 @@ riservata.
 
 od ai figli, per successione od altro titolo gratuito, appartengono alla
 loro sostanza riservata salvo contraria disposizione.
-301
-
-210
-
-Codice civile svizzero
-
 3 La procedura esecutiva fra i membri della comunione è soggetta alle
 
 restrizioni stabilite per i coniugi.
 Art. 231
+III. Amministrazione e rappresentanza
+
 1 Se i figli sono minorenni, l’amministrazione e la rappresentanza della
-III.
-Amministrazione
-e rappresentanza comunione prorogata appartengono al coniuge superstite.
+
+comunione prorogata appartengono al coniuge superstite.
 2 Se sono maggiorenni, può essere altrimenti convenuto.
 
 Art. 232
@@ -21287,12 +20898,16 @@ Art. 234
 
 tro il coniuge superstite o contro uno dei figli può domandare al giudice lo scioglimento della comunione.
 2 Se lo scioglimento è chiesto dal creditore di uno dei figli, gli altri
-
 membri della comunione possono domandare la sua esclusione.
+
+305
+
+210
+
+Codice civile svizzero
+
 Art. 235
-4. Per
-matrimonio
-o per morte
+4. Per matrimonio o per morte
 di un figlio
 
 1 In caso di matrimonio di uno dei figli, gli altri membri della comu-
@@ -21304,12 +20919,6 @@ comunione possono domandarne l’esclusione.
 3 Morendo senza discendenti, la sua parte rimane in comune, riservato
 
 ogni diritto degli eredi estranei alla comunione.
-302
-
-Codice civile svizzero
-
-210
-
 Art. 236
 5. Modo della
 divisione
@@ -21356,12 +20965,18 @@ d’acquisti
 
 limitata agli acquisti.
 2 I beni acquisiti durante il matrimonio, salvo che fossero acquistati in
-
 sostituzione di beni apportati, costituiscono gli acquisti e sono soggetti
 al regime della comunione.
 3 Gli apporti dei singoli coniugi, compresi i beni che loro pervengono
 
 durante il matrimonio, sono soggetti alle norme dell’unione dei beni.
+
+306
+
+Codice civile svizzero
+
+210
+
 Art. 240
 2. Aumenti e
 diminuzioni
@@ -21376,12 +20991,6 @@ sia provato che fu cagionata dalla moglie.
 
 convenzioni matrimoniali possono stabilire un altro modo di
 ripartire gli aumenti e le diminuzioni.
-
-303
-
-210
-
-Codice civile svizzero
 
 Capo quarto: Della separazione dei beni
 Art. 241
@@ -21407,13 +21016,10 @@ godimento della propria sostanza.
 presume che questo non sia tenuto a darne conto durante il matrimonio
 e che possa convertire le rendite di quella sostanza a sopportare gli
 oneri del matrimonio.
-3 La rinuncia della moglie al diritto di riprendere in ogni tempo l’am-
+3 La rinuncia della moglie al diritto di riprendere in ogni tempo l’amministrazione della sua sostanza è nulla.
 
-ministrazione della sua sostanza è nulla.
 Art. 243
-C.
-Responsabilità
-pei debiti
+C. Responsabilità pei debiti
 I. In genere
 
 1 Il
@@ -21428,13 +21034,19 @@ trimonio e per quelli risultanti a suo carico durante il matrimonio.
 3 In caso di insolvenza del marito, la moglie è tenuta per i debiti con-
 
 tratti dall’uno o dall’altro dei coniugi per l’economia domestica comune.
+
+307
+
+210
+
+Codice civile svizzero
+
 Art. 244
 II. Fallimento
 del marito o
 pignoramento
 
 1 La moglie non ha alcun privilegio nel fallimento del marito o nel
-
 pignoramento dei di lui beni, anche se gli abbia rimesso l’amministrazione dei propri.
 2 Sono riservate le disposizioni circa la dote.
 
@@ -21442,22 +21054,16 @@ Art. 245
 D. Rendite
 e guadagni
 
-304
-
 Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o
 dal cui lavoro provengono.
 
-Codice civile svizzero
-
-210
-
-Art. 246
 E. Contribuzioni
 della moglie alle
 spese comuni
 
 1 Il marito può esigere che la moglie contribuisca in equa misura a
 
+Art. 246
 sostenere gli oneri del matrimonio.
 2 Ove i coniugi non possono accordarsi, l’ammontare del contributo è
 
@@ -21472,7 +21078,6 @@ F. Dote
 della sostanza della moglie che questa conferisce al marito, a titolo di
 dote, per sopportare gli oneri del matrimonio.
 2 I beni così conferiti al marito soggiacciono alle norme dell’unione
-
 dei beni, salva convenzione contraria.
 
 Capo quinto: Del registro dei beni matrimoniali
@@ -21491,9 +21096,16 @@ Art. 249
 B. Iscrizione
 I. Oggetto
 
+308
+
 1 L’iscrizione deve contenere le disposizioni che i coniugi intendono
 
 rendere opponibili ai terzi.
+
+Codice civile svizzero
+
+210
+
 2 L’iscrizione può essere domandata da ciascuno dei coniugi a meno
 
 che la legge non disponga altrimenti o la convenzione matrimoniale
@@ -21504,19 +21116,11 @@ iscrizione
 
 1 L’iscrizione avviene nel registro del luogo di domicilio del marito.
 2 Se il marito trasferisce il proprio domicilio in un altro circondario di
-
 registro, l’iscrizione deve avvenire anche al nuovo domicilio, entro tre
 mesi dal trasferimento.
 3 L’iscrizione nel registro del domicilio precedente perde i suoi effetti
 
 col decorso di tre mesi dal trasferimento del domicilio.
-
-305
-
-210
-
-Codice civile svizzero
-
 Art. 251
 C. Tenuta
 dei registri
@@ -21532,11 +21136,11 @@ di chiederne degli estratti.
 
 regime dei beni adottato dai coniugi.
 
-306
-
-Codice civile svizzero
+309
 
 210
+
+Codice civile svizzero
 
 Indice
 
@@ -21581,7 +21185,7 @@ II. Esercizio dei diritti civili
 2. Condizioni
 a. In genere
 b. Maggiore età
-c. …
+c. ...
 d. Capacità di discernimento
 III. Incapacità d’agire
 1. In genere
@@ -21591,6 +21195,7 @@ a. Principio
 b. Consenso del rappresentante legale
 c. Difetto di ratifica
 4. Diritti strettamente personali
+310
 
 Art. 11
 Art. 12
@@ -21604,9 +21209,6 @@ Art. 19
 Art. 19a
 Art. 19b
 Art. 19c
-307
-
-210
 
 Codice civile svizzero
 
@@ -21622,6 +21224,7 @@ b. Cambiamento di domicilio o dimora
 c. Domicilio dei minorenni
 d. Domicilio dei maggiorenni sotto curatela generale
 
+210
 Art. 19d
 Art. 20
 Art. 21
@@ -21638,7 +21241,7 @@ II. Contro lesioni illecite
 2. Azioni
 a. In genere
 b. Violenza, minacce o insidie
-3. …
+3. ...
 4. Diritto di risposta
 a. Principio
 b. Forma e contenuto
@@ -21673,12 +21276,14 @@ II. Regole probatorie
 a. In genere
 b. Indizio di morte
 
-308
-
 Art. 31
 Art. 32
 Art. 33
 Art. 34
+
+311
+
+210
 
 Codice civile svizzero
 
@@ -21688,15 +21293,13 @@ III. Dichiarazione della scomparsa
 3. Caducità della istanza
 4. Effetti della scomparsa
 
-210
-
 Art. 35
 Art. 36
 Art. 37
 Art. 38
 
 Capo secondo: Degli atti dello stato civile
-A. Registri
+A. Registro
 I. In genere
 II. Obbligo di notificazione
 III. Prova di dati non controversi
@@ -21716,7 +21319,7 @@ B. Organizzazione
 I. Autorità dello stato civile
 1. Ufficiali dello stato civile
 2. Autorità di vigilanza
-Ia. Banca dati centrale
+Ia. Sistema centrale d’informazione sulle persone
 II. Responsabilità
 III. Misure disciplinari
 
@@ -21742,6 +21345,8 @@ C. Esercizio dei diritti civili
 I. Condizioni
 II. Modo
 
+312
+
 Art. 52
 Art. 53
 Art. 54
@@ -21757,13 +21362,12 @@ II. Liquidazione
 
 Art. 57
 Art. 58
-309
-
-210
 
 Codice civile svizzero
 
 F. Riserve di diritto pubblico e di diritto particolare
+
+210
 
 Art. 59
 
@@ -21819,8 +21423,6 @@ I. Modi
 3. Per sentenza del giudice
 II. Cancellazione dal registro
 
-310
-
 Art. 70
 Art. 71
 Art. 72
@@ -21835,9 +21437,11 @@ Art. 77
 Art. 78
 Art. 79
 
-Codice civile svizzero
+313
 
 210
+
+Codice civile svizzero
 
 Capo terzo: Delle fondazioni
 A. Costituzione
@@ -21903,14 +21507,14 @@ Titolo secondobis: Delle collette pubbliche
 A. Difetto di amministrazione
 B. Competenza
 
+314
+
 Art. 89b
 Art. 89c
 
-311
+Codice civile svizzero
 
 210
-
-Codice civile svizzero
 
 Libro secondo: Del diritto di famiglia
 Parte prima: Del diritto matrimoniale
@@ -21942,7 +21546,7 @@ Abis. Elusione del diritto in materia di stranieri
 B. Procedura preparatoria
 I. Domanda
 II. Esecuzione e chiusura della procedura preparatoria
-III. Termini
+III. Termine
 
 Art. 94
 Art. 95
@@ -21977,17 +21581,17 @@ C. Nullità relativa
 I. Cause
 II. Azione
 
-312
-
 Art. 107
 Art. 108
+
+315
+
+210
 
 Codice civile svizzero
 
 D. Effetti della sentenza
 Abrogato
-
-210
 
 Art. 109
 Art. 110
@@ -22054,13 +21658,11 @@ I. Condizioni
 II. Modalità del contributo di mantenimento
 III. Rendita
 1. Disposizioni speciali
+316
 
 Art. 125
 Art. 126
 Art. 127
-313
-
-210
 
 Codice civile svizzero
 
@@ -22072,6 +21674,7 @@ IV. Esecuzione
 2. Anticipi
 3. Diffida ai debitori e garanzia
 
+210
 Art. 128
 Art. 129
 Art. 130
@@ -22090,6 +21693,10 @@ B. Cognome
 C. Cittadinanza
 D. Abitazione coniugale
 E. Mantenimento della famiglia
+
+Art. 133
+Art. 134
+Art. 135 a 158
 
 Art. 159
 Art. 160
@@ -22125,11 +21732,6 @@ b. Privazione della rappresentanza
 3. Sospensione della comunione domestica
 a. Motivi
 b. Organizzazione della vita separata
-314
-
-Art. 133
-Art. 134
-Art. 135 a 158
 
 Art. 168
 Art. 169
@@ -22141,6 +21743,9 @@ Art. 173
 Art. 174
 Art. 175
 Art. 176
+317
+
+210
 
 Codice civile svizzero
 
@@ -22150,8 +21755,6 @@ b. Diffida ai debitori
 5. Restrizioni del potere di disporre
 6. Modificazione delle circostanze
 Abrogato
-
-210
 
 Art. 176a
 Art. 177
@@ -22175,7 +21778,7 @@ Art. 184
 C. Regime straordinario
 I. Ad istanza di un coniuge
 1. Pronuncia
-2. …
+2. ...
 3. Revoca
 II. In caso di esecuzione forzata
 1. Fallimento
@@ -22186,7 +21789,7 @@ b. Istanza
 III. Liquidazione del regime precedente
 
 D. Protezione dei creditori
-E. …
+E. ...
 F. Amministrazione della sostanza di un coniuge da parte
 dell’altro
 G. Inventario
@@ -22211,12 +21814,10 @@ A. Rapporti di proprietà
 I. Composizione
 II. Acquisti
 
+318
+
 Art. 196
 Art. 197
-
-315
-
-210
 
 Codice civile svizzero
 
@@ -22256,6 +21857,8 @@ plusvalore
 2. Abitazione e suppellettili domestiche
 3. Azione contro i terzi
 
+210
+
 Art. 198
 Art. 199
 Art. 200
@@ -22286,9 +21889,11 @@ Capo terzo: Della comunione dei beni
 A. Rapporti di proprietà
 I. Composizione
 
-316
-
 Art. 221
+
+319
+
+210
 
 Codice civile svizzero
 
@@ -22299,8 +21904,6 @@ a. Comunione d’acquisti
 b. Altre comunioni
 III. Beni propri
 IV. Prova
-
-210
 
 Art. 222
 Art. 223
@@ -22366,18 +21969,18 @@ Capo quarto: Della separazione dei beni
 A. Amministrazione, godimento e disposizione
 I. In genere
 II. Prova
+320
 
 Art. 247
 Art. 248
-317
-
-210
 
 Codice civile svizzero
 
 B. Responsabilità verso i terzi
 C. Debiti fra coniugi
 D. Attribuzione in caso di comproprietà
+
+210
 
 Art. 249
 Art. 250
@@ -22387,7 +21990,7 @@ Parte seconda: Della parentela
 Titolo settimo: Del sorgere della filiazione
 Capo primo: Disposizioni generali
 A. Sorgere della filiazione in genere
-B. …
+B. ...
 Abrogati
 Capo secondo: Della paternità del marito
 A. Presunzione
@@ -22435,11 +22038,11 @@ I. Diritto all’azione
 II. Presunzione
 III. Termine
 
-318
-
 Art. 261
 Art. 262
 Art. 263
+
+321
 
 210
 
@@ -22509,6 +22112,7 @@ I. Motivi
 1. Mancanza del consenso
 2. Altri vizi
 II. Termine
+322
 
 Art. 268b
 Art. 268c
@@ -22518,13 +22122,12 @@ Art. 268e
 Art. 269
 Art. 269a
 Art. 269b
-319
-
-210
 
 Codice civile svizzero
 
 F. Collocamento in vista d’adozione
+
+210
 
 Art. 269c
 
@@ -22570,7 +22173,7 @@ B. Durata
 C. Genitori coniugati
 D. Azione
 I. Diritto
-II e III …
+II e III ...
 IV. Commisurazione del contributo di mantenimento
 1. Contributo dei genitori
 2. Altre prestazioni destinate al mantenimento del figlio
@@ -22594,15 +22197,15 @@ E. Contratti circa l’obbligo di mantenimento
 I. Prestazioni periodiche
 II. Contenuto del contratto di mantenimento
 III. Tacitazione
-320
 
 Art. 287
 Art. 287a
 Art. 288
-
-Codice civile svizzero
+323
 
 210
+
+Codice civile svizzero
 
 F. Adempimento
 I. Creditore
@@ -22671,15 +22274,15 @@ C. Protezione del figlio
 I. Misure opportune
 II. Curatela
 Abrogato
+324
 
 Art. 307
 Art. 308
 Art. 309
-321
-
-210
 
 Codice civile svizzero
+
+210
 
 III. Privazione del diritto di determinare il luogo di dimora
 Art. 310
@@ -22699,6 +22302,12 @@ Art. 314a
 Art. 314abis
 4. Ricovero in un istituto chiuso o in una clinica psichiatrica
 Art. 314b
+5. Diritti di avviso
+Art. 314c
+6. Obblighi di avviso
+Art. 314d
+7. Collaborazione e assistenza amministrativa
+Art. 314e
 VII. Competenza
 1. In genere
 Art. 315
@@ -22742,21 +22351,23 @@ II. Responsabilità
 Capo quinto: Dei minorenni sotto tutela
 A. Principio
 B. Stato giuridico
-I. Del minorenne
-II. Del tutore
-
-322
 
 Art. 326
 Art. 327
 
 Art. 327a
-Art. 327b
-Art. 327c
+
+325
+
+210
 
 Codice civile svizzero
 
-210
+I. Del minorenne
+II. Del tutore
+
+Art. 327b
+Art. 327c
 
 Titolo nono: Della comunione di famiglia
 Capo primo: Dell’assistenza tra i parenti
@@ -22793,7 +22404,7 @@ IV. Scioglimento
 V. Compartecipazione
 1. Definizione
 2. Speciali motivi di scioglimento
-Abrogati
+326
 
 Art. 328
 Art. 329
@@ -22819,13 +22430,14 @@ Art. 345
 Art. 346
 Art. 347
 Art. 348
-Art. 349 a 359
 
-323
+Codice civile svizzero
 
 210
 
-Codice civile svizzero
+Abrogati
+
+Art. 349 a 359
 
 Parte terza: Della protezione degli adulti
 Titolo decimo: Delle misure precauzionali personali e
@@ -22870,9 +22482,6 @@ Art. 373
 
 Capo secondo: Delle misure applicabili per legge alle
 persone incapaci di discernimento
-
-324
-
 Sezione prima: Della rappresentanza da parte del
 coniuge o del partner registrato
 A. Condizioni ed estensione del diritto di rappresentanza
@@ -22887,14 +22496,16 @@ Sezione seconda: Della rappresentanza in caso di
 provvedimenti medici
 A. Piano terapeutico
 B. Persone con diritto di rappresentanza
-C. Situazioni d’urgenza
 
 Art. 377
 Art. 378
-Art. 379
+327
+
+210
 
 Codice civile svizzero
 
+C. Situazioni d’urgenza
 D. Trattamento di una turba psichica
 E. Intervento dell’autorità di protezione degli adulti
 Sezione terza: Del soggiorno in un istituto di accoglienza
@@ -22902,8 +22513,7 @@ o di cura
 A. Contratto d’assistenza
 B. Restrizione della libertà di movimento
 
-210
-
+Art. 379
 Art. 380
 Art. 381
 
@@ -22940,9 +22550,6 @@ Sezione seconda: Dei generi di curatela
 A. Amministrazione di sostegno
 B. Curatela di rappresentanza
 
-Art. 390
-Art. 391
-Art. 392
 Art. 393
 
 I. In genere
@@ -22961,23 +22568,26 @@ Art. 398
 
 Sezione terza: Della fine della curatela
 Abrogato
+Sezione quarta: Del curatore
+A. Nomina
+328
+
+Art. 390
+Art. 391
+Art. 392
 
 Art. 399
 
-Sezione quarta: Del curatore
-A. Nomina
-I. Condizioni generali
-
-Art. 400
-
-325
-
-210
-
 Codice civile svizzero
 
+I. Condizioni generali
 II. Desideri dell’interessato o delle persone a lui vicine
 III. Conferimento dell’ufficio a più persone
+
+210
+Art. 400
+Art. 401
+Art. 402
 
 B. Impedimento e collisione di interessi
 C. Compenso e spese
@@ -23043,21 +22653,17 @@ B. Dimissione
 I. Su richiesta del curatore
 II. Altri casi
 
-326
-
-Art. 401
-Art. 402
-
 Art. 421
 Art. 422
 Art. 423
+329
+
+210
 
 Codice civile svizzero
 
 C. Atti e negozi indifferibili
 D. Rapporto e conto finali
-
-210
 
 Art. 424
 Art. 425
@@ -23122,16 +22728,16 @@ B. Esame della competenza
 C. Provvedi- menti cautelari
 D. Principi procedurali
 
+330
+
 Art. 443
 Art. 444
 Art. 445
 Art. 446
 
-327
+Codice civile svizzero
 
 210
-
-Codice civile svizzero
 
 E. Audizione
 F. Obbligo di collaborare e assistenza amministrativa
@@ -23162,6 +22768,10 @@ Art. 450a
 Art. 450b
 Art. 450c
 Art. 450d
+Art. 450e
+
+Sezione terza: Disposizione comune
+Abrogato
 
 Art. 450f
 
@@ -23189,19 +22799,16 @@ Art. 454
 Art. 455
 Art. 456
 
+331
+
+210
+
+Codice civile svizzero
+
 Libro terzo: Del diritto successorio
 Parte prima: Degli eredi
 Titolo tredicesimo: Degli eredi legittimi
 A. Eredi parenti
-328
-
-Art. 450e
-
-Sezione terza: Disposizione comune
-Abrogato
-
-Codice civile svizzero
-
 I. Discendenti
 II. Stirpe dei genitori
 III. Stirpe degli avi
@@ -23213,7 +22820,6 @@ Abrogati
 C. ...
 D. Enti pubblici
 
-210
 Art. 457
 Art. 458
 Art. 459
@@ -23240,7 +22846,7 @@ Capo secondo: Della porzione disponibile
 A. Porzione disponibile
 I. Limiti
 II. Porzione legittima
-III. …
+III. ...
 IV. Liberalità al coniuge superstite
 V. Computo della porzione disponibile
 1. Deduzione dei debiti
@@ -23261,10 +22867,16 @@ II. Effetti della diseredazione
 III. Onere della prova
 IV. Diseredazione di un insolvente
 
+332
+
 Art. 477
 Art. 478
 Art. 479
 Art. 480
+
+Codice civile svizzero
+
+210
 
 Capo terzo: Dei modi di disporre
 A. In genere
@@ -23275,12 +22887,6 @@ D. Legato
 Art. 481
 Art. 482
 Art. 483
-
-329
-
-210
-
-Codice civile svizzero
 
 I. Oggetto
 II. Obblighi del debitore
@@ -23304,6 +22910,12 @@ IV. Effetti
 V. Discendenti incapaci di discernimento
 
 G. Fondazioni
+H. Contratto successorio
+I. Istituzione d’erede e legato contrattuali
+II. Rinuncia d’eredità
+1. Condizioni
+2. Devoluzione per vacanza
+3. Diritti dei creditori
 
 Art. 488
 Art. 489
@@ -23313,14 +22925,6 @@ Art. 492
 Art. 492a
 
 Art. 493
-
-H. Contratto successorio
-I. Istituzione d’erede e legato contrattuali
-II. Rinuncia d’eredità
-1. Condizioni
-2. Devoluzione per vacanza
-3. Diritti dei creditori
-
 Art. 494
 Art. 495
 Art. 496
@@ -23338,12 +22942,6 @@ d. Omissione della lettura e della firma
 e. Persone cooperanti
 f. Conservazione dei testamenti
 3. Testamento olografo
-4. Testamento orale
-a. Disposizione
-b. Documentazione
-c. Caducità
-II. Revoca e distruzione
-330
 
 Art. 498
 Art. 499
@@ -23353,17 +22951,25 @@ Art. 502
 Art. 503
 Art. 504
 Art. 505
-Art. 506
-Art. 507
-Art. 508
+
+333
+
+210
 
 Codice civile svizzero
 
+4. Testamento orale
+a. Disposizione
+b. Documentazione
+c. Caducità
+II. Revoca e distruzione
 1. Revoca
 2. Distruzione dell’atto
 3. Disposizione posteriore
 
-210
+Art. 506
+Art. 507
+Art. 508
 Art. 509
 Art. 510
 Art. 511
@@ -23416,29 +23022,23 @@ I. Condizioni
 II. Effetti
 1. In genere
 2. Legato di cosa singola
-3. Disposizioni fra vivi
-a. Casi
-b. Restituzioni
-4. Polizze di assicurazione
-5. Usufrutti e rendite
-6. Sostituzione di eredi
+
+334
 
 Art. 522
 Art. 523
 Art. 524
 Art. 525
 Art. 526
-Art. 527
-Art. 528
-Art. 529
-Art. 530
-Art. 531
-331
-
-210
 
 Codice civile svizzero
 
+3. Disposizioni fra vivi
+a. Casi
+b. Restituzioni
+4. Polizze di assicurazione
+5. Usufrutti e rendite
+6. Sostituzione di eredi
 III. Ordine della riduzione
 IV. Prescrizione dell’azione
 
@@ -23449,6 +23049,13 @@ B. Conguagli in caso di rinuncia
 I. Riduzione
 II. Restituzione
 
+210
+
+Art. 527
+Art. 528
+Art. 529
+Art. 530
+Art. 531
 Art. 532
 Art. 533
 
@@ -23497,25 +23104,24 @@ Art. 548
 Art. 549
 Art. 550
 
+335
+
+210
+
+Codice civile svizzero
+
 Titolo sedicesimo: Degli effetti della devoluzione
 Capo primo: Provvedimenti assicurativi
 A. In genere
 B. Apposizione dei sigilli
 C. Inventario
-332
-
-Art. 551
-Art. 552
-Art. 553
-
-Codice civile svizzero
-
-210
-
 D. Nomina di amministratore
 I. In genere
 II. Eredi ignoti
 
+Art. 551
+Art. 552
+Art. 553
 Art. 554
 Art. 555
 
@@ -23533,7 +23139,7 @@ Art. 559
 Capo secondo: Dell’acquisto dell’eredità
 A. Acquisto
 I. Eredi
-II. …
+II. ...
 III. Legatari
 1. Acquisto del legato
 2. Oggetto
@@ -23562,12 +23168,7 @@ IV. Rinuncia di tutti i prossimi eredi
 2. Facoltà del coniuge superstite
 3. Rinuncia a favore degli eredi del grado susseguente
 V. Proroga del termine
-VI. Rinuncia al legato
-VII. Diritti dei creditori dell’erede
-VIII. Responsabilità in caso di rinuncia
-
-Capo terzo: Del beneficio d’inventario
-A. Condizioni
+336
 
 Art. 566
 Art. 567
@@ -23580,18 +23181,25 @@ Art. 573
 Art. 574
 Art. 575
 Art. 576
+
+Codice civile svizzero
+
+210
+
+VI. Rinuncia al legato
+VII. Diritti dei creditori dell’erede
+VIII. Responsabilità in caso di rinuncia
+
 Art. 577
 Art. 578
 Art. 579
 
-Art. 580
-333
-
-210
-
-Codice civile svizzero
-
+Capo terzo: Del beneficio d’inventario
+A. Condizioni
 B. Procedura
+
+Art. 580
+
 I. Compilazione dell’inventario
 II. Grida
 III. Inscrizione d’officio
@@ -23655,34 +23263,35 @@ Art. 599
 Art. 600
 Art. 601
 
+337
+
+210
+
+Codice civile svizzero
+
 Titolo diciassettesimo: Della divisione dell’eredità
 Capo primo: Della comunione prima della divisione
 A. Effetto della devoluzione dell’eredità
 I. Comunione ereditaria
 II. Responsabilità degli eredi
 
-B. Azione di divisione
-334
-
 Art. 602
 Art. 603
 
-Art. 604
-
-Codice civile svizzero
-
+B. Azione di divisione
 C. Divisione differita
 D. Diritti degli eredi conviventi
+
+Art. 604
+Art. 605
+Art. 606
+
 Capo secondo: Del modo della divisione
 A. In genere
 B. Norme della divisione
 I. Disposizioni del defunto
 II. Intervento dell’autorità
 
-210
-
-Art. 605
-Art. 606
 Art. 607
 Art. 608
 Art. 609
@@ -23717,12 +23326,7 @@ A. Obbligo di collazione
 B. Collazione in caso di incapacità o di rinuncia
 C. Modalità
 I. Conferimento od imputazione
-II. Liberalità eccedenti la quota ereditaria
-III. Computo della collazione
-
-D. Spese di educazione
-E. Regali di occasione
-Abrogato
+338
 
 Art. 613
 Art. 613a
@@ -23738,18 +23342,23 @@ Art. 620 a 625
 Art. 626
 Art. 627
 Art. 628
+
+Codice civile svizzero
+
+II. Liberalità eccedenti la quota ereditaria
+III. Computo della collazione
+
+D. Spese di educazione
+E. Regali di occasione
+Abrogato
+
+210
 Art. 629
 Art. 630
 
 Art. 631
 Art. 632
 Art. 633
-
-335
-
-210
-
-Codice civile svizzero
 
 Capo quarto: Della Chiusura e degli effetti della
 divisione
@@ -23804,26 +23413,23 @@ I. Comproprietà
 2. Regolamento per l’uso e l’amministrazione
 3. Atti dell’ordinaria amministrazione
 4. Atti di amministrazione più importanti
+
+Art. 646
+Art. 647
+Art. 647a
+Art. 647b
+339
+
+210
+
+Codice civile svizzero
+
 5. Lavori di costruzione
 a. Necessari
 b. Utili
 c. Diretti all’abbellimento e alla comodità
 6. Disposizione
 7. Contribuzione alle spese ed oneri
-336
-
-Art. 646
-Art. 647
-Art. 647a
-Art. 647b
-Art. 647c
-Art. 647d
-Art. 647e
-Art. 648
-Art. 649
-
-Codice civile svizzero
-
 8. Vincolatività di norme e decisioni e menzione nel registro
 fondiario
 9. Esclusione dalla comunione
@@ -23839,8 +23445,11 @@ II. Proprietà comune
 3. Scioglimento
 III. Proprietà collettiva di aziende e fondi agricoli
 
-210
-
+Art. 647c
+Art. 647d
+Art. 647e
+Art. 648
+Art. 649
 Art. 649a
 Art. 649b
 Art. 649c
@@ -23874,12 +23483,7 @@ b. Permanenti
 c. Nuova determinazione del confine
 5. Prescrizione acquisitiva
 a. Prescrizione ordinaria
-b. Prescrizione straordinaria
-c. Termini
-6. Cose senza padrone e cose di dominio pubblico
-III. Diritto all’iscrizione
-
-C. Perdita
+340
 
 Art. 656
 Art. 657
@@ -23889,23 +23493,26 @@ Art. 660
 Art. 660a
 Art. 660b
 Art. 661
+
+Codice civile svizzero
+
+b. Prescrizione straordinaria
+c. Termini
+6. Cose senza padrone e cose di dominio pubblico
+III. Diritto all’iscrizione
+
+C. Perdita
+D. Misure giudiziarie
+I. Proprietario irreperibile
+II. Soggetti giuridici privi degli organi prescritti
+
+210
 Art. 662
 Art. 663
 Art. 664
 Art. 665
 
 Art. 666
-
-337
-
-210
-
-Codice civile svizzero
-
-D. Misure giudiziarie
-I. Proprietario irreperibile
-II. Soggetti giuridici privi degli organi prescritti
-
 Art. 666a
 Art. 666b
 
@@ -23956,12 +23563,6 @@ II. Limitazioni del diritto di alienare; Diritti di prelazione legali
 4. In caso di comproprietà e di diritto di superficie
 5. Diritto di prelazione su aziende e fondi agricoli
 Abrogato
-III. Rapporti di vicinato
-1. Eccessi pregiudizievoli
-2. Scavi e costruzioni
-a. Regola
-b. Riserva del diritto cantonale
-338
 
 Art. 680
 Art. 681
@@ -23970,12 +23571,17 @@ Art. 681b
 Art. 682
 Art. 682a
 Art. 683
-Art. 684
-Art. 685
-Art. 686
+341
+
+210
 
 Codice civile svizzero
 
+III. Rapporti di vicinato
+1. Eccessi pregiudizievoli
+2. Scavi e costruzioni
+a. Regola
+b. Riserva del diritto cantonale
 3. Piante
 a. Regola
 b. Prescrizioni cantonali
@@ -23999,8 +23605,9 @@ V. Restrizioni di diritto pubblico
 1. In genere
 2. Miglioramenti del suolo
 
-210
-
+Art. 684
+Art. 685
+Art. 686
 Art. 687
 Art. 688
 Art. 689
@@ -24030,7 +23637,8 @@ V. Utilizzazione di sorgenti
 VI. Fontana necessaria
 VII. Obbligo di cessione
 1. Dell’acqua
-2. Circa il terreno
+
+342
 
 Art. 704
 Art. 705
@@ -24040,23 +23648,22 @@ Art. 708
 Art. 709
 Art. 710
 Art. 711
+
+Codice civile svizzero
+
+2. Circa il terreno
+
+210
 Art. 712
 
 Capo terzo: Della proprietà per piani
 A. Elementi e oggetto
 I. Elementi
 II. Oggetto
+III. Disposizione
 
 Art. 712a
 Art. 712b
-339
-
-210
-
-Codice civile svizzero
-
-III. Disposizione
-
 Art. 712c
 
 B. Costituzione e cessazione
@@ -24102,14 +23709,6 @@ A. Oggetto
 B. Modi di acquisto
 I. Trasmissione
 1. Trasferimento del possesso
-2. Riserva della proprietà
-a. In genere
-b. Vendita a pagamenti rateali
-3. Acquisto senza il possesso
-II. Occupazione
-1. Cose senza padrone
-
-340
 
 Art. 712m
 Art. 712n
@@ -24124,13 +23723,19 @@ Art. 712t
 Art. 713
 
 Art. 714
-Art. 715
-Art. 716
-Art. 717
-Art. 718
+
+343
+
+210
 
 Codice civile svizzero
 
+2. Riserva della proprietà
+a. In genere
+b. Vendita a pagamenti rateali
+3. Acquisto senza il possesso
+II. Occupazione
+1. Cose senza padrone
 2. Animali sfuggiti
 III. Oggetti trovati
 1. Pubblicazione ed indagine
@@ -24147,7 +23752,10 @@ VII. Prescrizione acquisitiva
 
 C. Perdita della proprietà mobiliare
 
-210
+Art. 715
+Art. 716
+Art. 717
+Art. 718
 Art. 719
 
 Art. 720
@@ -24190,29 +23798,28 @@ C. Effetti
 I. Estensione
 1. In genere
 2. Secondo l’iscrizione
+344
+
+Art. 737
+Art. 738
+
+Codice civile svizzero
+
 3. Nuovi bisogni del fondo
 4. Diritto cantonale ed usi locali
 5. Più aventi diritto
 II. Manutenzione
 III. Spostamento della servitù
 IV. Divisione del fondo
+Abrogato
 
-Art. 737
-Art. 738
+210
 Art. 739
 Art. 740
 Art. 740a
 Art. 741
 Art. 742
 Art. 743
-341
-
-210
-
-Codice civile svizzero
-
-Abrogato
-
 Art. 744
 
 Capo secondo: Dell’usufrutto e delle altre servitù
@@ -24220,7 +23827,7 @@ A. Usufrutto
 I. Oggetto
 II. Costituzione
 1. In genere
-2. …
+2. ...
 III. Cessazione
 1. Cause
 2. Durata
@@ -24246,13 +23853,6 @@ d. Conseguenze della omissione di garanzia
 a. Conservazione della cosa
 b. Manutenzione ed esercizio
 c. Interessi sopra una sostanza
-d. Assicurazione
-V. Casi particolari
-1. Fondi
-a. Frutti
-b. Destinazione economica
-c. Selve
-342
 
 Art. 745
 Art. 746
@@ -24277,14 +23877,18 @@ Art. 763
 Art. 764
 Art. 765
 Art. 766
-Art. 767
+345
 
-Art. 768
-Art. 769
-Art. 770
+210
 
 Codice civile svizzero
 
+d. Assicurazione
+V. Casi particolari
+1. Fondi
+a. Frutti
+b. Destinazione economica
+c. Selve
 d. Miniere e simili
 2. Cose che si consumano e cose stimate
 3. Crediti
@@ -24292,7 +23896,11 @@ a. Misura del godimento
 b. Rimborsi e reimpieghi
 c. Cessione del credito all’usufruttuario
 
-210
+Art. 767
+
+Art. 768
+Art. 769
+Art. 770
 Art. 771
 Art. 772
 Art. 773
@@ -24328,6 +23936,9 @@ VII. Durata massima
 D. Diritti sulle sorgenti
 E. Altre servitù
 F. Misure giudiziarie
+Capo terzo: Degli oneri fondiari
+A. Oggetto
+346
 
 Art. 779
 Art. 779a
@@ -24345,29 +23956,18 @@ Art. 779l
 Art. 780
 Art. 781
 Art. 781a
-
-Capo terzo: Degli oneri fondiari
-A. Oggetto
-B. Costituzione ed estinzione
-
 Art. 782
 
+Codice civile svizzero
+
+210
+
+B. Costituzione ed estinzione
 I. Costituzione
 1. Iscrizione e modi di acquisto
 2. Oneri di diritto pubblico
 Abrogato
 II. Estinzione
-
-Art. 783
-Art. 784
-Art. 785
-
-343
-
-210
-
-Codice civile svizzero
-
 1. In genere
 2. Riscatto
 a. Da parte del creditore
@@ -24375,6 +23975,9 @@ b. Da parte del debitore
 c. Prezzo del riscatto
 3. Prescrizione
 
+Art. 783
+Art. 784
+Art. 785
 Art. 786
 Art. 787
 Art. 788
@@ -24426,6 +24029,11 @@ Art. 801
 Art. 802
 Art. 803
 Art. 804
+347
+
+210
+
+Codice civile svizzero
 
 C. Effetti del pegno immobiliare
 I. Estensione della garanzia
@@ -24433,14 +24041,6 @@ II. Pigioni e fitti
 III. Prescrizione
 IV. Provvedimenti conservativi
 1. In caso di deprezzamento
-344
-
-Art. 805
-Art. 806
-Art. 807
-
-Codice civile svizzero
-
 a. Misure di difesa
 b. Garanzia, ripristino dello stato anteriore, pagamento
 di acconti
@@ -24474,8 +24074,12 @@ a. Condizioni e procedura
 b. Incanti pubblici
 c. Stima officiale
 4. Disdetta
+348
 
-210
+Art. 805
+Art. 806
+Art. 807
+
 Art. 808
 Art. 809
 Art. 810
@@ -24502,6 +24106,10 @@ Art. 829
 Art. 830
 Art. 831
 
+Codice civile svizzero
+
+210
+
 C. Effetti dell’ipoteca
 I. Proprietà e rapporti di debito
 1. Alienazione totale
@@ -24513,11 +24121,6 @@ Art. 832
 Art. 833
 Art. 834
 Art. 835
-345
-
-210
-
-Codice civile svizzero
 
 D. Ipoteche legali
 I. Di diritto cantonale
@@ -24577,10 +24180,17 @@ Art. 856
 
 B. Cartella ipotecaria registrale
 I. Costituzione
+
+Art. 857
+349
+
+210
+
+Codice civile svizzero
+
 II. Trasmissione
 III. Costituzione in pegno, pignoramento e usufrutto
 
-Art. 857
 Art. 858
 Art. 859
 
@@ -24588,26 +24198,20 @@ C. Cartella ipotecaria documentale
 I. Costituzione
 1. Iscrizione
 2. Titolo di pegno
-346
-
-Art. 860
-Art. 861
-
-210
-
-Codice civile svizzero
-
 II. Protezione della buona fede
 III. Diritti del creditore
 1. Esercizio
 2. Trasmissione
 IV. Annullamento
+Abrogatti
 
 Capo quarto: Della emissione di titoli di prestito
 con garanzia immobiliare
 A. Obbligazioni di prestiti con garanzia immobiliare
 Abrogati
 
+Art. 860
+Art. 861
 Art. 862
 Art. 863
 Art. 864
@@ -24651,32 +24255,31 @@ Art. 894
 B. Diritto di ritenzione
 I. Condizioni
 II. Eccezioni
-III. Insolvenza
-IV. Effetti
-
-Capo secondo: Del diritto di pegno sui crediti e su altri
-diritti
-A. In genere
-B. Costituzione
+350
 
 Art. 895
 Art. 896
-Art. 897
-Art. 898
-
-Art. 899
-
-347
 
 210
 
 Codice civile svizzero
 
+III. Insolvenza
+IV. Effetti
+
+Art. 897
+Art. 898
+
+Capo secondo: Del diritto di pegno sui crediti e su altri
+diritti
+A. In genere
+B. Costituzione
 I. Per crediti con o senza titolo di riconoscimento
 II. Per cartevalori
 III. Per titoli rappresentanti merci
 IV. Pegno posteriore
 
+Art. 899
 Art. 900
 Art. 901
 Art. 902
@@ -24711,7 +24314,7 @@ III. Riscatto del pegno
 
 C. Compera a patto di ricupera
 D. Regolamenti cantonali
-Capo quarto: …
+Capo quarto: ...
 
 Art. 909
 Art. 910
@@ -24733,6 +24336,11 @@ III. Interruzione transitoria
 Art. 919
 Art. 920
 Art. 921
+351
+
+210
+
+Codice civile svizzero
 
 B. Trasferimento
 I. Tra presenti
@@ -24740,16 +24348,12 @@ II. Fra assenti
 III. Senza consegna
 IV. Titoli rappresentanti merci
 
-C. Effetti
-348
-
 Art. 922
 Art. 923
 Art. 924
 Art. 925
 
-Codice civile svizzero
-
+C. Effetti
 I. Protezione del possesso
 1. Diritto di difesa
 2. Azione di reintegra
@@ -24771,8 +24375,6 @@ a. Godimento
 b. Indennità
 2. Possessore di mala fede
 IV. Prescrizione acquisitiva
-
-210
 
 Art. 926
 Art. 927
@@ -24803,12 +24405,7 @@ b. Eccezioni
 a. Libro mastro
 b. Foglio del mastro
 c. Foglio collettivi
-d. Libro giornale, documenti
-4. Regolamenti
-a. In genere
-b. Tenuta informatizzata del registro fondiario
-5. Misurazione ufficiale
-II. Tenuta del registro
+352
 
 Art. 942
 Art. 943
@@ -24816,17 +24413,19 @@ Art. 944
 Art. 945
 Art. 946
 Art. 947
-Art. 948
-Art. 949
-Art. 949a
-Art. 950
-
-349
-
-210
 
 Codice civile svizzero
 
+d. Libro giornale, documenti
+4. Regolamenti
+a. In genere
+b. Tenuta informatizzata del registro fondiario
+4a. ...
+4b. ...
+4c. Ricorso a privati per l’uso del registro fondiario
+informatizzato
+5. Misurazione ufficiale
+II. Tenuta del registro
 1. Circondari
 a. Competenza
 b. Fondi i più circondari
@@ -24838,6 +24437,15 @@ V. Tutela giurisdizionale
 1. Diritto di ricorso
 2. Procedura di ricorso
 Abrogato
+
+210
+Art. 948
+Art. 949
+Art. 949a
+Art. 949b
+Art. 949c
+Art. 949d
+Art. 950
 
 Art. 951
 Art. 952
@@ -24866,11 +24474,6 @@ a. Per le iscrizioni
 b. Per le cancellazioni
 2. Legittimazione
 a. Prova
-b. Complemento della prova
-IV. Modo dell’iscrizione
-1. In genere
-2. Servitù
-V. Comunicazione d’officio
 
 Art. 958
 Art. 959
@@ -24883,6 +24486,19 @@ Art. 962a
 Art. 963
 Art. 964
 Art. 965
+
+353
+
+210
+
+Codice civile svizzero
+
+b. Complemento della prova
+IV. Modo dell’iscrizione
+1. In genere
+2. Servitù
+V. Comunicazione d’officio
+
 Art. 966
 Art. 967
 Art. 968
@@ -24897,19 +24513,12 @@ Art. 970a
 
 D. Effetti
 I. Conseguenze della mancata iscrizione
-350
-
-Art. 971
-
-Codice civile svizzero
-
 II. Effetti dell’iscrizione
 1. In genere
 2. Terzi di buona fede
 3. Terzi di mala fede
 
-210
-
+Art. 971
 Art. 972
 Art. 973
 Art. 974
@@ -24947,10 +24556,16 @@ II. Retroattività
 2. Rapporti regolati dalla legge
 3. Diritti non acquisiti
 
+354
+
 Art. 1
 Art. 2
 Art. 3
 Art. 4
+
+Codice civile svizzero
+
+210
 
 B. Diritto delle persone
 I. Esercizio dei diritti civili
@@ -24970,15 +24585,6 @@ C. Diritto di famiglia
 I. Celebrazione del matrimonio
 Ibis. Divorzio
 1. Principio
-
-Art. 7
-Art. 7a
-351
-
-210
-
-Codice civile svizzero
-
 2. Processi di divorzio pendenti
 3. Termine di separazione nei processi di divorzio pendenti
 4. Previdenza professionale
@@ -25006,21 +24612,9 @@ b. Efficacia verso i terzi
 c. Sottoposizione alla legge nuova
 d. Separazione convenzionale dei beni secondo la legge
 anteriore
-e. Convenzioni matrimoniali concluse in vista dell’entrata in
-vigore della legge nuova
-f. Registro dei beni matrimoniali
-6. Estinzione di debiti in caso di liquidazione del regime dei
-beni
-7. Protezione dei creditori
-III. Filiazione in genere
-IIIbis. Adozione
-1. Mantenimento del diritto anteriore
-2. Procedure pendenti
-3. Soggezione al nuovo diritto
-Abrogato
-IIIter. Contestazione della legittimazione
-352
 
+Art. 7
+Art. 7a
 Art. 7b
 Art. 7c
 Art. 7d
@@ -25041,19 +24635,26 @@ Art. 10
 Art. 10a
 Art. 10b
 Art. 10c
-Art. 10d
-Art. 10e
-Art. 11
-Art. 11a
-Art. 12
-Art. 12a
-Art. 12b
-Art. 12c
-Art. 12cbis
-Art. 12d
+
+355
+
+210
 
 Codice civile svizzero
 
+e. Convenzioni matrimoniali concluse in vista dell’entrata in
+vigore della legge nuova
+f. Registro dei beni matrimoniali
+6. Estinzione di debiti in caso di liquidazione del regime dei
+beni
+7. Protezione dei creditori
+III. Filiazione in genere
+IIIbis. Adozione
+1. Mantenimento del diritto anteriore
+2. Procedure pendenti
+3. Soggezione al nuovo diritto
+Abrogato
+IIIter. Contestazione della legittimazione
 IV. Azione di paternità
 1. Azioni pendenti
 2. Nuove azioni
@@ -25067,8 +24668,16 @@ V. Protezione degli adulti
 1. Misure sussistenti
 2. Procedimenti pendenti
 
-210
-
+Art. 10d
+Art. 10e
+Art. 11
+Art. 11a
+Art. 12
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12cbis
+Art. 12d
 Art. 13
 Art. 13a
 Art. 13b
@@ -25096,18 +24705,7 @@ a. Originaria
 b. Trasformata
 c. Epurazione dei registri fondiari
 V. Servitù
-VI. Pegno immobiliare
-1. Riconoscimento dei titoli preesistenti
-2. Costituzione di diritti nuovi
-3. Estinzione di titoli
-4. Estensione della garanzia
-5. Diritti ed obblighi delle parti
-a. In genere
-b. Provvedimenti conservativi
-c. Disdetta e trasmissione
-6. Grado
-7. Posto di pegno
-8. …
+356
 
 Art. 17
 Art. 18
@@ -25117,71 +24715,86 @@ Art. 20bis
 Art. 20ter
 Art. 20quater
 Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 28
-Art. 29
-Art. 30
-Art. 31 e 32
-
-353
-
-210
 
 Codice civile svizzero
 
+210
+
+VI. Pegno immobiliare
+1. Riconoscimento dei titoli preesistenti
+Art. 22
+2. Costituzione di diritti nuovi
+Art. 23
+3. Estinzione di titoli
+Art. 24
+4. Estensione della garanzia
+Art. 25
+5. Diritti ed obblighi delle parti
+a. In genere
+Art. 26
+b. Provvedimenti conservativi
+Art. 27
+c. Disdetta e trasmissione
+Art. 28
+6. Grado
+Art. 29
+7. Posto di pegno
+Art. 30
+8. ...
+Art. 31 e 32
 9. Parificazione di forme precedenti con forme nuove
+Art. 33
 10. Applicazione della legge anteriore alle forme di pegno da
 essa previste
+Art. 33a
 11. Trasformazione del tipo di cartella ipotecaria
+Art. 33b
 VII. Pegno mobiliare
 1. Formalità
+Art. 34
 2. Effetti
+Art. 35
 VIII. Diritto di ritenzione
+Art. 36
 IX. Possesso
+Art. 37
 X. Registro fondiario
 1. Impianto del registro
+Art. 38
 2. Misurazione ufficiale
-a. …
+a. ...
+Art. 39
 b. Relazione col registro fondiario
+Art. 40
 c. Epoca dell’esecuzione
+Art. 41
 Abrogato
+Art. 42
 3. Iscrizione dei diritti reali
 a. Procedura
+Art. 43
 b. Conseguenza della non iscrizione
+Art. 44
 4. Diritti reali soppressi
+Art. 45
 5. Introduzione del registro differita
+Art. 46
 6. Applicazione del diritto reale prima del registro fondiario
+Art. 47
 7. Effetti delle forme del diritto cantonale
+Art. 48
 
 F. Prescrizione
 G. Forme dei contratti
 
-Art. 33
-Art. 33a
-Art. 33b
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-
 Art. 49
 Art. 50
+
+357
+
+210
+
+Codice civile svizzero
 
 Capo secondo: Disposizioni introduttive e transitorie
 A. Abrogazione del diritto civile cantonale
@@ -25195,9 +24808,12 @@ I. In genere
 II. Copie e certificazioni elettroniche
 
 E. Concessioni idrauliche
-F. a H. …
-
-354
+F. a H. ...
+J. Modificazioni della legge sull’esecuzione e sul
+fallimento
+K. Applicazione del diritto svizzero e straniero
+L. Abrogazione di leggi federali
+M. Disposizioni finali
 
 Art. 51
 Art. 52
@@ -25209,17 +24825,6 @@ Art. 55a
 
 Art. 56
 Art. 57
-
-Codice civile svizzero
-
-J. Modificazioni della legge sull’esecuzione e sul
-fallimento
-K. Applicazione del diritto svizzero e straniero
-L. Abrogazione di leggi federali
-M. Disposizioni finali
-
-210
-
 Art. 58
 Art. 59
 Art. 60
@@ -25259,9 +24864,16 @@ Art. 187
 
 D. Cambiamento di regime
 I. Garanzie dei creditori
-II. Liquidazione a seguito della separazione
+
+358
 
 Art. 188
+
+Codice civile svizzero
+
+II. Liquidazione a seguito della separazione
+
+210
 Art. 189
 
 E. Beni riservati
@@ -25281,21 +24893,14 @@ A. Proprietà
 I. Sostanza coniugale
 II. Proprietà del marito e della moglie
 III. Prova
-
-Art. 194
-Art. 195
-Art. 196
-355
-
-210
-
-Codice civile svizzero
-
 IV. Inventario
 1. Compilazione e valore probatorio
 2. Effetti della stima
 V. Proprietà del marito sull’apporto della moglie
 
+Art. 194
+Art. 195
+Art. 196
 Art. 197
 Art. 198
 Art. 199
@@ -25339,10 +24944,17 @@ Art. 211
 
 F. Scioglimento della unione dei beni
 I. Premorienza della moglie
+
+Art. 212
+359
+
+210
+
+Codice civile svizzero
+
 II. Premorienza del marito
 III. Aumenti e diminuzioni
 
-Art. 212
 Art. 213
 Art. 214
 
@@ -25356,16 +24968,6 @@ a. Sui beni della comunione
 b. Rinuncia di eredità
 III. Responsabilità per i debiti
 1. Debiti del marito
-356
-
-Art. 215
-Art. 216
-Art. 217
-Art. 218
-Art. 219
-
-Codice civile svizzero
-
 2. Debiti della moglie
 a. Della moglie e della comunione
 b. Debiti della sostanza riservata della moglie
@@ -25380,8 +24982,11 @@ b. Per contratto
 2. Responsabilità del superstite
 3. Attribuzione degli apporti
 
-210
-
+Art. 215
+Art. 216
+Art. 217
+Art. 218
+Art. 219
 Art. 220
 Art. 221
 Art. 222
@@ -25416,12 +25021,19 @@ Art. 236
 C. Comunione limitata
 I. Con separazione di beni
 II. Comunione dei beni
+360
+
+Art. 237
+Art. 238
+
+Codice civile svizzero
+
 III. Comunione d’acquisti
 1. Concetto
 2. Aumenti e diminuzioni
 
-Art. 237
-Art. 238
+210
+
 Art. 239
 Art. 240
 
@@ -25441,29 +25053,32 @@ Art. 244
 
 D. Rendite e guadagni
 E. Contribuzioni della moglie alle spese comuni
+F. Dote
 
 Art. 245
 Art. 246
-357
+Art. 247
 
-210
-
-Codice civile svizzero
-
-F. Dote
 Capo quinto: Del registro dei beni matrimoniali
 A. Effetti
 B. Iscrizione
+
+Art. 248
+
 I. Oggetto
 II. Luogo della iscrizione
 
 C. Tenuta dei registri
 
-358
-
-Art. 247
-Art. 248
 Art. 249
 Art. 250
 
 Art. 251
+
+361
+
+210
+
+362
+
+Codice civile svizzero
