@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/77191/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/185276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 311.1
 
 Gesundheitsgesetz
-vom 28. Juni 1979 (Stand 1. Januar 2018)
+vom 28. Juni 1979 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 4. April 19781 Kenntnis genommen
@@ -141,7 +141,7 @@ cc) Ausschüsse
 
 Ausschüsse des Gesundheitsrates mit drei bis fünf Mitgliedern:
 a) erteilen Bewilligungen zur Offenlegung eines Berufsgeheimnisses gemäss
-Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches;8
+Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches; 8
 b) begutachten strittige Forderungen aus selbständiger Ausübung medizinischer
 Berufe und anderer Berufe der Gesundheitspflege.
 1
@@ -334,6 +334,17 @@ Der Staat trifft Massnahmen der Gesundheitsvorsorge.
 
 Er kann sich an Massnahmen beteiligen oder sie durch Beiträge unterstützen.
 
+Art. 21a*
+
+dbis) Palliative Care
+
+Der Staat fördert Massnahmen im Bereich der palliativen Medizin, Pflege und
+Begleitung.
+1
+
+Er kann zu diesem Zweck mit öffentlichen oder privaten Organisationen zusammenarbeiten, ihnen Leistungsaufträge erteilen und sie durch Beiträge unterstützen.
+2
+
 Art. 21bis*
 
 e) Gesundheitswesen in ausserordentlichen Lagen
@@ -367,8 +378,11 @@ Aufgabe nicht durch andere öffentlich-rechtliche Körperschaften, öffentlich-r
 
 Art. 24*
 
+6
+
 …
 
+311.1
 Art. 25
 
 c) Gesundheitsvorsorge
@@ -386,9 +400,6 @@ Die politische Gemeinde kann Spitäler, Laboratorien und medizinische Institute
 sowie Ausbildungsstätten für Pflegeberufe errichten und betreiben, sich daran beteiligen oder nach Massgabe des Bundesrechts Errichtung und Betrieb durch Beiträge unterstützen.
 1
 
-6
-
-311.1
 Art. 27
 
 Andere öffentlich-rechtliche Körperschaften und Private
@@ -441,6 +452,9 @@ Spitäler auf der Spitalliste des Kantons müssen im Rahmen ihrer Leistungsauftr
 Behandlung unaufschiebbar ist.
 1
 
+7
+
+311.1
 2
 
 Über die Unaufschiebbarkeit entscheidet die ärztliche Leitung.
@@ -457,21 +471,13 @@ Die Obduktion unterbleibt, wenn der Patient oder die nächsten Angehörigen
 Einspruch erhoben haben. Das zuständige Departement 12 kann die Obduktion anordnen, wenn Verdacht auf eine übertragbare Krankheit besteht.
 2
 
-12
-
-Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-
-7
-
-311.1
 3
 
-Die Gesetzgebung über die Strafrechtspflege 13 bleibt vorbehalten.
+Die Gesetzgebung über die Strafrechtspflege13 bleibt vorbehalten.
 
 Art. 35*
 
-Zustimmung zu Gewebe- oder Zellentnahme nach dem eidgenössischen
-Transplantationsgesetz
+Zustimmung zu Gewebe- oder Zellentnahme nach dem eidgenössischen Transplantationsgesetz
 
 Die Kindes- und Erwachsenenschutzbehörde ist für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen nach dem eidgenössischen Transplantationsgesetz vom 8. Oktober
 200414 zuständig.
@@ -488,15 +494,13 @@ Die Regierung erlässt die Tarife für die Benützung der staatlichen Einrichtun
 im Rahmen des vom Grossen Rat beschlossenen Voranschlages.*
 2
 
-Die Tarife gelten auch für die Einrichtungen der Gemeinden. Die Regierung kann
-die kantonalen Tarife für Einrichtungen verbindlich erklären, denen der Staat
-Betriebsbeiträge gewährt.*
+Die Tarife gelten auch für die Einrichtungen der Gemeinden. Die Regierung
+kann die kantonalen Tarife für Einrichtungen verbindlich erklären, denen der
+Staat Betriebsbeiträge gewährt.*
 3
 
 2bis. Hilfe und Pflege zu Hause*
 Art. 36bis*
-
-(2.2bis.)
 
 Begriffe
 
@@ -506,6 +510,19 @@ b) Pflege zu Hause;
 c) ergänzende Dienstleistungen.
 1
 
+12
+13
+14
+
+8
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+sGS 962.1.
+SR 810.21.
+
+(2.2bis.)
+
+311.1
 Die Hilfe zu Hause umfasst:
 1. die stellvertretende Haushaltsführung;
 2. die sozial-begleitende Unterstützung;
@@ -516,17 +533,6 @@ Pflege zu Hause umfasst Massnahmen der Abklärung und Beratung, der Untersuchung
 über die Krankenversicherung.15
 3
 
-13
-14
-15
-
-8
-
-sGS 962.1.
-SR 810.21.
-SR 832.
-
-311.1
 Art. 36ter*
 
 Aufgaben
@@ -566,6 +572,15 @@ d) Zusammenarbeit mit Dritten, insbesondere mit freipraktizierenden Ärzten,
 Zahnärzten und Apothekern.
 1
 
+15
+16
+
+SR 832.
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+9
+
+311.1
 Er führt keine Krankenbehandlungen durch. Vorbehalten bleiben Gruppentherapien im Einvernehmen mit den behandelnden Ärzten.
 2
 
@@ -581,13 +596,6 @@ Der Präventivmediziner kann im Einvernehmen mit dem Gesundheitsrat bei der
 Früherkennung von Krankheiten mitwirken.
 2
 
-16
-
-Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-
-9
-
-311.1
 Art. 40
 1
 
@@ -597,6 +605,22 @@ Die politische Gemeinde unterstützt Beratungsstellen.
 
 Wo sie fehlen, fördert die politische Gemeinde ihre Gründung oder errichtet sie
 selbst.
+2
+
+4. Palliative Care*
+Art. 40bis*
+
+(2.4.)
+
+Grundsätze
+
+Menschen mit unheilbaren, lebensbedrohlichen oder chronisch fortschreitenden
+Krankheiten haben Anrecht auf eine ganzheitliche Behandlung und Betreuung
+mittels medizinischer, pflegerischer, psychologischer, sozialer und spiritueller Palliativmassnahmen.
+1
+
+Den nächsten Bezugspersonen werden eine würdevolle Sterbebegleitung des
+betroffenen Menschen und ein würdevolles Abschiednehmen von der verstorbenen Person ermöglicht.
 2
 
 III. Gesundheitspolizei
@@ -613,6 +637,13 @@ Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgeset
 Medizinalperson.*
 1
 
+17
+
+10
+
+BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+
+311.1
 Art. 42*
 
 b) andere Berufe der Gesundheitspflege
@@ -633,28 +664,19 @@ Einer Bewilligung bedürfen:
 a) die Abklärung und Behandlung von Krankheiten, von Verletzungen und von
 anderen körperlichen oder seelischen Gesundheitsstörungen;
 b) die Geburtshilfe;
-c) die Abgabe von Arzneimitteln im Detailhandel. 18
+c) die Abgabe von Arzneimitteln im Detailhandel.18
 1
 
 Die Regierung kann durch Verordnung Ausnahmen von der Bewilligungspflicht
 vorsehen.
 2
 
-17
-18
-
-10
-
-BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR
-812.21.
-
-311.1
 Art. 44*
 
 b) medizinische Berufe
 
-Die selbständige Ausübung der medizinischen Berufe richtet sich nach der Bundesgesetzgebung über die Medizinalberufe.19
+Die selbständige Ausübung der medizinischen Berufe richtet sich nach der
+Bundesgesetzgebung über die Medizinalberufe. 19
 1
 
 Wer einen medizinischen Beruf unselbständig ausübt, bedarf der Bewilligung.
@@ -681,6 +703,16 @@ b) vertrauenswürdig ist sowie insbesondere physisch und psychisch Gewähr für
 eine einwandfreie Berufsausübung bietet.
 1
 
+18
+19
+
+Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR
+812.21.
+BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+
+11
+
+311.1
 Die Regierung regelt durch Verordnung Tätigkeitsbereiche, fachliche Voraussetzungen und Berufspflichten für die einzelnen Berufe. Sie kann Regelungen von Behörden und privaten Fachorganisationen allgemeinverbindlich erklären.
 2
 
@@ -709,13 +741,6 @@ Beistandspflicht*
 
 Medizinalpersonen leisten in dringenden Fällen Beistand.*
 
-19
-
-BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-
-11
-
-311.1
 Art. 50bis*
 
 Notfalldienst
@@ -729,8 +754,8 @@ Medizinalpersonen mit einer Berufsausübungsbewilligung nach Art. 44 dieses
 Erlasses sind unabhängig von einer persönlichen Mitgliedschaft in ihrer Standesorganisation zur Beteiligung an deren Notfalldienst verpflichtet. Davon ausgenommen sind Amtsärzte, die amtsärztlichen Notfalldienst leisten.
 2
 
-Wer Notfalldienst leistet, wählt seinen Aufenthaltsort während dieser Zeit so, dass
-der Notfalldienst gewährleistet ist.
+Wer Notfalldienst leistet, wählt seinen Aufenthaltsort während dieser Zeit so,
+dass der Notfalldienst gewährleistet ist.
 3
 
 Art. 50ter*
@@ -745,19 +770,6 @@ Die Ersatzabgabe beträgt höchstens 2,5 Prozent des AHV-pflichtigen Jahreseinko
 jedoch Fr. 5'000.– je Jahr.
 2
 
-Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes verwendet und fliessen zu diesem Zweck an den Notfalldienstfonds der Standesorganisation.
-3
-
-Art. 50quater* c) Reglement der Standesorganisation und Delegation an die regionalen Organisationen
-Die Standesorganisation regelt die sich aus dem Notfalldienst ergebenden Rechte
-und Pflichten, insbesondere Dispensation und Ersatzabgabe, durch Reglement und
-bringt dieses dem zuständigen Departement zur Kenntnis.
-1
-
-Die kantonale Standesorganisation kann die Regelung und den Vollzug des Notfalldienstes an ihre regionalen Organisationen delegieren. Die Entscheide der regionalen Standesorganisationen betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können im Streitfall der kantonalen Standesorganisation
-unterbreitet werden. Kommt keine Einigung zustande, erlässt die kantonale Standesorganisation eine Verfügung.
-2
-
 20
 
 12
@@ -766,6 +778,19 @@ Siehe auch Art. 2 des BG über die universitären Medizinalberufe vom 23. Juni 2
 811.11.
 
 311.1
+Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes verwendet und fliessen zu diesem Zweck an den Notfalldienstfonds der Standesorganisation.
+3
+
+Art. 50quater* c) Reglement der Standesorganisation und Delegation an die regionalen Organisationen
+Die Standesorganisation regelt die sich aus dem Notfalldienst ergebenden Rechte
+und Pflichten, insbesondere Dispensation und Ersatzabgabe, durch Reglement
+und bringt dieses dem zuständigen Departement zur Kenntnis.
+1
+
+Die kantonale Standesorganisation kann die Regelung und den Vollzug des Notfalldienstes an ihre regionalen Organisationen delegieren. Die Entscheide der regionalen Standesorganisationen betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können im Streitfall der kantonalen Standesorganisation
+unterbreitet werden. Kommt keine Einigung zustande, erlässt die kantonale Standesorganisation eine Verfügung.
+2
+
 Art. 50quinquies* d) Rechtsmittel
 Verfügungen der kantonalen Standesorganisation betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können beim zuständigen Departement mit Rekurs angefochten werden.
 1
@@ -793,6 +818,13 @@ sind und eine gute Betriebsführung gewährleistet ist. Sind diese Voraussetzung
 nicht mehr erfüllt, so wird die Bewilligung nach Verwarnung entzogen.
 2
 
+21
+
+sGS 951.1.
+
+13
+
+311.1
 Im Übrigen regelt die Regierung Erteilung und Entzug durch Verordnung. Von
 der Bewilligungspflicht kann sie Einrichtungen ausnehmen, die der Kanton durch
 Beiträge unterstützt oder die über einen Leistungsauftrag einer politischen
@@ -817,13 +849,6 @@ Der Staat leistet Beiträge an die Kosten, die den Gemeinden oder den gemeinnüt
 
 Die Teilnahme an öffentlichen Impfungen ist freiwillig.
 
-21
-
-sGS 951.1.
-
-13
-
-311.1
 4. Vorkehren gegen Gesundheitsschädigungen
 Art. 52bis*
 
@@ -856,6 +881,9 @@ ausgenommen in Rauchzimmern. Räume gelten als allgemein zugänglich, wenn
 sie nicht nur einem bestimmten, eng umgrenzten Personenkreis offenstehen.
 1
 
+14
+
+311.1
 Als allgemein zugänglich gelten insbesondere:
 a) Gebäude der öffentlichen Verwaltung;
 b) Spitäler und andere Gesundheitseinrichtungen;
@@ -875,10 +903,6 @@ j) Festzelte und Festwirtschaften.
 …*
 
 Art. 52quinquies* …
-
-14
-
-311.1
 Art. 52sexies* b) Rauchzimmer22
 Rauchzimmer sind abgeschlossene Nebenräume des Betriebs ohne eigene Ausschankeinrichtung wie Buffet oder Bar.
 1
@@ -901,10 +925,18 @@ Art. 53bis*
 Schutz vor Schall und Laser
 
 Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des
-Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen
-und Laserstrahlen.23
+Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.23
 1
 
+22
+
+Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war
+diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist,
+wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
+
+15
+
+311.1
 Art. 54
 
 Örtliche Vorkehren
@@ -921,26 +953,9 @@ Vollzug
 
 Die eidgenössische Heilmittelgesetzgebung 24 wird vollzogen durch:
 a) die Kantonsapotheke;
-b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht. 25
+b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.25
 1
 
-22
-
-23
-24
-25
-
-Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war
-diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist,
-wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
-EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
-Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
-SR 812.2.
-Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
-
-15
-
-311.1
 Das zuständige Departement kann Vollzugsaufgaben regionalen oder anderen
 kantonalen Inspektoraten übertragen.
 2
@@ -949,12 +964,12 @@ Art. 54ter*
 
 Verordnungsrecht
 
-Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung 26, namentlich:
+Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung26, namentlich:
 a) Abgabe von Arzneimitteln im Detailhandel;27
 b) Abgabe und Anwendung bei der Berufsausübung; 28
-c) Abgabe von Tierarzneimitteln; 29
+c) Abgabe von Tierarzneimitteln;29
 d) Herstellung von Arzneimitteln in kleinen Mengen; 30
-e) Lagerung von Blut und Blutprodukten; 31
+e) Lagerung von Blut und Blutprodukten;31
 f) klinische Versuche mit Heilmitteln.32
 1
 
@@ -962,11 +977,45 @@ Zum Detailhandel gehören:
 1. öffentliche Apotheken;
 2. ärztliche und zahnärztliche Privatapotheken zur Abgabe von Arzneimitteln an
 Patienten;
-3. tierärztliche Privatapotheken zur Abgabe von Arzneimitteln an Tiere und
-Tiergruppen;
-4. Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder Heimbewohner;
-5. Drogerien.
 2
+
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+
+16
+
+EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
+Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
+SR 812.2.
+Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
+SR 812.2.
+Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21;
+Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
+Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
+SR 812.212.27.
+Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
+812.21.
+Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
+812.21.
+
+311.1
+3.
+4.
+5.
+
+tierärztliche Privatapotheken zur Abgabe von Arzneimitteln an Tiere und
+Tiergruppen;
+Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder Heimbewohner;
+Drogerien.
 
 Die Regierung kann durch Verordnung zur Gewährleistung der Arzneimittelsicherheit und -versorgung bauliche und betriebliche Anforderungen für Detailhandelsbetriebe festlegen.
 3
@@ -980,35 +1029,13 @@ Der Anbau von Hanf ist meldepflichtig. Ausgenommen sind Anpflanzungen von
 weniger als zehn Pflanzen.
 1
 
-26
-27
-28
-29
-30
-31
-32
-
-16
-
-SR 812.2.
-Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21;
-Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
-Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
-SR 812.212.27.
-Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
-812.21.
-Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
-812.21.
-
-311.1
 Die Meldung ist der zuständigen Behörde vor der Aussaat oder Aufzucht zu erstatten.
 2
 
 Art. 54quinquies* Kontrollbefugnisse und Massnahmen
 Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben erheben
-sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und Abnahmeverträge
-und weitere Unterlagen, die im Zusammenhang mit dem Hanfanbau stehen, Einsicht nehmen.
+sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem Hanfanbau stehen,
+Einsicht nehmen.
 1
 
 Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder
@@ -1022,8 +1049,18 @@ Art. 54sexies* Verordnungsrecht
 Die Regierung regelt durch Verordnung:
 a) die für Meldungen, Kontrollen und Massnahmen zuständigen Behörden;
 b) den Inhalt der Meldung. Diese umfasst namentlich Sorte der Pflanze, Herkunft des Saatguts, zu erwartender THC-Gehalt, Ort und Grösse der Anbaufläche, verantwortlicher Produzent, Verwendungszweck sowie Abnehmer;
-c) den Austausch von Informationen über Hanfanpflanzungen zwischen den zuständigen Behörden und den Strafverfolgungsbehörden.
 1
+
+33
+
+SR 812.121.
+
+17
+
+311.1
+c)
+
+den Austausch von Informationen über Hanfanpflanzungen zwischen den zuständigen Behörden und den Strafverfolgungsbehörden.
 
 IV. Schlussbestimmungen
 Art. 55*
@@ -1041,18 +1078,11 @@ d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes oder
 der gestützt darauf erlassenen Verordnung zuwiderhandelt.
 1
 
-33
-
-SR 812.121.
-
-17
-
-311.1
 Art. 56
 
 Beschlagnahme
 
-Das zuständige Departement 34 kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
+Das zuständige Departement34 kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
 a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder gedient haben;
 b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen Abgabe bestimmt sind.
 1
@@ -1063,21 +1093,38 @@ Eigentümer erhält den Verwertungserlös nach Abzug der Kosten.
 
 3
 
-Die Gesetzgebung über die Strafrechtspflege 35 bleibt vorbehalten.
+Die Gesetzgebung über die Strafrechtspflege35 bleibt vorbehalten.
 
 Art. 57
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;36
+a) das Gesetz über das Sanitätswesen vom 1. Januar 1894; 36
 b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember
 1926;37
-c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;38
+c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886; 38
 d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
 Mai 1945.39
 1
 
+34
+35
+36
+37
+38
+39
+
+18
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+sGS 962.
+bGS 2, 3 (sGS 311.1).
+bGS 2, 14 (sGS 311.11).
+bGS 2, 55 (sGS 313.3).
+bGS 2, 15 (sGS 311.15).
+
+311.1
 Art. 58
 
 40
@@ -1090,29 +1137,6 @@ Art. 60
 
 42
 
-34
-35
-36
-37
-38
-39
-40
-41
-42
-
-18
-
-Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-sGS 962.
-bGS 2, 3 (sGS 311.1).
-bGS 2, 14 (sGS 311.11).
-bGS 2, 55 (sGS 313.3).
-bGS 2, 15 (sGS 311.15).
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-311.1
 Art. 61
 
 Übergangsbestimmungen
@@ -1138,8 +1162,7 @@ Art. 63
 
 Vereinbarungen und Verträge
 
-Die Regierung kann im Rahmen ihrer Vollzugskompetenz mit anderen Kantonen
-und Staaten Vereinbarungen sowie mit privaten Organisationen Verträge abschliessen.*
+Die Regierung kann im Rahmen ihrer Vollzugskompetenz mit anderen Kantonen und Staaten Vereinbarungen sowie mit privaten Organisationen Verträge abschliessen.*
 1
 
 Art. 64
@@ -1148,6 +1171,14 @@ Art. 64
 Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.*
+
+40
+41
+42
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 19
 
@@ -1171,6 +1202,7 @@ Art. 15
 Art. 18
 Art. 18bis
 Art. 19bis
+Art. 21a
 Art. 21bis
 Art. 22
 Art. 23
@@ -1191,9 +1223,9 @@ Gliederungstitel 2.2bis.
 Art. 36bis
 Art. 36ter
 Art. 36quater
+Gliederungstitel 2.4.
+Art. 40bis
 Art. 41
-Art. 41, Abs. 1
-Art. 42
 
 20
 
@@ -1215,6 +1247,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1234,8 +1267,8 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
+eingefügt
+eingefügt
 geändert
 
 nGS-Fundstelle
@@ -1255,6 +1288,7 @@ nGS-Fundstelle
 47–44
 39–117
 43–40
+2019-006
 39–117
 47-44
 43–40
@@ -1275,8 +1309,8 @@ nGS-Fundstelle
 43–40
 46–7
 46–71
-44–81
-2017-060
+2019-006
+2019-006
 44–81
 
 Erlassdatum
@@ -1296,6 +1330,7 @@ Erlassdatum
 31.01.2012
 29.06.2004
 23.09.2007
+20.11.2018
 29.06.2004
 31.01.2012
 23.09.2007
@@ -1316,8 +1351,8 @@ Erlassdatum
 23.09.2007
 14.12.2010
 13.02.2011
-28.07.2009
-27.06.2017
+20.11.2018
+20.11.2018
 28.07.2009
 
 Vollzugsbeginn
@@ -1337,6 +1372,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1357,12 +1393,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-01.01.2018
+01.01.2019
+01.01.2019
 keine Angabe
 
 311.1
 Bestimmung
+Art. 41, Abs. 1
+Art. 42
 Art. 43
 Art. 44
 Art. 45
@@ -1401,6 +1439,8 @@ Art. 64, Abs. 1
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1435,6 +1475,8 @@ geändert
 geändert
 
 nGS-Fundstelle
+2017-060
+44–81
 44–81
 44–81
 44–81
@@ -1446,6 +1488,8 @@ nGS-Fundstelle
 2017-060
 
 Erlassdatum
+27.06.2017
+28.07.2009
 28.07.2009
 28.07.2009
 28.07.2009
@@ -1457,6 +1501,8 @@ Erlassdatum
 27.06.2017
 
 Vollzugsbeginn
+01.01.2018
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1548,33 +1594,25 @@ keine Angabe
 Änderungstyp
 Grunderlass
 geändert
-aufgehoben
 
 nGS-Fundstelle
 15–33
 25–47
-26–126
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 28.06.1979
-21.06.1990
-02.06.1991
-
-Vollzugsbeginn
 01.07.1980
-keine Angabe
-keine Angabe
-
-Bestimmung
 Erlass
+21.06.1990
+keine Angabe
 Ingress
-Art. 24
 
 21
 
 311.1
 Erlassdatum
+02.06.1991
 09.06.1996
 09.06.1996
 09.06.1996
@@ -1617,7 +1655,6 @@ Erlassdatum
 28.07.2009
 28.07.2009
 28.07.2009
-27.09.2009
 
 22
 
@@ -1667,6 +1704,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 24
 Art. 12, Abs. 1
 Art. 14
 Art. 15
@@ -1709,9 +1747,9 @@ Gliederungstitel 3.6.
 Art. 54quater
 Art. 54quinquies
 Art. 54sexies
-Art. 52quater
 
 Änderungstyp
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1754,9 +1792,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 nGS-Fundstelle
+26–126
 31–79
 31–79
 31–79
@@ -1799,10 +1837,10 @@ nGS-Fundstelle
 44–81
 44–81
 44–81
-45–44
 
 311.1
 Erlassdatum
+27.09.2009
 27.09.2009
 14.12.2010
 25.01.2011
@@ -1839,6 +1877,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2014
 01.01.2014
@@ -1849,6 +1888,7 @@ keine Angabe
 01.01.2018
 
 Bestimmung
+Art. 52quater
 Art. 52quinquies
 Art. 36ter
 Art. 29
@@ -1877,6 +1917,9 @@ Art. 50
 27.06.2017
 27.06.2017
 27.06.2017
+20.11.2018
+20.11.2018
+20.11.2018
 
 01.01.2018
 01.01.2018
@@ -1884,6 +1927,9 @@ Art. 50
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 50, Abs. 1
 Art. 50bis
@@ -1891,8 +1937,12 @@ Art. 50ter
 Art. 50quater
 Art. 50quinquies
 Art. 50sexies
+Art. 21a
+Gliederungstitel 2.4.
+Art. 40bis
 
 Änderungstyp
+geändert
 aufgehoben
 geändert
 geändert
@@ -1920,8 +1970,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+45–44
 45–44
 46–7
 46–108
@@ -1949,5 +2003,8 @@ nGS-Fundstelle
 2017-060
 2017-060
 2017-060
+2019-006
+2019-006
+2019-006
 
 23
