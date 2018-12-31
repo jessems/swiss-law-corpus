@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/125999/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/126008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.01.2018)
+vom 18.05.2005 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -6102,8 +6102,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7005,6 +7005,7 @@ Beschluss
 08.11.2017
 08.11.2017
 08.11.2017
+24.10.2018
 
 153.011.1
 Inkrafttreten
@@ -7025,6 +7026,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Element
 Art. 43 Abs. 1
@@ -7043,6 +7045,7 @@ Art. 81 Abs. 3a
 Art. 81 Abs. 5
 Art. 125 Abs. 2
 Art. 126 Abs. 1
+Anhang 1
 Anhang 1
 
 Änderung
@@ -7063,6 +7066,7 @@ eingefügt
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 17-057
@@ -7082,6 +7086,7 @@ BAG-Fundstelle
 17-057
 17-057
 17-057
+18-073
 
 153.011.1
 
@@ -10185,16 +10190,19 @@ Inkrafttreten
 01.01.2017
 
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
 
 08.11.2017
+24.10.2018
 13.09.2006
 18.08.2010
 09.11.2016
 
 01.01.2018
+01.01.2019
 01.01.2007
 01.01.2011
 01.01.2017
@@ -10224,6 +10232,7 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
@@ -10240,6 +10249,7 @@ BAG-Fundstelle
 16-070
 16-084
 17-057
+18-073
 06-100
 10-65
 16-084
@@ -10253,7 +10263,7 @@ BAG-Fundstelle
 
 Anhang 1: Einreihung der Stellen in die Gehaltsklassen nach Artikel 34
 Absatz 2
-(Stand 01.01.2018)
+(Stand 01.01.2019)
 
 GK
 
@@ -10625,7 +10635,7 @@ Projektleiter(in) lII
 
 26
 
-Vorsteher(in) Kantonale Sprachheilschule
+Gesamtleiter(in) Kantonale Sprachheilschule
 
 26
 
@@ -10697,7 +10707,7 @@ Stellvertreter(in) Regierungsstatthalter(in)
 
 25
 
-Vorsteher(in) Schulheim
+Gesamtleiter(in) Schulheim
 
 24
 
