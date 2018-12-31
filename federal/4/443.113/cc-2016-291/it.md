@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione cinematografica (OPCin)"
 short: "OPCin"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-291-20160701-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-291-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione cinematografica
 443.113
 
 (OPCin)
-del 21 aprile 2016 (Stato 1° luglio 2016)
+del 21 aprile 2016 (Stato 1° gennaio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8 capoverso 2, 11 capoverso 1, 12 capoverso 3 e 26 capoverso 2
@@ -1176,10 +1176,11 @@ Art. 46
 
 Perizie singole
 
-1 Le domande di aiuti finanziari della promozione cinematografica selettiva per la
+1 Le domande di aiuti finanziari della promozione cinematografica selettiva per lo
 
-postproduzione di film e per lo sviluppo di progetti transmediali sono sottoposte per
-perizia a singoli esperti.
+sviluppo di progetti transmediali, per la realizzazione di coproduzioni senza imprese
+di produzione responsabili svizzere e per la postproduzione di film sono sottoposte
+per perizia a singoli esperti.7
 2 I singoli esperti devono vantare competenze specialistiche ed esperienza nei settori
 
 regia, produzione, tecnica e commercializzazione di film del genere corrispondente,
@@ -1187,6 +1188,13 @@ così come le necessarie competenze linguistiche.
 3 L’UFC chiede all’esperto incaricato un rapporto scritto con le sue raccomanda-
 
 zioni.
+Art. 46a8
+
+Descrizione del mandato di perizia
+
+Per singoli ambiti di promozione o tipi di progetti l’UFC può stabilire uno schema
+procedurale o un sistema a punti allo scopo di standardizzare la valutazione dei
+progetti, la ponderazione dei criteri determinanti e il modo di procedere nella perizia. Se esistono tali direttive, è necessario indicarlo nel bando di concorso.
 
 Sezione 4: Decisione
 Art. 47
@@ -1198,7 +1206,20 @@ Decisione in base alla perizia
 di esperto. Se la sua decisione è divergente, deve fornire una motivazione.
 2 L’UFC comunica al richiedente la propria decisione e il risultato della perizia.
 
+7
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4323).
+Introdotto dal n. I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4323).
+
+17
+
+443.113
 Art. 48
+
+Cinematografia
 
 Dichiarazione d’intenti
 
@@ -1217,12 +1238,6 @@ prorogato.
 
 finanziari non possono rimanere vincolati ulteriormente, l’UFC respinge la domanda
 di proroga.
-17
-
-443.113
-
-Cinematografia
-
 5 Se per lo stesso progetto è presentata una nuova domanda di aiuto finanziario,
 
 l’UFC può far dipendere la concessione da una nuova perizia.
@@ -1260,14 +1275,21 @@ concessi.
 2 Sono determinanti le indicazioni menzionate nella domanda di aiuto finanziario
 
 oppure le indicazioni e i documenti presentati nella domanda di versamento e considerati come definitivi.
+
+18
+
+Promozione cinematografica. O del DFI
+
 Art. 51
+
+443.113
 
 Forma della decisione
 
 1 Un giudizio favorevole è notificato sotto forma di decisione. Se l’approvazione
 
 della domanda non è vincolata a condizioni e oneri, si rinuncia a indicare i motivi e
-il rimedio giuridico conformemente all’articolo 35 capoverso 3 PA7.
+il rimedio giuridico conformemente all’articolo 35 capoverso 3 PA9.
 2 Se l’UFC approva soltanto in parte la domanda o la respinge, entro 30 giorni dal
 
 ricevimento della notifica il richiedente può esigere che sia emanata una decisione.
@@ -1286,16 +1308,6 @@ determinanti per esaminare il raggiungimento degli obiettivi e la loro valutazio
 Ove necessario, descrivono l’entità dei compiti sovvenzionati e stabiliscono
 l’obbligo di presentare un rapporto e l’obbligo di rendiconto, così come l’importo e
 le modalità dei contributi strutturali versati dalla Confederazione. Possono prevedere
-7
-
-18
-
-RS 172.021
-
-Promozione cinematografica. O del DFI
-
-443.113
-
 disposizioni sulla collaborazione fra le istituzioni e le imprese che beneficiano di un
 sostegno e altre istituzioni.
 3 È fatta salva la competenza delle Camere federali in materia di preventivo.
@@ -1315,8 +1327,26 @@ Art. 54
 
 Informazione del pubblico
 
-L’UFC informa periodicamente il pubblico sulle persone per i cui progetti, attività o
-compiti la Confederazione ha previsto o versato aiuti finanziari.
+1 L’UFC informa periodicamente il pubblico sulle persone per i cui progetti, attività
+
+o compiti la Confederazione ha previsto o versato aiuti finanziari.
+2 Se la perizia alla base della decisione dell’UFC avviene secondo un sistema a punti
+
+(art. 46a), è necessario pubblicare il punteggio ottenuto dai progetti, dalle attività e
+dai compiti promossi.10
+
+9
+10
+
+RS 172.021
+Introdotto dal n. I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4323).
+
+19
+
+443.113
+
+Cinematografia
 
 Sezione 5: Modifiche a posteriori
 Art. 55
@@ -1351,12 +1381,6 @@ una nuova decisione.
 
 assicurare la realizzazione professionale del progetto o lo svolgimento dei compiti in
 misura almeno pari agli aventi diritto, oppure se vi si oppongono ostacoli giuridici.
-19
-
-443.113
-
-Cinematografia
-
 3 Alla domanda di approvazione per la cessione o il trasferimento devono essere
 allegati i contratti tra le persone o le imprese interessate, come pure eventuali conteggi intermedi.
 
@@ -1379,7 +1403,13 @@ assegnato è trattenuto fino alla presentazione del conteggio.
 3 Le rate e le condizioni per il loro versamento sono stabilite nella decisione o nel
 
 contratto di prestazioni.
+20
+
+Promozione cinematografica. O del DFI
+
 Art. 59
+
+443.113
 
 Mutui
 
@@ -1412,13 +1442,7 @@ Mancato adempimento degli oneri
 finanziario.
 2 Può esigere il rimborso integrale o parziale dell’aiuto finanziario già versato.
 
-20
-
-Promozione cinematografica. O del DFI
-
 Art. 62
-
-443.113
 
 Citazione della promozione federale
 
@@ -1441,7 +1465,13 @@ di un film deve consegnare alla Fondazione «Cineteca svizzera» i file definiti
 
 to o un altro progetto deve consegnare all’UFC una copia dell’opera su un supporto
 dati fisico o elettronico, se una simile copia è stata prodotta a fini documentari.
+
+21
+
+443.113
 Art. 64
+
+Cinematografia
 
 Posti di formazione
 
@@ -1485,12 +1515,6 @@ b.
 i lungometraggi di fiction sostenuti dalla Confederazione con oltre 300 000
 franchi.
 
-21
-
-443.113
-
-Cinematografia
-
 Sezione 8: Presentazione dei conti e rapporti
 Art. 66
 
@@ -1513,7 +1537,14 @@ al progetto messe a confronto con la documentazione presentata ai fini del versa
 2 I datori di lavoro sono tenuti ad allegare al conteggio la prova che i contributi delle
 
 assicurazioni sociali dei lavoratori partecipanti al progetto sono stati conteggiati.
+
+22
+
+Promozione cinematografica. O del DFI
+
 Art. 68
+
+443.113
 
 Esame del conteggio
 
@@ -1522,7 +1553,7 @@ Esame del conteggio
 3 Se l’aiuto finanziario supera 100 000 franchi, è necessario presentare un conteggio
 
 esaminato da una persona o una società fiduciaria indipendente abilitata a esercitare
-la funzione di revisore secondo la legge del 16 dicembre 20058 sui revisori.
+la funzione di revisore secondo la legge del 16 dicembre 200511 sui revisori.
 Art. 69
 
 Adeguamento dell’aiuto finanziario sulla base del conteggio
@@ -1552,16 +1583,6 @@ modo che il progetto è stato realizzato secondo i piani.
 2 Chi ha beneficiato di un contributo strutturale deve consegnare all’UFC, insieme al
 
 conto annuale, un rapporto di gestione e un rapporto d’attività sull’adempimento dei
-8
-
-22
-
-RS 221.302
-
-Promozione cinematografica. O del DFI
-
-443.113
-
 compiti nell’anno esaminato e contenente un’autovalutazione sul grado di attuazione
 degli obiettivi e delle misure stabiliti nel contratto di prestazioni. Devono essere
 allegati anche pubblicazioni proprie e articoli di stampa sulle attività dell’istituzione
@@ -1582,9 +1603,18 @@ lizzazione nei cinema i film svizzeri e i film riconosciuti come coproduzioni sv
 
 a.
 
+11
+
 i cortometraggi;
 
+RS 221.302
+
+23
+
+443.113
 b.
+
+Cinematografia
 
 le coproduzioni i cui contributi artistici o tecnici svizzeri non corrispondono
 al contributo finanziario dell’impresa di produzione svizzera.
@@ -1633,12 +1663,6 @@ riportate nel conteggio presentato dalle imprese di proiezione alla distribuzion
 l’importo medio per ciascuna entrata conteggiata è inferiore a 10 franchi, il numero
 di entrate di riferimento si ottiene dividendo per dieci l’ammontare dei ricavi delle
 entrate.
-23
-
-443.113
-
-Cinematografia
-
 3 Le entrate realizzate in occasione di festival non sono computabili.
 4 Le entrate riportate nel conteggio presentato dalle imprese di proiezione dei poteri
 pubblici e dagli organizzatori di proiezioni cinematografiche all’aperto alla distribuzione sono computabili.
@@ -1661,6 +1685,13 @@ Ponderazione per regione linguistica
 1 Le entrate di riferimento nelle regioni cinematografiche di lingua francese e italia-
 
 na contano doppio.
+
+24
+
+Promozione cinematografica. O del DFI
+
+443.113
+
 2 Per ciascuna regione linguistica sono conteggiate al massimo 120 000 entrate di
 
 riferimento per i film di fiction e al massimo 40 000 entrate di riferimento per i
@@ -1704,15 +1735,9 @@ quadro della promozione cinematografica legata al successo sono determinanti le
 seguenti indicazioni:
 a.
 
-24
-
 per i progetti cinematografici che hanno beneficiato di un contributo federale
 alla realizzazione: le indicazioni fornite dall’impresa di produzione nella
 domanda di contributi alla realizzazione;
-
-Promozione cinematografica. O del DFI
-
-443.113
 
 b.
 
@@ -1740,17 +1765,22 @@ b.
 
 per i documentari: le prime 5 000 entrate di riferimento senza punti di partecipazione a festival.
 
+25
+
+443.113
 Art. 79
+
+Cinematografia
 
 Disposizioni particolari: accrediti per la distribuzione
 
 1 Nel calcolo degli accrediti per la distribuzione, la ponderazione per regione lingui-
 
 stica viene a cadere non appena è raggiunto il numero minimo di entrate di riferimento.
-2 I film per i quali sono calcolati accrediti secondo l’articolo 52 OPICin9 non sono
-
+2 I film per i quali sono calcolati accrediti secondo l’articolo 52 OPICin12 non sono
 ammessi come film di riferimento nel calcolo degli accrediti per la distribuzione
 secondo la presente ordinanza.
+
 Art. 80
 
 Disposizioni particolari: accrediti per la proiezione
@@ -1774,18 +1804,9 @@ Film di riferimento
 ne a un festival internazionale o a una competizione dotata di un premio internazionale i seguenti film:
 a.
 
-9
-
 i film svizzeri;
 
-RS 443.122
-
-25
-
-443.113
 b.
-
-Cinematografia
 
 i film riconosciuti come coproduzioni svizzere con l’estero, con regia svizzera e produzione responsabile svizzera.
 
@@ -1814,7 +1835,18 @@ per la produzione: l’impresa di produzione.
 
 nei cinema sono accreditati fino al raggiungimento del numero minimo di cui
 all’articolo 76 capoverso 1.
+
+12
+
+26
+
+RS 443.122
+
+Promozione cinematografica. O del DFI
+
 Art. 83
+
+443.113
 
 Punti di partecipazione a festival
 
@@ -1855,12 +1887,6 @@ Notifica
 1 Per generare accrediti, i film di riferimento devono essere notificati all’UFC.
 2 La notifica deve contenere almeno le seguenti indicazioni:
 
-26
-
-Promozione cinematografica. O del DFI
-
-443.113
-
 a.
 
 il titolo del film, il genere e la durata;
@@ -1890,7 +1916,12 @@ eventuali recapiti delle persone fisiche di cittadinanza svizzera senza domicili
 
 3 L’UFC conferma l’avvenuta notifica.
 
+27
+
+443.113
 Art. 85
+
+Cinematografia
 
 Notifica automatica
 
@@ -1929,13 +1960,7 @@ precede l’uscita nei cinema.
 2 Se la notifica è effettuata dopo l’uscita nei cinema, le entrate nei cinema realizzate
 
 prima della notifica non sono computabili.
-
-27
-
-443.113
 Art. 88
-
-Cinematografia
 
 Notifica da parte delle imprese di distribuzione e di proiezione
 
@@ -1953,6 +1978,9 @@ Importi accreditati
 
 aventi diritto sono accreditati i seguenti importi per ogni entrata di riferimento e per
 ogni punto di partecipazione a festival:
+
+28
+
 a.
 
 70 centesimi per la sceneggiatura, al massimo 100 000 franchi per film;
@@ -1960,6 +1988,10 @@ a.
 b.
 
 70 centesimi per la regia, al massimo 100 000 franchi per film;
+
+Promozione cinematografica. O del DFI
+
+443.113
 
 c.
 
@@ -2012,12 +2044,6 @@ base alla chiave di ripartizione concordata tra loro.
 imprese di proiezione economicamente legate tra loro sono considerate
 un’unica impresa per quanto riguarda gli importi massimi di cui all’articolo 89.
 
-28
-
-Promozione cinematografica. O del DFI
-
-443.113
-
 3 Se le entrate di riferimento per un film superano i numeri massimi per regione
 
 linguistica di cui all’articolo 75 capoverso 2, gli accrediti per la proiezione sono
@@ -2041,6 +2067,12 @@ Scadenza
 1 La durata di validità degli accrediti è limitata. L’articolo 48 capoversi 3 e 4 sulla
 
 proroga è applicabile per analogia.
+29
+
+443.113
+
+Cinematografia
+
 2 La durata di validità degli accrediti può essere prorogata al massimo di due anni.
 3 Gli accrediti per i quali, allo scadere della durata di validità, non è stata presentata
 
@@ -2071,13 +2103,7 @@ Domanda di reinvestimento
 
 Chi intende farsi versare degli accrediti deve presentare all’UFC una domanda di
 reinvestimento.
-
-29
-
-443.113
 Art. 97
-
-Cinematografia
 
 Anticipi
 
@@ -2088,6 +2114,8 @@ diritto può chiedere un anticipo per un reinvestimento.
 
 te nei cinema già conteggiate e non ponderate o per i punti di partecipazione a festival già totalizzati.
 3 Il versamento dell’anticipo è approvato se:
+
+30
 
 a.
 
@@ -2105,6 +2133,10 @@ non è messo in dubbio il diritto del richiedente;
 d.
 
 sono soddisfatte le altre prescrizioni concernenti il reinvestimento.
+
+Promozione cinematografica. O del DFI
+
+443.113
 
 Capitolo 3:
 Disposizioni procedurali particolari della promozione cinematografica
@@ -2149,13 +2181,7 @@ dell’UFC sono stabiliti l’importo della promozione legata alla sede di produ
 l’assegnazione dell’80 per cento di esso.
 2 L’importo della promozione legata alla sede di produzione è limitato sotto il profilo nominale e non può essere aumentato a posteriori.
 
-30
-
-Promozione cinematografica. O del DFI
-
 Art. 101
-
-443.113
 
 Versamento
 
@@ -2178,6 +2204,12 @@ la realizzazione del progetto è interamente garantita sotto il profilo finanzia
 sede di produzione deve essere sostituita provvisoriamente da prestazioni
 proprie accantonate della produzione.
 
+31
+
+443.113
+
+Cinematografia
+
 2 Per il versamento secondo il capoverso 1 devono essere presentate le copie dei
 documenti giustificativi (contratti, offerte confermate ecc.) relativi alle spese computabili. L’UFC può in ogni momento chiedere di consultare gli originali.
 3 Gli aiuti finanziari della promozione legata alla sede di produzione sono versati a
@@ -2198,7 +2230,7 @@ orata secondo l’articolo 26 capoverso 2 deve essere indicata separatamente.
 3 La correttezza del conteggio deve essere confermata da una persona o una società
 
 fiduciaria indipendente abilitata a esercitare la funzione di revisore secondo la legge
-del 16 dicembre 200510 sui revisori.
+del 16 dicembre 200513 sui revisori.
 Art. 103
 
 Correzione e revoca sulla base del conteggio
@@ -2211,17 +2243,7 @@ l’ultima rata e chiede eventualmente il rimborso della quota versata in eccess
 
 l’articolo 14 capoversi 3 e 4 o se il film ultimato non soddisfa le condizioni della
 promozione legata alla sede di produzione, l’aiuto finanziario è revocato.
-
-10
-
-RS 221.302
-
-31
-
-443.113
 Art. 104
-
-Cinematografia
 
 Versamento della quota non garantita
 
@@ -2238,6 +2260,16 @@ cativi.
 2 L’estensione dei compiti, l’indennizzo, le modalità di collaborazione e il controllo
 
 statale sono disciplinati in un contratto concluso fra l’UFC e il servizio incaricato.
+
+13
+
+32
+
+RS 221.302
+
+Promozione cinematografica. O del DFI
+
+443.113
 
 Titolo quinto: Certificati di origine e riconoscimenti
 Capitolo 1: Certificati di origine per film svizzeri
@@ -2270,8 +2302,6 @@ Svizzera e da industrie tecniche con sede in Svizzera se la loro percentuale amm
 almeno al 50 per cento delle persone o industrie partecipanti.
 2 In singoli casi motivati l’UFC può ammettere deroghe, in particolare se:
 
-32
-
 a.
 
 un documentario, per la tematica trattata, deve essere realizzato in parte preponderante all’estero; o
@@ -2280,10 +2310,6 @@ b.
 
 non è stato possibile trovare in Svizzera persone o industrie adatte allo
 scopo.
-
-Promozione cinematografica. O del DFI
-
-443.113
 
 3 Per determinare la percentuale svizzera sono essenziali in particolare:
 
@@ -2304,7 +2330,13 @@ cinematografico.
 5 Nella determinazione della percentuale non sono conteggiati gli autori considerati
 
 secondo l’articolo 106 e i produttori.
+
+33
+
+443.113
 Art. 109
+
+Cinematografia
 
 Domanda
 
@@ -2355,13 +2387,7 @@ base all’accordo di coproduzione applicabile.
 2 Per la determinazione della percentuale di personale artistico e tecnico svizzero,
 
 l’UFC può pubblicare un sistema a punti che pondera le singole funzioni artistiche e
-tecniche, così come i lavori di tecnica cinematografica, in proporzione al loro con33
-
-443.113
-
-Cinematografia
-
-tributo al corrispondente genere cinematografico. Per la determinazione della percentuale si considerano l’occupazione dei posti di responsabilità e l’attribuzione dei
+tecniche, così come i lavori di tecnica cinematografica, in proporzione al loro contributo al corrispondente genere cinematografico. Per la determinazione della percentuale si considerano l’occupazione dei posti di responsabilità e l’attribuzione dei
 lavori essenziali.
 3 Sono fatte salve le disposizioni sul riconoscimento come coproduzione dell’accor-
 
@@ -2374,6 +2400,13 @@ Domanda
 
 riconoscimenti. Un film è riconosciuto come coproduzione svizzera con l’estero se
 soddisfa le condizioni di un accordo di coproduzione internazionale.
+
+34
+
+Promozione cinematografica. O del DFI
+
+443.113
+
 2 Nella domanda occorre menzionare l’accordo di coproduzione applicabile al rico-
 
 noscimento. Le altre indicazioni e gli ulteriori documenti sono retti dall’accordo di
@@ -2411,18 +2444,11 @@ Art. 115
 Esecuzione
 
 L’UFC esegue la presente ordinanza.
-
-34
-
-Promozione cinematografica. O del DFI
-
 Art. 116
-
-443.113
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 20 dicembre 200211 sulla promozione cinematografica è
+L’ordinanza del DFI del 20 dicembre 200214 sulla promozione cinematografica è
 abrogata.
 Art. 117
 
@@ -2435,28 +2461,34 @@ diritto applicabile sino al 30 giugno 2016.
 2 Sono ammessi alla promozione legata alla sede di produzione secondo l’articolo 14
 
 soltanto i film le cui riprese iniziano dopo il 1° luglio 2016.
-Art. 118
 
-Entrata in vigore
-
-1 La presente ordinanza entra in vigore il 1° luglio 2016.
-2 Gli allegati hanno effetto sino al 31 dicembre 2020.
-
-11
+14
 
 [RU 2003 305, 2006 2643, 2008 5071, 2011 6431, 2013 3543 4357, 2015 2939]
 
 35
 
 443.113
+Art. 118
 
 Cinematografia
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° luglio 2016.
+2 Gli allegati hanno effetto sino al 31 dicembre 2020.
+
+36
+
+443.113
+
+Promozione cinematografica. O del DFI
 
 Allegato 1
 (art. 7 cpv. 3, 12 e 13 cpv. 3)
 
-Regime di promozione 2016–2020
-per la promozione della creazione cinematografica svizzera
+Regime di promozione 2016–2020 per la promozione della
+creazione cinematografica svizzera
 1
 1.1
 
@@ -2500,13 +2532,13 @@ d. migliorare le reti di contatti e le conoscenze tecniche dei cineasti svizzeri
 e. ampliare le possibilità di finanziamento e di commercializzazione dei
 film come mezzo di comunicazione nel quadro di progetti transmediali;
 
-36
-
-Promozione cinematografica. O del DFI
-
-f.
+37
 
 443.113
+
+Cinematografia
+
+f.
 
 garantire un rapporto equilibrato fra i sessi nella proporzione fra numero di domande presentate da uomini e donne e numero di progetti cinematografici sostenuti.
 
@@ -2548,20 +2580,19 @@ svizzera a festival importanti;
 d. aumento del numero di coproduzioni sostenute con regia svizzera;
 e. numero di coproduzioni con la Svizzera secondo i Paesi di coproduzione, la struttura di finanziamento e la quota di partecipazione artistica e
 tecnica;
-37
+38
 
-443.113
-
-Cinematografia
+Promozione cinematografica. O del DFI
 
 f.
+g.
+
+443.113
 
 aumento del numero di giornate di ripresa in Svizzera e di uscite per
 prestazioni tecniche, artistiche e logistiche fornite in Svizzera;
 rapporto equilibrato fra i sessi nella proporzione fra domande presentate
 e progetti cinematografici sostenuti.
-
-g.
 
 1.2.5. La promozione della postproduzione persegue l’obiettivo di rendere possibile la commercializzazione nei cinema e attraverso canali diversi dalla televisione lineare di lungometraggi svizzeri promettenti realizzati senza contributi federali alla realizzazione. Deve inoltre essere garantito un rapporto
 equilibrato fra i sessi nella proporzione fra numero di domande presentate da
@@ -2591,22 +2622,23 @@ c. numero di progetti realizzati unicamente con mezzi della promozione
 cinematografica legata al successo;
 d. lasso di tempo medio fra la comunicazione degli accrediti e il reinvestimento degli stessi secondo il tipo di reinvestimento;
 
-38
-
-Promozione cinematografica. O del DFI
-
-e.
-f.
-
-1.3
+39
 
 443.113
+
+Cinematografia
+
+e.
 
 numero di entrate nei cinema, di partecipazioni a festival e di premi ottenuti da film e sceneggiature sviluppati o realizzati con mezzi della
 promozione cinematografica legata al successo;
 quota di mezzi della promozione cinematografica legata al successo e
 della promozione cinematografica selettiva al finanziamento di film
 commercializzati con successo nei cinema o premiati a festival importanti.
+
+f.
+
+1.3
 
 Obiettivi della promozione durante la fase di
 commercializzazione
@@ -2635,9 +2667,10 @@ sono:
 a. numero di entrate nei cinema e di proiezioni di film nei quali sono stati
 investiti mezzi della promozione cinematografica legata al successo per
 misure promozionali e acquisti;
-39
+40
 
-443.113
+Promozione cinematografica. O del DFI
+
 b.
 c.
 d.
@@ -2645,7 +2678,7 @@ d.
 2
 2.1
 
-Cinematografia
+443.113
 
 numero di entrate per regione linguistica;
 lasso di tempo medio fra la comunicazione degli accrediti e il reinvestimento degli stessi secondo il tipo di reinvestimento;
@@ -2685,11 +2718,11 @@ dei viaggi necessari, della strategia artistica e dell’ulteriore sviluppo del 
 del finanziamento e della realizzazione. Per i progetti di film di animazione
 sono computabili le spese per la realizzazione di un film pilota.
 
-40
-
-Promozione cinematografica. O del DFI
+41
 
 443.113
+
+Cinematografia
 
 2.1.2.3 Nella promozione dello sviluppo di progetti sono determinanti in particolare
 i seguenti criteri:
@@ -2723,9 +2756,10 @@ limitata ai cortometraggi e ai lungometraggi destinati alla prima diffusione
 nei cinema o ai festival e con un potenziale di commercializzazione attraverso canali diversi dalla televisione lineare. Nella promozione di progetti di
 film di fiction sono determinanti in particolare i seguenti criteri:
 
-41
+42
 
-443.113
+Promozione cinematografica. O del DFI
+
 a.
 b.
 c.
@@ -2736,7 +2770,7 @@ g.
 h.
 i.
 
-Cinematografia
+443.113
 
 qualità artistica della sceneggiatura;
 stato di avanzamento del progetto;
@@ -2776,13 +2810,13 @@ target;
 g. contributo alla pluralità dell’offerta;
 h. necessità e proporzionalità del contributo richiesto;
 
-42
-
-Promozione cinematografica. O del DFI
-
-i.
+43
 
 443.113
+
+Cinematografia
+
+i.
 
 esperienza tecnica del team di produzione se il contributo federale richiesto supera i 200 000 franchi.
 
@@ -2821,11 +2855,11 @@ Promozione della distribuzione
 2.1.5.1 Le imprese di distribuzione possono richiedere un aiuto finanziario per le
 spese delle misure promozionali e di commercializzazione nei cinema di
 lungometraggi svizzeri e film riconosciuti come coproduzioni svizzere con
-43
+44
+
+Promozione cinematografica. O del DFI
 
 443.113
-
-Cinematografia
 
 l’estero con regia svizzera. Le misure promozionali nella Svizzera latina e le
 misure di commercializzazione estese a più regioni linguistiche possono essere sostenute con un’aliquota maggiorata.
@@ -2868,17 +2902,17 @@ misure non pecuniarie, come consulenza, raccomandazioni o patronati
 Premio del cinema
 L’UFC versa aiuti finanziari per i film in lizza per il Premio del cinema
 svizzero. La procedura è retta dalle disposizioni dell'ordinanza del DFI del
-30 settembre 200412 concernente il Premio del cinema svizzero.
+30 settembre 200415 concernente il Premio del cinema svizzero.
 
-12
-
-44
+15
 
 RS 443.116
 
-Promozione cinematografica. O del DFI
+45
 
 443.113
+
+Cinematografia
 
 2.2
 
@@ -2934,31 +2968,31 @@ Gli accrediti della promozione cinematografica legata al successo possono
 essere utilizzati per la distribuzione e le misure promozionali a favore di film
 svizzeri e di coproduzioni. Alle coproduzioni si applica il numero 2.2.5. Sono computabili le spese per pubblicità, marketing, copie di film e audiodescrizione. Le domande possono essere presentate dalle imprese di produzione e distribuzione.
 
-45
-
-443.113
-2.2.7
-
 46
 
-Cinematografia
+Promozione cinematografica. O del DFI
+
+2.2.7
+
+443.113
 
 Nell’ambito dell’acquisizione di diritti (garanzie minime), le imprese di
 distribuzione possono utilizzare gli accrediti per garanzie minime fino al
 75 per cento della somma di garanzia pagata per la stesura della sceneggiatura da parte di autori svizzeri e per la realizzazione e la postproduzione di
 film svizzeri o di coproduzioni. Alle coproduzioni si applica il numero 2.2.5.
 
+47
+
 443.113
 
-Promozione cinematografica. O del DFI
+Cinematografia
 
 Allegato 2
 (art. 15 cpv. 4 e 16 cpv. 2)
 
-Regime di promozione 2016–2020
-per la promozione della pluralità e della qualità dell’offerta
-cinematografica, della cultura cinematografica e della
-formazione continua
+Regime di promozione 2016–2020per la promozione della
+pluralità e della qualità dell’offerta cinematografica, della
+cultura cinematografica e della formazione continua
 1
 1.1
 
@@ -3014,16 +3048,16 @@ b. tiratura o utilizzo;
 c. numero di canali mediatici;
 d. numero di fonti d’informazione;
 
-47
-
-443.113
-
-Cinematografia
-
 1.3.3
 
 Permettere alla popolazione di accedere a un’offerta cinematografica di
 elevata qualità e variata nei festival e nell’ambito del patrimonio audiovisivo.
+
+48
+
+Promozione cinematografica. O del DFI
+
+443.113
 
 1.3.4
 
@@ -3084,21 +3118,20 @@ c. integrazione professionale al termine dei praticantati.
 
 I professionisti attivi nella realizzazione, commercializzazione e mediazione
 cinematografica devono potersi formare e perfezionare sul piano pratico in
-
-48
-
-Promozione cinematografica. O del DFI
-
-443.113
-
 modo continuativo e adeguato alle esigenze, affinché la creazione cinematografica svizzera resti competitiva a livello internazionale.
+
 1.4.4
 
 Gli indicatori per il raggiungimento di questo obiettivo sono il numero e il
 tipo di corsi di formazione continua seguiti negli ultimi cinque anni.
+49
+
+443.113
 
 2
 2.1
+
+Cinematografia
 
 Criteri
 Criteri della promozione nel settore della pluralità dell’offerta
@@ -3131,24 +3164,23 @@ Promozione della distribuzione di film d’art et d’essai
 per le spese delle misure promozionali e di commercializzazione di lungometraggi di Paesi periferici per il lancio nei cinema svizzeri. Sono computabili le spese per la preparazione dei film per la commercializzazione nei cinema e le spese per misure promozionali. Sono sostenuti soltanto film
 prodotti con un preventivo per la produzione inferiore a 10 milioni di franchi
 e non ammessi a partecipare ai programmi di sostegno del Consiglio
-d’Europa o alle misure compensative MEDIA secondo l’OPICin13. Hanno
-
-13
-
-RS 443.122
-
-49
-
-443.113
-
-Cinematografia
-
+d’Europa o alle misure compensative MEDIA secondo l’OPICin16. Hanno
 diritto alla promozione le imprese che distribuiscono perlopiù film prodotti
 con un preventivo per la produzione inferiore a 10 milioni di franchi.
 2.1.2.2 Le misure promozionali per una commercializzazione estesa a più regioni
 linguistiche e i film muniti di audiodescrizione possono essere sostenuti con
 un contributo maggiorato. Gli aiuti finanziari sono versati al termine della
 commercializzazione nei cinema e dopo l’esame del conteggio. Sono calcolati sulla base delle proiezioni computabili, secondo una chiave decrescente
+16
+
+50
+
+RS 443.122
+
+Promozione cinematografica. O del DFI
+
+443.113
+
 e in proporzione alle entrate realizzate. Per essere computabili, le proiezioni
 devono attirare in media almeno dieci spettatori e la commercializzazione
 includere almeno 50 proiezioni. Il diritto alla promozione decade non appena
@@ -3183,19 +3215,16 @@ c. la sensibilizzazione della popolazione svizzera nei confronti del cinema
 sia promossa e si favorisca così una riflessione critica, in particolare nei
 bambini e nei giovani e al di fuori dei piani di studio;
 d. l’accesso ai film svizzeri e ai film stranieri di qualità risulti agevolato;
-50
-
-Promozione cinematografica. O del DFI
-
-e.
-
-443.113
-
-la costituzione di una rete di contatti tra cineasti svizzeri e la cooperazione internazionale siano migliorate.
-
+e. la costituzione di una rete di contatti tra cineasti svizzeri e la cooperazione internazionale siano migliorate.
 2.2.1.3 Di norma gli aiuti finanziari sono concessi in virtù di un contratto di prestazioni concluso tra l’organizzazione e l’UFC (art. 52). Se più organizzazioni
 possono essere prese in considerazione per un contratto di prestazioni, la
 scelta avviene in base a un bando di concorso. Nella valutazione delle
+51
+
+443.113
+
+Cinematografia
+
 domande possono essere coinvolti esperti. I contratti di prestazioni sono stipulati dall’UFC di volta in volta per un periodo pluriennale.
 2.2.1.4 Nella scelta delle organizzazioni sono determinanti in particolare i seguenti
 criteri:
@@ -3221,7 +3250,7 @@ come consulenza, raccomandazioni o patronati (art. 13 cpv. 2 LCin).
 Premio del cinema svizzero
 L’UFC promuove la premiazione dei film di diploma e versa aiuti finanziari
 ai cineasti il cui film di diploma è in lizza per il Premio del cinema svizzero.
-La procedura è retta dalle disposizioni dell’ordinanza del DFI del 30 settembre 200414 concernente il Premio del cinema svizzero.
+La procedura è retta dalle disposizioni dell’ordinanza del DFI del 30 settembre 200417 concernente il Premio del cinema svizzero.
 
 2.3
 
@@ -3233,42 +3262,50 @@ La Confederazione assegna contributi strutturali alla Fondazione di formazione c
 di corsi di formazione continua destinati alle persone occupate nella cinematografia. Nello stipulare il contratto di prestazioni occorre garantire che i cineasti di tutte le regioni del Paese abbiano accesso all’offerta di formazione
 continua e che l’accesso sia il più possibile privo di barriere.
 
-14
-
-RS 443.116
-
-51
-
-443.113
 2.3.2
-
-52
-
-Cinematografia
 
 Occorre inoltre considerare le seguenti priorità:
 a. professionalità e qualità dell’offerta formativa assicurate da misure di
 valutazione e garanzia della qualità;
 b. varietà e continuità dell’offerta formativa, tenuto conto di tutte le professioni cinematografiche artistiche e tecniche;
-c. considerazione degli aspetti di genere nella progettazione dei corsi di
-formazione continua, al fine di rafforzare la presenza femminile nella
-creazione cinematografica svizzera;
-d. orientamento dell’offerta formativa all’attività pratica e alle esigenze
-del settore cinematografico;
-e. selezione dei partecipanti in base alla loro idoneità, esperienza e formazione preliminare;
-f. considerazione di sviluppi tecnici e produttivi;
-g. costituzione di una rete di contatti e coordinamento con altre istituzioni,
-in particolare all’estero.
+
+17
+
+52
+
+RS 443.116
+
+Promozione cinematografica. O del DFI
+
+c.
+d.
+e.
+f.
+g.
 
 443.113
 
-Promozione cinematografica. O del DFI
+considerazione degli aspetti di genere nella progettazione dei corsi di
+formazione continua, al fine di rafforzare la presenza femminile nella
+creazione cinematografica svizzera;
+orientamento dell’offerta formativa all’attività pratica e alle esigenze
+del settore cinematografico;
+selezione dei partecipanti in base alla loro idoneità, esperienza e formazione preliminare;
+considerazione di sviluppi tecnici e produttivi;
+costituzione di una rete di contatti e coordinamento con altre istituzioni,
+in particolare all’estero.
+
+53
+
+443.113
+
+Cinematografia
 
 Allegato 3
 (art. 18 cpv. 2 e 3)
 
-Regime di promozione 2016–2020
-per la gestione del patrimonio audiovisivo svizzero
+Regime di promozione 2016–2020 per la gestione del patrimonio
+audiovisivo svizzero
 1.
 1.1
 
@@ -3332,10 +3369,4 @@ segnatamente alla ricerca.
 Nei restauri, la collezione Helvetica va trattata prioritariamente. Gli altri
 fondi devono essere restaurati in base alla loro singolarità e all’urgenza.
 
-53
-
-443.113
-
 54
-
-Cinematografia
