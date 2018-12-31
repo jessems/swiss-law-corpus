@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.111"
 title: "Reglement über die Aufnahme in die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/85434/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/85436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17369"
 format: "pdf-layout"
 ---
@@ -89,11 +89,11 @@ Der Entscheid über die Aufnahme von Schülern liegt unter Vorbehalt von § 16 d
 |---|---|
 | - Fremdsprachen (Durchschnitt aus Englisch und Französisch) | 20% |
 | - Mathematik | 40% |
-| - Mensch + Umwelt (Durchschnitt aus Naturlehre, Geschichte und Geografie). | 20% |
 
-Die Durchschnittsnote der Fächergruppen wird mit dem Faktor 3 multipliziert.
+| - Natur, Mensch, Gesellschaft (Durchschnitt aus "Natur und Technik" und "Räume, Zeiten, Gesellschaften"). | 20% |
+|---|---|
 
-(Massgebend ist der Durchschnitt des letzten vor der Aufnahmeprüfung ausgestellten Zeugnisses. Bei Noten der kooperativen Sekundarstufe I aus Niveau-Fächern B wird bei der Zeugnisnote je 1 Punkt in Abzug gebracht.) Teilpunktzahl max. 18.
+(Massgebend ist der Durchschnitt des letzten vor der Aufnahmeprüfung ausgestellten Zeugnisses. Bei Noten der kooperativen Sekundarstufe I aus Niveau-Fächern B wird bei der Zeugnisnote je 1 Punkt in Abzug gebracht.) Teilpunktzahl max. 18
 
 - b) Aufnahmeprüfung:
 
@@ -164,7 +164,7 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 
 <sup>3</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20-263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. Februar 2015 (GS 24-41) und vom 1. Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS 25-17b).
+[^1]: GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20-263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. Februar 2015 (GS 24-41), vom 1. Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS 25-17b) und vom 27. September 2018 (GS 25-32).
 [^2]: Titel in der Fassung vom 11. September 2009.
 [^3]: Ingress in der Fassung vom 11. September 2009.
 [^4]: SRSZ 623.110.
@@ -175,7 +175,7 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 [^9]: Abs. 1 und 2 in der Fassung vom 11. September 2009; Abs. 3 in der Fassung vom 12. Dezember 2013.
 [^10]: Neu eingefügt am 11. September 2009.
 [^11]: Fassung vom 12. Dezember 2013.
-[^12]: Abs. 2 in der Fassung vom 11. September 2006; Abs. 1 in der Fassung vom 18. Februar 2015.
+[^12]: Abs. 2 in der Fassung vom 11. September 2006; Abs. 1 Bst. b in der Fassung vom 18. Februar 2015; Abs. 1 Bst. a in der Fassung vom 27. September 2018.
 [^13]: Abs. 1 in der Fassung vom 11. September 2009.
 [^14]: Fassung vom 11. September 2006.
 [^15]: Abs. 2 in der Fassung vom 11. September 2009; Abs. 3 neu eingefügt am 18. Februar 2015.
@@ -183,4 +183,4 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 [^17]: Fassung vom 11. September 2009.
 [^18]: Abs. 1 in der Fassung vom 12. Dezember 2013.
 [^19]: GS 18-45.
-[^20]: Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr 2003/2004, vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187) und vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16) in Kraft getreten.
+[^20]: Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr 2003/2004, vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187), vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16) und vom 27. September 2018 am 1. Januar 2019 (Abl 2018 2531) in Kraft getreten.
