@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2018-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20180816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20180816-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les infrastructures des marchés financiers et
 le comportement sur le marché en matière de négociation
 de valeurs mobilières et de dérivés
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
-du 25 novembre 2015 (Etat le 16 août 2018)
+du 25 novembre 2015 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)1,
@@ -3964,10 +3964,9 @@ Art. 130
 
 Déclaration à un référentiel central
 
-1 A compter de la première autorisation ou reconnaissance d’un référentiel central
+1 L’obligation de déclarer à un référentiel central au sens de l’art. 104 LIMF doit être
 
-par la FINMA, l’obligation de déclarer à un référentiel central au sens de
-l’art. 104 LIMF doit être au plus tard remplie:
+remplie au plus tard:
 
 32
 33
@@ -3978,13 +3977,16 @@ l’art. 104 LIMF doit être au plus tard remplie:
 
 a.
 
-après six mois: pour les opérations sur dérivés en cours à ce moment-là,
-lorsque la personne tenue à l’obligation de déclarer n’est ni une petite contrepartie financière, ni une contrepartie centrale;
+après six mois à compter de la première autorisation ou reconnaissance d’un
+référentiel central par la FINMA: pour les opérations sur dérivés en cours à
+ce moment-là, lorsque la personne tenue à l’obligation de déclarer n’est ni
+une petite contrepartie financière, ni une contrepartie centrale;
 
 b.
 
-après neuf mois: pour les opérations sur dérivés en cours à ce moment-là,
-lorsque la personne tenue à l’obligation de déclarer est une petite contrepartie financière ou une contrepartie non financière qui n’est pas petite;
+après neuf mois à compter de la première autorisation ou reconnaissance
+d’un référentiel central par la FINMA: pour les opérations sur dérivés en
+cours à ce moment-là, lorsque la personne tenue à l’obligation de déclarer
 
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
 (RO 2016 2703).
@@ -3997,12 +3999,14 @@ Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 
 
 O sur l’infrastructure des marchés financiers
 
-c.
-
 958.11
 
-après douze mois: pour les opérations sur dérivés en cours à ce moment-là,
-dans tous les autres cas.
+est une petite contrepartie financière ou une contrepartie non financière qui
+n’est pas petite;
+c.
+
+le 1er janvier 2024: pour les opérations sur dérivés en cours à ce moment-là,
+dans tous les autres cas.36
 
 2 Les
 
@@ -4038,7 +4042,7 @@ douze mois pour les opérations sur dérivés en cours à ce moment-là.
 3 L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uni-
 
 quement aux opérations sur dérivés conclues après la naissance des obligations au
-sens des al. 4 à 5bis.36
+sens des al. 4 à 5bis.37
 4 L’obligation d’échanger des marges variables s’applique:
 
 a.
@@ -4061,6 +4065,18 @@ financier, du groupe d’assurance ou du groupe en dérivés de gré à gré ne 
 l’objet d’une compensation centrale:
 
 36
+37
+
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3377).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+55
+
+958.11
+
+Infrastructures des marchés financiers
 
 a.
 
@@ -4071,15 +4087,6 @@ b.
 
 est supérieure à 2250 milliards de francs pour les mois de mars, avril et
 mai 2017, à partir du 1er septembre 2017;
-
-Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
-(RO 2017 3715).
-
-55
-
-958.11
-
-Infrastructures des marchés financiers
 
 c.
 
@@ -4094,11 +4101,11 @@ mai 2019, à partir du 1er septembre 2019;
 e.
 
 est supérieure à 8 milliards de francs pour les mois de mars, avril et mai
-2020, à partir du 1er septembre 2020.37
+2020, à partir du 1er septembre 2020.38
 
 5bis L’obligation d’échanger des garanties s’applique à partir du 4 janvier 2020 pour
 les opérations sur dérivés de gré à gré qui ne sont pas compensées par une contrepartie centrale et qui correspondent à des options sur actions, à des options sur indices
-ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.38
+ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.39
 6 La FINMA peut prolonger les délais fixés dans le présent article pour tenir compte
 
 des normes internationales reconnues et du développement du droit étranger.
@@ -4108,14 +4115,14 @@ Audit
 
 L’obligation de faire effectuer un audit par l’organe de révision au sens de l’art. 114
 s’applique douze mois après l’entrée en vigueur de la présente ordonnance.
-Art. 13339
+Art. 13340
 
 Institutions de prévoyance et fondations de placement
 
 1 En ce qui concerne les institutions de prévoyance et les fondations de placement au
 
-sens des art. 48 à 60a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité40, l’obligation de compenser énoncée à
-l’art. 97 LIMF n’est pas applicable, jusqu’au 31 août 2019, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.41
+sens des art. 48 à 60a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité41, l’obligation de compenser énoncée à
+l’art. 97 LIMF n’est pas applicable, jusqu’au 31 août 2019, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.42
 2 Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour
 
 tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
@@ -4124,17 +4131,12 @@ Art. 134
 Modification d’autres actes
 
 La modification d’autres actes est réglée dans l’annexe 1.
-Art. 135
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2016.
-
-37
 38
 39
 40
 41
+42
 
 56
 
@@ -4150,17 +4152,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 26 juil. 2018, en vigueur depu
 
 O sur l’infrastructure des marchés financiers
 
+Art. 135
+
 958.11
-Annexe 1
-(art. 134)
 
-Modification d’autres actes
-Les actes mentionnés ci-après sont modifiés comme suit:
-…42
+Entrée en vigueur
 
-42
-
-Les mod. peuvent être consultées au RO 2015 5413.
+La présente ordonnance entre en vigueur le 1er janvier 2016.
 
 57
 
@@ -4168,13 +4166,30 @@ Les mod. peuvent être consultées au RO 2015 5413.
 
 Infrastructures des marchés financiers
 
+Annexe 1
+(art. 134)
+
+Modification d’autres actes
+Les actes mentionnés ci-après sont modifiés comme suit:
+…43
+
+43
+
+58
+
+Les mod. peuvent être consultées au RO 2015 5413.
+
+958.11
+
+O sur l’infrastructure des marchés financiers
+
 Annexe 2
 (art. 93)
 
 Indications à déclarer aux référentiels centraux
 Légende de la colonne «validation pour T / P / E»:
-T: déclaration d’une transaction unique43
-P: déclaration d’une position44
+T: déclaration d’une transaction unique44
+P: déclaration d’une position45
 E: déclaration d’une évaluation
 Champ
 
@@ -4244,19 +4259,19 @@ Si le LEI et le BIC ne sont pas disponibles:
 identifiant interne composé au maximum
 de 50 caractères
 
-43
 44
+45
 
 Le champ «niveau de la déclaration» présente la valeur «T»
 Le champ «niveau de la déclaration» présente la valeur «P»
 
-58
+59
 
 Commentaires supplémentaires
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4319,14 +4334,14 @@ N
 Pour les contreparties financières:
 – A = banques au sens de l’art. 1, al. 1,
 de la loi du 8 novembre 1934 sur les
-banques45
+banques46
 – B = négociants en valeurs mobilières
 au sens de l’art. 2, let. d, de la loi du
-24 mars 1995 sur les bourses46
+24 mars 1995 sur les bourses47
 – C = entreprises d’assurance et de
 réassurance au sens de l’art. 2, al. 1,
 let. a, de la loi du 17 décembre 2004
-sur la surveillance des assurances47
+sur la surveillance des assurances48
 – D = sociétés-mères à la tête d’un
 groupe financier ou d’assurance ou
 d’un conglomérat financier ou
@@ -4335,15 +4350,15 @@ d’assurances
 de placements collectifs de capitaux au
 sens de l’art. 13, al. 2, let. a et f, de la
 
-45
 46
 47
+48
 
 RS 952.0
 RS 954.1
 RS 961.01
 
-59
+60
 
 Valeurs autorisées
 
@@ -4351,7 +4366,7 @@ Commentaires supplémentaires
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4363,14 +4378,14 @@ pour T / P / E
 Valeurs autorisées
 
 loi du 23 juin 2006 sur les placements
-collectifs48
+collectifs49
 – F = placements collectifs de capitaux
 au sens de la loi sur les placements collectifs
 – G = institutions de prévoyance et
 fondations de placement au sens des
 art. 48 ss de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité49
+vieillesse, survivants et invalidité50
 Pour les contreparties non financières:
 – H = pétrole & gaz naturel
 – I = substances de base (chimie, matières premières)
@@ -4387,10 +4402,10 @@ etc.)
 Pour les contreparties centrales:
 – Q = contrepartie centrale
 
-48
 49
+50
 
-60
+61
 
 RS 951.31
 RS 831.40
@@ -4399,7 +4414,7 @@ Commentaires supplémentaires
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4499,7 +4514,7 @@ N = la contrepartie tenue de déclarer n’a
 pas dépassé le seuil fixé à l’art. 100 LIMF
 au moment de la déclaration.
 
-61
+62
 
 Valeurs autorisées
 
@@ -4513,7 +4528,7 @@ de manière centralisée
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4586,11 +4601,11 @@ OT = autres dérivés
 
 Section 2a – Type de contrat
 
-62
+63
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4630,7 +4645,7 @@ O
 
 N
 
-63
+64
 
 Valeurs autorisées
 
@@ -4664,7 +4679,7 @@ utilisée
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4781,11 +4796,11 @@ valeurs absolues, la monnaie du prix doit
 être indiquée selon la norme
 ISO 4217:2008 ou d’autres normes internationales reconnues
 
-64
+65
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4820,7 +4835,7 @@ Monnaie de la valeur nominale
 
 26 Monnaie à livrer
 
-65
+66
 
 Valeurs autorisées
 
@@ -4883,7 +4898,7 @@ d’autres normes internationales reconnues contrat est réglé en espèces
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4983,7 +4998,7 @@ N
 Format de date selon la norme
 ISO 8601:2004
 
-66
+67
 
 Valeurs autorisées
 
@@ -5001,7 +5016,7 @@ temps UTC, cela doit être communiqué aux référentiels centraux.
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5038,7 +5053,7 @@ de marché actuelle du
 contrat
 37 Date de l’évaluation
 
-67
+68
 
 Valeurs autorisées
 
@@ -5107,7 +5122,7 @@ d’une déclaration d’évaluation
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5142,7 +5157,7 @@ garantie a eu lieu
 
 O
 
-68
+69
 
 Valeurs autorisées
 
@@ -5199,7 +5214,7 @@ marge initiale et/ou variable.
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5275,11 +5290,11 @@ Texte de 20 caractères au maximum
 
 Exemples: «1992», «2002»
 
-69
+70
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5398,14 +5413,14 @@ manière centralisée
 
 Section 2d – Taux d’intérêt
 
-70
+71
 
 Doit obligatoirement être indiqué
 pour les swaps de taux d’intérêt
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5450,7 +5465,7 @@ Usance du paiement des taux
 d’intérêt dans la période de
 calcul concernée, si applicable
 
-71
+72
 
 Valeurs autorisées
 
@@ -5514,7 +5529,7 @@ an» (par ex. «Actual/365», «30/360»,
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5551,7 +5566,7 @@ tion du taux d’intérêt variable
 d’intérêt, volet 2
 du volet 2, si applicable
 
-72
+73
 
 Valeurs autorisées
 
@@ -5633,7 +5648,7 @@ possible (par ex. «1M» et non pas
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5690,7 +5705,7 @@ Généralités
 60 Actif sous-jacent des
 matières premières
 
-73
+74
 
 Indications générales obligatoires
 pour tous les dérivés sur matières
@@ -5715,7 +5730,7 @@ autre catégorie
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5743,7 +5758,7 @@ Energie
 
 62 Lieu ou zone de livraison
 
-74
+75
 
 Commentaires supplémentaires
 
@@ -5787,7 +5802,7 @@ premières» correspond à «NG» ou
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5888,7 +5903,7 @@ N
 
 Texte de 50 caractères au maximum
 
-75
+76
 
 Valeurs autorisées
 
@@ -5896,7 +5911,7 @@ Commentaires supplémentaires
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5950,7 +5965,7 @@ Valeur décimale
 Section 2g – Options
 70 Type d’option
 
-76
+77
 
 Commentaires supplémentaires
 
@@ -5970,7 +5985,7 @@ O = autres
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -6088,11 +6103,11 @@ Indication obligatoire pour les dérivés
 de crédit qui se rapportent à un indice
 en tant qu’actif sous-jacent
 
-77
+78
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -6160,13 +6175,13 @@ position contractée globalement avant
 Section 2i – Modifications de la déclaration
 78 Type de déclaration
 
-78
+79
 
 Indication du type de déclaration
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -6211,17 +6226,17 @@ centralisée ne sont pas encore soumises à l’obligation de déclarer.
 M = correction d’indications erronées,
 ajout d’indications manquantes ou actualisation de positions
 
-79
+80
 
 Commentaires supplémentaires
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
-80
+81
 
 Indications à déclarer
 
@@ -6274,7 +6289,7 @@ l’objet d’une évaluation.
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -6294,7 +6309,7 @@ déclaration.
 
 79 Niveau de la déclaration
 
-81
+82
 
 O
 
@@ -6329,7 +6344,7 @@ de la transaction.
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Annexe 3
 (art. 103, al. 4)
@@ -6369,20 +6384,20 @@ La valeur de rachat brute d’un ensemble de compensation est la somme de
 toutes les opérations aux valeurs de marché conformément à l’art. 109 LIMF
 et à l’art. 99 OIMF avec des valeurs positives dans l’ensemble de compensation.
 
-82
+83
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
-Annexe 450
+Annexe 451
 (art. 105, al. 1)
 
 Décotes sur les garanties
 Classe de
 notation selon
 les annexes
-2 à 4 OFR51
+2 à 4 OFR52
 
 Échéance
 résiduelle
@@ -6490,18 +6505,18 @@ court terme ≤ 5 ans
 Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon
 l’annexe 2 OFR ne sont pas reconnus comme des garanties.
 
-50
 51
+52
+
+84
 
 Nouvelle teneur selon le ch. II de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
 (RO 2017 3715).
 RS 952.03
 
-83
-
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Annexe 5
 (art. 105, al. 3)
@@ -6564,8 +6579,6 @@ TM = la durée minimale de détention pour l’opération concernée.
 
 1.5.4
 
-84
-
 Il convient de tenir compte du manque de liquidité d’actifs de faible qualité.
 Dans les cas où une période de détention prescrite est trop courte au vu de la
 liquidité des garanties, cette période de détention doit être prolongée. Les
@@ -6573,10 +6586,11 @@ banques doivent également reconnaître lorsque des données historiques
 sous-estiment la volatilité potentielle, en particulier dans le cas de taux de
 change soutenus. Dans ces cas, les données doivent être soumises à un test
 de résistance.
-
-O sur l’infrastructure des marchés financiers
+85
 
 958.11
+
+Infrastructures des marchés financiers
 
 1.5.5
 
@@ -6637,10 +6651,4 @@ sources de données utilisées pour les modèles internes, y compris l’indépe
 
 la précision et l’adéquation des hypothèses en matière de volatilité.
 
-85
-
-958.11
-
 86
-
-Infrastructures des marchés financiers

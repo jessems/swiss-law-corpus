@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordinanza del 25 novembre 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza sull'infrastruttura finanziaria, OInFi)"
 short: "OInFi"
 lang: "it"
-version: "2018-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20180816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20180816-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari e derivati
 958.11
 
 (Ordinanza sull’infrastruttura finanziaria, OInFi)
-del 25 novembre 2015 (Stato 16 agosto 2018)
+del 25 novembre 2015 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 19 giugno 20151 sull’infrastruttura finanziaria (LInFi),
@@ -3713,16 +3713,17 @@ informazioni sull’emittente, in particolare:
 3. la sua partecipazione al capitale proprio,
 4. le partecipazioni degli azionisti ai sensi dell’articolo 120 LInFi;
 
+53
+
+958.11
+
+Infrastrutture finanziarie
+
 b.
 
 il tipo, lo scopo e l’oggetto del programma di riacquisto;
 
-53
-
-958.11
 c.
-
-Infrastrutture finanziarie
 
 il calendario.
 
@@ -3786,14 +3787,15 @@ b.
 operazioni in valori mobiliari se sono effettuate nell’ambito di compiti pubblici e non a scopo di investimento da:
 1. la Confederazione, i Cantoni o i Comuni,
 2. la BNS,
-3. la BRI, e
 
 O sull’infrastruttura finanziaria
 
+3.
 4.
 
 958.11
 
+la BRI, e
 le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2
 lettera c OFoP31.
 
@@ -3832,6 +3834,9 @@ Comunicazione ammessa di informazioni privilegiate
 
 La comunicazione di un’informazione privilegiata a una persona non rientra nel
 campo d’applicazione dell’articolo 142 capoverso 1 lettera b LInFi se:
+
+31
+
 a.
 
 questa persona necessita dell’informazione privilegiata per adempiere i suoi
@@ -3844,6 +3849,14 @@ il detentore dell’informazione:
 1. avverte il destinatario che non è consentito sfruttare l’informazione privilegiata, e
 2. documenta la trasmissione dell’informazione privilegiata e l’avvertimento ai sensi del numero 1.
 
+RS 952.03
+
+55
+
+958.11
+
+Infrastrutture finanziarie
+
 Titolo quarto: Disposizioni transitorie e finali
 Art. 12932
 
@@ -3852,22 +3865,6 @@ Infrastrutture del mercato finanziario
 1 Gli obblighi di cui agli articoli 27, 28 capoversi 2–4, 30 capoversi 2 e 3, 31, 40
 
 secondo periodo e 41–43 devono essere adempiuti al più tardi dal 1° gennaio 2018.33
-31
-32
-33
-
-RS 952.03
-Nuovo testo giusta il n. I dell’O del 29 giu. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2703).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-
-55
-
-958.11
-
-Infrastrutture finanziarie
-
 1bis Gli obblighi di registrazione e di comunicazione secondo gli articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 devono essere adempiuti al più tardi dal 1° ottobre
 2018. I fatti che si verificano tra il 1° gennaio 2018 e il 30 settembre 2018 e che
 sono soggetti a questi obblighi devono essere registrati e comunicati retroattivamente entro il 31 dicembre 2018.34
@@ -3887,22 +3884,44 @@ Comunicazione a un repertorio di dati sulle negoziazioni
 1 L’obbligo
 
 di comunicazione a un repertorio di dati sulle negoziazioni di cui
-all’articolo 104 LInFi deve essere adempiuto, a partire dalla prima autorizzazione o
-dal primo riconoscimento di un repertorio di dati da parte della FINMA, al più tardi:
+all’articolo 104 LInFi deve essere adempiuto al più tardi:
+
+32
+33
+34
+35
+36
+
+56
+
 a.
 
-dopo sei mesi, per le operazioni in derivati in corso a tale data, se la persona
-tenuta a effettuare la comunicazione non è una piccola controparte finanziaria o è una controparte centrale;
+dopo 6 mesi, a partire dalla prima autorizzazione o dal primo riconoscimento
+di un repertorio di dati da parte della FINMA, se la persona tenuta a effettuare la comunicazione non è una piccola controparte finanziaria o è una
+controparte centrale;
 
 b.
 
-dopo nove mesi, per le operazioni in derivati in corso a tale data, se la persona tenuta a effettuare la comunicazione è una piccola controparte finanziaria
-o una controparte non finanziaria che non è piccola;
+dopo 9 mesi, a partire dalla prima autorizzazione o dal primo riconoscimento
+di un repertorio di dati da parte della FINMA, se la persona tenuta a effettuare la comunicazione è una piccola controparte finanziaria o una controparte non finanziaria che non è piccola;
 
 c.
 
-dopo 12 mesi, per le operazioni in derivati in corso a tale data in tutti gli altri
-casi.
+dal 1° gennaio 2024, per le operazioni in derivati in corso a tale data in tutti
+gli altri casi.36
+
+Nuovo testo giusta il n. I dell’O del 29 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2703).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+Nuovo testo giusta il n. I dell’O del 14 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3377).
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 2 Per la comunicazione di operazioni in derivati negoziate per il tramite di sedi di
 
@@ -3918,19 +3937,6 @@ Obblighi di riduzione dei rischi
 portafoglio, alla risoluzione di controversie e alla compressione del portafoglio
 secondo l’articolo 108 lettere a–d LInFi si applicano, a partire dall’entrata in vigore
 della presente ordinanza:
-
-34
-35
-
-56
-
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 a.
 
 dopo 12 mesi, per le operazioni in derivati in corso a tale data tra controparti
@@ -3945,7 +3951,7 @@ dopo 18 mesi, per tutte le altre operazioni in derivati in corso a tale data.
 LInFi si applica, a partire dall’entrata in vigore della presente ordinanza, dopo
 12 mesi alle operazioni in derivati in corso a tale data.
 3 L’obbligo di scambiare garanzie di cui all’articolo 110 LInFi si applica soltanto
-alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5bis.36
+alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5bis.37
 4 L’obbligo di scambiare margini di variazione si applica:
 
 a.
@@ -3962,6 +3968,9 @@ dal 1° settembre 2017 a tutte le altre controparti.
 5 L’obbligo di scambiare un margine iniziale si applica alle controparti la cui media
 
 aggregata della posizione lorda a fine mese dei derivati OTC non compensati centralmente a livello di gruppo finanziario o assicurativo o di gruppo:
+
+37
+
 a.
 
 in ciascuno dei mesi di marzo, aprile e maggio 2016 supera di volta in volta i
@@ -3982,46 +3991,38 @@ d.
 in ciascuno dei mesi di marzo, aprile e maggio 2019 supera di volta in volta i
 750 miliardi di franchi, dal 1° settembre 2019;
 
-e.
-
-in ciascuno dei mesi di marzo, aprile e maggio 2020 supera di volta in volta
-gli 8 miliardi di franchi, dal 1° settembre 2020.37
-
-5bis Per le operazioni in derivati OTC non compensate centralmente che sono opzioni
-su singole azioni, opzioni su indici o altri derivati su azioni analoghi, come i derivati
-su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 4 gennaio 2020.38
-6 La FINMA può prorogare i termini di cui al presente articolo per tenere conto degli
-
-standard internazionali riconosciuti e dell’evoluzione del diritto estero.
-
-36
-37
-38
-
 Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3715).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 
 57
 
 958.11
-Art. 132
+e.
 
 Infrastrutture finanziarie
+
+in ciascuno dei mesi di marzo, aprile e maggio 2020 supera di volta in volta
+gli 8 miliardi di franchi, dal 1° settembre 2020.38
+
+5bis Per le operazioni in derivati OTC non compensate centralmente che sono opzioni
+su singole azioni, opzioni su indici o altri derivati su azioni analoghi, come i derivati
+su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 4 gennaio 2020.39
+6 La FINMA può prorogare i termini di cui al presente articolo per tenere conto degli
+
+standard internazionali riconosciuti e dell’evoluzione del diritto estero.
+Art. 132
 
 Verifica
 
 L’obbligo di verifica da parte degli uffici di revisione di cui all’articolo 114 si applica 12 mesi dopo l’entrata in vigore della presente ordinanza.
-Art. 13339
+Art. 13340
 
 Istituti di previdenza e fondazioni d’investimento
 
 1 Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–
 
-60a della legge federale del 25 giugno 198240 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 31 agosto 2019 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.41
+60a della legge federale del 25 giugno 198241 sulla previdenza professionale per la
+vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 31 agosto 2019 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.42
 2 Il Dipartimento federale dell’interno può prorogare il termine di cui al capoverso 1
 
 per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del
@@ -4037,12 +4038,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
+38
 39
 40
 41
+42
 
 58
 
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3715).
 RS 831.40
@@ -4057,9 +4063,9 @@ Allegato 1
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...42
+...43
 
-42
+43
 
 Le mod. possono essere consultate alla RU 2015 5413.
 
@@ -4074,8 +4080,8 @@ Allegato 2
 
 Indicazioni da comunicare ai repertori di dati sulle negoziazioni
 Legenda relativa alla colonna «Convalida per T / P / V»:
-T: Comunicazione di una transazione singola43
-P: Comunicazione di una posizione44
+T: Comunicazione di una transazione singola44
+P: Comunicazione di una posizione45
 V: Comunicazione di una valutazione
 Campo
 
@@ -4091,8 +4097,8 @@ Parti contraenti
 controparte soggetta
 all’obbligo di comunicazione
 
-43
 44
+45
 
 60
 
@@ -4210,14 +4216,14 @@ N
 
 Per controparti finanziarie:
 – A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre
-193445 sulle banche
+193446 sulle banche
 – B = commercianti di valori mobiliari
 secondo l’articolo 2 lettera d della legge
-federale del 24 marzo 199546 sulle
+federale del 24 marzo 199547 sulle
 borse
 
-45
 46
+47
 
 61
 
@@ -4243,27 +4249,27 @@ Valori ammessi
 
 – C = imprese di assicurazione e di
 riassicurazione secondo l’articolo 2 capoverso 1 della legge del 17 dicembre
-200447 sulla sorveglianza degli assicuratori
+200448 sulla sorveglianza degli assicuratori
 – D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo
 – E = direzioni dei fondi e gestori patrimoniali di investimenti collettivi di capitale secondo l’articolo 13 capoverso 2
 lettere a e f della legge del 23 giugno
-200648 sugli investimenti collettivi
+200649 sugli investimenti collettivi
 (LICol)
 – F = investimenti collettivi di capitale ai
 sensi della LICol
 – G = istituti di previdenza e fondazioni
 d’investimento secondo gli articoli 48
 segg. della legge federale del 25 giugno
-198249 sulla previdenza professionale
+198250 sulla previdenza professionale
 per la vecchiaia, i superstiti e
 l’invalidità
 Per controparti non finanziarie:
 – H = petrolio e gas naturale
 – I = sostanze di base (chimica, materie
 prime)
-47
 48
 49
+50
 
 62
 
@@ -6261,14 +6267,14 @@ valori di mercato di tutte le operazioni di cui agli articoli 109 LInFi e
 
 Infrastrutture finanziarie
 
-Allegato 450
+Allegato 451
 (art. 105 cpv. 1)
 
 Riduzioni di valore applicabili alle garanzie
 Classe di rating
 secondo gli
 allegati 2–4
-OFoP51
+OFoP52
 
 Durata
 residua
@@ -6396,8 +6402,8 @@ ammessa
 I titoli che rientrerebbero nelle classi di rating 6 o 7 secondo l’allegato 2 OFoP di
 regola non sono riconosciuti come garanzie.
 
-50
 51
+52
 
 86
 
