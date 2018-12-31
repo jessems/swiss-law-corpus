@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. Januar 2018)
+vom 25. September 1952 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -173,7 +173,9 @@ Kinderzulagen
 von Absatz 2, welches das 18. Altersjahr noch nicht vollendet hat. Für Kinder, die
 noch in Ausbildung begriffen sind, können die Kinderzulagen bis zum vollendeten
 25. Altersjahr beansprucht werden.
+2 Anspruch auf Kinderzulagen besteht für:
 
+a.
 21
 22
 23
@@ -185,6 +187,7 @@ noch in Ausbildung begriffen sind, können die Kinderzulagen bis zum vollendeten
 29
 30
 
+die Kinder des Dienstleistenden;
 SR 415.0
 SR 510.10
 Fassung gemäss Art. 34 Ziff. 4 des Sportförderungsgesetzes vom 17. Juni 2011, in Kraft
@@ -208,12 +211,6 @@ Ausdruck gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988
 834.1
 
 Erwerbsersatz
-
-2 Anspruch auf Kinderzulagen besteht für:
-
-a.
-
-die Kinder des Dienstleistenden;
 
 b.
 
@@ -259,6 +256,7 @@ gleichgestellten Dienstzeiten
 
 der Rekrutierung, der Rekrutenschule und der Grundausbildung von
 Personen, die ihre Dienstpflicht ohne Unterbruch erfüllen (Durchdiener), beträgt die
+tägliche Grundentschädigung 25 Prozent des Höchstbetrages der Gesamtentschädigung.
 
 31
 32
@@ -283,7 +281,6 @@ Erwerbsersatzgesetz
 
 834.1
 
-tägliche Grundentschädigung 25 Prozent des Höchstbetrages der Gesamtentschädigung.
 2 Für Stellungspflichtige, Rekruten und Durchdiener in Grundausbildung, die An-
 
 spruch auf Kinderzulagen haben, wird die tägliche Grundentschädigung nach Artikel
@@ -317,12 +314,21 @@ Grundentschädigung zwischen zwei Diensten
 Bei Diensten nach Artikel 30 Absatz 1bis des Militärgesetzes vom 3. Februar 199540
 richtet sich der Entschädigungsanspruch nach der Rekrutenschule nach Artikel 9, bei
 allen übrigen Dienste nach Artikel 10. Artikel 16 Absatz 1 findet keine Anwendung.
+Art. 1141
+
+Berechnung der Entschädigung
+
+1 Grundlage
+
+für die Ermittlung des durchschnittlichen vordienstlichen Erwerbseinkommens bildet das Einkommen, von dem die Beiträge nach dem AHVG42
 
 36
 37
 38
 39
 40
+41
+42
 
 SR 510.10
 Eingefügt durch Anhang Ziff. 10 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
@@ -332,19 +338,16 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 Eingefügt durch Anhang Ziff. 10 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 SR 510.10
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
+(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+SR 831.10
 
 5
 
 834.1
-Art. 1141
 
 Erwerbsersatz
 
-Berechnung der Entschädigung
-
-1 Grundlage
-
-für die Ermittlung des durchschnittlichen vordienstlichen Erwerbseinkommens bildet das Einkommen, von dem die Beiträge nach dem AHVG42
 erhoben werden.43 Der Bundesrat erlässt Vorschriften über die Bemessung der Entschädigung und lässt durch das Bundesamt für Sozialversicherungen44 verbindliche
 Tabellen mit aufgerundeten Beträgen aufstellen.
 2 Der Bundesrat kann für Dienstleistende, die nur vorübergehend nicht erwerbstätig
@@ -373,8 +376,21 @@ ausserhalb der ordentlichen Ausbildungsdienste der Formationen für die Erreichu
 eines höheren Grades oder einer neuen Funktion im Militärrecht verlangt werden,
 darf die tägliche Gesamtentschädigung folgende Prozentsätze des Höchstbetrages
 gemäss Artikel 16a nicht unterschreiten:
-41
-42
+a.
+
+45 Prozent für Dienstleistende ohne Kinder;
+
+b.
+
+65 Prozent für Dienstleistende mit einem Kind;
+
+c.
+
+70 Prozent für Dienstleistende mit mindestens zwei Kindern.
+
+2 Bei Durchdienern, die eine Ausbildung zur Erlangung eines höheren Grades zu-
+
+rücklegen, darf die tägliche Gesamtentschädigung während dieser Ausbildung und
 43
 44
 45
@@ -385,9 +401,6 @@ gemäss Artikel 16a nicht unterschreiten:
 
 6
 
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
-(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-SR 831.10
 Fassung gemäss Ziff. II 2 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
 (AS 2015 187; BBl 2013 2105).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -405,23 +418,8 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 
 Erwerbsersatzgesetz
 
-a.
-
-45 Prozent für Dienstleistende ohne Kinder;
-
-b.
-
-65 Prozent für Dienstleistende mit einem Kind;
-
-c.
-
-70 Prozent für Dienstleistende mit mindestens zwei Kindern.
-
 834.1
 
-2 Bei Durchdienern, die eine Ausbildung zur Erlangung eines höheren Grades zu-
-
-rücklegen, darf die tägliche Gesamtentschädigung während dieser Ausbildung und
 der restlichen Diensttage folgende Prozentsätze des Höchstbetrages gemäss Artikel 16a nicht unterschreiten:
 a.
 
@@ -472,14 +470,24 @@ Höchstbetrag der Gesamtentschädigung
 entschädigung auf Jahresbeginn der Lohnentwicklung anpassen, wenn sich das
 Lohnniveau, das für die letzte Festsetzung massgebend war, in dieser Zeit um mindestens 12 Prozent geändert hat.
 
+IIIa.53 Die Mutterschaftsentschädigung
+Art. 16b
+
+Anspruchsberechtigte
+
+1 Anspruchsberechtigt ist eine Frau, die:
+
 50
 51
 52
+53
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
 (AS 1976 57; BBl 1975 I 1193).
-Betrag gemäss Art. 7 Abs. 1 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
+Betrag gemäss Art. 7 Abs. 1 der V 19 vom 21. Sept. 2018 über Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2019 (AS 2018 3527).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
+(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 
 7
@@ -487,13 +495,6 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 834.1
 
 Erwerbsersatz
-
-IIIa.53 Die Mutterschaftsentschädigung
-Art. 16b
-
-Anspruchsberechtigte
-
-1 Anspruchsberechtigt ist eine Frau, die:
 
 a.
 
@@ -552,29 +553,27 @@ Höhe und Bemessung der Entschädigung
 Taggeld beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens,
 welches vor Beginn des Entschädigungsanspruchs erzielt wurde. Für die Ermittlung
 dieses Einkommens ist Artikel 11 Absatz 1 sinngemäss anwendbar.
-
-53
-54
-55
-
-8
-
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
-(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-SR 831.10
-Siehe auch SchlB der Änd. vom 3. Okt. 2003 am Schluss dieses Textes.
-
-Erwerbsersatzgesetz
-
 Art. 16f
-
-834.1
 
 Höchstbetrag
 
 1 Die
 
 Mutterschaftsentschädigung beträgt höchstens 19656 Franken im Tag. Artikel 16a Absatz 2 gilt sinngemäss.
+
+54
+55
+56
+
+8
+
+SR 831.10
+Siehe auch SchlB der Änd. vom 3. Okt. 2003 am Schluss dieses Textes.
+Betrag gemäss Art. 7 Abs. 2 der V 19 vom 21. Sept. 2018 über Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2019 (AS 2018 3527).
+
+Erwerbsersatzgesetz
+
+834.1
 
 2 Die Mutterschaftsentschädigung wird gekürzt, soweit sie den Höchstbetrag nach
 
@@ -635,14 +634,24 @@ Verhältnis zu kantonalen Regelungen
 In Ergänzung zu Kapitel IIIa können die Kantone eine höhere oder länger dauernde
 Mutterschafts- oder eine Adoptionsentschädigung vorsehen und zu deren Finanzierung besondere Beiträge erheben.
 
-56
+IV. Verschiedene Bestimmungen
+Art. 17
+
+Geltendmachung des Anspruches
+
+1 Leistungsberechtigte machen ihren Anspruch bei der zuständigen Ausgleichskasse
+
+geltend. Unterlassen sie dies, so sind dazu befugt:
+a.
+
 57
 58
 59
 60
 61
 
-Betrag gemäss Art. 7 Abs. 2 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
+ihre Angehörigen, falls die Leistungsberechtigten ihren Unterhalts- oder Unterstützungspflichten ihnen gegenüber nicht nachkommen;
+
 SR 831.20
 SR 832.10
 SR 832.20
@@ -654,18 +663,6 @@ SR 837.0
 834.1
 
 Erwerbsersatz
-
-IV. Verschiedene Bestimmungen
-Art. 17
-
-Geltendmachung des Anspruches
-
-1 Leistungsberechtigte machen ihren Anspruch bei der zuständigen Ausgleichskasse
-
-geltend. Unterlassen sie dies, so sind dazu befugt:
-a.
-
-ihre Angehörigen, falls die Leistungsberechtigten ihren Unterhalts- oder Unterstützungspflichten ihnen gegenüber nicht nachkommen;
 
 b.
 
@@ -697,18 +694,6 @@ Auszahlung der Entschädigungen
 1 Die Entschädigung wird den Leistungsberechtigten ausbezahlt; es gelten jedoch
 
 folgende Ausnahmen:
-
-62
-63
-64
-
-65
-66
-
-67
-
-10
-
 a.
 
 Auf Verlangen der leistungsberechtigten Person wird die Entschädigung den
@@ -718,6 +703,25 @@ b.
 
 Kommen Leistungsberechtigte ihren Unterhaltspflichten nicht nach, werden
 Entschädigungen, die für die Unterhaltsberechtigten bestimmt sind, auf Gesuch hin diesen selbst oder ihren gesetzlichen Vertretern ausgerichtet; dies
+gilt in Abweichung von Artikel 20 Absatz 1 ATSG68 auch wenn keine Abhängigkeit von der öffentlichen oder privaten Fürsorge besteht.
+
+2 Die Entschädigung wird von der Ausgleichskasse, bei welcher der Anspruch gel-
+
+tend zu machen ist, ausgerichtet. Haben Leistungsberechtigte vor dem Beginn des
+Anspruchs eine unselbständige Erwerbstätigkeit ausgeübt, so wird die Entschädigung durch den Arbeitgeber ausbezahlt, falls keine besonderen Gründe für eine
+Auszahlung durch die Ausgleichskasse vorliegen.
+
+62
+63
+64
+
+65
+66
+
+67
+68
+
+10
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
@@ -731,17 +735,12 @@ des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 199
 910, 1994 V 921, 1999 4523).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+SR 830.1
 
 Erwerbsersatzgesetz
 
 834.1
 
-gilt in Abweichung von Artikel 20 Absatz 1 ATSG68 auch wenn keine Abhängigkeit von der öffentlichen oder privaten Fürsorge besteht.
-2 Die Entschädigung wird von der Ausgleichskasse, bei welcher der Anspruch gel-
-
-tend zu machen ist, ausgerichtet. Haben Leistungsberechtigte vor dem Beginn des
-Anspruchs eine unselbständige Erwerbstätigkeit ausgeübt, so wird die Entschädigung durch den Arbeitgeber ausbezahlt, falls keine besonderen Gründe für eine
-Auszahlung durch die Ausgleichskasse vorliegen.
 3 Die Entschädigung wird nur ausbezahlt, wenn sie vorschriftsgemäss geltend ge-
 
 macht wird und der Nachweis erbracht wird, dass die Leistungsvoraussetzungen
@@ -784,15 +783,21 @@ Verjährung und Verrechnung
 Entschädigungen für Dienstleistende fünf Jahre nach Ende des Dienstes, der den
 Leistungsanspruch ausgelöst hat, und der Anspruch auf nichtbezogene Mutterschaftsentschädigungen fünf Jahre nach Ablauf der Entschädigungsdauer gemäss
 Artikel 16d.
-68
+2 Forderungen
+
+nach diesem Gesetz, dem AHVG75 und dem Bundesgesetz vom
+20. Juni 195276 über die Familienzulagen in der Landwirtschaft77 können mit fälligen Entschädigungen verrechnet werden.
+
 69
 70
 71
 72
 73
 74
+75
+76
+77
 
-SR 830.1
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1393; BBl 1985 I 797).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
@@ -803,6 +808,9 @@ Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 SR 830.1
+SR 831.10
+SR 836.1
+SR 836.1
 
 11
 
@@ -810,10 +818,6 @@ SR 830.1
 
 Erwerbsersatz
 
-2 Forderungen
-
-nach diesem Gesetz, dem AHVG75 und dem Bundesgesetz vom
-20. Juni 195276 über die Familienzulagen in der Landwirtschaft77 können mit fälligen Entschädigungen verrechnet werden.
 Art. 20a78
 
 Haftung
@@ -853,28 +857,27 @@ Organe und anwendbare Bestimmungen
 
 und Hinterlassenenversicherung unter Mitwirkung der Rechnungsführer der militärischen Stäbe und Einheiten. Für den Zivilschutz erfolgt die Durchführung unter
 Mitwirkung der Rechnungsführer der Schutzorganisationen und für den Zivildienst
-unter Mitwirkung der Vollzugsstelle für den Zivildienst und der Einsatzbetriebe.81
+unter Mitwirkung des Bundesamtes für Zivildienst81 und der Einsatzbetriebe.82
 2 Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten sinngemäss die Vor-
 
-schriften des AHVG82 über die Arbeitgeber, die Ausgleichskassen, den Abrech75
-76
-77
+schriften des AHVG83 über die Arbeitgeber, die Ausgleichskassen, den Abrechnungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Zentrale Ausgleichsstelle und die Versichertennummer. Die
+
 78
 79
 80
 81
-
 82
+
+83
 
 12
 
-SR 831.10
-SR 836.1
-SR 836.1
 Eingefügt durch Ziff. II 2 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
 (AS 2015 187; BBl 2013 2105).
 SR 520.1
 SR 172.021
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der
+Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst.
 Zweiter Satz eingefügt durch Art. 93 des BG vom 23. März 1962 über den Zivilschutz
 (AS 1962 1089; BBl 1961 II 693). Fassung gemäss Ziff. II 2 des BG vom 3. Okt. 2008, in
 Kraft seit 1. April 2009 (AS 2009 1093; BBl 2008 2707).
@@ -884,48 +887,47 @@ Erwerbsersatzgesetz
 
 834.1
 
-nungs- und Zahlungsverkehr, die Buchführung, die Kassenrevisionen und Arbeitgeberkontrollen, die Zentrale Ausgleichsstelle und die Versichertennummer. Die
 Haftung für Schäden der AHV-Organe nach Artikel 49 AHVG richtet sich nach
-Artikel 78 ATSG83 und sinngemäss nach den Artikeln 52, 70 und 71a AHVG.84
+Artikel 78 ATSG84 und sinngemäss nach den Artikeln 52, 70 und 71a AHVG.85
 3 In Abweichung von Artikel 78 ATSG untersteht die Haftung der Rechnungsführer
 
-der militärischen Stäbe und Einheiten dem Militärgesetz vom 3. Februar 199585; die
-Haftung der Rechnungsführer der Schutzorganisation untersteht dem Zivilschutzgesetz vom 17. Juni 199486.87
-Art. 2288
+der militärischen Stäbe und Einheiten dem Militärgesetz vom 3. Februar 199586; die
+Haftung der Rechnungsführer der Schutzorganisation untersteht dem Zivilschutzgesetz vom 17. Juni 199487.88
+Art. 2289
 
 Deckung der Verwaltungskosten
 
 Zur Deckung ihrer Verwaltungskosten erheben die Ausgleichskassen von den ihnen
 angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen
 Verwaltungskostenbeiträge. Den Ausgleichskassen können ferner an ihre Verwaltungskosten Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung gewährt
-werden. Artikel 69 des AHVG89 findet Anwendung.
+werden. Artikel 69 des AHVG90 findet Anwendung.
 Art. 23
 
-Aufsicht des Bundes (Art. 76 ATSG90)91
+Aufsicht des Bundes (Art. 76 ATSG91)92
 
-1 Artikel 72 AHVG92 findet sinngemäss Anwendung.93
+1 Artikel 72 AHVG93 findet sinngemäss Anwendung.94
 2 Die Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invaliden-
 
-versicherung94 bestellt aus ihrer Mitte einen Ausschuss für die Erwerbsersatzordnung. …95 Dem Ausschuss obliegt die Begutachtung von Fragen über die Durchführung und Weiterentwicklung der Erwerbsersatzordnung zuhanden des Bundesrates.
+versicherung95 bestellt aus ihrer Mitte einen Ausschuss für die Erwerbsersatzordnung. …96 Dem Ausschuss obliegt die Begutachtung von Fragen über die Durchführung und Weiterentwicklung der Erwerbsersatzordnung zuhanden des Bundesrates.
 Er hat das Recht, dem Bundesrat von sich aus Anregungen zu unterbreiten.
 
-83
 84
 85
 86
-
 87
 
 88
+
 89
 90
 91
-
 92
-93
 
+93
 94
+
 95
+96
 
 SR 830.1
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
@@ -960,14 +962,14 @@ Satz aufgehoben durch Ziff. I des BG vom 18. Dez. 1998, mit Wirkung seit 1. Juli
 Erwerbsersatz
 
 Dritter Abschnitt: Rechtspflege und Strafbestimmungen
-Art. 2496
+Art. 2497
 
 Besonderheiten der Rechtspflege
 
 1 Über
 
 Beschwerden gegen Verfügungen und Einsprachenentscheide kantonaler
-Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG97 das
+Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG98 das
 Versicherungsgericht am Ort der Ausgleichskasse.
 
 2 Über
@@ -975,27 +977,36 @@ Versicherungsgericht am Ort der Ausgleichskasse.
 Beschwerden von Personen im Ausland entscheidet in Abweichung von
 Artikel 58 Absatz 2 ATSG das Bundesverwaltungsgericht. Der Bundesrat kann
 vorsehen, dass diese Zuständigkeit dem Versicherungsgericht des Kantons zugewiesen wird, in welchem der Arbeitgeber des Versicherten seinen Wohnsitz oder Sitz
-hat. Artikel 85bis Absätze 2 und 3 AHVG98 gilt sinngemäss.99
+hat. Artikel 85bis Absätze 2 und 3 AHVG99 gilt sinngemäss.100
 
 Art. 25
 
 Strafbestimmungen
 
-Die Artikel 87–91 des AHVG100 finden Anwendung auf Personen, die in einer in
+Die Artikel 87–91 des AHVG101 finden Anwendung auf Personen, die in einer in
 diesen Bestimmungen umschriebenen Weise die Vorschriften der Erwerbsersatzordnung verletzen.
 
 Vierter Abschnitt: Die Finanzierung
-Art. 26101
+Art. 26102
 
 Grundsatz
 
 Die auf Grund dieses Gesetzes zu erbringenden Leistungen werden finanziert durch
 
-96
+97
+
+98
+99
+100
+101
+102
+103
+
+14
 
 a.
 
-Zuschläge zu den Beiträgen gemäss AHVG102;
+Zuschläge zu den Beiträgen gemäss AHVG103;
 
 b.
 
@@ -1004,88 +1015,82 @@ Mittel des Ausgleichsfonds der Erwerbsersatzordnung.
 Fassung gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
 910, 1994 V 921, 1999 4523).
-97
 SR 830.1
-98
 SR 831.10
-99
 Fassung gemäss Anhang Ziff. 113 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-100 SR 831.10
-101 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
+SR 831.10
+Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
-102 SR 831.10
-
-14
+SR 831.10
 
 Erwerbsersatzgesetz
 
-Art. 27103
+Art. 27104
 
 834.1
 
 Zuschläge zu den Beiträgen der Alters- und
 Hinterlassenenversicherung
 
-1 Beitragspflichtig sind die in den Artikeln 3 und 12 AHVG104 genannten Versicherten und Arbeitgeber mit Ausnahme der nach Artikel 2 AHVG versicherten Personen.105
+1 Beitragspflichtig sind die in den Artikeln 3 und 12 AHVG105 genannten Versicherten und Arbeitgeber mit Ausnahme der nach Artikel 2 AHVG versicherten Personen.106
 2 Für die Bemessung der Beiträge sind die Bestimmungen des AHVG sinngemäss
 
 anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung von
 Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen
 jedoch 0,5 Prozent nicht übersteigen. Nichterwerbstätige entrichten je nach ihren
-sozialen Verhältnissen einen Beitrag. Der Mindestbeitrag beträgt höchstens 21 Franken im Jahr.106 Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die
+sozialen Verhältnissen einen Beitrag. Der Mindestbeitrag beträgt höchstens 21 Franken107 im Jahr. Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die
 Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in
 gleicher Weise abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das Verhältnis zu wahren zwischen dem vorstehend erwähnten
 Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8 Absatz 1 des
-AHVG. Dessen Artikel 9bis gilt sinngemäss.107
+AHVG. Dessen Artikel 9bis gilt sinngemäss.108
 3 Die Beiträge werden als Zuschläge zu den Beiträgen der Alters- und Hinterlasse-
 
-nenversicherung erhoben. Die Artikel 11 und 14–16 AHVG sind sinngemäss anwendbar mit ihren jeweiligen Abweichungen vom ATSG108.109 110
-Art. 28111
+nenversicherung erhoben. Die Artikel 11 und 14–16 AHVG sind sinngemäss anwendbar mit ihren jeweiligen Abweichungen vom ATSG109.110 111
+Art. 28112
 
 Ausgleichsfonds der Erwerbsersatzordnung
 
-1 Unter
+1 Unter der Bezeichnung «Ausgleichsfonds der Erwerbsersatzordnung» (EO-Aus-
 
-der Bezeichnung «Ausgleichsfonds der Erwerbsersatzordnung» wird ein
-selbstständiger Fonds gebildet, dem alle auf diesem Gesetz beruhenden Einnahmen
-und Leistungen gutgeschrieben oder belastet werden.
-
-2 Über Einnahmen und Ausgaben der Erwerbsersatzordnung ist gesondert Rechnung
-
-zu führen und eine eigene Bilanz zu erstellen.
-3 Der Bestand der flüssigen Mittel und der Anlagen des Ausgleichsfonds darf in der
+gleichsfonds) wird ein Fonds gebildet, dem alle auf diesem Gesetz beruhenden
+Einnahmen und Leistungen gutgeschrieben oder belastet werden.
+2 Der Bestand der flüssigen Mittel und der Anlagen des Ausgleichsfonds darf in der
 
 Regel nicht unter 50 Prozent einer Jahresausgabe sinken.
-103
+3 Die Verwaltung des EO-Ausgleichsfonds richtet sich nach dem Ausgleichsfonds-
+
+gesetz vom 16. Juni 2017113.
 104
 105
 106
-
 107
+
 108
 109
-
 110
 
 111
+112
+113
 
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
 SR 831.10
 Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Betrag gemäss Art. 9 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft vom 1. Jan. 2016 bis zum 31. Dez. 2020
-(AS 2015 3079).
+Betrag gemäss Art. 9 der V 19 vom 21. Sept. 2018 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2019 bis zum 31. Dez. 2020
+(AS 2018 3527).
 Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 SR 830.1
 Fassung des zweiten Satzes gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den
 Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003
 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Eingefügt durch Ziff. VII des BG vom 4. Okt. 1968 betreffend Änderung des BG über
-die Alters- und Hinterlassenenversicherung, in Kraft seit 1. Jan. 1969 (AS 1969 111;
-BBl 1968 I 602).
-Fassung gemäss Anhang Ziff. 2 des BG vom 13. Juni 2008 über die Sanierung der Invalidenversicherung, in Kraft seit 1. Jan. 2011 (AS 2010 3835; BBl 2005 4623).
+die Alters- und Hinterlassenenversicherung (AS 1969 111; BBl 1968 I 602).
+Fassung gemäss Ziff. II 6 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1.
+Jan. 2019 (AS 2017 7563; BBl 2016 311).
+SR 830.2
 
 15
 
@@ -1093,13 +1098,8 @@ Fassung gemäss Anhang Ziff. 2 des BG vom 13. Juni 2008 über die Sanierung der 
 
 Erwerbsersatz
 
-4 Der
-
-Ausgleichsfonds wird durch die gleichen Organe verwaltet wie der Ausgleichsfonds der Alters- und Hinterlassenenversicherung. Artikel 110 AHVG112 ist
-sinngemäss anwendbar.
-
-Fünfter Abschnitt:113 Verhältnis zum europäischen Recht
-Art. 28a114
+Fünfter Abschnitt:114 Verhältnis zum europäischen Recht
+Art. 28a115
 1 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
 Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die
@@ -1107,41 +1107,44 @@ Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlin
 oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie
 auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die
 Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom
-21. Juni 1999115 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+21. Juni 1999116 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+a.
 
-112
-113
-114
+Verordnung (EG) Nr. 883/2004117;
 
+b.
+
+Verordnung (EG) Nr. 987/2009118;
+
+c.
+
+Verordnung (EWG) Nr. 1408/71119;
+
+d.
+
+Verordnung (EWG) Nr. 574/72120.
+
+2 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
+
+Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als
+Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands,
+Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und
+Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des
+vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fas114
 115
-116
 
+116
 117
 
 118
 
 119
 
+120
+
 16
 
-a.
-
-Verordnung (EG) Nr. 883/2004116;
-
-b.
-
-Verordnung (EG) Nr. 987/2009117;
-
-c.
-
-Verordnung (EWG) Nr. 1408/71118;
-
-d.
-
-Verordnung (EWG) Nr. 574/72119.
-
-SR 831.10
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 Fassung gemäss Anhang Ziff. 8 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233;
@@ -1164,13 +1167,7 @@ Erwerbsersatzgesetz
 
 834.1
 
-2 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
-
-Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als
-Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands,
-Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und
-Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des
-vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960120 zur
+sung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960121 zur
 Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 a.
 
@@ -1197,46 +1194,59 @@ Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten 
 Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die
 das Freizügigkeitsabkommen gilt.
 
-Sechster Abschnitt:121 Schluss- und Übergangsbestimmungen
-Art. 29122
+Sechster Abschnitt:122 Schluss- und Übergangsbestimmungen
+Art. 29123
 
 Anwendbare Bestimmungen
 
-Die Bestimmungen des AHVG123 betreffend das Bearbeiten von Personendaten, die
+Die Bestimmungen des AHVG124 betreffend das Bearbeiten von Personendaten, die
 aufschiebende Wirkung, die Kostenübernahme und die Posttaxen sind sinngemäss
 anwendbar.
-
-120
-121
-122
-
-SR 0.632.31
-Ursprünglich fünfter Abschn.
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-123 SR 831.10
-
-17
-
-834.1
-Art. 29a124
-
-Erwerbsersatz
+Art. 29a125
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzel-
 
 fall und auf schriftliches und begründetes Gesuch hin in Abweichung von Artikel 33
-ATSG125 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959126
+ATSG126 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959127
 über den Wehrpflichtersatz betrauten Behörden nach Artikel 24 des genannten
 Gesetzes bekannt gegeben werden.
-2 Im Übrigen ist Artikel 50a des AHVG127 mit seinen Abweichungen vom ATSG
+2 Im Übrigen ist Artikel 50a des AHVG128 mit seinen Abweichungen vom ATSG
 
 sinngemäss anwendbar.
-Art. 30128
-Art. 31129
-Art. 32130
+
+121
+122
+123
+124
+125
+
+126
+127
+128
+
+SR 0.632.31
+Ursprünglich fünfter Abschn.
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+SR 831.10
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2770; BBl 2000 255).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+SR 830.1
+SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
+SR 831.10
+
+17
+
+834.1
+
+Erwerbsersatz
+
+Art. 30129
+Art. 31130
+Art. 32131
 Art. 33
 
 Anpassung der kantonalen Erlasse und der Kassenreglemente
@@ -1249,46 +1259,13 @@ Art. 34
 Inkrafttreten und Vollzug
 
 1 Dieses Gesetz tritt am 1. Januar 1953 in Kraft.
-2 …131
+2 …132
 3 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen
 
 Vorschriften.
 
-124
-
-125
-126
-127
-128
-129
-130
-
-131
-
-18
-
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2770; BBl 2000 255).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-SR 830.1
-SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
-SR 831.10
-Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
-(AS 1969 310; BBl 1968 II 85).
-Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des
-Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit
-Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
-(AS 1969 310; BBl 1968 II 85).
-
-Erwerbsersatzgesetz
-
-834.1
-
-Schlussbestimmung der Änderung vom 20. März 1981132
-Schlussbestimmungen der Änderung vom 3. Oktober 2003133
+Schlussbestimmung der Änderung vom 20. März 1981133
+Schlussbestimmungen der Änderung vom 3. Oktober 2003134
 1. Entschädigung für Dienstleistende
 1 Die neuen Bestimmungen gelten für alle Dienstleistungen, die nach dem Inkraft-
 
@@ -1298,10 +1275,40 @@ treten dieser Änderung geleistet werden.
 ten dieser Änderung und endet sie erst danach, so werden ausschliesslich die neuen
 Entschädigungsansätze angewendet. Massgebend ist die vom Rechnungsführer
 ausgewiesene Abrechnungsperiode.
+129
+130
+131
+
+132
+133
+
+134
+
+18
+
+Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
+(AS 1969 310; BBl 1968 II 85).
+Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des
+Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit
+Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
+(AS 1969 310; BBl 1968 II 85).
+AS 1982 1676; BBl 1976 III 141. Aufgehoben durch Ziff. II 45 des BG vom
+20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+AS 2005 1429; BBl 2002 7522, 2003 1112 2923
+
+Erwerbsersatzgesetz
+
+834.1
+
 2. Mutterschaftsentschädigung
 Die neuen Bestimmungen gelten auch, wenn die Geburt höchstens 98 Tage vor dem
 Inkrafttreten dieser Änderung erfolgt ist. Die Entschädigungen werden jedoch frühestens ab dem Inkrafttreten dieser Änderung ausgerichtet und ausschliesslich für
 die Anspruchsdauer, die nach Artikel 16d zu diesem Zeitpunkt noch nicht abgelaufen ist.
+
 3. Versicherungsverträge
 1 Bestimmungen von Versicherungsverträgen, die Taggelder bei Mutterschaft vorse-
 
@@ -1309,13 +1316,6 @@ hen, fallen beim Inkrafttreten der Regelung über die Mutterschaftsentschädigun
 diesem Gesetz dahin. Über diesen Zeitpunkt hinaus vorausbezahlte Prämien werden
 zurückerstattet.
 2 Der Taggeldanspruch für eine Niederkunft, die vorher erfolgt ist, bleibt vorbehalten.
-
-132
-
-AS 1982 1676; BBl 1976 III 141. Aufgehoben durch Ziff. II 45 des BG vom
-20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit
-1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-133 AS 2005 1429; BBl 2002 7522, 2003 1112 2923
 
 19
 
