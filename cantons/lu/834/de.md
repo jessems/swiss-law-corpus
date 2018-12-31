@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/2220/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/3359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Chemikaliengesetzgebung
 
-vom 28.04.2009 (Stand 01.01.2014)
+vom 28.04.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,11 +31,11 @@ beschliesst:
 
 <sup>2</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz führt eine kantonale Fachstelle für Chemikalien. Diese ist namentlich Ansprechstelle für die Bundesbehörden, nimmt Mitteilungen der Chemikalien-Ansprechpersonen der Betriebe und Bildungsstätten entgegen und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung.
 
-###### § 2 Dienststelle Wirtschaft und Arbeit
+###### § 2 Geschäftsfeld Wirtschaft und Arbeit \*
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit vollzieht die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums vollzieht die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt. \*
 
-<sup>2</sup> Die Dienststelle Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordinieren ihre Arbeit.
+<sup>2</sup> Das Geschäftsfeld Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordinieren ihre Arbeit. \*
 
 ###### § 3 Informationsaustausch
 
@@ -82,12 +82,18 @@ G 2009 125
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 125 |
+| § 2 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-079 |
+| § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
+| § 2 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 28.04.2009 | 01.06.2009 | Erlass | Erstfassung | G 2009 125 |
+| 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-079 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-079 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-079 |
 
 [^1]: SR 813.1
 [^2]: SRL Nr. 20
