@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "546.111"
 title: "Ausführungsbestimmungen zum Feuerwehrgesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/546.111/versions/1188/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.111/versions/1869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13425"
 format: "lexwork"
 ---
@@ -13,28 +13,30 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Feuerwehrgesetz
 
-vom 02.12.2008 (Stand 01.04.2017)
+(AB FeWG)
+
+vom 02.12.2008 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 37 des Feuerwehrgesetzes (FWG) vom 23. Oktober 2008[^1],
+gestützt auf Artikel 37 des Feuerwehrgesetzes (FeWG[^1]) vom 23. Oktober 2008[^2],
 
 beschliesst:
 
 # 1. Vorbeugender Brandschutz
 
-###### Art. 1 Brandschutzvorschriften (Art. 3 FWG)
+###### Art. 1 Brandschutzvorschriften (Art. 3 FeWG)
 
 <sup>1</sup> Die Brandschutzvorschriften der Vereinigung kantonaler Feuerversicherungen (VKF) bestehen aus der Brandschutznorm, den Brandschutzrichtlinien und den Prüfbestimmungen.
 
-<sup>2</sup> Die Brandschutzvorschriften können im Internet[^2] eingesehen oder bei der Fachstelle für vorbeugenden Brandschutz bezogen werden.
+<sup>2</sup> Die Brandschutzvorschriften können im Internet[^3] eingesehen oder bei der Fachstelle für vorbeugenden Brandschutz bezogen werden.
 
 <sup>3</sup> Die Brandschutznorm und die Brandschutzrichtlinien VKF werden zulasten der Feuerwehrkasse abgegeben:
 
 - a. den kantonalen Feuerpolizeiorganen;
 - b. in je einem Exemplar den Einwohnergemeinden.
 
-###### Art. 2 Baulicher Brandschutz a. kantonaler/kommunaler Zuständigkeitsbereich (Art. 5 FWG)
+###### Art. 2 Baulicher Brandschutz a. kantonaler/kommunaler Zuständigkeitsbereich (Art. 5 FeWG)
 
 <sup>1</sup> Bauten mit normalem Brandrisiko und/oder geringer Personengefährdung im Zuständigkeitsbereich der Gemeinde sind:
 
@@ -47,21 +49,21 @@ beschliesst:
 
 ###### Art. 3 b. Kontrollrhythmus und Kontrollgebühr
 
-<sup>1</sup> Der Kanton kontrolliert die Bauten in seinem Zuständigkeitsbereich je nach dem Grad der Gefährdung, in der Regel alle fünf bis zehn Jahre (Art. 6 Abs. 2 FWG).
+<sup>1</sup> Der Kanton kontrolliert die Bauten in seinem Zuständigkeitsbereich je nach dem Grad der Gefährdung, in der Regel alle fünf bis zehn Jahre (Art. 6 Abs. 2 FeWG).
 
-<sup>2</sup> Bei Nachkontrollen werden Gebühren von Fr. 50.– bis Fr. 500.– erhoben; bei einem ausserordentlichen Aufwand kann die Gebühr bis Fr. 1 000.– betragen (Art. 31 Abs. 2 und 3 FWG).
+<sup>2</sup> Bei Nachkontrollen werden Gebühren von Fr. 50.– bis Fr. 500.– erhoben; bei einem ausserordentlichen Aufwand kann die Gebühr bis Fr. 1 000.– betragen (Art. 31 Abs. 2 und 3 FeWG).
 
-###### Art. 4 Kaminfegerdienst a. Kontroll- und Reinigungspflicht (Art. 8 Abs. 1 FWG)
+###### Art. 4 Kaminfegerdienst a. Kontroll- und Reinigungspflicht (Art. 8 Abs. 1 FeWG)
 
 <sup>1</sup> Die Kontrolle der Feuerungsanlage sowie nötigenfalls deren Reinigung hat jährlich zu erfolgen.
 
-###### Art. 5 b. Zulassungsverfahren (Art. 9 Abs. 3 FWG)
+###### Art. 5 b. Zulassungsverfahren (Art. 9 Abs. 3 FeWG)
 
 <sup>1</sup> Gesuche zur selbstständigen Berufsausübung als Kaminfegerin oder Kaminfeger sind an die kantonale Fachstelle zu richten.
 
 <sup>2</sup> Die kantonale Fachstelle veröffentlicht regelmässig im Internet und im Amtsblatt die zugelassenen Kaminfegerinnen und Kaminfeger.
 
-###### Art. 6 c. Pflichten der Kaminfegerin oder des Kaminfegers (Art. 9 Abs. 3 FWG)
+###### Art. 6 c. Pflichten der Kaminfegerin oder des Kaminfegers (Art. 9 Abs. 3 FeWG)
 
 <sup>1</sup> Die Kaminfegerin oder der Kaminfeger hat:
 
@@ -76,37 +78,37 @@ beschliesst:
 
 <sup>1</sup> Das Volkswirtschaftsdepartement:
 
-- a. ordnet im Zuständigkeitsbereich des Kantons die Ersatzvornahme an oder erlässt ein Benutzungsverbot (Art. 12 Abs. 2 FWG);
-- b. ordnet Massnahmen bei gewerblichen und industriellen Betrieben an, wenn es die Gefährdung erfordert (Art. 10 Abs. 2 FWG).
+- a. ordnet im Zuständigkeitsbereich des Kantons die Ersatzvornahme an oder erlässt ein Benutzungsverbot (Art. 12 Abs. 2 FeWG);
+- b. ordnet Massnahmen bei gewerblichen und industriellen Betrieben an, wenn es die Gefährdung erfordert (Art. 10 Abs. 2 FeWG).
 
 ###### Art. 8 b. Fachstelle für vorbeugenden Brandschutz
 
 <sup>1</sup> Die Fachstelle für vorbeugenden Brandschutz hat als ausführendes Organ des Departements im kantonalen Zuständigkeitsbereich insbesondere folgende Aufgaben:
 
-- a. erteilt feuerpolizeiliche Bewilligungen (Art. 4, Art. 5 Abs. 2 FWG);
-- b. erteilt Zulassungsbewilligungen für die selbstständige Kaminfegertätigkeit (Art. 9 Abs. 1 FWG);
-- c. kontrolliert die Bauten nach Art. 6 Abs. 2 FWG und die Betriebe nach Art. 10 Abs. 1 FWG;
-- d. ordnet im Unterlassungsfall Kontrolle und Reinigung der Feuerungsanlagen an (Art. 8 Abs. 3 FWG);
-- e. ordnet die Behebung von Mängeln an (Art. 12 Abs. 1 FWG);
-- f. ordnet Sofortmassnahmen bei unmittelbarer Brand- oder Explosionsgefahr an (Art. 12 Abs. 3 FWG);
+- a. erteilt feuerpolizeiliche Bewilligungen (Art. 4, Art. 5 Abs. 2 FeWG);
+- b. erteilt Zulassungsbewilligungen für die selbstständige Kaminfegertätigkeit (Art. 9 Abs. 1 FeWG);
+- c. kontrolliert die Bauten nach Art. 6 Abs. 2 FeWG und die Betriebe nach Art. 10 Abs. 1 FeWG;
+- d. ordnet im Unterlassungsfall Kontrolle und Reinigung der Feuerungsanlagen an (Art. 8 Abs. 3 FeWG);
+- e. ordnet die Behebung von Mängeln an (Art. 12 Abs. 1 FeWG);
+- f. ordnet Sofortmassnahmen bei unmittelbarer Brand- oder Explosionsgefahr an (Art. 12 Abs. 3 FeWG);
 - g. organisiert die Aus- und Weiterbildung der Brandschutzsachverständigen;
 - h. bewilligt einen abweichenden Kontrollrhythmus für Feuerungsanlagen.
 
 ###### Art. 9 c. Feuerwehrinspektorat
 
-<sup>1</sup> Das Feuerwehrinspektorat ordnet die Massnahmen bei erhöhter Brandgefahr in mehreren Gemeinden an (Art. 13 Abs. 2 FWG).
+<sup>1</sup> Das Feuerwehrinspektorat ordnet die Massnahmen bei erhöhter Brandgefahr in mehreren Gemeinden an (Art. 13 Abs. 2 FeWG).
 
 ###### Art. 10 Organ der Einwohnergemeinde: Einwohnergemeinderat
 
 <sup>1</sup> Der Einwohnergemeinderat:
 
-- a. regelt im kommunalen Zuständigkeitsbereich die Zuständigkeit für die feuerpolizeiliche Beurteilung und Bewilligung (Art. 5 Abs. 1 FWG), die Kontrollen (Art. 6 Abs. 1 FWG), die Anordnung zur Mängelbehebung (Art. 12 Abs. 1 FWG), und von Sofortmassnahmen bei unmittelbarer Brand- oder Explosionsgefahr (Art. 12 Abs. 3 FWG);
-- b. ordnet im Zuständigkeitsbereich der Gemeinde die Ersatzvornahme an oder erlässt ein Benutzungsverbot (Art. 12 Abs. 2 FWG);
-- c. ordnet Massnahmen bei erhöhter Brandgefahr an (Art. 13 Abs. 1 FWG).
+- a. regelt im kommunalen Zuständigkeitsbereich die Zuständigkeit für die feuerpolizeiliche Beurteilung und Bewilligung (Art. 5 Abs. 1 FeWG), die Kontrollen (Art. 6 Abs. 1 FeWG), die Anordnung zur Mängelbehebung (Art. 12 Abs. 1 FeWG), und von Sofortmassnahmen bei unmittelbarer Brand- oder Explosionsgefahr (Art. 12 Abs. 3 FeWG);
+- b. ordnet im Zuständigkeitsbereich der Gemeinde die Ersatzvornahme an oder erlässt ein Benutzungsverbot (Art. 12 Abs. 2 FeWG);
+- c. ordnet Massnahmen bei erhöhter Brandgefahr an (Art. 13 Abs. 1 FeWG).
 
 # 2. Feuerwehr
 
-###### Art. 11 Gemeindefeuerwehr (Art. 15 Bst. a FWG)
+###### Art. 11 Gemeindefeuerwehr (Art. 15 Bst. a FeWG)
 
 <sup>1</sup> Die Gemeindefeuerwehr ist nach den Empfehlungen der Feuerwehrkoordination Schweiz auszubilden und den örtlichen Gegebenheiten entsprechend auszurüsten. Material und Fahrzeuge sind nach Übungen und Ernstfalleinsätzen unverzüglich wieder instand zu stellen.
 
@@ -118,49 +120,49 @@ beschliesst:
 
 <sup>1</sup> Neben den im Feuerwehrgesetz (Art. 16 Abs. 2) genannten Aufgaben ist der Regierungsrat zuständig:
 
-- a. für die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr (Art. 19 Abs. 1 Bst. b FWG);
-- b. zur Beschaffung der zentralen Alarmanlage (Art. 22 Abs. 1 FWG);
-- c. für das Festlegen der von der Feuerwehr zu bezahlenden Beiträge an die Kosten der Alarmierungsanlage (Art. 22 Abs. 2 FWG).
+- a. für die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr (Art. 19 Abs. 1 Bst. b FeWG);
+- b. zur Beschaffung der zentralen Alarmanlage (Art. 22 Abs. 1 FeWG);
+- c. für das Festlegen der von der Feuerwehr zu bezahlenden Beiträge an die Kosten der Alarmierungsanlage (Art. 22 Abs. 2 FeWG).
 
-###### Art. 13 b. Sicherheits- und Justizdepartement
+###### Art. 13 b. Sicherheits- und Sozialdepartement[^4]
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement:
+<sup>1</sup> Das Sicherheits- und Sozialdepartement:
 
 - a. ist Aufsichtsbehörde über die Feuerwehr;
 - b. \* …
-- c. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FWG) und Rückgriff im Zuständigkeitsbereich des Kantons (Art. 33 FWG).
+- c. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FeWG) und Rückgriff im Zuständigkeitsbereich des Kantons (Art. 33 FeWG).
 
-###### Art. 14 c. Feuerwehrinspektorat (Art. 15 Bst. a FWG)
+###### Art. 14 c. Feuerwehrinspektorat (Art. 15 Bst. a FeWG)
 
 <sup>1</sup> Die Aufgaben des Feuerwehrinspektorates werden durch die Nidwaldner Sachversicherung gemäss Verwaltungsvereinbarung wahrgenommen. Die Feuerwehrinspektorin oder der Feuerwehrinspektor: \*
 
 - a. ist die fachlich vorgesetzte Stelle der Gemeindefeuerwehr;
-- b. beantragt die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr und regelt deren Zusammenarbeit mit der Gemeindefeuerwehr (Art. 19 Abs. 1 Bst. b und Abs. 3 FWG);
+- b. beantragt die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr und regelt deren Zusammenarbeit mit der Gemeindefeuerwehr (Art. 19 Abs. 1 Bst. b und Abs. 3 FeWG);
 - c. koordiniert und überwacht die Organisation, die Alarmierung, den Einsatz, die Ausbildung und Ausrüstung der Gemeinde- und Betriebsfeuerwehr sowie der Stützpunkte insbesondere mit Inspektionen, Rapporten, dem Erlass von Weisungen und Richtlinien sowie durch Abnahmen von Fahrzeugen, Gerätschaften, Bauten und technischen Einrichtungen;
-- d. ernennt die kantonalen Feuerwehrinstruktorinnen oder Feuerwehrinstruktoren und stellt ihre Ausbildung sicher (Art. 21 Bst. b FWG);
-- e. organisiert die Kurse für die Kader und Spezialistinnen oder Spezialisten der Feuerwehr in Zusammenarbeit mit den kantonalen Feuerwehrinstruktorinnen und Feuerwehrinstruktoren (Art. 21 Bst. a FWG).
+- d. ernennt die kantonalen Feuerwehrinstruktorinnen oder Feuerwehrinstruktoren und stellt ihre Ausbildung sicher (Art. 21 Bst. b FeWG);
+- e. organisiert die Kurse für die Kader und Spezialistinnen oder Spezialisten der Feuerwehr in Zusammenarbeit mit den kantonalen Feuerwehrinstruktorinnen und Feuerwehrinstruktoren (Art. 21 Bst. a FeWG).
 
 ###### Art. 15 Organ der Einwohnergemeinde: Einwohnergemeinderat
 
 <sup>1</sup> Der Einwohnergemeinderat:
 
-- a. sorgt dafür, dass genügend Hydrantenanlagen und Wasserbezugsorte vorhanden sind (Art. 20 Abs. 1 FWG);
-- b. kann von der Eigentümerin oder vom Eigentümer angemessene Beiträge erheben (Art. 20 Abs. 2 FWG);
-- c. entscheidet, welche Betriebe eine Löschgruppe zu bilden haben (Art. 19 Bst. a FWG);
-- d. bestimmt eine Kommission für Dienstpflichtentscheide (Art. 24 Abs. 3 und Art. 25 Abs. 1 und 2 FWG); dieser haben mindestens die Feuerwehrkommandantin oder der Feuerwehrkommandant und die Stellvertretung anzugehören;
-- e. regelt die Organisation und den Einsatz der Gemeindefeuerwehr im Einzelnen (Art. 18 und 34 FWG);
+- a. sorgt dafür, dass genügend Hydrantenanlagen und Wasserbezugsorte vorhanden sind (Art. 20 Abs. 1 FeWG);
+- b. kann von der Eigentümerin oder vom Eigentümer angemessene Beiträge erheben (Art. 20 Abs. 2 FeWG);
+- c. entscheidet, welche Betriebe eine Löschgruppe zu bilden haben (Art. 19 Bst. a FeWG);
+- d. bestimmt eine Kommission für Dienstpflichtentscheide (Art. 24 Abs. 3 und Art. 25 Abs. 1 und 2 FeWG); dieser haben mindestens die Feuerwehrkommandantin oder der Feuerwehrkommandant und die Stellvertretung anzugehören;
+- e. regelt die Organisation und den Einsatz der Gemeindefeuerwehr im Einzelnen (Art. 18 und 34 FeWG);
 - f. ernennt die Feuerwehrkommandantin oder den Feuerwehrkommandanten und die Vizekommandantin oder den Vizekommandanten sowie die Feuerwehroffizierinnen und Feuerwehroffiziere;
-- g. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FWG) und Rückgriff (Art. 33 FWG).
+- g. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FeWG) und Rückgriff (Art. 33 FeWG).
 
 # 3. Finanzielles
 
-###### Art. 16 Beiträge der privaten Versicherungsgesellschaften (Art. 27 Abs. 3 FWG)
+###### Art. 16 Beiträge der privaten Versicherungsgesellschaften (Art. 27 Abs. 3 FeWG)
 
-<sup>1</sup> Für die Risiken Feuer- und Elementarschäden haben die privaten Versicherungsgesellschaften einen jährlichen Beitrag von 5 Rappen je Fr. 1 000.– Versicherungssumme zu entrichten. Als Grundlage zur Berechnung des jeweiligen Betrags gelten die auf Ende des vorhergehenden Jahres abgeschlossenen Versicherungsverträge.
+<sup>1</sup> Für die Risiken der Feuerschäden haben die Versicherungsgesellschaften einen jährlichen Beitrag von 5 Rappen je Fr. 1 000.– Versicherungssumme zu entrichten. Als Grundlage zur Berechnung des jeweiligen Betrags gelten die auf Ende des vorhergehenden Jahres abgeschlossenen Versicherungsverträge. \*
 
-<sup>2</sup> Die Beiträge sind der Finanzverwaltung zu melden (Art. 27 Abs. 2 FWG).
+<sup>2</sup> Die Beiträge sind der Finanzverwaltung zu melden (Art. 27 Abs. 2 FeWG).
 
-###### Art. 17 Feuerwehrkasse (Art. 27 Abs. 4 FWG) a. Grundsatz
+###### Art. 17 Feuerwehrkasse (Art. 27 Abs. 4 FeWG) a. Grundsatz
 
 <sup>1</sup> Die Feuerwehrkasse wird durch das Feuerwehrinspektorat geführt. Das Zahlungs- und Rechnungswesen erfolgt durch die Finanzverwaltung.
 
@@ -171,19 +173,19 @@ beschliesst:
 
 <sup>3</sup> Auszahlungen dürfen nur nach Massgabe der verfügbaren Mittel erfolgen.
 
-###### Art. 18 b. Entschädigungen bei Kursen und Rapporten (Art. 21 Bst. c FWG)
+###### Art. 18 b. Entschädigungen bei Kursen und Rapporten (Art. 21 Bst. c FeWG)
 
-<sup>1</sup> Die Teilnehmenden eines durch den Kanton organisierten Feuerwehr- oder Brandschutzkontrollkurses erhalten ein Taggeld von Fr. 200.–.
+<sup>1</sup> Die Teilnehmenden eines durch den Kanton organisierten Feuerwehr- oder Brandschutzkontrollkurses erhalten ein Taggeld von Fr. 300.–. \*
 
 <sup>2</sup> Die kantonalen Feuerwehrinstruktorinnen oder Feuerwehrinstruktoren sowie die Stellvertreterin oder der Stellvertreter der kantonalen Feuerwehrinspektorin oder des kantonalen Feuerwehrinspektors erhalten ein Taggeld von Fr. 350.–. \*
 
-<sup>3</sup> Die Rechnungsführerin oder der Rechnungsführer erhält ein Taggeld von Fr. 200.–.
+<sup>3</sup> Das Hilfspersonal eines durch den Kanton organisierten Feuerwehr- oder Brandschutzkontrollkurses erhält ein Taggeld von Fr. 270.–. \*
 
-<sup>4</sup> Ergänzend gilt die Spesenregelung für die kantonale Verwaltung[^3].
+<sup>4</sup> Ergänzend gilt die Spesenregelung für die kantonale Verwaltung[^5].
 
 <sup>5</sup> Der Stellvertreterin oder dem Stellvertreter der kantonalen Feuerwehrinspektorin oder des kantonalen Feuerwehrinspektors wird zudem eine Pauschalentschädigung von Fr. 3 000.– ausbezahlt.
 
-###### Art. 19 c. jährlicher Pauschalbeitrag (Art. 28 FWG)
+###### Art. 19 c. jährlicher Pauschalbeitrag (Art. 28 FeWG)
 
 <sup>1</sup> Der jährliche Gesamtbetrag beträgt Fr. 200 000.–.
 
@@ -191,7 +193,7 @@ beschliesst:
 
 <sup>3</sup> Die Auszahlung der Pauschalbeiträge an die Gemeinden erfolgt jeweils Mitte Jahr.
 
-###### Art. 20 d. ausserordentliche Beiträge (Art. 29 Abs. 5 FWG)
+###### Art. 20 d. ausserordentliche Beiträge (Art. 29 Abs. 5 FeWG)
 
 <sup>1</sup> Es werden folgende ausserordentliche Beiträge ausgerichtet:
 
@@ -211,7 +213,7 @@ Die Höhe des Beitrags richtet sich nach der Bedeutung der Anlage für die Öffe
 
 <sup>3</sup> Bei der Festsetzung von ausserordentlichen Beiträgen werden nur die nach Abzug allfälliger Beiträge Dritter verbleibenden Kosten angerechnet. In den Beitragsgesuchen sind die Beiträge Dritter einzeln anzugeben.
 
-###### Art. 21 e. Verfahren (Art. 29 Abs. 5 FWG)
+###### Art. 21 e. Verfahren (Art. 29 Abs. 5 FeWG)
 
 <sup>1</sup> Gesuche für ausserordentliche Beiträge sind dem Feuerwehrinspektorat einzureichen. Für die einzelnen Gesuchsarten gilt:
 
@@ -221,18 +223,18 @@ Die Höhe des Beitrags richtet sich nach der Bedeutung der Anlage für die Öffe
 
 <sup>2</sup> Die Feuerwehrinspektorin oder der Feuerwehrinspektor prüft die Beitragsgesuche und stellt der zuständigen Behörde Antrag.
 
-###### Art. 22 Bewilligungsinstanzen (Art. 29 Abs. 5 FWG)
+###### Art. 22 Bewilligungsinstanzen (Art. 29 Abs. 5 FeWG)
 
-<sup>1</sup> Das Feuerwehrinspektorat bewilligt Beiträge bis Fr. 10 000.–, das Sicherheits- und Justizdepartement Beiträge bis Fr. 100 000.– bei Bauwerken und Fr. 50 000.– bei Lieferungen und Dienstleistungen.
+<sup>1</sup> Das Feuerwehrinspektorat bewilligt Beiträge bis Fr. 10 000.–, das Sicherheits- und Sozialdepartement Beiträge bis Fr. 100 000.– bei Bauwerken und Fr. 50 000.– bei Lieferungen und Dienstleistungen.
 
 <sup>2</sup> Höhere Beiträge werden durch den Regierungsrat bewilligt.
 
-###### Art. 23 Kostenersatz nach Feuerwehreinsätzen (Art. 30 Abs. 5 FWG) a. Zuständigkeit
+###### Art. 23 Kostenersatz nach Feuerwehreinsätzen (Art. 30 Abs. 5 FeWG) a. Zuständigkeit
 
 <sup>1</sup> Der Kostenersatz wird verfügt:
 
 - a. vom Einwohnergemeinderat bei Einsätzen der Gemeindefeuerwehr;
-- b. vom Sicherheits- und Justizdepartement bei Stützpunkteinsätzen.
+- b. vom Sicherheits- und Sozialdepartement bei Stützpunkteinsätzen.
 
 ###### Art. 24 b. Rechnungsstellung
 
@@ -240,7 +242,7 @@ Die Höhe des Beitrags richtet sich nach der Bedeutung der Anlage für die Öffe
 
 <sup>2</sup> Die Kosten für Stützpunkteinsätze werden vom Feuerwehrinspektorat in Rechnung gestellt.
 
-###### Art. 25 c. Schadenersatz, Entschädigung an Dritte (Art. 23 Abs. 5 FWG)
+###### Art. 25 c. Schadenersatz, Entschädigung an Dritte (Art. 23 Abs. 5 FeWG)
 
 <sup>1</sup> Ansprüche auf Schadenersatz oder auf Entschädigung sind beim Feuerwehrkommando zuhanden des Einwohnergemeinderates geltend zu machen.
 
@@ -250,16 +252,16 @@ Die Höhe des Beitrags richtet sich nach der Bedeutung der Anlage für die Öffe
 
 ###### Art. 26 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^4]
+<sup>1</sup> ...[^6]
 
 ###### Art. 27 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. die Ausführungsbestimmungen über die Feuerwehrorgane des Kantons und die Feuerwehrkasse vom 1. Februar 1983[^5];
-- b. die Technischen Weisungen für die Feuerpolizei vom 30. November 2004[^6];
-- c. die Ausführungsbestimmungen über den Kaminfegerdienst vom 10. Februar 1975[^7];
-- d. der Regierungsratsbeschluss betreffend das Auffüllen und den Verkauf von Kleinballonen vom 10. September 1973[^8].
+- a. die Ausführungsbestimmungen über die Feuerwehrorgane des Kantons und die Feuerwehrkasse vom 1. Februar 1983[^7];
+- b. die Technischen Weisungen für die Feuerpolizei vom 30. November 2004[^8];
+- c. die Ausführungsbestimmungen über den Kaminfegerdienst vom 10. Februar 1975[^9];
+- d. der Regierungsratsbeschluss betreffend das Auffüllen und den Verkauf von Kleinballonen vom 10. September 1973[^10].
 
 ###### Art. 28 Inkrafttreten
 
@@ -269,10 +271,14 @@ Die Höhe des Beitrags richtet sich nach der Bedeutung der Anlage für die Öffe
 
 Ursprüngliche Fundstelle: OGS 2008, 103
 
+Ursprüngliches Inkrafttreten: 1. Januar 2009
+
 geändert durch
 
 - Nachtrag vom 13. November 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 59),
-- Nachtrag vom 14. Februar 2017, in Kraft seit 1. April 2017 (OGS 2017, 11)
+- Nachtrag vom 14. Februar 2017, in Kraft seit 1. April 2017 (OGS 2017, 11),
+- AB zum Vollzug von Art. 23a des Gesetzes über den Wasserbau und die Wassernutzung (Wasserbaugesetz) vom 7. Mai 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 12),
+- Nachtrag vom 18. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 57)
 
 OGS 2008, 103
 
@@ -284,6 +290,9 @@ OGS 2008, 103
 | 13.11.2012 | 01.01.2013 | Art. 18 Abs. 2 | geändert | OGS 2012, 59 |
 | 14.02.2017 | 01.04.2017 | Art. 13 Abs. 1, b. | aufgehoben | OGS 2017, 11 |
 | 14.02.2017 | 01.04.2017 | Art. 14 Abs. 1 | geändert | OGS 2017, 11 |
+| 07.05.2018 | 01.01.2019 | Art. 16 Abs. 1 | geändert | OGS 2018, 12 |
+| 18.12.2018 | 01.01.2019 | Art. 18 Abs. 1 | geändert | OGS 2018, 57 |
+| 18.12.2018 | 01.01.2019 | Art. 18 Abs. 3 | geändert | OGS 2018, 57 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -292,13 +301,18 @@ OGS 2008, 103
 | Erlass | 02.12.2008 | 01.01.2009 | Erstfassung | OGS 2008, 103 |
 | Art. 13 Abs. 1, b. | 14.02.2017 | 01.04.2017 | aufgehoben | OGS 2017, 11 |
 | Art. 14 Abs. 1 | 14.02.2017 | 01.04.2017 | geändert | OGS 2017, 11 |
+| Art. 16 Abs. 1 | 07.05.2018 | 01.01.2019 | geändert | OGS 2018, 12 |
+| Art. 18 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | OGS 2018, 57 |
 | Art. 18 Abs. 2 | 13.11.2012 | 01.01.2013 | geändert | OGS 2012, 59 |
+| Art. 18 Abs. 3 | 18.12.2018 | 01.01.2019 | geändert | OGS 2018, 57 |
 
-[^1]: GDB 546.1
-[^2]: www.vkf.ch
-[^3]: GDB 141.114
-[^4]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen aufgenommen und können unter OGS 2008, 103 konsultiert werden
-[^5]: OGS 1983, 77, OGS 1993, 113, OGS 1995, 32, OGS 2004, 37 und 61
-[^6]: OGS 2004, 78
-[^7]: OGS 1976, 34, OGS 1999, 4
-[^8]: OGS 1974, 75
+[^1]: Die Abkürzung wurde gestützt auf Art. 11c Abs. 1 des Publikationsgesetzes im ganzen Erlass formlos angepasst
+[^2]: GDB 546.1
+[^3]: www.vkf.ch
+[^4]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^5]: GDB 141.114
+[^6]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen aufgenommen und können unter OGS 2008, 103 konsultiert werden
+[^7]: OGS 1983, 77, OGS 1993, 113, OGS 1995, 32, OGS 2004, 37 und 61
+[^8]: OGS 2004, 78
+[^9]: OGS 1976, 34, OGS 1999, 4
+[^10]: OGS 1974, 75
