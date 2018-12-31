@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-16-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-16-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ della formazione professionale di base
 Concluso il 30 ottobre 2014
 Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-(Stato 1° gennaio 2018)
+(Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero
 e
@@ -199,7 +199,8 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
 51923 Addetto al montaggio di avvolgibi- Addetta al montaggio di avvolgibili
 li CFP (campo professionale
@@ -231,8 +232,8 @@ CP (campo professionale
 CP (campo professionale
 dell’involucro edilizio)
 dell’involucro edilizio)
-51422 Addetto alla costruzione di
 Addetta alla costruzione di
+51422 Addetto alla costruzione di
 binari CFP (campo professionale binari CFP (campo professionale
 Costruzione delle vie di traffico)/ Costruzione delle vie di traffico)/
 Addetto alla costruzione di binari Addetta alla costruzione di binari
@@ -250,7 +251,7 @@ dell’involucro edilizio)
 2
 
 Aggiornato dalle mod. in vigore dal 1° gen. 2016 (RU 2016 47), dal 1° gen. 2017
-(RU 2016 3151) e dal 1° gen. 2018 (RU 2017 5201).
+(RU 2016 3151), dal 1° gen. 2018 (RU 2017 5201) e dal 1° gen. 2019 (RU 2019 837).
 Fino al 1° gen. 2016 tutti i titoli sono stati pubblicati nella Raccolta ufficiale delle leggi
 federali (RU) soltanto mediante rimando alla rispettiva ordinanza. Ora tutte le ordinanze
 svizzere determinanti ai fini del riconoscimento reciproco dei diplomi sono pubblicate integralmente nella Raccolta sistematica (RS).
@@ -345,7 +346,8 @@ della costruzione CP
 
 6
 
-Indirizzo professionale
+Indirizzo
+professionale
 
 Riconoscimento reciproco di attestati di capacità
 e certificati di formazione pratica della formazione professionale di base.
@@ -359,7 +361,8 @@ Denominazione femminile CH/FL
 
 0.412.151.4
 
-Indirizzo professionale
+Indirizzo
+professionale
 
 21604 Addetto alla trasformazione
 Addetta alla trasformazione
@@ -542,7 +545,8 @@ commercio al dettaglio CP
 
 8
 
-Indirizzo professionale
+Indirizzo
+professionale
 
 Rami: Supporto
 audio, audiovisivo e musiche
@@ -562,7 +566,8 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
 71109 Assistente del commercio al
 dettaglio CFP/Assistente del
@@ -769,6 +774,14 @@ Assistente di manutenzione per
 automobili CFP/Assistente di
 automobili CFP/Assistente di
 manutenzione per automobili CP manutenzione per automobili CP
+Assistente di manutenzione per
+46318 Assistente di manutenzione per
+automobili CFP/
+automobili CFP/
+Assistente di manutenzione per
+Assistente di manutenzione per
+automobili CP
+automobili CP
 86910 Assistente di studio medico AFC/ Assistente di studio medico AFC/
 Assistente di studio medico AC
 Assistente di studio medico AC
@@ -776,18 +789,15 @@ Assistente di studio medico AC
 Assistente verniciatrice CFP/
 Assistente verniciatore CP
 Assistente verniciatrice CP
-Autista di veicoli leggeri CFP/
 73305 Autista di veicoli leggeri CFP/
+Autista di veicoli leggeri CFP/
 Autista di veicoli leggeri CP
 Autista di veicoli leggeri CP
-Autista di veicoli pesanti AFC/
-73304 Autista di veicoli pesanti AFC/
-Autista di veicoli pesanti AC
-Autista di veicoli pesanti AC
 
 10
 
-Indirizzo professionale
+Indirizzo
+professionale
 
 Rami:
 Ferramenta
@@ -820,8 +830,13 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
+73304 Autista di veicoli pesanti AFC/
+Autista di veicoli pesanti AFC/
+Autista di veicoli pesanti AC
+Autista di veicoli pesanti AC
 16403 Avicoltore AFC (campo professio- Avicoltrice AFC (campo professionale agricoltura)/
 nale agricoltura)/
 Avicoltore AC (campo professio- Avicoltrice AC (campo professionale agricoltura)
@@ -834,12 +849,20 @@ Calzolaia ortopedico AC
 Calzolaio ortopedico AC
 22603 Cantiniere AFC (campo professio- Cantiniera AFC (campo professionale agricoltura)/
 nale agricoltura)/
-Cantiniere AC (campo professio- Cantiniera AC (campo professionanale agricoltura)
-le agricoltura)
-30303 Carpentiere AFC/
+Cantiniere AC (campo professio- Cantiniera AC (campo professionale agricoltura)
+nale agricoltura)
 Carpentiera AFC/
-Carpentiere AC
+30303 Carpentiere AFC/
 Carpentiera AC
+Carpentiere AC
+45307 Carrozziere verniciatore AFC/
+Carrozziera verniciatrice AFC/
+Carrozziere verniciatore AC
+Carrozziera verniciatrice AC
+45306 Carrozziere lattoniere AFC/
+Carrozziera lattoniera AFC/
+Carrozziere lattoniere AC
+Carrozziera lattoniera AC
 45303 Carrozziere lattoniere AFC/
 Carrozziera lattoniera AFC/
 Carrozziere lattoniere AC
@@ -853,8 +876,8 @@ Ceramista AFC/Ceramista AC
 51915 Copritetto AFC (campo professio- Copritetto AFC (campo professionale dell’involucro edilizio)/
 nale dell’involucro edilizio)/
 Copritetto AC (campo professiona- Copritetto AC (campo professionale
-dell’involucro edilizio)
 le dell’involucro edilizio)
+dell’involucro edilizio)
 Costruttrice d’impianti e
 44727 Costruttore d’impianti e
 apparecchi AFC/Costruttrice
@@ -881,19 +904,6 @@ Costruttrice di binari AC
 (campo professionale
 (campo professionale
 Costruzione delle vie di traffico) Costruzione delle vie di traffico)
-51916 Costruttore di facciate AFC (cam- Costruttrice di facciate AFC (campo professionale dell’involucro
-po professionale dell’involucro
-edilizio)/
-edilizio)/
-Costruttore di facciate AC (cam- Costruttrice di facciate AC (campo professionale dell’involucro
-po professionale dell’involucro
-edilizio)
-edilizio)
-Costruttrice di impianti di
-47906 Costruttore di impianti di
-ventilazione AFC/Costruttore di ventilazione AFC/Costruttrice di
-impianti di ventilazione AC
-impianti di ventilazione AC
 
 11
 
@@ -907,8 +917,22 @@ Istruzione professionale
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
+51916 Costruttore di facciate AFC (cam- Costruttrice di facciate AFC (campo professionale dell’involucro
+po professionale dell’involucro
+edilizio)/
+edilizio)/
+Costruttore di facciate AC (cam- Costruttrice di facciate AC (campo professionale dell’involucro
+po professionale dell’involucro
+edilizio)
+edilizio)
+Costruttrice di impianti di
+47906 Costruttore di impianti di
+ventilazione AFC/Costruttore di ventilazione AFC/Costruttrice di
+impianti di ventilazione AC
+impianti di ventilazione AC
 51917 Costruttore di ponteggi AFC
 Costruttrice di ponteggi AFC
 (campo professionale
@@ -960,10 +984,10 @@ Cucitore d’interni CP
 Cucitrice d’interni CP
 79007 Cuoco AFC/Cuoco AC
 Cuoca AFC/Cuoca AC
-79004 Cuoco per la dieta AFC/
 Cuoca per la dieta AFC/
-Cuoco per la dieta AC
+79004 Cuoco per la dieta AFC/
 Cuoca per la dieta AC
+Cuoco per la dieta AC
 18109 Custode di cavalli CFP/
 Custode di cavalli CFP/
 Custode di cavalli CP
@@ -972,27 +996,6 @@ Custode di cavalli CP
 Custode di cavalli CFP/
 Custode di cavalli CP
 Custode di cavalli CP
-90503 Decoratore 3D AFC/
-Decoratrice 3D AFC/
-Decoratore 3D AC
-Decoratore 3D AC
-28502 Decoratore tessile AFC/
-Decoratrice tessile AFC/
-Decoratore tessile AC
-Decoratrice tessile AC
-64008 Disegnatore AFC/
-Disegnatrice AFC/
-Indirizzo
-Disegnatore AC
-Disegnatrice AC
-architettura
-64009 Disegnatore AFC/
-Disegnatrice AFC/
-Indirizzo
-Disegnatore AC
-Disegnatrice AC
-ingegneria
-civile
 
 12
 
@@ -1008,7 +1011,23 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+90503 Decoratore 3D AFC/
+Decoratore 3D AC
+28502 Decoratore tessile AFC/
+Decoratore tessile AC
+64008 Disegnatore AFC/
+Disegnatore AC
+64009 Disegnatore AFC/
+Disegnatore AC
+
+Decoratrice 3D AFC/
+Decoratore 3D AC
+Decoratrice tessile AFC/
+Decoratrice tessile AC
+Disegnatrice AFC/
+Disegnatrice AC
+Disegnatrice AFC/
+Disegnatrice AC
 
 64010 Disegnatore AFC/
 Disegnatore AC
@@ -1027,16 +1046,6 @@ Disegnatore AC
 
 Disegnatrice AFC/
 Disegnatrice AC
-
-Indirizzo
-architettura
-d’interni
-Indirizzo
-architettura del
-paesaggio
-Indirizzo
-pianificazione
-del territorio
 
 64404 Disegnatore-metalcostruttore AFC/Disegnatoremetalcostruttore AC
 70604 Droghiere AFC/Droghiere AC
@@ -1074,26 +1083,37 @@ Falegname AFC/Falegname AC
 Mobili/
 arredamenti
 interni
-30515 Falegname AFC/Falegname AC Falegname AFC/Falegname AC
+Falegname AFC/Falegname AC
 Costruzione/
 finestre
-30516 Falegname AFC/Falegname AC Falegname AFC/Falegname AC
+Falegname AFC/Falegname AC
 Falegname
 da carri
-30517 Falegname AFC/Falegname AC Falegname AFC/Falegname AC
+Falegname AFC/Falegname AC
 Costruzione
 di sci
-17204 Fiorista AFC/Fiorista AC
-Fiorista AFC/Fiorista AC
-17205 Fiorista CFP/Fiorista CP
-Fiorista CFP/Fiorista CP
-16003 Frutticoltore AFC (campo profes- Frutticoltrice AFC (campo professionale agricoltura)/
-sionale agricoltura)/
-Frutticoltore AC (campo profes- Frutticoltrice AC (campo professiosionale agricoltura)
-nale agricoltura)
-51204 Fumista AFC/Fumista AC
-Fumista AFC/Fumista AC
-64104 Geomatico AFC/Geomatico AC Geomatica AFC/Geomatica AC
+
+30515 Falegname AFC/Falegname AC
+30516 Falegname AFC/Falegname AC
+30517 Falegname AFC/Falegname AC
+
+Indirizzo
+professionale
+
+Indirizzo
+architettura
+Indirizzo
+ingegneria
+civile
+Indirizzo
+architettura
+d’interni
+Indirizzo
+architettura del
+paesaggio
+Indirizzo
+pianificazione
+del territorio
 
 13
 
@@ -1103,39 +1123,44 @@ Numero Denominazione maschile CH/FL
 della
 professione
 
-52002 Gessatore-costruttore
-a secco AFC/
-Gessatore-costruttore a secco AC
-70507 Gestore dell’informazione e
-della documentazione AFC/
-Gestore dell’informazione
-e della documentazione AC
-80607 Gestore della cura di tessili AFC/
-Gestore della cura di tessili AC
-17000 Giardiniere AFC/Giardiniere AC
-17012 Giardiniere AFC/Giardiniere AC
-17013 Giardiniere AFC/Giardiniere AC
-17014 Giardiniere AFC/Giardiniere AC
-
 Istruzione professionale
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
+17204 Fiorista AFC/Fiorista AC
+Fiorista AFC/Fiorista AC
+17205 Fiorista CFP/Fiorista CP
+Fiorista CFP/Fiorista CP
+16003 Frutticoltore AFC (campo profes- Frutticoltrice AFC (campo professionale agricoltura)/
+sionale agricoltura)/
+Frutticoltore AC (campo profes- Frutticoltrice AC (campo professionale agricoltura)
+sionale agricoltura)
+51204 Fumista AFC/Fumista AC
+Fumista AFC/Fumista AC
+64104 Geomatico AFC/Geomatico AC Geomatica AFC/Geomatica AC
+52002 Gessatore-costruttore
 Gessatrice-costruttrice
 a secco AFC/
-Gessatrice-costruttrice a secco AC
+a secco AFC/
+Gessatore-costruttore a secco AC Gessatrice-costruttrice a secco AC
 Gestrice dell’informazione e
+70507 Gestore dell’informazione e
+della documentazione AFC/
 della documentazione AFC/
 Gestrice dell’informazione
+Gestore dell’informazione
 e della documentazione AC
-Gestrice della cura di tessili AFC/
+e della documentazione AC
+80607 Gestore della cura di tessili AFC/ Gestrice della cura di tessili AFC/
+Gestore della cura di tessili AC
 Gestrice della cura di tessili AC
-Giardiniera AFC/Giardiniera AC
-Giardiniera AFC/Giardiniera AC Paesaggismo
-Giardiniera AFC/Giardiniera AC Vivaismo
-Giardiniera AFC/Giardiniera AC Piante erbacee
+17000 Giardiniere AFC/Giardiniere AC Giardiniera AFC/Giardiniera AC
+17012 Giardiniere AFC/Giardiniere AC Giardiniera AFC/Giardiniera AC Paesaggismo
+17013 Giardiniere AFC/Giardiniere AC Giardiniera AFC/Giardiniera AC Vivaismo
+17014 Giardiniere AFC/Giardiniere AC Giardiniera AFC/Giardiniera AC Piante erbacee
 perenni
 17015 Giardiniere AFC/Giardiniere AC Giardiniera AFC/Giardiniera AC Floricoltura
 17016 Giardiniere CFP/Giardiniere CP Giardiniera CFP/Giardiniera CP
@@ -1179,27 +1204,10 @@ Impermeabilizzatore AC (camImpermeabilizzatrice AC (campo professionale
 po professionale
 dell’involucro edilizio)
 dell’involucro edilizio)
-78403 Impiegato d’albergo AFC/
 Impiegata d’albergo AFC/
-Impiegato d’albergo AC
+78403 Impiegato d’albergo AFC/
 Impiegata d’albergo AC
-79613 Impiegato d’economia
-Impiegata d’economia
-domestica AFC/Impiegato
-domestica AFC/Impiegata
-d’economia domestica AC
-d’economia domestica AC
-79615 Impiegato d’economia domesti- Impiegata d’economia domestica AFC/
-ca AFC/
-Impiegato d’economia domesti- Impiegata d’economia domestica AC
-ca AC
-71200 Impiegato del commercio al
-Impiegata del commercio al
-Consulenza
-dettaglio AFC/Impiegato del
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-commercio al dettaglio AC
+Impiegato d’albergo AC
 
 14
 
@@ -1207,20 +1215,32 @@ Riconoscimento reciproco di attestati di capacità
 e certificati di formazione pratica della formazione professionale di base.
 Acc. con il Liechtenstein
 
-0.412.151.4
-
 Numero Denominazione maschile CH/FL
 della
 professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
-
+79613 Impiegato d’economia
+domestica AFC/Impiegato
+d’economia domestica AC
+79615 Impiegato d’economia domestica AFC/
+Impiegato d’economia domestica AC
+71200 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
 71204 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
 
+Impiegata d’economia
+domestica AFC/Impiegata
+d’economia domestica AC
+Impiegata d’economia domestica AFC/
+Impiegata d’economia domestica AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
@@ -1278,9 +1298,6 @@ commercio al dettaglio AC
 71217 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
-71218 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
 
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
@@ -1291,10 +1308,13 @@ commercio al dettaglio AC
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
 
+0.412.151.4
+
+Indirizzo
+professionale
+
+Consulenza
 Consulenza/
 Rami: Supporto
 audio, audiovisivo e musiche
@@ -1319,33 +1339,9 @@ Consulenza/
 Rami: Economia della carne
 Consulenza/
 Rami: Tessili
-
-71219 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-71220 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-
 Consulenza/
 Rami:
 Calzature
-Consulenza/
-Rami: Pelletteria e articoli da
-viaggio
-Consulenza/
-Rami:
-Profumeria
-Consulenza
-delle merci/
-Rami: Garden
 
 15
 
@@ -1359,12 +1355,33 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
+71218 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+
+71219 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+71220 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
 71221 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
 
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
@@ -1414,6 +1431,15 @@ dettaglio AFC/Impiegata del
 commercio al dettaglio AC
 
 Consulenza/
+Rami: Pelletteria e articoli da
+viaggio
+Consulenza/
+Rami:
+Profumeria
+Consulenza
+delle merci/
+Rami: Garden
+Consulenza/
 Rami:
 Commercio
 specializzato
@@ -1436,9 +1462,6 @@ commercio al dettaglio AC
 71294 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
-71295 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
 
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
@@ -1446,23 +1469,6 @@ commercio al dettaglio AC
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-
-71297 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-71298 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
@@ -1493,13 +1499,6 @@ Consulenza/
 Rami: Flower
 Consulenza/
 Rami: Landi
-Consulenza/
-Rami: Gestione
-pezzi di ricambio
-Consulenza/
-Rami: Chioschi
-Consulenza/
-Rami: Posta
 
 Riconoscimento reciproco di attestati di capacità
 e certificati di formazione pratica della formazione professionale di base.
@@ -1513,8 +1512,23 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
+71295 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+
+71297 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+71298 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
 71300 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
@@ -1528,9 +1542,18 @@ commercio al dettaglio AC
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
 
-Gestione delle
-merci
+Consulenza/
+Rami: Gestione
+pezzi di ricambio
+Consulenza/
+Rami: Chioschi
 
 71305 Impiegato del commercio al
 dettaglio AFC/Impiegato del
@@ -1586,26 +1609,10 @@ Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
 
-71316 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-71317 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-71318 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-
+Consulenza/
+Rami: Posta
+Gestione delle
+merci
 Gestioni delle
 merci/Rami:
 Supporto
@@ -1633,17 +1640,6 @@ Gestione delle
 merci/Rami:
 Economia della
 carne
-Gestione delle
-merci/Rami:
-Tessili
-Gestione delle
-merci/Rami:
-Calzature
-Gestione delle
-merci/Rami:
-Pelletteria e
-articoli da
-viaggio
 
 17
 
@@ -1657,7 +1653,28 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
+
+71316 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+71317 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+71318 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
 
 71319 Impiegato del commercio al
 dettaglio AFC/Impiegato del
@@ -1728,31 +1745,22 @@ commercio al dettaglio AC
 71329 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
-71392 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
 
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
 
-71393 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-71394 Impiegato del commercio al
-dettaglio AFC/Impiegato del
-commercio al dettaglio AC
-
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-Impiegata del commercio al
-dettaglio AFC/Impiegata del
-commercio al dettaglio AC
-
+Gestione delle
+merci/Rami:
+Tessili
+Gestione delle
+merci/Rami:
+Calzature
+Gestione delle
+merci/Rami:
+Pelletteria e
+articoli da
+viaggio
 Gestione delle
 merci/Rami:
 Profumeria
@@ -1789,16 +1797,6 @@ di pavimenti
 Gestione delle
 merci/Rami:
 Do-it-yourself
-Gestione delle
-merci/Rami:
-Strumenti
-musicali
-Gestione delle
-merci/Rami:
-Flower
-Gestione delle
-merci/Rami:
-Landi
 
 18
 
@@ -1814,12 +1812,33 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
 
+71392 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+
+71393 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
+71394 Impiegato del commercio al
+dettaglio AFC/Impiegato del
+commercio al dettaglio AC
 71395 Impiegato del commercio al
 dettaglio AFC/Impiegato del
 commercio al dettaglio AC
 
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
+Impiegata del commercio al
+dettaglio AFC/Impiegata del
+commercio al dettaglio AC
 Impiegata del commercio al
 dettaglio AFC/Impiegata del
 commercio al dettaglio AC
@@ -1882,18 +1901,16 @@ Impiegato di commercio AC
 Impiegata di commercio AFC/
 Impiegata di commercio AC
 
-68508 Impiegato di commercio AFC/
-Impiegato di commercio AC
-
-Impiegata di commercio AFC/
-Impiegata di commercio AC
-
-68509 Impiegato di commercio AFC/
-Impiegato di commercio AC
-
-Impiegata di commercio AFC/
-Impiegata di commercio AC
-
+Gestione delle
+merci/Rami:
+Strumenti
+musicali
+Gestione delle
+merci/Rami:
+Flower
+Gestione delle
+merci/Rami:
+Landi
 Gestione delle
 merci/Rami:
 Gestione pezzi
@@ -1928,15 +1945,6 @@ Commercio
 Formazione di
 base/Rami:
 AlberghieroGastronomicoTuristico
-Formazione di
-base/Rami:
-Costruire e
-abitare
-Formazione di
-base/Rami:
-Logistica e
-spedizione
-internazionale
 
 19
 
@@ -1950,7 +1958,20 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
+
+68508 Impiegato di commercio AFC/
+Impiegato di commercio AC
+
+Impiegata di commercio AFC/
+Impiegata di commercio AC
+
+68509 Impiegato di commercio AFC/
+Impiegato di commercio AC
+
+Impiegata di commercio AFC/
+Impiegata di commercio AC
 
 68510 Impiegato di commercio AFC/
 Impiegato di commercio AC
@@ -2012,18 +2033,15 @@ Impiegato di commercio AC
 Impiegata di commercio AFC/
 Impiegata di commercio AC
 
-68520 Impiegato di commercio AFC/
-Impiegato di commercio AC
-
-Impiegata di commercio AFC/
-Impiegata di commercio AC
-
-68521 Impiegato di commercio AFC/
-Impiegato di commercio AC
-
-Impiegata di commercio AFC/
-Impiegata di commercio AC
-
+Formazione di
+base/Rami:
+Costruire e
+abitare
+Formazione di
+base/Rami:
+Logistica e
+spedizione
+internazionale
 Formazione di
 base/Rami:
 Telecomunicazioni
@@ -2063,12 +2081,6 @@ Formazione di
 base/Rami:
 Ospedali/cliniche/istitu
 ti di cura
-Formazione di
-base/Rami:
-Trasporto
-Formazione di
-base/Rami:
-Fiduciario/immobiliare
 
 20
 
@@ -2084,7 +2096,20 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
+
+68520 Impiegato di commercio AFC/
+Impiegato di commercio AC
+
+Impiegata di commercio AFC/
+Impiegata di commercio AC
+
+68521 Impiegato di commercio AFC/
+Impiegato di commercio AC
+
+Impiegata di commercio AFC/
+Impiegata di commercio AC
 
 68600 Impiegato di commercio AFC/
 Impiegato di commercio AC
@@ -2150,12 +2175,12 @@ Impiegato di commercio AC
 Impiegata di commercio AFC/
 Impiegata di commercio AC
 
-68611 Impiegato di commercio AFC/
-Impiegato di commercio AC
-
-Impiegata di commercio AFC/
-Impiegata di commercio AC
-
+Formazione di
+base/Rami:
+Trasporto
+Formazione di
+base/Rami:
+Fiduciario/immobiliare
 Formazione
 estesa
 Formazione
@@ -2192,12 +2217,6 @@ internazionale
 Formazione
 estesa/Rami:
 Telecomunicazioni
-Formazione
-estesa/Rami:
-Industria
-meccanica,
-elettrotecnica e
-metallurgica
 
 21
 
@@ -2211,7 +2230,14 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
+Indirizzo
+professionale
+
+68611 Impiegato di commercio AFC/
+Impiegato di commercio AC
+
+Impiegata di commercio AFC/
+Impiegata di commercio AC
 
 68612 Impiegato di commercio AFC/
 Impiegato di commercio AC
@@ -2276,6 +2302,12 @@ Impiegata di commercio AC
 Formazione
 estesa/Rami:
 Industria
+meccanica,
+elettrotecnica e
+metallurgica
+Formazione
+estesa/Rami:
+Industria
 alimentare
 Formazione
 estesa/Rami:
@@ -2312,22 +2344,15 @@ estesa/Rami:
 Fiduciario/
 immobiliare
 
-Impiegata di gastronomia stan79008 Impiegato di gastronomia standardizzata AFC/Impiegata di
-dardizzata AFC/Impiegato di
-gastronomia standardizzata AC
+79008 Impiegato di gastronomia standardizzata AFC/Impiegato di
 gastronomia standardizzata AC
 78704 Impiegato di ristorazione
-Impiegata di ristorazione AFC/
 AFC/AC
+
+Impiegata di gastronomia standardizzata AFC/Impiegata di
+gastronomia standardizzata AC
+Impiegata di ristorazione AFC/
 Impiegata di ristorazione AC
-Impiegata in comunicazione alber79200 Impiegato in comunicazione
-alberghiera/ Impiegato in comuni- ghiera/ Impiegato in comunicazione
-alberghiera AFC/
-cazione alberghiera AFC/
-Impiegata in comunicazione alberImpiegato in comunicazione
-alberghiera/ Impiegato in comuni- ghiera/ Impiegato in comunicazione
-alberghiera AC
-cazione alberghiera AC
 
 22
 
@@ -2341,20 +2366,36 @@ professione
 
 Denominazione femminile CH/FL
 
+0.412.151.4
+
+Indirizzo
+professionale
+
+79200 Impiegato in comunicazione
+Impiegata in comunicazione alberalberghiera/ Impiegato in comuni- ghiera/ Impiegato in comunicazione
+cazione alberghiera AFC/
+alberghiera AFC/
+Impiegato in comunicazione
+Impiegata in comunicazione alberalberghiera/ Impiegato in comuni- ghiera/ Impiegato in comunicazione
+cazione alberghiera AC
+alberghiera AC
 95506 Impiegato in logistica AFC/
 Impiegata in logistica AFC/
 Impiegato in logistica AC
 Impiegata in logistica AC
+Impiegata in logistica AFC/
+Distribuzione
 95507 Impiegato in logistica AFC/
-Impiegata in logistica AFC/
-Impiegato in logistica AC
 Impiegata in logistica AC
+Impiegato in logistica AC
 Impiegata in logistica AFC/
+Magazzino
 95508 Impiegato in logistica AFC/
 Impiegata in logistica AC
 Impiegato in logistica AC
 95509 Impiegato in logistica AFC/
 Impiegata in logistica AFC/
+Trasporto
 Impiegato in logistica AC
 Impiegata in logistica AC
 Impiegata in logistica AFC/
@@ -2362,42 +2403,22 @@ Impiegata in logistica AFC/
 Impiegata in logistica AC
 Impiegato in logistica AC
 47110 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-47112 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-47113 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-
-47114 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-
-47115 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-
-88600 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-88601 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-88602 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-88603 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
-
-0.412.151.4
-
-Indirizzo professionale
-
-Distribuzione
-Magazzino
-Trasporto
-
-Indirizzo
+47112 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Indirizzo
 generale
-Opzione di
+47113 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Opzione di
 approfondimento «sviluppo applicazione»
-Opzione di
+47114 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Opzione di
 approfondimento «supporto»
-Opzione di
+47115 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Opzione di
 approfondimento «tecnica
 dei sistemi»
-Sviluppo di
+88600 Informatico AFC/Informatico AC Informatica AFC/Informatica AC
+88601 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Sviluppo di
 applicazioni
-Informatica
+88602 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Informatica
 aziendale
-Tecnica dei
+88603 Informatico AFC/Informatico AC Informatica AFC/Informatica AC Tecnica dei
 sistemi
-
 Installatrice di impianti
 47704 Installatore di impianti
 sanitari AFC/Installatrice
@@ -2410,15 +2431,6 @@ Installatore di riscaldamenti AC Installatrice di riscaldamenti AC
 Installatrice elettricista AFC
 Installatore elettricista AC
 Installatrice elettricista AC
-Installatrice elettricista AFC/
-47413 Installatore elettricista AFC/
-Installatrice elettricista AC
-Installatore elettricista AC
-65324 Laboratorista AFC/
-Laboratorista AFC/
-Biologia
-Laboratorista AC
-Laboratorista AC
 
 23
 
@@ -2432,8 +2444,12 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
-
+47413 Installatore elettricista AFC/
+Installatore elettricista AC
+47117 Interactive Media Designer AFC/
+Interactive Media Designer AC
+65324 Laboratorista AFC/
+Laboratorista AC
 65325 Laboratorista AFC/
 Laboratorista AC
 65326 Laboratorista AFC/
@@ -2459,6 +2475,12 @@ Macellaio-salumiere CP
 43907 Meccanico d’apparecchi
 a motore AFC/Meccanico
 d’apparecchi a motore AC
+46321 Meccatronico d’automobili AFC/
+Meccatronico d’automobili AC
+46322 Meccatronico d’automobili AFC/
+Meccatronico d’automobili AC
+46323 Meccatronico d’automobili AFC/
+Meccatronico d’automobili AC
 46105 Meccanico di biciclette AFC/
 Meccanico di biciclette AC
 43905 Meccanico di macchine
@@ -2467,21 +2489,13 @@ di macchine agricole AC
 43906 Meccanico di macchine
 edili AFC/Meccanico
 di macchine edili AC
-46314 Meccanico di manutenzione per
-automobili AFC/Meccanico di
-manutenzione per automobili AC
-46315 Meccanico di manutenzione per
-automobili AFC/Meccanico di
-manutenzione per automobili AC
-46316 Meccanico di manutenzione per
-automobili AFC/Meccanico di
-manutenzione per automobili AC
-46106 Meccanico di motoleggere e
-biciclette AFC/Meccanico di
-motoleggere e biciclette AC
-46204 Meccanico di motoveicoli AFC/
-Meccanico di motoveicoli AC
 
+Installatrice elettricista AFC/
+Installatrice elettricista AC
+Interactive Media Designer AFC/
+Interactive Media Designer AC
+Laboratorista AFC/
+Laboratorista AC
 Laboratorista AFC/
 Laboratorista AC
 Laboratorista AFC/
@@ -2507,6 +2521,12 @@ Macellaia-salumiera CP
 Meccanica d’apparecchi
 a motore AFC/Meccanica
 d’apparecchi a motore AC
+Meccatronica d’automobili AFC/
+Meccatronica d’automobili AC
+Meccatronica d’automobili AFC/
+Meccatronica d’automobili AC
+Meccatronica d’automobili AFC/
+Meccatronica d’automobili AC
 Meccanica di biciclette AFC/
 Meccanica di biciclette AC
 Meccanica di macchine
@@ -2515,25 +2535,14 @@ di macchine agricole AC
 Meccanica di macchine
 edili AFC/Meccanica
 di macchine edili AC
-Meccanica di manutenzione per
-automobili AFC/Meccanica di
-manutenzione per automobili AC
-Meccanica di manutenzione per
-automobili AFC/Meccanica di
-manutenzione per automobili AC
-Meccanica di manutenzione per
-automobili AFC/Meccanica di
-manutenzione per automobili AC
-Meccanica di motoleggere e
-biciclette AFC/Meccanica di
-motoleggere e biciclette AC
-Meccanica di motoveicoli AFC/
-Meccanica di motoveicoli AC
-
-Chimica
 
 24
 
+Indirizzo
+professionale
+
+Biologia
+Chimica
 Tessili
 Pittura e
 Vernice
@@ -2549,16 +2558,38 @@ Riconoscimento reciproco di attestati di capacità
 e certificati di formazione pratica della formazione professionale di base.
 Acc. con il Liechtenstein
 
-0.412.151.4
-
 Numero Denominazione maschile CH/FL
 della
 professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
-
+46314 Meccanico di manutenzione per
+automobili AFC/Meccanico di
+manutenzione per automobili AC
+46324 Meccanico di manutenzione per
+automobili AFC/
+Meccanico di manutenzione per
+automobili AC
+46325 Meccanico di manutenzione per
+automobili AFC/
+Meccanico di manutenzione per
+automobili AC
+46326 Meccanico di manutenzione per
+automobili AFC/
+Meccanico di manutenzione per
+automobili AC
+46315 Meccanico di manutenzione per
+automobili AFC/Meccanico di
+manutenzione per automobili AC
+46316 Meccanico di manutenzione per
+automobili AFC/Meccanico di
+manutenzione per automobili AC
+46106 Meccanico di motoleggere e
+biciclette AFC/Meccanico di
+motoleggere e biciclette AC
+46204 Meccanico di motoveicoli AFC/
+Meccanico di motoveicoli AC
 45716 Meccanico di produzione AFC/
 Meccanico di produzione AC
 46311 Meccatronico d’automobili AFC/
@@ -2579,6 +2610,87 @@ Metalcostruttore AC
 Metalcostruttore AC
 44507 Metalcostruttore AFC/
 Metalcostruttore AC
+
+Meccanica di manutenzione per
+automobili AFC/Meccanica di
+manutenzione per automobili AC
+Meccanica di manutenzione per
+automobili AFC/
+Meccanica di manutenzione per
+automobili AC
+Meccanica di manutenzione per
+automobili AFC/
+Meccanica di manutenzione per
+automobili AC
+Meccanica di manutenzione per
+automobili AFC/
+Meccanica di manutenzione per
+automobili AC
+Meccanica di manutenzione per
+automobili AFC/Meccanica di
+manutenzione per automobili AC
+Meccanica di manutenzione per
+automobili AFC/Meccanica di
+manutenzione per automobili AC
+Meccanica di motoleggere e
+biciclette AFC/Meccanica di
+motoleggere e biciclette AC
+Meccanica di motoveicoli AFC/
+Meccanica di motoveicoli AC
+Meccanica di produzione AFC/
+Meccanica di produzione AC
+Meccatronica d’automobili AFC/
+Meccatronica d’automobili AC
+Meccatronica d’automobili AFC/
+Meccatronica d’automobili AC
+Meccatronica d’automobili AFC/
+Meccatronica d’automobili AC
+Meccatronica degli impianti
+di trasporto a fune AFC/
+Meccatronica degli impianti
+di trasporto a fune AC
+Mediamatica AFC/
+Mediamatica AC
+Metalcostruttrice AFC/
+Metalcostruttrice AC
+Metalcostruttrice AFC/
+Metalcostruttrice AC
+Metalcostruttrice AFC/
+Metalcostruttrice AC
+
+0.412.151.4
+
+Indirizzo
+professionale
+
+Veicoli leggeri
+
+Veicoli utilitari
+
+Veicoli leggeri
+Veicoli utilitari
+
+Veicoli leggeri
+Veicoli utilitari
+
+Metalcostruzione
+Lavori di
+fucinatura
+Costruzioni
+in acciaio
+
+25
+
+0.412.151.4
+
+Istruzione professionale
+
+Numero Denominazione maschile CH/FL
+della
+professione
+
+Denominazione femminile CH/FL
+
 51918 Montatore di avvolgibili AFC
 (campo professionale
 dell’involucro edilizio)/
@@ -2589,6 +2701,8 @@ dell’involucro edilizio)
 Montatore in automazione AC
 51006 Muratore AFC/Muratore AC
 54103 Odontotecnico AFC/
+Odontotecnico AC
+54104 Odontotecnico AFC/
 Odontotecnico AC
 51005 Operatore al taglio edile AFC/
 Operatore al taglio edile AC
@@ -2604,32 +2718,22 @@ Operatore di edifici e
 infrastrutture AC
 95004 Operatore di edifici e infrastrutture AFC/Operatore di edifici e
 infrastrutture AC
+44702 Operatore di linee di produzione AFC/
+Operatore di linee di produzione AC
+44726 Operatore di linee di produzione AFC/Operatore di linee
+di produzione AC
+66500 Operatore di palcoscenico AFC/
+Operatore di palcoscenico AC
+47416 Operatore in automazione AFC/
+Operatore in automazione AC
+88605 Operatore informatico AFC/
+Operatore informatico AC
+85701 Operatore per la promozione
+dell’attività fisica e della
+salute AFC/Operatore per la
+promozione dell’attività fisica
+e della salute AC
 
-Meccanica di produzione AFC/
-Meccanica di produzione AC
-Meccatronica d’automobili AFC/
-Meccatronica d’automobili AC
-Meccatronica d’automobili AFC/ Veicoli leggeri
-Meccatronica d’automobili AC
-Meccatronica d’automobili AFC/ Veicoli utilitari
-Meccatronica d’automobili AC
-Meccatronica degli impianti
-di trasporto a fune AFC/
-Meccatronica degli impianti
-di trasporto a fune AC
-Mediamatica AFC/
-Mediamatica AC
-Metalcostruttrice AFC/
-MetalcostruMetalcostruttrice AC
-zione
-Metalcostruttrice AFC/
-Lavori di
-Metalcostruttrice AC
-fucinatura
-Metalcostruttrice AFC/
-Costruzioni
-Metalcostruttrice AC
-in acciaio
 Montatrice di avvolgibili AFC
 (campo professionale dell’involucro
 edilizio)/
@@ -2639,6 +2743,8 @@ edilizio)
 Montatrice in automazione AFC/
 Montatrice in automazione AC
 Muratrice AFC/Muratrice AC
+Odontotecnica AFC/
+Odontotecnica AC
 Odontotecnica AFC/
 Odontotecnica AC
 Operatrice al taglio edile AFC/
@@ -2655,12 +2761,30 @@ Operatrice di edifici e
 infrastrutture AC
 Operatrice di edifici e infrastrutture AFC/Operatrice di edifici e
 infrastrutture AC
+Operatrice di linee di produzione AFC/
+Operatrice di linee di produzione AC
+Operatrice di linee di produzione AFC/Operatrice di linee
+di produzione AC
+Operatrice di palcoscenico AFC/
+Operatrice di palcoscenico AC
+Operatrice in automazione AFC/
+Operatrice in automazione AC
+Operatrice informatica AFC/
+Operatrice informatica AC
+Operatrice per la promozione
+dell’attività fisica e della
+salute AFC/Operatrice per la
+promozione dell’attività fisica
+e della salute AC
 
-25
+26
 
-0.412.151.4
+Indirizzo
+professionale
 
-Istruzione professionale
+Riconoscimento reciproco di attestati di capacità
+e certificati di formazione pratica della formazione professionale di base.
+Acc. con il Liechtenstein
 
 Numero Denominazione maschile CH/FL
 della
@@ -2668,19 +2792,6 @@ professione
 
 Denominazione femminile CH/FL
 
-44702 Operatore di linee di produzione AFC/
-Operatore di linee di produzione AC
-44726 Operatore di linee di produzione AFC/Operatore di linee
-di produzione AC
-66500 Operatore di palcoscenico AFC/
-Operatore di palcoscenico AC
-47416 Operatore in automazione AFC/
-Operatore in automazione AC
-85701 Operatore per la promozione
-dell’attività fisica e della
-salute AFC/Operatore per la
-promozione dell’attività fisica
-e della salute AC
 80102 Operatore per la pulizia
 ordinaria e manutentiva AFC/
 Operatore per la pulizia
@@ -2694,19 +2805,6 @@ Operatore postpress AC
 35312 Operatore postpress AFC/
 Operatore postpress AC
 
-Operatrice di linee di produzione AFC/
-Operatrice di linee di produzione AC
-Operatrice di linee di produzione AFC/Operatrice di linee
-di produzione AC
-Operatrice di palcoscenico AFC/
-Operatrice di palcoscenico AC
-Operatrice in automazione AFC/
-Operatrice in automazione AC
-Operatrice per la promozione
-dell’attività fisica e della
-salute AFC/Operatrice per la
-promozione dell’attività fisica
-e della salute AC
 Operatrice per la pulizia
 ordinaria e manutentiva AFC/
 Operatrice per la pulizia
@@ -2738,7 +2836,10 @@ Operatore postpress AC
 Operatrice postpress AFC/
 Operatrice postpress AC
 
-Indirizzo professionale
+0.412.151.4
+
+Indirizzo
+professionale
 
 Legatura
 industriale
@@ -2755,6 +2856,10 @@ di prodotti
 stampati
 (Durata 3 anni)
 
+Operatrice pubblicitaria AFC/
+53106 Operatore pubblicitario AFC/
+Operatrice pubblicitaria AC
+Operatore pubblicitario AC
 53108 Operatore pubblicitario AFC
 Operatrice pubblicitaria AFC
 Operatore pubblicitario AC
@@ -2765,92 +2870,22 @@ Operatore socioassistenziale AC Operatrice socioassistenziale AC
 Operatore socioassistenziale AC Operatrice socioassistenziale AC handicappati
 94305 Operatore socioassistenziale AFC/ Operatrice socioassistenziale AFC/ Assistenza agli
 Operatore socioassistenziale AC Operatrice socioassistenziale AC anziani
-
-26
-
-Riconoscimento reciproco di attestati di capacità
-e certificati di formazione pratica della formazione professionale di base.
-Acc. con il Liechtenstein
-
-Numero Denominazione maschile CH/FL
-della
-professione
-
-Denominazione femminile CH/FL
-
-0.412.151.4
-
-Indirizzo professionale
-
 94306 Operatore socioassistenziale AFC/ Operatrice socioassistenziale AFC/ Assistenza
 Operatore socioassistenziale AC Operatrice socioassistenziale AC all’infanzia
 94307 Operatore socioassistenziale AFC/ Operatrice socioassistenziale AFC/ Formazione
 Operatore socioassistenziale AC Operatrice socioassistenziale AC generica
-Operatrice sociosanitaria AFC/
 86911 Operatore sociosanitario AFC/
-Operatrice sociosanitaria AC
-Operatore sociosanitario AC
-86914 Operatore sociosanitario AFC/
 Operatrice sociosanitaria AFC/
 Operatore sociosanitario AC
 Operatrice sociosanitaria AC
-17011 Orticoltore AFC (campo profes- Orticoltrice AFC (campo professiosionale agricoltura)/
-nale agricoltura)/
+Operatrice sociosanitaria AFC/
+86914 Operatore sociosanitario AFC/
+Operatrice sociosanitaria AC
+Operatore sociosanitario AC
+17011 Orticoltore AFC (campo profes- Orticoltrice AFC (campo professionale agricoltura)/
+sionale agricoltura)/
 Orticoltore AC (campo professio- Orticoltrice AC (campo professionale agricoltura)
 nale agricoltura)
-85504 Ottico AFC/Ottico AC
-Ottica AFC/Ottica AC
-21104 Panettiere-pasticciere-confettiere Panettiera-pasticciera-confettiera
-AFC/Panettiere-pasticciereAFC/Panettiera-pasticcieraconfettiere AC
-confettiera AC
-Panettiera-pasticcieraPanetteria21105 Panettiere-pasticciereconfettiera AFC/Panettierapasticceria
-confettiere AFC/Panettierepasticciere-confettiere AC
-pasticciera-confettiera AC
-Panettiera-pasticcieraPasticceria21106 Panettiere-pasticciereconfettiera AFC/Panettieraconfetteria
-confettiere AFC/Panettierepasticciere-confettiere AC
-pasticciera-confettiera AC
-Panettiera-pasticciera21107 Panettiere-pasticciereconfettiera CFP/Panettieraconfettiere CFP/Panettierepasticciere-confettiere CP
-pasticciera-confettiera CP
-82012 Parrucchiere AFC/
-Parrucchiera AFC/
-Parrucchiere AC
-Parrucchiera AC
-82014 Parrucchiere AFC/
-Parrucchiera AFC/
-Parrucchiere AC
-Parrucchiera AC
-82013 Parrucchiere CFP/
-Parrucchiera CFP/
-Parrucchiere CP
-Parrucchiera CP
-64505 Pianificatore elettricista AFC/
-Pianificatrice elettricista AFC/
-Pianificatore elettricista AC
-Pianificatrice elettricista AFC
-64504 Pianificatore elettricista AFC/
-Pianificatrice elettricista AFC/
-Pianificatore elettricista AC
-Pianificatrice elettricista AC
-51103 Piastrellista AFC/Piastrellista AC Piastrellista AFC/Piastrellista AC
-53002 Pittore AFC/
-Pittrice AFC/
-Pittore AC
-Pittrice AC
-82116 Podologo AFC/Podologo AC
-Podologa AFC/Podologo AC
-82117 Podologo AFC/Podologo AC
-Podologa AFC/Podologo AC
-51908 Policostruttore AFC/
-Policostruttrice AFC/
-ImpermeabilizPolicostruttore AC
-Policostruttrice AC
-zazione
-51909 Policostruttore AFC/
-Policostruttrice AFC/
-Copertura di
-Policostruttore AC
-Policostruttrice AC
-tetti
 
 27
 
@@ -2864,8 +2899,37 @@ professione
 
 Denominazione femminile CH/FL
 
-Indirizzo professionale
-
+85504 Ottico AFC/Ottico AC
+21104 Panettiere-pasticciere-confettiere
+AFC/
+Panettiere-pasticciere-confettiere
+AC
+21105 Panettiere-pasticciereconfettiere AFC/
+Panettiere-pasticciere-confettiere
+AC
+21106 Panettiere-pasticciereconfettiere AFC/
+Panettiere-pasticciere-confettiere
+AC
+82012 Parrucchiere AFC/
+Parrucchiere AC
+82014 Parrucchiere AFC/
+Parrucchiere AC
+82013 Parrucchiere CFP/
+Parrucchiere CP
+64505 Pianificatore elettricista AFC/
+Pianificatore elettricista AC
+64504 Pianificatore elettricista AFC/
+Pianificatore elettricista AC
+51103 Piastrellista AFC/Piastrellista AC
+53002 Pittore AFC/
+Pittore AC
+82116 Podologo AFC/Podologo AC
+82117 Podologo AFC/
+Podologo AC
+51908 Policostruttore AFC/
+Policostruttore AC
+51909 Policostruttore AFC/
+Policostruttore AC
 51910 Policostruttore AFC/
 Policostruttore AC
 51911 Policostruttore AFC/
@@ -2873,6 +2937,37 @@ Policostruttore AC
 51912 Policostruttore AFC/
 Policostruttore AC
 
+Ottica AFC/Ottica AC
+Panettiera-pasticciera-confettiera
+AFC/
+Panettiera-pasticciera-confettiera
+AC
+Panettiera-pasticcieraconfettiera AFC/
+Panettiera-pasticciera-confettiera
+AC
+Panettiera-pasticcieraconfettiera AFC/
+Panettiera-pasticciera-confettiera
+AC
+Parrucchiera AFC/
+Parrucchiera AC
+Parrucchiera AFC/
+Parrucchiera AC
+Parrucchiera CFP/
+Parrucchiera CP
+Pianificatrice elettricista AFC/
+Pianificatrice elettricista AFC
+Pianificatrice elettricista AFC/
+Pianificatrice elettricista AC
+Piastrellista AFC/Piastrellista AC
+Pittrice AFC/
+Pittrice AC
+Podologa AFC/Podologo AC
+Podologa AFC/
+Podologo AC
+Policostruttrice AFC/
+Policostruttrice AC
+Policostruttrice AFC/
+Policostruttrice AC
 Policostruttrice AFC/
 Policostruttrice AC
 Policostruttrice AFC/
@@ -2888,6 +2983,25 @@ Poligrafa AFC/Poligrafa AC
 
 Poligrafa AFC/Poligrafa AC
 
+34710 Poligrafo AFC/Poligrafo AC
+45705 Polimeccanico AFC/
+Polimeccanico AC
+
+Poligrafa AFC/Poligrafa AC
+Polimeccanica AFC/
+Polimeccanica AC
+
+28
+
+Indirizzo
+professionale
+
+Panetteriapasticceria
+Pasticceriaconfetteria
+
+Impermeabilizzazione
+Copertura di
+tetti
 Costruzione di
 facciate
 Costruzione di
@@ -2900,81 +3014,95 @@ media
 Produzione dei
 media
 
-34710 Poligrafo AFC/Poligrafo AC
-45705 Polimeccanico AFC/
-Polimeccanico AC
-45706 Polimeccanico AFC/
-Polimeccanico AC
-45707 Polimeccanico AFC/
-Polimeccanico AC
-51708 Posatore di pavimenti –
-parquet AFC/Posatore
-di pavimenti – parquet AC
-51706 Posatore di pavimenti – parquet
-AFC/Posatore di pavimenti –
-parquet AC
-51707 Posatore di pavimenti – parquet
-AFC/Posatore di pavimenti –
-parquet AC
-51414 Posatore di pietre CFP (campo
-professionale Costruzione
-delle vie di traffico)/Posatore di
-pietre CP (campo professionale
-Costruzione delle vie di traffico)
-51425 Posatore di pietre CFP (campo
-professionale Costruzione
-delle vie di traffico)/Posatore di
-pietre CP (campo professionale
-Costruzione delle vie di traffico)
-39905 Produttore di elementi prefabbricati AFC/Produttore di
-elementi prefabbricati AC
-18115 Professionista del cavallo AFC/
-Professionista del cavallo AC
-18116 Professionista del cavallo AFC/
-Professionista del cavallo AC
-18117 Professionista del cavallo AFC/
-Professionista del cavallo AC
-18118 Professionista del cavallo AFC/
-Professionista del cavallo AC
+Riconoscimento reciproco di attestati di capacità
+e certificati di formazione pratica della formazione professionale di base.
+Acc. con il Liechtenstein
 
-Poligrafa AFC/Poligrafa AC
+Numero Denominazione maschile CH/FL
+della
+professione
+
+Denominazione femminile CH/FL
+
+45706 Polimeccanico AFC/
 Polimeccanica AFC/
+Polimeccanico AC
 Polimeccanica AC
+45707 Polimeccanico AFC/
 Polimeccanica AFC/
-Polimeccanica AC
-Polimeccanica AFC/
+Polimeccanico AC
 Polimeccanica AC
 Posatrice di pavimenti –
+51708 Posatore di pavimenti –
+parquet AFC/Posatore
 parquet AFC/Posatrice
 di pavimenti – parquet AC
-Posatrice di pavimenti – parquet
+di pavimenti – parquet AC
+51706 Posatore di pavimenti – parquet Posatrice di pavimenti – parquet
 AFC/Posatrice di pavimenti –
+AFC/Posatore di pavimenti –
 parquet AC
-Posatrice di pavimenti – parquet
+parquet AC
+51707 Posatore di pavimenti – parquet Posatrice di pavimenti – parquet
 AFC/Posatrice di pavimenti –
+AFC/Posatore di pavimenti –
 parquet AC
+parquet AC
+51414 Posatore di pietre CFP (campo
 Posatrice di pietre CFP (campo
 professionale Costruzione
-delle vie di traffico)/Posatrice di
-pietre CP (campo professionale
-Costruzione delle vie di traffico)
-Posatrice di pietre CFP (campo
 professionale Costruzione
-delle vie di traffico)/Posatrice di
+delle vie di traffico)/Posatore di delle vie di traffico)/Posatrice di
 pietre CP (campo professionale
-Costruzione delle vie di traffico)
-Produttrice di elementi prefabbricati AFC/Produttrice di
+pietre CP (campo professionale
+Costruzione delle vie di traffico) Costruzione delle vie di traffico)
+Posatrice di pietre CFP (campo
+51425 Posatore di pietre CFP (campo
+professionale Costruzione
+professionale Costruzione
+delle vie di traffico)/Posatore di delle vie di traffico)/Posatrice di
+pietre CP (campo professionale
+pietre CP (campo professionale
+Costruzione delle vie di traffico) Costruzione delle vie di traffico)
+39905 Produttore di elementi prefabProduttrice di elementi prefabbricati AFC/Produttore di
+bricati AFC/Produttrice di
 elementi prefabbricati AC
-Professionista del cavallo AFC/
+elementi prefabbricati AC
+18115 Professionista del cavallo AFC/ Professionista del cavallo AFC/
 Professionista del cavallo AC
-Professionista del cavallo AFC/
 Professionista del cavallo AC
-Professionista del cavallo AFC/
+18116 Professionista del cavallo AFC/ Professionista del cavallo AFC/
 Professionista del cavallo AC
-Professionista del cavallo AFC/
 Professionista del cavallo AC
+18117 Professionista del cavallo AFC/ Professionista del cavallo AFC/
+Professionista del cavallo AC
+Professionista del cavallo AC
+18118 Professionista del cavallo AFC/ Professionista del cavallo AFC/
+Professionista del cavallo AC
+Professionista del cavallo AC
+18119 Professionista del cavallo AFC/ Professionista del cavallo AFC/
+Professionista del cavallo AC
+Professionista del cavallo AC
+18120 Professionista del cavallo AFC/ Professionista del cavallo AFC/
+Professionista del cavallo AC
+Professionista del cavallo AC
+18104 Professionista del cavallo
+Professionista del cavallo AFC/
+AFC/Professionista del cavallo AC Professionista del cavallo AC
+18105 Professionista del cavallo
+Professionista del cavallo AFC/
+AFC/Professionista del cavallo AC Professionista del cavallo AC
+18106 Professionista del cavallo
+Professionista del cavallo AFC/
+AFC/Professionista del cavallo AC Professionista del cavallo AC
+18107 Professionista del cavallo
+Professionista del cavallo AFC/
+AFC/Professionista del cavallo AC Professionista del cavallo AC
 
-28
+0.412.151.4
+
+Indirizzo
+professionale
 
 Profilo G
 Profilo E
@@ -2990,48 +3118,31 @@ Monta classica
 Monta western
 Cavalli
 d’andatura
+Cavalli da
+corsa
+Attacchi
+Cura del
+cavallo
+Monta classica
+Monta western
+Cavalli
+d’andatura
 
-Riconoscimento reciproco di attestati di capacità
-e certificati di formazione pratica della formazione professionale di base.
-Acc. con il Liechtenstein
+29
+
+0.412.151.4
 
 Numero Denominazione maschile CH/FL
 della
 professione
 
+Istruzione professionale
+
 Denominazione femminile CH/FL
 
-0.412.151.4
+Indirizzo
+professionale
 
-Indirizzo professionale
-
-18119 Professionista del cavallo AFC/ Professionista del cavallo AFC/
-Cavalli da
-Professionista del cavallo AC
-Professionista del cavallo AC
-corsa
-18120 Professionista del cavallo AFC/ Professionista del cavallo AFC/
-Attacchi
-Professionista del cavallo AC
-Professionista del cavallo AC
-18104 Professionista del cavallo
-Professionista del cavallo AFC/
-Cura del
-AFC/Professionista del cavallo AC Professionista del cavallo AC
-cavallo
-18105 Professionista del cavallo
-Professionista del cavallo AFC/
-Monta classica
-AFC/Professionista del cavallo AC Professionista del cavallo AC
-18106 Professionista del cavallo
-Professionista del cavallo AFC/
-Monta western
-AFC/Professionista del cavallo AC Professionista del cavallo AC
-18107 Professionista del cavallo
-Professionista del cavallo AFC/
-Cavalli
-AFC/Professionista del cavallo AC Professionista del cavallo AC
-d’andatura
 18108 Professionista del cavallo
 Professionista del cavallo AFC/
 Cavalli da
@@ -3072,8 +3183,8 @@ Riparatore di calzature CP
 Riparatrice di calzature CP
 39204 Scalpellino AFC (Campo profes- Scalpellina AFC (Campo professionale operatore della pietra
 sionale operatore della pietra
-naturale)/Scalpellino AC
 naturale)/Scalpellina AC
+naturale)/Scalpellino AC
 (Campo professionale operatore (Campo professionale operatore
 della pietra naturale)
 della pietra naturale)
@@ -3085,12 +3196,40 @@ pietra naturale)/Scultore su piepietra naturale)/Scultrice su pietra AC (Campo p
 tra AC (Campo professionale
 operatore della pietra naturale)
 operatore della pietra naturale)
+Segantina di produzione per
+30003 Segantino di produzione per
+l’industria del legno AFC/
+l’industria del legno AFC/
+Segantina di produzione per
+Segantino di produzione per
+l’industria del legno AC
+l’industria del legno AC
+51410 Selciatore AFC (campo profesSelciatrice AFC (campo professionale Costruzione delle vie
+sionale Costruzione delle vie
+di traffico)/Selciatore AC
+di traffico)/Selciatrice AC
+(campo professionale
+(campo professionale
+Costruzione delle vie di traffico) Costruzione delle vie di traffico)
+51419 Selciatore AFC (campo profesSelciatrice AFC (campo professionale Costruzione delle vie
+sionale Costruzione delle vie
+di traffico)/Selciatore AC
+di traffico)/Selciatrice AC
+(campo professionale
+(campo professionale
+Costruzione delle vie di traffico) Costruzione delle vie di traffico)
+19102 Selvicoltore AFC/
+Selvicoltrice AFC/
+Selvicoltore AC
+Selvicoltrice AC
 
-29
+30
+
+Riconoscimento reciproco di attestati di capacità
+e certificati di formazione pratica della formazione professionale di base.
+Acc. con il Liechtenstein
 
 0.412.151.4
-
-Istruzione professionale
 
 Numero Denominazione maschile CH/FL
 della
@@ -3098,16 +3237,9 @@ professione
 
 Denominazione femminile CH/FL
 
-51410 Selciatore AFC (campo professionale Costruzione delle vie
-di traffico)/Selciatore AC
-(campo professionale
-Costruzione delle vie di traffico)
-51419 Selciatore AFC (campo professionale Costruzione delle vie
-di traffico)/Selciatore AC
-(campo professionale
-Costruzione delle vie di traffico)
-19102 Selvicoltore AFC/
-Selvicoltore AC
+Indirizzo
+professionale
+
 51408 Sondatore AFC (campo professionale Costruzione delle vie di
 traffico)/Sondatore AC (campo
 professionale Costruzione
@@ -3141,17 +3273,13 @@ Tecnologo di stampa AC
 47420 Telematico AFC/
 Telematico AC
 47415 Telematico AFC/Telematico AC
+53304 Verniciatore industriale AFC/
+Verniciatore industriale AC
+53303 Verniciatore industriale AFC/
+Verniciatore industriale AC
+16103 Viticoltore AFC (campo professionale agricoltura)/
+Viticoltore AC (campo professionale agricoltura)
 
-Selciatrice AFC (campo professionale Costruzione delle vie
-di traffico)/Selciatrice AC
-(campo professionale
-Costruzione delle vie di traffico)
-Selciatrice AFC (campo professionale Costruzione delle vie
-di traffico)/Selciatrice AC
-(campo professionale
-Costruzione delle vie di traffico)
-Selvicoltrice AFC/
-Selvicoltrice AC
 Sondatrice AFC (campo professionale Costruzione delle vie di
 traffico)/Sondatrice AC (campo
 professionale Costruzione
@@ -3165,69 +3293,41 @@ Spazzacamino AC
 Specialista in fotografia AFC/
 Specialista in fotografia AC
 Specialista in fotografia AFC/
+Fotografia
 Specialista in fotografia AC
 Specialista in fotografia AFC/
+Finishing
 Specialista in fotografia AC
 Specialista in fotografia AFC/
+Consulenza e
 Specialista in fotografia AC
+vendita
 Tecnica alimentarista AFC/
 Tecnica alimentarista AC
 Tecnologa del latte AFC/
 Tecnologa del latte AC
 Tecnologa di stampa AFC/
+Serigrafia
 Tecnologa di stampa AC
 Tecnologa di stampa AFC/
+Reprografia
 Tecnologa di stampa AC
 Tecnologa di stampa AFC/
+Stampa a fogli
 Tecnologa di stampa AC
 Tecnologa di stampa AFC/
+Stampa in
 Tecnologa di stampa AC
+rotativa
 Telematica AFC/
 Telematica AC
 Telematica AFC/Telematica AC
-
-30
-
-Indirizzo professionale
-
-Fotografia
-Finishing
-Consulenza e
-vendita
-
-Serigrafia
-Reprografia
-Stampa a fogli
-Stampa in
-rotativa
-
-Riconoscimento reciproco di attestati di capacità
-e certificati di formazione pratica della formazione professionale di base.
-Acc. con il Liechtenstein
-
-Numero Denominazione maschile CH/FL
-della
-professione
-
-Denominazione femminile CH/FL
-
-53304 Verniciatore industriale AFC/
-Verniciatore industriale AC
-53303 Verniciatore industriale AFC/
-Verniciatore industriale AC
-16103 Viticoltore AFC (campo professionale agricoltura)/
-Viticoltore AC (campo professionale agricoltura)
-
 Verniciatrice industriale AFC/
 Verniciatrice industriale AC
 Verniciatrice industriale AFC/
 Verniciatrice industriale AC
 Viticoltrice AFC (campo professionale agricoltura)/
 Viticoltrice AC (campo professionale agricoltura)
-
-0.412.151.4
-
-Indirizzo professionale
 
 31
 
