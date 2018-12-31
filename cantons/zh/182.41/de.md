@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/134057/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/134058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Handicap wahr,
 – schaffen die notwendigen Instrumente zur Verwirklichung der Personalpolitik.
 Die staatskirchenrechtlichen und innerkirchlichen Organe entscheiden und handeln einvernehmlich.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 1
 
@@ -124,7 +124,7 @@ der Regel als Probezeit.
 Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen
 Pflicht wird die Probezeit entsprechend verlängert.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 3
 
@@ -221,7 +221,7 @@ beschäftigt, müssen eine neue Verfügung und ein neues Pflichtenheft
 erstellt werden.
 2 Der Synodalrat regelt das Verfahren bei Auflösung des Arbeitsverhältnisses wegen Invalidität.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 5
 
@@ -319,7 +319,7 @@ Bezug von Kinderzulagen bei der Arbeitgeberin berechtigt sind.
 Fr. 150 pro Kind. Bei Teilzeitangestellten reduziert sich die Höhe der
 Familienzulage anteilmässig.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 7
 
@@ -415,7 +415,7 @@ Untersuchung
 Weiterbildung
 nen, erwünschten und freiwilligen Fort- und Weiterbildung.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 9
 
@@ -434,17 +434,11 @@ die Arbeitgeberin den Arbeitsschluss fest.
 Ferien
 
 § 47. 1 Den voll- und teilzeitbeschäftigten Angestellten steht im
-Kalenderjahr folgender Ferienanspruch zu:
+Kalenderjahr folgender Ferienanspruch zu:5
 bis und mit dem Kalenderjahr, in dem sie
-das 20. Altersjahr vollenden, sowie als Lernende:
+das 59. Altersjahr vollenden:
 5 Wochen
-vom Beginn des Kalenderjahres an, in dem sie
-das 21. Altersjahr vollenden:
-4 Wochen
-vom Beginn des Kalenderjahres an, in dem sie
-das 50. Altersjahr vollenden:
-5 Wochen
-vom Beginn des Kalenderjahres an, in dem sie
+ab dem Kalenderjahr, in dem sie
 das 60. Altersjahr vollenden:
 6 Wochen
 2 Der Synodalrat regelt den Vollzug.
@@ -518,7 +512,7 @@ ab dem zweiten Dienstjahr 6 Monate
 Kirchgemeinden oder kirchlichen Institutionen im Kanton Zürich
 wird bei den Dienstjahren angerechnet.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 11
 
@@ -608,7 +602,7 @@ verhältnisse
 § 65. Soweit diese Anstellungsordnung nichts Abweichendes Rechtsmittel
 regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal nach dem Verwaltungsrechtspflegegesetz2.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 13
 
@@ -657,6 +651,8 @@ OS 69, 76.
 LS 175.2.
 3 SR 220.
 4 SR 832.20.
+5 Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft
+seit 1. Januar 2019.
 2
 
 14
@@ -877,6 +873,6 @@ Minimum (AS 1)
 
 213 877
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 15
