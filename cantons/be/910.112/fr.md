@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/101168/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la préservation des bases naturelles de la vie et des paysages
 (OPBNP)
-du 05.11.1997 (état au 01.01.2017)
+du 05.11.1997 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 41, 44, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB)1),
@@ -718,13 +718,68 @@ employé; les taux d’indemnisation des frais sont définis selon l’article 6
 Les dépenses en machines supportées par les communes et par les personnes mandatées par elles sont indemnisées en fonction des coûts d’intervention, qui doivent être calculés selon le prix d’acquisition, la durée d’utilisation, la mise à contribution annuelle et les frais d’exploitation de la machine
 concernée; les taux recommandés par la Station de recherche Agroscope Reckenholz-Tänikon (ART) sont considérés comme des valeurs indicatives.
 
+5a. Protection de l'apiculture *
+Art. 26c * Objets protégés et mesures de protection
+1
+Les stations de fécondation destinées à l'apiculture peuvent être mises sous
+protection sur demande des organismes responsables.
 1)
 
 RS 916.013
 
 910.112
+2
 
 14
+
+Le Service de l'apiculture peut ordonner les mesures de protection suivantes:
+
+a
+
+Deux zones de protection sont établies autour des stations de fécondation
+A:
+1
+dans la zone centrale, seules les colonies de faux-bourdons de la
+station sont admises;
+2
+dans la seconde zone, seules les colonies de faux-bourdons des lignées de race définies par la station sont admises.
+b
+Autour des stations de fécondation B est établie une zone de protection
+où seules des colonies d'abeilles de même race que celle de la station
+sont admises.
+3
+Le Service de l'apiculture publie ses mesures de protection dans la Feuille officielle cantonale et la Feuille officielle d'avis correspondante.
+Art. 26d *
+
+Procédure
+1. Demandes
+1
+Les demandes visées à l'article 26c, alinéa 1 doivent être soumises au Service de l'apiculture au moyen du formulaire officiel ad hoc.
+2
+
+Le Service de l'apiculture fait appel au Service vétérinaire cantonal pour traiter les demandes et exécuter les mesures décidées.
+Art. 26e * 2. Commission spécialisée
+1
+L'OAN peut nommer une commission spécialisée pour l'examen matériel
+préalable des demandes.
+2
+
+Les organisations d'élevage d'abeilles de race actives dans le canton, les organisations faîtières des sociétés apicoles des deux régions linguistiques ainsi
+que l'organisation regroupant les apiculteurs et apicultrices itinérants proposent
+chacune une personne pour les y représenter.
+3
+
+Le Service de l'apiculture assure le secrétariat de la commission spécialisée.
+
+Art. 26f * 3. Surveillance
+1
+Pour veiller au respect des mesures de protection ordonnées, les collaborateurs et collaboratrices de l'OAN sont en tout temps habilités à accéder aux
+biens-fonds et aux ruchers afin d'y effectuer des contrôles et des prélèvements
+d'échantillons.
+
+15
+
+910.112
 
 6 Subventions à l'exploitation
 Art. 27 *
@@ -774,9 +829,9 @@ L'OAN établit avec l'aide de l'Office de l'information géographique des plans 
 l'échelle 1:5000 et des listes par communes des terrains déclives affectés à
 l'agriculture, des exploitations et pâturages d'estivage donnant droit à subvention ainsi que des pâturages communautaires attenants. *
 
-15
-
 910.112
+
+16
 
 2
 
@@ -821,9 +876,9 @@ L'OAN ou l'autorité supérieure compétente en matière financière statue sur
 les demandes de subvention sur la base de l'avis de dommage déposé par la
 commune dans les trois mois qui suivent la date à laquelle a été causé le dommage ou la date de sa constatation. *
 
-910.112
+17
 
-16
+910.112
 
 8 Accès aux données et voies de droit
 Art. 34 *
@@ -882,9 +937,9 @@ telle manière que les services lançant l'appel ne puissent accéder qu'aux don
 
 Ancien alinéa 3
 
-17
-
 910.112
+
+18
 
 Art. 35
 Voies de droit
@@ -950,9 +1005,9 @@ règlement du 27 décembre 1983 sur l'examen de conducteur de motopompe.
 RSB 155.21
 Abrogée par O du 29. 10. 2008 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB 152.221.191
 
-910.112
+19
 
-18
+910.112
 
 Art. 42
 Entrée en vigueur
@@ -992,9 +1047,9 @@ de planter, l'interdiction de cultiver et de planter selon l'article 23, alinéa
 
 RS 916.205.1
 
-19
-
 910.112
+
+20
 
 T6 Disposition transitoire de la modification du 14.12.2016 *
 Art. T6-1 *
@@ -1031,9 +1086,9 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-910.112
+21
 
-20
+910.112
 
 Tableau des modifications par date de décision
 Décision
@@ -1254,7 +1309,7 @@ abrogé
 06-109
 06-109
 
-21
+910.112
 Décision
 18.10.2006
 18.10.2006
@@ -1301,7 +1356,7 @@ Décision
 12.03.2008
 12.03.2008
 
-910.112
+22
 Entrée en vigueur
 01.01.2007
 01.01.2007
@@ -1489,7 +1544,7 @@ modifié
 08-39
 08-39
 
-910.112
+23
 Décision
 12.03.2008
 12.03.2008
@@ -1536,7 +1591,7 @@ Décision
 30.04.2014
 30.04.2014
 
-22
+910.112
 Entrée en vigueur
 01.06.2008
 01.06.2008
@@ -1724,7 +1779,7 @@ modifié
 14-47
 14-47
 
-23
+910.112
 Décision
 30.04.2014
 30.04.2014
@@ -1771,7 +1826,7 @@ Décision
 14.12.2016
 14.12.2016
 
-910.112
+24
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -1959,7 +2014,7 @@ titre modifié
 17-001
 17-001
 
-910.112
+25
 Décision
 14.12.2016
 14.12.2016
@@ -1999,8 +2054,13 @@ Décision
 14.12.2016
 14.12.2016
 14.12.2016
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
-24
+910.112
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -2040,6 +2100,11 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -2085,6 +2150,11 @@ Titre T4
 Art. T4-1
 Titre T6
 Art. T6-1
+Titre 5a.
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
 
 modifié
 abrogé
@@ -2124,6 +2194,11 @@ abrogé
 abrogé
 introduit
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 17-001
 17-001
@@ -2163,10 +2238,15 @@ introduit
 17-001
 17-001
 17-001
-
-25
+18-079
+18-079
+18-079
+18-079
+18-079
 
 910.112
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -2388,9 +2468,9 @@ abrogé
 17-001
 08-39
 
-910.112
+27
 
-26
+910.112
 
 Elément
 
@@ -2626,9 +2706,9 @@ modifié
 14-47
 17-001
 
-27
-
 910.112
+
+28
 
 Elément
 
@@ -2864,9 +2944,9 @@ modifié
 17-001
 03-84
 
-910.112
+29
 
-28
+910.112
 
 Elément
 
@@ -2902,6 +2982,11 @@ Art. 25 al. 4
 Art. 26 al. 2
 Art. 26a
 Art. 26b
+Titre 5a.
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
 Art. 27
 Art. 27 al. 1
 Art. 28
@@ -2911,11 +2996,6 @@ Art. 29 al. 2
 Art. 29 al. 3
 Art. 29 al. 4
 Art. 29 al. 4
-Art. 30
-Art. 30 al. 1
-Art. 30 al. 1
-Art. 30 al. 4
-Art. 31
 
 18.10.2006
 30.04.2014
@@ -2947,6 +3027,11 @@ Art. 31
 18.10.2006
 18.10.2006
 12.03.2008
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 18.10.2006
 30.04.2014
 18.10.2006
@@ -2955,11 +3040,6 @@ Art. 31
 18.10.2006
 28.06.2000
 28.06.2000
-18.10.2006
-18.10.2006
-26.01.2005
-18.10.2006
-29.06.2011
 18.10.2006
 
 Entrée en vigueur
@@ -2993,6 +3073,11 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.06.2008
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2007
 01.01.2014
 01.01.2007
@@ -3001,11 +3086,6 @@ Entrée en vigueur
 01.01.2007
 01.01.2000
 01.01.2000
-01.01.2007
-01.01.2007
-01.04.2005
-01.01.2007
-01.08.2011
 01.01.2007
 
 Modification
@@ -3042,6 +3122,11 @@ abrogé
 abrogé
 introduit
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -3049,11 +3134,6 @@ titre modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
 modifié
 modifié
 
@@ -3087,6 +3167,11 @@ modifié
 06-109
 06-109
 08-39
+18-079
+18-079
+18-079
+18-079
+18-079
 06-109
 14-47
 06-109
@@ -3096,20 +3181,20 @@ modifié
 00-55
 00-55
 06-109
-06-109
-05-11
-06-109
-11-64
-06-109
-
-29
 
 910.112
+
+30
 
 Elément
 
 Décision
 
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 1
+Art. 30 al. 4
+Art. 31
 Art. 32
 Art. 33 al. 4
 Art. 34
@@ -3150,6 +3235,11 @@ Titre A1
 Art. A1-1
 
 18.10.2006
+26.01.2005
+18.10.2006
+29.06.2011
+18.10.2006
+18.10.2006
 22.10.2003
 29.06.2011
 30.04.2014
@@ -3189,6 +3279,11 @@ Art. A1-1
 12.03.2008
 
 Entrée en vigueur
+01.01.2007
+01.04.2005
+01.01.2007
+01.08.2011
+01.01.2007
 01.01.2007
 01.01.2004
 01.08.2011
@@ -3232,6 +3327,11 @@ Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3271,6 +3371,11 @@ introduit
 introduit
 introduit
 
+06-109
+05-11
+06-109
+11-64
+06-109
 06-109
 03-97
 11-64
