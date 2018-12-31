@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2018 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2019 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/79843/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/79846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Gesetzessammlung des Kantons St.Gallen
 331.538.1
 
 Regierungsbeschluss
-über die Prämienverbilligung 2018 für in der Schweiz
+über die Prämienverbilligung 2019 für in der Schweiz
 obligatorisch versicherte Personen in einem EU-Mitgliedstaat
-vom 5. Dezember 2017 (Stand 1. Januar 2018)
+vom 11. Dezember 2018 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 in Ausführung von Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19951
-als Beschluss: 2
+als Beschluss:2
 
 I. Referenzprämien
 Art. 1
@@ -48,32 +48,31 @@ Höhe
 
 Die regionalen Referenzprämien betragen:
 a) für eine erwachsene Person ab dem 26. Altersjahr:
-1. Region 1: Fr. 4'669.80
-2. Region 2: Fr. 4'343.40
-3. Region 3: Fr. 4'157.40
+1. Region 1: Fr. 4'838.40
+2. Region 2: Fr. 4'461.60
+3. Region 3: Fr. 4'305.60
 b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-1. Region 1: Fr. 4'473.60
+1. Region 1: Fr. 3'685.20
+2. Region 2: Fr. 3'438.00
 1
 
 1
 2
 
 sGS 331.111.
-Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3707 ff.; in Vollzug ab 1. Januar
-2018.
+Im Amtsblatt veröffentlicht am 7. Januar 2019, ABl 2019, 13 ff.; in Vollzug ab 1. Januar 2019.
 
-nGS 2018-010
+nGS 2019-010
 
 331.538.1
 
 c)
 
-2. Region 2: Fr. 4'162.80
-3. Region 3: Fr. 3'998.40
+3. Region 3: Fr. 3'332.40
 für ein Kind:
-1. Region 1: Fr. 1'083.60
-2. Region 2: Fr. 996.00
-3. Region 3: Fr. 956.40
+1. Region 1: Fr. 1'122.00
+2. Region 2: Fr. 1'023.60
+3. Region 3: Fr. 986.40
 
 II. Belastungsgrenzen
 Art. 4
@@ -93,22 +92,22 @@ Höhe
 
 Die Belastungsgrenzen in Prozent betragen:
 a) für erwerbstätige Personen:
-1. massgebendes Einkommen bis Fr. 7'500.–: 15,0 Prozent
-2. massgebendes Einkommen von Fr. 7'501.– bis Fr. 12'500.–: 17,0 Prozent
-3. massgebendes Einkommen ab Fr. 12'501.–: 18,0 Prozent
+1. massgebendes Einkommen bis Fr. 7'500.–: 16,0 Prozent
+2. massgebendes Einkommen von Fr. 7'501.– bis Fr. 12'500.–: 18,0 Prozent
+3. massgebendes Einkommen ab Fr. 12'501.–: 19,0 Prozent
 b) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner:
-1. massgebendes Einkommen bis Fr. 10'000.–: 15,0 Prozent
-2. massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 17,0 Prozent
-3. massgebendes Einkommen ab Fr. 15'001.–: 18,0 Prozent
-c) für erwerbstätige Personen und mitversicherte Kinder:
-1. massgebendes Einkommen bis Fr. 10'000.–: 15,0 Prozent
-2. massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 17,0 Prozent
+1. massgebendes Einkommen bis Fr. 10'000.–: 16,0 Prozent
+2. massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 18,0 Prozent
 3. massgebendes Einkommen ab Fr. 15'001.–: 19,0 Prozent
+c) für erwerbstätige Personen und mitversicherte Kinder:
+1. massgebendes Einkommen bis Fr. 10'000.–: 16,0 Prozent
+2. massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 18,0 Prozent
+3. massgebendes Einkommen ab Fr. 15'001.–: 20,0 Prozent
 d) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
 sowie mitversicherte Kinder:
-1. massgebendes Einkommen bis Fr. 15'000.–: 15,0 Prozent
-2. massgebendes Einkommen von Fr. 15'001.– bis Fr. 20'000.–: 17,0 Prozent
-3. massgebendes Einkommen ab Fr. 20'001.–: 19,0 Prozent
+1. massgebendes Einkommen bis Fr. 15'000.–: 16,0 Prozent
+2. massgebendes Einkommen von Fr. 15'001.– bis Fr. 20'000.–: 18,0 Prozent
+3. massgebendes Einkommen ab Fr. 20'001.–: 20,0 Prozent
 1
 
 3
@@ -126,7 +125,8 @@ Art. 6
 
 Betrag
 
-Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1 bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19944 beträgt:
+Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1 bis des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 in der Fassung vor Inkrafttreten der Änderung vom
+17. März 20174 beträgt:
 a) für Alleinstehende ohne Kinder Fr. 33'400.–
 b) für Alleinstehende mit einem Kind Fr. 60'000.–
 c) für Alleinstehende mit zwei Kindern Fr. 63'400.–
@@ -155,7 +155,7 @@ Umrechnung in die Kaufkraft im Wohnsitzstaat
 Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und
 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 6 anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des
 Eidgenössischen Departementes des Innern über die Preisniveauindizes und die
-Durchschnittsprämien 2018 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen7 angewendet.
+Durchschnittsprämien 2019 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen 7 angewendet.
 1
 
 4
@@ -180,24 +180,22 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2018-010
+2019-010
 
 Erlassdatum Vollzugsbeginn
-05.12.2017
-01.01.2018
+11.12.2018
+01.01.2019
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-05.12.2017
-01.01.2018
+Erlassdatum Vollzugsbeginn Bestimmung
+11.12.2018
+01.01.2019
+Erlass
 
 4
-
-Bestimmung
-Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-2018-010
+2019-010
