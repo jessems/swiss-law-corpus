@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110604/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/202037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la péréquation financière et la compensation des charges (OPFC)
-du 22.08.2001 (état au 01.01.2017)
+du 22.08.2001 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 27 novembre 2000 sur la péréquation financière et la
@@ -211,28 +211,28 @@ c*
 
 proportion de personnes au chômage dans la population résidante,
 proportion de personnes étrangères dans la population résidante,
-proportion de bénéficiaires de prestations complémentaires dans la population résidante.
+proportion de bénéficiaires de prestations complémentaires dans la population résidante,
+d * proportion de réfugiés et réfugiées reconnus et de personnes admises à
+titre provisoire dans la population résidante.
 2
 Les facteurs visés à l’alinéa 1 sont représentés dans un indice des charges
 sociales qui est actualisé périodiquement. *
+
+5
 3
+
+631.111
+Les facteurs sont calculés à partir des données déterminantes suivantes: *
 
 a
 
-Les facteurs sont calculés à partir des données déterminantes suivantes: *
 pour le nombre de personnes au chômage, la statistique du chômage du
 Secrétariat d’Etat à l’économie;
-
-5
-
-631.111
-
 b
-
 pour le nombre de personnes étrangères, les données de la population
 résidante permanente de l’Office fédéral de la statistique;
-c
-pour le nombre de bénéficiaires de prestations complémentaires, les données de la Caisse de compensation du canton de Berne.
+c * pour le nombre de bénéficiaires de prestations complémentaires, les données de la Caisse de compensation du canton de Berne,
+d * pour le nombre de réfugiés et réfugiées reconnus et de personnes admises à titre provisoire, les données du Secrétariat d'Etat aux migrations.
 4
 La population résidante déterminante pour le calcul est établie conformément
 à l’article 5. *
@@ -259,24 +259,28 @@ communes. *
 Les parts des communes sont calculées *
 
 a*
+b*
+c*
+d*
 
 par l’Office des services centralisés de la Direction de l’instruction publique pour la compensation des charges des traitements du corps enseignant,
-b * par l’Office des affaires sociales pour la compensation des charges de
+par l’Office des affaires sociales pour la compensation des charges de
 l’aide sociale,
-c * par l’Office des transports publics et de la coordination des transports
+par l’Office des transports publics et de la coordination des transports
 pour la compensation des charges des transports publics,
-d * par l’Administration des finances pour les compensations de charges liées
+par l’Administration des finances pour les compensations de charges liées
 à la nouvelle répartition des tâches, aux prestations complémentaires et
 aux allocations familiales en faveur des personnes sans activité lucrative.
-3
-Les acomptes versés doivent être pris en considération dans le décompte.
-Les soldes résultant du décompte peuvent être imputés sur les acomptes de
-l'exercice en cours.
 
 631.111
 
 6
 
+3
+
+Les acomptes versés doivent être pris en considération dans le décompte.
+Les soldes résultant du décompte peuvent être imputés sur les acomptes de
+l'exercice en cours.
 Art. 17
 Autorité de décision
 1
@@ -315,11 +319,6 @@ en fonction du nombre d’élèves. Les enfants fréquentant un établissement p
 
 La répartition s’effectue pour chaque degré scolaire en distinguant les coûts
 de l’enseignement régulier et les coûts des mesures pédagogiques particulières.
-3
-
-50 pour cent des coûts afférents à l’enseignement régulier sont répartis en
-fonction du nombre d’élèves pondéré selon l’indice géo-démographique et le
-solde en fonction du nombre d’élèves non pondéré.
 1)
 
 En vigueur dès le 1.8.2012
@@ -328,6 +327,11 @@ En vigueur dès le 1.8.2012
 
 631.111
 
+3
+
+50 pour cent des coûts afférents à l’enseignement régulier sont répartis en
+fonction du nombre d’élèves pondéré selon l’indice géo-démographique et le
+solde en fonction du nombre d’élèves non pondéré.
 4
 
 75 pour cent des coûts afférents aux mesures pédagogiques particulières
@@ -347,7 +351,7 @@ longueur des routes par habitant,
 nombre d’élèves par habitant,
 nombre d’élèves rapporté à la superficie.
 2
-Il est calculé tous les cinq ans à l’aide de méthodes statistiques reconnues.
+…*
 3
 
 Le calcul est réalisé selon la formule E présentée en annexe.
@@ -366,25 +370,25 @@ publique peut augmenter la participation cantonale.
 
 L’augmentation de la participation cantonale peut être autorisée, en particulier, si
 a
-
-la commune gère sa propre école du fait de sa situation au sein de la région linguistique;
 b
-la commune présente une longueur des routes par habitant au sens de
-l’article 13 et une superficie par habitant au sens de l’article 12 supérieures à celles de 85 pour cent des communes du canton, ou si
 c
-la proportion des élèves rapportée à la population de la commune est supérieure à celle de 85 pour cent des communes du canton.
-3
-L’augmentation de la participation cantonale représente au plus 70 pour cent
-des coûts qui dépassent la valeur fixée à l’alinéa 1.
 
 1)
 
+la commune gère sa propre école du fait de sa situation au sein de la région linguistique;
+la commune présente une longueur des routes par habitant au sens de
+l’article 13 et une superficie par habitant au sens de l’article 12 supérieures à celles de 85 pour cent des communes du canton, ou si
+la proportion des élèves rapportée à la population de la commune est supérieure à celle de 85 pour cent des communes du canton.
 RSB 432.271.1
 
 631.111
 
 8
 
+3
+
+L’augmentation de la participation cantonale représente au plus 70 pour cent
+des coûts qui dépassent la valeur fixée à l’alinéa 1.
 Art. 18
 Budgétisation et paiement des acomptes
 1
@@ -424,14 +428,14 @@ Les indicateurs sont standardisés, puis agrégés en une moyenne des indicateur
 
 La dotation minimale est réduite de manière linéaire dès lors que la moyenne
 des indicateurs se situe entre -1,60 et -3,00. *
-4
-
-Le calcul des indicateurs, de la moyenne des indicateurs et du facteur de ré duction est réalisé selon la formule F présentée en annexe. *
 
 9
 
 631.111
 
+4
+
+Le calcul des indicateurs, de la moyenne des indicateurs et du facteur de ré duction est réalisé selon la formule F présentée en annexe. *
 Art. 20
 
 Refus d’octroyer la prestation complémentaire géo-topographique *
@@ -441,15 +445,7 @@ La prestation complémentaire géo-topographique est réduite de manière linéa
 
 Le facteur de réduction est calculé selon la formule G présentée en annexe. *
 
-Art. 21 *
-
-…
-
-Art. 22 *
-
-…
-
-Art. 23 *
+Art. 21–23 *
 
 …
 
@@ -497,7 +493,7 @@ Le paiement des obligations qui incombent aux communes et au canton en
 vertu de la présente ordonnance est exigible dans les 30 jours suivant la notification de la décision ou du décompte de paiement.
 2
 
-Un intérêt moratoire est dû en cas de retard dans le paiement. Le taux d'intérêt correspond à celui qui est appliqué aux intérêts moratoires et aux bonifica tions d'intérêt sur des impôts.
+Un intérêt moratoire est dû en cas de retard dans le paiement. Le taux d'intérêt correspond à celui qui est appliqué aux intérêts moratoires et aux bonifications d'intérêt sur des impôts.
 Art. 26
 Statistique financière des communes
 1
@@ -509,6 +505,10 @@ l’original des comptes communaux, au plus tard à la fin du mois de juin de l�
 Si des modifications par rapport aux données fournies interviennent lors de
 l'approbation des comptes annuels, les communes doivent les communiquer à
 l'Administration des finances.
+
+11
+
+631.111
 
 7 Dispositions transitoires et finales
 Art. 27
@@ -528,14 +528,6 @@ Les versements et les perceptions des prestations relevant de la réglementation
 le 30 novembre de la première année d'application de la LPFC, une fois pour
 toutes pour la durée de validité totale de cette réglementation, sous réserve de
 l'alinéa 2.
-1)
-
-RSB 631.1
-
-11
-
-631.111
-
 2
 
 Les bonifications et les paiements sont redéfinis pendant la durée de validité
@@ -559,7 +551,17 @@ des routes cantonales. *
 Art. 29
 Impôts annuels résultant du passage à la taxation fiscale annuelle
 1
-Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI)1) , qui résultent du passage à la taxation fiscale annuelle, sont considérés comme des impôts communaux ordinaires au sens de l'article 2.
+Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI)2) , qui résultent du passage à la taxation fiscale annuelle, sont considérés comme des impôts communaux ordinaires au sens de l'article 2.
+1)
+2)
+
+RSB 631.1
+RSB 661.11
+
+631.111
+
+12
+
 Art. 30
 Détermination de la population résidante pour l'année 2001
 1
@@ -574,28 +576,12 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 
-1)
-2)
-3)
-4)
-5)
-
 Ordonnance du 29 juin 1983 sur les rives des lacs et des rivières: 2)
 Ordonnance du 15 novembre 1989 sur l'aménagement des eaux: 3)
 Ordonnance du 23 août 1995 sur la participation des communes aux
 coûts des transports publics (OPCTP):4)
 Ordonnance cantonale du 24 mars 1999 sur la protection des eaux
 (OPE):5)
-
-RSB 661.11
-RSB 704.111
-RSB 751.111.1
-RSB 762.415
-RSB 821.1
-
-631.111
-
-12
 
 Art. 32
 Abrogation d'un acte législatif
@@ -616,6 +602,20 @@ un décompte supplémentaire au 31 juillet 2012 pour la compensation des
 charges des traitements du corps enseignant, en vue du passage au décompte
 sur l'année scolaire.
 
+2)
+3)
+4)
+5)
+
+RSB 704.111
+RSB 751.111.1
+RSB 762.415
+RSB 821.1
+
+13
+
+631.111
+
 T2 Dispositions transitoires de la modification du 02.04.2014 *
 Art. T2-1 *
 1
@@ -633,10 +633,6 @@ L'état au 30 juin 2013 des routes communales des classes 1 à 3, selon la
 classification de l'Office fédéral de la topographie fondée sur les données de
 2008 concernant les routes, est déterminant pour la longueur des routes des
 communes selon l'ancienne classification.
-
-13
-
-631.111
 
 T3 Dispositions transitoires de la modification du 26.10.2016 *
 Art. T3-1 *
@@ -1125,6 +1121,12 @@ Décision
 26.10.2016
 26.10.2016
 26.10.2016
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
 
 16
 Entrée en vigueur
@@ -1132,6 +1134,12 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -1143,16 +1151,34 @@ Art. 18 al. 3
 Titre T3
 Art. T3-1
 Annexe 1
+Art. 15 al. 1, c
+Art. 15 al. 1, d
+Art. 15 al. 3, c
+Art. 15 al. 3, d
+Art. 17b al. 2
+Annexe 1
 
 modifié
 introduit
 introduit
+Contenu modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
 Contenu modifié
 
 14-100
 16-067
 16-067
 16-067
+18-071
+18-071
+18-071
+18-071
+18-071
+18-071
 
 17
 
@@ -1191,8 +1217,12 @@ Art. 15 al. 1
 Art. 15 al. 1, a
 Art. 15 al. 1, b
 Art. 15 al. 1, c
+Art. 15 al. 1, c
+Art. 15 al. 1, d
 Art. 15 al. 2
 Art. 15 al. 3
+Art. 15 al. 3, c
+Art. 15 al. 3, d
 Art. 15 al. 4
 Art. 15 al. 5
 Art. 15 al. 6
@@ -1200,10 +1230,6 @@ Art. 15 al. 6
 Titre 4.1
 Art. 16 al. 1
 Art. 16 al. 1
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 16 al. 2, a
-Art. 16 al. 2, b
 
 22.08.2001
 26.10.2011
@@ -1233,18 +1259,18 @@ Art. 16 al. 2, b
 26.10.2011
 26.10.2011
 26.10.2011
+24.10.2018
+24.10.2018
 26.10.2011
 26.10.2011
+24.10.2018
+24.10.2018
 26.10.2011
 26.10.2011
 26.10.2011
 25.04.2012
 26.10.2011
 27.11.2002
-26.10.2011
-29.10.2014
-26.10.2011
-26.10.2011
 26.10.2011
 
 Entrée en vigueur
@@ -1276,18 +1302,18 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2019
+01.01.2019
 01.01.2012
 01.01.2012
+01.01.2019
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
 01.08.2012
 01.01.2012
 01.01.2003
-01.01.2012
-01.01.2015
-01.01.2012
-01.01.2012
 01.01.2012
 
 Modification
@@ -1322,7 +1348,11 @@ modifié
 introduit
 introduit
 introduit
+modifié
 introduit
+introduit
+introduit
+modifié
 introduit
 introduit
 introduit
@@ -1331,10 +1361,6 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
 
 01-60
 11-123 | 12-12
@@ -1364,8 +1390,12 @@ introduit
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+18-071
+18-071
 11-123 | 12-12
 11-123 | 12-12
+18-071
+18-071
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1373,10 +1403,6 @@ introduit
 11-123 | 12-12
 03-5
 11-129
-14-100
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 
 631.111
 
@@ -1386,6 +1412,10 @@ Elément
 
 Décision
 
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 2, a
+Art. 16 al. 2, b
 Art. 16 al. 2, c
 Art. 16 al. 2, c
 Art. 16 al. 2, d
@@ -1400,6 +1430,7 @@ Art. 17 al. 5
 Titre 4.2
 Art. 17a
 Art. 17b
+Art. 17b al. 2
 Art. 17c
 Art. 17d
 Art. 18 al. 1
@@ -1425,12 +1456,11 @@ Art. 24 al. 2, a
 Art. 24 al. 3
 Art. 26 al. 1
 Art. 28 al. 3
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Titre T3
 
+29.10.2014
+26.10.2011
+26.10.2011
+26.10.2011
 26.10.2011
 29.10.2014
 26.10.2011
@@ -1445,6 +1475,7 @@ Titre T3
 26.10.2011
 26.10.2011
 26.10.2011
+24.10.2018
 26.10.2011
 26.10.2011
 27.11.2002
@@ -1470,13 +1501,12 @@ Titre T3
 26.10.2011
 26.10.2011
 26.10.2011
-26.10.2011
-26.10.2011
-02.04.2014
-02.04.2014
-26.10.2016
 
 Entrée en vigueur
+01.01.2015
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2015
 01.01.2012
@@ -1491,6 +1521,7 @@ Entrée en vigueur
 01.01.2012
 01.08.2012
 01.08.2012
+01.01.2019
 01.08.2012
 01.08.2012
 01.01.2003
@@ -1516,16 +1547,15 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2017
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+introduit
 introduit
 modifié
 introduit
@@ -1540,6 +1570,7 @@ introduit
 introduit
 introduit
 introduit
+abrogé
 introduit
 introduit
 modifié
@@ -1564,13 +1595,12 @@ introduit
 modifié
 introduit
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 introduit
 
+14-100
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 11-123 | 12-12
 14-100
 11-123 | 12-12
@@ -1585,6 +1615,7 @@ introduit
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+18-071
 11-123 | 12-12
 11-123 | 12-12
 03-5
@@ -1610,11 +1641,6 @@ introduit
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-14-37
-14-37
-16-067
 
 19
 
@@ -1624,54 +1650,85 @@ Elément
 
 Décision
 
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Titre T3
 Art. T3-1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
 
+26.10.2011
+26.10.2011
+02.04.2014
+02.04.2014
+26.10.2016
 26.10.2016
 26.10.2011
 26.10.2011
 26.10.2016
+24.10.2018
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2015
+01.01.2015
+01.01.2017
 01.01.2017
 01.01.2012
 01.08.2012
 01.01.2017
+01.01.2019
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
+11-123 | 12-12
+11-123 | 12-12
+14-37
+14-37
+16-067
 16-067
 11-123 | 12-12
 11-123 | 12-12
 16-067
+18-071
 
 1
 
 631.111-A1
 
 Annexe 1
-(état au 01.01.2017)
+(état au 01.01.2019)
 
 A Prestation complémentaire liée à la superficie (art. 12)
 Coefficient
-SMpH × 80
-)] × PR
+SMpH  80
+)]  PR
 100
 Coefficient de la commune
 Superficie par habitant
 Superficie médiane par habitant de toutes les communes
 Population résidante
 
-CF = [SpH − (
+CF  [SpH  (
+
 CF
 SpH
 SMpH
@@ -1691,10 +1748,11 @@ MTMD = Montant total des moyens disponibles pour la prestation
 complémentaire liée à la superficie
 SCF
 = Somme de tous les coefficients
-IM =
+IM 
 
 Prestation complémentaire
-PC = CF × IM
+PC  CF IM
+
 PC
 CF
 IM
@@ -1713,15 +1771,16 @@ Indice de mesure
 
 B Prestation complémentaire liée à la longueur des routes (art. 13)
 Coefficient
-LMpH × 80
-)] × PR
+LMpH  80
+)]  PR
 100
 Coefficient de la commune
 Longueur de routes par habitant
 Longueur de routes médiane par habitant de toutes les communes
 Population résidante
 
-CF = [LpH − (
+CF  [LpH  (
+
 CF
 LpH
 LMpH
@@ -1733,10 +1792,10 @@ PR
 =
 
 Indice de mesure
-IM =
-
 MTMD
 SCF
+
+IM 
 
 IM
 =
@@ -1750,7 +1809,8 @@ Montant total des moyens disponibles pour la prestation complémentaire liée à
 Somme de tous les coefficients
 
 Prestation complémentaire
-PC = CF × IM
+PC  CF IM
+
 PC
 CF
 IM
@@ -1766,29 +1826,36 @@ Indice de mesure
 C Prestation complémentaire liée aux charges socio-démographiques (art. 15)
 Equation de régression permettant de déterminer les coûts ouvrant droit
 à une indemnisation:
-yc = 1223 x (Pétrc) + 13546 x (Pchoc) + 3416 x (PPCc) + 233
+yc = 937 x (Pétrc) + 19371 x (Pchoc) + 4880 x (PPCc) + 10727 x (Préfc) - 173
 Indice CSc =
 
 Popc x (ỹc – ỹMin)
 
-∑ N1 Popc x (ỹc – ỹMin)
+ 1 Popc x (ỹc – ỹMin)
+N
+
+ỹMin = Min(ỹc) lorsque 1  c  N
+K
+
+ỹc =  jxj sachant que xj est une variable ouvrant droit à indemnisation
+j
+
+Pétrc
+
+Proportion d’étrangers de la commune c
 
 3
 
 631.111-A1
 
-ỹMin = Min(ỹc) lorsque 1 ≤ c ≤ N
-K
-
-ỹc = ∑ βjxj sachant que xj est une variable ouvrant droit à indemnisation
-j
-
-Pétrc
-Proportion d’étrangers de la commune c
-Proportion de chômeurs de la commune c
 Pchoc
 PPCc
+Préfc
+
+Proportion de chômeurs de la commune c
 Proportion de bénéficiaires de PC de la commune c
+Proportion de réfugiés et réfugiées reconnus et de personnes admises à
+titre provisoire de la commune c
 Popc
 Population de la commune c
 yc
@@ -1799,7 +1866,7 @@ Prestation complémentaire
 PCc =
 
 (Indice CSc) x PCT
-∑ N1 Indice CSc
+ N1 Indice CSc
 
 Indice CSc Indice des charges sociales (en valeur absolue) de la commune c
 PCc
@@ -1819,6 +1886,7 @@ Nélc
 IMbase
 SCo
 Base
+Sél
 
 Nombre d’élèves ayant leur domicile légal dans la commune c
 Indice de mesure pour la part de base
@@ -1827,22 +1895,14 @@ Partie non indexée de la part des coûts selon le nombre d’élèves en pource
 Somme de tous les élèves ayant leur domicile légal dans les communes du
 canton
 
-Sél
-
 Part indexée
 Ic = Nélindice c x IMindice
 Nélindice c
-
-= Nélc x ISSc ou IGDc
-
 IMindice =
 
+= Nélc x ISSc ou IGDc
 20% x SCo x Variable
 Sélindice
-
-4
-
-631.111-A1
 
 Nélindice c Nombre d’élèves ayant leur domicile légal dans la commune c pondéré
 selon l’indice géo-démographique ou l’indice social scolaire
@@ -1850,15 +1910,23 @@ IMindice
 Indice de mesure pour la part indexée
 SCo
 Somme des coûts selon l’article 24, alinéa 1 LPFC
-Partie indexée de la part des coûts selon le nombre d’élèves en pourcenVariable
-tage
-Sélindice Somme pondérée selon l’indice géo-démographique ou l’indice social scolaire de tous les élèves ayant leur domicile légal dans les communes du
-canton
+
+4
+
+631.111-A1
+
+Variable
+Sélindice
+
 Nélc
-Nombre d’élèves ayant leur domicile légal dans la commune c
 ISSc
-Valeur de l’indice social scolaire de la commune c
 IGDc
+
+Partie indexée de la part des coûts selon le nombre d’élèves en pourcentage
+Somme pondérée selon l’indice géo-démographique ou l’indice social scolaire de tous les élèves ayant leur domicile légal dans les communes du
+canton
+Nombre d’élèves ayant leur domicile légal dans la commune c
+Valeur de l’indice social scolaire de la commune c
 Valeur de l’indice géo-démographique de la commune c
 
 Part des coûts selon le nombre d’élèves
@@ -1874,10 +1942,6 @@ Part des coûts selon le nombre d’élèves de la commune c, en francs
 Part de base de la commune c en francs
 Part indexée de la commune c en francs
 
-5
-
-631.111-A1
-
 E Indice géo-démographique (art. 17b)
 Equation de régression permettant de calculer les coûts ouvrant droit à
 une indemnisation
@@ -1888,10 +1952,10 @@ IGDc = 1 +
 Csupc
 Cnormc
 
-ỹMin = Min(ỹc) lorsque 1 ≤ c ≤ N
+ỹMin = Min(ỹc) lorsque 1  c  N
 K
 
-ỹc = ∑ βjxj sachant que xj est une variable ouvrant droit à indemnisation
+ỹc =  jxj sachant que xj est une variable ouvrant droit à indemnisation
 j
 
 IGDc
@@ -1915,6 +1979,10 @@ Longueur des routes par habitant de la commune c
 Nombre d’élèves par habitant de la commune c
 Nombre d’élèves rapporté à la superficie de la commune c
 
+5
+
+631.111-A1
+
 F Moyenne des indicateurs et facteur de réduction (art. 19)
 Indicateurs
 QCIc =
@@ -1932,11 +2000,8 @@ DBc =
 (Dettes brutes x 100)
 Revenus courants
 
-6
-
 BpHc =
 
-631.111-A1
 Fortune nette déterminante
 Population résidante
 
@@ -1952,21 +2017,14 @@ Indicateur «Bilan par habitant» de la commune c
 
 Revenus courants
 Rubrique
-
-+/-
-
-compte
-
 Revenus compte de résultats
-
-+
-
-4
-
 Subventions à redistribuer
 
++/+
 -
 
+compte
+4
 47
 
 Imputations internes
@@ -1993,177 +2051,95 @@ Revenus courants
 
 Dettes brutes
 Rubrique
-
-+/–
-
-compte
-
 Engagements courants
-
-+
-
-200
-
 Engagements financiers à court terme
-
-+
-
-201
-
 Instruments financiers dérivés
-
--
-
-2016
-
 Engagements financiers à long terme
-
-+
-
-206
-
 Dettes brutes
 
++/–
++
++
++
 =
 
-7
+compte
+200
+201
+2016
+206
+
+6
 
 631.111-A1
 
 Charges financières, montant net
 Rubrique
-
-+/-
-
-compte
-
 Charges financières
-
-+
-
-34
-
 Revenus des intérêts
-
--
-
-440
-
 Gains réalisés PF
-
--
-
-441
-
 Revenus de participations PF
-
--
-
-442
-
 Revenus des biens-fonds PF
-
--
-
-443
-
 Rectifications, immobilisations PF
-
--
-
-444
-
 Charges financières, montant net
 
++/+
 =
-
-Charges d’intérêts, montant net
-Rubrique
-
-+/-
 
 compte
-
-Charges d'intérêts
-
-+
-
-340
-
-Revenus des intérêts
-
--
-
+34
 440
+441
+442
+443
+444
 
-Charges d'intérêts, montant net
-
++/+
 =
 
-Recettes fiscales directes
+compte
+340
+440
+
 Rubrique
-
-+/-
-
 Impôts directs, personnes physiques
 
-+
++/+
+
+compte
+400
 
 Impôts directs, personnes morales
 
 +
 
+401
+
 Autres impôts directs
 
 +
+
+402
 
 Recettes fiscales directes
 
 =
 
-compte
-400
-401
-402
+Charges d’intérêts, montant net
+Rubrique
+Charges d'intérêts
+Revenus des intérêts
+Charges d'intérêts, montant net
 
-8
-
-631.111-A1
+Recettes fiscales directes
 
 Fortune nette déterminante
 Rubrique
-
-+/-
-
-compte
-
 Capitaux propres
-
-+
-
-29
-
 Financements spéciaux, engagements (+) et avances (-)
-
--
-
-290
-
 Alimentation en eau, maintien de la valeur
-
--
-
-29301
-
 Traitement des eaux usées, maintien de la valeur
-
--
-
-29302
-
 Fortune nette déterminante
-
-=
 
 Standardisation des indicateurs
 DBsc =
@@ -2187,7 +2163,21 @@ QCI
 BpHsc =
 
 (BpHc – BpH)
+
++/+
+=
+
+compte
+29
+290
+29301
+29302
+
+7
+
+631.111-A1
 E
+
 BpH
 
 DBc
@@ -2198,18 +2188,7 @@ DB
 CNI
 QCI
 BpH
-E
-DB
-E
-CNI
-E
-QCI
-E
-BpH
-DBsc
-CNIsc
-QCIsc
-BpHsc
+EDB
 
 Indicateur «Dette brute» de la commune c
 Indicateur «Charge nette des intérêts» de la commune c
@@ -2219,18 +2198,26 @@ Moyenne de l’indicateur «Dette brute» des communes
 Moyenne de l’indicateur «Charge nette des intérêts» des communes
 Moyenne de l’indicateur «Quotité de la charge des intérêts» des communes
 Moyenne de l’indicateur «Bilan par habitant» des communes
-Ecart-type de l’indicateur «Dette brute» des communes
+
+ECNI
+EQCI
+
 Ecart-type de l’indicateur «Charge nette des intérêts» des communes
-Ecart-type de l’indicateur «Quotité de la charge des intérêts»
+
+EBpH
+DBsc
+CNIsc
+QCIsc
+BpHsc
+
 Ecart-type de l’indicateur «Bilan par habitant» des communes
 Indicateur standardisé «Dette brute» de la commune c
 Indicateur standardisé «Charge nette des intérêts» de la commune c
 Indicateur standardisé «Quotité de la charge des intérêts» de la commune c
 Indicateur standardisé «Bilan par habitant» de la commune c
 
-9
-
-631.111-A1
+Ecart-type de l’indicateur «Dette brute» des communes
+Ecart-type de l’indicateur «Quotité de la charge des intérêts»
 
 Moyenne des indicateurs
 Mindc =
@@ -2243,6 +2230,7 @@ BpHsc
 
 (DBsc + CNIsc + QCIsc – BpHsc)
 4
+
 Moyenne des indicateurs de la commune c
 Indicateur standardisé «Dette brute» de la commune c
 Indicateur standardisé «Charge nette des intérêts» de la commune c
@@ -2264,6 +2252,10 @@ Moyenne des indicateurs de la commune c
 Limite supérieure de la fourchette de la moyenne des indicateurs
 Limite inférieure de la fourchette de la moyenne des indicateurs
 Facteur de réduction de la commune c en pourcentage
+
+8
+
+631.111-A1
 
 G Facteur de réduction de la prestation complémentaire géotopographique (art. 20)
 Frédc = (IRHc – LIF) ×
