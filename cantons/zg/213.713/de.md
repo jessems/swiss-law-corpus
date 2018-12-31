@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "213.713"
-title: "Verordnung 15 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen"
+title: "Verordnung 19 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.713/versions/1391/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.713/versions/1851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20526"
 format: "lexwork"
 ---
 
 213.713
 
-Verordnung<br>15 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen
+Verordnung<br>19 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen \*
 
-Vom 16. Dezember 2014 (Stand 1. Januar 2015)
+Vom 16. Dezember 2014 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -25,15 +25,15 @@ beschliesst:
 
 <sup>1</sup> Die Höchstbeträge für die Bevorschussung von Unterhaltsbeiträgen nach § 4 Absatz 1 des Inkassohilfe- und Bevorschussungsgesetzes werden wie folgt der Lohn- und Preisentwicklung angepasst:
 
-- a) für das erste und das zweite Kind auf monatlich je Fr. 1'267.–
-- b) für das dritte und das vierte Kind auf monatlich je Fr. 847.–
-- c) für das fünfte und jedes weitere Kind auf monatlich je Fr. 425.–
-- d) für Erwachsene mit Kindern im Alter von weniger als 18 Jahren auf monatlich Fr. 1'692.–
+- a) \* für das erste und das zweite Kind auf monatlich je Fr. 1'279.–
+- b) \* für das dritte und das vierte Kind auf monatlich je Fr. 855.–
+- c) \* für das fünfte und jedes weitere Kind auf monatlich je Fr. 429.–
+- d) \* für Erwachsene mit Kindern im Alter von weniger als 18 Jahren auf monatlich Fr. 1'708.–
 
 <sup>2</sup> Die Einkommens- und Vermögensgrenzen nach § 6 des Inkassohilfe- und Bevorschussungsgesetzes werden wie folgt der Lohn- und Preisentwicklung angepasst:
 
-- a) beim unverheirateten oder in getrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 50'530.–
-- b) beim in ungetrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 60'620.–
+- a) \* beim unverheirateten oder in getrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 50'990.–
+- b) \* beim in ungetrennter Ehe lebenden obhutsberechtigten Elternteil auf Fr. 61'170.–
 
 ###### § 2
 
@@ -46,12 +46,26 @@ GS 2014/069
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014/069 |
+| 20.11.2018 | 01.01.2019 | Erlasstitel | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, a) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, b) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, c) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, d) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 2, a) | geändert | GS 2018/040 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 2, b) | geändert | GS 2018/040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | GS 2014/069 |
+| Erlasstitel | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, a) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, b) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, c) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 1, d) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 2, a) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
+| § 1 Abs. 2, b) | 20.11.2018 | 01.01.2019 | geändert | GS 2018/040 |
 
 [^1]: BGS 213.711
 [^2]: SR 831.10
