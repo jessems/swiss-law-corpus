@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/86411/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/214152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 611.11
 
 Verordnung des Regierungsrates zum Gesetz über den
-Finanzhaushalt
-vom 29. November 2011 (Stand 1. Juli 2016)
+Finanzhaushalt (FHV)
+vom 29. November 2011 (Stand 1. Januar 2019)
 
 1. Allgemeines und Grundsätze
 § 1
@@ -31,9 +31,8 @@ diejenigen Ausgabenpositionen, die nicht als gebunden gelten und somit gemäss
 § 23 der Kantonsverfassung2) dem obligatorischen oder fakultativen Referendum unterstehen.
 § 4
 Rechnungsmodell
-1 Die Rechnungsführung und -darstellung erfolgt in Anlehnung an die Empfehlungen
-gemäss Handbuch «Harmonisiertes Rechnungslegungsmodell für die Kantone und
-Gemeinden HRM2», herausgegeben von der Konferenz der Kantonalen Finanzdirektorinnen und Finanzdirektoren (FDK).
+1 Die Rechnungsführung und -darstellung erfolgt in Anlehnung an die Empfehlungen gemäss Handbuch «Harmonisiertes Rechnungslegungsmodell für die Kantone
+und Gemeinden HRM2», herausgegeben von der Konferenz der Kantonalen Finanzdirektorinnen und Finanzdirektoren (FDK).
 § 5
 Vertretung bei Beteiligungen
 1 Die Vertretung in Organen juristischer Personen, deren Mitglied der Kanton ist
@@ -41,21 +40,23 @@ oder an denen er finanziell beteiligt ist, obliegt der Finanzverwaltung, soweit 
 1)
 2)
 
-611.1
-101
+RB 611.1
+RB 101
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 611.11
-
-Finanzhaushalt - RRV (FHV)
-
 § 6
+
+FHV
+
 Konzernkosten
-1 Für Betriebe und Anstalten, die sich eigenwirtschaftlich finanzieren, legt der Regierungsrat die übergeordneten Konzernkosten und Konzessionsabgeltungen jährlich
+
+Für Betriebe und Anstalten, die sich eigenwirtschaftlich finanzieren, legt der Regierungsrat die übergeordneten Konzernkosten und Konzessionsabgeltungen jährlich
 mit dem Budget fest.
+1
 
 2. Haushaltsteuerung
 § 7
@@ -74,11 +75,11 @@ Verwendung der bewilligten Kredite verantwortlich.
 Verfügungskompetenzen:
 1.
 Ämter und Betriebe bis
-Fr. 50 000.–;
+Fr. 50'000;
 2.
 Departemente und Staatskanzlei über
-Fr. 50 000.–.
-Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich der Regie rungsrat zuständig. Er regelt die Einzelheiten.
+Fr. 50'000.
+Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Regierungsrat zuständig. Er regelt die Einzelheiten.
 3 Die Departemente und die Staatskanzlei können die Verfügungsberechtigung ihrer
 Ämter und Betriebe einschränken oder erhöhen.
 § 10
@@ -92,24 +93,28 @@ Landkreditkonto
 
 2
 
-Finanzhaushalt - RRV (FHV)
-
 611.11
 
+FHV
+
 § 12
+
 Ausgabenstabilisierung
-1 Der Nachweis der Einhaltung der Ausgabenstabilisierung ist im Rechnungsabschluss darzustellen.
+
+Der Nachweis der Einhaltung der Ausgabenstabilisierung ist im Rechnungsabschluss darzustellen.
 2 Für das Budget ist das nominale BIP-Wachstum der letzten acht Jahre als Vorgabe
 massgebend.
 3 Der Nachweis ist anhand des gleitenden Durchschnitts der zurückliegenden acht
 Jahre zu berechnen.
 4 Das nationale nominale Bruttoinlandprodukt (BIP) dient solange als Orientierungsgrösse, bis ein offizielles regionales BIP vorliegt.
+1
+
 § 13
 Finanzkennzahlen
 1 Die Finanzkennzahlen werden laut den anerkannten Formeln gemäss HRM2 berechnet.
 § 14
 Zuordnung zur Investitionsrechnung
-1 Ausgaben ab einem Gesamtkredit von Fr. 100 000.–, die zu einem Mehrwert mit
+1 Ausgaben ab einem Gesamtkredit von Fr. 100'000, die zu einem Mehrwert mit
 mehrjähriger Nutzungsdauer führen, sind in der Regel der Investitionsrechnung zuzuordnen.
 § 15
 Ertrag LSVA
@@ -126,21 +131,22 @@ Ertrag Kontrollschilderauktion
 1 Der Nettoertrag aus der Kontrollschilderauktion des Strassenverkehrsamtes wird in
 eine Spezialfinanzierung überführt, die der Förderung der Verkehrssicherheit, insbesondere der Prävention im Strassenverkehr dient.
 § 17
+1 … *
+
 Ertrag aus Swisslos
-1 Über die zweckgebundenen Erträge von Swisslos entscheidet der Regierungsrat.
-2 Der Gesamtertrag wird wie folgt aufgeteilt:
-1.
-81 % an den Lotteriefonds Kultur, Natur, Gesellschaft;
 
 3
 
 611.11
 
-Finanzhaushalt - RRV (FHV)
+FHV
 
-2.
-19 % an den Sporttotofonds.
+Der kantonale Anteil am Ertrag der Swisslos Interkantonale Landeslotterie wird
+wie folgt aufgeteilt: *
+1. * 78 % an den Lotteriefonds;
+2. * 22 % an den Sportfonds.
 3 Das Departement für Finanzen und Soziales regelt die Einzelheiten des Vollzugs.
+2
 
 3. Kreditrecht
 § 18
@@ -157,9 +163,9 @@ Abrechnung
 Rechenschaft abzulegen.
 § 21
 Kreditüberschreitung
-1 Im Geschäftsbericht begründet der Regierungsrat wesentliche Kreditüberschreitungen. Als wesentlich gelten in der Erfolgsrechnung Abweichungen von mehr als 10 %
-und mindestens Fr. 50 000.–, in der Investitionsrechnung Abweichungen von mehr
-als 10 % und mindestens Fr. 100 000.–.
+1 Im Geschäftsbericht begründet der Regierungsrat wesentliche Kreditüberschreitungen. Als wesentlich gelten in der Erfolgsrechnung Abweichungen von mehr als
+10 % und mindestens Fr. 50'000, in der Investitionsrechnung Abweichungen von
+mehr als 10 % und mindestens Fr. 100'000.
 
 4. Rechnungslegung
 § 22
@@ -176,22 +182,22 @@ Verpflichtungskredite;
 Darlehen des Finanzvermögens;
 5.
 abzuschreibende Verwaltungsvermögen;
-6.
-Immobilienbestand;
-7.
-Beteiligungen;
-8.
-Fremdkapital;
 
 4
 
-Finanzhaushalt - RRV (FHV)
+611.11
 
+FHV
+
+6.
+7.
+8.
 9.
 10.
 
-611.11
-
+Immobilienbestand;
+Beteiligungen;
+Fremdkapital;
 Rückstellungen;
 Spezialfinanzierungen.
 
@@ -221,7 +227,7 @@ werden.
 § 24
 Controlling
 1 Die Departemente und die Staatskanzlei stellen in ihrem Verantwortungsbereich
-ein systematisches Controlling sicher. Auf Mitte und Ende Jahr ist dem Regierungs rat ein interner Gesamtcontrollingbericht zur Genehmigung vorzulegen.
+ein systematisches Controlling sicher. Auf Mitte und Ende Jahr ist dem Regierungsrat ein interner Gesamtcontrollingbericht zur Genehmigung vorzulegen.
 § 25
 Finanzielles Risikomanagement *
 1 Instrumente des finanziellen Risikomanagements sind insbesondere: *
@@ -230,16 +236,19 @@ Finanzielles Risikomanagement *
 3. * Controllingbericht.
 2 Das Departement definiert Richtlinien über die Organisation und die Umsetzung
 des Risikomanagements. Der Regierungsrat genehmigt die Richtlinien. *
-§ 26
-Überprüfung *
-1 Die Ämter und Betriebe überprüfen jährlich die Angemessenheit und Effizienz der
-in ihrem Verantwortungsbereich eingesetzten Instrumente des Risikomanagements. *
 
 5
 
 611.11
+§ 26
 
-Finanzhaushalt - RRV (FHV)
+FHV
+
+Überprüfung *
+
+Die Ämter und Betriebe überprüfen jährlich die Angemessenheit und Effizienz der
+in ihrem Verantwortungsbereich eingesetzten Instrumente des Risikomanagements. *
+1
 
 § 27
 Geldmittelbewirtschaftung
@@ -252,7 +261,8 @@ Interne Verrechnungen
 Kreditverantwortung
 1 Die Departemente und die Staatskanzlei sowie die Ämter und Betriebe sind für die
 sachgerechte Verwendung der gesprochenen Kredite verantwortlich.
-2 Sie organisieren die Auszahlungskompetenzen im Rahmen der übergeordneten Verfügungskompetenzen.
+2 Sie organisieren die Auszahlungskompetenzen im Rahmen der übergeordneten
+Verfügungskompetenzen.
 § 30
 Kostenrechnung
 1 Ämter und Betriebe mit Leistungsauftrag und Globalbudget ermitteln die Leistungskosten mittels einer Kostenträgerrechnung.
@@ -267,29 +277,29 @@ Eventualverpflichtungen und Eventualguthaben
 Bürgschaften, Pfandbestellungen und Garantien des Staates ein Inventar und einen
 Gewährleistungsspiegel.
 2 Die Departemente und die Staatskanzlei prüfen die Inventare und melden sie jeweils Ende Jahr an die Finanzverwaltung zuhanden des Geschäftsberichts.
+
+6
+
+611.11
+
+FHV
+
 § 33
+
 Zahlungsverkehr
-1 Zwecks Optimierung der Mittelbewirtschaftung wird der Zahlungsverkehr in der
+
+Zwecks Optimierung der Mittelbewirtschaftung wird der Zahlungsverkehr in der
 Regel von der Finanzverwaltung geführt.
 2 Die Eröffnung von Geschäftsbeziehungen mit Finanzinstituten sowie die dezentrale
 Führung von Post- und Bankkonten bedarf der Zustimmung der Finanzverwaltung.
 Die Verfügungsberechtigung über Geldkonten hat grundsätzlich mit Kollektivunterschrift zu erfolgen. *
-
-6
-
-Finanzhaushalt - RRV (FHV)
-
-611.11
-
-Vertragspartner für die Regelung sämtlicher Geschäftsbeziehungen mit Finanzinstituten sind die Generalsekretärin oder der Generalsekretär des zuständigen Departe ments beziehungsweise die Staatsschreiberin oder der Staatsschreiber für die Staatskanzlei jeweils gemeinsam mit der Chefin oder dem Chef der Finanzverwaltung. Sie
-regeln die Zeichnungsberechtigungen. *
-3
+3 Vertragspartner für die Regelung sämtlicher Geschäftsbeziehungen mit Finanzinstituten sind die Generalsekretärin oder der Generalsekretär des zuständigen Departements beziehungsweise die Staatsschreiberin oder der Staatsschreiber für die
+Staatskanzlei jeweils gemeinsam mit der Chefin oder dem Chef der Finanzverwaltung. Sie regeln die Zeichnungsberechtigungen. *
+1
 
 § 34
 Forderungsabschreibungen
-1 Die Kompetenz zur Abschreibung von Forderungen liegt beim in der Sache zuständigen Departement und der Staatskanzlei. Soweit die Uneinbringlichkeit ausgewiesen ist, können Beträge bis Fr. 1 000.– durch die zuständigen Ämter und Betriebe
-abgeschrieben werden. Abgeschriebene Forderungen bleiben pro memoria in den
-Büchern, bis die Uneinbringlichkeit definitiv feststeht.
+1 Die Kompetenz zur Abschreibung von Forderungen liegt beim in der Sache zuständigen Departement und der Staatskanzlei. Soweit die Uneinbringlichkeit ausgewiesen ist, können Beträge bis Fr. 1'000 durch die zuständigen Ämter und Betriebe abgeschrieben werden. Abgeschriebene Forderungen bleiben pro memoria in den Büchern, bis die Uneinbringlichkeit definitiv feststeht.
 § 35
 Teilzahlungen
 1 Für Arbeiten und Lieferungen, die der Staat in Auftrag gibt oder subventioniert,
@@ -297,11 +307,17 @@ können bei entsprechendem Leistungsnachweis Teilzahlungen vereinbart werden.
 § 36
 Forderungserlasse
 1 Die Zuständigkeit für Forderungserlasse liegt unter dem Vorbehalt spezialrechtlicher Bestimmungen beim Departement für Finanzen und Soziales. Beträge bis
-Fr. 500.– können von den zuständigen Ämtern und Betrieben erlassen werden. Mit
+Fr. 500 können von den zuständigen Ämtern und Betrieben erlassen werden. Mit
 dem Forderungserlass erlischt die Forderung; sie ist gleichzeitig abzuschreiben.
 § 37
 Inkasso
-1 Die Finanzverwaltung regelt das Inkasso für die zentrale und dezentrale Verwal tung. Sie erlässt die entsprechenden Richtlinien.
+1 Die Finanzverwaltung regelt das Inkasso für die zentrale und dezentrale Verwaltung. Sie erlässt die entsprechenden Richtlinien.
+
+7
+
+611.11
+
+FHV
 
 6. Finanzkontrolle
 § 38
@@ -309,14 +325,7 @@ Zusammenarbeit
 1 Die Finanzkontrolle verkehrt mit den Departementen, der Staatskanzlei sowie den
 Ämtern und Betrieben direkt.
 2 Sie kann alle für eine einwandfreie Kontrolle des Rechnungswesens, einschliesslich der internen Kontrollsysteme, erforderlichen Belege und Auskünfte verlangen.
-3 Die Departemente und die Staatskanzlei sowie die Ämter und Betriebe sind verpflichtet, alle Entscheide mit finanzieller Tragweite der Finanzkontrolle unverzüg lich bekannt zu geben.
-
-7
-
-611.11
-
-Finanzhaushalt - RRV (FHV)
-
+3 Die Departemente und die Staatskanzlei sowie die Ämter und Betriebe sind verpflichtet, alle Entscheide mit finanzieller Tragweite der Finanzkontrolle unverzüglich bekannt zu geben.
 § 39
 Beizug von Sachverständigen
 1 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem eigenen Personal
@@ -340,24 +349,39 @@ Mängel zu erstatten.
 2 Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften
 Stelle eine Frist um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und
 Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
-§ 42
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt vom 26.
-Mai 1992 wird aufgehoben.
-§ 43
-Inkrafttreten
-1 Diese Verordnung und das Gesetz über den Finanzhaushalt des Staates vom
-15. Juni 2011 treten am 1. Januar 2012 in Kraft.
 
 8
 
 611.11
 
-Finanzhaushalt - RRV (FHV)
+FHV
+
+§ 42
+
+Aufhebung bisherigen Rechtes
+
+Die Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt vom
+26. Mai 1992 wird aufgehoben.
+1
+
+§ 43
+Inkrafttreten
+1 Diese Verordnung und das Gesetz über den Finanzhaushalt des Staates vom
+15. Juni 2011 treten am 1. Januar 2012 in Kraft.
+
+9
+
+611.11
+
+FHV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2, 1.
+§ 17 Abs. 2, 2.
 § 23 Abs. 1bis
 § 25
 § 25 Abs. 1
@@ -370,8 +394,14 @@ Erlass
 § 33 Abs. 2
 § 33 Abs. 3
 
+10
+
 Beschluss
 29.11.2011
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 21.06.2016
 26.05.2015
 26.05.2015
@@ -386,6 +416,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2016
 01.07.2015
 01.07.2015
@@ -400,6 +434,10 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -414,6 +452,10 @@ eingefügt
 
 Amtsblatt
 ABl. 49/2011
+34/2018
+34/2018
+34/2018
+34/2018
 25/2016
 22/2015
 22/2015
@@ -425,5 +467,3 @@ ABl. 49/2011
 22/2015
 25/2016
 25/2016
-
-9
