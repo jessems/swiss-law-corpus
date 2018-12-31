@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/132227/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 1
 
@@ -154,7 +154,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 3
 
@@ -245,7 +245,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 5
 
@@ -328,7 +328,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 7
 
@@ -413,7 +413,7 @@ für Leasing
 rend, jene für Finanzierungsleasing als einmalig behandelt.14
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 9
 
@@ -438,12 +438,11 @@ der Zustimmung der Mehrheit aller Kantonsratsmitglieder bedarf.
 
 Vergabe
 
-§ 34. 1 Die Zuständigkeit für den Abschluss von Verträgen zur
+§ 34.20 1 Die Zuständigkeit für den Abschluss von Verträgen zur
 Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
-2 Bei Bauten des Kantons entscheidet
-a. die Baudirektion oder die Volkswirtschaftsdirektion bei Verträgen
-bis 3 Mio. Franken,
-b. der Regierungsrat in den übrigen Fällen.
+2 Bei Bauten des Kantons bis 3 Mio. Franken ist die Baudirektion
+zuständig.
+3 Bei fondsfinanzierten Bauten bis 3 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
 
 Kreditkontrolle
 (§ 43 Abs. 2
@@ -502,7 +501,7 @@ durch Verfügung der zuständigen Stelle oder durch Unterzeichnung Ausgabenbewil
 des Rechnungsbelegs durch die berechtigte Person bewilligt.
 2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 11
 
@@ -569,10 +568,8 @@ Finanzcontrollingverordnung (FCV)
 direktion die Grundstücke des Finanzvermögens, die veräussert werden können. Die Volkswirtschaftsdirektion liefert der Baudirektion
 die erforderlichen Angaben für Grundstücke des Strassenfonds.
 2 Die Baudirektion führt ein Mitberichtsverfahren durch.
-3 Für den Erwerb und die Veräusserung von Grundstücken bis
-1 Mio. Franken sind zuständig:
-a. die Volkswirtschaftsdirektion für den Erwerb und die Veräusserung von Grundstücken des Strassenfonds,
-b. die Baudirektion in den übrigen Fällen.
+3 Für den Erwerb und die Veräusserung von Grundstücken bis 1 Mio.
+Franken ist die Baudirektion zuständig.20
 § 47. 1 Der Regierungsrat entscheidet über14
 Prozesse und
 a. die Anhebung eines Prozesses, wenn der Streitwert mehr als 1 Mio. Vergleiche
@@ -600,7 +597,7 @@ ist oder
 c. dem Kanton Liegenschaften zukommen.
 3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 13
 
@@ -680,7 +677,9 @@ Kraft seit 1. August 2017.
 Kraft seit 1. August 2017.
 19 Eingefügt durch RRB vom 9. Januar 2018 (OS 73, 144; ABl 2018-01-19). In
 Kraft seit 1. April 2018.
-1. 4. 18 - 100
+20 Fassung gemäss RRB vom 20. Juni 2018 (OS 74, 140; ABl 2018-06-29). In Kraft
+seit 1. Januar 2019 (ABl 2019-02-01).
+1. 4. 19 - 104
 
 15
 
@@ -802,7 +801,7 @@ Mittelschulgesetz
 – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit
 anderen Kantonen
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 § 34
 
@@ -907,7 +906,7 @@ SR 742.101
 
 LS 832.01
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 Opernhausgesetz
 – Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
