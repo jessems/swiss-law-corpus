@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "266.11"
 title: "Verordnung über das Massnahmenzentrum für junge Erwachsene Arxhof"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/10282/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/183088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2793"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Verordnung
 über das Massnahmenzentrum für junge Erwachsene
-Arxhof
-Vom 21. Januar 2014 (Stand 1. Januar 2014)
+Arxhof * (Arxhofverordnung)
+Vom 21. Januar 2014 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
+gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -39,16 +39,12 @@ Das MZjE Arxhof arbeitet mit einem sozialtherapeutischen Milieu, mit konfrontati
 4
 Das MZjE Arxhof hat einen Leistungsauftrag seitens des Kantons BaselLandschaft. Das Strafvollzugskonkordat der Nordwest- und Innerschweiz setzt
 Standards, zu deren Einhaltung sich das MZjE Arxhof verpflichtet .
-§ 2
-Voraussetzungen zur Aufnahme
-1
-In das MZjE Arxhof können aufgenommen werden:
-a.
-junge erwachsene Männer, die in ein Massnahmenzentrum nach Art. 61
-des Strafgesetzbuchs2) (StGB) einzuweisen sind;
+5
+Zur Sicherstellung des Massnahmevollzugs verfügt das MZjE Arxhof sowohl
+über eine geschlossene Eintrittsabteilung als auch über offene Stammpavillons
+und eine Aussenwohngruppe. Es besteht die Möglichkeit von Wohnexternaten. *
 
-1) GS 29.276, SGS 100
-2) SR 311.0
+1) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -58,20 +54,22 @@ GS 2014.008
 
 266.11
 
+§ 2
+Voraussetzungen zur Aufnahme
+1
+In das MZjE Arxhof können – auch im Rahmen von vorsorglichen Schutzmassnahmen und Platzierungen – aufgenommen werden: *
+a.
+junge erwachsene Männer, die in ein Massnahmenzentrum nach Art. 61
+des Strafgesetzbuchs2) (StGB) einzuweisen sind;
+*
 b.
-
-Jugendliche über 17 Jahre, wenn eine Massnahme nach Art. 15 des Jugendstrafgesetzes3) (JStG) in einer Einrichtung für junge Erwachsene
-durchgeführt werden soll (Art. 16 Abs. 3 JStG);
-junge erwachsene Männer mit Suchtproblematik, bei denen eine Massnahme nach Art. 60 StGB in Kombination mit Art. 61 StGB angezeigt ist;
-junge erwachsene Männer, die einer stationären therapeutischen Massnahme bedürfen (Art. 59 StGB in Kombination mit Art. 61 StGB);
-junge erwachsene Männer, wenn eine Massnahme nach Art. 307,
-Art. 310 oder Art. 405 des Zivilgesetzbuchs 4) (ZGB) durchgeführt werden
-soll.
-
+männliche Jugendliche über 17 Jahre, wenn eine Massnahme nach
+Art. 15 des Jugendstrafgesetzes3) (JStG) in einer Einrichtung für junge Erwachsene durchgeführt werden soll (Art. 16 Abs. 3 JStG);
 c.
+junge erwachsene Männer mit Suchtproblematik, bei denen eine Massnahme nach Art. 60 StGB in Kombination mit Art. 61 StGB angezeigt ist;
 d.
-e.
-
+junge erwachsene Männer, die einer stationären therapeutischen Massnahme bedürfen (Art. 59 StGB in Kombination mit Art. 61 StGB);
+e. * …
 § 3
 Aufnahmeverfahren
 1
@@ -80,7 +78,8 @@ und die Aufnahmebedingungen fest.
 § 4
 Ausschlussgründe
 1
-Die Direktion des MZjE Arxhof kann den Bewohner ausschliessen, wenn er:
+Die Direktion des MZjE Arxhof kann den Eingewiesenen ausschliessen, wenn
+er: *
 a.
 sich so verhält, dass die Wirksamkeit der Massnahme in Frage gestellt
 ist, oder
@@ -89,25 +88,19 @@ wiederholt und in schwerwiegender Weise gegen die Regeln des MZjE
 Arxhof verstösst, oder
 c.
 durch sein Verhalten das Institutionsmilieu und andere Bewohner gefährdet, oder
-d.
-gegenüber Bewohnern oder Mitarbeitenden Gewalt anwendet.
+d. * gegenüber Eingewiesenen oder Mitarbeitenden körperliche, sexuelle oder
+massive verbale Gewalt anwendet.
 
 2 Grundsätze der Institution
 § 5
 Ziel
 1
-Das MZjE Arxhof vermittelt dem Bewohner Einsicht in seine Probleme und
-versucht, ihn und seine Familie zur Mitarbeit zu gewinnen.
+Das MZjE Arxhof vermittelt dem Eingewiesenen Einsicht in seine Problemfelder und Risikoeigenschaften und versucht, ihn und seine Familie zur Mitarbeit
+zu gewinnen. *
 2
-Der Bewohner soll lernen, sich an die Gesetze zu halten und Verantwortung
-für sich selbst und Mitverantwortung für andere zu tragen.
-§ 6
-Sozialtherapeutisches Milieu und die Kardinalregeln
-1
-Grundlage für die Arbeit mit dem Bewohner bildet das sozialtherapeutische
-Milieu. Dieses Milieu dient dazu, den Bewohner in das MZjE Arxhof einzubinden und zur Verantwortungsübernahme zu motivieren, indem es ihm Mitbe stimmungs- und Mitgestaltungsmöglichkeiten anbietet.
+Der Eingewiesene soll lernen, sich an die Gesetze zu halten und Verantwortung für sich selbst und Mitverantwortung für andere zu tragen. *
+2) SR 311.0
 3) SR 311.1
-4) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -117,13 +110,17 @@ GS 2014.008
 
 266.11
 
+§ 6
+Sozialtherapeutisches Milieu und die Kardinalregeln
+1
+Grundlage für die Arbeit mit dem Eingewiesenen bildet das sozialtherapeutische Milieu. Dieses Milieu dient dazu, den Eingewiesenen in das MZjE Arxhof
+einzubinden und zur Verantwortungsübernahme zu motivieren, indem es ihm
+Mitbestimmungs- und Mitgestaltungsmöglichkeiten anbietet. *
 2
-
-Das MZjE Arxhof verfügt über 5 Kardinalregeln. Sie verbieten:
+Im MZjE Arxhof gelten 5 Kardinalregeln. Diese verbieten: *
 a.
 das Androhen oder Ausüben von Gewalt,
-b.
-das Einschleusen von Drogen, nicht verordneten Medikamenten oder Al kohol,
+b. * das Einschleusen von Drogen, nicht ärztlich verschriebenen rezeptpflichtigen Medikamenten oder Alkohol,
 c.
 das Diskriminieren und Beleidigen von Mitmenschen,
 d.
@@ -142,9 +139,8 @@ Berufliche Ausbildung
 1
 Ausbildungs- und Arbeitsbereiche sind Bestandteile des sozialtherapeutischen Angebots.
 2
-Das MZjE Arxhof bietet verschiedene duale berufliche Grundausbildungen im
-Rahmen der Berufsbildungsgesetzgebung des Bundes und des Kantons an.
-Das MZjE Arxhof:
+Das MZjE Arxhof bietet verschiedene berufliche Grundausbildungen im Rahmen der Berufsbildungsgesetzgebung des Bundes und des Kantons an. Das
+MZjE Arxhof: *
 a.
 erteilt den Berufsfachschulunterricht in fachlicher Kooperation mit der entsprechenden Berufsfachschule des Kantons;
 b.
@@ -154,20 +150,14 @@ ist verantwortlich für die interne betriebliche Ausbildung.
 3
 Im Einzelfall können je nach Persönlichkeitsentwicklung externe Ausbildungsmöglichkeiten angeboten werden.
 4
-Regulär entlassene Bewohner haben die Möglichkeit, ihre im MZjE Arxhof
-begonnene Ausbildung abzuschliessen.
+Regulär entlassene Eingewiesene haben die Möglichkeit, ihre im MZjE Arxhof
+begonnene Ausbildung abzuschliessen. *
 5
-Die Dienststelle Berufsbildung und Berufsberatung der Bildungs-, Kultur- und
-Sportdirektion (BKSD) ist für die fachliche Aufsicht sowie für die Prüfungslei tung im Rahmen des ordentlichen Qualifikationsverfahrens zuständig.
-
-3 Organisation der Institution
-§ 9
-Bereiche
-1
-Das MZjE Arxhof gliedert sich in 3 Bereiche: die Sozialpädagogik, die
-Psychotherapie und die Ausbildung.
-2
-Jedem Bereich ist ein Bereichsleiter oder eine Bereichsleiterin vorgesetzt.
+Die Hauptabteilung Berufsbildung und Berufsberatung der Bildungs-, Kulturund Sportdirektion (BKSD) ist für die fachliche Aufsicht sowie für die Prüfungsleitung im Rahmen des ordentlichen Qualifikationsverfahrens zuständig. *
+6
+Zusätzliche Bildungsangebote auch für weniger qualifizierte Eingewiesene,
+wie z. B. eine Ausbildungsmöglichkeit mit Kompetenznachweis, sind möglich.
+Ziel ist es, dass jeder Eingewiesene eine berufliche Anschlusslösung findet. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
@@ -176,6 +166,16 @@ GS 2014.008
 
 266.11
 
+3 Organisation der Institution
+§ 9
+Bereiche
+1
+Das MZjE Arxhof gliedert sich in 3 Bereiche: *
+a. * die Sozialpädagogik,
+b. * den psychologisch-forensischer Dienst sowie
+c. * die Berufsbildung und Betriebe.
+2
+Jedem Bereich ist ein Bereichsleiter oder eine Bereichsleiterin vorgesetzt.
 § 10
 Direktor oder Direktorin
 1
@@ -184,18 +184,24 @@ Die Leitung des MZjE Arxhof obliegt dem Direktor oder der Direktorin.
 Der Direktor oder die Direktorin ist verantwortlich für die Verwirklichung der
 Gesamtaufgabe der Institution und trifft alle Entscheidungen, für die nicht aus drücklich eine andere Zuständigkeit vorgesehen ist.
 3
-Er oder sie erlässt das Geschäftsreglement. Das Geschäftsreglement regelt
-die Zusammenarbeit, die Aufgabenverteilung und die Entscheidkompetenzen
-innerhalb der Direktion.
+…*
 § 11
 Direktion
 1
 Der Direktor oder die Direktorin, der Leiter oder die Leiterin des Bereichs
-Ausbildung, der Leiter oder die Leiterin des Bereichs Sozialpädagogik sowie
-der Leiter oder die Leiterin des Bereichs Psychotherapie bilden zusammen die
-Direktion.
+Berufsbildung und Betriebe, der Leiter oder die Leiterin des Bereichs
+Sozialpädagogik sowie der Leiter oder die Leiterin des Bereichs psychologischforensischer Dienst bilden zusammen die Direktion des MZjE Arxhof. *
 2
-Die Aufgaben und Zuständigkeiten der Direktion richten sich nach dieser Verordnung.
+Die Aufgaben und Zuständigkeiten der Direktion richten sich nach dieser Ver ordnung und dem Geschäftsreglement. *
+§ 11a * Geschäftsreglement
+1
+Die Direktion des MZjE Arxhof erlässt das Geschäftsreglement. Dieses regelt
+die Zusammenarbeit, die Aufgabenverteilung, die Stellvertretungsregelungen
+und die Entscheidungskompetenzen innerhalb der Direktion. Bei Stimmengleichheit innerhalb der Direktion obliegt dem Direktor oder der Direktorin der
+Stichentscheid.
+2
+Des Weiteren erlässt die Direktion ein Konzept des MZjE Arxhof, worin die
+Grundsätze der Abläufe und internen Regelungen genauer beschrieben werden.
 § 12
 Stellenbeschreibung
 1
@@ -204,35 +210,6 @@ Für die einzelnen Funktionen bestehen Stellenbeschreibungen.
 Berufsgeheimnis
 1
 Alle Mitarbeitenden sind an das Berufsgeheimnis gebunden.
-§ 14
-Delegiertenrat
-1
-Der Delegiertenrat (DR) ist ein Entscheidungsorgan des MZjE Arxhof. Als Teil
-der Idee des sozialtherapeutischen Milieus bildet er ein Forum, das Mitsprache, Mitgestaltung und Informationstransparenz ermöglicht.
-2
-Der Direktor oder die Direktorin oder seine oder ihre Stellvertretung leitet den
-DR.
-3
-Der DR setzt sich wie folgt zusammen:
-a.
-Bewohner:
-4 Delegierte;
-b.
-Bereich Sozialpädagogik:
-4 Delegierte;
-c.
-Bereich Ausbildung:
-4 Delegierte;
-d.
-Schule, AWG/Externate und soziale Dienste:gemeinsam 1 Delegierter oder 1 Delegierte;
-e.
-Bereich Psychotherapie:
-1 Delegierter oder 1 Delegierte;
-f.
-Direktion:
-2 Delegierte.
-4
-Die Delegierten entscheiden bei Abstimmungen aufgrund ihrer eigenen Meinung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
@@ -241,29 +218,87 @@ GS 2014.008
 
 266.11
 
+§ 14
+Delegiertenrat
+1
+Der Delegiertenrat ist ein Entscheidungs- und Konsultativorgan des
+MZjE Arxhof. Als Teil der Idee des sozialtherapeutischen Milieus bildet er ein
+Forum, das Mitwirkung, Mitgestaltung und Informationstransparenz ermöglicht. *
+2
+Der Direktor oder die Direktorin oder seine oder ihre Stellvertretung leitet die
+Sitzungen. *
+3
+Der Delegiertenrat setzt sich wie folgt zusammen: *
+a. * Eingewiesene
+4 Delegierte;
+b. * Bereich Sozialpädagogik
+4 Delegierte;
+c. * Bereich Berufsbildung und Betriebe
+4 Delegierte;
+*
+d.
+Bereich psychologisch-forensischer Dienst 1 Delegierter oder 1 Delegierte;
+*
+e.
+Schule, Aussenwohngruppe/Externate und soziale Dienste gemeinsam 1
+Delegierter oder 1 Delegierte;
+*
+f.
+Direktion
+2 Delegierte.
+4
+Die Delegierten entscheiden bei Abstimmungen aufgrund ihrer eigenen Meinung.
 5
-
-Jeder Bewohner und alle Mitarbeitenden haben das Recht, Anträge zu stellen. Die Anträge müssen rechtzeitig eingereicht werden, begründet sein und
-mit dem Konzept übereinstimmen.
+Jeder Eingewiesene und alle Mitarbeitenden haben das Recht, Anträge zu
+stellen. Die Anträge müssen rechtzeitig eingereicht werden, begründet sein
+und mit dem Konzept übereinstimmen. *
 6
-Abstimmungen über Disziplinararreste können wenn nötig auf schriftlichem
-Weg erfolgen.
+Der Delegiertenrat wird in Grundsatzfragen umfassend orientiert und stellt ein
+wichtiges Forum der Meinungsbildung des MZjE Arxhof dar. Er tritt mindestens
+einmal monatlich zusammen. *
 7
-Der DR erlässt die Hausordnung. Er beschliesst die Änderungen der Haus ordnung und der Regeln.
+Der Delegiertenrat erlässt die Hausordnung. Er beschliesst die Änderungen
+der Hausordnung. *
 8
-Entscheide erfolgen nach dem einfachen Mehr. Der DR ist entscheidungsfähig, wenn mehr als die Hälfte der Delegierten anwesend sind. Bei Stimmen gleichheit entscheidet die Stimme der Sitzungsleitung.
+Entscheide erfolgen nach dem einfachen Mehr. Der DR ist entscheidungsfähig, wenn mehr als die Hälfte der Delegierten anwesend sind. Bei Stimmengleichheit entscheidet die Stimme der Sitzungsleitung.
 9
-Die Aufgaben und Pflichten des DR sind im Reglement festgelegt. Das Reglement kann durch den DR in Übereinstimmung mit der Direktion geändert
-werden.
+Die Aufgaben und Pflichten des Delegiertenrats sind in seinem Reglement
+festgelegt. Dieses Reglement kann durch den Delegiertenrat im Einverständnis
+mit der Direktion geändert werden. *
 § 15
 Fachkommission für öffentliche Sicherheit
 1
 Die Fachkommission für öffentliche Sicherheit überprüft, welches Risiko ein
-Bewohner für die öffentliche Sicherheit darstellt. Sie entscheidet, ob und in
-welcher Form der Bewohner sich ausserhalb des MZjE Arxhofs aufhalten darf.
+Eingewiesener für die öffentliche Sicherheit darstellt und namentlich, ob und in
+welcher Form der Eingewiesene sich ausserhalb des MZjE Arxhofs aufhalten
+darf sowie welche internen Sicherheitsvorkehrungen notwendig sind. *
 2
-Die Fachkommission besteht aus den Mitgliedern der Direktion des MZjE
-Arxhof. Sie kann bei Bedarf externe Fachleute beiziehen.
+Die Direktion des MZjE Arxhof entscheidet je nach den Vereinbarungen mit
+den einweisenden Behörden selbst über die Lockerungen/Sicherheitsmassnahmen oder stellt Antrag an die einweisenden Behörden. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+6
+
+266.11
+
+3
+
+Die Fachkommission besteht aus den Mitgliedern der Direktion des MZjE Arxhof. Sie kann bei Bedarf externe Fachleute mit beratender Stimme beiziehen. *
+§ 15a * Stufenwechsel
+1
+Ein Eintritt in das MZjE Arxhof erfolgt in der Regel in der geschlossenen Eintrittsabteilung. Ausnahmen sind aufgrund einvernehmlicher Absprachen der Direktion des Massnahmezentrums mit der einweisenden Behörde möglich.
+2
+Der Aufenthalt in der Eintrittsabteilung ist zeitlich zu befristen und dauert im
+Regelfall bis 6 Monate. Er kann maximal 2-mal um je 2 Wochen verlängert
+werden, wenn ein Übertritt in den offenen Vollzug noch nicht möglich erscheint.
+Das Konzept regelt die Einzelheiten.
+3
+Übertritte von der Eintrittsabteilung in einen Stammpavillon sowie Wechsel in
+die Aussenwohngruppe oder in externes Wohnen erfolgen durch die Direktion
+des MZjE Arxhof nach einvernehmlicher Absprache mit der einweisenden Behörde. Voraussetzung dafür ist, dass die gemeinsam gesetzten Ziele durch
+den Eingewiesenen erreicht wurden. Möglich sind Time-outs (Rückversetzungen) aus pädagogischen Gründen (§ 39a).
 
 4 Rechte und Pflichten der Bewohner
 § 16
@@ -271,79 +306,26 @@ Arxhof. Sie kann bei Bedarf externe Fachleute beiziehen.
 1
 Die erforderliche ärztliche und zahnärztliche Versorgung ist gewährleistet.
 2
-Der Bewohner ist während seines Aufenthaltes auf dem MZjE Arxhof gegen
-Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert. Er muss
-sich gegen Krankheit versichern.
+Der Eingewiesene ist während seines Aufenthaltes auf dem MZjE Arxhof gegen Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert. Er muss
+sich gegen Krankheit versichern. *
 § 17
 Ausübung der religiösen Tätigkeit
 1
 Das MZjE Arxhof ist religiös neutral.
 2
-Die Ausübung der Religion ist gewährleistet, soweit sie nicht gegen das Kon zept und die Regeln des MZjE Arxhof verstösst.
+Die Ausübung der Religion ist gewährleistet, soweit sie nicht gegen das Konzept und die Regeln des MZjE Arxhof verstösst.
+3
+Eine seelsorgerische Betreuung wird angeboten. *
 § 18
-Pekulium (Arbeitsentgelt)
+Pekulium *
 1
-Der Bewohner hat Anspruch auf ein Pekulium (Arbeitsentgelt) im Rahmen
-des von der Direktion erlassenen Reglements.
+Der Eingewiesene hat Anspruch auf ein Pekulium (Arbeitsentgelt). *
 2
-Das Arbeitsentgelt darf die von der Konkordatskonferenz festgelegten Mindestansätze nicht unterschreiten.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2014.008
-
-6
-
-266.11
-
+Die Direktion des MZjE Arxhof erlässt ein Reglement betreffend die Ansätze
+und Bemessungskriterien des Pekuliums. *
 3
+Das Pekulium darf die von der Konkordatskonferenz festgelegten Mindestansätze nicht unterschreiten. *
 
-Der Bewohner hat die Möglichkeit, sich durch gute Leistungen und spezielle
-Aufgaben einen Zusatzverdienst zu erarbeiten.
-§ 19
-Schäden
-1
-Der Bewohner haftet dem MZjE Arxhof für absichtlich oder grobfahrlässig
-durch ihn verursachten Schaden an Sachen, Mobilien und Immobilien.
-2
-Zur Schadensbehebung wird auf die finanziellen Mittel des Bewohners zurückgegriffen. In Härtefällen kann die Direktion den Schadenersatz begrenzen.
-§ 20
-Briefverkehr
-1
-Der Bewohner kann unbeschränkt Briefe empfangen und absenden.
-2
-Der eingehende Briefverkehr wird grundsätzlich durch den Bewohner in Anwesenheit eines Mitarbeitenden geöffnet.
-3
-Der ausgehende Briefverkehr unterliegt keiner Zensur oder Kontrolle. Ausge nommen sind Stichproben aus Gründen der Deliktprävention.
-4
-Wird ein ausgehender Brief aus Sicherheitserwägungen beschlagnahmt, so
-sind der Bewohner und der Direktor oder die Direktorin zu unterrichten.
-5
-Der Zugang zu elektronischem Briefverkehr und zu elektronischer Kommunikation ist nicht gewährleistet. Ansonsten gelten die gleichen Regeln wie beim
-Briefverkehr.
-§ 21
-Besuche und Urlaube
-1
-Der Bewohner ist berechtigt, wöchentlich Besuche zu empfangen. Ausge nommen sind Personen, die dem alten kriminellen Milieu angehören.
-2
-Die Besuchszeit beträgt höchstens 4 Stunden.
-3
-Der Bewohner hat Anrecht auf Urlaube (Ausgänge und Übernachtungen).
-Das Ausmass an Ausgängen ist von der Entwicklung des Bewohners abhän gig. Einzelheiten werden in der Hausordnung und im Trainingsprogramm für
-Ausgänge geregelt.
-4
-Bei Missbrauch oder aus Sicherheitserwägungen können das Besuchsrecht
-und das Recht auf Urlaube aufgehoben oder eingeschränkt werden.
-§ 22
-Recht auf Information
-1
-Dem Bewohner wird Gelegenheit geboten, sich durch Zeitungslektüre sowie
-durch Radio- und Fernsehsendungen zu informieren.
-2
-Der Medienkonsum wird aus pädagogischen Gründen reguliert.
-§ 23
-Recht auf Aussprache
-1
-Der Bewohner kann mit allen Mitarbeitenden und Bewohnern eine Aussprache verlangen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
@@ -352,21 +334,81 @@ GS 2014.008
 
 266.11
 
+§ 19
+Schäden
+1
+Der Eingewiesene haftet dem MZjE Arxhof für absichtlich oder grobfahrlässig
+durch ihn verursachten Schaden an Mobilien und Immobilien. *
+2
+Zur Schadensbehebung wird auf die finanziellen Mittel des Eingewiesenen
+zurückgegriffen. In Härtefällen kann die Direktion des MZjE Arxhof Teilforderungen erlassen. *
+§ 20
+Briefverkehr
+1
+Der Bewohner kann unbeschränkt Briefe empfangen und absenden.
+2
+Der eingehende Briefverkehr wird grundsätzlich durch den Bewohner in Anwesenheit eines Mitarbeitenden geöffnet.
+3
+Der ausgehende Briefverkehr unterliegt keiner Zensur oder Kontrolle. Ausgenommen sind Stichproben aus Gründen der Deliktprävention oder der Sicherheit. *
+4
+Wird ein ausgehender Brief aus Sicherheitserwägungen sichergestellt, so
+sind der Eingewiesene und der Direktor oder die Direktorin zu unterrichten, der
+oder die den Brief weiterleiten oder konfiszieren kann. *
+5
+Der Zugang zu elektronischem Briefverkehr und zu elektronischer Kommunikation ist nicht gewährleistet. *
+§ 21
+Besuche und Urlaube
+1
+Der Eingewiesene ist berechtigt, wöchentlich Besuche zu empfangen. Besuche von Personen, welche sich negativ auf den Entwicklungsprozess auswirken, können ausgeschlossen werden. Auf den Schutz der Familie wird Rücksicht genommen. *
+2
+Die Besuchszeit beträgt für jeden Eingewiesenen höchstens 4 Stunden pro
+Woche. *
+3
+Eingewiesene der Stammpavillons, der Aussenwohngruppe und der Wohnexternate haben Anspruch auf Urlaube (Ausgänge und Übernachtungen). Das
+Ausmass an Ausgängen und Urlauben ist von der Entwicklung des Eingewiesenen abhängig. Einzelheiten werden in der Hausordnung und im Trainingsprogramm für Ausgänge geregelt. *
+4
+Eingewiesene, die sich in der Eintrittsabteilung befinden, haben keinen Anspruch auf Ausgänge und Urlaube. *
+5
+Bei Missbrauch oder aus Sicherheitserwägungen können das Besuchsrecht
+und das Recht auf Urlaube aufgehoben oder eingeschränkt werden. *
+§ 22
+Recht auf Information
+1
+Dem Eingewiesenen wird Gelegenheit geboten, sich durch Zeitungslektüre
+sowie durch Radio- und Fernsehsendungen zu informieren. *
+2
+Der Medienkonsum wird aus pädagogischen Gründen reguliert.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+8
+
+266.11
+
+§ 23
+Recht auf Aussprache
+1
+Der Eingewiesene kann mit allen Mitarbeitenden und anderen Eingewiesenen
+eine Aussprache verlangen. *
+
 5 Freiheitsbeschränkende Massnahmen
 § 24
 Definition
 1
-Als freiheitsbeschränkende Massnahmen gelten Disziplinarmassnahmen, Sicherungsmassnahmen und Zwangsmittel.
+Als freiheitsbeschränkende Massnahmen gelten Disziplinarmassnahmen, Sicherungsmassnahmen und Zwangsmittel sowie das Time-out (Rückversetzung
+in die Eintrittsabteilung). *
 § 25
 Grundsatz und Zielsetzung
 1
-Die Achtung der Würde und der Individualität des Bewohners sowie der
-Schutz vor Gewalt, Diskriminierung, Drogen und Alkohol sind gewährleistet.
+Das Zusammenleben wird durch die internen Regelungen namentlich wie die
+Hausordnung, das Behandlungskonzept und die Kardinalregeln bestimmt. *
 2
-Die Freiheit eines Bewohners darf nur insoweit beschränkt werden, als es
-das sozialtherapeutische oder das überwiegende öffentliche Interesse erfordert.
+Die Achtung der Würde, der Individualität und des Entwicklungsstandes des
+Eingewiesenen sowie der Schutz vor Gewalt, Diskriminierung, Drogen und Alkohol sind gewährleistet. *
 3
-Das Zusammenleben wird durch die Hausordnung und durch die Kardinalregeln bestimmt.
+Die Freiheit eines Eingewiesenen darf nur insoweit beschränkt werden, als es
+das sozialtherapeutische oder das überwiegende öffentliche Interesse erfordert. *
 § 26
 Subsidiarität der Massnahmen
 1
@@ -380,57 +422,99 @@ freiheitsbeschränkenden Massnahmen geschult und sensibilisiert.
 § 28
 Kontrollen und Durchsuchungen
 1
-Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können folgende Kontrollen und Durchsuchungen anordnen:
-a.
-Kontrolle der persönlichen Gegenstände: beim Auffinden verbotener Gegenstände (gemäss Hausordnung) können diese konfisziert werden;
-b.
-oberflächliche Leibesvisitation;
-c.
-Atemluftkontrolle;
-d.
-Urinprobe.
+Die Direktion des MZjE Arxhof oder von ihr im Rahmen eines Reglements bezeichnete Mitarbeitende können bei Verdacht auf Verbergen unerlaubter Gegenstände folgende Kontrollen und Durchsuchungen anordnen: *
+a. * Kontrolle der persönlichen Gegenstände;
+b. * Zimmerkontrolle;
+c. * oberflächliche Leibesvisitation.
+d. * …
 2
-Die oberflächliche Leibesvisitation und die Urinprobe werden durch eine
-gleichgeschlechtliche Person, allenfalls unter Beizug einer Drittperson, in einem abgesonderten Raum unter Ausschluss anderer Personen durchgeführt
-bzw. abgenommen.
-§ 29
-Blutprobe und intime Leibesvisitation
-1
-Bei Verdacht auf Verbergen unerlaubter Gegenstände oder auf Konsum unerlaubter Substanzen kann die Direktion des MZjE Arxhof Blutproben und intime Leibesvisitationen anordnen.
+Beim Auffinden von gemäss Hausordnung verbotenen Gegenständen können
+diese durch die Direktion des MZjE Arxhof konfisziert werden. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
 
 266.11
 
-8
+9
+
+§ 29
+Blutprobe und intime Leibesvisitation
+1
+Bei Verdacht auf Verbergen unerlaubter Gegenstände oder auf Konsum und
+Besitz unerlaubter Substanzen können die Direktion des MZjE Arxhof oder von
+ihr im Rahmen eines Reglements bezeichnete Mitarbeitende folgende Massnahmen anordnen: *
+a. * oberflächliche und intime Leibesvisitationen;
+b. * Blutproben;
+c. * Atemluftkontrollen;
+d. * Urin- und Haarprobe.
 2
-
-Die intime Leibesvisitation wird durch einen Arzt durchgeführt.
-
+Die Leibesvisitation und die Urinprobe werden durch eine gleichgeschlechtliche Person, allenfalls unter Beizug einer Drittperson, in einem abgesonderten
+Raum unter Ausschluss anderer Personen durchgeführt bzw. abgenommen. *
+3
+Blutproben und intime Leibesvisitation bedürfen der Zustimmung der Direktion des MZjE Arxhof. Die intime Leibesvisitation wird durch einen Arzt durchgeführt. *
 § 30
 Besondere Sicherungsmassnahmen
 1
-Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können bei Bedrohung bzw. Gefahr von Gewaltanwendung gegenüber Dritten,
-sich selbst oder Sachen sowie bei Verweigerung bzw. fehlender Führbarkeit
-als besondere Sicherungsmassnahme die Polizei beiziehen.
-§ 31
-Einschlusszimmer
-1
-Einschliessungen über Nacht können vorgenommen werden, wenn neu aufgenommene Bewohner eine der in Art. 64 Abs. 1 des Schweizerischen Strafgesetzbuchs aufgezählten Straftaten begangen haben oder wenn eine hohe
-Fluchtgefahr gegeben ist und damit die Gefahr besteht, dass sich der Bewoh ner der Massnahme entzieht.
+Die Direktion des MZjE Arxhof oder von ihr bezeichnete Mitarbeitende können als besondere Sicherungsmassnahme die Polizei beiziehen: *
+a. * bei Bedrohung bzw. Gefahr von Gewaltanwendung gegenüber Dritten,
+sich selbst oder Sachen oder
+*
+b.
+bei Flucht oder
+c. * bei Verweigerung bzw. fehlender Führbarkeit.
+§ 31 *
+
+…
+
 § 32
 Disziplinartatbestände
 1
-Verletzt der Bewohner seine Pflichten in schwerwiegender Weise oder verstösst er gegen eine der Kardinalregeln, kann er disziplinarisch belangt werden.
+Verletzt der Eingewiesene seine Pflichten in schwerwiegender Weise (massive oder anhaltende Regelverstösse oder anhaltende Unführbarkeit) oder verstösst er gegen eine der Kardinalregeln, kann er disziplinarisch sanktioniert
+werden. *
 2
-Versuch, Anstiftung und Gehilfenschaft können ebenfalls geahndet werden.
+Insbesondere können Disziplinarmassnahmen angeordnet werden, wenn der
+Eingewiesene: *
+a. * körperliche, sexuelle oder massive verbale Gewalt gegenüber Mitarbeitenden oder anderen Eingewiesenen ausübt;
+b. * Waffen, waffenähnliche, zur Verwendung als Waffen taugliche oder andere gefährliche Gegenstände einführt, sie von Dritten entgegennimmt, sie
+herstellt oder besitzt;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+10
+
+266.11
+
+c. *
+
+Betäubungsmittel, Alkohol, nicht ärztlich verschriebene rezeptpflichtige
+oder unerlaubte Medikamente einführt, besitzt, konsumiert oder damit
+handelt;
+Mitmenschen diskriminiert oder beleidigt;
+eine Straftat verübt;
+das Areal unerlaubt verlässt;
+nicht bewilligte Geldbeträge einführt, sie von Dritten entgegennimmt,
+besitzt oder weitergibt;
+Einrichtungen und andere Gegenstände vorsätzlich oder grobfahrlässig
+beschädigt und dabei einen erheblichen Schaden verursacht;
+die Ordnung und Sicherheit des Betriebs erheblich stört oder gefährdet;
+den Anweisungen und Ermahnungen der Mitarbeitenden wiederholt zuwiderhandelt.
+
+d. *
+e. *
+f. *
+g. *
+h. *
+i. *
+j. *
+
 § 33
 Disziplinarmassnahmen
 1
 Disziplinarmassnahmen sind:
-a.
-die Verlegung in das Besinnungszimmer;
+a. * die Verlegung in das Besinnungszimmer im offenen Vollzug;
 b.
 der schriftliche Verweis;
 c.
@@ -441,71 +525,102 @@ der Disziplinararrest.
 § 34
 Rechtliches Gehör
 1
-Der Bewohner ist vor der Anordnung einer Disziplinarmassnahme anzuhören.
+Dem Eingewiesenen ist vor der Anordnung einer Disziplinarmassnahme das
+rechtliche Gehör zu gewähren. *
 § 35
 Verlegung in das Besinnungszimmer
 1
-Der Bewohner darf das Besinnungszimmer während seiner Freizeit nur mit
-Erlaubnis des Mitarbeiters oder der Mitarbeiterin für kurze Zeit verlassen.
+Während des Aufenthalts in einem offenen Stammpavillon können Eingewiesene in ein speziell eingerichtetes unverschlossenes Zimmer verlegt werden,
+wenn sich die Führbarkeit des Eingewiesenen als deutlich verringert erweist. *
 2
-Der Mitarbeiter oder die Mitarbeiterin kann die Verlegung in das Besinnungs zimmer für längstens 3 Tagen anordnen. Die Anordnung muss innert 12 Stunden von der Direktion genehmigt werden.
+Der Eingewiesene darf das Besinnungszimmer während seiner Freizeit nur
+mit Erlaubnis des Mitarbeitenden für kurze Zeit verlassen. Die Betreuung mindestens in der Stunde vor der Nachtruhe durch sozialpädagogische Mitarbeitende ist sichergestellt. *
+3
+Der zuständige Tageskoordinator oder die Tageskoordinatorin kann die Verlegung in das Besinnungszimmer für längstens 24 Stunden anordnen. Die Anordnung muss innert 12 Stunden vom Direktor oder in seiner Abwesenheit einem anderen Mitglied der Direktion des MZjE Arxhof bestätigt werden. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
 
-9
+11
 
 266.11
 
 § 36
 Disziplinararrest
 1
-Der Disziplinararrest wird durch die Einschliessung in einer besonders gesicherten Zelle ausserhalb des MZjE Arxhof vollzogen, in der Regel in der Ju gendabteilung des Untersuchungsgefängnisses Basel-Stadt.
+Der Disziplinararrest wird durch die Einschliessung in einer besonders gesicherten Zelle vollzogen, in der Regel in der Jugendabteilung des Untersu chungsgefängnisses Basel-Stadt. *
 2
-In der Regel wird der Eingeschlossene in der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt von Mitarbeitenden des MZjE Arxhof betreut.
+Kurze Disziplinararreste können auch in einer dafür vorgesehenen Zelle innerhalb der Eintrittsabteilung des MZjE Arxhof oder ausnahmsweise in einem
+der Gefängnisse Basel-Landschaft vollzogen wegen. *
 3
-Der Disziplinararrest darf nicht länger als 20 Tage dauern.
+In der Jugendabteilung des Untersuchungsgefängnisses Basel-Stadt wird der
+Eingeschlossene von Mitarbeitenden des MZjE Arxhof betreut. Bei anderweitiger Unterbringung sorgt das MZjE Arxhof für eine angemessene Betreuung. *
 4
-Zuständig für die Anordnung des Disziplinararrests bis zu 3 Tagen ist der Direktor oder die Direktorin, in seiner oder ihrer Abwesenheit ein Mitglied der Direktion.
+Der Disziplinararrest darf nicht länger als 20 Tage dauern. Bei im Rahmen
+des Jugendstrafrechts Eingewiesenen beträgt die Maximaldauer 7 Tage. *
 5
-Über Disziplinararreste bis zu 10 Tagen entscheidet der Delegiertenrat und
-über eine Verlängerung von bis zu weiteren 10 Tagen entscheidet, auf Antrag
-der Direktion, ebenfalls der Delegiertenrat.
+Zuständig für die Anordnung des Disziplinararrests ist die Direktion des
+MZjE Arxhof. *
 § 37
 
 Zuständigkeit zur Anordnung von anderen Disziplinarmassnahmen
 1
-Zuständig zur Anordnung des schriftlichen Verweis und zur Einschränkung
-oder zum Entzug des Besuchs- und Urlaubsrechts ist der Direktor oder die Di rektorin des MZjE Arxhof.
+Zuständig zur Anordnung des schriftlichen Verweises und zur Einschränkung
+oder zum Entzug des Besuchs- und Urlaubsrechts ist der Direktor oder die Direktorin des MZjE Arxhof. *
 § 38
 Beschwerden gegen die Disziplinarmassnahmen
 1
-Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Buchstaben a-c kann innert 10 Tagen beim Delegiertenrat Beschwerde erhoben werden.
+Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Bst. a kann
+innert 5 Tagen schriftlich und begründet bei der Direktion des MZjE Arxhof Beschwerde erhoben werden. Gegen deren Entscheid kann innert 10 Tagen
+schriftlich und begründet bei der Sicherheitsdirektion Beschwerde erhoben
+werden. *
 2
-Gegen Entscheide des Delegiertenrats kann innert 10 Tagen bei der Sicherheitsdirektion Beschwerde erhoben werden.
+Gegen die Anordnung der Disziplinarmassnahmen gemäss § 33 Bst. b–d
+kann innert 10 Tagen schriftlich und begründet bei der Sicherheitsdirektion Beschwerde erhoben werden. *
 3
-Gegen Entscheide zur Anordnung des Disziplinararrests kann innert 10 Tagen bei der Sicherheitsdirektion Beschwerde erhoben werden.
+…*
 4
-Der Direktor oder die Direktorin kann die aufschiebende Wirkung einer Beschwerde entziehen, wenn der sofortige Vollzug aus Sicherheits- oder Ordnungsgründen erforderlich ist.
+…*
 § 39
 Andere Beschwerden
 1
-.Fühlt sich ein Bewohner ungerecht behandelt oder macht er andere Unzulänglichkeiten geltend, so kann er dies jederzeit seinen Vorgesetzten oder dem
-Direktor oder der Direktorin vorbringen.
+Fühlt sich ein Eingewiesener ungerecht behandelt oder macht er andere Unzulänglichkeiten geltend, so kann er dies beim Vorgesetzten oder dem zuständigen Bereichsleiter vorbringen. *
 2
-Dem Anzeigenden ist Auskunft über die Erledigung der Beschwerde zu erstatten.
-3
-Gegen Entscheide der Direktors oder der Direktorin kann innert 10 Tagen bei
-der Sicherheitsdirektion Beschwerde erhoben werden.
+Es ist ihm innert angemessener Zeit Auskunft über die Erledigung der Beschwerde zu erstatten. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
 
-10
+12
 
 266.11
+
+3
+
+Gegen Entscheide der Mitarbeitenden oder der Bereichsleiter kann innert
+10 Tagen bei der Direktion des MZjE Arxhof schriftlich und begründet Beschwerde erhoben werden. Gegen deren Entscheid kann innert 10 Tagen bei
+der Sicherheitsdirektion schriftlich und begründet Beschwerde erhoben werden. *
+§ 39a * Time-out (Rückversetzung in die Eintrittsabteilung)
+1
+Befindet sich ein Eingewiesener in einem offenen Bereich des MZjE Arxhof
+und bestehen aufgrund seines Verhaltens erhebliche Zweifel, ob die Massnahme fortgesetzt werden kann, kann die Direktion des MZjE Arxhof in Absprache
+mit der einweisenden Behörde aus pädagogischen Gründen ein vorübergehendes Time-out (Rückversetzung in die Eintrittsabteilung) verfügen.
+2
+Time-outs dienen als Interventionsmöglichkeit bei stagnierenden, wiederholt
+rückfälligen oder abbruchgefährdeten Entwicklungsverläufen.
+3
+Das Time-out ist zeitlich zu befristen und dauert im Regelfall 4 Wochen. Es
+kann jedoch um maximal 2-mal 2 Wochen verlängert werden, wenn eine Rückkehr in den offenen Vollzug noch nicht möglich erscheint.
+4
+Gegen Entscheide betreffend Time-out kann innert 10 Tagen bei der Sicherheitsdirektion schriftlich und begründet Beschwerde erhoben werden.
+§ 39b * Aufschiebende Wirkung
+1
+Beschwerden gegen Entscheide betreffend Disziplinarmassnahmen kommt
+keine aufschiebende Wirkung zu, wenn der sofortige Vollzug aus Sicherheitsoder Ordnungsgründen erforderlich ist.
+2
+Die Beschwerdeinstanz kann auf Gesuch hin die aufschiebende Wirkung anordnen.
 
 6 Arxhofkommission
 § 40
@@ -521,6 +636,15 @@ a.
 der Generalsekretär oder die Generalsekretärin der Sicherheitsdirektion;
 b.
 der Direktor oder die Direktorin des MZjE Arxhof.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+13
+
+266.11
+
 § 41
 Aufgaben
 1
@@ -551,7 +675,7 @@ GS 2014.008
 
 266.11
 
-11
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -574,13 +698,1177 @@ Erstfassung
 
 GS 2014.008
 
+29.05.2018
+
+01.01.2019
+
+Erlasstitel
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 1 Abs. 5
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 2 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 4 Abs. 1, lit. d.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 6 Abs. 2, lit. b.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 8 Abs. 4
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 8 Abs. 5
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 8 Abs. 6
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 9 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 9 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 9 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 10 Abs. 3
+
+aufgehoben
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 11a
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3, lit. a.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3, lit. b.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3, lit. c.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3, lit. d.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3, lit. e.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 3, lit. f.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 5
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 6
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 7
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 14 Abs. 9
+
+geändert
+
+GS 2018.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.008
 
 266.11
 
-12
+15
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+29.05.2018
+
+01.01.2019
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 15 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 15 Abs. 3
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 15a
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 17 Abs. 3
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 18
+
+Titel geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 18 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 20 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 20 Abs. 4
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 20 Abs. 5
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 21 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 21 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 21 Abs. 4
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 21 Abs. 5
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 22 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 23 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 24 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 25 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 25 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 28 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 28 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 28 Abs. 1, lit. c.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 28 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 28 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 29 Abs. 3
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 30 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 30 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2018.036
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+266.11
+
+16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+29.05.2018
+
+01.01.2019
+
+§ 30 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 30 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 31
+
+aufgehoben
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. h.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. i.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 32 Abs. 2, lit. j.
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 33 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 34 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 35 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 35 Abs. 3
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 36 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 36 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 36 Abs. 4
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 36 Abs. 5
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 37 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 38 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 38 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 38 Abs. 3
+
+aufgehoben
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 38 Abs. 4
+
+aufgehoben
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 39 Abs. 2
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 39 Abs. 3
+
+geändert
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 39a
+
+eingefügt
+
+GS 2018.036
+
+29.05.2018
+
+01.01.2019
+
+§ 39b
+
+eingefügt
+
+GS 2018.036
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+266.11
+
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -602,6 +1890,1170 @@ Erlass
 Erstfassung
 
 GS 2014.008
+
+Erlasstitel
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 1 Abs. 5
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 2 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 2 Abs. 1, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 2 Abs. 1, lit. e.
+
+29.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.036
+
+§ 4 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 4 Abs. 1, lit. d.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 5 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 5 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 6 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 6 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 6 Abs. 2, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 8 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 8 Abs. 4
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 8 Abs. 5
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 8 Abs. 6
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 9 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 9 Abs. 1, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 9 Abs. 1, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 9 Abs. 1, lit. c.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 10 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.036
+
+§ 11 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 11 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 11a
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 14 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3, lit. c.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3, lit. d.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3, lit. e.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 3, lit. f.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 5
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 6
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 7
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 14 Abs. 9
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+266.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 15 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 15 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 15 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 15a
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 16 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 17 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 18
+
+29.05.2018
+
+01.01.2019
+
+Titel geändert
+
+GS 2018.036
+
+§ 18 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 18 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 18 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 19 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 19 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 20 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 20 Abs. 4
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 20 Abs. 5
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 21 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 21 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 21 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 21 Abs. 4
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 21 Abs. 5
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 22 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 23 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 24 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 25 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 25 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 25 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 28 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 28 Abs. 1, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 28 Abs. 1, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 28 Abs. 1, lit. c.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 28 Abs. 1, lit. d.
+
+29.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.036
+
+§ 28 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 29 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 29 Abs. 1, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 29 Abs. 1, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 29 Abs. 1, lit. c.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 29 Abs. 1, lit. d.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 29 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 29 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 30 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 30 Abs. 1, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.008
+
+266.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 30 Abs. 1, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 30 Abs. 1, lit. c.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 31
+
+29.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.036
+
+§ 32 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 32 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. b.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. c.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. d.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. e.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. f.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. g.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. h.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. i.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 32 Abs. 2, lit. j.
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 33 Abs. 1, lit. a.
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 34 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 35 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 35 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 35 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 36 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 36 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 36 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 36 Abs. 4
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 36 Abs. 5
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 37 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 38 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 38 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 38 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.036
+
+§ 38 Abs. 4
+
+29.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.036
+
+§ 39 Abs. 1
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 39 Abs. 2
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 39 Abs. 3
+
+29.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.036
+
+§ 39a
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
+
+§ 39b
+
+29.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.036
 
 * Änderungstabellen am Schluss des Erlasses
 
