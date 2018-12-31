@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "365.21"
 title: "Verordnung über die Handschin-Stiftung"
 lang: "de"
-version: "1999-09-07"
-source: "https://bl.clex.ch/api/de/texts_of_law/365.21/versions/489/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/365.21/versions/2372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2644"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Handschin-Stiftung
 
-Vom 09.03.1993 (Stand 07.09.1999)
+Vom 09.03.1993 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft erlässt für das von Heinrich Handschin durch Testament vom 20. Oktober 1892 dem Kanton vermachte Stiftungsvermögen folgende Verordnung:
 
@@ -40,9 +40,11 @@ Der Regierungsrat des Kantons Basel-Landschaft erlässt für das von Heinrich Ha
 
 <sup>4</sup> Bei der Festsetzung von Stipendien oder Förderungsbeiträgen berücksichtigt die Kommission neben Begabung und Einsatz der Bewerberinnen und Bewerber auch die finanzielle Gesamtsituation, insbesondere Einkommen und Vermögen der Bewerberin oder des Bewerbers oder der Eltern, Alter, Wohnort und Ausbildungsort, Schulkosten und bisherige Tätigkeit.
 
-###### § 4 \* Vermögensanlage
+###### § 4 \* Vermögensanlage und Rechnungslegung \*
 
 <sup>1</sup> Über die Anlage des Stiftungsvermögens entscheidet die Verwaltungskommission.
+
+<sup>2</sup> Die Jahresrechnung besteht aus Bilanz und Erfolgsrechnung. Es gelten sinngemäss die Rechnungslegungsgrundsätze nach kantonalem Finanzhaushaltsrecht. \*
 
 ###### § 5 Kontrollstelle
 
@@ -64,6 +66,8 @@ GS 31.190
 |---|---|---|---|---|
 | 09.03.1993 | 01.04.1993 | Erlass | Erstfassung | GS 31.190 |
 | 07.09.1999 | 07.09.1999 | § 4 | totalrevidiert | GS 33.772 |
+| 22.01.2019 | 01.01.2019 | § 4 | Titel geändert | GS 2019.003 |
+| 22.01.2019 | 01.01.2019 | § 4 Abs. 2 | eingefügt | GS 2019.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -71,6 +75,8 @@ GS 31.190
 |---|---|---|---|---|
 | Erlass | 09.03.1993 | 01.04.1993 | Erstfassung | GS 31.190 |
 | § 4 | 07.09.1999 | 07.09.1999 | totalrevidiert | GS 33.772 |
+| § 4 | 22.01.2019 | 01.01.2019 | Titel geändert | GS 2019.003 |
+| § 4 Abs. 2 | 22.01.2019 | 01.01.2019 | eingefügt | GS 2019.003 |
 
 [^1]: A 1894 II 443, SGS 365.21
 [^2]: SGS 365.22
