@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/173985/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/173986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département chargé de la surveillance des communes (3) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ciaprès : la loi), et du présent règlement.
+1 Le département chargé de la surveillance des communes (4) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ciaprès : la loi), et du présent règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
 3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
 a) les règlements adoptés par l’Association des communes genevoises;
@@ -87,10 +87,20 @@ Art. 14 Désignation du maire
 2 Le président du conseil prend le titre de maire.
 Art. 15 Délégation de compétences
 Dans les communes jusqu’à 3 000 habitants, le maire transmet au département le procès-verbal fixant la répartition des fonctions entre lui-même et ses adjoints.
+Art. 15A(2) Traitement et indemnités alloués aux magistrats communaux
+1 En application de l'article 47A de la loi, les montants bruts mensuels minimum impératifs du traitement ou de l'indemnité des magistrats communaux, sur une base de 12 versements
+par année, sont les suivants :
+
+a) 3 000 francs pour les maires des communes de moins de 3 000 habitants;
+b) 2 000 francs pour les adjoints;
+c) 5 000 francs pour les conseillers administratifs;
+d) 8 000 francs pour les conseillers administratifs des communes de plus de 50 000 habitants;
+e) 15 000 francs pour les conseillers administratifs de la Ville de Genève.
+2 Dans le cadre de leurs rapports de droit public, les dispositions fédérales relatives à la prévoyance professionnelle et à l'assurance en cas d'accident sont applicables.
+3 Les magistrats communaux doivent faire l'objet d'une couverture d'assurance pour perte de gain en cas d'absence pour raison de maladie ou de grossesse.
 Art. 16 Absence
 1 Le maire d’une commune de moins de 3 000 habitants informe le département s’il s’absente de sa commune pour une durée dépassant 1 mois ou s’il est momentanément empêché
 d’exercer ses fonctions.
-
 2 Il indique le nom de l’adjoint à qui il a délégué ses fonctions.
 3 Cette délégation de compétences doit être approuvée par le Conseil d’Etat.
 Art. 17 Démission ou décès
@@ -163,6 +173,7 @@ h) fournit, pour les crédits d'engagement ouverts depuis plus de 5 ans et non e
 i) justifie l’utilisation et les dépassements de crédits budgétaires.
 Art. 29 Etat du capital propre
 Le tableau des capitaux propres indique les causes du changement du capital propre.
+
 Art. 30 Tableau des provisions
 1 Toutes les provisions existantes doivent être indiquées dans le tableau des provisions.
 2 Les provisions doivent être classées par catégories.
@@ -173,7 +184,6 @@ c) une présentation de l'état de la provision en francs à la fin de l’anné
 d) un commentaire sur la variation de la provision.
 4 Les provisions peuvent être présentées par compte de 2 positions de fonction et de 2 positions de nature.
 Art. 31 Tableau des participations
-
 1 Les participations en capital, ainsi que les organisations que la commune influence de façon déterminante, doivent être inscrites dans le tableau des participations.
 2 Le tableau des participations indique pour chaque organisation :
 a) le nom et la forme juridique de l’organisation;
@@ -252,6 +262,7 @@ d'amortissement doit être estimée et mentionnée dans la délibération ouvran
 7 L’amortissement des investissements du patrimoine administratif portés à l’actif du bilan doit être effectué dans les délais suivants :
 a) 40 ans pour les terrains non bâtis, soit les parcs publics, les cimetières et les forêts;
 b) 40 ans pour les ouvrages d'assainissement, les canalisations et les corrections des cours d'eau;
+
 c) 30 ans pour les travaux de génie civil, notamment les routes;
 d) 30 ans pour les bâtiments et les constructions neufs y compris la valeur du terrain ainsi que les rénovations lourdes;
 e) 15 ans pour les véhicules spéciaux;
@@ -264,7 +275,6 @@ k) 5 ans pour les planifications locales ou régionales ainsi que les frais de c
 l) 5 ans pour les subventions d'investissement versées à des entités privées;
 m) 4 ans pour les systèmes informatiques et de communication;
 n) 1 an pour les crédits d'étude non suivis de réalisation et les frais de concours liés à un objet non suivis de réalisation;
-
 o) les crédits d'étude suivis de réalisation et les frais de concours liés à un objet suivis de réalisation doivent être amortis avec le crédit principal correspondant;
 p) les subventions d'investissement versées à des entités publiques doivent être amorties par analogie selon les durées d'amortissement prévues aux lettres a à o;
 q) les prêts et les participations permanentes du patrimoine administratif ne sont amortissables que si la solvabilité des débiteurs ou le rendement l’exigent.
@@ -288,7 +298,7 @@ i) aucun intérêt n'est dû sur les préfinancements propres.
 Art. 43 Evaluation des capitaux de tiers
 Les capitaux de tiers sont évalués à la valeur nominale.
 Art. 44 Evaluation des ducroires fiscaux et des recettes fiscales
-1 Les recettes fiscales sont comptabilisées selon le principe de la délimitation des impôts. A cet effet, le département des finances et des ressources humaines (2) remet chaque année
+1 Les recettes fiscales sont comptabilisées selon le principe de la délimitation des impôts. A cet effet, le département des finances et des ressources humaines (3) remet chaque année
 les résultats des recettes fiscales, des charges liées à la fiscalité et des créances fiscales qui doivent être intégralement enregistrées dans les comptes par les communes.
 2 La comptabilisation d'une provision sur les estimations fiscales est tolérée à condition qu'elle respecte les normes fixées par le département.
 3 Les ducroires sur les créances fiscales doivent respecter les normes fixées par le département.
@@ -340,6 +350,7 @@ Section 3 Plan d’investissement
 Art. 52 Présentation
 1 Le plan d’investissement doit être établi chaque année et présenté au conseil municipal en même temps que le budget; il n’est pas soumis au vote.
 2 Le plan d'investissement suit la classification fonctionnelle et la classification par nature du plan comptable MCH2 édité par le département.
+
 3 Il comprend :
 a) les tranches de dépenses et de recettes de l’année à valoir sur les crédits d’engagement du patrimoine administratif déjà votés par le conseil municipal selon le principe du
 produit brut;
@@ -350,7 +361,6 @@ Art. 53 Transmission au département
 Le plan d’investissement est transmis au département pour information.
 
 Section 4 Douzièmes provisionnels
-
 Art. 54 Douzièmes provisionnels
 1 Lorsque le budget de fonctionnement n’est pas approuvé par le conseil municipal avant le 31 décembre, les charges de fonctionnement sont engagées sur la base et en proportion
 des montants figurant au budget de l'année précédente.
@@ -410,7 +420,7 @@ Art. 63 Signature collective à deux
 1 Les ordres relatifs aux opérations financières que la commune effectue auprès des établissements dans lesquels elle détient un compte doivent comporter la signature collective à
 deux.
 2 La liste des personnes autorisées à signer collectivement à deux, sur laquelle figure un modèle de signatures, est adressée au département pour information ainsi qu'au département
-des finances et des ressources humaines (2) dans le cadre de la tenue des comptes.
+des finances et des ressources humaines (3) dans le cadre de la tenue des comptes.
 
 Section 1 Contrôles par le conseil municipal
 Art. 64 Commission des finances
@@ -424,6 +434,7 @@ d) l'examen des comptes annuels.
 
 Section 2 Contrôles par le département
 Art. 65 Contenu du contrôle
+
 1 Le département est compétent pour contrôler si les charges, les dépenses et les placements du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi, sont couverts par le
 budget ou par des crédits d’engagement votés par le conseil municipal.
 2 Le département peut procéder à des contrôles comptables dans les communes.
@@ -432,7 +443,6 @@ Si le département constate une irrégularité dans la gestion ou la tenue des c
 l'entreprise de révision par un rapport écrit.
 Art. 67 Délai
 Le département impartit au conseil administratif ou au maire un délai pour régulariser la situation.
-
 Art. 68 Décision du Conseil d’Etat
 Si, à l’échéance de ce délai, la régularisation n’est pas intervenue, le département informe le Conseil d’Etat qui prend les mesures légales appropriées.
 
@@ -489,14 +499,17 @@ Entrée en vigueur
 01.01.2018
 
 26.07.2017
+18.04.2018
 04.09.2018
 15.11.2018
 
 05.08.2017
+01.01.2019
 04.09.2018
 15.11.2018
 
 Modifications :
 1. n. : 1/3i, 6A
-2. n.t. : rectification selon 7C/1, B 2 05 (44/1, 63/2)
-3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+2. n. : 15A
+3. n.t. : rectification selon 7C/1, B 2 05 (44/1, 63/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
