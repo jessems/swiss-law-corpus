@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "147.1"
 title: "Gesetz über Aktenführung und Archivierung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/147.1/versions/2317/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/147.1/versions/2505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Aktenführung und Archivierung
 
 (GAA)
 
-vom 19.04.2011 (Stand 01.01.2018)
+vom 19.04.2011 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -67,6 +67,8 @@ als Gesetz:[^2]
 
 <sup>2</sup> Es kann allgemeine fachtechnische Richtlinien über Aktenführung und Archivierung erlassen.
 
+<sup>3</sup> Fachtechnische Richtlinien des Staatsarchivs mit Bezug zur elektronischen Geschäftsverwaltung werden im Einvernehmen mit dem für die elektronische Geschäftsverwaltung zuständigen Departement[^4] erlassen.\*
+
 ###### Art. 5 Gemeindearchive
 
 <sup>1</sup> Die Gemeinde führt das Gemeindearchiv. Sie kann durch Vereinbarung mit einer anderen Gemeinde ein gemeinsames Gemeindearchiv schaffen.
@@ -113,11 +115,18 @@ als Gesetz:[^2]
 
 ###### Art. 10 Aktenführung
 
-<sup>1</sup> Das öffentliche Organ ist für die Aktenführung verantwortlich.
+<sup>1</sup> Das öffentliche Organ ist für die Aktenführung verantwortlich. Die Aktenführung kann elektronisch erfolgen.\*
 
-<sup>2</sup> Es stellt sicher, dass die wesentlichen Arbeitsschritte und das Ergebnis der Geschäftsvorgänge aus den Unterlagen ersichtlich und nachvollziehbar sind.
+<sup>1<sup>bis</sup></sup> Die fachtechnischen Richtlinien legen die Anforderungen an die elektronische Aktenführung und an die Umwandlung physischer Unterlagen in elektronische Unterlagen fest. Die nach diesen Richtlinien elektronisch erfassten Unterlagen können als Original gelten.\*
 
-<sup>3</sup> Es bewahrt die Unterlagen bis zum Vollzug des Entscheids des zuständigen Archivs über deren Archivwürdigkeit auf.
+<sup>2</sup> Das öffentliche Organ stellt sicher, dass die wesentlichen Arbeitsschritte und das Ergebnis der Geschäftsvorgänge aus den Unterlagen ersichtlich und nachvollziehbar sind. Es garantiert Echtheit und Vollständigkeit der Unterlagen. Zudem trifft es organisatorische und technische Massnahmen zur Sicherung der Unterlagen vor Verlust und Entwendung sowie unbefugter Kenntnisnahme und unbefugtem Bearbeiten.\*
+
+<sup>2<sup>bis</sup></sup> Eine Bearbeitung von Personendaten sowie von besonders schützenswerten Personendaten und Persönlichkeitsprofilen ist zulässig, wenn sie:\*
+
+- a) zur Sicherstellung der ordnungsgemässen Aktenführung unentbehrlich ist und
+- b) durch Personen erfolgt, die mit der Sicherstellung der ordnungsgemässen Aktenführung betraut sind.
+
+<sup>3</sup> Das öffentliche Organ bewahrt die Unterlagen bis zum Vollzug des Entscheids des zuständigen Archivs über deren Archivwürdigkeit auf.\*
 
 ###### Art. 11 Anbietepflicht
 
@@ -176,7 +185,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Schutzfrist beginnt mit dem Datum der jüngsten Unterlage zu laufen, die Bestandteil des Geschäftes ist.
 
-<sup>3</sup> Für Archivgut mit Unterlagen, die nach dem Datenschutzgesetz vom 20. Januar 2009[^4] besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, endet die Schutzfrist zehn Jahre nach dem Tod der betroffenen Person. Ist das Todesdatum unbekannt und kann dieses nicht festgestellt werden, endet die Schutzfrist 100 Jahre nach der Geburt der betroffenen Person.
+<sup>3</sup> Für Archivgut mit Unterlagen, die nach dem Datenschutzgesetz vom 20. Januar 2009[^5] besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, endet die Schutzfrist zehn Jahre nach dem Tod der betroffenen Person. Ist das Todesdatum unbekannt und kann dieses nicht festgestellt werden, endet die Schutzfrist 100 Jahre nach der Geburt der betroffenen Person.
 
 ###### Art. 20 b) Verlängerung
 
@@ -194,7 +203,7 @@ als Gesetz:[^2]
 
 ###### Art. 22 b) durch die betroffene Person
 
-<sup>1</sup> Das zuständige Archiv gewährt nach dem Datenschutzgesetz vom 20. Januar 2009[^5] der nach Datenschutzrecht betroffenen Person Zugang zu Archivgut.
+<sup>1</sup> Das zuständige Archiv gewährt nach dem Datenschutzgesetz vom 20. Januar 2009[^6] der nach Datenschutzrecht betroffenen Person Zugang zu Archivgut.
 
 <sup>2</sup> Die betroffene Person kann weder Berichtigung noch Vernichtung von Daten verlangen.
 
@@ -204,7 +213,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Das zuständige Archiv gewährt dem öffentlichen Organ, das die Unterlage abgeliefert hat, während der Schutzfrist Zugang, wenn die Unterlage benötigt wird.
 
-<sup>2</sup> Kein Zugang besteht für Archivgut, das nach dem Datenschutzgesetz vom 20. Januar 2009[^6] besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, ausgenommen bei Vorliegen eines überwiegenden öffentlichen Interesses oder bei Zustimmung der betroffenen Person.
+<sup>2</sup> Kein Zugang besteht für Archivgut, das nach dem Datenschutzgesetz vom 20. Januar 2009[^7] besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, ausgenommen bei Vorliegen eines überwiegenden öffentlichen Interesses oder bei Zustimmung der betroffenen Person.
 
 <sup>3</sup> Das öffentliche Organ verändert das Archivgut nicht.
 
@@ -235,11 +244,11 @@ als Gesetz:[^2]
 - b) Archivgut verändert oder vernichtet;
 - c) Informationen aus dem Archivgut, das der Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Öffentlichkeit entzogen ist, bekannt gibt.
 
-###### Art. 27 [^7]
+###### Art. 27 [^8]
 
-###### Art. 28 [^8]
+###### Art. 28 [^9]
 
-###### Art. 29 [^9]
+###### Art. 29 [^10]
 
 ###### Art. 30 Vollzugsbeginn
 
@@ -252,6 +261,12 @@ nGS 46–68
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–68 | 19.04.2011 | 01.07.2011 |
+| Art. 4, Abs. 3 | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 10, Abs. 1 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 10, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 10, Abs. 2 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 10, Abs. 2<sup>bis</sup> | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 10, Abs. 3 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 16, Abs. 2 | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -260,13 +275,20 @@ nGS 46–68
 |---|---|---|---|---|
 | 19.04.2011 | 01.07.2011 | Erlass | Grunderlass | 46–68 |
 | 15.08.2017 | 01.01.2018 | Art. 16, Abs. 2 | geändert | 2017-059 |
+| 20.11.2018 | 01.01.2019 | Art. 4, Abs. 3 | eingefügt | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 10, Abs. 1 | geändert | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 10, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 10, Abs. 2 | geändert | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 10, Abs. 2<sup>bis</sup> | eingefügt | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 10, Abs. 3 | geändert | 2019-003 |
 
 [^1]: ABl 2010, 2717 ff.
 [^2]: Abgekürzt GAA. Vom Kantonsrat erlassen am 16. Februar 2011; nach unbenützter Referendumsfrist rechtsgültig geworden am 19. April 2011; in Vollzug ab 1. Juli 2011.
 [^3]: Im ursprünglichen Erlasstext war der in Klammern gesetzte abschliessende Text nach der Aufzählung in Bst. a platziert. Dieser wurde im September 2013 aus technischen Gründen in den Ingress der Aufzählung verschoben.
-[^4]: sGS 142.1.
+[^4]: Staatskanzlei; Art. 35 Bst. f<sup>ter</sup> GeschR, sGS 141.3.
 [^5]: sGS 142.1.
 [^6]: sGS 142.1.
-[^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^7]: sGS 142.1.
 [^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
