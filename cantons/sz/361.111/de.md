@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/81543/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ zum Bundesgesetz
 (vom 4. Dezember 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 28. März 2012 (EGzKVG), 2
+gestützt auf das Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. September 2007 (EGzKVG)2,3
 
 beschliesst:
 
@@ -57,7 +57,7 @@ Verfahren
 
 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom
 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts
-(ATSG), 3 sofern die vorliegende Verordnung oder das Gesetz nichts anderes
+(ATSG),4 sofern die vorliegende Verordnung oder das Gesetz nichts anderes
 bestimmen.
 §4
 
@@ -66,7 +66,7 @@ Sprachliche Gleichbehandlung
 Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen
 und Männer.
 
-SRSZ 1.2.2016
+SRSZ 1.2.2019
 
 1
 
@@ -86,7 +86,7 @@ Das Reinvermögen per 1. Januar des massgebenden Jahres ist auszuweisen.
 Die Einkommen und Vermögen der Ehegatten und eingetragener Partner werden zusammengezählt.
 1
 
-§64
+§65
 
 b) Empfänger von Ergänzungsleistungen und Sozialhilfeempfänger
 
@@ -116,11 +116,24 @@ Kann das Reineinkommen nicht eruiert werden oder unterliegen die Einkommen der Q
 Abs. 2 des Gesetzes.
 1
 
+§ 7a 6
+
+d) Kinder und junge Erwachsene
+
+Für untere und mittlere Einkommen werden die Richtprämien für Kinder gemäss § 6 Abs. 2 des Gesetzes um mindestens 80 Prozent verbilligt.
+2
+Für untere und mittlere Einkommen werden die Richtprämien für junge Erwachsene in Ausbildung gemäss § 6 Abs. 2 des Gesetzes um mindestens 50
+Prozent verbilligt.
+1
+
+2
+
+361.111
 §8
 
 Gemeinsamer Anspruch
 
-Der Begriff Ausbildung richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG). 5
+Der Begriff Ausbildung richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG).7
 2
 Der Nachweis der Ausbildung ist zusammen mit dem Gesuch einzureichen.
 3
@@ -130,21 +143,25 @@ als Bezüger von Ergänzungsleistungen zur AHV/IV oder als Sozialhilfeempfänger
 beziehen.
 1
 
-2
-
-361.111
-§9
+§98
 
 Wirtschaftliche Verhältnisse
 
-Für die Bestimmung der zeitlich massgebenden Verhältnisse wird auf folgende
-Steuerveranlagung abgestellt:
-a) Die jüngste rechtskräftige Steuerveranlagung muss eine Steuerperiode gemäss § 50 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG) 6 betreffen, die maximal drei Jahre vor dem Beginn des Anspruchsjahres zurückliegt.
-b) Beruht die jüngste rechtskräftige Steuerveranlagung auf einer Ermessensveranlagung, so entfällt der Anspruch auf Prämienverbilligung für das Anspruchsjahr.
+Für die Bestimmung der zeitlich massgebenden Verhältnisse wird abgestellt
+auf die jüngste rechtskräftige Steuerveranlagung, die eine maximal drei Jahre vor
+dem Beginn des Anspruchsjahres zurückliegende Steuerperiode gemäss § 50
+Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG)9 betrifft.
+1a
+Beruht die jüngste rechtskräftige Steuerveranlagung auf einer Ermessensveranlagung, ist der Ausgleichskasse Schwyz für das Jahr der ermessensweisen
+Veranlagung die vollständig ausgefüllte und mit den notwendigen Beilagen
+versehene Steuererklärung einzureichen. Besteht Anlass für die Durchführung
+eines Nachsteuerverfahrens gemäss §§ 175 ff. StG, wird die Steuererklärung der
+dafür zuständigen Behörde weitergeleitet und die Anmeldung in der Regel sistiert. Andernfalls wird auf die Ermessensveranlagung abgestellt.
 2
-Liegt keine rechtskräftige Steuerveranlagung nach Abs. 1 Bst. a vor, wird die
-Anmeldung in der Regel sistiert. Sofern der Antragsteller genügend andere zuverlässige Bemessungsgrundlagen einreicht, kann die Prämienverbilligung gestützt darauf und ohne rechtskräftige Steuerveranlagung festgelegt werden. Dies
-insbesondere bei Eintritt in die Steuerpflicht.
+Liegt keine rechtskräftige Steuerveranlagung nach Abs. 1 vor, wird die Anmeldung in der Regel sistiert. Sofern der Antragsteller genügend andere zuverlässige
+Bemessungsgrundlagen einreicht, kann die Prämienverbilligung gestützt darauf
+und ohne rechtskräftige Steuerveranlagung festgelegt werden. Dies insbesondere
+bei Eintritt in die Steuerpflicht.
 3
 Werden die erforderlichen Bemessungsgrundlagen vom Antragsteller nicht
 erhältlich gemacht, verwirkt der Anspruch auf Prämienverbilligung für das Anspruchsjahr.
@@ -169,6 +186,25 @@ mindestens 10 Prozent verändert hat.
 
 Bei der Geburt eines Kindes bis Ende des Anspruchsjahres wird der Anspruch ab
 Geburtsmonat auf Antrag neu berechnet.
+
+SRSZ 1.2.2019
+
+3
+
+361.111
+§ 11a 10
+
+Neuberechnung der Prämienverbilligung
+
+1
+Liegt in den Fällen gemäss § 9 Abs. 1a eine rechtskräftig verfügte Nachsteuer
+vor, kann die Ausgleichskasse Schwyz gestützt darauf eine Neuberechnung
+durchführen.
+2
+In den übrigen Fällen gemäss §§ 9 bis 11 kann die Ausgleichskasse Schwyz
+nach Rechtskraft der massgeblichen Steuerveranlagung eine Neuberechnung
+durchführen.
+
 § 12
 
 Anmeldung
@@ -194,18 +230,13 @@ nach den Weisungen der Ausgleichskasse Schwyz zur Anmeldung berechtigt.
 1
 2
 
-SRSZ 1.2.2016
-
-3
-
-361.111
-§ 14
+§ 14 11
 
 Anmeldefrist
 
-1
-Die Anmeldung ist bis spätestens am 30.September des Jahres, welches dem
-Anspruchsjahr vorausgeht, einzureichen.
+Die Anmeldung ist bis spätestens am 30. September des Jahres, welches dem
+Anspruchsjahr vorausgeht, einzureichen. Wer nach dem 30. Juni in den Kanton
+Schwyz zuzieht, hat die Anmeldung innert drei Monaten nach dem Zuzug einzureichen.
 2
 Wesentliche Änderungen der wirtschaftlichen, persönlichen oder familiären
 Verhältnisse werden nach Ablauf der Einreichefrist auf Antrag wie folgt berücksichtigt:
@@ -217,6 +248,7 @@ Monaten nach der Geburt des Kindes gestellt wird.
 3
 Personen, die der Quellensteuer unterliegen, müssen die Anmeldung innerhalb
 des Anspruchsjahres einreichen.
+1
 
 § 15
 
@@ -224,10 +256,15 @@ Entscheid
 
 Die Ausgleichskasse Schwyz prüft die Anspruchsvoraussetzungen und setzt die
 Prämienverbilligung im Einzelfall fest.
+
+1
+
+4
+
+361.111
 2
 Sie teilt ihren Entscheid mit dem Hinweis mit, dass innert 30 Tagen seit der
 Zustellung eine beschwerdefähige Verfügung verlangt werden kann.
-1
 
 § 16
 
@@ -239,7 +276,7 @@ auf Prämienverbilligung sowie die Höhe und Dauer der Verbilligung mit.
 Ansprüche, die erst später ermittelt werden, werden periodisch nachgemeldet.
 3
 Die Krankenversicherer stellen die Jahresrechnung gemäss Art. 106c Abs. 3
-der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) 7 der
+der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)12 der
 Ausgleichskasse Schwyz jeweils bis zum 31. März des dem Anspruchsjahr folgenden Jahres zu.
 1
 
@@ -262,9 +299,6 @@ Für die Berechnung der Beiträge der einzelnen Gemeinden gemäss § 13 Abs. 2
 des Gesetzes ist die Einwohnerzahl gemäss der jährlichen Statistik des Volkswirtschaftsdepartements über die Personen mit zivilrechtlichem Wohnsitz in den
 Gemeinden massgebend.
 
-4
-
-361.111
 III. Nichtbezahlen von Prämien und Kostenbeteiligungen
 § 19
 
@@ -273,10 +307,10 @@ Gleichwertige Verfügungen und Rechtstitel
 Ergänzend zu Art. 105i KVV sind Verfügungen der Fürsorgebehörden über die
 Ausrichtung von wirtschaftlicher Sozialhilfe einem Verlustschein im Sinne von
 Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung vom
-18. März 1994 (KVG) 8 gleichgesetzt.
+18. März 1994 (KVG)13 gleichgesetzt.
 2
 Weiter gelten als Rechtstitel:
-a) definitive Verlustscheine nach den Art. 127, 149 und 265 SchKG; 9
+a) definitive Verlustscheine nach den Art. 127, 149 und 265 SchKG;14
 b) die Pfändungsurkunde nach Art. 115 Abs. 1 SchKG, wenn kein pfändbares
 Vermögen vorhanden ist;
 c) ein Auszug aus dem Handelsregister nach einer konkursamtlichen Liquidation (Art. 193 SchKG);
@@ -284,13 +318,18 @@ d) Pfändungsurkunden gemäss Art. 115 Abs. 2 SchKG (prov. Verlustschein);
 e) SchKG-Urkunden oder SHAB-Auszug nach der Durchführung einer konkursamtlichen Liquidation einer Erbschaft gemäss Art. 193 SchKG;
 f) behördliche Insolvenzbestätigungen aus Ländern der EU/EFTA;
 g) behördliche Bestätigung, dass Erben die Erbschaft ausschlagen;
+1
+
+SRSZ 1.2.2019
+
+5
+
+361.111
 h) Verfügungen betreffend Einstellungen des Konkursverfahrens mangels Aktiven gemäss Art. 230 SchKG.
 3
 Es werden nur Verfügungen und Rechtstitel anerkannt, welche Leistungen bzw.
 Forderungen von ausstehenden Prämien und Kostenbeteiligungen für die Zeit
 nach dem 31. Dezember 2011 betreffen.
-1
-
 § 20
 
 Revisionsstelle
@@ -317,24 +356,19 @@ IV. Schluss- und Übergangsbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz
-über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007 10 aufgehoben.
-SRSZ 1.2.2016
-
-5
-
-361.111
+über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 200715 aufgehoben.
 § 23
 
 Anspruchsjahr 2013
 
 Die Ansprüche und das Verfahren für die Geltendmachung sowie die Auszahlung
 der Prämienverbilligung für das Jahr 2013 richten sich nach der Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung
-vom 11. Dezember 2007. 11
+vom 11. Dezember 2007.16
 § 24
 
 Inkrafttreten, Publikation
 
-Diese Verordnung tritt am 1. Januar 2013 in Kraft. 12
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.17
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
@@ -342,29 +376,46 @@ Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51).
-SRSZ 361.100.
-3
-SR 830.1.
-4
-Abs. 1 in der Fassung vom 8. September 2015.
-5
-SR 836.2.
-6
-SRSZ 172.200.
-7
-SR 832.102.
-8
-SR 832.10.
-9
-SR 281.1.
-10
-GS 21-158.
-11
-GS 21-158.
-12
-Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015
-2066) in Kraft getreten.
+GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51) und vom 25. September 2018
+(GS 25-29).
 2
-
+SRSZ 361.000.
 6
+
+361.111
+3
+
+Ingress in der Fassung vom 25. September 2018.
+SR 830.1.
+5
+Abs. 1 in der Fassung vom 8. September 2015.
+6
+Neu eingefügt am 25. September 2018.
+7
+SR 836.2.
+8
+Abs. 1 und 2 in der Fassung vom, Abs. 1a neu eingefügt am 25. September 2018.
+9
+SRSZ 172.200.
+10
+Neu eingefügt am 25. September 2018.
+11
+Abs. 1 in der Fassung vom 25. September 2018.
+12
+SR 832.102.
+13
+SR 832.10.
+14
+SR 281.1.
+15
+GS 21-158.
+16
+GS 21-158.
+17
+Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015
+2066) und vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323) in Kraft getreten.
+4
+
+SRSZ 1.2.2019
+
+7
