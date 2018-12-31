@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.13"
 title: "Verordnung über die Gesundheitsfachpersonen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9233/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2554"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Gesundheitsfachpersonen
-vom 11. Dezember 2007 (Stand 1. Januar 2016)
+vom 11. Dezember 2007 (Stand 1. Januar 2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 34 Abs. 3 des Gesundheitsgesetzes vom 25. November
@@ -228,7 +228,7 @@ Notfalldienst2)
 
 1
 
-Die in Art. 3 Abs. 1 lit. b, t und v erwähnten Personen haben für einen Notfalldienst zu sorgen.
+Die in Art. 3 Abs. 1 lit. b und v erwähnten Personen haben für einen Notfalldienst zu sorgen. *
 Art. 11
 
 Vertretung
@@ -307,7 +307,8 @@ Heilpraktikerinnen und Heilpraktiker
 1
 
 Wer nach Inkrafttreten dieser Verordnung die Tätigkeit als Heilpraktikerin
-oder Heilpraktiker aufnimmt, hat sich über eine bestandene Prüfung auszuweisen. Deren Umfang wird in einem vom Departement Gesundheit und Soziales zu erlassenden Reglement festgelegt.1) *
+oder Heilpraktiker aufnimmt, hat sich über eine bestandene Prüfung auszuweisen. Deren Umfang wird in einem vom Departement Gesundheit und
+Soziales zu erlassenden Reglement festgelegt.1) *
 
 1)
 
@@ -357,7 +358,8 @@ beherrscht und sich in der Asepsis auskennt. *
 8
 
 Für die zu injizierenden Präparate bedarf es neben der in Abs. 7 erwähnten
-Bewilligung einer Spezialbewilligung des Departements Gesundheit und Soziales. *
+Bewilligung einer Spezialbewilligung des Departements Gesundheit und
+Soziales. *
 Art. 16
 1
 
@@ -566,6 +568,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+26.06.2018
 
 10
 
@@ -596,6 +599,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 
 Element
 Art. 2 Abs. 1
@@ -624,8 +628,10 @@ Art. 19 Abs. 3
 Art. 21 Abs. 3
 Art. 22 Abs. 1
 Art. 22 Abs. 2
+Art. 10 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -680,6 +686,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1361 / 2018, S. 964
 
 Ausserrhodische Gesetzessammlung
 
@@ -694,6 +701,7 @@ Art. 4 Abs. 1
 Art. 5 Abs. 2
 Art. 6 Abs. 1
 Art. 9 Abs. 2
+Art. 10 Abs. 1
 Art. 11 Abs. 4
 Art. 12 Abs. 3
 Art. 15 Abs. 1
@@ -722,6 +730,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+26.06.2018
 11.05.2015
 11.05.2015
 11.05.2015
@@ -750,6 +759,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
@@ -797,6 +807,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
@@ -806,6 +817,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1361 / 2018, S. 964
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
