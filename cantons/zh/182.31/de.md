@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.31"
 title: "Geschäftsordnung der Synode der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/182.31-100.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/182.31-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23723"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -284,7 +284,7 @@ Die Geschäftsprüfungskommission prüft:
 - a. die Jahresrechnung der Zentralkasse sowie aller dem Synodalrat unterstehenden Verwaltungen, Fonds und Stiftungen auf ihre Richtigkeit und Übereinstimmung mit den bestehenden Vorschriften und den gefassten Beschlüssen,
 - b. den Voranschlag der Zentralkasse, die Nachtragskredite, den Finanzplan sowie die Stellungnahme zur Festsetzung der Beitragssätze.
 
-<sup>2</sup> Gemäss § 23 des Finanzreglementes[^5] kann sie zuhanden der vorberatenden Kommission zu den Anträgen des Synodalrates Stellung nehmen.
+<sup>2</sup> Die Finanzkommission kann zuhanden der vorberatenden Kommission zu den Anträgen des Synodalrates Stellung nehmen.[^5]
 
 ###### § 35 Auskunft des Synodalrates
 
@@ -779,6 +779,7 @@ Diese Geschäftsordnung tritt nach Annahme durch die Synode am 1. Januar 2010 in
 [^2]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
 [^3]: Aufgehoben durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
 [^4]: LS 182.10.
-[^5]: LS 182.25.
+[^5]: Fassung gemäss B vom 12. April 2018 (OS 73, 431; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
 [^6]: LS 180.1.
 [^7]: Eingefügt durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^8]: LS 182.25.
