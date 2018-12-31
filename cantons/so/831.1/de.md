@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/80998/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-Vom 31. Januar 2007 (Stand 1. Januar 2018)
+Vom 31. Januar 2007 (Stand 1. Januar 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
@@ -109,14 +109,6 @@ Menschen in sozialen Notlagen helfen oder Überlebenshilfe gewähren;
 d)
 den Missbrauch von Leistungen nach diesem Gesetz verhindern und
 bekämpfen.
-§ 2
-Sachliche Geltung
-Dieses Gesetz regelt
-a)*
-den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
-1.
-der Arbeitslosenversicherung (AVIG),
-1
 
 1)
 2)
@@ -133,27 +125,31 @@ SR 837.0.
 SR 851.1.
 
 831.1
+§ 2
+Sachliche Geltung
+Dieses Gesetz regelt
+a)*
+den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
+1.
+der Arbeitslosenversicherung (AVIG),
 2.
-3.
-4.
-5.
-
 der beruflichen Vorsorge (BVG),
+3.
 der Alters- und Hinterlassenenversicherung (AHVG),
+4.
 der Invalidenversicherung (IVG),
+5.
 dem Erwerbsersatz für Dienstleistende und bei Mutterschaft
 (EOG),
-den Familienzulagen in der Landwirtschaft (FLG),
-der Unfallversicherung (UVG),
-der Militärversicherung (MVG),
-der Krankenversicherung (KVG),
-den Familienzulagen ausserhalb der Landwirtschaft (FamZG);
-
 6.
+den Familienzulagen in der Landwirtschaft (FLG),
 7.
+der Unfallversicherung (UVG),
 8.*
+der Militärversicherung (MVG),
 9.*
-10.*
+der Krankenversicherung (KVG),
+10.* den Familienzulagen ausserhalb der Landwirtschaft (FamZG);
 b)*
 …
 c)
@@ -199,29 +195,27 @@ c)*
 im Kindes- und Erwachsenenschutzrecht;
 d)
 im Straf- und Massnahmenvollzug.
+1
+
 § 3
 Örtliche Geltung
 Enthält dieses Gesetz nicht ausdrücklich eine andere Regelung, sind seine
 Bestimmungen nur auf Personen anwendbar, die ihren zivilrechtlichen
 Wohnsitz oder gewöhnlichen Aufenthalt in einer Einwohnergemeinde des
 Kantons haben. Die Bestimmungen des Bundesrechts bleiben vorbehalten.
-2
-Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des
-Zivilgesetzbuches1). Den gewöhnlichen Aufenthalt hat eine Person an dem
-Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
 1
-
-1)
-
-SR 210.
 
 3
 
 831.1
-Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder
-Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)1). Als
-Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
+Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des
+Zivilgesetzbuches1). Den gewöhnlichen Aufenthalt hat eine Person an dem
+Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
 3
+Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder
+Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)2). Als
+Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
+2
 
 1.1.2. Massnahmen und Leistungen
 § 4
@@ -259,9 +253,11 @@ Sachleistungen sind insbesondere individuelle Vorsorge- und Eingliederungsmassna
 Behinderungskosten nach ELG, Transporte, Hilfsmittel und Naturalleistungen anstelle von Geldleistungen.
 
 1)
+2)
 
 4
 
+SR 210.
 SR 851.1.
 
 831.1
@@ -619,17 +615,22 @@ der Rechtsschutz gewährleistet ist.
 Die beauftragende Stelle überprüft, ob die Vorgaben eingehalten werden.
 4
 Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen oder aufzulösen. Vorbehalten bleiben vertraglich festgelegte Sanktionen.
+5
+Der Einwohnergemeindeverband kann in den kommunalen Leistungsfeldern mit Branchenorganisationen Rahmenvereinbarungen aushandeln und
+deren Anwendung für Leistungsvereinbarungen zwischen Einwohnergemeinden und Dritten empfehlen. Kommt eine Rahmenvereinbarung in
+zwei Drittel der Einwohnergemeinden zur Anwendung, kann der Regierungsrat diese nach Konsultation des Einwohnergemeindeverbandes und
+der betreffenden Branchenorganisation für alle Einwohnergemeinden zum
+verbindlichen Standard erklären.*
 1
 
 § 24
 Statistik
+1
 Kanton, Einwohnergemeinden und die nach diesem Gesetz mit Aufgaben
 betrauten Institutionen erheben und liefern nach Vorgabe des Bundes und
 der kantonalen Departemente unentgeltlich alle relevanten statistischen
 Daten, um eine aussagekräftige Sozialstatistik und einen Sozialbericht, die
 Sozialforschung und wissenschaftliche Arbeiten zu ermöglichen.
-
-1
 
 10
 
@@ -1192,7 +1193,7 @@ Suchthilfe;
 f)*
 Sozialhilfe;
 g)*
-Pflegekostenbeiträge nach § 144bis und § 144ter.
+Pflegekostenbeiträge nach § 144ter.
 h)*
 Betreuungsbeiträge nach § 143bis und § 143ter.
 2
@@ -2208,10 +2209,10 @@ Institutionen und Aktivitäten von älteren Menschen zu unterstützen;
 c)
 Projekte zum Alter, zur Alterskultur und -partizipation zu begleiten
 und zu fördern.
-
 1
 
 § 119 Finanzierung
+1
 Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
 2
 Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben
@@ -2219,7 +2220,6 @@ sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
 3
 Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
 mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
-1
 
 37
 
@@ -2610,15 +2610,44 @@ Leistungen der Leistungserbringenden, Betreuungskosten, Leistungen nach § 143 A
 b)
 Pflegekosten.
 2
-Die Pflegekosten gelten durch die Beiträge der Krankenversicherung sowie der Patientenbeteiligung von höchstens 20% nach Artikel 25a Absatz 5
-KVG grundsätzlich als gedeckt.
-3
-Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen
-Wohnsitz der versicherten Person getragen.
+Die Pflegekosten setzen sich zusammen aus:*
+a)*
+Beiträgen der Krankenversicherungen im Rahmen von 40-60%;
+b)*
+Patientenbeteiligung der versicherten Person von höchstens 20%
+nach Artikel 25a Absatz 5 KVG1);
+c)*
+Pflegekostenbeiträgen als Restfinanzierung der Einwohnergemeinden am zivilrechtlichen Wohnsitz der versicherten Person.
+
+1)
 
 44
 
+SR 832.10.
+
 831.1
+Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen
+Wohnsitz der versicherten Person getragen.
+4
+Die häusliche Pflege wird nach den Grundsätzen von § 51 bis § 53 finanziert. Die Einwohnergemeinden handeln dazu mit den Dienstleistern ihrer
+Wahl das Angebot gemäss § 143 aus und einigen sich im Rahmen der geltenden Höchsttaxen auf eine Taxordnung für den vereinbarten Leistungskatalog. Erbringen sie das Angebot selbst, erlassen sie eine Taxordnung
+zum geltenden Leistungskatalog.*
+5
+Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit
+Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel
+"vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche
+Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss
+Artikel 25a KVG1) eingeschlossen.*
+6
+Die Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag berechnen sich analog Absatz 5 mit einer Kürzung auf den
+Rechnungsbetrag um maximal 40%.*
+7
+Erbringt ein ambulanter Dienstleister für eine Person während eines Aufenthaltes ausserhalb des zivilrechtlichen Wohnsitzes Pflegeleistungen, ist
+von der Einwohnergemeinde derjenige Pflegekostenbeitrag zu leisten, der
+für den ambulanten Dienstleister am Aufenthaltsort von der öffentlichen
+Hand übernommen würde.*
+3
+
 § 144ter* Regelung der Restfinanzierung der Pflegeleistungen für die stationäre Pflege nach Artikel 25a KVG
 1
 Die verrechenbaren Kosten der stationären Heimpflege setzen sich zusammen aus:
@@ -2643,10 +2672,48 @@ Erbringen ausserkantonale Leistungserbringende für versicherte Personen
 mit Wohnsitz im Kanton Solothurn Pflegeleistungen, werden für die Finanzierung höchstens die für die Leistungserbringenden im Kanton Solothurn geltenden Kostenansätze angewendet.
 § 144quater* Festlegung der Finanzierungsanteile
 1
-Der Regierungsrat legt die jeweiligen Anteile der Patientenbeteiligung,
-der Pflegekosten und der Betreuungskosten fest.
+Der Regierungsrat legt bei der stationären Pflege die jeweiligen Anteile
+der Patientenbeteiligung, der Pflegekosten und der Betreuungskosten
+fest.*
+
+1)
+
+SR 832.10.
+
+45
+
+831.1
 2
-Das Departement erlässt Vorschriften über die Ausstellung der Pflegekostenausweise und die Rechnungsstellung.
+Der Regierungsrat legt bei der häuslichen Pflege Höchsttaxen für Leistungen der Grundversorgung, die Patientenbeteiligung, den Taxzuschlag
+für die Ausbildungspflicht und die Wegkosten sowie den Prozentsatz der
+Kürzung gemäss § 144bis Absatz 6 fest.*
+3
+Der Regierungsrat hört die Einwohnergemeinden und die Branchenorganisationen der Heime und der ambulanten Dienstleister vor dem Festsetzen an.*
+4
+Ambulante Dienstleister und Heime legen zur Ermittlung der Finanzierungsanteile dem Departement nach Aufforderung die Kostenrechnung
+und die dazugehörigen Details offen.*
+5
+Das Departement erlässt Vorschriften über die Ausstellung der Pflegekostenausweise und die Rechnungsstellung.*
+
+§ 144quinquies V1*
+Kontrolle und Auszahlung der Beiträge
+Die ambulanten Dienstleister stellen dem Departement regelmässig eine
+Abrechnung über die erbrachten Leistungen zu. Sie legen dabei offen, bei
+welchen Personen welche Leistungen erbracht worden sind.
+2
+Das Departement kontrolliert die Abrechnungen und zahlt die Beiträge
+im Auftrag der zuständigen Einwohnergemeinde aus.
+3
+Wird von einem ambulanten Dienstleister ein Aufenthalt mit Pflegeversorgung ausserhalb des zivilrechtlichen Wohnsitzes für eine Person organisiert, ist dies der Einwohnergemeinde und dem Departement unverzüglich
+mitzuteilen. Die Einwohnergemeinde kann Ferienaufenthalte auf 6 Wochen pro Kalenderjahr beschränken.
+4
+Der Regierungsrat regelt in einer Verordnung, welche Daten ambulante
+Dienstleister bei den Abrechnungen und bei Mitteilungen über Aufenthalte mit Pflegeversorgung ausserhalb des zivilrechtlichen Wohnsitzes offenzulegen haben.
+5
+Die Einwohnergemeinden leisten dem Departement Vorschusszahlungen
+zur Deckung der Beiträge an die ambulante Pflege. Sie vergüten dem Kanton die Vollzugsaufwendungen in Abhängigkeit der Anzahl Personen, die
+ambulante Pflegeleistungen bezogen haben.
+1
 
 4.9. Bestattung
 § 145 Ziel und Zweck
@@ -2668,14 +2735,16 @@ a)
 ein Arzt oder eine Ärztin den Tod festgestellt hat;
 b)
 nach dem Hinschied mindestens 48 Stunden verstrichen sind.
-3
-Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
 
 1
 
-45
+46
 
 831.1
+Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
+
+3
+
 5. Sozialhilfe
 5.1. Grundsätze
 § 147 Ziel und Zweck
@@ -2717,20 +2786,19 @@ angemessen zu berücksichtigen.
 § 149 Dienstleistungen
 1
 Präventive und persönliche Hilfen sind für hilfesuchende Personen unentgeltlich; dazu gehören auch Integrationsangebote, wie Qualifizierungsprogramme, Integrationshilfen in den Arbeitsmarkt und Beschäftigungsprogramme.
-§ 150 Sach- und Geldleistungen
-Sachleistungen werden entsprechend den Vorgaben des Hilfeplanes angeboten.
 
-1
-
-46
+47
 
 831.1
+§ 150 Sach- und Geldleistungen
+Sachleistungen werden entsprechend den Vorgaben des Hilfeplanes angeboten.
+2
 Die Geldleistungen decken den Grundbedarf für den Lebensunterhalt
 und ermöglichen der hilfesuchenden Person die Teilnahme am sozialen
 Leben. Vorbehalten bleiben Kürzungen oder Einstellungen der Leistung.
 3
 Geldleistungen dürfen weder gepfändet noch abgetreten noch mit Gegenforderungen der Gemeinde verrechnet oder zur Bezahlung von Schulden verwendet werden.
-2
+1
 
 § 151
 
@@ -2778,7 +2846,7 @@ namens des betroffenen Gemeinwesens mit den Eltern eine Vereinbarung
 Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und setzt sie durch, indem er mit pflichtigen Personen eine Vereinbarung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.*
 1
 
-47
+48
 
 831.1
 5.3. Leistungen bei Asyl
@@ -2821,35 +2889,40 @@ Rahmen einer Nothilfe unterstützt.
 Die Notlage muss glaubwürdig nachgewiesen werden.
 1
 
-1)
-
-48
-
-SR 142.31.
-
-831.1
 6. Rechtsschutz
 § 159 Rechtsmittel im Allgemeinen
 1
-Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation1) und dem Verwaltungsrechtspflegegesetz2), sofern nicht Bundesrecht
+Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation2) und dem Verwaltungsrechtspflegegesetz3), sofern nicht Bundesrecht
 anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
-2
+1)
+2)
+3)
+
+SR 142.31.
+BGS 125.12.
+BGS 124.11.
+
+49
+
+831.1
 Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
 3
 Gegen Verfügungen des Departementes und Entscheide des Verwaltungsrates der Ausgleichskasse ist die Beschwerde an das Verwaltungsgericht zulässig.
 4
 Gegen erstinstanzliche Verfügungen von Dritten, denen Entscheidkompetenz übertragen wurde, kann innert zehn Tagen beim Departement Beschwerde geführt werden.*
+2
+
 § 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
 1
 Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das
 Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den
-Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)3) und der Spezialgesetzgebung des Bundes ein
+Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)1) und der Spezialgesetzgebung des Bundes ein
 Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und
 verfahrensleitende Verfügungen.
 2
 Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen
 nach kantonalem Recht und über die Prämienverbilligungen nach KVG
-sind die Bestimmungen des ATSG4) sinngemäss anwendbar.
+sind die Bestimmungen des ATSG2) sinngemäss anwendbar.
 3
 Gegen Einspracheentscheide und verfahrensleitende Verfügungen der
 Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde
@@ -2857,10 +2930,17 @@ geführt werden.
 § 161 Schiedsgerichte
 1
 Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26
-IVG5) Artikel 89 KVG6), Artikel 57 UVG7) und Artikel 27 MVG8) ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein
+IVG3) Artikel 89 KVG4), Artikel 57 UVG5) und Artikel 27 MVG6) ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein
 gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 § 162* …
 § 163* …
+
+7. Sanktionen
+7.1. Massnahmen
+§ 164 Rückerstattung unrechtmässiger Leistungen
+Unrechtmässig erwirkte Geldleistungen sind zurückzuerstatten.*
+
+1
 
 1)
 2)
@@ -2868,11 +2948,9 @@ gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 4)
 5)
 6)
-7)
-8)
 
-BGS 125.12.
-BGS 124.11.
+50
+
 SR 830.1.
 SR 830.1.
 SR 831.20.
@@ -2880,14 +2958,7 @@ SR 832.10.
 SR 832.20.
 SR 833.1.
 
-49
-
 831.1
-7. Sanktionen
-7.1. Massnahmen
-§ 164 Rückerstattung unrechtmässiger Leistungen
-Unrechtmässig erwirkte Geldleistungen sind zurückzuerstatten.*
-2
 Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und
 nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
 3
@@ -2895,7 +2966,7 @@ Die Rückerstattung minimaler Beiträge kann ausgeschlossen werden.
 4
 In Härtefällen und aus Billigkeitsgründen kann die Rückerstattung auf
 Gesuch hin ganz oder teilweise erlassen werden.
-1
+2
 
 § 165
 
@@ -2936,16 +3007,17 @@ Erfüllt ein gemäss § 22bis zur Aus- und Weiterbildung verpflichteter Betrieb 
 die Ersatzvornahme an. Es kauft die entsprechenden Leistungen ein.
 2
 Der säumige Betrieb hat die entstandenen Kosten (eingekaufte Leistungen zuzüglich Verwaltungsaufwand) zu tragen.
-50
-
-831.1
 § 169 Zuweisung zu einer Sozialregion
-1
 Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses
 Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit oder des Kindes- und Erwachsenenschutzes noch
 nicht in einer Sozialregion, legt der Regierungsrat die Sozialregion fest
 oder weist Einwohnergemeinden einer bestehenden Sozialregion zu.*
 
+1
+
+51
+
+831.1
 7.2. Strafen
 § 170 Strafbestimmungen nach kantonalem Recht
 Mit Busse bis zu 10’000 Franken wird bestraft, wer
@@ -2979,13 +3051,6 @@ Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mi
 
 1
 
-1)
-
-SR 311.0.
-
-51
-
-831.1
 8. Schlussbestimmungen
 § 172 Verteilschlüssel Ergänzungsleistungen
 Der prozentuale Verteilschlüssel für die Kosten der Ergänzungsleistungen
@@ -2993,8 +3058,21 @@ Der prozentuale Verteilschlüssel für die Kosten der Ergänzungsleistungen
 aufgrund des Durchschnittsergebnisses der zwei seit dem Inkrafttreten
 dieses Gesetzes vorausgehenden Jahresabrechnungen von Bund und Kanton wie folgt festgelegt:
 a)
-Der EL-Anteil des Kantons und der Gesamtheit der Einwohnergemeinden wird nach den revidierten und vom Regierungsrat genehmigten Ausgleichsrechnungen nach dem Gesetz über die Aufgabenreform "soziale Sicherheit" vom 7. Juni 19981) berechnet.
+Der EL-Anteil des Kantons und der Gesamtheit der Einwohnergemeinden wird nach den revidierten und vom Regierungsrat genehmigten Ausgleichsrechnungen nach dem Gesetz über die Aufgabenreform "soziale Sicherheit" vom 7. Juni 19982) berechnet.
+
+1
+
+1)
+2)
+
+52
+
+SR 311.0.
+BGS 131.81.
+
+831.1
 b)
+
 Das Ergebnis nach Buchstabe a wird korrigiert, indem
 1.
 Die vom Regierungsrat festgelegten Verwaltungskosten, welche die Einwohnergemeinden dem Kanton bisher für den Lastenausgleich Sozialhilfe, die Alimentenbevorschussung und
@@ -3007,7 +3085,7 @@ strafrechtliche Massnahmen nach § 151 dieses Gesetzes vom
 EL-Anteil des Kantons abgezogen und dem EL-Anteil der Einwohnergemeinden zugeschlagen werden.
 3.
 Die bisherigen Beiträge des Bundes zur Förderung der Altershilfe nach Artikel 101bis des Bundesgesetzes über die Altersund Hinterlassenenversicherung (AHVG) vom 20. Dezember
-19462) an die Pflege zu Hause mit Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgaben zwischen Bund
+19461) an die Pflege zu Hause mit Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgaben zwischen Bund
 und Kantonen (NFA) vom EL-Anteil der Einwohnergemeinden
 abgezogen und dem EL-Anteil des Kantons zugeschlagen
 werden.
@@ -3020,8 +3098,6 @@ Die Auswirkungen der Ergänzungsleistungen für Familien
 nach §§ 85bis ff. für die Gesamtheit der Einwohnergemeinden
 kostenneutral berücksichtigt werden.
 
-1
-
 § 173 Sozialverordnung
 Der Regierungsrat regelt den Vollzug in einer Sozialverordnung. Er erlässt
 insbesondere die Einführungs- und Vollzugsbestimmungen zu den bundesrechtlichen Bestimmungen über die soziale Sicherheit nach § 2 Absatz 1.
@@ -3033,62 +3109,80 @@ Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
 1
 
-1)
-2)
-
-52
-
-BGS 131.81.
-SR 831.10.
-
-831.1
 § 175 Änderung von Verordnungen des Kantonsrates
-1
 Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+1
+
 § 176 Aufhebung bisherigen Rechts
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben,
 insbesondere
 a)
 das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton
-und Einwohnergemeinden1);
+und Einwohnergemeinden2);
 b)
-die Verordnung zum Bundesgesetz über die Krankenversicherung2);
+die Verordnung zum Bundesgesetz über die Krankenversicherung3);
 c)
 das Einführungsgesetz zu den Bundesgesetzen über die Alters- und
 Hinterlassenenversicherung und über die Invalidenversicherung (EG
-AHV/IV - SO)3);
-d)
-das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung4);
-e)
-die Verordnung zur Einführung des Opferhilfegesetzes5)
-f)
-das Kinderzulagengesetz6)
-g)
-das Gesetz über die öffentliche Sozialhilfe7);
-h)
-das Alters- und Pflegeheimgesetz8)
-i)
-das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)9);
-j)
-das Suchthilfegesetz10);
-k)
-das Gesetz über die Säuglingsfürsorge, Familienfürsorge und
-Schwangerschaftsberatung11);
-l)
-das Einführungsgesetz zum Bundesgesetz über die obligatorische
-Arbeitslosenversicherung und die Insolvenzentschädigung sowie
-zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)12).
-2
-Die Bestimmungen des Gesetzes über heilpädagogische Institutionen
-(HIG)13) werden aufgehoben, mit Ausnahme der Bestimmungen über die
-Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
+AHV/IV - SO)4);
 
 1
 
+1)
+2)
+3)
+4)
+
+SR 831.10.
+GS 94, 473 (BGS 131.81).
+GS 93, 930 (BGS 832.13).
+GS 92, 904 (BGS 831.11).
+
+53
+
+831.1
+d)
+
+das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung1);
+e)
+die Verordnung zur Einführung des Opferhilfegesetzes2)
+f)
+das Kinderzulagengesetz3)
+g)
+das Gesetz über die öffentliche Sozialhilfe4);
+h)
+das Alters- und Pflegeheimgesetz5)
+i)
+das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)6);
+j)
+das Suchthilfegesetz7);
+k)
+das Gesetz über die Säuglingsfürsorge, Familienfürsorge und
+Schwangerschaftsberatung8);
+l)
+das Einführungsgesetz zum Bundesgesetz über die obligatorische
+Arbeitslosenversicherung und die Insolvenzentschädigung sowie
+zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)9).
+2
+Die Bestimmungen des Gesetzes über heilpädagogische Institutionen
+(HIG)10) werden aufgehoben, mit Ausnahme der Bestimmungen über die
+Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
 § 177 Inkrafttreten
 Das Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
 und nach Genehmigung der einschlägigen Bestimmungen durch den Bundesrat in Kraft.
 1
+
+§ 178* Übergangsbestimmung zu den Änderungen vom 27. August 2008
+1
+Bisher von der Unterstellung unter die kantonale Familienzulagenregelung befreite Arbeitgebende haben sich mit Wirkung auf das Inkrafttreten
+der Änderungen vom 27. August 2008 einer Familienausgleichskasse anzuschliessen.
+2
+Der Beitritt ist dem Volkswirtschaftsdepartement bis zum 31. März nach
+dem Inkrafttreten der Änderungen vom 27. August 2008 schriftlich bekannt zu geben.
+3
+Arbeitgebende, welche die Frist nach Absatz 2 unbenutzt verstreichen
+lassen, werden durch das Volkswirtschaftsdepartement der für sie zuständigen Familienausgleichskasse angeschlossen. Beitritt oder Anschluss erfolgen rückwirkend auf den Tag des Inkrafttretens dieses Gesetzes.
 
 1)
 2)
@@ -3100,13 +3194,9 @@ und nach Genehmigung der einschlägigen Bestimmungen durch den Bundesrat in Kraf
 8)
 9)
 10)
-11)
-12)
-13)
 
-GS 94, 473 (BGS 131.81).
-GS 93, 930 (BGS 832.13).
-GS 92, 904 (BGS 831.11).
+54
+
 GS 94, 983 (BGS 831.31).
 GS 92, 730 (BGS 321.2).
 GS 88, 85 (BGS 833.11).
@@ -3118,20 +3208,7 @@ GS 89, 628 (BGS 835.31).
 GS 99, 260 (BGS 834.11).
 GS 85, 197 (BGS 837.11).
 
-53
-
 831.1
-§ 178* Übergangsbestimmung zu den Änderungen vom 27. August 2008
-Bisher von der Unterstellung unter die kantonale Familienzulagenregelung befreite Arbeitgebende haben sich mit Wirkung auf das Inkrafttreten
-der Änderungen vom 27. August 2008 einer Familienausgleichskasse anzuschliessen.
-2
-Der Beitritt ist dem Volkswirtschaftsdepartement bis zum 31. März nach
-dem Inkrafttreten der Änderungen vom 27. August 2008 schriftlich bekannt zu geben.
-3
-Arbeitgebende, welche die Frist nach Absatz 2 unbenutzt verstreichen
-lassen, werden durch das Volkswirtschaftsdepartement der für sie zuständigen Familienausgleichskasse angeschlossen. Beitritt oder Anschluss erfolgen rückwirkend auf den Tag des Inkrafttretens dieses Gesetzes.
-1
-
 § 179* Übergangsbestimmung zu den Änderungen vom 9. November
 2011
 1
@@ -3142,6 +3219,15 @@ der Verteilschlüssel nach Absatz 2 neu festgelegt wird.
 Die in § 54 Absatz 4 vorgesehene Frist von vier Jahren wird auf fünf Jahre
 erstreckt. Der prozentuale Verteilschlüssel der Ergänzungsleistungen und
 Verwaltungskosten wird im Jahre 2013 vom Kantonsrat unter Berücksichtigung der Pflegekostenbeiträge neu festgelegt.
+§ 180* Übergangsbestimmung zu den Änderungen vom 8. Mai 2018
+1
+Einwohnergemeinden und ambulante Dienstleister müssen innert dreier
+Jahre ab Inkrafttreten der Gesetzesbestimmungen auf die in § 144 ff. verankerte Subjektfinanzierung umgestellt haben.
+2
+Während der Übergangsfrist gibt der Regierungsrat für die Höchsttaxen
+betreffend die Leistungen für die Grundversorgung nur eine unverbindliche Empfehlung ab. Diese ist jedoch für die Berechnung der Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag unter
+Berücksichtigung einer Kürzung um 40% gemäss § 144bis Absatz 6 verbindlich, so lange in der einzelnen Einwohnergemeinde noch keine Umstellung
+auf die Subjektfinanzierung erfolgt ist.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 18. Mai 2007 unbenutzt abgelaufen.
 Vom Eidg. Departement des Innern am 10. Mai 2007 genehmigt.
@@ -3154,7 +3240,7 @@ Die Referendumsfrist ist am 12. Oktober 2007 unbenutzt abgelaufen.
 § 55 Absatz 4 tritt am 1. Januar 2009 in Kraft.
 Publiziert im Amtsblatt vom 19. Oktober 2007.
 
-54
+55
 
 831.1
 * Änderungstabelle - Nach Beschluss
@@ -3311,6 +3397,8 @@ Titel 3.3.2.
 b), 5.
 § 126
 
+56
+
 Änderung
 eingefügt
 geändert
@@ -3370,8 +3458,6 @@ aufgehoben
 -
 
 -
-
-55
 
 831.1
 Beschluss
@@ -3479,12 +3565,12 @@ Inkrafttreten
 30.10.2012
 30.10.2012
 30.10.2012
+30.10.2012
 
 01.01.2013
 01.01.2013
 01.01.2013
-
-56
+01.01.2013
 
 Element
 § 162
@@ -3539,6 +3625,7 @@ Ingress
 § 37 Abs. 1
 § 37 Abs. 2, b)
 § 39 Abs. 2, a)
+§ 39 Abs. 2, b)
 
 Änderung
 aufgehoben
@@ -3606,12 +3693,6 @@ GS 2012, 8
 GS 2012, 8
 GS 2012, 8
 GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 8
-GS 2012, 75
-GS 2012, 75
 
 geändert
 
@@ -3642,14 +3723,24 @@ GS 2012, 75
 geändert
 geändert
 geändert
+geändert
 
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
+GS 2012, 75
+
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 75
+GS 2012, 75
+
+57
 
 831.1
 Beschluss
-30.10.2012
 30.10.2012
 30.10.2012
 30.10.2012
@@ -3665,7 +3756,6 @@ Beschluss
 24.06.2014
 
 Inkrafttreten
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3718,12 +3808,49 @@ Inkrafttreten
 
 05.07.2017
 05.07.2017
+08.05.2018
+08.05.2018
+08.05.2018
+08.05.2018
 
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+08.05.2018
+
+01.01.2019
+
+08.05.2018
+
+01.01.2019
+
+08.05.2018
+08.05.2018
+08.05.2018
+08.05.2018
+08.05.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+08.05.2018
+
+01.01.2019
+
+08.05.2018
+
+01.01.2019
+
+58
 
 Element
-§ 39 Abs. 2, b)
 § 39 Abs. 2, d)
 § 42 Abs. 1bis
 § 42 Abs. 2, b)
@@ -3753,7 +3880,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3764,7 +3890,6 @@ geändert
 geändert
 
 GS Fundstelle
-GS 2012, 75
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
@@ -3809,6 +3934,26 @@ a)
 eingefügt
 § 168bis
 eingefügt
+§ 23 Abs. 5
+eingefügt
+§ 55 Abs. 1, g) geändert
+§ 144bis Abs. 2 geändert
+§ 144bis Abs. 2, eingefügt
+a)
+§ 144bis Abs. 2, eingefügt
+b)
+§ 144bis Abs. 2, eingefügt
+c)
+§ 144bis Abs. 4 eingefügt
+§ 144bis Abs. 5 eingefügt
+§ 144bis Abs. 6 eingefügt
+§ 144bis Abs. 7 eingefügt
+§ 144quater Abs. geändert
+1
+§ 144quater Abs. geändert
+2
+§ 144quater Abs. eingefügt
+3
 
 GS 2014, 26
 GS 2014, 63
@@ -3824,8 +3969,62 @@ GS 2017, 35
 GS 2017, 35
 GS 2017, 35
 GS 2017, 35
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
 
-57
+831.1
+Beschluss
+08.05.2018
+
+Inkrafttreten
+01.01.2019
+
+08.05.2018
+
+01.01.2019
+
+08.05.2018
+08.05.2018
+
+01.01.2019
+01.01.2019
+
+Element
+§ 144quater Abs.
+4
+§ 144quater Abs.
+5
+§ 144quinquies V1
+§ 180
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2018, 11
+
+eingefügt
+
+GS 2018, 11
+
+eingefügt
+eingefügt
+
+GS 2018, 11
+GS 2018, 11
+
+59
 
 831.1
 * Änderungstabelle - Nach Artikel
@@ -3850,6 +4049,7 @@ dbis)
 § 22 Abs. 2, g)
 § 22bis
 § 22ter
+§ 23 Abs. 5
 § 25 Abs. 2, b)
 § 27 Abs. 1
 § 28 Abs. 1, a)
@@ -3935,6 +4135,7 @@ GS 2012, 75
 05.07.2017
 05.07.2017
 05.07.2017
+08.05.2018
 30.10.2012
 25.01.2012
 25.01.2012
@@ -3945,6 +4146,7 @@ GS 2012, 75
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3953,6 +4155,7 @@ GS 2012, 75
 geändert
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -3965,6 +4168,7 @@ GS 2011, 21
 GS 2017, 35
 GS 2017, 35
 GS 2017, 35
+GS 2018, 11
 GS 2012, 75
 GS 2012, 8
 GS 2012, 8
@@ -4024,7 +4228,6 @@ GS 2012, 75
 § 39 Abs. 2, a)
 § 39 Abs. 2, a)
 § 39 Abs. 2, b)
-§ 39 Abs. 2, d)
 
 27.08.2008
 30.10.2012
@@ -4038,7 +4241,6 @@ GS 2012, 75
 27.08.2008
 30.10.2012
 30.10.2012
-30.10.2012
 
 01.01.2009
 01.01.2013
@@ -4050,7 +4252,6 @@ GS 2012, 75
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2013
 01.01.2013
 01.01.2013
 
@@ -4068,11 +4269,9 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 
-58
+60
 
-GS 2012, 75
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
@@ -4080,12 +4279,14 @@ GS 2012, 75
 
 831.1
 Element
+§ 39 Abs. 2, d)
 § 42 Abs. 1
 § 42 Abs. 1bis
 § 42 Abs. 1bis
 § 42 Abs. 2, b)
 § 42 Abs. 2, c)
 § 55 Abs. 1, f)
+§ 55 Abs. 1, g)
 § 55 Abs. 1, g)
 § 55 Abs. 1, h)
 § 56 Abs. 1, c)
@@ -4132,9 +4333,9 @@ Abs. 1bis
 § 85quinquies
 Abs. 1ter
 § 85sexies
-§ 85septies
 
 Beschluss
+30.10.2012
 27.08.2008
 27.08.2008
 30.10.2012
@@ -4142,6 +4343,7 @@ Beschluss
 30.10.2012
 09.11.2011
 09.11.2011
+08.05.2018
 16.11.2016
 27.06.2007
 09.11.2011
@@ -4183,6 +4385,7 @@ Beschluss
 24.06.2014
 
 Inkrafttreten
+01.01.2013
 01.01.2009
 01.01.2009
 01.01.2013
@@ -4190,6 +4393,7 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2018
 15.10.2007
 01.01.2012
@@ -4232,12 +4436,14 @@ Inkrafttreten
 
 Änderung
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4282,8 +4488,10 @@ GS Fundstelle
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
+GS 2012, 75
 GS 2011, 29
 GS 2011, 29
+GS 2018, 11
 GS 2016, 42
 GS 2011, 30
 GS 2011, 30
@@ -4314,26 +4522,26 @@ eingefügt
 GS 2014, 26
 
 17.05.2009
-17.05.2009
 
 01.01.2009
-01.01.2009
 
-eingefügt
 eingefügt
 
 -
 
-59
+61
 
 831.1
 Element
 § 85septies
+§ 85septies
 
 Beschluss
+17.05.2009
 28.06.2016
 
 Inkrafttreten
+01.01.2009
 01.01.2018
 
 § 85septies Abs. 1
@@ -4352,8 +4560,30 @@ Inkrafttreten
 § 144bis
 § 144bis Abs. 1,
 a)
+§ 144bis Abs. 2
+§ 144bis Abs. 2,
+a)
+§ 144bis Abs. 2,
+b)
+§ 144bis Abs. 2,
+c)
+§ 144bis Abs. 4
+§ 144bis Abs. 5
+§ 144bis Abs. 6
+§ 144bis Abs. 7
 § 144ter
 § 144quater
+§ 144quater Abs.
+1
+§ 144quater Abs.
+2
+§ 144quater Abs.
+3
+§ 144quater Abs.
+4
+§ 144quater Abs.
+5
+§ 144quinquies V1
 § 151
 
 24.06.2014
@@ -4372,6 +4602,17 @@ a)
 09.11.2011
 05.07.2017
 
+§ 151 Abs. 1
+§ 154 Abs. 2
+§ 154 Abs. 3
+§ 159 Abs. 4
+§ 162
+§ 163
+§ 164 Abs. 1
+§ 168bis
+
+62
+
 01.01.2015
 01.01.2018
 01.01.2012
@@ -4388,44 +4629,8 @@ a)
 01.01.2012
 01.01.2018
 
-09.11.2011
-09.11.2011
-25.01.2012
-
-01.01.2012
-01.01.2012
-01.01.2013
-
-§ 151 Abs. 1
-§ 154 Abs. 2
-§ 154 Abs. 3
-§ 159 Abs. 4
-§ 162
-§ 163
-§ 164 Abs. 1
-§ 168bis
-§ 169 Abs. 1
-§ 172 Abs. 1,
-b), 5.
-§ 178
-§ 179
-
-25.01.2012
-25.01.2012
-25.01.2012
-05.07.2017
-10.03.2010
-10.03.2010
-30.10.2012
-05.07.2017
-25.01.2012
-17.05.2009
-27.08.2008
-09.11.2011
-
-60
-
 Änderung
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -4458,22 +4663,126 @@ GS 2016, 42
 GS 2016, 42
 GS 2011, 29
 GS 2017, 35
-GS 2011, 29
-GS 2011, 29
-GS 2012, 8
 
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2018
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2018
-01.01.2013
-01.01.2009
+08.05.2018
+08.05.2018
+
+01.01.2019
+01.01.2019
+
+geändert
+eingefügt
+
+GS 2018, 11
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
 
 eingefügt
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+08.05.2018
+08.05.2018
+08.05.2018
+09.11.2011
+09.11.2011
+08.05.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2012
+01.01.2012
+01.01.2019
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2018, 11
+GS 2011, 29
+GS 2011, 29
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018, 11
+
+08.05.2018
+25.01.2012
+
+01.01.2019
+01.01.2013
+
+GS 2018, 11
+GS 2012, 8
+
+25.01.2012
+25.01.2012
+25.01.2012
+05.07.2017
+10.03.2010
+10.03.2010
+30.10.2012
+05.07.2017
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2018
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2018
+
 eingefügt
 Sachüberschrift
 geändert
@@ -4485,16 +4794,6 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-geändert
-eingefügt
-
-01.01.2009
-01.01.2012
-
-eingefügt
-eingefügt
-
-GS 2011, 29
 
 GS 2012, 8
 GS 2012, 8
@@ -4502,5 +4801,45 @@ GS 2012, 8
 GS 2017, 35
 GS 2012, 75
 GS 2017, 35
+
+831.1
+Element
+§ 169 Abs. 1
+§ 172 Abs. 1,
+b), 5.
+§ 178
+§ 179
+§ 180
+
+Beschluss
+25.01.2012
+17.05.2009
+
+Inkrafttreten
+01.01.2013
+01.01.2009
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
 GS 2012, 8
 -
+
+27.08.2008
+09.11.2011
+08.05.2018
+
+01.01.2009
+01.01.2012
+01.01.2019
+
+eingefügt
+eingefügt
+eingefügt
+
+GS 2011, 29
+GS 2018, 11
+
+63
