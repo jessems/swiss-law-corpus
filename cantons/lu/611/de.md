@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/51958/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/51959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 611
 Verordnung
 über den Finanzausgleich
 (FAV)
-vom 3. Dezember 2002 (Stand 1. Dezember 2018)
+vom 3. Dezember 2002 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
@@ -33,14 +33,10 @@ Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Fina
 Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das
 Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau,
 den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen, zuhanden des Finanzdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an. *
+3
 
-§ 2
-
-Wirkungsbericht
-Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet.
-Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner
-Gemeinden ist bei der Erarbeitung miteinzubeziehen. *
-1
+Die Kosten der Lustat Statistik Luzern für ihre Leistungen nach Absatz 2 werden durch
+den Kanton getragen. *
 
 1
 2
@@ -56,6 +52,14 @@ G 2002 558
 2
 
 Nr. 611
+
+§ 2
+
+Wirkungsbericht
+Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet.
+Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner
+Gemeinden ist bei der Erarbeitung miteinzubeziehen. *
+1
 
 2
 
@@ -434,6 +438,7 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 2
+§ 1 Abs. 3
 § 2 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2
@@ -494,6 +499,7 @@ Beschlussdatum
 24.11.2015
 23.05.2014
 24.11.2015
+27.11.2018
 20.11.2007
 07.02.2012
 07.04.2014
@@ -554,6 +560,7 @@ Inkrafttreten
 01.01.2016
 01.06.2014
 01.01.2016
+01.01.2019
 01.12.2007
 01.01.2013
 01.07.2014
@@ -614,6 +621,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -674,6 +682,7 @@ G 2011 380
 G 2015 341
 G 2014 265
 G 2015 341
+G 2018-098
 G 2007 380
 G 2012 17
 G 2014 181
@@ -791,6 +800,7 @@ Beschlussdatum
 06.11.2018
 06.11.2018
 06.11.2018
+27.11.2018
 
 Inkrafttreten
 01.01.2003
@@ -851,6 +861,7 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
+01.01.2019
 
 Element
 Erlass
@@ -911,6 +922,7 @@ Anhang 2
 Anhang 3
 Anhang 4
 Anhang 5
+§ 1 Abs. 3
 
 Änderung
 Erstfassung
@@ -971,6 +983,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 Fundstelle G
 G 2002 558
@@ -1031,6 +1044,11 @@ G 2018-068
 G 2018-068
 G 2018-068
 G 2018-068
+G 2018-098
+
+12
+
+Nr. 611
 
 Nr. 611-A1
 
