@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordinanza del DFI del 1° dicembre 2015 sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell'essere umano (ODMT)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulla dichiarazione di osservazioni relative alle malattie
 trasmissibili dell’essere umano
-del 1° dicembre 2015 (Stato 1° gennaio 2018)
+del 1° dicembre 2015 (Stato 1° gennaio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 19 dell’ordinanza del 29 aprile 20151 sulle epidemie (OEp),
@@ -2628,8 +2628,8 @@ caso specifico
 non devono essere dichiarati
 entro 24 ore.
 
-Aggiornato dal n. I dell’O del DFI del 1° mar. 2016 (RU 2016 667), dal n. II dell’O del DFI del 19 ott. 2016 (RU 2016 3841) e dal n. I dell’O del DFI del
-10 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6671).
+Aggiornato dal n. I dell’O del DFI del 1° mar. 2016 (RU 2016 667), dal n. II dell’O del DFI del 19 ott. 2016 (RU 2016 3841), dai n. I delle O del DFI del
+10 nov. 2017 (RU 2017 6671) e del 15 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5073).
 
 818.101.126
 
@@ -2810,8 +2810,7 @@ fenotipica o biologico-molecolare
 – esame: materiale,
 metodo
 
-Se non è possibile
-una caratterizzazione della resistenza, i campioni
+Per la caratterizzazione della resistenza, gli isolati
 vanno inoltrati al
 centro di riferimento indicato
 dall’UFSP.
@@ -3234,7 +3233,7 @@ di riferimento
 indicato
 dall’UFSP.
 
-Referto negativo
+Referto negativo*
 
 24 ore
 
@@ -3306,6 +3305,11 @@ sullo stato immunitario.
 37
 
 Commenti
+
+* Soltanto su
+richiesta
+dell’UFSP in
+vista di accertamenti epidemiologici.
 
 818.101.126
 
@@ -3963,7 +3967,10 @@ noto
 – esame: materiale,
 metodo
 
-Gli isolati vanno
+Gli isolati o i
+campioni con
+risultato positivo
+alla PCR vanno
 inoltrati al centro
 di riferimento
 indicato
