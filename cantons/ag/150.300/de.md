@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3909/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/3910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 150.300
 
 Unvereinbarkeitsgesetz
-Vom 29. November 1983 (Stand 1. Januar 2013)
+Vom 29. November 1983 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 69 Abs. 3 und 4, 130 Abs. 2 und 132 Abs. 2 der Kantonsverfassung,
@@ -46,6 +46,7 @@ Der Grosse Rat kann in Härtefällen Ausnahmen bewilligen.
 1
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
+
 * Änderungstabellen am Schluss des Erlasses
 AGS Bd. 11 S. 213
 
@@ -54,20 +55,20 @@ AGS Bd. 11 S. 213
 150.300
 § 2
 Behörden
-Behörden im Sinne dieses Gesetzes sind die Kollegialorgane mit Entscheidungsbefugnissen, ausgenommen der Grosse Rat und der Einwohnerrat.
 1
-
+Behörden im Sinne dieses Gesetzes sind die Kollegialorgane mit Entscheidungsbefugnissen, ausgenommen der Grosse Rat und der Einwohnerrat.
 § 3
 Vorgehen bei Verwandtenausschluss
+1
 Werden bei einer Gesamterneuerungswahl im ersten Wahlgang Verwandte in ausschliessendem Grade in die gleiche Behörde gewählt und erklären diese die Annahme der Wahl, so gilt diejenige Person als gewählt, die am meisten Stimmen auf sich
 vereinigt hat. Bei Stimmengleichheit entscheidet das Los.
 2
 Wird in einem nachfolgenden Wahlgang oder in einer Ersatzwahl eine mit einem
-Mitglied in ausschliessendem Grade verwandte Person in die gleiche Behörde gewählt, so kann sie das Amt nur ausüben, wenn das Mitglied auf sein Amt verzichtet.
+Mitglied in ausschliessendem Grade verwandte Person in die gleiche Behörde
+gewählt, so kann sie das Amt nur ausüben, wenn das Mitglied auf sein Amt verzichtet.
 3
-Bei einem Verwandtschaftsverhältnis gemäss § 1 Abs. 2 gilt das übergeordnete
-Behördemitglied als gewählt, es sei denn, dieses verzichte ausdrücklich auf die weitere Ausübung seines Amtes.
-1
+Bei einem Verwandtschaftsverhältnis gemäss § 1 Abs. 2 gilt das übergeordnete Behördemitglied als gewählt, es sei denn, dieses verzichte ausdrücklich auf die weitere
+Ausübung seines Amtes.
 
 2. Weitere Unvereinbarkeiten
 § 4*
@@ -98,14 +99,12 @@ c) * die Friedensrichterin und der Friedensrichter.
 2
 
 Mit dem Amt eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar
-die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr
-als 20 %. *
+die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten mit einem Pensum von mehr als 20 %. *
 § 6*
 b) Finanzkommission
 1
 Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder des
-Gemeinderates, Mitarbeiter der Gemeinde oder von Gemeindeanstalten sein. Die
-Führung des Aktuariates durch einen Mitarbeiter ist zulässig.
+Gemeinderates, Mitarbeitende der Gemeinde oder von unselbstständigen öffentlichrechtlichen Gemeindeanstalten sein. Die Führung des Aktuariats durch eine Mitarbeiterin oder einen Mitarbeiter ist zulässig. *
 § 7
 c) Schulbehörden
 1
@@ -131,7 +130,8 @@ noch dem Spezialverwaltungsgericht angehören. Mitglieder des Spezialverwaltungs
 Richterinnen und Richter des Justizgerichts dürfen keinem anderen Gericht im
 Kanton angehören. *
 3
-Anderen Gerichten dürfen die Mitarbeitenden der kantonalen Verwaltung als nebenamtliche Richterinnen und Richter nur dann nicht angehören, wenn sich Interessenkollisionen ergeben könnten. *
+Anderen Gerichten dürfen die Mitarbeitenden der kantonalen Verwaltung als
+nebenamtliche Richterinnen und Richter nur dann nicht angehören, wenn sich Interessenkollisionen ergeben könnten. *
 
 1)
 2)
@@ -145,7 +145,8 @@ Heute: Fachlehrer und Lehrbeauftragte
 3. Schlussbestimmungen
 § 9
 Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
+1
+Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmun gen aufgehoben, insbesondere
 a)
 § 12 des Gesetzes über die Organisation des Obergerichtes vom 22. Dezember
 1852 1),
@@ -160,21 +161,18 @@ e)
 Verordnung über den Verwandtenausschluss, die Unvereinbarkeit und den
 Austritt in den Schulbehörden vom 17. September 1943 5),
 f)
-§ 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
-1968 6),
+§ 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968 6),
 g)
 § 2 des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente (Organisationsdekret) vom 17. März 1969 7),
 h)
 § 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli 1973 8),
 i)
 §§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 9).
-1
-
 § 10
 Änderung bisherigen Rechts
 1
 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
-1978 9) wird wie folgt geändert:
+1978 10) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 11
 Inkrafttreten
@@ -185,33 +183,35 @@ gesetzt und in der Gesetzessammlung publiziert.
 Die Behörden und die Beamten beenden die bei Inkrafttreten dieses Gesetzes laufende Amtsperiode nach bisherigem Recht.
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-4
 
 AGS Bd. 1 S. 94; aufgehoben (AGS Bd. 12. S. 290).
 AGS Bd. 1 S. 105; aufgehoben (AGS Bd. 12 S. 290).
+3)
 AGS Bd. 1 S. 121; aufgehoben (AGS Bd. 11 S. 475).
+4)
 AGS Bd. 2 S. 613; aufgehoben (AGS Bd. 14 S. 189).
+5)
 AGS Bd. 3 S. 265
+6)
 AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+7)
 AGS Bd. 7 S. 229; aufgehoben (AGS Bd. 11 S. 576; Bd. 14 S. 421).
+8)
 AGS Bd. 8 S. 593; aufgehoben (AGS 2001 S. 126)
+9)
 SAR 171.100
+10)
+SAR 171.100
+2)
+
+4
 
 150.300
 § 12 * Übergangsrecht
+1
 Personen, die unter die Unvereinbarkeitsregelung von § 5 Abs. 2 dieses Gesetzes
 fallen und in der Amtsperiode 2002/05 Mitglied des Gemeinderates waren, können
 für die Amtsperiode 2006/09 wieder gewählt werden.
-1
 
 Aarau, den 29. November 1983
 
@@ -259,6 +259,8 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+06.03.2018
+06.03.2018
 
 6
 
@@ -289,6 +291,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
 
 Element
 § 1 Abs. 2, lit. d)
@@ -317,6 +321,8 @@ Element
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 2bis
+§ 5 Abs. 2
+§ 6 Abs. 1
 
 Änderung
 geändert
@@ -345,6 +351,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2005 S. 199
@@ -373,6 +381,8 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2018/7-3
+AGS 2018/7-3
 
 150.300
 
@@ -397,7 +407,9 @@ Element
 § 5 Abs. 1, lit. c)
 § 5 Abs. 2
 § 5 Abs. 2
+§ 5 Abs. 2
 §6
+§ 6 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 2
@@ -425,7 +437,9 @@ Beschluss
 06.12.2011
 11.01.2005
 21.09.2010
+06.03.2018
 11.01.2005
+06.03.2018
 06.12.2011
 11.01.2005
 06.12.2011
@@ -453,7 +467,9 @@ Inkrafttreten
 01.01.2013
 01.08.2005
 01.07.2011
+01.01.2019
 01.08.2005
+01.01.2019
 01.01.2013
 01.08.2005
 01.01.2013
@@ -481,7 +497,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -509,7 +527,9 @@ AGS 2010/5-3
 AGS 2012/5-2
 AGS 2005 S. 199
 AGS 2011/3-8
+AGS 2018/7-3
 AGS 2005 S. 199
+AGS 2018/7-3
 AGS 2012/5-2
 AGS 2005 S. 199
 AGS 2012/5-2
