@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242.5"
 title: "Beschluss des Kantonsrates über die Notariatskreise und den Sitz der Notariate"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/242.5-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/242.5-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22373"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,21 +48,21 @@ beschliesst:
 | Pfäffikon | Fehraltorf, Hittnau, Pfäffikon, Russikon |
 | Schlieren | Aesch, Birmensdorf, Bonstetten, Schlieren, Stallikon, Uitikon, Urdorf, Wettswil a.A. |
 | Stäfa | Hombrechtikon, Stäfa |
-| Stammheim | Oberstammheim, Truttikon, Unterstammheim, Waltalingen |
+| Stammheim<sup>[^8]</sup> | Stammheim, Truttikon |
 | Thalwil | Adliswil, Kilchberg, Langnau a. A., Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg, Zell |
 | Uster | Egg, Greifensee, Maur, Mönchaltorf, Uster |
-| Wädenswil | Hütten, Richterswil, Schönenberg, Wädenswil |
+| Wädenswil<sup>[^9]</sup> | Richterswil, Wädenswil |
 | Wald | Dürnten, Fischenthal, Rüti, Wald |
 | Wallisellen | Dietlikon, Opfikon, Wallisellen |
 | Wetzikon | Hinwil, Seegräben, Wetzikon |
 | Winterthur-Altstadt | Winterthur, Quartiere Stadt und Mattenbach |
 | Oberwinterthur-Winterthur | Winterthur, Quartiere Oberwinterthur und Seen, sowie Altikon, Dinhard, Ellikon a. d.Th., Rickenbach, Wiesendangen |
 | Wülflingen-Winterthur | Winterthur, Quartiere Wülflingen, Veltheim und Töss, sowie Brütten, Dägerlen, Dättlikon, Hettlingen, Neftenbach, Pfungen, Seuzach |
-| Zürich (Altstadt) | Zürich, Stadtkreis 1 |
 
-| Altstetten-Zürich | Zürich, Stadtkreis 9 |
+| Zürich (Altstadt) | Zürich, Stadtkreis 1 |
 |---|---|
+| Altstetten-Zürich | Zürich, Stadtkreis 9 |
 | Aussersihl-Zürich | Zürich, Stadtkreise 4 und 5 |
 | Enge-Zürich | Zürich, Stadtkreis 2 |
 | Fluntern-Zürich | Zürich, Quartiere Oberstrass und Fluntern |
@@ -77,11 +77,11 @@ beschliesst:
 
 <sup>1</sup> Das Notariat hat seinen Sitz in jener Gemeinde, nach der es benannt wird.
 
-<sup>2</sup> Der Sitz des Notariates Stammheim befindet sich in Oberstammheim.
+<sup>2</sup> ...[^8]
 
 <sup>3</sup> Der Sitz der Notariate in den Städten Zürich und Winterthur wird durch das Obergericht bestimmt.
 
-- III. Dieser Beschluss tritt mit dem Notariatsgesetz vom 9. Juni 1985 in Kraft[^8].
+- III. Dieser Beschluss tritt mit dem Notariatsgesetz vom 9. Juni 1985 in Kraft[^10].
 - IV. Veröffentlichung in der Gesetzessammlung.
 
 [^1]: OS 50, 531.
@@ -91,4 +91,6 @@ beschliesst:
 [^5]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 [^6]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
 [^7]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-[^8]: Inkrafttreten: 1. Januar 1989 (OS 50, 530).
+[^8]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt und durch die Gemeinde Stammheim ersetzt.
+[^9]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^10]: Inkrafttreten: 1. Januar 1989 (OS 50, 530).
