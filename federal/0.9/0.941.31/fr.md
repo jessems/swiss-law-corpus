@@ -4,823 +4,425 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Convention du 15 novembre 1972 sur le contrôle et le poinçonnement des ouvrages en métaux précieux (avec annexes)"
 lang: "fr"
-version: "2011-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20110803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20110803-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20190101-fr-xml-1.xml"
+format: "akn"
 ---
+
+0.941.31
+
+RO **1975** 1013; FF **1973** I 1395
 
 Texte original
 
-0.941.31
+Convention sur le contrôle et le poinçonnement <br>des ouvrages en métaux précieux
 
-Convention sur le contrôle et le poinçonnement
-des ouvrages en métaux précieux
 Conclue à Vienne le 15 novembre 1972
-Approuvée par l’Assemblée fédérale le 29 novembre 19731
-Instrument de ratification déposé par la Suisse le 1er avril 1974
+
+Approuvée par l’Assemblée fédérale le 29 novembre 1973[^1]
+
+Instrument de ratification déposé par la Suisse le 1<sup>er</sup> avril 1974
+
 Entrée en vigueur pour la Suisse le 27 juin 1975
-Amendée à Genève le 9 janvier 20012
+
+Amendée à Genève le 9 janvier 2001[^2]
+
 Entrée en vigueur le 27 février 2010
 
-(Etat le 3 août 2011)
+(Etat le 1<sup>er</sup> janvier 2019)
 
-Préambule
-La République d’Autriche, la République de Finlande, le Royaume de Norvège,
-la République portugaise, le Royaume de Suède, la Confédération suisse et
-le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,
-désireux de faciliter le commerce international des ouvrages en métaux précieux tout
-en assurant la protection du consommateur justifiée par la nature particulière de ces
-ouvrages,
-considérant que l’harmonisation internationale des normes, règles techniques et
-lignes directrices concernant les méthodes et procédures de contrôle et de poinçonnement des ouvrages en métaux précieux constitue une précieuse contribution à la
-libre circulation de ces produits,
-considérant que cette harmonisation devrait être complétée par une reconnaissance
-mutuelle des contrôles et du poinçonnement et désireux à cet effet de promouvoir et
-d’entretenir une collaboration entre leurs laboratoires d’essais et leurs autorités
-concernées,
-compte tenu du fait que le poinçonnement obligatoire n’est pas requis par les Etats
-contractants et que l’utilisation des poinçons conformes à la présente Convention
-pour les ouvrages en métaux précieux est laissée à la libre appréciation des parties,
-Sont convenus de ce qui suit:
+*Préambule*
 
-I Portée et fonctionnement de la Convention
-Art. 1
-1. Les ouvrages contrôlés et poinçonnés par un office agréé conformément aux
-dispositions de la présente Convention ne subiront pas d’autre contrôle ou poinçon-
+La République d’Autriche, la République de Finlande, le Royaume de Norvège,<br>la République portugaise, le Royaume de Suède, la Confédération suisse et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,
 
-RO 1975 1013; FF 1973 I 1395
-1
-RO 1975 1012
-2
-RO 2010 5123
+désireux de faciliter le commerce international des ouvrages en métaux précieux tout en assurant la protection du consommateur justifiée par la nature particulière de ces ouvrages,
 
-1
+considérant que l’harmonisation internationale des normes, règles techniques et lignes directrices concernant les méthodes et procédures de contrôle et de poinçonnement des ouvrages en métaux précieux constitue une précieuse contribution à la libre circulation de ces produits,
 
-0.941.31
+considérant que cette harmonisation devrait être complétée par une reconnaissance mutuelle des contrôles et du poinçonnement et désireux à cet effet de promouvoir et d’entretenir une collaboration entre leurs laboratoires d’essais et leurs autorités concernées,
 
-Monnaie. Poids et mesures. Métaux précieux
+compte tenu du fait que le poinçonnement obligatoire n’est pas requis par les États contractants et que l’utilisation des poinçons conformes à la présente Convention pour les ouvrages en métaux précieux est laissée à la libre appréciation des parties,
 
-nement obligatoire dans un Etat contractant d’importation, si ce n’est aux fins
-d’essai par épreuve au sens de l’art. 6.
-2. Aucune disposition de la présente Convention n’oblige un Etat contractant à
-autoriser importation ou la vente d’ouvrages en métaux précieux qui ne sont pas
-admis par sa législation nationale ou ne satisfont pas aux titres nationaux.
-Art. 2
-Aux fins de la présente Convention, on entend par «ouvrages en métaux précieux»
-les ouvrages en platine, en or, en palladium, en argent, ou en alliages de ces métaux,
-tels qu’ils sont définis dans l’annexe I.
-Art. 3
-1. Pour être mis au bénéfice des dispositions de l’art. 1, les ouvrages en métaux
-précieux doivent:
-a)
+sont convenus de ce qui suit:
 
-être soumis à un bureau de contrôle agréé conformément à l’art. 5;
+# I Portée et fonctionnement de la Convention
 
-b)
+###### Art. 1
 
-satisfaire aux exigences techniques précisées dans l’annexe I;
+<sup>1.</sup> Les ouvrages contrôlés et poinçonnés par un office agréé conformément aux dispositions de la présente Convention ne subiront pas d’autre contrôle ou poinçonnement obligatoire dans un État contractant d’importation, si ce n’est aux fins d’essai par épreuve au sens de l’art. 6.
 
-c)
+<sup>2.</sup> Aucune disposition de la présente Convention n’oblige un État contractant à autoriser importation ou la vente d’ouvrages en métaux précieux qui ne sont pas admis par sa législation nationale ou ne satisfont pas aux titres nationaux.
 
-être contrôlés conformément aux règles et procédures indiquées dans
-l’annexe II;
+###### Art. 2
 
-d)
+Aux fins de la présente Convention, on entend par «ouvrages en métaux précieux» les ouvrages en platine, en or, en palladium, en argent, ou en alliages de ces métaux, tels qu’ils sont définis dans l’annexe I.
 
-être munis des poinçons prescrits à l’annexe II.
+###### Art. 3
 
-2. Ne sont pas mis au bénéfice des dispositions de l’art. 1 les ouvrages en métaux
-précieux dont l’un des poinçons, apposé conformément aux dispositions de
-l’annexe II, a été par la suite modifié ou effacé.
-Art. 4
-Les Etats contractants ne sont pas tenus d’appliquer les dispositions du par. 1 de
-l’art. 1 aux ouvrages en métaux précieux qui, après avoir été soumis à un bureau de
-contrôle agréé, contrôlés et poinçonnés conformément à l’art. 3, ont été modifiés par
-une adjonction de parties rapportées ou de toute autre manière.
+<sup>1.</sup>
 
-II Contrôle et sanctions
-Art. 5
-1. Chaque Etat contractant désigne un ou plusieurs bureaux de contrôle et de poinçonnement des ouvrages en métaux précieux agréés, conformément à l’annexe II.
-2. Les bureaux de contrôle, pour être agréés, doivent satisfaire aux conditions suivantes:
+Pour être mis au bénéfice des dispositions de l’art. 1, les ouvrages en métaux précieux doivent:
 
-2
+- a) être soumis à un bureau de contrôle agréé conformément à l’art. 5;
+- b) satisfaire aux exigences techniques précisées dans l’annexe I;
+- c) être contrôlés conformément aux règles et procédures indiquées dans l’annexe II;
+- d) être munis des poinçons prescrits à l’annexe II.
 
-–
+<sup>2.</sup> Ne sont pas mis au bénéfice des dispositions de l’art. 1 les ouvrages en métaux précieux dont l’un des poinçons, apposé conformément aux dispositions de l’annexe II, a été par la suite modifié ou effacé.
 
-disposer du personnel et des moyens et équipements nécessaires;
+###### Art. 4
 
-–
+Les États contractants ne sont pas tenus d’appliquer les dispositions du par. 1 de l’art. 1 aux ouvrages en métaux précieux qui, après avoir été soumis à un bureau de contrôle agréé, contrôlés et poinçonnés conformément à l’art. 3, ont été modifiés par une adjonction de parties rapportées ou de toute autre manière.
 
-compétence technique et probité professionnelle du personnel;
+# II Contrôle et sanctions
 
-Contrôle et poinçonnement des ouvrages en métaux précieux
+###### Art. 5
 
-0.941.31
+<sup>1.</sup> Chaque État contractant désigne un ou plusieurs bureaux de contrôle et de poinçonnement des ouvrages en métaux précieux agréés, conformément à l’annexe II.
 
-–
+<sup>2.</sup>
 
-dans l’accomplissement des tâches requises par la Convention, le personnel
-administratif et technique du bureau de contrôle agréé ne doit dépendre
-d’aucun cercle ou groupe de personnes directement ou indirectement
-concernées par le sujet;
+Les bureaux de contrôle, pour être agréés, doivent satisfaire aux conditions suivantes:
 
-–
+- – disposer du personnel et des moyens et équipements nécessaires;
+- – compétence technique et probité professionnelle du personnel;
+- – dans l’accomplissement des tâches requises par la Convention, le personnel administratif et technique du bureau de contrôle agréé ne doit dépendre d’aucun cercle ou groupe de personnes directement ou indirectement concernées par le sujet;
+- – le personnel doit être lié par le secret professionnel.
 
-le personnel doit être lié par le secret professionnel.
+<sup>3.</sup> Chaque État contractant notifie à l’État dépositaire les bureaux de contrôle agréés qu’il a désignés ainsi que leurs poinçons et, le cas échéant, le retrait de l’agrément donné à un bureau antérieurement désigné. L’État dépositaire en donne immédiatement notification à tous les autres États contractants.
 
-3. Chaque Etat contractant notifie à l’Etat dépositaire les bureaux de contrôle agréés
-qu’il a désignés ainsi que leurs poinçons et, le cas échéant, le retrait de l’agrément
-donné à un bureau antérieurement désigné. L’Etat dépositaire en donne immédiatement notification à tous les autres Etats contractants.
-Art. 6
-Les dispositions de la présente Convention n’empêchent pas un Etat contractant de
-procéder à des essais de contrôle par épreuve sur les ouvrages en métaux précieux
-portant les poinçons prévus dans la présente Convention. Ces essais ne devront pas
-être effectués de manière à entraver indûment importation ou la vente d’ouvrages en
-métaux précieux poinçonnés conformément aux dispositions de la présente Convention.
-Art. 7
-Par la présente Convention, les Etats contractants autorisent l’Etat dépositaire à
-enregistrer auprès de l’Organisation mondiale de la propriété intellectuelle (OMPI),
-conformément à la Convention de Paris pour la protection de la propriété industrielle3, le poinçon commun décrit dans l’annexe II en qualité de poinçon national de
-chaque Etat contractant. L’Etat dépositaire procédera de même en ce qui concerne
-un Etat contractant pour lequel la Convention entrerait en vigueur à une date ultérieure ou dans le cas d’un nouvel Etat adhérant à la Convention.
-Art. 8
-1. Chaque Etat contractant doit avoir et conserver une législation interdisant, sous
-peine de sanctions, toute contrefaçon ou modification non autorisée, tout usage
-abusif du poinçon commun ou des poinçons des bureaux de contrôle agréés, qui ont
-fait l’objet d’une notification conforme au par. 3 de l’art. 5, et toute modification
-non autorisée apportée à l’ouvrage ou toute modification ou oblitération de
-l’indication du titre ou du poinçon de responsabilité, une fois que le poinçon commun a été apposé.
-2. Chaque Etat contractant engage des poursuites en application de ladite législation, lorsque la preuve suffisante est établie ou portée à sa connaissance, par un autre
-Etat contractant, de la contrefaçon ou de l’usage abusif du poinçon commun ou des
-poinçons des bureaux de contrôle agréés, ou encore d’une modification non autorisée apportée à l’ouvrage ou d’une modification ou d’une oblitération de l’indication
-du titre ou du poinçon de responsabilité, une fois que le poinçon commun a été
-apposé. D’autres mesures peuvent être prises, si elles sont jugées plus appropriées.
-3
+###### Art. 6
 
-RS 0.232.04
+Les dispositions de la présente Convention n’empêchent pas un État contractant de procéder à des essais de contrôle par épreuve sur les ouvrages en métaux précieux portant les poinçons prévus dans la présente Convention. Ces essais ne devront pas être effectués de manière à entraver indûment importation ou la vente d’ouvrages en métaux précieux poinçonnés conformément aux dispositions de la présente Convention.
 
-3
+###### Art. 7
 
-0.941.31
+Par la présente Convention, les États contractants autorisent l’État dépositaire à enregistrer auprès de l’Organisation mondiale de la propriété intellectuelle (OMPI), conformément à la Convention de Paris pour la protection de la propriété industrielle[^3], le poinçon commun décrit dans l’annexe II en qualité de poinçon national de chaque État contractant. L’État dépositaire procédera de même en ce qui concerne un État contractant pour lequel la Convention entrerait en vigueur à une date ultérieure ou dans le cas d’un nouvel État adhérant à la Convention.
 
-Monnaie. Poids et mesures. Métaux précieux
+###### Art. 8
 
-Art. 9
-1. Lorsqu’un Etat contractant importateur ou l’un de ses bureaux de contrôle agréés
-a des raisons de croire qu’un bureau de contrôle d’un Etat contractant exportateur a
-apposé le poinçon commun sans se conformer aux dispositions y relatives de la
-présente Convention, le bureau de contrôle censé avoir apposé le poinçon sur les
-ouvrages sera immédiatement consulté et il fournira sans délai toute l’aide nécessaire à l’investigation du cas. Si aucun arrangement satisfaisant n’intervient, l’une ou
-l’autre partie peut soumettre le cas au Comité permanent, par notification adressée à
-son président. Le cas échéant, le président convoquera le Comité.
-2. Lorsqu’un cas a été porté devant le Comité permanent en vertu du par. 1, celui-ci,
-après avoir donné aux parties concernées la possibilité d’être entendues, peut leur
-faire des recommandations quant aux mesures qu’il conviendrait de prendre.
-3. Si, dans un délai raisonnable, une recommandation au sens du par. 2 n’a pas été
-observée ou si le Comité permanent n’a pas été en mesure de faire une recommandation, l’Etat contractant importateur peut alors introduire les mesures de surveillance
-supplémentaires qu’il juge nécessaires à l’égard des ouvrages en métaux précieux
-poinçonnés par le bureau de contrôle en question et qui entrent sur son territoire; il a
-aussi le droit de ne pas accepter temporairement de tels ouvrages. Ces mesures
-seront notifiées immédiatement à tous les Etats contractants et seront revues périodiquement par le Comité permanent.
-4. Lorsqu’il existe des preuves d’une utilisation abusive répétée et grave du poinçon
-commun, l’Etat contractant importateur peut refuser temporairement les articles portant le poinçon du bureau de contrôle en question, qu’ils aient été ou non contrôlés et
-poinçonnés conformément à la présente Convention. Dans ce cas, l’Etat contractant
-importateur en avisera immédiatement tous les autres Etats contractants et le Comité
-permanent se réunira dans le délai d’un mois pour étudier la question.
+<sup>1.</sup> Chaque État contractant doit avoir et conserver une législation interdisant, sous peine de sanctions, toute contrefaçon ou modification non autorisée, tout usage abusif du poinçon commun ou des poinçons des bureaux de contrôle agréés, qui ont fait l’objet d’une notification conforme au par. 3 de l’art. 5, et toute modification non autorisée apportée à l’ouvrage ou toute modification ou oblitération de l’indication du titre ou du poinçon de responsabilité, une fois que le poinçon commun a été apposé.
 
-III Comité permanent et amendements
-Art. 10
-1. Par la présente Convention, il est créé un Comité permanent dans lequel chaque
-Etat contractant est représenté et dispose d’une voix.
-2. Le Comité permanent a les attributions suivantes:
+<sup>2.</sup> Chaque État contractant engage des poursuites en application de ladite législation, lorsque la preuve suffisante est établie ou portée à sa connaissance, par un autre État contractant, de la contrefaçon ou de l’usage abusif du poinçon commun ou des poinçons des bureaux de contrôle agréés, ou encore d’une modification non autorisée apportée à l’ouvrage ou d’une modification ou d’une oblitération de l’indication du titre ou du poinçon de responsabilité, une fois que le poinçon commun a été apposé. D’autres mesures peuvent être prises, si elles sont jugées plus appropriées.
 
-4
+###### Art. 9
 
-–
+<sup>1.</sup> Lorsqu’un État contractant importateur ou l’un de ses bureaux de contrôle agréés a des raisons de croire qu’un bureau de contrôle d’un État contractant exportateur a apposé le poinçon commun sans se conformer aux dispositions y relatives de la présente Convention, le bureau de contrôle censé avoir apposé le poinçon sur les ouvrages sera immédiatement consulté et il fournira sans délai toute l’aide nécessaire à l’investigation du cas. Si aucun arrangement satisfaisant n’intervient, l’une ou l’autre partie peut soumettre le cas au Comité permanent, par notification adressée à son président. Le cas échéant, le président convoquera le Comité.
 
-étudier et revoir le fonctionnement de la présente Convention;
+<sup>2.</sup> Lorsqu’un cas a été porté devant le Comité permanent en vertu du par. 1, celui-ci, après avoir donné aux parties concernées la possibilité d’être entendues, peut leur faire des recommandations quant aux mesures qu’il conviendrait de prendre.
 
-–
+<sup>3.</sup> Si, dans un délai raisonnable, une recommandation au sens du par. 2 n’a pas été observée ou si le Comité permanent n’a pas été en mesure de faire une recommandation, l’État contractant importateur peut alors introduire les mesures de surveillance supplémentaires qu’il juge nécessaires à l’égard des ouvrages en métaux précieux poinçonnés par le bureau de contrôle en question et qui entrent sur son territoire; il a aussi le droit de ne pas accepter temporairement de tels ouvrages. Ces mesures seront notifiées immédiatement à tous les États contractants et seront revues périodiquement par le Comité permanent.
 
-revoir et, si nécessaire, proposer des amendements aux annexes de la présente Convention;
+<sup>4.</sup> Lorsqu’il existe des preuves d’une utilisation abusive répétée et grave du poinçon commun, l’État contractant importateur peut refuser temporairement les articles portant le poinçon du bureau de contrôle en question, qu’ils aient été ou non contrôlés et poinçonnés conformément à la présente Convention. Dans ce cas, l’État contractant importateur en avisera immédiatement tous les autres États contractants et le Comité permanent se réunira dans le délai d’un mois pour étudier la question.
 
-–
+# III Comité permanent et amendements
 
-prendre des décisions sur des questions techniques, selon les dispositions des
-annexes;
+###### Art. 10
 
-–
+<sup>1.</sup> Par la présente Convention, il est créé un Comité permanent dans lequel chaque État contractant est représenté et dispose d’une voix.
 
-encourager et entretenir la coopération technique et administrative entre les
-Etats contractants dans les domaines relevant de la présente Convention;
+<sup>2.</sup>
 
-Contrôle et poinçonnement des ouvrages en métaux précieux
+Le Comité permanent a les attributions suivantes:
 
-0.941.31
+- – étudier et revoir le fonctionnement de la présente Convention;
+- – revoir et, si nécessaire, proposer des amendements aux annexes de la présente Convention;
+- – prendre des décisions sur des questions techniques, selon les dispositions des annexes;
+- – encourager et entretenir la coopération technique et administrative entre les États contractants dans les domaines relevant de la présente Convention;
+- – étudier les mesures propres à assurer une interprétation et une application uniformes des dispositions de la présente Convention;
+- – encourager la protection adéquate des poinçons contre la contrefaçon et l’usage abusif;
+- – faire des recommandations à propos de chaque cas qui lui est soumis en vertu des dispositions du par. 2 de l’art. 9, ou pour le règlement d’un différend quant à l’application de la présente Convention;
+- – examiner si les dispositions d’un État désireux d’adhérer à la présente Convention satisfont aux conditions de la Convention et de ses annexes et présenter un rapport à ce sujet à l’intention des États contractants.
 
-–
+<sup>3.</sup> Le Comité permanent adopte les règles de procédure régissant ses réunions y compris des règles de convocation. Il se réunit au moins une fois l’an.
 
-étudier les mesures propres à assurer une interprétation et une application
-uniformes des dispositions de la présente Convention;
+<sup>4.</sup> Les décisions du Comité permanent concernant des questions techniques prises conformément au par. 2 du présent article le sont par un vote à l’unanimité.
 
-–
+<sup>5.</sup> Le Comité permanent peut faire des recommandations sur toute question relative à la mise en œuvre de la présente Convention ou des propositions d’amendement du texte. Ces recommandations ou propositions sont transmises au gouvernement dépositaire qui en donne notification à tous les États contractants.
 
-encourager la protection adéquate des poinçons contre la contrefaçon et
-l’usage abusif;
+###### Art. 11
 
-–
+**Amendements à la Convention**
 
-faire des recommandations à propos de chaque cas qui lui est soumis en vertu des dispositions du par. 2 de l’art. 9, ou pour le règlement d’un différend
-quant à l’application de la présente Convention;
+<sup>1.</sup> Lorsque l’État dépositaire reçoit du Comité permanent une proposition d’amendement des articles de la Convention, ou d’un État contractant une proposition d’amendement de la Convention même, l’État dépositaire la soumet à l’approbation de tous les États contractants.
 
-–
+<sup>2.</sup> Si, dans les trois mois à compter de la date à laquelle une proposition d’amendement a été soumise conformément au par. 1, un État contractant demande l’ouverture de négociations sur cette proposition, l’État dépositaire prend les dispositions nécessaires à cet effet.
 
-examiner si les dispositions d’un Etat désireux d’adhérer à la présente
-Convention satisfont aux conditions de la Convention et de ses annexes et
-présenter un rapport à ce sujet à l’intention des Etats contractants.
+<sup>3.</sup> Sous réserve de son acceptation par tous les États contractants, un amendement à la présente Convention entrera en vigueur un mois après le dépôt du dernier instrument d’acceptation, à moins qu’une autre date ne soit prévue dans l’amendement. Les instruments d’acceptation seront déposés auprès de l’État dépositaire qui en donnera notification à tous les États contractants.
 
-3. Le Comité permanent adopte les règles de procédure régissant ses réunions y
-compris des règles de convocation. Il se réunit au moins une fois l’an.
-4. Les décisions du Comité permanent concernant des questions techniques prises
-conformément au par. 2 du présent article le sont par un vote à l’unanimité.
-5. Le Comité permanent peut faire des recommandations sur toute question relative
-à la mise en œuvre de la présente Convention ou des propositions d’amendement du
-texte. Ces recommandations ou propositions sont transmises au gouvernement
-dépositaire qui en donne notification à tous les Etats contractants.
-Art. 11
-Amendements à la Convention
-1. Lorsque l’Etat dépositaire reçoit du Comité permanent une proposition d’amendement des articles de la Convention, ou d’un Etat contractant une proposition
-d’amendement de la Convention même, l’Etat dépositaire la soumet à l’approbation
-de tous les Etats contractants.
-2. Si, dans les trois mois à compter de la date à laquelle une proposition d’amendement a été soumise conformément au par. 1, un Etat contractant demande l’ouverture
-de négociations sur cette proposition, l’Etat dépositaire prend les dispositions nécessaires à cet effet.
-3. Sous réserve de son acceptation par tous les Etats contractants, un amendement à
-la présente Convention entrera en vigueur un mois après le dépôt du dernier instrument d’acceptation, à moins qu’une autre date ne soit prévue dans l’amendement.
-Les instruments d’acceptation seront déposés auprès de l’Etat dépositaire qui en
-donnera notification à tous les Etats contractants.
-Amendements aux annexes
-4. Lorsque le Comité permanent a proposé un amendement aux annexes de la
-Convention, l’Etat dépositaire en donne notification à tous les Etats contractants.
-5. Les amendements apportés aux annexes entrent en vigueur six mois après la date
-à laquelle l’Etat dépositaire a procédé à cette notification, sauf si une objection a été
-émise par le gouvernement d’un Etat dépositaire ou si une date ultérieure d’entrée en
-vigueur a été prévue dans l’amendement.
-5
+**Amendements aux annexes**
 
-0.941.31
+<sup>4.</sup> Lorsque le Comité permanent a proposé un amendement aux annexes de la Convention, l’État dépositaire en donne notification à tous les États contractants.
 
-Monnaie. Poids et mesures. Métaux précieux
+<sup>5.</sup> Les amendements apportés aux annexes entrent en vigueur six mois après la date à laquelle l’État dépositaire a procédé à cette notification, sauf si une objection a été émise par le gouvernement d’un État dépositaire ou si une date ultérieure d’entrée en vigueur a été prévue dans l’amendement.
 
-IV Dispositions finales
-Adhésion
-Art. 12
-1. Tout Etat membre de l’Organisation des Nations Unies, d’une de ses institutions
-spécialisées ou de l’Agence internationale de l’énergie atomique, ou partie au Statut
-de la Cour internationale de justice, disposant des moyens pour le contrôle et le
-poinçonnement d’ouvrages en métaux précieux nécessaires à satisfaire aux exigences requises par la convention et ses annexes peut, à l’invitation des Etats contractants qui lui sera transmise par l’Etat dépositaire, adhérer à la présente Convention.
-2. Les gouvernements des Etats contractants notifient dans les quatre mois à compter de la réception de la demande transmise par l’Etat dépositaire qu’ils acceptent ou
-non l’invitation. Le gouvernement qui ne répond pas dans ce délai est réputé consentir à l’invitation.
-3. Les gouvernements des Etats contractants, pour décider d’inviter un Etat à adhérer, se fonderont essentiellement sur le rapport mentionné au par. 2 de l’art. 10.
-4. L’Etat invité peut adhérer à la présente Convention en déposant un instrument
-d’adhésion auprès du gouvernement dépositaire qui en donnera notification à tous
-les autres Etats contractants. L’adhésion déploie ses effets trois mois après le dépôt
-de cet instrument.
-Art. 13
-1. Le gouvernement de tout Etat signataire ou adhérent peut, lors du dépôt de son
-instrument de ratification ou d’adhésion ou, par la suite, à n’importe quel moment,
-présenter au gouvernement dépositaire une déclaration écrite, aux termes de laquelle
-la présente Convention s’applique à tout ou partie des territoires mentionnés dans
-cette déclaration, dont il assume la responsabilité des relations extérieures. L’Etat
-dépositaire transmet cette déclaration aux gouvernements de tous les autres Etats
-contractants.
-2. Si cette déclaration a été faite au moment du dépôt de l’instrument de ratification
-ou d’adhésion, la présente Convention entre en vigueur, en ce qui concerne ces
-territoires, à la date à laquelle la Convention entre en vigueur pour l’Etat qui a présenté la déclaration. Dans tous les autres cas, la Convention entre en vigueur, en ce
-qui concerne ces territoires, trois mois après que l’Etat dépositaire a reçu la déclaration.
-3. L’application de la présente Convention à tout ou partie des territoires concernés
-peut être dénoncée par le gouvernement de l’Etat qui a présenté la déclaration mentionnée au par. 1, moyennant un préavis de trois mois remis au gouvernement dépositaire, qui en donnera notification à tous les autres Etats contractants.
+# IV Dispositions finales
 
-6
+## Adhésion
 
-Contrôle et poinçonnement des ouvrages en métaux précieux
+###### Art. 12
 
-0.941.31
+<sup>1.</sup> Tout État membre de l’Organisation des Nations Unies, d’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou partie au Statut de la Cour internationale de justice, disposant des moyens pour le contrôle et le poinçonnement d’ouvrages en métaux précieux nécessaires à satisfaire aux exigences requises par la convention et ses annexes peut, à l’invitation des États contractants qui lui sera transmise par l’État dépositaire, adhérer à la présente Convention.
 
-Retrait
-Art. 14
-Tout Etat contractant peut se retirer de la présente Convention moyennant un préavis
-de douze mois remis par écrit au gouvernement dépositaire, qui en donnera notification à tous les Etats contractants, ou à toute autre condition dont auraient pu convenir les Etats contractants. Chaque Etat contractant s’engage, au cas où il se retirerait
-de la Convention, à cesser, dès son retrait, d’utiliser ou d’apposer le poinçon commun à quelque fin que ce soit.
-Ratification
-Art. 15
-1. La présente Convention doit être ratifiée par les Etats signataires. Les instruments
-de ratification seront déposés auprès de L’Etat dépositaire qui en donnera notification à tous les autres Etats signataires.
-2. La présente Convention entrera en vigueur quatre mois après le dépôt du quatrième instrument de ratification. En ce qui concerne tout autre Etat signataire qui
-déposera son instrument de ratification ultérieurement, la présente Convention
-entrera en vigueur deux mois après la date du dépôt mais pas avant l’expiration de la
-période de quatre mois susmentionnée.
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-Fait à Vienne le 15 novembre 1972, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la
-Suède qui en transmettra copie certifiée conforme à tous les autres Etats signataires
-et adhérents.
+<sup>2.</sup> Les gouvernements des États contractants notifient dans les quatre mois à compter de la réception de la demande transmise par l’État dépositaire qu’ils acceptent ou non l’invitation. Le gouvernement qui ne répond pas dans ce délai est réputé consentir à l’invitation.
+
+<sup>3.</sup> Les gouvernements des États contractants, pour décider d’inviter un État à adhérer, se fonderont essentiellement sur le rapport mentionné au par. 2 de l’art. 10.
+
+<sup>4.</sup> L’État invité peut adhérer à la présente Convention en déposant un instrument d’adhésion auprès du gouvernement dépositaire qui en donnera notification à tous les autres États contractants. L’adhésion déploie ses effets trois mois après le dépôt de cet instrument.
+
+###### Art. 13
+
+<sup>1.</sup> Le gouvernement de tout État signataire ou adhérent peut, lors du dépôt de son instrument de ratification ou d’adhésion ou, par la suite, à n’importe quel moment, présenter au gouvernement dépositaire une déclaration écrite, aux termes de laquelle la présente Convention s’applique à tout ou partie des territoires mentionnés dans cette déclaration, dont il assume la responsabilité des relations extérieures. L’État dépositaire transmet cette déclaration aux gouvernements de tous les autres États contractants.
+
+<sup>2.</sup> Si cette déclaration a été faite au moment du dépôt de l’instrument de ratification ou d’adhésion, la présente Convention entre en vigueur, en ce qui concerne ces territoires, à la date à laquelle la Convention entre en vigueur pour l’État qui a présenté la déclaration. Dans tous les autres cas, la Convention entre en vigueur, en ce qui concerne ces territoires, trois mois après que l’État dépositaire a reçu la déclaration.
+
+<sup>3.</sup> L’application de la présente Convention à tout ou partie des territoires concernés peut être dénoncée par le gouvernement de l’État qui a présenté la déclaration mentionnée au par. 1, moyennant un préavis de trois mois remis au gouvernement dépositaire, qui en donnera notification à tous les autres États contractants.
+
+## Retrait
+
+###### Art. 14
+
+Tout État contractant peut se retirer de la présente Convention moyennant un préavis de douze mois remis par écrit au gouvernement dépositaire, qui en donnera notification à tous les États contractants, ou à toute autre condition dont auraient pu convenir les États contractants. Chaque État contractant s’engage, au cas où il se retirerait de la Convention, à cesser, dès son retrait, d’utiliser ou d’apposer le poinçon commun à quelque fin que ce soit.
+
+## Ratification
+
+###### Art. 15
+
+<sup>1.</sup> La présente Convention doit être ratifiée par les États signataires. Les instruments de ratification seront déposés auprès de L’État dépositaire qui en donnera notification à tous les autres États signataires.
+
+<sup>2.</sup> La présente Convention entrera en vigueur quatre mois après le dépôt du quatrième instrument de ratification. En ce qui concerne tout autre État signataire qui déposera son instrument de ratification ultérieurement, la présente Convention entrera en vigueur deux mois après la date du dépôt mais pas avant l’expiration de la période de quatre mois susmentionnée.
+
+*En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
+
+Fait à Vienne le 15 novembre 1972, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la Suède qui en transmettra copie certifiée conforme à tous les autres États signataires et adhérents.
+
 (Suivent les signatures)
 
-7
+Annexe I
 
-0.941.31
+# Définitions et exigences techniques
 
-Monnaie. Poids et mesures. Métaux précieux
-
-Annexe I4
-
-Définitions et exigences techniques
-1
-
-Définitions
+## 1 Définitions
 
 Aux fins de la présente Convention, on retient les définitions suivantes:
-1.1
 
-Métaux précieux
+### 1.1 Métaux précieux
 
-Les métaux précieux sont le platine, l’or, le palladium et l’argent. Le platine est le
-plus précieux des métaux, suivi par l’or, le palladium et l’argent.
-1.2
+Les métaux précieux sont le platine, l’or, le palladium et l’argent. Le platine est le plus précieux des métaux, suivi par l’or, le palladium et l’argent.
 
-Alliage de métaux précieux
+### 1.2 Alliage de métal précieux
 
-Un alliage de métaux précieux est une solution solide contenant au moins un métal
-précieux.
-1.3
+Un alliage de métal précieux est une solution solide contenant au moins un métal précieux.
 
-Ouvrage en métal précieux
+### 1.3 Ouvrage en métal précieux
 
-Un ouvrage en métal précieux est un article de bijouterie, joaillerie, orfèvrerie ou
-horlogerie ou tout autre objet fabriqué entièrement ou en partie en métaux précieux
-ou en alliage de métaux précieux. «En partie» signifie que l’ouvrage en métal
-précieux peut contenir:
-i) des parties non-métalliques;
-ii) des parties en métal commun pour des raisons techniques ou à titre de décoration. Les ouvrages en métal précieux, qui contiennent des parties en métal
-commun à titre de décoration, sont appelés «ouvrages multimétaux».
-1.4
+Un ouvrage en métal précieux est un article de bijouterie, joaillerie, orfèvrerie ou horlogerie ou tout autre objet fabriqué entièrement ou en partie en métal précieux ou en alliage de métal précieux. «En partie» signifie que l’ouvrage en métal précieux peut contenir:
 
-Titre
+- (i) des parties non-métalliques;
+- (ii) des parties en métal commun pour des raisons techniques et/ou à titre de décoration. (cf. par. 1.5 ci-dessous).
 
-Le titre est la proportion du métal précieux désigné, exprimée en millièmes du poids
-de l’alliage.
-1.5
+### 1.4 Ouvrage de métaux précieux mixte
 
-Indication de titre
+Un ouvrage de métaux précieux mixte est un article consistant de deux ou plusieurs alliages de métal précieux.
 
-L’indication de titre est la proportion minimale du métal précieux désigné, exprimée
-en millièmes du poids de l’alliage.
-1.6
+### 1.5 Ouvrage multimétaux
 
-Revêtement/placage
+Un ouvrage multimétaux est composé de parties en métal précieux et de parties en métal non-précieux.
 
-Un revêtement ou placage consiste en une ou plusieurs couches de:
-i)
+### 1.6 Titre
 
-métal précieux (ou alliage de métaux précieux);
+Le titre est la proportion du métal précieux désigné, exprimée en millièmes du poids de l’alliage.
 
-ii)
+### 1.7 Titre légal
 
-métal commun (ou alliage de métaux communs);
+Le titre légal est la proportion minimale du métal précieux désigné, exprimée en millièmes du poids de l’alliage.
 
-iii) substance non métallique;
+### 1.8 Revêtement/placage
 
-4
+Un revêtement ou placage consiste en une ou plusieurs couches de matériel, autorisé par le Comité permanent, appliquées sur la totalité ou sur une partie d’un ouvrage en métal précieux, par exemple, par un procédé chimique, électrochimique, mécanique ou physique.
 
-8
+### 1.9 Métaux communs
 
-Nouvelle teneur selon la mod. adoptée par le Comité permanent le 11 oct. 2010, en
-vigueur depuis le 3 août 2011 (RO 2011 3241 3785).
+Le terme «métaux communs» désigne tous les métaux, à l’exception du platine, de l’or, du palladium et de l’argent.
 
-Contrôle et poinçonnement des ouvrages en métaux précieux
+### 1.10 Essai
 
-0.941.31
+Un essai est une analyse quantitative d’un alliage de métal précieux par une méthode définie au par. 3.2 de l’Annexe II.
 
-appliquées sur la totalité ou sur une partie d’un objet, par exemple, par un procédé
-chimique, électrochimique, mécanique ou physique.
-1.7
+### 1.11 Autres définitions et détails supplémentaires
 
-Métaux communs
+D’autres définitions ainsi que des détails supplémentaires peuvent faire l’objet de décisions par le Comité permanent.
 
-Le terme «métaux communs» désigne tous les métaux, à l’exception du platine, de
-l’or, du palladium et de l’argent.
-1.8
+## 2 Exigences techniques
 
-Autres définitions
-
-D’autres définitions peuvent faire l’objet de décisions par le Comité permanent.
-
-2
-
-Exigences techniques
-
-2.1
+### 2.1 Ouvrages non couverts par la Convention
 
 La Convention ne s’applique pas:
 
-a)
+- a) aux ouvrages en alliage d’un titre non défini par le Comité permanent;
+- b) aux ouvrages destinés à un usage médical, dentaire, vétérinaire, scientifique ou technique;
+- c) aux pièces de monnaie ayant cours légal
+- d) aux parties ou produits semi-fabriqués incomplets (par ex. parties métalliques ou revêtements de surface);
+- e) aux matériaux bruts tels que barres, plaques, fils et tubes;
+- f) aux ouvrages en métal commun revêtus de métal précieux;
+- g) à tout autre ouvrage faisant l’objet d’une décision du Comité permanent.
 
-aux ouvrages en alliage d’un titre inférieur à 850 pour le platine, 375 pour
-l’or, 500 pour le palladium et 800 pour l’argent;
+En conséquence, le poinçon commun ne peut pas être appliqué sur les ouvrages ou produits mentionnés aux alinéas a) à g) ci-dessus.
 
-b)
+### 2.2 Titres légaux admis par la Convention:
 
-aux ouvrages destinés à un usage médical, dentaire, vétérinaire, scientifique
-ou technique;
+Sous réserve de l’art. 1, par. 2 de la Convention, les titres légaux admis par la Convention sont ceux définis par le Comité permanent.
 
-c)
+### 2.3 Tolérance
 
-à la monnaie légale;
+Aucune tolérance négative n’est admise quant au titre légal indiqué sur l’ouvrage.
 
-d)
+### 2.4 Usage de la soudure
 
-aux parties ou produits semi-fabriqués incomplets (par ex. parties métalliques ou revêtements de surface);
+- 2.4.1
+  Les principes sont:
+  - a) La soudure ne peut être utilisée qu’à des fins d’assemblage.
+  - b) Le titre légal de la soudure doit être le même que celui de l’ouvrage.
+  - c) Si une soudure à un titre légal inférieur est utilisée, l’ouvrage entier doit être à un titre légal admis.
+- 2.4.2 Les exceptions pratiques à ces principes et les autres méthodes d’assemblage sont définies par le Comité permanent.
 
-e)
+### 2.5 Usage de parties en métal commun et de parties non métalliques dans les ouvrages en métaux précieux
 
-aux matériaux bruts tels que barres, plaques, fils et tubes;
+- 2.5.1
+  Des parties en métal commun et des parties non métalliques sont admises dans des ouvrages en métaux précieux en tant que fonction mécanique pour laquelle les métaux précieux sont inadéquats en terme de résistance ou durabilité, sous réserve des conditions suivantes:
+  - a) Quand elles sont visibles, les parties en métal commun ainsi que les matières non métalliques doivent se distinguer clairement du métal précieux par la couleur.
+  - b) Elles ne doivent ni être plaquées ni être traitées de façon à leur donner l’apparence de métaux précieux.
+  - c) Elles ne doivent pas être utilisées dans le but de renforcer, d’alourdir ou de remplir un ouvrage.
+  - d) Si possible, les parties en métal commun doivent être marquées «METAL».
+- 2.5.2 Le Comité permanent peut décider d’autres détails ou exceptions concernant les parties en métal commun ainsi que les parties et substances non métalliques.
 
-f)
+### 2.6 Ouvrages multimétaux
 
-aux ouvrages en métal commun revêtus de métal précieux;
+- 2.6.1
+  Il est permis d’utiliser des parties en métal commun et des parties non métalliques dans des ouvrages en métaux précieux à titre de décoration, sous réserve des conditions suivantes:
+  - a) Les parties en métal commun et les parties non métalliques doivent être clairement visibles par leur ampleur.
+  - b) Elles doivent pouvoir se distinguer des métaux précieux par la couleur (c.-à-d. elles ne doivent être ni plaquées ni traitées de façon à leur donner l’apparence de métaux précieux).
+  - c) Les parties en métal commun doivent être marquées «METAL».
+- 2.6.2 Le Comité permanent peut décider d’autres détails ou exceptions.
 
-g)
+### 2.7 Placage d’ouvrages en métaux précieux
 
-à tout autre ouvrage faisant l’objet d’une décision du Comité permanent.
+- [tab] Le Comité permanent décide des revêtements autorisés et des exceptions pour raisons techniques.
 
-Le poinçon commun ne peut par conséquent pas être appliqué sur les ouvrages ou
-produits mentionnés aux al. a) à g) ci-dessus.
-2.2
-–
+Annexe II
 
-Titres légaux admis par la Convention:
-Pour le platine: 999, 950, 900, 850
+# Contrôle effectué par le(s) bureau(x) de contrôle des métaux précieux agréé(s)
 
-–
+## 1 Généralités
 
-Pour l’or: 999, 916, 750, 585, 375
+- 1.1 Le bureau de contrôle agréé (désigné ci-après par «bureau de contrôle») doit se conformer aux conditions et aux exigences, telles que mentionnées au par. 2 de l’Art. 5 de la Convention, non seulement au moment de la notification au Dépositaire mais en tout temps par la suite.
+- 1.2 Le bureau de contrôle examine si les ouvrages en métaux précieux, qui lui sont présentés aux fins d’être marqués du poinçon commun, répondent aux conditions fixées à l’Annexe I de la Convention.
+- 1.3 Afin d’examiner les ouvrages en métaux précieux, le bureau de contrôle doit, en principe, avoir un laboratoire d’analyse compétent. Le laboratoire doit, en principe, être capable d’analyser les ouvrages en métaux précieux, qui doivent être marqués avec le poinçon commun conformément aux méthodes d’analyse approuvées (cf. par. 3.2 ci-dessous). Un bureau de contrôle peut sous-traiter les analyses. Le Comité permanent définit les conditions concernant la sous-traitance des analyses. Il publie également les lignes directrices relatives aux exigences en matière d’évaluation d’un laboratoire d’analyse.
+- 1.4 Afin de démontrer sa compétence, le laboratoire doit soit être accrédité selon la norme ISO 17025, soit démontrer un niveau de compétence équivalent.
+- 1.5 Un niveau de compétence équivalent est obtenu quand le bureau de contrôle met en œuvre un système de gestion, qui remplit les exigences principales de la norme ISO 17025, et participe avec succès au programme international de tests d’aptitude de métaux précieux appelé «Round Robin». Le Round Robin est organisé par le Comité permanent ou un autre organe désigné par le Comité permanent. Le Comité permanent définit comment un niveau équivalent doit être atteint et vérifié. Il édicte également des lignes directrices relatives au Round Robin, y compris le niveau de participation et les critères de performance.
+- 1.6 Le Comité permanent fournit des indications supplémentaires concernant les exigences mentionnées au par. 2 de l’Art. 5 de la Convention, notamment quant à l’indépendance du personnel du bureau de contrôle.
 
-–
+## 2 Analyse
 
-Pour le palladium: 999, 950, 500
+- 2.1 Si le bureau de contrôle constate que l’ouvrage répond aux dispositions de l’Annexe I de la Convention, il peut, sur demande, le marquer de son poinçon de contrôle et du poinçon commun. S’il appose le poinçon commun, le bureau de contrôle s’assure, avant de restituer l’ouvrage, que celui-ci est bien marqué conformément aux dispositions des paragraphes ci-dessous.
+- 2.2
+  L’analyse d’ouvrages en métaux précieux présentés en vue de l’apposition du poinçon commun implique les deux étapes suivantes:
+  - a) l’évaluation de l’homogénéité du lot, et
+  - b) la détermination du titre de l’alliage (essai).
+- 2.3 Le but d’un essai est d’évaluer la conformité d’un alliage ou d’un ouvrage en métal précieux.
 
-–
+## 3 Méthodes d’examen et d’analyse
 
-Pour l’argent: 999, 925, 830, 800
+- 3.1 Le bureau de contrôle peut appliquer toute méthode d’examen, telle que définie par le Comité permanent, afin d’évaluer l’homogénéité d’un lot.
+- 3.2 Le bureau de contrôle recourt à toute méthode d’analyse approuvée, telle que définie par le Comité permanent, afin de contrôler les ouvrages en métaux précieux.
 
-2.2.1
+## 4 Échantillonnage
 
-D’autres titres peuvent être admis par le Comité permanent en fonction de
-l’évolution internationale.
+Le nombre d’articles tirés d’un lot et le nombre d’échantillons choisis parmi ces articles aux fins d’essais et d’analyses doivent être suffisants pour prouver l’homogénéité du lot et garantir que toutes les parties de tous les articles contrôlés dans le lot atteignent le titre légal requis. Le Comité permanent établit des lignes directrices relatives à l’échantillonnage.
 
-2.3
+## 5 Poinçonnement
 
-Tolérance
+### 5.1 Principe
 
-2.3.1
+- 5.1.1 Les ouvrages répondant aux critères mentionnés à l’Annexe I sont marqués avec le poinçon commun, tel que décrit au par. 5.5, conformément aux exigences mentionnées dans la présente Annexe.
+- 5.1.2
+  Le poinçon commun est apposé avec d’autres marques (dont certaines peuvent être combinées), qui, ensemble, donnent le minimum d’information suivant sur:
+  - a) qui a produit (ou importé) l’ouvrage: ceci est indiqué par un poinçon de responsabilité enregistré, tel que décrit au par. 5.4;
+  - b) qui a contrôlé l’ouvrage: ceci est signalé par le poinçon du bureau de contrôle;
+  - c) quel est le contenu en métal précieux de l’ouvrage: ceci est indiqué par une indication de titre en chiffres arabes, et
+  - d) de quel métal précieux est fait l’ouvrage: ceci est signalé par un poinçon, un symbole ou une forme, qui indique la nature du métal précieux.
 
-Aucune tolérance négative n’est admise quant au titre indiqué sur l’ouvrage.
+### 5.2 Méthodes
 
-2.3.2
+Les méthodes de marquage suivantes sont acceptées: insculpation et laser. Le Comité permanent peut décider d’autres procédés de marquage des ouvrages.
 
-Des règles spéciales concernant des techniques de fabrication particulières
-sont établies par le Comité permanent.
+### 5.3 Apposition
 
-9
+Dans la mesure du possible, tous les poinçons seront apposés à proximité immédiate les uns des autres. Des marques supplémentaires (p.ex. lettre-date annuelle) sont autorisées à titre accessoire pour autant qu’elles ne puissent pas être confondues avec celles qui sont mentionnées ci-dessus.
 
-0.941.31
+### 5.4 Registre des poinçons de responsabilité
 
-Monnaie. Poids et mesures. Métaux précieux
+Le poinçon de responsabilité mentionné à la let. a) du par. 5.1.2 est enregistré au registre officiel de l’État contractant et/ou à l’un de ses bureaux agréés qui contrôle l’ouvrage en question.
 
-2.4
+### 5.5 Le poinçon commun
 
-Usage de la soudure
+#### 5.5.1 Description
 
-2.4.1
+- 5.5.1.1 Le poinçon commun est une marque de conformité qui indique que l’ouvrage a été contrôlé conformément aux exigences de la Convention, telles que contenues dans les présentes Annexes et la Compilation de Décisions Techniques. Il consiste en la représentation d’une balance, se détachant en relief sur un fond linéaire, entourée d’un encadrement de forme géométriquement variable.
+- 5.5.1.2 Le poinçon commun peut être combiné avec une indication de titre et la marque indiquant le métal précieux: dans ce cas-ci, il est entouré d’un encadrement qui indique la nature du métal précieux et il contient un nombre exprimé en chiffres arabes révélant en relief l’indication de titre de l’ouvrage en millièmes, tel que décrit ci-dessous (Type 1).
+- 5.5.1.3 Le poinçon commun peut être uniquement une marque de conformité: dans ce cas-ci il est entouré d’un encadrement octogonal standardisé, tel que décrit ci-dessous (Type 2).
 
-La soudure ne peut être utilisée qu’à des fins d’assemblage. En principe, son
-titre doit être le même que celui de l’ouvrage.
+[Bild]
 
-2.4.2
+#### 5.5.2 Dimensions agréées
 
-Les exceptions pratiques à ce principe et les autres méthodes d’assemblage
-sont définies par le Comité permanent.
+Les dimensions agréées du poinçon commun et d’autres poinçons obligatoires sont définies par le Comité permanent.
 
-2.5
+### 5.6 Ouvrages composés de plus d’un alliage du même métal précieux.
 
-Usage de parties en métal commun et de matières non métalliques
+Lorsqu’un ouvrage est composé de différents alliages du même métal précieux, on appose l’indication de titre et le poinçon commun correspondant au titre le moins élevé présent dans l’ouvrage. Le Comité permanent peut décider d’exceptions.
 
-2.5.1
+### 5.7 Ouvrages composés de différentes parties
 
-Il est autorisé d’utiliser des parties en métal commun et des matières non
-métalliques dans des ouvrages en métaux précieux pour des raisons techniques et à titre de décoration, sous réserve des conditions suivantes:
-a) les parties en métal commun ainsi que les matières non métalliques doivent se distinguer facilement du métal précieux;
-b) elles ne doivent ni être plaquées ni être traitées de façon à ressembler à
-des métaux précieux;
-c) elles ne doivent pas être utilisées dans le but de renforcer, d’alourdir ou
-de remplir un ouvrage;
-d) elles doivent être marquées ou gravées «METAL» (ou le nom du métal
-en question en anglais).
+Si un ouvrage est composé de parties articulées ou facilement séparables, les poinçons sont, dans la mesure du possible, apposés sur la partie principale. Si possible, le poinçon commun est également apposé sur les parties de moindre dimension.
 
-2.5.2
+### 5.8 Ouvrages de métaux précieux mixtes
 
-Le Comité permanent peut décider d’autres prescriptions de détail ou exceptions.
+- 5.8.1 Si un ouvrage est composé de différents alliages de métaux précieux et que la couleur et la part de chaque alliagesont clairement visibles, les marques mentionnées au par. 5.1.2seront apposées sur l’un des alliages en métaux précieux et le poinçon commun approprié (Type 1) sur le ou les autres alliages.
+- 5.8.2 Si un ouvrage est composé de différents alliages de métaux précieux et que la couleur et la part de chaque alliage ne sont pas clairement visibles, les marques mentionnées au par. 5.1.2 et le poinçon commun correspondant seront apposés sur le métal le moins précieux. Il ne peut être fait usage du poinçon commun s’appliquant aux métaux plus précieux.
+- 5.8.3 Le Comité permanent peut décider de règles additionnelles ainsi que de dérogations lorsque des raisons d’ordre technique le justifient.
 
-2.6
+### 5.9 Ouvrages multimétaux
 
-Placage d’ouvrages en métaux précieux
+- 5.9.1 Les poinçons mentionnés au par. 5.1.2 sont apposés sur la partie en métal précieux d’un ouvrage multimétal. Le poinçon «METAL» (ou équivalent) est apposé sur la partie métallique en accord avec le par. 2.6 de l’Annexe I de la Convention.
+- 5.9.2 Le Comité permanent peut décider d’autres détails ou exceptions.
 
-2.6.1
+Champ d’application le 4 décembre 2018
 
-Le Comité permanent décide des revêtements autorisés.
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Autriche | 12 février | 1974 | 27 juin | 1975 |
+| Chypre | 17 octobre | 2006 A | 17 janvier | 2007 |
+| Croatie | 19 décembre | 2017 A | 19 mars | 2018 |
+| Danemark | 17 novembre | 1987 A | 17 janvier | 1988 |
+| Finlande | 9 janvier | 1975 | 27 juin | 1975 |
+| Hongrie | 1<sup>er</sup> décembre | 2005 A | 1<sup>er</sup> mars | 2006 |
+| Irlande | 8 août | 1983 A | 8 novembre | 1983 |
+| Israël | 1<sup>er</sup> mars | 2005 A | 1<sup>er</sup> juin | 2005 |
+| Lettonie | 29 avril | 2004 A | 29 juillet | 2004 |
+| Lituanie | 4 mai | 2004 A | 4 août | 2004 |
+| Norvège | 1<sup>er</sup> juillet | 1983 | 1<sup>er</sup> septembre | 1983 |
+| Pays-Bas <sup>a</sup> | 16 avril | 1999 A | 16 juillet | 1999 |
+| Pologne | 22 août | 2005 A | 22 novembre | 2005 |
+| Portugal | 6 juillet | 1982 | 6 septembre | 1982 |
+| République tchèque | 2 août | 1994 A | 2 novembre | 1994 |
+| Royaume-Uni | 1<sup>er</sup> avril | 1976 | 1<sup>er</sup> juin | 1976 |
+| Slovaquie | 6 février | 2007 A | 6 mai | 2007 |
+| Slovénie | 5 décembre | 2008 A | 5 mars | 2009 |
+| Suède | 27 février | 1975 | 27 juin | 1975 |
+| Suisse | 1<sup>er</sup> avril | 1974 | 27 juin | 1975 |
+| <sup>a</sup> La Convention s’applique uniquement au Royaume en Europe. |  |  |  |  |
 
-10
-
-Contrôle et poinçonnement des ouvrages en métaux précieux
-
-0.941.31
-Annexe II5
-
-Contrôle effectué par le(s) bureau(x) de contrôle des métaux
-précieux agréé(s)
-1
-
-Généralités
-
-1.1
-
-Le(s) bureau(x) de contrôle agréé(s) (désigné(s) ci-après par «le bureau de
-contrôle») examine(nt) si les ouvrages en métaux précieux qui lui/leur sont
-présentés aux fins d’être marqués du poinçon commun répondent aux conditions fixées dans l’annexe I de la Convention.
-
-1.2
-
-Si le bureau de contrôle constate que l’ouvrage répond aux dispositions de
-l’annexe I de la Convention, il peut, sur demande, le marquer de son poinçon
-de contrôle et du poinçon commun. S’il appose le poinçon commun, le
-bureau de contrôle agréé s’assure, avant de restituer l’ouvrage, que celui-ci
-est bien marqué conformément aux dispositions des paragraphes ci-dessous.
-
-1.3
-
-L’essai d’ouvrages en métaux précieux présentés en vue de l’apposition du
-poinçon commun implique les deux étapes suivantes:
-a) l’évaluation de l’homogénéité du lot, et
-b) la détermination du titre de l’alliage.
-
-2
-
-Méthodes d’analyse et d’examen
-
-2.1
-
-Le bureau de contrôle peut appliquer toute méthode d’examen, telle que
-définie par le Comité permanent, afin d’évaluer l’homogénéité d’un lot.
-
-2.2
-
-Le bureau de contrôle recourt à toute méthode d’analyse approuvée, telle que
-définie par le Comité permanent, afin de contrôler les ouvrages en métaux
-précieux.
-
-3
-
-Echantillonnage
-
-Le nombre d’articles tirés d’un lot et le nombre d’échantillons choisis parmi ces
-articles aux fins d’essais et d’analyses doivent être suffisants pour prouver l’homogénéité du lot et garantir que toutes les parties de tous les articles contrôlés dans le
-lot atteignent le titre requis. Le Comité permanent établit des directives relatives à
-l’échantillonnage.
-
-5
-
-Nouvelle teneur selon la mod. adoptée par le Comité permanent le 11 oct. 2010, en
-vigueur depuis le 3 août 2011 (RO 2011 3241 3785).
-
-11
-
-0.941.31
-
-Monnaie. Poids et mesures. Métaux précieux
-
-4
-
-Poinçonnement
-
-4.1
-
-On applique au moins les marques suivantes sur les ouvrages répondant aux
-critères mentionnés dans l’annexe I:
-a) un poinçon de responsabilité enregistré, conforme à la description donnée au par. 4.4;
-b) le poinçon du bureau de contrôle;
-c) le poinçon commun tel qu’il est décrit au par. 4.5 et
-d) le titre de l’ouvrage en chiffres arabes.
-
-4.2
-
-Le Comité permanent peut décider d’exceptions concernant la marque d).
-Les marques b) et c) sont appliquées sur l’ouvrage par le bureau de contrôle.
-Les méthodes de marquage suivantes sont acceptées: insculpation et laser.
-Le Comité permanent peut décider d’autres procédés de marquage des ouvrages.
-
-4.3
-
-Dans la mesure du possible, tous les poinçons seront apposés à proximité
-immédiate les uns des autres. Des marques supplémentaires (p.ex. lettre-date
-annuelle) sont autorisées à titre accessoire pour autant qu’elles ne puissent
-pas être confondues avec celles qui sont mentionnées ci-dessus.
-
-4.4
-
-Le poinçon de responsabilité mentionné au par. 4.1 a) est enregistré au
-registre officiel de l’Etat contractant ou à l’un de ses bureaux agréés qui
-contrôlent l’ouvrage en question.
-
-4.5
-
-Le poinçon commun comporte l’image d’une balance et l’indication du titre
-de l’ouvrage en millièmes exprimée en chiffres arabes, se détachant en relief
-sur un fond linéaire dans un encadrement indiquant la nature du métal
-précieux tel qu’indiqué dans les exemples suivants:
-Platine
-
-4.6
-
-12
-
-Or
-
-Palladium
-
-Argent
-
-Les dimensions agréées du poinçon commun sont définies par le Comité
-permanent.
-
-Contrôle et poinçonnement des ouvrages en métaux précieux
-
-4.7
-
-0.941.31
-
-Ouvrages composés de plus d’un alliage du même métal précieux
-
-Lorsqu’un objet est composé de différents alliages du même métal précieux, on
-indique le titre et applique le poinçon commun correspondant au titre le moins élevé
-présent dans l’objet. Le Comité permanent peut décider des exceptions.
-4.8
-
-Ouvrages composés de différentes parties
-
-Si un objet est composé de parties articulées ou facilement séparables, les poinçons
-sont apposés sur la partie principale. Chaque fois que c’est possible, le poinçon
-commun est également apposé sur les parties de moindre dimension.
-4.9
-
-Objets composés de différents alliages de métaux précieux
-
-4.9.1
-
-Si un ouvrage est composé de différents alliages de métaux précieux et que
-la couleur et la part de chaque alliage sont nettement visibles, les marques
-mentionnées au par. 4 a), b), c) et d) seront apposées sur l’un des métaux
-précieux et le poinçon commun approprié sur le ou les autres alliages.
-
-4.9.2
-
-Si un ouvrage est composé de différents alliages de métaux précieux et que
-la couleur et la part de chaque alliage ne sont pas nettement visibles, les
-marques mentionnées au par. 4 a), b), c) et d) seront celles qui correspondent
-au métal le moins précieux. Il ne peut être fait usage du poinçon commun
-s’appliquant aux métaux plus précieux.
-
-4.9.3
-
-Le Comité permanent peut décider de dérogations aux règles énoncées
-ci-dessus lorsque des raisons d’ordre technique le justifient.
-
-13
-
-0.941.31
-
-Monnaie. Poids et mesures. Métaux précieux
-
-Champ d’application le 20 octobre 2010
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Autriche
-Chypre
-Danemark
-Finlande
-Hongrie
-Irlande
-Israël
-Lettonie
-Lituanie
-Norvège
-Pays-Basa
-Pologne
-Portugal
-République tchèque
-Royaume-Uni
-Slovaquie
-Slovénie
-Suède
-Suisse
-
-12 février
-17 octobre
-17 novembre
-9 janvier
-1er décembre
-8 août
-1er mars
-29 avril
-4 mai
-1er juillet
-16 avril
-22 août
-6 juillet
-2 août
-1er avril
-6 février
-5 décembre
-27 février
-1er avril
-
-a
-
-14
-
-Entrée en vigueur
-
-1974
-2006 A
-1987 A
-1975
-2005 A
-1983 A
-2005 A
-2004 A
-2004 A
-1983
-1999 A
-2005 A
-1982
-1994 A
-1976
-2007 A
-2008 A
-1975
-1974
-
-La Convention s’applique uniquement au Royaume en Europe.
-
-27 juin
-17 janvier
-17 janvier
-27 juin
-1er mars
-8 novembre
-1er juin
-29 juillet
-4 août
-1er septembre
-16 juillet
-22 novembre
-6 septembre
-2 novembre
-1er juin
-6 mai
-5 mars
-27 juin
-27 juin
-
-1975
-2007
-1988
-1975
-2006
-1983
-2005
-2004
-2004
-1983
-1999
-2005
-1982
-1994
-1976
-2007
-2009
-1975
-1975
+[^1]: RO 1975 1012
+[^2]: RO 2010 5123
+[^3]: RS 0.232.04
