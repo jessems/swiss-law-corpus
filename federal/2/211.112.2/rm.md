@@ -4,8 +4,8 @@ sr: "211.112.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 lang: "rm"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20180201/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20180201-rm-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20190101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20190101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
