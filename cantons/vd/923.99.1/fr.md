@@ -1,35 +1,32 @@
 ---
 jurisdiction: "VD"
 number: "923.99.1"
-title: "RÈGLEMENT d'exécution du concordat sur la pêche dans le lac de Neuchâtel en 2016, 2017 et 2018"
+title: "RÈGLEMENT d'exécution du concordat sur la pêche dans le lac de Neuchâtel en 2019, 2020 et 2021"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/183951/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/211109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19007"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2016 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 10.12.2021
 
 RÈGLEMENT
 923.99.1
 d'exécution du concordat sur la pêche dans le lac de Neuchâtel
-en 2016, 2017 et 2018
+en 2019, 2020 et 2021
 (RC-Pêche-NE)
-du 11 juin 2015
+du 14 juin 2018
 LA COMMISSION INTERCANTONALE DE LA PÊCHE DANS LE LAC DE NEUCHÂTEL
-vu la loi fédérale du 21 juin 1991 sur la pêche (LFSP)[A]
-vu l'ordonnance fédérale du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[B]
-vu l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux (OPAn)[C]
-vu le concordat du 19 mai 2003 sur la pêche dans le lac de Neuchâtel[D]
-
-édicte les dispositions d'exécution suivantes
-[A] Actuellement loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
-
+vu la loi fédérale du 21 juin 1991 sur la pêche (LFSP) [A]
+vu l'ordonnance fédérale du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP) [B]
+vu l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux (OPAn) [C]
+vu le concordat du 19 mai 2003 sur la pêche dans le lac de Neuchâtel [D]
+édicte les dispositions d'exécution suivantes :
+[A] Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
 [B] Ordonnance du 24.11.1993 relative à la loi fédérale sur la pêche (RS 923.01)
 [C] Ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1)
-
 [D] Concordat du 19.05.2003 sur la pêche dans le lac de Neuchâtel (BLV 923.99)
 
 Chapitre I
@@ -40,11 +37,21 @@ Définitions
 
 1 On entend par :
 
-a. pêche passive : celle où le pêcheur n'intervient que pour tendre ou relever l'engin mais ne
-manipule pas ce dernier lors du processus de capture proprement dit ;
-b. pêche active : celle où le pêcheur manipule l'engin lors du processus de capture ;
-c. embarcation : tout bateau, radeau, engin de plage (belly boat, float tube, matelas pneumatiques
-et autres bouées) ou engin analogue, qu'il soit amarré ou non.
+a.
+
+pêche passive : celle où le pêcheur n'intervient que pour tendre ou relever l'engin mais ne manipule
+pas ce dernier lors du processus de capture proprement dit ;
+
+b.
+
+pêche active : celle où le pêcheur manipule l'engin lors du processus de capture ;
+
+c.
+
+embarcation : tout bateau, radeau, engin de plage (belly boat, float tube, matelas pneumatiques et
+autres bouées) ou engin analogue, qu'il soit amarré ou non.
+
+1
 
 Section I
 Art. 2
@@ -57,12 +64,10 @@ Commission consultative
 pêche dans le lac de Neuchâtel (ci-après : la Commission intercantonale) lors du changement de
 canton directeur.
 
-1
-
 2 Ils sont choisis parmi les différentes organisations de pêcheurs, après consultation de ces dernières.
-3 La commission consultative est présidée par un représentant du service de la pêche du canton
+3 La commission consultative est présidée par une personne représentant le service de la pêche du
 
-directeur.
+canton directeur.
 
 4 La commission consultative est convoquée au moins une fois par an ; elle est convoquée en outre
 
@@ -78,11 +83,15 @@ Taille minimale et période de protection
 
 s'il n'atteint pas la longueur minimale suivante, mesurée du bout du museau à l'extrémité de la nageoire
 caudale normalement déployée :
+
+2
+
 Espèces
 
 Période de protection
 
-Longueur minimale
+Longueur
+minimale
 
 Truite
 
@@ -90,35 +99,40 @@ selon alinéa 2 du présent article
 
 45 cm
 
-Omble-chevalier selon alinéa 2 du présent article
+Omble-chevalier
+
+selon alinéa 2 du présent article
 
 30 cm
 
 Bondelle
 
+Pour l'exercice de la pêche
+professionnelle :
+
 25 cm
 
-Pour l'exercice de la pêche professionnelle :
-du 1er décembre à la date fixée par la commission technique,
-au plus tôt le 15 janvier
-
+du 15 décembre à la date fixée
+par la commission technique,
+au plus tôt le 1er février
 Palée
 
-Pour l'exercice de la pêche professionnelle :
+Pour l'exercice de la pêche
+professionnelle :
 
 30 cm
 
 du 15 octobre au 31 décembre
 Corégones
 
-Pour l'exercice de la pêche professionnelle :
+Pour l'exercice de la pêche de loisir :
 
 25 cm
 
 du 15 octobre à fin février
 Brochet
 
-du 15 mars au 15 avril
+du 1er au 20 avril
 
 45 cm
 
@@ -134,17 +148,17 @@ du 15 avril au 31 mai
 
 15 cm
 
-Ombre de rivière toute l'année
+Ombre de rivière
+
+toute l'année
 
 --
 
 Bouvière
 
---
-
 toute l'année
 
-2
+--
 
 2 La période de protection de la truite et de l'omble-chevalier est fixée comme il suit :
 
@@ -152,32 +166,48 @@ Premier jour
 
 Dernier jour
 
-Jour supplémentaire d'interdiction
+Jour supplémentaire
+d'interdiction
 
 de protection
 
 de protection
+
+1er janvier 2019
+
+11 janvier 2019
+
+13 janvier 2019
+
+21 octobre 2019
+
+17 janvier 2020
+
+19 janvier 2020
+
+20 octobre 2020
+
+15 janvier 2021
+
+17 janvier 2021
+
+18 octobre 2021
+
+31 décembre 2021
+
+--
 
 de pêche
 
-1er janvier 2016 15 janvier 2016
+3 La capture des écrevisses par des pêcheurs de loisir est interdite.
 
-17 janvier 2016
+3
 
-17 octobre 201613 janvier 2017
-
-15 janvier 2017
-
-16 octobre 201712 janvier 2018
-
-14 janvier 2018
-
-15 octobre 201831 décembre 20183 La capture des écrevisses par des pêcheurs de loisir est interdite.
 4 Sous réserve des dispositions de l'alinéa 5, tout poisson mentionné à l'alinéa 1 du présent article,
 
 pêché durant sa période de protection ou qui n'atteint pas la longueur minimale prescrite, qui est jugé
 non viable par le pêcheur doit être immédiatement mis à mort et remis à l'eau. S'il est jugé viable, il ne
-doit pas être mis à mort et doit être remis immédiatement à l'eau.
+doit pas être mis à mort et doit être immédiatement et soigneusement remis à l'eau.
 5 Les corégones (palées et bondelles) et les perches capturés au moyen de filets ou de nasses durant
 
 leur période de protection ou qui n'atteignent pas la longueur minimale prescrite peuvent toutefois être
@@ -198,20 +228,20 @@ suivantes :
 a.
 
 pour les pêcheurs professionnels :
--
+1.
 
 b.
 
 de 4 à 22 heures toute l'année ;
 
 pour les pêcheurs de loisir :
--
+1.
 
-durant l'heure d'été : de 5 à 22 heures ;
+durant l'heure d'été, de 5 à 22 heures ;
 
--
+2.
 
-durant l'heure d'hiver : de 7 à 19 heures.
+durant l'heure d'hiver, de 7 à 19 heures.
 
 3 Une heure avant l'ouverture de la pêche, il est permis de circuler sur le lac avec des engins de pêche
 
@@ -220,8 +250,6 @@ secs.
 4 Une heure après la fermeture de la pêche, il est interdit de se trouver sur le lac avec des engins de
 
 pêche ou avec du poisson.
-
-3
 
 Section III
 Art. 5
@@ -243,7 +271,8 @@ organismes aquatiques ;
 
 c.
 
-d'attirer des organismes aquatiques au moyen de substances dispersées dans l'eau ;
+d'attirer des organismes aquatiques au moyen de substances dispersées dans l'eau, notamment
+l'amorçage ;
 
 d.
 
@@ -252,6 +281,8 @@ de faire usage de la plongée subaquatique en scaphandre ou en apnée dans l'exe
 e.
 
 de pêcher à la main, au moyen de lacets ou d'engins servant à harponner ou blesser les poissons.
+
+4
 
 Art. 6
 
@@ -264,10 +295,10 @@ a.
 durant toute l'année, dans la gouille de Châble-Perron, la gouille située au nord de la route nationale
 N5 à Auvernier, la gouille de Witzwil, la gouille d'Ostende et les fossés adjacents ainsi que dans la
 réserve ornithologique de la Broye, cette dernière étant délimitée comme il suit : de l'extrémité du
-môle droit du canal de la Broye à la barrière de Witzwil (coord. 570.350/204.400), en ligne droite ; de
-là, en suivant le bord du lac jusqu'à la frontière des cantons de Berne, Fribourg et Neuchâtel (coord.
-approx. 569.700/203.250) ; de là, la rive droite du canal de la Broye jusqu'à l'extrémité du môle droit
-(môle nord) de ce canal ;
+môle droit du canal de la Broye à la barrière de Witzwil (coord. 2.570.350/1.204.400), en ligne droite ;
+de là, en suivant le bord du lac jusqu'à la frontière des cantons de Berne, Fribourg et Neuchâtel
+(coord. approx. 2.569.700/1.203.250) ; de là, la rive droite du canal de la Broye jusqu'à l'extrémité du
+môle droit (môle nord) de ce canal ;
 
 b.
 
@@ -292,7 +323,11 @@ public ;
 
 f.
 
-à moins de 30 mètres des établissements de bains publics ouverts.
+à moins de 30 mètres des zones de baignade balisées ;
+
+g.
+
+dans l'embouchure du Seyon, du pont routier au lac.
 
 2 A l'entrée ainsi qu'à l'intérieur des ports, il est interdit :
 
@@ -308,8 +343,6 @@ les bateaux et leurs occupants.
 3 Il est interdit de tendre, poser ou lever des engins de pêche ou de pêcher à la ligne pendant les
 
 périodes et dans les zones de tir définies dans les avis de tir de la Confédération.
-
-4
 
 4 Les personnes pratiquant la pêche de loisir sont également tenues de se conformer aux restrictions
 
@@ -334,11 +367,13 @@ a.
 la pêche avec 3 lignes flottantes au maximum, munies chacune d'un flotteur fixe et d'un hameçon
 simple, que la pêche soit exercée de terre, même en pénétrant dans l'eau, ou d'une embarcation ;
 
+5
+
 b.
 
 la pêche à la gambe pratiquée d'une embarcation par un enfant âgé de moins de 14 ans, à la
 condition qu'il soit sous la responsabilité d'un titulaire de permis et que ce dernier soit en possession
-d'une attestation de compétence SaNa ;
+d'une attestation de compétence (SaNa) ;
 
 c.
 
@@ -346,10 +381,10 @@ la pêche à la gambe ou au lancer exercée de terre, même en pénétrant dans 
 moins de 14 ans.
 
 2 Les personnes qui pratiquent la pêche libre peuvent se servir de 2 bouteilles à vairons.
-3 Les personnes privées du droit de pêche, en vertu de la loi[E] ou en vertu d'une décision prise par une
+3 Les personnes privées du droit de pêche, en vertu de la loi[A] ou en vertu d'une décision prise par une
 
 autorité administrative ou judiciaire suisse, ne sont pas autorisées à pratiquer la pêche sans permis.
-[E] Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+[A] Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
 
 Art. 8
 
@@ -387,9 +422,6 @@ Conditions du permis additionnel "hôte"
 et sous le contrôle et la responsabilité de celui-ci.
 
 4 L'hôte a le droit de manier les lignes traînantes du titulaire du permis C qu'il accompagne.
-
-5
-
 5 Les titulaires d'un permis de pêche de loisir (permis C ou D) n'ont droit qu'à un seul permis additionnel
 
 "hôte" par année.
@@ -408,6 +440,8 @@ Prix des permis de pêche
 1 Les prix des permis pour les personnes domiciliées dans un des trois cantons concordataires figurent
 
 à l'annexe 1.
+
+6
 
 2 Les prix des permis annuels et du permis annuel "hôte" sont doublés pour les personnes qui n'ont pas
 
@@ -434,18 +468,18 @@ Attestation de compétence (SaNa)
 poissons et les écrevisses ainsi que sur le respect de la protection des animaux lors de l'exercice de la
 pêche, conformément aux dispositions de l'article 5a de l'ordonnance fédérale
 du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[B] .
-2 La preuve de ces connaissances sera apportée au moyen d'une attestation de compétence (SaNa,
+2 La preuve de ces connaissances sera apportée au moyen d'une attestation de compétence (SaNa, «
 
-Sachkundenachweis) délivrée au terme d'un cours de formation.
+Sachkundenachweis ») délivrée au terme d'un cours de formation.
 
 3 Les détenteurs d'un permis journalier de pêche de loisir ainsi que les personnes pratiquant la pêche
 
 libre sont exemptés de cette attestation de compétence.
 
-4 Les personnes qui ont acquis de 2004 à 2008 un permis annuel sont, en vertu d'une solution
+4 Les personnes qui ont acquis de 2004 à 2008 un permis annuel sont reconnues comme pêcheurs
 
-transitoire, reconnues comme pêcheurs ayant acquis les connaissances suffisantes en vertu de
-l'article 5a OLFP.
+ayant acquis les connaissances suffisantes en vertu de l'article 5a OLFP.
+
 [B] Ordonnance du 24.11.1993 relative à la loi fédérale sur la pêche (RS 923.01)
 
 Art. 14
@@ -455,8 +489,6 @@ Permis collectifs
 1 Les permis collectifs sont délivrés par l'un des services de la pêche des cantons concordataires.
 2 Ils ne peuvent pas être délivrés pour des manifestations à but lucratif.
 3 Les modalités sont fixées de cas en cas par la commission technique.
-
-6
 
 Section II
 Art. 15
@@ -476,6 +508,9 @@ de 12 lignes.
 4 Il est permis d'utiliser 3 lignes au maximum au choix parmi les suivantes : gambe,ligne plongeante,
 
 ligne flottante, ligne dormante ou ligne au lancer. Leur utilisation est définie aux articles 17 à 21.
+
+7
+
 5 Seule la ligne traînante peut être utilisée depuis une embarcation mue volontairement.
 
 Art. 16
@@ -495,15 +530,16 @@ directement sur le leurre.
 
 montées.
 
-6 En application des dispositions de l'article 53, alinéa 2 de l'ordonnance fédérale
+6 En application des dispositions de l'article 53, alinéa 2 de l'ordonnance fédérale du 8 novembre 1978
 
-du 8 novembre 1978 sur la navigation intérieure, les titulaires d'un permis C ont le droit de naviguer
-parallèlement à la rive dans la zone riveraine intérieure et avec une embarcation portant la signalisation
-prescrite, cela dans le cadre de la pratique de la pêche à la traîne uniquement. La vitesse maximale est
-limitée à 10 km/h.
+sur la navigation intérieure[E], les titulaires d'un permis C ont le droit de naviguer parallèlement à la rive
+dans la zone riveraine intérieure et avec une embarcation portant la signalisation prescrite, cela dans le
+cadre de la pratique de la pêche à la traîne uniquement. La vitesse maximale est limitée à 10 km/h.
 7 Les dispositions sur les zones de protection ou les réserves d'oiseaux d'eau et de migrateurs
 
 d'importance internationale sont réservées.
+
+[E] Ordonnance du 08.11.1978 sur la navigation dans les eaux suisses (RS 747.201.1)
 
 Art. 17
 
@@ -520,8 +556,6 @@ corégones du 15 octobre au dernier jour du mois de février ;
 b.
 
 elle ne peut être utilisée qu'avec 6 hameçons simples au maximum ;
-
-7
 
 c.
 
@@ -543,8 +577,10 @@ le lest de la gambe ne peut être fixé qu'à l'extrémité de la ligne ou au-de
 
 g.
 
-pour la gambe à corégones, les leurres doivent se trouver à plus de 20 mètres au-dessous de la
-surface du lac.
+pour la gambe à corégones, il est interdit de pêcher dans les secteurs du lac où la profondeur d'eau
+est inférieure à 20 mètres.
+
+8
 
 Art. 18
 
@@ -594,9 +630,6 @@ Art. 22
 Fil dormant
 
 1 Le fil dormant est une ligne ancrée.
-
-8
-
 2 Les titulaires d'un permis de pêche de loisir ont le droit d'utiliser un seul fil dormant, selon les
 
 prescriptions suivantes :
@@ -622,6 +655,8 @@ e.
 son usage n'est autorisé que du jour suivant la fin de la période de protection de la truite et de
 l'omble-chevalier jusqu'au 15 avril et de la période allant du 1er juillet jusqu'au 15 octobre ;
 
+9
+
 f.
 
 il doit être levé au plus tard à 6 heures (heure d'été) et à 8 heures (heure d'hiver) ; le soir, il doit être
@@ -630,11 +665,12 @@ posé au plus tôt à 20 heures (heure d'été) et à 17 heures (heure d'hiver) 
 g.
 
 l'usage du fil dormant est autorisé exclusivement dans la partie du lac située à l'est de la ligne reliant
-l'embouchure de l'Arnon (coord. 542.325/186.250) au port d'Yvonand (coord. 545.850/184.175) et à
-l'ouest de la ligne reliant le port de Neuchâtel (coord. 561.625/204.425) au barrage antichar situé
-entre Cudrefin et Champmartin (coord. 566.400/200.100). Il ne peut par ailleurs pas être posé à
-l'intérieur du carré fixé par les coordonnées 559.000/196.000, 562.000/199.000,
-560.000/201.000 et 557.000/198.000 (comprenant les hauts-fonds de La Motte).
+l'embouchure de l'Arnon (coord. 2.542.325/1.186.250) au port d'Yvonand (coord.
+2.545.850/1.184.175) et à l'ouest de la ligne reliant le port de Neuchâtel (coord.
+2.561.625/1.204.425) au barrage antichars situé entre Cudrefin et Champmartin (coord.
+2.566.400/1.200.100) ; il ne peut par ailleurs pas être posé à l'intérieur du carré fixé par les
+coordonnées 2.559.000/1.196.000, 2.562.000/1.199.000, 2.560.000/1.201.000 et
+2.557.000/1.198.000 (comprenant les hautsfonds de la Motte).
 
 Art. 23
 
@@ -644,6 +680,7 @@ Fil flottant (torchon)
 2 Le torchon doit être surveillé de près par le pêcheur.
 3 Le torchon doit être muni du nom du propriétaire.
 4 Il est permis d'utiliser au maximum 8 torchons.
+5 Il est interdit d'utiliser plus de 6 leurres par torchon.
 
 Art. 24
 
@@ -667,9 +704,6 @@ Art. 26
 Hameçons
 
 1 Les lignes et les fils ne peuvent être munis que d'hameçons simples, doubles ou triples.
-
-9
-
 2 L'utilisation d'hameçons munis d'un ardillon est autorisée pour les pêcheurs titulaires d'une
 
 attestation de compétence.
@@ -683,6 +717,8 @@ Appâts
 uniquement aux pêcheurs détenteurs d'une attestation de compétence.
 
 2 L'usage de poissons d'appât vivants n'est autorisé que pour la pêche au moyen des engins suivants :
+
+10
 
 a.
 
@@ -743,12 +779,10 @@ ne permettant plus de déterminer leur taille ou leur nombre.
 vivants.
 
 7 Les prescriptions des alinéas 2 à 4 ne sont pas applicables pour les poissons d'appât vivants.
-
-10
-
 8 La mise à mort des poissons doit être effectuée conformément aux exigences de l'ordonnance
 
-fédérale du 23 avril 2008 sur la protection des animaux[C] et de l'aide à l'exécution y relative.
+fédérale sur la protection des animaux[C] et de l'aide à l'exécution y relative.
+
 [C] Ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1)
 
 Art. 29
@@ -758,42 +792,45 @@ Nombre maximal de poissons capturés
 1 Le titulaire d'un permis de pêche de loisir, ainsi que la personne pratiquant un mode de pêche non
 
 soumis au régime des permis, ne peuvent capturer par jour plus de :
--
+
+11
+
+a.
 
 80 perches ;
 
--
+b.
 
 10 corégones (palées et bondelles) ;
 
--
+c.
 
 5 truites ;
 
--
+d.
 
 2 ombles-chevaliers ;
 
--
+e.
 
 7 brochets.
 
 2 Le titulaire d'un permis de pêche de loisir, ainsi que la personne pratiquant un mode de pêche non
 
 soumis au régime des permis, ne peuvent capturer par année civile plus de :
--
+a.
 
 1800 perches ;
 
--
+b.
 
 30 truites ;
 
--
+c.
 
 10 ombles-chevaliers ;
 
--
+d.
 
 100 brochets.
 
@@ -808,14 +845,15 @@ Art. 30
 
 Carnet de contrôle et feuille de statistique
 
-1 Les titulaires d'un permis de pêche annuel de loisir doivent être munis de leur carnet de contrôle, dans
+1 Les titulaires d'un permis de pêche annuel de loisir doivent se munir de leur carnet de contrôle, dans
 
-lequel ils mentionnent à l'encre indélébile la date, le nombre et le poids de leurs captures et de celles de
-leur hôte.
-2 Les titulaires d'un permis journalier de pêche de loisir doivent être munis de leur feuille de statistique
+lequel ils mentionnent à l'encre indélébile, immédiatement après la capture, la date, le nombre et le
+poids de leurs captures et de celles de leur hôte, conformément aux indications figurant dans le carnet
+de contrôle.
+2 Les titulaires d'un permis journalier de pêche de loisir doivent se munir de leur feuille de statistique
 
-sur laquelle ils mentionnent à l'encre indélébile le nombre et le poids de leurs captures.
-
+sur laquelle ils mentionnent à l'encre indélébile, immédiatement après la capture, le nombre et le poids
+de leurs captures.
 3 Le carnet de contrôle doit être présenté, sur demande, aux organes chargés de la surveillance de la
 
 pêche et restitué au service qui l'a délivré, dans les quinze jours suivant la fin de l'année civile.
@@ -823,17 +861,18 @@ pêche et restitué au service qui l'a délivré, dans les quinze jours suivant 
 4 La feuille de statistique doit être présentée, sur demande, aux organes chargés de la surveillance de la
 
 pêche et restituée au service qui l'a délivrée. Les prescriptions édictées en vertu de l'article 12, alinéa 1,
-lettre f du concordat du 19 mai 2003 sur la pêche dans le lac de Neuchâtel (ci-après : le concordat) ne
+lettre f du concordat du 19 mai 2003 sur la pêche dans le lac de Neuchâtel (ci-après : le concordat)[D] ne
 sont pas applicables.
-
-11
-
 5 Lorsque le titulaire ne respecte pas les exigences fixées à l'alinéa 1 ou 2, l'agent chargé de la
 
 surveillance de la pêche séquestre respectivement le carnet de contrôle ou la feuille de statistique ainsi
 que le permis de pêche, puis les remet au service de la pêche du canton qui les a délivrés ; ce dernier
 les retient jusqu'à droit connu sur les plans administratif et pénal.
 6 Un titulaire de permis annuel ne peut détenir plus d'un carnet de contrôle.
+
+12
+
+[D] Concordat du 19.05.2003 sur la pêche dans le lac de Neuchâtel (BLV 923.99)
 
 Section IV
 Art. 31
@@ -855,11 +894,11 @@ b.
 
 entre le canal de la Broye et le canal de la Thielle (dans la réserve Fanel–Chablais-de-Cudrefin,
 Pointe-de-Marin) :
--
+1.
 
 durant toute l'année dans la zone marquée interdite à la navigation ;
 
--
+2.
 
 du 1er octobre au 31 mars à l'est de la ligne reliant les extrémités des môles de ces deux
 canaux.
@@ -902,8 +941,6 @@ Permis de pêche professionnelle
 
 un aide en cas d'accident ou de maladie dès l'âge de 65 ans révolus.
 
-12
-
 Art. 34
 
 Permis spécial
@@ -911,6 +948,8 @@ Permis spécial
 1 Le permis spécial de pêche professionnelle (permis B) peut être délivré à un pêcheur professionnel
 
 dès le moment où il est au bénéfice d'une rente AVS ou AI.
+
+13
 
 2 Les titulaires d'un permis B ont le droit d'utiliser au maximum la moitié des engins autorisés par les
 
@@ -920,7 +959,7 @@ articles 46 à 54.
 4 Ils ont le droit d'utiliser au maximum la moitié des filets de plus de 2 mètres de hauteur. Si le nombre
 
 de ces engins est impair, le nombre est arrondi vers le haut. Toutefois, ils ont le droit d'utiliser la totalité
-des lèves dérivantes octroyées aux titulaires d'un permis A.
+des filets flottants dérivants octroyés aux titulaires d'un permis A.
 5 Le titulaire d'un permis B ne peut pas recourir à un remplaçant ou à un aide en cas d'accident ou de
 
 maladie.
@@ -946,15 +985,16 @@ Art. 37
 Examen de pêche professionnelle
 Organisation
 
-1 L'attribution d'un permis A est publiée et un examen est organisé par le canton directeur, sous la
+1 L'attribution d'un permis A est publiée, et un examen est organisé par le canton directeur, sous la
 
 forme d'un concours.
 
-2 Il a lieu devant une commission composée d'un représentant du service de la pêche du canton
+2 Il a lieu devant une commission composée d'une personne représentant le service de la pêche du
 
-directeur, qui fonctionne comme président, d'un représentant du service de la pêche de chacun des
-deux autres cantons concordataires, de deux pêcheurs professionnels désignés par le canton directeur
-et d'un pêcheur professionnel désigné par chacun des deux autres cantons concordataires.
+canton directeur, qui fonctionne comme président, d'une personne représentant le service de la pêche
+de chacun des deux autres cantons concordataires, de deux pêcheurs professionnels désignés par le
+canton directeur et d'un pêcheur professionnel désigné par chacun des deux autres cantons
+concordataires.
 3 La participation à l'examen est subordonnée au versement d'un émolument, qui est fixé par le canton
 
 directeur en vue de couvrir les frais et qui reste acquis à ce canton, quel que soit le résultat de
@@ -974,19 +1014,19 @@ b.
 
 engins et modes de pêche ;
 
-13
-
 c.
 
 pratique de la pêche ;
 
 d.
 
-législations fédérale et cantonale sur la pêche ;
+législations fédérale et intercantonale sur la pêche ;
 
 e.
 
 connaissances en matière de protection des animaux.
+
+14
 
 Art. 39
 
@@ -995,19 +1035,20 @@ Appréciation
 1 Chaque membre de la commission apprécie les connaissances des candidats et leur attribue une
 
 note pour chaque branche selon le barème suivant :
-5 points = très bien
-4 points = bien
-3 points = suffisant
-2 points = insuffisant
+6 points = très bien
+5 points = bien
+4 points = suffisant
+3 points = insuffisant
+2 points = éliminatoire
 1 point = éliminatoire
 
 2 Pour le calcul de la moyenne générale, la note obtenue pour la branche "pratique de la pêche" est
 
 comptée deux fois et celle de toutes les autres branches, une seule fois.
 
-3 L'examen est réussi lorsque le candidat obtient une moyenne générale de 3 points et un minimum
+3 L'examen est réussi lorsque le candidat obtient une moyenne générale de 4 points et un minimum de
 
-de 2 points par branche.
+3 points par branche.
 
 4 La décision de la commission d'examen est souveraine ; elle est communiquée à la Commission
 
@@ -1053,35 +1094,35 @@ Filets et autres engins
 
 1 On entend par :
 
-14
-
 a.
 
 filet : tout engin de pêche comprenant une toile faite de mailles en fibres naturelles ou synthétiques ;
 il peut être ancré ou dérivant, flottant ou posé sur le fond ;
 
+15
+
 b.
 
-filet à simple toile : filet composé d'une seule nappe rectangulaire ;
+filet à simple toile : un filet composé d'une seule nappe rectangulaire ;
 
 c.
 
-filet tramaillé : filet composé d'une toile à petites mailles et une ou deux toiles superposées à
+filet tramaillé : un filet composé d'une toile à petites mailles et d'une ou deux toiles superposées à
 grandes mailles ;
 
 d.
 
-senne : filet utilisé en pêche active et composé de deux parties de forme allongée, appelées bras,
+senne : un filet utilisé en pêche active et composé de deux parties de forme allongée, appelées bras,
 reliées par une partie en forme de sac ;
 
 e.
 
-goujonnière : filet utilisé en pêche active et formé d'une toile repliée sur elle-même en forme de
-gouttière, celle-ci étant fermée aux deux extrémités
+goujonnière : un filet utilisé en pêche active et formé d'une toile repliée sur elle-même en forme de
+gouttière, celle-ci étant fermée aux deux extrémités ;
 
 f.
 
-couble : ensemble de filets attachés les uns aux autres ;
+couble : un ensemble de filets attachés les uns aux autres ;
 
 g.
 
@@ -1102,7 +1143,7 @@ ou synthétiques ou de fil métallique, le tout tendu de façon rigide sur une a
 
 k.
 
-fil : le fil est une ligne ancrée ; il peut être de fond ou flottant.
+fil : une ligne ancrée ; il peut être de fond ou flottant.
 
 Art. 43
 
@@ -1137,15 +1178,15 @@ même maille.
 4 La dimension de la maille correspond à ce repère.
 5 Les dimensions des mailles des sennes sont déterminées sur la moyenne de 10 mailles consécutives
 
-mesurées à l'état humide au moyen d'un mètre (ou règle graduée), selon la distance la plus courte entre
-deux nœuds, l'épaisseur des fils non comprise.
+mesurées à l'état humide au moyen d'un mètre (ou d'une règle graduée), selon la distance la plus
+courte entre deux noeuds, l'épaisseur des fils non comprise.
 
-15
+16
 
 6 Les dimensions des mailles des nasses sont déterminées sur la moyenne de 10 mailles consécutives
 
-et mesurées au moyen d'un mètre selon la distance la plus courte entre deux côtés opposés,
-l'épaisseur des fils non comprise.
+mesurées au moyen d'un mètre selon la distance la plus courte entre deux côtés opposés, l'épaisseur
+des fils non comprise.
 
 Art. 44
 
@@ -1173,25 +1214,25 @@ d'une embarcation ancrée ou de deux ou plusieurs embarcations accouplées.
 
 Art. 45
 
-Autres filets – généralités
+Autres filets : généralités
 
 1 Seuls les filets définis aux articles 46 à 53 peuvent être utilisés.
 2 Leurs caractéristiques et leur usage sont réglés comme il suit :
 
 a.
 
-le filet à simple toile ne doit pas avoir plus de 100 mètres de long et plus de 10 mètres de haut. Il doit
+le filet à simple toile ne doit pas avoir plus de 100 mètres de long et plus de 10 mètres de haut ; il doit
 être utilisé soit de fond, soit flottant ;
 
 b.
 
-le filet tramaillé ne doit pas avoir plus de 100 mètres de long et plus de 2 mètres de haut. Ses mailles
-doivent être de 40 millimètres au minimum. Il ne peut être utilisé que de fond ;
+le filet tramaillé ne doit pas avoir plus de 100 mètres de long et plus de 2 mètres de haut ; ses mailles
+doivent être de 40 millimètres au minimum ; il ne peut être utilisé que de fond ;
 
 c.
 
-le filet de fond doit reposer sur le fond sur toute sa longueur, le filet flottant doit être soutenu par des
-flotteurs répartis d'une manière égale sur sa longueur ;
+le filet de fond doit reposer sur le fond sur toute sa longueur ; le filet flottant doit être soutenu par
+des flotteurs répartis d'une manière égale sur sa longueur ;
 
 d.
 
@@ -1226,7 +1267,7 @@ b.
 
 sa hauteur ne peut dépasser 2 mètres ;
 
-16
+17
 
 c.
 
@@ -1235,7 +1276,7 @@ du 1er au 30 novembre, ainsi que de la date d'ouverture de la pêche à la bonde
 
 d.
 
-l'usage de ce filet est interdit du 1er décembre au jour précédant la date d'ouverture de la pêche à la
+l'usage de ce filet est interdit du 15 décembre au jour précédant la date d'ouverture de la pêche à la
 bondelle et du 15 avril au 31 mai ;
 
 e.
@@ -1253,9 +1294,9 @@ et 10 mètres dans le secteur de la Motte ;
 3.
 
 du 1er août au 30 septembre, 20 mètres sur la Motte et dans la zone située au nord-est de la
-ligne reliant le port de Neuchâtel (coord. 561.625/204.425) au barrage antichar ("toblerones",
-coord. 566.400/200.100) situé entre Cudrefin et Chabrey et 25 mètres dans les autres parties
-du lac ;
+ligne reliant le port de Neuchâtel (coord. 2.561.625/1.204.425) au barrage antichars «
+toblerones » (coord. 2.566.400/1.200.100) situé entre Cudrefin et Chabrey et 25 mètres dans
+les autres parties du lac ;
 
 4.
 
@@ -1277,32 +1318,42 @@ technique peut fixer de nouvelles profondeurs.
 
 Art. 47
 
-Filet de fond de 33 à 39,9 mm
+Filet de fond de 31 à 39,9 mm
 
-1 L'usage du filet de fond de 33 à 39,9 mm de maille est soumis aux restrictions suivantes :
+1 L'usage du filet de fond de 31 à 39,9 mm de maille est soumis aux restrictions suivantes :
 
 a.
 
-il est interdit de tendre plus de 40 de ces filets si leur hauteur est de 2 mètres au maximum et plus
-de 6 de ces filets si leur hauteur est de plus de 2 mètres. Si les 2 filets de lève de plus de 2 mètres de
-hauteur prévus à l'article 51 ne sont pas utilisés, ils peuvent être remplacés par 2 filets de fond de
-plus de 2 mètres de hauteur, qui doivent être compris dans le contingent de 40 filets de fond ;
+il est interdit de tendre plus de 40 de ces filets si leur hauteur est de 2 mètres au maximum ;
 
 b.
 
-l'usage de ce filet est interdit pendant la période de protection de la bondelle ;
+il est interdit de tendre plus de 6 de ces filets si leur hauteur est de plus de 2 mètres, dont 3 de maille
+31 à 32.9 mm au maximum ;
 
 c.
+
+si les 2 filets de lève de plus de 2 mètres de hauteur prévus à l'article 51 ne sont pas utilisés, ils
+peuvent être remplacés par 2 filets de fond de plus de 2 mètres de hauteur de maille 33 à 39.9 mm,
+qui doivent être compris dans le contingent de 40 filets de fond ;
+
+d.
+
+l'usage du filet de fond de 31 à 39.9 mm est interdit pendant la période de protection de la bondelle ;
+
+e.
 
 si sa hauteur est de 2 mètres au maximum, ce filet ne peut être tendu à moins de 40 mètres de
 profondeur ;
 
-d.
+f.
 
 si sa hauteur est de plus de 2 mètres, ce filet ne peut être tendu à moins de 25 mètres de profondeur,
 sauf du 1er octobre au 30 novembre où cette profondeur doit être de 40 mètres au minimum.
 
 2 Les dispositions de l'article 48 sont réservées.
+
+18
 
 Art. 48
 
@@ -1312,8 +1363,6 @@ Filet de fond destiné à la capture de cyprinidés (poissons blancs)
 
 de 2 mètres de hauteur au maximum et dont la dimension des mailles est comprise
 entre 29 et 39,9 mm, destinés à la capture de cyprinidés.
-
-17
 
 2 L'usage de ces filets est autorisé exclusivement du 1er avril au 31 mai et du 1er septembre
 
@@ -1364,7 +1413,7 @@ il est interdit de tendre plus de 20 de ces filets ;
 
 b.
 
-la hauteur de ces filets ne peut dépasser 2 mètres. Toutefois, du 16 avril au 15 octobre, 5 de ces
+la hauteur de ces filets ne peut dépasser 2 mètres ; toutefois, du 16 avril au 15 octobre, 5 de ces
 filets peuvent avoir une hauteur de 5 mètres au maximum ;
 
 c.
@@ -1394,6 +1443,8 @@ d.
 
 il est interdit pendant la période de protection de la bondelle ;
 
+19
+
 e.
 
 de l'ouverture de la pêche à la bondelle au 30 avril, au maximum 4 de ces filets peuvent être tendus,
@@ -1406,8 +1457,6 @@ f.
 du 1er mai au 30 septembre, 2 de ces filets peuvent être tendus, cela exclusivement dans les parties
 du lac comprenant une profondeur d'eau de 25 mètres au minimum et de 50 mètres au maximum, le
 haut de ces filets devant se trouver à plus de 2 mètres au-dessous de la surface de l'eau ;
-
-18
 
 g.
 
@@ -1431,8 +1480,8 @@ Filet flottant dérivant
 
 a.
 
-les mailles de ce filet doivent être de 50 millimètres au minimum, sauf 6 pics du contingent qui
-peuvent être de 45 millimètres au minimum ;
+les mailles de ce filet doivent être de 50 millimètres au minimum, sauf 6 filets de plus de 2 mètres de
+hauteur (pics) du contingent qui peuvent être de 45 millimètres au minimum ;
 
 b.
 
@@ -1476,11 +1525,14 @@ le filet ne doit pas avoir plus de 100 mètres de long et plus de 2 mètres de h
 
 b.
 
-en dérogation à l'article 45, la dimension des mailles de ce filet doit être de 25 mm au minimum ;
+en dérogation à l'article 45, la dimension des mailles de ce filet doit être de 25 millimètres au
+minimum ;
 
 c.
 
 l'usage de 2 filets au maximum, utilisés de fond, est autorisé du 1er février au 15 avril.
+
+20
 
 Art. 54
 
@@ -1498,12 +1550,10 @@ a.
 
 du 15 avril au 31 mai, au maximum 4 nasses peuvent être posées ;
 
-19
-
 b.
 
-hors de cette période, au maximum 8 nasses peuvent être posées, cela à une profondeur
-de 39 mètres au maximum ;
+hors de cette période, au maximum 10 nasses peuvent être posées, cela à une profondeur de 39
+mètres au maximum ;
 
 c.
 
@@ -1514,10 +1564,18 @@ d.
 
 l'usage de la nasse de 40 millimètres de maille au minimum est interdit du 15 mars au 15 avril.
 
-5 Les titulaires d'un permis A sont autorisés à utiliser au maximum 6 nasses à écrevisses d'un
+5 Les titulaires d'un permis A sont autorisés à utiliser au maximum 20 nasses à écrevisses d'un volume
 
-volume unitaire de 100 litres au maximum comprenant une ou deux entrées, pour la capture des
-écrevisses exclusivement.
+unitaire de 100 litres au plus comprenant une ou deux entrées, pour la capture des écrevisses
+exclusivement. Les conditions sont les suivantes :
+a.
+
+les nasses doivent être reliées entre elles de manière à former une ligne ;
+
+b.
+
+les deux nasses à l'extrémité de la ligne doivent être marquées conformément à l'article 58, alinéa 6
+et 7.
 
 Art. 55
 
@@ -1548,9 +1606,13 @@ Obligation de relever les engins
 délai est de vingt-quatre heures s'il s'agit d'un engin autre qu'une nasse, tendu ou posé à moins
 de 20 mètres de profondeur dans la période du 1er mai au 30 septembre.
 
-2 S'ils sont empêchés de respecter ces délais pour les raisons indiquées à l'article 29 du concordat, ils
+2 S'ils sont empêchés de respecter ces délais pour les raisons indiquées à l'article 29 du concordat[D], ils
 
 en informent le garde-pêche.
+
+[D] Concordat du 19.05.2003 sur la pêche dans le lac de Neuchâtel (BLV 923.99)
+
+21
 
 Art. 58
 
@@ -1572,8 +1634,6 @@ d'un drapeau émergeant de 60 centimètres au moins.
 5 Les insignes qui marquent une même couble doivent être de même type (boilles ou drapeaux) et de
 
 même couleur. Toutefois, ils ne doivent pas être de couleur jaune.
-
-20
 
 6 Toute nasse doit être munie d'une boille de 10 litres au moins ou d'un insigne flottant émergeant
 
@@ -1602,8 +1662,7 @@ peuvent être transportés sur de la glace et doivent être mis à mort dès que
 après le retour dans l'entreprise.
 4 La mise à mort des poissons et des écrevisses doit être effectuée conformément aux exigences de
 
-l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux[C] et de l'aide à l'exécution y
-relative.
+l'ordonnance fédérale sur la protection des animaux[C] et de l'aide à l'exécution y relative.
 [C] Ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1)
 
 Art. 60
@@ -1614,6 +1673,8 @@ Feuille de statistique
 
 statistique au service qui l'a délivrée, dans les cinq jours suivant la fin de chaque mois et
 conformément aux directives fixées par la commission technique.
+
+22
 
 2 Outre les poissons et les écrevisses capturés, ils sont tenus d'y faire figurer les oiseaux capturés
 
@@ -1633,19 +1694,19 @@ les conditions de ces pêches.
 
 destinées à la pisciculture, quel que soit l'état de maturité de ces œufs, conformément aux instructions
 émises par le canton dont ils relèvent.
-3 Sauf dans les circonstances prévues à l'article 29 du concordat, les filets ne peuvent être relevés que
+3 Sauf dans les circonstances prévues à l'article 29 du concordat[D], les filets ne peuvent être relevés
 
-le jour suivant celui où ils ont été tendus.
+que le jour suivant celui où ils ont été tendus.
 
-21
+[D] Concordat du 19.05.2003 sur la pêche dans le lac de Neuchâtel (BLV 923.99)
 
 Art. 62
 
 Installations d'élevage
 
-1 Toute installation piscicole dans le lac (flottante ou immergée) servant à produire du poisson de
+1 Toute installation piscicole dans le lac (flottante ou immergée) servant à produire du poisson et/ou
 
-consommation est interdite.
+des écrevisses est interdite.
 
 Chapitre IV
 
@@ -1668,7 +1729,7 @@ décision pénale est devenue exécutoire.
 a.
 
 en cas d'utilisation d'engins de pêche ou de pêche avec des méthodes ou des moyens non autorisés
-selon les dispositions du concordat ou du présent règlement d'application ;
+selon les dispositions du concordat[D] ou du présent règlement d'application ;
 
 b.
 
@@ -1688,6 +1749,8 @@ d.
 en cas d'infraction aux dispositions des articles 31, alinéa 1, lettre a, 34, alinéa 1 ou 53, alinéa 2,
 lettres b, c, d ou e du concordat ;
 
+23
+
 e.
 
 en cas de récidive à une infraction aux dispositions du présent règlement, concernant la profondeur
@@ -1699,6 +1762,7 @@ relever les engins de pêche.
 
 après la date de l'infraction ; cette période est reportée d'une année si la décision pénale est devenue
 exécutoire plus d'une année après l'infraction.
+[D] Concordat du 19.05.2003 sur la pêche dans le lac de Neuchâtel (BLV 923.99)
 
 Art. 64
 
@@ -1714,9 +1778,6 @@ professionnelle.
 
 est de trente jours consécutifs en cas de première récidive et de soixante jours consécutifs en cas de
 seconde récidive à une infraction prévue à l'article 63, alinéa 2, lettres a à d.
-
-22
-
 3 Le contrevenant est considéré comme étant en état de récidive si l'infraction commise est du
 
 même type que la précédente.
@@ -1753,213 +1814,74 @@ Art. 66
 Entrée en vigueur
 Entrée en vigueur, abrogation et publication
 
-1 Le présent règlement entre en vigueur le 1er janvier 2016.
-2 Il abroge le règlement du 24 avril 2009 d'exécution du concordat sur la pêche dans le lac de Neuchâtel
+1 Le présent règlement entre en vigueur le 1er janvier 2019.
 
-ainsi que le règlement du 30 août 2012 sur l'exercice de la pêche dans le lac de Neuchâtel en 2013,
-2014 et 2015.
+24
+
+2 Il abroge le règlement du 11 juin 2015 d'exécution du concordat sur la pêche dans le lac de Neuchâtel
+
+en 2016, 2017 et 2018.
+
 3 Il est publié dans les organes officiels des cantons concordataires.
 
+Le Président :
+
+Le Chef de service des forêts et de la faune
+:
+
+D. Castella
+
+D. Schaller
+
 Annexes
-1. Annexe_1
-2. Annexe_2
-3. Annexe_3
-4. Annexe_4
+1. Annexe 1
+2. Annexe 2
+3. Annexe 3
 
-23
+25
 
-Annexe_1
+Annexe 1
 
-ANNEXE 1
-Pêcheurs domiciliés dans les cantons concordataires de Fribourg, Vaud et Neuchâtel
-(art. 11 et 35)
-ANNUEL
-GENRE
-DE PERMIS
+Annexe 2
 
-JOURNALIER
-
-Adultes
-Fr.
-
-Mineurs
-Fr.
-
-Adultes
-Fr.
-
-Mineurs
-Fr.
-
-Permis de pêche
-professionnelle
-(permis A)
-
-850.–
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-Permis spécial de pêche
-professionnelle
-(permis B)
-
-450.–
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-Permis de pêche de
-loisir avec traîne
-(permis C)
-
-140.–
-
-70.–
-
-20.–
-
-20.–
-
-Permis de pêche de
-loisir
-(permis D)
-
-80.–
-
-40.–
-
-15.–
-
-15.–
-
-Permis additionnel
-« hôte »
-
-50.–
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-Annexe_2
-
-ANNEXE 2
-Pêcheurs domiciliés hors des cantons concordataires de Fribourg, Vaud et Neuchâtel
-(art. 11 et 35)
-ANNUEL
-GENRE
-DE PERMIS
-
-JOURNALIER
-
-Adultes
-Fr.
-
-Mineurs
-Fr.
-
-Adultes
-Fr.
-
-Mineurs
-Fr.
-
-Permis de pêche
-professionnelle
-(permis A)
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-Permis spécial de pêche
-professionnelle
-(permis B)
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-Permis de pêche de
-loisir avec traîne
-(permis C)
-
-280.–
-
-140.–
-
-20.–
-
-20.–
-
-Permis de pêche de
-loisir
-(permis D)
-
-160.–
-
-80.–
-
-15.–
-
-15.–
-
-Permis additionnel
-« hôte »
-
-100.–
-
-(Exclus)
-
-(Exclus)
-
-(Exclus)
-
-Annexe_3
+Annexe 3
 
 ANNEXE 3
-Statut de menace des poissons dans le lac de Neuchâtel (art. 27)
+Statut de menace des poissons dans le lac de Neuchâtel
+(art. 27)
 Nom vernaculaire/
 local
-
-Name deutsch/
-lokal
 
 Dénomination
 scientifique
 
 Statut
-1)
-de menace
-
-Aal
+de
+menace 1)
 
 Anguilla anguilla
 
-3
+1
+
+Cobitis bilineata
+
+2, E
+
+Name deutsch/
+lokal
+
+Anguillidae
+Anguille
+
+Aal
+Cobitidae
+
+Loche de rivière
 
 Dorngrundel
 
-Cobitis taenia
-
-3, E
+Coregonidae
+Corégones
 
 Felchen
 
@@ -1967,11 +1889,15 @@ Coregonus spp.
 
 4, E
 
-Groppe
-
 Cottus gobio
 
 4
+
+Cottidae
+Chabot
+
+Groppe
+Cyprinidae
 
 Brème
 
@@ -1985,7 +1911,8 @@ Spirlin
 
 Schneider
 
-Alburnoides bipunctatus
+Alburnoides
+bipunctatus
 
 3, E
 
@@ -2017,7 +1944,8 @@ Nase
 
 Nase
 
-Chondrostoma nasus
+Chondrostoma
+nasus
 
 1, E
 
@@ -2027,7 +1955,7 @@ Karpfen
 
 Cyprinus carpio
 
-3
+4
 
 Goujon
 
@@ -2037,27 +1965,44 @@ Gobio gobio
 
 NM
 
-Able de Stymphale
+Able de
+Stymphale
 
 Moderlieschen
 
-Leucaspius delineatus
+Leucaspius
+delineatus
 
-4, E
+3, E
 
 Vandoise
 
 Hasel
 
-Leuciscus leuciscus
+Leuciscus
+leuciscus
 
 NM
+
+Statut
+de
+menace 1)
+
+Nom vernaculaire/
+local
+
+Name deutsch/
+lokal
+
+Dénomination
+scientifique
 
 Vairon
 
 Elritze
 
-Phoxinus phoxinus
+Phoxinus
+phoxinus
 
 NM
 
@@ -2069,7 +2014,8 @@ Rhodeus amarus
 
 2, E
 
-Gardon, Vengeron
+Gardon,
+Vengeron
 
 Rotauge
 
@@ -2081,7 +2027,8 @@ Rotengle
 
 Rotfeder
 
-Scardinius erythrophthalmus
+Scardinius
+erythrophthalmus
 
 NM
 
@@ -2109,68 +2056,52 @@ Tinca tinca
 
 NM
 
-Hecht
-
 Esox lucius
 
 NM
-
-Trüsche
 
 Lota lota
 
 NM
 
-Stichling
-
-Gasterosteus gymnurus
+Gasterosteus
+gymnurus
 
 4
+
+Esocidae
+Brochet
+
+Hecht
+Gadidae
+
+Lotte
+
+Trüsche
+Gasterosteidae
+
+Epinoche
+
+Stichling
+
+Nemacheilidae
+Loche franche
 
 Schmerle,
 Bartgrundel
 
-Barbatula barbatula
+Barbatula
+barbatula
 
 NM
 
-Anguillidae :
-Anguille
-Cobitidae :
-Loche de rivière
-Coregonidae :
-Corégones
-Cottidae :
-Chabot
-Cyprinidae :
-
-Esocidae :
-Brochet
-Gadidae :
-Lotte
-Gasterosteidae :
-Epinoche
-Nemacheilidae :
-Loche franche
-
-Nom vernaculaire/
-local
-
-Name deutsch/
-lokal
-
-Dénomination
-scientifique
-
-Statut
-1)
-de menace
-
+Percidae
 Grémille
 
 Kaulbarsch
 
-Gymnocephalus cernua
+Gymnocephalus
+cernua
 
 NM
 
@@ -2182,19 +2113,36 @@ Perca fluviatilis
 
 NM
 
+Salmonidae
+Truite atlantique,
 Truite de rivière
 
+Atlantische
+Forelle,
 Bachforelle
 
-Salmo trutta fario
+Salmo trutta
 
 4
 
-Truite lacustre
+Nom vernaculaire/
+local
 
-Seeforelle
+Name deutsch/
+lokal
 
-Salmo trutta lacustris
+Truite atlantique,
+Atlantische
+Truite lacustre Forelle Seeforelle
+
+Dénomination
+scientifique
+
+Statut
+de
+menace 1)
+
+Salmo trutta
 
 2
 
@@ -2210,51 +2158,50 @@ Ombre de rivière
 
 Äsche
 
-Thymallus thymallus
+Thymallus
+thymallus
 
-3, E
-
-Wels
+2, E
 
 Silurus glanis
 
-4, E
+NM, E
 
-Percidae :
-
-Salmonidae :
-
-Siluridae :
+Siluridae
 Silure glâne
 1)
 
-Statut de menace de l’espèce (selon annexe 1 de l’ordonnance du 24 novembre 1993 relative à la
-loi fédérale sur la pêche) :
+Wels
 
-1 = menacée d’extinction, 2 = fortement menacée, 3 = menacée, 4 = potentiellement menacée,
-NM = non menacée, E = protégée à l’échelle européenne selon la Convention de Berne.
+Statut de menace de l’espèce (selon annexe 1 de l’ordonnance du
+24 novembre 1993 relative à la loi fédérale sur la pêche) :
+1 = menacée d’extinction
+2 = fortement menacée
+3 = menacée
+4 = potentiellement menacée
+NM = non menacée
+E = protégée à l’échelle européenne selon la Convention de Berne.
 
-Annexe_4
+Espèces de poissons et d’écrevisses
+étrangères à la faune du lac de Neuchâtel
 
-Espèces de poissons et d’écrevisses étrangères à la faune du lac de Neuchâtel
 Nom vernaculaire/
 local
 
-Name deutsch/lokal
+Name deutsch/
+lokal
 
-Dénomination scientifique
+Dénomination
+scientifique
+
+Centrarchidae
+Perche soleil
 
 Sonnenbarsch
 
 Lepomis gibbosus
 
-Centrarchidae :
-Perche soleil
-Cobitidae :
-Cobitis bilineata
-
-Cobite italiano (loche de rivière) Dorngrundel
-Cyprinidae :
+Cyprinidae
 Poisson rouge
 
 Goldfisch
@@ -2273,18 +2220,27 @@ Karausche
 
 Carassius carassius
 
+Percidae
+Sandre
+
 Zander
 
 Sander lucioperca
+
+Salmonidae
+Truite arc-en-ciel
 
 Regenbogenforelle
 
 Oncorhynchus mykiss
 
-Ecrevisse américaine
+Astacidae
+Ecrevisse
+américaine
 
 Kamberkrebs
-(amerikanischer Krebs)
+(amerikanischer
+Krebs)
 
 Orconectes limosus
 
@@ -2293,11 +2249,3 @@ Ecrevisse signal
 Signalkrebs
 
 Pacifastacus leniusculus
-
-Percidae :
-Sandre
-Salmonidae :
-Truite arc-en-ciel
-Astacidae :
-
-1
