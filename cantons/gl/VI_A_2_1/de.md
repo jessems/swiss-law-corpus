@@ -3,21 +3,25 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/887/show_as_json"
+version: "2019-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "lexwork"
 ---
 
 VI A/2/1
 
-Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden
+Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden \*
 
-(Finanzausgleichsgesetz)
+(Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2011)
+Vom 02.05.2010 (Stand 01.01.2019)
 
-(Erlassen von der Landsgemeinde am 2. Mai 2010)
+Die Landsgemeinde,
+
+gestützt auf Artikel 55a der Verfassung des Kantons Glarus[^1], \*
+
+erlässt:
 
 # 1. Zweck und Elemente
 
@@ -43,37 +47,31 @@ Vom 02.05.2010 (Stand 01.01.2011)
 
 ###### Art. 3 Grundsatz
 
-<sup>1</sup> Mit dem Ressourcenausgleich wird der Gemeinde eine Mindestausstattung an nicht zweckgebundenen Finanzmitteln garantiert. Damit sollen die Unterschiede in der Steuerkraft und in der Steuerbelastung verkleinert werden.
+<sup>1</sup> Der Ressourcenausgleich mildert die Unterschiede in der Steuerkraft und in der Steuerbelastung unter den Gemeinden. \*
 
-<sup>2</sup> Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der Gemeinden bemessen.
+<sup>2</sup> Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der Gemeinden bemessen. Er beträgt maximal 500 000 Franken. \*
+
+<sup>3</sup> Liegt das Ressourcenpotenzial pro Einwohner einer Gemeinde über dem kantonalen Durchschnitt, so ist sie ausgleichspflichtig. Liegt das Ressourcenpotenzial pro Einwohner einer Gemeinde unter dem kantonalen Durchschnitt, so ist sie ausgleichsberechtigt. \*
 
 ###### Art. 4 Ressourcenpotenzial und Ressourcenindex
 
 <sup>1</sup> Zur Feststellung der Unterschiede in der finanziellen Leistungsfähigkeit der Gemeinden wird ein Ressourcenpotenzial pro Einwohner berechnet.
 
-<sup>2</sup> Die Basis für die Berechnung des Ressourcenpotenzials bildet der Ertrag der einfachen Steuer aus der Einkommens-, der Gewinn-, der Vermögens- und der Kapitalsteuer. Dieser Ertrag wird durch die Zahl der Einwohner jeder Gemeinde dividiert.
+<sup>2</sup> Die Basis für die Berechnung des Ressourcenpotenzials bildet der Ertrag der einfachen Steuer aus der Einkommens-, der Gewinn-, der Vermögens- und der Kapitalsteuer, wobei die quellenbesteuerten Einkommen mit dem Faktor 0,75 gewichtet werden. Dieser Ertrag wird durch die Zahl der Einwohner der Gemeinde dividiert. \*
 
 <sup>3</sup> Der Ressourcenindex bildet das Ressourcenpotenzial jeder Gemeinde im Verhältnis zum kantonalen Durchschnitt ab.
 
-###### Art. 5 Mindestausstattung
-
-<sup>1</sup> Die Mindestausstattung bezeichnet den Prozentsatz vom durchschnittlichen kantonalen Ressourcenindex (100%) bis zu welchem ein Ressourcenausgleich zu erfolgen hat.
-
-<sup>2</sup> Die Mindestausstattung beträgt 85 Prozent.
+###### Art. 5 \* …
 
 ###### Art. 6 Berechnung des Ressourcenausgleichs
 
-<sup>1</sup> Liegt der Ressourcenindex einer Gemeinde unter der Mindestausstattung, so ist sie ausgleichsberechtigt.
+<sup>1</sup> Der Ressourcenausgleich reduziert die Differenz des Ressourcenpotenzials pro Einwohner einer Gemeinde zum kantonalen Durchschnitt um 20 Prozent, jedoch höchstens um 500 000 Franken. \*
 
-<sup>2</sup> Der Ausgleichsbetrag berechnet sich wie folgt: Vom Wert der Mindestausstattung je Einwohner (Art. 5) wird das Ressourcenpotenzial der ausgleichsberechtigten Gemeinde je Einwohner (Art. 4 Abs. 2) abgezählt; das Ergebnis wird multipliziert mit dem durchschnittlichen, gewichteten Gemeindesteuerfuss und der Einwohnerzahl der ausgleichsberechtigten Gemeinde.
+<sup>2</sup> Der Ausgleichsbeitrag berechnet sich wie folgt: Der Ressourcenindex einer Gemeinde (Art. 4 Abs. 3) wird von 100 abgezählt; das Ergebnis wird multipliziert mit dem Disparitätenabbau in Prozent (Abs. 1), dem Ressourcenpotenzial pro Einwohner des Kantons, der Einwohnerzahl der Gemeinde und dem durchschnittlichen, gewichteten Gemeindesteuerfuss. Dieses Ergebnis wird durch 100 geteilt. \*
 
-###### Art. 7 Finanzierung des Ressourcenausgleichs
+<sup>3</sup> Liegt der Ausgleichsbeitrag über 500 000 Franken, wird er auf diesen Beitrag gekürzt. Die Kürzung der einzelnen Ausgleichsbeiträge erfolgt im Verhältnis der gemäss Absatz 2 berechneten Ausgleichsbeiträge. \*
 
-<sup>1</sup> Liegt der Ressourcenindex einer Gemeinde über der Mindestausstattung, so ist sie ausgleichspflichtig.
-
-<sup>2</sup> Sind zwei Gemeinden ausgleichsberechtigt, so trägt die dritte Gemeinde deren Ressourcenausgleich gemäss Artikel 6.
-
-<sup>3</sup> Ist eine Gemeinde ausgleichsberechtigt, so wird deren Ressourcenausgleich auf die beiden andern Gemeinden wie folgt aufgeteilt: Bei beiden Gemeinden erfolgt die Bestimmung des theoretischen Ausgleichspotenzials, indem die Differenz zwischen dem Ressourcenpotenzial je Einwohner (Art. 4 Abs. 2) und der Mindestausstattung je Einwohner (Art. 5) mit der Einwohnerzahl multipliziert wird; der Ausgleichsbeitrag der Gemeinden entspricht je ihrem Anteil an der Summe der beiden theoretischen Ausgleichspotenziale.
+###### Art. 7 \* …
 
 # 3. Lastenausgleich
 
@@ -85,11 +83,11 @@ Vom 02.05.2010 (Stand 01.01.2011)
 
 <sup>1</sup> Für den Lastenausgleich werden folgende Lastenausgleichselemente berücksichtigt:
 
-- a. Alpen,
-- b. Waldfläche,
+- a. \* Alpen;
+- b. \* Wald;
 - c. Bevölkerungsdichte.
 
-<sup>2</sup> Der Regierungsrat regelt die Berechnung der massgebenden Faktoren.
+<sup>2</sup> … \*
 
 ###### Art. 10 Dotation, Anpassung und Finanzierung des Lastenausgleichs
 
@@ -99,6 +97,22 @@ Vom 02.05.2010 (Stand 01.01.2011)
 
 <sup>3</sup> Ergeben sich im finanziellen Umfeld des Kantons oder der Gemeinden wesentliche Änderungen oder weist der Finanzausgleich Mängel auf, welche den Kanton oder die Gemeinden offensichtlich benachteiligen, so kann der Landrat für maximal zwei Jahre befristete Änderungen vornehmen. Er kann insbesondere das Verhältnis der Dotation anpassen.
 
+# 3a. Härteausgleich \*
+
+###### Art. 10a \* Härteausgleich
+
+<sup>1</sup> Der Kanton gewährt der Gemeinde Glarus Süd einen Härteausgleich von 4 Millionen Franken.
+
+<sup>2</sup> Der Ausgleichsbeitrag wird wie folgt ausbezahlt:
+
+- a. im Jahr 2019:
+- b. im Jahr 2020:
+- c. im Jahr 2021:
+- d. im Jahr 2022:
+- e. im Jahr 2023:
+
+<sup>3</sup> Er wird aus den Steuerreserven finanziert.
+
 # 4. Berechnungsgrundlagen und Auszahlung der Ausgleichsbeiträge
 
 ###### Art. 11 Berechnungsgrundlagen
@@ -107,9 +121,11 @@ Vom 02.05.2010 (Stand 01.01.2011)
 
 ###### Art. 12 Berechnung und Auszahlung der Ausgleichsbeiträge
 
-<sup>1</sup> Die Berechnungen der Höhen des Ressourcen- und des Lastenausgleichs erfolgen im Zusammenhang mit der Steuerabrechnung.
+<sup>1</sup> Die Berechnungen des Ressourcen- und des Lastenausgleichs erfolgen im Zusammenhang mit der vorletzten Steuerabrechnung. \*
 
 <sup>2</sup> Die entsprechenden Gutschriften respektive Belastungen erfolgen zusammen mit der Schlusszahlung der Steuerguthaben der Gemeinden.
+
+<sup>3</sup> Die Ausgleichsbeiträge werden den Gemeinden ohne Zweckbindung ausgerichtet. \*
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -144,9 +160,47 @@ SBE XI/5 333
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/5 333 |
+| 06.05.2018 | 01.01.2019 | Erlasstitel | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Ingress | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 3 Abs. 1 | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 3 Abs. 2 | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 3 Abs. 3 | eingefügt | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 4 Abs. 2 | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 5 | aufgehoben | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 6 Abs. 2 | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 6 Abs. 3 | eingefügt | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 7 | aufgehoben | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 9 Abs. 1, a. | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 9 Abs. 1, b. | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 9 Abs. 2 | aufgehoben | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Titel 3a. | eingefügt | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 10a | eingefügt | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 12 Abs. 1 | geändert | SBE 2018 24 |
+| 06.05.2018 | 01.01.2019 | Art. 12 Abs. 3 | eingefügt | SBE 2018 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/5 333 |
+| Erlasstitel | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Ingress | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 3 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 3 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 3 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Art. 4 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 5 | 06.05.2018 | 01.01.2019 | aufgehoben | SBE 2018 24 |
+| Art. 6 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 6 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 6 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Art. 7 | 06.05.2018 | 01.01.2019 | aufgehoben | SBE 2018 24 |
+| Art. 9 Abs. 1, a. | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 9 Abs. 1, b. | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 9 Abs. 2 | 06.05.2018 | 01.01.2019 | aufgehoben | SBE 2018 24 |
+| Titel 3a. | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Art. 10a | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+| Art. 12 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 12 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
+
+[^1]: GS I A/1/1
