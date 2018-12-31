@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/2162/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.111/versions/2346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion
 
-Vom 08.02.2018 (Stand 01.01.2018)
+Vom 08.02.2018 (Stand 01.01.2019)
 
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
 
@@ -77,6 +77,13 @@ beschliesst:
 - a. von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000,
 - b. von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis CHF 75‘000.
 
+###### § 8a \* Zuständigkeit innerhalb des Amts für Justizvollzug
+
+<sup>1</sup> Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu § 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung:
+
+- a. von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000;
+- b. von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis CHF 75‘000.
+
 ###### § 9 Zuständigkeit innerhalb der Jugendanwaltschaft
 
 <sup>1</sup> Der Dienststellenleiter oder die Dienststellenleiterin der Jugendanwaltschaft ist zusätzlich zu § 1 zuständig für die Bewilligung:
@@ -103,7 +110,8 @@ beschliesst:
 <sup>1</sup> Die Ausgabenbewilligung erfolgt innerhalb der besonderen Zuständigkeit der Direktion gemäss § 39 Absatz 4 Vo FHG als Zahlungsanweisung für:
 
 - a. Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug,
-- b. Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.).
+- b. \* Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.),
+- c. \* Ausgaben für Personen in Obhut.
 
 <sup>2</sup> Als Rechtsentscheide gemäss § 41 Absatz 1 Buchstabe c Vo FHG gelten für den Bereich der Staatsanwaltschaft insbesondere:
 
@@ -140,11 +148,17 @@ GS 2018.017
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 08.02.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.017 |
+| 13.09.2018 | 01.01.2019 | § 8a | eingefügt | GS 2018.062 |
+| 14.12.2018 | 01.01.2019 | § 12 Abs. 1, Bst. b. | geändert | GS 2018.088 |
+| 14.12.2018 | 01.01.2019 | § 12 Abs. 1, Bst. c. | eingefügt | GS 2018.088 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 08.02.2018 | 01.01.2018 | Erstfassung | GS 2018.017 |
+| § 8a | 13.09.2018 | 01.01.2019 | eingefügt | GS 2018.062 |
+| § 12 Abs. 1, Bst. b. | 14.12.2018 | 01.01.2019 | geändert | GS 2018.088 |
+| § 12 Abs. 1, Bst. c. | 14.12.2018 | 01.01.2019 | eingefügt | GS 2018.088 |
 
 [^1]: GS 2017.064, SGS 310.11
