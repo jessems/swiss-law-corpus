@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.420"
 title: "Ausführungsbestimmungen über die Steuerveranlagung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.420/versions/1253/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.420/versions/1320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Steuerveranlagung \*
 
-vom 20.11.2012 (Stand 01.01.2018)
+vom 20.11.2012 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -21,9 +21,9 @@ gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 1994
 
 beschliesst:
 
-# 1. Steuerperiode 2017 \*
+# 1. Steuerperiode 2018 \*
 
-## 1.1. Steuererklärung 2017 \*
+## 1.1. Steuererklärung 2018 \*
 
 ###### Art. 1 Formulare
 
@@ -33,35 +33,35 @@ beschliesst:
 
 ###### Art. 2 Zustellung
 
-<sup>1</sup> Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen Personen bis Ende Februar 2018 eine Mitteilung zuzustellen, dass die Steuererklärung 2017 einzureichen ist. Wer die Mitteilung bis Ende Februar 2018 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. \*
+<sup>1</sup> Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen Personen bis Ende Februar 2019 eine Mitteilung zuzustellen, dass die Steuererklärung 2018 einzureichen ist. Wer die Mitteilung bis Ende Februar 2019 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. \*
 
 <sup>2</sup> Steuerpflichtige können bei der Steuerverwaltung eine Steuererklärung in Papierform beziehen. \*
 
 ###### Art. 3 Einreichung
 
-<sup>1</sup> Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2017 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung einzureichen. \*
+<sup>1</sup> Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2018 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung einzureichen. \*
 
 <sup>2</sup> Die Steuererklärungsformulare der juristischen Personen sind innerhalb von 30 Tagen seit Durchführung der Mitglieder- bzw. Generalversammlung direkt der kantonalen Steuerverwaltung zuzustellen.
 
 ###### Art. 4 Wegleitung und Auskünfte
 
-<sup>1</sup> Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2017. \*
+<sup>1</sup> Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2018. \*
 
 <sup>2</sup> Auskünfte erteilt die kantonale Steuerverwaltung.
 
-# 2. Steuerperiode 2018 \*
+# 2. Steuerperiode 2019 \*
 
 ## 2.1. Hauptveranlagung
 
 ###### Art. 5 Steuerperiode
 
-<sup>1</sup> Im Jahr 2018 erfolgt für die steuerpflichtigen natürlichen und juristischen Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer 2018 und für die direkte Bundessteuer 2018. \*
+<sup>1</sup> Im Jahr 2019 erfolgt für die steuerpflichtigen natürlichen und juristischen Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer 2019 und für die direkte Bundessteuer 2019. \*
 
 ## 2.2. Berechnungsgrundlagen
 
 ###### Art. 6 Einkommen a. Allgemeines
 
-<sup>1</sup> Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2018 massgebend. Zum steuerbaren Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. \*
+<sup>1</sup> Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2019 massgebend. Zum steuerbaren Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. \*
 
 ###### Art. 7 b. Eigenmietwert landwirtschaftlicher Gebäude
 
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Art. 8 Vermögen
 
-<sup>1</sup> Für das Vermögen ist der Stand am 31. Dezember 2018 massgebend. \*
+<sup>1</sup> Für das Vermögen ist der Stand am 31. Dezember 2019 massgebend. \*
 
 ## 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 
@@ -84,7 +84,7 @@ beschliesst:
 
 ###### Art. 10 Verzugszins
 
-<sup>1</sup> Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im Kalenderjahr 2018 ein Verzugszins von fünf Prozent in Rechnung gestellt. \*
+<sup>1</sup> Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im Kalenderjahr 2019 ein Verzugszins von fünf Prozent in Rechnung gestellt. \*
 
 ###### Art. 11 Ausgleichszins
 
@@ -96,7 +96,7 @@ beschliesst:
 
 ###### Art. 12 Natürliche Personen
 
-<sup>1</sup> Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2017 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und Gemeindesteuern 2018 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. \*
+<sup>1</sup> Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2018 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und Gemeindesteuern 2019 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. \*
 
 ###### Art. 13 Juristische Personen
 
@@ -106,7 +106,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer \*
 
-<sup>1</sup> Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für die Perioden 2017 und 2018. \*
+<sup>1</sup> Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für die Perioden 2018 und 2019. \*
 
 **Informationen zum Erlass**
 
@@ -118,7 +118,8 @@ geändert durch:
 - Nachtrag vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 48),
 - Nachtrag vom 3. November 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 58),
 - Nachtrag vom 22. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 72),
-- Nachtrag vom 5. Dezember 2017, in Kraft seit. 1. Januar 2018 (OGS 2017, 59)
+- Nachtrag vom 5. Dezember 2017, in Kraft seit. 1. Januar 2018 (OGS 2017, 59),
+- Nachtrag vom 20. November 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 41)
 
 OGS 2012, 67
 
@@ -203,6 +204,18 @@ OGS 2012, 67
 | 05.12.2017 | 01.01.2018 | Art. 10 Abs. 1 | geändert | OGS 2017, 59 |
 | 05.12.2017 | 01.01.2018 | Art. 12 Abs. 1 | geändert | OGS 2017, 59 |
 | 05.12.2017 | 01.01.2018 | Art. 14 Abs. 1 | geändert | OGS 2017, 59 |
+| 20.11.2018 | 01.01.2019 | Titel 1. | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Titel 1.1. | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 2 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 3 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 4 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Titel 2. | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 5 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 10 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 12 Abs. 1 | geändert | OGS 2018, 41 |
+| 20.11.2018 | 01.01.2019 | Art. 14 Abs. 1 | geändert | OGS 2018, 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -215,11 +228,13 @@ OGS 2012, 67
 | Titel 1. | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Titel 1. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Titel 1. | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Titel 1. | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Titel 1.1. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Titel 1.1. | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Titel 1.1. | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Titel 1.1. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Titel 1.1. | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Titel 1.1. | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 1 Abs. 2 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 1 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 1 Abs. 2 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
@@ -230,32 +245,38 @@ OGS 2012, 67
 | Art. 2 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 2 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 2 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 2 Abs. 2 | 05.12.2017 | 01.01.2018 | eingefügt | OGS 2017, 59 |
 | Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 3 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 3 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 3 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 3 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 3 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 4 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 4 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 4 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 4 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 4 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 4 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Titel 2. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Titel 2. | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Titel 2. | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Titel 2. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Titel 2. | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Titel 2. | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 5 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 5 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 5 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 5 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 5 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 5 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 6 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 6 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 6 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 6 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 6 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 6 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 7 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 7 Abs. 1, a. | 22.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 72 |
 | Art. 7 Abs. 1, b. | 22.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 72 |
@@ -264,12 +285,14 @@ OGS 2012, 67
 | Art. 8 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 8 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 8 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 8 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 9 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 10 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 10 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 48 |
 | Art. 10 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 10 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 10 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 10 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Art. 11 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 11 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 11 Abs. 2 | 03.11.2015 | 01.01.2016 | eingefügt | OGS 2015, 58 |
@@ -278,6 +301,7 @@ OGS 2012, 67
 | Art. 12 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 12 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 12 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 12 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 | Titel 3. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
 | Art. 14 | 15.10.2013 | 01.01.2014 | Titel geändert | OGS 2013, 46 |
 | Art. 14 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 46 |
@@ -285,6 +309,7 @@ OGS 2012, 67
 | Art. 14 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 58 |
 | Art. 14 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 72 |
 | Art. 14 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | OGS 2017, 59 |
+| Art. 14 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | OGS 2018, 41 |
 
 [^1]: GDB 641.4
 [^2]: GDB 641.4
