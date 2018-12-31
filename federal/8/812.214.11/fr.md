@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180701-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er juillet 2018)
+du 9 novembre 2001 (Etat le 1er janvier 2019)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -56,8 +56,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 4 mai 2018, en vigueur
-depuis le 1er juil. 2018 (RO 2018 2283).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
+depuis le 1er janv. 2019 (RO 2018 3233).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -75,7 +75,8 @@ Le texte intégral de la présente modification peut être obtenu auprès de la 
 
 Substances thérapeutiques
 
-la Pharmacopoea Europaea de février 20189 et le supplément 9.5 à la Pharmacopoea Europaea de juin 2017;
+la Pharmacopoea Europaea de février 20189, le supplément 9.5 à la Pharmacopoea Europaea de juin 2017 et le supplément 9.6 à la Pharmacopoea
+Europaea de novembre 2017;
 b.
 
 la Pharmacopoea Helvetica, 11e édition10 (Ph. Helv. 11), de mars 2012, le
@@ -115,38 +116,43 @@ Annexe12
 (art. 1a)
 
 Pharmacopées reconnues
-Les ouvrages suivants sont reconnus au titre de pharmacopées ou parties d’entre
-elles spécialement délimitées:
+Sont reconnues au titre de pharmacopées ou de portions de pharmacopées spécialement indiquées:
 
 12
+
 13
 
 14
+
 15
 
 a.
 
-de l’Allemagne: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche
-Ausgabe, publié par le deutsches Bundesministerium für Gesundheit und
-Soziale Sicherheit13;
+pour l’Allemagne: Homöopathisches Arzneibuch 2017 (HAB 2017), publication officielle de l’Institut fédéral allemand des médicaments et des dispositifs médicaux (Bundesinstitut für Arzneimittel und Medizinprodukte)13;
 
 b.
 
-de la France: Pharmacopée Française, 10e édition (Ph.F) d’octobre 2005,
-Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»14;
+pour la France: Pharmacopée Française, 11e édition (Ph.F.) dans sa version
+de juillet 2017, publiée par l’Agence nationale de sécurité du médicament et
+des produits de santé (ansm), section «Préparations homéopathiques»14;
 
 c.
 
-de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
-(B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1215.
+pour le Royaume-Uni: British Homoeopathic Pharmacopoeia 1999
+(B.Hom.P), publiée par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; règle
+de fabrication Br. 1115.
 
-Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
-Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag Stuttgart à l’adresse www.dav-buchhandlung.de ou auprès de Govi-Verlag – Pharmazeutischer
-Verlag GmbH Eschborn à l’adresse www.govi.de
-Cette pharmacopée peut être commandée auprès de Le moniteur des pharmacies et des
-laboratoires à l’adresse www.moniteurpharmacies.com/librairie
-Cette pharmacopée peut être commandée auprès de la British Association of Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham,Rutland LE157JE,
-Grande-Bretagne sous le code ISBN 0-9521708-1-7.
+Introduite par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments (RO 2006 3641). Nouvelle teneur selon l’art. 47 de
+l’O du 7 sept. 2018 sur les médicaments complémentaires et les phytomédicaments, en
+vigueur depuis le 1er janv. 2019 (RO 2018 3675).
+Cette pharmacopée peut être obtenue auprès de Deutscher Apotheker Verlag Stuttgart à
+l’adresse www.dav-buchhandlung.de ou de Govi-Verlag - Pharmazeutischer Verlag
+GmbH Eschborn à l’adresse www.govi.de.
+Cette pharmacopée peut être téléchargée gratuitement sur le site Internet de l’ansm à
+l’adresse http://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-PlanPreambule-index.
+Cette pharmacopée peut être obtenue auprès de la British Association of Homoeopathic
+Manufacturers, The Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE,
+Royaume-Uni, ISBN 0-9521708-1-7.
 
 3
 
