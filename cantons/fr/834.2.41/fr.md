@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5563/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant la liste des établissements médico-sociaux du canton de Fribourg
 
-du 30.01.2018 (version entrée en vigueur le 01.01.2018)
+du 30.01.2018 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -42,13 +42,13 @@ Arrête:
   -  Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg: 87 lits;
   -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 lits;
   -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 lits;
-  -  Résidence Les Epinettes, 1723 Marly: 50 lits;
+  -  Résidence Les Epinettes, 1723 Marly: 51 lits;
   -  Résidence Saint-Martin, 1741 Cottens: 102 lits;
   -  Home du Gibloux, 1726 Farvagny: 71 lits;
-  -  Résidence Le Manoir, 1762 Givisiez: 87 lits;
+  -  Résidence Le Manoir, 1762 Givisiez: 95 lits;
   -  Villa Beausite, 1700 Fribourg: 80 lits.
 - b) Lits EMS long séjour AOS
-  -  Résidence Les Epinettes, 1723 Marly: 2 lits;
+  -  Résidence Les Epinettes, 1723 Marly: 1 lit;
   -  Home du Gibloux, 1726 Farvagny: 3 lits;
   -  Foyer Les Peupliers, 1724 Le Mouret: 17 lits.
 - c) Lits EMS court séjour reconnus
@@ -70,7 +70,8 @@ Arrête:
   -  Pflegeheim Bachmatte, 1716 Oberschrot: 45 lits;
   -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 lits;
   -  Stiftung St. Wolfgang, 3186 Düdingen: 160 lits.
-- b) Lits EMS long séjour AOS: aucun lit.
+- b) Lits EMS long séjour AOS
+  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 2 lits.
 - c) Lits EMS court séjour reconnus
   -  Pflegeheim Maggenberg, 1712 Tafers: 2 lits;
   -  Pflegeheim Aergera, 1735 Giffers: 1 lit;
@@ -113,13 +114,13 @@ Arrête:
   -  Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
   -  Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
-  -  Home du Vully, 1786 Sugiez: 32 lits;
-  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 34 lits;
+  -  Home du Vully, 1786 Sugiez: 36 lits;
+  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 lits;
   -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 lits;
   -  Stiftung Résidence Beaulieu, 3280 Morat: 20 lits.
 - b) Lits EMS long séjour AOS
-  -  Home du Vully, 1786 Sugiez: 4 lits;
-  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 4 lits;
+  -  …
+  -  …
   -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 lits.
 - c) Lits EMS court séjour reconnus
   -  Pflegeheim des Seebezirks, 3280 Morat: 3 lits;
@@ -133,7 +134,8 @@ Arrête:
 
 - a) Lits EMS long séjour reconnus
   -  Réseau Santé Glâne, 1681 Billens: 206 lits.
-- b) Lits EMS long séjour AOS: Aucun lit.
+- b) Lits EMS long séjour AOS
+  -  Réseau Santé Glâne, 1681 Billens: 5 lits.
 - c) Lits EMS court séjour reconnus
   -  Réseau Santé Glâne, 1681 Billens: 5 lits.
 - d) Places en foyer de jour: Aucune place.
@@ -196,9 +198,31 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 30.01.2018 | Acte | acte de base | 01.01.2018 | 2018_007 |
+| 12.02.2019 | Art. 1 al. 1, a), 7. | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 1 al. 1, a), 10. | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 1 al. 1, b), 1. | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 2 al. 1, b) | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 2 al. 1, b), 1. | introduit | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 al. 1, a), 4. | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 al. 1, a), 5. | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 al. 1, b), 1. | abrogé | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 al. 1, b), 2. | abrogé | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 5 al. 1, b) | modifié | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 5 al. 1, b), 1. | introduit | 01.01.2019 | 2019_011 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 30.01.2018 | 01.01.2018 | 2018_007 |
+| Art. 1 al. 1, a), 7. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 al. 1, a), 10. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 al. 1, b), 1. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 2 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 2 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, a), 4. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, a), 5. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, b), 1. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 al. 1, b), 2. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 5 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 5 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |

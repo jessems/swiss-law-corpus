@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5563/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/5945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Liste der Pflegeheime des Kantons Freiburg
 
-vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2018)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -42,13 +42,13 @@ beschliesst:
   -  Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg: 87 Betten;
   -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 Betten;
   -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 Betten;
-  -  Résidence Les Epinettes, 1723 Marly: 50 Betten;
+  -  Résidence Les Epinettes, 1723 Marly: 51 Betten;
   -  Résidence Saint-Martin, 1741 Cottens: 102 Betten;
   -  Home du Gibloux, 1726 Farvagny: 71 Betten;
-  -  Résidence Le Manoir, 1762 Givisiez: 87 Betten;
+  -  Résidence Le Manoir, 1762 Givisiez: 95 Betten;
   -  Villa Beausite, 1700 Freiburg: 80 Betten.
 - b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Résidence Les Epinettes, 1723 Marly: 2 Betten;
+  -  Résidence Les Epinettes, 1723 Marly: 1 Bett;
   -  Home du Gibloux, 1726 Farvagny: 3 Betten;
   -  Foyer Les Peupliers, 1724 Le Mouret: 17 Betten;
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
@@ -70,7 +70,8 @@ beschliesst:
   -  Pflegeheim Bachmatte, 1716 Oberschrot: 45 Betten;
   -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 Betten;
   -  Stiftung St. Wolfgang, 3186 Düdingen: 160 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+  -  Alters- und Pflegeheim St. Martin, 1712 Tafers: 2 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
   -  Pflegeheim Maggenberg, 1712 Tafers: 2 Betten;
   -  Pflegeheim Aergera, 1735 Giffers: 1 Bett;
@@ -113,13 +114,13 @@ beschliesst:
   -  Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
   -  Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
-  -  Home du Vully, 1786 Sugiez: 32 Betten;
-  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 34 Betten;
+  -  Home du Vully, 1786 Sugiez: 36 Betten;
+  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 Betten;
   -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 Betten;
   -  Stiftung Résidence Beaulieu, 3280 Murten: 20 Betten.
 - b) OKP-Pflegeheimbetten für Langzeitaufenthalte
-  -  Home du Vully, 1786 Sugiez: 4 Betten;
-  -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 4 Betten;
+  -  …
+  -  …
   -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
   -  Pflegeheim des Seebezirks, 3280 Murten: 3 Betten;
@@ -133,7 +134,8 @@ beschliesst:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
   -  Réseau Santé Glâne, 1681 Billens: 206 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+  -  Réseau Santé Glâne, 1681 Billens: 5 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
   -  Réseau Santé Glâne, 1681 Billens: 5 Betten.
 - d) Betreuungsplätze im Tagesheim: Kein Platz.
@@ -196,9 +198,31 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 30.01.2018 | Erlass | Grunderlass | 01.01.2018 | 2018_007 |
+| 12.02.2019 | Art. 1 Abs. 1, a), 7. | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 1 Abs. 1, a), 10. | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 1 Abs. 1, b), 1. | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 2 Abs. 1, b) | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 2 Abs. 1, b), 1. | eingefügt | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 Abs. 1, a), 4. | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 Abs. 1, a), 5. | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 Abs. 1, b), 1. | aufgehoben | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 4 Abs. 1, b), 2. | aufgehoben | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 5 Abs. 1, b) | geändert | 01.01.2019 | 2019_011 |
+| 12.02.2019 | Art. 5 Abs. 1, b), 1. | eingefügt | 01.01.2019 | 2019_011 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.01.2018 | 01.01.2018 | 2018_007 |
+| Art. 1 Abs. 1, a), 7. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 Abs. 1, a), 10. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 Abs. 1, b), 1. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 2 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 2 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 Abs. 1, a), 4. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 Abs. 1, a), 5. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 Abs. 1, b), 1. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 4 Abs. 1, b), 2. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 5 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 5 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
