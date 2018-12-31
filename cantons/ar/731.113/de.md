@@ -3,305 +3,132 @@ jurisdiction: "AR"
 number: "731.113"
 title: "Verordnung über das Parkieren auf Staatsarealen"
 lang: "de"
-version: "2016-09-30"
-source: "https://www.lexfind.ch/tolv/7253/de"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.113/versions/1232/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2009"
-format: "pdf"
+format: "lexwork"
 ---
 
 731.113
 
-Verordnung
-über das Parkieren auf Staatsarealen
-vom 7. Januar 1997 (Stand 30. September 2016)
+Verordnung<br>über das Parkieren auf Staatsarealen
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh. vom
-30. April 19951),
+vom 14.08.2018 (Stand 01.01.2019)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 16 Abs. 4 des Strassengesetzes vom 26. Oktober 2009[^1]
+
 verordnet:
-Art. 1
 
-Gegenstand und Geltungsbereich
+# (I.)
 
-1
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt die Zuteilung, die Bewirtschaftung und die Verwaltung von Parkplätzen für Motorfahrzeuge für das Personal der kantonalen
-Verwaltung, der öffentlichen kantonalen Anstalten und Körperschaften sowie
-für Dritte.
-2
+<sup>1</sup> Diese Verordnung gilt für die Benützung und Bewirtschaftung von kantonseigenen und vom Kanton gemieteten Parkplätzen.
 
-Sie ist massgebend für alle kantonseigenen und vom Kanton gemieteten
-Park- und Einstellplätze (nachfolgend: Parkplätze).
-Art. 2
+<sup>2</sup> Die Bewirtschaftung umfasst alle Aufgaben, welche für die Beschaffung, Zuteilung und Verwaltung von Parkplätzen erforderlich sind.
 
-Parkplätze und Bewirtschaftung
+<sup>3</sup> Die Verordnung ist nicht anwendbar:
 
-1
+- a) auf Parkplätze selbständiger Anstalten;
+- b) auf Parkplätze, die Bestandteil von Kantonsstrassen sind oder mit ihnen im Zusammenhang stehen;
+- c) soweit die Parkplatzbenützung zwischen dem Kanton und der Benutzerin oder dem Benutzer in einem Mietvertrag geregelt ist.
 
-Über die Schaffung von Parkplätzen und die Einführung der Bewirtschaftung für die einzelnen Parkierungsanlagen entscheidet der Regierungsrat.
-Art. 3
+###### Art. 2 Zuständigkeit
 
-Grundsatz
+<sup>1</sup> Das Amt für Immobilien ist zuständig für die Parkplatzbewirtschaftung. Es kann bestimmte Aufgaben mit einer Vereinbarung an andere Organisationseinheiten des Kantons übertragen.
 
-1
+###### Art. 3 Grundsätze
 
-Das Parkieren von Motorfahrzeugen bedarf einer Bewilligung und ist gebührenpflichtig.
-Art. 4
+<sup>1</sup> Das Parkieren von Motorfahrzeugen bedarf einer Bewilligung durch das Amt für Immobilien und ist gebührenpflichtig.
 
-Bewilligung
+<sup>2</sup> Es besteht kein Anspruch auf eine Parkbewilligung. Sie kann nach Massgabe von Zuteilungskriterien erteilt werden, wenn freie Kapazitäten auf Parkplätzen zur Verfügung stehen.
 
-1
+<sup>3</sup> Parkplätze des Kantons können zu bestimmten Zeiten der Öffentlichkeit zur Verfügung gestellt werden.
 
-Die Bewilligung erlaubt das Parkieren auf den bezeichneten Parkplätzen.
-Sie gewährt keinen Anspruch auf einen Parkplatz.
+###### Art. 4 Parkbewilligung
 
-1)
+<sup>1</sup> Die Parkbewilligung wird mit der Abgabe eines Parkausweises für einen bestimmten Parkplatz erteilt. Das Amt für Immobilien bestimmt die Form der Parkausweise.
 
-KV (bGS 111.1)
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. / Abl. 628
+<sup>2</sup> Die Bewilligung begründet keinen Anspruch auf ein freies Parkfeld auf dem zugeteilten Parkplatz; vorbehalten sind reservierte Parkfelder.
 
-1
+<sup>3</sup> Die Bewilligung kann bei einer Änderung der Bewirtschaftung des zugeteilten Parkplatzes durch das Amt für Immobilien mit einer Anzeigefrist von einem Monat jederzeit geändert oder bei Missbrauch sofort widerrufen werden.
 
-731.113
+<sup>4</sup> Parkausweise sind spätestens bei Beendigung des Anstellungsverhältnisses dem Amt für Immobilien zurückzugeben.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 5 Kriterien für die Zuteilung
 
-2
+<sup>1</sup> Für die Zuteilung einer Parkbewilligung sind insbesondere die nachstehenden Kriterien in entsprechender Reihenfolge massgebend:
 
-In begründeten Fällen kann ein bestimmter Parkplatz fest zugeteilt werden.
-Diese Parkplätze sind zu kennzeichnen.
-3
+- a) zur Erfüllung dienstlicher Aufgaben wird mindestens an drei Arbeitstagen pro Woche ein Dienstfahrzeug oder das private Fahrzeug am Arbeitsplatz benötigt;
+- b) die Benützung der öffentlichen Verkehrsmittel ist aufgrund von ausserordentlichen Arbeitszeiten nicht möglich oder zumutbar;
+- c) die Benützung der öffentlichen Verkehrsmittel ist aufgrund von Familienpflichten oder anderer Gründe nicht möglich oder zumutbar;
+- d) das private Fahrzeug wird gelegentlich dienstlich eingesetzt.
 
-Die Bewilligung ist persönlich und wird nur auf Zusehen hin erteilt. Sie wird
-entzogen, wenn die in Art. 5 genannten Voraussetzungen nicht mehr erfüllt
-sind oder sich eine andere Verteilung aufdrängt.
-4
+<sup>2</sup> Benutzerinnen oder Benutzern mit einer Behinderung wird im Bedarfsfall eine Parkbewilligung erteilt.
 
-Die Bewilligung darf nicht übertragen werden, ausser für einen begrenzten
-Zeitraum.
-Art. 5
+###### Art. 6 Reservierte Parkfelder und Benützungseinschränkungen
 
-Zuteilungskriterien
+<sup>1</sup> Parkfelder können für einzelne Benutzerinnen oder Benutzer sowie für Organisationseinheiten reserviert und entsprechend gekennzeichnet werden.
 
-1
+<sup>2</sup> Die Benützung eines Parkfeldes oder Parkplatzes kann aus besonderen Gründen temporär eingeschränkt oder verwehrt werden.
 
-Vorweg wird die nötige Anzahl Parkplätze für Dienstfahrzeuge und körperbehinderte Mitarbeiterinnen und Mitarbeiter, die auf die Benützung eines
-Motorfahrzeuges angewiesen sind, freigestellt. Diese Parkplätze sind zu
-kennzeichnen. Für die übrigen Parkplätze ist für die Erteilung einer Bewilligung folgende Reihenfolge massgebend:
-a)
-b)
+<sup>3</sup> Bei einer zeitlich begrenzten Überbelegung oder bei einer Benützungseinschränkung eines Parkplatzes entsteht kein Ersatzanspruch.
 
-c)
-d)
-e)
-f)
-2
+###### Art. 7 Parkausweis
 
-Inhaberinnen und Inhaber von Dienstwohnungen;
-Mitarbeiterinnen und Mitarbeiter mit unregelmässigem Dienst, denen
-vor Arbeitsbeginn oder nach Arbeitsschluss kein öffentliches Verkehrsmittel zur Verfügung steht;
-Mitarbeiterinnen und Mitarbeiter, die zur Erfüllung ihrer Aufgaben regelmässig das private Fahrzeug benötigen;
-Mitarbeiterinnen und Mitarbeiter, die zur Erfüllung ihrer Aufgaben gelegentlich das private Fahrzeug benötigen;
-Mitarbeiterinnen und Mitarbeiter, die das private Fahrzeug für den
-Arbeitsweg benötigen;
-Drittpersonen.
+<sup>1</sup> Der Parkausweis berechtigt zur Benützung des entsprechenden Parkplatzes. Der Parkausweis kann mit zeitlichen Beschränkungen versehen werden.
 
-Niemand hat Anspruch auf eine Bewilligung.
+<sup>2</sup> Der Verlust des Parkausweises ist dem Amt für Immobilien zu melden. Der Ersatz des Ausweises ist kostenpflichtig.
 
-Art. 6
+###### Art. 8 Parkgebühren
 
-Zuteilung der Bewilligung
+<sup>1</sup> Zur Finanzierung der Parkplatzbewirtschaftung werden Parkgebühren erhoben. Das Amt für Immobilien legt kostendeckende Parkgebühren fest.
 
-1
+<sup>2</sup> Die Parkgebühren betragen pauschal für:
 
-Die Zuteilung erfolgt auf Antrag der Departemente durch das Departement
-Finanzen. *
-2
+- a) ungedeckte Parkfelder pro Monat
+- b) gedeckte Parkfelder pro Monat
 
-Es dürfen mehr Bewilligungen erteilt werden, als Parkplätze vorhanden
-sind.
-3
+<sup>3</sup> Für ein reserviertes Parkfeld wird ein pauschaler Preiszuschlag von Fr. 40.– pro Monat erhoben.
 
-Das Departement Finanzen ist dafür besorgt, dass die Parkplätze angemessen auf die einzelnen Departemente verteilt werden. *
+<sup>4</sup> Das Amt für Immobilien bestimmt die übrigen Parkgebühren im Rahmen von Fr. –.40 bis Fr. 2.– pro Stunde.
 
-2
+<sup>5</sup> Auf die Erhebung von Parkgebühren kann in besonderen Fällen, namentlich für Gäste, Reinigungspersonal, Zivil- und Militärdienstleistende verzichtet werden.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 9 Gebührenerhebung
 
-Art. 7
+<sup>1</sup> Die variablen Parkgebühren werden mittels technischer Einrichtungen vor Ort erhoben.
 
-731.113
+<sup>2</sup> Die pauschalen Parkgebühren werden den Benutzerinnen oder den Benutzern monatlich von der Besoldung abgezogen.
 
-Parkausweis
+<sup>3</sup> Die pauschalen Parkgebühren aufgrund eines Mietvertrages werden durch das Amt für Immobilien in Rechnung gestellt.
 
-1
+###### Art. 10 Öffentliche Benützung der Parkplätze
 
-Mit der Parkierungsbewilligung wird eine Benützungs- oder Saldokarte
-oder ein Parkausweis abgegeben.
-2
+<sup>1</sup> Das Amt für Immobilien legt fest, wann Parkplätze des Kantons der Öffentlichkeit zur Verfügung stehen.
 
-Parkausweise sind von aussen gut sichtbar hinter der Frontscheibe anzubringen.
-Art. 8
+<sup>2</sup> Für das Parkieren wird in der Regel eine ortsübliche Gebühr erhoben.
 
-Parkgebühren
+###### Art. 11 Kontrolle der Parkplatzbenützung
 
-1
+<sup>1</sup> Das Amt für Immobilien kann Vereinbarungen mit Dritten zur Kontrolle der Parkplatzbenützung abschliessen.
 
-Die Parkierungsgebühren werden für die Kosten der Überwachung des ruhenden Verkehrs sowie für die Errichtung, den Betrieb und den Unterhalt
-von Parkierungsanlagen verwendet.
-2
+<sup>2</sup> In der Vereinbarung sind im Rahmen der gesetzlichen Vorschriften die Modalitäten und Zuständigkeiten bezüglich der Sanktionen bei Missachtung der Vorschriften über die Parkplatzbenützung zu regeln.
 
-Die Gebühr für Parkplätze beträgt
+Lf. Nr. / Abl. 1363 / 2018, S. 1205
 
-a)
-b)
+# Änderungstabelle - Nach Beschluss
 
-monatlich für einen ungedeckten Parkplatz Fr. 20.– und für einen gedeckten Parkplatz Fr. 30.– oder
-pro Halbtag Fr. 1.–, bzw. Fr. –.20 pro Stunde.
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 14.08.2018 | 01.01.2019 | Erlass | Erstfassung | 1363 / 2018, S. 1205 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-Für fest zugeteilte Parkplätze wird ein Zuschlag von Fr. 20.– pro Monat erhoben.
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 14.08.2018 | 01.01.2019 | Erstfassung | 1363 / 2018, S. 1205 |
 
-Für Parkplätze ohne zeitliche Einschränkung wird ein Zuschlag von
-Fr. 20.– pro Monat erhoben. Zusätzlich sind auch allfällige Nebenkosten zu
-bezahlen.
-Art. 9
-1
-
-Gebührenerhebung
-
-Die Monatsgebühr wird von der Besoldung abgezogen.
-
-2
-
-Die übrigen Gebühren werden in der Regel mittels Parkuhren, Entwertungs- oder Ticketautomaten eingezogen.
-Art. 10
-
-Parkieren durch Dritte
-
-1
-
-Das Departement Finanzen legt fest, wann Parkierungsanlagen von Drittpersonen benützt werden dürfen oder der Öffentlichkeit zur Verfügung stehen. *
-2
-
-Für das Parkieren wird eine ortsübliche Gebühr erhoben.
-
-Art. 11
-1
-
-Kontrolle
-
-Die Kontrolle erfolgt nach Absprache mit der Gemeinde.
-3
-
-731.113
-Art. 12
-
-Ausserrhodische Gesetzessammlung
-
-Zuwiderhandlungen
-
-1
-
-Bei Zuwiderhandlungen trifft das Departement Finanzen die notwendigen
-Massnahmen. Es kann namentlich die Bewilligung entziehen. *
-Art. 13
-
-Haftung
-
-1
-
-Für Schäden an parkierenden Fahrzeugen wird keine Haftung übernommen.
-Art. 14
-
-Übergangsbestimmungen
-
-1
-
-Für die Einführung der Gebührenerhebung wird eine Übergangsfrist von
-sechs Monaten ab Inkrafttreten dieser Verordnung gewährt.
-Art. 15
-1
-
-4
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1997 in Kraft.
-
-Ausserrhodische Gesetzessammlung
-
-731.113
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-27.09.2016
-27.09.2016
-27.09.2016
-27.09.2016
-
-Inkrafttreten
-30.09.2016
-30.09.2016
-30.09.2016
-30.09.2016
-
-Element
-Art. 6 Abs. 1
-Art. 6 Abs. 3
-Art. 10 Abs. 1
-Art. 12 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-
-5
-
-731.113
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 6 Abs. 1
-Art. 6 Abs. 3
-Art. 10 Abs. 1
-Art. 12 Abs. 1
-
-6
-
-Beschluss
-27.09.2016
-27.09.2016
-27.09.2016
-27.09.2016
-
-Inkrafttreten
-30.09.2016
-30.09.2016
-30.09.2016
-30.09.2016
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
+[^1]: StrG (bGS 731.11)
