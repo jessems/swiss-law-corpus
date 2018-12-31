@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/4094/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/4102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
@@ -16,9 +16,10 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zur
 Personalverordnung *
 (StKB PeV)
-vom 13. April 1999 (Stand 1. Januar 2018)
+vom 13. April 1999 (Stand 1. Januar 2019)
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November 1998, *
+gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November
+1998, *
 beschliesst:
 
 I. Anstellung und Auflösung des Arbeitsverhältnisses
@@ -62,10 +63,8 @@ Aushilfskräfte werden zur Überbrückung ausgewiesener Engpässe eingesetzt. Di
 Die Aushilfskräfte werden unter vorgängiger Information der Standeskommission durch den Departementsvorsteher angestellt.
 2
 
-Im Falle von Personalausfällen kann der Departementsvorsteher unter
-vorgängiger Information der Standeskommission statt der Anstellung einer
-Aushilfe bestehende Pensen entsprechend erhöhen. Die Erhöhung fällt, gegebenenfalls unter Beachtung einer angemessenen Übergangsfrist, mit
-dem Wegfall des Personalausfalls dahin.
+Im Falle von Personalausfällen kann der Departementsvorsteher unter vorgängiger Information der Standeskommission statt der Anstellung einer Aushilfe bestehende Pensen entsprechend erhöhen. Die Erhöhung fällt, gegebenenfalls unter Beachtung einer angemessenen Übergangsfrist, mit dem
+Wegfall des Personalausfalls dahin.
 3
 
 Für die Verpflichtung von Leihpersonal finden Abs. 1 und 2 sinngemäss
@@ -88,13 +87,13 @@ Praktikanten werden durch den Departementsvorsteher angestellt.
 
 Die Anstellung ist zu befristen, in der Regel auf ein Semester.
 
-Für juristische Praktikanten mit einem Masterabschluss gelten bei Facheinsätzen auf dem Gericht, bei der Staatsanwaltschaft oder in der Verwaltung die Lohnbestimmungen für den Kanton St.Gallen. Der Anteil für das
-13. Monatsgehalt ist in den festgelegten monatlichen Ansätzen enthalten.
+Für juristische Praktikanten mit einem Masterabschluss gelten bei Facheinsätzen auf dem Gericht, bei der Staatsanwaltschaft oder in der Verwaltung
+die Lohnbestimmungen für den Kanton St.Gallen. Der Anteil für das 13. Monatsgehalt ist in den festgelegten monatlichen Ansätzen enthalten.
 4
 
 Art. 5 *
 
-Teilzeit-angestellte
+Teilzeitangestellte
 
 Teilzeitangestellte sind den Vollzeitangestellten grundsätzlich gleichgestellt.
 1
@@ -136,12 +135,13 @@ und des Auswahlprozesses verantwortlich.
 1
 
 Das Personalamt kann bei bestimmten Funktionen von den Bewerbenden
-einen aktuellen Auszug aus dem Strafregister oder dem Betreibungsregister verlangen. *
+einen aktuellen Auszug aus dem Strafregister oder dem Betreibungsregister
+verlangen. *
 2
 
 Art. 8 *
 
-Bewerbungs-gespräche
+Bewerbungsgespräche
 
 Die Bewerbungsgespräche werden im Regelfall unter Beizug des Personalamtes durchgeführt.
 1
@@ -171,7 +171,10 @@ Art. 11 *
 
 Meldepflicht
 
-Die Mitarbeitenden sind verpflichtet, dem Personalamt diejenigen Angaben mitzuteilen, welche für die Aktualisierung ihrer Personaldaten notwendig sind. Dies umfasst insbesondere Angaben und Änderungen der Wohnadresse, des Zivilstandes, von Geburten, des Anspruchs auf Kinderzulagen, von Todesfällen der engsten Familie sowie von Weiterbildungsabschlüssen.
+Die Mitarbeitenden sind verpflichtet, dem Personalamt diejenigen Angaben
+mitzuteilen, welche für die Aktualisierung ihrer Personaldaten notwendig
+sind. Dies umfasst insbesondere Angaben und Änderungen der Wohnadresse, des Zivilstandes, von Geburten, des Anspruchs auf Kinderzulagen, von
+Todesfällen der engsten Familie sowie von Weiterbildungsabschlüssen.
 1
 
 Art. 11a * Aufbewahrung
@@ -207,34 +210,33 @@ Besondere Kündigungsfristen
 Für den Ratschreiber und die Departementssekretäre beträgt die Kündigungsfrist mindestens vier Monate.
 1
 
-4
-
-Kanton Appenzell Innerrhoden
 Art. 14 *
 1
 
-172.311
+4
 
 Kündigungsschreiben
 
 Die Mitarbeitenden richten ihr Kündigungsschreiben an das Personalamt.
+
+Kanton Appenzell Innerrhoden
+
+172.311
 
 I.H. Annahme von Geld, geldwerten Leistungen und Geschenken
 Art. 15 *
 
 Generelles Geschenkannahmeverbot
 
-Die Mitarbeitenden dürfen weder für sich noch für andere Geschenke
-oder sonstige Vorteile fordern oder annehmen, wenn dies im Rahmen des
-Anstellungsverhältnisses geschieht.
+Die Mitarbeitenden dürfen weder für sich noch für andere Geschenke oder
+sonstige Vorteile fordern oder annehmen, wenn dies im Rahmen des Anstellungsverhältnisses geschieht.
 1
 
-Wenn Mitarbeitende Höflichkeitsgeschenke nicht ablehnen können, so
-melden sie dies dem Departementsvorsteher. Dieser entscheidet über die
-Verwendung der Geschenke.
+Wenn Mitarbeitende Höflichkeitsgeschenke nicht ablehnen können, so melden sie dies dem Departementsvorsteher. Dieser entscheidet über die Verwendung der Geschenke.
 2
 
-Die Departementsvorsteher können für bestimmte Ämter oder Dienststellen die Annahme von Höflichkeitsgeschenken abweichend regeln.
+Die Departementsvorsteher können für bestimmte Ämter oder Dienststellen
+die Annahme von Höflichkeitsgeschenken abweichend regeln.
 3
 
 Art. 16 *
@@ -264,17 +266,19 @@ Für jede Stelle besteht eine Stellenbeschreibung.
 Diese beinhaltet eine Umschreibung der mit der Stelle zusammenhängenden Aufgaben, der Verantwortung, der Zuständigkeiten und der Kompetenzen. *
 2
 
-5
-
-172.311
 Art. 19 *
 
-Kanton Appenzell Innerrhoden
 Aktualisierung
 
 Die Stellenbeschreibungen werden jährlich überprüft und gegebenenfalls
 aktualisiert.
 1
+
+5
+
+172.311
+
+Kanton Appenzell Innerrhoden
 
 Der Vorgesetzte erarbeitet die Aktualisierung unter Einbezug des Stelleninhabers. Das Personalamt berät und unterstützt die Vorgesetzten.
 2
@@ -320,14 +324,14 @@ Die Standeskommission legt für jede Funktionsstufe den minimalen und
 den maximalen Lohn fest.
 1
 
+Der Gesamtlohnrahmen ist zweigeteilt, einerseits in den Funktionslohnrahmen und andererseits in den Leistungslohnrahmen.
+2
+
 6
 
 Kanton Appenzell Innerrhoden
 
 172.311
-
-Der Gesamtlohnrahmen ist zweigeteilt, einerseits in den Funktionslohnrahmen und andererseits in den Leistungslohnrahmen.
-2
 
 Der Leistungslohnrahmen ergänzt den Funktionslohnrahmen und wird
 durch den höchstmöglichen Lohn begrenzt.
@@ -351,13 +355,14 @@ Der Leistungslohnrahmen beinhaltet die Entlöhnung für überdurchschnittliche L
 IV.B. Lohnfestsetzung
 Art. 25
 
-Lohnverein-barung bei der Anstellung
+Lohnvereinbarung bei der Anstellung
 
 Bei der Anstellung wird der Lohn aufgrund der Funktionsstufe, der Ausbildung, der Erfahrung und des Arbeitsmarktes vereinbart.
 1
 
 Der Lohn wird vom Vorsteher des Finanzdepartementes zusammen mit
-dem zuständigen Departementsvorsteher festgelegt und mit der Bewerberin bzw. dem Bewerber vereinbart.
+dem zuständigen Departementsvorsteher festgelegt und mit der Bewerberin
+bzw. dem Bewerber vereinbart.
 2
 
 Die Standeskommission als Anstellungsbehörde genehmigt den Lohn, sofern nicht eine andere Instanz für die Anstellung als zuständig erklärt wird.
@@ -384,15 +389,16 @@ b)
 
 der Erfahrung und deren Umsetzung
 der Aus- und Weiterbildung.
+
+Die Anpassung erfolgt aufgrund der Mitarbeiterbeurteilung, welche auch
+über die Erfahrung und die Aus- und Weiterbildung Auskunft gibt.
+2
+
 7
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
-Die Anpassung erfolgt aufgrund der Mitarbeiterbeurteilung, welche auch
-über die Erfahrung und die Aus- und Weiterbildung Auskunft gibt.
-2
 
 Bei einer Änderung der Funktionsstufe wird der Lohn neu vereinbart wie
 bei einer Neuanstellung.
@@ -402,7 +408,8 @@ Art. 28
 
 Lohnanpassungen beim Leistungslohn
 
-Das erstmalige Gewähren sowie Lohnanpassungen im Leistungslohn erfolgen aufgrund überdurchschnittlicher Leistungen. Die Mitarbeiterbeurteilung bildet die Grundlage dazu.
+Das erstmalige Gewähren sowie Lohnanpassungen im Leistungslohn erfolgen aufgrund überdurchschnittlicher Leistungen. Die Mitarbeiterbeurteilung
+bildet die Grundlage dazu.
 1
 
 Die Standeskommission kann in begründeten Ausnahmefällen vom Leistungslohnrahmen abweichen.
@@ -413,8 +420,7 @@ Art. 29
 Ausserordentliche Lohnanpassungen
 
 Ausserordentliche Lohnanpassungen liegen vor, wenn sich der Gesamtlohn (Funktionslohn plus Leistungslohn) um mehr als einen jährlich von der
-Standeskommission festzulegenden Prozentsatz des bisherigen Lohnes
-verändert.
+Standeskommission festzulegenden Prozentsatz des bisherigen Lohnes verändert.
 1
 
 Beim bestehenden Arbeitsverhältnis sind ausserordentliche Lohnanpassungen möglich aufgrund
@@ -445,8 +451,8 @@ Art. 31
 
 Zuständigkeit und Verfahren bei Lohnanpassungen
 
-Über Lohnanpassungen und das anzuwendende Verfahren entscheidet
-die Standeskommission.
+Über Lohnanpassungen und das anzuwendende Verfahren entscheidet die
+Standeskommission.
 1
 
 8
@@ -460,9 +466,8 @@ Art. 32 *
 
 Zeitpunkt
 
-Die monatliche Lohnzahlung erfolgt unter Abzug der gesetzlich vorgeschriebenen sowie der reglementarischen Beiträge für die Vorsorge vor
-dem Ende des laufenden Monats, in der Regel am 25. auf ein Bank- oder
-Postkonto der Mitarbeiterin oder des Mitarbeiters.
+Die monatliche Lohnzahlung erfolgt unter Abzug der gesetzlich vorgeschriebenen sowie der reglementarischen Beiträge für die Vorsorge vor dem
+Ende des laufenden Monats, in der Regel am 25. auf ein Bank- oder Postkonto der Mitarbeiterin oder des Mitarbeiters.
 1
 
 2
@@ -478,11 +483,11 @@ wird der 13. Monatslohn pro rata temporis ausgerichtet.
 1
 
 Während der Lohnfortzahlung infolge Krankheit, Unfall, Schwangerschaft
-oder Militärdienst erfolgt keine pro-rata-Kürzung des 13. Monatslohnes.
+oder Militärdienst erfolgt keine Pro-rata-Kürzung des 13. Monatslohnes.
 2
 
 Bei einem Austritt während der Probezeit entfällt der Anspruch auf eine
-pro-rata-Zahlung des 13. Monatslohnes.
+Pro-rata-Zahlung des 13. Monatslohnes.
 3
 
 Art. 33a * Stundenlohn
@@ -513,8 +518,8 @@ durch die Standeskommission zu genehmigenden Reglement fest.
 Kanton Appenzell Innerrhoden
 
 Art. 33c * Rückzahlung des Dienstlohnes
-Wird das Anstellungsverhältnis auf Veranlassung des Mitarbeitenden während eines Militär-, Rotkreuz-, Zivil- oder Zivilschutzdienstes oder bis 12
-Monate danach aufgelöst, ist dem Kanton ein Teil des während der Dienstzeit erhaltenen Lohnes zurückzuzahlen.
+Wird das Anstellungsverhältnis auf Veranlassung des Mitarbeitenden während eines Militär-, Rotkreuz-, Zivil- oder Zivilschutzdienstes oder bis 12 Monate danach aufgelöst, ist dem Kanton ein Teil des während der Dienstzeit
+erhaltenen Lohnes zurückzuzahlen.
 1
 
 Die Mitarbeitenden zahlen die Differenz zwischen dem erhaltenen Bruttolohn und den EO-Leistungen zurück, Mitarbeitende mit Unterstützungspflichten die Hälfte dieser Differenz.
@@ -526,9 +531,9 @@ Der Kanton richtet Mitarbeitenden nach Erreichen von 10, 20, 30 und 40
 Anstellungsjahren eine Treueprämie von je einem Monatsgehalt aus.
 1
 
-Für die Bemessung des Monatsgehalts wird auf den durchschnittlichen
-Beschäftigungsgrad während der letzten fünf anrechenbaren Anstellungsjahre vor Ausrichtung der Treueprämie abgestellt. Massgeblich ist das
-Lohnniveau zum Zeitpunkt der Ausrichtung der Treueprämie.
+Für die Bemessung des Monatsgehalts wird auf den durchschnittlichen Beschäftigungsgrad während der letzten fünf anrechenbaren Anstellungsjahre
+vor Ausrichtung der Treueprämie abgestellt. Massgeblich ist das Lohnniveau
+zum Zeitpunkt der Ausrichtung der Treueprämie.
 2
 
 3
@@ -544,7 +549,8 @@ kantonalen Verwaltung berücksichtigt.
 Bei einem Austritt und Wiedereintritt beim Kanton wird die beim
 Kanton geleistete Anstellungszeit vor dem Austritt angerechnet.
 Bei einem Wechsel direkt aus einer Anstellung bei einer Schulgemeinde oder einem Bezirk des Kantons Appenzell I.Rh. werden die
-dort geleisteten Jahre angerechnet. Über die Anrechnung von Anstellungsjahren bei weiteren Arbeitgebern, mit denen der Kanton besonders eng zusammenarbeitet, entscheidet der Departementsvorsteher in Rücksprache mit dem Personalamt.
+dort geleisteten Jahre angerechnet. Über die Anrechnung von Anstellungsjahren bei weiteren Arbeitgebern, mit denen der Kanton besonders eng zusammenarbeitet, entscheidet der Departementsvorsteher
+in Rücksprache mit dem Personalamt.
 
 Art. 33e * Bezug
 Die Treueprämie kann mit Einwilligung des Departementsvorstehers
@@ -558,8 +564,8 @@ Kanton Appenzell Innerrhoden
 
 172.311
 
-Die Auszahlung erfolgt zusammen mit dem Lohn für den Monat, in dem
-die geforderte Dienstzeit vollendet wird.
+Die Auszahlung erfolgt zusammen mit dem Lohn für den Monat, in dem die
+geforderte Dienstzeit vollendet wird.
 2
 
 Mit Bewilligung des Departementsvorstehers dürfen Ferientage aus der
@@ -593,7 +599,8 @@ Art. 36 *
 
 Durchführung der Gespräche
 
-Die Mitarbeitergespräche werden mindestens einmal jährlich durchgeführt. Sie müssen spätestens Ende Dezember abgeschlossen sein. *
+Die Mitarbeitergespräche werden mindestens einmal jährlich durchgeführt.
+Sie müssen spätestens Ende Dezember abgeschlossen sein. *
 1
 
 Art. 37 *
@@ -604,8 +611,7 @@ Im Rahmen des Mitarbeitergesprächs wird eine Mitarbeiterbeurteilung
 durchgeführt.
 1
 
-Die Mitarbeiterbeurteilung basiert auf der Beurteilung durch den Vorgesetzten und der Selbstbeurteilung der Mitarbeitenden. Sie dient der
-Einschätzung der Leistungen und bildet die Grundlage für die Zielsetzung.
+Die Mitarbeiterbeurteilung basiert auf der Beurteilung durch den Vorgesetzten und der Selbstbeurteilung der Mitarbeitenden. Sie dient der Einschätzung der Leistungen und bildet die Grundlage für die Zielsetzung.
 2
 
 Der Departementsvorsteher entscheidet endgültig über strittige Mitarbeiterbeurteilungen.
@@ -619,8 +625,8 @@ Art. 38 *
 Kanton Appenzell Innerrhoden
 Schriftlichkeit
 
-Die Mitarbeitergespräche sind schriftlich festzuhalten, in der Regel auf
-dem von der Standeskommission genehmigten Formular.
+Die Mitarbeitergespräche sind schriftlich festzuhalten, in der Regel auf dem
+von der Standeskommission genehmigten Formular.
 1
 
 Der Vorgesetzte füllt das Formular aus und bespricht gemeinsam mit den
@@ -631,8 +637,9 @@ Die schriftlichen Beurteilungen werden von beiden unterzeichnet und im
 Personaldossier abgelegt. Die Mitarbeitenden erhalten eine Kopie ihrer Beurteilung.
 3
 
-Die Aufbewahrungsfrist beträgt fünf Jahre nach Austritt des Mitarbeitenden. Der Departementsvorsteher kann eine längere Frist festlegen und
-meldet diese dem Personalamt.
+Die Aufbewahrungsfrist beträgt fünf Jahre nach Austritt des Mitarbeitenden.
+Der Departementsvorsteher kann eine längere Frist festlegen und meldet
+diese dem Personalamt.
 4
 
 Art. 38a * Ausserordentliche Mitarbeitergespräche
@@ -640,8 +647,8 @@ Sind die Leistungen oder das Verhalten ungenügend, sind zusätzliche Gespräche
 1
 
 Art. 38b * Probezeit- und Austrittsgespräch
-Spätestens 14 Tage vor Ablauf der Probezeit ist ein Mitarbeitergespräch
-zu führen. Das Ergebnis des Gesprächs ist schriftlich festzuhalten.
+Spätestens 14 Tage vor Ablauf der Probezeit ist ein Mitarbeitergespräch zu
+führen. Das Ergebnis des Gesprächs ist schriftlich festzuhalten.
 1
 
 Mit austretenden Mitarbeitenden ist ein separates Gespräch zu führen, in
@@ -671,16 +678,15 @@ Art. 40 *
 
 Verpflichtung und Anspruch
 
-Der Departementsvorsteher kann Aus- und Weiterbildungen für das Departement, für die Amtsstellen oder für einzelne Mitarbeitende obligatorisch
-erklären.
+Der Departementsvorsteher kann Aus- und Weiterbildungen für das Departement, für die Amtsstellen oder für einzelne Mitarbeitende obligatorisch erklären.
 1
 
 Die Mitarbeitenden haben keinen Anspruch, während der Arbeitszeit oder
 auf Kosten des Kantons eine von ihnen gewünschte Aus- oder Weiterbildung zu besuchen.
 2
 
-Aus dem Besuch einer Aus- oder Weiterbildung entsteht kein Anspruch
-auf Änderung der Funktion oder auf eine Lohnerhöhung.
+Aus dem Besuch einer Aus- oder Weiterbildung entsteht kein Anspruch auf
+Änderung der Funktion oder auf eine Lohnerhöhung.
 3
 
 Art. 41 *
@@ -708,12 +714,12 @@ Die Aus- oder Weiterbildung wird auf ihre Zweckmässigkeit sowohl für die
 berufliche Entwicklung der Mitarbeitenden als auch für den Kanton geprüft. *
 1
 
-Der Kanton kann sich an den Kurskosten, Prüfungsgebühren sowie zusätzlichen Spesen beteiligen oder diese übernehmen. Er kann zudem
-Arbeitszeit zur Verfügung stellen, welche über den Kursbesuch hinausgeht.
+Der Kanton kann sich an den Kurskosten, Prüfungsgebühren sowie zusätzlichen Spesen beteiligen oder diese übernehmen. Er kann zudem Arbeitszeit
+zur Verfügung stellen, welche über den Kursbesuch hinausgeht.
 2
 
-Beteiligt sich der Kanton unter Berücksichtigung der zur Verfügung gestellten Arbeitszeit mit mehr als Fr. 1‘500.-- an den Kosten, wird eine Vereinbarung abgeschlossen, worin die finanziellen und zeitlichen Eigenleistungen des Mitarbeitenden sowie eine allfällige Rückzahlungspflicht geregelt
-werden. *
+Beteiligt sich der Kanton unter Berücksichtigung der zur Verfügung gestellten Arbeitszeit mit mehr als Fr. 1‘500.-- an den Kosten, wird eine Vereinbarung abgeschlossen, worin die finanziellen und zeitlichen Eigenleistungen
+des Mitarbeitenden sowie eine allfällige Rückzahlungspflicht geregelt werden. *
 3
 
 Der Departementsvorsteher kann die Rückzahlung teilweise oder ganz erlassen. *
@@ -726,8 +732,7 @@ Der Departementsvorsteher kann die Rückzahlung teilweise oder ganz erlassen. *
 Kanton Appenzell Innerrhoden
 
 Art. 42a * Rückzahlungspflicht
-Bei selbst verschuldetem Nichtantritt, beim Abbruch der Aus- oder Weiterbildung sowie im Falle einer selbstverschuldeten Auflösung des Anstellungsverhältnisses während der Aus- oder Weiterbildung sind die vom
-Kanton erbrachten und effektiv bezahlten Leistungen zurückzuerstatten.
+Bei selbst verschuldetem Nichtantritt, beim Abbruch der Aus- oder Weiterbildung sowie im Falle einer selbstverschuldeten Auflösung des Anstellungsverhältnisses während der Aus- oder Weiterbildung sind die vom Kanton erbrachten und effektiv bezahlten Leistungen zurückzuerstatten.
 1
 
 Bei freiwilligen Aus- oder Weiterbildungen entsteht bei einer freiwilligen
@@ -736,9 +741,9 @@ Rückzahlungspflicht, wenn die Beteiligung des Kantons unter Einschluss
 von gewährter bezahlter Arbeitszeit mehr als Fr. 3‘000.-- ausmacht. *
 2
 
-Die Rückzahlung umfasst im ersten Jahr die vollen Kosten, im zweiten
-Jahr zwei Drittel der Kosten und im dritten Jahr ein Drittel der Kosten. Ab
-dem vierten Jahr entfällt die Rückzahlungspflicht.
+Die Rückzahlung umfasst im ersten Jahr die vollen Kosten, im zweiten Jahr
+zwei Drittel der Kosten und im dritten Jahr ein Drittel der Kosten. Ab dem
+vierten Jahr entfällt die Rückzahlungspflicht.
 3
 
 Art. 43 *
@@ -755,7 +760,8 @@ Personalamt
 Geplante Aus- und Weiterbildungen sind dem Personalamt vor der Erteilung der Bewilligung zu melden.
 1
 
-Das Personalamt überprüft, ob eine Aus- oder Weiterbildungsvereinbarung abgeschlossen werden muss.
+Das Personalamt überprüft, ob eine Aus- oder Weiterbildungsvereinbarung
+abgeschlossen werden muss.
 2
 
 Das Personalamt bereitet die Vereinbarungen vor, seitens des Kantons
@@ -770,8 +776,7 @@ Zeitpunkt
 
 Der Zeitpunkt der Ferien wird in gegenseitiger Absprache zwischen dem
 Vorgesetzten und den Mitarbeitenden bestimmt, wobei auf die Bedürfnisse
-der Amtsstelle sowie der Kolleginnen und Kollegen Rücksicht zu nehmen
-ist.
+der Amtsstelle sowie der Kolleginnen und Kollegen Rücksicht zu nehmen ist.
 1
 
 14
@@ -798,14 +803,15 @@ Die Ferien sind während dem laufenden Kalenderjahr zu beziehen.
 
 Art. 46a * Übertrag
 Ein Übertrag des Ferienanspruchs auf das Folgejahr ist als Ausnahme zu
-betrachten und ist nur mit schriftlicher Genehmigung des Departementsvorstehers möglich. Der Übertrag ist auf maximal zwei Wochen (10 Ferienta ge) begrenzt.
+betrachten und ist nur mit schriftlicher Genehmigung des Departementsvorstehers möglich. Der Übertrag ist auf maximal zwei Wochen (10 Ferientage)
+begrenzt.
 1
 
 Dürfen Ferientage aus einer Treueprämie mit Bewilligung des Departementsvorstehers auf mehr als ein Jahr verteilt werden, können die entsprechenden Tage zusätzlich übertragen werden.
 2
 
-Die Standeskommission kann in Einzelfällen Ferienüberträge von mehr
-als 10 Tagen bewilligen.
+Die Standeskommission kann in Einzelfällen Ferienüberträge von mehr als
+10 Tagen bewilligen.
 3
 
 Die Ferienstände per Ende Jahr sind dem Personalamt schriftlich zu melden.
@@ -815,8 +821,9 @@ Art. 47
 
 Austritt/Pensionierung
 
-Ist eine Mitarbeiterin oder ein Mitarbeiter in gekündigtem Arbeitsverhältnis, so darf das Departement über den Bezug und den Zeitpunkt der Ferien
-allein entscheiden. Können die Ferien nicht mehr bezogen werden, so dürfen diese ausbezahlt werden.
+Ist eine Mitarbeiterin oder ein Mitarbeiter in gekündigtem Arbeitsverhältnis,
+so darf das Departement über den Bezug und den Zeitpunkt der Ferien allein entscheiden. Können die Ferien nicht mehr bezogen werden, so dürfen
+diese ausbezahlt werden.
 1
 
 2
@@ -831,7 +838,8 @@ Art. 48 *
 Arbeitsunfähigkeit während Ferien
 
 Tage, für die eine ärztlich festgestellte Arbeitsunfähigkeit besteht, gelten
-nicht als Ferientage. Das Arztzeugnis ist der vorgesetzten Stelle unmittelbar nach den Ferien einzureichen.
+nicht als Ferientage. Das Arztzeugnis ist der vorgesetzten Stelle unmittelbar
+nach den Ferien einzureichen.
 1
 
 15
@@ -892,8 +900,9 @@ Teilnahme an der Jungbürgerfeier
 Entlassung aus der Militärdienstpflicht
 
 Arztbesuche, Therapien und ähnliche Verrichtungen sind nach Möglichkeit
-auf eine Zeit ausserhalb der individuell geltenden Arbeitszeit zu legen.
-Muss trotzdem solche Zeit beansprucht werden, wird der betreffende Ausfall nicht von der Arbeitszeit abgezogen.
+auf eine Zeit ausserhalb der individuell geltenden Arbeitszeit zu legen. Muss
+trotzdem solche Zeit beansprucht werden, wird der betreffende Ausfall nicht
+von der Arbeitszeit abgezogen.
 2
 
 Der Departementsvorsteher kann in ausgewiesenen Fällen zusätzlich zu
@@ -917,10 +926,8 @@ Anspruch auf bezahlten Urlaub von bis zu fünf Tagen; kein Anspruch besteht für
 insbesondere für Vor- und Nachbereitungen.
 1
 
-Für Leiterinnen und Leiter sowie Hilfskräfte von Veranstaltungen mit
-sozialem Bezug kann die Standeskommission pro Kalenderjahr bis zu fünf
-Tagen bezahlten Urlaub gewähren; zudem gilt das Recht auf Bezug von
-unbezahltem Urlaub nach Art. 329e des Schweizerischen Obligationenrechts.
+Für Leiterinnen und Leiter sowie Hilfskräfte von Veranstaltungen mit sozialem Bezug kann die Standeskommission pro Kalenderjahr bis zu fünf Tagen
+bezahlten Urlaub gewähren; zudem gilt das Recht auf Bezug von unbezahltem Urlaub nach Art. 329e des Schweizerischen Obligationenrechts.
 2
 
 Art. 51 *
@@ -972,7 +979,8 @@ Art. 53
 Kanton Appenzell Innerrhoden
 Teilzeitarbeit
 
-Die Teilzeitbeschäftigung ist in Amtsstellen und Departementen, in welchen die Dienstleistungen dies zulassen, möglich.
+Die Teilzeitbeschäftigung ist in Amtsstellen und Departementen, in welchen
+die Dienstleistungen dies zulassen, möglich.
 1
 
 Die Entlöhnung entspricht dem Beschäftigungsgrad und wird über die Abweichung von der ordentlichen Arbeitszeit ermittelt.
@@ -990,12 +998,12 @@ Die wöchentliche Arbeitszeit kann mit Zustimmung des Departementsvorstehers um 
 um fünf Tage.
 1
 
-Die wöchentliche Sollarbeitszeit kann in besonderen Fällen, namentlich
-bei saisonalen Schwankungen und zum Ausgleich von Zeitguthaben, in einzelnen Departementen oder Amtsstellen angepasst werden, wobei die Büroöffnungszeiten, die Blockzeiten sowie allfällige Schalteröffnungszeiten zu
-berücksichtigen sind. Zuständig dafür ist der Departementsvorsteher. *
+Die wöchentliche Sollarbeitszeit kann in besonderen Fällen, namentlich bei
+saisonalen Schwankungen und zum Ausgleich von Zeitguthaben, in einzelnen Departementen oder Amtsstellen angepasst werden, wobei die Büroöffnungszeiten, die Blockzeiten sowie allfällige Schalteröffnungszeiten zu berücksichtigen sind. Zuständig dafür ist der Departementsvorsteher. *
 2
 
-Abweichungen von der wöchentlichen Sollarbeitszeit und die damit zusammenhängende Regelung sind schriftlich festzulegen und dem Personalamt zu melden.
+Abweichungen von der wöchentlichen Sollarbeitszeit und die damit zusammenhängende Regelung sind schriftlich festzulegen und dem Personalamt
+zu melden.
 3
 
 4
@@ -1013,7 +1021,8 @@ Das gewählte Modell ist bis Ende März für das folgende Jahr festzulegen
 und kann während des Jahres nicht abgeändert werden.
 2
 
-Die Wahl des Modells bedarf der Bewilligung des Departementsvorstehers. Es besteht kein Anspruch auf eine Bewilligung.
+Die Wahl des Modells bedarf der Bewilligung des Departementsvorstehers.
+Es besteht kein Anspruch auf eine Bewilligung.
 3
 
 18
@@ -1023,30 +1032,30 @@ Kanton Appenzell Innerrhoden
 172.311
 
 Art. 54b * Vertrauensarbeitszeit
-Mitarbeitende mit Vertrauensarbeitszeit sind von der Erfassung der
-Arbeitszeit befreit. Sie können Überstunden und Gleitzeit weder generieren
-noch kompensieren.
+Mitarbeitende mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit befreit. Sie können Überstunden und Gleitzeit weder generieren noch
+kompensieren.
 1
 
-Mitarbeitende der Funktionsstufen 11 und 12 haben Vertrauensarbeitszeit.
 2
 
-Amtsleiter können jährlich bis Ende März für das folgende Jahr Vertrau ensarbeitszeit wählen. Der Departementsvorsteher bewilligt die Vertrauensarbeitszeit im Einzelfall, es besteht kein Anspruch auf eine Bewilligung. Die
-Vertrauensarbeitszeit ist während eines Kalenderjahres beizubehalten.
-Wird das Modell der Vertrauensarbeit gewählt, steht das Bandbreitenmodell
-nicht zur Verfügung.
+Mitarbeitende der Funktionsstufen 11 und 12 haben Vertrauensarbeitszeit.
+
+Amtsleiter können jährlich bis Ende März für das folgende Jahr Vertrauensarbeitszeit wählen. Der Departementsvorsteher bewilligt die Vertrauensarbeitszeit im Einzelfall, es besteht kein Anspruch auf eine Bewilligung. Die
+Vertrauensarbeitszeit ist während eines Kalenderjahres beizubehalten. Wird
+das Modell der Vertrauensarbeit gewählt, steht das Bandbreitenmodell nicht
+zur Verfügung.
 3
 
-Anstelle der Kompensationsmöglichkeit für Überstunden und Gleitzeit
-kann Mitarbeitenden mit Vertrauensarbeitszeit, ausser solchen der Funktionsstufen 11 und 12, eine Entschädigung in Form einer jährlichen Barvergütung von 3% des Jahreslohnes entrichtet werden. Die Standeskommission entscheidet im Einzelfall über die Entschädigung.
+Anstelle der Kompensationsmöglichkeit für Überstunden und Gleitzeit kann
+Mitarbeitenden mit Vertrauensarbeitszeit, ausser solchen der Funktionsstufen 11 und 12, eine Entschädigung in Form einer jährlichen Barvergütung
+von 3% des Jahreslohnes entrichtet werden. Die Standeskommission entscheidet im Einzelfall über die Entschädigung.
 4
 
 Art. 55 *
 
 Arbeitszeitregelung
 
-Die Mitarbeitenden können in Absprache mit dem Vorgesetzten ihre täglichen Arbeitszeiten im Rahmen der Geschäfts- und Blockzeit individuell
-festlegen.
+Die Mitarbeitenden können in Absprache mit dem Vorgesetzten ihre täglichen Arbeitszeiten im Rahmen der Geschäfts- und Blockzeit individuell festlegen.
 1
 
 Der Departementsvorsteher kann für bestimmte Funktionen, Amts- und
@@ -1061,7 +1070,8 @@ Art. 55a * Besondere Bestimmungen
 Es muss eine Mittagspause von mindestens 30 Minuten eingelegt werden. *
 1
 
-Die Mitarbeitenden können je Arbeitstag am Vormittag und am Nachmittag zu Lasten der Arbeitszeit eine Pause von je 15 Minuten machen. *
+Die Mitarbeitenden können je Arbeitstag am Vormittag und am Nachmittag
+zu Lasten der Arbeitszeit eine Pause von je 15 Minuten machen. *
 2
 
 Die tägliche Arbeitszeit darf 10.5 Stunden grundsätzlich nicht überschreiten. Der Vorgesetzte kann Ausnahmen in besonderen Situationen genehmigen.
@@ -1074,8 +1084,7 @@ Die tägliche Arbeitszeit darf 10.5 Stunden grundsätzlich nicht überschreiten.
 Kanton Appenzell Innerrhoden
 
 Art. 55b * Geschäftszeiten und Blockzeiten
-Als Geschäftszeit wird die Zeit zwischen dem frühestmöglichen Arbeitsbeginn und dem spätestmöglichen Arbeitsschluss bezeichnet. Sie gilt für
-Werktage und umfasst die Zeit von 06.00 Uhr bis 20.00 Uhr.
+Als Geschäftszeit wird die Zeit zwischen dem frühestmöglichen Arbeitsbeginn und dem spätestmöglichen Arbeitsschluss bezeichnet. Sie gilt für Werktage und umfasst die Zeit von 06.00 Uhr bis 20.00 Uhr.
 1
 
 Während der Blockzeit müssen grundsätzlich alle Mitarbeitenden anwesend sein. Sie gilt für Werktage und umfasst die Zeit von 08.30 Uhr bis
@@ -1096,7 +1105,8 @@ Die Differenz zwischen der Sollarbeitszeit und der geleisteten Arbeitszeit
 wird als Arbeitszeitsaldo bezeichnet.
 1
 
-Liegt ein positiver Arbeitszeitsaldo vor, wird von Zeitguthaben gesprochen, im Falle eines negativen Arbeitszeitsaldos von Zeitdefizit.
+Liegt ein positiver Arbeitszeitsaldo vor, wird von Zeitguthaben gesprochen,
+im Falle eines negativen Arbeitszeitsaldos von Zeitdefizit.
 2
 
 Art. 56 *
@@ -1116,7 +1126,8 @@ ausserhalb der eigenen Arbeitszeiten benutzen kann. Die Schalteröffnungszeiten 
 17.00 Uhr enden. *
 3
 
-Die Standeskommission kann in besonderen Fällen abweichende Regelungen festlegen. Für den Schalter der Kantonspolizei legt der Landesfähnrich die Öffnungszeiten fest. *
+Die Standeskommission kann in besonderen Fällen abweichende Regelungen festlegen. Für den Schalter der Kantonspolizei legt der Landesfähnrich
+die Öffnungszeiten fest. *
 4
 
 20
@@ -1128,19 +1139,16 @@ Art. 57 *
 
 Büroöffnungszeiten
 
-Während der Büroöffnungszeiten sind die Büros der kantonalen Verwaltung telefonisch erreichbar und stehen für Besuche offen, für individuelle
-Beratungen auf Voranmeldung.
+Während der Büroöffnungszeiten sind die Büros der kantonalen Verwaltung telefonisch erreichbar und stehen für Besuche offen, für individuelle Beratungen auf Voranmeldung.
 1
 
-Die Bürozeiten umfassen an Werktagen die Zeiten von 08.00 Uhr bis
-12.00 Uhr und von 13.30 Uhr bis 17.00 Uhr. Ausgenommen sind Werktage,
-an denen die Verwaltung als geschlossen gilt.
+Die Bürozeiten umfassen an Werktagen die Zeiten von 08.00 Uhr bis 12.00
+Uhr und von 13.30 Uhr bis 17.00 Uhr. Ausgenommen sind Werktage, an denen die Verwaltung als geschlossen gilt.
 2
 
-In besonderen Fällen, beispielsweise bei ferienbedingten Abwesenheiten
-in kleinen Ämtern, können sich Einschränkungen ergeben, wobei während
-der zeitlichen Lücken zur Kontaktnahme ein anderes Büro zu bezeichnen
-ist.
+In besonderen Fällen, beispielsweise bei ferienbedingten Abwesenheiten in
+kleinen Ämtern, können sich Einschränkungen ergeben, wobei während der
+zeitlichen Lücken zur Kontaktnahme ein anderes Büro zu bezeichnen ist.
 3
 
 Für die Polizei, das Spital und die Heime gelten die dortigen Regelungen
@@ -1151,11 +1159,13 @@ Art. 58 *
 
 Arbeitsverhinderung
 
-Die Mitarbeitenden müssen die Vorgesetzten so früh wie möglich über bevorstehende Abwesenheiten (z.B. Militärdienst, Spitalaufenthalte) orientieren. Bei kurzfristiger Verhinderung (z.B. Krankheit, Unfall) muss die Benachrichtigung unverzüglich erfolgen; dies gilt auch bei Krankheit oder Unfall während der Ferien.
+Die Mitarbeitenden müssen die Vorgesetzten so früh wie möglich über bevorstehende Abwesenheiten (z.B. Militärdienst, Spitalaufenthalte) orientieren. Bei kurzfristiger Verhinderung (z.B. Krankheit, Unfall) muss die Benachrichtigung unverzüglich erfolgen; dies gilt auch bei Krankheit oder Unfall
+während der Ferien.
 1
 
 Bei Arbeitsunfähigkeit wegen Krankheit oder Unfall kann die vorgesetzte
-Stelle in jedem Fall und jederzeit ein Arztzeugnis verlangen. Ohne anderweitige Anweisung ist bei einer Arbeitsunfähigkeit ab drei Tagen innert Wochenfrist ein Arztzeugnis einzureichen, bei Arbeitsunfähigkeit ab einem Monat ist monatlich ein neues Arztzeugnis beizubringen.
+Stelle in jedem Fall und jederzeit ein Arztzeugnis verlangen. Ohne anderweitige Anweisung ist bei einer Arbeitsunfähigkeit ab drei Tagen innert Wochenfrist ein Arztzeugnis einzureichen, bei Arbeitsunfähigkeit ab einem Monat ist
+monatlich ein neues Arztzeugnis beizubringen.
 2
 
 Arztzeugnisse sind schriftlich einzureichen. Der oder die Vorgesetzte kann
@@ -1204,8 +1214,8 @@ von gleicher Dauer auszugleichen.
 1
 
 Soweit geleistete Überstunden nicht kompensiert werden können, können
-sie ausnahmsweise mit Genehmigung des Departementsvorstehers und
-des Finanzdepartementes ausbezahlt werden.
+sie ausnahmsweise mit Genehmigung des Departementsvorstehers und des
+Finanzdepartementes ausbezahlt werden.
 2
 
 Der Departementsvorsteher kann im Einzelfall für Mitarbeitende einzelner
@@ -1225,8 +1235,7 @@ b)
 c)
 
 Mitarbeitende der Funktionsstufen 1 bis 3 höchstens 25 Stunden,
-Mitarbeitende der Funktionsstufen 4 bis 6 höchstens 50 Stunden
-und
+Mitarbeitende der Funktionsstufen 4 bis 6 höchstens 50 Stunden und
 Mitarbeitende ab der Funktionsstufe 7 höchstens 75 Stunden.
 
 Die Departementsvorsteher können für Ämter oder Dienststellen mit saisonalen Schwankungen im Arbeitsanfall für die Übertragung einen anderen
@@ -1244,9 +1253,9 @@ Der Abbau eines Überhangs bei den Überstunden oder von Zeitguthaben
 ist im Voraus mit dem Vorgesetzten abzusprechen.
 1
 
-Die Kompensation von ganzen Tagen ist auf sechs pro Jahr begrenzt,
-jene von halben Tagen auf 12. Kompensationstage und -halbtage dürfen
-nicht zusammenhängend bezogen werden.
+Die Kompensation von ganzen Tagen ist auf sechs pro Jahr begrenzt, jene
+von halben Tagen auf 12. Kompensationstage und -halbtage dürfen nicht
+zusammenhängend bezogen werden.
 2
 
 Art. 62b * Verrechnung von Zeitdefizit
@@ -1270,17 +1279,16 @@ Sitzungsgelder gehören dem Kanton. *
 1
 
 Finden Sitzungen ausserhalb der Geschäftszeit statt, kompensieren die
-Mitarbeitenden die entsprechende Zeit nach Möglichkeit. Ist eine Kompensation nicht möglich, erhalten sie mit Einwilligung des Departementsvorstehers ein Sitzungsgeld gemäss Behördenverordnung und zugehörigem
-Standeskommissionsbeschluss. Mit der Auszahlung sind die Überstunden
-abgegolten. *
+Mitarbeitenden die entsprechende Zeit nach Möglichkeit. Ist eine Kompensation nicht möglich, erhalten sie mit Einwilligung des Departementsvorstehers
+ein Sitzungsgeld gemäss Behördenverordnung und zugehörigem Standeskommissionsbeschluss. Mit der Auszahlung sind die Überstunden abgegolten. *
 2
 
 Mitarbeitende mit Vertrauensarbeitszeit können weder ein Sitzungsgeld
 noch eine Kompensation beanspruchen. *
 3
 
-Sitzungen ausserhalb der beruflichen Funktion sind ausserhalb der
-Arbeitszeit abzuhalten; werden Sitzungsgelder ausgerichtet, gilt die Tätigkeit als Nebenerwerb. *
+Sitzungen ausserhalb der beruflichen Funktion sind ausserhalb der Arbeitszeit abzuhalten; werden Sitzungsgelder ausgerichtet, gilt die Tätigkeit als
+Nebenerwerb. *
 4
 
 23
@@ -1328,15 +1336,15 @@ Abweichende Regelungen gemäss Standeskommissionsbeschluss über
 das Dienstreglement der Kantonspolizei gehen diesem Beschluss vor.
 1
 
+2
+
 24
+
+…*
 
 Kanton Appenzell Innerrhoden
 
 172.311
-
-Für das Personal des Bürgerheims gehen die Personalregelungen für das
-Kantonale Spital und Pflegeheim vor.
-2
 
 Für das Personal des Altersheims Torfnest kann das Gesundheits- und
 Sozialdepartement abweichende Bestimmungen zur Arbeitszeit erlassen.
@@ -2977,6 +2985,16 @@ aufgehoben
 
 -
 
+18.12.2018
+
+01.01.2019
+
+Art. 70 Abs. 2
+
+aufgehoben
+
+--
+
 30
 
 172.311
@@ -4515,6 +4533,16 @@ Art. 70
 geändert
 
 -
+
+Art. 70 Abs. 2
+
+18.12.2018
+
+01.01.2019
+
+aufgehoben
+
+--
 
 Art. 71
 
