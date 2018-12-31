@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/2429/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsverordnung
 
 (FAV)
 
-Vom 15.03.2016 (Stand 01.01.2018)
+Vom 15.03.2016 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Ausgleichsfonds
 
-<sup>1</sup> Der von den Einwohnergemeinden zu leistende Pro-Kopf-Beitrag in den Ausgleichsfonds beträgt höchstens CHF 30.– jährlich.
+<sup>1</sup> … \*
 
 ###### § 3 Konsultativkommission
 
@@ -43,19 +43,22 @@ beschliesst:
 
 ###### § 4 Festlegung, Ausrichtung und Belastung
 
-<sup>1</sup> Der Regierungsrat legt Ende Juni für das laufende Kalenderjahr (kurz: Finanzausgleichsjahr) fest und verfügt:
+<sup>1</sup> Der Regierungsrat legt Ende Juni für das laufende Kalenderjahr («Finanzausgleichsjahr») fest und verfügt: \*
 
 - a. die Beiträge des Ressourcenausgleichs,
-- b. den Pro-Kopf-Beitrag der Einwohnergemeinden für den Ausgleichsfonds,
+- b. \* den Pro-Kopf-Beitrag der Einwohnergemeinden für den Härtefonds,
 - c. die Beiträge zur Lastenabgeltung,
 - d. die Übergangsbeiträge,
-- e. die Beiträge der Einwohnergemeinden gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 1973[^4].
+- e. \* die Beiträge der Einwohnergemeinden gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 1973[^4],
+- f. \* die Kompensationsleistungen,
+- g. \* die Solidaritätsbeiträge,
+- h. \* die Kosten der Spitalbeschulung von Kindergärtnern und Primarschülern gemäss den §§ 10a bzw. 16a der Verordnung vom 13. Mai 2003[^5] für den Kindergarten und die Primarschule.
 
 <sup>2</sup> Die Beiträge werden den Einwohnergemeinden Anfang August ausgerichtet bzw. belastet.
 
 ###### § 5 Bemessungsgrundlagen für EL-Beiträge der Gemeinden
 
-<sup>1</sup> Der gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 1973[^5] auf die Einwohnergemeinden entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen richtet sich nach der Staatsrechnung des Rechnungsjahres.
+<sup>1</sup> Der gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 1973[^6] auf die Einwohnergemeinden entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen richtet sich nach der Staatsrechnung des Rechnungsjahres.
 
 <sup>2</sup> Die Einwohnerzahl richtet sich nach der mittleren Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik im Rechnungsjahr.
 
@@ -67,7 +70,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinde übermittelt dem Amt bis zum 30. April den gemeinderätlichen Entwurf der Jahresrechnung in elektronischer Form. Zudem reicht sie diesen sowie eine Zusammenstellung der Daten für die Finanzausgleichsberechnung in Papierform ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die Steuererträge ein.
 
-<sup>3</sup> Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der Gemeinderechnungsverordnung vom 14. Februar 2012[^6] nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
+<sup>3</sup> Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der Gemeinderechnungsverordnung vom 14. Februar 2012[^7] nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
 
 <sup>4</sup> Besteht zwischen dem gemeinderätlichen Entwurf der Jahresrechnung und der Jahresrechnung eine erhebliche Differenz bei den für die Steuerkraft massgebenden Beträgen, wird die Differenz bei der Festlegung der Steuerkraft im Kalenderjahr berücksichtigt, das dem Finanzausgleichsjahr folgt.
 
@@ -77,7 +80,7 @@ beschliesst:
 
 ###### § 7 Ausgleichsniveau
 
-<sup>1</sup> Das Ausgleichsniveau für die Jahre 2016 bis 2018 beträgt CHF 2‘485.–. \*
+<sup>1</sup> Das Ausgleichsniveau für die Jahre 2019–2021 beträgt CHF 2‘650.–. \*
 
 <sup>2</sup> Es kann während seiner Dauer bei erhöhter Steuerkraft rückwirkend angepasst werden. \*
 
@@ -100,7 +103,7 @@ beschliesst:
 <sup>1</sup> Das Gesuch wird hinsichtlich folgender Kriterien geprüft:
 
 - a. Notwendigkeit und Angemessenheit des Bedarfs,
-- b. Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 2012[^7],
+- b. Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 2012[^8],
 - c. Ursachen eines allfälligen Haushaltsungleichgewichts,
 - d. Art und Anteil der Eigenfinanzierung,
 - e. interkommunaler Belastungsvergleich insbesondere hinsichtlich Steuern und Gebühren.
@@ -119,7 +122,7 @@ beschliesst:
 
 <sup>2</sup> Die nicht-deutschsprachigen Schülerinnen und Schüler werden 1,5-fach gewichtet, die deutschsprachigen einfach.
 
-<sup>3</sup> Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG[^8] sind die Lernendenstatistik des Kantons Basel-Landschaft sowie die Einwohnerzahl am Ende des Rechnungsjahres gemäss der kantonalen Bevölkerungsstatistik.
+<sup>3</sup> Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG[^9] sind die Lernendenstatistik des Kantons Basel-Landschaft sowie die Einwohnerzahl am Ende des Rechnungsjahres gemäss der kantonalen Bevölkerungsstatistik.
 
 <sup>4</sup> Die betroffenen Einwohnergemeinden erhalten pro gewichteter Schülerin oder gewichtetem Schüler über dem Durchschnitt den gleichen Betrag.
 
@@ -127,15 +130,15 @@ beschliesst:
 
 <sup>1</sup> Die Lastenabgeltung für die Bevölkerungsdichte und die geographische Lage wird jährlich bei CHF 4,54 Millionen festgelegt.
 
-<sup>2</sup> Berechnungsgrundlagen für die Bevölkerungsdichte gemäss § 11 Abs. 2 Bst. b FAG[^9] sind die mittlere Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik sowie die Gesamtgemeindefläche gemäss der Arealstatistik des Kantons Basel-Landschaft. Die Bevölkerungsdichte wird bis zu 80 % des kantonalen Durchschnitts berücksichtigt und zu 80 % gewichtet.
+<sup>2</sup> Berechnungsgrundlagen für die Bevölkerungsdichte gemäss § 11 Abs. 2 Bst. b FAG[^10] sind die mittlere Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik sowie die Gesamtgemeindefläche gemäss der Arealstatistik des Kantons Basel-Landschaft. Die Bevölkerungsdichte wird bis zu 80 % des kantonalen Durchschnitts berücksichtigt und zu 80 % gewichtet.
 
-<sup>3</sup> Berechnungsgrundlagen für die geographische Lage gemäss § 11 Abs. 2 Bst. b FAG[^10] sind die Fahrdistanzen zwischen den Ortszentren und den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu 20 % gewichtet.
+<sup>3</sup> Berechnungsgrundlagen für die geographische Lage gemäss § 11 Abs. 2 Bst. b FAG[^11] sind die Fahrdistanzen zwischen den Ortszentren und den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu 20 % gewichtet.
 
 <sup>4</sup> Die Lastabgeltung wird hälftig nach der Einwohnerzahl und hälftig nach der Gesamtfläche der betroffenen Einwohnergemeinden ausgerichtet.
 
 ###### § 13 Sozialhilfe
 
-<sup>1</sup> Die Lastenabgeltung für die Sozialhilfe wird jährlich bei CHF 8,38 Millionen festgelegt.
+<sup>1</sup> Die Lastenabgeltung für die Sozialhilfe wird jährlich bei CHF 8,38 Mio. festgelegt.
 
 <sup>2</sup> Berechnungsgrundlage für die Lastenabgeltung für die Sozialhilfe ist der Sozialindex.
 
@@ -150,7 +153,7 @@ beschliesst:
 
 ###### § 14 Nicht-Siedlungsfläche
 
-<sup>1</sup> Die Lastenabgeltung für die Nicht-Siedlungsfläche wird jährlich bei CHF 2,56 Millionen festgelegt.
+<sup>1</sup> Die Lastenabgeltung für die Nicht-Siedlungsfläche wird jährlich bei CHF 2,56 Mio. festgelegt.
 
 <sup>2</sup> Berechnungsgrundlage für die Lastenabgeltung für die Nicht-Siedlungsfläche ist die Arealstatistik des Kantons Basel-Landschaft.
 
@@ -160,9 +163,9 @@ beschliesst:
 
 ###### § 14a \* Gemeindeanteil an der Kompensationsleistung für die Ergänzungsleistungen
 
-<sup>1</sup> Als hochbetagt im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes[^11] gelten die Einwohner und Einwohnerinnen ab Alter 80.
+<sup>1</sup> Als hochbetagt im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes[^12] gelten die Einwohner und Einwohnerinnen ab Alter 80.
 
-<sup>2</sup> Als wirtschaftliche Verhältnisse im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes[^12] gelten das steuerbare Einkommen zuzüglich 10 % des steuerbaren Vermögens.
+<sup>2</sup> Als wirtschaftliche Verhältnisse im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes[^13] gelten das steuerbare Einkommen zuzüglich 10 % des steuerbaren Vermögens.
 
 <sup>3</sup> Einwohnergemeinden mit einem überdurchschnittlichen Anteil hochbetagter Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter CHF 50‘000.– wird die Anzahl hochbetagter Einwohner und Einwohnerinnen um die mit dem Faktor 1,5 verstärkte prozentuale Differenz zum Durchschnitt erhöht.
 
@@ -184,7 +187,7 @@ beschliesst:
 
 ###### § 16 Differenzbeträge
 
-<sup>1</sup> Gestützt auf § 21 Abs. 2 FAG[^13] ergeben sich bei den folgenden Einwohnergemeinden folgende Differenzbeträge (in CHF):
+<sup>1</sup> Gestützt auf § 21 Abs. 2 FAG[^14] ergeben sich bei den folgenden Einwohnergemeinden folgende Differenzbeträge (in CHF):
 
 - 1. Aesch
 - 2. Anwil
@@ -261,13 +264,29 @@ GS 2016.007
 | 29.08.2017 | 01.01.2018 | § 14a | eingefügt | GS 2017.047 |
 | 24.10.2017 | 01.01.2016 | § 7 Abs. 1 | geändert | GS 2017.054 |
 | 24.10.2017 | 01.01.2016 | § 7 Abs. 2 | eingefügt | GS 2017.054 |
+| 18.06.2019 | 01.01.2019 | § 2 Abs. 1 | aufgehoben | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 4 Abs. 1 | geändert | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 4 Abs. 1, Bst. b. | geändert | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 4 Abs. 1, Bst. e. | geändert | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 4 Abs. 1, Bst. f. | eingefügt | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 4 Abs. 1, Bst. g. | eingefügt | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 4 Abs. 1, Bst. h. | eingefügt | GS 2019.029 |
+| 18.06.2019 | 01.01.2019 | § 7 Abs. 1 | geändert | GS 2019.029 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.03.2016 | 01.01.2016 | Erstfassung | GS 2016.007 |
+| § 2 Abs. 1 | 18.06.2019 | 01.01.2019 | aufgehoben | GS 2019.029 |
+| § 4 Abs. 1 | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
+| § 4 Abs. 1, Bst. b. | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
+| § 4 Abs. 1, Bst. e. | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
+| § 4 Abs. 1, Bst. f. | 18.06.2019 | 01.01.2019 | eingefügt | GS 2019.029 |
+| § 4 Abs. 1, Bst. g. | 18.06.2019 | 01.01.2019 | eingefügt | GS 2019.029 |
+| § 4 Abs. 1, Bst. h. | 18.06.2019 | 01.01.2019 | eingefügt | GS 2019.029 |
 | § 7 Abs. 1 | 24.10.2017 | 01.01.2016 | geändert | GS 2017.054 |
+| § 7 Abs. 1 | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
 | § 7 Abs. 2 | 24.10.2017 | 01.01.2016 | eingefügt | GS 2017.054 |
 | Titel 4a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
 | § 14a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
@@ -281,12 +300,13 @@ GS 2016.007
 [^2]: SGS 185
 [^3]: SGS 185
 [^4]: SGS 833
-[^5]: SGS 833
-[^6]: SGS 180.10
+[^5]: SGS 641.11
+[^6]: SGS 833
 [^7]: SGS 180.10
-[^8]: SGS 185
+[^8]: SGS 180.10
 [^9]: SGS 185
 [^10]: SGS 185
 [^11]: SGS 185
 [^12]: SGS 185
 [^13]: SGS 185
+[^14]: SGS 185
