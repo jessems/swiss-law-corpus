@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/103640/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/103643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)
-vom 16.09.2009 (Stand 01.04.2018)
+vom 16.09.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes
@@ -96,18 +96,18 @@ Pflegestufe 0:
 SR 832.10
 SR 831.301
 
-CHF 161.40
+CHF 162.60
 
 3
 
 841.311
 
 b * Pflegestufe 1:
-CHF 163.15
+CHF 164.50
 c * Pflegestufe 2:
-CHF 175.65
+CHF 177.30
 d * Pflegestufe 3 bis 12:
-CHF 183.00
+CHF 184.20
 2
 Der Pflegeaufwand ist mit dem Bewohnerbeurteilungssystem BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem) oder RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) zu erheben.
 3
@@ -1047,6 +1047,10 @@ Beschluss
 13.12.2017
 13.12.2017
 13.12.2017
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 18
 Inkrafttreten
@@ -1083,6 +1087,10 @@ Inkrafttreten
 01.04.2018
 01.04.2018
 01.04.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 3 Abs. 1, a
@@ -1118,6 +1126,10 @@ Art. 15 Abs. 2
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 3
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
 
 Änderung
 geändert
@@ -1153,6 +1165,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-064
@@ -1188,6 +1204,10 @@ BAG-Fundstelle
 17-071
 17-071
 17-071
+18-084
+18-084
+18-084
+18-084
 
 19
 
@@ -1206,12 +1226,16 @@ Art. 3 Abs. 1
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, a
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
@@ -1233,10 +1257,6 @@ Art. 10 Abs. 2
 Art. 14
 Art. 14 Abs. 3
 Art. 15 Abs. 2
-Art. 15 Abs. 2, a
-Art. 15 Abs. 2, b
-Art. 15 Abs. 3
-Art. 16
 
 Beschluss
 16.09.2009
@@ -1250,15 +1270,19 @@ Beschluss
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 17.09.2014
 08.11.2017
 08.11.2017
@@ -1277,10 +1301,6 @@ Beschluss
 04.12.2013
 04.12.2013
 13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-17.10.2012
 
 Inkrafttreten
 01.01.2010
@@ -1294,15 +1314,19 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2015
 01.01.2018
 01.01.2018
@@ -1321,10 +1345,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.01.2013
 
 Änderung
 Erstfassung
@@ -1350,6 +1370,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1363,10 +1387,6 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 
@@ -1382,15 +1402,19 @@ BAG-Fundstelle
 15-78
 16-064
 17-067
+18-084
 15-78
 16-064
 17-067
+18-084
 15-78
 16-064
 17-067
+18-084
 15-78
 16-064
 17-067
+18-084
 14-84
 17-055
 17-055
@@ -1409,13 +1433,13 @@ BAG-Fundstelle
 14-9
 14-9
 17-071
-17-071
-17-071
-17-071
-12-87
 
 841.311
 Element
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 3
+Art. 16
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
@@ -1452,6 +1476,10 @@ Anhang 1
 
 20
 Beschluss
+13.12.2017
+13.12.2017
+13.12.2017
+17.10.2012
 12.03.2014
 16.09.2015
 19.10.2016
@@ -1487,6 +1515,10 @@ Beschluss
 17.09.2014
 
 Inkrafttreten
+01.04.2018
+01.04.2018
+01.04.2018
+01.01.2013
 01.04.2014
 01.01.2016
 01.01.2017
@@ -1522,6 +1554,10 @@ Inkrafttreten
 01.01.2015
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1557,6 +1593,10 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+17-071
+17-071
+17-071
+12-87
 14-35
 15-78
 16-064
