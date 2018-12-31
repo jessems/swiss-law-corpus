@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/354/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 931.100
 
 Waldgesetz des Kantons Aargau (AWaG)
-Vom 1. Juli 1997 (Stand 1. August 2013)
+Vom 1. Juli 1997 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 50 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom
@@ -39,12 +39,12 @@ die Nutzung des Waldes als Erholungsraum so zu ordnen, dass die Ruhe im
 Wald gewahrt bleibt und die anderen Waldfunktionen möglichst wenig beeinträchtigt werden.
 § 2
 Grundsätze
+1
 Mit dem Eigentum an Wald sind Verpflichtungen gegenüber der Allgemeinheit
 verbunden.
 2
 Die Waldeigentümerinnen und Waldeigentümer achten darauf, dass der Wald seine
 Schutz-, Wohlfahrts- und Nutzfunktion nachhaltig erfüllen kann.
-1
 
 1)
 
@@ -64,7 +64,10 @@ durch die Nutzniessenden oder die Verursachenden abgegolten.
 Der Wald ist nach Massgabe des Bundesrechts öffentlich zugänglich. Wer sich
 darin aufhält, hat ihn zu schonen.
 § 3
+
 Waldareal
+a) Allgemeines, Festlegung *
+1
 Die für den Begriff des Waldes gemäss Art. 1 Abs. 1 der Waldverordnung (WaV)
 vom 30. November 1992 1) massgebenden Werte betragen:
 a)
@@ -78,10 +81,32 @@ Erfüllt die Bestockung in besonderem Masse Wohlfahrts- oder Schutzfunktionen,
 so gilt sie unabhängig von ihrer Fläche, ihrer Breite oder ihrem Alter als Wald
 (Art. 1 Abs. 2 WaV).
 3
-Der Regierungsrat erlässt Vorschriften über die Waldgrenzen und das Verfahren
-zur Waldfeststellung.
+Der Kanton erlässt zur Festlegung des Waldareals einen Waldgrenzenplan. Bestockungen ausserhalb des festgelegten Waldareals gelten nicht als Wald. *
+§ 3a * b) Änderungen
 1
+Entscheide über Rodungen und die erforderlichen Ersatzaufforstungen erfolgen im
+Rodungsbewilligungsverfahren.
+2
+Entscheide über Erweiterungen des Waldareals erfolgen auf Antrag der Gemeinde
+im Verfahren gemäss § 3 Abs. 3 und sind mit dem Nutzungsplanungsverfahren zu
+koordinieren.
+3
+Unwesentliche Änderungen des Waldareals werden im Rahmen der amtlichen
+Vermessung durch die hierfür zuständige kantonale Behörde im Einvernehmen mit
+der für die Festlegung des Waldareals zuständigen kantonalen Behörde verfügt.
+§ 3b * c) Ausführungsbestimmungen
+1
+Der Regierungsrat erlässt durch Verordnung Vorschriften über die Waldgrenzen
+sowie über das Verfahren und die behördliche Zuständigkeit zur Festlegung und
+Änderung des Waldareals im Waldgrenzenplan.
 
+1)
+
+2
+
+SR 921.01
+
+931.100
 2. Schutz des Waldes
 2.1. Naturschutz und Raumplanung
 § 4
@@ -100,36 +125,32 @@ Waldgesellschaften, die im Waldentwicklungsplan gemäss § 15 entsprechend bezei
 3
 Für vertraglich gesicherte Nutzungsverzichte und besondere Pflegemassnahmen im
 Dienst des Naturschutzes leistet der Kanton finanzielle Beiträge.
-
-1)
-
-2
-
-SR 921.01
-
-931.100
 4
-
 Feuchtgebiete im Wald dürfen nicht entwässert werden. Ausgenommen sind Entwässerungen, die zum Schutz baulicher Anlagen erforderlich sind und zusammen
 mit diesen bewilligt werden.
-
 § 6
 Richt- und Nutzungsplanung
+1
 Der Kanton sorgt in der Richtplanung für den Einbezug der Ziele und Massnahmen
 dieses Gesetzes und für deren Abstimmung mit den andern raumwirksamen Tätigkeiten.
 2
-Die Einwohnergemeinden berücksichtigen die Ziele und Massnahmen dieses Gesetzes in der Nutzungsplanung. Wo Bauzonen an den Wald grenzen, sorgen sie für
-die Feststellung der Waldgrenzen. Wo nötig, schaffen sie Schutzzonen im Wald.
+Die Einwohnergemeinden berücksichtigen die Ziele und Massnahmen dieses Gesetzes in der Nutzungsplanung. Sie lassen das im Waldgrenzenplan rechtskräftig
+festgelegte Waldareal als Orientierungsinhalt in den Nutzungsplänen eintragen. Wo
+nötig, schaffen sie Schutzzonen im Wald. *
 3
 Die forstliche Planung berücksichtigt die raumplanerischen Vorgaben.
-1
 
 2.2. Rodungen
 § 7
 Rodungsbewilligung
 1
 Kantonale Rodungsbewilligungsbehörde ist das für den Wald zuständige Departement.
+
+3
+
+931.100
 2
+
 Es entscheidet über die Rodungsgesuche einschliesslich Rodungsersatz (Art. 7
 WaG, Art. 8 WaV) und allfällige Ersatzabgaben (Art. 8 WaG, Art. 10 WaV).
 3
@@ -137,6 +158,7 @@ Es versieht die Rodungsbewilligungen mit den erforderlichen Auflagen und Bedingu
 Ersatzabgabe.
 § 8
 Ausgleich erheblicher Vorteile
+1
 Für einen durch eine Rodungsbewilligung entstehenden erheblichen Vorteil hat die
 Empfängerin oder der Empfänger der Rodungsbewilligung dem Kanton eine Ausgleichsabgabe von maximal 60 % des Mehrwertes zu entrichten. Die Höhe der Abgabe, der Zeitpunkt ihrer Bemessung und ihre Fälligkeit werden vom Grossen Rat
 durch Dekret festgelegt.
@@ -155,11 +177,6 @@ Spezialverwaltungsgericht. *
 Das Departement kann von der pflichtigen Person eine Sicherheitsleistung verlangen.
 5
 …*
-1
-
-3
-
-931.100
 § 9
 Ausführungsbestimmungen
 1
@@ -172,8 +189,13 @@ Zugänglichkeit
 Einschränkungen der allgemeinen Zugänglichkeit des Waldes durch Einzäunungen
 und andere Massnahmen sind nur dann zulässig, wenn dies für bestimmte Waldflächen im öffentlichen Interesse notwendig ist, namentlich zum Schutz von Waldverjüngungen, von seltenen Pflanzen, von wild lebenden Tieren sowie von Bauten und
 Anlagen.
+
+4
+
+931.100
 § 11
 Veranstaltungen
+1
 Für Veranstaltungen im Wald oder am Waldrand, die erhebliche nachteilige Auswirkungen auf den Wald haben können, ist eine Bewilligung der Einwohnergemeinde erforderlich. Betrifft die Veranstaltung mehrere Gemeinden, ist eine Bewilligung
 der zuständigen kantonalen Behörde erforderlich.
 2
@@ -185,10 +207,9 @@ Die Einwohnergemeinde kontrolliert die Einhaltung der Bedingungen und Auflagen.
 4
 Der Regierungsrat regelt das Verfahren. Er kann für bestimmte Veranstaltungen an
 Stelle der Bewilligungspflicht lediglich eine vorgängige Meldepflicht vorsehen.
-1
-
 § 12
 Motorfahrzeugverkehr
+1
 Waldstrassen, Waldwege und Waldbestand dürfen nur zu forstlichen Zwecken mit
 motorisierten Fahrzeugen befahren werden. Vorbehalten bleiben die bundesrechtlichen Ausnahmen für militärische und bestimmte andere öffentliche Aufgaben.
 2
@@ -200,11 +221,6 @@ die Errichtung von Signalisationen und die Erstellung von Einrichtungen, die
 das unbefugte Befahren mit motorisierten Fahrzeugen verhindern;
 c)
 Zuständigkeiten und Verfahren, einschliesslich Strafverfolgung.
-1
-
-4
-
-931.100
 § 13
 Nachteilige Nutzungen
 1
@@ -222,11 +238,17 @@ bewilligt werden, dass sie mit den Zielen des Gesetzes im Einzelfall vereinbar s
 Planarten und Planungsziele
 1
 Die forstliche Planung umfasst den Waldentwicklungsplan und den Betriebsplan.
+
+5
+
+931.100
 2
+
 Sie setzt die Ziele dieses und anderer Gesetze um und stellt einen naturnahen
 Waldbau sowie die Verwirklichung des Grundsatzes der Nachhaltigkeit sicher.
 § 15
 Waldentwicklungsplan
+1
 Der Waldentwicklungsplan gibt Aufschluss über die Standortverhältnisse, die
 Waldfunktionen und deren Gewichtung sowie über die angestrebten Entwicklungen.
 2
@@ -237,10 +259,9 @@ Vorschläge einzureichen.
 3
 Der Waldentwicklungsplan umfasst das ganze Kantonsgebiet; er kann in regionale
 Waldentwicklungspläne unterteilt werden.
-1
-
 § 16
 Betriebsplan
+1
 Der Betriebsplan konkretisiert die Vorgaben des Waldentwicklungsplans für die
 einzelnen Forstbetriebe. Er regelt die Pflege und Nutzung des Waldes näher.
 2
@@ -249,11 +270,7 @@ der Genehmigung durch das zuständige Departement, das vorgängig die Stellungna
 3
 Mit der Genehmigung wird festgehalten, welche Elemente des Betriebsplans für
 den Forstbetrieb bindend sind.
-1
 
-5
-
-931.100
 3.2. Waldbewirtschaftung
 § 17
 Bewirtschaftungsgrundsätze
@@ -269,6 +286,10 @@ sowie die Orientierung an natürlichen Abläufen.
 Holzschläge und andere waldbauliche Massnahmen erfordern die Bewilligung des
 zuständigen Forstdienstes, sofern sie nicht bereits im genehmigten Betriebsplan
 festgehalten sind.
+
+6
+
+931.100
 § 18
 Forstliches Vermehrungsgut
 1
@@ -299,9 +320,6 @@ forstliche Planung.
 Er kann für kleinflächiges Waldeigentum eine vereinfachte Betriebsplanung oder
 die gänzliche Entbindung von der Betriebsplanungspflicht vorsehen und geringfügige Holzschläge von der Bewilligungspflicht befreien.
 
-6
-
-931.100
 4. Förderungsmassnahmen
 4.1. Ausbildung; Erhebungen, Forschung; Information und Beratung
 § 21
@@ -312,8 +330,13 @@ oder gemeinsam mit anderen Kantonen oder Dritten.
 2
 Der Kanton fördert die Aus- und Weiterbildung des übrigen Forstpersonals und
 stellt die Schulung von forstlich ungelernten Arbeitskräften sicher.
+
+7
+
+931.100
 § 22
 Erhebungen, Forschung
+1
 Das zuständige Departement veranlasst die für den Vollzug der Waldgesetzgebung
 nötigen Erhebungen. Die Waldeigentümerinnen und Waldeigentümer sowie die
 verantwortlichen Organe von Betrieben der Wald- und Holzwirtschaft müssen den
@@ -323,13 +346,10 @@ Abklärungen dulden.
 Der Kanton kann Forschungs- und Entwicklungsprojekte auf den Gebieten des
 Schutzes, der Pflege und der Nutzung des Waldes, der Pflanzen- und Tierökologie
 oder der Holzverwendung unterstützen.
-1
-
 § 23
 Information und Beratung
-Der Regierungsrat sorgt für eine angemessene Information und Beratung im Hinblick auf Schutz, Pflege und Nutzung des Waldes und die Möglichkeiten der Holzverwendung.
-
 1
+Der Regierungsrat sorgt für eine angemessene Information und Beratung im Hinblick auf Schutz, Pflege und Nutzung des Waldes und die Möglichkeiten der Holzverwendung.
 
 4.2. Finanzierung
 § 24
@@ -344,17 +364,12 @@ abhängig gemacht werden, ob zweckmässige und rationelle Betriebsstrukturen geb
 3
 Sie werden ausbezahlt als Abgeltungen für vertraglich oder hoheitlich festgelegte
 besondere Leistungen, als Beiträge an bestimmte Projekte oder als pauschale Unterstützung für gemeinwirtschaftliche Leistungen der Waldeigentümerinnen und Waldeigentümer.
-7
-
-931.100
 4
-
-Beiträge sind dem Kanton zurückzuerstatten, wenn aus Gründen, die bei den
-Empfängerinnen oder Empfängern liegen, die dafür geltenden Voraussetzungen
-nicht mehr erfüllt oder der dafür bestimmte Zweck nicht erreicht werden.
-
+Beiträge sind dem Kanton zurückzuerstatten, wenn aus Gründen, die bei den Empfängerinnen oder Empfängern liegen, die dafür geltenden Voraussetzungen nicht
+mehr erfüllt oder der dafür bestimmte Zweck nicht erreicht werden.
 § 25
 Leistungen des Kantons
+1
 Der Kanton entrichtet an vertraglich festgelegte besondere Leistungen der Waldeigentümerinnen und Waldeigentümer Beiträge, namentlich an
 a)
 naturschutzbedingte Nutzungsverzichte oder Pflegemassnahmen;
@@ -363,7 +378,11 @@ Massnahmen zur Verhütung und Behebung von Waldschäden gemäss § 19
 Abs. 2;
 c)
 Leistungen der Forstreviere gemäss § 28 Abs. 1.
+8
+
+931.100
 2
+
 Er kann für Massnahmen und für die Erfüllung von Aufgaben, die der Walderhaltung und der Sicherung nachhaltiger Waldleistungen dienen, projektbezogene oder
 pauschale Beiträge entrichten, namentlich für die Jungwaldpflege.
 3
@@ -371,31 +390,21 @@ Er kann im Weiteren Beiträge entrichten für Massnahmen, die vom Bund selbstst�
 die Voraussetzungen nach § 24 erfüllt sind.
 4
 Der Grosse Rat legt die Grundsätze für die Gewährung und Bemessung der Beiträge in einem Dekret fest.
-1
-
 § 26
 Leistungen der Gemeinden
+1
 Die Einwohnergemeinden können selbstständige Leistungen zu Gunsten des Waldes erbringen. Sie können insbesondere Massnahmen im Sinne der §§ 5 und 28
 Abs. 1 allein oder in Ergänzung zu entsprechenden Beiträgen des Kantons oder des
 Bundes finanziell unterstützen. *
 2
 Durch Dekret des Grossen Rates können die Einwohnergemeinden zu Beiträgen an
 Leistungen gemäss § 25 verpflichtet werden. Diese dürfen insgesamt 50 % der gesamten Aufwendungen abzüglich Bundesbeiträge nicht überschreiten.
-1
-
 § 26a * Programmvereinbarungen mit dem Bund
+1
 Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
 von Programmvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den
 Wald (Waldgesetz, WaG) vom 4. Oktober 1991 1). *
-1
 
-1)
-
-8
-
-SR 921.0
-
-931.100
 5. Organisation und Verfahren
 5.1. Organisation
 § 27
@@ -411,8 +420,17 @@ lassen.
 Die Eigentümerinnen und Eigentümer von mehr als 20 Hektaren Wald lassen den
 Betrieb durch eine diplomierte Försterin oder einen diplomierten Förster leiten. Der
 Regierungsrat kann Ausnahmen zulassen.
+
+1)
+
+SR 921.0
+
+9
+
+931.100
 § 28
 Forstreviere
+1
 Die Revierförsterinnen und Revierförster üben die zum Schutz des Waldes nötigen
 Aufsichts-, Vollzugs- und Kontrollaufgaben aus, soweit diese nicht einer kantonalen
 Behörde obliegen.
@@ -424,27 +442,20 @@ Die Einwohnergemeinden teilen die übrigen Waldungen auf ihrem Gebiet einem
 Revier zu.
 4
 Die Bildung der Forstreviere sowie die Wahl der Revierförsterinnen und Revierförster bedürfen der Genehmigung des zuständigen Departementes.
-1
-
 § 29
 Kantonale Forstorganisation
+1
 Der Regierungsrat legt die kantonale Forstorganisation und die Kreiseinteilung
 fest.
-
-1
-
 § 30
 Waldareal des Kantons
+1
 Das im Eigentum des Kantons stehende Waldareal wird in zweckmässige Betriebseinheiten gegliedert, die selbstständig oder im Rahmen von Betriebsgemeinschaften durch den Kanton oder durch Dritte bewirtschaftet werden.
 2
 …*
 3
 …*
-1
 
-9
-
-931.100
 5.2. Verfahren
 § 31
 Handlungsformen der Verwaltung
@@ -457,22 +468,38 @@ Vertragliche Regelungen im Dienste des Vollzugs von Gesetzes- oder Verordnungsvo
 Der Schutz der Rechte Dritter muss bei allen Handlungsformen gewährleistet bleiben.
 § 32
 Zusammenarbeit mit Dritten
+1
 Die kantonalen und kommunalen Behörden können Dritten Vollzugsaufgaben
 übertragen.
 2
 Voraussetzung für die Übertragung ist eine fachlich kompetente und unabhängige
 Aufgabenerfüllung. Die ausgelagerte Tätigkeit darf nicht der rechtsstaatlichen Kontrolle entzogen werden.
-1
 
-§ 33
-Rechtsschutz
+10
+
+931.100
+§ 33 * …
+§ 33a * Rechtsschutz
 1
-Für den Rechtsschutz bei Verfügungen und öffentlich-rechtlichen Verträgen gelten
-neben Art. 46 WaG die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 1).
+Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der für die Festlegung des Waldareals beziehungsweise bei der für Rodungsgesuche zuständigen kantonalen Behörde Einsprachen gegen den Waldgrenzenplan beziehungsweise Einwendungen gegen Rodungsgesuche erheben. Vorbehalten bleibt Art. 46 WaG.
 2
-Gegen letztinstanzliche Entscheide der Verwaltungsbehörden oder gegen Entscheide des Spezialverwaltungsgerichts kann Verwaltungsgerichtsbeschwerde erhoben werden. *
+Diese Einsprachen beziehungsweise Einwendungen sind schriftlich einzureichen
+und haben einen Antrag und eine Begründung zu enthalten.
+3
+Wer es unterlässt, solche Einsprachen beziehungsweise Einwendungen zu erheben,
+obwohl Anlass dazu bestanden hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten bleiben die Bestimmungen über die Wiederherstellung bei unverschuldeter Säumnis gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
+4
+Einsprachen und Beschwerden gegen den Erlass des Waldgrenzenplans haben nur
+aufschiebende Wirkung, wenn und soweit sie die Rechtsmittelinstanz gewährt.
+5
+Entscheide der für die Festlegung des Waldareals beziehungsweise für Rodungsgesuche zuständigen kantonalen Behörde können beim Regierungsrat mit Beschwerde
+angefochten werden.
+6
+Entscheide der für die Erhebung der Ausgleichsabgabe zuständigen kantonalen
+Behörde können beim Spezialverwaltungsgericht mit Beschwerde angefochten werden.
 § 34
 Vorsorgliche Massnahmen
+1
 Bei dringendem Handlungsbedarf ordnet die zuständige Behörde die notwendigen
 vorsorglichen Massnahmen an.
 2
@@ -481,13 +508,12 @@ Einzelfall.
 3
 Vorsorgliche Massnahmen bleiben bis zum rechtskräftigen Entscheid im ordentlichen Verfahren, das innert 30 Tagen nach Erlass der Verfügung einzuleiten ist, in
 Kraft.
-1
 
 1)
 
-10
-
 SAR 271.200
+
+11
 
 931.100
 6. Verwaltungszwang und Verwaltungsstrafe
@@ -503,6 +529,7 @@ Die Vollstreckung von Verfügungen oder vertraglichen Massnahmen richtet sich
 nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 1).
 § 36
 Verwaltungsstrafe
+1
 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42, Art. 43
 Abs. 1–3 und Art. 44 WaG) wird mit Busse bis Fr. 20'000.– bestraft, *
 a)
@@ -518,28 +545,24 @@ Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 3
 Erfolgt die Widerhandlung aus Gewinnsucht, ist das Gericht nicht an den Höchstbetrag der Busse gebunden.
 4
-An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben
-oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft
-zur Bezahlung der Busse verurteilt.
+An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten
+handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 5
 Die Verfolgungsverjährung beträgt fünf Jahre.
 6
 Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches 2) Anwendung.
-1
-
 § 37
 Verhältnis zum Verwaltungszwang
-Die Verwaltungsstrafe wird allein oder zusammen mit Massnahmen des Verwaltungszwanges ausgesprochen.
-
 1
+Die Verwaltungsstrafe wird allein oder zusammen mit Massnahmen des Verwaltungszwanges ausgesprochen.
 
 1)
 2)
 
+12
+
 SAR 271.200
 SR 311.0
-
-11
 
 931.100
 § 38
@@ -571,23 +594,21 @@ Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB 1) weitere
 Anmerkungen im Grundbuch vorsehen. *
 § 40
 Inkrafttreten
+1
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft
 gesetzt.
-
-1
-
 § 41
 Ausführung von Bundesrecht
+1
 Der Grosse Rat ist ermächtigt, Bestimmungen dieses Gesetzes zu ändern oder zu
 ergänzen, soweit dies zur Ausführung des Waldrechts des Bundes erforderlich ist
 und dabei keine erhebliche Entscheidungsfreiheit besteht. Im Übrigen sorgt der Regierungsrat für den Vollzug des Bundesrechtes.
-1
 
 1)
 
-12
-
 SR 210
+
+13
 
 931.100
 
@@ -614,6 +635,17 @@ Text im betreffenden Erlass eingefügt.
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren werden
 von den nach bisherigem Recht zuständigen Behörden in Anwendung des neuen
 Rechts weitergeführt.
+§ 44 * Übergangsrecht zur Änderung vom 5. Juni 2018
+1
+Das im Zeitpunkt des Inkrafttretens dieser Änderung rechtskräftig festgelegte
+Waldareal wird in den Waldgrenzenplan gemäss § 3 Abs. 3 übernommen und ist
+nicht mehr anfechtbar.
+2
+Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Gesuche und Verfahren zur Festlegung des Waldareals werden nach bisherigem Recht zu Ende geführt.
+3
+Neue Gesuche und Verfahren zur Festlegung des Waldareals nach bisherigem
+Recht sind nach Inkrafttreten dieser Änderung möglich, solange der Waldgrenzenplan gemäss § 3 Abs. 3 noch nicht öffentlich aufgelegt worden ist. Sie werden nach
+bisherigem Recht zu Ende geführt.
 
 Aarau, 1. Juli 1997
 
@@ -622,23 +654,28 @@ BRUNNER
 Staatsschreiber
 i.V. MEIER
 
-Angenommen in der Volksabstimmung vom 23. November 1997.
-Vom Bund genehmigt am 27. November 1997.
-Inkrafttreten: 1. März 1999 5)
-
 1)
 2)
 3)
 4)
-5)
+
+14
 
 AGS Bd. 1 S. 192
 AGS Bd. 12 S. 30; 1995 S. 146
 AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
 AGS Bd. 10 S. 209 (SAR 171.200)
+
+931.100
+Angenommen in der Volksabstimmung vom 23. November 1997.
+Vom Bund genehmigt am 27. November 1997.
+Inkrafttreten: 1. März 1999 1)
+
+1)
+
 RRB vom 16. Dezember 1998 (AGS 1999 S. 15)
 
-13
+15
 
 931.100
 
@@ -657,8 +694,16 @@ Beschluss
 06.12.2011
 05.06.2012
 05.06.2012
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 
-14
+16
 
 Inkrafttreten
 01.08.2005
@@ -674,6 +719,14 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.08.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 30 Abs. 2
@@ -689,6 +742,14 @@ Element
 § 33 Abs. 2
 § 8 Abs. 5
 § 26a Abs. 1
+§3
+§ 3 Abs. 3
+§ 3a
+§ 3b
+§ 6 Abs. 2
+§ 33
+§ 33a
+§ 44
 
 Änderung
 aufgehoben
@@ -704,6 +765,14 @@ geändert
 geändert
 aufgehoben
 geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2005 S. 226
@@ -719,11 +788,24 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2013/1-9
 AGS 2013/1-9
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
 
 931.100
 
 Änderungstabelle - Nach Paragraph
 Element
+§3
+§ 3 Abs. 3
+§ 3a
+§ 3b
+§ 6 Abs. 2
 § 8 Abs. 3
 § 8 Abs. 5
 § 26 Abs. 1
@@ -731,14 +813,22 @@ Element
 § 26a Abs. 1
 § 30 Abs. 2
 § 30 Abs. 3
+§ 33
 § 33 Abs. 2
+§ 33a
 § 36 Abs. 1
 § 38 Abs. 2
 § 38 Abs. 2
 § 39 Abs. 1
 § 39 Abs. 3
+§ 44
 
 Beschluss
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 06.12.2011
 05.06.2012
 24.05.2011
@@ -746,14 +836,22 @@ Beschluss
 05.06.2012
 11.01.2005
 11.01.2005
+05.06.2018
 06.12.2011
+05.06.2018
 18.03.2008
 18.03.2008
 16.03.2010
 24.05.2011
 24.05.2011
+05.06.2018
 
 Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2013
 01.08.2013
 01.01.2012
@@ -761,14 +859,22 @@ Inkrafttreten
 01.08.2013
 01.08.2005
 01.08.2005
+01.01.2019
 01.01.2013
+01.01.2019
 01.01.2009
 01.01.2009
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2019
 
 Änderung
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -776,14 +882,22 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
+eingefügt
 
 AGS Fundstelle
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
+AGS 2018/7-5
 AGS 2012/5-2
 AGS 2013/1-9
 AGS 2011/6-7
@@ -791,11 +905,14 @@ AGS 2007 S. 337
 AGS 2013/1-9
 AGS 2005 S. 226
 AGS 2005 S. 226
+AGS 2018/7-5
 AGS 2012/5-2
+AGS 2018/7-5
 AGS 2008 S. 420
 AGS 2008 S. 420
 AGS 2010/5-3
 AGS 2011/6-7
 AGS 2011/6-7
+AGS 2018/7-5
 
-15
+17
