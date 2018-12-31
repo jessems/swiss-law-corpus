@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/181976/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 de la loi sur la police cantonale
 (OPol)
-du 20.12.2017 (état 01.01.2018)
+du 20.12.2017 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur la police cantonale du 11 novembre 2016 (LPol);
@@ -1005,11 +1005,12 @@ a)
 d'engagement du service d'ordre de la police cantonale lors d'une manifestation non autorisée ou d'une manifestation autorisée pour laquelle les prescriptions de sécurité n'ont pas été observées;
 
 550.100
-b)
+b) * …
 c)
-
-d'engagement à titre préventif de la police cantonale lors d'un événement organisé dans un but économique, sportif, culturel ou autre;
 d'intervention de la police cantonale, rendue nécessaire principalement par le comportement d'un particulier, ou par les actes de violence commis par des participants à une manifestation.
+Un émolument forfaitaire journalier de 200 francs par agent est prélevé en
+cas d'engagement à titre préventif de la police cantonale lors d'un événement organisé dans un but économique, sportif, culturel ou autre. *
+2
 
 T1 Disposition transitoire
 Art. T1-1
@@ -1027,13 +1028,6 @@ en vigueur de la présente ordonnance.
 
 Tableau des modifications par date de décision
 Décision
-20.12.2017
-
-18
-
-Entrée en
-vigueur
-01.01.2018
 
 Elément
 
@@ -1041,12 +1035,34 @@ Modification
 
 Source publication
 
+20.12.2017
+
+Entrée en
+vigueur
+01.01.2018
+
 Acte législatif
+
+BO/Abl. 52/2017
+
+03.04.2019
+03.04.2019
+
+01.01.2019
+01.01.2019
+
+Art. 58 al. 1, b)
+Art. 58 al. 2
 
 première
 version
+abrogé
+introduit
 
-BO/Abl. 52/2017
+18
+
+RO/AGS 2019-040
+RO/AGS 2019-040
 
 550.100
 
@@ -1063,13 +1079,26 @@ Entrée en
 vigueur
 01.01.2018
 
+Art. 58 al. 1, b)
+Art. 58 al. 2
+
+03.04.2019
+03.04.2019
+
+01.01.2019
+01.01.2019
+
 Modification
 
 Source publication
 
 première
 version
+abrogé
+introduit
 
 BO/Abl. 52/2017
+RO/AGS 2019-040
+RO/AGS 2019-040
 
 19

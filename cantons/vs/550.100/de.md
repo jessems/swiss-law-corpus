@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/181976/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Kantonspolizei
 (PolV)
-vom 20.12.2017 (Stand 01.01.2018)
+vom 20.12.2017 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Kantonspolizei vom 11. November 2016
@@ -998,13 +998,13 @@ Einsatz des Ordnungsdienstes der Kantonspolizei bei einer nicht genehmigten Vera
 bei der die Sicherheitsvorschriften nicht eingehalten wurden;
 
 550.100
-b)
+b) * …
 c)
-
-präventiver Einsatz der Kantonspolizei bei Veranstaltungen mit
-wirtschaftlichen-, sportlichen-, kulturellen- oder sonstigen Zielen;
 Einsatz der Kantonspolizei, der in erster Linie durch das Verhalten eines Einzelnen oder durch von Veranstaltungsteilnehmern begangene
 Gewalttätigkeiten notwendig geworden ist.
+Im Falle eines präventiven Einsatzes der Kantonspolizei bei Veranstaltungen mit wirtschaftlichen, sportlichen, kulturellen oder anderen Zwecken wird
+eine Tagespauschale von 200 Franken pro Agent erhoben. *
+2
 
 T1 Übergangs- und Schlussbestimmungen
 Art. T1-1
@@ -1021,37 +1021,57 @@ Die aktuelle Lohnsituation der Mitglieder der Kantonspolizei wird sich aufgrund 
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.12.2017
+03.04.2019
+03.04.2019
 
 18
 
 Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+Art. 58 Abs. 1, b)
+Art. 58 Abs. 2
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2017
+RO/AGS 2019-040
+RO/AGS 2019-040
 
 550.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 58 Abs. 1, b)
+Art. 58 Abs. 2
 
 Beschluss
 20.12.2017
+03.04.2019
+03.04.2019
 
 Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2017
+RO/AGS 2019-040
+RO/AGS 2019-040
 
 19
