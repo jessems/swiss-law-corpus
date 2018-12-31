@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/2"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/2/versions/1686/show_as_json"
+version: "2019-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/2/versions/2027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6812"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V A/11/2
 
 Polizeiverordnung
 
-Vom 29.04.2008 (Stand 01.09.2014)
+Vom 29.04.2008 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -174,11 +174,11 @@ verordnet:
 
 ###### Art. 21 Arbeitszeit
 
-<sup>1</sup> Bei der Kantonspolizei wird täglich 8,5 Stunden nach festen Arbeitszeiten gearbeitet.
+<sup>1</sup> … \*
 
 <sup>2</sup> Korpsangehörige können auch zu unregelmässigen Zeiten sowie an Feiertagen und arbeitsfreien Tagen zum Einsatz aufgeboten werden.
 
-<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. Er kann in besonderen Fällen die Anwendung der Bestimmungen des kantonalen Arbeitszeitreglementes[^4] vorsehen.
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. \*
 
 ###### Art. 22 Ausgleichsruhetage
 
@@ -190,23 +190,23 @@ verordnet:
 
 ###### Art. 23 Bezug von Ausgleichsruhetagen
 
-<sup>1</sup> Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen. Sie beginnen um 06.00 Uhr eines Tages und enden um 06.00 Uhr des nächsten Tages.
+<sup>1</sup> Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen. \*
 
 <sup>2</sup> Über den Zeitpunkt des Bezuges befindet das Polizeikommando im Rahmen der Arbeits- und Dienstplanung. Es berücksichtigt nach Möglichkeit die Wünsche und Bedürfnisse der Korpsangehörigen, wobei der Dienstbetrieb vorgeht.
 
-<sup>3</sup> Ausgleichsruhetage für an den arbeitsfreien Nachmittagen des 24. und 31. Dezember geleisteten Dienst können beliebig bezogen werden. Gleiches gilt für den Ausgleich der um eine Stunde reduzierten Arbeitszeit vor dem Fahrtsfest, dem Karfreitag, der Auffahrt, dem 1. August und dem 1. November sowie des infolge der festen täglichen Arbeitszeit von 8,5 Stunden zusätzlich geleisteten Dienstes von 0,5 Stunden wöchentlich.
+<sup>3</sup> … \*
 
 ###### Art. 24 Mehrstunden
 
-<sup>1</sup> Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer zu kompensieren, wobei höchstens 40 Mehrstunden auf ein neues Kalenderjahr übertragen werden dürfen.
+<sup>1</sup> Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer zu kompensieren. \*
 
 <sup>2</sup> Die Kompensation von Mehrstunden ist mit dem Polizeikommando frühzeitig abzusprechen.
 
 ###### Art. 25 Abwesenheiten, Urlaube
 
-<sup>1</sup> Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche usw.) gelten nicht als Arbeitszeit und haben grundsätzlich ausserhalb derselben zu erfolgen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Bezug von bezahlten Urlaubstagen gemäss Artikel 30 Absatz 1 der Personalverordnung[^5] ist so früh wie möglich mit dem Polizeikommando abzusprechen.
+<sup>2</sup> Der Bezug von bezahlten Urlaubstagen gemäss Artikel 16 der Personalverordnung[^4] ist so früh wie möglich mit dem Polizeikommando abzusprechen. \*
 
 <sup>3</sup> Unbezahlter Urlaub bis zu einem Monat kann vom Polizeikommandanten gewährt werden, wenn die betrieblichen Verhältnisse es gestatten.
 
@@ -302,7 +302,7 @@ verordnet:
 
 ###### Art. 37 Organisation, Aufsicht
 
-<sup>1</sup> Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^6], und [^7],
+<sup>1</sup> Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^5], und [^6],
 
 <sup>2</sup> Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
 
@@ -325,7 +325,7 @@ verordnet:
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2008[^8]
+Datum des Inkrafttretens: 1. Mai 2008[^7]
 
 SBE X/7 458
 
@@ -343,6 +343,13 @@ SBE X/7 458
 | 03.07.2014 | 01.09.2014 | Art. 31b | eingefügt | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Art. 31c | eingefügt | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Titel 7. | geändert | SBE 2014 57 |
+| 19.06.2018 | 01.01.2019 | Art. 21 Abs. 1 | aufgehoben | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 21 Abs. 3 | geändert | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 23 Abs. 1 | geändert | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 23 Abs. 3 | aufgehoben | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 24 Abs. 1 | geändert | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 25 Abs. 1 | aufgehoben | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 25 Abs. 2 | geändert | SBE 2018 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -352,6 +359,13 @@ SBE X/7 458
 | Ingress | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 8 Abs. 3 | 29.11.2011 | 01.01.2012 | geändert | SBE XII/3 218 |
 | Art. 19 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 21 Abs. 1 | 19.06.2018 | 01.01.2019 | aufgehoben | SBE 2018 16 |
+| Art. 21 Abs. 3 | 19.06.2018 | 01.01.2019 | geändert | SBE 2018 16 |
+| Art. 23 Abs. 1 | 19.06.2018 | 01.01.2019 | geändert | SBE 2018 16 |
+| Art. 23 Abs. 3 | 19.06.2018 | 01.01.2019 | aufgehoben | SBE 2018 16 |
+| Art. 24 Abs. 1 | 19.06.2018 | 01.01.2019 | geändert | SBE 2018 16 |
+| Art. 25 Abs. 1 | 19.06.2018 | 01.01.2019 | aufgehoben | SBE 2018 16 |
+| Art. 25 Abs. 2 | 19.06.2018 | 01.01.2019 | geändert | SBE 2018 16 |
 | Art. 30 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 31a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
 | Art. 31b | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
@@ -362,8 +376,7 @@ SBE X/7 458
 [^1]: GS V A/11/1
 [^2]: Die in dieser Verordnung verwendeten Personen- und Funktionsbezeichnungen beziehen sich auf beide Geschlechter.
 [^3]: GS II C/1/1
-[^4]: GS II A/6/7
-[^5]: GS II A/6/2
-[^6]: GS I F/1
-[^7]: GS I F/2
-[^8]: B des RR vom 29. April 2008
+[^4]: GS II A/6/2
+[^5]: GS I F/1
+[^6]: GS I F/2
+[^7]: B des RR vom 29. April 2008
