@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "851.220"
 title: "Decreto esecutivo concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/115158/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/115162/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21116"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Decreto esecutivo
 concernente la legge federale sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità
-(del 7 dicembre 2017)
+(del 16 ottobre 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
@@ -29,11 +29,11 @@ quale i Cantoni possono limitare le spese prese in considerazione a causa del so
 istituto o in un ospedale e devono determinare l’importo delle spese personali;
 richiamato l’art. 11 cpv. 2 LPC, per il quale i Cantoni possono fissare l’importo della sostanza
 delle persone che vivono in un istituto o in un ospedale;
-richiamati gli art. 2 e 4 della legge di applicazione della legge federale del 6 ottobre 2006
+richiamati gli art. 2 e 4 della legge di applicazione della legge federale concernente le
+prestazioni complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità
+del 23 ottobre 2007 (LaLPC);
+richiamato l’art. 3 del regolamento della legge di applicazione della legge federale
 concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i
-superstiti e l’invalidità del 23 ottobre 2007 (LaLPC);
-richiamato l’art. 3 del regolamento della legge di applicazione della legge federale 6 ottobre
-2006 concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i
 superstiti e l’invalidità del 19 dicembre 2007 (Reg. LaLPC);
 decreta:
 
@@ -50,9 +50,8 @@ complementare degli assicurati ospiti in istituto di cura per invalidi è di 100
 
 prestazione
 
-Spese personali degli assicurati ospiti in
-istituto di cura per anziani o in istituto
-di cura per invalidi
+Spese personali degli assicurati ospiti in istituto
+di cura per anziani o in istituto di cura per invalidi
 Art. 3
 Le spese personali degli assicurati ospiti in istituto di cura per anziani o in istituto di
 cura per invalidi ammontano a:
@@ -77,15 +76,16 @@ b) è stato sottoscritto un accordo tra le parti (cessione di credito);
 c) l’importo della nota d’onorario è di almeno 500 franchi.
 2Le note d’onorario che non adempiono le succitate condizioni sono rimborsate direttamente al
 beneficiario di prestazione complementare.
+
 1
 
 851.220
 Entrata in vigore e durata
 Art. 6
-Ottenuta l’approvazione federale, Il presente decreto esecutivo è pubblicato nel
-Bollettino ufficiale delle leggi, entra in vigore il 1° gennaio 2018 e resta in vigore fino al 31
-dicembre 2018.
+Ottenuta l’approvazione federale, il presente decreto esecutivo è pubblicato nel
+Bollettino ufficiale delle leggi, entra in vigore il 1° gennaio 2019 e resta in vigore fino al 31
+dicembre 2019.
 
-Pubblicato nel BU 2018, 1.
+Pubblicato nel BU 2018, 434.
 
 2
