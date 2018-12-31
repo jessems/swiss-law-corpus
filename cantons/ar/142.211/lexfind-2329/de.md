@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/8469/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/8471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -1179,8 +1179,8 @@ Lf. Nr. / Abl.
 
 Anhang 1
 
-Lohntabelle 2018
-(Löhne 2018; mit genereller Erhöhung)
+Lohntabelle 2019
+(Löhne 2019; ohne generelle Erhöhung)
 
 Jahresgehalt
 
@@ -1606,7 +1606,7 @@ ab 748
 
 4'875
 
-Gemäss RRB-2017-605 vom 12. Dezember 2017 werden die Werte 2017 (Anhang 1 BVO) per 1. Januar 2018 generell um 0.6 % erhöht.
+Genehmigt gemäss RRB-2018-505 vom 20. November 2018
 
 "OIBOH
 
@@ -1818,7 +1818,7 @@ Total
 
 Anhang 3
 
-Lohntabelle für kantonale Lehrende für das Jahr 2018
+Lohntabelle für kantonale Lehrende für das Jahr 2019
 Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai 2010 (bGS 142.211.3).
 
