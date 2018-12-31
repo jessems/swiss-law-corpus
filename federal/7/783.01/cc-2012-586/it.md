@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Ordinanza del 29 agosto 2012 sulle poste (OPO)"
 short: "OPO"
 lang: "it"
-version: "2015-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20150728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20150728-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sulle poste
 (OPO)
-del 29 agosto 2012 (Stato 28 luglio 2015)
+del 29 agosto 2012 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 2, 6 capoverso 5, 7 capoverso 5, 9 capoverso 2, 10,
@@ -732,9 +732,8 @@ la casa in questione si trova in un insediamento costituito da almeno cinque
 case abitate tutto l’anno e distribuite su una superficie massima di un ettaro;
 oppure
 
-b. 8
-la durata del tragitto per servire una casa abitata tutto l’anno non supera complessivamente i due minuti a partire da un insediamento di cui alla lettera a.
-
+b. 8 la durata del tragitto per servire una casa abitata tutto l’anno non supera
+complessivamente i due minuti a partire da un insediamento di cui alla lettera a.
 2 La Posta non è tenuta a distribuire a domicilio gli invii postali conformemente al
 
 capoverso 1, se:
@@ -797,29 +796,29 @@ Raggiungibilità
 locali della popolazione e dell’economia.
 4 La rete di uffici e agenzie postali deve garantire che il 90 per cento della popola-
 
-zione residente permanente possa raggiungere, a piedi o con i mezzi pubblici, un
-ufficio o un’agenzia postale nell’arco di 20 minuti. Se la Posta offre un servizio a
-domicilio, questo arco di tempo è di 30 minuti.
+zione residente permanente di un Cantone possa raggiungere, a piedi o con i mezzi
+pubblici, un ufficio o un’agenzia postale nell’arco di 20 minuti. Se la Posta offre un
+servizio a domicilio, questo arco di tempo è di 30 minuti.9
 5 Per servizio a domicilio s’intende la presa in consegna presso il mittente di invii
 
 postali di cui all’articolo 29 capoversi 1 lettera a e 2 lettera a.
+5bis Nelle regioni urbane e negli agglomerati secondo la statistica federale deve
+
+essere garantito almeno un punto d’accesso con servizio. Ogni volta che è superata
+la soglia di 15 000 abitanti o occupati, deve essere gestito un ulteriore punto
+d’accesso con servizio.10
 6 Il metodo per misurare la raggiungibilità deve essere scientificamente riconosciuto
 
 e certificato da un organo indipendente. Deve inoltre tenere conto dello stato della
 tecnica.
 7 La PostCom approva i metodi e gli strumenti di misurazione.
 
-Art. 34
+9
+10
 
-Procedura in caso di chiusura o trasferimento di un ufficio o
-un’agenzia postale
-
-1 Prima di chiudere o trasferire un ufficio o un’agenzia, la Posta consulta le autorità
-
-dei Comuni interessati. Si adopera per trovare una soluzione di comune accordo.
-2 La Posta informa il servizio cantonale competente circa l’avvio dei colloqui e
-
-l’esito della procedura.
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4675).
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
 
 11
 
@@ -827,10 +826,32 @@ l’esito della procedura.
 
 Posta
 
+8 La Posta e i Cantoni intrattengono un dialogo regolare sulla pianificazione e sul
+
+coordinamento della rete di uffici e agenzie postali nel rispettivo territorio cantonale.
+I Cantoni assicurano la comunicazione con i propri Comuni.11
+9 La Posta mette a disposizione in Internet un sistema interattivo dotato di funzione
+
+di ricerca e di una mappa, il quale fornisce informazioni sull’ubicazione dei punti
+d’accesso.12
+Art. 34
+
+Procedura in caso di chiusura o trasferimento di un ufficio o
+un’agenzia postale
+
+1 Almeno sei mesi prima di chiudere o trasferire un ufficio o un’agenzia, la Posta
+
+consulta le autorità dei Comuni interessati. Si adopera per trovare una soluzione di
+comune accordo.13
+2 La Posta informa il servizio cantonale competente circa l’avvio dei colloqui e
+l’esito della procedura.
 3 In assenza di una soluzione di comune accordo, le autorità dei Comuni interessati
 possono adire la PostCom entro 30 giorni dalla notificazione della decisione della
 Posta.
-4 La PostCom può invitare i servizi interessati ad una trattativa.
+4 La PostCom conduce una procedura di conciliazione tra la Posta e le autorità dei
+
+Comuni in questione. Può invitare i servizi interessati ad una trattativa e dare ai
+Cantoni interessati la possibilità di prendere posizione.14
 5 Un volta adita, la PostCom rivolge entro sei mesi una raccomandazione alla Posta.
 Nel far ciò, verifica se:
 
@@ -838,10 +859,7 @@ a.
 
 la Posta si è attenuta a quanto previsto nel capoverso 1;
 
-b.
-
-sono soddisfatti i requisiti di raggiungibilità di cui all’articolo 33; e se
-
+b.15 sono soddisfatti i requisiti di raggiungibilità di cui agli articoli 33 e 44; e
 c.
 
 la decisione della Posta tiene conto delle caratteristiche regionali.
@@ -860,6 +878,27 @@ Invii esclusi dal trasporto
 1 La Posta può escludere dal trasporto gli invii postali di cui all’articolo 29 se questi
 
 contengono:
+11
+12
+13
+14
+15
+
+12
+
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4675).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4675).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4675).
+
+783.01
+
+Poste. O
+
 a.
 
 merci pericolose in quantità superiore al limite legale;
@@ -888,9 +927,6 @@ Giornali e periodici aventi diritto a una riduzione per la distribuzione
 riduzioni sui costi di distribuzione. Hanno diritto a una riduzione per la distribuzione
 i quotidiani e i settimanali di cui all’articolo 16 capoverso 4 lettera a LPO. Per
 stampa regionale e locale si intendono i quotidiani e i settimanali che:
-
-12
-
 a.
 
 sono in abbonamento;
@@ -906,10 +942,6 @@ sono diffusi prevalentemente in Svizzera;
 d.
 
 sono pubblicati almeno settimanalmente;
-
-783.01
-
-Poste. O
 
 e.
 
@@ -951,7 +983,13 @@ m. non pesano più di 1 kg, compresi gli inserti.
 2 Non è considerata un’edizione locale con propria testata secondo il capoverso 1
 
 lettera l il quotidiano o il settimanale pubblicato con un titolo a sé stante e che non è
-né direttamente né indirettamente, quanto a capitale e voti, in maggioranza di proprietà dell’editore del giornale principale. Per giornale principale si intende il giornale che mette a disposizione delle altre testate della rete le parti principali dei
+né direttamente né indirettamente, quanto a capitale e voti, in maggioranza di pro13
+
+783.01
+
+Posta
+
+prietà dell’editore del giornale principale. Per giornale principale si intende il giornale che mette a disposizione delle altre testate della rete le parti principali dei
 contenuti redazionali.
 3 Allo scopo di garantire la varietà della stampa associativa e delle fondazioni sono
 
@@ -993,11 +1031,6 @@ h.
 
 hanno una tiratura media, autenticata da un organo di controllo indipendente
 e riconosciuto, compresa tra i 1000 e i 300 000 esemplari per edizione;
-13
-
-783.01
-
-Posta
 
 i.
 
@@ -1038,9 +1071,13 @@ l’autodichiarazione non è presentata o è incompleta, la riduzione può esser
 
 comunicarlo all’UFCOM per scritto entro 30 giorni. Il diritto alla riduzione si
 estingue l’ultimo giorno del mese in cui i requisiti non sono più soddisfatti.
-6 Per il resto si applicano le disposizioni della legge del 5 ottobre 19909 sulle so-
+14
 
-vvenzioni.
+783.01
+
+Poste. O
+
+6 Per il resto si applicano le disposizioni della legge del 5 ottobre 199016 sulle sovvenzioni.
 
 Sezione 3:
 Francobolli speciali con e senza supplemento sul prezzo di vendita
@@ -1058,17 +1095,6 @@ organizzazioni
 Le organizzazioni dedite a compiti d’interesse nazionale culturale, sociale o
 dell’assistenza ai minori possono chiedere alla Posta di emettere francobolli speciali
 con supplemento.
-
-9
-
-14
-
-RS 616.1
-
-783.01
-
-Poste. O
-
 Art. 40
 
 Impiego dei contributi
@@ -1093,6 +1119,8 @@ Emissione di francobolli speciali senza supplemento
 
 1 La Posta può emettere francobolli speciali senza supplemento, in particolare:
 
+16
+
 a.
 
 nell’ambito di importanti manifestazioni nazionali o internazionali, in occasione di iniziative di enti nazionali o internazionali, nonché a favore di organizzazioni di notevole interesse pubblico;
@@ -1105,9 +1133,15 @@ c.
 
 per commemorare personalità svizzere ed estere decedute.
 
-2 Le richieste vanno inoltrate alla Posta tempestivamente; questa prende una decisi-
+RS 616.1
 
-one definitiva in merito.
+15
+
+783.01
+
+Posta
+
+2 Le richieste vanno inoltrate alla Posta tempestivamente; questa prende una decisione definitiva in merito.
 3 I richiedenti non possono far valere pretese finanziarie.
 
 Capitolo 4:
@@ -1137,12 +1171,8 @@ obblighi di identificazione dell’ordinante a livello nazionale o internazional
 d.
 
 il versamento di contanti sul proprio conto per il traffico dei pagamenti;
-15
 
-783.01
 e.
-
-Posta
 
 il prelievo di contanti dal proprio conto per il traffico dei pagamenti, fatta
 salva la disponibilità di contanti nel punto di prelievo.
@@ -1156,11 +1186,35 @@ Accesso alle prestazioni nel settore del traffico dei pagamenti
 
 1 L’accesso alle prestazioni nel settore del traffico dei pagamenti è adeguato se il
 
-90 per cento della popolazione residente permanente può accedere nell’arco di
-30 minuti, a piedi o con i mezzi pubblici, alle prestazioni di cui all’articolo 43 capoverso 1 lettere c–e.
+90 per cento della popolazione residente permanente di un Cantone può accedere
+nell’arco di 20 minuti, a piedi o con i mezzi pubblici, alle prestazioni di cui
+all’articolo 43 capoverso 1 lettere c–e.17
+1bis In zone in cui vi è unicamente un’agenzia postale, la Posta offre il servizio di
+pagamento in contanti al domicilio del cliente o in un altro modo appropriato.18
 2 Il metodo per misurare l’accesso deve essere scientificamente riconosciuto e certificato da un organo indipendente. Deve inoltre tenere conto dello stato della tecnica.
 3 L’UFCOM approva il metodo e gli strumenti di misurazione.
 
+17
+18
+
+16
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4675).
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+
+783.01
+
+Poste. O
+
+4 La Posta e i Cantoni intrattengono un dialogo regolare sulla pianificazione e sul
+
+coordinamento della rete di uffici e agenzie postali nel rispettivo territorio cantonale.
+I Cantoni assicurano la comunicazione con i propri Comuni.19
+5 La Posta mette a disposizione in Internet un sistema interattivo dotato di funzione
+
+di ricerca e di una mappa, il quale fornisce informazioni sull’ubicazione dei punti di
+accesso.20
 Art. 45
 
 Eccezioni
@@ -1182,8 +1236,8 @@ vi è il rischio di gravi danni sul piano legale e della reputazione.
 preclusione delle prestazioni.
 
 Capitolo 5:
-Finanziamento del servizio universale nei settori dei servizi postali e
-del traffico dei pagamenti
+Finanziamento del servizio universale nei settori dei servizi postali e del
+traffico dei pagamenti
 Art. 46
 
 Principio
@@ -1205,16 +1259,23 @@ periodicamente se i prezzi sono stati fissati indipendentemente dalla distanza.
 
 Posta fissa i prezzi per la distribuzione dei giornali e periodici di cui
 all’articolo 29 capoverso 1 lettera c indipendentemente dalla distanza. L’UFCOM
+controlla periodicamente se i prezzi sono stati fissati indipendentemente dalla distanza.
 
-16
+4 Per i giornali e i periodici, per i quali sussiste il diritto a una riduzione per la distribuzione secondo l’articolo 36, è concessa, per ogni esemplare, una riduzione sul
+prezzo fissato secondo il capoverso 3.
+
+19
+20
+
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+
+17
 
 783.01
 
-Poste. O
+Posta
 
-controlla periodicamente se i prezzi sono stati fissati indipendentemente dalla distanza.
-4 Per i giornali e i periodici, per i quali sussiste il diritto a una riduzione per la distribuzione secondo l’articolo 36, è concessa, per ogni esemplare, una riduzione sul
-prezzo fissato secondo il capoverso 3.
 5 La Posta calcola annualmente la riduzione per la distribuzione in base alla quantità
 
 di stampa regionale e locale ovvero di stampa associativa e delle fondazioni che,
@@ -1273,13 +1334,6 @@ Dettagli concernenti il calcolo dei costi netti
 1 La Posta calcola i costi netti come differenza tra i costi evitati e i ricavi non conse-
 
 guiti nei settori dei servizi postali e del traffico dei pagamenti.
-
-17
-
-783.01
-
-Posta
-
 2 I costi netti derivanti dall’obbligo di fornire il servizio universale sono determinati
 
 congiuntamente per le singole disposizioni concernenti tale obbligo.
@@ -1287,6 +1341,12 @@ congiuntamente per le singole disposizioni concernenti tale obbligo.
 
 costi evitati sono determinati tenendo conto di tutti i processi sottoposti
 all’obbligo di fornire il servizio universale.
+
+18
+
+783.01
+
+Poste. O
 
 4 I ricavi non conseguiti sono determinati tenendo conto delle prestazioni erogate nei
 settori dei servizi postali e del traffico dei pagamenti che rappresentano almeno
@@ -1339,25 +1399,24 @@ ria, al netto del reddito non operativo e tenendo conto di un’eventuale compen
 netto dei costi non operativi e tenendo conto degli ammortamenti figurativi e dei
 costi figurativi del capitale, nonché di un’eventuale compensazione dei costi netti. I
 costi del capitale sono calcolati con il metodo del costo medio ponderato del capitale
-
-18
-
-783.01
-
-Poste. O
-
 (Weighted Average Cost of Capital, WACC), basandosi sulla struttura del capitale di
 imprese comparabili e di interessi commisurati al rischio.
 5 I costi netti di cui agli articoli 49 e 50 sono calcolati sulla base dei costi e dei ricavi
 
 esposti nella contabilità d’esercizio secondo i capoversi 24 prima della compensazione dei costi netti di cui all’articolo 51. Per verificare il rispetto del divieto di
+19
+
+783.01
+
+Posta
+
 sovvenzionamento trasversale di cui all’articolo 48 sono determinanti i costi e i
 ricavi dopo la compensazione dei costi netti.
 
 Capitolo 6: Vigilanza
 Sezione 1:
-Vigilanza sul servizio universale nei settori dei servizi postali e
-del traffico dei pagamenti
+Vigilanza sul servizio universale nei settori dei servizi postali e del
+traffico dei pagamenti
 Art. 53
 
 Verifica del rispetto dei requisiti qualitativi dei servizi postali
@@ -1370,8 +1429,8 @@ consegna di cui all’articolo 32 e la raggiungibilità di cui all’articolo 33
 
 Art. 54
 
-Verifica dell’accesso alle prestazioni nel settore del traffico
-dei pagamenti
+Verifica dell’accesso alle prestazioni nel settore del traffico dei
+pagamenti
 
 1 La Posta incarica un organo indipendente di misurare annualmente i requisiti
 relativi all’accesso alle prestazioni nel settore del traffico dei pagamenti di cui
@@ -1396,15 +1455,16 @@ dall’obbligo di fornire il servizio universale nei settori dei servizi postali
 
 e i costi incrementali derivanti da una prestazione, nonché l’attribuzione alla prestazione interessata dei costi dei processi principali e di quelli subordinati rilevanti e se
 non è soddisfatto il criterio di cui all’articolo 48 capoverso 1 lettera a.
-19
-
-783.01
-
-Posta
-
 5 Se la prova di cui al capoverso 4 non può essere fornita, la Posta espone i costi
 
 unici della prestazione in questione.
+
+20
+
+783.01
+
+Poste. O
+
 Art. 56
 
 Approvazione dei calcoli dei costi netti
@@ -1419,7 +1479,7 @@ Art. 57
 Verifica indipendente
 
 La Posta incarica un’impresa di revisione sotto sorveglianza statale secondo
-l’articolo 7 della legge del 16 dicembre 200510 sui revisori di effettuare la verifica,
+l’articolo 7 della legge del 16 dicembre 200521 sui revisori di effettuare la verifica,
 destinata alla PostCom:
 a.
 
@@ -1457,9 +1517,7 @@ la relazione di bilancio relativa all’anno precedente.
 
 documenti in formato elettronico o cartaceo:
 
-10
-
-20
+21
 
 a.
 
@@ -1470,12 +1528,6 @@ b.
 
 le indicazioni relative all’evoluzione dei posti di lavoro;
 
-RS 221.302
-
-783.01
-
-Poste. O
-
 c.
 
 la descrizione delle zone servite e il numero di uffici e agenzie postali in cui
@@ -1484,6 +1536,14 @@ sono offerte prestazioni postali;
 d.
 
 gli elenchi delle offerte e i prezzi di listino;
+
+RS 221.302
+
+21
+
+783.01
+
+Posta
 
 e.
 
@@ -1528,8 +1588,8 @@ indicare il numero di case presso cui, secondo l’articolo 31 capoverso 2, non
 
 Art. 61
 
-Analisi delle condizioni di lavoro abituali nel settore e definizione
-di standard minimi
+Analisi delle condizioni di lavoro abituali nel settore e definizione di
+standard minimi
 
 1 La PostCom analizza periodicamente le condizioni di lavoro abituali nel settore, in
 particolare sulla base dei seguenti criteri:
@@ -1562,11 +1622,12 @@ Può iscrivervi, in particolare, misure, oneri e sanzioni.
 2 La PostCom può pubblicare un elenco dei fornitori notificati e i dati sul servizio
 
 universale nel settore dei servizi postali.
-21
+
+22
 
 783.01
 
-Posta
+Poste. O
 
 Sezione 3:
 Competenza dell’UFCOM e obbligo di fornire informazioni
@@ -1622,15 +1683,13 @@ Istituzione
 1 La PostCom istituisce l’organo di conciliazione per una durata determinata. A tale
 
 scopo può indire una pubblica gara. Quest’ultima non soggiace agli articoli 32–39
-dell’ordinanza dell’11 dicembre 199511 sugli acquisti pubblici.
+dell’ordinanza dell’11 dicembre 199522 sugli acquisti pubblici.
 2 La
 
 PostCom deve approvare la nomina delle persone fisiche designate quali
 responsabili dell’organo di conciliazione.
 
 3 L’organo di conciliazione deve:
-
-11
 
 22
 
@@ -1649,11 +1708,12 @@ necessarie competenze professionali;
 
 RS 172.056.11
 
+23
+
 783.01
-
-Poste. O
-
 d.
+
+Posta
 
 garantire la trasparenza della sua attività nei confronti della PostCom e di
 tutta la collettività, impegnandosi in particolare a pubblicare annualmente un
@@ -1725,11 +1785,11 @@ Obblighi dei fornitori
 1 I fornitori coinvolti in una richiesta di conciliazione sono tenuti a partecipare alla
 
 procedura di conciliazione.
-23
+24
 
 783.01
 
-Posta
+Poste. O
 
 2 Su richiesta, i fornitori trasmettono all’organo di conciliazione i dati necessari per
 
@@ -1744,7 +1804,7 @@ controversia purché sia necessario all’adempimento dei compiti affidatigli. C
 i dati in questione al massimo per cinque anni dopo la conclusione della procedura
 di conciliazione.
 2 Le persone incaricate dall’organo di conciliazione di svolgere un compito sono
-tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale12.
+tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale23.
 La PostCom può sciogliere una persona dal segreto d’ufficio in quanto sia necessario per la composizione della controversia.
 3 L’organo di conciliazione può pubblicare le sue proposte di conciliazione in forma
 
@@ -1777,9 +1837,7 @@ rispettati o non lo sono più, l’organo di conciliazione assume le spese della
 
 può:
 
-12
-
-24
+23
 
 a.
 
@@ -1793,9 +1851,11 @@ amministrativo oppure completarlo con oneri.
 
 RS 311.0
 
+25
+
 783.01
 
-Poste. O
+Posta
 
 4 Se l’organo di conciliazione cessa qualsiasi attività o fa fallimento, la PostCom
 
@@ -1807,8 +1867,8 @@ di fatto e se ciò è necessario per tutelare interessi pubblici preponderanti.
 Capitolo 7: Cassette delle lettere e impianti di cassette delle lettere
 Art. 73
 
-Obbligo di installare una cassetta delle lettere o un impianto
-di cassette delle lettere, intestazione e dimensioni
+Obbligo di installare una cassetta delle lettere o un impianto di
+cassette delle lettere, intestazione e dimensioni
 
 1 Il proprietario di un immobile deve installare, a proprie spese, una cassetta delle
 
@@ -1861,11 +1921,11 @@ pregiudica l’estetica di edifici che l’autorità ha designato come degni di 
 
 con il proprietario dell’immobile. I fornitori che non sono parti contraenti e effettua-
 
-25
+26
 
 783.01
 
-Posta
+Poste. O
 
 no la distribuzione a domicilio nella stessa zona devono essere preventivamente
 consultati.
@@ -1911,7 +1971,7 @@ dal DATEC. Nel regolamento disciplina anche la tassa di procedura e l’emolumen
 per l’esame del caso di cui all’articolo 71.
 4 Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre
 
-200413 sugli emolumenti.
+200424 sugli emolumenti.
 Art. 78
 
 Tasse di vigilanza
@@ -1930,15 +1990,15 @@ Inizio e fine dell’assoggettamento
 1 L’assoggettamento inizia dal momento in cui decorre l’obbligo di notifica e termi-
 
 na con la cessazione dell’attività.
-13
-
-26
+24
 
 RS 172.041.1
 
+27
+
 783.01
 
-Poste. O
+Posta
 
 2 Se l’obbligo di pagare la tassa di vigilanza non inizia o termina con l’anno conta-
 
@@ -1953,7 +2013,7 @@ Fatturazione, esigibilità, differimento e prescrizione
 sione.
 3 L’esigibilità, il differimento e la prescrizione sono retti dalle disposizioni dell’ordi-
 
-nanza generale dell’8 settembre 200414 sugli emolumenti.
+nanza generale dell’8 settembre 200425 sugli emolumenti.
 
 Capitolo 9: Relazioni internazionali
 Art. 81
@@ -1979,28 +2039,28 @@ Disposizioni transitorie
 
 1 Le disposizioni della presente ordinanza si applicano alla Posta Svizzera ai sensi
 
-della legge del 30 aprile 199715 sull’organizzazione delle poste fino alla trasformazione nella nuova forma giuridica ai sensi dell'articolo 13 capoverso 2 LOP.
+della legge del 30 aprile 199726 sull’organizzazione delle poste fino alla trasformazione nella nuova forma giuridica ai sensi dell'articolo 13 capoverso 2 LOP.
 2 I fornitori di cui agli articoli 3 capoverso 1 e 8 capoverso 1 della presente ordi-
 
 nanza devono notificarsi presso la PostCom entro due mesi dall’entrata in vigore
 dell’ordinanza. Questa disposizione si applica anche ai fornitori che dispongono di
 una concessione oppure che sono notificati secondo il diritto anteriore.
 3 Le richieste di annullamento delle concessioni rilasciate in virtù dell’articolo 5
-della legge del 30 aprile 199716 sulle poste devono essere presentate al DATEC
-14
-15
-16
+della legge del 30 aprile 199727 sulle poste devono essere presentate al DATEC
+25
+26
+27
+
+28
 
 RS 172.041.1
 [RU 1997 2465, 2000 2355 all. n. 22, 2001 707 art. 31 n. 3, 2003 3385, 2007 4703.
 RU 2012 5043 all. n. I]
 [RU 1997 2452, 2003 4297]
 
-27
-
 783.01
 
-Posta
+Poste. O
 
 entro sei mesi dall’entrata in vigore della presente ordinanza. Le richieste sono
 trattate gratuitamente.
@@ -2020,11 +2080,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-28
+29
 
 783.01
 
-Poste. O
+Posta
 
 Allegato 1
 (art. 73 cpv. 2)
@@ -2075,17 +2135,17 @@ larghezza profondità fessura
 25
 15
 
+* In caso di scomparti per le lettere e di deposito combinati di tipo verticale, 8 cm.
+
+30
+
 15  25
 15  35,5
 35,5  25
 
-* In caso di scomparti per le lettere e di deposito combinati di tipo verticale, 8 cm.
-
-29
-
 783.01
 
-Posta
+Poste. O
 
 Allegato 2
 (art. 82)
@@ -2095,23 +2155,29 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-l’ordinanza del 26 novembre 200317 sulle poste,
+l’ordinanza del 26 novembre 200328 sulle poste,
 
 2.
 
-l’ordinanza del DATEC del 18 marzo 199818 concernente l’ordinanza sulle
+l’ordinanza del DATEC del 18 marzo 199829 concernente l’ordinanza sulle
 poste.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-…19
+…30
 
-17
-18
-19
-
+28
+29
 30
 
 [RU 2003 4753, 2006 3 4705 II 78, 2007 5649, 2009 1665, 2011 5227 I 7.1]
 [RU 1998 1609]
 Le mod. possono essere consultate alla RU 2012 5009.
+
+31
+
+783.01
+
+32
+
+Posta
