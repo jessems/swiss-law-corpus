@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM)"
 short: "OOSM"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20130101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ dell’Istituto svizzero per gli agenti terapeutici
 concernente l’omologazione semplificata di medicamenti e
 l’omologazione di medicamenti con procedura di notifica
 (OOSM)
-del 22 giugno 2006 (Stato 1° gennaio 2013)
+del 22 giugno 2006 (Stato 1° gennaio 2019)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
-visti gli articoli 9 capoverso 4 e 14 capoverso 1 lettere a, c, d, e, f, g e capoverso 2
-della legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
-visto l’articolo 6 dell’ordinanza del 28 settembre 20012 concernente
-l’organizzazione dell’Istituto svizzero per gli agenti terapeutici;
-in esecuzione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
-al commercio,
+Ingresso
+visti gli articoli 9a, 14 capoverso 1 lettera a–aquater, d–g e 2, 15 capoverso 2 e 72a
+capoverso 1 lettera k della legge del 15 dicembre 20001 sugli agenti terapeutici
+(LATer);
+in esecuzione della legge federale del 6 ottobre 19952 sugli ostacoli tecnici al
+commercio,3
 ordina:
 
 Capitolo 1:
@@ -36,21 +36,49 @@ Oggetto
 1 La presente ordinanza disciplina le procedure per l’omologazione semplificata di
 
 medicamenti e la relativa omologazione su semplice notifica.
-2 Si applica a:
+2 Essa disciplina:
 
 a.
 
-medicamenti per le malattie suscettibili di avere esito letale di cui all’articolo 9 capoverso 4 LATer;
+l’omologazione temporanea di medicamenti ai sensi dell’articolo 9a LATer;
 
 b.
 
-medicamenti di cui all’articolo 14 LATer.
+l’omologazione semplificata di medicamenti ai sensi degli articoli 14 e 14a
+LATer;
 
-Art. 2
+c.
+
+l’omologazione di medicamenti con procedura di notifica ai sensi dell’articolo 15 capoverso 1 lettera b LATer;
+
+d.
+
+l’omologazione di procedimenti per la fabbricazione di medicamenti non
+standardizzabili ai sensi dell’articolo 9 capoverso 3 LATer.4
+
+RU 2006 3623
+1
+RS 812.21
+2
+RS 946.51
+3
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+4
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+1
+
+812.212.23
+Art. 25
+
+Sostanze terapeutiche
 
 Definizioni
 
-Ai sensi della presente ordinanza si intende per:
+1 Ai sensi della presente ordinanza si intende per:
+
 a.
 
 Formularium: una raccolta di monografie dei preparati;
@@ -60,29 +88,33 @@ b.
 monografia dei preparati: una raccolta di tutte le indicazioni necessarie per
 la fabbricazione, l’iscrizione e la conservazione di un determinato medicamento;
 
-RU 2006 3623
-1
-RS 812.21
-2
-RS 812.216
-3
-RS 946.51
-
-1
-
-812.212.23
 c.
 
-Sostanze terapeutiche
-
 titolare del Formularium: persona che dispone di un riconoscimento
-dell’Istituto per un Formularium e le sue monografie dei preparati.
+dell’Istituto svizzero per gli agenti terapeutici (Swissmedic) per un Formularium e le sue monografie dei preparati;
 
+d.
+
+medicamento biologico: medicamento con un principio attivo di origine biologica derivante da microorganismi, organi o tessuti di origine vegetale o
+animale, cellule o liquidi di origine umana o animale compreso sangue o
+plasma, o substrati cellulari biotecnologici, indipendentemente dal fatto che
+questi ultimi siano fabbricati con l’aiuto della tecnologia ricombinante o di
+altre tecnologie, incluse le cellule primarie;
+
+e.
+
+medicamento biotecnologico: medicamento biologico in cui il principio attivo è ottenuto da cellule coltivate in banche cellulari e per il quale vengono
+utilizzate tecnologie o procedimenti ricombinanti.
+
+2 I medicamenti con metaboliti microbiologici come principi attivi, in particolare
+
+antibiotici, amminoacidi, carboidrati o altre sostanze a basso peso molecolare, non
+sono considerati medicamenti biotecnologici.
 Art. 3
 
 Diritto applicabile
 
-Le disposizioni dell’ordinanza del 9 novembre 20014 per l’omologazione di medicamenti (OOMed) sono applicabili sempre che la presente ordinanza non preveda
+Le disposizioni dell’ordinanza del 9 novembre 20016 per l’omologazione di medicamenti (OOMed) sono applicabili sempre che la presente ordinanza non preveda
 deroghe.
 
 Capitolo 2:
@@ -96,26 +128,26 @@ Condizioni
 
 1 Un medicamento per uso umano ottiene su domanda lo statuto di medicamento
 
-importante per malattie rare (medicamento orfano, Orphan drug), se il richiedente
-prova che:
-a.
+importante per malattie rare (medicamento orfano o orphan drug), se il richiedente
 
-il medicamento serve per la diagnosi, la prevenzione o il trattamento di una
-malattia suscettibile di avere esito letale o di rendere invalidi in modo cronico dalla quale sono affette in Svizzera, al momento della presentazione della
-domanda, al massimo cinque persone su diecimila; oppure
-
-b.5 lo statuto di medicamento importante per malattie rare è stato conferito al
-medicamento o al suo principio attivo da un altro Paese con controllo del
-medicamento equivalente ai sensi dell’articolo 13 LATer.
-2 Il criterio della prevalenza di cui al capoverso 1 lettera a deve essere provato con i
-
-dati e i documenti seguenti:
-
-4
 5
+6
 
 2
 
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+dimostra che il medicamento corrisponde ai criteri dell’articolo 4 capoverso 1 lettera adecies LATer.7
+2 La prova che un medicamento, per cui viene richiesto lo statuto di medicamento
+
+orfano ai sensi dell’articolo 4 capoverso 1 lettera adecies numero 1 LATer, serve per
+la diagnosi, la prevenzione o il trattamento di una malattia rara, va inoltrata insieme
+ai seguenti dati e documenti:8
 a.
 
 i documenti di riferimento che determinano che la malattia prevista per un
@@ -133,55 +165,100 @@ un’analisi bibliografica della letteratura specialistica pertinente o un rinvi
 un’analisi o a informazioni corrispondenti ottenute da banche dati riguardanti la Svizzera oppure, se mancano i dati sulla Svizzera, un rinvio alle banche
 dati dei Paesi terzi con le quali sono effettuate le estrapolazioni necessarie.
 
-RS 812.212.22
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
-1° gen. 2013 (RU 2012 5677).
-
-Omologazione di medicamenti
-
-812.212.23
-
 3 Questi documenti possono essere presentati in qualsiasi momento nel corso della
 
 procedura o assieme alla domanda di omologazione (art. 26).
 3bis Per i principi attivi o i medicamenti il cui statuto di medicamento orfano è stato
 
 diversamente valutato da due Paesi con controllo del medicamento equivalente ai
-sensi dell’articolo 13 LATer l’Istituto esegue una propria valutazione dei dati che
-serve a provare la gravità e la rarità della malattia.6
-4 Per le domande secondo il capoverso 1 lettera b, il richiedente deve provare che il
-principio attivo cui all’estero è stato conferito lo statuto di medicamento orfano, è
-contenuto anche nel medicamento oggetto della domanda.7
+sensi dell’articolo 13 LATer e Swissmedic9 esegue una propria valutazione dei dati
+che serve a provare la gravità e la rarità della malattia.10
+4 Nelle domande in cui per un medicamento viene richiesto lo statuto di medicamen-
+
+to orfano ai sensi dell’articolo 4 capoverso 1 lettera adecies numero 2 LATer, il
+richiedente deve provare che il principio attivo cui all’estero è stato conferito lo
+statuto di medicamento orfano è contenuto anche nel medicamento oggetto della
+domanda.11
 5 Se la domanda riguarda una nuova indicazione di un medicamento già omologato,
 
 il titolare dell’omologazione presenta una domanda separata che copre esclusivamente le indicazioni per malattie rare.
+
+7
+8
+9
+10
+11
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuova espressione giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore
+dal 1° gen. 2019 (RU 2018 3657). Di detta mod. è tenuto conto in tutto il testo.
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen.
+2013 (RU 2012 5677).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+3
+
+812.212.23
 Art. 5
 
-Conferimento dello statuto
+Sostanze terapeutiche
 
-L’Istituto conferisce lo statuto di medicamento orfano se il medicamento soddisfa i
-requisiti di cui all’articolo 4. Lo statuto può essere vincolato a condizioni e oneri.
-Art. 6
+Conferimento dello statuto e obbligo di comunicazione 12
+
+1 Swissmedic conferisce lo statuto di medicamento orfano se il medicamento soddisfa i requisiti di cui all’articolo 4. Lo statuto può essere vincolato a condizioni e
+oneri.
+2 Se a un medicamento è stato conferito lo statuto di medicamento orfano ai sensi
+dell’articolo 4 capoverso 1 lettera adecies numero 2 LATer, il richiedente o il titolare
+dell’omologazione deve presentare a Swissmedic tutte le decisioni relative al conferimento dello statuto di medicamento orfano adottate in altri Paesi in cui vige un
+controllo dei medicamenti equivalente ai sensi dell’articolo 13 LATer.13
+
+Art. 614
 
 Revoca dello statuto
 
-L’Istituto revoca a un medicamento lo statuto di medicamento orfano:
+Swissmedic revoca a un medicamento lo statuto di medicamento orfano:
 a.
 
 su richiesta del richiedente o del titolare dell’omologazione;
 
 b.
 
-se risulta che i criteri menzionati nell’articolo 4 non sono più soddisfatti.
+se risulta che i criteri menzionati nell’articolo 4 non sono più soddisfatti;
 
-Art. 7
+c.
+
+se su richiesta di Swissmedic il richiedente o il titolare dell’omologazione
+non riesce a dimostrare che, sommate tutte le indicazioni con statuto di medicamento orfano omologate e presentate per lo stesso principio attivo
+all’interno dello stesso quadro clinico, inclusi tutti gli stadi della malattia,
+sono affette in Svizzera al massimo cinque persone su 10 000; oppure
+
+d.
+
+se lo statuto di medicamento orfano ai sensi dell’articolo 4 capoverso 1 lettera adecies numero 2 LATer conferito a un medicamento o al suo principio
+attivo è stato successivamente valutato in modo differente in un altro Paese
+in cui vige un controllo dei medicamenti equivalente ai sensi dell’articolo 13
+LATer, a meno che il richiedente o il titolare dell’omologazione dimostri
+che il medicamento o il suo principio attivo corrisponde all’articolo 4 capoverso 1 lettera adecies numero 1 LATer.
+
+Art. 715
 
 Elenco
 
-1 L’Istituto allestisce e pubblica un elenco dei medicamenti che hanno lo statuto di
+1 Swissmedic allestisce e pubblica un elenco dei medicamenti che hanno lo statuto di
 
 medicamento orfano in Svizzera.
 2 L’elenco contiene i dati seguenti:
+
+12
+13
+14
+15
+
+4
 
 a.
 
@@ -194,10 +271,21 @@ la malattia rara da trattare;
 c.
 
 il principio attivo o i principi attivi;
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
 
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
 d.
 
-il nome del richiedente;
+il nome del richiedente o del titolare dell’omologazione;
 
 e.
 
@@ -205,33 +293,23 @@ la data del conferimento dello statuto;
 
 f.
 
-la data della revoca dello statuto.
+la data della revoca dello statuto;
 
-3 Se un’autorizzazione di omologazione è rilasciata a un medicamento orfano,
-l’elenco contiene inoltre i dati seguenti:
+g.
 
-a.
-6
-7
+lo stato di omologazione del medicamento;
 
-la designazione e il numero di omologazione;
-Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen.
-2013 (RU 2012 5677).
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
-1° gen. 2013 (RU 2012 5677).
+h.
 
-3
+il numero dell’omologazione;
 
-812.212.23
-b.
-
-Sostanze terapeutiche
+i.
 
 la data dell’omologazione.
 
 Sezione 2:
 Medicamenti veterinari
-Art. 8
+Art. 816
 1 Lo
 
 statuto di medicamento importante per malattie rare (MUMS: Minor Use,
@@ -256,18 +334,26 @@ possiedano già in un altro Paese con controllo del medicamento equivalente
 lo statuto di medicamento importante per malattie rare.
 
 2 Se il richiedente giustifica la rarità dell’indicazione o la limitazione della zona di
-impiego di cui al capoverso 1 lettera a con una cifra d’affari modesta sulla quantità
-del medicamento in questione, le prove corrispondenti devono essere sottoposte
-all’Istituto e in seguito al conferimento dello statuto devono essere presentati i
-numeri concernenti la cifra d’affari sulla quantità annua del medicamento.
-3 Inoltre, si applicano per analogia l’articolo 4 capoversi 2 lettera b, 3 e 4 come pure
-
-gli articoli 5–7. Nel registro di cui all’articolo 7 si deve inoltre indicare la specie
-animale.
+impiego di cui al capoverso 1 lettera a per il fatto che riesce a vendere solo una
+quantità modesta del medicamento in questione, deve sottoporre le prove corrispondenti a Swissmedic.
+3 Per il resto si applicano per analogia gli articoli 4 capoversi 2 lettera b, 3, 3bis e 4
+nonché gli articoli 5–7. Nell’elenco di cui all’articolo 7 si deve inoltre indicare la
+specie animale cui è destinato il medicamento.
 4 Se la domanda riguarda una nuova indicazione di un medicamento già omologato o
-una nuova specie animale, il titolare dell’omologazione presenta una domanda di
-omologazione separata che copre esclusivamente le indicazioni per malattie rare o la
-nuova specie animale.
+una nuova specie animale, il titolare dell’omologazione presenta una domanda a
+parte che copre esclusivamente l’indicazione per la malattia rara o la nuova specie
+animale.
+
+16
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+5
+
+812.212.23
+
+Sostanze terapeutiche
 
 Capitolo 3:
 Riconoscimento di Formulari
@@ -275,20 +361,13 @@ Art. 9
 
 Riconoscimento di Formulari
 
-L’Istituto riconosce un Formularium se sono riconosciute le sue monografie dei
+Swissmedic riconosce un Formularium se sono riconosciute le sue monografie dei
 preparati.
-
-4
-
-Omologazione di medicamenti
-
 Art. 10
-
-812.212.23
 
 Riconoscimento di monografie dei preparati
 
-1 L’Istituto riconosce una monografia dei preparati se:
+1 Swissmedic riconosce una monografia dei preparati se:
 
 a.
 
@@ -299,19 +378,17 @@ nonché ai requisiti di cui all’allegato 1 e prova che il medicamento descritt
 b.
 
 il medicamento contiene solo principi attivi noti (art. 12 cpv. 1) o solo principi attivi e sostanze ausiliarie che figurano nella Farmacopea o in un’altra
-farmacopea riconosciuta dall’Istituto oppure sono elencati nell’allegato alla
-monografia dei preparati secondo i criteri di una monografia sulle sostanze
-della Farmacopea.
+farmacopea riconosciuta da Swissmedic oppure sono elencati nell’allegato
+alla monografia dei preparati secondo i criteri di una monografia sulle sostanze della Farmacopea.
 
-2 L’Istituto può esigere ulteriori documenti e informazioni se necessario per l’esame
+2 Swissmedic
 
-della qualità del medicamento descritto nella monografia dei preparati.
+può esigere ulteriori documenti e informazioni se necessario per
+l’esame della qualità del medicamento descritto nella monografia dei preparati.
+
 3 Il riconoscimento di monografie dei preparati è escluso per:
 
-a.
-
-i medicamenti immunologici;
-
+a.17 i vaccini, i sieri e le tossine;
 b.
 
 i prodotti del sangue;
@@ -320,11 +397,7 @@ c.
 
 i medicamenti che contengono organismi geneticamente modificati;
 
-d.
-
-i medicamenti fabbricati con l’ausilio della tecnologia ricombinante e della
-procedura sulla base di ibridomi e degli anticorpi monoclinali; nonché
-
+d.18 i medicamenti biotecnologici; nonché
 e.
 
 i medicamenti per nuove terapie che si basano sui metodi del trasferimento
@@ -338,61 +411,72 @@ Diritti e obblighi del titolare di un Formularium
 
 monografie dei preparati contenute corrispondano allo stato attuale della scienza e
 della tecnica e che, per quanto concerne i requisiti sulla qualità, siano adattati alle
-conoscenze più recenti. I documenti aggiornati devono essere presentati all’Istituto
-in ogni caso.
-2 Soltanto il rispettivo titolare del Formularium può domandare il riconoscimento di
+conoscenze più recenti. I documenti aggiornati devono essere presentati a Swissmedic 2 Soltanto il rispettivo titolare del Formularium può domandare il riconoscimento
+di un’altra monografia dei preparati o una modifica di una monografia già riconosciuta.
 
-un’altra monografia dei preparati o una modifica di una monografia già riconosciuta.
+17
+18
 
-Capitolo 4:
-Procedura di omologazione semplificata
+6
+
+Nuovo testo giusta il n. I 2 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+
+Capitolo 4: Procedure di omologazione semplificate19
 Sezione 1:
 Medicamenti a base di principi attivi noti (art. 14 cpv. 1 lett. a LATer)
-Art. 12
+Art. 1220
 
 Principio
 
 1 Un medicamento può essere omologato con procedura semplificata se il suo prin-
 
-cipio attivo è contenuto in un medicamento che è o è stato omologato dall’Istituto
+cipio attivo è contenuto in un medicamento che è o è stato omologato da Swissmedic
 (principio attivo noto).
+2 Se la domanda di omologazione si fonda sui documenti di un altro medicamento
 
-5
+omologato da Swissmedic (medicamento di riferimento), questo deve essere stato
+omologato sulla base di una documentazione completa.
+3 Se il medicamento di riferimento non è più omologato, la domanda può fare rife-
 
-812.212.23
-
-Sostanze terapeutiche
-
-2 Se la domanda di omologazione si fonda sui documenti dell’omologazione di un
-
-altro medicamento omologato dall’Istituto (preparato di riferimento), questo deve
-essere stato omologato sulla base di una documentazione completa.
-3 Se il preparato di riferimento non è omologato, la domanda può fare riferimento:
-
+rimento:
 a.
 
-a un altro medicamento omologato dall’Istituto sulla base di una documentazione incompleta, a condizione che l’Istituto consideri sufficiente tale documentazione;
+a un altro medicamento omologato da Swissmedic sulla base di una documentazione incompleta, a condizione che Swissmedic consideri sufficiente
+tale documentazione;
 
 b.
 
 alla documentazione relativa a una domanda di omologazione in un Paese
 con controllo del medicamento equivalente ai sensi dell’articolo 13 LATer, a
-condizione che l’Istituto consideri sufficiente tale documentazione. In questo
-caso il richiedente deve presentare tutti i documenti rilevanti per
+condizione che Swissmedic consideri sufficiente tale documentazione. In
+questo caso il richiedente deve presentare tutti i documenti rilevanti per
 l’omologazione e inoltre provare che il medicamento è già omologato nello
 Stato in questione; oppure
 
 c.
 
-esclusivamente alla letteratura specialistica pubblicata, se il richiedente prova con una bibliografia dettagliata che le materie prime del medicamento
-sono impiegate da almeno 10 anni per l’indicazione e la modalità d’uso proposte e che la loro sicurezza ed efficacia è ben documentata e generalmente
+esclusivamente alla letteratura specialistica pubblicata, se il richiedente prova con una bibliografia dettagliata che le materie prime del medicamento sono impiegate da almeno 10 anni per l’indicazione e la modalità d’uso proposte e che la loro sicurezza ed efficacia è ben documentata e generalmente
 riconosciuta nella letteratura scientifica.
 
-4 Non possono essere omologati con procedura semplificata:
+4 Se
 
-a.
+i documenti per l’omologazione del medicamento di riferimento non sono
+adatti, la domanda può fare riferimento a un medicamento di cui al capoverso 3
+lettera a.
 
-i medicamenti immunologici;
+5 Non possono essere omologati con procedura semplificata:
+
+a.21 i vaccini, i sieri e le tossine;
+
+19
+20
+21
 
 b.
 
@@ -404,18 +488,28 @@ i medicamenti che contengono organismi geneticamente modificati;
 
 d.
 
-i medicamenti fabbricati con l’ausilio della tecnologia ricombinante e della
-procedura sulla base di ibridomi e degli anticorpi monoclinali; nonché
+i medicamenti biotecnologici; nonché
 
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I 2 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
+
+7
+
+812.212.23
 e.
+
+Sostanze terapeutiche
 
 i medicamenti per nuove terapie che si basano sui metodi del trasferimento
 genico (medicamenti per terapia genica).
 
-5 Trattandosi dell’omologazione di medicamenti di cui al capoverso 4 lettera d,
+6 In casi giustificati, per l’omologazione di medicamenti di cui al capoverso 5,
 
-l’Istituto può in casi giustificati concedere al richiedente agevolazioni all’obbligo di
-documentazione di cui agli articoli 3 e seguenti OOMed8.
+Swissmedic può concedere agevolazioni all’obbligo di documentazione e all’obbligo
+della prova ai sensi degli articoli 3–11 OOMed22.
 Art. 13
 
 Documentazione relativa agli esami farmacologici e tossicologici
@@ -423,21 +517,10 @@ Documentazione relativa agli esami farmacologici e tossicologici
 1 Quale
 
 documentazione relativa agli esami farmacologici e tossicologici di cui
-all’articolo 4 OOMed9, devono essere presentati solo i documenti sugli aspetti che
-distinguono il medicamento dal preparato di riferimento, in particolare per quanto
-riguarda l’indicazione, la via di somministrazione, la forma farmaceutica o la posologia.
-
-8
-9
-
-6
-
-RS 812.212.22
-RS 812.212.22
-
-Omologazione di medicamenti
-
-812.212.23
+all’articolo 4 OOMed23, devono essere presentati solo i documenti sugli aspetti che
+distinguono il medicamento dal medicamento di riferimento, in particolare per
+quanto riguarda l’indicazione, il modo di somministrazione, la forma farmaceutica o
+la posologia.24
 
 2 Se nella letteratura pubblicata sono disponibili prove sufficienti, queste possono
 
@@ -452,11 +535,7 @@ Prova della sicurezza e dell’efficacia terapeutica
 sua non nocività, all’azione e all’indice terapeutici, al tipo di impiego,
 all’indicazione proposta nonché alla posologia e alla durata del trattamento, la
 sicurezza e l’efficacia terapeutica possono essere provate mediante:
-a.
-
-la prova che il medicamento è equivalente a livello terapeutico al preparato
-di riferimento;
-
+a.25 la prova che il medicamento è equivalente a livello terapeutico al medicamento di riferimento;
 b.
 
 le analisi sulla biodisponibilità;
@@ -478,13 +557,39 @@ f.
 
 gli esami della liberazione del principio attivo in vitro.
 
-2 L’Istituto determina nei singoli casi quali dei documenti menzionati sono perti-
+2 Swissmedic determina nei singoli casi quali dei documenti menzionati sono perti-
 
 nenti.
 
+22
+23
+24
+25
+
+8
+
+RS 812.212.22
+RS 812.212.22
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+Art. 14a26
+
+Combinazioni fisse di medicamenti
+
+Se un medicamento contiene esclusivamente principi attivi che in questa forma
+fanno parte di altri medicamenti già omologati da Swissmedic, ma che devono
+essere omologati per la prima volta nella combinazione proposta, non è necessario
+presentare risultati di esami preclinici e clinici per i singoli principi attivi, ma soltanto per la combinazione dei principi attivi ai sensi dell’articolo 6 OOMed27.
+
 Sezione 2:
-Medicamenti di cui all’art. 14 cpv. 1 lett. c, d ed e LATer
-Art. 15 e 1610
+Medicamenti di cui all’articolo 14 capoverso 1 lettere d ed e LATer28
+Art. 15 e 1629
 Art. 17
 
 Medicamenti per il fabbisogno ospedaliero e medicamenti
@@ -500,63 +605,191 @@ negli ospedali svizzeri e negli altri istituti di cura medico-clinica per l’ap
 3 I requisiti sulla documentazione relativa agli esami farmacologici e tossicologici
 
 nonché alla prova della sicurezza e dell’efficacia terapeutica sono retti dagli articoli 13 capoverso 2 e 14.
+4 Per i medicamenti di cui al capoverso 1 impiegati per l’indicazione rivendicata da
 
-10
+almeno 10 anni e la cui sicurezza ed efficacia sono ben documentate nella letteratura
+scientifica e generalmente riconosciute, Swissmedic può rinunciare a una prova
+diretta della sicurezza e dell’efficacia, a condizione che nell’ambito di una valutazione ponderata tra i benefici e i rischi il richiedente provi che:
+a.30 per quanto concerne l’indicazione, il modo di somministrazione, la forma
+farmaceutica o la posologia il preparato differisce soltanto in modo irrilevante da un medicamento già omologato da Swissmedic; e
+b.
 
+26
+27
+28
+29
+30
+
+secondo lo stato attuale della scienza non si presumono differenze significative a livello della sua sicurezza ed efficacia.
+
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
 Abrogati dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal
 1° gen. 2013 (RU 2012 5677).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
 
-7
+9
 
 812.212.23
 
 Sostanze terapeutiche
 
-4 Per i medicamenti di cui al capoverso 1 impiegati per l’indicazione rivendicata da
-
-almeno 10 anni e la cui sicurezza ed efficacia sono ben documentate nella letteratura
-scientifica e generalmente riconosciute, l’Istituto può rinunciare a una prova diretta
-della sicurezza e dell’efficacia, a condizione che nell’ambito di una valutazione
-ponderata tra i benefici e i rischi il richiedente provi che:
-a.
-
-per quanto concerne l’indicazione, la via di somministrazione, la forma farmaceutica o la posologia il preparato differisce soltanto in modo irrilevante
-da un medicamento già omologato dall’Istituto; e
-
-b.
-
-secondo lo stato attuale della scienza non si presumono differenze significative a livello della sua sicurezza ed efficacia.
-
-Sezione 3:
-Medicamenti per malattie suscettibili di avere esito letale
-(art. 9 cpv. 4 LATer)
-Art. 18
+Sezione 2a: 31
+Medicamenti omologati in un Paese dell’UE o dell’AELS (art. 14 cpv. 1
+lett. abis LATer)
+Art. 17a
 
 Principio
 
-Un medicamento è omologato per una durata limitata se:
+Un medicamento può essere omologato con procedura semplificata se:
 a.
 
-serve per la diagnosi, la prevenzione o il trattamento di una malattia che nel
-suo decorso spontaneo di regola provoca un’invalidità grave cronica o a
+i suoi principi attivi sono utilizzati in un medicamento omologato da almeno
+dieci anni in un Paese dell’UE o dell’AELS; e
+
+b.
+
+è comparabile al medicamento omologato all’estero per quanto concerne
+l’indicazione, la posologia e il modo di somministrazione, nonché la specie
+animale per i medicamenti veterinari, e secondo lo stato attuale della scienza
+un’eventuale differenza non comporta presumibilmente una valutazione
+diversa della sua sicurezza ed efficacia.
+
+Art. 17b
+
+Domanda
+
+1 Per l’omologazione di medicamenti ai sensi dell’articolo 14 capoverso 1 lettera abis
+
+LATer, la documentazione sugli esami farmacologici, tossicologici e clinici di cui
+agli articoli 4 e 5 OOMed32 può essere presentata in forma bibliografica, se la letteratura scientifica pubblicata contiene prove sufficienti sulla sicurezza e l’efficacia
+del medicamento. Alle stesse condizioni, per i medicamenti veterinari la documentazione ai sensi degli articoli 8 e 11 OOMed può parimenti essere presentata in forma
+bibliografica.
+2 Per i medicamenti destinati agli animali da reddito, le domande di omologazione
+
+devono inoltre contenere le informazioni e i documenti sull’indicazione dei residui
+rilevabili e sui tempi d’attesa necessari.
+3 Per i medicamenti veterinari contenenti antibiotici, in aggiunta alle informazioni e
+
+ai documenti di cui ai capoversi 1 e 2, le domande di omologazione devono includere informazioni e documenti sul rischio di resistenza.
+4 Nelle
+
+rubriche 4–16 dell’informazione professionale e 3–9 dell’informazione
+destinata ai pazienti deve essere inserito il testo presente nella più recente informazione sul medicamento approvata nello Stato straniero su cui si basa la domanda,
+tradotto nelle lingue ufficiali specificate nell’articolo 26 capoverso 2 dell’ordinanza
+del 21 settembre 201833 sui medicamenti (OM). Lo stesso vale per le rubriche 4–6
+dell’informazione professionale e le rubriche 4–13 del foglietto illustrativo in caso di
+medicamenti veterinari.
+
+5 L’informazione professionale e il foglietto illustrativo devono includere un’avvertenza ben leggibile, la quale dichiara:
+
+a.
+31
+32
+33
+
+10
+
+che Swissmedic ha esaminato solo sommariamente la sicurezza e l’efficacia
+del medicamento;
+Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+RS 812.212.21
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+b.
+
+su quale medicamento straniero si basa l’omologazione in Svizzera, indicandone in particolare la denominazione e lo Stato di omologazione.
+
+Sezione 2b: 34
+Medicamenti con impiego pluriennale nell’EU e nell’AELS
+(art. 14 cpv. 1 lett. ater LATer)
+Art. 17c
+1 Per l’omologazione di medicamenti ai sensi dell’articolo 14 capoverso 1 lettera ater
+
+LATer è possibile rinunciare a una documentazione sugli esami farmacologici,
+tossicologici e clinici di cui agli articoli 4 e 5 OOMed35 e a un’informazione professionale. Per i medicamenti veterinari è possibile rinunciare alla documentazione ai
+sensi degli articoli 8 e 11 OOMed e all’informazione professionale.
+2 Per i medicamenti destinati agli animali da reddito, le domande di omologazione
+
+devono contenere le informazioni e i documenti sull’indicazione dei residui rilevabili e sui tempi d’attesa necessari.
+3 Il foglietto illustrativo deve indicare in modo ben leggibile che il medicamento è
+
+stato omologato esclusivamente sulla base di un suo pluriennale impiego in un
+determinato Paese e che Swissmedic non ne ha esaminato la sicurezza e l’efficacia.
+
+Sezione 2c: 36
+Medicamenti con omologazione cantonale
+(art. 14 cpv. 1 lett. aquater LATer)
+Art. 17d
+1 Per l’omologazione di medicamenti ai sensi dell’articolo 14 capoverso 1 lettera
+
+aquater LATer è possibile rinunciare a una documentazione sugli esami farmacologici, tossicologici e clinici di cui agli articoli 4 e 5 OOMed37 e a un’informazione
+professionale. Per i medicamenti veterinari è possibile rinunciare alla documentazione ai sensi degli articoli 8 e 11 OOMed e all’informazione professionale.
+2 Per i medicamenti destinati agli animali da reddito, le domande di omologazione
+
+devono contenere le informazioni e i documenti sull’indicazione dei residui rilevabili e sui tempi d’attesa necessari.
+
+34
+35
+36
+37
+
+Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+
+11
+
+812.212.23
+
+Sostanze terapeutiche
+
+3 Il foglietto illustrativo deve indicare in modo ben leggibile che il medicamento è
+
+stato omologato esclusivamente sulla base di una pluriennale esperienza in un determinato Cantone e che Swissmedic non ne ha esaminato la sicurezza e l’efficacia.
+
+Sezione 3:
+Omologazione temporanea (art. 9a LATer) 38
+Art. 1839
+
+Principio
+
+Un medicamento può ottenere l’omologazione temporanea se:
+a.
+
+serve per la diagnosi, la prevenzione o il trattamento di una malattia che può
+provocare un’invalidità grave, gravi sofferenze con possibile esito letale o a
 breve termine il decesso di un paziente o la morte di un animale;
 
 b.
 
-in Svizzera non è ancora omologato un medicamento equivalente per questa
-malattia o non sono disponibili medicamenti omologati;
+in Svizzera non è omologato o disponibile un medicamento alternativo equivalente;
 
 c.
 
-dalla sua utilizzazione si può presumere un considerevole beneficio terapeutico; e
+dalla sua utilizzazione si può presumere un considerevole beneficio terapeutico;
 
 d.
 
+il richiedente è probabilmente in grado di fornire in un secondo momento i
+dati necessari ai sensi della sezione 2 o 3 OOMed40; e
+
+e.
+
 la raccolta di tutti i dati necessari nonché l’elaborazione e la valutazione dei
-dati ai sensi degli articoli 3 e seguenti OOMed11 nell’ambito della procedura
-di omologazione ordinaria di cui agli articoli 2 e seguenti dell’ordinanza del
-17 ottobre 200112 sui medicamenti (OM) si protrarrebbe a tal punto che
-potrebbero manifestarsi o intensificarsi danni irreversibili.
+dati secondo la lettera d nell’ambito della procedura di omologazione ordinaria ai sensi dell’articolo 11 LATer si protrarrebbe a tal punto che potrebbero manifestarsi o intensificarsi danni irreversibili o comporterebbe gravi
+sofferenze per il paziente.
 
 Art. 19
 
@@ -564,11 +797,12 @@ Domanda
 
 1 La domanda di omologazione deve contenere in particolare:
 
-11
-12
-13
+38
+39
+40
+41
 
-8
+12
 
 a.
 
@@ -576,16 +810,8 @@ i dati che provano che i criteri fissati nell’articolo 18 sono soddisfatti;
 
 b.
 
-i dati e i documenti secondo gli articoli 3 e 4 rispettivamente 7–10 OOMed13
+i dati e i documenti secondo gli articoli 3 e 4 rispettivamente 7–10 OOMed41
 che permettono di concludere che l’omologazione del medicamento è compatibile con la tutela della salute;
-
-RS 812.212.22
-RS 812.212.21
-RS 812.212.22
-
-Omologazione di medicamenti
-
-812.212.23
 
 c.
 
@@ -597,10 +823,18 @@ d.
 i dati riguardo al tempo necessario fino alla presentazione di una domanda di
 omologazione ordinaria ai sensi dell’articolo 9 capoverso 1 LATer.
 
-2 Qualora l’omologazione serva a colmare una penuria temporanea di approvvigio-
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+RS 812.212.22
 
-namento di un medicamento omologato, si devono allestire, al posto dei dati di cui al
-capoverso 1 lettera d, i dati sulla durata presumibile della penuria.
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+2 ... 42
+
 Art. 20
 
 Medicamento omologato all’estero
@@ -609,29 +843,62 @@ Medicamento omologato all’estero
 
 altro Paese con un controllo del medicamento equivalente (art. 13 LATer), il richiedente deve dimostrare che il suo preparato è identico al preparato omologato
 all’estero.
-2 L’Istituto può esigere dal richiedente ulteriori documenti e dati, segnatamente la
+2 Swissmedic può esigere dal richiedente ulteriori documenti e dati, segnatamente i
+rapporti di valutazione dell’autorità estera competente per l’omologazione.43
 
-valutazione dell’autorità estera competente per l’omologazione.
-Art. 21
+Art. 2144
 
-Rilascio e revoca dell’omologazione
+Limitazione della durata e proroga dell’omologazione
 
-1 L’omologazione è rilasciata temporaneamente.
-2 Può essere prorogata su domanda. La durata della proroga deve essere giustificata.
-3 L’Istituto revoca l’omologazione se uno dei criteri menzionati nell’articolo 18 non
+1 L’omologazione è rilasciata per un massimo di due anni ed è vincolata a oneri
 
-è più soddisfatto.
-4 La temporaneità decade se il medicamento è omologato con procedura ordinaria.
+particolari, per esempio all’obbligo di completare gli studi in corso o di avviare
+nuovi studi.
+2 Se il medicamento ottiene un’omologazione temporanea, l’informazione sul medicamento deve menzionarlo chiaramente.
+3 L’omologazione può essere prorogata su domanda giustificata. Insieme alla do-
 
+manda è necessario presentare a Swissmedic un rapporto intermedio sull’adempimento degli oneri particolari prescritti per l’omologazione.
+Art. 21a45
+
+Ritiro dell’omologazione e rilascio di un’omologazione senza oneri
+particolari
+
+1 Swissmedic può ritirare l’omologazione in qualsiasi momento se una delle condi-
+
+zioni di cui all’articolo 18 non è più soddisfatta o se il titolare dell’omologazione
+non adempie gli oneri particolari ai sensi dell’articolo 21 capoverso 1.
+2 Se questi oneri sono stati soddisfatti integralmente, Swissmedic rilascia, su do-
+
+manda, un’omologazione di cinque anni per un medicamento con omologazione
+temporanea.
 Art. 22
 
 Elenco dei medicamenti con omologazione temporanea
 
-1 L’Istituto
-
-allestisce e pubblica un elenco dei medicamenti con omologazione
+1 Swissmedic allestisce e pubblica un elenco dei medicamenti con omologazione
 
 temporanea.
+
+42
+43
+44
+45
+
+Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+13
+
+812.212.23
+
+Sostanze terapeutiche
+
 2 L’elenco contiene i dati seguenti:
 
 a.
@@ -662,30 +929,26 @@ g.
 
 per i medicamenti veterinari, la specie animale.
 
-9
-
-812.212.23
-Art. 23
-
-Sostanze terapeutiche
+Art. 2346
 
 Disposizioni speciali per i medicamenti veterinari
 
-1 Per i medicamenti veterinari per gli animali da reddito i requisiti di cui all’arti-
+1 I medicamenti veterinari per gli animali da reddito devono soddisfare i requisiti di
 
-colo 10 OOMed14 devono essere soddisfatti integralmente.
-2 Le condizioni di cui all’articolo 19 lettera c non devono essere soddisfatte per i
+cui all’articolo 10 OOMed47.
+2 Un medicamento può ottenere l’omologazione temporanea se permette di evitare
 
-medicamenti veterinari se l’autorizzazione temporanea permette di evitare danni alla
-salute che provocherebbero gravi sofferenze all’animale o la sua morte.
-3 I medicamenti veterinari omologati con procedura semplificata conformemente
+danni alla salute che provocherebbero gravi sofferenze all’animale o la sua morte,
+anche se la condizione di cui all’articolo 19 lettera c non è soddisfatta.
+3 I medicamenti veterinari provvisti di omologazione temporanea conformemente
 
-alla presente sezione sono esclusi dalla possibilità di cambiamento di destinazione di
-cui all’articolo 6 dell’O del 18 agosto 200415 sui medicamenti per uso veterinario
+alla presente sezione sono esclusi dalla possibilità di cambiamento di destinazione ai
+sensi dell’articolo 6 dell’ordinanza del 18 agosto 200448 sui medicamenti veterinari
 (OMVet).
 
 Sezione 4:
-Medicamenti importanti per malattie rare (art. 14 cpv. 1 lett. f LATer)
+Medicamenti importanti per malattie rare (medicamenti orfani/orphan
+drugs, MUMS) 49
 Art. 24
 
 Principio
@@ -698,65 +961,89 @@ capoverso 1.
 
 to già omologato, il titolare dell’omologazione presenta una domanda separata che
 copre esclusivamente le indicazioni per malattie rare.
-Art. 25
+
+46
+47
+48
+49
+
+14
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+RS 812.212.27
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+Art. 2550
 
 Accertamenti preliminari
 
-Prima di presentare una domanda di omologazione il richiedente può domandare
-all’Istituto una valutazione degli esami e delle sperimentazioni di cui agli articoli 3–
-6 OOMed16 relativi alla prova della qualità, della sicurezza e dell’efficacia del
-medicamento.
+Prima di presentare una domanda di omologazione, il richiedente può far valutare da
+Swissmedic gli esami e le sperimentazioni che si devono condurre ai sensi degli
+articoli 3–6 o, per i medicamenti veterinari, ai sensi degli articoli 7–11 OOMed51 per
+provare la qualità, la sicurezza e l’efficacia del medicamento.
 Art. 26
 
 Documentazione scientifica per l’omologazione
 
 1 La rarità della malattia e la difficoltà che ne risulta per l’esecuzione delle speri-
 
-mentazioni cliniche secondo gli articoli 5 o 11 OOMed17 sono prese debitamente in
-considerazione dall’Istituto in relazione alle esigenze concernenti la documentazione
-scientifica per l’omologazione.
+mentazioni cliniche secondo gli articoli 5 o 11 OOMed52 sono prese debitamente in
+considerazione da Swissmedic in relazione alle esigenze concernenti la documentazione scientifica per l’omologazione.
 2 Se il medicamento è omologato da un altro Paese con un controllo del medicamen-
 
-to equivalente, il richiedente può presentare all’Istituto una documentazione relativa
-alla qualità, alla tossicologia e agli esami clinici che costituisce la base per
-
-14
-15
-16
-17
-
-10
-
-RS 812.212.22
-RS 812.212.27
-RS 812.212.22
-RS 812.212.22
-
-Omologazione di medicamenti
-
-812.212.23
-
+to equivalente, il richiedente può presentare a Swissmedic una documentazione
+relativa alla qualità, alla tossicologia e agli esami clinici che costituisce la base per
 l’autorizzazione nel Paese terzo, se questi documenti sono redatti in una lingua
 nazionale o in inglese.
 Art. 27
 
-Disposizioni speciali per i medicamenti veterinari
+Disposizioni speciali per l’omologazione semplificata
+di medicamenti veterinari importanti per malattie rare
+(art. 14 cpv. 1 LATer)53
 
 1 Per i medicamenti veterinari per gli animali da reddito i requisiti di cui all’arti-
 
-colo 10 OOMed18 devono essere soddisfatti integralmente.
+colo 10 OOMed54 devono essere soddisfatti integralmente.
 2 I medicamenti veterinari omologati con procedura semplificata conformemente
 
 alla presente sezione sono esclusi dalla possibilità di cambiamento di destinazione di
-cui all’articolo 6 OMVet19.
+cui all’articolo 6 OMVet55.
 
-Sezione 4a:20
+50
+51
+52
+53
+54
+55
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+RS 812.212.22
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+RS 812.212.27
+
+15
+
+812.212.23
+
+Sostanze terapeutiche
+
+Sezione 4a:56
 Radiofarmaci e antidoti di impiego medico ben noto
 (art. 14 cpv. 1 LATer)
 Art. 27a
 1 I radiofarmaci e gli antidoti contenenti un principio attivo che non è o non era
 
-contenuto in nessun altro medicamento omologato dall’Istituto possono essere
+contenuto in nessun altro medicamento omologato da Swissmedic possono essere
 omologati con procedura semplificata se:
 a.
 
@@ -767,8 +1054,7 @@ sono generalmente riconosciute in base alle esperienze d’uso raccolte;
 b.
 
 il preparato è o è stato omologato in un Paese con controllo del medicamento
-equivalente per l’indicazione e la modalità d’uso proposte oppure è stato
-autorizzato dalle autorità estere competenti o dall’Istituto per il trattamento
+equivalente per l’indicazione e la modalità d’uso proposte oppure è stato autorizzato dalle autorità estere competenti o da Swissmedic per il trattamento
 di determinati pazienti.
 
 2 Gli
@@ -777,54 +1063,55 @@ antidoti, che devono essere introdotti nell’assortimento della Farmacia
 dell’esercito, possono essere omologati con procedura semplificata se è soddisfatta
 la condizione secondo il capoverso 1 lettera a.
 
-3 L’Istituto può in casi giustificati prescindere dall’obbligo di documentazione
+3 Swissmedic può in casi giustificati prescindere dall’obbligo di documentazione
+
 secondo gli articoli 4 e 5 OOMed. La decisione concernente l’omologazione può
 essere vincolata a condizioni e oneri che garantiscono un controllo sistematico
 dell’utilizzo del medicamento.
 
-18
-19
-20
-
-RS 812.212.22
-RS 812.212.27
-Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
-1° gen. 2013 (RU 2012 5677).
-
-11
-
-812.212.23
-
-Sostanze terapeutiche
-
 Sezione 5:
 Medicamenti importati (art. 14 cpv. 2 LATer)
-Art. 2821
+Art. 2857
 
 Principio
 
 1 Un medicamento importato secondo l’articolo 14 capoverso 2 LATer può essere
 
 omologato con procedura semplificata.
-2 L’Istituto rende noto al richiedente quali Paesi dispongono di un sistema di omolo-
+2 Swissmedic rende noto al richiedente quali Paesi dispongono di un sistema di
 
-gazione equivalente ai sensi dell’articolo 14 capoverso 2 LATer.
+omologazione equivalente ai sensi dell’articolo 14 capoverso 2 LATer.
 Art. 29
 
 Domanda
 
-1 La domanda all’Istituto deve contenere:
+1 La domanda di omologazione per un medicamento secondo l’articolo 28 capoverso
 
+1 deve contenere:58
+
+56
+57
+58
+
+16
+
+Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5677).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore
+dal 1° luglio 2009 (RU 2009 2437).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
 a.
 
 una prova che il richiedente dispone di un’autorizzazione di fabbricazione di
 cui all’articolo 5 capoverso 1 lettera a LATer o di un’autorizzazione per
 l’importazione di cui all’articolo 18 capoverso 1 lettera a LATer;
 
-b.
-
-la designazione e il numero di omologazione del preparato originale;
-
+b.59 la designazione e il numero di omologazione del medicamento già omologato in Svizzera;
 c.
 
 la designazione e il numero di omologazione del medicamento importato
@@ -851,56 +1138,62 @@ una descrizione dettagliata del procedimento di riconfezionamento conformemente 
 
 h.
 
-i dati amministrativi generali di cui all’articolo 2 lettera a dell’OOMed22.
+i dati amministrativi generali di cui all’articolo 2 lettera a dell’OOMed60.
 
 2 Inoltre:
 
+59
+60
+61
+
 a.
-
-21
-22
-
-12
 
 l’informazione professionale, l’informazione destinata ai pazienti e i dati
 sulla confezione del medicamento importato devono corrispondere a quelli
-del preparato originale; e
-
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore
-dal 1° luglio 2009 (RU 2009 2437).
-RS 812.212.22
-
-Omologazione di medicamenti
+del medicamento già omologato in Svizzera; e
 
 b.
 
-Art. 30
+l’informazione professionale e l’informazione destinata ai pazienti devono
+includere un’avvertenza ben leggibile che dichiara:
+1. che il medicamento importato è stato omologato in virtù dell’articolo 14
+capoverso 2 LATer, e
+2. a quale medicamento già omologato in Svizzera il medicamento importato si riferisce, in particolare la sua designazione, il suo numero di
+omologazione e il titolare dell’omologazione.61
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+17
 
 812.212.23
+Art. 3062
 
-l’informazione professionale e l’informazione destinata ai pazienti devono
-contenere un’indicazione secondo cui il medicamento importato è stato omologato in base all’articolo 14 capoverso 2 LATer e devono indicare il preparato originale cui il medicamento si riferisce (designazione, numero
-dell’omologazione e titolare dell’omologazione).
+Sostanze terapeutiche
+
 Presentazione di documenti concernenti la fabbricazione e l’esame
 nell’ambito della sorveglianza del mercato
 
-1 L’Istituto può esigere dal titolare dell’omologazione del medicamento importato i
+1 Swissmedic può esigere dal titolare dell’omologazione del medicamento importato
 
-documenti, di carattere generale o specifici per i singoli lotti, concernenti la fabbricazione e l’esame.
+i documenti, di carattere generale o specifici per i singoli lotti, concernenti la fabbricazione e l’esame.
 2 Se il titolare dell’omologazione del medicamento importato rende verosimile di
 
-non essere in grado di fornire i documenti richiesti, l’Istituto può esigere dal titolare
-dell’omologazione del preparato originale la presentazione di questi documenti.
-3 Se il titolare dell’omologazione del preparato originale rende verosimile di non
+non essere in grado di fornire i documenti richiesti, Swissmedic può esigere dal
+titolare dell’omologazione del medicamento già omologato in Svizzera la presentazione di questi documenti.
+3 Se il titolare dell’omologazione del medicamento già omologato in Svizzera rende
 
-essere in grado di fornire i documenti richiesti, l’Istituto si rivolge all’autorità del
-Paese d’esportazione per ottenere i documenti necessari.
-Art. 31
+verosimile di non essere in grado di fornire i documenti richiesti, Swissmedic si
+rivolge all’autorità del Paese d’esportazione per ottenere i documenti necessari.
+Art. 3163
 
 Modifiche
 
-Se il preparato originale subisce modifiche rilevanti dal punto di vista della polizia
-sanitaria, queste modifiche devono essere proposte senza indugio anche per il medicamento importato.
+Se il medicamento già omologato in Svizzera subisce modifiche rilevanti dal punto
+di vista della polizia sanitaria, queste modifiche devono essere proposte senza indugio anche per il medicamento importato.
 
 Capitolo 5:
 Procedura di notifica
@@ -910,35 +1203,45 @@ Art. 32
 
 Principio
 
-1 L’Istituto può rilasciare l’omologazione su semplice notifica a condizione che le
+1 Swissmedic può rilasciare l’omologazione su semplice notifica a condizione che:
 
-condizioni per una procedura semplificata di cui all’articolo 14 capoverso 1 LATer
-siano soddisfatte e:
 a.
 
-in base alle conoscenze presentate all’Istituto la presentazione e l’esame dei
-documenti sulla qualità, l’efficacia e la sicurezza dei medicamenti non risultino necessari; oppure
+le condizioni per una procedura semplificata conformemente all’articolo 14
+capoverso 1 LATer siano soddisfatte; e
 
 b.
 
-si tratti di medicamenti veterinari per i quali in base al potenziale di pericolo
-esiguo una perizia scientifica non risulti necessaria.
+in base alle conoscenze di cui dispone, la presentazione e l’esame dei documenti sulla qualità, la sicurezza e l’efficacia del medicamento non risultino
+necessari.64
 
-13
+2 Il richiedente deve poter presentare a Swissmedic, su semplice richiesta e in qual-
+
+siasi momento, una documentazione sulla qualità di cui agli articoli 3 rispettivamente 7 OOMed65.
+
+62
+63
+64
+65
+
+18
+
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+RS 812.212.22
 
 812.212.23
-
-Sostanze terapeutiche
-
-2 Il richiedente deve poter presentare all’Istituto, su semplice richiesta e in qualsiasi
-momento, una documentazione sulla qualità di cui agli articoli 3 rispettivamente 7
-OOMed23.
-
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
 Art. 33
 
 Procedura
 
-La presentazione e l’esame della domanda (notifica) sono retti dall’articolo 3 OM24.
+La presentazione e l’esame della domanda (notifica) sono retti dall’articolo 3 OM66.
 
 Sezione 2:
 Medicamenti in co-marketing
@@ -946,14 +1249,14 @@ Art. 34
 
 Principio
 
-L’Istituto può omologare come medicamento in co-marketing su semplice notifica
+Swissmedic può omologare come medicamento in co-marketing su semplice notifica
 un medicamento che, conformemente all’autorizzazione scritta del titolare dell’omologazione di un medicamento già omologato (preparato di base), può fare riferimento ai documenti per l’omologazione del preparato di base e che differisce da
 quest’ultimo soltanto nella designazione e nella confezione.
 Art. 35
 
 Notifica
 
-La notifica all’Istituto deve contenere:
+La notifica a Swissmedic deve contenere:
 a.
 
 una prova che il richiedente dispone di un’autorizzazione secondo l’articolo
@@ -961,13 +1264,12 @@ una prova che il richiedente dispone di un’autorizzazione secondo l’articolo
 
 b.
 
-i dati amministrativi generali di cui all’articolo 2 lettera a OOMed25;
+i dati amministrativi generali di cui all’articolo 2 lettera a OOMed67;
 
 c.
 
 una dichiarazione scritta del titolare dell’omologazione del preparato di base
-secondo la quale il richiedente è autorizzato a riferirsi integralmente alla
-documentazione scientifica di questo preparato;
+secondo la quale il richiedente è autorizzato a riferirsi integralmente alla documentazione scientifica di questo preparato;
 
 d.
 
@@ -982,105 +1284,111 @@ L’informazione professionale e l’informazione destinata ai pazienti per il m
 eccezione della designazione. Altre eccezioni sono consentite soltanto se sono
 necessarie poiché per i medicamenti in co-marketing non sono omologate tutte le
 misure della confezione del preparato di base.
-
-23
-24
-25
-
-14
-
-RS 812.212.22
-RS 812.212.21
-RS 812.212.22
-
-Omologazione di medicamenti
-
 Art. 37
-
-812.212.23
 
 Misure della confezione
 
 Per il medicamento in co-marketing possono essere omologate solo le misure della
 confezione omologate anche per il preparato di base.
-Art. 3826
+
+66
+67
+
+RS 812.212.21
+RS 812.212.22
+
+19
+
+812.212.23
+Art. 3868
+
+Sostanze terapeutiche
 
 Modifiche
 
-Se il preparato di base subisce modifiche che riguardano anche il medicamento in
+1 Se il preparato di base subisce modifiche che riguardano anche il medicamento in
+
 co-marketing, queste modifiche devono essere riprese per il medicamento in
-co-marketing. Le modifiche del medicamento in co-marketing devono essere notificate all’Istituto entro 30 giorni dall’approvazione delle modifiche del preparato di
-base.
+co-marketing.
+2 Le modifiche del medicamento in co-marketing devono essere notificate a Swiss-
+
+medic entro 30 giorni dall’approvazione delle modifiche del preparato di base o
+dall’invio della notifica della modifica del preparato di base.
 
 Sezione 3:
 Medicamenti veterinari
-Art. 39
+Art. 3969
 
 Principio
 
-Un medicamento veterinario non soggetto a prescrizione medica per animali domestici ai sensi dell’articolo 3 capoverso 1 lettera b OMVet27 può essere omologato su
-semplice notifica se è destinato soltanto a pesci ornamentali, uccelli ornamentali e
-canori, piccioni viaggiatori, rettili, anfibi o piccoli roditori.
+1 Un medicamento veterinario non soggetto a prescrizione per animali domestici
+
+secondo l’articolo 3 capoverso 1 lettera b OMVet70 può essere omologato su semplice notifica esclusivamente se:
+a.
+
+è destinato a pesci ornamentali, uccelli ornamentali e canori, piccioni viaggiatori, rettili, anfibi o piccoli mammiferi; e
+
+b.
+
+contiene principi attivi elencati nella lista dell’allegato 2.
+
+2 Un medicamento non soggetto a prescrizione destinato agli animali ai sensi del
+
+capoverso 1 lettera a, i cui principi attivi non sono però presenti nella lista
+dell’allegato 2, può comunque essere omologato su semplice notifica, su domanda, a
+condizione che secondo lo stato attuale della scienza il suo potenziale di pericolo sia
+considerato esiguo.
 Art. 40
 
 Notifica
 
-1 La notifica all’Istituto deve contenere:
+1 La notifica a Swissmedic deve contenere:
 
 a.
 
-i documenti che dimostrano che i requisiti di cui all’articolo 32 capoverso 1
-e all’articolo 39 sono soddisfatti;
+i documenti attestanti che i requisiti di cui all’articolo 39 sono soddisfatti; e
 
 b.
 
 la prova che il richiedente dispone di un’autorizzazione di cui all’articolo 10
-capoverso 1 lettera b LATer;
+capoverso 1 lettera b LATer.71
 
-c.
+2 Swissmedic può esigere ulteriori informazioni e documenti.
 
-i dati amministrativi generali di cui all’articolo 2 lettera a OOMed28;
+68
+69
+70
+71
 
-d.
+20
 
-un rapporto sull’efficacia e la sicurezza del medicamento veterinario.
-
-2 L’Istituto può esigere ulteriori informazioni e documenti.
-
-Art. 41
-
-Medicamenti veterinari omologati all’estero
-
-1 Se un medicamento veterinario è omologato in un altro Paese con un controllo del
-
-medicamento equivalente per la stessa specie animale e la stessa indicazione, il
-rapporto di cui all’articolo 40 capoverso 1 lettera d può essere sostituito dall’omologazione estera corrispondente.
-
-26
-27
-28
-
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
-1° gen. 2013 (RU 2012 5677).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
 RS 812.212.27
-RS 812.212.22
-
-15
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
 
 812.212.23
-
-Sostanze terapeutiche
-
-2 L’Istituto può esigere ulteriori documenti e dati, segnatamente i risultati degli
-
-esami eseguiti dall’autorità estera.
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+Art. 4172
 Art. 42
 
 Cambiamento di destinazione
 
 I medicamenti veterinari omologati su semplice notifica secondo la presente sezione
 sono esclusi dalla possibilità di cambiamento di destinazione di cui all’articolo 6
-OMVet29.
+OMVet73.
+
+Capitolo 5a: 74
+Omologazione di procedimenti di fabbricazione di medicamenti
+non standardizzabili
+Art. 42a
+I medicamenti e i gruppi di medicamenti designati nell’allegato 3 della presente
+ordinanza possono essere immessi in commercio solo se il loro procedimento di
+fabbricazione è stato omologato da Swissmedic.
 
 Capitolo 6:
 Disposizioni finali
@@ -1088,7 +1396,7 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 200130
+L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 200175
 concernente l’omologazione semplificata e l’obbligo di notificazione di medicamenti è abrogata.
 Art. 44
 
@@ -1096,23 +1404,30 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2006.
 
-29
-30
+72
+73
+74
+75
 
-16
-
+Abrogato dal. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal
+1° gen. 2019 (RU 2018 3657).
 RS 812.212.27
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
 [RU 2001 3469]
+
+21
 
 812.212.23
 
-Omologazione di medicamenti
+Sostanze terapeutiche
 
-Allegato
-(art. 10 cpv. 1, 15 cpv. 1)
+Allegato 176
+(art. 10 cpv. 1)
 
 Requisiti relativi alle monografie dei preparati
-di cui agli articoli 10 e 15
+di cui all’articolo 10
+
 1
 
 Struttura
@@ -1162,6 +1477,11 @@ contenitori.
 Dati
 
 La domanda deve contenere per ogni monografia dei preparati i dati seguenti:
+
+76
+
+22
+
 a.
 
 informazioni sull’indicazione e la posologia del preparato;
@@ -1195,6 +1515,12 @@ h.
 
 documenti di convalida del procedimento di fabbricazione;
 
+Aggiornato dal n. II cpv. 1 dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
 i.
 
 specifiche e prescrizioni di esame di tutti prodotti intermedi;
@@ -1202,9 +1528,7 @@ specifiche e prescrizioni di esame di tutti prodotti intermedi;
 j.
 
 specifiche e prescrizioni di esame del prodotto finito;
-17
 
-812.212.23
 k.
 
 certificati di analisi del prodotto finito;
@@ -1214,9 +1538,6 @@ l.
 documenti di convalida delle prescrizioni di esame;
 
 m. specifiche e idoneità del contenitore primario;
-
-18
-
 n.
 
 documenti sulla stabilità;
@@ -1228,5 +1549,50 @@ disegni dei testi per i materiali d’imballaggio;
 p.
 
 bibliografia.
+
+23
+
+812.212.23
+
+Sostanze terapeutiche
+
+Allegato 277
+(art. 39)
+
+Principi attivi ammessi per l’omologazione di medicamenti
+veterinari con procedura di notifica78
+
+77
+78
+
+24
+
+Introdotto n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Il testo del presente allegato non è pubblicato nella RU e nella RS (art. 5 LPubb;
+RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+
+812.212.23
+Omologazione semplificata di medicamenti e omologazione
+di medicamenti con procedura di notifica. O dell’Istituto svizzero per gli agenti terapeutici
+Allegato 379
+(art. 42a)
+
+Medicamenti e gruppi di medicamenti con procedimento
+di fabbricazione soggetto a omologazione80
+
+79
+80
+
+Introdotto n. II cpv. 2 dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal
+1° gen. 2019 (RU 2018 3657).
+Il testo del presente allegato non è pubblicato nella RU e nella RS (art. 5 LPubb;
+RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+
+25
+
+812.212.23
+
+26
 
 Sostanze terapeutiche
