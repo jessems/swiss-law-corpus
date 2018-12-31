@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/71823/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/71826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "pdf"
 ---
@@ -941,16 +941,16 @@ Polizeigesetz
 
 12) Aufgehoben durch G vom 2. April 2012, in Kraft getreten am 1. November 2012 (Amtsblatt 2012, S. 493, S. 1580).
 13) Natürliche und juristische Personen, die bei Inkrafttreten dieser Gesetzesänderungen Sicherheitsdienstleistungen erbringen oder anbieten, sind berechtigt, ihre Tätigkeit bis zum Entscheid über das Bewilligungsgesuch, längstens aber während sechs Monaten, bewilligungsfrei auszuüben.
-14) Fassung gemäss RRB vom 27. Oktober 2015, in Kraft getreten am
-1. Januar 2016 (Amtsblatt 2015, S. 1513).
 15) Fassung gemäss G vom 22. August 2016, in Kraft getreten am
 1. Januar 2017 (Amtsblatt 2016, S. 1307, S. 1899).
 16) Fassung gemäss RRB vom 5. Dezember 2017, in Kraft getreten am
 1. Januar 2018 (Amtsblatt 2017, S. 1934).
+17) Fassung gemäss RRB vom 23. Oktober 2018, in Kraft getreten am
+1. Januar 2019 (Amtsblatt 2018, S. 1787).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 21
 
@@ -958,9 +958,8 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-Gesetzesanhang 14)
+Gesetzesanhang 17)
 Beiträge der Schaffhauser Gemeinden für Leistungen der Schaffhauser Polizei gemäss Art. 29 des Polizeigesetzes
-
 Gemeinde
 Stadt Schaffhausen
 Neuhausen am Rheinfall
@@ -992,31 +991,31 @@ Wilchingen
 22
 
 Beitrag in Franken
-3'671'146
-272'927
-1'092
-2'445
-31'966
-1'092
-3'612
-1'495
-3'612
-4'280
-16'530
-1'495
-3'002
-6'606
-3'002
-12'730
-1'943
-7'490
-2'445
-12'730
-3'612
-30'874
-3'612
-55'099 16)
-2'445
-9'924
+3'726'084
+277'011
+1'108
+2'482
+32'444
+1'108
+3'666
+1'517
+3'666
+4'344
+16'777
+1'517
+3'047
+6'705
+3'047
+12'921
+1'972
+7'602
+2'482
+12'921
+3'666
+31'336
+3'666
+55'924
+2'482
+10'073
 
 Schaffhauser Rechtsbuch 1997
