@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "323.0"
 title: "Loi d'introduction de la loi fédérale sur la procédure pénale applicable aux mineurs"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/58720/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/225920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11101"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'introduction de la loi fédérale sur la procédure pénale
 applicable aux mineurs (LI-PPMin)
 
 Etat au
-er
-1 janvier 2018
+1er janvier 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la procédure pénale applicable aux mineurs (Procédure
@@ -67,34 +66,36 @@ suppléants.
 
 2. Conditions
 
-Art. 5 1Sont éligibles en qualité d'assesseur du Tribunal pénal des mineurs ou
-de suppléant les personnes:
+Art. 56) 1Sont éligibles en qualité d'assesseur du Tribunal pénal des mineurs
+ou de suppléant les personnes:
 a) de nationalité suisse ou qui sont au bénéficie d'une autorisation
 d'établissement;
 b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
-
-FO 2010 N° 45
-1)
-RS 312.1
-2)
-RS 312.0
-3)
-RS 312.1
-4)
-RSN 161.1
-5)
-RSN 322.0
+FO 2010 No 43
+1) RS 312.1
+2) RS 312.0
+3) RS 312.1
+4) RSN 161.1
+5) RSN 322.0
+6) Teneur selon L du 5 décembre 2018 (RSN 323.11; FO 2018 N o 50) avec effet au 1er janvier
+2019
 
 1
 
 323.0
 c) domiciliées dans le canton depuis au moins une année ou, pour les
 personnes au bénéfice d'une autorisation d'établissement, depuis au moins
-cinq ans.
+cinq ans;
+d) possédant une formation ou une expérience suffisante dans le domaine
+social, médical, paramédical ou éducatif.
 2
 
 Elles sont réputées démissionnaires lorsqu'elles ne remplissent plus les
 conditions de leur élection.
+3
+
+Le juge veille à la formation des assesseur-euse-s.
+
 3. Période de
 fonction
 
@@ -130,12 +131,13 @@ Art. 9 Le ministère public des mineurs est exercé par le ministère public.
 Art. 10 Les articles 15 à 24 LI-CPP sont applicables à l'indemnisation du
 défenseur d'office.
 
-Frais de procédure Art. 11 1Le Grand Conseil fixe le tarif des
+Frais de procédure Art. 11
 (art. 44 PPMin)
+
+1
+
+Le Grand Conseil fixe le tarif des frais de procédure et des
 émoluments, sur proposition du Conseil d'Etat.
-
-frais de procédure et des
-
 2
 
 Ce tarif est établi par décret.
@@ -145,24 +147,25 @@ PPMin)
 
 Art. 12 Le Conseil d'Etat est compétent pour édicter les dispositions
 complémentaires relatives à la procédure de médiation.
-Art. 13 et 146)
+Art. 13 et 147)
 
 Abrogation du droit Art. 15 La loi sur la procédure pénale applicable aux mineurs (LPMin), du 31
 en vigueur
-octobre 20067), est abrogée.
+octobre 20068), est abrogée.
 
-Entrée en vigueur: 1er janvier 20118).
-Loi promulguée par le Conseil d'Etat le 15 décembre 2010.
-
-6)
+Entrée en vigueur: 1er janvier 20119).
 7)
 8)
+9)
 
 2
 
-er
-
-Abrogés par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
+Abrogés par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 er janvier 2018
 FO 2006 N° 85
 Chiffre III de la L portant adaptation (deuxième partie) de la législation cantonale à la réforme
 de la justice fédérale, du 2 novembre 2010 (FO 2010 N° 45).
+
+323.0
+Loi promulguée par le Conseil d'Etat le 15 décembre 2010.
+
+3
