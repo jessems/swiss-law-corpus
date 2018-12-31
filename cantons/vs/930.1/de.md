@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "930.1"
 title: "Gesetz über die Gewerbepolizei"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/96389/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/96392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19011"
 format: "pdf"
 ---
@@ -13,23 +13,27 @@ format: "pdf"
 
 Gesetz
 über die Gewerbepolizei
-vom 08.02.2007 (Stand 01.01.2010)
+vom 08.02.2007 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Wallis
+eingesehen die Artikel 10, 31 und 42 der Kantonsverfassung;
 eingesehen das Bundesgesetz über das Gewerbe der Reisenden vom 23.
 März 2001;
-eingesehen das Bundesgesetz über den Binnenmarkt vom 6. Oktober
-1995;
+eingesehen das Bundesgesetz über den Binnenmarkt vom 6. Oktober 1995
+(BGBM);
 eingesehen das Bundesgesetz über Glücksspiele und Spielbanken vom 18.
-Dezember 1998;
+Dezember 1998 (SBG);
 eingesehen das Bundesgesetz über Filmproduktion und Filmkultur vom 14.
-Dezember 2001;
+Dezember 2001 (FiG);
+eingesehen das Bundesgesetz gegen den unlauteren Wettbewerb vom 19.
+Dezember 1986 (UWG);
+eingesehen die Bundesverordnung über die Bekanntgabe von Preisen vom
+11. Dezember 1978 (PBV);
 eingesehen das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-vom 24. März 1998;
+vom 24. März 1998 (EGZGB);
 eingesehen das Ausführungsgesetz zum Bundesgesetz über Glücksspiele
 und Spielbanken vom 6. Februar 2001;
-eingesehen die Artikel 10, 31 und 42 der Kantonsverfassung;
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -43,18 +47,20 @@ Das vorliegende Gesetz regelt:
 a)
 b)
 c)
-d)
 
 die melde- oder bewilligungspflichtigen Gewerbetätigkeiten;
 den Betrieb von Apparaten und Warenautomaten;
 die Organisation von diversen Spielen und Wettbewerben;
-den Betrieb von Spielsalons und ähnlichen Einrichtungen.
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 930.1
+d)
+
+den Betrieb von Spielsalons und ähnlichen Einrichtungen.
+
 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen,
 insbesondere das Bundesgesetz über die Arbeit in Industrie, Gewerbe und
 Handel, die Bundesverordnung über die Bekanntgabe von Preisen und das
@@ -104,8 +110,9 @@ weder in Schaufenstern angeboten werden noch von einem Durchgangsort
 aus ersichtlich sein.
 4
 
-Der Verkauf und die Abgabe von Tabakwaren an Jugendliche unter 16
-Jahren sind verboten.
+Der Verkauf und die Abgabe von Tabakwaren, nikotinhaltigen Produkten,
+elektronischen Zigaretten und legalem Cannabis an Jugendliche unter 18
+Jahren sind verboten. *
 5
 
 2
@@ -134,6 +141,124 @@ Die Ausübung einer durch das Bundesgesetz über das Gewerbe der Reisenden gereg
 Die Organisation von Märkten, Messen, Ausstellungen und ähnlichen Veranstaltungen unterliegt der Bewilligung der Gemeindebehörde.
 2
 
+Art. 6a *
+
+Ausübung des Pfandleihgewerbes
+
+Die Ausübung des Pfandleihgewerbes unterliegt der Bewilligung durch den
+Staatsrat, der seine Zuständigkeit einem Departement übertragen kann.
+1
+
+Die Bewilligung wird einer natürlichen Person ab dem vollendeten 18.
+Lebensjahr erteilt, die als Verantwortliche bezeichnet wurde und die:
+2
+
+a)
+
+b)
+
+c)
+
+durch Vorlage eines Strafregisterauszugs nachweist, dass in den letzten fünf Jahren vor Gesuchseinreichung gegen sie keine Verurteilung
+wegen eines Verbrechens, eines Vergehens oder einer Übertretung
+vorlag, die eine Gefahr für die Ausübung des Pfandleihgewerbes darstellen könnte;
+eine Bestätigung des Betreibungsamts ihres Wohnsitzes oder ihrer
+Wohnsitze der letzten fünf Jahre vorlegt, aus der hervorgeht, dass
+gegen sie keine Verlustscheine bestehen, sowie eine Bestätigung des
+Konkursamts ihres Wohnsitzes oder ihrer Wohnsitze der letzten fünf
+Jahre, aus der hervorgeht, dass gegen sie kein Konkursverfahren eröffnet wurde;
+wenn sie nicht Schweizerin ist, eine Niederlassungsbewilligung oder,
+falls nicht vorhanden, eine Bewilligung zur Ausübung der betreffenden
+Tätigkeit vorlegt;
+
+3
+
+930.1
+d)
+
+durch Vorlage eines Handelsregisterauszugs und einer Bestätigung
+nachweist, dass die Gesellschaft ihr die Geschäftsführung oder -leitung der betreffenden Tätigkeit überträgt, falls die Gesuchstellerin für
+eine Gesellschaft arbeitet und deren Geschäftsführerin, Direktorin
+oder Verwalterin ist.
+
+Die Bewilligung wird für die Dauer von fünf Jahren ausgestellt. Sie wird
+gestützt auf eine Neubeurteilung des Dossiers für die gleiche Dauer erneuert. Für die Erneuerung gelten die gleichen Grundsätze wie für die Erteilung.
+3
+
+Art. 6b *
+
+Sicherheiten
+
+Der Gesuchsteller muss durch Sicherheiten die Schadenersatzansprüche
+von Kunden garantieren.
+1
+
+Der Betrag der verlangten Sicherheiten wird in der Bewilligung festgesetzt
+und beträgt zwischen 10'000 und 100'000 Franken.
+2
+
+3
+
+Die Sicherheiten können geleistet werden in Form:
+
+a)
+b)
+c)
+d)
+
+einer Bürgschaft oder Garantieerklärung einer Bank oder einer Versicherungsanstalt;
+einer Garantieversicherung, sofern die Versicherungsleistungen unabhängig von der Prämienzahlung erbracht werden;
+von Kassenobligationen;
+einer Bareinlage.
+
+Die Erträge aus Kassenobligationen und Bareinlagen stehen dem Depositar zu.
+4
+
+Art. 6c *
+
+Bedingungen
+
+Die Geschäfte sind nur gültig, wenn die Verpflichtungen in schriftlicher
+Form festgehalten sind und der gewährte Zinssatz nicht mehr als 12 Prozent pro Jahr beträgt.
+1
+
+Kosten für Bearbeitung, Gutachten, Versicherung, Vermittlung oder Depot
+können zum höchsten Zinssatz hinzugerechnet werden. Diese Kosten müssen mit Präzisierung der verschiedenen Beträge detailliert im Pfandleihvertrag aufgeführt werden.
+2
+
+4
+
+930.1
+Unter Androhung des Verfalls der bewilligten Kredite ist es dem Pfandleiher untersagt, den Vertragsgegenstand, der vertraglich noch der anderen
+Partei zufallen könnte, auf irgendeine Art und Weise zu veräussern oder ihn
+zu beschädigen, zu verändern, für den Eigenbedarf zu nutzen oder einem
+Dritten zum Gebrauch zu überlassen.
+3
+
+Art. 6d *
+
+Kontrollpflicht
+
+Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss sich
+über das Verfügungsrecht seiner Anbieter vergewissern. Besondere Vorsicht ist geboten bei Waren, Wertsachen und Gegenständen, die normalerweise unter Eigentumsvorbehalt verkauft werden.
+1
+
+Der Kauf jedes Gegenstands, dessen kriminelle Herkunft zu vermuten ist,
+muss aufgeschoben werden.
+2
+
+Art. 6e *
+
+Auskunftspflicht
+
+Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss jederzeit die Herkunft seiner Waren mit Buchungsbelegen und die vollständige
+Identität seiner Anbieter nachweisen können.
+1
+
+2
+
+Das Recht zur Kontrolle dieser Belege ist vorbehalten.
+
 3 Apparate, Warenautomaten, diverse Spiele und Wettbewerbe
 Art. 7
 1
@@ -148,21 +273,21 @@ b)
 
 c)
 
-d)
-
 Unterhaltungsspielapparaten: die automatischen oder nicht automatischen Apparate mit einem kostenpflichtigen Spielangebot ohne Geldgewinn, wie Flipper, Video- und/oder Computerspiele mit Spielkonsole;
 Geschicklichkeitsspielapparaten: die automatischen Apparate, die als
 solche von der zuständigen Bundesbehörde genehmigt sind und die
 Erzielung eines Geldgewinns zulassen;
 anderen Apparaten: die automatischen oder nicht automatischen Apparate mit einem kostenpflichtigen Angebot, wie, Staubsauger, Fotoapparate, Fotokopierer, Fernrohre;
-Warenautomaten: die automatischen Apparate mit einem kostenpflichtigen Angebot, wie Treibstoff, Zigaretten, alkoholfreie Getränke,
-Speisen, Videokassetten und/oder DVD oder andere Multimediaträger;
 
-3
+5
 
 930.1
+d)
+
 e)
 
+Warenautomaten: die automatischen Apparate mit einem kostenpflichtigen Angebot, wie Treibstoff, Zigaretten, alkoholfreie Getränke,
+Speisen, Videokassetten und/oder DVD oder andere Multimediaträger;
 diversen Spielen und Wettbewerben: die Spiele und Wettbewerbe gegen Einschreibegebühr, wie Glücksräder, Rätselspiele, Wettfischen,
 Wettjassen.
 
@@ -187,23 +312,30 @@ Die Bewilligung wird für ein Jahr erteilt.
 Art. 9
 1
 
+Nicht bewilligungspflichtige Apparate
+
 Keiner Bewilligung unterliegen:
 
 a)
-b)
-c)
 
 die Apparate zur Ausübung sportlicher Tätigkeiten, wie Billardspiele,
 Tischfussball, Dart-Wurfspiele, Kegelspiele und Bowlings;
+b)
 die Apparate, die ausschliesslich Kondome anbieten;
-die öffentlichen Apparate, wie Telefone, Verteiler von Briefmarken,
+c) * die öffentlichen Apparate, wie Telefone, Verteiler von Briefmarken,
 Postkarten, Zeitungen, Fahrkarten öffentlicher Transportmittel und
-Parkuhren.
+Parkuhren;
+d) * die Apparate, die ausschliesslich vom Betreiber produzierte oder verarbeitete Landwirtschaftsprodukte von einem oder mehreren Landwirtschaftsbetrieben oder von Einheiten, die von diesen für den Verkauf ihrer eigenen Produktion eingerichtet wurden, abgeben, sofern
+der Betreiber des Apparats auch dessen Eigentümer ist;
+e) * die zur Abgabe von gegorenen Getränken betriebenen Systeme innerhalb von Räumlichkeiten und Plätzen mit einer Betriebsbewilligung
+im Sinne des Gesetzes über die Beherbergung, Bewirtung und den
+Kleinhandel mit alkoholischen Getränken. Bei Selbstbedienung müssen diese Systeme die Einhaltung der Altersgrenze für den Konsum
+von gegorenen Getränken sicherstellen können.
+6
 
+930.1
 Art. 10
 1
-
-Nicht bewilligungspflichtige Apparate
 
 Verbote
 
@@ -220,9 +352,6 @@ Warenautomaten, die insbesondere Multimediaträger (DVD, Videokassetten, usw.), 
 Es ist verboten mittels Warenautomaten, die nicht unter ständiger Beaufsichtigung sind, Tabakwaren zu verkaufen.
 2
 
-4
-
-930.1
 Art. 11
 
 Räumlichkeiten und Plätze der Beherbergung und/oder der Bewirtung
@@ -261,6 +390,9 @@ Betrieb oder die Führung verantwortlichen natürlichen Person erteilt, sofern
 die persönlichen und betrieblichen Voraussetzungen erfüllt sind.
 3
 
+7
+
+930.1
 Art. 14
 
 Persönliche und betriebliche Voraussetzungen
@@ -275,9 +407,6 @@ Die in der Bewilligung festgelegten Räumlichkeiten haben insbesondere
 den Bestimmungen über die Raumplanung, das Bauwesen und den Umweltschutz zu entsprechen.
 2
 
-5
-
-930.1
 Art. 15
 
 Abgabe von Speisen und Getränken
@@ -317,6 +446,9 @@ Vorbehalten bleiben die Gesetzesbestimmungen über den Schutz der
 Minderjährigen.
 3
 
+8
+
+930.1
 5 Gebühren
 Art. 18
 
@@ -330,9 +462,11 @@ Die Organisation von Märkten, Messen, Ausstellungen und ähnlichen Veranstaltun
 den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden festgelegt wird.
 2
 
-6
+Für die Erteilung und die Erneuerung einer Bewilligung zur Ausübung des
+Pfandleihgewerbes wird je nach Umfang und Komplexität der geleisteten
+Arbeit eine Gebühr von 50 bis 1'000 Franken erhoben. *
+3
 
-930.1
 Art. 19
 
 Apparate, Warenautomaten, diverse Spiele und Wettbewerbe
@@ -364,13 +498,21 @@ Fünfzig Prozent der von der kantonalen Behörde einkassierten Gebühren
 für die Apparate, Warenautomaten, Spielsalons und ähnlichen Einrichtungen werden an die Standortgemeinde rückvergütet.
 2
 
+9
+
+930.1
 6 Vollzug und Verfahren
 Art. 22
 
 Zuständige Behörden
 
-Die zuständige kantonale Behörde ist die mit der Gewerbepolizei beauftragte Dienststelle.
+Die zuständige kantonale Behörde ist die mit der Gewerbepolizei beauftragte Dienststelle. Vorbehalten bleibt die Kompetenz des Staatsrates in
+Sachen Pfandleihgewerbe, die er an ein Departement übertragen kann. *
 1
+
+Die mit der Gewerbepolizei beauftragte Dienststelle führt die Kontrolle
+der Preisbekanntgabe durch. *
+1bis
 
 Die zuständige Gemeindebehörde ist der Gemeinderat. Dieser ist zudem
 für den Vollzug der Bestimmung über den Jugendschutz zuständig.
@@ -385,17 +527,14 @@ einer musikalischen, sportlichen, kulturellen und ähnlichen Veranstaltung
 hat mindestens 30 Tage vor Aufnahme der Tätigkeit oder Beginn der Veranstaltung bei der Gemeindebehörde zu erfolgen.
 1
 
-7
-
-930.1
 Art. 24
 
 Bewilligungen
 
-Jedes Gesuch um Erteilung einer Bewilligung, ausgenommen jenes
-betreffend einen Spielsalon oder eine ähnliche Einrichtung, ist bei der zuständigen Behörde mindestens 30 Tage vor Beginn der Veranstaltung, der
-Inbetriebnahme des Apparates oder der Durchführung von diversen Spielen
-und Wettbewerben einzureichen.
+Jedes Gesuch um Erteilung einer Bewilligung, ausgenommen in Bezug
+auf einen Spielsalon oder eine ähnliche Einrichtung, ist bei der zuständigen
+Behörde mindestens 30 Tage vor Beginn der Tätigkeit oder der Veranstaltung, der Inbetriebnahme des Apparates oder der Durchführung diverser
+Spiele und Wettbewerbe einzureichen. *
 1
 
 Jedes Gesuch betreffend einen Spielsalon oder eine ähnliche Einrichtung
@@ -414,9 +553,14 @@ wenn:
 1
 
 a)
-b)
+
+10
 
 der Bewilligungsinhaber zu deren Erlangung falsche Angaben gemacht hat;
+
+930.1
+b)
+
 die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt sind.
 
 Der Entzug der Bewilligung zum Betrieb eines Spielsalons oder einer ähnlichen Einrichtung hat die sofortige Schliessung zur Folge.
@@ -437,9 +581,6 @@ Vorbehalten bleiben die Bestimmungen der Strafprozessordnung des
 Kantons Wallis.
 2
 
-8
-
-930.1
 Art. 27
 
 Aufsicht und Einschreiten
@@ -472,7 +613,12 @@ Die Einsprachen gegen ein Gesuch betreffend einen Spielsalon oder eine
 Tagen ab Veröffentlichung im Amtsblatt eingereicht werden. *
 1
 
-Die Entscheide der Gemeindebehörde und diejenigen der kantonalen Behörde betreffend die Inbetriebnahme, die Übernahme oder die Änderung eines Spielsalons oder einer ähnlichen Einrichtung unterliegen der Beschwerde an den Staatsrat.
+11
+
+930.1
+Die Entscheide der Gemeindebehörde und jene der kantonalen Behörde
+betreffend das Pfandleihgewerbe und die Inbetriebnahme, die Übernahme
+oder die Änderung eines Spielsalons oder einer ähnlichen Einrichtung unterliegen der Beschwerde an den Staatsrat. *
 2
 
 Die übrigen Entscheide der kantonalen Behörde unterliegen der Einsprache. Einzig der Einspracheentscheid unterliegt der Beschwerde an den
@@ -493,9 +639,6 @@ Vollzug zuständigen Behörden verstösst, kann mit einer Busse bis zu
 50'000 Franken bestraft werden.
 1
 
-9
-
-930.1
 Vorbehalten bleiben die Strafbestimmungen des Bundesgesetzes über
 das Gewerbe der Reisenden.
 2
@@ -526,6 +669,9 @@ Gewerbe der Reisenden bleiben die erteilten kantonalen Bewilligungen bis
 zu ihrem Verfall gültig.
 1
 
+12
+
+930.1
 Art. 32
 
 Anwendbares Recht
@@ -550,9 +696,6 @@ Der Staatsrat erlässt alle die zur Anwendung des vorliegenden Gesetzes
 notwendigen Übergangsbestimmungen.
 2
 
-10
-
-930.1
 Art. 34
 
 Aufhebung
@@ -579,7 +722,14 @@ Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-11
+T1 Übergangsbestimmung der Änderung vom 14.06.2018 *
+Art. T1-1 *
+Die unter Artikel 9 Buchstabe d fallenden Warenautomaten sind ab dem
+Kalenderjahr, in dem die vorliegende Änderung in Kraft tritt, weder bewilligungs- noch gebührenpflichtig. Dasselbe gilt, wenn die Änderung während
+des Jahres in Kraft tritt. Für das betreffende Jahr bereits erhobene Gebühren werden rückerstattet.
+1
+
+13
 
 930.1
 
@@ -597,19 +747,187 @@ Erlass
 Erstfassung
 
 12.11.2009
+14.06.2018
 
 01.01.2010
+01.01.2019
 
 Art. 28 Abs. 1
+Ingress
+
+geändert
+geändert
+
+14.06.2018
+
+01.01.2019
+
+Art. 4 Abs. 5
 
 geändert
 
-12
+14.06.2018
+
+01.01.2019
+
+Art. 6a
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 6b
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 6c
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 6d
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 6e
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 9 Abs. 1, c)
+
+geändert
+
+14.06.2018
+
+01.01.2019
+
+Art. 9 Abs. 1, d)
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 9 Abs. 1, e)
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 18 Abs. 3
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 22 Abs. 1
+
+geändert
+
+14.06.2018
+
+01.01.2019
+
+Art. 22 Abs. 1
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. 24 Abs. 1
+
+geändert
+
+14.06.2018
+
+01.01.2019
+
+Art. 28 Abs. 2
+
+geändert
+
+14.06.2018
+
+01.01.2019
+
+Titel T1
+
+eingefügt
+
+14.06.2018
+
+01.01.2019
+
+Art. T1-1
+
+eingefügt
+
+14
+
+bis
 
 Quelle Publikation
 RO/AGS 2007 f 118,
 494 | d 119, 506
 BO/Abl. 1/2010
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
 
 930.1
 
@@ -626,17 +944,185 @@ Inkrafttreten
 Änderung
 Erstfassung
 
-Art. 28 Abs. 1
+Ingress
 
-12.11.2009
+14.06.2018
 
-01.01.2010
+01.01.2019
 
 geändert
+
+Art. 4 Abs. 5
+
+14.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 6a
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 6b
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 6c
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 6d
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 6e
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 9 Abs. 1, c)
+
+14.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 9 Abs. 1, d)
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 9 Abs. 1, e)
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 18 Abs. 3
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 22 Abs. 1
+
+14.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 22 Abs. 1
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 24 Abs. 1
+
+14.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+
+12.11.2009
+14.06.2018
+
+01.01.2010
+01.01.2019
+
+geändert
+geändert
+
+Titel T1
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. T1-1
+
+14.06.2018
+
+01.01.2019
+
+eingefügt
+
+bis
 
 Quelle Publikation
 RO/AGS 2007 f 118,
 494 | d 119, 506
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
 BO/Abl. 1/2010
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
+RO/AGS 2018-068,
+2018-069
 
-13
+15
