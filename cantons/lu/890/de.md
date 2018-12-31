@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890"
 title: "Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890/versions/2738/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890/versions/3341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10975"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
 (AVAHG)
 
-vom 18.01.2000 (Stand 01.01.2015)
+vom 18.01.2000 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -31,13 +31,13 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt die Arbeitsvermittlungsregionen in einer Verordnung gemäss den Richtlinien des Bundes fest. In jeder Arbeitsvermittlungsregion besteht ein regionales Arbeitsvermittlungszentrum.
 
-###### § 2 \* Kantonale Behörde
+###### § 2 \* Kantonale Amtsstelle \*
 
-<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^2] (Bundesgesetz). Sie erfüllt die ihr durch das Bundesgesetz übertragenen Aufgaben.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums des Kantons Luzern gemäss dem Gesetz über das Sozialversicherungszentrum vom 10. September 2018[^2] ist die kantonale Amtsstelle im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^3] (Bundesgesetz). Das Geschäftsfeld Wirtschaft und Arbeit nimmt alle Aufgaben wahr, die das Bundesgesetz der kantonalen Amtsstelle überträgt. Es vollzieht diese Aufgaben selbständig und handelt in eigenem Namen. Es arbeitet mit der Ausgleichskasse und der IV-Stelle nach Massgabe des Bundesrechts zusammen. \*
 
-<sup>2</sup> Der Regierungsrat kann der zuständigen Dienststelle weitere Aufgaben zuweisen.
+<sup>2</sup> Der Regierungsrat kann dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums in den Bereichen Wirtschaft und Arbeit weitere Aufgaben durch Verordnung übertragen. Dazu gehören insbesondere die Vollzugsaufgaben der Kantone gemäss dem Bundesgesetz über die Arbeitsvermittlung und den Personalverleih vom 6. Oktober 1989[^4], dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964[^5], dem Bundesgesetz über die Heimarbeit vom 20. März 1981[^6], dem Bundesgesetz über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne vom 8. Oktober 1999[^7], dem Bundesgesetz über die Schwarzarbeit vom 17. Juni 2005[^8] und dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^9]. Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die notwendigen Vollzugs- und Kontrollorgane und legt ihre Aufgaben und Befugnisse fest. Er kann den Vollzugs- und den Kontrollbehörden Entscheidungsbefugnisse einräumen. Die Vollzugs- und die Kontrollbehörden vollziehen ihre Aufgaben selbständig und handeln in eigenem Namen. \*
 
-<sup>3</sup> Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
+<sup>3</sup> Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen. \*
 
 ###### § 3 \* Regionale Arbeitsvermittlungszentren
 
@@ -47,21 +47,21 @@ beschliesst:
 
 <sup>3</sup> Als Informations- und Koordinationsstellen für die Beratung, Betreuung, Beschäftigung, Weiterbildung und Vermittlung weisen sie die Arbeitslosen nach der Standortbestimmung wenn nötig an die zuständigen Stellen und Einrichtungen oder an die privaten Stellenvermittlungen, mit denen Verträge über die Zusammenarbeit bestehen.
 
-<sup>4</sup> Die regionalen Arbeitsvermittlungszentren sind der zuständigen Dienststelle angegliedert. Der Regierungsrat kann ihnen Aufgaben der zuständigen Dienststelle und der Gemeindearbeitsämter übertragen.
+<sup>4</sup> Die regionalen Arbeitsvermittlungszentren sind dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums angegliedert. Der Verwaltungsrat des Sozialversicherungszentrums kann ihnen Aufgaben im Bereich der Arbeitslosenkasse, des Arbeitsmarktes und der Gemeindearbeitsämter übertragen. \*
 
 ###### § 4 Arbeitslosenkasse des Kantons Luzern
 
 <sup>1</sup> Die Arbeitslosenkasse des Kantons Luzern ist eine öffentliche Kasse im Sinn von Artikel 77 Absätze 1 und 2 des Bundesgesetzes.
 
-<sup>2</sup> Sie ist der zuständigen Dienststelle unterstellt. \*
+<sup>2</sup> Sie ist dem Sozialversicherungszentrum unterstellt. \*
 
-<sup>3</sup> Der Regierungsrat erlässt das Kassenreglement gemäss Artikel 79 Absatz 1 des Bundesgesetzes.
+<sup>3</sup> Der Verwaltungsrat des Sozialversicherungszentrums erlässt das Kassenreglement gemäss Artikel 79 Absatz 1 des Bundesgesetzes. \*
 
 ###### § 5 Arbeitsämter der Gemeinden
 
-<sup>1</sup> Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 (AVIV)[^3] sind die Arbeitsämter der Gemeinden.
+<sup>1</sup> Zuständige Amtsstellen im Sinn von Artikel 20 Absätze 1, 2 und 4 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 (AVIV)[^10] sind die Arbeitsämter der Gemeinden.
 
-<sup>2</sup> Die Arbeitsämter der Gemeinden erbringen gegenüber den Versicherten administrative Hilfestellungen bei der Anmeldung zur Arbeitsvermittlung und bei der Datenerhebung für die Bezugsberechtigung. Sie leiten die erforderlichen Unterlagen nach den Anordnungen der zuständigen Dienststelle an die zuständige Arbeitslosenkasse oder das zuständige regionale Arbeitsvermittlungszentrum weiter. \*
+<sup>2</sup> Die Arbeitsämter der Gemeinden erbringen gegenüber den Versicherten administrative Hilfestellungen bei der Anmeldung zur Arbeitsvermittlung und bei der Datenerhebung für die Bezugsberechtigung. Sie leiten die erforderlichen Unterlagen nach den Anordnungen des Geschäftsfeldes Wirtschaft und Arbeit an die zuständige Arbeitslosenkasse oder das zuständige regionale Arbeitsvermittlungszentrum weiter. \*
 
 <sup>3</sup> Die Arbeitsämter der Gemeinden informieren im Rahmen von Artikel 125 AVIV das zuständige regionale Arbeitsvermittlungszentrum und die zuständige Arbeitslosenkasse über alle Tatsachen, die für die Beurteilung der Anspruchsberechtigung erheblich sind.
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### § 9 Zweck
 
-<sup>1</sup> Der Kanton führt einen Arbeitslosenhilfsfonds.
+<sup>1</sup> Das Sozialversicherungszentrum führt für den Kanton einen Arbeitslosenhilfsfonds. \*
 
 <sup>2</sup> Der Fonds dient der Finanzierung von Massnahmen des Kantons und der Gemeinden, die geeignet sind,
 
@@ -115,7 +115,7 @@ beschliesst:
 
 ###### § 12 \* Beitragspflicht und Höhe der Beiträge
 
-<sup>1</sup> Beitragspflichtig sind Arbeitgeber, die dem Kantonalen Familienzulagengesetz vom 8. September 2008[^4] unterstehen oder die der Ausgleichskasse Luzern gemäss dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^5] Beiträge zur Finanzierung der Familienzulagen für landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer zu leisten haben.
+<sup>1</sup> Beitragspflichtig sind Arbeitgeber, die dem Kantonalen Familienzulagengesetz vom 8. September 2008[^11] unterstehen oder die der Ausgleichskasse Luzern gemäss dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^12] Beiträge zur Finanzierung der Familienzulagen für landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer zu leisten haben.
 
 <sup>2</sup> Der jährlich zu entrichtende Arbeitgeberbeitrag darf 0,1 Promille der jährlichen AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist, nicht überschreiten. Der Regierungsrat legt den Beitragssatz durch Verordnung fest.
 
@@ -129,7 +129,7 @@ beschliesst:
 
 <sup>2</sup> Die im Kanton Luzern tätigen Familienausgleichskassen und die Ausgleichskasse Luzern lassen sich die Richtigkeit der erhobenen Beiträge gemäss Absatz 1 jährlich durch ihre Revisionsstelle bestätigen. Die im Kanton Luzern tätigen Familienausgleichskassen teilen der Ausgleichskasse Luzern das Ergebnis der Revision bis spätestens am 30. Juni des folgenden Jahres mit.
 
-<sup>3</sup> Die Ausgleichskasse Luzern überweist der zuständigen Dienststelle die eingegangenen Beiträge jeweils bis zu einem durch Verordnung festzulegenden Termin. Sie erstellt für die Dienststelle jährlich eine Beitragsabrechnung.
+<sup>3</sup> Die Ausgleichskasse Luzern überweist dem Sozialversicherungszentrum die eingegangenen Beiträge jeweils bis zu einem durch Verordnung festzulegenden Termin. Sie erstellt für das Sozialversicherungszentrum jährlich eine Beitragsabrechnung. \*
 
 <sup>4</sup> Die Kosten, die aus der Beitragserhebung entstehen, werden dem Arbeitslosenhilfsfonds belastet.
 
@@ -145,17 +145,17 @@ beschliesst:
 
 <sup>1</sup> Gegen alle in Anwendung dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>2</sup> Die Einspracheentscheide sind innert 30 Tagen beim Kantonsgericht[^6] mit Verwaltungsgerichtsbeschwerde anfechtbar.
+<sup>2</sup> Die Einspracheentscheide sind innert 30 Tagen beim Kantonsgericht[^13] mit Verwaltungsgerichtsbeschwerde anfechtbar.
 
 ###### § 17 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988[^7] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Arbeitslosenversicherung vom 15. März 1988[^14] wird aufgehoben.
 
 ###### § 18 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes[^8] am 1. April 2000 in Kraft.
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes[^15] am 1. April 2000 in Kraft.
 
-<sup>2</sup> Es unterliegt dem fakultativen Referendum.[^9]
+<sup>2</sup> Es unterliegt dem fakultativen Referendum.[^16]
 
 K 2000 153 | G 2000 144
 
@@ -166,16 +166,26 @@ K 2000 153 | G 2000 144
 | Erlass | 18.01.2000 | 01.04.2000 | Erstfassung | K 2000 153 \| G 2000 144 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
+| § 2 | 10.09.2018 | 01.01.2019 | Titel geändert | G 2018-066 |
+| § 2 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 2 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 2 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 3 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
+| § 3 Abs. 4 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 4 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
+| § 4 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 4 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 5 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
+| § 5 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | Titel 1.3 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 8 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
+| § 9 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 9 Abs. 2, c. | 26.05.2014 | 01.01.2015 | geändert | G 2014 325 |
 | § 10 | 19.01.2004 | 01.04.2004 | geändert | G 2004 143 |
 | § 12 | 26.05.2014 | 01.01.2015 | geändert | G 2014 325 |
 | § 13 | 26.05.2014 | 01.01.2015 | aufgehoben | G 2014 325 |
 | § 14 | 26.05.2014 | 01.01.2015 | geändert | G 2014 325 |
+| § 14 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -194,13 +204,30 @@ K 2000 153 | G 2000 144
 | 26.05.2014 | 01.01.2015 | § 12 | geändert | G 2014 325 |
 | 26.05.2014 | 01.01.2015 | § 13 | aufgehoben | G 2014 325 |
 | 26.05.2014 | 01.01.2015 | § 14 | geändert | G 2014 325 |
+| 10.09.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 2 Abs. 3 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 3 Abs. 4 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 4 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 4 Abs. 3 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | G 2018-066 |
 
 [^1]: GR 1999 1574
-[^2]: SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^4]: SRL Nr. 885
-[^5]: SR 836.1
-[^6]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^7]: G 1988 69 (SRL Nr. 890)
-[^8]: Vom Bund genehmigt am 9. März 2000.
-[^9]: Die Referendumsfrist lief am 22. März 2000 unbenützt ab (K 2000 787).
+[^2]: SRL Nr. 880
+[^3]: SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SR 823.11
+[^5]: SR 822.11
+[^6]: SR 822.31
+[^7]: SR 823.20
+[^8]: SR 822.41
+[^9]: SR 832.20
+[^10]: SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^11]: SRL Nr. 885
+[^12]: SR 836.1
+[^13]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^14]: G 1988 69 (SRL Nr. 890)
+[^15]: Vom Bund genehmigt am 9. März 2000.
+[^16]: Die Referendumsfrist lief am 22. März 2000 unbenützt ab (K 2000 787).
