@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.101"
 title: "Loi portant constitution d’un établissement de droit public pour le maintien à domicile (NOMAD – Neuchâtel organise le maintien à domicile)"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/63032/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/63033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11987"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ pour le maintien à domicile
 
 Etat au
 er
-1 décembre 2009
+1 décembre 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -220,9 +220,27 @@ Ils sont immédiatement rééligibles au maximum trois fois.
 
 Limite d'âge
 
-Art. 17 L'âge limite des membres du Conseil d'administration est fixée à 70
+Art. 175)
 ans.
 
+1
+
+L'âge limite des membres du Conseil d'administration est fixée à 70
+
+2
+
+Lorsque le membre atteint 70 ans en cours de législature, son mandat peut
+
+5)
+
+er
+
+Teneur selon L du 2 octobre 2018 (FO 2018 N° 42) avec effet au 1 décembre 2018
+
+3
+
+800.101
+être exceptionnellement prolongé jusqu’à la fin de celle-ci.
 Compétences
 1. Généralités
 
@@ -235,9 +253,7 @@ Le Conseil d'administration est le pouvoir supérieur de NOMAD.
 2
 
 Il en assume la surveillance et répond de sa bonne gestion.
-3
 
-800.101
 3
 
 Le Conseil d'administration a tous les pouvoirs que la loi ne réserve pas
@@ -300,15 +316,15 @@ président-e ou du ou de la vice-président-e.
 
 Il se réunit également sur demande écrite et motivée d'au moins
 deux membres du Conseil d'administration ou du directeur ou de la directrice
+4
+
+800.101
 général-e.
 Quorum
-
-4
 
 Art. 25 Le Conseil d'administration délibère valablement en présence de trois
 de ses membres au moins.
 
-800.101
 Décisions
 
 Art. 26 1Les décisions du Conseil d'administration sont prises à la majorité
@@ -368,6 +384,9 @@ Art. 32 Le fonctionnement interne, le cahier des charges et les attributions de
 la direction générale font l'objet d'un règlement élaboré par le Conseil
 d'administration.
 
+5
+
+800.101
 CHAPITRE 4
 Commissions permanentes
 Constitution
@@ -375,9 +394,6 @@ Constitution
 Art. 33 1La direction générale peut constituer une ou plusieurs commissions
 permanentes ayant un rôle consultatif pour l'assister dans l'accomplissement
 de ses missions et celles des unités fonctionnelles.
-5
-
-800.101
 2
 
 Le fonctionnement et les missions de ces commissions permanentes font
@@ -440,9 +456,12 @@ Organe de révision
 Nomination et
 durée du mandat
 
+6
+
 Art. 41 Le Conseil d'administration nomme un organe de révision externe
 pour une durée de deux ans et qui peut être renommé.
 
+800.101
 Qualité de l'organe Art. 42
 de révision
 
@@ -458,9 +477,6 @@ droit des sociétés.
 
 Il doit être indépendant de NOMAD et de l'Etat.
 
-6
-
-800.101
 Missions
 
 Art. 43 L'organe de révision doit:
@@ -517,6 +533,10 @@ Principe
 
 Art. 49 1L'intégration des institutions actuelles du maintien à domicile doit être
 négociée avec les fondations et les associations qui en sont propriétaires.
+
+7
+
+800.101
 2
 
 Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
@@ -528,10 +548,6 @@ Art. 50 Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par NOMAD sur la base de la
 convention collective de travail CCT Santé 21 de droit public;
-
-7
-
-800.101
 b) le personnel des institutions repris doit être affilié à une caisse de pensions;
 le transfert est défini et géré par l'Etat;
 c) seuls les biens mobiliers et immobiliers afférents au secteur maintien à
@@ -540,6 +556,7 @@ d) les valeurs des biens vendus à NOMAD ne doivent pas excéder leur valeur
 au bilan reconnue par le département compétent au 31 décembre 2006;
 e) les institutions gardent la propriété de l'ensemble de leur patrimoine non
 affecté au maintien à domicile.
+
 Durée des
 négociations et
 conciliation
@@ -594,9 +611,12 @@ Section 3: Modification du droit en vigueur
 Modification du
 droit en vigueur
 
-Art. 56 La modification du droit en vigueur est réglée en annexe.
-Section 4: Dispositions finales
+8
 
+Art. 56 La modification du droit en vigueur est réglée en annexe.
+
+800.101
+Section 4: Dispositions finales
 Référendum
 facultatif
 
@@ -606,17 +626,15 @@ Promulgation et
 entrée en vigueur
 
 Art. 58
-2
 
 1
 
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
+2
+
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-8
-
-800.101
 Loi promulguée par le Conseil d’Etat le 30 octobre 2006.
 L’entrée en vigueur est immédiate.
 
@@ -629,26 +647,24 @@ Loi portant constitution d'un établissement de droit public
 pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
 Modification du droit en vigueur (art. 56)
-1. Loi de santé (LS), du 6 février 19955)
-Art. 9, al. 2, let. h (nouvelle)6)
-Art. 16, al. 37)
-Art. 53, al. 2, let. a8)
-Art. 779)
-Art. 78, let. b10)
-Art. 83, al. 311)
-Titre précédant l'art. 8712)
-Art. 87, al. 2 et 313)
-Art. 8814)
-Titre précédant l'art. 90a15)
-Art. 90a16)
-2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199617)
-Article premier18)
+1. Loi de santé (LS), du 6 février 19956)
+Art. 9, al. 2, let. h (nouvelle)7)
+Art. 16, al. 38)
+Art. 53, al. 2, let. a9)
+Art. 7710)
+Art. 78, let. b11)
+Art. 83, al. 312)
+Titre précédant l'art. 8713)
+Art. 87, al. 2 et 314)
+Art. 8815)
+Titre précédant l'art. 90a16)
+Art. 90a17)
+2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199618)
+Article premier19)
 
-5)
+6)
 
 RSN 800.1
-Texte inséré dans ladite L
-7)
 Texte inséré dans ladite L
 8)
 Texte inséré dans ladite L
@@ -663,15 +679,17 @@ Texte inséré dans ladite L
 13)
 Texte inséré dans ladite L
 14)
-Abrogé
-15)
 Texte inséré dans ladite L
+15)
+Abrogé
 16)
 Texte inséré dans ladite L
 17)
-RSN 802.10
-18)
 Texte inséré dans ladite L
-6)
+18)
+RSN 802.10
+19)
+Texte inséré dans ladite L
+7)
 
 10
