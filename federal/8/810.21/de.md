@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)"
 lang: "de"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20171115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20171115-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Geweben und Zellen
 810.21
 
 (Transplantationsgesetz)
-vom 8. Oktober 2004 (Stand am 15. November 2017)
+vom 8. Oktober 2004 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 119a Absätze 1 und 2 der Bundesverfassung1,
@@ -63,10 +63,6 @@ d.
 
 Keimzellen, imprägnierten Eizellen und Embryonen im Rahmen der medizinisch unterstützten Fortpflanzung beim Menschen.
 
-3 Auf
-
-den Umgang mit Organen, Geweben oder Zellen zur autogenen Transplantation sind die Artikel 36 sowie 50–71 anwendbar. Der Bundesrat kann für
-
 AS 2007 1935
 1
 SR 101
@@ -79,6 +75,9 @@ BBl 2002 29
 
 Medizin und Menschenwürde
 
+3 Auf
+
+den Umgang mit Organen, Geweben oder Zellen zur autogenen Transplantation sind die Artikel 36 sowie 50–71 anwendbar. Der Bundesrat kann für
 Organe, Gewebe oder Zellen zur autogenen Transplantation, die vor der Übertragung aufbereitet werden, Vorschriften zur Qualität und Sicherheit erlassen. Auf
 Transplantatprodukte zur autogenen Transplantation sind die Artikel 4, 7 Absatz 2
 Buchstabe b, 49 sowie 63–65 anwendbar.
@@ -674,10 +673,8 @@ zügigkeit oder nach dem Übereinkommen vom 4. Januar 196014 zur Errichtung der 
 auf internationale Leistungsaushilfe haben;
 c.
 
-Grenzgängerinnen und Grenzgänger nach Artikel 25 des Ausländergesetzes
-vom 16. Dezember 200515, die auf eigenes Gesuch hin in der Schweiz der
-obligatorischen Krankenpflegeversicherung unterstellt worden sind, sowie
-deren in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellte Familienangehörige.16
+Grenzgängerinnen und Grenzgänger nach Artikel 25 des Ausländer- und Integrationsgesetzes vom 16. Dezember 200515, die auf eigenes Gesuch hin in
+der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt worden sind, sowie deren in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellte Familienangehörige.16
 
 3 Personen, die keiner der Personengruppen nach Absatz 2 angehören, die aber nach
 
@@ -725,7 +722,7 @@ Art. 19
 Nationale Zuteilungsstelle
 
 1 Der Bund schafft eine Nationale Zuteilungsstelle.
-2 Die Nationale Zuteilungsstelle:
+
 14
 15
 16
@@ -734,7 +731,8 @@ Nationale Zuteilungsstelle
 10
 
 SR 0.632.31
-SR 142.20
+SR 142.20. Der Titel wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes
+vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
 (AS 2016 1163; BBl 2013 2317).
 Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
@@ -743,6 +741,8 @@ Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
 Transplantationsgesetz
 
 810.21
+
+2 Die Nationale Zuteilungsstelle:
 
 a.
 
@@ -806,10 +806,7 @@ Meldung von Spenderinnen und Spendern
 zusammen mit den erforderlichen Daten alle verstorbenen Personen, bei denen die
 Voraussetzungen für eine Organentnahme erfüllt sind. Der Bundesrat umschreibt die
 erforderlichen Daten näher.
-2 Ärztinnen und Ärzte, Spitäler und Transplantationszentren, denen gegenüber eine
 
-Person sich bereit erklärt, einer ihr unbekannten Person zu Lebzeiten ein Organ zu
-spenden, sind zur Meldung an die Nationale Zuteilungsstelle verpflichtet.
 18
 
 Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
@@ -821,6 +818,10 @@ Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016
 
 Medizin und Menschenwürde
 
+2 Ärztinnen und Ärzte, Spitäler und Transplantationszentren, denen gegenüber eine
+
+Person sich bereit erklärt, einer ihr unbekannten Person zu Lebzeiten ein Organ zu
+spenden, sind zur Meldung an die Nationale Zuteilungsstelle verpflichtet.
 Art. 23
 
 Internationaler Organaustausch
@@ -877,7 +878,6 @@ ein geeignetes Qualitätssicherungssystem vorhanden ist.
 4 Der Bundesrat regelt die Voraussetzungen für die Bewilligung sowie das Bewilli-
 
 gungsverfahren und legt die Pflichten der bewilligungspflichtigen Personen fest.
-
 19
 20
 
@@ -1441,9 +1441,9 @@ HMG sinngemäss anwendbar.
 
 wer Organe, Gewebe oder Zellen für die Herstellung von Transplantatprodukten
 entnimmt.
-5 Artikel 86 Absatz 1 Buchstabe d HMG gilt auch für den Umgang mit mensch-
+5 Artikel 86 Absatz 1 Buchstabe c HMG gilt auch für den Umgang mit menschlichen
 
-lichen Transplantatprodukten.
+Transplantatprodukten.25
 
 5. Kapitel: Vollzug
 1. Abschnitt: Bund
@@ -1464,6 +1464,12 @@ Aufsicht
 2 Er koordiniert ihre Vollzugsmassnahmen, soweit ein Interesse an einem gesamt-
 
 schweizerisch einheitlichen Vollzug besteht. Zu diesem Zweck kann er insbesondere:
+
+24
+25
+
+20
+
 a.
 
 die Kantone verpflichten, ihn über ihre Vollzugsmassnahmen zu informieren;
@@ -1472,24 +1478,22 @@ b.
 
 den Kantonen Massnahmen für einen einheitlichen Vollzug vorschreiben.
 
+SR 812.21
+Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+Transplantationsgesetz
+
 Art. 52
+
+810.21
 
 Internationale Zusammenarbeit
 
 Der Bund trifft Massnahmen, um den Austausch von Informationen sowie den
 raschen und sicheren Austausch von Organen, Geweben oder Zellen zu erleichtern
 und den Organhandel aktiv zu bekämpfen.
-24
-
-20
-
-SR 812.21
-
-Transplantationsgesetz
-
-Art. 5325
-
-810.21
+Art. 5326
 
 Weiterbildung des medizinischen Personals
 
@@ -1504,9 +1508,9 @@ Art. 54
 ten Rechts Vollzugsaufgaben übertragen.
 2 Dies gilt insbesondere für:
 
-a.26 die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender
+a.27 die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender
 von Organen oder Blut-Stammzellen nach Artikel 15c;
-abis.27 die Zuteilung von Organen nach Artikel 19;
+abis.28 die Zuteilung von Organen nach Artikel 19;
 b.
 
 das Führen eines Stammzellenregisters nach Artikel 62;
@@ -1541,9 +1545,9 @@ und die Verfügbarkeit von Organen, Geweben und Zellen zur Transplantation.
 
 tionen dem Bundesrat Bericht über die Resultate und unterbreitet ihm einen Vorschlag für das weitere Vorgehen.
 
-25
 26
 27
+28
 
 Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in
 Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
@@ -1581,7 +1585,7 @@ a.
 
 eine Person für die lokale Koordination zuständig ist;
 
-b.28
+b.29
 
 die erforderlichen Weiterbildungsprogramme für das medizinische Personal
 durchgeführt werden.
@@ -1619,7 +1623,7 @@ Datenbekanntgabe
 
 fall und auf schriftliches und begründetes Gesuch hin bekannt gegeben werden an:
 
-28
+29
 
 22
 
@@ -1708,17 +1712,17 @@ Art. 61
 1 Das BAG und die Kantone informieren die Öffentlichkeit regelmässig über Belan-
 
 ge der Transplantationsmedizin. Sie arbeiten zu diesem Zweck mit Organisationen
-und Personen des öffentlichen oder des privaten Rechts zusammen.29
+und Personen des öffentlichen oder des privaten Rechts zusammen.30
 2 Die Information umfasst namentlich:
 
-a. 30 das Aufzeigen der Möglichkeiten, den eigenen Willen bezüglich der Spende
+a. 31 das Aufzeigen der Möglichkeiten, den eigenen Willen bezüglich der Spende
 von Organen, Geweben oder Zellen sowie bezüglich der vorbereitenden medizinischen Massnahmen und der mit diesen verbundenen Risiken und Belastungen zu äussern und der mit der Willensäusserung verbundenen Konsequenzen;
 b.
 
 die gesetzliche Regelung und die Praxis, namentlich die Darstellung der Voraussetzungen der Entnahme, Zuteilung und Transplantation von Organen,
 Geweben und Zellen in der Schweiz;
 
-c.31 den Bedarf an Organen, Geweben und Zellen sowie den Nutzen einer Spende für die Patientinnen und Patienten.
+c.32 den Bedarf an Organen, Geweben und Zellen sowie den Nutzen einer Spende für die Patientinnen und Patienten.
 3 Der
 
 Bundesrat kann festlegen, dass eine Erklärung zur Spende von Organen,
@@ -1747,9 +1751,9 @@ von Personen, die sich zur Spende bereit erklärt haben.
 
 Daten sind nur dann personenbezogen zu melden, wenn der Zweck des Registers es
 erfordert.
-29
 30
 31
+32
 
 24
 
@@ -1872,7 +1876,7 @@ die Anordnung und Durchführung von Massnahmen.
 2 Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fest.
 
 8. Abschnitt: Rechtsschutz
-Art. 6832
+Art. 6833
 1 Gegen
 
 Verfügungen, die sich auf dieses Gesetz und seine Ausführungserlasse
@@ -1885,7 +1889,7 @@ gründet, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die a
 
 über die Bundesrechtspflege.
 
-32
+33
 
 26
 
@@ -1901,12 +1905,12 @@ Art. 69
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch33 vorliegt,
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch34 vorliegt,
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:34
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:35
 
-33
 34
+35
 
 a.
 
@@ -1991,22 +1995,22 @@ des betroffenen Paares verletzt (Art. 39 und 40).
 
 2 Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu fünf
 
-Jahren oder Geldstrafe.35
+Jahren oder Geldstrafe.36
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tages-
 
-sätzen.36
+sätzen.37
 Art. 70
 
 Übertretungen
 
 1 Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich und ohne dass ein
 
-Vergehen nach Artikel 69 vorliegt:37
+Vergehen nach Artikel 69 vorliegt:38
 
-35
 36
 37
 38
+39
 
 28
 
@@ -2042,7 +2046,7 @@ Bewilligung geknüpfte Auflagen nicht erfüllt (Art. 25, 27, 38 und 43);
 g.
 
 gegen die Schweigepflicht verstösst, soweit nicht die Artikel 320 oder 321
-des Strafgesetzbuches38 verletzt sind (Art. 57);
+des Strafgesetzbuches39 verletzt sind (Art. 57);
 
 h.
 
@@ -2071,10 +2075,10 @@ Transplantationsgesetz
 
 810.21
 
-1bis Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.39
+1bis Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.40
 2 Versuch und Gehilfenschaft sind strafbar.
-3 Eine Übertretung und die Strafe für eine Übertretung verjähren in sieben Jahren.40
-4 …41
+3 Eine Übertretung und die Strafe für eine Übertretung verjähren in sieben Jahren.41
+4 …42
 
 Art. 71
 
@@ -2084,22 +2088,22 @@ Zuständigkeit und Verwaltungsstrafrecht
 2 Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) sowie 15 (Urkunden-
 
 fälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom
-22. März 197442 über das Verwaltungsstrafrecht sind anwendbar.
+22. März 197443 über das Verwaltungsstrafrecht sind anwendbar.
 
 7. Kapitel: Schlussbestimmungen
 Art. 72
 
 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 22. März 199643 über die Kontrolle von Transplantaten
+Der Bundesbeschluss vom 22. März 199644 über die Kontrolle von Transplantaten
 wird aufgehoben.
 Art. 73
 
 Änderung bisherigen Rechts
 
 Folgende Bundesgesetze werden wie folgt geändert:
-…44
-Art. 7445
+…45
+Art. 7446
 
 Übergangsbestimmungen zur Änderung vom 19. Juni 2015
 
@@ -2114,13 +2118,13 @@ Absatz 2 gilt für alle Lebendspenden, die vor dem Inkrafttreten der Änderung v
 Kosten für die Nachverfolgung des Gesundheitszustands von Spenderinnen und
 Spendern übernommen haben, leisten den Fehlbetrag zur Pauschale nach Artikel 15a
 Absatz 2.
-39
 40
 41
 42
 43
 44
 45
+46
 
 Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017
 (AS 2016 1163, 2017 5629; BBl 2013 2317).
@@ -2152,9 +2156,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200746
+Datum des Inkrafttretens: 1. Juli 200747
 
-46
+47
 
 30
 
