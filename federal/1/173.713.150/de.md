@@ -4,63 +4,43 @@ sr: "173.713.150"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/860"
 title: "Verordnung der Bundesversammlung vom 13. Dezember 2013 über die Richterstellen am Bundesstrafgericht"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/860/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-860-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/860/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2013-860-20190101-de-xml-1.xml"
+format: "akn"
 ---
-
-Verordnung der Bundesversammlung
-über die Richterstellen am Bundesstrafgericht
 
 173.713.150
 
-vom 13. Dezember 2013 (Stand am 1. Januar 2014)
+Verordnung der Bundesversammlung<br>über die Richterstellen am Bundesstrafgericht
+
+vom 13. Dezember 2013 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 41 Absatz 3 des Strafbehördenorganisationsgesetzes
-vom 19. März 20101,
-nach Einsicht in den Bericht der Kommission für Rechtsfragen des Ständerates
-vom 11. Februar 20132
-und in die Stellungnahme des Bundesrates vom 10. April 20133,
-beschliesst:
-Art. 1
 
-Stellen
+gestützt auf Artikel 41 Absatz 3 des Strafbehördenorganisationsgesetzes <br>vom 19. März 2010[^1], <br>nach Einsicht in den Bericht der Kommission für Rechtsfragen des Ständerates <br>vom 11. Februar 2013[^2] <br>und in die Stellungnahme des Bundesrates vom 10. April 2013[^3],
+
+beschliesst:
+
+###### Art. 1[^4] Stellen
 
 Das Bundesstrafgericht umfasst:
-a.
 
-höchstens 16 Vollzeitstellen für ordentliche Richter und Richterinnen;
+- a. gesamthaft höchstens 16 Vollzeitstellen für ordentliche Richter und Richterinnen in den Straf- und den Beschwerdekammern;
+- b. gesamthaft höchstens 3 nebenamtliche Richter und Richterinnen in den Straf- und den Beschwerdekammern;
+- c.[^5] höchstens 3 Vollzeitstellen für ordentliche Richter und Richterinnen in der Berufungskammer;
+- d. höchstens 10 nebenamtliche Richter und Richterinnen in der Berufungskammer.
 
-b.
+###### Art. 2 Änderung bisherigen Rechts
 
-höchstens 3 nebenamtliche Richter und Richterinnen.
+…*[^6]*
 
-Art. 2
-
-Änderung bisherigen Rechts
-
-…4
-Art. 3
-
-Inkrafttreten
+###### Art. 3 Inkrafttreten
 
 Diese Verordnung der Bundesversammlung tritt am 1. Januar 2014 in Kraft.
 
-AS 2013 5377
-1
-SR 173.71
-2
-BBl 2013 2951
-3
-BBl 2013 2965
-4
-Die Änderung kann unter AS 2013 5377 konsultiert werden.
-
-1
-
-173.713.150
-
-2
-
-Eidgenössische richterliche Behörden
+[^1]: SR 173.71
+[^2]: BBl 2013 2951
+[^3]: BBl 2013 2965
+[^4]: Fassung gemäss Ziff. I 2 der V der BVers vom 17. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1187; BBl 2013 7109, 2016 6199).
+[^5]: Fassung gemäss Ziff. I der V der BVers vom 14. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 163; BBl 2019 359 873).
+[^6]: Die Änderung kann unter AS 2013 5377 konsultiert werden.
