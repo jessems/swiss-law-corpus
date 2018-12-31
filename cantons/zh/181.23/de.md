@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.23"
 title: "Geschäftsordnung der Rekurskommission der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/181.23-073.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/181.23-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23813"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -151,7 +151,7 @@ Die Sekretärin oder der Sekretär sorgt dafür, dass für jedes Verfahren die A
 
 ###### § 15 Ausstand
 
-<sup>1</sup> Der Ausstand der Kommissionsmitglieder und der an einer Anordnung mitwirkenden Personen richtet sich nach § 5 a des Verwaltungsrechtspflegegesetzes[^3]. Überdies treten sie in Angelegenheiten der eigenen Kirchgemeinde in den Ausstand.
+<sup>1</sup> Der Ausstand der Kommissionsmitglieder und der an einer Anordnung mitwirkenden Personen richtet sich nach § 5 a des Verwaltungsrechtspflegegesetzes[^3].[^4]
 
 <sup>2</sup> Über Ausstandsbegehren entscheidet die Präsidentin oder der Präsident.
 
@@ -159,7 +159,7 @@ Die Sekretärin oder der Sekretär sorgt dafür, dass für jedes Verfahren die A
 
 ###### § 16 Kosten
 
-<sup>1</sup> Die Kostenerhebung richtet sich nach §§ 13–16 und § 65 a des Verwaltungsrechtspflegegesetzes[^3] sowie nach der Gebührenverordnung des Verwaltungsgerichts[^4].
+<sup>1</sup> Die Kostenerhebung richtet sich nach §§ 13–16 und § 65 a des Verwaltungsrechtspflegegesetzes[^3] sowie nach der Gebührenverordnung des Verwaltungsgerichts[^5].
 
 <sup>2</sup> Die Rechnungsstellung und Zahlungskontrolle erfolgen durch die Kanzlei des Kirchenrates.
 
@@ -172,4 +172,5 @@ Diese Geschäftsordnung tritt am 1. Juli 2011 in Kraft.
 [^1]: OS 66, 334; Begründung siehe ABl 2011, 660.
 [^2]: LS 181.10.
 [^3]: LS 175.2.
-[^4]: LS 175.252.
+[^4]: Fassung gemäss B vom 29. Oktober 2018 (OS 73, 556; ABl 2018-11-09). In Kraft seit 1. Januar 2019.
+[^5]: LS 175.252.
