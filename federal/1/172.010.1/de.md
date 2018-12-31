@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20181101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. November 2018)
+vom 25. November 1998 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47, 57c Absatz 2 und 57g Absatz 1 des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -1343,9 +1343,7 @@ Art. 18
 Richtlinien der Regierungspolitik
 (Art. 45bis GVG64)
 
-1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orien-
-
-tierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
+1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orientierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 2 Sie ziehen Bilanz über die vergangene Legislaturperiode.
 3 Sie legen die Ziele und Wirkungen sowie die prioritären Massnahmen fest und
 
@@ -2051,7 +2049,6 @@ Mitteilung des Prüfungsergebnisses; Einwand gegen die Verträge
 seit der Orientierung im Bundesblatt nach Artikel 27q den Vertragskantonen oder
 der Koordinationsstelle sowie der Bundeskanzlei mit.
 2 Stellt das Departement fest, dass der Vertrag dem Recht oder den Interessen des
-
 Bundes zuwiderläuft, so macht es diesen Einwand gegenüber den Vertragskantonen
 und gegebenenfalls der Koordinationsstelle geltend und lädt sie zur Stellungnahme
 ein.
@@ -2349,19 +2346,19 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175).
 Bereinigt gemäss Ziff. I der V vom 27. Okt. 2010 (AS 2010 5047), Art. 15 der V vom
 20. April 2011 (AS 2011 1631), Ziff. II der V vom 17. Aug. 2011 (AS 2011 3787),
 Anhang Ziff. 1 der Organisationsverordnung SUST vom 23. März 2011 (AS 2011 4589),
-der V vom 30. Nov. 2011 (AS 2011 4589), Ziff. I der V vom 30. Nov. 2011
-(AS 2011 6091), Anhang Ziff. 1 der Bundesinformatikverordnung vom 9. Dez. 2011
-(AS 2011 6093), Anhang Ziff. 2 der V vom 21. Nov. 2012 über das Eidgenössische
-Institut für Metrologie (AS 2012 6887) und Ziff. I 2 Abs. 1 der V vom 15. Juni 2012
-(Neugliederung der Departemente) (AS 2012 3631), Berichtigung vom 28. Dez. 2012
-(AS 2012 7499), Berichtigung vom 15. Jan. 2013 (AS 2013 199), Ziff. II der V vom
-8. Mai 2013 (AS 2013 1447), vom 28. Nov. 2014 (AS 2014 4451) vom 28. Jan. 2015
-(AS 2015 423), Ziff. I der V vom 7. Okt. 2015 (AS 2015 4043), Anhang Ziff. 2 der V
-vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten
-(AS 2017 4231), Anhang 2 Ziff. II 1 der V vom 29. März 2017 über die Strukturen der
-Armee (AS 2017 2307), Anhang 2 Ziff. II 2 der Alkoholverordnung vom 15. Sept. 2017
-(AS 2017 5161) und Anhang Ziff. 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
+Ziff. I der V vom 30. Nov. 2011 (AS 2011 6091), Anhang Ziff. 1 der Bundesinformatikverordnung vom 9. Dez. 2011 (AS 2011 6093), Anhang Ziff. 2 der V vom 21. Nov. 2012
+über das Eidgenössische Institut für Metrologie (AS 2012 6887) und Ziff. I 2 Abs. 1 der V
+vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631), Berichtigung vom
+28. Dez. 2012 (AS 2012 7499), Berichtigung vom 15. Jan. 2013 (AS 2013 199), Ziff. II
+der V vom 8. Mai 2013 (AS 2013 1447), vom 28. Nov. 2014 (AS 2014 4451) vom
+28. Jan. 2015 (AS 2015 423), Ziff. I der V vom 7. Okt. 2015 (AS 2015 4043), Anhang
+Ziff. 2 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen
+Tätigkeiten (AS 2017 4231), Anhang 2 Ziff. II 1 der V vom 29. März 2017 über die
+Strukturen der Armee (AS 2017 2307), Anhang 2 Ziff. II 2 der Alkoholverordnung vom
+15. Sept. 2017 (AS 2017 5161), Anhang Ziff. 1 der V vom 15. Nov. 2017
+(AS 2017 6607), Anhang 6 Ziff. II 1 der Arzneimittelverordnung vom 21. Sept. 2018
+(AS 2018 3577), Ziff. II der V vom 7. Nov. 2018 (AS 2018 4573) und Ziff. I der V vom
+30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4737).
 
 35
 
@@ -2501,10 +2498,14 @@ Museum naziunal svizzer (MNS)
 Pro Helvetia
 Pro Helvetia
 Pro Helvetia
-2.2.3 Swissmedic, Schweizerisches Heilmittelinstitut
-Swissmedic, Institut suisse des produits thérapeutiques
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-Swissmedic, Institut svizzer per products terapeutics
+2.2.3 Schweizerisches Heilmittelinstitut (Swissmedic)
+Institut suisse des produits thérapeutiques (Swissmedic)
+Istituto svizzero per gli agenti terapeutici (Swissmedic)
+Institut svizzer per products terapeutics (Swissmedic)
+2.2.4 Compenswiss (Ausgleichsfonds AHV/IV/EO)
+compenswiss (Fonds de compensation AVS/AI/APG)
+compenswiss (Fondi die compensazione AVS/AI/IPG)
+Compenswiss …
 2.3 Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:
 Keine
 
@@ -2828,6 +2829,10 @@ Regierungs- und Verwaltungsorganisationsverordnung
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
+1.9 Bundesamt für Zivildienst (ZIVI)
+Office fédéral du service civil (CIVI)
+Ufficio federale del servizio civile (CIVI)
+Uffizi federal dal servetsch civil (CIVI)
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
 ohne Rechtspersönlichkeit:
@@ -2859,10 +2864,6 @@ Assicuranza svizra cunter las ristgas da l’export (ASRE)
 Institut fédéral des hautes études en formation professionnelle (IFFP)
 Istituto universitario federale per la formazione professionale (IUFFP)
 Institut federal da scola auta per la furmaziun professiunala (IFFP)
-2.2.5 Eidgenössische Technische Hochschule Zürich (ETHZ)
-Ecole polytechnique fédérale de Zürich (EPFZ)
-Politecnico federale di Zurigo (PFZ)
-Scola politecnica federala Turitg (SPFT)
 
 45
 
@@ -2870,6 +2871,10 @@ Scola politecnica federala Turitg (SPFT)
 
 Bundesrat und Bundesverwaltung
 
+2.2.5 Eidgenössische Technische Hochschule Zürich (ETHZ)
+Ecole polytechnique fédérale de Zürich (EPFZ)
+Politecnico federale di Zurigo (PFZ)
+Scola politecnica federala Turitg (SPFT)
 2.2.6 Eidgenössische Technische Hochschule Lausanne (ETHL)
 Ecole polytechnique fédérale de Lausanne (EPFL)
 Politecnico federale di Losanna (PFL)
@@ -3052,8 +3057,9 @@ vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz
 (AS 2014 4137), Ziff. II der V vom 5. Dez. 2014 (AS 2014 4445)Art. 24 Abs. 2 der
 Schweizerschulenverordnung vom 28. Nov. 2014 (AS 2014 4605), Ziff. I der V vom
 1. Juli 2015 (AS 2015 2239), Ziff. II der V vom 9. Dez. 2016 (AS 2016 4813), Anhang
-Ziff. 1 der V vom 15. Nov. 2017 (AS 2017 6607) und Ziff. I der V vom 21. Sept. 2018, in
-Kraft seit 1. Nov. 2018 (AS 2018 3475).
+Ziff. 1 der V vom 15. Nov. 2017 (AS 2017 6607), Ziff. I der V vom 21. Sept. 2018
+(AS 2018 3475) und Ziff. II der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3843).
 
 49
 
@@ -3110,8 +3116,6 @@ Prüfungskommission für Pharmazie
 Prüfungskommission für Veterinärmedizin
 Prüfungskommission für Zahnmedizin
 Eidgenössische Nationalparkkommission
-Eidgenössische Aufsichtskommission für die fliegerische
-Vorschulung
 Eidgenössische Kommission für Ingenieur-Geometerinnen
 und -Geometer
 
