@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/132.11-098.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/132.11-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -247,11 +247,11 @@ Nach Erhalt des Beitrags zahlt die politische Gemeinde den Schulgemeinden den Be
 
 ## C. Geografisch-topografischer Sonderlastenausgleich
 
-###### § 24 Bevölkerungsdichte
+###### § 24[^7] Bevölkerungsdichte
 
-<sup>1</sup> Als Bevölkerungsdichte gemäss § 21 Abs. 1 lit. a FAG gilt die Zahl der Einwohnerinnen und Einwohner pro Quadratkilometer Produktivfläche der politischen Gemeinde gemäss der Arealstatistik des Bundesamtes für Statistik (BFS) am Ende des Bemessungsjahres.
+<sup>1</sup> Als Bevölkerungsdichte gemäss § 21 Abs. 1 lit. a FAG gilt die Zahl der Einwohnerinnen und Einwohner pro Quadratkilometer Produktivfläche der politischen Gemeinde gemäss den Informationen der Bodenbedeckung der amtlichen Vermessung am Ende des Bemessungsjahres.
 
-<sup>2</sup> Die Produktivfläche entspricht dem Gebiet der politischen Gemeinde in Quadratkilometern (Gemeindegebiet) abzüglich der Fläche für stehende und fliessende Gewässer und der weiteren unproduktiven Fläche gemäss Arealstatistik des BFS.
+<sup>2</sup> Die Produktivfläche entspricht dem Gebiet der politischen Gemeinde in Quadratkilometern (Gemeindegebiet) abzüglich der Fläche für Gewässer und der vegetationslosen Flächen ohne Abbau und Deponie gemäss Technischer Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung[^8].
 
 <sup>3</sup> Massgebend ist die Formel 12 im Anhang zu dieser Verordnung.
 
@@ -350,9 +350,9 @@ Die Zahlung des vorläufigen Beitrags nach § 26 Abs. 2 FAG erfolgt Mitte des Au
 
 ###### § 36 c. Entschädigung
 
-<sup>1</sup> Die Direktion der Justiz und des Innern (Direktion) setzt die Entschädigung der oder des Vorsitzenden für jeweils vier Jahre fest. Massgebend sind die Ansätze, die gemäss § 4 Abs. 4 des Finanzkontrollgesetzes vom 30. Oktober 2000[^7] den Mitgliedern des begleitenden Ausschusses der Finanzkontrolle entrichtet werden.
+<sup>1</sup> Die Direktion der Justiz und des Innern (Direktion) setzt die Entschädigung der oder des Vorsitzenden für jeweils vier Jahre fest. Massgebend sind die Ansätze, die gemäss § 4 Abs. 4 des Finanzkontrollgesetzes vom 30. Oktober 2000[^9] den Mitgliedern des begleitenden Ausschusses der Finanzkontrolle entrichtet werden.
 
-<sup>2</sup> Die Gemeinden erhalten für ihre Vertretung eine Entschädigung entsprechend § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^8].
+<sup>2</sup> Die Gemeinden erhalten für ihre Vertretung eine Entschädigung entsprechend § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^10].
 
 ###### § 37 d. Sekretariat
 
@@ -408,7 +408,7 @@ Bei einer Kürzung des Beitrags erfolgt die Rückzahlung der Gemeinde 30 Tage na
 
 ###### § 43 Beitrag Strassenfonds
 
-Der Beitrag gemäss § 29 des Strassengesetzes vom 27. September 1981[^9] in den geografisch-topografischen Sonderlastenausgleich entspricht 3% der jährlichen Einlagen in den Strassenfonds.
+Der Beitrag gemäss § 29 des Strassengesetzes vom 27. September 1981[^11] in den geografisch-topografischen Sonderlastenausgleich entspricht 3% der jährlichen Einlagen in den Strassenfonds.
 
 ## B. Übrige Bestimmungen
 
@@ -535,6 +535,8 @@ S<sub>i;t–2</sub>
 [^4]: LS 631.1.
 [^5]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In Kraft seit 1. August 2017.
 [^6]: Eingefügt durch RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In Kraft seit 1. August 2017.
-[^7]: LS 614.
-[^8]: LS 177.111.
-[^9]: LS 722.1.
+[^7]: Fassung gemäss RRB vom 29. August 2018 (OS 73, 395; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
+[^8]: SR 211.432.21.
+[^9]: LS 614.
+[^10]: LS 177.111.
+[^11]: LS 722.1.
