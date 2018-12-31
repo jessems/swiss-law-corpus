@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.14"
 title: "Verordnung über die amtliche Schätzung"
 lang: "de"
-version: "2014-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.14/versions/1340/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.14/versions/1895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20126"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die amtliche Schätzung
 
-Vom 3. Dezember 2002 (Stand 1. August 2014)
+Vom 3. Dezember 2002 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -26,7 +26,7 @@ beschliesst:
 <sup>1</sup> Diese Verordnung regelt
 
 - a) \* die Grundzüge der Organisation und des Verfahrens der amtlichen Schätzung von Liegenschaftswerten im privaten Rechtsverkehr nach Zivilgesetzbuch und bäuerlichem Bodenrecht;
-- b) \* die Schätzung auf Grund von Verfügungen des Landwirtschaftsamts oder im Auftrag des Grundbuch- und Vermessungsamts, von Gerichten oder Betreibungsämtern;
+- b) \* die Schätzung auf Grund von Verfügungen des Landwirtschaftsamts oder im Auftrag des Amts für Grundbuch und Geoinformation (AGG), von Gerichten oder Betreibungsämtern;
 - c) die Voraussetzungen, unter denen in Rechtsgebieten, wo das Gesetz keine amtliche Schätzung vorsieht, die Schätzungskommission eine amtliche Schätzung vornehmen kann.
 
 ###### § 2 Schätzungsgrundlagen
@@ -80,7 +80,7 @@ beschliesst:
 
 <sup>2</sup> Die Gesuchstellenden oder Betroffenen reichen die für die Schätzung benötigten Unterlagen ein, wie Mietverträge für nichtlandwirtschaftlich genutzte Wohnungen, Planunterlagen von Gebäuden und Flächenverzeichnisse. \*
 
-<sup>3</sup> Fehlen wichtige Unterlagen und Vorakten für eine landwirtschaftliche Schätzung, kann die Präsidentin oder der Präsident der Schätzungskommission diese im Einverständnis mit den von der Schätzung Betroffenen oder im Weigerungsfalle direkt beim Grundbuch- und Vermessungsamt, beim Landwirtschaftsamt oder der Gebäudeversicherung einfordern und dort weitere Auskünfte verlangen. \*
+<sup>3</sup> Fehlen wichtige Unterlagen und Vorakten für eine landwirtschaftliche Schätzung, kann die Präsidentin oder der Präsident der Schätzungskommission diese im Einverständnis mit den von der Schätzung Betroffenen oder im Weigerungsfalle direkt beim Amt für Grundbuch und Geoinformation (AGG), beim Landwirtschaftsamt oder der Gebäudeversicherung einfordern und dort weitere Auskünfte verlangen. \*
 
 ###### § 10 Nicht-landwirtschaftliche Schätzung
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>2</sup> Die Präsidentin oder der Präsident genehmigt alle Schätzungen und eröffnet diese den Gesuchstellenden als Verfügung mit Rechtsmittelbelehrung.
 
-<sup>3</sup> Rechtskräftige landwirtschaftliche Schätzungen gehen zur Kenntnis an das Grundbuch- und an das Landwirtschaftsamt. \*
+<sup>3</sup> Rechtskräftige landwirtschaftliche Schätzungen gehen zur Kenntnis an das Amt für Grundbuch und Geoinformation (AGG) und an das Landwirtschaftsamt. \*
 
 ###### § 13 Weitergeltung bisheriger Schätzungen
 
@@ -152,6 +152,9 @@ GS 27, 575
 | 24.06.2014 | 01.08.2014 | § 11 Abs. 1, c) | geändert | GS 2014/030 |
 | 24.06.2014 | 01.08.2014 | § 11 Abs. 1, d) | aufgehoben | GS 2014/030 |
 | 24.06.2014 | 01.08.2014 | § 12 Abs. 3 | geändert | GS 2014/030 |
+| 02.10.2018 | 01.01.2019 | § 1 Abs. 1, b) | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 9 Abs. 3 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 12 Abs. 3 | geändert | GS 2018/060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -161,6 +164,7 @@ GS 27, 575
 | § 1 Abs. 1, a) | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
 | § 1 Abs. 1, b) | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
 | § 1 Abs. 1, b) | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
+| § 1 Abs. 1, b) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 2 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
 | § 4 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
 | § 5 | 24.06.2014 | 01.08.2014 | Titel geändert | GS 2014/030 |
@@ -172,9 +176,11 @@ GS 27, 575
 | § 7 | 24.06.2014 | 01.08.2014 | aufgehoben | GS 2014/030 |
 | § 9 Abs. 2 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
 | § 9 Abs. 3 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 9 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 11 Abs. 1, c) | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
 | § 11 Abs. 1, d) | 24.06.2014 | 01.08.2014 | aufgehoben | GS 2014/030 |
 | § 12 Abs. 3 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/030 |
+| § 12 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 
 [^1]: BGS 211.1
 [^2]: Schweizerische Schätzungsexperten-Kammer
