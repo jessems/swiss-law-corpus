@@ -3,234 +3,110 @@ jurisdiction: "OW"
 number: "810.12"
 title: "Verordnung über eine Fachstelle für Gesellschaftsfragen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/66497/de"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.12/versions/1607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12914"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.12
-Verordnung
-über eine Fachstelle für Gesellschaftsfragen
-vom 11. März 2010 (Stand 1. Januar 2017)
+
+Verordnung<br>über eine Fachstelle für Gesellschaftsfragen
+
+vom 11.03.2010 (Stand 01.01.2019)
+
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 20051), von Artikel 4 Absatz 1 Buchstabe a,
-Artikel 65 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015 2)
-und von Artikel 9 des Kinder- und Jugendförderungsgesetzes vom 6. Dezember 20123),
-gestützt auf Artikel 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai
-19684), *
+
+in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1], von Artikel 4 Absatz 1 Buchstabe a, Artikel 65 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015[^2] und von Artikel 9 des Kinder- und Jugendförderungsgesetzes vom 6. Dezember 2012[^3],
+
+gestützt auf Artikel 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai 1968[^4], \*
+
 beschliesst:
-1. Allgemeines
-Art. 1
 
-Zweck und Geltungsbereich
+# 1. Allgemeines
 
-1
+###### Art. 1 Zweck und Geltungsbereich
 
-Der Kanton führt zur Stärkung der Beratung und der Präventionsarbeit
-eine Fachstelle für Gesellschaftsfragen.
-2
+<sup>1</sup> Der Kanton führt zur Stärkung der Beratung und der Präventionsarbeit eine Fachstelle für Gesellschaftsfragen.
 
-Die Fachstelle für Gesellschaftsfragen ermöglicht eine vernetzte und koordinierte Bearbeitung gesellschaftspolitisch relevanter Themen, die sich
-an übergeordneten und bereichsübergreifenden Zielsetzungen orientiert.
-Art. 2
-1
+<sup>2</sup> Die Fachstelle für Gesellschaftsfragen ermöglicht eine vernetzte und koordinierte Bearbeitung gesellschaftspolitisch relevanter Themen, die sich an übergeordneten und bereichsübergreifenden Zielsetzungen orientiert.
 
-Aufgaben
-a. Themenbereiche
+###### Art. 2 Aufgaben a. Themenbereiche
 
-In der Fachstelle für Gesellschaftsfragen sind insbesondere folgende
-Themenbereiche zusammengefasst:
-a.
-Familienförderung;
-b. * Kinder- und Jugendförderung;
-1)
-2)
-3)
-4)
+<sup>1</sup> In der Fachstelle für Gesellschaftsfragen sind insbesondere folgende Themenbereiche zusammengefasst:
 
-SR 142.20
-GDB 810.1
-GDB 874.1
-GDB 101.0
+- a. Familienförderung;
+- b. \* Kinder- und Jugendförderung;
+- c. Gesundheitsförderung;
+- d. \* Integration.
+- e. \* …
 
-OGS 2010, 17
+###### Art. 3 b. Aufgabenerfüllung
 
-810.12
-c.
-Gesundheitsförderung;
-d. * Integration.
-e. * …
-Art. 3
+<sup>1</sup> Die Fachstelle für Gesellschaftsfragen berät die Bevölkerung sowie kantonale und kommunale Behörden in gesellschaftspolitischen Fragen. Weiter initiiert sie gemeinsam mit Partnern Präventionsprojekte und ist für deren Umsetzung besorgt.
 
-b. Aufgabenerfüllung
+<sup>2</sup> Sie ist die kantonale Ansprechstelle für Integrationsfragen (Art. 57 Abs. 3 AuG).
 
-1
+# 2. Organisation
 
-Die Fachstelle für Gesellschaftsfragen berät die Bevölkerung sowie
-kantonale und kommunale Behörden in gesellschaftspolitischen Fragen.
-Weiter initiiert sie gemeinsam mit Partnern Präventionsprojekte und ist für
-deren Umsetzung besorgt.
-2
+###### Art. 4 Unterstellung
 
-Sie ist die kantonale Ansprechstelle für Integrationsfragen (Art. 57 Abs. 3
-AuG).
-2. Organisation
-Art. 4
+<sup>1</sup> Die Fachstelle für Gesellschaftsfragen ist dem Sicherheits- und Sozialdepartement[^5] unterstellt.
 
-Unterstellung
+<sup>2</sup> Beratungsstellen wie die Jugend- und Familienberatung und die Suchtberatung sind in der Fachstelle für Gesellschaftsfragen eingegliedert.
 
-1
+###### Art. 5 \* …
 
-Die Fachstelle für Gesellschaftsfragen ist dem Sicherheits- und Justizdepartement unterstellt.
-2
+# 3. Schlussbestimmungen
 
-Beratungsstellen wie die Jugend- und Familienberatung und die Suchtberatung sind in der Fachstelle für Gesellschaftsfragen eingegliedert.
-Art. 5
+###### Art. 6 Aufhebung bisherigen Rechts
 
-Kommission für Gesellschaftsfragen
+<sup>1</sup> ...[^6]
 
-1
+###### Art. 7 Inkrafttreten
 
-Der Regierungsrat ernennt eine Kommission für Gesellschaftsfragen mit
-sieben Mitgliedern. Er bestimmt das Präsidium.
-2
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-Die Kommission hat unterstützende und beratende Funktion. Die Leitung der Fachstelle für Gesellschaftsfragen nimmt von Amtes wegen an
-ihren Sitzungen teil.
-3. Schlussbestimmungen
-Art. 6
-1
+**Informationen zum Erlass**
 
-5)
-
-2
-
-Aufhebung bisherigen Rechts
-
-...5)
-
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 2010, 17 konsultiert werden
-
-810.12
-Art. 7
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2010, 17
+
 geändert durch
-- das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in
-Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2),
-- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
-seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
-vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
-und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-und 44)
 
-3
-
-810.12
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.03.2010
-06.12.2012
-06.12.2012
-03.12.2015
-19.05.2016
-19.05.2016
-
-01.01.2011
-01.02.2013
-01.02.2013
-01.02.2016
-01.01.2017
-01.01.2017
-
-Erlass
-Ingress
-Art. 2 Abs. 1, b.
-Ingress
-Art. 2 Abs. 1, d.
-Art. 2 Abs. 1, e.
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
+- das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 52), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (23.18.07), in Kraft seit 1. Januar 2019 (OGS 2018, 52)
 
 OGS 2010, 17
-OGS 2012, 69
-OGS 2012, 69
-OGS 2015, 64
-OGS 2016, 35
-OGS 2016, 35
 
-4
+# Änderungstabelle - Nach Beschluss
 
-810.12
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.03.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 17 |
+| 06.12.2012 | 01.02.2013 | Ingress | geändert | OGS 2012, 69 |
+| 06.12.2012 | 01.02.2013 | Art. 2 Abs. 1, b. | geändert | OGS 2012, 69 |
+| 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
+| 19.05.2016 | 01.01.2017 | Art. 2 Abs. 1, d. | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 2 Abs. 1, e. | aufgehoben | OGS 2016, 35 |
+| 17.12.2018 | 01.01.2019 | Art. 5 | aufgehoben | OGS 2018, 52 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.03.2010 | 01.01.2011 | Erstfassung | OGS 2010, 17 |
+| Ingress | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
+| Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
+| Art. 2 Abs. 1, b. | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
+| Art. 2 Abs. 1, d. | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 2 Abs. 1, e. | 19.05.2016 | 01.01.2017 | aufgehoben | OGS 2016, 35 |
+| Art. 5 | 17.12.2018 | 01.01.2019 | aufgehoben | OGS 2018, 52 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Ingress
-Ingress
-Art. 2 Abs. 1, b.
-Art. 2 Abs. 1, d.
-Art. 2 Abs. 1, e.
-
-11.03.2010
-06.12.2012
-03.12.2015
-06.12.2012
-19.05.2016
-19.05.2016
-
-01.01.2011
-01.02.2013
-01.02.2016
-01.02.2013
-01.01.2017
-01.01.2017
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-OGS 2010, 17
-OGS 2012, 69
-OGS 2015, 64
-OGS 2012, 69
-OGS 2016, 35
-OGS 2016, 35
-
-5
+[^1]: SR 142.20
+[^2]: GDB 810.1
+[^3]: GDB 874.1
+[^4]: GDB 101.0
+[^5]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst
+[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2010, 17 konsultiert werden
