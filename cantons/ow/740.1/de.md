@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2017-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1224/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über den Wasserbau und die Wassernutzung
 
-(Wasserbaugesetz)
+(Wasserbaugesetz, WBG)
 
-vom 31.05.2001 (Stand 01.06.2017)
+vom 31.05.2001 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -260,6 +260,19 @@ beschliesst:
 ###### Art. 23 c. Bemessung
 
 <sup>1</sup> Der Beitrag kann nach der Nähe zum Gewässer, der Anstosslänge, den topographischen Verhältnissen, der Fläche, dem Wert des Grundstücks oder nach einem anderen sachlichen Kriterium bemessen werden. Innerhalb des Perimetergebiets können Zonen unterschiedlicher Gefährdung ausgeschieden werden.
+
+###### Art. 23a \* Beiträge der Versicherungsgesellschaften
+
+<sup>1</sup> Die Versicherungsgesellschaften leisten einen jährlichen Beitrag an den Kanton nach Massgabe der Versicherungssumme. Die Versicherungssumme ergibt sich aus den im Kanton auf Ende des vorhergehenden Jahres abgeschlossenen Versicherungen von Gebäuden und Fahrhabe gegen Feuer- und Elementarschäden.
+
+<sup>2</sup> Die Versicherungsgesellschaften haben:
+
+- a. die Gesamthöhe der Versicherungssumme unentgeltlich und unaufgefordert dem Kanton zu melden;
+- b. ihre Beiträge bis Ende des ersten Quartals dem Kanton zu überweisen.
+
+<sup>3</sup> Der Regierungsrat legt den Beitragssatz und die Mindestleistung fest.
+
+<sup>4</sup> Die Beiträge sind zweckgebunden für die integrale Abwehr von Naturgefahren als Zusatzfinanzierung zu verwenden.
 
 ###### Art. 24 Liegenschaftssteuer
 
@@ -533,7 +546,8 @@ geändert durch:
 - das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61),
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
-- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
+- Nachtrag vom 27. Oktober 2017 (OGS 2017, 51), Botschaft und Vorlage des Regierungsrats vom 20. Juni 2017, Kantonsratssitzungen vom 7. September und 27. Oktober 2017 (22.17.05), in Kraft seit 1. Januar 2019 (OGS 2017, 63)
 
 OGS 2001, 82
 
@@ -557,6 +571,7 @@ OGS 2001, 82
 | 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "ungedeckt" | geändert | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Lungerersee" / "gedeckt" | geändert | OGS 2016, 35 |
 | 01.12.2016 | 01.06.2017 | Art. 25 Abs. 1 | geändert | OGS 2016, 79 |
+| 27.10.2017 | 01.01.2019 | Art. 23a | eingefügt | OGS 2017, 51 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -566,6 +581,7 @@ OGS 2001, 82
 | Art. 19 Abs. 2 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 19 Abs. 3 | 29.06.2007 | 01.01.2008 | aufgehoben | OGS 2007, 38 |
 | Art. 20a | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
+| Art. 23a | 27.10.2017 | 01.01.2019 | eingefügt | OGS 2017, 51 |
 | Art. 25 Abs. 1 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 45 | 01.12.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 83 |
 | Art. 46 Abs. 1, d. | 01.12.2005 | 01.01.2006 | geändert | OGS 2005, 83 |
