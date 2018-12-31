@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/72313/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/185443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.1
 
 Mittelschulgesetz
-vom 12. Juni 1980 (Stand 1. August 2018)
+vom 12. Juni 1980 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. September 19791 Kenntnis genommen und
@@ -33,7 +33,7 @@ Geltungsbereich
 
 Dieses Gesetz gilt für die staatlichen Mittelschulen.
 
-Für nichtstaatliche Mittelschulen regelt es die Anerkennung der Abschlusszeug nisse und die Ausrichtung von Staatsbeiträgen.
+Für nichtstaatliche Mittelschulen regelt es die Anerkennung der Abschlusszeugnisse und die Ausrichtung von Staatsbeiträgen.
 2
 
 Für Mittelschulen im Grenzgebiet zum Kanton St.Gallen regelt es die Übernahme von Schulgeldern.*
@@ -57,9 +57,9 @@ d) …
 
 ABl 1979, 1537.
 Aufgehoben; nGS 25–61 (sGS 111.1).
-Abgekürzt MSG. nGS 16–17; nGS 25–24; nGS 32–89; nGS 37–68; nGS 43–112. Vom Grossen
-Rat erlassen am 22. April 1980; nach unbenützter Referendumsfrist rechtsgültig geworden am
-12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82.
+Abgekürzt MSG. nGS 16–17; nGS 25–24; nGS 32–89; nGS 37–68; nGS 43–112. Vom
+Grossen Rat erlassen am 22. April 1980; nach unbenützter Referendumsfrist rechtsgültig
+geworden am 12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82.
 
 nGS 16-17
 
@@ -92,7 +92,8 @@ Staatliche Mittelschulen
 a) Bestand
 
 Der Staat führt:
-a) die Kantonsschulen am Burggraben St.Gallen, am Brühl St.Gallen, Heerbrugg, Sargans, Wattwil und Wil;
+a) die Kantonsschulen am Burggraben St.Gallen, am Brühl St.Gallen, Heerbrugg,
+Sargans, Wattwil und Wil;
 b) …
 c) …
 d) …
@@ -126,8 +127,8 @@ Wohnsitz im Kanton St.Gallen unentgeltlich.
 
 215.1
 Die Regierung bestimmt durch Verordnung:
-a) die Gebühren für die Einschreibung, den Besuch des freiwilligen Musikunterrichts, die Abschlussprüfung und Dienstleistungen für die Schülerinnen
-und Schüler;
+a) die Gebühren für die Einschreibung, den Besuch des freiwilligen Musikunterrichts, die Abschlussprüfung und Dienstleistungen für die Schülerinnen und
+Schüler;
 b) das Schulgeld, das:
 1. Schülerinnen und Schüler ohne stipendienrechtlichen Wohnsitz im
 Kanton St.Gallen bezahlen;
@@ -135,15 +136,14 @@ Kanton St.Gallen bezahlen;
 Burggraben St.Gallen besuchen.
 2
 
-Schulgelder und Gebühren müssen in einem angemessenen Verhältnis zur
-staatlichen Leistung stehen.
+Schulgelder und Gebühren müssen in einem angemessenen Verhältnis zur staatlichen Leistung stehen.
 3
 
 Art. 6*
 
 c) Beiträge an Verpflegungseinrichtungen
 
-Der Staat kann Beiträge an den Betrieb von Verpflegungseinrichtungen der Mit telschulen gewähren.
+Der Staat kann Beiträge an den Betrieb von Verpflegungseinrichtungen der Mittelschulen gewähren.
 1
 
 II. Schulen
@@ -210,11 +210,10 @@ Art. 10*
 
 c) Wirtschaftsmittelschule
 
-Die Wirtschaftsmittelschule bereitet auf Berufe und höhere Ausbildungen, ins besondere in den Bereichen Wirtschaft und Dienstleistung, vor.
+Die Wirtschaftsmittelschule bereitet auf Berufe und höhere Ausbildungen, insbesondere in den Bereichen Wirtschaft und Dienstleistung, vor.
 1
 
-Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse samt
-Praktikum und Sprachaufenthalten und führt zur Diplomprüfung nach den Vorschriften des Bundes über die Berufsmaturität.
+Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse samt Praktikum und Sprachaufenthalten und führt zur Diplomprüfung nach den Vorschriften des Bundes über die Berufsmaturität.
 2
 
 Art. 10bis*
@@ -224,8 +223,8 @@ cbis) Informatikmittelschule
 Die Informatikmittelschule bereitet auf Berufe und höhere Ausbildungen, insbesondere im Bereich Wirtschaftsinformatik, vor.
 1
 
-Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse einschliesslich Praktikum und führt zur Diplomprüfung nach den Vorschriften des
-Bundes über die Berufsmaturität.
+Sie schliesst an die dritte Sekundarklasse an, umfasst vier Jahreskurse einschliesslich Praktikum und führt zur Diplomprüfung nach den Vorschriften des Bundes
+über die Berufsmaturität.
 2
 
 Art. 11*
@@ -236,9 +235,9 @@ Die Fachmittelschule bereitet auf eine höhere Ausbildung, insbesondere in den
 Bereichen Pädagogik, Soziales, Musik, Gestaltung und Gesundheit, vor.
 1
 
-Sie schliesst an die dritte Sekundarklasse an, umfasst drei bis vier Jahreskurse
-und führt zur Abschluss- und zur Fachmaturitätsprüfung nach den Vorschriften
-über den Fachmittelschulabschluss und die Fachmaturität.
+Sie schliesst an die dritte Sekundarklasse an, umfasst drei bis vier Jahreskurse und
+führt zur Abschluss- und zur Fachmaturitätsprüfung nach den Vorschriften über
+den Fachmittelschulabschluss und die Fachmaturität.
 2
 
 4
@@ -248,8 +247,8 @@ Art. 11bis*
 
 Freiwilliger Instrumental- und Vokalunterricht
 
-Die Mittelschulen bieten für Schülerinnen und Schüler freiwilligen Instrumental- und Vokalunterricht an. Sie ermöglichen den Zugang zum freiwilligen
-Instrumental- und Vokalunterricht auch Schülerinnen und Schülern der kantonalen Berufsfachschulen mit Wohnsitz im Kanton St.Gallen.
+Die Mittelschulen bieten für Schülerinnen und Schüler freiwilligen Instrumentalund Vokalunterricht an. Sie ermöglichen den Zugang zum freiwilligen Instrumental- und Vokalunterricht auch Schülerinnen und Schülern der kantonalen
+Berufsfachschulen mit Wohnsitz im Kanton St.Gallen.
 1
 
 Die Gebühr richtet sich nach Art. 12a des Bundesgesetzes über die Kulturförderung vom 11. Dezember 20094.
@@ -349,7 +348,8 @@ Art. 23*
 
 b) Führungsstruktur
 
-Die Rektorin oder der Rektor legt die Führungsstruktur fest. Diese regelt insbesondere Aufgaben und Zuständigkeiten von Rektorin oder Rektor, Prorektorinnen und Prorektoren, Rektoratskommission und anderen Kommissionen.
+Die Rektorin oder der Rektor legt die Führungsstruktur fest. Diese regelt insbesondere Aufgaben und Zuständigkeiten von Rektorin oder Rektor, Prorektorinnen
+und Prorektoren, Rektoratskommission und anderen Kommissionen.
 1
 
 2
@@ -375,25 +375,25 @@ Art. 25*
 
 Wahl
 
-Der Erziehungsrat wählt die Rektorin oder den Rektor. Die Wahl bedarf der Ge nehmigung der Regierung.
+Der Erziehungsrat wählt die Rektorin oder den Rektor. Die Wahl bedarf der Genehmigung der Regierung.
 1
 
 Die Rektorin oder der Rektor wählt die Prorektorinnen und Prorektoren. Rektoratskommission und Konvent sind vorschlagsberechtigt. Die Wahl bedarf der Genehmigung des Erziehungsrates.
 2
 
+Die Wahl erfolgt auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt am
+1. August des Jahres, in dem die Amtsdauer des Erziehungsrates beginnt.
+3
+
 6
 
 215.1
-Die Wahl erfolgt auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt
-am 1. August des Jahres, in dem die Amtsdauer des Erziehungsrates beginnt.
-3
-
 Art. 26*
 
 Verwaltung
 
-In der Verwaltung der Schule wird die Rektorin oder der Rektor in der Regel
-von einer Verwalterin oder einem Verwalter unterstützt. Dieser oder diesem untersteht das Verwaltungs- und das Hilfspersonal.
+In der Verwaltung der Schule wird die Rektorin oder der Rektor in der Regel von
+einer Verwalterin oder einem Verwalter unterstützt. Dieser oder diesem untersteht das Verwaltungs- und das Hilfspersonal.
 1
 
 Art. 27*
@@ -419,7 +419,9 @@ Art. 28*
 
 Schulzeit
 
-Das Schuljahr umfasst zwei Semester mit zusammen wenigstens 39 Schulwochen. Es beginnt mit dem ersten Semester am 1. August. Das zweite Semester beginnt am 1. Februar.
+Das Schuljahr umfasst zwei Semester mit zusammen wenigstens 39 Schulwochen.
+Es beginnt mit dem ersten Semester am 1. August. Das zweite Semester beginnt
+am 1. Februar.
 1
 
 2
@@ -446,24 +448,26 @@ a) im Allgemeinen
 Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und Lektionenzahl der Fächer.
 1
 
-7
-
-215.1
 Sie werden vom Erziehungsrat erlassen und bedürfen der Genehmigung der Regierung.*
 2
 
+7
+
+215.1
 Art. 31
 
 b) Religionsunterricht
 
-Lehrziele und Lehrinhalte des Religionsunterrichtes werden durch die kirchlichen Behörden bestimmt.
+Lehrziele und Lehrinhalte des Religionsunterrichtes werden durch die Behörden
+der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften
+bestimmt.*
 1
 
 Art. 32
 
 Lehrmittel
 
-Der Erziehungsrat kann auf Vorschlag oder nach Anhören der Rektorenkonfe renz für einzelne Fächer die verbindlichen oder die zugelassenen Lehrmittel be zeichnen.
+Der Erziehungsrat kann auf Vorschlag oder nach Anhören der Rektorenkonferenz für einzelne Fächer die verbindlichen oder die zugelassenen Lehrmittel bezeichnen.
 1
 
 Art. 33
@@ -523,11 +527,13 @@ Art. 36bis*
 
 Beratung und Betreuung
 
-Die Schule sorgt für eine angemessene Beratung und Betreuung der Schülerinnen und Schüler.
+Die Schule sorgt für eine angemessene Beratung und Betreuung der Schülerinnen
+und Schüler.
 1
 
-Vorbehalten bleibt die elterliche Sorge für unmündige Schülerinnen und Schüler.
 2
+
+Vorbehalten bleibt die elterliche Sorge für unmündige Schülerinnen und Schüler.
 
 Art. 37*
 
@@ -605,24 +611,25 @@ Art. 45*
 Mitwirkung
 a) der Schülerin oder des Schülers
 
-Die Schülerin oder der Schüler hat das Recht, allein oder mit anderen Schülerin nen und Schülern Beschwerden, Anfragen und Anregungen zu Schulfragen ein zureichen. Beschwerden sind schriftlich abzufassen.
+Die Schülerin oder der Schüler hat das Recht, allein oder mit anderen Schülerinnen und Schülern Beschwerden, Anfragen und Anregungen zu Schulfragen einzureichen. Beschwerden sind schriftlich abzufassen.
 1
 
 Art. 46*
 
 b) der Schülerorganisation
 
-Die Gesamtheit der Schülerinnen und Schüler einer Schule kann die Schülerorganisation bilden. Diese ist gegründet, wenn in einer schriftlichen Abstimmung
-in den Klassen die Mehrheit der gültig Stimmenden und wenigstens ein Drittel
-aller Schülerinnen und Schüler zugestimmt haben.
+Die Gesamtheit der Schülerinnen und Schüler einer Schule kann die Schülerorganisation bilden. Diese ist gegründet, wenn in einer schriftlichen Abstimmung in
+den Klassen die Mehrheit der gültig Stimmenden und wenigstens ein Drittel aller
+Schülerinnen und Schüler zugestimmt haben.
 1
 
 Die Schülerorganisation ist berechtigt, Anfragen und Anträge zu Schulangelegenheiten einzureichen sowie an der Gestaltung des Schullebens mitzuwirken. Sie
 wird beim Erlass der Schulordnung angehört.
 2
 
-Sie kann in den Schulorganen mitwirken, wenn die Führungsstruktur es vorsieht.
 3
+
+Sie kann in den Schulorganen mitwirken, wenn die Führungsstruktur es vorsieht.
 
 Art. 47*
 
@@ -635,17 +642,18 @@ c) Verhalten in Schule und Öffentlichkeit, das mit der Zugehörigkeit zur Mitte
 1
 
 Als schwerste Disziplinarmassnahme kann verfügt werden:
-1. von der Rektoratskommission die befristete Androhung des Ausschlusses
-von der Schule;
+1. von der Rektoratskommission die befristete Androhung des Ausschlusses von
+der Schule;
 2. vom zuständigen Departement der Ausschluss von der Schule.
 2
+
+3
+
+Die Disziplinarmassnahme einer Geldleistung beträgt höchstens Fr. 100.–.
 
 10
 
 215.1
-3
-
-Die Disziplinarmassnahme einer Geldleistung beträgt höchstens Fr. 100.–.
 
 IV. Lehrperson*
 1. Beginn und Ende des Arbeitsverhältnisses*
@@ -685,8 +693,8 @@ Art. 51*
 
 Arbeitsverhältnis*
 
-Die Rektorin oder der Rektor und die Lehrperson begründen das Arbeitsverhältnis durch schriftlichen öffentlich-rechtlichen Vertrag. Für die Religionslehrpersonen haben die kirchlichen Behörden das Vorschlagsrecht. Die Anstellung
-bedarf der Genehmigung der zuständigen Stelle des Staates.
+Die Rektorin oder der Rektor und die Lehrperson begründen das Arbeitsverhältnis durch schriftlichen öffentlich-rechtlichen Vertrag. Für die Religionslehrpersonen haben die kirchlichen Behörden das Vorschlagsrecht. Die Anstellung bedarf
+der Genehmigung der zuständigen Stelle des Staates.
 1
 
 Das Arbeitsverhältnis der Lehrpersonen mit unbefristetem Arbeitsverhältnis
@@ -701,18 +709,19 @@ Art. 53
 
 …*
 
-11
-
-215.1
 Art. 54*
 
 …
 
+11
+
+215.1
 Art. 55*
 
 Ergänzende Vorschriften
 
-Für das Arbeitsverhältnis der Lehrpersonen sowie der Inhaberinnen und der Inhaber von Schulämtern gilt das Personalgesetz vom 25. Januar 20115, soweit dieses Gesetz nichts anderes bestimmt.
+Für das Arbeitsverhältnis der Lehrpersonen sowie der Inhaberinnen und der Inhaber von Schulämtern gilt das Personalgesetz vom 25. Januar 20115, soweit dieses
+Gesetz nichts anderes bestimmt.
 1
 
 2. Rechte und Pflichten
@@ -722,8 +731,9 @@ Art. 56*
 
 Lehr- und Erziehungspflicht
 
-Die Lehrperson ist verpflichtet, den Unterricht nach den Vorschriften der Ge setzgebung, des Lehrplans und den Weisungen der Schulbehörden zu führen sowie durch erzieherische Tätigkeit die Erfüllung des Bildungsauftrags zu fördern.
-Sie hat die Schülerin und den Schüler als Persönlichkeit zu achten und verlet zende Äusserungen zu unterlassen.
+Die Lehrperson ist verpflichtet, den Unterricht nach den Vorschriften der Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörden zu führen sowie durch erzieherische Tätigkeit die Erfüllung des Bildungsauftrags zu fördern.
+Sie hat die Schülerin und den Schüler als Persönlichkeit zu achten und verletzende
+Äusserungen zu unterlassen.
 1
 
 2
@@ -754,22 +764,13 @@ Die Lehrperson ist verpflichtet, zusätzliche Aufgaben, die Bildungsauftrag oder
 Schulbetrieb erfordern, nach Weisung der Schulleitung zu übernehmen.
 1
 
-Sie ist verpflichtet, an Schulveranstaltungen ohne zusätzliche Entschädigung
-mitzuwirken und Aufgaben zu übernehmen, für die keine Zulagen ausgerichtet
-werden.
+Sie ist verpflichtet, an Schulveranstaltungen ohne zusätzliche Entschädigung mitzuwirken und Aufgaben zu übernehmen, für die keine Zulagen ausgerichtet werden.
 2
 
 3
 
 Wichtige Gründe entbinden von der Verpflichtung.
 
-5
-
-12
-
-sGS 143.1.
-
-215.1
 Art. 59*
 
 Fortbildung
@@ -782,6 +783,13 @@ verpflichtet.
 
 Der Staat gewährt Beiträge.
 
+5
+
+12
+
+sGS 143.1.
+
+215.1
 Art. 60*
 
 Mitwirkung
@@ -828,10 +836,6 @@ zusammen, bei Bedarf auch innerhalb einzelner Schulen.
 Die Fachgruppen behandeln besondere Fragen ihres Fachs zuhanden der Rektorenkonferenz oder der Schulleitung. Sie organisieren sich selbst.
 2
 
-13
-
-215.1
-
 V. Eltern unmündiger Schülerinnen und Schüler*
 Art. 64*
 
@@ -849,6 +853,9 @@ Die Schule informiert in geeigneter Weise über wichtige Schulangelegenheiten,
 Schülerinnen und Schüler von Interesse sind.
 2
 
+13
+
+215.1
 Art. 65*
 
 Auskunft über Leistung und Verhalten
@@ -857,7 +864,7 @@ Schulleitung und Lehrpersonen informieren die Eltern unmündiger Schülerinnen u
 oder Verhalten des Kindes zu Bemerkungen Anlass gibt.
 1
 
-Die Eltern unmündiger Schülerinnen und Schüler können Auskunft über Leis tung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.
+Die Eltern unmündiger Schülerinnen und Schüler können Auskunft über Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.
 2
 
 Art. 66*
@@ -884,10 +891,6 @@ oder des Rektors vom zuständigen Departement verwarnt oder gebüsst werden.
 Die Ordnungsbusse beträgt je versäumter Schulhalbtag wenigstens Fr. 200.–, insgesamt höchstens Fr. 1000.–.
 2
 
-14
-
-215.1
-
 VI. Behörden
 
 (6.)
@@ -913,8 +916,11 @@ den Schulbesuch abschliessen.*
 
 Art. 69*
 
+14
+
 …
 
+215.1
 2. Erziehungsrat
 Art. 70*
 1
@@ -954,19 +960,16 @@ Art. 74*
 
 …
 
-(6.3.)
-
-15
-
-215.1
 4. Departement
 Art. 75
+
+(6.3.)
 
 (6.4.)
 
 Stellung und Aufgaben
 
-Das zuständige Departement 6 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.*
+Das zuständige Departement6 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.*
 1
 
 VII. Verwaltungsverfahren und Rechtsschutz
@@ -977,16 +980,25 @@ Art. 76
 Grundsatz
 
 Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des
-Gesetzes über die Verwaltungsrechtspflege 7, soweit dieses Gesetz nichts anderes
+Gesetzes über die Verwaltungsrechtspflege7, soweit dieses Gesetz nichts anderes
 bestimmt.
 1
 
+6
+7
+
+Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+sGS 951.1.
+
+15
+
+215.1
 Art. 77*
 
 Beschwerden
 
 Beschwerden gegen Lehrpersonen sowie Prorektorinnen und Prorektoren sind
-an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rek tor und die Rektoratskommission an den Erziehungsrat zu richten.
+an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rektor und die Rektoratskommission an den Erziehungsrat zu richten.
 1
 
 Art. 78*
@@ -1014,16 +1026,6 @@ c) Verfügungen über Aufnahme, Zeugnisnoten, Beförderung, Übertritt und Absch
 d) …
 1
 
-6
-7
-
-16
-
-Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-sGS 951.1.
-
-215.1
-
 VIII. Nichtstaatliche Mittelschulen
 Art. 81
 
@@ -1039,9 +1041,12 @@ sind;
 c) die kantonale Anerkennung Voraussetzung der eidgenössischen Anerkennung ist.
 1
 
-Über die Anerkennung beschliesst der Erziehungsrat auf Gesuch des Schulträ gers.
+Über die Anerkennung beschliesst der Erziehungsrat auf Gesuch des Schulträgers.
 2
 
+16
+
+215.1
 Art. 82
 
 Staatsbeiträge
@@ -1053,7 +1058,8 @@ im Kanton St.Gallen geführt werden;
 b) Ausbildungsstätten für Berufe der Sonderpädagogik.
 1
 
-Die Regierung schliesst mit dem Träger eine Vereinbarung über die Beitrags leistung ab. Sie kann die Beitragsleistung mit Auflagen, insbesondere über Schulbetrieb, Aufnahmebedingungen und Aufsicht, verbinden, um die Gleichwertigkeit der Ausbildung mit staatlichen Schulen sicherzustellen.*
+Die Regierung schliesst mit dem Träger eine Vereinbarung über die Beitragsleistung ab. Sie kann die Beitragsleistung mit Auflagen, insbesondere über Schulbetrieb, Aufnahmebedingungen und Aufsicht, verbinden, um die Gleichwertigkeit
+der Ausbildung mit staatlichen Schulen sicherzustellen.*
 2
 
 Art. 83
@@ -1072,10 +1078,6 @@ Art. 84*
 
 …
 
-17
-
-215.1
-
 VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen*
 Art. 84bis*
 
@@ -1085,8 +1087,8 @@ Art. 84bis*
 a) Voraussetzungen
 
 Der Staat kann das Schulgeld für den Besuch ausserkantonaler staatlicher Mittelschulen im Grenzgebiet ganz oder teilweise übernehmen, wenn:
-a) die Schülerin oder der Schüler dauernden Aufenthalt in einer Randregion
-des Kantons St.Gallen hat;
+a) die Schülerin oder der Schüler dauernden Aufenthalt in einer Randregion des
+Kantons St.Gallen hat;
 b) der Schulweg zur ausserkantonalen Mittelschule wesentlich einfacher ist als
 derjenige zur nächsten staatlichen Mittelschule;
 c) in der Region ein langjähriges allgemeines Bedürfnis für den Besuch der ausserkantonalen Mittelschule besteht;
@@ -1101,6 +1103,9 @@ b) Vereinbarung
 Die Regierung schliesst mit dem Standortkanton der ausserkantonalen Mittelschule eine Vereinbarung über den Schulbesuch ab.*
 1
 
+17
+
+215.1
 Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die Aufnahmebedingungen nach Art. 84bis Bst. d dieses Gesetzes.
 2
 
@@ -1125,13 +1130,6 @@ Art. 86
 
 8
 
-18
-
-Überholt.
-
-8
-
-215.1
 Art. 87
 
 9
@@ -1140,8 +1138,8 @@ Art. 88*
 
 Übergangsbestimmung
 
-Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten Hauptlehrpersonen und Hilfslehrpersonen mit ständigem Lehrauftrag sowie Inhaberinnen
-und Inhaber von Schulämtern endet spätestens am 15. April 1984.
+Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten Hauptlehrpersonen und Hilfslehrpersonen mit ständigem Lehrauftrag sowie Inhaberinnen und
+Inhaber von Schulämtern endet spätestens am 15. April 1984.
 1
 
 Art. 89
@@ -1151,13 +1149,15 @@ Vollzugsbeginn
 Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule10 in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.*
 1
 
+8
 9
 10
 
+18
+
+Überholt.
 Überholt.
 sGS 215.2.
-
-19
 
 215.1
 
@@ -1203,8 +1203,6 @@ Art. 22
 Art. 23
 Art. 24
 
-20
-
 Änderungstyp
 Grunderlass
 eingefügt
@@ -1372,6 +1370,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+19
+
 215.1
 Bestimmung
 Art. 25
@@ -1380,6 +1380,7 @@ Art. 27
 Art. 28
 Art. 29
 Art. 30, Abs. 2
+Art. 31, Abs. 1
 Art. 34
 Art. 35
 Art. 36
@@ -1415,7 +1416,8 @@ Art. 57bis
 Art. 58
 Art. 59
 Art. 60
-Art. 61
+
+20
 
 Änderungstyp
 geändert
@@ -1428,6 +1430,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1456,7 +1459,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1468,6 +1470,7 @@ nGS-Fundstelle
 47–86
 47–86
 30–89
+2018-062
 47–38
 47–38
 47–38
@@ -1499,6 +1502,7 @@ Erlassdatum
 07.08.2012
 07.08.2012
 06.04.1995
+14.08.2018
 29.11.2011
 29.11.2011
 29.11.2011
@@ -1530,6 +1534,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1575,7 +1580,6 @@ keine Angabe
 47–38
 47–38
 47–38
-47–38
 
 29.11.2011
 25.01.2011
@@ -1586,7 +1590,6 @@ keine Angabe
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
 
 keine Angabe
 keine Angabe
@@ -1597,12 +1600,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-
-21
 
 215.1
 Bestimmung
+Art. 61
 Art. 62
 Art. 63
 Gliederungstitel 5.
@@ -1642,6 +1643,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1669,6 +1671,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+47–38
 47–38
 47–38
 47-38
@@ -1709,6 +1712,7 @@ Erlassdatum
 29.11.2011
 29.11.2011
 29.11.2011
+29.11.2011
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1735,6 +1739,7 @@ Erlassdatum
 06.04.1995
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1775,7 +1780,6 @@ eingefügt
 geändert
 aufgehoben
 geändert
-geändert
 
 nGS-Fundstelle
 16-17
@@ -1785,7 +1789,6 @@ nGS-Fundstelle
 29–31
 29–31
 30–89
-30-89
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1796,13 +1799,9 @@ Erlassdatum
 12.08.1993
 12.08.1993
 06.04.1995
-06.04.1995
-
-22
 
 Vollzugsbeginn
 01.08.1981
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1818,10 +1817,12 @@ Art. 84ter
 Art. 4
 Art. 71
 Art. 30, Abs. 2
-Gliederungstitel 6.1.
+
+21
 
 215.1
 Erlassdatum
+06.04.1995
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1856,8 +1857,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 
 Bestimmung
+Gliederungstitel 6.1.
 Art. 67, Abs. 1
 Art. 68, Abs. 1
 Art. 75, Abs. 1
@@ -1933,9 +1936,7 @@ Art. 51
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
 
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1957,7 +1958,8 @@ Art. 5
 Art. 6
 Art. 7
 Art. 11
-Art. 22
+
+22
 
 Änderungstyp
 geändert
@@ -1966,6 +1968,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1997,13 +2000,13 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+30-89
 30–89
 30–89
 30–89
@@ -2045,12 +2048,10 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47–38
-
-23
 
 215.1
 Erlassdatum
+29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2107,8 +2108,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 22
 Art. 23
 Art. 24
 Art. 25
@@ -2152,9 +2155,7 @@ Art. 53
 29.11.2011
 29.11.2011
 29.11.2011
-29.11.2011
 
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2186,11 +2187,9 @@ Gliederungstitel 5.
 Art. 64
 Art. 65
 Art. 66
-Art. 66bis
-
-24
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -2233,7 +2232,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 47–38
@@ -2244,16 +2242,17 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47-38
-47–38
-47–38
-47–38
 47–38
 47-38
 47–38
 47–38
 47–38
 47–38
+47-38
+47–38
+47–38
+47–38
+47–38
 47–38
 47–38
 47–38
@@ -2275,13 +2274,15 @@ nGS-Fundstelle
 47–38
 47–38
 47-38
-47–38
 47–38
 47–38
 47–38
 
+23
+
 215.1
 Erlassdatum
+29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2301,8 +2302,12 @@ Erlassdatum
 09.08.2016
 09.08.2016
 15.08.2017
+14.08.2018
+
+24
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2322,8 +2327,10 @@ keine Angabe
 01.08.2016
 01.08.2016
 01.08.2018
+01.01.2019
 
 Bestimmung
+Art. 66bis
 Art. 69
 Art. 70
 Art. 73
@@ -2343,8 +2350,10 @@ Art. 2, Abs. 1, bbis)
 Art. 7, Abs. 1, bbis)
 Art. 10bis
 Art. 11bis
+Art. 31, Abs. 1
 
 Änderungstyp
+eingefügt
 aufgehoben
 geändert
 aufgehoben
@@ -2364,8 +2373,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 nGS-Fundstelle
+47–38
 47–38
 47–38
 47–38
@@ -2385,5 +2396,4 @@ nGS-Fundstelle
 2016-069
 2016-069
 2018-043
-
-25
+2018-062
