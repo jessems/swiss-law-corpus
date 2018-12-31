@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "930.1"
 title: "Gesetz über die Gewerbepolizei"
 lang: "fr"
-version: "2010-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/930.1/versions/2221/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/930.1/versions/2476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19011"
 format: "lexwork"
 ---
@@ -13,25 +13,29 @@ format: "lexwork"
 
 Loi<br>sur la police du commerce
 
-du 08.02.2007 (état 01.01.2010)
+du 08.02.2007 (état 01.01.2019)
 
 Le Grand Conseil du canton du Valais
 
+vu les articles 10, 31 et 42 de la Constitution cantonale;
+
 vu la loi fédérale sur le commerce itinérant du 23 mars 2001;
 
-vu la loi fédérale sur le marché intérieur du 6 octobre 1995;
+vu la loi fédérale sur le marché intérieur du 6 octobre 1995 (LMI);
 
-vu la loi fédérale sur les jeux de hasard et les maisons de jeu du 18 décembre 1998;
+vu la loi fédérale sur les jeux de hasard et les maisons de jeu du 18 décembre 1998 (LMJ);
 
-vu la loi fédérale sur la culture et la production cinématographiques du 14 décembre 2001;
+vu la loi fédérale sur la culture et la production cinématographiques du 14 décembre 2001 (LCin);
 
-vu la loi d'application du code civil suisse du 24 mars 1998;
+vu la loi fédérale contre la concurrence déloyale du 19 décembre 1986 (LCD);
+
+vu l’ordonnance fédérale sur l'indication des prix du 11 décembre 1978 (OIP);
+
+vu la loi d'application du code civil suisse du 24 mars 1998 (LACC);
 
 vu la loi d'application de la loi fédérale sur les jeux de hasard et les maisons de jeu du 6 février 2001;
 
-vu les articles 10, 31 et 42 de la Constitution cantonale;
-
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, \*
 
 ordonne:
 
@@ -66,7 +70,7 @@ ordonne:
 
 <sup>4</sup> Le matériel à caractère sexuel ou pornographique ne peut pas être proposé en vitrine ni être visible depuis un lieu de passage.
 
-<sup>5</sup> La vente et la remise de produits à base de tabac sont interdites aux jeunes de moins de 16 ans.
+<sup>5</sup> La vente et la remise de produits du tabac, de produits nicotinés, de cigarettes électroniques et du cannabis légal sont interdites aux jeunes de moins de 18 ans. \*
 
 # 2 Activités commerciales soumises à annonce ou autorisation
 
@@ -81,6 +85,54 @@ ordonne:
 <sup>1</sup> L'exercice d'une activité régie par la loi fédérale sur le commerce itinérant est soumis à autorisation de l'autorité cantonale.
 
 <sup>2</sup> L'organisation de marchés, comptoirs, expositions et manifestations similaires est soumise à autorisation de l'autorité communale.
+
+###### Art. 6a \* Activité de prêteur sur gage
+
+<sup>1</sup> L'exercice de l'activité de prêteur sur gage est soumis à autorisation du Conseil d'Etat, lequel peut déléguer sa compétence à un département.
+
+<sup>2</sup> L'autorisation est accordée à une personne physique, âgée de 18 ans révolus, désignée comme responsable et répondant aux conditions suivantes:
+
+- a) établir, par la production d'un extrait de son casier judiciaire, qu'elle n'a pas fait l'objet, dans les cinq ans précédant le dépôt de la demande, d'une condamnation en raison d'un crime, d'un délit ou d'une contravention susceptible de présenter un danger dans l'exercice de l'activité de prêteur sur gage;
+- b) fournir une déclaration de l'office des poursuites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'est pas sous le coup d'un acte de défaut de biens, et fournir une déclaration de l'office des faillites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n’a pas fait l'objet d'une procédure de faillite;
+- c) si elle n'est pas suisse, produire une autorisation d'établissement ou, à défaut, une autorisation lui permettant d'exercer l'activité concernée;
+- d) produire un extrait du registre du commerce ainsi qu'une déclaration par laquelle la société lui confère le pouvoir de diriger ou de gérer l’activité concernée, si la personne requérante travaille pour une société et qu'elle en est soit gérante, directrice ou administratrice.
+
+<sup>3</sup> L'autorisation est délivrée pour une période de cinq ans. Elle est renouvelée pour la même période sur la base d'un réexamen du dossier. Pour le renouvellement s'appliquent les mêmes principes que pour la délivrance.
+
+###### Art. 6b \* Sûretés
+
+<sup>1</sup> La personne requérante doit, au moyen de sûretés, garantir les dommages et intérêts revendiqués par les clients.
+
+<sup>2</sup> Le montant des sûretés exigées est fixé dans l'autorisation et compris dans une fourchette entre 10'000 et 100'000 francs.
+
+<sup>3</sup> Les sûretés peuvent être fournies sous la forme:
+
+- a) d'un cautionnement ou d'une déclaration de garantie d'une banque ou d'un établissement d'assurance;
+- b) d'une assurance de garantie, pour autant que la fourniture des prestations d'assurance ne dépende pas du versement des primes;
+- c) d'obligations de caisse;
+- d) d'un dépôt en espèces.
+
+<sup>4</sup> Les revenus des obligations de caisse et du dépôt en espèces reviennent au dépositaire.
+
+###### Art. 6c \* Conditions
+
+<sup>1</sup> Les opérations ne sont valables que si les engagements sont consignés en la forme écrite et si le taux de l'intérêt octroyé ne dépasse pas 12 pour cent l'an.
+
+<sup>2</sup> Des frais de dossier, d'expertise, d'assurance, de placement ou de dépôt peuvent s'ajouter au taux d'intérêt maximal. Ces frais doivent être détaillés dans le contrat de prêt, avec la précision des différents montants.
+
+<sup>3</sup> Sous peine de déchéance des crédits octroyés, il est interdit au prêteur d'aliéner d'une quelconque façon l'objet du contrat encore susceptible de revenir contractuellement à l'autre partie ou de le détériorer, le modifier, l'utiliser pour son usage personnel ou en remettre l'usage à un tiers.
+
+###### Art. 6d \* Obligation de contrôle
+
+<sup>1</sup> Quiconque entend exercer sur le territoire cantonal le prêt sur gage est tenu de s'assurer du droit de disposition de ses fournisseurs. Il est particulièrement circonspect en présence de marchandises, de valeurs et d'objets usuellement vendus sous réserve de propriété.
+
+<sup>2</sup> L'achat de tout objet dont il y a lieu de suspecter l'origine délictueuse doit être différé.
+
+###### Art. 6e \* Obligation de renseigner
+
+<sup>1</sup> Quiconque entend exercer sur le territoire cantonal le prêt sur gage doit pouvoir, en tout temps, justifier la provenance de ses marchandises par des pièces comptables et l’identité complète de ses fournisseurs.
+
+<sup>2</sup> Est réservé le droit de contrôler ces pièces.
 
 # 3 Appareils, distributeurs de marchandises, jeux et concours divers
 
@@ -110,7 +162,9 @@ ordonne:
 
 - a) les appareils servant à des activités sportives, tels que billards, footballs de table, jeux de fléchettes, jeux de quilles et bowling;
 - b) les appareils distribuant exclusivement des préservatifs;
-- c) les appareils publics tels que téléphones, distributeurs de timbres-poste, de cartes postales, de journaux, de billets de transports publics et parcomètres.
+- c) \* les appareils publics tels que téléphones, distributeurs de timbres-poste, de cartes postales, de journaux, de billets de transports publics et parcomètres;
+- d) \* les appareils distribuant exclusivement des denrées agricoles produites ou transformées par l'exploitant d'une ou plusieurs exploitations agricoles ou issues d'entités créées par elles et consacrées à la vente de leur propre production, et pour autant que l'exploitant de l'appareil en soit également le propriétaire;
+- e) \* les systèmes de débit de boissons fermentées exploités à l'intérieur de locaux et emplacements au bénéfice d'une autorisation d'exploiter au sens de la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées. Ces systèmes doivent permettre d'assurer le respect des limites d'âge pour la consommation de boissons fermentées s'ils sont en libre-service.
 
 ###### Art. 10 Interdictions
 
@@ -176,6 +230,8 @@ ordonne:
 
 <sup>2</sup> L'organisation de marchés, comptoirs, expositions et manifestations similaires est soumise à un émolument fixé conformément aux dispositions de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
 
+<sup>3</sup> L'octroi et le renouvellement d'une autorisation de prêt sur gage sont soumis à un émolument de 50 à 1'000 francs selon l'importance et la complexité du travail accompli. \*
+
 ###### Art. 19 Appareils, distributeurs de marchandises, jeux et concours divers
 
 <sup>1</sup> La délivrance de l'autorisation pour les appareils servant aux jeux de divertissement, les autres appareils et les distributeurs de marchandises est soumise à un émolument annuel entre 20 et 300 francs.
@@ -196,7 +252,9 @@ ordonne:
 
 ###### Art. 22 Autorités compétentes
 
-<sup>1</sup> L'autorité cantonale compétente est le service dont relève la police du commerce.
+<sup>1</sup> L'autorité cantonale compétente est le service dont relève la police du commerce. Demeure réservée la compétence du Conseil d'Etat en matière de prêt sur gage, compétence qu'il peut déléguer à un département. \*
+
+<sup>1<sup>bis</sup></sup> Le service dont relève la police du commerce pourvoit au contrôle de l'indication des prix. \*
 
 <sup>2</sup> L'autorité communale compétente est le conseil municipal. Celui-ci est également responsable de l'exécution de la disposition relative à la protection de la jeunesse.
 
@@ -206,7 +264,7 @@ ordonne:
 
 ###### Art. 24 Autorisations
 
-<sup>1</sup> Toute demande tendant à l'obtention d'une autorisation, à l'exception de celle concernant un salon de jeux ou une installation similaire, doit être déposée auprès de l'autorité compétente au moins 30 jours avant le début de la manifestation, la mise en service de l'appareil ou l'organisation des jeux et concours divers.
+<sup>1</sup> Toute demande tendant à l'obtention d'une autorisation, à l'exception de celle concernant un salon de jeux ou une installation similaire, doit être déposée auprès de l'autorité compétente au moins 30 jours avant le début de l'activité ou de la manifestation, la mise en service de l'appareil ou l'organisation de jeux et concours divers. \*
 
 <sup>2</sup> Toute demande relative à un salon de jeux ou une installation similaire doit être déposée auprès de l'autorité cantonale au moins 60 jours avant la mise en exploitation, la reprise ou la modification et publiée dans le Bulletin Officiel ainsi que dans la commune concernée.
 
@@ -241,7 +299,7 @@ ordonne:
 
 <sup>1</sup> Les oppositions à l'encontre d'une demande relative à un salon de jeux ou une installation similaire peuvent être déposées auprès de l'autorité compétente, dans les 30 jours dès la publication dans le Bulletin officiel. \*
 
-<sup>2</sup> Les décisions de l'autorité communale et celles de l'autorité cantonale relatives à la mise en exploitation, la reprise ou la modification d'un salon de jeux ou d'une installation similaire sont susceptibles de recours auprès du Conseil d'Etat.
+<sup>2</sup> Les décisions de l'autorité communale et celles de l'autorité cantonale relatives au prêt sur gage et à la mise en exploitation, la reprise ou la modification d'un salon de jeux ou d'une installation similaire sont susceptibles de recours auprès du Conseil d'Etat. \*
 
 <sup>3</sup> Les autres décisions de l'autorité cantonale sont susceptibles de réclamation. Seule la décision sur réclamation est susceptible de recours auprès du Conseil d'Etat.
 
@@ -292,6 +350,12 @@ ordonne:
 
 <sup>2</sup> Le Conseil d'Etat fixe la date de l'entrée en vigueur.
 
+# T1 Disposition transitoire de la modification du 14.06.2018 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les distributeurs de marchandises visés par l'article 9 lettre d sont exemptés d'autorisation et d'émolument dès l'année civile durant laquelle la présente modification entre en vigueur et ce même si cette entrée en vigueur intervient en cours d'année. Si des émoluments ont déjà été encaissés pour l'année considérée, ils seront remboursés.
+
 RCV RO/AGS 2007 f 118, 494 | d 119, 506
 
 # Tableau des modifications par date de décision
@@ -300,10 +364,44 @@ RCV RO/AGS 2007 f 118, 494 | d 119, 506
 |---|---|---|---|---|
 | 08.02.2007 | 01.01.2008 | Acte législatif | première version | RO/AGS 2007 f 118, 494 \| d 119, 506 |
 | 12.11.2009 | 01.01.2010 | Art. 28 al. 1 | modifié | BO/Abl. 1/2010 |
+| 14.06.2018 | 01.01.2019 | Préambule | modifié | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 4 al. 5 | modifié | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 6a | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 6b | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 6c | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 6d | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 6e | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 9 al. 1, c) | modifié | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 9 al. 1, d) | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 9 al. 1, e) | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 18 al. 3 | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 22 al. 1 | modifié | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 22 al. 1<sup>bis</sup> | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 24 al. 1 | modifié | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. 28 al. 2 | modifié | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Titre T1 | introduit | RO/AGS 2018-068, 2018-069 |
+| 14.06.2018 | 01.01.2019 | Art. T1-1 | introduit | RO/AGS 2018-068, 2018-069 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 08.02.2007 | 01.01.2008 | première version | RO/AGS 2007 f 118, 494 \| d 119, 506 |
+| Préambule | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
+| Art. 4 al. 5 | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
+| Art. 6a | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 6b | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 6c | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 6d | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 6e | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 9 al. 1, c) | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
+| Art. 9 al. 1, d) | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 9 al. 1, e) | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 18 al. 3 | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 22 al. 1 | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
+| Art. 22 al. 1<sup>bis</sup> | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. 24 al. 1 | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
 | Art. 28 al. 1 | 12.11.2009 | 01.01.2010 | modifié | BO/Abl. 1/2010 |
+| Art. 28 al. 2 | 14.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-068, 2018-069 |
+| Titre T1 | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
+| Art. T1-1 | 14.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-068, 2018-069 |
