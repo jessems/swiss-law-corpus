@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/125159/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/125171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.10.2018)
+vom 22.02.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,9 +1243,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
-01.01.2001
 01.01.2002
+01.01.2001
+01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1557,8 +1557,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2448,6 +2448,10 @@ Beschluss
 17.01.2018
 25.04.2018
 22.08.2018
+24.10.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 154.21
 Inkrafttreten
@@ -2492,6 +2496,10 @@ Inkrafttreten
 29.01.2018
 01.06.2018
 01.10.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Anhang 02C
@@ -2535,8 +2543,16 @@ Anhang 03
 Anhang 03
 Anhang 05B
 Anhang 07
+Anhang 03
+Anhang 09
+Anhang 02B
+Anhang 04A
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2621,10 +2637,31 @@ BAG-Fundstelle
 18-010
 18-036
 18-059
+18-073
+18-078
+18-079
+18-081
 
 154.21
+Beschluss
+14.11.2018
 
 26
+Inkrafttreten
+01.01.2019
+
+Element
+Anhang 03
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
+18-086
+
+27
+
+154.21
 
 Änderungstabelle - nach Artikel
 Element
@@ -2803,7 +2840,7 @@ geändert
 
 09-57
 
-27
+154.21
 Element
 Art. 24 Abs. 1, Tabelle, "129 bis
 164" / "Taxpunkte"
@@ -2834,7 +2871,7 @@ Art. 25 Abs. 1, Tabelle, "25 bis 40" /
 Art. 25 Abs. 1, Tabelle, "41 bis 56" /
 "Taxpunkte"
 
-154.21
+28
 Beschluss
 27.05.2009
 
@@ -2951,7 +2988,7 @@ geändert
 
 09-57
 
-154.21
+29
 Element
 Art. 25 Abs. 1, Tabelle, "57 bis 92" /
 "Taxpunkte"
@@ -2988,7 +3025,7 @@ Art. T6-1
 Anhang 01
 Anhang 01
 
-28
+154.21
 Beschluss
 27.05.2009
 
@@ -3133,7 +3170,7 @@ Inhalt geändert
 03-40
 03-79
 
-29
+154.21
 Element
 Anhang 01
 Anhang 01
@@ -3171,7 +3208,7 @@ Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
-Anhang 02C
+Anhang 02B
 Anhang 02C
 Anhang 02C
 Anhang 02C
@@ -3181,7 +3218,7 @@ Anhang 02C
 Anhang 02C
 Anhang 02C
 
-154.21
+30
 Beschluss
 02.07.2008
 27.05.2009
@@ -3219,6 +3256,7 @@ Beschluss
 21.10.2015
 21.10.2015
 04.11.2015
+14.11.2018
 20.09.1995
 23.10.1996
 26.11.1997
@@ -3227,7 +3265,6 @@ Beschluss
 25.10.2000
 24.10.2001
 20.10.2004
-09.11.2011
 
 Inkrafttreten
 01.08.2008
@@ -3244,8 +3281,8 @@ Inkrafttreten
 01.08.2000
 01.01.2001
 01.01.2002
-01.01.2001
 01.08.2001
+01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3266,6 +3303,7 @@ Inkrafttreten
 01.03.2016
 01.01.2016
 01.01.2016
+01.01.2019
 01.01.1996
 01.01.1997
 01.02.1998
@@ -3274,7 +3312,6 @@ Inkrafttreten
 01.01.2001
 01.01.2002
 01.01.2005
-01.01.2012
 
 Änderung
 Inhalt geändert
@@ -3360,6 +3397,7 @@ BAG-Fundstelle
 15-81
 15-82
 15-91
+18-079
 95-63
 96-97
 98-2
@@ -3368,14 +3406,14 @@ BAG-Fundstelle
 00-114
 01-75
 04-77
-11-134
 
-154.21
+31
 Element
 Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
+Anhang 02C
 Anhang 02D
 Anhang 02D
 Anhang 02D
@@ -3401,7 +3439,6 @@ Anhang 02F
 Anhang 02F
 Anhang 02F
 Anhang 02F
-Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
@@ -3418,8 +3455,9 @@ Anhang 03
 Anhang 03
 Anhang 03
 
-30
+154.21
 Beschluss
+09.11.2011
 16.10.2013
 16.10.2013
 21.10.2015
@@ -3464,9 +3502,9 @@ Beschluss
 26.11.2008
 27.10.2010
 15.12.2010
-09.11.2011
 
 Inkrafttreten
+01.01.2012
 01.01.2014
 01.01.2014
 01.01.2016
@@ -3511,9 +3549,9 @@ Inkrafttreten
 01.02.2009
 01.01.2011
 01.03.2011
-01.01.2012
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3558,9 +3596,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+11-134
 13-83
 13-83
 15-81
@@ -3605,13 +3643,16 @@ BAG-Fundstelle
 09-2
 10-96
 11-5
-11-134
 
-31
+154.21
 Element
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 04A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3647,19 +3688,18 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
 
-154.21
+32
 Beschluss
+09.11.2011
 04.11.2015
 13.12.2017
 17.01.2018
+24.10.2018
+14.11.2018
 25.10.1995
 20.10.1999
 25.10.2000
@@ -3672,6 +3712,7 @@ Beschluss
 26.10.2011
 09.11.2011
 08.02.2017
+14.11.2018
 29.08.2007
 14.10.2009
 09.11.2011
@@ -3698,15 +3739,14 @@ Beschluss
 20.12.1995
 24.04.1996
 20.11.1996
-28.10.1998
-24.10.2001
-22.01.2003
-26.02.2003
 
 Inkrafttreten
+01.01.2012
 01.01.2016
 01.01.2018
 29.01.2018
+01.01.2019
+01.01.2019
 01.01.1996
 01.01.2000
 01.01.2001
@@ -3719,6 +3759,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.04.2017
+01.01.2019
 01.11.2007
 01.01.2010
 01.01.2012
@@ -3745,10 +3786,6 @@ Inkrafttreten
 01.03.1996
 01.07.1996
 01.01.1997
-01.01.1999
-01.01.2002
-01.04.2003
-01.05.2003
 
 Änderung
 Inhalt geändert
@@ -3798,9 +3835,12 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-134
 15-91
 17-071
 18-010
+18-073
+18-086
 95-102
 99-90
 00-110
@@ -3813,6 +3853,7 @@ BAG-Fundstelle
 11-129
 11-134
 17-006
+18-081
 07-93
 09-119
 11-134
@@ -3839,12 +3880,8 @@ BAG-Fundstelle
 96-10
 96-35
 97-1
-98-77
-01-81
-03-19
-03-31
 
-154.21
+33
 Element
 Anhang 05B
 Anhang 05B
@@ -3856,6 +3893,10 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3873,10 +3914,6 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
@@ -3892,8 +3929,12 @@ Anhang 07
 Anhang 07
 Anhang 07
 
-32
+154.21
 Beschluss
+28.10.1998
+24.10.2001
+22.01.2003
+26.02.2003
 20.10.2004
 17.05.2006
 25.10.2006
@@ -3935,12 +3976,12 @@ Beschluss
 07.05.2008
 09.11.2011
 21.05.2014
-26.10.2016
-08.02.2017
-20.09.2017
-22.08.2018
 
 Inkrafttreten
+01.01.1999
+01.01.2002
+01.04.2003
+01.05.2003
 01.01.2005
 01.01.2007
 01.11.2006
@@ -3982,12 +4023,12 @@ Inkrafttreten
 01.08.2008
 01.01.2012
 01.08.2014
-01.01.2017
-01.04.2017
-01.02.2018
-01.10.2018
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4029,12 +4070,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+98-77
+01-81
+03-19
+03-31
 04-84
 06-66
 06-114
@@ -4076,57 +4117,61 @@ BAG-Fundstelle
 08-57
 11-134
 14-52
-16-069
-17-006
-17-044
-18-059
-
-33
-Element
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 10
-Anhang 10
 
 154.21
+Element
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 10
+
+34
 Beschluss
+26.10.2016
+08.02.2017
+20.09.2017
+22.08.2018
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4166,10 +4211,14 @@ Beschluss
 05.12.2012
 05.12.2012
 08.02.2017
+14.11.2018
 24.10.2012
-15.02.2017
 
 Inkrafttreten
+01.01.2017
+01.04.2017
+01.02.2018
+01.10.2018
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4209,10 +4258,14 @@ Inkrafttreten
 01.04.2013
 01.04.2013
 01.04.2017
+01.01.2019
 01.01.2013
-01.04.2017
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4252,10 +4305,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
 Inhalt geändert
+eingefügt
 
 BAG-Fundstelle
+16-069
+17-006
+17-044
+18-059
 97-75
 98-7
 98-45
@@ -4295,7 +4352,24 @@ BAG-Fundstelle
 13-7
 13-7
 17-006
+18-078
 12-97
+
+35
+Element
+Anhang 10
+
+154.21
+Beschluss
+15.02.2017
+
+Inkrafttreten
+01.04.2017
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
 17-011
 
 1
@@ -4566,7 +4640,7 @@ nach Zeitaufwand
 
 Anhang 2B: Gebührentarif des Amtes für Landwirtschaft und Natur
 (LANAT)
-(Stand 01.03.2016)
+(Stand 01.01.2019)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -4601,7 +4675,8 @@ Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche Ausrichtu
 Beitragswesen:
 a Bearbeitungsgebühr bei unvollständigen, zusätzlich einzuholenden oder
 falschen Angaben
-b Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur Datenbearbeitung
+b Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur
+Datenbearbeitung
 c Rückforderung von zu Unrecht bezogenen Beitragen
 Anerkennung von Betriebsformen pro Betrieb
 
@@ -4887,7 +4962,8 @@ nach Zeitaufwand
 d Verfügen von Massnahmen sowie Widerruf und Entzug von Bewilligungen
 e Befreiung vom Berufsgeheimnis
 f Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den
-Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM) 1
+Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnen1
+markt (Binnenmarktgesetz, BGBM)
 Verfügung einer Milchliefersperre
 Bodenrecht und Planung
 Verfügungen betreffend Pachtzinse
@@ -4958,7 +5034,8 @@ Taxpunkte
 
 Weiterbildungskurse, Seminarien, Erfahrungsgruppen, Interessengruppen,
 Workshops usw.; je nach Aufwand und öffentlichem Interesse am Bildungsangebot pro Lektion/Stunde
-Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht werden, wenn
+Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht
+werden, wenn
 a auswärtige Referentinnen und Referenten beigezogen werden,
 b eine aufwendige Infrastruktur erforderlich ist,
 c sonstige Mehraufwendungen erfolgen.
@@ -5092,8 +5169,9 @@ Mahngebühr für das nicht fristgerechte Einsenden der Abschusskontrolle
 Bewilligung für Prüfungen und andere Veranstaltungen mit Hunden
 11.6
 Jagdbedingte Nachsuchehilfe durch die Wildhut
-Bewilligung für sportliche Veranstaltungen und sonstige gesellschaftliche Ver11.7
-anstaltungen in Wildschutzgebieten
+Bewilligung für sportliche Veranstaltungen und sonstige gesellschaftliche
+11.7
+Veranstaltungen in Wildschutzgebieten
 11.8
 ...
 Einfache Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Auf11.9
@@ -5182,14 +5260,18 @@ nach Zeitaufwand
 12.4
 12.4.1
 12.4.2
+13.
+13.1
 
 1
 
 Fangen und Halten von Tieren
-Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu wissenschaftlichen Zwecken
+Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu
+wissenschaftlichen Zwecken
 Gesuche für Eingriffe in Biodiversitätsförderflächen gemäss Artikel 57 und
 Anhang 4 der Verordnung des Bundesrates vom 23. Oktober 2013 über die
-Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) 1
+1
+Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)
 Gesuche für Investitionsbeiträge im Rahmen der Landschaftsqualitätsbeiträge
 gemäss Artikel 63 DZV
 Kontrollmassnahmen im Bereich Umweltschutz
@@ -5204,6 +5286,8 @@ Mitberichte zu Naturschutzvorhaben zielverwandter Privatorganisationen
 Weitere Verrichtungen
 Aufwendige Zusammenstellungen u. Ä.
 Aufbereiten Gesuchdossiers aus elektronischen Daten
+Bienenzucht
+Behandlung von Gesuchen zur Errichtung von Schutzzonen um Belegstationen
 
 SR 910.13
 
@@ -5221,6 +5305,7 @@ nach Zeitaufwand
 gebührenfrei
 nach Zeitaufwand
 nach Zeitaufwand
+gebührenfrei
 
 1
 
@@ -5855,13 +5940,58 @@ nach Aufwand
 154.21-A3
 
 Anhang 3: Gebührentarif der Gesundheits- und Fürsorgedirektion
-(Stand 29.01.2018)
+(Stand 01.01.2019)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
 1.1
 1.2
+
+2.7
+2.8
+
+Alters- und Behindertenamt
+Berufsausübungsbewilligungen für die Berufe des Pflegewesens
+Betriebsbewilligungen für Heime
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern
+einer Berufsausübungsbewilligung
+Betriebsbewilligungen für Organisationen der Hilfe und Pflege zu Hause (SpitexOrganisationen)
+Kantonsarztamt
+Berufsausübungsbewilligungen
+...
+...
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern
+einer Berufsausübungsbewilligung
+Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
+Betriebsbewilligungen
+Betriebsbewilligungen und Zulassungen im Desinfektions- und Entwesungswesen
+Bewilligungen für Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur
+Behandlung Betäubungsmittelabhängiger
+Ausstellung von Leichenpässen
+Befreiung vom Berufsgeheimnis
+
+2.9
+
+aufsichtsrechtliche Massnahmen betreffend bewilligungsfreie Tätigkeiten
+
+3.
+3.1
+
+Kantonsapothekeramt
+Berufsausübungsbewilligungen
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und Inhabern
+einer Berufsausübungsbewilligung
+Betriebsbewilligungen
+Bewilligungen im Heilmittelbereich
+Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
+…
+Bewilligungen im Betäubungsmittelbereich
+Betäubungsmittel-Rezeptblöcke, pro Stück
+Betäubungsmittel-Rezeptblöcke, pro Versand
+Inspektionen
+Ordentliche Inspektionen
+
 1.3
 1.4
 2.
@@ -5873,11 +6003,7 @@ Taxpunkte
 2.4
 2.5
 2.6
-2.7
-2.8
-2.9
-3.
-3.1
+
 3.2
 3.3
 3.4
@@ -5888,40 +6014,6 @@ Taxpunkte
 3.6.2
 3.7
 3.7.1
-
-Alters- und Behindertenamt
-Berufsausübungsbewilligungen für die Berufe des Pflegewesens
-Betriebsbewilligungen für Heime
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
-Inhabern einer Berufsausübungsbewilligung
-Betriebsbewilligungen für Organisationen der Hilfe und Pflege zu Hause (SpitexOrganisationen)
-Kantonsarztamt
-Berufsausübungsbewilligungen
-...
-...
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
-Inhabern einer Berufsausübungsbewilligung
-Zulassung zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
-Betriebsbewilligungen
-Betriebsbewilligungen und Zulassungen im Desinfektions- und Entwesungswesen
-Bewilligungen für Verschreibung, Abgabe und Verabreichung von Betäubungsmitteln zur Behandlung Betäubungsmittelabhängiger
-Ausstellung von Leichenpässen
-Befreiung vom Berufsgeheimnis
-aufsichtsrechtliche Massnahmen betreffend bewilligungsfreie Tätigkeiten
-Kantonsapothekeramt
-Berufsausübungsbewilligungen
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
-Inhabern einer Berufsausübungsbewilligung
-Betriebsbewilligungen
-Bewilligungen im Heilmittelbereich
-Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
-…
-Bewilligungen im Betäubungsmittelbereich
-Betäubungsmittel-Rezeptblöcke, pro Stück
-Betäubungsmittel-Rezeptblöcke, pro Versand
-Inspektionen
-Ordentliche Inspektionen
-a Öffentliche Apotheken
 
 300 bis 700
 200 bis 2000
@@ -5937,7 +6029,8 @@ a Öffentliche Apotheken
 gebührenfrei
 30
 gebührenfrei
-200 bis 12’000
+200 bis
+12’000
 300 bis 700
 50 bis 200
 300 bis 700
@@ -5947,16 +6040,19 @@ gebührenfrei
 5
 20
 
-300 bis 700
-
 2
 
 154.21-A3
+a Öffentliche Apotheken
+b Spitalapotheken und Blutlager
+c Privatapotheken
+d Drogerien
 
 3.7.2
 3.7.3
 4.
 4.1
+4.2
 5.
 5.1
 5.2
@@ -5985,42 +6081,37 @@ bis
 3
 4
 
-b Spitalapotheken und Blutlager
-c Privatapotheken
-d Drogerien
 Ausserordentliche Inspektionen
-Analyse beanstandeter Untersuchungsmuster gemäss Artikel 65 Absatz 4 der
-Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV) 1, pauschal
+Analyse beanstandeter Untersuchungsmuster gemäss Artikel 65 Absatz 4 der Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
+1
+(Gesundheitsverordnung, GesV) , pauschal
 Spitalamt
 Betriebsbewilligungen für Erbringer von Spital- und Rettungsleistungen
+Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushalten im
+Suchtbereich
 Sozialamt
 Betriebsbewilligungen für Heime
-Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushalten
-im Suchtbereich
-Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
-Entscheide über Gesuche um materielle Hilfe im Sinn von Artikel 3 Absatz 4 des
-Bundesgesetzes vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten
-2
-(Opferhilfegesetz, OHG)
+…
+Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen
+und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
+Verfahren über die Gewährung von längerfristiger Hilfe, Entschädigung sowie
+Genugtuung im Sinne von Artikel 30 Abs. 1 des Bundesgesetz vom 23. März 2007
+über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) 2
 Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
 Zulassung von Besoldungskosten im Lastenausgleich
 Kantonales Laboratorium
 ...
-Kontrollen beim Vollzug des Bundesgesetzes vom 7. Oktober 1983 über den
-Umweltschutz (Umweltschutzgesetz, USG 3) sowie Beanstandungen nach der
-eidgenössischen Chemikaliengesetzgebung und der Verordnung des Bundesrates
-vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher
-Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung,
-GGBV 4)
-Für die Lebensmittelkontrolle werden Gebühren in dem von der eidgenössischen
-Lebensmittelgesetzgebung festgesetzten Rahmen erhoben.
+Kontrollen beim Vollzug des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)3 sowie Beanstandungen nach der eidgenössischen
+Chemikaliengesetzgebung und der Verordnung des Bundesrates vom 15. Juni 2001
+über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene
+und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)4
+Für die Lebensmittelkontrolle werden Gebühren in dem von der eidgenössischen Lebensmittelgesetzgebung festgesetzten Rahmen erhoben.
 ...
 …
 ...
 
 ...
-Kontrollgebühr für die Weinhandelskontrolle der Selbsteinkellererinnen und
-Selbsteinkellerer
+…
 
 BSG 811.111
 SR 312.5
@@ -6028,6 +6119,7 @@ SR 814.01
 SR 741.622
 
 Taxpunkte
+300 bis 700
 nach Zeitaufwand
 300 bis 500
 200 bis 500
@@ -6035,8 +6127,10 @@ nach Zeitaufwand
 200
 
 300 bis 3000
+100 bis 300
+
 200 bis 2000
-250
+
 gebührenfrei
 gebührenfrei
 gebührenfrei
@@ -6047,51 +6141,63 @@ nach Zeitaufwand
 3
 
 154.21-A3
+Taxpunkte
+
+8.
+
+…
+…
+…
+...
+Rechtsamt
+Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener
+kantonaler Aufgaben verfügt haben
+Diverses
+
+8.1
+
+Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
+
+8.2
+
+Bewilligungen, Kontrollmassnahmen und weitere Anordnungen im Bereich des Umweltschutzes
+
+8.3
+
+Mitberichte und Gutachten im Bereich des Umweltschutzes
+
+8.4
+
+Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethikkommission
 
 6.7.1
-
-Ordentliche Kontrolle
-
 6.7.2
 6.7.3
 6.7.4
 7.
-
-Zusatzgebühr für ausserordentliche Kontrollen
-Nachkontrollen bei festgestellten Mängeln
-...
-Rechtsamt
-Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
-Diverses
-Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
-Bewilligungen, Kontrollmassnahmen und weitere Anordnungen im Bereich des
-Umweltschutzes
-Mitberichte und Gutachten im Bereich des Umweltschutzes
-Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethikkommission
-Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen
-Sozialhilfe (Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe
-[Sozialhilfegesetz, SHG 1])
-Gemeinsame Bestimmungen
-Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM) 2
-Für Erneuerung und Änderung von Bewilligungen gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen.
-Widerruf und Entzug von Bewilligungen
-Die Gebühren für Betriebsinspektionen, die durch die besondere Gesetzgebung
-vorgeschrieben sind, sind von der inspizierten Person oder dem Betrieb zu tragen.
-Sie bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand und können für
-die einzelnen Bereiche pauschaliert werden.
-
 7.1
-8.
-8.1
-8.2
-8.3
-8.4
+
 8.5
 9.
 9.1
 9.2
+
+Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen Sozialhilfe (Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe [Sozialhilfegesetz, SHG]1)
+Gemeinsame Bestimmungen
+Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Bestimmungen
+des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
+BGBM)2
+Für Erneuerung und Änderung von Bewilligungen gilt der für die Bewilligungserteilung
+festgesetzte Gebührenrahmen.
+
 9.3
+
+Widerruf und Entzug von Bewilligungen
+
 9.4
+
+Die Gebühren für Betriebsinspektionen, die durch die besondere Gesetzgebung vorgeschrieben sind, sind von der inspizierten Person oder dem Betrieb zu tragen. Sie bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand und können für die einzelnen
+Bereiche pauschaliert werden.
 
 1
 2
@@ -6099,20 +6205,15 @@ die einzelnen Bereiche pauschaliert werden.
 BSG 860.1
 SR 943.02
 
-Taxpunkte
-100 plus 1 Rp. pro
-Liter eingekellerten
-Wein, max. CHF
-800
-100
-nach Zeitaufwand
-
 gebührenfrei
 
-100 bis 10’000
+100 bis
+10’000
 50 bis 1000
-100 bis 10’000
-200 bis 10’000
+100 bis
+10’000
+200 bis
+10’000
 gebührenfrei
 
 gebührenfrei
@@ -6125,7 +6226,7 @@ nach Zeitaufwand
 
 Anhang 4A: Gebührentarif der Justiz-, Gemeinde- und Kirchendirektion
 (mit Ausnahme der Grundbuchämter)
-(Stand 01.04.2017)
+(Stand 01.01.2019)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6323,6 +6424,11 @@ Taxpunkte
 4.4.3
 4.4.4
 4.4.5
+4.5
+4.5.1
+4.5.2
+
+1
 
 Krankenpflegeversicherung
 Zuweisen an einen Krankenversicherer
@@ -6331,11 +6437,19 @@ Ausnehmen von der Versicherungspflicht
 Unterstellen unter die
 Versicherungspflicht
 Personen, die Anspruch auf Prämienverbilligung haben, werden von den Gebühren nach den Ziffern 4.4.1 und 4.4.4 befreit.
+Lastenausgleich zwischen den Familienausgleichskassen
+Mahnung für das Einreichen der Kennzahlen nach Art. 16f KFamZG 1
+Verfügung Lastenanteil (Art. 16d Abs. 2 KFamZG)
+
+BSG 832.71
 
 100
 100
 100
 100
+
+25
+60
 
 1
 
@@ -8852,7 +8966,7 @@ nach Zeitaufwand
 154.21-A9
 
 Anhang 9: Gebührentarif für die Regierungsstatthalterämter
-(Stand 01.04.2017)
+(Stand 01.01.2019)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8916,7 +9030,6 @@ Anordnung eines Steuerinventars (Verordnung vom 18. Oktober 2000 über die
 Errichtung des Inventars3) bei einem Rohvermögen:
 von über CHF 25’000.– bis CHF 200’000.–
 von über CHF 200’000.– bis CHF 500’000.–
-von über CHF 500’000.– bis CHF 1'000’000.–
 
 BSG 215.126.1
 SR 210
@@ -8932,7 +9045,6 @@ gebührenfrei
 
 100
 150
-200
 
 2
 
@@ -8949,6 +9061,7 @@ gebührenfrei
 
 5.2
 
+von über CHF 500’000.– bis CHF 1'000’000.–
 von über CHF 1’000’000.– bis CHF 2’000’000.–
 über CHF 2'000’000.–
 Vorbereitungsarbeiten bei der Anordnung eines Erbschaftsinventars (Prüfung der
@@ -9005,6 +9118,7 @@ Handel und Gewerbe
 BSG 935.11
 
 Taxpunkte
+200
 300
 500
 
@@ -9054,13 +9168,7 @@ Taxpunkte
 
 9.2
 
-10.
-10.1
-10.2
-10.3
-10.4
-10.5
-10.6
+9a.
 
 Automatenbewilligungen je Jahr
 Spritzenautomaten für Drogenkonsumentinnen und Drogenkonsumenten sind
@@ -9095,6 +9203,17 @@ von über CHF 900’000.– bis CHF 1’000’000.–
 für jede weitere Million Franken, wobei Bruchteile von mehr als CHF 500’000 als
 ganze Million gerechnet werden,
 jedoch höchstens
+Exmissionen
+Gebühr für die Verrichtungen des Regierungsstatthalteramtes
+
+10.
+10.1
+10.2
+10.3
+10.4
+10.5
+10.6
+
 Verschiedenes
 ...
 Für die Bewilligung eines Leichentransportes
@@ -9124,6 +9243,8 @@ gebührenfrei
 540
 150
 1500
+nach Zeitaufwand,
+mindestens 300
 
 40
 40
