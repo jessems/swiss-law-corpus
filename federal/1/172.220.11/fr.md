@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20171001-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er octobre 2017)
+du 20 décembre 2000 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel
@@ -390,7 +390,8 @@ f.33 le personnel affecté à la promotion de la paix, au renforcement des droit
 l’homme, à l’aide humanitaire et à la formation de troupes étrangères à
 l’étranger; le contrat de durée déterminée peut être prolongé pour une durée
 maximale de dix ans;
-g.34 le personnel affecté à l’étranger du Département fédéral des affaires étrangères (DFAE); le contrat de durée déterminée peut être prolongé pour une
+g.34 le reste du personnel des départements et de la Chancellerie fédérale affecté
+à l’étranger; le contrat de durée déterminée peut être prolongé pour une
 durée maximale de cinq ans.
 2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
 rendent compte de ces contrats conformément à l’art. 4.
@@ -431,8 +432,8 @@ Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil.
 (RO 2013 1511).
 Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1511).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1511).
+Introduite par le ch. I de l’O du 1er mai 2013 (RO 2013 1511). Nouvelle teneur selon le
+ch. I de l’O du 24 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4007).
 
 172.220.11
 
