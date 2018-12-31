@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/6289/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/6292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2018)
+Vom 27. Juni 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -24,6 +24,7 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Meldung
+1
 Die für die Einwohnerkontrolle zuständige Behörde meldet bis Ende Januar den
 Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig
 werden, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren Personalien.
@@ -33,14 +34,11 @@ Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungswe
 Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
 privaten Schulung vor Beendigung der Schulpflicht sind der Schulpflege mindestens
 14 Tage im Voraus zu melden.
-1
-
 § 2
 Hinausschieben der Schulpflicht
+1
 Spätere Eintritte in den Kindergarten sind in der Regel auf den Beginn eines neuen
 Schuljahrs zu legen.
-
-1
 
 1)
 
@@ -54,6 +52,7 @@ AGS 2013/2-1
 421.313
 § 3
 Schulortswechsel
+1
 Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen zur Führung und Aufbewahrung verpflichtet sind.
 2
 Mit dem Aufnahmeentscheid der Schulpflege am neuen Schulort gehen alle Laufbahnentscheidkompetenzen auf diese über. Vorbehalten bleiben die besonderen
@@ -61,8 +60,6 @@ Regelungen der Sonderschulgesetzgebung.
 3
 Schülerinnen und Schüler dürfen nach disziplinarischen Umteilungen nur dann
 wieder ihrer angestammten Schule zugeteilt werden, wenn die beteiligten Schulpflegen dazu vorgängig eine schriftliche Vereinbarung abgeschlossen haben.
-1
-
 § 4
 Lehrpläne und Lehrmittel *
 1
@@ -99,6 +96,7 @@ der freiwillige Schulsport.
 421.313
 § 7
 Schulanlässe
+1
 Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist von
 der Schulpflege oder Schulleitung zu bewilligen und gegenüber den Schülerinnen,
 Schülern und Eltern rechtzeitig zu kommunizieren.
@@ -106,8 +104,6 @@ Schülern und Eltern rechtzeitig zu kommunizieren.
 Schulanlässe können an Samstagen durchgeführt werden, insbesondere wenn die
 Eltern oder die Öffentlichkeit mit einbezogen werden oder zur Durchführung von
 Projektwochen und Klassenlagern.
-1
-
 § 8
 Schulferien
 1
@@ -128,6 +124,7 @@ Das BKS kann gestützt auf die Verordnung über die Weiterbildung der Lehrperson
 2.2. Schülerinnen und Schüler
 § 10
 Anhörung und Mitsprache
+1
 Schülerinnen und Schüler haben das Recht, in schulischen Sachfragen, vor schulischen Entscheidungen, die sie persönlich betreffen, sowie in persönlichen Anliegen
 und Problemen angehört zu werden. Sie werden auf ihr Recht aufmerksam gemacht
 und eingeladen, ihre Meinung frei zu äussern.
@@ -135,13 +132,12 @@ und eingeladen, ihre Meinung frei zu äussern.
 Sie erhalten die Möglichkeit, gegenüber den zuständigen Personen, Behörden und
 Instanzen stufengerechte und konstruktive Rückmeldungen zum Schulbetrieb abzugeben und an den Evaluationen über die Qualität ihrer Schulen teilzunehmen. Die
 entsprechenden Beiträge sind angemessen zu berücksichtigen.
-1
-
 § 11
 Schulbesuch
 1
 Schülerinnen und Schüler sind zu pünktlichem und regelmässigem Schulbesuch
 verpflichtet.
+
 1)
 
 SAR 411.215
@@ -230,6 +226,7 @@ wenn die Abwesenheit des Kinds infolge Krankheit mindestens zwei Wochen dauert
 oder begründete Zweifel an der Krankheit des Kinds bestehen.
 § 16
 Freier Schulhalbtag
+1
 Die Schulpflege kann bestimmen, dass
 a)
 die pro Schuljahr anfallenden freien Schulhalbtage gemäss § 38 Abs. 1 des
@@ -238,15 +235,13 @@ b)
 bei besonderen Schulanlässen oder an Prüfungstagen keine freien Schulhalbtage bezogen werden dürfen.
 2
 Die Eltern teilen den Bezug mindestens zwei Schultage davor der Schulleitung mit.
-1
-
 § 17
 Schulausschluss
+1
 Die Schulpflege hat dem Departement Bildung, Kultur und Sport im Zeitpunkt
 eines geplanten Schulausschlusses Meldung zu erstatten und demselben die Akten
 über die Schülerin beziehungsweise den Schüler zur Einsichtnahme zur Verfügung
 zu stellen. *
-1
 
 5
 
@@ -295,10 +290,8 @@ Klassenlehrpersonen und Fachlehrpersonen haben sich über Umfang und Verteilung 
 2.4. Eltern
 § 21
 Orientierung und Information
-Die Schulleitung orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule und Abteilung sowie über den Stundenplan, das Verhalten in der Schule sowie auf dem Schulweg und die Versicherungsbestimmungen.
-
 1
-
+Die Schulleitung orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule und Abteilung sowie über den Stundenplan, das Verhalten in der Schule sowie auf dem Schulweg und die Versicherungsbestimmungen.
 6
 
 421.313
@@ -338,6 +331,12 @@ Absenzen der Lehrperson
 1
 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
 
+2.5. Kantonale Leistungstests
+§ 26
+Durchführung und Verwendungszweck
+1
+Es werden kantonale Leistungstests in der Primarschule und der Oberstufe durchgeführt. Das BKS legt die Durchführungszeitpunkte fest. *
+
 1)
 
 SR 210
@@ -345,22 +344,14 @@ SR 210
 7
 
 421.313
-
-2.5. Kantonale Leistungstests
-§ 26
-Durchführung und Verwendungszweck
-1
-Im 5., 8., 10. und 11. Schuljahr können Leistungstests durchgeführt werden. *
 2
+
 Die Ergebnisse von Leistungstests dienen
 a)
 der individuellen Förderung der Schülerinnen und Schüler,
-b)
-der Unterrichtsentwicklung,
-c)
-als Orientierungshilfe im Hinblick auf einen allfälligen Übertrittsentscheid,
-d)
-der Schulentwicklung,
+b) * der Unterrichts- und Schulentwicklung,
+c) * zur Standortbestimmung im Hinblick auf die weitere schulische oder berufliche Laufbahn,
+d) * …
 e)
 als Information über die Wirksamkeit des kantonalen Bildungssystems.
 § 27
@@ -391,21 +382,19 @@ Information des zuständigen Departements
 1
 Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen
 sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener Weise.
+§ 31
+Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
+1
+Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
+2
+Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
 
 8
 
 421.313
-§ 31
-Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
-Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
-2
-Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
-1
-
 § 31a * Rechtsstreitigkeiten
-Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
 1
-
+Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
 § 32
 Erhebung der sozioökonomischen Herkunft
 1
@@ -430,11 +419,8 @@ Ausgangslage und der konkreten Umstände über die Ausstellung des Abschlusszert
 1
 Das Abschlusszertifikat umfasst in der Regel die Ergebnisse der Leistungstests des
 10. und 11. Schuljahrs, die Zeugnisnoten der Fächer Deutsch, Mathematik, Fremdsprachen, Natur und Technik im letzten Schuljahr sowie das Ergebnis einer Projektarbeit im letzten Jahr.
-
-9
-
-421.313
 § 32c * Projektarbeit
+1
 Mit der Projektarbeit wird ausgewiesen, wie gut die Schülerinnen und Schüler über
 eine längere Zeit hinweg ein Thema vertieft und eigenständig erarbeiten können.
 Dokumentiert und beurteilt werden damit insbesondere die Schlüsselqualifikationen
@@ -445,8 +431,10 @@ Verfügung.
 3
 In Bezug auf den Umgang mit der Projektarbeit gelten sinngemäss die Regelungen
 der §§ 26–31a dieser Verordnung zu den kantonalen Leistungstests.
-1
 
+9
+
+421.313
 § 32d * Form
 1
 Das BKS macht verbindliche Vorgaben zur Form des Abschlusszertifikats.
@@ -481,12 +469,7 @@ c)
 auf der Kindergarten- und Primarstufe höchstens zwei Kinder mindestens
 zwei Stunden oder eine Gruppe von drei bis fünf Kindern mindestens drei
 Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
-
-10
-
-421.313
 d)
-
 auf der Oberstufe höchstens zwei Kinder mindestens drei Stunden oder eine
 Gruppe von drei bis fünf Kindern mindestens vier Stunden täglich fünf Mal
 pro Woche strukturierten Unterricht erhalten,
@@ -499,7 +482,12 @@ sich die auf der Oberstufe unterrichtende Person über ausreichende Fähigkeiten
 Ausnahmsweise kann auf die Voraussetzungen von Absatz 1 lit. e und f verzichtet
 werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein
 entsprechender Vertragsabschluss vorzulegen ist.
+
+10
+
+421.313
 3
+
 Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch
 das Departement Bildung, Kultur und Sport beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die
 Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. *
@@ -509,9 +497,7 @@ Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die
 einzelnen Modalitäten der privaten Schulung festgelegt sind. *
 
 4. … *
-§ 35 *
-
-…
+§ 35 * …
 
 5. Ausserschulische Jugendarbeit
 § 36
@@ -537,12 +523,7 @@ Beitragsgesuche
 1
 Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch
 einreichen.
-
-11
-
-421.313
 2
-
 Nach der Beitragszusicherung kann ein neuerliches Beitragsgesuch für dasselbe
 Leitbild frühestens nach acht Jahren, für dasselbe Konzept oder dieselbe Infrastruktur einer Jugendeinrichtung frühestens nach vier Jahren eingereicht werden.
 3
@@ -556,7 +537,12 @@ werden. Ein Anspruch auf Beiträge des Kantons besteht nicht.
 2
 Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn
 nicht innert dieser Frist mit dem Vorhaben begonnen wird.
+
+11
+
+421.313
 3
+
 Die Beiträge betragen für
 a)
 Leitbilder und Konzepte, Infrastruktur von Jugendeinrichtungen, Angebote
@@ -580,9 +566,8 @@ Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
 6. Schlussbestimmung
 § 40
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2013 in Kraft.
-
 1
+Diese Verordnung tritt am 1. August 2013 in Kraft.
 
 Aarau, 27. Juni 2012
 
@@ -646,6 +631,10 @@ Beschluss
 03.05.2017
 03.05.2017
 20.12.2017
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
 
 Inkrafttreten
 01.08.2014
@@ -696,6 +685,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.08.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 §4
@@ -746,6 +739,10 @@ Anhang 3
 Titel 4.
 § 35
 Anhang 5
+§ 26 Abs. 1
+§ 26 Abs. 2, lit. b)
+§ 26 Abs. 2, lit. c)
+§ 26 Abs. 2, lit. d)
 
 Änderung
 Titel geändert
@@ -796,6 +793,10 @@ Inhalt geändert
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -846,6 +847,10 @@ AGS 2017/5-11
 AGS 2017/8-3
 AGS 2017/8-3
 AGS 2018/4-7
+AGS 2018/7-17
+AGS 2018/7-17
+AGS 2018/7-17
+AGS 2018/7-17
 
 13
 
@@ -873,6 +878,10 @@ Element
 § 14a
 § 17 Abs. 1
 § 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 2, lit. b)
+§ 26 Abs. 2, lit. c)
+§ 26 Abs. 2, lit. d)
 § 29
 § 29 Abs. 2
 § 31a
@@ -925,6 +934,10 @@ Beschluss
 26.10.2016
 26.10.2016
 26.03.2014
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
 26.10.2016
 26.10.2016
 02.07.2014
@@ -975,6 +988,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.08.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.08.2015
@@ -1025,6 +1042,10 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 Titel geändert
 aufgehoben
 eingefügt
@@ -1075,6 +1096,10 @@ AGS 2016/7-30
 AGS 2016/7-30
 AGS 2016/7-30
 AGS 2014/3-13
+AGS 2018/7-17
+AGS 2018/7-17
+AGS 2018/7-17
+AGS 2018/7-17
 AGS 2016/7-30
 AGS 2016/7-30
 AGS 2015/3-3
