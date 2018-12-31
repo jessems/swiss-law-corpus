@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "921.1"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/921.1/versions/533/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/921.1/versions/2458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16006"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (UeStG)
 
-vom 13.12.1984 (Stand 28.07.2009)
+vom 13.12.1984 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -101,6 +101,10 @@ als Gesetz:[^3]
 
 <sup>3</sup> Die Einsatzleitung der Polizei kann im Einzelfall von einer Durchsetzung des Verbots absehen, wenn dies zur Verhinderung einer Eskalation geboten erscheint.
 
+###### Art. 12<sup>ter</sup>\* Gesichtsverhüllungsverbot
+
+<sup>1</sup> Wer sich im öffentlichen Raum sowie an Orten, die öffentlich zugänglich sind, durch Verhüllung des Gesichts unkenntlich macht und dadurch die öffentliche Sicherheit oder den religiösen oder gesellschaftlichen Frieden bedroht oder gefährdet, wird mit Busse bestraft.
+
 ###### Art. 13\* Verweigerung der Hilfeleistung
 
 <sup>1</sup> Wer bei einem Unglücksfall oder bei Gemeingefahr der polizeilichen Aufforderung zu einer zumutbaren Hilfeleistung nicht nachkommt, wird mit Busse bestraft.
@@ -153,6 +157,7 @@ nGS 20–17
 | Art. 9<sup>bis</sup> | aufgehoben | 43–79 | 22.01.2008 | *keine Angabe* |
 | Art. 12 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
 | Art. 12<sup>bis</sup> | eingefügt | 44–16 | 18.09.2008 | *keine Angabe* |
+| Art. 12<sup>ter</sup> | eingefügt | 2018-077 | 23.09.2018 | 01.01.2019 |
 | Art. 13 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
 | Art. 14 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
 | Art. 14<sup>bis</sup> | eingefügt | 39–118 | 03.08.2004 | *keine Angabe* |
@@ -175,6 +180,7 @@ nGS 20–17
 | 22.01.2008 | *keine Angabe* | Art. 9<sup>bis</sup> | aufgehoben | 43–79 |
 | 18.09.2008 | *keine Angabe* | Art. 12<sup>bis</sup> | eingefügt | 44–16 |
 | 28.07.2009 | *keine Angabe* | Art. 7<sup>bis</sup> | eingefügt | 44–124 |
+| 23.09.2018 | 01.01.2019 | Art. 12<sup>ter</sup> | eingefügt | 2018-077 |
 
 [^1]: ABl 1983, 45.
 [^2]: SR 311.0.
