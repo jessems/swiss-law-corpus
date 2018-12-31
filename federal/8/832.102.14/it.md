@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordinanza del DFI del 20 novembre 2012 sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-867-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-867-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sugli insiemi di dati per la trasmissione dei dati tra fornitori
 di prestazioni e assicuratori
-del 20 novembre 2012 (Stato 1° gennaio 2018)
+del 20 novembre 2012 (Stato 1° gennaio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 59a capoverso 1 dell’ordinanza del 27 giugno 19951
@@ -69,21 +69,23 @@ dei problemi sanitari correlati
 
 Insieme di dati medici
 
-Denominazione secondo la statistica medica
+Denominazione
 
 Variabile della statistica medica Contenuto
 
 Peso alla nascita
-2.2.V04
 Diagnosi principale
-4.2.V010
-Complemento alla diagnosi principale 4.2.V020
+Complemento alla diagnosi principale
 1a – 49a diagnosi secondaria
+Trattamento principale
+Lateralità del trattamento principale
+
+2.2.V04
+4.2.V010
+4.2.V020
 4.2.V030, 4.2.V040 ecc.
 fino a 4.2.V510
 4.3.V010
-Trattamento principale
-Lateralità del trattamento principale
 4.3.V011
 
 Inizio del trattamento principale
@@ -94,11 +96,6 @@ Inizio del trattamento principale
 
 4.3.V020, 4.3.V030 ecc.
 fino a 4.3.V1000
-4.3.V021, 4.3.V031 ecc.
-fino a 4.3.V1001
-
-1° – 99° trattamento secondario,
-lateralità
 
 2
 3
@@ -116,42 +113,52 @@ Codice CHOP
 3 = unilaterale, lato
 sconosciuto
 9 = sconosciuto
-vuoto = non applicabile
+vuoto = la questione non si
+pone
 Data (con indicazione
 dell’ora)
 Codice CHOP
-0 = da ambo i lati
-1 = unilaterale a destra
-2 = unilaterale a sinistra
-3 = unilaterale, lato
-sconosciuto
 
-Aggiornato dal n. I dell’O del DFI del 25 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6341).
+Aggiornato dal n. I dell’O del DFI del 25 ott. 2017 (RU 2017 6341) e dall’all. dell’O del
+DFI du 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5085).
 RS 431.012.1
 
 Insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni
 e assicuratori. O del DFI
 
-Denominazione secondo la statistica medica
+Denominazione
 
 Variabile della statistica medica Contenuto
 
+1° – 99° trattamento secondario,
+lateralità
+
+4.3.V021, 4.3.V031 ecc.
+fino a 4.3.V1001
+
 1° – 99° trattamento secondario, inizio 4.3.V025, 4.3.V035 ecc.
 fino a 4.3.V1005
-4.4.V01
 Durata della respirazione artificiale
+4.4.V01
 Peso all’ammissione
 4.5.V01
 Chiarimento garante
 2.2.V06
+Giustificazione per un trattamento
+ospedaliero
 
 1.3
 
-832.102.14
+-
 
+0 = da ambo i lati
+1 = unilaterale a destra
+2 = unilaterale a sinistra
+3 = unilaterale, lato
+sconosciuto
 9 = sconosciuto
-vuoto = non applicabile
+vuoto = la questione non si
+pone
 Data (con indicazione
 dell’ora)
 Numero di ore
@@ -159,11 +166,11 @@ In grammi
 0 = no
 1 = sì
 9 = sconosciuto
+1-994
 
 Insieme di dati amministrativi
 
-Denominazione secondo
-la statistica medica
+Denominazione
 
 Variabile della
 statistica medica
@@ -190,16 +197,9 @@ dell’ammissione
 Indicazione della data
 Età esatta
 
-Genere di ricovero
+4
 
-1.2.V03
-
-Congedo amministrativo e
-vacanze
-Centro di costo principale
-
-1.3.V04
-1.4.V01
+832.102.14
 
 1 = domicilio
 2 = domicilio con assistenza Spitex
@@ -210,6 +210,33 @@ sanitario non ospedaliero
 6 = altro stabilimento ospedaliero (ospedale acuto) o casa per partorienti
 8 = altro
 9 = sconosciuto
+
+Secondo l’allegato 1a OPre n. II. Criteri a favore di un’esecuzione stazionaria
+(RS 832.112.31).
+
+3
+
+832.102.14
+
+Assicurazione contro le malattie e gli infortuni
+
+Denominazione
+
+Variabile della
+statistica medica
+
+Descrizione
+
+Genere di ricovero
+
+1.2.V03
+
+Congedo amministrativo e
+vacanze
+Centro di costo principale
+
+1.3.V04
+
 1 = urgenza (necessità di trattamento
 entro 12 ore)
 2 = annunciato, pianificato
@@ -219,6 +246,27 @@ entro 12 ore)
 8 = altro
 9 = sconosciuto
 Ore complete
+
+Data e ora di uscita
+Decisione dell’uscita
+
+1.5.V01
+1.5.V02
+
+Destinazione dopo l’uscita
+
+1.5.V03
+
+1a uscita intermedia
+1a riammissione
+
+4.7.V01
+4.7.V02
+
+4
+
+1.4.V01
+
 M000 = specializzazioni mediche
 (in generale)
 M050 = medicina intensiva
@@ -227,21 +275,6 @@ M200 = chirurgia
 M300 = ginecologia e ostetricia
 M400 = pediatria
 M500 = psichiatria e psicoterapia
-
-3
-
-832.102.14
-
-Denominazione secondo
-la statistica medica
-
-Assicurazione contro le malattie e gli infortuni
-
-Variabile della
-statistica medica
-
-Descrizione
-
 M600 = oftalmologia
 M700 = otorinolaringoiatria
 M800 = dermatologia e venereologia
@@ -249,38 +282,17 @@ M850 = radiologia medica
 M900 = geriatria
 M950 = medicina fisica e riabilitazione
 M960 = centro di pronto soccorso
-M970 = ambulatorio medico d'urgenza
+M970 = ambulatorio medico d’urgenza
 M990 = altri ambiti di attività
-Data e ora di uscita
-Decisione dell’uscita
-
-Destinazione dopo l’uscita
-
-1a uscita intermedia
-1a riammissione
-2a – 4a uscita intermedia
-2a – 4a riammissione
-Altre riammissioni
-
-Istanza ricoverante
-
-Genere di trattamento
-Classe
-
-4
-
-1.5.V01
-1.5.V02
-
-1 = su iniziativa del curante
+1 = su iniziativa del responsabile del
+trattamento
 2 = su iniziativa del paziente (contro il
-parere del curante)
+parere del responsabile del trattamento)
 3 = su iniziativa di terzi
 4 = trasferimento interno
-5 = decesso
+5 = defunto
 8 = altro
 9 = sconosciuto
-1.5.V03
 1 = domicilio
 2 = casa di cura
 3 = casa per anziani, altro stabilimento
@@ -291,10 +303,21 @@ sanitario non ospedaliero
 8 = altro
 9 = sconosciuto
 0 = decesso
-4.7.V01
 Data (senza l’ora)
-4.7.V02
 Data (senza l’ora)
+
+Insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni
+e assicuratori. O del DFI
+
+832.102.14
+
+Denominazione
+
+Variabile della
+statistica medica
+
+2a – 4a uscita intermedia
+
 4.7.V11, 4.7.V21 Data (senza l’ora)
 risp. 4.7.V31
 4.7.V12, 4.7.V22 Data (senza l’ora)
@@ -319,27 +342,22 @@ polizia)
 1.3.V02
 1 = comune
 2 = semiprivata
+3 = privata
+9 = sconosciuto
+2.3.V01
+Indicazione della data (anno e mese)
 
-Insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni
-e assicuratori. O del DFI
+2a – 4a riammissione
+Altre riammissioni
 
-Denominazione secondo
-la statistica medica
+Istanza ricoverante
+
+Genere di trattamento
+Classe
 
 Data di nascita della madre
 
-Variabile della
-statistica medica
-
-2.3.V01
-
-832.102.14
-
 Descrizione
-
-3 = privata
-9 = sconosciuto
-Indicazione della data (anno e mese)
 
 5
 
