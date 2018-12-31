@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/6866/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/6868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. Juli 2018)
+Vom 17. März 2009 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -73,7 +73,7 @@ GS 36.1022
 § 2
 Mitsprache der Sozialpartner
 1
-Der Kanton arbeitet in der Berufsbildung mit den Organisationen der Arbeits welt (Sozialpartner, Berufs- und Wirtschaftsverbände, weitere zuständige Organisationen und andere Anbieter der Berufsbildung) zusammen.
+Der Kanton arbeitet in der Berufsbildung mit den Organisationen der Arbeitswelt (Sozialpartner, Berufs- und Wirtschaftsverbände, weitere zuständige Organisationen und andere Anbieter der Berufsbildung) zusammen.
 2
 Die Bildungs-, Kultur- und Sportdirektion und ihre Dienststellen sowie der Bildungsrat hören die Organisationen der Arbeitswelt vor wichtigen Entscheiden
 im Berufsbildungswesen des Kantons an.
@@ -82,8 +82,8 @@ Lernortübergreifende Qualitätssicherung und -entwicklung
 1
 Das Amt für Berufsbildung und Berufsberatung entwickelt unter Einbezug von
 Vertretungen der Berufsfachschulen und der Organisationen der Arbeitswelt
-ein Konzept für die lernortübergreifende Qualitätssicherung und entwicklung
-für die berufliche Grundbildung und sorgt für dessen Umsetzung.
+ein Konzept für die lernortübergreifende Qualitätssicherung und entwicklung für
+die berufliche Grundbildung und sorgt für dessen Umsetzung.
 
 2 Ausbildung in Betrieben und Überbetrieblichen Kursen
 2.1 Lehrvertrag
@@ -96,7 +96,7 @@ wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
 2
 Mehrere Betriebe können sich zu einem Lehrbetriebsverbund zusammenschliessen.
 3
-Plant ein Betrieb, mehr Ausbildungsverhältnisse anzubieten als in den Verordnungen über die berufliche Grundbildung vorgesehen sind, so ist dafür vorgängig eine Ausnahmebewilligung des Amtes für Berufsbildung und Berufsberatung einzuholen.
+Plant ein Betrieb, mehr Ausbildungsverhältnisse anzubieten als in den Verordnungen über die berufliche Grundbildung vorgesehen sind, so ist dafür vor gängig eine Ausnahmebewilligung des Amtes für Berufsbildung und Berufsberatung einzuholen.
 4
 Die Bildungsbewilligung kann entzogen, sistiert oder mit Auflagen verbunden
 werden.
@@ -121,7 +121,7 @@ GS 36.1022
 § 6
 Beginn der beruflichen Grundbildung
 1
-Ein Ausbildungsverhältnis beginnt in der Regel mit dem Beginn des Schuljahres.
+Ein Ausbildungsverhältnis beginnt in der Regel mit dem Beginn des Schuljah res.
 § 7
 Änderungen der Probe- und Lehrzeit
 1
@@ -141,7 +141,7 @@ Ferien der Lernenden und Urlaub für ausserschulische Jugendarbeit
 Die Lernenden haben ihre Ferien im Betrieb während der Schulferien und
 ausserhalb der Daten der Überbetrieblichen Kurse zu beziehen. Über Ausnahmen entscheiden die Schulleitung bzw. die Verantwortlichen der Überbetrieblichen Kurse in Absprache mit dem Lehrbetrieb.
 2
-Lernende, welche unentgeltlich leitende, betreuende oder beratende Tätigkeiten in ausserschulischer Jugendarbeit von kulturellen, sportlichen oder sozialen Organisationen ausüben oder sich dafür aus- oder weiterbilden lassen, ha ben neben den regulären Ferien Anspruch auf eine zusätzliche Woche Urlaub
+Lernende, welche unentgeltlich leitende, betreuende oder beratende Tätigkeiten in ausserschulischer Jugendarbeit von kulturellen, sportlichen oder sozialen Organisationen ausüben oder sich dafür aus- oder weiterbilden lassen, haben neben den regulären Ferien Anspruch auf eine zusätzliche Woche Urlaub
 jährlich. Der Lehrbetrieb ist frühzeitig zu informieren. Ein Lohnanspruch während des Jugendurlaubs besteht nicht.
 § 10
 Duale berufsvorbereitende Angebote
@@ -216,19 +216,19 @@ GS 36.1022
 2
 
 Der Kanton kann zudem Beiträge leisten:
-a.
-an die Kosten für die Erstellung und den baulichen Unterhalt von Kurs zentren;
-b.
-an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
-c.
-an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen.
+a. * an die Kosten für die Erstellung, den Erwerb und den Umbau von Kurszentren: maximal 20% der anrechenbaren Aufwendungen gemäss Verordnung des WBF vom 23. November 20162) über die Bauinvestitionsund Baunutzungsbeiträge für Hochschulbauten in der jeweils geltenden
+Version;
+b. * an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen
+für die Überbetrieblichen Kurse: maximal 40% der durch schriftliche Abrechnung und Rechnungsbelege nachgewiesenen Kosten;
+c. * an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen: maximal 40% der schriftlich belegten Kosten.
 3
-Anträge betreffend Kostenbeiträge nach Absatz 2 sind ans Amt für Berufsbildung und Berufsberatung zu richten.
+Anträge betreffend Kostenbeiträge nach Abs. 2 sind vorgängig ans Amt für
+Berufsbildung und Berufsberatung zu richten. *
 2.4 Beurteilung und Qualifikationsverfahren
 § 13
 Begleitung und Beurteilung
 1
-Die Lernenden werden im Betrieb durch ihre Berufsbildnerinnen oder Berufs bildner begleitet und regelmässig beurteilt.
+Die Lernenden werden im Betrieb durch ihre Berufsbildnerinnen oder Berufsbildner begleitet und regelmässig beurteilt.
 2
 Die Begleitung und Beurteilung unterstützt die Lern- und Persönlichkeitsentwicklung der Lernenden und hilft ihnen, zusammen mit den Berufsbildnerinnen
 und Berufsbildnern die weiteren Ausbildungsschritte zu planen.
@@ -254,13 +254,8 @@ Die Standortbestimmungen sind für die Lehrvertragsparteien kostenlos.
 Die Festlegung der Form und des Umfangs sowie die Organisation und die
 Durchführung der Standortbestimmung obliegen dem Amt für Berufsbildung
 und Berufsberatung.
-§ 15
-Übertragung von Qualifikationsverfahren
-1
-Das Amt für Berufsbildung und Berufsberatung ist verantwortlich für die Organisation und Durchführung von Qualifikationsverfahren.
-2
-Es kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen
-oder privatrechtlichen Organisationen übertragen.
+
+2) SR 414.201.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -269,6 +264,14 @@ GS 36.1022
 681.11
 
 6
+
+§ 15
+Übertragung von Qualifikationsverfahren
+1
+Das Amt für Berufsbildung und Berufsberatung ist verantwortlich für die Organisation und Durchführung von Qualifikationsverfahren.
+2
+Es kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen
+oder privatrechtlichen Organisationen übertragen.
 § 16 *
 
 …
@@ -276,13 +279,14 @@ GS 36.1022
 2.5 Kurse für Berufsbildnerinnen und Berufsbildner
 § 17
 
-Aus- und Fortbildungskurse für Berufsbildnerinnen und Berufsbildner
+Aus- und Fortbildungskurse für Berufsbildnerinnen und
+Berufsbildner
 1
 Berufsbildnerinnen und Berufsbildner verfügen nebst einer qualifizierten fachlichen Bildung über eine berufspädagogische Qualifikation im Äquivalent von
 100 Lernstunden oder über den Nachweis eines Ausbildungskurses für Berufsbildnerinnen und Berufsbildner im Umfang von 40 Kursstunden.
 2
 Für Berufsbildnerinnen und Berufsbildner, welche in ihrem Betrieb erstmals
-für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Absatz 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden, spätestens aber im ersten Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren.
+für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Absatz 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden, spätestens aber im ersten Jahr als Berufsbildnerin oder Berufsbildner zu absolvie ren.
 3
 Das Amt für Berufsbildung und Berufsberatung kann Dritte mit der Durchführung von Ausbildungskursen für Berufsbildnerinnen und Berufsbildner beauftragen.
 4
@@ -292,13 +296,6 @@ Die nach Abzug der Beiträge der Kursteilnehmenden und der Organisationen
 der Arbeitswelt verbleibenden Kosten für diese Kurse übernimmt der Kanton.
 Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
 
-3 Ausbildung an den Berufsfachschulen
-3.1 Allgemeines
-§ 18
-Auftrag des Kantons
-1
-Die Berufsfachschulen des Kantons sorgen für den vom Bund vorgeschriebenen beruflichen Unterricht während der Lehrzeit.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -307,8 +304,13 @@ GS 36.1022
 
 681.11
 
+3 Ausbildung an den Berufsfachschulen
+3.1 Allgemeines
+§ 18
+Auftrag des Kantons
+1
+Die Berufsfachschulen des Kantons sorgen für den vom Bund vorgeschriebenen beruflichen Unterricht während der Lehrzeit.
 1 bis
-
 Sie führen die Wirtschaftsmittelschule nach den Grundsätzen des Modells
 3+1 gemäss den Richtlinien vom 26. November 2009 für die Organisation der
 beruflichen Grundbildung und des Qualifikationsverfahrens an Handelsmittelschulen des Bundesamts für Berufsbildung und Technologie. Dieses besteht
@@ -319,12 +321,13 @@ Bildungsbewilligung zur Vermittlung der praktischen Bildung und zu deren
 Durchführung mittels Praktikumsverträgen mit den Anbietenden von Betriebspraktika der Wirtschaftsmittelschule durch Vertrag privatrechtlichen Organisationen übertragen. *
 3
 Das Amt für Berufsbildung und Berufsberatung ist zuständig für den Vollzug
-der Bundesvorschriften, für die Koordination der Berufsfachschulen und ist An sprechpartner für die Schulräte und Schulleitungen der Berufsfachschulen und
+der Bundesvorschriften, für die Koordination der Berufsfachschulen und ist Ansprechpartner für die Schulräte und Schulleitungen der Berufsfachschulen und
 Höheren Fachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
 § 19
 Schultermine
 1
-Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schul jahres sowie die Schulferien fest, soweit deren Festlegung nicht privatrechtlichen Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde.
+Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schuljahres sowie die Schulferien fest, soweit deren Festlegung nicht privatrechtlichen
+Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde.
 2
 Das Amt für Berufsbildung und Berufsberatung legt insbesondere folgende
 Termine fest:
@@ -342,9 +345,6 @@ Neben den öffentlichen Ruhetagen sind der 2. Januar sowie der 24. Dezember schu
 2
 An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
 Stundenplan unterrichtet.
-3
-Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Berufsfachschulen des Kantons für schulfrei erklären.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -352,7 +352,9 @@ GS 36.1022
 681.11
 
 8
+3
 
+Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Berufsfachschulen des Kantons für schulfrei erklären.
 § 21
 Schuleinstellungen
 1
@@ -376,8 +378,7 @@ Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprach
 festlegen.
 3
 Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
-festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung
-zuständig.
+festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
 § 22 *
 Schulort
 1
@@ -410,8 +411,8 @@ GS 36.1022
 § 25
 Klassengrössen
 1
-Sofern in Reglementen und Lehrplänen nichts anderes vorgesehen ist, wird
-in Klassen unterrichtet.
+Sofern in Reglementen und Lehrplänen nichts anderes vorgesehen ist, wird in
+Klassen unterrichtet.
 2
 Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend1):
 a.
@@ -439,7 +440,7 @@ duale Angebote: 14.
 auf Antrag der Schulleitung.
 4
 Die Schulleitungen können zur Förderung von neuen Unterrichtsformen und
-für Projekte pro Lehrzeit 40 Wochenstunden für Abteilungsunterricht bewilli gen.
+für Projekte pro Lehrzeit 40 Wochenstunden für Abteilungsunterricht bewilligen.
 3.3 Schulprogramm
 § 26
 Inhalt
@@ -492,8 +493,7 @@ l. *
 § 27
 Zielsetzung
 1
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu
-erhalten.
+Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
 § 28
 Inhalt
 1
@@ -568,7 +568,7 @@ die Integration der Genderthematik als Querschnittsaufgabe.
 § 32
 Durchführung
 1
-Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzu legen.
+Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
 2
 Das Amt für Berufsbildung und Berufsberatung erteilt den Auftrag an die mit
 der externen Evaluation beauftragten Organisation.
@@ -604,7 +604,7 @@ Freikurse
 Die Lernenden können kostenlos Freikurse besuchen, wenn ihre Leistungen
 in der Berufsfachschule und im Betrieb genügend sind.
 2
-Freikurse sind so anzusetzen, dass der Besuch ohne wesentliche Beein trächtigung der Bildung in beruflicher Praxis möglich ist.
+Freikurse sind so anzusetzen, dass der Besuch ohne wesentliche Beeinträchtigung der Bildung in beruflicher Praxis möglich ist.
 3
 Ihr Umfang darf während der Arbeitszeit durchschnittlich einen halben Tag
 pro Woche nicht übersteigen.
@@ -636,7 +636,7 @@ GS 36.1022
 
 5
 
-Die mit der fachkundigen individuellen Begleitung beauftragte Lehrperson begleitet die Lernenden an allen Lernorten und ist Koordinations- und Triagestelle.
+Die mit der fachkundigen individuellen Begleitung beauftragte Lehrperson begleitet die Lernenden an allen Lernorten und ist Koordinations- und Triagestel le.
 6
 Der Besuch der Stützkurse und die fachkundige individuelle Begleitung sind
 kostenlos.
@@ -672,8 +672,7 @@ Der Unterricht darf aus Gründen, die ausschliesslich im Interesse des Lehrbetri
 Dispensation
 1
 Lernende können aus triftigen Gründen und, ausser im Rahmen der
-Wirtschaftsmittelschule, im Einverständnis mit dem Lehrbetrieb für einzelne
-Fächer vom Unterrichtsbesuch dispensiert werden. *
+Wirtschaftsmittelschule, im Einverständnis mit dem Lehrbetrieb für einzelne Fächer vom Unterrichtsbesuch dispensiert werden. *
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten oder der volljährigen Lernenden.
 3
@@ -691,8 +690,7 @@ GS 36.1022
 § 39
 Informationspflicht
 1
-Die Lernenden sind verpflichtet, die zuständige Lehrperson frühzeitig über
-besondere Umstände zu informieren, die ihre schulische Leistungsfähigkeit beeinträchtigen können.
+Die Lernenden sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre schulische Leistungsfähigkeit beeinträchtigen können.
 3.9 Erziehungsberechtigte
 § 40
 Unterrichtsbesuche
@@ -702,7 +700,7 @@ der Lehrerin oder dem Lehrer - den Schulunterricht besuchen.
 § 41
 Informationspflicht
 1
-Die Erziehungsberechtigten sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre nicht volljährigen Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+Die Erziehungsberechtigten sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre nicht volljährigen Kin der in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
 3.10 Lehrbetriebe
 § 42
 Informationspflicht
@@ -711,7 +709,7 @@ Die Lehrbetriebe, die Berufsfachschulen und die Verantwortlichen der Überbetrie
 § 43
 Unterrichtsbesuche
 1
-Die Berufsbildnerinnen und Berufsbildner können - in der Regel nach vorheriger Absprache mit der Lehrerin oder dem Lehrer - den Schulunterricht ihrer
+Die Berufsbildnerinnen und Berufsbildner können - in der Regel nach vorheri ger Absprache mit der Lehrerin oder dem Lehrer - den Schulunterricht ihrer
 Lernenden besuchen.
 3.11 Lehrerinnen und Lehrer
 § 44
@@ -724,7 +722,7 @@ Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a.
-Er nimmt zu Handen des Schulrates Stellung zur Organisation der Schul leitung;
+Er nimmt zu Handen des Schulrates Stellung zur Organisation der Schulleitung;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -778,7 +776,8 @@ administrativen Belange und die Unterrichtsqualität ihrer Schulen zuständig;
 b.
 sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 c.
-sie sorgen für eine altersgemässe Mitwirkung der Lernenden an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie sorgen für eine altersgemässe Mitwirkung der Lernenden an wichtigen
+Entscheidungsprozessen ihrer Schulen;
 d.
 sie gewährleisten die Mitwirkung der Erziehungsberechtigten und der
 Lehrbetriebe am Entwicklungsprozess ihrer Schulen;
@@ -861,9 +860,9 @@ GS 36.1022
 
 n.
 
-sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Berufsmaturitätsschu len;
+sie gewährleistet in Zusammenarbeit mit den Sekundarschulen die Einhaltung der Anforderungen für den Übertritt in die Berufsmaturitätsschulen;
 o.
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
+sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Ab rechnung der Schule und führt die Budgetkontrolle;
 p.
 sie leitet das Sekretariat der Schule;
 q.
@@ -884,7 +883,8 @@ Sie berät das Amt für Berufsbildung und Berufsberatung in allen wichtigen Frag
 b.
 sie koordiniert alle schulübergreifenden Geschäfte;
 c.
-sie dient der gegenseitigen Orientierung der Schulleitungen über geplante und laufende Aktivitäten an den einzelnen Berufsfachschulen.
+sie dient der gegenseitigen Orientierung der Schulleitungen über geplante
+und laufende Aktivitäten an den einzelnen Berufsfachschulen.
 3
 Die Konferenz gibt sich eine Geschäftsordnung.
 4
@@ -937,8 +937,7 @@ Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt
 sind.
 2
 Der Schulrat setzt sich in der Regel aus paritätischen Vertretungen der
-Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung des Amtes für Berufsbildung und Berufsberatung und einer Vertretung einer abnehmenden Schule
-zusammen.
+Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung des Amtes für Berufsbildung und Berufsberatung und einer Vertretung einer abnehmenden Schule zusammen.
 3
 Die Berufsorganisationen der Arbeitgeber- und Arbeitnehmerschaft können
 dem Regierungsrat Vorschläge für ihre Vertretung unterbreiten.
@@ -978,7 +977,7 @@ GS 36.1022
 § 56
 Unterrichtsbesuche
 1
-Die Mitglieder des Schulrates können an ihrer Schule - in der Regel nach vor heriger Absprache - Unterrichtsbesuche durchführen.
+Die Mitglieder des Schulrates können an ihrer Schule - in der Regel nach vorheriger Absprache - Unterrichtsbesuche durchführen.
 § 57
 Jährliche Finanzkompetenz
 1
@@ -1037,7 +1036,7 @@ Es ist für die Berufs-, Studien- und Laufbahnberatung von Schülerinnen
 und Schülern sowie von Erwachsenen zuständig, wobei die persönlichen
 Beratungen vertraulich sind;
 b.
-es führt öffentliche Beratungs- und Informationszentren über Ausbildungen und Angebote der beruflichen und persönlichen Fort- und Weiterbildung, der Nachholbildung und - in Zusammenarbeit mit den jeweils zuständigen Organisationen der Arbeitswelt - zum Thema Anrechenbarkeit
+es führt öffentliche Beratungs- und Informationszentren über Ausbildungen und Angebote der beruflichen und persönlichen Fort- und Weiterbildung, der Nachholbildung und - in Zusammenarbeit mit den jeweils zu ständigen Organisationen der Arbeitswelt - zum Thema Anrechenbarkeit
 bereits erbrachter Bildungsleistungen;
 c.
 es hilft bei der Suche nach einer Ausbildungsstelle;
@@ -1103,10 +1102,10 @@ gefährlich eingestuft werden;
 i.
 Antrag an die Schulleitung auf Versetzung einer oder eines Lernenden.
 2
-Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der oder dem Lernenden zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer
-mit der Schulleitung.
+Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der oder dem Lernenden zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der
+Schulleitung.
 3
-Macht das Verhalten einer oder eines Lernenden eine Weiterführung des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung
+Macht das Verhalten einer oder eines Lernenden eine Weiterführung des Un terrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung
 die sofortige Versetzung der oder des fehlbaren Lernenden in eine andere
 Klasse oder die Freistellung zur Arbeit im Lehrbetrieb für die Dauer des Verfahrens beantragen.
 § 63
@@ -1117,7 +1116,7 @@ a.
 zusätzliche Arbeit in der schulfreien Zeit;
 b.
 befristeter Ausschluss von einzelnen Schulfächern oder Schulausschluss
-bis zu 10 Schultagen mit Mitteilung an den Lehrbetrieb und die zuständi ge Ausbildungsberaterin oder den zuständigen Ausbildungsberater sowie
+bis zu 10 Schultagen mit Mitteilung an den Lehrbetrieb und die zuständige Ausbildungsberaterin oder den zuständigen Ausbildungsberater sowie
 bei nicht volljährigen Lernenden an die Erziehungsberechtigten;
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1149,7 +1148,8 @@ f.
 Massnahmen des Schulrats
 1
 Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit
-dem Lehrbetrieb und dem Amt für Berufsbildung und Berufsberatung zusätzlich einen befristeten Schulausschluss von bis zu 8 Wochen oder einen unbefristeten Schulausschluss anordnen.
+dem Lehrbetrieb und dem Amt für Berufsbildung und Berufsberatung zusätzlich
+einen befristeten Schulausschluss von bis zu 8 Wochen oder einen unbefristeten Schulausschluss anordnen.
 § 65
 Verhältnismässigkeit
 1
@@ -1195,7 +1195,8 @@ Anlehren werden längstens bis 2012 weitergeführt.
 § 68
 Berufsvorbereitende Angebote
 1
-Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorischen Schulzeit der direkte Übertritt in die Berufsbildung nicht gelingt, dauern 1 Jahr.
+Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorischen Schulzeit der direkte Übertritt in die Berufsbildung nicht gelingt, dauern
+1 Jahr.
 2
 Der Kanton kann Dritte mit der Führung von berufsvorbereitenden Angeboten
 beauftragen.
@@ -1204,7 +1205,8 @@ Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereit
 § 69
 Lernende mit Behinderungen
 1
-Bei Lernenden mit Behinderungen, die das vorgeschriebene Ausbildungsprogramm nicht vollständig erfüllen können, entscheidet das Amt für Berufsbildung und Berufsberatung, ob sie in eine berufliche Grundbildung eintreten können.
+Bei Lernenden mit Behinderungen, die das vorgeschriebene Ausbildungsprogramm nicht vollständig erfüllen können, entscheidet das Amt für Berufsbildung
+und Berufsberatung, ob sie in eine berufliche Grundbildung eintreten können.
 2
 Der Kanton kann entsprechende Ausbildungsverhältnisse und Stützmassnahmen finanziell unterstützen.
 § 70
@@ -1224,6 +1226,8 @@ b.
 Umschulungskurse und Angebote zur Erleichterung des beruflichen Wiedereinstiegs, der Nachholbildung und zur Erlangung der Berufsmaturität;
 c.
 Aus- und Fortbildung von Berufsbildnerinnen und Berufsbildnern;
+d.
+Massnahmen zur Förderung der Gleichstellung der Geschlechter.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -1231,9 +1235,6 @@ GS 36.1022
 681.11
 
 24
-d.
-
-Massnahmen zur Förderung der Gleichstellung der Geschlechter.
 
 § 72
 Beiträge des Kantons an private Organisationen
@@ -1509,6 +1510,46 @@ eingefügt
 
 GS 2018.026
 
+23.10.2018
+
+01.01.2019
+
+§ 12 Abs. 2, lit. a.
+
+geändert
+
+GS 2018.068
+
+23.10.2018
+
+01.01.2019
+
+§ 12 Abs. 2, lit. b.
+
+geändert
+
+GS 2018.068
+
+23.10.2018
+
+01.01.2019
+
+§ 12 Abs. 2, lit. c.
+
+geändert
+
+GS 2018.068
+
+23.10.2018
+
+01.01.2019
+
+§ 12 Abs. 3
+
+geändert
+
+GS 2018.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -1597,6 +1638,46 @@ GS 2015.067
 aufgehoben
 
 GS 2015.067
+
+§ 12 Abs. 2, lit. a.
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.068
+
+§ 12 Abs. 2, lit. b.
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.068
+
+§ 12 Abs. 2, lit. c.
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.068
+
+§ 12 Abs. 3
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.068
 
 § 16
 
