@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les ressources d’adressage1
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er janvier 2018)
+du 9 décembre 1997 (Etat le 1er janvier 2019)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications2,
@@ -151,7 +151,7 @@ Prescriptions techniques et administratives concernant la gestion des paramètre
 8.
 
 Prescriptions techniques et administratives concernant la répartition des
-numéros E.164 (16e édition)
+numéros E.164 (17e édition)
 
 9.
 
@@ -165,7 +165,7 @@ des services de renseignements sur les annuaires (7e édition)
 «.ch» (7e édition)
 14. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
 «.swiss» (2e édition)
-15. Prescriptions techniques et administratives concernant l’utilisation de ressources d’adressage sans attribution formelle (4e édition)
+15. Prescriptions techniques et administratives concernant l’utilisation de ressources d’adressage sans attribution formelle (5e édition)
 
 9
 
@@ -177,8 +177,8 @@ des services de renseignements sur les annuaires (7e édition)
 
 Mise à jour selon le ch. II de l’O de l’OFCOM du 14 nov. 2014 (RO 2014 4353), le ch. I
 de l’O de l’OFCOM du 14 août 2015 (RO 2015 2769), le ch. II de l’O de l’OFCOM du
-25 nov. 2016 (RO 2016 4631) et le ch. I de l’O de l’OFCOM du 15 sept. 2017, en vigueur
-depuis le 1er nov. 2017 (RO 2017 5223).
+25 nov. 2016 (RO 2016 4631) et le ch. I des O de l’OFCOM du 15 sept. 2017
+(RO 2017 5223) et du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4677).
 Le texte de ces plans et prescriptions n’est pas publié au RO. Il peut être obtenu auprès
 de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou
 téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en

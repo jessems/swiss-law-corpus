@@ -4,15 +4,15 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.101.113
 Ordinanza dell’UFCOM
 sui servizi di telecomunicazione e gli elementi d’indirizzo1
-del 9 dicembre 1997 (Stato 1° gennaio 2018)
+del 9 dicembre 1997 (Stato 1° gennaio 2019)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19972 sulle telecomunicazioni;
@@ -150,7 +150,7 @@ comunicazione (7a edizione)
 8.
 
 Prescrizioni tecniche e amministrative relative alla ripartizione dei numeri
-E.164 (16a edizione)
+E.164 (17a edizione)
 
 9.
 
@@ -167,7 +167,7 @@ edizione)
 14. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
 di nomi di dominio di secondo livello che dipendono dal dominio «.swiss»
 (2a edizione)
-15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (4a edizione)
+15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (5a edizione)
 
 9
 
@@ -179,11 +179,12 @@ di nomi di dominio di secondo livello che dipendono dal dominio «.swiss»
 
 Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014 (RU 2014 4353), dal n. I
 dell’O dell’UFCOM del 14 ago. 2015 (RU 2015 2769), dal n. II dell’O dell’UFCOM del
-25 nov. 2016 (RU 2016 4631) e dal n. I dell’O dell’UFCOM del 15 set. 2017, in vigore
-dal 1° nov. 2017 (RU 2017 5223).
-Il testo dei piani di numerazione e delle prescrizioni tecniche e amministrative non è
-pubblicato nella RU. Può essere ottenuto presso l’UFCOM, rue de l’Avenir 44, casella
-postale, 2501 Bienne o consultato all’indirizzo www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Telecomunicazione.
+25 nov. 2016 (RU 2016 4631), dai n. I delle O dell’UFCOM del 15 set. 2017 (RU 2017
+5223) e del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4677).
+I piani di numerazione e le prescrizioni tecniche e amministrative non sono pubblicati
+nella RU. Sono ottenibili presso l’UFCOM, rue de l’Avenir 44, casella postale,
+2501 Bienne o consultabili all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM >
+Basi legali > Prassi d’esecuzione > Telecomunicazione.
 Approvato dalla ComCom il 29 ott. 2009.
 Approvato dalla ComCom il 28 feb. 2007.
 Approvato dalla ComCom il 9 dic. 1997.
