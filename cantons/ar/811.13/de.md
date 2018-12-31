@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.13"
 title: "Verordnung über die Gesundheitsfachpersonen"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.13/versions/1042/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.13/versions/1231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2554"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gesundheitsfachpersonen
 
-vom 11.12.2007 (Stand 01.01.2016)
+vom 11.12.2007 (Stand 01.01.2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -107,7 +107,7 @@ verordnet:
 
 ###### Art. 10 Notfalldienst[^9]
 
-<sup>1</sup> Die in Art. 3 Abs. 1 lit. b, t und v erwähnten Personen haben für einen Notfalldienst zu sorgen.
+<sup>1</sup> Die in Art. 3 Abs. 1 lit. b und v erwähnten Personen haben für einen Notfalldienst zu sorgen. \*
 
 ###### Art. 11 Vertretung
 
@@ -261,6 +261,7 @@ Lf. Nr. / Abl. 1062
 | 11.05.2015 | 01.01.2016 | Art. 21 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 26.06.2018 | 01.01.2019 | Art. 10 Abs. 1 | geändert | 1361 / 2018, S. 964 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -274,6 +275,7 @@ Lf. Nr. / Abl. 1062
 | Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 9 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 10 Abs. 1 | 26.06.2018 | 01.01.2019 | geändert | 1361 / 2018, S. 964 |
 | Art. 11 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
