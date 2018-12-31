@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2391/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Kantonspolizei
 
 (PolV)
 
-vom 20.12.2017 (Stand 01.01.2018)
+vom 20.12.2017 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -496,8 +496,10 @@ verordnet:[^1]
 <sup>1</sup> In folgenden Fällen wird eine Pauschalgebühr von 250 Franken pro Stunde und Agent erhoben:
 
 - a) Einsatz des Ordnungsdienstes der Kantonspolizei bei einer nicht genehmigten Veranstaltung oder bei einer genehmigten Veranstaltung, bei der die Sicherheitsvorschriften nicht eingehalten wurden;
-- b) präventiver Einsatz der Kantonspolizei bei Veranstaltungen mit wirtschaftlichen-, sportlichen-, kulturellen- oder sonstigen Zielen;
+- b) \* …
 - c) Einsatz der Kantonspolizei, der in erster Linie durch das Verhalten eines Einzelnen oder durch von Veranstaltungsteilnehmern begangene Gewalttätigkeiten notwendig geworden ist.
+
+<sup>2</sup> Im Falle eines präventiven Einsatzes der Kantonspolizei bei Veranstaltungen mit wirtschaftlichen, sportlichen, kulturellen oder anderen Zwecken wird eine Tagespauschale von 200 Franken pro Agent erhoben. \*
 
 # T1 Übergangs- und Schlussbestimmungen
 
@@ -512,11 +514,15 @@ CSW BO/Abl. 52/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 52/2017 |
+| 03.04.2019 | 01.01.2019 | Art. 58 Abs. 1, b) | aufgehoben | RO/AGS 2019-040 |
+| 03.04.2019 | 01.01.2019 | Art. 58 Abs. 2 | eingefügt | RO/AGS 2019-040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+| Art. 58 Abs. 1, b) | 03.04.2019 | 01.01.2019 | aufgehoben | RO/AGS 2019-040 |
+| Art. 58 Abs. 2 | 03.04.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-040 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.

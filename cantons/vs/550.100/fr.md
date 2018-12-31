@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2391/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>de la loi sur la police cantonale
 
 (OPol)
 
-du 20.12.2017 (état 01.01.2018)
+du 20.12.2017 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -496,8 +496,10 @@ ordonne:[^1]
 <sup>1</sup> Un émolument forfaitaire horaire de 250 francs par agent est perçu en cas:
 
 - a) d'engagement du service d'ordre de la police cantonale lors d'une manifestation non autorisée ou d'une manifestation autorisée pour laquelle les prescriptions de sécurité n'ont pas été observées;
-- b) d'engagement à titre préventif de la police cantonale lors d'un événement organisé dans un but économique, sportif, culturel ou autre;
+- b) \* …
 - c) d'intervention de la police cantonale, rendue nécessaire principalement par le comportement d'un particulier, ou par les actes de violence commis par des participants à une manifestation.
+
+<sup>2</sup> Un émolument forfaitaire journalier de 200 francs par agent est prélevé en cas d'engagement à titre préventif de la police cantonale lors d'un événement organisé dans un but économique, sportif, culturel ou autre. \*
 
 # T1 Disposition transitoire
 
@@ -512,11 +514,15 @@ RCV BO/Abl. 52/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
+| 03.04.2019 | 01.01.2019 | Art. 58 al. 1, b) | abrogé | RO/AGS 2019-040 |
+| 03.04.2019 | 01.01.2019 | Art. 58 al. 2 | introduit | RO/AGS 2019-040 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Art. 58 al. 1, b) | 03.04.2019 | 01.01.2019 | abrogé | RO/AGS 2019-040 |
+| Art. 58 al. 2 | 03.04.2019 | 01.01.2019 | introduit | RO/AGS 2019-040 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
