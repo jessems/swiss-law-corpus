@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/68369/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/68373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "pdf"
 ---
 
 651.214
 Schonvorschriften über die Fischerei
-vom 26. November 2012 (Stand 1. Juli 2014)
+vom 26. November 2012 (Stand 1. Januar 2019)
 Das Volkswirtschaftsdepartement des Kantons Obwalden,
 gestützt auf Artikel 2 Buchstabe e der Fischereiverordnung vom 18. Dezember 19971),
 beschliesst:
@@ -83,9 +83,8 @@ c. * in Fliessgewässern
 d. * …
 e. * …
 f. * …
-2.
-Äsche (Thymallus thymallus)
-35
+2. * Äsche (Thymallus thymallus)
+38
 3.
 Rötel (Seesaibling, Salvelinus alpinus)
 22
@@ -139,6 +138,9 @@ geändert durch:
 - Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für
 Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18.
 Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24)
+- Nachtrag vom 9. November 2018 (OGS 2018, 39), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
+UVEK genehmigt am 21. Dezember 2018, in Kraft seit 1. Januar 2019
+(OGS 2019, 1)
 
 3
 
@@ -199,6 +201,14 @@ OGS 2014, 24
 
 01.07.2014
 
+aufgehoben
+
+OGS 2014, 24
+
+09.11.2018
+
+01.01.2019
+
 Erlass
 Art. 1 Abs. 1, 6.
 Art. 2 Abs. 1,
@@ -211,10 +221,11 @@ Art. 2 Abs. 1,
 1., e.
 Art. 2 Abs. 1,
 1., f.
+Art. 2 Abs. 1, 2.
 
-aufgehoben
+geändert
 
-OGS 2014, 24
+OGS 2018, 39
 
 4
 
@@ -243,6 +254,7 @@ Art. 2 Abs. 1,
 1., e.
 Art. 2 Abs. 1,
 1., f.
+Art. 2 Abs. 1, 2.
 
 26.11.2012
 26.05.2014
@@ -291,5 +303,13 @@ OGS 2014, 24
 aufgehoben
 
 OGS 2014, 24
+
+09.11.2018
+
+01.01.2019
+
+geändert
+
+OGS 2018, 39
 
 5
