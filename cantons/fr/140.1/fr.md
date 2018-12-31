@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/5083/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,9 +15,9 @@ Loi sur les communes
 
 (LCo)
 
-du 25.09.1980 (version entrée en vigueur le 01.01.2018)
+du 25.09.1980 (version entrée en vigueur le 01.01.2019)
 
-Le Grand Conseil du canton de Fribourg
+Le Grand Conseil du canton de Fribourg[^1]
 
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
 
@@ -102,7 +102,7 @@ Décrète:
 
 <sup>1</sup> La commune peut modifier ses armoiries dans les limites des législations fédérale et cantonale. Les communes qui fusionnent choisissent les armoiries de la nouvelle commune dans ces mêmes limites.
 
-<sup>2</sup> Les armoiries et leurs modifications sont soumises au Conseil d'Etat pour approbation, sur le préavis du service chargé de la conservation des archives de l'Etat.[^1]
+<sup>2</sup> Les armoiries et leurs modifications sont soumises au Conseil d'Etat pour approbation, sur le préavis du service chargé de la conservation des archives de l'Etat.[^2]
 
 <sup>3</sup> Les armoiries de la commune sont protégées conformément à la législation spéciale.
 
@@ -156,6 +156,7 @@ Décrète:
 - p) elle surveille l'administration de la commune;
 - q) elle désigne l'organe de révision;
 - r) elle prend acte du plan financier et de ses mises à jour.
+- s) elle adopte les statuts d'une unité de gestion, au sens de l'article 11 de la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles, ainsi que les modifications essentielles des statuts; elle décide de la sortie de l'unité de gestion et de la dissolution de celle-là, dans les limites de la législation sur les forêts et la protection contre les catastrophes naturelles.
 
 <sup>2</sup> L'assemblée communale peut déléguer au conseil communal la compétence de procéder aux opérations mentionnées à l'alinéa 1 let. g à j dans les limites qu'elle fixe. La délégation de compétence expire à la fin de la législature.
 
@@ -294,7 +295,7 @@ Décrète:
 
 <sup>2<sup>bis</sup></sup> La demande de l'introduction facultative indique le nombre de conseillers généraux, dans les limites de l'article 27.
 
-<sup>3</sup> Le conseil général est institué pour le renouvellement intégral des autorités communales qui suit le vote. L'introduction du conseil général ne peut toutefois intervenir que si le vote a eu lieu six mois au moins avant le renouvellement intégral des autorités communales.
+<sup>3</sup> Le conseil général est institué pour le renouvellement intégral des autorités communales qui suit le vote. L'introduction du conseil général ne peut toutefois intervenir que si le vote a eu lieu six mois au moins avant le renouvellement intégral des autorités communales.[^3]
 
 ###### Art. 27 Composition
 
@@ -306,7 +307,7 @@ Décrète:
 
 <sup>2</sup> En dérogation à l'alinéa 1, les communes peuvent prévoir le nombre de conseillers généraux qui doit se situer entre 30 et 80 membres.
 
-<sup>3</sup> Tout changement du nombre de conseillers généraux, décidé par le conseil général ou proposé par une initiative, ne peut intervenir que si la décision est entrée en force ou que l'initiative ait été acceptée en votation populaire au moins six mois avant le renouvellement intégral des autorités communales.
+<sup>3</sup> Tout changement du nombre de conseillers généraux, décidé par le conseil général ou proposé par une initiative, ne peut intervenir que si la décision est entrée en force ou que l'initiative ait été acceptée en votation populaire au moins six mois avant le renouvellement intégral des autorités communales.[^4]
 
 <sup>4</sup> Les décisions et les résultats des votes relatifs au nombre de conseillers généraux doivent être communiqués au préfet et au Service des communes.
 
@@ -314,7 +315,7 @@ Décrète:
 
 <sup>1</sup> L'éligibilité au conseil général est régie par les dispositions de la loi sur l'exercice des droits politiques.
 
-<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50% ou plus ainsi que les membres du conseil communal, le secrétaire et le caissier ne peuvent pas faire partie du conseil général. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
+<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50 % ou plus ainsi que les membres du conseil communal, le secrétaire et le caissier ne peuvent pas faire partie du conseil général. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
 
 ###### Art. 29 Election
 
@@ -348,7 +349,7 @@ Décrète:
 
 ###### Art. 32 Organisation – Présidence
 
-<sup>1</sup> Le président et le vice-président sont élus pour une période de douze mois. Ils ne peuvent être réélus dans leur fonction au cours d'une même législature.
+<sup>1</sup> Le président et le vice-président sont élus pour une période de douze mois. Ils ne peuvent être réélus dans leur fonction au cours d'une même législature.[^5]
 
 <sup>2</sup> Le président a les attributions suivantes:
 
@@ -538,7 +539,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> En dérogation à l'alinéa 1, les communes peuvent fixer la taille du conseil communal à cinq, sept ou neuf membres. Les dispositions légales en matière de fusions demeurent réservées.
 
-<sup>3</sup> Tout changement du nombre de conseillers communaux ne peut intervenir que moyennant une décision de l'assemblée communale ou du conseil général entrée en force au moins six mois avant le renouvellement intégral des autorités communales.
+<sup>3</sup> Tout changement du nombre de conseillers communaux ne peut intervenir que moyennant une décision de l'assemblée communale ou du conseil général entrée en force au moins six mois avant le renouvellement intégral des autorités communales.[^6]
 
 <sup>4</sup> En cas de fusion de communes, la convention de fusion peut prévoir le nombre de conseillers communaux de la nouvelle entité communale. En cas de changement du nombre de conseillers communaux, cette décision doit entrer en force au moins six mois avant le renouvellement intégral des autorités communales.
 
@@ -548,7 +549,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> L'éligibilité au conseil communal est régie par les dispositions de la loi sur l'exercice des droits politiques.
 
-<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50% ou plus ainsi que le secrétaire et le caissier ne peuvent pas faire partie du conseil communal. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
+<sup>2</sup> Les membres du personnel communal qui exercent leur activité à 50 % ou plus ainsi que le secrétaire et le caissier ne peuvent pas faire partie du conseil communal. Les communes peuvent déroger au présent alinéa en édictant, par un règlement de portée générale, des règles d'incompatibilités plus strictes.
 
 <sup>3</sup> Ne peuvent être en même temps membres du conseil communal:
 
@@ -910,7 +911,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>2</sup> Ce budget comprend tous les produits et toutes les charges, amortissements des dettes compris, de la commune et de ses établissements. Les produits et les charges sont, sous réserve de l'article 91, spécifiés par l'énumération détaillée de leurs objets. Ils sont inscrits pour leur montant brut, sans compensation.
 
-<sup>3</sup> Le budget de fonctionnement doit être équilibré. Lorsque les charges dépassent les produits de plus de 5%, la commune doit hausser les taux de ses impôts.
+<sup>3</sup> Le budget de fonctionnement doit être équilibré. Lorsque les charges dépassent les produits de plus de 5 %, la commune doit hausser les taux de ses impôts.
 
 <sup>4</sup> Les postes budgétaires dont les montants ne sont pas épuisés ne peuvent pas être utilisés pour un autre objet.
 
@@ -975,7 +976,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> Il les transmet aux citoyens actifs ou aux conseillers généraux, ou les dépose pour consultation au secrétariat communal, au plus tard lors de la convocation à la séance.
 
-<sup>4</sup> Les comptes sont soumis à l'assemblée communale ou au conseil général dans les cinq mois qui suivent la fin de l'exercice.
+<sup>4</sup> Les comptes sont soumis à l'assemblée communale ou au conseil général dans les cinq mois qui suivent la fin de l'exercice.[^7]
 
 <sup>5</sup> L'assemblée communale ou le conseil général approuve les comptes, sur le vu du rapport de l'organe de révision et sur le préavis de la commission financière.
 
@@ -1144,7 +1145,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> L'assemblée bourgeoisiale est convoquée par le conseil communal au moins une fois par année, notamment pour approuver les comptes de l'année précédente.
 
-<sup>2</sup> Les dispositions relatives à l'assemblée communale (art. 9<sup>bis</sup> et art. 11 al. 2 à 24), au budget et aux comptes (art. 87 à 97<sup>bis</sup>), au droit de consultation (art. 103<sup>bis</sup>) et aux voies de droit (Section 9) sont applicables.
+<sup>2</sup> Les dispositions relatives à l'assemblée communale (art. 9<sup>bis</sup> et art. 11 al. 2 à 24), au budget et aux comptes (art. 87 à 97<sup>bis</sup>), au droit de consultation (art. 103<sup>bis</sup>) et aux voies de droit (Section 9) sont applicables.[^8]
 
 <sup>3</sup> Toutefois, sont réservées les dispositions suivantes:
 
@@ -1250,7 +1251,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1<sup>bis</sup></sup> Toutefois, l'unanimité est requise pour la reprise d'une nouvelle tâche par l'association. L'article 110 demeure réservé.
 
-<sup>2</sup> La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes[^2].
+<sup>2</sup> La modification ne peut entrer en vigueur avant son approbation par la Direction en charge des communes[^9].
 
 ###### Art. 114 Association de communes – Organes de l'association
 
@@ -1342,7 +1343,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1<sup>ter</sup></sup> Les frais communs sont les frais qui, par nature, ne peuvent pas être attribués en tout ou en partie à une tâche déterminée. Les frais financiers se composent de l'intérêt et de l'amortissement de la dette.
 
-<sup>2</sup> Les articles 86c, 87, 88 – sous réserve de l'alinéa 3 ci-après – et 95 sont applicables par analogie.
+<sup>2</sup> Les articles 86c, 87, 88 – sous réserve de l'alinéa 3 ci-après – et 95 sont applicables par analogie.[^10]
 
 <sup>3</sup> Le budget et les comptes sont communiqués aux communes membres; la communication du budget doit avoir lieu avant novembre.
 
@@ -1443,7 +1444,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 128 Association de communes – Dissolution a) Cas
 
-<sup>1</sup> L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la Direction en charge des communes[^3] pour approbation.
+<sup>1</sup> L'association est dissoute conformément aux statuts ou par décision unanime des communes membres. La décision de dissolution est soumise à la Direction en charge des communes[^11] pour approbation.
 
 <sup>2</sup> Pour des motifs d'intérêt public majeur, le Conseil d'Etat peut dissoudre une association, après avoir entendu les intéressés et pris l'avis du préfet.
 
@@ -1509,7 +1510,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> La convention de fusion doit être approuvée par chacune des communes concernées.
 
-<sup>4</sup> La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le périmètre désigné si possible lors d'une manifestation commune.
+<sup>4</sup> La convention de fusion est publiée par les conseils communaux des communes concernées dans la Feuille officielle, dans le délai de trente jours dès la signature de la convention. Les conseils communaux réunis présentent ensuite la convention de fusion et son contenu aux personnes habitant dans le périmètre désigné si possible lors d'une manifestation commune.[^12]
 
 <sup>5</sup> Le vote aux urnes doit avoir lieu simultanément dans toutes les communes, dans le délai de nonante jours dès la publication de la convention de fusion. Pour le surplus, la loi sur l'exercice des droits politiques est applicable par analogie.
 
@@ -1557,7 +1558,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>3</sup> Les autorités communales élues de manière anticipée entrent en fonction à la date de l'entrée en vigueur de la fusion et demeurent en fonction jusqu'à la fin de la législature concernée.
 
-###### Art. 136c Régime de transition – Elections générales reportées
+###### Art. 136c Régime de transition – Elections générales reportées[^13]
 
 <sup>1</sup> Lorsqu'une fusion entrant en vigueur le 1<sup>er</sup> janvier de l'année suivant le renouvellement intégral des autorités communales est promulguée au plus tard le 30 novembre de l'année qui précède ce renouvellement, la législature se prolonge pour ces communes, et leurs élus restent en fonction jusqu'à l'entrée en vigueur de la fusion.
 
@@ -1635,7 +1636,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 145 Autorités – Direction et Service
 
-<sup>1</sup> La Direction en charge des communes[^4] exerce toutes les tâches que la loi ne confère pas expressément à une autre autorité.
+<sup>1</sup> La Direction en charge des communes[^14] exerce toutes les tâches que la loi ne confère pas expressément à une autre autorité.
 
 <sup>2</sup> Le Service des communes exerce les attributions qui lui sont conférées par la législation et celles que la Direction lui délègue. Il surveille notamment la gestion financière des communes et des associations de communes en examinant la régularité formelle de leurs budgets et de leurs comptes ainsi que leur équilibre financier.
 
@@ -1779,7 +1780,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 154 Décisions communales – Recours du citoyen actif
 
-<sup>1</sup> Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.
+<sup>1</sup> Toute décision de l'assemblée communale, du conseil général ou de leur bureau peut, dans les trente jours, faire l'objet d'un recours au préfet.[^15]
 
 <sup>2</sup> Ont qualité pour recourir les membres de l'assemblée communale ou du conseil général ainsi que le conseil communal.
 
@@ -1825,7 +1826,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 165 Associations de communes
 
-<sup>1</sup> Les associations de communes déjà existantes disposent d'un délai de deux ans à compter de l'entrée en vigueur de la présente loi[^5] pour fixer le montant pour le referendum obligatoire. Jusqu'à ce que ce montant soit fixé dans les statuts, c'est le double du montant fixé pour le referendum facultatif qui fait foi.
+<sup>1</sup> Les associations de communes déjà existantes disposent d'un délai de deux ans à compter de l'entrée en vigueur de la présente loi[^16] pour fixer le montant pour le referendum obligatoire. Jusqu'à ce que ce montant soit fixé dans les statuts, c'est le double du montant fixé pour le referendum facultatif qui fait foi.
 
 <sup>2</sup> Dans les associations de communes existantes qui n'ont pas fixé de montant pour le referendum facultatif, toute nouvelle dépense d'investissement fait l'objet d'un vote populaire.
 
@@ -1949,7 +1950,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 
-<sup>2</sup> Il fixe la date de son entrée en vigueur.[^6]
+<sup>2</sup> Il fixe la date de son entrée en vigueur.[^17]
 
 **Approbation**
 
@@ -2252,7 +2253,7 @@ BL/AGS 1980 f 163 / d 165
 | 06.10.2006 | Art. 86d | modifié | 01.01.2007 | 2006_120 |
 | 09.05.2007 | Art. 10 | modifié | 01.07.2008 | 2007_055 |
 | 09.05.2007 | Art. 60 | modifié | 01.07.2008 | 2007_055 |
-| 14.11.2007 | Art. 157 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 157 | modifié | 01.01.2008 | 2008_001 |
 | 09.10.2008 | Art. 134d | modifié | 01.01.2009 | 2008_118 |
 | 11.02.2009 | Art. 10 | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 11 | modifié | 01.07.2009 | 2009_018 |
@@ -2263,6 +2264,7 @@ BL/AGS 1980 f 163 / d 165
 | 11.02.2009 | Art. 33 | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 36 | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 37 | modifié | 01.07.2009 | 2009_018 |
+| 11.02.2009 | Art. 51<sup>bis</sup> | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 53 | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 54 | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 55 | modifié | 01.07.2009 | 2009_018 |
@@ -2282,7 +2284,6 @@ BL/AGS 1980 f 163 / d 165
 | 11.02.2009 | Art. 136b | introduit | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 137 | modifié | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 146 | modifié | 01.07.2009 | 2009_018 |
-| 11.02.2009 | Art. 51<sup>bis</sup> | modifié | 01.07.2009 | 2009_018 (d) |
 | 09.09.2009 | Art. 9<sup>bis</sup> | modifié | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 15 | modifié | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 22 | modifié | 01.01.2011 | 2009_096 |
@@ -2352,6 +2353,10 @@ BL/AGS 1980 f 163 / d 165
 | 03.11.2016 | Art. 52 | modifié | 01.01.2017 | 2016_143 |
 | 03.11.2016 | Art. 123d | modifié | 01.01.2017 | 2016_143 |
 | 14.12.2017 | Art. 10 | modifié | 01.01.2018 | 2017_118 |
+| 12.09.2018 | Art. 10 al. 1, s) | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 28 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 87 al. 3 | modifié | 01.01.2019 | 2018_074 |
 
 # Tableau des modifications – Par article
 
@@ -2386,6 +2391,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 10 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 10 | modifié | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 10 | modifié | 14.12.2017 | 01.01.2018 | 2017_118 |
+| Art. 10 al. 1, s) | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 11 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 12 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 12 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
@@ -2419,6 +2425,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 28 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 28 | modifié | 10.02.2004 | 01.07.2004 | 2004_019 |
 | Art. 28 | modifié | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 28 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 29 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 29 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 29a | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2454,7 +2461,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 50 | abrogé | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 51 | abrogé | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 51<sup>bis</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
-| Art. 51<sup>bis</sup> | modifié | 11.02.2009 | 01.07.2009 | 2009_018 (d) |
+| Art. 51<sup>bis</sup> | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 51<sup>bis</sup> | modifié | 19.11.2015 | 01.07.2016 | 2015_117 |
 | Art. 51<sup>ter</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 51<sup>ter</sup> | modifié | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
@@ -2480,6 +2487,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 55 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 55 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 55 | modifié | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 55 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 56 | modifié | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 56 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 57 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2549,6 +2557,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 86d | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 86d | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 87 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 87 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 88 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 88 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 89 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
@@ -2736,7 +2745,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 157 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 157 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 157 | modifié | 10.02.2004 | 01.07.2004 | 2004_019 |
-| Art. 157 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 157 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 158 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 158 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 158 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -2749,9 +2758,20 @@ BL/AGS 1980 f 163 / d 165
 | Art. 168 | abrogé | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 168 | modifié | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 
-[^1]: Actuellement: Archives de l'Etat.
-[^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^3]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^4]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^5]: Recte: de la loi du 16.3.2006, entrée en vigueur le 1.10.2006.
-[^6]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1982 (ACE 23.06.1981).
+[^1]: En raison du COVID-19, certains délais de cette loi sont modifiés par l'ordonnance du 3 juin 2020 modifiant temporairement certains délais relevant de la législation sur les communes classée sous le numéro RSF 821.40.52.
+[^2]: Actuellement: Archives de l'Etat.
+[^3]: Dérogation à l'art. 26 al. 3: voir RSF 821.40.52.
+[^4]: Dérogation à l'art. 27 al. 3: voir RSF 821.40.52.
+[^5]: Dérogation à l'art. 32 al. 1: voir RSF 821.40.52.
+[^6]: Dérogation à l'art. 54 al. 3: voir RSF 821.40.52.
+[^7]: Dérogation à l'art. 95 al. 4: voir RSF 821.40.52.
+[^8]: Dérogation à l'art. 106 al. 2: voir RSF 821.40.52.
+[^9]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^10]: Dérogation à l'art. 122 al. 2: voir RSF 821.40.52.
+[^11]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^12]: Voir aussi RSF 821.40.52.
+[^13]: voir aussi RSF 821.40.52.
+[^14]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^15]: Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
+[^16]: Recte: de la loi du 16.3.2006, entrée en vigueur le 1.10.2006.
+[^17]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1982 (ACE 23.06.1981).
