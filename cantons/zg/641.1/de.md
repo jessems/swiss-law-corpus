@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109609/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/109613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Kanton Zug
 Kantonsratsbeschluss über die Gebühren in Verwaltungs­
 und Zivilsachen
 (Verwaltungsgebührentarif)
-Vom 11. März 1974 (Stand 1. Januar 2018)
+Vom 11. März 1974 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. e der Kantonsverfassung1) und in Ausführung
-von § 19 und § 79 des Einführungsgesetzes zum ZGB vom 17. August
+gestützt auf § 41 Abs. 1 Bst. e der Kantonsverfassung1) und in Ausfüh­
+rung von § 79 Abs. 1 des Einführungsgesetzes zum ZGB vom 17. August
 19112), *
 beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in
 Verwaltungs­ und Zivilsachen:3)
@@ -46,19 +46,19 @@ schreibung (Art. 885 ZGB): 190
 7. * Andere Bewilligungen und Genehmigungen aller Art: 55 bis 4 500
 § 2
 
-B. Amtshandlungen des Erziehungsrates
+B. Amtshandlungen im Bildungswesen *
 
 1
 
 8. * Ausstellung eines Lehrerpatentes: 65
-9. * Ausstellung von Diplomen und Maturitätszeugnissen an Schüler pri­
-vater Lehranstalten: 65
+9. * Ausstellung von Diplomen und Maturitätsausweisen an Schülerinnen
+und Schüler privater Schulen: 65
 1)
 2)
 3)
 
 BGS 111.1
-BGS 211.1; § 19 EG ZGB ist heute aufgehoben.
+BGS 211.1
 Teuerungsbedingte Anpassung vom 1. Dezember 2015 (GS 2015/060); in Kraft am 1. Janu­
 ar 2016.
 
@@ -67,7 +67,7 @@ GS 20, 403
 1
 
 641.1
-10. * Zeugnisabschrift: 30
+10. * Abschriften von Diplomen, Zeugnissen und Ausweisen: 30
 § 3*
 
 C. Amtshandlungen im Gesundheitswesen
@@ -104,24 +104,32 @@ Amtsstellen
 der Sperrfrist: 110 bis 1200
 25. * …
 26. * …
-27. * Beglaubigung der Unterschrift von Privaten: 15
+27. * Beglaubigung der Unterschrift von Privaten: 20
 28. * Beglaubigung der Unterschrift von Mitarbeiterinnen und Mitarbeitern
-sowie Urkundspersonen: 15
+sowie Urkundspersonen: 20
 28.bis *
 Apostille: 30
 29. * Erstellung von Protokollauszügen und Abschriften einschliesslich Be­
 glaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-30. Erstellen von Photokopien je Normalformatseite: 2
 
 2
 
 641.1
+30. * Erstellung von Fotokopien und Computerausdrucken, davon ausge­
+nommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die
+ohnehin anfallen:
+a) * A4­Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelsei­
+tig)
+b) * A3­Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelsei­
+tig)
+c) * A4­Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
+d) * A3­Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
 31. * Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
 Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 32. * Zeugnisse und Bescheinigungen aller Art: 25 bis 50
-33. * Beglaubigung der Unterschriften eines Heimatscheines: 7
-34. * Kraftloserklärung eines Heimatscheines: 50
-35. * Kraftloserklärung eines Passes: 50
+33. * …
+34. * …
+35. * …
 36. * Persönlicher Steuerausweis: 10
 37. * Prüfung der Jahresrechnung von Stiftungen pro Jahr: 55 bis 450
 38. * Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen,
@@ -131,13 +139,8 @@ mierung der Polizei: 2 100 bis 10 200
 38.ter * Jährliche Abonnementsgebühren für eine private Sicherheitseinrich­
 tung mit direkter Alarmierung der Polizei: 550 bis 5 100
 38.quater *
-Der Polizeitransport einer Person, gegen die eine fürsorgerische
-Freiheitsentziehung angeordnet wurde, in eine geeignete Anstalt wird
-nach dem für die Benützung des Rettungsdienstes jeweils geltenden
-Gebührentarif1) in Rechnung gestellt.
-quinquies
-38.
-*
+…
+38.quinquies *
 Verwaltungshandlungen im Zivilschutz: 50 bis 2400
 § 4a *
 
@@ -156,19 +159,16 @@ nungszeiten für Einzelbenutzer/innen (soweit Kapazitäten vorhanden
 sind) pro Stunde und beteiligte/n Archivmitarbeitende/n: 80
 38.6. Historische und archivische Fachauskünfte, die mit Recherchen ver­
 bunden sind mit Aufwand über 1/2 Stunde, pro Stunde: 80
+
+3
+
+641.1
 38.7. Bestätigungen (Zeugnisse, Schulnachweise) pro bestätigtes Doku­
 ment: 20
 38.8. Herstellung von Mikrofilmkopien und Reproduktionen bei externen
 Anbietern, Preis vom Anbieter zuzüglich Bearbeitungspauschale: 100
 38.9. Elektronische Übermittlung von gescannten Archivunterlagen in Stan­
 dardqualität bis 20 Seiten pauschal: 20
-1)
-
-BGS 826.192
-
-3
-
-641.1
 38.10.
 Für jede weitere gescannte und übermittelte Seite: 2
 38.11.
@@ -211,17 +211,16 @@ Gemeindevermögens sind (Art. 84 ZGB und §§ 8 und 12 EG ZGB),
 pro Jahr: 55 bis 450
 41. * …
 42. * Niederlassungs­ oder Aufenthaltsbewilligung: 30
-43. * Begutachtung von Wirtspatenten und von Alkoholverkaufspatenten:
-55 bis 110
+43. * …
 44. * …
-45. * …
-46. * Verschiebung der Polizeistunde: 55 bis 110
-47. * Ausservormundschaftliche Aufbewahrung und Verwaltung von Wert­
-schriften: jährlich 1 Promille des Betrages, mindestens: 30
-48. * Bauanzeigen und Zustellung von Einsprachen: 20 bis 55
 4
 
 641.1
+45. * …
+46. * Verschiebung der Öffnungszeiten: 55 bis 110
+47. * Ausservormundschaftliche Aufbewahrung und Verwaltung von Wert­
+schriften: jährlich 1 Promille des Betrages, mindestens: 30
+48. * Bauanzeigen und Zustellung von Einsprachen: 20 bis 55
 49. * Bewilligung kleinerer Umbauten: 55 bis 240
 50. * Bewilligung grösserer Umbauten: 110 bis 1 200
 51. * Bewilligung von Nebengebäuden: 50 bis 700
@@ -235,7 +234,7 @@ von Leitungen: 30 bis 110
 56. * Kontrolle von Schnurgerüsten: 30 bis 700
 57. * Jede weitere Baukontrolle: 30 bis 70
 58. * Bewilligung provisorischer Bauten jährlich: 55 bis 240
-59. * Bewilligung von Lichtreklamen jährlich: 55 bis 240
+59. * …
 60. * Benützung von öffentlichem Grund pro lfm Gerüst oder m² Boden,
 wöchentlich: 50 Rappen
 61. * Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen,
@@ -265,17 +264,24 @@ H. Amtshandlungen der Gemeinde­ und Bürgerkanzleien
 1
 
 68. * Beglaubigung einer Unterschrift: 20
+5
+
+641.1
 68.bis *
 Beglaubigung einer Firma bei Einzelunterschrift: 25 bis 50, bei
 Kollektivunterschrift: 30 bis 50
 69. * Beglaubigung eines Protokollauszuges, einer Abschrift oder von Ko­
 pien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-70. Erstellung von Photokopien je Normalformatseite: 2
-5
-
-641.1
-71. * Beglaubigung von vorgelegten Protokollauszügen, Abschriften und
-Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
+70. * Erstellung von Fotokopien und Computerausdrucken, davon ausge­
+nommen sind Ausdrucke wie Rechnungen, Bewilligungen usw., die
+ohnehin anfallen:
+a) * A4­Seite s/w: 20 Rappen (einseitig) bzw. 30 Rappen (doppelsei­
+tig)
+b) * A3­Seite s/w: 50 Rappen (einseitig) bzw. 80 Rappen (doppelsei­
+tig)
+c) * A4­Seite in Farbe: 1 (einseitig) bzw. 1.50 (doppelseitig)
+d) * A3­Seite in Farbe: 2 (einseitig) bzw. 3 (doppelseitig)
+71. * …
 72. * Lebensschein: 10
 73. * Niederlassungs­, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis:
 20
@@ -287,7 +293,7 @@ Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 78. * Nachsenden der Ausweisschriften: 20
 79. * Heimatschein: 30
 80. * Heimatausweis: 20
-81. * Verlängerung eines Heimatausweises: 7
+81. * …
 82. * Bürgerrechtsbestätigung: 20
 83. ...1)
 84. ...2)
@@ -302,9 +308,18 @@ J. Öffentliche Beurkundungen
 4000
 86.bis * Abschluss, Abänderung und Aufhebung eines Vermögensvertrages:
 300 bis 4000
+1)
+2)
+
+6
+
+Aufgehoben durch Bundesrecht zu den Ausweisschriften.
+Aufgehoben durch Bundesrecht zu den Ausweisschriften.
+
+641.1
 86.ter * Inventar mit Urkunde über Vermögenswerte der Ehegattin und des
 Ehegatten / eingetragenen Partnerin und Partner 300 bis 1000
-86.quater * Errichtung und Änderung eines Vorsorgeauftrages: 300 bis 2000
+86.quater * Errichtung und Änderung eines Vorsorgeauftrages: 200 bis 2000
 87. * Begründung der Gemeinderschaft: 300 bis 4000
 88. * Öffentliche letztwillige Verfügung, Erb­ und Verpfründungsvertrag:
 300 bis 4000
@@ -317,15 +332,6 @@ Errichtung und Änderung eines Grundpfandrechts: 210 bis 850
 4000
 89.quater *
 Begründung von Stockwerkeigentum: 800 bis 10'000
-1)
-2)
-
-6
-
-Aufgehoben durch Bundesrecht zu den Ausweisschriften.
-Aufgehoben durch Bundesrecht zu den Ausweisschriften.
-
-641.1
 89. quinquies * Ausschluss des Aufhebungsanspruchs bei Miteigentum, Aufhe­
 bung und Abänderung des gesetzlichen Vorkaufsrechts: 300 bis 800
 90. * Gründungen, Beschlüsse und Feststellungen im Gesellschaftsrecht so­
@@ -352,32 +358,43 @@ Falle des Zustandekommens geschuldeten Gebühr.
 
 …
 
+7
+
+641.1
 § 11
 
 L. Erbschaftssachen
 
 1
 
-99. * Aufbewahrung letztwilliger Verfügungen und Registereintrag (§ 68
+99. * …
+99bis. * Aufbewahrung letztwilliger Verfügungen und Registereintrag (§ 68
 EG ZGB): 30
 100. * Siegelung der Verlassenschaft (§ 71 EG ZGB): 55 bis 240 (Ausser­
 dem für jede mitwirkende Person eine Entschädigung pro 1∕2 Stunde
 Zeitaufwand von: 30)
 101. * Aufnahme eines Inventars (§ 72 EG ZGB): 55 bis 450 (Ausserdem
 für jede mitwirkende Amtsperson pro Stunde: 50)
-101.bis * Öffentlicher Aufruf unbekannter Erben (§ 10 Ziff. 7 EG ZGB): 20
+101.bis * Öffentlicher Aufruf unbekannter Erben (Art. 555 ZGB): 20 bis 550
+101.ter *
+Anordnung und Aufhebung der Erbschaftsverwaltung (Art. 554
+ZGB): 20 bis 550
+101.quater * Anordnung weiterer Sicherungsmassregeln (Art. 551 ZGB): 20
 bis 550
-102. * Eröffnung letztwilliger Verfügung durch die Erbteilungskommission
-einschliesslich Protokollierung: 55 bis 450 (Ausserdem für jede Eröff­
+102. *
+Eröffnung letztwilliger Verfügungen durch die Erbschaftsbehörde
+einschliesslich Protokollierung: 55 bis 450 (ausserdem für jede Eröff­
 nungsverfügung: 20)
-
-7
-
-641.1
 103. *Erbbescheinigung (Art. 559 ZGB), Mitteilung an den Testamentsvoll­
 strecker (Art. 517 ZGB) und bezügliche Bescheinigung, je: 20 bis 55
 104. * Aufnahme des Verzeichnisses über den Bestand des Vermögens, be­
 zügliche Mitteilungen und Rechnungsruf (§ 75 f. EG ZGB) 55 bis 550
+104.bis *
+Durchführung der amtlichen Liquidation (Art. 595 ZGB): 20 bis
+550
+104.ter *
+Mitwirkung der Behörde bei der Teilung (Art. 609 ZGB): 20 bis
+550
 105. Teilung des Nachlasses, Bildung von Losen und Anordnung der Ver­
 steigerung des reinen Nachlasses: 2 % des reinen Nachlasses, mindes­
 tens der Betrag zur Deckung der ausgewiesenen Aufwendungen
@@ -395,6 +412,9 @@ Gebühr von 2 Promille des Zuschlagspreises, mindestens aber Fr.
 Gantbeamtung:
 a) * Behördemitglieder sowie gemeindliche Angestellte pro Std.: 130
 b) * Hilfsperson pro Stunde: 75
+8
+
+641.1
 107. *
 Bei Versteigerungen unter Leitung und Verantwortung einer vom
 Gemeinderat bestimmten Gantbeamtung: Wird der Auftrag zur Durch­
@@ -409,56 +429,95 @@ N. Allgemeine Bestimmungen
 
 1
 
-108. Die zuständige Behörde oder Amtsstelle setzt gleichzeitig mit der ge­
-bührenpflichtigen Verfügung den Betrag fest oder lässt ihn unter be­
-sonderer Rechnungsstellung mitteilen. Der Einzug obliegt der Kanzlei
-oder dem Rechnungsführer der Behörde. Es ist eine Empfangsbeschei­
-nigung auszustellen.
-109. In den Ansätzen dieses Tarifes sind nicht inbegriffen: alle Barausla­
+107bis *
+Alle Gebühren sind, soweit nicht anders erwähnt, Beträge in
+Schweizer Franken und bemessen sich nach den Grundsätzen der
+Rechtsgleichheit, Kostendeckung und Äquivalenz. Für deren Festle­
+gung innerhalb eines Gebührenrahmens sind der tatsächliche Auf­
+wand, das wirtschaftliche Interesse sowie die Bedeutung des Ge­
+schäfts für die gebührenpflichtige Person massgebend.
+107ter * Zur Zahlung der Gebühren ist verpflichtet, wer eine Amtshandlung
+veranlasst hat. Sind mehrere Personen zahlungspflichtig, haften sie so­
+lidarisch für die Gesamtsumme, soweit keine andere Regelung be­
+steht.
+108. *Die zuständige Behörde setzt gleichzeitig mit der gebührenpflichtigen
+Verfügung den Betrag fest oder lässt ihn unter besonderer Rechnungs­
+stellung mitteilen. Der Einzug obliegt der Kanzlei oder der Rech­
+nungsführerin bzw. dem Rechnungsführer der Behörde. Auf Verlan­
+gen ist eine Empfangsbescheinigung auszustellen.
+109. * In den Ansätzen dieses Tarifs sind nicht inbegriffen: alle Barausla­
 gen, insbesondere für Bekanntmachungen, Prüfungen, Expertisen,
 Übersetzungen, Gutachten aller Art sowie Reisespesen und derglei­
 chen, deren Ersatz in jedem Falle nebst den Gebühren verlangt werden
 kann. Für Amtshandlungen, welche geläufige fremdsprachige Ausfer­
 tigungen betreffen, kann ein Zuschlag bis zu 100 % der Gebühr erho­
-ben werden.
-8
+ben werden. Dieser Zuschlag kann in aussergewöhnlich zeitaufwendi­
+gen Fällen, bei Dringlichkeit sowie bei mutwilligem oder trölerischem
+Verhalten ebenfalls festgesetzt werden. Bei ausserordentlich geringem
+Aufwand kann die Gebühr auch unterhalb des Rahmens angesetzt
+oder erlassen werden.
+109bis *
+In den Ansätzen dieses Tarifs ist die Mehrwertsteuer, sofern ge­
+schuldet, inbegriffen.
+110. * Alle Behörden haben über die bezogenen Gebühren eine Kontrolle zu
+führen.
+9
 
 641.1
-110. Alle Behörden und Beamten haben über die bezogenen Gebühren eine
-Kontrolle zu führen.
 111. Die von den kantonalen Behörden bezogenen Gebühren fallen in die
 Staatskasse.
-112. Die von den Gemeindebehörden bezogenen Gebühren fallen in die
+112. * Die von den Gemeindebehörden bezogenen Gebühren fallen in die
 Gemeindekasse; durch Gemeindebeschluss können jedoch bestimmte
-Gebühren den Behördemitgliedern oder Beamten als sogenannte Spor­
-teln überlassen werden.
-113. In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Ge­
-bühren von der Behörde oder vom Beamten, welche sie zu beziehen
-haben, von Amtes wegen oder auf Gesuch hin herabgesetzt oder ganz
-erlassen werden, was in der Kontrolle vorzumerken ist.
+Gebühren den Behördemitgliedern als sogenannte Sporteln überlassen
+werden.
+113. * In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Ge­
+bühren von der Behörde, welche sie zu beziehen hat, von Amtes we­
+gen oder auf Gesuch hin herabgesetzt oder ganz erlassen werden, was
+in der Kontrolle vorzumerken ist.
 114. *
 In Unterstützungssachen dürfen keine Gebühren bezogen werden.
-115. Gegen die Ansetzung von Gebühren durch die Gemeindekanzlei kann
+115. * Gegen die Ansetzung von Gebühren durch die Gemeindekanzlei kann
 beim vorgesetzten Gemeinderat, gegen dessen Entscheid sowie gegen
-die Gebührenfestsetzung der kantonalen Behörden und Beamten beim
-Regierungsrat binnen 20 Tagen nach der Mitteilung Beschwerde ge­
-führt werden.
-116. Die besonderen, vom Kantonsrat oder vom Regierungsrat erlassenen
-Vorschriften über folgende Gebühren werden vorbehalten: (Der Re­
-gierungsrat ist befugt, in einzelnen Fällen weitere besondere Gebühren
-festzusetzen.)
-a) Zivilstandswesen;
+die Gebührenfestsetzung der kantonalen Behörden beim Regierungsrat
+binnen 20 Tagen nach der Mitteilung Beschwerde geführt werden.
+115bis * Das Recht, Gebühren und Auslagen zu erheben bzw. rechtskräftig
+festgesetzte Gebühren und Auslagen einzufordern, verjährt fünf Jahre
+nach Eintritt der Fälligkeit bzw. Rechtskraft, bei Stillstand oder Unter­
+brechung der Verjährung spätestens nach zehn Jahren.
+115ter *
+Die Verjährung beginnt nicht oder steht still
+a) wenn ein beschwerdefähiger Entscheid verlangt wird;
+b) während eines Einsprache­ oder Beschwerdeverfahrens;
+c) solange eine Gebührenforderung gestundet ist.
+115quater *
+Die Verjährung wird unterbrochen und beginnt neu mit
+a) der Einleitung einer Betreibung und jeder anderen auf Feststel­
+lung der Gebührenforderung gerichteten Handlung der Verwal­
+tung, die der gebührenpflichtigen Person zur Kenntnis gebracht
+wird;
+b) jeder Anerkennung der Gebührenforderung durch die gebühren­
+pflichtige Person;
+c) der Einreichung eines Erlassgesuchs;
+d) der Einleitung eines Verfahrens wegen Gebührenhinterziehung.
+116. * Die besonderen, vom Kantonsrat oder vom Regierungsrat erlassenen
+Vorschriften über folgende Gebühren werden vorbehalten (der Regie­
+rungsrat ist befugt, in einzelnen Fällen weitere besondere Gebühren
+festzusetzen):
+a) * …
 b) Ausstellung von Pässen;
 c) * Amt für Migration;
 d) Untersuchungen des Kantonschemikers;
 e) Liegenschaftsschätzungen;
+10
+
+641.1
 f)
 kriegswirtschaftliche Gebühren;
 g) Grundbuchwesen;
 h) * Motorfahrzeuggebühren;
 i)
 Wassernutzung;
-k) * Markt­ und Hausierwesen;
+k) * Marktwesen;
 l) * Rettungsdienst des Kantons Zug (RDZ).
 117. Die Einwohnergemeinden können in ihren Bauordnungen von den in
 Ziff. 48–60 enthaltenen Ansätzen abweichen. Desgleichen sind sie er­
@@ -468,11 +527,7 @@ menten abweichende Ansätze vorzusehen.
 118. Der Regierungsrat ist befugt, die vorstehenden Gebühren periodisch
 der ausgewiesenen Teuerung anzupassen.
 119. Dieser Tarif tritt auf den 1. April 1974 in Kraft.
-9
-
-641.1
 2
-
 Der Kantonsratsbeschluss über die Gebühren in Verwaltungs­ und Zivilsa­
 chen (Verwaltungsgebührentarif) vom 28. Dezember 19591) und alle wei­
 tern damit im Widerspruch stehenden Vorschriften werden damit aufgeho­
@@ -480,9 +535,9 @@ ben.
 
 1)
 
-10
-
 GS 17, 581
+
+11
 
 641.1
 
@@ -524,6 +579,8 @@ Beschluss
 26.01.2012
 11.12.2014
 11.12.2014
+
+12
 
 Inkrafttreten
 01.04.1974
@@ -677,8 +734,6 @@ GS 31, 441
 GS 2015/006
 GS 2015/006
 
-11
-
 641.1
 Beschluss
 11.12.2014
@@ -720,8 +775,6 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
-
-12
 
 Inkrafttreten
 01.04.2015
@@ -876,212 +929,6 @@ GS 2015/006
 GS 2015/006
 GS 2015/006
 GS 2015/006
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-
-641.1
-Beschluss
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Element
-§ 3 Abs. 1, 14.
-§ 3 Abs. 1, 15.
-§ 3 Abs. 1, 16.
-§ 3 Abs. 1, 17.
-§ 3 Abs. 1, 18.
-§ 3 Abs. 1, 19.
-§ 3 Abs. 1, 20.
-§ 4 Abs. 1, 20.bis
-§ 4 Abs. 1, 21.
-§ 4 Abs. 1, 24.
-§ 4 Abs. 1, 32.
-§ 4 Abs. 1, 33.
-§ 4 Abs. 1, 34.
-§ 4 Abs. 1, 35.
-§ 4 Abs. 1, 36.
-§ 4 Abs. 1, 37.
-§ 4 Abs. 1, 38.
-§ 4 Abs. 1, 38.bis
-§ 4 Abs. 1, 38.ter
-§ 5 Abs. 1, 40.
-§ 5 Abs. 1, 42.
-§ 5 Abs. 1, 43.
-§ 5 Abs. 1, 46.
-§ 5 Abs. 1, 47.
-§ 5 Abs. 1, 48.
-§ 5 Abs. 1, 49.
-§ 5 Abs. 1, 50.
-§ 5 Abs. 1, 51.
-§ 5 Abs. 1, 52.
-§ 5 Abs. 1, 53.
-§ 5 Abs. 1, 54.
-§ 5 Abs. 1, 55.
-§ 5 Abs. 1, 56.
-§ 5 Abs. 1, 57.
-§ 5 Abs. 1, 58.
-§ 5 Abs. 1, 59.
-§ 5 Abs. 1, 60.
-§ 5 Abs. 1, 61.
-§ 7 Abs. 1, 64.
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
 GS 2015/060
 GS 2015/060
 GS 2015/060
@@ -1125,11 +972,17 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
-25.08.2016
-25.08.2016
-25.08.2016
-31.08.2017
-31.08.2017
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 14
 
@@ -1162,11 +1015,223 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 3 Abs. 1, 14.
+§ 3 Abs. 1, 15.
+§ 3 Abs. 1, 16.
+§ 3 Abs. 1, 17.
+§ 3 Abs. 1, 18.
+§ 3 Abs. 1, 19.
+§ 3 Abs. 1, 20.
+§ 4 Abs. 1, 20.bis
+§ 4 Abs. 1, 21.
+§ 4 Abs. 1, 24.
+§ 4 Abs. 1, 32.
+§ 4 Abs. 1, 33.
+§ 4 Abs. 1, 34.
+§ 4 Abs. 1, 35.
+§ 4 Abs. 1, 36.
+§ 4 Abs. 1, 37.
+§ 4 Abs. 1, 38.
+§ 4 Abs. 1, 38.bis
+§ 4 Abs. 1, 38.ter
+§ 5 Abs. 1, 40.
+§ 5 Abs. 1, 42.
+§ 5 Abs. 1, 43.
+§ 5 Abs. 1, 46.
+§ 5 Abs. 1, 47.
+§ 5 Abs. 1, 48.
+§ 5 Abs. 1, 49.
+§ 5 Abs. 1, 50.
+§ 5 Abs. 1, 51.
+§ 5 Abs. 1, 52.
+§ 5 Abs. 1, 53.
+§ 5 Abs. 1, 54.
+§ 5 Abs. 1, 55.
+§ 5 Abs. 1, 56.
+§ 5 Abs. 1, 57.
+§ 5 Abs. 1, 58.
+§ 5 Abs. 1, 59.
+§ 5 Abs. 1, 60.
+§ 5 Abs. 1, 61.
+§ 7 Abs. 1, 64.
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+
+641.1
+Beschluss
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+25.08.2016
+25.08.2016
+25.08.2016
+31.08.2017
+31.08.2017
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 7 Abs. 1, 65.
@@ -1202,6 +1267,12 @@ Element
 § 13 Abs. 1, 116., l)
 Ingress
 § 4a
+Ingress
+§2
+§ 2 Abs. 1, 9.
+§ 2 Abs. 1, 10.
+§ 4 Abs. 1, 27.
+§ 4 Abs. 1, 28.
 
 Änderung
 geändert
@@ -1237,6 +1308,12 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2015/060
@@ -1272,12 +1349,262 @@ GS 2016/045
 GS 2016/045
 GS 2017/058
 GS 2017/058
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+
+15
+
+641.1
+Beschluss
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+
+16
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+§ 4 Abs. 1, 30.
+§ 4 Abs. 1, 30., a)
+§ 4 Abs. 1, 30., b)
+§ 4 Abs. 1, 30., c)
+§ 4 Abs. 1, 30., d)
+§ 4 Abs. 1, 33.
+§ 4 Abs. 1, 34.
+§ 4 Abs. 1, 35.
+§ 4 Abs. 1, 38.quater
+§ 5 Abs. 1, 43.
+§ 5 Abs. 1, 46.
+§ 5 Abs. 1, 59.
+§ 8 Abs. 1, 70.
+§ 8 Abs. 1, 70., a)
+§ 8 Abs. 1, 70., b)
+§ 8 Abs. 1, 70., c)
+§ 8 Abs. 1, 70., d)
+§ 8 Abs. 1, 71.
+§ 8 Abs. 1, 81.
+§ 9 Abs. 1, 86.quater
+§ 11 Abs. 1, 99.
+§ 11 Abs. 1, 99bis.
+§ 11 Abs. 1, 101.bis
+§ 11 Abs. 1, 101.ter
+§ 11 Abs. 1, 101.quater
+§ 11 Abs. 1, 102.
+§ 11 Abs. 1, 104.bis
+§ 11 Abs. 1, 104.ter
+§ 13 Abs. 1, 107bis
+§ 13 Abs. 1, 107ter
+§ 13 Abs. 1, 108.
+§ 13 Abs. 1, 109.
+§ 13 Abs. 1, 109bis
+§ 13 Abs. 1, 110.
+§ 13 Abs. 1, 112.
+§ 13 Abs. 1, 113.
+§ 13 Abs. 1, 115.
+§ 13 Abs. 1, 115bis
+§ 13 Abs. 1, 115ter
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+
+641.1
+Beschluss
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+§ 13 Abs. 1, 115quater
+§ 13 Abs. 1, 116.
+§ 13 Abs. 1, 116., a)
+§ 13 Abs. 1, 116., k)
+
+Änderung
+eingefügt
+geändert
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+
+17
 
 641.1
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 § 1 Abs. 1, 1.
 § 1 Abs. 1, 2.
@@ -1286,8 +1613,11 @@ Ingress
 § 1 Abs. 1, 5.
 § 1 Abs. 1, 6.
 § 1 Abs. 1, 7.
+§2
 § 2 Abs. 1, 8.
 § 2 Abs. 1, 9.
+§ 2 Abs. 1, 9.
+§ 2 Abs. 1, 10.
 § 2 Abs. 1, 10.
 §3
 § 3 Abs. 1, 11.
@@ -1309,14 +1639,13 @@ Ingress
 § 4 Abs. 1, 25.
 § 4 Abs. 1, 26.
 § 4 Abs. 1, 27.
-§ 4 Abs. 1, 28.
-§ 4 Abs. 1, 28.bis
-§ 4 Abs. 1, 29.
-§ 4 Abs. 1, 31.
+
+18
 
 Beschluss
 11.03.1974
 31.08.2017
+30.08.2018
 01.12.2015
 30.08.2001
 01.12.2015
@@ -1324,9 +1653,12 @@ Beschluss
 01.12.2015
 30.08.2001
 01.12.2015
+30.08.2018
 01.12.2015
 01.12.2015
+30.08.2018
 01.12.2015
+30.08.2018
 30.08.2001
 01.12.2015
 01.12.2015
@@ -1346,15 +1678,12 @@ Beschluss
 01.12.2015
 29.06.2000
 29.06.2000
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
 11.12.2014
 
 Inkrafttreten
 01.04.1974
 01.01.2018
+01.01.2019
 01.01.2016
 17.11.2001
 01.01.2016
@@ -1362,9 +1691,12 @@ Inkrafttreten
 01.01.2016
 17.11.2001
 01.01.2016
+01.01.2019
 01.01.2016
 01.01.2016
+01.01.2019
 01.01.2016
+01.01.2019
 17.11.2001
 01.01.2016
 01.01.2016
@@ -1384,21 +1716,21 @@ Inkrafttreten
 01.01.2016
 01.01.2001
 01.01.2001
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
 01.04.2015
 
 Änderung
 Erstfassung
 geändert
 geändert
-aufgehoben
 geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1423,14 +1755,11 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
 
 GS Fundstelle
 GS 20, 403
 GS 2017/058
+GS 2018/051
 GS 2015/060
 GS 27, 203
 GS 2015/060
@@ -1438,9 +1767,12 @@ GS 27, 203
 GS 2015/060
 GS 27, 203
 GS 2015/060
+GS 2018/051
 GS 2015/060
 GS 2015/060
+GS 2018/051
 GS 2015/060
+GS 2018/051
 GS 27, 229
 GS 2015/060
 GS 2015/060
@@ -1461,18 +1793,26 @@ GS 2015/060
 GS 26, 709
 GS 26, 709
 GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-15
 
 641.1
 Element
+§ 4 Abs. 1, 27.
+§ 4 Abs. 1, 28.
+§ 4 Abs. 1, 28.
+§ 4 Abs. 1, 28.bis
+§ 4 Abs. 1, 29.
+§ 4 Abs. 1, 30.
+§ 4 Abs. 1, 30., a)
+§ 4 Abs. 1, 30., b)
+§ 4 Abs. 1, 30., c)
+§ 4 Abs. 1, 30., d)
+§ 4 Abs. 1, 31.
 § 4 Abs. 1, 32.
 § 4 Abs. 1, 33.
+§ 4 Abs. 1, 33.
 § 4 Abs. 1, 34.
+§ 4 Abs. 1, 34.
+§ 4 Abs. 1, 35.
 § 4 Abs. 1, 35.
 § 4 Abs. 1, 36.
 § 4 Abs. 1, 37.
@@ -1483,6 +1823,7 @@ Element
 § 4 Abs. 1, 38.ter
 § 4 Abs. 1, 38.ter
 § 4 Abs. 1, 38.quater
+§ 4 Abs. 1, 38.quater
 § 4 Abs. 1, 38.quinquies
 § 4a
 § 5 Abs. 1, 39.
@@ -1491,8 +1832,179 @@ Element
 § 5 Abs. 1, 41.
 § 5 Abs. 1, 42.
 § 5 Abs. 1, 43.
+§ 5 Abs. 1, 43.
 § 5 Abs. 1, 44.
 § 5 Abs. 1, 45.
+
+Beschluss
+30.08.2018
+11.12.2014
+30.08.2018
+11.12.2014
+11.12.2014
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+11.12.2014
+01.12.2015
+01.12.2015
+30.08.2018
+01.12.2015
+30.08.2018
+01.12.2015
+30.08.2018
+01.12.2015
+01.12.2015
+25.01.1996
+01.12.2015
+26.11.2006
+01.12.2015
+26.11.2006
+01.12.2015
+26.11.2006
+30.08.2018
+30.09.2010
+31.08.2017
+30.08.2001
+30.08.2001
+01.12.2015
+30.08.2001
+01.12.2015
+01.12.2015
+30.08.2018
+25.01.1996
+25.01.1996
+
+Inkrafttreten
+01.01.2019
+01.04.2015
+01.01.2019
+01.04.2015
+01.04.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.04.2015
+01.01.2016
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2016
+01.07.1996
+01.01.2016
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2019
+01.01.2011
+01.01.2018
+17.11.2001
+17.11.2001
+01.01.2016
+17.11.2001
+01.01.2016
+01.01.2016
+01.01.2019
+01.07.1996
+01.07.1996
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2018/051
+GS 2015/006
+GS 2018/051
+GS 2015/006
+GS 2015/006
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2015/006
+GS 2015/060
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 2015/060
+GS 25, 229
+GS 2015/060
+GS 29, 22
+GS 2015/060
+GS 29, 22
+GS 2015/060
+GS 29, 22
+GS 2018/051
+GS 30, 755
+GS 2017/058
+GS 27, 203
+GS 27, 203
+GS 2015/060
+GS 27, 203
+GS 2015/060
+GS 2015/060
+GS 2018/051
+GS 25, 229
+GS 25, 229
+
+19
+
+641.1
+Element
+§ 5 Abs. 1, 46.
 § 5 Abs. 1, 46.
 § 5 Abs. 1, 47.
 § 5 Abs. 1, 48.
@@ -1507,177 +2019,9 @@ Element
 § 5 Abs. 1, 57.
 § 5 Abs. 1, 58.
 § 5 Abs. 1, 59.
+§ 5 Abs. 1, 59.
 § 5 Abs. 1, 60.
 § 5 Abs. 1, 61.
-
-16
-
-Beschluss
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-25.01.1996
-01.12.2015
-26.11.2006
-01.12.2015
-26.11.2006
-01.12.2015
-26.11.2006
-30.09.2010
-31.08.2017
-30.08.2001
-30.08.2001
-01.12.2015
-30.08.2001
-01.12.2015
-01.12.2015
-25.01.1996
-25.01.1996
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-25.01.1996
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.07.1996
-01.01.2016
-01.01.2008
-01.01.2016
-01.01.2008
-01.01.2016
-01.01.2008
-01.01.2011
-01.01.2018
-17.11.2001
-17.11.2001
-01.01.2016
-17.11.2001
-01.01.2016
-01.01.2016
-01.07.1996
-01.07.1996
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.07.1996
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 25, 229
-GS 2015/060
-GS 29, 22
-GS 2015/060
-GS 29, 22
-GS 2015/060
-GS 29, 22
-GS 30, 755
-GS 2017/058
-GS 27, 203
-GS 27, 203
-GS 2015/060
-GS 27, 203
-GS 2015/060
-GS 2015/060
-GS 25, 229
-GS 25, 229
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 25, 229
-
-641.1
-Element
 § 5 Abs. 1, 61.
 § 6 Abs. 1, 62.
 § 6 Abs. 1, 63.
@@ -1689,10 +2033,185 @@ Element
 § 8 Abs. 1, 68.
 § 8 Abs. 1, 68.bis
 § 8 Abs. 1, 69.
+§ 8 Abs. 1, 70.
+§ 8 Abs. 1, 70., a)
+§ 8 Abs. 1, 70., b)
+§ 8 Abs. 1, 70., c)
+§ 8 Abs. 1, 70., d)
+§ 8 Abs. 1, 71.
 § 8 Abs. 1, 71.
 § 8 Abs. 1, 72.
 § 8 Abs. 1, 73.
 § 8 Abs. 1, 73.
+
+20
+
+Beschluss
+01.12.2015
+30.08.2018
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+30.08.2018
+01.12.2015
+25.01.1996
+01.12.2015
+30.08.2001
+30.08.2001
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+27.09.2007
+01.12.2015
+11.12.2014
+11.12.2014
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+11.12.2014
+30.08.2018
+01.12.2015
+30.08.2001
+01.12.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2019
+01.01.2016
+01.07.1996
+01.01.2016
+17.11.2001
+17.11.2001
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+22.12.2007
+01.01.2016
+01.04.2015
+01.04.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.04.2015
+01.01.2019
+01.01.2016
+17.11.2001
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 25, 229
+GS 2015/060
+GS 27, 203
+GS 27, 203
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 29, 577
+GS 2015/060
+GS 2015/006
+GS 2015/006
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2015/006
+GS 2018/051
+GS 2015/060
+GS 27, 203
+GS 2015/060
+
+641.1
+Element
 § 8 Abs. 1, 74.
 § 8 Abs. 1, 75.
 § 8 Abs. 1, 76.
@@ -1702,11 +2221,13 @@ Element
 § 8 Abs. 1, 79.
 § 8 Abs. 1, 80.
 § 8 Abs. 1, 81.
+§ 8 Abs. 1, 81.
 § 8 Abs. 1, 82.
 § 9 Abs. 1, 85.
 § 9 Abs. 1, 86.
 § 9 Abs. 1, 86.bis
 § 9 Abs. 1, 86.ter
+§ 9 Abs. 1, 86.quater
 § 9 Abs. 1, 86.quater
 § 9 Abs. 1, 87.
 § 9 Abs. 1, 88.
@@ -1717,175 +2238,6 @@ Element
 § 9 Abs. 1, 89.ter
 § 9 Abs. 1, 89.quater
 § 9 Abs. 1, 89. quinquies
-
-Beschluss
-01.12.2015
-30.08.2001
-30.08.2001
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-27.09.2007
-01.12.2015
-11.12.2014
-11.12.2014
-11.12.2014
-01.12.2015
-30.08.2001
-01.12.2015
-01.12.2015
-01.12.2015
-11.12.2014
-11.12.2014
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-27.09.2007
-11.12.2014
-01.12.2015
-11.12.2014
-11.12.2014
-11.12.2014
-
-Inkrafttreten
-01.01.2016
-17.11.2001
-17.11.2001
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-22.12.2007
-01.01.2016
-01.04.2015
-01.04.2015
-01.04.2015
-01.01.2016
-17.11.2001
-01.01.2016
-01.01.2016
-01.01.2016
-01.04.2015
-01.04.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-22.12.2007
-01.04.2015
-01.01.2016
-01.04.2015
-01.04.2015
-01.04.2015
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2015/060
-GS 27, 203
-GS 27, 203
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 29, 577
-GS 2015/060
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/060
-GS 27, 203
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/006
-GS 2015/006
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 29, 577
-GS 2015/006
-GS 2015/060
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-17
-
-641.1
-Element
 § 9 Abs. 1, 90.
 § 9 Abs. 1, 91.
 § 9 Abs. 1, 93.
@@ -1897,32 +2249,36 @@ Element
 § 9 Abs. 1, 99.
 § 10
 § 11 Abs. 1, 99.
-§ 11 Abs. 1, 100.
-§ 11 Abs. 1, 101.
-§ 11 Abs. 1, 101.bis
-§ 11 Abs. 1, 101.bis
-§ 11 Abs. 1, 102.
-§ 11 Abs. 1, 103.
-§ 11 Abs. 1, 104.
-§ 11 Abs. 1, 104.
-§ 11 Abs. 1, 105.bis
-§ 11 Abs. 1, 105.bis
-§ 12 Abs. 1, 106.
-§ 12 Abs. 1, 106.
-§ 12 Abs. 1, 106., a)
-§ 12 Abs. 1, 106., b)
-§ 12 Abs. 1, 107.
-§ 12 Abs. 1, 107., a)
-§ 12 Abs. 1, 107., b)
-§ 13 Abs. 1, 114.
-§ 13 Abs. 1, 116., c)
-§ 13 Abs. 1, 116., h)
-§ 13 Abs. 1, 116., k)
-§ 13 Abs. 1, 116., l)
-
-18
+§ 11 Abs. 1, 99.
+§ 11 Abs. 1, 99bis.
 
 Beschluss
+01.12.2015
+01.12.2015
+11.12.2014
+11.12.2014
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+30.08.2018
+01.12.2015
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+11.12.2014
+30.08.2018
+11.12.2014
+11.12.2014
+11.12.2014
+27.09.2007
+11.12.2014
+01.12.2015
+11.12.2014
+11.12.2014
+11.12.2014
 11.12.2014
 11.12.2014
 11.12.2014
@@ -1934,30 +2290,36 @@ Beschluss
 11.12.2014
 26.01.2012
 01.12.2015
-01.12.2015
-01.12.2015
-30.08.2001
-01.12.2015
-01.12.2015
-01.12.2015
-30.08.2001
-01.12.2015
-30.08.2001
-01.12.2015
-28.08.2003
-01.12.2015
-01.12.2015
-01.12.2015
-28.08.2003
-01.12.2015
-01.12.2015
-26.01.2012
-26.11.2006
-25.08.2016
-25.08.2016
-25.08.2016
+30.08.2018
+30.08.2018
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.04.2015
+01.04.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2019
+01.01.2016
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.04.2015
+01.01.2019
+01.04.2015
+01.04.2015
+01.04.2015
+22.12.2007
+01.04.2015
+01.01.2016
+01.04.2015
+01.04.2015
+01.04.2015
 01.04.2015
 01.04.2015
 01.04.2015
@@ -1969,30 +2331,36 @@ Inkrafttreten
 01.04.2015
 01.01.2013
 01.01.2016
-01.01.2016
-01.01.2016
-17.11.2001
-01.01.2016
-01.01.2016
-01.01.2016
-17.11.2001
-01.01.2016
-17.11.2001
-01.01.2016
-01.01.2004
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2004
-01.01.2016
-01.01.2016
-01.01.2013
-01.01.2008
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2019
+01.01.2019
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2004,6 +2372,204 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+aufgehoben
+eingefügt
+
+GS Fundstelle
+GS 2015/060
+GS 2015/060
+GS 2015/006
+GS 2015/006
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2018/051
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 29, 577
+GS 2015/006
+GS 2015/060
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 2015/006
+GS 31, 441
+GS 2015/060
+GS 2018/051
+GS 2018/051
+
+21
+
+641.1
+Element
+§ 11 Abs. 1, 100.
+§ 11 Abs. 1, 101.
+§ 11 Abs. 1, 101.bis
+§ 11 Abs. 1, 101.bis
+§ 11 Abs. 1, 101.bis
+§ 11 Abs. 1, 101.ter
+§ 11 Abs. 1, 101.quater
+§ 11 Abs. 1, 102.
+§ 11 Abs. 1, 102.
+§ 11 Abs. 1, 103.
+§ 11 Abs. 1, 104.
+§ 11 Abs. 1, 104.
+§ 11 Abs. 1, 104.bis
+§ 11 Abs. 1, 104.ter
+§ 11 Abs. 1, 105.bis
+§ 11 Abs. 1, 105.bis
+§ 12 Abs. 1, 106.
+§ 12 Abs. 1, 106.
+§ 12 Abs. 1, 106., a)
+§ 12 Abs. 1, 106., b)
+§ 12 Abs. 1, 107.
+§ 12 Abs. 1, 107., a)
+§ 12 Abs. 1, 107., b)
+§ 13 Abs. 1, 107bis
+§ 13 Abs. 1, 107ter
+§ 13 Abs. 1, 108.
+§ 13 Abs. 1, 109.
+§ 13 Abs. 1, 109bis
+§ 13 Abs. 1, 110.
+§ 13 Abs. 1, 112.
+§ 13 Abs. 1, 113.
+§ 13 Abs. 1, 114.
+§ 13 Abs. 1, 115.
+§ 13 Abs. 1, 115bis
+§ 13 Abs. 1, 115ter
+§ 13 Abs. 1, 115quater
+§ 13 Abs. 1, 116.
+§ 13 Abs. 1, 116., a)
+§ 13 Abs. 1, 116., c)
+
+22
+
+Beschluss
+01.12.2015
+01.12.2015
+30.08.2001
+01.12.2015
+30.08.2018
+30.08.2018
+30.08.2018
+01.12.2015
+30.08.2018
+01.12.2015
+30.08.2001
+01.12.2015
+30.08.2018
+30.08.2018
+30.08.2001
+01.12.2015
+28.08.2003
+01.12.2015
+01.12.2015
+01.12.2015
+28.08.2003
+01.12.2015
+01.12.2015
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+26.01.2012
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+30.08.2018
+26.11.2006
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+17.11.2001
+01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+17.11.2001
+01.01.2016
+01.01.2019
+01.01.2019
+17.11.2001
+01.01.2016
+01.01.2004
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2004
+01.01.2016
+01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2008
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2013,51 +2579,82 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
 geändert
+aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+
+GS Fundstelle
+GS 2015/060
+GS 2015/060
+GS 27, 203
+GS 2015/060
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2015/060
+GS 2018/051
+GS 2015/060
+GS 27, 203
+GS 2015/060
+GS 2018/051
+GS 2018/051
+GS 27, 203
+GS 2015/060
+GS 27, 837
+GS 2015/060
+GS 2015/060
+GS 2015/060
+GS 27, 837
+GS 2015/060
+GS 2015/060
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 31, 441
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 2018/051
+GS 29, 33
+
+641.1
+Element
+§ 13 Abs. 1, 116., h)
+§ 13 Abs. 1, 116., k)
+§ 13 Abs. 1, 116., k)
+§ 13 Abs. 1, 116., l)
+
+Beschluss
+25.08.2016
+25.08.2016
+30.08.2018
+25.08.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2019
+01.01.2017
+
+Änderung
 geändert
 geändert
 geändert
 eingefügt
 
 GS Fundstelle
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 31, 441
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 27, 203
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 27, 203
-GS 2015/060
-GS 27, 203
-GS 2015/060
-GS 27, 837
-GS 2015/060
-GS 2015/060
-GS 2015/060
-GS 27, 837
-GS 2015/060
-GS 2015/060
-GS 31, 441
-GS 29, 33
 GS 2016/045
 GS 2016/045
+GS 2018/051
 GS 2016/045
+
+23
