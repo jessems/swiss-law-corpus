@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’imposta federale diretta1
 
 642.124
 
-del 10 dicembre 1992 (Stato 1° gennaio 2018)
+del 10 dicembre 1992 (Stato 1° gennaio 2019)
 
 Il Dipartimento delle finanze (DFF),
 visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19902
@@ -34,12 +34,11 @@ Scadenze
 fiscale. Per questo termine deve essere allestito un calcolo provvisorio o definitivo
 giusta l’articolo 162 capoverso 1 LIFD. Il Cantone può tuttavia rinunciare ad allestire calcoli provvisori per importi inferiori a 300 franchi.4
 2 Sono salvi i termini particolari di scadenza a tenore dell’articolo 161 capoversi 3 e
-
 4 LIFD.
 3 L’amministrazione cantonale dell’imposta federale diretta può anticipare il termine
-
 di scadenza fino a due mesi dopo la chiusura dell’esercizio commerciale per le persone giuridiche il cui esercizio commerciale non coincide con l’anno civile (periodo
 fiscale giusta l’art. 79 cpv. 2 LIFD).
+
 Art. 2
 
 Riscossione a rate anticipate
@@ -91,7 +90,6 @@ LIFD.
 2 Il Dipartimento federale delle finanze fissa il tasso d’interesse di mora per ogni
 
 anno civile e lo pubblica in un’appendice alla presente ordinanza.
-
 3 Il tasso d’interesse si applica a tutti i crediti fiscali, multe e spese del relativo anno
 
 civile. Il tasso d’interesse applicabile all’inizio di una procedura d’esecuzione rimane tuttavia valido sino alla chiusura della stessa.
@@ -114,7 +112,6 @@ crediti siano riconducibili a pagamenti volontari.
 2 Se la restituzione avviene entro 30 giorni dal momento in cui è pervenuto il paga-
 
 mento non è dovuto alcun interesse.
-
 3 Il Dipartimento federale delle finanze fissa il tasso d’interesse rimunerativo per
 
 ogni anno civile e lo pubblica in un’appendice alla presente ordinanza. I Cantoni che
@@ -127,15 +124,12 @@ Interessi sulle eccedenze d’imposta da restituire
 1 È concesso un interesse sul rimborso delle somme riscosse in eccedenza, risultanti
 
 da un conteggio definitivo o provvisorio successivamente ridotto.
-
 2 Il tasso d’interesse sulle eccedenze d’imposta da restituire corrisponde a quello
 
 dell’interesse di mora di cui all’articolo 3 capoverso 2.
-
 3 Il tasso d’interesse si applica a tutti i crediti dei contribuenti nel relativo anno
 
 civile.
-
 Art. 6
 
 Entrata in vigore
@@ -151,31 +145,32 @@ Scadenza e interessi nell’imposta federale diretta. O del DFF
 
 Appendice5
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-Per l’anno civile 2018, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
+Per l’anno civile 2019, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
 (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si
 applicano i tassi indicati nella seguente tabella6.
 In vigore per
 
-Interesse di mora e
-sulleeccedenze d’imposta
-da restituire (in %)
+Interesse di mora e sulle
+eccedenze d’imposta da
+restituire (in %)
 
 Interesse rimunerativo
 sui pagamenti anticipati
 (in %)
 
-2018
-20177
-20168
-20159
-201410
-201311
-201212
-201113
-201014
-200915
-200816
+2019
+20187
+20178
+20169
+201510
+201411
+201312
+201213
+201114
+201015
+200916
 
+3,0
 3,0
 3,0
 3,0
@@ -186,10 +181,10 @@ sui pagamenti anticipati
 3,5
 3,5
 4,0
-4,0
 
 0
 0
+0
 0,25
 0,25
 0,25
@@ -197,7 +192,6 @@ sui pagamenti anticipati
 1,0
 1,0
 1,0
-1,5
 1,5
 
 5
@@ -214,9 +208,10 @@ sui pagamenti anticipati
 16
 
 Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 2 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5829).
+n. I dell’O del DFF del 12 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3817).
 La tabella contiene ugualmente, per memoria, i tassi d’interesse fissati precedentemente
 che vengono ancora frequentemente utilizzati.
+Mod. del 2 ott. 2017, RU 2017 5829
 Mod. del 17 ott. 2016, RU 2016 3683
 Mod. del 21 ago. 2015, RU 2015 2949
 Mod. del 19 ago. 2014, RU 2014 2751
@@ -226,7 +221,6 @@ Mod. del 29 set. 2011, RU 2011 4545
 Mod. del 23 nov. 2010, RU 2010 5189
 Mod. del 22 set. 2009, RU 2009 5397
 Mod. del 18 nov. 2008, RU 2008 5735
-Mod. del 17 set. 2007, RU 2007 4701
 
 3
 
