@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.1"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/971/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/1368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13864"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzhaushaltsgesetz
 
-vom 11.03.2010 (Stand 01.07.2015)
+vom 11.03.2010 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -622,12 +622,12 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 <sup>3</sup> Die Abschreibungssätze betragen bei degressiver Abschreibung:
 
 - a. Grundstücke
-- b. Tiefbauten
-- c. Hochbauten
-- d. Mobilien, Maschinen, Fahrzeuge
-- e. Investitionsbeiträge an Dritte
+- b. \* Tiefbauten
+- c. \* Hochbauten
+- d. \* Mobilien, Maschinen, Fahrzeuge
+- e. \* Investitionsbeiträge an Dritte
 - f. Investitionsbeiträge an grössere Hoch- und Tiefbauten (Alters- und Pflegeheime, Wärmeverbund usw., in der Regel ab einer Million Franken)
-- g. Informatik
+- g. \* Informatik
 - h. Abwasseranlagen
 - i. Abfallanlagen
 - j. Immaterielle Anlagen (Patent-, Firmen-, Verlags-, Konzessions-, Lizenz- und andere Nutzungsrechte, Goodwill)
@@ -649,7 +649,7 @@ enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist
 
 <sup>6</sup> Zusätzliche Abschreibungen sind zulässig, soweit es die Finanz- und Konjunkturlage erlauben und kein Bilanzfehlbetrag vorhanden ist. Sie müssen als ausserordentlicher Aufwand verbucht werden. Voneinander abweichende finanzbuchhalterische und betriebswirtschaftliche Werte des Verwaltungsvermögens sind auszuweisen. Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung einzelnen Anlagen zugeordnet. \*
 
-<sup>7</sup> Überschüsse von mit zweckgebundenen Staatssteuern finanzierten Spezialfinanzierungen sind zwingend auch bei einem allfällig bestehenden Bilanzfehlbetrag für zusätzliche Abschreibungen des so finanzierten Projekts zu verwenden. Die Verbuchung und der Ausweis in der Jahresrechnung sowie in der Anlagebuchhaltung haben gemäss Absatz 6 zu erfolgen. Dies gilt sachgemäss auch für mit zweckgebundenen Gemeindesteuerfuss-Erhöhungen[^3] finanzierte Spezialfinanzierungen. \*
+<sup>7</sup> Anlagen, welche mit zweckgebundenen Staatssteuern finanziert werden, sind in Abweichung zu Absatz 1 bereits im Jahr der Investition abzuschreiben. Es gelten die Abschreibungssätze gemäss Absatz 3 beziehungsweise 4. Überschüsse von mit zweckgebundenen Staatssteuern finanzierten Spezialfinanzierungen sind zwingend auch bei einem allfällig bestehenden Bilanzfehlbetrag für zusätzliche Abschreibungen des so finanzierten Projekts zu verwenden. Die Verbuchung und der Ausweis in der Jahresrechnung sowie in der Anlagebuchhaltung haben gemäss Absatz 6 zu erfolgen. Dies gilt sachgemäss auch für mit zweckgebundenen Gemeindesteuerfuss-Erhöhungen[^3] finanzierte Spezialfinanzierungen. \*
 
 <sup>8</sup> Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, so wird deren bilanzierter Wert abgeschrieben. \*
 
@@ -1059,16 +1059,16 @@ Sie führen dazu die notwendigen Kontrollen.
 
 ###### Art. 101 Gemeindefinanzaufsicht
 
-<sup>1</sup> Die kantonale Finanzkontrolle überwacht im Auftrag des Regierungsrats die einheitliche Rechnungsführung der Einwohner- und Kirchgemeinden nach den Vorschriften von Art. 21 bis 35 dieses Gesetzes anhand des Budgets, der Jahresrechnung sowie der Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung.
+<sup>1</sup> Die kantonale Finanzkontrolle überwacht im Auftrag des Regierungsrats die einheitliche Rechnungsführung der Einwohnergemeinden nach den Vorschriften von Art. 21 bis 35 dieses Gesetzes anhand des Budgets, der Jahresrechnung sowie der Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung. \*
 
-<sup>2</sup> Die Einwohner- und Kirchgemeinden haben der kantonalen Finanzkontrolle unaufgefordert und unmittelbar nach der Verabschiedung zuzustellen: \*
+<sup>2</sup> Die Einwohnergemeinden haben der kantonalen Finanzkontrolle unaufgefordert und unmittelbar nach der Verabschiedung zuzustellen: \*
 
 - a. \* die Aufgaben- und Finanzplanung sowie den Finanzplan;
 - b. das Budget;
 - c. die Jahresrechnung samt Finanzkennzahlen;
 - d. die ausführlichen Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung.
 
-<sup>3</sup> Die Finanzkontrolle erstellt eine vergleichende Statistik über die Finanzkennzahlen der Gemeinden nach Art. 35 dieses Gesetzes.
+<sup>3</sup> Die Finanzkontrolle erstellt eine vergleichende Statistik über die Finanzkennzahlen der Einwohnergemeinden nach Art. 35 dieses Gesetzes. \*
 
 ## 8.4. Haushaltsprüfung bei Korporationen, Gemeinde- oder Zweckverbänden, bei Dritten, die öffentliche Aufgaben erfüllen, sowie Gesellschaften \*
 
@@ -1097,6 +1097,12 @@ Sie führen dazu die notwendigen Kontrollen.
 <sup>2</sup> Der Regierungsrat kann in Ausführungsbestimmungen Präzisierungen und Einschränkungen bezüglich der Pflicht zur Erstellung eines rollenden Aufgaben- und Finanzplanes nach Art. 10 bis 13 dieses Gesetzes, zur Gliederung der Rechnung und des Budgets, zum Anhang und zu den Nachweisen gemäss Art. 27 bis 32 dieses Gesetzes sowie zur Gemeindefinanzaufsicht durch die Finanzkontrolle nach Art. 101 dieses Gesetzes festlegen.
 
 <sup>3</sup> Er kann auf begründetes Gesuch der Kirchgemeinden weitere Ausnahmen, die sich als sinnvoll und verhältnismässig erweisen oder aufgrund des Kirchenrechts erforderlich sind und den Zielsetzungen dieses Gesetzes nicht zuwiderlaufen, in Ausführungsbestimmungen festlegen.
+
+###### Art. 103b \* Übergangsbestimmung zum Nachtrag vom 17. Dezember 2018
+
+<sup>1</sup> Der Kanton hat in der Erfolgsrechnung 2018 zusätzliche Abschreibungen zu tätigen. Diese umfassen bis auf mit zweckgebundenen Staatssteuern finanzierten Spezialfinanzierungen alle nach Art. 55 dieses Gesetzes unterstehenden abzuschreibenden Anlagen.
+
+<sup>2</sup> Das Budget 2019 untersteht nicht der Begrenzung nach Art. 34 Abs. 2 und 3 dieses Gesetzes.
 
 ###### Art. 104 Anwendung neuer Rechnungslegungsstandard
 
@@ -1136,7 +1142,8 @@ Ursprüngliche Fundstelle: OGS 2010, 13 und 20
 geändert durch:
 
 - Nachtrag vom 26. Januar 2012, Botschaft und Vorlage des Regierungsrats vom 18. Oktober 2011, Kantonsratsprotokoll vom 1. Dezember 2011 und 26. Januar 2012 (22.11.06), in Kraft seit 1. März 2012 (OGS 2012, 6 und 12),
-- Nachtrag vom 23. April 2015, Botschaft und Vorlage des Regierungsrats vom 27. Januar 2015, Kantonsratsprotokoll vom 12. März und 23. April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31)
+- Nachtrag vom 23. April 2015, Botschaft und Vorlage des Regierungsrats vom 27. Januar 2015, Kantonsratsprotokoll vom 12. März und 23. April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 47, OGS 2019, 24), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratsprotokoll vom 5. und 17. Dezember 2018 (22.18.10), angenommen an der Volksabstimmung vom 19. Mai 2019 (OGS 2019, 11, OGS 2019, 24 bis 26), in Kraft seit 1. Januar 2019 (OGS 2019, 27)
 
 OGS 2010, 13
 
@@ -1239,6 +1246,16 @@ OGS 2010, 13
 | 23.04.2015 | 01.07.2015 | Art. 103a | eingefügt | OGS 2015, 19 |
 | 23.04.2015 | 01.07.2015 | Art. 104 Abs. 2 | eingefügt | OGS 2015, 19 |
 | 23.04.2015 | 01.07.2015 | Art. 104 Abs. 3 | eingefügt | OGS 2015, 19 |
+| 17.12.2018 | 01.01.2019 | Art. 55 Abs. 3, b. | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 55 Abs. 3, c. | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 55 Abs. 3, d. | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 55 Abs. 3, e. | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 55 Abs. 3, g. | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 55 Abs. 7 | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 101 Abs. 1 | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 101 Abs. 2 | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 101 Abs. 3 | geändert | OGS 2019, 24 |
+| 17.12.2018 | 01.01.2019 | Art. 103b | eingefügt | OGS 2019, 24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1294,6 +1311,11 @@ OGS 2010, 13
 | Art. 55 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 55 Abs. 2, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 55 Abs. 2, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 3, b. | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
+| Art. 55 Abs. 3, c. | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
+| Art. 55 Abs. 3, d. | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
+| Art. 55 Abs. 3, e. | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
+| Art. 55 Abs. 3, g. | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
 | Art. 55 Abs. 4 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 55 Abs. 4, a. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 55 Abs. 4, b. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
@@ -1308,6 +1330,7 @@ OGS 2010, 13
 | Art. 55 Abs. 5 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 55 Abs. 6 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 55 Abs. 7 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 7 | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
 | Art. 55 Abs. 8 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 57 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 57 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
@@ -1329,14 +1352,18 @@ OGS 2010, 13
 | Art. 94 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 94 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 99 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 101 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
 | Art. 101 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 101 Abs. 2 | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
 | Art. 101 Abs. 2, a. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 101 Abs. 3 | 17.12.2018 | 01.01.2019 | geändert | OGS 2019, 24 |
 | Titel 8.4. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 102 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 102 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 102 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 102 Abs. 4 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 103a | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 103b | 17.12.2018 | 01.01.2019 | eingefügt | OGS 2019, 24 |
 | Art. 104 Abs. 2 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 | Art. 104 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 
