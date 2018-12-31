@@ -1,276 +1,210 @@
 ---
 jurisdiction: "TG"
 number: "187.261"
-title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Führung der pfarramtlichen Register und die Einrichtung und Verwaltung der Pfarrarchive in den Kirchgemeinden"
+title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Aktenführung und Archivierung"
 lang: "de"
-version: "1980-01-01"
-source: "https://www.lexfind.ch/tolv/85740/de"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.261/versions/2427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17429"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.261
 
-Verordnung des Evangelischen Kirchenrates des Kantons
-Thurgau über die Führung der pfarramtlichen Register
-und die Einrichtung und Verwaltung der Pfarrarchive in
-den Kirchgemeinden
-vom 6. Februar 1980 (Stand 1. Januar 1980)
+Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Aktenführung und Archivierung
 
-Gestützt auf § 87 der Kirchenordnung vom 20. Februar 1978 1) wird folgende Verordnung erlassen:
+vom 07.12.2018 (Stand 01.01.2019)
 
-1. Das Pfarrarchiv umfasst:
-§ 1
-.
+# 1. Allgemeine Bestimmungen
 
-1.1
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
+###### § 1 Gegenstand und Geltungsbereich
 
-Pfarramtliche Bücher und Protokolle der Kirchgemeinde
-Urkunden / Haushalt der Kirchgemeinde
-Gesetzessammlungen
-Landeskirchliche Gesetze, Verordnungen, Weisungen und kirchenrätliche
-Kreisschreiben
-Akten der Kirchgemeinde
-Akten des Schweizerischen Kirchenbundes
-Schriften
+<sup>1</sup> Die Verordnung regelt den Umgang mit Unterlagen von deren Entstehung bis zur Archivierung oder bis zur Vernichtung. Sie definiert die Anforderungen an die Führung des Archivs zum Zwecke der dauernden Überlieferung der Tätigkeit der Kirchgemeinden und der Landeskirche.
 
-1.1. Pfarramtliche Bücher und Protokolle der Kirchgemeinde
-§ 2
-1 Die pfarramtlichen Register sind nach den vom Kirchenrat bestimmten Formularen
-zu führen. Die entsprechenden Bücher können bei der Kanzlei des Kirchenrates bestellt werden.
-2 Es sind folgende Register zu führen:
+Diese Verordnung gilt für die Kirchgemeinden und die Landeskirche und deren Behörden, Kommissionen, Pfarrämter und Mitarbeiterschaft.
 
-1)
+<sup>2</sup> Öffentlich-rechtliche Körperschaften und privatrechtlich organisierte Vereine und Körperschaften, die Aufgaben der Kirchgemeinde oder der Landeskirche erfüllen, sorgen nach den Grundsätzen dieser Verordnung selbständig für die Aktenführung und Archivierung oder beauftragen die Kirchgemeinde oder die Landeskirche damit.
 
-187.12
+###### § 2 Zweck der Aktenführung und Archivierung
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Die Aktenführung und Archivierung dienen insbesondere:
 
-1
+- 1. der Rechtssicherheit
+- 2. der Nachvollziehbarkeit des Handelns der kirchlichen Behörden und Verwaltungen
+- 3. der effizienten, verlässlichen und kontinuierlichen Verwaltungsführung
+- 4. der dauerhaften, zuverlässigen und authentischen Überlieferung von Unterlagen
+- 5. der wissenschaftlichen und privaten Forschung
 
-187.261
+###### § 3 Begriffe
 
-V des Evang. Kirchenrates - Pfarrarchive und pfarramtliche Register
+<sup>1</sup> Begriffe:
 
-1.1.1. Archivregister
-§ 3
-1 Der gesamte Inhalt des Pfarrarchivs soll in diesem Register laufend verzeichnet
-werden. Alle Akten sind nach dieser Archivordnung zu signieren.
-Beispiel:
-Taufregister: 1./2.
-Thurgauer Rechtsbuch: 3.1.
+- 1. Aktenführung: Systematische Aufzeichnung von Geschäftsvorgängen und sachgerechte Verwaltung und Aufbewahrung der dabei entstehenden Unterlagen, unabhängig vom Datenträger (auch Schriftgutverwaltung oder Records Management genannt).
+- 2. Archiv: Archive sind öffentliche Einrichtungen, die den überlieferungswürdigen Teil der von Kirchgemeinden beziehungsweise der Landeskirche produzierten Unterlagen übernehmen und der interessierten Öffentlichkeit zugänglich machen.
+- 3. Unterlagen: Alle geschäftsrelevanten Dokumente, die bei der Erfüllung einer öffentlichen Aufgabe erstellt oder empfangen und aufbewahrt werden, samt dazugehörigen Verzeichnisse und ergänzenden Daten, die für das Verständnis dieser Unterlagen und deren Nutzung notwendig sind. Unterlagen können auf Papier, elektronisch oder auf einem anderen Informationsträger vorliegen.
+- 4. Geschäft: Die Bearbeitung der kirchlichen Aufgaben erfolgt in Form von Geschäften. Das einzelne Geschäft umfasst die dazugehörigen geschäftsrelevanten Unterlagen.
+- 5. Dossier: Gesamtheit der geschäftsrelevanten Unterlagen zu einem Geschäft (auch Akte genannt).
 
-1.1.2. Taufregister
-§ 4
-1 In diesem Register werden in der Reihenfolge des Vollzugs der Taufe die Namen
-aller in der Kirchgemeinde nach evangelischem Ritus Getauften eingetragen. Kinder
-aus konfessionell gemischter Ehe sind mit einem entsprechenden Vermerk einzutragen.
+# 2. Aktenführung
 
-1.1.3. Konfirmandenregister
-§ 5
-1 Die Namen aller in der Kirchgemeinde konfirmierten Katechumenen werden jährlich in alphabetischer Reihenfolge eingetragen.
+###### § 4 Aktenführung
 
-1.1.4. Eheregister
-§ 6
-1 Alle in der Kirchgemeinde vollzogenen Eheeinsegnungen sind chronologisch einzutragen, unabhängig vom Wohnsitz der Brautleute. Bei konfessionell gemischten
-Paaren ist die nichtevangelische Konfession zu vermerken.
+<sup>1</sup> Die Kirchgemeinde beziehungsweise die Landeskirche führt ihre Unterlagen so, dass das Handeln der Behörden, Kommissionen und Mitarbeitenden nachvollziehbar und die Rechenschaftsfähigkeit gewährleistet ist.
 
-1.1.5. Totenregister
-§ 7
-1 In diesem Register werden alle in der Kirchgemeinde gehaltenen kirchlichen Abdankungen chronologisch eingetragen. Dies gilt auch für Abdankungen in einem
-auswärtigen Krematorium.
+<sup>2</sup> Unterlagen müssen vollständig, verlässlich und verständlich sein. Sie müssen den Geschäftsvorgang glaubwürdig und zuverlässig wiedergeben.
 
-2
+###### § 5 Archivtaugliche Informationsträger
 
-V des Evang. Kirchenrates - Pfarrarchive und pfarramtliche Register
+<sup>1</sup> Die Informationsträger sind so zu wählen, dass mit organisatorischen und technischen Massnahmen die Unterlagen vor unbefugten Veränderungen und Zugriffen geschützt werden können. Bei der Wahl des Informationsträgers werden die Anforderungen an die Archivierung berücksichtigt
 
-187.261
+###### § 6 Schutz der Unterlagen
 
-1.1.6. Liturgiebücher
-§ 8
-1 Die Liturgiebücher, welche Eigentum der Kirchgemeinde sind, gelten als Bestandteil des pfarramtlichen Inventars.
+<sup>1</sup> Unterlagen müssen vor Verlust und Beschädigung geschützt werden.
 
-1.1.7. Protokoll der Kirchenvorsteherschaft
-§ 9
-1 Alle von der Kirchenvorsteherschaft behandelten Geschäfte sind zu protokollieren.
-In jeder Sitzung der Behörde ist das Protokoll der letzten Sitzung vorzulegen, zu genehmigen und vom Präsidenten und Aktuar zu unterzeichnen.
+###### § 7 Übernahme ins Archiv
 
-1.1.8. Protokoll der Kirchgemeinde
-§ 10
-1 Alle Geschäfte der Kirchgemeindeversammlung sind zu protokollieren. Alle wichtigen Beschlüsse sind genau festzuhalten. Das Protokoll ist jeweils von der Kirchgemeindeversammlung zu genehmigen und vom Präsidenten und Aktuar zu unterzeichnen. Protokollauszüge sind überdies auch von den Stimmenzählern zu unterzeichen.
+<sup>1</sup> Nicht mehr benötigte Unterlagen müssen nach Dossierabschluss in der Regel innerhalb von 10 Jahren dem Archiv zur Übernahme angeboten werden.
 
-1.2. Urkunden / Haushalt der Kirchgemeinde
-§ 11
-1 Feuersicher aufzubewahren sind:
-1.
-Urkunden sowie Verträge, die den Haushalt der Kirchgemeinde betreffen;
-2.
-Werttitel der Fondationen der Kirchgemeinde, sofern sie nicht auf der Bank
-oder beim Pfleger aufbewahrt werden;
-3.
-Bürgschaftsscheine der Pfleger;
-4.
-Fondsrechnungen der Kirchgemeinde. Die Belege sind während zehn Jahren
-aufzubewahren.
+<sup>2</sup> Die aktenführende Stelle vernichtet die vom Archiv als nicht überlieferungswürdig bewerteten Unterlagen.
 
-3
+###### § 8 Vernichtung von Unterlagen
 
-187.261
+<sup>1</sup> Ohne Zustimmung der mit der Archivführung beauftragten Person dürfen keine Unterlagen vernichtet werden.
 
-V des Evang. Kirchenrates - Pfarrarchive und pfarramtliche Register
+###### § 9 Verantwortlichkeit
 
-1.3. Gesetzessammlung
-§ 12
-1 Jedes Pfarrarchiv hat zu enthalten:
-1.
-Thurgauer Rechtsbuch 1979 mit Nachträgen;
-2.
-Amtsblatt des Kantons Thurgau. Dieses ist, sofern im Gebiet der Kirchge meinde für eine vollständige Sammlung der Amtsblätter gesorgt wird, nur
-während eines Jahres aufzubewahren;
-3.
-wichtige bundesrechtliche Erlasse: Bundesverfassung, Zivilgesetzbuch, Obligationenrecht, Strafgesetzbuch. Das Fehlende ist anzuschaffen.
+<sup>1</sup> Die Kirchenvorsteherschaft beziehungsweise der Kirchenrat bestimmt eine für die Aktenführung verantwortliche Person und legt deren Pflichten fest.
 
-1.4. Landeskirchliche Gesetze, Erlasse, Berichte und kirchenrätliche
-Kreisschreiben
-§ 13
-1 Dieses Fach enthält:
-1.
-Organisationsgesetz der Evangelischen Landeskirche des Kantons Thurgau
-(Kirchenverfassung) vom 7. März 19211) samt Nachträgen;
-2.
-Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau vom
-20. Februar 19782);
-3.
-In chronologischer Reihenfolge alle Verordnungen, Reglemente und Beschlüsse der Synode;
-4.
-In chronologischer Reihenfolge alle Verordnungen, Weisungen und Reglemente des Kirchenrates;
-5.
-Erlass zum Konkordat betreffend die gegenseitige Zulassung evangelischreformierter Pfarrer in den Kirchendienst;
-6.
-Rechenschaftsberichte des Kirchenrates;
-7.
-Fondsrechnungen der Evangelischen Landeskirche;
-8.
-Kirchenrätliche Kreisschreiben;
-9.
-Bettagsansprachen des Kirchenrates;
-10. Bettagsaufrufe der kirchenrätlichen Kommission.
+# 3. Führung der pfarramtlichen Register
 
-1)
-2)
+###### § 10 Verantwortlichkeit
 
-4
+<sup>1</sup> In jeder Kirchgemeinde ist eine der Pfarrpersonen verantwortlich für die pfarramtlichen Register.
 
-Jetzt Verfassung der Evangelischen Landeskirche des Kantons Thurgau; 187.11.
-187.12
+###### § 11 Formerfordernis
 
-V des Evang. Kirchenrates - Pfarrarchive und pfarramtliche Register
+<sup>1</sup> Die pfarramtlichen Register müssen in Buchform handschriftlich geführt oder periodisch ausgedruckt und archivtauglich gebunden werden.
 
-187.261
+###### § 12 Arten der pfarramtlichen Register
 
-1.5. Akten der Kirchgemeinde
-§ 14
-1 In chronologischer Reihenfolge sind zu archivieren:
-1.
-Pfarrwahlprotokolle samt Genehmigungsverfügungen;
-2.
-Protokolle über die Wahl der Kirchenvorsteherschaft und der Beamten der
-Kirchgemeinde samt Genehmigungsverfügungen;
-3.
-Protokolle über die Wahl der Abgeordneten in die Synode;
-4.
-Urkunden über die Pfarramtsübergabe;
-5.
-Urkunden über die Amtsübergabe der Pfleger der kirchlichen Fonds;
-6.
-Konversions-Urkunden;
-7.
-Elternverpflichtungs-Urkunden;
-8.
-Visitationsberichte;
-9.
-Doppel von kirchenrätlichen Fragebogen;
-10. Akten über Bausachen der Kirchgemeinde;
-11. Spezielle, die Kirchgemeinde betreffende Weisungen und Beschlüsse des Kirchenrates;
-12. Verzeichnis der Kollekten und dazu gehörende Belege;
-13. Pfarramtliche Jahresberichte;
-14. Zivilstandsamtliche Trauscheine;
-15. Statistiken der Kirchgemeinde (Volkszählung);
-16. Wichtige Korrespondenzen des Pfarramtes und der Kirchenvorsteherschaft.
+<sup>1</sup> Es werden folgende pfarramtliche Register geführt:
 
-1.6. Akten des Schweizerischen Evangelischen Kirchenbundes
-§ 15
-1 Hiezu gehören:
-1.
-Jahresberichte;
-2.
-Vernehmlassungen von Grundsätzlicher Bedeutung.
+- 1. Taufregister: In diesem Register werden in der Reihenfolge des Vollzugs der Taufe die Namen aller in der Kirchgemeinde Getauften eingetragen. Kinder aus konfessionell gemischter Ehe sind mit einem entsprechenden Vermerk einzutragen.
+- 2. Konfirmationsregister: Die Namen aller in der Kirchgemeinde Konfirmierten werden jährlich eingetragen.
+- 3. Eheregister: Alle in der Kirchgemeinde vollzogenen Trauungen sind chronologisch einzutragen, unabhängig vom Wohnsitz der Brautleute.
+- 4. Abdankungsregister (bisher Totenregister): In diesem Register werden alle in der Kirchgemeinde gehaltenen kirchlichen Abdankungen chronologisch eingetragen.
 
-1.7. Bücher und Broschüren
-§ 16
-1 Zu archivieren sind alle den Pfarrämtern vom Kirchenrat zugestellten und mit dem
-Vermerk «Archiv» versehenen Schriften und Bücher.
+<sup>2</sup> Der Kirchenrat definiert die in den Registern zu erfassenden Angaben.
 
-5
+# 4. Archivierung
 
-187.261
+###### § 13 Archiv
 
-V des Evang. Kirchenrates - Pfarrarchive und pfarramtliche Register
+<sup>1</sup> Die Landeskirche und jede Kirchgemeinde führen je ein eigenes Archiv.
 
-2. Archiveintrag
-§ 17
-1 Ins Archivregister sind die Akten unter folgenden Rubriken einzeln einzutragen,
-ebenso die vom Kirchenrat zugestellten und mit dem Vermerk «Archiveintrag» ver sehenen Akten:
-1.
-1.1.2. bis 1.1.8.
-2.
-§ 11, Ziff. 1−3
-3.
-§ 12, Ziff. 1−3
-4.
-§ 13, Ziff. 1−5 und Ziff. 8
-5.
-§ 14, Ziff. 11
-6.
-§ 15, Ziff. 2
-7.
-§ 16 alle
+###### § 14 Archivumfang
 
-3. Übergangsbestimmungen
-§ 18
-1 Diese Verordnung tritt auf den 1. Januar 1980 in Kraft und ersetzt diejenige vom
-17. November 1904.
-2 Das bisherige Archivregister ist mit dem 31. Dezember 1978 abzuschliessen.
-3 Alle Erlasse des Jahres 1979 sind nach der neuen Verordnung zu archivieren und
-im neuen Archivregister einzutragen, ebenso die Register und Bücher 1.1.2. bis
-1.1.8.
+<sup>1</sup> Das Archiv umfasst sämtliche überlieferungswürdigen Unterlagen der Behörden, Kommissionen, Pfarrämter und Mitarbeitenden.
 
-6
+###### § 15 Übernahme
 
-V des Evang. Kirchenrates - Pfarrarchive und pfarramtliche Register
+<sup>1</sup> Nach Ablauf der Aufbewahrungsfrist übernimmt das Archiv die überlieferungswürdigen Unterlagen zur dauernden Archivierung.
 
-187.261
+###### § 16 Zu archivierende Unterlagen
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+<sup>1</sup> Insbesondere werden nachfolgende Unterlagen archiviert:
 
-Beschluss
-06.02.1980
+- 1. Leitung
+  -  Abstimmungsbotschaften
+  -  Wahlprotokolle
+  -  Protokolle der Kirchgemeindeversammlung, der Kirchenvorsteherschaft, der Aufsichtskommission und der weiteren Kommissionen und Leitungsgremien
+  -  Sitzungsbeilagen zu Kirchenvorsteherschafts-, Aufsichtskommissions- und weiteren Kommissions- und Leitungsgremiensitzungen
+  -  Jahresberichte der Kirchenvorsteherschaft, der Aufsichtskommission und weiterer Kommissionen und der Leitungsgremien
+  -  Rechtliche Grundlagen der Kirchgemeinde (Interne Weisungen und Reglemente)
+  -  Ressortpapiere, Unterlagen zur Organisation der Kirchgemeinde
+  -  Unterlagen zu Amtsübergaben und Visitationen
+  -  Unterlagen zu Aufnahmen und Austritten
+  -  Streit- und Rekursfälle
+  -  Publikationen und Druckschriften der Kirchgemeinde
+- 2. Finanzen, Personal, Liegenschaften
+  -  Originaljahresrechnung der Kirchgemeinde inklusive Revisorenberichte und kirchenrätliche Genehmigung; Mitarbeiterdossiers (Personaldossiers)
+  -  Bauakten
+  -  Liegenschaftendossiers
+- 3. Kirchliches Feiern, Seelsorge, Unterricht, Gemeindeleben (Kernaufgaben der Kirchgemeinde)
+  -  Pfarramtliche Register inklusive Segnungsurkunden
+  -  Auswahl an Predigten
+  -  Auswahl an Unterlagen zu Veranstaltungen und Angeboten
+  -  Auswahl an Fotografien und Bildern
+- 4. Übrige Unterlagen, die für die dauernde Nachvollziehbarkeit des kirchgemeindlichen Handelns wichtig sind.
 
-Inkrafttreten
-01.01.1980
+<sup>2</sup> Für die Landeskirche gelten sinngemäss dieselben Grundsätze.
 
-Änderung
-Erstfassung
+###### § 17 Archivverzeichnis
 
-Amtsblatt
--
+<sup>1</sup> Die archivierten Unterlagen werden in einem Archivverzeichnis verzeichnet.
 
-7
+###### § 18 Übernahme privater Unterlagen
+
+<sup>1</sup> Die Archive können als Ergänzung Überlieferungsgut privater Herkunft übernehmen, sofern es für die Geschichte der Kirchgemeinde beziehungsweise der Landeskirche von Bedeutung ist.
+
+###### § 19 Öffentliche Zugänglichkeit
+
+<sup>1</sup> Archivierte Unterlagen sind nach Ablauf der Schutzfristen im Rahmen der Benutzerordnung öffentlich und unentgeltlich zugänglich.
+
+###### § 20 Schutzfristen
+
+<sup>1</sup> Die allgemeine Schutzfrist für Unterlagen beträgt 20 Jahre ab Dossierschluss.
+
+<sup>2</sup> Die Schutzfrist für Unterlagen mit besonders schützenswerten Personendaten beträgt 100 Jahre ab Dossierschluss.
+
+<sup>3</sup> Unterlagen, die vor der Archivierung frei zugänglich waren, bleiben es auch danach.
+
+<sup>4</sup> Betroffene Personen haben Zugang zu ihren eigenen Daten oder können in die Bekanntgabe ihrer eigenen Daten einwilligen.
+
+<sup>5</sup> Auf Gesuch kann die Kirchenvorsteherschaft beziehungsweise der Kirchenrat während laufender Schutzfrist Einsicht in die Unterlagen gewähren, sofern die angeführten Gründe die öffentlichen oder schützenswerten privaten Interessen überwiegen.
+
+###### § 21 Schutz des Archivs
+
+<sup>1</sup> Die Kirchgemeinde beziehungsweise die Landeskirche sorgt für die dauerhafte Erhaltung und Lesbarkeit des Archivguts.
+
+<sup>2</sup> Sie gewährleistet die Authentizität und Integrität des Archivguts.
+
+###### § 22 Verantwortlichkeit
+
+<sup>1</sup> Die Verantwortung für das Archiv trägt die Kirchenvorsteherschaft beziehungsweise der Kirchenrat.
+
+###### § 23 Beauftragung für Archivführung
+
+<sup>1</sup> Die Kirchenvorsteherschaft beziehungsweise der Kirchenrat beauftragt eine Person mit der Archivführung.
+
+<sup>2</sup> Die Kirchenvorsteherschaft beziehungsweise der Kirchenrat kann einzelne Aufgaben Dritten übertragen.
+
+###### § 24 Archivdepot bei Dritten
+
+<sup>1</sup> Die Kirchgemeinde beziehungsweise die Landeskirche kann ihre Archivalien bei Dritten deponieren und diese mit der Führung des Archivs beauftragen. Die Einzelheiten sind in einem Dienstleistungsvertrag zu regeln. Das Archivdepot bleibt Eigentum der Kirchgemeinde.
+
+<sup>2</sup> Die Einrichtung eines Archivdepots einer Kirchgemeinde erfordert die Zustimmung des Kirchenrats.
+
+# 5. Aufgaben des Kirchenrates
+
+###### § 25 Beratung
+
+<sup>1</sup> Der Kirchenrat oder ein von ihm bezeichneter Dritter berät die Kirchgemeinden bei Fragen der Aktenführung und Archivierung.
+
+###### § 26 Visitation
+
+<sup>1</sup> Der Kirchenrat oder ein von ihm bezeichneter Dritter visitiert periodisch die Akten- und Registerführung sowie die Archive der Kirchgemeinden.
+
+# 6. Schlussbestimmungen
+
+###### § 27 Inkraftsetzung
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2019 in Kraft und ersetzt die Verordnung über die Führung der pfarramtlichen Register und die Einrichtung und Verwaltung der Pfarrarchive in den Kirchgemeinden vom 6. Februar 1980.
+
+51/52 2018
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 07.12.2018 | 01.01.2019 | Erstfassung | 51/52 2018 |
