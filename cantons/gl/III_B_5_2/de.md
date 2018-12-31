@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/5/2"
 title: "Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/5/2/versions/1684/show_as_json"
+version: "2019-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/5/2/versions/2076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7087"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung \*
 
 (Kantonale Zivilstandsverordnung)
 
-Vom 10.01.2006 (Stand 01.09.2014)
+Vom 10.01.2006 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -43,7 +43,7 @@ verordnet:
 
 ###### Art. 4 Zivilstandsinspektorat
 
-<sup>1</sup> Der Zivilstands- und Bürgerrechtsdienst amtet als Zivilstandsinspektorat und ist unmittelbar für alle Aufgaben der Aufsichtsbehörde zuständig, soweit nicht ausdrücklich eine andere Behörde oder Instanz bezeichnet ist.
+<sup>1</sup> Das Zivilstandsinspektorat und der Zivilstands- und Bürgerrechtsdienst üben die Aufsicht über das Zivilstandswesen aus, sofern nicht eine andere Behörde oder Stelle hierfür als zuständig bezeichnet ist. \*
 
 # 3. Weitere Bestimmungen
 
@@ -91,6 +91,7 @@ SBE IX/6 276
 | 03.07.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 57 |
+| 18.12.2018 | 01.01.2019 | Art. 4 Abs. 1 | geändert | SBE 2018 51 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -99,6 +100,7 @@ SBE IX/6 276
 | Erlass | 10.01.2006 | 07.05.2006 | Erstfassung | SBE IX/6 276 |
 | Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 2 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 4 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | SBE 2018 51 |
 | Art. 5 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 7 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 8 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 57 |
