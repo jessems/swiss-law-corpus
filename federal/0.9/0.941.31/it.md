@@ -4,817 +4,425 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Convenzione del 15 novembre 1972 concernente il controllo e la punzonatura di lavori in metallo prezioso (con All.)"
 lang: "it"
-version: "2011-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20110803/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20110803-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20190101/it/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20190101-it-xml-1.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.941.31
 
-Convenzione
-concernente il controllo e la punzonatura di lavori
-in metallo prezioso
+RU **1975** 1013; FF **1973** I 1167
+
+Traduzione
+
+Convenzione<br>concernente il controllo e la punzonatura di lavori<br>in metallo prezioso
+
 Conclusa a Vienna il 15 novembre 1972
-Approvata dall’Assemblea federale il 29 novembre 19732
-Ratificata dalla Svizzera con strumento depositato il 1° aprile 19743
+
+Approvata dall’Assemblea federale il 29 novembre 1973[^1]
+
+Ratificata dalla Svizzera con strumento depositato il 1° aprile 1974[^2]
+
 Entrata in vigore per la Svizzera il 27 giugno 1975
+
 Emendata a Ginevra il 9 gennaio 2001
+
 Entrata in vigore il 27 febbraio 2010
 
-(Stato 3 agosto 2011)
+(Stato 1° gennaio 2019)
 
-Preambolo
-La Repubblica d’Austria, la Repubblica di Finlandia, il Regno di Norvegia,
-la Repubblica Portoghese, il Regno di Svezia, la Confederazione Svizzera e
-il Regno Unito di Gran Bretagna e d’Irlanda del Nord,
-desiderosi di agevolare il commercio internazionale di lavori di metalli preziosi pur
-garantendo la protezione del consumatore giustificata per la natura speciale di detti
-lavori,
-considerando che l’armonizzazione internazionale delle norme, regole tecniche e
-linee direttrici concernenti i metodi e le procedure di controllo e di punzonatura dei
-lavori di metalli preziosi costituisce un prezioso contributo alla libera circolazione di
-tali prodotti,
-considerando che la suddetta armonizzazione dovrebbe essere completata da un
-mutuo riconoscimento dei controlli e della punzonatura nonché desiderosi a tal fine
-di promuovere e d’intrattenere una collaborazione tra i loro laboratori di controllo e
-le loro autorità interessate,
-considerato che la punzonatura obbligatoria non è richiesta dagli Stati contraenti e
-che l’utilizzazione dei punzoni conformi alla presente Convenzione per i lavori di
-metalli preziosi è lasciata al libero apprezzamento delle parti,
+*Preambolo*
+
+La Repubblica d’Austria, la Repubblica di Finlandia, il Regno di Norvegia,<br>la Repubblica Portoghese, il Regno di Svezia, la Confederazione Svizzera e<br>il Regno Unito di Gran Bretagna e d’Irlanda del Nord,
+
+desiderosi di agevolare il commercio internazionale di lavori di metalli preziosi pur garantendo la protezione del consumatore giustificata per la natura speciale di detti lavori,
+
+considerando che l’armonizzazione internazionale delle norme, regole tecniche e linee direttrici concernenti i metodi e le procedure di controllo e di punzonatura dei lavori di metalli preziosi costituisce un prezioso contributo alla libera circolazione di tali prodotti,
+
+considerando che la suddetta armonizzazione dovrebbe essere completata da un mutuo riconoscimento dei controlli e della punzonatura nonché desiderosi a tal fine di promuovere e d’intrattenere una collaborazione tra i loro laboratori di controllo e le loro autorità interessate,
+
+considerato che la punzonatura obbligatoria non è richiesta dagli Stati contraenti e che l’utilizzazione dei punzoni conformi alla presente Convenzione per i lavori di metalli preziosi è lasciata al libero apprezzamento delle parti,
+
 hanno convenuto quanto segue:
 
-RU 1975 1013; FF 1973 I 1167
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-RU 1975 1012
-3
-RU 2010 5123
+# I Portata e applicazione
 
-1
+###### Art. 1
 
-0.941.31
+<sup>1.</sup> I lavori controllati e punzonati da un ufficio autorizzato conformemente alle disposizioni della presente Convenzione non saranno sottoposti ad altri controlli o altre punzonature obbligatorie in uno Stato contraente d’importazione, salvo se a scopo di prova saltuaria a tenore dell’articolo 6.
 
-Moneta. Pesi e misure. Metalli preziosi
+<sup>2.</sup> Nessuna disposizione della presente Convenzione obbliga uno Stato contraente ad autorizzare l’importazione o la vendita di lavori in metallo prezioso che non sono ammessi dalla sua legislazione o non soddisfano i titoli nazionali.
 
-I Portata e applicazione
-Art. 1
-1. I lavori controllati e punzonati da un ufficio autorizzato conformemente alle
-disposizioni della presente Convenzione non saranno sottoposti ad altri controlli o
-altre punzonature obbligatorie in uno Stato contraente d’importazione, salvo se a
-scopo di prova saltuaria a tenore dell’articolo 6.
-2. Nessuna disposizione della presente Convenzione obbliga uno Stato contraente
-ad autorizzare l’importazione o la vendita di lavori in metallo prezioso che non sono
-ammessi dalla sua legislazione o non soddisfano i titoli nazionali.
-Art. 2
-Giusta la presente Convenzione s’intendono per «lavori in metallo prezioso» i lavori
-in platino, in oro, in palladio, in argento o in leghe di questi metalli come definiti
-nell’allegato I.
-Art. 3
-1. Per essere ammessi al beneficio delle disposizioni dell’articolo 1, i lavori in
-metallo prezioso devono:
-a)
+###### Art. 2
 
-essere sottoposti a un ufficio di controllo dei metalli preziosi riconosciuto,
-designato conformemente all’articolo 5;
+Giusta la presente Convenzione s’intendono per «lavori in metallo prezioso» i lavori in platino, in oro, in palladio, in argento o in leghe di questi metalli come definiti nell’allegato I.
 
-b)
+###### Art. 3
 
-soddisfare alle esigenze tecniche di cui all’allegato I;
+<sup>1.</sup>
 
-c)
+Per essere ammessi al beneficio delle disposizioni dell’articolo 1, i lavori in metallo prezioso devono:
 
-essere controllati secondo le norme e le procedure stabilite nell’allegato II;
+- a) essere sottoposti a un ufficio di controllo dei metalli preziosi riconosciuto, designato conformemente all’articolo 5;
+- b) soddisfare alle esigenze tecniche di cui all’allegato I;
+- c) essere controllati secondo le norme e le procedure stabilite nell’allegato II;
+- d) provvisti di punzoni prescritti nell’allegato II.
 
-d)
+<sup>2.</sup> Non beneficiano delle disposizioni dell’articolo 1 i lavori in metallo prezioso un cui punzone, apposto conformemente all’allegato II, sia stato modificato o cancellato.
 
-provvisti di punzoni prescritti nell’allegato II.
+###### Art. 4
 
-2. Non beneficiano delle disposizioni dell’articolo 1 i lavori in metallo prezioso un
-cui punzone, apposto conformemente all’allegato II, sia stato modificato o cancellato.
-Art. 4
-Gli Stati contraenti non sono obbligati ad applicare le disposizioni del paragrafo 1
-dell’articolo 1 ai lavori in metallo prezioso che, dopo essere stati presentati a un
-Ufficio riconosciuto di controllo dei metalli preziosi e controllati e punzonati conformemente all’articolo 3, sono stati modificati mediante aggiunta di parti suppletive
-oppure in altro modo.
+Gli Stati contraenti non sono obbligati ad applicare le disposizioni del paragrafo 1 dell’articolo 1 ai lavori in metallo prezioso che, dopo essere stati presentati a un Ufficio riconosciuto di controllo dei metalli preziosi e controllati e punzonati conformemente all’articolo 3, sono stati modificati mediante aggiunta di parti suppletive oppure in altro modo.
 
-II Controllo e sanzioni
-Art. 5
-1. Ogni Stato contraente designa uno o più uffici di controllo e di punzonatura dei
-lavori di metalli preziosi autorizzati, conformemente all’allegato II.
-2
+# II Controllo e sanzioni
 
-Controllo e punzonatura di lavori in metallo prezioso
+###### Art. 5
 
-0.941.31
+<sup>1.</sup> Ogni Stato contraente designa uno o più uffici di controllo e di punzonatura dei lavori di metalli preziosi autorizzati, conformemente all’allegato II.
 
-2. Per fruire dell’autorizzazione gli uffici di controllo devono soddisfare le seguenti
-condizioni:
-–
+<sup>2.</sup>
 
-disporre del personale, dei mezzi e degli equipaggiamenti necessari;
+Per fruire dell’autorizzazione gli uffici di controllo devono soddisfare le seguenti condizioni:
 
-–
+- – disporre del personale, dei mezzi e degli equipaggiamenti necessari;
+- – disporre di competenza tecnica e probità professionale;
+- – disporre, per lo svolgimento dei compiti previsti dalla Convenzione, di personale amministrativo e tecnico che non dipende da nessuna cerchia o nessun gruppo di persone direttamente o indirettamente interessati alla questione;
+- – vincolare il loro personale al segreto professionale.
 
-disporre di competenza tecnica e probità professionale;
+<sup>3.</sup> Ciascuno Stato contraente notifica allo Stato depositario gli uffici di controllo dei metalli preziosi riconosciuti e da esso designati, i loro punzoni di controllo e, all’occorrenza, la revoca dell’autorizzazione rilasciata a qualsiasi ufficio designato precedentemente. Lo Stato depositario ne fa immediatamente notifica a tutti gli altri Stati contraenti.
 
-–
+###### Art. 6
 
-disporre, per lo svolgimento dei compiti previsti dalla Convenzione, di
-personale amministrativo e tecnico che non dipende da nessuna cerchia o
-nessun gruppo di persone direttamente o indirettamente interessati alla questione;
+Le disposizioni della presente Convenzione non infirmano la facoltà di uno Stato contraente di effettuare prove saltuarie su lavori in metallo prezioso recanti i punzoni previsti nella presente Convenzione. Tali prove non devono essere effettuate in modo da intralciare indebitamente l’importazione o la vendita di articoli di metallo prezioso punzonati conformemente alle disposizioni della Convenzione.
 
-–
+###### Art. 7
 
-vincolare il loro personale al segreto professionale.
+Con la presente Convenzione, gli Stati contraenti autorizzano lo Stato depositario a registrare il punzone comune descritto nell’allegato II in qualità di punzone nazionale di ciascun Stato contraente presso l’Organizzazione mondiale della proprietà intellettuale (OMPI), conformemente alla Convenzione di Parigi per la protezione della proprietà industriale[^3]. Lo Stato depositario procede alla stessa stregua riguardo a uno Stato contraente per il quale la presente Convenzione entra in vigore in data successiva o, se del caso, riguardo a uno Stato aderente.
 
-3. Ciascuno Stato contraente notifica allo Stato depositario gli uffici di controllo dei
-metalli preziosi riconosciuti e da esso designati, i loro punzoni di controllo e, all’occorrenza, la revoca dell’autorizzazione rilasciata a qualsiasi ufficio designato precedentemente. Lo Stato depositario ne fa immediatamente notifica a tutti gli altri Stati
-contraenti.
-Art. 6
-Le disposizioni della presente Convenzione non infirmano la facoltà di uno Stato
-contraente di effettuare prove saltuarie su lavori in metallo prezioso recanti i punzoni
-previsti nella presente Convenzione. Tali prove non devono essere effettuate in
-modo da intralciare indebitamente l’importazione o la vendita di articoli di metallo
-prezioso punzonati conformemente alle disposizioni della Convenzione.
-Art. 7
-Con la presente Convenzione, gli Stati contraenti autorizzano lo Stato depositario a
-registrare il punzone comune descritto nell’allegato II in qualità di punzone nazionale di ciascun Stato contraente presso l’Organizzazione mondiale della proprietà
-intellettuale (OMPI), conformemente alla Convenzione di Parigi per la protezione
-della proprietà industriale4. Lo Stato depositario procede alla stessa stregua riguardo
-a uno Stato contraente per il quale la presente Convenzione entra in vigore in data
-successiva o, se del caso, riguardo a uno Stato aderente.
-Art. 8
-1. Ciascuno Stato contraente deve avere e mantenere in vigore una legislazione che
-vieti, sotto pena di sanzione, qualsiasi contraffazione o modificazione non autorizzata o qualsiasi uso abusivo del Punzone Comune previsto nella presente Convenzione o e i punzoni degli uffici di controllo dei metalli preziosi riconosciuti, per i
-quali è stata fatta notificazione conformemente al paragrafo 3 dell’articolo 5, come
-anche per qualsiasi modificazione non autorizzata recata al lavoro o qualsiasi modificazione o cancellazione dell’indicazione del titolo o del punzone di responsabilità,
-dopo che sia stata apposto il Punzone Comune.
+###### Art. 8
 
-4
+<sup>1.</sup> Ciascuno Stato contraente deve avere e mantenere in vigore una legislazione che vieti, sotto pena di sanzione, qualsiasi contraffazione o modificazione non autorizzata o qualsiasi uso abusivo del Punzone Comune previsto nella presente Convenzione o e i punzoni degli uffici di controllo dei metalli preziosi riconosciuti, per i quali è stata fatta notificazione conformemente al paragrafo 3 dell’articolo 5, come anche per qualsiasi modificazione non autorizzata recata al lavoro o qualsiasi modificazione o cancellazione dell’indicazione del titolo o del punzone di responsabilità, dopo che sia stata apposto il Punzone Comune.
 
-RS 0.232.04
+<sup>2.</sup> Ciascuno Stato contraente apre il perseguimento, in applicazione di detta legislazione, quando un altro Stato contraente accerta con prova sufficiente o gli comunica la contraffazione o l’uso abusivo del Punzone Comune o di punzoni degli uffici di controllo riconosciuti o ancora la modificazione non autorizzata recata al lavoro o la modificazione o cancellazione dell’indicazione del titolo o del punzone di responsabilità dopo che sia stato apposto il Punzone Comune. Ove appare più adeguato, possono essere prese delle misure pertinenti.
 
-3
+###### Art. 9
 
-0.941.31
+<sup>1.</sup> Se uno Stato contraente d’importazione o uno degli uffici di controllo dei metalli preziosi riconosciuti ha motivo di ritenere che un ufficio di controllo dei metalli preziosi di uno Stato contraente d’esportazione abbia posto il Punzone Comune senza conformarsi alle disposizioni pertinenti della presente Convenzione, l’ufficio di controllo autorizzato ad apporre i punzoni è immediatamente consultato e deve prestare senza indugio tutta l’assistenza necessaria al fine di un’indagine sul caso. Se è impossibile trovare un accordo soddisfacente, l’una o l’altra parte può sottoporre il caso al Comitato permanente mediante notificazione rivolta al presidente. All’occorrenza il Comitato permanente si riunisce su convocazione del presidente.
 
-Moneta. Pesi e misure. Metalli preziosi
+<sup>2.</sup> Se un caso è portato davanti al Comitato permanente in virtù del paragrafo 1 dopo aver dato alle parti interessate la possibilità di essere udite, detto Comitato può presentare raccomandazioni sui provvedimenti adeguati da prendersi.
 
-2. Ciascuno Stato contraente apre il perseguimento, in applicazione di detta legislazione, quando un altro Stato contraente accerta con prova sufficiente o gli comunica
-la contraffazione o l’uso abusivo del Punzone Comune o di punzoni degli uffici di
-controllo riconosciuti o ancora la modificazione non autorizzata recata al lavoro o la
-modificazione o cancellazione dell’indicazione del titolo o del punzone di responsabilità dopo che sia stato apposto il Punzone Comune. Ove appare più adeguato,
-possono essere prese delle misure pertinenti.
-Art. 9
-1. Se uno Stato contraente d’importazione o uno degli uffici di controllo dei metalli
-preziosi riconosciuti ha motivo di ritenere che un ufficio di controllo dei metalli
-preziosi di uno Stato contraente d’esportazione abbia posto il Punzone Comune
-senza conformarsi alle disposizioni pertinenti della presente Convenzione, l’ufficio
-di controllo autorizzato ad apporre i punzoni è immediatamente consultato e deve
-prestare senza indugio tutta l’assistenza necessaria al fine di un’indagine sul caso. Se
-è impossibile trovare un accordo soddisfacente, l’una o l’altra parte può sottoporre il
-caso al Comitato permanente mediante notificazione rivolta al presidente.
-All’occorrenza il Comitato permanente si riunisce su convocazione del presidente.
-2. Se un caso è portato davanti al Comitato permanente in virtù del paragrafo 1
-dopo aver dato alle parti interessate la possibilità di essere udite, detto Comitato può
-presentare raccomandazioni sui provvedimenti adeguati da prendersi.
-3. Se, entro un termine congruo, non è stata osservata una raccomandazione giusta il
-paragrafo 2, oppure se il Comitato permanente non ha potuto adottare una raccomandazione, lo Stato contraente d’importazione può introdurre misure supplementari di vigilanza giudicate necessarie riguardo ai lavori in metallo prezioso
-punzonati dall’ufficio di controllo di cui si tratta e importati sul suo territorio; esso
-ha parimente il diritto di non ammettere temporaneamente siffatti lavori. Queste
-misure sono notificate immediatamente agli altri Stati contraenti e devono essere
-rivedute periodicamente dal Comitato permanente.
-4. Se esistono prove di impiego abusivo, ripetuto e grave del Punzone Comune, lo
-Stato contraente d’importazione può temporaneamente rifiutare di accettare lavori
-recanti il punzone di controllo dell’ufficio in causa, siano detti lavori controllati,
-punzonati o no, conformemente alla presente Convenzione. In siffatto caso, lo Stato
-contraente d’importazione avvisa immediatamente tutti gli altri Stati contraenti; il
-Comitato permanente si riunirà entro un mese per esaminare il problema.
+<sup>3.</sup> Se, entro un termine congruo, non è stata osservata una raccomandazione giusta il paragrafo 2, oppure se il Comitato permanente non ha potuto adottare una raccomandazione, lo Stato contraente d’importazione può introdurre misure supplementari di vigilanza giudicate necessarie riguardo ai lavori in metallo prezioso punzonati dall’ufficio di controllo di cui si tratta e importati sul suo territorio; esso ha parimente il diritto di non ammettere temporaneamente siffatti lavori. Queste misure sono notificate immediatamente agli altri Stati contraenti e devono essere rivedute periodicamente dal Comitato permanente.
 
-III Comitato permanente e emendamenti
-Art. 10
-1. Con la presente Convenzione è istituito un Comitato permanente nel quale ciascuno Stato è rappresentato e dispone di un voto.
+<sup>4.</sup> Se esistono prove di impiego abusivo, ripetuto e grave del Punzone Comune, lo Stato contraente d’importazione può temporaneamente rifiutare di accettare lavori recanti il punzone di controllo dell’ufficio in causa, siano detti lavori controllati, punzonati o no, conformemente alla presente Convenzione. In siffatto caso, lo Stato contraente d’importazione avvisa immediatamente tutti gli altri Stati contraenti; il Comitato permanente si riunirà entro un mese per esaminare il problema.
 
-4
+# III Comitato permanente e emendamenti
 
-Controllo e punzonatura di lavori in metallo prezioso
+###### Art. 10
 
-0.941.31
+<sup>1.</sup> Con la presente Convenzione è istituito un Comitato permanente nel quale ciascuno Stato è rappresentato e dispone di un voto.
 
-2. Il Comitato permanente ha le attribuzioni seguenti:
-–
+<sup>2.</sup>
 
-studiare e riconsiderare il funzionamento della presente Convenzione;
+Il Comitato permanente ha le attribuzioni seguenti:
 
-–
+- – studiare e riconsiderare il funzionamento della presente Convenzione;
+- – riconsiderare e, se necessario, proporre emendamenti degli allegati alla presente Convenzione;
+- – decidere in merito alle questioni tecniche conformemente alle disposizioni degli allegati;
+- – promuovere e intrattenere la cooperazione tecnica ed amministrativa fra gli Stati contraenti nel campo inerente alla presente Convenzione;
+- – studiare i provvedimenti volti a garantire un’interpretazione e un’applicazione uniforme delle disposizioni della presente Convenzione;
+- – promuovere un’adeguata protezione dei punzoni contro la contraffazione e l’uso abusivo;
+- – elaborare raccomandazioni in merito ai casi sottopostigli in virtù delle disposizioni del paragrafo 2 dell’articolo 9 o per la composizione di qualsiasi controversia intervenuta nell’applicazione della presente Convenzione;
+- – esaminare se i dispositivi di uno Stato che desideri aderire alla presente Convenzione soddisfano le esigenze della stessa e dei suoi allegati e presentare di un rapporto in merito, all’attenzione degli Stati contraenti.
 
-riconsiderare e, se necessario, proporre emendamenti degli allegati alla presente Convenzione;
+<sup>3.</sup> Il Comitato permanente adotta le norme di procedura che disciplinano le riunioni e la convocazione. Esso si riunisce almeno una volta all’anno.
 
-–
+<sup>4.</sup> Le decisioni del Comitato permanente concernenti le questioni tecniche di cui al paragrafo 2 del presente articolo devono essere adottate all’unanimità.
 
-decidere in merito alle questioni tecniche conformemente alle disposizioni
-degli allegati;
+<sup>5.</sup> Il Comitato permanente può presentare raccomandazioni riguardanti qualsiasi problema in rapporto con l’attuazione della presente Convenzione oppure fare proposte d’emendamento della stessa. Tali raccomandazioni o proposte sono trasmesse allo Stato depositario che ne dà notificazione a tutti gli Stati contraenti.
 
-–
+###### Art. 11
 
-promuovere e intrattenere la cooperazione tecnica ed amministrativa fra gli
-Stati contraenti nel campo inerente alla presente Convenzione;
+**Emendamento della Convenzione**
 
-–
+<sup>1.</sup> Se lo Stato depositario riceve dal Comitato permanente una proposta di modificazione degli articoli della Convenzione o una proposta d’emendamento della Convenzione da parte di uno Stato contraente, lo Stato depositario la sottopone per approvazione a tutti gli Stati contraenti.
 
-studiare i provvedimenti volti a garantire un’interpretazione e un’applicazione uniforme delle disposizioni della presente Convenzione;
+<sup>2.</sup> Se, entro tre mesi a contare dalla data in cui una proposta d’emendamento è stata sottoposta conformemente al paragrafo 1, uno Stato contraente chiede l’apertura di negoziati su detta proposta, lo Stato depositario prende le disposizioni necessarie.
 
-–
+<sup>3.</sup> Con riserva dell’accettazione da parte degli Stati contraenti un emendamento alla presente Convenzione, entra in vigore un mese dopo il deposito dell’ultimo strumento d’accettazione salvo se nell’emendamento stesso è prevista un’altra data. Gli strumenti d’accettazione sono depositati presso lo Stato depositario che ne fa notificazione a tutti gli Stati contraenti.
 
-promuovere un’adeguata protezione dei punzoni contro la contraffazione e
-l’uso abusivo;
+**Emendamenti degli allegati**
 
-–
+<sup>4.</sup> Quando il Comitato permanente propone un emendamento degli allegati alla Convenzione, lo Stato depositario lo notifica a tutti gli Stati contraenti.
 
-elaborare raccomandazioni in merito ai casi sottopostigli in virtù delle disposizioni del paragrafo 2 dell’articolo 9 o per la composizione di qualsiasi controversia intervenuta nell’applicazione della presente Convenzione;
+<sup>5.</sup> Gli emendamenti degli allegati entrano in vigore sei mesi dopo la data alla quale lo Stato depositario ha provveduto alla notifica, salvo se un’obiezione è stata sollevata dal governo d’uno Stato depositario o se l’emendamento prevede una data d’entrata in vigore ulteriore.
 
-–
+# IV Disposizioni finali
 
-esaminare se i dispositivi di uno Stato che desideri aderire alla presente
-Convenzione soddisfano le esigenze della stessa e dei suoi allegati e presentare di un rapporto in merito, all’attenzione degli Stati contraenti.
+## Adesione
 
-3. Il Comitato permanente adotta le norme di procedura che disciplinano le riunioni
-e la convocazione. Esso si riunisce almeno una volta all’anno.
-4. Le decisioni del Comitato permanente concernenti le questioni tecniche di cui al
-paragrafo 2 del presente articolo devono essere adottate all’unanimità.
-5. Il Comitato permanente può presentare raccomandazioni riguardanti qualsiasi
-problema in rapporto con l’attuazione della presente Convenzione oppure fare proposte d’emendamento della stessa. Tali raccomandazioni o proposte sono trasmesse
-allo Stato depositario che ne dà notificazione a tutti gli Stati contraenti.
-Art. 11
-Emendamento della Convenzione
-1. Se lo Stato depositario riceve dal Comitato permanente una proposta di modificazione degli articoli della Convenzione o una proposta d’emendamento della
-Convenzione da parte di uno Stato contraente, lo Stato depositario la sottopone per
-approvazione a tutti gli Stati contraenti.
-2. Se, entro tre mesi a contare dalla data in cui una proposta d’emendamento è stata
-sottoposta conformemente al paragrafo 1, uno Stato contraente chiede l’apertura di
-negoziati su detta proposta, lo Stato depositario prende le disposizioni necessarie.
-3. Con riserva dell’accettazione da parte degli Stati contraenti un emendamento alla
-presente Convenzione, entra in vigore un mese dopo il deposito dell’ultimo strumento d’accettazione salvo se nell’emendamento stesso è prevista un’altra data. Gli
-strumenti d’accettazione sono depositati presso lo Stato depositario che ne fa notificazione a tutti gli Stati contraenti.
-5
+###### Art. 12
 
-0.941.31
+<sup>1.</sup> Qualsiasi Stato membro dell’Organizzazione delle Nazioni Unite o membro di un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare o partecipante allo statuto della Corte internazionale di giustizia che disponga dei mezzi per il controllo e la punzonatura di lavori in metallo prezioso necessari per conformarsi alle esigenze della presente Convenzione e dei suoi allegati può aderirvi, su invito degli Stati contraenti che sarà trasmesso dal Governo depositario.
 
-Moneta. Pesi e misure. Metalli preziosi
+<sup>2.</sup> I governi degli Stati contraenti notificano entro quattro mesi dal ricevimento della domanda trasmessa dallo Stato depositario se accettano o meno l’invito. Senza un riscontro governativo entro tale termine, l’invito è considerato accolto.
 
-Emendamenti degli allegati
-4. Quando il Comitato permanente propone un emendamento degli allegati alla
-Convenzione, lo Stato depositario lo notifica a tutti gli Stati contraenti.
-5. Gli emendamenti degli allegati entrano in vigore sei mesi dopo la data alla quale
-lo Stato depositario ha provveduto alla notifica, salvo se un’obiezione è stata sollevata dal governo d’uno Stato depositario o se l’emendamento prevede una data
-d’entrata in vigore ulteriore.
+<sup>3.</sup> I Governi degli Stati contraenti, per decidere di invitare uno Stato ad aderire, si fondano essenzialmente sul rapporto menzionato nel paragrafo 2 dell’articolo 10.
 
-IV Disposizioni finali
-Adesione
-Art. 12
-1. Qualsiasi Stato membro dell’Organizzazione delle Nazioni Unite o membro di
-un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare o
-partecipante allo statuto della Corte internazionale di giustizia che disponga dei
-mezzi per il controllo e la punzonatura di lavori in metallo prezioso necessari per
-conformarsi alle esigenze della presente Convenzione e dei suoi allegati può aderirvi, su invito degli Stati contraenti che sarà trasmesso dal Governo depositario.
-2. I governi degli Stati contraenti notificano entro quattro mesi dal ricevimento della
-domanda trasmessa dallo Stato depositario se accettano o meno l’invito. Senza un
-riscontro governativo entro tale termine, l’invito è considerato accolto.
-3. I Governi degli Stati contraenti, per decidere di invitare uno Stato ad aderire, si
-fondano essenzialmente sul rapporto menzionato nel paragrafo 2 dell’articolo 10.
-4. Lo stato invitato può aderire alla presente Convenzione depositando lo strumento
-d’adesione presso lo Stato depositario che ne dà notifica a tutti gli altri Stati contraenti. L’adesione esplica i suoi effetti tre mesi dopo il deposito di questo strumento.
-Art. 13
-1. Il governo di ogni Stato firmatario o aderente può, all’atto del deposito dello
-strumento di ratificazione o di adesione o successivamente in qualsiasi momento,
-presentare una dichiarazione scritta allo Stato depositario secondo cui la presente
-Convenzione s’applica a tutti o parte dei territori designati in detta dichiarazione per
-quali esso si cura dei rapporti esterni. Siffatta dichiarazione è comunicata dallo Stato
-depositario ai governi di tutti gli altri Stati contraenti.
-2. Se detta dichiarazione è fatta al momento del deposito dello strumento di ratificazione o d’adesione, la presente Convenzione entra in vigore per quanto concerne
-detti territori alla stessa data in cui la Convenzione entra in vigore per lo Stato che ha
-presentato la dichiarazione. In tutti gli altri casi, la Convenzione entra in vigore per
-questi territori tre mesi dopo ricevimento della dichiarazione da parte dello Stato
-depositario.
+<sup>4.</sup> Lo stato invitato può aderire alla presente Convenzione depositando lo strumento d’adesione presso lo Stato depositario che ne dà notifica a tutti gli altri Stati contraenti. L’adesione esplica i suoi effetti tre mesi dopo il deposito di questo strumento.
 
-6
+###### Art. 13
 
-Controllo e punzonatura di lavori in metallo prezioso
+<sup>1.</sup> Il governo di ogni Stato firmatario o aderente può, all’atto del deposito dello strumento di ratificazione o di adesione o successivamente in qualsiasi momento, presentare una dichiarazione scritta allo Stato depositario secondo cui la presente Convenzione s’applica a tutti o parte dei territori designati in detta dichiarazione per quali esso si cura dei rapporti esterni. Siffatta dichiarazione è comunicata dallo Stato depositario ai governi di tutti gli altri Stati contraenti.
 
-0.941.31
+<sup>2.</sup> Se detta dichiarazione è fatta al momento del deposito dello strumento di ratificazione o d’adesione, la presente Convenzione entra in vigore per quanto concerne detti territori alla stessa data in cui la Convenzione entra in vigore per lo Stato che ha presentato la dichiarazione. In tutti gli altri casi, la Convenzione entra in vigore per questi territori tre mesi dopo ricevimento della dichiarazione da parte dello Stato depositario.
 
-3. L’applicazione della presente Convenzione a tutti o parte dei territori di cui si
-tratta può essere disdetta dal governo dello Stato che ha presentato la dichiarazione
-menzionata al paragrafo 1 mediante un preavviso scritto di tre mesi inoltrato allo
-Stato depositario che ne fa notificazione a tutti gli altri Stati contraenti.
-Ritiro
-Art. 14
-Ciascuno Stato contraente può ritirarsi dalla presente Convenzione mediante un
-preavviso scritto di dodici mesi dato allo Stato depositario che ne trasmette la notificazione a tutti gli Stati contraenti oppure conformandosi ad altre condizioni convenute dagli Stati contraenti. Ciascuno Stato contraente s’impegna, in caso di ritiro
-dalla Convenzione, a cessare, a ritiro avvenuto, qualsiasi utilizzazione del Punzone
-Comune.
-Ratifica
-Art. 15
-1. La presente Convenzione deve essere ratificata dagli Stati firmatari. Gli strumenti
-di ratificazione vanno depositati presso lo Stato depositario che ne fa notifica a tutti
-gli altri Stati firmatari.
-2. La presente Convenzione entra in vigore quattro mesi dopo il deposito del quarto
-strumento di ratificazione. Riguardo qualsiasi altro Stato firmatario che deponesse il
-proprio strumento di ratificazione ulteriormente, la presente Convenzione entra in
-vigore due mesi dopo la data del deposito ma non prima la scadenza del periodo di
-quattro mesi surriferito.
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
-Fatto a Vienna il 15 novembre 1972, in francese ed in inglese, entrambi i testi
-facenti parimente fede, in un unico esemplare depositato presso il governo della
-Svezia che ne trasmette copia certificata conforme a tutti gli altri Stati firmatari e
-aderenti.
+<sup>3.</sup> L’applicazione della presente Convenzione a tutti o parte dei territori di cui si tratta può essere disdetta dal governo dello Stato che ha presentato la dichiarazione menzionata al paragrafo 1 mediante un preavviso scritto di tre mesi inoltrato allo Stato depositario che ne fa notificazione a tutti gli altri Stati contraenti.
+
+## Ritiro
+
+###### Art. 14
+
+Ciascuno Stato contraente può ritirarsi dalla presente Convenzione mediante un preavviso scritto di dodici mesi dato allo Stato depositario che ne trasmette la notificazione a tutti gli Stati contraenti oppure conformandosi ad altre condizioni convenute dagli Stati contraenti. Ciascuno Stato contraente s’impegna, in caso di ritiro dalla Convenzione, a cessare, a ritiro avvenuto, qualsiasi utilizzazione del Punzone Comune.
+
+## Ratifica
+
+###### Art. 15
+
+<sup>1.</sup> La presente Convenzione deve essere ratificata dagli Stati firmatari. Gli strumenti di ratificazione vanno depositati presso lo Stato depositario che ne fa notifica a tutti gli altri Stati firmatari.
+
+<sup>2.</sup> La presente Convenzione entra in vigore quattro mesi dopo il deposito del quarto strumento di ratificazione. Riguardo qualsiasi altro Stato firmatario che deponesse il proprio strumento di ratificazione ulteriormente, la presente Convenzione entra in vigore due mesi dopo la data del deposito ma non prima la scadenza del periodo di quattro mesi surriferito.
+
+*In fede di che,* i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
+
+Fatto a Vienna il 15 novembre 1972, in francese ed in inglese, entrambi i testi facenti parimente fede, in un unico esemplare depositato presso il governo della Svezia che ne trasmette copia certificata conforme a tutti gli altri Stati firmatari e aderenti.
+
 (Seguono le firme)
 
-7
+Allegato I
 
-0.941.31
+# Definizioni ed esigenze tecniche
 
-Moneta. Pesi e misure. Metalli preziosi
-
-Allegato I5
-
-Definizioni ed esigenze tecniche
-1
-
-Definizioni
+## 1 Definizioni
 
 Ai fini della presente Convenzione valgono le seguenti definizioni:
-1.1
 
-Metalli preziosi
+### 1.1 Metalli preziosi
 
-Metalli preziosi sono il platino, l’oro, il palladio e l’argento. Il platino è il più prezioso dei metalli, seguito dall’oro, dal palladio e dall’argento.
-1.2
+Metalli preziosi sono il platino, l’oro, il palladio e l’argento. Il platino è il più prezioso dei metalli, seguito dall’oro, dal palladio e dell’argento.
 
-Lega di metalli preziosi
+### 1.2 Lega di metallo prezioso
 
-Una lega di metalli preziosi è una soluzione solida contenente almeno un metallo
-prezioso.
-1.3
+Una lega di metallo prezioso è una soluzione solida contenente almeno un metallo prezioso.
 
-Lavoro in metallo prezioso
+### 1.3 Lavoro in metallo prezioso
 
-Un lavoro in metallo prezioso è un articolo di gioielleria, oreficeria, orologeria
-oppure ogni altro oggetto fabbricato, interamente o in parte, con metalli preziosi o
-leghe di metalli preziosi. «In parte» significa che il lavoro in metallo prezioso può
-contenere:
-i) parti non metalliche;
-ii) parti in metallo comune (vile),
-per motivi tecnici o a scopo decorativo. Un lavoro in metallo prezioso che contiene
-parti in metallo comune a scopo decorativo, è chiamato «lavoro plurimetallico».
-1.4
+Un lavoro in metallo prezioso è un articolo di gioielleria, oreficeria, orologeria oppure ogni altro oggetto fabbricato, interamente o in parte, con metallo prezioso o lega di metallo prezioso. «In parte» significa che il lavoro in metallo prezioso può contenere:
 
-Titolo
+- i) parti non metalliche;
+- ii) parti in metallo comune per motivi tecnici e/o a scopo decorativo (v. punto 1.5).
 
-Il titolo è la proporzione, espressa in millesimi, del metallo prezioso dichiarato
-rispetto al peso della lega.
-1.5
+### 1.4 Lavoro misto di metalli preziosi
 
-Indicazione di titolo
+Un lavoro misto di metalli preziosi è un articolo costituito da due o più leghe di metallo prezioso.
 
-L’indicazione di titolo è la proporzione minima, espressa in millesimi, del metallo
-prezioso dichiarato rispetto al peso della lega.
-1.6
+### 1.5 Lavoro plurimetallico
 
-Rivestimento o placcatura
+Un lavoro plurimetallico è composto da parti in metallo prezioso e parti in metallo non prezioso.
 
-Un rivestimento o placcatura consiste in uno o più strati di:
-i)
+### 1.6 Titolo
 
-metallo prezioso (o lega di metalli preziosi);
+Il titolo è la proporzione, espressa in millesimi, del metallo prezioso dichiarato rispetto al peso della lega.
 
-ii)
+### 1.7 Titolo legale
 
-metallo comune (o lega di metalli comuni);
+Il titolo legale è la proporzione minima, espressa in millesimi, del metallo prezioso dichiarato rispetto al peso della lega.
 
-iii) sostanza non metallica;
+### 1.8 Rivestimento / placcatura
 
-5
+Un rivestimento o placcatura consiste in uno o più strati di materiale, autorizzato dal Comitato permanente, applicato sulla totalità o su parte di un lavoro in metallo prezioso, per esempio mediante un procedimento chimico, elettrochimico, meccanico o fisico.
 
-8
+### 1.9 Metalli comuni
 
-Nuovo testo giusta la mod. adottata dal Comitato permanente l’11 ott. 2010, in vigore
-dal 3 ago. 2011 (RU 2011 3241 3785).
+Per metalli comuni s’intendono tutti i metalli, ad eccezione di platino, oro, palladio e argento.
 
-Controllo e punzonatura di lavori in metallo prezioso
+### 1.10 Saggio
 
-0.941.31
+Un saggio è un’analisi quantitativa di una lega di metallo prezioso mediante un metodo definito al punto 3.2 dell’allegato II.
 
-applicato sulla totalità o su parte di un oggetto, per esempio mediante un procedimento chimico, elettrochimico, meccanico o fisico.
-1.7
+### 1.11 Altre definizioni e dettagli supplementari
 
-Metalli comuni
+Il Comitato permanente può decidere altre definizioni e dettagli supplementari.
 
-Per metalli comuni s’intendono tutti i metalli, ad eccezione di platino, oro, palladio e
-argento.
-1.8
+## 2 Esigenze tecniche
 
-Altre definizioni
-
-Il Comitato permanente può decidere altre definizioni.
-
-2
-
-Esigenze tecniche
-
-2.1
+### 2.1 Lavori non coperti dalla Convenzione
 
 La Convenzione non si applica:
 
-a)
+- a) ai lavori fabbricati con leghe con un titolo non definito dal Comitato permanente;
+- b) ai lavori destinati a uso medico, dentario, veterinario, scientifico o tecnico;
+- c) alle monete a corso legale;
+- d) a parti o prodotti semilavorati incompleti (p.es. parti metalliche o rivestimenti di superficie);
+- e) ai materiali grezzi quali barre, placche, fili e tubi;
+- f) ai lavori in metallo comune ricoperti da metalli preziosi;
+- g) a ogni altro lavoro oggetto di una decisione da parte del Comitato permanente.
 
-ai lavori fabbricati con leghe con un titolo inferiore a 850 per il platino, 375
-per l’oro, 500 per il palladio e 800 per l’argento;
+Di conseguenza, i lavori di cui alle lettere da a)–g) non possono essere marcati con il Punzone Comune.
 
-b)
+### 2.2 Titoli legali ammessi dalla Convenzione:
 
-agli articoli destinati ad uso medico, dentario, veterinario, scientifico o tecnico;
+Fatto salvo l’articolo 1 punto 2 della Convenzione, i titoli legali ammessi dalla Convenzione sono quelli definiti dal Comitato permanente.
 
-c)
+### 2.3 Tolleranza
 
-a monete a corso legale;
+Nessuna tolleranza negativa è ammessa per il titolo legale indicato sui lavori.
 
-d)
+### 2.4 Uso della saldatura
 
-a parti o prodotti semilavorati incompleti (p.es. parti metalliche o rivestimenti di superficie);
+- 2.4.1
+  Principi:
+  - a) la saldatura può essere usata solo per l’assemblaggio;
+  - b) il titolo legale della saldatura deve corrispondere a quello del lavoro;
+  - c) se viene usata una saldatura con un titolo legale inferiore, l’intero lavoro deve recare un titolo legale ammesso.
+- 2.4.2 Il Comitato permanente definisce le eccezioni pratiche a questi principi e gli altri metodi di assemblaggio.
 
-e)
+### 2.5 Uso di parti in metallo comune e di parti non metalliche nei lavori in metalli preziosi
 
-ai materiali grezzi quali barre, placche, fili e tubi;
+- 2.5.1
+  Nei lavori in metallo prezioso sono ammesse parti in metallo comune e parti non metalliche per svolgere funzioni meccaniche per le quali i metalli preziosi sono inadeguati in termini di resistenza e durabilità, alle seguenti condizioni:
+  - a) quando sono visibili, le parti in metallo comune e le materie non metalliche si distinguono chiaramente dal metallo prezioso attraverso il colore;
+  - b) non sono né placcate né trattate per conferirgli l’apparenza del metallo prezioso;
+  - c) non servono né da rinforzo né per appesantire o riempire un lavoro;
+  - d) se possibile, le parti in metallo comune sono marcate con l’indicazione «METAL».
+- 2.5.2 Il Comitato permanente può decidere altri dettagli o eccezioni riguardanti le parti in metallo comune e le parti e sostanze non metalliche.
 
-f)
+### 2.6 Lavori plurimetallici
 
-ai lavori in metallo comune ricoperti da metalli preziosi;
+- 2.6.1
+  Nei lavori in metallo prezioso è lecito utilizzare parti in metallo comune e parti non metalliche a scopi decorativi, alle seguenti condizioni:
+  - a) le parti in metallo comune e le parti non metalliche sono chiaramente visibili attraverso la loro ampiezza;
+  - b) si distinguono chiaramente dal metallo prezioso attraverso il colore (ossia non sono né placcate né trattate per conferirgli l’apparenza del metallo prezioso);
+  - c) le parti in metallo comune sono marcate con l’indicazione «METAL».
+- 2.6.2 Il Comitato permanente può decidere altri dettagli o eccezioni.
 
-g)
+### 2.7 Rivestimenti su lavori in metallo prezioso
 
-a ogni altro lavoro oggetto di una decisione da parte del Comitato permanente.
+Il Comitato permanente decide quali rivestimenti sono autorizzati e le eccezioni per motivi tecnici.
 
-I lavori di cui alle lettere da a) a g) non possono quindi essere marchiati con il Punzone Comune.
-2.2
+Allegato II
 
-Titoli legali ammessi dalla Convenzione:
+# Controllo effettuato dall’ufficio di controllo ufficiale/dagli uffici di controllo ufficiali
 
-–
+## 1 Generalità
 
-per il platino: 999, 950, 900, 850;
+- 1.1 L’ufficio di controllo ufficiale (di seguito «ufficio di controllo») deve soddisfare le condizioni e le esigenze citate al punto 2 dell’articolo 5 della Convenzione, non solo al momento della notifica allo Stato depositario, ma in qualsiasi momento successivo.
+- 1.2 L’ufficio di controllo esamina se i lavori in metallo prezioso presentatigli per la marcatura con il Punzone Comune rispondono ai requisiti fissati nell’allegato I della Convenzione.
+- 1.3 Per esaminare i lavori in metallo prezioso l’ufficio di controllo deve avere, in linea di massima, un laboratorio d’analisi competente. Il laboratorio deve, in linea di massima, essere in grado di analizzare i lavori in metallo prezioso, che devono essere marcati con il Punzone Comune in conformità con i metodi di analisi approvati (v. punto 3.2 qui sotto). Un ufficio di controllo può subappaltare le analisi. Il Comitato permanente definisce le condizioni relative al subappalto delle analisi. Inoltre, pubblica le linee guida relative alle esigenze in materia di valutazione di un laboratorio d’analisi.
+- 1.4 Per dimostrare la propria competenza il laboratorio deve essere accreditato secondo la norma ISO 17025 oppure dimostrare un livello di competenza equivalente.
+- 1.5 Si ottiene un livello di competenza equivalente quando l’ufficio di controllo adotta un sistema di gestione che soddisfa le esigenze principali della norma ISO 17025 e partecipa con successo al programma internazionale di test attitudinali sui metalli preziosi denominato «Round Robin». Il Round Robin è organizzato dal Comitato permanente o da un altro organismo designato dal Comitato permanente. Il Comitato permanente definisce come raggiungere e verificare un livello equivalente. Parimenti, emana linee guida relative al Round Robin, compreso il livello di partecipazione e i criteri di prestazione.
+- 1.6 Il Comitato permanente fornisce indicazioni supplementari a proposito delle esigenze citate al punto 2 dell’articolo 5 della Convenzione, in particolare per quanto riguarda l’indipendenza del personale dell’ufficio di controllo.
 
-–
+## 2 Analisi
 
-per l’oro: 999, 916, 750, 585, 375;
+- 2.1 Se l’ufficio di controllo accerta che il lavoro soddisfa le disposizioni dell’allegato I della Convenzione, può, a richiesta, marcarlo con il suo punzone di controllo ufficiale e con il Punzone Comune. Se imprime il Punzone Comune, l’ufficio di controllo si assicura, prima di restituire il lavoro, che esso sia marcato in conformità con le disposizioni dei punti seguenti.
+- 2.2
+  L’analisi dei lavori in metallo prezioso presentati per l’apposizione del Punzone Comune consiste nelle seguenti due tappe:
+  - a) valutazione dell’omogeneità del lotto; e
+  - b) determinazione del titolo della lega (saggio).
+- 2.3 Lo scopo di un saggio è di valutare la conformità di una lega o di un lavoro in metallo prezioso.
 
-–
+## 3 Metodi d’esame e d’analisi
 
-per il palladio: 999, 950, 500;
+- 3.1 Per valutare l’omogeneità di un lotto, l’ufficio di controllo può applicare qualsiasi metodo di analisi riconosciuto dal Comitato permanente.
+- 3.2 Per controllare i lavori in metallo prezioso, l’ufficio di controllo può applicare qualsiasi metodo di analisi riconosciuto dal Comitato permanente.
 
-–
+## 4 Campionatura
 
-per l’argento: 999, 925, 830, 800.
+Il numero di oggetti prelevati da un lotto e il numero di campioni scelti fra questi ai fini dei saggi e delle analisi devono essere sufficienti per comprovare l’omogeneità del lotto e garantire che tutte le parti di tutti gli oggetti controllati appartenenti al lotto raggiungano il titolo legale richiesto. Il Comitato permanente emana linee guida relative alla campionatura.
 
-2.2.1
+## 5 Marcatura
 
-Altri titoli possono essere ammessi dal Comitato permanente in funzione
-dell’evoluzione internazionale.
+### 5.1 Principio
 
-2.3
+- 5.1.1 I lavori che soddisfano i criteri dell’allegato I sono marcati con il Punzone Comune, come descritto al punto 5.5, in conformità con le esigenze citate nel presente allegato.
+- 5.1.2
+  Il Punzone Comune viene apposto con altri marchi (alcuni dei quali possono essere combinati) che, insieme, forniscono le seguenti informazioni minime su:
+  - a) chi ha prodotto (o importato) il lavoro: ciò viene indicato da un punzone di responsabilità registrato, come descritto al punto 5.4;
+  - b) chi ha controllato il lavoro: ciò viene segnalato dal punzone dell’ufficio di controllo;
+  - c) qual è il tenore in metallo prezioso; ciò è indicato con un’indicazione del titolo in cifre arabe; e
+  - d) di quale metallo prezioso è fatto il lavoro: ciò viene segnalato da un punzone, un simbolo o una forma che indica la natura del metallo prezioso.
 
-Tolleranza
+### 5.2 Metodi
 
-2.3.1
+Sono accettati i seguenti metodi di punzonatura: insculpazione e laser. Il Comitato permanente può definire ulteriori procedure di punzonatura.
 
-Nessuna tolleranza negativa è ammessa per i titoli indicati sui lavori.
+### 5.3 Apposizione
 
-2.3.2
+Nella misura del possibile tutti i punzoni sono apposti l’uno accanto all’altro. Marchi supplementari (p.es. lettera identificativa dell’anno) sono autorizzati a titolo accessorio, soltanto se non possono essere confusi con i marchi summenzionati.
 
-Il Comitato permanente fissa regole speciali riguardanti tecniche di fabbricazione particolari.
+### 5.4 Registro dei punzoni di responsabilità
 
-9
+Il punzone di responsabilità di cui alla lettera a) del punto 5.1.2 deve essere registrato nel registro ufficiale dello Stato contraente e/o in uno dei suoi uffici di controllo che controllano il lavoro in questione.
 
-0.941.31
+### 5.5 Il Punzone Comune
 
-Moneta. Pesi e misure. Metalli preziosi
+#### 5.5.1 Descrizione
 
-2.4
+- 5.5.1.1 Il Punzone Comune è un marchio di conformità che indica che il lavoro è stato controllato in conformità con le esigenze della Convenzione contenute nei presenti allegati e nella compilazione delle decisioni tecniche del Comitato permanente. È composto dall’immagine di una bilancia, in rilievo su un fondo striato, racchiusa in una cornice di forma geometrica variabile.
+- 5.5.1.2 Il Punzone Comune può essere combinato con un’indicazione del titolo e il marchio che indica il metallo prezioso: in questo caso, è racchiuso in una cornice che indica la natura del metallo prezioso e contiene un numero espresso in cifre arabe che mette in rilievo l’indicazione del titolo del lavoro in millesimi, come descritto qui sotto (Tipo 1).
+- 5.5.1.3 Il Punzone Comune può essere un semplice un marchio di conformità: in tal caso è racchiuso in una cornice ottagonale standard, come descritto qui sotto (Tipo 2).
 
-Uso della saldatura
+[Bild]
 
-2.4.1
+#### 5.5.2 Dimensioni ufficiali
 
-La saldatura può essere usata solo per l’assemblaggio. Per principio il titolo
-delle saldature deve corrispondere a quello del lavoro.
+Il Comitato permanente decide le dimensioni ufficiali del Punzone Comune e di altri punzoni obbligatori.
 
-2.4.2
+### 5.6 Lavori composti da più leghe di uno stesso metallo prezioso
 
-Il Comitato permanente definisce le eccezioni pratiche a questo principio e
-gli altri metodi di assemblaggio.
+Se un lavoro è composto da leghe diverse dello stesso metallo prezioso si appone l’indicazione del titolo e il Punzone Comune corrispondente al titolo più basso presente nel lavoro. Il Comitato permanente può decidere eccezioni.
 
-2.5
+### 5.7 Lavori scomponibili
 
-Uso di parti in metallo comune e di sostanze non metalliche
+Se un lavoro è composto da parti articolate o facilmente separabili, i punzoni dovranno essere apposti sulla parte principale, nella misura del possibile. Se possibile, il Punzone Comune dovrà essere apposto anche sulle parti di dimensioni minori.
 
-2.5.1
+### 5.8 Lavori di metalli preziosi misti
 
-Nei lavori in metallo prezioso l’uso di parti in metallo comune e in materiale
-non metallico è autorizzato per motivi tecnici o a scopi decorativi se tali parti:
-a) si distinguono facilmente dal metallo prezioso;
-b) non sono né placcate né trattate in modo da somigliare a metalli preziosi;
-c) non servono né da rinforzo né per appesantire o riempire un lavoro;
-d) sono marcate o gravate con l’indicazione «METAL» (o con il nome del
-metallo espresso in lingua inglese).
+- 5.8.1 Se un lavoro è composto da leghe differenti di metalli preziosi e il colore e la parte di ogni lega sono chiaramente distinguibili, i marchi di cui al punto 5.1.2sono apposti su una delle leghe di metalli preziosi e il Punzone Comune appropriato (Tipo 1) sull’altro (o sugli altri).
+- 5.8.2 Se un lavoro è composto da leghe differenti di metalli preziosi e il colore e la parte di ogni lega non sono chiaramente distinguibili, i marchi di cui al punto 5.1.2 e il Punzone Comune corrispondente sono apposti sul metallo meno nobile. Non è concesso apporre il Punzone Comune concernente metalli più nobili.
+- 5.8.3 Il Comitato permanente può decidere regole aggiuntive e deroghe se ragioni tecniche lo giustificano.
 
-2.5.2
+### 5.9 Lavori plurimetallici
 
-Il Comitato permanente può emanare altre prescrizioni di dettaglio e decidere eccezioni.
+- 5.9.1 I punzoni citati al punto 5.1.2 sono apposti sulla parte in metallo prezioso di un lavoro plurimetallici. Il punzone «METAL» (o equivalente) è apposto sulla parte metallica in conformità con il punto 2.6 dell’allegato I della Convenzione.
+- 5.9.2 Il Comitato permanente può decidere altri dettagli o eccezioni.
 
-2.6
+Campo d’applicazione il 4 dicembre 2018
 
-Rivestimenti su lavori in metallo prezioso
+| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Austria | 12 febbraio | 1974 | 27 giugno | 1975 |
+| Ceca, Repubblica | 2 agosto | 1994 A | 2 novembre | 1994 |
+| Cipro | 17 ottobre | 2006 A | 17 gennaio | 2007 |
+| Croazia | 19 dicembre | 2017 A | 19 marzo | 2018 |
+| Danimarca | 17 novembre | 1987 A | 17 gennaio | 1988 |
+| Finlandia | 9 gennaio | 1975 | 27 giugno | 1975 |
+| Irlanda | 8 agosto | 1983 A | 8 novembre | 1983 |
+| Israele | 1° marzo | 2005 A | 1° giugno | 2005 |
+| Lettonia | 29 aprile | 2004 A | 29 luglio | 2004 |
+| Lituania | 4 maggio | 2004 A | 4 agosto | 2004 |
+| Norvegia | 1° luglio | 1983 | 1° settembre | 1983 |
+| Paesi Bassi <sup>a</sup> | 16 aprile | 1999 A | 16 luglio | 1999 |
+| Polonia | 22 agosto | 2005 A | 22 novembre | 2005 |
+| Portogallo | 6 luglio | 1982 | 6 settembre | 1982 |
+| Regno Unito | 1° aprile | 1976 | 1° giugno | 1976 |
+| Slovacchia | 6 febbraio | 2007 A | 6 maggio | 2007 |
+| Slovenia | 5 dicembre | 2008 A | 5 marzo | 2009 |
+| Svezia | 27 febbraio | 1975 | 27 giugno | 1975 |
+| Svizzera | 1° aprile | 1974 | 27 giugno | 1975 |
+| Ungheria | 1° dicembre | 2005 A | 1° marzo | 2006 |
+| <sup>a</sup> La Conv. s’applica unicamente al Regno in Europa. |  |  |  |  |
 
-2.6.1
-
-Il Comitato permanente decide quali rivestimenti sono autorizzati.
-
-10
-
-Controllo e punzonatura di lavori in metallo prezioso
-
-0.941.31
-Allegato II6
-
-Controllo effettuato dall’(dagli) ufficio(i) di controllo ufficiale(i)
-1
-
-Generalità
-
-1.1
-
-L’(gli) ufficio(i) di controllo ufficiale(i) (di seguito «ufficio di controllo»)
-esamina(nano) se i lavori in metallo prezioso presentatigli (loro) per la marcatura con il Punzone Comune rispondono ai requisiti fissati dall’allegato I
-della Convenzione.
-
-1.2
-
-Se l’ufficio di controllo accerta che il lavoro soddisfa le disposizioni
-dell’allegato I della Convenzione, può, a richiesta, marcarlo con il suo punzone di controllo ufficiale e con il Punzone Comune. Se imprime il Punzone
-Comune, l’ufficio di controllo si assicura, prima di restituire il lavoro, che
-esso sia marcato conformemente alle disposizioni dei punti seguenti.
-
-1.3
-
-Il saggio dei lavori in metallo prezioso presentati per l’apposizione del
-Punzone Comune consiste nelle seguenti 2 tappe:
-a) valutazione dell’omogeneità del lotto; e
-b) determinazione del titolo della lega.
-
-2
-
-Metodi d’analisi e d’esame
-
-2.1
-
-Per valutare l’omogeneità di un lotto, l’ufficio di controllo può applicare
-qualsiasi metodo di analisi riconosciuto dal Comitato permanente.
-
-2.2
-
-Per controllare i lavori in metallo prezioso, l’ufficio di controllo può applicare qualsiasi metodo di analisi riconosciuto dal Comitato permanente.
-
-3
-
-Campionatura
-
-Il numero di oggetti prelevati da un lotto e il numero di campioni scelti fra questi ai
-fini delle analisi devono essere sufficienti per provare l’omogeneità del lotto e garantire che tutte le parti di tutti gli oggetti controllati appartenenti al lotto raggiungano il
-titolo richiesto. Il Comitato permanente emana direttive relative alla campionatura.
-
-6
-
-Nuovo testo giusta la mod. adottata dal Comitato permanente l’11 ott. 2010, in vigore
-dal 3 ago. 2011 (RU 2011 3241 3785).
-
-11
-
-0.941.31
-
-Moneta. Pesi e misure. Metalli preziosi
-
-4
-
-Marcatura
-
-4.1
-
-Sui lavori che adempiono i criteri dell’allegato I saranno applicate almeno le
-marcature seguenti:
-a) un punzone di responsabilità conformemente al punto 4.4;
-b) il punzone ufficiale dell’ufficio di controllo;
-c) il Punzone Comune conformemente al punto 4.5;
-d) il titolo del lavoro espresso in cifre arabe.
-
-4.2
-
-Per il marchio d) il Comitato permanente può autorizzare eccezioni. I marchi
-b) e c) sono apposti sul lavoro dall’ufficio di controllo. I seguenti metodi di
-punzonatura sono accettati: insculpazione e laser. Il Comitato permanente
-può definire ulteriori procedure di punzonatura.
-
-4.3
-
-Nella misura del possibile tutti i marchi sono applicati l’uno accanto
-all’altro. Marchi supplementari (p.es. lettera identificativa dell’anno) sono
-autorizzati a titolo accessorio, soltanto se non possono essere confusi con i
-marchi summenzionati.
-
-4.4
-
-Il punzone di responsabilità di cui al punto 4.1 a) deve essere registrato nel
-registro ufficiale dello Stato contraente oppure in uno dei suoi uffici di controllo che controllano il lavoro in questione.
-
-4.5
-
-Il Punzone Comune è composto dall’immagine di una bilancia e dall’indicazione del titolo del lavoro in millesimi espressa in cifre arabe, in rilievo su
-un fondo striato, racchiuso in una cornice la cui forma caratterizza il metallo
-prezioso nel modo seguente:
-Platino
-
-Oro
-
-Palladio
-
-Argento
-
-4.6
-
-Il Comitato permanente decide le dimensioni ufficiali del Punzone Comune.
-
-4.7
-
-Lavori composti da più leghe di uno stesso metallo prezioso
-
-Se un oggetto è composto da leghe diverse dello stesso metallo prezioso si indica il
-titolo e si appone il Punzone Comune corrispondenti al titolo più basso utilizzato. Il
-Comitato permanente può decidere eccezioni.
-
-12
-
-Controllo e punzonatura di lavori in metallo prezioso
-
-4.8
-
-0.941.31
-
-Lavori scomponibili
-
-Se un oggetto è composto da parti articolate o facilmente separabili, i punzoni dovranno essere apposti sulla parte principale. Se possibile, il Punzone Comune dovrà
-essere apposto anche sulle parti di dimensioni minori.
-4.9
-
-Oggetti composti da leghe di metalli preziosi differenti
-
-4.9.1
-
-Se un lavoro è composto da leghe di metalli preziosi differenti, e il colore e
-la parte di ogni lega sono nettamente distinguibili, i marchi di cui ai punti 4
-a), b) c) e d) sono apposti su uno dei metalli preziosi e il Punzone Comune
-appropriato sull’altro (o sugli altri).
-
-4.9.2
-
-Se un lavoro è composto da leghe di metalli preziosi differenti, e il colore e
-la parte di ogni lega non sono nettamente distinguibili, i marchi di cui ai
-punti 4 a), b), c) e d) sono apposti sul metallo meno nobile. Non è concesso
-apporre il Punzone Comune concernente metalli più nobili.
-
-4.9.3
-
-Il Comitato permanente può decidere deroghe alle regole summenzionate se
-ragioni tecniche lo richiedono.
-
-13
-
-0.941.31
-
-Moneta. Pesi e misure. Metalli preziosi
-
-Campo d’applicazione il 20 ottobre 2010
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Austria
-Ceca, Repubblica
-Cipro
-Danimarca
-Finlandia
-Irlanda
-Israele
-Lettonia
-Lituania
-Norvegia
-Paesi Bassia
-Polonia
-Portogallo
-Regno Unito
-Slovacchia
-Slovenia
-Svezia
-Svizzera
-Ungheria
-
-12 febbraio
-2 agosto
-17 ottobre
-17 novembre
-9 gennaio
-8 agosto
-1° marzo
-29 aprile
-4 maggio
-1° luglio
-16 aprile
-22 agosto
-6 luglio
-1° aprile
-6 febbraio
-5 dicembre
-27 febbraio
-1° aprile
-1° dicembre
-
-a
-
-14
-
-La Conv. s’applica unicamente al Regno in Europa.
-
-Entrata in vigore
-
-1974
-1994 A
-2006 A
-1987 A
-1975
-1983 A
-2005 A
-2004 A
-2004 A
-1983
-1999 A
-2005 A
-1982
-1976
-2007 A
-2008 A
-1975
-1974
-2005 A
-
-27 giugno
-2 novembre
-17 gennaio
-17 gennaio
-27 giugno
-8 novembre
-1° giugno
-29 luglio
-4 agosto
-1° settembre
-16 luglio
-22 novembre
-6 settembre
-1° giugno
-6 maggio
-5 marzo
-27 giugno
-27 giugno
-1° marzo
-
-1975
-1994
-2007
-1988
-1975
-1983
-2005
-2004
-2004
-1983
-1999
-2005
-1982
-1976
-2007
-2009
-1975
-1975
-2006
+[^1]: RU 1975 1012
+[^2]: RU 2010 5123
+[^3]: RS 0.232.04
