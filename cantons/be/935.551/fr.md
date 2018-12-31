@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.551"
 title: "Spielapparateverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99631/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19477"
 format: "pdf"
 ---
@@ -15,23 +15,18 @@ format: "pdf"
 
 Ordonnance
 sur les appareils de jeu (OAJ)
-du 20.12.1995 (état au 01.01.2007)
+du 20.12.1995 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 60, alinéa 2 de la loi fédérale du 18 décembre 1998 sur les jeux de
-hasard et les maisons de jeu (loi sur les maisons de jeu, LMJ) 1) et en
-application de l'article 3, alinéa 1, lettre d ainsi que de l'article 25 de la loi du 4
-novembre 1992 sur le commerce et l'industrie (LCI) 2) et de l'article 5 de la loi du
-6 octobre 1940 sur l'introduction du Code pénal suisse (LiCPS) 3),
+hasard et les maisons de jeu (loi sur les maisons de jeu, LMJ) 1) et en application de l'article 3, alinéa 1, lettre d ainsi que de l'article 25 de la loi du 4 novembre 1992 sur le commerce et l'industrie (LCI) 2) et de l'article 5 de la loi du 6
+octobre 1940 sur l'introduction du Code pénal suisse (LiCPS)3),
 sur proposition de la Direction de la police et des affaires militaires, *
 arrête:
 Art. 1
 Appareils de jeu Définition
 1
-Sont réputés appareils de jeu au sens de la présente ordonnance tous les
-automates de jeu, appareils et installations dont le mécanisme permet,
-moyennant versement d'une taxe d'utilisation, des jeux d'adresse ou de
-divertissement.
+Sont réputés appareils de jeu au sens de la présente ordonnance tous les automates de jeu, appareils et installations dont le mécanisme permet, moyennant versement d'une taxe d'utilisation, des jeux d'adresse ou de divertissement.
 2
 
 Ne sont pas considérés comme appareils de jeu conformément au 1 er alinéa
@@ -83,20 +78,15 @@ versement d'une mise, distribuent de l'argent ou des objets monnayables.
 Art. 3
 b Réglementation spéciale pour les casinos
 1
-L'installation et l'exploitation des appareils de jeu dans les casinos sont
-soumises à la législation fédérale sur les maisons de jeu. *
+L'installation et l'exploitation des appareils de jeu dans les casinos sont soumises à la législation fédérale sur les maisons de jeu. *
 2
 
-Le canton perçoit un impôt sur le produit brut des jeux de hasard et des
-appareils servant aux jeux de hasard dans les casinos au sens de la législation
-fédérale sur les maisons de jeu. *
+Le montant de l'impôt et son affectation sont régis par l'article 24a LCI et par
+l'article 19k, alinéas 2 et 3. *
 3
 
-L'impôt est fixé à 40 pour cent du montant total de l'impôt fédéral sur le
-produit brut perçu en vertu de la législation fédérale sur les maisons de jeu.
-L'impôt cantonal sera attribué à la commune d'implantation ainsi qu'au Fonds
-de lutte contre les toxicomanies de la Direction de la santé publique et de la
-prévoyance sociale, à raison de 10 à 20 pour cent chacun. *
+…*
+
 4
 
 …*
@@ -115,35 +105,31 @@ sur les loteries.
 Art. 5
 e Machines à sous à jetons *
 1
-Les appareils de jeux distribuant des gains monnayables sous forme de
-jetons sont autorisés uniquement si les jetons peuvent être échangés
-exclusivement et gratuitement sur place contre une boisson, un menu, un jeu
-ou des prix similaires ou encore contre des bons de marchandises à faire valoir
-dans un commerce de détail ou une entreprise de services déterminés.
-L'échange en espèces des jetons gagnés est interdit. La valeur maximale du
-gain autorisée est de 50 francs, sans possibilité de report sur le jeu suivant.
+Les appareils de jeux distribuant des gains monnayables sous forme de jetons sont autorisés uniquement si les jetons peuvent être échangés exclusivement et gratuitement sur place contre une boisson, un menu, un jeu ou des prix
+similaires ou encore contre des bons de marchandises à faire valoir dans un
+commerce de détail ou une entreprise de services déterminés. L'échange en
+espèces des jetons gagnés est interdit. La valeur maximale du gain autorisée
+est de 50 francs, sans possibilité de report sur le jeu suivant.
 2
 
 En cas d'utilisation partielle d'un bon de marchandises, la valeur restante du
-bon doit être fixée de manière appropriée et ne peut pas être versée en
-espèces.
-
-3
-
-935.551
-
+bon doit être fixée de manière appropriée et ne peut pas être versée en espèces.
 3
 
 Le nombre de machines à sous à jetons installées dans un salon de jeu ne
 peut être supérieur au tiers de tous les appareils de jeux installés ni dépasser
 dix. Il n'est pas autorisé d'installer plus d'une machine à sous à jetons dans un
 établissement d'hôtellerie et de restauration.
+
+3
+
+935.551
+
 Art. 6
 Installation d'appareils de jeu
 1
-Seuls peuvent être installés les appareils de jeu qui, selon décision du
-Département fédéral de justice et police, ne sont pas soumis aux prescriptions
-de la loi sur les maisons de jeu1). *
+Seuls peuvent être installés les appareils de jeu qui, selon décision du Département fédéral de justice et police, ne sont pas soumis aux prescriptions de la
+loi sur les maisons de jeu1). *
 2
 
 Les appareils de jeu au sens de l'article premier, 1 er alinéa ne peuvent être
@@ -153,13 +139,10 @@ a
 que dans les salons de jeu soumis à autorisation conformément à l'article
 7;
 b
-qu'au nombre d'une machine à sous à jetons au maximum, soumise à
-autorisation selon l'article 7, dans les établissements d'hôtellerie et de
-restauration;
+qu'au nombre d'une machine à sous à jetons au maximum, soumise à autorisation selon l'article 7, dans les établissements d'hôtellerie et de restauration;
 c
 qu'au nombre de deux appareils de jeu autres que des machines à sous à
-jetons, sans autorisation, dans les établissements d'hôtellerie et de
-restauration.
+jetons, sans autorisation, dans les établissements d'hôtellerie et de restauration.
 3
 Les salons de jeu mobiles sont interdits.
 4
@@ -173,46 +156,41 @@ d'une machine à sous à jetons dans un établissement d'hôtellerie
 et de restauration
 1
 L'installation et l'exploitation d'un salon de jeu nécessitent une autorisation du
-préfet ou de la préfète, de même que l'exploitation d'une machine à sous à
-jetons dans un établissement d'hôtellerie et de restauration.
+préfet ou de la préfète, de même que l'exploitation d'une machine à sous à jetons dans un établissement d'hôtellerie et de restauration.
 2
 
-1)
-
 Les autorisations peuvent être assorties de charges et de conditions.
-
-RS 935.52
-
-935.551
-
-4
 
 Art. 8
 
 Conditions
 1. Autorisation d'installer
 1
-Les conditions suivantes doivent être remplies pour la délivrance d'une
-autorisation d'installer:
+Les conditions suivantes doivent être remplies pour la délivrance d'une autorisation d'installer:
 a
-
-les locaux prévus comme salon de jeu doivent disposer d'une bonne
-aération mécanique, être facilement accessibles et contrôlables et
-aménagés de façon que le voisinage ne soit pas incommodé de manière
-excessive;
 b
+c
+1)
+
+les locaux prévus comme salon de jeu doivent disposer d'une bonne aération mécanique, être facilement accessibles et contrôlables et aménagés
+de façon que le voisinage ne soit pas incommodé de manière excessive;
 les prescriptions fixées par la police du feu et des denrées alimentaires
 doivent être remplies. Les exigences en la matière seront fixées au cas
 par cas par les autorités compétentes;
-c
 le salon de jeu doit disposer de ses propres WC;
+RS 935.52
+
+935.551
+
+4
+
 d
+
 il ne doit exister aucun accès direct du salon de jeu vers un établissement
 de restauration servant des boissons alcooliques;
 e
 les divers appareils de jeu doivent être disposés de façon que les joueurs
-ne se gênent pas mutuellement. La distance latérale entre les divers
-appareils doit être de 60 cm au moins.
+ne se gênent pas mutuellement. La distance latérale entre les divers appareils doit être de 60 cm au moins.
 2
 Avant l'ouverture du salon de jeu, l'autorité de police communale examine si
 ces conditions sont remplies et demande à la préfecture de venir procéder à la
@@ -232,22 +210,14 @@ Art. 9
 2. Autorisation d'exploiter
 1
 Quiconque veut exploiter un salon de jeu ou bien exploiter ou faire exploiter
-une machine à sous à jetons dans son établissement d'hôtellerie et de
-restauration doit avoir l'exercice des droits civils et offrir pleine garantie quant à
-l'exploitation correcte de l'établissement.
+une machine à sous à jetons dans son établissement d'hôtellerie et de restauration doit avoir l'exercice des droits civils et offrir pleine garantie quant à l'exploitation correcte de l'établissement.
 2
 
 Au cas où des tierces personnes sont chargées de la surveillance du salon de
 jeu, celles-ci doivent satisfaire aux mêmes exigences.
 3
 
-Les machines à sous à jetons doivent être installées de façon que le
-personnel de l'exploitation puisse exercer une surveillance constante.
-
-5
-
-935.551
-
+Les machines à sous à jetons doivent être installées de façon que le personnel de l'exploitation puisse exercer une surveillance constante.
 Art. 10
 Documents annexés à la demande d'autorisation
 1
@@ -265,18 +235,23 @@ la demande de permis de construire.
 2
 La demande d'autorisation d'exploiter comportera
 a
-b
-c
 
-l'identité exacte du requérant ou de la requérante et des tierces
-personnes éventuelles qui seront chargées de la surveillance de
-l'établissement de jeu;
+l'identité exacte du requérant ou de la requérante et des tierces personnes éventuelles qui seront chargées de la surveillance de l'établissement de jeu;
+
+5
+
+935.551
+
+b
+
 l'autorisation d'installer avec le procès-verbal de réception ou l'autorisation
 d'exploiter encore en vigueur;
 pour l'installation d'une machine à sous à jetons dans un établissement
 d'hôtellerie et de restauration, en lieu et place de l'autorisation d'installer,
 l'autorisation délivrée pour ledit établissement ou l'autorisation d'exploiter
 encore en vigueur.
+
+c
 
 Art. 11
 Procédure
@@ -285,23 +260,11 @@ Les demandes seront présentées à l'autorité de police communale.
 Art. 12
 Recherches, corapport
 1
-L'autorité de police communale transmet à la préfecture la demande
-accompagnée du dossier complet et de son corapport.
+L'autorité de police communale transmet à la préfecture la demande accompagnée du dossier complet et de son corapport.
 2
 
-Elle peut
-appropriées.
+Elle peut préalablement entreprendre d'autres recherches jugées appropriées.
 3
-
-préalablement
-
-entreprendre
-
-d'autres
-
-recherches
-
-jugées
 
 Le préfet ou la préfète statue sur la demande.
 
@@ -309,25 +272,17 @@ Art. 13
 Modifications ultérieures
 1
 Si des modifications importantes sont apportées à l'aménagement d'un salon
-de jeu, une demande d'adaptation de l'autorisation d'installer devra être
-déposée.
+de jeu, une demande d'adaptation de l'autorisation d'installer devra être déposée.
 2
 
 En cas de changement de l'exploitant ou de l'exploitante, une demande de
 transfert doit être présentée. En cas de changement d'une tierce personne
-chargée de la surveillance, une annonce à l'autorité de police communale
-suffit.
-
-935.551
-
-6
-
+chargée de la surveillance, une annonce à l'autorité de police communale suffit.
 Art. 14
 Protection de la jeunesse
 1
-L'accès aux salons de jeu et l'utilisation d'appareils de jeu dans les
-établissements d'hôtellerie et de restauration sont interdits aux adolescents de
-moins de 16 ans.
+L'accès aux salons de jeu et l'utilisation d'appareils de jeu dans les établissements d'hôtellerie et de restauration sont interdits aux adolescents de moins de
+16 ans.
 2
 
 Le ou la titulaire de l'autorisation de salon de jeu ou de la patente d'hôtellerie
@@ -341,7 +296,11 @@ Consommations
 1
 Il est interdit de servir et de consommer des boissons alcooliques dans les
 salons de jeu.
+
+935.551
 2
+
+6
 
 Dans les salons de jeu, il est permis de servir
 
@@ -353,8 +312,7 @@ b
 avec une autorisation d'automate, des snacks et des boissons sans alcool
 en automate;
 c
-avec une autorisation d'exploiter un établissement d'hôtellerie et de
-restauration, des mets et des boissons sans alcool.
+avec une autorisation d'exploiter un établissement d'hôtellerie et de restauration, des mets et des boissons sans alcool.
 3
 Tout commerce de marchandise est interdit.
 Art. 16
@@ -371,35 +329,29 @@ Les jours de grande fête, les salons de jeux restent fermés.
 3
 
 L'horaire de jeu d'une machine à sous à jetons située dans un établissement
-d'hôtellerie et de restauration dépend des heures d'ouverture de
-l'établissement en question. Les jours de grande fête selon le 2 e alinéa,
-l'exploitation de la machine à sous à jetons est interdite.
-
-7
-
-935.551
-
+d'hôtellerie et de restauration dépend des heures d'ouverture de l'établissement en question. Les jours de grande fête selon le 2e alinéa, l'exploitation de
+la machine à sous à jetons est interdite.
 Art. 17
 Autorité de la personne responsable, sécurité
 1
 Le ou la titulaire de l'autorisation exerce lui-même ou elle-même l'autorité de
-la personne responsable et veille à l'ordre et à la tranquillité dans son
-établissement, tout en étant personnellement responsable tant de ses propres
-actes que de ceux des tierces personnes chargées de la surveillance. Les
-personnes importunes doivent être, si besoin est, renvoyées ou expulsées de
-l'établissement.
+la personne responsable et veille à l'ordre et à la tranquillité dans son établissement, tout en étant personnellement responsable tant de ses propres actes
+que de ceux des tierces personnes chargées de la surveillance. Les personnes
+importunes doivent être, si besoin est, renvoyées ou expulsées de l'établissement.
 2
 
 Toutes les mesures nécessaires doivent être prises pour éviter les nuisances
-dues au bruit aussi bien à l'intérieur qu'à l'extérieur du salon de jeu et pour
-assurer la sécurité des hôtes et du personnel. En particulier, les sorties de
-secours doivent être libres et déverrouillées en permanence et le bon
-fonctionnement des extincteurs doit être assuré.
+dues au bruit aussi bien à l'intérieur qu'à l'extérieur du salon de jeu et pour assurer la sécurité des hôtes et du personnel. En particulier, les sorties de secours doivent être libres et déverrouillées en permanence et le bon fonctionnement des extincteurs doit être assuré.
 Art. 18
 Contrôle
 1
 La police des établissements de jeu est exercée, sous la surveillance de la
 préfecture, par les organes des polices cantonale et communale.
+
+7
+
+935.551
+
 2
 
 Ces organes ont le droit de faire ouvrir un établissement de jeu et d'y entrer
@@ -410,8 +362,7 @@ Art. 19
 Perception des émoluments par les communes
 1
 Les communes peuvent percevoir un émolument par année et par appareil
-installé dont le montant n'excédera pas celui de l'émolument de l'Etat selon
-l'ordonnance fixant les émoluments de l`administration cantonale.
+installé dont le montant n'excédera pas celui de l'émolument de l'Etat selon l'ordonnance fixant les émoluments de l`administration cantonale.
 Art. 19a *
 
 Réglementation spéciale pour les anciens casinos
@@ -419,8 +370,22 @@ Réglementation spéciale pour les anciens casinos
 1
 Les anciens casinos peuvent exploiter des appareils à sous servant aux jeux
 d'adresse au sens de l'article 3, alinéa 3 de la loi sur les maisons de jeu 2) qui
-offrent la chance de réaliser un gain en argent, dans le cadre défini par les
-dispositions qui suivent.
+offrent la chance de réaliser un gain en argent, dans le cadre défini par les dispositions qui suivent.
+2
+
+Sont considérés comme anciens casinos ceux qui n'ont pas obtenu de
+concession fédérale de maison de jeu et qui disposaient, au moment de l'entrée en vigueur de la loi sur les maisons de jeu, d'une autorisation cantonale
+d'exploiter des machines à sous.
+Art. 19b * 2. Autorisation
+1
+L'installation d'appareils à sous servant aux jeux d'adresse est soumise à l'autorisation du Secrétariat général de la Direction de la police et des affaires militaires. *
+2
+
+L'autorisation peut être délivrée à une personne physique ou morale qui dispose des locaux de l'ancien casino en vertu d'un droit réel ou d'une obligation
+réelle.
+3
+
+Le ou la titulaire de l'autorisation doit avoir la capacité civile et offrir les garan ties d'une exploitation irréprochable, notamment sur le plan du contrôle d'entrée et de la surveillance.
 
 1)
 
@@ -435,32 +400,10 @@ RS 935.52
 
 8
 
-2
-
-Sont considérés comme anciens casinos ceux qui n'ont pas obtenu de
-concession fédérale de maison de jeu et qui disposaient, au moment de
-l'entrée en vigueur de la loi sur les maisons de jeu, d'une autorisation
-cantonale d'exploiter des machines à sous.
-Art. 19b * 2. Autorisation
-1
-L'installation d'appareils à sous servant aux jeux d'adresse est soumise à
-l'autorisation de l'Office de la population et des migrations.
-2
-
-L'autorisation peut être délivrée à une personne physique ou morale qui
-dispose des locaux de l'ancien casino en vertu d'un droit réel ou d'une
-obligation réelle.
-3
-
-Le ou la titulaire de l'autorisation doit avoir la capacité civile et offrir les
-garanties d'une exploitation irréprochable, notamment sur le plan du contrôle
-d'entrée et de la surveillance.
 4
 
-Il ou elle peut mettre l'autorisation à disposition d'une autre personne
-physique ou morale, pour autant que sa demande mentionne cette intention.
-En pareil cas, il ou elle reste responsable, conjointement avec l'exploitant ou
-l’exploitante, du respect des prescriptions légales et des conditions fixées dans
+Il ou elle peut mettre l'autorisation à disposition d'une autre personne physique ou morale, pour autant que sa demande mentionne cette intention. En
+pareil cas, il ou elle reste responsable, conjointement avec l'exploitant ou l’exploitante, du respect des prescriptions légales et des conditions fixées dans
 l'autorisation.
 Art. 19c * 3. Demande
 1
@@ -469,9 +412,8 @@ a
 
 montrer que les mesures portant sur la construction, l'organisation et le
 personnel ont été prises ou le seront avant le début de l'exploitation;
-b
-contenir une déclaration selon laquelle le ou la titulaire de l'autorisation
-s'oblige, le cas échéant, à verser la redevance.
+b * contenir une déclaration selon laquelle le ou la titulaire de l'autorisation
+s'oblige, le cas échéant, à verser l'impôt.
 2
 Seront jointes à la demande:
 a
@@ -479,31 +421,25 @@ a
 les indications personnelles précises de la personne qui fait la demande
 et, le cas échéant, des personnes qui bénéficieront de l'autorisation;
 b
-les données concernant le lieu et les plans des locaux prévus pour
-l'exploitation;
+les données concernant le lieu et les plans des locaux prévus pour l'exploitation;
 c
 une description des mesures prévues conformément à l'article 19g;
 d
 une éventuelle approbation de tiers en vue de l'exploitation.
 3
 L'autorité qui délivre l'autorisation peut exiger d'autres documents.
-
-9
-
-935.551
-
 Art. 19d * 4. Contenu de l'autorisation
 1
 L'autorisation règle en particulier
 a
 b
-c
+c*
 d
 e
 
 le nombre d'appareils à sous servant aux jeux d'adresse autorisés,
 les heures de jeu admises,
-la redevance,
+l'impôt,
 la durée de l'autorisation,
 d'éventuelles charges et conditions.
 
@@ -511,14 +447,16 @@ Art. 19e * 5. Révocation de l'autorisation
 1
 L'autorité révoque l'autorisation
 a
-b
+b*
 c
 
-en cas de manquements répétés ou graves aux dispositions de la
-présente ordonnance ou aux conditions et charges fixées dans
-l'autorisation;
-si la redevance n'est pas versée malgré un rappel;
+en cas de manquements répétés ou graves aux dispositions de la présente ordonnance ou aux conditions et charges fixées dans l'autorisation;
+si l'impôt n'est pas versé malgré un rappel;
 lorsque les conditions d'octroi de l'autorisation ne sont plus réunies.
+
+9
+
+935.551
 
 Art. 19f * 6. Appareils admis
 1
@@ -534,9 +472,8 @@ Le gain maximal par jeu est fixé à 250 fois la mise.
 
 4
 
-Les appareils à sous servant aux jeux d'adresse ne peuvent être mis en
-réseau que si le système a été autorisé par la Commission fédérale des
-maisons de jeu.
+Les appareils à sous servant aux jeux d'adresse ne peuvent être mis en réseau que si le système a été autorisé par la Commission fédérale des maisons
+de jeu.
 Art. 19g * 7. Exploitation
 1
 Le ou la titulaire de l'autorisation doit prendre les mesures appropriées pour
@@ -550,10 +487,6 @@ Les appareils à sous servant aux jeux d'adresse peuvent fonctionner de
 
 Leur exploitation est interdite les jours de grande fête.
 
-935.551
-
-10
-
 Art. 19i * 9. Protection de la jeunesse
 1
 L'accès au local où se trouvent les jeux est interdit aux jeunes de moins de 18
@@ -566,28 +499,37 @@ moyen d'une inscription à l'entrée.
 
 Le ou la titulaire de l'autorisation est responsable du respect de la limite
 d'âge.
-Art. 19k * 10. Redevance
+Art. 19k * 10. Impôt *
 1
-Le ou la titulaire de l'autorisation verse au canton une redevance annuelle de
-1000 à 7000 francs par appareil à sous servant aux jeux d'adresse offrant la
-chance de réaliser un gain en argent.
+Le ou la titulaire de l'autorisation verse au canton un impôt annuel de 1000 à
+7000 francs par appareil à sous servant aux jeux d'adresse offrant la chance
+de réaliser un gain en argent. *
 2
 
-La redevance est fixée et perçue par l'Office de la population et des
-migrations.
+L'impôt est fixé et perçu par le Secrétariat général de la Direction de la police
+et des affaires militaires. *
 3
 
-L'Office de la population et des migrations verse dix pour cent de la
-redevance à la commune d'implantation et 15 pour cent au Fonds de lutte
-contre les toxicomanies administré par la Direction de la santé publique et de la
-prévoyance sociale.
+Ce dernier en reverse *
+
+a*
+
+10 pour cent à la commune d'implantation,
+
+935.551
+b*
+
+10
+
+2,5 pour cent au Fonds de lutte contre les toxicomanies administré par la
+Direction de la santé publique et de la prévoyance sociale.
+
 Art. 20 *
 Dispositions pénales
 1
-Sous réserve de dispositions pénales particulières, les infractions à la
-présente ordonnance ou aux conditions et charges liées à une autorisation
-seront punies de l'amende, en vertu des articles 29 ss de la loi du 4 novembre
-1992 sur le commerce et l'industrie 1).
+Sous réserve de dispositions pénales particulières, les infractions à la présente ordonnance ou aux conditions et charges liées à une autorisation seront
+punies de l'amende, en vertu des articles 29 ss de la loi du 4 novembre 1992
+sur le commerce et l'industrie1).
 Art. 21
 Voies de droit
 1
@@ -597,30 +539,18 @@ affaires militaires du canton de Berne. Les décisions sur recours de la Directi
 peuvent faire l'objet d'un recours devant le Tribunal administratif.
 2
 
-La procédure est régie par les dispositions de la loi sur la procédure et la
-juridiction administratives.
-
-1)
-
-RSB 930.1
-
-11
-
-935.551
-
+La procédure est régie par les dispositions de la loi sur la procédure et la juri diction administratives.
 Art. 22
 Disposition transitoire
 1
-Les machines à sous à jetons installées dans les salons de jeu et les
-établissements d'hôtellerie et de restauration doivent être enlevées jusqu'au 31
-août 1996 dans la mesure où le nombre maximum de machines autorisé à
-l'article 5, 3e alinéa est dépassé et lorsque les établissements d'hôtellerie et de
-restauration ne bénéficient pas de la nouvelle autorisation nécessaire.
+Les machines à sous à jetons installées dans les salons de jeu et les établissements d'hôtellerie et de restauration doivent être enlevées jusqu'au 31 août
+1996 dans la mesure où le nombre maximum de machines autorisé à l'article 5,
+3e alinéa est dépassé et lorsque les établissements d'hôtellerie et de restauration ne bénéficient pas de la nouvelle autorisation nécessaire.
 Art. 23
 Modification d'un acte législatif
 1
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale1)(ordonnance sur les émoluments; OEmo) est modifiée comme suit:
+cantonale2)(ordonnance sur les émoluments; OEmo) est modifiée comme suit:
 Art. 24
 Abrogation d'un acte législatif
 1
@@ -629,6 +559,16 @@ Art. 25
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mars 1996.
+
+1)
+2)
+
+RSB 930.1
+RSB 154.21
+
+11
+
+935.551
 
 T1 Dispositions transitoires de la modification du 10.05.2000 *
 Art. T1-1 *
@@ -645,14 +585,15 @@ cent chacun.
 3
 
 Les montants versés en vertu de la présente disposition pour la période qui
-suit le 1er avril 2000 sont considérés comme des acomptes sur la part
-cantonale à l'impôt sur le produit brut des jeux.
+suit le 1er avril 2000 sont considérés comme des acomptes sur la part cantonale à l'impôt sur le produit brut des jeux.
+
+T2 Disposition transitoire de la modification du 14.11.2018 *
+Art. T2-1 *
+1
+En 2019, le Secrétariat général de la Direction de la police et des affaires militaires reverse dix pour cent de l'impôt visé à l'article 24a LCI et à l'article 19k
+au Fonds de lutte contre les toxicomanies administré par la Direction de la santé publique et de la prévoyance sociale
 
 Berne, le 20 décembre 1995
-
-1)
-
-RSB 154.21
 
 Au nom du Conseil-exécutif,
 la présidente: Schaer
@@ -688,9 +629,22 @@ Décision
 02.02.2005
 02.02.2005
 26.04.2006
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.1996
 01.04.2000
 01.04.2000
@@ -715,6 +669,20 @@ vigueur
 01.04.2005
 01.04.2005
 01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -746,6 +714,20 @@ Art. 19h
 Art. 19i
 Art. 19k
 Art. 20
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 19b al. 1
+Art. 19c al. 1, b
+Art. 19d al. 1, c
+Art. 19e al. 1, b
+Art. 19k
+Art. 19k al. 1
+Art. 19k al. 2
+Art. 19k al. 3
+Art. 19k al. 3, a
+Art. 19k al. 3, b
+Titre T2
+Art. T2-1
 
 première version
 modifié
@@ -771,6 +753,20 @@ introduit
 introduit
 introduit
 modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 
 96-11
 00-41
@@ -796,6 +792,20 @@ modifié
 05-12
 05-12
 06-57
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
 
 13
 
@@ -810,6 +820,8 @@ Texte législatif
 Préambule
 Art. 3 al. 1
 Art. 3 al. 2
+Art. 3 al. 2
+Art. 3 al. 3
 Art. 3 al. 3
 Art. 3 al. 4
 Art. 3a
@@ -819,23 +831,37 @@ Art. 6 al. 1
 Art. 6 al. 4
 Art. 19a
 Art. 19b
+Art. 19b al. 1
 Art. 19c
+Art. 19c al. 1, b
 Art. 19d
+Art. 19d al. 1, c
 Art. 19e
+Art. 19e al. 1, b
 Art. 19f
 Art. 19g
 Art. 19h
 Art. 19i
 Art. 19k
+Art. 19k
+Art. 19k al. 1
+Art. 19k al. 2
+Art. 19k al. 3
+Art. 19k al. 3, a
+Art. 19k al. 3, b
 Art. 20
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
 
 20.12.1995
 24.04.2002
 10.05.2000
 10.05.2000
+14.11.2018
 10.05.2000
+14.11.2018
 10.05.2000
 02.02.2005
 24.04.2002
@@ -844,25 +870,38 @@ Art. T1-1
 24.04.2002
 02.02.2005
 02.02.2005
+14.11.2018
+02.02.2005
+14.11.2018
+02.02.2005
+14.11.2018
+02.02.2005
+14.11.2018
 02.02.2005
 02.02.2005
 02.02.2005
 02.02.2005
 02.02.2005
-02.02.2005
-02.02.2005
-02.02.2005
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 26.04.2006
 10.05.2000
 10.05.2000
+14.11.2018
+14.11.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.1996
 01.07.2002
 01.04.2000
 01.04.2000
+01.01.2019
 01.04.2000
+01.01.2019
 01.04.2000
 01.04.2005
 01.07.2002
@@ -871,17 +910,29 @@ vigueur
 01.07.2002
 01.04.2005
 01.04.2005
+01.01.2019
+01.04.2005
+01.01.2019
+01.04.2005
+01.01.2019
+01.04.2005
+01.01.2019
 01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2007
 01.04.2000
 01.04.2000
+01.01.2019
+01.01.2019
 
 Modification
 
@@ -892,6 +943,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
 abrogé
 modifié
 titre modifié
@@ -900,15 +953,27 @@ modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
 introduit
 introduit
 introduit
 introduit
 introduit
-introduit
+titre modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
+introduit
+introduit
 introduit
 introduit
 
@@ -916,7 +981,9 @@ introduit
 02-30
 00-41
 00-41
+18-083
 00-41
+18-083
 00-41
 05-12
 02-30
@@ -925,14 +992,26 @@ introduit
 02-30
 05-12
 05-12
+18-083
+05-12
+18-083
+05-12
+18-083
+05-12
+18-083
 05-12
 05-12
 05-12
 05-12
 05-12
-05-12
-05-12
-05-12
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
 06-57
 00-41
 00-41
+18-083
+18-083
