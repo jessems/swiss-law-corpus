@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/25487/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/25490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Gesetz über die obligatorische Schule (Schulgesetz, SchG)
-vom 09.09.2014 (Fassung in Kraft getreten am 01.07.2018)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -1438,18 +1438,47 @@ Die Übernahme der Lohn- und Lohnnebenkosten der Schulbehörden und
 der Lehrmittelkosten durch den Staat (Art. 66 Abs. 2 und Art. 71 Abs. 2) sowie die Neuaufteilung der Kosten der Logopädie, Psychologie und Psychomotorik (Art. 65) und der Schulkosten nach den Artikeln 67 und 72 zwischen
 den Gemeinden und dem Staat gelten ab 1. Januar nach Inkrafttreten dieses
 Gesetzes. Bis zu diesem Datum gilt das alte Recht.
+Art. 104a Pauschalbeitrag
+1
+Zur Unterstützung der Gemeinden, die in den Schuljahren 2018/19 und
+2019/20 die Kosten des Schulmaterials und der schulischen Aktivitäten ohne
+finanzielle Beteiligung der Eltern übernommen haben, beteiligt sich der Staat
+an den entsprechenden Kosten, indem er ihnen einen Pauschalbeitrag pro
+Schülerin oder Schüler und Schuljahr zahlt.
+2
+Die Höhe des Subventionsbetrags wird vom Staatsrat auf Grundlage der von
+den Gemeinden übernommenen Beträge festgelegt. Die Direktion gewährt
+den Subventionsbetrag entsprechend den per Stichtag 15. Mai für jeden
+Schulkreis festgelegten Schülerbeständen.
+3
+Die Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 treten am
+1. Januar 2020 im Hinblick auf das Schuljahr 2020/21 in Kraft. 3)
 Art. 105 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
 a) das Gesetz vom 23. Mai 1985 über den Kindergarten, die Primarschule
-und die Orientierungsschule (Schulgesetz) (SGF 411.0.1), mit Ausnahme der Artikel 6 Abs. 2, 88 Abs. 1 Bst. c und 97 (Schülertransporte) 3);
+und die Orientierungsschule (Schulgesetz) (SGF 411.0.1), mit Ausnahme der Artikel 6 Abs. 2, 88 Abs. 1 Bst. c und 97 (Schülertransporte) 4);
 b) das Gesetz vom 12. September 2007 betreffend die Übernahme bestimmter Schulkosten (SGF 411.0.4);
 c) das Dekret vom 13. Dezember 2005 über die Finanzierung und den
 Betrieb der Anschlussklassen und der schulinternen Massnahmen (SGF
 411.0.5).
+3)
+
+4)
+
+Der vorliegende Absatz bezieht sich auf den Inhalt der Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66
+Abs. 2 und 71 Abs. 2 gemäß der Änderung vom 27.03.2019.
+Siehe Anhang 1.
+
+31
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 106 Inkrafttreten und Referendum
 1
-Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 4)
+Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 5)
 2
 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht zudem
 dem fakultativen Finanzreferendum.
@@ -1457,16 +1486,14 @@ dem fakultativen Finanzreferendum.
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 
-3)
-4)
+5)
 
 Bestimmungen des Schulgesetzes von 1985 über die Schülertransporte (Art. 105 Bst. a)
 
-Siehe Anhang 1.
 Datum des Inkrafttretens: 1. August 2015, mit Ausnahme des Artikels 18 Abs. 1, der am
 1. August 2016 in Kraft tritt (StRB 13.01.2015.
 
-31
+32
 
 411.0.1
 
@@ -1479,6 +1506,7 @@ Beschluss
 17.11.2017
 17.11.2017
 17.11.2017
+27.03.2019
 
 Berührtes Element
 Erlass
@@ -1487,6 +1515,7 @@ Art. 12
 Art. 23 Abs. 2
 Art. 57 Abs. 2bis
 Art. 63 Abs. 2
+Art. 104a
 
 Änderungstyp
 Grunderlass
@@ -1495,6 +1524,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 
 Inkrafttreten
 01.08.2015
@@ -1503,6 +1533,7 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2019
 
 Quelle (ASF seit 2002)
 2014_068
@@ -1511,6 +1542,7 @@ Quelle (ASF seit 2002)
 2017_102
 2017_102
 2017_102
+2019_020
 
 Inkrafttreten
 01.08.2015
@@ -1519,6 +1551,7 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2019
 
 Quelle (ASF seit 2002)
 2014_068
@@ -1527,6 +1560,7 @@ Quelle (ASF seit 2002)
 2017_102
 2017_102
 2017_102
+2019_020
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1536,6 +1570,7 @@ Art. 18
 Art. 23 Abs. 2
 Art. 57 Abs. 2bis
 Art. 63 Abs. 2
+Art. 104a
 
 Änderungstyp
 Grunderlass
@@ -1544,6 +1579,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 
 Beschluss
 09.09.2014
@@ -1552,8 +1588,9 @@ Beschluss
 17.11.2017
 17.11.2017
 17.11.2017
+27.03.2019
 
-32
+33
 
 411.0.1
 
